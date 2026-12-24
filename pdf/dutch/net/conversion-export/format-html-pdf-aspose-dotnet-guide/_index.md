@@ -97,16 +97,22 @@ U hebt geleerd hoe u HTML-strings in uw PDF-documenten kunt opmaken met Aspose.P
 - Integreer deze functionaliteit in uw bestaande applicaties en test de mogelijkheden ervan.
 **Oproep tot actie:** Voer deze stappen vandaag nog uit en ontdek hoe Aspose.PDF uw PDF-verwerkingsmogelijkheden kan verbeteren!
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een robuuste bibliotheek waarmee ontwikkelaars PDF-bestanden kunnen maken, wijzigen en converteren in .NET-toepassingen.
-2. **Hoe installeer ik Aspose.PDF in mijn project?**
-   - Gebruik NuGet Package Manager of de hierboven genoemde .NET CLI-opdrachten om het aan uw oplossing toe te voegen.
-3. **Kan ik aangepaste lettertypen gebruiken met HtmlFragment?**
-   - Ja, zolang ze toegankelijk zijn op uw systeem en correct worden gerefereerd met behulp van `FontRepository.FindFont()`.
-4. **Wat zijn veelvoorkomende fouten bij het opmaken van HTML in PDF's?**
-   - Niet-ondersteunde HTML-tags of CSS-eigenschappen worden mogelijk niet correct weergegeven. Raadpleeg de documentatie van Aspose.PDF voor ondersteunde functies.
-5. **Zijn er kosten verbonden aan het gebruik van Aspose.PDF?**
-   - Er is een gratis proefversie beschikbaar, maar voor productiegebruik is een licentie vereist. Overweeg een tijdelijke of volledige licentie aan te schaffen bij de [Aspose Aankooppagina](https://purchase.aspose.com/buy).
+
+**Wat is Aspose.PDF voor .NET?**  
+Een robuuste bibliotheek waarmee ontwikkelaars PDF-bestanden kunnen maken, wijzigen en converteren in .NET-toepassingen.
+
+**Hoe installeer ik Aspose.PDF in mijn project?**  
+Gebruik NuGet Package Manager of de hierboven genoemde .NET CLI-opdrachten om het aan uw oplossing toe te voegen.
+
+**Kan ik aangepaste lettertypen gebruiken met HtmlFragment?**  
+Ja, zolang ze toegankelijk zijn op uw systeem en correct worden gerefereerd met behulp van `FontRepository.FindFont()`.
+
+**Wat zijn veelvoorkomende fouten bij het opmaken van HTML in PDF's?**  
+Niet-ondersteunde HTML-tags of CSS-eigenschappen worden mogelijk niet correct weergegeven. Raadpleeg de documentatie van Aspose.PDF voor ondersteunde functies.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.PDF?**  
+Er is een gratis proefversie beschikbaar, maar voor productiegebruik is een licentie vereist. Overweeg een tijdelijke of volledige licentie aan te schaffen bij de [Aspose Aankooppagina](https://purchase.aspose.com/buy).
+
 ## Bronnen
 - **Documentatie:** [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)
 - **Downloaden:** [Nieuwste releases](https://releases.aspose.com/pdf/net/)

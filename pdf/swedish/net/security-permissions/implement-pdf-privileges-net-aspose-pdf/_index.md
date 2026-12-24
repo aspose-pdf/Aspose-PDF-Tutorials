@@ -149,16 +149,20 @@ Utforska gärna ytterligare funktioner som erbjuds av Aspose.PDF i [officiell do
 
 ## FAQ-sektion
 
-1. **Vad händer om jag stöter på ett fel under krypteringen?**
-   - Se till att dina filsökvägar är korrekta och att du har behörighet att läsa/skriva filer.
-2. **Kan jag ändra behörigheter efter att ha krypterat en PDF?**
-   - Ja, kryptera dokumentet på nytt med nya behörighetsinställningar.
-3. **Hur väljer jag rätt krypteringsalgoritm?**
-   - AES 128-bitars är generellt tillräckligt för de flesta behov, men överväg starkare algoritmer om du hanterar mycket känslig data.
-4. **Finns det stöd för andra programmeringsspråk?**
-   - Aspose.PDF stöder flera språk, inklusive Java och C++.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.PDF?**
-   - Kontrollera [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) eller communityforum.
+**Vad händer om jag stöter på ett fel under krypteringen?**  
+Se till att dina filsökvägar är korrekta och att du har behörighet att läsa/skriva filer.
+
+**Kan jag ändra behörigheter efter att ha krypterat en PDF?**  
+Ja, kryptera dokumentet på nytt med nya behörighetsinställningar.
+
+**Hur väljer jag rätt krypteringsalgoritm?**  
+AES 128-bitars är generellt tillräckligt för de flesta behov, men överväg starkare algoritmer om du hanterar mycket känslig data.
+
+**Finns det stöd för andra programmeringsspråk?**  
+Aspose.PDF stöder flera språk, inklusive Java och C++.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.PDF?**  
+Kontrollera [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) eller communityforum.
 
 ## Resurser
 - **Dokumentation**Omfattande guider på [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/)

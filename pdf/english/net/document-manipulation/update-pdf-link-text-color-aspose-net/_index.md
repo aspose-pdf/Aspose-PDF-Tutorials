@@ -135,20 +135,21 @@ You've now learned how to update link text colors within PDF files using Aspose.
 As next steps, consider exploring other features of Aspose.PDF, such as form manipulation or digital signatures, to further enhance your application’s capabilities.
 
 ## FAQ Section
-1. **What is the primary function of Aspose.PDF for .NET?**
-   - It allows developers to create, modify, and manipulate PDF files within their applications.
 
-2. **Can I change text color in other parts of a PDF?**
-   - Yes, similar methods can be used to update any text's color by identifying its location.
+**What is the primary function of Aspose.PDF for .NET?**  
+It allows developers to create, modify, and manipulate PDF files within their applications.
 
-3. **What if my document contains multiple pages with links?**
-   - You'll need to iterate through each page and apply the same logic as shown.
+**Can I change text color in other parts of a PDF?**  
+Yes, similar methods can be used to update any text's color by identifying its location.
 
-4. **How do I manage licenses for commercial use?**
-   - Visit [Aspose's purchase portal](https://purchase.aspose.com/buy) for licensing options.
+**What if my document contains multiple pages with links?**  
+You'll need to iterate through each page and apply the same logic as shown.
 
-5. **What are some common issues when updating link colors?**
-   - Ensure your search area is correctly set, and annotations are accurately identified to avoid missing text fragments.
+**How do I manage licenses for commercial use?**  
+Visit [Aspose's purchase portal](https://purchase.aspose.com/buy) for licensing options.
+
+**What are some common issues when updating link colors?**  
+Ensure your search area is correctly set, and annotations are accurately identified to avoid missing text fragments.
 
 ## Resources
 - **Documentation**: [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

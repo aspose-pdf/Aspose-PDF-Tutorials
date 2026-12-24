@@ -128,16 +128,21 @@ Este tutorial le proporciona las habilidades necesarias para crear y configurar 
 **Próximos pasos**:Explore otras funciones de Aspose.PDF, como la fusión de PDF o la extracción de texto, para mejorar las capacidades de manejo de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF?**
-   - Una biblioteca robusta para crear y manipular archivos PDF en aplicaciones .NET.
-2. **¿Cómo puedo manejar archivos PDF grandes con Aspose.PDF?**
-   - Utilice el procesamiento de fragmentos y métodos asincrónicos para administrar el uso de la memoria de manera eficaz.
-3. **¿Aspose.PDF es compatible con todas las versiones .NET?**
-   - Sí, es compatible con varias versiones, incluidas .NET Framework y .NET Core.
-4. **¿Puedo utilizar Aspose.PDF para proyectos comerciales?**
-   - Por supuesto, pero asegúrese de tener la licencia adecuada para uso comercial.
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.PDF?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) explorar sus [foro de soporte](https://forum.aspose.com/c/pdf/10).
+
+**¿Qué es Aspose.PDF?**  
+Una biblioteca robusta para crear y manipular archivos PDF en aplicaciones .NET.
+
+**¿Cómo puedo manejar archivos PDF grandes con Aspose.PDF?**  
+Utilice el procesamiento de fragmentos y métodos asincrónicos para administrar el uso de la memoria de manera eficaz.
+
+**¿Aspose.PDF es compatible con todas las versiones .NET?**  
+Sí, es compatible con varias versiones, incluidas .NET Framework y .NET Core.
+
+**¿Puedo utilizar Aspose.PDF para proyectos comerciales?**  
+Por supuesto, pero asegúrese de tener la licencia adecuada para uso comercial.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.PDF?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) explorar sus [foro de soporte](https://forum.aspose.com/c/pdf/10).
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

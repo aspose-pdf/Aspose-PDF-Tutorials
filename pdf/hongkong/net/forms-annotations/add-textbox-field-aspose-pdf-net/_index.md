@@ -139,20 +139,21 @@ Console.WriteLine("\nTextbox field added successfully.\nFile saved at " + dataDi
 準備好嘗試了嗎？深入了解 Aspose.PDF 文件以了解高級功能！
 
 ## 常見問題部分
-1. **PDF 中的 TextBox 欄位是什麼？**
-   TextBox 欄位允許使用者直接輸入文本，增強互動性和功能性。
 
-2. **我可以自訂 TextBox 欄位嗎？**
-   是的，您可以設定邊框樣式、顏色和預設值進行自訂。
+**PDF 中的 TextBox 欄位是什麼？**  
+TextBox 欄位允許使用者直接輸入文本，增強互動性和功能性。
 
-3. **如何在一個文件中新增多個 TextBox 欄位？**
-   根據需要重複建立和新增每個欄位的過程。
+**我可以自訂 TextBox 欄位嗎？**  
+是的，您可以設定邊框樣式、顏色和預設值進行自訂。
 
-4. **使用 Aspose.PDF for .NET 有哪些限制？**
-   適用許可限制；請與 Aspose 核實商業使用指南。
+**如何在一個文件中新增多個 TextBox 欄位？**  
+根據需要重複建立和新增每個欄位的過程。
 
-5. **如果出現問題，我可以在哪裡找到支援？**
-   訪問 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求社區和專業支援。
+**使用 Aspose.PDF for .NET 有哪些限制？**  
+適用許可限制；請與 Aspose 核實商業使用指南。
+
+**如果出現問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求社區和專業支援。
 
 ## 資源
 - **文件:** 詳細指南請訪問 [Aspose PDF文檔](https://reference.aspose.com/pdf/net/)

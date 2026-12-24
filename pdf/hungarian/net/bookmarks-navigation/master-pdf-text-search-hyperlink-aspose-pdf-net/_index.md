@@ -154,16 +154,21 @@ editor.Close();
 Elsajátítottad a szövegkeresés és a PDF-fájlokban található hiperhivatkozások hozzáadásának alapjait az Aspose.PDF for .NET segítségével. Ezek a technikák interaktívabbá teszik a dokumentumokat, és könnyebben hozzáférhetővé teszik az információkat, ezáltal javítva a munkafolyamatot. Az Aspose.PDF képességeinek további megismeréséhez tekintsd meg a... [dokumentáció](https://reference.aspose.com/pdf/net/) vagy kísérletezzen további funkciókkal.
 
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**
-   - .NET Core 3.1+ verziót igényel, és Windows, Linux vagy macOS környezetben használható.
-2. **Kereshetek egyszerre több mintát?**
-   - Igen, módosítsa a reguláris kifejezést úgy, hogy több, logikai VAGY operátorokkal elválasztott mintát tartalmazzon (`|`).
-3. **Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Fontolja meg a dokumentumok kisebb darabokban történő feldolgozását, és alkalmazzon hatékony memóriakezelési gyakorlatokat.
-4. **Lehetséges a hiperhivatkozásokon kívül más típusú megjegyzéseket is hozzáadni?**
-   - Az Aspose.PDF természetesen különféle annotációtípusokat támogat, például szöveges jegyzeteket, kiemeléseket és egyebeket.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórumok](https://forum.aspose.com/c/pdf/10) közösségi támogatásért vagy forduljon hozzájuk [dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatásért.
+
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**  
+.NET Core 3.1+ verziót igényel, és Windows, Linux vagy macOS környezetben használható.
+
+**Kereshetek egyszerre több mintát?**  
+Igen, módosítsa a reguláris kifejezést úgy, hogy több, logikai VAGY operátorokkal elválasztott mintát tartalmazzon (`|`).
+
+**Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Fontolja meg a dokumentumok kisebb darabokban történő feldolgozását, és alkalmazzon hatékony memóriakezelési gyakorlatokat.
+
+**Lehetséges a hiperhivatkozásokon kívül más típusú megjegyzéseket is hozzáadni?**  
+Az Aspose.PDF természetesen különféle annotációtípusokat támogat, például szöveges jegyzeteket, kiemeléseket és egyebeket.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórumok](https://forum.aspose.com/c/pdf/10) közösségi támogatásért vagy forduljon hozzájuk [dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

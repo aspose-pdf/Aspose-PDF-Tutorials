@@ -137,20 +137,20 @@ Az Aspose.PDF további felfedezéséhez érdemes alaposabban áttanulmányozni a
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF?**
-   - Egy hatékony könyvtár PDF dokumentumok programozott kezeléséhez .NET környezetekben.
-   
-2. **Hogyan telepíthetem az Aspose.PDF fájlt?**
-   - A projekthez való hozzáadáshoz használd a csomagkezelőt vagy a NuGet felhasználói felületét a fent leírtak szerint.
+**Mi az Aspose.PDF?**  
+Egy hatékony könyvtár PDF dokumentumok programozott kezeléséhez .NET környezetekben.
 
-3. **Használhatok lekerekített sarkokat más asztalstílusokkal?**
-   - Igen, a lekerekített sarkokat kombinálhatod különféle szegélystílusokkal és színekkel a személyre szabottabb dizájnok érdekében.
+**Hogyan telepíthetem az Aspose.PDF fájlt?**  
+A projekthez való hozzáadáshoz használd a csomagkezelőt vagy a NuGet felhasználói felületét a fent leírtak szerint.
 
-4. **Milyen teljesítménybeli legjobb gyakorlatok vannak az Aspose.PDF használatakor?**
-   - Az objektumokat azonnal selejtezheti, és a beépített függvények segítségével hatékonyan kezelheti az összetett műveleteket.
+**Használhatok lekerekített sarkokat más asztalstílusokkal?**  
+Igen, a lekerekített sarkokat kombinálhatod különféle szegélystílusokkal és színekkel a személyre szabottabb dizájnok érdekében.
 
-5. **Szükséges licenc az Aspose.PDF minden felhasználásához?**
-   - Az első használathoz elegendő egy ingyenes próbaverzió, de éles használathoz fizetős licenc szükséges.
+**Milyen teljesítménybeli legjobb gyakorlatok vannak az Aspose.PDF használatakor?**  
+Az objektumokat azonnal selejtezheti, és a beépített függvények segítségével hatékonyan kezelheti az összetett műveleteket.
+
+**Szükséges licenc az Aspose.PDF minden felhasználásához?**  
+Az első használathoz elegendő egy ingyenes próbaverzió, de éles használathoz fizetős licenc szükséges.
 
 ## Erőforrás
 

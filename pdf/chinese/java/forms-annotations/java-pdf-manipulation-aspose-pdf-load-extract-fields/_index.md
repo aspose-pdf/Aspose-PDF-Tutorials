@@ -108,16 +108,22 @@ Field[] fields = form.getFieldsInRect(rectangle);
 到目前为止，您已经获得了关于使用 Aspose.PDF for Java 加载和操作 PDF 文档的宝贵见解。您学习了如何高效地提取文档中的特定字段，为数据验证或自动表单处理等更高级的操作奠定了基础。
 为了进一步提高您的技能，请探索 Aspose.PDF 提供的其他功能，例如编辑、合并或将 PDF 转换为其他格式。
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for Java？**
-   - 一个旨在处理 Java 应用程序中 PDF 操作各个方面的库。
-2. **如何使用 Aspose.PDF 管理大型 PDF 文件？**
-   - 尽可能使用流媒体并仅加载必要的部分。
-3. **我可以使用 Aspose.PDF 从 PDF 中提取图像吗？**
-   - 是的，该库支持提取嵌入式资源，包括图像。
-4. **是否支持将 PDF 转换为其他格式？**
-   - 当然！Aspose.PDF 可以转换为多种文档和图像格式。
-5. **如果我的应用程序需要处理 PDF 中的敏感数据怎么办？**
-   - 使用 Aspose.PDF 提供的加密等功能，确保您遵守数据保护法规。
+
+**什么是 Aspose.PDF for Java？**  
+一个旨在处理 Java 应用程序中 PDF 操作各个方面的库。
+
+**如何使用 Aspose.PDF 管理大型 PDF 文件？**  
+尽可能使用流媒体并仅加载必要的部分。
+
+**我可以使用 Aspose.PDF 从 PDF 中提取图像吗？**  
+是的，该库支持提取嵌入式资源，包括图像。
+
+**是否支持将 PDF 转换为其他格式？**  
+当然！Aspose.PDF 可以转换为多种文档和图像格式。
+
+**如果我的应用程序需要处理 PDF 中的敏感数据怎么办？**  
+使用 Aspose.PDF 提供的加密等功能，确保您遵守数据保护法规。
+
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/java/)
 - [下载 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)

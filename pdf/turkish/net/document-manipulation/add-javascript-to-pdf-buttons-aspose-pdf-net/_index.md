@@ -150,20 +150,20 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak bir PDF belgesindeki basmalı dü
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'yi mevcut .NET projelerime nasıl entegre edebilirim?**
-   - NuGet üzerinden yükleyin ve kullanarak başlatın `FormEditor`.
+**Aspose.PDF'yi mevcut .NET projelerime nasıl entegre edebilirim?**  
+NuGet üzerinden yükleyin ve kullanarak başlatın `FormEditor`.
 
-2. **Basmalı butonların dışında diğer form alanlarına da JavaScript eklenebilir mi?**
-   - Evet, PDF içindeki çeşitli etkileşimli öğelere komut dosyaları uygulayabilirsiniz.
+**Basmalı butonların dışında diğer form alanlarına da JavaScript eklenebilir mi?**  
+Evet, PDF içindeki çeşitli etkileşimli öğelere komut dosyaları uygulayabilirsiniz.
 
-3. **Aspose.PDF ile PDF'lerde JavaScript'in sınırlamaları nelerdir?**
-   - PDF görüntüleyici yetenekleri ve güvenlik ayarlarıyla sınırlıdır.
+**Aspose.PDF ile PDF'lerde JavaScript'in sınırlamaları nelerdir?**  
+PDF görüntüleyici yetenekleri ve güvenlik ayarlarıyla sınırlıdır.
 
-4. **PDF'de JavaScript'in çalışmamasıyla ilgili sorunları nasıl giderebilirim?**
-   - Komut dosyanızın doğru şekilde atandığından emin olun ve PDF okuyucunuzla uyumluluğunu doğrulayın.
+**PDF'de JavaScript'in çalışmamasıyla ilgili sorunları nasıl giderebilirim?**  
+Komut dosyanızın doğru şekilde atandığından emin olun ve PDF okuyucunuzla uyumluluğunu doğrulayın.
 
-5. **Lisans satın almadan scriptlerimi test etmem mümkün mü?**
-   - Evet, test amaçlı ücretsiz deneme veya geçici lisansı kullanın.
+**Lisans satın almadan scriptlerimi test etmem mümkün mü?**  
+Evet, test amaçlı ücretsiz deneme veya geçici lisansı kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

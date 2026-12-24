@@ -145,20 +145,20 @@ Nous vous encourageons à implémenter cette solution dans vos projets et à con
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF .NET ?**
-   - Une bibliothèque complète permettant aux développeurs de créer, modifier, convertir et imprimer des documents PDF à l'aide de C# ou VB.NET.
+**Qu'est-ce qu'Aspose.PDF .NET ?**  
+Une bibliothèque complète permettant aux développeurs de créer, modifier, convertir et imprimer des documents PDF à l'aide de C# ou VB.NET.
 
-2. **Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des techniques efficaces en termes de mémoire, comme le traitement par blocs et l’utilisation de méthodes asynchrones.
+**Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des techniques efficaces en termes de mémoire, comme le traitement par blocs et l’utilisation de méthodes asynchrones.
 
-3. **Puis-je utiliser Aspose.PDF sans licence à des fins commerciales ?**
-   - Un essai gratuit est disponible, mais pour une utilisation commerciale, vous devrez acheter ou obtenir une licence temporaire.
+**Puis-je utiliser Aspose.PDF sans licence à des fins commerciales ?**  
+Un essai gratuit est disponible, mais pour une utilisation commerciale, vous devrez acheter ou obtenir une licence temporaire.
 
-4. **Est-il possible d'insérer plusieurs pages vierges lors de la concaténation de PDF ?**
-   - Oui, spécifiez le chemin d'accès vers un document vierge de plusieurs pages ou appelez le `Concatenate` méthode séquentielle avec différents fichiers vierges.
+**Est-il possible d'insérer plusieurs pages vierges lors de la concaténation de PDF ?**  
+Oui, spécifiez le chemin d'accès vers un document vierge de plusieurs pages ou appelez le `Concatenate` méthode séquentielle avec différents fichiers vierges.
 
-5. **Quelles sont les alternatives à Aspose.PDF pour .NET ?**
-   - Les bibliothèques comme iTextSharp et PdfSharp offrent des fonctionnalités similaires mais peuvent différer en termes de fonctionnalités et de conditions de licence.
+**Quelles sont les alternatives à Aspose.PDF pour .NET ?**  
+Les bibliothèques comme iTextSharp et PdfSharp offrent des fonctionnalités similaires mais peuvent différer en termes de fonctionnalités et de conditions de licence.
 
 ## Ressources
 

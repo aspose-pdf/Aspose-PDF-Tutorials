@@ -125,16 +125,21 @@ Crear folletos PDF con Aspose.PDF .NET es una forma eficaz de mejorar la usabili
 ¡Siéntete libre de intentar implementar lo aprendido en un proyecto o compartir tus experiencias con nosotros!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF .NET?**
-   - Una biblioteca que permite a los desarrolladores crear y manipular archivos PDF dentro de aplicaciones .NET.
-2. **¿Puedo utilizar Aspose.PDF para proyectos comerciales?**
-   - Sí, pero necesitarás comprar una licencia para uso a largo plazo más allá del período de prueba.
-3. **¿Qué formatos se pueden convertir en folletos?**
-   - Cualquier formato de archivo PDF estándar es elegible para la conversión de folletos con Aspose.PDF.
-4. **¿Cómo manejo archivos PDF grandes?**
-   - Optimice su código administrando la memoria de manera eficiente y considere procesar archivos en lotes.
-5. **¿Puedo integrar esta función en una aplicación web?**
-   - Sí, puede utilizar Aspose.PDF dentro de aplicaciones .NET del lado del servidor para generar folletos dinámicamente.
+
+**¿Qué es Aspose.PDF .NET?**  
+Una biblioteca que permite a los desarrolladores crear y manipular archivos PDF dentro de aplicaciones .NET.
+
+**¿Puedo utilizar Aspose.PDF para proyectos comerciales?**  
+Sí, pero necesitarás comprar una licencia para uso a largo plazo más allá del período de prueba.
+
+**¿Qué formatos se pueden convertir en folletos?**  
+Cualquier formato de archivo PDF estándar es elegible para la conversión de folletos con Aspose.PDF.
+
+**¿Cómo manejo archivos PDF grandes?**  
+Optimice su código administrando la memoria de manera eficiente y considere procesar archivos en lotes.
+
+**¿Puedo integrar esta función en una aplicación web?**  
+Sí, puede utilizar Aspose.PDF dentro de aplicaciones .NET del lado del servidor para generar folletos dinámicamente.
 
 ## Recursos
 - **Documentación**:Para obtener información más detallada sobre las capacidades de Aspose.PDF, visite [Documentación de Aspose](https://reference.aspose.com/pdf/net/).

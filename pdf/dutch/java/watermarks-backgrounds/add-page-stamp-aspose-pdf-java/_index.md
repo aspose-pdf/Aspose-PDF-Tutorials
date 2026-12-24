@@ -153,16 +153,21 @@ Je beheerst nu de kunst van het toevoegen van paginastempels aan je PDF-document
 - Ontdek andere functionaliteiten, zoals tekstannotaties of het invullen van formulieren.
 
 ## Veelgestelde vragen
-1. **Wat moet ik doen als mijn postzegel wazig is?**
-   - Zorg ervoor dat de bron-PDF een hoge resolutie heeft voor de duidelijkheid.
-2. **Kan ik deze functie in een webapplicatie gebruiken?**
-   - Ja, Aspose.PDF ondersteunt Java-toepassingen aan de serverzijde.
-3. **Hoe ga ik om met meerdere pagina's?**
-   - Gebruik indien nodig lussen om stempels op meerdere pagina's te plakken.
-4. **Is er ondersteuning voor niet-Engelse tekens?**
-   - Aspose.PDF biedt volledige ondersteuning voor Unicode, waardoor compatibiliteit met verschillende tekensets is gegarandeerd.
-5. **Wat zijn de licentiekosten?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor prijsinformatie.
+
+**Wat moet ik doen als mijn postzegel wazig is?**  
+Zorg ervoor dat de bron-PDF een hoge resolutie heeft voor de duidelijkheid.
+
+**Kan ik deze functie in een webapplicatie gebruiken?**  
+Ja, Aspose.PDF ondersteunt Java-toepassingen aan de serverzijde.
+
+**Hoe ga ik om met meerdere pagina's?**  
+Gebruik indien nodig lussen om stempels op meerdere pagina's te plakken.
+
+**Is er ondersteuning voor niet-Engelse tekens?**  
+Aspose.PDF biedt volledige ondersteuning voor Unicode, waardoor compatibiliteit met verschillende tekensets is gegarandeerd.
+
+**Wat zijn de licentiekosten?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor prijsinformatie.
 
 ## Bronnen
 Voor meer informatie en hulpmiddelen kunt u terecht op:

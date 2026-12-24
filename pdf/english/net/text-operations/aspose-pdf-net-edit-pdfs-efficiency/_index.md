@@ -145,20 +145,21 @@ By now, you should have a solid understanding of how to open, search, modify, an
 To take your skills further, explore the extensive documentation available on [Aspose's website](https://reference.aspose.com/pdf/net/) or try experimenting with different text modification techniques to suit your specific needs.
 
 ## FAQ Section
-1. **How do I install Aspose.PDF for .NET?**
-   - You can install it via .NET CLI, Package Manager Console, or NuGet Package Manager UI by searching "Aspose.PDF".
 
-2. **Can I modify multiple pages at once?**
-   - Yes, iterate over the `pdfDocument.Pages` collection and apply changes to each page as needed.
+**How do I install Aspose.PDF for .NET?**  
+You can install it via .NET CLI, Package Manager Console, or NuGet Package Manager UI by searching "Aspose.PDF".
 
-3. **What if my text modification isn't working?**
-   - Ensure that the search phrase matches exactly, including case sensitivity, and check for any typos in your code.
+**Can I modify multiple pages at once?**  
+Yes, iterate over the `pdfDocument.Pages` collection and apply changes to each page as needed.
 
-4. **How can I change text color using Aspose.PDF?**
-   - Use `TextState.ForegroundColor` to set the desired color using `Aspose.Pdf.Color.FromRgb()`.
+**What if my text modification isn't working?**  
+Ensure that the search phrase matches exactly, including case sensitivity, and check for any typos in your code.
 
-5. **Is there a limit on how many PDFs I can process with Aspose.PDF?**
-   - No inherent limits, but processing large numbers of files may require efficient resource management and possibly batch processing techniques.
+**How can I change text color using Aspose.PDF?**  
+Use `TextState.ForegroundColor` to set the desired color using `Aspose.Pdf.Color.FromRgb()`.
+
+**Is there a limit on how many PDFs I can process with Aspose.PDF?**  
+No inherent limits, but processing large numbers of files may require efficient resource management and possibly batch processing techniques.
 
 ## Resources
 - **Documentation**: [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)

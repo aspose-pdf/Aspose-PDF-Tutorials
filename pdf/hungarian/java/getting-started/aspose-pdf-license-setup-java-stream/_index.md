@@ -155,20 +155,20 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be Aspose.PDF licencet
 
 ## GYIK szekció
 
-1. **Mi a célja egy licenc adatfolyam használatával történő beállításának?**
-   - Lehetővé teszi a licencek közvetlen memóriából történő betöltését, ami korlátozott környezetekben hasznos.
+**Mi a célja egy licenc adatfolyam használatával történő beállításának?**  
+Lehetővé teszi a licencek közvetlen memóriából történő betöltését, ami korlátozott környezetekben hasznos.
 
-2. **Hogyan kezeljem a „fájl nem található” kivételeket az Aspose.PDF-ben?**
-   - Használat `FileNotFoundException` a helytelen elérési utakkal kapcsolatos hibák rögzítésére és naplózására.
+**Hogyan kezeljem a „fájl nem található” kivételeket az Aspose.PDF-ben?**  
+Használat `FileNotFoundException` a helytelen elérési utakkal kapcsolatos hibák rögzítésére és naplózására.
 
-3. **Használhatom az Aspose.PDF fájlt Java-ban licenc nélkül?**
-   - Igen, de tesztelési módban fog működni, korlátozott funkcionalitással.
+**Használhatom az Aspose.PDF fájlt Java-ban licenc nélkül?**  
+Igen, de tesztelési módban fog működni, korlátozott funkcionalitással.
 
-4. **Milyen előnyei vannak a streamek licencelésének?**
-   - A streamek rugalmasságot biztosítanak olyan környezetekben, ahol a közvetlen fájlhozzáférés nem megvalósítható.
+**Milyen előnyei vannak a streamek licencelésének?**  
+A streamek rugalmasságot biztosítanak olyan környezetekben, ahol a közvetlen fájlhozzáférés nem megvalósítható.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy PDF-fájlok kezelésekor?**
-   - Használjon hatékony memóriakezelési technikákat, és biztosítsa a megfelelő erőforrás-tisztítást.
+**Hogyan optimalizálhatom a teljesítményt nagy PDF-fájlok kezelésekor?**  
+Használjon hatékony memóriakezelési technikákat, és biztosítsa a megfelelő erőforrás-tisztítást.
 
 ## Erőforrás
 

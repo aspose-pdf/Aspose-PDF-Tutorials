@@ -196,20 +196,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u pagina-einden in tabellen kun
 
 ## FAQ-sectie (H2)
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Het is een uitgebreide bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, wijzigen en converteren met behulp van C#.
-   
-2. **Hoe kan ik grote datasets verwerken zonder tabellen te beschadigen?**
-   - Overweeg om gegevens over meerdere pagina's te verdelen of de tabelindeling aan te passen.
+**Wat is Aspose.PDF voor .NET?**  
+Het is een uitgebreide bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, wijzigen en converteren met behulp van C#.
 
-3. **Kan Aspose.PDF verschillende PDF-versies verwerken?**
-   - Ja, het ondersteunt een breed scala aan PDF-specificaties.
+**Hoe kan ik grote datasets verwerken zonder tabellen te beschadigen?**  
+Overweeg om gegevens over meerdere pagina's te verdelen of de tabelindeling aan te passen.
 
-4. **Wat als mijn tabellen ondanks de aanpassingen toch kapot gaan?**
-   - Controleer op verborgen opmaakproblemen en controleer de instellingen van de documentstructuur.
+**Kan Aspose.PDF verschillende PDF-versies verwerken?**  
+Ja, het ondersteunt een breed scala aan PDF-specificaties.
 
-5. **Is Aspose.PDF compatibel met .NET Core?**
-   - Absoluut, het is gebouwd ter ondersteuning van moderne .NET-toepassingen, waaronder .NET Core.
+**Wat als mijn tabellen ondanks de aanpassingen toch kapot gaan?**  
+Controleer op verborgen opmaakproblemen en controleer de instellingen van de documentstructuur.
+
+**Is Aspose.PDF compatibel met .NET Core?**  
+Absoluut, het is gebouwd ter ondersteuning van moderne .NET-toepassingen, waaronder .NET Core.
 
 ## Bronnen
 

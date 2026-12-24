@@ -142,16 +142,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của bạn và xem chúng có thể nâng cao chất lượng tệp PDF của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể áp dụng kiểu cho tất cả các trường cùng một lúc không?**
-   - Có, lặp lại qua các trường biểu mẫu bằng cách sử dụng `form.FormFields` và áp dụng các cài đặt riêng lẻ.
-2. **Tôi phải xử lý lỗi với Aspose.PDF như thế nào?**
-   - Sử dụng các khối try-catch xung quanh mã của bạn để bắt các ngoại lệ và ghi lại chúng để gỡ lỗi.
-3. **Có giới hạn số lượng tùy chỉnh không?**
-   - Mặc dù giới hạn thực tế phụ thuộc vào kích thước tệp và tài nguyên hệ thống, Aspose.PDF đủ mạnh mẽ để tùy chỉnh rộng rãi.
-4. **Tôi phải làm sao nếu cần hỗ trợ hoặc có thắc mắc cụ thể?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để đặt câu hỏi và chia sẻ kinh nghiệm của bạn.
-5. **Những tùy chỉnh này có thể được tự động hóa trong quá trình xử lý hàng loạt không?**
-   - Hoàn toàn đúng! Aspose.PDF hỗ trợ các thao tác hàng loạt, rất lý tưởng để xử lý nhiều tệp cùng lúc.
+
+**Tôi có thể áp dụng kiểu cho tất cả các trường cùng một lúc không?**  
+Có, lặp lại qua các trường biểu mẫu bằng cách sử dụng `form.FormFields` và áp dụng các cài đặt riêng lẻ.
+
+**Tôi phải xử lý lỗi với Aspose.PDF như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để bắt các ngoại lệ và ghi lại chúng để gỡ lỗi.
+
+**Có giới hạn số lượng tùy chỉnh không?**  
+Mặc dù giới hạn thực tế phụ thuộc vào kích thước tệp và tài nguyên hệ thống, Aspose.PDF đủ mạnh mẽ để tùy chỉnh rộng rãi.
+
+**Tôi phải làm sao nếu cần hỗ trợ hoặc có thắc mắc cụ thể?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để đặt câu hỏi và chia sẻ kinh nghiệm của bạn.
+
+**Những tùy chỉnh này có thể được tự động hóa trong quá trình xử lý hàng loạt không?**  
+Hoàn toàn đúng! Aspose.PDF hỗ trợ các thao tác hàng loạt, rất lý tưởng để xử lý nhiều tệp cùng lúc.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

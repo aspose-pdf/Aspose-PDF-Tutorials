@@ -124,16 +124,20 @@ Prêt à relever de nouveaux défis avec Aspose.PDF ? N'hésitez plus et testez
 
 ## Section FAQ
 
-1. **Comment gérer les PDF cryptés avec Aspose.PDF ?**
-   - Vous pouvez utiliser le `Document` méthodes intégrées de la classe pour décrypter et accéder aux PDF sécurisés.
-2. **Puis-je extraire des champs de formulaire à partir de fichiers PDF multipages ?**
-   - Oui, Aspose.PDF gère toutes les pages de manière uniforme, vous permettant de parcourir chaque champ quel que soit son emplacement sur la page.
-3. **Que faire si un champ n’a aucune valeur ?**
-   - Le `getValue()` la méthode renverra une chaîne vide ou null, alors gérez ces cas dans votre logique de code.
-4. **Comment installer Aspose.PDF sur un système Linux ?**
-   - Assurez-vous que Java est installé et suivez la même configuration de dépendances que pour les autres plates-formes utilisant Maven ou Gradle.
-5. **Quelles sont les alternatives à Aspose.PDF pour extraire des données PDF ?**
-   - D'autres bibliothèques comme Apache PDFBox et iText peuvent également effectuer des tâches similaires, bien qu'Aspose.PDF offre un ensemble robuste de fonctionnalités.
+**Comment gérer les PDF cryptés avec Aspose.PDF ?**  
+Vous pouvez utiliser le `Document` méthodes intégrées de la classe pour décrypter et accéder aux PDF sécurisés.
+
+**Puis-je extraire des champs de formulaire à partir de fichiers PDF multipages ?**  
+Oui, Aspose.PDF gère toutes les pages de manière uniforme, vous permettant de parcourir chaque champ quel que soit son emplacement sur la page.
+
+**Que faire si un champ n’a aucune valeur ?**  
+Le `getValue()` la méthode renverra une chaîne vide ou null, alors gérez ces cas dans votre logique de code.
+
+**Comment installer Aspose.PDF sur un système Linux ?**  
+Assurez-vous que Java est installé et suivez la même configuration de dépendances que pour les autres plates-formes utilisant Maven ou Gradle.
+
+**Quelles sont les alternatives à Aspose.PDF pour extraire des données PDF ?**  
+D'autres bibliothèques comme Apache PDFBox et iText peuvent également effectuer des tâches similaires, bien qu'Aspose.PDF offre un ensemble robuste de fonctionnalités.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

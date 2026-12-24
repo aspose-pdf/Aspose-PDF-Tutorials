@@ -138,16 +138,21 @@ Creare e formattare PDF con Aspose.PDF per Java è un modo potente per automatiz
 Sentiti libero di implementare queste tecniche nei tuoi progetti!
 
 ## Sezione FAQ
-1. **Qual è la differenza tra una licenza temporanea e una licenza acquistata?**
-   - Una licenza temporanea fornisce funzionalità complete senza restrizioni per la valutazione, mentre una licenza acquistata consente l'uso in produzione.
-2. **Posso aggiungere immagini al mio PDF utilizzando Aspose.PDF per Java?**
-   - Sì, Aspose.PDF supporta l'aggiunta di immagini tramite il suo `Image` classe.
-3. **Come posso gestire in modo efficiente documenti di grandi dimensioni con Aspose.PDF?**
-   - Ottimizza l'utilizzo della memoria caricando solo le parti necessarie e sfruttando pratiche efficienti di gestione dei dati.
-4. **È possibile unire più PDF in uno utilizzando Aspose.PDF?**
-   - Assolutamente, puoi usare il `PdfFileEditor` classe per unire documenti.
-5. **Posso personalizzare gli stili di testo nel mio documento PDF?**
-   - Sì, applica varie opzioni di stile del testo tramite `TextFragment` E `TextState` classi.
+
+**Qual è la differenza tra una licenza temporanea e una licenza acquistata?**  
+Una licenza temporanea fornisce funzionalità complete senza restrizioni per la valutazione, mentre una licenza acquistata consente l'uso in produzione.
+
+**Posso aggiungere immagini al mio PDF utilizzando Aspose.PDF per Java?**  
+Sì, Aspose.PDF supporta l'aggiunta di immagini tramite il suo `Image` classe.
+
+**Come posso gestire in modo efficiente documenti di grandi dimensioni con Aspose.PDF?**  
+Ottimizza l'utilizzo della memoria caricando solo le parti necessarie e sfruttando pratiche efficienti di gestione dei dati.
+
+**È possibile unire più PDF in uno utilizzando Aspose.PDF?**  
+Assolutamente, puoi usare il `PdfFileEditor` classe per unire documenti.
+
+**Posso personalizzare gli stili di testo nel mio documento PDF?**  
+Sì, applica varie opzioni di stile del testo tramite `TextFragment` E `TextState` classi.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -128,16 +128,21 @@ U beschikt nu over de kennis om afbeeldingen uit PDF-documenten te extraheren me
 We raden u aan om te experimenteren met de code en deze aan te passen aan uw specifieke behoeften. Bekijk gerust de andere functionaliteiten van Aspose.PDF voor uitgebreide PDF-beheeroplossingen.
 
 ## FAQ-sectie
-1. **Kan ik afbeeldingen uit wachtwoordbeveiligde PDF's halen?**
-   - Ja, maar u moet het wachtwoord opgeven wanneer u het document bindt met `PdfExtractor`.
-2. **Welke afbeeldingformaten kunnen worden geëxtraheerd?**
-   - Aspose.PDF ondersteunt extractie in verschillende formaten, zoals JPEG, PNG en BMP.
-3. **Hoe verwerk ik grote documenten efficiënt?**
-   - Maak gebruik van batchverwerking en houd het geheugengebruik nauwlettend in de gaten om soepele prestaties te garanderen.
-4. **Is het mogelijk om afbeeldingen alleen van specifieke pagina's te halen?**
-   - Ja, gebruik de `setStartPage` En `setEndPage` methoden voordat u aanroept `extractImage()`.
-5. **Kan deze methode in een cloudomgeving worden gebruikt?**
-   - Absoluut! Aspose.PDF voor Java is compatibel met cloudgebaseerde applicaties.
+
+**Kan ik afbeeldingen uit wachtwoordbeveiligde PDF's halen?**  
+Ja, maar u moet het wachtwoord opgeven wanneer u het document bindt met `PdfExtractor`.
+
+**Welke afbeeldingformaten kunnen worden geëxtraheerd?**  
+Aspose.PDF ondersteunt extractie in verschillende formaten, zoals JPEG, PNG en BMP.
+
+**Hoe verwerk ik grote documenten efficiënt?**  
+Maak gebruik van batchverwerking en houd het geheugengebruik nauwlettend in de gaten om soepele prestaties te garanderen.
+
+**Is het mogelijk om afbeeldingen alleen van specifieke pagina's te halen?**  
+Ja, gebruik de `setStartPage` En `setEndPage` methoden voordat u aanroept `extractImage()`.
+
+**Kan deze methode in een cloudomgeving worden gebruikt?**  
+Absoluut! Aspose.PDF voor Java is compatibel met cloudgebaseerde applicaties.
 
 ## Bronnen
 - [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/)

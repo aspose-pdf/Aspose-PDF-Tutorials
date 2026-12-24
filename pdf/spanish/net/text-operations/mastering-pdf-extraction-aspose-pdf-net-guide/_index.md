@@ -171,20 +171,21 @@ En esta guía, hemos explorado cómo cargar, analizar y extraer texto de archivo
 ## Sección de preguntas frecuentes
 
 ### Preguntas frecuentes
-1. **¿Cómo instalo Aspose.PDF en un proyecto .NET Core?**
-   - Utilice el `.NET CLI` dominio: `dotnet add package Aspose.PDF`.
 
-2. **¿Puedo extraer texto de archivos PDF protegidos con contraseña?**
-   - Sí, especifique la contraseña al cargar el documento utilizando `Document doc = new Document(dataDir, "password");`.
+**¿Cómo instalo Aspose.PDF en un proyecto .NET Core?**  
+Utilice el `.NET CLI` dominio: `dotnet add package Aspose.PDF`.
 
-3. **¿Cómo puedo manejar documentos grandes de manera eficiente?**
-   - Procese documentos en partes y administre el uso de la memoria con las mejores prácticas descritas anteriormente.
+**¿Puedo extraer texto de archivos PDF protegidos con contraseña?**  
+Sí, especifique la contraseña al cargar el documento utilizando `Document doc = new Document(dataDir, "password");`.
 
-4. **¿Aspose.PDF es compatible con .NET Framework y .NET Core?**
-   - Sí, admite varias versiones de .NET Framework, incluido .NET Core.
+**¿Cómo puedo manejar documentos grandes de manera eficiente?**  
+Procese documentos en partes y administre el uso de la memoria con las mejores prácticas descritas anteriormente.
 
-5. **¿Cuáles son algunos problemas comunes al extraer texto de archivos PDF?**
-   - Los problemas incluyen el reconocimiento de diseño incorrecto y el uso excesivo de memoria; estos pueden mitigarse habilitando el procesamiento de múltiples columnas y optimizando la configuración de rendimiento.
+**¿Aspose.PDF es compatible con .NET Framework y .NET Core?**  
+Sí, admite varias versiones de .NET Framework, incluido .NET Core.
+
+**¿Cuáles son algunos problemas comunes al extraer texto de archivos PDF?**  
+Los problemas incluyen el reconocimiento de diseño incorrecto y el uso excesivo de memoria; estos pueden mitigarse habilitando el procesamiento de múltiples columnas y optimizando la configuración de rendimiento.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

@@ -102,16 +102,22 @@ When optimizing PDFs, consider the following to ensure smooth performance:
 In this guide, you've learned how to efficiently shrink images within PDFs using Aspose.PDF for .NET. By following these steps, you can significantly reduce file sizes without compromising quality, making your documents faster to access and share.
 Next, explore more advanced features of the Aspose.PDF library to further enhance your document processing capabilities.
 ## FAQ Section
-1. **Can I use Aspose.PDF for free?**
-   - Yes, a temporary license is available for trial purposes [here](https://purchase.aspose.com/temporary-license/).
-2. **Does image compression affect quality?**
-   - Adjusting the `ImageQuality` parameter allows you to find a balance between size and clarity.
-3. **Is Aspose.PDF compatible with .NET Core?**
-   - Yes, it supports both .NET Framework and .NET Core versions 2.0 or higher.
-4. **Can I optimize PDFs in batch mode?**
-   - Absolutely! Use loops to process multiple files within your application logic.
-5. **Where can I find more resources on Aspose.PDF?**
-   - Visit the [official documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
+
+**Can I use Aspose.PDF for free?**  
+Yes, a temporary license is available for trial purposes [here](https://purchase.aspose.com/temporary-license/).
+
+**Does image compression affect quality?**  
+Adjusting the `ImageQuality` parameter allows you to find a balance between size and clarity.
+
+**Is Aspose.PDF compatible with .NET Core?**  
+Yes, it supports both .NET Framework and .NET Core versions 2.0 or higher.
+
+**Can I optimize PDFs in batch mode?**  
+Absolutely! Use loops to process multiple files within your application logic.
+
+**Where can I find more resources on Aspose.PDF?**  
+Visit the [official documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
+
 ## Resources
 - **Documentation**: Explore in-depth details at [Aspose Documentation](https://reference.aspose.com/pdf/net/).
 - **Download**: Get the latest version from [Releases](https://releases.aspose.com/pdf/net/).

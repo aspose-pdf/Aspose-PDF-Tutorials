@@ -144,20 +144,20 @@ Att skapa PDF-filer med anpassade sidmarginaler och ritning av linjer är kraftf
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett omfattande bibliotek som låter utvecklare skapa, modifiera och konvertera PDF-dokument i .NET-applikationer.
+**Vad är Aspose.PDF för .NET?**  
+Ett omfattande bibliotek som låter utvecklare skapa, modifiera och konvertera PDF-dokument i .NET-applikationer.
 
-2. **Kan jag ställa in olika marginaler för varje sida?**
-   - Ja, du kan anpassa `Margin` egenskaperna individuellt för varje sida i dokumentet.
+**Kan jag ställa in olika marginaler för varje sida?**  
+Ja, du kan anpassa `Margin` egenskaperna individuellt för varje sida i dokumentet.
 
-3. **Hur säkerställer jag att mina linjer syns mot en bakgrund?**
-   - Ställ in linjefärgen till en kontrasterande nyans med hjälp av `Color` egendomen tillhörande `Line` objekt.
+**Hur säkerställer jag att mina linjer syns mot en bakgrund?**  
+Ställ in linjefärgen till en kontrasterande nyans med hjälp av `Color` egendomen tillhörande `Line` objekt.
 
-4. **Är Aspose.PDF gratis att använda?**
-   - Du kan använda den med en tillfällig licens eller köpa en fullständig version för utökade funktioner och support.
+**Är Aspose.PDF gratis att använda?**  
+Du kan använda den med en tillfällig licens eller köpa en fullständig version för utökade funktioner och support.
 
-5. **Kan jag rita andra former förutom linjer?**
-   - Absolut, Aspose.PDF stöder olika former som rektanglar, ellipser och polygoner.
+**Kan jag rita andra former förutom linjer?**  
+Absolut, Aspose.PDF stöder olika former som rektanglar, ellipser och polygoner.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

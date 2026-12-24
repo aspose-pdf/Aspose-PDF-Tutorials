@@ -159,20 +159,20 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, indem Sie in die umfangreiche D
 
 ## FAQ-Bereich
 
-1. **Was ist Ionic.Zip?**
-   - Es handelt sich um eine .NET-Bibliothek zur Handhabung von ZIP-Archivierungsvorgängen, einschließlich Kennwortschutz.
+**Was ist Ionic.Zip?**  
+Es handelt sich um eine .NET-Bibliothek zur Handhabung von ZIP-Archivierungsvorgängen, einschließlich Kennwortschutz.
 
-2. **Kann ich mehrere Dateien gleichzeitig extrahieren?**
-   - Ja, iterieren Sie durch `zf.Entries` und wenden Sie für jede Datei eine ähnliche Extraktionslogik an.
+**Kann ich mehrere Dateien gleichzeitig extrahieren?**  
+Ja, iterieren Sie durch `zf.Entries` und wenden Sie für jede Datei eine ähnliche Extraktionslogik an.
 
-3. **Wie gehe ich mit falschen Passwörtern in meiner Anwendung um?**
-   - Implementieren Sie Fehlerabfang um die `ExtractWithPassword` Methode zum ordnungsgemäßen Verwalten von Ausnahmen.
+**Wie gehe ich mit falschen Passwörtern in meiner Anwendung um?**  
+Implementieren Sie Fehlerabfang um die `ExtractWithPassword` Methode zum ordnungsgemäßen Verwalten von Ausnahmen.
 
-4. **Gibt es eine Möglichkeit, die Leistung bei großen ZIP-Dateien zu verbessern?**
-   - Erwägen Sie, Archive in kleineren Blöcken zu verarbeiten oder asynchrone Methoden zu verwenden, um eine bessere Leistung zu erzielen.
+**Gibt es eine Möglichkeit, die Leistung bei großen ZIP-Dateien zu verbessern?**  
+Erwägen Sie, Archive in kleineren Blöcken zu verarbeiten oder asynchrone Methoden zu verwenden, um eine bessere Leistung zu erzielen.
 
-5. **Was sind die Best Practices für die Speicherverwaltung in .NET-Anwendungen?**
-   - Verwenden `using` Anweisungen, entsorgen Sie nicht verwaltete Ressourcen umgehend und nutzen Sie effiziente Datenstrukturen.
+**Was sind die Best Practices für die Speicherverwaltung in .NET-Anwendungen?**  
+Verwenden `using` Anweisungen, entsorgen Sie nicht verwaltete Ressourcen umgehend und nutzen Sie effiziente Datenstrukturen.
 
 ## Ressourcen
 

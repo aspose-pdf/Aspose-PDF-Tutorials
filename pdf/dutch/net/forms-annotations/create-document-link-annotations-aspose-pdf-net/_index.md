@@ -183,20 +183,20 @@ In deze tutorial hebben we uitgelegd hoe je documentlinkannotaties kunt maken en
 
 ## FAQ-sectie
 
-1. **Wat is een linkannotatie in PDF?**  
-   Met een koppelingannotatie kunnen gebruikers navigeren tussen secties binnen een PDF of naar externe documenten, waardoor de navigatie efficiënter wordt.
+**Wat is een linkannotatie in PDF?**  
+Met een koppelingannotatie kunnen gebruikers navigeren tussen secties binnen een PDF of naar externe documenten, waardoor de navigatie efficiënter wordt.
 
-2. **Kan ik de kleur van annotaties dynamisch wijzigen?**  
-   Ja, u kunt elke RGB-kleur instellen met `Color.FromRgb()` methode voor uw aantekeningen.
+**Kan ik de kleur van annotaties dynamisch wijzigen?**  
+Ja, u kunt elke RGB-kleur instellen met `Color.FromRgb()` methode voor uw aantekeningen.
 
-3. **Hoe ga ik om met meerdere pagina's met aantekeningen?**  
-   Herhaal elke pagina in de `Document.Pages` annotaties verzamelen en toepassen indien nodig.
+**Hoe ga ik om met meerdere pagina's met aantekeningen?**  
+Herhaal elke pagina in de `Document.Pages` annotaties verzamelen en toepassen indien nodig.
 
-4. **Wat moet ik doen als er fouten optreden tijdens het maken van de annotatie?**  
-   Zorg ervoor dat de paden juist zijn, controleer op null-verwijzingen en controleer of uw documentstructuur de beoogde wijzigingen ondersteunt.
+**Wat moet ik doen als er fouten optreden tijdens het maken van de annotatie?**  
+Zorg ervoor dat de paden juist zijn, controleer op null-verwijzingen en controleer of uw documentstructuur de beoogde wijzigingen ondersteunt.
 
-5. **Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**  
-   Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/pdf/net/) of hun ondersteuningsforum voor gedetailleerde handleidingen en community-hulp.
+**Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/pdf/net/) of hun ondersteuningsforum voor gedetailleerde handleidingen en community-hulp.
 
 ## Bronnen
 

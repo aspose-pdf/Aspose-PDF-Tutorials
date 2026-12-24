@@ -162,16 +162,21 @@ Anda kini telah mempelajari cara menggunakan Aspose.PDF untuk .NET guna memperba
 **Siap menghadapi tantangan ini? Cobalah terapkan teknik-teknik ini dan lihat bagaimana teknik-teknik ini dapat memperlancar proses pengelolaan PDF Anda!**
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang menyediakan fungsionalitas lengkap untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
-2. **Bisakah saya memperbarui anotasi tanpa mengubah tampilan dokumen asli?**
-   - Ya, Anda dapat memodifikasi properti anotasi secara selektif tanpa mengubah tampilan keseluruhan dokumen Anda.
-3. **Jenis anotasi apa yang dapat diperbarui menggunakan Aspose.PDF?**
-   - Berbagai jenis anotasi seperti FreeTextAnnotation dan HighlightAnnotation dapat dimanipulasi secara terprogram.
-4. **Apakah mungkin untuk menggunakan Aspose.PDF dalam aplikasi .NET lintas-platform?**
-   - Tentu saja! Aspose.PDF mendukung .NET Core, sehingga memungkinkan penggunaan di berbagai sistem operasi termasuk Windows, macOS, dan Linux.
-5. **Bagaimana cara menangani kesalahan saat memperbarui anotasi dengan Aspose.PDF?**
-   - Terapkan penanganan kesalahan dengan menangkap pengecualian selama pembaruan anotasi untuk memastikan perilaku aplikasi yang kuat.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang menyediakan fungsionalitas lengkap untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
+
+**Bisakah saya memperbarui anotasi tanpa mengubah tampilan dokumen asli?**  
+Ya, Anda dapat memodifikasi properti anotasi secara selektif tanpa mengubah tampilan keseluruhan dokumen Anda.
+
+**Jenis anotasi apa yang dapat diperbarui menggunakan Aspose.PDF?**  
+Berbagai jenis anotasi seperti FreeTextAnnotation dan HighlightAnnotation dapat dimanipulasi secara terprogram.
+
+**Apakah mungkin untuk menggunakan Aspose.PDF dalam aplikasi .NET lintas-platform?**  
+Tentu saja! Aspose.PDF mendukung .NET Core, sehingga memungkinkan penggunaan di berbagai sistem operasi termasuk Windows, macOS, dan Linux.
+
+**Bagaimana cara menangani kesalahan saat memperbarui anotasi dengan Aspose.PDF?**  
+Terapkan penanganan kesalahan dengan menangkap pengecualian selama pembaruan anotasi untuk memastikan perilaku aplikasi yang kuat.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

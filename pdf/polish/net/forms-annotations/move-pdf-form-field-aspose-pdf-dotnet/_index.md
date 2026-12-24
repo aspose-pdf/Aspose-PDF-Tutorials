@@ -132,16 +132,20 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z pełnym za
   
 ## Sekcja FAQ
 
-1. **Czy mogę przenieść wiele pól jednocześnie?**
-   - Tak, można iterować po zbiorze pól, aby dostosować ich położenie jednocześnie.
-2. **A co jeśli nowa pozycja będzie poza granicami strony?**
-   - Aby uniknąć problemów z układem, upewnij się, że współrzędne mieszczą się w wymiarach strony PDF.
-3. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Używać `Document.Decrypt()` przed wprowadzeniem zmian, pod warunkiem, że posiadasz uprawnienia dostępu.
-4. **Czy można to zrobić w przypadku plików PDF utworzonych w innym oprogramowaniu?**
-   - Tak, Aspose.PDF obsługuje szeroką gamę formatów PDF z różnych aplikacji.
-5. **Czy można przywrócić poprzednie pozycje pól?**
-   - Śledź oryginalne współrzędne lub zapisz wersje, aby w razie potrzeby przywrócić zmiany.
+**Czy mogę przenieść wiele pól jednocześnie?**  
+Tak, można iterować po zbiorze pól, aby dostosować ich położenie jednocześnie.
+
+**A co jeśli nowa pozycja będzie poza granicami strony?**  
+Aby uniknąć problemów z układem, upewnij się, że współrzędne mieszczą się w wymiarach strony PDF.
+
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Używać `Document.Decrypt()` przed wprowadzeniem zmian, pod warunkiem, że posiadasz uprawnienia dostępu.
+
+**Czy można to zrobić w przypadku plików PDF utworzonych w innym oprogramowaniu?**  
+Tak, Aspose.PDF obsługuje szeroką gamę formatów PDF z różnych aplikacji.
+
+**Czy można przywrócić poprzednie pozycje pól?**  
+Śledź oryginalne współrzędne lub zapisz wersje, aby w razie potrzeby przywrócić zmiany.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

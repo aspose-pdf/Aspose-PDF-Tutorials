@@ -206,20 +206,20 @@ Agora você domina a extração de texto e imagens de PDFs usando o Aspose.PDF p
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com PDFs protegidos por senha?**
-   - Defina o `Password` propriedade do `PdfExtractor` objeto antes da extração.
+**Como lidar com PDFs protegidos por senha?**  
+Defina o `Password` propriedade do `PdfExtractor` objeto antes da extração.
 
-2. **Posso extrair texto de PDFs criptografados?**
-   - Sim, forneça a senha correta para acessar o conteúdo.
+**Posso extrair texto de PDFs criptografados?**  
+Sim, forneça a senha correta para acessar o conteúdo.
 
-3. **Em quais formatos as imagens podem ser salvas?**
-   - Use diferentes formatos de imagem como PNG ou BMP alterando o parâmetro em `GetNextImage`.
+**Em quais formatos as imagens podem ser salvas?**  
+Use diferentes formatos de imagem como PNG ou BMP alterando o parâmetro em `GetNextImage`.
 
-4. **Como gerenciar arquivos grandes com eficiência?**
-   - Utilize fluxos e otimize PDFs antes do processamento.
+**Como gerenciar arquivos grandes com eficiência?**  
+Utilize fluxos e otimize PDFs antes do processamento.
 
-5. **O Aspose.PDF é compatível com todas as versões do .NET?**
-   - Sim, ele suporta uma ampla variedade de frameworks .NET.
+**O Aspose.PDF é compatível com todas as versões do .NET?**  
+Sim, ele suporta uma ampla variedade de frameworks .NET.
 
 ## Recursos
 

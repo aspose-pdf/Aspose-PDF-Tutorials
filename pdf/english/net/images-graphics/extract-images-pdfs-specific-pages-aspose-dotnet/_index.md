@@ -141,16 +141,21 @@ In this tutorial, you've learned how to extract images from specific pages in a 
 Feel free to reach out on community forums if you encounter any challenges or have questions. Happy coding!
 
 ## FAQ Section
-1. **How do I handle large PDF files?**
-   - Use memory management techniques and consider splitting tasks across multiple threads.
-2. **Can I extract images from all pages at once?**
-   - Yes, by adjusting the `StartPage` and `EndPage` properties to cover your desired range.
-3. **What formats can extracted images be saved in?**
-   - While the example saves as JPEG, Aspose.PDF supports various image formats like PNG and BMP.
-4. **Is there a free version of Aspose.PDF for .NET?**
-   - Yes, with limitations. You may need to purchase a license for full functionality.
-5. **How do I troubleshoot extraction issues?**
-   - Check error messages in your console or logs; ensure the PDF is not corrupted and that paths are correctly set.
+
+**How do I handle large PDF files?**  
+Use memory management techniques and consider splitting tasks across multiple threads.
+
+**Can I extract images from all pages at once?**  
+Yes, by adjusting the `StartPage` and `EndPage` properties to cover your desired range.
+
+**What formats can extracted images be saved in?**  
+While the example saves as JPEG, Aspose.PDF supports various image formats like PNG and BMP.
+
+**Is there a free version of Aspose.PDF for .NET?**  
+Yes, with limitations. You may need to purchase a license for full functionality.
+
+**How do I troubleshoot extraction issues?**  
+Check error messages in your console or logs; ensure the PDF is not corrupted and that paths are correctly set.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

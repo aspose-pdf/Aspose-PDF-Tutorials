@@ -156,20 +156,20 @@ Ready to try it out? Implement this solution in your next project and transform 
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?** 
-   A library for creating and manipulating PDF files programmatically using C#.
+**What is Aspose.PDF for .NET?**  
+A library for creating and manipulating PDF files programmatically using C#.
 
-2. **How do I add multiple images to a PDF?**
-   Loop through image files, adding each one to the XImage collection as demonstrated in this guide.
+**How do I add multiple images to a PDF?**  
+Loop through image files, adding each one to the XImage collection as demonstrated in this guide.
 
-3. **Can I use Aspose.PDF with ASP.NET applications?**
-   Yes, it can be integrated into web-based projects for server-side PDF generation.
+**Can I use Aspose.PDF with ASP.NET applications?**  
+Yes, it can be integrated into web-based projects for server-side PDF generation.
 
-4. **What are matrix transformations used for?**
-   They adjust image placement on a PDF page, allowing precise control over positioning and scaling.
+**What are matrix transformations used for?**  
+They adjust image placement on a PDF page, allowing precise control over positioning and scaling.
 
-5. **How do I handle large PDF files efficiently?**
-   Optimize images before inclusion, use memory management techniques like disposing streams after use, and leverage Aspose.PDF's performance features.
+**How do I handle large PDF files efficiently?**  
+Optimize images before inclusion, use memory management techniques like disposing streams after use, and leverage Aspose.PDF's performance features.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

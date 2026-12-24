@@ -151,13 +151,18 @@ Jelajahi fitur-fitur canggih seperti menggabungkan PDF atau menambahkan anotasi.
 Terapkan teknik ini dalam proyek dunia nyata dengan mengunduh Aspose.PDF untuk .NET hari ini dan rasakan peningkatan efisiensi dalam penanganan dokumen.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka untuk membuat, memanipulasi, dan mengonversi berkas PDF dalam aplikasi .NET.
-2. **Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**
-   - Gunakan metode yang hemat memori seperti `Dispose()` untuk melepaskan sumber daya setelah pemrosesan.
-3. **Bisakah regex digunakan untuk pola teks kompleks dalam PDF?**
-   - Ya, Aspose.PDF mendukung penggantian teks berbasis regex untuk struktur teks yang rumit.
-4. **Apa saja pilihan lisensi untuk Aspose.PDF?**
-   - Mulailah dengan uji coba gratis dan kemudian pilih lisensi sementara atau permanen berdasarkan kebutuhan Anda.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**
-   - Kunjungi [Dokumentasi Aspose.PDF](https://docs.aspose.com/pdf/net/) untuk panduan dan tutorial yang lengkap.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka untuk membuat, memanipulasi, dan mengonversi berkas PDF dalam aplikasi .NET.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**  
+Gunakan metode yang hemat memori seperti `Dispose()` untuk melepaskan sumber daya setelah pemrosesan.
+
+**Bisakah regex digunakan untuk pola teks kompleks dalam PDF?**  
+Ya, Aspose.PDF mendukung penggantian teks berbasis regex untuk struktur teks yang rumit.
+
+**Apa saja pilihan lisensi untuk Aspose.PDF?**  
+Mulailah dengan uji coba gratis dan kemudian pilih lisensi sementara atau permanen berdasarkan kebutuhan Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**  
+Kunjungi [Dokumentasi Aspose.PDF](https://docs.aspose.com/pdf/net/) untuk panduan dan tutorial yang lengkap.

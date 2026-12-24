@@ -179,20 +179,21 @@ In deze tutorial hebben we uitgelegd hoe je Aspose.PDF voor .NET kunt gebruiken 
 - Overweeg om Aspose.PDF te integreren in grotere workflows of toepassingen voor geautomatiseerde documentverwerking.
 
 ## FAQ-sectie
-1. **Hoe stel ik een proeflicentie in voor Aspose.PDF?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke licentie aan te vragen, waarmee u tijdens de evaluatieperiode volledige toegang krijgt tot alle functies.
 
-2. **Kan ik de paginagrootte dynamisch wijzigen in mijn applicatie?**
-   - Ja, u kunt voor elke pagina verschillende afmetingen instellen met behulp van `PageInfo.Width` En `PageInfo.Height`.
+**Hoe stel ik een proeflicentie in voor Aspose.PDF?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke licentie aan te vragen, waarmee u tijdens de evaluatieperiode volledige toegang krijgt tot alle functies.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het instellen van marges?**
-   - Zorg ervoor dat de marges niet meer dan de helft van de breedte of hoogte van uw pagina bedragen om te voorkomen dat de inhoud wordt afgesneden.
+**Kan ik de paginagrootte dynamisch wijzigen in mijn applicatie?**  
+Ja, u kunt voor elke pagina verschillende afmetingen instellen met behulp van `PageInfo.Width` En `PageInfo.Height`.
 
-4. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Gebruik streams voor lezen en schrijven en gooi objecten direct na gebruik weg om geheugen vrij te maken.
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van marges?**  
+Zorg ervoor dat de marges niet meer dan de helft van de breedte of hoogte van uw pagina bedragen om te voorkomen dat de inhoud wordt afgesneden.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**
-   - De [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) biedt uitgebreide codevoorbeelden en handleidingen.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Gebruik streams voor lezen en schrijven en gooi objecten direct na gebruik weg om geheugen vrij te maken.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**  
+De [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) biedt uitgebreide codevoorbeelden en handleidingen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF voor .NET-documentatie](https://reference.aspose.com/pdf/net/)

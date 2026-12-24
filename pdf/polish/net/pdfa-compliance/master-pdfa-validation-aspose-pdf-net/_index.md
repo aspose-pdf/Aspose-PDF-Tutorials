@@ -134,20 +134,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Zanurz się w [Dokumentacja Aspose.
 
 ## Sekcja FAQ
 
-1. **Czym jest PDF/A?**
-   - Portable Document Format for Archiving zapewnia długoterminową ochronę dokumentów elektronicznych.
+**Czym jest PDF/A?**  
+Portable Document Format for Archiving zapewnia długoterminową ochronę dokumentów elektronicznych.
 
-2. **Czy mogę sprawdzać poprawność plików w formacie innym niż PDF/A za pomocą Aspose.PDF?**
-   - Aspose.PDF koncentruje się na walidacji zgodności ze standardami PDF/A; inne formaty plików wymagają innych narzędzi lub bibliotek.
+**Czy mogę sprawdzać poprawność plików w formacie innym niż PDF/A za pomocą Aspose.PDF?**  
+Aspose.PDF koncentruje się na walidacji zgodności ze standardami PDF/A; inne formaty plików wymagają innych narzędzi lub bibliotek.
 
-3. **Jak radzić sobie z błędami walidacji?**
-   - Przeanalizuj wygenerowany raport XML pod kątem konkretnych problemów i odpowiednio dostosuj dokument, aby je rozwiązać.
+**Jak radzić sobie z błędami walidacji?**  
+Przeanalizuj wygenerowany raport XML pod kątem konkretnych problemów i odpowiednio dostosuj dokument, aby je rozwiązać.
 
-4. **Czy istnieje sposób na automatyzację walidacji PDF/A w trybie wsadowym?**
-   - Tak, twórz skrypty, które będą powtarzać wiele dokumentów, skutecznie automatyzując proces walidacji.
+**Czy istnieje sposób na automatyzację walidacji PDF/A w trybie wsadowym?**  
+Tak, twórz skrypty, które będą powtarzać wiele dokumentów, skutecznie automatyzując proces walidacji.
 
-5. **Jakie są różnice pomiędzy formatami PDF/A-1a i PDF/A-1b?**
-   - W przypadku standardu PDF/A-1a wymagane jest osadzenie wszystkich używanych czcionek, natomiast w przypadku standardu PDF/A-1b nie ma takiego wymogu, ale obsługiwane są funkcje zarządzania kolorami.
+**Jakie są różnice pomiędzy formatami PDF/A-1a i PDF/A-1b?**  
+W przypadku standardu PDF/A-1a wymagane jest osadzenie wszystkich używanych czcionek, natomiast w przypadku standardu PDF/A-1b nie ma takiego wymogu, ale obsługiwane są funkcje zarządzania kolorami.
 
 ## Zasoby
 

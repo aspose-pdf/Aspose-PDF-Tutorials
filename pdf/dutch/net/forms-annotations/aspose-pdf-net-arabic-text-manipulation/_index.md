@@ -148,20 +148,21 @@ Door deze tutorial te volgen, hebt u geleerd hoe u PDF-formulieren met Arabische
 Klaar om deze vaardigheden in de praktijk te brengen? Implementeer deze oplossing vandaag nog en ervaar de kracht van geautomatiseerde PDF-manipulatie!
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een robuuste bibliotheek voor het maken, bewerken en converteren van PDF-bestanden in .NET-toepassingen.
 
-2. **Hoe ga ik om met speciale tekens, zoals Arabische tekst, in PDF's?**
-   - Zorg ervoor dat uw applicatie Unicode gebruikt om een breed scala aan scripts te ondersteunen, waaronder Arabisch.
+**Wat is Aspose.PDF voor .NET?**  
+Een robuuste bibliotheek voor het maken, bewerken en converteren van PDF-bestanden in .NET-toepassingen.
 
-3. **Kan Aspose.PDF afbeeldingen in een PDF-document wijzigen?**
-   - Ja, het biedt naast formuliervelden ook methoden voor beeldmanipulatie.
+**Hoe ga ik om met speciale tekens, zoals Arabische tekst, in PDF's?**  
+Zorg ervoor dat uw applicatie Unicode gebruikt om een breed scala aan scripts te ondersteunen, waaronder Arabisch.
 
-4. **Is het mogelijk om meerdere PDF's samen te voegen met Aspose.PDF?**
-   - Absoluut, Aspose.PDF biedt efficiënte hulpmiddelen voor het naadloos samenvoegen van documenten.
+**Kan Aspose.PDF afbeeldingen in een PDF-document wijzigen?**  
+Ja, het biedt naast formuliervelden ook methoden voor beeldmanipulatie.
 
-5. **Welke platforms ondersteunt Aspose.PDF?**
-   - Het ondersteunt .NET Framework- en .NET Core-toepassingen in Windows-, Linux- en macOS-omgevingen.
+**Is het mogelijk om meerdere PDF's samen te voegen met Aspose.PDF?**  
+Absoluut, Aspose.PDF biedt efficiënte hulpmiddelen voor het naadloos samenvoegen van documenten.
+
+**Welke platforms ondersteunt Aspose.PDF?**  
+Het ondersteunt .NET Framework- en .NET Core-toepassingen in Windows-, Linux- en macOS-omgevingen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

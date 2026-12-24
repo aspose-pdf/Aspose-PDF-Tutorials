@@ -134,16 +134,21 @@ Bây giờ bạn đã biết cách cải thiện tài liệu PDF của mình b�
 Để khám phá thêm, hãy cân nhắc thử nghiệm với các thành phần tiêu đề khác nhau hoặc tích hợp các kỹ thuật này vào các ứng dụng lớn hơn. Nếu bạn có thắc mắc hoặc cần hỗ trợ, vui lòng liên hệ qua [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thêm nhiều hàng hơn vào bảng trong tiêu đề?**
-   - Chỉ cần sử dụng `tab1.Rows.Add()` và cấu hình từng hàng khi cần thiết.
-2. **Tôi có thể thay đổi kích thước phông chữ của văn bản ở tiêu đề không?**
-   - Có, sửa đổi `Font` tài sản dưới `DefaultCellTextState`.
-3. **Nếu hình ảnh của tôi không hiển thị đúng thì sao?**
-   - Đảm bảo đường dẫn chính xác và kiểm tra xem định dạng tệp có được Aspose.PDF hỗ trợ hay không.
-4. **Làm thế nào để xử lý nhiều cột trong một bảng tiêu đề?**
-   - Xác định độ rộng cột thích hợp bằng cách sử dụng `tab1.ColumnWidths` và quản lý khoảng cách giữa các ô với `ColSpan`.
-5. **Phương pháp này có thể áp dụng cho các tài liệu PDF hiện có không?**
-   - Có, bạn có thể tải một tài liệu hiện có bằng cách sử dụng `Aspose.Pdf.Document()` và sửa đổi tiêu đề của nó.
+
+**Làm thế nào để thêm nhiều hàng hơn vào bảng trong tiêu đề?**  
+Chỉ cần sử dụng `tab1.Rows.Add()` và cấu hình từng hàng khi cần thiết.
+
+**Tôi có thể thay đổi kích thước phông chữ của văn bản ở tiêu đề không?**  
+Có, sửa đổi `Font` tài sản dưới `DefaultCellTextState`.
+
+**Nếu hình ảnh của tôi không hiển thị đúng thì sao?**  
+Đảm bảo đường dẫn chính xác và kiểm tra xem định dạng tệp có được Aspose.PDF hỗ trợ hay không.
+
+**Làm thế nào để xử lý nhiều cột trong một bảng tiêu đề?**  
+Xác định độ rộng cột thích hợp bằng cách sử dụng `tab1.ColumnWidths` và quản lý khoảng cách giữa các ô với `ColSpan`.
+
+**Phương pháp này có thể áp dụng cho các tài liệu PDF hiện có không?**  
+Có, bạn có thể tải một tài liệu hiện có bằng cách sử dụng `Aspose.Pdf.Document()` và sửa đổi tiêu đề của nó.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

@@ -148,16 +148,21 @@ Gratulálunk! Megtanulta, hogyan automatizálhatja a szövegcserét PDF dokument
 Készen állsz arra, hogy PDF-manipulációs készségeidet a következő szintre emeld? Próbáld meg alkalmazni a ma tanultakat!
 
 ## GYIK szekció
-1. **Mi az a reguláris kifejezés, és miért használjuk PDF szövegcserében?**
-   - A reguláris kifejezések (regex) olyan minták, amelyek karakterláncokban lévő karakterkombinációk egyeztetésére szolgálnak. Rugalmas és hatékony szövegkeresést tesznek lehetővé a dokumentumokon belül.
-2. **Lecserélhetem a szöveget a dokumentum összes oldalán?**
-   - Igen, iterációval `pdfDocument.Pages` és az abszorbered felvitele minden oldalra.
-3. **Hogyan kezelhetem a több betűtípust vagy stílust tartalmazó PDF fájlokat?**
-   - Szükség szerint testreszabhatja az egyes töredékek szövegbeállításait a `TextState`.
-4. **Mi van, ha a reguláris kifejezésmintám nem egyezik semmivel a dokumentumban?**
-   - Győződjön meg arról, hogy a minta helyesen van definiálva, és megfelel a kívánt szövegnek. A hibakereső eszközök segíthetnek megjeleníteni az egyezések helyét.
-5. **Vannak-e korlátozások a szöveg Aspose.PDF for .NET fájllal történő lecserélésére?**
-   - Bár hatékonyak, bizonyos forgatókönyvek (például összetett elrendezések) további kezelést vagy módosításokat igényelhetnek.
+
+**Mi az a reguláris kifejezés, és miért használjuk PDF szövegcserében?**  
+A reguláris kifejezések (regex) olyan minták, amelyek karakterláncokban lévő karakterkombinációk egyeztetésére szolgálnak. Rugalmas és hatékony szövegkeresést tesznek lehetővé a dokumentumokon belül.
+
+**Lecserélhetem a szöveget a dokumentum összes oldalán?**  
+Igen, iterációval `pdfDocument.Pages` és az abszorbered felvitele minden oldalra.
+
+**Hogyan kezelhetem a több betűtípust vagy stílust tartalmazó PDF fájlokat?**  
+Szükség szerint testreszabhatja az egyes töredékek szövegbeállításait a `TextState`.
+
+**Mi van, ha a reguláris kifejezésmintám nem egyezik semmivel a dokumentumban?**  
+Győződjön meg arról, hogy a minta helyesen van definiálva, és megfelel a kívánt szövegnek. A hibakereső eszközök segíthetnek megjeleníteni az egyezések helyét.
+
+**Vannak-e korlátozások a szöveg Aspose.PDF for .NET fájllal történő lecserélésére?**  
+Bár hatékonyak, bizonyos forgatókönyvek (például összetett elrendezések) további kezelést vagy módosításokat igényelhetnek.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

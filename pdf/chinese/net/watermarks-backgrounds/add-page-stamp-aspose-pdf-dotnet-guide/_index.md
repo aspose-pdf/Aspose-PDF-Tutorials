@@ -128,16 +128,21 @@ license.SetLicense("path_to_your_license_file.lic");
 在本指南中，我们探讨了如何使用 Aspose.PDF for .NET 添加页面图章。按照以下步骤，您可以使用针对特定页面定制的自定义图章或水印来增强 PDF 文档的效果。您可以考虑进一步探索 Aspose.PDF 的其他功能，例如添加页眉和页脚或操作文档安全设置。
 
 ## 常见问题解答部分
-1. **Aspose.PDF for .NET 的主要用途是什么？**
-   - 它用于在 .NET 环境中创建、编辑和转换 PDF 文档。
-2. **如何确保我的印章正确显示在页面上？**
-   - 调整 `SetOrigin` 坐标来精确定位您的邮票。
-3. **我可以在文件的所有页面上盖章吗？**
-   - 是的，通过设置 `stamp。Pages = new int[] { 1, 2, 3, ... };`.
-4. **如果我的应用程序在处理 PDF 时运行缓慢，我该怎么办？**
-   - 检查资源管理并考虑对大批量操作进行异步处理。
-5. **我如何获得有关 Aspose.PDF 问题的帮助？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助。
+
+**Aspose.PDF for .NET 的主要用途是什么？**  
+它用于在 .NET 环境中创建、编辑和转换 PDF 文档。
+
+**如何确保我的印章正确显示在页面上？**  
+调整 `SetOrigin` 坐标来精确定位您的邮票。
+
+**我可以在文件的所有页面上盖章吗？**  
+是的，通过设置 `stamp。Pages = new int[] { 1, 2, 3, ... };`.
+
+**如果我的应用程序在处理 PDF 时运行缓慢，我该怎么办？**  
+检查资源管理并考虑对大批量操作进行异步处理。
+
+**我如何获得有关 Aspose.PDF 问题的帮助？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助。
 
 ## 资源
 - **文档**：深入了解 [Aspose PDF文档](https://reference.aspose.com/pdf/net/)

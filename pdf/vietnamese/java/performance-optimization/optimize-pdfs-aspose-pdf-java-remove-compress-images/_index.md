@@ -155,20 +155,20 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.PDF cho Jav
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tích hợp Aspose.PDF với các hệ thống khác?**
-   - Sử dụng API mở rộng của Aspose.PDF để tương tác với các tệp PDF theo chương trình trong kiến trúc hệ thống hiện tại của bạn.
+**Làm thế nào để tích hợp Aspose.PDF với các hệ thống khác?**  
+Sử dụng API mở rộng của Aspose.PDF để tương tác với các tệp PDF theo chương trình trong kiến trúc hệ thống hiện tại của bạn.
 
-2. **Tôi có thể tự động hóa các tác vụ tối ưu hóa PDF không?**
-   - Có, bạn có thể lập trình và lên lịch cho các tác vụ này bằng các tiện ích đồng thời của Java hoặc các công cụ lập lịch bên ngoài.
+**Tôi có thể tự động hóa các tác vụ tối ưu hóa PDF không?**  
+Có, bạn có thể lập trình và lên lịch cho các tác vụ này bằng các tiện ích đồng thời của Java hoặc các công cụ lập lịch bên ngoài.
 
-3. **Giấy phép dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử miễn phí có thể có giới hạn về kích thước tệp hoặc số lượng tài liệu được xử lý; hãy tham khảo tài liệu cấp phép của Aspose để biết chi tiết.
+**Giấy phép dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử miễn phí có thể có giới hạn về kích thước tệp hoặc số lượng tài liệu được xử lý; hãy tham khảo tài liệu cấp phép của Aspose để biết chi tiết.
 
-4. **Làm thế nào để xử lý các tệp PDF rất lớn bằng Aspose.PDF?**
-   - Hãy cân nhắc xử lý chúng theo từng phần, đặc biệt là khi xử lý các tác vụ tốn nhiều bộ nhớ như nén hình ảnh.
+**Làm thế nào để xử lý các tệp PDF rất lớn bằng Aspose.PDF?**  
+Hãy cân nhắc xử lý chúng theo từng phần, đặc biệt là khi xử lý các tác vụ tốn nhiều bộ nhớ như nén hình ảnh.
 
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.PDF ở đâu?**
-   - Khám phá [tài liệu chính thức](https://reference.aspose.com/pdf/java/) để biết danh sách đầy đủ các khả năng và ví dụ.
+**Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.PDF ở đâu?**  
+Khám phá [tài liệu chính thức](https://reference.aspose.com/pdf/java/) để biết danh sách đầy đủ các khả năng và ví dụ.
 
 ## Tài nguyên
 

@@ -152,20 +152,20 @@ Trong hướng dẫn này, bạn đã học cách trích xuất các trang cụ 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể trích xuất các trang không tuần tự bằng Aspose.PDF không?**
-   - Có, bạn có thể chỉ định nhiều phạm vi trang bằng một lệnh gọi duy nhất bằng cách sửa đổi `Extract` các tham số phương pháp cho phù hợp.
-   
-2. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Theo dõi mức sử dụng bộ nhớ và cân nhắc chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn để tối ưu hóa hiệu suất.
+**Tôi có thể trích xuất các trang không tuần tự bằng Aspose.PDF không?**  
+Có, bạn có thể chỉ định nhiều phạm vi trang bằng một lệnh gọi duy nhất bằng cách sửa đổi `Extract` các tham số phương pháp cho phù hợp.
 
-3. **Có hỗ trợ miễn phí nào dành cho người dùng Aspose.PDF không?**
-   - Có, bạn có thể truy cập vào diễn đàn cộng đồng và [trang hỗ trợ chính thức](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Theo dõi mức sử dụng bộ nhớ và cân nhắc chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn để tối ưu hóa hiệu suất.
 
-4. **Có một số giải pháp thay thế nào cho Aspose.PDF dành cho .NET không?**
-   - Hãy cân nhắc các thư viện như iTextSharp hoặc PDFsharp nếu bạn đang tìm kiếm các tùy chọn miễn phí hoặc mã nguồn mở, mặc dù chúng có thể không cung cấp tất cả các tính năng của Aspose.PDF.
+**Có hỗ trợ miễn phí nào dành cho người dùng Aspose.PDF không?**  
+Có, bạn có thể truy cập vào diễn đàn cộng đồng và [trang hỗ trợ chính thức](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
 
-5. **Tôi có thể trích xuất các trang từ tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Có, Aspose.PDF hỗ trợ trích xuất các trang từ tài liệu được mã hóa; chỉ cần đảm bảo bạn có đúng khóa giải mã hoặc mật khẩu.
+**Có một số giải pháp thay thế nào cho Aspose.PDF dành cho .NET không?**  
+Hãy cân nhắc các thư viện như iTextSharp hoặc PDFsharp nếu bạn đang tìm kiếm các tùy chọn miễn phí hoặc mã nguồn mở, mặc dù chúng có thể không cung cấp tất cả các tính năng của Aspose.PDF.
+
+**Tôi có thể trích xuất các trang từ tệp PDF được bảo vệ bằng mật khẩu không?**  
+Có, Aspose.PDF hỗ trợ trích xuất các trang từ tài liệu được mã hóa; chỉ cần đảm bảo bạn có đúng khóa giải mã hoặc mật khẩu.
 
 ## Tài nguyên
 

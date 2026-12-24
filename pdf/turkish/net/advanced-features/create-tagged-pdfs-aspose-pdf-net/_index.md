@@ -163,20 +163,21 @@ Aspose.PDF for .NET ile etiketli PDF'ler oluşturmak erişilebilirliği ve yapı
 Daha erişilebilir PDF'ler oluşturmaya başlamaya hazır mısınız? Çözümü bugün uygulayın!
 
 ## SSS Bölümü
-1. **Etiketli PDF nedir?**
-   Etiketli PDF, erişilebilirliği artıran yapı ve anlam sağlayan anlamsal etiketler içerir.
 
-2. **Aspose.PDF'de istisnaları nasıl ele alırım?**
-   İstisnaları etkili bir şekilde yönetmek için kodunuzun etrafında try-catch bloklarını kullanın.
+**Etiketli PDF nedir?**  
+Etiketli PDF, erişilebilirliği artıran yapı ve anlam sağlayan anlamsal etiketler içerir.
 
-3. **Aspose.PDF'yi ticari projelerde kullanabilir miyim?**
-   Evet, satın alınmış bir lisansla veya deneme amaçlı geçici bir lisans edinerek.
+**Aspose.PDF'de istisnaları nasıl ele alırım?**  
+İstisnaları etkili bir şekilde yönetmek için kodunuzun etrafında try-catch bloklarını kullanın.
 
-4. **Mevcut bir PDF'i düzenleyerek etiket eklemek mümkün müdür?**
-   Evet, Aspose.PDF kullanarak mevcut bir PDF'yi yükleyebilir ve etiketli içeriğini değiştirebilirsiniz.
+**Aspose.PDF'yi ticari projelerde kullanabilir miyim?**  
+Evet, satın alınmış bir lisansla veya deneme amaçlı geçici bir lisans edinerek.
 
-5. **Etiketli PDF'lerin bazı kullanım durumları nelerdir?**
-   Yayıncılıkta, hukuki dokümantasyonda ve erişilebilir belge formatları gerektiren her alanda yaygın olarak kullanılırlar.
+**Mevcut bir PDF'i düzenleyerek etiket eklemek mümkün müdür?**  
+Evet, Aspose.PDF kullanarak mevcut bir PDF'yi yükleyebilir ve etiketli içeriğini değiştirebilirsiniz.
+
+**Etiketli PDF'lerin bazı kullanım durumları nelerdir?**  
+Yayıncılıkta, hukuki dokümantasyonda ve erişilebilir belge formatları gerektiren her alanda yaygın olarak kullanılırlar.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

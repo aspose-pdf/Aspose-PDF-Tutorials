@@ -204,13 +204,17 @@ Az útmutató követésével elsajátíthatja a PDF-fájlokból a szövegrészek
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF Java-hoz?**
-   - Az Aspose.PDF for Java egy átfogó könyvtár PDF dokumentumok Java alkalmazásokon belüli létrehozásához, kezeléséhez és konvertálásához.
-2. **Ki tudok nyerni szöveget a beolvasott PDF-ekből?**
-   - Igen, az Aspose.PDF által biztosított OCR funkcióval a beolvasott dokumentumokból kinyerheti a szöveges tartalmat.
-3. **Hogyan kezelhetem az elforgatott szöveget a PDF-fájljaiban?**
-   - A `TextFragmentState` Az osztály információkat nyújt a szövegrészek forgatásáról, lehetővé téve azok megfelelő kezelését és beállítását.
-4. **Vannak-e költségei az Aspose.PDF Java-ban való használatának?**
-   - Ingyenes próbaverzió érhető el, de a teljes funkcionalitás eléréséhez érdemes megfontolni egy licenc megvásárlását vagy egy ideiglenes licenc beszerzését.
-5. **Hol találok további forrásokat és támogatást az Aspose.PDF-hez?**
-   - Látogassa meg a hivatalos [Aspose dokumentáció](https://docs.aspose.com/pdf/java/) és közösségi fórumokon további információkért és segítségért.
+**Mi az Aspose.PDF Java-hoz?**  
+Az Aspose.PDF for Java egy átfogó könyvtár PDF dokumentumok Java alkalmazásokon belüli létrehozásához, kezeléséhez és konvertálásához.
+
+**Ki tudok nyerni szöveget a beolvasott PDF-ekből?**  
+Igen, az Aspose.PDF által biztosított OCR funkcióval a beolvasott dokumentumokból kinyerheti a szöveges tartalmat.
+
+**Hogyan kezelhetem az elforgatott szöveget a PDF-fájljaiban?**  
+A `TextFragmentState` Az osztály információkat nyújt a szövegrészek forgatásáról, lehetővé téve azok megfelelő kezelését és beállítását.
+
+**Vannak-e költségei az Aspose.PDF Java-ban való használatának?**  
+Ingyenes próbaverzió érhető el, de a teljes funkcionalitás eléréséhez érdemes megfontolni egy licenc megvásárlását vagy egy ideiglenes licenc beszerzését.
+
+**Hol találok további forrásokat és támogatást az Aspose.PDF-hez?**  
+Látogassa meg a hivatalos [Aspose dokumentáció](https://docs.aspose.com/pdf/java/) és közösségi fórumokon további információkért és segítségért.

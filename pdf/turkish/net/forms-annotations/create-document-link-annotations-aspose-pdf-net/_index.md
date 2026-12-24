@@ -183,20 +183,20 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak belge bağlantı açıklamaların
 
 ## SSS Bölümü
 
-1. **PDF'de bağlantı açıklaması nedir?**  
-   Bağlantı açıklaması, kullanıcıların PDF içindeki bölümler arasında veya harici belgelerde gezinmesine olanak tanır ve gezinme verimliliğini artırır.
+**PDF'de bağlantı açıklaması nedir?**  
+Bağlantı açıklaması, kullanıcıların PDF içindeki bölümler arasında veya harici belgelerde gezinmesine olanak tanır ve gezinme verimliliğini artırır.
 
-2. **Açıklamaların rengini dinamik olarak değiştirebilir miyim?**  
-   Evet, herhangi bir RGB rengini kullanarak ayarlayabilirsiniz `Color.FromRgb()` Açıklamalarınız için bir yöntem.
+**Açıklamaların rengini dinamik olarak değiştirebilir miyim?**  
+Evet, herhangi bir RGB rengini kullanarak ayarlayabilirsiniz `Color.FromRgb()` Açıklamalarınız için bir yöntem.
 
-3. **Birden fazla sayfada açıklama varsa nasıl işlem yaparım?**  
-   Her sayfada yineleme yapın `Document.Pages` Gerektiğinde ek açıklamaları toplayın ve uygulayın.
+**Birden fazla sayfada açıklama varsa nasıl işlem yaparım?**  
+Her sayfada yineleme yapın `Document.Pages` Gerektiğinde ek açıklamaları toplayın ve uygulayın.
 
-4. **Açıklama oluşturma sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
-   Yolların doğru olduğundan emin olun, boş referansları kontrol edin ve belge yapınızın amaçlanan değişiklikleri desteklediğini doğrulayın.
+**Açıklama oluşturma sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
+Yolların doğru olduğundan emin olun, boş referansları kontrol edin ve belge yapınızın amaçlanan değişiklikleri desteklediğini doğrulayın.
 
-5. **Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
-   Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/pdf/net/) veya detaylı kılavuzlar ve topluluk yardımı için destek forumlarına göz atın.
+**Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/pdf/net/) veya detaylı kılavuzlar ve topluluk yardımı için destek forumlarına göz atın.
 
 ## Kaynaklar
 

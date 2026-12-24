@@ -161,20 +161,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie już dziś i usprawnij swó
 
 ## Sekcja FAQ
 
-1. **Jak poradzić sobie z ekstrakcją wielowątkową za pomocą Aspose.PDF?**
-   - Zapewnij bezpieczeństwo wątków, stosując operacje oparte na wystąpieniach dla każdego pliku PDF.
+**Jak poradzić sobie z ekstrakcją wielowątkową za pomocą Aspose.PDF?**  
+Zapewnij bezpieczeństwo wątków, stosując operacje oparte na wystąpieniach dla każdego pliku PDF.
 
-2. **Czy Aspose.PDF potrafi wyodrębnić tekst z plików PDF chronionych hasłem?**
-   - Tak, możesz najpierw odszyfrować dokument lub podać hasło podczas łączenia.
+**Czy Aspose.PDF potrafi wyodrębnić tekst z plików PDF chronionych hasłem?**  
+Tak, możesz najpierw odszyfrować dokument lub podać hasło podczas łączenia.
 
-3. **Jaki jest najlepszy sposób zarządzania dużymi plikami PDF za pomocą Aspose.PDF?**
-   - Do przetwarzania należy stosować metody strumieniowe i oszczędnie wykorzystujące pamięć.
+**Jaki jest najlepszy sposób zarządzania dużymi plikami PDF za pomocą Aspose.PDF?**  
+Do przetwarzania należy stosować metody strumieniowe i oszczędnie wykorzystujące pamięć.
 
-4. **Jak zintegrować Aspose.PDF z innymi systemami, np. bazami danych?**
-   - Wykorzystaj funkcje ekstrakcji danych, aby wypełniać pola bazy danych bezpośrednio z plików PDF.
+**Jak zintegrować Aspose.PDF z innymi systemami, np. bazami danych?**  
+Wykorzystaj funkcje ekstrakcji danych, aby wypełniać pola bazy danych bezpośrednio z plików PDF.
 
-5. **Czy liczba stron, z których mogę wyodrębnić tekst, jest ograniczona?**
-   - Chociaż nie ma konkretnych ograniczeń, należy wziąć pod uwagę wpływ na wydajność w przypadku bardzo dużych dokumentów.
+**Czy liczba stron, z których mogę wyodrębnić tekst, jest ograniczona?**  
+Chociaż nie ma konkretnych ograniczeń, należy wziąć pod uwagę wpływ na wydajność w przypadku bardzo dużych dokumentów.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF .NET Referencja](https://reference.aspose.com/pdf/net/)

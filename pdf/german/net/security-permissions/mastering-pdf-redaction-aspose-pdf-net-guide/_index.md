@@ -160,16 +160,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie PDF-Seiten mit Aspose.PDF .NET ef
 Zu den nächsten Schritten könnten die Automatisierung von Schwärzungsprozessen in größeren Systemen oder die Integration von PDF-Verarbeitungsfunktionen in Webanwendungen gehören.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF .NET?**
-   - Eine leistungsstarke Bibliothek zur Bearbeitung von PDF-Dokumenten in .NET-Anwendungen mit umfangreichen Funktionen, einschließlich Redaktion.
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.PDF?**
-   - Besuchen [Asposes Website](https://purchase.aspose.com/temporary-license/) um eine kostenlose temporäre Lizenz zu Evaluierungszwecken anzufordern.
-3. **Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet PDF-Bibliotheken für verschiedene Sprachen, darunter Java, C++ und mehr.
-4. **Welche Probleme treten häufig beim Redigieren von PDFs auf?**
-   - Zu den häufigsten Problemen zählen eine falsche Platzierung der Anmerkungen oder Farbabweichungen. Überprüfen Sie daher immer die Koordinaten und visuellen Einstellungen.
-5. **Wie optimiere ich die Leistung bei der Verarbeitung großer PDF-Dateien?**
-   - Implementieren Sie effiziente Speicherverwaltungsverfahren und ziehen Sie in Erwägung, Dokumente zur parallelen Verarbeitung in kleinere Abschnitte aufzuteilen.
+
+**Was ist Aspose.PDF .NET?**  
+Eine leistungsstarke Bibliothek zur Bearbeitung von PDF-Dokumenten in .NET-Anwendungen mit umfangreichen Funktionen, einschließlich Redaktion.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.PDF?**  
+Besuchen [Asposes Website](https://purchase.aspose.com/temporary-license/) um eine kostenlose temporäre Lizenz zu Evaluierungszwecken anzufordern.
+
+**Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet PDF-Bibliotheken für verschiedene Sprachen, darunter Java, C++ und mehr.
+
+**Welche Probleme treten häufig beim Redigieren von PDFs auf?**  
+Zu den häufigsten Problemen zählen eine falsche Platzierung der Anmerkungen oder Farbabweichungen. Überprüfen Sie daher immer die Koordinaten und visuellen Einstellungen.
+
+**Wie optimiere ich die Leistung bei der Verarbeitung großer PDF-Dateien?**  
+Implementieren Sie effiziente Speicherverwaltungsverfahren und ziehen Sie in Erwägung, Dokumente zur parallelen Verarbeitung in kleinere Abschnitte aufzuteilen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

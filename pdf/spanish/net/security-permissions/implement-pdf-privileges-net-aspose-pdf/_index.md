@@ -149,16 +149,20 @@ Siéntase libre de explorar más funciones ofrecidas por Aspose.PDF en el [docum
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si encuentro un error durante el cifrado?**
-   - Asegúrese de que las rutas de sus archivos sean correctas y que tenga permiso para leer/escribir archivos.
-2. **¿Puedo cambiar los privilegios después de cifrar un PDF?**
-   - Sí, vuelva a cifrar el documento con la nueva configuración de privilegios.
-3. **¿Cómo elijo el algoritmo de cifrado adecuado?**
-   - Por lo general, AES de 128 bits es suficiente para la mayoría de las necesidades, pero se deben considerar algoritmos más fuertes si se manejan datos altamente confidenciales.
-4. **¿Hay soporte para otros lenguajes de programación?**
-   - Aspose.PDF admite varios lenguajes, incluidos Java y C++.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF?**
-   - Comprueba el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) o foros comunitarios.
+**¿Qué pasa si encuentro un error durante el cifrado?**  
+Asegúrese de que las rutas de sus archivos sean correctas y que tenga permiso para leer/escribir archivos.
+
+**¿Puedo cambiar los privilegios después de cifrar un PDF?**  
+Sí, vuelva a cifrar el documento con la nueva configuración de privilegios.
+
+**¿Cómo elijo el algoritmo de cifrado adecuado?**  
+Por lo general, AES de 128 bits es suficiente para la mayoría de las necesidades, pero se deben considerar algoritmos más fuertes si se manejan datos altamente confidenciales.
+
+**¿Hay soporte para otros lenguajes de programación?**  
+Aspose.PDF admite varios lenguajes, incluidos Java y C++.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF?**  
+Comprueba el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) o foros comunitarios.
 
 ## Recursos
 - **Documentación**: Guías completas en [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/net/)

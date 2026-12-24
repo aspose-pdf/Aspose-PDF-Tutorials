@@ -135,20 +135,20 @@ Prêt à mettre cette solution en pratique ? Essayez-la dès aujourd'hui dans v
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Vous pouvez l'installer via NuGet en utilisant `dotnet add package Aspose.PDF` ou via le gestionnaire de paquets avec `Install-Package Aspose.PDF`.
+**Comment installer Aspose.PDF pour .NET ?**  
+Vous pouvez l'installer via NuGet en utilisant `dotnet add package Aspose.PDF` ou via le gestionnaire de paquets avec `Install-Package Aspose.PDF`.
 
-2. **Que faire si mon PDF n’est pas protégé par un mot de passe ?**
-   - Le code indiquera simplement qu'aucune protection par mot de passe n'existe et que vous pourrez continuer sans avoir besoin de vérifier les mots de passe.
+**Que faire si mon PDF n’est pas protégé par un mot de passe ?**  
+Le code indiquera simplement qu'aucune protection par mot de passe n'existe et que vous pourrez continuer sans avoir besoin de vérifier les mots de passe.
 
-3. **Puis-je l'utiliser pour traiter par lots plusieurs fichiers ?**
-   - Oui, modifiez le script pour parcourir un répertoire de fichiers et appliquez la même logique de vérification.
+**Puis-je l'utiliser pour traiter par lots plusieurs fichiers ?**  
+Oui, modifiez le script pour parcourir un répertoire de fichiers et appliquez la même logique de vérification.
 
-4. **Que se passe-t-il si un mot de passe incorrect est saisi ?**
-   - Un `InvalidPasswordException` sera intercepté, vous permettant de le gérer avec élégance dans votre application.
+**Que se passe-t-il si un mot de passe incorrect est saisi ?**  
+Un `InvalidPasswordException` sera intercepté, vous permettant de le gérer avec élégance dans votre application.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**
-   - Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) et explorez des fonctionnalités supplémentaires.
+**Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**  
+Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) et explorez des fonctionnalités supplémentaires.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

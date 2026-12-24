@@ -156,20 +156,20 @@ Implementeer deze oplossing vervolgens in een echt project om te zien hoe het uw
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een krachtige bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, bewerken en converteren in .NET-toepassingen.
+**Wat is Aspose.PDF voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, bewerken en converteren in .NET-toepassingen.
 
-2. **Hoe verplaats ik meerdere velden tegelijk?**
-   - Gebruik de `MoveField` Voer de methode iteratief uit voor elk veld dat u wilt verplaatsen.
+**Hoe verplaats ik meerdere velden tegelijk?**  
+Gebruik de `MoveField` Voer de methode iteratief uit voor elk veld dat u wilt verplaatsen.
 
-3. **Kan Aspose.PDF versleutelde PDF's verwerken?**
-   - Ja, maar u moet een wachtwoord opgeven om toegang te krijgen tot dergelijke documenten en om deze te kunnen wijzigen.
+**Kan Aspose.PDF versleutelde PDF's verwerken?**  
+Ja, maar u moet een wachtwoord opgeven om toegang te krijgen tot dergelijke documenten en om deze te kunnen wijzigen.
 
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.PDF?**
-   - Er is een gratis proefversie beschikbaar. Daarna kunt u, afhankelijk van uw behoeften, kiezen voor een tijdelijke of gekochte licentie.
+**Zijn er kosten verbonden aan het gebruik van Aspose.PDF?**  
+Er is een gratis proefversie beschikbaar. Daarna kunt u, afhankelijk van uw behoeften, kiezen voor een tijdelijke of gekochte licentie.
 
-5. **Welke platforms ondersteunt Aspose.PDF?**
-   - Het ondersteunt verschillende .NET-omgevingen, waaronder .NET Framework en .NET Core/5+.
+**Welke platforms ondersteunt Aspose.PDF?**  
+Het ondersteunt verschillende .NET-omgevingen, waaronder .NET Framework en .NET Core/5+.
 
 ## Bronnen
 

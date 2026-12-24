@@ -157,16 +157,21 @@ W tym samouczku nauczyłeś się, jak dodawać stemple i konfigurować właściw
 Kolejne kroki mogą obejmować zbadanie innych możliwości manipulowania dokumentami, takich jak scalanie, dzielenie i zabezpieczanie plików PDF.
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób obsługi dużych plików PDF za pomocą Aspose.PDF?**
-   - Stosuj efektywne praktyki zarządzania pamięcią i jeśli to możliwe, przetwarzaj dokumenty w partiach.
-2. **Czy mogę używać Aspose.PDF w projektach komercyjnych?**
-   - Tak, po uzyskaniu odpowiedniej licencji od Aspose.
-3. **Jak obracać znaczek pod różnymi kątami?**
-   - Użyj `Rotation` wyliczenie z opcjami takimi jak `on90`, `on180`, Lub `on270`.
-4. **Czy można dodawać znaczki na wielu stronach?**
-   - Oczywiście, utwórz i skonfiguruj dodatkowe `PdfPageStamp` obiekty dla każdej strony.
-5. **Co zrobić, jeśli podczas instalacji wystąpią błędy?**
-   - Upewnij się, że Twoje środowisko programistyczne jest zgodne z Aspose.PDF i sprawdź wymagania dotyczące konkretnej wersji w menedżerze pakietów NuGet.
+
+**Jaki jest najlepszy sposób obsługi dużych plików PDF za pomocą Aspose.PDF?**  
+Stosuj efektywne praktyki zarządzania pamięcią i jeśli to możliwe, przetwarzaj dokumenty w partiach.
+
+**Czy mogę używać Aspose.PDF w projektach komercyjnych?**  
+Tak, po uzyskaniu odpowiedniej licencji od Aspose.
+
+**Jak obracać znaczek pod różnymi kątami?**  
+Użyj `Rotation` wyliczenie z opcjami takimi jak `on90`, `on180`, Lub `on270`.
+
+**Czy można dodawać znaczki na wielu stronach?**  
+Oczywiście, utwórz i skonfiguruj dodatkowe `PdfPageStamp` obiekty dla każdej strony.
+
+**Co zrobić, jeśli podczas instalacji wystąpią błędy?**  
+Upewnij się, że Twoje środowisko programistyczne jest zgodne z Aspose.PDF i sprawdź wymagania dotyczące konkretnej wersji w menedżerze pakietów NuGet.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/).

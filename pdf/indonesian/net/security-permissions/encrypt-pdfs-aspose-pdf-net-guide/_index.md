@@ -158,16 +158,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengenkripsi file PDF menggunaka
 Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan fitur-fitur ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menetapkan tingkat izin khusus pada PDF yang dienkripsi?**
-   - Menggunakan `DocumentPrivilege` untuk menentukan tingkat akses yang berbeda, seperti mencetak atau memodifikasi konten.
-2. **Bisakah saya mengenkripsi beberapa PDF sekaligus?**
-   - Ya, Anda dapat mengulang direktori dan menerapkan proses enkripsi ke setiap berkas.
-3. **Bagaimana jika aplikasi saya mogok selama enkripsi?**
-   - Terapkan penanganan kesalahan untuk mengelola pengecualian dengan baik dan memastikan integritas data.
-4. **Apakah Aspose.PDF mendukung algoritma enkripsi lainnya?**
-   - Saat ini, ia mendukung enkripsi AES 256-bit untuk PDF di aplikasi .NET.
-5. **Bagaimana saya dapat menguji PDF terenkripsi tanpa menggunakan kata sandi?**
-   - Gunakan kata sandi pengguna atau pemilik sementara untuk memverifikasi bahwa izin dan akses konten berfungsi seperti yang diharapkan.
+
+**Bagaimana cara menetapkan tingkat izin khusus pada PDF yang dienkripsi?**  
+Menggunakan `DocumentPrivilege` untuk menentukan tingkat akses yang berbeda, seperti mencetak atau memodifikasi konten.
+
+**Bisakah saya mengenkripsi beberapa PDF sekaligus?**  
+Ya, Anda dapat mengulang direktori dan menerapkan proses enkripsi ke setiap berkas.
+
+**Bagaimana jika aplikasi saya mogok selama enkripsi?**  
+Terapkan penanganan kesalahan untuk mengelola pengecualian dengan baik dan memastikan integritas data.
+
+**Apakah Aspose.PDF mendukung algoritma enkripsi lainnya?**  
+Saat ini, ia mendukung enkripsi AES 256-bit untuk PDF di aplikasi .NET.
+
+**Bagaimana saya dapat menguji PDF terenkripsi tanpa menggunakan kata sandi?**  
+Gunakan kata sandi pengguna atau pemilik sementara untuk memverifikasi bahwa izin dan akses konten berfungsi seperti yang diharapkan.
 
 ## Sumber daya
 - **Dokumentasi**: Mengeksplorasi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -156,20 +156,20 @@ Ya domina la adición y búsqueda de texto oculto en archivos PDF con Aspose.PDF
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo asegurarme de que el texto siga siendo buscable cuando está oculto?**
-   - Establezca el `Invisible` propiedad de un `TextFragment`, pero manténgalo dentro de un `Paragraph`.
+**¿Cómo puedo asegurarme de que el texto siga siendo buscable cuando está oculto?**  
+Establezca el `Invisible` propiedad de un `TextFragment`, pero manténgalo dentro de un `Paragraph`.
 
-2. **¿Puedo ocultar páginas enteras en lugar de fragmentos de texto específicos?**
-   - Utilice configuraciones de visibilidad en los objetos de la página, pero tenga cuidado ya que esto afecta a todo el contenido.
+**¿Puedo ocultar páginas enteras en lugar de fragmentos de texto específicos?**  
+Utilice configuraciones de visibilidad en los objetos de la página, pero tenga cuidado ya que esto afecta a todo el contenido.
 
-3. **¿Cuáles son algunos errores comunes al utilizar TextFragmentAbsorber?**
-   - Asegúrese de que el documento esté cargado correctamente y que las rutas estén especificadas correctamente.
+**¿Cuáles son algunos errores comunes al utilizar TextFragmentAbsorber?**  
+Asegúrese de que el documento esté cargado correctamente y que las rutas estén especificadas correctamente.
 
-4. **¿Es posible alternar la invisibilidad dinámicamente?**
-   - Sí, puedes cambiar el `Invisible` propiedad en tiempo de ejecución en función de la lógica de su aplicación.
+**¿Es posible alternar la invisibilidad dinámicamente?**  
+Sí, puedes cambiar el `Invisible` propiedad en tiempo de ejecución en función de la lógica de su aplicación.
 
-5. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**
-   - Utilice flujos de trabajo para operaciones con archivos y optimice la memoria eliminando objetos rápidamente.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**  
+Utilice flujos de trabajo para operaciones con archivos y optimice la memoria eliminando objetos rápidamente.
 
 ## Recursos
 Para más información y soporte:

@@ -158,16 +158,20 @@ Vous maîtrisez désormais la configuration d'une licence de ressources intégr�
 
 ## Section FAQ
 
-1. **Que faire si mon fichier de licence n'est pas reconnu ?**
-   - Assurez-vous qu'il est correctement intégré et que les chemins sont précis.
-2. **Puis-je utiliser une licence d’essai pour la production ?**
-   - Non, achetez une licence commerciale pour une utilisation en production.
-3. **Comment résoudre les problèmes de licence ?**
-   - Vérifiez la cohérence de l'espace de noms de votre projet et assurez-vous que la ressource est définie sur « Ressource intégrée ».
-4. **Existe-t-il un support si je rencontre des problèmes ?**
-   - Oui, visitez les forums d'assistance d'Aspose ou contactez leur service client.
-5. **Puis-je intégrer plusieurs licences dans une seule application ?**
-   - Vous pouvez gérer différents fichiers de licence pour différents composants, mais généralement, un par composant suffit.
+**Que faire si mon fichier de licence n'est pas reconnu ?**  
+Assurez-vous qu'il est correctement intégré et que les chemins sont précis.
+
+**Puis-je utiliser une licence d’essai pour la production ?**  
+Non, achetez une licence commerciale pour une utilisation en production.
+
+**Comment résoudre les problèmes de licence ?**  
+Vérifiez la cohérence de l'espace de noms de votre projet et assurez-vous que la ressource est définie sur « Ressource intégrée ».
+
+**Existe-t-il un support si je rencontre des problèmes ?**  
+Oui, visitez les forums d'assistance d'Aspose ou contactez leur service client.
+
+**Puis-je intégrer plusieurs licences dans une seule application ?**  
+Vous pouvez gérer différents fichiers de licence pour différents composants, mais généralement, un par composant suffit.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

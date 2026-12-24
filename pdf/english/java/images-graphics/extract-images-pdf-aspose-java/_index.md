@@ -133,16 +133,21 @@ You now have the knowledge to extract images from PDF documents using Aspose.PDF
 We encourage you to experiment with the code and adapt it to your specific needs. Feel free to explore other functionalities offered by Aspose.PDF for comprehensive PDF management solutions.
 
 ## FAQ Section
-1. **Can I extract images from password-protected PDFs?**
-   - Yes, but you'll need to provide the password when binding the document using `PdfExtractor`.
-2. **What image formats can be extracted?**
-   - Aspose.PDF supports extraction in various formats like JPEG, PNG, BMP.
-3. **How do I handle large documents efficiently?**
-   - Use batch processing and monitor memory usage closely to ensure smooth performance.
-4. **Is it possible to extract images from specific pages only?**
-   - Yes, use the `setStartPage` and `setEndPage` methods before calling `extractImage()`.
-5. **Can this method be used in a cloud environment?**
-   - Absolutely! Aspose.PDF for Java is compatible with cloud-based applications.
+
+**Can I extract images from password-protected PDFs?**  
+Yes, but you'll need to provide the password when binding the document using `PdfExtractor`.
+
+**What image formats can be extracted?**  
+Aspose.PDF supports extraction in various formats like JPEG, PNG, BMP.
+
+**How do I handle large documents efficiently?**  
+Use batch processing and monitor memory usage closely to ensure smooth performance.
+
+**Is it possible to extract images from specific pages only?**  
+Yes, use the `setStartPage` and `setEndPage` methods before calling `extractImage()`.
+
+**Can this method be used in a cloud environment?**  
+Absolutely! Aspose.PDF for Java is compatible with cloud-based applications.
 
 ## Resources
 - [Aspose PDF Documentation](https://reference.aspose.com/pdf/java/)

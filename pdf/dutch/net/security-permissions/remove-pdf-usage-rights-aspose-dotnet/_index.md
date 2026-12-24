@@ -131,20 +131,20 @@ Klaar om verder te gaan? Experimenteer met andere functionaliteiten en integreer
 
 ## FAQ-sectie
 
-1. **Wat zijn gebruiksrechten in een PDF?**
-   - Gebruiksrechten bepalen hoe een document kan worden geopend en gebruikt. Ze beperken acties zoals afdrukken of bewerken.
+**Wat zijn gebruiksrechten in een PDF?**  
+Gebruiksrechten bepalen hoe een document kan worden geopend en gebruikt. Ze beperken acties zoals afdrukken of bewerken.
 
-2. **Kan ik met Aspose.PDF alle soorten beperkingen uit een PDF verwijderen?**
-   - Ja, met Aspose.PDF kunt u verschillende beperkingen wijzigen, waaronder gebruiksrechten.
+**Kan ik met Aspose.PDF alle soorten beperkingen uit een PDF verwijderen?**  
+Ja, met Aspose.PDF kunt u verschillende beperkingen wijzigen, waaronder gebruiksrechten.
 
-3. **Is het mogelijk om gebruiksrechten opnieuw toe te passen na verwijdering?**
-   - Hoewel de nadruk hier ligt op het verwijderen van rechten, ondersteunt Aspose.PDF ook het toepassen van nieuwe beperkingen indien nodig.
+**Is het mogelijk om gebruiksrechten opnieuw toe te passen na verwijdering?**  
+Hoewel de nadruk hier ligt op het verwijderen van rechten, ondersteunt Aspose.PDF ook het toepassen van nieuwe beperkingen indien nodig.
 
-4. **Hoe verwerkt Aspose.PDF versleutelde PDF's?**
-   - Aspose.PDF kan versleutelde documenten decoderen en wijzigen, mits u over de benodigde machtigingen of wachtwoorden beschikt.
+**Hoe verwerkt Aspose.PDF versleutelde PDF's?**  
+Aspose.PDF kan versleutelde documenten decoderen en wijzigen, mits u over de benodigde machtigingen of wachtwoorden beschikt.
 
-5. **Kan ik Aspose.PDF gebruiken met cloudapplicaties?**
-   - Ja, Aspose biedt cloudoplossingen die integreren met hun .NET-bibliotheken voor bredere applicatieondersteuning.
+**Kan ik Aspose.PDF gebruiken met cloudapplicaties?**  
+Ja, Aspose biedt cloudoplossingen die integreren met hun .NET-bibliotheken voor bredere applicatieondersteuning.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

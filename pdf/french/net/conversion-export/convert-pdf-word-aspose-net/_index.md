@@ -163,16 +163,21 @@ Ce tutoriel vous guide pas à pas pour convertir des fichiers PDF aux formats DO
 Pour une exploration plus approfondie, envisagez d'approfondir les capacités d'Aspose.PDF et d'intégrer ces fonctionnalités à d'autres applications ou services que vous pourriez utiliser.
 
 ## Section FAQ
-1. **Quels sont les principaux avantages de l’utilisation d’Aspose.PDF pour .NET ?**
-   - Il offre une large gamme d'options de manipulation PDF, y compris la conversion en plusieurs formats.
-2. **Puis-je convertir des fichiers PDF protégés par mot de passe à l'aide d'Aspose.PDF ?**
-   - Oui, à condition que vous disposiez des autorisations et des mots de passe nécessaires.
-3. **Comment gérer les fichiers volumineux lors de la conversion ?**
-   - Utilisez des techniques de traitement par lots ou de gestion de la mémoire pour optimiser les performances.
-4. **Existe-t-il un support pour la conversion d'images d'un PDF en DOCX ?**
-   - Oui, Aspose.PDF maintient l’intégrité de l’image lors des conversions.
-5. **Que faire si mon fichier DOC/DOCX converti ne conserve pas le formatage ?**
-   - Ajuster le `DocSaveOptions` paramètres pour mieux correspondre à la mise en page de votre document source.
+
+**Quels sont les principaux avantages de l’utilisation d’Aspose.PDF pour .NET ?**  
+Il offre une large gamme d'options de manipulation PDF, y compris la conversion en plusieurs formats.
+
+**Puis-je convertir des fichiers PDF protégés par mot de passe à l'aide d'Aspose.PDF ?**  
+Oui, à condition que vous disposiez des autorisations et des mots de passe nécessaires.
+
+**Comment gérer les fichiers volumineux lors de la conversion ?**  
+Utilisez des techniques de traitement par lots ou de gestion de la mémoire pour optimiser les performances.
+
+**Existe-t-il un support pour la conversion d'images d'un PDF en DOCX ?**  
+Oui, Aspose.PDF maintient l’intégrité de l’image lors des conversions.
+
+**Que faire si mon fichier DOC/DOCX converti ne conserve pas le formatage ?**  
+Ajuster le `DocSaveOptions` paramètres pour mieux correspondre à la mise en page de votre document source.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

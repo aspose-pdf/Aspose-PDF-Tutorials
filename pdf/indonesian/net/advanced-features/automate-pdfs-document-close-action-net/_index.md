@@ -113,16 +113,21 @@ Anda telah menguasai penambahan tindakan penutupan dokumen menggunakan Aspose.PD
 Langkah selanjutnya termasuk mengeksplorasi fitur interaktif lain yang ditawarkan oleh Aspose.PDF atau mengintegrasikan fungsi ini ke dalam sistem yang lebih besar untuk meningkatkan kemampuan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara memastikan modifikasi PDF saya disimpan?**
-   - Selalu hubungi `Save` metode setelah membuat perubahan untuk menerapkannya secara permanen.
-2. **Bagaimana jika JavaScript tidak dijalankan saat dokumen ditutup?**
-   - Verifikasi bahwa JavaScript diaktifkan pada penampil dan periksa sintaksis untuk menemukan kesalahan.
-3. **Bisakah fitur ini digunakan dengan pustaka Aspose lainnya?**
-   - Ya, ini terintegrasi dengan baik dengan rangkaian alat manipulasi PDF Aspose.
-4. **Apakah mungkin untuk menambahkan tindakan lain selain menutup dokumen?**
-   - Tentu saja! Jelajahi `PdfAction` jenis seperti membuka tautan atau memicu navigasi halaman.
-5. **Apa praktik terbaik untuk mengelola PDF dalam aplikasi .NET?**
-   - Gunakan fitur caching dan manajemen memori Aspose.PDF, dan selalu perbarui pustaka Anda.
+
+**Bagaimana cara memastikan modifikasi PDF saya disimpan?**  
+Selalu hubungi `Save` metode setelah membuat perubahan untuk menerapkannya secara permanen.
+
+**Bagaimana jika JavaScript tidak dijalankan saat dokumen ditutup?**  
+Verifikasi bahwa JavaScript diaktifkan pada penampil dan periksa sintaksis untuk menemukan kesalahan.
+
+**Bisakah fitur ini digunakan dengan pustaka Aspose lainnya?**  
+Ya, ini terintegrasi dengan baik dengan rangkaian alat manipulasi PDF Aspose.
+
+**Apakah mungkin untuk menambahkan tindakan lain selain menutup dokumen?**  
+Tentu saja! Jelajahi `PdfAction` jenis seperti membuka tautan atau memicu navigasi halaman.
+
+**Apa praktik terbaik untuk mengelola PDF dalam aplikasi .NET?**  
+Gunakan fitur caching dan manajemen memori Aspose.PDF, dan selalu perbarui pustaka Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

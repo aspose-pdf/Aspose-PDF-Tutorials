@@ -124,20 +124,20 @@ Klaar om geavanceerdere PDF-bewerkingen uit te voeren? Overweeg om je verder te 
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat mijn geëxtraheerde pagina's van hoge kwaliteit zijn?**
-   - Gebruik de ingebouwde instellingen van Aspose.PDF om de kwaliteit van afbeeldingen en tekst te behouden tijdens het extraheren.
+**Hoe zorg ik ervoor dat mijn geëxtraheerde pagina's van hoge kwaliteit zijn?**  
+Gebruik de ingebouwde instellingen van Aspose.PDF om de kwaliteit van afbeeldingen en tekst te behouden tijdens het extraheren.
 
-2. **Kan ik meerdere pagina's tegelijk extraheren?**
-   - Ja, door de luslogica in uw codefragment aan te passen.
+**Kan ik meerdere pagina's tegelijk extraheren?**  
+Ja, door de luslogica in uw codefragment aan te passen.
 
-3. **Is er een limiet aan de grootte van het PDF-bestand dat ik wil extraheren?**
-   - Hoewel er geen strikte limieten bestaan, kunnen de prestaties bij zeer grote bestanden variëren.
+**Is er een limiet aan de grootte van het PDF-bestand dat ik wil extraheren?**  
+Hoewel er geen strikte limieten bestaan, kunnen de prestaties bij zeer grote bestanden variëren.
 
-4. **Hoe ga ik om met versleutelde PDF's?**
-   - Gebruik de ontsleutelingsmethoden van Aspose.PDF om toegang te krijgen tot beveiligde pagina's voordat u deze extraheert.
+**Hoe ga ik om met versleutelde PDF's?**  
+Gebruik de ontsleutelingsmethoden van Aspose.PDF om toegang te krijgen tot beveiligde pagina's voordat u deze extraheert.
 
-5. **Wat als het paginanummer de documentlengte overschrijdt?**
-   - Implementeer foutverwerking om uitzonderingen die buiten het indexbereik vallen, op een elegante manier te detecteren en te beheren.
+**Wat als het paginanummer de documentlengte overschrijdt?**  
+Implementeer foutverwerking om uitzonderingen die buiten het indexbereik vallen, op een elegante manier te detecteren en te beheren.
 
 Wanneer u deze aspecten begrijpt, kunt u uw PDF-bewerkingsmogelijkheden met vertrouwen verder verbeteren.
 

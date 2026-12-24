@@ -141,16 +141,21 @@ PDF'leri açmak ve pencere özelliklerini yönetmek için Aspose.PDF for .NET'te
 Daha detaylı araştırma için bu özellikleri diğer sistemlerle entegre etmeyi veya Aspose.PDF'nin ek işlevlerini denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'in temel amacı nedir?**
-   - .NET uygulamalarında PDF oluşturmayı, düzenlemeyi ve yönetimini basitleştirir.
-2. **Aspose.PDF'yi projem için nasıl kurarım?**
-   - Kurulum bölümünde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
-3. **Aspose.PDF'yi ASP.NET uygulamalarıyla kullanabilir miyim?**
-   - Evet, hem .NET Framework hem de .NET Core/5+ projeleriyle sorunsuz bir şekilde çalışır.
-4. **Deneme sürümünü kullanırken sınırlamalarla karşılaşırsam ne olur?**
-   - Değerlendirme süreniz boyunca tüm işlevlerden yararlanabilmeniz için geçici bir lisans talep edin.
-5. **Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/pdf/net/) ve daha fazla öğrenme kaynağını keşfedin.
+
+**Aspose.PDF for .NET'in temel amacı nedir?**  
+.NET uygulamalarında PDF oluşturmayı, düzenlemeyi ve yönetimini basitleştirir.
+
+**Aspose.PDF'yi projem için nasıl kurarım?**  
+Kurulum bölümünde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+
+**Aspose.PDF'yi ASP.NET uygulamalarıyla kullanabilir miyim?**  
+Evet, hem .NET Framework hem de .NET Core/5+ projeleriyle sorunsuz bir şekilde çalışır.
+
+**Deneme sürümünü kullanırken sınırlamalarla karşılaşırsam ne olur?**  
+Değerlendirme süreniz boyunca tüm işlevlerden yararlanabilmeniz için geçici bir lisans talep edin.
+
+**Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/pdf/net/) ve daha fazla öğrenme kaynağını keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/).

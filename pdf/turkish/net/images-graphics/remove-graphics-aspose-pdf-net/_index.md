@@ -129,16 +129,21 @@ Bu kılavuzda, Aspose.PDF for .NET kullanarak PDF'lerden grafiklerin nasıl kald
 **Harekete Geçme Çağrısı:** Belge işleme sürecini nasıl geliştirdiğini görmek için bu çözümü bugün projelerinize uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Herhangi bir PDF'den grafikleri kaldırabilir miyim?**
-   - Evet, belge erişilebilir olduğu ve şifrelenmediği sürece.
-2. **Grafikleri kaldırdıktan sonra belgemin boyutu küçülmezse ne olur?**
-   - Dosya boyutuna hala katkıda bulunabilecek diğer unsurları kontrol edin.
-3. **Çok sayfalı belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   - Uygun durumlarda toplu işlemeyi veya çoklu iş parçacığı kullanmayı düşünün.
-4. **Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**
-   - Evet, PDF dizinleri arasında döngü oluşturacak ve kaldırma mantığını uygulayacak bir betik oluşturun.
-5. **Daha karmaşık örnekleri nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) Gelişmiş senaryolar ve kod örnekleri için.
+
+**Herhangi bir PDF'den grafikleri kaldırabilir miyim?**  
+Evet, belge erişilebilir olduğu ve şifrelenmediği sürece.
+
+**Grafikleri kaldırdıktan sonra belgemin boyutu küçülmezse ne olur?**  
+Dosya boyutuna hala katkıda bulunabilecek diğer unsurları kontrol edin.
+
+**Çok sayfalı belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Uygun durumlarda toplu işlemeyi veya çoklu iş parçacığı kullanmayı düşünün.
+
+**Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**  
+Evet, PDF dizinleri arasında döngü oluşturacak ve kaldırma mantığını uygulayacak bir betik oluşturun.
+
+**Daha karmaşık örnekleri nerede bulabilirim?**  
+Ziyaret etmek [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) Gelişmiş senaryolar ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF Hakkında Daha Fazla Bilgi Edinin](https://reference.aspose.com/pdf/net/)

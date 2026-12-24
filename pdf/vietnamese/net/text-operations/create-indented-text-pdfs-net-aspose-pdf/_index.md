@@ -147,20 +147,20 @@ Bây giờ bạn đã biết cách tạo PDF với các dòng văn bản thụt 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF là gì?**
-   - Một thư viện cho phép các nhà phát triển .NET tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong ứng dụng của họ.
-   
-2. **Làm thế nào để xử lý dữ liệu văn bản lớn một cách hiệu quả với Aspose.PDF?**
-   - Hãy cân nhắc việc chia nhỏ nội dung thành các phần dễ quản lý hoặc sử dụng phương pháp phát trực tuyến để xử lý.
+**Aspose.PDF là gì?**  
+Một thư viện cho phép các nhà phát triển .NET tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong ứng dụng của họ.
 
-3. **Tôi có thể sử dụng phương pháp này để tạo hóa đơn tự động không?**
-   - Có, nó hoàn hảo để tạo hóa đơn có cấu trúc và dễ đọc.
+**Làm thế nào để xử lý dữ liệu văn bản lớn một cách hiệu quả với Aspose.PDF?**  
+Hãy cân nhắc việc chia nhỏ nội dung thành các phần dễ quản lý hoặc sử dụng phương pháp phát trực tuyến để xử lý.
 
-4. **Thực hành tốt nhất để quản lý bộ nhớ trong .NET với Aspose.PDF là gì?**
-   - Đảm bảo xử lý đúng cách các đối tượng sử dụng `using` tuyên bố hoặc phương pháp xử lý thủ công.
+**Tôi có thể sử dụng phương pháp này để tạo hóa đơn tự động không?**  
+Có, nó hoàn hảo để tạo hóa đơn có cấu trúc và dễ đọc.
 
-5. **Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.PDF ở đâu?**
-   - Thăm nom [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Thực hành tốt nhất để quản lý bộ nhớ trong .NET với Aspose.PDF là gì?**  
+Đảm bảo xử lý đúng cách các đối tượng sử dụng `using` tuyên bố hoặc phương pháp xử lý thủ công.
+
+**Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.PDF ở đâu?**  
+Thăm nom [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 

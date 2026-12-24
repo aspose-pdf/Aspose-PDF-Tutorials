@@ -126,16 +126,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET Text aus Stempelanmerkun
 Entdecken Sie weitere Funktionen von Aspose.PDF, wie Wasserzeichen oder Formularausfüllen, um Ihre PDF-Bearbeitungsmöglichkeiten zu verbessern. Bereit für die Praxis? Testen Sie die Implementierung der Lösung noch heute in einem realen Szenario!
 
 ## FAQ-Bereich
-1. **Kann ich mit Aspose.PDF Text aus jedem Anmerkungstyp extrahieren?**
-   - Ja, Sie können Text aus verschiedenen Anmerkungstypen extrahieren, indem Sie auf ihre spezifischen Eigenschaften und Erscheinungsformen zugreifen.
-2. **Welche Probleme treten häufig beim Extrahieren von Text auf?**
-   - Häufige Probleme sind eine falsche Indizierung der Anmerkungen oder eine fehlerhafte Initialisierung der `TextAbsorber`.
-3. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Verwenden Sie speichereffiziente Techniken, z. B. das sofortige Entsorgen von Objekten und die Verarbeitung von Dokumenten in Blöcken.
-4. **Ist Aspose.PDF für Unternehmensanwendungen geeignet?**
-   - Absolut! Es wurde entwickelt, um robuste, skalierbare Dokumentenmanagementlösungen zu unterstützen.
-5. **Kann ich Aspose.PDF kostenlos nutzen?**
-   - Ja, es ist eine kostenlose Testversion verfügbar. Für die volle Funktionalität ohne Einschränkungen sollten Sie jedoch den Erwerb einer Lizenz in Erwägung ziehen.
+
+**Kann ich mit Aspose.PDF Text aus jedem Anmerkungstyp extrahieren?**  
+Ja, Sie können Text aus verschiedenen Anmerkungstypen extrahieren, indem Sie auf ihre spezifischen Eigenschaften und Erscheinungsformen zugreifen.
+
+**Welche Probleme treten häufig beim Extrahieren von Text auf?**  
+Häufige Probleme sind eine falsche Indizierung der Anmerkungen oder eine fehlerhafte Initialisierung der `TextAbsorber`.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verwenden Sie speichereffiziente Techniken, z. B. das sofortige Entsorgen von Objekten und die Verarbeitung von Dokumenten in Blöcken.
+
+**Ist Aspose.PDF für Unternehmensanwendungen geeignet?**  
+Absolut! Es wurde entwickelt, um robuste, skalierbare Dokumentenmanagementlösungen zu unterstützen.
+
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, es ist eine kostenlose Testversion verfügbar. Für die volle Funktionalität ohne Einschränkungen sollten Sie jedoch den Erwerb einer Lizenz in Erwägung ziehen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

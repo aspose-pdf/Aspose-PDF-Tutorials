@@ -136,16 +136,21 @@ Seguindo este guia, você aprendeu a recuperar e manipular anotações em arquiv
 **Próximos passos**: Experimente diferentes tipos de anotações ou explore outros recursos do Aspose.PDF, como converter PDFs para outros formatos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF?**
-   - Aspose.PDF para Java é uma biblioteca que permite aos desenvolvedores criar, modificar e converter arquivos PDF em aplicativos Java sem precisar do Adobe Acrobat.
-2. **Posso recuperar anotações de todos os tipos de PDFs?**
-   - Sim, desde que o PDF contenha anotações suportadas pelo Aspose.PDF, você pode recuperá-las programaticamente.
-3. **Como lidar com diferentes tipos de anotações?**
-   - Use classes específicas como `TextAnnotation` para anotações relacionadas ao texto ou explorar outros tipos fornecidos na biblioteca.
-4. **Existe um limite para o número de anotações que posso processar?**
-   - A principal limitação é a capacidade de memória do seu sistema, especialmente ao lidar com PDFs muito grandes.
-5. **Posso usar o Aspose.PDF sem comprar uma licença?**
-   - Sim, mas você encontrará limitações como marcas d'água nos arquivos de saída e restrições no número de páginas processadas.
+
+**O que é Aspose.PDF?**  
+Aspose.PDF para Java é uma biblioteca que permite aos desenvolvedores criar, modificar e converter arquivos PDF em aplicativos Java sem precisar do Adobe Acrobat.
+
+**Posso recuperar anotações de todos os tipos de PDFs?**  
+Sim, desde que o PDF contenha anotações suportadas pelo Aspose.PDF, você pode recuperá-las programaticamente.
+
+**Como lidar com diferentes tipos de anotações?**  
+Use classes específicas como `TextAnnotation` para anotações relacionadas ao texto ou explorar outros tipos fornecidos na biblioteca.
+
+**Existe um limite para o número de anotações que posso processar?**  
+A principal limitação é a capacidade de memória do seu sistema, especialmente ao lidar com PDFs muito grandes.
+
+**Posso usar o Aspose.PDF sem comprar uma licença?**  
+Sim, mas você encontrará limitações como marcas d'água nos arquivos de saída e restrições no número de páginas processadas.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

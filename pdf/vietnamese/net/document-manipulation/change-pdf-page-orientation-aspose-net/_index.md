@@ -131,16 +131,21 @@ Bạn đã học cách tải, lặp qua các trang PDF và điều chỉnh hư�
 Khám phá các chức năng bổ sung của Aspose.PDF như hợp nhất, chia tách hoặc mã hóa PDF để nâng cao hơn nữa ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thay đổi hướng của một số trang cụ thể không?**
-   - Có, bằng cách lặp lại trên một tập hợp con các trang bằng cách sử dụng số trang.
-2. **Nếu ban đầu tài liệu của tôi có nhiều hướng khác nhau thì sao?**
-   - Bạn có thể điều chỉnh có điều kiện dựa trên kích thước hiện tại của từng trang.
-3. **Aspose.PDF xử lý các tài liệu lớn như thế nào?**
-   - Nó quản lý bộ nhớ hiệu quả nhưng cân nhắc xử lý theo từng phần đối với các tệp rất lớn.
-4. **Có cách nào để xem trước những thay đổi trước khi lưu tài liệu không?**
-   - Mặc dù tính năng xem trước trực tiếp không được hỗ trợ, bạn có thể lưu các phiên bản tạm thời và xem lại chúng theo cách thủ công.
-5. **Tôi có thể tự động hóa quy trình này cho nhiều tệp PDF không?**
-   - Chắc chắn rồi! Thực hiện xử lý hàng loạt bằng cách lặp qua một thư mục các tệp PDF.
+
+**Tôi có thể thay đổi hướng của một số trang cụ thể không?**  
+Có, bằng cách lặp lại trên một tập hợp con các trang bằng cách sử dụng số trang.
+
+**Nếu ban đầu tài liệu của tôi có nhiều hướng khác nhau thì sao?**  
+Bạn có thể điều chỉnh có điều kiện dựa trên kích thước hiện tại của từng trang.
+
+**Aspose.PDF xử lý các tài liệu lớn như thế nào?**  
+Nó quản lý bộ nhớ hiệu quả nhưng cân nhắc xử lý theo từng phần đối với các tệp rất lớn.
+
+**Có cách nào để xem trước những thay đổi trước khi lưu tài liệu không?**  
+Mặc dù tính năng xem trước trực tiếp không được hỗ trợ, bạn có thể lưu các phiên bản tạm thời và xem lại chúng theo cách thủ công.
+
+**Tôi có thể tự động hóa quy trình này cho nhiều tệp PDF không?**  
+Chắc chắn rồi! Thực hiện xử lý hàng loạt bằng cách lặp qua một thư mục các tệp PDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

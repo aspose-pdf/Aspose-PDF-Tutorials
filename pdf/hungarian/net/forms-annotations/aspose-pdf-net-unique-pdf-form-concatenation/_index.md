@@ -138,20 +138,20 @@ Következő lépésként fedezze fel az Aspose.PDF for .NET fejlettebb funkciói
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem az ismétlődő mezőneveket a PDF űrlapokban?**
-   - Használat `PdfFileEditor` -vel `KeepFieldsUnique = true`.
+**Hogyan kezelhetem az ismétlődő mezőneveket a PDF űrlapokban?**  
+Használat `PdfFileEditor` -vel `KeepFieldsUnique = true`.
 
-2. **Az Aspose.PDF for .NET képes egyszerre kettőnél több PDF fájlt összefűzni?**
-   - Igen, fájlútvonalak tömbjének átadásával a `Concatenate` módszer.
+**Az Aspose.PDF for .NET képes egyszerre kettőnél több PDF fájlt összefűzni?**  
+Igen, fájlútvonalak tömbjének átadásával a `Concatenate` módszer.
 
-3. **Mi van, ha memóriaproblémába ütközöm nagy PDF-ek feldolgozása közben?**
-   - Optimalizálja az erőforrás-felhasználást, és fontolja meg a feladatok kisebb tételekre bontását.
+**Mi van, ha memóriaproblémába ütközöm nagy PDF-ek feldolgozása közben?**  
+Optimalizálja az erőforrás-felhasználást, és fontolja meg a feladatok kisebb tételekre bontását.
 
-4. **Támogatott-e a nem latin karakterek használata a mezőnevekben az Aspose.PDF használatakor?**
-   - Igen, az Aspose.PDF támogatja az Unicode karaktereket.
+**Támogatott-e a nem latin karakterek használata a mezőnevekben az Aspose.PDF használatakor?**  
+Igen, az Aspose.PDF támogatja az Unicode karaktereket.
 
-5. **Hogyan automatizálhatom a PDF űrlapok összefűzését egy CI/CD folyamatban?**
-   - Integrálja az Aspose.PDF for .NET fájlt a build szkriptekkel a folyamat egyszerűsítése érdekében.
+**Hogyan automatizálhatom a PDF űrlapok összefűzését egy CI/CD folyamatban?**  
+Integrálja az Aspose.PDF for .NET fájlt a build szkriptekkel a folyamat egyszerűsítése érdekében.
 
 ## Erőforrás
 

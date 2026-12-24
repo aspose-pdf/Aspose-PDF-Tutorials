@@ -194,20 +194,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan rajzolhatsz átlátszó alakzatokat
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy hatékony könyvtár PDF dokumentumok programozott létrehozásához, kezeléséhez és rendereléséhez .NET környezetekben.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy hatékony könyvtár PDF dokumentumok programozott létrehozásához, kezeléséhez és rendereléséhez .NET környezetekben.
 
-2. **Hogyan állíthatom be az átlátszósági szinteket az alakzatokban?**
-   - Használd a `Color.FromArgb` módszer, amelynek alfa értéke 0 (teljesen átlátszó) és 255 (átlátszatlan) között van.
+**Hogyan állíthatom be az átlátszósági szinteket az alakzatokban?**  
+Használd a `Color.FromArgb` módszer, amelynek alfa értéke 0 (teljesen átlátszó) és 255 (átlátszatlan) között van.
 
-3. **Az Aspose.PDF képes a téglalapokon kívül más alakzatokat is rajzolni?**
-   - Igen, különféle alakzatokat támogat, például köröket, ellipsziseket, vonalakat és egyebeket.
+**Az Aspose.PDF képes a téglalapokon kívül más alakzatokat is rajzolni?**  
+Igen, különféle alakzatokat támogat, például köröket, ellipsziseket, vonalakat és egyebeket.
 
-4. **Milyen gyakori teljesítményproblémák merülhetnek fel az Aspose.PDF használatakor?**
-   - nagy dokumentumokkal járó magas memóriahasználat mérsékelhető az objektumkezelés optimalizálásával és a beépített funkciók kihasználásával.
+**Milyen gyakori teljesítményproblémák merülhetnek fel az Aspose.PDF használatakor?**  
+nagy dokumentumokkal járó magas memóriahasználat mérsékelhető az objektumkezelés optimalizálásával és a beépített funkciók kihasználásával.
 
-5. **Hol kérhetek segítséget, ha problémákba ütközöm?**
-   - Látogass el az Aspose fórumokra támogatásért, vagy tekintsd meg a weboldalukon elérhető részletes dokumentációt.
+**Hol kérhetek segítséget, ha problémákba ütközöm?**  
+Látogass el az Aspose fórumokra támogatásért, vagy tekintsd meg a weboldalukon elérhető részletes dokumentációt.
 
 ## Erőforrás
 

@@ -181,16 +181,21 @@ In deze tutorial hebben we uitgelegd hoe je links en vrije tekstannotaties aan e
 Als u klaar bent om deze oplossingen zelf te implementeren, raadpleeg dan de onderstaande bronnen voor verdere ondersteuning.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.PDF voor Java?**
-   - Voeg het toe als een Maven- of Gradle-afhankelijkheid in uw projectconfiguratiebestand.
-2. **Kan ik meerdere aantekeningen op één pagina toevoegen?**
-   - Ja, gebruik `page.getAnnotations().add(annotation)` herhaaldelijk voor elke annotatie.
-3. **Wat zijn enkele veelvoorkomende problemen met Aspose.PDF voor Java?**
-   - Licentiefouten als een licentie niet correct is ingesteld. Controleer of het pad naar het licentiebestand correct is.
-4. **Kan ik het uiterlijk van annotaties verder aanpassen?**
-   - Zeker, verken eigenschappen zoals lettergrootte, kleur en randen om uw aantekeningen te verbeteren.
-5. **Wat moet ik doen als mijn PDF niet wordt bijgewerkt nadat ik het heb opgeslagen?**
-   - Controleer of u de wijzigingen opslaat in het juiste bestandspad en dat er geen problemen zijn met de schrijfmachtigingen.
+
+**Hoe installeer ik Aspose.PDF voor Java?**  
+Voeg het toe als een Maven- of Gradle-afhankelijkheid in uw projectconfiguratiebestand.
+
+**Kan ik meerdere aantekeningen op één pagina toevoegen?**  
+Ja, gebruik `page.getAnnotations().add(annotation)` herhaaldelijk voor elke annotatie.
+
+**Wat zijn enkele veelvoorkomende problemen met Aspose.PDF voor Java?**  
+Licentiefouten als een licentie niet correct is ingesteld. Controleer of het pad naar het licentiebestand correct is.
+
+**Kan ik het uiterlijk van annotaties verder aanpassen?**  
+Zeker, verken eigenschappen zoals lettergrootte, kleur en randen om uw aantekeningen te verbeteren.
+
+**Wat moet ik doen als mijn PDF niet wordt bijgewerkt nadat ik het heb opgeslagen?**  
+Controleer of u de wijzigingen opslaat in het juiste bestandspad en dat er geen problemen zijn met de schrijfmachtigingen.
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF voor Java-referentie](https://reference.aspose.com/pdf/java/)

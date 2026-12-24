@@ -162,16 +162,21 @@ Az Aspose.PDF for Java használatával könnyedén létrehozhat és módosíthat
 Készen állsz mélyebbre merülni? Látogass el a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) fejlettebb funkciókért, és kezdje el átalakítani PDF-kezelési képességeit még ma!
 
 ## GYIK szekció
-1. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?** 
-   Bontsd le a feladatokat kisebb, kezelhető műveletekre, és dolgozd fel őket részletekben.
-2. **Testreszabhatom az oldalelrendezéseket?**
-   Igen, az Aspose.PDF kiterjedt elrendezés-testreszabási lehetőségeket kínál.
-3. **Mi van, ha a PDF-em bizalmas információkat tartalmaz?**
-   Fontolja meg az Aspose.PDF által biztosított titkosítási funkciók használatát a dokumentumok védelme érdekében.
-4. **Van mód az ismétlődő feladatok automatizálására az Aspose.PDF segítségével?**
-   Automatizálja a munkafolyamatokat kötegelt feldolgozás és szkriptelési képességek használatával.
-5. **Hogyan oldhatom meg a licenceléssel kapcsolatos problémákat?**
-   Győződjön meg róla, hogy helyesen állította be a licencet; lásd: [Az Aspose ideiglenes licenc útmutatója](https://purchase.aspose.com/temporary-license/).
+
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Bontsd le a feladatokat kisebb, kezelhető műveletekre, és dolgozd fel őket részletekben.
+
+**Testreszabhatom az oldalelrendezéseket?**  
+Igen, az Aspose.PDF kiterjedt elrendezés-testreszabási lehetőségeket kínál.
+
+**Mi van, ha a PDF-em bizalmas információkat tartalmaz?**  
+Fontolja meg az Aspose.PDF által biztosított titkosítási funkciók használatát a dokumentumok védelme érdekében.
+
+**Van mód az ismétlődő feladatok automatizálására az Aspose.PDF segítségével?**  
+Automatizálja a munkafolyamatokat kötegelt feldolgozás és szkriptelési képességek használatával.
+
+**Hogyan oldhatom meg a licenceléssel kapcsolatos problémákat?**  
+Győződjön meg róla, hogy helyesen állította be a licencet; lásd: [Az Aspose ideiglenes licenc útmutatója](https://purchase.aspose.com/temporary-license/).
 
 ## Erőforrás
 - **Dokumentáció**További információkért látogasson el a következő oldalra: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

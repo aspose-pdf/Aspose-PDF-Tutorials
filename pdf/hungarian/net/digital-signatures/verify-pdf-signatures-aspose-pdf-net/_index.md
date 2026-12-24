@@ -113,16 +113,21 @@ Ebben az útmutatóban megismerkedhetett azzal, hogyan ellenőrizheti a digitál
 Most, hogy felvértezve van a PDF-aláírások ellenőrzésével kapcsolatos ismeretekkel, próbálja meg ezeket a megoldásokat alkalmazni a következő projektjében. További információkért és részletes dokumentációért látogasson el a következő oldalra: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/).
 
 ## GYIK szekció
-1. **Mi az a digitális aláírás?**
-   - A digitális aláírás biztosítja az elektronikus dokumentumok hitelességét.
-2. **Ellenőrizhetek több aláírást egy dokumentumban?**
-   - Igen, használom `ContainsSignature` hogy ellenőrizze az aláírásokat, mielőtt ellenőrizné a konkrétakat.
-3. **Hogyan kezeljem a kivételeket az ellenőrzés során?**
-   - A try-catch blokkok segítségével szabályosan kezelheti és naplózhatja a lehetséges hibákat.
-4. **Milyen előnyei vannak az Aspose.PDF használatának?**
-   - Átfogó PDF-manipulációs lehetőségeket kínál, beleértve az aláírás-ellenőrzést is.
-5. **Van-e korlátozás a feldolgozható dokumentumok számára?**
-   - Bár nincsenek inherens korlátok, a teljesítmény a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
+
+**Mi az a digitális aláírás?**  
+A digitális aláírás biztosítja az elektronikus dokumentumok hitelességét.
+
+**Ellenőrizhetek több aláírást egy dokumentumban?**  
+Igen, használom `ContainsSignature` hogy ellenőrizze az aláírásokat, mielőtt ellenőrizné a konkrétakat.
+
+**Hogyan kezeljem a kivételeket az ellenőrzés során?**  
+A try-catch blokkok segítségével szabályosan kezelheti és naplózhatja a lehetséges hibákat.
+
+**Milyen előnyei vannak az Aspose.PDF használatának?**  
+Átfogó PDF-manipulációs lehetőségeket kínál, beleértve az aláírás-ellenőrzést is.
+
+**Van-e korlátozás a feldolgozható dokumentumok számára?**  
+Bár nincsenek inherens korlátok, a teljesítmény a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

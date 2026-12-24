@@ -147,20 +147,20 @@ Khám phá các tính năng khác của Aspose.PDF như chỉnh sửa văn bản
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Tôi có thể sử dụng tính năng này trong ứng dụng web không?**
-   Có, Aspose.PDF có thể được tích hợp vào các ứng dụng ASP.NET một cách liền mạch.
+**Tôi có thể sử dụng tính năng này trong ứng dụng web không?**  
+Có, Aspose.PDF có thể được tích hợp vào các ứng dụng ASP.NET một cách liền mạch.
 
-2. **Có thể thiết lập hình nền khác nhau cho mỗi trang không?**
-   Chắc chắn rồi! Cấu hình `BackgroundArtifact` riêng cho từng trang.
+**Có thể thiết lập hình nền khác nhau cho mỗi trang không?**  
+Chắc chắn rồi! Cấu hình `BackgroundArtifact` riêng cho từng trang.
 
-3. **Những định dạng hình ảnh nào được hỗ trợ làm hình nền?**
-   Các định dạng như JPEG, PNG và BMP được hỗ trợ. Đảm bảo hình ảnh của bạn tương thích với Aspose.PDF.
+**Những định dạng hình ảnh nào được hỗ trợ làm hình nền?**  
+Các định dạng như JPEG, PNG và BMP được hỗ trợ. Đảm bảo hình ảnh của bạn tương thích với Aspose.PDF.
 
-4. **Tôi phải xử lý việc cấp phép như thế nào nếu dự án của tôi được đưa vào sản xuất?**
-   Mua giấy phép để có quyền truy cập đầy đủ vào tất cả các tính năng mà không bị giới hạn hoặc có hình mờ.
+**Tôi phải xử lý việc cấp phép như thế nào nếu dự án của tôi được đưa vào sản xuất?**  
+Mua giấy phép để có quyền truy cập đầy đủ vào tất cả các tính năng mà không bị giới hạn hoặc có hình mờ.
 
-5. **Có thể tự động hóa việc này trong quá trình xử lý hàng loạt không?**
-   Có, tự động hóa quy trình bằng cách viết kịch bản và sử dụng API toàn diện của Aspose.PDF.
+**Có thể tự động hóa việc này trong quá trình xử lý hàng loạt không?**  
+Có, tự động hóa quy trình bằng cách viết kịch bản và sử dụng API toàn diện của Aspose.PDF.
 
 ## Tài nguyên
 

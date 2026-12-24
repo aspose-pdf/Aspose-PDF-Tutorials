@@ -173,20 +173,20 @@ Apa selanjutnya? Jelajahi lebih banyak fitur di [Dokumentasi Aspose](https://ref
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani PDF besar dengan Aspose.PDF?**
-   - Gunakan teknik yang hemat memori seperti `MemoryStream` dan mengoptimalkan faktor skala untuk kinerja.
-   
-2. **Bisakah saya mengekstrak teks dari PDF yang dilindungi kata sandi?**
-   - Ya, gunakan `Document` konstruktor yang menerima parameter kata sandi.
+**Bagaimana cara menangani PDF besar dengan Aspose.PDF?**  
+Gunakan teknik yang hemat memori seperti `MemoryStream` dan mengoptimalkan faktor skala untuk kinerja.
 
-3. **Apa cara terbaik untuk menangani kesalahan selama ekstraksi?**
-   - Terapkan blok try-catch di sekitar logika ekstraksi Anda dan catat pesan kesalahan terperinci untuk pemecahan masalah.
+**Bisakah saya mengekstrak teks dari PDF yang dilindungi kata sandi?**  
+Ya, gunakan `Document` konstruktor yang menerima parameter kata sandi.
 
-4. **Bagaimana saya dapat meningkatkan akurasi dalam ekstraksi teks?**
-   - Sesuaikan faktor skala dan ukuran font berdasarkan karakteristik dokumen.
+**Apa cara terbaik untuk menangani kesalahan selama ekstraksi?**  
+Terapkan blok try-catch di sekitar logika ekstraksi Anda dan catat pesan kesalahan terperinci untuk pemecahan masalah.
 
-5. **Apakah Aspose.PDF cocok untuk aplikasi waktu nyata?**
-   - Ya, dengan optimasi kinerja, sangat cocok untuk lingkungan dengan permintaan tinggi.
+**Bagaimana saya dapat meningkatkan akurasi dalam ekstraksi teks?**  
+Sesuaikan faktor skala dan ukuran font berdasarkan karakteristik dokumen.
+
+**Apakah Aspose.PDF cocok untuk aplikasi waktu nyata?**  
+Ya, dengan optimasi kinerja, sangat cocok untuk lingkungan dengan permintaan tinggi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

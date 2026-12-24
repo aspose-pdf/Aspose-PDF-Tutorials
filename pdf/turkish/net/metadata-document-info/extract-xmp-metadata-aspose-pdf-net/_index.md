@@ -175,20 +175,20 @@ Yeni edindiğiniz bilgileri eyleme geçirmeye hazır mısınız? Aşağıdaki be
 
 ## SSS Bölümü
 
-1. **XMP meta verisi nedir ve neden önemlidir?**
-   - XMP (eXtensible Metadata Platform), dijital belgeler için standartlaştırılmış meta veriler sağlar. Yazarlık ve oluşturma tarihleri gibi belge özelliklerini yönetmek için önemlidir.
+**XMP meta verisi nedir ve neden önemlidir?**  
+XMP (eXtensible Metadata Platform), dijital belgeler için standartlaştırılmış meta veriler sağlar. Yazarlık ve oluşturma tarihleri gibi belge özelliklerini yönetmek için önemlidir.
 
-2. **Aspose.PDF kullanarak mevcut XMP meta verilerini değiştirebilir miyim?**
-   - Evet, Aspose.PDF PDF dosyalarındaki XMP meta verilerinin yalnızca çıkarılmasına değil, aynı zamanda değiştirilmesine de olanak tanır.
+**Aspose.PDF kullanarak mevcut XMP meta verilerini değiştirebilir miyim?**  
+Evet, Aspose.PDF PDF dosyalarındaki XMP meta verilerinin yalnızca çıkarılmasına değil, aynı zamanda değiştirilmesine de olanak tanır.
 
-3. **Aspose.PDF ile işleyebileceğim PDF dosyalarının boyutu veya türü konusunda bir sınırlama var mı?**
-   - Aspose.PDF geniş yelpazede PDF'leri desteklese de, performans dosyanın karmaşıklığına ve sistem kaynaklarına bağlı olarak değişebilir.
+**Aspose.PDF ile işleyebileceğim PDF dosyalarının boyutu veya türü konusunda bir sınırlama var mı?**  
+Aspose.PDF geniş yelpazede PDF'leri desteklese de, performans dosyanın karmaşıklığına ve sistem kaynaklarına bağlı olarak değişebilir.
 
-4. **Meta veri çıkarma işlemi başarısız olduğunda sorunları nasıl giderebilirim?**
-   - PDF'inizin XMP verisi içerdiğinden emin olun. Kütüphanenin doğru şekilde yüklendiğinden ve dosya yollarının doğru olduğundan emin olun.
+**Meta veri çıkarma işlemi başarısız olduğunda sorunları nasıl giderebilirim?**  
+PDF'inizin XMP verisi içerdiğinden emin olun. Kütüphanenin doğru şekilde yüklendiğinden ve dosya yollarının doğru olduğundan emin olun.
 
-5. **Aspose.PDF, meta veri çıkarma amacıyla şifrelenmiş PDF dosyalarını işleyebilir mi?**
-   - Evet, gerekli şifre çözme anahtarlarına veya parolalara sahipseniz.
+**Aspose.PDF, meta veri çıkarma amacıyla şifrelenmiş PDF dosyalarını işleyebilir mi?**  
+Evet, gerekli şifre çözme anahtarlarına veya parolalara sahipseniz.
 
 ## Kaynaklar
 

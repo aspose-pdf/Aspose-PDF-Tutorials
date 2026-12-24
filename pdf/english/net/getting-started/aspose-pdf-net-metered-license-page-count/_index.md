@@ -154,20 +154,20 @@ Ready to implement these solutions? Start experimenting and see how you can stre
 
 ## FAQ Section
 
-1. **What is a metered license in Aspose.PDF?**
-   - A metered license restricts usage based on specified parameters, allowing trial with limitations.
-   
-2. **How do I install Aspose.PDF for .NET?**
-   - Use NuGet package manager or the .NET CLI as described above.
+**What is a metered license in Aspose.PDF?**  
+A metered license restricts usage based on specified parameters, allowing trial with limitations.
 
-3. **Can I use Aspose.PDF without a license?**
-   - Yes, but you'll encounter evaluation restrictions such as watermarks and page processing limits.
+**How do I install Aspose.PDF for .NET?**  
+Use NuGet package manager or the .NET CLI as described above.
 
-4. **How do I retrieve metadata from a PDF using Aspose.PDF?**
-   - Use the `Document.Info` property to access various document details like author or creation date.
+**Can I use Aspose.PDF without a license?**  
+Yes, but you'll encounter evaluation restrictions such as watermarks and page processing limits.
 
-5. **Is there support for .NET Core with Aspose.PDF?**
-   - Yes, Aspose.PDF is compatible with .NET Standard and thus works on .NET Core projects.
+**How do I retrieve metadata from a PDF using Aspose.PDF?**  
+Use the `Document.Info` property to access various document details like author or creation date.
+
+**Is there support for .NET Core with Aspose.PDF?**  
+Yes, Aspose.PDF is compatible with .NET Standard and thus works on .NET Core projects.
 
 ## Resources
 

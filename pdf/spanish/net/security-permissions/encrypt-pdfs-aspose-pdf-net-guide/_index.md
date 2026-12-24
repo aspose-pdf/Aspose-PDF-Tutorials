@@ -158,16 +158,21 @@ En este tutorial, aprendió a cifrar archivos PDF con Aspose.PDF para .NET. Esta
 ¿Listo para dar el siguiente paso? ¡Intenta implementar estas funciones en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo establezco un nivel de permiso personalizado en un PDF cifrado?**
-   - Usar `DocumentPrivilege` para especificar diferentes niveles de acceso, como imprimir o modificar contenido.
-2. **¿Puedo cifrar varios archivos PDF a la vez?**
-   - Sí, puedes recorrer directorios y aplicar el proceso de cifrado a cada archivo.
-3. **¿Qué pasa si mi aplicación falla durante el cifrado?**
-   - Implemente el manejo de errores para administrar las excepciones con elegancia y garantizar la integridad de los datos.
-4. **¿Aspose.PDF admite otros algoritmos de cifrado?**
-   - Actualmente, admite el cifrado AES de 256 bits para archivos PDF en aplicaciones .NET.
-5. **¿Cómo puedo probar el PDF cifrado sin usar una contraseña?**
-   - Utilice un usuario temporal o una contraseña de propietario para verificar que los permisos y el acceso al contenido funcionen como se espera.
+
+**¿Cómo establezco un nivel de permiso personalizado en un PDF cifrado?**  
+Usar `DocumentPrivilege` para especificar diferentes niveles de acceso, como imprimir o modificar contenido.
+
+**¿Puedo cifrar varios archivos PDF a la vez?**  
+Sí, puedes recorrer directorios y aplicar el proceso de cifrado a cada archivo.
+
+**¿Qué pasa si mi aplicación falla durante el cifrado?**  
+Implemente el manejo de errores para administrar las excepciones con elegancia y garantizar la integridad de los datos.
+
+**¿Aspose.PDF admite otros algoritmos de cifrado?**  
+Actualmente, admite el cifrado AES de 256 bits para archivos PDF en aplicaciones .NET.
+
+**¿Cómo puedo probar el PDF cifrado sin usar una contraseña?**  
+Utilice un usuario temporal o una contraseña de propietario para verificar que los permisos y el acceso al contenido funcionen como se espera.
 
 ## Recursos
 - **Documentación**: Explorar [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

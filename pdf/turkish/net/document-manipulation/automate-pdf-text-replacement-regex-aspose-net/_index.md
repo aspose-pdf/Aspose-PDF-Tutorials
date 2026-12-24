@@ -148,16 +148,21 @@ Tebrikler! Aspose.PDF for .NET'i kullanarak PDF belgelerinde metin değiştirmey
 PDF düzenleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bugün öğrendiklerinizi uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Düzenli ifade nedir ve PDF metin değiştirmede neden kullanılır?**
-   - Düzenli ifadeler (regex), dizelerdeki karakter kombinasyonlarını eşleştirmek için kullanılan kalıplardır. Belgeler içinde esnek ve güçlü metin aramalarına olanak tanırlar.
-2. **Belgenin tüm sayfalarındaki metni değiştirebilir miyim?**
-   - Evet, yineleyerek `pdfDocument.Pages` ve emicinizi her sayfaya uygulayın.
-3. **Birden fazla yazı tipi veya stile sahip PDF'leri nasıl işlerim?**
-   - Her parça için metin ayarlarını gerektiği gibi özelleştirin `TextState`.
-4. **Regex desenim belgedeki hiçbir şeyle uyuşmuyorsa ne yapmalıyım?**
-   - Deseninizin doğru tanımlandığından ve amaçlanan metinle eşleştiğinden emin olun. Hata ayıklama araçları, eşleşmelerin nerede meydana geldiğini görselleştirmenize yardımcı olabilir.
-5. **.NET için Aspose.PDF ile metin değiştirmenin herhangi bir sınırlaması var mı?**
-   - Güçlü olmasına rağmen, belirli senaryolar (karmaşık düzenler gibi) ek kullanım veya ayarlamalar gerektirebilir.
+
+**Düzenli ifade nedir ve PDF metin değiştirmede neden kullanılır?**  
+Düzenli ifadeler (regex), dizelerdeki karakter kombinasyonlarını eşleştirmek için kullanılan kalıplardır. Belgeler içinde esnek ve güçlü metin aramalarına olanak tanırlar.
+
+**Belgenin tüm sayfalarındaki metni değiştirebilir miyim?**  
+Evet, yineleyerek `pdfDocument.Pages` ve emicinizi her sayfaya uygulayın.
+
+**Birden fazla yazı tipi veya stile sahip PDF'leri nasıl işlerim?**  
+Her parça için metin ayarlarını gerektiği gibi özelleştirin `TextState`.
+
+**Regex desenim belgedeki hiçbir şeyle uyuşmuyorsa ne yapmalıyım?**  
+Deseninizin doğru tanımlandığından ve amaçlanan metinle eşleştiğinden emin olun. Hata ayıklama araçları, eşleşmelerin nerede meydana geldiğini görselleştirmenize yardımcı olabilir.
+
+**.NET için Aspose.PDF ile metin değiştirmenin herhangi bir sınırlaması var mı?**  
+Güçlü olmasına rağmen, belirli senaryolar (karmaşık düzenler gibi) ek kullanım veya ayarlamalar gerektirebilir.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

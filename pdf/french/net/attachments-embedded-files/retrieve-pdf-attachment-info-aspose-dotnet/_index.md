@@ -130,20 +130,21 @@ En suivant ce tutoriel, vous avez appris à exploiter la puissance d'Aspose.PDF 
 Essayez d’implémenter la solution dans votre prochain projet pour voir de première main à quel point Aspose.PDF peut être puissant !
 
 ## Section FAQ
-1. **Quelle est l’utilité principale de la récupération des informations des pièces jointes d’un PDF ?**
-   - Il est utilisé pour la gestion des documents, l'audit des données et la vérification du contenu.
 
-2. **Puis-je récupérer plusieurs pièces jointes à la fois en utilisant Aspose.PDF ?**
-   - Oui, vous pouvez parcourir `document.EmbeddedFiles` pour accéder à tous les fichiers intégrés.
+**Quelle est l’utilité principale de la récupération des informations des pièces jointes d’un PDF ?**  
+Il est utilisé pour la gestion des documents, l'audit des données et la vérification du contenu.
 
-3. **Ai-je besoin d’une licence spéciale pour utiliser Aspose.PDF à des fins commerciales ?**
-   - Une licence commerciale est requise pour une utilisation en production ; des licences d'essai sont disponibles pour les tests.
+**Puis-je récupérer plusieurs pièces jointes à la fois en utilisant Aspose.PDF ?**  
+Oui, vous pouvez parcourir `document.EmbeddedFiles` pour accéder à tous les fichiers intégrés.
 
-4. **Que dois-je faire si les propriétés de la pièce jointe renvoient null ?**
-   - Assurez-vous que le PDF contient bien des pièces jointes et vérifiez votre logique d'indexation.
+**Ai-je besoin d’une licence spéciale pour utiliser Aspose.PDF à des fins commerciales ?**  
+Une licence commerciale est requise pour une utilisation en production ; des licences d'essai sont disponibles pour les tests.
 
-5. **Comment puis-je gérer efficacement des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Optimisez les performances grâce à une gestion efficace des données, des stratégies de mise en cache et une gestion minutieuse des ressources.
+**Que dois-je faire si les propriétés de la pièce jointe renvoient null ?**  
+Assurez-vous que le PDF contient bien des pièces jointes et vérifiez votre logique d'indexation.
+
+**Comment puis-je gérer efficacement des fichiers PDF volumineux avec Aspose.PDF ?**  
+Optimisez les performances grâce à une gestion efficace des données, des stratégies de mise en cache et une gestion minutieuse des ressources.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

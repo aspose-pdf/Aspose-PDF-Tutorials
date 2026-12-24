@@ -167,20 +167,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet PDF-ben megjegyzések
 
 ## GYIK szekció
 
-1. **Hogyan módosíthatok megjegyzéseket egy PDF-ben C# használatával?**
-   - Használat `PdfAnnotationEditor` és a PDF-fájl frissített megjegyzésekkel történő betöltésére, módosítására és mentésére szolgáló módszerei.
+**Hogyan módosíthatok megjegyzéseket egy PDF-ben C# használatával?**  
+Használat `PdfAnnotationEditor` és a PDF-fájl frissített megjegyzésekkel történő betöltésére, módosítására és mentésére szolgáló módszerei.
 
-2. **Törölhetek bizonyos típusú megjegyzéseket?**
-   - Igen, használd a `DeleteAnnotation` metódus, amely megadja az eltávolítani kívánt típust.
+**Törölhetek bizonyos típusú megjegyzéseket?**  
+Igen, használd a `DeleteAnnotation` metódus, amely megadja az eltávolítani kívánt típust.
 
-3. **Milyen gyakorlati felhasználási módjai vannak az Aspose.PDF annotációs funkcióinak?**
-   - Az alkalmazások közé tartozik a dokumentumok áttekintése, az oktatási anyagok fejlesztése, a jogi dokumentumok kezelése, a projektek nyomon követése és a marketing.
+**Milyen gyakorlati felhasználási módjai vannak az Aspose.PDF annotációs funkcióinak?**  
+Az alkalmazások közé tartozik a dokumentumok áttekintése, az oktatási anyagok fejlesztése, a jogi dokumentumok kezelése, a projektek nyomon követése és a marketing.
 
-4. **Hogyan importálhatok jegyzeteket egy másik PDF-ből?**
-   - Használd ki a `ImportAnnotations` módszer annotációk aktuális dokumentumba való bevitelére.
+**Hogyan importálhatok jegyzeteket egy másik PDF-ből?**  
+Használd ki a `ImportAnnotations` módszer annotációk aktuális dokumentumba való bevitelére.
 
-5. **Vannak-e teljesítménybeli szempontok nagy PDF-fájlok kezelésekor?**
-   - Igen, az objektumok megfelelő megsemmisítésével biztosítsa a hatékony erőforrás-felhasználást, és a jobb teljesítmény érdekében fontolja meg a kötegelt feldolgozást.
+**Vannak-e teljesítménybeli szempontok nagy PDF-fájlok kezelésekor?**  
+Igen, az objektumok megfelelő megsemmisítésével biztosítsa a hatékony erőforrás-felhasználást, és a jobb teljesítmény érdekében fontolja meg a kötegelt feldolgozást.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

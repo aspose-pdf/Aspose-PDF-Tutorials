@@ -140,20 +140,20 @@ Klaar om deze krachtige functies te implementeren? Duik erin en transformeer van
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Installeer via NuGet Package Manager of .NET CLI zoals hierboven beschreven.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Installeer via NuGet Package Manager of .NET CLI zoals hierboven beschreven.
 
-2. **Kan ik de lettergrootte van tekstfragmenten dynamisch aanpassen?**
-   - Ja, gebruik `TextFragment.TextState.FontSize` om verschillende formaten programmatisch in te stellen.
+**Kan ik de lettergrootte van tekstfragmenten dynamisch aanpassen?**  
+Ja, gebruik `TextFragment.TextState.FontSize` om verschillende formaten programmatisch in te stellen.
 
-3. **Is het mogelijk om inhoud van meerdere pagina's tegelijk te extraheren?**
-   - Herhaal over `doc.Pages` en toepassen `GetNotifications()` voor elke pagina afzonderlijk.
+**Is het mogelijk om inhoud van meerdere pagina's tegelijk te extraheren?**  
+Herhaal over `doc.Pages` en toepassen `GetNotifications()` voor elke pagina afzonderlijk.
 
-4. **Wat moet ik doen als mijn document niet correct wordt opgeslagen?**
-   - Controleer de bestandspaden, machtigingen en zorg dat de Aspose.PDF-bibliotheek is bijgewerkt.
+**Wat moet ik doen als mijn document niet correct wordt opgeslagen?**  
+Controleer de bestandspaden, machtigingen en zorg dat de Aspose.PDF-bibliotheek is bijgewerkt.
 
-5. **Kan Aspose.PDF versleutelde PDF's verwerken?**
-   - Ja, maar afhankelijk van het encryptieniveau moet u mogelijk een decryptiesleutel of wachtwoord opgeven.
+**Kan Aspose.PDF versleutelde PDF's verwerken?**  
+Ja, maar afhankelijk van het encryptieniveau moet u mogelijk een decryptiesleutel of wachtwoord opgeven.
 
 ## Bronnen
 

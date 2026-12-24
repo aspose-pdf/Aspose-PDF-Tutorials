@@ -169,20 +169,20 @@ Sind Sie bereit, Ihre PDF-Verwaltungsfähigkeiten auf die nächste Stufe zu hebe
 
 ## FAQ-Bereich
 
-1. **Was ist Schriftartenersetzung?**
-   - Beim Ersetzen von Schriftarten wird eine nicht verfügbare Schriftart durch eine angegebene Alternative ersetzt, wobei das Erscheinungsbild des Dokuments erhalten bleibt.
+**Was ist Schriftartenersetzung?**  
+Beim Ersetzen von Schriftarten wird eine nicht verfügbare Schriftart durch eine angegebene Alternative ersetzt, wobei das Erscheinungsbild des Dokuments erhalten bleibt.
 
-2. **Wie konvertiere ich eine PDF-Datei mit Aspose.PDF .NET?**
-   - Verwenden Sie die `Convert` Methode zum Konvertieren Ihres Dokuments in Formate wie PDF/A-1b.
+**Wie konvertiere ich eine PDF-Datei mit Aspose.PDF .NET?**  
+Verwenden Sie die `Convert` Methode zum Konvertieren Ihres Dokuments in Formate wie PDF/A-1b.
 
-3. **Kann Aspose.PDF große Dokumente effizient verarbeiten?**
-   - Ja, mit den entsprechenden Strategien zur Ressourcenverwaltung und Fehlerbehandlung.
+**Kann Aspose.PDF große Dokumente effizient verarbeiten?**  
+Ja, mit den entsprechenden Strategien zur Ressourcenverwaltung und Fehlerbehandlung.
 
-4. **Was ist eine temporäre Lizenz für Aspose.PDF .NET?**
-   - Eine temporäre Lizenz bietet erweiterten Zugriff über den kostenlosen Testzeitraum hinaus und ist während der Entwicklungsphasen nützlich.
+**Was ist eine temporäre Lizenz für Aspose.PDF .NET?**  
+Eine temporäre Lizenz bietet erweiterten Zugriff über den kostenlosen Testzeitraum hinaus und ist während der Entwicklungsphasen nützlich.
 
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.PDF?**
-   - Besuchen [Asposes Dokumentation](https://reference.aspose.com/pdf/net/) und durchsuchen Sie ihre Foren nach Unterstützung.
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.PDF?**  
+Besuchen [Asposes Dokumentation](https://reference.aspose.com/pdf/net/) und durchsuchen Sie ihre Foren nach Unterstützung.
 
 ## Ressourcen
 

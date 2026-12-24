@@ -147,20 +147,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET PDFs mit eingerückten T
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF?**
-   - Eine Bibliothek, die es .NET-Entwicklern ermöglicht, PDF-Dokumente in ihren Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
-   
-2. **Wie verarbeite ich große Textdaten effizient mit Aspose.PDF?**
-   - Erwägen Sie, Inhalte in überschaubare Fragmente aufzuteilen oder Streaming-Methoden zur Verarbeitung zu verwenden.
+**Was ist Aspose.PDF?**  
+Eine Bibliothek, die es .NET-Entwicklern ermöglicht, PDF-Dokumente in ihren Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
 
-3. **Kann ich mit dieser Methode automatisch Rechnungen erstellen?**
-   - Ja, es eignet sich perfekt zum Erstellen strukturierter und lesbarer Rechnungen.
+**Wie verarbeite ich große Textdaten effizient mit Aspose.PDF?**  
+Erwägen Sie, Inhalte in überschaubare Fragmente aufzuteilen oder Streaming-Methoden zur Verarbeitung zu verwenden.
 
-4. **Was sind die Best Practices für die Speicherverwaltung in .NET mit Aspose.PDF?**
-   - Sorgen Sie für die ordnungsgemäße Entsorgung von Gegenständen mit `using` Erklärungen oder manuelle Entsorgungsmethoden.
+**Kann ich mit dieser Methode automatisch Rechnungen erstellen?**  
+Ja, es eignet sich perfekt zum Erstellen strukturierter und lesbarer Rechnungen.
 
-5. **Wo finde ich weitere Dokumentation zu den Funktionen von Aspose.PDF?**
-   - Besuchen [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und API-Referenzen.
+**Was sind die Best Practices für die Speicherverwaltung in .NET mit Aspose.PDF?**  
+Sorgen Sie für die ordnungsgemäße Entsorgung von Gegenständen mit `using` Erklärungen oder manuelle Entsorgungsmethoden.
+
+**Wo finde ich weitere Dokumentation zu den Funktionen von Aspose.PDF?**  
+Besuchen [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

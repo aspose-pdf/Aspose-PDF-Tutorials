@@ -149,20 +149,20 @@ Dalam tutorial ini, kami telah membahas cara menyematkan font dalam file PDF men
 
 ## Bagian FAQ
 
-1. **Apa masalah penyematan font?**
-   - Masalah penyertaan font terjadi saat font tidak disertakan dalam berkas PDF itu sendiri, yang menyebabkan tampilan tidak konsisten di berbagai penampil.
+**Apa masalah penyematan font?**  
+Masalah penyertaan font terjadi saat font tidak disertakan dalam berkas PDF itu sendiri, yang menyebabkan tampilan tidak konsisten di berbagai penampil.
 
-2. **Bagaimana Aspose.PDF menangani penyematan font?**
-   - Aspose.PDF secara otomatis menyematkan font yang belum tertanam selama pemrosesan dokumen.
+**Bagaimana Aspose.PDF menangani penyematan font?**  
+Aspose.PDF secara otomatis menyematkan font yang belum tertanam selama pemrosesan dokumen.
 
-3. **Dapatkah saya menggunakan fitur ini dengan lisensi uji coba gratis?**
-   - Ya, Anda dapat menguji kemampuan penuh Aspose.PDF menggunakan lisensi sementara untuk tujuan evaluasi.
+**Dapatkah saya menggunakan fitur ini dengan lisensi uji coba gratis?**  
+Ya, Anda dapat menguji kemampuan penuh Aspose.PDF menggunakan lisensi sementara untuk tujuan evaluasi.
 
-4. **Bagaimana jika PDF saya sangat besar?**
-   - Pertimbangkan untuk mengoptimalkan lingkungan Java Anda dan mengelola sumber daya secara efektif untuk menangani file yang lebih besar dengan lancar.
+**Bagaimana jika PDF saya sangat besar?**  
+Pertimbangkan untuk mengoptimalkan lingkungan Java Anda dan mengelola sumber daya secara efektif untuk menangani file yang lebih besar dengan lancar.
 
-5. **Apakah ada batasan jenis font yang dapat disematkan?**
-   - Aspose.PDF mendukung penyematan sebagian besar font yang umum digunakan, tetapi selalu verifikasi kompatibilitas dengan lisensi atau format font tertentu.
+**Apakah ada batasan jenis font yang dapat disematkan?**  
+Aspose.PDF mendukung penyematan sebagian besar font yang umum digunakan, tetapi selalu verifikasi kompatibilitas dengan lisensi atau format font tertentu.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose PDF untuk Java](https://reference.aspose.com/pdf/java/)

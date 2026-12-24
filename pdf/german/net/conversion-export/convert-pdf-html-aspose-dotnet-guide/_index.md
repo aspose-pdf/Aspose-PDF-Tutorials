@@ -146,16 +146,21 @@ Sie haben gelernt, wie Sie PDF-Dokumente mithilfe der Aspose.PDF-Bibliothek in .
 - Entdecken Sie zusätzliche Funktionen von Aspose.PDF, um die Fähigkeiten Ihrer Anwendung zu erweitern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF?**
-   - Eine .NET-Bibliothek zum Erstellen, Verarbeiten und Konvertieren von PDF-Dateien.
-2. **Kann ich große PDFs effizient konvertieren?**
-   - Ja, die Verwendung der Stream-Ausgabe hilft dabei, die Speichernutzung effektiv zu verwalten.
-3. **Wie gehe ich bei der Konvertierung mit Schriftarten um?**
-   - Verwenden `HtmlSaveOptions.FontSavingModes` um die Schriftarteinbettung zu steuern.
-4. **Was ist, wenn meine HTML-Ausgabe nicht richtig gerendert wird?**
-   - Überprüfen Sie Ihre `HtmlSaveOptions` Einstellungen und stellen Sie sicher, dass die Pfade korrekt sind.
-5. **Ist die Nutzung von Aspose.PDF für kommerzielle Zwecke kostenlos?**
-   - Eine Testversion ist verfügbar. Für den vollen Funktionsumfang ist eine Lizenz erforderlich.
+
+**Was ist Aspose.PDF?**  
+Eine .NET-Bibliothek zum Erstellen, Verarbeiten und Konvertieren von PDF-Dateien.
+
+**Kann ich große PDFs effizient konvertieren?**  
+Ja, die Verwendung der Stream-Ausgabe hilft dabei, die Speichernutzung effektiv zu verwalten.
+
+**Wie gehe ich bei der Konvertierung mit Schriftarten um?**  
+Verwenden `HtmlSaveOptions.FontSavingModes` um die Schriftarteinbettung zu steuern.
+
+**Was ist, wenn meine HTML-Ausgabe nicht richtig gerendert wird?**  
+Überprüfen Sie Ihre `HtmlSaveOptions` Einstellungen und stellen Sie sicher, dass die Pfade korrekt sind.
+
+**Ist die Nutzung von Aspose.PDF für kommerzielle Zwecke kostenlos?**  
+Eine Testversion ist verfügbar. Für den vollen Funktionsumfang ist eine Lizenz erforderlich.
 
 ## Ressourcen
 - [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

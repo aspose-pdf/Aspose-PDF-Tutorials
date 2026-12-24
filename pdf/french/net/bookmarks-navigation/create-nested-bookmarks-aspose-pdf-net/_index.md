@@ -164,20 +164,20 @@ Pour explorer davantage les capacités d'Aspose.PDF, pensez à plonger dans leur
 
 ## Section FAQ
 
-1. **Puis-je créer des signets dans un PDF sans utiliser de code ?**
-   - Oui, de nombreux éditeurs PDF proposent des options de création de signets basées sur une interface graphique, mais le codage offre plus de flexibilité pour l'automatisation.
+**Puis-je créer des signets dans un PDF sans utiliser de code ?**  
+Oui, de nombreux éditeurs PDF proposent des options de création de signets basées sur une interface graphique, mais le codage offre plus de flexibilité pour l'automatisation.
 
-2. **Comment gérer efficacement des documents volumineux avec Aspose.PDF ?**
-   - Traitez les documents par morceaux et supprimez les objets rapidement pour économiser la mémoire.
+**Comment gérer efficacement des documents volumineux avec Aspose.PDF ?**  
+Traitez les documents par morceaux et supprimez les objets rapidement pour économiser la mémoire.
 
-3. **Quels sont les avantages de l’utilisation de signets imbriqués ?**
-   - Ils offrent une structure hiérarchique qui améliore la navigation, notamment dans les documents complexes.
+**Quels sont les avantages de l’utilisation de signets imbriqués ?**  
+Ils offrent une structure hiérarchique qui améliore la navigation, notamment dans les documents complexes.
 
-4. **Est-il possible de mettre à jour les signets existants ?**
-   - Oui, vous pouvez modifier les propriétés des signets comme les titres et les destinations par programmation.
+**Est-il possible de mettre à jour les signets existants ?**  
+Oui, vous pouvez modifier les propriétés des signets comme les titres et les destinations par programmation.
 
-5. **Puis-je exporter des signets vers un autre format ?**
-   - Bien qu'Aspose.PDF se concentre sur la gestion des fichiers PDF, l'exportation de données peut nécessiter un traitement ou des outils supplémentaires.
+**Puis-je exporter des signets vers un autre format ?**  
+Bien qu'Aspose.PDF se concentre sur la gestion des fichiers PDF, l'exportation de données peut nécessiter un traitement ou des outils supplémentaires.
 
 ## Ressources
 

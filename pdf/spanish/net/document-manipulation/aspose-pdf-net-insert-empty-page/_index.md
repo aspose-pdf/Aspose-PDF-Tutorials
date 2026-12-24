@@ -143,16 +143,20 @@ En este tutorial, aprendiste a insertar una página vacía en un documento PDF c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo insertar varias páginas vacías a la vez?**
-   - Sí, usa un bucle para llamar `Insert()` para cada página que desee agregar.
-2. **¿Qué pasa si el índice está fuera de rango al insertar una página?**
-   - Asegúrese de que su índice no exceda el número actual de páginas más uno.
-3. **¿Cómo manejo las excepciones durante la manipulación de PDF?**
-   - Implemente bloques try-catch alrededor de las operaciones de Aspose para administrar cualquier error de tiempo de ejecución con elegancia.
-4. **¿Existe un límite en la cantidad de páginas que puedo insertar en un PDF?**
-   - No hay un límite predefinido, pero el rendimiento puede degradarse con documentos muy grandes.
-5. **¿Puedo eliminar páginas usando Aspose.PDF?**
-   - Sí, usar `pdfDocument1.Pages.Delete(int pageNumber)` para eliminar páginas no deseadas.
+**¿Puedo insertar varias páginas vacías a la vez?**  
+Sí, usa un bucle para llamar `Insert()` para cada página que desee agregar.
+
+**¿Qué pasa si el índice está fuera de rango al insertar una página?**  
+Asegúrese de que su índice no exceda el número actual de páginas más uno.
+
+**¿Cómo manejo las excepciones durante la manipulación de PDF?**  
+Implemente bloques try-catch alrededor de las operaciones de Aspose para administrar cualquier error de tiempo de ejecución con elegancia.
+
+**¿Existe un límite en la cantidad de páginas que puedo insertar en un PDF?**  
+No hay un límite predefinido, pero el rendimiento puede degradarse con documentos muy grandes.
+
+**¿Puedo eliminar páginas usando Aspose.PDF?**  
+Sí, usar `pdfDocument1.Pages.Delete(int pageNumber)` para eliminar páginas no deseadas.
 
 ## Recursos
 

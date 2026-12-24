@@ -146,20 +146,20 @@ Tente implementar esses conceitos em seus projetos para ver como eles podem melh
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma anotação invisível?**
-   - Uma anotação invisível permite que você incorpore informações em um PDF que não ficam visíveis ao visualizar o documento, mas podem ser utilizadas programaticamente ou durante operações específicas, como impressão.
+**O que é uma anotação invisível?**  
+Uma anotação invisível permite que você incorpore informações em um PDF que não ficam visíveis ao visualizar o documento, mas podem ser utilizadas programaticamente ou durante operações específicas, como impressão.
 
-2. **Posso alterar o tamanho da fonte de uma anotação invisível?**
-   - Sim, ajuste-o através do `DefaultAppearance` parâmetro ao criar o objeto de anotação.
+**Posso alterar o tamanho da fonte de uma anotação invisível?**  
+Sim, ajuste-o através do `DefaultAppearance` parâmetro ao criar o objeto de anotação.
 
-3. **Como posso garantir que minhas anotações sejam apenas impressas e não visualizadas na tela?**
-   - Use o `AnnotationFlags.NoView | AnnotationFlags.Print` combinação nas configurações dos sinalizadores de anotação.
+**Como posso garantir que minhas anotações sejam apenas impressas e não visualizadas na tela?**  
+Use o `AnnotationFlags.NoView | AnnotationFlags.Print` combinação nas configurações dos sinalizadores de anotação.
 
-4. **O Aspose.PDF é gratuito para uso em projetos comerciais?**
-   - Um teste gratuito está disponível, mas é necessária a compra de uma licença para uso comercial completo, sem limitações.
+**O Aspose.PDF é gratuito para uso em projetos comerciais?**  
+Um teste gratuito está disponível, mas é necessária a compra de uma licença para uso comercial completo, sem limitações.
 
-5. **O que devo fazer se minhas anotações não estiverem sendo salvas corretamente?**
-   - Certifique-se de estar usando a versão mais recente do Aspose.PDF e confira se os caminhos do documento estão definidos corretamente antes de salvar.
+**O que devo fazer se minhas anotações não estiverem sendo salvas corretamente?**  
+Certifique-se de estar usando a versão mais recente do Aspose.PDF e confira se os caminhos do documento estão definidos corretamente antes de salvar.
 
 ## Recursos
 

@@ -139,20 +139,21 @@ Vous avez appris à gérer les métadonnées PDF avec Aspose.PDF pour .NET. Ce g
 - Explorez les possibilités d’intégration avec les services cloud pour des flux de travail automatisés.
 
 ## Section FAQ
-1. **Comment installer Aspose.PDF dans mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet, .NET CLI ou le gestionnaire de packages pour ajouter Aspose.PDF à votre solution.
 
-2. **Puis-je mettre à jour les métadonnées sans ouvrir un fichier PDF ?**
-   - Non, vous devez ouvrir le document à l'aide d'Aspose.PDF `Document` classe avant d'accéder à ses propriétés.
+**Comment installer Aspose.PDF dans mon projet ?**  
+Utilisez le gestionnaire de packages NuGet, .NET CLI ou le gestionnaire de packages pour ajouter Aspose.PDF à votre solution.
 
-3. **Quels sont les problèmes courants lors de la définition des informations PDF ?**
-   - Assurez-vous que le PDF d’entrée n’est pas corrompu et que les chemins d’accès aux fichiers sont correctement spécifiés.
+**Puis-je mettre à jour les métadonnées sans ouvrir un fichier PDF ?**  
+Non, vous devez ouvrir le document à l'aide d'Aspose.PDF `Document` classe avant d'accéder à ses propriétés.
 
-4. **Existe-t-il une limite au nombre de documents que je peux traiter en une seule fois ?**
-   - Il n'y a pas de limite inhérente, mais les performances peuvent se dégrader avec des lots ou des tailles de fichiers très volumineux.
+**Quels sont les problèmes courants lors de la définition des informations PDF ?**  
+Assurez-vous que le PDF d’entrée n’est pas corrompu et que les chemins d’accès aux fichiers sont correctement spécifiés.
 
-5. **Comment obtenir une licence temporaire pour Aspose.PDF ?**
-   - Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site d'Aspose pour en demander un.
+**Existe-t-il une limite au nombre de documents que je peux traiter en une seule fois ?**  
+Il n'y a pas de limite inhérente, mais les performances peuvent se dégrader avec des lots ou des tailles de fichiers très volumineux.
+
+**Comment obtenir une licence temporaire pour Aspose.PDF ?**  
+Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site d'Aspose pour en demander un.
 
 ## Ressources
 - **Documentation**Explorez des guides détaillés et des références API sur [Documentation PDF .NET d'Aspose](https://reference.aspose.com/pdf/net/).

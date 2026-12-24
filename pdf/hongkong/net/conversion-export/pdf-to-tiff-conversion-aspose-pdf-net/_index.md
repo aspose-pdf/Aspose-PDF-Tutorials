@@ -181,20 +181,20 @@ class WinAPIIndexBitmapConverter : IIndexBitmapConverter
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.PDF for .NET？**
-   - 依照先決條件部分的說明使用 NuGet 套件管理器或 .NET CLI。
-   
-2. **我可以將彩色 PDF 轉換為灰階 TIFF 嗎？**
-   - 是的，透過調整 `TiffSettings` 並使用適當的轉換器。
+**如何安裝 Aspose.PDF for .NET？**  
+依照先決條件部分的說明使用 NuGet 套件管理器或 .NET CLI。
 
-3. **PDF 到 TIFF 轉換的常見問題有哪些？**
-   - 確保正確的許可和資源處置以避免運行時錯誤。
+**我可以將彩色 PDF 轉換為灰階 TIFF 嗎？**  
+是的，透過調整 `TiffSettings` 並使用適當的轉換器。
 
-4. **轉換過程中如何處理大檔案？**
-   - 考慮透過 Aspose.PDF 設定對檔案進行分塊或最佳化記憶體使用。
+**PDF 到 TIFF 轉換的常見問題有哪些？**  
+確保正確的許可和資源處置以避免運行時錯誤。
 
-5. **在哪裡可以找到更多使用 Aspose.PDF for .NET 的資源？**
-   - 訪問 [Aspose的官方文檔](https://reference.aspose.com/pdf/net/) 和支援論壇以獲取更多幫助。
+**轉換過程中如何處理大檔案？**  
+考慮透過 Aspose.PDF 設定對檔案進行分塊或最佳化記憶體使用。
+
+**在哪裡可以找到更多使用 Aspose.PDF for .NET 的資源？**  
+訪問 [Aspose的官方文檔](https://reference.aspose.com/pdf/net/) 和支援論壇以獲取更多幫助。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose PDF文檔](https://reference。aspose.com/pdf/net/).

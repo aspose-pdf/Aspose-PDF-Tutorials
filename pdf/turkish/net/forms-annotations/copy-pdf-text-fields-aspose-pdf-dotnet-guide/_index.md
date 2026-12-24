@@ -142,16 +142,20 @@ Bu teknikleri projelerinizde uygulayarak PDF iş akışlarınızı otomatikleşt
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'de FormEditor nedir?**
-   - PDF dokümanları içerisindeki form alanlarının düzenlenmesine olanak sağlayan bir nesnedir.
-2. **Aspose.PDF ile birden fazla metin alanını aynı anda kopyalayabilir miyim?**
-   - Evet, arayarak `CopyOuterField` farklı alan adları ve dizinler için birden fazla kez.
-3. **Alanları kopyalarken hataları nasıl düzeltebilirim?**
-   - Dosya işlemleri sırasında istisnaları yönetmek için try-catch bloklarını uygulayın.
-4. **İşlenebilecek PDF'lerin boyutunda bir sınır var mı?**
-   - Genel olarak Aspose.PDF büyük dosyaları verimli bir şekilde işleyebilir; ancak aşırı büyük belgeler için bellek yönetimi önemlidir.
-5. **Aspose.PDF'yi diğer programlama dillerinde kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve daha fazlası için kütüphaneler sağlar. Kontrol edin [belgeleme](https://reference.aspose.com/pdf/net/) Ayrıntılar için.
+**Aspose.PDF'de FormEditor nedir?**  
+PDF dokümanları içerisindeki form alanlarının düzenlenmesine olanak sağlayan bir nesnedir.
+
+**Aspose.PDF ile birden fazla metin alanını aynı anda kopyalayabilir miyim?**  
+Evet, arayarak `CopyOuterField` farklı alan adları ve dizinler için birden fazla kez.
+
+**Alanları kopyalarken hataları nasıl düzeltebilirim?**  
+Dosya işlemleri sırasında istisnaları yönetmek için try-catch bloklarını uygulayın.
+
+**İşlenebilecek PDF'lerin boyutunda bir sınır var mı?**  
+Genel olarak Aspose.PDF büyük dosyaları verimli bir şekilde işleyebilir; ancak aşırı büyük belgeler için bellek yönetimi önemlidir.
+
+**Aspose.PDF'yi diğer programlama dillerinde kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası için kütüphaneler sağlar. Kontrol edin [belgeleme](https://reference.aspose.com/pdf/net/) Ayrıntılar için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlar ve API referansları [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/).

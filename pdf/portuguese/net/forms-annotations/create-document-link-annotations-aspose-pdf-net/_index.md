@@ -183,20 +183,20 @@ Neste tutorial, abordamos como criar e configurar anotações de links em docume
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma anotação de link em PDF?**  
-   Uma anotação de link permite que os usuários naveguem entre seções dentro de um PDF ou para documentos externos, melhorando a eficiência da navegação.
+**O que é uma anotação de link em PDF?**  
+Uma anotação de link permite que os usuários naveguem entre seções dentro de um PDF ou para documentos externos, melhorando a eficiência da navegação.
 
-2. **Posso alterar a cor das anotações dinamicamente?**  
-   Sim, você pode definir qualquer cor RGB usando `Color.FromRgb()` método para suas anotações.
+**Posso alterar a cor das anotações dinamicamente?**  
+Sim, você pode definir qualquer cor RGB usando `Color.FromRgb()` método para suas anotações.
 
-3. **Como lidar com várias páginas com anotações?**  
-   Iterar sobre cada página do `Document.Pages` coleta e aplica anotações conforme necessário.
+**Como lidar com várias páginas com anotações?**  
+Iterar sobre cada página do `Document.Pages` coleta e aplica anotações conforme necessário.
 
-4. **que devo fazer se encontrar erros durante a criação da anotação?**  
-   Certifique-se de que os caminhos estejam corretos, verifique se há referências nulas e verifique se a estrutura do seu documento suporta as alterações pretendidas.
+**que devo fazer se encontrar erros durante a criação da anotação?**  
+Certifique-se de que os caminhos estejam corretos, verifique se há referências nulas e verifique se a estrutura do seu documento suporta as alterações pretendidas.
 
-5. **Onde posso encontrar mais recursos no Aspose.PDF para .NET?**  
-   Visita [Documentação oficial da Aspose](https://reference.aspose.com/pdf/net/) ou seu fórum de suporte para guias detalhados e ajuda da comunidade.
+**Onde posso encontrar mais recursos no Aspose.PDF para .NET?**  
+Visita [Documentação oficial da Aspose](https://reference.aspose.com/pdf/net/) ou seu fórum de suporte para guias detalhados e ajuda da comunidade.
 
 ## Recursos
 

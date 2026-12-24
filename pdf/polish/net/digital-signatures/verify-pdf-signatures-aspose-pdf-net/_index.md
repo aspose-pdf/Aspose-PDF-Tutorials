@@ -113,16 +113,21 @@ W tym przewodniku dowiedziałeś się, jak weryfikować podpisy cyfrowe w plikac
 Teraz, gdy posiadasz wiedzę na temat weryfikacji podpisów PDF, spróbuj wdrożyć te rozwiązania w swoim kolejnym projekcie. Aby uzyskać dalsze informacje i szczegółową dokumentację, odwiedź stronę [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/).
 
 ## Sekcja FAQ
-1. **Czym jest podpis cyfrowy?**
-   - Podpis cyfrowy zapewnia autentyczność dokumentów elektronicznych.
-2. **Czy mogę zweryfikować wiele podpisów w jednym dokumencie?**
-   - Tak, użyj `ContainsSignature` aby sprawdzić, czy istnieją jakieś podpisy, zanim zweryfikujesz konkretne.
-3. **Jak radzić sobie z wyjątkami podczas weryfikacji?**
-   - Użyj bloków try-catch, aby sprawnie zarządzać potencjalnymi błędami i rejestrować je.
-4. **Jakie są korzyści ze stosowania Aspose.PDF?**
-   - Oferuje kompleksowe możliwości edycji plików PDF, łącznie z weryfikacją podpisów.
-5. **Czy istnieje limit na liczbę dokumentów, które mogę przetworzyć?**
-   - Choć nie ma tu żadnego ograniczenia, wydajność może się różnić w zależności od zasobów systemowych i rozmiaru dokumentu.
+
+**Czym jest podpis cyfrowy?**  
+Podpis cyfrowy zapewnia autentyczność dokumentów elektronicznych.
+
+**Czy mogę zweryfikować wiele podpisów w jednym dokumencie?**  
+Tak, użyj `ContainsSignature` aby sprawdzić, czy istnieją jakieś podpisy, zanim zweryfikujesz konkretne.
+
+**Jak radzić sobie z wyjątkami podczas weryfikacji?**  
+Użyj bloków try-catch, aby sprawnie zarządzać potencjalnymi błędami i rejestrować je.
+
+**Jakie są korzyści ze stosowania Aspose.PDF?**  
+Oferuje kompleksowe możliwości edycji plików PDF, łącznie z weryfikacją podpisów.
+
+**Czy istnieje limit na liczbę dokumentów, które mogę przetworzyć?**  
+Choć nie ma tu żadnego ograniczenia, wydajność może się różnić w zależności od zasobów systemowych i rozmiaru dokumentu.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

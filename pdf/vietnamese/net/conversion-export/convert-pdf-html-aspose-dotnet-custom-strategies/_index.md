@@ -212,13 +212,18 @@ Bây giờ bạn đã biết cách chuyển đổi PDF sang HTML bằng Aspose.P
 Sẵn sàng để tiến xa hơn? Hãy thử triển khai giải pháp này vào dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for .NET được sử dụng để làm gì?**
-   - Đây là thư viện để thao tác với PDF, bao gồm chuyển đổi và chỉnh sửa.
-2. **Tôi có thể chuyển đổi các tệp PDF lớn một cách hiệu quả không?**
-   - Có, bằng cách tối ưu hóa chiến lược quản lý bộ nhớ và xử lý.
-3. **Có hạn chế nào khi sử dụng chiến lược tiết kiệm tùy chỉnh không?**
-   - Các chiến lược tùy chỉnh mang lại tính linh hoạt cao nhưng đòi hỏi phải triển khai cẩn thận để đảm bảo kết quả mong muốn.
-4. **Làm thế nào để tôi có thể khắc phục những sự cố thường gặp trong quá trình chuyển đổi?**
-   - Kiểm tra tài liệu Aspose.PDF để biết mẹo khắc phục sự cố và diễn đàn cộng đồng để được hỗ trợ.
-5. **Có cách nào để xem trước mã HTML đã chuyển đổi trước khi lưu không?**
-   - Mặc dù không có chế độ xem trước trực tiếp, bạn có thể lưu kết quả tạm thời và xem chúng trong trình duyệt web để xác thực.
+
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là thư viện để thao tác với PDF, bao gồm chuyển đổi và chỉnh sửa.
+
+**Tôi có thể chuyển đổi các tệp PDF lớn một cách hiệu quả không?**  
+Có, bằng cách tối ưu hóa chiến lược quản lý bộ nhớ và xử lý.
+
+**Có hạn chế nào khi sử dụng chiến lược tiết kiệm tùy chỉnh không?**  
+Các chiến lược tùy chỉnh mang lại tính linh hoạt cao nhưng đòi hỏi phải triển khai cẩn thận để đảm bảo kết quả mong muốn.
+
+**Làm thế nào để tôi có thể khắc phục những sự cố thường gặp trong quá trình chuyển đổi?**  
+Kiểm tra tài liệu Aspose.PDF để biết mẹo khắc phục sự cố và diễn đàn cộng đồng để được hỗ trợ.
+
+**Có cách nào để xem trước mã HTML đã chuyển đổi trước khi lưu không?**  
+Mặc dù không có chế độ xem trước trực tiếp, bạn có thể lưu kết quả tạm thời và xem chúng trong trình duyệt web để xác thực.

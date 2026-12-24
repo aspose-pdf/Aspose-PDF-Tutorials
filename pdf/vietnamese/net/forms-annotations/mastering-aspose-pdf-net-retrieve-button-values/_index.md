@@ -118,16 +118,21 @@ Bước tiếp theo, hãy khám phá thêm các tính năng nâng cao của Aspo
 **Kêu gọi hành động:** Triển khai các chiến lược này vào dự án của bạn và trải nghiệm trực tiếp sức mạnh của Aspose.PDF .NET!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp PDF lớn như thế nào?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xử lý tài liệu theo từng phần nếu có thể.
-2. **Aspose.PDF có thể đọc được tất cả các loại trường nút không?**
-   - Có, nó hỗ trợ nhiều loại trường nút khác nhau trong biểu mẫu PDF.
-3. **Có cách nào để sửa đổi tùy chọn nút trong PDF không?**
-   - Chắc chắn rồi! Khám phá tài liệu Aspose.PDF để biết các phương pháp liên quan đến việc chỉnh sửa và tạo trường biểu mẫu.
-4. **Nếu tên trường của tôi không khớp chính xác thì sao?**
-   - Kiểm tra lại tên trường trong tệp PDF; ngay cả những sai lệch nhỏ cũng có thể gây ra lỗi.
-5. **Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**
-   - Mặc dù hướng dẫn này tập trung vào .NET, Aspose.PDF cũng có sẵn cho Java và các nền tảng khác.
+
+**Tôi phải xử lý các tệp PDF lớn như thế nào?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xử lý tài liệu theo từng phần nếu có thể.
+
+**Aspose.PDF có thể đọc được tất cả các loại trường nút không?**  
+Có, nó hỗ trợ nhiều loại trường nút khác nhau trong biểu mẫu PDF.
+
+**Có cách nào để sửa đổi tùy chọn nút trong PDF không?**  
+Chắc chắn rồi! Khám phá tài liệu Aspose.PDF để biết các phương pháp liên quan đến việc chỉnh sửa và tạo trường biểu mẫu.
+
+**Nếu tên trường của tôi không khớp chính xác thì sao?**  
+Kiểm tra lại tên trường trong tệp PDF; ngay cả những sai lệch nhỏ cũng có thể gây ra lỗi.
+
+**Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**  
+Mặc dù hướng dẫn này tập trung vào .NET, Aspose.PDF cũng có sẵn cho Java và các nền tảng khác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

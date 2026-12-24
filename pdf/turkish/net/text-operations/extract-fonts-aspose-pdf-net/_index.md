@@ -120,16 +120,21 @@ Aspose.PDF for .NET kullanarak PDF'lerden font çıkarmak, çeşitli belge yöne
 **Harekete Geçirici Mesaj**:Bir sonraki projenizde font çıkarmayı deneyin ve sağladığı kolaylığı ve verimliliği deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.PDF nedir?**
-   - .NET uygulamalarında PDF düzenleme için çok yönlü bir kütüphane olup, yazı tipi çıkarma da dahil olmak üzere çok çeşitli özellikler sunar.
-2. **Font çıkarma sırasında oluşan hataları nasıl düzeltebilirim?**
-   - Belge yolunuzun doğru olduğundan emin olun ve herhangi bir istisna olup olmadığını kontrol edin. `Document` yapıcı veya yöntemler.
-3. **Şifrelenmiş PDF'lerden yazı tiplerini çıkarabilir miyim?**
-   - Evet, ancak öncelikle Aspose.PDF'in şifre çözme özelliklerini kullanarak belgenin şifresini çözmeniz gerekecektir.
-4. **Sadece gömülü fontlarla çalışmak mümkün mü?**
-   - Bu eğitim tüm yazı tiplerini çıkarmaya odaklanırken, Aspose.PDF ek yapılandırmalar aracılığıyla belirli yazı tipleri için filtreleme yapılmasına olanak tanır.
-5. **Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**
-   - Aspose.PDF'in API'lerini keşfedin ve bulut hizmetleriyle entegrasyon için bağlayıcılarını veya REST API'sini kullanmayı düşünün.
+
+**Aspose.PDF nedir?**  
+.NET uygulamalarında PDF düzenleme için çok yönlü bir kütüphane olup, yazı tipi çıkarma da dahil olmak üzere çok çeşitli özellikler sunar.
+
+**Font çıkarma sırasında oluşan hataları nasıl düzeltebilirim?**  
+Belge yolunuzun doğru olduğundan emin olun ve herhangi bir istisna olup olmadığını kontrol edin. `Document` yapıcı veya yöntemler.
+
+**Şifrelenmiş PDF'lerden yazı tiplerini çıkarabilir miyim?**  
+Evet, ancak öncelikle Aspose.PDF'in şifre çözme özelliklerini kullanarak belgenin şifresini çözmeniz gerekecektir.
+
+**Sadece gömülü fontlarla çalışmak mümkün mü?**  
+Bu eğitim tüm yazı tiplerini çıkarmaya odaklanırken, Aspose.PDF ek yapılandırmalar aracılığıyla belirli yazı tipleri için filtreleme yapılmasına olanak tanır.
+
+**Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**  
+Aspose.PDF'in API'lerini keşfedin ve bulut hizmetleriyle entegrasyon için bağlayıcılarını veya REST API'sini kullanmayı düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

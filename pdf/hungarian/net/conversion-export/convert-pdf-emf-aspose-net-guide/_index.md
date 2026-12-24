@@ -138,16 +138,21 @@ Most már világosan érti, hogyan konvertálhat PDF oldalakat EMF formátumba a
 Kísérletezzen különböző konfigurációkkal, és fedezze fel az Aspose.PDF által kínált további funkciókat, hogy a lehető legtöbbet hozza ki a képességeiből az alkalmazásaiban.
 
 ## GYIK szekció
-1. **Konvertálhatok PDF oldalakat az EMF-től eltérő formátumba?**
-   - Igen, az Aspose.PDF több képformátumot is támogat, például PNG, JPEG, BMP stb.
-2. **Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**
-   - Kompatibilis a különböző .NET verziókkal; győződjön meg róla, hogy a környezete megfelel ezeknek a specifikációknak.
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Oldalak darabokban történő feldolgozása és a memória hatékony kezelése a túlterhelés elkerülése érdekében.
-4. **Lehetséges a kimeneti képek felbontásának testreszabása?**
-   - Természetesen a DPI-beállításokat a ...-n belül módosíthatod. `Resolution` tárgy szükség szerint.
-5. **Hol találok további forrásokat az Aspose.PDF funkcióiról?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
+
+**Konvertálhatok PDF oldalakat az EMF-től eltérő formátumba?**  
+Igen, az Aspose.PDF több képformátumot is támogat, például PNG, JPEG, BMP stb.
+
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**  
+Kompatibilis a különböző .NET verziókkal; győződjön meg róla, hogy a környezete megfelel ezeknek a specifikációknak.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Oldalak darabokban történő feldolgozása és a memória hatékony kezelése a túlterhelés elkerülése érdekében.
+
+**Lehetséges a kimeneti képek felbontásának testreszabása?**  
+Természetesen a DPI-beállításokat a ...-n belül módosíthatod. `Resolution` tárgy szükség szerint.
+
+**Hol találok további forrásokat az Aspose.PDF funkcióiról?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF .NET referencia](https://reference.aspose.com/pdf/net/)

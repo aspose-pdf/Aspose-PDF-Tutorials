@@ -153,16 +153,20 @@ In deze tutorial hebben we onderzocht hoe je effectief document-openacties uit P
 
 ## FAQ-sectie
 
-1. **Wat is een 'open document'-actie in een PDF?**
-   - Wanneer u een PDF-bestand opent, wordt automatisch een actie 'Document openen' geactiveerd. Denk bijvoorbeeld aan het openen van een ander document of het navigeren naar een URL.
-2. **Kan ik naast de actie 'Document openen' ook andere acties verwijderen met Aspose.PDF?**
-   - Ja, met Aspose.PDF kunt u verschillende soorten acties in PDF-bestanden uitvoeren.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.PDF voor .NET?**
-   - Er is een gratis proefversie beschikbaar. Voor uitgebreidere functies is een tijdelijke licentie vereist.
-4. **Hoe kan ik de veiligheid van mijn PDF-bestanden garanderen wanneer ik acties verwijder?**
-   - Werk uw software regelmatig bij en volg de aanbevolen procedures voor het verwerken van vertrouwelijke documenten om de beveiliging te waarborgen.
-5. **Wat moet ik doen als ik fouten tegenkom tijdens het gebruik van Aspose.PDF voor .NET?**
-   - Controleer de officiële [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10) of raadpleeg de gedetailleerde documentatie voor tips voor probleemoplossing.
+**Wat is een 'open document'-actie in een PDF?**  
+Wanneer u een PDF-bestand opent, wordt automatisch een actie 'Document openen' geactiveerd. Denk bijvoorbeeld aan het openen van een ander document of het navigeren naar een URL.
+
+**Kan ik naast de actie 'Document openen' ook andere acties verwijderen met Aspose.PDF?**  
+Ja, met Aspose.PDF kunt u verschillende soorten acties in PDF-bestanden uitvoeren.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.PDF voor .NET?**  
+Er is een gratis proefversie beschikbaar. Voor uitgebreidere functies is een tijdelijke licentie vereist.
+
+**Hoe kan ik de veiligheid van mijn PDF-bestanden garanderen wanneer ik acties verwijder?**  
+Werk uw software regelmatig bij en volg de aanbevolen procedures voor het verwerken van vertrouwelijke documenten om de beveiliging te waarborgen.
+
+**Wat moet ik doen als ik fouten tegenkom tijdens het gebruik van Aspose.PDF voor .NET?**  
+Controleer de officiële [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10) of raadpleeg de gedetailleerde documentatie voor tips voor probleemoplossing.
 
 ## Bronnen
 - **Documentatie**: Voor meer diepgaande informatie, bezoek de [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/).

@@ -97,16 +97,22 @@ PDF'leri optimize ederken sorunsuz performans sağlamak için aşağıdakileri g
 Bu kılavuzda, Aspose.PDF for .NET kullanarak PDF'lerdeki görüntüleri nasıl etkili bir şekilde küçülteceğinizi öğrendiniz. Bu adımları izleyerek, kaliteyi düşürmeden dosya boyutlarını önemli ölçüde azaltabilir, belgelerinize daha hızlı erişebilir ve paylaşabilirsiniz.
 Daha sonra, belge işleme yeteneklerinizi daha da artırmak için Aspose.PDF kitaplığının daha gelişmiş özelliklerini keşfedin.
 ## SSS Bölümü
-1. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, deneme amaçlı geçici bir lisans mevcuttur [Burada](https://purchase.aspose.com/temporary-license/).
-2. **Görüntü sıkıştırma kaliteyi etkiler mi?**
-   - Ayarlama `ImageQuality` parametresi boyut ve netlik arasında bir denge bulmanızı sağlar.
-3. **Aspose.PDF .NET Core ile uyumlu mu?**
-   - Evet, hem .NET Framework hem de .NET Core 2.0 ve üzeri sürümlerini destekler.
-4. **PDF'leri toplu modda optimize edebilir miyim?**
-   - Kesinlikle! Uygulama mantığınız içinde birden fazla dosyayı işlemek için döngüleri kullanın.
-5. **Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
+
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, deneme amaçlı geçici bir lisans mevcuttur [Burada](https://purchase.aspose.com/temporary-license/).
+
+**Görüntü sıkıştırma kaliteyi etkiler mi?**  
+Ayarlama `ImageQuality` parametresi boyut ve netlik arasında bir denge bulmanızı sağlar.
+
+**Aspose.PDF .NET Core ile uyumlu mu?**  
+Evet, hem .NET Framework hem de .NET Core 2.0 ve üzeri sürümlerini destekler.
+
+**PDF'leri toplu modda optimize edebilir miyim?**  
+Kesinlikle! Uygulama mantığınız içinde birden fazla dosyayı işlemek için döngüleri kullanın.
+
+**Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
+
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı bilgileri şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/pdf/net/).
 - **İndirmek**: En son sürümü şu adresten edinin: [Sürümler](https://releases.aspose.com/pdf/net/).

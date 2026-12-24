@@ -138,16 +138,21 @@ Seguindo este guia, você aprendeu a carregar e definir uma fonte personalizada 
 Pronto para ir mais longe? Explore os recursos abaixo ou participe das discussões da nossa comunidade!
 
 ## Seção de perguntas frequentes
-1. **se minha fonte não estiver listada no repositório?**
-   - Certifique-se de que a fonte esteja instalada no seu sistema ou use uma fonte alternativa disponível.
-2. **Posso alterar fontes para vários campos de uma só vez?**
-   - Sim, itere sobre os campos do formulário e aplique configurações semelhantes a cada um.
-3. **O Aspose.PDF Java é gratuito para usar?**
-   - Uma versão de teste está disponível; no entanto, é necessária uma licença para funcionalidade completa sem marcas d'água.
-4. **Como lidar com erros durante a manipulação de PDF?**
-   - Implemente blocos try-catch para gerenciar exceções e registrar erros com elegância.
-5. **Este método pode funcionar com outras linguagens de programação suportadas pelo Aspose.PDF?**
-   - Sim, funcionalidades semelhantes estão disponíveis em .NET, C++ e outras versões de linguagem do Aspose.PDF.
+
+**se minha fonte não estiver listada no repositório?**  
+Certifique-se de que a fonte esteja instalada no seu sistema ou use uma fonte alternativa disponível.
+
+**Posso alterar fontes para vários campos de uma só vez?**  
+Sim, itere sobre os campos do formulário e aplique configurações semelhantes a cada um.
+
+**O Aspose.PDF Java é gratuito para usar?**  
+Uma versão de teste está disponível; no entanto, é necessária uma licença para funcionalidade completa sem marcas d'água.
+
+**Como lidar com erros durante a manipulação de PDF?**  
+Implemente blocos try-catch para gerenciar exceções e registrar erros com elegância.
+
+**Este método pode funcionar com outras linguagens de programação suportadas pelo Aspose.PDF?**  
+Sim, funcionalidades semelhantes estão disponíveis em .NET, C++ e outras versões de linguagem do Aspose.PDF.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

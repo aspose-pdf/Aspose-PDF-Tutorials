@@ -152,20 +152,20 @@ Dans ce tutoriel, vous avez appris à extraire des pages spécifiques d'un PDF a
 
 ## Section FAQ
 
-1. **Puis-je extraire des pages non séquentielles à l'aide d'Aspose.PDF ?**
-   - Oui, vous pouvez spécifier plusieurs plages de pages à l'aide d'un seul appel en modifiant le `Extract` paramètres de méthode en conséquence.
-   
-2. **Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Surveillez l’utilisation de la mémoire et envisagez de diviser le traitement en tâches plus petites pour optimiser les performances.
+**Puis-je extraire des pages non séquentielles à l'aide d'Aspose.PDF ?**  
+Oui, vous pouvez spécifier plusieurs plages de pages à l'aide d'un seul appel en modifiant le `Extract` paramètres de méthode en conséquence.
 
-3. **Existe-t-il une assistance gratuite disponible pour les utilisateurs d'Aspose.PDF ?**
-   - Oui, vous pouvez accéder aux forums communautaires et aux [page d'assistance officielle](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
+**Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
+Surveillez l’utilisation de la mémoire et envisagez de diviser le traitement en tâches plus petites pour optimiser les performances.
 
-4. **Quelles sont les alternatives à Aspose.PDF pour .NET ?**
-   - Envisagez des bibliothèques comme iTextSharp ou PDFsharp si vous recherchez des options gratuites ou open source, même si elles n'offrent peut-être pas toutes les fonctionnalités d'Aspose.PDF.
+**Existe-t-il une assistance gratuite disponible pour les utilisateurs d'Aspose.PDF ?**  
+Oui, vous pouvez accéder aux forums communautaires et aux [page d'assistance officielle](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
 
-5. **Puis-je extraire des pages de fichiers PDF protégés par mot de passe ?**
-   - Oui, Aspose.PDF prend en charge l'extraction de pages à partir de documents cryptés ; assurez-vous simplement que vous disposez de la clé de décryptage ou du mot de passe correct.
+**Quelles sont les alternatives à Aspose.PDF pour .NET ?**  
+Envisagez des bibliothèques comme iTextSharp ou PDFsharp si vous recherchez des options gratuites ou open source, même si elles n'offrent peut-être pas toutes les fonctionnalités d'Aspose.PDF.
+
+**Puis-je extraire des pages de fichiers PDF protégés par mot de passe ?**  
+Oui, Aspose.PDF prend en charge l'extraction de pages à partir de documents cryptés ; assurez-vous simplement que vous disposez de la clé de décryptage ou du mot de passe correct.
 
 ## Ressources
 

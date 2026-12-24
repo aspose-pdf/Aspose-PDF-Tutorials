@@ -175,20 +175,20 @@ Ontdek vervolgens de extra functies die Aspose.PDF biedt of integreer deze conve
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Aspose.PDF voor .NET is een bibliotheek waarmee ontwikkelaars PDF-bestanden in .NET-toepassingen kunnen maken, wijzigen en converteren.
-   
-2. **Kan ik de stijl van de paginarand aanpassen bij het converteren van PDF's naar HTML?**
-   - Ja, u kunt verschillende randstijlen configureren met `HtmlSaveOptions`.
+**Wat is Aspose.PDF voor .NET?**  
+Aspose.PDF voor .NET is een bibliotheek waarmee ontwikkelaars PDF-bestanden in .NET-toepassingen kunnen maken, wijzigen en converteren.
 
-3. **Hoe ga ik om met grote PDF-documenten tijdens de conversie?**
-   - Gebruik geheugenefficiënte technieken zoals `MemoryStream` en batchverwerking.
+**Kan ik de stijl van de paginarand aanpassen bij het converteren van PDF's naar HTML?**  
+Ja, u kunt verschillende randstijlen configureren met `HtmlSaveOptions`.
 
-4. **Is Aspose.PDF voor .NET compatibel met alle .NET-versies?**
-   - Zowel .NET Framework als .NET Core worden ondersteund, maar controleer altijd de meest recente compatibiliteitsinformatie op hun documentatiesite.
+**Hoe ga ik om met grote PDF-documenten tijdens de conversie?**  
+Gebruik geheugenefficiënte technieken zoals `MemoryStream` en batchverwerking.
 
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp van experts uit de gemeenschap en Aspose-personeel.
+**Is Aspose.PDF voor .NET compatibel met alle .NET-versies?**  
+Zowel .NET Framework als .NET Core worden ondersteund, maar controleer altijd de meest recente compatibiliteitsinformatie op hun documentatiesite.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp van experts uit de gemeenschap en Aspose-personeel.
 
 ## Bronnen
 

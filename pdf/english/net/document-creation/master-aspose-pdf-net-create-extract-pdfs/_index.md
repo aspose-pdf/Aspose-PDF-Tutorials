@@ -145,20 +145,20 @@ Ready to start implementing these powerful features? Dive in and transform how y
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF for .NET?**
-   - Install via NuGet Package Manager or .NET CLI as described above.
+**How do I install Aspose.PDF for .NET?**  
+Install via NuGet Package Manager or .NET CLI as described above.
 
-2. **Can I modify the font size of text fragments dynamically?**
-   - Yes, use `TextFragment.TextState.FontSize` to set different sizes programmatically.
+**Can I modify the font size of text fragments dynamically?**  
+Yes, use `TextFragment.TextState.FontSize` to set different sizes programmatically.
 
-3. **Is it possible to extract content from multiple pages at once?**
-   - Iterate over `doc.Pages` and apply `GetNotifications()` for each page individually.
+**Is it possible to extract content from multiple pages at once?**  
+Iterate over `doc.Pages` and apply `GetNotifications()` for each page individually.
 
-4. **What should I do if my document fails to save correctly?**
-   - Check file paths, permissions, and ensure the Aspose.PDF library is updated.
+**What should I do if my document fails to save correctly?**  
+Check file paths, permissions, and ensure the Aspose.PDF library is updated.
 
-5. **Can Aspose.PDF handle encrypted PDFs?**
-   - Yes, but you may need to provide a decryption key or password depending on the encryption level.
+**Can Aspose.PDF handle encrypted PDFs?**  
+Yes, but you may need to provide a decryption key or password depending on the encryption level.
 
 ## Resources
 

@@ -141,16 +141,20 @@ Seguindo este guia, você aprendeu a assinar digitalmente PDFs usando o Aspose.P
 
 ## Seção de perguntas frequentes
 
-1. **O que é PKCS#1?**
-   - Um padrão criptográfico para criação segura de assinaturas.
-2. **Como obtenho uma avaliação gratuita do Aspose.PDF?**
-   - Visite o [Teste grátis](https://releases.aspose.com/pdf/net/) página em seu site.
-3. **Posso assinar várias páginas de uma só vez?**
-   - Sim, você pode especificar detalhes de assinatura diferentes para cada página.
-4. **E se minha assinatura digital não estiver aparecendo corretamente?**
-   - Verifique as configurações do retângulo e os caminhos da imagem.
-5. **Quão seguro é o processo de assinatura do Aspose.PDF?**
-   - Ele usa métodos de criptografia padrão da indústria, garantindo segurança robusta.
+**O que é PKCS#1?**  
+Um padrão criptográfico para criação segura de assinaturas.
+
+**Como obtenho uma avaliação gratuita do Aspose.PDF?**  
+Visite o [Teste grátis](https://releases.aspose.com/pdf/net/) página em seu site.
+
+**Posso assinar várias páginas de uma só vez?**  
+Sim, você pode especificar detalhes de assinatura diferentes para cada página.
+
+**E se minha assinatura digital não estiver aparecendo corretamente?**  
+Verifique as configurações do retângulo e os caminhos da imagem.
+
+**Quão seguro é o processo de assinatura do Aspose.PDF?**  
+Ele usa métodos de criptografia padrão da indústria, garantindo segurança robusta.
 
 ## Recursos
 

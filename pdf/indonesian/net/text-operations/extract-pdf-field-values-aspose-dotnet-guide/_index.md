@@ -151,16 +151,20 @@ Siap untuk memulai? Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/p
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.PDF for .NET digunakan?**
-   - Aspose.PDF untuk .NET adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengekstrak data dari dokumen PDF dalam aplikasi C#.
-2. **Bisakah saya mengekstrak nilai dari PDF yang dilindungi kata sandi?**
-   - Ya, tetapi Anda harus membuka kunci dokumen terlebih dahulu menggunakan fitur dekripsi Aspose.PDF.
-3. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Memanfaatkan pemrosesan batch dan memastikan manajemen memori yang tepat dengan `Dispose()` panggilan.
-4. **Jenis bidang formulir apa yang dapat diekstrak?**
-   - Semua jenis bidang formulir standar, termasuk kotak teks, tombol radio, kotak centang, dan banyak lagi.
-5. **Apakah Aspose.PDF untuk .NET cocok untuk penggunaan komersial?**
-   - Tentu saja, tetapi pastikan Anda memiliki lisensi yang sesuai dengan kebutuhan penggunaan Anda.
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Aspose.PDF untuk .NET adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengekstrak data dari dokumen PDF dalam aplikasi C#.
+
+**Bisakah saya mengekstrak nilai dari PDF yang dilindungi kata sandi?**  
+Ya, tetapi Anda harus membuka kunci dokumen terlebih dahulu menggunakan fitur dekripsi Aspose.PDF.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Memanfaatkan pemrosesan batch dan memastikan manajemen memori yang tepat dengan `Dispose()` panggilan.
+
+**Jenis bidang formulir apa yang dapat diekstrak?**  
+Semua jenis bidang formulir standar, termasuk kotak teks, tombol radio, kotak centang, dan banyak lagi.
+
+**Apakah Aspose.PDF untuk .NET cocok untuk penggunaan komersial?**  
+Tentu saja, tetapi pastikan Anda memiliki lisensi yang sesuai dengan kebutuhan penggunaan Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/)

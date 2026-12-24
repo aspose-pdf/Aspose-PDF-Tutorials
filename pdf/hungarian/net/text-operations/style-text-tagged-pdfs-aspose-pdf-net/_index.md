@@ -139,16 +139,21 @@ Az Aspose.PDF további funkcióinak felfedezéséhez érdemes lehet kipróbálni
 Javasoljuk, hogy próbáld ki a ma tárgyalt megoldást a projektjeidben, és nézd meg, hogyan javíthatja a dokumentumkészítési folyamataidat. Jó programozást!
 
 ## GYIK szekció
-1. **Hogyan biztosíthatom, hogy a címkézett PDF-em akadálymentes legyen?**
-   - Használjon értelmes címeket, nyelvi beállításokat és strukturált címkéket az akadálymentesítés javítása érdekében.
-2. **Több szöveges elemet is formázhatok egyetlen bekezdésen belül?**
-   - Igen, különböző stílusokat alkalmazhat szövegrészekre a következő használatával: `SpanElement`.
-3. **Milyen gyakori problémák merülnek fel a PDF-fájlok szövegformázásakor?**
-   - Gyakori problémák lehetnek a helytelen színkódok vagy betűméret-egységek; győződjön meg róla, hogy ezek a paraméterek a megfelelő formátumot követik.
-4. **Az Aspose.PDF kompatibilis az összes .NET verzióval?**
-   - Igen, számos .NET keretrendszert és a .NET Core-t támogatja.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose PDF fóruma](https://forum.aspose.com/c/pdf/10) közösségi támogatásért, vagy tekintse meg a hivatalos dokumentációt.
+
+**Hogyan biztosíthatom, hogy a címkézett PDF-em akadálymentes legyen?**  
+Használjon értelmes címeket, nyelvi beállításokat és strukturált címkéket az akadálymentesítés javítása érdekében.
+
+**Több szöveges elemet is formázhatok egyetlen bekezdésen belül?**  
+Igen, különböző stílusokat alkalmazhat szövegrészekre a következő használatával: `SpanElement`.
+
+**Milyen gyakori problémák merülnek fel a PDF-fájlok szövegformázásakor?**  
+Gyakori problémák lehetnek a helytelen színkódok vagy betűméret-egységek; győződjön meg róla, hogy ezek a paraméterek a megfelelő formátumot követik.
+
+**Az Aspose.PDF kompatibilis az összes .NET verzióval?**  
+Igen, számos .NET keretrendszert és a .NET Core-t támogatja.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose PDF fóruma](https://forum.aspose.com/c/pdf/10) közösségi támogatásért, vagy tekintse meg a hivatalos dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose PDF dokumentációja](https://reference.aspose.com/pdf/net/)

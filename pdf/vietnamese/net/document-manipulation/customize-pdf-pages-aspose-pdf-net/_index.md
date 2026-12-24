@@ -165,20 +165,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng các phương pháp cài đặt được cung cấp ở trên thông qua .NET CLI, Package Manager hoặc NuGet UI.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng các phương pháp cài đặt được cung cấp ở trên thông qua .NET CLI, Package Manager hoặc NuGet UI.
 
-2. **Tôi có thể chỉnh sửa nhiều trang cùng lúc không?**
-   - Có, hãy chỉ định một mảng số trang trong `pEditor.ProcessPages`.
+**Tôi có thể chỉnh sửa nhiều trang cùng lúc không?**  
+Có, hãy chỉ định một mảng số trang trong `pEditor.ProcessPages`.
 
-3. **Mức thu phóng mặc định khi chỉnh sửa PDF là bao nhiêu?**
-   - Hệ số thu phóng mặc định là 100%, nhưng bạn có thể điều chỉnh bằng cách sử dụng `pEditor.Zoom`.
+**Mức thu phóng mặc định khi chỉnh sửa PDF là bao nhiêu?**  
+Hệ số thu phóng mặc định là 100%, nhưng bạn có thể điều chỉnh bằng cách sử dụng `pEditor.Zoom`.
 
-4. **Làm thế nào để xoay trang theo các góc khác nhau?**
-   - Sử dụng `pEditor.Rotation` và đặt mức độ (ví dụ: 90, 180).
+**Làm thế nào để xoay trang theo các góc khác nhau?**  
+Sử dụng `pEditor.Rotation` và đặt mức độ (ví dụ: 90, 180).
 
-5. **Có những loại chuyển tiếp nào trong Aspose.PDF?**
-   - Có thể áp dụng nhiều hiệu ứng chuyển tiếp khác nhau; tham khảo tài liệu để biết chi tiết.
+**Có những loại chuyển tiếp nào trong Aspose.PDF?**  
+Có thể áp dụng nhiều hiệu ứng chuyển tiếp khác nhau; tham khảo tài liệu để biết chi tiết.
 
 ## Tài nguyên
 

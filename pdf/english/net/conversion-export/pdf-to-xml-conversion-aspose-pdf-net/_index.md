@@ -136,16 +136,21 @@ Converting PDFs to XML using Aspose.PDF for .NET is a powerful way to unlock the
 **Call-to-action**: Implement this solution today and elevate your document processing capabilities!
 
 ## FAQ Section
-1. **Can I convert PDFs without purchasing a license?**
-   - Yes, you can use the free trial version for testing purposes.
-2. **What are the limitations of the free trial?**
-   - The free trial may have watermarks on output files and usage restrictions after 30 days.
-3. **Is it possible to batch convert multiple PDFs at once?**
-   - While this guide focuses on single-file conversion, you can loop through a directory of PDFs for batch processing.
-4. **Can I customize the XML structure during conversion?**
-   - The `MobiXml` format is predefined; however, you may manipulate the resulting XML post-conversion to fit your needs.
-5. **What should I do if my converted XML file appears corrupted?**
-   - Ensure that your input PDFs are not encrypted or corrupted and check for any exceptions thrown during conversion.
+
+**Can I convert PDFs without purchasing a license?**  
+Yes, you can use the free trial version for testing purposes.
+
+**What are the limitations of the free trial?**  
+The free trial may have watermarks on output files and usage restrictions after 30 days.
+
+**Is it possible to batch convert multiple PDFs at once?**  
+While this guide focuses on single-file conversion, you can loop through a directory of PDFs for batch processing.
+
+**Can I customize the XML structure during conversion?**  
+The `MobiXml` format is predefined; however, you may manipulate the resulting XML post-conversion to fit your needs.
+
+**What should I do if my converted XML file appears corrupted?**  
+Ensure that your input PDFs are not encrypted or corrupted and check for any exceptions thrown during conversion.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

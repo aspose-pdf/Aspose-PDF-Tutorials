@@ -144,20 +144,21 @@ Teraz wiesz, jak dodać stempel tekstowy do pliku PDF za pomocą Aspose.PDF dla 
 - Poznaj bardziej zaawansowane funkcje oferowane przez Aspose.PDF.
 
 ## Sekcja FAQ (H2)
-1. **Jak dodać wiele znaczków do pliku PDF?** 
-   Możesz utworzyć dodatkowe `TextStamp` obiekty i użyj `AddStamp()` metodę na różnych stronach lub w różnych sekcjach dokumentu.
 
-2. **Czy mogę zmienić kąt obrotu znaczka?**
-   Tak, użyj `Rotate` właściwość umożliwiająca ustawienie dowolnego żądanego kąta przy użyciu wstępnie zdefiniowanych stałych, takich jak `Rotation.on90`.
+**Jak dodać wiele znaczków do pliku PDF?**  
+Możesz utworzyć dodatkowe `TextStamp` obiekty i użyj `AddStamp()` metodę na różnych stronach lub w różnych sekcjach dokumentu.
 
-3. **Czy można dodawać stemple tekstowe w językach innych niż angielski?**
-   Oczywiście! Aspose.PDF obsługuje szeroki zakres czcionek dla różnych skryptów i języków.
+**Czy mogę zmienić kąt obrotu znaczka?**  
+Tak, użyj `Rotate` właściwość umożliwiająca ustawienie dowolnego żądanego kąta przy użyciu wstępnie zdefiniowanych stałych, takich jak `Rotation.on90`.
 
-4. **A co jeśli zamiast tego będę chciał dodać stempel obrazkowy?**
-   Możesz użyć `ImageStamp` klasa umożliwiająca dodawanie obrazów jako znaczków, która oferuje podobne opcje dostosowywania.
+**Czy można dodawać stemple tekstowe w językach innych niż angielski?**  
+Oczywiście! Aspose.PDF obsługuje szeroki zakres czcionek dla różnych skryptów i języków.
 
-5. **Jak radzić sobie z błędami podczas zapisywania pliku PDF?**
-   Stosuj bloki try-catch przy operacjach zapisywania i sprawdzaj szczegóły wyjątku w celu rozwiązania problemu.
+**A co jeśli zamiast tego będę chciał dodać stempel obrazkowy?**  
+Możesz użyć `ImageStamp` klasa umożliwiająca dodawanie obrazów jako znaczków, która oferuje podobne opcje dostosowywania.
+
+**Jak radzić sobie z błędami podczas zapisywania pliku PDF?**  
+Stosuj bloki try-catch przy operacjach zapisywania i sprawdzaj szczegóły wyjątku w celu rozwiązania problemu.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

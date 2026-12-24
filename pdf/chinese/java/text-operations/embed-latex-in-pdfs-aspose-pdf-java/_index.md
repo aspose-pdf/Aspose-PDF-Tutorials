@@ -168,20 +168,20 @@ doc.save("output/Script_out.pdf");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.PDF for Java？**
-   - 它是一个库，使开发人员能够在 Java 应用程序中创建和操作 PDF 文件。
+**什么是 Aspose.PDF for Java？**  
+它是一个库，使开发人员能够在 Java 应用程序中创建和操作 PDF 文件。
 
-2. **如何解决 LaTeX 脚本中的渲染问题？**
-   - 验证 LaTeX 代码的语法并确保包含所有必要的包。
+**如何解决 LaTeX 脚本中的渲染问题？**  
+验证 LaTeX 代码的语法并确保包含所有必要的包。
 
-3. **我可以将 Aspose.PDF 用于商业项目吗？**
-   - 是的，您可以购买许可证以供长期商业使用。
+**我可以将 Aspose.PDF 用于商业项目吗？**  
+是的，您可以购买许可证以供长期商业使用。
 
-4. **如果我的文档太大该怎么办？**
-   - 通过减小图像尺寸和删除未使用的字体进行优化，以减小 PDF 大小。
+**如果我的文档太大该怎么办？**  
+通过减小图像尺寸和删除未使用的字体进行优化，以减小 PDF 大小。
 
-5. **在哪里可以找到更多使用 Java 的 Aspose.PDF 的示例？**
-   - 访问 [Aspose 的文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和示例。
+**在哪里可以找到更多使用 Java 的 Aspose.PDF 的示例？**  
+访问 [Aspose 的文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和示例。
 
 ## 资源
 

@@ -179,16 +179,21 @@ Anda kini telah menguasai dasar-dasar Aspose.PDF untuk .NET. Mulai dari menyiapk
 **Ajakan Bertindak:** Pelajari dokumentasi Aspose.PDF [Di Sini](https://reference.aspose.com/pdf/net/) dan mulailah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan metode yang hemat memori seperti `TextAbsorber` untuk ekstraksi teks.
-2. **Bisakah Aspose.PDF mendukung operasi multi-utas?**
-   - Ya, tetapi pastikan keamanan thread saat memanipulasi sumber daya bersama.
-3. **Apa saja pilihan lisensi untuk Aspose.PDF?**
-   - Jelajahi uji coba gratis, lisensi sementara, atau beli lisensi penuh berdasarkan kebutuhan Anda.
-4. **Bagaimana cara mengonversi PDF ke format lain?**
-   - Menggunakan `SaveFormat` untuk menentukan jenis keluaran seperti Word atau Excel selama konversi.
-5. **Apakah ada dukungan komunitas untuk masalah Aspose.PDF?**
-   - Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan metode yang hemat memori seperti `TextAbsorber` untuk ekstraksi teks.
+
+**Bisakah Aspose.PDF mendukung operasi multi-utas?**  
+Ya, tetapi pastikan keamanan thread saat memanipulasi sumber daya bersama.
+
+**Apa saja pilihan lisensi untuk Aspose.PDF?**  
+Jelajahi uji coba gratis, lisensi sementara, atau beli lisensi penuh berdasarkan kebutuhan Anda.
+
+**Bagaimana cara mengonversi PDF ke format lain?**  
+Menggunakan `SaveFormat` untuk menentukan jenis keluaran seperti Word atau Excel selama konversi.
+
+**Apakah ada dukungan komunitas untuk masalah Aspose.PDF?**  
+Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi:** Panduan lengkap dan referensi API tersedia di [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/).

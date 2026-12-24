@@ -132,20 +132,20 @@ cvar assemblyVersion = BuildVersionInfo.AssemblyVersion;
 
 ## FAQ 섹션
 
-1. **시스템의 인터넷 접속이 제한된 경우 Aspose.PDF를 어떻게 설치합니까?**  
-   패키지와 해당 종속성을 수동으로 다운로드할 수 있습니다. [Aspose 다운로드](https://releases.aspose.com/pdf/net/) 그런 다음 프로젝트에 추가하세요.
+**시스템의 인터넷 접속이 제한된 경우 Aspose.PDF를 어떻게 설치합니까?**  
+패키지와 해당 종속성을 수동으로 다운로드할 수 있습니다. [Aspose 다운로드](https://releases.aspose.com/pdf/net/) 그런 다음 프로젝트에 추가하세요.
 
-2. **.NET 프로젝트에서 버전 검색과 관련하여 흔히 발생하는 문제는 무엇입니까?**  
-   모든 NuGet 패키지가 최신 상태인지 확인하세요. 오래된 라이브러리로 인해 버전 데이터 검색에서 불일치가 발생할 수 있습니다.
+**.NET 프로젝트에서 버전 검색과 관련하여 흔히 발생하는 문제는 무엇입니까?**  
+모든 NuGet 패키지가 최신 상태인지 확인하세요. 오래된 라이브러리로 인해 버전 데이터 검색에서 불일치가 발생할 수 있습니다.
 
-3. **Aspose.PDF를 무료로 사용할 수 있나요?**  
-   네, 다음으로 시작할 수 있습니다. [무료 체험](https://releases.aspose.com/pdf/net/) 라이선스를 구매하기 전에 기능을 평가해보세요.
+**Aspose.PDF를 무료로 사용할 수 있나요?**  
+네, 다음으로 시작할 수 있습니다. [무료 체험](https://releases.aspose.com/pdf/net/) 라이선스를 구매하기 전에 기능을 평가해보세요.
 
-4. **Aspose.PDF에 문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
-   Aspose 커뮤니티 포럼을 방문하세요 [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10) 개발자와 Aspose 지원 직원 모두에게 도움을 요청하세요.
+**Aspose.PDF에 문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+Aspose 커뮤니티 포럼을 방문하세요 [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10) 개발자와 Aspose 지원 직원 모두에게 도움을 요청하세요.
 
-5. **Aspose.PDF를 사용하지 않고 버전 정보를 검색할 수 있나요?**  
-   .NET에서 어셈블리 메타데이터에 직접 액세스할 수 있지만 Aspose.PDF를 활용하면 PDF 관련 기능을 추가로 제공하여 프로세스가 간소화됩니다.
+**Aspose.PDF를 사용하지 않고 버전 정보를 검색할 수 있나요?**  
+.NET에서 어셈블리 메타데이터에 직접 액세스할 수 있지만 Aspose.PDF를 활용하면 PDF 관련 기능을 추가로 제공하여 프로세스가 간소화됩니다.
 
 ## 자원
 - [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/)

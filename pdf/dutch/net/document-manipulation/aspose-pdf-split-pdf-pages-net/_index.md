@@ -113,20 +113,21 @@ Ontdek nog meer door deze functionaliteit te integreren in grotere applicaties o
 **Oproep tot actie**Probeer deze oplossing in uw volgende project uit en ontgrendel het volledige potentieel van het moeiteloos beheren van PDF-documenten!
 
 ## FAQ-sectie
-1. **Kan ik een met een wachtwoord beveiligd PDF-bestand splitsen?**
-   - U moet het juiste wachtwoord invoeren wanneer u het document opent met Aspose.PDF's `Document` klas.
 
-2. **Hoe verwerkt Aspose.PDF grote bestanden efficiënt?**
-   - Het maakt gebruik van efficiënte geheugenbeheertechnieken en staat batchverwerking toe voor optimale prestaties.
+**Kan ik een met een wachtwoord beveiligd PDF-bestand splitsen?**  
+U moet het juiste wachtwoord invoeren wanneer u het document opent met Aspose.PDF's `Document` klas.
 
-3. **Is het splitsen van PDF's ook mogelijk in .NET Core?**
-   - Ja, Aspose.PDF ondersteunt zowel .NET Framework- als .NET Core-omgevingen.
+**Hoe verwerkt Aspose.PDF grote bestanden efficiënt?**  
+Het maakt gebruik van efficiënte geheugenbeheertechnieken en staat batchverwerking toe voor optimale prestaties.
 
-4. **Kan ik de namen van de uitvoerbestanden aanpassen bij het opslaan van gesplitste pagina's?**
-   - Absoluut! Wijzig de `newDocument.Save` pad om eventuele gewenste naamgevingsconventies op te nemen.
+**Is het splitsen van PDF's ook mogelijk in .NET Core?**  
+Ja, Aspose.PDF ondersteunt zowel .NET Framework- als .NET Core-omgevingen.
 
-5. **Wat moet ik doen als ik tijdens de verwerking de foutmelding 'bestand niet gevonden' krijg?**
-   - Controleer de directorypaden nogmaals en zorg ervoor dat alle benodigde machtigingen voor het lezen en schrijven van bestanden zijn ingesteld.
+**Kan ik de namen van de uitvoerbestanden aanpassen bij het opslaan van gesplitste pagina's?**  
+Absoluut! Wijzig de `newDocument.Save` pad om eventuele gewenste naamgevingsconventies op te nemen.
+
+**Wat moet ik doen als ik tijdens de verwerking de foutmelding 'bestand niet gevonden' krijg?**  
+Controleer de directorypaden nogmaals en zorg ervoor dat alle benodigde machtigingen voor het lezen en schrijven van bestanden zijn ingesteld.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

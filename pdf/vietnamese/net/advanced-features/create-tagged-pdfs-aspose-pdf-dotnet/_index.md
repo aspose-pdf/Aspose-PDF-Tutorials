@@ -153,16 +153,21 @@ Khám phá thêm các tính năng của Aspose.PDF bằng cách thử nghiệm v
 Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học hôm nay và bắt đầu tạo các tệp PDF dễ truy cập hơn!
 
 ## Phần Câu hỏi thường gặp
-1. **PDF có gắn thẻ là gì?**
-   - Tệp PDF được gắn thẻ bao gồm các thành phần có cấu trúc cung cấp thông tin ngữ nghĩa về nội dung, tăng cường khả năng truy cập cho trình đọc màn hình.
-2. **Làm thế nào tôi có thể dùng thử Aspose.PDF miễn phí?**
-   - Tải xuống phiên bản dùng thử từ [Trang phát hành của Aspose](https://releases.aspose.com/pdf/net/).
-3. **Tôi có thể sử dụng Aspose.PDF với .NET Core không?**
-   - Có, Aspose.PDF hỗ trợ các ứng dụng .NET Core.
-4. **Văn bản thay thế trong PDF có tác dụng gì?**
-   - Văn bản thay thế cung cấp mô tả cho hình ảnh và hình minh họa, hỗ trợ người dùng khiếm thị sử dụng trình đọc màn hình.
-5. **Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.PDF?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng hỗ trợ và hướng dẫn.
+
+**PDF có gắn thẻ là gì?**  
+Tệp PDF được gắn thẻ bao gồm các thành phần có cấu trúc cung cấp thông tin ngữ nghĩa về nội dung, tăng cường khả năng truy cập cho trình đọc màn hình.
+
+**Làm thế nào tôi có thể dùng thử Aspose.PDF miễn phí?**  
+Tải xuống phiên bản dùng thử từ [Trang phát hành của Aspose](https://releases.aspose.com/pdf/net/).
+
+**Tôi có thể sử dụng Aspose.PDF với .NET Core không?**  
+Có, Aspose.PDF hỗ trợ các ứng dụng .NET Core.
+
+**Văn bản thay thế trong PDF có tác dụng gì?**  
+Văn bản thay thế cung cấp mô tả cho hình ảnh và hình minh họa, hỗ trợ người dùng khiếm thị sử dụng trình đọc màn hình.
+
+**Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.PDF?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng hỗ trợ và hướng dẫn.
 
 ## Tài nguyên
 - **Tài liệu**: Truy cập hướng dẫn toàn diện tại [Tài liệu PDF .NET của Aspose](https://reference.aspose.com/pdf/net/)

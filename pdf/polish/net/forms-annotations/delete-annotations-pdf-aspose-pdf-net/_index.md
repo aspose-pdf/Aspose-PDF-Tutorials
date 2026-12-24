@@ -121,20 +121,20 @@ Gotowy na głębsze zanurzenie? Wdróż te techniki w swoim kolejnym projekcie j
 
 ## Sekcja FAQ
 
-1. **Jak usunąć wszystkie adnotacje ze strony?**
-   - Używać `Annotations.Delete()` bez indeksu, aby usunąć wszystkie adnotacje na tej stronie.
+**Jak usunąć wszystkie adnotacje ze strony?**  
+Używać `Annotations.Delete()` bez indeksu, aby usunąć wszystkie adnotacje na tej stronie.
 
-2. **Czy mogę używać Aspose.PDF dla .NET z innymi językami programowania?**
-   - Aspose.PDF jest przeznaczony przede wszystkim dla platformy .NET, ale podobne biblioteki istnieją również dla platform Java i C++.
+**Czy mogę używać Aspose.PDF dla .NET z innymi językami programowania?**  
+Aspose.PDF jest przeznaczony przede wszystkim dla platformy .NET, ale podobne biblioteki istnieją również dla platform Java i C++.
 
-3. **Czy można usuwać określone typy adnotacji?**
-   - Tak, możesz filtrować adnotacje według typu, używając właściwości takich jak `AnnotationType`.
+**Czy można usuwać określone typy adnotacji?**  
+Tak, możesz filtrować adnotacje według typu, używając właściwości takich jak `AnnotationType`.
 
-4. **Co zrobić, jeśli wystąpią problemy z licencją Aspose.PDF?**
-   - Upewnij się, że licencja jest poprawnie skonfigurowana w Twoim projekcie; skonsultuj się [Wsparcie Aspose](https://forum.aspose.com/c/pdf/10) po pomoc.
+**Co zrobić, jeśli wystąpią problemy z licencją Aspose.PDF?**  
+Upewnij się, że licencja jest poprawnie skonfigurowana w Twoim projekcie; skonsultuj się [Wsparcie Aspose](https://forum.aspose.com/c/pdf/10) po pomoc.
 
-5. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Należy rozważyć optymalizację obsługi plików i wykorzystania pamięci, tak jak omówiono wcześniej.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Należy rozważyć optymalizację obsługi plików i wykorzystania pamięci, tak jak omówiono wcześniej.
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -134,20 +134,20 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? [Aspose.PDF belgele
 
 ## SSS Bölümü
 
-1. **PDF/A nedir?**
-   - Taşınabilir Arşivleme Belge Formatı elektronik belgelerin uzun süreli saklanmasını sağlar.
+**PDF/A nedir?**  
+Taşınabilir Arşivleme Belge Formatı elektronik belgelerin uzun süreli saklanmasını sağlar.
 
-2. **Aspose.PDF ile PDF/A olmayan dosyaları doğrulayabilir miyim?**
-   - Aspose.PDF, PDF/A standartlarına göre doğrulamaya odaklanır; diğer dosya biçimleri farklı araçlar veya kütüphaneler gerektirir.
+**Aspose.PDF ile PDF/A olmayan dosyaları doğrulayabilir miyim?**  
+Aspose.PDF, PDF/A standartlarına göre doğrulamaya odaklanır; diğer dosya biçimleri farklı araçlar veya kütüphaneler gerektirir.
 
-3. **Doğrulama hatalarını nasıl hallederim?**
-   - Oluşturulan XML raporunu belirli sorunlar açısından inceleyin ve bunları çözmek için belgenizi buna göre ayarlayın.
+**Doğrulama hatalarını nasıl hallederim?**  
+Oluşturulan XML raporunu belirli sorunlar açısından inceleyin ve bunları çözmek için belgenizi buna göre ayarlayın.
 
-4. **Toplu modda PDF/A doğrulamasını otomatikleştirmenin bir yolu var mı?**
-   - Evet, birden fazla belge üzerinde yineleme yapan ve doğrulama sürecini verimli bir şekilde otomatikleştiren komut dosyaları oluşturun.
+**Toplu modda PDF/A doğrulamasını otomatikleştirmenin bir yolu var mı?**  
+Evet, birden fazla belge üzerinde yineleme yapan ve doğrulama sürecini verimli bir şekilde otomatikleştiren komut dosyaları oluşturun.
 
-5. **PDF/A-1a ile PDF/A-1b arasındaki farklar nelerdir?**
-   - PDF/A-1a, kullanılan tüm yazı tiplerinin gömülmesini gerektirirken, PDF/A-1b bu gerekliliğe sahip değildir ancak renk yönetimi özelliklerini destekler.
+**PDF/A-1a ile PDF/A-1b arasındaki farklar nelerdir?**  
+PDF/A-1a, kullanılan tüm yazı tiplerinin gömülmesini gerektirirken, PDF/A-1b bu gerekliliğe sahip değildir ancak renk yönetimi özelliklerini destekler.
 
 ## Kaynaklar
 

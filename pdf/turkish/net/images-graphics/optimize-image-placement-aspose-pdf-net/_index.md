@@ -154,20 +154,20 @@ Aspose.PDF işlevlerini daha büyük projelere entegre ederek veya farklı belge
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için tasarlanmış bir kütüphane.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için tasarlanmış bir kütüphane.
 
-2. **Visual Studio'yu kullanarak .NET için Aspose.PDF'yi nasıl yüklerim?**
-   - "Aspose.PDF" dosyasını aramak ve yüklemek için NuGet Paket Yöneticisi'ni kullanın.
+**Visual Studio'yu kullanarak .NET için Aspose.PDF'yi nasıl yüklerim?**  
+"Aspose.PDF" dosyasını aramak ve yüklemek için NuGet Paket Yöneticisi'ni kullanın.
 
-3. **Bu kütüphaneyi .NET Core projelerinde kullanabilir miyim?**
-   - Evet, Aspose.PDF hem .NET Framework'ü hem de .NET Core'u destekler.
+**Bu kütüphaneyi .NET Core projelerinde kullanabilir miyim?**  
+Evet, Aspose.PDF hem .NET Framework'ü hem de .NET Core'u destekler.
 
-4. **Aspose.PDF için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz deneme, geçici lisans veya tam lisans satın alma yer alıyor.
+**Aspose.PDF için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, geçici lisans veya tam lisans satın alma yer alıyor.
 
-5. **Aspose.PDF kullanarak PDF'lerdeki görüntü performansını nasıl optimize edebilirim?**
-   - İşleme sırasında görüntü çözünürlüklerini ayarlayın ve kaynak kullanımını etkin bir şekilde yönetin.
+**Aspose.PDF kullanarak PDF'lerdeki görüntü performansını nasıl optimize edebilirim?**  
+İşleme sırasında görüntü çözünürlüklerini ayarlayın ve kaynak kullanımını etkin bir şekilde yönetin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

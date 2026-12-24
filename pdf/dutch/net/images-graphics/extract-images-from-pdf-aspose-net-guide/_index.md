@@ -152,16 +152,20 @@ Klaar om deze oplossing in een project te implementeren? Probeer het uit!
 
 ## FAQ-sectie
 
-1. **Kan ik afbeeldingen uit wachtwoordbeveiligde PDF's halen met Aspose.PDF voor .NET?** 
-   Ja, door het juiste wachtwoord op te geven bij het koppelen van het document.
-2. **Als welke afbeeldingsformaten kan ik geëxtraheerde afbeeldingen opslaan?** 
-   U kunt formaten zoals JPEG, PNG, enz. opgeven op basis van uw behoeften.
-3. **Hoe ga ik om met fouten tijdens het extraheren?** 
-   Implementeer try-catch-blokken rondom extractielogica om uitzonderingen op een elegante manier te beheren.
-4. **Is het mogelijk om alleen specifieke pagina's te extraheren?**
-   Ja, stel het paginabereik in met `pdfExtractor.StartPage` En `pdfExtractor.EndPage`.
-5. **Wat als ik andere mediatypen uit een PDF wil halen?** 
-   Aspose.PDF ondersteunt het extraheren van tekst, bijlagen en meer. Raadpleeg de documentatie voor meer informatie.
+**Kan ik afbeeldingen uit wachtwoordbeveiligde PDF's halen met Aspose.PDF voor .NET?**  
+Ja, door het juiste wachtwoord op te geven bij het koppelen van het document.
+
+**Als welke afbeeldingsformaten kan ik geëxtraheerde afbeeldingen opslaan?**  
+U kunt formaten zoals JPEG, PNG, enz. opgeven op basis van uw behoeften.
+
+**Hoe ga ik om met fouten tijdens het extraheren?**  
+Implementeer try-catch-blokken rondom extractielogica om uitzonderingen op een elegante manier te beheren.
+
+**Is het mogelijk om alleen specifieke pagina's te extraheren?**  
+Ja, stel het paginabereik in met `pdfExtractor.StartPage` En `pdfExtractor.EndPage`.
+
+**Wat als ik andere mediatypen uit een PDF wil halen?**  
+Aspose.PDF ondersteunt het extraheren van tekst, bijlagen en meer. Raadpleeg de documentatie voor meer informatie.
 
 ## Bronnen
 - [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

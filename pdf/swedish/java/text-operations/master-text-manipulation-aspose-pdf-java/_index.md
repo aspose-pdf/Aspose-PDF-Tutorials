@@ -166,20 +166,20 @@ Nästa steg? Försök att tillämpa dessa tekniker i dina projekt eller utforska
 
 ## FAQ-sektion
 
-1. **Hur ansöker jag om en tillfällig licens?**
-   - Ladda ner den från [Asposes webbplats](https://purchase.aspose.com/temporary-license/) och inkludera det i din kod med hjälp av `License.setLicense("path-to-license");`.
+**Hur ansöker jag om en tillfällig licens?**  
+Ladda ner den från [Asposes webbplats](https://purchase.aspose.com/temporary-license/) och inkludera det i din kod med hjälp av `License.setLicense("path-to-license");`.
 
-2. **Kan Aspose.PDF hantera krypterade PDF-filer?**
-   - Ja, med rätt dekrypteringsnyckel eller lösenord.
+**Kan Aspose.PDF hantera krypterade PDF-filer?**  
+Ja, med rätt dekrypteringsnyckel eller lösenord.
 
-3. **Vad händer om jag stöter på prestandaproblem?**
-   - Optimera rektangelstorlekar och bearbeta dokument sida för sida för att minska minnesbelastningen.
+**Vad händer om jag stöter på prestandaproblem?**  
+Optimera rektangelstorlekar och bearbeta dokument sida för sida för att minska minnesbelastningen.
 
-4. **Är det möjligt att ersätta text på flera sidor?**
-   - Du kan gå igenom varje sida med hjälp av `doc.getPages().size()` och tillämpa samma logik.
+**Är det möjligt att ersätta text på flera sidor?**  
+Du kan gå igenom varje sida med hjälp av `doc.getPages().size()` och tillämpa samma logik.
 
-5. **Hur säkerställer jag exakta rektangelkoordinater?**
-   - Använd PDF-visare som visar koordinatnät eller Aspose.PDF-verktyg för noggranna mätningar.
+**Hur säkerställer jag exakta rektangelkoordinater?**  
+Använd PDF-visare som visar koordinatnät eller Aspose.PDF-verktyg för noggranna mätningar.
 
 ## Resurser
 

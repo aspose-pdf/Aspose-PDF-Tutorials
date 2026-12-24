@@ -145,16 +145,21 @@ Vous maîtrisez l'extraction de texte page par page à partir de PDF grâce à A
 Prêt à aller plus loin ? Mettez en œuvre ces techniques dans votre prochain projet et constatez la différence !
 
 ## Section FAQ
-1. **Puis-je extraire du texte à partir de fichiers PDF protégés par mot de passe à l'aide d'Aspose.PDF ?**
-   - Oui, Aspose.PDF prend en charge l'ouverture de fichiers protégés en fournissant le mot de passe lors de l'initialisation.
-2. **Que dois-je faire si une page ne renvoie aucun texte lors de l'extraction ?**
-   - Vérifiez que la page contient du texte réel et non seulement des images ou du contenu numérisé.
-3. **Comment puis-je optimiser les performances lors du traitement de fichiers PDF volumineux ?**
-   - Envisagez de diviser le document en parties plus petites, d’optimiser l’utilisation de la mémoire et d’utiliser des méthodes asynchrones le cas échéant.
-4. **Aspose.PDF .NET est-il adapté aux tâches d’extraction de données à volume élevé ?**
-   - Absolument ! Il est conçu pour gérer des opérations étendues avec efficacité et évolutivité.
-5. **Où puis-je trouver des ressources ou du soutien supplémentaires si nécessaire ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) et le [Forum d'assistance](https://forum.aspose.com/c/pdf/10) pour obtenir des conseils et une assistance communautaire.
+
+**Puis-je extraire du texte à partir de fichiers PDF protégés par mot de passe à l'aide d'Aspose.PDF ?**  
+Oui, Aspose.PDF prend en charge l'ouverture de fichiers protégés en fournissant le mot de passe lors de l'initialisation.
+
+**Que dois-je faire si une page ne renvoie aucun texte lors de l'extraction ?**  
+Vérifiez que la page contient du texte réel et non seulement des images ou du contenu numérisé.
+
+**Comment puis-je optimiser les performances lors du traitement de fichiers PDF volumineux ?**  
+Envisagez de diviser le document en parties plus petites, d’optimiser l’utilisation de la mémoire et d’utiliser des méthodes asynchrones le cas échéant.
+
+**Aspose.PDF .NET est-il adapté aux tâches d’extraction de données à volume élevé ?**  
+Absolument ! Il est conçu pour gérer des opérations étendues avec efficacité et évolutivité.
+
+**Où puis-je trouver des ressources ou du soutien supplémentaires si nécessaire ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) et le [Forum d'assistance](https://forum.aspose.com/c/pdf/10) pour obtenir des conseils et une assistance communautaire.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/)

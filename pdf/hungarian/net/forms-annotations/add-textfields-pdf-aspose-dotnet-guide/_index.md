@@ -142,20 +142,20 @@ A következő lépések magukban foglalhatják az Aspose.PDF további funkcióin
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását és kezelését .NET alkalmazásokban.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását és kezelését .NET alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a NuGet csomagkezelőt vagy a CLI parancsokat a fent látható módon.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a NuGet csomagkezelőt vagy a CLI parancsokat a fent látható módon.
 
-3. **Módosíthatom a meglévő PDF fájlokat a szerkezetük megváltoztatása nélkül?**
-   - Igen, az Aspose.PDF lehetővé teszi mezők hozzáadását és módosítását az eredeti elrendezés megtartásán keresztül.
+**Módosíthatom a meglévő PDF fájlokat a szerkezetük megváltoztatása nélkül?**  
+Igen, az Aspose.PDF lehetővé teszi mezők hozzáadását és módosítását az eredeti elrendezés megtartásán keresztül.
 
-4. **Milyen típusú mezőket adhatok hozzá egy PDF űrlaphoz?**
-   - Különböző típusú mezőket adhatsz hozzá, beleértve a szövegmezőket, jelölőnégyzeteket és választógombokat.
+**Milyen típusú mezőket adhatok hozzá egy PDF űrlaphoz?**  
+Különböző típusú mezőket adhatsz hozzá, beleértve a szövegmezőket, jelölőnégyzeteket és választógombokat.
 
-5. **Van ingyenes próbaverzió az Aspose.PDF-hez?**
-   - Igen, letölthet egy ingyenes próbaverziót a funkcióinak megismeréséhez.
+**Van ingyenes próbaverzió az Aspose.PDF-hez?**  
+Igen, letölthet egy ingyenes próbaverziót a funkcióinak megismeréséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

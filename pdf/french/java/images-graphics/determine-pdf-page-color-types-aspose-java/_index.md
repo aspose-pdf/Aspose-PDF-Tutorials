@@ -135,16 +135,21 @@ Ce tutoriel explique comment utiliser Aspose.PDF pour Java pour déterminer les 
 Prêt à mettre en œuvre la solution ? Commencez dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour Java ?**
-   - Une bibliothèque puissante qui permet aux développeurs Java de créer, manipuler et convertir des documents PDF par programmation.
-2. **Comment obtenir un essai gratuit d'Aspose.PDF ?**
-   - Visite [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/java/) pour télécharger la version d'essai.
-3. **Puis-je utiliser Aspose.PDF pour le traitement de documents volumineux ?**
-   - Oui, mais pensez à optimiser votre code et à gérer efficacement les ressources.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF ?**
-   - Des chemins ou versions de fichiers incorrects peuvent entraîner des erreurs. Vérifiez-les toujours en premier.
-5. **Comment gérer les types de couleurs non définis dans les pages PDF ?**
-   - Utiliser le cas `3` dans l'instruction switch pour identifier et gérer ces pages de manière appropriée.
+
+**Qu'est-ce qu'Aspose.PDF pour Java ?**  
+Une bibliothèque puissante qui permet aux développeurs Java de créer, manipuler et convertir des documents PDF par programmation.
+
+**Comment obtenir un essai gratuit d'Aspose.PDF ?**  
+Visite [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/java/) pour télécharger la version d'essai.
+
+**Puis-je utiliser Aspose.PDF pour le traitement de documents volumineux ?**  
+Oui, mais pensez à optimiser votre code et à gérer efficacement les ressources.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF ?**  
+Des chemins ou versions de fichiers incorrects peuvent entraîner des erreurs. Vérifiez-les toujours en premier.
+
+**Comment gérer les types de couleurs non définis dans les pages PDF ?**  
+Utiliser le cas `3` dans l'instruction switch pour identifier et gérer ces pages de manière appropriée.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

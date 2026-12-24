@@ -181,20 +181,21 @@ Aspose.PDF for .NET ile çok dilli etiketli PDF'ler oluşturmak, belgelerinizin 
 Becerilerinizi daha da geliştirmek için güvenliği ve işlevselliği artıran dijital imzalar veya şifreleme gibi diğer özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'in ücretsiz deneme sürümünü nasıl edinebilirim?**
-   Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/pdf/net/) Geçici lisansınızı indirmek için.
 
-2. **Gösterilen dillerin dışında etiketli PDF'ler oluşturabilir miyim?**
-   Evet, uygun BCP 47 dil etiketini kullanarak herhangi bir dili belirtebilirsiniz.
+**Aspose.PDF for .NET'in ücretsiz deneme sürümünü nasıl edinebilirim?**  
+Ziyaret etmek [Aspose'un ücretsiz deneme sayfası](https://releases.aspose.com/pdf/net/) Geçici lisansınızı indirmek için.
 
-3. **Çok dilli PDF'lerle çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-   Ekran okuyucular tarafından yanlış yorumlanmayı önlemek için tüm metin öğelerinin belirtilen dil niteliğine sahip olduğundan emin olun.
+**Gösterilen dillerin dışında etiketli PDF'ler oluşturabilir miyim?**  
+Evet, uygun BCP 47 dil etiketini kullanarak herhangi bir dili belirtebilirsiniz.
 
-4. **Büyük belgelerde etiketlemeyi otomatikleştirmenin bir yolu var mı?**
-   Aspose.PDF'in otomasyon özelliklerini kullanmayı veya toplu işlem belgelerine özel komut dosyaları entegre etmeyi düşünün.
+**Çok dilli PDF'lerle çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Ekran okuyucular tarafından yanlış yorumlanmayı önlemek için tüm metin öğelerinin belirtilen dil niteliğine sahip olduğundan emin olun.
 
-5. **Bu kütüphaneyi PDF dönüştürme görevleri için de kullanabilir miyim?**
-   Kesinlikle! Aspose.PDF çeşitli dosya formatları arasında dönüştürmeyi destekler ve bu sayede projeler arasında kullanışlılığı artar.
+**Büyük belgelerde etiketlemeyi otomatikleştirmenin bir yolu var mı?**  
+Aspose.PDF'in otomasyon özelliklerini kullanmayı veya toplu işlem belgelerine özel komut dosyaları entegre etmeyi düşünün.
+
+**Bu kütüphaneyi PDF dönüştürme görevleri için de kullanabilir miyim?**  
+Kesinlikle! Aspose.PDF çeşitli dosya formatları arasında dönüştürmeyi destekler ve bu sayede projeler arasında kullanışlılığı artar.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -133,16 +133,21 @@ U beschikt nu over de kennis om aantekeningen bij bestandsbijlagen toe te voegen
 Om verder te verkennen, kunt u overwegen deze oplossing te integreren met andere systemen of te experimenteren met extra annotatietypen die Aspose.PDF biedt. Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor meer inzichten.
 
 ## FAQ-sectie
-1. **Wat is het doel van aantekeningen bij bestandsbijlagen in PDF's?**
-   - Ze maken het mogelijk om aanvullende bestanden rechtstreeks in een document in te sluiten, waardoor de bruikbaarheid en context worden verbeterd.
-2. **Hoe kan ik het pictogram voor bestandsbijlagen aanpassen?**
-   - Geef een pictogramtype op bij het aanroepen `CreateFileAttachment`Opties zijn onder andere "Paperclip".
-3. **Kan ik meerdere bestanden aan één PDF-pagina toevoegen?**
-   - Ja, door het annotatiecreatieproces te herhalen met andere parameters.
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.PDF voor .NET?**
-   - Onjuiste bestandspaden en incompatibele bibliotheekversies kunnen fouten veroorzaken.
-5. **Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**
-   - Houd rekening met geheugenbeheer en optimaliseer uw code om grote bestanden soepel te verwerken.
+
+**Wat is het doel van aantekeningen bij bestandsbijlagen in PDF's?**  
+Ze maken het mogelijk om aanvullende bestanden rechtstreeks in een document in te sluiten, waardoor de bruikbaarheid en context worden verbeterd.
+
+**Hoe kan ik het pictogram voor bestandsbijlagen aanpassen?**  
+Geef een pictogramtype op bij het aanroepen `CreateFileAttachment`Opties zijn onder andere "Paperclip".
+
+**Kan ik meerdere bestanden aan één PDF-pagina toevoegen?**  
+Ja, door het annotatiecreatieproces te herhalen met andere parameters.
+
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.PDF voor .NET?**  
+Onjuiste bestandspaden en incompatibele bibliotheekversies kunnen fouten veroorzaken.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**  
+Houd rekening met geheugenbeheer en optimaliseer uw code om grote bestanden soepel te verwerken.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/pdf/net/)

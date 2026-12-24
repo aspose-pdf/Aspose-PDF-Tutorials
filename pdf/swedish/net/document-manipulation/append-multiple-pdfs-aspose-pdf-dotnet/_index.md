@@ -141,20 +141,20 @@ Redo att ta kontroll över dina PDF-sammanslagningsuppgifter? Testa att implemen
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett kraftfullt bibliotek för att skapa, redigera och manipulera PDF-filer i .NET-applikationer.
+**Vad är Aspose.PDF för .NET?**  
+Ett kraftfullt bibliotek för att skapa, redigera och manipulera PDF-filer i .NET-applikationer.
 
-2. **Hur sammanfogar jag PDF-filer med specifika sidintervall med hjälp av Aspose.PDF?**
-   - Använd `Append` metod och ange start- och slutsidorna som du vill inkludera.
+**Hur sammanfogar jag PDF-filer med specifika sidintervall med hjälp av Aspose.PDF?**  
+Använd `Append` metod och ange start- och slutsidorna som du vill inkludera.
 
-3. **Kan jag sammanfoga fler än två PDF-filer samtidigt?**
-   - Ja, definiera ytterligare sökvägar i `sourceFiles` array efter behov.
+**Kan jag sammanfoga fler än två PDF-filer samtidigt?**  
+Ja, definiera ytterligare sökvägar i `sourceFiles` array efter behov.
 
-4. **Vad ska jag göra om sammanslagningsprocessen misslyckas?**
-   - Kontrollera filsökvägar, behörigheter och se till att Aspose.PDF är korrekt installerat och licensierat.
+**Vad ska jag göra om sammanslagningsprocessen misslyckas?**  
+Kontrollera filsökvägar, behörigheter och se till att Aspose.PDF är korrekt installerat och licensierat.
 
-5. **Finns det några begränsningar för antalet PDF-filer som kan sammanfogas?**
-   - Den primära begränsningen är systemminnet; annars kan du sammanfoga så många filer som behövs inom praktiska gränser.
+**Finns det några begränsningar för antalet PDF-filer som kan sammanfogas?**  
+Den primära begränsningen är systemminnet; annars kan du sammanfoga så många filer som behövs inom praktiska gränser.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

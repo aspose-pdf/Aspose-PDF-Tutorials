@@ -129,16 +129,21 @@ Nauczyłeś się, jak dodawać numery stron do dokumentów PDF za pomocą Aspose
 **Następne kroki**: Poznaj inne funkcje Aspose.PDF, takie jak wyodrębnianie tekstu lub konwersja PDF, aby rozszerzyć możliwości obsługi dokumentów.
 
 ## Sekcja FAQ
-1. **Jaka jest różnica między stemplami na pierwszym planie i w tle?**
-   - Znaczki na pierwszym planie pojawiają się na wierzchu treści, natomiast znaczki w tle znajdują się za nią.
-2. **Czy mogę zmienić styl czcionki numerów stron?**
-   - Tak, użyj `FontRepository` aby wybrać różne czcionki i style.
-3. **Jak mogę wydajnie obsługiwać duże pliki PDF?**
-   - Wykorzystaj funkcje zarządzania pamięcią programu Aspose.PDF i zoptymalizuj swój kod, aby uzyskać lepszą wydajność.
-4. **Co zrobić, jeśli ścieżka do katalogu dokumentów jest nieprawidłowa?**
-   - Sprawdź dokładnie ścieżki określone w `dataDir` I `outputDir`.
-5. **Czy mogę dodatkowo dostosować format numeracji stron?**
-   - Tak, zmodyfikuj format ciągu w `setFormat()` aby dopasować do Twoich preferencji.
+
+**Jaka jest różnica między stemplami na pierwszym planie i w tle?**  
+Znaczki na pierwszym planie pojawiają się na wierzchu treści, natomiast znaczki w tle znajdują się za nią.
+
+**Czy mogę zmienić styl czcionki numerów stron?**  
+Tak, użyj `FontRepository` aby wybrać różne czcionki i style.
+
+**Jak mogę wydajnie obsługiwać duże pliki PDF?**  
+Wykorzystaj funkcje zarządzania pamięcią programu Aspose.PDF i zoptymalizuj swój kod, aby uzyskać lepszą wydajność.
+
+**Co zrobić, jeśli ścieżka do katalogu dokumentów jest nieprawidłowa?**  
+Sprawdź dokładnie ścieżki określone w `dataDir` I `outputDir`.
+
+**Czy mogę dodatkowo dostosować format numeracji stron?**  
+Tak, zmodyfikuj format ciągu w `setFormat()` aby dopasować do Twoich preferencji.
 
 ## Zasoby
 - [Aspose.PDF Dokumentacja Java](https://reference.aspose.com/pdf/java/)

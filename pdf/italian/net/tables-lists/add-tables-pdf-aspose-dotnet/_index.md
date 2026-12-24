@@ -179,9 +179,12 @@ In questo tutorial, abbiamo spiegato come utilizzare Aspose.PDF per .NET per agg
 Per esplorare ulteriormente le funzionalità di Aspose.PDF, ti consigliamo di consultare la documentazione o di sperimentare funzionalità aggiuntive, come l'unione di file PDF o la manipolazione di contenuti di testo.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Aspose.PDF per .NET è una libreria che consente agli sviluppatori di creare e manipolare documenti PDF a livello di programmazione in ambienti .NET.
-2. **Posso personalizzare ulteriormente i bordi della tabella?**
-   - Sì, puoi regolare gli stili, le larghezze e i colori dei bordi utilizzando `BorderInfo` classe per una maggiore personalizzazione.
-3. **È possibile aggiungere tabelle a più pagine?**
-   - Assolutamente! Puoi scorrere più pagine e aggiungere tabelle secondo necessità.
+
+**Che cos'è Aspose.PDF per .NET?**  
+Aspose.PDF per .NET è una libreria che consente agli sviluppatori di creare e manipolare documenti PDF a livello di programmazione in ambienti .NET.
+
+**Posso personalizzare ulteriormente i bordi della tabella?**  
+Sì, puoi regolare gli stili, le larghezze e i colori dei bordi utilizzando `BorderInfo` classe per una maggiore personalizzazione.
+
+**È possibile aggiungere tabelle a più pagine?**  
+Assolutamente! Puoi scorrere più pagine e aggiungere tabelle secondo necessità.

@@ -152,16 +152,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET bestimmte Seitenbereiche
 Entdecken Sie weitere Funktionen von Aspose.PDF, wie das Bearbeiten oder Zusammenführen von Dokumenten, um Ihre Anwendungen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Kann ich mehrere Seitenbereiche gleichzeitig drucken?**
-   Ja, konfigurieren Sie mehrere Sätze von `PageSettings` Und `PrinterSettings`.
-2. **Was ist, wenn mein Drucker nicht aufgeführt ist?**
-   Überprüfen Sie die Liste der verfügbaren Drucker Ihres Systems und aktualisieren Sie die `PrinterName` entsprechend.
-3. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   Erwägen Sie, sie in kleinere Dokumente aufzuteilen oder die speichereffizienten Methoden von Aspose.PDF zu verwenden.
-4. **Fallen für die Nutzung von Aspose.PDF Kosten an?**
-   Obwohl eine kostenlose Testversion verfügbar ist, ist für die langfristige Nutzung der Erwerb einer Lizenz erforderlich.
-5. **Kann ich das Drucklayout weiter anpassen?**
-   Ja, erkunden Sie zusätzliche Einstellungen in `PageSettings` für Ränder, Ausrichtung und mehr.
+
+**Kann ich mehrere Seitenbereiche gleichzeitig drucken?**  
+Ja, konfigurieren Sie mehrere Sätze von `PageSettings` Und `PrinterSettings`.
+
+**Was ist, wenn mein Drucker nicht aufgeführt ist?**  
+Überprüfen Sie die Liste der verfügbaren Drucker Ihres Systems und aktualisieren Sie die `PrinterName` entsprechend.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Erwägen Sie, sie in kleinere Dokumente aufzuteilen oder die speichereffizienten Methoden von Aspose.PDF zu verwenden.
+
+**Fallen für die Nutzung von Aspose.PDF Kosten an?**  
+Obwohl eine kostenlose Testversion verfügbar ist, ist für die langfristige Nutzung der Erwerb einer Lizenz erforderlich.
+
+**Kann ich das Drucklayout weiter anpassen?**  
+Ja, erkunden Sie zusätzliche Einstellungen in `PageSettings` für Ränder, Ausrichtung und mehr.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose PDF .NET-Dokumente](https://reference.aspose.com/pdf/net/)

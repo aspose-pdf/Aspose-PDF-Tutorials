@@ -169,20 +169,20 @@ Gotowy, aby przenieść swoje umiejętności zarządzania PDF na wyższy poziom?
 
 ## Sekcja FAQ
 
-1. **Czym jest podmiana czcionek?**
-   - Podmiana czcionek polega na zastąpieniu niedostępnej czcionki określoną alternatywą, zachowując wygląd dokumentu.
+**Czym jest podmiana czcionek?**  
+Podmiana czcionek polega na zastąpieniu niedostępnej czcionki określoną alternatywą, zachowując wygląd dokumentu.
 
-2. **Jak przekonwertować plik PDF za pomocą Aspose.PDF .NET?**
-   - Użyj `Convert` metoda przekształcania dokumentów do formatów takich jak PDF/A-1b.
+**Jak przekonwertować plik PDF za pomocą Aspose.PDF .NET?**  
+Użyj `Convert` metoda przekształcania dokumentów do formatów takich jak PDF/A-1b.
 
-3. **Czy Aspose.PDF sprawnie obsługuje duże dokumenty?**
-   - Tak, pod warunkiem odpowiedniego zarządzania zasobami i wdrożenia strategii obsługi błędów.
+**Czy Aspose.PDF sprawnie obsługuje duże dokumenty?**  
+Tak, pod warunkiem odpowiedniego zarządzania zasobami i wdrożenia strategii obsługi błędów.
 
-4. **Czym jest tymczasowa licencja na Aspose.PDF .NET?**
-   - Tymczasowa licencja zapewnia rozszerzony dostęp poza okres bezpłatnego okresu próbnego, co jest przydatne w fazie tworzenia oprogramowania.
+**Czym jest tymczasowa licencja na Aspose.PDF .NET?**  
+Tymczasowa licencja zapewnia rozszerzony dostęp poza okres bezpłatnego okresu próbnego, co jest przydatne w fazie tworzenia oprogramowania.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.PDF?**
-   - Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/pdf/net/) i przejrzyj ich fora, aby uzyskać pomoc.
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.PDF?**  
+Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/pdf/net/) i przejrzyj ich fora, aby uzyskać pomoc.
 
 ## Zasoby
 

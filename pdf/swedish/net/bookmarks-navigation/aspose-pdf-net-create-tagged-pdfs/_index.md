@@ -157,16 +157,21 @@ Vid det här laget bör du ha en god förståelse för hur man skapar taggade PD
 Redo att skapa dina egna taggade PDF-filer? Testa att implementera lösningen idag!
 
 ## FAQ-sektion
-1. **Vad är en taggad PDF?**
-   - En taggad PDF-fil innehåller semantisk struktur, vilket förbättrar tillgängligheten för skärmläsare.
-2. **Kan jag lägga till bilder i min taggade PDF med hjälp av Aspose.PDF?**
-   - Ja, du kan inkludera bilder och tagga dem på samma sätt som textelement.
-3. **Hur hanterar jag stora dokument effektivt?**
-   - Dela upp dokumentet i sektioner och optimera resursanvändningen enligt ovan.
-4. **Vilka språk stöds för taggning?**
-   - Alla ISO 639-1-språkkoder stöds; se Aspose-dokumentationen för mer information.
-5. **Finns det en gräns för antalet rubriker eller textblock i en PDF?**
-   - Nej, men prestandan kan variera beroende på dokumentets storlek och komplexitet.
+
+**Vad är en taggad PDF?**  
+En taggad PDF-fil innehåller semantisk struktur, vilket förbättrar tillgängligheten för skärmläsare.
+
+**Kan jag lägga till bilder i min taggade PDF med hjälp av Aspose.PDF?**  
+Ja, du kan inkludera bilder och tagga dem på samma sätt som textelement.
+
+**Hur hanterar jag stora dokument effektivt?**  
+Dela upp dokumentet i sektioner och optimera resursanvändningen enligt ovan.
+
+**Vilka språk stöds för taggning?**  
+Alla ISO 639-1-språkkoder stöds; se Aspose-dokumentationen för mer information.
+
+**Finns det en gräns för antalet rubriker eller textblock i en PDF?**  
+Nej, men prestandan kan variera beroende på dokumentets storlek och komplexitet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

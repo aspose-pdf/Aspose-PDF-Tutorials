@@ -188,16 +188,20 @@ Entdecken Sie erweiterte Funktionen wie das Ausfüllen von Formularen, die Texte
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine umfassende Bibliothek zum Erstellen, Ändern und Optimieren von PDF-Dateien in .NET-Anwendungen.
-2. **Wie installiere ich Aspose.PDF?**
-   - Verwenden Sie eine der zuvor bereitgestellten Paketmanageroptionen, um es in Ihr Projekt zu integrieren.
-3. **Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet ähnliche Bibliotheken für Java, C++ und mehr.
-4. **Wofür werden GSave/GRestore-Operatoren verwendet?**
-   - Sie verwalten den Grafikstatus von PDF-Dokumenten, um sicherzustellen, dass Transformationen nicht mit vorhandenen Inhalten in Konflikt geraten.
-5. **Wie kann ich die PDF-Leistung weiter optimieren?**
-   - Erwägen Sie, die Bildauflösung zu reduzieren, Inhalte zu komprimieren oder die integrierten Optimierungsfunktionen von Aspose.PDF zu verwenden.
+**Was ist Aspose.PDF für .NET?**  
+Eine umfassende Bibliothek zum Erstellen, Ändern und Optimieren von PDF-Dateien in .NET-Anwendungen.
+
+**Wie installiere ich Aspose.PDF?**  
+Verwenden Sie eine der zuvor bereitgestellten Paketmanageroptionen, um es in Ihr Projekt zu integrieren.
+
+**Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet ähnliche Bibliotheken für Java, C++ und mehr.
+
+**Wofür werden GSave/GRestore-Operatoren verwendet?**  
+Sie verwalten den Grafikstatus von PDF-Dokumenten, um sicherzustellen, dass Transformationen nicht mit vorhandenen Inhalten in Konflikt geraten.
+
+**Wie kann ich die PDF-Leistung weiter optimieren?**  
+Erwägen Sie, die Bildauflösung zu reduzieren, Inhalte zu komprimieren oder die integrierten Optimierungsfunktionen von Aspose.PDF zu verwenden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

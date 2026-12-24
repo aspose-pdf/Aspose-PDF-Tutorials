@@ -156,20 +156,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế chưa? Hãy thử áp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo chương trình trong C#.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo chương trình trong C#.
 
-2. **Tôi có thể xóa nhiều dấu trang cùng lúc không?**
-   - API hỗ trợ xóa từng dấu trang theo tiêu đề. Hãy cân nhắc việc lặp lại qua các tiêu đề nếu bạn cần xóa nhiều dấu trang.
+**Tôi có thể xóa nhiều dấu trang cùng lúc không?**  
+API hỗ trợ xóa từng dấu trang theo tiêu đề. Hãy cân nhắc việc lặp lại qua các tiêu đề nếu bạn cần xóa nhiều dấu trang.
 
-3. **Aspose.PDF có miễn phí sử dụng không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó chọn giấy phép tạm thời hoặc đầy đủ tùy theo nhu cầu của mình.
+**Aspose.PDF có miễn phí sử dụng không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó chọn giấy phép tạm thời hoặc đầy đủ tùy theo nhu cầu của mình.
 
-4. **Tôi phải xử lý ngoại lệ như thế nào khi xóa dấu trang?**
-   - Triển khai các khối try-catch xung quanh các hoạt động PDF của bạn để quản lý các lỗi như sự cố truy cập tệp hoặc tài liệu bị hỏng một cách dễ dàng.
+**Tôi phải xử lý ngoại lệ như thế nào khi xóa dấu trang?**  
+Triển khai các khối try-catch xung quanh các hoạt động PDF của bạn để quản lý các lỗi như sự cố truy cập tệp hoặc tài liệu bị hỏng một cách dễ dàng.
 
-5. **Phương pháp này có thể được sử dụng trong các ứng dụng thương mại không?**
-   - Có, nhưng cần phải mua giấy phép để sử dụng thương mại đầy đủ mà không có giới hạn đánh giá.
+**Phương pháp này có thể được sử dụng trong các ứng dụng thương mại không?**  
+Có, nhưng cần phải mua giấy phép để sử dụng thương mại đầy đủ mà không có giới hạn đánh giá.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

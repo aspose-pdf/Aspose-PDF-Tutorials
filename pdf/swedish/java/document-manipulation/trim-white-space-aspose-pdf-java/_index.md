@@ -92,16 +92,22 @@ Tänk på prestandan när du arbetar med Aspose.PDF:
 ## Slutsats
 Att trimma vitt utrymme runt sidor i PDF-dokument med Aspose.PDF för Java förbättrar dokumentpresentationen. Den här guiden bör hjälpa dig att konfigurera och implementera den här funktionen sömlöst. För ytterligare utforskning kan du experimentera med andra funktioner i Aspose.PDF-biblioteket eller integrera det i större arbetsflöden som involverar dokumentbehandling.
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för Java?**
-   - Ett omfattande bibliotek för hantering av PDF-filer i Java-applikationer, med funktioner som skapande, manipulering och konvertering.
-2. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Använd minneseffektiva tekniker och överväg att bearbeta dokument i bitar om det behövs.
-3. **Kan jag ta bort vitt utrymme från alla sidor samtidigt?**
-   - Ja, iterera igenom `document.getPages()` samling för att tillämpa beskärningslogik över flera sidor.
-4. **Finns det några begränsningar med gratisversioner av Aspose.PDF?**
-   - Gratis provperioder är vanligtvis tidsbegränsade och kan innehålla en vattenstämpel på dokument.
-5. **Hur köper jag en licens för långvarig användning?**
-   - Besök [Aspose-köp](https://purchase.aspose.com/buy) sida för att utforska licensalternativ skräddarsydda efter dina behov.
+
+**Vad är Aspose.PDF för Java?**  
+Ett omfattande bibliotek för hantering av PDF-filer i Java-applikationer, med funktioner som skapande, manipulering och konvertering.
+
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Använd minneseffektiva tekniker och överväg att bearbeta dokument i bitar om det behövs.
+
+**Kan jag ta bort vitt utrymme från alla sidor samtidigt?**  
+Ja, iterera igenom `document.getPages()` samling för att tillämpa beskärningslogik över flera sidor.
+
+**Finns det några begränsningar med gratisversioner av Aspose.PDF?**  
+Gratis provperioder är vanligtvis tidsbegränsade och kan innehålla en vattenstämpel på dokument.
+
+**Hur köper jag en licens för långvarig användning?**  
+Besök [Aspose-köp](https://purchase.aspose.com/buy) sida för att utforska licensalternativ skräddarsydda efter dina behov.
+
 ## Resurser
 - **Dokumentation**Omfattande guider finns tillgängliga på [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)
 - **Ladda ner**Få tillgång till de senaste utgåvorna via [Aspose-nedladdningar](https://releases.aspose.com/pdf/java/)

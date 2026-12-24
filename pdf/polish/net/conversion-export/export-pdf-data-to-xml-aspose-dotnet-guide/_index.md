@@ -137,16 +137,21 @@ Gratulacje! Nauczyłeś się, jak eksportować dane z formularzy PDF do XML za p
 Gotowy do wdrożenia tego rozwiązania? Wypróbuj je w swoim kolejnym projekcie i zobacz, jak przekształca ono Twoje procesy obsługi danych!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF?**
-   - Kompleksowa biblioteka dla platformy .NET umożliwiająca programistom programowe tworzenie, edytowanie i konwertowanie plików PDF.
-2. **Czy mogę eksportować dane spoza formularza z pliku PDF za pomocą Aspose.PDF?**
-   - Tak, ale będziesz potrzebować takich metod jak `PdfExtractor` lub niestandardowe techniki parsowania dla treści niesformatowanych.
-3. **Czy Aspose.PDF .NET jest kompatybilny ze wszystkimi wersjami .NET Framework?**
-   - Choć obsługuje wiele wersji, zawsze sprawdzaj najnowsze szczegóły dotyczące zgodności na [Strona internetowa Aspose](https://reference.aspose.com/pdf/net/).
-4. **Jakie są najczęstsze problemy przy eksporcie danych PDF do XML?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików, brak uprawnień zapisu oraz niesformatowane pliki PDF, które nie zawierają pól możliwych do wyodrębnienia.
-5. **Jak mogę wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Należy rozważyć przetwarzanie w blokach lub użyć metod asynchronicznych, jeśli jest to możliwe, i zawsze zarządzać zasobami, prawidłowo usuwając obiekty.
+
+**Czym jest Aspose.PDF?**  
+Kompleksowa biblioteka dla platformy .NET umożliwiająca programistom programowe tworzenie, edytowanie i konwertowanie plików PDF.
+
+**Czy mogę eksportować dane spoza formularza z pliku PDF za pomocą Aspose.PDF?**  
+Tak, ale będziesz potrzebować takich metod jak `PdfExtractor` lub niestandardowe techniki parsowania dla treści niesformatowanych.
+
+**Czy Aspose.PDF .NET jest kompatybilny ze wszystkimi wersjami .NET Framework?**  
+Choć obsługuje wiele wersji, zawsze sprawdzaj najnowsze szczegóły dotyczące zgodności na [Strona internetowa Aspose](https://reference.aspose.com/pdf/net/).
+
+**Jakie są najczęstsze problemy przy eksporcie danych PDF do XML?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików, brak uprawnień zapisu oraz niesformatowane pliki PDF, które nie zawierają pól możliwych do wyodrębnienia.
+
+**Jak mogę wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Należy rozważyć przetwarzanie w blokach lub użyć metod asynchronicznych, jeśli jest to możliwe, i zawsze zarządzać zasobami, prawidłowo usuwając obiekty.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

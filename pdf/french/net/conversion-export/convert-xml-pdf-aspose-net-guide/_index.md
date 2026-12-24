@@ -120,20 +120,21 @@ Dans ce tutoriel, vous avez appris à convertir des données XML en documents PD
 Essayez d'expérimenter différents schémas XML et explorez davantage de fonctionnalités d'Aspose.PDF, telles que la gestion des annotations ou les options de formatage avancées.
 
 ## Section FAQ (H2)
-1. **Comment appliquer une licence temporaire pour Aspose.PDF ?**  
-   Demandez-le au [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et utilisez le `SetLicense` méthode dans votre code.
-   
-2. **Puis-je convertir du XML avec des espaces de noms personnalisés en PDF ?**  
-   Oui, assurez-vous que votre XML adhère au schéma attendu d'Aspose.PDF pour une conversion réussie.
 
-3. **Quelle est la taille maximale d'un fichier XML que je peux convertir ?**  
-   Bien qu'il n'y ait pas de limite stricte, les fichiers volumineux peuvent avoir un impact sur les performances et l'utilisation de la mémoire.
+**Comment appliquer une licence temporaire pour Aspose.PDF ?**  
+Demandez-le au [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et utilisez le `SetLicense` méthode dans votre code.
 
-4. **Comment gérer les erreurs lors du processus de conversion ?**  
-   Implémentez des blocs try-catch autour de votre logique de conversion pour gérer efficacement les exceptions.
+**Puis-je convertir du XML avec des espaces de noms personnalisés en PDF ?**  
+Oui, assurez-vous que votre XML adhère au schéma attendu d'Aspose.PDF pour une conversion réussie.
 
-5. **Aspose.PDF peut-il être utilisé dans des applications cloud ?**  
-   Absolument ! Il peut être intégré à divers environnements, notamment Azure Functions ou AWS Lambda.
+**Quelle est la taille maximale d'un fichier XML que je peux convertir ?**  
+Bien qu'il n'y ait pas de limite stricte, les fichiers volumineux peuvent avoir un impact sur les performances et l'utilisation de la mémoire.
+
+**Comment gérer les erreurs lors du processus de conversion ?**  
+Implémentez des blocs try-catch autour de votre logique de conversion pour gérer efficacement les exceptions.
+
+**Aspose.PDF peut-il être utilisé dans des applications cloud ?**  
+Absolument ! Il peut être intégré à divers environnements, notamment Azure Functions ou AWS Lambda.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

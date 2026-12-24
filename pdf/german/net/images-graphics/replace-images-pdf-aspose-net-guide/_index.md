@@ -120,16 +120,21 @@ Sie haben nun gelernt, wie Sie Bilder in einem PDF mit Aspose.PDF für .NET erse
 Bereit für den nächsten Schritt? Versuchen Sie, diese Techniken noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.PDF für .NET verwendet?**
-   - Es handelt sich um eine umfassende Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von PDF-Dateien.
-2. **Kann ich Bilder auf jeder Seite meiner PDF-Datei ersetzen?**
-   - Ja, Sie können Bilder auf jeder angegebenen Seite mithilfe des richtigen Index ersetzen.
-3. **Wie gehe ich mit mehreren Bildersetzungen in einem Dokument um?**
-   - Gehen Sie die Ressourcen jeder Seite durch und wenden Sie bei Bedarf Ersetzungen an.
-4. **Was passiert, wenn das Ersatzbild größer als das Original ist?**
-   - Die Bibliothek übernimmt die Skalierung, für optimale Ergebnisse müssen Sie jedoch möglicherweise die Layouteinstellungen anpassen.
-5. **Gibt es Einschränkungen hinsichtlich der Bildformate, die ich mit Aspose.PDF verwenden kann?**
-   - Zu den unterstützten Formaten gehören unter anderem JPEG, PNG, BMP und GIF.
+
+**Wofür wird Aspose.PDF für .NET verwendet?**  
+Es handelt sich um eine umfassende Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von PDF-Dateien.
+
+**Kann ich Bilder auf jeder Seite meiner PDF-Datei ersetzen?**  
+Ja, Sie können Bilder auf jeder angegebenen Seite mithilfe des richtigen Index ersetzen.
+
+**Wie gehe ich mit mehreren Bildersetzungen in einem Dokument um?**  
+Gehen Sie die Ressourcen jeder Seite durch und wenden Sie bei Bedarf Ersetzungen an.
+
+**Was passiert, wenn das Ersatzbild größer als das Original ist?**  
+Die Bibliothek übernimmt die Skalierung, für optimale Ergebnisse müssen Sie jedoch möglicherweise die Layouteinstellungen anpassen.
+
+**Gibt es Einschränkungen hinsichtlich der Bildformate, die ich mit Aspose.PDF verwenden kann?**  
+Zu den unterstützten Formaten gehören unter anderem JPEG, PNG, BMP und GIF.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF .NET-Dokumente](https://reference.aspose.com/pdf/net/)

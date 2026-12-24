@@ -123,16 +123,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt extraherar te
 Vi uppmuntrar dig att tillämpa dessa koncept i dina projekt och utforska ytterligare dokumentation för att frigöra mer potential.
 
 ## FAQ-sektion
-1. **Hur hanterar jag krypterade PDF-filer med Aspose.PDF?**
-   - Använd `Document` klassens dekrypteringsfunktioner innan text extraheras.
-2. **Kan jag extrahera bilder tillsammans med text från en PDF?**
-   - Ja, använd `ImagePlacementAbsorber` för bildutvinning tillsammans med text.
-3. **Vad händer om jag stöter på formateringsproblem under textextrahering?**
-   - Justera extraktionsinställningarna eller förbearbeta PDF-filer för att standardisera formateringen.
-4. **Är Aspose.PDF kompatibel med alla .NET-versioner?**
-   - Den stöder ett brett utbud av .NET-ramverk, men kontrollera alltid den senaste kompatibilitetsinformationen.
-5. **Hur felsöker jag vanliga fel vid textutvinning?**
-   - Granska felmeddelanden noggrant och kontakta Asposes supportforum för lösningar.
+
+**Hur hanterar jag krypterade PDF-filer med Aspose.PDF?**  
+Använd `Document` klassens dekrypteringsfunktioner innan text extraheras.
+
+**Kan jag extrahera bilder tillsammans med text från en PDF?**  
+Ja, använd `ImagePlacementAbsorber` för bildutvinning tillsammans med text.
+
+**Vad händer om jag stöter på formateringsproblem under textextrahering?**  
+Justera extraktionsinställningarna eller förbearbeta PDF-filer för att standardisera formateringen.
+
+**Är Aspose.PDF kompatibel med alla .NET-versioner?**  
+Den stöder ett brett utbud av .NET-ramverk, men kontrollera alltid den senaste kompatibilitetsinformationen.
+
+**Hur felsöker jag vanliga fel vid textutvinning?**  
+Granska felmeddelanden noggrant och kontakta Asposes supportforum för lösningar.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

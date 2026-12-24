@@ -175,20 +175,20 @@ Genom att följa den här handledningen har du lärt dig hur du konverterar en P
 
 ## FAQ-sektion
 
-1. **Vad är Bradley-algoritmen?**
-   - Bradley-algoritmen är en tröskelmetod som används i bildbehandling för att konvertera gråskalebilder till binär form, vilket förbättrar kontrasten genom att göra pixlar svarta eller vita baserat på ett beräknat tröskelvärde.
+**Vad är Bradley-algoritmen?**  
+Bradley-algoritmen är en tröskelmetod som används i bildbehandling för att konvertera gråskalebilder till binär form, vilket förbättrar kontrasten genom att göra pixlar svarta eller vita baserat på ett beräknat tröskelvärde.
 
-2. **Kan jag bearbeta flera PDF-sidor samtidigt?**
-   - Ja, du kan justera `TiffDevice.Process` metod för att hantera flera sidor genom att ange sidintervall eller iterera över alla dokumentsidor.
+**Kan jag bearbeta flera PDF-sidor samtidigt?**  
+Ja, du kan justera `TiffDevice.Process` metod för att hantera flera sidor genom att ange sidintervall eller iterera över alla dokumentsidor.
 
-3. **Vilka alternativa komprimeringstyper finns för TIFF-bilder?**
-   - Förutom LZW inkluderar andra populära alternativ JPEG och ZIP, som alla erbjuder olika balanser mellan filstorlek och bildkvalitet.
+**Vilka alternativa komprimeringstyper finns för TIFF-bilder?**  
+Förutom LZW inkluderar andra populära alternativ JPEG och ZIP, som alla erbjuder olika balanser mellan filstorlek och bildkvalitet.
 
-4. **Hur kan jag felsöka problem med installationen av Aspose.PDF?**
-   - Se till att din .NET-miljö är korrekt konfigurerad och att du har den senaste versionen av Aspose.PDF installerad. Kontrollera om det finns kompatibilitetsproblem eller saknade beroenden.
+**Hur kan jag felsöka problem med installationen av Aspose.PDF?**  
+Se till att din .NET-miljö är korrekt konfigurerad och att du har den senaste versionen av Aspose.PDF installerad. Kontrollera om det finns kompatibilitetsproblem eller saknade beroenden.
 
-5. **Vilka är några vanliga användningsområden för binäriserade bilder?**
-   - Binäriserade bilder används i OCR, bildanalys, förbehandling av maskininlärning och digital arkivering på grund av deras enkelhet och reducerade datastorlek.
+**Vilka är några vanliga användningsområden för binäriserade bilder?**  
+Binäriserade bilder används i OCR, bildanalys, förbehandling av maskininlärning och digital arkivering på grund av deras enkelhet och reducerade datastorlek.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

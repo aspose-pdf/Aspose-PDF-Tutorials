@@ -157,16 +157,21 @@ I den här handledningen har du lärt dig hur du lägger till stämplar och konf
 Nästa steg kan innefatta att utforska andra funktioner för dokumenthantering, som att sammanfoga, dela eller säkra PDF-filer.
 
 ## FAQ-sektion
-1. **Vilket är det bästa sättet att hantera stora PDF-filer med Aspose.PDF?**
-   - Använd effektiva metoder för minneshantering och bearbeta dokument i omgångar om möjligt.
-2. **Kan jag använda Aspose.PDF för kommersiella projekt?**
-   - Ja, efter att ha erhållit en behörig licens från Aspose.
-3. **Hur roterar jag en stämpel till olika vinklar?**
-   - Använd `Rotation` enum med alternativ som `on90`, `on180`, eller `on270`.
-4. **Är det möjligt att lägga till stämplar på flera sidor?**
-   - Absolut, skapa och konfigurera ytterligare `PdfPageStamp` objekt för varje sida.
-5. **Vad händer om jag stöter på fel under installationen?**
-   - Se till att din utvecklingsmiljö är kompatibel med Aspose.PDF och kontrollera NuGet-pakethanteraren för specifika versionskrav.
+
+**Vilket är det bästa sättet att hantera stora PDF-filer med Aspose.PDF?**  
+Använd effektiva metoder för minneshantering och bearbeta dokument i omgångar om möjligt.
+
+**Kan jag använda Aspose.PDF för kommersiella projekt?**  
+Ja, efter att ha erhållit en behörig licens från Aspose.
+
+**Hur roterar jag en stämpel till olika vinklar?**  
+Använd `Rotation` enum med alternativ som `on90`, `on180`, eller `on270`.
+
+**Är det möjligt att lägga till stämplar på flera sidor?**  
+Absolut, skapa och konfigurera ytterligare `PdfPageStamp` objekt för varje sida.
+
+**Vad händer om jag stöter på fel under installationen?**  
+Se till att din utvecklingsmiljö är kompatibel med Aspose.PDF och kontrollera NuGet-pakethanteraren för specifika versionskrav.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/).

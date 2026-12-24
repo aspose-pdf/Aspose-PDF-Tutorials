@@ -145,20 +145,20 @@ Ebben az oktatóanyagban megtanultad, hogyan határozhatod meg a PDF-ek oldalsz�
 
 ## GYIK szekció
 
-1. **Használhatom ezt a kódot a beolvasott képek színtípusának meghatározására?**
-   - Igen, az Aspose.PDF képes elemezni a PDF-ekbe ágyazott szkennelt képeket.
+**Használhatom ezt a kódot a beolvasott képek színtípusának meghatározására?**  
+Igen, az Aspose.PDF képes elemezni a PDF-ekbe ágyazott szkennelt képeket.
 
-2. **Milyen korlátai vannak az Aspose.PDF ingyenes próbaverzióinak?**
-   - Az ingyenes próbaverziók korlátozott ideig vagy vízjelekkel biztosítják a funkciók teljes elérését.
+**Milyen korlátai vannak az Aspose.PDF ingyenes próbaverzióinak?**  
+Az ingyenes próbaverziók korlátozott ideig vagy vízjelekkel biztosítják a funkciók teljes elérését.
 
-3. **Hogyan kezeli az Aspose.PDF a titkosított PDF fájlokat?**
-   - Meg kell adnia a visszafejtési információkat, ha rendelkezik velük; ellenkező esetben a hozzáférés korlátozott.
+**Hogyan kezeli az Aspose.PDF a titkosított PDF fájlokat?**  
+Meg kell adnia a visszafejtési információkat, ha rendelkezik velük; ellenkező esetben a hozzáférés korlátozott.
 
-4. **Az Aspose.PDF kompatibilis a .NET összes verziójával?**
-   - Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core rendszert.
+**Az Aspose.PDF kompatibilis a .NET összes verziójával?**  
+Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core rendszert.
 
-5. **Automatizálhatom ezt a folyamatot több PDF fájl esetében?**
-   - Természetesen! Kiterjesztheted a kódot, hogy több könyvtáron keresztül is iterálhass, vagy integrálhatod nagyobb munkafolyamatokba.
+**Automatizálhatom ezt a folyamatot több PDF fájl esetében?**  
+Természetesen! Kiterjesztheted a kódot, hogy több könyvtáron keresztül is iterálhass, vagy integrálhatod nagyobb munkafolyamatokba.
 
 ## Erőforrás
 

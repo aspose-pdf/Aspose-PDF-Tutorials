@@ -130,16 +130,20 @@ Bước tiếp theo, hãy cân nhắc tìm hiểu sâu hơn về các tính năn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích chính của việc tạo liên kết tài liệu PDF là gì?**
-   - Để cải thiện khả năng điều hướng của người dùng trong các tài liệu lớn.
-2. **Tôi có thể liên kết tới các URL bên ngoài bằng Aspose.PDF không?**
-   - Có, bạn có thể tạo siêu liên kết đến các trang web cũng như các tệp PDF khác.
-3. **Làm thế nào để xử lý các trường hợp ngoại lệ khi làm việc với tệp PDF trong Aspose.PDF?**
-   - Sử dụng khối try-catch để quản lý lỗi liên quan đến quyền truy cập tệp hoặc tham số không hợp lệ.
-4. **Có thể tùy chỉnh giao diện của liên kết trong PDF không?**
-   - Có, bạn có thể sửa đổi màu sắc và kiểu liên kết bằng các tùy chọn cấu hình bổ sung.
-5. **Một số vấn đề thường gặp khi tạo liên kết tài liệu trong Aspose.PDF là gì?**
-   - Những thách thức thường gặp bao gồm kích thước hình chữ nhật không chính xác và lỗi đường dẫn.
+**Mục đích chính của việc tạo liên kết tài liệu PDF là gì?**  
+Để cải thiện khả năng điều hướng của người dùng trong các tài liệu lớn.
+
+**Tôi có thể liên kết tới các URL bên ngoài bằng Aspose.PDF không?**  
+Có, bạn có thể tạo siêu liên kết đến các trang web cũng như các tệp PDF khác.
+
+**Làm thế nào để xử lý các trường hợp ngoại lệ khi làm việc với tệp PDF trong Aspose.PDF?**  
+Sử dụng khối try-catch để quản lý lỗi liên quan đến quyền truy cập tệp hoặc tham số không hợp lệ.
+
+**Có thể tùy chỉnh giao diện của liên kết trong PDF không?**  
+Có, bạn có thể sửa đổi màu sắc và kiểu liên kết bằng các tùy chọn cấu hình bổ sung.
+
+**Một số vấn đề thường gặp khi tạo liên kết tài liệu trong Aspose.PDF là gì?**  
+Những thách thức thường gặp bao gồm kích thước hình chữ nhật không chính xác và lỗi đường dẫn.
 
 ## Tài nguyên
 Để khám phá thêm và có tài liệu chi tiết:

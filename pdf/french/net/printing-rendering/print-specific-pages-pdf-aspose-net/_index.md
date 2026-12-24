@@ -152,16 +152,21 @@ Vous savez maintenant comment utiliser Aspose.PDF pour .NET pour imprimer des pl
 Découvrez d’autres fonctionnalités d’Aspose.PDF, telles que l’édition ou la fusion de documents, pour améliorer davantage vos applications.
 
 ## Section FAQ
-1. **Puis-je imprimer plusieurs plages de pages à la fois ?**
-   Oui, configurez plusieurs ensembles de `PageSettings` et `PrinterSettings`.
-2. **Que faire si mon imprimante n’est pas répertoriée ?**
-   Vérifiez la liste des imprimantes disponibles sur votre système et mettez à jour la `PrinterName` par conséquent.
-3. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   Envisagez de les diviser en documents plus petits ou d'utiliser les méthodes économes en mémoire d'Aspose.PDF.
-4. **L'utilisation d'Aspose.PDF est-elle payante ?**
-   Bien qu'un essai gratuit soit disponible, l'achat d'une licence est nécessaire pour une utilisation à long terme.
-5. **Puis-je personnaliser davantage la mise en page d’impression ?**
-   Oui, explorez des paramètres supplémentaires dans `PageSettings` pour les marges, l'orientation et plus encore.
+
+**Puis-je imprimer plusieurs plages de pages à la fois ?**  
+Oui, configurez plusieurs ensembles de `PageSettings` et `PrinterSettings`.
+
+**Que faire si mon imprimante n’est pas répertoriée ?**  
+Vérifiez la liste des imprimantes disponibles sur votre système et mettez à jour la `PrinterName` par conséquent.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Envisagez de les diviser en documents plus petits ou d'utiliser les méthodes économes en mémoire d'Aspose.PDF.
+
+**L'utilisation d'Aspose.PDF est-elle payante ?**  
+Bien qu'un essai gratuit soit disponible, l'achat d'une licence est nécessaire pour une utilisation à long terme.
+
+**Puis-je personnaliser davantage la mise en page d’impression ?**  
+Oui, explorez des paramètres supplémentaires dans `PageSettings` pour les marges, l'orientation et plus encore.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

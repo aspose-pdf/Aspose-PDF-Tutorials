@@ -152,16 +152,20 @@ Bereit für neue Herausforderungen? Implementieren Sie diese Lösung noch heute!
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von PDF-Dokumenten in .NET-Anwendungen.
-2. **Kann ich mit Aspose.PDF Text in einer PDF-Datei ändern?**
-   - Ja, Sie können Text und andere Inhalte mit den umfangreichen Funktionen von Aspose.PDF bearbeiten.
-3. **Fallen für Aspose.PDF für .NET Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar, für den vollständigen Zugriff ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
-4. **Wie verarbeite ich große PDFs effizient in Aspose.PDF?**
-   - Verwenden Sie speichereffiziente Vorgehensweisen, wie das sofortige Entsorgen von Objekten und die Verarbeitung von Dokumenten in Segmenten, sofern möglich.
-5. **Kann ich mit Aspose.PDF für .NET PDF-Seiten in Bilder konvertieren?**
-   - Ja, die Bibliothek unterstützt die Konvertierung von PDF-Inhalten in verschiedene Bildformate.
+**Was ist Aspose.PDF für .NET?**  
+Eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von PDF-Dokumenten in .NET-Anwendungen.
+
+**Kann ich mit Aspose.PDF Text in einer PDF-Datei ändern?**  
+Ja, Sie können Text und andere Inhalte mit den umfangreichen Funktionen von Aspose.PDF bearbeiten.
+
+**Fallen für Aspose.PDF für .NET Kosten an?**  
+Eine kostenlose Testversion ist verfügbar, für den vollständigen Zugriff ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
+
+**Wie verarbeite ich große PDFs effizient in Aspose.PDF?**  
+Verwenden Sie speichereffiziente Vorgehensweisen, wie das sofortige Entsorgen von Objekten und die Verarbeitung von Dokumenten in Segmenten, sofern möglich.
+
+**Kann ich mit Aspose.PDF für .NET PDF-Seiten in Bilder konvertieren?**  
+Ja, die Bibliothek unterstützt die Konvertierung von PDF-Inhalten in verschiedene Bildformate.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

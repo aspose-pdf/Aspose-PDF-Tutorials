@@ -156,20 +156,20 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri projelerinize uygu
 
 ## SSS Bölümü
 
-1. **Projem .NET Core kullanıyorsa Aspose.PDF'yi nasıl kurarım?**  
-   .NET CLI'yi şu şekilde kullanın: `dotnet add package Aspose.PDF`.
+**Projem .NET Core kullanıyorsa Aspose.PDF'yi nasıl kurarım?**  
+.NET CLI'yi şu şekilde kullanın: `dotnet add package Aspose.PDF`.
 
-2. **Birden fazla yer imini aynı anda düzenleyebilir miyim?**  
-   Evet, her yer imini gerektiği gibi yinelemek ve değiştirmek için bir döngü kullanın.
+**Birden fazla yer imini aynı anda düzenleyebilir miyim?**  
+Evet, her yer imini gerektiği gibi yinelemek ve değiştirmek için bir döngü kullanın.
 
-3. **Yer imi başlığı mevcut değilse ne yapmalıyım?**  
-   Girdilerinizin mevcut başlıklarla eşleştiğinden emin olun veya kodunuzda istisnaları uygun şekilde işleyin.
+**Yer imi başlığı mevcut değilse ne yapmalıyım?**  
+Girdilerinizin mevcut başlıklarla eşleştiğinden emin olun veya kodunuzda istisnaları uygun şekilde işleyin.
 
-4. **Aspose.PDF for .NET, .NET Framework'ün tüm sürümleriyle uyumlu mudur?**  
-   Çeşitli .NET çerçevelerini destekler; uyumluluk ayrıntılarını şu adreste kontrol edin: [Aspose'un resmi sitesi](https://reference.aspose.com/pdf/net/).
+**Aspose.PDF for .NET, .NET Framework'ün tüm sürümleriyle uyumlu mudur?**  
+Çeşitli .NET çerçevelerini destekler; uyumluluk ayrıntılarını şu adreste kontrol edin: [Aspose'un resmi sitesi](https://reference.aspose.com/pdf/net/).
 
-5. **Büyük PDF dosyalarını işlerken performansı nasıl optimize edebilirim?**  
-   Yukarıda özetlenen toplu işlemleri ve uygun bellek yönetimi uygulamalarını göz önünde bulundurun.
+**Büyük PDF dosyalarını işlerken performansı nasıl optimize edebilirim?**  
+Yukarıda özetlenen toplu işlemleri ve uygun bellek yönetimi uygulamalarını göz önünde bulundurun.
 
 ## Kaynaklar
 

@@ -195,20 +195,20 @@ Neste tutorial, você aprendeu a criar e manipular texto em PDFs usando o Aspose
 
 ## Seção de perguntas frequentes
 
-1. **Como posso alterar o estilo da fonte?**
-   - Usar `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` para definir um novo estilo de fonte.
+**Como posso alterar o estilo da fonte?**  
+Usar `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` para definir um novo estilo de fonte.
 
-2. **E se meu texto não for renderizado corretamente?**
-   - Certifique-se de que todas as fontes necessárias estejam instaladas e acessíveis pelo seu aplicativo.
+**E se meu texto não for renderizado corretamente?**  
+Certifique-se de que todas as fontes necessárias estejam instaladas e acessíveis pelo seu aplicativo.
 
-3. **Posso usar o Aspose.PDF para processamento em lote?**
-   - Sim, projete sua solução para lidar com múltiplos documentos de forma eficiente usando loops ou processamento paralelo.
+**Posso usar o Aspose.PDF para processamento em lote?**  
+Sim, projete sua solução para lidar com múltiplos documentos de forma eficiente usando loops ou processamento paralelo.
 
-4. **Há suporte para diferentes versões de PDF?**
-   - O Aspose.PDF suporta vários padrões de PDF; garanta a compatibilidade especificando a versão desejada durante a criação do documento, se necessário.
+**Há suporte para diferentes versões de PDF?**  
+O Aspose.PDF suporta vários padrões de PDF; garanta a compatibilidade especificando a versão desejada durante a criação do documento, se necessário.
 
-5. **Como obtenho uma licença temporária?**
-   - Visita [Página de Licença Temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um e remover as limitações do teste.
+**Como obtenho uma licença temporária?**  
+Visita [Página de Licença Temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um e remover as limitações do teste.
 
 ## Recursos
 - **Documentação**: Explore a documentação abrangente da API em [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).

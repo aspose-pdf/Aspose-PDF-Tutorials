@@ -134,16 +134,21 @@ Artık Aspose.PDF for .NET kullanarak PDF belgelerinizi dinamik başlıklarla na
 Daha fazla araştırma için farklı başlık öğeleriyle denemeler yapmayı veya bu teknikleri daha büyük uygulamalara entegre etmeyi düşünün. Sorularınız varsa veya yardıma ihtiyacınız varsa, bize ulaşmaktan çekinmeyin [Aspose'un destek forumu](https://forum.aspose.com/c/pdf/10).
 
 ## SSS Bölümü
-1. **Başlıktaki tabloya nasıl daha fazla satır eklerim?**
-   - Basitçe kullanın `tab1.Rows.Add()` ve her satırı gerektiği gibi yapılandırın.
-2. **Başlıktaki metnin yazı tipi boyutunu değiştirebilir miyim?**
-   - Evet, değiştirin `Font` mülkiyet altında `DefaultCellTextState`.
-3. **Ya resmim düzgün görüntülenmezse?**
-   - Yolun doğru olduğundan emin olun ve dosya formatının Aspose.PDF tarafından desteklendiğini kontrol edin.
-4. **Başlık tablosunda birden fazla sütunu nasıl işlerim?**
-   - Uygun sütun genişliklerini kullanarak tanımlayın `tab1.ColumnWidths` ve hücre aralıklarını yönetin `ColSpan`.
-5. **Bu yöntem mevcut PDF dokümanlarına uygulanabilir mi?**
-   - Evet, mevcut bir belgeyi kullanarak yükleyebilirsiniz `Aspose.Pdf.Document()` ve başlıklarını değiştirin.
+
+**Başlıktaki tabloya nasıl daha fazla satır eklerim?**  
+Basitçe kullanın `tab1.Rows.Add()` ve her satırı gerektiği gibi yapılandırın.
+
+**Başlıktaki metnin yazı tipi boyutunu değiştirebilir miyim?**  
+Evet, değiştirin `Font` mülkiyet altında `DefaultCellTextState`.
+
+**Ya resmim düzgün görüntülenmezse?**  
+Yolun doğru olduğundan emin olun ve dosya formatının Aspose.PDF tarafından desteklendiğini kontrol edin.
+
+**Başlık tablosunda birden fazla sütunu nasıl işlerim?**  
+Uygun sütun genişliklerini kullanarak tanımlayın `tab1.ColumnWidths` ve hücre aralıklarını yönetin `ColSpan`.
+
+**Bu yöntem mevcut PDF dokümanlarına uygulanabilir mi?**  
+Evet, mevcut bir belgeyi kullanarak yükleyebilirsiniz `Aspose.Pdf.Document()` ve başlıklarını değiştirin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

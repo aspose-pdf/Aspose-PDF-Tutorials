@@ -151,16 +151,21 @@ Sie haben nun erfahren, wie Sie Aspose.PDF .NET implementieren, um den Status ei
 Gehen Sie noch einen Schritt weiter, indem Sie zusätzliche Funktionen der Aspose.PDF-Bibliothek erkunden, z. B. PDF-Konvertierungs- und Bearbeitungsfunktionen, um ihr Potenzial voll auszuschöpfen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF .NET?**
-   - Es handelt sich um eine umfassende Bibliothek zum Verwalten und Bearbeiten von PDF-Dateien in .NET-Anwendungen.
-2. **Wie gehe ich mit Ausnahmen bei Druckaufträgen um?**
-   - Verwenden Sie die `PrintStatus` Eigentum von `PdfViewer` um etwaige Fehler während des Druckens zu überprüfen und zu beheben.
-3. **Kann ich Aspose.PDF mit verschiedenen Programmiersprachen verwenden?**
-   - Ja, es unterstützt mehrere Plattformen, darunter Java, C++ und Python.
-4. **Welche Vorteile bietet die Verwendung von Identitätswechseln beim Drucken?**
-   - Durch Identitätswechsel können Aufgaben unter bestimmten Benutzerberechtigungen ausgeführt werden, was die Sicherheit erhöht.
-5. **Wie kann ich die Leistung bei der Arbeit mit Aspose.PDF optimieren?**
-   - Verwalten Sie die Speichernutzung effektiv, indem Sie Objekte nach der Verwendung entsorgen und asynchrone Vorgänge für große Dateien in Betracht ziehen.
+
+**Was ist Aspose.PDF .NET?**  
+Es handelt sich um eine umfassende Bibliothek zum Verwalten und Bearbeiten von PDF-Dateien in .NET-Anwendungen.
+
+**Wie gehe ich mit Ausnahmen bei Druckaufträgen um?**  
+Verwenden Sie die `PrintStatus` Eigentum von `PdfViewer` um etwaige Fehler während des Druckens zu überprüfen und zu beheben.
+
+**Kann ich Aspose.PDF mit verschiedenen Programmiersprachen verwenden?**  
+Ja, es unterstützt mehrere Plattformen, darunter Java, C++ und Python.
+
+**Welche Vorteile bietet die Verwendung von Identitätswechseln beim Drucken?**  
+Durch Identitätswechsel können Aufgaben unter bestimmten Benutzerberechtigungen ausgeführt werden, was die Sicherheit erhöht.
+
+**Wie kann ich die Leistung bei der Arbeit mit Aspose.PDF optimieren?**  
+Verwalten Sie die Speichernutzung effektiv, indem Sie Objekte nach der Verwendung entsorgen und asynchrone Vorgänge für große Dateien in Betracht ziehen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

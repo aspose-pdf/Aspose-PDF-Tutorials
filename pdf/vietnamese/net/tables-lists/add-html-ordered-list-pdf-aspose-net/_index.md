@@ -187,20 +187,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp và xem nó c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao để khắc phục sự cố nếu nội dung HTML của tôi không hiển thị chính xác?**  
-   Đảm bảo cú pháp HTML của bạn là chính xác và được Aspose.PDF hỗ trợ. Kiểm tra các thẻ hoặc thuộc tính không được hỗ trợ.
+**Tôi phải làm sao để khắc phục sự cố nếu nội dung HTML của tôi không hiển thị chính xác?**  
+Đảm bảo cú pháp HTML của bạn là chính xác và được Aspose.PDF hỗ trợ. Kiểm tra các thẻ hoặc thuộc tính không được hỗ trợ.
 
-2. **Tôi có thể thêm nhiều đoạn HTML vào một trang PDF không?**  
-   Có, bạn có thể thêm nhiều `HtmlFragment` các đối tượng vào cùng một tập hợp đoạn văn trên trang.
+**Tôi có thể thêm nhiều đoạn HTML vào một trang PDF không?**  
+Có, bạn có thể thêm nhiều `HtmlFragment` các đối tượng vào cùng một tập hợp đoạn văn trên trang.
 
-3. **Tôi có thể định dạng danh sách của mình bằng CSS khi sử dụng HtmlFragment không?**  
-   Mặc dù hỗ trợ CSS trực tiếp bị hạn chế, các kiểu nội tuyến trong nội dung HTML của bạn sẽ được áp dụng trong PDF.
+**Tôi có thể định dạng danh sách của mình bằng CSS khi sử dụng HtmlFragment không?**  
+Mặc dù hỗ trợ CSS trực tiếp bị hạn chế, các kiểu nội tuyến trong nội dung HTML của bạn sẽ được áp dụng trong PDF.
 
-4. **Tôi phải xử lý việc cấp phép cho các ứng dụng quy mô lớn như thế nào?**  
-   Hãy cân nhắc mua giấy phép thương mại nếu bạn cần sử dụng nhiều hơn mức dùng thử.
+**Tôi phải xử lý việc cấp phép cho các ứng dụng quy mô lớn như thế nào?**  
+Hãy cân nhắc mua giấy phép thương mại nếu bạn cần sử dụng nhiều hơn mức dùng thử.
 
-5. **Một số vấn đề thường gặp khi chuyển đổi HTML sang PDF là gì?**  
-   Các vấn đề thường gặp bao gồm thẻ không được hỗ trợ, kiểu dáng không chính xác và tình trạng tắc nghẽn hiệu suất với bố cục phức tạp.
+**Một số vấn đề thường gặp khi chuyển đổi HTML sang PDF là gì?**  
+Các vấn đề thường gặp bao gồm thẻ không được hỗ trợ, kiểu dáng không chính xác và tình trạng tắc nghẽn hiệu suất với bố cục phức tạp.
 
 ## Tài nguyên
 

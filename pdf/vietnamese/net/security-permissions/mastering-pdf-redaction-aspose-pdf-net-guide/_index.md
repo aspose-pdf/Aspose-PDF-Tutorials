@@ -160,16 +160,21 @@ Trong hướng dẫn này, bạn đã học cách biên tập hiệu quả các 
 Các bước tiếp theo có thể bao gồm tự động hóa quy trình biên tập trong các hệ thống lớn hơn hoặc tích hợp khả năng xử lý PDF vào các ứng dụng web.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý tài liệu PDF trong các ứng dụng .NET, cung cấp nhiều tính năng mở rộng bao gồm cả biên tập.
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**
-   - Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời miễn phí cho mục đích đánh giá.
-3. **Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp thư viện PDF cho nhiều ngôn ngữ khác nhau bao gồm Java, C++, v.v.
-4. **Một số vấn đề thường gặp khi biên tập PDF là gì?**
-   - Các vấn đề thường gặp bao gồm vị trí chú thích không chính xác hoặc màu sắc không khớp—luôn kiểm tra tọa độ và cài đặt hình ảnh.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp PDF lớn?**
-   - Triển khai các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc chia tài liệu thành các phần nhỏ hơn để xử lý song song.
+
+**Aspose.PDF .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý tài liệu PDF trong các ứng dụng .NET, cung cấp nhiều tính năng mở rộng bao gồm cả biên tập.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**  
+Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời miễn phí cho mục đích đánh giá.
+
+**Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện PDF cho nhiều ngôn ngữ khác nhau bao gồm Java, C++, v.v.
+
+**Một số vấn đề thường gặp khi biên tập PDF là gì?**  
+Các vấn đề thường gặp bao gồm vị trí chú thích không chính xác hoặc màu sắc không khớp—luôn kiểm tra tọa độ và cài đặt hình ảnh.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp PDF lớn?**  
+Triển khai các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc chia tài liệu thành các phần nhỏ hơn để xử lý song song.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

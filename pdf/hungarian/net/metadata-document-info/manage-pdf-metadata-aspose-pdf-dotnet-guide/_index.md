@@ -139,20 +139,21 @@ Sikeresen megtanultad, hogyan kezelheted a PDF metaadatokat az Aspose.PDF for .N
 - Fedezze fel a felhőszolgáltatásokkal való integrációs lehetőségeket az automatizált munkafolyamatok érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**
-   - A NuGet csomagkezelő, a .NET CLI vagy a Package Manager segítségével add hozzá az Aspose.PDF-et a megoldásodhoz.
 
-2. **Frissíthetem a metaadatokat PDF fájl megnyitása nélkül?**
-   - Nem, a dokumentumot az Aspose.PDF fájljaival kell megnyitnia `Document` osztály a tulajdonságainak elérése előtt.
+**Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**  
+A NuGet csomagkezelő, a .NET CLI vagy a Package Manager segítségével add hozzá az Aspose.PDF-et a megoldásodhoz.
 
-3. **Milyen gyakori problémák merülhetnek fel a PDF-adatok beállításakor?**
-   - Győződjön meg arról, hogy a bemeneti PDF nem sérült, és hogy a fájlok elérési útja helyesen van megadva.
+**Frissíthetem a metaadatokat PDF fájl megnyitása nélkül?**  
+Nem, a dokumentumot az Aspose.PDF fájljaival kell megnyitnia `Document` osztály a tulajdonságainak elérése előtt.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány dokumentumot dolgozhatok fel egyszerre?**
-   - Nincsenek inherens korlátok, de a teljesítmény romolhat nagyon nagy kötegek vagy fájlméretek esetén.
+**Milyen gyakori problémák merülhetnek fel a PDF-adatok beállításakor?**  
+Győződjön meg arról, hogy a bemeneti PDF nem sérült, és hogy a fájlok elérési útja helyesen van megadva.
 
-5. **Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán, hogy igényeljen egyet.
+**Van-e korlátozás arra vonatkozóan, hogy hány dokumentumot dolgozhatok fel egyszerre?**  
+Nincsenek inherens korlátok, de a teljesítmény romolhat nagyon nagy kötegek vagy fájlméretek esetén.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán, hogy igényeljen egyet.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/).

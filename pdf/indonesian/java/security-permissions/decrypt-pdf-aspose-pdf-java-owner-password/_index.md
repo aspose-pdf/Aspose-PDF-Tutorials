@@ -157,16 +157,20 @@ Jelajahi fitur tambahan pustaka Aspose.PDF atau pertimbangkan untuk mengintegras
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kata sandi yang salah dalam kode saya?**
-   - Terapkan penanganan pengecualian di sekitar `Document` konstruktor untuk mengelola `IncorrectPasswordException`.
-2. **Bisakah saya mendekripsi PDF tanpa kata sandi menggunakan Aspose.PDF?**
-   - Ya, jika PDF belum dienkripsi atau belum dapat diakses.
-3. **Apa yang harus saya lakukan jika dekripsi gagal akibat kerusakan berkas?**
-   - Verifikasi integritas berkas PDF Anda dan pastikan tidak rusak sebelum mencoba dekripsi lagi.
-4. **Apakah ada dukungan untuk mendekripsi beberapa PDF dalam proses batch?**
-   - Ya, Anda dapat melakukan pengulangan melalui kumpulan file PDF dan menerapkan logika dekripsi yang sama secara berurutan.
-5. **Bagaimana cara menangani pemrosesan dokumen berskala besar secara efisien?**
-   - Pertimbangkan teknik pemrosesan paralel dan optimalkan pengaturan lingkungan Java Anda untuk meningkatkan kinerja.
+**Bagaimana cara menangani kata sandi yang salah dalam kode saya?**  
+Terapkan penanganan pengecualian di sekitar `Document` konstruktor untuk mengelola `IncorrectPasswordException`.
+
+**Bisakah saya mendekripsi PDF tanpa kata sandi menggunakan Aspose.PDF?**  
+Ya, jika PDF belum dienkripsi atau belum dapat diakses.
+
+**Apa yang harus saya lakukan jika dekripsi gagal akibat kerusakan berkas?**  
+Verifikasi integritas berkas PDF Anda dan pastikan tidak rusak sebelum mencoba dekripsi lagi.
+
+**Apakah ada dukungan untuk mendekripsi beberapa PDF dalam proses batch?**  
+Ya, Anda dapat melakukan pengulangan melalui kumpulan file PDF dan menerapkan logika dekripsi yang sama secara berurutan.
+
+**Bagaimana cara menangani pemrosesan dokumen berskala besar secara efisien?**  
+Pertimbangkan teknik pemrosesan paralel dan optimalkan pengaturan lingkungan Java Anda untuk meningkatkan kinerja.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)

@@ -179,20 +179,20 @@ Como próximos passos, considere explorar outros recursos do Aspose.PDF e integr
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que meu HTML seja compatível com o Aspose.PDF?**
-   - Use HTML bem formado e teste primeiro com tags simples.
+**Como posso garantir que meu HTML seja compatível com o Aspose.PDF?**  
+Use HTML bem formado e teste primeiro com tags simples.
 
-2. **Posso usar esse método em uma aplicação web?**
-   - Sim, integre-o em aplicativos ASP.NET ajustando caminhos e configurações adequadamente.
+**Posso usar esse método em uma aplicação web?**  
+Sim, integre-o em aplicativos ASP.NET ajustando caminhos e configurações adequadamente.
 
-3. **Quais são os limites de tamanho da tabela ou volume de dados?**
-   - O desempenho pode variar com base nos recursos do sistema; otimize seu DataTable conforme necessário.
+**Quais são os limites de tamanho da tabela ou volume de dados?**  
+O desempenho pode variar com base nos recursos do sistema; otimize seu DataTable conforme necessário.
 
-4. **Como lidar com erros durante a geração de PDF?**
-   - Implemente blocos try-catch em torno de operações críticas para gerenciar exceções com elegância.
+**Como lidar com erros durante a geração de PDF?**  
+Implemente blocos try-catch em torno de operações críticas para gerenciar exceções com elegância.
 
-5. **O Aspose.PDF pode gerar outros formatos de documento com conteúdo HTML?**
-   - Sim, explore funcionalidades adicionais, como converter páginas HTML diretamente em PDFs ou outros formatos suportados.
+**O Aspose.PDF pode gerar outros formatos de documento com conteúdo HTML?**  
+Sim, explore funcionalidades adicionais, como converter páginas HTML diretamente em PDFs ou outros formatos suportados.
 
 ## Recursos
 

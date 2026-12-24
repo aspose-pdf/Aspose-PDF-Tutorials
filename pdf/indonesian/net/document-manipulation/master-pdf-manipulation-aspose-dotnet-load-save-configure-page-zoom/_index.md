@@ -136,16 +136,21 @@ Anda sekarang akan merasa yakin dalam memuat, menyimpan, dan mengonfigurasi PDF 
 Siap untuk melangkah ke tahap berikutnya? Pelajari lebih dalam dokumentasi Aspose.PDF yang lengkap dan mulailah bereksperimen dengan berbagai fungsinya.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Ini adalah pustaka yang dirancang untuk membuat, mengedit, dan memproses berkas PDF dalam aplikasi .NET.
-2. **Bagaimana cara memasang Aspose.PDF di proyek saya?**
-   - Gunakan pengelola paket NuGet atau .NET CLI seperti yang ditunjukkan di atas untuk menambahkannya dengan mudah.
-3. **Dapatkah saya menyesuaikan pengaturan zoom secara dinamis berdasarkan konten?**
-   - Ya, menggunakan `PdfPageEditor`, Anda dapat mengonfigurasi tingkat zoom menurut dimensi halaman.
-4. **Lisensi apa yang tersedia untuk Aspose.PDF?**
-   - Pilihannya mencakup uji coba gratis, lisensi sementara untuk evaluasi, atau pembelian penuh untuk penggunaan komersial.
-5. **Bagaimana cara mengoptimalkan kinerja pemrosesan PDF di .NET?**
-   - Buang benda-benda dengan segera dan manfaatkan algoritma yang efisien untuk menangani berkas-berkas besar.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka yang dirancang untuk membuat, mengedit, dan memproses berkas PDF dalam aplikasi .NET.
+
+**Bagaimana cara memasang Aspose.PDF di proyek saya?**  
+Gunakan pengelola paket NuGet atau .NET CLI seperti yang ditunjukkan di atas untuk menambahkannya dengan mudah.
+
+**Dapatkah saya menyesuaikan pengaturan zoom secara dinamis berdasarkan konten?**  
+Ya, menggunakan `PdfPageEditor`, Anda dapat mengonfigurasi tingkat zoom menurut dimensi halaman.
+
+**Lisensi apa yang tersedia untuk Aspose.PDF?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara untuk evaluasi, atau pembelian penuh untuk penggunaan komersial.
+
+**Bagaimana cara mengoptimalkan kinerja pemrosesan PDF di .NET?**  
+Buang benda-benda dengan segera dan manfaatkan algoritma yang efisien untuk menangani berkas-berkas besar.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

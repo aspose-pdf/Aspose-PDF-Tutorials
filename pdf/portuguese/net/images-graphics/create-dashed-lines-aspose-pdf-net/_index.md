@@ -139,20 +139,21 @@ Neste tutorial, você aprendeu a criar linhas tracejadas em PDFs usando o Aspose
 - Considere integrar a geração de PDF em aplicativos da web ou de desktop para casos de uso mais amplos.
 
 ## Seção de perguntas frequentes
-1. **Como altero a cor de uma linha tracejada?**
-   - Defina o `GraphInfo.Color` propriedade para qualquer válido `Aspose.Pdf.Color`.
 
-2. **Posso criar linhas tracejadas com padrões mais complexos?**
-   - Sim, ajuste o `DashArray` matriz para definir padrões personalizados.
+**Como altero a cor de uma linha tracejada?**  
+Defina o `GraphInfo.Color` propriedade para qualquer válido `Aspose.Pdf.Color`.
 
-3. **E se meu documento não for salvo corretamente?**
-   - Certifique-se de que o caminho do arquivo esteja correto e gravável e verifique se há exceções durante o salvamento.
+**Posso criar linhas tracejadas com padrões mais complexos?**  
+Sim, ajuste o `DashArray` matriz para definir padrões personalizados.
 
-4. **Aspose.PDF é adequado para geração de PDF em alto volume?**
-   - Com certeza! Ele foi projetado para desempenho e escalabilidade em aplicativos corporativos.
+**E se meu documento não for salvo corretamente?**  
+Certifique-se de que o caminho do arquivo esteja correto e gravável e verifique se há exceções durante o salvamento.
 
-5. **Como lidar com problemas de licenciamento durante o desenvolvimento?**
-   - Use uma licença temporária para testar completamente os recursos sem limitações.
+**Aspose.PDF é adequado para geração de PDF em alto volume?**  
+Com certeza! Ele foi projetado para desempenho e escalabilidade em aplicativos corporativos.
+
+**Como lidar com problemas de licenciamento durante o desenvolvimento?**  
+Use uma licença temporária para testar completamente os recursos sem limitações.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

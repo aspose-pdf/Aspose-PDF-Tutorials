@@ -120,16 +120,21 @@ L'estrazione di font dai PDF tramite Aspose.PDF per .NET è una potente funziona
 **invito all'azione**: Prova a implementare l'estrazione dei font nel tuo prossimo progetto e scopri la semplicità e l'efficienza che ne derivano!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF?**
-   - Una libreria versatile per la manipolazione di PDF nelle applicazioni .NET, che offre un'ampia gamma di funzionalità, tra cui l'estrazione dei font.
-2. **Come gestisco gli errori durante l'estrazione dei font?**
-   - Assicurati che il percorso del documento sia corretto e controlla eventuali eccezioni generate dal `Document` costruttore o metodi.
-3. **Posso estrarre i font dai PDF crittografati?**
-   - Sì, ma prima dovrai decifrare il documento utilizzando le funzionalità di decifratura di Aspose.PDF.
-4. **È possibile lavorare solo con i font incorporati?**
-   - Sebbene questo tutorial si concentri sull'estrazione di tutti i font, Aspose.PDF consente di filtrare tipi di font specifici tramite configurazioni aggiuntive.
-5. **Come posso integrare Aspose.PDF con altri sistemi?**
-   - Esplora le API di Aspose.PDF e valuta la possibilità di utilizzare i suoi connettori o l'API REST per l'integrazione con i servizi cloud.
+
+**Che cos'è Aspose.PDF?**  
+Una libreria versatile per la manipolazione di PDF nelle applicazioni .NET, che offre un'ampia gamma di funzionalità, tra cui l'estrazione dei font.
+
+**Come gestisco gli errori durante l'estrazione dei font?**  
+Assicurati che il percorso del documento sia corretto e controlla eventuali eccezioni generate dal `Document` costruttore o metodi.
+
+**Posso estrarre i font dai PDF crittografati?**  
+Sì, ma prima dovrai decifrare il documento utilizzando le funzionalità di decifratura di Aspose.PDF.
+
+**È possibile lavorare solo con i font incorporati?**  
+Sebbene questo tutorial si concentri sull'estrazione di tutti i font, Aspose.PDF consente di filtrare tipi di font specifici tramite configurazioni aggiuntive.
+
+**Come posso integrare Aspose.PDF con altri sistemi?**  
+Esplora le API di Aspose.PDF e valuta la possibilità di utilizzare i suoi connettori o l'API REST per l'integrazione con i servizi cloud.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

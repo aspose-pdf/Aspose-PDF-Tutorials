@@ -198,20 +198,20 @@ Następne kroki:
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj Menedżera pakietów NuGet, .NET CLI lub konsoli Menedżera pakietów, jak opisano powyżej.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj Menedżera pakietów NuGet, .NET CLI lub konsoli Menedżera pakietów, jak opisano powyżej.
 
-2. **Co zrobić, jeśli hasło certyfikatu jest nieprawidłowe?**
-   - Sprawdź swoje hasło i upewnij się, że jest takie samo jak hasło użyte do zabezpieczenia pliku PKCS#12.
+**Co zrobić, jeśli hasło certyfikatu jest nieprawidłowe?**  
+Sprawdź swoje hasło i upewnij się, że jest takie samo jak hasło użyte do zabezpieczenia pliku PKCS#12.
 
-3. **Czy mogę podpisać wiele stron w pliku PDF?**
-   - Tak, powtórz czynności na stronach i zastosuj podpisy w razie potrzeby.
+**Czy mogę podpisać wiele stron w pliku PDF?**  
+Tak, powtórz czynności na stronach i zastosuj podpisy w razie potrzeby.
 
-4. **Jak mogę zweryfikować wszystkie podpisy w dokumencie jednocześnie?**
-   - Użyj pętli lub metod weryfikacji wsadowej udostępnionych przez Aspose.PDF.
+**Jak mogę zweryfikować wszystkie podpisy w dokumencie jednocześnie?**  
+Użyj pętli lub metod weryfikacji wsadowej udostępnionych przez Aspose.PDF.
 
-5. **Czy istnieje wsparcie dla niestandardowych wyglądów podpisów?**
-   - Oczywiście! Dostosuj swój wygląd za pomocą obrazów lub tekstu.
+**Czy istnieje wsparcie dla niestandardowych wyglądów podpisów?**  
+Oczywiście! Dostosuj swój wygląd za pomocą obrazów lub tekstu.
 
 ## Zasoby
 

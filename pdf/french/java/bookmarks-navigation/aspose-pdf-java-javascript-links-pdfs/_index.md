@@ -197,20 +197,20 @@ Prêt à aller plus loin ? Intégrez ces PDF interactifs dans des portails web
 
 ## Section FAQ
 
-1. **Qu’est‑ce qu’Aspose.PDF pour Java ?**  
-   - Aspose.PDF pour Java est une bibliothèque complète qui permet la création, la modification et l’interaction avec des documents PDF à l’aide de code Java.
+**Qu’est‑ce qu’Aspose.PDF pour Java ?**  
+Aspose.PDF pour Java est une bibliothèque complète qui permet la création, la modification et l’interaction avec des documents PDF à l’aide de code Java.
 
-2. **Puis‑je utiliser Aspose.PDF sans acheter de licence ?**  
-   - Oui, un essai gratuit fonctionne en mode évaluation mais ajoute un filigrane et limite certaines fonctionnalités.
+**Puis‑je utiliser Aspose.PDF sans acheter de licence ?**  
+Oui, un essai gratuit fonctionne en mode évaluation mais ajoute un filigrane et limite certaines fonctionnalités.
 
-3. **Comment ajouter plusieurs actions JavaScript à une même page PDF ?**  
-   - Créez des objets `Rectangle` distincts pour chaque zone et appelez `createJavaScriptLink` pour chaque rectangle.
+**Comment ajouter plusieurs actions JavaScript à une même page PDF ?**  
+Créez des objets `Rectangle` distincts pour chaque zone et appelez `createJavaScriptLink` pour chaque rectangle.
 
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF ?**  
-   - Les PDF volumineux peuvent consommer beaucoup de mémoire ; utilisez `optimizeResources()` et gardez le JavaScript court pour éviter un gonflement de la taille du fichier.
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF ?**  
+Les PDF volumineux peuvent consommer beaucoup de mémoire ; utilisez `optimizeResources()` et gardez le JavaScript court pour éviter un gonflement de la taille du fichier.
 
-5. **Où puis‑je trouver des exemples plus avancés d’Aspose.PDF ?**  
-   - La documentation officielle et les exemples de code offrent des informations approfondies sur la gestion des formulaires, les signatures numériques et la conversion PDF/A.
+**Où puis‑je trouver des exemples plus avancés d’Aspose.PDF ?**  
+La documentation officielle et les exemples de code offrent des informations approfondies sur la gestion des formulaires, les signatures numériques et la conversion PDF/A.
 
 ## Ressources
 

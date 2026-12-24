@@ -116,16 +116,21 @@ Most már megtanultad, hogyan frissítheted a PDF oldalak méreteit az Aspose.PD
 **Következő lépések:** Érdemes lehet az Aspose.PDF fejlettebb funkcióit is felfedezni, például a dokumentumok egyesítését vagy vízjelek hozzáadását az alkalmazásai fejlesztése érdekében.
 
 ## GYIK szekció
-1. **Mekkora az A4-es oldal mérete pontokban?**
-   - Az A4-es méretek 842,4 x 597,6 pont (szélesség x magasság).
-2. **Frissíthetek egyszerre több oldalt az Aspose.PDF-fel?**
-   - Igen, ismételje meg újra `PageCollection` több oldal módosítására.
-3. **Hogyan kezelhetek hatékonyan nagy PDF fájlokat .NET-ben?**
-   - Használjon memóriahatékony technikákat és kötegelt feldolgozást.
-4. **Mit tegyek, ha hamarosan lejár a jogosítványom?**
-   - Újítsa meg Aspose.PDF licencét, hogy korlátozások nélkül továbbra is használhassa az összes funkciót.
-5. **Használható ez a módszer nem A4-es méretekhez?**
-   - Feltétlenül igazítsd be a `SetPageSize` paramétereket a különböző dimenziókhoz szükség szerint.
+
+**Mekkora az A4-es oldal mérete pontokban?**  
+Az A4-es méretek 842,4 x 597,6 pont (szélesség x magasság).
+
+**Frissíthetek egyszerre több oldalt az Aspose.PDF-fel?**  
+Igen, ismételje meg újra `PageCollection` több oldal módosítására.
+
+**Hogyan kezelhetek hatékonyan nagy PDF fájlokat .NET-ben?**  
+Használjon memóriahatékony technikákat és kötegelt feldolgozást.
+
+**Mit tegyek, ha hamarosan lejár a jogosítványom?**  
+Újítsa meg Aspose.PDF licencét, hogy korlátozások nélkül továbbra is használhassa az összes funkciót.
+
+**Használható ez a módszer nem A4-es méretekhez?**  
+Feltétlenül igazítsd be a `SetPageSize` paramétereket a különböző dimenziókhoz szükség szerint.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

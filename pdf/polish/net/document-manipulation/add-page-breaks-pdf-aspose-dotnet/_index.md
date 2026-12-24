@@ -173,16 +173,21 @@ Teraz wiesz, jak dodawać podziały stron w plikach PDF za pomocą Aspose.PDF dl
 Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z pełnym zakresem funkcji oferowanych przez Aspose.PDF, takich jak wyodrębnianie tekstu, wypełnianie formularzy i konwersja dokumentów.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Można go zainstalować za pomocą Menedżera pakietów NuGet lub korzystając z poleceń CLI podanych powyżej.
-2. **Czy mogę dodać wiele podziałów stron jednocześnie?**
-   - Tak, możesz określić tablicę `PdfFileEditor.PageBreak` obiekty umożliwiające wstawianie wielu podziałów stron jednocześnie.
-3. **Co się stanie, jeśli określona pozycja podziału strony jest nieprawidłowa?**
-   - Jeśli pozycja przekracza długość dokumentu, Aspose.PDF obsłuży ją prawidłowo i nie zgłosi błędów. Jednak najlepszą praktyką jest walidacja pozycji programowo.
-4. **Czy do korzystania z Aspose.PDF .NET wymagana jest jakaś licencja?**
-   - Choć można korzystać z bezpłatnej wersji próbnej, niektóre funkcje mogą wymagać zakupu lub uzyskania tymczasowej licencji w celu uzyskania pełnej funkcjonalności.
-5. **Jak radzić sobie z dużymi plikami PDF podczas dodawania podziałów stron?**
-   - W przypadku dużych dokumentów należy zadbać o wydajne zarządzanie pamięcią, wykorzystując strumienie i, jeśli to konieczne, przetwarzając dane partiami.
+
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Można go zainstalować za pomocą Menedżera pakietów NuGet lub korzystając z poleceń CLI podanych powyżej.
+
+**Czy mogę dodać wiele podziałów stron jednocześnie?**  
+Tak, możesz określić tablicę `PdfFileEditor.PageBreak` obiekty umożliwiające wstawianie wielu podziałów stron jednocześnie.
+
+**Co się stanie, jeśli określona pozycja podziału strony jest nieprawidłowa?**  
+Jeśli pozycja przekracza długość dokumentu, Aspose.PDF obsłuży ją prawidłowo i nie zgłosi błędów. Jednak najlepszą praktyką jest walidacja pozycji programowo.
+
+**Czy do korzystania z Aspose.PDF .NET wymagana jest jakaś licencja?**  
+Choć można korzystać z bezpłatnej wersji próbnej, niektóre funkcje mogą wymagać zakupu lub uzyskania tymczasowej licencji w celu uzyskania pełnej funkcjonalności.
+
+**Jak radzić sobie z dużymi plikami PDF podczas dodawania podziałów stron?**  
+W przypadku dużych dokumentów należy zadbać o wydajne zarządzanie pamięcią, wykorzystując strumienie i, jeśli to konieczne, przetwarzając dane partiami.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

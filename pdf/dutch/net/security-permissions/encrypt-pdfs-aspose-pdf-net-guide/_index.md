@@ -158,16 +158,21 @@ In deze tutorial heb je geleerd hoe je PDF-bestanden kunt versleutelen met Aspos
 Klaar voor de volgende stap? Implementeer deze functies vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe stel ik een aangepast machtigingsniveau in voor een versleutelde PDF?**
-   - Gebruik `DocumentPrivilege` om verschillende toegangsniveaus te specificeren, zoals afdrukken of wijzigen van inhoud.
-2. **Kan ik meerdere PDF's tegelijk versleutelen?**
-   - Ja, u kunt door mappen heen loopen en het versleutelingsproces op elk bestand toepassen.
-3. **Wat als mijn applicatie crasht tijdens de encryptie?**
-   - Implementeer foutverwerking om uitzonderingen op een elegante manier te beheren en de integriteit van gegevens te waarborgen.
-4. **Ondersteunt Aspose.PDF andere encryptie-algoritmen?**
-   - Momenteel ondersteunt het AES 256-bits encryptie voor PDF's in .NET-toepassingen.
-5. **Hoe kan ik de versleutelde PDF testen zonder een wachtwoord te gebruiken?**
-   - Gebruik een tijdelijk gebruikers- of eigenaarswachtwoord om te controleren of de machtigingen en de toegang tot de inhoud werken zoals verwacht.
+
+**Hoe stel ik een aangepast machtigingsniveau in voor een versleutelde PDF?**  
+Gebruik `DocumentPrivilege` om verschillende toegangsniveaus te specificeren, zoals afdrukken of wijzigen van inhoud.
+
+**Kan ik meerdere PDF's tegelijk versleutelen?**  
+Ja, u kunt door mappen heen loopen en het versleutelingsproces op elk bestand toepassen.
+
+**Wat als mijn applicatie crasht tijdens de encryptie?**  
+Implementeer foutverwerking om uitzonderingen op een elegante manier te beheren en de integriteit van gegevens te waarborgen.
+
+**Ondersteunt Aspose.PDF andere encryptie-algoritmen?**  
+Momenteel ondersteunt het AES 256-bits encryptie voor PDF's in .NET-toepassingen.
+
+**Hoe kan ik de versleutelde PDF testen zonder een wachtwoord te gebruiken?**  
+Gebruik een tijdelijk gebruikers- of eigenaarswachtwoord om te controleren of de machtigingen en de toegang tot de inhoud werken zoals verwacht.
 
 ## Bronnen
 - **Documentatie**: Ontdekken [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

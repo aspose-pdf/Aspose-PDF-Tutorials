@@ -148,20 +148,20 @@ Redo att dyka djupare? Försök att implementera dina lösningar och utforska de
 
 ## FAQ-sektion
 
-1. **Hur anpassar jag textjustering i en PDF med Aspose.PDF?**
-   - Använda `TextState.HorizontalAlignment` egenskap för att justera text åt vänster, mitten eller höger.
+**Hur anpassar jag textjustering i en PDF med Aspose.PDF?**  
+Använda `TextState.HorizontalAlignment` egenskap för att justera text åt vänster, mitten eller höger.
 
-2. **Kan jag lägga till flera sidor med olika innehållstyper (t.ex. bilder och tabeller) i samma dokument?**
-   - Ja, använd metoder som `Page.Paragraphs.Add()` för att lägga till olika innehållstyper till varje sida individuellt.
+**Kan jag lägga till flera sidor med olika innehållstyper (t.ex. bilder och tabeller) i samma dokument?**  
+Ja, använd metoder som `Page.Paragraphs.Add()` för att lägga till olika innehållstyper till varje sida individuellt.
 
-3. **Är det möjligt att spara en PDF i andra format än PDF med hjälp av Aspose.PDF?**
-   - Även om den främst är utformad för PDF-hantering, finns vissa konverteringsfunktioner tillgängliga; se dokumentationen för detaljer.
+**Är det möjligt att spara en PDF i andra format än PDF med hjälp av Aspose.PDF?**  
+Även om den främst är utformad för PDF-hantering, finns vissa konverteringsfunktioner tillgängliga; se dokumentationen för detaljer.
 
-4. **Hur hanterar jag stora datamängder när jag genererar PDF-filer?**
-   - Använd paging och optimera strategier för datainläsning för att hantera minne effektivt.
+**Hur hanterar jag stora datamängder när jag genererar PDF-filer?**  
+Använd paging och optimera strategier för datainläsning för att hantera minne effektivt.
 
-5. **Vad händer om min text inte får plats inom en sidgräns?**
-   - Justera textpositioneringen eller använd automatiska pagineringsfunktioner som tillhandahålls av Aspose.PDF.
+**Vad händer om min text inte får plats inom en sidgräns?**  
+Justera textpositioneringen eller använd automatiska pagineringsfunktioner som tillhandahålls av Aspose.PDF.
 
 ## Resurser
 

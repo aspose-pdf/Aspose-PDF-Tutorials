@@ -162,16 +162,21 @@ Bằng cách tận dụng Aspose.PDF cho Java, bạn có thể dễ dàng tạo 
 Sẵn sàng để lặn sâu hơn? Truy cập [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để có các chức năng nâng cao hơn và bắt đầu chuyển đổi khả năng xử lý PDF của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?** 
-   Chia nhỏ các nhiệm vụ thành các hoạt động nhỏ hơn, dễ quản lý hơn và xử lý theo từng phần.
-2. **Tôi có thể tùy chỉnh bố cục trang không?**
-   Có, Aspose.PDF cung cấp nhiều tùy chọn tùy chỉnh bố cục.
-3. **Nếu tệp PDF của tôi có thông tin nhạy cảm thì sao?**
-   Hãy cân nhắc sử dụng tính năng mã hóa do Aspose.PDF cung cấp để bảo mật tài liệu của bạn.
-4. **Có cách nào để tự động hóa các tác vụ lặp đi lặp lại bằng Aspose.PDF không?**
-   Tự động hóa quy trình làm việc bằng cách sử dụng khả năng xử lý hàng loạt và tạo tập lệnh.
-5. **Làm thế nào để khắc phục sự cố cấp phép?**
-   Đảm bảo bạn đã thiết lập giấy phép đúng cách; tham khảo [Hướng dẫn cấp phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Chia nhỏ các nhiệm vụ thành các hoạt động nhỏ hơn, dễ quản lý hơn và xử lý theo từng phần.
+
+**Tôi có thể tùy chỉnh bố cục trang không?**  
+Có, Aspose.PDF cung cấp nhiều tùy chọn tùy chỉnh bố cục.
+
+**Nếu tệp PDF của tôi có thông tin nhạy cảm thì sao?**  
+Hãy cân nhắc sử dụng tính năng mã hóa do Aspose.PDF cung cấp để bảo mật tài liệu của bạn.
+
+**Có cách nào để tự động hóa các tác vụ lặp đi lặp lại bằng Aspose.PDF không?**  
+Tự động hóa quy trình làm việc bằng cách sử dụng khả năng xử lý hàng loạt và tạo tập lệnh.
+
+**Làm thế nào để khắc phục sự cố cấp phép?**  
+Đảm bảo bạn đã thiết lập giấy phép đúng cách; tham khảo [Hướng dẫn cấp phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá thêm tại [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

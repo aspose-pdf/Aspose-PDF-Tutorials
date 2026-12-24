@@ -177,16 +177,21 @@ Bu kılavuzu takip ederek, .NET için Aspose.PDF kullanarak bir PDF belgesinde d
 - Verimliliği artırmak için uygulamalarınızda PDF oluşturma süreçlerini otomatikleştirmeyi düşünün.
 
 ## SSS Bölümü
-1. **Metni istediğim açıda döndürebilir miyim?**
-   - Evet, `Rotation` mülk ihtiyaçlarınıza uyacak şekilde geniş bir açı yelpazesini destekler.
-2. **Yazı tipi boyutunu dinamik olarak nasıl değiştirebilirim?**
-   - Ayarla `FontSize` öznitelik içinde `TextState` Her metin parçası için nesne.
-3. **Döndürdüğüm metnim diğer öğelerle çakışırsa ne olur?**
-   - Farklı başlangıç pozisyonlarını deneyin veya çakışmayı önlemek için sayfa düzenini ayarlayın.
-4. **PDF'leri toplu modda kaydetmenin bir yolu var mı?**
-   - Aspose.PDF toplu kaydetmeyi doğal olarak desteklemese de, birden fazla belge arasında geçiş yapabilir ve aynı işlemi program aracılığıyla uygulayabilirsiniz.
-5. **Ticari kullanım için lisanslamayı nasıl hallederim?**
-   - Ticari projeler için lisans satın alın veya kurumsal çözümler hakkında daha fazla bilgi için Aspose ile iletişime geçin.
+
+**Metni istediğim açıda döndürebilir miyim?**  
+Evet, `Rotation` mülk ihtiyaçlarınıza uyacak şekilde geniş bir açı yelpazesini destekler.
+
+**Yazı tipi boyutunu dinamik olarak nasıl değiştirebilirim?**  
+Ayarla `FontSize` öznitelik içinde `TextState` Her metin parçası için nesne.
+
+**Döndürdüğüm metnim diğer öğelerle çakışırsa ne olur?**  
+Farklı başlangıç pozisyonlarını deneyin veya çakışmayı önlemek için sayfa düzenini ayarlayın.
+
+**PDF'leri toplu modda kaydetmenin bir yolu var mı?**  
+Aspose.PDF toplu kaydetmeyi doğal olarak desteklemese de, birden fazla belge arasında geçiş yapabilir ve aynı işlemi program aracılığıyla uygulayabilirsiniz.
+
+**Ticari kullanım için lisanslamayı nasıl hallederim?**  
+Ticari projeler için lisans satın alın veya kurumsal çözümler hakkında daha fazla bilgi için Aspose ile iletişime geçin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

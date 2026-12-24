@@ -136,16 +136,21 @@ Seguendo questa guida, hai imparato a recuperare e manipolare le annotazioni nei
 **Prossimi passi**: sperimenta diversi tipi di annotazioni o esplora altre funzionalità di Aspose.PDF, come la conversione di PDF in altri formati.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF?**
-   - Aspose.PDF per Java è una libreria che consente agli sviluppatori di creare, modificare e convertire file PDF nelle applicazioni Java senza dover utilizzare Adobe Acrobat.
-2. **Posso recuperare annotazioni da tutti i tipi di PDF?**
-   - Sì, se il PDF contiene annotazioni supportate da Aspose.PDF, è possibile recuperarle a livello di programmazione.
-3. **Come gestire i diversi tipi di annotazione?**
-   - Utilizzare classi specifiche come `TextAnnotation` per annotazioni relative al testo o esplorare altri tipi forniti nella libreria.
-4. **Esiste un limite al numero di annotazioni che posso elaborare?**
-   - La limitazione principale è la capacità di memoria del sistema, soprattutto quando si gestiscono PDF di grandi dimensioni.
-5. **Posso utilizzare Aspose.PDF senza acquistare una licenza?**
-   - Sì, ma ci saranno delle limitazioni, come la filigrana nei file di output e restrizioni sul numero di pagine elaborate.
+
+**Che cos'è Aspose.PDF?**  
+Aspose.PDF per Java è una libreria che consente agli sviluppatori di creare, modificare e convertire file PDF nelle applicazioni Java senza dover utilizzare Adobe Acrobat.
+
+**Posso recuperare annotazioni da tutti i tipi di PDF?**  
+Sì, se il PDF contiene annotazioni supportate da Aspose.PDF, è possibile recuperarle a livello di programmazione.
+
+**Come gestire i diversi tipi di annotazione?**  
+Utilizzare classi specifiche come `TextAnnotation` per annotazioni relative al testo o esplorare altri tipi forniti nella libreria.
+
+**Esiste un limite al numero di annotazioni che posso elaborare?**  
+La limitazione principale è la capacità di memoria del sistema, soprattutto quando si gestiscono PDF di grandi dimensioni.
+
+**Posso utilizzare Aspose.PDF senza acquistare una licenza?**  
+Sì, ma ci saranno delle limitazioni, come la filigrana nei file di output e restrizioni sul numero di pagine elaborate.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

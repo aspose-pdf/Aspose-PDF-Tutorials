@@ -140,20 +140,20 @@ In deze tutorial heb je geleerd hoe je PDF-bestanden kunt omzetten naar brochure
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.PDF voor .NET voornamelijk gebruikt?**
-   - Het wordt gebruikt voor het maken, bewerken en converteren van PDF-bestanden in .NET-toepassingen.
+**Waarvoor wordt Aspose.PDF voor .NET voornamelijk gebruikt?**  
+Het wordt gebruikt voor het maken, bewerken en converteren van PDF-bestanden in .NET-toepassingen.
 
-2. **Kan ik boekjes maken met aangepaste paginaformaten?**
-   - Ja, u kunt elke gewenste optie opgeven `PageSize` opsommingswaarde bij het aanroepen `MakeBooklet`.
+**Kan ik boekjes maken met aangepaste paginaformaten?**  
+Ja, u kunt elke gewenste optie opgeven `PageSize` opsommingswaarde bij het aanroepen `MakeBooklet`.
 
-3. **Hoe ga ik om met licentieproblemen met Aspose.PDF?**
-   - Begin met een gratis proefperiode of vraag een tijdelijke licentie aan voor evaluatiedoeleinden.
+**Hoe ga ik om met licentieproblemen met Aspose.PDF?**  
+Begin met een gratis proefperiode of vraag een tijdelijke licentie aan voor evaluatiedoeleinden.
 
-4. **Wat zijn enkele veelvoorkomende fouten bij het maken van boekjes?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en onvoldoende machtigingen. U kunt deze oplossen door uw instellingen te controleren.
+**Wat zijn enkele veelvoorkomende fouten bij het maken van boekjes?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en onvoldoende machtigingen. U kunt deze oplossen door uw instellingen te controleren.
 
-5. **Kan ik Aspose.PDF integreren in bestaande .NET-toepassingen?**
-   - Absoluut! Het is ontworpen om eenvoudig te integreren met verschillende .NET-projecten.
+**Kan ik Aspose.PDF integreren in bestaande .NET-toepassingen?**  
+Absoluut! Het is ontworpen om eenvoudig te integreren met verschillende .NET-projecten.
 
 ## Bronnen
 

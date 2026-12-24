@@ -128,16 +128,21 @@ Explore características adicionales de Aspose.PDF profundizando en la documenta
 **Llamada a la acción**¡Pruebe implementar estas soluciones en sus proyectos y vea cómo agilizan sus procesos de manejo de PDF!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.PDF gratis?**
-   - Sí, comience con una prueba gratuita para probar sus capacidades.
-2. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Utilice prácticas de gestión de memoria y optimice la lógica del código.
-3. **¿Existe soporte para modificar el contenido real de un PDF?**
-   - Si bien esta guía se centra en el número de páginas, Aspose.PDF admite amplias funciones de manipulación de contenido.
-4. **¿Qué pasa si las rutas de mis documentos son incorrectas?**
-   - Verifique la estructura de su directorio y asegúrese de que las rutas estén configuradas correctamente en su código.
-5. **¿Cómo adquiero una licencia para Aspose.PDF?**
-   - Visita el sitio oficial de compra para obtener una licencia completa o solicitar una temporal.
+
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Sí, comience con una prueba gratuita para probar sus capacidades.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Utilice prácticas de gestión de memoria y optimice la lógica del código.
+
+**¿Existe soporte para modificar el contenido real de un PDF?**  
+Si bien esta guía se centra en el número de páginas, Aspose.PDF admite amplias funciones de manipulación de contenido.
+
+**¿Qué pasa si las rutas de mis documentos son incorrectas?**  
+Verifique la estructura de su directorio y asegúrese de que las rutas estén configuradas correctamente en su código.
+
+**¿Cómo adquiero una licencia para Aspose.PDF?**  
+Visita el sitio oficial de compra para obtener una licencia completa o solicitar una temporal.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

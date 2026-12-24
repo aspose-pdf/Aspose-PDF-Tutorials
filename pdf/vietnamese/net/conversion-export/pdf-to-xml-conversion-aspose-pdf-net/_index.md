@@ -131,16 +131,21 @@ Chuyển đổi PDF sang XML bằng Aspose.PDF cho .NET là một cách mạnh m
 **Kêu gọi hành động**: Triển khai giải pháp này ngay hôm nay và nâng cao khả năng xử lý tài liệu của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi PDF mà không cần mua giấy phép không?**
-   - Có, bạn có thể sử dụng phiên bản dùng thử miễn phí để thử nghiệm.
-2. **Bản dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử miễn phí có thể có hình mờ trên tệp đầu ra và hạn chế sử dụng sau 30 ngày.
-3. **Có thể chuyển đổi hàng loạt nhiều tệp PDF cùng lúc không?**
-   - Mặc dù hướng dẫn này tập trung vào việc chuyển đổi từng tệp, bạn vẫn có thể lặp qua một thư mục PDF để xử lý hàng loạt.
-4. **Tôi có thể tùy chỉnh cấu trúc XML trong quá trình chuyển đổi không?**
-   - Các `MobiXml` định dạng được xác định trước; tuy nhiên, bạn có thể chỉnh sửa XML sau khi chuyển đổi để phù hợp với nhu cầu của mình.
-5. **Tôi phải làm gì nếu tệp XML đã chuyển đổi của tôi bị hỏng?**
-   - Đảm bảo rằng tệp PDF đầu vào của bạn không bị mã hóa hoặc bị hỏng và kiểm tra xem có bất kỳ ngoại lệ nào phát sinh trong quá trình chuyển đổi không.
+
+**Tôi có thể chuyển đổi PDF mà không cần mua giấy phép không?**  
+Có, bạn có thể sử dụng phiên bản dùng thử miễn phí để thử nghiệm.
+
+**Bản dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử miễn phí có thể có hình mờ trên tệp đầu ra và hạn chế sử dụng sau 30 ngày.
+
+**Có thể chuyển đổi hàng loạt nhiều tệp PDF cùng lúc không?**  
+Mặc dù hướng dẫn này tập trung vào việc chuyển đổi từng tệp, bạn vẫn có thể lặp qua một thư mục PDF để xử lý hàng loạt.
+
+**Tôi có thể tùy chỉnh cấu trúc XML trong quá trình chuyển đổi không?**  
+Các `MobiXml` định dạng được xác định trước; tuy nhiên, bạn có thể chỉnh sửa XML sau khi chuyển đổi để phù hợp với nhu cầu của mình.
+
+**Tôi phải làm gì nếu tệp XML đã chuyển đổi của tôi bị hỏng?**  
+Đảm bảo rằng tệp PDF đầu vào của bạn không bị mã hóa hoặc bị hỏng và kiểm tra xem có bất kỳ ngoại lệ nào phát sinh trong quá trình chuyển đổi không.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -129,16 +129,20 @@ Ready to take on more challenges with Aspose.PDF? Go ahead and experiment with d
 
 ## FAQ Section
 
-1. **How do I handle encrypted PDFs with Aspose.PDF?**
-   - You can use the `Document` class’s built-in methods to decrypt and access secured PDFs.
-2. **Can I extract form fields from multi-page PDFs?**
-   - Yes, Aspose.PDF handles all pages uniformly, allowing you to iterate through each field regardless of its page location.
-3. **What if a field has no value?**
-   - The `getValue()` method will return an empty string or null, so handle these cases in your code logic.
-4. **How do I install Aspose.PDF on a Linux system?**
-   - Ensure you have Java installed and follow the same dependency setup as for other platforms using Maven or Gradle.
-5. **What are the alternatives to Aspose.PDF for extracting PDF data?**
-   - Other libraries like Apache PDFBox and iText can also perform similar tasks, though Aspose.PDF offers a robust set of features.
+**How do I handle encrypted PDFs with Aspose.PDF?**  
+You can use the `Document` class’s built-in methods to decrypt and access secured PDFs.
+
+**Can I extract form fields from multi-page PDFs?**  
+Yes, Aspose.PDF handles all pages uniformly, allowing you to iterate through each field regardless of its page location.
+
+**What if a field has no value?**  
+The `getValue()` method will return an empty string or null, so handle these cases in your code logic.
+
+**How do I install Aspose.PDF on a Linux system?**  
+Ensure you have Java installed and follow the same dependency setup as for other platforms using Maven or Gradle.
+
+**What are the alternatives to Aspose.PDF for extracting PDF data?**  
+Other libraries like Apache PDFBox and iText can also perform similar tasks, though Aspose.PDF offers a robust set of features.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

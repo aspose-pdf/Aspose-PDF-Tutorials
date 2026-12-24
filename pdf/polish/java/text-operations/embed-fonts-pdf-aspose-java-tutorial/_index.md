@@ -149,20 +149,20 @@ tym samouczku omówiliśmy, jak osadzać czcionki w plikach PDF za pomocą Aspos
 
 ## Sekcja FAQ
 
-1. **Czym jest problem z osadzeniem czcionek?**
-   - Problemy z osadzaniem czcionek występują, gdy czcionki nie są zawarte w samym pliku PDF, co prowadzi do niespójnego wyświetlania w różnych przeglądarkach.
+**Czym jest problem z osadzeniem czcionek?**  
+Problemy z osadzaniem czcionek występują, gdy czcionki nie są zawarte w samym pliku PDF, co prowadzi do niespójnego wyświetlania w różnych przeglądarkach.
 
-2. **W jaki sposób Aspose.PDF obsługuje osadzanie czcionek?**
-   - Aspose.PDF automatycznie osadza czcionki, które nie zostały jeszcze osadzone podczas przetwarzania dokumentu.
+**W jaki sposób Aspose.PDF obsługuje osadzanie czcionek?**  
+Aspose.PDF automatycznie osadza czcionki, które nie zostały jeszcze osadzone podczas przetwarzania dokumentu.
 
-3. **Czy mogę korzystać z tej funkcji, mając licencję bezpłatnego okresu próbnego?**
-   - Tak, możesz przetestować pełne możliwości Aspose.PDF, korzystając z tymczasowej licencji w celach ewaluacyjnych.
+**Czy mogę korzystać z tej funkcji, mając licencję bezpłatnego okresu próbnego?**  
+Tak, możesz przetestować pełne możliwości Aspose.PDF, korzystając z tymczasowej licencji w celach ewaluacyjnych.
 
-4. **Co zrobić, jeśli mój plik PDF jest bardzo duży?**
-   - Rozważ optymalizację środowiska Java i efektywne zarządzanie zasobami, aby płynnie obsługiwać większe pliki.
+**Co zrobić, jeśli mój plik PDF jest bardzo duży?**  
+Rozważ optymalizację środowiska Java i efektywne zarządzanie zasobami, aby płynnie obsługiwać większe pliki.
 
-5. **Czy istnieją ograniczenia dotyczące typów czcionek, które można osadzać?**
-   - Aspose.PDF obsługuje osadzanie najpopularniejszych czcionek, ale zawsze należy sprawdzić ich zgodność z konkretnymi licencjami lub formatami czcionek.
+**Czy istnieją ograniczenia dotyczące typów czcionek, które można osadzać?**  
+Aspose.PDF obsługuje osadzanie najpopularniejszych czcionek, ale zawsze należy sprawdzić ich zgodność z konkretnymi licencjami lub formatami czcionek.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose PDF dla języka Java](https://reference.aspose.com/pdf/java/)

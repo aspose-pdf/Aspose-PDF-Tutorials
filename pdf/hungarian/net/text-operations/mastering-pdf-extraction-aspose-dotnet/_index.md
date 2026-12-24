@@ -206,20 +206,20 @@ Most már elsajátítottad a szöveg és képek kinyerését PDF-ekből az Aspos
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a jelszóval védett PDF fájlokat?**
-   - Állítsa be a `Password` a tulajdona `PdfExtractor` tárgy a kivonás előtt.
+**Hogyan kezelhetem a jelszóval védett PDF fájlokat?**  
+Állítsa be a `Password` a tulajdona `PdfExtractor` tárgy a kivonás előtt.
 
-2. **Ki tudok nyerni szöveget titkosított PDF-ekből?**
-   - Igen, adja meg a helyes jelszót a tartalom eléréséhez.
+**Ki tudok nyerni szöveget titkosított PDF-ekből?**  
+Igen, adja meg a helyes jelszót a tartalom eléréséhez.
 
-3. **Milyen formátumokban lehet képeket menteni?**
-   - Különböző képformátumok, például PNG vagy BMP használata a paraméter módosításával `GetNextImage`.
+**Milyen formátumokban lehet képeket menteni?**  
+Különböző képformátumok, például PNG vagy BMP használata a paraméter módosításával `GetNextImage`.
 
-4. **Hogyan kezelhetem hatékonyan a nagy fájlokat?**
-   - Használjon streameket és optimalizálja a PDF-eket a feldolgozás előtt.
+**Hogyan kezelhetem hatékonyan a nagy fájlokat?**  
+Használjon streameket és optimalizálja a PDF-eket a feldolgozás előtt.
 
-5. **Az Aspose.PDF kompatibilis az összes .NET verzióval?**
-   - Igen, számos .NET keretrendszert támogat.
+**Az Aspose.PDF kompatibilis az összes .NET verzióval?**  
+Igen, számos .NET keretrendszert támogat.
 
 ## Erőforrás
 

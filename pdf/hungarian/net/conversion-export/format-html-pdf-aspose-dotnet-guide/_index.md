@@ -97,16 +97,22 @@ Megtanultad, hogyan formázhatod a HTML karakterláncokat a PDF dokumentumokban 
 - Integrálja ezt a funkciót meglévő alkalmazásaiba, és tesztelje a benne rejlő lehetőségeket.
 **Cselekvésre való felhívás:** Végezze el ezeket a lépéseket még ma, és nézze meg, hogyan javíthatja az Aspose.PDF a PDF-kezelési képességeit!
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára PDF-fájlok létrehozását, módosítását és konvertálását .NET alkalmazásokon belül.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**
-   - A megoldáshoz való hozzáadáshoz használja a NuGet Package Managert vagy a fent megadott .NET CLI parancsokat.
-3. **Használhatok egyéni betűtípusokat a HtmlFragmenttel?**
-   - Igen, amennyiben elérhetők a rendszeren, és helyesen hivatkoznak rájuk a `FontRepository.FindFont()`.
-4. **Milyen gyakori hibák fordulnak elő HTML formázáskor PDF fájlokban?**
-   - A nem támogatott HTML-címkék vagy CSS-tulajdonságok esetleg nem jelennek meg helyesen. A támogatott funkciókat az Aspose.PDF dokumentációjában találja.
-5. **Van-e költsége az Aspose.PDF használatának?**
-   - Ingyenes próbaverzió érhető el, de az éles használathoz licenc szükséges. Érdemes lehet ideiglenes vagy teljes licencet beszerezni a következőtől: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára PDF-fájlok létrehozását, módosítását és konvertálását .NET alkalmazásokon belül.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**  
+A megoldáshoz való hozzáadáshoz használja a NuGet Package Managert vagy a fent megadott .NET CLI parancsokat.
+
+**Használhatok egyéni betűtípusokat a HtmlFragmenttel?**  
+Igen, amennyiben elérhetők a rendszeren, és helyesen hivatkoznak rájuk a `FontRepository.FindFont()`.
+
+**Milyen gyakori hibák fordulnak elő HTML formázáskor PDF fájlokban?**  
+A nem támogatott HTML-címkék vagy CSS-tulajdonságok esetleg nem jelennek meg helyesen. A támogatott funkciókat az Aspose.PDF dokumentációjában találja.
+
+**Van-e költsége az Aspose.PDF használatának?**  
+Ingyenes próbaverzió érhető el, de az éles használathoz licenc szükséges. Érdemes lehet ideiglenes vagy teljes licencet beszerezni a következőtől: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/pdf/net/)

@@ -149,16 +149,20 @@ Fedezze fel az Aspose.PDF további funkcióit a [hivatalos dokumentáció](https
 
 ## GYIK szekció
 
-1. **Mi van, ha hibát tapasztalok titkosítás közben?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a fájlok olvasására/írására vonatkozó engedéllyel.
-2. **Módosíthatom a jogosultságokat egy PDF titkosítása után?**
-   - Igen, titkosítsa újra a dokumentumot új jogosultsági beállításokkal.
-3. **Hogyan válasszam ki a megfelelő titkosítási algoritmust?**
-   - Az AES 128 bit általában elegendő a legtöbb igényhez, de erősebb algoritmusokat érdemes megfontolni, ha nagyon érzékeny adatokat kezelünk.
-4. **Van támogatás más programozási nyelvekhez?**
-   - Az Aspose.PDF több nyelvet is támogat, beleértve a Javát és a C++-t.
-5. **Hol találok további példákat az Aspose.PDF használatára?**
-   - Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) vagy közösségi fórumokon.
+**Mi van, ha hibát tapasztalok titkosítás közben?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a fájlok olvasására/írására vonatkozó engedéllyel.
+
+**Módosíthatom a jogosultságokat egy PDF titkosítása után?**  
+Igen, titkosítsa újra a dokumentumot új jogosultsági beállításokkal.
+
+**Hogyan válasszam ki a megfelelő titkosítási algoritmust?**  
+Az AES 128 bit általában elegendő a legtöbb igényhez, de erősebb algoritmusokat érdemes megfontolni, ha nagyon érzékeny adatokat kezelünk.
+
+**Van támogatás más programozási nyelvekhez?**  
+Az Aspose.PDF több nyelvet is támogat, beleértve a Javát és a C++-t.
+
+**Hol találok további példákat az Aspose.PDF használatára?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) vagy közösségi fórumokon.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók a következő címen: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/)

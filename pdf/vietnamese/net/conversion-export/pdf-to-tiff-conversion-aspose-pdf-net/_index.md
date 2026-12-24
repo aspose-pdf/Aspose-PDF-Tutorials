@@ -181,20 +181,20 @@ Khám phá thêm các chức năng trong Aspose.PDF bằng cách xem xét [tài 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như được mô tả trong phần điều kiện tiên quyết.
-   
-2. **Tôi có thể chuyển đổi tệp PDF màu sang tệp TIFF thang độ xám không?**
-   - Có, bằng cách điều chỉnh `TiffSettings` và sử dụng bộ chuyển đổi phù hợp.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như được mô tả trong phần điều kiện tiên quyết.
 
-3. **Những vấn đề thường gặp khi chuyển đổi PDF sang TIFF là gì?**
-   - Đảm bảo cấp phép và phân bổ tài nguyên phù hợp để tránh lỗi thời gian chạy.
+**Tôi có thể chuyển đổi tệp PDF màu sang tệp TIFF thang độ xám không?**  
+Có, bằng cách điều chỉnh `TiffSettings` và sử dụng bộ chuyển đổi phù hợp.
 
-4. **Tôi phải xử lý các tập tin lớn như thế nào trong quá trình chuyển đổi?**
-   - Hãy cân nhắc việc chia nhỏ tệp hoặc tối ưu hóa việc sử dụng bộ nhớ thông qua cài đặt Aspose.PDF.
+**Những vấn đề thường gặp khi chuyển đổi PDF sang TIFF là gì?**  
+Đảm bảo cấp phép và phân bổ tài nguyên phù hợp để tránh lỗi thời gian chạy.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho .NET ở đâu?**
-   - Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/pdf/net/) và diễn đàn hỗ trợ để được trợ giúp thêm.
+**Tôi phải xử lý các tập tin lớn như thế nào trong quá trình chuyển đổi?**  
+Hãy cân nhắc việc chia nhỏ tệp hoặc tối ưu hóa việc sử dụng bộ nhớ thông qua cài đặt Aspose.PDF.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho .NET ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/pdf/net/) và diễn đàn hỗ trợ để được trợ giúp thêm.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/).

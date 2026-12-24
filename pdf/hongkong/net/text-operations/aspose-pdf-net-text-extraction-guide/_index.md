@@ -123,16 +123,21 @@ using (TextWriter tw = new StreamWriter("YOUR_OUTPUT_DIRECTORY\extracted-text.tx
 我們鼓勵您在專案中應用這些概念並探索進一步的文件以釋放更多潛力。
 
 ## 常見問題部分
-1. **如何使用 Aspose.PDF 處理加密的 PDF？**
-   - 使用 `Document` 提取文字之前，類別的解密功能。
-2. **我可以從 PDF 中同時提取圖像和文字嗎？**
-   - 是的，使用 `ImagePlacementAbsorber` 用於提取文字旁邊的圖像。
-3. **如果在文字擷取過程中遇到格式問題怎麼辦？**
-   - 調整提取器設定或預處理 PDF 以標準化格式。
-4. **Aspose.PDF 是否與所有 .NET 版本相容？**
-   - 它支援廣泛的 .NET 框架，但請始終檢查最新的兼容性詳細資訊。
-5. **如何解決文字擷取中常見的錯誤？**
-   - 仔細檢查錯誤訊息並查閱 Aspose 的支援論壇以尋求解決方案。
+
+**如何使用 Aspose.PDF 處理加密的 PDF？**  
+使用 `Document` 提取文字之前，類別的解密功能。
+
+**我可以從 PDF 中同時提取圖像和文字嗎？**  
+是的，使用 `ImagePlacementAbsorber` 用於提取文字旁邊的圖像。
+
+**如果在文字擷取過程中遇到格式問題怎麼辦？**  
+調整提取器設定或預處理 PDF 以標準化格式。
+
+**Aspose.PDF 是否與所有 .NET 版本相容？**  
+它支援廣泛的 .NET 框架，但請始終檢查最新的兼容性詳細資訊。
+
+**如何解決文字擷取中常見的錯誤？**  
+仔細檢查錯誤訊息並查閱 Aspose 的支援論壇以尋求解決方案。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

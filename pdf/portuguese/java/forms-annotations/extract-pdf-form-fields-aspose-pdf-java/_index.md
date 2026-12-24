@@ -124,16 +124,20 @@ Pronto para encarar mais desafios com o Aspose.PDF? Vá em frente e experimente 
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com PDFs criptografados com o Aspose.PDF?**
-   - Você pode usar o `Document` métodos internos da classe para descriptografar e acessar PDFs protegidos.
-2. **Posso extrair campos de formulário de PDFs com várias páginas?**
-   - Sim, o Aspose.PDF manipula todas as páginas uniformemente, permitindo que você itere por cada campo, independentemente de sua localização na página.
-3. **E se um campo não tiver valor?**
-   - O `getValue()` método retornará uma string vazia ou nula, então trate esses casos na lógica do seu código.
-4. **Como instalo o Aspose.PDF em um sistema Linux?**
-   - Certifique-se de ter o Java instalado e siga a mesma configuração de dependências de outras plataformas que usam Maven ou Gradle.
-5. **Quais são as alternativas ao Aspose.PDF para extrair dados PDF?**
-   - Outras bibliotecas como Apache PDFBox e iText também podem executar tarefas semelhantes, embora o Aspose.PDF ofereça um conjunto robusto de recursos.
+**Como lidar com PDFs criptografados com o Aspose.PDF?**  
+Você pode usar o `Document` métodos internos da classe para descriptografar e acessar PDFs protegidos.
+
+**Posso extrair campos de formulário de PDFs com várias páginas?**  
+Sim, o Aspose.PDF manipula todas as páginas uniformemente, permitindo que você itere por cada campo, independentemente de sua localização na página.
+
+**E se um campo não tiver valor?**  
+O `getValue()` método retornará uma string vazia ou nula, então trate esses casos na lógica do seu código.
+
+**Como instalo o Aspose.PDF em um sistema Linux?**  
+Certifique-se de ter o Java instalado e siga a mesma configuração de dependências de outras plataformas que usam Maven ou Gradle.
+
+**Quais são as alternativas ao Aspose.PDF para extrair dados PDF?**  
+Outras bibliotecas como Apache PDFBox e iText também podem executar tarefas semelhantes, embora o Aspose.PDF ofereça um conjunto robusto de recursos.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

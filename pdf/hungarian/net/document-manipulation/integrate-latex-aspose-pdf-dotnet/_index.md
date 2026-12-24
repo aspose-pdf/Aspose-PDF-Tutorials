@@ -133,11 +133,15 @@ Az Aspose.PDF optimális teljesítményének biztosítása érdekében:
 ## Következtetés
 Ez az oktatóanyag átfogó útmutatást nyújtott arról, hogyan használható az Aspose.PDF for .NET a PDF-ek LaTeX tartalommal való kiegészítésére. A lépéseket követve kifinomult dokumentumokat hozhat létre, amelyek megfelelnek a különböző iparágak igényeinek. A következő lépés a további kísérletezés további funkciók felfedezésével és az alkalmazásokba való integrálásával.
 ## GYIK szekció
-1. **Milyen előfeltételei vannak az Aspose.PDF for .NET használatának?**
-   - .NET-tel beállított fejlesztői környezet és C# programozási ismeretek szükségesek.
-2. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, kipróbálhatod egy ideiglenes licenccel, hogy felmérd a funkcióit.
-3. **Hogyan kezelhetem hatékonyan a nagyméretű PDF dokumentumokat?**
-   - Optimalizáld a tartalmat beágyazás előtt, és kezeld gondosan az erőforrásokat.
-4. **Milyen típusú LaTeX tartalmak integrálhatók?**
-   - Bármilyen LaTeX formátumú szöveg, beleértve a matematikai kifejezéseket és a tudományos jelöléseket.
+
+**Milyen előfeltételei vannak az Aspose.PDF for .NET használatának?**  
+.NET-tel beállított fejlesztői környezet és C# programozási ismeretek szükségesek.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, kipróbálhatod egy ideiglenes licenccel, hogy felmérd a funkcióit.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű PDF dokumentumokat?**  
+Optimalizáld a tartalmat beágyazás előtt, és kezeld gondosan az erőforrásokat.
+
+**Milyen típusú LaTeX tartalmak integrálhatók?**  
+Bármilyen LaTeX formátumú szöveg, beleértve a matematikai kifejezéseket és a tudományos jelöléseket.

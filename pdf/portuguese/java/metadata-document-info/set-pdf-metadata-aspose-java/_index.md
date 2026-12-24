@@ -127,20 +127,21 @@ Ao definir metadados de PDF usando o Aspose.PDF para Java, você aprendeu a apri
 Em seguida, considere explorar os recursos avançados do Aspose.PDF ou integrar essa funcionalidade a sistemas maiores. Experimente implementar a solução em seus projetos e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **O que são metadados em um PDF?**
-   - Os metadados incluem informações como autor, título, palavras-chave e detalhes do criador em um arquivo PDF.
 
-2. **Posso usar o Aspose.PDF sem comprar uma licença?**
-   - Sim, você pode experimentar com uma avaliação gratuita, mas haverá limitações de uso.
+**O que são metadados em um PDF?**  
+Os metadados incluem informações como autor, título, palavras-chave e detalhes do criador em um arquivo PDF.
 
-3. **Como atualizo os metadados de um arquivo PDF existente?**
-   - Usar `PdfFileInfo` para abrir o documento e definir novos valores para os campos de metadados antes de salvar.
+**Posso usar o Aspose.PDF sem comprar uma licença?**  
+Sim, você pode experimentar com uma avaliação gratuita, mas haverá limitações de uso.
 
-4. **O que devo fazer se minhas alterações não forem refletidas no PDF de saída?**
-   - Verifique se o caminho de saída está correto e certifique-se de que está usando a versão mais recente do Aspose.PDF.
+**Como atualizo os metadados de um arquivo PDF existente?**  
+Usar `PdfFileInfo` para abrir o documento e definir novos valores para os campos de metadados antes de salvar.
 
-5. **É possível automatizar esse processo para vários arquivos?**
-   - Sim, você pode iterar sobre uma coleção de arquivos PDF e aplicar esses métodos programaticamente.
+**O que devo fazer se minhas alterações não forem refletidas no PDF de saída?**  
+Verifique se o caminho de saída está correto e certifique-se de que está usando a versão mais recente do Aspose.PDF.
+
+**É possível automatizar esse processo para vários arquivos?**  
+Sim, você pode iterar sobre uma coleção de arquivos PDF e aplicar esses métodos programaticamente.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

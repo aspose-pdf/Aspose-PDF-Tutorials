@@ -146,20 +146,20 @@ Sẵn sàng triển khai? Hãy bắt đầu khám phá sức mạnh của chữ 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Trường chữ ký PDF là gì?**
-   - Một phần trong tài liệu PDF nơi có thể chèn chữ ký số để xác minh.
+**Trường chữ ký PDF là gì?**  
+Một phần trong tài liệu PDF nơi có thể chèn chữ ký số để xác minh.
 
-2. **Làm thế nào để cài đặt Aspose.PDF trên Linux?**
-   - Sử dụng khả năng tương thích với .NET Core và làm theo các bước cài đặt tương tự như đã nêu ở trên.
+**Làm thế nào để cài đặt Aspose.PDF trên Linux?**  
+Sử dụng khả năng tương thích với .NET Core và làm theo các bước cài đặt tương tự như đã nêu ở trên.
 
-3. **Tôi có thể trích xuất thông tin khác ngoài chứng chỉ từ chữ ký không?**
-   - Hướng dẫn này tập trung vào việc trích xuất chứng chỉ, nhưng hãy khám phá tài liệu của thư viện để biết thêm các tính năng bổ sung.
+**Tôi có thể trích xuất thông tin khác ngoài chứng chỉ từ chữ ký không?**  
+Hướng dẫn này tập trung vào việc trích xuất chứng chỉ, nhưng hãy khám phá tài liệu của thư viện để biết thêm các tính năng bổ sung.
 
-4. **Tính năng này có sẵn trong tất cả các phiên bản Aspose.PDF không?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để biết thông tin chi tiết về từng phiên bản.
+**Tính năng này có sẵn trong tất cả các phiên bản Aspose.PDF không?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để biết thông tin chi tiết về từng phiên bản.
 
-5. **Tôi phải làm sao nếu gặp phải vấn đề về hiệu suất?**
-   - Xem lại các biện pháp quản lý bộ nhớ và tối ưu hóa việc sử dụng tài nguyên như đã thảo luận.
+**Tôi phải làm sao nếu gặp phải vấn đề về hiệu suất?**  
+Xem lại các biện pháp quản lý bộ nhớ và tối ưu hóa việc sử dụng tài nguyên như đã thảo luận.
 
 ## Tài nguyên
 

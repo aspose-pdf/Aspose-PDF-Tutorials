@@ -125,20 +125,20 @@ Um Ihre Fähigkeiten weiter zu verbessern, sollten Sie andere Funktionen von Asp
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.PDF für .NET in kommerziellen Anwendungen verwenden?**
-   - Ja, nach dem Kauf einer Lizenz von [Asposes Kaufseite](https://purchase.aspose.com/buy).
+**Kann ich Aspose.PDF für .NET in kommerziellen Anwendungen verwenden?**  
+Ja, nach dem Kauf einer Lizenz von [Asposes Kaufseite](https://purchase.aspose.com/buy).
 
-2. **Was sind die Systemanforderungen für die Verwendung von Aspose.PDF für .NET?**
-   - .NET Framework 4.0 oder höher; Visual Studio 2015 oder neuer.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.PDF für .NET?**  
+.NET Framework 4.0 oder höher; Visual Studio 2015 oder neuer.
 
-3. **Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**
-   - Verwenden Sie Streaming, um Teile der Datei zu verarbeiten und so den Speicherverbrauch zu reduzieren.
+**Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**  
+Verwenden Sie Streaming, um Teile der Datei zu verarbeiten und so den Speicherverbrauch zu reduzieren.
 
-4. **Gibt es Unterstützung für andere Sprachen außer C#?**
-   - Ja, Aspose.PDF unterstützt mehrere Sprachen, darunter Java und Python, über entsprechende APIs.
+**Gibt es Unterstützung für andere Sprachen außer C#?**  
+Ja, Aspose.PDF unterstützt mehrere Sprachen, darunter Java und Python, über entsprechende APIs.
 
-5. **Was passiert, wenn bei der Entschlüsselung ein Fehler auftritt?**
-   - Überprüfen Sie die Gültigkeit Ihres Passworts und stellen Sie sicher, dass die richtigen Dateiberechtigungen vorhanden sind.
+**Was passiert, wenn bei der Entschlüsselung ein Fehler auftritt?**  
+Überprüfen Sie die Gültigkeit Ihres Passworts und stellen Sie sicher, dass die richtigen Dateiberechtigungen vorhanden sind.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

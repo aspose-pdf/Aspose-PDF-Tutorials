@@ -142,20 +142,20 @@ Langkah selanjutnya mungkin termasuk mengeksplorasi fitur tambahan Aspose.PDF se
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi dokumen PDF dalam aplikasi .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi dokumen PDF dalam aplikasi .NET.
 
-2. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan manajer paket NuGet atau perintah CLI seperti yang ditunjukkan di atas.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan manajer paket NuGet atau perintah CLI seperti yang ditunjukkan di atas.
 
-3. **Bisakah saya memodifikasi PDF yang ada tanpa mengubah strukturnya?**
-   - Ya, Aspose.PDF memungkinkan Anda menambahkan dan memanipulasi bidang sambil mempertahankan tata letak asli.
+**Bisakah saya memodifikasi PDF yang ada tanpa mengubah strukturnya?**  
+Ya, Aspose.PDF memungkinkan Anda menambahkan dan memanipulasi bidang sambil mempertahankan tata letak asli.
 
-4. **Jenis bidang apa yang dapat saya tambahkan ke formulir PDF?**
-   - Anda dapat menambahkan berbagai jenis bidang termasuk kotak teks, kotak centang, dan tombol radio.
+**Jenis bidang apa yang dapat saya tambahkan ke formulir PDF?**  
+Anda dapat menambahkan berbagai jenis bidang termasuk kotak teks, kotak centang, dan tombol radio.
 
-5. **Apakah ada uji coba gratis yang tersedia untuk Aspose.PDF?**
-   - Ya, Anda dapat mengunduh uji coba gratis untuk menjelajahi fitur-fiturnya.
+**Apakah ada uji coba gratis yang tersedia untuk Aspose.PDF?**  
+Ya, Anda dapat mengunduh uji coba gratis untuk menjelajahi fitur-fiturnya.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

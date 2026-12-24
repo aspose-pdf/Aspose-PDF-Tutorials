@@ -157,16 +157,21 @@ En este tutorial, aprendiste a agregar sellos y configurar propiedades de docume
 Los próximos pasos podrían incluir la exploración de otras capacidades de manipulación de documentos, como fusionar, dividir o proteger archivos PDF.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la mejor manera de manejar archivos PDF grandes con Aspose.PDF?**
-   - Utilice prácticas de gestión de memoria eficientes y procese los documentos en lotes si es posible.
-2. **¿Puedo utilizar Aspose.PDF para proyectos comerciales?**
-   - Sí, después de obtener una licencia adecuada de Aspose.
-3. **¿Cómo puedo girar un sello en diferentes ángulos?**
-   - Utilice el `Rotation` enumeración con opciones como `on90`, `on180`, o `on270`.
-4. **¿Es posible agregar sellos en varias páginas?**
-   - Por supuesto, crear y configurar recursos adicionales. `PdfPageStamp` objetos para cada página.
-5. **¿Qué pasa si encuentro errores durante la instalación?**
-   - Asegúrese de que su entorno de desarrollo sea compatible con Aspose.PDF y consulte el administrador de paquetes NuGet para conocer los requisitos de versión específicos.
+
+**¿Cuál es la mejor manera de manejar archivos PDF grandes con Aspose.PDF?**  
+Utilice prácticas de gestión de memoria eficientes y procese los documentos en lotes si es posible.
+
+**¿Puedo utilizar Aspose.PDF para proyectos comerciales?**  
+Sí, después de obtener una licencia adecuada de Aspose.
+
+**¿Cómo puedo girar un sello en diferentes ángulos?**  
+Utilice el `Rotation` enumeración con opciones como `on90`, `on180`, o `on270`.
+
+**¿Es posible agregar sellos en varias páginas?**  
+Por supuesto, crear y configurar recursos adicionales. `PdfPageStamp` objetos para cada página.
+
+**¿Qué pasa si encuentro errores durante la instalación?**  
+Asegúrese de que su entorno de desarrollo sea compatible con Aspose.PDF y consulte el administrador de paquetes NuGet para conocer los requisitos de versión específicos.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/net/).

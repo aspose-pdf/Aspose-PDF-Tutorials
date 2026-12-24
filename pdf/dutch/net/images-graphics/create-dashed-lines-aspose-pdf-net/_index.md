@@ -139,20 +139,21 @@ In deze tutorial heb je geleerd hoe je stippellijnen in PDF's kunt maken met Asp
 - Overweeg om PDF-generatie te integreren in web- of desktopapplicaties voor bredere toepassingsmogelijkheden.
 
 ## FAQ-sectie
-1. **Hoe verander ik de kleur van een stippellijn?**
-   - Stel de `GraphInfo.Color` eigendom van een geldige `Aspose.Pdf.Color`.
 
-2. **Kan ik stippellijnen maken met complexere patronen?**
-   - Ja, pas de `DashArray` array om aangepaste patronen te definiëren.
+**Hoe verander ik de kleur van een stippellijn?**  
+Stel de `GraphInfo.Color` eigendom van een geldige `Aspose.Pdf.Color`.
 
-3. **Wat moet ik doen als mijn document niet correct wordt opgeslagen?**
-   - Zorg ervoor dat het bestandspad juist en schrijfbaar is en controleer op uitzonderingen tijdens het opslaan.
+**Kan ik stippellijnen maken met complexere patronen?**  
+Ja, pas de `DashArray` array om aangepaste patronen te definiëren.
 
-4. **Is Aspose.PDF geschikt voor het genereren van grote hoeveelheden PDF-bestanden?**
-   - Absoluut! Het is ontworpen voor prestaties en schaalbaarheid in zakelijke applicaties.
+**Wat moet ik doen als mijn document niet correct wordt opgeslagen?**  
+Zorg ervoor dat het bestandspad juist en schrijfbaar is en controleer op uitzonderingen tijdens het opslaan.
 
-5. **Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?**
-   - Gebruik een tijdelijke licentie om functies volledig en zonder beperkingen te testen.
+**Is Aspose.PDF geschikt voor het genereren van grote hoeveelheden PDF-bestanden?**  
+Absoluut! Het is ontworpen voor prestaties en schaalbaarheid in zakelijke applicaties.
+
+**Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?**  
+Gebruik een tijdelijke licentie om functies volledig en zonder beperkingen te testen.
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF voor .NET-documentatie](https://reference.aspose.com/pdf/net/)

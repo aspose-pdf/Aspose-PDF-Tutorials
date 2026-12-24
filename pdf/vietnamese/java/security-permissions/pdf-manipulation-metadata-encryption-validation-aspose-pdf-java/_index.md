@@ -162,16 +162,21 @@ Bây giờ bạn đã thành thạo việc trích xuất siêu dữ liệu và x
 **Các bước tiếp theo:** Hãy xem xét tìm hiểu sâu hơn về khả năng của Aspose.PDF bằng cách khám phá trang web chính thức [tài liệu](https://reference.aspose.com/pdf/java/).
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   - Nếu như `isEncrypted()` trả về true, sử dụng phương pháp giải mã do Aspose.PDF cung cấp để truy cập nội dung.
-2. **Tôi có thể trích xuất siêu dữ liệu từ một loạt tệp PDF không?**
-   - Có, lặp qua nhiều đường dẫn tệp và áp dụng cùng một logic cho từng tài liệu.
-3. **Phải làm sao nếu tệp PDF của tôi không được công nhận là hợp lệ?**
-   - Đảm bảo đường dẫn tệp là chính xác và đó là định dạng tệp PDF chính hãng.
-4. **Làm thế nào tôi có thể tích hợp Aspose.PDF với các hệ thống khác?**
-   - Sử dụng Java API của Aspose.PDF để trích xuất dữ liệu, sau đó tận dụng thông tin này trong các khuôn khổ hoặc cơ sở dữ liệu hiện có của bạn.
-5. **Một số lỗi thường gặp khi sử dụng Aspose.PDF là gì?**
-   - Kiểm tra thiết lập thư viện phù hợp và đường dẫn tệp hợp lệ. Tham khảo [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để biết mẹo khắc phục sự cố.
+
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Nếu như `isEncrypted()` trả về true, sử dụng phương pháp giải mã do Aspose.PDF cung cấp để truy cập nội dung.
+
+**Tôi có thể trích xuất siêu dữ liệu từ một loạt tệp PDF không?**  
+Có, lặp qua nhiều đường dẫn tệp và áp dụng cùng một logic cho từng tài liệu.
+
+**Phải làm sao nếu tệp PDF của tôi không được công nhận là hợp lệ?**  
+Đảm bảo đường dẫn tệp là chính xác và đó là định dạng tệp PDF chính hãng.
+
+**Làm thế nào tôi có thể tích hợp Aspose.PDF với các hệ thống khác?**  
+Sử dụng Java API của Aspose.PDF để trích xuất dữ liệu, sau đó tận dụng thông tin này trong các khuôn khổ hoặc cơ sở dữ liệu hiện có của bạn.
+
+**Một số lỗi thường gặp khi sử dụng Aspose.PDF là gì?**  
+Kiểm tra thiết lập thư viện phù hợp và đường dẫn tệp hợp lệ. Tham khảo [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 - **Tài liệu:** Hướng dẫn toàn diện tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java)

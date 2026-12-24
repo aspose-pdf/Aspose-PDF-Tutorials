@@ -195,20 +195,20 @@ Console.WriteLine("\nNew doc with 3 items radio button created successfully.\nFi
 
 ## 常见问题解答部分
 
-1. **如何在单选按钮字段中添加三个以上的选项？**
-   - 您可以通过创建附加选项来添加任意数量的选项 `RadioButtonOptionField` 实例并将它们添加到父级 `RadioButtonField`。
+**如何在单选按钮字段中添加三个以上的选项？**  
+您可以通过创建附加选项来添加任意数量的选项 `RadioButtonOptionField` 实例并将它们添加到父级 `RadioButtonField`。
 
-2. **我可以改变单选按钮的外观吗？**
-   - 是的，您可以使用以下属性自定义边框颜色和宽度 `Characteristics。Border`.
+**我可以改变单选按钮的外观吗？**  
+是的，您可以使用以下属性自定义边框颜色和宽度 `Characteristics。Border`.
 
-3. **Aspose.PDF 可以免费使用吗？**
-   - 试用版可用于评估目的，但必须购买许可证才能使用全部功能。
+**Aspose.PDF 可以免费使用吗？**  
+试用版可用于评估目的，但必须购买许可证才能使用全部功能。
 
-4. **我可以将 Aspose.PDF 与其他 .NET 库集成吗？**
-   - 当然！Aspose.PDF 可以与许多流行的 .NET 库无缝协作。
+**我可以将 Aspose.PDF 与其他 .NET 库集成吗？**  
+当然！Aspose.PDF 可以与许多流行的 .NET 库无缝协作。
 
-5. **如果我的 PDF 表单字段无法正确显示怎么办？**
-   - 检查单选按钮字段的坐标和尺寸，以确保它们适合页面边界。
+**如果我的 PDF 表单字段无法正确显示怎么办？**  
+检查单选按钮字段的坐标和尺寸，以确保它们适合页面边界。
 
 ## 资源
 

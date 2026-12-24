@@ -150,20 +150,20 @@ A következő lépések magukban foglalhatják az Aspose.PDF egyéb funkcióinak
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF?**
-   - Egy könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
-   
-2. **Hogyan szerezhetek licencet a teljes funkcionalitáshoz?**
-   - Látogasson el az Aspose weboldalának vásárlási oldalára a licencelési lehetőségek megtekintéséhez.
+**Mi az Aspose.PDF?**  
+Egy könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
 
-3. **Átméretezhetem az összes oldal tartalmát egyszerre?**
-   - Igen, az átadott oldalak tömbjének módosításával `ResizeContents`.
+**Hogyan szerezhetek licencet a teljes funkcionalitáshoz?**  
+Látogasson el az Aspose weboldalának vásárlási oldalára a licencelési lehetőségek megtekintéséhez.
 
-4. **Mi van, ha az átméretezés tartalomátfedést okoz?**
-   - Ügyelj arra, hogy a margók szélessége és magassága együttesen ne haladja meg a 100%-ot.
+**Átméretezhetem az összes oldal tartalmát egyszerre?**  
+Igen, az átadott oldalak tömbjének módosításával `ResizeContents`.
 
-5. **Az Aspose.PDF kompatibilis a .NET Core-ral?**
-   - Igen, teljes mértékben kompatibilis a .NET Core-ral és a későbbi verziókkal.
+**Mi van, ha az átméretezés tartalomátfedést okoz?**  
+Ügyelj arra, hogy a margók szélessége és magassága együttesen ne haladja meg a 100%-ot.
+
+**Az Aspose.PDF kompatibilis a .NET Core-ral?**  
+Igen, teljes mértékben kompatibilis a .NET Core-ral és a későbbi verziókkal.
 
 ## Erőforrás
 

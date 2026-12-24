@@ -144,20 +144,21 @@ Agora você aprendeu a adicionar um carimbo de texto a um PDF usando o Aspose.PD
 - Explore mais recursos avançados oferecidos pelo Aspose.PDF.
 
 ## Seção de perguntas frequentes (H2)
-1. **Como adiciono vários carimbos a um PDF?** 
-   Você pode criar adicionais `TextStamp` objetos e usar o `AddStamp()` método em diferentes páginas ou seções do seu documento.
 
-2. **Posso alterar o ângulo de rotação do carimbo?**
-   Sim, use o `Rotate` propriedade para definir qualquer ângulo desejado usando constantes predefinidas como `Rotation.on90`.
+**Como adiciono vários carimbos a um PDF?**  
+Você pode criar adicionais `TextStamp` objetos e usar o `AddStamp()` método em diferentes páginas ou seções do seu documento.
 
-3. **É possível adicionar carimbos de texto em outros idiomas além do inglês?**
-   Com certeza! O Aspose.PDF suporta uma ampla variedade de fontes para diferentes scripts e idiomas.
+**Posso alterar o ângulo de rotação do carimbo?**  
+Sim, use o `Rotate` propriedade para definir qualquer ângulo desejado usando constantes predefinidas como `Rotation.on90`.
 
-4. **E se eu quiser adicionar um carimbo de imagem?**
-   Você pode usar o `ImageStamp` classe para adicionar imagens como carimbos, que oferece opções de personalização semelhantes.
+**É possível adicionar carimbos de texto em outros idiomas além do inglês?**  
+Com certeza! O Aspose.PDF suporta uma ampla variedade de fontes para diferentes scripts e idiomas.
 
-5. **Como lidar com erros ao salvar um PDF?**
-   Use blocos try-catch em suas operações de salvamento e verifique os detalhes da exceção para solução de problemas.
+**E se eu quiser adicionar um carimbo de imagem?**  
+Você pode usar o `ImageStamp` classe para adicionar imagens como carimbos, que oferece opções de personalização semelhantes.
+
+**Como lidar com erros ao salvar um PDF?**  
+Use blocos try-catch em suas operações de salvamento e verifique os detalhes da exceção para solução de problemas.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -131,20 +131,20 @@ Pronto para ir mais longe? Experimente outras funcionalidades e integre-as aos s
 
 ## Seção de perguntas frequentes
 
-1. **O que são direitos de uso em um PDF?**
-   - Os direitos de uso controlam como um documento pode ser acessado e utilizado. Eles restringem ações como impressão ou edição.
+**O que são direitos de uso em um PDF?**  
+Os direitos de uso controlam como um documento pode ser acessado e utilizado. Eles restringem ações como impressão ou edição.
 
-2. **Posso remover todos os tipos de restrições de um PDF usando o Aspose.PDF?**
-   - Sim, o Aspose.PDF permite que você modifique várias restrições, incluindo direitos de uso.
+**Posso remover todos os tipos de restrições de um PDF usando o Aspose.PDF?**  
+Sim, o Aspose.PDF permite que você modifique várias restrições, incluindo direitos de uso.
 
-3. **É possível reaplicar direitos de uso após a remoção?**
-   - Embora o foco aqui seja a remoção de direitos, o Aspose.PDF também oferece suporte à aplicação de novas restrições, se necessário.
+**É possível reaplicar direitos de uso após a remoção?**  
+Embora o foco aqui seja a remoção de direitos, o Aspose.PDF também oferece suporte à aplicação de novas restrições, se necessário.
 
-4. **Como o Aspose.PDF lida com PDFs criptografados?**
-   - O Aspose.PDF pode descriptografar e modificar documentos criptografados, desde que você tenha as permissões ou senhas necessárias.
+**Como o Aspose.PDF lida com PDFs criptografados?**  
+O Aspose.PDF pode descriptografar e modificar documentos criptografados, desde que você tenha as permissões ou senhas necessárias.
 
-5. **Posso usar o Aspose.PDF com aplicativos em nuvem?**
-   - Sim, a Aspose oferece soluções em nuvem que se integram às suas bibliotecas .NET para um suporte mais amplo aos aplicativos.
+**Posso usar o Aspose.PDF com aplicativos em nuvem?**  
+Sim, a Aspose oferece soluções em nuvem que se integram às suas bibliotecas .NET para um suporte mais amplo aos aplicativos.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

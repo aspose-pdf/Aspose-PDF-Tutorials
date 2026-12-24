@@ -157,16 +157,20 @@ Agora você domina os fundamentos do uso do Aspose.PDF para Java, desde o carreg
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Use fluxos e técnicas de gerenciamento de memória para evitar o uso excessivo de recursos.
-2. **O Aspose.PDF pode ser usado em um aplicativo web?**
-   - Sim, ele pode ser integrado perfeitamente em aplicativos web baseados em Java para processamento no lado do servidor.
-3. **O que devo fazer se um campo não for excluído conforme esperado?**
-   - Certifique-se de que o nome do campo esteja correto e verifique se há erros durante o carregamento ou salvamento do documento.
-4. **O Aspose.PDF Java é seguro para threads?**
-   - Sim, ele suporta operações simultâneas em vários threads.
-5. **Como posso converter PDFs para outros formatos?**
-   - Use métodos como `save` com parâmetros de formato apropriados encontrados na documentação.
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Use fluxos e técnicas de gerenciamento de memória para evitar o uso excessivo de recursos.
+
+**O Aspose.PDF pode ser usado em um aplicativo web?**  
+Sim, ele pode ser integrado perfeitamente em aplicativos web baseados em Java para processamento no lado do servidor.
+
+**O que devo fazer se um campo não for excluído conforme esperado?**  
+Certifique-se de que o nome do campo esteja correto e verifique se há erros durante o carregamento ou salvamento do documento.
+
+**O Aspose.PDF Java é seguro para threads?**  
+Sim, ele suporta operações simultâneas em vários threads.
+
+**Como posso converter PDFs para outros formatos?**  
+Use métodos como `save` com parâmetros de formato apropriados encontrados na documentação.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/java/)

@@ -175,20 +175,20 @@ Redo att omsätta dina nyvunna kunskaper i praktiken? Fördjupa dig i dokumentat
 
 ## FAQ-sektion
 
-1. **Vad är XMP-metadata, och varför är det viktigt?**
-   - XMP (eXtensible Metadata Platform) tillhandahåller standardiserade metadata för digitala dokument. Det är avgörande för att hantera dokumentegenskaper som författarskap och skapandedatum.
+**Vad är XMP-metadata, och varför är det viktigt?**  
+XMP (eXtensible Metadata Platform) tillhandahåller standardiserade metadata för digitala dokument. Det är avgörande för att hantera dokumentegenskaper som författarskap och skapandedatum.
 
-2. **Kan jag ändra befintliga XMP-metadata med Aspose.PDF?**
-   - Ja, Aspose.PDF tillåter inte bara extrahering utan även modifiering av XMP-metadata i PDF-filer.
+**Kan jag ändra befintliga XMP-metadata med Aspose.PDF?**  
+Ja, Aspose.PDF tillåter inte bara extrahering utan även modifiering av XMP-metadata i PDF-filer.
 
-3. **Finns det en gräns för storleken eller typen av PDF-filer jag kan bearbeta med Aspose.PDF?**
-   - Även om Aspose.PDF stöder ett brett utbud av PDF-filer, kan prestandan variera beroende på filkomplexitet och systemresurser.
+**Finns det en gräns för storleken eller typen av PDF-filer jag kan bearbeta med Aspose.PDF?**  
+Även om Aspose.PDF stöder ett brett utbud av PDF-filer, kan prestandan variera beroende på filkomplexitet och systemresurser.
 
-4. **Hur felsöker jag problem när extrahering av metadata misslyckas?**
-   - Se till att din PDF innehåller XMP-data. Kontrollera att biblioteket är korrekt installerat och att sökvägarna till filen är korrekta.
+**Hur felsöker jag problem när extrahering av metadata misslyckas?**  
+Se till att din PDF innehåller XMP-data. Kontrollera att biblioteket är korrekt installerat och att sökvägarna till filen är korrekta.
 
-5. **Kan Aspose.PDF hantera krypterade PDF-filer för metadataextraktion?**
-   - Ja, förutsatt att du har nödvändiga dekrypteringsnycklar eller lösenord.
+**Kan Aspose.PDF hantera krypterade PDF-filer för metadataextraktion?**  
+Ja, förutsatt att du har nödvändiga dekrypteringsnycklar eller lösenord.
 
 ## Resurser
 

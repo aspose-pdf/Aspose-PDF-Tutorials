@@ -158,16 +158,21 @@ Opanowałeś już dodawanie fragmentów tekstu i obrazów inline za pomocą Aspo
 Gotowy, aby przenieść swoje umiejętności manipulacji PDF na wyższy poziom? Spróbuj wdrożyć te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę dodać wiele obrazów w tekście?**
-   - Tak, możesz dodawać sekwencyjnie wiele obiektów graficznych jako akapity w tekście.
-2. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Stosuj najlepsze praktyki zarządzania pamięcią i rozważ optymalizację struktury dokumentu pod kątem wydajności.
-3. **Czy można zautomatyzować umieszczanie tekstu w określonych współrzędnych?**
-   - Zdecydowanie. Wykorzystaj `TextFragment.Position` Właściwość umożliwiająca określenie dokładnej lokalizacji na stronie.
-4. **Czy mogę używać tej biblioteki z aplikacjami działającymi w chmurze?**
-   - Tak, Aspose.PDF dobrze integruje się z różnymi usługami w chmurze i obsługuje pracę zdalną.
-5. **Jakie są opcje licencjonowania dla środowisk produkcyjnych?**
-   - Możesz zakupić licencję komercyjną lub zapoznać się z modelami subskrypcji za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+
+**Czy mogę dodać wiele obrazów w tekście?**  
+Tak, możesz dodawać sekwencyjnie wiele obiektów graficznych jako akapity w tekście.
+
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Stosuj najlepsze praktyki zarządzania pamięcią i rozważ optymalizację struktury dokumentu pod kątem wydajności.
+
+**Czy można zautomatyzować umieszczanie tekstu w określonych współrzędnych?**  
+Zdecydowanie. Wykorzystaj `TextFragment.Position` Właściwość umożliwiająca określenie dokładnej lokalizacji na stronie.
+
+**Czy mogę używać tej biblioteki z aplikacjami działającymi w chmurze?**  
+Tak, Aspose.PDF dobrze integruje się z różnymi usługami w chmurze i obsługuje pracę zdalną.
+
+**Jakie są opcje licencjonowania dla środowisk produkcyjnych?**  
+Możesz zakupić licencję komercyjną lub zapoznać się z modelami subskrypcji za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

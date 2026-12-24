@@ -163,20 +163,21 @@ Tạo PDF được gắn thẻ với Aspose.PDF cho .NET giúp tăng cường kh
 Bạn đã sẵn sàng để bắt đầu tạo các tệp PDF dễ truy cập hơn chưa? Hãy triển khai giải pháp ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **PDF có gắn thẻ là gì?**
-   Tệp PDF được gắn thẻ bao gồm các thẻ ngữ nghĩa cung cấp cấu trúc và ý nghĩa, cải thiện khả năng truy cập.
 
-2. **Làm thế nào để xử lý ngoại lệ trong Aspose.PDF?**
-   Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách hiệu quả.
+**PDF có gắn thẻ là gì?**  
+Tệp PDF được gắn thẻ bao gồm các thẻ ngữ nghĩa cung cấp cấu trúc và ý nghĩa, cải thiện khả năng truy cập.
 
-3. **Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**
-   Có, bằng cách mua giấy phép hoặc xin giấy phép tạm thời để thử nghiệm.
+**Làm thế nào để xử lý ngoại lệ trong Aspose.PDF?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách hiệu quả.
 
-4. **Có thể chỉnh sửa tệp PDF hiện có để thêm thẻ không?**
-   Có, bạn có thể tải tệp PDF hiện có và sửa đổi nội dung được gắn thẻ của tệp đó bằng Aspose.PDF.
+**Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**  
+Có, bằng cách mua giấy phép hoặc xin giấy phép tạm thời để thử nghiệm.
 
-5. **Một số trường hợp sử dụng tệp PDF có gắn thẻ là gì?**
-   Chúng được sử dụng rộng rãi trong xuất bản, tài liệu pháp lý và bất kỳ lĩnh vực nào yêu cầu định dạng tài liệu có thể truy cập được.
+**Có thể chỉnh sửa tệp PDF hiện có để thêm thẻ không?**  
+Có, bạn có thể tải tệp PDF hiện có và sửa đổi nội dung được gắn thẻ của tệp đó bằng Aspose.PDF.
+
+**Một số trường hợp sử dụng tệp PDF có gắn thẻ là gì?**  
+Chúng được sử dụng rộng rãi trong xuất bản, tài liệu pháp lý và bất kỳ lĩnh vực nào yêu cầu định dạng tài liệu có thể truy cập được.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

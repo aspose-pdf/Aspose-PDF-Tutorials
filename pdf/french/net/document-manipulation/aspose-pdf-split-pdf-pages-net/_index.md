@@ -113,20 +113,21 @@ Explorez davantage en intégrant cette fonctionnalité dans des applications plu
 **Appel à l'action**:Essayez d'implémenter cette solution dans votre prochain projet et exploitez tout le potentiel de la gestion des documents PDF sans effort !
 
 ## Section FAQ
-1. **Puis-je diviser un PDF protégé par mot de passe ?**
-   - Vous devrez fournir le mot de passe correct lors de l'ouverture du document à l'aide d'Aspose.PDF `Document` classe.
 
-2. **Comment Aspose.PDF gère-t-il efficacement les fichiers volumineux ?**
-   - Il utilise des techniques efficaces de gestion de la mémoire et permet un traitement par lots pour des performances optimales.
+**Puis-je diviser un PDF protégé par mot de passe ?**  
+Vous devrez fournir le mot de passe correct lors de l'ouverture du document à l'aide d'Aspose.PDF `Document` classe.
 
-3. **Le fractionnement des PDF est-il également possible dans .NET Core ?**
-   - Oui, Aspose.PDF prend en charge les environnements .NET Framework et .NET Core.
+**Comment Aspose.PDF gère-t-il efficacement les fichiers volumineux ?**  
+Il utilise des techniques efficaces de gestion de la mémoire et permet un traitement par lots pour des performances optimales.
 
-4. **Puis-je personnaliser les noms des fichiers de sortie lors de l'enregistrement de pages fractionnées ?**
-   - Absolument ! Modifiez le `newDocument.Save` chemin pour inclure toutes les conventions de nommage souhaitées.
+**Le fractionnement des PDF est-il également possible dans .NET Core ?**  
+Oui, Aspose.PDF prend en charge les environnements .NET Framework et .NET Core.
 
-5. **Que faire si je rencontre une erreur « fichier non trouvé » pendant le traitement ?**
-   - Vérifiez vos chemins de répertoire et assurez-vous que toutes les autorisations nécessaires sont définies pour la lecture et l'écriture des fichiers.
+**Puis-je personnaliser les noms des fichiers de sortie lors de l'enregistrement de pages fractionnées ?**  
+Absolument ! Modifiez le `newDocument.Save` chemin pour inclure toutes les conventions de nommage souhaitées.
+
+**Que faire si je rencontre une erreur « fichier non trouvé » pendant le traitement ?**  
+Vérifiez vos chemins de répertoire et assurez-vous que toutes les autorisations nécessaires sont définies pour la lecture et l'écriture des fichiers.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

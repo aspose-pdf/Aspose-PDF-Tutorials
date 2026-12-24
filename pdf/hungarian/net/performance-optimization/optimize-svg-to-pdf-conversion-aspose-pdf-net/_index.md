@@ -144,16 +144,21 @@ Fedezzen fel többet további Aspose.PDF funkciók integrálásával projektjeib
 Készen áll a kipróbálásra? Alkalmazza ezt a megoldást a következő projektjében, és tapasztalja meg első kézből a gördülékeny dokumentumkonvertálás előnyeit!
 
 ## GYIK szekció
-1. **Mi a legjobb módja a nagy SVG fájlok kezelésének a konvertálás során?**
-   - megfelelő memóriakezelést az objektumok használat utáni megsemmisítésével biztosítsa, és ha lehetséges, fontolja meg a darabokban történő feldolgozást.
-2. **Testreszabhatom az oldalmargókat?**
-   - Igen, szükség szerint beállíthat konkrét margóértékeket a PDF-kimenethez.
-3. **Hogyan oldhatom meg az SVG-tartalom méretezési problémáit?**
-   - Duplán ellenőrizze `AdjustPageSize` beállításokat, és ügyeljen arra, hogy ne legyenek ütköző stílusok magában az SVG-ben.
-4. **Alkalmas az Aspose.PDF dokumentumok kötegelt feldolgozására?**
-   - Abszolút, több fájl hatékony kezelésére van optimalizálva.
-5. **Hol találok további forrásokat az Aspose.PDF .NET-hez való használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
+
+**Mi a legjobb módja a nagy SVG fájlok kezelésének a konvertálás során?**  
+megfelelő memóriakezelést az objektumok használat utáni megsemmisítésével biztosítsa, és ha lehetséges, fontolja meg a darabokban történő feldolgozást.
+
+**Testreszabhatom az oldalmargókat?**  
+Igen, szükség szerint beállíthat konkrét margóértékeket a PDF-kimenethez.
+
+**Hogyan oldhatom meg az SVG-tartalom méretezési problémáit?**  
+Duplán ellenőrizze `AdjustPageSize` beállításokat, és ügyeljen arra, hogy ne legyenek ütköző stílusok magában az SVG-ben.
+
+**Alkalmas az Aspose.PDF dokumentumok kötegelt feldolgozására?**  
+Abszolút, több fájl hatékony kezelésére van optimalizálva.
+
+**Hol találok további forrásokat az Aspose.PDF .NET-hez való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/)

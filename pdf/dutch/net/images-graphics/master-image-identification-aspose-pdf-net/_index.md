@@ -137,16 +137,20 @@ Deze tutorial heeft je geholpen bij het efficiënt identificeren van afbeeldings
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Optimaliseer het geheugengebruik door documenten in delen te verwerken en objecten te verwijderen wanneer u ze niet meer nodig hebt.
-2. **Kan Aspose.PDF gebruikt worden voor zowel .NET Framework als .NET Core toepassingen?**
-   - Ja, Aspose.PDF ondersteunt beide platforms en biedt flexibiliteit in verschillende omgevingen.
-3. **Welke algemene afbeeldingstypen worden door Aspose.PDF geïdentificeerd?**
-   - Grijstinten en RGB worden doorgaans verwerkt, maar andere kleurruimten kunnen met aanvullende configuraties worden gecontroleerd.
-4. **Hoe los ik problemen op bij het extraheren van afbeeldingen?**
-   - Controleer of uw PDF-bestand niet beschadigd is en of alle benodigde rechten om het bestand te lezen, aanwezig zijn.
-5. **Is er een manier om afbeeldingen te verwerken na identificatie?**
-   - Ja, geïdentificeerde afbeeldingen kunnen worden bewerkt met de beeldverwerkingsmogelijkheden van Aspose.PDF of worden geïntegreerd met andere beeldverwerkingsbibliotheken.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Optimaliseer het geheugengebruik door documenten in delen te verwerken en objecten te verwijderen wanneer u ze niet meer nodig hebt.
+
+**Kan Aspose.PDF gebruikt worden voor zowel .NET Framework als .NET Core toepassingen?**  
+Ja, Aspose.PDF ondersteunt beide platforms en biedt flexibiliteit in verschillende omgevingen.
+
+**Welke algemene afbeeldingstypen worden door Aspose.PDF geïdentificeerd?**  
+Grijstinten en RGB worden doorgaans verwerkt, maar andere kleurruimten kunnen met aanvullende configuraties worden gecontroleerd.
+
+**Hoe los ik problemen op bij het extraheren van afbeeldingen?**  
+Controleer of uw PDF-bestand niet beschadigd is en of alle benodigde rechten om het bestand te lezen, aanwezig zijn.
+
+**Is er een manier om afbeeldingen te verwerken na identificatie?**  
+Ja, geïdentificeerde afbeeldingen kunnen worden bewerkt met de beeldverwerkingsmogelijkheden van Aspose.PDF of worden geïntegreerd met andere beeldverwerkingsbibliotheken.
 
 ## Bronnen
 - [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

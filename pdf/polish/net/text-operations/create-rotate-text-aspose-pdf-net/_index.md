@@ -195,20 +195,20 @@ tym samouczku nauczyłeś się, jak tworzyć i manipulować tekstem w plikach PD
 
 ## Sekcja FAQ
 
-1. **Jak mogę zmienić styl czcionki?**
-   - Używać `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` aby ustawić nowy styl czcionki.
+**Jak mogę zmienić styl czcionki?**  
+Używać `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` aby ustawić nowy styl czcionki.
 
-2. **Co zrobić, jeśli tekst nie jest renderowany prawidłowo?**
-   - Upewnij się, że wszystkie wymagane czcionki są zainstalowane i dostępne dla Twojej aplikacji.
+**Co zrobić, jeśli tekst nie jest renderowany prawidłowo?**  
+Upewnij się, że wszystkie wymagane czcionki są zainstalowane i dostępne dla Twojej aplikacji.
 
-3. **Czy mogę używać pliku Aspose.PDF do przetwarzania wsadowego?**
-   - Tak, zaprojektuj swoje rozwiązanie tak, aby móc efektywnie obsługiwać wiele dokumentów, wykorzystując pętle lub przetwarzanie równoległe.
+**Czy mogę używać pliku Aspose.PDF do przetwarzania wsadowego?**  
+Tak, zaprojektuj swoje rozwiązanie tak, aby móc efektywnie obsługiwać wiele dokumentów, wykorzystując pętle lub przetwarzanie równoległe.
 
-4. **Czy istnieją różne wersje plików PDF?**
-   - Aspose.PDF obsługuje różne standardy PDF. W razie potrzeby można zagwarantować zgodność, określając podczas tworzenia dokumentu żądaną wersję.
+**Czy istnieją różne wersje plików PDF?**  
+Aspose.PDF obsługuje różne standardy PDF. W razie potrzeby można zagwarantować zgodność, określając podczas tworzenia dokumentu żądaną wersję.
 
-5. **Jak uzyskać tymczasową licencję?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o jedno i usunąć ograniczenia próbne.
+**Jak uzyskać tymczasową licencję?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o jedno i usunąć ograniczenia próbne.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksową dokumentację API na stronie [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/).

@@ -152,16 +152,20 @@ Siap menerapkan solusi ini dalam sebuah proyek? Cobalah!
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengekstrak gambar dari PDF yang dilindungi kata sandi menggunakan Aspose.PDF untuk .NET?** 
-   Ya, dengan memberikan kata sandi yang benar saat mengikat dokumen.
-2. **Dalam format gambar apa saya dapat menyimpan gambar yang diekstrak?** 
-   Anda dapat menentukan format seperti JPEG, PNG, dll., berdasarkan kebutuhan Anda.
-3. **Bagaimana cara menangani kesalahan selama ekstraksi?** 
-   Terapkan blok try-catch di sekitar logika ekstraksi untuk mengelola pengecualian dengan baik.
-4. **Apakah mungkin untuk mengekstrak hanya halaman tertentu?**
-   Ya, atur rentang halaman menggunakan `pdfExtractor.StartPage` Dan `pdfExtractor.EndPage`.
-5. **Bagaimana jika saya perlu mengekstrak jenis media lain dari PDF?** 
-   Aspose.PDF mendukung ekstraksi teks, lampiran, dan banyak lagi; lihat dokumentasinya untuk informasi lebih spesifik.
+**Bisakah saya mengekstrak gambar dari PDF yang dilindungi kata sandi menggunakan Aspose.PDF untuk .NET?**  
+Ya, dengan memberikan kata sandi yang benar saat mengikat dokumen.
+
+**Dalam format gambar apa saya dapat menyimpan gambar yang diekstrak?**  
+Anda dapat menentukan format seperti JPEG, PNG, dll., berdasarkan kebutuhan Anda.
+
+**Bagaimana cara menangani kesalahan selama ekstraksi?**  
+Terapkan blok try-catch di sekitar logika ekstraksi untuk mengelola pengecualian dengan baik.
+
+**Apakah mungkin untuk mengekstrak hanya halaman tertentu?**  
+Ya, atur rentang halaman menggunakan `pdfExtractor.StartPage` Dan `pdfExtractor.EndPage`.
+
+**Bagaimana jika saya perlu mengekstrak jenis media lain dari PDF?**  
+Aspose.PDF mendukung ekstraksi teks, lampiran, dan banyak lagi; lihat dokumentasinya untuk informasi lebih spesifik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -147,16 +147,20 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã biết cách 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn.
-2. **Tôi có thể thêm nhiều hình ảnh vào tiêu đề PDF không?**
-   - Có, chỉ cần tạo thêm `Image` các đối tượng và thêm chúng vào `header.Paragraphs`.
-3. **Nếu đường dẫn tệp hình ảnh của tôi không đúng thì sao?**
-   - Đảm bảo đường dẫn bạn chỉ định là chính xác và có thể truy cập được từ môi trường thời gian chạy của ứng dụng.
-4. **Làm thế nào để đảm bảo số trang được cập nhật động trên tất cả các trang?**
-   - Các `$p of $P` cú pháp trong `TextFragment` đảm bảo cập nhật động cho từng trang.
-5. **Có thể thay đổi phông chữ và kích thước của văn bản số trang không?**
-   - Có, tùy chỉnh của bạn `TextFragment` với các phông chữ và kích thước khác nhau bằng cách sử dụng các thuộc tính như `txt.TextState.FontSize`.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn.
+
+**Tôi có thể thêm nhiều hình ảnh vào tiêu đề PDF không?**  
+Có, chỉ cần tạo thêm `Image` các đối tượng và thêm chúng vào `header.Paragraphs`.
+
+**Nếu đường dẫn tệp hình ảnh của tôi không đúng thì sao?**  
+Đảm bảo đường dẫn bạn chỉ định là chính xác và có thể truy cập được từ môi trường thời gian chạy của ứng dụng.
+
+**Làm thế nào để đảm bảo số trang được cập nhật động trên tất cả các trang?**  
+Các `$p of $P` cú pháp trong `TextFragment` đảm bảo cập nhật động cho từng trang.
+
+**Có thể thay đổi phông chữ và kích thước của văn bản số trang không?**  
+Có, tùy chỉnh của bạn `TextFragment` với các phông chữ và kích thước khác nhau bằng cách sử dụng các thuộc tính như `txt.TextState.FontSize`.
 
 ## Tài nguyên
 

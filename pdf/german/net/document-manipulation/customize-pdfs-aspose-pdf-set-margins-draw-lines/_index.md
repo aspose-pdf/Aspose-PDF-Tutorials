@@ -144,20 +144,20 @@ Das Erstellen von PDFs mit benutzerdefinierten Seitenrändern und Zeichenlinien 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine umfassende Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente in .NET-Anwendungen zu erstellen, zu ändern und zu konvertieren.
+**Was ist Aspose.PDF für .NET?**  
+Eine umfassende Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente in .NET-Anwendungen zu erstellen, zu ändern und zu konvertieren.
 
-2. **Kann ich für jede Seite unterschiedliche Ränder festlegen?**
-   - Ja, Sie können die `Margin` Eigenschaften einzeln für jede Seite in Ihrem Dokument.
+**Kann ich für jede Seite unterschiedliche Ränder festlegen?**  
+Ja, Sie können die `Margin` Eigenschaften einzeln für jede Seite in Ihrem Dokument.
 
-3. **Wie stelle ich sicher, dass meine Linien vor einem Hintergrund sichtbar sind?**
-   - Stellen Sie die Linienfarbe auf einen Kontrastton ein, indem Sie `Color` Eigentum der `Line` Objekt.
+**Wie stelle ich sicher, dass meine Linien vor einem Hintergrund sichtbar sind?**  
+Stellen Sie die Linienfarbe auf einen Kontrastton ein, indem Sie `Color` Eigentum der `Line` Objekt.
 
-4. **Ist die Nutzung von Aspose.PDF kostenlos?**
-   - Sie können es mit einer temporären Lizenz verwenden oder eine Vollversion für erweiterte Funktionen und Support erwerben.
+**Ist die Nutzung von Aspose.PDF kostenlos?**  
+Sie können es mit einer temporären Lizenz verwenden oder eine Vollversion für erweiterte Funktionen und Support erwerben.
 
-5. **Kann ich außer Linien auch andere Formen zeichnen?**
-   - Absolut, Aspose.PDF unterstützt verschiedene Formen wie Rechtecke, Ellipsen und Polygone.
+**Kann ich außer Linien auch andere Formen zeichnen?**  
+Absolut, Aspose.PDF unterstützt verschiedene Formen wie Rechtecke, Ellipsen und Polygone.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -139,16 +139,21 @@ En suivant ce tutoriel, vous avez appris à intégrer des polices personnalisée
 Pour explorer davantage les fonctionnalités d'Aspose.PDF, explorez d'autres fonctionnalités telles que la gestion des formulaires ou les signatures numériques. Commencez à mettre en œuvre ces techniques dès aujourd'hui pour optimiser vos flux de traitement de documents !
 
 ## Section FAQ
-1. **Puis-je intégrer plusieurs polices personnalisées dans un seul PDF ?**
-   - Oui, vous pouvez intégrer plusieurs polices personnalisées en configurant plusieurs `TextState` objets avec des polices différentes.
-2. **Que faire si ma police intégrée ne s'affiche pas correctement sur une autre machine ?**
-   - Assurez-vous que la police est correctement sous licence pour l'intégration et que tous les caractères nécessaires sont inclus.
-3. **Comment gérer les licences pour l'utilisation commerciale d'Aspose.PDF ?**
-   - Achetez une licence auprès de [Site Web d'Aspose](https://purchase.aspose.com/buy) pour supprimer les limitations d'essai.
-4. **Est-il possible d'automatiser ce processus dans une opération par lots ?**
-   - Oui, vous pouvez écrire des scripts pour générer plusieurs PDF avec des polices intégrées par programmation.
-5. **Quelles sont les alternatives à Aspose.PDF pour intégrer des polices personnalisées ?**
-   - D'autres bibliothèques comme iText ou Apache PDFBox offrent également des fonctionnalités d'intégration de polices.
+
+**Puis-je intégrer plusieurs polices personnalisées dans un seul PDF ?**  
+Oui, vous pouvez intégrer plusieurs polices personnalisées en configurant plusieurs `TextState` objets avec des polices différentes.
+
+**Que faire si ma police intégrée ne s'affiche pas correctement sur une autre machine ?**  
+Assurez-vous que la police est correctement sous licence pour l'intégration et que tous les caractères nécessaires sont inclus.
+
+**Comment gérer les licences pour l'utilisation commerciale d'Aspose.PDF ?**  
+Achetez une licence auprès de [Site Web d'Aspose](https://purchase.aspose.com/buy) pour supprimer les limitations d'essai.
+
+**Est-il possible d'automatiser ce processus dans une opération par lots ?**  
+Oui, vous pouvez écrire des scripts pour générer plusieurs PDF avec des polices intégrées par programmation.
+
+**Quelles sont les alternatives à Aspose.PDF pour intégrer des polices personnalisées ?**  
+D'autres bibliothèques comme iText ou Apache PDFBox offrent également des fonctionnalités d'intégration de polices.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

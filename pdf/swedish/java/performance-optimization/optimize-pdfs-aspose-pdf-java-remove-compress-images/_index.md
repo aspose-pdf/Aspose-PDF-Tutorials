@@ -155,20 +155,20 @@ den här handledningen har du lärt dig hur du använder Aspose.PDF för Java f�
 
 ## FAQ-sektion
 
-1. **Hur integrerar jag Aspose.PDF med andra system?**
-   - Använd Aspose.PDFs omfattande API för att interagera med PDF-filer programmatiskt inom din befintliga systemarkitektur.
+**Hur integrerar jag Aspose.PDF med andra system?**  
+Använd Aspose.PDFs omfattande API för att interagera med PDF-filer programmatiskt inom din befintliga systemarkitektur.
 
-2. **Kan jag automatisera PDF-optimeringsuppgifter?**
-   - Ja, du kan skapa skript och schemalägga dessa uppgifter med hjälp av Javas samtidighetsverktyg eller externa schemaläggningsverktyg.
+**Kan jag automatisera PDF-optimeringsuppgifter?**  
+Ja, du kan skapa skript och schemalägga dessa uppgifter med hjälp av Javas samtidighetsverktyg eller externa schemaläggningsverktyg.
 
-3. **Vilka är begränsningarna med en gratis provlicens?**
-   - Den kostnadsfria provperioden kan ha begränsningar för filstorlek eller antal bearbetade dokument; se Asposes licensdokumentation för mer information.
+**Vilka är begränsningarna med en gratis provlicens?**  
+Den kostnadsfria provperioden kan ha begränsningar för filstorlek eller antal bearbetade dokument; se Asposes licensdokumentation för mer information.
 
-4. **Hur hanterar jag mycket stora PDF-filer med Aspose.PDF?**
-   - Överväg att bearbeta dem i bitar, särskilt när du arbetar med minnesintensiva uppgifter som bildkomprimering.
+**Hur hanterar jag mycket stora PDF-filer med Aspose.PDF?**  
+Överväg att bearbeta dem i bitar, särskilt när du arbetar med minnesintensiva uppgifter som bildkomprimering.
 
-5. **Var kan jag hitta mer avancerade funktioner i Aspose.PDF?**
-   - Utforska [officiell dokumentation](https://reference.aspose.com/pdf/java/) för en omfattande lista över funktioner och exempel.
+**Var kan jag hitta mer avancerade funktioner i Aspose.PDF?**  
+Utforska [officiell dokumentation](https://reference.aspose.com/pdf/java/) för en omfattande lista över funktioner och exempel.
 
 ## Resurser
 

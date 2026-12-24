@@ -132,20 +132,20 @@ Kísérletezzen az Aspose.PDF által kínált további funkciókkal, hogy javít
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a betűtípus-helyettesítéseket kötegelt feldolgozás során?**
-   - Használjon ciklust több dokumentum feldolgozásához, ugyanazt az eseménykezelő logikát alkalmazva minden fájlra.
+**Hogyan kezelhetem a betűtípus-helyettesítéseket kötegelt feldolgozás során?**  
+Használjon ciklust több dokumentum feldolgozásához, ugyanazt az eseménykezelő logikát alkalmazva minden fájlra.
 
-2. **Testreszabhatom, hogy mely betűtípusok kerüljenek helyettesítésre?**
-   - Igen, implementálj további ellenőrzéseket az eseménykezelődben a helyettesítési kritériumok megadásához.
+**Testreszabhatom, hogy mely betűtípusok kerüljenek helyettesítésre?**  
+Igen, implementálj további ellenőrzéseket az eseménykezelődben a helyettesítési kritériumok megadásához.
 
-3. **Mit tegyek, ha a betűtípus-helyettesítés nem a várt módon működik?**
-   - Győződjön meg arról, hogy az Aspose.PDF fájl megfelelően van telepítve és hivatkozva a projektben.
+**Mit tegyek, ha a betűtípus-helyettesítés nem a várt módon működik?**  
+Győződjön meg arról, hogy az Aspose.PDF fájl megfelelően van telepítve és hivatkozva a projektben.
 
-4. **Hogyan befolyásolja a betűtípus-helyettesítés a dokumentum megjelenését?**
-   - A helyettesített betűtípusok kissé megváltoztathatják a vizuális elrendezést, ezért körültekintően válassza ki a helyettesítőket.
+**Hogyan befolyásolja a betűtípus-helyettesítés a dokumentum megjelenését?**  
+A helyettesített betűtípusok kissé megváltoztathatják a vizuális elrendezést, ezért körültekintően válassza ki a helyettesítőket.
 
-5. **Van mód a helyettesítések visszavonására az alkalmazás után?**
-   - A betűtípus-helyettesítések visszafordíthatatlanok az Aspose.PDF fájlban; tervezzen ennek megfelelően, és naplózza a változtatásokat referenciaként.
+**Van mód a helyettesítések visszavonására az alkalmazás után?**  
+A betűtípus-helyettesítések visszafordíthatatlanok az Aspose.PDF fájlban; tervezzen ennek megfelelően, és naplózza a változtatásokat referenciaként.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

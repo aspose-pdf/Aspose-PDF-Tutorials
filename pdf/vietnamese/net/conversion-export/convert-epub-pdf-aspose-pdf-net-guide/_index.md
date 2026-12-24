@@ -142,16 +142,21 @@ Sẵn sàng thử chưa? Hãy triển khai các bước này vào dự án của
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp:
-1. **Công dụng chính của việc chuyển đổi EPUB sang PDF là gì?**
-   - Giúp sách điện tử dễ tiếp cận hơn trên nhiều nền tảng khác nhau hỗ trợ rộng rãi PDF.
-2. **Tôi có thể chuyển đổi nhiều tệp cùng lúc bằng Aspose.PDF không?**
-   - Có, bạn có thể lặp qua nhiều tệp EPUB và áp dụng cùng một logic chuyển đổi để xử lý hàng loạt.
-3. **Tôi phải làm gì nếu xảy ra lỗi trong quá trình chuyển đổi?**
-   - Kiểm tra mã xử lý ngoại lệ của bạn để hiểu rõ vấn đề cụ thể và giải quyết phù hợp.
-4. **Phiên bản dùng thử miễn phí của Aspose.PDF có hạn chế nào không?**
-   - Bản dùng thử miễn phí có thể bao gồm một số hạn chế về cách sử dụng, vì vậy hãy cân nhắc đến giấy phép tạm thời hoặc giấy phép đầy đủ cho các tính năng mở rộng.
-5. **Làm thế nào để tối ưu hóa hiệu suất chuyển đổi trong ứng dụng .NET?**
-   - Sử dụng các phương pháp mã hóa hiệu quả và quản lý tài nguyên tốt để đảm bảo xử lý trơn tru.
+
+**Công dụng chính của việc chuyển đổi EPUB sang PDF là gì?**  
+Giúp sách điện tử dễ tiếp cận hơn trên nhiều nền tảng khác nhau hỗ trợ rộng rãi PDF.
+
+**Tôi có thể chuyển đổi nhiều tệp cùng lúc bằng Aspose.PDF không?**  
+Có, bạn có thể lặp qua nhiều tệp EPUB và áp dụng cùng một logic chuyển đổi để xử lý hàng loạt.
+
+**Tôi phải làm gì nếu xảy ra lỗi trong quá trình chuyển đổi?**  
+Kiểm tra mã xử lý ngoại lệ của bạn để hiểu rõ vấn đề cụ thể và giải quyết phù hợp.
+
+**Phiên bản dùng thử miễn phí của Aspose.PDF có hạn chế nào không?**  
+Bản dùng thử miễn phí có thể bao gồm một số hạn chế về cách sử dụng, vì vậy hãy cân nhắc đến giấy phép tạm thời hoặc giấy phép đầy đủ cho các tính năng mở rộng.
+
+**Làm thế nào để tối ưu hóa hiệu suất chuyển đổi trong ứng dụng .NET?**  
+Sử dụng các phương pháp mã hóa hiệu quả và quản lý tài nguyên tốt để đảm bảo xử lý trơn tru.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá thêm tại [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).

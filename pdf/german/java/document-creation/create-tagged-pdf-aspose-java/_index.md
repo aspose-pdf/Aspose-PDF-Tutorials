@@ -169,16 +169,21 @@ Das Erstellen und Konfigurieren getaggter PDFs mit Aspose.PDF für Java verbesse
 Als Nächstes können Sie mit erweiterten Funktionen von Aspose.PDF experimentieren oder es in größere Projekte integrieren. Entdecken Sie zusätzliche Ressourcen und Foren, um Ihr Verständnis zu vertiefen.
 
 ## FAQ-Bereich
-1. **Was ist ein getaggtes PDF?**
-   - Eine mit Tags versehene PDF-Datei enthält strukturierte Informationen, die die Zugänglichkeit für Bildschirmleseprogramme verbessern.
-2. **Wie erhalte ich eine temporäre Aspose.PDF-Lizenz?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz zu beantragen.
-3. **Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose.PDF ist für .NET und C++ verfügbar. Weitere Informationen finden Sie in der Dokumentation.
-4. **Was sind die Vorteile der Verwendung von Aspose.PDF?**
-   - Es bietet robuste PDF-Bearbeitungsfunktionen mit Schwerpunkt auf Zugänglichkeit und Benutzerfreundlichkeit.
-5. **Wie behebe ich Probleme mit Aspose.PDF in Java?**
-   - Nutzen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) für Support und Tipps zur Fehlerbehebung.
+
+**Was ist ein getaggtes PDF?**  
+Eine mit Tags versehene PDF-Datei enthält strukturierte Informationen, die die Zugänglichkeit für Bildschirmleseprogramme verbessern.
+
+**Wie erhalte ich eine temporäre Aspose.PDF-Lizenz?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz zu beantragen.
+
+**Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose.PDF ist für .NET und C++ verfügbar. Weitere Informationen finden Sie in der Dokumentation.
+
+**Was sind die Vorteile der Verwendung von Aspose.PDF?**  
+Es bietet robuste PDF-Bearbeitungsfunktionen mit Schwerpunkt auf Zugänglichkeit und Benutzerfreundlichkeit.
+
+**Wie behebe ich Probleme mit Aspose.PDF in Java?**  
+Nutzen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) für Support und Tipps zur Fehlerbehebung.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/java/)

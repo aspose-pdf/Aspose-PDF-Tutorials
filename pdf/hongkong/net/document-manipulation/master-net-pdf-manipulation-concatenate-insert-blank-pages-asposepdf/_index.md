@@ -145,20 +145,20 @@ pdfEditor.Concatenate(inputFile1, inputFile2, blankPagePath, outputPath);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF .NET？**
-   - 一個綜合庫，使開發人員能夠使用 C# 或 VB.NET 建立、修改、轉換和列印 PDF 文件。
+**什麼是 Aspose.PDF .NET？**  
+一個綜合庫，使開發人員能夠使用 C# 或 VB.NET 建立、修改、轉換和列印 PDF 文件。
 
-2. **如何使用 Aspose.PDF 處理大型 PDF 檔案？**
-   - 使用記憶體高效的技術，例如分塊處理和利用非同步方法。
+**如何使用 Aspose.PDF 處理大型 PDF 檔案？**  
+使用記憶體高效的技術，例如分塊處理和利用非同步方法。
 
-3. **我可以在沒有許可證的情況下將 Aspose.PDF 用於商業用途嗎？**
-   - 可以免費試用，但如果用於商業用途，則需要購買或獲得臨時許可證。
+**我可以在沒有許可證的情況下將 Aspose.PDF 用於商業用途嗎？**  
+可以免費試用，但如果用於商業用途，則需要購買或獲得臨時許可證。
 
-4. **合併 PDF 時可以插入多個空白頁嗎？**
-   - 是，請指定多頁空白文檔的路徑或調用 `Concatenate` 方法依序使用不同的空白檔案。
+**合併 PDF 時可以插入多個空白頁嗎？**  
+是，請指定多頁空白文檔的路徑或調用 `Concatenate` 方法依序使用不同的空白檔案。
 
-5. **有哪些 Aspose.PDF for .NET 的替代方案？**
-   - iTextSharp 和 PdfSharp 等函式庫提供類似的功能，但在功能和授權條款上可能有所不同。
+**有哪些 Aspose.PDF for .NET 的替代方案？**  
+iTextSharp 和 PdfSharp 等函式庫提供類似的功能，但在功能和授權條款上可能有所不同。
 
 ## 資源
 

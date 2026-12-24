@@ -152,20 +152,20 @@ Fedezze fel az Aspose.PDF további funkcióit, például a különböző típus�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy hatékony könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
-   
-2. **Hogyan kezeljem a licencelést az Aspose.PDF fájllal?**
-   - Kezdje ingyenes próbaverzióval, vagy kérjen ideiglenes licencet a teljes funkciók kipróbálásához a vásárlás előtt.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy hatékony könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
 
-3. **Hozzáadhatok más típusú megjegyzéseket is a szabad szövegen kívül?**
-   - Igen, az Aspose.PDF különféle annotációtípusokat támogat, például bélyegzőket, kiemeléseket és aláhúzásokat.
+**Hogyan kezeljem a licencelést az Aspose.PDF fájllal?**  
+Kezdje ingyenes próbaverzióval, vagy kérjen ideiglenes licencet a teljes funkciók kipróbálásához a vásárlás előtt.
 
-4. **Van támogatás a többoldalas PDF fájlokhoz?**
-   - Természetesen! Ugyanazokkal a módszerekkel jegyzetelhetsz bármelyik oldalt egy többoldalas dokumentumban.
+**Hozzáadhatok más típusú megjegyzéseket is a szabad szövegen kívül?**  
+Igen, az Aspose.PDF különféle annotációtípusokat támogat, például bélyegzőket, kiemeléseket és aláhúzásokat.
 
-5. **Milyen gyakori problémák merülnek fel a megjegyzések hozzáadásakor?**
-   - Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, és ellenőrizze, hogy a bemeneti PDF nem írásvédett vagy sérült-e.
+**Van támogatás a többoldalas PDF fájlokhoz?**  
+Természetesen! Ugyanazokkal a módszerekkel jegyzetelhetsz bármelyik oldalt egy többoldalas dokumentumban.
+
+**Milyen gyakori problémák merülnek fel a megjegyzések hozzáadásakor?**  
+Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, és ellenőrizze, hogy a bemeneti PDF nem írásvédett vagy sérült-e.
 
 ## Erőforrás
 

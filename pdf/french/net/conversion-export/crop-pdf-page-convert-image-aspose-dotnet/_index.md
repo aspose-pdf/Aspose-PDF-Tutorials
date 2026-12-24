@@ -143,20 +143,21 @@ Vous avez appris à recadrer une zone d'une page PDF et à la convertir en image
 **Appel à l'action :** Essayez de mettre en œuvre ces techniques dans vos projets pour rationaliser vos processus de gestion de documents !
 
 ## Section FAQ
-1. **Quels sont les avantages de l’utilisation d’Aspose.PDF pour .NET ?**
-   - Il offre des capacités robustes de manipulation de PDF, notamment la conversion, l'édition et le rendu.
 
-2. **Comment puis-je gérer efficacement des documents plus volumineux avec Aspose.PDF ?**
-   - Envisagez un traitement par blocs ou par lots pour gérer efficacement l’utilisation de la mémoire.
+**Quels sont les avantages de l’utilisation d’Aspose.PDF pour .NET ?**  
+Il offre des capacités robustes de manipulation de PDF, notamment la conversion, l'édition et le rendu.
 
-3. **Puis-je ajuster la résolution des images générées à partir d'un PDF ?**
-   - Oui, utilisez le `Resolution` classe pour spécifier les paramètres de qualité d'image souhaités.
+**Comment puis-je gérer efficacement des documents plus volumineux avec Aspose.PDF ?**  
+Envisagez un traitement par blocs ou par lots pour gérer efficacement l’utilisation de la mémoire.
 
-4. **Quelle est la meilleure pratique pour gérer les licences avec Aspose.PDF ?**
-   - Configurez et validez votre licence au début du chemin d'exécution de votre application.
+**Puis-je ajuster la résolution des images générées à partir d'un PDF ?**  
+Oui, utilisez le `Resolution` classe pour spécifier les paramètres de qualité d'image souhaités.
 
-5. **Comment résoudre les problèmes lors de la conversion de fichiers PDF en images ?**
-   - Vérifiez les journaux d'erreurs, assurez-vous que les chemins d'accès aux fichiers sont corrects et vérifiez que toutes les ressources sont gérées de manière appropriée (par exemple, les flux fermés).
+**Quelle est la meilleure pratique pour gérer les licences avec Aspose.PDF ?**  
+Configurez et validez votre licence au début du chemin d'exécution de votre application.
+
+**Comment résoudre les problèmes lors de la conversion de fichiers PDF en images ?**  
+Vérifiez les journaux d'erreurs, assurez-vous que les chemins d'accès aux fichiers sont corrects et vérifiez que toutes les ressources sont gérées de manière appropriée (par exemple, les flux fermés).
 
 ## Ressources
 Pour une exploration et un soutien plus approfondis :

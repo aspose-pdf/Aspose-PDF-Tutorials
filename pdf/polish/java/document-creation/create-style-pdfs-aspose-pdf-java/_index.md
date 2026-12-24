@@ -138,16 +138,21 @@ Tworzenie i stylizowanie plików PDF za pomocą Aspose.PDF dla Java to potężny
 Zachęcamy do stosowania tych technik w swoich projektach!
 
 ## Sekcja FAQ
-1. **Jaka jest różnica między licencją tymczasową a licencją zakupioną?**
-   - Tymczasowa licencja zapewnia pełną funkcjonalność bez ograniczeń w celach ewaluacyjnych, natomiast zakupiona licencja umożliwia użytkowanie produkcyjne.
-2. **Czy mogę dodawać obrazy do pliku PDF za pomocą Aspose.PDF dla Java?**
-   - Tak, Aspose.PDF obsługuje dodawanie obrazów za pośrednictwem `Image` klasa.
-3. **Jak wydajnie obsługiwać duże dokumenty za pomocą Aspose.PDF?**
-   - Zoptymalizuj wykorzystanie pamięci, ładując tylko niezbędne części i wykorzystując efektywne praktyki przetwarzania danych.
-4. **Czy można połączyć kilka plików PDF w jeden za pomocą Aspose.PDF?**
-   - Oczywiście, możesz użyć `PdfFileEditor` Klasa służąca do scalania dokumentów.
-5. **Czy mogę dostosować style tekstu w dokumencie PDF?**
-   - Tak, zastosuj różne opcje stylizacji tekstu za pomocą `TextFragment` I `TextState` zajęcia.
+
+**Jaka jest różnica między licencją tymczasową a licencją zakupioną?**  
+Tymczasowa licencja zapewnia pełną funkcjonalność bez ograniczeń w celach ewaluacyjnych, natomiast zakupiona licencja umożliwia użytkowanie produkcyjne.
+
+**Czy mogę dodawać obrazy do pliku PDF za pomocą Aspose.PDF dla Java?**  
+Tak, Aspose.PDF obsługuje dodawanie obrazów za pośrednictwem `Image` klasa.
+
+**Jak wydajnie obsługiwać duże dokumenty za pomocą Aspose.PDF?**  
+Zoptymalizuj wykorzystanie pamięci, ładując tylko niezbędne części i wykorzystując efektywne praktyki przetwarzania danych.
+
+**Czy można połączyć kilka plików PDF w jeden za pomocą Aspose.PDF?**  
+Oczywiście, możesz użyć `PdfFileEditor` Klasa służąca do scalania dokumentów.
+
+**Czy mogę dostosować style tekstu w dokumencie PDF?**  
+Tak, zastosuj różne opcje stylizacji tekstu za pomocą `TextFragment` I `TextState` zajęcia.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

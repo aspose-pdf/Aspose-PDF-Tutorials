@@ -128,16 +128,20 @@ Siap untuk mencobanya? Terapkan langkah-langkah ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana jika saya lupa kata sandi pemiliknya?**
-   - Memulihkan kata sandi pemilik yang terlupakan biasanya memerlukan akses ke dokumen asli atau menggunakan alat pemulihan pihak ketiga.
-2. **Bisakah Aspose.PDF menangani PDF yang terenkripsi?**
-   - Ya, ia dapat membuka dan mengubah PDF yang terenkripsi asalkan Anda memiliki kata sandi yang diperlukan.
-3. **Apakah metode ini cocok untuk pemrosesan dokumen massal?**
-   - Tentu saja! Pertimbangkan untuk mengintegrasikan kode ini ke dalam proses batch untuk beberapa file.
-4. **Bagaimana Aspose.PDF dibandingkan dengan pustaka PDF lain di .NET?**
-   - Aspose.PDF menawarkan fitur yang luas dan dukungan yang kuat, menjadikannya pilihan yang disukai untuk aplikasi tingkat perusahaan.
-5. **Bisakah saya menggunakan Aspose.PDF pada platform non-.NET?**
-   - Meskipun tutorial ini berfokus pada .NET, Aspose juga menyediakan SDK untuk Java, C++, dan bahasa lainnya.
+**Bagaimana jika saya lupa kata sandi pemiliknya?**  
+Memulihkan kata sandi pemilik yang terlupakan biasanya memerlukan akses ke dokumen asli atau menggunakan alat pemulihan pihak ketiga.
+
+**Bisakah Aspose.PDF menangani PDF yang terenkripsi?**  
+Ya, ia dapat membuka dan mengubah PDF yang terenkripsi asalkan Anda memiliki kata sandi yang diperlukan.
+
+**Apakah metode ini cocok untuk pemrosesan dokumen massal?**  
+Tentu saja! Pertimbangkan untuk mengintegrasikan kode ini ke dalam proses batch untuk beberapa file.
+
+**Bagaimana Aspose.PDF dibandingkan dengan pustaka PDF lain di .NET?**  
+Aspose.PDF menawarkan fitur yang luas dan dukungan yang kuat, menjadikannya pilihan yang disukai untuk aplikasi tingkat perusahaan.
+
+**Bisakah saya menggunakan Aspose.PDF pada platform non-.NET?**  
+Meskipun tutorial ini berfokus pada .NET, Aspose juga menyediakan SDK untuk Java, C++, dan bahasa lainnya.
 
 ## Sumber daya
 

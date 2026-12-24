@@ -145,16 +145,21 @@ Opanowałeś już konwersję danych XML do plików PDF z dynamicznymi obrazami p
 Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te techniki w swoich projektach i uwolnij nowy potencjał dzięki plikom PDF!
 
 ## Sekcja FAQ
-1. **Jaki jest główny przypadek użycia konwersji XML do PDF za pomocą Aspose.PDF?**
-   - Automatyzacja generowania dokumentów, w których konieczne jest profesjonalne przedstawienie ustrukturyzowanych danych.
-2. **Jak radzić sobie z dużymi zbiorami danych podczas konwersji do formatu PDF?**
-   - Przetwarzaj w partiach i upewnij się, że Twój system ma wystarczające zasoby pamięci.
-3. **Czy mogę dynamicznie osadzić wiele obrazów w jednym pliku PDF?**
-   - Tak, poprzez przypisanie ścieżek do różnych elementów obrazu w obrębie struktury XML.
-4. **Jakie są opcje licencjonowania dla Aspose.PDF?**
-   - Bezpłatna wersja próbna, licencja tymczasowa lub pełny zakup do użytku komercyjnego.
-5. **Gdzie mogę znaleźć więcej materiałów i dokumentacji na temat Aspose.PDF?**
-   - Odwiedź oficjalną stronę [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/) i sekcja pobierania.
+
+**Jaki jest główny przypadek użycia konwersji XML do PDF za pomocą Aspose.PDF?**  
+Automatyzacja generowania dokumentów, w których konieczne jest profesjonalne przedstawienie ustrukturyzowanych danych.
+
+**Jak radzić sobie z dużymi zbiorami danych podczas konwersji do formatu PDF?**  
+Przetwarzaj w partiach i upewnij się, że Twój system ma wystarczające zasoby pamięci.
+
+**Czy mogę dynamicznie osadzić wiele obrazów w jednym pliku PDF?**  
+Tak, poprzez przypisanie ścieżek do różnych elementów obrazu w obrębie struktury XML.
+
+**Jakie są opcje licencjonowania dla Aspose.PDF?**  
+Bezpłatna wersja próbna, licencja tymczasowa lub pełny zakup do użytku komercyjnego.
+
+**Gdzie mogę znaleźć więcej materiałów i dokumentacji na temat Aspose.PDF?**  
+Odwiedź oficjalną stronę [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/) i sekcja pobierania.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF .NET Dokumentacja](https://reference.aspose.com/pdf/net/)

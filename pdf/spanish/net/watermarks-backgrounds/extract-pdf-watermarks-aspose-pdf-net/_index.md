@@ -130,16 +130,20 @@ Explore más capacidades de Aspose.PDF experimentando con otras funciones como a
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**
-   - Instale el paquete a través de NuGet e inicialícelo en su proyecto como se muestra arriba.
-2. **¿Puede Aspose.PDF manejar archivos PDF grandes de manera eficiente?**
-   - Sí, con una gestión adecuada de la memoria y técnicas de procesamiento por lotes, se pueden gestionar documentos grandes de forma eficaz.
-3. **¿Existe soporte para extraer marcas de agua de imágenes específicamente?**
-   - Sí, puedes identificar artefactos de imagen por su subtipo durante el proceso de extracción.
-4. **¿Cuáles son algunos problemas comunes al configurar Aspose.PDF?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y configuraciones de licencia faltantes; asegúrese de que su entorno esté configurado correctamente.
-5. **¿Puedo extraer marcas de agua de varios archivos PDF a la vez?**
-   - Por supuesto, utilice los métodos de procesamiento por lotes proporcionados por Aspose.PDF para manejar varios archivos simultáneamente.
+**¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**  
+Instale el paquete a través de NuGet e inicialícelo en su proyecto como se muestra arriba.
+
+**¿Puede Aspose.PDF manejar archivos PDF grandes de manera eficiente?**  
+Sí, con una gestión adecuada de la memoria y técnicas de procesamiento por lotes, se pueden gestionar documentos grandes de forma eficaz.
+
+**¿Existe soporte para extraer marcas de agua de imágenes específicamente?**  
+Sí, puedes identificar artefactos de imagen por su subtipo durante el proceso de extracción.
+
+**¿Cuáles son algunos problemas comunes al configurar Aspose.PDF?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y configuraciones de licencia faltantes; asegúrese de que su entorno esté configurado correctamente.
+
+**¿Puedo extraer marcas de agua de varios archivos PDF a la vez?**  
+Por supuesto, utilice los métodos de procesamiento por lotes proporcionados por Aspose.PDF para manejar varios archivos simultáneamente.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -130,16 +130,20 @@ Khám phá thêm các khả năng của Aspose.PDF bằng cách thử nghiệm c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**
-   - Cài đặt gói thông qua NuGet và khởi tạo nó trong dự án của bạn như hiển thị ở trên.
-2. **Aspose.PDF có thể xử lý các tệp PDF lớn một cách hiệu quả không?**
-   - Có, với khả năng quản lý bộ nhớ và kỹ thuật xử lý hàng loạt phù hợp, nó có thể quản lý các tài liệu lớn một cách hiệu quả.
-3. **Có hỗ trợ trích xuất hình mờ hình ảnh cụ thể không?**
-   - Có, bạn có thể xác định hiện tượng nhiễu hình ảnh theo từng loại trong quá trình trích xuất.
-4. **Một số vấn đề thường gặp khi thiết lập Aspose.PDF là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và thiếu thiết lập giấy phép; hãy đảm bảo môi trường của bạn được cấu hình đúng.
-5. **Tôi có thể trích xuất hình mờ từ nhiều tệp PDF cùng lúc không?**
-   - Chắc chắn rồi, hãy sử dụng phương pháp xử lý hàng loạt do Aspose.PDF cung cấp để xử lý nhiều tệp cùng lúc.
+**Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**  
+Cài đặt gói thông qua NuGet và khởi tạo nó trong dự án của bạn như hiển thị ở trên.
+
+**Aspose.PDF có thể xử lý các tệp PDF lớn một cách hiệu quả không?**  
+Có, với khả năng quản lý bộ nhớ và kỹ thuật xử lý hàng loạt phù hợp, nó có thể quản lý các tài liệu lớn một cách hiệu quả.
+
+**Có hỗ trợ trích xuất hình mờ hình ảnh cụ thể không?**  
+Có, bạn có thể xác định hiện tượng nhiễu hình ảnh theo từng loại trong quá trình trích xuất.
+
+**Một số vấn đề thường gặp khi thiết lập Aspose.PDF là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và thiếu thiết lập giấy phép; hãy đảm bảo môi trường của bạn được cấu hình đúng.
+
+**Tôi có thể trích xuất hình mờ từ nhiều tệp PDF cùng lúc không?**  
+Chắc chắn rồi, hãy sử dụng phương pháp xử lý hàng loạt do Aspose.PDF cung cấp để xử lý nhiều tệp cùng lúc.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -146,16 +146,20 @@ Anda kini telah menguasai cara memuat, memodifikasi, dan menyimpan formulir PDF 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani PDF besar dengan Aspose.PDF?**
-   - Gunakan metode yang menghemat memori seperti streaming jika memungkinkan, dan pastikan untuk segera menutup dokumen.
-2. **Bisakah saya mengubah bidang formulir non-teks menggunakan Aspose.PDF?**
-   - Ya, mendukung berbagai jenis bidang termasuk kotak centang dan tombol radio.
-3. **Apakah ada cara untuk menambahkan kolom formulir baru ke PDF yang sudah ada?**
-   - Tentu saja! Anda dapat membuat dan menambahkan kolom baru sesuai kebutuhan.
-4. **Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**
-   - Hubungi dukungan Aspose untuk bantuan atau tingkatkan lisensi Anda sebelum kedaluwarsa.
-5. **Bagaimana cara memecahkan masalah kesalahan saat memuat dokumen?**
-   - Pastikan jalur berkas sudah benar, dan periksa apakah format PDF didukung oleh Aspose.PDF.
+**Bagaimana cara menangani PDF besar dengan Aspose.PDF?**  
+Gunakan metode yang menghemat memori seperti streaming jika memungkinkan, dan pastikan untuk segera menutup dokumen.
+
+**Bisakah saya mengubah bidang formulir non-teks menggunakan Aspose.PDF?**  
+Ya, mendukung berbagai jenis bidang termasuk kotak centang dan tombol radio.
+
+**Apakah ada cara untuk menambahkan kolom formulir baru ke PDF yang sudah ada?**  
+Tentu saja! Anda dapat membuat dan menambahkan kolom baru sesuai kebutuhan.
+
+**Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**  
+Hubungi dukungan Aspose untuk bantuan atau tingkatkan lisensi Anda sebelum kedaluwarsa.
+
+**Bagaimana cara memecahkan masalah kesalahan saat memuat dokumen?**  
+Pastikan jalur berkas sudah benar, dan periksa apakah format PDF didukung oleh Aspose.PDF.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)

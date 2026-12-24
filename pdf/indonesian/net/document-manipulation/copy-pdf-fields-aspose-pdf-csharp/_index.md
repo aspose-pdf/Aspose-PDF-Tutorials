@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Dengan mengikuti panduan ini, Anda dapat mengotomatiskan penyalinan bidang dalam dokumen PDF menggunakan Aspose.PDF dan C#. Ini menghemat waktu sekaligus memastikan keakuratan dan konsistensi di seluruh tugas pemrosesan dokumen. Jelajahi lebih banyak fitur Aspose.PDF seperti ekstraksi teks atau penandatanganan digital untuk lebih meningkatkan kemampuan Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan NuGet Package Manager: Cari "Aspose.PDF" dan klik Instal.
-2. **Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh agar fungsionalitasnya lengkap.
-3. **Apa yang terjadi jika bidang yang akan disalin tidak ada?**
-   - Operasi akan gagal; pastikan nama bidang sudah benar sebelum menyalin.
-4. **Dapatkah saya menyalin bidang antar PDF yang berbeda?**
-   - Ya, dengan membuka dokumen sumber dan target dengan `FormEditor`.
-5. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Proses halaman secara bertahap dan gunakan teknik manajemen memori seperti membuang aliran setelah digunakan.
+
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan NuGet Package Manager: Cari "Aspose.PDF" dan klik Instal.
+
+**Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh agar fungsionalitasnya lengkap.
+
+**Apa yang terjadi jika bidang yang akan disalin tidak ada?**  
+Operasi akan gagal; pastikan nama bidang sudah benar sebelum menyalin.
+
+**Dapatkah saya menyalin bidang antar PDF yang berbeda?**  
+Ya, dengan membuka dokumen sumber dan target dengan `FormEditor`.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Proses halaman secara bertahap dan gunakan teknik manajemen memori seperti membuang aliran setelah digunakan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -172,20 +172,20 @@ Du har nu lärt dig hur du skapar radanteckningar med Aspose.PDF för .NET. Geno
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd någon av pakethanterarna enligt beskrivningen i installationsavsnittet.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd någon av pakethanterarna enligt beskrivningen i installationsavsnittet.
 
-2. **Kan jag anpassa linjefärger och stilar?**
-   - Ja, fastigheter som `LineColor` och `Dash` tillåta fullständig anpassning.
+**Kan jag anpassa linjefärger och stilar?**  
+Ja, fastigheter som `LineColor` och `Dash` tillåta fullständig anpassning.
 
-3. **Vilka är några användningsområden för annoteringar?**
-   - Annoteringar kan användas för att markera text, rita linjer eller lägga till kommentarer i PDF-filer.
+**Vilka är några användningsområden för annoteringar?**  
+Annoteringar kan användas för att markera text, rita linjer eller lägga till kommentarer i PDF-filer.
 
-4. **Hur hanterar jag licensiering för Aspose.PDF?**
-   - Skaffa en tillfällig eller fullständig licens från [Aspose webbplats](https://purchase.aspose.com/buy).
+**Hur hanterar jag licensiering för Aspose.PDF?**  
+Skaffa en tillfällig eller fullständig licens från [Aspose webbplats](https://purchase.aspose.com/buy).
 
-5. **Vad händer om mina anteckningar inte visas korrekt?**
-   - Se till att dina koordinater och egenskaper är korrekt inställda; kontrollera om det finns några undantag i konsolen.
+**Vad händer om mina anteckningar inte visas korrekt?**  
+Se till att dina koordinater och egenskaper är korrekt inställda; kontrollera om det finns några undantag i konsolen.
 
 ## Resurser
 

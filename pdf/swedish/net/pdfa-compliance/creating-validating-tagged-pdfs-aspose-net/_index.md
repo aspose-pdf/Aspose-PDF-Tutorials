@@ -153,16 +153,21 @@ Du har lärt dig hur du skapar och validerar taggade PDF-dokument med Aspose.PDF
 Utforska avancerade funktioner i Aspose.PDF eller integrera dessa funktioner i större applikationer.
 
 ## FAQ-sektion
-1. **Vad är en taggad PDF?**
-   - En taggad PDF-fil innehåller metadata som beskriver strukturen och elementen, vilket underlättar tillgänglighetsverktyg som skärmläsare.
-2. **Hur säkerställer jag att mina PDF-filer är tillgängliga?**
-   - Använd Aspose.PDF för att skapa strukturerade dokument med taggar och validera dem för efterlevnad med PDF/UA-standarder.
-3. **Kan Aspose.PDF hantera stora dokument effektivt?**
-   - Ja, men tänk alltid på minneshantering när du bearbetar stora filer.
-4. **Vad händer om mitt dokument inte är kompatibelt efter validering?**
-   - Granska loggfilen som genererades under valideringen för att identifiera element som inte uppfyller kraven och justera dokumentet därefter.
-5. **Finns det stöd för andra språk än engelska i Aspose.PDF?**
-   - Ja, ange olika språkattribut med hjälp av `SetLanguage` metod som stöder internationella tillgänglighetsstandarder.
+
+**Vad är en taggad PDF?**  
+En taggad PDF-fil innehåller metadata som beskriver strukturen och elementen, vilket underlättar tillgänglighetsverktyg som skärmläsare.
+
+**Hur säkerställer jag att mina PDF-filer är tillgängliga?**  
+Använd Aspose.PDF för att skapa strukturerade dokument med taggar och validera dem för efterlevnad med PDF/UA-standarder.
+
+**Kan Aspose.PDF hantera stora dokument effektivt?**  
+Ja, men tänk alltid på minneshantering när du bearbetar stora filer.
+
+**Vad händer om mitt dokument inte är kompatibelt efter validering?**  
+Granska loggfilen som genererades under valideringen för att identifiera element som inte uppfyller kraven och justera dokumentet därefter.
+
+**Finns det stöd för andra språk än engelska i Aspose.PDF?**  
+Ja, ange olika språkattribut med hjälp av `SetLanguage` metod som stöder internationella tillgänglighetsstandarder.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

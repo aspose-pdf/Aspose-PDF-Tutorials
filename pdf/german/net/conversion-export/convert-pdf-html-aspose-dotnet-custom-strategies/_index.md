@@ -212,13 +212,18 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET und benutzerdefinierten 
 Bereit für den nächsten Schritt? Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.PDF für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zur PDF-Bearbeitung, einschließlich Konvertierung und Bearbeitung.
-2. **Kann ich große PDFs effizient konvertieren?**
-   - Ja, durch Optimierung der Speicherverwaltung und Verarbeitungsstrategien.
-3. **Gibt es Einschränkungen bei der Verwendung benutzerdefinierter Sparstrategien?**
-   - Benutzerdefinierte Strategien bieten große Flexibilität, erfordern jedoch eine sorgfältige Umsetzung, um die gewünschten Ergebnisse zu erzielen.
-4. **Wie kann ich häufige Probleme während der Konvertierung beheben?**
-   - Tipps zur Fehlerbehebung finden Sie in der Aspose.PDF-Dokumentation und Support in den Community-Foren.
-5. **Gibt es eine Möglichkeit, eine Vorschau des konvertierten HTML-Codes anzuzeigen, bevor dieser gespeichert wird?**
-   - Eine direkte Vorschau ist zwar nicht verfügbar, Sie können jedoch Zwischenergebnisse speichern und zur Validierung in einem Webbrowser anzeigen.
+
+**Wofür wird Aspose.PDF für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zur PDF-Bearbeitung, einschließlich Konvertierung und Bearbeitung.
+
+**Kann ich große PDFs effizient konvertieren?**  
+Ja, durch Optimierung der Speicherverwaltung und Verarbeitungsstrategien.
+
+**Gibt es Einschränkungen bei der Verwendung benutzerdefinierter Sparstrategien?**  
+Benutzerdefinierte Strategien bieten große Flexibilität, erfordern jedoch eine sorgfältige Umsetzung, um die gewünschten Ergebnisse zu erzielen.
+
+**Wie kann ich häufige Probleme während der Konvertierung beheben?**  
+Tipps zur Fehlerbehebung finden Sie in der Aspose.PDF-Dokumentation und Support in den Community-Foren.
+
+**Gibt es eine Möglichkeit, eine Vorschau des konvertierten HTML-Codes anzuzeigen, bevor dieser gespeichert wird?**  
+Eine direkte Vorschau ist zwar nicht verfügbar, Sie können jedoch Zwischenergebnisse speichern und zur Validierung in einem Webbrowser anzeigen.

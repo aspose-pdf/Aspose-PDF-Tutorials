@@ -141,20 +141,21 @@ Sekarang, Anda seharusnya dapat membuat PDF berlapis-lapis dengan mudah mengguna
 Siap untuk menyelami lebih dalam? Mulailah bereksperimen hari ini!
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara mengubah gaya font di PDF saya?**
-   - Menggunakan `TextState.FontStyle` dalam suatu `TextFragment`.
 
-2. **Bagaimana jika gambar saya tidak ditampilkan dengan benar?**
-   - Pastikan jalur gambar benar dan dapat diakses.
+**Bagaimana cara mengubah gaya font di PDF saya?**  
+Menggunakan `TextState.FontStyle` dalam suatu `TextFragment`.
 
-3. **Bisakah Aspose.PDF digunakan untuk pemrosesan dokumen batch?**
-   - Ya, ini mendukung penanganan banyak berkas secara efisien.
+**Bagaimana jika gambar saya tidak ditampilkan dengan benar?**  
+Pastikan jalur gambar benar dan dapat diakses.
 
-4. **Bagaimana cara menangani masalah lisensi dengan Aspose.PDF?**
-   - Mengacu kepada [Aspose Pembelian](https://purchase.aspose.com/buy) halaman untuk rincian lisensi.
+**Bisakah Aspose.PDF digunakan untuk pemrosesan dokumen batch?**  
+Ya, ini mendukung penanganan banyak berkas secara efisien.
 
-5. **Apa saja langkah pemecahan masalah umum jika PDF saya tidak dapat disimpan?**
-   - Periksa jalur berkas, izin, dan pastikan inisialisasi objek Dokumen yang tepat.
+**Bagaimana cara menangani masalah lisensi dengan Aspose.PDF?**  
+Mengacu kepada [Aspose Pembelian](https://purchase.aspose.com/buy) halaman untuk rincian lisensi.
+
+**Apa saja langkah pemecahan masalah umum jika PDF saya tidak dapat disimpan?**  
+Periksa jalur berkas, izin, dan pastikan inisialisasi objek Dokumen yang tepat.
 
 ## Sumber daya
 - **Dokumentasi**: Panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/)

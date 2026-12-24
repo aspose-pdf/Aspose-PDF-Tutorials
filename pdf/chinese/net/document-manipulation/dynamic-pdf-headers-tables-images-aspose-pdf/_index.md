@@ -134,16 +134,21 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/TableInHeaderFooterSection_out.pdf");
 如需进一步探索，请尝试不同的标题元素，或将这些技术集成到更大的应用程序中。如有任何疑问或需要帮助，请随时通过 [Aspose 的支持论坛](https://forum。aspose.com/c/pdf/10).
 
 ## 常见问题解答部分
-1. **如何在表头中添加更多行？**
-   - 只需使用 `tab1.Rows.Add()` 并根据需要配置每一行。
-2. **我可以更改页眉中文本的字体大小吗？**
-   - 是的，修改 `Font` 财产 `DefaultCellTextState`。
-3. **如果我的图像显示不正确怎么办？**
-   - 确保路径正确并检查文件格式是否受 Aspose.PDF 支持。
-4. **如何处理标题表中的多列？**
-   - 使用以下方式定义适当的列宽 `tab1.ColumnWidths` 并使用 `ColSpan`。
-5. **该方法可以应用于现有的PDF文档吗？**
-   - 是的，您可以使用以下方式加载现有文档 `Aspose.Pdf.Document()` 并修改其标题。
+
+**如何在表头中添加更多行？**  
+只需使用 `tab1.Rows.Add()` 并根据需要配置每一行。
+
+**我可以更改页眉中文本的字体大小吗？**  
+是的，修改 `Font` 财产 `DefaultCellTextState`。
+
+**如果我的图像显示不正确怎么办？**  
+确保路径正确并检查文件格式是否受 Aspose.PDF 支持。
+
+**如何处理标题表中的多列？**  
+使用以下方式定义适当的列宽 `tab1.ColumnWidths` 并使用 `ColSpan`。
+
+**该方法可以应用于现有的PDF文档吗？**  
+是的，您可以使用以下方式加载现有文档 `Aspose.Pdf.Document()` 并修改其标题。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

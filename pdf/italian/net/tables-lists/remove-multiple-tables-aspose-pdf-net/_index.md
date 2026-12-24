@@ -148,20 +148,21 @@ In questo tutorial, hai imparato come rimuovere in modo efficiente più tabelle 
 Pronti a fare il passo successivo? Esplorate le altre funzionalità di Aspose.PDF, come l'aggiunta o la modifica di contenuti, per migliorare ulteriormente le vostre applicazioni.
 
 ## Sezione FAQ
-1. **Come posso ottenere una licenza di prova gratuita per Aspose.PDF?**
-   - Visita [Pagina di rilascio di Aspose](https://releases.aspose.com/pdf/net/) per scaricare e attivare la versione di prova gratuita.
 
-2. **Posso rimuovere le tabelle da tutte le pagine in una volta sola?**
-   - Sì, itera su ogni pagina utilizzando `pdfDocument.Pages` e applicare la stessa logica per la rimozione delle tabelle.
+**Come posso ottenere una licenza di prova gratuita per Aspose.PDF?**  
+Visita [Pagina di rilascio di Aspose](https://releases.aspose.com/pdf/net/) per scaricare e attivare la versione di prova gratuita.
 
-3. **Cosa devo fare se i miei file PDF sono troppo grandi?**
-   - Si consiglia di ottimizzare il flusso di lavoro elaborando sezioni più piccole del documento alla volta per risparmiare risorse.
+**Posso rimuovere le tabelle da tutte le pagine in una volta sola?**  
+Sì, itera su ogni pagina utilizzando `pdfDocument.Pages` e applicare la stessa logica per la rimozione delle tabelle.
 
-4. **Aspose.PDF è compatibile con .NET Core?**
-   - Sì, Aspose.PDF supporta sia le applicazioni .NET Framework che .NET Core.
+**Cosa devo fare se i miei file PDF sono troppo grandi?**  
+Si consiglia di ottimizzare il flusso di lavoro elaborando sezioni più piccole del documento alla volta per risparmiare risorse.
 
-5. **Dove posso trovare esempi più avanzati?**
-   - Esplorare [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per guide dettagliate ed esempi di codice.
+**Aspose.PDF è compatibile con .NET Core?**  
+Sì, Aspose.PDF supporta sia le applicazioni .NET Framework che .NET Core.
+
+**Dove posso trovare esempi più avanzati?**  
+Esplorare [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per guide dettagliate ed esempi di codice.
 
 ## Risorse
 - **Documentazione**: Scopri di più sulle funzionalità di Aspose.PDF su [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/net/).

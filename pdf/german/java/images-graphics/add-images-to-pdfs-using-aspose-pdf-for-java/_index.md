@@ -196,14 +196,14 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.PDF für Java Bilder zu bes
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für Java?**
-   - Eine leistungsstarke Bibliothek zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in Java-Anwendungen.
+**Was ist Aspose.PDF für Java?**  
+Eine leistungsstarke Bibliothek zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in Java-Anwendungen.
 
-2. **Kann ich einer einzelnen PDF-Seite mehrere Bilder hinzufügen?**
-   - Ja, indem Sie den Bildeinfügevorgang mit unterschiedlichen Koordinaten oder auf unterschiedlichen Seiten innerhalb Ihres Dokuments wiederholen.
+**Kann ich einer einzelnen PDF-Seite mehrere Bilder hinzufügen?**  
+Ja, indem Sie den Bildeinfügevorgang mit unterschiedlichen Koordinaten oder auf unterschiedlichen Seiten innerhalb Ihres Dokuments wiederholen.
 
-3. **Welche Dateiformate können mit Aspose.PDF als Bilder in PDFs hinzugefügt werden?**
-   - Gängige Formate wie JPEG, PNG und BMP werden zum Einbetten in PDF-Dokumente unterstützt.
+**Welche Dateiformate können mit Aspose.PDF als Bilder in PDFs hinzugefügt werden?**  
+Gängige Formate wie JPEG, PNG und BMP werden zum Einbetten in PDF-Dokumente unterstützt.
 
-4. **Wie gehe ich mit Ausnahmen bei der Arbeit mit Aspose.PDF um?**
-   - Verwenden Sie Try-Catch-Blöcke, um IOExceptions oder andere Ausnahmen zu verwalten, die während Dateivorgängen auftreten können.
+**Wie gehe ich mit Ausnahmen bei der Arbeit mit Aspose.PDF um?**  
+Verwenden Sie Try-Catch-Blöcke, um IOExceptions oder andere Ausnahmen zu verwalten, die während Dateivorgängen auftreten können.

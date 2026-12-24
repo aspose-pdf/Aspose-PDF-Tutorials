@@ -202,20 +202,20 @@ Ready to put this knowledge into action? Try creating your own interactive PDFs 
 
 ## FAQ Section
 
-1. **How do I add more than three options in a radio button field?**
-   - You can add as many options as needed by creating additional `RadioButtonOptionField` instances and adding them to the parent `RadioButtonField`.
+**How do I add more than three options in a radio button field?**  
+You can add as many options as needed by creating additional `RadioButtonOptionField` instances and adding them to the parent `RadioButtonField`.
 
-2. **Can I change the appearance of radio buttons?**
-   - Yes, you can customize border colors and widths using properties like `Characteristics.Border`.
+**Can I change the appearance of radio buttons?**  
+Yes, you can customize border colors and widths using properties like `Characteristics.Border`.
 
-3. **Is Aspose.PDF free to use?**
-   - A trial version is available for evaluation purposes, but a license must be purchased for full functionality.
+**Is Aspose.PDF free to use?**  
+A trial version is available for evaluation purposes, but a license must be purchased for full functionality.
 
-4. **Can I integrate Aspose.PDF with other .NET libraries?**
-   - Absolutely! Aspose.PDF works seamlessly alongside many popular .NET libraries.
+**Can I integrate Aspose.PDF with other .NET libraries?**  
+Absolutely! Aspose.PDF works seamlessly alongside many popular .NET libraries.
 
-5. **What if my PDF form fields do not display correctly?**
-   - Check the coordinates and dimensions of your radio button fields to ensure they fit within the page boundaries.
+**What if my PDF form fields do not display correctly?**  
+Check the coordinates and dimensions of your radio button fields to ensure they fit within the page boundaries.
 
 ## Resources
 

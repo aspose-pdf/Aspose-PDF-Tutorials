@@ -125,20 +125,20 @@ Om uw vaardigheden verder te verbeteren, kunt u overwegen om andere functies van
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.PDF voor .NET gebruiken in commerciële toepassingen?**
-   - Ja, na aankoop van een licentie van [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
+**Kan ik Aspose.PDF voor .NET gebruiken in commerciële toepassingen?**  
+Ja, na aankoop van een licentie van [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
 
-2. **Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF voor .NET?**
-   - .NET Framework 4.0 of hoger; Visual Studio 2015 of nieuwer.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF voor .NET?**  
+.NET Framework 4.0 of hoger; Visual Studio 2015 of nieuwer.
 
-3. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Gebruik streaming om delen van het bestand te verwerken, waardoor het geheugengebruik wordt verminderd.
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Gebruik streaming om delen van het bestand te verwerken, waardoor het geheugengebruik wordt verminderd.
 
-4. **Is er ondersteuning voor andere talen dan C#?**
-   - Ja, Aspose.PDF ondersteunt meerdere talen, waaronder Java en Python via de bijbehorende API's.
+**Is er ondersteuning voor andere talen dan C#?**  
+Ja, Aspose.PDF ondersteunt meerdere talen, waaronder Java en Python via de bijbehorende API's.
 
-5. **Wat moet ik doen als er een fout optreedt tijdens het decoderen?**
-   - Controleer of uw wachtwoord geldig is en zorg dat de bestandsrechten correct zijn.
+**Wat moet ik doen als er een fout optreedt tijdens het decoderen?**  
+Controleer of uw wachtwoord geldig is en zorg dat de bestandsrechten correct zijn.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

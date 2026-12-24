@@ -158,16 +158,20 @@ Most már elsajátítottad az Aspose.PDF .NET beágyazott erőforrás-licencéne
 
 ## GYIK szekció
 
-1. **Mi van, ha a licencfájlomat nem ismeri fel a rendszer?**
-   - Győződjön meg arról, hogy megfelelően van beágyazva, és az elérési utak pontosak.
-2. **Használhatok próbalicencet éles környezetben?**
-   - Nem, vásároljon kereskedelmi licencet termelési felhasználásra.
-3. **Hogyan oldhatom meg a licenceléssel kapcsolatos problémákat?**
-   - Ellenőrizd a projekt névterének konzisztenciáját, és győződj meg arról, hogy az erőforrás „Beágyazott erőforrás” értékre van állítva.
-4. **Van támogatás, ha problémákba ütközöm?**
-   - Igen, látogassa meg az Aspose támogatási fórumait, vagy vegye fel a kapcsolatot az ügyfélszolgálatukkal.
-5. **Beágyazhatok több licencet egyetlen alkalmazásba?**
-   - Különböző komponensekhez különböző licencfájlokat kezelhet, de általában komponensenként egy elegendő.
+**Mi van, ha a licencfájlomat nem ismeri fel a rendszer?**  
+Győződjön meg arról, hogy megfelelően van beágyazva, és az elérési utak pontosak.
+
+**Használhatok próbalicencet éles környezetben?**  
+Nem, vásároljon kereskedelmi licencet termelési felhasználásra.
+
+**Hogyan oldhatom meg a licenceléssel kapcsolatos problémákat?**  
+Ellenőrizd a projekt névterének konzisztenciáját, és győződj meg arról, hogy az erőforrás „Beágyazott erőforrás” értékre van állítva.
+
+**Van támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg az Aspose támogatási fórumait, vagy vegye fel a kapcsolatot az ügyfélszolgálatukkal.
+
+**Beágyazhatok több licencet egyetlen alkalmazásba?**  
+Különböző komponensekhez különböző licencfájlokat kezelhet, de általában komponensenként egy elegendő.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

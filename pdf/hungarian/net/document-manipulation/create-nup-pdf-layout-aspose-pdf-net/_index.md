@@ -130,20 +130,20 @@ Az Aspose.PDF képességeinek mélyebb megértéséhez érdemes lehet további f
 
 ## GYIK szekció
 
-1. **Mi az az N-up elrendezés?**
-   - Az N-up elrendezés több oldalt rendez egyetlen, több oszlopból és sorból álló oldalra, így csökkentve a dokumentum hosszát és a nyomtatási költségeket.
-   
-2. **Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
+**Mi az az N-up elrendezés?**  
+Az N-up elrendezés több oldalt rendez egyetlen, több oszlopból és sorból álló oldalra, így csökkentve a dokumentum hosszát és a nyomtatási költségeket.
 
-3. **Lehetséges testreszabni az oszlopok és sorok számát az N-up elrendezésemben?**
-   - Természetesen! Szükség szerint testreszabhatja ezeket a paramétereket a `nUpRows` és `nUpColumns`.
+**Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
 
-4. **Hogyan kezeljem a nagyméretű PDF-fájlokat N-up elrendezés létrehozásakor?**
-   - Használjon memóriakezelési technikákat, például objektumok eltávolítását `using` utasítások a teljesítmény optimalizálása érdekében.
+**Lehetséges testreszabni az oszlopok és sorok számát az N-up elrendezésemben?**  
+Természetesen! Szükség szerint testreszabhatja ezeket a paramétereket a `nUpRows` és `nUpColumns`.
 
-5. **Hol találok további információt az Aspose.PDF funkcióiról?**
-   - Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) átfogó részletekért és példákért.
+**Hogyan kezeljem a nagyméretű PDF-fájlokat N-up elrendezés létrehozásakor?**  
+Használjon memóriakezelési technikákat, például objektumok eltávolítását `using` utasítások a teljesítmény optimalizálása érdekében.
+
+**Hol találok további információt az Aspose.PDF funkcióiról?**  
+Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) átfogó részletekért és példákért.
 
 ## Erőforrás
 

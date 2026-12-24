@@ -132,16 +132,22 @@ Az Aspose.PDF .NET PDF űrlapmezők módosítására való elsajátításával e
 
 **Következő lépések**Próbálja meg integrálni ezt a megoldást egy nagyobb alkalmazásba, vagy fedezzen fel további funkciókat, például PDF-ek egyesítését vagy biztonság növelését.
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Átfogó könyvtár PDF fájlok programozott kezeléséhez .NET környezetekben.
-2. **Használhatom az Aspose.PDF-et Linuxon vagy macOS-en?**
-   - Igen, a .NET Core kompatibilitáson keresztül, ami lehetővé teszi a platformfüggetlen fejlesztést.
-3. **Hogyan kezeljem a hibákat az űrlapmezők módosításakor?**
-   - Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez és a hibák naplózásához hibakeresés céljából.
-4. **Van-e korlátozás a módosítható űrlapmezők számára?**
-   - Nincsenek szigorú korlátok; a teljesítmény a rendszer erőforrásaitól függően változhat.
-5. **Az Aspose.PDF képes kezelni a titkosított PDF-eket?**
-   - Igen, feltéve, hogy hozzáfér a visszafejtési kulcshoz vagy jelszóhoz.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Átfogó könyvtár PDF fájlok programozott kezeléséhez .NET környezetekben.
+
+**Használhatom az Aspose.PDF-et Linuxon vagy macOS-en?**  
+Igen, a .NET Core kompatibilitáson keresztül, ami lehetővé teszi a platformfüggetlen fejlesztést.
+
+**Hogyan kezeljem a hibákat az űrlapmezők módosításakor?**  
+Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez és a hibák naplózásához hibakeresés céljából.
+
+**Van-e korlátozás a módosítható űrlapmezők számára?**  
+Nincsenek szigorú korlátok; a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Az Aspose.PDF képes kezelni a titkosított PDF-eket?**  
+Igen, feltéve, hogy hozzáfér a visszafejtési kulcshoz vagy jelszóhoz.
+
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)
 - [Aspose.PDF letöltése .NET-hez](https://releases.aspose.com/pdf/net/)

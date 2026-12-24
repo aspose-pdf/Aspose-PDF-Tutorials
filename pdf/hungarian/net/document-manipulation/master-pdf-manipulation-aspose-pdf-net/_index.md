@@ -151,13 +151,18 @@ Fedezze fel a speciális funkciókat, mint például a PDF-ek egyesítését vag
 Alkalmazza ezeket a technikákat egy valós projektben az Aspose.PDF for .NET letöltésével még ma, és tapasztalja meg a dokumentumkezelés fokozott hatékonyságát.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy könyvtár PDF fájlok létrehozásához, kezeléséhez és konvertálásához .NET alkalmazásokon belül.
-2. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon memóriahatékony módszereket, mint például `Dispose()` erőforrások felszabadítása a feldolgozás után.
-3. **Használhatók reguláris kifejezések összetett szövegmintákhoz PDF-ekben?**
-   - Igen, az Aspose.PDF támogatja a reguláris kifejezések alapú szövegcseréjét bonyolult szövegszerkezetek esetén.
-4. **Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**
-   - Kezdj egy ingyenes próbaverzióval, majd később válassz ideiglenes vagy állandó licenceket az igényeid alapján.
-5. **Hol találok további forrásokat az Aspose.PDF-ről?**
-   - Látogassa meg a [Aspose.PDF dokumentáció](https://docs.aspose.com/pdf/net/) átfogó útmutatókért és oktatóanyagokért.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy könyvtár PDF fájlok létrehozásához, kezeléséhez és konvertálásához .NET alkalmazásokon belül.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon memóriahatékony módszereket, mint például `Dispose()` erőforrások felszabadítása a feldolgozás után.
+
+**Használhatók reguláris kifejezések összetett szövegmintákhoz PDF-ekben?**  
+Igen, az Aspose.PDF támogatja a reguláris kifejezések alapú szövegcseréjét bonyolult szövegszerkezetek esetén.
+
+**Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**  
+Kezdj egy ingyenes próbaverzióval, majd később válassz ideiglenes vagy állandó licenceket az igényeid alapján.
+
+**Hol találok további forrásokat az Aspose.PDF-ről?**  
+Látogassa meg a [Aspose.PDF dokumentáció](https://docs.aspose.com/pdf/net/) átfogó útmutatókért és oktatóanyagokért.

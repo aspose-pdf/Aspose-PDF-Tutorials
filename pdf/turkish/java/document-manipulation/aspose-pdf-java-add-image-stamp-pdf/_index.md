@@ -167,20 +167,20 @@ Denemeye hazır mısınız? Bu teknikleri projelerinize uygulayın ve PDF düzen
 
 ## SSS Bölümü
 
-1. **Resim damgasının görünümünü nasıl daha fazla özelleştirebilirim?**
-   - Kenarlık stilleri, renk ayarlamaları ve hizalama ayarları gibi daha fazla yapılandırma seçeneğini keşfedin.
+**Resim damgasının görünümünü nasıl daha fazla özelleştirebilirim?**  
+Kenarlık stilleri, renk ayarlamaları ve hizalama ayarları gibi daha fazla yapılandırma seçeneğini keşfedin.
 
-2. **Bir defada birden fazla pul uygulayabilir miyim?**
-   - Evet, sayfalar arasında gezinin ve ihtiyaç duyduğunuzda her birine çeşitli damgalar ekleyin.
+**Bir defada birden fazla pul uygulayabilir miyim?**  
+Evet, sayfalar arasında gezinin ve ihtiyaç duyduğunuzda her birine çeşitli damgalar ekleyin.
 
-3. **Ya PDF dosyalarım çok büyükse?**
-   - Bunları parçalar halinde işlemeyi veya Aspose'un bellek açısından verimli yöntemlerini kullanmayı düşünün.
+**Ya PDF dosyalarım çok büyükse?**  
+Bunları parçalar halinde işlemeyi veya Aspose'un bellek açısından verimli yöntemlerini kullanmayı düşünün.
 
-4. **Kullanabileceğim resim damgası sayısında bir sınırlama var mı?**
-   - Doğal bir sınır yoktur, ancak performans belgenin boyutuna ve karmaşıklığına göre değişebilir.
+**Kullanabileceğim resim damgası sayısında bir sınırlama var mı?**  
+Doğal bir sınır yoktur, ancak performans belgenin boyutuna ve karmaşıklığına göre değişebilir.
 
-5. **Damgalama sırasında istisnalarla nasıl başa çıkabilirim?**
-   - Dosya erişim hataları veya geçersiz yollar gibi sorunları yakalamak ve çözmek için uygun istisna işlemeyi uygulayın.
+**Damgalama sırasında istisnalarla nasıl başa çıkabilirim?**  
+Dosya erişim hataları veya geçersiz yollar gibi sorunları yakalamak ve çözmek için uygun istisna işlemeyi uygulayın.
 
 ## Kaynaklar
 

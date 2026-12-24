@@ -136,16 +136,21 @@ Ebben az oktatóanyagban megtanultad, hogyan kinyerhetsz képeket egy PDF dokume
 Ha bármilyen kihívásba ütközöl vagy kérdésed van, nyugodtan keress meg a közösségi fórumokon. Jó kódolást!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy PDF fájlokat?**
-   - Használjon memóriakezelési technikákat, és fontolja meg a feladatok több szál közötti felosztását.
-2. **Ki tudom kinyerni a képeket az összes oldalról egyszerre?**
-   - Igen, a beállítással `StartPage` és `EndPage` tulajdonságok a kívánt tartomány lefedéséhez.
-3. **Milyen formátumokban lehet menteni a kivágott képeket?**
-   - Míg a példa JPEG formátumban menti az Aspose.PDF fájlt, az különféle képformátumokat támogat, például a PNG-t és a BMP-t.
-4. **Létezik az Aspose.PDF ingyenes verziója .NET-hez?**
-   - Igen, korlátozásokkal. A teljes funkcionalitás eléréséhez licencet kell vásárolnia.
-5. **Hogyan oldhatom meg a kivonási problémákat?**
-   - Ellenőrizze a hibaüzeneteket a konzolon vagy a naplókban; győződjön meg arról, hogy a PDF nem sérült, és hogy az elérési utak helyesen vannak beállítva.
+
+**Hogyan kezeljem a nagy PDF fájlokat?**  
+Használjon memóriakezelési technikákat, és fontolja meg a feladatok több szál közötti felosztását.
+
+**Ki tudom kinyerni a képeket az összes oldalról egyszerre?**  
+Igen, a beállítással `StartPage` és `EndPage` tulajdonságok a kívánt tartomány lefedéséhez.
+
+**Milyen formátumokban lehet menteni a kivágott képeket?**  
+Míg a példa JPEG formátumban menti az Aspose.PDF fájlt, az különféle képformátumokat támogat, például a PNG-t és a BMP-t.
+
+**Létezik az Aspose.PDF ingyenes verziója .NET-hez?**  
+Igen, korlátozásokkal. A teljes funkcionalitás eléréséhez licencet kell vásárolnia.
+
+**Hogyan oldhatom meg a kivonási problémákat?**  
+Ellenőrizze a hibaüzeneteket a konzolon vagy a naplókban; győződjön meg arról, hogy a PDF nem sérült, és hogy az elérési utak helyesen vannak beállítva.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

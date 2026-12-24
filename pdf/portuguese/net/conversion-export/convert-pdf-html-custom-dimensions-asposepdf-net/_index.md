@@ -175,20 +175,20 @@ Como próximo passo, explore os recursos adicionais oferecidos pelo Aspose.PDF o
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - Aspose.PDF para .NET é uma biblioteca que permite aos desenvolvedores criar, modificar e converter arquivos PDF em aplicativos .NET.
-   
-2. **Posso personalizar o estilo da borda da página ao converter PDFs em HTML?**
-   - Sim, você pode configurar diferentes estilos de borda usando `HtmlSaveOptions`.
+**O que é Aspose.PDF para .NET?**  
+Aspose.PDF para .NET é uma biblioteca que permite aos desenvolvedores criar, modificar e converter arquivos PDF em aplicativos .NET.
 
-3. **Como lidar com documentos PDF grandes durante a conversão?**
-   - Use técnicas de eficiência de memória como `MemoryStream` e processamento em lote.
+**Posso personalizar o estilo da borda da página ao converter PDFs em HTML?**  
+Sim, você pode configurar diferentes estilos de borda usando `HtmlSaveOptions`.
 
-4. **O Aspose.PDF para .NET é compatível com todas as versões do .NET?**
-   - Ele suporta tanto o .NET Framework quanto o .NET Core, mas sempre verifique os detalhes de compatibilidade mais recentes no site de documentação.
+**Como lidar com documentos PDF grandes durante a conversão?**  
+Use técnicas de eficiência de memória como `MemoryStream` e processamento em lote.
 
-5. **Onde posso obter suporte se tiver problemas?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para assistência de especialistas da comunidade e da equipe da Aspose.
+**O Aspose.PDF para .NET é compatível com todas as versões do .NET?**  
+Ele suporta tanto o .NET Framework quanto o .NET Core, mas sempre verifique os detalhes de compatibilidade mais recentes no site de documentação.
+
+**Onde posso obter suporte se tiver problemas?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para assistência de especialistas da comunidade e da equipe da Aspose.
 
 ## Recursos
 

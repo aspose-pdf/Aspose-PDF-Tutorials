@@ -167,16 +167,21 @@ Bây giờ bạn đã thành thạo cách tải PDF, lặp lại qua các trang,
 Để khám phá thêm, hãy cân nhắc thử nghiệm các tính năng khác do Aspose.PDF cung cấp như trích xuất văn bản hoặc chuyển đổi PDF. Hãy thử triển khai các kỹ thuật này trong dự án tiếp theo của bạn để xem chúng có thể hợp lý hóa quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản Java tối thiểu cần có cho Aspose.PDF là bao nhiêu?**
-   - Khuyến khích sử dụng JDK 8 trở lên.
-2. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Xử lý các trang theo từng bước và quản lý tài nguyên hiệu quả để tối ưu hóa hiệu suất.
-3. **Tôi có thể sử dụng Aspose.PDF trong dự án thương mại không?**
-   - Có, nhưng bạn phải mua giấy phép để sử dụng lâu dài.
-4. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn toàn diện và mẫu mã.
-5. **Làm thế nào để khắc phục sự cố với Aspose.PDF?**
-   - Kiểm tra các vấn đề phổ biến trong [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) hoặc tham khảo tài liệu chính thức.
+
+**Phiên bản Java tối thiểu cần có cho Aspose.PDF là bao nhiêu?**  
+Khuyến khích sử dụng JDK 8 trở lên.
+
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Xử lý các trang theo từng bước và quản lý tài nguyên hiệu quả để tối ưu hóa hiệu suất.
+
+**Tôi có thể sử dụng Aspose.PDF trong dự án thương mại không?**  
+Có, nhưng bạn phải mua giấy phép để sử dụng lâu dài.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn toàn diện và mẫu mã.
+
+**Làm thế nào để khắc phục sự cố với Aspose.PDF?**  
+Kiểm tra các vấn đề phổ biến trong [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) hoặc tham khảo tài liệu chính thức.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/pdf/java/

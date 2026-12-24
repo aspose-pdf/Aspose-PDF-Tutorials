@@ -125,20 +125,20 @@ Siguiendo esta guía, ha aprendido a dividir archivos PDF desde una página espe
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar los errores durante la división de PDF?**
-   - Asegúrese de que todos los flujos se gestionen correctamente y utilice bloques try-catch en operaciones críticas.
+**¿Cómo puedo manejar los errores durante la división de PDF?**  
+Asegúrese de que todos los flujos se gestionen correctamente y utilice bloques try-catch en operaciones críticas.
 
-2. **¿Puedo dividir un PDF en varios archivos a partir de diferentes páginas?**
-   - Sí, utilizando PdfFileEditor `SplitToPages` método con rangos de páginas específicos.
+**¿Puedo dividir un PDF en varios archivos a partir de diferentes páginas?**  
+Sí, utilizando PdfFileEditor `SplitToPages` método con rangos de páginas específicos.
 
-3. **¿Cuál es el número máximo de páginas que puedo manejar en una operación?**
-   - Aspose.PDF para .NET administra de manera eficiente documentos grandes; sin embargo, monitoree el uso de memoria para archivos extremadamente grandes.
+**¿Cuál es el número máximo de páginas que puedo manejar en una operación?**  
+Aspose.PDF para .NET administra de manera eficiente documentos grandes; sin embargo, monitoree el uso de memoria para archivos extremadamente grandes.
 
-4. **¿Cómo obtengo una licencia temporal para pruebas extendidas?**
-   - Visite el sitio web de Aspose y solicite una licencia temporal a través de su portal de compras.
+**¿Cómo obtengo una licencia temporal para pruebas extendidas?**  
+Visite el sitio web de Aspose y solicite una licencia temporal a través de su portal de compras.
 
-5. **¿Dónde puedo encontrar más ejemplos y documentación sobre la manipulación de PDF?**
-   - La documentación oficial de Aspose.PDF proporciona guías completas y ejemplos de código: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)
+**¿Dónde puedo encontrar más ejemplos y documentación sobre la manipulación de PDF?**  
+La documentación oficial de Aspose.PDF proporciona guías completas y ejemplos de código: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)
 
 ## Recursos
 

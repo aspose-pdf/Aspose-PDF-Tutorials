@@ -153,16 +153,21 @@ Ora hai imparato ad aggiungere timbri di pagina ai tuoi documenti PDF utilizzand
 - Esplora altre funzionalità come annotazioni di testo o compilazione di moduli.
 
 ## Domande frequenti
-1. **Cosa succede se il mio timbro appare sfocato?**
-   - Per maggiore chiarezza, assicurarsi che il PDF di origine abbia un'alta risoluzione.
-2. **Posso utilizzare questa funzionalità in un'applicazione web?**
-   - Sì, Aspose.PDF supporta le applicazioni Java lato server.
-3. **Come faccio a gestire più pagine?**
-   - Utilizzare i passanti per applicare i timbri su più pagine, secondo necessità.
-4. **Sono supportati i caratteri non inglesi?**
-   - Aspose.PDF supporta pienamente Unicode, garantendo la compatibilità con vari set di caratteri.
-5. **Quali sono i costi di licenza?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per i dettagli sui prezzi.
+
+**Cosa succede se il mio timbro appare sfocato?**  
+Per maggiore chiarezza, assicurarsi che il PDF di origine abbia un'alta risoluzione.
+
+**Posso utilizzare questa funzionalità in un'applicazione web?**  
+Sì, Aspose.PDF supporta le applicazioni Java lato server.
+
+**Come faccio a gestire più pagine?**  
+Utilizzare i passanti per applicare i timbri su più pagine, secondo necessità.
+
+**Sono supportati i caratteri non inglesi?**  
+Aspose.PDF supporta pienamente Unicode, garantendo la compatibilità con vari set di caratteri.
+
+**Quali sono i costi di licenza?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per i dettagli sui prezzi.
 
 ## Risorse
 Per ulteriori letture e strumenti, fare riferimento a:

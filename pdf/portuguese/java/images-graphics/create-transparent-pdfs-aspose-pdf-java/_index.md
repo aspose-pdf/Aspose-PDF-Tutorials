@@ -178,20 +178,20 @@ Você aprendeu a criar um PDF com elementos transparentes usando o Aspose.PDF pa
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.PDF para Java sem comprar uma licença?**
-   - Sim, você pode experimentar a versão de teste gratuita com funcionalidade limitada.
+**Posso usar o Aspose.PDF para Java sem comprar uma licença?**  
+Sim, você pode experimentar a versão de teste gratuita com funcionalidade limitada.
 
-2. **Como lidar com arquivos PDF grandes em Java com Aspose.PDF?**
-   - Otimize o uso de recursos e gerencie a memória com eficiência para lidar com documentos maiores.
+**Como lidar com arquivos PDF grandes em Java com Aspose.PDF?**  
+Otimize o uso de recursos e gerencie a memória com eficiência para lidar com documentos maiores.
 
-3. **Quais são alguns problemas comuns ao configurar o Aspose.PDF?**
-   - Certifique-se de que todas as dependências sejam adicionadas corretamente e que o ambiente esteja configurado corretamente.
+**Quais são alguns problemas comuns ao configurar o Aspose.PDF?**  
+Certifique-se de que todas as dependências sejam adicionadas corretamente e que o ambiente esteja configurado corretamente.
 
-4. **Posso adicionar transparência às imagens também?**
-   - Embora este tutorial se concentre em formas e texto, você pode aplicar conceitos semelhantes a imagens usando `ImageStamp`.
+**Posso adicionar transparência às imagens também?**  
+Embora este tutorial se concentre em formas e texto, você pode aplicar conceitos semelhantes a imagens usando `ImageStamp`.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.PDF para Java?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para guias e exemplos abrangentes.
+**Onde posso encontrar mais exemplos de uso do Aspose.PDF para Java?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/java/).

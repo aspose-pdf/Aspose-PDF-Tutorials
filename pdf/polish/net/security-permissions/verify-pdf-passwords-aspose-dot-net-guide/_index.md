@@ -135,20 +135,20 @@ Gotowy, aby to wprowadzić w życie? Spróbuj wdrożyć rozwiązanie w swoich pr
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Można go zainstalować za pomocą NuGet, używając `dotnet add package Aspose.PDF` lub za pomocą Menedżera pakietów `Install-Package Aspose.PDF`.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Można go zainstalować za pomocą NuGet, używając `dotnet add package Aspose.PDF` lub za pomocą Menedżera pakietów `Install-Package Aspose.PDF`.
 
-2. **Co zrobić, jeśli mój plik PDF nie jest chroniony hasłem?**
-   - Kod po prostu wskaże, że ochrona hasłem nie istnieje i możesz kontynuować bez konieczności weryfikowania haseł.
+**Co zrobić, jeśli mój plik PDF nie jest chroniony hasłem?**  
+Kod po prostu wskaże, że ochrona hasłem nie istnieje i możesz kontynuować bez konieczności weryfikowania haseł.
 
-3. **Czy mogę użyć tego do przetwarzania wsadowego wielu plików?**
-   - Tak, zmodyfikuj skrypt, aby przeszedł przez katalog plików i zastosował tę samą logikę weryfikacji.
+**Czy mogę użyć tego do przetwarzania wsadowego wielu plików?**  
+Tak, zmodyfikuj skrypt, aby przeszedł przez katalog plików i zastosował tę samą logikę weryfikacji.
 
-4. **Co się stanie, jeśli wprowadzę nieprawidłowe hasło?**
-   - Jakiś `InvalidPasswordException` zostanie wychwycony, co pozwoli na jego prawidłową obsługę w aplikacji.
+**Co się stanie, jeśli wprowadzę nieprawidłowe hasło?**  
+Jakiś `InvalidPasswordException` zostanie wychwycony, co pozwoli na jego prawidłową obsługę w aplikacji.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**
-   - Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) i poznaj dodatkowe funkcje.
+**Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**  
+Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) i poznaj dodatkowe funkcje.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

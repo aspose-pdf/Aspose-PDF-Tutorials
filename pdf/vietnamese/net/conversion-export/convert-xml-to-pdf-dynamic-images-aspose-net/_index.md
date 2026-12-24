@@ -145,16 +145,21 @@ Bây giờ bạn đã thành thạo việc chuyển đổi dữ liệu XML thàn
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn và khám phá tiềm năng mới với PDF!
 
 ## Phần Câu hỏi thường gặp
-1. **Trường hợp sử dụng chính khi chuyển đổi XML sang PDF bằng Aspose.PDF là gì?**
-   - Tự động hóa việc tạo tài liệu khi dữ liệu có cấu trúc cần được trình bày một cách chuyên nghiệp.
-2. **Tôi phải xử lý các tập dữ liệu lớn như thế nào khi chuyển đổi sang PDF?**
-   - Xử lý theo từng đợt và đảm bảo hệ thống của bạn có đủ tài nguyên bộ nhớ.
-3. **Tôi có thể nhúng nhiều hình ảnh động vào một tệp PDF không?**
-   - Có, bằng cách chỉ định đường dẫn đến các phần tử hình ảnh khác nhau trong cấu trúc XML của bạn.
-4. **Có những tùy chọn cấp phép nào cho Aspose.PDF?**
-   - Dùng thử miễn phí, giấy phép tạm thời hoặc mua toàn bộ để sử dụng cho mục đích thương mại.
-5. **Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.PDF ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) và phần tải xuống.
+
+**Trường hợp sử dụng chính khi chuyển đổi XML sang PDF bằng Aspose.PDF là gì?**  
+Tự động hóa việc tạo tài liệu khi dữ liệu có cấu trúc cần được trình bày một cách chuyên nghiệp.
+
+**Tôi phải xử lý các tập dữ liệu lớn như thế nào khi chuyển đổi sang PDF?**  
+Xử lý theo từng đợt và đảm bảo hệ thống của bạn có đủ tài nguyên bộ nhớ.
+
+**Tôi có thể nhúng nhiều hình ảnh động vào một tệp PDF không?**  
+Có, bằng cách chỉ định đường dẫn đến các phần tử hình ảnh khác nhau trong cấu trúc XML của bạn.
+
+**Có những tùy chọn cấp phép nào cho Aspose.PDF?**  
+Dùng thử miễn phí, giấy phép tạm thời hoặc mua toàn bộ để sử dụng cho mục đích thương mại.
+
+**Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.PDF ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) và phần tải xuống.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

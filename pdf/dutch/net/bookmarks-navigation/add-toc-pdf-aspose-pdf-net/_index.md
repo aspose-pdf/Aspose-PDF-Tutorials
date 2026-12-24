@@ -142,16 +142,21 @@ Je hebt het toevoegen van een inhoudsopgave aan PDF's onder de knie met Aspose.P
 Klaar om het uit te proberen? Bekijk de onderstaande bronnen voor meer informatie.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF .NET?**
-   - Een uitgebreide bibliotheek voor PDF-manipulatie in .NET-toepassingen.
-2. **Kan ik een inhoudsopgave toevoegen aan een document met meerdere pagina's?**
-   - Ja, door deze handleiding te volgen kunt u een inhoudsopgavepagina aan het begin van een PDF-bestand met meerdere pagina's invoegen.
-3. **Hoe ga ik om met machtigingen bij het opslaan van bestanden?**
-   - Zorg ervoor dat uw toepassing schrijftoegang heeft tot de uitvoermap die in de code is opgegeven.
-4. **Zit er een limiet aan het aantal koppen dat ik aan de inhoudsopgave kan toevoegen?**
-   - Nee, u kunt zoveel koppen toevoegen als u wilt, maar de prestaties kunnen variëren bij zeer grote documenten.
-5. **Wat als mijn PDF met een wachtwoord is beveiligd?**
-   - Ontgrendel het eerst met de ontsleutelingsfuncties van Aspose.PDF voordat u wijzigingen aanbrengt.
+
+**Wat is Aspose.PDF .NET?**  
+Een uitgebreide bibliotheek voor PDF-manipulatie in .NET-toepassingen.
+
+**Kan ik een inhoudsopgave toevoegen aan een document met meerdere pagina's?**  
+Ja, door deze handleiding te volgen kunt u een inhoudsopgavepagina aan het begin van een PDF-bestand met meerdere pagina's invoegen.
+
+**Hoe ga ik om met machtigingen bij het opslaan van bestanden?**  
+Zorg ervoor dat uw toepassing schrijftoegang heeft tot de uitvoermap die in de code is opgegeven.
+
+**Zit er een limiet aan het aantal koppen dat ik aan de inhoudsopgave kan toevoegen?**  
+Nee, u kunt zoveel koppen toevoegen als u wilt, maar de prestaties kunnen variëren bij zeer grote documenten.
+
+**Wat als mijn PDF met een wachtwoord is beveiligd?**  
+Ontgrendel het eerst met de ontsleutelingsfuncties van Aspose.PDF voordat u wijzigingen aanbrengt.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

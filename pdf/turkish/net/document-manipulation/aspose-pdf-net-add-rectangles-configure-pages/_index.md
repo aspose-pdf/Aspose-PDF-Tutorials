@@ -182,20 +182,20 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri bir sonraki projenizde u
 
 ## SSS Bölümü
 
-1. **Bir dikdörtgenin rengini nasıl değiştiririm?**
-   - Değiştir `FillColor` mülkiyeti `Rectangle` nesneyi istediğiniz renge dönüştürün `Color.Red`, `Color.Blue`, vesaire.
+**Bir dikdörtgenin rengini nasıl değiştiririm?**  
+Değiştir `FillColor` mülkiyeti `Rectangle` nesneyi istediğiniz renge dönüştürün `Color.Red`, `Color.Blue`, vesaire.
 
-2. **Aspose.PDF'de Z-Index neyi kontrol eder?**
-   - Z-indeksi, bir PDF sayfasındaki şekillerin katman sırasını belirler; yüksek değerler, düşük değerlerin üstünde görünür.
+**Aspose.PDF'de Z-Index neyi kontrol eder?**  
+Z-indeksi, bir PDF sayfasındaki şekillerin katman sırasını belirler; yüksek değerler, düşük değerlerin üstünde görünür.
 
-3. **PDF dosyama dikdörtgenlerin yanında metin de ekleyebilir miyim?**
-   - Evet, kullan `TextFragment` veya `TextBuilder` Belgenize metin yerleştirmek ve özelleştirmek için sınıflar.
+**PDF dosyama dikdörtgenlerin yanında metin de ekleyebilir miyim?**  
+Evet, kullan `TextFragment` veya `TextBuilder` Belgenize metin yerleştirmek ve özelleştirmek için sınıflar.
 
-4. **Aspose.PDF kullanarak PDF'yi farklı formatlarda kaydetmek mümkün müdür?**
-   - Kesinlikle, Aspose.PDF HTML, resim (JPEG/PNG) ve daha birçok formata dönüştürmeyi destekler.
+**Aspose.PDF kullanarak PDF'yi farklı formatlarda kaydetmek mümkün müdür?**  
+Kesinlikle, Aspose.PDF HTML, resim (JPEG/PNG) ve daha birçok formata dönüştürmeyi destekler.
 
-5. **Aspose.PDF ile büyük ölçekli PDF işlemlerini nasıl yaparım?**
-   - Bellek taşması sorunlarını önlemek için toplu işlem tekniklerini kullanın ve kaynakları dikkatli yönetin.
+**Aspose.PDF ile büyük ölçekli PDF işlemlerini nasıl yaparım?**  
+Bellek taşması sorunlarını önlemek için toplu işlem tekniklerini kullanın ve kaynakları dikkatli yönetin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)

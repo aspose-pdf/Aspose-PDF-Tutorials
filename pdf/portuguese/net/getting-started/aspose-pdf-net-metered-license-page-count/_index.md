@@ -147,20 +147,20 @@ Pronto para implementar essas soluções? Comece a experimentar e veja como voc�
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma licença medida no Aspose.PDF?**
-   - Uma licença medida restringe o uso com base em parâmetros especificados, permitindo testes com limitações.
-   
-2. **Como instalo o Aspose.PDF para .NET?**
-   - Use o gerenciador de pacotes NuGet ou o .NET CLI conforme descrito acima.
+**O que é uma licença medida no Aspose.PDF?**  
+Uma licença medida restringe o uso com base em parâmetros especificados, permitindo testes com limitações.
 
-3. **Posso usar o Aspose.PDF sem uma licença?**
-   - Sim, mas você encontrará restrições de avaliação, como marcas d'água e limites de processamento de páginas.
+**Como instalo o Aspose.PDF para .NET?**  
+Use o gerenciador de pacotes NuGet ou o .NET CLI conforme descrito acima.
 
-4. **Como posso recuperar metadados de um PDF usando o Aspose.PDF?**
-   - Use o `Document.Info` propriedade para acessar vários detalhes do documento, como autor ou data de criação.
+**Posso usar o Aspose.PDF sem uma licença?**  
+Sim, mas você encontrará restrições de avaliação, como marcas d'água e limites de processamento de páginas.
 
-5. **Há suporte para .NET Core com Aspose.PDF?**
-   - Sim, o Aspose.PDF é compatível com o .NET Standard e, portanto, funciona em projetos .NET Core.
+**Como posso recuperar metadados de um PDF usando o Aspose.PDF?**  
+Use o `Document.Info` propriedade para acessar vários detalhes do documento, como autor ou data de criação.
+
+**Há suporte para .NET Core com Aspose.PDF?**  
+Sim, o Aspose.PDF é compatível com o .NET Standard e, portanto, funciona em projetos .NET Core.
 
 ## Recursos
 

@@ -128,20 +128,20 @@ Ya dominas el descifrado de archivos PDF con Aspose.PDF para .NET, lo que mejora
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.PDF para .NET?**
-   - Es una biblioteca integral para crear, modificar y administrar archivos PDF dentro de aplicaciones .NET.
+**¿Para qué se utiliza Aspose.PDF para .NET?**  
+Es una biblioteca integral para crear, modificar y administrar archivos PDF dentro de aplicaciones .NET.
 
-2. **¿Puedo descifrar cualquier archivo PDF usando Aspose.PDF?**
-   - Sí, siempre que tenga la contraseña de propietario o usuario correcta.
+**¿Puedo descifrar cualquier archivo PDF usando Aspose.PDF?**  
+Sí, siempre que tenga la contraseña de propietario o usuario correcta.
 
-3. **¿Cuáles son algunos usos alternativos de Aspose.PDF además del descifrado?**
-   - Puede usarlo para agregar marcas de agua, convertir a otros formatos y más.
+**¿Cuáles son algunos usos alternativos de Aspose.PDF además del descifrado?**  
+Puede usarlo para agregar marcas de agua, convertir a otros formatos y más.
 
-4. **¿Cómo manejo los errores durante el descifrado?**
-   - Asegúrese de que sus contraseñas sean correctas y verifique si hay problemas de integridad de archivos.
+**¿Cómo manejo los errores durante el descifrado?**  
+Asegúrese de que sus contraseñas sean correctas y verifique si hay problemas de integridad de archivos.
 
-5. **¿Existe un límite en el tamaño de los archivos PDF que puedo descifrar?**
-   - Aspose.PDF admite archivos grandes, pero el rendimiento puede variar según los recursos disponibles del sistema.
+**¿Existe un límite en el tamaño de los archivos PDF que puedo descifrar?**  
+Aspose.PDF admite archivos grandes, pero el rendimiento puede variar según los recursos disponibles del sistema.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

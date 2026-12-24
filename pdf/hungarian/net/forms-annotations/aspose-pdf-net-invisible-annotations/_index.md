@@ -146,20 +146,20 @@ Próbáld meg ezeket a koncepciókat megvalósítani a projektjeidben, hogy lás
 
 ## GYIK szekció
 
-1. **Mi az a láthatatlan annotáció?**
-   - A láthatatlan jegyzetek lehetővé teszik olyan információk beágyazását a PDF dokumentumba, amelyek nem láthatók a dokumentum megtekintésekor, de programozottan vagy bizonyos műveletek, például nyomtatás során felhasználhatók.
+**Mi az a láthatatlan annotáció?**  
+A láthatatlan jegyzetek lehetővé teszik olyan információk beágyazását a PDF dokumentumba, amelyek nem láthatók a dokumentum megtekintésekor, de programozottan vagy bizonyos műveletek, például nyomtatás során felhasználhatók.
 
-2. **Módosíthatom egy láthatatlan jegyzet betűméretét?**
-   - Igen, állítsa be a `DefaultAppearance` paraméter az annotációs objektum létrehozásakor.
+**Módosíthatom egy láthatatlan jegyzet betűméretét?**  
+Igen, állítsa be a `DefaultAppearance` paraméter az annotációs objektum létrehozásakor.
 
-3. **Hogyan biztosíthatom, hogy a jegyzeteim csak kinyomtatásra kerüljenek, ne pedig a képernyőn láthatók legyenek?**
-   - Használd a `AnnotationFlags.NoView | AnnotationFlags.Print` kombináció a megjegyzésjelzők beállításaiban.
+**Hogyan biztosíthatom, hogy a jegyzeteim csak kinyomtatásra kerüljenek, ne pedig a képernyőn láthatók legyenek?**  
+Használd a `AnnotationFlags.NoView | AnnotationFlags.Print` kombináció a megjegyzésjelzők beállításaiban.
 
-4. **Ingyenesen használható az Aspose.PDF kereskedelmi projektekhez?**
-   - Ingyenes próbaverzió érhető el, de a korlátozások nélküli teljes körű kereskedelmi használathoz licenc vásárlása szükséges.
+**Ingyenesen használható az Aspose.PDF kereskedelmi projektekhez?**  
+Ingyenes próbaverzió érhető el, de a korlátozások nélküli teljes körű kereskedelmi használathoz licenc vásárlása szükséges.
 
-5. **Mit tegyek, ha a megjegyzéseim nem mentődnek el megfelelően?**
-   - Győződjön meg róla, hogy az Aspose.PDF legújabb verzióját használja, és a mentés előtt ellenőrizze, hogy a dokumentum elérési útjai helyesen vannak-e beállítva.
+**Mit tegyek, ha a megjegyzéseim nem mentődnek el megfelelően?**  
+Győződjön meg róla, hogy az Aspose.PDF legújabb verzióját használja, és a mentés előtt ellenőrizze, hogy a dokumentum elérési útjai helyesen vannak-e beállítva.
 
 ## Erőforrás
 

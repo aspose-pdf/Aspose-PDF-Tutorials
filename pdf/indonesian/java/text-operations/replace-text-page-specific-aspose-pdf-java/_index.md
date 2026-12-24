@@ -174,20 +174,20 @@ Mengapa tidak mencobanya dan melihat bagaimana Anda dapat menyederhanakan tugas 
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengganti beberapa contoh kata pada satu halaman?**
-   Ya, `TextFragmentAbsorber` menggantikan semua kejadian dalam parameter yang ditentukan.
+**Bisakah saya mengganti beberapa contoh kata pada satu halaman?**  
+Ya, `TextFragmentAbsorber` menggantikan semua kejadian dalam parameter yang ditentukan.
 
-2. **Bagaimana jika PDF saya dilindungi kata sandi?**
-   Anda harus membuka kunci PDF sebelum melakukan pengeditan menggunakan metode dekripsi Aspose.PDF.
+**Bagaimana jika PDF saya dilindungi kata sandi?**  
+Anda harus membuka kunci PDF sebelum melakukan pengeditan menggunakan metode dekripsi Aspose.PDF.
 
-3. **Bagaimana saya dapat menangani penggantian teks di beberapa dokumen secara bersamaan?**
-   Terapkan loop untuk mengulang file dan menerapkannya `TextFragmentAbsorber` untuk pemrosesan batch.
+**Bagaimana saya dapat menangani penggantian teks di beberapa dokumen secara bersamaan?**  
+Terapkan loop untuk mengulang file dan menerapkannya `TextFragmentAbsorber` untuk pemrosesan batch.
 
-4. **Apakah metode ini mempertahankan format?**
-   Ya, format yang ada tetap dipertahankan di sekitar teks yang diganti kecuali diubah secara khusus.
+**Apakah metode ini mempertahankan format?**  
+Ya, format yang ada tetap dipertahankan di sekitar teks yang diganti kecuali diubah secara khusus.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF dengan Java?**
-   Kunjungi [Aspose dokumentasi PDF](https://reference.aspose.com/pdf/java/) untuk panduan dan contoh yang lengkap.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF dengan Java?**  
+Kunjungi [Aspose dokumentasi PDF](https://reference.aspose.com/pdf/java/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 

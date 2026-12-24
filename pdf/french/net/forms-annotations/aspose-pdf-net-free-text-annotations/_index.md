@@ -152,20 +152,20 @@ Découvrez les autres fonctionnalités d'Aspose.PDF, comme l'ajout de différent
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante pour créer et manipuler des fichiers PDF dans les applications .NET.
-   
-2. **Comment gérer les licences avec Aspose.PDF ?**
-   - Commencez par un essai gratuit ou demandez une licence temporaire pour tester toutes les fonctionnalités avant d'acheter.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante pour créer et manipuler des fichiers PDF dans les applications .NET.
 
-3. **Puis-je ajouter d’autres types d’annotations en plus du texte libre ?**
-   - Oui, Aspose.PDF prend en charge différents types d'annotations tels que les tampons, les surlignages et les soulignements.
+**Comment gérer les licences avec Aspose.PDF ?**  
+Commencez par un essai gratuit ou demandez une licence temporaire pour tester toutes les fonctionnalités avant d'acheter.
 
-4. **Existe-t-il un support pour les PDF multipages ?**
-   - Absolument ! Vous pouvez annoter n'importe quelle page d'un document multipage en utilisant les mêmes méthodes.
+**Puis-je ajouter d’autres types d’annotations en plus du texte libre ?**  
+Oui, Aspose.PDF prend en charge différents types d'annotations tels que les tampons, les surlignages et les soulignements.
 
-5. **Quels sont les problèmes courants lors de l’ajout d’annotations ?**
-   - Assurez-vous que les chemins sont correctement spécifiés et vérifiez que votre PDF d'entrée n'est pas en lecture seule ou corrompu.
+**Existe-t-il un support pour les PDF multipages ?**  
+Absolument ! Vous pouvez annoter n'importe quelle page d'un document multipage en utilisant les mêmes méthodes.
+
+**Quels sont les problèmes courants lors de l’ajout d’annotations ?**  
+Assurez-vous que les chemins sont correctement spécifiés et vérifiez que votre PDF d'entrée n'est pas en lecture seule ou corrompu.
 
 ## Ressources
 

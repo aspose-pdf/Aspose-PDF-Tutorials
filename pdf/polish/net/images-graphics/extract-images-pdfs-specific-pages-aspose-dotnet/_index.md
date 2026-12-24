@@ -136,16 +136,21 @@ W tym samouczku dowiedziałeś się, jak wyodrębnić obrazy z określonych stro
 Jeśli napotkasz jakieś wyzwania lub będziesz mieć pytania, możesz skontaktować się z nami na forach społeczności. Szczęśliwego kodowania!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z dużymi plikami PDF?**
-   - Zastosuj techniki zarządzania pamięcią i rozważ podział zadań na wiele wątków.
-2. **Czy mogę wyodrębnić obrazy ze wszystkich stron jednocześnie?**
-   - Tak, poprzez regulację `StartPage` I `EndPage` nieruchomości pokrywające żądany zakres.
-3. **W jakich formatach można zapisać wyodrębnione obrazy?**
-   - Chociaż przykład zapisuje się w formacie JPEG, Aspose.PDF obsługuje różne formaty obrazów, takie jak PNG i BMP.
-4. **Czy istnieje bezpłatna wersja Aspose.PDF dla platformy .NET?**
-   - Tak, z ograniczeniami. Może być konieczne zakupienie licencji w celu uzyskania pełnej funkcjonalności.
-5. **Jak rozwiązywać problemy z ekstrakcją?**
-   - Sprawdź komunikaty o błędach w konsoli lub dziennikach, upewnij się, że plik PDF nie jest uszkodzony i że ścieżki są ustawione prawidłowo.
+
+**Jak radzić sobie z dużymi plikami PDF?**  
+Zastosuj techniki zarządzania pamięcią i rozważ podział zadań na wiele wątków.
+
+**Czy mogę wyodrębnić obrazy ze wszystkich stron jednocześnie?**  
+Tak, poprzez regulację `StartPage` I `EndPage` nieruchomości pokrywające żądany zakres.
+
+**W jakich formatach można zapisać wyodrębnione obrazy?**  
+Chociaż przykład zapisuje się w formacie JPEG, Aspose.PDF obsługuje różne formaty obrazów, takie jak PNG i BMP.
+
+**Czy istnieje bezpłatna wersja Aspose.PDF dla platformy .NET?**  
+Tak, z ograniczeniami. Może być konieczne zakupienie licencji w celu uzyskania pełnej funkcjonalności.
+
+**Jak rozwiązywać problemy z ekstrakcją?**  
+Sprawdź komunikaty o błędach w konsoli lub dziennikach, upewnij się, że plik PDF nie jest uszkodzony i że ścieżki są ustawione prawidłowo.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

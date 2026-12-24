@@ -161,20 +161,20 @@ Los próximos pasos podrían incluir explorar otras características de Aspose.P
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una tabulación?**
-   - Una tabulación define dónde cambia la alineación del texto, lo que permite diseños organizados dentro de los documentos.
+**¿Qué es una tabulación?**  
+Una tabulación define dónde cambia la alineación del texto, lo que permite diseños organizados dentro de los documentos.
 
-2. **¿Cómo puedo cambiar el tipo de línea de una tabulación?**
-   - Modificar el `LeaderType` propiedad de su `TabStop` objeto para elegir entre líderes sólidos, guiones o puntos.
+**¿Cómo puedo cambiar el tipo de línea de una tabulación?**  
+Modificar el `LeaderType` propiedad de su `TabStop` objeto para elegir entre líderes sólidos, guiones o puntos.
 
-3. **¿Puedo utilizar tabulaciones personalizadas en archivos PDF existentes?**
-   - Sí, puedes modificar archivos PDF existentes abriéndolos con Aspose.PDF y aplicando tabulaciones según sea necesario.
+**¿Puedo utilizar tabulaciones personalizadas en archivos PDF existentes?**  
+Sí, puedes modificar archivos PDF existentes abriéndolos con Aspose.PDF y aplicando tabulaciones según sea necesario.
 
-4. **¿Cuáles son los beneficios de utilizar Aspose.PDF para .NET?**
-   - Aspose.PDF ofrece una funcionalidad sólida para crear, manipular y administrar documentos PDF mediante programación.
+**¿Cuáles son los beneficios de utilizar Aspose.PDF para .NET?**  
+Aspose.PDF ofrece una funcionalidad sólida para crear, manipular y administrar documentos PDF mediante programación.
 
-5. **¿Cómo puedo solucionar problemas con tabulaciones personalizadas?**
-   - Verifique su código para verificar que los tipos de alineación y las configuraciones de guía sean correctos; asegúrese de agregar segmentos de manera apropiada si usa tabulaciones condicionales.
+**¿Cómo puedo solucionar problemas con tabulaciones personalizadas?**  
+Verifique su código para verificar que los tipos de alineación y las configuraciones de guía sean correctos; asegúrese de agregar segmentos de manera apropiada si usa tabulaciones condicionales.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

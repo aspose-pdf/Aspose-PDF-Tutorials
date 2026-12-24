@@ -129,16 +129,21 @@ Para continuar explorando las características de Aspose.PDF o buscar más ayuda
 **Próximos pasos:** ¡Pruebe integrar esta solución en sus proyectos y experimente con otras técnicas de manipulación de PDF!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca para crear, modificar y convertir documentos PDF dentro de un entorno .NET.
-2. **¿Cómo manejo los errores al eliminar páginas?**
-   - Asegúrese de que los flujos de archivos estén abiertos antes de las operaciones y valide los números de página.
-3. **¿Puedo eliminar varios rangos de páginas a la vez?**
-   - Actualmente, especifique cada número de página en una matriz para su eliminación.
-4. **¿Aspose.PDF es de uso gratuito?**
-   - Hay una versión de prueba disponible; se requiere una licencia para obtener funcionalidad completa.
-5. **¿Qué debo hacer si el tamaño del PDF modificado aumenta inesperadamente?**
-   - Verifique si hay elementos incrustados o metadatos adicionales que puedan incluirse durante el procesamiento.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca para crear, modificar y convertir documentos PDF dentro de un entorno .NET.
+
+**¿Cómo manejo los errores al eliminar páginas?**  
+Asegúrese de que los flujos de archivos estén abiertos antes de las operaciones y valide los números de página.
+
+**¿Puedo eliminar varios rangos de páginas a la vez?**  
+Actualmente, especifique cada número de página en una matriz para su eliminación.
+
+**¿Aspose.PDF es de uso gratuito?**  
+Hay una versión de prueba disponible; se requiere una licencia para obtener funcionalidad completa.
+
+**¿Qué debo hacer si el tamaño del PDF modificado aumenta inesperadamente?**  
+Verifique si hay elementos incrustados o metadatos adicionales que puedan incluirse durante el procesamiento.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

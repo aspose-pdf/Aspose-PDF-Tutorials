@@ -130,20 +130,21 @@ Du har nu lärt dig hur du uppdaterar länktextfärger i PDF-filer med Aspose.PD
 Som nästa steg, överväg att utforska andra funktioner i Aspose.PDF, såsom formulärmanipulation eller digitala signaturer, för att ytterligare förbättra programmets funktioner.
 
 ## FAQ-sektion
-1. **Vad är den primära funktionen för Aspose.PDF för .NET?**
-   - Det låter utvecklare skapa, modifiera och manipulera PDF-filer i sina applikationer.
 
-2. **Kan jag ändra textfärg i andra delar av en PDF?**
-   - Ja, liknande metoder kan användas för att uppdatera vilken texts färg som helst genom att identifiera dess plats.
+**Vad är den primära funktionen för Aspose.PDF för .NET?**  
+Det låter utvecklare skapa, modifiera och manipulera PDF-filer i sina applikationer.
 
-3. **Vad händer om mitt dokument innehåller flera sidor med länkar?**
-   - Du måste iterera igenom varje sida och tillämpa samma logik som visas.
+**Kan jag ändra textfärg i andra delar av en PDF?**  
+Ja, liknande metoder kan användas för att uppdatera vilken texts färg som helst genom att identifiera dess plats.
 
-4. **Hur hanterar jag licenser för kommersiellt bruk?**
-   - Besök [Asposes köpportal](https://purchase.aspose.com/buy) för licensalternativ.
+**Vad händer om mitt dokument innehåller flera sidor med länkar?**  
+Du måste iterera igenom varje sida och tillämpa samma logik som visas.
 
-5. **Vilka är några vanliga problem när man uppdaterar länkfärger?**
-   - Se till att sökområdet är korrekt inställt och att anteckningar är korrekt identifierade för att undvika att textfragment saknas.
+**Hur hanterar jag licenser för kommersiellt bruk?**  
+Besök [Asposes köpportal](https://purchase.aspose.com/buy) för licensalternativ.
+
+**Vilka är några vanliga problem när man uppdaterar länkfärger?**  
+Se till att sökområdet är korrekt inställt och att anteckningar är korrekt identifierade för att undvika att textfragment saknas.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

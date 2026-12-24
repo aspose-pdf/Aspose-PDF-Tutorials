@@ -147,16 +147,21 @@ Ora hai imparato come estrarre i segnalibri dai file PDF utilizzando Aspose.PDF 
 Pronti ad approfondire? Implementate questa soluzione nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una libreria che fornisce funzionalità complete per la manipolazione di PDF nelle applicazioni .NET.
-2. **Come gestisco le eccezioni durante l'estrazione dei segnalibri?**
-   - Inserisci il codice in blocchi try-catch per gestire efficacemente eventuali errori di runtime.
-3. **Posso estrarre i segnalibri dai PDF crittografati?**
-   - Sì, ma prima dovrai decifrare il documento utilizzando i metodi di decifratura di Aspose.PDF.
-4. **Quali sono alcuni problemi comuni durante l'estrazione dei segnalibri?**
-   - Possono verificarsi errori di tipo "File non trovato" o "Accesso negato" dovuti a percorsi o autorizzazioni errati.
-5. **Come faccio ad aggiungere un nuovo segnalibro a un PDF?**
-   - Utilizzo `PdfBookmarkEditor.CreateBookmarks()` metodo per aggiungere segnalibri in modo programmatico.
+
+**Che cos'è Aspose.PDF per .NET?**  
+Una libreria che fornisce funzionalità complete per la manipolazione di PDF nelle applicazioni .NET.
+
+**Come gestisco le eccezioni durante l'estrazione dei segnalibri?**  
+Inserisci il codice in blocchi try-catch per gestire efficacemente eventuali errori di runtime.
+
+**Posso estrarre i segnalibri dai PDF crittografati?**  
+Sì, ma prima dovrai decifrare il documento utilizzando i metodi di decifratura di Aspose.PDF.
+
+**Quali sono alcuni problemi comuni durante l'estrazione dei segnalibri?**  
+Possono verificarsi errori di tipo "File non trovato" o "Accesso negato" dovuti a percorsi o autorizzazioni errati.
+
+**Come faccio ad aggiungere un nuovo segnalibro a un PDF?**  
+Utilizzo `PdfBookmarkEditor.CreateBookmarks()` metodo per aggiungere segnalibri in modo programmatico.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

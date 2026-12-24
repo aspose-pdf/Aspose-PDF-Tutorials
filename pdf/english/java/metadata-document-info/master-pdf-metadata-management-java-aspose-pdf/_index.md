@@ -176,20 +176,20 @@ For further exploration, consider diving deeper into other features offered by A
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license for Aspose.PDF?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) and follow instructions to request a temporary license.
+**How do I obtain a temporary license for Aspose.PDF?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) and follow instructions to request a temporary license.
 
-2. **Can I modify metadata of PDFs without having access to file contents?**
-   - Yes, metadata can be modified independently of document content.
+**Can I modify metadata of PDFs without having access to file contents?**  
+Yes, metadata can be modified independently of document content.
 
-3. **What is the best practice for setting PDF creation dates programmatically?**
-   - Use `new Date()` in Java to set the current date and time as the creation or modification date.
+**What is the best practice for setting PDF creation dates programmatically?**  
+Use `new Date()` in Java to set the current date and time as the creation or modification date.
 
-4. **How do I troubleshoot file not found errors with Aspose.PDF?**
-   - Verify that your input file paths are correct, and ensure files exist at those locations before attempting to load them.
+**How do I troubleshoot file not found errors with Aspose.PDF?**  
+Verify that your input file paths are correct, and ensure files exist at those locations before attempting to load them.
 
-5. **Can multiple metadata fields be updated in a single operation?**
-   - Yes, you can chain updates on the `DocumentInfo` object for efficiency.
+**Can multiple metadata fields be updated in a single operation?**  
+Yes, you can chain updates on the `DocumentInfo` object for efficiency.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

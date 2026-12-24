@@ -182,17 +182,17 @@ Coba terapkan solusi ini di salah satu proyek Anda! Jika Anda memiliki pertanyaa
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk Java?**  
-   Aspose.PDF untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengekstrak informasi dari dokumen PDF secara terprogram.
+**Apa itu Aspose.PDF untuk Java?**  
+Aspose.PDF untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengekstrak informasi dari dokumen PDF secara terprogram.
 
-2. **Bagaimana cara mengatur Aspose.PDF di proyek saya?**  
-   Sertakan sebagai dependensi Maven atau Gradle, dan pastikan Anda memiliki lisensi yang sesuai jika diperlukan.
+**Bagaimana cara mengatur Aspose.PDF di proyek saya?**  
+Sertakan sebagai dependensi Maven atau Gradle, dan pastikan Anda memiliki lisensi yang sesuai jika diperlukan.
 
-3. **Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**  
-   Ya, tapi pastikan untuk mendapatkan lisensi yang sesuai dari [Asumsikan](https://purchase.aspose.com/buy).
+**Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**  
+Ya, tapi pastikan untuk mendapatkan lisensi yang sesuai dari [Asumsikan](https://purchase.aspose.com/buy).
 
-4. **Apa saja masalah umum saat mengekstrak teks dari PDF?**  
-   Masalah umum meliputi jalur berkas yang salah dan dependensi yang hilang.
+**Apa saja masalah umum saat mengekstrak teks dari PDF?**  
+Masalah umum meliputi jalur berkas yang salah dan dependensi yang hilang.
 
-5. **Bagaimana saya dapat meningkatkan kinerja aplikasi pemrosesan PDF saya?**  
-   Optimalkan penggunaan memori, proses secara batch, dan pertimbangkan operasi asinkron jika berlaku.
+**Bagaimana saya dapat meningkatkan kinerja aplikasi pemrosesan PDF saya?**  
+Optimalkan penggunaan memori, proses secara batch, dan pertimbangkan operasi asinkron jika berlaku.

@@ -159,20 +159,20 @@ Anda kini telah menguasai teknik penting untuk memanipulasi PDF menggunakan Aspo
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.PDF untuk .NET dalam aplikasi komersial?**
-   - Ya, Anda dapat menggunakannya berdasarkan lisensi yang dibeli untuk tujuan komersial.
+**Dapatkah saya menggunakan Aspose.PDF untuk .NET dalam aplikasi komersial?**  
+Ya, Anda dapat menggunakannya berdasarkan lisensi yang dibeli untuk tujuan komersial.
 
-2. **Apakah ada batasan jumlah halaman yang dapat saya manipulasi sekaligus?**
-   - Tidak ada batasan yang melekat dalam perpustakaan itu sendiri; kendalanya bergantung pada memori dan daya pemrosesan sistem Anda.
+**Apakah ada batasan jumlah halaman yang dapat saya manipulasi sekaligus?**  
+Tidak ada batasan yang melekat dalam perpustakaan itu sendiri; kendalanya bergantung pada memori dan daya pemrosesan sistem Anda.
 
-3. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan dukungan aliran Aspose.PDF untuk menangani dokumen yang lebih besar tanpa memuatnya sepenuhnya ke dalam memori.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan dukungan aliran Aspose.PDF untuk menangani dokumen yang lebih besar tanpa memuatnya sepenuhnya ke dalam memori.
 
-4. **Apa yang harus saya lakukan jika aplikasi saya mogok saat mengedit PDF?**
-   - Pastikan Anda menggunakan versi terbaru dari pustaka dan periksa sumber daya sistem Anda. Konsultasikan [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk masalah tertentu.
+**Apa yang harus saya lakukan jika aplikasi saya mogok saat mengedit PDF?**  
+Pastikan Anda menggunakan versi terbaru dari pustaka dan periksa sumber daya sistem Anda. Konsultasikan [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk masalah tertentu.
 
-5. **Bisakah Aspose.PDF diintegrasikan dengan framework .NET atau bahasa lain seperti VB.NET?**
-   - Ya, ini kompatibel di berbagai versi .NET dan dapat digunakan dengan VB.NET melalui adaptasi sintaksis yang serupa.
+**Bisakah Aspose.PDF diintegrasikan dengan framework .NET atau bahasa lain seperti VB.NET?**  
+Ya, ini kompatibel di berbagai versi .NET dan dapat digunakan dengan VB.NET melalui adaptasi sintaksis yang serupa.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

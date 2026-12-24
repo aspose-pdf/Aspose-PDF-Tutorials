@@ -120,16 +120,21 @@ Bây giờ bạn đã biết cách thay thế hình ảnh trong PDF bằng Aspos
 Bạn đã sẵn sàng đưa nó lên tầm cao mới chưa? Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for .NET được sử dụng để làm gì?**
-   - Đây là thư viện toàn diện để tạo và xử lý các tệp PDF theo chương trình.
-2. **Tôi có thể thay thế hình ảnh trên bất kỳ trang nào trong tệp PDF của mình không?**
-   - Có, bạn có thể thay thế hình ảnh trên bất kỳ trang nào được chỉ định bằng cách sử dụng chỉ mục chính xác.
-3. **Làm thế nào để xử lý nhiều hình ảnh thay thế trong một tài liệu?**
-   - Lặp lại các tài nguyên của từng trang và áp dụng các thay thế khi cần thiết.
-4. **Điều gì xảy ra nếu hình ảnh thay thế lớn hơn hình ảnh gốc?**
-   - Thư viện xử lý việc thay đổi tỷ lệ, nhưng bạn có thể cần phải điều chỉnh cài đặt bố cục để có kết quả tối ưu.
-5. **Có giới hạn nào về định dạng hình ảnh mà tôi có thể sử dụng với Aspose.PDF không?**
-   - Các định dạng được hỗ trợ bao gồm JPEG, PNG, BMP và GIF cùng nhiều định dạng khác.
+
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là thư viện toàn diện để tạo và xử lý các tệp PDF theo chương trình.
+
+**Tôi có thể thay thế hình ảnh trên bất kỳ trang nào trong tệp PDF của mình không?**  
+Có, bạn có thể thay thế hình ảnh trên bất kỳ trang nào được chỉ định bằng cách sử dụng chỉ mục chính xác.
+
+**Làm thế nào để xử lý nhiều hình ảnh thay thế trong một tài liệu?**  
+Lặp lại các tài nguyên của từng trang và áp dụng các thay thế khi cần thiết.
+
+**Điều gì xảy ra nếu hình ảnh thay thế lớn hơn hình ảnh gốc?**  
+Thư viện xử lý việc thay đổi tỷ lệ, nhưng bạn có thể cần phải điều chỉnh cài đặt bố cục để có kết quả tối ưu.
+
+**Có giới hạn nào về định dạng hình ảnh mà tôi có thể sử dụng với Aspose.PDF không?**  
+Các định dạng được hỗ trợ bao gồm JPEG, PNG, BMP và GIF cùng nhiều định dạng khác.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -123,20 +123,20 @@ Volgende stappen? Experimenteer met verschillende configuraties en integreer dez
 
 ## FAQ-sectie
 
-1. **Hoe controleer ik of mijn licentie actief is nadat ik deze vanuit een bestand heb geladen?** 
-   Controleer de toepassingslogboeken op bevestigingsberichten of gebruik debuginstructies in uw code om te valideren dat de licentie succesvol is ingesteld.
+**Hoe controleer ik of mijn licentie actief is nadat ik deze vanuit een bestand heb geladen?**  
+Controleer de toepassingslogboeken op bevestigingsberichten of gebruik debuginstructies in uw code om te valideren dat de licentie succesvol is ingesteld.
 
-2. **Kan ik meerdere licenties dynamisch laden op basis van gebruikersinvoer?**
-   Ja, pas de `LICENSE_PATH` variabele tijdens runtime om indien nodig te kunnen schakelen tussen verschillende licenties.
+**Kan ik meerdere licenties dynamisch laden op basis van gebruikersinvoer?**  
+Ja, pas de `LICENSE_PATH` variabele tijdens runtime om indien nodig te kunnen schakelen tussen verschillende licenties.
 
-3. **Wat gebeurt er als mijn licentiebestand beschadigd of ontoegankelijk is?**
-   Totdat het probleem is opgelost, keert de applicatie terug naar de proefmodus met beperkte functionaliteit.
+**Wat gebeurt er als mijn licentiebestand beschadigd of ontoegankelijk is?**  
+Totdat het probleem is opgelost, keert de applicatie terug naar de proefmodus met beperkte functionaliteit.
 
-4. **Is het mogelijk om licentie-updates op meerdere servers te automatiseren?**
-   Ja, met scriptimplementatietools kunt u bijgewerkte licentiebestanden efficiënt over uw infrastructuur distribueren.
+**Is het mogelijk om licentie-updates op meerdere servers te automatiseren?**  
+Ja, met scriptimplementatietools kunt u bijgewerkte licentiebestanden efficiënt over uw infrastructuur distribueren.
 
-5. **Hoe verkrijg ik een tijdelijke licentie voor evaluatiedoeleinden?**
-   Bezoek de website van Aspose en vraag direct via hun licentiepagina een tijdelijke licentie aan.
+**Hoe verkrijg ik een tijdelijke licentie voor evaluatiedoeleinden?**  
+Bezoek de website van Aspose en vraag direct via hun licentiepagina een tijdelijke licentie aan.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

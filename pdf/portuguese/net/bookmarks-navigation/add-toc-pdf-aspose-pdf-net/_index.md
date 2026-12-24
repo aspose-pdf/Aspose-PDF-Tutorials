@@ -142,16 +142,21 @@ Você domina a adição de um TOC a PDFs usando o Aspose.PDF para .NET. Este rec
 Pronto para experimentar? Acesse os recursos abaixo para mais informações.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF .NET?**
-   - Uma biblioteca abrangente para manipulação de PDF em aplicativos .NET.
-2. **Posso adicionar um TOC a um documento de várias páginas?**
-   - Sim, seguindo este guia você pode inserir uma página de índice no início de qualquer PDF com várias páginas.
-3. **Como lidar com permissões ao salvar arquivos?**
-   - Certifique-se de que seu aplicativo tenha acesso de gravação ao diretório de saída especificado no código.
-4. **Existe um limite de quantos títulos posso adicionar ao TOC?**
-   - Não, você pode adicionar quantos títulos forem necessários, embora o desempenho possa variar com documentos muito grandes.
-5. **E se meu PDF estiver protegido por senha?**
-   - Desbloqueie-o primeiro usando os recursos de descriptografia do Aspose.PDF antes de fazer modificações.
+
+**O que é Aspose.PDF .NET?**  
+Uma biblioteca abrangente para manipulação de PDF em aplicativos .NET.
+
+**Posso adicionar um TOC a um documento de várias páginas?**  
+Sim, seguindo este guia você pode inserir uma página de índice no início de qualquer PDF com várias páginas.
+
+**Como lidar com permissões ao salvar arquivos?**  
+Certifique-se de que seu aplicativo tenha acesso de gravação ao diretório de saída especificado no código.
+
+**Existe um limite de quantos títulos posso adicionar ao TOC?**  
+Não, você pode adicionar quantos títulos forem necessários, embora o desempenho possa variar com documentos muito grandes.
+
+**E se meu PDF estiver protegido por senha?**  
+Desbloqueie-o primeiro usando os recursos de descriptografia do Aspose.PDF antes de fazer modificações.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

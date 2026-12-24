@@ -128,16 +128,21 @@ Para garantizar un rendimiento fluido al utilizar Aspose.PDF:
 En esta guía, hemos explorado cómo añadir sellos de página con Aspose.PDF para .NET. Siguiendo estos pasos, puede mejorar sus documentos PDF con sellos personalizados o marcas de agua adaptadas a páginas específicas. Considere experimentar más explorando otras funciones de Aspose.PDF, como añadir encabezados y pies de página o modificar la configuración de seguridad del documento.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de Aspose.PDF para .NET?**
-   - Se utiliza para crear, editar y convertir documentos PDF en un entorno .NET.
-2. **¿Cómo puedo asegurarme de que mi sello aparezca correctamente en la página?**
-   - Ajustar el `SetOrigin` coordenadas para posicionar su sello con precisión.
-3. **¿Puedo aplicar sellos a todas las páginas de un documento?**
-   - Sí, mediante la configuración `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **¿Qué debo hacer si mi aplicación funciona lentamente al procesar archivos PDF?**
-   - Verifique la gestión de recursos y considere el procesamiento asincrónico para operaciones en lotes grandes.
-5. **¿Cómo puedo obtener ayuda con los problemas de Aspose.PDF?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda.
+
+**¿Cuál es el uso principal de Aspose.PDF para .NET?**  
+Se utiliza para crear, editar y convertir documentos PDF en un entorno .NET.
+
+**¿Cómo puedo asegurarme de que mi sello aparezca correctamente en la página?**  
+Ajustar el `SetOrigin` coordenadas para posicionar su sello con precisión.
+
+**¿Puedo aplicar sellos a todas las páginas de un documento?**  
+Sí, mediante la configuración `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**¿Qué debo hacer si mi aplicación funciona lentamente al procesar archivos PDF?**  
+Verifique la gestión de recursos y considere el procesamiento asincrónico para operaciones en lotes grandes.
+
+**¿Cómo puedo obtener ayuda con los problemas de Aspose.PDF?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda.
 
 ## Recursos
 - **Documentación**: Profundice en las funciones en [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/net/)

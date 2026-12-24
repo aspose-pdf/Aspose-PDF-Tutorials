@@ -113,16 +113,22 @@ Vous avez appris à améliorer les formulaires PDF en ajoutant des éléments de
 - Envisagez d’intégrer vos tâches de manipulation de PDF dans des projets ou des systèmes plus vastes.
 Prêt à essayer ? Implémentez ces solutions dans votre prochain projet et découvrez comment elles peuvent optimiser vos processus !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante pour créer, éditer et manipuler des documents PDF par programmation à l'aide des technologies .NET.
-2. **Puis-je ajouter des éléments de liste à un champ de formulaire existant ?**
-   - Oui, vous pouvez mettre à jour n'importe quel champ de formulaire dans un PDF en utilisant les méthodes fournies par `FormEditor`.
-3. **Existe-t-il une limite au nombre d’éléments que je peux ajouter à une liste déroulante ?**
-   - Il n'y a pas de limite inhérente définie par Aspose.PDF pour .NET, mais les limites pratiques peuvent dépendre des performances et de la convivialité.
-4. **Comment gérer les erreurs lorsque je travaille avec des formulaires PDF ?**
-   - Implémentez des blocs try-catch dans votre code pour gérer les exceptions avec élégance et consigner tous les problèmes pour le débogage.
-5. **Puis-je ajouter d’autres types de champs en utilisant Aspose.PDF ?**
-   - Absolument ! Aspose.PDF prend en charge différents types de champs, notamment les zones de texte, les cases à cocher, les boutons radio, etc.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante pour créer, éditer et manipuler des documents PDF par programmation à l'aide des technologies .NET.
+
+**Puis-je ajouter des éléments de liste à un champ de formulaire existant ?**  
+Oui, vous pouvez mettre à jour n'importe quel champ de formulaire dans un PDF en utilisant les méthodes fournies par `FormEditor`.
+
+**Existe-t-il une limite au nombre d’éléments que je peux ajouter à une liste déroulante ?**  
+Il n'y a pas de limite inhérente définie par Aspose.PDF pour .NET, mais les limites pratiques peuvent dépendre des performances et de la convivialité.
+
+**Comment gérer les erreurs lorsque je travaille avec des formulaires PDF ?**  
+Implémentez des blocs try-catch dans votre code pour gérer les exceptions avec élégance et consigner tous les problèmes pour le débogage.
+
+**Puis-je ajouter d’autres types de champs en utilisant Aspose.PDF ?**  
+Absolument ! Aspose.PDF prend en charge différents types de champs, notamment les zones de texte, les cases à cocher, les boutons radio, etc.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)
 - [Télécharger](https://releases.aspose.com/pdf/net/)

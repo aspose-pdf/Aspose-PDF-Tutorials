@@ -175,20 +175,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u een PDF kunt converteren naar
 
 ## FAQ-sectie
 
-1. **Wat is het Bradley-algoritme?**
-   - Het Bradley-algoritme is een drempelmethode die bij beeldverwerking wordt gebruikt om grijstintenafbeeldingen om te zetten in binaire vorm. Hierbij wordt het contrast verbeterd door pixels zwart of wit te maken op basis van een berekende drempelwaarde.
+**Wat is het Bradley-algoritme?**  
+Het Bradley-algoritme is een drempelmethode die bij beeldverwerking wordt gebruikt om grijstintenafbeeldingen om te zetten in binaire vorm. Hierbij wordt het contrast verbeterd door pixels zwart of wit te maken op basis van een berekende drempelwaarde.
 
-2. **Kan ik meerdere PDF-pagina's tegelijk verwerken?**
-   - Ja, u kunt de `TiffDevice.Process` Methode om meerdere pagina's te verwerken door paginabereiken op te geven of door over alle documentpagina's te itereren.
+**Kan ik meerdere PDF-pagina's tegelijk verwerken?**  
+Ja, u kunt de `TiffDevice.Process` Methode om meerdere pagina's te verwerken door paginabereiken op te geven of door over alle documentpagina's te itereren.
 
-3. **Wat zijn enkele alternatieve compressietypen voor TIFF-afbeeldingen?**
-   - Naast LZW zijn JPEG en ZIP ook populaire opties. Deze bieden elk een andere balans tussen bestandsgrootte en beeldkwaliteit.
+**Wat zijn enkele alternatieve compressietypen voor TIFF-afbeeldingen?**  
+Naast LZW zijn JPEG en ZIP ook populaire opties. Deze bieden elk een andere balans tussen bestandsgrootte en beeldkwaliteit.
 
-4. **Hoe kan ik problemen met de installatie van Aspose.PDF oplossen?**
-   - Zorg ervoor dat uw .NET-omgeving correct is ingesteld en dat u de nieuwste versie van Aspose.PDF hebt geïnstalleerd. Controleer op compatibiliteitsproblemen of ontbrekende afhankelijkheden.
+**Hoe kan ik problemen met de installatie van Aspose.PDF oplossen?**  
+Zorg ervoor dat uw .NET-omgeving correct is ingesteld en dat u de nieuwste versie van Aspose.PDF hebt geïnstalleerd. Controleer op compatibiliteitsproblemen of ontbrekende afhankelijkheden.
 
-5. **Wat zijn enkele veelvoorkomende gebruiksgevallen voor gebinariseerde afbeeldingen?**
-   - Gebinariseerde afbeeldingen worden gebruikt bij OCR, beeldanalyse, voorverwerking van machinaal leren en digitale archivering vanwege hun eenvoud en beperkte datagrootte.
+**Wat zijn enkele veelvoorkomende gebruiksgevallen voor gebinariseerde afbeeldingen?**  
+Gebinariseerde afbeeldingen worden gebruikt bij OCR, beeldanalyse, voorverwerking van machinaal leren en digitale archivering vanwege hun eenvoud en beperkte datagrootte.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

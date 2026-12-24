@@ -154,20 +154,20 @@ Dans ce tutoriel, nous avons découvert comment utiliser Aspose.PDF pour .NET po
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque qui permet aux développeurs de créer, modifier et extraire des données à partir de fichiers PDF à l'aide de .NET.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque qui permet aux développeurs de créer, modifier et extraire des données à partir de fichiers PDF à l'aide de .NET.
 
-2. **Comment gérer efficacement les PDF volumineux ?**
-   - Envisagez d’extraire le texte en morceaux ou en pages plus petits pour gérer l’utilisation de la mémoire.
+**Comment gérer efficacement les PDF volumineux ?**  
+Envisagez d’extraire le texte en morceaux ou en pages plus petits pour gérer l’utilisation de la mémoire.
 
-3. **Aspose.PDF peut-il fonctionner avec des PDF cryptés ?**
-   - Oui, mais vous aurez besoin du mot de passe de décryptage pour les ouvrir et les traiter.
+**Aspose.PDF peut-il fonctionner avec des PDF cryptés ?**  
+Oui, mais vous aurez besoin du mot de passe de décryptage pour les ouvrir et les traiter.
 
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF pour .NET ?**
-   - Assurez-vous d’avoir la configuration de licence correcte si vous rencontrez des limitations dans une version d’essai.
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF pour .NET ?**  
+Assurez-vous d’avoir la configuration de licence correcte si vous rencontrez des limitations dans une version d’essai.
 
-5. **Comment améliorer la précision de l’extraction ?**
-   - Utiliser `TextExtractionOptions.TextFormattingMode.Pure` pour conserver la mise en forme d'origine, ce qui améliore souvent la précision.
+**Comment améliorer la précision de l’extraction ?**  
+Utiliser `TextExtractionOptions.TextFormattingMode.Pure` pour conserver la mise en forme d'origine, ce qui améliore souvent la précision.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -182,20 +182,20 @@ Készen állsz a mélyebb elmélyülésre? Alkalmazd ezeket a technikákat a kö
 
 ## GYIK szekció
 
-1. **Hogyan tudom megváltoztatni egy téglalap színét?**
-   - Módosítsa a `FillColor` a tulajdona `Rectangle` tárgy bármilyen kívánt színre váltása `Color.Red`, `Color.Blue`, stb.
+**Hogyan tudom megváltoztatni egy téglalap színét?**  
+Módosítsa a `FillColor` a tulajdona `Rectangle` tárgy bármilyen kívánt színre váltása `Color.Red`, `Color.Blue`, stb.
 
-2. **Mit vezérel a Z-Index az Aspose.PDF fájlban?**
-   - A z-index határozza meg az alakzatok rétegezési sorrendjét egy PDF oldalon, ahol a magasabb értékek az alacsonyabbak felett jelennek meg.
+**Mit vezérel a Z-Index az Aspose.PDF fájlban?**  
+A z-index határozza meg az alakzatok rétegezési sorrendjét egy PDF oldalon, ahol a magasabb értékek az alacsonyabbak felett jelennek meg.
 
-3. **Hozzáadhatok szöveget a téglalapok mellett a PDF-emhez?**
-   - Igen, használom `TextFragment` vagy `TextBuilder` osztályok a szöveg dokumentumban való elhelyezéséhez és testreszabásához.
+**Hozzáadhatok szöveget a téglalapok mellett a PDF-emhez?**  
+Igen, használom `TextFragment` vagy `TextBuilder` osztályok a szöveg dokumentumban való elhelyezéséhez és testreszabásához.
 
-4. **Lehetséges a PDF fájlok különböző formátumokban történő mentése az Aspose.PDF segítségével?**
-   - Az Aspose.PDF természetesen támogatja a HTML, képek (JPEG/PNG) és egyebek formátumokba való konvertálást.
+**Lehetséges a PDF fájlok különböző formátumokban történő mentése az Aspose.PDF segítségével?**  
+Az Aspose.PDF természetesen támogatja a HTML, képek (JPEG/PNG) és egyebek formátumokba való konvertálást.
 
-5. **Hogyan kezelhetem a nagyméretű PDF-fájlok feldolgozását az Aspose.PDF segítségével?**
-   - Használjon kötegelt feldolgozási technikákat, és kezelje gondosan az erőforrásokat a memória-túlcsordulási problémák elkerülése érdekében.
+**Hogyan kezelhetem a nagyméretű PDF-fájlok feldolgozását az Aspose.PDF segítségével?**  
+Használjon kötegelt feldolgozási technikákat, és kezelje gondosan az erőforrásokat a memória-túlcsordulási problémák elkerülése érdekében.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://docs.aspose.com/pdf/net/)

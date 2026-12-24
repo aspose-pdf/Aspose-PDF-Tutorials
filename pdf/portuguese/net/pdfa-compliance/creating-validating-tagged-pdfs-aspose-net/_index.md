@@ -153,16 +153,21 @@ Você aprendeu a criar e validar documentos PDF marcados usando o Aspose.PDF par
 Explore recursos avançados do Aspose.PDF ou integre essas funcionalidades em aplicativos maiores.
 
 ## Seção de perguntas frequentes
-1. **O que é um PDF marcado?**
-   - Um PDF marcado inclui metadados que descrevem a estrutura e os elementos, auxiliando ferramentas de acessibilidade como leitores de tela.
-2. **Como posso garantir que meus PDFs sejam acessíveis?**
-   - Use o Aspose.PDF para criar documentos estruturados com tags, validando-os quanto à conformidade usando os padrões PDF/UA.
-3. **O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**
-   - Sim, mas sempre considere práticas de gerenciamento de memória ao processar arquivos grandes.
-4. **E se meu documento não estiver em conformidade após a validação?**
-   - Revise o arquivo de log gerado durante a validação para identificar elementos não compatíveis e ajuste seu documento adequadamente.
-5. **Há suporte para outros idiomas além do inglês no Aspose.PDF?**
-   - Sim, defina vários atributos de idioma usando `SetLanguage` método, apoiando padrões internacionais de acessibilidade.
+
+**O que é um PDF marcado?**  
+Um PDF marcado inclui metadados que descrevem a estrutura e os elementos, auxiliando ferramentas de acessibilidade como leitores de tela.
+
+**Como posso garantir que meus PDFs sejam acessíveis?**  
+Use o Aspose.PDF para criar documentos estruturados com tags, validando-os quanto à conformidade usando os padrões PDF/UA.
+
+**O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**  
+Sim, mas sempre considere práticas de gerenciamento de memória ao processar arquivos grandes.
+
+**E se meu documento não estiver em conformidade após a validação?**  
+Revise o arquivo de log gerado durante a validação para identificar elementos não compatíveis e ajuste seu documento adequadamente.
+
+**Há suporte para outros idiomas além do inglês no Aspose.PDF?**  
+Sim, defina vários atributos de idioma usando `SetLanguage` método, apoiando padrões internacionais de acessibilidade.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -145,16 +145,21 @@ Panduan ini telah memandu Anda melalui berbagai kemampuan hebat Aspose.PDF untuk
 **Langkah Berikutnya**Bereksperimenlah dengan berbagai tindakan JavaScript atau jelajahi fitur tambahan yang ditawarkan oleh Aspose.PDF untuk menyesuaikan PDF Anda lebih lanjut.
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**
-   - Unduh versi terbaru dari NuGet, atur lisensi, dan inisialisasi dalam proyek Anda.
-2. **Bisakah JavaScript ditambahkan ke semua halaman?**
-   - Ya, Anda dapat menetapkan tindakan secara individual atau mengulang halaman untuk menerapkan skrip secara global.
-3. **Apa masalah umum saat menyimpan PDF?**
-   - Pastikan jalur ditentukan dengan benar dan dokumen tidak dikunci oleh proses lain.
-4. **Apakah Aspose.PDF gratis untuk penggunaan komersial?**
-   - Versi uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan komersial jangka panjang.
-5. **Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**
-   - Manfaatkan teknik yang menghemat memori dan pertimbangkan pemrosesan dalam potongan-potongan jika perlu.
+
+**Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**  
+Unduh versi terbaru dari NuGet, atur lisensi, dan inisialisasi dalam proyek Anda.
+
+**Bisakah JavaScript ditambahkan ke semua halaman?**  
+Ya, Anda dapat menetapkan tindakan secara individual atau mengulang halaman untuk menerapkan skrip secara global.
+
+**Apa masalah umum saat menyimpan PDF?**  
+Pastikan jalur ditentukan dengan benar dan dokumen tidak dikunci oleh proses lain.
+
+**Apakah Aspose.PDF gratis untuk penggunaan komersial?**  
+Versi uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan komersial jangka panjang.
+
+**Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**  
+Manfaatkan teknik yang menghemat memori dan pertimbangkan pemrosesan dalam potongan-potongan jika perlu.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

@@ -130,16 +130,20 @@ Como siguiente paso, considere profundizar en otras funciones que ofrece Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito principal de crear enlaces a documentos PDF?**
-   - Para mejorar la navegación del usuario dentro de documentos grandes.
-2. **¿Puedo vincular a URL externas usando Aspose.PDF?**
-   - Sí, puedes crear hipervínculos a páginas web y otros archivos PDF.
-3. **¿Cómo manejo las excepciones al trabajar con archivos PDF en Aspose.PDF?**
-   - Utilice bloques try-catch para gestionar errores relacionados con el acceso a archivos o parámetros no válidos.
-4. **¿Es posible personalizar la apariencia de los enlaces dentro de un PDF?**
-   - Sí, puede modificar los colores y estilos de los enlaces utilizando opciones de configuración adicionales.
-5. **¿Cuáles son algunos problemas comunes al crear enlaces de documentos en Aspose.PDF?**
-   - Los desafíos más comunes incluyen dimensiones de rectángulo incorrectas y errores de ruta.
+**¿Cuál es el propósito principal de crear enlaces a documentos PDF?**  
+Para mejorar la navegación del usuario dentro de documentos grandes.
+
+**¿Puedo vincular a URL externas usando Aspose.PDF?**  
+Sí, puedes crear hipervínculos a páginas web y otros archivos PDF.
+
+**¿Cómo manejo las excepciones al trabajar con archivos PDF en Aspose.PDF?**  
+Utilice bloques try-catch para gestionar errores relacionados con el acceso a archivos o parámetros no válidos.
+
+**¿Es posible personalizar la apariencia de los enlaces dentro de un PDF?**  
+Sí, puede modificar los colores y estilos de los enlaces utilizando opciones de configuración adicionales.
+
+**¿Cuáles son algunos problemas comunes al crear enlaces de documentos en Aspose.PDF?**  
+Los desafíos más comunes incluyen dimensiones de rectángulo incorrectas y errores de ruta.
 
 ## Recursos
 Para una mayor exploración y documentación detallada:

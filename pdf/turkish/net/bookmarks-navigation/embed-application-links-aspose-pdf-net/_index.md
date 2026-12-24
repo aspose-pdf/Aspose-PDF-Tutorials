@@ -135,16 +135,20 @@ Daha detaylı rehberlik veya yardım için şu adresi ziyaret edin: [Aspose'un D
 
 ## SSS Bölümü
 
-1. **C# kullanmadan PDF'lere uygulama bağlantıları ekleyebilir miyim?**
-   - Evet, Aspose.PDF Java ve Python için de mevcuttur.
-2. **Aspose.PDF ile uygulama bağlantılarını yerleştirmenin sınırlamaları nelerdir?**
-   - PDF'in kullanılacağı hedef dosyaların veya uygulamaların erişilebilir olduğundan emin olun.
-3. **Çalışmayan bağlantıları nasıl giderebilirim?**
-   - Dosya yollarını, erişilebilirliği kontrol edin ve dikdörtgen koordinatlarının görünür sayfa alanlarına eşlendiğinden emin olun.
-4. **Yerel dosyalar yerine URL'leri açan bağlantılar oluşturmak mümkün müdür?**
-   - Evet, şu yöntemleri kullanın: `CreateWebLink` web sayfaları için.
-5. **PDF'lerdeki uygulama bağlantılarının görünümünü özelleştirebilir miyim?**
-   - Dikdörtgen özelliklerini değiştirerek veya açıklamalar kullanarak özelleştirin.
+**C# kullanmadan PDF'lere uygulama bağlantıları ekleyebilir miyim?**  
+Evet, Aspose.PDF Java ve Python için de mevcuttur.
+
+**Aspose.PDF ile uygulama bağlantılarını yerleştirmenin sınırlamaları nelerdir?**  
+PDF'in kullanılacağı hedef dosyaların veya uygulamaların erişilebilir olduğundan emin olun.
+
+**Çalışmayan bağlantıları nasıl giderebilirim?**  
+Dosya yollarını, erişilebilirliği kontrol edin ve dikdörtgen koordinatlarının görünür sayfa alanlarına eşlendiğinden emin olun.
+
+**Yerel dosyalar yerine URL'leri açan bağlantılar oluşturmak mümkün müdür?**  
+Evet, şu yöntemleri kullanın: `CreateWebLink` web sayfaları için.
+
+**PDF'lerdeki uygulama bağlantılarının görünümünü özelleştirebilir miyim?**  
+Dikdörtgen özelliklerini değiştirerek veya açıklamalar kullanarak özelleştirin.
 
 ## Kaynaklar
 - **Belgeleme**: Kılavuzları ve API referanslarını inceleyin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/).

@@ -161,20 +161,20 @@ doc.Save(dataDir);
 
 ## 常見問題部分
 
-1. **如果我的列沒有如預期自動適應怎麼辦？**
-   - 確保你已設置 `ColumnAdjustment` 到 `AutoFitToWindow`。
+**如果我的列沒有如預期自動適應怎麼辦？**  
+確保你已設置 `ColumnAdjustment` 到 `AutoFitToWindow`。
 
-2. **我可以自訂儲存格內的字體樣式嗎？**
-   - 是的，使用 `TextFragment` 或者 `TextState` 物件以獲得更多樣式選項。
+**我可以自訂儲存格內的字體樣式嗎？**  
+是的，使用 `TextFragment` 或者 `TextState` 物件以獲得更多樣式選項。
 
-3. **Aspose.PDF 的表格大小有限制嗎？**
-   - 該庫支援大型表，但效能可能因係統資源而異。
+**Aspose.PDF 的表格大小有限制嗎？**  
+該庫支援大型表，但效能可能因係統資源而異。
 
-4. **如何處理 PDF 安全功能（如加密）？**
-   - 參考 [Aspose 的文檔](https://reference.aspose.com/pdf/net/) 以獲得有關實施安全功能的指導。
+**如何處理 PDF 安全功能（如加密）？**  
+參考 [Aspose 的文檔](https://reference.aspose.com/pdf/net/) 以獲得有關實施安全功能的指導。
 
-5. **如果遇到問題，我可以在哪裡獲得支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 尋求社區和官方援助。
+**如果遇到問題，我可以在哪裡獲得支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 尋求社區和官方援助。
 
 ## 資源
 

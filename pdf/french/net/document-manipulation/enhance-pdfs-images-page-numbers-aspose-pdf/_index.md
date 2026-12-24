@@ -147,16 +147,20 @@ En suivant ce tutoriel, vous savez désormais comment ajouter des images et des 
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour Aspose.PDF ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions.
-2. **Puis-je ajouter plusieurs images à un en-tête PDF ?**
-   - Oui, créez simplement des éléments supplémentaires `Image` objets et les ajouter à la `header.Paragraphs`.
-3. **Que faire si le chemin de mon fichier image est incorrect ?**
-   - Assurez-vous que le chemin spécifié est correct et accessible depuis l'environnement d'exécution de votre application.
-4. **Comment puis-je garantir que les numéros de page sont mis à jour de manière dynamique sur toutes les pages ?**
-   - Le `$p of $P` syntaxe dans le `TextFragment` assure une mise à jour dynamique pour chaque page.
-5. **Est-il possible de modifier la police et la taille du texte du numéro de page ?**
-   - Oui, personnalisez votre `TextFragment` avec différentes polices et tailles en utilisant des propriétés telles que `txt.TextState.FontSize`.
+**Comment obtenir une licence temporaire pour Aspose.PDF ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions.
+
+**Puis-je ajouter plusieurs images à un en-tête PDF ?**  
+Oui, créez simplement des éléments supplémentaires `Image` objets et les ajouter à la `header.Paragraphs`.
+
+**Que faire si le chemin de mon fichier image est incorrect ?**  
+Assurez-vous que le chemin spécifié est correct et accessible depuis l'environnement d'exécution de votre application.
+
+**Comment puis-je garantir que les numéros de page sont mis à jour de manière dynamique sur toutes les pages ?**  
+Le `$p of $P` syntaxe dans le `TextFragment` assure une mise à jour dynamique pour chaque page.
+
+**Est-il possible de modifier la police et la taille du texte du numéro de page ?**  
+Oui, personnalisez votre `TextFragment` avec différentes polices et tailles en utilisant des propriétés telles que `txt.TextState.FontSize`.
 
 ## Ressources
 

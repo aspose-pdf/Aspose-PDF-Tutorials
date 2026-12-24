@@ -145,16 +145,21 @@ En suivant ce guide, vous avez appris à configurer l'URL d'un bouton d'envoi da
 Pour une exploration plus approfondie, envisagez d'approfondir d'autres fonctionnalités offertes par Aspose.PDF, telles que le remplissage de formulaires ou la gestion des annotations.
 
 ## Section FAQ
-1. **Quel est le but de définir une URL de bouton d’envoi dans un PDF ?**
-   - Il automatise le processus de soumission des formulaires intégrés dans les fichiers PDF.
-2. **Puis-je utiliser cette fonctionnalité avec n’importe quel éditeur PDF ?**
-   - Cette implémentation spécifique nécessite Aspose.PDF pour .NET.
-3. **Comment résoudre le problème si mon bouton d’envoi ne fonctionne pas ?**
-   - Vérifiez le nom du champ et le format de l’URL ; vérifiez la connectivité réseau.
-4. **Existe-t-il une limite au nombre de soumissions par document ?**
-   - Il n'y a pas de limitations inhérentes, mais des contraintes côté serveur peuvent s'appliquer.
-5. **Cette fonctionnalité peut-elle être intégrée à d’autres systèmes comme un logiciel CRM ?**
-   - Oui, en configurant l'URL de soumission sur le point de terminaison API de votre CRM.
+
+**Quel est le but de définir une URL de bouton d’envoi dans un PDF ?**  
+Il automatise le processus de soumission des formulaires intégrés dans les fichiers PDF.
+
+**Puis-je utiliser cette fonctionnalité avec n’importe quel éditeur PDF ?**  
+Cette implémentation spécifique nécessite Aspose.PDF pour .NET.
+
+**Comment résoudre le problème si mon bouton d’envoi ne fonctionne pas ?**  
+Vérifiez le nom du champ et le format de l’URL ; vérifiez la connectivité réseau.
+
+**Existe-t-il une limite au nombre de soumissions par document ?**  
+Il n'y a pas de limitations inhérentes, mais des contraintes côté serveur peuvent s'appliquer.
+
+**Cette fonctionnalité peut-elle être intégrée à d’autres systèmes comme un logiciel CRM ?**  
+Oui, en configurant l'URL de soumission sur le point de terminaison API de votre CRM.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

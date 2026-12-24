@@ -144,20 +144,20 @@ Tworzenie plików PDF z niestandardowymi marginesami stron i rysowanie linii to 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie dokumentów PDF w aplikacjach .NET.
+**Czym jest Aspose.PDF dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie dokumentów PDF w aplikacjach .NET.
 
-2. **Czy mogę ustawić różne marginesy dla każdej strony?**
-   - Tak, możesz dostosować `Margin` właściwości osobno dla każdej strony w dokumencie.
+**Czy mogę ustawić różne marginesy dla każdej strony?**  
+Tak, możesz dostosować `Margin` właściwości osobno dla każdej strony w dokumencie.
 
-3. **Jak sprawić, żeby linie były widoczne na tle?**
-   - Ustaw kolor linii na kontrastowy odcień za pomocą `Color` własność `Line` obiekt.
+**Jak sprawić, żeby linie były widoczne na tle?**  
+Ustaw kolor linii na kontrastowy odcień za pomocą `Color` własność `Line` obiekt.
 
-4. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
-   - Można korzystać z licencji tymczasowej lub zakupić pełną wersję, która oferuje rozszerzone funkcje i wsparcie.
+**Czy korzystanie z Aspose.PDF jest bezpłatne?**  
+Można korzystać z licencji tymczasowej lub zakupić pełną wersję, która oferuje rozszerzone funkcje i wsparcie.
 
-5. **Czy mogę rysować inne kształty oprócz linii?**
-   - Oczywiście, Aspose.PDF obsługuje różne kształty, takie jak prostokąty, elipsy i wielokąty.
+**Czy mogę rysować inne kształty oprócz linii?**  
+Oczywiście, Aspose.PDF obsługuje różne kształty, takie jak prostokąty, elipsy i wielokąty.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

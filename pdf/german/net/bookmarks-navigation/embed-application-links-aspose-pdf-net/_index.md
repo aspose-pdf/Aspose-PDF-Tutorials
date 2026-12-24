@@ -135,16 +135,20 @@ Ausführlichere Anleitungen und Hilfe finden Sie unter [Asposes Support-Forum](h
 
 ## FAQ-Bereich
 
-1. **Kann ich Anwendungslinks in PDFs einbetten, ohne C# zu verwenden?**
-   - Ja, Aspose.PDF ist auch für Java und Python verfügbar.
-2. **Welche Einschränkungen gibt es beim Einbetten von Anwendungslinks mit Aspose.PDF?**
-   - Stellen Sie sicher, dass auf die Zieldateien oder Anwendungen zugegriffen werden kann, wenn das PDF verwendet wird.
-3. **Wie behebe ich Probleme mit nicht funktionierenden Links?**
-   - Überprüfen Sie die Dateipfade und die Zugänglichkeit und stellen Sie sicher, dass die Rechteckkoordinaten den sichtbaren Seitenbereichen zugeordnet sind.
-4. **Ist es möglich, Links zu erstellen, die URLs statt lokaler Dateien öffnen?**
-   - Ja, verwenden Sie Methoden wie `CreateWebLink` für Webseiten.
-5. **Kann ich das Erscheinungsbild von Anwendungslinks in PDFs anpassen?**
-   - Passen Sie die Eigenschaften des Rechtecks an, indem Sie es ändern oder Anmerkungen verwenden.
+**Kann ich Anwendungslinks in PDFs einbetten, ohne C# zu verwenden?**  
+Ja, Aspose.PDF ist auch für Java und Python verfügbar.
+
+**Welche Einschränkungen gibt es beim Einbetten von Anwendungslinks mit Aspose.PDF?**  
+Stellen Sie sicher, dass auf die Zieldateien oder Anwendungen zugegriffen werden kann, wenn das PDF verwendet wird.
+
+**Wie behebe ich Probleme mit nicht funktionierenden Links?**  
+Überprüfen Sie die Dateipfade und die Zugänglichkeit und stellen Sie sicher, dass die Rechteckkoordinaten den sichtbaren Seitenbereichen zugeordnet sind.
+
+**Ist es möglich, Links zu erstellen, die URLs statt lokaler Dateien öffnen?**  
+Ja, verwenden Sie Methoden wie `CreateWebLink` für Webseiten.
+
+**Kann ich das Erscheinungsbild von Anwendungslinks in PDFs anpassen?**  
+Passen Sie die Eigenschaften des Rechtecks an, indem Sie es ändern oder Anmerkungen verwenden.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie Anleitungen und API-Referenzen unter [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/).

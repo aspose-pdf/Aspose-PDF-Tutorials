@@ -148,20 +148,20 @@ Untuk lebih mengeksplorasi kemampuan Aspose.PDF, pertimbangkan untuk mempelajari
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka canggih yang memungkinkan manipulasi PDF tingkat lanjut dalam aplikasi .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka canggih yang memungkinkan manipulasi PDF tingkat lanjut dalam aplikasi .NET.
 
-2. **Bisakah saya menggunakan Aspose.PDF di Linux?**
-   - Ya, Aspose.PDF mendukung .NET Core, membuatnya kompatibel dengan lingkungan Linux.
+**Bisakah saya menggunakan Aspose.PDF di Linux?**  
+Ya, Aspose.PDF mendukung .NET Core, membuatnya kompatibel dengan lingkungan Linux.
 
-3. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan metode hemat memori dan pemrosesan batch untuk mengelola penggunaan sumber daya secara efektif.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan metode hemat memori dan pemrosesan batch untuk mengelola penggunaan sumber daya secara efektif.
 
-4. **Apakah ada dukungan untuk ekstraksi prangko multi-halaman?**
-   - Ya, ulangi setiap halaman menggunakan `GetStamps` untuk mengekstrak prangko dari beberapa halaman.
+**Apakah ada dukungan untuk ekstraksi prangko multi-halaman?**  
+Ya, ulangi setiap halaman menggunakan `GetStamps` untuk mengekstrak prangko dari beberapa halaman.
 
-5. **Dalam format apa gambar yang diekstrak dapat disimpan?**
-   - Aspose.PDF mendukung berbagai format gambar seperti JPEG, PNG, dan BMP.
+**Dalam format apa gambar yang diekstrak dapat disimpan?**  
+Aspose.PDF mendukung berbagai format gambar seperti JPEG, PNG, dan BMP.
 
 ## Sumber daya
 

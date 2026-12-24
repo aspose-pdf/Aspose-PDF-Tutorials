@@ -142,16 +142,21 @@ Seguindo este guia, você aprendeu a usar o Aspose.PDF para .NET de forma eficaz
 Experimente implementar essas técnicas em seu próximo projeto e veja como elas podem melhorar a qualidade dos seus PDFs!
 
 ## Seção de perguntas frequentes
-1. **Posso aplicar estilos a todos os campos de uma só vez?**
-   - Sim, itere pelos campos do formulário usando `form.FormFields` e aplicar as configurações individualmente.
-2. **Como lidar com erros no Aspose.PDF?**
-   - Use blocos try-catch em seu código para capturar exceções e registrá-las para depuração.
-3. **Existe um limite para o número de personalizações?**
-   - Embora os limites práticos dependam do tamanho do arquivo e dos recursos do sistema, o Aspose.PDF é robusto o suficiente para ampla personalização.
-4. **E se eu precisar de suporte ou tiver dúvidas específicas?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para fazer perguntas e compartilhar suas experiências.
-5. **Essas personalizações podem ser automatizadas no processamento em lote?**
-   - Com certeza! O Aspose.PDF suporta operações em lote, o que o torna ideal para processar vários arquivos simultaneamente.
+
+**Posso aplicar estilos a todos os campos de uma só vez?**  
+Sim, itere pelos campos do formulário usando `form.FormFields` e aplicar as configurações individualmente.
+
+**Como lidar com erros no Aspose.PDF?**  
+Use blocos try-catch em seu código para capturar exceções e registrá-las para depuração.
+
+**Existe um limite para o número de personalizações?**  
+Embora os limites práticos dependam do tamanho do arquivo e dos recursos do sistema, o Aspose.PDF é robusto o suficiente para ampla personalização.
+
+**E se eu precisar de suporte ou tiver dúvidas específicas?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para fazer perguntas e compartilhar suas experiências.
+
+**Essas personalizações podem ser automatizadas no processamento em lote?**  
+Com certeza! O Aspose.PDF suporta operações em lote, o que o torna ideal para processar vários arquivos simultaneamente.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

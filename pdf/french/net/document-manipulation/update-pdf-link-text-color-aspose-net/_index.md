@@ -130,20 +130,21 @@ Vous savez maintenant comment mettre à jour les couleurs des liens dans les fic
 Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités d’Aspose.PDF, telles que la manipulation de formulaires ou les signatures numériques, pour améliorer encore les capacités de votre application.
 
 ## Section FAQ
-1. **Quelle est la fonction principale d'Aspose.PDF pour .NET ?**
-   - Il permet aux développeurs de créer, modifier et manipuler des fichiers PDF dans leurs applications.
 
-2. **Puis-je modifier la couleur du texte dans d’autres parties d’un PDF ?**
-   - Oui, des méthodes similaires peuvent être utilisées pour mettre à jour la couleur de n’importe quel texte en identifiant son emplacement.
+**Quelle est la fonction principale d'Aspose.PDF pour .NET ?**  
+Il permet aux développeurs de créer, modifier et manipuler des fichiers PDF dans leurs applications.
 
-3. **Que faire si mon document contient plusieurs pages avec des liens ?**
-   - Vous devrez parcourir chaque page et appliquer la même logique que celle indiquée.
+**Puis-je modifier la couleur du texte dans d’autres parties d’un PDF ?**  
+Oui, des méthodes similaires peuvent être utilisées pour mettre à jour la couleur de n’importe quel texte en identifiant son emplacement.
 
-4. **Comment gérer les licences à usage commercial ?**
-   - Visite [Portail d'achat d'Aspose](https://purchase.aspose.com/buy) pour les options de licence.
+**Que faire si mon document contient plusieurs pages avec des liens ?**  
+Vous devrez parcourir chaque page et appliquer la même logique que celle indiquée.
 
-5. **Quels sont les problèmes courants lors de la mise à jour des couleurs des liens ?**
-   - Assurez-vous que votre zone de recherche est correctement définie et que les annotations sont identifiées avec précision pour éviter de manquer des fragments de texte.
+**Comment gérer les licences à usage commercial ?**  
+Visite [Portail d'achat d'Aspose](https://purchase.aspose.com/buy) pour les options de licence.
+
+**Quels sont les problèmes courants lors de la mise à jour des couleurs des liens ?**  
+Assurez-vous que votre zone de recherche est correctement définie et que les annotations sont identifiées avec précision pour éviter de manquer des fragments de texte.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

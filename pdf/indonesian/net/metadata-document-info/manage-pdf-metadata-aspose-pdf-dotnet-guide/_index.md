@@ -139,20 +139,21 @@ Anda telah berhasil mempelajari cara mengelola metadata PDF menggunakan Aspose.P
 - Jelajahi kemungkinan integrasi dengan layanan cloud untuk alur kerja otomatis.
 
 ## Bagian FAQ
-1. **Bagaimana cara memasang Aspose.PDF di proyek saya?**
-   - Gunakan manajer paket NuGet, .NET CLI, atau Manajer Paket untuk menambahkan Aspose.PDF ke solusi Anda.
 
-2. **Bisakah saya memperbarui metadata tanpa membuka berkas PDF?**
-   - Tidak, Anda harus membuka dokumen menggunakan Aspose.PDF `Document` kelas sebelum mengakses propertinya.
+**Bagaimana cara memasang Aspose.PDF di proyek saya?**  
+Gunakan manajer paket NuGet, .NET CLI, atau Manajer Paket untuk menambahkan Aspose.PDF ke solusi Anda.
 
-3. **Apa saja masalah umum saat mengatur informasi PDF?**
-   - Pastikan PDF masukan tidak rusak dan jalur ke file ditentukan dengan benar.
+**Bisakah saya memperbarui metadata tanpa membuka berkas PDF?**  
+Tidak, Anda harus membuka dokumen menggunakan Aspose.PDF `Document` kelas sebelum mengakses propertinya.
 
-4. **Apakah ada batasan berapa banyak dokumen yang dapat saya proses sekaligus?**
-   - Tidak ada batasan yang pasti, tetapi kinerja dapat menurun jika jumlah data atau ukuran file sangat besar.
+**Apa saja masalah umum saat mengatur informasi PDF?**  
+Pastikan PDF masukan tidak rusak dan jalur ke file ditentukan dengan benar.
 
-5. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**
-   - Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) di situs web Aspose untuk memintanya.
+**Apakah ada batasan berapa banyak dokumen yang dapat saya proses sekaligus?**  
+Tidak ada batasan yang pasti, tetapi kinerja dapat menurun jika jumlah data atau ukuran file sangat besar.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**  
+Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) di situs web Aspose untuk memintanya.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci dan referensi API di [Dokumentasi Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

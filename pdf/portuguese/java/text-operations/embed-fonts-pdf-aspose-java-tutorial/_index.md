@@ -149,20 +149,20 @@ Neste tutorial, abordamos como incorporar fontes em arquivos PDF usando o Aspose
 
 ## Seção de perguntas frequentes
 
-1. **O que é um problema de incorporação de fonte?**
-   - Problemas de incorporação de fontes ocorrem quando as fontes não são incluídas no próprio arquivo PDF, resultando em exibição inconsistente em diferentes visualizadores.
+**O que é um problema de incorporação de fonte?**  
+Problemas de incorporação de fontes ocorrem quando as fontes não são incluídas no próprio arquivo PDF, resultando em exibição inconsistente em diferentes visualizadores.
 
-2. **Como o Aspose.PDF lida com a incorporação de fontes?**
-   - O Aspose.PDF incorpora automaticamente fontes que ainda não foram incorporadas durante o processamento do documento.
+**Como o Aspose.PDF lida com a incorporação de fontes?**  
+O Aspose.PDF incorpora automaticamente fontes que ainda não foram incorporadas durante o processamento do documento.
 
-3. **Posso usar esse recurso com licenças de teste gratuitas?**
-   - Sim, você pode testar todos os recursos do Aspose.PDF usando uma licença temporária para fins de avaliação.
+**Posso usar esse recurso com licenças de teste gratuitas?**  
+Sim, você pode testar todos os recursos do Aspose.PDF usando uma licença temporária para fins de avaliação.
 
-4. **E se meu PDF for muito grande?**
-   - Considere otimizar seu ambiente Java e gerenciar recursos de forma eficaz para lidar com arquivos maiores sem problemas.
+**E se meu PDF for muito grande?**  
+Considere otimizar seu ambiente Java e gerenciar recursos de forma eficaz para lidar com arquivos maiores sem problemas.
 
-5. **Existem limitações nos tipos de fontes que podem ser incorporadas?**
-   - O Aspose.PDF suporta a incorporação das fontes mais usadas, mas sempre verifique a compatibilidade com licenças ou formatos de fontes específicos.
+**Existem limitações nos tipos de fontes que podem ser incorporadas?**  
+O Aspose.PDF suporta a incorporação das fontes mais usadas, mas sempre verifique a compatibilidade com licenças ou formatos de fontes específicos.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose PDF para Java](https://reference.aspose.com/pdf/java/)

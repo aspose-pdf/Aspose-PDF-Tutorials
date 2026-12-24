@@ -134,16 +134,21 @@ Nauczyłeś się, jak wyodrębniać i zapisywać obrazy z plików PDF za pomocą
 Gotowy, aby to wypróbować? Wdróż te techniki w swoim następnym projekcie i zobacz różnicę!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.PDF dla Java za pomocą Maven?**  
-   Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
-2. **Czy mogę wyodrębnić obrazy ze wszystkich stron pliku PDF?**  
-   Tak, powtórz kolekcję obrazów na każdej stronie za pomocą pętli.
-3. **Co zrobić, jeśli mój plik PDF jest chroniony hasłem?**  
-   Aspose.PDF obsługuje otwieranie zaszyfrowanych dokumentów przy użyciu odpowiedniej metody deszyfrowania.
-4. **Jak zoptymalizować wykorzystanie pamięci podczas przetwarzania dużych plików PDF?**  
-   Korzystaj z przetwarzania wsadowego i efektywnie zarządzaj strumieniami zasobów.
-5. **Czy Aspose.PDF Java nadaje się do zastosowań korporacyjnych?**  
-   Zdecydowanie, jego solidne funkcje sprawiają, że idealnie nadaje się do środowisk o dużych wymaganiach.
+
+**Jak zainstalować Aspose.PDF dla Java za pomocą Maven?**  
+Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
+
+**Czy mogę wyodrębnić obrazy ze wszystkich stron pliku PDF?**  
+Tak, powtórz kolekcję obrazów na każdej stronie za pomocą pętli.
+
+**Co zrobić, jeśli mój plik PDF jest chroniony hasłem?**  
+Aspose.PDF obsługuje otwieranie zaszyfrowanych dokumentów przy użyciu odpowiedniej metody deszyfrowania.
+
+**Jak zoptymalizować wykorzystanie pamięci podczas przetwarzania dużych plików PDF?**  
+Korzystaj z przetwarzania wsadowego i efektywnie zarządzaj strumieniami zasobów.
+
+**Czy Aspose.PDF Java nadaje się do zastosowań korporacyjnych?**  
+Zdecydowanie, jego solidne funkcje sprawiają, że idealnie nadaje się do środowisk o dużych wymaganiach.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -161,20 +161,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này ngay hô
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý trích xuất đa luồng với Aspose.PDF?**
-   - Đảm bảo tính an toàn của luồng bằng cách sử dụng các hoạt động dựa trên phiên bản cho mỗi tệp PDF.
+**Làm thế nào để xử lý trích xuất đa luồng với Aspose.PDF?**  
+Đảm bảo tính an toàn của luồng bằng cách sử dụng các hoạt động dựa trên phiên bản cho mỗi tệp PDF.
 
-2. **Aspose.PDF có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Có, bạn có thể giải mã tài liệu trước hoặc cung cấp mật khẩu trong quá trình liên kết.
+**Aspose.PDF có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu không?**  
+Có, bạn có thể giải mã tài liệu trước hoặc cung cấp mật khẩu trong quá trình liên kết.
 
-3. **Cách tốt nhất để quản lý các tệp PDF lớn bằng Aspose.PDF là gì?**
-   - Sử dụng phương pháp truyền phát và tiết kiệm bộ nhớ để xử lý.
+**Cách tốt nhất để quản lý các tệp PDF lớn bằng Aspose.PDF là gì?**  
+Sử dụng phương pháp truyền phát và tiết kiệm bộ nhớ để xử lý.
 
-4. **Làm thế nào để tích hợp Aspose.PDF với các hệ thống khác như cơ sở dữ liệu?**
-   - Sử dụng tính năng trích xuất dữ liệu để điền thông tin vào các trường cơ sở dữ liệu trực tiếp từ tệp PDF.
+**Làm thế nào để tích hợp Aspose.PDF với các hệ thống khác như cơ sở dữ liệu?**  
+Sử dụng tính năng trích xuất dữ liệu để điền thông tin vào các trường cơ sở dữ liệu trực tiếp từ tệp PDF.
 
-5. **Có giới hạn số trang tôi có thể trích xuất văn bản không?**
-   - Mặc dù không có giới hạn cụ thể nào, hãy cân nhắc đến tác động về hiệu suất đối với các tài liệu rất lớn.
+**Có giới hạn số trang tôi có thể trích xuất văn bản không?**  
+Mặc dù không có giới hạn cụ thể nào, hãy cân nhắc đến tác động về hiệu suất đối với các tài liệu rất lớn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tham khảo Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

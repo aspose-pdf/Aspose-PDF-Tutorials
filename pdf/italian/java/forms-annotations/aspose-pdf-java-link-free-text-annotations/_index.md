@@ -181,16 +181,21 @@ In questo tutorial, abbiamo spiegato come aggiungere link e annotazioni di testo
 Se sei pronto a provare a implementare autonomamente queste soluzioni, assicurati di consultare le risorse riportate di seguito per ulteriore assistenza.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.PDF per Java?**
-   - Aggiungilo come dipendenza Maven o Gradle nel file di configurazione del progetto.
-2. **Posso aggiungere più annotazioni a una pagina?**
-   - Sì, usa `page.getAnnotations().add(annotation)` ripetutamente per ogni annotazione.
-3. **Quali sono alcuni problemi comuni con Aspose.PDF per Java?**
-   - Errori di licenza se una licenza non è impostata correttamente. Assicurarsi che il percorso del file di licenza sia corretto.
-4. **Posso personalizzare ulteriormente l'aspetto delle annotazioni?**
-   - Certamente, esplora proprietà come la dimensione del carattere, il colore e i bordi per migliorare le tue annotazioni.
-5. **Cosa devo fare se il mio PDF non si aggiorna dopo il salvataggio?**
-   - Verifica di salvare le modifiche nel percorso file corretto e assicurati che non ci siano problemi di autorizzazioni di scrittura.
+
+**Come faccio a installare Aspose.PDF per Java?**  
+Aggiungilo come dipendenza Maven o Gradle nel file di configurazione del progetto.
+
+**Posso aggiungere più annotazioni a una pagina?**  
+Sì, usa `page.getAnnotations().add(annotation)` ripetutamente per ogni annotazione.
+
+**Quali sono alcuni problemi comuni con Aspose.PDF per Java?**  
+Errori di licenza se una licenza non è impostata correttamente. Assicurarsi che il percorso del file di licenza sia corretto.
+
+**Posso personalizzare ulteriormente l'aspetto delle annotazioni?**  
+Certamente, esplora proprietà come la dimensione del carattere, il colore e i bordi per migliorare le tue annotazioni.
+
+**Cosa devo fare se il mio PDF non si aggiorna dopo il salvataggio?**  
+Verifica di salvare le modifiche nel percorso file corretto e assicurati che non ci siano problemi di autorizzazioni di scrittura.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.PDF per Java](https://reference.aspose.com/pdf/java/)

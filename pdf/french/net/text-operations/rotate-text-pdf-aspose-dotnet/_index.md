@@ -177,16 +177,21 @@ En suivant ce guide, vous avez appris à créer et manipuler du texte pivoté da
 - Envisagez d’automatiser les processus de génération de PDF dans vos applications pour gagner en efficacité.
 
 ## Section FAQ
-1. **Puis-je faire pivoter le texte selon n’importe quel angle ?**
-   - Oui, le `Rotation` la propriété prend en charge une large gamme d'angles pour répondre à vos besoins.
-2. **Comment modifier la taille de la police de manière dynamique ?**
-   - Ajuster le `FontSize` attribut dans le `TextState` objet pour chaque fragment de texte.
-3. **Que faire si mon texte pivoté chevauche d’autres éléments ?**
-   - Expérimentez avec différentes positions de départ ou ajustez la mise en page pour éviter les chevauchements.
-4. **Existe-t-il un moyen d’enregistrer des PDF en mode batch ?**
-   - Bien qu'Aspose.PDF ne prenne pas en charge nativement l'enregistrement par lots, vous pouvez parcourir plusieurs documents et appliquer le même processus par programmation.
-5. **Comment gérer les licences pour une utilisation commerciale ?**
-   - Pour les projets commerciaux, achetez une licence ou contactez Aspose pour plus de détails sur les solutions d'entreprise.
+
+**Puis-je faire pivoter le texte selon n’importe quel angle ?**  
+Oui, le `Rotation` la propriété prend en charge une large gamme d'angles pour répondre à vos besoins.
+
+**Comment modifier la taille de la police de manière dynamique ?**  
+Ajuster le `FontSize` attribut dans le `TextState` objet pour chaque fragment de texte.
+
+**Que faire si mon texte pivoté chevauche d’autres éléments ?**  
+Expérimentez avec différentes positions de départ ou ajustez la mise en page pour éviter les chevauchements.
+
+**Existe-t-il un moyen d’enregistrer des PDF en mode batch ?**  
+Bien qu'Aspose.PDF ne prenne pas en charge nativement l'enregistrement par lots, vous pouvez parcourir plusieurs documents et appliquer le même processus par programmation.
+
+**Comment gérer les licences pour une utilisation commerciale ?**  
+Pour les projets commerciaux, achetez une licence ou contactez Aspose pour plus de détails sur les solutions d'entreprise.
 
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

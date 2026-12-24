@@ -150,20 +150,20 @@ Sonraki adımlar arasında Aspose.PDF'nin diğer özelliklerini keşfetmek veya 
 
 ## SSS Bölümü
 
-1. **Aspose.PDF nedir?**
-   - .NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için bir kütüphane.
-   
-2. **Tam işlevsellik için lisansı nasıl alabilirim?**
-   - Lisanslama seçeneklerini keşfetmek için Aspose'un web sitesindeki satın alma sayfasını ziyaret edin.
+**Aspose.PDF nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için bir kütüphane.
 
-3. **Tüm sayfaların içeriklerini aynı anda yeniden boyutlandırabilir miyim?**
-   - Evet, geçirilen sayfa dizisini ayarlayarak `ResizeContents`.
+**Tam işlevsellik için lisansı nasıl alabilirim?**  
+Lisanslama seçeneklerini keşfetmek için Aspose'un web sitesindeki satın alma sayfasını ziyaret edin.
 
-4. **Yeniden boyutlandırma içeriklerin üst üste gelmesine neden olursa ne olur?**
-   - Hem genişlik hem de yükseklik için kenar boşluklarınızın %100'ü geçmemesine dikkat edin.
+**Tüm sayfaların içeriklerini aynı anda yeniden boyutlandırabilir miyim?**  
+Evet, geçirilen sayfa dizisini ayarlayarak `ResizeContents`.
 
-5. **Aspose.PDF .NET Core ile uyumlu mu?**
-   - Evet, .NET Core ve sonraki sürümlerle tam uyumludur.
+**Yeniden boyutlandırma içeriklerin üst üste gelmesine neden olursa ne olur?**  
+Hem genişlik hem de yükseklik için kenar boşluklarınızın %100'ü geçmemesine dikkat edin.
+
+**Aspose.PDF .NET Core ile uyumlu mu?**  
+Evet, .NET Core ve sonraki sürümlerle tam uyumludur.
 
 ## Kaynaklar
 

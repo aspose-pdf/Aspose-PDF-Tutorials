@@ -154,16 +154,20 @@ I prossimi passi includono l'esplorazione delle funzionalità più avanzate di A
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una potente libreria per creare, modificare e gestire file PDF a livello di programmazione nelle applicazioni .NET.
-2. **Come posso gestire PDF di grandi dimensioni con Aspose.PDF?**
-   - Elaborare i documenti in batch più piccoli e monitorare l'utilizzo della memoria per ottimizzare le prestazioni.
-3. **Posso personalizzare l'aspetto del mio timbro di testo?**
-   - Sì, puoi impostare la dimensione del carattere, lo stile, il colore e la trasparenza per i tuoi timbri di testo.
-4. **I piè di pagina supportano lingue diverse?**
-   - Aspose.PDF supporta un'ampia gamma di set di caratteri, consentendo di utilizzare diverse lingue.
-5. **Cosa succede se il mio piè di pagina non si allinea correttamente su tutte le pagine?**
-   - Controlla attentamente le impostazioni di allineamento e i margini della pagina; assicurati che il layout del documento sia coerente.
+**Che cos'è Aspose.PDF per .NET?**  
+Una potente libreria per creare, modificare e gestire file PDF a livello di programmazione nelle applicazioni .NET.
+
+**Come posso gestire PDF di grandi dimensioni con Aspose.PDF?**  
+Elaborare i documenti in batch più piccoli e monitorare l'utilizzo della memoria per ottimizzare le prestazioni.
+
+**Posso personalizzare l'aspetto del mio timbro di testo?**  
+Sì, puoi impostare la dimensione del carattere, lo stile, il colore e la trasparenza per i tuoi timbri di testo.
+
+**I piè di pagina supportano lingue diverse?**  
+Aspose.PDF supporta un'ampia gamma di set di caratteri, consentendo di utilizzare diverse lingue.
+
+**Cosa succede se il mio piè di pagina non si allinea correttamente su tutte le pagine?**  
+Controlla attentamente le impostazioni di allineamento e i margini della pagina; assicurati che il layout del documento sia coerente.
 
 ## Risorse
 

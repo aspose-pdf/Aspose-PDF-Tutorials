@@ -157,20 +157,21 @@ Agora você aprendeu como criar um PDF marcado usando **Aspose.PDF para Java**. 
 Pronto para se aprofundar? Confira nossos recursos abaixo!
 
 ## Seção de perguntas frequentes
-1. **O que é um PDF marcado?**
-   Um PDF marcado usa uma estrutura lógica de marcas para melhor acessibilidade e navegação.
-   
-2. **Como posso garantir que meu documento esteja acessível?**
-   Use tags de forma eficaz, defina atributos de idioma e inclua texto alternativo para imagens.
 
-3. **O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**
-   Sim, com técnicas adequadas de gerenciamento de memória e otimização de recursos.
+**O que é um PDF marcado?**  
+Um PDF marcado usa uma estrutura lógica de marcas para melhor acessibilidade e navegação.
 
-4. **Quais versões do Java são compatíveis com o Aspose.PDF?**
-   Recomenda-se o JDK 8 ou superior.
+**Como posso garantir que meu documento esteja acessível?**  
+Use tags de forma eficaz, defina atributos de idioma e inclua texto alternativo para imagens.
 
-5. **Onde posso encontrar mais exemplos e documentação?**
-   Visite o [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/java/).
+**O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**  
+Sim, com técnicas adequadas de gerenciamento de memória e otimização de recursos.
+
+**Quais versões do Java são compatíveis com o Aspose.PDF?**  
+Recomenda-se o JDK 8 ou superior.
+
+**Onde posso encontrar mais exemplos e documentação?**  
+Visite o [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/java/).
 
 ## Recursos
 - **Documentação**: [Aspose PDF para documentos Java](https://reference.aspose.com/pdf/java/)

@@ -130,16 +130,21 @@ Elsajátítottad a szöveg PDF dokumentumokból való kinyerésének alapjait az
 Javasoljuk, hogy alkalmazza ezt a megoldást a projektjeiben. Ha kérdése van, forduljon hozzánk bizalommal a támogatási fórumokon keresztül.
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a többoldalas PDF szövegkiemelést?**
-   - Használat `ExtractText()` metódust iteratívan minden oldalhoz, ha szükséges, vagy hagyd, hogy az Aspose.PDF kezelje azt belsőleg, a példában látható módon.
-2. **Ki tudok nyerni szöveget jelszóval védett PDF fájlokból?**
-   - Igen, állítson be jelszavakat az Aspose.PDF által biztosított módszerekkel a védett fájlok visszafejtéséhez és szövegének kinyeréséhez.
-3. **Milyen alternatívái vannak az Aspose.PDF-nek szöveg kinyerésére?**
-   - Az olyan könyvtárak, mint az iTextSharp vagy a PdfFocus, PDF-manipulációs képességeket kínálnak, de az Aspose.PDF a robusztusságáról és támogatásáról ismert.
-4. **Hogyan javíthatom az alkalmazásom teljesítményét az Aspose.PDF használatával?**
-   - Optimalizálás a memória hatékony kezelésével és az aszinkron feldolgozás figyelembevételével, ahol alkalmazható.
-5. **Van az Aspose.PDF ingyenes verziója?**
-   - Korlátozott, 30 napos próbaidőszak érhető el, valamint ideiglenes licenc opció a hosszabbított értékeléshez.
+
+**Hogyan kezelhetem a többoldalas PDF szövegkiemelést?**  
+Használat `ExtractText()` metódust iteratívan minden oldalhoz, ha szükséges, vagy hagyd, hogy az Aspose.PDF kezelje azt belsőleg, a példában látható módon.
+
+**Ki tudok nyerni szöveget jelszóval védett PDF fájlokból?**  
+Igen, állítson be jelszavakat az Aspose.PDF által biztosított módszerekkel a védett fájlok visszafejtéséhez és szövegének kinyeréséhez.
+
+**Milyen alternatívái vannak az Aspose.PDF-nek szöveg kinyerésére?**  
+Az olyan könyvtárak, mint az iTextSharp vagy a PdfFocus, PDF-manipulációs képességeket kínálnak, de az Aspose.PDF a robusztusságáról és támogatásáról ismert.
+
+**Hogyan javíthatom az alkalmazásom teljesítményét az Aspose.PDF használatával?**  
+Optimalizálás a memória hatékony kezelésével és az aszinkron feldolgozás figyelembevételével, ahol alkalmazható.
+
+**Van az Aspose.PDF ingyenes verziója?**  
+Korlátozott, 30 napos próbaidőszak érhető el, valamint ideiglenes licenc opció a hosszabbított értékeléshez.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

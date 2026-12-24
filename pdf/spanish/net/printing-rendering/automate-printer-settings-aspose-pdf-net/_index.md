@@ -128,16 +128,21 @@ Aspose.PDF para .NET mejora su flujo de trabajo de impresión de documentos al p
 ¿Listo para tomar el control de tus procesos de impresión? ¡Explora más a fondo experimentando con los ejemplos de código proporcionados y explora las funciones adicionales de Aspose.PDF!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario del Administrador de paquetes NuGet para agregar la biblioteca.
-2. **¿Puedo imprimir directamente en un archivo sin utilizar un cuadro de diálogo de impresora?**
-   - Sí, configurar `PrintToFile` en PrinterSettings y especifique un nombre de archivo de salida.
-3. **¿Qué es la representación de fuentes nativas?**
-   - Permite que las fuentes se representen utilizando la configuración predeterminada del sistema para una mejor compatibilidad y apariencia.
-4. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Optimice el uso de recursos administrando la memoria con cuidado y eliminando objetos cuando ya no sean necesarios.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.PDF para .NET?**
-   - Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) para guías completas y ejemplos.
+
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario del Administrador de paquetes NuGet para agregar la biblioteca.
+
+**¿Puedo imprimir directamente en un archivo sin utilizar un cuadro de diálogo de impresora?**  
+Sí, configurar `PrintToFile` en PrinterSettings y especifique un nombre de archivo de salida.
+
+**¿Qué es la representación de fuentes nativas?**  
+Permite que las fuentes se representen utilizando la configuración predeterminada del sistema para una mejor compatibilidad y apariencia.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Optimice el uso de recursos administrando la memoria con cuidado y eliminando objetos cuando ya no sean necesarios.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.PDF para .NET?**  
+Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) para guías completas y ejemplos.
 
 ## Recursos
 - Documentación: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -177,9 +177,12 @@ Untuk lebih meningkatkan keahlian Anda:
 **Ajakan Bertindak:** Coba terapkan solusi ini dalam proyek Anda berikutnya dan rasakan kekuatan pembuatan dokumen otomatis dengan Aspose.PDF untuk .NET!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani file XML besar dengan Aspose.PDF?**
-   - Pisahkan file XML menjadi beberapa bagian yang dapat dikelola atau gunakan teknik streaming untuk meningkatkan kinerja.
-2. **Bisakah saya memodifikasi PDF yang sudah ada alih-alih membuat yang baru?**
-   - Ya, Anda dapat memuat PDF yang ada dan menerapkan perubahan menggunakan metode serupa yang ditunjukkan di sini.
-3. **Apa saja pilihan lisensi untuk Aspose.PDF?**
-   - Anda dapat memperoleh uji coba gratis untuk menguji fitur atau membeli lisensi untuk penggunaan produksi.
+
+**Bagaimana cara menangani file XML besar dengan Aspose.PDF?**  
+Pisahkan file XML menjadi beberapa bagian yang dapat dikelola atau gunakan teknik streaming untuk meningkatkan kinerja.
+
+**Bisakah saya memodifikasi PDF yang sudah ada alih-alih membuat yang baru?**  
+Ya, Anda dapat memuat PDF yang ada dan menerapkan perubahan menggunakan metode serupa yang ditunjukkan di sini.
+
+**Apa saja pilihan lisensi untuk Aspose.PDF?**  
+Anda dapat memperoleh uji coba gratis untuk menguji fitur atau membeli lisensi untuk penggunaan produksi.

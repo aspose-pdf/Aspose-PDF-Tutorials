@@ -128,20 +128,20 @@ Gotowy, aby odblokować pełny potencjał zarządzania PDF? Wdróż to rozwiąza
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.PDF for .NET?**
-   - Jest to kompleksowa biblioteka umożliwiająca tworzenie, modyfikowanie i zarządzanie plikami PDF w aplikacjach .NET.
+**Do czego służy Aspose.PDF for .NET?**  
+Jest to kompleksowa biblioteka umożliwiająca tworzenie, modyfikowanie i zarządzanie plikami PDF w aplikacjach .NET.
 
-2. **Czy mogę odszyfrować dowolny plik PDF za pomocą Aspose.PDF?**
-   - Tak, jeśli znasz prawidłowe hasło właściciela lub użytkownika.
+**Czy mogę odszyfrować dowolny plik PDF za pomocą Aspose.PDF?**  
+Tak, jeśli znasz prawidłowe hasło właściciela lub użytkownika.
 
-3. **Jakie są alternatywne zastosowania pliku Aspose.PDF poza deszyfrowaniem?**
-   - Można go używać do dodawania znaków wodnych, konwertowania do innych formatów i nie tylko.
+**Jakie są alternatywne zastosowania pliku Aspose.PDF poza deszyfrowaniem?**  
+Można go używać do dodawania znaków wodnych, konwertowania do innych formatów i nie tylko.
 
-4. **Jak radzić sobie z błędami podczas odszyfrowywania?**
-   - Sprawdź poprawność swoich haseł i integralność plików.
+**Jak radzić sobie z błędami podczas odszyfrowywania?**  
+Sprawdź poprawność swoich haseł i integralność plików.
 
-5. **Czy istnieje ograniczenie rozmiaru plików PDF, które mogę odszyfrować?**
-   - Aspose.PDF obsługuje duże pliki, ale wydajność może się różnić w zależności od dostępnych zasobów systemowych.
+**Czy istnieje ograniczenie rozmiaru plików PDF, które mogę odszyfrować?**  
+Aspose.PDF obsługuje duże pliki, ale wydajność może się różnić w zależności od dostępnych zasobów systemowych.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

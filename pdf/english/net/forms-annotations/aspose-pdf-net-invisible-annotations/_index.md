@@ -153,20 +153,20 @@ Try implementing these concepts in your projects to see how they can improve you
 
 ## FAQ Section
 
-1. **What is an invisible annotation?**
-   - An invisible annotation allows you to embed information within a PDF that isn't visible when viewing the document but can be utilized programmatically or during specific operations like printing.
+**What is an invisible annotation?**  
+An invisible annotation allows you to embed information within a PDF that isn't visible when viewing the document but can be utilized programmatically or during specific operations like printing.
 
-2. **Can I change the font size of an invisible annotation?**
-   - Yes, adjust it through the `DefaultAppearance` parameter while creating the annotation object.
+**Can I change the font size of an invisible annotation?**  
+Yes, adjust it through the `DefaultAppearance` parameter while creating the annotation object.
 
-3. **How do I ensure my annotations are only printed and not viewed on screen?**
-   - Use the `AnnotationFlags.NoView | AnnotationFlags.Print` combination in your annotation flags settings.
+**How do I ensure my annotations are only printed and not viewed on screen?**  
+Use the `AnnotationFlags.NoView | AnnotationFlags.Print` combination in your annotation flags settings.
 
-4. **Is Aspose.PDF free to use for commercial projects?**
-   - A free trial is available, but a license purchase is required for full commercial usage without limitations.
+**Is Aspose.PDF free to use for commercial projects?**  
+A free trial is available, but a license purchase is required for full commercial usage without limitations.
 
-5. **What should I do if my annotations aren't saving correctly?**
-   - Ensure you're using the latest version of Aspose.PDF and check that your document paths are correctly set before saving.
+**What should I do if my annotations aren't saving correctly?**  
+Ensure you're using the latest version of Aspose.PDF and check that your document paths are correctly set before saving.
 
 ## Resources
 

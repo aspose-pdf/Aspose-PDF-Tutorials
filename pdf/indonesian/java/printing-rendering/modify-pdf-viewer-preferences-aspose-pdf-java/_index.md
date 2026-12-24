@@ -151,16 +151,20 @@ Dalam panduan ini, kami telah menjajaki cara mengubah preferensi penampil PDF me
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk Java?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi dokumen PDF dalam aplikasi Java.
-2. **Bagaimana cara memulai mengubah preferensi penampil?**
-   - Ikuti langkah-langkah pengaturan untuk memasukkan Aspose.PDF ke dalam proyek Anda, lalu gunakan `PdfContentEditor` seperti yang ditunjukkan di atas.
-3. **Bisakah saya mengubah beberapa preferensi pemirsa sekaligus?**
-   - Ya, Anda dapat memanggil beberapa orang `changeViewerPreference` metode secara berurutan pada satu dokumen PDF.
-4. **Apa saja masalah umum saat memodifikasi PDF dengan Aspose.PDF?**
-   - Tantangan umum meliputi jalur file yang salah dan penanganan pengecualian selama operasi file.
-5. **Apakah ada dukungan untuk file PDF berukuran besar?**
-   - Ya, Aspose.PDF dirancang untuk menangani file besar secara efisien, tetapi pastikan sumber daya sistem Anda memadai.
+**Apa itu Aspose.PDF untuk Java?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi dokumen PDF dalam aplikasi Java.
+
+**Bagaimana cara memulai mengubah preferensi penampil?**  
+Ikuti langkah-langkah pengaturan untuk memasukkan Aspose.PDF ke dalam proyek Anda, lalu gunakan `PdfContentEditor` seperti yang ditunjukkan di atas.
+
+**Bisakah saya mengubah beberapa preferensi pemirsa sekaligus?**  
+Ya, Anda dapat memanggil beberapa orang `changeViewerPreference` metode secara berurutan pada satu dokumen PDF.
+
+**Apa saja masalah umum saat memodifikasi PDF dengan Aspose.PDF?**  
+Tantangan umum meliputi jalur file yang salah dan penanganan pengecualian selama operasi file.
+
+**Apakah ada dukungan untuk file PDF berukuran besar?**  
+Ya, Aspose.PDF dirancang untuk menangani file besar secara efisien, tetapi pastikan sumber daya sistem Anda memadai.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)

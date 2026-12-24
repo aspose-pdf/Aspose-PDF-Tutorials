@@ -199,20 +199,20 @@ Agora você aprendeu a criar tabelas estilizadas em PDFs marcados usando o Aspos
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - É uma biblioteca abrangente projetada para manipular documentos PDF de várias maneiras, incluindo criação, edição e conversão.
+**O que é Aspose.PDF para .NET?**  
+É uma biblioteca abrangente projetada para manipular documentos PDF de várias maneiras, incluindo criação, edição e conversão.
 
-2. **Como posso garantir que minhas mesas sejam acessíveis?**
-   - Use texto alternativo para cabeçalhos de tabela e células e mantenha uma estrutura lógica dentro do seu documento.
+**Como posso garantir que minhas mesas sejam acessíveis?**  
+Use texto alternativo para cabeçalhos de tabela e células e mantenha uma estrutura lógica dentro do seu documento.
 
-3. **O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**
-   - Sim, com técnicas adequadas de gerenciamento de memória no .NET, você pode gerenciar documentos grandes de forma eficaz.
+**O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**  
+Sim, com técnicas adequadas de gerenciamento de memória no .NET, você pode gerenciar documentos grandes de forma eficaz.
 
-4. **O que é conformidade com PDF/UA?**
-   - Refere-se à adesão aos padrões de Acessibilidade Universal do PDF, garantindo que os documentos sejam acessíveis a todos os usuários.
+**O que é conformidade com PDF/UA?**  
+Refere-se à adesão aos padrões de Acessibilidade Universal do PDF, garantindo que os documentos sejam acessíveis a todos os usuários.
 
-5. **Há alguma limitação ao usar o Aspose.PDF gratuitamente?**
-   - A versão de teste gratuita pode ter algumas restrições quanto ao tamanho do documento e aos recursos em comparação com a versão licenciada.
+**Há alguma limitação ao usar o Aspose.PDF gratuitamente?**  
+A versão de teste gratuita pode ter algumas restrições quanto ao tamanho do documento e aos recursos em comparação com a versão licenciada.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://docs.aspose.com/pdf/net/)

@@ -128,16 +128,20 @@ Ezután fedezze fel az Aspose.PDF további funkcióit, vagy próbáljon meg kül
 
 ## GYIK szekció
 
-1. **Mi az SVG?**
-   - A skálázható vektorgrafikák (SVG) XML-alapú vektorképek, amelyek támogatják az interaktivitást és az animációt.
-2. **Átalakíthatok több oldalas PDF fájlokat egyetlen SVG fájllá?**
-   - Az Aspose.PDF minden oldalt különálló SVG fájlként ment, de további eszközökkel vagy szkriptekkel egyesítheti őket.
-3. **Lehetséges a kimeneti SVG minőségének testreszabása?**
-   - Igen, módosítsa a beállításokat belül `SvgSaveOptions` a felbontás és a minőséget befolyásoló egyéb paraméterek esetében.
-4. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Használja az Aspose.PDF visszafejtési funkcióit a konvertálás előtt, szükség esetén jelszó megadásával.
-5. **Használható ez kereskedelmi alkalmazásokban?**
-   - Feltétlenül. Győződjön meg róla, hogy rendelkezik a megfelelő Aspose licenccel, amikor éles környezetben telepít.
+**Mi az SVG?**  
+A skálázható vektorgrafikák (SVG) XML-alapú vektorképek, amelyek támogatják az interaktivitást és az animációt.
+
+**Átalakíthatok több oldalas PDF fájlokat egyetlen SVG fájllá?**  
+Az Aspose.PDF minden oldalt különálló SVG fájlként ment, de további eszközökkel vagy szkriptekkel egyesítheti őket.
+
+**Lehetséges a kimeneti SVG minőségének testreszabása?**  
+Igen, módosítsa a beállításokat belül `SvgSaveOptions` a felbontás és a minőséget befolyásoló egyéb paraméterek esetében.
+
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Használja az Aspose.PDF visszafejtési funkcióit a konvertálás előtt, szükség esetén jelszó megadásával.
+
+**Használható ez kereskedelmi alkalmazásokban?**  
+Feltétlenül. Győződjön meg róla, hogy rendelkezik a megfelelő Aspose licenccel, amikor éles környezetben telepít.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

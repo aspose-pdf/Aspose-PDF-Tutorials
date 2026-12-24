@@ -131,20 +131,20 @@ Készen állsz a továbblépésre? Kísérletezz más funkciókkal, és integrá
 
 ## GYIK szekció
 
-1. **Mik a PDF-ben lévő felhasználási jogok?**
-   - A használati jogok szabályozzák, hogy egy dokumentum hogyan érhető el és használható. Korlátozzák az olyan műveleteket, mint a nyomtatás vagy a szerkesztés.
+**Mik a PDF-ben lévő felhasználási jogok?**  
+A használati jogok szabályozzák, hogy egy dokumentum hogyan érhető el és használható. Korlátozzák az olyan műveleteket, mint a nyomtatás vagy a szerkesztés.
 
-2. **Eltávolíthatok mindenféle korlátozást egy PDF-ből az Aspose.PDF segítségével?**
-   - Igen, az Aspose.PDF lehetővé teszi különféle korlátozások módosítását, beleértve a használati jogokat is.
+**Eltávolíthatok mindenféle korlátozást egy PDF-ből az Aspose.PDF segítségével?**  
+Igen, az Aspose.PDF lehetővé teszi különféle korlátozások módosítását, beleértve a használati jogokat is.
 
-3. **Lehetséges a használati jogok újbóli igénylése az eltávolítás után?**
-   - Bár itt a hangsúly a jogok eltávolításán van, az Aspose.PDF szükség esetén új korlátozások alkalmazását is támogatja.
+**Lehetséges a használati jogok újbóli igénylése az eltávolítás után?**  
+Bár itt a hangsúly a jogok eltávolításán van, az Aspose.PDF szükség esetén új korlátozások alkalmazását is támogatja.
 
-4. **Hogyan kezeli az Aspose.PDF a titkosított PDF-eket?**
-   - Az Aspose.PDF képes visszafejteni és módosítani a titkosított dokumentumokat, feltéve, hogy rendelkezik a szükséges engedélyekkel vagy jelszavakkal.
+**Hogyan kezeli az Aspose.PDF a titkosított PDF-eket?**  
+Az Aspose.PDF képes visszafejteni és módosítani a titkosított dokumentumokat, feltéve, hogy rendelkezik a szükséges engedélyekkel vagy jelszavakkal.
 
-5. **Használhatom az Aspose.PDF-et felhőalapú alkalmazásokkal?**
-   - Igen, az Aspose olyan felhőalapú megoldásokat kínál, amelyek integrálhatók a .NET könyvtáraikkal a szélesebb körű alkalmazástámogatás érdekében.
+**Használhatom az Aspose.PDF-et felhőalapú alkalmazásokkal?**  
+Igen, az Aspose olyan felhőalapú megoldásokat kínál, amelyek integrálhatók a .NET könyvtáraikkal a szélesebb körű alkalmazástámogatás érdekében.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

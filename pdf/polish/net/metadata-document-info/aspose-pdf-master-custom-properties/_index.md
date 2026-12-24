@@ -131,16 +131,21 @@ W tym samouczku nauczyłeś się, jak pobierać i ustawiać niestandardowe wła�
 Odkryj więcej, integrując te techniki z istniejącymi projektami lub eksperymentując z dodatkowymi funkcjami oferowanymi przez Aspose.PDF.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.PDF do edycji treści PDF?**
-   - Tak, zawiera kompleksowe narzędzia do edycji tekstu i innych elementów w dokumencie PDF.
-2. **Czy istnieje wsparcie dla przetwarzania wsadowego plików PDF?**
-   - Oczywiście! Możesz sprawnie zautomatyzować zarządzanie niestandardowymi właściwościami w wielu dokumentach.
-3. **W jaki sposób Aspose.PDF obsługuje zaszyfrowane pliki PDF?**
-   - Obsługuje operacje na zaszyfrowanych plikach, pod warunkiem posiadania niezbędnych uprawnień i haseł.
-4. **Jakie są najczęstsze problemy z ustawianiem metadanych?**
-   - Aby zapobiec utracie danych, upewnij się, że klucze właściwości nie powodują konfliktu z istniejącymi atrybutami.
-5. **Czy mogę używać Aspose.PDF w środowisku chmurowym?**
-   - Tak, jest kompatybilny z różnymi platformami chmurowymi, co czyni go wszechstronnym i odpowiadającym nowoczesnym potrzebom programistycznym.
+
+**Czy mogę używać Aspose.PDF do edycji treści PDF?**  
+Tak, zawiera kompleksowe narzędzia do edycji tekstu i innych elementów w dokumencie PDF.
+
+**Czy istnieje wsparcie dla przetwarzania wsadowego plików PDF?**  
+Oczywiście! Możesz sprawnie zautomatyzować zarządzanie niestandardowymi właściwościami w wielu dokumentach.
+
+**W jaki sposób Aspose.PDF obsługuje zaszyfrowane pliki PDF?**  
+Obsługuje operacje na zaszyfrowanych plikach, pod warunkiem posiadania niezbędnych uprawnień i haseł.
+
+**Jakie są najczęstsze problemy z ustawianiem metadanych?**  
+Aby zapobiec utracie danych, upewnij się, że klucze właściwości nie powodują konfliktu z istniejącymi atrybutami.
+
+**Czy mogę używać Aspose.PDF w środowisku chmurowym?**  
+Tak, jest kompatybilny z różnymi platformami chmurowymi, co czyni go wszechstronnym i odpowiadającym nowoczesnym potrzebom programistycznym.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

@@ -194,20 +194,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menggambar bentuk tra
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang canggih untuk membuat, memanipulasi, dan merender dokumen PDF secara terprogram dalam lingkungan .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang canggih untuk membuat, memanipulasi, dan merender dokumen PDF secara terprogram dalam lingkungan .NET.
 
-2. **Bagaimana cara mengatur tingkat transparansi dalam bentuk?**
-   - Gunakan `Color.FromArgb` metode dengan nilai alfa antara 0 (sepenuhnya transparan) dan 255 (buram).
+**Bagaimana cara mengatur tingkat transparansi dalam bentuk?**  
+Gunakan `Color.FromArgb` metode dengan nilai alfa antara 0 (sepenuhnya transparan) dan 255 (buram).
 
-3. **Bisakah Aspose.PDF menggambar bentuk lain selain persegi panjang?**
-   - Ya, ini mendukung berbagai bentuk seperti lingkaran, elips, garis, dan banyak lagi.
+**Bisakah Aspose.PDF menggambar bentuk lain selain persegi panjang?**  
+Ya, ini mendukung berbagai bentuk seperti lingkaran, elips, garis, dan banyak lagi.
 
-4. **Apa saja masalah kinerja umum saat menggunakan Aspose.PDF?**
-   - Penggunaan memori yang tinggi dengan dokumen besar dapat dikurangi dengan mengoptimalkan penanganan objek dan memanfaatkan fitur bawaan.
+**Apa saja masalah kinerja umum saat menggunakan Aspose.PDF?**  
+Penggunaan memori yang tinggi dengan dokumen besar dapat dikurangi dengan mengoptimalkan penanganan objek dan memanfaatkan fitur bawaan.
 
-5. **Di mana saya bisa mendapatkan bantuan jika saya menghadapi masalah?**
-   - Kunjungi forum Aspose untuk mendapatkan dukungan atau lihat dokumentasi lengkap yang tersedia di situs web mereka.
+**Di mana saya bisa mendapatkan bantuan jika saya menghadapi masalah?**  
+Kunjungi forum Aspose untuk mendapatkan dukungan atau lihat dokumentasi lengkap yang tersedia di situs web mereka.
 
 ## Sumber daya
 

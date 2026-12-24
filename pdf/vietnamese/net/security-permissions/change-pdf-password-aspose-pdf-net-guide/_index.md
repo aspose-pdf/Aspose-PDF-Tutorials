@@ -155,20 +155,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này tron
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của việc thay đổi mật khẩu PDF là gì?**
-   - Tăng cường bảo mật tài liệu và kiểm soát quyền truy cập.
+**Công dụng chính của việc thay đổi mật khẩu PDF là gì?**  
+Tăng cường bảo mật tài liệu và kiểm soát quyền truy cập.
 
-2. **Tôi có thể thay đổi cả mật khẩu người dùng và mật khẩu chủ sở hữu cùng lúc không?**
-   - Có, bạn có thể cập nhật cả hai bằng cách sử dụng `ChangePasswords` phương pháp.
+**Tôi có thể thay đổi cả mật khẩu người dùng và mật khẩu chủ sở hữu cùng lúc không?**  
+Có, bạn có thể cập nhật cả hai bằng cách sử dụng `ChangePasswords` phương pháp.
 
-3. **Tôi phải xử lý lỗi nhập mật khẩu không đúng như thế nào?**
-   - Kiểm tra lại mật khẩu chủ sở hữu hiện tại được dùng để mở tệp PDF.
+**Tôi phải xử lý lỗi nhập mật khẩu không đúng như thế nào?**  
+Kiểm tra lại mật khẩu chủ sở hữu hiện tại được dùng để mở tệp PDF.
 
-4. **Tôi phải làm sao nếu ứng dụng của tôi cần xử lý nhiều tệp PDF cùng một lúc?**
-   - Hãy cân nhắc việc triển khai xử lý hàng loạt và tối ưu hóa việc quản lý tài nguyên.
+**Tôi phải làm sao nếu ứng dụng của tôi cần xử lý nhiều tệp PDF cùng một lúc?**  
+Hãy cân nhắc việc triển khai xử lý hàng loạt và tối ưu hóa việc quản lý tài nguyên.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) hoặc diễn đàn hỗ trợ của họ để biết hướng dẫn chi tiết và hỗ trợ cộng đồng.
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) hoặc diễn đàn hỗ trợ của họ để biết hướng dẫn chi tiết và hỗ trợ cộng đồng.
 
 ## Tài nguyên
 

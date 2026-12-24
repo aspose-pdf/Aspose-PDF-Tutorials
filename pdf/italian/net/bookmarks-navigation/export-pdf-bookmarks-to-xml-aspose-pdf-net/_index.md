@@ -143,20 +143,20 @@ prossimi passi includono la sperimentazione di diversi metodi disponibili in Asp
 
 ## Sezione FAQ
 
-1. **Come posso gestire file PDF di grandi dimensioni quando esporto i segnalibri?**
-   - Utilizzare l'elaborazione in batch e garantire una gestione efficiente della memoria eliminando gli oggetti in modo appropriato.
+**Come posso gestire file PDF di grandi dimensioni quando esporto i segnalibri?**  
+Utilizzare l'elaborazione in batch e garantire una gestione efficiente della memoria eliminando gli oggetti in modo appropriato.
 
-2. **Posso modificare i segnalibri prima di esportarli?**
-   - Sì, puoi manipolare i segnalibri utilizzando i metodi Aspose.PDF prima di chiamare `ExportBookmarksToXML`.
+**Posso modificare i segnalibri prima di esportarli?**  
+Sì, puoi manipolare i segnalibri utilizzando i metodi Aspose.PDF prima di chiamare `ExportBookmarksToXML`.
 
-3. **Cosa succede se l'esportazione XML non riesce a causa delle autorizzazioni?**
-   - Controllare i permessi del percorso del file e assicurarsi che l'applicazione abbia accesso in scrittura alla directory specificata.
+**Cosa succede se l'esportazione XML non riesce a causa delle autorizzazioni?**  
+Controllare i permessi del percorso del file e assicurarsi che l'applicazione abbia accesso in scrittura alla directory specificata.
 
-4. **È possibile personalizzare il formato XML esportato?**
-   - Sebbene la struttura sia gestita da Aspose.PDF, è possibile trasformare l'output utilizzando XSLT o strumenti simili dopo l'esportazione.
+**È possibile personalizzare il formato XML esportato?**  
+Sebbene la struttura sia gestita da Aspose.PDF, è possibile trasformare l'output utilizzando XSLT o strumenti simili dopo l'esportazione.
 
-5. **Posso usare questo metodo in un'applicazione .NET Core multipiattaforma?**
-   - Sì, Aspose.PDF per .NET supporta .NET Core e altri framework multipiattaforma.
+**Posso usare questo metodo in un'applicazione .NET Core multipiattaforma?**  
+Sì, Aspose.PDF per .NET supporta .NET Core e altri framework multipiattaforma.
 
 ## Risorse
 

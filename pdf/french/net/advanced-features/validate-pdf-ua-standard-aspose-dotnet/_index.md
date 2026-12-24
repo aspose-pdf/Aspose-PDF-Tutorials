@@ -148,19 +148,19 @@ Prêt à mettre en œuvre cette solution ? Commencez par configurer votre envir
 
 ## Section FAQ
 
-1. **Qu'est-ce que PDF/UA ?**
+**Qu'est-ce que PDF/UA ?**  
 La norme PDF/UA définit les exigences pour rendre les documents PDF universellement accessibles, en particulier pour les personnes handicapées.
 
-2. **Puis-je valider d’autres versions de la norme PDF/UA ?**
+**Puis-je valider d’autres versions de la norme PDF/UA ?**  
 Oui, Aspose.PDF prend en charge différentes versions ; consultez la documentation pour plus de détails.
 
-3. **Comment gérer les fichiers PDF volumineux lors de la validation ?**
+**Comment gérer les fichiers PDF volumineux lors de la validation ?**  
 Assurez-vous de disposer de ressources système adéquates et envisagez de décomposer les tâches si nécessaire.
 
-4. **Existe-t-il un support disponible pour l’utilisation d’Aspose.PDF ?**
+**Existe-t-il un support disponible pour l’utilisation d’Aspose.PDF ?**  
 Oui, visitez [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
 
-5. **Puis-je intégrer ce processus de validation dans mon logiciel existant ?**
+**Puis-je intégrer ce processus de validation dans mon logiciel existant ?**  
 Absolument, la bibliothèque peut être intégrée de manière transparente aux applications et services .NET.
 
 ## Ressources

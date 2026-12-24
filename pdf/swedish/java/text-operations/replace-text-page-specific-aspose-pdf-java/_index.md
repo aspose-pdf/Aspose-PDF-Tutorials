@@ -174,20 +174,20 @@ Varför inte prova det och se hur du kan effektivisera dina dokumentredigeringsu
 
 ## FAQ-sektion
 
-1. **Kan jag ersätta flera förekomster av ett ord på en sida?**
-   Ja, `TextFragmentAbsorber` ersätter alla förekomster inom de angivna parametrarna.
+**Kan jag ersätta flera förekomster av ett ord på en sida?**  
+Ja, `TextFragmentAbsorber` ersätter alla förekomster inom de angivna parametrarna.
 
-2. **Vad händer om min PDF är lösenordsskyddad?**
-   Du måste låsa upp PDF-filen innan du gör redigeringar med Aspose.PDFs dekrypteringsmetoder.
+**Vad händer om min PDF är lösenordsskyddad?**  
+Du måste låsa upp PDF-filen innan du gör redigeringar med Aspose.PDFs dekrypteringsmetoder.
 
-3. **Hur kan jag hantera textersättning i flera dokument samtidigt?**
-   Implementera en loop för att iterera över filer och tillämpa `TextFragmentAbsorber` för batchbearbetning.
+**Hur kan jag hantera textersättning i flera dokument samtidigt?**  
+Implementera en loop för att iterera över filer och tillämpa `TextFragmentAbsorber` för batchbearbetning.
 
-4. **Bevarar den här metoden formateringen?**
-   Ja, den befintlig formatering runt den ersatta texten bibehålls om den inte specifikt ändras.
+**Bevarar den här metoden formateringen?**  
+Ja, den befintlig formatering runt den ersatta texten bibehålls om den inte specifikt ändras.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.PDF med Java?**
-   Besök [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java/) för omfattande guider och exempel.
+**Var kan jag hitta fler exempel på hur man använder Aspose.PDF med Java?**  
+Besök [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java/) för omfattande guider och exempel.
 
 ## Resurser
 

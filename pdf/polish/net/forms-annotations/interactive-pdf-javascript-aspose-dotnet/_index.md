@@ -143,16 +143,20 @@ Aby w pełni wykorzystać możliwości pakietu Aspose.PDF, warto poeksperymentow
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać JavaScript we wszystkich przeglądarkach PDF?**
-   - Większość nowoczesnych przeglądarek PDF obsługuje podstawową obsługę języka JavaScript, ale funkcjonalność może się różnić.
-2. **Czy istnieje ograniczenie złożoności języka JavaScript, który można wykorzystać?**
-   - Prostsze skrypty mają większe szanse na działanie na różnych platformach, natomiast w przypadku bardziej złożonych skryptów mogą wystąpić problemy ze zgodnością.
-3. **Jak debugować JavaScript w pliku PDF?**
-   - Najpierw skorzystaj z narzędzi programistycznych dostępnych w przeglądarce plików PDF lub przetestuj skrypty w odizolowanym środowisku.
-4. **Jakie inne działania mogą być wyzwalane przez JavaScript w plikach PDF?**
-   - Oprócz alertów możesz otwierać adresy URL, przechodzić do różnych sekcji dokumentów i wiele więcej.
-5. **Czy mogę używać Aspose.PDF dla .NET z rozwiązaniami do przechowywania danych w chmurze?**
-   - Tak, integracja Aspose.PDF z interfejsami API pamięci masowej w chmurze jest możliwa w celu usprawnienia zarządzania dokumentami.
+**Czy mogę używać JavaScript we wszystkich przeglądarkach PDF?**  
+Większość nowoczesnych przeglądarek PDF obsługuje podstawową obsługę języka JavaScript, ale funkcjonalność może się różnić.
+
+**Czy istnieje ograniczenie złożoności języka JavaScript, który można wykorzystać?**  
+Prostsze skrypty mają większe szanse na działanie na różnych platformach, natomiast w przypadku bardziej złożonych skryptów mogą wystąpić problemy ze zgodnością.
+
+**Jak debugować JavaScript w pliku PDF?**  
+Najpierw skorzystaj z narzędzi programistycznych dostępnych w przeglądarce plików PDF lub przetestuj skrypty w odizolowanym środowisku.
+
+**Jakie inne działania mogą być wyzwalane przez JavaScript w plikach PDF?**  
+Oprócz alertów możesz otwierać adresy URL, przechodzić do różnych sekcji dokumentów i wiele więcej.
+
+**Czy mogę używać Aspose.PDF dla .NET z rozwiązaniami do przechowywania danych w chmurze?**  
+Tak, integracja Aspose.PDF z interfejsami API pamięci masowej w chmurze jest możliwa w celu usprawnienia zarządzania dokumentami.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

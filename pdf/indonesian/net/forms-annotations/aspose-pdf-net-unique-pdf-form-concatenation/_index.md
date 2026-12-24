@@ -138,20 +138,20 @@ Sebagai langkah berikutnya, jelajahi fitur-fitur Aspose.PDF for .NET yang lebih 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani nama bidang duplikat dalam formulir PDF?**
-   - Menggunakan `PdfFileEditor` dengan `KeepFieldsUnique = true`.
+**Bagaimana cara menangani nama bidang duplikat dalam formulir PDF?**  
+Menggunakan `PdfFileEditor` dengan `KeepFieldsUnique = true`.
 
-2. **Bisakah Aspose.PDF untuk .NET menggabungkan lebih dari dua file PDF sekaligus?**
-   - Ya, dengan meneruskan array jalur file ke `Concatenate` metode.
+**Bisakah Aspose.PDF untuk .NET menggabungkan lebih dari dua file PDF sekaligus?**  
+Ya, dengan meneruskan array jalur file ke `Concatenate` metode.
 
-3. **Bagaimana jika saya mengalami masalah memori saat memproses PDF berukuran besar?**
-   - Optimalkan penggunaan sumber daya dan pertimbangkan untuk membagi tugas menjadi beberapa bagian yang lebih kecil.
+**Bagaimana jika saya mengalami masalah memori saat memproses PDF berukuran besar?**  
+Optimalkan penggunaan sumber daya dan pertimbangkan untuk membagi tugas menjadi beberapa bagian yang lebih kecil.
 
-4. **Apakah ada dukungan untuk karakter non-Latin dalam nama bidang saat menggunakan Aspose.PDF?**
-   - Ya, Aspose.PDF mendukung karakter Unicode.
+**Apakah ada dukungan untuk karakter non-Latin dalam nama bidang saat menggunakan Aspose.PDF?**  
+Ya, Aspose.PDF mendukung karakter Unicode.
 
-5. **Bagaimana saya dapat mengotomatiskan penggabungan formulir PDF dalam jalur CI/CD?**
-   - Integrasikan Aspose.PDF untuk .NET dengan skrip build Anda untuk menyederhanakan prosesnya.
+**Bagaimana saya dapat mengotomatiskan penggabungan formulir PDF dalam jalur CI/CD?**  
+Integrasikan Aspose.PDF untuk .NET dengan skrip build Anda untuk menyederhanakan prosesnya.
 
 ## Sumber daya
 

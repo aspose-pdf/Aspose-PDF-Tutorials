@@ -131,16 +131,21 @@ PDF's converteren naar XML met Aspose.PDF voor .NET is een krachtige manier om h
 **Oproep tot actie**: Implementeer deze oplossing vandaag nog en verbeter uw documentverwerkingsmogelijkheden!
 
 ## FAQ-sectie
-1. **Kan ik PDF's converteren zonder een licentie te kopen?**
-   - Ja, u kunt de gratis proefversie gebruiken om te testen.
-2. **Wat zijn de beperkingen van de gratis proefperiode?**
-   - Bij de gratis proefperiode kunnen er na 30 dagen watermerken op de uitvoerbestanden verschijnen en kunnen er gebruiksbeperkingen gelden.
-3. **Is het mogelijk om meerdere PDF's tegelijk te converteren?**
-   - Hoewel deze handleiding zich richt op de conversie van één bestand, kunt u ook door een map met PDF-bestanden heen lussen voor batchverwerking.
-4. **Kan ik de XML-structuur aanpassen tijdens de conversie?**
-   - De `MobiXml` Het formaat is vooraf gedefinieerd. U kunt de resulterende XML na de conversie echter naar eigen wens aanpassen.
-5. **Wat moet ik doen als mijn geconverteerde XML-bestand beschadigd lijkt te zijn?**
-   - Zorg ervoor dat uw invoer-PDF's niet zijn gecodeerd of beschadigd en controleer op uitzonderingen die tijdens de conversie zijn opgetreden.
+
+**Kan ik PDF's converteren zonder een licentie te kopen?**  
+Ja, u kunt de gratis proefversie gebruiken om te testen.
+
+**Wat zijn de beperkingen van de gratis proefperiode?**  
+Bij de gratis proefperiode kunnen er na 30 dagen watermerken op de uitvoerbestanden verschijnen en kunnen er gebruiksbeperkingen gelden.
+
+**Is het mogelijk om meerdere PDF's tegelijk te converteren?**  
+Hoewel deze handleiding zich richt op de conversie van één bestand, kunt u ook door een map met PDF-bestanden heen lussen voor batchverwerking.
+
+**Kan ik de XML-structuur aanpassen tijdens de conversie?**  
+De `MobiXml` Het formaat is vooraf gedefinieerd. U kunt de resulterende XML na de conversie echter naar eigen wens aanpassen.
+
+**Wat moet ik doen als mijn geconverteerde XML-bestand beschadigd lijkt te zijn?**  
+Zorg ervoor dat uw invoer-PDF's niet zijn gecodeerd of beschadigd en controleer op uitzonderingen die tijdens de conversie zijn opgetreden.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

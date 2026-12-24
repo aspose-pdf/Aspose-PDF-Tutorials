@@ -148,16 +148,21 @@ Megvizsgáltuk, hogyan lehet hatékonyan egyesíteni több PDF dokumentumot az A
 Készen áll a kipróbálásra? Merüljön el forrásainkban, és kezdje el megvalósítani ezeket a megoldásokat még ma!
 
 ## GYIK szekció
-1. **Mi az N-Up funkció az Aspose.PDF-ben?**
-   Az N-Up lehetővé teszi, hogy különböző PDF-ekből származó oldalakat egyetlen dokumentumba egyesítsen, rácsos formátumban elrendezve azokat a hatékony helykihasználás érdekében.
-2. **Használhatom az Aspose.PDF fájlt anélkül, hogy azonnal licencet vásárolnék?**
-   Igen, kezdje az ingyenes próbaverzióval, hogy felfedezhesse a funkciókat és eldönthesse, mire van szüksége a vásárlás előtt.
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   FileStreams segítségével adattömbökben kezelheti az adatokat, minimalizálva a memóriahasználatot a feldolgozás során.
-4. **Milyen gyakori problémák merülhetnek fel PDF-ek egyesítésekor?**
-   Győződj meg róla, hogy a fájlelérési utak helyesek, a streamek használat után megfelelően lezárva vannak, és ellenőrizd a kompatibilitást a használt PDF formátumokkal.
-5. **Az Aspose.PDF kompatibilis az összes .NET platformmal?**
-   Igen, támogatja a .NET Framework és a .NET Core különböző verzióit, így sokoldalúan használható különböző fejlesztési környezetekben.
+
+**Mi az N-Up funkció az Aspose.PDF-ben?**  
+Az N-Up lehetővé teszi, hogy különböző PDF-ekből származó oldalakat egyetlen dokumentumba egyesítsen, rácsos formátumban elrendezve azokat a hatékony helykihasználás érdekében.
+
+**Használhatom az Aspose.PDF fájlt anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, kezdje az ingyenes próbaverzióval, hogy felfedezhesse a funkciókat és eldönthesse, mire van szüksége a vásárlás előtt.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+FileStreams segítségével adattömbökben kezelheti az adatokat, minimalizálva a memóriahasználatot a feldolgozás során.
+
+**Milyen gyakori problémák merülhetnek fel PDF-ek egyesítésekor?**  
+Győződj meg róla, hogy a fájlelérési utak helyesek, a streamek használat után megfelelően lezárva vannak, és ellenőrizd a kompatibilitást a használt PDF formátumokkal.
+
+**Az Aspose.PDF kompatibilis az összes .NET platformmal?**  
+Igen, támogatja a .NET Framework és a .NET Core különböző verzióit, így sokoldalúan használható különböző fejlesztési környezetekben.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

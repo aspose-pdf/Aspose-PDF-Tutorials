@@ -134,16 +134,21 @@ Elsajátítottad, hogyan adhatsz hozzá oldalszámbélyegzőt a PDF-fájljaidhoz
 Az Aspose.PDF képességeinek további felfedezéséhez tekintse meg a kiterjedt dokumentációját, vagy tekintse meg a további funkciókat, mint például a vízjelezés vagy a titkosítás.
 
 ## GYIK szekció
-1. **Mi az az oldalszámozó bélyegző?**
-   - Minden oldalon egy vizuális jelölő, amely a dokumentumon belüli sorrendjét jelzi.
-2. **Testreszabhatom a bélyegző pozícióját?**
-   - Igen, állítsa be a vízszintes és függőleges igazítási tulajdonságokat a bélyegző kívánt elhelyezéséhez.
-3. **Az Aspose.PDF kompatibilis az összes .NET verzióval?**
-   - Számos .NET keretrendszert támogat; ellenőrizze a kompatibilitást a következő címen: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Optimalizálja a memóriahasználatot, és fontolja meg a dokumentumok kisebb kötegekben történő feldolgozását.
-5. **Hozzáadhatok más típusú bélyegzőket vagy vízjeleket?**
-   - Igen, az Aspose.PDF az oldalszámozáson túlmutató lehetőségeket kínál a dokumentum megjelenésének testreszabására.
+
+**Mi az az oldalszámozó bélyegző?**  
+Minden oldalon egy vizuális jelölő, amely a dokumentumon belüli sorrendjét jelzi.
+
+**Testreszabhatom a bélyegző pozícióját?**  
+Igen, állítsa be a vízszintes és függőleges igazítási tulajdonságokat a bélyegző kívánt elhelyezéséhez.
+
+**Az Aspose.PDF kompatibilis az összes .NET verzióval?**  
+Számos .NET keretrendszert támogat; ellenőrizze a kompatibilitást a következő címen: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Optimalizálja a memóriahasználatot, és fontolja meg a dokumentumok kisebb kötegekben történő feldolgozását.
+
+**Hozzáadhatok más típusú bélyegzőket vagy vízjeleket?**  
+Igen, az Aspose.PDF az oldalszámozáson túlmutató lehetőségeket kínál a dokumentum megjelenésének testreszabására.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

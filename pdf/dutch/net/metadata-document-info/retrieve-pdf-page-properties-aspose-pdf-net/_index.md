@@ -179,16 +179,20 @@ Klaar om te implementeren wat je hebt geleerd? Duik dieper in de materie door de
 
 ## FAQ-sectie
 
-1. **Kan Aspose.PDF versleutelde PDF's verwerken?**
-   - Ja, maar om ze eerst te ontsleutelen zijn aanvullende stappen nodig.
-2. **Wat is het verschil tussen de formaten Art Box en Crop Box?**
-   - Met het kunstvak worden de grenzen van alle pagina-inhoud, inclusief marges, gedefinieerd. Met het bijsnijdvak wordt het gebied aangegeven dat moet worden weergegeven of afgedrukt.
-3. **Hoe kan ik grote PDF-bestanden verwerken zonder prestatieproblemen?**
-   - Gebruik geheugenefficiënte bewerkingen en verwerk pagina's indien nodig in batches.
-4. **Is Aspose.PDF compatibel met .NET Core?**
-   - Ja, het wordt volledig ondersteund in .NET Core-omgevingen.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF voor .NET?**
-   - Bezoek de [Aspose GitHub-repository](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) voor voorbeeldprojecten en codefragmenten.
+**Kan Aspose.PDF versleutelde PDF's verwerken?**  
+Ja, maar om ze eerst te ontsleutelen zijn aanvullende stappen nodig.
+
+**Wat is het verschil tussen de formaten Art Box en Crop Box?**  
+Met het kunstvak worden de grenzen van alle pagina-inhoud, inclusief marges, gedefinieerd. Met het bijsnijdvak wordt het gebied aangegeven dat moet worden weergegeven of afgedrukt.
+
+**Hoe kan ik grote PDF-bestanden verwerken zonder prestatieproblemen?**  
+Gebruik geheugenefficiënte bewerkingen en verwerk pagina's indien nodig in batches.
+
+**Is Aspose.PDF compatibel met .NET Core?**  
+Ja, het wordt volledig ondersteund in .NET Core-omgevingen.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF voor .NET?**  
+Bezoek de [Aspose GitHub-repository](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) voor voorbeeldprojecten en codefragmenten.
 
 ## Bronnen
 

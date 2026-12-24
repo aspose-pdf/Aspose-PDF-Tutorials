@@ -175,11 +175,11 @@ Dalam tutorial ini, Anda telah mempelajari cara menggabungkan file PDF menggunak
 
 ## Bagian FAQ
 
-1. **Apa tujuan utama mempertahankan struktur logis dalam PDF?**
-   - Ini memastikan aksesibilitas dan memelihara metadata, penting untuk dokumen yang diberi tag yang digunakan oleh pembaca layar.
+**Apa tujuan utama mempertahankan struktur logis dalam PDF?**  
+Ini memastikan aksesibilitas dan memelihara metadata, penting untuk dokumen yang diberi tag yang digunakan oleh pembaca layar.
 
-2. **Bisakah saya menggabungkan lebih dari dua file PDF sekaligus dengan Aspose.PDF?**
-   - Ya, Anda dapat meneruskan serangkaian aliran ke `Concatenate` metode untuk menggabungkan beberapa PDF sekaligus.
+**Bisakah saya menggabungkan lebih dari dua file PDF sekaligus dengan Aspose.PDF?**  
+Ya, Anda dapat meneruskan serangkaian aliran ke `Concatenate` metode untuk menggabungkan beberapa PDF sekaligus.
 
-3. **Apa yang harus saya lakukan jika saya menemukan kesalahan selama penggabungan?**
-   - Pastikan file masukan Anda tidak rusak dan semua jalur file ditentukan dengan benar.
+**Apa yang harus saya lakukan jika saya menemukan kesalahan selama penggabungan?**  
+Pastikan file masukan Anda tidak rusak dan semua jalur file ditentukan dengan benar.

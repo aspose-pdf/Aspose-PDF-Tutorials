@@ -144,20 +144,21 @@ In this tutorial, you've learned how to create dashed lines in PDFs using Aspose
 - Consider integrating PDF generation into web or desktop applications for broader use cases.
 
 ## FAQ Section
-1. **How do I change the color of a dashed line?**
-   - Set the `GraphInfo.Color` property to any valid `Aspose.Pdf.Color`.
 
-2. **Can I create dashed lines with more complex patterns?**
-   - Yes, adjust the `DashArray` array to define custom patterns.
+**How do I change the color of a dashed line?**  
+Set the `GraphInfo.Color` property to any valid `Aspose.Pdf.Color`.
 
-3. **What if my document doesn't save correctly?**
-   - Ensure your file path is correct and writable, and check for any exceptions during saving.
+**Can I create dashed lines with more complex patterns?**  
+Yes, adjust the `DashArray` array to define custom patterns.
 
-4. **Is Aspose.PDF suitable for high-volume PDF generation?**
-   - Absolutely! It's designed for performance and scalability in enterprise applications.
+**What if my document doesn't save correctly?**  
+Ensure your file path is correct and writable, and check for any exceptions during saving.
 
-5. **How do I handle licensing issues during development?**
-   - Use a temporary license to fully test features without limitations.
+**Is Aspose.PDF suitable for high-volume PDF generation?**  
+Absolutely! It's designed for performance and scalability in enterprise applications.
+
+**How do I handle licensing issues during development?**  
+Use a temporary license to fully test features without limitations.
 
 ## Resources
 - **Documentation:** [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)

@@ -188,20 +188,20 @@ Ready to dive deeper? Implement these techniques in your next project or explore
 
 ## FAQ Section
 
-1. **How do I change the color of a rectangle?**
-   - Modify the `FillColor` property of the `Rectangle` object to any desired color using `Color.Red`, `Color.Blue`, etc.
+**How do I change the color of a rectangle?**  
+Modify the `FillColor` property of the `Rectangle` object to any desired color using `Color.Red`, `Color.Blue`, etc.
 
-2. **What does Z-Index control in Aspose.PDF?**
-   - The z-index determines the layering order of shapes on a PDF page, with higher values appearing above lower ones.
+**What does Z-Index control in Aspose.PDF?**  
+The z-index determines the layering order of shapes on a PDF page, with higher values appearing above lower ones.
 
-3. **Can I add text along with rectangles to my PDF?**
-   - Yes, use `TextFragment` or `TextBuilder` classes to place and customize text in your document.
+**Can I add text along with rectangles to my PDF?**  
+Yes, use `TextFragment` or `TextBuilder` classes to place and customize text in your document.
 
-4. **Is it possible to save the PDF as different formats using Aspose.PDF?**
-   - Absolutely, Aspose.PDF supports conversion to formats like HTML, images (JPEG/PNG), and more.
+**Is it possible to save the PDF as different formats using Aspose.PDF?**  
+Absolutely, Aspose.PDF supports conversion to formats like HTML, images (JPEG/PNG), and more.
 
-5. **How do I handle large-scale PDF processing with Aspose.PDF?**
-   - Utilize batch processing techniques and manage resources carefully to avoid memory overflow issues.
+**How do I handle large-scale PDF processing with Aspose.PDF?**  
+Utilize batch processing techniques and manage resources carefully to avoid memory overflow issues.
 
 ## Resources
 - [Aspose.PDF Documentation](https://docs.aspose.com/pdf/net/)

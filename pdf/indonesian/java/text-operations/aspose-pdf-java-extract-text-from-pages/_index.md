@@ -152,16 +152,20 @@ Untuk lebih meningkatkan keterampilan Anda:
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis. Untuk fitur yang lebih lengkap, pertimbangkan untuk mendapatkan lisensi sementara atau penuh.
-2. **Bagaimana cara menangani PDF yang terenkripsi?**
-   - Pastikan PDF tidak dilindungi oleh kata sandi, atau berikan kredensial dekripsi jika tersedia.
-3. **Apa saja masalah umum saat mengekstrak teks?**
-   - Masalah umum meliputi jalur file yang salah dan mencoba mengekstrak dari elemen non-teks seperti gambar.
-4. **Bisakah Aspose.PDF bekerja dengan pustaka Java lainnya?**
-   - Ya, ini terintegrasi dengan baik dengan berbagai kerangka kerja dan pustaka Java untuk meningkatkan fungsionalitas.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF?**
-   - Kunjungi [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java/) untuk panduan lengkap dan referensi API.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis. Untuk fitur yang lebih lengkap, pertimbangkan untuk mendapatkan lisensi sementara atau penuh.
+
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Pastikan PDF tidak dilindungi oleh kata sandi, atau berikan kredensial dekripsi jika tersedia.
+
+**Apa saja masalah umum saat mengekstrak teks?**  
+Masalah umum meliputi jalur file yang salah dan mencoba mengekstrak dari elemen non-teks seperti gambar.
+
+**Bisakah Aspose.PDF bekerja dengan pustaka Java lainnya?**  
+Ya, ini terintegrasi dengan baik dengan berbagai kerangka kerja dan pustaka Java untuk meningkatkan fungsionalitas.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF?**  
+Kunjungi [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose PDF](https://reference.aspose.com/pdf/java/)

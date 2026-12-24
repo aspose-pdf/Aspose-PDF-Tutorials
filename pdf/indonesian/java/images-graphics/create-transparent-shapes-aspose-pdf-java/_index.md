@@ -189,20 +189,20 @@ Siap untuk mencobanya? Unduh pustaka dari [Situs web Aspose](https://releases.as
 
 ## Bagian FAQ (H2)
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk Java?**
-   - Gunakan Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
+**Bagaimana cara menginstal Aspose.PDF untuk Java?**  
+Gunakan Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
 
-2. **Bisakah saya menggunakan transparansi dengan bentuk lain?**
-   - Ya, metode serupa berlaku untuk lingkaran, garis, dan lainnya.
+**Bisakah saya menggunakan transparansi dengan bentuk lain?**  
+Ya, metode serupa berlaku untuk lingkaran, garis, dan lainnya.
 
-3. **Bagaimana jika PDF saya tidak ditampilkan dengan benar?**
-   - Periksa nilai warna Anda dan pastikan semua objek ditambahkan dengan benar.
+**Bagaimana jika PDF saya tidak ditampilkan dengan benar?**  
+Periksa nilai warna Anda dan pastikan semua objek ditambahkan dengan benar.
 
-4. **Bagaimana cara menangani dokumen besar secara efisien?**
-   - Pertimbangkan untuk menggunakan aliran dan mengoptimalkan manajemen sumber daya.
+**Bagaimana cara menangani dokumen besar secara efisien?**  
+Pertimbangkan untuk menggunakan aliran dan mengoptimalkan manajemen sumber daya.
 
-5. **Di mana saya dapat menemukan sumber daya atau dukungan tambahan?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) atau bergabung dengan mereka [forum dukungan](https://forum.aspose.com/c/pdf/10).
+**Di mana saya dapat menemukan sumber daya atau dukungan tambahan?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) atau bergabung dengan mereka [forum dukungan](https://forum.aspose.com/c/pdf/10).
 
 ## Sumber daya
 

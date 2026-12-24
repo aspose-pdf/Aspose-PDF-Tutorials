@@ -144,16 +144,20 @@ En suivant ce guide, vous avez appris à intégrer facilement la numérotation d
 
 ## Section FAQ
 
-1. **Comment ajouter des numéros de page à toutes les pages ?**
-   - Parcourez chaque page et appliquez la FloatingBox avec la logique de numérotation des pages.
-2. **Puis-je personnaliser la police du texte du numéro de page ?**
-   - Oui, utilisez `TextFragment` propriétés pour définir les polices et les styles.
-3. **Que faire si mon document comporte plusieurs sections avec des en-têtes différents ?**
-   - Utilisez la logique conditionnelle dans votre code pour appliquer une mise en forme distincte à chaque section.
-4. **Existe-t-il une limite au nombre de pages auxquelles je peux ajouter des numéros de page ?**
-   - Non, Aspose.PDF gère efficacement les documents volumineux. Assurez-vous de disposer de suffisamment de ressources système.
-5. **Comment gérer le contenu d’un document dynamique dont le nombre de pages peut changer ?**
-   - Recalculer le nombre total de pages en utilisant `$P` espace réservé une fois que tout le contenu est ajouté.
+**Comment ajouter des numéros de page à toutes les pages ?**  
+Parcourez chaque page et appliquez la FloatingBox avec la logique de numérotation des pages.
+
+**Puis-je personnaliser la police du texte du numéro de page ?**  
+Oui, utilisez `TextFragment` propriétés pour définir les polices et les styles.
+
+**Que faire si mon document comporte plusieurs sections avec des en-têtes différents ?**  
+Utilisez la logique conditionnelle dans votre code pour appliquer une mise en forme distincte à chaque section.
+
+**Existe-t-il une limite au nombre de pages auxquelles je peux ajouter des numéros de page ?**  
+Non, Aspose.PDF gère efficacement les documents volumineux. Assurez-vous de disposer de suffisamment de ressources système.
+
+**Comment gérer le contenu d’un document dynamique dont le nombre de pages peut changer ?**  
+Recalculer le nombre total de pages en utilisant `$P` espace réservé une fois que tout le contenu est ajouté.
 
 ## Ressources
 

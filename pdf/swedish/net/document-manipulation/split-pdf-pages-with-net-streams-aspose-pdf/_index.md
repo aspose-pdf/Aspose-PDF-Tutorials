@@ -125,20 +125,20 @@ Genom att följa den här guiden har du lärt dig hur du delar upp PDF-filer fr�
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag fel vid PDF-delning?**
-   - Se till att alla strömmar hanteras korrekt och använd try-catch-block runt kritiska operationer.
+**Hur hanterar jag fel vid PDF-delning?**  
+Se till att alla strömmar hanteras korrekt och använd try-catch-block runt kritiska operationer.
 
-2. **Kan jag dela upp en PDF i flera filer med början på olika sidor?**
-   - Ja, genom att använda PdfFileEditor's `SplitToPages` metod med specifika sidintervall.
+**Kan jag dela upp en PDF i flera filer med början på olika sidor?**  
+Ja, genom att använda PdfFileEditor's `SplitToPages` metod med specifika sidintervall.
 
-3. **Vad är det maximala antalet sidor jag kan hantera i en operation?**
-   - Aspose.PDF för .NET hanterar stora dokument effektivt; övervaka dock minnesanvändningen för extremt stora filer.
+**Vad är det maximala antalet sidor jag kan hantera i en operation?**  
+Aspose.PDF för .NET hanterar stora dokument effektivt; övervaka dock minnesanvändningen för extremt stora filer.
 
-4. **Hur får jag en tillfällig licens för utökad provkörning?**
-   - Besök Asposes webbplats och begär en tillfällig licens via deras köpportal.
+**Hur får jag en tillfällig licens för utökad provkörning?**  
+Besök Asposes webbplats och begär en tillfällig licens via deras köpportal.
 
-5. **Var kan jag hitta fler exempel och dokumentation om PDF-manipulation?**
-   - Den officiella Aspose.PDF-dokumentationen innehåller omfattande guider och kodexempel: [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)
+**Var kan jag hitta fler exempel och dokumentation om PDF-manipulation?**  
+Den officiella Aspose.PDF-dokumentationen innehåller omfattande guider och kodexempel: [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)
 
 ## Resurser
 

@@ -130,16 +130,21 @@ Opanowałeś podstawy wyodrębniania tekstu z dokumentów PDF za pomocą Aspose.
 Zachęcamy do wdrożenia tego rozwiązania w swoich projektach. Jeśli masz pytania, możesz skontaktować się z nami za pośrednictwem forów wsparcia.
 
 ## Sekcja FAQ
-1. **Jak poradzić sobie z wyodrębnianiem tekstu z wielostronicowego pliku PDF?**
-   - Używać `ExtractText()` Jeśli zajdzie taka potrzeba, możesz użyć tej metody iteracyjnie dla każdej strony lub pozwolić programowi Aspose.PDF zarządzać nią wewnętrznie, jak pokazano w przykładzie.
-2. **Czy mogę wyodrębnić tekst z plików PDF chronionych hasłem?**
-   - Tak, ustaw hasła korzystając z metod udostępnionych przez Aspose.PDF, aby odszyfrować i wyodrębnić tekst z chronionych plików.
-3. **Jakie są alternatywy dla Aspose.PDF w zakresie wyodrębniania tekstu?**
-   - Biblioteki takie jak iTextSharp czy PdfFocus oferują możliwość edycji plików PDF, ale Aspose.PDF słynie ze swojej niezawodności i wsparcia.
-4. **Jak mogę poprawić wydajność mojej aplikacji korzystając z Aspose.PDF?**
-   - Zoptymalizuj pamięć, skutecznie ją zarządzając i biorąc pod uwagę przetwarzanie asynchroniczne, gdzie jest to możliwe.
-5. **Czy jest dostępna bezpłatna wersja Aspose.PDF?**
-   - Dostępna jest ograniczona 30-dniowa wersja próbna, a także opcja tymczasowej licencji na potrzeby dłuższej oceny.
+
+**Jak poradzić sobie z wyodrębnianiem tekstu z wielostronicowego pliku PDF?**  
+Używać `ExtractText()` Jeśli zajdzie taka potrzeba, możesz użyć tej metody iteracyjnie dla każdej strony lub pozwolić programowi Aspose.PDF zarządzać nią wewnętrznie, jak pokazano w przykładzie.
+
+**Czy mogę wyodrębnić tekst z plików PDF chronionych hasłem?**  
+Tak, ustaw hasła korzystając z metod udostępnionych przez Aspose.PDF, aby odszyfrować i wyodrębnić tekst z chronionych plików.
+
+**Jakie są alternatywy dla Aspose.PDF w zakresie wyodrębniania tekstu?**  
+Biblioteki takie jak iTextSharp czy PdfFocus oferują możliwość edycji plików PDF, ale Aspose.PDF słynie ze swojej niezawodności i wsparcia.
+
+**Jak mogę poprawić wydajność mojej aplikacji korzystając z Aspose.PDF?**  
+Zoptymalizuj pamięć, skutecznie ją zarządzając i biorąc pod uwagę przetwarzanie asynchroniczne, gdzie jest to możliwe.
+
+**Czy jest dostępna bezpłatna wersja Aspose.PDF?**  
+Dostępna jest ograniczona 30-dniowa wersja próbna, a także opcja tymczasowej licencji na potrzeby dłuższej oceny.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

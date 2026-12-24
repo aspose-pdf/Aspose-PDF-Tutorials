@@ -186,16 +186,21 @@ In this tutorial, we covered how to add link and free-text annotations to a PDF 
 If you're ready to try implementing these solutions yourself, make sure to check out the resources below for further assistance.
 
 ## FAQ Section
-1. **How do I install Aspose.PDF for Java?**
-   - Add it as a Maven or Gradle dependency in your project configuration file.
-2. **Can I add multiple annotations to one page?**
-   - Yes, use `page.getAnnotations().add(annotation)` repeatedly for each annotation.
-3. **What are some common issues with Aspose.PDF for Java?**
-   - Licensing errors if a license is not set properly. Ensure the license file path is correct.
-4. **Can I customize the appearance of annotations further?**
-   - Absolutely, explore properties like font size, color, and borders to enhance your annotations.
-5. **What should I do if my PDF doesn’t update after saving?**
-   - Verify that you are saving changes to the correct file path and ensure there are no write permissions issues.
+
+**How do I install Aspose.PDF for Java?**  
+Add it as a Maven or Gradle dependency in your project configuration file.
+
+**Can I add multiple annotations to one page?**  
+Yes, use `page.getAnnotations().add(annotation)` repeatedly for each annotation.
+
+**What are some common issues with Aspose.PDF for Java?**  
+Licensing errors if a license is not set properly. Ensure the license file path is correct.
+
+**Can I customize the appearance of annotations further?**  
+Absolutely, explore properties like font size, color, and borders to enhance your annotations.
+
+**What should I do if my PDF doesn’t update after saving?**  
+Verify that you are saving changes to the correct file path and ensure there are no write permissions issues.
 
 ## Resources
 - **Documentation:** [Aspose.PDF for Java Reference](https://reference.aspose.com/pdf/java/)

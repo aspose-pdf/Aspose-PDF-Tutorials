@@ -142,16 +142,20 @@ Trong hướng dẫn này, bạn đã học cách thêm dấu văn bản vào t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**
-   - Yêu cầu phải có .NET Framework 4.0+ hoặc .NET Core/.NET 5+.
-2. **Tôi có thể thêm hình ảnh thay vì văn bản làm tem không?**
-   - Có, bạn có thể sử dụng `stamp.BindImage` để thiết lập tem hình ảnh.
-3. **Làm thế nào để xóa dấu khỏi tệp PDF?**
-   - Aspose.PDF không hỗ trợ trực tiếp việc xóa dấu; hãy cân nhắc xử lý lại tài liệu mà không thêm dấu không mong muốn.
-4. **Có giới hạn nào về kích thước tệp khi sử dụng Aspose.PDF cho .NET không?**
-   - Mặc dù nhìn chung rất mạnh mẽ, hiệu suất có thể thay đổi đối với các tệp rất lớn.
-5. **Tôi có thể tìm tài liệu chi tiết hơn ở đâu?**
-   - Thăm nom [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/).
+**Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**  
+Yêu cầu phải có .NET Framework 4.0+ hoặc .NET Core/.NET 5+.
+
+**Tôi có thể thêm hình ảnh thay vì văn bản làm tem không?**  
+Có, bạn có thể sử dụng `stamp.BindImage` để thiết lập tem hình ảnh.
+
+**Làm thế nào để xóa dấu khỏi tệp PDF?**  
+Aspose.PDF không hỗ trợ trực tiếp việc xóa dấu; hãy cân nhắc xử lý lại tài liệu mà không thêm dấu không mong muốn.
+
+**Có giới hạn nào về kích thước tệp khi sử dụng Aspose.PDF cho .NET không?**  
+Mặc dù nhìn chung rất mạnh mẽ, hiệu suất có thể thay đổi đối với các tệp rất lớn.
+
+**Tôi có thể tìm tài liệu chi tiết hơn ở đâu?**  
+Thăm nom [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/).
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

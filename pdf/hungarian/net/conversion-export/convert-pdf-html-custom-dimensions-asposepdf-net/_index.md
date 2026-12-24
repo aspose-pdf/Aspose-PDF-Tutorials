@@ -175,20 +175,20 @@ Következő lépésként fedezze fel az Aspose.PDF által kínált további funk
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, módosítását és konvertálását .NET alkalmazásokban.
-   
-2. **Testreszabhatom az oldal szegélyének stílusát PDF-ek HTML-be konvertálásakor?**
-   - Igen, különböző szegélystílusokat konfigurálhat a következővel: `HtmlSaveOptions`.
+**Mi az Aspose.PDF .NET-hez?**  
+Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, módosítását és konvertálását .NET alkalmazásokban.
 
-3. **Hogyan kezeljem a nagy PDF dokumentumokat konvertálás közben?**
-   - Használjon memóriahatékony technikákat, mint például `MemoryStream` és kötegelt feldolgozás.
+**Testreszabhatom az oldal szegélyének stílusát PDF-ek HTML-be konvertálásakor?**  
+Igen, különböző szegélystílusokat konfigurálhat a következővel: `HtmlSaveOptions`.
 
-4. **Az Aspose.PDF for .NET kompatibilis az összes .NET verzióval?**
-   - Támogatja mind a .NET Framework, mind a .NET Core rendszereket, de mindig ellenőrizd a legfrissebb kompatibilitási információkat a dokumentációs weboldalukon.
+**Hogyan kezeljem a nagy PDF dokumentumokat konvertálás közben?**  
+Használjon memóriahatékony technikákat, mint például `MemoryStream` és kötegelt feldolgozás.
 
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
+**Az Aspose.PDF for .NET kompatibilis az összes .NET verzióval?**  
+Támogatja mind a .NET Framework, mind a .NET Core rendszereket, de mindig ellenőrizd a legfrissebb kompatibilitási információkat a dokumentációs weboldalukon.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
 
 ## Erőforrás
 

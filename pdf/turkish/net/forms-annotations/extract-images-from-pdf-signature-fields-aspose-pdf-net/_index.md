@@ -145,16 +145,21 @@ Bu eğitimde, Aspose.PDF for .NET kullanarak PDF imza alanlarından resimlerin n
 **Sonraki Adımlar:** PDF işleme yeteneklerinizi daha da geliştirmek için Aspose.PDF for .NET'in form doldurma veya dijital imzalama gibi daha gelişmiş özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **İmza olmayan alanlardan resim çıkarabilir miyim?**
-   - Evet, ancak farklı alan türlerini hedefleyecek şekilde kodu ayarlamanız gerekecektir.
-2. **Çıkarılan görselleri hangi formatlarda kaydedebilirim?**
-   - Herhangi bir desteklenen resim biçimini (JPEG, PNG, vb.) kullanarak seçebilirsiniz. `System.Drawing.Imaging.ImageFormat`.
-3. **Resimli birden fazla imza alanını nasıl idare edebilirim?**
-   - Her alanı yineleyin ve çıkarma mantığını her uygulanabilir alana uygulayın `SignatureField`.
-4. **Aspose.PDF for .NET'i kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut ancak uzun süreli veya ticari kullanım için lisansa ihtiyacınız olabilir.
-5. **Büyük PDF'lerde performans sorunlarıyla karşılaşırsam ne olur?**
-   - Kaynak kullanımını optimize etmeyi ve belgeleri toplu olarak işlemeyi düşünün.
+
+**İmza olmayan alanlardan resim çıkarabilir miyim?**  
+Evet, ancak farklı alan türlerini hedefleyecek şekilde kodu ayarlamanız gerekecektir.
+
+**Çıkarılan görselleri hangi formatlarda kaydedebilirim?**  
+Herhangi bir desteklenen resim biçimini (JPEG, PNG, vb.) kullanarak seçebilirsiniz. `System.Drawing.Imaging.ImageFormat`.
+
+**Resimli birden fazla imza alanını nasıl idare edebilirim?**  
+Her alanı yineleyin ve çıkarma mantığını her uygulanabilir alana uygulayın `SignatureField`.
+
+**Aspose.PDF for .NET'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut ancak uzun süreli veya ticari kullanım için lisansa ihtiyacınız olabilir.
+
+**Büyük PDF'lerde performans sorunlarıyla karşılaşırsam ne olur?**  
+Kaynak kullanımını optimize etmeyi ve belgeleri toplu olarak işlemeyi düşünün.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -134,16 +134,21 @@ Félicitations ! Vous avez appris à extraire des images de PDF avec Aspose.PDF
 Prêt à approfondir vos compétences ? Plongez dans la documentation d'Aspose.PDF pour découvrir des fonctionnalités plus avancées !
 
 ## Section FAQ
-1. **À quoi sert Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque robuste permettant de créer, de modifier et d'extraire du contenu à partir de documents PDF par programmation.
-2. **Puis-je extraire des images de toutes les pages à la fois ?**
-   - Oui, parcourez chaque page et ses ressources pour récupérer toutes les images.
-3. **Existe-t-il une limite au nombre d’images extraites à la fois ?**
-   - Il n'existe pas de limite spécifique, mais il faut tenir compte des impacts sur les performances avec des fichiers volumineux ou de nombreuses extractions.
-4. **Comment gérer les PDF cryptés ?**
-   - Utilisez les fonctionnalités de décryptage d'Aspose.PDF avant de tenter d'extraire le contenu de documents protégés.
-5. **Cela peut-il être intégré dans des applications existantes ?**
-   - Absolument ! Aspose.PDF est conçu pour une intégration transparente dans divers environnements .NET.
+
+**À quoi sert Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque robuste permettant de créer, de modifier et d'extraire du contenu à partir de documents PDF par programmation.
+
+**Puis-je extraire des images de toutes les pages à la fois ?**  
+Oui, parcourez chaque page et ses ressources pour récupérer toutes les images.
+
+**Existe-t-il une limite au nombre d’images extraites à la fois ?**  
+Il n'existe pas de limite spécifique, mais il faut tenir compte des impacts sur les performances avec des fichiers volumineux ou de nombreuses extractions.
+
+**Comment gérer les PDF cryptés ?**  
+Utilisez les fonctionnalités de décryptage d'Aspose.PDF avant de tenter d'extraire le contenu de documents protégés.
+
+**Cela peut-il être intégré dans des applications existantes ?**  
+Absolument ! Aspose.PDF est conçu pour une intégration transparente dans divers environnements .NET.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

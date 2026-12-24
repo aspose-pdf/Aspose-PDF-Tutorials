@@ -133,16 +133,21 @@ Posiadasz teraz wiedzę, jak dodawać adnotacje załączników plików w plikach
 Aby kontynuować eksplorację, rozważ integrację tego rozwiązania z innymi systemami lub eksperymentuj z dodatkowymi typami adnotacji dostarczonymi przez Aspose.PDF. Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać więcej informacji.
 
 ## Sekcja FAQ
-1. **Jaki jest cel adnotacji w załączonych plikach PDF?**
-   - Umożliwiają osadzanie plików uzupełniających bezpośrednio w dokumencie, zwiększając jego użyteczność i kontekst.
-2. **Jak mogę dostosować ikonę używaną do załączania plików?**
-   - Określ typ ikony podczas połączenia `CreateFileAttachment`Opcje obejmują m.in. „Spinacz”.
-3. **Czy mogę dołączyć wiele plików do jednej strony PDF?**
-   - Tak, poprzez powtórzenie procesu tworzenia adnotacji z różnymi parametrami.
-4. **Jakie typowe problemy występują podczas korzystania z Aspose.PDF dla .NET?**
-   - Nieprawidłowe ścieżki plików i niekompatybilne wersje bibliotek mogą być przyczyną błędów.
-5. **Jak wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Weź pod uwagę praktyki zarządzania pamięcią i zoptymalizuj swój kod, aby płynnie obsługiwać duże pliki.
+
+**Jaki jest cel adnotacji w załączonych plikach PDF?**  
+Umożliwiają osadzanie plików uzupełniających bezpośrednio w dokumencie, zwiększając jego użyteczność i kontekst.
+
+**Jak mogę dostosować ikonę używaną do załączania plików?**  
+Określ typ ikony podczas połączenia `CreateFileAttachment`Opcje obejmują m.in. „Spinacz”.
+
+**Czy mogę dołączyć wiele plików do jednej strony PDF?**  
+Tak, poprzez powtórzenie procesu tworzenia adnotacji z różnymi parametrami.
+
+**Jakie typowe problemy występują podczas korzystania z Aspose.PDF dla .NET?**  
+Nieprawidłowe ścieżki plików i niekompatybilne wersje bibliotek mogą być przyczyną błędów.
+
+**Jak wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Weź pod uwagę praktyki zarządzania pamięcią i zoptymalizuj swój kod, aby płynnie obsługiwać duże pliki.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/)

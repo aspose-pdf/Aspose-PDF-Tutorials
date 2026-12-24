@@ -148,16 +148,21 @@ Parabéns! Você aprendeu a automatizar a substituição de texto em documentos 
 Pronto para levar suas habilidades de manipulação de PDF para o próximo nível? Experimente implementar o que você aprendeu hoje!
 
 ## Seção de perguntas frequentes
-1. **O que é uma expressão regular e por que usá-la na substituição de texto em PDF?**
-   - Expressões regulares (regex) são padrões usados para corresponder combinações de caracteres em strings. Elas permitem pesquisas de texto flexíveis e poderosas em documentos.
-2. **Posso substituir texto em todas as páginas do documento?**
-   - Sim, iterando através de `pdfDocument.Pages` e aplicar seu absorvente em cada página.
-3. **Como lidar com PDFs com várias fontes ou estilos?**
-   - Personalize as configurações de texto para cada fragmento conforme necessário usando `TextState`.
-4. **E se meu padrão regex não corresponder a nada no documento?**
-   - Certifique-se de que seu padrão esteja definido corretamente e corresponda ao texto pretendido. Ferramentas de depuração podem ajudar a visualizar onde as correspondências ocorrem.
-5. **Existem limitações para substituir texto com Aspose.PDF para .NET?**
-   - Embora poderosos, certos cenários (como layouts complexos) podem exigir manuseio ou ajustes adicionais.
+
+**O que é uma expressão regular e por que usá-la na substituição de texto em PDF?**  
+Expressões regulares (regex) são padrões usados para corresponder combinações de caracteres em strings. Elas permitem pesquisas de texto flexíveis e poderosas em documentos.
+
+**Posso substituir texto em todas as páginas do documento?**  
+Sim, iterando através de `pdfDocument.Pages` e aplicar seu absorvente em cada página.
+
+**Como lidar com PDFs com várias fontes ou estilos?**  
+Personalize as configurações de texto para cada fragmento conforme necessário usando `TextState`.
+
+**E se meu padrão regex não corresponder a nada no documento?**  
+Certifique-se de que seu padrão esteja definido corretamente e corresponda ao texto pretendido. Ferramentas de depuração podem ajudar a visualizar onde as correspondências ocorrem.
+
+**Existem limitações para substituir texto com Aspose.PDF para .NET?**  
+Embora poderosos, certos cenários (como layouts complexos) podem exigir manuseio ou ajustes adicionais.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

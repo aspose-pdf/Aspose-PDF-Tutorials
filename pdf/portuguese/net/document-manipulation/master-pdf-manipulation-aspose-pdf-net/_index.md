@@ -151,13 +151,18 @@ Explore recursos avançados, como mesclar PDFs ou adicionar anotações. Experim
 Implemente essas técnicas em um projeto do mundo real baixando o Aspose.PDF para .NET hoje mesmo e experimente maior eficiência no manuseio de documentos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca para criar, manipular e converter arquivos PDF em aplicativos .NET.
-2. **Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**
-   - Use métodos de eficiência de memória como `Dispose()` para liberar recursos após o processamento.
-3. **O regex pode ser usado para padrões de texto complexos em PDFs?**
-   - Sim, o Aspose.PDF suporta substituição de texto baseada em regex para estruturas de texto complexas.
-4. **Quais são as opções de licenciamento para o Aspose.PDF?**
-   - Comece com um teste gratuito e depois opte por licenças temporárias ou permanentes, de acordo com suas necessidades.
-5. **Onde posso encontrar mais recursos sobre o Aspose.PDF?**
-   - Visite o [Documentação Aspose.PDF](https://docs.aspose.com/pdf/net/) para guias e tutoriais abrangentes.
+
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca para criar, manipular e converter arquivos PDF em aplicativos .NET.
+
+**Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**  
+Use métodos de eficiência de memória como `Dispose()` para liberar recursos após o processamento.
+
+**O regex pode ser usado para padrões de texto complexos em PDFs?**  
+Sim, o Aspose.PDF suporta substituição de texto baseada em regex para estruturas de texto complexas.
+
+**Quais são as opções de licenciamento para o Aspose.PDF?**  
+Comece com um teste gratuito e depois opte por licenças temporárias ou permanentes, de acordo com suas necessidades.
+
+**Onde posso encontrar mais recursos sobre o Aspose.PDF?**  
+Visite o [Documentação Aspose.PDF](https://docs.aspose.com/pdf/net/) para guias e tutoriais abrangentes.

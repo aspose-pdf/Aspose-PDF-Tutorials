@@ -127,16 +127,21 @@ Agora você aprendeu a criar um PDF com tags e imagens incorporadas usando o Asp
 Explore recursos adicionais do Aspose.PDF, como manipular documentos existentes ou converter entre formatos.
 
 ## Seção de perguntas frequentes
-1. **O que é um PDF marcado?**
-   - Um PDF marcado fornece informações estruturais que auxiliam os leitores de tela a interpretar o conteúdo do documento com precisão.
-2. **Por que usar imagens de alta resolução em PDFs?**
-   - Imagens de alta resolução garantem clareza e detalhes, o que é crucial para acessibilidade e qualidade.
-3. **Posso personalizar tags no meu PDF?**
-   - Sim, você pode atribuir tags personalizadas a vários elementos do seu PDF para fornecer mais contexto.
-4. **Quais são os benefícios de usar o Aspose.PDF?**
-   - O Aspose.PDF simplifica a criação, manipulação e conversão de PDF com foco em acessibilidade e desempenho.
-5. **Como faço para gerenciar o licenciamento do Aspose.PDF?**
-   - Você pode começar com um teste gratuito ou solicitar uma licença temporária para explorar todos os recursos do Aspose.PDF.
+
+**O que é um PDF marcado?**  
+Um PDF marcado fornece informações estruturais que auxiliam os leitores de tela a interpretar o conteúdo do documento com precisão.
+
+**Por que usar imagens de alta resolução em PDFs?**  
+Imagens de alta resolução garantem clareza e detalhes, o que é crucial para acessibilidade e qualidade.
+
+**Posso personalizar tags no meu PDF?**  
+Sim, você pode atribuir tags personalizadas a vários elementos do seu PDF para fornecer mais contexto.
+
+**Quais são os benefícios de usar o Aspose.PDF?**  
+O Aspose.PDF simplifica a criação, manipulação e conversão de PDF com foco em acessibilidade e desempenho.
+
+**Como faço para gerenciar o licenciamento do Aspose.PDF?**  
+Você pode começar com um teste gratuito ou solicitar uma licença temporária para explorar todos os recursos do Aspose.PDF.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

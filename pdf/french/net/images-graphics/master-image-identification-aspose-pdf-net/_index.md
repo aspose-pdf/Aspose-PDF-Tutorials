@@ -137,16 +137,20 @@ Ce tutoriel vous a guidé dans l'identification efficace des types d'images dans
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Optimisez l'utilisation de la mémoire en traitant les documents par morceaux et en supprimant les objets lorsqu'ils ne sont plus nécessaires.
-2. **Aspose.PDF peut-il être utilisé à la fois pour les applications .NET Framework et .NET Core ?**
-   - Oui, Aspose.PDF prend en charge les deux plates-formes, offrant une flexibilité dans différents environnements.
-3. **Quels sont les types d’images courants identifiés par Aspose.PDF ?**
-   - Les niveaux de gris et le RVB sont généralement gérés, mais d'autres espaces colorimétriques peuvent être vérifiés avec des configurations supplémentaires.
-4. **Comment résoudre les problèmes lors de l’extraction d’images ?**
-   - Assurez-vous que votre fichier PDF n'est pas corrompu et que toutes les autorisations nécessaires pour lire le fichier sont en place.
-5. **Existe-t-il un moyen de traiter les images après identification ?**
-   - Oui, les images identifiées peuvent être manipulées à l'aide des capacités de traitement d'image d'Aspose.PDF ou intégrées à d'autres bibliothèques de traitement d'images.
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Optimisez l'utilisation de la mémoire en traitant les documents par morceaux et en supprimant les objets lorsqu'ils ne sont plus nécessaires.
+
+**Aspose.PDF peut-il être utilisé à la fois pour les applications .NET Framework et .NET Core ?**  
+Oui, Aspose.PDF prend en charge les deux plates-formes, offrant une flexibilité dans différents environnements.
+
+**Quels sont les types d’images courants identifiés par Aspose.PDF ?**  
+Les niveaux de gris et le RVB sont généralement gérés, mais d'autres espaces colorimétriques peuvent être vérifiés avec des configurations supplémentaires.
+
+**Comment résoudre les problèmes lors de l’extraction d’images ?**  
+Assurez-vous que votre fichier PDF n'est pas corrompu et que toutes les autorisations nécessaires pour lire le fichier sont en place.
+
+**Existe-t-il un moyen de traiter les images après identification ?**  
+Oui, les images identifiées peuvent être manipulées à l'aide des capacités de traitement d'image d'Aspose.PDF ou intégrées à d'autres bibliothèques de traitement d'images.
 
 ## Ressources
 - [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

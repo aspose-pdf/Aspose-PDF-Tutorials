@@ -186,16 +186,21 @@ In deze tutorial hebben we besproken hoe je tabellen in PDF's kunt maken en aanp
 Probeer het eens! Verbeter uw PDF's vandaag nog met aangepaste tabellen met Aspose.PDF voor Java!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor Java gebruikt?**
-   - Het is een bibliotheek die wordt gebruikt voor het maken, wijzigen en manipuleren van PDF-bestanden in Java-toepassingen.
-2. **Hoe voeg ik meerdere kolommen toe aan mijn tabel in PDF?**
-   - Definieer de gewenste breedtes als een tekenreeksarray en gebruik `setColumnWidths()` methode op uw Table-object.
-3. **Kan ik de randdikte van een tabel in Aspose.PDF voor Java aanpassen?**
-   - Ja, u kunt de randdikte aanpassen met behulp van de `BorderInfo` klasse bij het stellen van grenzen.
-4. **Wat als mijn document veel tabellen bevat? Zal dit een probleem zijn met de prestaties?**
-   - Prestaties kunnen worden geoptimaliseerd door best practices te volgen, zoals efficiënt geheugenbeheer en streamgebruik.
-5. **Hoe krijg ik ondersteuning als ik problemen ondervind met Aspose.PDF voor Java?**
-   - Maak gebruik van het communityforum of neem contact op met de Aspose-ondersteuning via de officiële kanalen.
+
+**Waarvoor wordt Aspose.PDF voor Java gebruikt?**  
+Het is een bibliotheek die wordt gebruikt voor het maken, wijzigen en manipuleren van PDF-bestanden in Java-toepassingen.
+
+**Hoe voeg ik meerdere kolommen toe aan mijn tabel in PDF?**  
+Definieer de gewenste breedtes als een tekenreeksarray en gebruik `setColumnWidths()` methode op uw Table-object.
+
+**Kan ik de randdikte van een tabel in Aspose.PDF voor Java aanpassen?**  
+Ja, u kunt de randdikte aanpassen met behulp van de `BorderInfo` klasse bij het stellen van grenzen.
+
+**Wat als mijn document veel tabellen bevat? Zal dit een probleem zijn met de prestaties?**  
+Prestaties kunnen worden geoptimaliseerd door best practices te volgen, zoals efficiënt geheugenbeheer en streamgebruik.
+
+**Hoe krijg ik ondersteuning als ik problemen ondervind met Aspose.PDF voor Java?**  
+Maak gebruik van het communityforum of neem contact op met de Aspose-ondersteuning via de officiële kanalen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/java/)

@@ -145,16 +145,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyiapkan URL tombol 
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh fungsionalitas lain yang ditawarkan oleh Aspose.PDF, seperti pengisian formulir atau manajemen anotasi.
 
 ## Bagian FAQ
-1. **Apa tujuan menetapkan URL tombol kirim dalam PDF?**
-   - Ini mengotomatiskan proses pengiriman formulir yang tertanam dalam PDF.
-2. **Bisakah saya menggunakan fitur ini dengan editor PDF apa pun?**
-   - Implementasi khusus ini memerlukan Aspose.PDF untuk .NET.
-3. **Bagaimana cara mengatasi masalah jika tombol kirim saya tidak berfungsi?**
-   - Verifikasi nama bidang dan format URL; periksa konektivitas jaringan.
-4. **Apakah ada batasan jumlah penyerahan per dokumen?**
-   - Tidak ada batasan yang melekat, tetapi kendala sisi server mungkin berlaku.
-5. **Bisakah fitur ini diintegrasikan dengan sistem lain seperti perangkat lunak CRM?**
-   - Ya, dengan mengonfigurasi URL pengiriman ke titik akhir API CRM Anda.
+
+**Apa tujuan menetapkan URL tombol kirim dalam PDF?**  
+Ini mengotomatiskan proses pengiriman formulir yang tertanam dalam PDF.
+
+**Bisakah saya menggunakan fitur ini dengan editor PDF apa pun?**  
+Implementasi khusus ini memerlukan Aspose.PDF untuk .NET.
+
+**Bagaimana cara mengatasi masalah jika tombol kirim saya tidak berfungsi?**  
+Verifikasi nama bidang dan format URL; periksa konektivitas jaringan.
+
+**Apakah ada batasan jumlah penyerahan per dokumen?**  
+Tidak ada batasan yang melekat, tetapi kendala sisi server mungkin berlaku.
+
+**Bisakah fitur ini diintegrasikan dengan sistem lain seperti perangkat lunak CRM?**  
+Ya, dengan mengonfigurasi URL pengiriman ke titik akhir API CRM Anda.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

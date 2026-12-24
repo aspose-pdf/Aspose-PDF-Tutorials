@@ -181,20 +181,21 @@ Az Aspose.PDF for .NET segítségével többnyelvű, címkézett PDF-ek létreho
 Készségeid további fejlesztéséhez fedezz fel más funkciókat, például a digitális aláírásokat vagy a titkosítást a biztonság és a funkcionalitás javítása érdekében.
 
 ## GYIK szekció
-1. **Hogyan szerezhetem meg az Aspose.PDF for .NET ingyenes próbaverzióját?**
-   Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/pdf/net/) az ideiglenes jogosítvány letöltéséhez.
 
-2. **Létrehozhatok címkézett PDF fájlokat a bemutatottaktól eltérő nyelveken?**
-   Igen, bármilyen nyelvet megadhat a megfelelő BCP 47 nyelvi címke használatával.
+**Hogyan szerezhetem meg az Aspose.PDF for .NET ingyenes próbaverzióját?**  
+Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/pdf/net/) az ideiglenes jogosítvány letöltéséhez.
 
-3. **Milyen gyakori problémák merülnek fel többnyelvű PDF-ekkel való munka során?**
-   Győződjön meg arról, hogy minden szöveges elem rendelkezik egy megadott nyelvi attribútummal, hogy elkerülje a képernyőolvasók általi félreértelmezést.
+**Létrehozhatok címkézett PDF fájlokat a bemutatottaktól eltérő nyelveken?**  
+Igen, bármilyen nyelvet megadhat a megfelelő BCP 47 nyelvi címke használatával.
 
-4. **Van mód a címkézés automatizálására nagy dokumentumokban?**
-   Fontolja meg az Aspose.PDF automatizálási funkcióinak használatát, vagy integráljon egyéni szkripteket a dokumentumok kötegelt feldolgozásához.
+**Milyen gyakori problémák merülnek fel többnyelvű PDF-ekkel való munka során?**  
+Győződjön meg arról, hogy minden szöveges elem rendelkezik egy megadott nyelvi attribútummal, hogy elkerülje a képernyőolvasók általi félreértelmezést.
 
-5. **Használhatom ezt a könyvtárat PDF konvertálási feladatokhoz is?**
-   Abszolút! Az Aspose.PDF támogatja a különböző fájlformátumok közötti konvertálást, ami növeli a hasznosságát a projektek között.
+**Van mód a címkézés automatizálására nagy dokumentumokban?**  
+Fontolja meg az Aspose.PDF automatizálási funkcióinak használatát, vagy integráljon egyéni szkripteket a dokumentumok kötegelt feldolgozásához.
+
+**Használhatom ezt a könyvtárat PDF konvertálási feladatokhoz is?**  
+Abszolút! Az Aspose.PDF támogatja a különböző fájlformátumok közötti konvertálást, ami növeli a hasznosságát a projektek között.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

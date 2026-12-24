@@ -147,16 +147,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 Để biết thêm các ví dụ chi tiết và chức năng nâng cao, hãy truy cập [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để xử lý các tài liệu lớn bằng Aspose.PDF?**
-   - Chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn để quản lý việc sử dụng bộ nhớ hiệu quả.
-2. **Tôi có thể thiết lập thuộc tính song công mà không cần tạo tài liệu mới không?**
-   - Có, sử dụng `PdfContentEditor` để sửa đổi cài đặt in của tệp PDF hiện có.
-3. **Những hạn chế khi sử dụng Aspose.PDF cho .NET là gì?**
-   - Mặc dù mạnh mẽ, nhưng bạn cần phải mua bản quyền để sử dụng đầy đủ tính năng ngoài bản dùng thử.
-4. **Làm thế nào để khắc phục sự cố liên quan đến cài đặt in hai mặt?**
-   - Đảm bảo các thuộc tính của tài liệu được căn chỉnh chính xác và kiểm tra xem có bất kỳ tùy chọn xung đột nào của người xem không.
-5. **Tôi có thể tìm thêm ví dụ về triển khai Aspose.PDF ở đâu?**
-   - Khám phá [ví dụ chính thức](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) trên GitHub hoặc tham khảo [tài liệu](https://reference.aspose.com/pdf/net/).
+
+**Làm thế nào để xử lý các tài liệu lớn bằng Aspose.PDF?**  
+Chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Tôi có thể thiết lập thuộc tính song công mà không cần tạo tài liệu mới không?**  
+Có, sử dụng `PdfContentEditor` để sửa đổi cài đặt in của tệp PDF hiện có.
+
+**Những hạn chế khi sử dụng Aspose.PDF cho .NET là gì?**  
+Mặc dù mạnh mẽ, nhưng bạn cần phải mua bản quyền để sử dụng đầy đủ tính năng ngoài bản dùng thử.
+
+**Làm thế nào để khắc phục sự cố liên quan đến cài đặt in hai mặt?**  
+Đảm bảo các thuộc tính của tài liệu được căn chỉnh chính xác và kiểm tra xem có bất kỳ tùy chọn xung đột nào của người xem không.
+
+**Tôi có thể tìm thêm ví dụ về triển khai Aspose.PDF ở đâu?**  
+Khám phá [ví dụ chính thức](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) trên GitHub hoặc tham khảo [tài liệu](https://reference.aspose.com/pdf/net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.PDF cho .NET](https://reference.aspose.com/pdf/net/)

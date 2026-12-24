@@ -146,16 +146,21 @@ Bạn đã học cách chuyển đổi tài liệu PDF sang HTML bằng thư vi�
 - Khám phá các tính năng bổ sung của Aspose.PDF để nâng cao khả năng của ứng dụng.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF là gì?**
-   - Thư viện .NET để tạo, xử lý và chuyển đổi tệp PDF.
-2. **Tôi có thể chuyển đổi các tệp PDF lớn một cách hiệu quả không?**
-   - Có, sử dụng đầu ra luồng giúp quản lý việc sử dụng bộ nhớ hiệu quả.
-3. **Tôi phải xử lý phông chữ như thế nào trong quá trình chuyển đổi?**
-   - Sử dụng `HtmlSaveOptions.FontSavingModes` để kiểm soát việc nhúng phông chữ.
-4. **Nếu đầu ra HTML của tôi không hiển thị chính xác thì sao?**
-   - Kiểm tra của bạn `HtmlSaveOptions` cài đặt và đảm bảo đường dẫn là chính xác.
-5. **Aspose.PDF có miễn phí sử dụng cho mục đích thương mại không?**
-   - Có phiên bản dùng thử; để có đầy đủ tính năng, cần phải có giấy phép.
+
+**Aspose.PDF là gì?**  
+Thư viện .NET để tạo, xử lý và chuyển đổi tệp PDF.
+
+**Tôi có thể chuyển đổi các tệp PDF lớn một cách hiệu quả không?**  
+Có, sử dụng đầu ra luồng giúp quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Tôi phải xử lý phông chữ như thế nào trong quá trình chuyển đổi?**  
+Sử dụng `HtmlSaveOptions.FontSavingModes` để kiểm soát việc nhúng phông chữ.
+
+**Nếu đầu ra HTML của tôi không hiển thị chính xác thì sao?**  
+Kiểm tra của bạn `HtmlSaveOptions` cài đặt và đảm bảo đường dẫn là chính xác.
+
+**Aspose.PDF có miễn phí sử dụng cho mục đích thương mại không?**  
+Có phiên bản dùng thử; để có đầy đủ tính năng, cần phải có giấy phép.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

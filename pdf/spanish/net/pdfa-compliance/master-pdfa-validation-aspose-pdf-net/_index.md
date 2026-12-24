@@ -134,20 +134,20 @@ Ya domina los fundamentos de la validación de estándares PDF/A con Aspose.PDF 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es PDF/A?**
-   - El formato de documento portátil para archivo garantiza la conservación a largo plazo de documentos electrónicos.
+**¿Qué es PDF/A?**  
+El formato de documento portátil para archivo garantiza la conservación a largo plazo de documentos electrónicos.
 
-2. **¿Puedo validar archivos que no sean PDF/A con Aspose.PDF?**
-   - Aspose.PDF se centra en la validación según los estándares PDF/A; otros formatos de archivo requieren herramientas o bibliotecas diferentes.
+**¿Puedo validar archivos que no sean PDF/A con Aspose.PDF?**  
+Aspose.PDF se centra en la validación según los estándares PDF/A; otros formatos de archivo requieren herramientas o bibliotecas diferentes.
 
-3. **¿Cómo manejo los errores de validación?**
-   - Examine el informe XML generado para detectar problemas específicos y ajuste su documento según corresponda para resolverlos.
+**¿Cómo manejo los errores de validación?**  
+Examine el informe XML generado para detectar problemas específicos y ajuste su documento según corresponda para resolverlos.
 
-4. **¿Hay alguna manera de automatizar la validación de PDF/A en modo por lotes?**
-   - Sí, cree scripts que iteren sobre múltiples documentos, automatizando el proceso de validación de manera eficiente.
+**¿Hay alguna manera de automatizar la validación de PDF/A en modo por lotes?**  
+Sí, cree scripts que iteren sobre múltiples documentos, automatizando el proceso de validación de manera eficiente.
 
-5. **¿Cuáles son las diferencias entre PDF/A-1a y PDF/A-1b?**
-   - PDF/A-1a requiere que todas las fuentes utilizadas estén incorporadas, mientras que PDF/A-1b no tiene este requisito pero admite funciones de gestión de color.
+**¿Cuáles son las diferencias entre PDF/A-1a y PDF/A-1b?**  
+PDF/A-1a requiere que todas las fuentes utilizadas estén incorporadas, mientras que PDF/A-1b no tiene este requisito pero admite funciones de gestión de color.
 
 ## Recursos
 

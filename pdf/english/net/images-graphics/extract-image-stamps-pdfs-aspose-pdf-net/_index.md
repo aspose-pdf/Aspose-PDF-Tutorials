@@ -155,20 +155,20 @@ To further explore Aspose.PDF’s capabilities, consider diving into its extensi
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   - A powerful library enabling advanced PDF manipulation within .NET applications.
+**What is Aspose.PDF for .NET?**  
+A powerful library enabling advanced PDF manipulation within .NET applications.
 
-2. **Can I use Aspose.PDF on Linux?**
-   - Yes, Aspose.PDF supports .NET Core, making it compatible with Linux environments.
+**Can I use Aspose.PDF on Linux?**  
+Yes, Aspose.PDF supports .NET Core, making it compatible with Linux environments.
 
-3. **How do I handle large PDF files efficiently?**
-   - Use memory-efficient methods and batch processing to manage resource usage effectively.
+**How do I handle large PDF files efficiently?**  
+Use memory-efficient methods and batch processing to manage resource usage effectively.
 
-4. **Is there support for multi-page stamp extraction?**
-   - Yes, iterate over each page using `GetStamps` to extract stamps from multiple pages.
+**Is there support for multi-page stamp extraction?**  
+Yes, iterate over each page using `GetStamps` to extract stamps from multiple pages.
 
-5. **What formats can the extracted images be saved in?**
-   - Aspose.PDF supports various image formats such as JPEG, PNG, and BMP.
+**What formats can the extracted images be saved in?**  
+Aspose.PDF supports various image formats such as JPEG, PNG, and BMP.
 
 ## Resources
 

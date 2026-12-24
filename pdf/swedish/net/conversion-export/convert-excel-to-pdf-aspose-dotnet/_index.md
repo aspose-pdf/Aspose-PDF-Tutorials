@@ -163,16 +163,21 @@ Genom att följa den här guiden har du lärt dig hur du exporterar Excel-kalkyl
 - Experimentera med att integrera den här funktionen i större applikationer eller arbetsflöden.
 
 ## FAQ-sektion
-1. **Kan jag anpassa cellkanter och färger?**
-   - Ja, du kan använda `BorderInfo` för att ange kantegenskaper och använda färginställningar för varje cell.
-2. **Vad händer om min Excel-fil innehåller flera kalkylblad?**
-   - Du måste ange vilket kalkylblad som ska exporteras genom att ändra indexet i `workbook.Worksheets`.
-3. **Hur hanterar jag stora datamängder effektivt?**
-   - Överväg att bearbeta data i batchar och använda asynkrona metoder för att hantera stora filer.
-4. **Kan den här metoden integreras med webbapplikationer?**
-   - Ja, Aspose.PDF kan användas i både skrivbords- och webbapplikationer, inklusive ASP.NET-projekt.
-5. **Var kan jag hitta fler exempel på användning av Aspose.PDF?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och exempel.
+
+**Kan jag anpassa cellkanter och färger?**  
+Ja, du kan använda `BorderInfo` för att ange kantegenskaper och använda färginställningar för varje cell.
+
+**Vad händer om min Excel-fil innehåller flera kalkylblad?**  
+Du måste ange vilket kalkylblad som ska exporteras genom att ändra indexet i `workbook.Worksheets`.
+
+**Hur hanterar jag stora datamängder effektivt?**  
+Överväg att bearbeta data i batchar och använda asynkrona metoder för att hantera stora filer.
+
+**Kan den här metoden integreras med webbapplikationer?**  
+Ja, Aspose.PDF kan användas i både skrivbords- och webbapplikationer, inklusive ASP.NET-projekt.
+
+**Var kan jag hitta fler exempel på användning av Aspose.PDF?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

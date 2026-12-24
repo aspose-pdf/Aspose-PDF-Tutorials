@@ -160,20 +160,20 @@ Agora você aprendeu a converter páginas PDF em imagens usando o Aspose.PDF par
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Posso converter páginas PDF em outros formatos de imagem usando o Aspose.PDF?**
-   - Sim, você também pode converter páginas PDF para PNG ou TIFF alterando o `JpegDevice` classe para a respectiva classe de dispositivo.
+**Posso converter páginas PDF em outros formatos de imagem usando o Aspose.PDF?**  
+Sim, você também pode converter páginas PDF para PNG ou TIFF alterando o `JpegDevice` classe para a respectiva classe de dispositivo.
 
-2. **Como lidar com erros durante a conversão?**
-   - Implemente blocos try-catch em seu código para capturar e tratar exceções de forma eficaz.
+**Como lidar com erros durante a conversão?**  
+Implemente blocos try-catch em seu código para capturar e tratar exceções de forma eficaz.
 
-3. **O Aspose.PDF é gratuito para uso comercial?**
-   - Uma versão de teste está disponível, mas para uso comercial, você precisa comprar uma licença.
+**O Aspose.PDF é gratuito para uso comercial?**  
+Uma versão de teste está disponível, mas para uso comercial, você precisa comprar uma licença.
 
-4. **Posso ajustar a qualidade e a resolução da imagem dinamicamente?**
-   - Sim, os parâmetros são ajustáveis com base em suas necessidades específicas em termos de qualidade e resolução.
+**Posso ajustar a qualidade e a resolução da imagem dinamicamente?**  
+Sim, os parâmetros são ajustáveis com base em suas necessidades específicas em termos de qualidade e resolução.
 
-5. **Quais são algumas práticas recomendadas para gerenciamento de memória com PDFs grandes?**
-   - Use fluxos de forma eficiente e considere processar documentos em partes se eles forem excepcionalmente grandes para gerenciar o uso de memória.
+**Quais são algumas práticas recomendadas para gerenciamento de memória com PDFs grandes?**  
+Use fluxos de forma eficiente e considere processar documentos em partes se eles forem excepcionalmente grandes para gerenciar o uso de memória.
 
 ## Recursos
 

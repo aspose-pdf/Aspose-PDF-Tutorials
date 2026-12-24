@@ -151,20 +151,21 @@ Om een soepele applicatieprestatie te garanderen bij het genereren van PDF's, di
 Je hebt geleerd hoe je Aspose.PDF voor Java kunt gebruiken om PDF-documenten te maken met diagonale lijnen over de hele pagina. Deze functie verbetert de visuele aantrekkingskracht en functionaliteit van je document. Ontdek vervolgens de meer geavanceerde functies van Aspose.PDF of integreer deze functionaliteit in een groter project om het volledige potentieel ervan te ontdekken.
 
 ## FAQ-sectie
-1. **Kan ik deze code voor andere vormen gebruiken?**
-   Ja, Aspose.PDF ondersteunt verschillende tekenobjecten, zoals rechthoeken, ellipsen en veelhoeken.
 
-2. **Wat als mijn regels niet de hele pagina beslaan?**
-   Controleer uw marge-instellingen nogmaals en zorg ervoor dat uw `Graph` De afmetingen komen overeen met de volledige paginagrootte.
+**Kan ik deze code voor andere vormen gebruiken?**  
+Ja, Aspose.PDF ondersteunt verschillende tekenobjecten, zoals rechthoeken, ellipsen en veelhoeken.
 
-3. **Hoe ga ik om met uitzonderingen in dit proces?**
-   Omring uw code met try-catch-blokken om potentiële fouten op een elegante manier te beheren.
+**Wat als mijn regels niet de hele pagina beslaan?**  
+Controleer uw marge-instellingen nogmaals en zorg ervoor dat uw `Graph` De afmetingen komen overeen met de volledige paginagrootte.
 
-4. **Kan Aspose.PDF krommen of bogen tekenen?**
-   Ja, er zijn lessen waarin je complexe vormen kunt tekenen die verder gaan dan rechte lijnen.
+**Hoe ga ik om met uitzonderingen in dit proces?**  
+Omring uw code met try-catch-blokken om potentiële fouten op een elegante manier te beheren.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**
-   De [Aspose.PDF Java-documentatie](https://reference.aspose.com/pdf/java/) bieden uitgebreide handleidingen en codevoorbeelden.
+**Kan Aspose.PDF krommen of bogen tekenen?**  
+Ja, er zijn lessen waarin je complexe vormen kunt tekenen die verder gaan dan rechte lijnen.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**  
+De [Aspose.PDF Java-documentatie](https://reference.aspose.com/pdf/java/) bieden uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose.PDF Java-documentatie](https://reference.aspose.com/pdf/java/).

@@ -123,16 +123,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan mengonfigu
 Siap untuk meningkatkan keterampilan penanganan PDF Anda ke tingkat berikutnya? Cobalah menerapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kumpulan data besar dalam tabel PDF?**
-   - Pertimbangkan untuk memecah data menjadi beberapa bagian dan memprosesnya secara berulang untuk mempertahankan kinerja.
-2. **Bisakah Aspose.PDF menyesuaikan ukuran teks dalam sel secara dinamis?**
-   - Ya, dengan pengaturan `AutoFitRows = true` pada Anda `Table` obyek.
-3. **Apakah mungkin untuk menggabungkan sel dalam tabel PDF?**
-   - Tentu saja! Gunakan `Row.Cells.Merge()` metode untuk menggabungkan sel yang berdekatan sesuai kebutuhan.
-4. **Apa yang harus saya lakukan jika tabel saya tidak muat di satu halaman?**
-   - Sesuaikan lebar kolom atau pisahkan tabel ke beberapa halaman dengan menambahkan tabel baru di halaman berikutnya.
-5. **Di mana saya dapat menemukan dokumentasi dan dukungan Aspose.PDF tambahan?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan yang komprehensif, dan gunakan [Forum Dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan.
+
+**Bagaimana cara menangani kumpulan data besar dalam tabel PDF?**  
+Pertimbangkan untuk memecah data menjadi beberapa bagian dan memprosesnya secara berulang untuk mempertahankan kinerja.
+
+**Bisakah Aspose.PDF menyesuaikan ukuran teks dalam sel secara dinamis?**  
+Ya, dengan pengaturan `AutoFitRows = true` pada Anda `Table` obyek.
+
+**Apakah mungkin untuk menggabungkan sel dalam tabel PDF?**  
+Tentu saja! Gunakan `Row.Cells.Merge()` metode untuk menggabungkan sel yang berdekatan sesuai kebutuhan.
+
+**Apa yang harus saya lakukan jika tabel saya tidak muat di satu halaman?**  
+Sesuaikan lebar kolom atau pisahkan tabel ke beberapa halaman dengan menambahkan tabel baru di halaman berikutnya.
+
+**Di mana saya dapat menemukan dokumentasi dan dukungan Aspose.PDF tambahan?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan yang komprehensif, dan gunakan [Forum Dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/pdf/net/

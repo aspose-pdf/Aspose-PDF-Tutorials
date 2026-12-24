@@ -151,20 +151,20 @@ Ready to implement? Start exploring the power of digital signatures today!
 
 ## FAQ Section
 
-1. **What is a PDF signature field?**
-   - A section within a PDF document where digital signatures can be placed for verification.
+**What is a PDF signature field?**  
+A section within a PDF document where digital signatures can be placed for verification.
 
-2. **How do I install Aspose.PDF on Linux?**
-   - Use .NET Core compatibility and follow similar installation steps as outlined above.
+**How do I install Aspose.PDF on Linux?**  
+Use .NET Core compatibility and follow similar installation steps as outlined above.
 
-3. **Can I extract other information besides certificates from signatures?**
-   - This guide focuses on certificate extraction, but explore the library's documentation for additional features.
+**Can I extract other information besides certificates from signatures?**  
+This guide focuses on certificate extraction, but explore the library's documentation for additional features.
 
-4. **Is this feature available in all versions of Aspose.PDF?**
-   - Check the [Aspose Documentation](https://reference.aspose.com/pdf/net/) for version-specific details.
+**Is this feature available in all versions of Aspose.PDF?**  
+Check the [Aspose Documentation](https://reference.aspose.com/pdf/net/) for version-specific details.
 
-5. **What if I encounter performance issues?**
-   - Review memory management practices and optimize resource usage as discussed.
+**What if I encounter performance issues?**  
+Review memory management practices and optimize resource usage as discussed.
 
 ## Resources
 

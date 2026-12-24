@@ -147,16 +147,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengatur properti cet
 Untuk contoh yang lebih rinci dan fungsi lanjutan, kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menangani dokumen besar dengan Aspose.PDF?**
-   - Memecah pemrosesan menjadi tugas-tugas yang lebih kecil untuk mengelola penggunaan memori secara efektif.
-2. **Bisakah saya mengatur properti dupleks tanpa membuat dokumen baru?**
-   - Ya, gunakan `PdfContentEditor` untuk mengubah pengaturan cetak PDF yang ada.
-3. **Apa batasan penggunaan Aspose.PDF untuk .NET?**
-   - Meski hebat, ia memerlukan lisensi untuk fitur lengkap di luar penggunaan uji coba.
-4. **Bagaimana cara memecahkan masalah pada pengaturan dupleks?**
-   - Pastikan properti dokumen Anda selaras dengan benar dan periksa apakah ada preferensi penampil yang bertentangan.
-5. **Di mana saya dapat menemukan lebih banyak contoh implementasi Aspose.PDF?**
-   - Jelajahi [contoh resmi](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) di GitHub atau lihat [dokumentasi](https://reference.aspose.com/pdf/net/).
+
+**Bagaimana cara menangani dokumen besar dengan Aspose.PDF?**  
+Memecah pemrosesan menjadi tugas-tugas yang lebih kecil untuk mengelola penggunaan memori secara efektif.
+
+**Bisakah saya mengatur properti dupleks tanpa membuat dokumen baru?**  
+Ya, gunakan `PdfContentEditor` untuk mengubah pengaturan cetak PDF yang ada.
+
+**Apa batasan penggunaan Aspose.PDF untuk .NET?**  
+Meski hebat, ia memerlukan lisensi untuk fitur lengkap di luar penggunaan uji coba.
+
+**Bagaimana cara memecahkan masalah pada pengaturan dupleks?**  
+Pastikan properti dokumen Anda selaras dengan benar dan periksa apakah ada preferensi penampil yang bertentangan.
+
+**Di mana saya dapat menemukan lebih banyak contoh implementasi Aspose.PDF?**  
+Jelajahi [contoh resmi](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) di GitHub atau lihat [dokumentasi](https://reference.aspose.com/pdf/net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

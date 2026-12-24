@@ -179,16 +179,20 @@ Készen állsz a tanultak alkalmazására? Merülj el mélyebben a felfedezésse
 
 ## GYIK szekció
 
-1. **Az Aspose.PDF képes kezelni a titkosított PDF-eket?**
-   - Igen, de először további lépésekre van szükség a visszafejtésükhöz.
-2. **Mi a különbség a művészi doboz és a vágódoboz mérete között?**
-   - A grafikai keret az oldal teljes tartalmának határait határozza meg, beleértve a margókat is, míg a vágókeret a megjelenítendő vagy nyomtatandó területet adja meg.
-3. **Hogyan kezelhetek nagy PDF fájlokat teljesítményproblémák nélkül?**
-   - Használjon memóriahatékony műveleteket, és szükség esetén kötegelt formában dolgozza fel az oldalakat.
-4. **Az Aspose.PDF kompatibilis a .NET Core-ral?**
-   - Igen, teljes mértékben támogatott a .NET Core környezetekben.
-5. **Hol találok további példákat az Aspose.PDF .NET-hez való használatára?**
-   - Látogassa meg a [Aspose GitHub adattár](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) mintaprojektekhez és kódrészletekhez.
+**Az Aspose.PDF képes kezelni a titkosított PDF-eket?**  
+Igen, de először további lépésekre van szükség a visszafejtésükhöz.
+
+**Mi a különbség a művészi doboz és a vágódoboz mérete között?**  
+A grafikai keret az oldal teljes tartalmának határait határozza meg, beleértve a margókat is, míg a vágókeret a megjelenítendő vagy nyomtatandó területet adja meg.
+
+**Hogyan kezelhetek nagy PDF fájlokat teljesítményproblémák nélkül?**  
+Használjon memóriahatékony műveleteket, és szükség esetén kötegelt formában dolgozza fel az oldalakat.
+
+**Az Aspose.PDF kompatibilis a .NET Core-ral?**  
+Igen, teljes mértékben támogatott a .NET Core környezetekben.
+
+**Hol találok további példákat az Aspose.PDF .NET-hez való használatára?**  
+Látogassa meg a [Aspose GitHub adattár](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) mintaprojektekhez és kódrészletekhez.
 
 ## Erőforrás
 

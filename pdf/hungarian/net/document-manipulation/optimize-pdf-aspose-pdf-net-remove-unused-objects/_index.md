@@ -115,16 +115,21 @@ Az útmutató követésével megtanultad, hogyan egyszerűsítheted PDF-fájljai
 Készen áll a következő lépésre? Kísérletezzen tovább az Aspose.PDF egyéb funkcióival, vagy fedezze fel az integrációs lehetőségeket a dokumentumkezelési megoldásai fejlesztése érdekében!
 
 ## GYIK szekció
-1. **Eltávolíthatok bizonyos objektumokat az összes nem használt helyett?**
-   - Míg `RemoveUnusedObjects` eltávolítja az összes nem használt elemet, az objektumok eltávolítását testreszabhatja a PDF-struktúrák manuális szerkesztésével a nagyobb kontroll érdekében.
-2. **Hogyan kezeli az Aspose.PDF a titkosított dokumentumokat az optimalizálás során?**
-   - A titkosított dokumentumok optimalizálhatók, amennyiben a visszafejtési kulcs rendelkezésre áll.
-3. **Alkalmas ez a folyamat több PDF kötegelt feldolgozására?**
-   - Igen, implementálhatsz egy ciklust több fájl egymás utáni feldolgozásához.
-4. **Mit tegyek, ha a dokumentumom integritása az optimalizálás után sérült?**
-   - A kimenet áttekintésével és a szükséges beállítások módosításával biztosítsa az összes kritikus tartalom megőrzését.
-5. **Integrálható az Aspose.PDF meglévő .NET alkalmazásokba?**
-   - Abszolút, úgy tervezték, hogy zökkenőmentesen integrálható legyen a .NET projektekkel a funkcionalitás javítása érdekében.
+
+**Eltávolíthatok bizonyos objektumokat az összes nem használt helyett?**  
+Míg `RemoveUnusedObjects` eltávolítja az összes nem használt elemet, az objektumok eltávolítását testreszabhatja a PDF-struktúrák manuális szerkesztésével a nagyobb kontroll érdekében.
+
+**Hogyan kezeli az Aspose.PDF a titkosított dokumentumokat az optimalizálás során?**  
+A titkosított dokumentumok optimalizálhatók, amennyiben a visszafejtési kulcs rendelkezésre áll.
+
+**Alkalmas ez a folyamat több PDF kötegelt feldolgozására?**  
+Igen, implementálhatsz egy ciklust több fájl egymás utáni feldolgozásához.
+
+**Mit tegyek, ha a dokumentumom integritása az optimalizálás után sérült?**  
+A kimenet áttekintésével és a szükséges beállítások módosításával biztosítsa az összes kritikus tartalom megőrzését.
+
+**Integrálható az Aspose.PDF meglévő .NET alkalmazásokba?**  
+Abszolút, úgy tervezték, hogy zökkenőmentesen integrálható legyen a .NET projektekkel a funkcionalitás javítása érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF referencia](https://reference.aspose.com/pdf/net/)

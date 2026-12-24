@@ -144,16 +144,21 @@ Seguindo este tutorial, você aprendeu a adicionar um carimbo de imagem ao rodap
 Incentivamos você a tentar implementar esta solução em seus projetos e explorar mais o que o Aspose.PDF pode oferecer!
 
 ## Seção de perguntas frequentes
-1. **Como começar a usar o Aspose.PDF para .NET?**
-   Comece instalando a biblioteca via NuGet e depois configure uma licença de teste, se necessário.
-2. **Posso usar qualquer arquivo de imagem como carimbo?**
-   Sim, mas certifique-se de que ele esteja acessível no caminho especificado no seu código.
-3. **Quais são alguns problemas comuns ao adicionar um carimbo de imagem?**
-   Caminhos de arquivo incorretos ou formatos de imagem não suportados podem causar erros.
-4. **Este recurso está disponível para outras linguagens de programação?**
-   O Aspose.PDF oferece recursos semelhantes em diversas plataformas, incluindo Java e C++.
-5. **Como atualizo minha licença?**
-   Visita [Aspose Compra](https://purchase.aspose.com/buy) para gerenciar ou atualizar sua assinatura.
+
+**Como começar a usar o Aspose.PDF para .NET?**  
+Comece instalando a biblioteca via NuGet e depois configure uma licença de teste, se necessário.
+
+**Posso usar qualquer arquivo de imagem como carimbo?**  
+Sim, mas certifique-se de que ele esteja acessível no caminho especificado no seu código.
+
+**Quais são alguns problemas comuns ao adicionar um carimbo de imagem?**  
+Caminhos de arquivo incorretos ou formatos de imagem não suportados podem causar erros.
+
+**Este recurso está disponível para outras linguagens de programação?**  
+O Aspose.PDF oferece recursos semelhantes em diversas plataformas, incluindo Java e C++.
+
+**Como atualizo minha licença?**  
+Visita [Aspose Compra](https://purchase.aspose.com/buy) para gerenciar ou atualizar sua assinatura.
 
 ## Recursos
 - **Documentação:** [Referência Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

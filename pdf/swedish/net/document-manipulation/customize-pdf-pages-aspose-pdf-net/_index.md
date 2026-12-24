@@ -165,20 +165,20 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt fö
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd installationsmetoderna som anges ovan via .NET CLI, pakethanteraren eller NuGet UI.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd installationsmetoderna som anges ovan via .NET CLI, pakethanteraren eller NuGet UI.
 
-2. **Kan jag redigera flera sidor samtidigt?**
-   - Ja, ange en array med sidnummer i `pEditor.ProcessPages`.
+**Kan jag redigera flera sidor samtidigt?**  
+Ja, ange en array med sidnummer i `pEditor.ProcessPages`.
 
-3. **Vilken är standardzoomnivån när man redigerar en PDF?**
-   - Standardzoomfaktorn är 100 %, men du kan justera den med `pEditor.Zoom`.
+**Vilken är standardzoomnivån när man redigerar en PDF?**  
+Standardzoomfaktorn är 100 %, men du kan justera den med `pEditor.Zoom`.
 
-4. **Hur roterar jag sidor till olika vinklar?**
-   - Använda `pEditor.Rotation` och ställ in grader (t.ex. 90, 180).
+**Hur roterar jag sidor till olika vinklar?**  
+Använda `pEditor.Rotation` och ställ in grader (t.ex. 90, 180).
 
-5. **Vilka typer av övergångar finns tillgängliga i Aspose.PDF?**
-   - Olika övergångseffekter kan tillämpas; se dokumentationen för mer information.
+**Vilka typer av övergångar finns tillgängliga i Aspose.PDF?**  
+Olika övergångseffekter kan tillämpas; se dokumentationen för mer information.
 
 ## Resurser
 

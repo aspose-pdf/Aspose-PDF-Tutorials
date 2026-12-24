@@ -140,20 +140,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mengubah file PDF menjadi buklet
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.PDF untuk .NET?**
-   - Digunakan untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
+**Apa kegunaan utama Aspose.PDF untuk .NET?**  
+Digunakan untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
 
-2. **Bisakah saya membuat buklet dengan ukuran halaman khusus?**
-   - Ya, Anda dapat menentukan apa pun `PageSize` nilai enumerasi saat memanggil `MakeBooklet`.
+**Bisakah saya membuat buklet dengan ukuran halaman khusus?**  
+Ya, Anda dapat menentukan apa pun `PageSize` nilai enumerasi saat memanggil `MakeBooklet`.
 
-3. **Bagaimana cara menangani masalah lisensi dengan Aspose.PDF?**
-   - Mulailah dengan uji coba gratis atau minta lisensi sementara untuk tujuan evaluasi.
+**Bagaimana cara menangani masalah lisensi dengan Aspose.PDF?**  
+Mulailah dengan uji coba gratis atau minta lisensi sementara untuk tujuan evaluasi.
 
-4. **Apa saja kesalahan umum dalam pembuatan buklet?**
-   - Masalah umum mencakup jalur file yang salah dan izin yang tidak memadai, yang dapat diatasi dengan memverifikasi pengaturan Anda.
+**Apa saja kesalahan umum dalam pembuatan buklet?**  
+Masalah umum mencakup jalur file yang salah dan izin yang tidak memadai, yang dapat diatasi dengan memverifikasi pengaturan Anda.
 
-5. **Dapatkah saya mengintegrasikan Aspose.PDF ke dalam aplikasi .NET yang ada?**
-   - Tentu saja! Dirancang agar mudah diintegrasikan dengan berbagai proyek .NET.
+**Dapatkah saya mengintegrasikan Aspose.PDF ke dalam aplikasi .NET yang ada?**  
+Tentu saja! Dirancang agar mudah diintegrasikan dengan berbagai proyek .NET.
 
 ## Sumber daya
 

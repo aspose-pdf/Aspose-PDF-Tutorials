@@ -126,20 +126,20 @@ Esplora altre funzionalità di Aspose.PDF, come l'unione di PDF o l'aggiunta di 
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per gestire file PDF di grandi dimensioni?**
-   Utilizzare flussi per elaborarli senza caricare l'intero file nella memoria.
+**Qual è il modo migliore per gestire file PDF di grandi dimensioni?**  
+Utilizzare flussi per elaborarli senza caricare l'intero file nella memoria.
 
-2. **Posso estrarre pagine non sequenziali?**
-   Sì, specifica qualsiasi numero di pagina nell'array per l'estrazione.
+**Posso estrarre pagine non sequenziali?**  
+Sì, specifica qualsiasi numero di pagina nell'array per l'estrazione.
 
-3. **Aspose.PDF è gratuito?**
-   È disponibile una prova gratuita; puoi acquistare una licenza per ottenere l'accesso completo.
+**Aspose.PDF è gratuito?**  
+È disponibile una prova gratuita; puoi acquistare una licenza per ottenere l'accesso completo.
 
-4. **Come gestisco le eccezioni durante le operazioni sui file?**
-   Utilizzare blocchi try-catch per gestire IOException o altri potenziali errori.
+**Come gestisco le eccezioni durante le operazioni sui file?**  
+Utilizzare blocchi try-catch per gestire IOException o altri potenziali errori.
 
-5. **Qual è la differenza tra licenze temporanee e permanenti?**
-   Una licenza temporanea consente di valutare le funzionalità, mentre una licenza acquistata consente un utilizzo a lungo termine.
+**Qual è la differenza tra licenze temporanee e permanenti?**  
+Una licenza temporanea consente di valutare le funzionalità, mentre una licenza acquistata consente un utilizzo a lungo termine.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.PDF per .NET](https://reference.aspose.com/pdf/net/)

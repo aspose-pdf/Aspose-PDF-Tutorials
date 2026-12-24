@@ -153,16 +153,21 @@ Beachten Sie bei der Arbeit mit Aspose.PDF für .NET die folgenden Leistungstipp
 Das Erstellen und Konfigurieren von PDF-Dokumenten mit Optionsfeldern in .NET mit Aspose.PDF ist unkompliziert. In diesem Tutorial haben Sie die notwendigen Kenntnisse erworben, um interaktive PDFs zu erstellen, die die Benutzerinteraktion verbessern und Datenerfassungsprozesse optimieren. Entdecken Sie weitere Funktionen von Aspose.PDF für erweiterte Dokumentbearbeitungsmöglichkeiten.
 
 ## FAQ-Bereich
-1. **Was sind einige Alternativen zu Aspose.PDF für .NET?**
-   - Alternativen sind iTextSharp, PDFsharp und Docotic.Pdf. Jedes dieser Programme verfügt über einzigartige Funktionen und Lizenzmodelle.
-2. **Wie füge ich weitere Optionsfeldoptionen hinzu?**
-   - Erstellen Sie einfach zusätzliche `RadioButtonOptionField` Instanzen und fügen Sie sie dem `RadioButtonField`.
-3. **Kann ich das Erscheinungsbild von Optionsfeldern weiter anpassen?**
-   - Ja, erkunden Sie die Eigenschaften von `RadioButtonOptionField` für fortgeschrittenes Styling.
-4. **Ist Aspose.PDF für die Verarbeitung umfangreicher Dokumente geeignet?**
-   - Absolut, es ist für die effiziente Abwicklung umfangreicher PDF-Vorgänge konzipiert.
-5. **Wie behebe ich Probleme beim Speichern von Dokumenten?**
-   - Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Sie über die erforderlichen Berechtigungen verfügen.
+
+**Was sind einige Alternativen zu Aspose.PDF für .NET?**  
+Alternativen sind iTextSharp, PDFsharp und Docotic.Pdf. Jedes dieser Programme verfügt über einzigartige Funktionen und Lizenzmodelle.
+
+**Wie füge ich weitere Optionsfeldoptionen hinzu?**  
+Erstellen Sie einfach zusätzliche `RadioButtonOptionField` Instanzen und fügen Sie sie dem `RadioButtonField`.
+
+**Kann ich das Erscheinungsbild von Optionsfeldern weiter anpassen?**  
+Ja, erkunden Sie die Eigenschaften von `RadioButtonOptionField` für fortgeschrittenes Styling.
+
+**Ist Aspose.PDF für die Verarbeitung umfangreicher Dokumente geeignet?**  
+Absolut, es ist für die effiziente Abwicklung umfangreicher PDF-Vorgänge konzipiert.
+
+**Wie behebe ich Probleme beim Speichern von Dokumenten?**  
+Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Sie über die erforderlichen Berechtigungen verfügen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

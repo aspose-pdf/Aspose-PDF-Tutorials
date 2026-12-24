@@ -118,16 +118,21 @@ By following this guide, you've learned how to transform XML data using XSLT int
 Try implementing this solution in your projects today!
 
 ## FAQ Section
-1. **What is XSLT and why use it?**
-   - XSLT (Extensible Stylesheet Language Transformations) transforms XML data into other formats like HTML or PDF, enabling flexible content presentation.
-2. **Can I convert large XML files?**
-   - Yes, but performance may vary based on file size and complexity. Optimize your XML structure for better efficiency.
-3. **How do I handle errors during conversion?**
-   - Check exception details in your code to diagnose issues with XML/XSLT syntax or file paths.
-4. **Is Aspose.PDF free to use?**
-   - A trial version is available, but a license is required for commercial usage without limitations.
-5. **Can this method be used for batch processing?**
-   - Absolutely! Automate the conversion of multiple XML/XSLT files into PDFs using loops in your application logic.
+
+**What is XSLT and why use it?**  
+XSLT (Extensible Stylesheet Language Transformations) transforms XML data into other formats like HTML or PDF, enabling flexible content presentation.
+
+**Can I convert large XML files?**  
+Yes, but performance may vary based on file size and complexity. Optimize your XML structure for better efficiency.
+
+**How do I handle errors during conversion?**  
+Check exception details in your code to diagnose issues with XML/XSLT syntax or file paths.
+
+**Is Aspose.PDF free to use?**  
+A trial version is available, but a license is required for commercial usage without limitations.
+
+**Can this method be used for batch processing?**  
+Absolutely! Automate the conversion of multiple XML/XSLT files into PDFs using loops in your application logic.
 
 ## Resources
 For more information and resources:

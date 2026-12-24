@@ -154,20 +154,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Đây là thư viện cho phép các nhà phát triển tạo, sửa đổi và trích xuất dữ liệu từ các tệp PDF bằng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo, sửa đổi và trích xuất dữ liệu từ các tệp PDF bằng .NET.
 
-2. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả?**
-   - Hãy cân nhắc trích xuất văn bản thành các phần hoặc trang nhỏ hơn để quản lý việc sử dụng bộ nhớ.
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả?**  
+Hãy cân nhắc trích xuất văn bản thành các phần hoặc trang nhỏ hơn để quản lý việc sử dụng bộ nhớ.
 
-3. **Aspose.PDF có thể hoạt động với các tệp PDF được mã hóa không?**
-   - Có, nhưng bạn sẽ cần mật khẩu giải mã để mở và xử lý chúng.
+**Aspose.PDF có thể hoạt động với các tệp PDF được mã hóa không?**  
+Có, nhưng bạn sẽ cần mật khẩu giải mã để mở và xử lý chúng.
 
-4. **Những vấn đề thường gặp khi sử dụng Aspose.PDF cho .NET là gì?**
-   - Đảm bảo rằng bạn đã thiết lập đúng giấy phép nếu gặp phải hạn chế trong phiên bản dùng thử.
+**Những vấn đề thường gặp khi sử dụng Aspose.PDF cho .NET là gì?**  
+Đảm bảo rằng bạn đã thiết lập đúng giấy phép nếu gặp phải hạn chế trong phiên bản dùng thử.
 
-5. **Làm thế nào để cải thiện độ chính xác của trích xuất?**
-   - Sử dụng `TextExtractionOptions.TextFormattingMode.Pure` để duy trì định dạng ban đầu, điều này thường cải thiện độ chính xác.
+**Làm thế nào để cải thiện độ chính xác của trích xuất?**  
+Sử dụng `TextExtractionOptions.TextFormattingMode.Pure` để duy trì định dạng ban đầu, điều này thường cải thiện độ chính xác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

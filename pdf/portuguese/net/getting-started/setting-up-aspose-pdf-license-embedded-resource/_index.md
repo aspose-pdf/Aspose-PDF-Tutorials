@@ -158,16 +158,20 @@ Agora você domina a configuração de uma licença de recurso incorporado para 
 
 ## Seção de perguntas frequentes
 
-1. **se meu arquivo de licença não for reconhecido?**
-   - Certifique-se de que ele esteja corretamente incorporado e que os caminhos estejam precisos.
-2. **Posso usar uma licença de teste para produção?**
-   - Não, compre uma licença comercial para uso em produção.
-3. **Como posso solucionar problemas de licenciamento?**
-   - Verifique a consistência do namespace do seu projeto e certifique-se de que o recurso esteja definido como "Recurso incorporado".
-4. **Há suporte caso eu encontre problemas?**
-   - Sim, visite os fóruns de suporte da Aspose ou entre em contato com o atendimento ao cliente.
-5. **Posso incorporar várias licenças em um aplicativo?**
-   - Você pode gerenciar diferentes arquivos de licença para vários componentes, mas normalmente um por componente é suficiente.
+**se meu arquivo de licença não for reconhecido?**  
+Certifique-se de que ele esteja corretamente incorporado e que os caminhos estejam precisos.
+
+**Posso usar uma licença de teste para produção?**  
+Não, compre uma licença comercial para uso em produção.
+
+**Como posso solucionar problemas de licenciamento?**  
+Verifique a consistência do namespace do seu projeto e certifique-se de que o recurso esteja definido como "Recurso incorporado".
+
+**Há suporte caso eu encontre problemas?**  
+Sim, visite os fóruns de suporte da Aspose ou entre em contato com o atendimento ao cliente.
+
+**Posso incorporar várias licenças em um aplicativo?**  
+Você pode gerenciar diferentes arquivos de licença para vários componentes, mas normalmente um por componente é suficiente.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

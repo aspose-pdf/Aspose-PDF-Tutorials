@@ -175,11 +175,11 @@ In diesem Tutorial haben Sie gelernt, wie Sie PDF-Dateien mithilfe von Eingabest
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck der Beibehaltung der logischen Struktur in PDFs?**
-   - Es gewährleistet die Zugänglichkeit und verwaltet Metadaten, die für getaggte Dokumente, die von Bildschirmleseprogrammen verwendet werden, von entscheidender Bedeutung sind.
+**Was ist der Hauptzweck der Beibehaltung der logischen Struktur in PDFs?**  
+Es gewährleistet die Zugänglichkeit und verwaltet Metadaten, die für getaggte Dokumente, die von Bildschirmleseprogrammen verwendet werden, von entscheidender Bedeutung sind.
 
-2. **Kann ich mit Aspose.PDF mehr als zwei PDF-Dateien gleichzeitig verketten?**
-   - Ja, Sie können ein Array von Streams an die `Concatenate` Methode zum Zusammenführen mehrerer PDFs auf einmal.
+**Kann ich mit Aspose.PDF mehr als zwei PDF-Dateien gleichzeitig verketten?**  
+Ja, Sie können ein Array von Streams an die `Concatenate` Methode zum Zusammenführen mehrerer PDFs auf einmal.
 
-3. **Was soll ich tun, wenn bei der Verkettung Fehler auftreten?**
-   - Stellen Sie sicher, dass Ihre Eingabedateien nicht beschädigt sind und dass alle Dateipfade korrekt angegeben sind.
+**Was soll ich tun, wenn bei der Verkettung Fehler auftreten?**  
+Stellen Sie sicher, dass Ihre Eingabedateien nicht beschädigt sind und dass alle Dateipfade korrekt angegeben sind.

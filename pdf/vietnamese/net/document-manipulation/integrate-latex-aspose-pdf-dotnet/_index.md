@@ -133,11 +133,15 @@ Khả năng tích hợp LaTeX vào PDF của Aspose.PDF có một số ứng d�
 ## Phần kết luận
 Hướng dẫn này cung cấp hướng dẫn toàn diện về cách sử dụng Aspose.PDF cho .NET để cải thiện PDF với nội dung LaTeX. Bằng cách làm theo các bước này, bạn có thể tạo các tài liệu tinh vi đáp ứng nhu cầu của nhiều ngành khác nhau. Bước tiếp theo là thử nghiệm thêm bằng cách khám phá các tính năng bổ sung và tích hợp chúng vào ứng dụng của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Điều kiện tiên quyết để sử dụng Aspose.PDF cho .NET là gì?**
-   - Cần có môi trường phát triển được thiết lập bằng .NET và quen thuộc với lập trình C#.
-2. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể dùng thử với giấy phép tạm thời để đánh giá các tính năng của nó.
-3. **Làm thế nào để xử lý các tài liệu PDF lớn một cách hiệu quả?**
-   - Tối ưu hóa nội dung trước khi nhúng và quản lý tài nguyên cẩn thận.
-4. **Có thể tích hợp những loại nội dung LaTeX nào?**
-   - Bất kỳ văn bản định dạng LaTeX nào, bao gồm các biểu thức toán học và ký hiệu khoa học.
+
+**Điều kiện tiên quyết để sử dụng Aspose.PDF cho .NET là gì?**  
+Cần có môi trường phát triển được thiết lập bằng .NET và quen thuộc với lập trình C#.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể dùng thử với giấy phép tạm thời để đánh giá các tính năng của nó.
+
+**Làm thế nào để xử lý các tài liệu PDF lớn một cách hiệu quả?**  
+Tối ưu hóa nội dung trước khi nhúng và quản lý tài nguyên cẩn thận.
+
+**Có thể tích hợp những loại nội dung LaTeX nào?**  
+Bất kỳ văn bản định dạng LaTeX nào, bao gồm các biểu thức toán học và ký hiệu khoa học.

@@ -144,20 +144,21 @@ In questo tutorial, abbiamo illustrato i passaggi necessari per convertire le im
 - Esplora le funzionalità aggiuntive di Aspose.PDF come l'estrazione di testo e l'unione di documenti.
 
 ## Sezione FAQ
-1. **Come faccio a convertire più immagini in un unico PDF?**
-   - Esegui l'iterazione su ogni file immagine, aggiungili come pagine separate all'oggetto documento, quindi salva il tutto una volta aggiunti tutti.
 
-2. **Posso usare questa libreria per immagini ad alta risoluzione?**
-   - Sì, Aspose.PDF gestisce in modo efficiente immagini di grandi dimensioni e ad alta risoluzione senza perdita di qualità.
+**Come faccio a convertire più immagini in un unico PDF?**  
+Esegui l'iterazione su ogni file immagine, aggiungili come pagine separate all'oggetto documento, quindi salva il tutto una volta aggiunti tutti.
 
-3. **Esiste un limite al numero di immagini per PDF?**
-   - Non esiste un limite massimo, ma è opportuno fare attenzione all'utilizzo della memoria quando si gestisce un numero molto elevato di immagini.
+**Posso usare questa libreria per immagini ad alta risoluzione?**  
+Sì, Aspose.PDF gestisce in modo efficiente immagini di grandi dimensioni e ad alta risoluzione senza perdita di qualità.
 
-4. **Come gestire i diversi formati di immagine?**
-   - Aspose.PDF supporta direttamente numerosi formati immagine, come JPEG, PNG e BMP, senza bisogno di conversione.
+**Esiste un limite al numero di immagini per PDF?**  
+Non esiste un limite massimo, ma è opportuno fare attenzione all'utilizzo della memoria quando si gestisce un numero molto elevato di immagini.
 
-5. **Cosa devo fare se il PDF convertito è troppo grande?**
-   - Si consiglia di ottimizzare le dimensioni delle immagini prima della conversione o di comprimere il PDF dopo il salvataggio.
+**Come gestire i diversi formati di immagine?**  
+Aspose.PDF supporta direttamente numerosi formati immagine, come JPEG, PNG e BMP, senza bisogno di conversione.
+
+**Cosa devo fare se il PDF convertito è troppo grande?**  
+Si consiglia di ottimizzare le dimensioni delle immagini prima della conversione o di comprimere il PDF dopo il salvataggio.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

@@ -148,20 +148,20 @@ Aspose.PDF'in yeteneklerini daha fazla keşfetmek için kapsamlı belgelerini in
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamaları içerisinde gelişmiş PDF düzenleme olanağı sağlayan güçlü bir kütüphane.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamaları içerisinde gelişmiş PDF düzenleme olanağı sağlayan güçlü bir kütüphane.
 
-2. **Aspose.PDF'yi Linux'ta kullanabilir miyim?**
-   - Evet, Aspose.PDF .NET Core'u destekler ve bu da onu Linux ortamlarıyla uyumlu hale getirir.
+**Aspose.PDF'yi Linux'ta kullanabilir miyim?**  
+Evet, Aspose.PDF .NET Core'u destekler ve bu da onu Linux ortamlarıyla uyumlu hale getirir.
 
-3. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Kaynak kullanımını etkili bir şekilde yönetmek için bellek açısından verimli yöntemler ve toplu işleme kullanın.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Kaynak kullanımını etkili bir şekilde yönetmek için bellek açısından verimli yöntemler ve toplu işleme kullanın.
 
-4. **Çok sayfalı pul çıkarma desteği var mı?**
-   - Evet, her sayfa üzerinde şunu kullanarak yineleyin: `GetStamps` birden fazla sayfadan pul çıkarmak.
+**Çok sayfalı pul çıkarma desteği var mı?**  
+Evet, her sayfa üzerinde şunu kullanarak yineleyin: `GetStamps` birden fazla sayfadan pul çıkarmak.
 
-5. **Çıkarılan görseller hangi formatlarda kaydedilebilir?**
-   - Aspose.PDF, JPEG, PNG ve BMP gibi çeşitli resim formatlarını destekler.
+**Çıkarılan görseller hangi formatlarda kaydedilebilir?**  
+Aspose.PDF, JPEG, PNG ve BMP gibi çeşitli resim formatlarını destekler.
 
 ## Kaynaklar
 

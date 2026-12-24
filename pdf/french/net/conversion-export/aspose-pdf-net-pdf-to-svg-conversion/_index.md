@@ -128,16 +128,20 @@ Ensuite, explorez davantage de fonctionnalités d’Aspose.PDF ou essayez de con
 
 ## Section FAQ
 
-1. **Qu'est-ce que SVG ?**
-   - Les graphiques vectoriels évolutifs (SVG) sont des images vectorielles basées sur XML qui prennent en charge l'interactivité et l'animation.
-2. **Puis-je convertir des PDF contenant plusieurs pages en un seul fichier SVG ?**
-   - Aspose.PDF enregistre chaque page en tant que SVG individuel, mais vous pouvez les fusionner à l'aide d'outils ou de scripts supplémentaires.
-3. **Est-il possible de personnaliser la qualité de sortie SVG ?**
-   - Oui, ajustez les paramètres dans `SvgSaveOptions` pour la résolution et d'autres paramètres affectant la qualité.
-4. **Comment gérer les PDF cryptés ?**
-   - Utilisez les fonctionnalités de décryptage d'Aspose.PDF avant la conversion en fournissant un mot de passe si nécessaire.
-5. **Cela peut-il être utilisé dans des applications commerciales ?**
-   - Absolument. Assurez-vous de disposer de la licence Aspose appropriée lors du déploiement en environnement de production.
+**Qu'est-ce que SVG ?**  
+Les graphiques vectoriels évolutifs (SVG) sont des images vectorielles basées sur XML qui prennent en charge l'interactivité et l'animation.
+
+**Puis-je convertir des PDF contenant plusieurs pages en un seul fichier SVG ?**  
+Aspose.PDF enregistre chaque page en tant que SVG individuel, mais vous pouvez les fusionner à l'aide d'outils ou de scripts supplémentaires.
+
+**Est-il possible de personnaliser la qualité de sortie SVG ?**  
+Oui, ajustez les paramètres dans `SvgSaveOptions` pour la résolution et d'autres paramètres affectant la qualité.
+
+**Comment gérer les PDF cryptés ?**  
+Utilisez les fonctionnalités de décryptage d'Aspose.PDF avant la conversion en fournissant un mot de passe si nécessaire.
+
+**Cela peut-il être utilisé dans des applications commerciales ?**  
+Absolument. Assurez-vous de disposer de la licence Aspose appropriée lors du déploiement en environnement de production.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

@@ -156,20 +156,20 @@ Gotowy, aby spróbować samemu? Wdróż te techniki w swoim następnym projekcie
 
 ## Sekcja FAQ
 
-1. **Jak upewnić się, że ukryty tekst będzie można przeszukiwać?**
-   - Ustaw `Invisible` własność `TextFragment`ale zachowaj to w granicach `Paragraph`.
+**Jak upewnić się, że ukryty tekst będzie można przeszukiwać?**  
+Ustaw `Invisible` własność `TextFragment`ale zachowaj to w granicach `Paragraph`.
 
-2. **Czy mogę ukryć całe strony zamiast określonych fragmentów tekstu?**
-   - Ustaw widoczność obiektów na stronie, ale zachowaj ostrożność, gdyż ma to wpływ na całą zawartość.
+**Czy mogę ukryć całe strony zamiast określonych fragmentów tekstu?**  
+Ustaw widoczność obiektów na stronie, ale zachowaj ostrożność, gdyż ma to wpływ na całą zawartość.
 
-3. **Jakie są najczęstsze błędy podczas korzystania z TextFragmentAbsorber?**
-   - Sprawdź, czy dokument został poprawnie załadowany i ścieżki zostały poprawnie określone.
+**Jakie są najczęstsze błędy podczas korzystania z TextFragmentAbsorber?**  
+Sprawdź, czy dokument został poprawnie załadowany i ścieżki zostały poprawnie określone.
 
-4. **Czy można dynamicznie przełączać niewidzialność?**
-   - Tak, możesz zmienić `Invisible` Właściwość w czasie wykonywania, w oparciu o logikę aplikacji.
+**Czy można dynamicznie przełączać niewidzialność?**  
+Tak, możesz zmienić `Invisible` Właściwość w czasie wykonywania, w oparciu o logikę aplikacji.
 
-5. **Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Użyj strumieni do operacji na plikach i zoptymalizuj pamięć, szybko usuwając obiekty.
+**Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Użyj strumieni do operacji na plikach i zoptymalizuj pamięć, szybko usuwając obiekty.
 
 ## Zasoby
 Więcej informacji i wsparcie:

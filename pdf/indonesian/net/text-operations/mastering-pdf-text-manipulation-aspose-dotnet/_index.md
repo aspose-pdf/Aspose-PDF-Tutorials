@@ -133,16 +133,22 @@ Anda telah mempelajari cara menambahkan dan menata teks dalam PDF menggunakan As
 ### Langkah Berikutnya
 Bereksperimenlah dengan berbagai pilihan gaya dan coba integrasikan Aspose.PDF ke dalam proyek Anda yang sudah ada untuk melihat manfaatnya secara langsung.
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang canggih untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
-2. **Bagaimana cara menambahkan teks ke posisi tertentu dalam PDF?**
-   - Gunakan `Position` milik suatu `TextFragment`.
-3. **Bisakah saya mengubah ukuran font teks saya?**
-   - Ya, atur `FontSize` properti dalam `TextState`.
-4. **Apa sajakah penggunaan umum untuk Aspose.PDF?**
-   - Membuat laporan, faktur, formulir, dan materi pemasaran.
-5. **Apakah mungkin untuk menambahkan elemen interaktif seperti hyperlink?**
-   - Tentu saja! Gunakan `LinkAnnotation` kelas untuk menambahkan tautan yang dapat diklik.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang canggih untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
+
+**Bagaimana cara menambahkan teks ke posisi tertentu dalam PDF?**  
+Gunakan `Position` milik suatu `TextFragment`.
+
+**Bisakah saya mengubah ukuran font teks saya?**  
+Ya, atur `FontSize` properti dalam `TextState`.
+
+**Apa sajakah penggunaan umum untuk Aspose.PDF?**  
+Membuat laporan, faktur, formulir, dan materi pemasaran.
+
+**Apakah mungkin untuk menambahkan elemen interaktif seperti hyperlink?**  
+Tentu saja! Gunakan `LinkAnnotation` kelas untuk menambahkan tautan yang dapat diklik.
+
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Unduh Aspose.PDF untuk .NET](https://releases.aspose.com/pdf/net/)

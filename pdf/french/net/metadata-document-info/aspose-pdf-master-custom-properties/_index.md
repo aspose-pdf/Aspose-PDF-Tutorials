@@ -131,16 +131,21 @@ Dans ce tutoriel, vous avez appris à récupérer et à définir des propriété
 Explorez davantage en intégrant ces techniques dans vos projets existants ou en expérimentant des fonctionnalités supplémentaires offertes par Aspose.PDF.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.PDF pour modifier le contenu PDF ?**
-   - Oui, il fournit des outils complets pour éditer du texte et d’autres éléments dans un document PDF.
-2. **Existe-t-il un support pour le traitement par lots des PDF ?**
-   - Absolument ! Vous pouvez automatiser efficacement la gestion des propriétés personnalisées sur plusieurs documents.
-3. **Comment Aspose.PDF gère-t-il les fichiers PDF cryptés ?**
-   - Il prend en charge les opérations sur les fichiers cryptés, à condition que vous disposiez des autorisations ou des mots de passe nécessaires.
-4. **Quels sont les problèmes courants liés à la définition des méta-informations ?**
-   - Assurez-vous que vos clés de propriété n’entrent pas en conflit avec les attributs existants pour éviter la perte de données.
-5. **Puis-je utiliser Aspose.PDF dans un environnement cloud ?**
-   - Oui, il est compatible avec diverses plates-formes cloud, ce qui le rend polyvalent pour les besoins de développement modernes.
+
+**Puis-je utiliser Aspose.PDF pour modifier le contenu PDF ?**  
+Oui, il fournit des outils complets pour éditer du texte et d’autres éléments dans un document PDF.
+
+**Existe-t-il un support pour le traitement par lots des PDF ?**  
+Absolument ! Vous pouvez automatiser efficacement la gestion des propriétés personnalisées sur plusieurs documents.
+
+**Comment Aspose.PDF gère-t-il les fichiers PDF cryptés ?**  
+Il prend en charge les opérations sur les fichiers cryptés, à condition que vous disposiez des autorisations ou des mots de passe nécessaires.
+
+**Quels sont les problèmes courants liés à la définition des méta-informations ?**  
+Assurez-vous que vos clés de propriété n’entrent pas en conflit avec les attributs existants pour éviter la perte de données.
+
+**Puis-je utiliser Aspose.PDF dans un environnement cloud ?**  
+Oui, il est compatible avec diverses plates-formes cloud, ce qui le rend polyvalent pour les besoins de développement modernes.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

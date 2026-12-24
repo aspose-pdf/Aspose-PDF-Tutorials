@@ -132,16 +132,20 @@ Sẵn sàng để thử thách nhiều hơn nữa? Hãy triển khai giải phá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi các tệp PDF lớn mà không gặp vấn đề về hiệu suất không?**
-   - Có, bằng cách tối ưu hóa việc sử dụng bộ nhớ và tuân theo các biện pháp tốt nhất để xử lý các tài liệu lớn trong .NET.
-2. **Nếu đường dẫn thư mục đầu ra của tôi không đúng thì sao?**
-   - Đảm bảo đường dẫn tồn tại và có quyền ghi để tránh lỗi chuyển đổi.
-3. **Tôi có cần giấy phép để chuyển đổi PDF bằng Aspose.PDF không?**
-   - Mặc dù tùy chọn cho các tính năng cơ bản, việc mua giấy phép sẽ mở khóa toàn bộ chức năng mà không có giới hạn.
-4. **Tôi có thể khắc phục sự cố như thế nào nếu tệp TeX của tôi không được định dạng đúng?**
-   - Kiểm tra của bạn `TeXSaveOptions` cấu hình và đảm bảo tất cả đường dẫn đều chính xác.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng trợ giúp hoặc liên hệ trực tiếp với bộ phận Hỗ trợ của Aspose.
+**Tôi có thể chuyển đổi các tệp PDF lớn mà không gặp vấn đề về hiệu suất không?**  
+Có, bằng cách tối ưu hóa việc sử dụng bộ nhớ và tuân theo các biện pháp tốt nhất để xử lý các tài liệu lớn trong .NET.
+
+**Nếu đường dẫn thư mục đầu ra của tôi không đúng thì sao?**  
+Đảm bảo đường dẫn tồn tại và có quyền ghi để tránh lỗi chuyển đổi.
+
+**Tôi có cần giấy phép để chuyển đổi PDF bằng Aspose.PDF không?**  
+Mặc dù tùy chọn cho các tính năng cơ bản, việc mua giấy phép sẽ mở khóa toàn bộ chức năng mà không có giới hạn.
+
+**Tôi có thể khắc phục sự cố như thế nào nếu tệp TeX của tôi không được định dạng đúng?**  
+Kiểm tra của bạn `TeXSaveOptions` cấu hình và đảm bảo tất cả đường dẫn đều chính xác.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng trợ giúp hoặc liên hệ trực tiếp với bộ phận Hỗ trợ của Aspose.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

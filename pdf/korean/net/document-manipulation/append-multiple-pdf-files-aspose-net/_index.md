@@ -149,16 +149,21 @@ Aspose.PDF의 .NET 라이브러리를 사용하여 여러 PDF 파일을 추가�
 **다음 단계**Aspose.PDF for .NET의 더 많은 기능을 살펴보고 이 기능을 대규모 프로젝트나 시스템에 통합하는 것을 고려해보세요.
 
 ## FAQ 섹션
-1. **Aspose.PDF를 사용하려면 어떤 버전의 .NET이 필요한가요?**
-   - .NET Framework 4.5 이상이 필요합니다.
-2. **한 번에 세 개 이상의 PDF 파일을 추가할 수 있나요?**
-   - 네, 크기를 조정합니다. `portStreams` 그에 따라 배열하세요.
-3. **결합된 PDF를 영구적으로 저장하기 전에 미리 볼 수 있는 방법이 있나요?**
-   - Aspose.PDF는 직접 미리 볼 수 있는 기능을 제공하지 않지만, 임시 파일로 출력하여 열어서 검토할 수 있습니다.
-4. **암호로 보호된 PDF를 어떻게 처리하나요?**
-   - 사용 `PdfFileSecurity` 와 함께 수업 `PdfFileEditor` 파일을 추가하기 전에 잠금을 해제합니다.
-5. **PDF를 병합할 때 Aspose.PDF 대신 사용할 수 있는 프로그램은 무엇이 있나요?**
-   - 대안으로는 iTextSharp와 PdfSharp가 있지만 Aspose.PDF가 제공하는 포괄적인 기능은 부족할 수 있습니다.
+
+**Aspose.PDF를 사용하려면 어떤 버전의 .NET이 필요한가요?**  
+.NET Framework 4.5 이상이 필요합니다.
+
+**한 번에 세 개 이상의 PDF 파일을 추가할 수 있나요?**  
+네, 크기를 조정합니다. `portStreams` 그에 따라 배열하세요.
+
+**결합된 PDF를 영구적으로 저장하기 전에 미리 볼 수 있는 방법이 있나요?**  
+Aspose.PDF는 직접 미리 볼 수 있는 기능을 제공하지 않지만, 임시 파일로 출력하여 열어서 검토할 수 있습니다.
+
+**암호로 보호된 PDF를 어떻게 처리하나요?**  
+사용 `PdfFileSecurity` 와 함께 수업 `PdfFileEditor` 파일을 추가하기 전에 잠금을 해제합니다.
+
+**PDF를 병합할 때 Aspose.PDF 대신 사용할 수 있는 프로그램은 무엇이 있나요?**  
+대안으로는 iTextSharp와 PdfSharp가 있지만 Aspose.PDF가 제공하는 포괄적인 기능은 부족할 수 있습니다.
 
 ## 자원
 - [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/)

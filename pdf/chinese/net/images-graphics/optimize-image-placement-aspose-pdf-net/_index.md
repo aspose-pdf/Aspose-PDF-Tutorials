@@ -154,20 +154,20 @@ using (MemoryStream imageStream = new MemoryStream())
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.PDF for .NET？**
-   - 一个专为在 .NET 应用程序中创建、编辑和转换 PDF 文件而设计的库。
+**什么是 Aspose.PDF for .NET？**  
+一个专为在 .NET 应用程序中创建、编辑和转换 PDF 文件而设计的库。
 
-2. **如何使用 Visual Studio 安装 Aspose.PDF for .NET？**
-   - 使用NuGet包管理器搜索并安装“Aspose.PDF”。
+**如何使用 Visual Studio 安装 Aspose.PDF for .NET？**  
+使用NuGet包管理器搜索并安装“Aspose.PDF”。
 
-3. **我可以将此库与 .NET Core 项目一起使用吗？**
-   - 是的，Aspose.PDF 同时支持 .NET Framework 和 .NET Core。
+**我可以将此库与 .NET Core 项目一起使用吗？**  
+是的，Aspose.PDF 同时支持 .NET Framework 和 .NET Core。
 
-4. **Aspose.PDF 有哪些许可选项？**
-   - 选项包括免费试用、临时许可证或购买完整许可证。
+**Aspose.PDF 有哪些许可选项？**  
+选项包括免费试用、临时许可证或购买完整许可证。
 
-5. **如何使用 Aspose.PDF 优化 PDF 中的图像性能？**
-   - 在处理过程中调整图像分辨率并有效管理资源利用率。
+**如何使用 Aspose.PDF 优化 PDF 中的图像性能？**  
+在处理过程中调整图像分辨率并有效管理资源利用率。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

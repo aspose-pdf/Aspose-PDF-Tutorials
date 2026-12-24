@@ -144,16 +144,20 @@ Vous maîtrisez désormais les bases du chargement et de la manipulation de PDF 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Suivez les instructions de configuration dans la section « Configuration d'Aspose.PDF pour .NET » à l'aide de votre gestionnaire de packages préféré.
-2. **Puis-je manipuler plusieurs pages simultanément avec Aspose.PDF ?**
-   - Oui, itérer sur `doc.Pages` pour appliquer des modifications sur plusieurs pages d'un même document.
-3. **Qu'est-ce qu'une destination explicite XYZ ?**
-   - C'est un type de destination qui permet une navigation précise en spécifiant les coordonnées et les niveaux de zoom sur une page PDF.
-4. **Existe-t-il des limitations avec la version d’essai gratuite ?**
-   - L'essai gratuit peut comporter des restrictions d'utilisation, comme des filigranes ou un accès limité dans le temps aux fonctionnalités.
-5. **Comment gérer les erreurs lors de la manipulation de fichiers PDF ?**
-   - Implémentez des blocs try-catch autour de votre code et reportez-vous à la documentation Aspose.PDF pour gérer des exceptions spécifiques.
+**Comment installer Aspose.PDF pour .NET ?**  
+Suivez les instructions de configuration dans la section « Configuration d'Aspose.PDF pour .NET » à l'aide de votre gestionnaire de packages préféré.
+
+**Puis-je manipuler plusieurs pages simultanément avec Aspose.PDF ?**  
+Oui, itérer sur `doc.Pages` pour appliquer des modifications sur plusieurs pages d'un même document.
+
+**Qu'est-ce qu'une destination explicite XYZ ?**  
+C'est un type de destination qui permet une navigation précise en spécifiant les coordonnées et les niveaux de zoom sur une page PDF.
+
+**Existe-t-il des limitations avec la version d’essai gratuite ?**  
+L'essai gratuit peut comporter des restrictions d'utilisation, comme des filigranes ou un accès limité dans le temps aux fonctionnalités.
+
+**Comment gérer les erreurs lors de la manipulation de fichiers PDF ?**  
+Implémentez des blocs try-catch autour de votre code et reportez-vous à la documentation Aspose.PDF pour gérer des exceptions spécifiques.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

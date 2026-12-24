@@ -179,20 +179,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur Aspose.
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan HTML saya kompatibel dengan Aspose.PDF?**
-   - Gunakan HTML yang terbentuk dengan baik dan uji dengan tag sederhana terlebih dahulu.
+**Bagaimana cara memastikan HTML saya kompatibel dengan Aspose.PDF?**  
+Gunakan HTML yang terbentuk dengan baik dan uji dengan tag sederhana terlebih dahulu.
 
-2. **Bisakah saya menggunakan metode ini dalam aplikasi web?**
-   - Ya, integrasikan ke dalam aplikasi ASP.NET dengan menyesuaikan jalur dan konfigurasinya.
+**Bisakah saya menggunakan metode ini dalam aplikasi web?**  
+Ya, integrasikan ke dalam aplikasi ASP.NET dengan menyesuaikan jalur dan konfigurasinya.
 
-3. **Apa batasan ukuran tabel atau volume data?**
-   - Kinerja dapat bervariasi berdasarkan sumber daya sistem; optimalkan DataTable Anda sesuai kebutuhan.
+**Apa batasan ukuran tabel atau volume data?**  
+Kinerja dapat bervariasi berdasarkan sumber daya sistem; optimalkan DataTable Anda sesuai kebutuhan.
 
-4. **Bagaimana cara menangani kesalahan selama pembuatan PDF?**
-   - Terapkan blok try-catch di sekitar operasi kritis untuk mengelola pengecualian dengan baik.
+**Bagaimana cara menangani kesalahan selama pembuatan PDF?**  
+Terapkan blok try-catch di sekitar operasi kritis untuk mengelola pengecualian dengan baik.
 
-5. **Bisakah Aspose.PDF menghasilkan format dokumen lain dengan konten HTML?**
-   - Ya, jelajahi fungsi tambahan seperti mengonversi halaman HTML langsung ke PDF atau format lain yang didukung.
+**Bisakah Aspose.PDF menghasilkan format dokumen lain dengan konten HTML?**  
+Ya, jelajahi fungsi tambahan seperti mengonversi halaman HTML langsung ke PDF atau format lain yang didukung.
 
 ## Sumber daya
 

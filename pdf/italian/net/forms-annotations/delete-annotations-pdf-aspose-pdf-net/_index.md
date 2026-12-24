@@ -121,20 +121,20 @@ Pronti ad approfondire? Implementate queste tecniche nel vostro prossimo progett
 
 ## Sezione FAQ
 
-1. **Come faccio a eliminare tutte le annotazioni da una pagina?**
-   - Utilizzo `Annotations.Delete()` senza un indice per rimuovere tutte le annotazioni su quella pagina.
+**Come faccio a eliminare tutte le annotazioni da una pagina?**  
+Utilizzo `Annotations.Delete()` senza un indice per rimuovere tutte le annotazioni su quella pagina.
 
-2. **Posso utilizzare Aspose.PDF per .NET con altri linguaggi di programmazione?**
-   - Aspose.PDF è progettato principalmente per .NET, ma esistono librerie simili per Java e C++.
+**Posso utilizzare Aspose.PDF per .NET con altri linguaggi di programmazione?**  
+Aspose.PDF è progettato principalmente per .NET, ma esistono librerie simili per Java e C++.
 
-3. **È possibile eliminare tipi specifici di annotazioni?**
-   - Sì, puoi filtrare le annotazioni per tipo utilizzando proprietà come `AnnotationType`.
+**È possibile eliminare tipi specifici di annotazioni?**  
+Sì, puoi filtrare le annotazioni per tipo utilizzando proprietà come `AnnotationType`.
 
-4. **Cosa succede se riscontro un problema di licenza con Aspose.PDF?**
-   - Assicurati che la tua licenza sia configurata correttamente nel tuo progetto; consulta [Supporto Aspose](https://forum.aspose.com/c/pdf/10) per assistenza.
+**Cosa succede se riscontro un problema di licenza con Aspose.PDF?**  
+Assicurati che la tua licenza sia configurata correttamente nel tuo progetto; consulta [Supporto Aspose](https://forum.aspose.com/c/pdf/10) per assistenza.
 
-5. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Si consiglia di ottimizzare la gestione dei file e l'utilizzo della memoria, come discusso in precedenza.
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Si consiglia di ottimizzare la gestione dei file e l'utilizzo della memoria, come discusso in precedenza.
 
 ## Risorse
 - **Documentazione**: Scopri di più su [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

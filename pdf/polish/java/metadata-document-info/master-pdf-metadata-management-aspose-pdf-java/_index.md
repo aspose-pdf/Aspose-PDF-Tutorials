@@ -164,20 +164,20 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoich projektach i zobacz, 
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami podczas manipulowania metadanymi PDF?**
-   - Zawsze umieszczaj swoje operacje w blokach try-catch, aby sprawnie zarządzać wyjątkami.
+**Jak radzić sobie z błędami podczas manipulowania metadanymi PDF?**  
+Zawsze umieszczaj swoje operacje w blokach try-catch, aby sprawnie zarządzać wyjątkami.
 
-2. **Czy mogę modyfikować metadane dla wielu plików PDF jednocześnie?**
-   - Tak, przeanalizuj zbiór plików i zastosuj do każdego z nich tę samą logikę metadanych.
+**Czy mogę modyfikować metadane dla wielu plików PDF jednocześnie?**  
+Tak, przeanalizuj zbiór plików i zastosuj do każdego z nich tę samą logikę metadanych.
 
-3. **Czy można dodać metadane oparte na obrazach (np. EXIF)?**
-   - Aspose.PDF koncentruje się na metadanych tekstowych; w przypadku danych EXIF warto rozważyć użycie Aspose.Imaging.
+**Czy można dodać metadane oparte na obrazach (np. EXIF)?**  
+Aspose.PDF koncentruje się na metadanych tekstowych; w przypadku danych EXIF warto rozważyć użycie Aspose.Imaging.
 
-4. **Jakie przestrzenie nazw są dostępne domyślnie?**
-   - Do powszechnie stosowanych przestrzeni nazw należą Dublin Core, XMP Basic i inne zdefiniowane w standardach PDF.
+**Jakie przestrzenie nazw są dostępne domyślnie?**  
+Do powszechnie stosowanych przestrzeni nazw należą Dublin Core, XMP Basic i inne zdefiniowane w standardach PDF.
 
-5. **Jak mogę mieć pewność, że zmiany w moich metadanych są zgodne ze standardami branżowymi?**
-   - Zapoznaj się z oficjalną dokumentacją dotyczącą obsługiwanych przestrzeni nazw i właściwości.
+**Jak mogę mieć pewność, że zmiany w moich metadanych są zgodne ze standardami branżowymi?**  
+Zapoznaj się z oficjalną dokumentacją dotyczącą obsługiwanych przestrzeni nazw i właściwości.
 
 ## Zasoby
 

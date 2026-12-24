@@ -166,20 +166,20 @@ Langkah selanjutnya? Cobalah menerapkan teknik ini pada proyek Anda atau jelajah
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengajukan lisensi sementara?**
-   - Unduh dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan sertakan dalam kode Anda menggunakan `License.setLicense("path-to-license");`.
+**Bagaimana cara mengajukan lisensi sementara?**  
+Unduh dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan sertakan dalam kode Anda menggunakan `License.setLicense("path-to-license");`.
 
-2. **Bisakah Aspose.PDF menangani PDF yang terenkripsi?**
-   - Ya, dengan kunci dekripsi atau kata sandi yang sesuai.
+**Bisakah Aspose.PDF menangani PDF yang terenkripsi?**  
+Ya, dengan kunci dekripsi atau kata sandi yang sesuai.
 
-3. **Bagaimana jika saya mengalami masalah kinerja?**
-   - Optimalkan ukuran persegi panjang dan proses dokumen halaman demi halaman untuk mengurangi beban memori.
+**Bagaimana jika saya mengalami masalah kinerja?**  
+Optimalkan ukuran persegi panjang dan proses dokumen halaman demi halaman untuk mengurangi beban memori.
 
-4. **Apakah mungkin untuk mengganti teks di beberapa halaman?**
-   - Anda dapat mengulang setiap halaman menggunakan `doc.getPages().size()` dan menerapkan logika yang sama.
+**Apakah mungkin untuk mengganti teks di beberapa halaman?**  
+Anda dapat mengulang setiap halaman menggunakan `doc.getPages().size()` dan menerapkan logika yang sama.
 
-5. **Bagaimana cara memastikan koordinat persegi panjang yang tepat?**
-   - Gunakan penampil PDF yang menampilkan kisi koordinat atau alat Aspose.PDF untuk pengukuran yang akurat.
+**Bagaimana cara memastikan koordinat persegi panjang yang tepat?**  
+Gunakan penampil PDF yang menampilkan kisi koordinat atau alat Aspose.PDF untuk pengukuran yang akurat.
 
 ## Sumber daya
 

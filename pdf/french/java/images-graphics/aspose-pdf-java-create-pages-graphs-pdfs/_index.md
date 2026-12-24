@@ -156,16 +156,21 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.PDF pour Java pour créer 
 Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos projets et à voir comment elles peuvent transformer vos capacités de gestion de documents !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour Java ?**
-   - Il s'agit d'une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers PDF par programmation à l'aide de Java.
-2. **Comment ajouter du texte au graphique dans Aspose.PDF ?**
-   - Utilisez le `TextFragment` classe pour ajouter des annotations textuelles ou des étiquettes dans vos graphiques.
-3. **Puis-je personnaliser les couleurs au-delà des options de base comme le rouge ?**
-   - Oui, vous pouvez définir des valeurs de couleur personnalisées à l'aide des paramètres RVB avec `Color.fromRgb()` méthode.
-4. **Quels sont les pièges courants lors de l’ajout de formes ?**
-   - Assurez-vous que les dimensions ne dépassent pas les limites de la page et vérifiez que tous les éléments sont correctement référencés dans la structure du document.
-5. **Comment gérer les licences pour Aspose.PDF ?**
-   - Suivez les directives sur leur site Web pour acquérir un essai gratuit, une licence temporaire ou des options d'achat.
+
+**Qu'est-ce qu'Aspose.PDF pour Java ?**  
+Il s'agit d'une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers PDF par programmation à l'aide de Java.
+
+**Comment ajouter du texte au graphique dans Aspose.PDF ?**  
+Utilisez le `TextFragment` classe pour ajouter des annotations textuelles ou des étiquettes dans vos graphiques.
+
+**Puis-je personnaliser les couleurs au-delà des options de base comme le rouge ?**  
+Oui, vous pouvez définir des valeurs de couleur personnalisées à l'aide des paramètres RVB avec `Color.fromRgb()` méthode.
+
+**Quels sont les pièges courants lors de l’ajout de formes ?**  
+Assurez-vous que les dimensions ne dépassent pas les limites de la page et vérifiez que tous les éléments sont correctement référencés dans la structure du document.
+
+**Comment gérer les licences pour Aspose.PDF ?**  
+Suivez les directives sur leur site Web pour acquérir un essai gratuit, une licence temporaire ou des options d'achat.
 
 ## Ressources
 - [Documentation Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

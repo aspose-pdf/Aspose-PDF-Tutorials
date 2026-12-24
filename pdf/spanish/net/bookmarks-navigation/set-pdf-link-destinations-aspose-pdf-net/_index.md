@@ -152,16 +152,20 @@ Al trabajar con Aspose.PDF para .NET:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca para crear, modificar y convertir documentos PDF dentro de aplicaciones .NET.
-2. **¿Puedo modificar texto en un PDF usando Aspose.PDF?**
-   - Sí, puedes editar texto y otros contenidos con el amplio conjunto de funciones de Aspose.PDF.
-3. **¿Existe algún costo asociado con Aspose.PDF para .NET?**
-   - Hay una prueba gratuita disponible, pero para tener acceso completo es necesario comprar una licencia u obtener una temporal.
-4. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente en Aspose.PDF?**
-   - Utilice prácticas que hagan un uso eficiente de la memoria, como desechar objetos rápidamente y procesar documentos en segmentos si es posible.
-5. **¿Puedo convertir páginas PDF a imágenes usando Aspose.PDF para .NET?**
-   - Sí, la biblioteca admite la conversión de contenido PDF a varios formatos de imagen.
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca para crear, modificar y convertir documentos PDF dentro de aplicaciones .NET.
+
+**¿Puedo modificar texto en un PDF usando Aspose.PDF?**  
+Sí, puedes editar texto y otros contenidos con el amplio conjunto de funciones de Aspose.PDF.
+
+**¿Existe algún costo asociado con Aspose.PDF para .NET?**  
+Hay una prueba gratuita disponible, pero para tener acceso completo es necesario comprar una licencia u obtener una temporal.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente en Aspose.PDF?**  
+Utilice prácticas que hagan un uso eficiente de la memoria, como desechar objetos rápidamente y procesar documentos en segmentos si es posible.
+
+**¿Puedo convertir páginas PDF a imágenes usando Aspose.PDF para .NET?**  
+Sí, la biblioteca admite la conversión de contenido PDF a varios formatos de imagen.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

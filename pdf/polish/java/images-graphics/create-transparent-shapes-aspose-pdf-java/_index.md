@@ -189,20 +189,20 @@ Gotowy, aby to wypróbować? Pobierz bibliotekę z [Strona internetowa Aspose](h
 
 ## Sekcja FAQ (H2)
 
-1. **Jak zainstalować Aspose.PDF dla Java?**
-   - Użyj Mavena lub Gradle, jak pokazano w sekcji konfiguracji.
+**Jak zainstalować Aspose.PDF dla Java?**  
+Użyj Mavena lub Gradle, jak pokazano w sekcji konfiguracji.
 
-2. **Czy mogę używać przezroczystości w przypadku innych kształtów?**
-   - Tak, podobne metody stosuje się do okręgów, linii i innych obiektów.
+**Czy mogę używać przezroczystości w przypadku innych kształtów?**  
+Tak, podobne metody stosuje się do okręgów, linii i innych obiektów.
 
-3. **Co zrobić, jeśli mój plik PDF nie wyświetla się prawidłowo?**
-   - Sprawdź wartości kolorów i upewnij się, że wszystkie obiekty zostały dodane prawidłowo.
+**Co zrobić, jeśli mój plik PDF nie wyświetla się prawidłowo?**  
+Sprawdź wartości kolorów i upewnij się, że wszystkie obiekty zostały dodane prawidłowo.
 
-4. **Jak wydajnie obsługiwać duże dokumenty?**
-   - Rozważ wykorzystanie strumieni i optymalizację zarządzania zasobami.
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Rozważ wykorzystanie strumieni i optymalizację zarządzania zasobami.
 
-5. **Gdzie mogę znaleźć dodatkowe zasoby i pomoc?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) lub dołącz do nich [forum wsparcia](https://forum.aspose.com/c/pdf/10).
+**Gdzie mogę znaleźć dodatkowe zasoby i pomoc?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) lub dołącz do nich [forum wsparcia](https://forum.aspose.com/c/pdf/10).
 
 ## Zasoby
 

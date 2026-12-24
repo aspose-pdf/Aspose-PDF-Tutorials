@@ -150,16 +150,21 @@ Agora, você já deve ter uma sólida compreensão de como manipular metadados X
 **Próximos passos**Tente implementar essas técnicas em seus projetos e explore funcionalidades mais avançadas por meio da documentação do Aspose.
 
 ## Seção de perguntas frequentes
-1. **O que são metadados XMP?**
-   - A eXtensible Metadata Platform (XMP) permite incorporar informações padronizadas em arquivos como PDFs para melhor gerenciamento.
-2. **Posso usar o Aspose.PDF com o .NET Core?**
-   - Sim, o Aspose.PDF suporta aplicativos .NET Framework e .NET Core.
-3. **Como lidar com erros ao modificar metadados?**
-   - Implemente blocos try-catch para gerenciar exceções durante operações de arquivo.
-4. **Existe um limite para namespaces personalizados no XMP?**
-   - Embora não existam limites rígidos, garanta que os URIs de namespace sejam exclusivos e significativos para as necessidades do seu aplicativo.
-5. **Quais benefícios o gerenciamento de metadados de PDF oferece?**
-   - Gerenciamento de documentos aprimorado, recursos de integração aprimorados e fluxos de trabalho simplificados em ambientes corporativos.
+
+**O que são metadados XMP?**  
+A eXtensible Metadata Platform (XMP) permite incorporar informações padronizadas em arquivos como PDFs para melhor gerenciamento.
+
+**Posso usar o Aspose.PDF com o .NET Core?**  
+Sim, o Aspose.PDF suporta aplicativos .NET Framework e .NET Core.
+
+**Como lidar com erros ao modificar metadados?**  
+Implemente blocos try-catch para gerenciar exceções durante operações de arquivo.
+
+**Existe um limite para namespaces personalizados no XMP?**  
+Embora não existam limites rígidos, garanta que os URIs de namespace sejam exclusivos e significativos para as necessidades do seu aplicativo.
+
+**Quais benefícios o gerenciamento de metadados de PDF oferece?**  
+Gerenciamento de documentos aprimorado, recursos de integração aprimorados e fluxos de trabalho simplificados em ambientes corporativos.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

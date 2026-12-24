@@ -146,16 +146,20 @@ Tutorial ini telah membahas cara mengekspor anotasi PDF menggunakan **Aspose.PDF
 
 ## Bagian FAQ
 
-1. **Format file apa yang didukung Aspose.PDF untuk ekspor anotasi?**
-   - Mendukung format XFDF dan FDF antara lain.
-2. **Bisakah saya mengekspor anotasi dari semua halaman dokumen PDF?**
-   - Ya, Anda dapat menentukan rentang halaman atau mengekspor dari seluruh dokumen dengan menyesuaikan parameter di `exportAnnotationsXfdf`.
-3. **Jenis anotasi apa yang dapat diekspor menggunakan Aspose.PDF?**
-   - Berbagai jenis seperti Teks, Sorotan, dan lainnya didukung.
-4. **Bagaimana cara menangani berkas PDF besar dengan banyak anotasi?**
-   - Proses dalam potongan yang lebih kecil dan optimalkan penggunaan sumber daya untuk mempertahankan kinerja.
-5. **Apakah ada cara untuk mengotomatiskan proses ini untuk memproses banyak dokumen secara batch?**
-   - Ya, Anda dapat membuat skrip proses menggunakan kemampuan penanganan berkas Java untuk mengulangi direktori PDF.
+**Format file apa yang didukung Aspose.PDF untuk ekspor anotasi?**  
+Mendukung format XFDF dan FDF antara lain.
+
+**Bisakah saya mengekspor anotasi dari semua halaman dokumen PDF?**  
+Ya, Anda dapat menentukan rentang halaman atau mengekspor dari seluruh dokumen dengan menyesuaikan parameter di `exportAnnotationsXfdf`.
+
+**Jenis anotasi apa yang dapat diekspor menggunakan Aspose.PDF?**  
+Berbagai jenis seperti Teks, Sorotan, dan lainnya didukung.
+
+**Bagaimana cara menangani berkas PDF besar dengan banyak anotasi?**  
+Proses dalam potongan yang lebih kecil dan optimalkan penggunaan sumber daya untuk mempertahankan kinerja.
+
+**Apakah ada cara untuk mengotomatiskan proses ini untuk memproses banyak dokumen secara batch?**  
+Ya, Anda dapat membuat skrip proses menggunakan kemampuan penanganan berkas Java untuk mengulangi direktori PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

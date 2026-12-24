@@ -151,16 +151,20 @@ Başlamaya hazır mısınız? Şuraya gidin: [Aspose Belgeleri](https://referenc
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET ne için kullanılır?**
-   - Aspose.PDF for .NET, C# uygulamalarında PDF belgelerinde veri oluşturmak, değiştirmek ve çıkarmak için güçlü bir kütüphanedir.
-2. **Parola korumalı PDF'lerden değer çıkarabilir miyim?**
-   - Evet, ancak öncelikle Aspose.PDF'in şifre çözme özelliklerini kullanarak belgenin kilidini açmanız gerekir.
-3. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Toplu işlemeyi kullanın ve uygun bellek yönetimini sağlayın `Dispose()` çağrılar.
-4. **Hangi tip form alanları çıkarılabilir?**
-   - Metin kutuları, radyo düğmeleri, onay kutuları ve daha fazlası dahil olmak üzere tüm standart form alanı türleri.
-5. **Aspose.PDF for .NET ticari kullanıma uygun mudur?**
-   - Kesinlikle, ancak kullanım ihtiyaçlarınıza uygun bir lisansa sahip olduğunuzdan emin olun.
+**Aspose.PDF for .NET ne için kullanılır?**  
+Aspose.PDF for .NET, C# uygulamalarında PDF belgelerinde veri oluşturmak, değiştirmek ve çıkarmak için güçlü bir kütüphanedir.
+
+**Parola korumalı PDF'lerden değer çıkarabilir miyim?**  
+Evet, ancak öncelikle Aspose.PDF'in şifre çözme özelliklerini kullanarak belgenin kilidini açmanız gerekir.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Toplu işlemeyi kullanın ve uygun bellek yönetimini sağlayın `Dispose()` çağrılar.
+
+**Hangi tip form alanları çıkarılabilir?**  
+Metin kutuları, radyo düğmeleri, onay kutuları ve daha fazlası dahil olmak üzere tüm standart form alanı türleri.
+
+**Aspose.PDF for .NET ticari kullanıma uygun mudur?**  
+Kesinlikle, ancak kullanım ihtiyaçlarınıza uygun bir lisansa sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -148,20 +148,21 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에서 여러 표를 제거하는 
 다음 단계로 나아갈 준비가 되셨나요? Aspose.PDF의 다른 기능들을 살펴보세요. 콘텐츠 추가나 수정 등 애플리케이션을 더욱 강화할 수 있습니다.
 
 ## FAQ 섹션
-1. **Aspose.PDF의 무료 평가판 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 릴리스 페이지](https://releases.aspose.com/pdf/net/) 무료 평가판 버전을 다운로드하고 활성화하세요.
 
-2. **모든 페이지에서 표를 한 번에 제거할 수 있나요?**
-   - 예, 다음을 사용하여 각 페이지를 반복합니다. `pdfDocument.Pages` 테이블 제거에도 같은 논리를 적용합니다.
+**Aspose.PDF의 무료 평가판 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 릴리스 페이지](https://releases.aspose.com/pdf/net/) 무료 평가판 버전을 다운로드하고 활성화하세요.
 
-3. **PDF 파일이 너무 큰 경우 어떻게 해야 하나요?**
-   - 리소스를 절약하기 위해 한 번에 문서의 작은 섹션을 처리하여 워크플로를 최적화하는 것을 고려하세요.
+**모든 페이지에서 표를 한 번에 제거할 수 있나요?**  
+예, 다음을 사용하여 각 페이지를 반복합니다. `pdfDocument.Pages` 테이블 제거에도 같은 논리를 적용합니다.
 
-4. **Aspose.PDF는 .NET Core와 호환됩니까?**
-   - 네, Aspose.PDF는 .NET Framework와 .NET Core 애플리케이션을 모두 지원합니다.
+**PDF 파일이 너무 큰 경우 어떻게 해야 하나요?**  
+리소스를 절약하기 위해 한 번에 문서의 작은 섹션을 처리하여 워크플로를 최적화하는 것을 고려하세요.
 
-5. **더 고급의 예는 어디에서 찾을 수 있나요?**
-   - 탐구하다 [Aspose의 문서](https://reference.aspose.com/pdf/net/) 자세한 가이드와 코드 샘플을 확인하세요.
+**Aspose.PDF는 .NET Core와 호환됩니까?**  
+네, Aspose.PDF는 .NET Framework와 .NET Core 애플리케이션을 모두 지원합니다.
+
+**더 고급의 예는 어디에서 찾을 수 있나요?**  
+탐구하다 [Aspose의 문서](https://reference.aspose.com/pdf/net/) 자세한 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: Aspose.PDF 기능에 대해 자세히 알아보세요. [Aspose PDF 문서](https://reference.aspose.com/pdf/net/).

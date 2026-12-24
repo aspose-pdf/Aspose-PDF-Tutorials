@@ -155,20 +155,20 @@ Te animamos a que pruebes a implementar estas soluciones en tus proyectos. Explo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de cambiar las contraseñas de PDF?**
-   - Mejorar la seguridad de los documentos y controlar el acceso.
+**¿Cuál es el uso principal de cambiar las contraseñas de PDF?**  
+Mejorar la seguridad de los documentos y controlar el acceso.
 
-2. **¿Puedo cambiar las contraseñas de usuario y propietario simultáneamente?**
-   - Sí, puedes actualizar ambos usando el `ChangePasswords` método.
+**¿Puedo cambiar las contraseñas de usuario y propietario simultáneamente?**  
+Sí, puedes actualizar ambos usando el `ChangePasswords` método.
 
-3. **¿Cómo puedo manejar errores de contraseña incorrecta?**
-   - Verifique nuevamente la contraseña del propietario actual utilizada para abrir el archivo PDF.
+**¿Cómo puedo manejar errores de contraseña incorrecta?**  
+Verifique nuevamente la contraseña del propietario actual utilizada para abrir el archivo PDF.
 
-4. **¿Qué pasa si mi aplicación necesita procesar muchos PDF a la vez?**
-   - Considere implementar el procesamiento por lotes y optimizar la gestión de recursos.
+**¿Qué pasa si mi aplicación necesita procesar muchos PDF a la vez?**  
+Considere implementar el procesamiento por lotes y optimizar la gestión de recursos.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.PDF para .NET?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) o su foro de soporte para obtener guías detalladas y soporte de la comunidad.
+**¿Dónde puedo encontrar más recursos sobre Aspose.PDF para .NET?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) o su foro de soporte para obtener guías detalladas y soporte de la comunidad.
 
 ## Recursos
 

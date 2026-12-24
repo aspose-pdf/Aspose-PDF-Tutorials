@@ -152,16 +152,20 @@ Merülj el mélyebben a dokumentációban, és fedezd fel az Aspose.PDF további
 
 ## GYIK szekció
 
-1. **Mi az a PostScript fájl?**
-   - A PS fájlt kiváló minőségű dokumentumok nyomtatására használják olyan nyomtatókon, amelyek támogatják ezt a formátumot.
-2. **Több oldalt is konvertálhatok egyszerre?**
-   - Igen, beállítva `printerSettings.Copies` feldolgozni kívánt oldalak számához igazodva.
-3. **Hogyan biztosíthatom a kompatibilitást a nyomtatómmal?**
-   - Győződjön meg arról, hogy a megadott nyomtatóillesztő telepítve van, és az operációs rendszer támogatja.
-4. **Mi van, ha hibát kapok a konvertálás során?**
-   - Ellenőrizd a fájlelérési utakat, az engedélyeket, és győződj meg arról, hogy az összes függőség megfelelően van beállítva.
-5. **Ingyenesen használható az Aspose.PDF?**
-   - Tesztelési célból ingyenes próbaverziót tölthet le a következő címről: [Aspose weboldal](https://releases.aspose.com/pdf/net/).
+**Mi az a PostScript fájl?**  
+A PS fájlt kiváló minőségű dokumentumok nyomtatására használják olyan nyomtatókon, amelyek támogatják ezt a formátumot.
+
+**Több oldalt is konvertálhatok egyszerre?**  
+Igen, beállítva `printerSettings.Copies` feldolgozni kívánt oldalak számához igazodva.
+
+**Hogyan biztosíthatom a kompatibilitást a nyomtatómmal?**  
+Győződjön meg arról, hogy a megadott nyomtatóillesztő telepítve van, és az operációs rendszer támogatja.
+
+**Mi van, ha hibát kapok a konvertálás során?**  
+Ellenőrizd a fájlelérési utakat, az engedélyeket, és győződj meg arról, hogy az összes függőség megfelelően van beállítva.
+
+**Ingyenesen használható az Aspose.PDF?**  
+Tesztelési célból ingyenes próbaverziót tölthet le a következő címről: [Aspose weboldal](https://releases.aspose.com/pdf/net/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

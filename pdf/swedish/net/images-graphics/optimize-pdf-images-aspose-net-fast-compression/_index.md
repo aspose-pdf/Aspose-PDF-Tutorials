@@ -97,16 +97,22 @@ När du optimerar PDF-filer, tänk på följande för att säkerställa smidig p
 I den här guiden har du lärt dig hur du effektivt krymper bilder i PDF-filer med Aspose.PDF för .NET. Genom att följa dessa steg kan du minska filstorlekarna avsevärt utan att kompromissa med kvaliteten, vilket gör dina dokument snabbare att komma åt och dela.
 Utforska sedan mer avancerade funktioner i Aspose.PDF-biblioteket för att ytterligare förbättra dina dokumentbehandlingsmöjligheter.
 ## FAQ-sektion
-1. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, en tillfällig licens är tillgänglig för provändamål [här](https://purchase.aspose.com/temporary-license/).
-2. **Påverkar bildkomprimering kvaliteten?**
-   - Justera `ImageQuality` parametern låter dig hitta en balans mellan storlek och tydlighet.
-3. **Är Aspose.PDF kompatibel med .NET Core?**
-   - Ja, den stöder både .NET Framework och .NET Core version 2.0 eller senare.
-4. **Kan jag optimera PDF-filer i batchläge?**
-   - Absolut! Använd loopar för att bearbeta flera filer inom din applikationslogik.
-5. **Var kan jag hitta fler resurser om Aspose.PDF?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
+
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, en tillfällig licens är tillgänglig för provändamål [här](https://purchase.aspose.com/temporary-license/).
+
+**Påverkar bildkomprimering kvaliteten?**  
+Justera `ImageQuality` parametern låter dig hitta en balans mellan storlek och tydlighet.
+
+**Är Aspose.PDF kompatibel med .NET Core?**  
+Ja, den stöder både .NET Framework och .NET Core version 2.0 eller senare.
+
+**Kan jag optimera PDF-filer i batchläge?**  
+Absolut! Använd loopar för att bearbeta flera filer inom din applikationslogik.
+
+**Var kan jag hitta fler resurser om Aspose.PDF?**  
+Besök [officiell dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
+
 ## Resurser
 - **Dokumentation**Utforska djupgående detaljer på [Aspose-dokumentation](https://reference.aspose.com/pdf/net/).
 - **Ladda ner**Hämta den senaste versionen från [Utgåvor](https://releases.aspose.com/pdf/net/).

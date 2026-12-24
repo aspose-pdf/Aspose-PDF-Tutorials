@@ -168,20 +168,20 @@ Aspose.PDF'nin sunduklarını daha fazla keşfetmek için, şuraya göz atmayı 
 
 ## SSS Bölümü
 
-1. **Yüzen kutunun kenarlığının rengini değiştirebilir miyim?**
-   - Evet, değiştirin `Color` mülk `BorderInfo`.
+**Yüzen kutunun kenarlığının rengini değiştirebilir miyim?**  
+Evet, değiştirin `Color` mülk `BorderInfo`.
 
-2. **Tek bir kayan kutu içerisinde metni hem sola hem de sağa nasıl hizalarım?**
-   - Bu, temel hizalama özelliklerinin ötesinde daha gelişmiş bir metin düzeni yönetimi gerektirir.
+**Tek bir kayan kutu içerisinde metni hem sola hem de sağa nasıl hizalarım?**  
+Bu, temel hizalama özelliklerinin ötesinde daha gelişmiş bir metin düzeni yönetimi gerektirir.
 
-3. **Ya PDF'im birden fazla sayfadan oluşuyorsa?**
-   - Benzer mantığı herhangi bir sayfaya, dizinine başvurarak uygulayabilirsiniz. `doc.Pages`.
+**Ya PDF'im birden fazla sayfadan oluşuyorsa?**  
+Benzer mantığı herhangi bir sayfaya, dizinine başvurarak uygulayabilirsiniz. `doc.Pages`.
 
-4. **Yüzen kutuya resim eklemek mümkün müdür?**
-   - Kesinlikle! Şunu kullanın: `Image` sınıf içinde `Paragraphs` bir koleksiyonun `FloatingBox`.
+**Yüzen kutuya resim eklemek mümkün müdür?**  
+Kesinlikle! Şunu kullanın: `Image` sınıf içinde `Paragraphs` bir koleksiyonun `FloatingBox`.
 
-5. **Üretim kullanımı için lisanslamayı nasıl hallederim?**
-   - Geçici bir lisans satın alın veya talep edin [Aspose](https://purchase.aspose.com/temporary-license/).
+**Üretim kullanımı için lisanslamayı nasıl hallederim?**  
+Geçici bir lisans satın alın veya talep edin [Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Kaynaklar
 

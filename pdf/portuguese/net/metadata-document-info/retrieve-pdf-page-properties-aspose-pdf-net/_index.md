@@ -179,16 +179,20 @@ Pronto para implementar o que aprendeu? Mergulhe mais fundo explorando o [Docume
 
 ## Seção de perguntas frequentes
 
-1. **O Aspose.PDF pode manipular PDFs criptografados?**
-   - Sim, mas são necessárias etapas adicionais para descriptografá-los primeiro.
-2. **Qual é a diferença entre os tamanhos da caixa de arte e da caixa de corte?**
-   - A caixa de arte define os limites de todo o conteúdo da página, incluindo margens, enquanto a caixa de corte especifica a região a ser exibida ou impressa.
-3. **Como lidar com arquivos PDF grandes sem problemas de desempenho?**
-   - Use operações com eficiência de memória e processe páginas em lotes, se necessário.
-4. **O Aspose.PDF é compatível com o .NET Core?**
-   - Sim, ele é totalmente compatível com ambientes .NET Core.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.PDF para .NET?**
-   - Visite o [Repositório Aspose GitHub](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) para projetos de amostra e trechos de código.
+**O Aspose.PDF pode manipular PDFs criptografados?**  
+Sim, mas são necessárias etapas adicionais para descriptografá-los primeiro.
+
+**Qual é a diferença entre os tamanhos da caixa de arte e da caixa de corte?**  
+A caixa de arte define os limites de todo o conteúdo da página, incluindo margens, enquanto a caixa de corte especifica a região a ser exibida ou impressa.
+
+**Como lidar com arquivos PDF grandes sem problemas de desempenho?**  
+Use operações com eficiência de memória e processe páginas em lotes, se necessário.
+
+**O Aspose.PDF é compatível com o .NET Core?**  
+Sim, ele é totalmente compatível com ambientes .NET Core.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.PDF para .NET?**  
+Visite o [Repositório Aspose GitHub](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) para projetos de amostra e trechos de código.
 
 ## Recursos
 

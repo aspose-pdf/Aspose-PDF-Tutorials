@@ -139,20 +139,20 @@ Prêt à améliorer vos PDF ? Essayez-le dès aujourd'hui !
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   Aspose.PDF pour .NET est une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des documents PDF par programmation en C#.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Aspose.PDF pour .NET est une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des documents PDF par programmation en C#.
 
-2. **Puis-je utiliser cette solution avec d’autres formats d’image ?**
-   Oui, Aspose.PDF prend en charge divers formats d'image, notamment JPEG, PNG, BMP et GIF.
+**Puis-je utiliser cette solution avec d’autres formats d’image ?**  
+Oui, Aspose.PDF prend en charge divers formats d'image, notamment JPEG, PNG, BMP et GIF.
 
-3. **Comment gérer les fichiers PDF volumineux ?**
-   Traitez le document en morceaux ou utilisez des méthodes économes en mémoire pour gérer des fichiers volumineux sans surcharger les ressources système.
+**Comment gérer les fichiers PDF volumineux ?**  
+Traitez le document en morceaux ou utilisez des méthodes économes en mémoire pour gérer des fichiers volumineux sans surcharger les ressources système.
 
-4. **Est-il possible d'ajouter des pieds de page uniquement à des pages spécifiques ?**
-   Oui, vous pouvez spécifier des numéros de page particuliers lors de l'ajout du pied de page à l'aide de paramètres supplémentaires.
+**Est-il possible d'ajouter des pieds de page uniquement à des pages spécifiques ?**  
+Oui, vous pouvez spécifier des numéros de page particuliers lors de l'ajout du pied de page à l'aide de paramètres supplémentaires.
 
-5. **Où puis-je trouver plus de documentation sur Aspose.PDF pour .NET ?**
-   Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
+**Où puis-je trouver plus de documentation sur Aspose.PDF pour .NET ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
 
 ## Ressources
 

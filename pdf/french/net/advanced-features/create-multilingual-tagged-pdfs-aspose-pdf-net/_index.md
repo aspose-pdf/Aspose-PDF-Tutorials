@@ -181,20 +181,21 @@ Créer des PDF multilingues balisés avec Aspose.PDF pour .NET garantit l'access
 Pour améliorer davantage vos compétences, explorez d’autres fonctionnalités telles que les signatures numériques ou le cryptage pour améliorer la sécurité et les fonctionnalités.
 
 ## Section FAQ
-1. **Comment puis-je obtenir un essai gratuit d'Aspose.PDF pour .NET ?**
-   Visite [Page d'essai gratuite d'Aspose](https://releases.aspose.com/pdf/net/) pour télécharger votre licence temporaire.
 
-2. **Puis-je créer des PDF balisés avec des langues autres que celles présentées ?**
-   Oui, vous pouvez spécifier n’importe quelle langue à l’aide de la balise de langue BCP 47 appropriée.
+**Comment puis-je obtenir un essai gratuit d'Aspose.PDF pour .NET ?**  
+Visite [Page d'essai gratuite d'Aspose](https://releases.aspose.com/pdf/net/) pour télécharger votre licence temporaire.
 
-3. **Quels sont les problèmes courants rencontrés lors de l’utilisation de fichiers PDF multilingues ?**
-   Assurez-vous que tous les éléments de texte ont un attribut de langue spécifié pour éviter toute mauvaise interprétation par les lecteurs d'écran.
+**Puis-je créer des PDF balisés avec des langues autres que celles présentées ?**  
+Oui, vous pouvez spécifier n’importe quelle langue à l’aide de la balise de langue BCP 47 appropriée.
 
-4. **Existe-t-il un moyen d’automatiser le balisage dans les documents volumineux ?**
-   Envisagez d’utiliser les fonctionnalités d’automatisation d’Aspose.PDF ou d’intégrer des scripts personnalisés pour traiter des documents par lots.
+**Quels sont les problèmes courants rencontrés lors de l’utilisation de fichiers PDF multilingues ?**  
+Assurez-vous que tous les éléments de texte ont un attribut de langue spécifié pour éviter toute mauvaise interprétation par les lecteurs d'écran.
 
-5. **Puis-je également utiliser cette bibliothèque pour les tâches de conversion PDF ?**
-   Absolument ! Aspose.PDF prend en charge la conversion entre différents formats de fichiers, ce qui améliore son utilité pour tous les projets.
+**Existe-t-il un moyen d’automatiser le balisage dans les documents volumineux ?**  
+Envisagez d’utiliser les fonctionnalités d’automatisation d’Aspose.PDF ou d’intégrer des scripts personnalisés pour traiter des documents par lots.
+
+**Puis-je également utiliser cette bibliothèque pour les tâches de conversion PDF ?**  
+Absolument ! Aspose.PDF prend en charge la conversion entre différents formats de fichiers, ce qui améliore son utilité pour tous les projets.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

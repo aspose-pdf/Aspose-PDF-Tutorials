@@ -151,16 +151,20 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan módosíthatók a PDF-megjele
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF Java-hoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását és kezelését Java alkalmazásokban.
-2. **Hogyan kezdhetem el a nézői beállítások módosítását?**
-   - Kövesd a beállítási lépéseket az Aspose.PDF projektedbe való felvételéhez, majd használd a következőt: `PdfContentEditor` ahogy fentebb látható.
-3. **Módosíthatok egyszerre több nézői beállítást?**
-   - Igen, többen is hívhatnak `changeViewerPreference` metódusok egymás után egyetlen PDF dokumentumon.
-4. **Milyen gyakori problémák merülnek fel PDF-ek Aspose.PDF segítségével történő módosításakor?**
-   - Gyakori kihívások közé tartoznak a helytelen fájlelérési utak és a kivételek kezelése a fájlműveletek során.
-5. **Van támogatás nagy PDF fájlokhoz?**
-   - Igen, az Aspose.PDF úgy lett kialakítva, hogy hatékonyan kezelje a nagy fájlokat, de győződjön meg arról, hogy a rendszer erőforrásai elegendőek.
+**Mi az Aspose.PDF Java-hoz?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását és kezelését Java alkalmazásokban.
+
+**Hogyan kezdhetem el a nézői beállítások módosítását?**  
+Kövesd a beállítási lépéseket az Aspose.PDF projektedbe való felvételéhez, majd használd a következőt: `PdfContentEditor` ahogy fentebb látható.
+
+**Módosíthatok egyszerre több nézői beállítást?**  
+Igen, többen is hívhatnak `changeViewerPreference` metódusok egymás után egyetlen PDF dokumentumon.
+
+**Milyen gyakori problémák merülnek fel PDF-ek Aspose.PDF segítségével történő módosításakor?**  
+Gyakori kihívások közé tartoznak a helytelen fájlelérési utak és a kivételek kezelése a fájlműveletek során.
+
+**Van támogatás nagy PDF fájlokhoz?**  
+Igen, az Aspose.PDF úgy lett kialakítva, hogy hatékonyan kezelje a nagy fájlokat, de győződjön meg arról, hogy a rendszer erőforrásai elegendőek.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)

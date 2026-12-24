@@ -134,16 +134,21 @@ Xin chúc mừng! Bạn đã học cách nối các tệp PDF bằng Aspose.PDF 
 Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào các dự án của bạn và hợp lý hóa quy trình xử lý PDF ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tệp PDF theo chương trình bằng Java.
-2. **Tôi có thể bắt đầu sử dụng Aspose.PDF cho Java như thế nào?**
-   - Bắt đầu bằng cách tích hợp thư viện vào dự án của bạn bằng Maven hoặc Gradle như minh họa ở trên.
-3. **Có mất chi phí nào khi sử dụng Aspose.PDF không?**
-   - Có bản dùng thử miễn phí nhưng phải mua giấy phép để sử dụng lâu dài.
-4. **Tôi có thể ghép nhiều hơn hai tệp PDF cùng một lúc không?**
-   - Có, bạn có thể thêm nhiều tài liệu vào một tài liệu mục tiêu theo từng lần lặp lại.
-5. **Yêu cầu hệ thống để sử dụng Aspose.PDF Java là gì?**
-   - Cần có JDK và môi trường được thiết lập để phát triển Java.
+
+**Aspose.PDF for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tệp PDF theo chương trình bằng Java.
+
+**Tôi có thể bắt đầu sử dụng Aspose.PDF cho Java như thế nào?**  
+Bắt đầu bằng cách tích hợp thư viện vào dự án của bạn bằng Maven hoặc Gradle như minh họa ở trên.
+
+**Có mất chi phí nào khi sử dụng Aspose.PDF không?**  
+Có bản dùng thử miễn phí nhưng phải mua giấy phép để sử dụng lâu dài.
+
+**Tôi có thể ghép nhiều hơn hai tệp PDF cùng một lúc không?**  
+Có, bạn có thể thêm nhiều tài liệu vào một tài liệu mục tiêu theo từng lần lặp lại.
+
+**Yêu cầu hệ thống để sử dụng Aspose.PDF Java là gì?**  
+Cần có JDK và môi trường được thiết lập để phát triển Java.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

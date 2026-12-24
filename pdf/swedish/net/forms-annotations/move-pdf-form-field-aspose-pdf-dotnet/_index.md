@@ -132,16 +132,20 @@ För att ytterligare utöka dina kunskaper, utforska hela utbudet av funktioner 
   
 ## FAQ-sektion
 
-1. **Kan jag flytta flera fält samtidigt?**
-   - Ja, du kan iterera över en samling fält för att justera deras positioner på en gång.
-2. **Vad händer om den nya positionen ligger utanför sidans gränser?**
-   - Se till att dina koordinater ligger inom PDF-sidans dimensioner för att undvika layoutproblem.
-3. **Hur hanterar jag krypterade PDF-filer?**
-   - Använda `Document.Decrypt()` innan du gör ändringar, förutsatt att du har åtkomsträttigheter.
-4. **Kan detta göras med PDF-filer som skapats i annan programvara?**
-   - Ja, Aspose.PDF stöder ett brett utbud av PDF-format från olika applikationer.
-5. **Är det möjligt att återställa fältpositionerna?**
-   - Håll koll på ursprungliga koordinater eller spara versioner för att återställa ändringar vid behov.
+**Kan jag flytta flera fält samtidigt?**  
+Ja, du kan iterera över en samling fält för att justera deras positioner på en gång.
+
+**Vad händer om den nya positionen ligger utanför sidans gränser?**  
+Se till att dina koordinater ligger inom PDF-sidans dimensioner för att undvika layoutproblem.
+
+**Hur hanterar jag krypterade PDF-filer?**  
+Använda `Document.Decrypt()` innan du gör ändringar, förutsatt att du har åtkomsträttigheter.
+
+**Kan detta göras med PDF-filer som skapats i annan programvara?**  
+Ja, Aspose.PDF stöder ett brett utbud av PDF-format från olika applikationer.
+
+**Är det möjligt att återställa fältpositionerna?**  
+Håll koll på ursprungliga koordinater eller spara versioner för att återställa ändringar vid behov.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF för .NET-dokumentation](https://reference.aspose.com/pdf/net/)

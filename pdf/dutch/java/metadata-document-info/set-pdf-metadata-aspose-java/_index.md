@@ -127,20 +127,21 @@ Door PDF-metadata in te stellen met Aspose.PDF voor Java, hebt u geleerd hoe u u
 Overweeg vervolgens de geavanceerde functies van Aspose.PDF te verkennen of deze functionaliteit te integreren in grotere systemen. Probeer de oplossing in uw projecten te implementeren en zie het verschil!
 
 ## FAQ-sectie
-1. **Wat zijn metadata in een PDF?**
-   - Metagegevens omvatten informatie zoals auteur, titel, trefwoorden en details over de maker in een PDF-bestand.
 
-2. **Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt het gratis uitproberen met een proefperiode, maar er zijn beperkingen op het gebruik.
+**Wat zijn metadata in een PDF?**  
+Metagegevens omvatten informatie zoals auteur, titel, trefwoorden en details over de maker in een PDF-bestand.
 
-3. **Hoe werk ik de metagegevens van een bestaand PDF-bestand bij?**
-   - Gebruik `PdfFileInfo` om het document te openen en nieuwe waarden voor metagegevensvelden in te stellen voordat u het opslaat.
+**Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt het gratis uitproberen met een proefperiode, maar er zijn beperkingen op het gebruik.
 
-4. **Wat moet ik doen als mijn wijzigingen niet in de PDF-uitvoer worden weergegeven?**
-   - Controleer of het uitvoerpad correct is en zorg dat u de nieuwste versie van Aspose.PDF gebruikt.
+**Hoe werk ik de metagegevens van een bestaand PDF-bestand bij?**  
+Gebruik `PdfFileInfo` om het document te openen en nieuwe waarden voor metagegevensvelden in te stellen voordat u het opslaat.
 
-5. **Is het mogelijk om dit proces voor meerdere bestanden te automatiseren?**
-   - Ja, u kunt over een verzameling PDF-bestanden itereren en deze methoden programmatisch toepassen.
+**Wat moet ik doen als mijn wijzigingen niet in de PDF-uitvoer worden weergegeven?**  
+Controleer of het uitvoerpad correct is en zorg dat u de nieuwste versie van Aspose.PDF gebruikt.
+
+**Is het mogelijk om dit proces voor meerdere bestanden te automatiseren?**  
+Ja, u kunt over een verzameling PDF-bestanden itereren en deze methoden programmatisch toepassen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

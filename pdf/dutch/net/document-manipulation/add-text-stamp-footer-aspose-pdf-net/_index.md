@@ -154,16 +154,20 @@ De volgende stappen omvatten het verkennen van meer geavanceerde functies van As
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch maken, wijzigen en beheren van PDF-bestanden in .NET-toepassingen.
-2. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Verwerk documenten in kleinere batches en bewaak het geheugengebruik om de prestaties te optimaliseren.
-3. **Kan ik het uiterlijk van mijn tekststempel aanpassen?**
-   - Ja, u kunt de lettergrootte, stijl, kleur en transparantie voor uw tekststempels instellen.
-4. **Wordt er ondersteuning geboden voor verschillende talen in voetteksten?**
-   - Aspose.PDF ondersteunt een breed scala aan tekensets, waardoor u verschillende talen kunt gebruiken.
-5. **Wat moet ik doen als mijn voettekst niet op alle pagina's correct is uitgelijnd?**
-   - Controleer de uitlijningsinstellingen en paginamarges nogmaals en zorg dat de lay-out van uw document consistent is.
+**Wat is Aspose.PDF voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch maken, wijzigen en beheren van PDF-bestanden in .NET-toepassingen.
+
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Verwerk documenten in kleinere batches en bewaak het geheugengebruik om de prestaties te optimaliseren.
+
+**Kan ik het uiterlijk van mijn tekststempel aanpassen?**  
+Ja, u kunt de lettergrootte, stijl, kleur en transparantie voor uw tekststempels instellen.
+
+**Wordt er ondersteuning geboden voor verschillende talen in voetteksten?**  
+Aspose.PDF ondersteunt een breed scala aan tekensets, waardoor u verschillende talen kunt gebruiken.
+
+**Wat moet ik doen als mijn voettekst niet op alle pagina's correct is uitgelijnd?**  
+Controleer de uitlijningsinstellingen en paginamarges nogmaals en zorg dat de lay-out van uw document consistent is.
 
 ## Bronnen
 

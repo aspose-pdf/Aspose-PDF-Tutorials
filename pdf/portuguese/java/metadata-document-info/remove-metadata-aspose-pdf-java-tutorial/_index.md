@@ -109,16 +109,21 @@ Neste tutorial, você aprendeu a remover metadados específicos de arquivos PDF 
 **Próximos passos:** Tente implementar esta solução em um projeto de exemplo para aprofundar seu conhecimento. Experimente com outros campos de metadados e observe como eles afetam a estrutura e o tamanho do seu documento.
 
 ## Seção de perguntas frequentes
-1. **Posso remover todos os metadados de um PDF?**
-   - Sim, você pode percorrer todas as entradas usando `doc.getMetadata().itemNames()` e remova cada um chamando `removeItemByKey`.
-2. **O Aspose.PDF para Java é gratuito?**
-   - Você pode baixar uma versão de avaliação gratuita. Para funcionalidade completa em ambientes de produção, é necessário efetuar uma compra.
-3. **Como posso verificar a remoção de metadados?**
-   - Use leitores de PDF como o Adobe Acrobat ou ferramentas on-line para inspecionar as propriedades do documento e garantir que as entradas especificadas não estejam mais presentes.
-4. **E se a versão da biblioteca mudar?**
-   - Consulte sempre o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para obter as últimas atualizações sobre compatibilidade de versões e novos recursos.
-5. **Posso usar o Aspose.PDF com outras linguagens de programação?**
-   - Sim, a Aspose fornece bibliotecas para diversas plataformas, incluindo .NET, C++, Android e muito mais. Confira suas [site oficial](https://products.aspose.com/pdf) para mais detalhes.
+
+**Posso remover todos os metadados de um PDF?**  
+Sim, você pode percorrer todas as entradas usando `doc.getMetadata().itemNames()` e remova cada um chamando `removeItemByKey`.
+
+**O Aspose.PDF para Java é gratuito?**  
+Você pode baixar uma versão de avaliação gratuita. Para funcionalidade completa em ambientes de produção, é necessário efetuar uma compra.
+
+**Como posso verificar a remoção de metadados?**  
+Use leitores de PDF como o Adobe Acrobat ou ferramentas on-line para inspecionar as propriedades do documento e garantir que as entradas especificadas não estejam mais presentes.
+
+**E se a versão da biblioteca mudar?**  
+Consulte sempre o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para obter as últimas atualizações sobre compatibilidade de versões e novos recursos.
+
+**Posso usar o Aspose.PDF com outras linguagens de programação?**  
+Sim, a Aspose fornece bibliotecas para diversas plataformas, incluindo .NET, C++, Android e muito mais. Confira suas [site oficial](https://products.aspose.com/pdf) para mais detalhes.
 
 ## Recursos
 - **Documentação:** Referências detalhadas da API podem ser encontradas em [Página de documentação Java do Aspose PDF](https://reference.aspose.com/pdf/java/).

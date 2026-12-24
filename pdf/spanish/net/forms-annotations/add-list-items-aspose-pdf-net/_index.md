@@ -113,16 +113,22 @@ Aprendió cómo mejorar formularios PDF agregando elementos de lista usando Aspo
 - Considere integrar sus tareas de manipulación de PDF en proyectos o sistemas más grandes.
 ¿Listo para probarlo? ¡Implementa estas soluciones en tu próximo proyecto y descubre cómo pueden optimizar tus procesos!
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca para crear, editar y manipular documentos PDF mediante programación utilizando tecnologías .NET.
-2. **¿Puedo agregar elementos de lista a un campo de formulario existente?**
-   - Sí, puede actualizar cualquier campo de formulario en un PDF utilizando los métodos proporcionados por `FormEditor`.
-3. **¿Existe un límite en la cantidad de elementos que puedo agregar a un cuadro de lista?**
-   - Aspose.PDF no establece ningún límite inherente para .NET, pero los límites prácticos pueden depender del rendimiento y la facilidad de uso.
-4. **¿Cómo manejo los errores al trabajar con formularios PDF?**
-   - Implemente bloques try-catch en su código para administrar excepciones con elegancia y registrar cualquier problema para la depuración.
-5. **¿Puedo agregar otros tipos de campos usando Aspose.PDF?**
-   - ¡Por supuesto! Aspose.PDF admite varios tipos de campos, como cuadros de texto, casillas de verificación, botones de opción y más.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca para crear, editar y manipular documentos PDF mediante programación utilizando tecnologías .NET.
+
+**¿Puedo agregar elementos de lista a un campo de formulario existente?**  
+Sí, puede actualizar cualquier campo de formulario en un PDF utilizando los métodos proporcionados por `FormEditor`.
+
+**¿Existe un límite en la cantidad de elementos que puedo agregar a un cuadro de lista?**  
+Aspose.PDF no establece ningún límite inherente para .NET, pero los límites prácticos pueden depender del rendimiento y la facilidad de uso.
+
+**¿Cómo manejo los errores al trabajar con formularios PDF?**  
+Implemente bloques try-catch en su código para administrar excepciones con elegancia y registrar cualquier problema para la depuración.
+
+**¿Puedo agregar otros tipos de campos usando Aspose.PDF?**  
+¡Por supuesto! Aspose.PDF admite varios tipos de campos, como cuadros de texto, casillas de verificación, botones de opción y más.
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)
 - [Descargar](https://releases.aspose.com/pdf/net/)

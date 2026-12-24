@@ -144,16 +144,21 @@ Genom att följa den här handledningen har du lärt dig hur du lägger till en 
 Vi uppmuntrar dig att prova att implementera den här lösningen i dina projekt och utforska mer av vad Aspose.PDF kan erbjuda!
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.PDF för .NET?**
-   Börja med att installera biblioteket via NuGet och konfigurera sedan en testlicens om det behövs.
-2. **Kan jag använda vilken bildfil som helst som stämpel?**
-   Ja, men se till att den är tillgänglig via den angivna sökvägen i din kod.
-3. **Vilka är några vanliga problem när man lägger till en bildstämpel?**
-   Felaktiga sökvägar eller bildformat som inte stöds kan orsaka fel.
-4. **Är den här funktionen tillgänglig för andra programmeringsspråk?**
-   Aspose.PDF erbjuder liknande funktioner på flera plattformar, inklusive Java och C++.
-5. **Hur uppdaterar jag min licens?**
-   Besök [Aspose-köp](https://purchase.aspose.com/buy) för att hantera eller uppgradera din prenumeration.
+
+**Hur kommer jag igång med Aspose.PDF för .NET?**  
+Börja med att installera biblioteket via NuGet och konfigurera sedan en testlicens om det behövs.
+
+**Kan jag använda vilken bildfil som helst som stämpel?**  
+Ja, men se till att den är tillgänglig via den angivna sökvägen i din kod.
+
+**Vilka är några vanliga problem när man lägger till en bildstämpel?**  
+Felaktiga sökvägar eller bildformat som inte stöds kan orsaka fel.
+
+**Är den här funktionen tillgänglig för andra programmeringsspråk?**  
+Aspose.PDF erbjuder liknande funktioner på flera plattformar, inklusive Java och C++.
+
+**Hur uppdaterar jag min licens?**  
+Besök [Aspose-köp](https://purchase.aspose.com/buy) för att hantera eller uppgradera din prenumeration.
 
 ## Resurser
 - **Dokumentation:** [Aspose PDF .NET-referens](https://reference.aspose.com/pdf/net/)

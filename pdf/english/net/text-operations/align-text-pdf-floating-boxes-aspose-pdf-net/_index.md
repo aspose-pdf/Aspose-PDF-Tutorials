@@ -173,20 +173,20 @@ To further explore what Aspose.PDF offers, consider diving into its [documentati
 
 ## FAQ Section
 
-1. **Can I change the color of the floating box border?**
-   - Yes, modify the `Color` property in `BorderInfo`.
+**Can I change the color of the floating box border?**  
+Yes, modify the `Color` property in `BorderInfo`.
 
-2. **How do I align text to both left and right within a single floating box?**
-   - This requires more advanced text layout management beyond basic alignment properties.
+**How do I align text to both left and right within a single floating box?**  
+This requires more advanced text layout management beyond basic alignment properties.
 
-3. **What if my PDF has multiple pages?**
-   - You can apply similar logic to any page by referencing its index in `doc.Pages`.
+**What if my PDF has multiple pages?**  
+You can apply similar logic to any page by referencing its index in `doc.Pages`.
 
-4. **Is it possible to add images to a floating box?**
-   - Absolutely! Use the `Image` class within the `Paragraphs` collection of a `FloatingBox`.
+**Is it possible to add images to a floating box?**  
+Absolutely! Use the `Image` class within the `Paragraphs` collection of a `FloatingBox`.
 
-5. **How do I handle licensing for production use?**
-   - Purchase or request a temporary license from [Aspose](https://purchase.aspose.com/temporary-license/).
+**How do I handle licensing for production use?**  
+Purchase or request a temporary license from [Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Resources
 

@@ -139,20 +139,20 @@ Klaar om je PDF's te verbeteren? Probeer het vandaag nog!
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   Aspose.PDF voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch PDF-documenten kunnen maken, bewerken en converteren in C#.
+**Wat is Aspose.PDF voor .NET?**  
+Aspose.PDF voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch PDF-documenten kunnen maken, bewerken en converteren in C#.
 
-2. **Kan ik deze oplossing gebruiken met andere afbeeldingsformaten?**
-   Ja, Aspose.PDF ondersteunt verschillende afbeeldingformaten, waaronder JPEG, PNG, BMP en GIF.
+**Kan ik deze oplossing gebruiken met andere afbeeldingsformaten?**  
+Ja, Aspose.PDF ondersteunt verschillende afbeeldingformaten, waaronder JPEG, PNG, BMP en GIF.
 
-3. **Hoe ga ik om met grote PDF-bestanden?**
-   Verwerk het document in delen of gebruik geheugenefficiënte methoden om grote bestanden te beheren zonder de systeembronnen te overbelasten.
+**Hoe ga ik om met grote PDF-bestanden?**  
+Verwerk het document in delen of gebruik geheugenefficiënte methoden om grote bestanden te beheren zonder de systeembronnen te overbelasten.
 
-4. **Is het mogelijk om voetteksten alleen aan specifieke pagina's toe te voegen?**
-   Ja, u kunt specifieke paginanummers opgeven wanneer u de voettekst toevoegt met behulp van extra parameters.
+**Is het mogelijk om voetteksten alleen aan specifieke pagina's toe te voegen?**  
+Ja, u kunt specifieke paginanummers opgeven wanneer u de voettekst toevoegt met behulp van extra parameters.
 
-5. **Waar kan ik meer documentatie vinden over Aspose.PDF voor .NET?**
-   Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en API-referenties.
+**Waar kan ik meer documentatie vinden over Aspose.PDF voor .NET?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 

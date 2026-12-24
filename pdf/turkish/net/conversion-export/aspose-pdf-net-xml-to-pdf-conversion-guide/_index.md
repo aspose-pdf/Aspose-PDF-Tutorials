@@ -177,9 +177,12 @@ Uzmanlığınızı daha da geliştirmek için:
 **Harekete Geçme Çağrısı:** Bu çözümü bir sonraki projenizde uygulamayı deneyin ve Aspose.PDF for .NET ile otomatik belge oluşturmanın gücünü deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.PDF ile büyük XML dosyalarını nasıl işlerim?**
-   - Performansı artırmak için XML dosyasını yönetilebilir bölümlere ayırın veya akış tekniklerini kullanın.
-2. **Yeni PDF'ler oluşturmak yerine mevcut PDF'leri düzenleyebilir miyim?**
-   - Evet, mevcut bir PDF'yi yükleyebilir ve burada gösterilen benzer yöntemleri kullanarak değişiklikleri uygulayabilirsiniz.
-3. **Aspose.PDF için lisanslama seçenekleri nelerdir?**
-   - Özellikleri test etmek için ücretsiz deneme sürümünü edinebilir veya üretim amaçlı kullanım için lisans satın alabilirsiniz.
+
+**Aspose.PDF ile büyük XML dosyalarını nasıl işlerim?**  
+Performansı artırmak için XML dosyasını yönetilebilir bölümlere ayırın veya akış tekniklerini kullanın.
+
+**Yeni PDF'ler oluşturmak yerine mevcut PDF'leri düzenleyebilir miyim?**  
+Evet, mevcut bir PDF'yi yükleyebilir ve burada gösterilen benzer yöntemleri kullanarak değişiklikleri uygulayabilirsiniz.
+
+**Aspose.PDF için lisanslama seçenekleri nelerdir?**  
+Özellikleri test etmek için ücretsiz deneme sürümünü edinebilir veya üretim amaçlı kullanım için lisans satın alabilirsiniz.

@@ -179,16 +179,20 @@ Bereit, das Gelernte umzusetzen? Tauchen Sie tiefer ein und erkunden Sie die [As
 
 ## FAQ-Bereich
 
-1. **Kann Aspose.PDF verschlüsselte PDFs verarbeiten?**
-   - Ja, aber es sind zusätzliche Schritte erforderlich, um sie zuerst zu entschlüsseln.
-2. **Was ist der Unterschied zwischen den Größen von Art Box und Crop Box?**
-   - Die Art-Box definiert die Grenzen des gesamten Seiteninhalts einschließlich der Ränder, während die Crop-Box den anzuzeigenden oder zu druckenden Bereich angibt.
-3. **Wie verarbeite ich große PDF-Dateien ohne Leistungsprobleme?**
-   - Verwenden Sie speichereffiziente Vorgänge und verarbeiten Sie Seiten bei Bedarf in Stapeln.
-4. **Ist Aspose.PDF mit .NET Core kompatibel?**
-   - Ja, es wird in .NET Core-Umgebungen vollständig unterstützt.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF für .NET?**
-   - Besuchen Sie die [Aspose GitHub Repository](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) für Beispielprojekte und Codeausschnitte.
+**Kann Aspose.PDF verschlüsselte PDFs verarbeiten?**  
+Ja, aber es sind zusätzliche Schritte erforderlich, um sie zuerst zu entschlüsseln.
+
+**Was ist der Unterschied zwischen den Größen von Art Box und Crop Box?**  
+Die Art-Box definiert die Grenzen des gesamten Seiteninhalts einschließlich der Ränder, während die Crop-Box den anzuzeigenden oder zu druckenden Bereich angibt.
+
+**Wie verarbeite ich große PDF-Dateien ohne Leistungsprobleme?**  
+Verwenden Sie speichereffiziente Vorgänge und verarbeiten Sie Seiten bei Bedarf in Stapeln.
+
+**Ist Aspose.PDF mit .NET Core kompatibel?**  
+Ja, es wird in .NET Core-Umgebungen vollständig unterstützt.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF für .NET?**  
+Besuchen Sie die [Aspose GitHub Repository](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) für Beispielprojekte und Codeausschnitte.
 
 ## Ressourcen
 

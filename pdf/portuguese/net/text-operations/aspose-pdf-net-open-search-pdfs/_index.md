@@ -159,16 +159,20 @@ Incentivamos você a tentar implementar essas técnicas em seus projetos e explo
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.PDF sem uma licença?**
-   - Sim, mas haverá limitações na funcionalidade.
-2. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Considere processar em blocos ou usar métodos assíncronos para gerenciar memória e desempenho.
-3. **E se o texto não for encontrado na página especificada?**
-   - Verifique a frase de pesquisa e certifique-se de que ela exista naquela página; ajuste sua lógica adequadamente.
-4. **O Aspose.PDF é compatível com todas as versões do .NET?**
-   - Sim, ele suporta uma ampla variedade de versões do .NET, incluindo Framework 4.6.1+ e .NET Core/5+/6+.
-5. **Como posso solucionar problemas com pesquisa de texto?**
-   - Verifique a exatidão da sua frase de pesquisa e garanta o tratamento adequado de caracteres especiais ou codificações.
+**Posso usar o Aspose.PDF sem uma licença?**  
+Sim, mas haverá limitações na funcionalidade.
+
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Considere processar em blocos ou usar métodos assíncronos para gerenciar memória e desempenho.
+
+**E se o texto não for encontrado na página especificada?**  
+Verifique a frase de pesquisa e certifique-se de que ela exista naquela página; ajuste sua lógica adequadamente.
+
+**O Aspose.PDF é compatível com todas as versões do .NET?**  
+Sim, ele suporta uma ampla variedade de versões do .NET, incluindo Framework 4.6.1+ e .NET Core/5+/6+.
+
+**Como posso solucionar problemas com pesquisa de texto?**  
+Verifique a exatidão da sua frase de pesquisa e garanta o tratamento adequado de caracteres especiais ou codificações.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

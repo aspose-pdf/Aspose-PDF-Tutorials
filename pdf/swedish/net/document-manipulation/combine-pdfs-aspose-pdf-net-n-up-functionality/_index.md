@@ -148,16 +148,21 @@ Vi har utforskat hur man effektivt kombinerar flera PDF-dokument med hjälp av A
 Redo att testa det? Utforska våra resurser och börja implementera dessa lösningar idag!
 
 ## FAQ-sektion
-1. **Vad är N-Up-funktionen i Aspose.PDF?**
-   Med N-Up kan du kombinera flera sidor från olika PDF-filer till ett enda dokument och ordna dem i rutnätsformat för effektiv utrymmesanvändning.
-2. **Kan jag använda Aspose.PDF utan att köpa en licens omedelbart?**
-   Ja, börja med den kostnadsfria testversionen för att utforska funktioner och bestämma dina behov innan du köper.
-3. **Hur hanterar jag stora PDF-filer effektivt?**
-   Använd FileStreams för att hantera data i bitar, vilket minimerar minnesanvändningen under bearbetning.
-4. **Vilka vanliga problem kan uppstå när man sammanfogar PDF-filer?**
-   Se till att filsökvägarna är korrekta, att strömmarna är korrekt stängda efter användning och kontrollera kompatibiliteten med de PDF-format du arbetar med.
-5. **Är Aspose.PDF kompatibel med alla .NET-plattformar?**
-   Ja, den stöder olika versioner av .NET Framework och .NET Core, vilket gör den mångsidig i olika utvecklingsmiljöer.
+
+**Vad är N-Up-funktionen i Aspose.PDF?**  
+Med N-Up kan du kombinera flera sidor från olika PDF-filer till ett enda dokument och ordna dem i rutnätsformat för effektiv utrymmesanvändning.
+
+**Kan jag använda Aspose.PDF utan att köpa en licens omedelbart?**  
+Ja, börja med den kostnadsfria testversionen för att utforska funktioner och bestämma dina behov innan du köper.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd FileStreams för att hantera data i bitar, vilket minimerar minnesanvändningen under bearbetning.
+
+**Vilka vanliga problem kan uppstå när man sammanfogar PDF-filer?**  
+Se till att filsökvägarna är korrekta, att strömmarna är korrekt stängda efter användning och kontrollera kompatibiliteten med de PDF-format du arbetar med.
+
+**Är Aspose.PDF kompatibel med alla .NET-plattformar?**  
+Ja, den stöder olika versioner av .NET Framework och .NET Core, vilket gör den mångsidig i olika utvecklingsmiljöer.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

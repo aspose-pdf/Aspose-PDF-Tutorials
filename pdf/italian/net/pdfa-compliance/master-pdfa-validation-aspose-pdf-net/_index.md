@@ -134,20 +134,20 @@ Pronti a migliorare le vostre competenze? Immergetevi nel [Documentazione Aspose
 
 ## Sezione FAQ
 
-1. **Che cosa è il PDF/A?**
-   - Il formato di documento portatile per l'archiviazione garantisce la conservazione a lungo termine dei documenti elettronici.
+**Che cosa è il PDF/A?**  
+Il formato di documento portatile per l'archiviazione garantisce la conservazione a lungo termine dei documenti elettronici.
 
-2. **Posso convalidare file non PDF/A con Aspose.PDF?**
-   - Aspose.PDF si concentra sulla convalida rispetto agli standard PDF/A; altri formati di file richiedono strumenti o librerie differenti.
+**Posso convalidare file non PDF/A con Aspose.PDF?**  
+Aspose.PDF si concentra sulla convalida rispetto agli standard PDF/A; altri formati di file richiedono strumenti o librerie differenti.
 
-3. **Come gestisco gli errori di convalida?**
-   - Esaminare il report XML generato per individuare problemi specifici e modificare di conseguenza il documento per risolverli.
+**Come gestisco gli errori di convalida?**  
+Esaminare il report XML generato per individuare problemi specifici e modificare di conseguenza il documento per risolverli.
 
-4. **Esiste un modo per automatizzare la convalida PDF/A in modalità batch?**
-   - Sì, crea script che iterano su più documenti, automatizzando in modo efficiente il processo di convalida.
+**Esiste un modo per automatizzare la convalida PDF/A in modalità batch?**  
+Sì, crea script che iterano su più documenti, automatizzando in modo efficiente il processo di convalida.
 
-5. **Quali sono le differenze tra PDF/A-1a e PDF/A-1b?**
-   - Il formato PDF/A-1a richiede che tutti i font utilizzati siano incorporati, mentre il formato PDF/A-1b non ha questo requisito ma supporta le funzionalità di gestione del colore.
+**Quali sono le differenze tra PDF/A-1a e PDF/A-1b?**  
+Il formato PDF/A-1a richiede che tutti i font utilizzati siano incorporati, mentre il formato PDF/A-1b non ha questo requisito ma supporta le funzionalità di gestione del colore.
 
 ## Risorse
 

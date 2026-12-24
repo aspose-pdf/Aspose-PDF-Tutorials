@@ -158,20 +158,21 @@ A több oszlopban futó PDF-ek létrehozása az Aspose.PDF for .NET segítségé
 Az Aspose.PDF további funkcióinak megismeréséhez érdemes lehet olyan fejlettebb funkciókat is megvizsgálni, mint a PDF-titkosítás vagy a digitális aláírások. Próbálja meg megvalósítani ezeket a koncepciókat a következő projektjében, és nézze meg, milyen különbséget jelentenek!
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, kezdhet egy ideiglenes engedéllyel értékelési célokra.
 
-2. **Hogyan adhatok hozzá képeket a több oszlopos PDF-emhez?**
-   - Használd a `Image` osztály a te `FloatingBox` vagy a dokumentum más részei.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, kezdhet egy ideiglenes engedéllyel értékelési célokra.
 
-3. **Lehetséges több PDF fájlt egyetlen PDF-be egyesíteni?**
-   - Teljesen! Az Aspose.PDF támogatja több dokumentum egyszerű egyesítését.
+**Hogyan adhatok hozzá képeket a több oszlopos PDF-emhez?**  
+Használd a `Image` osztály a te `FloatingBox` vagy a dokumentum más részei.
 
-4. **Testreszabhatom a betűtípusokat a szövegblokkokban?**
-   - Igen, használom `TextState` tulajdonságok a betűtípusok, méretek és stílusok beállításához.
+**Lehetséges több PDF fájlt egyetlen PDF-be egyesíteni?**  
+Teljesen! Az Aspose.PDF támogatja több dokumentum egyszerű egyesítését.
 
-5. **Mit tegyek, ha túl nagy a dokumentumom?**
-   - Optimalizálja PDF-fájljait a képek tömörítésével és a beágyazott erőforrások minimalizálásával.
+**Testreszabhatom a betűtípusokat a szövegblokkokban?**  
+Igen, használom `TextState` tulajdonságok a betűtípusok, méretek és stílusok beállításához.
+
+**Mit tegyek, ha túl nagy a dokumentumom?**  
+Optimalizálja PDF-fájljait a képek tömörítésével és a beágyazott erőforrások minimalizálásával.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

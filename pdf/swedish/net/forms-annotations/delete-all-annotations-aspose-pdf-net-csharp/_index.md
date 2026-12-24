@@ -159,16 +159,20 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar och utforska ytter
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag flera PDF-filer samtidigt?**
-   - Bearbeta varje fil i en loop och tillämpa `DeleteAnnotations` metoden individuellt.
-2. **Kan jag selektivt ta bort annoteringar baserat på typ eller egenskaper?**
-   - Ja, använd villkorlig logik för att filtrera anteckningar innan du tar bort dem.
-3. **Vad händer om min Aspose.PDF-licens löper ut under bearbetningen?**
-   - Se till att din licens förnyas i tid och överväg att implementera felhantering för sådana scenarier.
-4. **Finns det några begränsningar när man kör den här koden på system som inte är Windows?**
-   - Aspose.PDF stöder utveckling över flera plattformar, men testa implementeringen i din målmiljö.
-5. **Hur kan jag få support om jag stöter på problem?**
-   - Använd resurser från Asposes officiella supportforum eller dokumentation för felsökningshjälp.
+**Hur hanterar jag flera PDF-filer samtidigt?**  
+Bearbeta varje fil i en loop och tillämpa `DeleteAnnotations` metoden individuellt.
+
+**Kan jag selektivt ta bort annoteringar baserat på typ eller egenskaper?**  
+Ja, använd villkorlig logik för att filtrera anteckningar innan du tar bort dem.
+
+**Vad händer om min Aspose.PDF-licens löper ut under bearbetningen?**  
+Se till att din licens förnyas i tid och överväg att implementera felhantering för sådana scenarier.
+
+**Finns det några begränsningar när man kör den här koden på system som inte är Windows?**  
+Aspose.PDF stöder utveckling över flera plattformar, men testa implementeringen i din målmiljö.
+
+**Hur kan jag få support om jag stöter på problem?**  
+Använd resurser från Asposes officiella supportforum eller dokumentation för felsökningshjälp.
 
 ## Resurser
 

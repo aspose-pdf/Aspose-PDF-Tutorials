@@ -122,16 +122,21 @@ Gratulálunk! Most már elsajátítottad a könyvjelzők nagyítási szintjeinek
 - Fedezze fel az Aspose.PDF könyvtárban elérhető további testreszabási lehetőségeket.
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**
-   - Telepítsd a NuGet-en keresztül, és importáld a szükséges névtereket a projektedbe.
-2. **Beállíthatok különböző nagyítási szinteket több könyvjelzőhöz?**
-   - Igen, hozz létre külön `OutlineItemCollection` tárgyak, amelyek megkülönböztető jegyekkel rendelkeznek `XYZExplicitDestination` beállítások.
-3. **Mit jelent a '0' paraméter az XYZExplicitDestinationben?**
-   - Teljes oldalnézetet jelent (0. nagyítási szint).
-4. **Lehetséges ezt a funkciót újonnan létrehozott PDF fájlokra alkalmazni?**
-   - Természetesen! Könyvjelzőket adhatsz hozzá és nagyítási szinteket állíthatsz be a létrehozási folyamat során.
-5. **Hol találom az Aspose.PDF további, haladóbb funkcióit?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) egy átfogó útmutatóért.
+
+**Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**  
+Telepítsd a NuGet-en keresztül, és importáld a szükséges névtereket a projektedbe.
+
+**Beállíthatok különböző nagyítási szinteket több könyvjelzőhöz?**  
+Igen, hozz létre külön `OutlineItemCollection` tárgyak, amelyek megkülönböztető jegyekkel rendelkeznek `XYZExplicitDestination` beállítások.
+
+**Mit jelent a '0' paraméter az XYZExplicitDestinationben?**  
+Teljes oldalnézetet jelent (0. nagyítási szint).
+
+**Lehetséges ezt a funkciót újonnan létrehozott PDF fájlokra alkalmazni?**  
+Természetesen! Könyvjelzőket adhatsz hozzá és nagyítási szinteket állíthatsz be a létrehozási folyamat során.
+
+**Hol találom az Aspose.PDF további, haladóbb funkcióit?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) egy átfogó útmutatóért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

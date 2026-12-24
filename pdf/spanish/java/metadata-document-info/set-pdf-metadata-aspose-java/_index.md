@@ -127,20 +127,21 @@ Al configurar metadatos de PDF con Aspose.PDF para Java, ha aprendido a optimiza
 A continuación, considere explorar las funciones avanzadas de Aspose.PDF o integrar esta funcionalidad en sistemas más grandes. ¡Intente implementar la solución en sus proyectos y vea la diferencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué son los metadatos en un PDF?**
-   - Los metadatos incluyen información como autor, título, palabras clave y detalles del creador dentro de un archivo PDF.
 
-2. **¿Puedo utilizar Aspose.PDF sin comprar una licencia?**
-   - Sí, puedes probarlo con una versión de prueba gratuita, pero habrá limitaciones de uso.
+**¿Qué son los metadatos en un PDF?**  
+Los metadatos incluyen información como autor, título, palabras clave y detalles del creador dentro de un archivo PDF.
 
-3. **¿Cómo actualizo los metadatos de un archivo PDF existente?**
-   - Usar `PdfFileInfo` para abrir el documento y establecer nuevos valores para los campos de metadatos antes de guardarlo.
+**¿Puedo utilizar Aspose.PDF sin comprar una licencia?**  
+Sí, puedes probarlo con una versión de prueba gratuita, pero habrá limitaciones de uso.
 
-4. **¿Qué debo hacer si mis cambios no se reflejan en el PDF de salida?**
-   - Verifique que su ruta de salida sea correcta y asegúrese de estar utilizando la última versión de Aspose.PDF.
+**¿Cómo actualizo los metadatos de un archivo PDF existente?**  
+Usar `PdfFileInfo` para abrir el documento y establecer nuevos valores para los campos de metadatos antes de guardarlo.
 
-5. **¿Es posible automatizar este proceso para múltiples archivos?**
-   - Sí, puedes iterar sobre una colección de archivos PDF y aplicar estos métodos mediante programación.
+**¿Qué debo hacer si mis cambios no se reflejan en el PDF de salida?**  
+Verifique que su ruta de salida sea correcta y asegúrese de estar utilizando la última versión de Aspose.PDF.
+
+**¿Es posible automatizar este proceso para múltiples archivos?**  
+Sí, puedes iterar sobre una colección de archivos PDF y aplicar estos métodos mediante programación.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

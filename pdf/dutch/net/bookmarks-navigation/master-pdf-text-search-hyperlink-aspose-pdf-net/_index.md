@@ -154,16 +154,21 @@ editor.Close();
 Je beheerst de basisprincipes van het zoeken naar tekst en het toevoegen van hyperlinks in pdf's met Aspose.PDF voor .NET. Deze technieken verbeteren je workflow door documenten interactiever en informatie toegankelijker te maken. Om de mogelijkheden van Aspose.PDF verder te verkennen, verdiep je je in de [documentatie](https://reference.aspose.com/pdf/net/) of experimenteren met extra functies.
 
 ## FAQ-sectie
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF?**
-   - Vereist .NET Core 3.1+ en kan gebruikt worden in Windows-, Linux- of macOS-omgevingen.
-2. **Kan ik naar meerdere patronen tegelijk zoeken?**
-   - Ja, wijzig de reguliere expressie zodat deze meerdere patronen bevat, gescheiden door logische OF-operatoren (`|`).
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**
-   - Overweeg om documenten in kleinere stukken te verwerken en maak gebruik van efficiënte geheugenbeheertechnieken.
-4. **Is het mogelijk om naast hyperlinks ook andere soorten annotaties toe te voegen?**
-   - Jazeker, Aspose.PDF ondersteunt verschillende soorten annotaties, zoals tekstnotities, markeringen en meer.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek de [Aspose Forums](https://forum.aspose.com/c/pdf/10) voor ondersteuning van de gemeenschap of raadpleeg hun [documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde begeleiding.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF?**  
+Vereist .NET Core 3.1+ en kan gebruikt worden in Windows-, Linux- of macOS-omgevingen.
+
+**Kan ik naar meerdere patronen tegelijk zoeken?**  
+Ja, wijzig de reguliere expressie zodat deze meerdere patronen bevat, gescheiden door logische OF-operatoren (`|`).
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**  
+Overweeg om documenten in kleinere stukken te verwerken en maak gebruik van efficiënte geheugenbeheertechnieken.
+
+**Is het mogelijk om naast hyperlinks ook andere soorten annotaties toe te voegen?**  
+Jazeker, Aspose.PDF ondersteunt verschillende soorten annotaties, zoals tekstnotities, markeringen en meer.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek de [Aspose Forums](https://forum.aspose.com/c/pdf/10) voor ondersteuning van de gemeenschap of raadpleeg hun [documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde begeleiding.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

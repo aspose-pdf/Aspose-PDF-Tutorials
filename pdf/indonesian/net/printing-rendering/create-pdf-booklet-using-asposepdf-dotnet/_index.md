@@ -125,16 +125,21 @@ Membuat buklet PDF dengan Aspose.PDF .NET merupakan cara yang ampuh untuk mening
 Jangan ragu untuk mencoba menerapkan apa yang Anda pelajari dalam suatu proyek atau berbagi pengalaman dengan kami!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF .NET?**
-   - Pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
-2. **Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**
-   - Ya, tetapi Anda harus membeli lisensi untuk penggunaan jangka panjang di luar masa uji coba.
-3. **Format apa yang dapat diubah menjadi buklet?**
-   - Format file PDF standar apa pun memenuhi syarat untuk konversi buklet dengan Aspose.PDF.
-4. **Bagaimana cara menangani berkas PDF berukuran besar?**
-   - Optimalkan kode Anda dengan mengelola memori secara efisien dan pertimbangkan untuk memproses file secara batch.
-5. **Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi web?**
-   - Ya, Anda dapat menggunakan Aspose.PDF dalam aplikasi .NET sisi server untuk membuat buklet secara dinamis.
+
+**Apa itu Aspose.PDF .NET?**  
+Pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**  
+Ya, tetapi Anda harus membeli lisensi untuk penggunaan jangka panjang di luar masa uji coba.
+
+**Format apa yang dapat diubah menjadi buklet?**  
+Format file PDF standar apa pun memenuhi syarat untuk konversi buklet dengan Aspose.PDF.
+
+**Bagaimana cara menangani berkas PDF berukuran besar?**  
+Optimalkan kode Anda dengan mengelola memori secara efisien dan pertimbangkan untuk memproses file secara batch.
+
+**Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi web?**  
+Ya, Anda dapat menggunakan Aspose.PDF dalam aplikasi .NET sisi server untuk membuat buklet secara dinamis.
 
 ## Sumber daya
 - **Dokumentasi**: Untuk informasi lebih rinci tentang kemampuan Aspose.PDF, kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/).

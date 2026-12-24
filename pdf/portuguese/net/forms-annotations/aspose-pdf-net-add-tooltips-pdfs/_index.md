@@ -159,16 +159,21 @@ Seguindo este guia, você aprendeu a criar um documento PDF e aprimorá-lo com d
 Experimente implementar essas técnicas em seus projetos e veja como elas transformam o engajamento do usuário!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca abrangente que permite aos desenvolvedores criar, editar, converter e renderizar documentos PDF programaticamente usando .NET.
-2. **Como instalo o Aspose.PDF para .NET?**
-   - Use o .NET CLI ou o Console do Gerenciador de Pacotes, conforme descrito na seção de configuração.
-3. **As dicas de ferramentas podem ser personalizadas ainda mais?**
-   - Sim, você pode personalizar a aparência e o comportamento das dicas de ferramentas ajustando as propriedades do ButtonField.
-4. **Existe um limite para o número de dicas de ferramentas que posso adicionar?**
-   - Embora não haja um limite explícito, o desempenho pode diminuir com o uso excessivo; otimize conforme necessário.
-5. **Onde posso encontrar recursos mais avançados no Aspose.PDF?**
-   - Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para guias detalhados e referências de API.
+
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca abrangente que permite aos desenvolvedores criar, editar, converter e renderizar documentos PDF programaticamente usando .NET.
+
+**Como instalo o Aspose.PDF para .NET?**  
+Use o .NET CLI ou o Console do Gerenciador de Pacotes, conforme descrito na seção de configuração.
+
+**As dicas de ferramentas podem ser personalizadas ainda mais?**  
+Sim, você pode personalizar a aparência e o comportamento das dicas de ferramentas ajustando as propriedades do ButtonField.
+
+**Existe um limite para o número de dicas de ferramentas que posso adicionar?**  
+Embora não haja um limite explícito, o desempenho pode diminuir com o uso excessivo; otimize conforme necessário.
+
+**Onde posso encontrar recursos mais avançados no Aspose.PDF?**  
+Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para guias detalhados e referências de API.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

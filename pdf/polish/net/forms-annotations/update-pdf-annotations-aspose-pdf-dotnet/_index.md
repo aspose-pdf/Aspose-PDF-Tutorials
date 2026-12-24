@@ -162,16 +162,21 @@ Teraz wiesz, jak używać Aspose.PDF dla .NET, aby wydajnie aktualizować adnota
 **Gotowy podjąć wyzwanie? Spróbuj wdrożyć te techniki i zobacz, jak mogą usprawnić Twoje procesy zarządzania PDF!**
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Biblioteka oferująca wszechstronne funkcje do tworzenia, edytowania i konwertowania plików PDF w aplikacjach .NET.
-2. **Czy mogę aktualizować adnotacje, nie modyfikując wyglądu oryginalnego dokumentu?**
-   - Tak, możesz selektywnie modyfikować właściwości adnotacji bez zmiany ogólnego wyglądu dokumentu.
-3. **Jakie typy adnotacji można aktualizować za pomocą Aspose.PDF?**
-   - Różnymi typami adnotacji, takimi jak FreeTextAnnotation i HighlightAnnotation, można manipulować programowo.
-4. **Czy można używać Aspose.PDF w wieloplatformowej aplikacji .NET?**
-   - Oczywiście! Aspose.PDF obsługuje .NET Core, co pozwala na korzystanie z niego w różnych systemach operacyjnych, w tym Windows, macOS i Linux.
-5. **Jak radzić sobie z błędami podczas aktualizacji adnotacji w pliku Aspose.PDF?**
-   - Wdrażaj obsługę błędów, wychwytując wyjątki podczas aktualizacji adnotacji, aby zapewnić stabilne działanie aplikacji.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Biblioteka oferująca wszechstronne funkcje do tworzenia, edytowania i konwertowania plików PDF w aplikacjach .NET.
+
+**Czy mogę aktualizować adnotacje, nie modyfikując wyglądu oryginalnego dokumentu?**  
+Tak, możesz selektywnie modyfikować właściwości adnotacji bez zmiany ogólnego wyglądu dokumentu.
+
+**Jakie typy adnotacji można aktualizować za pomocą Aspose.PDF?**  
+Różnymi typami adnotacji, takimi jak FreeTextAnnotation i HighlightAnnotation, można manipulować programowo.
+
+**Czy można używać Aspose.PDF w wieloplatformowej aplikacji .NET?**  
+Oczywiście! Aspose.PDF obsługuje .NET Core, co pozwala na korzystanie z niego w różnych systemach operacyjnych, w tym Windows, macOS i Linux.
+
+**Jak radzić sobie z błędami podczas aktualizacji adnotacji w pliku Aspose.PDF?**  
+Wdrażaj obsługę błędów, wychwytując wyjątki podczas aktualizacji adnotacji, aby zapewnić stabilne działanie aplikacji.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

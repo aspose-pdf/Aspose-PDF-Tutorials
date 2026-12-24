@@ -124,16 +124,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak bir PDF belgesinin EPUB formatın
 Denemeye hazır mısınız? Çözümü bugün uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'in birincil işlevi nedir?**
-   - Geliştiricilerin .NET uygulamalarında PDF belgeleri oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanır.
-2. **Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya test amaçlı geçici bir lisans alabilirsiniz.
-3. **PDF'leri EPUB'a dönüştürürken sık karşılaşılan hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve gerektiğinde eksik lisans dosyaları yer alır.
-4. **Dönüştürme sürecini özelleştirmek mümkün mü?**
-   - Evet, kullanarak `EpubSaveOptions`, belgelerinizin nasıl dönüştürüleceğini özelleştirebilirsiniz.
-5. **Aspose.PDF büyük PDF'leri nasıl verimli bir şekilde işler?**
-   - Aspose.PDF, bellek yönetimi konusunda en iyi uygulamaları takip ederek ve kaynak kullanımını optimize ederek büyük dosyaların verimli bir şekilde işlenmesini sağlar.
+
+**Aspose.PDF for .NET'in birincil işlevi nedir?**  
+Geliştiricilerin .NET uygulamalarında PDF belgeleri oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanır.
+
+**Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya test amaçlı geçici bir lisans alabilirsiniz.
+
+**PDF'leri EPUB'a dönüştürürken sık karşılaşılan hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve gerektiğinde eksik lisans dosyaları yer alır.
+
+**Dönüştürme sürecini özelleştirmek mümkün mü?**  
+Evet, kullanarak `EpubSaveOptions`, belgelerinizin nasıl dönüştürüleceğini özelleştirebilirsiniz.
+
+**Aspose.PDF büyük PDF'leri nasıl verimli bir şekilde işler?**  
+Aspose.PDF, bellek yönetimi konusunda en iyi uygulamaları takip ederek ve kaynak kullanımını optimize ederek büyük dosyaların verimli bir şekilde işlenmesini sağlar.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

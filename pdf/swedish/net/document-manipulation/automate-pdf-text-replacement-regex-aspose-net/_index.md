@@ -148,16 +148,21 @@ Grattis! Du har lärt dig hur du automatiserar textersättning i PDF-dokument me
 Redo att ta dina PDF-hanteringsfärdigheter till nästa nivå? Försök att tillämpa det du lärt dig idag!
 
 ## FAQ-sektion
-1. **Vad är ett reguljärt uttryck, och varför används det i PDF-textersättning?**
-   - Reguljära uttryck (regex) är mönster som används för att matcha teckenkombinationer i strängar. De möjliggör flexibla och kraftfulla textsökningar i dokument.
-2. **Kan jag ersätta text på alla sidor i dokumentet?**
-   - Ja, genom att iterera igenom `pdfDocument.Pages` och applicera din absorberare på varje sida.
-3. **Hur hanterar jag PDF-filer med flera teckensnitt eller stilar?**
-   - Anpassa textinställningarna för varje fragment efter behov med hjälp av `TextState`.
-4. **Vad händer om mitt regex-mönster inte matchar någonting i dokumentet?**
-   - Se till att ditt mönster är korrekt definierat och matchar den avsedda texten. Felsökningsverktyg kan hjälpa till att visualisera var matchningar förekommer.
-5. **Finns det begränsningar för att ersätta text med Aspose.PDF för .NET?**
-   - Även om de är kraftfulla kan vissa scenarier (som komplexa layouter) kräva ytterligare hantering eller justeringar.
+
+**Vad är ett reguljärt uttryck, och varför används det i PDF-textersättning?**  
+Reguljära uttryck (regex) är mönster som används för att matcha teckenkombinationer i strängar. De möjliggör flexibla och kraftfulla textsökningar i dokument.
+
+**Kan jag ersätta text på alla sidor i dokumentet?**  
+Ja, genom att iterera igenom `pdfDocument.Pages` och applicera din absorberare på varje sida.
+
+**Hur hanterar jag PDF-filer med flera teckensnitt eller stilar?**  
+Anpassa textinställningarna för varje fragment efter behov med hjälp av `TextState`.
+
+**Vad händer om mitt regex-mönster inte matchar någonting i dokumentet?**  
+Se till att ditt mönster är korrekt definierat och matchar den avsedda texten. Felsökningsverktyg kan hjälpa till att visualisera var matchningar förekommer.
+
+**Finns det begränsningar för att ersätta text med Aspose.PDF för .NET?**  
+Även om de är kraftfulla kan vissa scenarier (som komplexa layouter) kräva ytterligare hantering eller justeringar.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

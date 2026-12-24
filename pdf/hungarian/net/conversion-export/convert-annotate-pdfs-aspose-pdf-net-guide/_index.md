@@ -178,5 +178,6 @@ Megtanultad, hogyan konvertálhatsz PDF fájlokat képekké, és hogyan emelhets
 A következő lépések magukban foglalhatják az Aspose.PDF által biztosított további funkciók felfedezését, például a PDF-tartalom szerkesztését vagy több dokumentum egyesítését.
 
 ## GYIK szekció
-1. **Átalakíthatom egy PDF összes oldalát képpé?**
-   Igen, ismételje meg az egyes oldalakat, és alkalmazza az átalakítási folyamatot a képek kinyeréséhez minden oldalról.
+
+**Átalakíthatom egy PDF összes oldalát képpé?**  
+Igen, ismételje meg az egyes oldalakat, és alkalmazza az átalakítási folyamatot a képek kinyeréséhez minden oldalról.

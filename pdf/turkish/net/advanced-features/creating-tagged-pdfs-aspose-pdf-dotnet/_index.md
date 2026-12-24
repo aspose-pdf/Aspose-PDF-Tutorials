@@ -144,20 +144,20 @@ Bu teknikleri uygulamaya hazır mısınız? Bugünden itibaren projelerinizde de
 
 ## SSS Bölümü
 
-1. **Etiketli PDF nedir ve neden önemlidir?**
-   - Etiketli PDF'ler erişilebilirliği artıran yapısal bilgiler sağlar ve ekran okuyucular için içeriği daha gezilebilir hale getirir.
+**Etiketli PDF nedir ve neden önemlidir?**  
+Etiketli PDF'ler erişilebilirliği artıran yapısal bilgiler sağlar ve ekran okuyucular için içeriği daha gezilebilir hale getirir.
 
-2. **Etiketli PDF'imin erişilebilir olduğundan nasıl emin olabilirim?**
-   - WCAG yönergelerini izleyin ve Aspose.PDF'nin etiketleme özelliklerini kullanarak belgenizi mantıksal olarak yapılandırın.
+**Etiketli PDF'imin erişilebilir olduğundan nasıl emin olabilirim?**  
+WCAG yönergelerini izleyin ve Aspose.PDF'nin etiketleme özelliklerini kullanarak belgenizi mantıksal olarak yapılandırın.
 
-3. **PDF'deki dil özelliğini özelleştirebilir miyim?**
-   - Evet, ayarlayın `Language` Doğruluk için BCP 47 dil kodlarını kullanan mülk.
+**PDF'deki dil özelliğini özelleştirebilir miyim?**  
+Evet, ayarlayın `Language` Doğruluk için BCP 47 dil kodlarını kullanan mülk.
 
-4. **Etiketli içeriğim düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Tüm öğelerin belge hiyerarşisi içinde düzgün bir şekilde yuvalandığını ve yapılandırıldığını doğrulayın.
+**Etiketli içeriğim düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Tüm öğelerin belge hiyerarşisi içinde düzgün bir şekilde yuvalandığını ve yapılandırıldığını doğrulayın.
 
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, Aspose sorularınıza yardımcı olmak için kapsamlı dokümantasyon ve destekleyici bir forum topluluğu sunuyor.
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, Aspose sorularınıza yardımcı olmak için kapsamlı dokümantasyon ve destekleyici bir forum topluluğu sunuyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

@@ -156,20 +156,20 @@ Siap untuk melangkah ke tahap berikutnya? Terapkan solusi ini dalam proyek Anda 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF jika proyek saya menggunakan .NET Core?**  
-   Gunakan .NET CLI dengan `dotnet add package Aspose.PDF`.
+**Bagaimana cara menginstal Aspose.PDF jika proyek saya menggunakan .NET Core?**  
+Gunakan .NET CLI dengan `dotnet add package Aspose.PDF`.
 
-2. **Bisakah saya mengubah beberapa penanda sekaligus?**  
-   Ya, gunakan loop untuk mengulang dan memodifikasi setiap penanda sesuai kebutuhan.
+**Bisakah saya mengubah beberapa penanda sekaligus?**  
+Ya, gunakan loop untuk mengulang dan memodifikasi setiap penanda sesuai kebutuhan.
 
-3. **Apa yang harus saya lakukan jika judul penanda buku tidak ada?**  
-   Pastikan masukan Anda cocok dengan judul yang ada atau tangani pengecualian dengan tepat dalam kode Anda.
+**Apa yang harus saya lakukan jika judul penanda buku tidak ada?**  
+Pastikan masukan Anda cocok dengan judul yang ada atau tangani pengecualian dengan tepat dalam kode Anda.
 
-4. **Apakah Aspose.PDF untuk .NET kompatibel dengan semua versi .NET Framework?**  
-   Mendukung berbagai kerangka kerja .NET; periksa detail kompatibilitas di [Situs resmi Aspose](https://reference.aspose.com/pdf/net/).
+**Apakah Aspose.PDF untuk .NET kompatibel dengan semua versi .NET Framework?**  
+Mendukung berbagai kerangka kerja .NET; periksa detail kompatibilitas di [Situs resmi Aspose](https://reference.aspose.com/pdf/net/).
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses berkas PDF berukuran besar?**  
-   Pertimbangkan operasi batch dan praktik manajemen memori yang tepat seperti yang diuraikan di atas.
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses berkas PDF berukuran besar?**  
+Pertimbangkan operasi batch dan praktik manajemen memori yang tepat seperti yang diuraikan di atas.
 
 ## Sumber daya
 

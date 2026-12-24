@@ -104,20 +104,21 @@ Memperbarui tautan PDF dengan Aspose.PDF untuk .NET menyederhanakan pengelolaan 
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur lain yang ditawarkan oleh Aspose.PDF, seperti menambahkan anotasi atau memanipulasi konten PDF secara terprogram.
 
 ## Bagian FAQ
-1. **Apa cara terbaik untuk menangani beberapa tautan dalam satu dokumen?**
-   - Ulangi semua anotasi pada setiap halaman menggunakan loop untuk mengakses dan memodifikasi beberapa tautan secara efisien.
 
-2. **Bisakah saya memperbarui hyperlink eksternal juga?**
-   - Ya, Aspose.PDF mendukung pembaruan hyperlink internal dan eksternal dalam dokumen Anda.
+**Apa cara terbaik untuk menangani beberapa tautan dalam satu dokumen?**  
+Ulangi semua anotasi pada setiap halaman menggunakan loop untuk mengakses dan memodifikasi beberapa tautan secara efisien.
 
-3. **Bagaimana cara memecahkan masalah pembaruan tautan yang tidak berfungsi?**
-   - Pastikan struktur dokumen diakses dengan benar dan nomor halaman akurat dalam logika kode Anda.
+**Bisakah saya memperbarui hyperlink eksternal juga?**  
+Ya, Aspose.PDF mendukung pembaruan hyperlink internal dan eksternal dalam dokumen Anda.
 
-4. **Bagaimana jika PDF saya berisi anotasi bersarang?**
-   - Navigasi dengan hati-hati melalui lapisan anotasi menggunakan metode Aspose.PDF untuk mencapai objek tautan yang diinginkan.
+**Bagaimana cara memecahkan masalah pembaruan tautan yang tidak berfungsi?**  
+Pastikan struktur dokumen diakses dengan benar dan nomor halaman akurat dalam logika kode Anda.
 
-5. **Dapatkah saya menggunakan pustaka ini dengan aplikasi ASP.NET?**
-   - Tentu saja! Aspose.PDF untuk .NET kompatibel dengan berbagai lingkungan .NET, termasuk proyek ASP.NET.
+**Bagaimana jika PDF saya berisi anotasi bersarang?**  
+Navigasi dengan hati-hati melalui lapisan anotasi menggunakan metode Aspose.PDF untuk mencapai objek tautan yang diinginkan.
+
+**Dapatkah saya menggunakan pustaka ini dengan aplikasi ASP.NET?**  
+Tentu saja! Aspose.PDF untuk .NET kompatibel dengan berbagai lingkungan .NET, termasuk proyek ASP.NET.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

@@ -129,16 +129,21 @@ hebt geleerd hoe u paginanummers aan PDF-documenten kunt toevoegen met Aspose.PD
 **Volgende stappen**Ontdek de extra functies van Aspose.PDF, zoals tekst extractie of PDF conversie, om uw mogelijkheden voor documentverwerking uit te breiden.
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen voorgrond- en achtergrondstempels?**
-   - Voorgrondstempels worden bovenop de inhoud geplaatst, terwijl achtergrondstempels erachter worden geplaatst.
-2. **Kan ik het lettertype van de paginanummers wijzigen?**
-   - Ja, gebruik `FontRepository` om verschillende lettertypen en stijlen te selecteren.
-3. **Hoe kan ik grote PDF-bestanden efficiënt verwerken?**
-   - Maak gebruik van de geheugenbeheerfuncties van Aspose.PDF en optimaliseer uw code voor betere prestaties.
-4. **Wat moet ik doen als het pad naar mijn documentmap onjuist is?**
-   - Controleer de paden die zijn opgegeven in `dataDir` En `outputDir`.
-5. **Kan ik het paginanummerformaat verder aanpassen?**
-   - Ja, wijzig de tekenreeksopmaak binnen `setFormat()` aanpassen aan uw voorkeuren.
+
+**Wat is het verschil tussen voorgrond- en achtergrondstempels?**  
+Voorgrondstempels worden bovenop de inhoud geplaatst, terwijl achtergrondstempels erachter worden geplaatst.
+
+**Kan ik het lettertype van de paginanummers wijzigen?**  
+Ja, gebruik `FontRepository` om verschillende lettertypen en stijlen te selecteren.
+
+**Hoe kan ik grote PDF-bestanden efficiënt verwerken?**  
+Maak gebruik van de geheugenbeheerfuncties van Aspose.PDF en optimaliseer uw code voor betere prestaties.
+
+**Wat moet ik doen als het pad naar mijn documentmap onjuist is?**  
+Controleer de paden die zijn opgegeven in `dataDir` En `outputDir`.
+
+**Kan ik het paginanummerformaat verder aanpassen?**  
+Ja, wijzig de tekenreeksopmaak binnen `setFormat()` aanpassen aan uw voorkeuren.
 
 ## Bronnen
 - [Aspose.PDF Java-documentatie](https://reference.aspose.com/pdf/java/)

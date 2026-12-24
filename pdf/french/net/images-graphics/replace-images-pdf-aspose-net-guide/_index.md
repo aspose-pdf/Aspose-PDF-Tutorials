@@ -120,16 +120,21 @@ Vous savez maintenant comment remplacer des images dans un PDF avec Aspose.PDF p
 Prêt à passer au niveau supérieur ? Essayez d'appliquer ces techniques à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque complète permettant de créer et de manipuler des fichiers PDF par programmation.
-2. **Puis-je remplacer des images sur n’importe quelle page de mon PDF ?**
-   - Oui, vous pouvez remplacer des images sur n'importe quelle page spécifiée en utilisant l'index correct.
-3. **Comment gérer plusieurs remplacements d’images dans un même document ?**
-   - Parcourez les ressources de chaque page et appliquez les remplacements si nécessaire.
-4. **Que se passe-t-il si l’image de remplacement est plus grande que l’original ?**
-   - La bibliothèque gère la mise à l'échelle, mais vous devrez peut-être ajuster les paramètres de mise en page pour obtenir des résultats optimaux.
-5. **Existe-t-il des limitations concernant les formats d’image que je peux utiliser avec Aspose.PDF ?**
-   - Les formats pris en charge incluent JPEG, PNG, BMP et GIF, entre autres.
+
+**À quoi sert Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque complète permettant de créer et de manipuler des fichiers PDF par programmation.
+
+**Puis-je remplacer des images sur n’importe quelle page de mon PDF ?**  
+Oui, vous pouvez remplacer des images sur n'importe quelle page spécifiée en utilisant l'index correct.
+
+**Comment gérer plusieurs remplacements d’images dans un même document ?**  
+Parcourez les ressources de chaque page et appliquez les remplacements si nécessaire.
+
+**Que se passe-t-il si l’image de remplacement est plus grande que l’original ?**  
+La bibliothèque gère la mise à l'échelle, mais vous devrez peut-être ajuster les paramètres de mise en page pour obtenir des résultats optimaux.
+
+**Existe-t-il des limitations concernant les formats d’image que je peux utiliser avec Aspose.PDF ?**  
+Les formats pris en charge incluent JPEG, PNG, BMP et GIF, entre autres.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

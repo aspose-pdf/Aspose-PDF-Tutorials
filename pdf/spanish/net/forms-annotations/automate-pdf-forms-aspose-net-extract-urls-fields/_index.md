@@ -126,20 +126,20 @@ En este tutorial, aprendió a usar Aspose.PDF para .NET para automatizar la extr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los archivos PDF cifrados?**
-   - Descifrar usando `Document.Decrypt("password")` antes de procesar los campos.
+**¿Cómo manejo los archivos PDF cifrados?**  
+Descifrar usando `Document.Decrypt("password")` antes de procesar los campos.
 
-2. **¿Puedo extraer imágenes de un formulario PDF?**
-   - Sí, usar `XImageCollection` dentro del modelo de objetos del documento para acceder a las imágenes.
+**¿Puedo extraer imágenes de un formulario PDF?**  
+Sí, usar `XImageCollection` dentro del modelo de objetos del documento para acceder a las imágenes.
 
-3. **¿Qué pasa si el nombre del campo es incorrecto?**
-   - Asegúrese de utilizar las mayúsculas y minúsculas y la ortografía correctas tal como se define en su PDF.
+**¿Qué pasa si el nombre del campo es incorrecto?**  
+Asegúrese de utilizar las mayúsculas y minúsculas y la ortografía correctas tal como se define en su PDF.
 
-4. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Procese las páginas individualmente o extraiga sólo las secciones necesarias cuando sea posible.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Procese las páginas individualmente o extraiga sólo las secciones necesarias cuando sea posible.
 
-5. **¿Puedo utilizar Aspose.PDF para otros lenguajes de programación?**
-   - ¡Sí, Aspose ofrece bibliotecas para Java, C++ y más!
+**¿Puedo utilizar Aspose.PDF para otros lenguajes de programación?**  
+¡Sí, Aspose ofrece bibliotecas para Java, C++ y más!
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

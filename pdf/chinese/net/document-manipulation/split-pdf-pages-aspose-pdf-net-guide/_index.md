@@ -95,16 +95,21 @@ pdfEditor.SplitToEnd(dataDir + "MultiplePages.pdf", 3, dataDir + "SplitPagesToEn
 本指南将指导您使用 Aspose.PDF for .NET 高效拆分 PDF 页面。此功能增强了文档管理功能，并提高了内容交付的灵活性。下一步，您可以考虑探索 Aspose.PDF 的更多高级功能，或将其与其他系统（如数据库或 Web 应用程序）集成。
 
 ## 常见问题解答部分
-1. **使用 Aspose.PDF for .NET 的最低要求是什么？**
-   - 需要在您的项目中安装兼容的.NET 环境和 Aspose.PDF 库。
-2. **如何获得生产使用许可证？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 购买许可证。
-3. **Aspose.PDF 可以从任何起点拆分 PDF 吗？**
-   - 是的， `SplitToEnd` 方法允许您指定任何起始页。
-4. **分割后输出文件为空，该怎么办？**
-   - 确保输入路径正确并且有足够的磁盘空间。
-5. **Aspose.PDF for .NET 对 PDF 大小有限制吗？**
-   - 尽管没有明确的大小限制，但较大的文档可能需要更多的内存和处理能力。
+
+**使用 Aspose.PDF for .NET 的最低要求是什么？**  
+需要在您的项目中安装兼容的.NET 环境和 Aspose.PDF 库。
+
+**如何获得生产使用许可证？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 购买许可证。
+
+**Aspose.PDF 可以从任何起点拆分 PDF 吗？**  
+是的， `SplitToEnd` 方法允许您指定任何起始页。
+
+**分割后输出文件为空，该怎么办？**  
+确保输入路径正确并且有足够的磁盘空间。
+
+**Aspose.PDF for .NET 对 PDF 大小有限制吗？**  
+尽管没有明确的大小限制，但较大的文档可能需要更多的内存和处理能力。
 
 ## 资源
 - **文档**： [Aspose.PDF for .NET 文档](https://reference.aspose.com/pdf/net/)

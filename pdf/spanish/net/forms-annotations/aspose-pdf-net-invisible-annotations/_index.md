@@ -146,20 +146,20 @@ Ya aprendió a agregar anotaciones invisibles a archivos PDF con Aspose.PDF para
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una anotación invisible?**
-   - Una anotación invisible le permite incrustar información dentro de un PDF que no es visible al ver el documento, pero que se puede utilizar mediante programación o durante operaciones específicas como la impresión.
+**¿Qué es una anotación invisible?**  
+Una anotación invisible le permite incrustar información dentro de un PDF que no es visible al ver el documento, pero que se puede utilizar mediante programación o durante operaciones específicas como la impresión.
 
-2. **¿Puedo cambiar el tamaño de fuente de una anotación invisible?**
-   - Sí, ajústalo a través de la `DefaultAppearance` parámetro al crear el objeto de anotación.
+**¿Puedo cambiar el tamaño de fuente de una anotación invisible?**  
+Sí, ajústalo a través de la `DefaultAppearance` parámetro al crear el objeto de anotación.
 
-3. **¿Cómo puedo asegurarme de que mis anotaciones solo se impriman y no se vean en la pantalla?**
-   - Utilice el `AnnotationFlags.NoView | AnnotationFlags.Print` Combinación en la configuración de sus banderas de anotación.
+**¿Cómo puedo asegurarme de que mis anotaciones solo se impriman y no se vean en la pantalla?**  
+Utilice el `AnnotationFlags.NoView | AnnotationFlags.Print` Combinación en la configuración de sus banderas de anotación.
 
-4. **¿Aspose.PDF es de uso gratuito para proyectos comerciales?**
-   - Hay una prueba gratuita disponible, pero se requiere la compra de una licencia para un uso comercial completo sin limitaciones.
+**¿Aspose.PDF es de uso gratuito para proyectos comerciales?**  
+Hay una prueba gratuita disponible, pero se requiere la compra de una licencia para un uso comercial completo sin limitaciones.
 
-5. **¿Qué debo hacer si mis anotaciones no se guardan correctamente?**
-   - Asegúrese de estar utilizando la última versión de Aspose.PDF y verifique que las rutas de sus documentos estén configuradas correctamente antes de guardarlos.
+**¿Qué debo hacer si mis anotaciones no se guardan correctamente?**  
+Asegúrese de estar utilizando la última versión de Aspose.PDF y verifique que las rutas de sus documentos estén configuradas correctamente antes de guardarlos.
 
 ## Recursos
 

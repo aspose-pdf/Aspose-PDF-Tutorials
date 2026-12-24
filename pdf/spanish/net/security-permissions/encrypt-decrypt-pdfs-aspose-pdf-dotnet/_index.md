@@ -140,20 +140,20 @@ Siguiendo esta guía, ha aprendido a cifrar y descifrar documentos PDF de forma 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre las contraseñas de usuario y de propietario?**
-   - La contraseña del usuario restringe el acceso al documento, mientras que la contraseña del propietario controla permisos como la edición o la impresión.
+**¿Cuál es la diferencia entre las contraseñas de usuario y de propietario?**  
+La contraseña del usuario restringe el acceso al documento, mientras que la contraseña del propietario controla permisos como la edición o la impresión.
 
-2. **¿Puedo cifrar archivos PDF con otros algoritmos además de RC4x128?**
-   - Sí, Aspose.PDF admite varios algoritmos de cifrado, incluido AESx256.
+**¿Puedo cifrar archivos PDF con otros algoritmos además de RC4x128?**  
+Sí, Aspose.PDF admite varios algoritmos de cifrado, incluido AESx256.
 
-3. **¿Cómo administro las licencias de Aspose.PDF en una organización grande?**
-   - Compre licencias al por mayor y distribúyalas entre sus equipos de desarrollo según sea necesario.
+**¿Cómo administro las licencias de Aspose.PDF en una organización grande?**  
+Compre licencias al por mayor y distribúyalas entre sus equipos de desarrollo según sea necesario.
 
-4. **¿Es posible cifrar sólo páginas específicas de un PDF?**
-   - Aspose.PDF actualmente admite el cifrado de documentos completos; sin embargo, puede dividir los documentos en archivos separados antes de aplicar el cifrado si es necesario.
+**¿Es posible cifrar sólo páginas específicas de un PDF?**  
+Aspose.PDF actualmente admite el cifrado de documentos completos; sin embargo, puede dividir los documentos en archivos separados antes de aplicar el cifrado si es necesario.
 
-5. **¿Qué debo hacer si el documento no se puede descifrar con la contraseña de propietario correcta?**
-   - Asegúrese de que no haya errores tipográficos en su contraseña y verifique si hay posibles problemas de corrupción en el archivo PDF.
+**¿Qué debo hacer si el documento no se puede descifrar con la contraseña de propietario correcta?**  
+Asegúrese de que no haya errores tipográficos en su contraseña y verifique si hay posibles problemas de corrupción en el archivo PDF.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

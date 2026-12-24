@@ -92,16 +92,22 @@ Al trabajar con Aspose.PDF, tenga en cuenta el rendimiento:
 ## Conclusión
 Recortar los espacios en blanco alrededor de las páginas de documentos PDF con Aspose.PDF para Java mejora la presentación del documento. Esta guía le ayudará a configurar e implementar esta función sin problemas. Para una exploración más profunda, considere experimentar con otras funciones de la biblioteca Aspose.PDF o integrarla en flujos de trabajo más amplios que impliquen el procesamiento de documentos.
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para Java?**
-   - Una biblioteca completa para administrar archivos PDF en aplicaciones Java, que ofrece funcionalidades como creación, manipulación y conversión.
-2. **¿Cómo manejo archivos PDF grandes con Aspose.PDF?**
-   - Utilice técnicas que hagan un uso eficiente de la memoria y considere procesar los documentos en fragmentos si es necesario.
-3. **¿Puedo recortar el espacio en blanco de todas las páginas a la vez?**
-   - Sí, iterar a través de la `document.getPages()` colección para aplicar lógica de recorte en varias páginas.
-4. **¿Existen alguna limitación con las pruebas gratuitas de Aspose.PDF?**
-   - Las pruebas gratuitas suelen tener un límite de tiempo y pueden incluir una marca de agua en los documentos.
-5. **¿Cómo compro una licencia para uso a largo plazo?**
-   - Visita el [Compra de Aspose](https://purchase.aspose.com/buy) Página para explorar opciones de licencia adaptadas a sus necesidades.
+
+**¿Qué es Aspose.PDF para Java?**  
+Una biblioteca completa para administrar archivos PDF en aplicaciones Java, que ofrece funcionalidades como creación, manipulación y conversión.
+
+**¿Cómo manejo archivos PDF grandes con Aspose.PDF?**  
+Utilice técnicas que hagan un uso eficiente de la memoria y considere procesar los documentos en fragmentos si es necesario.
+
+**¿Puedo recortar el espacio en blanco de todas las páginas a la vez?**  
+Sí, iterar a través de la `document.getPages()` colección para aplicar lógica de recorte en varias páginas.
+
+**¿Existen alguna limitación con las pruebas gratuitas de Aspose.PDF?**  
+Las pruebas gratuitas suelen tener un límite de tiempo y pueden incluir una marca de agua en los documentos.
+
+**¿Cómo compro una licencia para uso a largo plazo?**  
+Visita el [Compra de Aspose](https://purchase.aspose.com/buy) Página para explorar opciones de licencia adaptadas a sus necesidades.
+
 ## Recursos
 - **Documentación**:Guías completas disponibles en [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **Descargar**:Acceda a los últimos lanzamientos a través de [Descargas de Aspose](https://releases.aspose.com/pdf/java/)

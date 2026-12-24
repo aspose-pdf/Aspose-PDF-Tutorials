@@ -145,20 +145,20 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren und zu s
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF .NET?**
-   - Eine umfassende Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente mit C# oder VB.NET zu erstellen, zu ändern, zu konvertieren und zu drucken.
+**Was ist Aspose.PDF .NET?**  
+Eine umfassende Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente mit C# oder VB.NET zu erstellen, zu ändern, zu konvertieren und zu drucken.
 
-2. **Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**
-   - Verwenden Sie speichereffiziente Techniken wie die Verarbeitung in Blöcken und die Nutzung asynchroner Methoden.
+**Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**  
+Verwenden Sie speichereffiziente Techniken wie die Verarbeitung in Blöcken und die Nutzung asynchroner Methoden.
 
-3. **Kann ich Aspose.PDF ohne Lizenz für kommerzielle Zwecke verwenden?**
-   - Eine kostenlose Testversion ist verfügbar, für die kommerzielle Nutzung müssen Sie jedoch eine temporäre Lizenz erwerben oder erwerben.
+**Kann ich Aspose.PDF ohne Lizenz für kommerzielle Zwecke verwenden?**  
+Eine kostenlose Testversion ist verfügbar, für die kommerzielle Nutzung müssen Sie jedoch eine temporäre Lizenz erwerben oder erwerben.
 
-4. **Ist es möglich, beim Verketten von PDFs mehrere leere Seiten einzufügen?**
-   - Ja, geben Sie den Pfad zu einem mehrseitigen leeren Dokument an oder rufen Sie die `Concatenate` Methode nacheinander mit verschiedenen leeren Dateien.
+**Ist es möglich, beim Verketten von PDFs mehrere leere Seiten einzufügen?**  
+Ja, geben Sie den Pfad zu einem mehrseitigen leeren Dokument an oder rufen Sie die `Concatenate` Methode nacheinander mit verschiedenen leeren Dateien.
 
-5. **Was sind einige Alternativen zu Aspose.PDF für .NET?**
-   - Bibliotheken wie iTextSharp und PdfSharp bieten ähnliche Funktionen, können sich jedoch in den Merkmalen und Lizenzbedingungen unterscheiden.
+**Was sind einige Alternativen zu Aspose.PDF für .NET?**  
+Bibliotheken wie iTextSharp und PdfSharp bieten ähnliche Funktionen, können sich jedoch in den Merkmalen und Lizenzbedingungen unterscheiden.
 
 ## Ressourcen
 

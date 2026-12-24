@@ -134,16 +134,21 @@ Gratulálunk! Megtanultad, hogyan fűzhetsz össze PDF fájlokat az Aspose.PDF f
 Készen áll a mélyebb elmélyülésre? Vezesse be ezt a megoldást projektjeibe, és egyszerűsítse PDF-kezelési folyamatait még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for Java fájlt?**
-   - Ez egy hatékony könyvtár PDF fájlok programozott létrehozásához, szerkesztéséhez és kezeléséhez Java használatával.
-2. **Hogyan kezdhetem el az Aspose.PDF for Java használatát?**
-   - Kezd azzal, hogy a fentiek szerint integrálod a könyvtárat a projektedbe Maven vagy Gradle használatával.
-3. **Vannak-e költségek az Aspose.PDF használatának?**
-   - Ingyenes próbaverzió érhető el, de hosszú távú használathoz licencet kell vásárolni.
-4. **Egyesíthetek egyszerre kettőnél több PDF fájlt?**
-   - Igen, iteratívan, egymás után több dokumentumot is hozzáadhat egy céldokumentumhoz.
-5. **Milyen rendszerkövetelmények vannak az Aspose.PDF Java használatához?**
-   - Szükséges egy JDK és egy Java fejlesztéshez beállított környezet.
+
+**Mire használják az Aspose.PDF for Java fájlt?**  
+Ez egy hatékony könyvtár PDF fájlok programozott létrehozásához, szerkesztéséhez és kezeléséhez Java használatával.
+
+**Hogyan kezdhetem el az Aspose.PDF for Java használatát?**  
+Kezd azzal, hogy a fentiek szerint integrálod a könyvtárat a projektedbe Maven vagy Gradle használatával.
+
+**Vannak-e költségek az Aspose.PDF használatának?**  
+Ingyenes próbaverzió érhető el, de hosszú távú használathoz licencet kell vásárolni.
+
+**Egyesíthetek egyszerre kettőnél több PDF fájlt?**  
+Igen, iteratívan, egymás után több dokumentumot is hozzáadhat egy céldokumentumhoz.
+
+**Milyen rendszerkövetelmények vannak az Aspose.PDF Java használatához?**  
+Szükséges egy JDK és egy Java fejlesztéshez beállított környezet.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

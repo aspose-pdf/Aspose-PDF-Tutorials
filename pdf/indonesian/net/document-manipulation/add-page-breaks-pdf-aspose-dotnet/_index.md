@@ -173,16 +173,21 @@ Anda kini telah mempelajari cara menambahkan pemisah halaman dalam PDF menggunak
 Untuk penjelajahan lebih jauh, pertimbangkan untuk menyelami lebih dalam berbagai fitur yang ditawarkan oleh Aspose.PDF, seperti ekstraksi teks, pengisian formulir, dan konversi dokumen.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Anda dapat menginstalnya melalui NuGet Package Manager atau menggunakan perintah CLI yang disediakan di atas.
-2. **Bisakah saya menambahkan beberapa jeda halaman sekaligus?**
-   - Ya, Anda dapat menentukan array `PdfFileEditor.PageBreak` objek untuk menyisipkan beberapa jeda halaman sekaligus.
-3. **Bagaimana jika posisi yang ditentukan untuk hentian halaman tidak valid?**
-   - Jika posisinya melebihi panjang dokumen, Aspose.PDF akan menanganinya dengan baik tanpa menimbulkan kesalahan; namun, praktik terbaiknya adalah memvalidasi posisi secara terprogram.
-4. **Apakah ada lisensi yang diperlukan untuk menggunakan Aspose.PDF .NET?**
-   - Meskipun Anda dapat menggunakannya dengan uji coba gratis, fitur tertentu mungkin memerlukan pembelian atau memperoleh lisensi sementara untuk fungsionalitas penuh.
-5. **Bagaimana cara menangani berkas PDF besar saat menambahkan jeda halaman?**
-   - Untuk dokumen besar, pastikan manajemen memori yang efisien dengan memanfaatkan aliran dan pemrosesan dalam potongan jika diperlukan.
+
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Anda dapat menginstalnya melalui NuGet Package Manager atau menggunakan perintah CLI yang disediakan di atas.
+
+**Bisakah saya menambahkan beberapa jeda halaman sekaligus?**  
+Ya, Anda dapat menentukan array `PdfFileEditor.PageBreak` objek untuk menyisipkan beberapa jeda halaman sekaligus.
+
+**Bagaimana jika posisi yang ditentukan untuk hentian halaman tidak valid?**  
+Jika posisinya melebihi panjang dokumen, Aspose.PDF akan menanganinya dengan baik tanpa menimbulkan kesalahan; namun, praktik terbaiknya adalah memvalidasi posisi secara terprogram.
+
+**Apakah ada lisensi yang diperlukan untuk menggunakan Aspose.PDF .NET?**  
+Meskipun Anda dapat menggunakannya dengan uji coba gratis, fitur tertentu mungkin memerlukan pembelian atau memperoleh lisensi sementara untuk fungsionalitas penuh.
+
+**Bagaimana cara menangani berkas PDF besar saat menambahkan jeda halaman?**  
+Untuk dokumen besar, pastikan manajemen memori yang efisien dengan memanfaatkan aliran dan pemrosesan dalam potongan jika diperlukan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

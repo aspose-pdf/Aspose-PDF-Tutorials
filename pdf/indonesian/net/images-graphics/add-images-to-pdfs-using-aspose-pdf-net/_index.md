@@ -146,16 +146,20 @@ Siap untuk mulai menerapkan solusi ini? Pelajari lebih lanjut [Dokumentasi Aspos
 
 ## Bagian FAQ
 
-1. **Bisakah saya menambahkan gambar ke beberapa halaman secara bersamaan?**
-   - Ya, ulangi setiap halaman dan panggil `AddImage` sesuai kebutuhan.
-2. **Format gambar apa yang didukung oleh Aspose.PDF?**
-   - Mendukung berbagai format termasuk JPEG, PNG, BMP, dll.
-3. **Bagaimana cara menangani kesalahan selama proses berlangsung?**
-   - Terapkan blok try-catch untuk mengelola pengecualian secara efektif.
-4. **Apakah ada batasan ukuran gambar atau panjang dokumen?**
-   - Kinerja dapat bervariasi berdasarkan sumber daya sistem; selalu optimalkan gambar untuk hasil terbaik.
-5. **Bisakah Aspose.PDF digunakan dalam aplikasi web?**
-   - Tentu saja, ini kompatibel dengan ASP.NET dan dapat diintegrasikan ke dalam proyek web.
+**Bisakah saya menambahkan gambar ke beberapa halaman secara bersamaan?**  
+Ya, ulangi setiap halaman dan panggil `AddImage` sesuai kebutuhan.
+
+**Format gambar apa yang didukung oleh Aspose.PDF?**  
+Mendukung berbagai format termasuk JPEG, PNG, BMP, dll.
+
+**Bagaimana cara menangani kesalahan selama proses berlangsung?**  
+Terapkan blok try-catch untuk mengelola pengecualian secara efektif.
+
+**Apakah ada batasan ukuran gambar atau panjang dokumen?**  
+Kinerja dapat bervariasi berdasarkan sumber daya sistem; selalu optimalkan gambar untuk hasil terbaik.
+
+**Bisakah Aspose.PDF digunakan dalam aplikasi web?**  
+Tentu saja, ini kompatibel dengan ASP.NET dan dapat diintegrasikan ke dalam proyek web.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

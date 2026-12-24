@@ -128,16 +128,21 @@ Agora você já domina a adição de marcadores secundários aos seus PDFs usand
 Pronto para aprimorar seus PDFs? Experimente implementar essas mudanças no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como posso garantir que os favoritos estejam visíveis em todos os dispositivos?**
-   - Garanta a compatibilidade testando em vários leitores de PDF, pois alguns podem lidar com marcadores de forma diferente.
-2. **Posso gerar marcadores programaticamente a partir de títulos de documentos?**
-   - Sim, use os recursos de extração de texto do Aspose.PDF para identificar e criar marcadores com base em títulos.
-3. **Quais são os benefícios de usar marcadores infantis?**
-   - Eles fornecem um sistema de navegação estruturado que melhora a experiência do usuário agrupando conteúdo relacionado.
-4. **É possível adicionar imagens ou ícones aos favoritos no Aspose.PDF para .NET?**
-   - Embora a inserção direta de imagens no texto do marcador não seja suportada, dicas visuais podem ser implementadas por meio de estilo e design do documento.
-5. **Como lidar com atualizações em PDFs grandes sem perder os favoritos existentes?**
-   - Carregue o documento, aplique as alterações e salve-o novamente para preservar os favoritos, a menos que sejam explicitamente alterados.
+
+**Como posso garantir que os favoritos estejam visíveis em todos os dispositivos?**  
+Garanta a compatibilidade testando em vários leitores de PDF, pois alguns podem lidar com marcadores de forma diferente.
+
+**Posso gerar marcadores programaticamente a partir de títulos de documentos?**  
+Sim, use os recursos de extração de texto do Aspose.PDF para identificar e criar marcadores com base em títulos.
+
+**Quais são os benefícios de usar marcadores infantis?**  
+Eles fornecem um sistema de navegação estruturado que melhora a experiência do usuário agrupando conteúdo relacionado.
+
+**É possível adicionar imagens ou ícones aos favoritos no Aspose.PDF para .NET?**  
+Embora a inserção direta de imagens no texto do marcador não seja suportada, dicas visuais podem ser implementadas por meio de estilo e design do documento.
+
+**Como lidar com atualizações em PDFs grandes sem perder os favoritos existentes?**  
+Carregue o documento, aplique as alterações e salve-o novamente para preservar os favoritos, a menos que sejam explicitamente alterados.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

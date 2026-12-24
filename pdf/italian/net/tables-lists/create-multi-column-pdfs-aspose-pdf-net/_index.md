@@ -158,20 +158,21 @@ Creare PDF multicolonna con Aspose.PDF per .NET è semplice una volta compresi i
 Per esplorare ulteriormente le potenzialità di Aspose.PDF, valuta l'opportunità di approfondire funzionalità più avanzate come la crittografia PDF o le firme digitali. Prova a implementare questi concetti nel tuo prossimo progetto e scopri la differenza che fanno!
 
 ## Sezione FAQ
-1. **Posso usare Aspose.PDF gratuitamente?**
-   - Sì, puoi iniziare con una licenza temporanea a scopo di valutazione.
 
-2. **Come posso aggiungere immagini al mio PDF multicolonna?**
-   - Utilizzare il `Image` classe all'interno della tua `FloatingBox` o altre sezioni del documento.
+**Posso usare Aspose.PDF gratuitamente?**  
+Sì, puoi iniziare con una licenza temporanea a scopo di valutazione.
 
-3. **È possibile unire più PDF in uno?**
-   - Assolutamente sì! Aspose.PDF supporta la combinazione di più documenti con facilità.
+**Come posso aggiungere immagini al mio PDF multicolonna?**  
+Utilizzare il `Image` classe all'interno della tua `FloatingBox` o altre sezioni del documento.
 
-4. **Posso personalizzare gli stili dei caratteri nei blocchi di testo?**
-   - Sì, usa `TextState` proprietà per regolare caratteri, dimensioni e stili.
+**È possibile unire più PDF in uno?**  
+Assolutamente sì! Aspose.PDF supporta la combinazione di più documenti con facilità.
 
-5. **Cosa devo fare se il mio documento è troppo grande?**
-   - Ottimizza il tuo PDF comprimendo le immagini e riducendo al minimo le risorse incorporate.
+**Posso personalizzare gli stili dei caratteri nei blocchi di testo?**  
+Sì, usa `TextState` proprietà per regolare caratteri, dimensioni e stili.
+
+**Cosa devo fare se il mio documento è troppo grande?**  
+Ottimizza il tuo PDF comprimendo le immagini e riducendo al minimo le risorse incorporate.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

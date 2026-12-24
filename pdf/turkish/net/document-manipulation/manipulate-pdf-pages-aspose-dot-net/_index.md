@@ -159,20 +159,20 @@ Artık Aspose.PDF for .NET kullanarak PDF'leri düzenlemek için temel teknikler
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i ticari uygulamalarda kullanabilir miyim?**
-   - Evet, satın aldığınız lisansla ticari amaçlı kullanabilirsiniz.
+**Aspose.PDF for .NET'i ticari uygulamalarda kullanabilir miyim?**  
+Evet, satın aldığınız lisansla ticari amaçlı kullanabilirsiniz.
 
-2. **Aynı anda işleyebileceğim sayfa sayısının bir sınırı var mı?**
-   - Kütüphanenin kendisinde doğal bir sınır yoktur; kısıtlamalar sisteminizin belleğine ve işlem gücüne bağlıdır.
+**Aynı anda işleyebileceğim sayfa sayısının bir sınırı var mı?**  
+Kütüphanenin kendisinde doğal bir sınır yoktur; kısıtlamalar sisteminizin belleğine ve işlem gücüne bağlıdır.
 
-3. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Daha büyük belgeleri belleğe tamamen yüklemeden işlemek için Aspose.PDF'nin akış desteğini kullanın.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Daha büyük belgeleri belleğe tamamen yüklemeden işlemek için Aspose.PDF'nin akış desteğini kullanın.
 
-4. **PDF düzenlerken uygulamam çökerse ne yapmalıyım?**
-   - Kütüphanenin en son sürümünü kullandığınızdan emin olun ve sistem kaynaklarınızı kontrol edin. [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) Belirli sorunlar için.
+**PDF düzenlerken uygulamam çökerse ne yapmalıyım?**  
+Kütüphanenin en son sürümünü kullandığınızdan emin olun ve sistem kaynaklarınızı kontrol edin. [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) Belirli sorunlar için.
 
-5. **Aspose.PDF diğer .NET framework'leriyle veya VB.NET gibi dillerle entegre edilebilir mi?**
-   - Evet, farklı .NET sürümleriyle uyumludur ve benzer söz dizimi uyarlamaları aracılığıyla VB.NET ile kullanılabilir.
+**Aspose.PDF diğer .NET framework'leriyle veya VB.NET gibi dillerle entegre edilebilir mi?**  
+Evet, farklı .NET sürümleriyle uyumludur ve benzer söz dizimi uyarlamaları aracılığıyla VB.NET ile kullanılabilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

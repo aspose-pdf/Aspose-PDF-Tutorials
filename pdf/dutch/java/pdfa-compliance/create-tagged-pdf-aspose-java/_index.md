@@ -157,20 +157,21 @@ Je hebt nu geleerd hoe je een getagde PDF kunt maken met behulp van **Aspose.PDF
 Klaar om dieper te duiken? Bekijk onze bronnen hieronder!
 
 ## FAQ-sectie
-1. **Wat is een getagde PDF?**
-   Een getagde PDF gebruikt een logische structuur van tags voor betere toegankelijkheid en navigatie.
-   
-2. **Hoe zorg ik ervoor dat mijn document toegankelijk is?**
-   Gebruik tags effectief, stel taalkenmerken in en voeg alternatieve tekst voor afbeeldingen toe.
 
-3. **Kan Aspose.PDF grote documenten efficiënt verwerken?**
-   Ja, met de juiste technieken voor geheugenbeheer en resource-optimalisatie.
+**Wat is een getagde PDF?**  
+Een getagde PDF gebruikt een logische structuur van tags voor betere toegankelijkheid en navigatie.
 
-4. **Welke Java-versies zijn compatibel met Aspose.PDF?**
-   JDK 8 of hoger wordt aanbevolen.
+**Hoe zorg ik ervoor dat mijn document toegankelijk is?**  
+Gebruik tags effectief, stel taalkenmerken in en voeg alternatieve tekst voor afbeeldingen toe.
 
-5. **Waar kan ik meer voorbeelden en documentatie vinden?**
-   Bezoek de [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/).
+**Kan Aspose.PDF grote documenten efficiënt verwerken?**  
+Ja, met de juiste technieken voor geheugenbeheer en resource-optimalisatie.
+
+**Welke Java-versies zijn compatibel met Aspose.PDF?**  
+JDK 8 of hoger wordt aanbevolen.
+
+**Waar kan ik meer voorbeelden en documentatie vinden?**  
+Bezoek de [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/).
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/)

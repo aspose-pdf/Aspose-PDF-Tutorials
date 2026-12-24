@@ -139,16 +139,21 @@ Untuk lebih mengeksplorasi apa yang ditawarkan Aspose.PDF, pertimbangkan untuk b
 Kami menganjurkan Anda untuk mencoba solusi yang dibahas hari ini dalam proyek Anda dan melihat bagaimana solusi tersebut dapat meningkatkan proses pembuatan dokumen Anda. Selamat membuat kode!
 
 ## Bagian FAQ
-1. **Bagaimana cara memastikan PDF saya yang diberi tag dapat diakses?**
-   - Gunakan judul yang bermakna, pengaturan bahasa, dan tag terstruktur untuk meningkatkan aksesibilitas.
-2. **Bisakah saya menata beberapa elemen teks dalam satu paragraf?**
-   - Ya, Anda dapat menerapkan gaya yang berbeda ke rentang teks menggunakan `SpanElement`.
-3. **Apa saja masalah umum saat menata teks dalam PDF?**
-   - Masalah umum meliputi kode warna atau unit ukuran font yang salah; pastikan parameter ini mengikuti format yang benar.
-4. **Apakah Aspose.PDF kompatibel dengan semua versi .NET?**
-   - Ya, ia mendukung berbagai macam kerangka kerja .NET dan .NET Core.
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Mengunjungi [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan komunitas atau lihat dokumentasi resmi.
+
+**Bagaimana cara memastikan PDF saya yang diberi tag dapat diakses?**  
+Gunakan judul yang bermakna, pengaturan bahasa, dan tag terstruktur untuk meningkatkan aksesibilitas.
+
+**Bisakah saya menata beberapa elemen teks dalam satu paragraf?**  
+Ya, Anda dapat menerapkan gaya yang berbeda ke rentang teks menggunakan `SpanElement`.
+
+**Apa saja masalah umum saat menata teks dalam PDF?**  
+Masalah umum meliputi kode warna atau unit ukuran font yang salah; pastikan parameter ini mengikuti format yang benar.
+
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET?**  
+Ya, ia mendukung berbagai macam kerangka kerja .NET dan .NET Core.
+
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Mengunjungi [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan komunitas atau lihat dokumentasi resmi.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/)

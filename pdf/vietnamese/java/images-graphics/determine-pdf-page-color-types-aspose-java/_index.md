@@ -135,16 +135,21 @@ Hướng dẫn này khám phá cách sử dụng Aspose.PDF cho Java để xác 
 Sẵn sàng triển khai giải pháp chưa? Hãy bắt đầu ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho Java là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển Java tạo, chỉnh sửa và chuyển đổi tài liệu PDF theo chương trình.
-2. **Làm thế nào để tôi có thể dùng thử Aspose.PDF miễn phí?**
-   - Thăm nom [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/java/) để tải xuống phiên bản dùng thử.
-3. **Tôi có thể sử dụng Aspose.PDF để xử lý tài liệu lớn không?**
-   - Có, nhưng hãy cân nhắc việc tối ưu hóa mã và quản lý tài nguyên hiệu quả.
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.PDF là gì?**
-   - Đường dẫn tệp hoặc phiên bản không đúng có thể dẫn đến lỗi. Luôn kiểm tra những điều này trước.
-5. **Làm thế nào để xử lý các loại màu chưa xác định trong các trang PDF?**
-   - Sử dụng trường hợp `3` trong câu lệnh chuyển đổi để xác định và quản lý các trang đó một cách phù hợp.
+
+**Aspose.PDF dành cho Java là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển Java tạo, chỉnh sửa và chuyển đổi tài liệu PDF theo chương trình.
+
+**Làm thế nào để tôi có thể dùng thử Aspose.PDF miễn phí?**  
+Thăm nom [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/java/) để tải xuống phiên bản dùng thử.
+
+**Tôi có thể sử dụng Aspose.PDF để xử lý tài liệu lớn không?**  
+Có, nhưng hãy cân nhắc việc tối ưu hóa mã và quản lý tài nguyên hiệu quả.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.PDF là gì?**  
+Đường dẫn tệp hoặc phiên bản không đúng có thể dẫn đến lỗi. Luôn kiểm tra những điều này trước.
+
+**Làm thế nào để xử lý các loại màu chưa xác định trong các trang PDF?**  
+Sử dụng trường hợp `3` trong câu lệnh chuyển đổi để xác định và quản lý các trang đó một cách phù hợp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

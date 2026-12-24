@@ -127,16 +127,21 @@ Pracując z plikami PDF, zwłaszcza tymi o dużej objętości, należy wziąć p
 Masz teraz solidne podstawy w używaniu Aspose.PDF for Java do edycji pól PDF. Ta potężna biblioteka upraszcza złożone zadania, co czyni ją doskonałym wyborem do zarządzania dokumentami PDF programowo. Odkryj dalsze funkcjonalności, takie jak konwersja dokumentów lub integracja podpisów cyfrowych, kontynuując pracę z Aspose.PDF for Java.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wiele pól tekstowych jednocześnie?**
-   - Przejrzyj pętlę `getFields()` lista, rzutowanie każdego na `TextBoxField` w razie potrzeby.
-2. **Co zrobić, jeśli w moim pliku PDF nie ma pola o podanej nazwie?**
-   - Upewnij się, że nazwa pola jest taka sama; w przeciwnym razie otrzymasz `null`. Wdrożenie obsługi błędów w celu sprawnego zarządzania takimi przypadkami.
-3. **Czy mogę używać Aspose.PDF for Java w aplikacjach komercyjnych?**
-   - Tak, po zakupieniu licencji od Aspose. Tymczasowa wersja próbna może być używana podczas rozwoju.
-4. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Warto rozważyć użycie interfejsów API przesyłania strumieniowego udostępnianych przez Aspose, aby przetwarzać dokumenty bez konieczności pełnego ładowania ich do pamięci.
-5. **Czy istnieją funkcje wspierające inne typy pól formularza, takie jak pola wyboru i przyciski radiowe?**
-   - Tak, podobne klasy istnieją dla różnych typów pól (`CheckBoxField`, `RadioButtonField`), co pozwala na manipulowanie nimi.
+
+**Jak obsługiwać wiele pól tekstowych jednocześnie?**  
+Przejrzyj pętlę `getFields()` lista, rzutowanie każdego na `TextBoxField` w razie potrzeby.
+
+**Co zrobić, jeśli w moim pliku PDF nie ma pola o podanej nazwie?**  
+Upewnij się, że nazwa pola jest taka sama; w przeciwnym razie otrzymasz `null`. Wdrożenie obsługi błędów w celu sprawnego zarządzania takimi przypadkami.
+
+**Czy mogę używać Aspose.PDF for Java w aplikacjach komercyjnych?**  
+Tak, po zakupieniu licencji od Aspose. Tymczasowa wersja próbna może być używana podczas rozwoju.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Warto rozważyć użycie interfejsów API przesyłania strumieniowego udostępnianych przez Aspose, aby przetwarzać dokumenty bez konieczności pełnego ładowania ich do pamięci.
+
+**Czy istnieją funkcje wspierające inne typy pól formularza, takie jak pola wyboru i przyciski radiowe?**  
+Tak, podobne klasy istnieją dla różnych typów pól (`CheckBoxField`, `RadioButtonField`), co pozwala na manipulowanie nimi.
 
 ## Zasoby
 Aby uzyskać bardziej szczegółowe informacje i dalszą pomoc:

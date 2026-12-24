@@ -121,20 +121,20 @@ Redo att dyka djupare? Implementera dessa tekniker i ditt nästa projekt idag!
 
 ## FAQ-sektion
 
-1. **Hur tar jag bort alla anteckningar från en sida?**
-   - Använda `Annotations.Delete()` utan ett index för att ta bort alla anteckningar på den sidan.
+**Hur tar jag bort alla anteckningar från en sida?**  
+Använda `Annotations.Delete()` utan ett index för att ta bort alla anteckningar på den sidan.
 
-2. **Kan jag använda Aspose.PDF för .NET med andra programmeringsspråk?**
-   - Aspose.PDF är främst utformat för .NET, men liknande bibliotek finns för Java och C++.
+**Kan jag använda Aspose.PDF för .NET med andra programmeringsspråk?**  
+Aspose.PDF är främst utformat för .NET, men liknande bibliotek finns för Java och C++.
 
-3. **Är det möjligt att ta bort specifika typer av annoteringar?**
-   - Ja, du kan filtrera anteckningar efter typ med hjälp av egenskaper som `AnnotationType`.
+**Är det möjligt att ta bort specifika typer av annoteringar?**  
+Ja, du kan filtrera anteckningar efter typ med hjälp av egenskaper som `AnnotationType`.
 
-4. **Vad händer om jag stöter på ett licensproblem med Aspose.PDF?**
-   - Se till att din licens är korrekt konfigurerad i ditt projekt; rådfråga [Aspose-stöd](https://forum.aspose.com/c/pdf/10) för hjälp.
+**Vad händer om jag stöter på ett licensproblem med Aspose.PDF?**  
+Se till att din licens är korrekt konfigurerad i ditt projekt; rådfråga [Aspose-stöd](https://forum.aspose.com/c/pdf/10) för hjälp.
 
-5. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Överväg att optimera filhantering och minnesanvändning som diskuterats tidigare.
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Överväg att optimera filhantering och minnesanvändning som diskuterats tidigare.
 
 ## Resurser
 - **Dokumentation**Utforska mer på [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

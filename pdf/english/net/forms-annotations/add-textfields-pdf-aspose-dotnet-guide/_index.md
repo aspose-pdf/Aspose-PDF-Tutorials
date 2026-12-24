@@ -147,20 +147,20 @@ Next steps might include exploring additional features of Aspose.PDF such as dig
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   - It's a library that enables developers to create and manipulate PDF documents in .NET applications.
+**What is Aspose.PDF for .NET?**  
+It's a library that enables developers to create and manipulate PDF documents in .NET applications.
 
-2. **How do I install Aspose.PDF for .NET?**
-   - Use the NuGet package manager or CLI commands as shown above.
+**How do I install Aspose.PDF for .NET?**  
+Use the NuGet package manager or CLI commands as shown above.
 
-3. **Can I modify existing PDFs without altering their structure?**
-   - Yes, Aspose.PDF allows you to add and manipulate fields while maintaining the original layout.
+**Can I modify existing PDFs without altering their structure?**  
+Yes, Aspose.PDF allows you to add and manipulate fields while maintaining the original layout.
 
-4. **What types of fields can I add to a PDF form?**
-   - You can add various field types including text boxes, checkboxes, and radio buttons.
+**What types of fields can I add to a PDF form?**  
+You can add various field types including text boxes, checkboxes, and radio buttons.
 
-5. **Is there a free trial available for Aspose.PDF?**
-   - Yes, you can download a free trial to explore its features.
+**Is there a free trial available for Aspose.PDF?**  
+Yes, you can download a free trial to explore its features.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

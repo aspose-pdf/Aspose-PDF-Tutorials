@@ -143,16 +143,20 @@ Bereit es auszuprobieren? Besuchen Sie die [Aspose-Dokumentation](https://refere
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere leere Seiten gleichzeitig einfügen?**
-   - Ja, verwenden Sie eine Schleife zum Aufrufen `Insert()` für jede Seite, die Sie hinzufügen möchten.
-2. **Was passiert, wenn der Index beim Einfügen einer Seite außerhalb des gültigen Bereichs liegt?**
-   - Stellen Sie sicher, dass Ihr Index die aktuelle Seitenzahl plus eins nicht überschreitet.
-3. **Wie gehe ich mit Ausnahmen bei der PDF-Bearbeitung um?**
-   - Implementieren Sie Try-Catch-Blöcke um Aspose-Operationen, um Laufzeitfehler ordnungsgemäß zu bewältigen.
-4. **Gibt es eine Begrenzung für die Anzahl der Seiten, die ich in eine PDF-Datei einfügen kann?**
-   - Es gibt keine vordefinierte Grenze, aber bei sehr großen Dokumenten kann die Leistung nachlassen.
-5. **Kann ich mit Aspose.PDF Seiten entfernen?**
-   - Ja, verwenden `pdfDocument1.Pages.Delete(int pageNumber)` um unerwünschte Seiten zu entfernen.
+**Kann ich mehrere leere Seiten gleichzeitig einfügen?**  
+Ja, verwenden Sie eine Schleife zum Aufrufen `Insert()` für jede Seite, die Sie hinzufügen möchten.
+
+**Was passiert, wenn der Index beim Einfügen einer Seite außerhalb des gültigen Bereichs liegt?**  
+Stellen Sie sicher, dass Ihr Index die aktuelle Seitenzahl plus eins nicht überschreitet.
+
+**Wie gehe ich mit Ausnahmen bei der PDF-Bearbeitung um?**  
+Implementieren Sie Try-Catch-Blöcke um Aspose-Operationen, um Laufzeitfehler ordnungsgemäß zu bewältigen.
+
+**Gibt es eine Begrenzung für die Anzahl der Seiten, die ich in eine PDF-Datei einfügen kann?**  
+Es gibt keine vordefinierte Grenze, aber bei sehr großen Dokumenten kann die Leistung nachlassen.
+
+**Kann ich mit Aspose.PDF Seiten entfernen?**  
+Ja, verwenden `pdfDocument1.Pages.Delete(int pageNumber)` um unerwünschte Seiten zu entfernen.
 
 ## Ressourcen
 

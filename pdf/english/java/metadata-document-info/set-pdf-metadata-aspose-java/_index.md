@@ -132,20 +132,21 @@ By setting PDF metadata using Aspose.PDF for Java, you've learned how to enhance
 Next, consider exploring advanced features of Aspose.PDF or integrating this functionality into larger systems. Try implementing the solution in your projects and see the difference it makes!
 
 ## FAQ Section
-1. **What is metadata in a PDF?**
-   - Metadata includes information like author, title, keywords, and creator details within a PDF file.
 
-2. **Can I use Aspose.PDF without purchasing a license?**
-   - Yes, you can try with a free trial but there will be limitations on usage.
+**What is metadata in a PDF?**  
+Metadata includes information like author, title, keywords, and creator details within a PDF file.
 
-3. **How do I update the metadata of an existing PDF file?**
-   - Use `PdfFileInfo` to open the document and set new values for metadata fields before saving.
+**Can I use Aspose.PDF without purchasing a license?**  
+Yes, you can try with a free trial but there will be limitations on usage.
 
-4. **What should I do if my changes don't reflect in the output PDF?**
-   - Verify that your output path is correct and ensure you are using the latest version of Aspose.PDF.
+**How do I update the metadata of an existing PDF file?**  
+Use `PdfFileInfo` to open the document and set new values for metadata fields before saving.
 
-5. **Is it possible to automate this process for multiple files?**
-   - Yes, you can iterate over a collection of PDF files and apply these methods programmatically.
+**What should I do if my changes don't reflect in the output PDF?**  
+Verify that your output path is correct and ensure you are using the latest version of Aspose.PDF.
+
+**Is it possible to automate this process for multiple files?**  
+Yes, you can iterate over a collection of PDF files and apply these methods programmatically.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

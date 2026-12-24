@@ -159,20 +159,21 @@ By following this guide you now have a solid, production‑ready method for conv
 **Следующие шаги:** Explore additional Aspose.PDF features such as merging PDFs, adding watermarks, or extracting text.
 
 ## Раздел FAQ
-1. **What if I encounter a 'file not found' error?**  
-   Ensure that the `dataDir` and `outputDir` variables point to the correct locations relative to your project root.
 
-2. **Can I convert specific pages only?**  
-   Yes – modify the conversion loop to check the page index and skip pages you don’t need.
+**What if I encounter a 'file not found' error?**  
+Ensure that the `dataDir` and `outputDir` variables point to the correct locations relative to your project root.
 
-3. **Is Aspose.PDF Java free to use?**  
-   It offers a **free trial** with limited page conversion; a full license removes all restrictions.
+**Can I convert specific pages only?**  
+Yes – modify the conversion loop to check the page index and skip pages you don’t need.
 
-4. **How do I optimize performance for large files?**  
-   Process documents in batches, increase heap size, and consider asynchronous conversion as described above.
+**Is Aspose.PDF Java free to use?**  
+It offers a **free trial** with limited page conversion; a full license removes all restrictions.
 
-5. **Where can I find more resources on Aspose.PDF?**  
-   Visit the official documentation and community forums linked in the Resources section.
+**How do I optimize performance for large files?**  
+Process documents in batches, increase heap size, and consider asynchronous conversion as described above.
+
+**Where can I find more resources on Aspose.PDF?**  
+Visit the official documentation and community forums linked in the Resources section.
 
 ## Ресурсы
 - **Документация:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

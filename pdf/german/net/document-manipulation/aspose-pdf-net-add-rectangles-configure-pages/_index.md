@@ -182,20 +182,20 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Techniken in Ihrem nächst
 
 ## FAQ-Bereich
 
-1. **Wie ändere ich die Farbe eines Rechtecks?**
-   - Ändern Sie die `FillColor` Eigentum der `Rectangle` Objekt in jede gewünschte Farbe mit `Color.Red`, `Color.Blue`, usw.
+**Wie ändere ich die Farbe eines Rechtecks?**  
+Ändern Sie die `FillColor` Eigentum der `Rectangle` Objekt in jede gewünschte Farbe mit `Color.Red`, `Color.Blue`, usw.
 
-2. **Was steuert Z-Index in Aspose.PDF?**
-   - Der Z-Index bestimmt die Schichtreihenfolge der Formen auf einer PDF-Seite, wobei höhere Werte über niedrigeren erscheinen.
+**Was steuert Z-Index in Aspose.PDF?**  
+Der Z-Index bestimmt die Schichtreihenfolge der Formen auf einer PDF-Seite, wobei höhere Werte über niedrigeren erscheinen.
 
-3. **Kann ich meiner PDF-Datei Text zusammen mit Rechtecken hinzufügen?**
-   - Ja, verwenden `TextFragment` oder `TextBuilder` Klassen zum Platzieren und Anpassen von Text in Ihrem Dokument.
+**Kann ich meiner PDF-Datei Text zusammen mit Rechtecken hinzufügen?**  
+Ja, verwenden `TextFragment` oder `TextBuilder` Klassen zum Platzieren und Anpassen von Text in Ihrem Dokument.
 
-4. **Ist es möglich, das PDF mit Aspose.PDF in verschiedenen Formaten zu speichern?**
-   - Absolut, Aspose.PDF unterstützt die Konvertierung in Formate wie HTML, Bilder (JPEG/PNG) und mehr.
+**Ist es möglich, das PDF mit Aspose.PDF in verschiedenen Formaten zu speichern?**  
+Absolut, Aspose.PDF unterstützt die Konvertierung in Formate wie HTML, Bilder (JPEG/PNG) und mehr.
 
-5. **Wie bewältige ich die groß angelegte PDF-Verarbeitung mit Aspose.PDF?**
-   - Nutzen Sie Stapelverarbeitungstechniken und verwalten Sie die Ressourcen sorgfältig, um Speicherüberlaufprobleme zu vermeiden.
+**Wie bewältige ich die groß angelegte PDF-Verarbeitung mit Aspose.PDF?**  
+Nutzen Sie Stapelverarbeitungstechniken und verwalten Sie die Ressourcen sorgfältig, um Speicherüberlaufprobleme zu vermeiden.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://docs.aspose.com/pdf/net/)

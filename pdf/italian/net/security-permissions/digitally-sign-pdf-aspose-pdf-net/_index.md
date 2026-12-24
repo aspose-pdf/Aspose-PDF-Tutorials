@@ -175,9 +175,12 @@ Seguendo questa guida, hai imparato come firmare digitalmente i PDF utilizzando 
 Pronti a portare le vostre capacità di gestione dei PDF a un livello superiore? Provate a implementare queste soluzioni oggi stesso!
 
 ## Sezione FAQ
-1. **Cos'è un file .pfx e perché mi serve per le firme digitali?**
-   - Un file .pfx contiene una chiave privata necessaria per creare certificati digitali utilizzati per firmare documenti.
-2. **Posso usare Aspose.PDF per firmare più PDF contemporaneamente?**
-   - Sì, è possibile scorrere più file PDF, applicando il processo di firma in modo iterativo mediante tecniche di elaborazione batch.
-3. **Come gestire i diversi tipi di autorizzazioni di accesso durante la verifica della firma?**
-   - Utilizzo `DocMDPAccessPermissions` per specificare e controllare vari livelli di autorizzazione durante la verifica dei documenti firmati.
+
+**Cos'è un file .pfx e perché mi serve per le firme digitali?**  
+Un file .pfx contiene una chiave privata necessaria per creare certificati digitali utilizzati per firmare documenti.
+
+**Posso usare Aspose.PDF per firmare più PDF contemporaneamente?**  
+Sì, è possibile scorrere più file PDF, applicando il processo di firma in modo iterativo mediante tecniche di elaborazione batch.
+
+**Come gestire i diversi tipi di autorizzazioni di accesso durante la verifica della firma?**  
+Utilizzo `DocMDPAccessPermissions` per specificare e controllare vari livelli di autorizzazione durante la verifica dei documenti firmati.

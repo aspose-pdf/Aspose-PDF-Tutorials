@@ -151,16 +151,21 @@ Om optimale prestaties te garanderen bij het werken met Aspose.PDF:
 Door deze handleiding te volgen, hebt u geleerd hoe u lettertypen in uw PDF's effectief kunt beheren met Aspose.PDF voor .NET. U bent nu klaar om een consistente presentatie en geoptimaliseerde bestandsgroottes op alle platforms te garanderen. Voor verdere verdieping kunt u zich verdiepen in de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/).
 
 ## FAQ-sectie
-1. **Wat is lettertype-subset?**
-   Met subsetten van lettertypen worden alleen de delen van een lettertype ingesloten die nodig zijn in uw document, om zo de bestandsgrootte te verkleinen.
-2. **Kan ik subsets maken van lettertypen in niet-ingesloten PDF's?**
-   Ja, met behulp van de `SubsetAllFonts` strategie zal niet-ingebedde lettertypen als subsets opnemen.
-3. **Hoe gaat Aspose.PDF om met verschillende lettertypen?**
-   Het ondersteunt onder andere TrueType-, OpenType- en Type1-lettertypen.
-4. **Wat moet ik doen als een lettertype niet correct wordt ingesloten?**
-   Controleer de beschikbaarheid van het lettertype en zorg dat u de juiste rechten hebt.
-5. **Is er ondersteuning voor aangepaste lettertypemappen?**
-   Ja, Aspose.PDF heeft toegang tot aangepaste lettertypemappen die tijdens de installatie zijn opgegeven.
+
+**Wat is lettertype-subset?**  
+Met subsetten van lettertypen worden alleen de delen van een lettertype ingesloten die nodig zijn in uw document, om zo de bestandsgrootte te verkleinen.
+
+**Kan ik subsets maken van lettertypen in niet-ingesloten PDF's?**  
+Ja, met behulp van de `SubsetAllFonts` strategie zal niet-ingebedde lettertypen als subsets opnemen.
+
+**Hoe gaat Aspose.PDF om met verschillende lettertypen?**  
+Het ondersteunt onder andere TrueType-, OpenType- en Type1-lettertypen.
+
+**Wat moet ik doen als een lettertype niet correct wordt ingesloten?**  
+Controleer de beschikbaarheid van het lettertype en zorg dat u de juiste rechten hebt.
+
+**Is er ondersteuning voor aangepaste lettertypemappen?**  
+Ja, Aspose.PDF heeft toegang tot aangepaste lettertypemappen die tijdens de installatie zijn opgegeven.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

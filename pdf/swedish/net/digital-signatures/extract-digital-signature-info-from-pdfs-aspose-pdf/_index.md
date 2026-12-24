@@ -204,20 +204,20 @@ Redo att ta nästa steg? Försök att implementera den här lösningen i ditt pr
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.PDF för .NET till?**
-   - Det är ett bibliotek utformat för att manipulera PDF-dokument, inklusive att extrahera och verifiera digitala signaturer.
-   
-2. **Kan jag använda Aspose.PDF utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod för att utvärdera dess funktioner.
+**Vad används Aspose.PDF för .NET till?**  
+Det är ett bibliotek utformat för att manipulera PDF-dokument, inklusive att extrahera och verifiera digitala signaturer.
 
-3. **Hur hanterar jag fel vid extrahering av certifikat?**
-   - Använd try-catch-block för att hantera undantag, särskilt vid problem med filåtkomst.
+**Kan jag använda Aspose.PDF utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod för att utvärdera dess funktioner.
 
-4. **Är det möjligt att extrahera flera signaturer samtidigt?**
-   - Absolut! Gå igenom listan över signaturnamn som hämtats av `GetSignNames()`.
+**Hur hanterar jag fel vid extrahering av certifikat?**  
+Använd try-catch-block för att hantera undantag, särskilt vid problem med filåtkomst.
 
-5. **Vilka typer av digitala signaturer kan behandlas?**
-   - Aspose.PDF hanterar olika typer, inklusive PKCS#1 och PKCS#7.
+**Är det möjligt att extrahera flera signaturer samtidigt?**  
+Absolut! Gå igenom listan över signaturnamn som hämtats av `GetSignNames()`.
+
+**Vilka typer av digitala signaturer kan behandlas?**  
+Aspose.PDF hanterar olika typer, inklusive PKCS#1 och PKCS#7.
 
 ## Resurser
 

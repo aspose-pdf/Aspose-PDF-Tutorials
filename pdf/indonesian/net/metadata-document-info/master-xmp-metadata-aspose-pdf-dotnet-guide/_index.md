@@ -150,16 +150,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memani
 **Langkah Berikutnya**:Coba terapkan teknik ini dalam proyek Anda, dan jelajahi fungsionalitas yang lebih canggih melalui dokumentasi Aspose.
 
 ## Bagian FAQ
-1. **Apa itu metadata XMP?**
-   - eXtensible Metadata Platform (XMP) memungkinkan penyematan informasi standar ke dalam berkas seperti PDF untuk pengelolaan yang lebih baik.
-2. **Bisakah saya menggunakan Aspose.PDF dengan .NET Core?**
-   - Ya, Aspose.PDF mendukung aplikasi .NET Framework dan .NET Core.
-3. **Bagaimana cara menangani kesalahan saat memodifikasi metadata?**
-   - Terapkan blok try-catch untuk mengelola pengecualian selama operasi file.
-4. **Apakah ada batasan untuk namespace khusus di XMP?**
-   - Meskipun tidak ada batasan yang ketat, pastikan URI namespace unik dan bermakna untuk kebutuhan aplikasi Anda.
-5. **Apa manfaat pengelolaan metadata PDF?**
-   - Peningkatan manajemen dokumen, peningkatan kemampuan integrasi, dan penyederhanaan alur kerja dalam lingkungan perusahaan.
+
+**Apa itu metadata XMP?**  
+eXtensible Metadata Platform (XMP) memungkinkan penyematan informasi standar ke dalam berkas seperti PDF untuk pengelolaan yang lebih baik.
+
+**Bisakah saya menggunakan Aspose.PDF dengan .NET Core?**  
+Ya, Aspose.PDF mendukung aplikasi .NET Framework dan .NET Core.
+
+**Bagaimana cara menangani kesalahan saat memodifikasi metadata?**  
+Terapkan blok try-catch untuk mengelola pengecualian selama operasi file.
+
+**Apakah ada batasan untuk namespace khusus di XMP?**  
+Meskipun tidak ada batasan yang ketat, pastikan URI namespace unik dan bermakna untuk kebutuhan aplikasi Anda.
+
+**Apa manfaat pengelolaan metadata PDF?**  
+Peningkatan manajemen dokumen, peningkatan kemampuan integrasi, dan penyederhanaan alur kerja dalam lingkungan perusahaan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

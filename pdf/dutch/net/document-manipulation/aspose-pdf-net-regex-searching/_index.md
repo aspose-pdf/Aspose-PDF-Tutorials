@@ -144,16 +144,20 @@ Je beheerst nu het laden en doorzoeken van PDF-documenten met Aspose.PDF voor .N
 
 ## FAQ-sectie
 
-1. **Hoe kan ik grote PDF-bestanden verwerken zonder dat het geheugen vol raakt?**
-   - Verwerk documenten in kleinere stukken en gooi voorwerpen weg als u ze niet meer nodig hebt.
-2. **Kan ik tegelijk tekst op meerdere pagina's doorzoeken?**
-   - Ja, u kunt TextFragmentAbsorber toepassen op het hele document in plaats van op één enkele pagina.
-3. **Wat moet ik doen als mijn regex-patroon niet overeenkomt met enige tekst?**
-   - Zorg ervoor dat uw patroon correct is en probeer het te vereenvoudigen voor foutopsporing.
-4. **Hoe ga ik om met licentieproblemen met Aspose.PDF?**
-   - Gebruik een tijdelijke licentie voor testen en koop vervolgens een volledige licentie voor productiegebruik.
-5. **Is Aspose.PDF compatibel met alle .NET-versies?**
-   - Ja, maar controleer altijd de compatibiliteit met uw specifieke projectconfiguratie.
+**Hoe kan ik grote PDF-bestanden verwerken zonder dat het geheugen vol raakt?**  
+Verwerk documenten in kleinere stukken en gooi voorwerpen weg als u ze niet meer nodig hebt.
+
+**Kan ik tegelijk tekst op meerdere pagina's doorzoeken?**  
+Ja, u kunt TextFragmentAbsorber toepassen op het hele document in plaats van op één enkele pagina.
+
+**Wat moet ik doen als mijn regex-patroon niet overeenkomt met enige tekst?**  
+Zorg ervoor dat uw patroon correct is en probeer het te vereenvoudigen voor foutopsporing.
+
+**Hoe ga ik om met licentieproblemen met Aspose.PDF?**  
+Gebruik een tijdelijke licentie voor testen en koop vervolgens een volledige licentie voor productiegebruik.
+
+**Is Aspose.PDF compatibel met alle .NET-versies?**  
+Ja, maar controleer altijd de compatibiliteit met uw specifieke projectconfiguratie.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -139,20 +139,20 @@ Has aprendido a automatizar la creación de un folleto PDF con Aspose.PDF para .
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un folleto PDF?**
-   Un folleto reorganiza las páginas de un documento para que se puedan imprimir a doble cara, doblar y encuadernar fácilmente.
+**¿Qué es un folleto PDF?**  
+Un folleto reorganiza las páginas de un documento para que se puedan imprimir a doble cara, doblar y encuadernar fácilmente.
 
-2. **¿Puedo utilizar Aspose.PDF gratis?**
-   Sí, puedes probarlo con una licencia de prueba gratuita.
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Sí, puedes probarlo con una licencia de prueba gratuita.
 
-3. **¿Cómo puedo manejar archivos grandes de manera eficiente en .NET usando Aspose.PDF?**
-   Utilice secuencias para leer y escribir archivos PDF sin cargar el archivo completo en la memoria.
+**¿Cómo puedo manejar archivos grandes de manera eficiente en .NET usando Aspose.PDF?**  
+Utilice secuencias para leer y escribir archivos PDF sin cargar el archivo completo en la memoria.
 
-4. **¿Cuáles son algunas limitaciones de una prueba gratuita de Aspose.PDF?**
-   Las pruebas gratuitas pueden tener restricciones en cuanto a funciones o tamaño del documento.
+**¿Cuáles son algunas limitaciones de una prueba gratuita de Aspose.PDF?**  
+Las pruebas gratuitas pueden tener restricciones en cuanto a funciones o tamaño del documento.
 
-5. **¿Cómo puedo optimizar el rendimiento al crear folletos PDF?**
-   Minimice las operaciones innecesarias, utilice estructuras de datos eficientes y administre los recursos con cuidado.
+**¿Cómo puedo optimizar el rendimiento al crear folletos PDF?**  
+Minimice las operaciones innecesarias, utilice estructuras de datos eficientes y administre los recursos con cuidado.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

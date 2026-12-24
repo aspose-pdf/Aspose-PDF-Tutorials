@@ -133,16 +133,21 @@ Kini Anda memiliki pengetahuan untuk menambahkan anotasi lampiran file dalam PDF
 Untuk melanjutkan penjelajahan, pertimbangkan untuk mengintegrasikan solusi ini dengan sistem lain atau bereksperimen dengan jenis anotasi tambahan yang disediakan oleh Aspose.PDF. Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk wawasan lebih dalam.
 
 ## Bagian FAQ
-1. **Apa tujuan anotasi lampiran file dalam PDF?**
-   - Mereka memungkinkan penyematan file tambahan langsung dalam dokumen, meningkatkan kegunaan dan konteks.
-2. **Bagaimana saya dapat menyesuaikan ikon yang digunakan untuk lampiran file?**
-   - Tentukan jenis ikon saat memanggil `CreateFileAttachment`Pilihannya antara lain "Penjepit Kertas".
-3. **Bisakah saya melampirkan beberapa file ke satu halaman PDF?**
-   - Ya, dengan mengulangi proses pembuatan anotasi dengan parameter yang berbeda.
-4. **Apa saja masalah umum saat menggunakan Aspose.PDF untuk .NET?**
-   - Jalur berkas yang salah dan versi pustaka yang tidak kompatibel dapat menyebabkan kesalahan.
-5. **Bagaimana cara menangani PDF besar secara efisien dengan Aspose.PDF?**
-   - Pertimbangkan praktik manajemen memori dan optimalkan kode Anda untuk menangani file besar dengan lancar.
+
+**Apa tujuan anotasi lampiran file dalam PDF?**  
+Mereka memungkinkan penyematan file tambahan langsung dalam dokumen, meningkatkan kegunaan dan konteks.
+
+**Bagaimana saya dapat menyesuaikan ikon yang digunakan untuk lampiran file?**  
+Tentukan jenis ikon saat memanggil `CreateFileAttachment`Pilihannya antara lain "Penjepit Kertas".
+
+**Bisakah saya melampirkan beberapa file ke satu halaman PDF?**  
+Ya, dengan mengulangi proses pembuatan anotasi dengan parameter yang berbeda.
+
+**Apa saja masalah umum saat menggunakan Aspose.PDF untuk .NET?**  
+Jalur berkas yang salah dan versi pustaka yang tidak kompatibel dapat menyebabkan kesalahan.
+
+**Bagaimana cara menangani PDF besar secara efisien dengan Aspose.PDF?**  
+Pertimbangkan praktik manajemen memori dan optimalkan kode Anda untuk menangani file besar dengan lancar.
 
 ## Sumber daya
 - [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/)

@@ -195,20 +195,20 @@ Pronto para colocar esse conhecimento em prática? Experimente criar seus própr
 
 ## Seção de perguntas frequentes
 
-1. **Como adiciono mais de três opções em um campo de botão de opção?**
-   - Você pode adicionar quantas opções forem necessárias criando opções adicionais `RadioButtonOptionField` instâncias e adicioná-las ao pai `RadioButtonField`.
+**Como adiciono mais de três opções em um campo de botão de opção?**  
+Você pode adicionar quantas opções forem necessárias criando opções adicionais `RadioButtonOptionField` instâncias e adicioná-las ao pai `RadioButtonField`.
 
-2. **Posso alterar a aparência dos botões de opção?**
-   - Sim, você pode personalizar as cores e larguras das bordas usando propriedades como `Characteristics.Border`.
+**Posso alterar a aparência dos botões de opção?**  
+Sim, você pode personalizar as cores e larguras das bordas usando propriedades como `Characteristics.Border`.
 
-3. **O Aspose.PDF é gratuito para usar?**
-   - Uma versão de teste está disponível para fins de avaliação, mas é necessário adquirir uma licença para obter a funcionalidade completa.
+**O Aspose.PDF é gratuito para usar?**  
+Uma versão de teste está disponível para fins de avaliação, mas é necessário adquirir uma licença para obter a funcionalidade completa.
 
-4. **Posso integrar o Aspose.PDF com outras bibliotecas .NET?**
-   - Com certeza! O Aspose.PDF funciona perfeitamente com muitas bibliotecas .NET populares.
+**Posso integrar o Aspose.PDF com outras bibliotecas .NET?**  
+Com certeza! O Aspose.PDF funciona perfeitamente com muitas bibliotecas .NET populares.
 
-5. **E se os campos do meu formulário PDF não forem exibidos corretamente?**
-   - Verifique as coordenadas e dimensões dos campos do botão de opção para garantir que eles se ajustem aos limites da página.
+**E se os campos do meu formulário PDF não forem exibidos corretamente?**  
+Verifique as coordenadas e dimensões dos campos do botão de opção para garantir que eles se ajustem aos limites da página.
 
 ## Recursos
 

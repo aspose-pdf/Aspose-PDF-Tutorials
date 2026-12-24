@@ -151,16 +151,20 @@ contentEditor.save(outputDir + "/ChangePreference_output.pdf");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.PDF for Java？**
-   - 一个允许开发人员在 Java 应用程序中创建、修改和操作 PDF 文档的库。
-2. **如何开始修改查看器偏好设置？**
-   - 按照设置步骤将 Aspose.PDF 包含在您的项目中，然后使用 `PdfContentEditor` 如上所示。
-3. **我可以一次更改多个查看器偏好设置吗？**
-   - 是的，你可以拨打多个 `changeViewerPreference` 方法按顺序在单个 PDF 文档上执行。
-4. **使用 Aspose.PDF 修改 PDF 时有哪些常见问题？**
-   - 常见的挑战包括文件路径不正确和文件操作期间处理异常。
-5. **是否支持大型 PDF 文件？**
-   - 是的，Aspose.PDF 旨在高效处理大文件，但请确保您的系统资源充足。
+**什么是 Aspose.PDF for Java？**  
+一个允许开发人员在 Java 应用程序中创建、修改和操作 PDF 文档的库。
+
+**如何开始修改查看器偏好设置？**  
+按照设置步骤将 Aspose.PDF 包含在您的项目中，然后使用 `PdfContentEditor` 如上所示。
+
+**我可以一次更改多个查看器偏好设置吗？**  
+是的，你可以拨打多个 `changeViewerPreference` 方法按顺序在单个 PDF 文档上执行。
+
+**使用 Aspose.PDF 修改 PDF 时有哪些常见问题？**  
+常见的挑战包括文件路径不正确和文件操作期间处理异常。
+
+**是否支持大型 PDF 文件？**  
+是的，Aspose.PDF 旨在高效处理大文件，但请确保您的系统资源充足。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/java/)

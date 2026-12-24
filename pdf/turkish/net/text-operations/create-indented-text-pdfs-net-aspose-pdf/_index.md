@@ -147,20 +147,20 @@ Artık Aspose.PDF for .NET kullanarak girintili metin satırlarına sahip PDF'le
 
 ## SSS Bölümü
 
-1. **Aspose.PDF nedir?**
-   - .NET geliştiricilerinin uygulamalarında PDF belgeleri oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
-   
-2. **Aspose.PDF ile büyük metin verilerini nasıl verimli bir şekilde işlerim?**
-   - İçeriği yönetilebilir parçalara ayırmayı veya işleme için akış yöntemlerinden yararlanmayı düşünün.
+**Aspose.PDF nedir?**  
+.NET geliştiricilerinin uygulamalarında PDF belgeleri oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
 
-3. **Bu yöntemi kullanarak otomatik fatura oluşturabilir miyim?**
-   - Evet, yapılandırılmış ve okunabilir faturalar oluşturmak için mükemmeldir.
+**Aspose.PDF ile büyük metin verilerini nasıl verimli bir şekilde işlerim?**  
+İçeriği yönetilebilir parçalara ayırmayı veya işleme için akış yöntemlerinden yararlanmayı düşünün.
 
-4. **Aspose.PDF ile .NET'te bellek yönetimi için en iyi uygulamalar nelerdir?**
-   - Nesnelerin uygun şekilde atılmasını sağlayın `using` ifadeler veya elle bertaraf yöntemleri.
+**Bu yöntemi kullanarak otomatik fatura oluşturabilir miyim?**  
+Evet, yapılandırılmış ve okunabilir faturalar oluşturmak için mükemmeldir.
 
-5. **Aspose.PDF özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
+**Aspose.PDF ile .NET'te bellek yönetimi için en iyi uygulamalar nelerdir?**  
+Nesnelerin uygun şekilde atılmasını sağlayın `using` ifadeler veya elle bertaraf yöntemleri.
+
+**Aspose.PDF özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

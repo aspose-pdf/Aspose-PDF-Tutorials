@@ -123,16 +123,21 @@ double tableWidth = table.GetWidth();
 准备好提升你的 PDF 处理技能了吗？今天就尝试在你的项目中运用这些技巧吧！
 
 ## 常见问题解答部分
-1. **如何处理 PDF 表中的大型数据集？**
-   - 考虑将数据分成块并迭代处理它们以保持性能。
-2. **Aspose.PDF 可以动态调整单元格内的文本大小吗？**
-   - 是的，通过设置 `AutoFitRows = true` 在你的 `Table` 目的。
-3. **可以合并 PDF 表格中的单元格吗？**
-   - 当然！使用 `Row.Cells.Merge()` 方法根据需要组合相邻单元格。
-4. **如果我的表格无法放在一页上，我该怎么办？**
-   - 通过在后续页面上添加新表格来调整列宽或将表格拆分到多个页面上。
-5. **在哪里可以找到其他 Aspose.PDF 文档和支持？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 获得全面的指南，并使用他们的 [支持论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助。
+
+**如何处理 PDF 表中的大型数据集？**  
+考虑将数据分成块并迭代处理它们以保持性能。
+
+**Aspose.PDF 可以动态调整单元格内的文本大小吗？**  
+是的，通过设置 `AutoFitRows = true` 在你的 `Table` 目的。
+
+**可以合并 PDF 表格中的单元格吗？**  
+当然！使用 `Row.Cells.Merge()` 方法根据需要组合相邻单元格。
+
+**如果我的表格无法放在一页上，我该怎么办？**  
+通过在后续页面上添加新表格来调整列宽或将表格拆分到多个页面上。
+
+**在哪里可以找到其他 Aspose.PDF 文档和支持？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 获得全面的指南，并使用他们的 [支持论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助。
 
 ## 资源
 - **文档**：https://reference.aspose.com/pdf/net/

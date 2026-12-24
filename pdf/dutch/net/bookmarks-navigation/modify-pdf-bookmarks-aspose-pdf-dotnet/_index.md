@@ -156,20 +156,20 @@ Klaar voor de volgende stap? Implementeer deze oplossingen in uw projecten en er
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF als mijn project .NET Core gebruikt?**  
-   Gebruik de .NET CLI met `dotnet add package Aspose.PDF`.
+**Hoe installeer ik Aspose.PDF als mijn project .NET Core gebruikt?**  
+Gebruik de .NET CLI met `dotnet add package Aspose.PDF`.
 
-2. **Kan ik meerdere bladwijzers tegelijk wijzigen?**  
-   Ja, u kunt een lus gebruiken om elke bladwijzer te herhalen en indien nodig te wijzigen.
+**Kan ik meerdere bladwijzers tegelijk wijzigen?**  
+Ja, u kunt een lus gebruiken om elke bladwijzer te herhalen en indien nodig te wijzigen.
 
-3. **Wat moet ik doen als de bladwijzertitel niet bestaat?**  
-   Zorg ervoor dat uw invoer overeenkomt met bestaande titels en dat u uitzonderingen in uw code op de juiste manier verwerkt.
+**Wat moet ik doen als de bladwijzertitel niet bestaat?**  
+Zorg ervoor dat uw invoer overeenkomt met bestaande titels en dat u uitzonderingen in uw code op de juiste manier verwerkt.
 
-4. **Is Aspose.PDF voor .NET compatibel met alle versies van .NET Framework?**  
-   Het ondersteunt verschillende .NET-frameworks; controleer de compatibiliteitsdetails op [De officiële site van Aspose](https://reference.aspose.com/pdf/net/).
+**Is Aspose.PDF voor .NET compatibel met alle versies van .NET Framework?**  
+Het ondersteunt verschillende .NET-frameworks; controleer de compatibiliteitsdetails op [De officiële site van Aspose](https://reference.aspose.com/pdf/net/).
 
-5. **Hoe kan ik de prestaties optimaliseren bij het verwerken van grote PDF-bestanden?**  
-   Houd rekening met batchbewerkingen en de juiste geheugenbeheerpraktijken zoals hierboven beschreven.
+**Hoe kan ik de prestaties optimaliseren bij het verwerken van grote PDF-bestanden?**  
+Houd rekening met batchbewerkingen en de juiste geheugenbeheerpraktijken zoals hierboven beschreven.
 
 ## Bronnen
 

@@ -160,16 +160,21 @@ Vous savez maintenant comment rédiger des zones PDF avec Aspose.PDF pour Java. 
 Prêt à vous lancer ? Explorez d'autres ressources et essayez de mettre en pratique ce que vous avez appris !
 
 ## Section FAQ
-1. **Quelle est la différence entre Redaction Annotation et PdfAnnotationEditor ?**
-   - Redaction Annotation offre une personnalisation détaillée, tandis que PdfAnnotationEditor fournit une approche de rédaction simple.
-2. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, une licence d'essai gratuite est disponible à des fins d'évaluation.
-3. **Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez les flux et le traitement par lots pour gérer efficacement l’utilisation de la mémoire.
-4. **La rédaction est-elle permanente dans le PDF ?**
-   - Oui, une fois appliquées, les informations sont définitivement supprimées du contenu du document.
-5. **Puis-je appliquer plusieurs rédactions sur une seule page ?**
-   - Absolument ! Vous pouvez définir et ajouter autant d'annotations de rédaction que nécessaire.
+
+**Quelle est la différence entre Redaction Annotation et PdfAnnotationEditor ?**  
+Redaction Annotation offre une personnalisation détaillée, tandis que PdfAnnotationEditor fournit une approche de rédaction simple.
+
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, une licence d'essai gratuite est disponible à des fins d'évaluation.
+
+**Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez les flux et le traitement par lots pour gérer efficacement l’utilisation de la mémoire.
+
+**La rédaction est-elle permanente dans le PDF ?**  
+Oui, une fois appliquées, les informations sont définitivement supprimées du contenu du document.
+
+**Puis-je appliquer plusieurs rédactions sur une seule page ?**  
+Absolument ! Vous pouvez définir et ajouter autant d'annotations de rédaction que nécessaire.
 
 ## Ressources
 - [Documentation Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

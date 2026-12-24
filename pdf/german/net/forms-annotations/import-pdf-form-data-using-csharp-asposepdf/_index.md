@@ -129,16 +129,21 @@ Um die Möglichkeiten weiter zu erkunden, experimentieren Sie mit verschiedenen 
 - Entdecken Sie die umfassende Dokumentation von Aspose.PDF für zusätzliche Funktionen.
 
 ## FAQ-Bereich
-1. **Was ist eine FDF-Datei?**
-   - Eine FDF-Datei (Form Data Format) speichert Formularfelddaten, die in ein PDF-Dokument importiert werden können. Sie wird häufig zum Austausch von Formularinformationen zwischen Anwendungen verwendet.
-2. **Kann ich Daten direkt aus Excel- oder CSV-Dateien importieren?**
-   - Nicht direkt, aber Sie können diese Formate mithilfe von Skripten oder Zwischensoftware in FDF konvertieren, bevor Sie sie in Ihr PDF importieren.
-3. **Ist Aspose.PDF mit .NET Core und .NET 5+ kompatibel?**
-   - Ja, Aspose.PDF unterstützt .NET Core sowie die neuesten Versionen wie .NET 5 und höher.
-4. **Was sind die Systemanforderungen für die Verwendung von Aspose.PDF?**
-   - Stellen Sie sicher, dass Ihre Umgebung die Spezifikationen von .NET Framework oder .NET Core/5+/6+ erfüllt.
-5. **Wie kann ich Importfehler mit Aspose.PDF beheben?**
-   - Überprüfen Sie die Dateipfade, stellen Sie die ordnungsgemäße Lizenzeinrichtung sicher und validieren Sie die Datenformatkompatibilität zwischen den PDF-Formularfeldern und dem FDF-Inhalt.
+
+**Was ist eine FDF-Datei?**  
+Eine FDF-Datei (Form Data Format) speichert Formularfelddaten, die in ein PDF-Dokument importiert werden können. Sie wird häufig zum Austausch von Formularinformationen zwischen Anwendungen verwendet.
+
+**Kann ich Daten direkt aus Excel- oder CSV-Dateien importieren?**  
+Nicht direkt, aber Sie können diese Formate mithilfe von Skripten oder Zwischensoftware in FDF konvertieren, bevor Sie sie in Ihr PDF importieren.
+
+**Ist Aspose.PDF mit .NET Core und .NET 5+ kompatibel?**  
+Ja, Aspose.PDF unterstützt .NET Core sowie die neuesten Versionen wie .NET 5 und höher.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.PDF?**  
+Stellen Sie sicher, dass Ihre Umgebung die Spezifikationen von .NET Framework oder .NET Core/5+/6+ erfüllt.
+
+**Wie kann ich Importfehler mit Aspose.PDF beheben?**  
+Überprüfen Sie die Dateipfade, stellen Sie die ordnungsgemäße Lizenzeinrichtung sicher und validieren Sie die Datenformatkompatibilität zwischen den PDF-Formularfeldern und dem FDF-Inhalt.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -141,20 +141,20 @@ Bereksperimenlah dengan fitur-fitur yang lebih canggih seperti membuat bookmark 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan .NET CLI, Manajer Paket, atau UI NuGet seperti yang dijelaskan di atas.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan .NET CLI, Manajer Paket, atau UI NuGet seperti yang dijelaskan di atas.
 
-2. **Bisakah saya memperbarui bookmark tanpa lisensi?**
-   - Ya, penggunaan lisensi sementara menyediakan akses fitur penuh untuk pengujian.
+**Bisakah saya memperbarui bookmark tanpa lisensi?**  
+Ya, penggunaan lisensi sementara menyediakan akses fitur penuh untuk pengujian.
 
-3. **Apa saja kesalahan umum saat memperbarui penanda buku?**
-   - Pastikan pengindeksan yang benar dan periksa izin berkas selama operasi penyimpanan.
+**Apa saja kesalahan umum saat memperbarui penanda buku?**  
+Pastikan pengindeksan yang benar dan periksa izin berkas selama operasi penyimpanan.
 
-4. **Apakah Aspose.PDF .NET kompatibel dengan semua versi .NET Core?**
-   - Secara umum kompatibel dengan .NET 4.6.1 atau yang lebih baru, termasuk .NET Core/5+.
+**Apakah Aspose.PDF .NET kompatibel dengan semua versi .NET Core?**  
+Secara umum kompatibel dengan .NET 4.6.1 atau yang lebih baru, termasuk .NET Core/5+.
 
-5. **Bagaimana saya dapat menangani PDF berukuran besar secara efisien?**
-   - Gunakan praktik manajemen memori dan teknik pemrosesan batch.
+**Bagaimana saya dapat menangani PDF berukuran besar secara efisien?**  
+Gunakan praktik manajemen memori dan teknik pemrosesan batch.
 
 ## Sumber daya
 

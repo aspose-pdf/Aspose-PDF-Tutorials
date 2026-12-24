@@ -168,20 +168,20 @@ Para explorar más a fondo lo que ofrece Aspose.PDF, considere sumergirse en su 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo cambiar el color del borde del cuadro flotante?**
-   - Sí, modificar el `Color` propiedad en `BorderInfo`.
+**¿Puedo cambiar el color del borde del cuadro flotante?**  
+Sí, modificar el `Color` propiedad en `BorderInfo`.
 
-2. **¿Cómo puedo alinear el texto tanto a la izquierda como a la derecha dentro de un solo cuadro flotante?**
-   - Esto requiere una gestión del diseño de texto más avanzada más allá de las propiedades de alineación básicas.
+**¿Cómo puedo alinear el texto tanto a la izquierda como a la derecha dentro de un solo cuadro flotante?**  
+Esto requiere una gestión del diseño de texto más avanzada más allá de las propiedades de alineación básicas.
 
-3. **¿Qué pasa si mi PDF tiene varias páginas?**
-   - Puede aplicar una lógica similar a cualquier página haciendo referencia a su índice en `doc.Pages`.
+**¿Qué pasa si mi PDF tiene varias páginas?**  
+Puede aplicar una lógica similar a cualquier página haciendo referencia a su índice en `doc.Pages`.
 
-4. **¿Es posible agregar imágenes a un cuadro flotante?**
-   - ¡Por supuesto! Usa el `Image` clase dentro de la `Paragraphs` colección de una `FloatingBox`.
+**¿Es posible agregar imágenes a un cuadro flotante?**  
+¡Por supuesto! Usa el `Image` clase dentro de la `Paragraphs` colección de una `FloatingBox`.
 
-5. **¿Cómo manejo el licenciamiento para uso en producción?**
-   - Compre o solicite una licencia temporal de [Supongamos](https://purchase.aspose.com/temporary-license/).
+**¿Cómo manejo el licenciamiento para uso en producción?**  
+Compre o solicite una licencia temporal de [Supongamos](https://purchase.aspose.com/temporary-license/).
 
 ## Recursos
 

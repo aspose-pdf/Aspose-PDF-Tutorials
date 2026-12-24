@@ -160,20 +160,20 @@ Teraz wiesz, jak konwertować strony PDF na obrazy za pomocą Aspose.PDF dla .NE
 
 ## Sekcja FAQ (H2)
 
-1. **Czy mogę konwertować strony PDF do innych formatów graficznych za pomocą Aspose.PDF?**
-   - Tak, możesz również konwertować strony PDF do formatu PNG lub TIFF, zmieniając `JpegDevice` klasę do odpowiedniej klasy urządzenia.
+**Czy mogę konwertować strony PDF do innych formatów graficznych za pomocą Aspose.PDF?**  
+Tak, możesz również konwertować strony PDF do formatu PNG lub TIFF, zmieniając `JpegDevice` klasę do odpowiedniej klasy urządzenia.
 
-2. **Jak radzić sobie z błędami podczas konwersji?**
-   - Zaimplementuj w kodzie bloki try-catch, aby skutecznie wychwytywać i obsługiwać wyjątki.
+**Jak radzić sobie z błędami podczas konwersji?**  
+Zaimplementuj w kodzie bloki try-catch, aby skutecznie wychwytywać i obsługiwać wyjątki.
 
-3. **Czy Aspose.PDF jest darmowy do użytku komercyjnego?**
-   - Dostępna jest wersja próbna, ale w celu wykorzystania komercyjnego należy zakupić licencję.
+**Czy Aspose.PDF jest darmowy do użytku komercyjnego?**  
+Dostępna jest wersja próbna, ale w celu wykorzystania komercyjnego należy zakupić licencję.
 
-4. **Czy mogę dynamicznie zmieniać jakość i rozdzielczość obrazu?**
-   - Tak, parametry można dostosować do indywidualnych potrzeb pod względem jakości i rozdzielczości.
+**Czy mogę dynamicznie zmieniać jakość i rozdzielczość obrazu?**  
+Tak, parametry można dostosować do indywidualnych potrzeb pod względem jakości i rozdzielczości.
 
-5. **Jakie są najlepsze praktyki zarządzania pamięcią w przypadku dużych plików PDF?**
-   - Wykorzystuj strumienie w sposób efektywny, a jeśli dokumenty są wyjątkowo duże, rozważ przetwarzanie ich w częściach, aby zarządzać wykorzystaniem pamięci.
+**Jakie są najlepsze praktyki zarządzania pamięcią w przypadku dużych plików PDF?**  
+Wykorzystuj strumienie w sposób efektywny, a jeśli dokumenty są wyjątkowo duże, rozważ przetwarzanie ich w częściach, aby zarządzać wykorzystaniem pamięci.
 
 ## Zasoby
 

@@ -164,20 +164,20 @@ Tạo dấu trang lồng nhau bằng Aspose.PDF cho .NET là một cách mạnh 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể tạo dấu trang trong PDF mà không cần dùng mã không?**
-   - Có, nhiều trình chỉnh sửa PDF cung cấp tùy chọn tạo dấu trang dựa trên GUI, nhưng mã hóa mang lại tính linh hoạt hơn cho việc tự động hóa.
+**Tôi có thể tạo dấu trang trong PDF mà không cần dùng mã không?**  
+Có, nhiều trình chỉnh sửa PDF cung cấp tùy chọn tạo dấu trang dựa trên GUI, nhưng mã hóa mang lại tính linh hoạt hơn cho việc tự động hóa.
 
-2. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Xử lý tài liệu thành từng phần và loại bỏ các đối tượng kịp thời để tiết kiệm bộ nhớ.
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.PDF?**  
+Xử lý tài liệu thành từng phần và loại bỏ các đối tượng kịp thời để tiết kiệm bộ nhớ.
 
-3. **Lợi ích của việc sử dụng dấu trang lồng nhau là gì?**
-   - Chúng cung cấp cấu trúc phân cấp giúp cải thiện khả năng điều hướng, đặc biệt là trong các tài liệu phức tạp.
+**Lợi ích của việc sử dụng dấu trang lồng nhau là gì?**  
+Chúng cung cấp cấu trúc phân cấp giúp cải thiện khả năng điều hướng, đặc biệt là trong các tài liệu phức tạp.
 
-4. **Có thể cập nhật dấu trang hiện có không?**
-   - Có, bạn có thể sửa đổi các thuộc tính của dấu trang như tiêu đề và đích đến theo chương trình.
+**Có thể cập nhật dấu trang hiện có không?**  
+Có, bạn có thể sửa đổi các thuộc tính của dấu trang như tiêu đề và đích đến theo chương trình.
 
-5. **Tôi có thể xuất dấu trang sang định dạng khác không?**
-   - Trong khi Aspose.PDF tập trung vào việc quản lý PDF, việc xuất dữ liệu có thể yêu cầu thêm công cụ hoặc xử lý.
+**Tôi có thể xuất dấu trang sang định dạng khác không?**  
+Trong khi Aspose.PDF tập trung vào việc quản lý PDF, việc xuất dữ liệu có thể yêu cầu thêm công cụ hoặc xử lý.
 
 ## Tài nguyên
 

@@ -173,20 +173,20 @@ O que vem a seguir? Explore mais recursos no [Documentação Aspose](https://ref
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com PDFs grandes com o Aspose.PDF?**
-   - Use técnicas de eficiência de memória como `MemoryStream` e otimizar fatores de escala para desempenho.
-   
-2. **Posso extrair texto de PDFs protegidos por senha?**
-   - Sim, use o `Document` construtor que aceita um parâmetro de senha.
+**Como lidar com PDFs grandes com o Aspose.PDF?**  
+Use técnicas de eficiência de memória como `MemoryStream` e otimizar fatores de escala para desempenho.
 
-3. **Qual é a melhor maneira de lidar com erros durante a extração?**
-   - Implemente blocos try-catch em torno de sua lógica de extração e registre mensagens de erro detalhadas para solução de problemas.
+**Posso extrair texto de PDFs protegidos por senha?**  
+Sim, use o `Document` construtor que aceita um parâmetro de senha.
 
-4. **Como posso melhorar a precisão na extração de texto?**
-   - Ajuste os fatores de escala e o tamanho da fonte com base nas características do documento.
+**Qual é a melhor maneira de lidar com erros durante a extração?**  
+Implemente blocos try-catch em torno de sua lógica de extração e registre mensagens de erro detalhadas para solução de problemas.
 
-5. **Aspose.PDF é adequado para aplicações em tempo real?**
-   - Sim, com otimizações de desempenho, ele é adequado para ambientes de alta demanda.
+**Como posso melhorar a precisão na extração de texto?**  
+Ajuste os fatores de escala e o tamanho da fonte com base nas características do documento.
+
+**Aspose.PDF é adequado para aplicações em tempo real?**  
+Sim, com otimizações de desempenho, ele é adequado para ambientes de alta demanda.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

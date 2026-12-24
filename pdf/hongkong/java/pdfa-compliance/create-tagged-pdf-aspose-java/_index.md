@@ -157,20 +157,21 @@ void createAndConfigureIllustration(ITaggedContent taggedContent) {
 準備好深入了解嗎？請參閱下面的資源！
 
 ## 常見問題部分
-1. **什麼是標籤的 PDF？**
-   標籤的 PDF 使用標籤的邏輯結構，以實現更好的可訪問性和導航。
-   
-2. **我如何確保我的文件可以存取？**
-   有效使用標籤，設定語言屬性，並為圖像添加替代文字。
 
-3. **Aspose.PDF 能有效處理大型文件嗎？**
-   是的，採用適當的記憶體管理和資源最佳化技術。
+**什麼是標籤的 PDF？**  
+標籤的 PDF 使用標籤的邏輯結構，以實現更好的可訪問性和導航。
 
-4. **哪些版本的 Java 與 Aspose.PDF 相容？**
-   建議使用 JDK 8 或更高版本。
+**我如何確保我的文件可以存取？**  
+有效使用標籤，設定語言屬性，並為圖像添加替代文字。
 
-5. **在哪裡可以找到更多範例和文件？**
-   訪問 [Aspose PDF文檔](https://reference。aspose.com/pdf/java/).
+**Aspose.PDF 能有效處理大型文件嗎？**  
+是的，採用適當的記憶體管理和資源最佳化技術。
+
+**哪些版本的 Java 與 Aspose.PDF 相容？**  
+建議使用 JDK 8 或更高版本。
+
+**在哪裡可以找到更多範例和文件？**  
+訪問 [Aspose PDF文檔](https://reference。aspose.com/pdf/java/).
 
 ## 資源
 - **文件**： [Aspose PDF for Java Docs](https://reference.aspose.com/pdf/java/)

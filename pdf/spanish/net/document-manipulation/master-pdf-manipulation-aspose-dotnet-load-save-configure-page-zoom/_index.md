@@ -136,16 +136,21 @@ Ahora debería sentirse seguro al cargar, guardar y configurar archivos PDF con 
 ¿Listo para dar el siguiente paso? Descubre la extensa documentación de Aspose.PDF y empieza a experimentar con todas sus funcionalidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Es una biblioteca diseñada para crear, editar y procesar archivos PDF en aplicaciones .NET.
-2. **¿Cómo instalo Aspose.PDF en mi proyecto?**
-   - Utilice el administrador de paquetes NuGet o la CLI de .NET como se muestra arriba para agregarlo sin problemas.
-3. **¿Puedo ajustar la configuración de zoom dinámicamente según el contenido?**
-   - Sí, usando `PdfPageEditor`, puede configurar los niveles de zoom según las dimensiones de la página.
-4. **¿Qué licencias están disponibles para Aspose.PDF?**
-   - Las opciones incluyen una prueba gratuita, una licencia temporal para evaluación o una compra completa para uso comercial.
-5. **¿Cómo optimizo el rendimiento del procesamiento de PDF en .NET?**
-   - Deseche los objetos rápidamente y utilice algoritmos eficientes para manejar archivos grandes.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Es una biblioteca diseñada para crear, editar y procesar archivos PDF en aplicaciones .NET.
+
+**¿Cómo instalo Aspose.PDF en mi proyecto?**  
+Utilice el administrador de paquetes NuGet o la CLI de .NET como se muestra arriba para agregarlo sin problemas.
+
+**¿Puedo ajustar la configuración de zoom dinámicamente según el contenido?**  
+Sí, usando `PdfPageEditor`, puede configurar los niveles de zoom según las dimensiones de la página.
+
+**¿Qué licencias están disponibles para Aspose.PDF?**  
+Las opciones incluyen una prueba gratuita, una licencia temporal para evaluación o una compra completa para uso comercial.
+
+**¿Cómo optimizo el rendimiento del procesamiento de PDF en .NET?**  
+Deseche los objetos rápidamente y utilice algoritmos eficientes para manejar archivos grandes.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

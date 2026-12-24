@@ -163,20 +163,21 @@ Créer des PDF balisés avec Aspose.PDF pour .NET améliore l'accessibilité et 
 Prêt à créer des PDF plus accessibles ? Adoptez la solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un PDF balisé ?**
-   Un PDF balisé comprend des balises sémantiques qui fournissent une structure et un sens, améliorant ainsi l'accessibilité.
 
-2. **Comment gérer les exceptions dans Aspose.PDF ?**
-   Utilisez des blocs try-catch autour de votre code pour gérer efficacement les exceptions.
+**Qu'est-ce qu'un PDF balisé ?**  
+Un PDF balisé comprend des balises sémantiques qui fournissent une structure et un sens, améliorant ainsi l'accessibilité.
 
-3. **Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**
-   Oui, avec une licence achetée ou en obtenant une licence temporaire à des fins de test.
+**Comment gérer les exceptions dans Aspose.PDF ?**  
+Utilisez des blocs try-catch autour de votre code pour gérer efficacement les exceptions.
 
-4. **Est-il possible de modifier un PDF existant pour ajouter des balises ?**
-   Oui, vous pouvez charger un PDF existant et modifier son contenu balisé à l'aide d'Aspose.PDF.
+**Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**  
+Oui, avec une licence achetée ou en obtenant une licence temporaire à des fins de test.
 
-5. **Quels sont les cas d’utilisation des PDF balisés ?**
-   Ils sont largement utilisés dans l’édition, la documentation juridique et tout domaine nécessitant des formats de documents accessibles.
+**Est-il possible de modifier un PDF existant pour ajouter des balises ?**  
+Oui, vous pouvez charger un PDF existant et modifier son contenu balisé à l'aide d'Aspose.PDF.
+
+**Quels sont les cas d’utilisation des PDF balisés ?**  
+Ils sont largement utilisés dans l’édition, la documentation juridique et tout domaine nécessitant des formats de documents accessibles.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

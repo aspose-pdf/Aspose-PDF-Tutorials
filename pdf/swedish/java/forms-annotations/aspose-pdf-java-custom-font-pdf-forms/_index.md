@@ -138,16 +138,21 @@ Genom att följa den här guiden har du lärt dig hur du laddar och ställer in 
 Redo att gå vidare? Utforska resurserna nedan eller delta i våra diskussioner!
 
 ## FAQ-sektion
-1. **Vad händer om mitt typsnitt inte finns med i arkivet?**
-   - Se till att teckensnittet är installerat på ditt system, eller använd ett annat tillgängligt teckensnitt.
-2. **Kan jag ändra teckensnitt för flera fält samtidigt?**
-   - Ja, iterera över formulärfält och tillämpa liknande inställningar på vart och ett.
-3. **Är Aspose.PDF Java gratis att använda?**
-   - En testversion finns tillgänglig, men en licens krävs för full funktionalitet utan vattenstämplar.
-4. **Hur hanterar jag fel vid PDF-behandling?**
-   - Implementera try-catch-block för att hantera undantag och logga fel på ett smidigt sätt.
-5. **Kan den här metoden fungera med andra programmeringsspråk som stöds av Aspose.PDF?**
-   - Ja, liknande funktioner finns tillgängliga i .NET, C++ och andra språkversioner av Aspose.PDF.
+
+**Vad händer om mitt typsnitt inte finns med i arkivet?**  
+Se till att teckensnittet är installerat på ditt system, eller använd ett annat tillgängligt teckensnitt.
+
+**Kan jag ändra teckensnitt för flera fält samtidigt?**  
+Ja, iterera över formulärfält och tillämpa liknande inställningar på vart och ett.
+
+**Är Aspose.PDF Java gratis att använda?**  
+En testversion finns tillgänglig, men en licens krävs för full funktionalitet utan vattenstämplar.
+
+**Hur hanterar jag fel vid PDF-behandling?**  
+Implementera try-catch-block för att hantera undantag och logga fel på ett smidigt sätt.
+
+**Kan den här metoden fungera med andra programmeringsspråk som stöds av Aspose.PDF?**  
+Ja, liknande funktioner finns tillgängliga i .NET, C++ och andra språkversioner av Aspose.PDF.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

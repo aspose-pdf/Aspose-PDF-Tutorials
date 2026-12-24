@@ -113,16 +113,21 @@ In questa guida, hai imparato come verificare le firme digitali nei file PDF uti
 Ora che hai acquisito le conoscenze necessarie per verificare le firme PDF, prova a implementare queste soluzioni nel tuo prossimo progetto. Per ulteriori approfondimenti e documentazione dettagliata, visita il sito [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 
 ## Sezione FAQ
-1. **Che cosa è una firma digitale?**
-   - La firma digitale garantisce l'autenticità dei documenti elettronici.
-2. **Posso verificare più firme in un unico documento?**
-   - Sì, usa `ContainsSignature` per verificare eventuali firme prima di verificarne alcune specifiche.
-3. **Come gestisco le eccezioni durante la verifica?**
-   - Utilizzare blocchi try-catch per gestire e registrare in modo efficiente i potenziali errori.
-4. **Quali sono i vantaggi dell'utilizzo di Aspose.PDF?**
-   - Offre funzionalità complete di manipolazione dei PDF, inclusa la verifica della firma.
-5. **Esiste un limite al numero di documenti che posso elaborare?**
-   - Sebbene non vi siano limiti intrinseci, le prestazioni possono variare in base alle risorse del sistema e alle dimensioni del documento.
+
+**Che cosa è una firma digitale?**  
+La firma digitale garantisce l'autenticità dei documenti elettronici.
+
+**Posso verificare più firme in un unico documento?**  
+Sì, usa `ContainsSignature` per verificare eventuali firme prima di verificarne alcune specifiche.
+
+**Come gestisco le eccezioni durante la verifica?**  
+Utilizzare blocchi try-catch per gestire e registrare in modo efficiente i potenziali errori.
+
+**Quali sono i vantaggi dell'utilizzo di Aspose.PDF?**  
+Offre funzionalità complete di manipolazione dei PDF, inclusa la verifica della firma.
+
+**Esiste un limite al numero di documenti che posso elaborare?**  
+Sebbene non vi siano limiti intrinseci, le prestazioni possono variare in base alle risorse del sistema e alle dimensioni del documento.
 
 ## Risorse
 - **Documentazione:** [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

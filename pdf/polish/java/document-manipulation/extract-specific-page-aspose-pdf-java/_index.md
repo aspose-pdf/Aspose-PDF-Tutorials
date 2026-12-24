@@ -149,16 +149,20 @@ Zachęcamy do wypróbowania tych rozwiązań w swoich projektach i odkrycia peł
 
 ## Sekcja FAQ
 
-1. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Używać `Document`'S `setPassword(String password)` przed załadowaniem dokumentu.
-2. **Czy mogę wyodrębnić strony, które nie sąsiadują ze sobą?**
-   - Tak, utwórz nowy dokument i dodawaj wybrane strony jedną po drugiej.
-3. **Czy możliwe jest zapisanie wyodrębnionych stron w różnych formatach?**
-   - Aspose.PDF obsługuje zapisywanie dokumentów w różnych formatach, takich jak XPS lub obrazy.
-4. **Co powinienem zrobić, jeśli wystąpią problemy z wydajnością?**
-   - Zoptymalizuj swój kod, aby obsługiwał tylko niezbędne strony i efektywnie zarządzał pamięcią.
-5. **Czy tę funkcję można zintegrować z aplikacją internetową?**
-   - Oczywiście! Możesz wdrożyć Aspose.PDF jako część usług zaplecza w aplikacjach internetowych opartych na Javie.
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Używać `Document`'S `setPassword(String password)` przed załadowaniem dokumentu.
+
+**Czy mogę wyodrębnić strony, które nie sąsiadują ze sobą?**  
+Tak, utwórz nowy dokument i dodawaj wybrane strony jedną po drugiej.
+
+**Czy możliwe jest zapisanie wyodrębnionych stron w różnych formatach?**  
+Aspose.PDF obsługuje zapisywanie dokumentów w różnych formatach, takich jak XPS lub obrazy.
+
+**Co powinienem zrobić, jeśli wystąpią problemy z wydajnością?**  
+Zoptymalizuj swój kod, aby obsługiwał tylko niezbędne strony i efektywnie zarządzał pamięcią.
+
+**Czy tę funkcję można zintegrować z aplikacją internetową?**  
+Oczywiście! Możesz wdrożyć Aspose.PDF jako część usług zaplecza w aplikacjach internetowych opartych na Javie.
 
 ## Zasoby
 

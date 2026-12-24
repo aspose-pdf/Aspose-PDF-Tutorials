@@ -149,20 +149,21 @@ Vous avez appris à créer et ajouter un en-tête à un document PDF avec Aspose
 Prêt à l'essayer ? Commencez par implémenter les extraits de code fournis et voyez comment ils s'intègrent à vos projets !
 
 ## Section FAQ
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet, l’interface de ligne de commande .NET ou la console du gestionnaire de packages comme indiqué dans ce guide.
 
-2. **Puis-je utiliser Aspose.PDF sans acheter immédiatement une licence ?**
-   - Oui, commencez par un essai gratuit ou une licence temporaire pour évaluer ses fonctionnalités.
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet, l’interface de ligne de commande .NET ou la console du gestionnaire de packages comme indiqué dans ce guide.
 
-3. **Que faire si mes éléments d’en-tête se chevauchent dans le PDF ?**
-   - Ajustez les dimensions et le positionnement à l'aide de propriétés telles que `FixWidth` et `FixHeight`.
+**Puis-je utiliser Aspose.PDF sans acheter immédiatement une licence ?**  
+Oui, commencez par un essai gratuit ou une licence temporaire pour évaluer ses fonctionnalités.
 
-4. **Comment puis-je ajouter des données dynamiques aux en-têtes ?**
-   - Utilisez des variables dans votre code pour insérer du contenu dynamique dans des fragments de texte ou des images.
+**Que faire si mes éléments d’en-tête se chevauchent dans le PDF ?**  
+Ajustez les dimensions et le positionnement à l'aide de propriétés telles que `FixWidth` et `FixHeight`.
 
-5. **Est-il possible de supprimer un en-tête après l'avoir ajouté ?**
-   - Oui, définissez la propriété En-tête de la page sur null si vous devez la supprimer ultérieurement.
+**Comment puis-je ajouter des données dynamiques aux en-têtes ?**  
+Utilisez des variables dans votre code pour insérer du contenu dynamique dans des fragments de texte ou des images.
+
+**Est-il possible de supprimer un en-tête après l'avoir ajouté ?**  
+Oui, définissez la propriété En-tête de la page sur null si vous devez la supprimer ultérieurement.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -153,16 +153,21 @@ Utforska ytterligare funktioner i Aspose.PDF genom att experimentera med andra i
 Redo att prova det? Använd det du lärt dig idag och börja skapa mer tillgängliga PDF-filer!
 
 ## FAQ-sektion
-1. **Vad är en taggad PDF?**
-   - En taggad PDF-fil innehåller strukturerade element som ger semantisk information om innehållet, vilket förbättrar tillgängligheten för skärmläsare.
-2. **Hur kan jag få en gratis provversion av Aspose.PDF?**
-   - Ladda ner testversionen från [Asposes lanseringssida](https://releases.aspose.com/pdf/net/).
-3. **Kan jag använda Aspose.PDF med .NET Core?**
-   - Ja, Aspose.PDF stöder .NET Core-applikationer.
-4. **Vad används alternativa texter i PDF-filer till?**
-   - Alternativa texter ger beskrivningar för bilder och illustrationer, vilket hjälper synskadade användare som är beroende av skärmläsare.
-5. **Var kan jag få support om jag stöter på problem med Aspose.PDF?**
-   - Besök [Aspose-forum](https://forum.aspose.com/c/pdf/10) för stöd och vägledning från samhället.
+
+**Vad är en taggad PDF?**  
+En taggad PDF-fil innehåller strukturerade element som ger semantisk information om innehållet, vilket förbättrar tillgängligheten för skärmläsare.
+
+**Hur kan jag få en gratis provversion av Aspose.PDF?**  
+Ladda ner testversionen från [Asposes lanseringssida](https://releases.aspose.com/pdf/net/).
+
+**Kan jag använda Aspose.PDF med .NET Core?**  
+Ja, Aspose.PDF stöder .NET Core-applikationer.
+
+**Vad används alternativa texter i PDF-filer till?**  
+Alternativa texter ger beskrivningar för bilder och illustrationer, vilket hjälper synskadade användare som är beroende av skärmläsare.
+
+**Var kan jag få support om jag stöter på problem med Aspose.PDF?**  
+Besök [Aspose-forum](https://forum.aspose.com/c/pdf/10) för stöd och vägledning från samhället.
 
 ## Resurser
 - **Dokumentation**Få tillgång till omfattande guider på [Aspose PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

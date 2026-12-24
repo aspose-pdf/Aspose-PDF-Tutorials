@@ -125,20 +125,20 @@ En suivant ce guide, vous avez appris à fractionner des fichiers PDF à partir 
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs lors du fractionnement d'un PDF ?**
-   - Assurez-vous que tous les flux sont correctement gérés et utilisez des blocs try-catch autour des opérations critiques.
+**Comment gérer les erreurs lors du fractionnement d'un PDF ?**  
+Assurez-vous que tous les flux sont correctement gérés et utilisez des blocs try-catch autour des opérations critiques.
 
-2. **Puis-je diviser un PDF en plusieurs fichiers à partir de pages différentes ?**
-   - Oui, en utilisant PdfFileEditor `SplitToPages` méthode avec des plages de pages spécifiques.
+**Puis-je diviser un PDF en plusieurs fichiers à partir de pages différentes ?**  
+Oui, en utilisant PdfFileEditor `SplitToPages` méthode avec des plages de pages spécifiques.
 
-3. **Quel est le nombre maximum de pages que je peux traiter en une seule opération ?**
-   - Aspose.PDF pour .NET gère efficacement les documents volumineux ; toutefois, surveillez l'utilisation de la mémoire pour les fichiers extrêmement volumineux.
+**Quel est le nombre maximum de pages que je peux traiter en une seule opération ?**  
+Aspose.PDF pour .NET gère efficacement les documents volumineux ; toutefois, surveillez l'utilisation de la mémoire pour les fichiers extrêmement volumineux.
 
-4. **Comment obtenir une licence temporaire pour des tests prolongés ?**
-   - Visitez le site Web d'Aspose et demandez une licence temporaire via leur portail d'achat.
+**Comment obtenir une licence temporaire pour des tests prolongés ?**  
+Visitez le site Web d'Aspose et demandez une licence temporaire via leur portail d'achat.
 
-5. **Où puis-je trouver plus d'exemples et de documentation sur la manipulation de PDF ?**
-   - La documentation officielle Aspose.PDF fournit des guides complets et des exemples de code : [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
+**Où puis-je trouver plus d'exemples et de documentation sur la manipulation de PDF ?**  
+La documentation officielle Aspose.PDF fournit des guides complets et des exemples de code : [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
 
 ## Ressources
 

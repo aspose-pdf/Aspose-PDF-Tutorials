@@ -156,20 +156,20 @@ formEditor.Save(outputDir + "/MoveFormField_out.pdf");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF for .NET？**
-   - 一個強大的程式庫，使開發人員能夠在 .NET 應用程式內建立、操作和轉換 PDF 文件。
+**什麼是 Aspose.PDF for .NET？**  
+一個強大的程式庫，使開發人員能夠在 .NET 應用程式內建立、操作和轉換 PDF 文件。
 
-2. **如何一次移動多個欄位？**
-   - 使用 `MoveField` 對每個想要重新定位的欄位迭代該方法。
+**如何一次移動多個欄位？**  
+使用 `MoveField` 對每個想要重新定位的欄位迭代該方法。
 
-3. **Aspose.PDF 可以處理加密的 PDF 嗎？**
-   - 是的，但您需要提供密碼才能存取和修改此類文件。
+**Aspose.PDF 可以處理加密的 PDF 嗎？**  
+是的，但您需要提供密碼才能存取和修改此類文件。
 
-4. **使用 Aspose.PDF 是否需要付費？**
-   - 可免費試用；之後，您可以根據需要選擇臨時許可證或購買許可證。
+**使用 Aspose.PDF 是否需要付費？**  
+可免費試用；之後，您可以根據需要選擇臨時許可證或購買許可證。
 
-5. **Aspose.PDF 支援哪些平台？**
-   - 它支援各種.NET 環境，包括.NET Framework 和.NET Core/5+。
+**Aspose.PDF 支援哪些平台？**  
+它支援各種.NET 環境，包括.NET Framework 和.NET Core/5+。
 
 ## 資源
 

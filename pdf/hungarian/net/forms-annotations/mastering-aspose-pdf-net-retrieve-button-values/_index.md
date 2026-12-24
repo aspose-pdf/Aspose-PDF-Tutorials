@@ -118,16 +118,21 @@ Következő lépésként ismerkedjen meg az Aspose.PDF fejlettebb funkcióival, 
 **Cselekvésre való felhívás:** Alkalmazd ezeket a stratégiákat a projektjeidben, és tapasztald meg első kézből az Aspose.PDF .NET erejét!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy PDF fájlokat?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, és lehetőség szerint darabokban dolgozza fel a dokumentumokat.
-2. **Az Aspose.PDF képes mindenféle gombmezőt olvasni?**
-   - Igen, támogatja a PDF űrlapokon belüli különféle gombmező-típusokat.
-3. **Van mód a PDF-ben található gombok beállításainak módosítására?**
-   - Feltétlenül! Az Aspose.PDF dokumentációban megtalálod az űrlapmezők szerkesztésével és létrehozásával kapcsolatos módszereket.
-4. **Mi van, ha a mező neve nem egyezik pontosan?**
-   - Ellenőrizd a mezőneveket a PDF-ben; még a kis eltérések is hibákat okozhatnak.
-5. **Használhatom az Aspose.PDF-et más programozási nyelvekkel?**
-   - Bár ez az útmutató a .NET-re összpontosít, az Aspose.PDF fájl Java és más platformokon is elérhető.
+
+**Hogyan kezeljem a nagy PDF fájlokat?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és lehetőség szerint darabokban dolgozza fel a dokumentumokat.
+
+**Az Aspose.PDF képes mindenféle gombmezőt olvasni?**  
+Igen, támogatja a PDF űrlapokon belüli különféle gombmező-típusokat.
+
+**Van mód a PDF-ben található gombok beállításainak módosítására?**  
+Feltétlenül! Az Aspose.PDF dokumentációban megtalálod az űrlapmezők szerkesztésével és létrehozásával kapcsolatos módszereket.
+
+**Mi van, ha a mező neve nem egyezik pontosan?**  
+Ellenőrizd a mezőneveket a PDF-ben; még a kis eltérések is hibákat okozhatnak.
+
+**Használhatom az Aspose.PDF-et más programozási nyelvekkel?**  
+Bár ez az útmutató a .NET-re összpontosít, az Aspose.PDF fájl Java és más platformokon is elérhető.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

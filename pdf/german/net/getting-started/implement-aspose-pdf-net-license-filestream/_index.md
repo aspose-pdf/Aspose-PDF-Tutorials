@@ -156,20 +156,20 @@ Sind Sie bereit, Ihre .NET-PDF-Bearbeitungsfähigkeiten auf die nächste Stufe z
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich das Problem, wenn meine Lizenz nicht erkannt wird?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt und zugänglich ist, und überprüfen Sie, dass die Lizenz nicht abgelaufen oder beschädigt ist.
+**Wie behebe ich das Problem, wenn meine Lizenz nicht erkannt wird?**  
+Stellen Sie sicher, dass der Dateipfad korrekt und zugänglich ist, und überprüfen Sie, dass die Lizenz nicht abgelaufen oder beschädigt ist.
 
-2. **Kann ich eine temporäre Lizenz für Entwicklungszwecke verwenden?**
-   - Ja, Aspose bietet eine temporäre Lizenzoption speziell für Entwicklungstests.
+**Kann ich eine temporäre Lizenz für Entwicklungszwecke verwenden?**  
+Ja, Aspose bietet eine temporäre Lizenzoption speziell für Entwicklungstests.
 
-3. **Welche Vorteile bietet die Verwendung von FileStream zum Festlegen einer Lizenz?**
-   - Es bietet Flexibilität bei der Verwaltung von Lizenzdateien direkt in Ihrer Codebasis, nützlich für dynamische Dateipfade oder sichere Umgebungen.
+**Welche Vorteile bietet die Verwendung von FileStream zum Festlegen einer Lizenz?**  
+Es bietet Flexibilität bei der Verwaltung von Lizenzdateien direkt in Ihrer Codebasis, nützlich für dynamische Dateipfade oder sichere Umgebungen.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Lizenzen, die ich für Aspose.PDF .NET erwerben kann?**
-   - Es gibt keine inhärente Begrenzung; Sie können je nach Bedarf mehrere Lizenzen für verschiedene Projekte oder Teams erwerben.
+**Gibt es eine Begrenzung für die Anzahl der Lizenzen, die ich für Aspose.PDF .NET erwerben kann?**  
+Es gibt keine inhärente Begrenzung; Sie können je nach Bedarf mehrere Lizenzen für verschiedene Projekte oder Teams erwerben.
 
-5. **Wo finde ich weitere Informationen zu den Funktionen von Aspose.PDF .NET?**
-   - Besuchen Sie die [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/) für ausführliche Anleitungen und API-Referenzen.
+**Wo finde ich weitere Informationen zu den Funktionen von Aspose.PDF .NET?**  
+Besuchen Sie die [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

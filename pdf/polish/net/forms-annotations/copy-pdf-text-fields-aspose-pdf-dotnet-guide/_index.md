@@ -142,16 +142,20 @@ Zautomatyzuj obieg pracy nad plikami PDF, stosując te techniki w swoich projekt
 
 ## Sekcja FAQ
 
-1. **Czym jest FormEditor w pliku Aspose.PDF?**
-   - Obiekt umożliwiający manipulowanie polami formularzy w dokumentach PDF.
-2. **Czy za pomocą Aspose.PDF mogę skopiować wiele pól tekstowych jednocześnie?**
-   - Tak, dzwoniąc `CopyOuterField` wielokrotnie dla różnych nazw pól i indeksów.
-3. **Jak poradzić sobie z błędami podczas kopiowania pól?**
-   - Zaimplementuj bloki try-catch, aby zarządzać wyjątkami podczas operacji na plikach.
-4. **Czy istnieje ograniczenie rozmiaru plików PDF, które można przetwarzać?**
-   - Zasadniczo Aspose.PDF radzi sobie wydajnie z dużymi plikami, jednak w przypadku wyjątkowo dużych dokumentów kluczowe znaczenie ma zarządzanie pamięcią.
-5. **Czy mogę używać Aspose.PDF w innych językach programowania?**
-   - Tak, Aspose udostępnia biblioteki dla Javy, C++ i innych. Sprawdź ich [dokumentacja](https://reference.aspose.com/pdf/net/) Więcej szczegółów.
+**Czym jest FormEditor w pliku Aspose.PDF?**  
+Obiekt umożliwiający manipulowanie polami formularzy w dokumentach PDF.
+
+**Czy za pomocą Aspose.PDF mogę skopiować wiele pól tekstowych jednocześnie?**  
+Tak, dzwoniąc `CopyOuterField` wielokrotnie dla różnych nazw pól i indeksów.
+
+**Jak poradzić sobie z błędami podczas kopiowania pól?**  
+Zaimplementuj bloki try-catch, aby zarządzać wyjątkami podczas operacji na plikach.
+
+**Czy istnieje ograniczenie rozmiaru plików PDF, które można przetwarzać?**  
+Zasadniczo Aspose.PDF radzi sobie wydajnie z dużymi plikami, jednak w przypadku wyjątkowo dużych dokumentów kluczowe znaczenie ma zarządzanie pamięcią.
+
+**Czy mogę używać Aspose.PDF w innych językach programowania?**  
+Tak, Aspose udostępnia biblioteki dla Javy, C++ i innych. Sprawdź ich [dokumentacja](https://reference.aspose.com/pdf/net/) Więcej szczegółów.
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/).

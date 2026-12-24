@@ -141,20 +141,20 @@ Per migliorare ulteriormente le tue competenze, sperimenta funzionalità più av
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - Utilizzare .NET CLI, Package Manager o NuGet UI come descritto sopra.
+**Come faccio a installare Aspose.PDF per .NET?**  
+Utilizzare .NET CLI, Package Manager o NuGet UI come descritto sopra.
 
-2. **Posso aggiornare i segnalibri senza licenza?**
-   - Sì, l'utilizzo di una licenza temporanea garantisce l'accesso completo alle funzionalità a scopo di test.
+**Posso aggiornare i segnalibri senza licenza?**  
+Sì, l'utilizzo di una licenza temporanea garantisce l'accesso completo alle funzionalità a scopo di test.
 
-3. **Quali sono alcuni errori comuni durante l'aggiornamento dei segnalibri?**
-   - Assicurare la corretta indicizzazione e controllare i permessi dei file durante le operazioni di salvataggio.
+**Quali sono alcuni errori comuni durante l'aggiornamento dei segnalibri?**  
+Assicurare la corretta indicizzazione e controllare i permessi dei file durante le operazioni di salvataggio.
 
-4. **Aspose.PDF .NET è compatibile con tutte le versioni di .NET Core?**
-   - In genere è compatibile con .NET 4.6.1 o versioni successive, incluso .NET Core/5+.
+**Aspose.PDF .NET è compatibile con tutte le versioni di .NET Core?**  
+In genere è compatibile con .NET 4.6.1 o versioni successive, incluso .NET Core/5+.
 
-5. **Come posso gestire in modo efficiente i PDF di grandi dimensioni?**
-   - Utilizzare pratiche di gestione della memoria e tecniche di elaborazione batch.
+**Come posso gestire in modo efficiente i PDF di grandi dimensioni?**  
+Utilizzare pratiche di gestione della memoria e tecniche di elaborazione batch.
 
 ## Risorse
 

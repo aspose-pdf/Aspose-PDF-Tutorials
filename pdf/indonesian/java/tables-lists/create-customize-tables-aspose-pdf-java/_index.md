@@ -186,16 +186,21 @@ Sepanjang tutorial ini, kami telah mempelajari cara membuat dan menyesuaikan tab
 Mengapa tidak mencobanya? Sempurnakan PDF Anda hari ini dengan tabel yang disesuaikan menggunakan Aspose.PDF untuk Java!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF untuk Java digunakan?**
-   - Ini adalah pustaka yang digunakan untuk membuat, memodifikasi, dan memanipulasi berkas PDF dalam aplikasi Java.
-2. **Bagaimana cara menambahkan beberapa kolom ke tabel saya di PDF?**
-   - Tentukan lebar yang diinginkan sebagai array string dan gunakan `setColumnWidths()` pada objek Tabel Anda.
-3. **Bisakah saya menyesuaikan ketebalan batas tabel di Aspose.PDF untuk Java?**
-   - Ya, Anda dapat menyesuaikan ketebalan batas menggunakan `BorderInfo` kelas saat menetapkan batas.
-4. **Bagaimana jika dokumen saya memiliki banyak tabel; apakah kinerjanya akan menjadi masalah?**
-   - Kinerja dapat dioptimalkan dengan mengikuti praktik terbaik seperti manajemen memori yang efisien dan penggunaan aliran.
-5. **Bagaimana cara mendapatkan dukungan jika saya mengalami masalah dengan Aspose.PDF untuk Java?**
-   - Manfaatkan forum komunitas atau hubungi dukungan Aspose melalui saluran resmi mereka.
+
+**Untuk apa Aspose.PDF untuk Java digunakan?**  
+Ini adalah pustaka yang digunakan untuk membuat, memodifikasi, dan memanipulasi berkas PDF dalam aplikasi Java.
+
+**Bagaimana cara menambahkan beberapa kolom ke tabel saya di PDF?**  
+Tentukan lebar yang diinginkan sebagai array string dan gunakan `setColumnWidths()` pada objek Tabel Anda.
+
+**Bisakah saya menyesuaikan ketebalan batas tabel di Aspose.PDF untuk Java?**  
+Ya, Anda dapat menyesuaikan ketebalan batas menggunakan `BorderInfo` kelas saat menetapkan batas.
+
+**Bagaimana jika dokumen saya memiliki banyak tabel; apakah kinerjanya akan menjadi masalah?**  
+Kinerja dapat dioptimalkan dengan mengikuti praktik terbaik seperti manajemen memori yang efisien dan penggunaan aliran.
+
+**Bagaimana cara mendapatkan dukungan jika saya mengalami masalah dengan Aspose.PDF untuk Java?**  
+Manfaatkan forum komunitas atau hubungi dukungan Aspose melalui saluran resmi mereka.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)

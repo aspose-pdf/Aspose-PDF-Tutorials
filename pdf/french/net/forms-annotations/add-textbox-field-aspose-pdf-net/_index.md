@@ -139,20 +139,21 @@ Vous avez appris à ajouter un champ TextBox dans un PDF avec Aspose.PDF pour .N
 Prêt à l'essayer ? Découvrez la documentation d'Aspose.PDF pour découvrir ses fonctionnalités avancées !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un champ TextBox dans les PDF ?**
-   Un champ TextBox permet aux utilisateurs de saisir du texte directement, améliorant ainsi l'interactivité et la fonctionnalité.
 
-2. **Puis-je personnaliser les champs TextBox ?**
-   Oui, vous pouvez définir des styles de bordure, des couleurs et des valeurs par défaut pour la personnalisation.
+**Qu'est-ce qu'un champ TextBox dans les PDF ?**  
+Un champ TextBox permet aux utilisateurs de saisir du texte directement, améliorant ainsi l'interactivité et la fonctionnalité.
 
-3. **Comment ajouter plusieurs champs TextBox dans un document ?**
-   Répétez le processus de création et d’ajout de chaque champ selon vos besoins.
+**Puis-je personnaliser les champs TextBox ?**  
+Oui, vous pouvez définir des styles de bordure, des couleurs et des valeurs par défaut pour la personnalisation.
 
-4. **Quelles sont les limites de l’utilisation d’Aspose.PDF pour .NET ?**
-   Des restrictions de licence s'appliquent ; vérifiez auprès d'Aspose pour les directives d'utilisation commerciale.
+**Comment ajouter plusieurs champs TextBox dans un document ?**  
+Répétez le processus de création et d’ajout de chaque champ selon vos besoins.
 
-5. **Où puis-je trouver de l’aide en cas de problème ?**
-   Visitez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien communautaire et professionnel.
+**Quelles sont les limites de l’utilisation d’Aspose.PDF pour .NET ?**  
+Des restrictions de licence s'appliquent ; vérifiez auprès d'Aspose pour les directives d'utilisation commerciale.
+
+**Où puis-je trouver de l’aide en cas de problème ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien communautaire et professionnel.
 
 ## Ressources
 - **Documentation:** Guides détaillés sur [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/)

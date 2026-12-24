@@ -136,16 +136,21 @@ Az útmutató követésével megtanultad, hogyan kérhetsz le és kezelhetsz meg
 **Következő lépések**Kísérletezzen különböző típusú annotációkkal, vagy fedezze fel az Aspose.PDF egyéb funkcióit, például a PDF-ek más formátumokba konvertálását.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF?**
-   - Az Aspose.PDF for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, módosítását és konvertálását Java alkalmazásokban az Adobe Acrobat használata nélkül.
-2. **Minden típusú PDF-ből lekérhetek jegyzeteket?**
-   - Igen, amennyiben a PDF tartalmazza az Aspose.PDF által támogatott annotációkat, azokat programozottan is lekérheti.
-3. **Hogyan kezelhetem a különböző annotációtípusokat?**
-   - Használj speciális osztályokat, mint például `TextAnnotation` szöveggel kapcsolatos megjegyzésekhez, vagy fedezze fel a könyvtárban elérhető egyéb típusokat.
-4. **Van-e korlátozás a feldolgozható megjegyzések számára?**
-   - Az elsődleges korlátozás a rendszer memóriakapacitása, különösen nagyon nagy PDF-fájlok kezelésekor.
-5. **Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**
-   - Igen, de korlátozásokba ütközhet, például vízjelbe helyezheti a kimeneti fájlokat, és korlátozhatja a feldolgozható oldalak számát.
+
+**Mi az Aspose.PDF?**  
+Az Aspose.PDF for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, módosítását és konvertálását Java alkalmazásokban az Adobe Acrobat használata nélkül.
+
+**Minden típusú PDF-ből lekérhetek jegyzeteket?**  
+Igen, amennyiben a PDF tartalmazza az Aspose.PDF által támogatott annotációkat, azokat programozottan is lekérheti.
+
+**Hogyan kezelhetem a különböző annotációtípusokat?**  
+Használj speciális osztályokat, mint például `TextAnnotation` szöveggel kapcsolatos megjegyzésekhez, vagy fedezze fel a könyvtárban elérhető egyéb típusokat.
+
+**Van-e korlátozás a feldolgozható megjegyzések számára?**  
+Az elsődleges korlátozás a rendszer memóriakapacitása, különösen nagyon nagy PDF-fájlok kezelésekor.
+
+**Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**  
+Igen, de korlátozásokba ütközhet, például vízjelbe helyezheti a kimeneti fájlokat, és korlátozhatja a feldolgozható oldalak számát.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF Java referencia](https://reference.aspose.com/pdf/java/)

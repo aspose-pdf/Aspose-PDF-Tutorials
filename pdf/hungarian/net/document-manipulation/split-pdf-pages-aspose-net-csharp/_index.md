@@ -168,20 +168,20 @@ Próbáld ki ezt a megoldást a projektjeidben, és nézd meg a különbséget!
 
 ## GYIK szekció
 
-1. **Feloszthatok egy PDF-et több oldalas fájlokra egyoldalas fájlok helyett?**
-   - Igen, módosítsa a `SplitToPages` módszer a többoldalas igények kielégítésére.
+**Feloszthatok egy PDF-et több oldalas fájlokra egyoldalas fájlok helyett?**  
+Igen, módosítsa a `SplitToPages` módszer a többoldalas igények kielégítésére.
 
-2. **Mi van, ha a PDF fájlom jelszóval védett?**
-   - Használd az Aspose.PDF dekódolási metódusait a felosztás előtt.
+**Mi van, ha a PDF fájlom jelszóval védett?**  
+Használd az Aspose.PDF dekódolási metódusait a felosztás előtt.
 
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használja ki a streamek és a memóriakezelés legjobb gyakorlatait a teljesítmény optimalizálása érdekében.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használja ki a streamek és a memóriakezelés legjobb gyakorlatait a teljesítmény optimalizálása érdekében.
 
-4. **Ez a módszer kompatibilis az összes .NET verzióval?**
-   - A kompatibilitás érdekében ellenőrizze az Aspose.PDF legújabb verzióját az adott .NET keretrendszerhez.
+**Ez a módszer kompatibilis az összes .NET verzióval?**  
+A kompatibilitás érdekében ellenőrizze az Aspose.PDF legújabb verzióját az adott .NET keretrendszerhez.
 
-5. **Milyen egyéb funkciókat kínál az Aspose.PDF?**
-   - Fedezzen fel további funkciókat, például az egyesítést, a formátumok konvertálását és a PDF-tartalom szerkesztését.
+**Milyen egyéb funkciókat kínál az Aspose.PDF?**  
+Fedezzen fel további funkciókat, például az egyesítést, a formátumok konvertálását és a PDF-tartalom szerkesztését.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

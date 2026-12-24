@@ -128,16 +128,21 @@ Anda kini telah menguasai penambahan penanda anak ke PDF Anda menggunakan Aspose
 Siap menyempurnakan PDF Anda? Coba terapkan perubahan ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara memastikan bookmark terlihat di semua perangkat?**
-   - Pastikan kompatibilitas dengan menguji di berbagai pembaca PDF, karena beberapa mungkin menangani bookmark secara berbeda.
-2. **Bisakah saya membuat penanda buku dari judul dokumen secara terprogram?**
-   - Ya, gunakan fitur ekstraksi teks Aspose.PDF untuk mengidentifikasi dan membuat penanda berdasarkan judul.
-3. **Apa manfaat menggunakan penanda buku anak?**
-   - Mereka menyediakan sistem navigasi terstruktur yang meningkatkan pengalaman pengguna dengan mengelompokkan konten terkait.
-4. **Apakah mungkin untuk menambahkan gambar atau ikon ke bookmark di Aspose.PDF untuk .NET?**
-   - Meskipun penyisipan gambar langsung ke dalam teks penanda halaman tidak didukung, isyarat visual dapat diterapkan melalui gaya dan desain dokumen.
-5. **Bagaimana cara menangani pembaruan dalam PDF besar tanpa kehilangan penanda yang ada?**
-   - Muat dokumen, terapkan perubahan, lalu simpan ulang untuk mempertahankan penanda kecuali diubah secara eksplisit.
+
+**Bagaimana cara memastikan bookmark terlihat di semua perangkat?**  
+Pastikan kompatibilitas dengan menguji di berbagai pembaca PDF, karena beberapa mungkin menangani bookmark secara berbeda.
+
+**Bisakah saya membuat penanda buku dari judul dokumen secara terprogram?**  
+Ya, gunakan fitur ekstraksi teks Aspose.PDF untuk mengidentifikasi dan membuat penanda berdasarkan judul.
+
+**Apa manfaat menggunakan penanda buku anak?**  
+Mereka menyediakan sistem navigasi terstruktur yang meningkatkan pengalaman pengguna dengan mengelompokkan konten terkait.
+
+**Apakah mungkin untuk menambahkan gambar atau ikon ke bookmark di Aspose.PDF untuk .NET?**  
+Meskipun penyisipan gambar langsung ke dalam teks penanda halaman tidak didukung, isyarat visual dapat diterapkan melalui gaya dan desain dokumen.
+
+**Bagaimana cara menangani pembaruan dalam PDF besar tanpa kehilangan penanda yang ada?**  
+Muat dokumen, terapkan perubahan, lalu simpan ulang untuk mempertahankan penanda kecuali diubah secara eksplisit.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

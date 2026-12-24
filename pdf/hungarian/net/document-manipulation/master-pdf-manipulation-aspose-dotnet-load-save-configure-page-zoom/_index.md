@@ -136,16 +136,21 @@ Most már magabiztosan töltheti be, mentheti és konfigurálhatja a PDF-eket az
 Készen állsz a következő lépésre? Merülj el mélyebben az Aspose.PDF kiterjedt dokumentációjában, és kezdj el kísérletezni a funkcióinak teljes skálájával.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Ez egy olyan könyvtár, amelyet PDF fájlok létrehozására, szerkesztésére és feldolgozására terveztek .NET alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**
-   - A fentiekben bemutatott módon a NuGet csomagkezelővel vagy a .NET CLI-vel zökkenőmentesen hozzáadhatod.
-3. **Dinamikusan módosíthatom a nagyítási beállításokat a tartalom alapján?**
-   - Igen, használom `PdfPageEditor`, a nagyítási szinteket az oldal méretei szerint konfigurálhatja.
-4. **Milyen licencek érhetők el az Aspose.PDF fájlhoz?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc kiértékeléshez, vagy a teljes vásárlás kereskedelmi használatra.
-5. **Hogyan optimalizálhatom a PDF-feldolgozási teljesítményt .NET-ben?**
-   - A tárgyakat azonnal selejtezd meg, és hatékony algoritmusokat használj a nagy fájlok kezelésére.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy olyan könyvtár, amelyet PDF fájlok létrehozására, szerkesztésére és feldolgozására terveztek .NET alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**  
+A fentiekben bemutatott módon a NuGet csomagkezelővel vagy a .NET CLI-vel zökkenőmentesen hozzáadhatod.
+
+**Dinamikusan módosíthatom a nagyítási beállításokat a tartalom alapján?**  
+Igen, használom `PdfPageEditor`, a nagyítási szinteket az oldal méretei szerint konfigurálhatja.
+
+**Milyen licencek érhetők el az Aspose.PDF fájlhoz?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc kiértékeléshez, vagy a teljes vásárlás kereskedelmi használatra.
+
+**Hogyan optimalizálhatom a PDF-feldolgozási teljesítményt .NET-ben?**  
+A tárgyakat azonnal selejtezd meg, és hatékony algoritmusokat használj a nagy fájlok kezelésére.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

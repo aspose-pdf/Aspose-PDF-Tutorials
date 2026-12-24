@@ -153,20 +153,20 @@ Als u de mogelijkheden van Aspose.PDF verder wilt verkennen, kunt u overwegen om
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te testen.
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te testen.
 
-2. **Is het mogelijk om pagina's in bulk opnieuw te rangschikken?**
-   - Absoluut! De `MakeBooklet` methode verwerkt meerdere paginasets efficiënt.
+**Is het mogelijk om pagina's in bulk opnieuw te rangschikken?**  
+Absoluut! De `MakeBooklet` methode verwerkt meerdere paginasets efficiënt.
 
-3. **Welke bestandsformaten ondersteunt Aspose.PDF?**
-   - Naast PDF ondersteunt het ook formaten als DOCX en XLSX voor conversiedoeleinden.
+**Welke bestandsformaten ondersteunt Aspose.PDF?**  
+Naast PDF ondersteunt het ook formaten als DOCX en XLSX voor conversiedoeleinden.
 
-4. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Optimaliseer het geheugengebruik door de verwerking in kleinere delen te doen, indien nodig.
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Optimaliseer het geheugengebruik door de verwerking in kleinere delen te doen, indien nodig.
 
-5. **Kan ik het uiterlijk van pagina's aanpassen?**
-   - Ja, u kunt diverse opmaakopties toepassen met behulp van de uitgebreide API van Aspose.PDF.
+**Kan ik het uiterlijk van pagina's aanpassen?**  
+Ja, u kunt diverse opmaakopties toepassen met behulp van de uitgebreide API van Aspose.PDF.
 
 ## Bronnen
 

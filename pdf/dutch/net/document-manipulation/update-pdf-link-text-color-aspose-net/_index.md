@@ -130,20 +130,21 @@ Je hebt nu geleerd hoe je de kleuren van linktekst in PDF-bestanden kunt bijwerk
 Overweeg als volgende stap om andere functies van Aspose.PDF te verkennen, zoals formuliermanipulatie of digitale handtekeningen, om de mogelijkheden van uw toepassing verder uit te breiden.
 
 ## FAQ-sectie
-1. **Wat is de primaire functie van Aspose.PDF voor .NET?**
-   - Hiermee kunnen ontwikkelaars PDF-bestanden maken, wijzigen en manipuleren in hun applicaties.
 
-2. **Kan ik de tekstkleur in andere delen van een PDF wijzigen?**
-   - Ja, vergelijkbare methoden kunnen worden gebruikt om de kleur van tekst bij te werken door de locatie ervan te identificeren.
+**Wat is de primaire functie van Aspose.PDF voor .NET?**  
+Hiermee kunnen ontwikkelaars PDF-bestanden maken, wijzigen en manipuleren in hun applicaties.
 
-3. **Wat als mijn document meerdere pagina's met koppelingen bevat?**
-   - U moet door elke pagina itereren en dezelfde logica toepassen als hier wordt getoond.
+**Kan ik de tekstkleur in andere delen van een PDF wijzigen?**  
+Ja, vergelijkbare methoden kunnen worden gebruikt om de kleur van tekst bij te werken door de locatie ervan te identificeren.
 
-4. **Hoe beheer ik licenties voor commercieel gebruik?**
-   - Bezoek [Het aankoopportaal van Aspose](https://purchase.aspose.com/buy) voor licentieopties.
+**Wat als mijn document meerdere pagina's met koppelingen bevat?**  
+U moet door elke pagina itereren en dezelfde logica toepassen als hier wordt getoond.
 
-5. **Wat zijn enkele veelvoorkomende problemen bij het bijwerken van linkkleuren?**
-   - Zorg ervoor dat uw zoekgebied correct is ingesteld en dat annotaties nauwkeurig worden geïdentificeerd, zodat er geen tekstfragmenten ontbreken.
+**Hoe beheer ik licenties voor commercieel gebruik?**  
+Bezoek [Het aankoopportaal van Aspose](https://purchase.aspose.com/buy) voor licentieopties.
+
+**Wat zijn enkele veelvoorkomende problemen bij het bijwerken van linkkleuren?**  
+Zorg ervoor dat uw zoekgebied correct is ingesteld en dat annotaties nauwkeurig worden geïdentificeerd, zodat er geen tekstfragmenten ontbreken.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

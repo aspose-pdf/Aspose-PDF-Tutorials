@@ -142,16 +142,21 @@ Je hebt het exporteren van PDF-formuliergegevens naar XFDF onder de knie met Asp
 - Ontdek de extra functies die Aspose.PDF biedt, zoals documentmanipulatie of -conversie.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode en indien nodig een tijdelijke licentie aanvragen.
-2. **Hoe ga ik om met niet-invulbare PDF's?**
-   - Niet-invulbare PDF's kunnen niet naar XFDF worden geëxporteerd omdat ze geen formuliervelden hebben. Controleer of uw PDF invulbaar is voordat u probeert te exporteren.
-3. **Van en naar welke bestandsformaten kan Aspose.PDF converteren?**
-   - Naast PDF ondersteunt Aspose.PDF diverse documentformaten, waaronder Word en Excel.
-4. **Heeft het exporteren van gegevens invloed op de originele PDF?**
-   - Nee, exporteren wijzigt de originele PDF niet. Er wordt informatie uit het bestand gehaald zonder dat het bronbestand wordt gewijzigd.
-5. **Wat als mijn uitvoer-XFDF leeg is?**
-   - Zorg ervoor dat uw invoer-PDF formuliervelden met ingevoerde gegevens bevat. Lege of niet-invulbare formulieren resulteren in een lege XFDF.
+
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode en indien nodig een tijdelijke licentie aanvragen.
+
+**Hoe ga ik om met niet-invulbare PDF's?**  
+Niet-invulbare PDF's kunnen niet naar XFDF worden geëxporteerd omdat ze geen formuliervelden hebben. Controleer of uw PDF invulbaar is voordat u probeert te exporteren.
+
+**Van en naar welke bestandsformaten kan Aspose.PDF converteren?**  
+Naast PDF ondersteunt Aspose.PDF diverse documentformaten, waaronder Word en Excel.
+
+**Heeft het exporteren van gegevens invloed op de originele PDF?**  
+Nee, exporteren wijzigt de originele PDF niet. Er wordt informatie uit het bestand gehaald zonder dat het bronbestand wordt gewijzigd.
+
+**Wat als mijn uitvoer-XFDF leeg is?**  
+Zorg ervoor dat uw invoer-PDF formuliervelden met ingevoerde gegevens bevat. Lege of niet-invulbare formulieren resulteren in een lege XFDF.
 
 ## Bronnen
 Voor meer informatie en bronnen, zie:

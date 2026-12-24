@@ -132,16 +132,21 @@ Ebben az oktatóanyagban megtanultad, hogyan szúrhatsz be oldalakat egy PDF-be 
 Készen állsz kipróbálni? Alkalmazd a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Beszúrhatok oldalakat több PDF-ből egyetlen dokumentumba?**  
-   Igen, az egyes forrásfájlok egymás utáni feldolgozásával és az indexek ennek megfelelő beállításával.
-2. **Mi van, ha hibát tapasztalok az oldalszámozással?**  
-   Ellenőrizze az indextartományokat, és győződjön meg arról, hogy azok a dokumentum teljes oldalszámának határain belül esnek.
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
-   Használj adatfolyamokat a memóriaigény minimalizálásához, és ha szükséges, fontold meg a darabokban történő feldolgozást.
-4. **Van mód a változtatások előnézetére mentés előtt?**  
-   Az Aspose.PDF jelenleg nem támogatja az élő előnézeteket, de létrehozhat köztes kimeneteket ellenőrzéshez.
-5. **Mennyibe kerül a kereskedelmi célú felhasználás licencelése?**  
-   Látogatás [Aspose vásárlási oldala](https://purchase.aspose.com/buy) részletes árképzési tervekért és lehetőségekért.
+
+**Beszúrhatok oldalakat több PDF-ből egyetlen dokumentumba?**  
+Igen, az egyes forrásfájlok egymás utáni feldolgozásával és az indexek ennek megfelelő beállításával.
+
+**Mi van, ha hibát tapasztalok az oldalszámozással?**  
+Ellenőrizze az indextartományokat, és győződjön meg arról, hogy azok a dokumentum teljes oldalszámának határain belül esnek.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használj adatfolyamokat a memóriaigény minimalizálásához, és ha szükséges, fontold meg a darabokban történő feldolgozást.
+
+**Van mód a változtatások előnézetére mentés előtt?**  
+Az Aspose.PDF jelenleg nem támogatja az élő előnézeteket, de létrehozhat köztes kimeneteket ellenőrzéshez.
+
+**Mennyibe kerül a kereskedelmi célú felhasználás licencelése?**  
+Látogatás [Aspose vásárlási oldala](https://purchase.aspose.com/buy) részletes árképzési tervekért és lehetőségekért.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

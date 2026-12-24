@@ -157,16 +157,21 @@ In this tutorial, you've learned how to count pages in a PDF document using Aspo
 - Experiment by modifying the code to handle different types of content in your documents.
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET used for?**
-   - It's a comprehensive library that allows developers to create, edit, and manipulate PDF files programmatically.
-2. **How do I install Aspose.PDF on my machine?**
-   - You can install it via NuGet Package Manager using the command `Install-Package Aspose.PDF`.
-3. **Do I need a license for Aspose.PDF?**
-   - A free trial is available, but for production use without limitations, you'll need to purchase or apply for a temporary license.
-4. **Can I count pages in an existing PDF document?**
-   - Yes, simply load the document using `Document doc = new Document("yourfile.pdf");` and then get the page count with `doc.Pages.Count`.
-5. **What are some common issues when using Aspose.PDF for .NET?**
-   - Common issues include incorrect license setup, version mismatches, or file path errors.
+
+**What is Aspose.PDF for .NET used for?**  
+It's a comprehensive library that allows developers to create, edit, and manipulate PDF files programmatically.
+
+**How do I install Aspose.PDF on my machine?**  
+You can install it via NuGet Package Manager using the command `Install-Package Aspose.PDF`.
+
+**Do I need a license for Aspose.PDF?**  
+A free trial is available, but for production use without limitations, you'll need to purchase or apply for a temporary license.
+
+**Can I count pages in an existing PDF document?**  
+Yes, simply load the document using `Document doc = new Document("yourfile.pdf");` and then get the page count with `doc.Pages.Count`.
+
+**What are some common issues when using Aspose.PDF for .NET?**  
+Common issues include incorrect license setup, version mismatches, or file path errors.
 
 ## Resources
 - **Documentation**: [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/)

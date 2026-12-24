@@ -198,20 +198,20 @@ Langkah Berikutnya:
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan NuGet Package Manager, .NET CLI, atau Konsol Package Manager seperti yang diuraikan di atas.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan NuGet Package Manager, .NET CLI, atau Konsol Package Manager seperti yang diuraikan di atas.
 
-2. **Bagaimana jika kata sandi sertifikat saya salah?**
-   - Verifikasi kata sandi Anda dan pastikan cocok dengan kata sandi yang digunakan untuk mengamankan berkas PKCS#12 Anda.
+**Bagaimana jika kata sandi sertifikat saya salah?**  
+Verifikasi kata sandi Anda dan pastikan cocok dengan kata sandi yang digunakan untuk mengamankan berkas PKCS#12 Anda.
 
-3. **Bisakah saya menandatangani beberapa halaman dalam PDF?**
-   - Ya, ulangi beberapa halaman dan terapkan tanda tangan bila diperlukan.
+**Bisakah saya menandatangani beberapa halaman dalam PDF?**  
+Ya, ulangi beberapa halaman dan terapkan tanda tangan bila diperlukan.
 
-4. **Bagaimana saya dapat memverifikasi semua tanda tangan dalam dokumen sekaligus?**
-   - Gunakan metode verifikasi loop atau batch yang disediakan oleh Aspose.PDF.
+**Bagaimana saya dapat memverifikasi semua tanda tangan dalam dokumen sekaligus?**  
+Gunakan metode verifikasi loop atau batch yang disediakan oleh Aspose.PDF.
 
-5. **Apakah ada dukungan untuk tampilan tanda tangan khusus?**
-   - Tentu saja! Sesuaikan penampilan Anda menggunakan gambar atau teks.
+**Apakah ada dukungan untuk tampilan tanda tangan khusus?**  
+Tentu saja! Sesuaikan penampilan Anda menggunakan gambar atau teks.
 
 ## Sumber daya
 

@@ -127,20 +127,21 @@ Bạn đã thành thạo cách thêm hình ảnh làm nền trong PDF FloatingBo
 Sẵn sàng áp dụng những kỹ năng này chưa? Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for Java được sử dụng để làm gì?**
-   - Đây là thư viện dùng để tạo, chỉnh sửa và hiển thị các tệp PDF theo chương trình bằng Java.
 
-2. **Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**
-   - Có, nhưng phiên bản dùng thử có một số hạn chế. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng.
+**Aspose.PDF for Java được sử dụng để làm gì?**  
+Đây là thư viện dùng để tạo, chỉnh sửa và hiển thị các tệp PDF theo chương trình bằng Java.
 
-3. **Làm thế nào để tùy chỉnh thêm giao diện của FloatingBox?**
-   - Khám phá thêm các thuộc tính như `setPadding` Và `setWidth` để tinh chỉnh thiết kế của bạn.
+**Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**  
+Có, nhưng phiên bản dùng thử có một số hạn chế. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng.
 
-4. **Một số vấn đề thường gặp khi thiết lập hình nền trong tệp PDF là gì?**
-   - Đường dẫn tệp không chính xác hoặc định dạng không được hỗ trợ có thể dẫn đến lỗi; hãy đảm bảo khả năng tương thích với Aspose.PDF.
+**Làm thế nào để tùy chỉnh thêm giao diện của FloatingBox?**  
+Khám phá thêm các thuộc tính như `setPadding` Và `setWidth` để tinh chỉnh thiết kế của bạn.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) Và [Trang tải xuống](https://releases.aspose.com/pdf/java/).
+**Một số vấn đề thường gặp khi thiết lập hình nền trong tệp PDF là gì?**  
+Đường dẫn tệp không chính xác hoặc định dạng không được hỗ trợ có thể dẫn đến lỗi; hãy đảm bảo khả năng tương thích với Aspose.PDF.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) Và [Trang tải xuống](https://releases.aspose.com/pdf/java/).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java PDF Aspose](https://reference.aspose.com/pdf/java/)

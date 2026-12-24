@@ -175,20 +175,20 @@ Klaar om je nieuwe kennis in de praktijk te brengen? Duik dieper in de documenta
 
 ## FAQ-sectie
 
-1. **Wat zijn XMP-metadata en waarom zijn ze belangrijk?**
-   - XMP (eXtensible Metadata Platform) biedt gestandaardiseerde metadata voor digitale documenten. Het is cruciaal voor het beheer van documenteigenschappen zoals auteurschap en aanmaakdatum.
+**Wat zijn XMP-metadata en waarom zijn ze belangrijk?**  
+XMP (eXtensible Metadata Platform) biedt gestandaardiseerde metadata voor digitale documenten. Het is cruciaal voor het beheer van documenteigenschappen zoals auteurschap en aanmaakdatum.
 
-2. **Kan ik bestaande XMP-metadata wijzigen met Aspose.PDF?**
-   - Ja, met Aspose.PDF kunt u niet alleen XMP-metagegevens uit PDF-bestanden extraheren, maar ook wijzigen.
+**Kan ik bestaande XMP-metadata wijzigen met Aspose.PDF?**  
+Ja, met Aspose.PDF kunt u niet alleen XMP-metagegevens uit PDF-bestanden extraheren, maar ook wijzigen.
 
-3. **Zijn er beperkingen aan de grootte en het type PDF-bestanden die ik met Aspose.PDF kan verwerken?**
-   - Hoewel Aspose.PDF een breed scala aan PDF-bestanden ondersteunt, kunnen de prestaties variëren afhankelijk van de complexiteit van het bestand en de systeembronnen.
+**Zijn er beperkingen aan de grootte en het type PDF-bestanden die ik met Aspose.PDF kan verwerken?**  
+Hoewel Aspose.PDF een breed scala aan PDF-bestanden ondersteunt, kunnen de prestaties variëren afhankelijk van de complexiteit van het bestand en de systeembronnen.
 
-4. **Hoe los ik problemen op als het extraheren van metagegevens mislukt?**
-   - Zorg ervoor dat uw PDF XMP-gegevens bevat. Controleer of de bibliotheek correct is geïnstalleerd en de bestandspaden correct zijn.
+**Hoe los ik problemen op als het extraheren van metagegevens mislukt?**  
+Zorg ervoor dat uw PDF XMP-gegevens bevat. Controleer of de bibliotheek correct is geïnstalleerd en de bestandspaden correct zijn.
 
-5. **Kan Aspose.PDF versleutelde PDF-bestanden verwerken voor metadata-extractie?**
-   - Ja, mits u over de benodigde decoderingssleutels of wachtwoorden beschikt.
+**Kan Aspose.PDF versleutelde PDF-bestanden verwerken voor metadata-extractie?**  
+Ja, mits u over de benodigde decoderingssleutels of wachtwoorden beschikt.
 
 ## Bronnen
 

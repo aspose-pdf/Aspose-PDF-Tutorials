@@ -195,20 +195,20 @@ In deze tutorial heb je geleerd hoe je tekst in PDF's kunt maken en bewerken met
 
 ## FAQ-sectie
 
-1. **Hoe kan ik het lettertype veranderen?**
-   - Gebruik `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` om een nieuw lettertype in te stellen.
+**Hoe kan ik het lettertype veranderen?**  
+Gebruik `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` om een nieuw lettertype in te stellen.
 
-2. **Wat moet ik doen als mijn tekst niet goed wordt weergegeven?**
-   - Zorg ervoor dat alle vereiste lettertypen zijn geïnstalleerd en toegankelijk zijn voor uw toepassing.
+**Wat moet ik doen als mijn tekst niet goed wordt weergegeven?**  
+Zorg ervoor dat alle vereiste lettertypen zijn geïnstalleerd en toegankelijk zijn voor uw toepassing.
 
-3. **Kan ik Aspose.PDF gebruiken voor batchverwerking?**
-   - Ja, u kunt uw oplossing zo ontwerpen dat u meerdere documenten efficiënt kunt verwerken met behulp van lussen of parallelle verwerking.
+**Kan ik Aspose.PDF gebruiken voor batchverwerking?**  
+Ja, u kunt uw oplossing zo ontwerpen dat u meerdere documenten efficiënt kunt verwerken met behulp van lussen of parallelle verwerking.
 
-4. **Wordt er ondersteuning geboden voor verschillende PDF-versies?**
-   - Aspose.PDF ondersteunt diverse PDF-standaarden. Zorg voor compatibiliteit door indien nodig de gewenste versie op te geven tijdens het maken van het document.
+**Wordt er ondersteuning geboden voor verschillende PDF-versies?**  
+Aspose.PDF ondersteunt diverse PDF-standaarden. Zorg voor compatibiliteit door indien nodig de gewenste versie op te geven tijdens het maken van het document.
 
-5. **Hoe verkrijg ik een tijdelijk rijbewijs?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen en de beperkingen van het proces op te heffen.
+**Hoe verkrijg ik een tijdelijk rijbewijs?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen en de beperkingen van het proces op te heffen.
 
 ## Bronnen
 - **Documentatie**: Ontdek de uitgebreide API-documentatie op [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/).

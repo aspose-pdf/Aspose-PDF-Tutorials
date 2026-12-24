@@ -172,20 +172,20 @@ Ora hai imparato a creare annotazioni di riga utilizzando Aspose.PDF per .NET. S
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - Utilizzare uno qualsiasi dei gestori di pacchetti descritti nella sezione di configurazione.
+**Come faccio a installare Aspose.PDF per .NET?**  
+Utilizzare uno qualsiasi dei gestori di pacchetti descritti nella sezione di configurazione.
 
-2. **Posso personalizzare i colori e gli stili delle linee?**
-   - Sì, proprietà come `LineColor` E `Dash` consentono la personalizzazione completa.
+**Posso personalizzare i colori e gli stili delle linee?**  
+Sì, proprietà come `LineColor` E `Dash` consentono la personalizzazione completa.
 
-3. **Quali sono alcuni casi d'uso per le annotazioni?**
-   - Le annotazioni possono essere utilizzate per evidenziare il testo, tracciare linee o aggiungere commenti ai PDF.
+**Quali sono alcuni casi d'uso per le annotazioni?**  
+Le annotazioni possono essere utilizzate per evidenziare il testo, tracciare linee o aggiungere commenti ai PDF.
 
-4. **Come posso gestire le licenze per Aspose.PDF?**
-   - Ottenere una licenza temporanea o completa dal [Sito web di Aspose](https://purchase.aspose.com/buy).
+**Come posso gestire le licenze per Aspose.PDF?**  
+Ottenere una licenza temporanea o completa dal [Sito web di Aspose](https://purchase.aspose.com/buy).
 
-5. **Cosa succede se le mie annotazioni non vengono visualizzate correttamente?**
-   - Assicurati che le tue coordinate e le tue proprietà siano impostate correttamente; controlla eventuali eccezioni nella console.
+**Cosa succede se le mie annotazioni non vengono visualizzate correttamente?**  
+Assicurati che le tue coordinate e le tue proprietà siano impostate correttamente; controlla eventuali eccezioni nella console.
 
 ## Risorse
 

@@ -105,16 +105,21 @@ Az útmutató követésével megtanultad, hogyan csökkentheted hatékonyan a PD
 Fedezze fel az Aspose.PDF további funkcióit az átfogó dokumentációjának elolvasásával, és kísérletezzen a különböző optimalizálási beállításokkal.
 
 ## GYIK szekció
-1. **Mi az előnye a PDF fájlok méretének csökkentésének?**
-   - Csökkenti a fájlméretet, javítja a tárolási hatékonyságot és a megoszthatóságot.
-2. **Továbbra is megtekinthetek jó minőségű képeket tömörítés után?**
-   - Igen, az Aspose.PDF optimalizál a képminőség jelentős romlása nélkül.
-3. **Szükséges licenccel rendelkezni minden funkcióhoz?**
-   - A próbaidőszakon túli teljes funkcionalitás eléréséhez ideiglenes vagy teljes licenc szükséges.
-4. **Hogyan befolyásolja ez a meglévő PDF-jegyzeteket?**
-   - megjegyzések megmaradnak, kivéve, ha az optimalizálás során explicit módon eltávolítják őket.
-5. **Automatizálhatom ezt a folyamatot kötegelt módban?**
-   - Igen, szkriptelje ezeket a műveleteket több fájl hatékony kezeléséhez.
+
+**Mi az előnye a PDF fájlok méretének csökkentésének?**  
+Csökkenti a fájlméretet, javítja a tárolási hatékonyságot és a megoszthatóságot.
+
+**Továbbra is megtekinthetek jó minőségű képeket tömörítés után?**  
+Igen, az Aspose.PDF optimalizál a képminőség jelentős romlása nélkül.
+
+**Szükséges licenccel rendelkezni minden funkcióhoz?**  
+A próbaidőszakon túli teljes funkcionalitás eléréséhez ideiglenes vagy teljes licenc szükséges.
+
+**Hogyan befolyásolja ez a meglévő PDF-jegyzeteket?**  
+megjegyzések megmaradnak, kivéve, ha az optimalizálás során explicit módon eltávolítják őket.
+
+**Automatizálhatom ezt a folyamatot kötegelt módban?**  
+Igen, szkriptelje ezeket a műveleteket több fájl hatékony kezeléséhez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

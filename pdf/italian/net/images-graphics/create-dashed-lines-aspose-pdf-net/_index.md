@@ -139,20 +139,21 @@ In questo tutorial, hai imparato a creare linee tratteggiate nei PDF utilizzando
 - Per casi d'uso più ampi, si consiglia di integrare la generazione di PDF in applicazioni web o desktop.
 
 ## Sezione FAQ
-1. **Come faccio a cambiare il colore di una linea tratteggiata?**
-   - Imposta il `GraphInfo.Color` proprietà a qualsiasi valido `Aspose.Pdf.Color`.
 
-2. **Posso creare linee tratteggiate con motivi più complessi?**
-   - Sì, regola il `DashArray` array per definire modelli personalizzati.
+**Come faccio a cambiare il colore di una linea tratteggiata?**  
+Imposta il `GraphInfo.Color` proprietà a qualsiasi valido `Aspose.Pdf.Color`.
 
-3. **Cosa succede se il mio documento non viene salvato correttamente?**
-   - Assicurati che il percorso del file sia corretto e scrivibile e controlla eventuali eccezioni durante il salvataggio.
+**Posso creare linee tratteggiate con motivi più complessi?**  
+Sì, regola il `DashArray` array per definire modelli personalizzati.
 
-4. **Aspose.PDF è adatto alla generazione di PDF in grandi volumi?**
-   - Assolutamente! È progettato per garantire prestazioni e scalabilità nelle applicazioni aziendali.
+**Cosa succede se il mio documento non viene salvato correttamente?**  
+Assicurati che il percorso del file sia corretto e scrivibile e controlla eventuali eccezioni durante il salvataggio.
 
-5. **Come posso gestire i problemi di licenza durante lo sviluppo?**
-   - Utilizza una licenza temporanea per testare completamente le funzionalità senza limitazioni.
+**Aspose.PDF è adatto alla generazione di PDF in grandi volumi?**  
+Assolutamente! È progettato per garantire prestazioni e scalabilità nelle applicazioni aziendali.
+
+**Come posso gestire i problemi di licenza durante lo sviluppo?**  
+Utilizza una licenza temporanea per testare completamente le funzionalità senza limitazioni.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.PDF per .NET](https://reference.aspose.com/pdf/net/)

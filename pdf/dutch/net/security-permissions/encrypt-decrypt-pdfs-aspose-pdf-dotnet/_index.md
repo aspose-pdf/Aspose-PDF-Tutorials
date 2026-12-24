@@ -140,20 +140,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF-documenten veilig kunt
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen gebruikerswachtwoorden en eigenaarswachtwoorden?**
-   - Met het gebruikerswachtwoord beperkt u de toegang tot het document, terwijl u met het eigenaarswachtwoord machtigingen voor bijvoorbeeld bewerken of afdrukken beheert.
+**Wat is het verschil tussen gebruikerswachtwoorden en eigenaarswachtwoorden?**  
+Met het gebruikerswachtwoord beperkt u de toegang tot het document, terwijl u met het eigenaarswachtwoord machtigingen voor bijvoorbeeld bewerken of afdrukken beheert.
 
-2. **Kan ik PDF's versleutelen met andere algoritmen dan RC4x128?**
-   - Ja, Aspose.PDF ondersteunt verschillende encryptie-algoritmen, waaronder AESx256.
+**Kan ik PDF's versleutelen met andere algoritmen dan RC4x128?**  
+Ja, Aspose.PDF ondersteunt verschillende encryptie-algoritmen, waaronder AESx256.
 
-3. **Hoe beheer ik licenties voor Aspose.PDF in een grote organisatie?**
-   - Koop een groot aantal licenties en verdeel ze indien nodig onder uw ontwikkelteams.
+**Hoe beheer ik licenties voor Aspose.PDF in een grote organisatie?**  
+Koop een groot aantal licenties en verdeel ze indien nodig onder uw ontwikkelteams.
 
-4. **Is het mogelijk om alleen specifieke pagina's van een PDF te versleutelen?**
-   - Aspose.PDF ondersteunt momenteel encryptie van het hele document. U kunt documenten echter indien nodig opsplitsen in afzonderlijke bestanden voordat u encryptie toepast.
+**Is het mogelijk om alleen specifieke pagina's van een PDF te versleutelen?**  
+Aspose.PDF ondersteunt momenteel encryptie van het hele document. U kunt documenten echter indien nodig opsplitsen in afzonderlijke bestanden voordat u encryptie toepast.
 
-5. **Wat moet ik doen als het document niet kan worden ontsleuteld met het juiste eigenaarswachtwoord?**
-   - Controleer of uw wachtwoord geen typefouten bevat en of het PDF-bestand mogelijk beschadigd is.
+**Wat moet ik doen als het document niet kan worden ontsleuteld met het juiste eigenaarswachtwoord?**  
+Controleer of uw wachtwoord geen typefouten bevat en of het PDF-bestand mogelijk beschadigd is.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

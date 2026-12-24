@@ -130,20 +130,20 @@ Untuk memperdalam pemahaman Anda tentang kemampuan Aspose.PDF, pertimbangkan unt
 
 ## Bagian FAQ
 
-1. **Apa itu tata letak N-up?**
-   - Tata letak N-up mengatur beberapa halaman menjadi satu halaman dengan beberapa kolom dan baris untuk mengurangi panjang dokumen dan biaya pencetakan.
-   
-2. **Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
+**Apa itu tata letak N-up?**  
+Tata letak N-up mengatur beberapa halaman menjadi satu halaman dengan beberapa kolom dan baris untuk mengurangi panjang dokumen dan biaya pencetakan.
 
-3. **Apakah mungkin untuk menyesuaikan jumlah kolom dan baris untuk tata letak N-up saya?**
-   - Tentu saja! Sesuaikan parameter ini sesuai kebutuhan menggunakan `nUpRows` Dan `nUpColumns`.
+**Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
 
-4. **Bagaimana cara menangani berkas PDF besar saat membuat tata letak N-up?**
-   - Memanfaatkan teknik manajemen memori seperti membuang objek dengan `using` pernyataan untuk mengoptimalkan kinerja.
+**Apakah mungkin untuk menyesuaikan jumlah kolom dan baris untuk tata letak N-up saya?**  
+Tentu saja! Sesuaikan parameter ini sesuai kebutuhan menggunakan `nUpRows` Dan `nUpColumns`.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.PDF?**
-   - Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk rincian dan contoh yang lengkap.
+**Bagaimana cara menangani berkas PDF besar saat membuat tata letak N-up?**  
+Memanfaatkan teknik manajemen memori seperti membuang objek dengan `using` pernyataan untuk mengoptimalkan kinerja.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.PDF?**  
+Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk rincian dan contoh yang lengkap.
 
 ## Sumber daya
 

@@ -173,20 +173,20 @@ Co dalej? Odkryj więcej funkcji w [Dokumentacja Aspose](https://reference.aspos
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Stosuj techniki oszczędzające pamięć, takie jak: `MemoryStream` i zoptymalizować współczynniki skali pod kątem wydajności.
-   
-2. **Czy mogę wyodrębnić tekst z plików PDF chronionych hasłem?**
-   - Tak, użyj `Document` konstruktor akceptujący parametr hasła.
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Stosuj techniki oszczędzające pamięć, takie jak: `MemoryStream` i zoptymalizować współczynniki skali pod kątem wydajności.
 
-3. **Jaki jest najlepszy sposób radzenia sobie z błędami podczas ekstrakcji?**
-   - Zaimplementuj bloki try-catch wokół logiki ekstrakcji i rejestruj szczegółowe komunikaty o błędach w celu rozwiązywania problemów.
+**Czy mogę wyodrębnić tekst z plików PDF chronionych hasłem?**  
+Tak, użyj `Document` konstruktor akceptujący parametr hasła.
 
-4. **Jak mogę poprawić dokładność wyodrębniania tekstu?**
-   - Dopasuj współczynniki skali i rozmiar czcionki na podstawie cech dokumentu.
+**Jaki jest najlepszy sposób radzenia sobie z błędami podczas ekstrakcji?**  
+Zaimplementuj bloki try-catch wokół logiki ekstrakcji i rejestruj szczegółowe komunikaty o błędach w celu rozwiązywania problemów.
 
-5. **Czy Aspose.PDF nadaje się do zastosowań w czasie rzeczywistym?**
-   - Tak, dzięki optymalizacji wydajności doskonale nadaje się do środowisk o dużych wymaganiach.
+**Jak mogę poprawić dokładność wyodrębniania tekstu?**  
+Dopasuj współczynniki skali i rozmiar czcionki na podstawie cech dokumentu.
+
+**Czy Aspose.PDF nadaje się do zastosowań w czasie rzeczywistym?**  
+Tak, dzięki optymalizacji wydajności doskonale nadaje się do środowisk o dużych wymaganiach.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

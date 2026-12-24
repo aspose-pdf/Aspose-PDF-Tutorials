@@ -144,16 +144,20 @@ Artık Aspose.PDF .NET kullanarak PDF'leri yükleme ve düzenleme temellerinde u
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Tercih ettiğiniz paket yöneticisini kullanarak "Aspose.PDF for .NET Kurulumu" bölümündeki kurulum talimatlarını izleyin.
-2. **Aspose.PDF ile birden fazla sayfayı aynı anda düzenleyebilir miyim?**
-   - Evet, tekrarla `doc.Pages` tek bir belgenin birden fazla sayfasına değişiklikleri uygulamak.
-3. **XYZExplicitDestination nedir?**
-   - PDF sayfasında koordinatları ve yakınlaştırma seviyelerini belirleyerek hassas navigasyona olanak sağlayan bir hedef türüdür.
-4. **Ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**
-   - Ücretsiz denemede filigran veya özelliklere süreli erişim gibi kullanım kısıtlamaları olabilir.
-5. **PDF'leri düzenlerken hataları nasıl düzeltebilirim?**
-   - Kodunuzun etrafına try-catch blokları uygulayın ve belirli istisnaların işlenmesi için Aspose.PDF belgelerine başvurun.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Tercih ettiğiniz paket yöneticisini kullanarak "Aspose.PDF for .NET Kurulumu" bölümündeki kurulum talimatlarını izleyin.
+
+**Aspose.PDF ile birden fazla sayfayı aynı anda düzenleyebilir miyim?**  
+Evet, tekrarla `doc.Pages` tek bir belgenin birden fazla sayfasına değişiklikleri uygulamak.
+
+**XYZExplicitDestination nedir?**  
+PDF sayfasında koordinatları ve yakınlaştırma seviyelerini belirleyerek hassas navigasyona olanak sağlayan bir hedef türüdür.
+
+**Ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**  
+Ücretsiz denemede filigran veya özelliklere süreli erişim gibi kullanım kısıtlamaları olabilir.
+
+**PDF'leri düzenlerken hataları nasıl düzeltebilirim?**  
+Kodunuzun etrafına try-catch blokları uygulayın ve belirli istisnaların işlenmesi için Aspose.PDF belgelerine başvurun.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

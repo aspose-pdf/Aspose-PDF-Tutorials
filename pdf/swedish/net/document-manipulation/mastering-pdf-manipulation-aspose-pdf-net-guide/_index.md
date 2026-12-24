@@ -179,16 +179,21 @@ Du har nu bemästrat grunderna i Aspose.PDF för .NET. Från att konfigurera din
 **Uppmaning till handling:** Dyk ner i Aspose.PDF-dokumentationen [här](https://reference.aspose.com/pdf/net/) och börja implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Använd minneseffektiva metoder som `TextAbsorber` för textutvinning.
-2. **Kan Aspose.PDF stödja flertrådade operationer?**
-   - Ja, men säkerställ trådsäkerhet när du manipulerar delade resurser.
-3. **Vilka licensalternativ finns det för Aspose.PDF?**
-   - Utforska gratis provperioder, tillfälliga licenser eller köp en fullständig licens baserat på dina behov.
-4. **Hur konverterar jag PDF-filer till andra format?**
-   - Använda `SaveFormat` för att ange utdatatyper som Word eller Excel under konvertering.
-5. **Finns det stöd i communityn för Aspose.PDF-problem?**
-   - Ja, besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för hjälp.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd minneseffektiva metoder som `TextAbsorber` för textutvinning.
+
+**Kan Aspose.PDF stödja flertrådade operationer?**  
+Ja, men säkerställ trådsäkerhet när du manipulerar delade resurser.
+
+**Vilka licensalternativ finns det för Aspose.PDF?**  
+Utforska gratis provperioder, tillfälliga licenser eller köp en fullständig licens baserat på dina behov.
+
+**Hur konverterar jag PDF-filer till andra format?**  
+Använda `SaveFormat` för att ange utdatatyper som Word eller Excel under konvertering.
+
+**Finns det stöd i communityn för Aspose.PDF-problem?**  
+Ja, besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för hjälp.
 
 ## Resurser
 - **Dokumentation:** Omfattande guider och API-referenser finns tillgängliga på [Aspose-dokumentation](https://reference.aspose.com/pdf/net/).

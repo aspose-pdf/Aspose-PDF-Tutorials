@@ -145,16 +145,21 @@ Bu kılavuzu takip ederek, .NET için Aspose.PDF kullanarak bir PDF'de bir gönd
 Daha fazla araştırma için Aspose.PDF tarafından sunulan form doldurma veya açıklama yönetimi gibi diğer işlevleri daha derinlemesine incelemeyi düşünün.
 
 ## SSS Bölümü
-1. **PDF'e gönder butonu URL'si ayarlamanın amacı nedir?**
-   - PDF'lerin içine yerleştirilen formların gönderim sürecini otomatikleştirir.
-2. **Bu özelliği herhangi bir PDF düzenleyicide kullanabilir miyim?**
-   - Bu özel uygulama .NET için Aspose.PDF'i gerektirir.
-3. **Gönder düğmem çalışmıyorsa sorunu nasıl giderebilirim?**
-   - Alan adını ve URL biçimini doğrulayın; ağ bağlantısını kontrol edin.
-4. **Belge başına gönderim sayısında bir sınırlama var mı?**
-   - Doğal bir sınırlama yoktur, ancak sunucu taraflı kısıtlamalar geçerli olabilir.
-5. **Bu özellik CRM yazılımı gibi diğer sistemlerle entegre edilebilir mi?**
-   - Evet, CRM'inizin API uç noktasına gönderim URL'sini yapılandırarak.
+
+**PDF'e gönder butonu URL'si ayarlamanın amacı nedir?**  
+PDF'lerin içine yerleştirilen formların gönderim sürecini otomatikleştirir.
+
+**Bu özelliği herhangi bir PDF düzenleyicide kullanabilir miyim?**  
+Bu özel uygulama .NET için Aspose.PDF'i gerektirir.
+
+**Gönder düğmem çalışmıyorsa sorunu nasıl giderebilirim?**  
+Alan adını ve URL biçimini doğrulayın; ağ bağlantısını kontrol edin.
+
+**Belge başına gönderim sayısında bir sınırlama var mı?**  
+Doğal bir sınırlama yoktur, ancak sunucu taraflı kısıtlamalar geçerli olabilir.
+
+**Bu özellik CRM yazılımı gibi diğer sistemlerle entegre edilebilir mi?**  
+Evet, CRM'inizin API uç noktasına gönderim URL'sini yapılandırarak.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -167,20 +167,20 @@ In diesem Tutorial haben wir die Bearbeitung von PDF-Anmerkungen mit Aspose.PDF 
 
 ## FAQ-Bereich
 
-1. **Wie ändere ich Anmerkungen in einer PDF-Datei mit C#?**
-   - Verwenden `PdfAnnotationEditor` und seine Methoden zum Laden, Ändern und Speichern Ihrer PDF-Datei mit aktualisierten Anmerkungen.
+**Wie ändere ich Anmerkungen in einer PDF-Datei mit C#?**  
+Verwenden `PdfAnnotationEditor` und seine Methoden zum Laden, Ändern und Speichern Ihrer PDF-Datei mit aktualisierten Anmerkungen.
 
-2. **Kann ich bestimmte Arten von Anmerkungen löschen?**
-   - Ja, verwenden Sie die `DeleteAnnotation` Methode, die den Typ angibt, den Sie entfernen möchten.
+**Kann ich bestimmte Arten von Anmerkungen löschen?**  
+Ja, verwenden Sie die `DeleteAnnotation` Methode, die den Typ angibt, den Sie entfernen möchten.
 
-3. **Welche praktischen Anwendungen gibt es für die Anmerkungsfunktionen von Aspose.PDF?**
-   - Zu den Anwendungen gehören Dokumentenprüfung, Verbesserung von Lehrmaterial, Verwaltung juristischer Dokumente, Projektverfolgung und Marketing.
+**Welche praktischen Anwendungen gibt es für die Anmerkungsfunktionen von Aspose.PDF?**  
+Zu den Anwendungen gehören Dokumentenprüfung, Verbesserung von Lehrmaterial, Verwaltung juristischer Dokumente, Projektverfolgung und Marketing.
 
-4. **Wie kann ich Anmerkungen aus einer anderen PDF-Datei importieren?**
-   - Nutzen Sie die `ImportAnnotations` Methode, um Anmerkungen in Ihr aktuelles Dokument einzufügen.
+**Wie kann ich Anmerkungen aus einer anderen PDF-Datei importieren?**  
+Nutzen Sie die `ImportAnnotations` Methode, um Anmerkungen in Ihr aktuelles Dokument einzufügen.
 
-5. **Gibt es Leistungsaspekte bei der Arbeit mit großen PDFs?**
-   - Ja, sorgen Sie für eine effiziente Ressourcennutzung, indem Sie Objekte ordnungsgemäß entsorgen, und ziehen Sie für eine bessere Leistung die Stapelverarbeitung in Betracht.
+**Gibt es Leistungsaspekte bei der Arbeit mit großen PDFs?**  
+Ja, sorgen Sie für eine effiziente Ressourcennutzung, indem Sie Objekte ordnungsgemäß entsorgen, und ziehen Sie für eine bessere Leistung die Stapelverarbeitung in Betracht.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

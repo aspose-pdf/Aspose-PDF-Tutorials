@@ -175,9 +175,12 @@ Bu kılavuzu takip ederek, .NET için Aspose.PDF kullanarak PDF'leri dijital ola
 PDF işleme yeteneklerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **.pfx dosyası nedir ve dijital imzalar için neden buna ihtiyacım var?**
-   - .pfx dosyası, belgelerin imzalanmasında kullanılan dijital sertifikaların oluşturulması için gerekli olan özel anahtarı içerir.
-2. **Aspose.PDF'i aynı anda birden fazla PDF'i imzalamak için kullanabilir miyim?**
-   - Evet, toplu işleme tekniklerini kullanarak imzalama sürecini yinelemeli olarak uygulayarak birden fazla PDF dosyası arasında geçiş yapabilirsiniz.
-3. **İmza doğrulaması sırasında farklı erişim izin türlerini nasıl işlerim?**
-   - Kullanmak `DocMDPAccessPermissions` İmzalanmış belgeleri doğrularken çeşitli izin düzeylerini belirlemek ve kontrol etmek.
+
+**.pfx dosyası nedir ve dijital imzalar için neden buna ihtiyacım var?**  
+.pfx dosyası, belgelerin imzalanmasında kullanılan dijital sertifikaların oluşturulması için gerekli olan özel anahtarı içerir.
+
+**Aspose.PDF'i aynı anda birden fazla PDF'i imzalamak için kullanabilir miyim?**  
+Evet, toplu işleme tekniklerini kullanarak imzalama sürecini yinelemeli olarak uygulayarak birden fazla PDF dosyası arasında geçiş yapabilirsiniz.
+
+**İmza doğrulaması sırasında farklı erişim izin türlerini nasıl işlerim?**  
+Kullanmak `DocMDPAccessPermissions` İmzalanmış belgeleri doğrularken çeşitli izin düzeylerini belirlemek ve kontrol etmek.

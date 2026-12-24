@@ -152,16 +152,21 @@ Ebben az oktatóanyagban megtanultad, hogyan számolhatod az oldalakat egy PDF d
 - Kísérletezz a kód módosításával, hogy az különböző típusú tartalmakat kezeljen a dokumentumaidban.
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for .NET fájlt?**
-   - Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszthessenek és manipulálhassanak PDF fájlokat.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt a gépemre?**
-   - A NuGet csomagkezelőn keresztül telepítheted a következő paranccsal: `Install-Package Aspose.PDF`.
-3. **Szükségem van licencre az Aspose.PDF fájlhoz?**
-   - Ingyenes próbaverzió érhető el, de a korlátozás nélküli éles használathoz ideiglenes licencet kell vásárolnia vagy igényelnie.
-4. **Meg tudom számolni az oldalakat egy meglévő PDF dokumentumban?**
-   - Igen, egyszerűen töltse be a dokumentumot a `Document doc = new Document("yourfile.pdf");` és akkor kapd meg az oldalszámot `doc.Pages.Count`.
-5. **Milyen gyakori problémák merülnek fel az Aspose.PDF for .NET használatakor?**
-   - Gyakori problémák lehetnek a helytelen licencbeállítás, a verzióeltérések vagy a fájlelérési útvonalak hibái.
+
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszthessenek és manipulálhassanak PDF fájlokat.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt a gépemre?**  
+A NuGet csomagkezelőn keresztül telepítheted a következő paranccsal: `Install-Package Aspose.PDF`.
+
+**Szükségem van licencre az Aspose.PDF fájlhoz?**  
+Ingyenes próbaverzió érhető el, de a korlátozás nélküli éles használathoz ideiglenes licencet kell vásárolnia vagy igényelnie.
+
+**Meg tudom számolni az oldalakat egy meglévő PDF dokumentumban?**  
+Igen, egyszerűen töltse be a dokumentumot a `Document doc = new Document("yourfile.pdf");` és akkor kapd meg az oldalszámot `doc.Pages.Count`.
+
+**Milyen gyakori problémák merülnek fel az Aspose.PDF for .NET használatakor?**  
+Gyakori problémák lehetnek a helytelen licencbeállítás, a verzióeltérések vagy a fájlelérési útvonalak hibái.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -196,20 +196,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Tabellenseitenumbrüche mit Aspose
 
 ## FAQ-Bereich (H2)
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Es handelt sich um eine umfassende Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente mit C# zu erstellen, zu ändern und zu konvertieren.
-   
-2. **Wie verarbeite ich große Datensätze, ohne Tabellen zu beschädigen?**
-   - Erwägen Sie, die Daten auf mehrere Seiten aufzuteilen oder das Tabellenlayout anzupassen.
+**Was ist Aspose.PDF für .NET?**  
+Es handelt sich um eine umfassende Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente mit C# zu erstellen, zu ändern und zu konvertieren.
 
-3. **Kann Aspose.PDF verschiedene PDF-Versionen verwalten?**
-   - Ja, es unterstützt eine breite Palette von PDF-Spezifikationen.
+**Wie verarbeite ich große Datensätze, ohne Tabellen zu beschädigen?**  
+Erwägen Sie, die Daten auf mehrere Seiten aufzuteilen oder das Tabellenlayout anzupassen.
 
-4. **Was ist, wenn meine Tische trotz Anpassungen immer noch kaputt gehen?**
-   - Suchen Sie nach versteckten Formatierungsproblemen und überprüfen Sie die Einstellungen der Dokumentstruktur.
+**Kann Aspose.PDF verschiedene PDF-Versionen verwalten?**  
+Ja, es unterstützt eine breite Palette von PDF-Spezifikationen.
 
-5. **Ist Aspose.PDF mit .NET Core kompatibel?**
-   - Absolut, es wurde entwickelt, um moderne .NET-Anwendungen einschließlich .NET Core zu unterstützen.
+**Was ist, wenn meine Tische trotz Anpassungen immer noch kaputt gehen?**  
+Suchen Sie nach versteckten Formatierungsproblemen und überprüfen Sie die Einstellungen der Dokumentstruktur.
+
+**Ist Aspose.PDF mit .NET Core kompatibel?**  
+Absolut, es wurde entwickelt, um moderne .NET-Anwendungen einschließlich .NET Core zu unterstützen.
 
 ## Ressourcen
 

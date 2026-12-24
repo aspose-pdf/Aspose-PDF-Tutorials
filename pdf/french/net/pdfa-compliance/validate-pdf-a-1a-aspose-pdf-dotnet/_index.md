@@ -111,16 +111,21 @@ Vous avez appris à valider les normes PDF/A-1a avec Aspose.PDF pour .NET. Cette
 **Appel à l'action :** Implémentez cette solution dans votre projet dès aujourd’hui pour garantir la conformité !
 
 ## Section FAQ
-1. **Qu'est-ce que PDF/A-1a ?**
-   - Un sous-ensemble de la norme ISO 19005 pour l'archivage à long terme.
-2. **Puis-je valider d’autres normes PDF avec Aspose.PDF ?**
-   - Oui, y compris PDF/A-1b et PDF/X.
-3. **Une licence est-elle requise pour utiliser Aspose.PDF ?**
-   - Un essai gratuit est disponible ; pour la production, acquérez une licence.
-4. **Comment résoudre les erreurs de validation ?**
-   - Consultez le fichier de résultats XML pour obtenir des messages d’erreur détaillés.
-5. **Ce code peut-il être utilisé dans des applications commerciales ?**
-   - Oui, avec une licence Aspose appropriée.
+
+**Qu'est-ce que PDF/A-1a ?**  
+Un sous-ensemble de la norme ISO 19005 pour l'archivage à long terme.
+
+**Puis-je valider d’autres normes PDF avec Aspose.PDF ?**  
+Oui, y compris PDF/A-1b et PDF/X.
+
+**Une licence est-elle requise pour utiliser Aspose.PDF ?**  
+Un essai gratuit est disponible ; pour la production, acquérez une licence.
+
+**Comment résoudre les erreurs de validation ?**  
+Consultez le fichier de résultats XML pour obtenir des messages d’erreur détaillés.
+
+**Ce code peut-il être utilisé dans des applications commerciales ?**  
+Oui, avec une licence Aspose appropriée.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

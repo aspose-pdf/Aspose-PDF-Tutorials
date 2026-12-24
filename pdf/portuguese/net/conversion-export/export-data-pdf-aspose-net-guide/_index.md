@@ -127,16 +127,20 @@ Sinta-se à vontade para implementar esta solução em seus projetos e veja como
 
 ## Seção de perguntas frequentes
 
-1. **Posso exportar dados de vários PDFs de uma só vez?**
-   - Sim, você pode percorrer uma coleção de arquivos PDF e aplicar o `ExportFdf` método individualmente.
-2. **E se meus campos de formulário não estiverem sendo exportados corretamente?**
-   - Verifique se todos os nomes de campos correspondem exatamente no seu documento PDF; a diferenciação entre maiúsculas e minúsculas é importante.
-3. **O Aspose.PDF para .NET é compatível com outras linguagens de programação?**
-   - Sim, está disponível para Java e C++, entre outros.
-4. **Como posso lidar com PDFs criptografados?**
-   - Use o `Document` classe para desbloquear o PDF antes de acessar os campos do formulário.
-5. **E se eu precisar exportar dados para formatos diferentes de FDF?**
-   - O Aspose.PDF suporta vários formatos de saída; consulte a documentação para alternativas como XFA ou XML.
+**Posso exportar dados de vários PDFs de uma só vez?**  
+Sim, você pode percorrer uma coleção de arquivos PDF e aplicar o `ExportFdf` método individualmente.
+
+**E se meus campos de formulário não estiverem sendo exportados corretamente?**  
+Verifique se todos os nomes de campos correspondem exatamente no seu documento PDF; a diferenciação entre maiúsculas e minúsculas é importante.
+
+**O Aspose.PDF para .NET é compatível com outras linguagens de programação?**  
+Sim, está disponível para Java e C++, entre outros.
+
+**Como posso lidar com PDFs criptografados?**  
+Use o `Document` classe para desbloquear o PDF antes de acessar os campos do formulário.
+
+**E se eu precisar exportar dados para formatos diferentes de FDF?**  
+O Aspose.PDF suporta vários formatos de saída; consulte a documentação para alternativas como XFA ou XML.
 
 ## Recursos
 

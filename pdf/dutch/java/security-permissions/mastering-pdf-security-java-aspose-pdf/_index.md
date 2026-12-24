@@ -183,20 +183,20 @@ Probeer documentprivileges te implementeren in uw volgende project met Aspose.PD
 
 ### Veelgestelde vragen
 
-1. **Wat is DocumentPrivilege?**
-   - Het is een klasse in Aspose.PDF waarmee u kunt definiëren welke acties zijn toegestaan in een PDF-document.
+**Wat is DocumentPrivilege?**  
+Het is een klasse in Aspose.PDF waarmee u kunt definiëren welke acties zijn toegestaan in een PDF-document.
 
-2. **Kan ik specifieke gebruikers toegang geven tot bepaalde delen van een PDF?**
-   - Ja, door de juiste rechten in te stellen en wachtwoordbeveiliging te gebruiken.
+**Kan ik specifieke gebruikers toegang geven tot bepaalde delen van een PDF?**  
+Ja, door de juiste rechten in te stellen en wachtwoordbeveiliging te gebruiken.
 
-3. **Hoe ga ik om met fouten bij het toekennen van rechten?**
-   - Controleer op uitzonderingen tijdens de `bindPdf` of `setPrivilege` bewerkingen en zorg ervoor dat uw bestandspaden correct zijn.
+**Hoe ga ik om met fouten bij het toekennen van rechten?**  
+Controleer op uitzonderingen tijdens de `bindPdf` of `setPrivilege` bewerkingen en zorg ervoor dat uw bestandspaden correct zijn.
 
-4. **Is het mogelijk om machtigingen te wijzigen nadat een document is gedeeld?**
-   - Ja, maar u moet eerst de juiste machtigingen instellen of deze wijzigen met de functies van Aspose.PDF.
+**Is het mogelijk om machtigingen te wijzigen nadat een document is gedeeld?**  
+Ja, maar u moet eerst de juiste machtigingen instellen of deze wijzigen met de functies van Aspose.PDF.
 
-5. **Welke invloed heeft het instellen van rechten op de PDF-grootte?**
-   - Privilege-instellingen hebben geen grote invloed op de bestandsgrootte. Ze veranderen voornamelijk de metagegevens.
+**Welke invloed heeft het instellen van rechten op de PDF-grootte?**  
+Privilege-instellingen hebben geen grote invloed op de bestandsgrootte. Ze veranderen voornamelijk de metagegevens.
 
 ## Bronnen
 

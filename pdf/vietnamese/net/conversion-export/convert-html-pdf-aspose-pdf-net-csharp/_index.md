@@ -141,13 +141,18 @@ Xin chúc mừng! Bây giờ bạn đã thành thạo việc tạo các yêu c�
 - Tích hợp giải pháp này vào các dự án hoặc quy trình làm việc lớn hơn.
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn. Chia sẻ kinh nghiệm và bất kỳ tùy chỉnh nào bạn thực hiện!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Aspose.PDF for .NET là một thư viện mạnh mẽ để tạo, xử lý và chuyển đổi tài liệu PDF theo chương trình.
-2. **Tôi có thể chuyển đổi các trang HTML có JavaScript thành PDF bằng phương pháp này không?**
-   - Có, nhưng hãy đảm bảo tất cả các tập lệnh được thực thi trước khi chuyển đổi để nắm bắt trạng thái hiển thị cuối cùng của nội dung HTML.
-3. **Làm thế nào để xử lý hiệu quả các phản hồi HTTP lớn?**
-   - Truyền dữ liệu theo từng đợt và xử lý từng phần thay vì tải mọi thứ vào bộ nhớ cùng một lúc.
-4. **Tôi phải làm sao nếu tệp PDF của tôi cần định dạng hoặc kiểu dáng cụ thể?**
-   - Tùy chỉnh bằng API mở rộng của Aspose.PDF để điều chỉnh kiểu dáng, phông chữ, bố cục, v.v.
-5. **Tôi có thể sử dụng phương pháp này với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose.PDF có sẵn cho Java, C++ và nhiều ngôn ngữ khác. Các khái niệm tương tự nhau trên mọi nền tảng.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Aspose.PDF for .NET là một thư viện mạnh mẽ để tạo, xử lý và chuyển đổi tài liệu PDF theo chương trình.
+
+**Tôi có thể chuyển đổi các trang HTML có JavaScript thành PDF bằng phương pháp này không?**  
+Có, nhưng hãy đảm bảo tất cả các tập lệnh được thực thi trước khi chuyển đổi để nắm bắt trạng thái hiển thị cuối cùng của nội dung HTML.
+
+**Làm thế nào để xử lý hiệu quả các phản hồi HTTP lớn?**  
+Truyền dữ liệu theo từng đợt và xử lý từng phần thay vì tải mọi thứ vào bộ nhớ cùng một lúc.
+
+**Tôi phải làm sao nếu tệp PDF của tôi cần định dạng hoặc kiểu dáng cụ thể?**  
+Tùy chỉnh bằng API mở rộng của Aspose.PDF để điều chỉnh kiểu dáng, phông chữ, bố cục, v.v.
+
+**Tôi có thể sử dụng phương pháp này với các ngôn ngữ lập trình khác không?**  
+Có, Aspose.PDF có sẵn cho Java, C++ và nhiều ngôn ngữ khác. Các khái niệm tương tự nhau trên mọi nền tảng.

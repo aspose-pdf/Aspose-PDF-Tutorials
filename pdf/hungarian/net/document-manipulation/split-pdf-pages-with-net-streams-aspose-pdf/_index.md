@@ -125,20 +125,20 @@ Az útmutató követésével megtanultad, hogyan oszthatsz fel PDF fájlokat egy
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hibákat PDF felosztása közben?**
-   - Gondoskodj az összes adatfolyam megfelelő kezeléséről, és használj try-catch blokkokat a kritikus műveletek körül.
+**Hogyan kezeljem a hibákat PDF felosztása közben?**  
+Gondoskodj az összes adatfolyam megfelelő kezeléséről, és használj try-catch blokkokat a kritikus műveletek körül.
 
-2. **Fel tudok osztani egy PDF-et több fájlra, különböző oldalakról kiindulva?**
-   - Igen, a PdfFileEditor használatával `SplitToPages` módszer meghatározott oldaltartományokkal.
+**Fel tudok osztani egy PDF-et több fájlra, különböző oldalakról kiindulva?**  
+Igen, a PdfFileEditor használatával `SplitToPages` módszer meghatározott oldaltartományokkal.
 
-3. **Maximum hány oldalt tudok egy művelettel kezelni?**
-   - Az Aspose.PDF for .NET hatékonyan kezeli a nagyméretű dokumentumokat, ugyanakkor figyeli a memóriahasználatot a rendkívül nagy fájlok esetében.
+**Maximum hány oldalt tudok egy művelettel kezelni?**  
+Az Aspose.PDF for .NET hatékonyan kezeli a nagyméretű dokumentumokat, ugyanakkor figyeli a memóriahasználatot a rendkívül nagy fájlok esetében.
 
-4. **Hogyan szerezhetek ideiglenes engedélyt hosszabbított tesztelésre?**
-   - Látogasson el az Aspose weboldalára, és igényeljen ideiglenes licencet a vásárlási portáljukon keresztül.
+**Hogyan szerezhetek ideiglenes engedélyt hosszabbított tesztelésre?**  
+Látogasson el az Aspose weboldalára, és igényeljen ideiglenes licencet a vásárlási portáljukon keresztül.
 
-5. **Hol találok további példákat és dokumentációt a PDF-manipulációról?**
-   - A hivatalos Aspose.PDF dokumentáció átfogó útmutatókat és kódmintákat tartalmaz: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)
+**Hol találok további példákat és dokumentációt a PDF-manipulációról?**  
+A hivatalos Aspose.PDF dokumentáció átfogó útmutatókat és kódmintákat tartalmaz: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)
 
 ## Erőforrás
 

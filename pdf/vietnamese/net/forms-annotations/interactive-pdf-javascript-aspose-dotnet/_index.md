@@ -143,16 +143,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm liên kết h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng JavaScript trong tất cả các trình xem PDF không?**
-   - Hầu hết các trình xem PDF hiện đại đều hỗ trợ JavaScript cơ bản, nhưng chức năng có thể khác nhau.
-2. **Có giới hạn nào về độ phức tạp của JavaScript có thể sử dụng không?**
-   - Các tập lệnh đơn giản hơn có khả năng hoạt động trên nhiều nền tảng khác nhau; các tập lệnh phức tạp có thể gặp phải vấn đề về khả năng tương thích.
-3. **Làm thế nào để gỡ lỗi JavaScript trong PDF?**
-   - Sử dụng các công cụ dành cho nhà phát triển có sẵn trong trình xem PDF của bạn hoặc thử nghiệm các tập lệnh trong môi trường riêng biệt trước.
-4. **JavaScript có thể kích hoạt những hành động nào khác trong tệp PDF?**
-   - Bên cạnh cảnh báo, bạn có thể mở URL, điều hướng đến các phần tài liệu khác nhau và nhiều chức năng khác.
-5. **Tôi có thể sử dụng Aspose.PDF cho .NET với các giải pháp lưu trữ đám mây không?**
-   - Có, có thể tích hợp Aspose.PDF với API lưu trữ đám mây để nâng cao khả năng quản lý tài liệu.
+**Tôi có thể sử dụng JavaScript trong tất cả các trình xem PDF không?**  
+Hầu hết các trình xem PDF hiện đại đều hỗ trợ JavaScript cơ bản, nhưng chức năng có thể khác nhau.
+
+**Có giới hạn nào về độ phức tạp của JavaScript có thể sử dụng không?**  
+Các tập lệnh đơn giản hơn có khả năng hoạt động trên nhiều nền tảng khác nhau; các tập lệnh phức tạp có thể gặp phải vấn đề về khả năng tương thích.
+
+**Làm thế nào để gỡ lỗi JavaScript trong PDF?**  
+Sử dụng các công cụ dành cho nhà phát triển có sẵn trong trình xem PDF của bạn hoặc thử nghiệm các tập lệnh trong môi trường riêng biệt trước.
+
+**JavaScript có thể kích hoạt những hành động nào khác trong tệp PDF?**  
+Bên cạnh cảnh báo, bạn có thể mở URL, điều hướng đến các phần tài liệu khác nhau và nhiều chức năng khác.
+
+**Tôi có thể sử dụng Aspose.PDF cho .NET với các giải pháp lưu trữ đám mây không?**  
+Có, có thể tích hợp Aspose.PDF với API lưu trữ đám mây để nâng cao khả năng quản lý tài liệu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

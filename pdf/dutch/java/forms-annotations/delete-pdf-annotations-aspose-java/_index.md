@@ -105,16 +105,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u efficiënt alle annotaties
 **Volgende stappen**: Experimenteer met verschillende pagina's en ontdek de extra functionaliteiten die Aspose.PDF biedt.
 
 ## FAQ-sectie
-1. **Kan ik aantekeningen van alle pagina's verwijderen?**
-   - Ja, herhaal over elke pagina met behulp van een lus om de `delete()` methode over het gehele document.
-2. **Welke soorten aantekeningen kunnen worden verwijderd?**
-   - Alle door PDF ondersteunde annotatietypen (bijvoorbeeld tekst en links) kunnen worden verwijderd.
-3. **Hoe verwerk ik grote documenten efficiënt?**
-   - Verdeel de verwerking in kleinere taken en ga zorgvuldig om met het geheugengebruik.
-4. **Is Aspose.PDF geschikt voor batchverwerking?**
-   - Absoluut! De robuuste API ondersteunt de verwerking van meerdere bestanden, sequentieel of parallel.
-5. **Kunnen aantekeningen voorwaardelijk worden verwijderd?**
-   - Ja, u kunt aantekeningen filteren op basis van specifieke criteria voordat u ze verwijdert.
+
+**Kan ik aantekeningen van alle pagina's verwijderen?**  
+Ja, herhaal over elke pagina met behulp van een lus om de `delete()` methode over het gehele document.
+
+**Welke soorten aantekeningen kunnen worden verwijderd?**  
+Alle door PDF ondersteunde annotatietypen (bijvoorbeeld tekst en links) kunnen worden verwijderd.
+
+**Hoe verwerk ik grote documenten efficiënt?**  
+Verdeel de verwerking in kleinere taken en ga zorgvuldig om met het geheugengebruik.
+
+**Is Aspose.PDF geschikt voor batchverwerking?**  
+Absoluut! De robuuste API ondersteunt de verwerking van meerdere bestanden, sequentieel of parallel.
+
+**Kunnen aantekeningen voorwaardelijk worden verwijderd?**  
+Ja, u kunt aantekeningen filteren op basis van specifieke criteria voordat u ze verwijdert.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/java/)

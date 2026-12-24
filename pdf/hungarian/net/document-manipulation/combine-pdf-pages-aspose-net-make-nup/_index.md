@@ -155,20 +155,20 @@ Készen állsz kipróbálni? Kezdd az Aspose.PDF ingyenes próbaverziójának le
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a NuGet Package Manager vagy a .NET CLI parancsait a beállítási szakaszban leírtak szerint.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a NuGet Package Manager vagy a .NET CLI parancsait a beállítási szakaszban leírtak szerint.
 
-2. **Mire használják a MakeNUp metódust?**
-   - A PDF oldalakat a megadott oszlopok és sorok alapján új elrendezésbe rendezi át.
+**Mire használják a MakeNUp metódust?**  
+A PDF oldalakat a megadott oszlopok és sorok alapján új elrendezésbe rendezi át.
 
-3. **Dinamikusan módosíthatom az oldalméreteket az Aspose.PDF segítségével?**
-   - Igen, beállítással `PageSize` paramétereket ennek megfelelően a kódodban.
+**Dinamikusan módosíthatom az oldalméreteket az Aspose.PDF segítségével?**  
+Igen, beállítással `PageSize` paramétereket ennek megfelelően a kódodban.
 
-4. **Van-e korlátja annak, hogy egyszerre hány oldalt tudok feldolgozni?**
-   - Bár nincsenek szigorú korlátok, a teljesítmény a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
+**Van-e korlátja annak, hogy egyszerre hány oldalt tudok feldolgozni?**  
+Bár nincsenek szigorú korlátok, a teljesítmény a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
 
-5. **Hogyan kezeljem a PDF-szerkesztés során fellépő hibákat?**
-   - Implementáljon try-catch blokkokat a fájlműveletek köré a robusztus hibakezelés érdekében.
+**Hogyan kezeljem a PDF-szerkesztés során fellépő hibákat?**  
+Implementáljon try-catch blokkokat a fájlműveletek köré a robusztus hibakezelés érdekében.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

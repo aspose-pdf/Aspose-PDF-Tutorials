@@ -152,16 +152,20 @@ Siap menghadapi tantangan lebih besar? Terapkan solusi ini hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
-2. **Bisakah saya mengubah teks dalam PDF menggunakan Aspose.PDF?**
-   - Ya, Anda dapat mengedit teks dan konten lainnya dengan serangkaian fitur Aspose.PDF yang kaya.
-3. **Apakah ada biaya yang terkait dengan Aspose.PDF untuk .NET?**
-   - Uji coba gratis tersedia, tetapi akses penuh memerlukan pembelian lisensi atau memperoleh lisensi sementara.
-4. **Bagaimana cara menangani PDF besar secara efisien di Aspose.PDF?**
-   - Gunakan praktik yang menghemat memori seperti membuang objek segera dan memproses dokumen dalam beberapa segmen jika memungkinkan.
-5. **Bisakah saya mengonversi halaman PDF menjadi gambar menggunakan Aspose.PDF untuk .NET?**
-   - Ya, perpustakaan mendukung konversi konten PDF ke berbagai format gambar.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
+
+**Bisakah saya mengubah teks dalam PDF menggunakan Aspose.PDF?**  
+Ya, Anda dapat mengedit teks dan konten lainnya dengan serangkaian fitur Aspose.PDF yang kaya.
+
+**Apakah ada biaya yang terkait dengan Aspose.PDF untuk .NET?**  
+Uji coba gratis tersedia, tetapi akses penuh memerlukan pembelian lisensi atau memperoleh lisensi sementara.
+
+**Bagaimana cara menangani PDF besar secara efisien di Aspose.PDF?**  
+Gunakan praktik yang menghemat memori seperti membuang objek segera dan memproses dokumen dalam beberapa segmen jika memungkinkan.
+
+**Bisakah saya mengonversi halaman PDF menjadi gambar menggunakan Aspose.PDF untuk .NET?**  
+Ya, perpustakaan mendukung konversi konten PDF ke berbagai format gambar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

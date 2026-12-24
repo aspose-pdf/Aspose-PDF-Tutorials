@@ -118,16 +118,21 @@ Anda kini telah mempelajari cara mengonversi file XPS ke PDF menggunakan Aspose.
 Siap untuk memulai? Bereksperimenlah dengan mengonversi berbagai jenis dokumen dan lihat bagaimana Aspose.PDF dapat menyempurnakan proyek Anda!
 
 ## Bagian FAQ
-1. **Apa manfaat utama menggunakan Aspose.PDF untuk .NET?**
-   - Ini menyediakan pustaka yang kuat dan mudah digunakan untuk berbagai konversi file, termasuk XPS ke PDF.
-2. **Bisakah saya mengonversi file XPS besar dengan Aspose.PDF?**
-   - Ya, Aspose.PDF secara efisien menangani konversi dokumen besar tanpa kehilangan kinerja yang signifikan.
-3. **Apakah ada batasan jumlah konversi yang dapat saya lakukan dengan uji coba gratis?**
-   - Uji coba gratis memiliki beberapa batasan; pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk penggunaan ekstensif.
-4. **Apa saja masalah umum selama konversi dan bagaimana cara mengatasinya?**
-   - Kesalahan jalur, izin tidak mencukupi, atau format file salah. Pastikan jalur sudah benar dan dapat diakses.
-5. **Bagaimana cara mengintegrasikan Aspose.PDF ke dalam aplikasi .NET yang ada?**
-   - Ikuti langkah-langkah instalasi yang disebutkan di atas dan gunakan API seperti yang ditunjukkan dalam panduan ini.
+
+**Apa manfaat utama menggunakan Aspose.PDF untuk .NET?**  
+Ini menyediakan pustaka yang kuat dan mudah digunakan untuk berbagai konversi file, termasuk XPS ke PDF.
+
+**Bisakah saya mengonversi file XPS besar dengan Aspose.PDF?**  
+Ya, Aspose.PDF secara efisien menangani konversi dokumen besar tanpa kehilangan kinerja yang signifikan.
+
+**Apakah ada batasan jumlah konversi yang dapat saya lakukan dengan uji coba gratis?**  
+Uji coba gratis memiliki beberapa batasan; pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk penggunaan ekstensif.
+
+**Apa saja masalah umum selama konversi dan bagaimana cara mengatasinya?**  
+Kesalahan jalur, izin tidak mencukupi, atau format file salah. Pastikan jalur sudah benar dan dapat diakses.
+
+**Bagaimana cara mengintegrasikan Aspose.PDF ke dalam aplikasi .NET yang ada?**  
+Ikuti langkah-langkah instalasi yang disebutkan di atas dan gunakan API seperti yang ditunjukkan dalam panduan ini.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

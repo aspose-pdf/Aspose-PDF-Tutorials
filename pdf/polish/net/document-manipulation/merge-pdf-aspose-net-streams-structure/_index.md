@@ -175,11 +175,11 @@ W tym samouczku nauczyłeś się, jak scalać pliki PDF za pomocą strumieni wej
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny cel zachowania logicznej struktury w plikach PDF?**
-   - Zapewnia dostępność i przechowuje metadane, co ma kluczowe znaczenie w przypadku dokumentów oznaczonych tagami, z których korzystają czytniki ekranu.
+**Jaki jest główny cel zachowania logicznej struktury w plikach PDF?**  
+Zapewnia dostępność i przechowuje metadane, co ma kluczowe znaczenie w przypadku dokumentów oznaczonych tagami, z których korzystają czytniki ekranu.
 
-2. **Czy za pomocą Aspose.PDF mogę połączyć więcej niż dwa pliki PDF jednocześnie?**
-   - Tak, możesz przekazać tablicę strumieni do `Concatenate` metoda scalania wielu plików PDF za jednym razem.
+**Czy za pomocą Aspose.PDF mogę połączyć więcej niż dwa pliki PDF jednocześnie?**  
+Tak, możesz przekazać tablicę strumieni do `Concatenate` metoda scalania wielu plików PDF za jednym razem.
 
-3. **Co powinienem zrobić, jeśli podczas łączenia wystąpią błędy?**
-   - Sprawdź, czy pliki wejściowe nie są uszkodzone i czy wszystkie ścieżki do plików są poprawnie określone.
+**Co powinienem zrobić, jeśli podczas łączenia wystąpią błędy?**  
+Sprawdź, czy pliki wejściowe nie są uszkodzone i czy wszystkie ścieżki do plików są poprawnie określone.

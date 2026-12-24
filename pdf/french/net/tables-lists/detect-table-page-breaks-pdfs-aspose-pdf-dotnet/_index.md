@@ -196,20 +196,20 @@ En suivant ce tutoriel, vous avez appris à détecter les sauts de page dans les
 
 ## Section FAQ (H2)
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque complète permettant aux développeurs de créer, modifier et convertir des documents PDF à l'aide de C#.
-   
-2. **Comment gérer de grands ensembles de données sans casser les tables ?**
-   - Envisagez de répartir les données sur plusieurs pages ou d’ajuster la disposition du tableau.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque complète permettant aux développeurs de créer, modifier et convertir des documents PDF à l'aide de C#.
 
-3. **Aspose.PDF peut-il gérer différentes versions PDF ?**
-   - Oui, il prend en charge une large gamme de spécifications PDF.
+**Comment gérer de grands ensembles de données sans casser les tables ?**  
+Envisagez de répartir les données sur plusieurs pages ou d’ajuster la disposition du tableau.
 
-4. **Que faire si mes tables se cassent encore malgré les ajustements ?**
-   - Vérifiez les problèmes de formatage cachés et vérifiez les paramètres de structure du document.
+**Aspose.PDF peut-il gérer différentes versions PDF ?**  
+Oui, il prend en charge une large gamme de spécifications PDF.
 
-5. **Aspose.PDF est-il compatible avec .NET Core ?**
-   - Absolument, il est conçu pour prendre en charge les applications .NET modernes, y compris .NET Core.
+**Que faire si mes tables se cassent encore malgré les ajustements ?**  
+Vérifiez les problèmes de formatage cachés et vérifiez les paramètres de structure du document.
+
+**Aspose.PDF est-il compatible avec .NET Core ?**  
+Absolument, il est conçu pour prendre en charge les applications .NET modernes, y compris .NET Core.
 
 ## Ressources
 

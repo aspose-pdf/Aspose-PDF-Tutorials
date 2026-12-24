@@ -159,20 +159,20 @@ Con Aspose.PDF per .NET, compilare e rilegare moduli PDF è un gioco da ragazzi.
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF per .NET nel mio progetto Visual Studio?**
-   - Utilizzare NuGet Package Manager o strumenti da riga di comando come `dotnet add package`.
+**Come faccio a installare Aspose.PDF per .NET nel mio progetto Visual Studio?**  
+Utilizzare NuGet Package Manager o strumenti da riga di comando come `dotnet add package`.
 
-2. **Qual è il processo per associare un modulo PDF utilizzando Aspose.PDF?**
-   - Crea un'istanza di Form e usa il metodo BindPdf.
+**Qual è il processo per associare un modulo PDF utilizzando Aspose.PDF?**  
+Crea un'istanza di Form e usa il metodo BindPdf.
 
-3. **Posso compilare più campi contemporaneamente con Aspose.PDF?**
-   - Sì, puoi chiamare FillField più volte per ogni campo che vuoi aggiornare.
+**Posso compilare più campi contemporaneamente con Aspose.PDF?**  
+Sì, puoi chiamare FillField più volte per ogni campo che vuoi aggiornare.
 
-4. **Ci sono limitazioni per le dimensioni dei file quando si utilizza Aspose.PDF?**
-   - In genere gestisce efficacemente la maggior parte dei formati PDF; tuttavia, le prestazioni possono variare in base alle risorse del sistema.
+**Ci sono limitazioni per le dimensioni dei file quando si utilizza Aspose.PDF?**  
+In genere gestisce efficacemente la maggior parte dei formati PDF; tuttavia, le prestazioni possono variare in base alle risorse del sistema.
 
-5. **Cosa devo fare se il nome di un campo non corrisponde durante l'associazione?**
-   - Controlla attentamente il nome esatto e la distinzione tra maiuscole e minuscole del campo nel tuo PDF.
+**Cosa devo fare se il nome di un campo non corrisponde durante l'associazione?**  
+Controlla attentamente il nome esatto e la distinzione tra maiuscole e minuscole del campo nel tuo PDF.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

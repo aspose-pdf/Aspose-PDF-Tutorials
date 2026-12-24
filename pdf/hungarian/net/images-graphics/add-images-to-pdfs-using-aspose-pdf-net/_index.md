@@ -146,16 +146,20 @@ Készen áll a megoldás bevezetésére? Merüljön el a részletekben! [Aspose.
 
 ## GYIK szekció
 
-1. **Feltölthetek képeket egyszerre több oldalra?**
-   - Igen, menj végig minden oldalon, és hívd meg `AddImage` szükség szerint.
-2. **Milyen képformátumokat támogat az Aspose.PDF?**
-   - Számos formátumot támogat, beleértve a JPEG, PNG, BMP stb.
-3. **Hogyan kezeljem a hibákat a folyamat során?**
-   - Implementáljon try-catch blokkokat a kivételek hatékony kezelése érdekében.
-4. **Van-e korlátozás a képméretre vagy a dokumentum hosszára vonatkozóan?**
-   - A teljesítmény a rendszer erőforrásaitól függően változhat; a legjobb eredmény elérése érdekében mindig optimalizálja a képeket.
-5. **Használható az Aspose.PDF webes alkalmazásokban?**
-   - Teljesen egyetértek, kompatibilis az ASP.NET-tel és integrálható webes projektekbe.
+**Feltölthetek képeket egyszerre több oldalra?**  
+Igen, menj végig minden oldalon, és hívd meg `AddImage` szükség szerint.
+
+**Milyen képformátumokat támogat az Aspose.PDF?**  
+Számos formátumot támogat, beleértve a JPEG, PNG, BMP stb.
+
+**Hogyan kezeljem a hibákat a folyamat során?**  
+Implementáljon try-catch blokkokat a kivételek hatékony kezelése érdekében.
+
+**Van-e korlátozás a képméretre vagy a dokumentum hosszára vonatkozóan?**  
+A teljesítmény a rendszer erőforrásaitól függően változhat; a legjobb eredmény elérése érdekében mindig optimalizálja a képeket.
+
+**Használható az Aspose.PDF webes alkalmazásokban?**  
+Teljesen egyetértek, kompatibilis az ASP.NET-tel és integrálható webes projektekbe.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

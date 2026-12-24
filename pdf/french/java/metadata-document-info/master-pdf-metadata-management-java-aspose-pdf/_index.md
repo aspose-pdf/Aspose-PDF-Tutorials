@@ -171,20 +171,20 @@ Pour une exploration plus approfondie, envisagez d'approfondir les autres foncti
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour Aspose.PDF ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour demander un permis temporaire.
+**Comment obtenir une licence temporaire pour Aspose.PDF ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour demander un permis temporaire.
 
-2. **Puis-je modifier les métadonnées des fichiers PDF sans avoir accès au contenu du fichier ?**
-   - Oui, les métadonnées peuvent être modifiées indépendamment du contenu du document.
+**Puis-je modifier les métadonnées des fichiers PDF sans avoir accès au contenu du fichier ?**  
+Oui, les métadonnées peuvent être modifiées indépendamment du contenu du document.
 
-3. **Quelle est la meilleure pratique pour définir les dates de création de PDF par programmation ?**
-   - Utiliser `new Date()` en Java pour définir la date et l'heure actuelles comme date de création ou de modification.
+**Quelle est la meilleure pratique pour définir les dates de création de PDF par programmation ?**  
+Utiliser `new Date()` en Java pour définir la date et l'heure actuelles comme date de création ou de modification.
 
-4. **Comment résoudre les erreurs de fichier introuvable avec Aspose.PDF ?**
-   - Vérifiez que les chemins de vos fichiers d’entrée sont corrects et assurez-vous que les fichiers existent à ces emplacements avant de tenter de les charger.
+**Comment résoudre les erreurs de fichier introuvable avec Aspose.PDF ?**  
+Vérifiez que les chemins de vos fichiers d’entrée sont corrects et assurez-vous que les fichiers existent à ces emplacements avant de tenter de les charger.
 
-5. **Plusieurs champs de métadonnées peuvent-ils être mis à jour en une seule opération ?**
-   - Oui, vous pouvez enchaîner les mises à jour sur le `DocumentInfo` objet d'efficacité.
+**Plusieurs champs de métadonnées peuvent-ils être mis à jour en une seule opération ?**  
+Oui, vous pouvez enchaîner les mises à jour sur le `DocumentInfo` objet d'efficacité.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

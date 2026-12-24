@@ -157,16 +157,20 @@ Explore las características adicionales de la biblioteca Aspose.PDF o considere
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo las contraseñas incorrectas en mi código?**
-   - Implementar el manejo de excepciones en torno a la `Document` constructor a gestionar `IncorrectPasswordException`.
-2. **¿Puedo descifrar archivos PDF sin contraseña usando Aspose.PDF?**
-   - Sí, si el PDF no está cifrado o ya es accesible.
-3. **¿Qué debo hacer si el descifrado falla debido a la corrupción del archivo?**
-   - Verifique la integridad de sus archivos PDF y asegúrese de que no estén dañados antes de intentar descifrarlos nuevamente.
-4. **¿Existe soporte para descifrar varios archivos PDF en un proceso por lotes?**
-   - Sí, puede recorrer una colección de archivos PDF y aplicar la misma lógica de descifrado secuencialmente.
-5. **¿Cómo puedo gestionar eficientemente el procesamiento de documentos a gran escala?**
-   - Considere técnicas de procesamiento paralelo y optimice la configuración de su entorno Java para mejorar el rendimiento.
+**¿Cómo manejo las contraseñas incorrectas en mi código?**  
+Implementar el manejo de excepciones en torno a la `Document` constructor a gestionar `IncorrectPasswordException`.
+
+**¿Puedo descifrar archivos PDF sin contraseña usando Aspose.PDF?**  
+Sí, si el PDF no está cifrado o ya es accesible.
+
+**¿Qué debo hacer si el descifrado falla debido a la corrupción del archivo?**  
+Verifique la integridad de sus archivos PDF y asegúrese de que no estén dañados antes de intentar descifrarlos nuevamente.
+
+**¿Existe soporte para descifrar varios archivos PDF en un proceso por lotes?**  
+Sí, puede recorrer una colección de archivos PDF y aplicar la misma lógica de descifrado secuencialmente.
+
+**¿Cómo puedo gestionar eficientemente el procesamiento de documentos a gran escala?**  
+Considere técnicas de procesamiento paralelo y optimice la configuración de su entorno Java para mejorar el rendimiento.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/java/)

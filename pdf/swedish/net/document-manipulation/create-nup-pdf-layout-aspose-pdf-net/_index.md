@@ -130,20 +130,20 @@ För att fördjupa din förståelse av Aspose.PDFs funktioner kan du överväga 
 
 ## FAQ-sektion
 
-1. **Vad är en N-upp-layout?**
-   - En N-upp-layout arrangerar flera sidor till en enda sida med flera kolumner och rader för att minska dokumentlängden och utskriftskostnaderna.
-   
-2. **Kan jag använda Aspose.PDF utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod för att utvärdera dess funktioner.
+**Vad är en N-upp-layout?**  
+En N-upp-layout arrangerar flera sidor till en enda sida med flera kolumner och rader för att minska dokumentlängden och utskriftskostnaderna.
 
-3. **Är det möjligt att anpassa kolumn- och radantalet för min N-upp-layout?**
-   - Absolut! Anpassa dessa parametrar efter behov med hjälp av `nUpRows` och `nUpColumns`.
+**Kan jag använda Aspose.PDF utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod för att utvärdera dess funktioner.
 
-4. **Hur hanterar jag stora PDF-filer när jag skapar en N-upp-layout?**
-   - Använda minneshanteringstekniker som att kassera objekt med `using` uttalanden för att optimera prestanda.
+**Är det möjligt att anpassa kolumn- och radantalet för min N-upp-layout?**  
+Absolut! Anpassa dessa parametrar efter behov med hjälp av `nUpRows` och `nUpColumns`.
 
-5. **Var kan jag hitta mer information om Aspose.PDF-funktioner?**
-   - Besök [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) för utförliga detaljer och exempel.
+**Hur hanterar jag stora PDF-filer när jag skapar en N-upp-layout?**  
+Använda minneshanteringstekniker som att kassera objekt med `using` uttalanden för att optimera prestanda.
+
+**Var kan jag hitta mer information om Aspose.PDF-funktioner?**  
+Besök [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) för utförliga detaljer och exempel.
 
 ## Resurser
 

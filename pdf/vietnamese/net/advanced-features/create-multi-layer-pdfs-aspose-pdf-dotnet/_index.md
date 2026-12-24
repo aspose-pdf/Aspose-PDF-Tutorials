@@ -141,20 +141,21 @@ Bây giờ, bạn có thể dễ dàng tạo PDF nhiều lớp bằng Aspose.PDF
 Sẵn sàng để tìm hiểu sâu hơn? Hãy bắt đầu thử nghiệm ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để thay đổi kiểu phông chữ trong tệp PDF của tôi?**
-   - Sử dụng `TextState.FontStyle` trong vòng một `TextFragment`.
 
-2. **Nếu hình ảnh của tôi không hiển thị đúng thì sao?**
-   - Đảm bảo đường dẫn hình ảnh chính xác và có thể truy cập được.
+**Làm thế nào để thay đổi kiểu phông chữ trong tệp PDF của tôi?**  
+Sử dụng `TextState.FontStyle` trong vòng một `TextFragment`.
 
-3. **Có thể sử dụng Aspose.PDF để xử lý hàng loạt tài liệu không?**
-   - Có, nó hỗ trợ xử lý nhiều tập tin một cách hiệu quả.
+**Nếu hình ảnh của tôi không hiển thị đúng thì sao?**  
+Đảm bảo đường dẫn hình ảnh chính xác và có thể truy cập được.
 
-4. **Tôi phải xử lý vấn đề cấp phép với Aspose.PDF như thế nào?**
-   - Tham khảo [Mua Aspose](https://purchase.aspose.com/buy) trang để biết thông tin chi tiết về giấy phép.
+**Có thể sử dụng Aspose.PDF để xử lý hàng loạt tài liệu không?**  
+Có, nó hỗ trợ xử lý nhiều tập tin một cách hiệu quả.
 
-5. **Một số bước khắc phục sự cố phổ biến nếu tệp PDF của tôi không lưu là gì?**
-   - Kiểm tra đường dẫn tệp, quyền và đảm bảo khởi tạo đúng đối tượng Tài liệu.
+**Tôi phải xử lý vấn đề cấp phép với Aspose.PDF như thế nào?**  
+Tham khảo [Mua Aspose](https://purchase.aspose.com/buy) trang để biết thông tin chi tiết về giấy phép.
+
+**Một số bước khắc phục sự cố phổ biến nếu tệp PDF của tôi không lưu là gì?**  
+Kiểm tra đường dẫn tệp, quyền và đảm bảo khởi tạo đúng đối tượng Tài liệu.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/pdf/net/)

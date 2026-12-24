@@ -158,20 +158,21 @@ PDF's met meerdere kolommen maken met Aspose.PDF voor .NET is eenvoudig zodra u 
 Om verder te ontdekken wat Aspose.PDF te bieden heeft, kunt u zich verdiepen in geavanceerdere functies zoals PDF-versleuteling of digitale handtekeningen. Probeer deze concepten eens in uw volgende project en zie het verschil dat ze maken!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, u kunt starten met een tijdelijk rijbewijs voor evaluatiedoeleinden.
 
-2. **Hoe voeg ik afbeeldingen toe aan mijn PDF met meerdere kolommen?**
-   - Gebruik de `Image` klasse binnen jouw `FloatingBox` of andere documentsecties.
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, u kunt starten met een tijdelijk rijbewijs voor evaluatiedoeleinden.
 
-3. **Is het mogelijk om meerdere PDF's samen te voegen tot één bestand?**
-   - Absoluut! Met Aspose.PDF kun je eenvoudig meerdere documenten combineren.
+**Hoe voeg ik afbeeldingen toe aan mijn PDF met meerdere kolommen?**  
+Gebruik de `Image` klasse binnen jouw `FloatingBox` of andere documentsecties.
 
-4. **Kan ik de lettertypen in de tekstblokken aanpassen?**
-   - Ja, gebruik `TextState` eigenschappen om lettertypen, grootten en stijlen aan te passen.
+**Is het mogelijk om meerdere PDF's samen te voegen tot één bestand?**  
+Absoluut! Met Aspose.PDF kun je eenvoudig meerdere documenten combineren.
 
-5. **Wat moet ik doen als mijn document te groot is?**
-   - Optimaliseer uw PDF door afbeeldingen te comprimeren en ingesloten bronnen te minimaliseren.
+**Kan ik de lettertypen in de tekstblokken aanpassen?**  
+Ja, gebruik `TextState` eigenschappen om lettertypen, grootten en stijlen aan te passen.
+
+**Wat moet ik doen als mijn document te groot is?**  
+Optimaliseer uw PDF door afbeeldingen te comprimeren en ingesloten bronnen te minimaliseren.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

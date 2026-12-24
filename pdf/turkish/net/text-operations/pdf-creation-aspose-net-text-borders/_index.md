@@ -148,20 +148,20 @@ Daha derine dalmaya hazır mısınız? Çözümlerinizi uygulamaya çalışın v
 
 ## SSS Bölümü
 
-1. **Aspose.PDF kullanarak bir PDF'deki metin hizalamasını nasıl özelleştirebilirim?**
-   - Kullanmak `TextState.HorizontalAlignment` Metni sola, ortaya veya sağa hizalama özelliği.
+**Aspose.PDF kullanarak bir PDF'deki metin hizalamasını nasıl özelleştirebilirim?**  
+Kullanmak `TextState.HorizontalAlignment` Metni sola, ortaya veya sağa hizalama özelliği.
 
-2. **Aynı belgeye farklı içerik türlerine (örneğin resimler ve tablolar) sahip birden fazla sayfa ekleyebilir miyim?**
-   - Evet, şu yöntemleri kullanın: `Page.Paragraphs.Add()` her sayfaya ayrı ayrı çeşitli içerik türleri eklemek için.
+**Aynı belgeye farklı içerik türlerine (örneğin resimler ve tablolar) sahip birden fazla sayfa ekleyebilir miyim?**  
+Evet, şu yöntemleri kullanın: `Page.Paragraphs.Add()` her sayfaya ayrı ayrı çeşitli içerik türleri eklemek için.
 
-3. **Aspose.PDF kullanarak PDF'i PDF dışındaki formatlarda kaydetmek mümkün müdür?**
-   - Öncelikle PDF düzenleme için tasarlanmış olsa da bazı dönüştürme özellikleri de mevcuttur; ayrıntılar için belgelere bakın.
+**Aspose.PDF kullanarak PDF'i PDF dışındaki formatlarda kaydetmek mümkün müdür?**  
+Öncelikle PDF düzenleme için tasarlanmış olsa da bazı dönüştürme özellikleri de mevcuttur; ayrıntılar için belgelere bakın.
 
-4. **PDF oluştururken büyük veri kümelerini nasıl işlerim?**
-   - Belleği etkili bir şekilde yönetmek için sayfalama özelliğini kullanın ve veri yükleme stratejilerini optimize edin.
+**PDF oluştururken büyük veri kümelerini nasıl işlerim?**  
+Belleği etkili bir şekilde yönetmek için sayfalama özelliğini kullanın ve veri yükleme stratejilerini optimize edin.
 
-5. **Metnim sayfa sınırına sığmazsa ne olur?**
-   - Metin konumlandırmanızı ayarlayın veya Aspose.PDF tarafından sağlanan otomatik sayfalandırma özelliklerini kullanın.
+**Metnim sayfa sınırına sığmazsa ne olur?**  
+Metin konumlandırmanızı ayarlayın veya Aspose.PDF tarafından sağlanan otomatik sayfalandırma özelliklerini kullanın.
 
 ## Kaynaklar
 

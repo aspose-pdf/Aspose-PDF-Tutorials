@@ -124,16 +124,20 @@ Explora más funcionalidades de Aspose.PDF consultando la [documentación oficia
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos PDF cifrados con Aspose.PDF?**
-   - Puedes utilizar el `Document` Métodos integrados de la clase para descifrar y acceder a archivos PDF protegidos.
-2. **¿Puedo extraer campos de formulario de archivos PDF de varias páginas?**
-   - Sí, Aspose.PDF maneja todas las páginas de manera uniforme, lo que le permite iterar a través de cada campo independientemente de su ubicación en la página.
-3. **¿Qué pasa si un campo no tiene valor?**
-   - El `getValue()` El método devolverá una cadena vacía o nula, así que maneje estos casos en la lógica de su código.
-4. **¿Cómo instalo Aspose.PDF en un sistema Linux?**
-   - Asegúrese de tener Java instalado y seguir la misma configuración de dependencia que para otras plataformas que utilizan Maven o Gradle.
-5. **¿Cuáles son las alternativas a Aspose.PDF para extraer datos PDF?**
-   - Otras bibliotecas como Apache PDFBox e iText también pueden realizar tareas similares, aunque Aspose.PDF ofrece un sólido conjunto de características.
+**¿Cómo manejo archivos PDF cifrados con Aspose.PDF?**  
+Puedes utilizar el `Document` Métodos integrados de la clase para descifrar y acceder a archivos PDF protegidos.
+
+**¿Puedo extraer campos de formulario de archivos PDF de varias páginas?**  
+Sí, Aspose.PDF maneja todas las páginas de manera uniforme, lo que le permite iterar a través de cada campo independientemente de su ubicación en la página.
+
+**¿Qué pasa si un campo no tiene valor?**  
+El `getValue()` El método devolverá una cadena vacía o nula, así que maneje estos casos en la lógica de su código.
+
+**¿Cómo instalo Aspose.PDF en un sistema Linux?**  
+Asegúrese de tener Java instalado y seguir la misma configuración de dependencia que para otras plataformas que utilizan Maven o Gradle.
+
+**¿Cuáles son las alternativas a Aspose.PDF para extraer datos PDF?**  
+Otras bibliotecas como Apache PDFBox e iText también pueden realizar tareas similares, aunque Aspose.PDF ofrece un sólido conjunto de características.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

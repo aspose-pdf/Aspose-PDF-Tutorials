@@ -129,20 +129,20 @@ Jelajahi dokumentasi yang luas atau bereksperimen dengan fitur lain seperti ekst
 
 ## Bagian FAQ
 
-1. **Apa itu metadata XMP?**
-   - XMP (Extensible Metadata Platform) adalah standar untuk mengelola meta-informasi tentang dokumen dan media digital.
+**Apa itu metadata XMP?**  
+XMP (Extensible Metadata Platform) adalah standar untuk mengelola meta-informasi tentang dokumen dan media digital.
 
-2. **Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**
-   - Gunakan praktik penanganan berkas yang efisien, muat hanya bagian dokumen yang penting jika memungkinkan, dan pastikan pembuangan objek dengan benar.
+**Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**  
+Gunakan praktik penanganan berkas yang efisien, muat hanya bagian dokumen yang penting jika memungkinkan, dan pastikan pembuangan objek dengan benar.
 
-3. **Bisakah saya mengubah metadata yang ada dalam PDF menggunakan Aspose.PDF?**
-   - Ya, Anda dapat membaca dan menimpa bidang metadata yang ada dalam dokumen PDF.
+**Bisakah saya mengubah metadata yang ada dalam PDF menggunakan Aspose.PDF?**  
+Ya, Anda dapat membaca dan menimpa bidang metadata yang ada dalam dokumen PDF.
 
-4. **Apa saja kesalahan umum saat mengatur metadata XMP?**
-   - Masalah umum meliputi pendaftaran namespace yang salah atau upaya mengakses properti metadata yang tidak ada.
+**Apa saja kesalahan umum saat mengatur metadata XMP?**  
+Masalah umum meliputi pendaftaran namespace yang salah atau upaya mengakses properti metadata yang tidak ada.
 
-5. **Apakah ada dukungan untuk pemrosesan batch beberapa PDF?**
-   - Aspose.PDF mendukung pengulangan direktori file PDF dan penerapan operasi dalam satu lingkaran, yang memungkinkan pemrosesan batch.
+**Apakah ada dukungan untuk pemrosesan batch beberapa PDF?**  
+Aspose.PDF mendukung pengulangan direktori file PDF dan penerapan operasi dalam satu lingkaran, yang memungkinkan pemrosesan batch.
 
 ## Sumber daya
 

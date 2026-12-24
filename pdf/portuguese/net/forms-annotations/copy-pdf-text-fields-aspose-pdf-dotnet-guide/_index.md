@@ -142,16 +142,20 @@ Dê o salto para automatizar seus fluxos de trabalho de PDF aplicando essas téc
 
 ## Seção de perguntas frequentes
 
-1. **O que é um FormEditor no Aspose.PDF?**
-   - É um objeto que permite a manipulação de campos de formulário em documentos PDF.
-2. **Posso copiar vários campos de texto de uma só vez com o Aspose.PDF?**
-   - Sim, ligando `CopyOuterField` várias vezes para diferentes nomes de campos e índices.
-3. **Como lidar com erros ao copiar campos?**
-   - Implemente blocos try-catch para gerenciar exceções durante operações de arquivo.
-4. **Existe um limite para o tamanho dos PDFs que podem ser processados?**
-   - Geralmente, o Aspose.PDF pode lidar com arquivos grandes de forma eficiente; no entanto, o gerenciamento de memória é essencial para documentos extremamente grandes.
-5. **Posso usar o Aspose.PDF em outras linguagens de programação?**
-   - Sim, a Aspose fornece bibliotecas para Java, C++ e muito mais. Confira suas [documentação](https://reference.aspose.com/pdf/net/) para mais detalhes.
+**O que é um FormEditor no Aspose.PDF?**  
+É um objeto que permite a manipulação de campos de formulário em documentos PDF.
+
+**Posso copiar vários campos de texto de uma só vez com o Aspose.PDF?**  
+Sim, ligando `CopyOuterField` várias vezes para diferentes nomes de campos e índices.
+
+**Como lidar com erros ao copiar campos?**  
+Implemente blocos try-catch para gerenciar exceções durante operações de arquivo.
+
+**Existe um limite para o tamanho dos PDFs que podem ser processados?**  
+Geralmente, o Aspose.PDF pode lidar com arquivos grandes de forma eficiente; no entanto, o gerenciamento de memória é essencial para documentos extremamente grandes.
+
+**Posso usar o Aspose.PDF em outras linguagens de programação?**  
+Sim, a Aspose fornece bibliotecas para Java, C++ e muito mais. Confira suas [documentação](https://reference.aspose.com/pdf/net/) para mais detalhes.
 
 ## Recursos
 - **Documentação**: Guias abrangentes e referências de API em [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/).

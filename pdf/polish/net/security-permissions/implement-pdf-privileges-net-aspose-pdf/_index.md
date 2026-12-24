@@ -149,16 +149,20 @@ Zapraszamy do zapoznania się z dalszymi funkcjami oferowanymi przez Aspose.PDF 
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli podczas szyfrowania wystąpi błąd?**
-   - Sprawdź, czy ścieżki do plików są poprawne i czy masz uprawnienia do odczytu/zapisu plików.
-2. **Czy mogę zmienić uprawnienia po zaszyfrowaniu pliku PDF?**
-   - Tak, ponownie zaszyfruj dokument z nowymi ustawieniami uprawnień.
-3. **Jak wybrać odpowiedni algorytm szyfrowania?**
-   - Szyfr AES 128-bitowy jest zazwyczaj wystarczający do większości zastosowań, ale w przypadku przetwarzania szczególnie poufnych danych należy rozważyć zastosowanie silniejszych algorytmów.
-4. **Czy istnieje wsparcie dla innych języków programowania?**
-   - Aspose.PDF obsługuje wiele języków, w tym Java i C++.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**
-   - Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) lub fora społecznościowe.
+**Co zrobić, jeśli podczas szyfrowania wystąpi błąd?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy masz uprawnienia do odczytu/zapisu plików.
+
+**Czy mogę zmienić uprawnienia po zaszyfrowaniu pliku PDF?**  
+Tak, ponownie zaszyfruj dokument z nowymi ustawieniami uprawnień.
+
+**Jak wybrać odpowiedni algorytm szyfrowania?**  
+Szyfr AES 128-bitowy jest zazwyczaj wystarczający do większości zastosowań, ale w przypadku przetwarzania szczególnie poufnych danych należy rozważyć zastosowanie silniejszych algorytmów.
+
+**Czy istnieje wsparcie dla innych języków programowania?**  
+Aspose.PDF obsługuje wiele języków, w tym Java i C++.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**  
+Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) lub fora społecznościowe.
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki na [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/)

@@ -128,16 +128,21 @@ L'utilisation d'Aspose.PDF pour .NET optimise votre flux d'impression de documen
 Prêt à prendre le contrôle de vos processus d'impression ? Approfondissez vos connaissances en expérimentant avec les exemples de code fournis et découvrez les fonctionnalités supplémentaires d'Aspose.PDF !
 
 ## Section FAQ
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet pour ajouter la bibliothèque.
-2. **Puis-je imprimer directement dans un fichier sans utiliser une boîte de dialogue d'imprimante ?**
-   - Oui, configurer `PrintToFile` dans PrinterSettings et spécifiez un nom de fichier de sortie.
-3. **Qu'est-ce que le rendu de polices natives ?**
-   - Il permet aux polices d'être rendues en utilisant les paramètres par défaut du système pour une meilleure compatibilité et une meilleure apparence.
-4. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Optimisez l’utilisation des ressources en gérant soigneusement la mémoire et en supprimant les objets lorsqu’ils ne sont plus nécessaires.
-5. **Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**
-   - Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides et des exemples complets.
+
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet pour ajouter la bibliothèque.
+
+**Puis-je imprimer directement dans un fichier sans utiliser une boîte de dialogue d'imprimante ?**  
+Oui, configurer `PrintToFile` dans PrinterSettings et spécifiez un nom de fichier de sortie.
+
+**Qu'est-ce que le rendu de polices natives ?**  
+Il permet aux polices d'être rendues en utilisant les paramètres par défaut du système pour une meilleure compatibilité et une meilleure apparence.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Optimisez l’utilisation des ressources en gérant soigneusement la mémoire et en supprimant les objets lorsqu’ils ne sont plus nécessaires.
+
+**Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**  
+Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - Documentation: [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

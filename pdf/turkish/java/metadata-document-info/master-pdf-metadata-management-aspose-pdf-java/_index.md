@@ -164,20 +164,20 @@ Denemeye hazır mısınız? Çözümü projelerinize uygulayın ve Aspose.PDF'ni
 
 ## SSS Bölümü
 
-1. **PDF meta verisi düzenlemesi sırasında oluşan hataları nasıl çözerim?**
-   - İstisnaları zarif bir şekilde yönetmek için işlemlerinizi her zaman try-catch blokları içine sarın.
+**PDF meta verisi düzenlemesi sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları zarif bir şekilde yönetmek için işlemlerinizi her zaman try-catch blokları içine sarın.
 
-2. **Birden fazla PDF'in meta verilerini aynı anda değiştirebilir miyim?**
-   - Evet, bir dosya koleksiyonu üzerinde yineleme yapın ve her birine aynı meta veri mantığını uygulayın.
+**Birden fazla PDF'in meta verilerini aynı anda değiştirebilir miyim?**  
+Evet, bir dosya koleksiyonu üzerinde yineleme yapın ve her birine aynı meta veri mantığını uygulayın.
 
-3. **Görüntüye dayalı meta veri (örneğin EXIF) eklemek mümkün mü?**
-   - Aspose.PDF metin tabanlı meta verilere odaklanır; EXIF verileri için Aspose.Imaging'i kullanmayı düşünün.
+**Görüntüye dayalı meta veri (örneğin EXIF) eklemek mümkün mü?**  
+Aspose.PDF metin tabanlı meta verilere odaklanır; EXIF verileri için Aspose.Imaging'i kullanmayı düşünün.
 
-4. **Varsayılan olarak hangi ad alanları kullanılabilir?**
-   - Yaygın ad alanları arasında Dublin Core, XMP Basic ve PDF standartlarında tanımlanan diğerleri bulunur.
+**Varsayılan olarak hangi ad alanları kullanılabilir?**  
+Yaygın ad alanları arasında Dublin Core, XMP Basic ve PDF standartlarında tanımlanan diğerleri bulunur.
 
-5. **Meta veri değişikliklerimin sektör standartlarına uygun olduğundan nasıl emin olabilirim?**
-   - Desteklenen ad alanları ve özelliklerle ilgili resmi belgelere bakın.
+**Meta veri değişikliklerimin sektör standartlarına uygun olduğundan nasıl emin olabilirim?**  
+Desteklenen ad alanları ve özelliklerle ilgili resmi belgelere bakın.
 
 ## Kaynaklar
 

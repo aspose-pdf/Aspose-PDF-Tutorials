@@ -171,20 +171,20 @@ För ytterligare utforskning kan du överväga att fördjupa dig i andra funktio
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.PDF?**
-   - Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att begära ett tillfälligt körkort.
+**Hur får jag en tillfällig licens för Aspose.PDF?**  
+Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att begära ett tillfälligt körkort.
 
-2. **Kan jag ändra metadata för PDF-filer utan att ha åtkomst till filinnehållet?**
-   - Ja, metadata kan ändras oberoende av dokumentinnehållet.
+**Kan jag ändra metadata för PDF-filer utan att ha åtkomst till filinnehållet?**  
+Ja, metadata kan ändras oberoende av dokumentinnehållet.
 
-3. **Vilken är den bästa metoden för att programmatiskt ställa in PDF-skapningsdatum?**
-   - Använda `new Date()` i Java för att ställa in aktuellt datum och tid som skapande- eller ändringsdatum.
+**Vilken är den bästa metoden för att programmatiskt ställa in PDF-skapningsdatum?**  
+Använda `new Date()` i Java för att ställa in aktuellt datum och tid som skapande- eller ändringsdatum.
 
-4. **Hur felsöker jag felmeddelanden om att filen inte hittades med Aspose.PDF?**
-   - Kontrollera att dina sökvägar till indatafilerna är korrekta och se till att filer finns på dessa platser innan du försöker ladda dem.
+**Hur felsöker jag felmeddelanden om att filen inte hittades med Aspose.PDF?**  
+Kontrollera att dina sökvägar till indatafilerna är korrekta och se till att filer finns på dessa platser innan du försöker ladda dem.
 
-5. **Kan flera metadatafält uppdateras i en enda operation?**
-   - Ja, du kan kedja uppdateringar på `DocumentInfo` objekt för effektivitet.
+**Kan flera metadatafält uppdateras i en enda operation?**  
+Ja, du kan kedja uppdateringar på `DocumentInfo` objekt för effektivitet.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

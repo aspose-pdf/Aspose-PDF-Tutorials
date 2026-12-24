@@ -124,20 +124,20 @@ Sẵn sàng thực hiện các thao tác PDF nâng cao hơn? Hãy cân nhắc t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm sao để đảm bảo các trang tôi trích xuất có chất lượng cao?**
-   - Sử dụng các cài đặt tích hợp của Aspose.PDF để duy trì chất lượng hình ảnh và văn bản trong quá trình trích xuất.
+**Làm sao để đảm bảo các trang tôi trích xuất có chất lượng cao?**  
+Sử dụng các cài đặt tích hợp của Aspose.PDF để duy trì chất lượng hình ảnh và văn bản trong quá trình trích xuất.
 
-2. **Tôi có thể trích xuất nhiều trang cùng một lúc không?**
-   - Có, bằng cách điều chỉnh logic vòng lặp trong đoạn mã của bạn.
+**Tôi có thể trích xuất nhiều trang cùng một lúc không?**  
+Có, bằng cách điều chỉnh logic vòng lặp trong đoạn mã của bạn.
 
-3. **Có giới hạn về kích thước tệp PDF khi trích xuất không?**
-   - Mặc dù không có giới hạn nghiêm ngặt nào, hiệu suất có thể thay đổi đối với các tệp rất lớn.
+**Có giới hạn về kích thước tệp PDF khi trích xuất không?**  
+Mặc dù không có giới hạn nghiêm ngặt nào, hiệu suất có thể thay đổi đối với các tệp rất lớn.
 
-4. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   - Sử dụng phương pháp giải mã của Aspose.PDF để truy cập các trang được bảo mật trước khi trích xuất.
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Sử dụng phương pháp giải mã của Aspose.PDF để truy cập các trang được bảo mật trước khi trích xuất.
 
-5. **Nếu số trang vượt quá độ dài của tài liệu thì sao?**
-   - Triển khai xử lý lỗi để phát hiện và quản lý các ngoại lệ nằm ngoài phạm vi chỉ mục một cách hợp lý.
+**Nếu số trang vượt quá độ dài của tài liệu thì sao?**  
+Triển khai xử lý lỗi để phát hiện và quản lý các ngoại lệ nằm ngoài phạm vi chỉ mục một cách hợp lý.
 
 Bằng cách hiểu những khía cạnh này, bạn có thể tự tin nâng cao khả năng xử lý PDF của mình.
 

@@ -156,20 +156,20 @@ Bir sonraki adım olarak, bu çözümü gerçek dünyadaki bir projede uygulayar
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - Geliştiricilerin .NET uygulamaları içerisinde PDF belgeleri oluşturmasını, düzenlemesini ve dönüştürmesini sağlayan güçlü bir kütüphane.
+**Aspose.PDF for .NET nedir?**  
+Geliştiricilerin .NET uygulamaları içerisinde PDF belgeleri oluşturmasını, düzenlemesini ve dönüştürmesini sağlayan güçlü bir kütüphane.
 
-2. **Birden fazla alanı aynı anda nasıl taşıyabilirim?**
-   - Kullanın `MoveField` Taşımak istediğiniz her alan için yöntemi yinelemeli olarak uygulayın.
+**Birden fazla alanı aynı anda nasıl taşıyabilirim?**  
+Kullanın `MoveField` Taşımak istediğiniz her alan için yöntemi yinelemeli olarak uygulayın.
 
-3. **Aspose.PDF şifreli PDF'leri işleyebilir mi?**
-   - Evet, ancak bu tür belgelere erişmek ve bunları değiştirmek için bir parola sağlamanız gerekecektir.
+**Aspose.PDF şifreli PDF'leri işleyebilir mi?**  
+Evet, ancak bu tür belgelere erişmek ve bunları değiştirmek için bir parola sağlamanız gerekecektir.
 
-4. **Aspose.PDF'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; sonrasında ihtiyaçlarınıza göre geçici veya satın alınmış lisans seçeneğini tercih edebilirsiniz.
+**Aspose.PDF'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; sonrasında ihtiyaçlarınıza göre geçici veya satın alınmış lisans seçeneğini tercih edebilirsiniz.
 
-5. **Aspose.PDF hangi platformları destekliyor?**
-   - .NET Framework ve .NET Core/5+ dahil olmak üzere çeşitli .NET ortamlarını destekler.
+**Aspose.PDF hangi platformları destekliyor?**  
+.NET Framework ve .NET Core/5+ dahil olmak üzere çeşitli .NET ortamlarını destekler.
 
 ## Kaynaklar
 

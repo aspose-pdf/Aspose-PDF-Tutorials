@@ -145,20 +145,20 @@ Zachęcamy do wdrożenia tego rozwiązania w swoich projektach i zobaczenia, jak
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF .NET?**
-   - Kompleksowa biblioteka umożliwiająca programistom tworzenie, modyfikowanie, konwertowanie i drukowanie dokumentów PDF przy użyciu języka C# lub VB.NET.
+**Czym jest Aspose.PDF .NET?**  
+Kompleksowa biblioteka umożliwiająca programistom tworzenie, modyfikowanie, konwertowanie i drukowanie dokumentów PDF przy użyciu języka C# lub VB.NET.
 
-2. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Stosuj techniki oszczędzające pamięć, takie jak przetwarzanie w blokach i wykorzystywanie metod asynchronicznych.
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Stosuj techniki oszczędzające pamięć, takie jak przetwarzanie w blokach i wykorzystywanie metod asynchronicznych.
 
-3. **Czy mogę używać Aspose.PDF bez licencji w celach komercyjnych?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu wykorzystania komercyjnego konieczne będzie zakupienie lub uzyskanie tymczasowej licencji.
+**Czy mogę używać Aspose.PDF bez licencji w celach komercyjnych?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu wykorzystania komercyjnego konieczne będzie zakupienie lub uzyskanie tymczasowej licencji.
 
-4. **Czy podczas łączenia plików PDF można wstawiać wiele pustych stron?**
-   - Tak, określ ścieżkę do wielostronicowego pustego dokumentu lub wywołaj `Concatenate` metodę sekwencyjnie z różnymi pustymi plikami.
+**Czy podczas łączenia plików PDF można wstawiać wiele pustych stron?**  
+Tak, określ ścieżkę do wielostronicowego pustego dokumentu lub wywołaj `Concatenate` metodę sekwencyjnie z różnymi pustymi plikami.
 
-5. **Jakie są alternatywy dla Aspose.PDF dla platformy .NET?**
-   - Biblioteki takie jak iTextSharp i PdfSharp oferują podobne funkcjonalności, ale mogą różnić się funkcjami i warunkami licencjonowania.
+**Jakie są alternatywy dla Aspose.PDF dla platformy .NET?**  
+Biblioteki takie jak iTextSharp i PdfSharp oferują podobne funkcjonalności, ale mogą różnić się funkcjami i warunkami licencjonowania.
 
 ## Zasoby
 

@@ -178,20 +178,20 @@ Anda telah mempelajari cara membuat PDF dengan elemen transparan menggunakan Asp
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.PDF untuk Java tanpa membeli lisensi?**
-   - Ya, Anda dapat mencoba versi uji coba gratis dengan fungsionalitas terbatas.
+**Dapatkah saya menggunakan Aspose.PDF untuk Java tanpa membeli lisensi?**  
+Ya, Anda dapat mencoba versi uji coba gratis dengan fungsionalitas terbatas.
 
-2. **Bagaimana cara menangani berkas PDF besar di Java dengan Aspose.PDF?**
-   - Optimalkan penggunaan sumber daya dan kelola memori secara efisien untuk menangani dokumen yang lebih besar.
+**Bagaimana cara menangani berkas PDF besar di Java dengan Aspose.PDF?**  
+Optimalkan penggunaan sumber daya dan kelola memori secara efisien untuk menangani dokumen yang lebih besar.
 
-3. **Apa saja masalah umum saat menyiapkan Aspose.PDF?**
-   - Pastikan semua dependensi ditambahkan dengan benar, dan lingkungan dikonfigurasi dengan benar.
+**Apa saja masalah umum saat menyiapkan Aspose.PDF?**  
+Pastikan semua dependensi ditambahkan dengan benar, dan lingkungan dikonfigurasi dengan benar.
 
-4. **Bisakah saya menambahkan transparansi ke gambar juga?**
-   - Meskipun tutorial ini berfokus pada bentuk dan teks, Anda dapat menerapkan konsep serupa ke gambar menggunakan `ImageStamp`.
+**Bisakah saya menambahkan transparansi ke gambar juga?**  
+Meskipun tutorial ini berfokus pada bentuk dan teks, Anda dapat menerapkan konsep serupa ke gambar menggunakan `ImageStamp`.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan dan contoh yang lengkap.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java/).

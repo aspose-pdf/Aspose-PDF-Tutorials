@@ -149,20 +149,20 @@ Overweeg als volgende stap om meer geavanceerde functies te verkennen, zoals het
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF op Linux?**
-   U kunt het platformonafhankelijke .NET Core gebruiken om uw toepassingen uit te voeren die Aspose.PDF bevatten.
+**Hoe installeer ik Aspose.PDF op Linux?**  
+U kunt het platformonafhankelijke .NET Core gebruiken om uw toepassingen uit te voeren die Aspose.PDF bevatten.
 
-2. **Kan ik waarden uit alle formuliervelden tegelijk ophalen?**
-   Ja, herhaal over de velden met behulp van `pdfForm.FieldNames` en vergelijkbare technieken op elk gebied toepassen.
+**Kan ik waarden uit alle formuliervelden tegelijk ophalen?**  
+Ja, herhaal over de velden met behulp van `pdfForm.FieldNames` en vergelijkbare technieken op elk gebied toepassen.
 
-3. **Wat moet ik doen als mijn PDF-formulier geneste of complexe structuren heeft?**
-   Gebruik de geavanceerde querymethoden van Aspose.PDF om u door dergelijke complexiteiten heen te loodsen.
+**Wat moet ik doen als mijn PDF-formulier geneste of complexe structuren heeft?**  
+Gebruik de geavanceerde querymethoden van Aspose.PDF om u door dergelijke complexiteiten heen te loodsen.
 
-4. **Hoe ga ik om met versleutelde PDF's?**
-   moet het document eerst decoderen met `pdfForm.Decrypt("password")`.
+**Hoe ga ik om met versleutelde PDF's?**  
+moet het document eerst decoderen met `pdfForm.Decrypt("password")`.
 
-5. **Is er een manier om veldwaarden in een formulier bij te werken met Aspose.PDF?**
-   Absoluut, gebruik methoden zoals `pdfForm.SetField("field_name", "new_value")` om bestaande velden te wijzigen.
+**Is er een manier om veldwaarden in een formulier bij te werken met Aspose.PDF?**  
+Absoluut, gebruik methoden zoals `pdfForm.SetField("field_name", "new_value")` om bestaande velden te wijzigen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

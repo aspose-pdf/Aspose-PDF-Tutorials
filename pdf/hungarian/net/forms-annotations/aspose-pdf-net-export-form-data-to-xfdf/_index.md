@@ -142,16 +142,21 @@ Elsajátítottad a PDF űrlapadatok XFDF formátumba exportálását az Aspose.P
 - Fedezze fel az Aspose.PDF által kínált további funkciókat, például a dokumentumkezelést vagy -konvertálást.
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, kezdje egy ingyenes próbaverzióval, és szükség esetén kérjen ideiglenes licencet.
-2. **Hogyan kezeljem a nem kitölthető PDF fájlokat?**
-   - A nem kitölthető PDF-ek nem exportálhatók XFDF formátumba, mivel hiányoznak belőlük az űrlapmezők. Az exportálás megkísérlése előtt győződjön meg arról, hogy a PDF kitölthető.
-3. **Milyen fájlformátumokból és milyen formátumokba konvertálható az Aspose.PDF?**
-   - A PDF-en túl az Aspose.PDF számos dokumentumformátumot támogat, beleértve a Wordöt és az Excelt is.
-4. **Befolyásolja-e az adatok exportálása az eredeti PDF-et?**
-   - Nem, az exportálás nem módosítja az eredeti PDF-et; információkat nyer ki a forrásfájl módosítása nélkül.
-5. **Mi van, ha az XFDF kimenetem üres?**
-   - Győződjön meg arról, hogy a bemeneti PDF tartalmaz űrlapmezőket a megadott adatokkal. Az üres vagy nem kitölthető űrlapok üres XFDF-et eredményeznek.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, kezdje egy ingyenes próbaverzióval, és szükség esetén kérjen ideiglenes licencet.
+
+**Hogyan kezeljem a nem kitölthető PDF fájlokat?**  
+A nem kitölthető PDF-ek nem exportálhatók XFDF formátumba, mivel hiányoznak belőlük az űrlapmezők. Az exportálás megkísérlése előtt győződjön meg arról, hogy a PDF kitölthető.
+
+**Milyen fájlformátumokból és milyen formátumokba konvertálható az Aspose.PDF?**  
+A PDF-en túl az Aspose.PDF számos dokumentumformátumot támogat, beleértve a Wordöt és az Excelt is.
+
+**Befolyásolja-e az adatok exportálása az eredeti PDF-et?**  
+Nem, az exportálás nem módosítja az eredeti PDF-et; információkat nyer ki a forrásfájl módosítása nélkül.
+
+**Mi van, ha az XFDF kimenetem üres?**  
+Győződjön meg arról, hogy a bemeneti PDF tartalmaz űrlapmezőket a megadott adatokkal. Az üres vagy nem kitölthető űrlapok üres XFDF-et eredményeznek.
 
 ## Erőforrás
 További olvasmányokért és forrásokért tekintse meg a következő webhelyeket:

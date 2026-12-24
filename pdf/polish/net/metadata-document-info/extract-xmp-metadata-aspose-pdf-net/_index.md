@@ -175,20 +175,20 @@ Gotowy, aby wykorzystać swoją nowo zdobytą wiedzę w praktyce? Zanurz się g�
 
 ## Sekcja FAQ
 
-1. **Czym są metadane XMP i dlaczego są ważne?**
-   - XMP (eXtensible Metadata Platform) zapewnia standaryzowane metadane dla dokumentów cyfrowych. Jest to kluczowe dla zarządzania właściwościami dokumentu, takimi jak autorstwo i daty utworzenia.
+**Czym są metadane XMP i dlaczego są ważne?**  
+XMP (eXtensible Metadata Platform) zapewnia standaryzowane metadane dla dokumentów cyfrowych. Jest to kluczowe dla zarządzania właściwościami dokumentu, takimi jak autorstwo i daty utworzenia.
 
-2. **Czy mogę modyfikować istniejące metadane XMP za pomocą Aspose.PDF?**
-   - Tak, Aspose.PDF pozwala nie tylko na wyodrębnianie, ale i modyfikowanie metadanych XMP w plikach PDF.
+**Czy mogę modyfikować istniejące metadane XMP za pomocą Aspose.PDF?**  
+Tak, Aspose.PDF pozwala nie tylko na wyodrębnianie, ale i modyfikowanie metadanych XMP w plikach PDF.
 
-3. **Czy istnieje ograniczenie rozmiaru lub rodzaju plików PDF, które mogę przetwarzać za pomocą Aspose.PDF?**
-   - Chociaż Aspose.PDF obsługuje szeroką gamę plików PDF, wydajność może się różnić w zależności od złożoności pliku i zasobów systemowych.
+**Czy istnieje ograniczenie rozmiaru lub rodzaju plików PDF, które mogę przetwarzać za pomocą Aspose.PDF?**  
+Chociaż Aspose.PDF obsługuje szeroką gamę plików PDF, wydajność może się różnić w zależności od złożoności pliku i zasobów systemowych.
 
-4. **Jak rozwiązywać problemy w przypadku niepowodzenia wyodrębniania metadanych?**
-   - Upewnij się, że Twój plik PDF zawiera dane XMP. Sprawdź, czy biblioteka jest poprawnie zainstalowana i czy ścieżki plików są dokładne.
+**Jak rozwiązywać problemy w przypadku niepowodzenia wyodrębniania metadanych?**  
+Upewnij się, że Twój plik PDF zawiera dane XMP. Sprawdź, czy biblioteka jest poprawnie zainstalowana i czy ścieżki plików są dokładne.
 
-5. **Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF i umożliwia wyodrębnienie metadanych?**
-   - Tak, pod warunkiem posiadania niezbędnych kluczy deszyfrujących i haseł.
+**Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF i umożliwia wyodrębnienie metadanych?**  
+Tak, pod warunkiem posiadania niezbędnych kluczy deszyfrujących i haseł.
 
 ## Zasoby
 

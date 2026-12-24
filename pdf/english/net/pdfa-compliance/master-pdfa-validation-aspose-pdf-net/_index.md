@@ -139,20 +139,20 @@ Ready to take your skills further? Dive into the [Aspose.PDF documentation](http
 
 ## FAQ Section
 
-1. **What is PDF/A?**
-   - Portable Document Format for Archiving ensures long-term preservation of electronic documents.
+**What is PDF/A?**  
+Portable Document Format for Archiving ensures long-term preservation of electronic documents.
 
-2. **Can I validate non-PDF/A files with Aspose.PDF?**
-   - Aspose.PDF focuses on validating against PDF/A standards; other file formats require different tools or libraries.
+**Can I validate non-PDF/A files with Aspose.PDF?**  
+Aspose.PDF focuses on validating against PDF/A standards; other file formats require different tools or libraries.
 
-3. **How do I handle validation errors?**
-   - Examine the generated XML report for specific issues and adjust your document accordingly to resolve them.
+**How do I handle validation errors?**  
+Examine the generated XML report for specific issues and adjust your document accordingly to resolve them.
 
-4. **Is there a way to automate PDF/A validation in batch mode?**
-   - Yes, create scripts that iterate over multiple documents, automating the validation process efficiently.
+**Is there a way to automate PDF/A validation in batch mode?**  
+Yes, create scripts that iterate over multiple documents, automating the validation process efficiently.
 
-5. **What are the differences between PDF/A-1a and PDF/A-1b?**
-   - PDF/A-1a requires all fonts used to be embedded, whereas PDF/A-1b does not have this requirement but supports color management features.
+**What are the differences between PDF/A-1a and PDF/A-1b?**  
+PDF/A-1a requires all fonts used to be embedded, whereas PDF/A-1b does not have this requirement but supports color management features.
 
 ## Resources
 

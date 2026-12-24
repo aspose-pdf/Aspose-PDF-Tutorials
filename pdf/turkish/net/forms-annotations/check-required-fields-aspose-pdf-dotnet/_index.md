@@ -132,16 +132,20 @@ Daha fazla araştırma için, Aspose.PDF for .NET'in diğer özelliklerini, örn
 
 ## SSS Bölümü
 
-1. **PDF'lerde zorunlu alanların işaretlenmesinin amacı nedir?**
-   - Formun gönderilmesinden önce gerekli tüm bilgilerin sağlanmasını sağlar.
-2. **Aspose.PDF'yi herhangi bir .NET sürümüyle kullanabilir miyim?**
-   - Evet, .NET Framework ve .NET Core/5+ dahil olmak üzere birden fazla sürümü destekler.
-3. **PDF belgesi yüklerken oluşan hataları nasıl çözerim?**
-   - Dosya işlemleri sırasında istisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
-4. **Kontrol edilebilecek alan sayısında bir sınırlama var mı?**
-   - Hayır, PDF formunuzda bulunan tüm alanları işaretleyebilirsiniz.
-5. **Aspose.PDF for .NET kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Keşfedin [resmi belgeler](https://reference.aspose.com/pdf/net/) Kapsamlı kılavuzlar ve örnekler için.
+**PDF'lerde zorunlu alanların işaretlenmesinin amacı nedir?**  
+Formun gönderilmesinden önce gerekli tüm bilgilerin sağlanmasını sağlar.
+
+**Aspose.PDF'yi herhangi bir .NET sürümüyle kullanabilir miyim?**  
+Evet, .NET Framework ve .NET Core/5+ dahil olmak üzere birden fazla sürümü destekler.
+
+**PDF belgesi yüklerken oluşan hataları nasıl çözerim?**  
+Dosya işlemleri sırasında istisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+
+**Kontrol edilebilecek alan sayısında bir sınırlama var mı?**  
+Hayır, PDF formunuzda bulunan tüm alanları işaretleyebilirsiniz.
+
+**Aspose.PDF for .NET kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Keşfedin [resmi belgeler](https://reference.aspose.com/pdf/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/pdf/net/

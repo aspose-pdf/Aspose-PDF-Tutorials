@@ -149,20 +149,21 @@ Você aprendeu a criar e adicionar um cabeçalho a um documento PDF usando o Asp
 Pronto para experimentar? Comece implementando os trechos de código fornecidos e veja como eles se encaixam nos seus projetos!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.PDF para .NET?**
-   - Use o Gerenciador de Pacotes NuGet, o .NET CLI ou o Console do Gerenciador de Pacotes, conforme mostrado neste guia.
 
-2. **Posso usar o Aspose.PDF sem comprar uma licença imediatamente?**
-   - Sim, comece com uma avaliação gratuita ou uma licença temporária para avaliar seus recursos.
+**Como instalo o Aspose.PDF para .NET?**  
+Use o Gerenciador de Pacotes NuGet, o .NET CLI ou o Console do Gerenciador de Pacotes, conforme mostrado neste guia.
 
-3. **E se os elementos do meu cabeçalho se sobrepuserem no PDF?**
-   - Ajuste as dimensões e o posicionamento usando propriedades como `FixWidth` e `FixHeight`.
+**Posso usar o Aspose.PDF sem comprar uma licença imediatamente?**  
+Sim, comece com uma avaliação gratuita ou uma licença temporária para avaliar seus recursos.
 
-4. **Como posso adicionar dados dinâmicos aos cabeçalhos?**
-   - Use variáveis dentro do seu código para inserir conteúdo dinâmico em fragmentos de texto ou imagens.
+**E se os elementos do meu cabeçalho se sobrepuserem no PDF?**  
+Ajuste as dimensões e o posicionamento usando propriedades como `FixWidth` e `FixHeight`.
 
-5. **É possível remover um cabeçalho depois de adicioná-lo?**
-   - Sim, defina a propriedade Cabeçalho da página como nula se precisar removê-la mais tarde.
+**Como posso adicionar dados dinâmicos aos cabeçalhos?**  
+Use variáveis dentro do seu código para inserir conteúdo dinâmico em fragmentos de texto ou imagens.
+
+**É possível remover um cabeçalho depois de adicioná-lo?**  
+Sim, defina a propriedade Cabeçalho da página como nula se precisar removê-la mais tarde.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

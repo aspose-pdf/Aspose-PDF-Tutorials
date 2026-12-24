@@ -137,16 +137,20 @@ Este tutorial le guiará en la identificación eficiente de tipos de imágenes e
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Optimice el uso de la memoria procesando documentos en fragmentos y eliminando objetos cuando ya no sean necesarios.
-2. **¿Se puede utilizar Aspose.PDF para aplicaciones .NET Framework y .NET Core?**
-   - Sí, Aspose.PDF admite ambas plataformas, lo que proporciona flexibilidad en diferentes entornos.
-3. **¿Cuáles son los tipos de imágenes comunes identificados por Aspose.PDF?**
-   - Normalmente se manejan escalas de grises y RGB, pero se pueden verificar otros espacios de color con configuraciones adicionales.
-4. **¿Cómo puedo solucionar problemas al extraer imágenes?**
-   - Asegúrese de que su archivo PDF no esté dañado y de que todos los permisos necesarios para leerlo estén establecidos.
-5. **¿Hay alguna forma de procesar las imágenes después de la identificación?**
-   - Sí, las imágenes identificadas se pueden manipular utilizando las capacidades de procesamiento de imágenes de Aspose.PDF o integrarlas con otras bibliotecas de manejo de imágenes.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Optimice el uso de la memoria procesando documentos en fragmentos y eliminando objetos cuando ya no sean necesarios.
+
+**¿Se puede utilizar Aspose.PDF para aplicaciones .NET Framework y .NET Core?**  
+Sí, Aspose.PDF admite ambas plataformas, lo que proporciona flexibilidad en diferentes entornos.
+
+**¿Cuáles son los tipos de imágenes comunes identificados por Aspose.PDF?**  
+Normalmente se manejan escalas de grises y RGB, pero se pueden verificar otros espacios de color con configuraciones adicionales.
+
+**¿Cómo puedo solucionar problemas al extraer imágenes?**  
+Asegúrese de que su archivo PDF no esté dañado y de que todos los permisos necesarios para leerlo estén establecidos.
+
+**¿Hay alguna forma de procesar las imágenes después de la identificación?**  
+Sí, las imágenes identificadas se pueden manipular utilizando las capacidades de procesamiento de imágenes de Aspose.PDF o integrarlas con otras bibliotecas de manejo de imágenes.
 
 ## Recursos
 - [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

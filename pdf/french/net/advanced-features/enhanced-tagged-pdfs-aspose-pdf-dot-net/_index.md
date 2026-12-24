@@ -180,16 +180,21 @@ En définissant des titres, des textes alternatifs et des attributs de mise en p
 Essayez d’implémenter ces améliorations sur différents types de documents et explorez des fonctionnalités supplémentaires telles que le remplissage de formulaires ou le cryptage avec Aspose.PDF pour .NET.
 
 ## Section FAQ
-1. **Comment installer Aspose.PDF ?**  
-   Installez via NuGet, CLI ou Package Manager comme décrit ci-dessus.
-2. **Qu'est-ce qu'un texte alternatif dans les PDF ?**  
-   Il s'agit d'un texte descriptif pour les images destiné à aider les lecteurs d'écran.
-3. **Puis-je utiliser Aspose.PDF pour le traitement par lots de documents ?**  
-   Oui, vous pouvez traiter plusieurs fichiers en parcourant les répertoires.
-4. **Comment les cadres de délimitation affectent-ils la mise en page du document ?**  
-   Ils définissent les propriétés spatiales et la position des éléments sur une page.
-5. **Que faire si mon PDF ne prend pas en charge le balisage ?**  
-   Aspose.PDF permet d'ajouter des balises aux documents existants pour une meilleure accessibilité.
+
+**Comment installer Aspose.PDF ?**  
+Installez via NuGet, CLI ou Package Manager comme décrit ci-dessus.
+
+**Qu'est-ce qu'un texte alternatif dans les PDF ?**  
+Il s'agit d'un texte descriptif pour les images destiné à aider les lecteurs d'écran.
+
+**Puis-je utiliser Aspose.PDF pour le traitement par lots de documents ?**  
+Oui, vous pouvez traiter plusieurs fichiers en parcourant les répertoires.
+
+**Comment les cadres de délimitation affectent-ils la mise en page du document ?**  
+Ils définissent les propriétés spatiales et la position des éléments sur une page.
+
+**Que faire si mon PDF ne prend pas en charge le balisage ?**  
+Aspose.PDF permet d'ajouter des balises aux documents existants pour une meilleure accessibilité.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

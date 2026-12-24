@@ -135,20 +135,21 @@ Herzlichen Glückwunsch zur Implementierung der PDF-Verkettung mit Aspose.PDF f�
 Bereit, diese Fähigkeiten in die Praxis umzusetzen? Beginnen Sie noch heute mit dem Experimentieren!
 
 ## FAQ-Bereich (H2)
-1. **Wie gehe ich bei der Verkettung einer großen Anzahl von PDF-Dateien vor?**
-   - Verarbeiten Sie sie stapelweise oder optimieren Sie die Dateizugriffsberechtigungen.
 
-2. **Kann Aspose.PDF Nicht-PDF-Dateien verketten?**
-   - Nein, es verarbeitet ausschließlich PDFs. Konvertieren Sie andere Formate vor der Verarbeitung in PDF.
+**Wie gehe ich bei der Verkettung einer großen Anzahl von PDF-Dateien vor?**  
+Verarbeiten Sie sie stapelweise oder optimieren Sie die Dateizugriffsberechtigungen.
 
-3. **Was ist, wenn meine zusammengesetzte Datei zu groß ist?**
-   - Erwägen Sie, die Ausgabe zu komprimieren oder in kleinere Dokumente aufzuteilen.
+**Kann Aspose.PDF Nicht-PDF-Dateien verketten?**  
+Nein, es verarbeitet ausschließlich PDFs. Konvertieren Sie andere Formate vor der Verarbeitung in PDF.
 
-4. **Wie behebe ich Dateipfadfehler in .NET?**
-   - Überprüfen Sie die Verzeichnispfade doppelt und stellen Sie sicher, dass sie mit den entsprechenden Berechtigungen zugänglich sind.
+**Was ist, wenn meine zusammengesetzte Datei zu groß ist?**  
+Erwägen Sie, die Ausgabe zu komprimieren oder in kleinere Dokumente aufzuteilen.
 
-5. **Ist Aspose.PDF mit allen Versionen von .NET kompatibel?**
-   - Ja, es unterstützt verschiedene .NET Frameworks und Core-Versionen.
+**Wie behebe ich Dateipfadfehler in .NET?**  
+Überprüfen Sie die Verzeichnispfade doppelt und stellen Sie sicher, dass sie mit den entsprechenden Berechtigungen zugänglich sind.
+
+**Ist Aspose.PDF mit allen Versionen von .NET kompatibel?**  
+Ja, es unterstützt verschiedene .NET Frameworks und Core-Versionen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

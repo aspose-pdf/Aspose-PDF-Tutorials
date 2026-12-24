@@ -147,16 +147,21 @@ Teraz wiesz, jak wyodrębnić zakładki z plików PDF za pomocą Aspose.PDF dla 
 Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Biblioteka zapewniająca wszechstronną funkcjonalność umożliwiającą manipulowanie plikami PDF w aplikacjach .NET.
-2. **Jak radzić sobie z wyjątkami podczas wyodrębniania zakładek?**
-   - Umieść swój kod w blokach try-catch, aby skutecznie zarządzać błędami czasu wykonania.
-3. **Czy mogę wyodrębnić zakładki z zaszyfrowanych plików PDF?**
-   - Tak, ale najpierw musisz odszyfrować dokument korzystając z metod odszyfrowywania Aspose.PDF.
-4. **Jakie są najczęstsze problemy przy wyodrębnianiu zakładek?**
-   - Mogą wystąpić błędy „nie znaleziono pliku” lub „odmowa dostępu” spowodowane nieprawidłową ścieżką lub uprawnieniami.
-5. **Jak dodać nową zakładkę do pliku PDF?**
-   - Używać `PdfBookmarkEditor.CreateBookmarks()` metoda dodawania zakładek programowo.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Biblioteka zapewniająca wszechstronną funkcjonalność umożliwiającą manipulowanie plikami PDF w aplikacjach .NET.
+
+**Jak radzić sobie z wyjątkami podczas wyodrębniania zakładek?**  
+Umieść swój kod w blokach try-catch, aby skutecznie zarządzać błędami czasu wykonania.
+
+**Czy mogę wyodrębnić zakładki z zaszyfrowanych plików PDF?**  
+Tak, ale najpierw musisz odszyfrować dokument korzystając z metod odszyfrowywania Aspose.PDF.
+
+**Jakie są najczęstsze problemy przy wyodrębnianiu zakładek?**  
+Mogą wystąpić błędy „nie znaleziono pliku” lub „odmowa dostępu” spowodowane nieprawidłową ścieżką lub uprawnieniami.
+
+**Jak dodać nową zakładkę do pliku PDF?**  
+Używać `PdfBookmarkEditor.CreateBookmarks()` metoda dodawania zakładek programowo.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

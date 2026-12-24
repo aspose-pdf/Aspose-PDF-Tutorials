@@ -149,16 +149,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Használat `Document`'s `setPassword(String password)` módszert a dokumentum betöltése előtt.
-2. **Ki tudom vonni a nem összefüggő oldalakat?**
-   - Igen, hozzon létre egy új dokumentumot, és egyesével adja hozzá a kijelölt oldalakat.
-3. **Lehetséges a kibontott oldalakat különböző formátumokban menteni?**
-   - Az Aspose.PDF támogatja a dokumentumok mentését különféle formátumokban, például XPS-ben vagy képekben.
-4. **Mit tegyek, ha teljesítményproblémákat tapasztalok?**
-   - Optimalizáld a kódodat, hogy csak a szükséges oldalakat kezelje, és hatékonyan kezeld a memóriát.
-5. **Integrálható ez a funkció egy webes alkalmazásba?**
-   - Természetesen! Az Aspose.PDF-et telepítheted a Java-alapú webalkalmazások backend szolgáltatásainak részeként.
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Használat `Document`'s `setPassword(String password)` módszert a dokumentum betöltése előtt.
+
+**Ki tudom vonni a nem összefüggő oldalakat?**  
+Igen, hozzon létre egy új dokumentumot, és egyesével adja hozzá a kijelölt oldalakat.
+
+**Lehetséges a kibontott oldalakat különböző formátumokban menteni?**  
+Az Aspose.PDF támogatja a dokumentumok mentését különféle formátumokban, például XPS-ben vagy képekben.
+
+**Mit tegyek, ha teljesítményproblémákat tapasztalok?**  
+Optimalizáld a kódodat, hogy csak a szükséges oldalakat kezelje, és hatékonyan kezeld a memóriát.
+
+**Integrálható ez a funkció egy webes alkalmazásba?**  
+Természetesen! Az Aspose.PDF-et telepítheted a Java-alapú webalkalmazások backend szolgáltatásainak részeként.
 
 ## Erőforrás
 

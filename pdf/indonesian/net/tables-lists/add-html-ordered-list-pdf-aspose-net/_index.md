@@ -187,20 +187,20 @@ Siap untuk mencobanya? Terapkan solusinya dan lihat bagaimana solusi tersebut me
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah jika konten HTML saya tidak ditampilkan dengan benar?**  
-   Pastikan sintaks HTML Anda benar dan didukung oleh Aspose.PDF. Periksa tag atau atribut yang tidak didukung.
+**Bagaimana cara memecahkan masalah jika konten HTML saya tidak ditampilkan dengan benar?**  
+Pastikan sintaks HTML Anda benar dan didukung oleh Aspose.PDF. Periksa tag atau atribut yang tidak didukung.
 
-2. **Bisakah saya menambahkan beberapa fragmen HTML ke satu halaman PDF?**  
-   Ya, Anda dapat menambahkan beberapa `HtmlFragment` objek ke dalam kumpulan paragraf pada halaman yang sama.
+**Bisakah saya menambahkan beberapa fragmen HTML ke satu halaman PDF?**  
+Ya, Anda dapat menambahkan beberapa `HtmlFragment` objek ke dalam kumpulan paragraf pada halaman yang sama.
 
-3. **Dapatkah saya menata daftar saya dengan CSS saat menggunakan HtmlFragment?**  
-   Meskipun dukungan CSS langsung terbatas, gaya sebaris dalam konten HTML Anda akan diterapkan dalam PDF.
+**Dapatkah saya menata daftar saya dengan CSS saat menggunakan HtmlFragment?**  
+Meskipun dukungan CSS langsung terbatas, gaya sebaris dalam konten HTML Anda akan diterapkan dalam PDF.
 
-4. **Bagaimana cara menangani perizinan untuk aplikasi berskala besar?**  
-   Pertimbangkan untuk membeli lisensi komersial jika Anda memerlukan penggunaan yang luas melampaui batas uji coba.
+**Bagaimana cara menangani perizinan untuk aplikasi berskala besar?**  
+Pertimbangkan untuk membeli lisensi komersial jika Anda memerlukan penggunaan yang luas melampaui batas uji coba.
 
-5. **Apa saja masalah umum saat mengonversi HTML ke PDF?**  
-   Masalah umum meliputi tag yang tidak didukung, gaya yang salah, dan hambatan kinerja dengan tata letak yang rumit.
+**Apa saja masalah umum saat mengonversi HTML ke PDF?**  
+Masalah umum meliputi tag yang tidak didukung, gaya yang salah, dan hambatan kinerja dengan tata letak yang rumit.
 
 ## Sumber daya
 

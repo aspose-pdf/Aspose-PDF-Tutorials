@@ -167,20 +167,20 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học
 
 ## Phần Câu hỏi thường gặp
 
-1. **PDF có gắn thẻ là gì?**
-   Tệp PDF được gắn thẻ chứa các thành phần cấu trúc logic như tiêu đề, đoạn văn, v.v., giúp trình đọc màn hình có thể truy cập được tài liệu.
+**PDF có gắn thẻ là gì?**  
+Tệp PDF được gắn thẻ chứa các thành phần cấu trúc logic như tiêu đề, đoạn văn, v.v., giúp trình đọc màn hình có thể truy cập được tài liệu.
 
-2. **Aspose.PDF cải thiện SEO cho tài liệu của tôi như thế nào?**
-   Bằng cách cấu trúc nội dung một cách hợp lý bằng các thẻ, công cụ tìm kiếm có thể hiểu và lập chỉ mục tệp PDF của bạn tốt hơn.
+**Aspose.PDF cải thiện SEO cho tài liệu của tôi như thế nào?**  
+Bằng cách cấu trúc nội dung một cách hợp lý bằng các thẻ, công cụ tìm kiếm có thể hiểu và lập chỉ mục tệp PDF của bạn tốt hơn.
 
-3. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để khám phá đầy đủ tính năng.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để khám phá đầy đủ tính năng.
 
-4. **Có cần thiết phải thiết lập ngôn ngữ trong các tệp PDF được gắn thẻ không?**
-   Có, việc thiết lập ngôn ngữ tài liệu sẽ giúp công nghệ hỗ trợ cung cấp hỗ trợ tốt hơn.
+**Có cần thiết phải thiết lập ngôn ngữ trong các tệp PDF được gắn thẻ không?**  
+Có, việc thiết lập ngôn ngữ tài liệu sẽ giúp công nghệ hỗ trợ cung cấp hỗ trợ tốt hơn.
 
-5. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   Tối ưu hóa việc sử dụng tài nguyên và đảm bảo quản lý bộ nhớ phù hợp trong ứng dụng của bạn.
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng tài nguyên và đảm bảo quản lý bộ nhớ phù hợp trong ứng dụng của bạn.
 
 ## Tài nguyên
 

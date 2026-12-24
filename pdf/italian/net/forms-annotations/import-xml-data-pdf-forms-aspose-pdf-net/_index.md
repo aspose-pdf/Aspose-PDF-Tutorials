@@ -132,16 +132,20 @@ Pronti a migliorare le vostre applicazioni? Implementate questa soluzione e scop
 
 ## Sezione FAQ
 
-1. **Come gestisco gli errori durante l'importazione XML?**
-   - Assicurati che la struttura del file XML sia allineata con i campi PDF e controlla le eccezioni generate dalla libreria.
-2. **Posso usare Aspose.PDF per altri formati di dati?**
-   - Sì, supporta vari formati, oltre a XML, come JSON, CSV, ecc.
-3. **Cosa succede se il mio file XML è troppo grande?**
-   - Per migliorare le prestazioni, si consiglia di suddividere il file o di ottimizzarne la struttura.
-4. **Sono supportate diverse versioni PDF?**
-   - Aspose.PDF supporta un'ampia gamma di specifiche e versioni PDF.
-5. **Posso modificare i moduli esistenti con questo metodo?**
-   - Sì, puoi compilare e modificare i moduli esistenti utilizzando lo stesso approccio.
+**Come gestisco gli errori durante l'importazione XML?**  
+Assicurati che la struttura del file XML sia allineata con i campi PDF e controlla le eccezioni generate dalla libreria.
+
+**Posso usare Aspose.PDF per altri formati di dati?**  
+Sì, supporta vari formati, oltre a XML, come JSON, CSV, ecc.
+
+**Cosa succede se il mio file XML è troppo grande?**  
+Per migliorare le prestazioni, si consiglia di suddividere il file o di ottimizzarne la struttura.
+
+**Sono supportate diverse versioni PDF?**  
+Aspose.PDF supporta un'ampia gamma di specifiche e versioni PDF.
+
+**Posso modificare i moduli esistenti con questo metodo?**  
+Sì, puoi compilare e modificare i moduli esistenti utilizzando lo stesso approccio.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

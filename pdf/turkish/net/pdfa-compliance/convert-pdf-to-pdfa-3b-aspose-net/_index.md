@@ -132,20 +132,20 @@ Bu eğitimde, Aspose.PDF for .NET kullanarak PDF dosyalarını PDF/A-3B formatı
 
 ## SSS Bölümü
 
-1. **PDF/A-3B nedir?**
-   - PDF/A-3B, uzun vadeli dijital saklama için özel olarak geliştirilmiş ISO standardizasyonlu bir PDF sürümüdür.
-   
-2. **Aspose.PDF'yi diğer .NET sürümleriyle kullanabilir miyim?**
-   - Evet, .NET Framework ve .NET Core (3.0+)'u destekler.
-   
-3. **Dönüştürme hatalarını nasıl halledebilirim?**
-   - Kullanmak `ConvertErrorAction.Delete` dönüştürülemeyen unsurları yönetmek için.
-   
-4. **Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/).
-   
-5. **PDF dönüştürmede karşılaşılan yaygın sorunlar nelerdir?**
-   - Erişilemeyen giriş dosyaları veya desteklenmeyen içerik türleri hatalara yol açabilir.
+**PDF/A-3B nedir?**  
+PDF/A-3B, uzun vadeli dijital saklama için özel olarak geliştirilmiş ISO standardizasyonlu bir PDF sürümüdür.
+
+**Aspose.PDF'yi diğer .NET sürümleriyle kullanabilir miyim?**  
+Evet, .NET Framework ve .NET Core (3.0+)'u destekler.
+
+**Dönüştürme hatalarını nasıl halledebilirim?**  
+Kullanmak `ConvertErrorAction.Delete` dönüştürülemeyen unsurları yönetmek için.
+
+**Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/).
+
+**PDF dönüştürmede karşılaşılan yaygın sorunlar nelerdir?**  
+Erişilemeyen giriş dosyaları veya desteklenmeyen içerik türleri hatalara yol açabilir.
 
 ## Kaynaklar
 

@@ -149,16 +149,21 @@ Has aprendido a anexar varios archivos PDF con la biblioteca .NET de Aspose.PDF.
 **Próximos pasos**:Explore más características de Aspose.PDF para .NET y considere integrar esta funcionalidad en proyectos o sistemas más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué versión de .NET necesito para utilizar Aspose.PDF?**
-   - Necesita .NET Framework 4.5 o posterior.
-2. **¿Puedo adjuntar más de tres archivos PDF a la vez?**
-   - Sí, ajusta el tamaño de `portStreams` matriz en consecuencia.
-3. **¿Hay alguna forma de obtener una vista previa del PDF combinado antes de guardarlo de forma permanente?**
-   - Si bien Aspose.PDF no proporciona un método de vista previa directa, puede exportarlo a un archivo temporal y abrirlo para revisarlo.
-4. **¿Cómo manejo los archivos PDF protegidos con contraseña?**
-   - Usar `PdfFileSecurity` clase en conjunto con `PdfFileEditor` para desbloquear archivos antes de agregarlos.
-5. **¿Cuáles son algunas alternativas a Aspose.PDF para fusionar archivos PDF?**
-   - Las alternativas incluyen iTextSharp y PdfSharp, aunque pueden carecer de las funciones integrales que ofrece Aspose.PDF.
+
+**¿Qué versión de .NET necesito para utilizar Aspose.PDF?**  
+Necesita .NET Framework 4.5 o posterior.
+
+**¿Puedo adjuntar más de tres archivos PDF a la vez?**  
+Sí, ajusta el tamaño de `portStreams` matriz en consecuencia.
+
+**¿Hay alguna forma de obtener una vista previa del PDF combinado antes de guardarlo de forma permanente?**  
+Si bien Aspose.PDF no proporciona un método de vista previa directa, puede exportarlo a un archivo temporal y abrirlo para revisarlo.
+
+**¿Cómo manejo los archivos PDF protegidos con contraseña?**  
+Usar `PdfFileSecurity` clase en conjunto con `PdfFileEditor` para desbloquear archivos antes de agregarlos.
+
+**¿Cuáles son algunas alternativas a Aspose.PDF para fusionar archivos PDF?**  
+Las alternativas incluyen iTextSharp y PdfSharp, aunque pueden carecer de las funciones integrales que ofrece Aspose.PDF.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

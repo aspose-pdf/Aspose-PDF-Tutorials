@@ -141,16 +141,21 @@ Agora você aprendeu a adicionar diferentes cabeçalhos em PDFs usando o Aspose.
 - Explore possibilidades de integração com outros sistemas para processamento automatizado de PDF.
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.PDF?**
-   - O Aspose.PDF permite que desenvolvedores criem, modifiquem e manipulem documentos PDF programaticamente.
-2. **Como instalo o Aspose.PDF?**
-   - Use o Gerenciador de Pacotes NuGet ou ferramentas de linha de comando como o .NET CLI, conforme descrito acima.
-3. **Posso usar o Aspose.PDF gratuitamente?**
-   - Sim, você pode começar com um teste gratuito para avaliar seus recursos.
-4. **Quais são os principais benefícios de usar carimbos de texto em PDFs?**
-   - Eles permitem personalização e consistência da marca em diferentes páginas ou seções de documentos.
-5. **Como lidar com erros durante o processamento de PDF com o Aspose.PDF?**
-   - Use técnicas de tratamento de exceções para capturar e resolver quaisquer problemas que surjam durante a execução.
+
+**Para que é usado o Aspose.PDF?**  
+O Aspose.PDF permite que desenvolvedores criem, modifiquem e manipulem documentos PDF programaticamente.
+
+**Como instalo o Aspose.PDF?**  
+Use o Gerenciador de Pacotes NuGet ou ferramentas de linha de comando como o .NET CLI, conforme descrito acima.
+
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, você pode começar com um teste gratuito para avaliar seus recursos.
+
+**Quais são os principais benefícios de usar carimbos de texto em PDFs?**  
+Eles permitem personalização e consistência da marca em diferentes páginas ou seções de documentos.
+
+**Como lidar com erros durante o processamento de PDF com o Aspose.PDF?**  
+Use técnicas de tratamento de exceções para capturar e resolver quaisquer problemas que surjam durante a execução.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

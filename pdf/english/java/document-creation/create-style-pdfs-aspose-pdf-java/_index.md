@@ -143,16 +143,21 @@ Creating and styling PDFs with Aspose.PDF for Java is a powerful way to automate
 Feel free to implement these techniques in your projects!
 
 ## FAQ Section
-1. **What is the difference between a temporary license and a purchased license?**
-   - A temporary license provides full functionality without restrictions for evaluation, while a purchased license allows production use.
-2. **Can I add images to my PDF using Aspose.PDF for Java?**
-   - Yes, Aspose.PDF supports adding images through its `Image` class.
-3. **How do I handle large documents efficiently with Aspose.PDF?**
-   - Optimize memory usage by loading only necessary parts and leveraging efficient data handling practices.
-4. **Is it possible to merge multiple PDFs into one using Aspose.PDF?**
-   - Absolutely, you can use the `PdfFileEditor` class for merging documents.
-5. **Can I customize text styles within my PDF document?**
-   - Yes, apply various text styling options through the `TextFragment` and `TextState` classes.
+
+**What is the difference between a temporary license and a purchased license?**  
+A temporary license provides full functionality without restrictions for evaluation, while a purchased license allows production use.
+
+**Can I add images to my PDF using Aspose.PDF for Java?**  
+Yes, Aspose.PDF supports adding images through its `Image` class.
+
+**How do I handle large documents efficiently with Aspose.PDF?**  
+Optimize memory usage by loading only necessary parts and leveraging efficient data handling practices.
+
+**Is it possible to merge multiple PDFs into one using Aspose.PDF?**  
+Absolutely, you can use the `PdfFileEditor` class for merging documents.
+
+**Can I customize text styles within my PDF document?**  
+Yes, apply various text styling options through the `TextFragment` and `TextState` classes.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

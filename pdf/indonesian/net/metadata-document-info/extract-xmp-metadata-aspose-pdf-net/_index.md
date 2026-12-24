@@ -175,20 +175,20 @@ Siap untuk menerapkan pengetahuan baru Anda? Pelajari lebih lanjut dokumentasi d
 
 ## Bagian FAQ
 
-1. **Apa itu metadata XMP, dan mengapa itu penting?**
-   - XMP (eXtensible Metadata Platform) menyediakan metadata standar untuk dokumen digital. Ini penting untuk mengelola properti dokumen seperti tanggal kepengarangan dan pembuatan.
+**Apa itu metadata XMP, dan mengapa itu penting?**  
+XMP (eXtensible Metadata Platform) menyediakan metadata standar untuk dokumen digital. Ini penting untuk mengelola properti dokumen seperti tanggal kepengarangan dan pembuatan.
 
-2. **Dapatkah saya memodifikasi metadata XMP yang ada menggunakan Aspose.PDF?**
-   - Ya, Aspose.PDF tidak hanya memungkinkan ekstraksi tetapi juga modifikasi metadata XMP dalam file PDF.
+**Dapatkah saya memodifikasi metadata XMP yang ada menggunakan Aspose.PDF?**  
+Ya, Aspose.PDF tidak hanya memungkinkan ekstraksi tetapi juga modifikasi metadata XMP dalam file PDF.
 
-3. **Apakah ada batasan ukuran atau jenis file PDF yang dapat saya proses dengan Aspose.PDF?**
-   - Meskipun Aspose.PDF mendukung berbagai macam PDF, kinerjanya dapat bervariasi berdasarkan kompleksitas file dan sumber daya sistem.
+**Apakah ada batasan ukuran atau jenis file PDF yang dapat saya proses dengan Aspose.PDF?**  
+Meskipun Aspose.PDF mendukung berbagai macam PDF, kinerjanya dapat bervariasi berdasarkan kompleksitas file dan sumber daya sistem.
 
-4. **Bagaimana cara memecahkan masalah saat ekstraksi metadata gagal?**
-   - Pastikan PDF Anda berisi data XMP. Periksa apakah pustaka telah terinstal dengan benar dan jalur file akurat.
+**Bagaimana cara memecahkan masalah saat ekstraksi metadata gagal?**  
+Pastikan PDF Anda berisi data XMP. Periksa apakah pustaka telah terinstal dengan benar dan jalur file akurat.
 
-5. **Bisakah Aspose.PDF menangani file PDF terenkripsi untuk ekstraksi metadata?**
-   - Ya, asalkan Anda memiliki kunci dekripsi atau kata sandi yang diperlukan.
+**Bisakah Aspose.PDF menangani file PDF terenkripsi untuk ekstraksi metadata?**  
+Ya, asalkan Anda memiliki kunci dekripsi atau kata sandi yang diperlukan.
 
 ## Sumber daya
 

@@ -173,16 +173,21 @@ Vous savez maintenant comment ajouter des calques de lignes rouges, vertes et bl
 **Prochaines étapes**Expérimentez différentes couleurs et configurations de calques selon vos besoins. Partagez vos créations ou contactez-nous sur les forums pour obtenir vos commentaires !
 
 ## Section FAQ
-1. **Comment ajouter plusieurs calques à la fois ?**
-   - Ajoutez chaque couche individuellement dans la même `page.Layers` liste comme indiqué ci-dessus.
-2. **Puis-je modifier l'épaisseur des lignes ?**
-   - Oui, utilisez `SetLineCap`, `SetLineJoin`, et `SetLineWidth` pour plus de contrôle sur l'apparence des lignes.
-3. **Que faire si mon document ne s'enregistre pas correctement ?**
-   - Assurez-vous que le chemin d'accès à votre fichier est correct et que vous disposez des droits d'écriture. Consultez la documentation d'Aspose.PDF pour obtenir des conseils de dépannage.
-4. **Existe-t-il des limitations à l’utilisation de lignes colorées dans les PDF ?**
-   - Tenez compte de la compatibilité de la visionneuse PDF et de la cohérence de la reproduction des couleurs sur tous les appareils.
-5. **Puis-je utiliser d’autres couleurs que le rouge, le vert et le bleu ?**
-   - Oui, personnalisez les valeurs RVB dans `SetRGBColorStroke` pour n'importe quelle couleur désirée.
+
+**Comment ajouter plusieurs calques à la fois ?**  
+Ajoutez chaque couche individuellement dans la même `page.Layers` liste comme indiqué ci-dessus.
+
+**Puis-je modifier l'épaisseur des lignes ?**  
+Oui, utilisez `SetLineCap`, `SetLineJoin`, et `SetLineWidth` pour plus de contrôle sur l'apparence des lignes.
+
+**Que faire si mon document ne s'enregistre pas correctement ?**  
+Assurez-vous que le chemin d'accès à votre fichier est correct et que vous disposez des droits d'écriture. Consultez la documentation d'Aspose.PDF pour obtenir des conseils de dépannage.
+
+**Existe-t-il des limitations à l’utilisation de lignes colorées dans les PDF ?**  
+Tenez compte de la compatibilité de la visionneuse PDF et de la cohérence de la reproduction des couleurs sur tous les appareils.
+
+**Puis-je utiliser d’autres couleurs que le rouge, le vert et le bleu ?**  
+Oui, personnalisez les valeurs RVB dans `SetRGBColorStroke` pour n'importe quelle couleur désirée.
 
 ## Recommandations de mots clés
 - « Aspose.PDF pour .NET »

@@ -166,20 +166,20 @@ Następne kroki? Spróbuj zastosować te techniki w swoich projektach lub poznaj
 
 ## Sekcja FAQ
 
-1. **Jak ubiegać się o tymczasową licencję?**
-   - Pobierz z [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i uwzględnij go w swoim kodzie za pomocą `License.setLicense("path-to-license");`.
+**Jak ubiegać się o tymczasową licencję?**  
+Pobierz z [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i uwzględnij go w swoim kodzie za pomocą `License.setLicense("path-to-license");`.
 
-2. **Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**
-   - Tak, za pomocą odpowiedniego klucza deszyfrującego lub hasła.
+**Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**  
+Tak, za pomocą odpowiedniego klucza deszyfrującego lub hasła.
 
-3. **Co zrobić, jeśli wystąpią problemy z wydajnością?**
-   - Zoptymalizuj rozmiary prostokątów i przetwarzaj dokumenty strona po stronie, aby zmniejszyć obciążenie pamięci.
+**Co zrobić, jeśli wystąpią problemy z wydajnością?**  
+Zoptymalizuj rozmiary prostokątów i przetwarzaj dokumenty strona po stronie, aby zmniejszyć obciążenie pamięci.
 
-4. **Czy można zastąpić tekst na wielu stronach?**
-   - Możesz przeglądać każdą stronę za pomocą `doc.getPages().size()` i zastosować tę samą logikę.
+**Czy można zastąpić tekst na wielu stronach?**  
+Możesz przeglądać każdą stronę za pomocą `doc.getPages().size()` i zastosować tę samą logikę.
 
-5. **Jak zapewnić dokładne współrzędne prostokąta?**
-   - Dokładnych pomiarów możesz dokonać za pomocą przeglądarek PDF wyświetlających siatki współrzędnych lub narzędzi Aspose.PDF.
+**Jak zapewnić dokładne współrzędne prostokąta?**  
+Dokładnych pomiarów możesz dokonać za pomocą przeglądarek PDF wyświetlających siatki współrzędnych lub narzędzi Aspose.PDF.
 
 ## Zasoby
 

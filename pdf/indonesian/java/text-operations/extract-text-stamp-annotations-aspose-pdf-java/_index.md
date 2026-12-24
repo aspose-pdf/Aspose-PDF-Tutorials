@@ -144,16 +144,21 @@ Anda sekarang memiliki pengetahuan untuk mengekstrak teks dari anotasi prangko d
 Siap untuk memulai? Menyelami [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/) untuk wawasan lebih rinci!
 
 ## Bagian FAQ
-1. **Apa itu anotasi prangko dalam PDF?**
-   - Penanda visual yang digunakan untuk menandakan persetujuan, status peninjauan, atau sertifikasi dokumen.
-2. **Bagaimana cara menangani beberapa anotasi prangko di satu halaman?**
-   - Ulangi lagi `Annotations` kumpulkan dan terapkan logika serupa untuk setiap item yang perlu Anda proses.
-3. **Bisakah saya mengekstrak teks dari jenis anotasi lain menggunakan Aspose.PDF?**
-   - Ya, Aspose.PDF mendukung berbagai jenis anotasi; lihat dokumentasi untuk metode spesifik.
-4. **Apa yang harus saya lakukan jika lisensi saya kedaluwarsa atau belum diajukan?**
-   - Terapkan lisensi sementara atau yang dibeli untuk membuka fungsionalitas penuh dan menghapus batasan.
-5. **Apakah mungkin untuk mengintegrasikan fungsi ini ke dalam aplikasi Java yang ada?**
-   - Tentu saja! API Aspose.PDF dirancang untuk integrasi yang lancar ke dalam alur kerja yang ada.
+
+**Apa itu anotasi prangko dalam PDF?**  
+Penanda visual yang digunakan untuk menandakan persetujuan, status peninjauan, atau sertifikasi dokumen.
+
+**Bagaimana cara menangani beberapa anotasi prangko di satu halaman?**  
+Ulangi lagi `Annotations` kumpulkan dan terapkan logika serupa untuk setiap item yang perlu Anda proses.
+
+**Bisakah saya mengekstrak teks dari jenis anotasi lain menggunakan Aspose.PDF?**  
+Ya, Aspose.PDF mendukung berbagai jenis anotasi; lihat dokumentasi untuk metode spesifik.
+
+**Apa yang harus saya lakukan jika lisensi saya kedaluwarsa atau belum diajukan?**  
+Terapkan lisensi sementara atau yang dibeli untuk membuka fungsionalitas penuh dan menghapus batasan.
+
+**Apakah mungkin untuk mengintegrasikan fungsi ini ke dalam aplikasi Java yang ada?**  
+Tentu saja! API Aspose.PDF dirancang untuk integrasi yang lancar ke dalam alur kerja yang ada.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

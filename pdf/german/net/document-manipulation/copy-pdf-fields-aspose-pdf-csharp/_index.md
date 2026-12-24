@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Mit dieser Anleitung können Sie das Kopieren von Feldern in PDF-Dokumenten mit Aspose.PDF und C# automatisieren. Das spart Zeit und gewährleistet Genauigkeit und Konsistenz bei der Dokumentenverarbeitung. Entdecken Sie weitere Funktionen von Aspose.PDF wie Textextraktion und digitale Signatur, um Ihre Möglichkeiten weiter zu erweitern!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Verwenden Sie den NuGet-Paketmanager: Suchen Sie nach „Aspose.PDF“ und klicken Sie auf „Installieren“.
-2. **Kann ich Aspose.PDF ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Für den vollen Funktionsumfang empfiehlt sich der Erwerb einer temporären oder Volllizenz.
-3. **Was passiert, wenn das zu kopierende Feld nicht existiert?**
-   - Der Vorgang schlägt fehl. Stellen Sie vor dem Kopieren sicher, dass die Feldnamen richtig sind.
-4. **Ist es möglich, Felder zwischen verschiedenen PDFs zu kopieren?**
-   - Ja, indem Sie sowohl Quell- als auch Zieldokumente öffnen mit `FormEditor`.
-5. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Verarbeiten Sie Seiten inkrementell und verwenden Sie Speicherverwaltungstechniken wie das Entsorgen von Streams nach der Verwendung.
+
+**Wie installiere ich Aspose.PDF für .NET?**  
+Verwenden Sie den NuGet-Paketmanager: Suchen Sie nach „Aspose.PDF“ und klicken Sie auf „Installieren“.
+
+**Kann ich Aspose.PDF ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Für den vollen Funktionsumfang empfiehlt sich der Erwerb einer temporären oder Volllizenz.
+
+**Was passiert, wenn das zu kopierende Feld nicht existiert?**  
+Der Vorgang schlägt fehl. Stellen Sie vor dem Kopieren sicher, dass die Feldnamen richtig sind.
+
+**Ist es möglich, Felder zwischen verschiedenen PDFs zu kopieren?**  
+Ja, indem Sie sowohl Quell- als auch Zieldokumente öffnen mit `FormEditor`.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verarbeiten Sie Seiten inkrementell und verwenden Sie Speicherverwaltungstechniken wie das Entsorgen von Streams nach der Verwendung.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

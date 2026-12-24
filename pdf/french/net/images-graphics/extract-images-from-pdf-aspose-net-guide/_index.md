@@ -152,16 +152,20 @@ Prêt à mettre en œuvre cette solution dans un projet ? Essayez-la !
 
 ## Section FAQ
 
-1. **Puis-je extraire des images à partir de fichiers PDF protégés par mot de passe à l'aide d'Aspose.PDF pour .NET ?** 
-   Oui, en fournissant le mot de passe correct lors de la reliure du document.
-2. **Sous quels formats d'image puis-je enregistrer les images extraites ?** 
-   Vous pouvez spécifier des formats tels que JPEG, PNG, etc., en fonction de vos besoins.
-3. **Comment gérer les erreurs lors de l'extraction ?** 
-   Implémentez des blocs try-catch autour de la logique d'extraction pour gérer les exceptions avec élégance.
-4. **Est-il possible d'extraire uniquement des pages spécifiques ?**
-   Oui, définissez la plage de pages à l'aide de `pdfExtractor.StartPage` et `pdfExtractor.EndPage`.
-5. **Que faire si j’ai besoin d’extraire d’autres types de médias d’un PDF ?** 
-   Aspose.PDF prend en charge l'extraction de texte, de pièces jointes et plus encore ; reportez-vous à leur documentation pour plus de détails.
+**Puis-je extraire des images à partir de fichiers PDF protégés par mot de passe à l'aide d'Aspose.PDF pour .NET ?**  
+Oui, en fournissant le mot de passe correct lors de la reliure du document.
+
+**Sous quels formats d'image puis-je enregistrer les images extraites ?**  
+Vous pouvez spécifier des formats tels que JPEG, PNG, etc., en fonction de vos besoins.
+
+**Comment gérer les erreurs lors de l'extraction ?**  
+Implémentez des blocs try-catch autour de la logique d'extraction pour gérer les exceptions avec élégance.
+
+**Est-il possible d'extraire uniquement des pages spécifiques ?**  
+Oui, définissez la plage de pages à l'aide de `pdfExtractor.StartPage` et `pdfExtractor.EndPage`.
+
+**Que faire si j’ai besoin d’extraire d’autres types de médias d’un PDF ?**  
+Aspose.PDF prend en charge l'extraction de texte, de pièces jointes et plus encore ; reportez-vous à leur documentation pour plus de détails.
 
 ## Ressources
 - [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

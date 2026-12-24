@@ -155,20 +155,20 @@ Gotowy, aby to wypróbować? Zacznij od pobrania bezpłatnej wersji próbnej Asp
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj Menedżera pakietów NuGet lub poleceń .NET CLI zgodnie z opisem w sekcji dotyczącej konfiguracji.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj Menedżera pakietów NuGet lub poleceń .NET CLI zgodnie z opisem w sekcji dotyczącej konfiguracji.
 
-2. **Do czego służy metoda MakeNUp?**
-   - Reorganizuje strony pliku PDF, tworząc nowy układ na podstawie określonych kolumn i wierszy.
+**Do czego służy metoda MakeNUp?**  
+Reorganizuje strony pliku PDF, tworząc nowy układ na podstawie określonych kolumn i wierszy.
 
-3. **Czy mogę dynamicznie zmieniać rozmiary stron za pomocą Aspose.PDF?**
-   - Tak, poprzez ustawienie `PageSize` odpowiednio parametry w kodzie.
+**Czy mogę dynamicznie zmieniać rozmiary stron za pomocą Aspose.PDF?**  
+Tak, poprzez ustawienie `PageSize` odpowiednio parametry w kodzie.
 
-4. **Czy istnieje limit liczby stron, które mogę przetworzyć jednocześnie?**
-   - Chociaż nie ma ścisłego limitu, wydajność może się różnić w zależności od zasobów systemowych i rozmiaru dokumentu.
+**Czy istnieje limit liczby stron, które mogę przetworzyć jednocześnie?**  
+Chociaż nie ma ścisłego limitu, wydajność może się różnić w zależności od zasobów systemowych i rozmiaru dokumentu.
 
-5. **Jak radzić sobie z błędami podczas edycji plików PDF?**
-   - Zaimplementuj bloki try-catch wokół operacji na plikach, aby zapewnić niezawodną obsługę błędów.
+**Jak radzić sobie z błędami podczas edycji plików PDF?**  
+Zaimplementuj bloki try-catch wokół operacji na plikach, aby zapewnić niezawodną obsługę błędów.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

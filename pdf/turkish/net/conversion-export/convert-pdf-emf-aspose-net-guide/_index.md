@@ -138,16 +138,21 @@ Artık Aspose.PDF for .NET kullanarak PDF sayfalarını EMF'ye nasıl dönüşt�
 Uygulamalarınızda Aspose.PDF'nin yeteneklerinden en iyi şekilde yararlanmak için farklı yapılandırmaları deneyin ve Aspose.PDF'nin sunduğu ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **PDF sayfalarını EMF dışındaki formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.PDF PNG, JPEG, BMP gibi birden fazla resim formatını destekler.
-2. **Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Çeşitli .NET sürümleriyle uyumludur; ortamınızın bu özelliklere uyduğundan emin olun.
-3. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Sayfaları parçalar halinde işleyin ve aşırı yüklenmeyi önlemek için belleği etkili bir şekilde yönetin.
-4. **Çıktı görüntülerinin çözünürlüğünü özelleştirmek mümkün mü?**
-   - Kesinlikle, DPI ayarlarını şu şekilde ayarlayabilirsiniz: `Resolution` ihtiyaç duyulduğu takdirde nesne.
-5. **Aspose.PDF işlevleri hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı kılavuzlar ve API referansları için.
+
+**PDF sayfalarını EMF dışındaki formatlara dönüştürebilir miyim?**  
+Evet, Aspose.PDF PNG, JPEG, BMP gibi birden fazla resim formatını destekler.
+
+**Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**  
+Çeşitli .NET sürümleriyle uyumludur; ortamınızın bu özelliklere uyduğundan emin olun.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Sayfaları parçalar halinde işleyin ve aşırı yüklenmeyi önlemek için belleği etkili bir şekilde yönetin.
+
+**Çıktı görüntülerinin çözünürlüğünü özelleştirmek mümkün mü?**  
+Kesinlikle, DPI ayarlarını şu şekilde ayarlayabilirsiniz: `Resolution` ihtiyaç duyulduğu takdirde nesne.
+
+**Aspose.PDF işlevleri hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose PDF .NET Referansı](https://reference.aspose.com/pdf/net/)

@@ -123,20 +123,20 @@ Bước tiếp theo? Hãy thử nghiệm với các cấu hình khác nhau và t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xác minh giấy phép của tôi còn hiệu lực sau khi tải nó từ một tệp?** 
-   Kiểm tra nhật ký ứng dụng để tìm thông báo xác nhận hoặc sử dụng câu lệnh gỡ lỗi trong mã của bạn để xác thực rằng giấy phép đã được thiết lập thành công.
+**Làm thế nào để xác minh giấy phép của tôi còn hiệu lực sau khi tải nó từ một tệp?**  
+Kiểm tra nhật ký ứng dụng để tìm thông báo xác nhận hoặc sử dụng câu lệnh gỡ lỗi trong mã của bạn để xác thực rằng giấy phép đã được thiết lập thành công.
 
-2. **Tôi có thể tải nhiều giấy phép một cách linh hoạt dựa trên thông tin đầu vào của người dùng không?**
-   Vâng, điều chỉnh `LICENSE_PATH` biến khi chạy để chuyển đổi giữa các giấy phép khác nhau khi cần.
+**Tôi có thể tải nhiều giấy phép một cách linh hoạt dựa trên thông tin đầu vào của người dùng không?**  
+Vâng, điều chỉnh `LICENSE_PATH` biến khi chạy để chuyển đổi giữa các giấy phép khác nhau khi cần.
 
-3. **Điều gì xảy ra nếu tệp giấy phép của tôi bị hỏng hoặc không thể truy cập?**
-   Ứng dụng sẽ trở lại chế độ dùng thử với chức năng hạn chế cho đến khi sự cố được giải quyết.
+**Điều gì xảy ra nếu tệp giấy phép của tôi bị hỏng hoặc không thể truy cập?**  
+Ứng dụng sẽ trở lại chế độ dùng thử với chức năng hạn chế cho đến khi sự cố được giải quyết.
 
-4. **Có thể tự động cập nhật giấy phép trên nhiều máy chủ không?**
-   Có, các công cụ triển khai tập lệnh có thể giúp phân phối các tệp giấy phép đã cập nhật một cách hiệu quả trên toàn bộ cơ sở hạ tầng của bạn.
+**Có thể tự động cập nhật giấy phép trên nhiều máy chủ không?**  
+Có, các công cụ triển khai tập lệnh có thể giúp phân phối các tệp giấy phép đã cập nhật một cách hiệu quả trên toàn bộ cơ sở hạ tầng của bạn.
 
-5. **Làm thế nào để tôi có được giấy phép tạm thời phục vụ mục đích đánh giá?**
-   Truy cập trang web của Aspose và đăng ký giấy phép tạm thời trực tiếp từ trang cấp phép của họ.
+**Làm thế nào để tôi có được giấy phép tạm thời phục vụ mục đích đánh giá?**  
+Truy cập trang web của Aspose và đăng ký giấy phép tạm thời trực tiếp từ trang cấp phép của họ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

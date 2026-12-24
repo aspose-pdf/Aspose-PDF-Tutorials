@@ -189,14 +189,15 @@ tym przewodniku nauczysz się, jak ładować, manipulować, zastępować tabele 
 W kolejnym kroku rozważ eksplorację bardziej zaawansowanych funkcji Aspose.PDF, takich jak ekstrakcja tekstu lub obsługa adnotacji. Spróbuj wdrożyć to rozwiązanie w swoich projektach, aby doświadczyć jego pełnego potencjału!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.PDF?**
-   - Użyj Menedżera pakietów NuGet w programie Visual Studio lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
 
-2. **Czy mogę zastąpić tabele na wielu stronach jednocześnie?**
-   - Tak, przechodź przez strony za pomocą `pdfDocument.Pages` i zastosuj podobną logikę dla każdej strony.
+**Jak zainstalować Aspose.PDF?**  
+Użyj Menedżera pakietów NuGet w programie Visual Studio lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
 
-3. **Czy można połączyć dwa pliki PDF po ich zmodyfikowaniu?**
-   - Oczywiście! Aspose.PDF udostępnia metody bezproblemowego łączenia dokumentów.
+**Czy mogę zastąpić tabele na wielu stronach jednocześnie?**  
+Tak, przechodź przez strony za pomocą `pdfDocument.Pages` i zastosuj podobną logikę dla każdej strony.
 
-4. **Co zrobić, jeśli mój dokument jest za duży, aby móc go wydajnie przetworzyć?**
-   - Rozważ podzielenie dokumentu lub zoptymalizowanie kodu poprzez przetwarzanie tylko niezbędnych stron.
+**Czy można połączyć dwa pliki PDF po ich zmodyfikowaniu?**  
+Oczywiście! Aspose.PDF udostępnia metody bezproblemowego łączenia dokumentów.
+
+**Co zrobić, jeśli mój dokument jest za duży, aby móc go wydajnie przetworzyć?**  
+Rozważ podzielenie dokumentu lub zoptymalizowanie kodu poprzez przetwarzanie tylko niezbędnych stron.

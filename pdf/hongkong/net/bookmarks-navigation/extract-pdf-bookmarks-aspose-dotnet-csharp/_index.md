@@ -134,16 +134,21 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDFFacades.Bookmarks
 探索 Aspose.PDF 的其他功能，例如編輯或添加書籤，並考慮將您的解決方案整合到更大的系統中，以改善工作流程自動化。
 
 ## 常見問題部分
-1. **PDF 中的書籤是什麼？**
-   - 書籤充當 PDF 文件中特定部分的互動式連結。
-2. **我可以從加密的 PDF 中提取書籤嗎？**
-   - 是的，但您需要適當的權限或解密金鑰。
-3. **如何處理提取過程中的錯誤？**
-   - 實作 try-catch 區塊並檢查 Aspose.PDF 的文檔以了解錯誤代碼和處理技術。
-4. **可以修改現有的書籤嗎？**
-   - 絕對地！使用 `EditBookmark` PdfBookmarkEditor 類別中可用的方法。
-5. **Aspose.PDF 可以處理多個 PDF 的大量處理嗎？**
-   - 是的，您可以循環遍歷文件目錄並將提取邏輯套用至每個文件。
+
+**PDF 中的書籤是什麼？**  
+書籤充當 PDF 文件中特定部分的互動式連結。
+
+**我可以從加密的 PDF 中提取書籤嗎？**  
+是的，但您需要適當的權限或解密金鑰。
+
+**如何處理提取過程中的錯誤？**  
+實作 try-catch 區塊並檢查 Aspose.PDF 的文檔以了解錯誤代碼和處理技術。
+
+**可以修改現有的書籤嗎？**  
+絕對地！使用 `EditBookmark` PdfBookmarkEditor 類別中可用的方法。
+
+**Aspose.PDF 可以處理多個 PDF 的大量處理嗎？**  
+是的，您可以循環遍歷文件目錄並將提取邏輯套用至每個文件。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

@@ -171,16 +171,21 @@ U hebt nu gezien hoe u de kracht van Aspose.PDF voor .NET kunt benutten om dynam
 - Automatiseer het generatieproces met behulp van geplande taken of services.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een bibliotheek waarmee u PDF-documenten in .NET-toepassingen kunt maken, wijzigen en beheren.
-2. **Hoe kan ik efficiënt omgaan met grote DataTables?**
-   - Overweeg om gegevens in delen te verwerken of gebruik te maken van de geheugenefficiënte technieken van .NET.
-3. **Kan ik het uiterlijk van de PDF-tabel aanpassen?**
-   - Ja, Aspose.PDF biedt gedetailleerde aanpassingsmogelijkheden, waaronder randen, kleuren en lettertypen.
-4. **Is het mogelijk om afbeeldingen toe te voegen aan een PDF gemaakt met Aspose.PDF?**
-   - Absoluut! Met Aspose.PDF kunt u eenvoudig afbeeldingen in uw documenten insluiten.
-5. **Wat zijn de licentieopties voor Aspose.PDF?**
-   - U kunt beginnen met een gratis proefperiode, een tijdelijke licentie aanschaffen of een abonnement kopen voor langdurig gebruik.
+
+**Wat is Aspose.PDF voor .NET?**  
+Een bibliotheek waarmee u PDF-documenten in .NET-toepassingen kunt maken, wijzigen en beheren.
+
+**Hoe kan ik efficiënt omgaan met grote DataTables?**  
+Overweeg om gegevens in delen te verwerken of gebruik te maken van de geheugenefficiënte technieken van .NET.
+
+**Kan ik het uiterlijk van de PDF-tabel aanpassen?**  
+Ja, Aspose.PDF biedt gedetailleerde aanpassingsmogelijkheden, waaronder randen, kleuren en lettertypen.
+
+**Is het mogelijk om afbeeldingen toe te voegen aan een PDF gemaakt met Aspose.PDF?**  
+Absoluut! Met Aspose.PDF kunt u eenvoudig afbeeldingen in uw documenten insluiten.
+
+**Wat zijn de licentieopties voor Aspose.PDF?**  
+U kunt beginnen met een gratis proefperiode, een tijdelijke licentie aanschaffen of een abonnement kopen voor langdurig gebruik.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

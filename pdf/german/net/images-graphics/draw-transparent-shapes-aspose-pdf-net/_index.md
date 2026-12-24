@@ -194,20 +194,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET transpare
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Rendern von PDF-Dokumenten in .NET-Umgebungen.
+**Was ist Aspose.PDF für .NET?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Rendern von PDF-Dokumenten in .NET-Umgebungen.
 
-2. **Wie stelle ich Transparenzstufen in Formen ein?**
-   - Verwenden Sie die `Color.FromArgb` Methode mit einem Alphawert zwischen 0 (vollständig transparent) und 255 (undurchsichtig).
+**Wie stelle ich Transparenzstufen in Formen ein?**  
+Verwenden Sie die `Color.FromArgb` Methode mit einem Alphawert zwischen 0 (vollständig transparent) und 255 (undurchsichtig).
 
-3. **Kann Aspose.PDF außer Rechtecken auch andere Formen zeichnen?**
-   - Ja, es unterstützt verschiedene Formen wie Kreise, Ellipsen, Linien und mehr.
+**Kann Aspose.PDF außer Rechtecken auch andere Formen zeichnen?**  
+Ja, es unterstützt verschiedene Formen wie Kreise, Ellipsen, Linien und mehr.
 
-4. **Welche Leistungsprobleme treten häufig bei der Verwendung von Aspose.PDF auf?**
-   - Der hohe Speicherverbrauch bei großen Dokumenten kann durch die Optimierung der Objektverarbeitung und die Nutzung integrierter Funktionen verringert werden.
+**Welche Leistungsprobleme treten häufig bei der Verwendung von Aspose.PDF auf?**  
+Der hohe Speicherverbrauch bei großen Dokumenten kann durch die Optimierung der Objektverarbeitung und die Nutzung integrierter Funktionen verringert werden.
 
-5. **Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die Aspose-Foren für Support oder konsultieren Sie die umfangreiche Dokumentation auf der Aspose-Website.
+**Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?**  
+Besuchen Sie die Aspose-Foren für Support oder konsultieren Sie die umfangreiche Dokumentation auf der Aspose-Website.
 
 ## Ressourcen
 

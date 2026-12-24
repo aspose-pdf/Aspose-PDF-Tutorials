@@ -179,16 +179,21 @@ class DocumentTextExtractor
 **号召性用语：** 深入了解 Aspose.PDF 文档 [这里](https://reference.aspose.com/pdf/net/) 并立即开始在您的项目中实施这些技术！
 
 ## 常见问题解答部分
-1. **如何高效地处理大型 PDF 文件？**
-   - 使用内存高效的方法，例如 `TextAbsorber` 用于文本提取。
-2. **Aspose.PDF 可以支持多线程操作吗？**
-   - 是的，但在操作共享资源时要确保线程安全。
-3. **Aspose.PDF 有哪些许可选项？**
-   - 探索免费试用版、临时许可证，或根据您的需要购买完整许可证。
-4. **如何将 PDF 转换为其他格式？**
-   - 使用 `SaveFormat` 在转换过程中指定输出类型，如 Word 或 Excel。
-5. **是否有针对 Aspose.PDF 问题的社区支持？**
-   - 是的，访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助。
+
+**如何高效地处理大型 PDF 文件？**  
+使用内存高效的方法，例如 `TextAbsorber` 用于文本提取。
+
+**Aspose.PDF 可以支持多线程操作吗？**  
+是的，但在操作共享资源时要确保线程安全。
+
+**Aspose.PDF 有哪些许可选项？**  
+探索免费试用版、临时许可证，或根据您的需要购买完整许可证。
+
+**如何将 PDF 转换为其他格式？**  
+使用 `SaveFormat` 在转换过程中指定输出类型，如 Word 或 Excel。
+
+**是否有针对 Aspose.PDF 问题的社区支持？**  
+是的，访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助。
 
 ## 资源
 - **文档：** 完整的指南和 API 参考可在 [Aspose 文档](https://reference。aspose.com/pdf/net/).

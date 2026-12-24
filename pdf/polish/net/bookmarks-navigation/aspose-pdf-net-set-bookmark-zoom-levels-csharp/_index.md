@@ -122,16 +122,21 @@ Gratulacje! Opanowałeś sztukę ustawiania poziomów powiększenia zakładek za
 - Zapoznaj się z innymi opcjami dostosowywania dostępnymi w bibliotece Aspose.PDF.
 
 ## Sekcja FAQ
-1. **Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**
-   - Zainstaluj za pomocą NuGet i zaimportuj niezbędne przestrzenie nazw do swojego projektu.
-2. **Czy mogę ustawić różne poziomy powiększenia dla wielu zakładek?**
-   - Tak, utwórz osobne `OutlineItemCollection` obiekty o odrębnym `XYZExplicitDestination` Ustawienia.
-3. **Co oznacza parametr „0” w XYZExplicitDestination?**
-   - Reprezentuje widok pełnej strony (poziom powiększenia 0).
-4. **Czy można zastosować tę funkcję do nowo tworzonych plików PDF?**
-   - Oczywiście! Możesz dodawać zakładki i ustawiać poziomy powiększenia podczas procesu tworzenia.
-5. **Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.PDF?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowy przewodnik.
+
+**Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**  
+Zainstaluj za pomocą NuGet i zaimportuj niezbędne przestrzenie nazw do swojego projektu.
+
+**Czy mogę ustawić różne poziomy powiększenia dla wielu zakładek?**  
+Tak, utwórz osobne `OutlineItemCollection` obiekty o odrębnym `XYZExplicitDestination` Ustawienia.
+
+**Co oznacza parametr „0” w XYZExplicitDestination?**  
+Reprezentuje widok pełnej strony (poziom powiększenia 0).
+
+**Czy można zastosować tę funkcję do nowo tworzonych plików PDF?**  
+Oczywiście! Możesz dodawać zakładki i ustawiać poziomy powiększenia podczas procesu tworzenia.
+
+**Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.PDF?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowy przewodnik.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja PDF .NET Aspose](https://reference.aspose.com/pdf/net/)

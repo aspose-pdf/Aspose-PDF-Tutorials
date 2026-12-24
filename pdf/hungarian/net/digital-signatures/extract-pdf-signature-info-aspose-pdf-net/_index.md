@@ -146,20 +146,20 @@ Készen áll a megvalósításra? Ismerkedjen meg a digitális aláírások erej
 
 ## GYIK szekció
 
-1. **Mi az a PDF aláírásmező?**
-   - Egy PDF dokumentumon belüli szakasz, ahová digitális aláírások helyezhetők el ellenőrzés céljából.
+**Mi az a PDF aláírásmező?**  
+Egy PDF dokumentumon belüli szakasz, ahová digitális aláírások helyezhetők el ellenőrzés céljából.
 
-2. **Hogyan telepíthetem az Aspose.PDF fájlt Linuxra?**
-   - Használja a .NET Core kompatibilitást, és kövesse a fent leírtakhoz hasonló telepítési lépéseket.
+**Hogyan telepíthetem az Aspose.PDF fájlt Linuxra?**  
+Használja a .NET Core kompatibilitást, és kövesse a fent leírtakhoz hasonló telepítési lépéseket.
 
-3. **Kinyerhetek más információkat is az aláírásokból a tanúsítványokon kívül?**
-   - Ez az útmutató a tanúsítványok kinyerésére összpontosít, de további funkciókért tekintse meg a könyvtár dokumentációját.
+**Kinyerhetek más információkat is az aláírásokból a tanúsítványokon kívül?**  
+Ez az útmutató a tanúsítványok kinyerésére összpontosít, de további funkciókért tekintse meg a könyvtár dokumentációját.
 
-4. **Ez a funkció az Aspose.PDF összes verziójában elérhető?**
-   - Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) verzióspecifikus részletekért.
+**Ez a funkció az Aspose.PDF összes verziójában elérhető?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) verzióspecifikus részletekért.
 
-5. **Mi van, ha teljesítményproblémákat tapasztalok?**
-   - Tekintse át a memóriakezelési gyakorlatokat, és optimalizálja az erőforrás-felhasználást a megbeszéltek szerint.
+**Mi van, ha teljesítményproblémákat tapasztalok?**  
+Tekintse át a memóriakezelési gyakorlatokat, és optimalizálja az erőforrás-felhasználást a megbeszéltek szerint.
 
 ## Erőforrás
 

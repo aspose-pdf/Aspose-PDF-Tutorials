@@ -142,16 +142,20 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá szövegbélyegzőt P
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**
-   - .NET Framework 4.0+ vagy .NET Core/.NET 5+ szükséges.
-2. **Hozzáadhatok képeket szöveg helyett bélyegzőként?**
-   - Igen, használhatod `stamp.BindImage` képbélyegző beállításához.
-3. **Hogyan távolíthatok el egy bélyegzőt egy PDF-ből?**
-   - Az Aspose.PDF nem támogatja közvetlenül a bélyegzők eltávolítását; érdemes lehet újra feldolgozni a dokumentumot a nem kívánt bélyegző hozzáadása nélkül.
-4. **Van bármilyen fájlméret-korlátozás az Aspose.PDF for .NET használatakor?**
-   - Bár általában robusztus, a teljesítmény nagyon nagy fájlok esetén változhat.
-5. **Hol találok részletesebb dokumentációt?**
-   - Látogatás [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/).
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**  
+.NET Framework 4.0+ vagy .NET Core/.NET 5+ szükséges.
+
+**Hozzáadhatok képeket szöveg helyett bélyegzőként?**  
+Igen, használhatod `stamp.BindImage` képbélyegző beállításához.
+
+**Hogyan távolíthatok el egy bélyegzőt egy PDF-ből?**  
+Az Aspose.PDF nem támogatja közvetlenül a bélyegzők eltávolítását; érdemes lehet újra feldolgozni a dokumentumot a nem kívánt bélyegző hozzáadása nélkül.
+
+**Van bármilyen fájlméret-korlátozás az Aspose.PDF for .NET használatakor?**  
+Bár általában robusztus, a teljesítmény nagyon nagy fájlok esetén változhat.
+
+**Hol találok részletesebb dokumentációt?**  
+Látogatás [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF .NET dokumentációkhoz](https://reference.aspose.com/pdf/net/)

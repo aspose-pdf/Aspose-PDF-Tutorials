@@ -151,16 +151,21 @@ using (new Impersonator("OwnerUserName", "SomeDomain", "OwnerUserNamePassword"))
 透過探索 Aspose.PDF 庫中的其他功能（例如 PDF 轉換和編輯功能）來進一步採取這些步驟，以充分利用其潛力。
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF .NET？**
-   - 它是一個用於在 .NET 應用程式中管理和操作 PDF 文件的綜合庫。
-2. **如何處理列印作業異常？**
-   - 使用 `PrintStatus` 的財產 `PdfViewer` 檢查和管理列印過程中的任何錯誤。
-3. **我可以將 Aspose.PDF 與不同的程式語言一起使用嗎？**
-   - 是的，它支援多種平台，包括 Java、C++ 和 Python。
-4. **在列印中使用模擬有什麼好處？**
-   - 模擬允許任務在特定使用者權限下運行，從而增強安全性。
-5. **使用 Aspose.PDF 時如何優化效能？**
-   - 透過處置使用後的物件來有效管理記憶體使用情況，並考慮對大檔案進行非同步操作。
+
+**什麼是 Aspose.PDF .NET？**  
+它是一個用於在 .NET 應用程式中管理和操作 PDF 文件的綜合庫。
+
+**如何處理列印作業異常？**  
+使用 `PrintStatus` 的財產 `PdfViewer` 檢查和管理列印過程中的任何錯誤。
+
+**我可以將 Aspose.PDF 與不同的程式語言一起使用嗎？**  
+是的，它支援多種平台，包括 Java、C++ 和 Python。
+
+**在列印中使用模擬有什麼好處？**  
+模擬允許任務在特定使用者權限下運行，從而增強安全性。
+
+**使用 Aspose.PDF 時如何優化效能？**  
+透過處置使用後的物件來有效管理記憶體使用情況，並考慮對大檔案進行非同步操作。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

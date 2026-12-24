@@ -148,16 +148,21 @@ Esta función se puede aplicar en varios escenarios:
 ¿Listo para llevar tus habilidades de manipulación de PDF al siguiente nivel? ¡Prueba a poner en práctica lo aprendido hoy!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una expresión regular y por qué utilizarla en el reemplazo de texto en PDF?**
-   - Las expresiones regulares (regex) son patrones que se utilizan para encontrar combinaciones de caracteres en cadenas. Permiten búsquedas de texto flexibles y eficaces dentro de los documentos.
-2. **¿Puedo reemplazar texto en todas las páginas del documento?**
-   - Sí, iterando a través de `pdfDocument.Pages` y aplicar el absorbente a cada página.
-3. **¿Cómo manejo archivos PDF con múltiples fuentes o estilos?**
-   - Personalice la configuración de texto para cada fragmento según sea necesario utilizando `TextState`.
-4. **¿Qué pasa si mi patrón de expresión regular no coincide con nada en el documento?**
-   - Asegúrate de que tu patrón esté correctamente definido y coincida con el texto deseado. Las herramientas de depuración pueden ayudarte a visualizar dónde se producen las coincidencias.
-5. **¿Existen limitaciones para reemplazar texto con Aspose.PDF para .NET?**
-   - Si bien es potente, ciertos escenarios (como diseños complejos) pueden requerir manejo o ajustes adicionales.
+
+**¿Qué es una expresión regular y por qué utilizarla en el reemplazo de texto en PDF?**  
+Las expresiones regulares (regex) son patrones que se utilizan para encontrar combinaciones de caracteres en cadenas. Permiten búsquedas de texto flexibles y eficaces dentro de los documentos.
+
+**¿Puedo reemplazar texto en todas las páginas del documento?**  
+Sí, iterando a través de `pdfDocument.Pages` y aplicar el absorbente a cada página.
+
+**¿Cómo manejo archivos PDF con múltiples fuentes o estilos?**  
+Personalice la configuración de texto para cada fragmento según sea necesario utilizando `TextState`.
+
+**¿Qué pasa si mi patrón de expresión regular no coincide con nada en el documento?**  
+Asegúrate de que tu patrón esté correctamente definido y coincida con el texto deseado. Las herramientas de depuración pueden ayudarte a visualizar dónde se producen las coincidencias.
+
+**¿Existen limitaciones para reemplazar texto con Aspose.PDF para .NET?**  
+Si bien es potente, ciertos escenarios (como diseños complejos) pueden requerir manejo o ajustes adicionales.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

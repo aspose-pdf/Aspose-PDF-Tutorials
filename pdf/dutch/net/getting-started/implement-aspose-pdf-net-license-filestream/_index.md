@@ -156,20 +156,20 @@ Klaar om je .NET PDF-bewerkingsvaardigheden naar een hoger niveau te tillen? Pro
 
 ## FAQ-sectie
 
-1. **Hoe los ik het probleem op als mijn licentie niet wordt herkend?**
-   - Controleer of het bestandspad juist en toegankelijk is en of de licentie niet verlopen of beschadigd is.
+**Hoe los ik het probleem op als mijn licentie niet wordt herkend?**  
+Controleer of het bestandspad juist en toegankelijk is en of de licentie niet verlopen of beschadigd is.
 
-2. **Kan ik een tijdelijke licentie gebruiken voor ontwikkelingsdoeleinden?**
-   - Ja, Aspose biedt een tijdelijke licentieoptie specifiek voor ontwikkelingsproeven.
+**Kan ik een tijdelijke licentie gebruiken voor ontwikkelingsdoeleinden?**  
+Ja, Aspose biedt een tijdelijke licentieoptie specifiek voor ontwikkelingsproeven.
 
-3. **Wat zijn de voordelen van het instellen van een licentie via FileStream?**
-   - Het biedt flexibiliteit bij het beheren van licentiebestanden rechtstreeks in uw codebase, wat handig is voor dynamische bestandspaden of beveiligde omgevingen.
+**Wat zijn de voordelen van het instellen van een licentie via FileStream?**  
+Het biedt flexibiliteit bij het beheren van licentiebestanden rechtstreeks in uw codebase, wat handig is voor dynamische bestandspaden of beveiligde omgevingen.
 
-4. **Zit er een limiet aan het aantal licenties dat ik voor Aspose.PDF .NET kan aanschaffen?**
-   - Er is geen inherente limiet; u kunt indien nodig meerdere licenties aanschaffen voor verschillende projecten of teams.
+**Zit er een limiet aan het aantal licenties dat ik voor Aspose.PDF .NET kan aanschaffen?**  
+Er is geen inherente limiet; u kunt indien nodig meerdere licenties aanschaffen voor verschillende projecten of teams.
 
-5. **Waar kan ik meer informatie vinden over Aspose.PDF .NET-functies?**
-   - Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde handleidingen en API-referenties.
+**Waar kan ik meer informatie vinden over Aspose.PDF .NET-functies?**  
+Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 

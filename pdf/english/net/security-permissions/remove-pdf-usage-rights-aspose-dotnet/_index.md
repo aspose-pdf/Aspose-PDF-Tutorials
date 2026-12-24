@@ -136,20 +136,20 @@ Ready to take it further? Experiment with other functionalities and integrate th
 
 ## FAQ Section
 
-1. **What are usage rights in a PDF?**
-   - Usage rights control how a document can be accessed and used. They restrict actions like printing or editing.
+**What are usage rights in a PDF?**  
+Usage rights control how a document can be accessed and used. They restrict actions like printing or editing.
 
-2. **Can I remove all types of restrictions from a PDF using Aspose.PDF?**
-   - Yes, Aspose.PDF allows you to modify various restrictions, including usage rights.
+**Can I remove all types of restrictions from a PDF using Aspose.PDF?**  
+Yes, Aspose.PDF allows you to modify various restrictions, including usage rights.
 
-3. **Is it possible to reapply usage rights after removal?**
-   - While the focus here is on removing rights, Aspose.PDF also supports applying new restrictions if needed.
+**Is it possible to reapply usage rights after removal?**  
+While the focus here is on removing rights, Aspose.PDF also supports applying new restrictions if needed.
 
-4. **How does Aspose.PDF handle encrypted PDFs?**
-   - Aspose.PDF can decrypt and modify encrypted documents, provided you have the necessary permissions or passwords.
+**How does Aspose.PDF handle encrypted PDFs?**  
+Aspose.PDF can decrypt and modify encrypted documents, provided you have the necessary permissions or passwords.
 
-5. **Can I use Aspose.PDF with cloud applications?**
-   - Yes, Aspose offers cloud solutions that integrate with their .NET libraries for broader application support.
+**Can I use Aspose.PDF with cloud applications?**  
+Yes, Aspose offers cloud solutions that integrate with their .NET libraries for broader application support.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

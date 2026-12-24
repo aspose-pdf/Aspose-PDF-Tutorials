@@ -117,20 +117,21 @@ Aspose.PDF for .NET kullanarak PDF belge bilgilerinin nasıl ayarlanacağını �
 **Harekete geçirici mesaj**:Gelişmiş PDF belge yönetimi için bu çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.PDF'yi sunucuma kurmadan meta verileri ayarlayabilir miyim?**
-   - Evet, yerel kurulumda sorun yaşıyorsanız Aspose.PDF'nin bulut sürümünü kullanın.
 
-2. **Bu yöntemi kullanarak birden fazla PDF'yi aynı anda düzenlemek mümkün müdür?**
-   - Sırasında `PdfFileInfo` tek seferde bir dosyayı işler, uygulama kodunuzda birden fazla dosya arasında geçiş yapabilirsiniz.
+**Aspose.PDF'yi sunucuma kurmadan meta verileri ayarlayabilir miyim?**  
+Evet, yerel kurulumda sorun yaşıyorsanız Aspose.PDF'nin bulut sürümünü kullanın.
 
-3. **Aspose.PDF ile başka hangi meta veri alanlarını ayarlayabilirim?**
-   - Yazar ve başlığın dışında, benzer yöntemleri kullanarak konuları, yaratıcıları, yapımcıları vb. belirleyebilirsiniz.
+**Bu yöntemi kullanarak birden fazla PDF'yi aynı anda düzenlemek mümkün müdür?**  
+Sırasında `PdfFileInfo` tek seferde bir dosyayı işler, uygulama kodunuzda birden fazla dosya arasında geçiş yapabilirsiniz.
 
-4. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   - Gerekirse önce belgenin şifresini çözün, ardından meta verileri ayarlama işlemine geçin.
+**Aspose.PDF ile başka hangi meta veri alanlarını ayarlayabilirim?**  
+Yazar ve başlığın dışında, benzer yöntemleri kullanarak konuları, yaratıcıları, yapımcıları vb. belirleyebilirsiniz.
 
-5. **Meta veriyi ayarlamak PDF'in orijinal içeriğini etkiler mi?**
-   - Hayır, yalnızca dosyanın bilgi özelliklerini günceller, içeriğini değiştirmez.
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+Gerekirse önce belgenin şifresini çözün, ardından meta verileri ayarlama işlemine geçin.
+
+**Meta veriyi ayarlamak PDF'in orijinal içeriğini etkiler mi?**  
+Hayır, yalnızca dosyanın bilgi özelliklerini günceller, içeriğini değiştirmez.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

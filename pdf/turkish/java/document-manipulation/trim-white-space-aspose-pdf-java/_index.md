@@ -92,16 +92,22 @@ Aspose.PDF ile çalışırken performansı aklınızda bulundurun:
 ## Çözüm
 Aspose.PDF for Java kullanarak PDF belgelerindeki sayfaların etrafındaki beyaz alanı kırpmak belge sunumunu iyileştirir. Bu kılavuz, bu özelliği sorunsuz bir şekilde kurmanıza ve uygulamanıza yardımcı olmalıdır. Daha fazla araştırma için Aspose.PDF kitaplığının diğer özelliklerini denemeyi veya belge işlemeyi içeren daha büyük iş akışlarına entegre etmeyi düşünün.
 ## SSS Bölümü
-1. **Java için Aspose.PDF nedir?**
-   - Java uygulamalarında PDF dosyalarını yönetmek için oluşturma, düzenleme ve dönüştürme gibi işlevler sunan kapsamlı bir kütüphane.
-2. **Aspose.PDF ile büyük PDF'leri nasıl işlerim?**
-   - Hafızayı verimli kullanan teknikleri kullanın ve gerekirse belgeleri parçalar halinde işlemeyi düşünün.
-3. **Tüm sayfalardaki boşlukları aynı anda kesebilir miyim?**
-   - Evet, yinelemeyi deneyin `document.getPages()` Birden fazla sayfaya kırpma mantığını uygulamak için koleksiyon.
-4. **Aspose.PDF'in ücretsiz deneme sürümlerinde herhangi bir sınırlama var mı?**
-   - Ücretsiz denemeler genellikle sürelidir ve belgelerde filigran bulunabilir.
-5. **Uzun süreli kullanım için lisans nasıl satın alabilirim?**
-   - Ziyaret edin [Aspose Satın Alma](https://purchase.aspose.com/buy) İhtiyaçlarınıza uygun lisanslama seçeneklerini keşfetmek için sayfaya tıklayın.
+
+**Java için Aspose.PDF nedir?**  
+Java uygulamalarında PDF dosyalarını yönetmek için oluşturma, düzenleme ve dönüştürme gibi işlevler sunan kapsamlı bir kütüphane.
+
+**Aspose.PDF ile büyük PDF'leri nasıl işlerim?**  
+Hafızayı verimli kullanan teknikleri kullanın ve gerekirse belgeleri parçalar halinde işlemeyi düşünün.
+
+**Tüm sayfalardaki boşlukları aynı anda kesebilir miyim?**  
+Evet, yinelemeyi deneyin `document.getPages()` Birden fazla sayfaya kırpma mantığını uygulamak için koleksiyon.
+
+**Aspose.PDF'in ücretsiz deneme sürümlerinde herhangi bir sınırlama var mı?**  
+Ücretsiz denemeler genellikle sürelidir ve belgelerde filigran bulunabilir.
+
+**Uzun süreli kullanım için lisans nasıl satın alabilirim?**  
+Ziyaret edin [Aspose Satın Alma](https://purchase.aspose.com/buy) İhtiyaçlarınıza uygun lisanslama seçeneklerini keşfetmek için sayfaya tıklayın.
+
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlar şu adreste mevcuttur: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)
 - **İndirmek**: En son sürümlere şu şekilde erişin: [Aspose İndirmeleri](https://releases.aspose.com/pdf/java/)

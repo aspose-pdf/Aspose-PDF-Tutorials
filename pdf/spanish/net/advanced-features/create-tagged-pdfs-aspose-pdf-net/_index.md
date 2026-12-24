@@ -163,20 +163,21 @@ La creación de PDF etiquetados con Aspose.PDF para .NET mejora la accesibilidad
 ¿Listo para crear PDF más accesibles? ¡Implementa la solución hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un PDF etiquetado?**
-   Un PDF etiquetado incluye etiquetas semánticas que proporcionan estructura y significado, mejorando la accesibilidad.
 
-2. **¿Cómo manejo las excepciones en Aspose.PDF?**
-   Utilice bloques try-catch alrededor de su código para administrar excepciones de manera efectiva.
+**¿Qué es un PDF etiquetado?**  
+Un PDF etiquetado incluye etiquetas semánticas que proporcionan estructura y significado, mejorando la accesibilidad.
 
-3. **¿Puedo utilizar Aspose.PDF para proyectos comerciales?**
-   Sí, con una licencia adquirida o adquiriendo una temporal para fines de prueba.
+**¿Cómo manejo las excepciones en Aspose.PDF?**  
+Utilice bloques try-catch alrededor de su código para administrar excepciones de manera efectiva.
 
-4. **¿Es posible editar un PDF existente para agregar etiquetas?**
-   Sí, puedes cargar un PDF existente y modificar su contenido etiquetado usando Aspose.PDF.
+**¿Puedo utilizar Aspose.PDF para proyectos comerciales?**  
+Sí, con una licencia adquirida o adquiriendo una temporal para fines de prueba.
 
-5. **¿Cuáles son algunos casos de uso de los PDF etiquetados?**
-   Se utilizan ampliamente en publicaciones, documentación legal y cualquier campo que requiera formatos de documentos accesibles.
+**¿Es posible editar un PDF existente para agregar etiquetas?**  
+Sí, puedes cargar un PDF existente y modificar su contenido etiquetado usando Aspose.PDF.
+
+**¿Cuáles son algunos casos de uso de los PDF etiquetados?**  
+Se utilizan ampliamente en publicaciones, documentación legal y cualquier campo que requiera formatos de documentos accesibles.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

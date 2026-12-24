@@ -160,16 +160,21 @@ editor.Save(outputDir);
 下一步可能包括在更大的系統中自動化編輯過程或將 PDF 處理功能整合到 Web 應用程式中。
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF .NET？**
-   - 一個用於在 .NET 應用程式中操作 PDF 文件的強大庫，提供包括編輯在內的廣泛功能。
-2. **如何取得 Aspose.PDF 的臨時授權？**
-   - 訪問 [Aspose的網站](https://purchase.aspose.com/temporary-license/) 申請免費臨時許可證以用於評估目的。
-3. **我可以將 Aspose.PDF 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 提供各種語言的 PDF 函式庫，包括 Java、C++ 等。
-4. **編輯 PDF 時有哪些常見問題？**
-   - 常見問題包括註釋位置不正確或顏色不匹配——始終驗證座標和視覺設定。
-5. **處理大型 PDF 檔案時如何優化效能？**
-   - 實施高效的記憶體管理實踐，並考慮將文件分成更小的部分以進行並行處理。
+
+**什麼是 Aspose.PDF .NET？**  
+一個用於在 .NET 應用程式中操作 PDF 文件的強大庫，提供包括編輯在內的廣泛功能。
+
+**如何取得 Aspose.PDF 的臨時授權？**  
+訪問 [Aspose的網站](https://purchase.aspose.com/temporary-license/) 申請免費臨時許可證以用於評估目的。
+
+**我可以將 Aspose.PDF 與其他程式語言一起使用嗎？**  
+是的，Aspose 提供各種語言的 PDF 函式庫，包括 Java、C++ 等。
+
+**編輯 PDF 時有哪些常見問題？**  
+常見問題包括註釋位置不正確或顏色不匹配——始終驗證座標和視覺設定。
+
+**處理大型 PDF 檔案時如何優化效能？**  
+實施高效的記憶體管理實踐，並考慮將文件分成更小的部分以進行並行處理。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

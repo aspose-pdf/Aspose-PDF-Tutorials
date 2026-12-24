@@ -141,20 +141,21 @@ Teraz powinieneś być w stanie z łatwością tworzyć wielowarstwowe pliki PDF
 Gotowy na głębsze nurkowanie? Zacznij eksperymentować już dziś!
 
 ## Sekcja FAQ (H2)
-1. **Jak mogę zmienić styl czcionki w pliku PDF?**
-   - Używać `TextState.FontStyle` w ciągu `TextFragment`.
 
-2. **Co zrobić, jeśli moje obrazy nie wyświetlają się prawidłowo?**
-   - Upewnij się, że ścieżki do obrazów są poprawne i dostępne.
+**Jak mogę zmienić styl czcionki w pliku PDF?**  
+Używać `TextState.FontStyle` w ciągu `TextFragment`.
 
-3. **Czy Aspose.PDF można używać do przetwarzania wsadowego dokumentów?**
-   - Tak, umożliwia efektywną obsługę wielu plików.
+**Co zrobić, jeśli moje obrazy nie wyświetlają się prawidłowo?**  
+Upewnij się, że ścieżki do obrazów są poprawne i dostępne.
 
-4. **Jak rozwiązać problemy z licencją Aspose.PDF?**
-   - Odnieś się do [Zakup Aspose](https://purchase.aspose.com/buy) strona zawierająca szczegóły licencji.
+**Czy Aspose.PDF można używać do przetwarzania wsadowego dokumentów?**  
+Tak, umożliwia efektywną obsługę wielu plików.
 
-5. **Jakie są typowe kroki rozwiązywania problemów, jeśli mój plik PDF nie zapisuje się?**
-   - Sprawdź ścieżki plików i uprawnienia oraz upewnij się, że obiekt Document został poprawnie zainicjowany.
+**Jak rozwiązać problemy z licencją Aspose.PDF?**  
+Odnieś się do [Zakup Aspose](https://purchase.aspose.com/buy) strona zawierająca szczegóły licencji.
+
+**Jakie są typowe kroki rozwiązywania problemów, jeśli mój plik PDF nie zapisuje się?**  
+Sprawdź ścieżki plików i uprawnienia oraz upewnij się, że obiekt Document został poprawnie zainicjowany.
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/)

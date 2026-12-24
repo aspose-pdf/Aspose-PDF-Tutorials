@@ -132,16 +132,21 @@ Ebben az útmutatóban megismerkedhettél azzal, hogyan kérhetsz le oldalszámo
 **Következő lépések:** Fedezze fel az Aspose.PDF további funkcióit a részletes leírás segítségével. [dokumentáció](https://reference.aspose.com/pdf/java/)Próbáljon meg más PDF-kezelési funkciókat integrálni az alkalmazás képességeinek bővítése érdekében.
 ## GYIK szekció
 
-1. **Mi a PDF-ek oldalszámának lekérésének elsődleges célja?**
-   - Dokumentumok hatékony kezelése és rendszerezése hossz vagy tartalom mennyisége alapján.
-2. **Használhatom az Aspose.PDF fájlt Java-ban licenc nélkül?**
-   - Igen, kipróbálhatod ingyenes próbaverzióval, de a próbaverzió csak az értékelési funkciókra korlátozódik.
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a dokumentumok használat utáni bezárásával.
-4. **Van bármilyen korlátozás a feldolgozható oldalak számára vonatkozóan?**
-   - Az Aspose.PDF-et úgy tervezték, hogy terjedelmes dokumentumokat kezeljen, de mindig figyelje a teljesítményt nagyméretű műveletek esetén.
-5. **Használható ez a könyvtár kereskedelmi projektben?**
-   - Igen, de győződjön meg arról, hogy rendelkezik a megfelelő licenccel, ha a felhasználási esete teljes funkcionalitási hozzáférést igényel.
+**Mi a PDF-ek oldalszámának lekérésének elsődleges célja?**  
+Dokumentumok hatékony kezelése és rendszerezése hossz vagy tartalom mennyisége alapján.
+
+**Használhatom az Aspose.PDF fájlt Java-ban licenc nélkül?**  
+Igen, kipróbálhatod ingyenes próbaverzióval, de a próbaverzió csak az értékelési funkciókra korlátozódik.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a dokumentumok használat utáni bezárásával.
+
+**Van bármilyen korlátozás a feldolgozható oldalak számára vonatkozóan?**  
+Az Aspose.PDF-et úgy tervezték, hogy terjedelmes dokumentumokat kezeljen, de mindig figyelje a teljesítményt nagyméretű műveletek esetén.
+
+**Használható ez a könyvtár kereskedelmi projektben?**  
+Igen, de győződjön meg arról, hogy rendelkezik a megfelelő licenccel, ha a felhasználási esete teljes funkcionalitási hozzáférést igényel.
+
 ## Erőforrás
 
 - **Dokumentáció:** [Aspose PDF Java dokumentáció](https://reference.aspose.com/pdf/java/)

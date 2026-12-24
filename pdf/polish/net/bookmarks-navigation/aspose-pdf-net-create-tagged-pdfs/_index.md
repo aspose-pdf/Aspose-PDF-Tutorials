@@ -157,16 +157,21 @@ Teraz powinieneś mieć dobre pojęcie o tworzeniu oznaczonych plików PDF przy 
 Gotowy, aby utworzyć własne oznaczone pliki PDF? Spróbuj wdrożyć rozwiązanie już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest plik PDF z tagami?**
-   - Oznaczony plik PDF zawiera strukturę semantyczną, co ułatwia dostęp do niego za pomocą czytników ekranu.
-2. **Czy mogę dodawać obrazy do tagowanego pliku PDF za pomocą Aspose.PDF?**
-   - Tak, możesz dodawać obrazy i tagować je podobnie jak elementy tekstowe.
-3. **Jak wydajnie obsługiwać duże dokumenty?**
-   - Podziel dokument na sekcje i zoptymalizuj wykorzystanie zasobów, tak jak omówiono powyżej.
-4. **Jakie języki są obsługiwane przy tagowaniu?**
-   - Obsługiwany jest każdy kod języka zgodny z normą ISO 639-1. Szczegóły można znaleźć w dokumentacji Aspose.
-5. **Czy istnieje ograniczenie liczby nagłówków lub bloków tekstu w pliku PDF?**
-   - Nie, ale wydajność może się różnić w zależności od rozmiaru i złożoności dokumentu.
+
+**Czym jest plik PDF z tagami?**  
+Oznaczony plik PDF zawiera strukturę semantyczną, co ułatwia dostęp do niego za pomocą czytników ekranu.
+
+**Czy mogę dodawać obrazy do tagowanego pliku PDF za pomocą Aspose.PDF?**  
+Tak, możesz dodawać obrazy i tagować je podobnie jak elementy tekstowe.
+
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Podziel dokument na sekcje i zoptymalizuj wykorzystanie zasobów, tak jak omówiono powyżej.
+
+**Jakie języki są obsługiwane przy tagowaniu?**  
+Obsługiwany jest każdy kod języka zgodny z normą ISO 639-1. Szczegóły można znaleźć w dokumentacji Aspose.
+
+**Czy istnieje ograniczenie liczby nagłówków lub bloków tekstu w pliku PDF?**  
+Nie, ale wydajność może się różnić w zależności od rozmiaru i złożoności dokumentu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

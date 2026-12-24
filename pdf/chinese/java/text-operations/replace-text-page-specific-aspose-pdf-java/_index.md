@@ -174,20 +174,20 @@ public class ReplaceTextOnSpecificPage {
 
 ## 常见问题解答部分
 
-1. **我可以在一页上替换一个单词的多个实例吗？**
-   是的， `TextFragmentAbsorber` 替换指定参数内的所有出现的内容。
+**我可以在一页上替换一个单词的多个实例吗？**  
+是的， `TextFragmentAbsorber` 替换指定参数内的所有出现的内容。
 
-2. **如果我的 PDF 受密码保护怎么办？**
-   在使用 Aspose.PDF 的解密方法进行编辑之前，您需要解锁 PDF。
+**如果我的 PDF 受密码保护怎么办？**  
+在使用 Aspose.PDF 的解密方法进行编辑之前，您需要解锁 PDF。
 
-3. **如何同时处理多个文档之间的文本替换？**
-   实现循环来迭代文件并应用 `TextFragmentAbsorber` 用于批处理。
+**如何同时处理多个文档之间的文本替换？**  
+实现循环来迭代文件并应用 `TextFragmentAbsorber` 用于批处理。
 
-4. **这种方法能保留格式吗？**
-   是的，除非特别更改，否则它会保留被替换文本周围的现有格式。
+**这种方法能保留格式吗？**  
+是的，除非特别更改，否则它会保留被替换文本周围的现有格式。
 
-5. **在哪里可以找到更多使用 Java 的 Aspose.PDF 的示例？**
-   访问 [Aspose PDF文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和示例。
+**在哪里可以找到更多使用 Java 的 Aspose.PDF 的示例？**  
+访问 [Aspose PDF文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和示例。
 
 ## 资源
 

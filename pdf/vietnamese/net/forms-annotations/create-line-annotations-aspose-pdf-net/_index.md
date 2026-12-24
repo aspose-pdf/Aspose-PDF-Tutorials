@@ -172,20 +172,20 @@ Bây giờ bạn đã biết cách tạo chú thích dòng bằng Aspose.PDF cho
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng bất kỳ trình quản lý gói nào được mô tả trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng bất kỳ trình quản lý gói nào được mô tả trong phần thiết lập.
 
-2. **Tôi có thể tùy chỉnh màu sắc và kiểu dáng đường kẻ không?**
-   - Có, các thuộc tính như `LineColor` Và `Dash` cho phép tùy chỉnh đầy đủ.
+**Tôi có thể tùy chỉnh màu sắc và kiểu dáng đường kẻ không?**  
+Có, các thuộc tính như `LineColor` Và `Dash` cho phép tùy chỉnh đầy đủ.
 
-3. **Một số trường hợp sử dụng chú thích là gì?**
-   - Có thể sử dụng chú thích để làm nổi bật văn bản, vẽ đường hoặc thêm chú thích vào tệp PDF.
+**Một số trường hợp sử dụng chú thích là gì?**  
+Có thể sử dụng chú thích để làm nổi bật văn bản, vẽ đường hoặc thêm chú thích vào tệp PDF.
 
-4. **Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**
-   - Xin giấy phép tạm thời hoặc đầy đủ từ [Trang web Aspose](https://purchase.aspose.com/buy).
+**Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**  
+Xin giấy phép tạm thời hoặc đầy đủ từ [Trang web Aspose](https://purchase.aspose.com/buy).
 
-5. **Tôi phải làm sao nếu chú thích của tôi không hiển thị đúng?**
-   - Đảm bảo tọa độ và thuộc tính của bạn được thiết lập chính xác; kiểm tra xem có bất kỳ ngoại lệ nào trong bảng điều khiển không.
+**Tôi phải làm sao nếu chú thích của tôi không hiển thị đúng?**  
+Đảm bảo tọa độ và thuộc tính của bạn được thiết lập chính xác; kiểm tra xem có bất kỳ ngoại lệ nào trong bảng điều khiển không.
 
 ## Tài nguyên
 

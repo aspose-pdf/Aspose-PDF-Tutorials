@@ -171,20 +171,20 @@ pdfDocument.save(outputDir + "/Updated_Information.pdf");
 
 ## 常見問題部分
 
-1. **如何取得 Aspose.PDF 的臨時授權？**
-   - 訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 並依照指示申請臨時許可證。
+**如何取得 Aspose.PDF 的臨時授權？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 並依照指示申請臨時許可證。
 
-2. **我可以在不存取文件內容的情況下修改 PDF 的元資料嗎？**
-   - 是的，元資料可以獨立於文件內容進行修改。
+**我可以在不存取文件內容的情況下修改 PDF 的元資料嗎？**  
+是的，元資料可以獨立於文件內容進行修改。
 
-3. **以程式設計方式設定 PDF 建立日期的最佳做法是什麼？**
-   - 使用 `new Date()` 在 Java 中將目前日期和時間設定為建立或修改日期。
+**以程式設計方式設定 PDF 建立日期的最佳做法是什麼？**  
+使用 `new Date()` 在 Java 中將目前日期和時間設定為建立或修改日期。
 
-4. **如何解決 Aspose.PDF 中找不到檔案的錯誤？**
-   - 驗證輸入檔案路徑是否正確，並確保在嘗試載入檔案之前檔案存在於這些位置。
+**如何解決 Aspose.PDF 中找不到檔案的錯誤？**  
+驗證輸入檔案路徑是否正確，並確保在嘗試載入檔案之前檔案存在於這些位置。
 
-5. **可以在一次操作中更新多個元資料欄位嗎？**
-   - 是的，您可以連續更新 `DocumentInfo` 效率的目標。
+**可以在一次操作中更新多個元資料欄位嗎？**  
+是的，您可以連續更新 `DocumentInfo` 效率的目標。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/java/)

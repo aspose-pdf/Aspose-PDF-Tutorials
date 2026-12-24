@@ -150,20 +150,20 @@ Bu teknikleri daha büyük projelere entegre ederek veya farklı HTML stilleri d
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i web uygulamalarında kullanabilir miyim?**
-   - Evet, ASP.NET projeleriyle tam uyumludur.
-   
-2. **HTML stilini daha fazla nasıl özelleştirebilirim?**
-   - Gelişmiş stil seçenekleri için HTML parçalarınızda CSS kullanın.
-   
-3. **Oluşturabileceğim PDF dosyasının boyutunda bir sınır var mı?**
-   - Aspose.PDF büyük dosyaları verimli bir şekilde işler, ancak her zaman beklenen veri hacimleriyle test edin.
+**Aspose.PDF for .NET'i web uygulamalarında kullanabilir miyim?**  
+Evet, ASP.NET projeleriyle tam uyumludur.
 
-4. **Ya HTML içeriğim beklendiği gibi işlenmezse?**
-   - HTML kodunuzun düzgün biçimlendirilmiş ve Aspose.PDF'in oluşturma motoruyla uyumlu olduğundan emin olun.
-   
-5. **HTML parçalarımdaki görselleri nasıl işlerim?**
-   - Çalışma zamanında tüm kaynaklara erişilebildiğinden emin olmak için HTML'e resim etiketleri ekleyin.
+**HTML stilini daha fazla nasıl özelleştirebilirim?**  
+Gelişmiş stil seçenekleri için HTML parçalarınızda CSS kullanın.
+
+**Oluşturabileceğim PDF dosyasının boyutunda bir sınır var mı?**  
+Aspose.PDF büyük dosyaları verimli bir şekilde işler, ancak her zaman beklenen veri hacimleriyle test edin.
+
+**Ya HTML içeriğim beklendiği gibi işlenmezse?**  
+HTML kodunuzun düzgün biçimlendirilmiş ve Aspose.PDF'in oluşturma motoruyla uyumlu olduğundan emin olun.
+
+**HTML parçalarımdaki görselleri nasıl işlerim?**  
+Çalışma zamanında tüm kaynaklara erişilebildiğinden emin olmak için HTML'e resim etiketleri ekleyin.
 
 ## Kaynaklar
 

@@ -199,20 +199,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET formatierte Tabellen in 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Es handelt sich um eine umfassende Bibliothek, die für die Bearbeitung von PDF-Dokumenten auf verschiedene Weisen konzipiert ist, darunter das Erstellen, Bearbeiten und Konvertieren.
+**Was ist Aspose.PDF für .NET?**  
+Es handelt sich um eine umfassende Bibliothek, die für die Bearbeitung von PDF-Dokumenten auf verschiedene Weisen konzipiert ist, darunter das Erstellen, Bearbeiten und Konvertieren.
 
-2. **Wie stelle ich sicher, dass meine Tabellen zugänglich sind?**
-   - Verwenden Sie alternativen Text für Tabellenüberschriften und Zellen und behalten Sie die logische Struktur Ihres Dokuments bei.
+**Wie stelle ich sicher, dass meine Tabellen zugänglich sind?**  
+Verwenden Sie alternativen Text für Tabellenüberschriften und Zellen und behalten Sie die logische Struktur Ihres Dokuments bei.
 
-3. **Kann Aspose.PDF große Dokumente effizient verarbeiten?**
-   - Ja, mit den richtigen Speicherverwaltungstechniken in .NET können Sie große Dokumente effektiv verwalten.
+**Kann Aspose.PDF große Dokumente effizient verarbeiten?**  
+Ja, mit den richtigen Speicherverwaltungstechniken in .NET können Sie große Dokumente effektiv verwalten.
 
-4. **Was ist PDF/UA-Konformität?**
-   - Es bezieht sich auf die Einhaltung der PDF-Standards zur universellen Barrierefreiheit und stellt sicher, dass Dokumente für alle Benutzer zugänglich sind.
+**Was ist PDF/UA-Konformität?**  
+Es bezieht sich auf die Einhaltung der PDF-Standards zur universellen Barrierefreiheit und stellt sicher, dass Dokumente für alle Benutzer zugänglich sind.
 
-5. **Gibt es Einschränkungen bei der kostenlosen Nutzung von Aspose.PDF?**
-   - Die kostenlose Testversion weist im Vergleich zur lizenzierten Version möglicherweise einige Einschränkungen hinsichtlich der Dokumentgröße und der Funktionen auf.
+**Gibt es Einschränkungen bei der kostenlosen Nutzung von Aspose.PDF?**  
+Die kostenlose Testversion weist im Vergleich zur lizenzierten Version möglicherweise einige Einschränkungen hinsichtlich der Dokumentgröße und der Funktionen auf.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://docs.aspose.com/pdf/net/)

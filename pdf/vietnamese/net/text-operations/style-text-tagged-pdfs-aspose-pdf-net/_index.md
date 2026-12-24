@@ -139,16 +139,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 Chúng tôi khuyến khích bạn thử giải pháp được thảo luận hôm nay trong các dự án của bạn và xem giải pháp này có thể cải thiện quy trình tạo tài liệu của bạn như thế nào. Chúc bạn viết mã vui vẻ!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm sao để đảm bảo tệp PDF được gắn thẻ của tôi có thể truy cập được?**
-   - Sử dụng tiêu đề có ý nghĩa, cài đặt ngôn ngữ và thẻ có cấu trúc để cải thiện khả năng truy cập.
-2. **Tôi có thể định dạng nhiều phần tử văn bản trong một đoạn văn không?**
-   - Có, bạn có thể áp dụng các kiểu khác nhau cho các khoảng văn bản bằng cách sử dụng `SpanElement`.
-3. **Những vấn đề thường gặp khi định dạng văn bản trong tệp PDF là gì?**
-   - Các vấn đề thường gặp bao gồm mã màu hoặc đơn vị kích thước phông chữ không chính xác; hãy đảm bảo các thông số này tuân theo đúng định dạng.
-4. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều loại .NET framework và .NET Core.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn PDF của Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng hỗ trợ hoặc tham khảo tài liệu chính thức.
+
+**Làm sao để đảm bảo tệp PDF được gắn thẻ của tôi có thể truy cập được?**  
+Sử dụng tiêu đề có ý nghĩa, cài đặt ngôn ngữ và thẻ có cấu trúc để cải thiện khả năng truy cập.
+
+**Tôi có thể định dạng nhiều phần tử văn bản trong một đoạn văn không?**  
+Có, bạn có thể áp dụng các kiểu khác nhau cho các khoảng văn bản bằng cách sử dụng `SpanElement`.
+
+**Những vấn đề thường gặp khi định dạng văn bản trong tệp PDF là gì?**  
+Các vấn đề thường gặp bao gồm mã màu hoặc đơn vị kích thước phông chữ không chính xác; hãy đảm bảo các thông số này tuân theo đúng định dạng.
+
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều loại .NET framework và .NET Core.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn PDF của Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng hỗ trợ hoặc tham khảo tài liệu chính thức.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu PDF của Aspose](https://reference.aspose.com/pdf/net/)

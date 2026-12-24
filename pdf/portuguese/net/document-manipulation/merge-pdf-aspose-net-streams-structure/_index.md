@@ -175,11 +175,11 @@ Neste tutorial, você aprendeu a mesclar arquivos PDF usando fluxos de entrada e
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o objetivo principal de preservar a estrutura lógica em PDFs?**
-   - Ele garante acessibilidade e mantém metadados, cruciais para documentos marcados usados por leitores de tela.
+**Qual é o objetivo principal de preservar a estrutura lógica em PDFs?**  
+Ele garante acessibilidade e mantém metadados, cruciais para documentos marcados usados por leitores de tela.
 
-2. **Posso concatenar mais de dois arquivos PDF de uma vez com o Aspose.PDF?**
-   - Sim, você pode passar uma série de fluxos para o `Concatenate` método para mesclar vários PDFs de uma só vez.
+**Posso concatenar mais de dois arquivos PDF de uma vez com o Aspose.PDF?**  
+Sim, você pode passar uma série de fluxos para o `Concatenate` método para mesclar vários PDFs de uma só vez.
 
-3. **O que devo fazer se encontrar erros durante a concatenação?**
-   - Certifique-se de que seus arquivos de entrada não estejam corrompidos e que todos os caminhos de arquivo estejam especificados corretamente.
+**O que devo fazer se encontrar erros durante a concatenação?**  
+Certifique-se de que seus arquivos de entrada não estejam corrompidos e que todos os caminhos de arquivo estejam especificados corretamente.

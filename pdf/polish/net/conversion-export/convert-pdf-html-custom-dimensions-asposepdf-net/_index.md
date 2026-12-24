@@ -175,20 +175,20 @@ Następnym krokiem jest zapoznanie się z dodatkowymi funkcjami oferowanymi prze
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Aspose.PDF dla platformy .NET to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF w aplikacjach .NET.
-   
-2. **Czy mogę dostosować styl obramowania strony podczas konwersji plików PDF do formatu HTML?**
-   - Tak, możesz skonfigurować różne style obramowania za pomocą `HtmlSaveOptions`.
+**Czym jest Aspose.PDF dla .NET?**  
+Aspose.PDF dla platformy .NET to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF w aplikacjach .NET.
 
-3. **Jak postępować z dużymi dokumentami PDF podczas konwersji?**
-   - Stosuj techniki oszczędzające pamięć, takie jak: `MemoryStream` i przetwarzanie wsadowe.
+**Czy mogę dostosować styl obramowania strony podczas konwersji plików PDF do formatu HTML?**  
+Tak, możesz skonfigurować różne style obramowania za pomocą `HtmlSaveOptions`.
 
-4. **Czy Aspose.PDF dla .NET jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje zarówno .NET Framework, jak i .NET Core, ale zawsze należy sprawdzić najnowsze informacje dotyczące zgodności w witrynie dokumentacji.
+**Jak postępować z dużymi dokumentami PDF podczas konwersji?**  
+Stosuj techniki oszczędzające pamięć, takie jak: `MemoryStream` i przetwarzanie wsadowe.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
+**Czy Aspose.PDF dla .NET jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje zarówno .NET Framework, jak i .NET Core, ale zawsze należy sprawdzić najnowsze informacje dotyczące zgodności w witrynie dokumentacji.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
 
 ## Zasoby
 

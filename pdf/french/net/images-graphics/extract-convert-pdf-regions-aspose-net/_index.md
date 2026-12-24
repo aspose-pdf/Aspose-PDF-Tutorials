@@ -172,20 +172,20 @@ Prêt à améliorer vos compétences en traitement PDF ? Explorez les fonctionn
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.PDF .NET ?**
-   - Aspose.PDF pour .NET permet aux développeurs de créer, manipuler et convertir des fichiers PDF par programmation.
+**À quoi sert Aspose.PDF .NET ?**  
+Aspose.PDF pour .NET permet aux développeurs de créer, manipuler et convertir des fichiers PDF par programmation.
 
-2. **Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Optimisez l'utilisation de la mémoire en fermant rapidement les flux et en gérant soigneusement les opérations gourmandes en ressources.
+**Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**  
+Optimisez l'utilisation de la mémoire en fermant rapidement les flux et en gérant soigneusement les opérations gourmandes en ressources.
 
-3. **Puis-je extraire du texte d’une zone spécifique d’une page PDF ?**
-   - Oui, en utilisant le `PdfExtractor` classe avec coordonnées définies dans `MovePosition`.
+**Puis-je extraire du texte d’une zone spécifique d’une page PDF ?**  
+Oui, en utilisant le `PdfExtractor` classe avec coordonnées définies dans `MovePosition`.
 
-4. **Est-il possible de convertir plusieurs régions en images simultanément ?**
-   - Bien que l'exemple actuel gère une région à la fois, vous pouvez parcourir plusieurs régions en ajustant les positions en conséquence.
+**Est-il possible de convertir plusieurs régions en images simultanément ?**  
+Bien que l'exemple actuel gère une région à la fois, vous pouvez parcourir plusieurs régions en ajustant les positions en conséquence.
 
-5. **Quels formats d'image Aspose.PDF prend-il en charge pour la conversion ?**
-   - Il prend en charge divers formats tels que JPEG, PNG, BMP et TIFF.
+**Quels formats d'image Aspose.PDF prend-il en charge pour la conversion ?**  
+Il prend en charge divers formats tels que JPEG, PNG, BMP et TIFF.
 
 ## Ressources
 

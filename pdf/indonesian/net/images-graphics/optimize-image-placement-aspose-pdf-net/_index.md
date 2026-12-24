@@ -154,20 +154,20 @@ Jelajahi lebih jauh dengan mengintegrasikan fungsi Aspose.PDF ke dalam proyek ya
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang dirancang untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang dirancang untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
 
-2. **Bagaimana cara menginstal Aspose.PDF untuk .NET menggunakan Visual Studio?**
-   - Gunakan NuGet Package Manager untuk mencari dan menginstal "Aspose.PDF."
+**Bagaimana cara menginstal Aspose.PDF untuk .NET menggunakan Visual Studio?**  
+Gunakan NuGet Package Manager untuk mencari dan menginstal "Aspose.PDF."
 
-3. **Dapatkah saya menggunakan pustaka ini dengan proyek .NET Core?**
-   - Ya, Aspose.PDF mendukung .NET Framework dan .NET Core.
+**Dapatkah saya menggunakan pustaka ini dengan proyek .NET Core?**  
+Ya, Aspose.PDF mendukung .NET Framework dan .NET Core.
 
-4. **Apa saja pilihan lisensi untuk Aspose.PDF?**
-   - Pilihannya meliputi uji coba gratis, lisensi sementara, atau pembelian lisensi penuh.
+**Apa saja pilihan lisensi untuk Aspose.PDF?**  
+Pilihannya meliputi uji coba gratis, lisensi sementara, atau pembelian lisensi penuh.
 
-5. **Bagaimana cara mengoptimalkan kinerja gambar dalam PDF menggunakan Aspose.PDF?**
-   - Sesuaikan resolusi gambar dan kelola penggunaan sumber daya secara efektif selama pemrosesan.
+**Bagaimana cara mengoptimalkan kinerja gambar dalam PDF menggunakan Aspose.PDF?**  
+Sesuaikan resolusi gambar dan kelola penggunaan sumber daya secara efektif selama pemrosesan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

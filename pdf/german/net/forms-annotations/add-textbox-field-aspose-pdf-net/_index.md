@@ -139,20 +139,21 @@ Sie haben gelernt, wie Sie mit Aspose.PDF für .NET ein Textfeld in ein PDF einf
 Bereit zum Ausprobieren? Tauchen Sie ein in die Aspose.PDF-Dokumentation für erweiterte Funktionen!
 
 ## FAQ-Bereich
-1. **Was ist ein TextBox-Feld in PDFs?**
-   Ein TextBox-Feld ermöglicht Benutzern die direkte Eingabe von Text, wodurch Interaktivität und Funktionalität verbessert werden.
 
-2. **Kann ich TextBox-Felder anpassen?**
-   Ja, Sie können Rahmenstile, Farben und Standardwerte zur individuellen Anpassung festlegen.
+**Was ist ein TextBox-Feld in PDFs?**  
+Ein TextBox-Feld ermöglicht Benutzern die direkte Eingabe von Text, wodurch Interaktivität und Funktionalität verbessert werden.
 
-3. **Wie füge ich mehrere TextBox-Felder in einem Dokument hinzu?**
-   Wiederholen Sie den Vorgang zum Erstellen und Hinzufügen jedes Felds nach Bedarf.
+**Kann ich TextBox-Felder anpassen?**  
+Ja, Sie können Rahmenstile, Farben und Standardwerte zur individuellen Anpassung festlegen.
 
-4. **Welche Einschränkungen gibt es bei der Verwendung von Aspose.PDF für .NET?**
-   Es gelten Lizenzbeschränkungen. Informieren Sie sich bei Aspose über die Richtlinien zur kommerziellen Nutzung.
+**Wie füge ich mehrere TextBox-Felder in einem Dokument hinzu?**  
+Wiederholen Sie den Vorgang zum Erstellen und Hinzufügen jedes Felds nach Bedarf.
 
-5. **Wo finde ich Unterstützung, wenn Probleme auftreten?**
-   Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) für gemeinschaftliche und professionelle Unterstützung.
+**Welche Einschränkungen gibt es bei der Verwendung von Aspose.PDF für .NET?**  
+Es gelten Lizenzbeschränkungen. Informieren Sie sich bei Aspose über die Richtlinien zur kommerziellen Nutzung.
+
+**Wo finde ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) für gemeinschaftliche und professionelle Unterstützung.
 
 ## Ressourcen
 - **Dokumentation:** Detaillierte Anleitungen unter [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/net/)

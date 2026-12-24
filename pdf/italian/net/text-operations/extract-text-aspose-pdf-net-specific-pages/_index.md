@@ -161,20 +161,20 @@ Pronti a provarla? Implementate questa soluzione oggi stesso e semplificate il v
 
 ## Sezione FAQ
 
-1. **Come gestire l'estrazione multi-thread con Aspose.PDF?**
-   - Garantire la sicurezza dei thread utilizzando operazioni basate su istanze per ogni file PDF.
+**Come gestire l'estrazione multi-thread con Aspose.PDF?**  
+Garantire la sicurezza dei thread utilizzando operazioni basate su istanze per ogni file PDF.
 
-2. **Aspose.PDF può estrarre testo da PDF protetti da password?**
-   - Sì, puoi prima decifrare il documento o specificare una password durante l'associazione.
+**Aspose.PDF può estrarre testo da PDF protetti da password?**  
+Sì, puoi prima decifrare il documento o specificare una password durante l'associazione.
 
-3. **Qual è il modo migliore per gestire file PDF di grandi dimensioni con Aspose.PDF?**
-   - Utilizzare metodi di elaborazione basati sullo streaming e sull'uso efficiente della memoria.
+**Qual è il modo migliore per gestire file PDF di grandi dimensioni con Aspose.PDF?**  
+Utilizzare metodi di elaborazione basati sullo streaming e sull'uso efficiente della memoria.
 
-4. **Come posso integrare Aspose.PDF con altri sistemi, ad esempio database?**
-   - Utilizza le funzionalità di estrazione dati per popolare i campi del database direttamente dai PDF.
+**Come posso integrare Aspose.PDF con altri sistemi, ad esempio database?**  
+Utilizza le funzionalità di estrazione dati per popolare i campi del database direttamente dai PDF.
 
-5. **Esiste un limite al numero di pagine da cui posso estrarre il testo?**
-   - Sebbene non esista un limite specifico, occorre considerare l'impatto sulle prestazioni per i documenti di grandi dimensioni.
+**Esiste un limite al numero di pagine da cui posso estrarre il testo?**  
+Sebbene non esista un limite specifico, occorre considerare l'impatto sulle prestazioni per i documenti di grandi dimensioni.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

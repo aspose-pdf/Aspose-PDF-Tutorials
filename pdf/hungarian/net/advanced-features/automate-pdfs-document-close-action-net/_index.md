@@ -113,16 +113,21 @@ Elsajátítottad a dokumentum bezárási műveletének hozzáadását az Aspose.
 A következő lépések közé tartozik az Aspose.PDF által kínált egyéb interaktív funkciók feltárása, vagy ennek a funkciónak a nagyobb rendszerekbe való integrálása az alkalmazás képességeinek bővítése érdekében.
 
 ## GYIK szekció
-1. **Hogyan biztosíthatom, hogy a PDF-módosításaim mentésre kerüljenek?**
-   - Mindig hívd a `Save` metódust a módosítások elvégzése után, hogy véglegesen alkalmazza azokat.
-2. **Mi van, ha a JavaScript nem fut le a dokumentum bezárásakor?**
-   - Ellenőrizd, hogy a JavaScript engedélyezve van-e a megjelenítőben, és ellenőrizd a szintaxis hibáit.
-3. **Használható ez a funkció más Aspose könyvtárakkal?**
-   - Igen, jól integrálható az Aspose PDF-manipulációs eszközkészletével.
-4. **Lehetséges a dokumentum bezárásán kívül más műveleteket is hozzáadni?**
-   - Feltétlenül! Fedezd fel! `PdfAction` olyan típusok, mint a linkek megnyitása vagy az oldalnavigációk kiváltása.
-5. **Melyek a PDF-ek .NET alkalmazásokban történő kezelésének legjobb gyakorlatai?**
-   - Használd az Aspose.PDF gyorsítótárazási és memóriakezelési funkcióit, és tartsd naprakészen a könyvtáraidat.
+
+**Hogyan biztosíthatom, hogy a PDF-módosításaim mentésre kerüljenek?**  
+Mindig hívd a `Save` metódust a módosítások elvégzése után, hogy véglegesen alkalmazza azokat.
+
+**Mi van, ha a JavaScript nem fut le a dokumentum bezárásakor?**  
+Ellenőrizd, hogy a JavaScript engedélyezve van-e a megjelenítőben, és ellenőrizd a szintaxis hibáit.
+
+**Használható ez a funkció más Aspose könyvtárakkal?**  
+Igen, jól integrálható az Aspose PDF-manipulációs eszközkészletével.
+
+**Lehetséges a dokumentum bezárásán kívül más műveleteket is hozzáadni?**  
+Feltétlenül! Fedezd fel! `PdfAction` olyan típusok, mint a linkek megnyitása vagy az oldalnavigációk kiváltása.
+
+**Melyek a PDF-ek .NET alkalmazásokban történő kezelésének legjobb gyakorlatai?**  
+Használd az Aspose.PDF gyorsítótárazási és memóriakezelési funkcióit, és tartsd naprakészen a könyvtáraidat.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

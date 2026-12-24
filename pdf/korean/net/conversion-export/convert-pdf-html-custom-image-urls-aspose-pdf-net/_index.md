@@ -179,9 +179,12 @@ document.Save("output.html", options);
 여러분의 프로젝트에 이 솔루션을 구현해 보고 Aspose.PDF for .NET의 광범위한 기능을 살펴보시기 바랍니다!
 
 ## FAQ 섹션
-1. **.NET용 Aspose.PDF란 무엇인가요?**
-   - .NET용 Aspose.PDF는 개발자가 Adobe Acrobat을 사용하지 않고도 PDF 문서를 프로그래밍 방식으로 만들고, 조작하고, 변환하고, 렌더링하고, 보호하고, 인쇄하고, 분석할 수 있는 라이브러리입니다.
-2. **PDF를 HTML로 변환하는 동안 이미지가 저장되는 방식을 사용자 지정할 수 있나요?**
-   - 네, 사용 중 `CustomResourceSavingStrategy`변환된 HTML 파일에서 이미지를 저장하고 참조하기 위한 사용자 정의 논리를 정의할 수 있습니다.
-3. **다른 언어나 플랫폼에서 Aspose.PDF for .NET을 사용할 수 있나요?**
-   - 이 튜토리얼은 C#과 .NET에 초점을 맞추고 있지만, Aspose.PDF는 Java, Python, PHP 등 여러 프로그래밍 언어와 플랫폼에서 사용 가능하며 유사한 기능을 제공합니다.
+
+**.NET용 Aspose.PDF란 무엇인가요?**  
+.NET용 Aspose.PDF는 개발자가 Adobe Acrobat을 사용하지 않고도 PDF 문서를 프로그래밍 방식으로 만들고, 조작하고, 변환하고, 렌더링하고, 보호하고, 인쇄하고, 분석할 수 있는 라이브러리입니다.
+
+**PDF를 HTML로 변환하는 동안 이미지가 저장되는 방식을 사용자 지정할 수 있나요?**  
+네, 사용 중 `CustomResourceSavingStrategy`변환된 HTML 파일에서 이미지를 저장하고 참조하기 위한 사용자 정의 논리를 정의할 수 있습니다.
+
+**다른 언어나 플랫폼에서 Aspose.PDF for .NET을 사용할 수 있나요?**  
+이 튜토리얼은 C#과 .NET에 초점을 맞추고 있지만, Aspose.PDF는 Java, Python, PHP 등 여러 프로그래밍 언어와 플랫폼에서 사용 가능하며 유사한 기능을 제공합니다.

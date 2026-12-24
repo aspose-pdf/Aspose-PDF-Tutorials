@@ -125,20 +125,20 @@ Seguindo este guia, você aprendeu a dividir arquivos PDF a partir de uma págin
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros durante a divisão de PDF?**
-   - Garanta que todos os fluxos sejam gerenciados adequadamente e use blocos try-catch em operações críticas.
+**Como lidar com erros durante a divisão de PDF?**  
+Garanta que todos os fluxos sejam gerenciados adequadamente e use blocos try-catch em operações críticas.
 
-2. **Posso dividir um PDF em vários arquivos começando em páginas diferentes?**
-   - Sim, usando o PdfFileEditor `SplitToPages` método com intervalos de páginas específicos.
+**Posso dividir um PDF em vários arquivos começando em páginas diferentes?**  
+Sim, usando o PdfFileEditor `SplitToPages` método com intervalos de páginas específicos.
 
-3. **Qual é o número máximo de páginas que posso processar em uma operação?**
-   - O Aspose.PDF para .NET gerencia documentos grandes com eficiência; no entanto, monitora o uso de memória para arquivos extremamente grandes.
+**Qual é o número máximo de páginas que posso processar em uma operação?**  
+O Aspose.PDF para .NET gerencia documentos grandes com eficiência; no entanto, monitora o uso de memória para arquivos extremamente grandes.
 
-4. **Como obtenho uma licença temporária para testes estendidos?**
-   - Acesse o site da Aspose e solicite uma licença temporária pelo portal de compras.
+**Como obtenho uma licença temporária para testes estendidos?**  
+Acesse o site da Aspose e solicite uma licença temporária pelo portal de compras.
 
-5. **Onde posso encontrar mais exemplos e documentação sobre manipulação de PDF?**
-   - A documentação oficial do Aspose.PDF fornece guias abrangentes e exemplos de código: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)
+**Onde posso encontrar mais exemplos e documentação sobre manipulação de PDF?**  
+A documentação oficial do Aspose.PDF fornece guias abrangentes e exemplos de código: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)
 
 ## Recursos
 

@@ -167,20 +167,20 @@ In deze tutorial hebben we besproken hoe je PDF-annotaties kunt bewerken met Asp
 
 ## FAQ-sectie
 
-1. **Hoe wijzig ik annotaties in een PDF met behulp van C#?**
-   - Gebruik `PdfAnnotationEditor` en de methoden om uw PDF-bestand te laden, te wijzigen en op te slaan met bijgewerkte annotaties.
+**Hoe wijzig ik annotaties in een PDF met behulp van C#?**  
+Gebruik `PdfAnnotationEditor` en de methoden om uw PDF-bestand te laden, te wijzigen en op te slaan met bijgewerkte annotaties.
 
-2. **Kan ik specifieke typen annotaties verwijderen?**
-   - Ja, gebruik de `DeleteAnnotation` methode die aangeeft welk type u wilt verwijderen.
+**Kan ik specifieke typen annotaties verwijderen?**  
+Ja, gebruik de `DeleteAnnotation` methode die aangeeft welk type u wilt verwijderen.
 
-3. **Wat zijn enkele praktische toepassingen van de annotatiefuncties van Aspose.PDF?**
-   - Toepassingen zijn onder meer documentbeoordeling, verbetering van educatief materiaal, beheer van juridische documenten, projecttracking en marketing.
+**Wat zijn enkele praktische toepassingen van de annotatiefuncties van Aspose.PDF?**  
+Toepassingen zijn onder meer documentbeoordeling, verbetering van educatief materiaal, beheer van juridische documenten, projecttracking en marketing.
 
-4. **Hoe kan ik aantekeningen uit een ander PDF-bestand importeren?**
-   - Gebruik de `ImportAnnotations` Methode om aantekeningen in uw huidige document te maken.
+**Hoe kan ik aantekeningen uit een ander PDF-bestand importeren?**  
+Gebruik de `ImportAnnotations` Methode om aantekeningen in uw huidige document te maken.
 
-5. **Zijn er prestatieproblemen bij het werken met grote PDF-bestanden?**
-   - Ja, zorg voor efficiënt gebruik van bronnen door objecten op de juiste manier af te voeren en overweeg batchverwerking voor betere prestaties.
+**Zijn er prestatieproblemen bij het werken met grote PDF-bestanden?**  
+Ja, zorg voor efficiënt gebruik van bronnen door objecten op de juiste manier af te voeren en overweeg batchverwerking voor betere prestaties.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -148,20 +148,20 @@ Pronti a mettere in pratica le vostre nuove competenze? Provate a implementare l
 
 ## Sezione FAQ
 
-1. **Posso importare diversi tipi di annotazioni utilizzando Aspose.PDF?**
-   - Sì, puoi specificare vari tipi di annotazione, come testo, collegamento o annotazioni personalizzate.
+**Posso importare diversi tipi di annotazioni utilizzando Aspose.PDF?**  
+Sì, puoi specificare vari tipi di annotazione, come testo, collegamento o annotazioni personalizzate.
 
-2. **Quali sono alcuni problemi comuni durante l'importazione di file XFDF?**
-   - Tra i problemi più comuni rientrano percorsi di file errati e formati XFDF incompatibili.
+**Quali sono alcuni problemi comuni durante l'importazione di file XFDF?**  
+Tra i problemi più comuni rientrano percorsi di file errati e formati XFDF incompatibili.
 
-3. **Come posso garantire prestazioni ottimali durante l'elaborazione di documenti di grandi dimensioni?**
-   - Utilizzare tecniche efficienti di gestione della memoria e prendere in considerazione operazioni asincrone per ottenere prestazioni migliori.
+**Come posso garantire prestazioni ottimali durante l'elaborazione di documenti di grandi dimensioni?**  
+Utilizzare tecniche efficienti di gestione della memoria e prendere in considerazione operazioni asincrone per ottenere prestazioni migliori.
 
-4. **Aspose.PDF è adatto all'elaborazione batch di documenti?**
-   - Assolutamente sì, è progettato per gestire in modo efficiente più file in operazioni batch.
+**Aspose.PDF è adatto all'elaborazione batch di documenti?**  
+Assolutamente sì, è progettato per gestire in modo efficiente più file in operazioni batch.
 
-5. **Dove posso trovare funzionalità più avanzate di Aspose.PDF?**
-   - Controllare il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) ed esplora funzionalità aggiuntive come la conversione in PDF, la modifica e altro ancora.
+**Dove posso trovare funzionalità più avanzate di Aspose.PDF?**  
+Controllare il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) ed esplora funzionalità aggiuntive come la conversione in PDF, la modifica e altro ancora.
 
 ## Risorse
 

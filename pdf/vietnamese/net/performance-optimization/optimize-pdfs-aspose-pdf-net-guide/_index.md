@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 Tối ưu hóa PDF bằng Aspose.PDF cho .NET là một quy trình đơn giản giúp tăng đáng kể hiệu suất web. Bằng cách làm theo hướng dẫn này, bạn có thể đảm bảo các tệp PDF của mình gọn nhẹ và tải nhanh trên mọi nền tảng. Để khám phá thêm các khả năng của Aspose.PDF, hãy cân nhắc tìm hiểu sâu hơn về tài liệu hướng dẫn mở rộng của nó hoặc thử nghiệm các tính năng khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF là gì?**
-   Aspose.PDF là một thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tệp PDF trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.PDF trên cả môi trường Windows và Linux không?**
-   Có, Aspose.PDF hỗ trợ phát triển đa nền tảng với .NET Core.
-3. **Chi phí cấp phép là bao nhiêu?**
-   Giá cả thay đổi tùy theo nhu cầu sử dụng; kiểm tra [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
-4. **Có cách nào để kiểm tra Aspose.PDF trước khi mua không?**
-   Có bản dùng thử miễn phí 30 ngày, cho phép truy cập đầy đủ tính năng trong thời gian đánh giá.
-5. **Tôi có thể tích hợp Aspose.PDF với các dịch vụ đám mây không?**
-   Có, Aspose cung cấp các API hoạt động liền mạch với nhiều nền tảng đám mây khác nhau để nâng cao khả năng quản lý tài liệu.
+
+**Aspose.PDF là gì?**  
+Aspose.PDF là một thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tệp PDF trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.PDF trên cả môi trường Windows và Linux không?**  
+Có, Aspose.PDF hỗ trợ phát triển đa nền tảng với .NET Core.
+
+**Chi phí cấp phép là bao nhiêu?**  
+Giá cả thay đổi tùy theo nhu cầu sử dụng; kiểm tra [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
+
+**Có cách nào để kiểm tra Aspose.PDF trước khi mua không?**  
+Có bản dùng thử miễn phí 30 ngày, cho phép truy cập đầy đủ tính năng trong thời gian đánh giá.
+
+**Tôi có thể tích hợp Aspose.PDF với các dịch vụ đám mây không?**  
+Có, Aspose cung cấp các API hoạt động liền mạch với nhiều nền tảng đám mây khác nhau để nâng cao khả năng quản lý tài liệu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

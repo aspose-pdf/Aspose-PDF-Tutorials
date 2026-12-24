@@ -144,20 +144,21 @@ You've successfully learned how to manage PDF metadata using Aspose.PDF for .NET
 - Explore integration possibilities with cloud services for automated workflows.
 
 ## FAQ Section
-1. **How do I install Aspose.PDF in my project?**
-   - Use the NuGet package manager, .NET CLI, or Package Manager to add Aspose.PDF to your solution.
 
-2. **Can I update metadata without opening a PDF file?**
-   - No, you must open the document using Aspose.PDF’s `Document` class before accessing its properties.
+**How do I install Aspose.PDF in my project?**  
+Use the NuGet package manager, .NET CLI, or Package Manager to add Aspose.PDF to your solution.
 
-3. **What are some common issues when setting PDF information?**
-   - Ensure that the input PDF is not corrupted and that paths to files are correctly specified.
+**Can I update metadata without opening a PDF file?**  
+No, you must open the document using Aspose.PDF’s `Document` class before accessing its properties.
 
-4. **Is there a limit on how many documents I can process in one go?**
-   - There's no inherent limit, but performance may degrade with very large batches or file sizes.
+**What are some common issues when setting PDF information?**  
+Ensure that the input PDF is not corrupted and that paths to files are correctly specified.
 
-5. **How do I obtain a temporary license for Aspose.PDF?**
-   - Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) on the Aspose website to request one.
+**Is there a limit on how many documents I can process in one go?**  
+There's no inherent limit, but performance may degrade with very large batches or file sizes.
+
+**How do I obtain a temporary license for Aspose.PDF?**  
+Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) on the Aspose website to request one.
 
 ## Resources
 - **Documentation**: Explore detailed guides and API references at [Aspose PDF .NET Documentation](https://reference.aspose.com/pdf/net/).

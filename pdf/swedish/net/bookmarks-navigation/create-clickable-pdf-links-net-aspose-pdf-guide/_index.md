@@ -160,20 +160,20 @@ I den här guiden har du lärt dig hur du kan förbättra dina PDF-dokument med 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd NuGet Package Manager, CLI, eller ladda ner direkt från [Asposes nedladdningssida](https://releases.aspose.com/pdf/net/).
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd NuGet Package Manager, CLI, eller ladda ner direkt från [Asposes nedladdningssida](https://releases.aspose.com/pdf/net/).
 
-2. **Kan jag lägga till länkar till externa webbadresser med Aspose.PDF?**
-   - Ja, konfigurera `LaunchAction` med en URL istället för en dokumentsökväg.
+**Kan jag lägga till länkar till externa webbadresser med Aspose.PDF?**  
+Ja, konfigurera `LaunchAction` med en URL istället för en dokumentsökväg.
 
-3. **Vad händer om min länk inte är klickbar i PDF-läsaren?**
-   - Se till att ditt visningsprogram har stöd för interaktiva funktioner och att annoteringen är korrekt konfigurerad.
+**Vad händer om min länk inte är klickbar i PDF-läsaren?**  
+Se till att ditt visningsprogram har stöd för interaktiva funktioner och att annoteringen är korrekt konfigurerad.
 
-4. **Finns det en gräns för hur många länkar jag kan lägga till i en PDF?**
-   - Prestandan kan variera beroende på systemresurser; testa med ett stort antal länkar efter behov.
+**Finns det en gräns för hur många länkar jag kan lägga till i en PDF?**  
+Prestandan kan variera beroende på systemresurser; testa med ett stort antal länkar efter behov.
 
-5. **Hur hanterar jag licensiering för Aspose.PDF?**
-   - Följ stegen i avsnittet "Licensförvärv" för tillfälliga eller fullständiga licenser.
+**Hur hanterar jag licensiering för Aspose.PDF?**  
+Följ stegen i avsnittet "Licensförvärv" för tillfälliga eller fullständiga licenser.
 
 ## Resurser
 

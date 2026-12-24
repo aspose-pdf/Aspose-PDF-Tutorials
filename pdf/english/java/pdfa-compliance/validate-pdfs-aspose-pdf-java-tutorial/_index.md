@@ -131,20 +131,20 @@ To further explore Aspose.PDF's features, consider experimenting with document c
 
 ## FAQ Section
 
-1. **What is PDF/A-1b standard?**  
-   *PDF/A-1b is an ISO-standardized version of PDF specialized for digital preservation.*
+**What is PDF/A-1b standard?**  
+*PDF/A-1b is an ISO-standardized version of PDF specialized for digital preservation.*
 
-2. **Can I validate other PDF standards using Aspose.PDF?**  
-   *Yes, you can validate against various formats such as PDF/A-1a and others by adjusting the parameters in the `validate` method.*
+**Can I validate other PDF standards using Aspose.PDF?**  
+*Yes, you can validate against various formats such as PDF/A-1a and others by adjusting the parameters in the `validate` method.*
 
-3. **How do I troubleshoot validation errors?**  
-   *Review the XML output file for detailed error messages and address each issue accordingly.*
+**How do I troubleshoot validation errors?**  
+*Review the XML output file for detailed error messages and address each issue accordingly.*
 
-4. **Is Aspose.PDF free to use for production environments?**  
-   *A trial version is available, but a purchased license is required for production use.*
+**Is Aspose.PDF free to use for production environments?**  
+*A trial version is available, but a purchased license is required for production use.*
 
-5. **Can I integrate PDF validation with other Java applications?**  
-   *Yes, you can seamlessly integrate this functionality into existing Java projects using Aspose.PDF's API.*
+**Can I integrate PDF validation with other Java applications?**  
+*Yes, you can seamlessly integrate this functionality into existing Java projects using Aspose.PDF's API.*
 
 ## Resources
 

@@ -150,16 +150,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nhúng phông
 Sẵn sàng thử chưa? Hãy áp dụng các bước này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Nhúng phông chữ là gì và tại sao nó lại quan trọng đối với PDF?**
-   - Việc nhúng phông chữ đảm bảo văn bản xuất hiện nhất quán trên nhiều thiết bị khác nhau bằng cách đưa dữ liệu phông chữ vào trong tệp PDF.
-2. **Tôi có thể chỉ nhúng một số phông chữ cụ thể thay vì nhúng tất cả không?**
-   - Có, bạn có thể chọn lọc phông chữ để nhúng dựa trên nhu cầu của mình.
-3. **Aspose.PDF xử lý việc cấp phép nhúng phông chữ như thế nào?**
-   - Aspose cung cấp nhiều tùy chọn cấp phép khác nhau, bao gồm bản dùng thử miễn phí và giấy phép tạm thời cho mục đích đánh giá.
-4. **Một số vấn đề thường gặp khi nhúng phông chữ là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn phông chữ không đúng hoặc định dạng phông chữ không được hỗ trợ. Đảm bảo đường dẫn PDF và tệp phông chữ của bạn có thể truy cập và được Aspose.PDF hỗ trợ.
-5. **Tôi có thể tự động hóa quá trình nhúng phông chữ vào nhiều tài liệu không?**
-   - Có, bạn có thể lập trình quy trình này bằng API của Aspose.PDF để xử lý hàng loạt một cách hiệu quả.
+
+**Nhúng phông chữ là gì và tại sao nó lại quan trọng đối với PDF?**  
+Việc nhúng phông chữ đảm bảo văn bản xuất hiện nhất quán trên nhiều thiết bị khác nhau bằng cách đưa dữ liệu phông chữ vào trong tệp PDF.
+
+**Tôi có thể chỉ nhúng một số phông chữ cụ thể thay vì nhúng tất cả không?**  
+Có, bạn có thể chọn lọc phông chữ để nhúng dựa trên nhu cầu của mình.
+
+**Aspose.PDF xử lý việc cấp phép nhúng phông chữ như thế nào?**  
+Aspose cung cấp nhiều tùy chọn cấp phép khác nhau, bao gồm bản dùng thử miễn phí và giấy phép tạm thời cho mục đích đánh giá.
+
+**Một số vấn đề thường gặp khi nhúng phông chữ là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn phông chữ không đúng hoặc định dạng phông chữ không được hỗ trợ. Đảm bảo đường dẫn PDF và tệp phông chữ của bạn có thể truy cập và được Aspose.PDF hỗ trợ.
+
+**Tôi có thể tự động hóa quá trình nhúng phông chữ vào nhiều tài liệu không?**  
+Có, bạn có thể lập trình quy trình này bằng API của Aspose.PDF để xử lý hàng loạt một cách hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

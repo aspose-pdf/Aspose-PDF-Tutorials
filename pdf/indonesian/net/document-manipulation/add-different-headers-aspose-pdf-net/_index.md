@@ -141,16 +141,21 @@ Anda kini telah mempelajari cara menambahkan tajuk yang berbeda dalam PDF menggu
 - Jelajahi kemungkinan integrasi dengan sistem lain untuk pemrosesan PDF otomatis.
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF digunakan?**
-   - Aspose.PDF memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi dokumen PDF secara terprogram.
-2. **Bagaimana cara menginstal Aspose.PDF?**
-   - Gunakan NuGet Package Manager atau alat baris perintah seperti .NET CLI seperti yang dijelaskan di atas.
-3. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
-4. **Apa manfaat utama penggunaan stempel teks dalam PDF?**
-   - Mereka memungkinkan penyesuaian dan pencitraan merek yang konsisten di berbagai halaman atau bagian dalam dokumen.
-5. **Bagaimana cara menangani kesalahan selama pemrosesan PDF dengan Aspose.PDF?**
-   - Gunakan teknik penanganan pengecualian untuk menangkap dan mengatasi masalah apa pun yang muncul selama eksekusi.
+
+**Untuk apa Aspose.PDF digunakan?**  
+Aspose.PDF memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi dokumen PDF secara terprogram.
+
+**Bagaimana cara menginstal Aspose.PDF?**  
+Gunakan NuGet Package Manager atau alat baris perintah seperti .NET CLI seperti yang dijelaskan di atas.
+
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
+
+**Apa manfaat utama penggunaan stempel teks dalam PDF?**  
+Mereka memungkinkan penyesuaian dan pencitraan merek yang konsisten di berbagai halaman atau bagian dalam dokumen.
+
+**Bagaimana cara menangani kesalahan selama pemrosesan PDF dengan Aspose.PDF?**  
+Gunakan teknik penanganan pengecualian untuk menangkap dan mengatasi masalah apa pun yang muncul selama eksekusi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

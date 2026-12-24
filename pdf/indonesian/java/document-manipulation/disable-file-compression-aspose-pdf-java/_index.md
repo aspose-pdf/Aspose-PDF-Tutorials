@@ -113,16 +113,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menonaktifkan kompresi
 Jelajahi lebih banyak fitur Aspose.PDF dengan bereksperimen dengan konfigurasi yang berbeda atau mengintegrasikannya ke dalam proyek yang lebih besar.
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan metode ini untuk mengompres sumber daya lagi?**
-   - Ya, aktifkan kompresi dengan mengembalikan properti pengkodean ke nilai default-nya.
-2. **Apakah ada batasan ukuran file yang tertanam?**
-   - Kelola ukuran file PDF dengan hati-hati; ukuran besar dapat memengaruhi kinerja.
-3. **Bagaimana jika saya menemui IOException?**
-   - Pastikan semua jalur sudah benar dan tangani pengecualian dengan baik dalam kode Anda.
-4. **Apakah saya memerlukan lisensi untuk setiap fitur?**
-   - Beberapa fitur mungkin memerlukan lisensi; lihat dokumentasi Aspose untuk spesifikasinya.
-5. **Bisakah saya menggunakan metode ini dengan berkas nonteks?**
-   - Ya, semua jenis berkas dapat disematkan tanpa kompresi menggunakan pendekatan yang sama.
+
+**Bisakah saya menggunakan metode ini untuk mengompres sumber daya lagi?**  
+Ya, aktifkan kompresi dengan mengembalikan properti pengkodean ke nilai default-nya.
+
+**Apakah ada batasan ukuran file yang tertanam?**  
+Kelola ukuran file PDF dengan hati-hati; ukuran besar dapat memengaruhi kinerja.
+
+**Bagaimana jika saya menemui IOException?**  
+Pastikan semua jalur sudah benar dan tangani pengecualian dengan baik dalam kode Anda.
+
+**Apakah saya memerlukan lisensi untuk setiap fitur?**  
+Beberapa fitur mungkin memerlukan lisensi; lihat dokumentasi Aspose untuk spesifikasinya.
+
+**Bisakah saya menggunakan metode ini dengan berkas nonteks?**  
+Ya, semua jenis berkas dapat disematkan tanpa kompresi menggunakan pendekatan yang sama.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi API Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

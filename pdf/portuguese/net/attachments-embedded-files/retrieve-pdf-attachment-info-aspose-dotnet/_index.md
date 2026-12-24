@@ -130,20 +130,21 @@ Ao seguir este tutorial, você aprendeu a aproveitar o poder do Aspose.PDF para 
 Experimente implementar a solução em seu próximo projeto para ver em primeira mão o quão poderoso o Aspose.PDF pode ser!
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal de recuperar informações de anexo de um PDF?**
-   - Ele é usado para gerenciamento de documentos, auditoria de dados e verificação de conteúdo.
 
-2. **Posso recuperar vários anexos de uma só vez usando o Aspose.PDF?**
-   - Sim, você pode iterar por meio de `document.EmbeddedFiles` para acessar todos os arquivos incorporados.
+**Qual é o uso principal de recuperar informações de anexo de um PDF?**  
+Ele é usado para gerenciamento de documentos, auditoria de dados e verificação de conteúdo.
 
-3. **Preciso de uma licença especial para usar o Aspose.PDF para fins comerciais?**
-   - Uma licença comercial é necessária para uso em produção; licenças de teste estão disponíveis para testes.
+**Posso recuperar vários anexos de uma só vez usando o Aspose.PDF?**  
+Sim, você pode iterar por meio de `document.EmbeddedFiles` para acessar todos os arquivos incorporados.
 
-4. **O que devo fazer se as propriedades do anexo retornarem nulas?**
-   - Certifique-se de que o PDF realmente contém anexos e verifique sua lógica de indexação.
+**Preciso de uma licença especial para usar o Aspose.PDF para fins comerciais?**  
+Uma licença comercial é necessária para uso em produção; licenças de teste estão disponíveis para testes.
 
-5. **Como posso lidar com PDFs grandes de forma eficiente com o Aspose.PDF?**
-   - Otimize o desempenho por meio de tratamento eficiente de dados, estratégias de cache e gerenciamento cuidadoso de recursos.
+**O que devo fazer se as propriedades do anexo retornarem nulas?**  
+Certifique-se de que o PDF realmente contém anexos e verifique sua lógica de indexação.
+
+**Como posso lidar com PDFs grandes de forma eficiente com o Aspose.PDF?**  
+Otimize o desempenho por meio de tratamento eficiente de dados, estratégias de cache e gerenciamento cuidadoso de recursos.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

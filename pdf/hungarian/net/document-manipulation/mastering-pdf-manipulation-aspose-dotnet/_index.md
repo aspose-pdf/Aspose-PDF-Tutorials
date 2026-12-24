@@ -144,16 +144,20 @@ Most már elsajátítottad a PDF-ek betöltésének és kezelésének alapjait a
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Kövesd az „Aspose.PDF beállítása .NET-hez” című részben található telepítési utasításokat a kívánt csomagkezelő használatával.
-2. **Tudok több oldalt egyszerre manipulálni az Aspose.PDF-fel?**
-   - Igen, ismételje meg újra `doc.Pages` módosítások alkalmazására egyetlen dokumentumon belül több oldalon.
-3. **Mi az az XYZExplicitDestination?**
-   - Ez egy olyan célhely, amely lehetővé teszi a pontos navigációt a PDF-oldalon megadott koordináták és nagyítási szintek segítségével.
-4. **Vannak-e korlátozások az ingyenes próbaverziónak?**
-   - Az ingyenes próbaverzióhoz tartozhatnak használati korlátozások, például vízjelek vagy időkorlátos hozzáférés a funkciókhoz.
-5. **Hogyan kezeljem a hibákat PDF fájlok kezelésekor?**
-   - Implementálj try-catch blokkokat a kódod köré, és az Aspose.PDF dokumentációjában találsz információkat a konkrét kivételek kezeléséről.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Kövesd az „Aspose.PDF beállítása .NET-hez” című részben található telepítési utasításokat a kívánt csomagkezelő használatával.
+
+**Tudok több oldalt egyszerre manipulálni az Aspose.PDF-fel?**  
+Igen, ismételje meg újra `doc.Pages` módosítások alkalmazására egyetlen dokumentumon belül több oldalon.
+
+**Mi az az XYZExplicitDestination?**  
+Ez egy olyan célhely, amely lehetővé teszi a pontos navigációt a PDF-oldalon megadott koordináták és nagyítási szintek segítségével.
+
+**Vannak-e korlátozások az ingyenes próbaverziónak?**  
+Az ingyenes próbaverzióhoz tartozhatnak használati korlátozások, például vízjelek vagy időkorlátos hozzáférés a funkciókhoz.
+
+**Hogyan kezeljem a hibákat PDF fájlok kezelésekor?**  
+Implementálj try-catch blokkokat a kódod köré, és az Aspose.PDF dokumentációjában találsz információkat a konkrét kivételek kezeléséről.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

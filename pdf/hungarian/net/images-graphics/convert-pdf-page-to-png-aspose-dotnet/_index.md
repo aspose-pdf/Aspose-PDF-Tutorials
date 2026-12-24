@@ -143,16 +143,20 @@ Készen áll a kezdésre? Implementálja ezt a megoldást az alkalmazásába mé
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy PDF fájlokat konvertálás közben?**
-   - Az oldalak egyenkénti feldolgozása és a memóriahasználat optimalizálása az objektumok azonnali eltávolításával.
-2. **Konvertálhatok egyszerre több PDF fájlt az Aspose.PDF segítségével?**
-   - Igen, a fájlgyűjteményeken keresztül haladva kötegelt feldolgozást végezhet a konverziók között.
-3. **Mi van, ha a kimeneti PNG képek túl nagyok?**
-   - Csökkentse a DPI-beállításokat, vagy tömörítse a képfájlokat a konvertálás után a kisebb méret érdekében.
-4. **Lehetséges az oldalak dinamikus kiválasztása fix index helyett?**
-   - Teljesen, végig `document.Pages` és feltételeket alkalmazzon adott oldalak kiválasztására.
-5. **Hogyan oldhatom meg a fájlhozzáférési hibákat?**
-   - Ellenőrizd a fájlengedélyeket, és győződj meg arról, hogy az elérési utak helyesen vannak megadva a kódban.
+**Hogyan kezeljem a nagy PDF fájlokat konvertálás közben?**  
+Az oldalak egyenkénti feldolgozása és a memóriahasználat optimalizálása az objektumok azonnali eltávolításával.
+
+**Konvertálhatok egyszerre több PDF fájlt az Aspose.PDF segítségével?**  
+Igen, a fájlgyűjteményeken keresztül haladva kötegelt feldolgozást végezhet a konverziók között.
+
+**Mi van, ha a kimeneti PNG képek túl nagyok?**  
+Csökkentse a DPI-beállításokat, vagy tömörítse a képfájlokat a konvertálás után a kisebb méret érdekében.
+
+**Lehetséges az oldalak dinamikus kiválasztása fix index helyett?**  
+Teljesen, végig `document.Pages` és feltételeket alkalmazzon adott oldalak kiválasztására.
+
+**Hogyan oldhatom meg a fájlhozzáférési hibákat?**  
+Ellenőrizd a fájlengedélyeket, és győződj meg arról, hogy az elérési utak helyesen vannak megadva a kódban.
 
 ## Erőforrás
 

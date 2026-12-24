@@ -138,16 +138,21 @@ Créer et styliser des PDF avec Aspose.PDF pour Java est un moyen puissant d'aut
 N'hésitez pas à mettre en œuvre ces techniques dans vos projets !
 
 ## Section FAQ
-1. **Quelle est la différence entre une licence temporaire et une licence achetée ?**
-   - Une licence temporaire fournit toutes les fonctionnalités sans restrictions pour l'évaluation, tandis qu'une licence achetée permet une utilisation en production.
-2. **Puis-je ajouter des images à mon PDF en utilisant Aspose.PDF pour Java ?**
-   - Oui, Aspose.PDF prend en charge l'ajout d'images via son `Image` classe.
-3. **Comment gérer efficacement des documents volumineux avec Aspose.PDF ?**
-   - Optimisez l'utilisation de la mémoire en chargeant uniquement les parties nécessaires et en tirant parti de pratiques efficaces de gestion des données.
-4. **Est-il possible de fusionner plusieurs PDF en un seul à l'aide d'Aspose.PDF ?**
-   - Absolument, vous pouvez utiliser le `PdfFileEditor` classe pour fusionner des documents.
-5. **Puis-je personnaliser les styles de texte dans mon document PDF ?**
-   - Oui, appliquez diverses options de style de texte via le `TextFragment` et `TextState` cours.
+
+**Quelle est la différence entre une licence temporaire et une licence achetée ?**  
+Une licence temporaire fournit toutes les fonctionnalités sans restrictions pour l'évaluation, tandis qu'une licence achetée permet une utilisation en production.
+
+**Puis-je ajouter des images à mon PDF en utilisant Aspose.PDF pour Java ?**  
+Oui, Aspose.PDF prend en charge l'ajout d'images via son `Image` classe.
+
+**Comment gérer efficacement des documents volumineux avec Aspose.PDF ?**  
+Optimisez l'utilisation de la mémoire en chargeant uniquement les parties nécessaires et en tirant parti de pratiques efficaces de gestion des données.
+
+**Est-il possible de fusionner plusieurs PDF en un seul à l'aide d'Aspose.PDF ?**  
+Absolument, vous pouvez utiliser le `PdfFileEditor` classe pour fusionner des documents.
+
+**Puis-je personnaliser les styles de texte dans mon document PDF ?**  
+Oui, appliquez diverses options de style de texte via le `TextFragment` et `TextState` cours.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

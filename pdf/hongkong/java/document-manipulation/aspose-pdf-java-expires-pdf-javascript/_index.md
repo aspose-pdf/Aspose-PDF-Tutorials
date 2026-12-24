@@ -108,16 +108,22 @@ doc.save(outputDir + "/JavaScript-Added.pdf");
 在本教學中，我們探討如何使用 Aspose.PDF for Java 為 PDF 新增到期日。此功能對於管理各種專業環境中的文件有效性至關重要。 
 為了進一步提高您的技能，請考慮探索其他 Aspose.PDF 功能，例如數位簽章或表單填寫功能。我們鼓勵您嘗試這些功能並將其整合到您的專案中。
 ## 常見問題部分
-1. **在 PDF 上設定到期日的目的是什麼？**
-   - 控製文件有效性並確保其僅在特定時間範圍內使用。
-2. **我可以免費使用 Aspose.PDF 嗎？**
-   - 是的，您可以先免費試用，探索其功能。
-3. **如何處理 PDF 中的 JavaScript 錯誤？**
-   - 在嵌入 PDF 之前，請先驗證腳本語法並進行徹底測試。
-4. **可以為多個文件設定不同的到期日嗎？**
-   - 絕對地。根據需要自訂每個文件的 JavaScript 邏輯。
-5. **如果我的組織需要長期許可證怎麼辦？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 探索適合業務需求的授權選項。
+
+**在 PDF 上設定到期日的目的是什麼？**  
+控製文件有效性並確保其僅在特定時間範圍內使用。
+
+**我可以免費使用 Aspose.PDF 嗎？**  
+是的，您可以先免費試用，探索其功能。
+
+**如何處理 PDF 中的 JavaScript 錯誤？**  
+在嵌入 PDF 之前，請先驗證腳本語法並進行徹底測試。
+
+**可以為多個文件設定不同的到期日嗎？**  
+絕對地。根據需要自訂每個文件的 JavaScript 邏輯。
+
+**如果我的組織需要長期許可證怎麼辦？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 探索適合業務需求的授權選項。
+
 ## 資源
 - **文件**：深入了解 Aspose.PDF 功能 [Aspose 文檔](https://reference。aspose.com/pdf/java/).
 - **下載**：從以下位置取得 Aspose.PDF 的最新版本 [這裡](https://releases。aspose.com/pdf/java/).

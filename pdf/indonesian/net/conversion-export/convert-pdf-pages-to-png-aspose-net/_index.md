@@ -139,20 +139,20 @@ Siap untuk mencobanya? Terapkan solusi ini hari ini dan lihat bagaimana solusi i
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.PDF for .NET digunakan?** 
-   Ini adalah pustaka untuk membuat, memproses, dan mengonversi berkas PDF dalam aplikasi .NET.
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah pustaka untuk membuat, memproses, dan mengonversi berkas PDF dalam aplikasi .NET.
 
-2. **Bagaimana cara menginstal Aspose.PDF?**
-   Gunakan NuGet Package Manager atau .NET CLI untuk menambahkannya sebagai dependensi.
+**Bagaimana cara menginstal Aspose.PDF?**  
+Gunakan NuGet Package Manager atau .NET CLI untuk menambahkannya sebagai dependensi.
 
-3. **Bisakah saya mengonversi semua halaman PDF sekaligus?**
-   Ya, ulangi setiap halaman menggunakan `pdfDocument.Pages.Count`.
+**Bisakah saya mengonversi semua halaman PDF sekaligus?**  
+Ya, ulangi setiap halaman menggunakan `pdfDocument.Pages.Count`.
 
-4. **Apa keuntungan mengonversi PDF ke PNG?**
-   Ini meningkatkan aksesibilitas dan kompatibilitas di berbagai platform.
+**Apa keuntungan mengonversi PDF ke PNG?**  
+Ini meningkatkan aksesibilitas dan kompatibilitas di berbagai platform.
 
-5. **Apakah Aspose.PDF cocok untuk aplikasi berskala besar?**
-   Tentu saja, tetapi pertimbangkan optimasi kinerja seperti pemrosesan batch.
+**Apakah Aspose.PDF cocok untuk aplikasi berskala besar?**  
+Tentu saja, tetapi pertimbangkan optimasi kinerja seperti pemrosesan batch.
 
 ## Sumber daya
 

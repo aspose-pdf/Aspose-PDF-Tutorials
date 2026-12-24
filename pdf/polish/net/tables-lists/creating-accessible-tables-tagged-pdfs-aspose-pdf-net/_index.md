@@ -199,20 +199,20 @@ Teraz wiesz, jak tworzyć tabele ze stylami w oznaczonych plikach PDF przy użyc
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Jest to kompleksowa biblioteka umożliwiająca manipulowanie dokumentami PDF na różne sposoby, w tym ich tworzenie, edycję i konwersję.
+**Czym jest Aspose.PDF dla .NET?**  
+Jest to kompleksowa biblioteka umożliwiająca manipulowanie dokumentami PDF na różne sposoby, w tym ich tworzenie, edycję i konwersję.
 
-2. **Jak mogę zapewnić dostępność moich tabel?**
-   - Użyj tekstu alternatywnego dla nagłówków tabeli i komórek oraz zachowaj logiczną strukturę dokumentu.
+**Jak mogę zapewnić dostępność moich tabel?**  
+Użyj tekstu alternatywnego dla nagłówków tabeli i komórek oraz zachowaj logiczną strukturę dokumentu.
 
-3. **Czy Aspose.PDF sprawnie obsługuje duże dokumenty?**
-   - Tak, stosując odpowiednie techniki zarządzania pamięcią w .NET, można efektywnie zarządzać dużymi dokumentami.
+**Czy Aspose.PDF sprawnie obsługuje duże dokumenty?**  
+Tak, stosując odpowiednie techniki zarządzania pamięcią w .NET, można efektywnie zarządzać dużymi dokumentami.
 
-4. **Na czym polega zgodność ze standardem PDF/UA?**
-   - Chodzi o zgodność ze standardami powszechnej dostępności plików PDF, co gwarantuje, że dokumenty będą dostępne dla wszystkich użytkowników.
+**Na czym polega zgodność ze standardem PDF/UA?**  
+Chodzi o zgodność ze standardami powszechnej dostępności plików PDF, co gwarantuje, że dokumenty będą dostępne dla wszystkich użytkowników.
 
-5. **Czy istnieją jakieś ograniczenia przy korzystaniu z Aspose.PDF za darmo?**
-   - Wersja próbna może mieć pewne ograniczenia dotyczące rozmiaru dokumentu i funkcji w porównaniu z wersją licencjonowaną.
+**Czy istnieją jakieś ograniczenia przy korzystaniu z Aspose.PDF za darmo?**  
+Wersja próbna może mieć pewne ograniczenia dotyczące rozmiaru dokumentu i funkcji w porównaniu z wersją licencjonowaną.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://docs.aspose.com/pdf/net/)

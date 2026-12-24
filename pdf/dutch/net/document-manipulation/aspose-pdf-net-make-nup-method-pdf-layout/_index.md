@@ -127,16 +127,21 @@ In deze tutorial hebben we behandeld hoe je Aspose.PDF's kunt instellen en gebru
 Maak gebruik van deze kennis en begin vandaag nog met het transformeren van uw PDF-workflows!
 
 ## FAQ-sectie
-1. **Wat is een N-up-pagina-indeling?**
-   - Met N-up-pagina-indeling worden meerdere pagina's van een document gecombineerd tot één pagina door rijen en kolommen te specificeren en zo het ruimtegebruik te optimaliseren.
-2. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Gebruik geheugenefficiënte methoden, zoals batchverwerking, en zorg ervoor dat objecten op de juiste manier worden afgevoerd.
-3. **Kan MakeNUp de paginagrootte automatisch aanpassen?**
-   - Ja, u kunt extra parameters instellen om de paginagrootte van de uitvoer aan te passen op basis van de standaardinstellingen.
-4. **Wat is een gratis proefversie van Aspose.PDF?**
-   - Voor evaluatiedoeleinden kunt u een tijdelijke vergunning verkrijgen bij [Aspose's downloadsectie](https://releases.aspose.com/pdf/net/).
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Het Aspose-communityforum biedt uitgebreide bronnen en ondersteuningsopties op hun [ondersteuningspagina](https://forum.aspose.com/c/pdf/10).
+
+**Wat is een N-up-pagina-indeling?**  
+Met N-up-pagina-indeling worden meerdere pagina's van een document gecombineerd tot één pagina door rijen en kolommen te specificeren en zo het ruimtegebruik te optimaliseren.
+
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Gebruik geheugenefficiënte methoden, zoals batchverwerking, en zorg ervoor dat objecten op de juiste manier worden afgevoerd.
+
+**Kan MakeNUp de paginagrootte automatisch aanpassen?**  
+Ja, u kunt extra parameters instellen om de paginagrootte van de uitvoer aan te passen op basis van de standaardinstellingen.
+
+**Wat is een gratis proefversie van Aspose.PDF?**  
+Voor evaluatiedoeleinden kunt u een tijdelijke vergunning verkrijgen bij [Aspose's downloadsectie](https://releases.aspose.com/pdf/net/).
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Het Aspose-communityforum biedt uitgebreide bronnen en ondersteuningsopties op hun [ondersteuningspagina](https://forum.aspose.com/c/pdf/10).
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde handleidingen en API-referenties op de [Aspose.PDF documentatiepagina](https://reference.aspose.com/pdf/net/).

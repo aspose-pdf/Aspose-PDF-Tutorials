@@ -145,16 +145,21 @@ Sie beherrschen das seitenweise Extrahieren von Text aus PDFs mit Aspose.PDF fü
 Bereit für den nächsten Schritt? Setzen Sie diese Techniken in Ihrem nächsten Projekt ein und erleben Sie den Unterschied!
 
 ## FAQ-Bereich
-1. **Kann ich mit Aspose.PDF Text aus passwortgeschützten PDFs extrahieren?**
-   - Ja, Aspose.PDF unterstützt das Öffnen geschützter Dateien durch Angabe des Kennworts während der Initialisierung.
-2. **Was soll ich tun, wenn eine Seite beim Extrahieren keinen Text zurückgibt?**
-   - Überprüfen Sie, ob die Seite echten Text und nicht nur Bilder oder gescannte Inhalte enthält.
-3. **Wie kann ich die Leistung bei der Verarbeitung großer PDFs optimieren?**
-   - Erwägen Sie, das Dokument in kleinere Teile aufzuteilen, die Speichernutzung zu optimieren und gegebenenfalls asynchrone Methoden zu verwenden.
-4. **Ist Aspose.PDF .NET für Datenextraktionsaufgaben mit großem Volumen geeignet?**
-   - Absolut! Es ist für die effiziente und skalierbare Abwicklung umfangreicher Vorgänge konzipiert.
-5. **Wo finde ich bei Bedarf zusätzliche Ressourcen oder Unterstützung?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) und die [Support-Forum](https://forum.aspose.com/c/pdf/10) für Beratung und Unterstützung durch die Gemeinschaft.
+
+**Kann ich mit Aspose.PDF Text aus passwortgeschützten PDFs extrahieren?**  
+Ja, Aspose.PDF unterstützt das Öffnen geschützter Dateien durch Angabe des Kennworts während der Initialisierung.
+
+**Was soll ich tun, wenn eine Seite beim Extrahieren keinen Text zurückgibt?**  
+Überprüfen Sie, ob die Seite echten Text und nicht nur Bilder oder gescannte Inhalte enthält.
+
+**Wie kann ich die Leistung bei der Verarbeitung großer PDFs optimieren?**  
+Erwägen Sie, das Dokument in kleinere Teile aufzuteilen, die Speichernutzung zu optimieren und gegebenenfalls asynchrone Methoden zu verwenden.
+
+**Ist Aspose.PDF .NET für Datenextraktionsaufgaben mit großem Volumen geeignet?**  
+Absolut! Es ist für die effiziente und skalierbare Abwicklung umfangreicher Vorgänge konzipiert.
+
+**Wo finde ich bei Bedarf zusätzliche Ressourcen oder Unterstützung?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) und die [Support-Forum](https://forum.aspose.com/c/pdf/10) für Beratung und Unterstützung durch die Gemeinschaft.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/net/)

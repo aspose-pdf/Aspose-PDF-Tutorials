@@ -163,16 +163,21 @@ Seguindo este guia, você aprendeu a exportar dados de planilhas do Excel para u
 - Experimente integrar essa funcionalidade em aplicativos ou fluxos de trabalho maiores.
 
 ## Seção de perguntas frequentes
-1. **Posso personalizar as bordas e cores das células?**
-   - Sim, você pode usar `BorderInfo` para definir propriedades de borda e usar configurações de cor para cada célula.
-2. **E se meu arquivo do Excel tiver várias planilhas?**
-   - Você precisa especificar qual planilha exportar alterando o índice em `workbook.Worksheets`.
-3. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Considere processar dados em lotes e usar métodos assíncronos para lidar com arquivos grandes.
-4. **Este método pode ser integrado com aplicações web?**
-   - Sim, o Aspose.PDF pode ser usado em aplicativos de desktop e web, incluindo projetos ASP.NET.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.PDF?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/pdf/net/) para guias e exemplos abrangentes.
+
+**Posso personalizar as bordas e cores das células?**  
+Sim, você pode usar `BorderInfo` para definir propriedades de borda e usar configurações de cor para cada célula.
+
+**E se meu arquivo do Excel tiver várias planilhas?**  
+Você precisa especificar qual planilha exportar alterando o índice em `workbook.Worksheets`.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Considere processar dados em lotes e usar métodos assíncronos para lidar com arquivos grandes.
+
+**Este método pode ser integrado com aplicações web?**  
+Sim, o Aspose.PDF pode ser usado em aplicativos de desktop e web, incluindo projetos ASP.NET.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.PDF?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/pdf/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

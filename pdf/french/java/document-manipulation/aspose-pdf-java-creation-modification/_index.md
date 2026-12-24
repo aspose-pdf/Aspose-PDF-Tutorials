@@ -162,16 +162,21 @@ En exploitant Aspose.PDF pour Java, vous pouvez facilement créer et modifier de
 Prêt à plonger plus profondément ? Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/java/) pour des fonctionnalités plus avancées et commencez à transformer vos capacités de gestion PDF dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment gérer efficacement des documents volumineux ?** 
-   Décomposez les tâches en opérations plus petites et gérables et traitez-les en morceaux.
-2. **Puis-je personnaliser les mises en page des pages ?**
-   Oui, Aspose.PDF fournit de nombreuses options de personnalisation de la mise en page.
-3. **Que faire si mon PDF contient des informations sensibles ?**
-   Envisagez d’utiliser les fonctionnalités de cryptage fournies par Aspose.PDF pour sécuriser vos documents.
-4. **Existe-t-il un moyen d’automatiser les tâches répétitives avec Aspose.PDF ?**
-   Automatisez les flux de travail à l’aide de fonctionnalités de traitement par lots et de script.
-5. **Comment résoudre les problèmes de licence ?**
-   Assurez-vous d'avoir correctement défini la licence ; reportez-vous à [Guide des licences temporaires d'Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Comment gérer efficacement des documents volumineux ?**  
+Décomposez les tâches en opérations plus petites et gérables et traitez-les en morceaux.
+
+**Puis-je personnaliser les mises en page des pages ?**  
+Oui, Aspose.PDF fournit de nombreuses options de personnalisation de la mise en page.
+
+**Que faire si mon PDF contient des informations sensibles ?**  
+Envisagez d’utiliser les fonctionnalités de cryptage fournies par Aspose.PDF pour sécuriser vos documents.
+
+**Existe-t-il un moyen d’automatiser les tâches répétitives avec Aspose.PDF ?**  
+Automatisez les flux de travail à l’aide de fonctionnalités de traitement par lots et de script.
+
+**Comment résoudre les problèmes de licence ?**  
+Assurez-vous d'avoir correctement défini la licence ; reportez-vous à [Guide des licences temporaires d'Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Ressources
 - **Documentation**: Explorez-en plus sur [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

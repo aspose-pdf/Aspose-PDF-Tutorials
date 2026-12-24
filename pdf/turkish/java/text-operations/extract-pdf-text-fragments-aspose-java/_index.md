@@ -204,13 +204,17 @@ Bu kılavuzu takip ederek artık Aspose.PDF for Java kullanarak PDF'lerden metin
 
 ## SSS Bölümü
 
-1. **Java için Aspose.PDF nedir?**
-   - Aspose.PDF for Java, Java uygulamaları içerisinde PDF belgeleri oluşturmak, düzenlemek ve dönüştürmek için kapsamlı bir kütüphanedir.
-2. **Taranan PDF'lerden metin çıkarabilir miyim?**
-   - Evet, Aspose.PDF'in sunduğu OCR işlevini kullanarak taranmış belgeleri işleyerek metin içeriğini çıkarabilirsiniz.
-3. **PDF'lerimde döndürülmüş metni nasıl işleyebilirim?**
-   - The `TextFragmentState` sınıf, metin parçalarının döndürülmesi hakkında bilgi sağlar ve buna göre yönetmenizi ve ayarlama yapmanızı sağlar.
-4. **Java için Aspose.PDF kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut, ancak tüm işlevlerden yararlanmak için lisans satın almayı veya geçici bir lisans edinmeyi düşünebilirsiniz.
-5. **Aspose.PDF için ek kaynakları ve desteği nerede bulabilirim?**
-   - Resmi ziyaret edin [Aspose belgeleri](https://docs.aspose.com/pdf/java/) ve daha fazla bilgi ve yardım için topluluk forumlarını ziyaret edin.
+**Java için Aspose.PDF nedir?**  
+Aspose.PDF for Java, Java uygulamaları içerisinde PDF belgeleri oluşturmak, düzenlemek ve dönüştürmek için kapsamlı bir kütüphanedir.
+
+**Taranan PDF'lerden metin çıkarabilir miyim?**  
+Evet, Aspose.PDF'in sunduğu OCR işlevini kullanarak taranmış belgeleri işleyerek metin içeriğini çıkarabilirsiniz.
+
+**PDF'lerimde döndürülmüş metni nasıl işleyebilirim?**  
+The `TextFragmentState` sınıf, metin parçalarının döndürülmesi hakkında bilgi sağlar ve buna göre yönetmenizi ve ayarlama yapmanızı sağlar.
+
+**Java için Aspose.PDF kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut, ancak tüm işlevlerden yararlanmak için lisans satın almayı veya geçici bir lisans edinmeyi düşünebilirsiniz.
+
+**Aspose.PDF için ek kaynakları ve desteği nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose belgeleri](https://docs.aspose.com/pdf/java/) ve daha fazla bilgi ve yardım için topluluk forumlarını ziyaret edin.

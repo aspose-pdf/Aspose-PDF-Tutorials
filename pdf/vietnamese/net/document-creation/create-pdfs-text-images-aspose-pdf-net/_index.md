@@ -179,16 +179,20 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thêm nhiều hình ảnh vào một hộp nổi?**
-   - Bạn có thể thêm một số `Image` đối tượng cho bộ sưu tập đoạn văn của một `FloatingBox`.
-2. **Tôi có thể tùy chỉnh kiểu phông chữ trong đoạn văn bản không?**
-   - Có, sử dụng các phương pháp như `setFont()` Và `setFontStyle()` trên `TextState` sự vật.
-3. **Thực hành tốt nhất để tăng hiệu suất của Aspose.PDF .NET là gì?**
-   - Quản lý tài nguyên cẩn thận và cân nhắc xử lý không đồng bộ khi có thể.
-4. **Có thể tạo PDF hàng loạt bằng Aspose.PDF không?**
-   - Có, bạn có thể tự động hóa quá trình tạo bằng cách sử dụng vòng lặp hoặc quy trình hàng loạt.
-5. **Làm thế nào để khắc phục những sự cố thường gặp với Aspose.PDF?**
-   - Tham khảo [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) và tài liệu hướng dẫn.
+**Làm thế nào để thêm nhiều hình ảnh vào một hộp nổi?**  
+Bạn có thể thêm một số `Image` đối tượng cho bộ sưu tập đoạn văn của một `FloatingBox`.
+
+**Tôi có thể tùy chỉnh kiểu phông chữ trong đoạn văn bản không?**  
+Có, sử dụng các phương pháp như `setFont()` Và `setFontStyle()` trên `TextState` sự vật.
+
+**Thực hành tốt nhất để tăng hiệu suất của Aspose.PDF .NET là gì?**  
+Quản lý tài nguyên cẩn thận và cân nhắc xử lý không đồng bộ khi có thể.
+
+**Có thể tạo PDF hàng loạt bằng Aspose.PDF không?**  
+Có, bạn có thể tự động hóa quá trình tạo bằng cách sử dụng vòng lặp hoặc quy trình hàng loạt.
+
+**Làm thế nào để khắc phục những sự cố thường gặp với Aspose.PDF?**  
+Tham khảo [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) và tài liệu hướng dẫn.
 
 ## Khuyến nghị từ khóa
 - "Tạo PDF .NET"

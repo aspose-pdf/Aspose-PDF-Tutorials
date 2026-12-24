@@ -136,16 +136,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách lấy và tha
 **Các bước tiếp theo**:Thử nghiệm các loại chú thích khác nhau hoặc khám phá các tính năng khác của Aspose.PDF, chẳng hạn như chuyển đổi PDF sang các định dạng khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF là gì?**
-   - Aspose.PDF for Java là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng Java mà không cần đến Adobe Acrobat.
-2. **Tôi có thể lấy chú thích từ mọi loại PDF không?**
-   - Có, miễn là tệp PDF có chứa chú thích được Aspose.PDF hỗ trợ, bạn có thể lấy chúng theo chương trình.
-3. **Tôi phải xử lý các loại chú thích khác nhau như thế nào?**
-   - Sử dụng các lớp cụ thể như `TextAnnotation` để chú thích liên quan đến văn bản hoặc khám phá các loại chú thích khác có trong thư viện.
-4. **Có giới hạn số lượng chú thích tôi có thể xử lý không?**
-   - Hạn chế chính là dung lượng bộ nhớ của hệ thống, đặc biệt là khi xử lý các tệp PDF có dung lượng rất lớn.
-5. **Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**
-   - Có, nhưng bạn sẽ gặp phải một số hạn chế như thêm hình mờ vào tệp đầu ra và hạn chế về số trang được xử lý.
+
+**Aspose.PDF là gì?**  
+Aspose.PDF for Java là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng Java mà không cần đến Adobe Acrobat.
+
+**Tôi có thể lấy chú thích từ mọi loại PDF không?**  
+Có, miễn là tệp PDF có chứa chú thích được Aspose.PDF hỗ trợ, bạn có thể lấy chúng theo chương trình.
+
+**Tôi phải xử lý các loại chú thích khác nhau như thế nào?**  
+Sử dụng các lớp cụ thể như `TextAnnotation` để chú thích liên quan đến văn bản hoặc khám phá các loại chú thích khác có trong thư viện.
+
+**Có giới hạn số lượng chú thích tôi có thể xử lý không?**  
+Hạn chế chính là dung lượng bộ nhớ của hệ thống, đặc biệt là khi xử lý các tệp PDF có dung lượng rất lớn.
+
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**  
+Có, nhưng bạn sẽ gặp phải một số hạn chế như thêm hình mờ vào tệp đầu ra và hạn chế về số trang được xử lý.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

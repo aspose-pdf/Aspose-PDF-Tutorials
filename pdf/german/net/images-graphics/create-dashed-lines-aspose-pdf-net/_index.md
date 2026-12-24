@@ -139,20 +139,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET gestriche
 - Erwägen Sie für breitere Anwendungsfälle die Integration der PDF-Generierung in Web- oder Desktopanwendungen.
 
 ## FAQ-Bereich
-1. **Wie ändere ich die Farbe einer gestrichelten Linie?**
-   - Legen Sie die `GraphInfo.Color` Eigentum an einem gültigen `Aspose.Pdf.Color`.
 
-2. **Kann ich gestrichelte Linien mit komplexeren Mustern erstellen?**
-   - Ja, passen Sie die `DashArray` Array zum Definieren benutzerdefinierter Muster.
+**Wie ändere ich die Farbe einer gestrichelten Linie?**  
+Legen Sie die `GraphInfo.Color` Eigentum an einem gültigen `Aspose.Pdf.Color`.
 
-3. **Was passiert, wenn mein Dokument nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Ihr Dateipfad korrekt und beschreibbar ist, und prüfen Sie beim Speichern, ob Ausnahmen auftreten.
+**Kann ich gestrichelte Linien mit komplexeren Mustern erstellen?**  
+Ja, passen Sie die `DashArray` Array zum Definieren benutzerdefinierter Muster.
 
-4. **Ist Aspose.PDF für die PDF-Erstellung großer Mengen geeignet?**
-   - Absolut! Es ist auf Leistung und Skalierbarkeit in Unternehmensanwendungen ausgelegt.
+**Was passiert, wenn mein Dokument nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Ihr Dateipfad korrekt und beschreibbar ist, und prüfen Sie beim Speichern, ob Ausnahmen auftreten.
 
-5. **Wie gehe ich während der Entwicklung mit Lizenzproblemen um?**
-   - Verwenden Sie eine temporäre Lizenz, um die Funktionen ohne Einschränkungen vollständig zu testen.
+**Ist Aspose.PDF für die PDF-Erstellung großer Mengen geeignet?**  
+Absolut! Es ist auf Leistung und Skalierbarkeit in Unternehmensanwendungen ausgelegt.
+
+**Wie gehe ich während der Entwicklung mit Lizenzproblemen um?**  
+Verwenden Sie eine temporäre Lizenz, um die Funktionen ohne Einschränkungen vollständig zu testen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF für .NET-Dokumentation](https://reference.aspose.com/pdf/net/)

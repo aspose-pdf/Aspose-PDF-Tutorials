@@ -149,20 +149,20 @@ PDF 양식 필드 값을 검색하는 것이 특히 유용한 실제 사용 사�
 
 ## FAQ 섹션
 
-1. **Linux에 Aspose.PDF를 어떻게 설치하나요?**
-   크로스 플랫폼인 .NET Core를 사용하여 Aspose.PDF가 포함된 애플리케이션을 실행할 수 있습니다.
+**Linux에 Aspose.PDF를 어떻게 설치하나요?**  
+크로스 플랫폼인 .NET Core를 사용하여 Aspose.PDF가 포함된 애플리케이션을 실행할 수 있습니다.
 
-2. **모든 양식 필드에서 값을 한 번에 검색할 수 있나요?**
-   예, 다음을 사용하여 필드를 반복합니다. `pdfForm.FieldNames` 각 분야에 유사한 기술을 적용합니다.
+**모든 양식 필드에서 값을 한 번에 검색할 수 있나요?**  
+예, 다음을 사용하여 필드를 반복합니다. `pdfForm.FieldNames` 각 분야에 유사한 기술을 적용합니다.
 
-3. **PDF 양식에 중첩된 구조나 복잡한 구조가 있는 경우는 어떻게 되나요?**
-   Aspose.PDF가 제공하는 고급 쿼리 방법을 사용하면 이러한 복잡한 문제를 해결할 수 있습니다.
+**PDF 양식에 중첩된 구조나 복잡한 구조가 있는 경우는 어떻게 되나요?**  
+Aspose.PDF가 제공하는 고급 쿼리 방법을 사용하면 이러한 복잡한 문제를 해결할 수 있습니다.
 
-4. **암호화된 PDF를 어떻게 처리하나요?**
-   먼저 다음을 사용하여 문서를 해독해야 합니다. `pdfForm.Decrypt("password")`.
+**암호화된 PDF를 어떻게 처리하나요?**  
+먼저 다음을 사용하여 문서를 해독해야 합니다. `pdfForm.Decrypt("password")`.
 
-5. **Aspose.PDF로 양식 필드 값을 업데이트하는 방법이 있나요?**
-   물론, 다음과 같은 방법을 사용하세요. `pdfForm.SetField("field_name", "new_value")` 기존 필드를 수정합니다.
+**Aspose.PDF로 양식 필드 값을 업데이트하는 방법이 있나요?**  
+물론, 다음과 같은 방법을 사용하세요. `pdfForm.SetField("field_name", "new_value")` 기존 필드를 수정합니다.
 
 ## 자원
 - [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/)

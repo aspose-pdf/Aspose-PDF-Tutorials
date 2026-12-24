@@ -129,16 +129,21 @@ In deze handleiding hebben we uitgelegd hoe je afbeeldingen uit PDF's verwijdert
 **Oproep tot actie:** Probeer deze oplossing vandaag nog in uw projecten en zie hoe het de documentverwerking verbetert!
 
 ## FAQ-sectie
-1. **Kan ik afbeeldingen uit een PDF verwijderen?**
-   - Ja, zolang het document toegankelijk en niet versleuteld is.
-2. **Wat moet ik doen als mijn document niet kleiner wordt nadat ik afbeeldingen heb verwijderd?**
-   - Controleer of er andere elementen zijn die mogelijk nog steeds bijdragen aan de bestandsgrootte.
-3. **Hoe kan ik documenten met veel pagina's efficiënt verwerken?**
-   - Overweeg om de verwerking in batches uit te voeren of, indien van toepassing, multithreading te gebruiken.
-4. **Is het mogelijk om dit proces voor meerdere bestanden te automatiseren?**
-   - Ja, maak een script om door de mappen met PDF's te loopen en pas de verwijderlogica toe.
-5. **Waar kan ik complexere voorbeelden vinden?**
-   - Bezoek [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor geavanceerde scenario's en codevoorbeelden.
+
+**Kan ik afbeeldingen uit een PDF verwijderen?**  
+Ja, zolang het document toegankelijk en niet versleuteld is.
+
+**Wat moet ik doen als mijn document niet kleiner wordt nadat ik afbeeldingen heb verwijderd?**  
+Controleer of er andere elementen zijn die mogelijk nog steeds bijdragen aan de bestandsgrootte.
+
+**Hoe kan ik documenten met veel pagina's efficiënt verwerken?**  
+Overweeg om de verwerking in batches uit te voeren of, indien van toepassing, multithreading te gebruiken.
+
+**Is het mogelijk om dit proces voor meerdere bestanden te automatiseren?**  
+Ja, maak een script om door de mappen met PDF's te loopen en pas de verwijderlogica toe.
+
+**Waar kan ik complexere voorbeelden vinden?**  
+Bezoek [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor geavanceerde scenario's en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie:** [Meer informatie over Aspose.PDF](https://reference.aspose.com/pdf/net/)

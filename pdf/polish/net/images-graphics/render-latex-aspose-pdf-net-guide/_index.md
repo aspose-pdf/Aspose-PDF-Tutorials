@@ -156,20 +156,21 @@ Opanowałeś już podstawy renderowania skryptów LaTeX do plików PDF przy uży
 **Wezwanie do działania:** Spróbuj wdrożyć to rozwiązanie w swoim następnym projekcie! Zanurz się głębiej w dokumentacji Aspose.PDF, aby poznać bardziej zaawansowane techniki: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Sekcja FAQ (H2)
-1. **Jak mogę dostosować renderowanie LaTeX w plikach PDF?**
-   - Użyj różnych opcji konfiguracji dostarczonych przez `TeXFragment` aby dostosować wygląd i zachowanie renderowanych skryptów.
 
-2. **Czy istnieje ograniczenie rozmiaru skryptu LaTeX, który można wyrenderować?**
-   - Chociaż Aspose.PDF został zaprojektowany z myślą o wydajności, w przypadku dokumentów o zbyt dużych rozmiarach może być konieczna optymalizacja wykorzystania pamięci.
+**Jak mogę dostosować renderowanie LaTeX w plikach PDF?**  
+Użyj różnych opcji konfiguracji dostarczonych przez `TeXFragment` aby dostosować wygląd i zachowanie renderowanych skryptów.
 
-3. **Czy mogę renderować wiele skryptów LaTeX w jednym dokumencie PDF?**
-   - Tak, dodaj wiele `TeXFragment` wystąpienia na różnych lub tych samych stronach, zależnie od potrzeb.
+**Czy istnieje ograniczenie rozmiaru skryptu LaTeX, który można wyrenderować?**  
+Chociaż Aspose.PDF został zaprojektowany z myślą o wydajności, w przypadku dokumentów o zbyt dużych rozmiarach może być konieczna optymalizacja wykorzystania pamięci.
 
-4. **Co powinienem zrobić, jeśli mój skrypt LaTeX nie renderuje się prawidłowo?**
-   - Sprawdź, czy nie ma nieobsługiwanych poleceń lub pakietów LaTeX i zapoznaj się z dokumentacją Aspose.PDF, aby uzyskać informacje o zgodności.
+**Czy mogę renderować wiele skryptów LaTeX w jednym dokumencie PDF?**  
+Tak, dodaj wiele `TeXFragment` wystąpienia na różnych lub tych samych stronach, zależnie od potrzeb.
 
-5. **Czy mogę zintegrować to rozwiązanie z innymi językami programowania lub frameworkami?**
-   - Choć niniejszy samouczek skupia się na środowisku .NET, Aspose.PDF oferuje podobną funkcjonalność w środowiskach Java, C++ i innych.
+**Co powinienem zrobić, jeśli mój skrypt LaTeX nie renderuje się prawidłowo?**  
+Sprawdź, czy nie ma nieobsługiwanych poleceń lub pakietów LaTeX i zapoznaj się z dokumentacją Aspose.PDF, aby uzyskać informacje o zgodności.
+
+**Czy mogę zintegrować to rozwiązanie z innymi językami programowania lub frameworkami?**  
+Choć niniejszy samouczek skupia się na środowisku .NET, Aspose.PDF oferuje podobną funkcjonalność w środowiskach Java, C++ i innych.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

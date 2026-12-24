@@ -175,20 +175,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan konvertálhatsz PDF fájlokat biná
 
 ## GYIK szekció
 
-1. **Mi a Bradley-algoritmus?**
-   - A Bradley-algoritmus egy küszöbérték-alapú módszer, amelyet a képfeldolgozásban használnak a szürkeárnyalatos képek bináris formává alakítására, a kontraszt javításával a pixelek feketévé vagy fehérré tételével egy kiszámított küszöbérték alapján.
+**Mi a Bradley-algoritmus?**  
+A Bradley-algoritmus egy küszöbérték-alapú módszer, amelyet a képfeldolgozásban használnak a szürkeárnyalatos képek bináris formává alakítására, a kontraszt javításával a pixelek feketévé vagy fehérré tételével egy kiszámított küszöbérték alapján.
 
-2. **Feldolgozhatok egyszerre több PDF oldalt?**
-   - Igen, beállíthatja a `TiffDevice.Process` metódus több oldal kezelésére oldaltartományok megadásával vagy az összes dokumentumoldalon való iterációval.
+**Feldolgozhatok egyszerre több PDF oldalt?**  
+Igen, beállíthatja a `TiffDevice.Process` metódus több oldal kezelésére oldaltartományok megadásával vagy az összes dokumentumoldalon való iterációval.
 
-3. **Milyen alternatív tömörítési típusok léteznek TIFF képekhez?**
-   - Az LZW mellett más népszerű lehetőségek közé tartozik a JPEG és a ZIP, amelyek mindegyike eltérő egyensúlyt kínál a fájlméret és a képminőség között.
+**Milyen alternatív tömörítési típusok léteznek TIFF képekhez?**  
+Az LZW mellett más népszerű lehetőségek közé tartozik a JPEG és a ZIP, amelyek mindegyike eltérő egyensúlyt kínál a fájlméret és a képminőség között.
 
-4. **Hogyan oldhatom meg az Aspose.PDF telepítésével kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a .NET környezete megfelelően van beállítva, és hogy az Aspose.PDF legújabb verziója telepítve van. Ellenőrizze az esetleges kompatibilitási problémákat vagy hiányzó függőségeket.
+**Hogyan oldhatom meg az Aspose.PDF telepítésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a .NET környezete megfelelően van beállítva, és hogy az Aspose.PDF legújabb verziója telepítve van. Ellenőrizze az esetleges kompatibilitási problémákat vagy hiányzó függőségeket.
 
-5. **Milyen gyakori felhasználási esetei vannak a binarizált képeknek?**
-   - A binarizált képeket egyszerűségük és csökkentett adatméretük miatt használják OCR-ben, képelemzésben, gépi tanuláson alapuló előfeldolgozásban és digitális archiválásban.
+**Milyen gyakori felhasználási esetei vannak a binarizált képeknek?**  
+A binarizált képeket egyszerűségük és csökkentett adatméretük miatt használják OCR-ben, képelemzésben, gépi tanuláson alapuló előfeldolgozásban és digitális archiválásban.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

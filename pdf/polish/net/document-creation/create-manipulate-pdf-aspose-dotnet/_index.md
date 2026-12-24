@@ -168,16 +168,21 @@ Poznałeś już, jak tworzyć dokumenty PDF z zaawansowanymi funkcjami przy uży
 **Następne kroki**: Eksperymentuj, łącząc różne elementy w jednym dokumencie lub integrując tę funkcjonalność z istniejącymi aplikacjami. Nie wahaj się eksplorować [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać dostęp do bardziej zaawansowanych funkcji i możliwości.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików PDF w aplikacjach .NET.
-2. **Jak zainstalować Aspose.PDF?**
-   - Możesz zainstalować go za pomocą .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, wyszukując „Aspose.PDF”.
-3. **Czy mogę używać Aspose.PDF bez licencji?**
-   - Tak, ale z ograniczeniami. Dostępna jest bezpłatna wersja próbna, aby poznać podstawowe funkcje.
-4. **Czy można dodać inne kształty oprócz prostokątów?**
-   - Oczywiście! Aspose.PDF obsługuje różne kształty, takie jak elipsy i linie, które można dodawać w podobny sposób.
-5. **Jak zarządzać rozmiarem dokumentu w przypadku dodawania wielu elementów?**
-   - Rozważ optymalizację obiektów graficznych i efektywne zarządzanie pamięcią, szybko pozbywając się nieużywanych zasobów.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików PDF w aplikacjach .NET.
+
+**Jak zainstalować Aspose.PDF?**  
+Możesz zainstalować go za pomocą .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet, wyszukując „Aspose.PDF”.
+
+**Czy mogę używać Aspose.PDF bez licencji?**  
+Tak, ale z ograniczeniami. Dostępna jest bezpłatna wersja próbna, aby poznać podstawowe funkcje.
+
+**Czy można dodać inne kształty oprócz prostokątów?**  
+Oczywiście! Aspose.PDF obsługuje różne kształty, takie jak elipsy i linie, które można dodawać w podobny sposób.
+
+**Jak zarządzać rozmiarem dokumentu w przypadku dodawania wielu elementów?**  
+Rozważ optymalizację obiektów graficznych i efektywne zarządzanie pamięcią, szybko pozbywając się nieużywanych zasobów.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -146,16 +146,20 @@ En este tutorial, aprendiste a implementar la prefijación de nombres de clase C
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de prefijar los nombres de clases CSS en la conversión HTML?**
-   - Para garantizar un estilo único en múltiples documentos convertidos, evitando conflictos.
-2. **¿Puedo personalizar el prefijo para las clases CSS más allá de dos segmentos?**
-   - Sí, puede especificar cualquier cadena como prefijo para satisfacer sus necesidades.
-3. **¿Cómo manejo las excepciones durante la conversión de PDF a HTML?**
-   - Utilice bloques try-catch para capturar y registrar excepciones para la resolución de problemas.
-4. **¿Es posible convertir varios archivos PDF a la vez usando Aspose.PDF?**
-   - ¡Por supuesto! El procesamiento por lotes se puede implementar iterando una colección de documentos.
-5. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.PDF?**
-   - Asegúrese de tener instalado .NET Framework o .NET Core y suficiente memoria para manejar archivos grandes.
+**¿Cuál es el propósito de prefijar los nombres de clases CSS en la conversión HTML?**  
+Para garantizar un estilo único en múltiples documentos convertidos, evitando conflictos.
+
+**¿Puedo personalizar el prefijo para las clases CSS más allá de dos segmentos?**  
+Sí, puede especificar cualquier cadena como prefijo para satisfacer sus necesidades.
+
+**¿Cómo manejo las excepciones durante la conversión de PDF a HTML?**  
+Utilice bloques try-catch para capturar y registrar excepciones para la resolución de problemas.
+
+**¿Es posible convertir varios archivos PDF a la vez usando Aspose.PDF?**  
+¡Por supuesto! El procesamiento por lotes se puede implementar iterando una colección de documentos.
+
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.PDF?**  
+Asegúrese de tener instalado .NET Framework o .NET Core y suficiente memoria para manejar archivos grandes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

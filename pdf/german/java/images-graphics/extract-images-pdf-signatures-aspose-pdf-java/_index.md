@@ -146,16 +146,20 @@ Die nächsten Schritte könnten die Integration dieser Funktionen in größere S
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF?**
-   - Aspose.PDF ist eine umfassende Bibliothek zur Verarbeitung von PDF-Dateien in Java und bietet robuste Funktionen zum Erstellen und Bearbeiten von Dokumenten.
-2. **Wie installiere ich Aspose.PDF für mein Projekt?**
-   - Fügen Sie die Abhängigkeit zu Ihrer Maven- oder Gradle-Build-Datei hinzu, wie in dieser Anleitung gezeigt.
-3. **Kann ich Bilder aus Nicht-Signaturfeldern extrahieren?**
-   - Dieses Tutorial konzentriert sich auf Signaturfelder, Sie können jedoch ähnliche Methoden mit zusätzlicher Logik für andere Feldtypen anpassen.
-4. **Gibt es Einschränkungen bei der Verwendung einer kostenlosen Testversion von Aspose.PDF?**
-   - Die kostenlose Testversion bietet vollständigen Zugriff auf die Funktionen der Bibliothek und ist lediglich durch Bewertungsnachrichten in Ihren Dokumenten eingeschränkt.
-5. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Erwägen Sie die Verarbeitung in Blöcken und stellen Sie sicher, dass die richtigen Praktiken zur Ressourcenverwaltung befolgt werden.
+**Was ist Aspose.PDF?**  
+Aspose.PDF ist eine umfassende Bibliothek zur Verarbeitung von PDF-Dateien in Java und bietet robuste Funktionen zum Erstellen und Bearbeiten von Dokumenten.
+
+**Wie installiere ich Aspose.PDF für mein Projekt?**  
+Fügen Sie die Abhängigkeit zu Ihrer Maven- oder Gradle-Build-Datei hinzu, wie in dieser Anleitung gezeigt.
+
+**Kann ich Bilder aus Nicht-Signaturfeldern extrahieren?**  
+Dieses Tutorial konzentriert sich auf Signaturfelder, Sie können jedoch ähnliche Methoden mit zusätzlicher Logik für andere Feldtypen anpassen.
+
+**Gibt es Einschränkungen bei der Verwendung einer kostenlosen Testversion von Aspose.PDF?**  
+Die kostenlose Testversion bietet vollständigen Zugriff auf die Funktionen der Bibliothek und ist lediglich durch Bewertungsnachrichten in Ihren Dokumenten eingeschränkt.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Erwägen Sie die Verarbeitung in Blöcken und stellen Sie sicher, dass die richtigen Praktiken zur Ressourcenverwaltung befolgt werden.
 
 ## Ressourcen
 - [Aspose.PDF Java-Dokumentation](https://reference.aspose.com/pdf/java/)

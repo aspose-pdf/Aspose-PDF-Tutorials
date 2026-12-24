@@ -128,16 +128,21 @@ Aspose.PDF for .NET'ten yararlanmak, programlanabilir yazıcı ayarlarını etki
 Baskı süreçlerinizin kontrolünü ele geçirmeye hazır mısınız? Sağlanan kod örnekleriyle deneyler yaparak daha derinlere dalın ve ek Aspose.PDF özelliklerini keşfedin!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Kütüphaneyi eklemek için .NET CLI, Paket Yöneticisi veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanın.
-2. **Yazıcı iletişim kutusunu kullanmadan doğrudan bir dosyaya yazdırabilir miyim?**
-   - Evet, yapılandır `PrintToFile` PrinterSettings'te bir çıktı dosyası adı belirtin.
-3. **Yerel font oluşturma nedir?**
-   - Daha iyi uyumluluk ve görünüm için fontların sistemin varsayılan ayarları kullanılarak oluşturulmasını sağlar.
-4. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Belleği dikkatli bir şekilde yöneterek ve artık ihtiyaç duyulmadığında nesnelerden kurtularak kaynak kullanımını optimize edin.
-5. **Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Kütüphaneyi eklemek için .NET CLI, Paket Yöneticisi veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanın.
+
+**Yazıcı iletişim kutusunu kullanmadan doğrudan bir dosyaya yazdırabilir miyim?**  
+Evet, yapılandır `PrintToFile` PrinterSettings'te bir çıktı dosyası adı belirtin.
+
+**Yerel font oluşturma nedir?**  
+Daha iyi uyumluluk ve görünüm için fontların sistemin varsayılan ayarları kullanılarak oluşturulmasını sağlar.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Belleği dikkatli bir şekilde yöneterek ve artık ihtiyaç duyulmadığında nesnelerden kurtularak kaynak kullanımını optimize edin.
+
+**Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - Belgeler: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

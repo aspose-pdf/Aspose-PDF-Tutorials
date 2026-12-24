@@ -151,16 +151,21 @@ Seguendo questa guida, hai imparato come sfruttare Aspose.PDF per .NET per aggiu
 - Prova ad implementare queste tecniche nei tuoi progetti per vedere come possono migliorare i processi di gestione dei documenti.
 
 ## Sezione FAQ
-1. **Che cosa è un timbro con immagine?**
-   - Un timbro immagine è un elemento grafico aggiunto ai PDF, spesso utilizzato per loghi o filigrane.
-2. **Posso aggiungere più francobolli sulla stessa pagina?**
-   - Sì, puoi ripetere il processo di aggiunta `ImageStamp` oggetti su un numero qualsiasi di pagine.
-3. **Come faccio a ruotare un timbro con immagine?**
-   - Utilizzare il `Rotate` proprietà per impostare angoli diversi, ad esempio 90, 180 o 270 gradi.
-4. **È possibile regolare l'opacità del timbro?**
-   - Assolutamente. Il `Opacity` la proprietà varia da 0 (completamente trasparente) a 1 (completamente opaco).
-5. **Dove posso trovare la libreria Aspose.PDF?**
-   - Scaricalo tramite NuGet come descritto in precedenza o visita [Pagina di download di Aspose](https://releases.aspose.com/pdf/net/).
+
+**Che cosa è un timbro con immagine?**  
+Un timbro immagine è un elemento grafico aggiunto ai PDF, spesso utilizzato per loghi o filigrane.
+
+**Posso aggiungere più francobolli sulla stessa pagina?**  
+Sì, puoi ripetere il processo di aggiunta `ImageStamp` oggetti su un numero qualsiasi di pagine.
+
+**Come faccio a ruotare un timbro con immagine?**  
+Utilizzare il `Rotate` proprietà per impostare angoli diversi, ad esempio 90, 180 o 270 gradi.
+
+**È possibile regolare l'opacità del timbro?**  
+Assolutamente. Il `Opacity` la proprietà varia da 0 (completamente trasparente) a 1 (completamente opaco).
+
+**Dove posso trovare la libreria Aspose.PDF?**  
+Scaricalo tramite NuGet come descritto in precedenza o visita [Pagina di download di Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

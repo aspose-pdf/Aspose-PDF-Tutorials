@@ -157,16 +157,20 @@ Tutorial ini memandu Anda mengonversi halaman PDF menjadi gambar BMP menggunakan
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengubah PDF berwarna ke gambar BMP skala abu-abu?**
-   - Ya, sesuaikan pengaturan gambar di dalam `BmpDevice` untuk mengatur keluaran skala abu-abu.
-2. **Apakah ada batasan jumlah halaman yang dapat saya konversi sekaligus?**
-   - Tidak ada batasan yang melekat; pertimbangkan implikasi kinerja dengan dokumen besar.
-3. **Bisakah Aspose.PDF menangani PDF yang terenkripsi?**
-   - Ya, tetapi buka kunci dokumen terlebih dahulu menggunakan kata sandi yang sesuai.
-4. **Bagaimana cara menangani PDF multi-halaman dalam pemrosesan batch?**
-   - Gunakan loop atau ulangi kumpulan file untuk konversi batch.
-5. **Apa saja masalah umum dengan konversi BMP dan bagaimana cara mengatasinya?**
-   - Masalah umum meliputi jalur file yang salah, izin yang tidak memadai, dan pengaturan resolusi yang salah. Periksa kembali konfigurasi untuk mengatasi kesalahan ini.
+**Bisakah saya mengubah PDF berwarna ke gambar BMP skala abu-abu?**  
+Ya, sesuaikan pengaturan gambar di dalam `BmpDevice` untuk mengatur keluaran skala abu-abu.
+
+**Apakah ada batasan jumlah halaman yang dapat saya konversi sekaligus?**  
+Tidak ada batasan yang melekat; pertimbangkan implikasi kinerja dengan dokumen besar.
+
+**Bisakah Aspose.PDF menangani PDF yang terenkripsi?**  
+Ya, tetapi buka kunci dokumen terlebih dahulu menggunakan kata sandi yang sesuai.
+
+**Bagaimana cara menangani PDF multi-halaman dalam pemrosesan batch?**  
+Gunakan loop atau ulangi kumpulan file untuk konversi batch.
+
+**Apa saja masalah umum dengan konversi BMP dan bagaimana cara mengatasinya?**  
+Masalah umum meliputi jalur file yang salah, izin yang tidak memadai, dan pengaturan resolusi yang salah. Periksa kembali konfigurasi untuk mengatasi kesalahan ini.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

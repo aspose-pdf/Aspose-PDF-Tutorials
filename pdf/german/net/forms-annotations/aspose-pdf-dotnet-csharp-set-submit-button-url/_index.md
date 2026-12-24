@@ -145,16 +145,21 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.PDF für .NET eine URL für
 Um die Sache noch weiter zu vertiefen, können Sie sich auch eingehender mit anderen Funktionen von Aspose.PDF befassen, beispielsweise mit dem Ausfüllen von Formularen oder der Verwaltung von Anmerkungen.
 
 ## FAQ-Bereich
-1. **Welchen Zweck hat das Festlegen einer URL für die Schaltfläche „Senden“ in einer PDF-Datei?**
-   - Es automatisiert den Übermittlungsprozess für in PDFs eingebettete Formulare.
-2. **Kann ich diese Funktion mit jedem PDF-Editor verwenden?**
-   - Diese spezielle Implementierung erfordert Aspose.PDF für .NET.
-3. **Wie behebe ich das Problem, wenn meine Schaltfläche „Senden“ nicht funktioniert?**
-   - Überprüfen Sie den Feldnamen und das URL-Format; prüfen Sie die Netzwerkkonnektivität.
-4. **Gibt es eine Begrenzung für die Anzahl der Einreichungen pro Dokument?**
-   - Es gibt keine inhärenten Einschränkungen, es können jedoch serverseitige Beschränkungen gelten.
-5. **Kann diese Funktion in andere Systeme wie CRM-Software integriert werden?**
-   - Ja, indem Sie die Übermittlungs-URL zum API-Endpunkt Ihres CRM konfigurieren.
+
+**Welchen Zweck hat das Festlegen einer URL für die Schaltfläche „Senden“ in einer PDF-Datei?**  
+Es automatisiert den Übermittlungsprozess für in PDFs eingebettete Formulare.
+
+**Kann ich diese Funktion mit jedem PDF-Editor verwenden?**  
+Diese spezielle Implementierung erfordert Aspose.PDF für .NET.
+
+**Wie behebe ich das Problem, wenn meine Schaltfläche „Senden“ nicht funktioniert?**  
+Überprüfen Sie den Feldnamen und das URL-Format; prüfen Sie die Netzwerkkonnektivität.
+
+**Gibt es eine Begrenzung für die Anzahl der Einreichungen pro Dokument?**  
+Es gibt keine inhärenten Einschränkungen, es können jedoch serverseitige Beschränkungen gelten.
+
+**Kann diese Funktion in andere Systeme wie CRM-Software integriert werden?**  
+Ja, indem Sie die Übermittlungs-URL zum API-Endpunkt Ihres CRM konfigurieren.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -176,11 +176,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie FreeText-Anmerkungen mit Aspose.P
 Bereit zum Ausprobieren? Implementieren Sie diese Schritte noch heute in Ihrem Projekt!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.PDF für .NET verwendet?** Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Manipulieren von PDF-Dateien.
-2. **Kann ich alle Seiten eines PDF-Dokuments gleichzeitig mit Anmerkungen versehen?** Ja, Sie können iterieren durch `pdfDocument.Pages` um Anmerkungen zu mehreren Seiten hinzuzufügen.
-3. **Wie entferne ich eine Anmerkung aus einer PDF-Datei?** Greifen Sie auf die jeweilige Annotation über ihren Index zu und verwenden Sie die `Annotations.Delete(index)` Verfahren.
-4. **Gibt es bei FreeTextAnnotations Einschränkungen hinsichtlich der Textstile?** Sie können Schriftart, Größe und Farbe anpassen, müssen sich jedoch an die von Aspose.PDF unterstützten Formate halten.
-5. **Was passiert, wenn beim Speichern des Dokuments Fehler auftreten?** Stellen Sie sicher, dass alle Pfade korrekt sind und dass Sie über Schreibberechtigungen für Ihr Ausgabeverzeichnis verfügen.
+
+**Wofür wird Aspose.PDF für .NET verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Manipulieren von PDF-Dateien.
+
+**Kann ich alle Seiten eines PDF-Dokuments gleichzeitig mit Anmerkungen versehen?**  
+Ja, Sie können iterieren durch `pdfDocument.Pages` um Anmerkungen zu mehreren Seiten hinzuzufügen.
+
+**Wie entferne ich eine Anmerkung aus einer PDF-Datei?**  
+Greifen Sie auf die jeweilige Annotation über ihren Index zu und verwenden Sie die `Annotations.Delete(index)` Verfahren.
+
+**Gibt es bei FreeTextAnnotations Einschränkungen hinsichtlich der Textstile?**  
+Sie können Schriftart, Größe und Farbe anpassen, müssen sich jedoch an die von Aspose.PDF unterstützten Formate halten.
+
+**Was passiert, wenn beim Speichern des Dokuments Fehler auftreten?**  
+Stellen Sie sicher, dass alle Pfade korrekt sind und dass Sie über Schreibberechtigungen für Ihr Ausgabeverzeichnis verfügen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

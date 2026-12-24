@@ -161,20 +161,20 @@ Kolejne kroki mogą obejmować zapoznanie się z innymi funkcjami Aspose.PDF lub
 
 ## Sekcja FAQ
 
-1. **Czym jest tabulator?**
-   - Tabulator określa miejsce zmiany wyrównania tekstu, umożliwiając uporządkowanie układu w dokumentach.
+**Czym jest tabulator?**  
+Tabulator określa miejsce zmiany wyrównania tekstu, umożliwiając uporządkowanie układu w dokumentach.
 
-2. **Jak zmienić typ znaku prowadzącego tabulatora?**
-   - Modyfikuj `LeaderType` Twoja własność `TabStop` obiekt umożliwiający wybór między liniami prowadzącymi ciągłymi, kreskowymi lub kropkowanymi.
+**Jak zmienić typ znaku prowadzącego tabulatora?**  
+Modyfikuj `LeaderType` Twoja własność `TabStop` obiekt umożliwiający wybór między liniami prowadzącymi ciągłymi, kreskowymi lub kropkowanymi.
 
-3. **Czy mogę używać niestandardowych tabulatorów w istniejących plikach PDF?**
-   - Tak, możesz modyfikować istniejące pliki PDF, otwierając je za pomocą programu Aspose.PDF i stosując w razie potrzeby tabulatory.
+**Czy mogę używać niestandardowych tabulatorów w istniejących plikach PDF?**  
+Tak, możesz modyfikować istniejące pliki PDF, otwierając je za pomocą programu Aspose.PDF i stosując w razie potrzeby tabulatory.
 
-4. **Jakie są korzyści ze stosowania Aspose.PDF dla .NET?**
-   - Aspose.PDF oferuje rozbudowaną funkcjonalność umożliwiającą programowe tworzenie, modyfikowanie i zarządzanie dokumentami PDF.
+**Jakie są korzyści ze stosowania Aspose.PDF dla .NET?**  
+Aspose.PDF oferuje rozbudowaną funkcjonalność umożliwiającą programowe tworzenie, modyfikowanie i zarządzanie dokumentami PDF.
 
-5. **Jak rozwiązywać problemy z niestandardowymi tabulatorami?**
-   - Sprawdź swój kod pod kątem prawidłowych typów wyrównania i ustawień linii odniesienia; upewnij się, że dodajesz segmenty prawidłowo, jeśli używasz tabulatorów warunkowych.
+**Jak rozwiązywać problemy z niestandardowymi tabulatorami?**  
+Sprawdź swój kod pod kątem prawidłowych typów wyrównania i ustawień linii odniesienia; upewnij się, że dodajesz segmenty prawidłowo, jeśli używasz tabulatorów warunkowych.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF .NET Referencja](https://reference.aspose.com/pdf/net/)

@@ -125,16 +125,21 @@ Att skapa PDF-häften med Aspose.PDF .NET är ett kraftfullt sätt att förbätt
 Försök gärna att tillämpa det du lärt dig i ett projekt eller dela dina erfarenheter med oss!
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF .NET?**
-   - Ett bibliotek som låter utvecklare skapa och manipulera PDF-filer i .NET-applikationer.
-2. **Kan jag använda Aspose.PDF för kommersiella projekt?**
-   - Ja, men du måste köpa en licens för långvarig användning utöver provperioden.
-3. **Vilka format kan konverteras till häften?**
-   - Alla standard PDF-filformat är kvalificerade för häfteskonvertering med Aspose.PDF.
-4. **Hur hanterar jag stora PDF-filer?**
-   - Optimera din kod genom att hantera minne effektivt och överväg att bearbeta filer i batchar.
-5. **Kan jag integrera den här funktionen i en webbapplikation?**
-   - Ja, du kan använda Aspose.PDF i serverbaserade .NET-applikationer för att dynamiskt generera häften.
+
+**Vad är Aspose.PDF .NET?**  
+Ett bibliotek som låter utvecklare skapa och manipulera PDF-filer i .NET-applikationer.
+
+**Kan jag använda Aspose.PDF för kommersiella projekt?**  
+Ja, men du måste köpa en licens för långvarig användning utöver provperioden.
+
+**Vilka format kan konverteras till häften?**  
+Alla standard PDF-filformat är kvalificerade för häfteskonvertering med Aspose.PDF.
+
+**Hur hanterar jag stora PDF-filer?**  
+Optimera din kod genom att hantera minne effektivt och överväg att bearbeta filer i batchar.
+
+**Kan jag integrera den här funktionen i en webbapplikation?**  
+Ja, du kan använda Aspose.PDF i serverbaserade .NET-applikationer för att dynamiskt generera häften.
 
 ## Resurser
 - **Dokumentation**För mer detaljerad information om Aspose.PDF-funktioner, besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/).

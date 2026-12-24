@@ -144,16 +144,21 @@ Projelerinize ek Aspose.PDF özelliklerini entegre ederek veya farklı yapıland
 Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve sorunsuz belge dönüştürmenin faydalarını ilk elden görün!
 
 ## SSS Bölümü
-1. **Dönüştürme sırasında büyük SVG dosyalarını işlemenin en iyi yolu nedir?**
-   - Kullanımdan sonra nesneleri atarak uygun bellek yönetimini sağlayın ve mümkünse parçalar halinde işlemeyi göz önünde bulundurun.
-2. **Sayfa kenar boşluklarını daha fazla özelleştirebilir miyim?**
-   - Evet, PDF çıktınız için ihtiyaç duyduğunuzda belirli kenar boşluğu değerleri belirleyebilirsiniz.
-3. **SVG içeriğindeki ölçekleme sorunlarını nasıl giderebilirim?**
-   - Çift kontrol `AdjustPageSize` ayarlarını yapın ve SVG'nin içinde çakışan stiller olmadığından emin olun.
-4. **Aspose.PDF belgelerin toplu işlenmesi için uygun mudur?**
-   - Kesinlikle, birden fazla dosyayı verimli bir şekilde işlemek için optimize edilmiştir.
-5. **Aspose.PDF for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
+
+**Dönüştürme sırasında büyük SVG dosyalarını işlemenin en iyi yolu nedir?**  
+Kullanımdan sonra nesneleri atarak uygun bellek yönetimini sağlayın ve mümkünse parçalar halinde işlemeyi göz önünde bulundurun.
+
+**Sayfa kenar boşluklarını daha fazla özelleştirebilir miyim?**  
+Evet, PDF çıktınız için ihtiyaç duyduğunuzda belirli kenar boşluğu değerleri belirleyebilirsiniz.
+
+**SVG içeriğindeki ölçekleme sorunlarını nasıl giderebilirim?**  
+Çift kontrol `AdjustPageSize` ayarlarını yapın ve SVG'nin içinde çakışan stiller olmadığından emin olun.
+
+**Aspose.PDF belgelerin toplu işlenmesi için uygun mudur?**  
+Kesinlikle, birden fazla dosyayı verimli bir şekilde işlemek için optimize edilmiştir.
+
+**Aspose.PDF for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/)

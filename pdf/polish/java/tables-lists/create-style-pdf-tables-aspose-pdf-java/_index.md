@@ -177,9 +177,12 @@ tym samouczku sprawdziliśmy, jak tworzyć i stylizować tabele PDF za pomocą A
 Następne kroki mogą obejmować eksperymentowanie z dodatkowymi elementami dokumentu lub integrowanie tego rozwiązania z większymi systemami. Zacznij wdrażać i zobacz, jak przekształca ono proces generowania dokumentów!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.PDF dla Java w projekcie komercyjnym?**
-   - Tak, ale będziesz musiał kupić licencję do użytku komercyjnego.
-2. **Jak wydajnie obsługiwać duże tabele?**
-   - Rozważ optymalizację struktur danych i minimalizację operacji w pętlach.
-3. **Czy istnieją funkcje obsługi wielojęzycznych plików PDF?**
-   - Tak, Aspose.PDF obsługuje wiele języków. Upewnij się, że kodowanie tekstu jest ustawione poprawnie.
+
+**Czy mogę używać Aspose.PDF dla Java w projekcie komercyjnym?**  
+Tak, ale będziesz musiał kupić licencję do użytku komercyjnego.
+
+**Jak wydajnie obsługiwać duże tabele?**  
+Rozważ optymalizację struktur danych i minimalizację operacji w pętlach.
+
+**Czy istnieją funkcje obsługi wielojęzycznych plików PDF?**  
+Tak, Aspose.PDF obsługuje wiele języków. Upewnij się, że kodowanie tekstu jest ustawione poprawnie.

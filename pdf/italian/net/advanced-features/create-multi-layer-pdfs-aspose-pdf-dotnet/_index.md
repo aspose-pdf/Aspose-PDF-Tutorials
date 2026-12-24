@@ -141,20 +141,21 @@ questo punto, dovresti essere in grado di creare PDF multilivello con facilità 
 Pronti ad approfondire? Iniziate a sperimentare oggi stesso!
 
 ## Sezione FAQ (H2)
-1. **Come posso cambiare lo stile del carattere nel mio PDF?**
-   - Utilizzo `TextState.FontStyle` entro un `TextFragment`.
 
-2. **Cosa succede se le mie immagini non vengono visualizzate correttamente?**
-   - Assicurarsi che i percorsi delle immagini siano corretti e accessibili.
+**Come posso cambiare lo stile del carattere nel mio PDF?**  
+Utilizzo `TextState.FontStyle` entro un `TextFragment`.
 
-3. **Aspose.PDF può essere utilizzato per l'elaborazione batch di documenti?**
-   - Sì, supporta la gestione efficiente di più file.
+**Cosa succede se le mie immagini non vengono visualizzate correttamente?**  
+Assicurarsi che i percorsi delle immagini siano corretti e accessibili.
 
-4. **Come posso gestire i problemi di licenza con Aspose.PDF?**
-   - Fare riferimento al [Acquisto Aspose](https://purchase.aspose.com/buy) pagina per i dettagli sulla licenza.
+**Aspose.PDF può essere utilizzato per l'elaborazione batch di documenti?**  
+Sì, supporta la gestione efficiente di più file.
 
-5. **Quali sono i passaggi più comuni per risolvere i problemi se il mio PDF non viene salvato?**
-   - Controllare i percorsi dei file, le autorizzazioni e garantire la corretta inizializzazione dell'oggetto Documento.
+**Come posso gestire i problemi di licenza con Aspose.PDF?**  
+Fare riferimento al [Acquisto Aspose](https://purchase.aspose.com/buy) pagina per i dettagli sulla licenza.
+
+**Quali sono i passaggi più comuni per risolvere i problemi se il mio PDF non viene salvato?**  
+Controllare i percorsi dei file, le autorizzazioni e garantire la corretta inizializzazione dell'oggetto Documento.
 
 ## Risorse
 - **Documentazione**: Guide complete su [Documentazione di Aspose](https://reference.aspose.com/pdf/net/)

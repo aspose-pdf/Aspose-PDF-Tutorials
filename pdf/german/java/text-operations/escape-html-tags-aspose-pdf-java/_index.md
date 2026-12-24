@@ -126,16 +126,20 @@ Um Ihre Kenntnisse mit Aspose.PDF für Java zu verbessern, erkunden Sie zusätzl
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.PDF für Java?**
-   - Es wird zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in Java-Anwendungen verwendet.
-2. **Kann ich das im PDF angewendete CSS anpassen?**
-   - Ja, Sie können benutzerdefinierte CSS-Stile definieren, um das Erscheinungsbild Ihres HTML-Inhalts im generierten PDF zu steuern.
-3. **Wie verarbeite ich große Dokumente mit Aspose.PDF?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und verarbeiten Sie nur die erforderlichen Abschnitte, um große Dokumente effektiv zu handhaben.
-4. **Ist es möglich, mit Aspose.PDF für Java einer PDF-Datei digitale Signaturen hinzuzufügen?**
-   - Ja, Aspose.PDF unterstützt das Hinzufügen digitaler Signaturen, um die Integrität und Authentizität von Dokumenten sicherzustellen.
-5. **Wo finde ich zusätzliche Ressourcen zur Verwendung von Aspose.PDF für Java?**
-   - Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/pdf/java/) und erkunden Sie verfügbare Tutorials und Anleitungen.
+**Was ist die Hauptverwendung von Aspose.PDF für Java?**  
+Es wird zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in Java-Anwendungen verwendet.
+
+**Kann ich das im PDF angewendete CSS anpassen?**  
+Ja, Sie können benutzerdefinierte CSS-Stile definieren, um das Erscheinungsbild Ihres HTML-Inhalts im generierten PDF zu steuern.
+
+**Wie verarbeite ich große Dokumente mit Aspose.PDF?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken und verarbeiten Sie nur die erforderlichen Abschnitte, um große Dokumente effektiv zu handhaben.
+
+**Ist es möglich, mit Aspose.PDF für Java einer PDF-Datei digitale Signaturen hinzuzufügen?**  
+Ja, Aspose.PDF unterstützt das Hinzufügen digitaler Signaturen, um die Integrität und Authentizität von Dokumenten sicherzustellen.
+
+**Wo finde ich zusätzliche Ressourcen zur Verwendung von Aspose.PDF für Java?**  
+Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/pdf/java/) und erkunden Sie verfügbare Tutorials und Anleitungen.
 
 ## Ressourcen
 

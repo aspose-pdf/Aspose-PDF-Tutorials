@@ -113,16 +113,22 @@ Following best practices for Java memory management will help maintain optimal p
 In this tutorial, we explored how to add an expiration date to PDFs using Aspose.PDF for Java. This feature is essential for managing document validity in various professional contexts. 
 To further enhance your skills, consider exploring additional Aspose.PDF functionalities, such as digital signatures or form filling capabilities. We encourage you to experiment with these features and integrate them into your projects.
 ## FAQ Section
-1. **What is the purpose of setting an expiration date on a PDF?**
-   - To control document validity and ensure it's only used within a specific timeframe.
-2. **Can I use Aspose.PDF for free?**
-   - Yes, you can start with a free trial to explore its features.
-3. **How do I handle JavaScript errors in the PDF?**
-   - Verify your script syntax and test it thoroughly before embedding into the PDF.
-4. **Is it possible to set different expiration dates for multiple documents?**
-   - Absolutely. Customize the JavaScript logic for each document as needed.
-5. **What if my organization requires a long-term license?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to explore licensing options suitable for business needs.
+
+**What is the purpose of setting an expiration date on a PDF?**  
+To control document validity and ensure it's only used within a specific timeframe.
+
+**Can I use Aspose.PDF for free?**  
+Yes, you can start with a free trial to explore its features.
+
+**How do I handle JavaScript errors in the PDF?**  
+Verify your script syntax and test it thoroughly before embedding into the PDF.
+
+**Is it possible to set different expiration dates for multiple documents?**  
+Absolutely. Customize the JavaScript logic for each document as needed.
+
+**What if my organization requires a long-term license?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to explore licensing options suitable for business needs.
+
 ## Resources
 - **Documentation**: Dive deeper into Aspose.PDF capabilities at [Aspose Documentation](https://reference.aspose.com/pdf/java/).
 - **Download**: Get the latest version of Aspose.PDF from [here](https://releases.aspose.com/pdf/java/).

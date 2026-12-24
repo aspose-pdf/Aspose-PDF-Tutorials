@@ -122,16 +122,21 @@ Congratulazioni! Ora hai imparato a impostare i livelli di zoom dei segnalibri u
 - Esplora altre opzioni di personalizzazione disponibili nella libreria Aspose.PDF.
 
 ## Sezione FAQ
-1. **Come posso iniziare a usare Aspose.PDF per .NET?**
-   - Installa tramite NuGet e importa gli spazi dei nomi necessari nel tuo progetto.
-2. **Posso impostare diversi livelli di zoom per più segnalibri?**
-   - Sì, crea separato `OutlineItemCollection` oggetti con caratteristiche distinte `XYZExplicitDestination` impostazioni.
-3. **Cosa significa il parametro '0' in XYZExplicitDestination?**
-   - Rappresenta la visualizzazione a pagina intera (livello di zoom 0).
-4. **È possibile applicare questa funzionalità ai PDF appena creati?**
-   - Assolutamente! Puoi aggiungere segnalibri e impostare i livelli di zoom durante la creazione.
-5. **Dove posso trovare funzionalità più avanzate di Aspose.PDF?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per una guida completa.
+
+**Come posso iniziare a usare Aspose.PDF per .NET?**  
+Installa tramite NuGet e importa gli spazi dei nomi necessari nel tuo progetto.
+
+**Posso impostare diversi livelli di zoom per più segnalibri?**  
+Sì, crea separato `OutlineItemCollection` oggetti con caratteristiche distinte `XYZExplicitDestination` impostazioni.
+
+**Cosa significa il parametro '0' in XYZExplicitDestination?**  
+Rappresenta la visualizzazione a pagina intera (livello di zoom 0).
+
+**È possibile applicare questa funzionalità ai PDF appena creati?**  
+Assolutamente! Puoi aggiungere segnalibri e impostare i livelli di zoom durante la creazione.
+
+**Dove posso trovare funzionalità più avanzate di Aspose.PDF?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per una guida completa.
 
 ## Risorse
 - **Documentazione**: [Documenti Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

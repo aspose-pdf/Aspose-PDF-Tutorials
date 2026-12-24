@@ -179,9 +179,12 @@ Genom att följa stegen som beskrivs i den här handledningen har du lärt dig h
 Vi uppmuntrar dig att prova att implementera den här lösningen i dina projekt och utforska de omfattande funktionerna hos Aspose.PDF för .NET!
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Aspose.PDF för .NET är ett bibliotek som låter utvecklare programmatiskt skapa, manipulera, konvertera, rendera, säkra, skriva ut och analysera PDF-dokument utan att behöva Adobe Acrobat.
-2. **Kan jag anpassa hur bilder sparas under konvertering av PDF till HTML?**
-   - Ja, med hjälp av `CustomResourceSavingStrategy`kan du definiera anpassad logik för att spara och referera till bilder i dina konverterade HTML-filer.
-3. **Är det möjligt att använda Aspose.PDF för .NET med andra språk eller plattformar?**
-   - Även om den här handledningen fokuserar på C# och .NET, är Aspose.PDF tillgängligt för flera programmeringsspråk och plattformar som Java, Python, PHP, etc., och erbjuder liknande funktioner.
+
+**Vad är Aspose.PDF för .NET?**  
+Aspose.PDF för .NET är ett bibliotek som låter utvecklare programmatiskt skapa, manipulera, konvertera, rendera, säkra, skriva ut och analysera PDF-dokument utan att behöva Adobe Acrobat.
+
+**Kan jag anpassa hur bilder sparas under konvertering av PDF till HTML?**  
+Ja, med hjälp av `CustomResourceSavingStrategy`kan du definiera anpassad logik för att spara och referera till bilder i dina konverterade HTML-filer.
+
+**Är det möjligt att använda Aspose.PDF för .NET med andra språk eller plattformar?**  
+Även om den här handledningen fokuserar på C# och .NET, är Aspose.PDF tillgängligt för flera programmeringsspråk och plattformar som Java, Python, PHP, etc., och erbjuder liknande funktioner.

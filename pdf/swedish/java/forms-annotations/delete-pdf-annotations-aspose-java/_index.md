@@ -105,16 +105,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt tar bort alla
 **Nästa steg**Experimentera med olika sidor och utforska ytterligare funktioner som erbjuds av Aspose.PDF.
 
 ## FAQ-sektion
-1. **Kan jag ta bort anteckningar från alla sidor?**
-   - Ja, iterera över varje sida med hjälp av en loop för att tillämpa `delete()` metod över hela dokumentet.
-2. **Vilka typer av annoteringar kan tas bort?**
-   - Alla annoteringstyper som stöds av PDF (t.ex. text, länkar) kan tas bort.
-3. **Hur hanterar jag stora dokument effektivt?**
-   - Bryt ner bearbetningen i mindre uppgifter och hantera minnesanvändningen noggrant.
-4. **Är Aspose.PDF lämplig för batchbehandling?**
-   - Absolut! Dess robusta API stöder bearbetning av flera filer i sekvens eller parallellt.
-5. **Kan annoteringar tas bort villkorligt?**
-   - Ja, du kan filtrera anteckningar baserat på specifika kriterier innan du tar bort dem.
+
+**Kan jag ta bort anteckningar från alla sidor?**  
+Ja, iterera över varje sida med hjälp av en loop för att tillämpa `delete()` metod över hela dokumentet.
+
+**Vilka typer av annoteringar kan tas bort?**  
+Alla annoteringstyper som stöds av PDF (t.ex. text, länkar) kan tas bort.
+
+**Hur hanterar jag stora dokument effektivt?**  
+Bryt ner bearbetningen i mindre uppgifter och hantera minnesanvändningen noggrant.
+
+**Är Aspose.PDF lämplig för batchbehandling?**  
+Absolut! Dess robusta API stöder bearbetning av flera filer i sekvens eller parallellt.
+
+**Kan annoteringar tas bort villkorligt?**  
+Ja, du kan filtrera anteckningar baserat på specifika kriterier innan du tar bort dem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

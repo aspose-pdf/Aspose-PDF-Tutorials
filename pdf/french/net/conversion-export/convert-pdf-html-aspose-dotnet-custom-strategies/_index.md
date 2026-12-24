@@ -212,13 +212,18 @@ Vous savez maintenant comment convertir un PDF en HTML avec Aspose.PDF pour .NET
 Prêt à aller plus loin ? Essayez d'intégrer cette solution à vos projets !
 
 ## Section FAQ
-1. **À quoi sert Aspose.PDF pour .NET ?**
-   - C'est une bibliothèque pour la manipulation de PDF, y compris la conversion et l'édition.
-2. **Puis-je convertir efficacement des fichiers PDF volumineux ?**
-   - Oui, en optimisant la gestion de la mémoire et les stratégies de traitement.
-3. **Existe-t-il des limites lors de l’utilisation de stratégies d’épargne personnalisées ?**
-   - Les stratégies personnalisées offrent une grande flexibilité mais nécessitent une mise en œuvre minutieuse pour garantir les résultats souhaités.
-4. **Comment puis-je résoudre les problèmes courants lors de la conversion ?**
-   - Consultez la documentation Aspose.PDF pour obtenir des conseils de dépannage et les forums communautaires pour obtenir de l'aide.
-5. **Existe-t-il un moyen de prévisualiser le code HTML converti avant de l'enregistrer ?**
-   - Bien que l'aperçu direct ne soit pas disponible, vous pouvez enregistrer les résultats intermédiaires et les afficher dans un navigateur Web pour validation.
+
+**À quoi sert Aspose.PDF pour .NET ?**  
+C'est une bibliothèque pour la manipulation de PDF, y compris la conversion et l'édition.
+
+**Puis-je convertir efficacement des fichiers PDF volumineux ?**  
+Oui, en optimisant la gestion de la mémoire et les stratégies de traitement.
+
+**Existe-t-il des limites lors de l’utilisation de stratégies d’épargne personnalisées ?**  
+Les stratégies personnalisées offrent une grande flexibilité mais nécessitent une mise en œuvre minutieuse pour garantir les résultats souhaités.
+
+**Comment puis-je résoudre les problèmes courants lors de la conversion ?**  
+Consultez la documentation Aspose.PDF pour obtenir des conseils de dépannage et les forums communautaires pour obtenir de l'aide.
+
+**Existe-t-il un moyen de prévisualiser le code HTML converti avant de l'enregistrer ?**  
+Bien que l'aperçu direct ne soit pas disponible, vous pouvez enregistrer les résultats intermédiaires et les afficher dans un navigateur Web pour validation.

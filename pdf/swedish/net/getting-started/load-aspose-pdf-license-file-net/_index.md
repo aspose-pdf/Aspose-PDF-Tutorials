@@ -123,20 +123,20 @@ Nästa steg? Experimentera med olika konfigurationer och integrera den här funk
 
 ## FAQ-sektion
 
-1. **Hur verifierar jag att min licens är aktiv efter att jag har laddat den från en fil?** 
-   Kontrollera programloggarna för bekräftelsemeddelanden eller använd felsökningskommandon i din kod för att bekräfta att licensen har konfigurerats.
+**Hur verifierar jag att min licens är aktiv efter att jag har laddat den från en fil?**  
+Kontrollera programloggarna för bekräftelsemeddelanden eller använd felsökningskommandon i din kod för att bekräfta att licensen har konfigurerats.
 
-2. **Kan jag ladda flera licenser dynamiskt baserat på användarinmatning?**
-   Ja, justera `LICENSE_PATH` variabel vid körning för att växla mellan olika licenser efter behov.
+**Kan jag ladda flera licenser dynamiskt baserat på användarinmatning?**  
+Ja, justera `LICENSE_PATH` variabel vid körning för att växla mellan olika licenser efter behov.
 
-3. **Vad händer om min licensfil är skadad eller oåtkomlig?**
-   Applikationen återgår till testläge med begränsad funktionalitet tills problemet är löst.
+**Vad händer om min licensfil är skadad eller oåtkomlig?**  
+Applikationen återgår till testläge med begränsad funktionalitet tills problemet är löst.
 
-4. **Är det möjligt att automatisera licensuppdateringar över flera servrar?**
-   Ja, skriptdistributionsverktyg kan hjälpa till att distribuera uppdaterade licensfiler effektivt över din infrastruktur.
+**Är det möjligt att automatisera licensuppdateringar över flera servrar?**  
+Ja, skriptdistributionsverktyg kan hjälpa till att distribuera uppdaterade licensfiler effektivt över din infrastruktur.
 
-5. **Hur får jag en tillfällig licens för utvärderingsändamål?**
-   Besök Asposes webbplats och ansök om en tillfällig licens direkt från deras licenssida.
+**Hur får jag en tillfällig licens för utvärderingsändamål?**  
+Besök Asposes webbplats och ansök om en tillfällig licens direkt från deras licenssida.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -189,20 +189,20 @@ Has aprendido a crear formas transparentes en archivos PDF con Aspose.PDF para J
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo instalo Aspose.PDF para Java?**
-   - Utilice Maven o Gradle como se muestra en la sección de configuración.
+**¿Cómo instalo Aspose.PDF para Java?**  
+Utilice Maven o Gradle como se muestra en la sección de configuración.
 
-2. **¿Puedo usar transparencia con otras formas?**
-   - Sí, se aplican métodos similares a círculos, líneas y más.
+**¿Puedo usar transparencia con otras formas?**  
+Sí, se aplican métodos similares a círculos, líneas y más.
 
-3. **¿Qué pasa si mi PDF no se muestra correctamente?**
-   - Verifique sus valores de color y asegúrese de que todos los objetos se agreguen correctamente.
+**¿Qué pasa si mi PDF no se muestra correctamente?**  
+Verifique sus valores de color y asegúrese de que todos los objetos se agreguen correctamente.
 
-4. **¿Cómo puedo manejar documentos grandes de manera eficiente?**
-   - Considere utilizar flujos de trabajo y optimizar la gestión de recursos.
+**¿Cómo puedo manejar documentos grandes de manera eficiente?**  
+Considere utilizar flujos de trabajo y optimizar la gestión de recursos.
 
-5. **¿Dónde puedo encontrar recursos o apoyo adicionales?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/java/) o únete a ellos [foro de soporte](https://forum.aspose.com/c/pdf/10).
+**¿Dónde puedo encontrar recursos o apoyo adicionales?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/java/) o únete a ellos [foro de soporte](https://forum.aspose.com/c/pdf/10).
 
 ## Recursos
 

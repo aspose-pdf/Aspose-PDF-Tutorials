@@ -147,20 +147,20 @@ Anda kini telah mempelajari cara membuat PDF dengan baris teks menjorok mengguna
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF?**
-   - Pustaka yang memungkinkan pengembang .NET untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi mereka.
-   
-2. **Bagaimana cara menangani data teks besar secara efisien dengan Aspose.PDF?**
-   - Pertimbangkan untuk memecah konten menjadi fragmen yang dapat dikelola atau memanfaatkan metode streaming untuk pemrosesan.
+**Apa itu Aspose.PDF?**  
+Pustaka yang memungkinkan pengembang .NET untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi mereka.
 
-3. **Dapatkah saya menggunakan metode ini untuk membuat faktur secara otomatis?**
-   - Ya, ini sempurna untuk membuat faktur yang terstruktur dan mudah dibaca.
+**Bagaimana cara menangani data teks besar secara efisien dengan Aspose.PDF?**  
+Pertimbangkan untuk memecah konten menjadi fragmen yang dapat dikelola atau memanfaatkan metode streaming untuk pemrosesan.
 
-4. **Apa praktik terbaik untuk manajemen memori di .NET dengan Aspose.PDF?**
-   - Pastikan pembuangan benda-benda dengan benar menggunakan `using` pernyataan atau metode pembuangan manual.
+**Dapatkah saya menggunakan metode ini untuk membuat faktur secara otomatis?**  
+Ya, ini sempurna untuk membuat faktur yang terstruktur dan mudah dibaca.
 
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.PDF?**
-   - Mengunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
+**Apa praktik terbaik untuk manajemen memori di .NET dengan Aspose.PDF?**  
+Pastikan pembuangan benda-benda dengan benar menggunakan `using` pernyataan atau metode pembuangan manual.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.PDF?**  
+Mengunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 

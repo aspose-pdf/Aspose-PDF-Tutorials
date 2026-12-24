@@ -186,16 +186,21 @@ I den här handledningen har vi utforskat hur man skapar och anpassar tabeller i
 Varför inte prova det? Förbättra dina PDF-filer idag med anpassade tabeller med Aspose.PDF för Java!
 
 ## FAQ-sektion
-1. **Vad används Aspose.PDF för Java till?**
-   - Det är ett bibliotek som används för att skapa, modifiera och manipulera PDF-filer i Java-program.
-2. **Hur lägger jag till flera kolumner i min tabell i PDF?**
-   - Definiera önskade bredder som en strängmatris och använd `setColumnWidths()` metod på ditt tabellobjekt.
-3. **Kan jag justera kanttjockleken på en tabell i Aspose.PDF för Java?**
-   - Ja, du kan anpassa kanttjockleken med hjälp av `BorderInfo` klass när de sätter gränser.
-4. **Vad händer om mitt dokument har många tabeller; kommer prestandan att vara ett problem?**
-   - Prestanda kan optimeras genom att följa bästa praxis som effektiv minneshantering och strömanvändning.
-5. **Hur får jag support om jag stöter på problem med Aspose.PDF för Java?**
-   - Använd communityforumet eller kontakta Aspose-supporten via deras officiella kanaler.
+
+**Vad används Aspose.PDF för Java till?**  
+Det är ett bibliotek som används för att skapa, modifiera och manipulera PDF-filer i Java-program.
+
+**Hur lägger jag till flera kolumner i min tabell i PDF?**  
+Definiera önskade bredder som en strängmatris och använd `setColumnWidths()` metod på ditt tabellobjekt.
+
+**Kan jag justera kanttjockleken på en tabell i Aspose.PDF för Java?**  
+Ja, du kan anpassa kanttjockleken med hjälp av `BorderInfo` klass när de sätter gränser.
+
+**Vad händer om mitt dokument har många tabeller; kommer prestandan att vara ett problem?**  
+Prestanda kan optimeras genom att följa bästa praxis som effektiv minneshantering och strömanvändning.
+
+**Hur får jag support om jag stöter på problem med Aspose.PDF för Java?**  
+Använd communityforumet eller kontakta Aspose-supporten via deras officiella kanaler.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

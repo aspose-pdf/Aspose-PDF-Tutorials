@@ -133,16 +133,21 @@ Most már rendelkezik azzal a tudással, hogy fájlmellékletekhez megjegyzések
 A további felfedezéshez érdemes lehet integrálni ezt a megoldást más rendszerekkel, vagy kísérletezni az Aspose.PDF által biztosított további annotációs típusokkal. Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) további információkért.
 
 ## GYIK szekció
-1. **Mi a célja a fájlmellékletekhez fűzött megjegyzéseknek a PDF fájlokban?**
-   - Lehetővé teszik kiegészítő fájlok közvetlen beágyazását egy dokumentumba, javítva a használhatóságot és a kontextust.
-2. **Hogyan szabhatom testre a fájlmellékletekhez használt ikont?**
-   - Ikontípus megadása híváskor `CreateFileAttachment`A lehetőségek közé tartozik többek között a „Gemkapocs”.
-3. **Csatolhatok több fájlt egyetlen PDF oldalhoz?**
-   - Igen, a megjegyzés-létrehozási folyamat különböző paraméterekkel történő megismétlésével.
-4. **Milyen gyakori problémák merülnek fel az Aspose.PDF for .NET használatakor?**
-   - A helytelen fájlelérési utak és az inkompatibilis könyvtárverziók hibákat okozhatnak.
-5. **Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Vegye figyelembe a memóriakezelési gyakorlatokat, és optimalizálja a kódját a nagy fájlok zökkenőmentes kezelése érdekében.
+
+**Mi a célja a fájlmellékletekhez fűzött megjegyzéseknek a PDF fájlokban?**  
+Lehetővé teszik kiegészítő fájlok közvetlen beágyazását egy dokumentumba, javítva a használhatóságot és a kontextust.
+
+**Hogyan szabhatom testre a fájlmellékletekhez használt ikont?**  
+Ikontípus megadása híváskor `CreateFileAttachment`A lehetőségek közé tartozik többek között a „Gemkapocs”.
+
+**Csatolhatok több fájlt egyetlen PDF oldalhoz?**  
+Igen, a megjegyzés-létrehozási folyamat különböző paraméterekkel történő megismétlésével.
+
+**Milyen gyakori problémák merülnek fel az Aspose.PDF for .NET használatakor?**  
+A helytelen fájlelérési utak és az inkompatibilis könyvtárverziók hibákat okozhatnak.
+
+**Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Vegye figyelembe a memóriakezelési gyakorlatokat, és optimalizálja a kódját a nagy fájlok zökkenőmentes kezelése érdekében.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/pdf/net/)

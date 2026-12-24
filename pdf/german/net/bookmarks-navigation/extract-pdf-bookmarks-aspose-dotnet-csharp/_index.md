@@ -134,16 +134,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET Lesezeichen aus PDF-Date
 Entdecken Sie weitere Funktionen von Aspose.PDF, wie das Bearbeiten oder Hinzufügen von Lesezeichen, und ziehen Sie die Integration Ihrer Lösung in größere Systeme in Betracht, um die Workflow-Automatisierung zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist ein Lesezeichen in einer PDF-Datei?**
-   - Ein Lesezeichen fungiert als interaktiver Link zu bestimmten Abschnitten innerhalb eines PDF-Dokuments.
-2. **Kann ich Lesezeichen aus verschlüsselten PDFs extrahieren?**
-   - Ja, aber Sie benötigen die entsprechenden Berechtigungen oder den Entschlüsselungsschlüssel.
-3. **Wie gehe ich mit Fehlern während der Extraktion um?**
-   - Implementieren Sie Try-Catch-Blöcke und prüfen Sie die Dokumentation von Aspose.PDF auf Fehlercodes und Handhabungstechniken.
-4. **Ist es möglich, vorhandene Lesezeichen zu ändern?**
-   - Absolut! Verwenden `EditBookmark` Methoden, die in der Klasse PdfBookmarkEditor verfügbar sind.
-5. **Kann Aspose.PDF die Stapelverarbeitung mehrerer PDFs bewältigen?**
-   - Ja, Sie können ein Dateiverzeichnis durchlaufen und die Extraktionslogik auf jedes Dokument anwenden.
+
+**Was ist ein Lesezeichen in einer PDF-Datei?**  
+Ein Lesezeichen fungiert als interaktiver Link zu bestimmten Abschnitten innerhalb eines PDF-Dokuments.
+
+**Kann ich Lesezeichen aus verschlüsselten PDFs extrahieren?**  
+Ja, aber Sie benötigen die entsprechenden Berechtigungen oder den Entschlüsselungsschlüssel.
+
+**Wie gehe ich mit Fehlern während der Extraktion um?**  
+Implementieren Sie Try-Catch-Blöcke und prüfen Sie die Dokumentation von Aspose.PDF auf Fehlercodes und Handhabungstechniken.
+
+**Ist es möglich, vorhandene Lesezeichen zu ändern?**  
+Absolut! Verwenden `EditBookmark` Methoden, die in der Klasse PdfBookmarkEditor verfügbar sind.
+
+**Kann Aspose.PDF die Stapelverarbeitung mehrerer PDFs bewältigen?**  
+Ja, Sie können ein Dateiverzeichnis durchlaufen und die Extraktionslogik auf jedes Dokument anwenden.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

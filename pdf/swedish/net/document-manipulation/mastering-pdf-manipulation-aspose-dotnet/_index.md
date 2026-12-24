@@ -144,16 +144,20 @@ Du har nu bemästrat grunderna i att ladda och manipulera PDF-filer med Aspose.P
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Följ installationsanvisningarna i avsnittet "Konfigurera Aspose.PDF för .NET" med hjälp av din föredragna pakethanterare.
-2. **Kan jag manipulera flera sidor samtidigt med Aspose.PDF?**
-   - Ja, upprepa `doc.Pages` för att tillämpa ändringar på flera sidor i ett enda dokument.
-3. **Vad är en XYZExplicitDestination?**
-   - Det är en typ av destination som möjliggör exakt navigering genom att ange koordinater och zoomnivåer på en PDF-sida.
-4. **Finns det några begränsningar med den kostnadsfria testversionen?**
-   - Den kostnadsfria provperioden kan ha användningsbegränsningar, som vattenstämplar eller tidsbegränsad åtkomst till funktioner.
-5. **Hur hanterar jag fel när jag manipulerar PDF-filer?**
-   - Implementera try-catch-block runt din kod och se Aspose.PDF-dokumentationen för att hantera specifika undantag.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Följ installationsanvisningarna i avsnittet "Konfigurera Aspose.PDF för .NET" med hjälp av din föredragna pakethanterare.
+
+**Kan jag manipulera flera sidor samtidigt med Aspose.PDF?**  
+Ja, upprepa `doc.Pages` för att tillämpa ändringar på flera sidor i ett enda dokument.
+
+**Vad är en XYZExplicitDestination?**  
+Det är en typ av destination som möjliggör exakt navigering genom att ange koordinater och zoomnivåer på en PDF-sida.
+
+**Finns det några begränsningar med den kostnadsfria testversionen?**  
+Den kostnadsfria provperioden kan ha användningsbegränsningar, som vattenstämplar eller tidsbegränsad åtkomst till funktioner.
+
+**Hur hanterar jag fel när jag manipulerar PDF-filer?**  
+Implementera try-catch-block runt din kod och se Aspose.PDF-dokumentationen för att hantera specifika undantag.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

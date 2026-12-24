@@ -129,16 +129,21 @@ Bu kılavuzu takip ederek, Java için Aspose.PDF kullanarak PDF belge ayrıcalı
 **Sonraki Adımlar:** Farklı ayrıcalık ayarlarını deneyin ve bu uygulamaları projelerinize entegre ederek güvenli belge paylaşımını sağlayın.
 
 ## SSS Bölümü
-1. **Java için Aspose.PDF'yi nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle'ı kullanın veya doğrudan şu adresten indirin: [Aspose web sitesi](https://releases.aspose.com/pdf/java/).
-2. **Aspose.PDF hangi şifreleme algoritmalarını destekliyor?**
-   - Aspose.PDF, belge güvenliği için AESx128 ve diğer güçlü algoritmaları destekler.
-3. **Yeni bir PDF belgesinde ayrıcalıklar ayarlayabilir miyim?**
-   - Evet, PDF'e herhangi bir içeriği kaydetmeden önce ayrıcalıkları tanımlayabilirsiniz.
-4. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Bellek kullanımını, şu işlemleri yaparak optimize edin: `Document` nesneleri hemen işleyip, gerekirse Java'nın yığın boyutunu ayarlıyor.
-5. **Aspose.PDF özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/pdf/java/) kapsamlı kılavuzlar ve API referansları için.
+
+**Java için Aspose.PDF'yi nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle'ı kullanın veya doğrudan şu adresten indirin: [Aspose web sitesi](https://releases.aspose.com/pdf/java/).
+
+**Aspose.PDF hangi şifreleme algoritmalarını destekliyor?**  
+Aspose.PDF, belge güvenliği için AESx128 ve diğer güçlü algoritmaları destekler.
+
+**Yeni bir PDF belgesinde ayrıcalıklar ayarlayabilir miyim?**  
+Evet, PDF'e herhangi bir içeriği kaydetmeden önce ayrıcalıkları tanımlayabilirsiniz.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Bellek kullanımını, şu işlemleri yaparak optimize edin: `Document` nesneleri hemen işleyip, gerekirse Java'nın yığın boyutunu ayarlıyor.
+
+**Aspose.PDF özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/pdf/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** [Java Belgeleri için Aspose PDF](https://reference.aspose.com/pdf/java/)

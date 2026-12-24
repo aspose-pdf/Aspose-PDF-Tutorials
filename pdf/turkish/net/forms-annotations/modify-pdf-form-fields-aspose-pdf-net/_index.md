@@ -132,16 +132,22 @@ PDF form alanlarını değiştirmek için Aspose.PDF .NET'te ustalaşarak belge 
 
 **Sonraki Adımlar**: Bu çözümü daha büyük bir uygulamaya entegre etmeyi deneyin veya PDF'leri birleştirme veya güvenlik ekleme gibi ek özellikleri keşfedin.
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - .NET ortamlarında PDF dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphane.
-2. **Aspose.PDF'yi Linux veya macOS'ta kullanabilir miyim?**
-   - Evet, .NET Core uyumluluğu sayesinde platformlar arası geliştirmeye olanak sağlıyor.
-3. **Form alanlarını değiştirirken oluşan hataları nasıl düzeltebilirim?**
-   - Hata ayıklama için istisnaları düzgün bir şekilde yönetmek ve hataları günlüğe kaydetmek için try-catch bloklarını uygulayın.
-4. **Değiştirebileceğim form alanlarının sayısında bir sınırlama var mı?**
-   - Kesin bir sınır yoktur; performans sistem kaynaklarına göre değişiklik gösterebilir.
-5. **Aspose.PDF şifreli PDF'leri işleyebilir mi?**
-   - Evet, şifre çözme anahtarına veya parolaya erişiminiz varsa.
+
+**Aspose.PDF for .NET nedir?**  
+.NET ortamlarında PDF dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphane.
+
+**Aspose.PDF'yi Linux veya macOS'ta kullanabilir miyim?**  
+Evet, .NET Core uyumluluğu sayesinde platformlar arası geliştirmeye olanak sağlıyor.
+
+**Form alanlarını değiştirirken oluşan hataları nasıl düzeltebilirim?**  
+Hata ayıklama için istisnaları düzgün bir şekilde yönetmek ve hataları günlüğe kaydetmek için try-catch bloklarını uygulayın.
+
+**Değiştirebileceğim form alanlarının sayısında bir sınırlama var mı?**  
+Kesin bir sınır yoktur; performans sistem kaynaklarına göre değişiklik gösterebilir.
+
+**Aspose.PDF şifreli PDF'leri işleyebilir mi?**  
+Evet, şifre çözme anahtarına veya parolaya erişiminiz varsa.
+
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)
 - [.NET için Aspose.PDF'yi indirin](https://releases.aspose.com/pdf/net/)

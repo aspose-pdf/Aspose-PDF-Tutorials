@@ -145,20 +145,20 @@ Eksperymentuj dalej, eksperymentując z różnymi jakościami obrazu lub integru
 
 ## Sekcja FAQ
 
-1. **Jak zmienić jakość obrazu w pliku Aspose.PDF?**
-   - Używać `setQuality(int)` na twoim `ImageStamp` Lub `Stamp` obiekt o wartości od 0 (najniższa) do 100 (najwyższa).
+**Jak zmienić jakość obrazu w pliku Aspose.PDF?**  
+Używać `setQuality(int)` na twoim `ImageStamp` Lub `Stamp` obiekt o wartości od 0 (najniższa) do 100 (najwyższa).
 
-2. **Czy mogę nanieść wiele stempli na jedną stronę pliku PDF?**
-   - Tak, możesz dodać wiele znaczków, stosując te same metody, które zostały zaprezentowane.
+**Czy mogę nanieść wiele stempli na jedną stronę pliku PDF?**  
+Tak, możesz dodać wiele znaczków, stosując te same metody, które zostały zaprezentowane.
 
-3. **A co jeśli jakość obrazu nie ulegnie zmianie po nałożeniu stempla?**
-   - Zapewnij `setQuality()` Metoda jest wywoływana przed dodaniem stempla do dokumentu.
+**A co jeśli jakość obrazu nie ulegnie zmianie po nałożeniu stempla?**  
+Zapewnij `setQuality()` Metoda jest wywoływana przed dodaniem stempla do dokumentu.
 
-4. **Czy istnieje różnica w wydajności pomiędzy podejściami DOM i Facades?**
-   - Oba rozwiązania są wydajne, ale wybór zależy od konkretnych wymagań projektu i znajomości interfejsu API Aspose.PDF.
+**Czy istnieje różnica w wydajności pomiędzy podejściami DOM i Facades?**  
+Oba rozwiązania są wydajne, ale wybór zależy od konkretnych wymagań projektu i znajomości interfejsu API Aspose.PDF.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF Java?**
-   - Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF Java?**  
+Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji Java](https://reference.aspose.com/pdf/java/)

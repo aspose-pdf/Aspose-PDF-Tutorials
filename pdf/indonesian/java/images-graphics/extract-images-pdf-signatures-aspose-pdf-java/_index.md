@@ -146,16 +146,20 @@ Langkah selanjutnya dapat mencakup mengintegrasikan fungsionalitas ini ke dalam 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF?**
-   - Aspose.PDF adalah pustaka komprehensif untuk memproses berkas PDF di Java, menawarkan fitur-fitur tangguh untuk membuat dan memanipulasi dokumen.
-2. **Bagaimana cara menginstal Aspose.PDF untuk proyek saya?**
-   - Tambahkan dependensi ke berkas build Maven atau Gradle Anda seperti yang ditunjukkan dalam panduan ini.
-3. **Bisakah saya mengekstrak gambar dari bidang non-tanda tangan?**
-   - Tutorial ini berfokus pada bidang tanda tangan, tetapi Anda dapat mengadaptasi metode serupa untuk jenis bidang lain dengan logika tambahan.
-4. **Apakah ada batasan saat menggunakan uji coba gratis Aspose.PDF?**
-   - Uji coba gratis menyediakan akses penuh ke fitur-fitur perpustakaan, hanya dibatasi oleh pesan evaluasi dalam dokumen Anda.
-5. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Pertimbangkan untuk memprosesnya dalam potongan-potongan dan pastikan praktik manajemen sumber daya yang tepat diikuti.
+**Apa itu Aspose.PDF?**  
+Aspose.PDF adalah pustaka komprehensif untuk memproses berkas PDF di Java, menawarkan fitur-fitur tangguh untuk membuat dan memanipulasi dokumen.
+
+**Bagaimana cara menginstal Aspose.PDF untuk proyek saya?**  
+Tambahkan dependensi ke berkas build Maven atau Gradle Anda seperti yang ditunjukkan dalam panduan ini.
+
+**Bisakah saya mengekstrak gambar dari bidang non-tanda tangan?**  
+Tutorial ini berfokus pada bidang tanda tangan, tetapi Anda dapat mengadaptasi metode serupa untuk jenis bidang lain dengan logika tambahan.
+
+**Apakah ada batasan saat menggunakan uji coba gratis Aspose.PDF?**  
+Uji coba gratis menyediakan akses penuh ke fitur-fitur perpustakaan, hanya dibatasi oleh pesan evaluasi dalam dokumen Anda.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Pertimbangkan untuk memprosesnya dalam potongan-potongan dan pastikan praktik manajemen sumber daya yang tepat diikuti.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

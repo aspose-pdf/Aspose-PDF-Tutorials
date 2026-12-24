@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 使用 Aspose.PDF for .NET 最佳化 PDF 是一個簡單的過程，可以顯著提高 Web 效能。透過遵循本指南，您可以確保您的 PDF 文件精簡且可在所有平台上快速載入。為了進一步探索 Aspose.PDF 的功能，請考慮深入了解其廣泛的文件或嘗試其他功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF？**
-   Aspose.PDF 是一個功能強大的程式庫，用於在 .NET 應用程式中建立、編輯和操作 PDF 檔案。
-2. **我可以在 Windows 和 Linux 環境中使用 Aspose.PDF 嗎？**
-   是的，Aspose.PDF 支援使用 .NET Core 進行跨平台開發。
-3. **許可證費用是多少？**
-   定價根據使用需求而有所不同；查看 [Aspose的購買頁面](https://purchase.aspose.com/buy) 了解詳情。
-4. **有沒有辦法在購買前測試 Aspose.PDF？**
-   提供 30 天免費試用，允許在評估期間存取全部功能。
-5. **我可以將 Aspose.PDF 與雲端服務整合嗎？**
-   是的，Aspose 提供可與各種雲端平台無縫協作的 API，以增強文件管理。
+
+**什麼是 Aspose.PDF？**  
+Aspose.PDF 是一個功能強大的程式庫，用於在 .NET 應用程式中建立、編輯和操作 PDF 檔案。
+
+**我可以在 Windows 和 Linux 環境中使用 Aspose.PDF 嗎？**  
+是的，Aspose.PDF 支援使用 .NET Core 進行跨平台開發。
+
+**許可證費用是多少？**  
+定價根據使用需求而有所不同；查看 [Aspose的購買頁面](https://purchase.aspose.com/buy) 了解詳情。
+
+**有沒有辦法在購買前測試 Aspose.PDF？**  
+提供 30 天免費試用，允許在評估期間存取全部功能。
+
+**我可以將 Aspose.PDF 與雲端服務整合嗎？**  
+是的，Aspose 提供可與各種雲端平台無縫協作的 API，以增強文件管理。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

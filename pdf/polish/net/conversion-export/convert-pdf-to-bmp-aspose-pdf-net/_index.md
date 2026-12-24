@@ -157,16 +157,20 @@ Ten samouczek przeprowadził Cię przez konwersję stron PDF do obrazów BMP prz
 
 ## Sekcja FAQ
 
-1. **Czy mogę konwertować kolorowe pliki PDF do obrazów BMP w skali szarości?**
-   - Tak, dostosuj ustawienia obrazu w `BmpDevice` aby ustawić wyjście w skali szarości.
-2. **Czy istnieje limit liczby stron, które mogę konwertować jednocześnie?**
-   - Nie ma tu żadnych ograniczeń; należy wziąć pod uwagę wpływ na wydajność dużych dokumentów.
-3. **Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**
-   - Tak, ale najpierw odblokuj dokument, podając odpowiednie hasło.
-4. **Jak obsługiwać wielostronicowe pliki PDF w przetwarzaniu wsadowym?**
-   - Użyj pętli lub przeprowadź iterację po zbiorze plików w celu konwersji wsadowej.
-5. **Jakie są najczęstsze problemy z konwersją BMP i jak można je rozwiązać?**
-   - Typowe problemy obejmują nieprawidłowe ścieżki plików, niewystarczające uprawnienia i nieprawidłowe ustawienia rozdzielczości. Sprawdź dwukrotnie konfiguracje, aby rozwiązać te błędy.
+**Czy mogę konwertować kolorowe pliki PDF do obrazów BMP w skali szarości?**  
+Tak, dostosuj ustawienia obrazu w `BmpDevice` aby ustawić wyjście w skali szarości.
+
+**Czy istnieje limit liczby stron, które mogę konwertować jednocześnie?**  
+Nie ma tu żadnych ograniczeń; należy wziąć pod uwagę wpływ na wydajność dużych dokumentów.
+
+**Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**  
+Tak, ale najpierw odblokuj dokument, podając odpowiednie hasło.
+
+**Jak obsługiwać wielostronicowe pliki PDF w przetwarzaniu wsadowym?**  
+Użyj pętli lub przeprowadź iterację po zbiorze plików w celu konwersji wsadowej.
+
+**Jakie są najczęstsze problemy z konwersją BMP i jak można je rozwiązać?**  
+Typowe problemy obejmują nieprawidłowe ścieżki plików, niewystarczające uprawnienia i nieprawidłowe ustawienia rozdzielczości. Sprawdź dwukrotnie konfiguracje, aby rozwiązać te błędy.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

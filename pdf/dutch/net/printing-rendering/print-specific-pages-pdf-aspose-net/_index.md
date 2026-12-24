@@ -152,16 +152,21 @@ hebt nu geleerd hoe u Aspose.PDF voor .NET kunt gebruiken om specifieke paginabe
 Ontdek andere functies van Aspose.PDF, zoals het bewerken of samenvoegen van documenten, om uw toepassingen verder te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik meerdere paginareeksen tegelijk afdrukken?**
-   Ja, configureer meerdere sets van `PageSettings` En `PrinterSettings`.
-2. **Wat als mijn printer niet in de lijst staat?**
-   Controleer de lijst met beschikbare printers op uw systeem en werk de `PrinterName` overeenkomstig.
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   Overweeg om ze op te splitsen in kleinere documenten of gebruik te maken van de geheugenefficiënte methoden van Aspose.PDF.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.PDF?**
-   Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik is een licentieaankoop noodzakelijk.
-5. **Kan ik de afdruklayout verder aanpassen?**
-   Ja, verken aanvullende instellingen in `PageSettings` voor marges, oriëntatie en meer.
+
+**Kan ik meerdere paginareeksen tegelijk afdrukken?**  
+Ja, configureer meerdere sets van `PageSettings` En `PrinterSettings`.
+
+**Wat als mijn printer niet in de lijst staat?**  
+Controleer de lijst met beschikbare printers op uw systeem en werk de `PrinterName` overeenkomstig.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Overweeg om ze op te splitsen in kleinere documenten of gebruik te maken van de geheugenefficiënte methoden van Aspose.PDF.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.PDF?**  
+Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik is een licentieaankoop noodzakelijk.
+
+**Kan ik de afdruklayout verder aanpassen?**  
+Ja, verken aanvullende instellingen in `PageSettings` voor marges, oriëntatie en meer.
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

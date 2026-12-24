@@ -149,16 +149,20 @@ Bu çözümleri projelerinize uygulamayı ve Aspose.PDF'in tüm potansiyelini ke
 
 ## SSS Bölümü
 
-1. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   - Kullanmak `Document`'S `setPassword(String password)` Belgeyi yüklemeden önce yöntemi.
-2. **Birbiriyle bağlantılı olmayan sayfaları çıkarabilir miyim?**
-   - Evet, yeni bir belge oluşturun ve seçili sayfaları tek tek ekleyin.
-3. **Çıkarılan sayfaları farklı formatlarda kaydetmek mümkün müdür?**
-   - Aspose.PDF, XPS veya resim gibi çeşitli formatlardaki belgeleri kaydetmeyi destekler.
-4. **Performans sorunlarıyla karşılaşırsam ne yapmalıyım?**
-   - Kodunuzu yalnızca gerekli sayfaları işleyecek ve belleği etkili bir şekilde yönetecek şekilde optimize edin.
-5. **Bu özellik bir web uygulamasına entegre edilebilir mi?**
-   - Kesinlikle! Aspose.PDF'yi Java tabanlı web uygulamalarında arka uç hizmetlerinin bir parçası olarak dağıtabilirsiniz.
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+Kullanmak `Document`'S `setPassword(String password)` Belgeyi yüklemeden önce yöntemi.
+
+**Birbiriyle bağlantılı olmayan sayfaları çıkarabilir miyim?**  
+Evet, yeni bir belge oluşturun ve seçili sayfaları tek tek ekleyin.
+
+**Çıkarılan sayfaları farklı formatlarda kaydetmek mümkün müdür?**  
+Aspose.PDF, XPS veya resim gibi çeşitli formatlardaki belgeleri kaydetmeyi destekler.
+
+**Performans sorunlarıyla karşılaşırsam ne yapmalıyım?**  
+Kodunuzu yalnızca gerekli sayfaları işleyecek ve belleği etkili bir şekilde yönetecek şekilde optimize edin.
+
+**Bu özellik bir web uygulamasına entegre edilebilir mi?**  
+Kesinlikle! Aspose.PDF'yi Java tabanlı web uygulamalarında arka uç hizmetlerinin bir parçası olarak dağıtabilirsiniz.
 
 ## Kaynaklar
 

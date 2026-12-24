@@ -144,16 +144,20 @@ Je beheerst nu de basisprincipes van het laden en bewerken van PDF's met Aspose.
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Volg de installatie-instructies in het gedeelte 'Aspose.PDF instellen voor .NET' met behulp van uw favoriete pakketbeheerder.
-2. **Kan ik meerdere pagina's tegelijk bewerken met Aspose.PDF?**
-   - Ja, herhaal `doc.Pages` om wijzigingen op meerdere pagina's in één document toe te passen.
-3. **Wat is een XYZExplicitDestination?**
-   - Het is een type bestemming waarmee u nauwkeurig kunt navigeren door coördinaten en zoomniveaus op een PDF-pagina op te geven.
-4. **Zijn er beperkingen aan de gratis proefversie?**
-   - Voor de gratis proefperiode kunnen gebruiksbeperkingen gelden, zoals watermerken of beperkte toegang tot functies in de tijd.
-5. **Hoe ga ik om met fouten bij het bewerken van PDF's?**
-   - Implementeer try-catch-blokken in uw code en raadpleeg de Aspose.PDF-documentatie voor het afhandelen van specifieke uitzonderingen.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Volg de installatie-instructies in het gedeelte 'Aspose.PDF instellen voor .NET' met behulp van uw favoriete pakketbeheerder.
+
+**Kan ik meerdere pagina's tegelijk bewerken met Aspose.PDF?**  
+Ja, herhaal `doc.Pages` om wijzigingen op meerdere pagina's in één document toe te passen.
+
+**Wat is een XYZExplicitDestination?**  
+Het is een type bestemming waarmee u nauwkeurig kunt navigeren door coördinaten en zoomniveaus op een PDF-pagina op te geven.
+
+**Zijn er beperkingen aan de gratis proefversie?**  
+Voor de gratis proefperiode kunnen gebruiksbeperkingen gelden, zoals watermerken of beperkte toegang tot functies in de tijd.
+
+**Hoe ga ik om met fouten bij het bewerken van PDF's?**  
+Implementeer try-catch-blokken in uw code en raadpleeg de Aspose.PDF-documentatie voor het afhandelen van specifieke uitzonderingen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

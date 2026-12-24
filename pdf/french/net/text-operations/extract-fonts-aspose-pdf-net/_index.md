@@ -120,16 +120,21 @@ L'extraction de polices de PDF avec Aspose.PDF pour .NET est une fonctionnalité
 **Appel à l'action**:Essayez d'implémenter l'extraction de polices dans votre prochain projet et découvrez la facilité et l'efficacité qu'elle apporte !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Une bibliothèque polyvalente pour la manipulation de PDF dans les applications .NET, offrant une large gamme de fonctionnalités, notamment l'extraction de polices.
-2. **Comment gérer les erreurs lors de l'extraction des polices ?**
-   - Assurez-vous que le chemin de votre document est correct et vérifiez les éventuelles exceptions levées par le `Document` constructeur ou méthodes.
-3. **Puis-je extraire des polices à partir de fichiers PDF cryptés ?**
-   - Oui, mais vous devrez d’abord décrypter le document à l’aide des fonctionnalités de décryptage d’Aspose.PDF.
-4. **Est-il possible de travailler uniquement avec des polices intégrées ?**
-   - Bien que ce didacticiel se concentre sur l'extraction de toutes les polices, Aspose.PDF permet de filtrer des types de polices spécifiques via des configurations supplémentaires.
-5. **Comment intégrer Aspose.PDF avec d'autres systèmes ?**
-   - Explorez les API d'Aspose.PDF et envisagez d'utiliser ses connecteurs ou son API REST pour l'intégration avec les services cloud.
+
+**Qu'est-ce qu'Aspose.PDF ?**  
+Une bibliothèque polyvalente pour la manipulation de PDF dans les applications .NET, offrant une large gamme de fonctionnalités, notamment l'extraction de polices.
+
+**Comment gérer les erreurs lors de l'extraction des polices ?**  
+Assurez-vous que le chemin de votre document est correct et vérifiez les éventuelles exceptions levées par le `Document` constructeur ou méthodes.
+
+**Puis-je extraire des polices à partir de fichiers PDF cryptés ?**  
+Oui, mais vous devrez d’abord décrypter le document à l’aide des fonctionnalités de décryptage d’Aspose.PDF.
+
+**Est-il possible de travailler uniquement avec des polices intégrées ?**  
+Bien que ce didacticiel se concentre sur l'extraction de toutes les polices, Aspose.PDF permet de filtrer des types de polices spécifiques via des configurations supplémentaires.
+
+**Comment intégrer Aspose.PDF avec d'autres systèmes ?**  
+Explorez les API d'Aspose.PDF et envisagez d'utiliser ses connecteurs ou son API REST pour l'intégration avec les services cloud.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

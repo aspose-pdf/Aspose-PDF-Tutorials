@@ -171,16 +171,21 @@ Anda kini telah melihat cara memanfaatkan kekuatan Aspose.PDF untuk .NET guna me
 - Otomatisasi proses pembangkitan menggunakan tugas atau layanan terjadwal.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang memfasilitasi pembuatan, modifikasi, dan pengelolaan dokumen PDF dalam aplikasi .NET.
-2. **Bagaimana cara menangani DataTable yang besar secara efisien?**
-   - Pertimbangkan untuk memproses data dalam potongan-potongan atau menggunakan teknik hemat memori yang disediakan oleh .NET.
-3. **Bisakah saya menyesuaikan tampilan tabel PDF?**
-   - Ya, Aspose.PDF memungkinkan kustomisasi terperinci termasuk batas, warna, dan font.
-4. **Apakah mungkin untuk menambahkan gambar ke PDF yang dibuat dengan Aspose.PDF?**
-   - Tentu saja! Aspose.PDF mendukung penyematan gambar ke dalam dokumen Anda dengan mudah.
-5. **Apa saja pilihan lisensi untuk Aspose.PDF?**
-   - Anda dapat memulai dengan uji coba gratis, memperoleh lisensi sementara, atau membeli langganan untuk penggunaan jangka panjang.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang memfasilitasi pembuatan, modifikasi, dan pengelolaan dokumen PDF dalam aplikasi .NET.
+
+**Bagaimana cara menangani DataTable yang besar secara efisien?**  
+Pertimbangkan untuk memproses data dalam potongan-potongan atau menggunakan teknik hemat memori yang disediakan oleh .NET.
+
+**Bisakah saya menyesuaikan tampilan tabel PDF?**  
+Ya, Aspose.PDF memungkinkan kustomisasi terperinci termasuk batas, warna, dan font.
+
+**Apakah mungkin untuk menambahkan gambar ke PDF yang dibuat dengan Aspose.PDF?**  
+Tentu saja! Aspose.PDF mendukung penyematan gambar ke dalam dokumen Anda dengan mudah.
+
+**Apa saja pilihan lisensi untuk Aspose.PDF?**  
+Anda dapat memulai dengan uji coba gratis, memperoleh lisensi sementara, atau membeli langganan untuk penggunaan jangka panjang.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

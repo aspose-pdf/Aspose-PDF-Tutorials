@@ -146,20 +146,20 @@ Pronti all'implementazione? Iniziate a esplorare la potenza delle firme digitali
 
 ## Sezione FAQ
 
-1. **Che cos'è un campo firma PDF?**
-   - Sezione all'interno di un documento PDF in cui è possibile apporre firme digitali a scopo di verifica.
+**Che cos'è un campo firma PDF?**  
+Sezione all'interno di un documento PDF in cui è possibile apporre firme digitali a scopo di verifica.
 
-2. **Come faccio a installare Aspose.PDF su Linux?**
-   - Utilizzare la compatibilità .NET Core e seguire una procedura di installazione simile a quella descritta sopra.
+**Come faccio a installare Aspose.PDF su Linux?**  
+Utilizzare la compatibilità .NET Core e seguire una procedura di installazione simile a quella descritta sopra.
 
-3. **Oltre ai certificati, posso estrarre altre informazioni dalle firme?**
-   - Questa guida si concentra sull'estrazione dei certificati, ma per funzionalità aggiuntive è consigliabile consultare la documentazione della libreria.
+**Oltre ai certificati, posso estrarre altre informazioni dalle firme?**  
+Questa guida si concentra sull'estrazione dei certificati, ma per funzionalità aggiuntive è consigliabile consultare la documentazione della libreria.
 
-4. **Questa funzionalità è disponibile in tutte le versioni di Aspose.PDF?**
-   - Controllare il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per dettagli specifici sulla versione.
+**Questa funzionalità è disponibile in tutte le versioni di Aspose.PDF?**  
+Controllare il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per dettagli specifici sulla versione.
 
-5. **Cosa succede se riscontro problemi di prestazioni?**
-   - Rivedere le pratiche di gestione della memoria e ottimizzare l'utilizzo delle risorse come discusso.
+**Cosa succede se riscontro problemi di prestazioni?**  
+Rivedere le pratiche di gestione della memoria e ottimizzare l'utilizzo delle risorse come discusso.
 
 ## Risorse
 

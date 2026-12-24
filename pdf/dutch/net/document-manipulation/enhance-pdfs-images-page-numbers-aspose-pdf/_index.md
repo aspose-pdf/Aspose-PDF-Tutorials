@@ -147,16 +147,20 @@ Door deze tutorial te volgen, weet u nu hoe u afbeeldingen en paginanummers kunt
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.PDF?**
-   - Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) en volg de instructies.
-2. **Kan ik meerdere afbeeldingen aan een PDF-header toevoegen?**
-   - Ja, maak eenvoudig extra aan `Image` objecten en voeg ze toe aan de `header.Paragraphs`.
-3. **Wat moet ik doen als het pad naar mijn afbeelding onjuist is?**
-   - Zorg ervoor dat het opgegeven pad juist is en toegankelijk is vanuit de runtime-omgeving van uw toepassing.
-4. **Hoe zorg ik ervoor dat paginanummers dynamisch op alle pagina's worden bijgewerkt?**
-   - De `$p of $P` syntaxis in de `TextFragment` zorgt voor dynamische updates voor elke pagina.
-5. **Is het mogelijk om het lettertype en de grootte van de paginanummertekst te wijzigen?**
-   - Ja, pas uw `TextFragment` met verschillende lettertypen en -groottes met behulp van eigenschappen zoals `txt.TextState.FontSize`.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.PDF?**  
+Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/temporary-license/) en volg de instructies.
+
+**Kan ik meerdere afbeeldingen aan een PDF-header toevoegen?**  
+Ja, maak eenvoudig extra aan `Image` objecten en voeg ze toe aan de `header.Paragraphs`.
+
+**Wat moet ik doen als het pad naar mijn afbeelding onjuist is?**  
+Zorg ervoor dat het opgegeven pad juist is en toegankelijk is vanuit de runtime-omgeving van uw toepassing.
+
+**Hoe zorg ik ervoor dat paginanummers dynamisch op alle pagina's worden bijgewerkt?**  
+De `$p of $P` syntaxis in de `TextFragment` zorgt voor dynamische updates voor elke pagina.
+
+**Is het mogelijk om het lettertype en de grootte van de paginanummertekst te wijzigen?**  
+Ja, pas uw `TextFragment` met verschillende lettertypen en -groottes met behulp van eigenschappen zoals `txt.TextState.FontSize`.
 
 ## Bronnen
 

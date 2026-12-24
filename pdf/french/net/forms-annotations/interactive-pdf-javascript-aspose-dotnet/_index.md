@@ -143,16 +143,20 @@ Pour continuer à explorer les fonctionnalités d’Aspose.PDF, envisagez d’ex
 
 ## Section FAQ
 
-1. **Puis-je utiliser JavaScript dans toutes les visionneuses PDF ?**
-   - La plupart des visionneuses PDF modernes prennent en charge JavaScript de base, mais les fonctionnalités peuvent varier.
-2. **Existe-t-il une limite à la complexité du JavaScript qui peut être utilisé ?**
-   - Les scripts plus simples sont plus susceptibles de fonctionner sur différentes plates-formes ; les scripts complexes peuvent être confrontés à des problèmes de compatibilité.
-3. **Comment déboguer JavaScript dans un PDF ?**
-   - Utilisez les outils de développement disponibles dans votre visionneuse PDF ou testez d’abord les scripts dans un environnement isolé.
-4. **Quelles autres actions peuvent être déclenchées par JavaScript dans les PDF ?**
-   - Outre les alertes, vous pouvez ouvrir des URL, naviguer vers différentes sections de documents, et bien plus encore.
-5. **Puis-je utiliser Aspose.PDF pour .NET avec des solutions de stockage cloud ?**
-   - Oui, l’intégration d’Aspose.PDF avec les API de stockage cloud est possible pour une gestion améliorée des documents.
+**Puis-je utiliser JavaScript dans toutes les visionneuses PDF ?**  
+La plupart des visionneuses PDF modernes prennent en charge JavaScript de base, mais les fonctionnalités peuvent varier.
+
+**Existe-t-il une limite à la complexité du JavaScript qui peut être utilisé ?**  
+Les scripts plus simples sont plus susceptibles de fonctionner sur différentes plates-formes ; les scripts complexes peuvent être confrontés à des problèmes de compatibilité.
+
+**Comment déboguer JavaScript dans un PDF ?**  
+Utilisez les outils de développement disponibles dans votre visionneuse PDF ou testez d’abord les scripts dans un environnement isolé.
+
+**Quelles autres actions peuvent être déclenchées par JavaScript dans les PDF ?**  
+Outre les alertes, vous pouvez ouvrir des URL, naviguer vers différentes sections de documents, et bien plus encore.
+
+**Puis-je utiliser Aspose.PDF pour .NET avec des solutions de stockage cloud ?**  
+Oui, l’intégration d’Aspose.PDF avec les API de stockage cloud est possible pour une gestion améliorée des documents.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

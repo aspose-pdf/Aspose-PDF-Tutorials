@@ -143,16 +143,20 @@ Klaar om aan de slag te gaan? Implementeer deze oplossing vandaag nog in uw appl
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met grote PDF-bestanden tijdens de conversie?**
-   - Verwerk pagina's afzonderlijk en optimaliseer het geheugengebruik door objecten snel te verwijderen.
-2. **Kan ik met Aspose.PDF meerdere PDF's tegelijk converteren?**
-   - Ja, u kunt door bestandsverzamelingen itereren om conversies in batches uit te voeren.
-3. **Wat als de PNG-uitvoerafbeeldingen te groot zijn?**
-   - Verlaag de DPI-instellingen of comprimeer afbeeldingen na de conversie voor kleinere bestanden.
-4. **Is het mogelijk om pagina's dynamisch te selecteren in plaats van een vaste index?**
-   - Absoluut, loop erdoorheen `document.Pages` en voorwaarden toepassen om specifieke pagina's te selecteren.
-5. **Hoe los ik problemen met de toegang tot bestanden op?**
-   - Controleer de bestandsrechten en zorg dat de paden correct zijn opgegeven in uw code.
+**Hoe ga ik om met grote PDF-bestanden tijdens de conversie?**  
+Verwerk pagina's afzonderlijk en optimaliseer het geheugengebruik door objecten snel te verwijderen.
+
+**Kan ik met Aspose.PDF meerdere PDF's tegelijk converteren?**  
+Ja, u kunt door bestandsverzamelingen itereren om conversies in batches uit te voeren.
+
+**Wat als de PNG-uitvoerafbeeldingen te groot zijn?**  
+Verlaag de DPI-instellingen of comprimeer afbeeldingen na de conversie voor kleinere bestanden.
+
+**Is het mogelijk om pagina's dynamisch te selecteren in plaats van een vaste index?**  
+Absoluut, loop erdoorheen `document.Pages` en voorwaarden toepassen om specifieke pagina's te selecteren.
+
+**Hoe los ik problemen met de toegang tot bestanden op?**  
+Controleer de bestandsrechten en zorg dat de paden correct zijn opgegeven in uw code.
 
 ## Bronnen
 

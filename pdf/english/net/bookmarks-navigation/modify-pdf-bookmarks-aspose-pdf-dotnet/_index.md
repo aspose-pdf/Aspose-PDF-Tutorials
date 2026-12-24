@@ -161,20 +161,20 @@ Ready to take the next step? Implement these solutions in your projects and see 
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF if my project uses .NET Core?**  
-   Use the .NET CLI with `dotnet add package Aspose.PDF`.
+**How do I install Aspose.PDF if my project uses .NET Core?**  
+Use the .NET CLI with `dotnet add package Aspose.PDF`.
 
-2. **Can I modify multiple bookmarks at once?**  
-   Yes, use a loop to iterate and modify each bookmark as needed.
+**Can I modify multiple bookmarks at once?**  
+Yes, use a loop to iterate and modify each bookmark as needed.
 
-3. **What should I do if the bookmark title does not exist?**  
-   Ensure your input matches existing titles or handle exceptions appropriately in your code.
+**What should I do if the bookmark title does not exist?**  
+Ensure your input matches existing titles or handle exceptions appropriately in your code.
 
-4. **Is Aspose.PDF for .NET compatible with all versions of .NET Framework?**  
-   It supports various .NET frameworks; check compatibility details on [Aspose's official site](https://reference.aspose.com/pdf/net/).
+**Is Aspose.PDF for .NET compatible with all versions of .NET Framework?**  
+It supports various .NET frameworks; check compatibility details on [Aspose's official site](https://reference.aspose.com/pdf/net/).
 
-5. **How can I optimize performance when processing large PDF files?**  
-   Consider batch operations and proper memory management practices as outlined above.
+**How can I optimize performance when processing large PDF files?**  
+Consider batch operations and proper memory management practices as outlined above.
 
 ## Resources
 

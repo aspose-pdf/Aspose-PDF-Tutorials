@@ -104,20 +104,21 @@ Het bijwerken van PDF-koppelingen met Aspose.PDF voor .NET vereenvoudigt documen
 Als u de mogelijkheden verder wilt verkennen, kunt u experimenteren met andere functies van Aspose.PDF, zoals het toevoegen van aantekeningen of het programmatisch bewerken van PDF-inhoud.
 
 ## FAQ-sectie
-1. **Wat is de beste manier om meerdere links in één document te verwerken?**
-   - Doorloop alle annotaties op elke pagina met behulp van lussen om efficiënt toegang te krijgen tot meerdere links en deze te kunnen wijzigen.
 
-2. **Kan ik ook externe hyperlinks bijwerken?**
-   - Ja, Aspose.PDF ondersteunt het bijwerken van zowel interne als externe hyperlinks in uw documenten.
+**Wat is de beste manier om meerdere links in één document te verwerken?**  
+Doorloop alle annotaties op elke pagina met behulp van lussen om efficiënt toegang te krijgen tot meerdere links en deze te kunnen wijzigen.
 
-3. **Hoe los ik problemen op met linkupdates die niet werken?**
-   - Zorg ervoor dat de documentstructuur correct is geopend en dat de paginanummers in uw codelogica kloppen.
+**Kan ik ook externe hyperlinks bijwerken?**  
+Ja, Aspose.PDF ondersteunt het bijwerken van zowel interne als externe hyperlinks in uw documenten.
 
-4. **Wat moet ik doen als mijn PDF geneste annotaties bevat?**
-   - Navigeer zorgvuldig door de annotatielagen met behulp van de methoden van Aspose.PDF om het gewenste koppelingsobject te bereiken.
+**Hoe los ik problemen op met linkupdates die niet werken?**  
+Zorg ervoor dat de documentstructuur correct is geopend en dat de paginanummers in uw codelogica kloppen.
 
-5. **Kan ik deze bibliotheek gebruiken met ASP.NET-toepassingen?**
-   - Absoluut! Aspose.PDF voor .NET is compatibel met diverse .NET-omgevingen, waaronder ASP.NET-projecten.
+**Wat moet ik doen als mijn PDF geneste annotaties bevat?**  
+Navigeer zorgvuldig door de annotatielagen met behulp van de methoden van Aspose.PDF om het gewenste koppelingsobject te bereiken.
+
+**Kan ik deze bibliotheek gebruiken met ASP.NET-toepassingen?**  
+Absoluut! Aspose.PDF voor .NET is compatibel met diverse .NET-omgevingen, waaronder ASP.NET-projecten.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

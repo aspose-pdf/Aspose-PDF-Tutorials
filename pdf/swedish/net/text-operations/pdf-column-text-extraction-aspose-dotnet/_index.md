@@ -173,20 +173,20 @@ Vad händer härnäst? Utforska fler funktioner i [Aspose-dokumentation](https:/
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Använd minneseffektiva tekniker som `MemoryStream` och optimera skalfaktorer för prestanda.
-   
-2. **Kan jag extrahera text från lösenordsskyddade PDF-filer?**
-   - Ja, använd `Document` konstruktor som accepterar en lösenordsparameter.
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Använd minneseffektiva tekniker som `MemoryStream` och optimera skalfaktorer för prestanda.
 
-3. **Vilket är det bästa sättet att hantera fel vid extraktion?**
-   - Implementera try-catch-block runt din extraheringslogik och logga detaljerade felmeddelanden för felsökning.
+**Kan jag extrahera text från lösenordsskyddade PDF-filer?**  
+Ja, använd `Document` konstruktor som accepterar en lösenordsparameter.
 
-4. **Hur kan jag förbättra noggrannheten vid textutvinning?**
-   - Finjustera skalningsfaktorer och justeringar av teckenstorlek baserat på dokumentets egenskaper.
+**Vilket är det bästa sättet att hantera fel vid extraktion?**  
+Implementera try-catch-block runt din extraheringslogik och logga detaljerade felmeddelanden för felsökning.
 
-5. **Är Aspose.PDF lämplig för realtidsapplikationer?**
-   - Ja, med prestandaoptimeringar är den väl lämpad för miljöer med hög belastning.
+**Hur kan jag förbättra noggrannheten vid textutvinning?**  
+Finjustera skalningsfaktorer och justeringar av teckenstorlek baserat på dokumentets egenskaper.
+
+**Är Aspose.PDF lämplig för realtidsapplikationer?**  
+Ja, med prestandaoptimeringar är den väl lämpad för miljöer med hög belastning.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -151,20 +151,20 @@ Dijital belgelerinizi geliştirmeye hazır mısınız? Bu çözümleri bugün uy
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF oluşturma, düzenleme ve dönüştürmeyi sağlayan bir kütüphanedir.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF oluşturma, düzenleme ve dönüştürmeyi sağlayan bir kütüphanedir.
 
-2. **Aspose.PDF'yi nasıl yüklerim?**
-   - Sağlanan kurulum komutlarını .NET CLI veya Paket Yöneticisi aracılığıyla kullanın.
+**Aspose.PDF'yi nasıl yüklerim?**  
+Sağlanan kurulum komutlarını .NET CLI veya Paket Yöneticisi aracılığıyla kullanın.
 
-3. **Bunu sadece C# ile kullanabilir miyim?**
-   - Evet, C# için tasarlanmıştır ancak .NET uyumlu herhangi bir dille kullanılabilir.
+**Bunu sadece C# ile kullanabilir miyim?**  
+Evet, C# için tasarlanmıştır ancak .NET uyumlu herhangi bir dille kullanılabilir.
 
-4. **Yer imlerini içe aktarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - XML yapısının beklenen formatlarla eşleştiğinden emin olun; yanlış yollar da hatalara neden olabilir.
+**Yer imlerini içe aktarırken karşılaşılan yaygın sorunlar nelerdir?**  
+XML yapısının beklenen formatlarla eşleştiğinden emin olun; yanlış yollar da hatalara neden olabilir.
 
-5. **Büyük ve küçük PDF dosyaları arasında performans farkı var mı?**
-   - Evet, daha büyük dosyalar daha fazla bellek yönetimi gerektirebilir.
+**Büyük ve küçük PDF dosyaları arasında performans farkı var mı?**  
+Evet, daha büyük dosyalar daha fazla bellek yönetimi gerektirebilir.
 
 ## Kaynaklar
 

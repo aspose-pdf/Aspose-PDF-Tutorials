@@ -117,20 +117,21 @@ Nauczyłeś się, jak ustawić informacje o dokumencie PDF za pomocą Aspose.PDF
 **Wezwanie do działania**:Wdróż to rozwiązanie w swoim kolejnym projekcie, aby usprawnić obsługę dokumentów PDF!
 
 ## Sekcja FAQ
-1. **Czy mogę ustawić metadane bez instalowania Aspose.PDF na moim serwerze?**
-   - Tak, użyj wersji Aspose.PDF w chmurze, jeśli instalacja lokalna stanowi problem.
 
-2. **Czy można edytować wiele plików PDF jednocześnie, korzystając z tej metody?**
-   - Chwila `PdfFileInfo` przetwarza jeden plik na raz, możesz przeglądać wiele plików w kodzie swojej aplikacji.
+**Czy mogę ustawić metadane bez instalowania Aspose.PDF na moim serwerze?**  
+Tak, użyj wersji Aspose.PDF w chmurze, jeśli instalacja lokalna stanowi problem.
 
-3. **Jakie inne pola metadanych mogę ustawić za pomocą Aspose.PDF?**
-   - Oprócz autora i tytułu, można również w podobny sposób określić tematy, twórców, producentów itd.
+**Czy można edytować wiele plików PDF jednocześnie, korzystając z tej metody?**  
+Chwila `PdfFileInfo` przetwarza jeden plik na raz, możesz przeglądać wiele plików w kodzie swojej aplikacji.
 
-4. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Jeśli to konieczne, najpierw odszyfruj dokument, a następnie przejdź do ustawiania metadanych.
+**Jakie inne pola metadanych mogę ustawić za pomocą Aspose.PDF?**  
+Oprócz autora i tytułu, można również w podobny sposób określić tematy, twórców, producentów itd.
 
-5. **Czy ustawienia metadanych mają wpływ na oryginalną zawartość pliku PDF?**
-   - Nie, program tylko aktualizuje właściwości informacyjne pliku, nie zmieniając jego zawartości.
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Jeśli to konieczne, najpierw odszyfruj dokument, a następnie przejdź do ustawiania metadanych.
+
+**Czy ustawienia metadanych mają wpływ na oryginalną zawartość pliku PDF?**  
+Nie, program tylko aktualizuje właściwości informacyjne pliku, nie zmieniając jego zawartości.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

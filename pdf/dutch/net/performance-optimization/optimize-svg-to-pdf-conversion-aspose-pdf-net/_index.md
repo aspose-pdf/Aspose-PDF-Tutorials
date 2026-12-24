@@ -144,16 +144,21 @@ Ontdek nog meer door extra Aspose.PDF-functies in uw projecten te integreren of 
 Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project en ervaar zelf de voordelen van gestroomlijnde documentconversie!
 
 ## FAQ-sectie
-1. **Wat is de beste manier om grote SVG-bestanden te verwerken tijdens de conversie?**
-   - Zorg voor goed geheugenbeheer door objecten na gebruik weg te gooien en overweeg om de verwerking in delen uit te voeren, indien mogelijk.
-2. **Kan ik de paginamarges verder aanpassen?**
-   - Ja, u kunt indien nodig specifieke margewaarden instellen voor uw PDF-uitvoer.
-3. **Hoe los ik schaalproblemen met SVG-inhoud op?**
-   - Dubbel controleren `AdjustPageSize` instellingen en zorg ervoor dat er geen conflicterende stijlen zijn binnen de SVG zelf.
-4. **Is Aspose.PDF geschikt voor batchverwerking van documenten?**
-   - Absoluut, het is geoptimaliseerd voor het efficiënt verwerken van meerdere bestanden.
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF voor .NET?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en API-referenties.
+
+**Wat is de beste manier om grote SVG-bestanden te verwerken tijdens de conversie?**  
+Zorg voor goed geheugenbeheer door objecten na gebruik weg te gooien en overweeg om de verwerking in delen uit te voeren, indien mogelijk.
+
+**Kan ik de paginamarges verder aanpassen?**  
+Ja, u kunt indien nodig specifieke margewaarden instellen voor uw PDF-uitvoer.
+
+**Hoe los ik schaalproblemen met SVG-inhoud op?**  
+Dubbel controleren `AdjustPageSize` instellingen en zorg ervoor dat er geen conflicterende stijlen zijn binnen de SVG zelf.
+
+**Is Aspose.PDF geschikt voor batchverwerking van documenten?**  
+Absoluut, het is geoptimaliseerd voor het efficiënt verwerken van meerdere bestanden.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF voor .NET?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/)

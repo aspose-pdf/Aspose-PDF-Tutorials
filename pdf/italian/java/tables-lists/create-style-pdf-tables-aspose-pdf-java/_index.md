@@ -177,9 +177,12 @@ In questo tutorial, abbiamo esplorato come creare e formattare tabelle PDF utili
 I prossimi passi potrebbero includere la sperimentazione di elementi documentali aggiuntivi o l'integrazione di questa soluzione in sistemi più ampi. Inizia a implementarla e scopri come trasforma il tuo processo di generazione di documenti!
 
 ## Sezione FAQ
-1. **Posso utilizzare Aspose.PDF per Java in un progetto commerciale?**
-   - Sì, ma per uso commerciale sarà necessario acquistare una licenza.
-2. **Come posso gestire in modo efficiente tabelle di grandi dimensioni?**
-   - Si consiglia di ottimizzare le strutture dati e di ridurre al minimo le operazioni all'interno dei cicli.
-3. **Sono supportati i PDF multilingua?**
-   - Sì, Aspose.PDF supporta più lingue; assicurarsi che la codifica del testo sia impostata correttamente.
+
+**Posso utilizzare Aspose.PDF per Java in un progetto commerciale?**  
+Sì, ma per uso commerciale sarà necessario acquistare una licenza.
+
+**Come posso gestire in modo efficiente tabelle di grandi dimensioni?**  
+Si consiglia di ottimizzare le strutture dati e di ridurre al minimo le operazioni all'interno dei cicli.
+
+**Sono supportati i PDF multilingua?**  
+Sì, Aspose.PDF supporta più lingue; assicurarsi che la codifica del testo sia impostata correttamente.

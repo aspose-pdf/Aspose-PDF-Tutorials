@@ -118,16 +118,21 @@ Most már megtanultad, hogyan konvertálhatsz XPS fájlokat PDF-be az Aspose.PDF
 Készen állsz az indulásra? Kísérletezz különböző típusú dokumentumok konvertálásával, és nézd meg, hogyan teheti jobbá az Aspose.PDF a projektjeidet!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF for .NET használatának fő előnye?**
-   - Robusztus, könnyen használható könyvtárat biztosít különféle fájlkonverziókhoz, beleértve az XPS-ből PDF-be konvertálást is.
-2. **Konvertálhatok nagy XPS fájlokat az Aspose.PDF segítségével?**
-   - Igen, az Aspose.PDF hatékonyan kezeli a nagyméretű dokumentumkonverziókat jelentős teljesítményveszteség nélkül.
-3. **Van-e bármilyen korlátozás az ingyenes próbaverzióval végrehajtható konverziók számára vonatkozóan?**
-   - Az ingyenes próbaverziónak vannak korlátai; érdemes lehet ideiglenes vagy teljes licencet vásárolni a széleskörű használathoz.
-4. **Milyen gyakori problémák merülhetnek fel az átalakítás során, és hogyan lehet ezeket megoldani?**
-   - Elérési útvonal hibák, nem megfelelő jogosultságok vagy helytelen fájlformátumok. Győződjön meg arról, hogy az elérési utak helyesek és elérhetők.
-5. **Hogyan integrálhatom az Aspose.PDF fájlt meglévő .NET alkalmazásokba?**
-   - Kövesd a fent említett telepítési lépéseket, és használd az API-t az ebben az útmutatóban bemutatottak szerint.
+
+**Mi az Aspose.PDF for .NET használatának fő előnye?**  
+Robusztus, könnyen használható könyvtárat biztosít különféle fájlkonverziókhoz, beleértve az XPS-ből PDF-be konvertálást is.
+
+**Konvertálhatok nagy XPS fájlokat az Aspose.PDF segítségével?**  
+Igen, az Aspose.PDF hatékonyan kezeli a nagyméretű dokumentumkonverziókat jelentős teljesítményveszteség nélkül.
+
+**Van-e bármilyen korlátozás az ingyenes próbaverzióval végrehajtható konverziók számára vonatkozóan?**  
+Az ingyenes próbaverziónak vannak korlátai; érdemes lehet ideiglenes vagy teljes licencet vásárolni a széleskörű használathoz.
+
+**Milyen gyakori problémák merülhetnek fel az átalakítás során, és hogyan lehet ezeket megoldani?**  
+Elérési útvonal hibák, nem megfelelő jogosultságok vagy helytelen fájlformátumok. Győződjön meg arról, hogy az elérési utak helyesek és elérhetők.
+
+**Hogyan integrálhatom az Aspose.PDF fájlt meglévő .NET alkalmazásokba?**  
+Kövesd a fent említett telepítési lépéseket, és használd az API-t az ebben az útmutatóban bemutatottak szerint.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

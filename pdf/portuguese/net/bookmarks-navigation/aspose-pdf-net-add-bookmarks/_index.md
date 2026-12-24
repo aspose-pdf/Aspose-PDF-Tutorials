@@ -155,20 +155,20 @@ Pronto para experimentar adicionar marcadores aos seus próprios PDFs? Mergulhe 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF .NET?**
-   - É uma biblioteca que permite aos desenvolvedores criar, modificar e manipular arquivos PDF programaticamente usando linguagens .NET como C#.
-   
-2. **Como começar a usar o Aspose.PDF para .NET?**
-   - Instale o pacote via NuGet ou Gerenciador de Pacotes, conforme descrito na seção de configuração.
+**O que é Aspose.PDF .NET?**  
+É uma biblioteca que permite aos desenvolvedores criar, modificar e manipular arquivos PDF programaticamente usando linguagens .NET como C#.
 
-3. **Posso adicionar vários marcadores a um único documento PDF?**
-   - Sim, você pode criar e adicionar vários `OutlineItemCollection` objetos para a mesma coleção de contornos do documento.
+**Como começar a usar o Aspose.PDF para .NET?**  
+Instale o pacote via NuGet ou Gerenciador de Pacotes, conforme descrito na seção de configuração.
 
-4. **Quais são alguns problemas comuns ao adicionar marcadores?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e problemas de compatibilidade de versão com a biblioteca Aspose.PDF.
+**Posso adicionar vários marcadores a um único documento PDF?**  
+Sim, você pode criar e adicionar vários `OutlineItemCollection` objetos para a mesma coleção de contornos do documento.
 
-5. **Onde posso encontrar mais recursos no Aspose.PDF para .NET?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/pdf/net/) ou explorar seus [fórum de suporte](https://forum.aspose.com/c/pdf/10) para obter ajuda e orientação adicionais.
+**Quais são alguns problemas comuns ao adicionar marcadores?**  
+Problemas comuns incluem caminhos de arquivo incorretos e problemas de compatibilidade de versão com a biblioteca Aspose.PDF.
+
+**Onde posso encontrar mais recursos no Aspose.PDF para .NET?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/pdf/net/) ou explorar seus [fórum de suporte](https://forum.aspose.com/c/pdf/10) para obter ajuda e orientação adicionais.
 
 ## Recursos
 

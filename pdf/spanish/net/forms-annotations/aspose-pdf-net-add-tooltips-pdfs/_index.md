@@ -159,16 +159,21 @@ Siguiendo esta guía, ha aprendido a crear un documento PDF y a mejorarlo con in
 ¡Pruebe implementar estas técnicas en sus proyectos y vea cómo transforman la participación del usuario!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca integral que permite a los desarrolladores crear, editar, convertir y renderizar documentos PDF mediante programación utilizando .NET.
-2. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice la CLI de .NET o la consola del administrador de paquetes como se describe en la sección de configuración.
-3. **¿Es posible personalizar aún más la información sobre herramientas?**
-   - Sí, puede personalizar la apariencia y el comportamiento de la información sobre herramientas ajustando las propiedades de ButtonField.
-4. **¿Existe un límite en la cantidad de información sobre herramientas que puedo agregar?**
-   - Si bien no existe un límite explícito, el rendimiento puede degradarse con el uso excesivo; optimice según sea necesario.
-5. **¿Dónde puedo encontrar funciones más avanzadas en Aspose.PDF?**
-   - Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) para guías detalladas y referencias API.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca integral que permite a los desarrolladores crear, editar, convertir y renderizar documentos PDF mediante programación utilizando .NET.
+
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice la CLI de .NET o la consola del administrador de paquetes como se describe en la sección de configuración.
+
+**¿Es posible personalizar aún más la información sobre herramientas?**  
+Sí, puede personalizar la apariencia y el comportamiento de la información sobre herramientas ajustando las propiedades de ButtonField.
+
+**¿Existe un límite en la cantidad de información sobre herramientas que puedo agregar?**  
+Si bien no existe un límite explícito, el rendimiento puede degradarse con el uso excesivo; optimice según sea necesario.
+
+**¿Dónde puedo encontrar funciones más avanzadas en Aspose.PDF?**  
+Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) para guías detalladas y referencias API.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

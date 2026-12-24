@@ -181,20 +181,20 @@ Fedezze fel az Aspose.PDF további funkcióit a következő áttekintésével: [
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a NuGet Package Managert vagy a .NET CLI-t az előfeltételek részben leírtak szerint.
-   
-2. **Átalakíthatok színes PDF fájlokat szürkeárnyalatos TIFF fájlokká?**
-   - Igen, beállítással `TiffSettings` és megfelelő átalakítók használatával.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a NuGet Package Managert vagy a .NET CLI-t az előfeltételek részben leírtak szerint.
 
-3. **Milyen gyakori problémák vannak a PDF TIFF-be konvertálásával?**
-   - A futásidejű hibák elkerülése érdekében gondoskodjon a megfelelő licencelésről és az erőforrások felhasználásáról.
+**Átalakíthatok színes PDF fájlokat szürkeárnyalatos TIFF fájlokká?**  
+Igen, beállítással `TiffSettings` és megfelelő átalakítók használatával.
 
-4. **Hogyan kezeljem a nagy fájlokat konvertálás közben?**
-   - Fontold meg a fájl darabolását vagy a memóriahasználat optimalizálását az Aspose.PDF beállításain keresztül.
+**Milyen gyakori problémák vannak a PDF TIFF-be konvertálásával?**  
+A futásidejű hibák elkerülése érdekében gondoskodjon a megfelelő licencelésről és az erőforrások felhasználásáról.
 
-5. **Hol találok további forrásokat az Aspose.PDF .NET-hez való használatáról?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/pdf/net/) és további segítségért látogasson el a támogató fórumokra.
+**Hogyan kezeljem a nagy fájlokat konvertálás közben?**  
+Fontold meg a fájl darabolását vagy a memóriahasználat optimalizálását az Aspose.PDF beállításain keresztül.
+
+**Hol találok további forrásokat az Aspose.PDF .NET-hez való használatáról?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/pdf/net/) és további segítségért látogasson el a támogató fórumokra.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/).

@@ -157,16 +157,21 @@ You've now learned how to use Aspose.PDF for .NET to print specific page ranges 
 Explore other features of Aspose.PDF, such as editing or merging documents, to further enhance your applications.
 
 ## FAQ Section
-1. **Can I print multiple page ranges at once?**
-   Yes, configure multiple sets of `PageSettings` and `PrinterSettings`.
-2. **What if my printer is not listed?**
-   Check your system's list of available printers and update the `PrinterName` accordingly.
-3. **How do I handle large PDF files efficiently?**
-   Consider splitting them into smaller documents or using Aspose.PDF’s memory-efficient methods.
-4. **Is there a cost to use Aspose.PDF?**
-   While a free trial is available, a license purchase is necessary for long-term use.
-5. **Can I customize the print layout further?**
-   Yes, explore additional settings in `PageSettings` for margins, orientation, and more.
+
+**Can I print multiple page ranges at once?**  
+Yes, configure multiple sets of `PageSettings` and `PrinterSettings`.
+
+**What if my printer is not listed?**  
+Check your system's list of available printers and update the `PrinterName` accordingly.
+
+**How do I handle large PDF files efficiently?**  
+Consider splitting them into smaller documents or using Aspose.PDF’s memory-efficient methods.
+
+**Is there a cost to use Aspose.PDF?**  
+While a free trial is available, a license purchase is necessary for long-term use.
+
+**Can I customize the print layout further?**  
+Yes, explore additional settings in `PageSettings` for margins, orientation, and more.
 
 ## Resources
 - **Documentation**: [Aspose PDF .NET Docs](https://reference.aspose.com/pdf/net/)

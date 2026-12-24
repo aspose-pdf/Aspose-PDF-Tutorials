@@ -92,16 +92,22 @@ Saat bekerja dengan Aspose.PDF, perhatikan kinerjanya:
 ## Kesimpulan
 Memotong spasi kosong di sekitar halaman dalam dokumen PDF menggunakan Aspose.PDF untuk Java akan menyempurnakan presentasi dokumen. Panduan ini akan membantu Anda menyiapkan dan menerapkan fitur ini dengan lancar. Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur lain dari pustaka Aspose.PDF atau mengintegrasikannya ke dalam alur kerja yang lebih besar yang melibatkan pemrosesan dokumen.
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk Java?**
-   - Pustaka lengkap untuk mengelola berkas PDF dalam aplikasi Java, menawarkan fungsionalitas seperti pembuatan, manipulasi, dan konversi.
-2. **Bagaimana cara menangani PDF besar dengan Aspose.PDF?**
-   - Gunakan teknik yang menghemat memori dan pertimbangkan untuk memproses dokumen dalam beberapa bagian jika perlu.
-3. **Bisakah saya memangkas spasi dari semua halaman sekaligus?**
-   - Ya, ulangi melalui `document.getPages()` koleksi untuk menerapkan logika pemangkasan di beberapa halaman.
-4. **Apakah ada batasan dengan uji coba gratis Aspose.PDF?**
-   - Uji coba gratis biasanya dibatasi waktu dan mungkin menyertakan tanda air pada dokumen.
-5. **Bagaimana cara membeli lisensi untuk penggunaan jangka panjang?**
-   - Kunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) halaman untuk menjelajahi pilihan lisensi yang disesuaikan dengan kebutuhan Anda.
+
+**Apa itu Aspose.PDF untuk Java?**  
+Pustaka lengkap untuk mengelola berkas PDF dalam aplikasi Java, menawarkan fungsionalitas seperti pembuatan, manipulasi, dan konversi.
+
+**Bagaimana cara menangani PDF besar dengan Aspose.PDF?**  
+Gunakan teknik yang menghemat memori dan pertimbangkan untuk memproses dokumen dalam beberapa bagian jika perlu.
+
+**Bisakah saya memangkas spasi dari semua halaman sekaligus?**  
+Ya, ulangi melalui `document.getPages()` koleksi untuk menerapkan logika pemangkasan di beberapa halaman.
+
+**Apakah ada batasan dengan uji coba gratis Aspose.PDF?**  
+Uji coba gratis biasanya dibatasi waktu dan mungkin menyertakan tanda air pada dokumen.
+
+**Bagaimana cara membeli lisensi untuk penggunaan jangka panjang?**  
+Kunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) halaman untuk menjelajahi pilihan lisensi yang disesuaikan dengan kebutuhan Anda.
+
 ## Sumber daya
 - **Dokumentasi**:Panduan lengkap tersedia di [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **Unduh**:Akses rilis terbaru melalui [Unduhan Aspose](https://releases.aspose.com/pdf/java/)

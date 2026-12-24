@@ -173,16 +173,21 @@ Agora você aprendeu a adicionar camadas de linhas vermelhas, verdes e azuis a u
 **Próximos passos**Experimente diferentes cores e configurações de camadas para atender às suas necessidades específicas. Compartilhe suas criações ou entre em contato nos fóruns para receber feedback!
 
 ## Seção de perguntas frequentes
-1. **Como adiciono várias camadas de uma só vez?**
-   - Adicione cada camada individualmente dentro da mesma `page.Layers` lista conforme mostrado acima.
-2. **Posso alterar a espessura das linhas?**
-   - Sim, use `SetLineCap`, `SetLineJoin`, e `SetLineWidth` para mais controle sobre a aparência da linha.
-3. **E se meu documento não for salvo corretamente?**
-   - Verifique se o caminho do arquivo está correto e se você tem permissão de gravação. Consulte a documentação do Aspose.PDF para dicas de solução de problemas.
-4. **Há alguma limitação quanto ao uso de linhas coloridas em PDFs?**
-   - Considere a compatibilidade do visualizador de PDF e a consistência da reprodução de cores em todos os dispositivos.
-5. **Posso usar outras cores além de vermelho, verde e azul?**
-   - Sim, personalize os valores RGB em `SetRGBColorStroke` para qualquer cor desejada.
+
+**Como adiciono várias camadas de uma só vez?**  
+Adicione cada camada individualmente dentro da mesma `page.Layers` lista conforme mostrado acima.
+
+**Posso alterar a espessura das linhas?**  
+Sim, use `SetLineCap`, `SetLineJoin`, e `SetLineWidth` para mais controle sobre a aparência da linha.
+
+**E se meu documento não for salvo corretamente?**  
+Verifique se o caminho do arquivo está correto e se você tem permissão de gravação. Consulte a documentação do Aspose.PDF para dicas de solução de problemas.
+
+**Há alguma limitação quanto ao uso de linhas coloridas em PDFs?**  
+Considere a compatibilidade do visualizador de PDF e a consistência da reprodução de cores em todos os dispositivos.
+
+**Posso usar outras cores além de vermelho, verde e azul?**  
+Sim, personalize os valores RGB em `SetRGBColorStroke` para qualquer cor desejada.
 
 ## Recomendações de palavras-chave
 - "Aspose.PDF para .NET"

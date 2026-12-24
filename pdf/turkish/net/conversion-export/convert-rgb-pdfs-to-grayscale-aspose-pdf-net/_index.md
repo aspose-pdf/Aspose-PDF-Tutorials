@@ -122,16 +122,21 @@ Bu eğitimde, Aspose.PDF for .NET kullanarak RGB PDF'leri gri tonlamalıya nası
 Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve farkı görün!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - Dönüştürme ve düzenleme gibi gelişmiş PDF işlemlerini kolaylaştıran bir kütüphanedir.
-2. **Aspose.PDF'i kullanmaya nasıl başlayabilirim?**
-   - Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI kullanarak kurulum yapın.
-3. **Bu özelliği toplu işlemlerde kullanabilir miyim?**
-   - Evet, birden fazla dosya arasında geçiş yapabilir ve aynı dönüştürme stratejisini uygulayabilirsiniz.
-4. **Aspose.PDF'in herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; ancak deneme süresinin ötesinde uzun süreli kullanım için lisans satın alınması gerekiyor.
-5. **Sistem gereksinimleri nelerdir?**
-   - .NET Framework veya .NET Core'u destekleyen herhangi bir ortamda Aspose.PDF kullanılabilir.
+
+**Aspose.PDF for .NET nedir?**  
+Dönüştürme ve düzenleme gibi gelişmiş PDF işlemlerini kolaylaştıran bir kütüphanedir.
+
+**Aspose.PDF'i kullanmaya nasıl başlayabilirim?**  
+Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI kullanarak kurulum yapın.
+
+**Bu özelliği toplu işlemlerde kullanabilir miyim?**  
+Evet, birden fazla dosya arasında geçiş yapabilir ve aynı dönüştürme stratejisini uygulayabilirsiniz.
+
+**Aspose.PDF'in herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; ancak deneme süresinin ötesinde uzun süreli kullanım için lisans satın alınması gerekiyor.
+
+**Sistem gereksinimleri nelerdir?**  
+.NET Framework veya .NET Core'u destekleyen herhangi bir ortamda Aspose.PDF kullanılabilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

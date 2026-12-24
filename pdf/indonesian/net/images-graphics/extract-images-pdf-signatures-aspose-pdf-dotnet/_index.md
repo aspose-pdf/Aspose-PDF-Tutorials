@@ -144,20 +144,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Mulailah bereksperimen hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang dirancang untuk membuat, memanipulasi, dan mengekstrak data dari berkas PDF.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang dirancang untuk membuat, memanipulasi, dan mengekstrak data dari berkas PDF.
 
-2. **Bisakah saya mengekstrak gambar dari semua jenis tanda tangan PDF?**
-   - Metode ini bekerja dengan tanda tangan digital yang menyertakan gambar tertanam.
+**Bisakah saya mengekstrak gambar dari semua jenis tanda tangan PDF?**  
+Metode ini bekerja dengan tanda tangan digital yang menyertakan gambar tertanam.
 
-3. **Apakah diperlukan lisensi untuk menggunakan Aspose.PDF untuk .NET?**
-   - Ya, tetapi Anda dapat memulai dengan uji coba gratis atau lisensi sementara.
+**Apakah diperlukan lisensi untuk menggunakan Aspose.PDF untuk .NET?**  
+Ya, tetapi Anda dapat memulai dengan uji coba gratis atau lisensi sementara.
 
-4. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Terapkan manajemen sumber daya yang tepat dan proses hanya bagian dokumen yang diperlukan.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Terapkan manajemen sumber daya yang tepat dan proses hanya bagian dokumen yang diperlukan.
 
-5. **Bisakah metode ini diintegrasikan ke sistem yang ada?**
-   - Tentu saja! Dirancang agar sesuai dengan sebagian besar aplikasi .NET.
+**Bisakah metode ini diintegrasikan ke sistem yang ada?**  
+Tentu saja! Dirancang agar sesuai dengan sebagian besar aplikasi .NET.
 
 ## Sumber daya
 

@@ -149,20 +149,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur yang lebih ca
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF di Linux?**
-   Anda dapat menggunakan .NET Core, yang bersifat lintas-platform, untuk menjalankan aplikasi Anda yang menyertakan Aspose.PDF.
+**Bagaimana cara menginstal Aspose.PDF di Linux?**  
+Anda dapat menggunakan .NET Core, yang bersifat lintas-platform, untuk menjalankan aplikasi Anda yang menyertakan Aspose.PDF.
 
-2. **Bisakah saya mengambil nilai dari semua kolom formulir sekaligus?**
-   Ya, ulangi bidang menggunakan `pdfForm.FieldNames` dan menerapkan teknik serupa untuk setiap bidang.
+**Bisakah saya mengambil nilai dari semua kolom formulir sekaligus?**  
+Ya, ulangi bidang menggunakan `pdfForm.FieldNames` dan menerapkan teknik serupa untuk setiap bidang.
 
-3. **Bagaimana jika formulir PDF saya memiliki struktur bersarang atau kompleks?**
-   Gunakan metode kueri tingkat lanjut yang disediakan oleh Aspose.PDF untuk menavigasi kerumitan tersebut.
+**Bagaimana jika formulir PDF saya memiliki struktur bersarang atau kompleks?**  
+Gunakan metode kueri tingkat lanjut yang disediakan oleh Aspose.PDF untuk menavigasi kerumitan tersebut.
 
-4. **Bagaimana cara menangani PDF yang terenkripsi?**
-   Anda harus mendekripsi dokumen terlebih dahulu menggunakan `pdfForm.Decrypt("password")`.
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Anda harus mendekripsi dokumen terlebih dahulu menggunakan `pdfForm.Decrypt("password")`.
 
-5. **Apakah ada cara untuk memperbarui nilai bidang formulir dengan Aspose.PDF?**
-   Tentu saja, gunakan metode seperti `pdfForm.SetField("field_name", "new_value")` untuk mengubah bidang yang ada.
+**Apakah ada cara untuk memperbarui nilai bidang formulir dengan Aspose.PDF?**  
+Tentu saja, gunakan metode seperti `pdfForm.SetField("field_name", "new_value")` untuk mengubah bidang yang ada.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

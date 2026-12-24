@@ -149,20 +149,20 @@ Pour une prochaine étape, envisagez d'explorer des fonctionnalités plus avanc�
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF sur Linux ?**
-   Vous pouvez utiliser .NET Core, qui est multiplateforme, pour exécuter vos applications qui incluent Aspose.PDF.
+**Comment installer Aspose.PDF sur Linux ?**  
+Vous pouvez utiliser .NET Core, qui est multiplateforme, pour exécuter vos applications qui incluent Aspose.PDF.
 
-2. **Puis-je récupérer les valeurs de tous les champs de formulaire à la fois ?**
-   Oui, parcourez les champs en utilisant `pdfForm.FieldNames` et appliquer des techniques similaires pour chaque domaine.
+**Puis-je récupérer les valeurs de tous les champs de formulaire à la fois ?**  
+Oui, parcourez les champs en utilisant `pdfForm.FieldNames` et appliquer des techniques similaires pour chaque domaine.
 
-3. **Que faire si mon formulaire PDF comporte des structures imbriquées ou complexes ?**
-   Utilisez les méthodes de requête avancées fournies par Aspose.PDF pour naviguer dans ces complexités.
+**Que faire si mon formulaire PDF comporte des structures imbriquées ou complexes ?**  
+Utilisez les méthodes de requête avancées fournies par Aspose.PDF pour naviguer dans ces complexités.
 
-4. **Comment gérer les PDF cryptés ?**
-   Vous devrez d'abord décrypter le document en utilisant `pdfForm.Decrypt("password")`.
+**Comment gérer les PDF cryptés ?**  
+Vous devrez d'abord décrypter le document en utilisant `pdfForm.Decrypt("password")`.
 
-5. **Existe-t-il un moyen de mettre à jour les valeurs des champs de formulaire avec Aspose.PDF ?**
-   Absolument, utilisez des méthodes comme `pdfForm.SetField("field_name", "new_value")` pour modifier les champs existants.
+**Existe-t-il un moyen de mettre à jour les valeurs des champs de formulaire avec Aspose.PDF ?**  
+Absolument, utilisez des méthodes comme `pdfForm.SetField("field_name", "new_value")` pour modifier les champs existants.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

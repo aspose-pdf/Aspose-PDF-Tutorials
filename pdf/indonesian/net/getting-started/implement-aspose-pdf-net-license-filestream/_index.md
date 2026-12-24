@@ -156,20 +156,20 @@ Siap untuk meningkatkan keterampilan manipulasi PDF .NET Anda ke tingkat berikut
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah jika lisensi saya tidak dikenali?**
-   - Pastikan jalur berkas benar dan dapat diakses, dan periksa apakah lisensi belum kedaluwarsa atau rusak.
+**Bagaimana cara memecahkan masalah jika lisensi saya tidak dikenali?**  
+Pastikan jalur berkas benar dan dapat diakses, dan periksa apakah lisensi belum kedaluwarsa atau rusak.
 
-2. **Dapatkah saya menggunakan lisensi sementara untuk tujuan pengembangan?**
-   - Ya, Aspose menyediakan opsi lisensi sementara khusus untuk uji coba pengembangan.
+**Dapatkah saya menggunakan lisensi sementara untuk tujuan pengembangan?**  
+Ya, Aspose menyediakan opsi lisensi sementara khusus untuk uji coba pengembangan.
 
-3. **Apa keuntungan menggunakan FileStream untuk menetapkan lisensi?**
-   - Menawarkan fleksibilitas dalam mengelola berkas lisensi langsung dalam basis kode Anda, berguna untuk jalur berkas dinamis atau lingkungan aman.
+**Apa keuntungan menggunakan FileStream untuk menetapkan lisensi?**  
+Menawarkan fleksibilitas dalam mengelola berkas lisensi langsung dalam basis kode Anda, berguna untuk jalur berkas dinamis atau lingkungan aman.
 
-4. **Apakah ada batasan berapa banyak lisensi yang dapat saya beli untuk Aspose.PDF .NET?**
-   - Tidak ada batasan yang melekat; Anda dapat membeli beberapa lisensi sesuai kebutuhan untuk proyek atau tim yang berbeda.
+**Apakah ada batasan berapa banyak lisensi yang dapat saya beli untuk Aspose.PDF .NET?**  
+Tidak ada batasan yang melekat; Anda dapat membeli beberapa lisensi sesuai kebutuhan untuk proyek atau tim yang berbeda.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.PDF .NET?**
-   - Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan referensi API.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.PDF .NET?**  
+Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 

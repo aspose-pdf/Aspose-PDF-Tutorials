@@ -144,20 +144,20 @@ Tạo PDF với lề trang tùy chỉnh và vẽ đường là những tính nă
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
 
-2. **Tôi có thể thiết lập lề khác nhau cho mỗi trang không?**
-   - Có, bạn có thể tùy chỉnh `Margin` thuộc tính riêng lẻ cho từng trang trong tài liệu của bạn.
+**Tôi có thể thiết lập lề khác nhau cho mỗi trang không?**  
+Có, bạn có thể tùy chỉnh `Margin` thuộc tính riêng lẻ cho từng trang trong tài liệu của bạn.
 
-3. **Làm sao để đảm bảo các dòng của tôi có thể nhìn thấy trên nền?**
-   - Đặt màu đường thành màu tương phản bằng cách sử dụng `Color` tài sản của `Line` sự vật.
+**Làm sao để đảm bảo các dòng của tôi có thể nhìn thấy trên nền?**  
+Đặt màu đường thành màu tương phản bằng cách sử dụng `Color` tài sản của `Line` sự vật.
 
-4. **Aspose.PDF có miễn phí sử dụng không?**
-   - Bạn có thể sử dụng với giấy phép tạm thời hoặc mua phiên bản đầy đủ để có nhiều tính năng và hỗ trợ mở rộng.
+**Aspose.PDF có miễn phí sử dụng không?**  
+Bạn có thể sử dụng với giấy phép tạm thời hoặc mua phiên bản đầy đủ để có nhiều tính năng và hỗ trợ mở rộng.
 
-5. **Tôi có thể vẽ các hình dạng khác ngoài đường thẳng không?**
-   - Hoàn toàn đúng, Aspose.PDF hỗ trợ nhiều hình dạng khác nhau như hình chữ nhật, hình elip và hình đa giác.
+**Tôi có thể vẽ các hình dạng khác ngoài đường thẳng không?**  
+Hoàn toàn đúng, Aspose.PDF hỗ trợ nhiều hình dạng khác nhau như hình chữ nhật, hình elip và hình đa giác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

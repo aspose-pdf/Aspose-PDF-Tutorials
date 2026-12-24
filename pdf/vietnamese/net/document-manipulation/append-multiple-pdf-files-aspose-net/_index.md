@@ -149,16 +149,21 @@ Bạn đã học thành công cách thêm nhiều tệp PDF bằng thư viện .
 **Các bước tiếp theo**:Khám phá thêm nhiều tính năng của Aspose.PDF cho .NET và cân nhắc tích hợp chức năng này vào các dự án hoặc hệ thống lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi cần phiên bản .NET nào để sử dụng Aspose.PDF?**
-   - Bạn cần có .NET Framework 4.5 trở lên.
-2. **Tôi có thể thêm nhiều hơn ba tệp PDF cùng một lúc không?**
-   - Có, điều chỉnh kích thước của `portStreams` mảng theo đó.
-3. **Có cách nào để xem trước tệp PDF đã kết hợp trước khi lưu vĩnh viễn không?**
-   - Mặc dù Aspose.PDF không cung cấp phương pháp xem trước trực tiếp, bạn vẫn có thể xuất ra tệp tạm thời và mở để xem lại.
-4. **Tôi phải xử lý các tệp PDF được bảo vệ bằng mật khẩu như thế nào?**
-   - Sử dụng `PdfFileSecurity` lớp học kết hợp với `PdfFileEditor` để mở khóa tập tin trước khi thêm vào.
-5. **Có một số giải pháp thay thế cho Aspose.PDF để ghép các tệp PDF không?**
-   - Các lựa chọn thay thế bao gồm iTextSharp và PdfSharp, mặc dù chúng có thể thiếu các tính năng toàn diện mà Aspose.PDF cung cấp.
+
+**Tôi cần phiên bản .NET nào để sử dụng Aspose.PDF?**  
+Bạn cần có .NET Framework 4.5 trở lên.
+
+**Tôi có thể thêm nhiều hơn ba tệp PDF cùng một lúc không?**  
+Có, điều chỉnh kích thước của `portStreams` mảng theo đó.
+
+**Có cách nào để xem trước tệp PDF đã kết hợp trước khi lưu vĩnh viễn không?**  
+Mặc dù Aspose.PDF không cung cấp phương pháp xem trước trực tiếp, bạn vẫn có thể xuất ra tệp tạm thời và mở để xem lại.
+
+**Tôi phải xử lý các tệp PDF được bảo vệ bằng mật khẩu như thế nào?**  
+Sử dụng `PdfFileSecurity` lớp học kết hợp với `PdfFileEditor` để mở khóa tập tin trước khi thêm vào.
+
+**Có một số giải pháp thay thế cho Aspose.PDF để ghép các tệp PDF không?**  
+Các lựa chọn thay thế bao gồm iTextSharp và PdfSharp, mặc dù chúng có thể thiếu các tính năng toàn diện mà Aspose.PDF cung cấp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

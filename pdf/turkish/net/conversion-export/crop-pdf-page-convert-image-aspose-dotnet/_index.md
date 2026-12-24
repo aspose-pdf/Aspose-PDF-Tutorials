@@ -143,20 +143,21 @@ Aspose.PDF for .NET kullanarak bir PDF sayfasının bir bölgesini nasıl kırpa
 **Harekete Geçme Çağrısı:** Belge yönetimi süreçlerinizi kolaylaştırmak için bu teknikleri projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET kullanmanın faydaları nelerdir?**
-   - Dönüştürme, düzenleme ve işleme dahil olmak üzere güçlü PDF işleme yetenekleri sağlar.
 
-2. **Aspose.PDF ile daha büyük belgeleri nasıl verimli bir şekilde işleyebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için işlemleri parçalar veya gruplar halinde yapmayı düşünün.
+**Aspose.PDF for .NET kullanmanın faydaları nelerdir?**  
+Dönüştürme, düzenleme ve işleme dahil olmak üzere güçlü PDF işleme yetenekleri sağlar.
 
-3. **PDF'den oluşturulan görsellerin çözünürlüğünü ayarlayabilir miyim?**
-   - Evet, kullanın `Resolution` İstediğiniz görüntü kalitesi ayarlarını belirtmek için sınıf.
+**Aspose.PDF ile daha büyük belgeleri nasıl verimli bir şekilde işleyebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için işlemleri parçalar veya gruplar halinde yapmayı düşünün.
 
-4. **Aspose.PDF ile lisansları yönetmek için en iyi uygulama nedir?**
-   - Lisansınızı uygulamanızın yürütme yolunun başlangıcında ayarlayın ve doğrulayın.
+**PDF'den oluşturulan görsellerin çözünürlüğünü ayarlayabilir miyim?**  
+Evet, kullanın `Resolution` İstediğiniz görüntü kalitesi ayarlarını belirtmek için sınıf.
 
-5. **PDF'leri görsellere dönüştürürken sorunları nasıl giderebilirim?**
-   - Hata günlüklerini kontrol edin, doğru dosya yollarından emin olun ve tüm kaynakların uygun şekilde yönetildiğinden (örneğin, akışların kapatıldığından) emin olun.
+**Aspose.PDF ile lisansları yönetmek için en iyi uygulama nedir?**  
+Lisansınızı uygulamanızın yürütme yolunun başlangıcında ayarlayın ve doğrulayın.
+
+**PDF'leri görsellere dönüştürürken sorunları nasıl giderebilirim?**  
+Hata günlüklerini kontrol edin, doğru dosya yollarından emin olun ve tüm kaynakların uygun şekilde yönetildiğinden (örneğin, akışların kapatıldığından) emin olun.
 
 ## Kaynaklar
 Daha fazla araştırma ve destek için:

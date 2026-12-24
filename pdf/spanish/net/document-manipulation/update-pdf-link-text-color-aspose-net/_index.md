@@ -130,20 +130,21 @@ Ya aprendió a actualizar los colores del texto de los enlaces en archivos PDF c
 Como próximos pasos, considere explorar otras características de Aspose.PDF, como la manipulación de formularios o firmas digitales, para mejorar aún más las capacidades de su aplicación.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la función principal de Aspose.PDF para .NET?**
-   - Permite a los desarrolladores crear, modificar y manipular archivos PDF dentro de sus aplicaciones.
 
-2. **¿Puedo cambiar el color del texto en otras partes de un PDF?**
-   - Sí, se pueden utilizar métodos similares para actualizar el color de cualquier texto identificando su ubicación.
+**¿Cuál es la función principal de Aspose.PDF para .NET?**  
+Permite a los desarrolladores crear, modificar y manipular archivos PDF dentro de sus aplicaciones.
 
-3. **¿Qué pasa si mi documento contiene varias páginas con enlaces?**
-   - Necesitarás iterar a través de cada página y aplicar la misma lógica que se muestra.
+**¿Puedo cambiar el color del texto en otras partes de un PDF?**  
+Sí, se pueden utilizar métodos similares para actualizar el color de cualquier texto identificando su ubicación.
 
-4. **¿Cómo gestiono las licencias para uso comercial?**
-   - Visita [Portal de compras de Aspose](https://purchase.aspose.com/buy) para opciones de licencia.
+**¿Qué pasa si mi documento contiene varias páginas con enlaces?**  
+Necesitarás iterar a través de cada página y aplicar la misma lógica que se muestra.
 
-5. **¿Cuáles son algunos problemas comunes al actualizar los colores de los enlaces?**
-   - Asegúrese de que su área de búsqueda esté configurada correctamente y que las anotaciones estén identificadas con precisión para evitar que se pierdan fragmentos de texto.
+**¿Cómo gestiono las licencias para uso comercial?**  
+Visita [Portal de compras de Aspose](https://purchase.aspose.com/buy) para opciones de licencia.
+
+**¿Cuáles son algunos problemas comunes al actualizar los colores de los enlaces?**  
+Asegúrese de que su área de búsqueda esté configurada correctamente y que las anotaciones estén identificadas con precisión para evitar que se pierdan fragmentos de texto.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

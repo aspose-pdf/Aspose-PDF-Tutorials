@@ -151,16 +151,21 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.PDF f�
 - Försök att implementera dessa tekniker i dina egna projekt för att se hur de kan förbättra dokumenthanteringsprocesser.
 
 ## FAQ-sektion
-1. **Vad är en bildstämpel?**
-   - En bildstämpel är ett grafiskt element som läggs till i PDF-filer och används ofta för logotyper eller vattenstämplar.
-2. **Kan jag lägga till flera stämplar på samma sida?**
-   - Ja, du kan upprepa processen med att lägga till `ImageStamp` objekt till valfritt antal sidor.
-3. **Hur roterar jag en bildstämpel?**
-   - Använd `Rotate` egenskap för att ställa in olika vinklar, till exempel 90, 180 eller 270 grader.
-4. **Är det möjligt att justera stämpelns opacitet?**
-   - Absolut. Den `Opacity` Egenskapen varierar från 0 (helt transparent) till 1 (helt ogenomskinlig).
-5. **Var kan jag få tag på Aspose.PDF-biblioteket?**
-   - Ladda ner den via NuGet enligt beskrivningen tidigare eller besök [Asposes nedladdningssida](https://releases.aspose.com/pdf/net/).
+
+**Vad är en bildstämpel?**  
+En bildstämpel är ett grafiskt element som läggs till i PDF-filer och används ofta för logotyper eller vattenstämplar.
+
+**Kan jag lägga till flera stämplar på samma sida?**  
+Ja, du kan upprepa processen med att lägga till `ImageStamp` objekt till valfritt antal sidor.
+
+**Hur roterar jag en bildstämpel?**  
+Använd `Rotate` egenskap för att ställa in olika vinklar, till exempel 90, 180 eller 270 grader.
+
+**Är det möjligt att justera stämpelns opacitet?**  
+Absolut. Den `Opacity` Egenskapen varierar från 0 (helt transparent) till 1 (helt ogenomskinlig).
+
+**Var kan jag få tag på Aspose.PDF-biblioteket?**  
+Ladda ner den via NuGet enligt beskrivningen tidigare eller besök [Asposes nedladdningssida](https://releases.aspose.com/pdf/net/).
 
 ## Resurser
 - **Dokumentation:** [Aspose PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

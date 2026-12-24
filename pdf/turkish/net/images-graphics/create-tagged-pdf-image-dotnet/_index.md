@@ -127,16 +127,21 @@ Artık Aspose.PDF for .NET kullanarak gömülü resimlerle etiketli bir PDF olu�
 Mevcut belgeleri düzenleme veya formatlar arasında dönüştürme gibi Aspose.PDF'nin ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Etiketli PDF nedir?**
-   - Etiketli PDF, ekran okuyucuların belge içeriğini doğru bir şekilde yorumlamasına yardımcı olan yapısal bilgiler sağlar.
-2. **PDF'lerde neden yüksek çözünürlüklü görseller kullanmalıyız?**
-   - Yüksek çözünürlüklü görüntüler, erişilebilirlik ve kalite açısından kritik öneme sahip olan netlik ve ayrıntıyı garanti eder.
-3. **PDF'imdeki etiketleri özelleştirebilir miyim?**
-   - Evet, PDF'nizdeki çeşitli öğelere daha fazla bağlam sağlamak için özel etiketler atayabilirsiniz.
-4. **Aspose.PDF kullanmanın faydaları nelerdir?**
-   - Aspose.PDF, erişilebilirlik ve performansa odaklanarak PDF oluşturma, düzenleme ve dönüştürmeyi basitleştirir.
-5. **Aspose.PDF için lisanslama işlemini nasıl yaparım?**
-   - Ücretsiz denemeyle başlayabilir veya Aspose.PDF'nin tüm yeteneklerini keşfetmek için geçici lisans başvurusunda bulunabilirsiniz.
+
+**Etiketli PDF nedir?**  
+Etiketli PDF, ekran okuyucuların belge içeriğini doğru bir şekilde yorumlamasına yardımcı olan yapısal bilgiler sağlar.
+
+**PDF'lerde neden yüksek çözünürlüklü görseller kullanmalıyız?**  
+Yüksek çözünürlüklü görüntüler, erişilebilirlik ve kalite açısından kritik öneme sahip olan netlik ve ayrıntıyı garanti eder.
+
+**PDF'imdeki etiketleri özelleştirebilir miyim?**  
+Evet, PDF'nizdeki çeşitli öğelere daha fazla bağlam sağlamak için özel etiketler atayabilirsiniz.
+
+**Aspose.PDF kullanmanın faydaları nelerdir?**  
+Aspose.PDF, erişilebilirlik ve performansa odaklanarak PDF oluşturma, düzenleme ve dönüştürmeyi basitleştirir.
+
+**Aspose.PDF için lisanslama işlemini nasıl yaparım?**  
+Ücretsiz denemeyle başlayabilir veya Aspose.PDF'nin tüm yeteneklerini keşfetmek için geçici lisans başvurusunda bulunabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

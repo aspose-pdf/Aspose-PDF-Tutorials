@@ -145,20 +145,20 @@ Te animamos a implementar esta solución en tus proyectos y a comprobar cómo me
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF .NET?**
-   - Una biblioteca completa que permite a los desarrolladores crear, modificar, convertir e imprimir documentos PDF utilizando C# o VB.NET.
+**¿Qué es Aspose.PDF .NET?**  
+Una biblioteca completa que permite a los desarrolladores crear, modificar, convertir e imprimir documentos PDF utilizando C# o VB.NET.
 
-2. **¿Cómo manejo archivos PDF grandes con Aspose.PDF?**
-   - Utilice técnicas que hagan un uso eficiente de la memoria, como el procesamiento en fragmentos y el aprovechamiento de métodos asincrónicos.
+**¿Cómo manejo archivos PDF grandes con Aspose.PDF?**  
+Utilice técnicas que hagan un uso eficiente de la memoria, como el procesamiento en fragmentos y el aprovechamiento de métodos asincrónicos.
 
-3. **¿Puedo utilizar Aspose.PDF sin licencia para fines comerciales?**
-   - Hay una prueba gratuita disponible, pero para uso comercial necesitará comprar u obtener una licencia temporal.
+**¿Puedo utilizar Aspose.PDF sin licencia para fines comerciales?**  
+Hay una prueba gratuita disponible, pero para uso comercial necesitará comprar u obtener una licencia temporal.
 
-4. **¿Es posible insertar varias páginas en blanco al concatenar archivos PDF?**
-   - Sí, especifique la ruta a un documento en blanco de varias páginas o llame al `Concatenate` método secuencialmente con diferentes archivos en blanco.
+**¿Es posible insertar varias páginas en blanco al concatenar archivos PDF?**  
+Sí, especifique la ruta a un documento en blanco de varias páginas o llame al `Concatenate` método secuencialmente con diferentes archivos en blanco.
 
-5. **¿Cuáles son algunas alternativas a Aspose.PDF para .NET?**
-   - Bibliotecas como iTextSharp y PdfSharp ofrecen funcionalidades similares pero pueden diferir en características y términos de licencia.
+**¿Cuáles son algunas alternativas a Aspose.PDF para .NET?**  
+Bibliotecas como iTextSharp y PdfSharp ofrecen funcionalidades similares pero pueden diferir en características y términos de licencia.
 
 ## Recursos
 

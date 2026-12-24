@@ -153,16 +153,21 @@ Aspose.PDF 的功能远不止基本的 PDF 生成。以下是一些实际用例�
 使用 Aspose.PDF 在 .NET 中创建和配置带有单选按钮的 PDF 文档非常简单。通过学习本教程，您将掌握生成交互式 PDF 所需的技能，从而增强用户参与度并简化数据收集流程。继续探索 Aspose.PDF 的其他功能，获取更高级的文档操作能力。
 
 ## 常见问题解答部分
-1. **有哪些 Aspose.PDF for .NET 的替代品？**
-   - 替代方案包括 iTextSharp、PDFsharp 和 Docotic.Pdf。每个都有独特的功能和许可模式。
-2. **如何添加更多单选按钮选项？**
-   - 只需创建额外的 `RadioButtonOptionField` 实例并将它们添加到 `RadioButtonField`。
-3. **我可以进一步自定义单选按钮的外观吗？**
-   - 是的，探索 `RadioButtonOptionField` 用于高级造型。
-4. **Aspose.PDF适合大规模文档处理吗？**
-   - 当然，它的设计目的是高效处理大量 PDF 操作。
-5. **如何解决保存文档时出现的问题？**
-   - 检查文件路径并确保您拥有必要的权限。
+
+**有哪些 Aspose.PDF for .NET 的替代品？**  
+替代方案包括 iTextSharp、PDFsharp 和 Docotic.Pdf。每个都有独特的功能和许可模式。
+
+**如何添加更多单选按钮选项？**  
+只需创建额外的 `RadioButtonOptionField` 实例并将它们添加到 `RadioButtonField`。
+
+**我可以进一步自定义单选按钮的外观吗？**  
+是的，探索 `RadioButtonOptionField` 用于高级造型。
+
+**Aspose.PDF适合大规模文档处理吗？**  
+当然，它的设计目的是高效处理大量 PDF 操作。
+
+**如何解决保存文档时出现的问题？**  
+检查文件路径并确保您拥有必要的权限。
 
 ## 资源
 - **文档：** [Aspose.PDF .NET文档](https://reference.aspose.com/pdf/net/)

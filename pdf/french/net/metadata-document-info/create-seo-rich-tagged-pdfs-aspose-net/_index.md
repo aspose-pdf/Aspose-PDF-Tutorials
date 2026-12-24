@@ -167,20 +167,20 @@ Prêt à l'essayer ? Mettez en pratique ce que vous avez appris et constatez co
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un PDF balisé ?**
-   Un PDF balisé contient des éléments de structure logique tels que des titres, des paragraphes, etc., rendant le document accessible aux lecteurs d'écran.
+**Qu'est-ce qu'un PDF balisé ?**  
+Un PDF balisé contient des éléments de structure logique tels que des titres, des paragraphes, etc., rendant le document accessible aux lecteurs d'écran.
 
-2. **Comment Aspose.PDF améliore-t-il le référencement de mes documents ?**
-   En structurant le contenu de manière logique avec des balises, les moteurs de recherche peuvent mieux comprendre et indexer vos PDF.
+**Comment Aspose.PDF améliore-t-il le référencement de mes documents ?**  
+En structurant le contenu de manière logique avec des balises, les moteurs de recherche peuvent mieux comprendre et indexer vos PDF.
 
-3. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   Vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour explorer toutes les fonctionnalités.
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour explorer toutes les fonctionnalités.
 
-4. **Est-il nécessaire de définir la langue dans les PDF balisés ?**
-   Oui, le paramétrage de la langue du document permet aux technologies d’assistance de fournir un meilleur support.
+**Est-il nécessaire de définir la langue dans les PDF balisés ?**  
+Oui, le paramétrage de la langue du document permet aux technologies d’assistance de fournir un meilleur support.
 
-5. **Comment gérer efficacement des documents volumineux ?**
-   Optimisez l'utilisation des ressources et assurez une gestion adéquate de la mémoire au sein de votre application.
+**Comment gérer efficacement des documents volumineux ?**  
+Optimisez l'utilisation des ressources et assurez une gestion adéquate de la mémoire au sein de votre application.
 
 ## Ressources
 

@@ -132,20 +132,20 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam pr
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF jika sistem saya memiliki akses internet terbatas?**  
-   Anda dapat mengunduh paket dan dependensinya secara manual dari [Unduhan Aspose](https://releases.aspose.com/pdf/net/) lalu menambahkannya ke proyek Anda.
+**Bagaimana cara menginstal Aspose.PDF jika sistem saya memiliki akses internet terbatas?**  
+Anda dapat mengunduh paket dan dependensinya secara manual dari [Unduhan Aspose](https://releases.aspose.com/pdf/net/) lalu menambahkannya ke proyek Anda.
 
-2. **Apa saja masalah umum dengan pengambilan versi dalam proyek .NET?**  
-   Pastikan semua paket NuGet sudah diperbarui, karena pustaka yang ketinggalan zaman dapat menyebabkan ketidakkonsistenan dalam pengambilan data versi.
+**Apa saja masalah umum dengan pengambilan versi dalam proyek .NET?**  
+Pastikan semua paket NuGet sudah diperbarui, karena pustaka yang ketinggalan zaman dapat menyebabkan ketidakkonsistenan dalam pengambilan data versi.
 
-3. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
-   Ya, Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/pdf/net/) untuk mengevaluasi fitur sebelum membeli lisensi.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/pdf/net/) untuk mengevaluasi fitur sebelum membeli lisensi.
 
-4. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah dengan Aspose.PDF?**  
-   Kunjungi forum komunitas Aspose di [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dari pengembang dan staf dukungan Aspose.
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah dengan Aspose.PDF?**  
+Kunjungi forum komunitas Aspose di [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dari pengembang dan staf dukungan Aspose.
 
-5. **Apakah mungkin untuk mengambil informasi versi tanpa menggunakan Aspose.PDF?**  
-   Meskipun Anda dapat mengakses metadata rakitan langsung di .NET, memanfaatkan Aspose.PDF menyederhanakan proses dengan fungsionalitas tambahan terkait PDF.
+**Apakah mungkin untuk mengambil informasi versi tanpa menggunakan Aspose.PDF?**  
+Meskipun Anda dapat mengakses metadata rakitan langsung di .NET, memanfaatkan Aspose.PDF menyederhanakan proses dengan fungsionalitas tambahan terkait PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

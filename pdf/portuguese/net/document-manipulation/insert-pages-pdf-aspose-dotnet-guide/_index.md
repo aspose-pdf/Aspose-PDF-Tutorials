@@ -132,16 +132,21 @@ Neste tutorial, você aprendeu a inserir páginas em um PDF usando o Aspose.PDF 
 Pronto para experimentar? Implemente a solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso inserir páginas de vários PDFs em um documento?**  
-   Sim, processando sequencialmente cada arquivo de origem e ajustando os índices adequadamente.
-2. **E se eu encontrar um erro com os números das páginas?**  
-   Verifique novamente os intervalos de índice e certifique-se de que eles estejam dentro dos limites do total de páginas do seu documento.
-3. **Como posso lidar com arquivos PDF grandes de forma eficiente?**  
-   Use fluxos para minimizar o consumo de memória e considere processar em partes, se necessário.
-4. **Existe uma maneira de visualizar as alterações antes de salvar?**  
-   Atualmente, o Aspose.PDF não suporta visualizações ao vivo, mas você pode gerar saídas intermediárias para revisão.
-5. **Quais são os custos de licenciamento para uso comercial?**  
-   Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para planos de preços e opções detalhados.
+
+**Posso inserir páginas de vários PDFs em um documento?**  
+Sim, processando sequencialmente cada arquivo de origem e ajustando os índices adequadamente.
+
+**E se eu encontrar um erro com os números das páginas?**  
+Verifique novamente os intervalos de índice e certifique-se de que eles estejam dentro dos limites do total de páginas do seu documento.
+
+**Como posso lidar com arquivos PDF grandes de forma eficiente?**  
+Use fluxos para minimizar o consumo de memória e considere processar em partes, se necessário.
+
+**Existe uma maneira de visualizar as alterações antes de salvar?**  
+Atualmente, o Aspose.PDF não suporta visualizações ao vivo, mas você pode gerar saídas intermediárias para revisão.
+
+**Quais são os custos de licenciamento para uso comercial?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para planos de preços e opções detalhados.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

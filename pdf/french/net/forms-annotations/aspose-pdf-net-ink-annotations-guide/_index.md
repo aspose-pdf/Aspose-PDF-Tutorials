@@ -140,16 +140,21 @@ Vous avez appris à créer et configurer des annotations manuscrites avec Aspose
 Intégrez cette fonctionnalité à vos projets ou expérimentez différents styles d’annotation pour trouver ce qui correspond le mieux à vos besoins.
 
 ## Section FAQ
-1. **Qu'est-ce qu'une annotation à l'encre ?**
-   - Une fonctionnalité interactive permettant aux utilisateurs de dessiner à main levée sur une page PDF.
-2. **Puis-je personnaliser l’apparence des annotations à l’encre ?**
-   - Oui, les propriétés telles que la couleur, l'opacité et la largeur de la bordure peuvent être ajustées.
-3. **Comment gérer plusieurs chemins d’encre dans une annotation ?**
-   - Utilisez une liste pour gérer différents tableaux de points représentant différents chemins.
-4. **Quels sont les problèmes courants lors de l’ajout d’annotations à l’encre ?**
-   - Assurez-vous que les dimensions de la page sont correctement définies ; sinon, les annotations risquent de ne pas s'afficher comme prévu.
-5. **Aspose.PDF pour .NET est-il adapté aux applications commerciales ?**
-   - Absolument, il répond aux exigences de niveau entreprise avec des options de support et de licence disponibles.
+
+**Qu'est-ce qu'une annotation à l'encre ?**  
+Une fonctionnalité interactive permettant aux utilisateurs de dessiner à main levée sur une page PDF.
+
+**Puis-je personnaliser l’apparence des annotations à l’encre ?**  
+Oui, les propriétés telles que la couleur, l'opacité et la largeur de la bordure peuvent être ajustées.
+
+**Comment gérer plusieurs chemins d’encre dans une annotation ?**  
+Utilisez une liste pour gérer différents tableaux de points représentant différents chemins.
+
+**Quels sont les problèmes courants lors de l’ajout d’annotations à l’encre ?**  
+Assurez-vous que les dimensions de la page sont correctement définies ; sinon, les annotations risquent de ne pas s'afficher comme prévu.
+
+**Aspose.PDF pour .NET est-il adapté aux applications commerciales ?**  
+Absolument, il répond aux exigences de niveau entreprise avec des options de support et de licence disponibles.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

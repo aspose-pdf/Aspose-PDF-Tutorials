@@ -123,16 +123,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF-tabellen kunt maken en
 Klaar om je vaardigheden in PDF-verwerking naar een hoger niveau te tillen? Probeer deze technieken vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Hoe verwerk ik grote datasets in een PDF-tabel?**
-   - Overweeg de gegevens in stukken te verdelen en deze iteratief te verwerken om de prestaties te behouden.
-2. **Kan Aspose.PDF de tekstgrootte in cellen dynamisch aanpassen?**
-   - Ja, door in te stellen `AutoFitRows = true` op jouw `Table` voorwerp.
-3. **Is het mogelijk om cellen in een PDF-tabel samen te voegen?**
-   - Absoluut! Gebruik de `Row.Cells.Merge()` methode om indien nodig aangrenzende cellen te combineren.
-4. **Wat moet ik doen als mijn tabel niet op één pagina past?**
-   - Pas de kolombreedtes aan of verdeel de tabel over meerdere pagina's door op opeenvolgende pagina's nieuwe tabellen toe te voegen.
-5. **Waar kan ik aanvullende Aspose.PDF-documentatie en ondersteuning vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide gidsen en gebruik hun [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp.
+
+**Hoe verwerk ik grote datasets in een PDF-tabel?**  
+Overweeg de gegevens in stukken te verdelen en deze iteratief te verwerken om de prestaties te behouden.
+
+**Kan Aspose.PDF de tekstgrootte in cellen dynamisch aanpassen?**  
+Ja, door in te stellen `AutoFitRows = true` op jouw `Table` voorwerp.
+
+**Is het mogelijk om cellen in een PDF-tabel samen te voegen?**  
+Absoluut! Gebruik de `Row.Cells.Merge()` methode om indien nodig aangrenzende cellen te combineren.
+
+**Wat moet ik doen als mijn tabel niet op één pagina past?**  
+Pas de kolombreedtes aan of verdeel de tabel over meerdere pagina's door op opeenvolgende pagina's nieuwe tabellen toe te voegen.
+
+**Waar kan ik aanvullende Aspose.PDF-documentatie en ondersteuning vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide gidsen en gebruik hun [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/pdf/net/

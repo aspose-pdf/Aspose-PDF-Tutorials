@@ -147,16 +147,21 @@ Artık Aspose.PDF for .NET kullanarak PDF dosyalarından yer imlerini nasıl ç�
 Daha derinlere dalmaya hazır mısınız? Bu çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamaları içerisinde PDF düzenleme için kapsamlı işlevsellik sağlayan bir kütüphane.
-2. **Yer imlerini çıkarırken istisnaları nasıl ele alırım?**
-   - Çalışma zamanı hatalarını etkili bir şekilde yönetmek için kodunuzu try-catch blokları içine sarın.
-3. **Şifrelenmiş PDF'lerden yer imlerini çıkarabilir miyim?**
-   - Evet, ancak öncelikle Aspose.PDF'in şifre çözme yöntemlerini kullanarak belgenin şifresini çözmeniz gerekecektir.
-4. **Yer imlerini çıkarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış yollar veya izinler nedeniyle dosya bulunamadı veya erişim engellendi hataları oluşabilir.
-5. **PDF'e yeni bir yer imi nasıl eklerim?**
-   - Kullanmak `PdfBookmarkEditor.CreateBookmarks()` Yer imlerini programlı olarak ekleme yöntemi.
+
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamaları içerisinde PDF düzenleme için kapsamlı işlevsellik sağlayan bir kütüphane.
+
+**Yer imlerini çıkarırken istisnaları nasıl ele alırım?**  
+Çalışma zamanı hatalarını etkili bir şekilde yönetmek için kodunuzu try-catch blokları içine sarın.
+
+**Şifrelenmiş PDF'lerden yer imlerini çıkarabilir miyim?**  
+Evet, ancak öncelikle Aspose.PDF'in şifre çözme yöntemlerini kullanarak belgenin şifresini çözmeniz gerekecektir.
+
+**Yer imlerini çıkarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış yollar veya izinler nedeniyle dosya bulunamadı veya erişim engellendi hataları oluşabilir.
+
+**PDF'e yeni bir yer imi nasıl eklerim?**  
+Kullanmak `PdfBookmarkEditor.CreateBookmarks()` Yer imlerini programlı olarak ekleme yöntemi.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

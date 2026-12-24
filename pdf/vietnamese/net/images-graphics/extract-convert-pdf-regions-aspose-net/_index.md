@@ -172,20 +172,20 @@ Sẵn sàng nâng cao kỹ năng xử lý PDF của bạn lên một tầm cao m
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF .NET được sử dụng để làm gì?**
-   - Aspose.PDF cho .NET cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo chương trình.
+**Aspose.PDF .NET được sử dụng để làm gì?**  
+Aspose.PDF cho .NET cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo chương trình.
 
-2. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách đóng luồng nhanh chóng và quản lý cẩn thận các hoạt động tốn nhiều tài nguyên.
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách đóng luồng nhanh chóng và quản lý cẩn thận các hoạt động tốn nhiều tài nguyên.
 
-3. **Tôi có thể trích xuất văn bản từ một vùng cụ thể của trang PDF không?**
-   - Có, sử dụng `PdfExtractor` lớp cùng với tọa độ được xác định trong `MovePosition`.
+**Tôi có thể trích xuất văn bản từ một vùng cụ thể của trang PDF không?**  
+Có, sử dụng `PdfExtractor` lớp cùng với tọa độ được xác định trong `MovePosition`.
 
-4. **Có thể chuyển đổi nhiều vùng thành hình ảnh cùng lúc không?**
-   - Trong khi ví dụ hiện tại xử lý từng vùng một, bạn có thể lặp qua nhiều vùng bằng cách điều chỉnh vị trí cho phù hợp.
+**Có thể chuyển đổi nhiều vùng thành hình ảnh cùng lúc không?**  
+Trong khi ví dụ hiện tại xử lý từng vùng một, bạn có thể lặp qua nhiều vùng bằng cách điều chỉnh vị trí cho phù hợp.
 
-5. **Aspose.PDF hỗ trợ chuyển đổi những định dạng hình ảnh nào?**
-   - Nó hỗ trợ nhiều định dạng như JPEG, PNG, BMP và TIFF.
+**Aspose.PDF hỗ trợ chuyển đổi những định dạng hình ảnh nào?**  
+Nó hỗ trợ nhiều định dạng như JPEG, PNG, BMP và TIFF.
 
 ## Tài nguyên
 

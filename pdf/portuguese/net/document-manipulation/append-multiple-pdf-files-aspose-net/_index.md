@@ -149,16 +149,21 @@ Você aprendeu com sucesso a anexar vários arquivos PDF usando a biblioteca .NE
 **Próximos passos**Explore mais recursos do Aspose.PDF para .NET e considere integrar essa funcionalidade em projetos ou sistemas maiores.
 
 ## Seção de perguntas frequentes
-1. **Qual versão do .NET preciso para usar o Aspose.PDF?**
-   - Você precisa do .NET Framework 4.5 ou posterior.
-2. **Posso anexar mais de três arquivos PDF de uma só vez?**
-   - Sim, ajuste o tamanho de `portStreams` matriz de acordo.
-3. **Existe uma maneira de visualizar o PDF combinado antes de salvá-lo permanentemente?**
-   - Embora o Aspose.PDF não forneça um método de visualização direta, você pode gerar um arquivo temporário e abri-lo para revisão.
-4. **Como lidar com PDFs protegidos por senha?**
-   - Usar `PdfFileSecurity` classe em conjunto com `PdfFileEditor` para desbloquear arquivos antes de anexá-los.
-5. **Quais são algumas alternativas ao Aspose.PDF para mesclar PDFs?**
-   - Alternativas incluem iTextSharp e PdfSharp, embora possam não ter os recursos abrangentes oferecidos pelo Aspose.PDF.
+
+**Qual versão do .NET preciso para usar o Aspose.PDF?**  
+Você precisa do .NET Framework 4.5 ou posterior.
+
+**Posso anexar mais de três arquivos PDF de uma só vez?**  
+Sim, ajuste o tamanho de `portStreams` matriz de acordo.
+
+**Existe uma maneira de visualizar o PDF combinado antes de salvá-lo permanentemente?**  
+Embora o Aspose.PDF não forneça um método de visualização direta, você pode gerar um arquivo temporário e abri-lo para revisão.
+
+**Como lidar com PDFs protegidos por senha?**  
+Usar `PdfFileSecurity` classe em conjunto com `PdfFileEditor` para desbloquear arquivos antes de anexá-los.
+
+**Quais são algumas alternativas ao Aspose.PDF para mesclar PDFs?**  
+Alternativas incluem iTextSharp e PdfSharp, embora possam não ter os recursos abrangentes oferecidos pelo Aspose.PDF.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

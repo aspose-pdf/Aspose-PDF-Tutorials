@@ -155,20 +155,20 @@ tym samouczku nauczyłeś się, jak używać Aspose.PDF dla Java do optymalizacj
 
 ## Sekcja FAQ
 
-1. **Jak zintegrować Aspose.PDF z innymi systemami?**
-   - Użyj rozbudowanego interfejsu API Aspose.PDF do programowej interakcji z plikami PDF w ramach istniejącej architektury systemu.
+**Jak zintegrować Aspose.PDF z innymi systemami?**  
+Użyj rozbudowanego interfejsu API Aspose.PDF do programowej interakcji z plikami PDF w ramach istniejącej architektury systemu.
 
-2. **Czy mogę zautomatyzować zadania optymalizacji plików PDF?**
-   - Tak, możesz tworzyć skrypty i planować te zadania, korzystając z narzędzi do obsługi współbieżności w Javie lub zewnętrznych narzędzi do planowania.
+**Czy mogę zautomatyzować zadania optymalizacji plików PDF?**  
+Tak, możesz tworzyć skrypty i planować te zadania, korzystając z narzędzi do obsługi współbieżności w Javie lub zewnętrznych narzędzi do planowania.
 
-3. **Jakie są ograniczenia bezpłatnej licencji próbnej?**
-   - W ramach bezpłatnego okresu próbnego mogą obowiązywać ograniczenia dotyczące rozmiaru pliku lub liczby przetwarzanych dokumentów. Szczegółowe informacje można znaleźć w dokumentacji licencyjnej Aspose.
+**Jakie są ograniczenia bezpłatnej licencji próbnej?**  
+W ramach bezpłatnego okresu próbnego mogą obowiązywać ograniczenia dotyczące rozmiaru pliku lub liczby przetwarzanych dokumentów. Szczegółowe informacje można znaleźć w dokumentacji licencyjnej Aspose.
 
-4. **Jak obsługiwać bardzo duże pliki PDF za pomocą Aspose.PDF?**
-   - Warto rozważyć przetwarzanie ich w częściach, zwłaszcza gdy masz do czynienia z zadaniami wymagającymi dużej ilości pamięci, takimi jak kompresja obrazu.
+**Jak obsługiwać bardzo duże pliki PDF za pomocą Aspose.PDF?**  
+Warto rozważyć przetwarzanie ich w częściach, zwłaszcza gdy masz do czynienia z zadaniami wymagającymi dużej ilości pamięci, takimi jak kompresja obrazu.
 
-5. **Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.PDF?**
-   - Odkryj [oficjalna dokumentacja](https://reference.aspose.com/pdf/java/) aby uzyskać pełną listę możliwości i przykładów.
+**Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.PDF?**  
+Odkryj [oficjalna dokumentacja](https://reference.aspose.com/pdf/java/) aby uzyskać pełną listę możliwości i przykładów.
 
 ## Zasoby
 

@@ -156,20 +156,21 @@ To ensure smooth application performance when generating PDFs, consider:
 You’ve learned how to use Aspose.PDF for Java to create PDF documents with diagonal lines spanning the entire page. This feature enhances your document’s visual appeal and functionality. Next, explore more advanced features of Aspose.PDF or integrate this capability into a larger project to see its full potential.
 
 ## FAQ Section
-1. **Can I use this code for other shapes?**
-   Yes, Aspose.PDF supports various drawing objects like rectangles, ellipses, and polygons.
 
-2. **What if my lines don’t span the entire page?**
-   Double-check your margin settings and ensure your `Graph` dimensions match the full page size.
+**Can I use this code for other shapes?**  
+Yes, Aspose.PDF supports various drawing objects like rectangles, ellipses, and polygons.
 
-3. **How do I handle exceptions in this process?**
-   Surround your code with try-catch blocks to manage potential errors gracefully.
+**What if my lines don’t span the entire page?**  
+Double-check your margin settings and ensure your `Graph` dimensions match the full page size.
 
-4. **Can Aspose.PDF draw curves or arcs?**
-   Yes, it provides classes for drawing complex shapes beyond straight lines.
+**How do I handle exceptions in this process?**  
+Surround your code with try-catch blocks to manage potential errors gracefully.
 
-5. **Where can I find more examples of using Aspose.PDF?**
-   The [Aspose.PDF Java Docs](https://reference.aspose.com/pdf/java/) offer extensive guides and code samples.
+**Can Aspose.PDF draw curves or arcs?**  
+Yes, it provides classes for drawing complex shapes beyond straight lines.
+
+**Where can I find more examples of using Aspose.PDF?**  
+The [Aspose.PDF Java Docs](https://reference.aspose.com/pdf/java/) offer extensive guides and code samples.
 
 ## Resources
 - **Documentation**: Explore comprehensive guides at [Aspose.PDF Java Docs](https://reference.aspose.com/pdf/java/).

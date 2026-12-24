@@ -156,20 +156,20 @@ Redo att ta nästa steg? Implementera dessa lösningar i dina projekt och se ski
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF om mitt projekt använder .NET Core?**  
-   Använd .NET CLI med `dotnet add package Aspose.PDF`.
+**Hur installerar jag Aspose.PDF om mitt projekt använder .NET Core?**  
+Använd .NET CLI med `dotnet add package Aspose.PDF`.
 
-2. **Kan jag ändra flera bokmärken samtidigt?**  
-   Ja, använd en loop för att iterera och ändra varje bokmärke efter behov.
+**Kan jag ändra flera bokmärken samtidigt?**  
+Ja, använd en loop för att iterera och ändra varje bokmärke efter behov.
 
-3. **Vad ska jag göra om bokmärkets titel inte finns?**  
-   Se till att dina indata matchar befintliga titlar eller hantera undantag på rätt sätt i din kod.
+**Vad ska jag göra om bokmärkets titel inte finns?**  
+Se till att dina indata matchar befintliga titlar eller hantera undantag på rätt sätt i din kod.
 
-4. **Är Aspose.PDF för .NET kompatibelt med alla versioner av .NET Framework?**  
-   Den stöder olika .NET-ramverk; kontrollera kompatibilitetsinformation på [Asposes officiella webbplats](https://reference.aspose.com/pdf/net/).
+**Är Aspose.PDF för .NET kompatibelt med alla versioner av .NET Framework?**  
+Den stöder olika .NET-ramverk; kontrollera kompatibilitetsinformation på [Asposes officiella webbplats](https://reference.aspose.com/pdf/net/).
 
-5. **Hur kan jag optimera prestandan vid bearbetning av stora PDF-filer?**  
-   Överväg batchåtgärder och korrekta minneshanteringsmetoder enligt beskrivningen ovan.
+**Hur kan jag optimera prestandan vid bearbetning av stora PDF-filer?**  
+Överväg batchåtgärder och korrekta minneshanteringsmetoder enligt beskrivningen ovan.
 
 ## Resurser
 

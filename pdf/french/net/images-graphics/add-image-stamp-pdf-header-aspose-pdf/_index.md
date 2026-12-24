@@ -151,16 +151,21 @@ Pour les fichiers PDF volumineux, optimisez les performances en :
 Vous avez appris à ajouter des tampons d'image personnalisés à vos en-têtes PDF avec Aspose.PDF pour .NET. De la configuration de la bibliothèque à l'implémentation et à la gestion des chemins d'accès aux fichiers, vous êtes prêt à enrichir vos PDF avec des touches professionnelles. N'hésitez pas à explorer d'autres fonctionnalités, comme la fusion ou le chiffrement de PDF.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque pour manipuler des documents PDF dans des applications .NET.
-2. **Comment ajouter un tampon d'image à une page spécifique au lieu de toutes les pages ?**
-   - Accéder au souhaité `Page` objet de `pdfDocument.Pages` et appliquer `AddStamp`.
-3. **Puis-je utiliser Aspose.PDF à des fins commerciales ?**
-   - Oui, avec une licence achetée ou temporaire.
-4. **Quels formats d’image sont pris en charge par ImageStamp ?**
-   - Les formats tels que JPEG, PNG, BMP, etc. sont pris en charge.
-5. **Comment résoudre les erreurs de chemin de fichier lors de l’enregistrement de documents ?**
-   - Assurez-vous que le répertoire de sortie existe et que les chemins sont correctement configurés.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque pour manipuler des documents PDF dans des applications .NET.
+
+**Comment ajouter un tampon d'image à une page spécifique au lieu de toutes les pages ?**  
+Accéder au souhaité `Page` objet de `pdfDocument.Pages` et appliquer `AddStamp`.
+
+**Puis-je utiliser Aspose.PDF à des fins commerciales ?**  
+Oui, avec une licence achetée ou temporaire.
+
+**Quels formats d’image sont pris en charge par ImageStamp ?**  
+Les formats tels que JPEG, PNG, BMP, etc. sont pris en charge.
+
+**Comment résoudre les erreurs de chemin de fichier lors de l’enregistrement de documents ?**  
+Assurez-vous que le répertoire de sortie existe et que les chemins sont correctement configurés.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

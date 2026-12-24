@@ -146,16 +146,20 @@ Du har nu bemästrat hur man laddar, modifierar och sparar PDF-formulär med Asp
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Använd minneseffektiva metoder som streaming när det är möjligt och se till att stänga dokument snabbt.
-2. **Kan jag ändra formulärfält som inte är textfält med Aspose.PDF?**
-   - Ja, den stöder olika fälttyper, inklusive kryssrutor och radioknappar.
-3. **Finns det något sätt att lägga till nya formulärfält i en befintlig PDF?**
-   - Absolut! Du kan skapa och lägga till nya fält efter behov.
-4. **Vad händer om min licens löper ut under utvecklingen?**
-   - Kontakta Aspose-supporten för hjälp eller för att uppgradera din licens innan den löper ut.
-5. **Hur felsöker jag fel vid dokumentinläsning?**
-   - Se till att filsökvägen är korrekt och kontrollera om PDF-formatet stöds av Aspose.PDF.
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Använd minneseffektiva metoder som streaming när det är möjligt och se till att stänga dokument snabbt.
+
+**Kan jag ändra formulärfält som inte är textfält med Aspose.PDF?**  
+Ja, den stöder olika fälttyper, inklusive kryssrutor och radioknappar.
+
+**Finns det något sätt att lägga till nya formulärfält i en befintlig PDF?**  
+Absolut! Du kan skapa och lägga till nya fält efter behov.
+
+**Vad händer om min licens löper ut under utvecklingen?**  
+Kontakta Aspose-supporten för hjälp eller för att uppgradera din licens innan den löper ut.
+
+**Hur felsöker jag fel vid dokumentinläsning?**  
+Se till att filsökvägen är korrekt och kontrollera om PDF-formatet stöds av Aspose.PDF.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

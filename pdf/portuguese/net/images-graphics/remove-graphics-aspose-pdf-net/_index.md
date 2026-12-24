@@ -129,16 +129,21 @@ Neste guia, exploramos como remover gráficos de PDFs usando o Aspose.PDF para .
 **Chamada para ação:** Experimente implementar esta solução em seus projetos hoje mesmo para ver como ela melhora o manuseio de documentos!
 
 ## Seção de perguntas frequentes
-1. **Posso remover gráficos de qualquer PDF?**
-   - Sim, desde que o documento esteja acessível e não criptografado.
-2. **E se o tamanho do meu documento não diminuir após a remoção dos gráficos?**
-   - Verifique se há outros elementos que ainda podem estar contribuindo para o tamanho do arquivo.
-3. **Como lidar com documentos com muitas páginas de forma eficiente?**
-   - Considere o processamento em lotes ou o uso de multithreading quando aplicável.
-4. **É possível automatizar esse processo para vários arquivos?**
-   - Sim, crie um script para percorrer diretórios de PDFs e aplicar a lógica de remoção.
-5. **Onde posso encontrar exemplos mais complexos?**
-   - Visita [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para cenários avançados e exemplos de código.
+
+**Posso remover gráficos de qualquer PDF?**  
+Sim, desde que o documento esteja acessível e não criptografado.
+
+**E se o tamanho do meu documento não diminuir após a remoção dos gráficos?**  
+Verifique se há outros elementos que ainda podem estar contribuindo para o tamanho do arquivo.
+
+**Como lidar com documentos com muitas páginas de forma eficiente?**  
+Considere o processamento em lotes ou o uso de multithreading quando aplicável.
+
+**É possível automatizar esse processo para vários arquivos?**  
+Sim, crie um script para percorrer diretórios de PDFs e aplicar a lógica de remoção.
+
+**Onde posso encontrar exemplos mais complexos?**  
+Visita [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para cenários avançados e exemplos de código.
 
 ## Recursos
 - **Documentação:** [Saiba mais sobre o Aspose.PDF](https://reference.aspose.com/pdf/net/)

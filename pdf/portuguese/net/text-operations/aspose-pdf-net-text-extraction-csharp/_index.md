@@ -154,20 +154,20 @@ Neste tutorial, exploramos como usar o Aspose.PDF para .NET para extrair texto d
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - É uma biblioteca que permite aos desenvolvedores criar, modificar e extrair dados de arquivos PDF usando o .NET.
+**O que é Aspose.PDF para .NET?**  
+É uma biblioteca que permite aos desenvolvedores criar, modificar e extrair dados de arquivos PDF usando o .NET.
 
-2. **Como lidar com PDFs grandes de forma eficiente?**
-   - Considere extrair o texto em pedaços ou páginas menores para gerenciar o uso de memória.
+**Como lidar com PDFs grandes de forma eficiente?**  
+Considere extrair o texto em pedaços ou páginas menores para gerenciar o uso de memória.
 
-3. **O Aspose.PDF pode funcionar com PDFs criptografados?**
-   - Sim, mas você precisará da senha de descriptografia para abri-los e processá-los.
+**O Aspose.PDF pode funcionar com PDFs criptografados?**  
+Sim, mas você precisará da senha de descriptografia para abri-los e processá-los.
 
-4. **Quais são os problemas comuns ao usar o Aspose.PDF para .NET?**
-   - Certifique-se de ter a configuração de licença correta caso encontre limitações em uma versão de teste.
+**Quais são os problemas comuns ao usar o Aspose.PDF para .NET?**  
+Certifique-se de ter a configuração de licença correta caso encontre limitações em uma versão de teste.
 
-5. **Como posso melhorar a precisão da extração?**
-   - Usar `TextExtractionOptions.TextFormattingMode.Pure` para manter a formatação original, o que geralmente melhora a precisão.
+**Como posso melhorar a precisão da extração?**  
+Usar `TextExtractionOptions.TextFormattingMode.Pure` para manter a formatação original, o que geralmente melhora a precisão.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

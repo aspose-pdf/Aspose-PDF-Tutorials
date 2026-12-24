@@ -147,16 +147,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan állíthatod be hatékonyan a kéto
 Részletesebb példákért és speciális funkciókért látogassa meg a következőt: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/).
 
 ## GYIK szekció (H2)
-1. **Hogyan kezelhetek nagyméretű dokumentumokat az Aspose.PDF segítségével?**
-   - Bontsd le a feldolgozást kisebb feladatokra a memóriahasználat hatékony kezelése érdekében.
-2. **Beállíthatok duplex tulajdonságokat új dokumentum létrehozása nélkül?**
-   - Igen, használom `PdfContentEditor` a meglévő PDF-ek nyomtatási beállításainak módosításához.
-3. **Milyen korlátai vannak az Aspose.PDF .NET-hez való használatának?**
-   - Bár hatékony, a próbaverzión túli összes funkció használatához licenc szükséges.
-4. **Hogyan oldhatom meg a kétoldalas beállításokkal kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a dokumentum tulajdonságai megfelelően vannak igazítva, és ellenőrizze, hogy nincsenek-e ütköző megjelenítői beállítások.
-5. **Hol találok további példákat az Aspose.PDF implementációkra?**
-   - Fedezze fel a [hivatalos példák](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) a GitHub-on, vagy tekintse meg a [dokumentáció](https://reference.aspose.com/pdf/net/).
+
+**Hogyan kezelhetek nagyméretű dokumentumokat az Aspose.PDF segítségével?**  
+Bontsd le a feldolgozást kisebb feladatokra a memóriahasználat hatékony kezelése érdekében.
+
+**Beállíthatok duplex tulajdonságokat új dokumentum létrehozása nélkül?**  
+Igen, használom `PdfContentEditor` a meglévő PDF-ek nyomtatási beállításainak módosításához.
+
+**Milyen korlátai vannak az Aspose.PDF .NET-hez való használatának?**  
+Bár hatékony, a próbaverzión túli összes funkció használatához licenc szükséges.
+
+**Hogyan oldhatom meg a kétoldalas beállításokkal kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a dokumentum tulajdonságai megfelelően vannak igazítva, és ellenőrizze, hogy nincsenek-e ütköző megjelenítői beállítások.
+
+**Hol találok további példákat az Aspose.PDF implementációkra?**  
+Fedezze fel a [hivatalos példák](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) a GitHub-on, vagy tekintse meg a [dokumentáció](https://reference.aspose.com/pdf/net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET referenciafájlhoz](https://reference.aspose.com/pdf/net/)

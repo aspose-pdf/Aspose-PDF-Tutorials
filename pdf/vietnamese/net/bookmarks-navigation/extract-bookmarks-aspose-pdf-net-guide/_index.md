@@ -147,16 +147,21 @@ Bây giờ bạn đã biết cách trích xuất dấu trang từ các tệp PDF
 Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện cung cấp chức năng toàn diện để xử lý PDF trong các ứng dụng .NET.
-2. **Tôi phải xử lý những trường hợp ngoại lệ khi trích xuất dấu trang như thế nào?**
-   - Bọc mã của bạn trong các khối try-catch để quản lý hiệu quả mọi lỗi thời gian chạy.
-3. **Tôi có thể trích xuất dấu trang từ các tệp PDF được mã hóa không?**
-   - Có, nhưng trước tiên bạn cần giải mã tài liệu bằng phương pháp giải mã của Aspose.PDF.
-4. **Một số vấn đề thường gặp khi trích xuất dấu trang là gì?**
-   - Có thể xảy ra lỗi không tìm thấy tệp hoặc quyền truy cập bị từ chối do đường dẫn hoặc quyền không đúng.
-5. **Làm thế nào để thêm dấu trang mới vào PDF?**
-   - Sử dụng `PdfBookmarkEditor.CreateBookmarks()` phương pháp thêm dấu trang theo chương trình.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện cung cấp chức năng toàn diện để xử lý PDF trong các ứng dụng .NET.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi trích xuất dấu trang như thế nào?**  
+Bọc mã của bạn trong các khối try-catch để quản lý hiệu quả mọi lỗi thời gian chạy.
+
+**Tôi có thể trích xuất dấu trang từ các tệp PDF được mã hóa không?**  
+Có, nhưng trước tiên bạn cần giải mã tài liệu bằng phương pháp giải mã của Aspose.PDF.
+
+**Một số vấn đề thường gặp khi trích xuất dấu trang là gì?**  
+Có thể xảy ra lỗi không tìm thấy tệp hoặc quyền truy cập bị từ chối do đường dẫn hoặc quyền không đúng.
+
+**Làm thế nào để thêm dấu trang mới vào PDF?**  
+Sử dụng `PdfBookmarkEditor.CreateBookmarks()` phương pháp thêm dấu trang theo chương trình.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

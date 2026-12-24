@@ -120,16 +120,21 @@ Artık Aspose.PDF for .NET kullanarak bir PDF'deki görselleri nasıl değiştir
 Bir sonraki seviyeye geçmeye hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET ne için kullanılır?**
-   - PDF dosyalarını programlı olarak oluşturmak ve düzenlemek için kapsamlı bir kütüphanedir.
-2. **PDF'imin herhangi bir sayfasındaki görselleri değiştirebilir miyim?**
-   - Evet, belirtilen herhangi bir sayfadaki görselleri doğru dizini kullanarak değiştirebilirsiniz.
-3. **Bir belgede birden fazla resim değiştirme işlemini nasıl yaparım?**
-   - Her sayfanın kaynaklarını inceleyin ve gerektiği gibi değişiklikleri uygulayın.
-4. **Değiştirilen resim orijinalinden daha büyük olursa ne olur?**
-   - Ölçeklemeyi kütüphane yönetir, ancak en iyi sonuçları elde etmek için düzen ayarlarını düzenlemeniz gerekebilir.
-5. **Aspose.PDF ile kullanabileceğim resim formatlarında herhangi bir sınırlama var mı?**
-   - Desteklenen formatlar arasında JPEG, PNG, BMP ve GIF gibi formatlar yer almaktadır.
+
+**Aspose.PDF for .NET ne için kullanılır?**  
+PDF dosyalarını programlı olarak oluşturmak ve düzenlemek için kapsamlı bir kütüphanedir.
+
+**PDF'imin herhangi bir sayfasındaki görselleri değiştirebilir miyim?**  
+Evet, belirtilen herhangi bir sayfadaki görselleri doğru dizini kullanarak değiştirebilirsiniz.
+
+**Bir belgede birden fazla resim değiştirme işlemini nasıl yaparım?**  
+Her sayfanın kaynaklarını inceleyin ve gerektiği gibi değişiklikleri uygulayın.
+
+**Değiştirilen resim orijinalinden daha büyük olursa ne olur?**  
+Ölçeklemeyi kütüphane yönetir, ancak en iyi sonuçları elde etmek için düzen ayarlarını düzenlemeniz gerekebilir.
+
+**Aspose.PDF ile kullanabileceğim resim formatlarında herhangi bir sınırlama var mı?**  
+Desteklenen formatlar arasında JPEG, PNG, BMP ve GIF gibi formatlar yer almaktadır.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

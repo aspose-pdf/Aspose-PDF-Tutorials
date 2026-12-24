@@ -147,20 +147,20 @@ Siap menerapkan solusi ini? Mulailah bereksperimen dan lihat bagaimana Anda dapa
 
 ## Bagian FAQ
 
-1. **Apa itu lisensi terukur di Aspose.PDF?**
-   - Lisensi terukur membatasi penggunaan berdasarkan parameter tertentu, sehingga memungkinkan uji coba dengan batasan.
-   
-2. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan pengelola paket NuGet atau .NET CLI seperti yang dijelaskan di atas.
+**Apa itu lisensi terukur di Aspose.PDF?**  
+Lisensi terukur membatasi penggunaan berdasarkan parameter tertentu, sehingga memungkinkan uji coba dengan batasan.
 
-3. **Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**
-   - Ya, tetapi Anda akan menghadapi batasan evaluasi seperti tanda air dan batasan pemrosesan halaman.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan pengelola paket NuGet atau .NET CLI seperti yang dijelaskan di atas.
 
-4. **Bagaimana cara mengambil metadata dari PDF menggunakan Aspose.PDF?**
-   - Gunakan `Document.Info` properti untuk mengakses berbagai detail dokumen seperti penulis atau tanggal pembuatan.
+**Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**  
+Ya, tetapi Anda akan menghadapi batasan evaluasi seperti tanda air dan batasan pemrosesan halaman.
 
-5. **Apakah ada dukungan untuk .NET Core dengan Aspose.PDF?**
-   - Ya, Aspose.PDF kompatibel dengan .NET Standard dan dengan demikian berfungsi pada proyek .NET Core.
+**Bagaimana cara mengambil metadata dari PDF menggunakan Aspose.PDF?**  
+Gunakan `Document.Info` properti untuk mengakses berbagai detail dokumen seperti penulis atau tanggal pembuatan.
+
+**Apakah ada dukungan untuk .NET Core dengan Aspose.PDF?**  
+Ya, Aspose.PDF kompatibel dengan .NET Standard dan dengan demikian berfungsi pada proyek .NET Core.
 
 ## Sumber daya
 

@@ -121,16 +121,21 @@ You've now learned how to update PDF page dimensions using Aspose.PDF for .NET. 
 **Next Steps:** Consider exploring more advanced features of Aspose.PDF, such as merging documents or adding watermarks, to enhance your applications.
 
 ## FAQ Section
-1. **What is the A4 page size in points?**
-   - A4 dimensions are 842.4 x 597.6 points (width x height).
-2. **Can I update multiple pages at once with Aspose.PDF?**
-   - Yes, iterate over `PageCollection` to modify several pages.
-3. **How do I handle large PDF files efficiently in .NET?**
-   - Use memory-efficient techniques and batch processing.
-4. **What should I do if my license is expiring soon?**
-   - Renew your Aspose.PDF license to continue using the full features without limitations.
-5. **Can this method be used for non-A4 sizes?**
-   - Absolutely, adjust the `SetPageSize` parameters as needed for different dimensions.
+
+**What is the A4 page size in points?**  
+A4 dimensions are 842.4 x 597.6 points (width x height).
+
+**Can I update multiple pages at once with Aspose.PDF?**  
+Yes, iterate over `PageCollection` to modify several pages.
+
+**How do I handle large PDF files efficiently in .NET?**  
+Use memory-efficient techniques and batch processing.
+
+**What should I do if my license is expiring soon?**  
+Renew your Aspose.PDF license to continue using the full features without limitations.
+
+**Can this method be used for non-A4 sizes?**  
+Absolutely, adjust the `SetPageSize` parameters as needed for different dimensions.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

@@ -151,16 +151,21 @@ if (!Directory.Exists(outputDirectory))
 您已经学习了如何使用 Aspose.PDF for .NET 在 PDF 页眉中添加自定义图像图章。从设置库到实现和管理文件路径，您已经准备好开始使用专业的工具来增强 PDF 文档了。接下来，您可以考虑探索更多功能，例如合并或加密 PDF。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for .NET？**
-   - 用于在 .NET 应用程序中操作 PDF 文档的库。
-2. **如何将图像印章添加到特定页面而不是所有页面？**
-   - 访问所需的 `Page` 对象来自 `pdfDocument.Pages` 并申请 `AddStamp`。
-3. **我可以将 Aspose.PDF 用于商业用途吗？**
-   - 是的，使用购买的许可证或临时许可证。
-4. **ImageStamp 支持哪些图像格式？**
-   - 支持 JPEG、PNG、BMP 等格式。
-5. **保存文档时如何解决文件路径错误？**
-   - 确保输出目录存在并且路径设置正确。
+
+**什么是 Aspose.PDF for .NET？**  
+用于在 .NET 应用程序中操作 PDF 文档的库。
+
+**如何将图像印章添加到特定页面而不是所有页面？**  
+访问所需的 `Page` 对象来自 `pdfDocument.Pages` 并申请 `AddStamp`。
+
+**我可以将 Aspose.PDF 用于商业用途吗？**  
+是的，使用购买的许可证或临时许可证。
+
+**ImageStamp 支持哪些图像格式？**  
+支持 JPEG、PNG、BMP 等格式。
+
+**保存文档时如何解决文件路径错误？**  
+确保输出目录存在并且路径设置正确。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

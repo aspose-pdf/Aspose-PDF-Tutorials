@@ -131,20 +131,20 @@ Pronti a spingervi oltre? Sperimentate altre funzionalità e integratele nei vos
 
 ## Sezione FAQ
 
-1. **Cosa sono i diritti di utilizzo in un PDF?**
-   - I diritti di utilizzo controllano le modalità di accesso e utilizzo di un documento. Limitano azioni come la stampa o la modifica.
+**Cosa sono i diritti di utilizzo in un PDF?**  
+I diritti di utilizzo controllano le modalità di accesso e utilizzo di un documento. Limitano azioni come la stampa o la modifica.
 
-2. **Posso rimuovere tutti i tipi di restrizioni da un PDF utilizzando Aspose.PDF?**
-   - Sì, Aspose.PDF consente di modificare varie restrizioni, compresi i diritti di utilizzo.
+**Posso rimuovere tutti i tipi di restrizioni da un PDF utilizzando Aspose.PDF?**  
+Sì, Aspose.PDF consente di modificare varie restrizioni, compresi i diritti di utilizzo.
 
-3. **È possibile riapplicare i diritti di utilizzo dopo la rimozione?**
-   - Anche se in questo caso l'obiettivo è la rimozione dei diritti, Aspose.PDF supporta anche l'applicazione di nuove restrizioni, se necessario.
+**È possibile riapplicare i diritti di utilizzo dopo la rimozione?**  
+Anche se in questo caso l'obiettivo è la rimozione dei diritti, Aspose.PDF supporta anche l'applicazione di nuove restrizioni, se necessario.
 
-4. **In che modo Aspose.PDF gestisce i PDF crittografati?**
-   - Aspose.PDF può decifrare e modificare documenti crittografati, a condizione che si disponga delle autorizzazioni o delle password necessarie.
+**In che modo Aspose.PDF gestisce i PDF crittografati?**  
+Aspose.PDF può decifrare e modificare documenti crittografati, a condizione che si disponga delle autorizzazioni o delle password necessarie.
 
-5. **Posso usare Aspose.PDF con le applicazioni cloud?**
-   - Sì, Aspose offre soluzioni cloud che si integrano con le proprie librerie .NET per un supporto applicativo più ampio.
+**Posso usare Aspose.PDF con le applicazioni cloud?**  
+Sì, Aspose offre soluzioni cloud che si integrano con le proprie librerie .NET per un supporto applicativo più ampio.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

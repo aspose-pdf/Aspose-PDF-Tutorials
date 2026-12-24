@@ -114,16 +114,21 @@ In this tutorial, you've learned how to remove specific metadata from PDF files 
 **Next Steps:** Try implementing this solution in a sample project to deepen your understanding. Experiment with other metadata fields and observe how they affect your document's structure and size.
 
 ## FAQ Section
-1. **Can I remove all metadata from a PDF?**
-   - Yes, you can loop through all entries using `doc.getMetadata().itemNames()` and remove each one by calling `removeItemByKey`.
-2. **Is Aspose.PDF for Java free to use?**
-   - You can download a free trial for evaluation purposes. For full functionality in production environments, purchase is required.
-3. **How do I verify metadata removal?**
-   - Use PDF readers like Adobe Acrobat or online tools to inspect the document's properties and ensure that specified entries are no longer present.
-4. **What if the library version changes?**
-   - Always refer to the [Aspose documentation](https://reference.aspose.com/pdf/java/) for the latest updates on version compatibility and new features.
-5. **Can I use Aspose.PDF with other programming languages?**
-   - Yes, Aspose provides libraries for various platforms including .NET, C++, Android, and more. Check their [official site](https://products.aspose.com/pdf) for details.
+
+**Can I remove all metadata from a PDF?**  
+Yes, you can loop through all entries using `doc.getMetadata().itemNames()` and remove each one by calling `removeItemByKey`.
+
+**Is Aspose.PDF for Java free to use?**  
+You can download a free trial for evaluation purposes. For full functionality in production environments, purchase is required.
+
+**How do I verify metadata removal?**  
+Use PDF readers like Adobe Acrobat or online tools to inspect the document's properties and ensure that specified entries are no longer present.
+
+**What if the library version changes?**  
+Always refer to the [Aspose documentation](https://reference.aspose.com/pdf/java/) for the latest updates on version compatibility and new features.
+
+**Can I use Aspose.PDF with other programming languages?**  
+Yes, Aspose provides libraries for various platforms including .NET, C++, Android, and more. Check their [official site](https://products.aspose.com/pdf) for details.
 
 ## Resources
 - **Documentation:** Detailed API references can be found on the [Aspose PDF Java documentation page](https://reference.aspose.com/pdf/java/).

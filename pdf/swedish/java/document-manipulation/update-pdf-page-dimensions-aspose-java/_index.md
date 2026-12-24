@@ -155,16 +155,25 @@ Redo att testa det? Implementera dessa steg i dina projekt och se förbättringa
 
 ## FAQ-sektion
 
-1. **F:** Hur säkerställer jag att siduppdateringar sparas korrekt?
-   - **A:** Ring alltid `save()` efter att ha gjort ändringar, ange en giltig utdatasökväg.
-2. **F:** Kan jag ändra storlek på alla sidor samtidigt?
-   - **A:** Ja, loopa igenom dokumentets sidor och ändra storleken på var och en.
-3. **F:** Vad händer om min sidstorleksändring inte visas i den sparade filen?
-   - **A:** Kontrollera att dokumentet är korrekt laddat och att sparade sökvägar är tillgängliga.
-4. **F:** Hur konverterar jag från tum till punkter korrekt?
-   - **A:** Använd omräkningsfaktorn: 1 tum = 72 poäng.
-5. **F:** Finns det någon gräns för hur många sidor som kan ändra storlek på en gång?
-   - **A:** Ingen specifik gräns, men prestandan kan variera beroende på systemresurser och dokumentstorlek.
+****  
+Hur säkerställer jag att siduppdateringar sparas korrekt?
+- **A:** Ring alltid `save()` efter att ha gjort ändringar, ange en giltig utdatasökväg.
+
+****  
+Kan jag ändra storlek på alla sidor samtidigt?
+- **A:** Ja, loopa igenom dokumentets sidor och ändra storleken på var och en.
+
+****  
+Vad händer om min sidstorleksändring inte visas i den sparade filen?
+- **A:** Kontrollera att dokumentet är korrekt laddat och att sparade sökvägar är tillgängliga.
+
+****  
+Hur konverterar jag från tum till punkter korrekt?
+- **A:** Använd omräkningsfaktorn: 1 tum = 72 poäng.
+
+****  
+Finns det någon gräns för hur många sidor som kan ändra storlek på en gång?
+- **A:** Ingen specifik gräns, men prestandan kan variera beroende på systemresurser och dokumentstorlek.
 
 ## Resurser
 - **Dokumentation:** [Aspose PDF Java-referens](https://reference.aspose.com/pdf/java/)

@@ -132,16 +132,20 @@ Ahora sabe cómo convertir documentos PDF a formato TeX con Aspose.PDF para .NET
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo convertir archivos PDF grandes sin problemas de rendimiento?**
-   - Sí, optimizando el uso de la memoria y siguiendo las mejores prácticas para manejar documentos grandes en .NET.
-2. **¿Qué pasa si la ruta de mi directorio de salida es incorrecta?**
-   - Asegúrese de que la ruta exista y tenga permisos de escritura para evitar errores de conversión.
-3. **¿Es necesaria una licencia para convertir archivos PDF con Aspose.PDF?**
-   - Si bien es opcional para las funciones básicas, adquirir una licencia desbloquea la funcionalidad completa sin limitaciones.
-4. **¿Cómo puedo solucionar problemas si mi archivo TeX no está formateado correctamente?**
-   - Comprueba tu `TeXSaveOptions` configuración y asegurarse de que todas las rutas sean correctas.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/pdf/10) Para obtener ayuda de la comunidad o comuníquese directamente con el soporte de Aspose.
+**¿Puedo convertir archivos PDF grandes sin problemas de rendimiento?**  
+Sí, optimizando el uso de la memoria y siguiendo las mejores prácticas para manejar documentos grandes en .NET.
+
+**¿Qué pasa si la ruta de mi directorio de salida es incorrecta?**  
+Asegúrese de que la ruta exista y tenga permisos de escritura para evitar errores de conversión.
+
+**¿Es necesaria una licencia para convertir archivos PDF con Aspose.PDF?**  
+Si bien es opcional para las funciones básicas, adquirir una licencia desbloquea la funcionalidad completa sin limitaciones.
+
+**¿Cómo puedo solucionar problemas si mi archivo TeX no está formateado correctamente?**  
+Comprueba tu `TeXSaveOptions` configuración y asegurarse de que todas las rutas sean correctas.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/pdf/10) Para obtener ayuda de la comunidad o comuníquese directamente con el soporte de Aspose.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

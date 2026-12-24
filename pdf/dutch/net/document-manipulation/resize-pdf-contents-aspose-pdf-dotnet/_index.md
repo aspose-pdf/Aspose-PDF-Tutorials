@@ -150,20 +150,20 @@ Volgende stappen kunnen zijn dat u andere functies van Aspose.PDF gaat verkennen
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF?**
-   - Een bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
-   
-2. **Hoe verkrijg ik een licentie voor volledige functionaliteit?**
-   - Bezoek de aankooppagina op de website van Aspose om de licentieopties te bekijken.
+**Wat is Aspose.PDF?**  
+Een bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
 
-3. **Kan ik de inhoud van alle pagina's in één keer aanpassen?**
-   - Ja, door de reeks pagina's aan te passen die aan `ResizeContents`.
+**Hoe verkrijg ik een licentie voor volledige functionaliteit?**  
+Bezoek de aankooppagina op de website van Aspose om de licentieopties te bekijken.
 
-4. **Wat als het wijzigen van de grootte overlapping van inhoud veroorzaakt?**
-   - Zorg ervoor dat de marges voor zowel de breedte als de hoogte samen niet groter zijn dan 100%.
+**Kan ik de inhoud van alle pagina's in één keer aanpassen?**  
+Ja, door de reeks pagina's aan te passen die aan `ResizeContents`.
 
-5. **Is Aspose.PDF compatibel met .NET Core?**
-   - Ja, het is volledig compatibel met .NET Core en latere versies.
+**Wat als het wijzigen van de grootte overlapping van inhoud veroorzaakt?**  
+Zorg ervoor dat de marges voor zowel de breedte als de hoogte samen niet groter zijn dan 100%.
+
+**Is Aspose.PDF compatibel met .NET Core?**  
+Ja, het is volledig compatibel met .NET Core en latere versies.
 
 ## Bronnen
 

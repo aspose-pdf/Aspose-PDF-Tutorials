@@ -144,16 +144,21 @@ Nu har du kunskapen för att extrahera text från stämpelanteckningar i PDF-dok
 Redo att komma igång? Dyk ner i [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/) för mer detaljerade insikter!
 
 ## FAQ-sektion
-1. **Vad är en stämpelanteckning i en PDF?**
-   - En visuell markör som används för att indikera godkännande, granskningsstatus eller dokumentcertifiering.
-2. **Hur hanterar jag flera stämpelanteckningar på en sida?**
-   - Iterera över `Annotations` samling och tillämpa liknande logik för varje objekt du behöver bearbeta.
-3. **Kan jag extrahera text från andra annoteringstyper med Aspose.PDF?**
-   - Ja, Aspose.PDF stöder olika annoteringstyper; se dokumentationen för specifika metoder.
-4. **Vad ska jag göra om mitt körkort har gått ut eller ännu inte ansökt?**
-   - Använd en tillfällig eller köpt licens för att låsa upp alla funktioner och ta bort begränsningar.
-5. **Är det möjligt att integrera den här funktionen i en befintlig Java-applikation?**
-   - Absolut! Aspose.PDFs API är utformat för sömlös integration i befintliga arbetsflöden.
+
+**Vad är en stämpelanteckning i en PDF?**  
+En visuell markör som används för att indikera godkännande, granskningsstatus eller dokumentcertifiering.
+
+**Hur hanterar jag flera stämpelanteckningar på en sida?**  
+Iterera över `Annotations` samling och tillämpa liknande logik för varje objekt du behöver bearbeta.
+
+**Kan jag extrahera text från andra annoteringstyper med Aspose.PDF?**  
+Ja, Aspose.PDF stöder olika annoteringstyper; se dokumentationen för specifika metoder.
+
+**Vad ska jag göra om mitt körkort har gått ut eller ännu inte ansökt?**  
+Använd en tillfällig eller köpt licens för att låsa upp alla funktioner och ta bort begränsningar.
+
+**Är det möjligt att integrera den här funktionen i en befintlig Java-applikation?**  
+Absolut! Aspose.PDFs API är utformat för sömlös integration i befintliga arbetsflöden.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

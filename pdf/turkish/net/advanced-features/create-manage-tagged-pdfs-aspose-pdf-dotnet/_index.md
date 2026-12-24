@@ -158,20 +158,20 @@ Belge oluşturma yeteneklerinizi daha da geliştirmek için Aspose.PDF'nin resim
 
 ## SSS Bölümü
 
-1. **PDF'lerimin tam erişilebilir olduğundan nasıl emin olabilirim?**
-   - Daha iyi erişilebilirlik için etiketlemeyi yaygın olarak kullanın ve dili ve başlıkları tanımlayın.
+**PDF'lerimin tam erişilebilir olduğundan nasıl emin olabilirim?**  
+Daha iyi erişilebilirlik için etiketlemeyi yaygın olarak kullanın ve dili ve başlıkları tanımlayın.
 
-2. **Aspose.PDF'yi ticari bir uygulamada kullanabilir miyim?**
-   - Evet, lisans satın aldıktan veya değerlendirme için geçici bir lisans aldıktan sonra.
+**Aspose.PDF'yi ticari bir uygulamada kullanabilir miyim?**  
+Evet, lisans satın aldıktan veya değerlendirme için geçici bir lisans aldıktan sonra.
 
-3. **Belgem düzgün açılmazsa ne olur?**
-   - Dosya yolunu kontrol edin ve ortamınızın doğru şekilde ayarlandığından emin olun.
+**Belgem düzgün açılmazsa ne olur?**  
+Dosya yolunu kontrol edin ve ortamınızın doğru şekilde ayarlandığından emin olun.
 
-4. **PDF'lerime nasıl resim ekleyebilirim?**
-   - Kullanmak `Page` Aspose.PDF'den resim eklemek için nesneler.
+**PDF'lerime nasıl resim ekleyebilirim?**  
+Kullanmak `Page` Aspose.PDF'den resim eklemek için nesneler.
 
-5. **Aspose.PDF için bir topluluk veya destek var mı?**
-   - Evet, ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) yardım ve tartışmalar için.
+**Aspose.PDF için bir topluluk veya destek var mı?**  
+Evet, ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) yardım ve tartışmalar için.
 
 ## Kaynaklar
 

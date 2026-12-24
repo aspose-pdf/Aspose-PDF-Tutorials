@@ -134,20 +134,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terjunlah ke dalam [Dokum
 
 ## Bagian FAQ
 
-1. **Apa itu PDF/A?**
-   - Format Dokumen Portabel untuk Pengarsipan memastikan penyimpanan dokumen elektronik jangka panjang.
+**Apa itu PDF/A?**  
+Format Dokumen Portabel untuk Pengarsipan memastikan penyimpanan dokumen elektronik jangka panjang.
 
-2. **Bisakah saya memvalidasi file non-PDF/A dengan Aspose.PDF?**
-   - Aspose.PDF berfokus pada validasi terhadap standar PDF/A; format file lainnya memerlukan alat atau pustaka yang berbeda.
+**Bisakah saya memvalidasi file non-PDF/A dengan Aspose.PDF?**  
+Aspose.PDF berfokus pada validasi terhadap standar PDF/A; format file lainnya memerlukan alat atau pustaka yang berbeda.
 
-3. **Bagaimana cara menangani kesalahan validasi?**
-   - Periksa laporan XML yang dihasilkan untuk masalah tertentu dan sesuaikan dokumen Anda untuk mengatasinya.
+**Bagaimana cara menangani kesalahan validasi?**  
+Periksa laporan XML yang dihasilkan untuk masalah tertentu dan sesuaikan dokumen Anda untuk mengatasinya.
 
-4. **Apakah ada cara untuk mengotomatiskan validasi PDF/A dalam mode batch?**
-   - Ya, buat skrip yang mengulangi beberapa dokumen, mengotomatiskan proses validasi secara efisien.
+**Apakah ada cara untuk mengotomatiskan validasi PDF/A dalam mode batch?**  
+Ya, buat skrip yang mengulangi beberapa dokumen, mengotomatiskan proses validasi secara efisien.
 
-5. **Apa perbedaan antara PDF/A-1a dan PDF/A-1b?**
-   - PDF/A-1a mengharuskan semua font yang digunakan untuk disematkan, sedangkan PDF/A-1b tidak memiliki persyaratan ini tetapi mendukung fitur manajemen warna.
+**Apa perbedaan antara PDF/A-1a dan PDF/A-1b?**  
+PDF/A-1a mengharuskan semua font yang digunakan untuk disematkan, sedangkan PDF/A-1b tidak memiliki persyaratan ini tetapi mendukung fitur manajemen warna.
 
 ## Sumber daya
 

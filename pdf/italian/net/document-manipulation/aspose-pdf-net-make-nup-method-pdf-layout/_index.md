@@ -127,16 +127,21 @@ In questo tutorial abbiamo spiegato come impostare e utilizzare Aspose.PDF `Make
 Fai tesoro di queste conoscenze e inizia subito a trasformare i tuoi flussi di lavoro PDF!
 
 ## Sezione FAQ
-1. **Cos'è il layout di pagina N-up?**
-   - Il layout di pagina N-up consiste nel combinare più pagine di un documento in una sola specificando righe e colonne, ottimizzando così l'utilizzo dello spazio.
-2. **Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**
-   - Utilizzare metodi che consentono di utilizzare molta memoria, come l'elaborazione in batch, e garantire la corretta eliminazione degli oggetti.
-3. **MakeNUp può regolare automaticamente le dimensioni della pagina?**
-   - Sì, consente di personalizzare le dimensioni della pagina di output con parametri aggiuntivi rispetto alle impostazioni predefinite.
-4. **Cos'è la versione di prova gratuita di Aspose.PDF?**
-   - È possibile ottenere una licenza temporanea a fini di valutazione da [Sezione download di Aspose](https://releases.aspose.com/pdf/net/).
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Il forum della community Aspose fornisce ampie risorse e opzioni di supporto a loro [pagina di supporto](https://forum.aspose.com/c/pdf/10).
+
+**Cos'è il layout di pagina N-up?**  
+Il layout di pagina N-up consiste nel combinare più pagine di un documento in una sola specificando righe e colonne, ottimizzando così l'utilizzo dello spazio.
+
+**Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**  
+Utilizzare metodi che consentono di utilizzare molta memoria, come l'elaborazione in batch, e garantire la corretta eliminazione degli oggetti.
+
+**MakeNUp può regolare automaticamente le dimensioni della pagina?**  
+Sì, consente di personalizzare le dimensioni della pagina di output con parametri aggiuntivi rispetto alle impostazioni predefinite.
+
+**Cos'è la versione di prova gratuita di Aspose.PDF?**  
+È possibile ottenere una licenza temporanea a fini di valutazione da [Sezione download di Aspose](https://releases.aspose.com/pdf/net/).
+
+**Dove posso trovare supporto se riscontro problemi?**  
+Il forum della community Aspose fornisce ampie risorse e opzioni di supporto a loro [pagina di supporto](https://forum.aspose.com/c/pdf/10).
 
 ## Risorse
 - **Documentazione:** Esplora guide dettagliate e riferimenti API su [Pagina di documentazione di Aspose.PDF](https://reference.aspose.com/pdf/net/).

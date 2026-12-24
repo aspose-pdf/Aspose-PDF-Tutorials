@@ -156,16 +156,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.PDF for Jav
 Javasoljuk, hogy próbálja ki ezeket a megoldásokat a projektjeiben, és nézze meg, hogyan alakíthatják át dokumentumkezelési képességeit!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF Java-hoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan, Java használatával PDF fájlokat hozzanak létre, manipuláljanak és konvertáljanak.
-2. **Hogyan adhatok hozzá szöveget a grafikonhoz az Aspose.PDF fájlban?**
-   - Használd a `TextFragment` osztály szöveges megjegyzések vagy címkék hozzáadásához a grafikonokon belül.
-3. **Testreszabhatom a színeket az olyan alapvető beállításokon túl is, mint a piros?**
-   - Igen, RGB paraméterekkel egyéni színértékeket is meghatározhat. `Color.fromRgb()` módszer.
-4. **Milyen gyakori buktatók vannak az alakzatok hozzáadásakor?**
-   - Győződjön meg arról, hogy a méretek nem lépik túl az oldalhatárokat, és ellenőrizze, hogy minden elemre helyesen van-e hivatkozva a dokumentumstruktúrában.
-5. **Hogyan kezelhetem az Aspose.PDF licencelését?**
-   - Ingyenes próbaverzió, ideiglenes licenc vagy vásárlási lehetőségek beszerzéséhez kövesd a weboldalukon található irányelveket.
+
+**Mi az Aspose.PDF Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan, Java használatával PDF fájlokat hozzanak létre, manipuláljanak és konvertáljanak.
+
+**Hogyan adhatok hozzá szöveget a grafikonhoz az Aspose.PDF fájlban?**  
+Használd a `TextFragment` osztály szöveges megjegyzések vagy címkék hozzáadásához a grafikonokon belül.
+
+**Testreszabhatom a színeket az olyan alapvető beállításokon túl is, mint a piros?**  
+Igen, RGB paraméterekkel egyéni színértékeket is meghatározhat. `Color.fromRgb()` módszer.
+
+**Milyen gyakori buktatók vannak az alakzatok hozzáadásakor?**  
+Győződjön meg arról, hogy a méretek nem lépik túl az oldalhatárokat, és ellenőrizze, hogy minden elemre helyesen van-e hivatkozva a dokumentumstruktúrában.
+
+**Hogyan kezelhetem az Aspose.PDF licencelését?**  
+Ingyenes próbaverzió, ideiglenes licenc vagy vásárlási lehetőségek beszerzéséhez kövesd a weboldalukon található irányelveket.
 
 ## Erőforrás
 - [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/)

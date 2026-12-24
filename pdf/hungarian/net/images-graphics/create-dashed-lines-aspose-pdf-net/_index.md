@@ -139,20 +139,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre szaggatott vonalaka
 - Szélesebb körű felhasználási esetek érdekében érdemes lehet PDF-generálást integrálni webes vagy asztali alkalmazásokba.
 
 ## GYIK szekció
-1. **Hogyan tudom megváltoztatni egy szaggatott vonal színét?**
-   - Állítsa be a `GraphInfo.Color` tulajdonság bármely érvényes `Aspose.Pdf.Color`.
 
-2. **Létrehozhatok szaggatott vonalakat összetettebb mintákkal?**
-   - Igen, állítsa be a `DashArray` tömb egyéni minták definiálásához.
+**Hogyan tudom megváltoztatni egy szaggatott vonal színét?**  
+Állítsa be a `GraphInfo.Color` tulajdonság bármely érvényes `Aspose.Pdf.Color`.
 
-3. **Mi van, ha a dokumentumom nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes és írható, és mentés közben ellenőrizze, hogy vannak-e kivételek.
+**Létrehozhatok szaggatott vonalakat összetettebb mintákkal?**  
+Igen, állítsa be a `DashArray` tömb egyéni minták definiálásához.
 
-4. **Alkalmas az Aspose.PDF nagy mennyiségű PDF generálására?**
-   - Abszolút! Úgy tervezték, hogy nagy teljesítményt és skálázhatóságot biztosítson vállalati alkalmazásokban.
+**Mi van, ha a dokumentumom nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes és írható, és mentés közben ellenőrizze, hogy vannak-e kivételek.
 
-5. **Hogyan kezeljem a licencelési problémákat a fejlesztés során?**
-   - Használjon ideiglenes licencet a funkciók korlátozás nélküli, teljes körű teszteléséhez.
+**Alkalmas az Aspose.PDF nagy mennyiségű PDF generálására?**  
+Abszolút! Úgy tervezték, hogy nagy teljesítményt és skálázhatóságot biztosítson vállalati alkalmazásokban.
+
+**Hogyan kezeljem a licencelési problémákat a fejlesztés során?**  
+Használjon ideiglenes licencet a funkciók korlátozás nélküli, teljes körű teszteléséhez.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

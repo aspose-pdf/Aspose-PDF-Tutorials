@@ -144,16 +144,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak bezproblemowo integrować numer
 
 ## Sekcja FAQ
 
-1. **Jak dodać numery stron do wszystkich stron?**
-   - Przejdź przez każdą stronę i zastosuj FloatingBox z logiką numerowania stron.
-2. **Czy mogę dostosować czcionkę tekstu numeru strony?**
-   - Tak, użyj `TextFragment` Właściwości umożliwiające ustawienie czcionek i stylów.
-3. **Co zrobić, jeśli mój dokument ma wiele sekcji z różnymi nagłówkami?**
-   - Zastosuj w swoim kodzie logikę warunkową, aby zastosować odrębne formatowanie dla każdej sekcji.
-4. **Czy istnieje ograniczenie co do liczby stron, do których mogę dodać numery stron?**
-   - Nie, Aspose.PDF sprawnie obsługuje duże dokumenty. Upewnij się, że masz wystarczające zasoby systemowe.
-5. **Jak poradzić sobie z dynamiczną zawartością dokumentu, w którym liczba stron może się zmieniać?**
-   - Przelicz całkowitą liczbę stron za pomocą `$P` symbol zastępczy po dodaniu całej treści.
+**Jak dodać numery stron do wszystkich stron?**  
+Przejdź przez każdą stronę i zastosuj FloatingBox z logiką numerowania stron.
+
+**Czy mogę dostosować czcionkę tekstu numeru strony?**  
+Tak, użyj `TextFragment` Właściwości umożliwiające ustawienie czcionek i stylów.
+
+**Co zrobić, jeśli mój dokument ma wiele sekcji z różnymi nagłówkami?**  
+Zastosuj w swoim kodzie logikę warunkową, aby zastosować odrębne formatowanie dla każdej sekcji.
+
+**Czy istnieje ograniczenie co do liczby stron, do których mogę dodać numery stron?**  
+Nie, Aspose.PDF sprawnie obsługuje duże dokumenty. Upewnij się, że masz wystarczające zasoby systemowe.
+
+**Jak poradzić sobie z dynamiczną zawartością dokumentu, w którym liczba stron może się zmieniać?**  
+Przelicz całkowitą liczbę stron za pomocą `$P` symbol zastępczy po dodaniu całej treści.
 
 ## Zasoby
 

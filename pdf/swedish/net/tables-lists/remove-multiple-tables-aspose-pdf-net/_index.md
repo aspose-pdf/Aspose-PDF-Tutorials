@@ -148,20 +148,21 @@ den här handledningen har du lärt dig hur du effektivt tar bort flera tabeller
 Redo att ta nästa steg? Utforska andra funktioner i Aspose.PDF, som att lägga till eller ändra innehåll, för att ytterligare förbättra dina applikationer.
 
 ## FAQ-sektion
-1. **Hur får jag en gratis testlicens för Aspose.PDF?**
-   - Besök [Asposes lanseringssida](https://releases.aspose.com/pdf/net/) för att ladda ner och aktivera den kostnadsfria testversionen.
 
-2. **Kan jag ta bort tabeller från alla sidor på en gång?**
-   - Ja, iterera över varje sida med hjälp av `pdfDocument.Pages` och tillämpa samma logik för borttagning av tabeller.
+**Hur får jag en gratis testlicens för Aspose.PDF?**  
+Besök [Asposes lanseringssida](https://releases.aspose.com/pdf/net/) för att ladda ner och aktivera den kostnadsfria testversionen.
 
-3. **Vad ska jag göra om mina PDF-filer är för stora?**
-   - Överväg att optimera ditt arbetsflöde genom att bearbeta mindre delar av dokumentet åt gången för att spara resurser.
+**Kan jag ta bort tabeller från alla sidor på en gång?**  
+Ja, iterera över varje sida med hjälp av `pdfDocument.Pages` och tillämpa samma logik för borttagning av tabeller.
 
-4. **Är Aspose.PDF kompatibel med .NET Core?**
-   - Ja, Aspose.PDF stöder både .NET Framework- och .NET Core-applikationer.
+**Vad ska jag göra om mina PDF-filer är för stora?**  
+Överväg att optimera ditt arbetsflöde genom att bearbeta mindre delar av dokumentet åt gången för att spara resurser.
 
-5. **Var kan jag hitta mer avancerade exempel?**
-   - Utforska [Asposes dokumentation](https://reference.aspose.com/pdf/net/) för detaljerade guider och kodexempel.
+**Är Aspose.PDF kompatibel med .NET Core?**  
+Ja, Aspose.PDF stöder både .NET Framework- och .NET Core-applikationer.
+
+**Var kan jag hitta mer avancerade exempel?**  
+Utforska [Asposes dokumentation](https://reference.aspose.com/pdf/net/) för detaljerade guider och kodexempel.
 
 ## Resurser
 - **Dokumentation**Läs mer om Aspose.PDF-funktioner på [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/).

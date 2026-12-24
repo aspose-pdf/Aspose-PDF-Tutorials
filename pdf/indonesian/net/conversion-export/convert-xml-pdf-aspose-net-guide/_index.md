@@ -120,20 +120,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengonversi data XML ke dalam do
 Cobalah bereksperimen dengan skema XML yang berbeda dan jelajahi lebih banyak fitur Aspose.PDF, seperti penanganan anotasi atau opsi pemformatan lanjutan.
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara mengajukan lisensi sementara untuk Aspose.PDF?**  
-   Minta dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan menggunakan `SetLicense` metode dalam kode Anda.
-   
-2. **Bisakah saya mengonversi XML dengan namespace khusus ke PDF?**  
-   Ya, pastikan XML Anda mematuhi skema Aspose.PDF yang diharapkan untuk konversi yang berhasil.
 
-3. **Berapa ukuran maksimum file XML yang dapat saya konversi?**  
-   Meskipun tidak ada batasan yang ketat, file besar dapat memengaruhi kinerja dan penggunaan memori.
+**Bagaimana cara mengajukan lisensi sementara untuk Aspose.PDF?**  
+Minta dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan menggunakan `SetLicense` metode dalam kode Anda.
 
-4. **Bagaimana cara menangani kesalahan selama proses konversi?**  
-   Terapkan blok try-catch di sekitar logika konversi Anda untuk mengelola pengecualian secara efektif.
+**Bisakah saya mengonversi XML dengan namespace khusus ke PDF?**  
+Ya, pastikan XML Anda mematuhi skema Aspose.PDF yang diharapkan untuk konversi yang berhasil.
 
-5. **Bisakah Aspose.PDF digunakan dalam aplikasi cloud?**  
-   Tentu saja! Dapat diintegrasikan ke dalam berbagai lingkungan, termasuk Azure Functions atau AWS Lambda.
+**Berapa ukuran maksimum file XML yang dapat saya konversi?**  
+Meskipun tidak ada batasan yang ketat, file besar dapat memengaruhi kinerja dan penggunaan memori.
+
+**Bagaimana cara menangani kesalahan selama proses konversi?**  
+Terapkan blok try-catch di sekitar logika konversi Anda untuk mengelola pengecualian secara efektif.
+
+**Bisakah Aspose.PDF digunakan dalam aplikasi cloud?**  
+Tentu saja! Dapat diintegrasikan ke dalam berbagai lingkungan, termasuk Azure Functions atau AWS Lambda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

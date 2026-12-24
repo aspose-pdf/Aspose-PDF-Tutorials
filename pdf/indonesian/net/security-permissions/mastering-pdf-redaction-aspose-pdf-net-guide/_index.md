@@ -160,16 +160,21 @@ Dalam panduan ini, Anda telah mempelajari cara menyunting halaman PDF secara efe
 Langkah selanjutnya dapat mencakup mengotomatisasi proses penyuntingan dalam sistem yang lebih besar atau mengintegrasikan kemampuan penanganan PDF ke dalam aplikasi web.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF .NET?**
-   - Pustaka yang canggih untuk memanipulasi dokumen PDF dalam aplikasi .NET, menawarkan fitur yang luas termasuk penyuntingan.
-2. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**
-   - Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara gratis untuk tujuan evaluasi.
-3. **Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**
-   - Ya, Aspose menawarkan pustaka PDF untuk berbagai bahasa termasuk Java, C++, dan banyak lagi.
-4. **Apa saja masalah umum saat menyunting PDF?**
-   - Masalah umum meliputi penempatan anotasi yang salah atau ketidakcocokan warna—selalu verifikasi koordinat dan pengaturan visual.
-5. **Bagaimana cara mengoptimalkan kinerja saat memproses berkas PDF berukuran besar?**
-   - Terapkan praktik manajemen memori yang efisien dan pertimbangkan untuk membagi dokumen menjadi bagian yang lebih kecil untuk pemrosesan paralel.
+
+**Apa itu Aspose.PDF .NET?**  
+Pustaka yang canggih untuk memanipulasi dokumen PDF dalam aplikasi .NET, menawarkan fitur yang luas termasuk penyuntingan.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**  
+Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara gratis untuk tujuan evaluasi.
+
+**Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka PDF untuk berbagai bahasa termasuk Java, C++, dan banyak lagi.
+
+**Apa saja masalah umum saat menyunting PDF?**  
+Masalah umum meliputi penempatan anotasi yang salah atau ketidakcocokan warna—selalu verifikasi koordinat dan pengaturan visual.
+
+**Bagaimana cara mengoptimalkan kinerja saat memproses berkas PDF berukuran besar?**  
+Terapkan praktik manajemen memori yang efisien dan pertimbangkan untuk membagi dokumen menjadi bagian yang lebih kecil untuk pemrosesan paralel.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -179,16 +179,20 @@ Prêt à mettre en pratique ce que vous avez appris ? Approfondissez vos connai
 
 ## Section FAQ
 
-1. **Aspose.PDF peut-il gérer les PDF cryptés ?**
-   - Oui, mais des étapes supplémentaires sont nécessaires pour les décrypter en premier.
-2. **Quelle est la différence entre les tailles des boîtes d'art et des boîtes de recadrage ?**
-   - La zone d'art définit les limites de tout le contenu de la page, y compris les marges, tandis que la zone de recadrage spécifie la région à afficher ou à imprimer.
-3. **Comment gérer des fichiers PDF volumineux sans problèmes de performances ?**
-   - Utilisez des opérations économes en mémoire et traitez les pages par lots si nécessaire.
-4. **Aspose.PDF est-il compatible avec .NET Core ?**
-   - Oui, il est entièrement pris en charge dans les environnements .NET Core.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.PDF pour .NET ?**
-   - Visitez le [Dépôt GitHub Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) pour des exemples de projets et des extraits de code.
+**Aspose.PDF peut-il gérer les PDF cryptés ?**  
+Oui, mais des étapes supplémentaires sont nécessaires pour les décrypter en premier.
+
+**Quelle est la différence entre les tailles des boîtes d'art et des boîtes de recadrage ?**  
+La zone d'art définit les limites de tout le contenu de la page, y compris les marges, tandis que la zone de recadrage spécifie la région à afficher ou à imprimer.
+
+**Comment gérer des fichiers PDF volumineux sans problèmes de performances ?**  
+Utilisez des opérations économes en mémoire et traitez les pages par lots si nécessaire.
+
+**Aspose.PDF est-il compatible avec .NET Core ?**  
+Oui, il est entièrement pris en charge dans les environnements .NET Core.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.PDF pour .NET ?**  
+Visitez le [Dépôt GitHub Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) pour des exemples de projets et des extraits de code.
 
 ## Ressources
 

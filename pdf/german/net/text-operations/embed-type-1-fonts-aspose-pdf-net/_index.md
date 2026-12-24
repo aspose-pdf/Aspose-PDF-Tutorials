@@ -143,20 +143,20 @@ Sind Sie bereit, Ihre PDF-Verarbeitungsfähigkeiten auf die nächste Stufe zu he
 
 ## FAQ-Bereich
 
-1. **Was ist eine Type-1-Schriftart?**
-   - Eine Type 1-Schriftart ist ein von Adobe entwickeltes skalierbares Schriftformat, das häufig für den professionellen Schriftsatz und die Dokumentvorbereitung verwendet wird.
+**Was ist eine Type-1-Schriftart?**  
+Eine Type 1-Schriftart ist ein von Adobe entwickeltes skalierbares Schriftformat, das häufig für den professionellen Schriftsatz und die Dokumentvorbereitung verwendet wird.
 
-2. **Warum sollte ich Schriftarten in meine PDFs einbetten?**
-   - Durch das Einbetten von Schriftarten wird sichergestellt, dass Ihre Dokumente auf allen Geräten einheitlich angezeigt werden und das beabsichtigte Erscheinungsbild beibehalten.
+**Warum sollte ich Schriftarten in meine PDFs einbetten?**  
+Durch das Einbetten von Schriftarten wird sichergestellt, dass Ihre Dokumente auf allen Geräten einheitlich angezeigt werden und das beabsichtigte Erscheinungsbild beibehalten.
 
-3. **Kann ich Aspose.PDF verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen, bevor Sie sich für einen Kauf oder eine vorübergehende Lizenz entscheiden.
+**Kann ich Aspose.PDF verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen, bevor Sie sich für einen Kauf oder eine vorübergehende Lizenz entscheiden.
 
-4. **Was soll ich tun, wenn meine Schriftarten nicht richtig eingebettet werden?**
-   - Suchen Sie nach fehlenden Schriftdateien und stellen Sie sicher, dass Ihre Dokumentpfade korrekt sind.
+**Was soll ich tun, wenn meine Schriftarten nicht richtig eingebettet werden?**  
+Suchen Sie nach fehlenden Schriftdateien und stellen Sie sicher, dass Ihre Dokumentpfade korrekt sind.
 
-5. **Wie wirkt sich das Einbetten von Schriftarten auf die PDF-Größe aus?**
-   - Das Einbetten von Schriftarten kann zwar die Dateigröße erhöhen, gewährleistet jedoch Konsistenz und Zuverlässigkeit bei der Anzeige des Dokuments.
+**Wie wirkt sich das Einbetten von Schriftarten auf die PDF-Größe aus?**  
+Das Einbetten von Schriftarten kann zwar die Dateigröße erhöhen, gewährleistet jedoch Konsistenz und Zuverlässigkeit bei der Anzeige des Dokuments.
 
 ## Ressourcen
 

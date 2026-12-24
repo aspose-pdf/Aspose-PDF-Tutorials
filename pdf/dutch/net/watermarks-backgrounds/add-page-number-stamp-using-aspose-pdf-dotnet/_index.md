@@ -134,16 +134,21 @@ Je hebt geleerd hoe je een paginanummerstempel aan je PDF's toevoegt met Aspose.
 Als u de mogelijkheden van Aspose.PDF verder wilt verkennen, bekijk dan de uitgebreide documentatie of extra functies zoals watermerken of encryptie.
 
 ## FAQ-sectie
-1. **Wat is een paginanummerstempel?**
-   - Een visuele markering op elke pagina die de volgorde van de pagina's in het document aangeeft.
-2. **Kan ik de positie van de postzegel aanpassen?**
-   - Ja, u kunt de horizontale en verticale uitlijningseigenschappen aanpassen om de postzegel naar wens te plaatsen.
-3. **Is Aspose.PDF compatibel met alle .NET-versies?**
-   - Het ondersteunt een breed scala aan .NET Frameworks; controleer de compatibiliteit op [Aspose-documentatie](https://reference.aspose.com/pdf/net/).
-4. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Optimaliseer het geheugengebruik en overweeg om documenten in kleinere batches te verwerken.
-5. **Kan ik andere soorten stempels of watermerken toevoegen?**
-   - Ja, Aspose.PDF biedt uitgebreide opties voor het aanpassen van het uiterlijk van uw document die verder gaan dan paginanummers.
+
+**Wat is een paginanummerstempel?**  
+Een visuele markering op elke pagina die de volgorde van de pagina's in het document aangeeft.
+
+**Kan ik de positie van de postzegel aanpassen?**  
+Ja, u kunt de horizontale en verticale uitlijningseigenschappen aanpassen om de postzegel naar wens te plaatsen.
+
+**Is Aspose.PDF compatibel met alle .NET-versies?**  
+Het ondersteunt een breed scala aan .NET Frameworks; controleer de compatibiliteit op [Aspose-documentatie](https://reference.aspose.com/pdf/net/).
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Optimaliseer het geheugengebruik en overweeg om documenten in kleinere batches te verwerken.
+
+**Kan ik andere soorten stempels of watermerken toevoegen?**  
+Ja, Aspose.PDF biedt uitgebreide opties voor het aanpassen van het uiterlijk van uw document die verder gaan dan paginanummers.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

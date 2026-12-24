@@ -159,16 +159,20 @@ Nous vous encourageons à essayer ces solutions et à explorer les fonctionnalit
 
 ## Section FAQ
 
-1. **Comment gérer plusieurs fichiers PDF à la fois ?**
-   - Traitez chaque fichier dans une boucle, en appliquant le `DeleteAnnotations` méthode individuellement.
-2. **Puis-je supprimer sélectivement des annotations en fonction du type ou des propriétés ?**
-   - Oui, utilisez la logique conditionnelle pour filtrer les annotations avant de les supprimer.
-3. **Que se passe-t-il si ma licence Aspose.PDF expire pendant le traitement ?**
-   - Assurez-vous que votre licence est renouvelée en temps opportun et envisagez de mettre en œuvre une gestion des erreurs pour de tels scénarios.
-4. **Existe-t-il des limitations lors de l’exécution de ce code sur des systèmes non Windows ?**
-   - Aspose.PDF prend en charge le développement multiplateforme, mais testez l'implémentation dans votre environnement cible.
-5. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Utilisez les ressources fournies par le forum d'assistance officiel ou la documentation d'Aspose pour obtenir de l'aide en cas de problème.
+**Comment gérer plusieurs fichiers PDF à la fois ?**  
+Traitez chaque fichier dans une boucle, en appliquant le `DeleteAnnotations` méthode individuellement.
+
+**Puis-je supprimer sélectivement des annotations en fonction du type ou des propriétés ?**  
+Oui, utilisez la logique conditionnelle pour filtrer les annotations avant de les supprimer.
+
+**Que se passe-t-il si ma licence Aspose.PDF expire pendant le traitement ?**  
+Assurez-vous que votre licence est renouvelée en temps opportun et envisagez de mettre en œuvre une gestion des erreurs pour de tels scénarios.
+
+**Existe-t-il des limitations lors de l’exécution de ce code sur des systèmes non Windows ?**  
+Aspose.PDF prend en charge le développement multiplateforme, mais testez l'implémentation dans votre environnement cible.
+
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Utilisez les ressources fournies par le forum d'assistance officiel ou la documentation d'Aspose pour obtenir de l'aide en cas de problème.
 
 ## Ressources
 

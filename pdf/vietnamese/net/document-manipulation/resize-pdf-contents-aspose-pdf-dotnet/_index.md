@@ -150,20 +150,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF là gì?**
-   - Một thư viện để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
-   
-2. **Làm thế nào để tôi có được giấy phép sử dụng đầy đủ chức năng?**
-   - Truy cập trang mua hàng trên trang web của Aspose để khám phá các tùy chọn cấp phép.
+**Aspose.PDF là gì?**  
+Một thư viện để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
 
-3. **Tôi có thể thay đổi kích thước nội dung của tất cả các trang cùng một lúc không?**
-   - Có, bằng cách điều chỉnh mảng các trang được truyền tới `ResizeContents`.
+**Làm thế nào để tôi có được giấy phép sử dụng đầy đủ chức năng?**  
+Truy cập trang mua hàng trên trang web của Aspose để khám phá các tùy chọn cấp phép.
 
-4. **Phải làm sao nếu việc thay đổi kích thước gây ra tình trạng chồng chéo nội dung?**
-   - Đảm bảo biên độ của bạn không vượt quá 100% khi kết hợp cả chiều rộng và chiều cao.
+**Tôi có thể thay đổi kích thước nội dung của tất cả các trang cùng một lúc không?**  
+Có, bằng cách điều chỉnh mảng các trang được truyền tới `ResizeContents`.
 
-5. **Aspose.PDF có tương thích với .NET Core không?**
-   - Có, nó hoàn toàn tương thích với .NET Core và các phiên bản mới hơn.
+**Phải làm sao nếu việc thay đổi kích thước gây ra tình trạng chồng chéo nội dung?**  
+Đảm bảo biên độ của bạn không vượt quá 100% khi kết hợp cả chiều rộng và chiều cao.
+
+**Aspose.PDF có tương thích với .NET Core không?**  
+Có, nó hoàn toàn tương thích với .NET Core và các phiên bản mới hơn.
 
 ## Tài nguyên
 

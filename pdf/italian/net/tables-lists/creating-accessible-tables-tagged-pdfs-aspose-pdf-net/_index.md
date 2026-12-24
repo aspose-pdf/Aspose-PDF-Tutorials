@@ -199,20 +199,20 @@ Ora hai imparato come creare tabelle formattate in PDF con tag utilizzando Aspos
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Si tratta di una libreria completa progettata per manipolare i documenti PDF in vari modi, ad esempio creandoli, modificandoli e convertendoli.
+**Che cos'è Aspose.PDF per .NET?**  
+Si tratta di una libreria completa progettata per manipolare i documenti PDF in vari modi, ad esempio creandoli, modificandoli e convertendoli.
 
-2. **Come posso garantire che i miei tavoli siano accessibili?**
-   - Utilizza testo alternativo per le intestazioni delle tabelle e le celle e mantieni una struttura logica all'interno del documento.
+**Come posso garantire che i miei tavoli siano accessibili?**  
+Utilizza testo alternativo per le intestazioni delle tabelle e le celle e mantieni una struttura logica all'interno del documento.
 
-3. **Aspose.PDF è in grado di gestire in modo efficiente documenti di grandi dimensioni?**
-   - Sì, con le opportune tecniche di gestione della memoria in .NET è possibile gestire efficacemente documenti di grandi dimensioni.
+**Aspose.PDF è in grado di gestire in modo efficiente documenti di grandi dimensioni?**  
+Sì, con le opportune tecniche di gestione della memoria in .NET è possibile gestire efficacemente documenti di grandi dimensioni.
 
-4. **Che cosa si intende per conformità PDF/UA?**
-   - Si riferisce all'aderenza agli standard di accessibilità universale PDF, garantendo che i documenti siano accessibili a tutti gli utenti.
+**Che cosa si intende per conformità PDF/UA?**  
+Si riferisce all'aderenza agli standard di accessibilità universale PDF, garantendo che i documenti siano accessibili a tutti gli utenti.
 
-5. **Ci sono delle limitazioni quando si utilizza Aspose.PDF gratuitamente?**
-   - La versione di prova gratuita potrebbe presentare alcune limitazioni relative alle dimensioni dei documenti e alle funzionalità rispetto alla versione con licenza.
+**Ci sono delle limitazioni quando si utilizza Aspose.PDF gratuitamente?**  
+La versione di prova gratuita potrebbe presentare alcune limitazioni relative alle dimensioni dei documenti e alle funzionalità rispetto alla versione con licenza.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://docs.aspose.com/pdf/net/)

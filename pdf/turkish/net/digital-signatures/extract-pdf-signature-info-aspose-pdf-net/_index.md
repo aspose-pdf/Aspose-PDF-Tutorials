@@ -146,20 +146,20 @@ Uygulamaya hazır mısınız? Dijital imzaların gücünü bugün keşfetmeye ba
 
 ## SSS Bölümü
 
-1. **PDF imza alanı nedir?**
-   - PDF belgesinde dijital imzaların doğrulama amacıyla yerleştirilebileceği bölüm.
+**PDF imza alanı nedir?**  
+PDF belgesinde dijital imzaların doğrulama amacıyla yerleştirilebileceği bölüm.
 
-2. **Aspose.PDF'yi Linux'a nasıl kurarım?**
-   - .NET Core uyumluluğunu kullanın ve yukarıda belirtilen benzer kurulum adımlarını izleyin.
+**Aspose.PDF'yi Linux'a nasıl kurarım?**  
+.NET Core uyumluluğunu kullanın ve yukarıda belirtilen benzer kurulum adımlarını izleyin.
 
-3. **İmzalardan sertifikaların dışında başka bilgiler de çıkarabilir miyim?**
-   - Bu kılavuz sertifika çıkarmaya odaklanmıştır, ancak ek özellikler için kütüphanenin belgelerini inceleyin.
+**İmzalardan sertifikaların dışında başka bilgiler de çıkarabilir miyim?**  
+Bu kılavuz sertifika çıkarmaya odaklanmıştır, ancak ek özellikler için kütüphanenin belgelerini inceleyin.
 
-4. **Bu özellik Aspose.PDF'in tüm sürümlerinde mevcut mu?**
-   - Kontrol et [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) sürüme özgü ayrıntılar için.
+**Bu özellik Aspose.PDF'in tüm sürümlerinde mevcut mu?**  
+Kontrol et [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) sürüme özgü ayrıntılar için.
 
-5. **Performans sorunlarıyla karşılaşırsam ne olur?**
-   - Bellek yönetimi uygulamalarını gözden geçirin ve tartışıldığı gibi kaynak kullanımını optimize edin.
+**Performans sorunlarıyla karşılaşırsam ne olur?**  
+Bellek yönetimi uygulamalarını gözden geçirin ve tartışıldığı gibi kaynak kullanımını optimize edin.
 
 ## Kaynaklar
 

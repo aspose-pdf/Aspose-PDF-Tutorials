@@ -134,16 +134,20 @@ Kolejne kroki obejmują zapoznanie się z dodatkowymi funkcjami oferowanymi prze
 
 ## Sekcja FAQ
 
-1. **Jaka jest maksymalna liczba stron, które mogę wstawić?**
-   - Aspose.PDF obsługuje wstawianie dużej liczby stron, jednak wydajność może się różnić w zależności od zasobów systemowych.
-2. **Czy mogę używać tej funkcji w projekcie komercyjnym?**
-   - Tak, ale upewnij się, że posiadasz odpowiednią licencję od Aspose.
-3. **Jak poradzić sobie z błędami podczas wstawiania?**
-   - Wdróż bloki try-catch, aby zarządzać wyjątkami i rejestrować błędy w celu rozwiązywania problemów.
-4. **Czy można wstawiać strony na początku lub na końcu dokumentu?**
-   - Oczywiście! Dostosuj indeksy stron odpowiednio w swoim kodzie.
-5. **Czy mogę używać tej funkcji w innych językach programowania?**
-   - Aspose.PDF udostępnia interfejsy API dla różnych języków; szczegóły można znaleźć w dokumentacji.
+**Jaka jest maksymalna liczba stron, które mogę wstawić?**  
+Aspose.PDF obsługuje wstawianie dużej liczby stron, jednak wydajność może się różnić w zależności od zasobów systemowych.
+
+**Czy mogę używać tej funkcji w projekcie komercyjnym?**  
+Tak, ale upewnij się, że posiadasz odpowiednią licencję od Aspose.
+
+**Jak poradzić sobie z błędami podczas wstawiania?**  
+Wdróż bloki try-catch, aby zarządzać wyjątkami i rejestrować błędy w celu rozwiązywania problemów.
+
+**Czy można wstawiać strony na początku lub na końcu dokumentu?**  
+Oczywiście! Dostosuj indeksy stron odpowiednio w swoim kodzie.
+
+**Czy mogę używać tej funkcji w innych językach programowania?**  
+Aspose.PDF udostępnia interfejsy API dla różnych języków; szczegóły można znaleźć w dokumentacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

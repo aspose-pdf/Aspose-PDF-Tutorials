@@ -129,16 +129,21 @@ Você aprendeu a adicionar números de página a documentos PDF usando o Aspose.
 **Próximos passos**: Explore outros recursos do Aspose.PDF, como extração de texto ou conversão de PDF, para ampliar suas capacidades de manuseio de documentos.
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre carimbos de primeiro e segundo plano?**
-   - Os carimbos de primeiro plano aparecem em cima do conteúdo, enquanto os carimbos de fundo ficam atrás dele.
-2. **Posso alterar o estilo da fonte dos números das páginas?**
-   - Sim, use `FontRepository` para selecionar diferentes fontes e estilos.
-3. **Como posso lidar com arquivos PDF grandes de forma eficiente?**
-   - Utilize os recursos de gerenciamento de memória do Aspose.PDF e otimize seu código para melhor desempenho.
-4. **E se o caminho do meu diretório de documentos estiver incorreto?**
-   - Verifique novamente os caminhos especificados em `dataDir` e `outputDir`.
-5. **Posso personalizar ainda mais o formato do número de páginas?**
-   - Sim, modifique o formato da string dentro `setFormat()` para atender às suas preferências.
+
+**Qual é a diferença entre carimbos de primeiro e segundo plano?**  
+Os carimbos de primeiro plano aparecem em cima do conteúdo, enquanto os carimbos de fundo ficam atrás dele.
+
+**Posso alterar o estilo da fonte dos números das páginas?**  
+Sim, use `FontRepository` para selecionar diferentes fontes e estilos.
+
+**Como posso lidar com arquivos PDF grandes de forma eficiente?**  
+Utilize os recursos de gerenciamento de memória do Aspose.PDF e otimize seu código para melhor desempenho.
+
+**E se o caminho do meu diretório de documentos estiver incorreto?**  
+Verifique novamente os caminhos especificados em `dataDir` e `outputDir`.
+
+**Posso personalizar ainda mais o formato do número de páginas?**  
+Sim, modifique o formato da string dentro `setFormat()` para atender às suas preferências.
 
 ## Recursos
 - [Documentação Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

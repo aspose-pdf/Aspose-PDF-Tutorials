@@ -125,16 +125,21 @@ Aspose.PDF .NET ile PDF kitapçıkları oluşturmak, belgelerinizin kullanılabi
 Öğrendiklerinizi bir projede uygulamaya koymaktan çekinmeyin veya deneyimlerinizi bizimle paylaşın!
 
 ## SSS Bölümü
-1. **Aspose.PDF .NET nedir?**
-   - Geliştiricilerin .NET uygulamaları içerisinde PDF dosyaları oluşturmalarına ve düzenlemelerine olanak sağlayan bir kütüphane.
-2. **Aspose.PDF'yi ticari projelerde kullanabilir miyim?**
-   - Evet, ancak deneme süresinin ötesinde uzun süreli kullanım için lisans satın almanız gerekecektir.
-3. **Hangi formatlar kitapçığa dönüştürülebilir?**
-   - Aspose.PDF ile herhangi bir standart PDF dosya formatı kitapçık dönüşümü için uygundur.
-4. **Büyük PDF dosyalarını nasıl işlerim?**
-   - Belleği verimli bir şekilde yöneterek kodunuzu optimize edin ve dosyaları toplu olarak işlemeyi göz önünde bulundurun.
-5. **Bu özelliği bir web uygulamasına entegre edebilir miyim?**
-   - Evet, Aspose.PDF'yi sunucu taraflı .NET uygulamalarında dinamik olarak kitapçık oluşturmak için kullanabilirsiniz.
+
+**Aspose.PDF .NET nedir?**  
+Geliştiricilerin .NET uygulamaları içerisinde PDF dosyaları oluşturmalarına ve düzenlemelerine olanak sağlayan bir kütüphane.
+
+**Aspose.PDF'yi ticari projelerde kullanabilir miyim?**  
+Evet, ancak deneme süresinin ötesinde uzun süreli kullanım için lisans satın almanız gerekecektir.
+
+**Hangi formatlar kitapçığa dönüştürülebilir?**  
+Aspose.PDF ile herhangi bir standart PDF dosya formatı kitapçık dönüşümü için uygundur.
+
+**Büyük PDF dosyalarını nasıl işlerim?**  
+Belleği verimli bir şekilde yöneterek kodunuzu optimize edin ve dosyaları toplu olarak işlemeyi göz önünde bulundurun.
+
+**Bu özelliği bir web uygulamasına entegre edebilir miyim?**  
+Evet, Aspose.PDF'yi sunucu taraflı .NET uygulamalarında dinamik olarak kitapçık oluşturmak için kullanabilirsiniz.
 
 ## Kaynaklar
 - **Belgeleme**: Aspose.PDF yetenekleri hakkında daha ayrıntılı bilgi için şu adresi ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/pdf/net/).

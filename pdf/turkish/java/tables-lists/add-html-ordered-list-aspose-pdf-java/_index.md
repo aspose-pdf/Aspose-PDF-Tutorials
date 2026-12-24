@@ -90,16 +90,22 @@ Bu kılavuzu takip ederek, Aspose.PDF for Java kullanarak bir HTML sıralı list
 ### Harekete Geçirici Mesaj
 Bu çözümü bir sonraki projenizde uygulamaya çalışın! Çeşitli HTML formatlarını keşfedin ve Aspose.PDF ile yeni olasılıkların kilidini açın.
 ## SSS Bölümü
-1. **Listelerin dışında başka içerik türlerinde de bu yöntemi kullanabilir miyim?**
-   - Evet, `HtmlFragment` çeşitli HTML öğelerini işleyebilir.
-2. **Ya listem PDF'de doğru şekilde görünmezse?**
-   - HTML'nizin düzgün biçimlendirildiğinden ve CSS stillerinin Aspose.PDF tarafından desteklendiğinden emin olun.
-3. **Aspose.PDF ile ilgili sorunları nasıl giderebilirim?**
-   - Danışın [Aspose Forumları](https://forum.aspose.com/c/pdf/10) Topluluk desteği ve rehberliği için.
-4. **HtmlFragment kullanarak ekleyebileceğim içerik miktarında bir sınır var mı?**
-   - Kesin bir sınır olmamakla birlikte, aşırı büyük HTML içeriklerinde performans düşebilir.
-5. **Bu işlevselliği mevcut bir Java uygulamasına entegre edebilir miyim?**
-   - Kesinlikle! Aspose.PDF mevcut Java projeleriyle sorunsuz bir şekilde entegre olur.
+
+**Listelerin dışında başka içerik türlerinde de bu yöntemi kullanabilir miyim?**  
+Evet, `HtmlFragment` çeşitli HTML öğelerini işleyebilir.
+
+**Ya listem PDF'de doğru şekilde görünmezse?**  
+HTML'nizin düzgün biçimlendirildiğinden ve CSS stillerinin Aspose.PDF tarafından desteklendiğinden emin olun.
+
+**Aspose.PDF ile ilgili sorunları nasıl giderebilirim?**  
+Danışın [Aspose Forumları](https://forum.aspose.com/c/pdf/10) Topluluk desteği ve rehberliği için.
+
+**HtmlFragment kullanarak ekleyebileceğim içerik miktarında bir sınır var mı?**  
+Kesin bir sınır olmamakla birlikte, aşırı büyük HTML içeriklerinde performans düşebilir.
+
+**Bu işlevselliği mevcut bir Java uygulamasına entegre edebilir miyim?**  
+Kesinlikle! Aspose.PDF mevcut Java projeleriyle sorunsuz bir şekilde entegre olur.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose PDF Java Belgeleri](https://reference.aspose.com/pdf/java/)
 - **İndirmek**: [Aspose PDF Java Sürümleri](https://releases.aspose.com/pdf/java/)

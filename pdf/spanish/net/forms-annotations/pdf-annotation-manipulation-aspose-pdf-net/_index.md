@@ -167,20 +167,20 @@ En este tutorial, exploramos cómo manipular anotaciones en PDF con Aspose.PDF p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo modifico las anotaciones en un PDF usando C#?**
-   - Usar `PdfAnnotationEditor` y sus métodos para cargar, modificar y guardar su archivo PDF con anotaciones actualizadas.
+**¿Cómo modifico las anotaciones en un PDF usando C#?**  
+Usar `PdfAnnotationEditor` y sus métodos para cargar, modificar y guardar su archivo PDF con anotaciones actualizadas.
 
-2. **¿Puedo eliminar tipos específicos de anotaciones?**
-   - Sí, usa el `DeleteAnnotation` método que especifica el tipo que desea eliminar.
+**¿Puedo eliminar tipos específicos de anotaciones?**  
+Sí, usa el `DeleteAnnotation` método que especifica el tipo que desea eliminar.
 
-3. **¿Cuáles son algunos usos prácticos de las funciones de anotación de Aspose.PDF?**
-   - Las aplicaciones incluyen revisión de documentos, mejora de material educativo, gestión de documentos legales, seguimiento de proyectos y marketing.
+**¿Cuáles son algunos usos prácticos de las funciones de anotación de Aspose.PDF?**  
+Las aplicaciones incluyen revisión de documentos, mejora de material educativo, gestión de documentos legales, seguimiento de proyectos y marketing.
 
-4. **¿Cómo puedo importar anotaciones de otro PDF?**
-   - Utilice el `ImportAnnotations` Método para introducir anotaciones en su documento actual.
+**¿Cómo puedo importar anotaciones de otro PDF?**  
+Utilice el `ImportAnnotations` Método para introducir anotaciones en su documento actual.
 
-5. **¿Existen consideraciones de rendimiento al trabajar con archivos PDF de gran tamaño?**
-   - Sí, asegúrese de utilizar eficientemente los recursos desechando los objetos de forma adecuada y considere el procesamiento por lotes para lograr un mejor rendimiento.
+**¿Existen consideraciones de rendimiento al trabajar con archivos PDF de gran tamaño?**  
+Sí, asegúrese de utilizar eficientemente los recursos desechando los objetos de forma adecuada y considere el procesamiento por lotes para lograr un mejor rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -157,16 +157,20 @@ Fedezze fel az Aspose.PDF könyvtár további funkcióit, vagy fontolja meg a me
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a kódomban található helytelen jelszavakat?**
-   - Kivételkezelés megvalósítása a következő területen: `Document` konstruktor kezelése `IncorrectPasswordException`.
-2. **Visszafejthetek PDF fájlokat jelszó nélkül az Aspose.PDF segítségével?**
-   - Igen, ha a PDF nincs titkosítva vagy már elérhető.
-3. **Mit tegyek, ha a visszafejtés fájlsérülés miatt sikertelen?**
-   - Ellenőrizze a PDF-fájlok integritását, és győződjön meg arról, hogy nem sérültek, mielőtt újra megpróbálná a visszafejtést.
-4. **Van támogatás több PDF fájl kötegelt visszafejtéséhez?**
-   - Igen, végigmehetsz PDF fájlok gyűjteményén, és sorban alkalmazhatod ugyanazt a visszafejtési logikát.
-5. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumfeldolgozást?**
-   - Vegye figyelembe a párhuzamos feldolgozási technikákat, és optimalizálja a Java környezet beállításait a teljesítmény javítása érdekében.
+**Hogyan kezeljem a kódomban található helytelen jelszavakat?**  
+Kivételkezelés megvalósítása a következő területen: `Document` konstruktor kezelése `IncorrectPasswordException`.
+
+**Visszafejthetek PDF fájlokat jelszó nélkül az Aspose.PDF segítségével?**  
+Igen, ha a PDF nincs titkosítva vagy már elérhető.
+
+**Mit tegyek, ha a visszafejtés fájlsérülés miatt sikertelen?**  
+Ellenőrizze a PDF-fájlok integritását, és győződjön meg arról, hogy nem sérültek, mielőtt újra megpróbálná a visszafejtést.
+
+**Van támogatás több PDF fájl kötegelt visszafejtéséhez?**  
+Igen, végigmehetsz PDF fájlok gyűjteményén, és sorban alkalmazhatod ugyanazt a visszafejtési logikát.
+
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumfeldolgozást?**  
+Vegye figyelembe a párhuzamos feldolgozási technikákat, és optimalizálja a Java környezet beállításait a teljesítmény javítása érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)

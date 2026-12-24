@@ -130,16 +130,21 @@ Je beheerst de basisprincipes van het extraheren van tekst uit PDF-documenten me
 We raden u aan deze oplossing in uw projecten te implementeren. Als u vragen heeft, kunt u contact met ons opnemen via de supportforums.
 
 ## FAQ-sectie
-1. **Hoe kan ik tekst uit een PDF van meerdere pagina's extraheren?**
-   - Gebruik `ExtractText()` Indien nodig kunt u de methode iteratief voor elke pagina uitvoeren, of Aspose.PDF het intern laten beheren, zoals in het voorbeeld wordt getoond.
-2. **Kan ik tekst uit wachtwoordbeveiligde PDF's halen?**
-   - Ja, u kunt wachtwoorden instellen met behulp van de methoden van Aspose.PDF om tekst uit beveiligde bestanden te decoderen en te extraheren.
-3. **Wat zijn enkele alternatieven voor Aspose.PDF voor het extraheren van tekst?**
-   - Bibliotheken zoals iTextSharp of PdfFocus bieden mogelijkheden voor PDF-manipulatie, maar Aspose.PDF staat bekend om zijn robuustheid en ondersteuning.
-4. **Hoe verbeter ik de prestaties van mijn applicatie met Aspose.PDF?**
-   - Optimaliseer uw prestaties door het geheugen effectief te beheren en waar mogelijk asynchrone verwerking te overwegen.
-5. **Is er een gratis versie van Aspose.PDF beschikbaar?**
-   - Er is een beperkte proefperiode van 30 dagen beschikbaar, evenals een tijdelijke licentie voor uitgebreide evaluatie.
+
+**Hoe kan ik tekst uit een PDF van meerdere pagina's extraheren?**  
+Gebruik `ExtractText()` Indien nodig kunt u de methode iteratief voor elke pagina uitvoeren, of Aspose.PDF het intern laten beheren, zoals in het voorbeeld wordt getoond.
+
+**Kan ik tekst uit wachtwoordbeveiligde PDF's halen?**  
+Ja, u kunt wachtwoorden instellen met behulp van de methoden van Aspose.PDF om tekst uit beveiligde bestanden te decoderen en te extraheren.
+
+**Wat zijn enkele alternatieven voor Aspose.PDF voor het extraheren van tekst?**  
+Bibliotheken zoals iTextSharp of PdfFocus bieden mogelijkheden voor PDF-manipulatie, maar Aspose.PDF staat bekend om zijn robuustheid en ondersteuning.
+
+**Hoe verbeter ik de prestaties van mijn applicatie met Aspose.PDF?**  
+Optimaliseer uw prestaties door het geheugen effectief te beheren en waar mogelijk asynchrone verwerking te overwegen.
+
+**Is er een gratis versie van Aspose.PDF beschikbaar?**  
+Er is een beperkte proefperiode van 30 dagen beschikbaar, evenals een tijdelijke licentie voor uitgebreide evaluatie.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

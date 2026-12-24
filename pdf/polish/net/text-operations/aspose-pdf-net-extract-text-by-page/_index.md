@@ -145,16 +145,21 @@ Opanowałeś wyodrębnianie tekstu z plików PDF po stronie za pomocą Aspose.PD
 Gotowy pójść dalej? Wdróż te techniki w swoim kolejnym projekcie i zobacz różnicę!
 
 ## Sekcja FAQ
-1. **Czy mogę wyodrębnić tekst z plików PDF chronionych hasłem za pomocą Aspose.PDF?**
-   - Tak, Aspose.PDF obsługuje otwieranie zabezpieczonych plików po podaniu hasła podczas inicjalizacji.
-2. **Co powinienem zrobić, jeśli po wyodrębnieniu strona nie zwróci żadnego tekstu?**
-   - Sprawdź, czy strona zawiera faktyczny tekst, a nie tylko obrazy lub zeskanowaną treść.
-3. **Jak mogę zoptymalizować wydajność przetwarzania dużych plików PDF?**
-   - Warto podzielić dokument na mniejsze części, zoptymalizować wykorzystanie pamięci i zastosować metody asynchroniczne, gdy jest to możliwe.
-4. **Czy Aspose.PDF .NET nadaje się do zadań związanych z ekstrakcją dużych ilości danych?**
-   - Oczywiście! Jest zaprojektowany do obsługi rozległych operacji z wydajnością i skalowalnością.
-5. **Gdzie mogę znaleźć dodatkowe zasoby i pomoc, jeśli zajdzie taka potrzeba?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) i [Forum wsparcia](https://forum.aspose.com/c/pdf/10) w celu uzyskania wskazówek i pomocy społeczności.
+
+**Czy mogę wyodrębnić tekst z plików PDF chronionych hasłem za pomocą Aspose.PDF?**  
+Tak, Aspose.PDF obsługuje otwieranie zabezpieczonych plików po podaniu hasła podczas inicjalizacji.
+
+**Co powinienem zrobić, jeśli po wyodrębnieniu strona nie zwróci żadnego tekstu?**  
+Sprawdź, czy strona zawiera faktyczny tekst, a nie tylko obrazy lub zeskanowaną treść.
+
+**Jak mogę zoptymalizować wydajność przetwarzania dużych plików PDF?**  
+Warto podzielić dokument na mniejsze części, zoptymalizować wykorzystanie pamięci i zastosować metody asynchroniczne, gdy jest to możliwe.
+
+**Czy Aspose.PDF .NET nadaje się do zadań związanych z ekstrakcją dużych ilości danych?**  
+Oczywiście! Jest zaprojektowany do obsługi rozległych operacji z wydajnością i skalowalnością.
+
+**Gdzie mogę znaleźć dodatkowe zasoby i pomoc, jeśli zajdzie taka potrzeba?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) i [Forum wsparcia](https://forum.aspose.com/c/pdf/10) w celu uzyskania wskazówek i pomocy społeczności.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/)

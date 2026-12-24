@@ -144,16 +144,21 @@ Agora você tem o conhecimento para extrair texto de anotações de carimbo em d
 Pronto para começar? Mergulhe no [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/) para obter informações mais detalhadas!
 
 ## Seção de perguntas frequentes
-1. **O que é uma anotação de carimbo em um PDF?**
-   - Um marcador visual usado para indicar aprovação, status de revisão ou certificação de documento.
-2. **Como lidar com várias anotações de carimbo em uma página?**
-   - Iterar sobre o `Annotations` coleção e aplique uma lógica semelhante para cada item que você precisa processar.
-3. **Posso extrair texto de outros tipos de anotação usando o Aspose.PDF?**
-   - Sim, o Aspose.PDF suporta vários tipos de anotação; consulte a documentação para métodos específicos.
-4. **O que devo fazer se minha licença estiver expirada ou ainda não tiver sido aplicada?**
-   - Aplique uma licença temporária ou adquirida para desbloquear a funcionalidade completa e remover limitações.
-5. **É possível integrar essa funcionalidade em um aplicativo Java existente?**
-   - Com certeza! A API do Aspose.PDF foi projetada para integração perfeita com fluxos de trabalho existentes.
+
+**O que é uma anotação de carimbo em um PDF?**  
+Um marcador visual usado para indicar aprovação, status de revisão ou certificação de documento.
+
+**Como lidar com várias anotações de carimbo em uma página?**  
+Iterar sobre o `Annotations` coleção e aplique uma lógica semelhante para cada item que você precisa processar.
+
+**Posso extrair texto de outros tipos de anotação usando o Aspose.PDF?**  
+Sim, o Aspose.PDF suporta vários tipos de anotação; consulte a documentação para métodos específicos.
+
+**O que devo fazer se minha licença estiver expirada ou ainda não tiver sido aplicada?**  
+Aplique uma licença temporária ou adquirida para desbloquear a funcionalidade completa e remover limitações.
+
+**É possível integrar essa funcionalidade em um aplicativo Java existente?**  
+Com certeza! A API do Aspose.PDF foi projetada para integração perfeita com fluxos de trabalho existentes.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

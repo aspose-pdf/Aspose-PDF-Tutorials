@@ -142,16 +142,21 @@ Filigran ekleme, belgeleri şifreleme veya birden fazla görseli tek seferde iş
 **Harekete Geçirici Mesaj**:Bu çözümü bugün uygulamaya çalışın ve projeleriniz için yeni olasılıkların kilidini açın!
 
 ## SSS Bölümü
-1. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
-2. **Hangi resim formatları destekleniyor?**
-   - JPEG, PNG, BMP gibi yaygın formatlar desteklenmektedir.
-3. **Büyük görselleri nasıl işlerim?**
-   - Daha iyi performans için yeniden boyutlandırmayı veya bellek tasarruflu teknikler kullanmayı düşünün.
-4. **Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**
-   - Geniş bir yelpazede .NET Framework ve Core sürümlerini destekler; ayrıntılar için en son belgelere bakın.
-5. **İhtiyaç duyduğumda nereden destek alabilirim?**
-   - Resmi ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) Topluluk ve profesyonel destek için.
+
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Hangi resim formatları destekleniyor?**  
+JPEG, PNG, BMP gibi yaygın formatlar desteklenmektedir.
+
+**Büyük görselleri nasıl işlerim?**  
+Daha iyi performans için yeniden boyutlandırmayı veya bellek tasarruflu teknikler kullanmayı düşünün.
+
+**Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**  
+Geniş bir yelpazede .NET Framework ve Core sürümlerini destekler; ayrıntılar için en son belgelere bakın.
+
+**İhtiyaç duyduğumda nereden destek alabilirim?**  
+Resmi ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) Topluluk ve profesyonel destek için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

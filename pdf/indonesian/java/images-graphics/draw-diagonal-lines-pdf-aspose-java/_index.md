@@ -151,20 +151,21 @@ Untuk memastikan kinerja aplikasi lancar saat membuat PDF, pertimbangkan:
 Anda telah mempelajari cara menggunakan Aspose.PDF untuk Java guna membuat dokumen PDF dengan garis diagonal yang membentang di seluruh halaman. Fitur ini meningkatkan daya tarik visual dan fungsionalitas dokumen Anda. Selanjutnya, jelajahi fitur Aspose.PDF yang lebih canggih atau integrasikan kemampuan ini ke dalam proyek yang lebih besar untuk melihat potensinya secara penuh.
 
 ## Bagian FAQ
-1. **Bisakah saya menggunakan kode ini untuk bentuk lainnya?**
-   Ya, Aspose.PDF mendukung berbagai objek gambar seperti persegi panjang, elips, dan poligon.
 
-2. **Bagaimana jika baris saya tidak menjangkau seluruh halaman?**
-   Periksa kembali pengaturan margin Anda dan pastikan `Graph` dimensi sesuai dengan ukuran halaman penuh.
+**Bisakah saya menggunakan kode ini untuk bentuk lainnya?**  
+Ya, Aspose.PDF mendukung berbagai objek gambar seperti persegi panjang, elips, dan poligon.
 
-3. **Bagaimana cara menangani pengecualian dalam proses ini?**
-   Kelilingi kode Anda dengan blok try-catch untuk mengelola potensi kesalahan dengan baik.
+**Bagaimana jika baris saya tidak menjangkau seluruh halaman?**  
+Periksa kembali pengaturan margin Anda dan pastikan `Graph` dimensi sesuai dengan ukuran halaman penuh.
 
-4. **Bisakah Aspose.PDF menggambar kurva atau busur?**
-   Ya, ini menyediakan kelas untuk menggambar bentuk kompleks di luar garis lurus.
+**Bagaimana cara menangani pengecualian dalam proses ini?**  
+Kelilingi kode Anda dengan blok try-catch untuk mengelola potensi kesalahan dengan baik.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**
-   Itu [Dokumen Java Aspose.PDF](https://reference.aspose.com/pdf/java/) menawarkan panduan lengkap dan contoh kode.
+**Bisakah Aspose.PDF menggambar kurva atau busur?**  
+Ya, ini menyediakan kelas untuk menggambar bentuk kompleks di luar garis lurus.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**  
+Itu [Dokumen Java Aspose.PDF](https://reference.aspose.com/pdf/java/) menawarkan panduan lengkap dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumen Java Aspose.PDF](https://reference.aspose.com/pdf/java/).

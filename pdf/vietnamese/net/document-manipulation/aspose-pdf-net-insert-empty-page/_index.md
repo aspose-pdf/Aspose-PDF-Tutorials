@@ -143,16 +143,20 @@ Sẵn sàng để thử nó? Hãy đến [Tài liệu Aspose](https://reference.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chèn nhiều trang trống cùng lúc không?**
-   - Có, sử dụng vòng lặp để gọi `Insert()` cho mỗi trang bạn muốn thêm.
-2. **Nếu chỉ mục nằm ngoài phạm vi khi chèn trang thì sao?**
-   - Đảm bảo chỉ mục của bạn không vượt quá số trang hiện tại cộng thêm một.
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chỉnh sửa PDF như thế nào?**
-   - Triển khai các khối try-catch xung quanh các hoạt động của Aspose để quản lý mọi lỗi thời gian chạy một cách hiệu quả.
-4. **Có giới hạn số trang tôi có thể chèn vào tệp PDF không?**
-   - Không có giới hạn được xác định trước, nhưng hiệu suất có thể giảm với các tài liệu rất lớn.
-5. **Tôi có thể xóa trang bằng Aspose.PDF không?**
-   - Có, sử dụng `pdfDocument1.Pages.Delete(int pageNumber)` để xóa các trang không mong muốn.
+**Tôi có thể chèn nhiều trang trống cùng lúc không?**  
+Có, sử dụng vòng lặp để gọi `Insert()` cho mỗi trang bạn muốn thêm.
+
+**Nếu chỉ mục nằm ngoài phạm vi khi chèn trang thì sao?**  
+Đảm bảo chỉ mục của bạn không vượt quá số trang hiện tại cộng thêm một.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chỉnh sửa PDF như thế nào?**  
+Triển khai các khối try-catch xung quanh các hoạt động của Aspose để quản lý mọi lỗi thời gian chạy một cách hiệu quả.
+
+**Có giới hạn số trang tôi có thể chèn vào tệp PDF không?**  
+Không có giới hạn được xác định trước, nhưng hiệu suất có thể giảm với các tài liệu rất lớn.
+
+**Tôi có thể xóa trang bằng Aspose.PDF không?**  
+Có, sử dụng `pdfDocument1.Pages.Delete(int pageNumber)` để xóa các trang không mong muốn.
 
 ## Tài nguyên
 

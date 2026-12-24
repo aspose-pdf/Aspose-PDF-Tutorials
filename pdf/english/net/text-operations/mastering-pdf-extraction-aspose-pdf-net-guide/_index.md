@@ -176,20 +176,21 @@ Ready to start extracting text from your PDFs? Implement this solution and unloc
 ## FAQ Section
 
 ### Common Questions
-1. **How do I install Aspose.PDF in a .NET Core project?**
-   - Use the `.NET CLI` command: `dotnet add package Aspose.PDF`.
 
-2. **Can I extract text from password-protected PDFs?**
-   - Yes, specify the password when loading the document using `Document doc = new Document(dataDir, "password");`.
+**How do I install Aspose.PDF in a .NET Core project?**  
+Use the `.NET CLI` command: `dotnet add package Aspose.PDF`.
 
-3. **How do I handle large documents efficiently?**
-   - Process documents in parts and manage memory usage with best practices outlined above.
+**Can I extract text from password-protected PDFs?**  
+Yes, specify the password when loading the document using `Document doc = new Document(dataDir, "password");`.
 
-4. **Is Aspose.PDF compatible with both .NET Framework and .NET Core?**
-   - Yes, it supports multiple versions of the .NET framework including .NET Core.
+**How do I handle large documents efficiently?**  
+Process documents in parts and manage memory usage with best practices outlined above.
 
-5. **What are some common issues when extracting text from PDFs?**
-   - Issues include incorrect layout recognition and memory overuse; these can be mitigated by enabling multicolumn processing and optimizing performance settings.
+**Is Aspose.PDF compatible with both .NET Framework and .NET Core?**  
+Yes, it supports multiple versions of the .NET framework including .NET Core.
+
+**What are some common issues when extracting text from PDFs?**  
+Issues include incorrect layout recognition and memory overuse; these can be mitigated by enabling multicolumn processing and optimizing performance settings.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

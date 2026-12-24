@@ -135,16 +135,21 @@ Ao lidar com arquivos PDF grandes, considere estas dicas para otimizar o desempe
 Você aprendeu a substituir uma imagem em um PDF com eficiência usando o Aspose.PDF para Java. Esse recurso economiza tempo e esforço na atualização de documentos. Para aprimorar suas habilidades, explore os recursos adicionais oferecidos pelo Aspose.PDF e considere integrar essa funcionalidade a projetos ou sistemas maiores. Pronto para implementar essas mudanças no seu fluxo de trabalho? Experimente!
 
 ## Seção de perguntas frequentes
-1. **Posso substituir várias imagens de uma vez usando o Aspose.PDF para Java?**
-   - Embora a biblioteca permita a substituição de uma imagem por chamada, você pode percorrer páginas e slots programaticamente.
-2. **Quais formatos de arquivo são suportados para imagens de substituição?**
-   - Formatos comuns como JPEG, PNG, BMP e GIF são suportados; verifique a compatibilidade com sua versão em PDF.
-3. **O Aspose.PDF é gratuito para usar?**
-   - Comece com um teste gratuito, mas o acesso total requer a compra de uma licença ou a solicitação de uma temporária.
-4. **Como lidar com exceções durante a substituição de imagens?**
-   - Use blocos try-catch em seu código para gerenciar possíveis erros, como arquivo não encontrado ou números de página inválidos.
-5. **Esse recurso pode ser integrado em aplicativos Java existentes?**
-   - Sim, o Aspose.PDF foi projetado para fácil integração e pode aprimorar qualquer aplicativo Java que exija manipulações de PDF.
+
+**Posso substituir várias imagens de uma vez usando o Aspose.PDF para Java?**  
+Embora a biblioteca permita a substituição de uma imagem por chamada, você pode percorrer páginas e slots programaticamente.
+
+**Quais formatos de arquivo são suportados para imagens de substituição?**  
+Formatos comuns como JPEG, PNG, BMP e GIF são suportados; verifique a compatibilidade com sua versão em PDF.
+
+**O Aspose.PDF é gratuito para usar?**  
+Comece com um teste gratuito, mas o acesso total requer a compra de uma licença ou a solicitação de uma temporária.
+
+**Como lidar com exceções durante a substituição de imagens?**  
+Use blocos try-catch em seu código para gerenciar possíveis erros, como arquivo não encontrado ou números de página inválidos.
+
+**Esse recurso pode ser integrado em aplicativos Java existentes?**  
+Sim, o Aspose.PDF foi projetado para fácil integração e pode aprimorar qualquer aplicativo Java que exija manipulações de PDF.
 
 ## Recursos
 - **Documentação:** [Documentação Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

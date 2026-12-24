@@ -111,16 +111,21 @@ Anda telah mempelajari cara memvalidasi standar PDF/A-1a menggunakan Aspose.PDF 
 **Ajakan Bertindak:** Terapkan solusi ini dalam proyek Anda hari ini untuk memastikan kepatuhan!
 
 ## Bagian FAQ
-1. **Apa itu PDF/A-1a?**
-   - Bagian dari standar ISO 19005 untuk pengarsipan jangka panjang.
-2. **Bisakah saya memvalidasi standar PDF lain dengan Aspose.PDF?**
-   - Ya, termasuk PDF/A-1b dan PDF/X.
-3. **Apakah lisensi diperlukan untuk menggunakan Aspose.PDF?**
-   - Uji coba gratis tersedia; untuk produksi, dapatkan lisensi.
-4. **Bagaimana cara memecahkan masalah kesalahan validasi?**
-   - Tinjau berkas hasil XML untuk pesan kesalahan terperinci.
-5. **Bisakah kode ini digunakan dalam aplikasi komersial?**
-   - Ya, dengan lisensi Aspose yang sesuai.
+
+**Apa itu PDF/A-1a?**  
+Bagian dari standar ISO 19005 untuk pengarsipan jangka panjang.
+
+**Bisakah saya memvalidasi standar PDF lain dengan Aspose.PDF?**  
+Ya, termasuk PDF/A-1b dan PDF/X.
+
+**Apakah lisensi diperlukan untuk menggunakan Aspose.PDF?**  
+Uji coba gratis tersedia; untuk produksi, dapatkan lisensi.
+
+**Bagaimana cara memecahkan masalah kesalahan validasi?**  
+Tinjau berkas hasil XML untuk pesan kesalahan terperinci.
+
+**Bisakah kode ini digunakan dalam aplikasi komersial?**  
+Ya, dengan lisensi Aspose yang sesuai.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

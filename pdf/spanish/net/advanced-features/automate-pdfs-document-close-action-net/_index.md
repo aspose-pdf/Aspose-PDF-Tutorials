@@ -113,16 +113,21 @@ Ya dominas la función de cerrar un documento con Aspose.PDF para .NET. Esta fun
 Los próximos pasos incluyen explorar otras funciones interactivas ofrecidas por Aspose.PDF o integrar esta funcionalidad en sistemas más grandes para mejorar las capacidades de su aplicación.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo asegurarme de que se guarden mis modificaciones en PDF?**
-   - Llama siempre al `Save` método después de realizar cambios para aplicarlos de forma permanente.
-2. **¿Qué pasa si JavaScript no se ejecuta al cerrar el documento?**
-   - Verifique que JavaScript esté habilitado en el visor y verifique la sintaxis para detectar errores.
-3. **¿Se puede utilizar esta función con otras bibliotecas de Aspose?**
-   - Sí, se integra bien con el conjunto de herramientas de manipulación de PDF de Aspose.
-4. **¿Es posible agregar diferentes acciones además de cerrar un documento?**
-   - ¡Por supuesto! Explora `PdfAction` tipos como abrir enlaces o activar la navegación en la página.
-5. **¿Cuáles son las mejores prácticas para administrar archivos PDF en aplicaciones .NET?**
-   - Utilice las funciones de gestión de memoria y caché de Aspose.PDF y mantenga sus bibliotecas actualizadas.
+
+**¿Cómo puedo asegurarme de que se guarden mis modificaciones en PDF?**  
+Llama siempre al `Save` método después de realizar cambios para aplicarlos de forma permanente.
+
+**¿Qué pasa si JavaScript no se ejecuta al cerrar el documento?**  
+Verifique que JavaScript esté habilitado en el visor y verifique la sintaxis para detectar errores.
+
+**¿Se puede utilizar esta función con otras bibliotecas de Aspose?**  
+Sí, se integra bien con el conjunto de herramientas de manipulación de PDF de Aspose.
+
+**¿Es posible agregar diferentes acciones además de cerrar un documento?**  
+¡Por supuesto! Explora `PdfAction` tipos como abrir enlaces o activar la navegación en la página.
+
+**¿Cuáles son las mejores prácticas para administrar archivos PDF en aplicaciones .NET?**  
+Utilice las funciones de gestión de memoria y caché de Aspose.PDF y mantenga sus bibliotecas actualizadas.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

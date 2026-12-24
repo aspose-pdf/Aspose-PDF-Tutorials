@@ -135,20 +135,21 @@ Büyük PDF dosyalarıyla çalışırken şu ipuçlarını göz önünde bulundu
 Bu becerileri uygulamaya koymaya hazır mısınız? Bugün denemeye başlayın!
 
 ## SSS Bölümü (H2)
-1. **Çok sayıda PDF dosyasını birleştirme işlemini nasıl yaparım?**
-   - Bunları toplu olarak işleyin veya dosya erişim izinlerini optimize edin.
 
-2. **Aspose.PDF, PDF olmayan dosyaları birleştirebilir mi?**
-   - Hayır, özellikle PDF'leri işler. İşlemeden önce diğer formatları PDF'ye dönüştürün.
+**Çok sayıda PDF dosyasını birleştirme işlemini nasıl yaparım?**  
+Bunları toplu olarak işleyin veya dosya erişim izinlerini optimize edin.
 
-3. **Birleştirilmiş dosyam çok büyükse ne olur?**
-   - Çıktıyı sıkıştırmayı veya daha küçük belgelere bölmeyi düşünün.
+**Aspose.PDF, PDF olmayan dosyaları birleştirebilir mi?**  
+Hayır, özellikle PDF'leri işler. İşlemeden önce diğer formatları PDF'ye dönüştürün.
 
-4. **.NET'te dosya yolu hatalarını nasıl giderebilirim?**
-   - Dizin yollarını iki kez kontrol edin ve uygun izinlerle erişilebilir olduğundan emin olun.
+**Birleştirilmiş dosyam çok büyükse ne olur?**  
+Çıktıyı sıkıştırmayı veya daha küçük belgelere bölmeyi düşünün.
 
-5. **Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, çeşitli .NET Framework ve Core sürümlerini destekler.
+**.NET'te dosya yolu hatalarını nasıl giderebilirim?**  
+Dizin yollarını iki kez kontrol edin ve uygun izinlerle erişilebilir olduğundan emin olun.
+
+**Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, çeşitli .NET Framework ve Core sürümlerini destekler.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

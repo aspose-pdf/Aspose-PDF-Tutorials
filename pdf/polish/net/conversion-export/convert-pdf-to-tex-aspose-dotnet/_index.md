@@ -132,16 +132,20 @@ Gotowy na podjęcie kolejnych wyzwań? Wdróż to rozwiązanie i zobacz, jak usp
 
 ## Sekcja FAQ
 
-1. **Czy mogę konwertować duże pliki PDF bez problemów z wydajnością?**
-   - Tak, optymalizując wykorzystanie pamięci i stosując najlepsze praktyki dotyczące obsługi dużych dokumentów w środowisku .NET.
-2. **Co zrobić, jeśli ścieżka do katalogu wyjściowego jest nieprawidłowa?**
-   - Sprawdź, czy ścieżka istnieje i ma uprawnienia zapisu, aby uniknąć błędów konwersji.
-3. **Czy do konwersji plików PDF za pomocą Aspose.PDF potrzebna jest licencja?**
-   - Choć podstawowe funkcje są opcjonalne, nabycie licencji odblokowuje pełną funkcjonalność bez ograniczeń.
-4. **Jak mogę rozwiązać problem, jeśli mój plik TeX nie jest poprawnie sformatowany?**
-   - Sprawdź swoje `TeXSaveOptions` konfigurację i upewnij się, że wszystkie ścieżki są poprawne.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) Jeśli potrzebujesz pomocy społeczności, skontaktuj się bezpośrednio z pomocą techniczną Aspose.
+**Czy mogę konwertować duże pliki PDF bez problemów z wydajnością?**  
+Tak, optymalizując wykorzystanie pamięci i stosując najlepsze praktyki dotyczące obsługi dużych dokumentów w środowisku .NET.
+
+**Co zrobić, jeśli ścieżka do katalogu wyjściowego jest nieprawidłowa?**  
+Sprawdź, czy ścieżka istnieje i ma uprawnienia zapisu, aby uniknąć błędów konwersji.
+
+**Czy do konwersji plików PDF za pomocą Aspose.PDF potrzebna jest licencja?**  
+Choć podstawowe funkcje są opcjonalne, nabycie licencji odblokowuje pełną funkcjonalność bez ograniczeń.
+
+**Jak mogę rozwiązać problem, jeśli mój plik TeX nie jest poprawnie sformatowany?**  
+Sprawdź swoje `TeXSaveOptions` konfigurację i upewnij się, że wszystkie ścieżki są poprawne.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) Jeśli potrzebujesz pomocy społeczności, skontaktuj się bezpośrednio z pomocą techniczną Aspose.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

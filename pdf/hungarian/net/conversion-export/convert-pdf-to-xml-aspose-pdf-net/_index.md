@@ -158,20 +158,21 @@ Készen áll a megoldás bevezetésére? Kezdje azzal, hogy kipróbál egy egysz
 
 ## GYIK szekció (H2)
 ### Gyakori kérdések
-1. **Mi a PDF fájlok XML-be konvertálásának fő előnye?**
-   - Az XML-re konvertálás lehetővé teszi az adatok egyszerűbb kinyerését és más alkalmazásokba való integrálását.
 
-2. **Konvertálhatok nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Igen, de győződjön meg arról, hogy elegendő rendszererőforrással rendelkezik, mivel a nagyméretű fájlkonverziók erőforrás-igényesek lehetnek.
+**Mi a PDF fájlok XML-be konvertálásának fő előnye?**  
+Az XML-re konvertálás lehetővé teszi az adatok egyszerűbb kinyerését és más alkalmazásokba való integrálását.
 
-3. **Mi van, ha a konvertálás sérült PDF fájl miatt sikertelen?**
-   - Győződjön meg arról, hogy a bemeneti PDF érvényes. Ha a problémák továbbra is fennállnak, forduljon [Aspose támogatói fóruma](https://forum.aspose.com/c/pdf/10).
+**Konvertálhatok nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Igen, de győződjön meg arról, hogy elegendő rendszererőforrással rendelkezik, mivel a nagyméretű fájlkonverziók erőforrás-igényesek lehetnek.
 
-4. **Hogyan kezelhetem az Aspose.PDF licencelését?**
-   - Kezdje ingyenes próbaverzióval, vagy szerezzen be ideiglenes licencet a funkciók felfedezéséhez a vásárlás előtt.
+**Mi van, ha a konvertálás sérült PDF fájl miatt sikertelen?**  
+Győződjön meg arról, hogy a bemeneti PDF érvényes. Ha a problémák továbbra is fennállnak, forduljon [Aspose támogatói fóruma](https://forum.aspose.com/c/pdf/10).
 
-5. **Van bármilyen korlátozás a napi konverziók számára vonatkozóan?**
-   - Licencfeltételek érvényesek lehetnek, de általában naponta több konverziót is végrehajthat egy standard licenc alatt.
+**Hogyan kezelhetem az Aspose.PDF licencelését?**  
+Kezdje ingyenes próbaverzióval, vagy szerezzen be ideiglenes licencet a funkciók felfedezéséhez a vásárlás előtt.
+
+**Van bármilyen korlátozás a napi konverziók számára vonatkozóan?**  
+Licencfeltételek érvényesek lehetnek, de általában naponta több konverziót is végrehajthat egy standard licenc alatt.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

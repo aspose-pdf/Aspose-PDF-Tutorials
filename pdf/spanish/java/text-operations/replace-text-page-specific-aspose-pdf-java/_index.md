@@ -174,20 +174,20 @@ Ahora sabe cómo reemplazar texto en páginas específicas de un documento PDF c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo reemplazar varias instancias de una palabra en una página?**
-   Sí, `TextFragmentAbsorber` reemplaza todas las ocurrencias dentro de los parámetros especificados.
+**¿Puedo reemplazar varias instancias de una palabra en una página?**  
+Sí, `TextFragmentAbsorber` reemplaza todas las ocurrencias dentro de los parámetros especificados.
 
-2. **¿Qué pasa si mi PDF está protegido con contraseña?**
-   Necesitará desbloquear el PDF antes de realizar modificaciones utilizando los métodos de descifrado de Aspose.PDF.
+**¿Qué pasa si mi PDF está protegido con contraseña?**  
+Necesitará desbloquear el PDF antes de realizar modificaciones utilizando los métodos de descifrado de Aspose.PDF.
 
-3. **¿Cómo puedo gestionar el reemplazo de texto en varios documentos simultáneamente?**
-   Implementar un bucle para iterar sobre los archivos y aplicar `TextFragmentAbsorber` para procesamiento por lotes.
+**¿Cómo puedo gestionar el reemplazo de texto en varios documentos simultáneamente?**  
+Implementar un bucle para iterar sobre los archivos y aplicar `TextFragmentAbsorber` para procesamiento por lotes.
 
-4. **¿Este método conserva el formato?**
-   Sí, mantiene el formato existente alrededor del texto reemplazado a menos que se altere específicamente.
+**¿Este método conserva el formato?**  
+Sí, mantiene el formato existente alrededor del texto reemplazado a menos que se altere específicamente.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF con Java?**
-   Visita el [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/java/) para guías completas y muestras.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF con Java?**  
+Visita el [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/java/) para guías completas y muestras.
 
 ## Recursos
 

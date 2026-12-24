@@ -188,20 +188,20 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur-fitur tambahan Aspose
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan pemrosesan batch dan optimalkan teknik manajemen memori untuk memastikan kinerja yang lancar.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan pemrosesan batch dan optimalkan teknik manajemen memori untuk memastikan kinerja yang lancar.
 
-2. **Dapatkah saya mengekstrak gambar dan teks dari PDF menggunakan Aspose.PDF untuk Java?**
-   - Ya, Aspose.PDF mendukung ekstraksi gambar; lihat dokumentasi resmi untuk panduan.
+**Dapatkah saya mengekstrak gambar dan teks dari PDF menggunakan Aspose.PDF untuk Java?**  
+Ya, Aspose.PDF mendukung ekstraksi gambar; lihat dokumentasi resmi untuk panduan.
 
-3. **Apa yang harus saya lakukan jika teks yang saya ekstrak tidak diformat dengan benar?**
-   - Tinjau kode Anda untuk mengetahui parameter yang hilang yang mungkin memengaruhi pemformatan dan pastikan penggunaan parameter yang benar. `TextAbsorber` kelas.
+**Apa yang harus saya lakukan jika teks yang saya ekstrak tidak diformat dengan benar?**  
+Tinjau kode Anda untuk mengetahui parameter yang hilang yang mungkin memengaruhi pemformatan dan pastikan penggunaan parameter yang benar. `TextAbsorber` kelas.
 
-4. **Berapa lama lisensi sementara berlaku, dan dapatkah diperbarui?**
-   - Lisensi sementara biasanya berlaku selama 30 hari tetapi dapat diperbarui berdasarkan permintaan melalui situs web Aspose.
+**Berapa lama lisensi sementara berlaku, dan dapatkah diperbarui?**  
+Lisensi sementara biasanya berlaku selama 30 hari tetapi dapat diperbarui berdasarkan permintaan melalui situs web Aspose.
 
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.PDF untuk Java?**
-   - Ya, Anda dapat mengakses forum komunitas atau menghubungi dukungan profesional Aspose untuk mendapatkan bantuan.
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.PDF untuk Java?**  
+Ya, Anda dapat mengakses forum komunitas atau menghubungi dukungan profesional Aspose untuk mendapatkan bantuan.
 
 ## Sumber daya
 

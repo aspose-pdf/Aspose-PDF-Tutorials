@@ -156,20 +156,21 @@ doc.Save(dataDir + "Script_out.pdf");
 **號召性用語：** 嘗試在您的下一個專案中實施此解決方案！深入了解 Aspose.PDF 文件以取得更高級的技術： [Aspose.PDF文檔](https://reference。aspose.com/pdf/net/).
 
 ## 常見問題部分（H2）
-1. **如何自訂 PDF 中的 LaTeX 渲染？**
-   - 使用提供的不同配置選項 `TeXFragment` 調整渲染腳本的外觀和行為。
 
-2. **可渲染的 LaTeX 腳本的大小有限制嗎？**
-   - 雖然 Aspose.PDF 的設計注重效率，但過大的文件可能需要在記憶體使用方面進行最佳化。
+**如何自訂 PDF 中的 LaTeX 渲染？**  
+使用提供的不同配置選項 `TeXFragment` 調整渲染腳本的外觀和行為。
 
-3. **我可以在單一 PDF 文件中渲染多個 LaTeX 腳本嗎？**
-   - 是的，添加多個 `TeXFragment` 根據需要將實例指派到不同或相同的頁面。
+**可渲染的 LaTeX 腳本的大小有限制嗎？**  
+雖然 Aspose.PDF 的設計注重效率，但過大的文件可能需要在記憶體使用方面進行最佳化。
 
-4. **如果我的 LaTeX 腳本無法正確渲染，我該怎麼辦？**
-   - 檢查不受支援的 LaTeX 指令或套件，並查閱 Aspose.PDF 文件以了解相容性說明。
+**我可以在單一 PDF 文件中渲染多個 LaTeX 腳本嗎？**  
+是的，添加多個 `TeXFragment` 根據需要將實例指派到不同或相同的頁面。
 
-5. **我可以將此解決方案與其他程式語言或框架整合嗎？**
-   - 雖然本教學重點介紹 .NET，但 Aspose.PDF 在 Java、C++ 和其他環境中也提供類似的功能。
+**如果我的 LaTeX 腳本無法正確渲染，我該怎麼辦？**  
+檢查不受支援的 LaTeX 指令或套件，並查閱 Aspose.PDF 文件以了解相容性說明。
+
+**我可以將此解決方案與其他程式語言或框架整合嗎？**  
+雖然本教學重點介紹 .NET，但 Aspose.PDF 在 Java、C++ 和其他環境中也提供類似的功能。
 
 ## 資源
 - **文件**： [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

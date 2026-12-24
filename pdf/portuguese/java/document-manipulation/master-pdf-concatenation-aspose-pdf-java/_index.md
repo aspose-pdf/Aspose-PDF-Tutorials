@@ -134,16 +134,21 @@ Parabéns! Você aprendeu a concatenar arquivos PDF usando o Aspose.PDF para Jav
 Pronto para se aprofundar? Implemente esta solução em seus projetos e simplifique seus processos de processamento de PDF hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.PDF para Java?**
-   - É uma biblioteca poderosa para criar, editar e manipular arquivos PDF programaticamente usando Java.
-2. **Como posso começar a usar o Aspose.PDF para Java?**
-   - Comece integrando a biblioteca ao seu projeto usando Maven ou Gradle, como mostrado acima.
-3. **Existe algum custo associado ao uso do Aspose.PDF?**
-   - Um teste gratuito está disponível, mas é necessário adquirir uma licença para uso a longo prazo.
-4. **Posso mesclar mais de dois arquivos PDF de uma só vez?**
-   - Sim, você pode adicionar iterativamente vários documentos a um documento de destino em sucessão.
-5. **Quais são os requisitos de sistema para usar o Aspose.PDF Java?**
-   - Um JDK e um ambiente configurado para desenvolvimento Java são necessários.
+
+**Para que é usado o Aspose.PDF para Java?**  
+É uma biblioteca poderosa para criar, editar e manipular arquivos PDF programaticamente usando Java.
+
+**Como posso começar a usar o Aspose.PDF para Java?**  
+Comece integrando a biblioteca ao seu projeto usando Maven ou Gradle, como mostrado acima.
+
+**Existe algum custo associado ao uso do Aspose.PDF?**  
+Um teste gratuito está disponível, mas é necessário adquirir uma licença para uso a longo prazo.
+
+**Posso mesclar mais de dois arquivos PDF de uma só vez?**  
+Sim, você pode adicionar iterativamente vários documentos a um documento de destino em sucessão.
+
+**Quais são os requisitos de sistema para usar o Aspose.PDF Java?**  
+Um JDK e um ambiente configurado para desenvolvimento Java são necessários.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

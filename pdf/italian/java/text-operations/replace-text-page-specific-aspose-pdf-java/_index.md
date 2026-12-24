@@ -174,20 +174,20 @@ Perché non provarlo e vedere come semplificare le attività di modifica dei doc
 
 ## Sezione FAQ
 
-1. **Posso sostituire più occorrenze di una parola in una pagina?**
-   SÌ, `TextFragmentAbsorber` sostituisce tutte le occorrenze all'interno dei parametri specificati.
+**Posso sostituire più occorrenze di una parola in una pagina?**  
+SÌ, `TextFragmentAbsorber` sostituisce tutte le occorrenze all'interno dei parametri specificati.
 
-2. **Cosa succede se il mio PDF è protetto da password?**
-   Prima di apportare modifiche utilizzando i metodi di decrittazione di Aspose.PDF, è necessario sbloccare il PDF.
+**Cosa succede se il mio PDF è protetto da password?**  
+Prima di apportare modifiche utilizzando i metodi di decrittazione di Aspose.PDF, è necessario sbloccare il PDF.
 
-3. **Come posso gestire la sostituzione del testo su più documenti contemporaneamente?**
-   Implementare un ciclo per scorrere i file e applicarli `TextFragmentAbsorber` per l'elaborazione in batch.
+**Come posso gestire la sostituzione del testo su più documenti contemporaneamente?**  
+Implementare un ciclo per scorrere i file e applicarli `TextFragmentAbsorber` per l'elaborazione in batch.
 
-4. **Questo metodo preserva la formattazione?**
-   Sì, mantiene la formattazione esistente attorno al testo sostituito, a meno che non venga modificata specificamente.
+**Questo metodo preserva la formattazione?**  
+Sì, mantiene la formattazione esistente attorno al testo sostituito, a meno che non venga modificata specificamente.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.PDF con Java?**
-   Visita il [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/java/) per guide ed esempi completi.
+**Dove posso trovare altri esempi di utilizzo di Aspose.PDF con Java?**  
+Visita il [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/java/) per guide ed esempi completi.
 
 ## Risorse
 

@@ -146,20 +146,20 @@ Spróbuj wdrożyć te koncepcje w swoich projektach i zobacz, jak mogą usprawni
 
 ## Sekcja FAQ
 
-1. **Czym jest adnotacja niewidoczna?**
-   - Niewidoczna adnotacja umożliwia osadzanie w dokumencie PDF informacji, które nie są widoczne podczas przeglądania dokumentu, ale mogą być wykorzystane programowo lub podczas określonych operacji, takich jak drukowanie.
+**Czym jest adnotacja niewidoczna?**  
+Niewidoczna adnotacja umożliwia osadzanie w dokumencie PDF informacji, które nie są widoczne podczas przeglądania dokumentu, ale mogą być wykorzystane programowo lub podczas określonych operacji, takich jak drukowanie.
 
-2. **Czy mogę zmienić rozmiar czcionki niewidocznej adnotacji?**
-   - Tak, dostosuj to poprzez `DefaultAppearance` parametr podczas tworzenia obiektu adnotacji.
+**Czy mogę zmienić rozmiar czcionki niewidocznej adnotacji?**  
+Tak, dostosuj to poprzez `DefaultAppearance` parametr podczas tworzenia obiektu adnotacji.
 
-3. **Jak mogę mieć pewność, że moje adnotacje będą tylko drukowane, a nie wyświetlane na ekranie?**
-   - Użyj `AnnotationFlags.NoView | AnnotationFlags.Print` kombinację w ustawieniach flag adnotacji.
+**Jak mogę mieć pewność, że moje adnotacje będą tylko drukowane, a nie wyświetlane na ekranie?**  
+Użyj `AnnotationFlags.NoView | AnnotationFlags.Print` kombinację w ustawieniach flag adnotacji.
 
-4. **Czy Aspose.PDF jest darmowy w projektach komercyjnych?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu pełnego korzystania komercyjnego bez ograniczeń wymagany jest zakup licencji.
+**Czy Aspose.PDF jest darmowy w projektach komercyjnych?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu pełnego korzystania komercyjnego bez ograniczeń wymagany jest zakup licencji.
 
-5. **Co zrobić, jeśli moje adnotacje nie zapisują się prawidłowo?**
-   - Upewnij się, że używasz najnowszej wersji pliku Aspose.PDF i sprawdź, czy ścieżki do dokumentów są poprawnie ustawione, zanim je zapiszesz.
+**Co zrobić, jeśli moje adnotacje nie zapisują się prawidłowo?**  
+Upewnij się, że używasz najnowszej wersji pliku Aspose.PDF i sprawdź, czy ścieżki do dokumentów są poprawnie ustawione, zanim je zapiszesz.
 
 ## Zasoby
 

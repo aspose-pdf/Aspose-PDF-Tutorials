@@ -179,9 +179,12 @@ Bu eğitimde, PDF'lerinize tablo eklemek için Aspose.PDF for .NET'i nasıl kull
 Aspose.PDF'in yeteneklerini daha fazla keşfetmek için dokümanları incelemeyi veya PDF dosyalarını birleştirme veya metin içeriğini düzenleme gibi ek özellikleri denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - Aspose.PDF for .NET, geliştiricilerin .NET ortamlarında programlı olarak PDF belgeleri oluşturmalarına ve düzenlemelerine olanak tanıyan bir kütüphanedir.
-2. **Tablo kenarlıklarını daha fazla özelleştirebilir miyim?**
-   - Evet, kenarlık stillerini, genişliklerini ve renklerini kullanarak ayarlayabilirsiniz. `BorderInfo` daha fazla özelleştirme için sınıf.
-3. **Birden fazla sayfaya tablo eklemek mümkün müdür?**
-   - Kesinlikle! Birden fazla sayfada yineleme yapabilir ve ihtiyaç duyduğunuzda tablo ekleyebilirsiniz.
+
+**Aspose.PDF for .NET nedir?**  
+Aspose.PDF for .NET, geliştiricilerin .NET ortamlarında programlı olarak PDF belgeleri oluşturmalarına ve düzenlemelerine olanak tanıyan bir kütüphanedir.
+
+**Tablo kenarlıklarını daha fazla özelleştirebilir miyim?**  
+Evet, kenarlık stillerini, genişliklerini ve renklerini kullanarak ayarlayabilirsiniz. `BorderInfo` daha fazla özelleştirme için sınıf.
+
+**Birden fazla sayfaya tablo eklemek mümkün müdür?**  
+Kesinlikle! Birden fazla sayfada yineleme yapabilir ve ihtiyaç duyduğunuzda tablo ekleyebilirsiniz.

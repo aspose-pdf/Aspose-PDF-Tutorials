@@ -143,16 +143,20 @@ Bereit zum Einstieg? Implementieren Sie diese Lösung noch heute in Ihre Anwendu
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich bei der Konvertierung mit großen PDF-Dateien um?**
-   - Verarbeiten Sie Seiten einzeln und optimieren Sie die Speichernutzung durch die sofortige Entsorgung von Objekten.
-2. **Kann ich mit Aspose.PDF mehrere PDFs gleichzeitig konvertieren?**
-   - Ja, iterieren Sie durch Dateisammlungen, um Konvertierungen im Stapelprozess durchzuführen.
-3. **Was passiert, wenn die ausgegebenen PNG-Bilder zu groß sind?**
-   - Reduzieren Sie die DPI-Einstellungen oder komprimieren Sie Bilddateien nach der Konvertierung für kleinere Größen.
-4. **Ist es möglich, Seiten dynamisch auszuwählen, anstatt einen festen Index zu verwenden?**
-   - Absolut, Schleife durch `document.Pages` und wenden Sie Bedingungen an, um bestimmte Seiten auszuwählen.
-5. **Wie behebe ich Dateizugriffsfehler?**
-   - Überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass die Pfade in Ihrem Code korrekt angegeben sind.
+**Wie gehe ich bei der Konvertierung mit großen PDF-Dateien um?**  
+Verarbeiten Sie Seiten einzeln und optimieren Sie die Speichernutzung durch die sofortige Entsorgung von Objekten.
+
+**Kann ich mit Aspose.PDF mehrere PDFs gleichzeitig konvertieren?**  
+Ja, iterieren Sie durch Dateisammlungen, um Konvertierungen im Stapelprozess durchzuführen.
+
+**Was passiert, wenn die ausgegebenen PNG-Bilder zu groß sind?**  
+Reduzieren Sie die DPI-Einstellungen oder komprimieren Sie Bilddateien nach der Konvertierung für kleinere Größen.
+
+**Ist es möglich, Seiten dynamisch auszuwählen, anstatt einen festen Index zu verwenden?**  
+Absolut, Schleife durch `document.Pages` und wenden Sie Bedingungen an, um bestimmte Seiten auszuwählen.
+
+**Wie behebe ich Dateizugriffsfehler?**  
+Überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass die Pfade in Ihrem Code korrekt angegeben sind.
 
 ## Ressourcen
 

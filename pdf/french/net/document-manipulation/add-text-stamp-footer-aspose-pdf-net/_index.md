@@ -154,16 +154,20 @@ Les prochaines étapes incluent l'exploration de fonctionnalités plus avancées
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante pour créer, modifier et gérer des fichiers PDF par programmation dans des applications .NET.
-2. **Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Traitez les documents par lots plus petits et surveillez l'utilisation de la mémoire pour optimiser les performances.
-3. **Puis-je personnaliser l’apparence de mon tampon texte ?**
-   - Oui, vous pouvez définir la taille de la police, le style, la couleur et la transparence de vos tampons de texte.
-4. **Existe-t-il un support pour différentes langues dans les pieds de page ?**
-   - Aspose.PDF prend en charge une large gamme de jeux de caractères, vous permettant d'utiliser différentes langues.
-5. **Que faire si mon pied de page ne s'aligne pas correctement sur toutes les pages ?**
-   - Vérifiez les paramètres d’alignement et les marges de page ; assurez-vous que la mise en page de votre document est cohérente.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante pour créer, modifier et gérer des fichiers PDF par programmation dans des applications .NET.
+
+**Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**  
+Traitez les documents par lots plus petits et surveillez l'utilisation de la mémoire pour optimiser les performances.
+
+**Puis-je personnaliser l’apparence de mon tampon texte ?**  
+Oui, vous pouvez définir la taille de la police, le style, la couleur et la transparence de vos tampons de texte.
+
+**Existe-t-il un support pour différentes langues dans les pieds de page ?**  
+Aspose.PDF prend en charge une large gamme de jeux de caractères, vous permettant d'utiliser différentes langues.
+
+**Que faire si mon pied de page ne s'aligne pas correctement sur toutes les pages ?**  
+Vérifiez les paramètres d’alignement et les marges de page ; assurez-vous que la mise en page de votre document est cohérente.
 
 ## Ressources
 

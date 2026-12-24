@@ -155,20 +155,20 @@ Gotowy spróbować dodać zakładki do własnych plików PDF? Zanurz się i zoba
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF .NET?**
-   - Jest to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i manipulowanie plikami PDF programowo przy użyciu języków .NET, takich jak C#.
-   
-2. **Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**
-   - Zainstaluj pakiet za pomocą NuGet lub Menedżera pakietów, zgodnie z opisem w sekcji dotyczącej instalacji.
+**Czym jest Aspose.PDF .NET?**  
+Jest to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i manipulowanie plikami PDF programowo przy użyciu języków .NET, takich jak C#.
 
-3. **Czy mogę dodać wiele zakładek do jednego dokumentu PDF?**
-   - Tak, możesz tworzyć i dodawać wiele `OutlineItemCollection` sprzeciwia się kolekcji konspektów tego samego dokumentu.
+**Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**  
+Zainstaluj pakiet za pomocą NuGet lub Menedżera pakietów, zgodnie z opisem w sekcji dotyczącej instalacji.
 
-4. **Jakie są najczęstsze problemy przy dodawaniu zakładek?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i problemy ze zgodnością wersji biblioteki Aspose.PDF.
+**Czy mogę dodać wiele zakładek do jednego dokumentu PDF?**  
+Tak, możesz tworzyć i dodawać wiele `OutlineItemCollection` sprzeciwia się kolekcji konspektów tego samego dokumentu.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) lub je zbadaj [forum wsparcia](https://forum.aspose.com/c/pdf/10) Aby uzyskać dodatkową pomoc i wskazówki.
+**Jakie są najczęstsze problemy przy dodawaniu zakładek?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i problemy ze zgodnością wersji biblioteki Aspose.PDF.
+
+**Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) lub je zbadaj [forum wsparcia](https://forum.aspose.com/c/pdf/10) Aby uzyskać dodatkową pomoc i wskazówki.
 
 ## Zasoby
 

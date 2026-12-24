@@ -155,20 +155,20 @@ Bu eğitimde, gereksiz nesneleri kaldırarak ve görüntüleri sıkıştırarak 
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**
-   - Mevcut sistem mimariniz içerisinde PDF'lerle programlı bir şekilde etkileşim kurmak için Aspose.PDF'in kapsamlı API'sini kullanın.
+**Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**  
+Mevcut sistem mimariniz içerisinde PDF'lerle programlı bir şekilde etkileşim kurmak için Aspose.PDF'in kapsamlı API'sini kullanın.
 
-2. **PDF optimizasyon görevlerini otomatikleştirebilir miyim?**
-   - Evet, bu görevleri Java'nın eşzamanlılık yardımcı programlarını veya harici planlama araçlarını kullanarak yazabilir ve planlayabilirsiniz.
+**PDF optimizasyon görevlerini otomatikleştirebilir miyim?**  
+Evet, bu görevleri Java'nın eşzamanlılık yardımcı programlarını veya harici planlama araçlarını kullanarak yazabilir ve planlayabilirsiniz.
 
-3. **Ücretsiz deneme lisansının sınırlamaları nelerdir?**
-   - Ücretsiz denemede dosya boyutu veya işlenen belge sayısı konusunda kısıtlamalar olabilir; ayrıntılar için Aspose'un lisanslama belgelerine bakın.
+**Ücretsiz deneme lisansının sınırlamaları nelerdir?**  
+Ücretsiz denemede dosya boyutu veya işlenen belge sayısı konusunda kısıtlamalar olabilir; ayrıntılar için Aspose'un lisanslama belgelerine bakın.
 
-4. **Aspose.PDF ile çok büyük PDF dosyalarını nasıl işlerim?**
-   - Özellikle görüntü sıkıştırma gibi bellek yoğun görevlerle uğraşırken, bunları parçalar halinde işlemeyi düşünün.
+**Aspose.PDF ile çok büyük PDF dosyalarını nasıl işlerim?**  
+Özellikle görüntü sıkıştırma gibi bellek yoğun görevlerle uğraşırken, bunları parçalar halinde işlemeyi düşünün.
 
-5. **Aspose.PDF'in daha gelişmiş özelliklerini nerede bulabilirim?**
-   - Keşfedin [resmi belgeler](https://reference.aspose.com/pdf/java/) Kapsamlı bir yetenekler ve örnekler listesi için.
+**Aspose.PDF'in daha gelişmiş özelliklerini nerede bulabilirim?**  
+Keşfedin [resmi belgeler](https://reference.aspose.com/pdf/java/) Kapsamlı bir yetenekler ve örnekler listesi için.
 
 ## Kaynaklar
 

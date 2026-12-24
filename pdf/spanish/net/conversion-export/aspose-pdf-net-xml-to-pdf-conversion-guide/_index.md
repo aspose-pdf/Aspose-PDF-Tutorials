@@ -177,9 +177,12 @@ Para mejorar aún más su experiencia:
 **Llamada a la acción:** ¡Pruebe implementar esta solución en su próximo proyecto y experimente el poder de la generación automatizada de documentos con Aspose.PDF para .NET!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos XML grandes con Aspose.PDF?**
-   - Divida el archivo XML en secciones manejables o utilice técnicas de transmisión para mejorar el rendimiento.
-2. **¿Puedo modificar archivos PDF existentes en lugar de crear unos nuevos?**
-   - Sí, puede cargar un PDF existente y aplicar cambios utilizando métodos similares a los que se muestran aquí.
-3. **¿Cuáles son las opciones de licencia para Aspose.PDF?**
-   - Puede obtener una prueba gratuita para probar las funciones o comprar una licencia para uso en producción.
+
+**¿Cómo manejo archivos XML grandes con Aspose.PDF?**  
+Divida el archivo XML en secciones manejables o utilice técnicas de transmisión para mejorar el rendimiento.
+
+**¿Puedo modificar archivos PDF existentes en lugar de crear unos nuevos?**  
+Sí, puede cargar un PDF existente y aplicar cambios utilizando métodos similares a los que se muestran aquí.
+
+**¿Cuáles son las opciones de licencia para Aspose.PDF?**  
+Puede obtener una prueba gratuita para probar las funciones o comprar una licencia para uso en producción.

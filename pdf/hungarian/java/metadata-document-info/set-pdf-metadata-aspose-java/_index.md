@@ -127,20 +127,21 @@ Az Aspose.PDF for Java segítségével PDF metaadatok beállításával megtanul
 Ezután fontolja meg az Aspose.PDF fejlett funkcióinak felfedezését, vagy integrálja ezt a funkciót nagyobb rendszerekbe. Próbálja meg megvalósítani a megoldást a projektjeiben, és nézze meg a különbséget!
 
 ## GYIK szekció
-1. **Mik a metaadatok egy PDF-ben?**
-   - A metaadatok olyan információkat tartalmaznak, mint a szerző, a cím, a kulcsszavak és az alkotó adatai egy PDF-fájlban.
 
-2. **Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**
-   - Igen, kipróbálhatod ingyenes próbaverzióval, de lesznek használati korlátozások.
+**Mik a metaadatok egy PDF-ben?**  
+A metaadatok olyan információkat tartalmaznak, mint a szerző, a cím, a kulcsszavak és az alkotó adatai egy PDF-fájlban.
 
-3. **Hogyan frissíthetem egy meglévő PDF fájl metaadatait?**
-   - Használat `PdfFileInfo` dokumentum megnyitásához és a metaadatmezők új értékeinek beállításához a mentés előtt.
+**Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**  
+Igen, kipróbálhatod ingyenes próbaverzióval, de lesznek használati korlátozások.
 
-4. **Mit tegyek, ha a módosításaim nem jelennek meg a kimeneti PDF-ben?**
-   - Ellenőrizd a kimeneti útvonal helyességét, és győződj meg róla, hogy az Aspose.PDF legújabb verzióját használod.
+**Hogyan frissíthetem egy meglévő PDF fájl metaadatait?**  
+Használat `PdfFileInfo` dokumentum megnyitásához és a metaadatmezők új értékeinek beállításához a mentés előtt.
 
-5. **Lehetséges ez a folyamat automatizálni több fájl esetében?**
-   - Igen, programozottan is végigmehetsz egy PDF-fájlgyűjteményen, és alkalmazhatod ezeket a metódusokat.
+**Mit tegyek, ha a módosításaim nem jelennek meg a kimeneti PDF-ben?**  
+Ellenőrizd a kimeneti útvonal helyességét, és győződj meg róla, hogy az Aspose.PDF legújabb verzióját használod.
+
+**Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+Igen, programozottan is végigmehetsz egy PDF-fájlgyűjteményen, és alkalmazhatod ezeket a metódusokat.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

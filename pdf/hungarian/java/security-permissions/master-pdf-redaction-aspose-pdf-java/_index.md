@@ -160,16 +160,21 @@ Most már megtanultad, hogyan takarhatsz ki PDF régiókat az Aspose.PDF for Jav
 Készen állsz a kezdésre? Merülj el további forrásokban, és próbáld meg alkalmazni a tanultakat!
 
 ## GYIK szekció
-1. **Mi a különbség a Redaction Annotation és a PdfAnnotationEditor között?**
-   - Redaction Annotation részletes testreszabási lehetőségeket kínál, míg a PdfAnnotationEditor egyszerű szerkesztési megközelítést biztosít.
-2. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, van egy ingyenes próbalicenc, amelyet kiértékelési célokra lehet használni.
-3. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon streameket és kötegelt feldolgozást a memóriahasználat hatékony kezeléséhez.
-4. **A kitakarás végleges a PDF-ben?**
-   - Igen, az alkalmazást követően az információ véglegesen eltávolításra kerül a dokumentum tartalmából.
-5. **Több kitakarást is alkalmazhatok egyetlen oldalon?**
-   - Természetesen! Annyi szerkesztési megjegyzést definiálhatsz és adhatsz hozzá, amennyire szükséged van.
+
+**Mi a különbség a Redaction Annotation és a PdfAnnotationEditor között?**  
+Redaction Annotation részletes testreszabási lehetőségeket kínál, míg a PdfAnnotationEditor egyszerű szerkesztési megközelítést biztosít.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, van egy ingyenes próbalicenc, amelyet kiértékelési célokra lehet használni.
+
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon streameket és kötegelt feldolgozást a memóriahasználat hatékony kezeléséhez.
+
+**A kitakarás végleges a PDF-ben?**  
+Igen, az alkalmazást követően az információ véglegesen eltávolításra kerül a dokumentum tartalmából.
+
+**Több kitakarást is alkalmazhatok egyetlen oldalon?**  
+Természetesen! Annyi szerkesztési megjegyzést definiálhatsz és adhatsz hozzá, amennyire szükséged van.
 
 ## Erőforrás
 - [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/)

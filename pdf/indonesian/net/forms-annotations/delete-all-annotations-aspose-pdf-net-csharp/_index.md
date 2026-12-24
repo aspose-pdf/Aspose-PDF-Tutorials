@@ -159,16 +159,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan mengeksplorasi le
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani beberapa berkas PDF sekaligus?**
-   - Memproses setiap file dalam satu putaran, menerapkan `DeleteAnnotations` metode secara individual.
-2. **Dapatkah saya menghapus anotasi secara selektif berdasarkan jenis atau properti?**
-   - Ya, gunakan logika kondisional untuk memfilter anotasi sebelum menghapusnya.
-3. **Bagaimana jika lisensi Aspose.PDF saya kedaluwarsa selama pemrosesan?**
-   - Pastikan lisensi Anda diperbarui tepat waktu dan pertimbangkan penerapan penanganan kesalahan untuk skenario seperti itu.
-4. **Apakah ada batasan saat menjalankan kode ini pada sistem non-Windows?**
-   - Aspose.PDF mendukung pengembangan lintas-platform, tetapi uji implementasi di lingkungan target Anda.
-5. **Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Manfaatkan sumber daya yang disediakan oleh forum dukungan resmi Aspose atau dokumentasi untuk bantuan pemecahan masalah.
+**Bagaimana cara menangani beberapa berkas PDF sekaligus?**  
+Memproses setiap file dalam satu putaran, menerapkan `DeleteAnnotations` metode secara individual.
+
+**Dapatkah saya menghapus anotasi secara selektif berdasarkan jenis atau properti?**  
+Ya, gunakan logika kondisional untuk memfilter anotasi sebelum menghapusnya.
+
+**Bagaimana jika lisensi Aspose.PDF saya kedaluwarsa selama pemrosesan?**  
+Pastikan lisensi Anda diperbarui tepat waktu dan pertimbangkan penerapan penanganan kesalahan untuk skenario seperti itu.
+
+**Apakah ada batasan saat menjalankan kode ini pada sistem non-Windows?**  
+Aspose.PDF mendukung pengembangan lintas-platform, tetapi uji implementasi di lingkungan target Anda.
+
+**Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Manfaatkan sumber daya yang disediakan oleh forum dukungan resmi Aspose atau dokumentasi untuk bantuan pemecahan masalah.
 
 ## Sumber daya
 

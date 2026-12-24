@@ -164,20 +164,20 @@ Prêt à l'essayer ? Implémentez la solution dans vos projets et découvrez co
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs lors de la manipulation des métadonnées PDF ?**
-   - Enveloppez toujours vos opérations dans des blocs try-catch pour gérer les exceptions avec élégance.
+**Comment gérer les erreurs lors de la manipulation des métadonnées PDF ?**  
+Enveloppez toujours vos opérations dans des blocs try-catch pour gérer les exceptions avec élégance.
 
-2. **Puis-je modifier les métadonnées de plusieurs PDF à la fois ?**
-   - Oui, parcourez une collection de fichiers et appliquez la même logique de métadonnées à chacun.
+**Puis-je modifier les métadonnées de plusieurs PDF à la fois ?**  
+Oui, parcourez une collection de fichiers et appliquez la même logique de métadonnées à chacun.
 
-3. **Est-il possible d'ajouter des métadonnées basées sur des images (par exemple, EXIF) ?**
-   - Aspose.PDF se concentre sur les métadonnées textuelles ; pensez à utiliser Aspose.Imaging pour les données EXIF.
+**Est-il possible d'ajouter des métadonnées basées sur des images (par exemple, EXIF) ?**  
+Aspose.PDF se concentre sur les métadonnées textuelles ; pensez à utiliser Aspose.Imaging pour les données EXIF.
 
-4. **Quels espaces de noms sont disponibles par défaut ?**
-   - Les espaces de noms courants incluent Dublin Core, XMP Basic et d'autres définis dans les normes PDF.
+**Quels espaces de noms sont disponibles par défaut ?**  
+Les espaces de noms courants incluent Dublin Core, XMP Basic et d'autres définis dans les normes PDF.
 
-5. **Comment puis-je m’assurer que mes modifications de métadonnées sont conformes aux normes du secteur ?**
-   - Reportez-vous à la documentation officielle sur les espaces de noms et les propriétés pris en charge.
+**Comment puis-je m’assurer que mes modifications de métadonnées sont conformes aux normes du secteur ?**  
+Reportez-vous à la documentation officielle sur les espaces de noms et les propriétés pris en charge.
 
 ## Ressources
 

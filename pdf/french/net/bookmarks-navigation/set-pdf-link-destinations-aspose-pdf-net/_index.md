@@ -152,16 +152,20 @@ Prêt à relever de nouveaux défis ? Adoptez cette solution dès aujourd'hui 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante pour créer, modifier et convertir des documents PDF dans des applications .NET.
-2. **Puis-je modifier le texte d'un PDF à l'aide d'Aspose.PDF ?**
-   - Oui, vous pouvez modifier du texte et d’autres contenus avec le riche ensemble de fonctionnalités d’Aspose.PDF.
-3. **Y a-t-il un coût associé à Aspose.PDF pour .NET ?**
-   - Un essai gratuit est disponible, mais l'accès complet nécessite l'achat d'une licence ou l'obtention d'une licence temporaire.
-4. **Comment gérer efficacement les fichiers PDF volumineux dans Aspose.PDF ?**
-   - Utilisez des pratiques efficaces en termes de mémoire, comme l’élimination rapide des objets et le traitement des documents par segments si possible.
-5. **Puis-je convertir des pages PDF en images à l’aide d’Aspose.PDF pour .NET ?**
-   - Oui, la bibliothèque prend en charge la conversion du contenu PDF en différents formats d'image.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante pour créer, modifier et convertir des documents PDF dans des applications .NET.
+
+**Puis-je modifier le texte d'un PDF à l'aide d'Aspose.PDF ?**  
+Oui, vous pouvez modifier du texte et d’autres contenus avec le riche ensemble de fonctionnalités d’Aspose.PDF.
+
+**Y a-t-il un coût associé à Aspose.PDF pour .NET ?**  
+Un essai gratuit est disponible, mais l'accès complet nécessite l'achat d'une licence ou l'obtention d'une licence temporaire.
+
+**Comment gérer efficacement les fichiers PDF volumineux dans Aspose.PDF ?**  
+Utilisez des pratiques efficaces en termes de mémoire, comme l’élimination rapide des objets et le traitement des documents par segments si possible.
+
+**Puis-je convertir des pages PDF en images à l’aide d’Aspose.PDF pour .NET ?**  
+Oui, la bibliothèque prend en charge la conversion du contenu PDF en différents formats d'image.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

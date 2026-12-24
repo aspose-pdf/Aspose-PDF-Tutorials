@@ -141,16 +141,21 @@ Console.WriteLine("\nDifferent headers added successfully.\nFile saved at " + ou
 - 探索與其他系統整合以實現自動化 PDF 處理的可能性。
 
 ## 常見問題部分
-1. **Aspose.PDF 用於什麼？**
-   - Aspose.PDF 允許開發人員以程式設計方式建立、修改和操作 PDF 文件。
-2. **如何安裝 Aspose.PDF？**
-   - 使用 NuGet 套件管理器或命令列工具（如上面描述的 .NET CLI）。
-3. **我可以免費使用 Aspose.PDF 嗎？**
-   - 是的，您可以先免費試用來評估其功能。
-4. **在 PDF 中使用文字標記的主要好處是什麼？**
-   - 它們允許在文件的不同頁面或部分之間進行客製化和一致的品牌推廣。
-5. **如何使用 Aspose.PDF 處理 PDF 流程的錯誤？**
-   - 使用異常處理技術來捕獲和解決執行期間出現的任何問題。
+
+**Aspose.PDF 用於什麼？**  
+Aspose.PDF 允許開發人員以程式設計方式建立、修改和操作 PDF 文件。
+
+**如何安裝 Aspose.PDF？**  
+使用 NuGet 套件管理器或命令列工具（如上面描述的 .NET CLI）。
+
+**我可以免費使用 Aspose.PDF 嗎？**  
+是的，您可以先免費試用來評估其功能。
+
+**在 PDF 中使用文字標記的主要好處是什麼？**  
+它們允許在文件的不同頁面或部分之間進行客製化和一致的品牌推廣。
+
+**如何使用 Aspose.PDF 處理 PDF 流程的錯誤？**  
+使用異常處理技術來捕獲和解決執行期間出現的任何問題。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

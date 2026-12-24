@@ -172,20 +172,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET Zeilenanmerkungen erstel
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Verwenden Sie einen der Paketmanager, wie im Abschnitt „Setup“ beschrieben.
+**Wie installiere ich Aspose.PDF für .NET?**  
+Verwenden Sie einen der Paketmanager, wie im Abschnitt „Setup“ beschrieben.
 
-2. **Kann ich Linienfarben und -stile anpassen?**
-   - Ja, Eigenschaften wie `LineColor` Und `Dash` ermöglichen eine vollständige Anpassung.
+**Kann ich Linienfarben und -stile anpassen?**  
+Ja, Eigenschaften wie `LineColor` Und `Dash` ermöglichen eine vollständige Anpassung.
 
-3. **Was sind einige Anwendungsfälle für Anmerkungen?**
-   - Anmerkungen können zum Hervorheben von Text, zum Zeichnen von Linien oder zum Hinzufügen von Kommentaren zu PDFs verwendet werden.
+**Was sind einige Anwendungsfälle für Anmerkungen?**  
+Anmerkungen können zum Hervorheben von Text, zum Zeichnen von Linien oder zum Hinzufügen von Kommentaren zu PDFs verwendet werden.
 
-4. **Wie handhabe ich die Lizenzierung für Aspose.PDF?**
-   - Erhalten Sie eine temporäre oder vollständige Lizenz von der [Aspose-Website](https://purchase.aspose.com/buy).
+**Wie handhabe ich die Lizenzierung für Aspose.PDF?**  
+Erhalten Sie eine temporäre oder vollständige Lizenz von der [Aspose-Website](https://purchase.aspose.com/buy).
 
-5. **Was passiert, wenn meine Anmerkungen nicht richtig angezeigt werden?**
-   - Stellen Sie sicher, dass Ihre Koordinaten und Eigenschaften genau eingestellt sind. Überprüfen Sie die Konsole auf Ausnahmen.
+**Was passiert, wenn meine Anmerkungen nicht richtig angezeigt werden?**  
+Stellen Sie sicher, dass Ihre Koordinaten und Eigenschaften genau eingestellt sind. Überprüfen Sie die Konsole auf Ausnahmen.
 
 ## Ressourcen
 

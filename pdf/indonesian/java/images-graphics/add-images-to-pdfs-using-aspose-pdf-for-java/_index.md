@@ -196,14 +196,14 @@ Panduan ini membahas cara menambahkan gambar ke dokumen PDF yang sudah ada atau 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk Java?**
-   - Pustaka yang canggih untuk membuat, memanipulasi, dan mengonversi berkas PDF dalam aplikasi Java.
+**Apa itu Aspose.PDF untuk Java?**  
+Pustaka yang canggih untuk membuat, memanipulasi, dan mengonversi berkas PDF dalam aplikasi Java.
 
-2. **Bisakah saya menambahkan beberapa gambar ke satu halaman PDF?**
-   - Ya, dengan mengulangi proses penyisipan gambar dengan koordinat berbeda atau pada halaman berbeda dalam dokumen Anda.
+**Bisakah saya menambahkan beberapa gambar ke satu halaman PDF?**  
+Ya, dengan mengulangi proses penyisipan gambar dengan koordinat berbeda atau pada halaman berbeda dalam dokumen Anda.
 
-3. **Format file apa yang dapat ditambahkan sebagai gambar dalam PDF menggunakan Aspose.PDF?**
-   - Format umum seperti JPEG, PNG, dan BMP didukung untuk disematkan ke dalam dokumen PDF.
+**Format file apa yang dapat ditambahkan sebagai gambar dalam PDF menggunakan Aspose.PDF?**  
+Format umum seperti JPEG, PNG, dan BMP didukung untuk disematkan ke dalam dokumen PDF.
 
-4. **Bagaimana cara menangani pengecualian saat bekerja dengan Aspose.PDF?**
-   - Gunakan blok try-catch untuk mengelola IOExceptions atau pengecualian lain yang mungkin muncul selama operasi file.
+**Bagaimana cara menangani pengecualian saat bekerja dengan Aspose.PDF?**  
+Gunakan blok try-catch untuk mengelola IOExceptions atau pengecualian lain yang mungkin muncul selama operasi file.

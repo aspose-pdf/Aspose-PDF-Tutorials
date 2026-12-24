@@ -148,20 +148,21 @@ En suivant ce tutoriel, vous avez appris à charger, modifier et enregistrer eff
 Prêt à mettre ces compétences en pratique ? Adoptez cette solution dès aujourd'hui et découvrez la puissance de la manipulation automatisée de PDF !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque robuste pour créer, éditer et convertir des fichiers PDF dans des applications .NET.
 
-2. **Comment gérer les caractères spéciaux comme le texte arabe dans les fichiers PDF ?**
-   - Assurez-vous que votre application utilise Unicode pour prendre en charge une large gamme de scripts, y compris l'arabe.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque robuste pour créer, éditer et convertir des fichiers PDF dans des applications .NET.
 
-3. **Aspose.PDF peut-il modifier des images dans un document PDF ?**
-   - Oui, il propose des méthodes de manipulation d'images en plus des champs de formulaire.
+**Comment gérer les caractères spéciaux comme le texte arabe dans les fichiers PDF ?**  
+Assurez-vous que votre application utilise Unicode pour prendre en charge une large gamme de scripts, y compris l'arabe.
 
-4. **Est-il possible de fusionner plusieurs PDF à l'aide d'Aspose.PDF ?**
-   - Absolument, Aspose.PDF fournit des outils efficaces pour fusionner des documents de manière transparente.
+**Aspose.PDF peut-il modifier des images dans un document PDF ?**  
+Oui, il propose des méthodes de manipulation d'images en plus des champs de formulaire.
 
-5. **Quelles plateformes Aspose.PDF prend-il en charge ?**
-   - Il prend en charge les applications .NET Framework et .NET Core sur les environnements Windows, Linux et macOS.
+**Est-il possible de fusionner plusieurs PDF à l'aide d'Aspose.PDF ?**  
+Absolument, Aspose.PDF fournit des outils efficaces pour fusionner des documents de manière transparente.
+
+**Quelles plateformes Aspose.PDF prend-il en charge ?**  
+Il prend en charge les applications .NET Framework et .NET Core sur les environnements Windows, Linux et macOS.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

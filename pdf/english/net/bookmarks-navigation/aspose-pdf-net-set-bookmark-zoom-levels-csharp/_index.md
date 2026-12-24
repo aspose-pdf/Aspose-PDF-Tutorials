@@ -127,16 +127,21 @@ Congratulations! You've now mastered the art of setting bookmark zoom levels usi
 - Explore other customization options available in the Aspose.PDF library.
 
 ## FAQ Section
-1. **How do I get started with Aspose.PDF for .NET?**
-   - Install via NuGet and import necessary namespaces in your project.
-2. **Can I set different zoom levels for multiple bookmarks?**
-   - Yes, create separate `OutlineItemCollection` objects with distinct `XYZExplicitDestination` settings.
-3. **What does the '0' parameter in XYZExplicitDestination signify?**
-   - It represents the default zoom (0).
-4. **Is it possible to apply this feature to newly created PDFs?**
-   - Absolutely! You can add bookmarks and set zoom levels during the creation process.
-5. **Where can I find more advanced features of Aspose.PDF?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/pdf/net/) for a comprehensive guide.
+
+**How do I get started with Aspose.PDF for .NET?**  
+Install via NuGet and import necessary namespaces in your project.
+
+**Can I set different zoom levels for multiple bookmarks?**  
+Yes, create separate `OutlineItemCollection` objects with distinct `XYZExplicitDestination` settings.
+
+**What does the '0' parameter in XYZExplicitDestination signify?**  
+It represents the default zoom (0).
+
+**Is it possible to apply this feature to newly created PDFs?**  
+Absolutely! You can add bookmarks and set zoom levels during the creation process.
+
+**Where can I find more advanced features of Aspose.PDF?**  
+Visit [Aspose Documentation](https://reference.aspose.com/pdf/net/) for a comprehensive guide.
 
 ## Resources
 - **Documentation**: [Aspose PDF .NET Docs](https://reference.aspose.com/pdf/net/)

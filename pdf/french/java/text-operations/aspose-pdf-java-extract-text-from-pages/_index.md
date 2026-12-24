@@ -152,16 +152,20 @@ Pour améliorer davantage vos compétences :
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit. Pour bénéficier de fonctionnalités étendues, envisagez d'obtenir une licence temporaire ou complète.
-2. **Comment gérer les PDF cryptés ?**
-   - Assurez-vous que le PDF n'est pas protégé par un mot de passe ou fournissez des informations d'identification de décryptage si disponibles.
-3. **Quels sont les problèmes courants lors de l’extraction de texte ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des tentatives d'extraction à partir d'éléments non textuels tels que des images.
-4. **Aspose.PDF peut-il fonctionner avec d’autres bibliothèques Java ?**
-   - Oui, il s'intègre bien avec divers frameworks et bibliothèques Java pour des fonctionnalités améliorées.
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF ?**
-   - Visitez le [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java/) pour des guides complets et des références API.
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit. Pour bénéficier de fonctionnalités étendues, envisagez d'obtenir une licence temporaire ou complète.
+
+**Comment gérer les PDF cryptés ?**  
+Assurez-vous que le PDF n'est pas protégé par un mot de passe ou fournissez des informations d'identification de décryptage si disponibles.
+
+**Quels sont les problèmes courants lors de l’extraction de texte ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des tentatives d'extraction à partir d'éléments non textuels tels que des images.
+
+**Aspose.PDF peut-il fonctionner avec d’autres bibliothèques Java ?**  
+Oui, il s'intègre bien avec divers frameworks et bibliothèques Java pour des fonctionnalités améliorées.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF ?**  
+Visitez le [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation**: [Référence PDF Java Aspose](https://reference.aspose.com/pdf/java/)

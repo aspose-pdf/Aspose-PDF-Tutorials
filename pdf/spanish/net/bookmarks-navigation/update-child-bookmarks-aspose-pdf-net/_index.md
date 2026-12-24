@@ -141,20 +141,20 @@ Experimente con funciones más avanzadas, como crear nuevos marcadores o fusiona
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet como se describe anteriormente.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet como se describe anteriormente.
 
-2. **¿Puedo actualizar marcadores sin una licencia?**
-   - Sí, el uso de una licencia temporal proporciona acceso completo a las funciones para realizar pruebas.
+**¿Puedo actualizar marcadores sin una licencia?**  
+Sí, el uso de una licencia temporal proporciona acceso completo a las funciones para realizar pruebas.
 
-3. **¿Cuáles son algunos errores comunes al actualizar marcadores?**
-   - Asegúrese de que la indexación sea correcta y verifique los permisos de archivos durante las operaciones de guardado.
+**¿Cuáles son algunos errores comunes al actualizar marcadores?**  
+Asegúrese de que la indexación sea correcta y verifique los permisos de archivos durante las operaciones de guardado.
 
-4. **¿Aspose.PDF .NET es compatible con todas las versiones de .NET Core?**
-   - Generalmente es compatible con .NET 4.6.1 o posterior, incluido .NET Core/5+.
+**¿Aspose.PDF .NET es compatible con todas las versiones de .NET Core?**  
+Generalmente es compatible con .NET 4.6.1 o posterior, incluido .NET Core/5+.
 
-5. **¿Cómo puedo gestionar archivos PDF grandes de manera eficiente?**
-   - Emplee prácticas de gestión de memoria y técnicas de procesamiento por lotes.
+**¿Cómo puedo gestionar archivos PDF grandes de manera eficiente?**  
+Emplee prácticas de gestión de memoria y técnicas de procesamiento por lotes.
 
 ## Recursos
 

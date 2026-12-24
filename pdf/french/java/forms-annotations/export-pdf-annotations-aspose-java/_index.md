@@ -146,16 +146,20 @@ Ce tutoriel explique comment exporter des annotations PDF à l'aide de **Aspose.
 
 ## Section FAQ
 
-1. **Quels formats de fichiers Aspose.PDF prend-il en charge pour les exportations d'annotations ?**
-   - Il prend en charge les formats XFDF et FDF entre autres.
-2. **Puis-je exporter les annotations de toutes les pages d’un document PDF ?**
-   - Oui, vous pouvez spécifier la plage de pages ou exporter à partir de l'ensemble du document en ajustant les paramètres dans `exportAnnotationsXfdf`.
-3. **Quels types d’annotations peuvent être exportés à l’aide d’Aspose.PDF ?**
-   - Différents types tels que le texte, la mise en surbrillance et bien d'autres sont pris en charge.
-4. **Comment gérer des fichiers PDF volumineux avec de nombreuses annotations ?**
-   - Traitez en morceaux plus petits et optimisez l'utilisation des ressources pour maintenir les performances.
-5. **Existe-t-il un moyen d’automatiser ce processus pour le traitement par lots de plusieurs documents ?**
-   - Oui, vous pouvez scripter le processus en utilisant les capacités de gestion de fichiers de Java pour parcourir les répertoires de fichiers PDF.
+**Quels formats de fichiers Aspose.PDF prend-il en charge pour les exportations d'annotations ?**  
+Il prend en charge les formats XFDF et FDF entre autres.
+
+**Puis-je exporter les annotations de toutes les pages d’un document PDF ?**  
+Oui, vous pouvez spécifier la plage de pages ou exporter à partir de l'ensemble du document en ajustant les paramètres dans `exportAnnotationsXfdf`.
+
+**Quels types d’annotations peuvent être exportés à l’aide d’Aspose.PDF ?**  
+Différents types tels que le texte, la mise en surbrillance et bien d'autres sont pris en charge.
+
+**Comment gérer des fichiers PDF volumineux avec de nombreuses annotations ?**  
+Traitez en morceaux plus petits et optimisez l'utilisation des ressources pour maintenir les performances.
+
+**Existe-t-il un moyen d’automatiser ce processus pour le traitement par lots de plusieurs documents ?**  
+Oui, vous pouvez scripter le processus en utilisant les capacités de gestion de fichiers de Java pour parcourir les répertoires de fichiers PDF.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

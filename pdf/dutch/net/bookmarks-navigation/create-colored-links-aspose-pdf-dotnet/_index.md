@@ -153,16 +153,20 @@ Ontdek meer functies van Aspose.PDF of experimenteer met verschillende configura
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF?**
-   - Een krachtige bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
-2. **Hoe verander ik de kleur van een link in een PDF?**
-   - Gebruik de `Color` parameter in de `CreateApplicationLink` Methode om uw gewenste kleur te specificeren.
-3. **Kan ik links toevoegen naar bestaande documenten?**
-   - Ja, gebruik `PdfContentEditor` om een bestaand PDF-bestand te openen en te wijzigen.
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.PDF?**
-   - Zorg ervoor dat alle afhankelijkheden correct zijn geïnstalleerd en controleer de code op syntaxisfouten.
-5. **Hoe kan ik de prestaties van mijn PDF-verwerkingsapplicatie optimaliseren?**
-   - Beheer uw bronnen efficiënt, gebruik waar mogelijk batchbewerkingen en schrijf schone, efficiënte code.
+**Wat is Aspose.PDF?**  
+Een krachtige bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
+
+**Hoe verander ik de kleur van een link in een PDF?**  
+Gebruik de `Color` parameter in de `CreateApplicationLink` Methode om uw gewenste kleur te specificeren.
+
+**Kan ik links toevoegen naar bestaande documenten?**  
+Ja, gebruik `PdfContentEditor` om een bestaand PDF-bestand te openen en te wijzigen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.PDF?**  
+Zorg ervoor dat alle afhankelijkheden correct zijn geïnstalleerd en controleer de code op syntaxisfouten.
+
+**Hoe kan ik de prestaties van mijn PDF-verwerkingsapplicatie optimaliseren?**  
+Beheer uw bronnen efficiënt, gebruik waar mogelijk batchbewerkingen en schrijf schone, efficiënte code.
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF .NET-referentie](https://reference.aspose.com/pdf/net/)

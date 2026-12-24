@@ -134,16 +134,21 @@ To further explore the possibilities, consider experimenting with different type
 - Explore Aspose.PDF's comprehensive documentation for additional functionalities.
 
 ## FAQ Section
-1. **What is an FDF file?**
-   - An FDF (Form Data Format) file stores form field data that can be imported into a PDF document. It’s often used to exchange form information between applications.
-2. **Can I import data from Excel or CSV files directly?**
-   - Not directly, but you can convert these formats into FDF using scripts or intermediary software before importing them into your PDF.
-3. **Is Aspose.PDF compatible with .NET Core and .NET 5+?**
-   - Yes, Aspose.PDF supports .NET Core, as well as the latest versions like .NET 5 and beyond.
-4. **What are the system requirements for using Aspose.PDF?**
-   - Ensure your environment meets .NET Framework or .NET Core/5+/6+ specifications.
-5. **How can I troubleshoot import errors with Aspose.PDF?**
-   - Check file paths, ensure proper license setup, and validate data format compatibility between the PDF form fields and FDF content.
+
+**What is an FDF file?**  
+An FDF (Form Data Format) file stores form field data that can be imported into a PDF document. It’s often used to exchange form information between applications.
+
+**Can I import data from Excel or CSV files directly?**  
+Not directly, but you can convert these formats into FDF using scripts or intermediary software before importing them into your PDF.
+
+**Is Aspose.PDF compatible with .NET Core and .NET 5+?**  
+Yes, Aspose.PDF supports .NET Core, as well as the latest versions like .NET 5 and beyond.
+
+**What are the system requirements for using Aspose.PDF?**  
+Ensure your environment meets .NET Framework or .NET Core/5+/6+ specifications.
+
+**How can I troubleshoot import errors with Aspose.PDF?**  
+Check file paths, ensure proper license setup, and validate data format compatibility between the PDF form fields and FDF content.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

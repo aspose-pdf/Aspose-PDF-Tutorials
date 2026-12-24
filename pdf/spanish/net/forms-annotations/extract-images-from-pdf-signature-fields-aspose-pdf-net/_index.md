@@ -145,16 +145,21 @@ En este tutorial, exploramos cómo extraer imágenes de campos de firma PDF con 
 **Próximos pasos:** Considere explorar funciones más avanzadas de Aspose.PDF para .NET, como completar formularios o firmar digitalmente, para mejorar aún más sus capacidades de manejo de PDF.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo extraer imágenes de campos que no sean de firma?**
-   - Sí, pero necesitarás ajustar el código para apuntar a diferentes tipos de campos.
-2. **¿En qué formatos puedo guardar las imágenes extraídas?**
-   - Puede elegir cualquier formato de imagen compatible (JPEG, PNG, etc.) utilizando `System.Drawing.Imaging.ImageFormat`.
-3. **¿Cómo manejo múltiples campos de firma con imágenes?**
-   - Recorra cada campo y aplique la lógica de extracción a cada campo aplicable. `SignatureField`.
-4. **¿Aspose.PDF para .NET es de uso gratuito?**
-   - Hay una prueba gratuita, pero es posible que necesite una licencia para uso extendido o comercial.
-5. **¿Qué pasa si encuentro problemas de rendimiento con archivos PDF grandes?**
-   - Considere optimizar el uso de recursos y procesar documentos en lotes.
+
+**¿Puedo extraer imágenes de campos que no sean de firma?**  
+Sí, pero necesitarás ajustar el código para apuntar a diferentes tipos de campos.
+
+**¿En qué formatos puedo guardar las imágenes extraídas?**  
+Puede elegir cualquier formato de imagen compatible (JPEG, PNG, etc.) utilizando `System.Drawing.Imaging.ImageFormat`.
+
+**¿Cómo manejo múltiples campos de firma con imágenes?**  
+Recorra cada campo y aplique la lógica de extracción a cada campo aplicable. `SignatureField`.
+
+**¿Aspose.PDF para .NET es de uso gratuito?**  
+Hay una prueba gratuita, pero es posible que necesite una licencia para uso extendido o comercial.
+
+**¿Qué pasa si encuentro problemas de rendimiento con archivos PDF grandes?**  
+Considere optimizar el uso de recursos y procesar documentos en lotes.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

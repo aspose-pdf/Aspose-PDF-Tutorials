@@ -171,16 +171,21 @@ Teraz wiesz, jak wykorzystać moc Aspose.PDF dla .NET do tworzenia dynamicznych 
 - Zautomatyzuj proces generowania, korzystając z zaplanowanych zadań lub usług.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Biblioteka ułatwiająca tworzenie, modyfikowanie i zarządzanie dokumentami PDF w aplikacjach .NET.
-2. **Jak wydajnie obsługiwać duże tabele danych?**
-   - Rozważ przetwarzanie danych w blokach lub skorzystaj z technik oszczędnego wykorzystania pamięci udostępnianych przez platformę .NET.
-3. **Czy mogę dostosować wygląd tabeli PDF?**
-   - Tak, Aspose.PDF pozwala na szczegółową personalizację, obejmującą obramowania, kolory i czcionki.
-4. **Czy można dodawać obrazy do pliku PDF utworzonego za pomocą Aspose.PDF?**
-   - Oczywiście! Aspose.PDF obsługuje łatwe osadzanie obrazów w dokumentach.
-5. **Jakie są opcje licencjonowania dla Aspose.PDF?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, uzyskać tymczasową licencję lub wykupić subskrypcję na potrzeby długoterminowego użytkowania.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Biblioteka ułatwiająca tworzenie, modyfikowanie i zarządzanie dokumentami PDF w aplikacjach .NET.
+
+**Jak wydajnie obsługiwać duże tabele danych?**  
+Rozważ przetwarzanie danych w blokach lub skorzystaj z technik oszczędnego wykorzystania pamięci udostępnianych przez platformę .NET.
+
+**Czy mogę dostosować wygląd tabeli PDF?**  
+Tak, Aspose.PDF pozwala na szczegółową personalizację, obejmującą obramowania, kolory i czcionki.
+
+**Czy można dodawać obrazy do pliku PDF utworzonego za pomocą Aspose.PDF?**  
+Oczywiście! Aspose.PDF obsługuje łatwe osadzanie obrazów w dokumentach.
+
+**Jakie są opcje licencjonowania dla Aspose.PDF?**  
+Możesz zacząć od bezpłatnego okresu próbnego, uzyskać tymczasową licencję lub wykupić subskrypcję na potrzeby długoterminowego użytkowania.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

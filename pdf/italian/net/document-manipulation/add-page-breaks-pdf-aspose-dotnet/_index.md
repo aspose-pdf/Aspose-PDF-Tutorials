@@ -173,16 +173,21 @@ Ora hai imparato come aggiungere interruzioni di pagina nei PDF utilizzando Aspo
 Per un approfondimento, ti consigliamo di analizzare più in dettaglio l'intera gamma di funzionalità offerte da Aspose.PDF, come l'estrazione di testo, la compilazione di moduli e la conversione di documenti.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - È possibile installarlo tramite NuGet Package Manager o utilizzando i comandi CLI forniti sopra.
-2. **Posso aggiungere più interruzioni di pagina in una volta sola?**
-   - Sì, puoi specificare un array di `PdfFileEditor.PageBreak` oggetti per inserire più interruzioni di pagina contemporaneamente.
-3. **Cosa succede se la posizione specificata per un'interruzione di pagina non è valida?**
-   - Se la posizione supera la lunghezza del documento, Aspose.PDF la gestirà correttamente senza generare errori; tuttavia, è buona norma convalidare le posizioni a livello di programmazione.
-4. **È richiesta una licenza per utilizzare Aspose.PDF .NET?**
-   - Sebbene sia possibile utilizzarlo con una prova gratuita, per usufruire di tutte le funzionalità potrebbe essere necessario acquistare o ottenere una licenza temporanea.
-5. **Come posso gestire file PDF di grandi dimensioni quando aggiungo interruzioni di pagina?**
-   - Per i documenti di grandi dimensioni, garantire una gestione efficiente della memoria utilizzando flussi ed elaborando in blocchi, se necessario.
+
+**Come faccio a installare Aspose.PDF per .NET?**  
+È possibile installarlo tramite NuGet Package Manager o utilizzando i comandi CLI forniti sopra.
+
+**Posso aggiungere più interruzioni di pagina in una volta sola?**  
+Sì, puoi specificare un array di `PdfFileEditor.PageBreak` oggetti per inserire più interruzioni di pagina contemporaneamente.
+
+**Cosa succede se la posizione specificata per un'interruzione di pagina non è valida?**  
+Se la posizione supera la lunghezza del documento, Aspose.PDF la gestirà correttamente senza generare errori; tuttavia, è buona norma convalidare le posizioni a livello di programmazione.
+
+**È richiesta una licenza per utilizzare Aspose.PDF .NET?**  
+Sebbene sia possibile utilizzarlo con una prova gratuita, per usufruire di tutte le funzionalità potrebbe essere necessario acquistare o ottenere una licenza temporanea.
+
+**Come posso gestire file PDF di grandi dimensioni quando aggiungo interruzioni di pagina?**  
+Per i documenti di grandi dimensioni, garantire una gestione efficiente della memoria utilizzando flussi ed elaborando in blocchi, se necessario.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

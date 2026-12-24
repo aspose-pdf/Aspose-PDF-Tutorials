@@ -157,16 +157,20 @@ Esplora le funzionalità aggiuntive della libreria Aspose.PDF o valuta l'integra
 
 ## Sezione FAQ
 
-1. **Come gestisco le password errate nel mio codice?**
-   - Implementare la gestione delle eccezioni attorno a `Document` costruttore da gestire `IncorrectPasswordException`.
-2. **Posso decriptare i PDF senza password utilizzando Aspose.PDF?**
-   - Sì, se il PDF non è crittografato o non è già accessibile.
-3. **Cosa devo fare se la decrittazione fallisce a causa del danneggiamento del file?**
-   - Prima di tentare nuovamente la decifratura, verifica l'integrità dei file PDF e assicurati che non siano danneggiati.
-4. **Esiste un supporto per la decrittografia di più PDF in un processo batch?**
-   - Sì, è possibile scorrere una raccolta di file PDF e applicare la stessa logica di decrittazione in sequenza.
-5. **Come posso gestire in modo efficiente l'elaborazione di documenti su larga scala?**
-   - Prendi in considerazione tecniche di elaborazione parallela e ottimizza le impostazioni del tuo ambiente Java per migliorare le prestazioni.
+**Come gestisco le password errate nel mio codice?**  
+Implementare la gestione delle eccezioni attorno a `Document` costruttore da gestire `IncorrectPasswordException`.
+
+**Posso decriptare i PDF senza password utilizzando Aspose.PDF?**  
+Sì, se il PDF non è crittografato o non è già accessibile.
+
+**Cosa devo fare se la decrittazione fallisce a causa del danneggiamento del file?**  
+Prima di tentare nuovamente la decifratura, verifica l'integrità dei file PDF e assicurati che non siano danneggiati.
+
+**Esiste un supporto per la decrittografia di più PDF in un processo batch?**  
+Sì, è possibile scorrere una raccolta di file PDF e applicare la stessa logica di decrittazione in sequenza.
+
+**Come posso gestire in modo efficiente l'elaborazione di documenti su larga scala?**  
+Prendi in considerazione tecniche di elaborazione parallela e ottimizza le impostazioni del tuo ambiente Java per migliorare le prestazioni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/java/)

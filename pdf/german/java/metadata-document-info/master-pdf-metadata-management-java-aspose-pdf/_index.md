@@ -171,20 +171,20 @@ Um die Funktionen weiter zu erkunden, können Sie tiefer in andere von Aspose.PD
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.PDF?**
-   - Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen, um eine vorübergehende Lizenz anzufordern.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.PDF?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen, um eine vorübergehende Lizenz anzufordern.
 
-2. **Kann ich Metadaten von PDFs ändern, ohne Zugriff auf den Dateiinhalt zu haben?**
-   - Ja, Metadaten können unabhängig vom Dokumentinhalt geändert werden.
+**Kann ich Metadaten von PDFs ändern, ohne Zugriff auf den Dateiinhalt zu haben?**  
+Ja, Metadaten können unabhängig vom Dokumentinhalt geändert werden.
 
-3. **Was ist die beste Vorgehensweise zum programmgesteuerten Festlegen von PDF-Erstellungsdaten?**
-   - Verwenden `new Date()` in Java, um das aktuelle Datum und die aktuelle Uhrzeit als Erstellungs- oder Änderungsdatum festzulegen.
+**Was ist die beste Vorgehensweise zum programmgesteuerten Festlegen von PDF-Erstellungsdaten?**  
+Verwenden `new Date()` in Java, um das aktuelle Datum und die aktuelle Uhrzeit als Erstellungs- oder Änderungsdatum festzulegen.
 
-4. **Wie behebe ich Fehler beim Finden nicht gefundener Dateien mit Aspose.PDF?**
-   - Überprüfen Sie, ob Ihre Eingabedateipfade korrekt sind, und stellen Sie sicher, dass an diesen Speicherorten Dateien vorhanden sind, bevor Sie versuchen, sie zu laden.
+**Wie behebe ich Fehler beim Finden nicht gefundener Dateien mit Aspose.PDF?**  
+Überprüfen Sie, ob Ihre Eingabedateipfade korrekt sind, und stellen Sie sicher, dass an diesen Speicherorten Dateien vorhanden sind, bevor Sie versuchen, sie zu laden.
 
-5. **Können mehrere Metadatenfelder in einem einzigen Vorgang aktualisiert werden?**
-   - Ja, Sie können Updates auf dem `DocumentInfo` Objekt für Effizienz.
+**Können mehrere Metadatenfelder in einem einzigen Vorgang aktualisiert werden?**  
+Ja, Sie können Updates auf dem `DocumentInfo` Objekt für Effizienz.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

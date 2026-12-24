@@ -167,20 +167,20 @@ Denemeye hazır mısınız? Öğrendiklerinizi uygulayın ve PDF belgelerinizi n
 
 ## SSS Bölümü
 
-1. **Etiketli PDF nedir?**
-   Etiketli PDF, başlıklar, paragraflar vb. gibi mantıksal yapı öğelerini içerir ve belgeyi ekran okuyucular için erişilebilir hale getirir.
+**Etiketli PDF nedir?**  
+Etiketli PDF, başlıklar, paragraflar vb. gibi mantıksal yapı öğelerini içerir ve belgeyi ekran okuyucular için erişilebilir hale getirir.
 
-2. **Aspose.PDF belgelerimin SEO'sunu nasıl iyileştirir?**
-   İçeriğinizi etiketlerle mantıksal olarak yapılandırdığınızda, arama motorları PDF'lerinizi daha iyi anlayabilir ve dizine ekleyebilir.
+**Aspose.PDF belgelerimin SEO'sunu nasıl iyileştirir?**  
+İçeriğinizi etiketlerle mantıksal olarak yapılandırdığınızda, arama motorları PDF'lerinizi daha iyi anlayabilir ve dizine ekleyebilir.
 
-3. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   Ücretsiz denemeyle başlayabilir veya tüm özellikleri keşfetmek için geçici bir lisans talep edebilirsiniz.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Ücretsiz denemeyle başlayabilir veya tüm özellikleri keşfetmek için geçici bir lisans talep edebilirsiniz.
 
-4. **Etiketli PDF'lerde dil ayarı yapmak gerekli mi?**
-   Evet, belge dilinin ayarlanması yardımcı teknolojilerin daha iyi destek sağlamasına yardımcı olur.
+**Etiketli PDF'lerde dil ayarı yapmak gerekli mi?**  
+Evet, belge dilinin ayarlanması yardımcı teknolojilerin daha iyi destek sağlamasına yardımcı olur.
 
-5. **Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   Uygulamanız içerisinde kaynak kullanımını optimize edin ve uygun bellek yönetimini sağlayın.
+**Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Uygulamanız içerisinde kaynak kullanımını optimize edin ve uygun bellek yönetimini sağlayın.
 
 ## Kaynaklar
 

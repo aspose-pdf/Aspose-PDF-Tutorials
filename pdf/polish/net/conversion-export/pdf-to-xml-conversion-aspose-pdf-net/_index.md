@@ -131,16 +131,21 @@ Konwersja plików PDF do XML przy użyciu Aspose.PDF dla .NET to potężny spos�
 **Wezwanie do działania**:Wdróż to rozwiązanie już dziś i zwiększ możliwości przetwarzania dokumentów!
 
 ## Sekcja FAQ
-1. **Czy mogę konwertować pliki PDF bez zakupu licencji?**
-   - Tak, możesz skorzystać z bezpłatnej wersji próbnej w celach testowych.
-2. **Jakie są ograniczenia bezpłatnego okresu próbnego?**
-   - Bezpłatna wersja próbna po 30 dniach może zawierać znaki wodne na plikach wyjściowych oraz ograniczenia użytkowania.
-3. **Czy można konwertować wsadowo wiele plików PDF jednocześnie?**
-   - Choć niniejszy przewodnik skupia się na konwersji pojedynczych plików, możesz także przetwarzać wsadowo całe pliki PDF.
-4. **Czy mogę dostosować strukturę XML podczas konwersji?**
-   - Ten `MobiXml` Format jest wstępnie zdefiniowany, jednak możesz modyfikować wynikowy plik XML po konwersji tak, aby odpowiadał Twoim potrzebom.
-5. **Co zrobić, jeśli mój przekonwertowany plik XML okaże się uszkodzony?**
-   - Upewnij się, że Twoje pliki PDF nie są zaszyfrowane lub uszkodzone i sprawdź, czy podczas konwersji nie wystąpiły żadne wyjątki.
+
+**Czy mogę konwertować pliki PDF bez zakupu licencji?**  
+Tak, możesz skorzystać z bezpłatnej wersji próbnej w celach testowych.
+
+**Jakie są ograniczenia bezpłatnego okresu próbnego?**  
+Bezpłatna wersja próbna po 30 dniach może zawierać znaki wodne na plikach wyjściowych oraz ograniczenia użytkowania.
+
+**Czy można konwertować wsadowo wiele plików PDF jednocześnie?**  
+Choć niniejszy przewodnik skupia się na konwersji pojedynczych plików, możesz także przetwarzać wsadowo całe pliki PDF.
+
+**Czy mogę dostosować strukturę XML podczas konwersji?**  
+Ten `MobiXml` Format jest wstępnie zdefiniowany, jednak możesz modyfikować wynikowy plik XML po konwersji tak, aby odpowiadał Twoim potrzebom.
+
+**Co zrobić, jeśli mój przekonwertowany plik XML okaże się uszkodzony?**  
+Upewnij się, że Twoje pliki PDF nie są zaszyfrowane lub uszkodzone i sprawdź, czy podczas konwersji nie wystąpiły żadne wyjątki.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

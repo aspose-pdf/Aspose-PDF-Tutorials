@@ -143,16 +143,21 @@ Aspose.PDF for Java ile ortamınızı nasıl kuracağınızı ve PDF'lerden gör
 - Görüntü çıkarmanın çeşitli formatlara nasıl uyum sağladığını görmek için farklı PDF dosyalarıyla denemeler yapın.
 
 ## SSS Bölümü
-1. **Aspose.PDF nedir?**
-   - Geliştiricilerin Java'da PDF belgelerini programlı bir şekilde yönetmelerine ve düzenlemelerine olanak tanıyan sağlam bir kütüphanedir.
-2. **Tüm sayfalardaki görsellerden özellik çıkarabilir miyim?**
-   - Evet, görsellere evrensel olarak erişmek için her sayfanın kaynaklarını yineleyin.
-3. **Java için Aspose.PDF'yi kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut ancak tüm işlevleri kullanabilmek için lisansa ihtiyacınız var.
-4. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Akış yönetimi tekniklerini kullanın ve belgenin yalnızca gerekli bölümlerini işleyin.
-5. **Aspose.PDF diğer sistemlerle entegre edilebilir mi?**
-   - Kesinlikle! Çeşitli formatları destekler ve daha geniş yazılım ekosistemlerine sorunsuz bir şekilde uyum sağlayabilir.
+
+**Aspose.PDF nedir?**  
+Geliştiricilerin Java'da PDF belgelerini programlı bir şekilde yönetmelerine ve düzenlemelerine olanak tanıyan sağlam bir kütüphanedir.
+
+**Tüm sayfalardaki görsellerden özellik çıkarabilir miyim?**  
+Evet, görsellere evrensel olarak erişmek için her sayfanın kaynaklarını yineleyin.
+
+**Java için Aspose.PDF'yi kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut ancak tüm işlevleri kullanabilmek için lisansa ihtiyacınız var.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Akış yönetimi tekniklerini kullanın ve belgenin yalnızca gerekli bölümlerini işleyin.
+
+**Aspose.PDF diğer sistemlerle entegre edilebilir mi?**  
+Kesinlikle! Çeşitli formatları destekler ve daha geniş yazılım ekosistemlerine sorunsuz bir şekilde uyum sağlayabilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/java/)

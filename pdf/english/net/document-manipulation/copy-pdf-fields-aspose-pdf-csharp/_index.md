@@ -98,16 +98,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 By following this guide, you can automate field copying in PDF documents using Aspose.PDF and C#. This saves time while ensuring accuracy and consistency across document processing tasks. Explore more features of Aspose.PDF such as text extraction or digital signing to enhance your capabilities further!
 
 ## FAQ Section
-1. **How do I install Aspose.PDF for .NET?**
-   - Use NuGet Package Manager: Search "Aspose.PDF" and click Install.
-2. **Can I use Aspose.PDF without a license?**
-   - Yes, but with limitations. Consider acquiring a temporary or full license for complete functionality.
-3. **What happens if the field to be copied doesn't exist?**
-   - The operation will fail; ensure field names are correct before copying.
-4. **Is it possible to copy fields between different PDFs?**
-   - Yes, by opening both source and target documents with `FormEditor`.
-5. **How do I handle large PDF files efficiently?**
-   - Process pages incrementally and use memory management techniques like disposing of streams after use.
+
+**How do I install Aspose.PDF for .NET?**  
+Use NuGet Package Manager: Search "Aspose.PDF" and click Install.
+
+**Can I use Aspose.PDF without a license?**  
+Yes, but with limitations. Consider acquiring a temporary or full license for complete functionality.
+
+**What happens if the field to be copied doesn't exist?**  
+The operation will fail; ensure field names are correct before copying.
+
+**Is it possible to copy fields between different PDFs?**  
+Yes, by opening both source and target documents with `FormEditor`.
+
+**How do I handle large PDF files efficiently?**  
+Process pages incrementally and use memory management techniques like disposing of streams after use.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

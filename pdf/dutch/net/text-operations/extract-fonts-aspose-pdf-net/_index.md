@@ -120,16 +120,21 @@ Het extraheren van lettertypen uit PDF's met Aspose.PDF voor .NET is een krachti
 **Oproep tot actie**Probeer lettertype-extractie eens in uw volgende project en ervaar het gemak en de efficiëntie ervan!
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF?**
-   - Een veelzijdige bibliotheek voor PDF-manipulatie in .NET-toepassingen, met een breed scala aan functies, waaronder lettertype-extractie.
-2. **Hoe ga ik om met fouten tijdens het extraheren van lettertypen?**
-   - Zorg ervoor dat het pad van uw document correct is en controleer op eventuele uitzonderingen die door de `Document` constructor of methoden.
-3. **Kan ik lettertypen uit versleutelde PDF's halen?**
-   - Ja, maar u moet het document eerst ontsleutelen met de ontsleutelingsfuncties van Aspose.PDF.
-4. **Is het mogelijk om alleen met ingesloten lettertypen te werken?**
-   - Hoewel deze tutorial zich richt op het extraheren van alle lettertypen, kunt u met Aspose.PDF filteren op specifieke lettertypen via aanvullende configuraties.
-5. **Hoe integreer ik Aspose.PDF met andere systemen?**
-   - Ontdek de API's van Aspose.PDF en overweeg het gebruik van de connectoren of REST API voor integratie met cloudservices.
+
+**Wat is Aspose.PDF?**  
+Een veelzijdige bibliotheek voor PDF-manipulatie in .NET-toepassingen, met een breed scala aan functies, waaronder lettertype-extractie.
+
+**Hoe ga ik om met fouten tijdens het extraheren van lettertypen?**  
+Zorg ervoor dat het pad van uw document correct is en controleer op eventuele uitzonderingen die door de `Document` constructor of methoden.
+
+**Kan ik lettertypen uit versleutelde PDF's halen?**  
+Ja, maar u moet het document eerst ontsleutelen met de ontsleutelingsfuncties van Aspose.PDF.
+
+**Is het mogelijk om alleen met ingesloten lettertypen te werken?**  
+Hoewel deze tutorial zich richt op het extraheren van alle lettertypen, kunt u met Aspose.PDF filteren op specifieke lettertypen via aanvullende configuraties.
+
+**Hoe integreer ik Aspose.PDF met andere systemen?**  
+Ontdek de API's van Aspose.PDF en overweeg het gebruik van de connectoren of REST API voor integratie met cloudservices.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

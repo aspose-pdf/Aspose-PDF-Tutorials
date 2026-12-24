@@ -140,20 +140,20 @@ Készen állsz ezen hatékony funkciók bevezetésére? Merülj el a játékban,
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Telepítse a NuGet Package Manager vagy a .NET CLI segítségével a fent leírtak szerint.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Telepítse a NuGet Package Manager vagy a .NET CLI segítségével a fent leírtak szerint.
 
-2. **Dinamikusan módosíthatom a szövegrészek betűméretét?**
-   - Igen, használom `TextFragment.TextState.FontSize` különböző méretek programozott beállításához.
+**Dinamikusan módosíthatom a szövegrészek betűméretét?**  
+Igen, használom `TextFragment.TextState.FontSize` különböző méretek programozott beállításához.
 
-3. **Lehetséges egyszerre több oldalról tartalmat kinyerni?**
-   - Ismételje át `doc.Pages` és alkalmazza `GetNotifications()` minden oldalhoz külön-külön.
+**Lehetséges egyszerre több oldalról tartalmat kinyerni?**  
+Ismételje át `doc.Pages` és alkalmazza `GetNotifications()` minden oldalhoz külön-külön.
 
-4. **Mit tegyek, ha a dokumentumom mentése nem sikerül?**
-   - Ellenőrizd a fájlelérési utakat és az engedélyeket, valamint győződj meg arról, hogy az Aspose.PDF könyvtár naprakész.
+**Mit tegyek, ha a dokumentumom mentése nem sikerül?**  
+Ellenőrizd a fájlelérési utakat és az engedélyeket, valamint győződj meg arról, hogy az Aspose.PDF könyvtár naprakész.
 
-5. **Az Aspose.PDF képes kezelni a titkosított PDF-eket?**
-   - Igen, de a titkosítási szinttől függően szükség lehet egy visszafejtési kulcs vagy jelszó megadására.
+**Az Aspose.PDF képes kezelni a titkosított PDF-eket?**  
+Igen, de a titkosítási szinttől függően szükség lehet egy visszafejtési kulcs vagy jelszó megadására.
 
 ## Erőforrás
 

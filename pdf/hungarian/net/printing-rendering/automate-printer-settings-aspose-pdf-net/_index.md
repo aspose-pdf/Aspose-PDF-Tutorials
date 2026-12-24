@@ -128,16 +128,21 @@ Az Aspose.PDF for .NET kihasználásával a programozható nyomtatóbeállítás
 Készen állsz arra, hogy átvedd az irányítást a nyomtatási folyamataid felett? Merülj el mélyebben a kísérletezésben a megadott kódpéldákkal, és fedezd fel az Aspose.PDF további funkcióit!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - függvénytár hozzáadásához használja a .NET CLI-t, a Package Managert vagy a NuGet Package Manager felhasználói felületét.
-2. **Nyomtathatok közvetlenül fájlba nyomtató párbeszédablak használata nélkül?**
-   - Igen, konfigurálás `PrintToFile` a Nyomtatóbeállításokban, és adjon meg egy kimeneti fájlnevet.
-3. **Mi a natív betűtípus-megjelenítés?**
-   - Lehetővé teszi a betűtípusok megjelenítését a rendszer alapértelmezett beállításainak használatával a jobb kompatibilitás és megjelenés érdekében.
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Optimalizálja az erőforrás-felhasználást a memória gondos kezelésével és a már nem szükséges objektumok eltávolításával.
-5. **Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**
-   - Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
+
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+függvénytár hozzáadásához használja a .NET CLI-t, a Package Managert vagy a NuGet Package Manager felhasználói felületét.
+
+**Nyomtathatok közvetlenül fájlba nyomtató párbeszédablak használata nélkül?**  
+Igen, konfigurálás `PrintToFile` a Nyomtatóbeállításokban, és adjon meg egy kimeneti fájlnevet.
+
+**Mi a natív betűtípus-megjelenítés?**  
+Lehetővé teszi a betűtípusok megjelenítését a rendszer alapértelmezett beállításainak használatával a jobb kompatibilitás és megjelenés érdekében.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Optimalizálja az erőforrás-felhasználást a memória gondos kezelésével és a már nem szükséges objektumok eltávolításával.
+
+**Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**  
+Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

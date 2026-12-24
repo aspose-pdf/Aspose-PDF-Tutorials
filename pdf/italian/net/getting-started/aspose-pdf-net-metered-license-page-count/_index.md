@@ -147,20 +147,20 @@ Pronti a implementare queste soluzioni? Iniziate a sperimentare e scoprite come 
 
 ## Sezione FAQ
 
-1. **Che cos'è una licenza a consumo in Aspose.PDF?**
-   - Una licenza a consumo limita l'utilizzo in base a parametri specifici, consentendo una prova con limitazioni.
-   
-2. **Come faccio a installare Aspose.PDF per .NET?**
-   - Utilizzare il gestore pacchetti NuGet o la CLI .NET come descritto sopra.
+**Che cos'è una licenza a consumo in Aspose.PDF?**  
+Una licenza a consumo limita l'utilizzo in base a parametri specifici, consentendo una prova con limitazioni.
 
-3. **Posso usare Aspose.PDF senza licenza?**
-   - Sì, ma incontrerai restrizioni di valutazione come filigrane e limiti di elaborazione delle pagine.
+**Come faccio a installare Aspose.PDF per .NET?**  
+Utilizzare il gestore pacchetti NuGet o la CLI .NET come descritto sopra.
 
-4. **Come posso recuperare i metadati da un PDF utilizzando Aspose.PDF?**
-   - Utilizzare il `Document.Info` proprietà per accedere a vari dettagli del documento, come l'autore o la data di creazione.
+**Posso usare Aspose.PDF senza licenza?**  
+Sì, ma incontrerai restrizioni di valutazione come filigrane e limiti di elaborazione delle pagine.
 
-5. **Aspose.PDF supporta .NET Core?**
-   - Sì, Aspose.PDF è compatibile con .NET Standard e quindi funziona sui progetti .NET Core.
+**Come posso recuperare i metadati da un PDF utilizzando Aspose.PDF?**  
+Utilizzare il `Document.Info` proprietà per accedere a vari dettagli del documento, come l'autore o la data di creazione.
+
+**Aspose.PDF supporta .NET Core?**  
+Sì, Aspose.PDF è compatibile con .NET Standard e quindi funziona sui progetti .NET Core.
 
 ## Risorse
 

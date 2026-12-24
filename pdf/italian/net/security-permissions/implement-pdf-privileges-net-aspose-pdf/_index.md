@@ -149,16 +149,20 @@ Sentiti libero di esplorare ulteriori funzionalità offerte da Aspose.PDF in [do
 
 ## Sezione FAQ
 
-1. **Cosa succede se riscontro un errore durante la crittografia?**
-   - Assicurati che i percorsi dei file siano corretti e di avere l'autorizzazione per leggere/scrivere i file.
-2. **Posso modificare i privilegi dopo aver crittografato un PDF?**
-   - Sì, crittografa nuovamente il documento con nuove impostazioni dei privilegi.
-3. **Come faccio a scegliere l'algoritmo di crittografia giusto?**
-   - In genere, AES a 128 bit è sufficiente per la maggior parte delle esigenze, ma è opportuno prendere in considerazione algoritmi più potenti se si gestiscono dati altamente sensibili.
-4. **Sono supportati altri linguaggi di programmazione?**
-   - Aspose.PDF supporta diversi linguaggi, tra cui Java e C++.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.PDF?**
-   - Controllare il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) o forum della comunità.
+**Cosa succede se riscontro un errore durante la crittografia?**  
+Assicurati che i percorsi dei file siano corretti e di avere l'autorizzazione per leggere/scrivere i file.
+
+**Posso modificare i privilegi dopo aver crittografato un PDF?**  
+Sì, crittografa nuovamente il documento con nuove impostazioni dei privilegi.
+
+**Come faccio a scegliere l'algoritmo di crittografia giusto?**  
+In genere, AES a 128 bit è sufficiente per la maggior parte delle esigenze, ma è opportuno prendere in considerazione algoritmi più potenti se si gestiscono dati altamente sensibili.
+
+**Sono supportati altri linguaggi di programmazione?**  
+Aspose.PDF supporta diversi linguaggi, tra cui Java e C++.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.PDF?**  
+Controllare il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) o forum della comunità.
 
 ## Risorse
 - **Documentazione**: Guide complete su [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/net/)

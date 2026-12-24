@@ -144,20 +144,20 @@ Het maken van PDF's met aangepaste paginamarges en het tekenen van lijnen zijn k
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een uitgebreide bibliotheek waarmee ontwikkelaars PDF-documenten in .NET-toepassingen kunnen maken, wijzigen en converteren.
+**Wat is Aspose.PDF voor .NET?**  
+Een uitgebreide bibliotheek waarmee ontwikkelaars PDF-documenten in .NET-toepassingen kunnen maken, wijzigen en converteren.
 
-2. **Kan ik voor elke pagina een andere marge instellen?**
-   - Ja, u kunt de `Margin` eigenschappen afzonderlijk voor elke pagina in uw document.
+**Kan ik voor elke pagina een andere marge instellen?**  
+Ja, u kunt de `Margin` eigenschappen afzonderlijk voor elke pagina in uw document.
 
-3. **Hoe zorg ik ervoor dat mijn lijnen zichtbaar zijn tegen een achtergrond?**
-   - Stel de lijnkleur in op een contrasterende tint met behulp van de `Color` eigendom van de `Line` voorwerp.
+**Hoe zorg ik ervoor dat mijn lijnen zichtbaar zijn tegen een achtergrond?**  
+Stel de lijnkleur in op een contrasterende tint met behulp van de `Color` eigendom van de `Line` voorwerp.
 
-4. **Is Aspose.PDF gratis te gebruiken?**
-   - kunt het gebruiken met een tijdelijke licentie of een volledige versie kopen voor uitgebreide functies en ondersteuning.
+**Is Aspose.PDF gratis te gebruiken?**  
+kunt het gebruiken met een tijdelijke licentie of een volledige versie kopen voor uitgebreide functies en ondersteuning.
 
-5. **Kan ik naast lijnen ook andere vormen tekenen?**
-   - Jazeker, Aspose.PDF ondersteunt verschillende vormen, zoals rechthoeken, ellipsen en veelhoeken.
+**Kan ik naast lijnen ook andere vormen tekenen?**  
+Jazeker, Aspose.PDF ondersteunt verschillende vormen, zoals rechthoeken, ellipsen en veelhoeken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

@@ -187,20 +187,20 @@ Has aprendido a añadir una lista ordenada HTML a un documento PDF con Aspose.PD
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo solucionar el problema si mi contenido HTML no se procesa correctamente?**  
-   Asegúrese de que la sintaxis HTML sea correcta y compatible con Aspose.PDF. Compruebe si hay etiquetas o atributos no compatibles.
+**¿Cómo puedo solucionar el problema si mi contenido HTML no se procesa correctamente?**  
+Asegúrese de que la sintaxis HTML sea correcta y compatible con Aspose.PDF. Compruebe si hay etiquetas o atributos no compatibles.
 
-2. **¿Puedo agregar varios fragmentos HTML a una sola página PDF?**  
-   Sí, puedes agregar varios `HtmlFragment` objetos a la colección de párrafos de la misma página.
+**¿Puedo agregar varios fragmentos HTML a una sola página PDF?**  
+Sí, puedes agregar varios `HtmlFragment` objetos a la colección de párrafos de la misma página.
 
-3. **¿Es posible darle estilo a mis listas con CSS al usar HtmlFragment?**  
-   Si bien el soporte directo de CSS es limitado, los estilos en línea dentro del contenido HTML se aplicarán en el PDF.
+**¿Es posible darle estilo a mis listas con CSS al usar HtmlFragment?**  
+Si bien el soporte directo de CSS es limitado, los estilos en línea dentro del contenido HTML se aplicarán en el PDF.
 
-4. **¿Cómo gestionar las licencias para aplicaciones a gran escala?**  
-   Considere comprar una licencia comercial si necesita un uso extensivo más allá de los límites de prueba.
+**¿Cómo gestionar las licencias para aplicaciones a gran escala?**  
+Considere comprar una licencia comercial si necesita un uso extensivo más allá de los límites de prueba.
 
-5. **¿Cuáles son algunos problemas comunes al convertir HTML a PDF?**  
-   Los problemas comunes incluyen etiquetas no compatibles, estilos incorrectos y cuellos de botella en el rendimiento con diseños complejos.
+**¿Cuáles son algunos problemas comunes al convertir HTML a PDF?**  
+Los problemas comunes incluyen etiquetas no compatibles, estilos incorrectos y cuellos de botella en el rendimiento con diseños complejos.
 
 ## Recursos
 

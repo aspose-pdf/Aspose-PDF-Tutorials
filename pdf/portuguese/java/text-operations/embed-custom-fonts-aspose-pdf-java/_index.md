@@ -139,16 +139,21 @@ Seguindo este tutorial, você aprendeu a incorporar fontes personalizadas em PDF
 Para continuar explorando os recursos do Aspose.PDF, considere explorar outros recursos, como processamento de formulários ou assinaturas digitais. Comece a implementar essas técnicas hoje mesmo para aprimorar seus fluxos de trabalho de processamento de documentos!
 
 ## Seção de perguntas frequentes
-1. **Posso incorporar várias fontes personalizadas em um PDF?**
-   - Sim, você pode incorporar várias fontes personalizadas configurando várias `TextState` objetos com fontes diferentes.
-2. **E se minha fonte incorporada não for exibida corretamente em outra máquina?**
-   - Certifique-se de que a fonte esteja devidamente licenciada para incorporação e que todos os caracteres necessários estejam incluídos.
-3. **Como faço para gerenciar o licenciamento para uso comercial do Aspose.PDF?**
-   - Compre uma licença de [Site da Aspose](https://purchase.aspose.com/buy) para remover limitações de teste.
-4. **É possível automatizar esse processo em uma operação em lote?**
-   - Sim, você pode escrever scripts para gerar vários PDFs com fontes incorporadas programaticamente.
-5. **Quais são algumas alternativas ao Aspose.PDF para incorporar fontes personalizadas?**
-   - Outras bibliotecas como iText ou Apache PDFBox também oferecem recursos de incorporação de fontes.
+
+**Posso incorporar várias fontes personalizadas em um PDF?**  
+Sim, você pode incorporar várias fontes personalizadas configurando várias `TextState` objetos com fontes diferentes.
+
+**E se minha fonte incorporada não for exibida corretamente em outra máquina?**  
+Certifique-se de que a fonte esteja devidamente licenciada para incorporação e que todos os caracteres necessários estejam incluídos.
+
+**Como faço para gerenciar o licenciamento para uso comercial do Aspose.PDF?**  
+Compre uma licença de [Site da Aspose](https://purchase.aspose.com/buy) para remover limitações de teste.
+
+**É possível automatizar esse processo em uma operação em lote?**  
+Sim, você pode escrever scripts para gerar vários PDFs com fontes incorporadas programaticamente.
+
+**Quais são algumas alternativas ao Aspose.PDF para incorporar fontes personalizadas?**  
+Outras bibliotecas como iText ou Apache PDFBox também oferecem recursos de incorporação de fontes.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

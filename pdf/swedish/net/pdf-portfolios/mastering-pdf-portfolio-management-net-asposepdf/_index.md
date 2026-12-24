@@ -153,16 +153,21 @@ I den här handledningen har vi utforskat hur Aspose.PDF för .NET kan förändr
 Redo att omsätta denna kunskap i praktiken? Testa det idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.PDF för .NET till?**
-   - Det är ett bibliotek som gör det möjligt för utvecklare att skapa, manipulera och konvertera PDF-dokument i .NET-applikationer.
-2. **Hur tar jag bort specifika filer från en PDF-portfölj istället för alla?**
-   - Använd `Delete(String name)` metod på samlingsobjektet med filens namn som argument.
-3. **Kan Aspose.PDF för .NET hantera stora PDF-portföljer effektivt?**
-   - Ja, den är optimerad för att hantera även omfattande samlingar effektivt.
-4. **Vilka alternativ finns det till Aspose.PDF för att hantera PDF-filer i .NET-applikationer?**
-   - Bibliotek som iTextSharp och PdfSharp erbjuder liknande funktioner men med olika uppsättningar funktioner.
-5. **Hur felsöker jag problem när jag använder Aspose.PDF i mitt program?**
-   - Kontrollera [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för support eller se detaljerad dokumentation som finns tillgänglig på deras webbplats.
+
+**Vad används Aspose.PDF för .NET till?**  
+Det är ett bibliotek som gör det möjligt för utvecklare att skapa, manipulera och konvertera PDF-dokument i .NET-applikationer.
+
+**Hur tar jag bort specifika filer från en PDF-portfölj istället för alla?**  
+Använd `Delete(String name)` metod på samlingsobjektet med filens namn som argument.
+
+**Kan Aspose.PDF för .NET hantera stora PDF-portföljer effektivt?**  
+Ja, den är optimerad för att hantera även omfattande samlingar effektivt.
+
+**Vilka alternativ finns det till Aspose.PDF för att hantera PDF-filer i .NET-applikationer?**  
+Bibliotek som iTextSharp och PdfSharp erbjuder liknande funktioner men med olika uppsättningar funktioner.
+
+**Hur felsöker jag problem när jag använder Aspose.PDF i mitt program?**  
+Kontrollera [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för support eller se detaljerad dokumentation som finns tillgänglig på deras webbplats.
 
 ## Resurser
 - **Dokumentation:** Omfattande guider och API-referenser finns på [Aspose-dokumentation](https://reference.aspose.com/pdf/net/).

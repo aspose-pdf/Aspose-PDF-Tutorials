@@ -175,20 +175,20 @@ En suivant ce tutoriel, vous avez appris à convertir un PDF en image TIFF binar
 
 ## Section FAQ
 
-1. **Qu'est-ce que l'algorithme de Bradley ?**
-   - L'algorithme Bradley est une méthode de seuillage utilisée dans le traitement d'images pour convertir des images en niveaux de gris en forme binaire, améliorant le contraste en rendant les pixels noirs ou blancs en fonction d'un seuil calculé.
+**Qu'est-ce que l'algorithme de Bradley ?**  
+L'algorithme Bradley est une méthode de seuillage utilisée dans le traitement d'images pour convertir des images en niveaux de gris en forme binaire, améliorant le contraste en rendant les pixels noirs ou blancs en fonction d'un seuil calculé.
 
-2. **Puis-je traiter plusieurs pages PDF à la fois ?**
-   - Oui, vous pouvez ajuster le `TiffDevice.Process` méthode permettant de gérer plusieurs pages en spécifiant des plages de pages ou en itérant sur toutes les pages du document.
+**Puis-je traiter plusieurs pages PDF à la fois ?**  
+Oui, vous pouvez ajuster le `TiffDevice.Process` méthode permettant de gérer plusieurs pages en spécifiant des plages de pages ou en itérant sur toutes les pages du document.
 
-3. **Quels sont les types de compression alternatifs pour les images TIFF ?**
-   - Outre LZW, d'autres options populaires incluent JPEG et ZIP, chacune offrant des équilibres différents entre la taille du fichier et la qualité de l'image.
+**Quels sont les types de compression alternatifs pour les images TIFF ?**  
+Outre LZW, d'autres options populaires incluent JPEG et ZIP, chacune offrant des équilibres différents entre la taille du fichier et la qualité de l'image.
 
-4. **Comment puis-je résoudre les problèmes d’installation d’Aspose.PDF ?**
-   - Assurez-vous que votre environnement .NET est correctement configuré et que la dernière version d'Aspose.PDF est installée. Vérifiez l'absence de problèmes de compatibilité ou de dépendances manquantes.
+**Comment puis-je résoudre les problèmes d’installation d’Aspose.PDF ?**  
+Assurez-vous que votre environnement .NET est correctement configuré et que la dernière version d'Aspose.PDF est installée. Vérifiez l'absence de problèmes de compatibilité ou de dépendances manquantes.
 
-5. **Quels sont les cas d’utilisation courants des images binarisées ?**
-   - Les images binarisées sont utilisées dans l'OCR, l'analyse d'images, le prétraitement de l'apprentissage automatique et l'archivage numérique en raison de leur simplicité et de leur taille de données réduite.
+**Quels sont les cas d’utilisation courants des images binarisées ?**  
+Les images binarisées sont utilisées dans l'OCR, l'analyse d'images, le prétraitement de l'apprentissage automatique et l'archivage numérique en raison de leur simplicité et de leur taille de données réduite.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -150,16 +150,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u lettertypen in PDF's kunt 
 Klaar om het uit te proberen? Implementeer deze stappen vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Wat is lettertype-insluiting en waarom is het belangrijk voor PDF's?**
-   - Door lettertypen in te sluiten, zorgt u ervoor dat tekst consistent wordt weergegeven op verschillende apparaten. Dit wordt gedaan door de lettertypegegevens in het PDF-bestand op te nemen.
-2. **Kan ik alleen specifieke lettertypen insluiten in plaats van alle?**
-   - Ja, u kunt zelf kiezen welke lettertypen u wilt insluiten op basis van uw behoeften.
-3. **Hoe gaat Aspose.PDF om met licenties voor het insluiten van lettertypen?**
-   - Aspose biedt verschillende licentieopties, waaronder gratis proefversies en tijdelijke licenties voor evaluatiedoeleinden.
-4. **Wat zijn enkele veelvoorkomende problemen bij het insluiten van lettertypen?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste lettertypepaden of niet-ondersteunde lettertypeformaten. Zorg ervoor dat uw PDF-paden en lettertypebestanden toegankelijk zijn en ondersteund worden door Aspose.PDF.
-5. **Kan ik het proces voor het insluiten van lettertypen in meerdere documenten automatiseren?**
-   - Ja, u kunt dit proces scripten met behulp van de API van Aspose.PDF om batchverwerking efficiënt af te handelen.
+
+**Wat is lettertype-insluiting en waarom is het belangrijk voor PDF's?**  
+Door lettertypen in te sluiten, zorgt u ervoor dat tekst consistent wordt weergegeven op verschillende apparaten. Dit wordt gedaan door de lettertypegegevens in het PDF-bestand op te nemen.
+
+**Kan ik alleen specifieke lettertypen insluiten in plaats van alle?**  
+Ja, u kunt zelf kiezen welke lettertypen u wilt insluiten op basis van uw behoeften.
+
+**Hoe gaat Aspose.PDF om met licenties voor het insluiten van lettertypen?**  
+Aspose biedt verschillende licentieopties, waaronder gratis proefversies en tijdelijke licenties voor evaluatiedoeleinden.
+
+**Wat zijn enkele veelvoorkomende problemen bij het insluiten van lettertypen?**  
+Veelvoorkomende problemen zijn onder andere onjuiste lettertypepaden of niet-ondersteunde lettertypeformaten. Zorg ervoor dat uw PDF-paden en lettertypebestanden toegankelijk zijn en ondersteund worden door Aspose.PDF.
+
+**Kan ik het proces voor het insluiten van lettertypen in meerdere documenten automatiseren?**  
+Ja, u kunt dit proces scripten met behulp van de API van Aspose.PDF om batchverwerking efficiënt af te handelen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

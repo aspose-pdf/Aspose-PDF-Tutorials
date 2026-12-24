@@ -146,16 +146,20 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar och utforska Aspos
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Överväg att bearbeta en sida i taget och hantera minnesanvändningen genom att kassera objekt efter användning.
-2. **Kan jag extrahera bilder från lösenordsskyddade PDF-filer?**
-   - Ja, Aspose.PDF stöder öppning av krypterade dokument med lämpliga behörigheter.
-3. **Vilka är några vanliga problem vid bildextraktion?**
-   - Felaktiga filsökvägar eller saknade beroenden kan orsaka fel; se till att alla förutsättningar är uppfyllda.
-4. **Hur sparar jag extraherade bilder på disk?**
-   - Använd `image.Save()` metod efter extrahering, med angivande av en giltig sökväg och format.
-5. **Är Aspose.PDF gratis att använda för kommersiella tillämpningar?**
-   - En testversion finns tillgänglig, men du behöver en licens för långvarig eller kommersiell användning.
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Överväg att bearbeta en sida i taget och hantera minnesanvändningen genom att kassera objekt efter användning.
+
+**Kan jag extrahera bilder från lösenordsskyddade PDF-filer?**  
+Ja, Aspose.PDF stöder öppning av krypterade dokument med lämpliga behörigheter.
+
+**Vilka är några vanliga problem vid bildextraktion?**  
+Felaktiga filsökvägar eller saknade beroenden kan orsaka fel; se till att alla förutsättningar är uppfyllda.
+
+**Hur sparar jag extraherade bilder på disk?**  
+Använd `image.Save()` metod efter extrahering, med angivande av en giltig sökväg och format.
+
+**Är Aspose.PDF gratis att använda för kommersiella tillämpningar?**  
+En testversion finns tillgänglig, men du behöver en licens för långvarig eller kommersiell användning.
 
 ## Resurser
 - [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

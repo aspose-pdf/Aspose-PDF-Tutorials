@@ -190,20 +190,20 @@ Prêt à développer vos compétences ? Expérimentez différentes configuratio
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale d’Aspose.PDF pour .NET ?**
-   - Il permet aux développeurs de créer, modifier et convertir des fichiers PDF par programmation dans des applications .NET.
-   
-2. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, un essai gratuit avec des fonctionnalités limitées est disponible. Vous pouvez également demander une licence temporaire.
+**Quelle est l’utilisation principale d’Aspose.PDF pour .NET ?**  
+Il permet aux développeurs de créer, modifier et convertir des fichiers PDF par programmation dans des applications .NET.
 
-3. **Comment supprimer plusieurs champs à la fois ?**
-   - Appel `RemoveField` méthode itérative pour chaque champ que vous souhaitez supprimer.
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, un essai gratuit avec des fonctionnalités limitées est disponible. Vous pouvez également demander une licence temporaire.
 
-4. **Que faire si je rencontre des erreurs lors de la reliure ou de l’enregistrement de PDF ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont corrects et vérifiez les autorisations de votre système. Consultez la documentation Aspose pour obtenir des conseils de dépannage.
+**Comment supprimer plusieurs champs à la fois ?**  
+Appel `RemoveField` méthode itérative pour chaque champ que vous souhaitez supprimer.
 
-5. **Aspose.PDF peut-il gérer efficacement des fichiers volumineux ?**
-   - Oui, il est optimisé pour la gestion de documents volumineux, mais surveillez toujours les performances et l'utilisation des ressources.
+**Que faire si je rencontre des erreurs lors de la reliure ou de l’enregistrement de PDF ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont corrects et vérifiez les autorisations de votre système. Consultez la documentation Aspose pour obtenir des conseils de dépannage.
+
+**Aspose.PDF peut-il gérer efficacement des fichiers volumineux ?**  
+Oui, il est optimisé pour la gestion de documents volumineux, mais surveillez toujours les performances et l'utilisation des ressources.
 
 ## Ressources
 

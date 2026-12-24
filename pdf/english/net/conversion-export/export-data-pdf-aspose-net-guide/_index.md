@@ -132,16 +132,20 @@ Feel free to implement this solution in your projects and watch how productivity
 
 ## FAQ Section
 
-1. **Can I export data from multiple PDFs at once?**
-   - Yes, you can loop through a collection of PDF files and apply the `ExportFdf` method individually.
-2. **What if my form fields are not exporting correctly?**
-   - Check that all field names match exactly in your PDF document; case sensitivity matters.
-3. **Is Aspose.PDF for .NET compatible with other programming languages?**
-   - Yes, it's available for Java and C++, among others.
-4. **How can I handle encrypted PDFs?**
-   - Use the `Document` class to unlock the PDF before accessing form fields.
-5. **What if I need to export data into formats other than FDF?**
-   - Aspose.PDF supports various output formats; consult the documentation for alternatives like XFA or XML.
+**Can I export data from multiple PDFs at once?**  
+Yes, you can loop through a collection of PDF files and apply the `ExportFdf` method individually.
+
+**What if my form fields are not exporting correctly?**  
+Check that all field names match exactly in your PDF document; case sensitivity matters.
+
+**Is Aspose.PDF for .NET compatible with other programming languages?**  
+Yes, it's available for Java and C++, among others.
+
+**How can I handle encrypted PDFs?**  
+Use the `Document` class to unlock the PDF before accessing form fields.
+
+**What if I need to export data into formats other than FDF?**  
+Aspose.PDF supports various output formats; consult the documentation for alternatives like XFA or XML.
 
 ## Resources
 

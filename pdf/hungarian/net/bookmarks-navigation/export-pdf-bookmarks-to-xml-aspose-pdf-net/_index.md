@@ -143,20 +143,20 @@ következő lépések közé tartozik az Aspose.PDF-ben elérhető különböző
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy PDF-fájlokat könyvjelzők exportálásakor?**
-   - Használjon kötegelt feldolgozást, és biztosítsa a hatékony memóriakezelést az objektumok megfelelő megsemmisítésével.
+**Hogyan kezeljem a nagy PDF-fájlokat könyvjelzők exportálásakor?**  
+Használjon kötegelt feldolgozást, és biztosítsa a hatékony memóriakezelést az objektumok megfelelő megsemmisítésével.
 
-2. **Módosíthatom a könyvjelzőket az exportálás előtt?**
-   - Igen, a könyvjelzőket az Aspose.PDF metódusok hívása előtt manipulálhatod. `ExportBookmarksToXML`.
+**Módosíthatom a könyvjelzőket az exportálás előtt?**  
+Igen, a könyvjelzőket az Aspose.PDF metódusok hívása előtt manipulálhatod. `ExportBookmarksToXML`.
 
-3. **Mi van, ha az XML exportálásom engedélyek miatt sikertelen?**
-   - Ellenőrizze a fájl elérési útjának jogosultságait, és győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a megadott könyvtárhoz.
+**Mi van, ha az XML exportálásom engedélyek miatt sikertelen?**  
+Ellenőrizze a fájl elérési útjának jogosultságait, és győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a megadott könyvtárhoz.
 
-4. **Lehetséges az exportált XML formátum testreszabása?**
-   - Bár a struktúrát az Aspose.PDF kezeli, a kimenetet XSLT vagy hasonló eszközökkel alakíthatja át az exportálás után.
+**Lehetséges az exportált XML formátum testreszabása?**  
+Bár a struktúrát az Aspose.PDF kezeli, a kimenetet XSLT vagy hasonló eszközökkel alakíthatja át az exportálás után.
 
-5. **Használhatom ezt a metódust egy többplatformos .NET Core alkalmazásban?**
-   - Igen, az Aspose.PDF for .NET támogatja a .NET Core-t és más platformfüggetlen keretrendszereket.
+**Használhatom ezt a metódust egy többplatformos .NET Core alkalmazásban?**  
+Igen, az Aspose.PDF for .NET támogatja a .NET Core-t és más platformfüggetlen keretrendszereket.
 
 ## Erőforrás
 

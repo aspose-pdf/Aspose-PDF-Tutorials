@@ -126,20 +126,20 @@ Aspose.PDF'in özelliklerini daha fazla keşfetmek için bir sonraki adımda bel
 
 ## SSS Bölümü
 
-1. **PDF/A-1b standardı nedir?**  
-   *PDF/A-1b, dijital korumaya yönelik olarak özel olarak geliştirilmiş ISO standardizasyonlu bir PDF sürümüdür.*
+**PDF/A-1b standardı nedir?**  
+*PDF/A-1b, dijital korumaya yönelik olarak özel olarak geliştirilmiş ISO standardizasyonlu bir PDF sürümüdür.*
 
-2. **Aspose.PDF'i kullanarak diğer PDF standartlarını doğrulayabilir miyim?**  
-   *Evet, parametreleri ayarlayarak PDF/A-1a ve diğerleri gibi çeşitli biçimlere karşı doğrulama yapabilirsiniz. `validate` yöntem.*
+**Aspose.PDF'i kullanarak diğer PDF standartlarını doğrulayabilir miyim?**  
+*Evet, parametreleri ayarlayarak PDF/A-1a ve diğerleri gibi çeşitli biçimlere karşı doğrulama yapabilirsiniz. `validate` yöntem.*
 
-3. **Doğrulama hatalarını nasıl giderebilirim?**  
-   *Ayrıntılı hata mesajları için XML çıktı dosyasını inceleyin ve her sorunu buna göre ele alın.*
+**Doğrulama hatalarını nasıl giderebilirim?**  
+*Ayrıntılı hata mesajları için XML çıktı dosyasını inceleyin ve her sorunu buna göre ele alın.*
 
-4. **Aspose.PDF üretim ortamlarında ücretsiz olarak kullanılabilir mi?**  
-   *Deneme sürümü mevcuttur ancak üretim amaçlı kullanım için lisans satın alınması gerekmektedir.*
+**Aspose.PDF üretim ortamlarında ücretsiz olarak kullanılabilir mi?**  
+*Deneme sürümü mevcuttur ancak üretim amaçlı kullanım için lisans satın alınması gerekmektedir.*
 
-5. **PDF doğrulamayı diğer Java uygulamalarıyla entegre edebilir miyim?**  
-   *Evet, Aspose.PDF'in API'sini kullanarak bu işlevselliği mevcut Java projelerine sorunsuz bir şekilde entegre edebilirsiniz.*
+**PDF doğrulamayı diğer Java uygulamalarıyla entegre edebilir miyim?**  
+*Evet, Aspose.PDF'in API'sini kullanarak bu işlevselliği mevcut Java projelerine sorunsuz bir şekilde entegre edebilirsiniz.*
 
 ## Kaynaklar
 

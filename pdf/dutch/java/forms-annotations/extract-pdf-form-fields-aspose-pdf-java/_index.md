@@ -124,16 +124,20 @@ Klaar om meer uitdagingen aan te gaan met Aspose.PDF? Ga je gang en experimentee
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik versleutelde PDF's met Aspose.PDF?**
-   - Je kunt de `Document` ingebouwde methoden van de klasse voor het decoderen en openen van beveiligde PDF's.
-2. **Kan ik formuliervelden uit PDF-bestanden met meerdere pagina's halen?**
-   - Ja, Aspose.PDF verwerkt alle pagina's op dezelfde manier, zodat u door elk veld kunt itereren, ongeacht de locatie van de pagina.
-3. **Wat als een veld geen waarde heeft?**
-   - De `getValue()` zal een lege string of null retourneren, dus behandel deze gevallen in uw codelogica.
-4. **Hoe installeer ik Aspose.PDF op een Linux-systeem?**
-   - Zorg ervoor dat u Java hebt geïnstalleerd en volg dezelfde afhankelijkheidsinstellingen als voor andere platforms met Maven of Gradle.
-5. **Wat zijn de alternatieven voor Aspose.PDF voor het extraheren van PDF-gegevens?**
-   - Andere bibliotheken, zoals Apache PDFBox en iText, kunnen vergelijkbare taken uitvoeren, hoewel Aspose.PDF een robuuste set functies biedt.
+**Hoe verwerk ik versleutelde PDF's met Aspose.PDF?**  
+Je kunt de `Document` ingebouwde methoden van de klasse voor het decoderen en openen van beveiligde PDF's.
+
+**Kan ik formuliervelden uit PDF-bestanden met meerdere pagina's halen?**  
+Ja, Aspose.PDF verwerkt alle pagina's op dezelfde manier, zodat u door elk veld kunt itereren, ongeacht de locatie van de pagina.
+
+**Wat als een veld geen waarde heeft?**  
+De `getValue()` zal een lege string of null retourneren, dus behandel deze gevallen in uw codelogica.
+
+**Hoe installeer ik Aspose.PDF op een Linux-systeem?**  
+Zorg ervoor dat u Java hebt geïnstalleerd en volg dezelfde afhankelijkheidsinstellingen als voor andere platforms met Maven of Gradle.
+
+**Wat zijn de alternatieven voor Aspose.PDF voor het extraheren van PDF-gegevens?**  
+Andere bibliotheken, zoals Apache PDFBox en iText, kunnen vergelijkbare taken uitvoeren, hoewel Aspose.PDF een robuuste set functies biedt.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

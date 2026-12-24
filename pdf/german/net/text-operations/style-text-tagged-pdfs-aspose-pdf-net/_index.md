@@ -139,16 +139,21 @@ Um die Möglichkeiten von Aspose.PDF noch weiter zu erkunden, experimentieren Si
 Wir empfehlen Ihnen, die heute besprochene Lösung in Ihren Projekten auszuprobieren und zu sehen, wie sie Ihre Dokumenterstellungsprozesse verbessern kann. Viel Spaß beim Programmieren!
 
 ## FAQ-Bereich
-1. **Wie stelle ich sicher, dass mein mit Tags versehenes PDF zugänglich ist?**
-   - Verwenden Sie aussagekräftige Titel, Spracheinstellungen und strukturierte Tags, um die Zugänglichkeit zu verbessern.
-2. **Kann ich mehrere Textelemente innerhalb eines einzelnen Absatzes formatieren?**
-   - Ja, Sie können verschiedene Stile auf Textabschnitte anwenden, indem Sie `SpanElement`.
-3. **Welche Probleme treten häufig beim Formatieren von Text in PDF-Dateien auf?**
-   - Zu den häufigsten Problemen zählen falsche Farbcodes oder Schriftgrößeneinheiten. Stellen Sie sicher, dass diese Parameter das richtige Format aufweisen.
-4. **Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**
-   - Ja, es unterstützt eine breite Palette von .NET-Frameworks und .NET Core.
-5. **Wo erhalte ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen [Asposes PDF-Forum](https://forum.aspose.com/c/pdf/10) für Community-Support oder konsultieren Sie die offizielle Dokumentation.
+
+**Wie stelle ich sicher, dass mein mit Tags versehenes PDF zugänglich ist?**  
+Verwenden Sie aussagekräftige Titel, Spracheinstellungen und strukturierte Tags, um die Zugänglichkeit zu verbessern.
+
+**Kann ich mehrere Textelemente innerhalb eines einzelnen Absatzes formatieren?**  
+Ja, Sie können verschiedene Stile auf Textabschnitte anwenden, indem Sie `SpanElement`.
+
+**Welche Probleme treten häufig beim Formatieren von Text in PDF-Dateien auf?**  
+Zu den häufigsten Problemen zählen falsche Farbcodes oder Schriftgrößeneinheiten. Stellen Sie sicher, dass diese Parameter das richtige Format aufweisen.
+
+**Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**  
+Ja, es unterstützt eine breite Palette von .NET-Frameworks und .NET Core.
+
+**Wo erhalte ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen [Asposes PDF-Forum](https://forum.aspose.com/c/pdf/10) für Community-Support oder konsultieren Sie die offizielle Dokumentation.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [PDF-Dokumentation von Aspose](https://reference.aspose.com/pdf/net/)

@@ -113,16 +113,21 @@ Siguiendo esta guía, ha aprendido a deshabilitar la compresión de archivos par
 Explore más funciones de Aspose.PDF experimentando con diferentes configuraciones o integrándolo en proyectos más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar este método para comprimir recursos nuevamente?**
-   - Sí, habilite la compresión restableciendo la propiedad de codificación a su valor predeterminado.
-2. **¿Existe un límite para el tamaño de los archivos incrustados?**
-   - Administre con cuidado el tamaño de los archivos PDF; los tamaños grandes pueden afectar el rendimiento.
-3. **¿Qué pasa si encuentro una IOException?**
-   - Asegúrese de que todas las rutas sean correctas y gestione las excepciones con elegancia en su código.
-4. **¿Necesito una licencia para cada función?**
-   - Algunas funciones pueden requerir una licencia; consulte la documentación de Aspose para obtener detalles específicos.
-5. **¿Puedo utilizar este método con archivos que no sean de texto?**
-   - Sí, cualquier tipo de archivo se puede incrustar sin comprimir utilizando el mismo enfoque.
+
+**¿Puedo usar este método para comprimir recursos nuevamente?**  
+Sí, habilite la compresión restableciendo la propiedad de codificación a su valor predeterminado.
+
+**¿Existe un límite para el tamaño de los archivos incrustados?**  
+Administre con cuidado el tamaño de los archivos PDF; los tamaños grandes pueden afectar el rendimiento.
+
+**¿Qué pasa si encuentro una IOException?**  
+Asegúrese de que todas las rutas sean correctas y gestione las excepciones con elegancia en su código.
+
+**¿Necesito una licencia para cada función?**  
+Algunas funciones pueden requerir una licencia; consulte la documentación de Aspose para obtener detalles específicos.
+
+**¿Puedo utilizar este método con archivos que no sean de texto?**  
+Sí, cualquier tipo de archivo se puede incrustar sin comprimir utilizando el mismo enfoque.
 
 ## Recursos
 - **Documentación:** [Referencia de la API de Java de Aspose.PDF](https://reference.aspose.com/pdf/java/)

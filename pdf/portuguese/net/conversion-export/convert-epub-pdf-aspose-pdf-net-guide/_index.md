@@ -142,16 +142,21 @@ Pronto para experimentar? Implemente estes passos no seu projeto hoje mesmo!
 ## Seção de perguntas frequentes
 
 ### Perguntas frequentes:
-1. **Qual é o uso principal da conversão de EPUB para PDF?**
-   - Para tornar os e-books mais acessíveis em diferentes plataformas onde os PDFs são amplamente suportados.
-2. **Posso converter vários arquivos de uma vez usando o Aspose.PDF?**
-   - Sim, você pode percorrer vários arquivos EPUB e aplicar a mesma lógica de conversão para processamento em lote.
-3. **O que devo fazer se ocorrer um erro durante a conversão?**
-   - Verifique seu código de tratamento de exceções para entender o problema específico e resolvê-lo adequadamente.
-4. **Há alguma limitação na versão de teste gratuita do Aspose.PDF?**
-   - O teste gratuito pode incluir algumas restrições de uso, então considere uma licença temporária ou completa para recursos estendidos.
-5. **Como posso otimizar o desempenho de conversão em um aplicativo .NET?**
-   - Use práticas de codificação eficientes e gerencie bem os recursos para garantir um processamento tranquilo.
+
+**Qual é o uso principal da conversão de EPUB para PDF?**  
+Para tornar os e-books mais acessíveis em diferentes plataformas onde os PDFs são amplamente suportados.
+
+**Posso converter vários arquivos de uma vez usando o Aspose.PDF?**  
+Sim, você pode percorrer vários arquivos EPUB e aplicar a mesma lógica de conversão para processamento em lote.
+
+**O que devo fazer se ocorrer um erro durante a conversão?**  
+Verifique seu código de tratamento de exceções para entender o problema específico e resolvê-lo adequadamente.
+
+**Há alguma limitação na versão de teste gratuita do Aspose.PDF?**  
+O teste gratuito pode incluir algumas restrições de uso, então considere uma licença temporária ou completa para recursos estendidos.
+
+**Como posso otimizar o desempenho de conversão em um aplicativo .NET?**  
+Use práticas de codificação eficientes e gerencie bem os recursos para garantir um processamento tranquilo.
 
 ## Recursos
 - **Documentação**: Explore mais em [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/).

@@ -113,16 +113,21 @@ Anda kini telah mempelajari cara mengoptimalkan PDF dengan menautkan aliran dupl
 - Pertimbangkan untuk mengotomatiskan proses pengoptimalan dalam aplikasi batch.
 
 ## Bagian FAQ
-1. **Apa itu tautan aliran duplikat?**
-   - Ini adalah metode untuk mengurangi ukuran berkas PDF dengan menggabungkan aliran data yang identik dalam satu dokumen.
-2. **Dapatkah saya mengoptimalkan gambar dalam PDF saya menggunakan Aspose.PDF?**
-   - Ya, jelajahi lebih lanjut `OptimizationOptions` untuk kompresi gambar dan pengurangan resolusi.
-3. **Apakah menautkan aliran duplikat memengaruhi kualitas visual PDF?**
-   - Tidak, ini hanya memengaruhi data yang berlebihan tanpa mengubah konten yang terlihat.
-4. **Dapatkah saya menggunakan Aspose.PDF dalam proyek .NET mana pun?**
-   - Ya, Aspose.PDF kompatibel dengan berbagai lingkungan dan kerangka kerja .NET.
-5. **Bagaimana cara menangani kesalahan selama pengoptimalan?**
-   - Pastikan jalur dan pengaturan berkas benar; lihat dokumentasi Aspose untuk kiat pemecahan masalah.
+
+**Apa itu tautan aliran duplikat?**  
+Ini adalah metode untuk mengurangi ukuran berkas PDF dengan menggabungkan aliran data yang identik dalam satu dokumen.
+
+**Dapatkah saya mengoptimalkan gambar dalam PDF saya menggunakan Aspose.PDF?**  
+Ya, jelajahi lebih lanjut `OptimizationOptions` untuk kompresi gambar dan pengurangan resolusi.
+
+**Apakah menautkan aliran duplikat memengaruhi kualitas visual PDF?**  
+Tidak, ini hanya memengaruhi data yang berlebihan tanpa mengubah konten yang terlihat.
+
+**Dapatkah saya menggunakan Aspose.PDF dalam proyek .NET mana pun?**  
+Ya, Aspose.PDF kompatibel dengan berbagai lingkungan dan kerangka kerja .NET.
+
+**Bagaimana cara menangani kesalahan selama pengoptimalan?**  
+Pastikan jalur dan pengaturan berkas benar; lihat dokumentasi Aspose untuk kiat pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -124,16 +124,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách chuyển đ
 Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Chức năng chính của Aspose.PDF cho .NET là gì?**
-   - Nó cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tài liệu PDF trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời để thử nghiệm.
-3. **Những lỗi thường gặp khi chuyển đổi PDF sang EPUB là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và thiếu tệp giấy phép nếu cần.
-4. **Có thể tùy chỉnh quá trình chuyển đổi không?**
-   - Có, sử dụng `EpubSaveOptions`, bạn có thể tùy chỉnh cách chuyển đổi tài liệu của mình.
-5. **Aspose.PDF xử lý các tệp PDF lớn hiệu quả như thế nào?**
-   - Bằng cách tuân theo các biện pháp quản lý bộ nhớ tốt nhất và tối ưu hóa việc sử dụng tài nguyên, Aspose.PDF đảm bảo xử lý hiệu quả các tệp lớn.
+
+**Chức năng chính của Aspose.PDF cho .NET là gì?**  
+Nó cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tài liệu PDF trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời để thử nghiệm.
+
+**Những lỗi thường gặp khi chuyển đổi PDF sang EPUB là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và thiếu tệp giấy phép nếu cần.
+
+**Có thể tùy chỉnh quá trình chuyển đổi không?**  
+Có, sử dụng `EpubSaveOptions`, bạn có thể tùy chỉnh cách chuyển đổi tài liệu của mình.
+
+**Aspose.PDF xử lý các tệp PDF lớn hiệu quả như thế nào?**  
+Bằng cách tuân theo các biện pháp quản lý bộ nhớ tốt nhất và tối ưu hóa việc sử dụng tài nguyên, Aspose.PDF đảm bảo xử lý hiệu quả các tệp lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

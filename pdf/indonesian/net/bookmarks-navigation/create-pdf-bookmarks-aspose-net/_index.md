@@ -135,16 +135,21 @@ Membuat bookmark dalam PDF meningkatkan navigasi dokumen dan pengalaman pengguna
 Langkah selanjutnya mungkin termasuk mengeksplorasi kemampuan manipulasi PDF tambahan atau mengotomatisasi pembuatan penanda untuk set dokumen besar.
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.PDF?**
-   - Mulailah dengan menginstal pustaka melalui NuGet dan mendaftar untuk lisensi uji coba gratis.
-2. **Bisakah penanda buku dibuat secara massal?**
-   - Ya, ulangi beberapa dokumen atau tandai entri secara terprogram menggunakan loop.
-3. **Bagaimana jika PDF saya dienkripsi?**
-   - Gunakan metode dekripsi Aspose.PDF untuk menangani file terenkripsi sebelum diedit.
-4. **Bagaimana cara mengatasi masalah kinerja dengan PDF berukuran besar?**
-   - Optimalkan dengan mengelola memori secara efektif dan batasi penanda pada dokumen yang sangat besar.
-5. **Di mana saya dapat menemukan dukungan atau dokumentasi lebih lanjut?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
+
+**Bagaimana cara memulai dengan Aspose.PDF?**  
+Mulailah dengan menginstal pustaka melalui NuGet dan mendaftar untuk lisensi uji coba gratis.
+
+**Bisakah penanda buku dibuat secara massal?**  
+Ya, ulangi beberapa dokumen atau tandai entri secara terprogram menggunakan loop.
+
+**Bagaimana jika PDF saya dienkripsi?**  
+Gunakan metode dekripsi Aspose.PDF untuk menangani file terenkripsi sebelum diedit.
+
+**Bagaimana cara mengatasi masalah kinerja dengan PDF berukuran besar?**  
+Optimalkan dengan mengelola memori secara efektif dan batasi penanda pada dokumen yang sangat besar.
+
+**Di mana saya dapat menemukan dukungan atau dokumentasi lebih lanjut?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose Dokumen PDF .NET](https://reference.aspose.com/pdf/net/)

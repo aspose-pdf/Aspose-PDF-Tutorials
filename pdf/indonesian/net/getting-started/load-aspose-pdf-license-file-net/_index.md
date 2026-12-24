@@ -123,20 +123,20 @@ Langkah selanjutnya? Bereksperimenlah dengan konfigurasi yang berbeda dan integr
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memverifikasi lisensi saya aktif setelah memuatnya dari berkas?** 
-   Periksa log aplikasi untuk pesan konfirmasi atau gunakan pernyataan debug dalam kode Anda untuk memvalidasi bahwa lisensi telah berhasil ditetapkan.
+**Bagaimana cara memverifikasi lisensi saya aktif setelah memuatnya dari berkas?**  
+Periksa log aplikasi untuk pesan konfirmasi atau gunakan pernyataan debug dalam kode Anda untuk memvalidasi bahwa lisensi telah berhasil ditetapkan.
 
-2. **Dapatkah saya memuat beberapa lisensi secara dinamis berdasarkan masukan pengguna?**
-   Ya, sesuaikan `LICENSE_PATH` variabel saat runtime untuk beralih di antara lisensi yang berbeda sesuai kebutuhan.
+**Dapatkah saya memuat beberapa lisensi secara dinamis berdasarkan masukan pengguna?**  
+Ya, sesuaikan `LICENSE_PATH` variabel saat runtime untuk beralih di antara lisensi yang berbeda sesuai kebutuhan.
 
-3. **Apa yang terjadi jika berkas lisensi saya rusak atau tidak dapat diakses?**
-   Aplikasi akan kembali ke mode uji coba dengan fungsionalitas terbatas hingga masalah teratasi.
+**Apa yang terjadi jika berkas lisensi saya rusak atau tidak dapat diakses?**  
+Aplikasi akan kembali ke mode uji coba dengan fungsionalitas terbatas hingga masalah teratasi.
 
-4. **Apakah mungkin untuk mengotomatiskan pembaruan lisensi di beberapa server?**
-   Ya, alat penyebaran skrip dapat membantu mendistribusikan file lisensi yang diperbarui secara efisien di seluruh infrastruktur Anda.
+**Apakah mungkin untuk mengotomatiskan pembaruan lisensi di beberapa server?**  
+Ya, alat penyebaran skrip dapat membantu mendistribusikan file lisensi yang diperbarui secara efisien di seluruh infrastruktur Anda.
 
-5. **Bagaimana cara memperoleh lisensi sementara untuk tujuan evaluasi?**
-   Kunjungi situs web Aspose dan ajukan permohonan lisensi sementara langsung dari halaman lisensi mereka.
+**Bagaimana cara memperoleh lisensi sementara untuk tujuan evaluasi?**  
+Kunjungi situs web Aspose dan ajukan permohonan lisensi sementara langsung dari halaman lisensi mereka.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

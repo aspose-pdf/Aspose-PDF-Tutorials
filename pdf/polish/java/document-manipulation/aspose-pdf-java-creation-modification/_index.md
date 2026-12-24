@@ -162,16 +162,21 @@ Wykorzystując Aspose.PDF dla Javy, możesz bez wysiłku tworzyć i modyfikować
 Gotowy na głębsze nurkowanie? Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) aby uzyskać dostęp do bardziej zaawansowanych funkcji i już dziś zacznij zmieniać możliwości obsługi plików PDF!
 
 ## Sekcja FAQ
-1. **Jak wydajnie obsługiwać duże dokumenty?** 
-   Podziel zadania na mniejsze, łatwiejsze do opanowania operacje i przetwarzaj je w częściach.
-2. **Czy mogę dostosować układ strony?**
-   Tak, Aspose.PDF oferuje rozbudowane opcje dostosowywania układu.
-3. **A co jeśli mój plik PDF zawiera poufne informacje?**
-   Rozważ użycie funkcji szyfrowania udostępnianych przez Aspose.PDF w celu zabezpieczenia swoich dokumentów.
-4. **Czy istnieje sposób na automatyzację powtarzających się zadań za pomocą Aspose.PDF?**
-   Automatyzuj przepływy pracy, korzystając z przetwarzania wsadowego i funkcji tworzenia skryptów.
-5. **Jak rozwiązywać problemy z licencjonowaniem?**
-   Upewnij się, że poprawnie ustawiłeś licencję; zapoznaj się z [Przewodnik po tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Podziel zadania na mniejsze, łatwiejsze do opanowania operacje i przetwarzaj je w częściach.
+
+**Czy mogę dostosować układ strony?**  
+Tak, Aspose.PDF oferuje rozbudowane opcje dostosowywania układu.
+
+**A co jeśli mój plik PDF zawiera poufne informacje?**  
+Rozważ użycie funkcji szyfrowania udostępnianych przez Aspose.PDF w celu zabezpieczenia swoich dokumentów.
+
+**Czy istnieje sposób na automatyzację powtarzających się zadań za pomocą Aspose.PDF?**  
+Automatyzuj przepływy pracy, korzystając z przetwarzania wsadowego i funkcji tworzenia skryptów.
+
+**Jak rozwiązywać problemy z licencjonowaniem?**  
+Upewnij się, że poprawnie ustawiłeś licencję; zapoznaj się z [Przewodnik po tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

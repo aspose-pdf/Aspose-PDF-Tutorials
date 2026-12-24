@@ -131,16 +131,21 @@ Bây giờ bạn đã có các công cụ và kiến thức để nhập chú th
 Sẵn sàng bắt đầu chưa? Áp dụng các kỹ thuật này vào dự án của bạn và xem sự khác biệt!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể nhập những loại chú thích nào bằng Aspose.PDF cho .NET?**
-   - Bạn có thể nhập nhiều loại chú thích khác nhau như FreeText, Line, Highlight, v.v., tùy thuộc vào sự hỗ trợ trong thư viện.
-2. **Tôi có thể sử dụng Aspose.PDF cho .NET trong ứng dụng thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép hoặc xin giấy phép tạm thời để sử dụng cho mục đích thương mại.
-3. **Tôi phải xử lý các tệp PDF lớn như thế nào khi nhập chú thích?**
-   - Tối ưu hóa mã của bạn bằng cách quản lý tài nguyên cẩn thận và cân nhắc xử lý theo từng phần nếu cần thiết.
-4. **Có hỗ trợ nào không nếu tôi gặp sự cố với Aspose.PDF?**
-   - Có, Aspose cung cấp diễn đàn toàn diện nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng.
-5. **Tôi có thể tích hợp Aspose.PDF với các thư viện .NET khác không?**
-   - Hoàn toàn có thể! Aspose.PDF hoạt động tốt với các thành phần .NET khác, cho phép tích hợp liền mạch vào các dự án lớn hơn.
+
+**Tôi có thể nhập những loại chú thích nào bằng Aspose.PDF cho .NET?**  
+Bạn có thể nhập nhiều loại chú thích khác nhau như FreeText, Line, Highlight, v.v., tùy thuộc vào sự hỗ trợ trong thư viện.
+
+**Tôi có thể sử dụng Aspose.PDF cho .NET trong ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép hoặc xin giấy phép tạm thời để sử dụng cho mục đích thương mại.
+
+**Tôi phải xử lý các tệp PDF lớn như thế nào khi nhập chú thích?**  
+Tối ưu hóa mã của bạn bằng cách quản lý tài nguyên cẩn thận và cân nhắc xử lý theo từng phần nếu cần thiết.
+
+**Có hỗ trợ nào không nếu tôi gặp sự cố với Aspose.PDF?**  
+Có, Aspose cung cấp diễn đàn toàn diện nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng.
+
+**Tôi có thể tích hợp Aspose.PDF với các thư viện .NET khác không?**  
+Hoàn toàn có thể! Aspose.PDF hoạt động tốt với các thành phần .NET khác, cho phép tích hợp liền mạch vào các dự án lớn hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -126,20 +126,20 @@ Pour explorer davantage les fonctionnalités d'Aspose.PDF, envisagez ensuite d'e
 
 ## Section FAQ
 
-1. **Qu'est-ce que la norme PDF/A-1b ?**  
-   *PDF/A-1b est une version normalisée ISO du PDF spécialisée dans la préservation numérique.*
+**Qu'est-ce que la norme PDF/A-1b ?**  
+*PDF/A-1b est une version normalisée ISO du PDF spécialisée dans la préservation numérique.*
 
-2. **Puis-je valider d’autres normes PDF en utilisant Aspose.PDF ?**  
-   *Oui, vous pouvez valider par rapport à différents formats tels que PDF/A-1a et autres en ajustant les paramètres dans le `validate` méthode.*
+**Puis-je valider d’autres normes PDF en utilisant Aspose.PDF ?**  
+*Oui, vous pouvez valider par rapport à différents formats tels que PDF/A-1a et autres en ajustant les paramètres dans le `validate` méthode.*
 
-3. **Comment résoudre les erreurs de validation ?**  
-   *Consultez le fichier de sortie XML pour obtenir des messages d’erreur détaillés et résolvez chaque problème en conséquence.*
+**Comment résoudre les erreurs de validation ?**  
+*Consultez le fichier de sortie XML pour obtenir des messages d’erreur détaillés et résolvez chaque problème en conséquence.*
 
-4. **Aspose.PDF est-il gratuit à utiliser dans les environnements de production ?**  
-   *Une version d'essai est disponible, mais une licence achetée est requise pour une utilisation en production.*
+**Aspose.PDF est-il gratuit à utiliser dans les environnements de production ?**  
+*Une version d'essai est disponible, mais une licence achetée est requise pour une utilisation en production.*
 
-5. **Puis-je intégrer la validation PDF à d’autres applications Java ?**  
-   *Oui, vous pouvez intégrer de manière transparente cette fonctionnalité dans des projets Java existants à l'aide de l'API d'Aspose.PDF.*
+**Puis-je intégrer la validation PDF à d’autres applications Java ?**  
+*Oui, vous pouvez intégrer de manière transparente cette fonctionnalité dans des projets Java existants à l'aide de l'API d'Aspose.PDF.*
 
 ## Ressources
 

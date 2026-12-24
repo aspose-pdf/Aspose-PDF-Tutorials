@@ -137,20 +137,20 @@ Para continuar explorando lo que Aspose.PDF tiene para ofrecer, considere profun
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF?**
-   - Una potente biblioteca para gestionar documentos PDF mediante programación en entornos .NET.
-   
-2. **¿Cómo instalo Aspose.PDF?**
-   - Utilice el administrador de paquetes o la interfaz de usuario NuGet como se detalla anteriormente para agregarlo a su proyecto.
+**¿Qué es Aspose.PDF?**  
+Una potente biblioteca para gestionar documentos PDF mediante programación en entornos .NET.
 
-3. **¿Puedo utilizar esquinas redondeadas con otros estilos de mesa?**
-   - Sí, puedes combinar esquinas redondeadas con varios estilos y colores de borde para obtener diseños más personalizados.
+**¿Cómo instalo Aspose.PDF?**  
+Utilice el administrador de paquetes o la interfaz de usuario NuGet como se detalla anteriormente para agregarlo a su proyecto.
 
-4. **¿Cuáles son algunas prácticas recomendadas de rendimiento al utilizar Aspose.PDF?**
-   - Deseche los objetos rápidamente y aproveche las funciones integradas para gestionar operaciones complejas de manera eficiente.
+**¿Puedo utilizar esquinas redondeadas con otros estilos de mesa?**  
+Sí, puedes combinar esquinas redondeadas con varios estilos y colores de borde para obtener diseños más personalizados.
 
-5. **¿Es necesaria una licencia para todos los usos de Aspose.PDF?**
-   - Una prueba gratuita es suficiente para la exploración inicial, pero se requiere una licencia paga para el uso en producción.
+**¿Cuáles son algunas prácticas recomendadas de rendimiento al utilizar Aspose.PDF?**  
+Deseche los objetos rápidamente y aproveche las funciones integradas para gestionar operaciones complejas de manera eficiente.
+
+**¿Es necesaria una licencia para todos los usos de Aspose.PDF?**  
+Una prueba gratuita es suficiente para la exploración inicial, pero se requiere una licencia paga para el uso en producción.
 
 ## Recursos
 

@@ -151,20 +151,25 @@ Profitez de ces outils pour améliorer vos applications Java dès aujourd’hui�
 
 ## Section FAQ (H2)
 
-1. **Q:** Comment résoudre les problèmes de licence ?
-   - **UN:** Assurer la `.lic` le fichier est correctement référencé et accessible par votre application.
+****  
+Comment résoudre les problèmes de licence ?
+- **UN:** Assurer la `.lic` le fichier est correctement référencé et accessible par votre application.
 
-2. **Q:** Puis-je utiliser Aspose.PDF pour des projets commerciaux ?
-   - **UN:** Oui, mais vous devrez acheter une licence valide pour une utilisation commerciale.
+****  
+Puis-je utiliser Aspose.PDF pour des projets commerciaux ?
+- **UN:** Oui, mais vous devrez acheter une licence valide pour une utilisation commerciale.
 
-3. **Q:** Quelle est la configuration système requise pour exécuter les bibliothèques Aspose ?
-   - **UN:** Une version JDK compatible et une allocation de mémoire suffisante dans votre environnement Java.
+****  
+Quelle est la configuration système requise pour exécuter les bibliothèques Aspose ?
+- **UN:** Une version JDK compatible et une allocation de mémoire suffisante dans votre environnement Java.
 
-4. **Q:** Comment puis-je optimiser les performances lors de la création de fichiers PDF volumineux ?
-   - **UN:** Utilisez les méthodes économes en ressources d'Aspose.PDF et gérez les paramètres du tas Java.
+****  
+Comment puis-je optimiser les performances lors de la création de fichiers PDF volumineux ?
+- **UN:** Utilisez les méthodes économes en ressources d'Aspose.PDF et gérez les paramètres du tas Java.
 
-5. **Q:** Où puis-je trouver des tutoriels plus avancés sur les fonctionnalités d'Aspose ?
-   - **UN:** Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/java/) pour des guides détaillés.
+****  
+Où puis-je trouver des tutoriels plus avancés sur les fonctionnalités d'Aspose ?
+- **UN:** Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/java/) pour des guides détaillés.
 
 ## Ressources
 

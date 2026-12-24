@@ -157,16 +157,20 @@ Questo tutorial ti ha guidato nella conversione di pagine PDF in immagini BMP ut
 
 ## Sezione FAQ
 
-1. **Posso convertire i PDF a colori in immagini BMP in scala di grigi?**
-   - Sì, regola le impostazioni dell'immagine all'interno `BmpDevice` per impostare l'output in scala di grigi.
-2. **C'è un limite al numero di pagine che posso convertire contemporaneamente?**
-   - Non esiste alcun limite intrinseco; considerare le implicazioni sulle prestazioni con documenti di grandi dimensioni.
-3. **Aspose.PDF può gestire PDF crittografati?**
-   - Sì, ma prima sblocca il documento utilizzando la password appropriata.
-4. **Come gestire i PDF multipagina durante l'elaborazione batch?**
-   - Utilizzare cicli o scorrere una raccolta di file per conversioni batch.
-5. **Quali sono alcuni problemi comuni nella conversione BMP e come possono essere risolti?**
-   - Problemi comuni includono percorsi di file errati, autorizzazioni insufficienti e impostazioni di risoluzione errate. Ricontrolla le configurazioni per risolvere questi errori.
+**Posso convertire i PDF a colori in immagini BMP in scala di grigi?**  
+Sì, regola le impostazioni dell'immagine all'interno `BmpDevice` per impostare l'output in scala di grigi.
+
+**C'è un limite al numero di pagine che posso convertire contemporaneamente?**  
+Non esiste alcun limite intrinseco; considerare le implicazioni sulle prestazioni con documenti di grandi dimensioni.
+
+**Aspose.PDF può gestire PDF crittografati?**  
+Sì, ma prima sblocca il documento utilizzando la password appropriata.
+
+**Come gestire i PDF multipagina durante l'elaborazione batch?**  
+Utilizzare cicli o scorrere una raccolta di file per conversioni batch.
+
+**Quali sono alcuni problemi comuni nella conversione BMP e come possono essere risolti?**  
+Problemi comuni includono percorsi di file errati, autorizzazioni insufficienti e impostazioni di risoluzione errate. Ricontrolla le configurazioni per risolvere questi errori.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

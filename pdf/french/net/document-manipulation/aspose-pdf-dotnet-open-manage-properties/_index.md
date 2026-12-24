@@ -141,16 +141,21 @@ Maîtriser Aspose.PDF pour .NET pour ouvrir des PDF et gérer leurs propriétés
 Pour une exploration plus approfondie, envisagez d'intégrer ces fonctionnalités à d'autres systèmes ou d'expérimenter des fonctionnalités Aspose.PDF supplémentaires.
 
 ## Section FAQ
-1. **Quel est l’objectif principal de l’utilisation d’Aspose.PDF pour .NET ?**
-   - Il simplifie la création, la manipulation et la gestion des PDF dans les applications .NET.
-2. **Comment installer Aspose.PDF pour mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans la section de configuration.
-3. **Puis-je utiliser Aspose.PDF avec des applications ASP.NET ?**
-   - Oui, cela fonctionne parfaitement avec les projets .NET Framework et .NET Core/5+.
-4. **Que faire si je rencontre des limitations lors de l’utilisation d’une version d’essai ?**
-   - Demandez une licence temporaire pour toutes les fonctionnalités pendant votre période d'évaluation.
-5. **Où puis-je trouver plus de ressources sur Aspose.PDF ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/pdf/net/) et explorer d’autres ressources d’apprentissage.
+
+**Quel est l’objectif principal de l’utilisation d’Aspose.PDF pour .NET ?**  
+Il simplifie la création, la manipulation et la gestion des PDF dans les applications .NET.
+
+**Comment installer Aspose.PDF pour mon projet ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans la section de configuration.
+
+**Puis-je utiliser Aspose.PDF avec des applications ASP.NET ?**  
+Oui, cela fonctionne parfaitement avec les projets .NET Framework et .NET Core/5+.
+
+**Que faire si je rencontre des limitations lors de l’utilisation d’une version d’essai ?**  
+Demandez une licence temporaire pour toutes les fonctionnalités pendant votre période d'évaluation.
+
+**Où puis-je trouver plus de ressources sur Aspose.PDF ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/pdf/net/) et explorer d’autres ressources d’apprentissage.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/pdf/net/).

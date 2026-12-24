@@ -130,16 +130,20 @@ Explore outros recursos do Aspose.PDF experimentando outros recursos, como adici
 
 ## Seção de perguntas frequentes
 
-1. **Como começar a usar o Aspose.PDF para .NET?**
-   - Instale o pacote via NuGet e inicialize-o no seu projeto, conforme mostrado acima.
-2. **O Aspose.PDF pode lidar com arquivos PDF grandes de forma eficiente?**
-   - Sim, com gerenciamento de memória adequado e técnicas de processamento em lote, ele pode gerenciar documentos grandes de forma eficaz.
-3. **Há suporte específico para extração de marcas d'água de imagens?**
-   - Sim, você pode identificar artefatos de imagem por seu subtipo durante o processo de extração.
-4. **Quais são alguns problemas comuns ao configurar o Aspose.PDF?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e configurações de licença ausentes; certifique-se de que seu ambiente esteja configurado corretamente.
-5. **Posso extrair marcas d'água de vários PDFs de uma só vez?**
-   - Com certeza, use os métodos de processamento em lote fornecidos pelo Aspose.PDF para manipular vários arquivos simultaneamente.
+**Como começar a usar o Aspose.PDF para .NET?**  
+Instale o pacote via NuGet e inicialize-o no seu projeto, conforme mostrado acima.
+
+**O Aspose.PDF pode lidar com arquivos PDF grandes de forma eficiente?**  
+Sim, com gerenciamento de memória adequado e técnicas de processamento em lote, ele pode gerenciar documentos grandes de forma eficaz.
+
+**Há suporte específico para extração de marcas d'água de imagens?**  
+Sim, você pode identificar artefatos de imagem por seu subtipo durante o processo de extração.
+
+**Quais são alguns problemas comuns ao configurar o Aspose.PDF?**  
+Problemas comuns incluem caminhos de arquivo incorretos e configurações de licença ausentes; certifique-se de que seu ambiente esteja configurado corretamente.
+
+**Posso extrair marcas d'água de vários PDFs de uma só vez?**  
+Com certeza, use os métodos de processamento em lote fornecidos pelo Aspose.PDF para manipular vários arquivos simultaneamente.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

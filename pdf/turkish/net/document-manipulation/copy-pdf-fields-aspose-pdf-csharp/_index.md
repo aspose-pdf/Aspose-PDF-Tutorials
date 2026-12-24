@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Bu kılavuzu izleyerek, Aspose.PDF ve C# kullanarak PDF belgelerinde alan kopyalamayı otomatikleştirebilirsiniz. Bu, belge işleme görevlerinde doğruluk ve tutarlılığı garanti ederken zamandan tasarruf sağlar. Yeteneklerinizi daha da geliştirmek için Aspose.PDF'nin metin çıkarma veya dijital imzalama gibi diğer özelliklerini keşfedin!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - NuGet Paket Yöneticisini kullanın: "Aspose.PDF"yi arayın ve Yükle'ye tıklayın.
-2. **Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam işlevsellik için geçici veya tam lisans edinmeyi düşünün.
-3. **Kopyalanacak alan yoksa ne olur?**
-   - İşlem başarısız olacak; kopyalamadan önce alan adlarının doğru olduğundan emin olun.
-4. **Farklı PDF'ler arasında alanları kopyalamak mümkün mü?**
-   - Evet, hem kaynak hem de hedef belgeleri açarak `FormEditor`.
-5. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Sayfaları artımlı olarak işleyin ve akışları kullandıktan sonra atmak gibi bellek yönetimi tekniklerini kullanın.
+
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+NuGet Paket Yöneticisini kullanın: "Aspose.PDF"yi arayın ve Yükle'ye tıklayın.
+
+**Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam işlevsellik için geçici veya tam lisans edinmeyi düşünün.
+
+**Kopyalanacak alan yoksa ne olur?**  
+İşlem başarısız olacak; kopyalamadan önce alan adlarının doğru olduğundan emin olun.
+
+**Farklı PDF'ler arasında alanları kopyalamak mümkün mü?**  
+Evet, hem kaynak hem de hedef belgeleri açarak `FormEditor`.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Sayfaları artımlı olarak işleyin ve akışları kullandıktan sonra atmak gibi bellek yönetimi tekniklerini kullanın.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

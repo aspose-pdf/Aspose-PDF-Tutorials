@@ -141,16 +141,21 @@ Het beheersen van Aspose.PDF voor .NET om PDF's te openen en hun venstereigensch
 Voor verdere verkenning kunt u overwegen deze functies te integreren met andere systemen of te experimenteren met extra Aspose.PDF-functionaliteiten.
 
 ## FAQ-sectie
-1. **Wat is het hoofddoel van het gebruik van Aspose.PDF voor .NET?**
-   - Het vereenvoudigt het maken, bewerken en beheren van PDF-bestanden in .NET-toepassingen.
-2. **Hoe installeer ik Aspose.PDF voor mijn project?**
-   - Gebruik NuGet Package Manager of .NET CLI zoals beschreven in het installatiegedeelte.
-3. **Kan ik Aspose.PDF gebruiken met ASP.NET-toepassingen?**
-   - Ja, het werkt naadloos met zowel .NET Framework- als .NET Core/5+-projecten.
-4. **Wat als ik beperkingen tegenkom bij het gebruik van een proefversie?**
-   - Vraag een tijdelijke licentie aan voor volledige functionaliteit tijdens uw evaluatieperiode.
-5. **Waar kan ik meer informatie vinden over Aspose.PDF?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/pdf/net/) en verdere leermiddelen verkennen.
+
+**Wat is het hoofddoel van het gebruik van Aspose.PDF voor .NET?**  
+Het vereenvoudigt het maken, bewerken en beheren van PDF-bestanden in .NET-toepassingen.
+
+**Hoe installeer ik Aspose.PDF voor mijn project?**  
+Gebruik NuGet Package Manager of .NET CLI zoals beschreven in het installatiegedeelte.
+
+**Kan ik Aspose.PDF gebruiken met ASP.NET-toepassingen?**  
+Ja, het werkt naadloos met zowel .NET Framework- als .NET Core/5+-projecten.
+
+**Wat als ik beperkingen tegenkom bij het gebruik van een proefversie?**  
+Vraag een tijdelijke licentie aan voor volledige functionaliteit tijdens uw evaluatieperiode.
+
+**Waar kan ik meer informatie vinden over Aspose.PDF?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/pdf/net/) en verdere leermiddelen verkennen.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/pdf/net/).

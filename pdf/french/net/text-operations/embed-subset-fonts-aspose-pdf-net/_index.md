@@ -151,16 +151,21 @@ Pour garantir des performances optimales lorsque vous travaillez avec Aspose.PDF
 En suivant ce guide, vous avez appris à gérer efficacement les polices de vos PDF avec Aspose.PDF pour .NET. Vous êtes désormais équipé pour garantir une présentation cohérente et des tailles de fichiers optimisées sur toutes les plateformes. Pour approfondir votre recherche, n'hésitez pas à consulter le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Section FAQ
-1. **Qu'est-ce que le sous-ensemble de polices ?**
-   Le sous-ensemble de polices consiste à incorporer uniquement les parties d'une police nécessaires à votre document pour réduire la taille.
-2. **Puis-je sous-ensembleer des polices dans des PDF non intégrés ?**
-   Oui, en utilisant le `SubsetAllFonts` la stratégie inclura des polices non intégrées en tant que sous-ensembles.
-3. **Comment Aspose.PDF gère-t-il les différents types de polices ?**
-   Il prend en charge les polices TrueType, OpenType et Type1, entre autres.
-4. **Que dois-je faire si une police ne s'intègre pas correctement ?**
-   Vérifiez la disponibilité de la police et assurez-vous que vous disposez des autorisations appropriées.
-5. **Existe-t-il un support pour les répertoires de polices personnalisés ?**
-   Oui, Aspose.PDF peut accéder aux répertoires de polices personnalisés spécifiés lors de l'installation.
+
+**Qu'est-ce que le sous-ensemble de polices ?**  
+Le sous-ensemble de polices consiste à incorporer uniquement les parties d'une police nécessaires à votre document pour réduire la taille.
+
+**Puis-je sous-ensembleer des polices dans des PDF non intégrés ?**  
+Oui, en utilisant le `SubsetAllFonts` la stratégie inclura des polices non intégrées en tant que sous-ensembles.
+
+**Comment Aspose.PDF gère-t-il les différents types de polices ?**  
+Il prend en charge les polices TrueType, OpenType et Type1, entre autres.
+
+**Que dois-je faire si une police ne s'intègre pas correctement ?**  
+Vérifiez la disponibilité de la police et assurez-vous que vous disposez des autorisations appropriées.
+
+**Existe-t-il un support pour les répertoires de polices personnalisés ?**  
+Oui, Aspose.PDF peut accéder aux répertoires de polices personnalisés spécifiés lors de l'installation.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

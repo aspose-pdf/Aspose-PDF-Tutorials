@@ -118,16 +118,21 @@ Erkunden Sie als nächste Schritte erweiterte Funktionen von Aspose.PDF oder zie
 **Aufruf zum Handeln:** Implementieren Sie diese Strategien in Ihren Projekten und erleben Sie die Leistungsfähigkeit von Aspose.PDF .NET aus erster Hand!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen PDFs um?**
-   - Verwenden Sie effiziente Speicherverwaltungsverfahren und verarbeiten Sie Dokumente nach Möglichkeit in Blöcken.
-2. **Kann Aspose.PDF alle Arten von Schaltflächenfeldern lesen?**
-   - Ja, es unterstützt verschiedene Schaltflächenfeldtypen in PDF-Formularen.
-3. **Gibt es eine Möglichkeit, Schaltflächenoptionen in einer PDF-Datei zu ändern?**
-   - Absolut! In der Aspose.PDF-Dokumentation finden Sie Methoden zum Bearbeiten und Erstellen von Formularfeldern.
-4. **Was ist, wenn mein Feldname nicht genau übereinstimmt?**
-   - Überprüfen Sie Ihre Feldnamen im PDF noch einmal. Schon kleine Abweichungen können zu Fehlern führen.
-5. **Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**
-   - Während sich dieser Leitfaden auf .NET konzentriert, ist Aspose.PDF auch für Java und andere Plattformen verfügbar.
+
+**Wie gehe ich mit großen PDFs um?**  
+Verwenden Sie effiziente Speicherverwaltungsverfahren und verarbeiten Sie Dokumente nach Möglichkeit in Blöcken.
+
+**Kann Aspose.PDF alle Arten von Schaltflächenfeldern lesen?**  
+Ja, es unterstützt verschiedene Schaltflächenfeldtypen in PDF-Formularen.
+
+**Gibt es eine Möglichkeit, Schaltflächenoptionen in einer PDF-Datei zu ändern?**  
+Absolut! In der Aspose.PDF-Dokumentation finden Sie Methoden zum Bearbeiten und Erstellen von Formularfeldern.
+
+**Was ist, wenn mein Feldname nicht genau übereinstimmt?**  
+Überprüfen Sie Ihre Feldnamen im PDF noch einmal. Schon kleine Abweichungen können zu Fehlern führen.
+
+**Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**  
+Während sich dieser Leitfaden auf .NET konzentriert, ist Aspose.PDF auch für Java und andere Plattformen verfügbar.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -178,20 +178,20 @@ doc.save("YOUR_OUTPUT_DIRECTORY/Transparent_Text.pdf");
 
 ## 常见问题解答部分
 
-1. **我可以在不购买许可证的情况下使用 Aspose.PDF for Java 吗？**
-   - 是的，您可以尝试功能有限的免费试用版。
+**我可以在不购买许可证的情况下使用 Aspose.PDF for Java 吗？**  
+是的，您可以尝试功能有限的免费试用版。
 
-2. **如何使用 Aspose.PDF 在 Java 中处理大型 PDF 文件？**
-   - 优化资源使用并有效管理内存以处理更大的文档。
+**如何使用 Aspose.PDF 在 Java 中处理大型 PDF 文件？**  
+优化资源使用并有效管理内存以处理更大的文档。
 
-3. **设置 Aspose.PDF 时有哪些常见问题？**
-   - 确保正确添加所有依赖项，并且正确配置环境。
+**设置 Aspose.PDF 时有哪些常见问题？**  
+确保正确添加所有依赖项，并且正确配置环境。
 
-4. **我也可以给图像添加透明度吗？**
-   - 虽然本教程重点介绍形状和文本，但您可以使用以下方法将类似的概念应用于图像 `ImageStamp`。
+**我也可以给图像添加透明度吗？**  
+虽然本教程重点介绍形状和文本，但您可以使用以下方法将类似的概念应用于图像 `ImageStamp`。
 
-5. **在哪里可以找到更多使用 Aspose.PDF for Java 的示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和示例。
+**在哪里可以找到更多使用 Aspose.PDF for Java 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose PDF文档](https://reference。aspose.com/pdf/java/).

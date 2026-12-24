@@ -116,16 +116,21 @@ hebt nu geleerd hoe u PDF-pagina-afmetingen kunt bijwerken met Aspose.PDF voor .
 **Volgende stappen:** Overweeg om de meer geavanceerde functies van Aspose.PDF te verkennen, zoals het samenvoegen van documenten of het toevoegen van watermerken, om uw toepassingen te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is het paginaformaat van A4 in punten?**
-   - De afmetingen van A4 zijn 842,4 x 597,6 punten (breedte x hoogte).
-2. **Kan ik meerdere pagina's tegelijk bijwerken met Aspose.PDF?**
-   - Ja, herhaal `PageCollection` om meerdere pagina's te wijzigen.
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt in .NET?**
-   - Gebruik geheugenefficiënte technieken en batchverwerking.
-4. **Wat moet ik doen als mijn licentie binnenkort verloopt?**
-   - Verleng uw Aspose.PDF-licentie om de volledige functies zonder beperkingen te blijven gebruiken.
-5. **Kan deze methode ook gebruikt worden voor andere formaten dan A4?**
-   - Absoluut, pas de `SetPageSize` parameters indien nodig voor verschillende dimensies.
+
+**Wat is het paginaformaat van A4 in punten?**  
+De afmetingen van A4 zijn 842,4 x 597,6 punten (breedte x hoogte).
+
+**Kan ik meerdere pagina's tegelijk bijwerken met Aspose.PDF?**  
+Ja, herhaal `PageCollection` om meerdere pagina's te wijzigen.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt in .NET?**  
+Gebruik geheugenefficiënte technieken en batchverwerking.
+
+**Wat moet ik doen als mijn licentie binnenkort verloopt?**  
+Verleng uw Aspose.PDF-licentie om de volledige functies zonder beperkingen te blijven gebruiken.
+
+**Kan deze methode ook gebruikt worden voor andere formaten dan A4?**  
+Absoluut, pas de `SetPageSize` parameters indien nodig voor verschillende dimensies.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

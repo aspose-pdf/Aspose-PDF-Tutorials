@@ -142,16 +142,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 Sẵn sàng nâng cao kỹ năng tùy chỉnh PDF của bạn lên một tầm cao mới? Áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for .NET được sử dụng để làm gì?**
-   - Đây là thư viện toàn diện để tạo, chỉnh sửa và hiển thị tài liệu PDF trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.PDF cho dự án của tôi?**
-   - Bạn có thể sử dụng NuGet hoặc .NET CLI để thêm nó dưới dạng gói phụ thuộc.
-3. **Tôi có thể tùy chỉnh đường viền ô ngoài các dòng đôi không?**
-   - Có, bạn có thể thiết lập các đường đơn, họa tiết đứt nét và nhiều màu sắc khác nhau bằng các tùy chọn kiểu dáng mở rộng của Aspose.PDF.
-4. **Tôi phải làm gì nếu tài liệu PDF của tôi có dung lượng rất lớn?**
-   - Hãy cân nhắc việc tối ưu hóa mã của bạn để tiết kiệm bộ nhớ hoặc sử dụng xử lý luồng để xử lý các tệp lớn.
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.PDF ở đâu?**
-   - Kiểm tra các [tài liệu chính thức](https://reference.aspose.com/pdf/net/) và khám phá các diễn đàn cộng đồng để được hỗ trợ thêm.
+
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là thư viện toàn diện để tạo, chỉnh sửa và hiển thị tài liệu PDF trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.PDF cho dự án của tôi?**  
+Bạn có thể sử dụng NuGet hoặc .NET CLI để thêm nó dưới dạng gói phụ thuộc.
+
+**Tôi có thể tùy chỉnh đường viền ô ngoài các dòng đôi không?**  
+Có, bạn có thể thiết lập các đường đơn, họa tiết đứt nét và nhiều màu sắc khác nhau bằng các tùy chọn kiểu dáng mở rộng của Aspose.PDF.
+
+**Tôi phải làm gì nếu tài liệu PDF của tôi có dung lượng rất lớn?**  
+Hãy cân nhắc việc tối ưu hóa mã của bạn để tiết kiệm bộ nhớ hoặc sử dụng xử lý luồng để xử lý các tệp lớn.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.PDF ở đâu?**  
+Kiểm tra các [tài liệu chính thức](https://reference.aspose.com/pdf/net/) và khám phá các diễn đàn cộng đồng để được hỗ trợ thêm.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

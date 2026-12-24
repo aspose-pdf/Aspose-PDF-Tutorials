@@ -152,16 +152,21 @@ Ya aprendió a usar Aspose.PDF para .NET para imprimir rangos de páginas espec�
 Explore otras funciones de Aspose.PDF, como la edición o fusión de documentos, para mejorar aún más sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo imprimir varios rangos de páginas a la vez?**
-   Sí, configure varios conjuntos de `PageSettings` y `PrinterSettings`.
-2. **¿Qué pasa si mi impresora no está en la lista?**
-   Verifique la lista de impresoras disponibles de su sistema y actualícela. `PrinterName` respectivamente.
-3. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   Considere dividirlos en documentos más pequeños o utilizar los métodos de uso eficiente de memoria de Aspose.PDF.
-4. **¿Tiene algún costo utilizar Aspose.PDF?**
-   Si bien hay una prueba gratuita disponible, es necesaria la compra de una licencia para el uso a largo plazo.
-5. **¿Puedo personalizar aún más el diseño de impresión?**
-   Sí, explora configuraciones adicionales en `PageSettings` para márgenes, orientación y más.
+
+**¿Puedo imprimir varios rangos de páginas a la vez?**  
+Sí, configure varios conjuntos de `PageSettings` y `PrinterSettings`.
+
+**¿Qué pasa si mi impresora no está en la lista?**  
+Verifique la lista de impresoras disponibles de su sistema y actualícela. `PrinterName` respectivamente.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Considere dividirlos en documentos más pequeños o utilizar los métodos de uso eficiente de memoria de Aspose.PDF.
+
+**¿Tiene algún costo utilizar Aspose.PDF?**  
+Si bien hay una prueba gratuita disponible, es necesaria la compra de una licencia para el uso a largo plazo.
+
+**¿Puedo personalizar aún más el diseño de impresión?**  
+Sí, explora configuraciones adicionales en `PageSettings` para márgenes, orientación y más.
 
 ## Recursos
 - **Documentación**: [Documentos PDF .NET de Aspose](https://reference.aspose.com/pdf/net/)

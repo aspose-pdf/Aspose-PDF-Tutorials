@@ -113,20 +113,21 @@ Khám phá thêm bằng cách tích hợp chức năng này vào các ứng dụ
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và khai thác toàn bộ tiềm năng quản lý tài liệu PDF một cách dễ dàng!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể tách một tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Bạn sẽ cần cung cấp mật khẩu chính xác khi mở tài liệu bằng Aspose.PDF `Document` lớp học.
 
-2. **Aspose.PDF xử lý các tập tin lớn hiệu quả như thế nào?**
-   - Nó sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cho phép xử lý hàng loạt để có hiệu suất tối ưu.
+**Tôi có thể tách một tệp PDF được bảo vệ bằng mật khẩu không?**  
+Bạn sẽ cần cung cấp mật khẩu chính xác khi mở tài liệu bằng Aspose.PDF `Document` lớp học.
 
-3. **Có thể tách tệp PDF trong .NET Core không?**
-   - Có, Aspose.PDF hỗ trợ cả môi trường .NET Framework và .NET Core.
+**Aspose.PDF xử lý các tập tin lớn hiệu quả như thế nào?**  
+Nó sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cho phép xử lý hàng loạt để có hiệu suất tối ưu.
 
-4. **Tôi có thể tùy chỉnh tên tệp đầu ra khi lưu các trang chia nhỏ không?**
-   - Chắc chắn rồi! Sửa đổi `newDocument.Save` đường dẫn để bao gồm bất kỳ quy ước đặt tên mong muốn nào.
+**Có thể tách tệp PDF trong .NET Core không?**  
+Có, Aspose.PDF hỗ trợ cả môi trường .NET Framework và .NET Core.
 
-5. **Tôi phải làm sao nếu gặp lỗi "không tìm thấy tệp" trong quá trình xử lý?**
-   - Kiểm tra lại đường dẫn thư mục và đảm bảo rằng tất cả các quyền cần thiết đều được thiết lập để đọc và ghi tệp.
+**Tôi có thể tùy chỉnh tên tệp đầu ra khi lưu các trang chia nhỏ không?**  
+Chắc chắn rồi! Sửa đổi `newDocument.Save` đường dẫn để bao gồm bất kỳ quy ước đặt tên mong muốn nào.
+
+**Tôi phải làm sao nếu gặp lỗi "không tìm thấy tệp" trong quá trình xử lý?**  
+Kiểm tra lại đường dẫn thư mục và đảm bảo rằng tất cả các quyền cần thiết đều được thiết lập để đọc và ghi tệp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -175,9 +175,12 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menandatangani PDF sec
 Siap untuk membawa kemampuan penanganan PDF Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Apa itu file .pfx, dan mengapa saya membutuhkannya untuk tanda tangan digital?**
-   - File .pfx berisi kunci pribadi yang diperlukan untuk membuat sertifikat digital yang digunakan dalam penandatanganan dokumen.
-2. **Dapatkah saya menggunakan Aspose.PDF untuk menandatangani beberapa PDF sekaligus?**
-   - Ya, Anda dapat melakukan pengulangan pada beberapa berkas PDF, menerapkan proses penandatanganan secara berulang menggunakan teknik pemrosesan batch.
-3. **Bagaimana cara menangani berbagai jenis izin akses selama verifikasi tanda tangan?**
-   - Menggunakan `DocMDPAccessPermissions` untuk menentukan dan memeriksa berbagai tingkat izin saat memverifikasi dokumen yang ditandatangani.
+
+**Apa itu file .pfx, dan mengapa saya membutuhkannya untuk tanda tangan digital?**  
+File .pfx berisi kunci pribadi yang diperlukan untuk membuat sertifikat digital yang digunakan dalam penandatanganan dokumen.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk menandatangani beberapa PDF sekaligus?**  
+Ya, Anda dapat melakukan pengulangan pada beberapa berkas PDF, menerapkan proses penandatanganan secara berulang menggunakan teknik pemrosesan batch.
+
+**Bagaimana cara menangani berbagai jenis izin akses selama verifikasi tanda tangan?**  
+Menggunakan `DocMDPAccessPermissions` untuk menentukan dan memeriksa berbagai tingkat izin saat memverifikasi dokumen yang ditandatangani.

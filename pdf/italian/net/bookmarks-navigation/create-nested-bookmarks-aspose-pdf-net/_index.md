@@ -164,20 +164,20 @@ Per esplorare ulteriormente le capacità di Aspose.PDF, prendi in considerazione
 
 ## Sezione FAQ
 
-1. **Posso creare segnalibri in un PDF senza usare il codice?**
-   - Sì, molti editor PDF offrono opzioni di creazione di segnalibri basate su GUI, ma la codifica offre maggiore flessibilità per l'automazione.
+**Posso creare segnalibri in un PDF senza usare il codice?**  
+Sì, molti editor PDF offrono opzioni di creazione di segnalibri basate su GUI, ma la codifica offre maggiore flessibilità per l'automazione.
 
-2. **Come posso gestire in modo efficiente documenti di grandi dimensioni con Aspose.PDF?**
-   - Elaborare i documenti in blocchi ed eliminare prontamente gli oggetti per preservare la memoria.
+**Come posso gestire in modo efficiente documenti di grandi dimensioni con Aspose.PDF?**  
+Elaborare i documenti in blocchi ed eliminare prontamente gli oggetti per preservare la memoria.
 
-3. **Quali sono i vantaggi dell'utilizzo dei segnalibri annidati?**
-   - Offrono una struttura gerarchica che migliora la navigazione, soprattutto nei documenti complessi.
+**Quali sono i vantaggi dell'utilizzo dei segnalibri annidati?**  
+Offrono una struttura gerarchica che migliora la navigazione, soprattutto nei documenti complessi.
 
-4. **È possibile aggiornare i segnalibri esistenti?**
-   - Sì, è possibile modificare le proprietà dei segnalibri, come titoli e destinazioni, a livello di programmazione.
+**È possibile aggiornare i segnalibri esistenti?**  
+Sì, è possibile modificare le proprietà dei segnalibri, come titoli e destinazioni, a livello di programmazione.
 
-5. **Posso esportare i segnalibri in un altro formato?**
-   - Sebbene Aspose.PDF si concentri sulla gestione dei PDF, l'esportazione dei dati potrebbe richiedere elaborazione o strumenti aggiuntivi.
+**Posso esportare i segnalibri in un altro formato?**  
+Sebbene Aspose.PDF si concentri sulla gestione dei PDF, l'esportazione dei dati potrebbe richiedere elaborazione o strumenti aggiuntivi.
 
 ## Risorse
 

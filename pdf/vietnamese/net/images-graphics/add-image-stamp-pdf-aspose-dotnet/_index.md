@@ -151,16 +151,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách tậ
 - Hãy thử áp dụng các kỹ thuật này vào dự án của bạn để xem chúng có thể cải thiện quy trình quản lý tài liệu như thế nào.
 
 ## Phần Câu hỏi thường gặp
-1. **Con dấu hình ảnh là gì?**
-   - Con dấu hình ảnh là thành phần đồ họa được thêm vào tệp PDF, thường được sử dụng làm logo hoặc hình mờ.
-2. **Tôi có thể thêm nhiều tem trên cùng một trang không?**
-   - Có, bạn có thể lặp lại quá trình thêm `ImageStamp` đối tượng có bất kỳ số lượng trang nào.
-3. **Làm thế nào để xoay con dấu hình ảnh?**
-   - Sử dụng `Rotate` thuộc tính để thiết lập các góc khác nhau như 90, 180 hoặc 270 độ.
-4. **Có thể điều chỉnh độ mờ của tem không?**
-   - Chắc chắn rồi. `Opacity` tính chất này có phạm vi từ 0 (hoàn toàn trong suốt) đến 1 (hoàn toàn mờ đục).
-5. **Tôi có thể tải thư viện Aspose.PDF ở đâu?**
-   - Tải xuống qua NuGet như đã mô tả trước đó hoặc truy cập [Trang tải xuống của Aspose](https://releases.aspose.com/pdf/net/).
+
+**Con dấu hình ảnh là gì?**  
+Con dấu hình ảnh là thành phần đồ họa được thêm vào tệp PDF, thường được sử dụng làm logo hoặc hình mờ.
+
+**Tôi có thể thêm nhiều tem trên cùng một trang không?**  
+Có, bạn có thể lặp lại quá trình thêm `ImageStamp` đối tượng có bất kỳ số lượng trang nào.
+
+**Làm thế nào để xoay con dấu hình ảnh?**  
+Sử dụng `Rotate` thuộc tính để thiết lập các góc khác nhau như 90, 180 hoặc 270 độ.
+
+**Có thể điều chỉnh độ mờ của tem không?**  
+Chắc chắn rồi. `Opacity` tính chất này có phạm vi từ 0 (hoàn toàn trong suốt) đến 1 (hoàn toàn mờ đục).
+
+**Tôi có thể tải thư viện Aspose.PDF ở đâu?**  
+Tải xuống qua NuGet như đã mô tả trước đó hoặc truy cập [Trang tải xuống của Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu PDF .NET của Aspose](https://reference.aspose.com/pdf/net/)

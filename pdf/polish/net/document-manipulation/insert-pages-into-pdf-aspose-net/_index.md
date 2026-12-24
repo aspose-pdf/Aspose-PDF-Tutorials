@@ -134,16 +134,21 @@ W tym samouczku nauczyłeś się, jak płynnie wstawiać strony z jednego dokume
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim projekcie już dziś i usprawnij procesy obsługi dokumentów!
 
 ## Sekcja FAQ
-1. **Jakie są wymagania wstępne, aby móc korzystać z Aspose.PDF dla .NET?**
-   - Potrzebny jest program Visual Studio, podstawowa znajomość języka C# i zainstalowana najnowsza wersja pliku Aspose.PDF.
-2. **Czy mogę wstawiać strony w dowolnym miejscu w pliku PDF?**
-   - Tak, podaj indeks, od którego chcesz zacząć wstawiać strony (rozpoczynając od 0).
-3. **Co zrobić, jeśli wystąpią błędy dostępu do pliku?**
-   - Sprawdź ścieżki plików i upewnij się, że masz odpowiednie uprawnienia do odczytu i zapisu plików.
-4. **Jak mogę zoptymalizować wydajność podczas obsługi dużych plików PDF?**
-   - Pozbywaj się przedmiotów, których już nie potrzebujesz, i rozważ przetwarzanie dokumentów w partiach.
-5. **Gdzie mogę znaleźć więcej informacji o funkcjach pliku Aspose.PDF?**
-   - Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Jakie są wymagania wstępne, aby móc korzystać z Aspose.PDF dla .NET?**  
+Potrzebny jest program Visual Studio, podstawowa znajomość języka C# i zainstalowana najnowsza wersja pliku Aspose.PDF.
+
+**Czy mogę wstawiać strony w dowolnym miejscu w pliku PDF?**  
+Tak, podaj indeks, od którego chcesz zacząć wstawiać strony (rozpoczynając od 0).
+
+**Co zrobić, jeśli wystąpią błędy dostępu do pliku?**  
+Sprawdź ścieżki plików i upewnij się, że masz odpowiednie uprawnienia do odczytu i zapisu plików.
+
+**Jak mogę zoptymalizować wydajność podczas obsługi dużych plików PDF?**  
+Pozbywaj się przedmiotów, których już nie potrzebujesz, i rozważ przetwarzanie dokumentów w partiach.
+
+**Gdzie mogę znaleźć więcej informacji o funkcjach pliku Aspose.PDF?**  
+Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe odniesienia do API na stronie [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/).

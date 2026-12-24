@@ -154,20 +154,20 @@ Aspose.PDF 기능을 대규모 프로젝트에 통합하거나 다양한 문서 
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.PDF란 무엇인가요?**
-   - .NET 애플리케이션에서 PDF 파일을 만들고, 편집하고, 변환하기 위해 설계된 라이브러리입니다.
+**.NET용 Aspose.PDF란 무엇인가요?**  
+.NET 애플리케이션에서 PDF 파일을 만들고, 편집하고, 변환하기 위해 설계된 라이브러리입니다.
 
-2. **Visual Studio를 사용하여 .NET용 Aspose.PDF를 설치하려면 어떻게 해야 하나요?**
-   - NuGet 패키지 관리자를 사용하여 "Aspose.PDF"를 검색하여 설치합니다.
+**Visual Studio를 사용하여 .NET용 Aspose.PDF를 설치하려면 어떻게 해야 하나요?**  
+NuGet 패키지 관리자를 사용하여 "Aspose.PDF"를 검색하여 설치합니다.
 
-3. **이 라이브러리를 .NET Core 프로젝트에서 사용할 수 있나요?**
-   - 네, Aspose.PDF는 .NET Framework와 .NET Core를 모두 지원합니다.
+**이 라이브러리를 .NET Core 프로젝트에서 사용할 수 있나요?**  
+네, Aspose.PDF는 .NET Framework와 .NET Core를 모두 지원합니다.
 
-4. **Aspose.PDF의 라이선스 옵션은 무엇입니까?**
-   - 옵션으로는 무료 체험판, 임시 라이선스, 전체 라이선스 구매 등이 있습니다.
+**Aspose.PDF의 라이선스 옵션은 무엇입니까?**  
+옵션으로는 무료 체험판, 임시 라이선스, 전체 라이선스 구매 등이 있습니다.
 
-5. **Aspose.PDF를 사용하여 PDF의 이미지 성능을 최적화하려면 어떻게 해야 합니까?**
-   - 처리하는 동안 이미지 해상도를 조정하고 리소스 활용도를 효과적으로 관리합니다.
+**Aspose.PDF를 사용하여 PDF의 이미지 성능을 최적화하려면 어떻게 해야 합니까?**  
+처리하는 동안 이미지 해상도를 조정하고 리소스 활용도를 효과적으로 관리합니다.
 
 ## 자원
 - [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/)

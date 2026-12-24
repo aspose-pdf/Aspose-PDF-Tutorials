@@ -155,20 +155,20 @@ Console.WriteLine("\nPDF file password changed successfully.\nFile saved at " + 
 
 ## 常見問題部分
 
-1. **更改 PDF 密碼的主要用途是什麼？**
-   - 增強文件安全性並控制存取。
+**更改 PDF 密碼的主要用途是什麼？**  
+增強文件安全性並控制存取。
 
-2. **我可以同時更改使用者和所有者密碼嗎？**
-   - 是的，您可以使用 `ChangePasswords` 方法。
+**我可以同時更改使用者和所有者密碼嗎？**  
+是的，您可以使用 `ChangePasswords` 方法。
 
-3. **如何處理不正確的密碼錯誤？**
-   - 仔細檢查用於開啟 PDF 檔案的目前所有者密碼。
+**如何處理不正確的密碼錯誤？**  
+仔細檢查用於開啟 PDF 檔案的目前所有者密碼。
 
-4. **如果我的應用程式需要同時處理多個 PDF 怎麼辦？**
-   - 考慮實施批次並優化資源管理。
+**如果我的應用程式需要同時處理多個 PDF 怎麼辦？**  
+考慮實施批次並優化資源管理。
 
-5. **在哪裡可以找到更多關於 Aspose.PDF for .NET 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 或他們的支援論壇以獲取詳細指南和社區支援。
+**在哪裡可以找到更多關於 Aspose.PDF for .NET 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 或他們的支援論壇以獲取詳細指南和社區支援。
 
 ## 資源
 

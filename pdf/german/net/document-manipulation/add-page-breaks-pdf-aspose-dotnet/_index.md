@@ -173,16 +173,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET mithilfe verschiedener M
 Um die Erkundung weiter voranzutreiben, sollten Sie tiefer in die gesamte Palette der von Aspose.PDF angebotenen Funktionen eintauchen, wie etwa Textextraktion, Formularausfüllung und Dokumentkonvertierung.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Sie können es über den NuGet-Paketmanager oder mithilfe der oben angegebenen CLI-Befehle installieren.
-2. **Kann ich mehrere Seitenumbrüche auf einmal hinzufügen?**
-   - Ja, Sie können ein Array von `PdfFileEditor.PageBreak` Objekte, um mehrere Seitenumbrüche gleichzeitig einzufügen.
-3. **Was passiert, wenn die angegebene Position für einen Seitenumbruch ungültig ist?**
-   - Wenn die Position die Länge des Dokuments überschreitet, wird Aspose.PDF dies problemlos verarbeiten, ohne Fehler zu verursachen. Es empfiehlt sich jedoch, Positionen programmgesteuert zu validieren.
-4. **Ist für die Verwendung von Aspose.PDF .NET eine Lizenz erforderlich?**
-   - Sie können es zwar mit einer kostenlosen Testversion verwenden, für die volle Funktionalität bestimmter Funktionen ist jedoch möglicherweise der Kauf oder Erwerb einer temporären Lizenz erforderlich.
-5. **Wie gehe ich beim Hinzufügen von Seitenumbrüchen mit großen PDF-Dateien um?**
-   - Sorgen Sie bei großen Dokumenten für eine effiziente Speicherverwaltung, indem Sie Streams verwenden und die Verarbeitung bei Bedarf in Blöcken durchführen.
+
+**Wie installiere ich Aspose.PDF für .NET?**  
+Sie können es über den NuGet-Paketmanager oder mithilfe der oben angegebenen CLI-Befehle installieren.
+
+**Kann ich mehrere Seitenumbrüche auf einmal hinzufügen?**  
+Ja, Sie können ein Array von `PdfFileEditor.PageBreak` Objekte, um mehrere Seitenumbrüche gleichzeitig einzufügen.
+
+**Was passiert, wenn die angegebene Position für einen Seitenumbruch ungültig ist?**  
+Wenn die Position die Länge des Dokuments überschreitet, wird Aspose.PDF dies problemlos verarbeiten, ohne Fehler zu verursachen. Es empfiehlt sich jedoch, Positionen programmgesteuert zu validieren.
+
+**Ist für die Verwendung von Aspose.PDF .NET eine Lizenz erforderlich?**  
+Sie können es zwar mit einer kostenlosen Testversion verwenden, für die volle Funktionalität bestimmter Funktionen ist jedoch möglicherweise der Kauf oder Erwerb einer temporären Lizenz erforderlich.
+
+**Wie gehe ich beim Hinzufügen von Seitenumbrüchen mit großen PDF-Dateien um?**  
+Sorgen Sie bei großen Dokumenten für eine effiziente Speicherverwaltung, indem Sie Streams verwenden und die Verarbeitung bei Bedarf in Blöcken durchführen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

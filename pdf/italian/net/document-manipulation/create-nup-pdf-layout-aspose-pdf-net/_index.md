@@ -130,20 +130,20 @@ Per approfondire la conoscenza delle funzionalità di Aspose.PDF, valuta la poss
 
 ## Sezione FAQ
 
-1. **Cos'è un layout N-up?**
-   - Un layout N-up organizza più pagine in un'unica pagina con diverse colonne e righe per ridurre la lunghezza del documento e i costi di stampa.
-   
-2. **Posso utilizzare Aspose.PDF senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita per valutarne le funzionalità.
+**Cos'è un layout N-up?**  
+Un layout N-up organizza più pagine in un'unica pagina con diverse colonne e righe per ridurre la lunghezza del documento e i costi di stampa.
 
-3. **È possibile personalizzare il conteggio delle colonne e delle righe per il mio layout N-up?**
-   - Assolutamente! Personalizza questi parametri secondo necessità utilizzando `nUpRows` E `nUpColumns`.
+**Posso utilizzare Aspose.PDF senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita per valutarne le funzionalità.
 
-4. **Come posso gestire file PDF di grandi dimensioni quando creo un layout N-up?**
-   - Utilizzare tecniche di gestione della memoria come l'eliminazione degli oggetti con `using` dichiarazioni per ottimizzare le prestazioni.
+**È possibile personalizzare il conteggio delle colonne e delle righe per il mio layout N-up?**  
+Assolutamente! Personalizza questi parametri secondo necessità utilizzando `nUpRows` E `nUpColumns`.
 
-5. **Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.PDF?**
-   - Visita il [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) per dettagli ed esempi approfonditi.
+**Come posso gestire file PDF di grandi dimensioni quando creo un layout N-up?**  
+Utilizzare tecniche di gestione della memoria come l'eliminazione degli oggetti con `using` dichiarazioni per ottimizzare le prestazioni.
+
+**Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.PDF?**  
+Visita il [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) per dettagli ed esempi approfonditi.
 
 ## Risorse
 

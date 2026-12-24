@@ -113,16 +113,21 @@ I den här guiden har du lärt dig hur du verifierar digitala signaturer i PDF-f
 Nu när du har kunskap om verifiering av PDF-signaturer kan du prova att implementera dessa lösningar i ditt nästa projekt. För ytterligare information och detaljerad dokumentation, besök [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/).
 
 ## FAQ-sektion
-1. **Vad är en digital signatur?**
-   - En digital signatur säkerställer äktheten hos elektroniska dokument.
-2. **Kan jag verifiera flera signaturer i ett dokument?**
-   - Ja, använd `ContainsSignature` att kontrollera om det finns några signaturer innan specifika verifieras.
-3. **Hur hanterar jag undantag under verifiering?**
-   - Använd try-catch-block för att hantera och logga potentiella fel på ett smidigt sätt.
-4. **Vilka är fördelarna med att använda Aspose.PDF?**
-   - Den erbjuder omfattande PDF-manipuleringsfunktioner, inklusive signaturverifiering.
-5. **Finns det en gräns för hur många dokument jag kan behandla?**
-   - Även om det inte finns någon inneboende gräns kan prestandan variera beroende på systemresurser och dokumentstorlek.
+
+**Vad är en digital signatur?**  
+En digital signatur säkerställer äktheten hos elektroniska dokument.
+
+**Kan jag verifiera flera signaturer i ett dokument?**  
+Ja, använd `ContainsSignature` att kontrollera om det finns några signaturer innan specifika verifieras.
+
+**Hur hanterar jag undantag under verifiering?**  
+Använd try-catch-block för att hantera och logga potentiella fel på ett smidigt sätt.
+
+**Vilka är fördelarna med att använda Aspose.PDF?**  
+Den erbjuder omfattande PDF-manipuleringsfunktioner, inklusive signaturverifiering.
+
+**Finns det en gräns för hur många dokument jag kan behandla?**  
+Även om det inte finns någon inneboende gräns kan prestandan variera beroende på systemresurser och dokumentstorlek.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -171,20 +171,21 @@ Bereit, Text aus Ihren PDFs zu extrahieren? Implementieren Sie diese Lösung und
 ## FAQ-Bereich
 
 ### Häufig gestellte Fragen
-1. **Wie installiere ich Aspose.PDF in einem .NET Core-Projekt?**
-   - Verwenden Sie die `.NET CLI` Befehl: `dotnet add package Aspose.PDF`.
 
-2. **Kann ich Text aus passwortgeschützten PDFs extrahieren?**
-   - Ja, geben Sie das Kennwort beim Laden des Dokuments an mit `Document doc = new Document(dataDir, "password");`.
+**Wie installiere ich Aspose.PDF in einem .NET Core-Projekt?**  
+Verwenden Sie die `.NET CLI` Befehl: `dotnet add package Aspose.PDF`.
 
-3. **Wie gehe ich effizient mit großen Dokumenten um?**
-   - Verarbeiten Sie Dokumente in Teilen und verwalten Sie die Speichernutzung mit den oben beschriebenen Best Practices.
+**Kann ich Text aus passwortgeschützten PDFs extrahieren?**  
+Ja, geben Sie das Kennwort beim Laden des Dokuments an mit `Document doc = new Document(dataDir, "password");`.
 
-4. **Ist Aspose.PDF sowohl mit .NET Framework als auch mit .NET Core kompatibel?**
-   - Ja, es unterstützt mehrere Versionen des .NET-Frameworks, einschließlich .NET Core.
+**Wie gehe ich effizient mit großen Dokumenten um?**  
+Verarbeiten Sie Dokumente in Teilen und verwalten Sie die Speichernutzung mit den oben beschriebenen Best Practices.
 
-5. **Welche Probleme treten häufig beim Extrahieren von Text aus PDF-Dateien auf?**
-   - Zu den Problemen zählen eine falsche Layouterkennung und eine übermäßige Speicherbeanspruchung. Diese können durch die Aktivierung der Mehrspaltenverarbeitung und die Optimierung der Leistungseinstellungen gemildert werden.
+**Ist Aspose.PDF sowohl mit .NET Framework als auch mit .NET Core kompatibel?**  
+Ja, es unterstützt mehrere Versionen des .NET-Frameworks, einschließlich .NET Core.
+
+**Welche Probleme treten häufig beim Extrahieren von Text aus PDF-Dateien auf?**  
+Zu den Problemen zählen eine falsche Layouterkennung und eine übermäßige Speicherbeanspruchung. Diese können durch die Aktivierung der Mehrspaltenverarbeitung und die Optimierung der Leistungseinstellungen gemildert werden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

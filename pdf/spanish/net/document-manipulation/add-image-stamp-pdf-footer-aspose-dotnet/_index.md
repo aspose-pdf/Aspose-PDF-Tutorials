@@ -144,16 +144,21 @@ Siguiendo este tutorial, aprendiste a agregar un sello de imagen al pie de pági
 ¡Le invitamos a intentar implementar esta solución en sus proyectos y explorar más de lo que Aspose.PDF puede ofrecerle!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**
-   Comience instalando la biblioteca a través de NuGet y luego configure una licencia de prueba si es necesario.
-2. **¿Puedo utilizar cualquier archivo de imagen como sello?**
-   Sí, pero asegúrese de que sea accesible en la ruta especificada en su código.
-3. **¿Cuáles son algunos problemas comunes al agregar un sello de imagen?**
-   Las rutas de archivo incorrectas o los formatos de imagen no compatibles pueden provocar errores.
-4. **¿Esta función está disponible para otros lenguajes de programación?**
-   Aspose.PDF ofrece características similares en múltiples plataformas, incluidas Java y C++.
-5. **¿Cómo actualizo mi licencia?**
-   Visita [Compra de Aspose](https://purchase.aspose.com/buy) para administrar o actualizar su suscripción.
+
+**¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**  
+Comience instalando la biblioteca a través de NuGet y luego configure una licencia de prueba si es necesario.
+
+**¿Puedo utilizar cualquier archivo de imagen como sello?**  
+Sí, pero asegúrese de que sea accesible en la ruta especificada en su código.
+
+**¿Cuáles son algunos problemas comunes al agregar un sello de imagen?**  
+Las rutas de archivo incorrectas o los formatos de imagen no compatibles pueden provocar errores.
+
+**¿Esta función está disponible para otros lenguajes de programación?**  
+Aspose.PDF ofrece características similares en múltiples plataformas, incluidas Java y C++.
+
+**¿Cómo actualizo mi licencia?**  
+Visita [Compra de Aspose](https://purchase.aspose.com/buy) para administrar o actualizar su suscripción.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

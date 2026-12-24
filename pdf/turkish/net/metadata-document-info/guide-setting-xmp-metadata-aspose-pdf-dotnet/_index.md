@@ -129,20 +129,20 @@ Projelerinizde Aspose.PDF'nin yeteneklerinden daha fazla yararlanmak için kapsa
 
 ## SSS Bölümü
 
-1. **XMP meta verisi nedir?**
-   - XMP (Genişletilebilir Meta Veri Platformu), dijital belgeler ve medya hakkındaki meta bilgileri yönetmek için kullanılan bir standarttır.
+**XMP meta verisi nedir?**  
+XMP (Genişletilebilir Meta Veri Platformu), dijital belgeler ve medya hakkındaki meta bilgileri yönetmek için kullanılan bir standarttır.
 
-2. **Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
-   - Verimli dosya işleme uygulamalarını kullanın, mümkün olduğunda belgenin yalnızca gerekli bölümlerini yükleyin ve nesnelerin uygun şekilde elden çıkarılmasını sağlayın.
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
+Verimli dosya işleme uygulamalarını kullanın, mümkün olduğunda belgenin yalnızca gerekli bölümlerini yükleyin ve nesnelerin uygun şekilde elden çıkarılmasını sağlayın.
 
-3. **Aspose.PDF kullanarak PDF'deki mevcut meta verileri değiştirebilir miyim?**
-   - Evet, bir PDF belgesindeki mevcut meta veri alanlarını okuyabilir ve üzerine yazabilirsiniz.
+**Aspose.PDF kullanarak PDF'deki mevcut meta verileri değiştirebilir miyim?**  
+Evet, bir PDF belgesindeki mevcut meta veri alanlarını okuyabilir ve üzerine yazabilirsiniz.
 
-4. **XMP meta verilerini ayarlarken yapılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında hatalı ad alanı kaydı veya var olmayan meta veri özelliklerine erişme girişimi yer alır.
+**XMP meta verilerini ayarlarken yapılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında hatalı ad alanı kaydı veya var olmayan meta veri özelliklerine erişme girişimi yer alır.
 
-5. **Birden fazla PDF'yi toplu olarak işleme desteği var mı?**
-   - Aspose.PDF, PDF dosyalarının dizinleri arasında yineleme yapmayı ve işlemleri bir döngü içinde uygulamayı destekleyerek toplu işleme olanak tanır.
+**Birden fazla PDF'yi toplu olarak işleme desteği var mı?**  
+Aspose.PDF, PDF dosyalarının dizinleri arasında yineleme yapmayı ve işlemleri bir döngü içinde uygulamayı destekleyerek toplu işleme olanak tanır.
 
 ## Kaynaklar
 

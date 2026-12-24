@@ -204,20 +204,20 @@ Klaar voor de volgende stap? Implementeer deze oplossing vandaag nog in uw proje
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.PDF voor .NET gebruikt?**
-   - Het is een bibliotheek die is ontworpen om PDF-documenten te bewerken, inclusief het extraheren en verifiëren van digitale handtekeningen.
-   
-2. **Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
+**Waarvoor wordt Aspose.PDF voor .NET gebruikt?**  
+Het is een bibliotheek die is ontworpen om PDF-documenten te bewerken, inclusief het extraheren en verifiëren van digitale handtekeningen.
 
-3. **Hoe ga ik om met fouten tijdens het extraheren van certificaten?**
-   - Gebruik try-catch-blokken om uitzonderingen te beheren, vooral bij problemen met de toegang tot bestanden.
+**Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
 
-4. **Is het mogelijk om meerdere handtekeningen in één keer te extraheren?**
-   - Absoluut! Herhaal de lijst met handtekeningnamen die zijn opgehaald door `GetSignNames()`.
+**Hoe ga ik om met fouten tijdens het extraheren van certificaten?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren, vooral bij problemen met de toegang tot bestanden.
 
-5. **Welke soorten digitale handtekeningen kunnen worden verwerkt?**
-   - Aspose.PDF ondersteunt verschillende typen, waaronder PKCS#1 en PKCS#7.
+**Is het mogelijk om meerdere handtekeningen in één keer te extraheren?**  
+Absoluut! Herhaal de lijst met handtekeningnamen die zijn opgehaald door `GetSignNames()`.
+
+**Welke soorten digitale handtekeningen kunnen worden verwerkt?**  
+Aspose.PDF ondersteunt verschillende typen, waaronder PKCS#1 en PKCS#7.
 
 ## Bronnen
 

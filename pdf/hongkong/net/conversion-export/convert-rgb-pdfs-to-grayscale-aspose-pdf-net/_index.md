@@ -122,16 +122,21 @@ using (Document document = new Document("YOUR_DOCUMENT_DIRECTORY/input.pdf"))
 準備好嘗試了嗎？在您的下一個專案中實施此解決方案並觀察差異！
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF for .NET？**
-   - 它是一個促進高級 PDF 操作（包括轉換和編輯）的庫。
-2. **如何開始使用 Aspose.PDF？**
-   - 透過 NuGet 套件管理器或使用 .NET CLI 安裝，如上所示。
-3. **我可以在批次中使用此功能嗎？**
-   - 是的，您可以循環遍歷多個檔案並套用相同的轉換策略。
-4. **Aspose.PDF 需要付費嗎？**
-   - 可免費試用；但是，如果要在試用期之後繼續使用，則需要購買許可證。
-5. **系統需求是什麼？**
-   - 任何支援.NET Framework 或 .NET Core 的環境都可以使用 Aspose.PDF。
+
+**什麼是 Aspose.PDF for .NET？**  
+它是一個促進高級 PDF 操作（包括轉換和編輯）的庫。
+
+**如何開始使用 Aspose.PDF？**  
+透過 NuGet 套件管理器或使用 .NET CLI 安裝，如上所示。
+
+**我可以在批次中使用此功能嗎？**  
+是的，您可以循環遍歷多個檔案並套用相同的轉換策略。
+
+**Aspose.PDF 需要付費嗎？**  
+可免費試用；但是，如果要在試用期之後繼續使用，則需要購買許可證。
+
+**系統需求是什麼？**  
+任何支援.NET Framework 或 .NET Core 的環境都可以使用 Aspose.PDF。
 
 ## 資源
 - [文件](https://reference.aspose.com/pdf/net/)

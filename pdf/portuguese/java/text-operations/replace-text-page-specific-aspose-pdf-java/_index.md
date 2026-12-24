@@ -174,20 +174,20 @@ Por que não experimentar e ver como você pode otimizar suas tarefas de ediçã
 
 ## Seção de perguntas frequentes
 
-1. **Posso substituir várias ocorrências de uma palavra em uma página?**
-   Sim, `TextFragmentAbsorber` substitui todas as ocorrências dentro dos parâmetros especificados.
+**Posso substituir várias ocorrências de uma palavra em uma página?**  
+Sim, `TextFragmentAbsorber` substitui todas as ocorrências dentro dos parâmetros especificados.
 
-2. **se meu PDF estiver protegido por senha?**
-   Você precisará desbloquear o PDF antes de fazer edições usando os métodos de descriptografia do Aspose.PDF.
+**se meu PDF estiver protegido por senha?**  
+Você precisará desbloquear o PDF antes de fazer edições usando os métodos de descriptografia do Aspose.PDF.
 
-3. **Como posso lidar com a substituição de texto em vários documentos simultaneamente?**
-   Implementar um loop para iterar sobre arquivos e aplicar `TextFragmentAbsorber` para processamento em lote.
+**Como posso lidar com a substituição de texto em vários documentos simultaneamente?**  
+Implementar um loop para iterar sobre arquivos e aplicar `TextFragmentAbsorber` para processamento em lote.
 
-4. **Este método preserva a formatação?**
-   Sim, ele mantém a formatação existente em torno do texto substituído, a menos que seja especificamente alterado.
+**Este método preserva a formatação?**  
+Sim, ele mantém a formatação existente em torno do texto substituído, a menos que seja especificamente alterado.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.PDF com Java?**
-   Visite o [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/java/) para guias e amostras abrangentes.
+**Onde posso encontrar mais exemplos de uso do Aspose.PDF com Java?**  
+Visite o [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/java/) para guias e amostras abrangentes.
 
 ## Recursos
 

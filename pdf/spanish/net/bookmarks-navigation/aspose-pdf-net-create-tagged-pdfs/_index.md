@@ -157,16 +157,21 @@ A estas alturas, ya deberías tener un buen dominio de la creación de PDF etiqu
 ¿Listo para crear tus propios PDF etiquetados? ¡Prueba la solución hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un PDF etiquetado?**
-   - Un PDF etiquetado incluye estructura semántica, lo que mejora la accesibilidad para los lectores de pantalla.
-2. **¿Puedo agregar imágenes a mi PDF etiquetado usando Aspose.PDF?**
-   - Sí, puedes incluir imágenes y etiquetarlas de manera similar a los elementos de texto.
-3. **¿Cómo puedo manejar documentos grandes de manera eficiente?**
-   - Divida el documento en secciones y optimice el uso de recursos como se discutió anteriormente.
-4. **¿Qué idiomas son compatibles con el etiquetado?**
-   - Se admite cualquier código de idioma ISO 639-1; consulte la documentación de Aspose para obtener información específica.
-5. **¿Existe un límite en la cantidad de encabezados o bloques de texto en un PDF?**
-   - No, pero el rendimiento puede variar según el tamaño y la complejidad del documento.
+
+**¿Qué es un PDF etiquetado?**  
+Un PDF etiquetado incluye estructura semántica, lo que mejora la accesibilidad para los lectores de pantalla.
+
+**¿Puedo agregar imágenes a mi PDF etiquetado usando Aspose.PDF?**  
+Sí, puedes incluir imágenes y etiquetarlas de manera similar a los elementos de texto.
+
+**¿Cómo puedo manejar documentos grandes de manera eficiente?**  
+Divida el documento en secciones y optimice el uso de recursos como se discutió anteriormente.
+
+**¿Qué idiomas son compatibles con el etiquetado?**  
+Se admite cualquier código de idioma ISO 639-1; consulte la documentación de Aspose para obtener información específica.
+
+**¿Existe un límite en la cantidad de encabezados o bloques de texto en un PDF?**  
+No, pero el rendimiento puede variar según el tamaño y la complejidad del documento.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

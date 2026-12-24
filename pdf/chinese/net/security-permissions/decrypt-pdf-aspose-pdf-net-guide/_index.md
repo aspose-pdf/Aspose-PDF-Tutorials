@@ -125,20 +125,20 @@ document.Save(dataDir);
 
 ## 常见问题解答部分
 
-1. **我可以在商业应用程序中使用 Aspose.PDF for .NET 吗？**
-   - 是的，从购买许可证后 [Aspose的购买页面](https://purchase。aspose.com/buy).
+**我可以在商业应用程序中使用 Aspose.PDF for .NET 吗？**  
+是的，从购买许可证后 [Aspose的购买页面](https://purchase。aspose.com/buy).
 
-2. **使用 Aspose.PDF for .NET 的系统要求是什么？**
-   - .NET Framework 4.0 或更高版本；Visual Studio 2015 或更新版本。
+**使用 Aspose.PDF for .NET 的系统要求是什么？**  
+.NET Framework 4.0 或更高版本；Visual Studio 2015 或更新版本。
 
-3. **如何使用 Aspose.PDF 处理大型 PDF 文件？**
-   - 使用流式处理文件的各个部分，减少内存使用量。
+**如何使用 Aspose.PDF 处理大型 PDF 文件？**  
+使用流式处理文件的各个部分，减少内存使用量。
 
-4. **除了 C# 之外还支持其他语言吗？**
-   - 是的，Aspose.PDF 通过各自的 API 支持多种语言，包括 Java 和 Python。
+**除了 C# 之外还支持其他语言吗？**  
+是的，Aspose.PDF 通过各自的 API 支持多种语言，包括 Java 和 Python。
 
-5. **如果解密过程中遇到错误怎么办？**
-   - 检查您的密码有效性并确保文件权限正确。
+**如果解密过程中遇到错误怎么办？**  
+检查您的密码有效性并确保文件权限正确。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

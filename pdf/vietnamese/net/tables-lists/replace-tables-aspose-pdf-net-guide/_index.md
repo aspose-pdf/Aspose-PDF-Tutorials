@@ -189,14 +189,15 @@ Trong suốt hướng dẫn này, bạn đã học cách tải, thao tác, thay 
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn của Aspose.PDF như trích xuất văn bản hoặc xử lý chú thích. Hãy thử triển khai giải pháp này trong các dự án của bạn để trải nghiệm hết tiềm năng của nó!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF?**
-   - Sử dụng NuGet Package Manager trong Visual Studio hoặc .NET CLI như minh họa ở trên.
 
-2. **Tôi có thể thay thế các bảng trên nhiều trang cùng một lúc không?**
-   - Có, lặp qua các trang bằng cách sử dụng `pdfDocument.Pages` và áp dụng logic tương tự cho từng trang.
+**Làm thế nào để cài đặt Aspose.PDF?**  
+Sử dụng NuGet Package Manager trong Visual Studio hoặc .NET CLI như minh họa ở trên.
 
-3. **Có thể ghép hai tệp PDF sau khi chỉnh sửa chúng không?**
-   - Chắc chắn rồi! Aspose.PDF cung cấp các phương pháp để nối các tài liệu một cách liền mạch.
+**Tôi có thể thay thế các bảng trên nhiều trang cùng một lúc không?**  
+Có, lặp qua các trang bằng cách sử dụng `pdfDocument.Pages` và áp dụng logic tương tự cho từng trang.
 
-4. **Tôi phải làm gì nếu tài liệu của tôi quá lớn để xử lý hiệu quả?**
-   - Hãy cân nhắc việc chia nhỏ tài liệu hoặc tối ưu hóa mã bằng cách chỉ xử lý những trang cần thiết.
+**Có thể ghép hai tệp PDF sau khi chỉnh sửa chúng không?**  
+Chắc chắn rồi! Aspose.PDF cung cấp các phương pháp để nối các tài liệu một cách liền mạch.
+
+**Tôi phải làm gì nếu tài liệu của tôi quá lớn để xử lý hiệu quả?**  
+Hãy cân nhắc việc chia nhỏ tài liệu hoặc tối ưu hóa mã bằng cách chỉ xử lý những trang cần thiết.

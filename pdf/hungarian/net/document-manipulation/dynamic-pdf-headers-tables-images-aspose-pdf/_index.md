@@ -134,16 +134,21 @@ Most már megtanultad, hogyan gazdagíthatod PDF dokumentumaidat dinamikus fejl�
 További kutatás céljából érdemes lehet különböző fejlécelemekkel kísérletezni, vagy ezeket a technikákat nagyobb alkalmazásokba integrálni. Ha kérdése van, vagy segítségre van szüksége, forduljon hozzánk bizalommal a következő elérhetőségeken: [Aspose támogatói fóruma](https://forum.aspose.com/c/pdf/10).
 
 ## GYIK szekció
-1. **Hogyan adhatok hozzá több sort a fejlécben lévő táblázathoz?**
-   - Egyszerűen használd `tab1.Rows.Add()` és szükség szerint konfigurálja az egyes sorokat.
-2. **Meg tudom változtatni a fejlécben lévő szöveg betűméretét?**
-   - Igen, módosítsa a `Font` alatt álló ingatlan `DefaultCellTextState`.
-3. **Mi van, ha a képem nem jelenik meg megfelelően?**
-   - Győződjön meg róla, hogy a fájl elérési útja helyes, és ellenőrizze, hogy az Aspose.PDF támogatja-e a fájlformátumot.
-4. **Hogyan kezelhetek több oszlopot egy fejléctáblázatban?**
-   - Megfelelő oszlopszélességek meghatározása a következő használatával: `tab1.ColumnWidths` és kezelje a cellatartományokat a következővel: `ColSpan`.
-5. **Alkalmazható ez a módszer meglévő PDF dokumentumokra?**
-   - Igen, betölthet egy meglévő dokumentumot a következővel: `Aspose.Pdf.Document()` és módosítsa a fejléceit.
+
+**Hogyan adhatok hozzá több sort a fejlécben lévő táblázathoz?**  
+Egyszerűen használd `tab1.Rows.Add()` és szükség szerint konfigurálja az egyes sorokat.
+
+**Meg tudom változtatni a fejlécben lévő szöveg betűméretét?**  
+Igen, módosítsa a `Font` alatt álló ingatlan `DefaultCellTextState`.
+
+**Mi van, ha a képem nem jelenik meg megfelelően?**  
+Győződjön meg róla, hogy a fájl elérési útja helyes, és ellenőrizze, hogy az Aspose.PDF támogatja-e a fájlformátumot.
+
+**Hogyan kezelhetek több oszlopot egy fejléctáblázatban?**  
+Megfelelő oszlopszélességek meghatározása a következő használatával: `tab1.ColumnWidths` és kezelje a cellatartományokat a következővel: `ColSpan`.
+
+**Alkalmazható ez a módszer meglévő PDF dokumentumokra?**  
+Igen, betölthet egy meglévő dokumentumot a következővel: `Aspose.Pdf.Document()` és módosítsa a fejléceit.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

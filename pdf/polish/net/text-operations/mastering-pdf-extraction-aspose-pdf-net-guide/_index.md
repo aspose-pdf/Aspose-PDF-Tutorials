@@ -171,20 +171,21 @@ Gotowy, aby zacząć wyodrębniać tekst z plików PDF? Wdróż to rozwiązanie 
 ## Sekcja FAQ
 
 ### Często zadawane pytania
-1. **Jak zainstalować Aspose.PDF w projekcie .NET Core?**
-   - Użyj `.NET CLI` rozkaz: `dotnet add package Aspose.PDF`.
 
-2. **Czy mogę wyodrębnić tekst z plików PDF chronionych hasłem?**
-   - Tak, podaj hasło podczas ładowania dokumentu za pomocą `Document doc = new Document(dataDir, "password");`.
+**Jak zainstalować Aspose.PDF w projekcie .NET Core?**  
+Użyj `.NET CLI` rozkaz: `dotnet add package Aspose.PDF`.
 
-3. **Jak wydajnie obsługiwać duże dokumenty?**
-   - Przetwarzaj dokumenty etapami i zarządzaj wykorzystaniem pamięci, stosując najlepsze praktyki opisane powyżej.
+**Czy mogę wyodrębnić tekst z plików PDF chronionych hasłem?**  
+Tak, podaj hasło podczas ładowania dokumentu za pomocą `Document doc = new Document(dataDir, "password");`.
 
-4. **Czy Aspose.PDF jest kompatybilny zarówno z .NET Framework, jak i .NET Core?**
-   - Tak, obsługuje wiele wersji środowiska .NET Framework, w tym .NET Core.
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Przetwarzaj dokumenty etapami i zarządzaj wykorzystaniem pamięci, stosując najlepsze praktyki opisane powyżej.
 
-5. **Jakie są najczęstsze problemy przy wyodrębnianiu tekstu z plików PDF?**
-   - Do problemów zalicza się nieprawidłowe rozpoznawanie układu i nadmierne wykorzystanie pamięci; można temu zaradzić, włączając przetwarzanie wielokolumnowe i optymalizując ustawienia wydajności.
+**Czy Aspose.PDF jest kompatybilny zarówno z .NET Framework, jak i .NET Core?**  
+Tak, obsługuje wiele wersji środowiska .NET Framework, w tym .NET Core.
+
+**Jakie są najczęstsze problemy przy wyodrębnianiu tekstu z plików PDF?**  
+Do problemów zalicza się nieprawidłowe rozpoznawanie układu i nadmierne wykorzystanie pamięci; można temu zaradzić, włączając przetwarzanie wielokolumnowe i optymalizując ustawienia wydajności.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

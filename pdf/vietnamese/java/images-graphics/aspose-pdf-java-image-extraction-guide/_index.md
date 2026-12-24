@@ -134,16 +134,21 @@ Bạn đã học cách trích xuất và lưu hình ảnh từ các tệp PDF b�
 Sẵn sàng thử chưa? Áp dụng những kỹ thuật này vào dự án tiếp theo của bạn và xem sự khác biệt nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF cho Java bằng Maven?**  
-   Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
-2. **Tôi có thể trích xuất hình ảnh từ tất cả các trang của tệp PDF không?**  
-   Có, lặp lại bộ sưu tập hình ảnh của mỗi trang bằng một vòng lặp.
-3. **Nếu tệp PDF của tôi được bảo vệ bằng mật khẩu thì sao?**  
-   Aspose.PDF hỗ trợ mở các tài liệu được mã hóa bằng phương pháp giải mã phù hợp.
-4. **Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ khi xử lý các tệp PDF lớn?**  
-   Sử dụng xử lý hàng loạt và quản lý luồng tài nguyên hiệu quả.
-5. **Aspose.PDF Java có phù hợp với các ứng dụng doanh nghiệp không?**  
-   Chắc chắn rồi, các tính năng mạnh mẽ của nó làm cho nó trở nên lý tưởng cho các môi trường có nhu cầu cao.
+
+**Làm thế nào để cài đặt Aspose.PDF cho Java bằng Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
+
+**Tôi có thể trích xuất hình ảnh từ tất cả các trang của tệp PDF không?**  
+Có, lặp lại bộ sưu tập hình ảnh của mỗi trang bằng một vòng lặp.
+
+**Nếu tệp PDF của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Aspose.PDF hỗ trợ mở các tài liệu được mã hóa bằng phương pháp giải mã phù hợp.
+
+**Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ khi xử lý các tệp PDF lớn?**  
+Sử dụng xử lý hàng loạt và quản lý luồng tài nguyên hiệu quả.
+
+**Aspose.PDF Java có phù hợp với các ứng dụng doanh nghiệp không?**  
+Chắc chắn rồi, các tính năng mạnh mẽ của nó làm cho nó trở nên lý tưởng cho các môi trường có nhu cầu cao.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

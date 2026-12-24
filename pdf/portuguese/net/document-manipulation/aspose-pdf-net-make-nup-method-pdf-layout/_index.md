@@ -127,16 +127,21 @@ Neste tutorial, abordamos como configurar e utilizar o Aspose.PDF `MakeNUp` Mét
 Aproveite esse conhecimento e comece a transformar seus fluxos de trabalho em PDF hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é layout de página N-up?**
-   - O layout de páginas n-up se refere à combinação de várias páginas de um documento em uma, especificando linhas e colunas, otimizando o uso do espaço.
-2. **Como lidar com arquivos PDF grandes com o Aspose.PDF?**
-   - Use métodos que economizam memória, como processamento em lotes, e garanta o descarte adequado de objetos.
-3. **O MakeNUp pode ajustar o tamanho da página automaticamente?**
-   - Sim, ele permite parâmetros adicionais para personalizar o tamanho da página de saída além das configurações padrão.
-4. **O que é uma versão de teste gratuita do Aspose.PDF?**
-   - Uma licença temporária pode ser obtida para fins de avaliação em [Seção de downloads do Aspose](https://releases.aspose.com/pdf/net/).
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - O fórum da comunidade Aspose oferece amplos recursos e opções de suporte em seu [página de suporte](https://forum.aspose.com/c/pdf/10).
+
+**O que é layout de página N-up?**  
+O layout de páginas n-up se refere à combinação de várias páginas de um documento em uma, especificando linhas e colunas, otimizando o uso do espaço.
+
+**Como lidar com arquivos PDF grandes com o Aspose.PDF?**  
+Use métodos que economizam memória, como processamento em lotes, e garanta o descarte adequado de objetos.
+
+**O MakeNUp pode ajustar o tamanho da página automaticamente?**  
+Sim, ele permite parâmetros adicionais para personalizar o tamanho da página de saída além das configurações padrão.
+
+**O que é uma versão de teste gratuita do Aspose.PDF?**  
+Uma licença temporária pode ser obtida para fins de avaliação em [Seção de downloads do Aspose](https://releases.aspose.com/pdf/net/).
+
+**Onde posso encontrar suporte se tiver problemas?**  
+O fórum da comunidade Aspose oferece amplos recursos e opções de suporte em seu [página de suporte](https://forum.aspose.com/c/pdf/10).
 
 ## Recursos
 - **Documentação:** Explore guias detalhados e referências de API no [Página de documentação do Aspose.PDF](https://reference.aspose.com/pdf/net/).

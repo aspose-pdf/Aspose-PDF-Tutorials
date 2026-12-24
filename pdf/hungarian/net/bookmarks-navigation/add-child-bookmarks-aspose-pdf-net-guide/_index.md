@@ -128,16 +128,21 @@ Most már elsajátítottad a könyvjelzők hozzáadását a PDF-fájljaidhoz az 
 Készen állsz a PDF-fájljaid fejlesztésére? Próbáld ki ezeket a változtatásokat a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan biztosíthatom, hogy a könyvjelzők minden eszközön láthatóak legyenek?**
-   - A kompatibilitás biztosítása érdekében tesztelje a különböző PDF-olvasók között, mivel egyesek eltérően kezelhetik a könyvjelzőket.
-2. **Programozottan generálhatok könyvjelzőket a dokumentumok címsoraiból?**
-   - Igen, használd az Aspose.PDF szövegkiemelő funkcióit a címsorok alapján történő azonosításhoz és könyvjelzők létrehozásához.
-3. **Milyen előnyei vannak a gyermekkönyvjelzők használatának?**
-   - Strukturált navigációs rendszert biztosítanak, amely a kapcsolódó tartalmak csoportosításával javítja a felhasználói élményt.
-4. **Lehet képeket vagy ikonokat hozzáadni a könyvjelzőkhöz az Aspose.PDF for .NET fájlban?**
-   - Bár a könyvjelző szövegébe való közvetlen képbeillesztés nem támogatott, vizuális jelzések megvalósíthatók stílusok és dokumentumtervezés révén.
-5. **Hogyan kezelhetem a frissítéseket nagy PDF-ekben a meglévő könyvjelzők elvesztése nélkül?**
-   - Töltse be a dokumentumot, alkalmazza a módosításokat, majd mentse újra a könyvjelzők megőrzése érdekében, kivéve, ha azokat kifejezetten módosították.
+
+**Hogyan biztosíthatom, hogy a könyvjelzők minden eszközön láthatóak legyenek?**  
+A kompatibilitás biztosítása érdekében tesztelje a különböző PDF-olvasók között, mivel egyesek eltérően kezelhetik a könyvjelzőket.
+
+**Programozottan generálhatok könyvjelzőket a dokumentumok címsoraiból?**  
+Igen, használd az Aspose.PDF szövegkiemelő funkcióit a címsorok alapján történő azonosításhoz és könyvjelzők létrehozásához.
+
+**Milyen előnyei vannak a gyermekkönyvjelzők használatának?**  
+Strukturált navigációs rendszert biztosítanak, amely a kapcsolódó tartalmak csoportosításával javítja a felhasználói élményt.
+
+**Lehet képeket vagy ikonokat hozzáadni a könyvjelzőkhöz az Aspose.PDF for .NET fájlban?**  
+Bár a könyvjelző szövegébe való közvetlen képbeillesztés nem támogatott, vizuális jelzések megvalósíthatók stílusok és dokumentumtervezés révén.
+
+**Hogyan kezelhetem a frissítéseket nagy PDF-ekben a meglévő könyvjelzők elvesztése nélkül?**  
+Töltse be a dokumentumot, alkalmazza a módosításokat, majd mentse újra a könyvjelzők megőrzése érdekében, kivéve, ha azokat kifejezetten módosították.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

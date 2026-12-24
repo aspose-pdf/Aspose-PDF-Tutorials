@@ -128,20 +128,20 @@ Prêt à exploiter tout le potentiel de votre gestion PDF ? Implémentez cette 
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque complète permettant de créer, de modifier et de gérer des fichiers PDF dans les applications .NET.
+**À quoi sert Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque complète permettant de créer, de modifier et de gérer des fichiers PDF dans les applications .NET.
 
-2. **Puis-je décrypter n'importe quel fichier PDF en utilisant Aspose.PDF ?**
-   - Oui, à condition que vous ayez le bon mot de passe propriétaire ou utilisateur.
+**Puis-je décrypter n'importe quel fichier PDF en utilisant Aspose.PDF ?**  
+Oui, à condition que vous ayez le bon mot de passe propriétaire ou utilisateur.
 
-3. **Quelles sont les utilisations alternatives d’Aspose.PDF en dehors du décryptage ?**
-   - Vous pouvez l'utiliser pour ajouter des filigranes, convertir vers d'autres formats, et bien plus encore.
+**Quelles sont les utilisations alternatives d’Aspose.PDF en dehors du décryptage ?**  
+Vous pouvez l'utiliser pour ajouter des filigranes, convertir vers d'autres formats, et bien plus encore.
 
-4. **Comment gérer les erreurs lors du décryptage ?**
-   - Assurez-vous que vos mots de passe sont corrects et vérifiez les problèmes d’intégrité des fichiers.
+**Comment gérer les erreurs lors du décryptage ?**  
+Assurez-vous que vos mots de passe sont corrects et vérifiez les problèmes d’intégrité des fichiers.
 
-5. **Existe-t-il une limite à la taille des fichiers PDF que je peux décrypter ?**
-   - Aspose.PDF prend en charge les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système disponibles.
+**Existe-t-il une limite à la taille des fichiers PDF que je peux décrypter ?**  
+Aspose.PDF prend en charge les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système disponibles.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

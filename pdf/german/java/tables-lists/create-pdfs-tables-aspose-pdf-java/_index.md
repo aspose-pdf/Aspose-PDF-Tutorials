@@ -163,20 +163,20 @@ In dieser Anleitung haben wir gezeigt, wie Sie mit Aspose.PDF für Java PDFs mit
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF für Java?**
-   - Fügen Sie die Maven- oder Gradle-Abhängigkeit wie oben gezeigt hinzu und laden Sie dann eine Testlizenz von deren Website herunter.
+**Wie installiere ich Aspose.PDF für Java?**  
+Fügen Sie die Maven- oder Gradle-Abhängigkeit wie oben gezeigt hinzu und laden Sie dann eine Testlizenz von deren Website herunter.
 
-2. **Kann ich PDFs erstellen, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können die kostenlose Testversion verwenden, um Funktionen und Einschränkungen zu testen.
+**Kann ich PDFs erstellen, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können die kostenlose Testversion verwenden, um Funktionen und Einschränkungen zu testen.
 
-3. **Welche häufigen Fehler treten bei der Verwendung von Aspose.PDF auf?**
-   - Stellen Sie sicher, dass Ihre Bibliotheksversion mit der in den Abhängigkeiten angegebenen Version übereinstimmt. Überprüfen Sie außerdem, ob Ausnahmen im Zusammenhang mit Dateipfaden oder Lizenzproblemen vorliegen.
+**Welche häufigen Fehler treten bei der Verwendung von Aspose.PDF auf?**  
+Stellen Sie sicher, dass Ihre Bibliotheksversion mit der in den Abhängigkeiten angegebenen Version übereinstimmt. Überprüfen Sie außerdem, ob Ausnahmen im Zusammenhang mit Dateipfaden oder Lizenzproblemen vorliegen.
 
-4. **Wie gehe ich mit großen Datensätzen in Tabellen um?**
-   - Erwägen Sie, die Daten auf mehrere Seiten aufzuteilen oder die Tabellenstrukturen für eine bessere Leistung zu optimieren.
+**Wie gehe ich mit großen Datensätzen in Tabellen um?**  
+Erwägen Sie, die Daten auf mehrere Seiten aufzuteilen oder die Tabellenstrukturen für eine bessere Leistung zu optimieren.
 
-5. **Ist es möglich, mehrere mit Aspose.PDF erstellte PDFs zusammenzuführen?**
-   - Ja, Aspose.PDF bietet Methoden zum Zusammenführen mehrerer Dokumente zu einem.
+**Ist es möglich, mehrere mit Aspose.PDF erstellte PDFs zusammenzuführen?**  
+Ja, Aspose.PDF bietet Methoden zum Zusammenführen mehrerer Dokumente zu einem.
 
 ## Ressourcen
 

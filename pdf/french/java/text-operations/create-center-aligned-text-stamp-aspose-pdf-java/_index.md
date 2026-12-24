@@ -161,20 +161,20 @@ Prêt à améliorer vos PDF ? Commencez à mettre en œuvre ces techniques dès
 
 ## Section FAQ
 
-1. **Quels sont les avantages de l’utilisation d’un tampon de texte centré dans les documents ?**
-   - Il apporte clarté et professionnalisme en garantissant que les informations importantes sont affichées de manière visible.
+**Quels sont les avantages de l’utilisation d’un tampon de texte centré dans les documents ?**  
+Il apporte clarté et professionnalisme en garantissant que les informations importantes sont affichées de manière visible.
 
-2. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour évaluer les fonctionnalités.
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit pour évaluer les fonctionnalités.
 
-3. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Traitez-les par lots et surveillez de près l’utilisation des ressources.
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Traitez-les par lots et surveillez de près l’utilisation des ressources.
 
-4. **Où puis-je trouver des tutoriels plus avancés sur Aspose.PDF ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/pdf/java/) pour des guides complets.
+**Où puis-je trouver des tutoriels plus avancés sur Aspose.PDF ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/pdf/java/) pour des guides complets.
 
-5. **Que dois-je faire si l’alignement du texte n’est pas correct ?**
-   - Vérifiez vos paramètres d'alignement et assurez-vous qu'ils sont appliqués correctement dans le `TextStamp` objet.
+**Que dois-je faire si l’alignement du texte n’est pas correct ?**  
+Vérifiez vos paramètres d'alignement et assurez-vous qu'ils sont appliqués correctement dans le `TextStamp` objet.
 
 ## Ressources
 

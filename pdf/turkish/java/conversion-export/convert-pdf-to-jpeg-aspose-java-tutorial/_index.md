@@ -159,20 +159,21 @@ Bu rehberi izleyerek **Aspose.PDF for Java** kullanarak PDF sayfalarını JPEG g
 **Sonraki adımlar:** PDF birleştirme, filigran ekleme veya metin çıkarma gibi ek Aspose.PDF özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **'file not found' hatası alırsam ne yapmalıyım?**  
-   `dataDir` ve `outputDir` değişkenlerinin proje köküne göre doğru konumları işaret ettiğinden emin olun.
 
-2. **Yalnızca belirli sayfaları dönüştürebilir miyim?**  
-   Evet – dönüşüm döngüsünü sayfa indeksini kontrol edecek ve ihtiyacınız olmayan sayfaları atlayacak şekilde değiştirin.
+**'file not found' hatası alırsam ne yapmalıyım?**  
+`dataDir` ve `outputDir` değişkenlerinin proje köküne göre doğru konumları işaret ettiğinden emin olun.
 
-3. **Aspose.PDF Java ücretsiz mi?**  
-   Sınırlı sayfa dönüşümüyle **ücretsiz deneme** sunar; tam lisans tüm kısıtlamaları kaldırır.
+**Yalnızca belirli sayfaları dönüştürebilir miyim?**  
+Evet – dönüşüm döngüsünü sayfa indeksini kontrol edecek ve ihtiyacınız olmayan sayfaları atlayacak şekilde değiştirin.
 
-4. **Büyük dosyalar için performansı nasıl optimize ederim?**  
-   Belgeleri partiler halinde işleyin, yığın boyutunu artırın ve yukarıda açıklanan asenkron dönüşümü değerlendirin.
+**Aspose.PDF Java ücretsiz mi?**  
+Sınırlı sayfa dönüşümüyle **ücretsiz deneme** sunar; tam lisans tüm kısıtlamaları kaldırır.
 
-5. **Aspose.PDF hakkında daha fazla kaynağa nereden ulaşabilirim?**  
-   Kaynaklar bölümünde yer alan resmi dokümantasyon ve topluluk forumlarını ziyaret edin.
+**Büyük dosyalar için performansı nasıl optimize ederim?**  
+Belgeleri partiler halinde işleyin, yığın boyutunu artırın ve yukarıda açıklanan asenkron dönüşümü değerlendirin.
+
+**Aspose.PDF hakkında daha fazla kaynağa nereden ulaşabilirim?**  
+Kaynaklar bölümünde yer alan resmi dokümantasyon ve topluluk forumlarını ziyaret edin.
 
 ## Kaynaklar
 - **Dokümantasyon:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

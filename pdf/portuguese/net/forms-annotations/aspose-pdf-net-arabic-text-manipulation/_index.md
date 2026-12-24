@@ -148,20 +148,21 @@ Seguindo este tutorial, você aprendeu a carregar, modificar e salvar formulári
 Pronto para colocar essas habilidades em prática? Implemente esta solução hoje mesmo e experimente o poder da manipulação automatizada de PDFs!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca robusta para criar, editar e converter arquivos PDF em aplicativos .NET.
 
-2. **Como lidar com caracteres especiais, como texto em árabe, em PDFs?**
-   - Certifique-se de que seu aplicativo usa Unicode para oferecer suporte a uma ampla variedade de scripts, incluindo o árabe.
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca robusta para criar, editar e converter arquivos PDF em aplicativos .NET.
 
-3. **O Aspose.PDF pode modificar imagens dentro de um documento PDF?**
-   - Sim, ele oferece métodos para manipulação de imagens junto com campos de formulário.
+**Como lidar com caracteres especiais, como texto em árabe, em PDFs?**  
+Certifique-se de que seu aplicativo usa Unicode para oferecer suporte a uma ampla variedade de scripts, incluindo o árabe.
 
-4. **É possível mesclar vários PDFs usando o Aspose.PDF?**
-   - Com certeza, o Aspose.PDF fornece ferramentas eficientes para mesclar documentos perfeitamente.
+**O Aspose.PDF pode modificar imagens dentro de um documento PDF?**  
+Sim, ele oferece métodos para manipulação de imagens junto com campos de formulário.
 
-5. **Quais plataformas o Aspose.PDF suporta?**
-   - Ele suporta aplicativos .NET Framework e .NET Core em ambientes Windows, Linux e macOS.
+**É possível mesclar vários PDFs usando o Aspose.PDF?**  
+Com certeza, o Aspose.PDF fornece ferramentas eficientes para mesclar documentos perfeitamente.
+
+**Quais plataformas o Aspose.PDF suporta?**  
+Ele suporta aplicativos .NET Framework e .NET Core em ambientes Windows, Linux e macOS.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -199,20 +199,20 @@ hebt nu geleerd hoe u gestileerde tabellen in getagde PDF's kunt maken met Aspos
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Het is een uitgebreide bibliotheek waarmee u PDF-documenten op verschillende manieren kunt bewerken, waaronder het maken, bewerken en converteren ervan.
+**Wat is Aspose.PDF voor .NET?**  
+Het is een uitgebreide bibliotheek waarmee u PDF-documenten op verschillende manieren kunt bewerken, waaronder het maken, bewerken en converteren ervan.
 
-2. **Hoe zorg ik ervoor dat mijn tafels toegankelijk zijn?**
-   - Gebruik alternatieve tekst voor tabelkoppen en cellen en behoud een logische structuur in uw document.
+**Hoe zorg ik ervoor dat mijn tafels toegankelijk zijn?**  
+Gebruik alternatieve tekst voor tabelkoppen en cellen en behoud een logische structuur in uw document.
 
-3. **Kan Aspose.PDF grote documenten efficiënt verwerken?**
-   - Ja, met de juiste geheugenbeheertechnieken in .NET kunt u grote documenten effectief beheren.
+**Kan Aspose.PDF grote documenten efficiënt verwerken?**  
+Ja, met de juiste geheugenbeheertechnieken in .NET kunt u grote documenten effectief beheren.
 
-4. **Wat is PDF/UA-compatibel?**
-   - Hiermee wordt voldaan aan de PDF Universal Accessibility-normen, waardoor documenten voor alle gebruikers toegankelijk zijn.
+**Wat is PDF/UA-compatibel?**  
+Hiermee wordt voldaan aan de PDF Universal Accessibility-normen, waardoor documenten voor alle gebruikers toegankelijk zijn.
 
-5. **Zijn er beperkingen bij het gratis gebruik van Aspose.PDF?**
-   - In vergelijking met de versie met licentie gelden er voor de gratis proefversie mogelijk beperkingen wat betreft de documentgrootte en functies.
+**Zijn er beperkingen bij het gratis gebruik van Aspose.PDF?**  
+In vergelijking met de versie met licentie gelden er voor de gratis proefversie mogelijk beperkingen wat betreft de documentgrootte en functies.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://docs.aspose.com/pdf/net/)

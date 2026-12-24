@@ -157,20 +157,21 @@ Bây giờ bạn đã biết cách tạo tệp PDF được gắn thẻ bằng c
 Sẵn sàng để tìm hiểu sâu hơn? Hãy xem các nguồn tài nguyên của chúng tôi bên dưới!
 
 ## Phần Câu hỏi thường gặp
-1. **PDF có gắn thẻ là gì?**
-   Tệp PDF được gắn thẻ sử dụng cấu trúc thẻ hợp lý để dễ truy cập và điều hướng hơn.
-   
-2. **Làm sao để đảm bảo tài liệu của tôi có thể truy cập được?**
-   Sử dụng thẻ hiệu quả, thiết lập thuộc tính ngôn ngữ và bao gồm văn bản thay thế cho hình ảnh.
 
-3. **Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**
-   Có, với các kỹ thuật quản lý bộ nhớ và tối ưu hóa tài nguyên phù hợp.
+**PDF có gắn thẻ là gì?**  
+Tệp PDF được gắn thẻ sử dụng cấu trúc thẻ hợp lý để dễ truy cập và điều hướng hơn.
 
-4. **Phiên bản Java nào tương thích với Aspose.PDF?**
-   Khuyến khích sử dụng JDK 8 trở lên.
+**Làm sao để đảm bảo tài liệu của tôi có thể truy cập được?**  
+Sử dụng thẻ hiệu quả, thiết lập thuộc tính ngôn ngữ và bao gồm văn bản thay thế cho hình ảnh.
 
-5. **Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**
-   Ghé thăm [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/).
+**Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý bộ nhớ và tối ưu hóa tài nguyên phù hợp.
+
+**Phiên bản Java nào tương thích với Aspose.PDF?**  
+Khuyến khích sử dụng JDK 8 trở lên.
+
+**Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**  
+Ghé thăm [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/).
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose PDF cho Tài liệu Java](https://reference.aspose.com/pdf/java/)

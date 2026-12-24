@@ -140,20 +140,20 @@ In dieser Anleitung erfahren Sie, wie Sie PDF-Dokumente mit Aspose.PDF für .NET
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen Benutzer- und Eigentümerkennwörtern?**
-   - Das Benutzerkennwort beschränkt den Zugriff auf das Dokument, während das Eigentümerkennwort Berechtigungen wie Bearbeiten oder Drucken steuert.
+**Was ist der Unterschied zwischen Benutzer- und Eigentümerkennwörtern?**  
+Das Benutzerkennwort beschränkt den Zugriff auf das Dokument, während das Eigentümerkennwort Berechtigungen wie Bearbeiten oder Drucken steuert.
 
-2. **Kann ich PDFs mit anderen Algorithmen als RC4x128 verschlüsseln?**
-   - Ja, Aspose.PDF unterstützt mehrere Verschlüsselungsalgorithmen, einschließlich AESx256.
+**Kann ich PDFs mit anderen Algorithmen als RC4x128 verschlüsseln?**  
+Ja, Aspose.PDF unterstützt mehrere Verschlüsselungsalgorithmen, einschließlich AESx256.
 
-3. **Wie verwalte ich die Lizenzierung für Aspose.PDF in einer großen Organisation?**
-   - Kaufen Sie Massenlizenzen und verteilen Sie diese nach Bedarf an Ihre Entwicklungsteams.
+**Wie verwalte ich die Lizenzierung für Aspose.PDF in einer großen Organisation?**  
+Kaufen Sie Massenlizenzen und verteilen Sie diese nach Bedarf an Ihre Entwicklungsteams.
 
-4. **Ist es möglich, nur bestimmte Seiten einer PDF-Datei zu verschlüsseln?**
-   - Aspose.PDF unterstützt derzeit die Verschlüsselung ganzer Dokumente. Sie können Dokumente jedoch bei Bedarf vor der Verschlüsselung in separate Dateien aufteilen.
+**Ist es möglich, nur bestimmte Seiten einer PDF-Datei zu verschlüsseln?**  
+Aspose.PDF unterstützt derzeit die Verschlüsselung ganzer Dokumente. Sie können Dokumente jedoch bei Bedarf vor der Verschlüsselung in separate Dateien aufteilen.
 
-5. **Was soll ich tun, wenn die Entschlüsselung des Dokuments mit dem richtigen Besitzerkennwort fehlschlägt?**
-   - Stellen Sie sicher, dass Ihr Passwort keine Tippfehler enthält, und prüfen Sie die PDF-Datei auf mögliche Beschädigungen.
+**Was soll ich tun, wenn die Entschlüsselung des Dokuments mit dem richtigen Besitzerkennwort fehlschlägt?**  
+Stellen Sie sicher, dass Ihr Passwort keine Tippfehler enthält, und prüfen Sie die PDF-Datei auf mögliche Beschädigungen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

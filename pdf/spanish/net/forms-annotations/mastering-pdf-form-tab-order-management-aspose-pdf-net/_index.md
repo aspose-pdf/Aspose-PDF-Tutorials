@@ -178,14 +178,15 @@ En este tutorial, exploramos cómo gestionar eficazmente el orden de tabulación
 ¿Listo para llevar tus habilidades de gestión de PDF al siguiente nivel? ¡Prueba esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un orden de tabulación en formularios PDF?**
-   El orden de tabulación se refiere a la secuencia en la que se accede a los campos de formulario cuando los usuarios navegan a través de ellos utilizando la tecla Tab.
 
-2. **¿Puedo utilizar Aspose.PDF para .NET con otros lenguajes de programación?**
-   Aspose.PDF ofrece una funcionalidad similar en diferentes plataformas, pero este tutorial aborda específicamente los entornos C# y .NET.
+**¿Qué es un orden de tabulación en formularios PDF?**  
+El orden de tabulación se refiere a la secuencia en la que se accede a los campos de formulario cuando los usuarios navegan a través de ellos utilizando la tecla Tab.
 
-3. **¿Cómo puedo solucionar problemas con la configuración del orden de tabulación que no se guarda?**
-   Asegúrese de guardar el documento después de configurar las tabulaciones. Compruebe si hay errores durante el proceso de guardado o confirme que tiene permisos de escritura en el directorio de salida.
+**¿Puedo utilizar Aspose.PDF para .NET con otros lenguajes de programación?**  
+Aspose.PDF ofrece una funcionalidad similar en diferentes plataformas, pero este tutorial aborda específicamente los entornos C# y .NET.
 
-4. **¿Aspose.PDF es de uso gratuito?**
-   Si bien hay una versión de prueba gratuita disponible, para obtener la funcionalidad completa es necesario comprar una licencia u obtener una temporal de [El sitio de Aspose](https://purchase.aspose.com/).
+**¿Cómo puedo solucionar problemas con la configuración del orden de tabulación que no se guarda?**  
+Asegúrese de guardar el documento después de configurar las tabulaciones. Compruebe si hay errores durante el proceso de guardado o confirme que tiene permisos de escritura en el directorio de salida.
+
+**¿Aspose.PDF es de uso gratuito?**  
+Si bien hay una versión de prueba gratuita disponible, para obtener la funcionalidad completa es necesario comprar una licencia u obtener una temporal de [El sitio de Aspose](https://purchase.aspose.com/).

@@ -178,20 +178,20 @@ Bạn đã học cách tạo PDF với các thành phần trong suốt bằng As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.PDF cho Java mà không cần mua giấy phép không?**
-   - Có, bạn có thể dùng thử phiên bản dùng thử miễn phí với chức năng hạn chế.
+**Tôi có thể sử dụng Aspose.PDF cho Java mà không cần mua giấy phép không?**  
+Có, bạn có thể dùng thử phiên bản dùng thử miễn phí với chức năng hạn chế.
 
-2. **Làm thế nào để xử lý các tệp PDF lớn trong Java bằng Aspose.PDF?**
-   - Tối ưu hóa việc sử dụng tài nguyên và quản lý bộ nhớ hiệu quả để xử lý các tài liệu lớn hơn.
+**Làm thế nào để xử lý các tệp PDF lớn trong Java bằng Aspose.PDF?**  
+Tối ưu hóa việc sử dụng tài nguyên và quản lý bộ nhớ hiệu quả để xử lý các tài liệu lớn hơn.
 
-3. **Một số vấn đề thường gặp khi thiết lập Aspose.PDF là gì?**
-   - Đảm bảo tất cả các phụ thuộc được thêm chính xác và môi trường được cấu hình đúng cách.
+**Một số vấn đề thường gặp khi thiết lập Aspose.PDF là gì?**  
+Đảm bảo tất cả các phụ thuộc được thêm chính xác và môi trường được cấu hình đúng cách.
 
-4. **Tôi có thể thêm độ trong suốt vào hình ảnh không?**
-   - Trong khi hướng dẫn này tập trung vào hình dạng và văn bản, bạn có thể áp dụng các khái niệm tương tự cho hình ảnh bằng cách sử dụng `ImageStamp`.
+**Tôi có thể thêm độ trong suốt vào hình ảnh không?**  
+Trong khi hướng dẫn này tập trung vào hình dạng và văn bản, bạn có thể áp dụng các khái niệm tương tự cho hình ảnh bằng cách sử dụng `ImageStamp`.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/).

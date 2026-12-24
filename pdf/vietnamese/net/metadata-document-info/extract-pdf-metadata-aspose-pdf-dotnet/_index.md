@@ -128,16 +128,21 @@ Trong hướng dẫn này, bạn đã học cách trích xuất thông tin có g
 Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện toàn diện để thao tác các tệp PDF trong các ứng dụng .NET, cho phép tạo, sửa đổi và trích xuất thông tin từ các tệp PDF.
-2. **Làm thế nào để xử lý các tệp PDF được mã hóa bằng Aspose.PDF?**
-   - Cung cấp mật khẩu bằng cách sử dụng `PdfFileInfo` nhà xây dựng hoặc mở tài liệu với `Document` phương thức lớp hỗ trợ tham số mật khẩu.
-3. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Bắt đầu với bản dùng thử miễn phí cung cấp quyền truy cập đầy đủ vào các tính năng, nhưng sẽ xuất hiện hình mờ đánh giá trên các tệp đầu ra.
-4. **Có thể trích xuất loại siêu dữ liệu PDF nào?**
-   - Dễ dàng lấy siêu dữ liệu như chủ đề, tiêu đề, từ khóa, người tạo, ngày tạo và ngày sửa đổi.
-5. **Làm thế nào để đảm bảo hiệu suất tối ưu khi xử lý các tệp PDF lớn?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả như loại bỏ các đối tượng kịp thời và cân nhắc xử lý tài liệu song song khi có thể.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện toàn diện để thao tác các tệp PDF trong các ứng dụng .NET, cho phép tạo, sửa đổi và trích xuất thông tin từ các tệp PDF.
+
+**Làm thế nào để xử lý các tệp PDF được mã hóa bằng Aspose.PDF?**  
+Cung cấp mật khẩu bằng cách sử dụng `PdfFileInfo` nhà xây dựng hoặc mở tài liệu với `Document` phương thức lớp hỗ trợ tham số mật khẩu.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Bắt đầu với bản dùng thử miễn phí cung cấp quyền truy cập đầy đủ vào các tính năng, nhưng sẽ xuất hiện hình mờ đánh giá trên các tệp đầu ra.
+
+**Có thể trích xuất loại siêu dữ liệu PDF nào?**  
+Dễ dàng lấy siêu dữ liệu như chủ đề, tiêu đề, từ khóa, người tạo, ngày tạo và ngày sửa đổi.
+
+**Làm thế nào để đảm bảo hiệu suất tối ưu khi xử lý các tệp PDF lớn?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả như loại bỏ các đối tượng kịp thời và cân nhắc xử lý tài liệu song song khi có thể.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

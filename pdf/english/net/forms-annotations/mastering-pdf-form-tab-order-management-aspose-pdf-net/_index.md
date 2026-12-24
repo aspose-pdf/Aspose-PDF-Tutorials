@@ -183,14 +183,15 @@ In this tutorial, we've explored how to effectively manage the tab order of form
 Ready to take your PDF management skills to the next level? Try implementing this solution in your projects today!
 
 ## FAQ Section
-1. **What is a tab order in PDF forms?**
-   Tab order refers to the sequence in which form fields are accessed when users navigate through them using the Tab key.
 
-2. **Can I use Aspose.PDF for .NET with other programming languages?**
-   Aspose.PDF provides similar functionality across different platforms, but this tutorial specifically addresses C# and .NET environments.
+**What is a tab order in PDF forms?**  
+Tab order refers to the sequence in which form fields are accessed when users navigate through them using the Tab key.
 
-3. **How do I troubleshoot issues with tab order settings not saving?**
-   Ensure that the document is saved after setting tab orders. Check for any errors during the save operation or confirm that you have write permissions to the output directory.
+**Can I use Aspose.PDF for .NET with other programming languages?**  
+Aspose.PDF provides similar functionality across different platforms, but this tutorial specifically addresses C# and .NET environments.
 
-4. **Is Aspose.PDF free to use?**
-   While a free trial version is available, full functionality requires purchasing a license or obtaining a temporary one from [Aspose's site](https://purchase.aspose.com/).
+**How do I troubleshoot issues with tab order settings not saving?**  
+Ensure that the document is saved after setting tab orders. Check for any errors during the save operation or confirm that you have write permissions to the output directory.
+
+**Is Aspose.PDF free to use?**  
+While a free trial version is available, full functionality requires purchasing a license or obtaining a temporary one from [Aspose's site](https://purchase.aspose.com/).

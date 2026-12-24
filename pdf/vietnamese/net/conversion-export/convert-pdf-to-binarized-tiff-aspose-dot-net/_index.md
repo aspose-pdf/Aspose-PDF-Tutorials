@@ -175,20 +175,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Thuật toán Bradley là gì?**
-   - Thuật toán Bradley là phương pháp ngưỡng được sử dụng trong xử lý hình ảnh để chuyển đổi hình ảnh thang độ xám thành dạng nhị phân, tăng cường độ tương phản bằng cách biến các điểm ảnh thành màu đen hoặc trắng dựa trên ngưỡng đã tính toán.
+**Thuật toán Bradley là gì?**  
+Thuật toán Bradley là phương pháp ngưỡng được sử dụng trong xử lý hình ảnh để chuyển đổi hình ảnh thang độ xám thành dạng nhị phân, tăng cường độ tương phản bằng cách biến các điểm ảnh thành màu đen hoặc trắng dựa trên ngưỡng đã tính toán.
 
-2. **Tôi có thể xử lý nhiều trang PDF cùng lúc không?**
-   - Có, bạn có thể điều chỉnh `TiffDevice.Process` phương pháp xử lý nhiều trang bằng cách chỉ định phạm vi trang hoặc lặp lại trên tất cả các trang tài liệu.
+**Tôi có thể xử lý nhiều trang PDF cùng lúc không?**  
+Có, bạn có thể điều chỉnh `TiffDevice.Process` phương pháp xử lý nhiều trang bằng cách chỉ định phạm vi trang hoặc lặp lại trên tất cả các trang tài liệu.
 
-3. **Một số loại nén thay thế cho ảnh TIFF là gì?**
-   - Bên cạnh LZW, các tùy chọn phổ biến khác bao gồm JPEG và ZIP, mỗi tùy chọn cung cấp sự cân bằng khác nhau giữa kích thước tệp và chất lượng hình ảnh.
+**Một số loại nén thay thế cho ảnh TIFF là gì?**  
+Bên cạnh LZW, các tùy chọn phổ biến khác bao gồm JPEG và ZIP, mỗi tùy chọn cung cấp sự cân bằng khác nhau giữa kích thước tệp và chất lượng hình ảnh.
 
-4. **Làm thế nào để khắc phục sự cố khi cài đặt Aspose.PDF?**
-   - Đảm bảo môi trường .NET của bạn được thiết lập đúng và bạn đã cài đặt phiên bản Aspose.PDF mới nhất. Kiểm tra xem có bất kỳ vấn đề tương thích hoặc thiếu phụ thuộc nào không.
+**Làm thế nào để khắc phục sự cố khi cài đặt Aspose.PDF?**  
+Đảm bảo môi trường .NET của bạn được thiết lập đúng và bạn đã cài đặt phiên bản Aspose.PDF mới nhất. Kiểm tra xem có bất kỳ vấn đề tương thích hoặc thiếu phụ thuộc nào không.
 
-5. **Một số trường hợp sử dụng phổ biến của hình ảnh nhị phân là gì?**
-   - Hình ảnh nhị phân được sử dụng trong OCR, phân tích hình ảnh, xử lý trước bằng máy học và lưu trữ kỹ thuật số do tính đơn giản và kích thước dữ liệu nhỏ.
+**Một số trường hợp sử dụng phổ biến của hình ảnh nhị phân là gì?**  
+Hình ảnh nhị phân được sử dụng trong OCR, phân tích hình ảnh, xử lý trước bằng máy học và lưu trữ kỹ thuật số do tính đơn giản và kích thước dữ liệu nhỏ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

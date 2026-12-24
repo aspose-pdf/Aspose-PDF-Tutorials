@@ -169,20 +169,20 @@ Készen állsz arra, hogy PDF-kezelési készségeidet a következő szintre eme
 
 ## GYIK szekció
 
-1. **Mi a betűtípus-helyettesítés?**
-   - A betűtípus-helyettesítés egy nem elérhető betűtípust egy megadott alternatívával helyettesít, megőrizve a dokumentum megjelenését.
+**Mi a betűtípus-helyettesítés?**  
+A betűtípus-helyettesítés egy nem elérhető betűtípust egy megadott alternatívával helyettesít, megőrizve a dokumentum megjelenését.
 
-2. **Hogyan konvertálhatok PDF-et az Aspose.PDF .NET használatával?**
-   - Használd a `Convert` módszer a dokumentum PDF/A-1b-hez hasonló formátumokba konvertálására.
+**Hogyan konvertálhatok PDF-et az Aspose.PDF .NET használatával?**  
+Használd a `Convert` módszer a dokumentum PDF/A-1b-hez hasonló formátumokba konvertálására.
 
-3. **Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**
-   - Igen, megfelelő erőforrás-gazdálkodási és hibakezelési stratégiákkal.
+**Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**  
+Igen, megfelelő erőforrás-gazdálkodási és hibakezelési stratégiákkal.
 
-4. **Mi az az Aspose.PDF .NET ideiglenes licence?**
-   - Az ideiglenes licenc kiterjesztett hozzáférést biztosít az ingyenes próbaidőszakon túl, ami hasznos a fejlesztési fázisokban.
+**Mi az az Aspose.PDF .NET ideiglenes licence?**  
+Az ideiglenes licenc kiterjesztett hozzáférést biztosít az ingyenes próbaidőszakon túl, ami hasznos a fejlesztési fázisokban.
 
-5. **Hol találok további forrásokat az Aspose.PDF használatával kapcsolatban?**
-   - Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/pdf/net/) és keress támogatást a fórumaikon.
+**Hol találok további forrásokat az Aspose.PDF használatával kapcsolatban?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/pdf/net/) és keress támogatást a fórumaikon.
 
 ## Erőforrás
 

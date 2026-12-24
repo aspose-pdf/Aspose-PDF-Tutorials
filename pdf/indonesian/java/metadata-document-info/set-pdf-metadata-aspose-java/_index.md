@@ -127,20 +127,21 @@ Dengan menetapkan metadata PDF menggunakan Aspose.PDF untuk Java, Anda telah mem
 Selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur canggih Aspose.PDF atau mengintegrasikan fungsionalitas ini ke dalam sistem yang lebih besar. Cobalah menerapkan solusi ini dalam proyek Anda dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Apa itu metadata dalam PDF?**
-   - Metadata mencakup informasi seperti penulis, judul, kata kunci, dan detail pembuat dalam berkas PDF.
 
-2. **Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**
-   - Ya, Anda dapat mencoba uji coba gratis tetapi akan ada batasan penggunaan.
+**Apa itu metadata dalam PDF?**  
+Metadata mencakup informasi seperti penulis, judul, kata kunci, dan detail pembuat dalam berkas PDF.
 
-3. **Bagaimana cara memperbarui metadata berkas PDF yang ada?**
-   - Menggunakan `PdfFileInfo` untuk membuka dokumen dan menetapkan nilai baru untuk bidang metadata sebelum menyimpan.
+**Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**  
+Ya, Anda dapat mencoba uji coba gratis tetapi akan ada batasan penggunaan.
 
-4. **Apa yang harus saya lakukan jika perubahan saya tidak muncul pada hasil PDF?**
-   - Verifikasi bahwa jalur keluaran Anda benar dan pastikan Anda menggunakan Aspose.PDF versi terbaru.
+**Bagaimana cara memperbarui metadata berkas PDF yang ada?**  
+Menggunakan `PdfFileInfo` untuk membuka dokumen dan menetapkan nilai baru untuk bidang metadata sebelum menyimpan.
 
-5. **Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa file?**
-   - Ya, Anda dapat mengulangi kumpulan file PDF dan menerapkan metode ini secara terprogram.
+**Apa yang harus saya lakukan jika perubahan saya tidak muncul pada hasil PDF?**  
+Verifikasi bahwa jalur keluaran Anda benar dan pastikan Anda menggunakan Aspose.PDF versi terbaru.
+
+**Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa file?**  
+Ya, Anda dapat mengulangi kumpulan file PDF dan menerapkan metode ini secara terprogram.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -142,20 +142,20 @@ editor.Save(dataDir + "IdentifyFormFields_out.pdf");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF for .NET？**
-   - 它是一個庫，使開發人員能夠在 .NET 應用程式中建立和操作 PDF 文件。
+**什麼是 Aspose.PDF for .NET？**  
+它是一個庫，使開發人員能夠在 .NET 應用程式中建立和操作 PDF 文件。
 
-2. **如何安裝 Aspose.PDF for .NET？**
-   - 使用 NuGet 套件管理器或 CLI 命令，如上所示。
+**如何安裝 Aspose.PDF for .NET？**  
+使用 NuGet 套件管理器或 CLI 命令，如上所示。
 
-3. **我可以修改現有的 PDF 而不改變其結構嗎？**
-   - 是的，Aspose.PDF 允許您新增和操作字段，同時保持原始佈局。
+**我可以修改現有的 PDF 而不改變其結構嗎？**  
+是的，Aspose.PDF 允許您新增和操作字段，同時保持原始佈局。
 
-4. **我可以向 PDF 表單新增哪些類型的欄位？**
-   - 您可以新增各種欄位類型，包括文字方塊、複選框和單選按鈕。
+**我可以向 PDF 表單新增哪些類型的欄位？**  
+您可以新增各種欄位類型，包括文字方塊、複選框和單選按鈕。
 
-5. **Aspose.PDF 有免費試用版嗎？**
-   - 是的，您可以下載免費試用版來探索其功能。
+**Aspose.PDF 有免費試用版嗎？**  
+是的，您可以下載免費試用版來探索其功能。
 
 ## 資源
 - **文件**： [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)

@@ -125,16 +125,21 @@ Créer des brochures PDF avec Aspose.PDF .NET est un moyen puissant d'améliorer
 N'hésitez pas à essayer de mettre en œuvre ce que vous avez appris dans un projet ou à partager vos expériences avec nous !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF .NET ?**
-   - Une bibliothèque qui permet aux développeurs de créer et de manipuler des fichiers PDF dans des applications .NET.
-2. **Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**
-   - Oui, mais vous devrez acheter une licence pour une utilisation à long terme au-delà de la période d'essai.
-3. **Quels formats peuvent être convertis en livrets ?**
-   - Tout format de fichier PDF standard est éligible à la conversion de livret avec Aspose.PDF.
-4. **Comment gérer les fichiers PDF volumineux ?**
-   - Optimisez votre code en gérant efficacement la mémoire et envisagez de traiter les fichiers par lots.
-5. **Puis-je intégrer cette fonctionnalité dans une application Web ?**
-   - Oui, vous pouvez utiliser Aspose.PDF dans les applications .NET côté serveur pour générer dynamiquement des livrets.
+
+**Qu'est-ce qu'Aspose.PDF .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer et de manipuler des fichiers PDF dans des applications .NET.
+
+**Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**  
+Oui, mais vous devrez acheter une licence pour une utilisation à long terme au-delà de la période d'essai.
+
+**Quels formats peuvent être convertis en livrets ?**  
+Tout format de fichier PDF standard est éligible à la conversion de livret avec Aspose.PDF.
+
+**Comment gérer les fichiers PDF volumineux ?**  
+Optimisez votre code en gérant efficacement la mémoire et envisagez de traiter les fichiers par lots.
+
+**Puis-je intégrer cette fonctionnalité dans une application Web ?**  
+Oui, vous pouvez utiliser Aspose.PDF dans les applications .NET côté serveur pour générer dynamiquement des livrets.
 
 ## Ressources
 - **Documentation**: Pour des informations plus détaillées sur les fonctionnalités d'Aspose.PDF, visitez [Documentation Aspose](https://reference.aspose.com/pdf/net/).

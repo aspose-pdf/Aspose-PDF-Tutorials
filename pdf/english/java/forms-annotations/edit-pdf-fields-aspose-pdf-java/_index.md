@@ -132,16 +132,21 @@ When working with PDFs, especially large ones, consider these tips:
 You now have a solid foundation in using Aspose.PDF for Java to edit PDF fields. This powerful library simplifies complex tasks, making it an excellent choice for managing PDF documents programmatically. Explore further functionalities like document conversion or digital signature integration as you continue with Aspose.PDF for Java.
 
 ## FAQ Section
-1. **How do I handle multiple text box fields at once?**
-   - Loop through the `getFields()` list, casting each to `TextBoxField` as needed.
-2. **What if my PDF doesn’t have a field with the specified name?**
-   - Ensure that the field name matches exactly; otherwise, you'll receive a `null`. Implement error handling to manage such cases gracefully.
-3. **Can I use Aspose.PDF for Java in commercial applications?**
-   - Yes, after purchasing a license from Aspose. A temporary trial can be used during development.
-4. **How do I handle large PDF files efficiently?**
-   - Consider using streaming APIs provided by Aspose to process documents without loading them fully into memory.
-5. **Is there support for other types of form fields like checkboxes or radio buttons?**
-   - Yes, similar classes exist for different field types (`CheckBoxField`, `RadioButtonField`), allowing you to manipulate these as well.
+
+**How do I handle multiple text box fields at once?**  
+Loop through the `getFields()` list, casting each to `TextBoxField` as needed.
+
+**What if my PDF doesn’t have a field with the specified name?**  
+Ensure that the field name matches exactly; otherwise, you'll receive a `null`. Implement error handling to manage such cases gracefully.
+
+**Can I use Aspose.PDF for Java in commercial applications?**  
+Yes, after purchasing a license from Aspose. A temporary trial can be used during development.
+
+**How do I handle large PDF files efficiently?**  
+Consider using streaming APIs provided by Aspose to process documents without loading them fully into memory.
+
+**Is there support for other types of form fields like checkboxes or radio buttons?**  
+Yes, similar classes exist for different field types (`CheckBoxField`, `RadioButtonField`), allowing you to manipulate these as well.
 
 ## Resources
 For more detailed information and further assistance:

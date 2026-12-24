@@ -133,11 +133,15 @@ Pour garantir des performances optimales lorsque vous travaillez avec Aspose.PDF
 ## Conclusion
 Ce tutoriel propose un guide complet sur l'utilisation d'Aspose.PDF pour .NET afin d'enrichir vos PDF avec du contenu LaTeX. En suivant ces étapes, vous pourrez créer des documents sophistiqués répondant aux besoins de divers secteurs. L'étape suivante consiste à expérimenter davantage en explorant des fonctionnalités supplémentaires et en les intégrant à vos applications.
 ## Section FAQ
-1. **Quelles sont les conditions préalables à l’utilisation d’Aspose.PDF pour .NET ?**
-   - Un environnement de développement configuré avec .NET et une familiarité avec la programmation C# sont requis.
-2. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, vous pouvez l'essayer avec une licence temporaire pour évaluer ses fonctionnalités.
-3. **Comment gérer efficacement les documents PDF volumineux ?**
-   - Optimisez le contenu avant de l’intégrer et gérez soigneusement les ressources.
-4. **Quels types de contenu LaTeX peuvent être intégrés ?**
-   - Tout texte formaté LaTeX, y compris les expressions mathématiques et les notations scientifiques.
+
+**Quelles sont les conditions préalables à l’utilisation d’Aspose.PDF pour .NET ?**  
+Un environnement de développement configuré avec .NET et une familiarité avec la programmation C# sont requis.
+
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, vous pouvez l'essayer avec une licence temporaire pour évaluer ses fonctionnalités.
+
+**Comment gérer efficacement les documents PDF volumineux ?**  
+Optimisez le contenu avant de l’intégrer et gérez soigneusement les ressources.
+
+**Quels types de contenu LaTeX peuvent être intégrés ?**  
+Tout texte formaté LaTeX, y compris les expressions mathématiques et les notations scientifiques.

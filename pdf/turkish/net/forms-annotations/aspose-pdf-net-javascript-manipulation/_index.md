@@ -145,16 +145,21 @@ Bu kılavuz, PDF belgelerini yükleme ve kaydetmeden hem belge hem de sayfa düz
 **Sonraki Adımlar**PDF'lerinizi daha da özelleştirmek için farklı JavaScript eylemlerini deneyin veya Aspose.PDF tarafından sunulan ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'i kullanmaya nasıl başlarım?**
-   - NuGet'ten en son sürümü indirin, bir lisans ayarlayın ve projenizde başlatın.
-2. **JavaScript tüm sayfalara eklenebilir mi?**
-   - Evet, eylemleri tek tek atayabilir veya betikleri genel olarak uygulamak için sayfalar arasında dolaşabilirsiniz.
-3. **PDF'leri kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yolların doğru şekilde belirtildiğinden ve belgenin başka bir işlem tarafından kilitlenmediğinden emin olun.
-4. **Aspose.PDF ticari kullanım için ücretsiz mi?**
-   - Deneme sürümü mevcut ancak uzun süreli ticari kullanım için lisans gerekiyor.
-5. **Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
-   - Hafızayı verimli kullanan teknikleri kullanın ve gerekirse parçalara bölerek işlemeyi düşünün.
+
+**Aspose.PDF for .NET'i kullanmaya nasıl başlarım?**  
+NuGet'ten en son sürümü indirin, bir lisans ayarlayın ve projenizde başlatın.
+
+**JavaScript tüm sayfalara eklenebilir mi?**  
+Evet, eylemleri tek tek atayabilir veya betikleri genel olarak uygulamak için sayfalar arasında dolaşabilirsiniz.
+
+**PDF'leri kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Yolların doğru şekilde belirtildiğinden ve belgenin başka bir işlem tarafından kilitlenmediğinden emin olun.
+
+**Aspose.PDF ticari kullanım için ücretsiz mi?**  
+Deneme sürümü mevcut ancak uzun süreli ticari kullanım için lisans gerekiyor.
+
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
+Hafızayı verimli kullanan teknikleri kullanın ve gerekirse parçalara bölerek işlemeyi düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

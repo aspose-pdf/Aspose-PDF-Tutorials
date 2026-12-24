@@ -124,20 +124,21 @@ Khám phá các tính năng bổ sung do Aspose.PDF cung cấp để tùy chỉn
 Hãy thử áp dụng các kỹ thuật này vào dự án của bạn để xem chúng có thể cải thiện quy trình làm việc PDF của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể áp dụng hành động JavaScript cho tất cả các trường biểu mẫu không?**
-   - Có, bạn có thể áp dụng các hành động JavaScript cho bất kỳ trường biểu mẫu nào bằng cách truy xuất trường đó bằng tên của trường đó và thiết lập hành động thích hợp.
 
-2. **Một số trường hợp sử dụng JavaScript phổ biến trong PDF là gì?**
-   - Các trường hợp sử dụng phổ biến bao gồm xác thực đầu vào, tính toán động và định dạng có điều kiện.
+**Tôi có thể áp dụng hành động JavaScript cho tất cả các trường biểu mẫu không?**  
+Có, bạn có thể áp dụng các hành động JavaScript cho bất kỳ trường biểu mẫu nào bằng cách truy xuất trường đó bằng tên của trường đó và thiết lập hành động thích hợp.
 
-3. **Tôi phải xử lý lỗi như thế nào khi thiết lập hành động JavaScript?**
-   - Kiểm tra lỗi cú pháp trong tập lệnh của bạn và đảm bảo tên trường khớp chính xác với tên trong tài liệu.
+**Một số trường hợp sử dụng JavaScript phổ biến trong PDF là gì?**  
+Các trường hợp sử dụng phổ biến bao gồm xác thực đầu vào, tính toán động và định dạng có điều kiện.
 
-4. **Có thể tích hợp Aspose.PDF với các hệ thống khác không?**
-   - Có, Aspose.PDF có thể được tích hợp với nhiều hệ thống khác nhau như cơ sở dữ liệu hoặc công cụ CRM để hợp lý hóa quá trình xử lý dữ liệu.
+**Tôi phải xử lý lỗi như thế nào khi thiết lập hành động JavaScript?**  
+Kiểm tra lỗi cú pháp trong tập lệnh của bạn và đảm bảo tên trường khớp chính xác với tên trong tài liệu.
 
-5. **Cách tốt nhất để quản lý hiệu suất khi làm việc với các tệp PDF lớn là gì?**
-   - Quản lý bộ nhớ hiệu quả và tối ưu hóa việc thực thi tập lệnh là chìa khóa để duy trì hiệu suất với các tài liệu lớn.
+**Có thể tích hợp Aspose.PDF với các hệ thống khác không?**  
+Có, Aspose.PDF có thể được tích hợp với nhiều hệ thống khác nhau như cơ sở dữ liệu hoặc công cụ CRM để hợp lý hóa quá trình xử lý dữ liệu.
+
+**Cách tốt nhất để quản lý hiệu suất khi làm việc với các tệp PDF lớn là gì?**  
+Quản lý bộ nhớ hiệu quả và tối ưu hóa việc thực thi tập lệnh là chìa khóa để duy trì hiệu suất với các tài liệu lớn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

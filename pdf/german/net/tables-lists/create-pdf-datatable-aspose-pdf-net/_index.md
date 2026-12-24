@@ -171,16 +171,21 @@ Sie haben nun erfahren, wie Sie die Leistungsfähigkeit von Aspose.PDF für .NET
 - Automatisieren Sie den Generierungsprozess mithilfe geplanter Aufgaben oder Dienste.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine Bibliothek, die das Erstellen, Ändern und Verwalten von PDF-Dokumenten in .NET-Anwendungen erleichtert.
-2. **Wie gehe ich effizient mit großen DataTables um?**
-   - Erwägen Sie die Verarbeitung von Daten in Blöcken oder die Verwendung speichereffizienter Techniken von .NET.
-3. **Kann ich das Erscheinungsbild der PDF-Tabelle anpassen?**
-   - Ja, Aspose.PDF ermöglicht detaillierte Anpassungen, einschließlich Rahmen, Farben und Schriftarten.
-4. **Ist es möglich, einer mit Aspose.PDF erstellten PDF-Datei Bilder hinzuzufügen?**
-   - Absolut! Aspose.PDF unterstützt das einfache Einbetten von Bildern in Ihre Dokumente.
-5. **Welche Lizenzierungsoptionen gibt es für Aspose.PDF?**
-   - Sie können mit einer kostenlosen Testversion beginnen, eine vorübergehende Lizenz erwerben oder ein Abonnement für die langfristige Nutzung erwerben.
+
+**Was ist Aspose.PDF für .NET?**  
+Eine Bibliothek, die das Erstellen, Ändern und Verwalten von PDF-Dokumenten in .NET-Anwendungen erleichtert.
+
+**Wie gehe ich effizient mit großen DataTables um?**  
+Erwägen Sie die Verarbeitung von Daten in Blöcken oder die Verwendung speichereffizienter Techniken von .NET.
+
+**Kann ich das Erscheinungsbild der PDF-Tabelle anpassen?**  
+Ja, Aspose.PDF ermöglicht detaillierte Anpassungen, einschließlich Rahmen, Farben und Schriftarten.
+
+**Ist es möglich, einer mit Aspose.PDF erstellten PDF-Datei Bilder hinzuzufügen?**  
+Absolut! Aspose.PDF unterstützt das einfache Einbetten von Bildern in Ihre Dokumente.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.PDF?**  
+Sie können mit einer kostenlosen Testversion beginnen, eine vorübergehende Lizenz erwerben oder ein Abonnement für die langfristige Nutzung erwerben.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

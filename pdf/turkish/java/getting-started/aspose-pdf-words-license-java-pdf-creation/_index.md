@@ -151,20 +151,25 @@ Java uygulamalarınızı geliştirmek için bu araçlardan bugün yararlanın!
 
 ## SSS Bölümü (H2)
 
-1. **Q:** Lisans sorunlarını nasıl giderebilirim?
-   - **A:** Sağlamak `.lic` dosyanın uygulamanız tarafından doğru bir şekilde referans alındığını ve erişilebilir olduğunu doğrulayın.
+****  
+Lisans sorunlarını nasıl giderebilirim?
+- **A:** Sağlamak `.lic` dosyanın uygulamanız tarafından doğru bir şekilde referans alındığını ve erişilebilir olduğunu doğrulayın.
 
-2. **Q:** Aspose.PDF'yi ticari projelerde kullanabilir miyim?
-   - **A:** Evet, ancak ticari kullanım için geçerli bir lisans satın almanız gerekecektir.
+****  
+Aspose.PDF'yi ticari projelerde kullanabilir miyim?
+- **A:** Evet, ancak ticari kullanım için geçerli bir lisans satın almanız gerekecektir.
 
-3. **Q:** Aspose kütüphanelerini çalıştırmak için sistem gereksinimleri nelerdir?
-   - **A:** Java ortamınızda uyumlu bir JDK sürümü ve yeterli bellek ayırma.
+****  
+Aspose kütüphanelerini çalıştırmak için sistem gereksinimleri nelerdir?
+- **A:** Java ortamınızda uyumlu bir JDK sürümü ve yeterli bellek ayırma.
 
-4. **Q:** Büyük PDF'ler oluştururken performansı nasıl optimize edebilirim?
-   - **A:** Aspose.PDF'in kaynak açısından verimli yöntemlerini kullanın ve Java yığın ayarlarını yönetin.
+****  
+Büyük PDF'ler oluştururken performansı nasıl optimize edebilirim?
+- **A:** Aspose.PDF'in kaynak açısından verimli yöntemlerini kullanın ve Java yığın ayarlarını yönetin.
 
-5. **Q:** Aspose özellikleri hakkında daha gelişmiş eğitimleri nerede bulabilirim?
-   - **A:** Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/java/) Detaylı rehberler için.
+****  
+Aspose özellikleri hakkında daha gelişmiş eğitimleri nerede bulabilirim?
+- **A:** Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/java/) Detaylı rehberler için.
 
 ## Kaynaklar
 

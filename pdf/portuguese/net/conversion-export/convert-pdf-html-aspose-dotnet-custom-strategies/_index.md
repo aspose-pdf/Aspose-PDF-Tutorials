@@ -212,13 +212,18 @@ Agora você aprendeu a converter um PDF para HTML usando o Aspose.PDF para .NET 
 Pronto para ir mais longe? Experimente implementar esta solução nos seus projetos!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.PDF para .NET?**
-   - É uma biblioteca para manipulação de PDF, incluindo conversão e edição.
-2. **Posso converter PDFs grandes com eficiência?**
-   - Sim, otimizando o gerenciamento de memória e estratégias de processamento.
-3. **Existem limitações ao usar estratégias de economia personalizadas?**
-   - Estratégias personalizadas oferecem grande flexibilidade, mas exigem uma implementação cuidadosa para garantir os resultados desejados.
-4. **Como posso solucionar problemas comuns durante a conversão?**
-   - Consulte a documentação do Aspose.PDF para dicas de solução de problemas e os fóruns da comunidade para suporte.
-5. **Existe uma maneira de visualizar o HTML convertido antes de salvá-lo?**
-   - Embora a visualização direta não esteja disponível, você pode salvar resultados provisórios e visualizá-los em um navegador da web para validação.
+
+**Para que é usado o Aspose.PDF para .NET?**  
+É uma biblioteca para manipulação de PDF, incluindo conversão e edição.
+
+**Posso converter PDFs grandes com eficiência?**  
+Sim, otimizando o gerenciamento de memória e estratégias de processamento.
+
+**Existem limitações ao usar estratégias de economia personalizadas?**  
+Estratégias personalizadas oferecem grande flexibilidade, mas exigem uma implementação cuidadosa para garantir os resultados desejados.
+
+**Como posso solucionar problemas comuns durante a conversão?**  
+Consulte a documentação do Aspose.PDF para dicas de solução de problemas e os fóruns da comunidade para suporte.
+
+**Existe uma maneira de visualizar o HTML convertido antes de salvá-lo?**  
+Embora a visualização direta não esteja disponível, você pode salvar resultados provisórios e visualizá-los em um navegador da web para validação.

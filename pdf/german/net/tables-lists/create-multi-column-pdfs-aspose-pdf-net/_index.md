@@ -158,20 +158,21 @@ Das Erstellen mehrspaltiger PDFs mit Aspose.PDF für .NET ist unkompliziert, sob
 Um die Möglichkeiten von Aspose.PDF noch weiter zu erkunden, sollten Sie sich mit erweiterten Funktionen wie PDF-Verschlüsselung oder digitalen Signaturen befassen. Setzen Sie diese Konzepte in Ihrem nächsten Projekt ein und überzeugen Sie sich selbst!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.PDF kostenlos nutzen?**
-   - Ja, Sie können zu Evaluierungszwecken mit einer temporären Lizenz beginnen.
 
-2. **Wie füge ich meinem mehrspaltigen PDF Bilder hinzu?**
-   - Verwenden Sie die `Image` Klasse innerhalb Ihrer `FloatingBox` oder andere Dokumentabschnitte.
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, Sie können zu Evaluierungszwecken mit einer temporären Lizenz beginnen.
 
-3. **Ist es möglich, mehrere PDFs zu einer zusammenzufügen?**
-   - Absolut! Aspose.PDF unterstützt das einfache Zusammenführen mehrerer Dokumente.
+**Wie füge ich meinem mehrspaltigen PDF Bilder hinzu?**  
+Verwenden Sie die `Image` Klasse innerhalb Ihrer `FloatingBox` oder andere Dokumentabschnitte.
 
-4. **Kann ich die Schriftart in den Textblöcken anpassen?**
-   - Ja, verwenden `TextState` Eigenschaften zum Anpassen von Schriftarten, Größen und Stilen.
+**Ist es möglich, mehrere PDFs zu einer zusammenzufügen?**  
+Absolut! Aspose.PDF unterstützt das einfache Zusammenführen mehrerer Dokumente.
 
-5. **Was soll ich tun, wenn mein Dokument zu groß ist?**
-   - Optimieren Sie Ihr PDF, indem Sie Bilder komprimieren und eingebettete Ressourcen minimieren.
+**Kann ich die Schriftart in den Textblöcken anpassen?**  
+Ja, verwenden `TextState` Eigenschaften zum Anpassen von Schriftarten, Größen und Stilen.
+
+**Was soll ich tun, wenn mein Dokument zu groß ist?**  
+Optimieren Sie Ihr PDF, indem Sie Bilder komprimieren und eingebettete Ressourcen minimieren.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

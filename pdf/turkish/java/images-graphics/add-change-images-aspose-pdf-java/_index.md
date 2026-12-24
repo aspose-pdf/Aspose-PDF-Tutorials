@@ -153,16 +153,21 @@ Artık Aspose.PDF for Java kullanarak PDF'lere yeni resimler ekleme ve mevcut re
 Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri bugün projelerinize uygulayın ve iş akışınızı nasıl dönüştürebileceklerini görün!
 
 ## SSS Bölümü
-1. **PDF işleme konusunda yeniysem Aspose.PDF for Java'yı nasıl kullanmaya başlayabilirim?**
-   - Öncelikle kütüphaneyi ana hatlarıyla belirtildiği gibi kurun ve temel işlemlere aşina olmak için örnek kod parçacıklarını inceleyin.
-2. **Aspose.PDF for Java'yı hem Windows hem de Linux ortamlarında kullanabilir miyim?**
-   - Evet, Java desteklendiği sürece platformlar arası uyumludur ve çeşitli işletim sistemleriyle uyumludur.
-3. **Aspose.PDF kullanarak PDF'lere resim eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Görüntü dosyası yollarının doğru olduğundan ve dosya G/Ç işlemleri için istisnaları düzgün bir şekilde işlediğinizden emin olun.
-4. **Aspose.PDF ile bir PDF'de düzenleyebileceğim resim veya sayfa sayısında bir sınırlama var mı?**
-   - Teknik olarak sistem kaynaklarıyla sınırlı olsa da Aspose.PDF büyük belgeleri verimli bir şekilde işleyecek şekilde tasarlanmıştır.
-5. **Görüntü çözünürlüğünü değiştirmek belge kalitesini ve boyutunu nasıl etkiler?**
-   - Daha düşük çözünürlükler dosya boyutlarını küçültür ancak görsel kaliteyi düşürebilir; denge kullanım durumu gereksinimlerine göre belirlenir.
+
+**PDF işleme konusunda yeniysem Aspose.PDF for Java'yı nasıl kullanmaya başlayabilirim?**  
+Öncelikle kütüphaneyi ana hatlarıyla belirtildiği gibi kurun ve temel işlemlere aşina olmak için örnek kod parçacıklarını inceleyin.
+
+**Aspose.PDF for Java'yı hem Windows hem de Linux ortamlarında kullanabilir miyim?**  
+Evet, Java desteklendiği sürece platformlar arası uyumludur ve çeşitli işletim sistemleriyle uyumludur.
+
+**Aspose.PDF kullanarak PDF'lere resim eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Görüntü dosyası yollarının doğru olduğundan ve dosya G/Ç işlemleri için istisnaları düzgün bir şekilde işlediğinizden emin olun.
+
+**Aspose.PDF ile bir PDF'de düzenleyebileceğim resim veya sayfa sayısında bir sınırlama var mı?**  
+Teknik olarak sistem kaynaklarıyla sınırlı olsa da Aspose.PDF büyük belgeleri verimli bir şekilde işleyecek şekilde tasarlanmıştır.
+
+**Görüntü çözünürlüğünü değiştirmek belge kalitesini ve boyutunu nasıl etkiler?**  
+Daha düşük çözünürlükler dosya boyutlarını küçültür ancak görsel kaliteyi düşürebilir; denge kullanım durumu gereksinimlerine göre belirlenir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/java/)

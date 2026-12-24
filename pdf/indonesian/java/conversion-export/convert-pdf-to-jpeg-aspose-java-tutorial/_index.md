@@ -160,20 +160,21 @@ Dengan mengikuti panduan ini Anda kini memiliki metode siap produksi untuk mengo
 **Langkah Selanjutnya:** Jelajahi fitur tambahan Aspose.PDF seperti menggabungkan PDF, menambahkan watermark, atau mengekstrak teks.
 
 ## Bagian FAQ
-1. **Bagaimana jika saya menemukan error 'file not found'?**  
-   Pastikan variabel `dataDir` dan `outputDir` mengarah ke lokasi yang benar relatif terhadap root proyek Anda.
 
-2. **Bisakah saya mengonversi hanya halaman tertentu?**  
-   Ya – ubah loop konversi untuk memeriksa indeks halaman dan lewati halaman yang tidak Anda perlukan.
+**Bagaimana jika saya menemukan error 'file not found'?**  
+Pastikan variabel `dataDir` dan `outputDir` mengarah ke lokasi yang benar relatif terhadap root proyek Anda.
 
-3. **Apakah Aspose.PDF Java gratis untuk digunakan?**  
-   Ini menawarkan **percobaan gratis** dengan konversi halaman terbatas; lisensi penuh menghapus semua pembatasan.
+**Bisakah saya mengonversi hanya halaman tertentu?**  
+Ya – ubah loop konversi untuk memeriksa indeks halaman dan lewati halaman yang tidak Anda perlukan.
 
-4. **Bagaimana cara mengoptimalkan kinerja untuk file besar?**  
-   Proses dokumen dalam batch, tingkatkan ukuran heap, dan pertimbangkan konversi asinkron seperti dijelaskan di atas.
+**Apakah Aspose.PDF Java gratis untuk digunakan?**  
+Ini menawarkan **percobaan gratis** dengan konversi halaman terbatas; lisensi penuh menghapus semua pembatasan.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber tentang Aspose.PDF?**  
-   Kunjungi dokumentasi resmi dan forum komunitas yang ditautkan di bagian Sumber Daya.
+**Bagaimana cara mengoptimalkan kinerja untuk file besar?**  
+Proses dokumen dalam batch, tingkatkan ukuran heap, dan pertimbangkan konversi asinkron seperti dijelaskan di atas.
+
+**Di mana saya dapat menemukan lebih banyak sumber tentang Aspose.PDF?**  
+Kunjungi dokumentasi resmi dan forum komunitas yang ditautkan di bagian Sumber Daya.
 
 ## Sumber Daya
 - **Documentation:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

@@ -148,20 +148,20 @@ Ya domina el proceso de importar anotaciones XFDF a archivos PDF con Aspose.PDF 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo importar diferentes tipos de anotaciones usando Aspose.PDF?**
-   - Sí, puede especificar varios tipos de anotaciones, como texto, enlace o anotaciones personalizadas.
+**¿Puedo importar diferentes tipos de anotaciones usando Aspose.PDF?**  
+Sí, puede especificar varios tipos de anotaciones, como texto, enlace o anotaciones personalizadas.
 
-2. **¿Cuáles son algunos problemas comunes al importar archivos XFDF?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y formatos XFDF incompatibles.
+**¿Cuáles son algunos problemas comunes al importar archivos XFDF?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y formatos XFDF incompatibles.
 
-3. **¿Cómo puedo garantizar un rendimiento óptimo al procesar documentos grandes?**
-   - Utilice técnicas de gestión de memoria eficientes y considere operaciones asincrónicas para un mejor rendimiento.
+**¿Cómo puedo garantizar un rendimiento óptimo al procesar documentos grandes?**  
+Utilice técnicas de gestión de memoria eficientes y considere operaciones asincrónicas para un mejor rendimiento.
 
-4. **¿Es Aspose.PDF adecuado para el procesamiento por lotes de documentos?**
-   - Por supuesto, está diseñado para manejar múltiples archivos de manera eficiente en operaciones por lotes.
+**¿Es Aspose.PDF adecuado para el procesamiento por lotes de documentos?**  
+Por supuesto, está diseñado para manejar múltiples archivos de manera eficiente en operaciones por lotes.
 
-5. **¿Dónde puedo encontrar funciones más avanzadas de Aspose.PDF?**
-   - Comprueba el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) y explorar funcionalidades adicionales como conversión de PDF, edición y más.
+**¿Dónde puedo encontrar funciones más avanzadas de Aspose.PDF?**  
+Comprueba el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) y explorar funcionalidades adicionales como conversión de PDF, edición y más.
 
 ## Recursos
 

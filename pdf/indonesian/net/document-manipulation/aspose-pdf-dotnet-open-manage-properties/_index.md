@@ -141,16 +141,21 @@ Menguasai Aspose.PDF untuk .NET guna membuka PDF dan mengelola properti jendelan
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fitur-fitur ini dengan sistem lain atau bereksperimen dengan fungsionalitas Aspose.PDF tambahan.
 
 ## Bagian FAQ
-1. **Apa tujuan utama menggunakan Aspose.PDF untuk .NET?**
-   - Ini menyederhanakan pembuatan, manipulasi, dan pengelolaan PDF dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.PDF untuk proyek saya?**
-   - Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
-3. **Dapatkah saya menggunakan Aspose.PDF dengan aplikasi ASP.NET?**
-   - Ya, ini bekerja lancar dengan proyek .NET Framework dan .NET Core/5+.
-4. **Bagaimana jika saya menemui keterbatasan saat menggunakan versi uji coba?**
-   - Minta lisensi sementara untuk fungsionalitas penuh selama periode evaluasi Anda.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/pdf/net/) dan menjelajahi sumber pembelajaran lebih lanjut.
+
+**Apa tujuan utama menggunakan Aspose.PDF untuk .NET?**  
+Ini menyederhanakan pembuatan, manipulasi, dan pengelolaan PDF dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.PDF untuk proyek saya?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
+
+**Dapatkah saya menggunakan Aspose.PDF dengan aplikasi ASP.NET?**  
+Ya, ini bekerja lancar dengan proyek .NET Framework dan .NET Core/5+.
+
+**Bagaimana jika saya menemui keterbatasan saat menggunakan versi uji coba?**  
+Minta lisensi sementara untuk fungsionalitas penuh selama periode evaluasi Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/pdf/net/) dan menjelajahi sumber pembelajaran lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/).

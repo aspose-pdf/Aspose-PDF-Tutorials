@@ -127,16 +127,21 @@ Je hebt nu geleerd hoe je een getagde PDF met ingesloten afbeeldingen maakt met 
 Ontdek de extra functies van Aspose.PDF, zoals het bewerken van bestaande documenten of het converteren tussen formaten.
 
 ## FAQ-sectie
-1. **Wat is een getagde PDF?**
-   - Een getagde PDF biedt structurele informatie waarmee schermlezers de inhoud van het document nauwkeurig kunnen interpreteren.
-2. **Waarom moet ik afbeeldingen met een hoge resolutie in PDF's gebruiken?**
-   - Afbeeldingen met een hoge resolutie zorgen voor helderheid en details, wat cruciaal is voor de toegankelijkheid en kwaliteit.
-3. **Kan ik tags in mijn PDF aanpassen?**
-   - Ja, u kunt aangepaste tags toewijzen aan verschillende elementen in uw PDF om meer context te bieden.
-4. **Wat zijn de voordelen van het gebruik van Aspose.PDF?**
-   - Aspose.PDF vereenvoudigt het maken, bewerken en converteren van PDF's, met de nadruk op toegankelijkheid en prestaties.
-5. **Hoe regel ik de licentie voor Aspose.PDF?**
-   - U kunt beginnen met een gratis proefversie of een tijdelijke licentie aanvragen om alle mogelijkheden van Aspose.PDF te ontdekken.
+
+**Wat is een getagde PDF?**  
+Een getagde PDF biedt structurele informatie waarmee schermlezers de inhoud van het document nauwkeurig kunnen interpreteren.
+
+**Waarom moet ik afbeeldingen met een hoge resolutie in PDF's gebruiken?**  
+Afbeeldingen met een hoge resolutie zorgen voor helderheid en details, wat cruciaal is voor de toegankelijkheid en kwaliteit.
+
+**Kan ik tags in mijn PDF aanpassen?**  
+Ja, u kunt aangepaste tags toewijzen aan verschillende elementen in uw PDF om meer context te bieden.
+
+**Wat zijn de voordelen van het gebruik van Aspose.PDF?**  
+Aspose.PDF vereenvoudigt het maken, bewerken en converteren van PDF's, met de nadruk op toegankelijkheid en prestaties.
+
+**Hoe regel ik de licentie voor Aspose.PDF?**  
+U kunt beginnen met een gratis proefversie of een tijdelijke licentie aanvragen om alle mogelijkheden van Aspose.PDF te ontdekken.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

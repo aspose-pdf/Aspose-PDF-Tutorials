@@ -150,16 +150,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.PDF .NET kunt gebru
 **Volgende stappen**Experimenteer met de extra functies van Aspose.PDF, zoals het maken van formulieren of digitale handtekeningen, om uw mogelijkheden voor documentverwerking verder uit te breiden.
 
 ## FAQ-sectie
-1. **Hoe stel ik een taal in voor mijn PDF met behulp van Aspose.PDF?**
-   - Gebruik `SetLanguage("en-US")` op de `ITaggedContent` voorwerp.
-2. **Kan ik meerdere secties toevoegen aan één PDF-document?**
-   - Ja, maak en voeg meerdere toe `SectElement` objecten aan het rootelement.
-3. **Waarvoor worden aangepaste tags gebruikt in Aspose.PDF?**
-   - Ze definiëren semantische rollen binnen uw content en helpen zo bij de toegankelijkheidstools.
-4. **Is het mogelijk om PDF's met specifieke metagegevens op te slaan met Aspose.PDF?**
-   - Ja, u kunt verschillende metagegevenseigenschappen instellen voordat u het document opslaat.
-5. **Kan ik Aspose.PDF gebruiken in een commercieel project?**
-   - Jazeker, maar zorg ervoor dat u over de juiste licentie beschikt voor commercieel gebruik.
+
+**Hoe stel ik een taal in voor mijn PDF met behulp van Aspose.PDF?**  
+Gebruik `SetLanguage("en-US")` op de `ITaggedContent` voorwerp.
+
+**Kan ik meerdere secties toevoegen aan één PDF-document?**  
+Ja, maak en voeg meerdere toe `SectElement` objecten aan het rootelement.
+
+**Waarvoor worden aangepaste tags gebruikt in Aspose.PDF?**  
+Ze definiëren semantische rollen binnen uw content en helpen zo bij de toegankelijkheidstools.
+
+**Is het mogelijk om PDF's met specifieke metagegevens op te slaan met Aspose.PDF?**  
+Ja, u kunt verschillende metagegevenseigenschappen instellen voordat u het document opslaat.
+
+**Kan ik Aspose.PDF gebruiken in een commercieel project?**  
+Jazeker, maar zorg ervoor dat u over de juiste licentie beschikt voor commercieel gebruik.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

@@ -144,20 +144,20 @@ Klaar om deze technieken te implementeren? Begin vandaag nog met experimenteren 
 
 ## FAQ-sectie
 
-1. **Wat is een getagde PDF en waarom is het belangrijk?**
-   - Gelabelde PDF's bieden structurele informatie die de toegankelijkheid verbetert, waardoor de inhoud beter navigeerbaar is voor schermlezers.
+**Wat is een getagde PDF en waarom is het belangrijk?**  
+Gelabelde PDF's bieden structurele informatie die de toegankelijkheid verbetert, waardoor de inhoud beter navigeerbaar is voor schermlezers.
 
-2. **Hoe zorg ik ervoor dat mijn getagde PDF toegankelijk is?**
-   - Volg de WCAG-richtlijnen en gebruik de taggingfuncties van Aspose.PDF om uw document logisch te structureren.
+**Hoe zorg ik ervoor dat mijn getagde PDF toegankelijk is?**  
+Volg de WCAG-richtlijnen en gebruik de taggingfuncties van Aspose.PDF om uw document logisch te structureren.
 
-3. **Kan ik het taalkenmerk in een PDF aanpassen?**
-   - Ja, stel de `Language` eigenschap met behulp van BCP 47-taalcodes voor nauwkeurigheid.
+**Kan ik het taalkenmerk in een PDF aanpassen?**  
+Ja, stel de `Language` eigenschap met behulp van BCP 47-taalcodes voor nauwkeurigheid.
 
-4. **Wat moet ik doen als mijn getagde inhoud niet correct wordt weergegeven?**
-   - Controleer of alle elementen correct zijn genest en gestructureerd binnen de documenthiërarchie.
+**Wat moet ik doen als mijn getagde inhoud niet correct wordt weergegeven?**  
+Controleer of alle elementen correct zijn genest en gestructureerd binnen de documenthiërarchie.
 
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Ja, Aspose biedt uitgebreide documentatie en een ondersteunende forumcommunity waar u terecht kunt met al uw vragen.
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, Aspose biedt uitgebreide documentatie en een ondersteunende forumcommunity waar u terecht kunt met al uw vragen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

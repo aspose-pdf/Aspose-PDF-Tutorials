@@ -142,16 +142,20 @@ Ambil langkah maju untuk mengotomatiskan alur kerja PDF Anda dengan menerapkan t
 
 ## Bagian FAQ
 
-1. **Apa itu FormEditor di Aspose.PDF?**
-   - Ini adalah objek yang memungkinkan manipulasi bidang formulir dalam dokumen PDF.
-2. **Bisakah saya menyalin beberapa bidang teks sekaligus dengan Aspose.PDF?**
-   - Ya, dengan menelepon `CopyOuterField` beberapa kali untuk nama bidang dan indeks yang berbeda.
-3. **Bagaimana cara menangani kesalahan saat menyalin kolom?**
-   - Terapkan blok try-catch untuk mengelola pengecualian selama operasi file.
-4. **Apakah ada batasan ukuran PDF yang dapat diproses?**
-   - Secara umum, Aspose.PDF dapat menangani file besar secara efisien; namun, manajemen memori adalah kunci untuk dokumen yang sangat besar.
-5. **Bisakah saya menggunakan Aspose.PDF dalam bahasa pemrograman lain?**
-   - Ya, Aspose menyediakan pustaka untuk Java, C++, dan lainnya. Periksa pustaka mereka [dokumentasi](https://reference.aspose.com/pdf/net/) untuk rinciannya.
+**Apa itu FormEditor di Aspose.PDF?**  
+Ini adalah objek yang memungkinkan manipulasi bidang formulir dalam dokumen PDF.
+
+**Bisakah saya menyalin beberapa bidang teks sekaligus dengan Aspose.PDF?**  
+Ya, dengan menelepon `CopyOuterField` beberapa kali untuk nama bidang dan indeks yang berbeda.
+
+**Bagaimana cara menangani kesalahan saat menyalin kolom?**  
+Terapkan blok try-catch untuk mengelola pengecualian selama operasi file.
+
+**Apakah ada batasan ukuran PDF yang dapat diproses?**  
+Secara umum, Aspose.PDF dapat menangani file besar secara efisien; namun, manajemen memori adalah kunci untuk dokumen yang sangat besar.
+
+**Bisakah saya menggunakan Aspose.PDF dalam bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk Java, C++, dan lainnya. Periksa pustaka mereka [dokumentasi](https://reference.aspose.com/pdf/net/) untuk rinciannya.
 
 ## Sumber daya
 - **Dokumentasi**: Panduan lengkap dan referensi API di [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).

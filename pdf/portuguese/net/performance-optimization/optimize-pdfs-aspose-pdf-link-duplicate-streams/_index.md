@@ -113,16 +113,21 @@ Agora você aprendeu a otimizar PDFs vinculando fluxos duplicados usando o Aspos
 - Considere automatizar o processo de otimização em aplicativos em lote.
 
 ## Seção de perguntas frequentes
-1. **O que é vinculação de fluxo duplicado?**
-   - É um método para reduzir o tamanho de um arquivo PDF mesclando fluxos idênticos de dados em um documento.
-2. **Posso otimizar imagens no meu PDF usando o Aspose.PDF?**
-   - Sim, explore mais `OptimizationOptions` para compressão de imagem e redução de resolução.
-3. **Vincular fluxos duplicados afeta a qualidade visual de um PDF?**
-   - Não, ele afeta apenas dados redundantes sem alterar o conteúdo visível.
-4. **Posso usar o Aspose.PDF em qualquer projeto .NET?**
-   - Sim, o Aspose.PDF é compatível com vários ambientes e estruturas .NET.
-5. **Como lidar com erros durante a otimização?**
-   - Certifique-se de que os caminhos e as configurações dos arquivos estejam corretos; consulte a documentação do Aspose para obter dicas de solução de problemas.
+
+**O que é vinculação de fluxo duplicado?**  
+É um método para reduzir o tamanho de um arquivo PDF mesclando fluxos idênticos de dados em um documento.
+
+**Posso otimizar imagens no meu PDF usando o Aspose.PDF?**  
+Sim, explore mais `OptimizationOptions` para compressão de imagem e redução de resolução.
+
+**Vincular fluxos duplicados afeta a qualidade visual de um PDF?**  
+Não, ele afeta apenas dados redundantes sem alterar o conteúdo visível.
+
+**Posso usar o Aspose.PDF em qualquer projeto .NET?**  
+Sim, o Aspose.PDF é compatível com vários ambientes e estruturas .NET.
+
+**Como lidar com erros durante a otimização?**  
+Certifique-se de que os caminhos e as configurações dos arquivos estejam corretos; consulte a documentação do Aspose para obter dicas de solução de problemas.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

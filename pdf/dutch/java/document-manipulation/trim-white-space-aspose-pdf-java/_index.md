@@ -92,16 +92,22 @@ Houd bij het werken met Aspose.PDF rekening met de prestaties:
 ## Conclusie
 Het verwijderen van witruimte rond pagina's in PDF-documenten met Aspose.PDF voor Java verbetert de presentatie van documenten. Deze handleiding helpt u bij het naadloos instellen en implementeren van deze functie. Overweeg voor verdere verkenning om te experimenteren met andere functies van de Aspose.PDF-bibliotheek of deze te integreren in grotere workflows met documentverwerking.
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor Java?**
-   - Een uitgebreide bibliotheek voor het beheren van PDF-bestanden in Java-toepassingen, met functionaliteiten zoals het maken, bewerken en converteren ervan.
-2. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Gebruik geheugenefficiënte technieken en overweeg om documenten indien nodig in delen te verwerken.
-3. **Kan ik de witruimte van alle pagina's in één keer bijsnijden?**
-   - Ja, herhaal de `document.getPages()` verzameling om snijlogica op meerdere pagina's toe te passen.
-4. **Zijn er beperkingen bij gratis proefversies van Aspose.PDF?**
-   - Gratis proefversies zijn meestal beperkt in de tijd en kunnen een watermerk op documenten bevatten.
-5. **Hoe koop ik een licentie voor langdurig gebruik?**
-   - Bezoek de [Aspose Aankoop](https://purchase.aspose.com/buy) pagina om licentieopties te bekijken die zijn afgestemd op uw behoeften.
+
+**Wat is Aspose.PDF voor Java?**  
+Een uitgebreide bibliotheek voor het beheren van PDF-bestanden in Java-toepassingen, met functionaliteiten zoals het maken, bewerken en converteren ervan.
+
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Gebruik geheugenefficiënte technieken en overweeg om documenten indien nodig in delen te verwerken.
+
+**Kan ik de witruimte van alle pagina's in één keer bijsnijden?**  
+Ja, herhaal de `document.getPages()` verzameling om snijlogica op meerdere pagina's toe te passen.
+
+**Zijn er beperkingen bij gratis proefversies van Aspose.PDF?**  
+Gratis proefversies zijn meestal beperkt in de tijd en kunnen een watermerk op documenten bevatten.
+
+**Hoe koop ik een licentie voor langdurig gebruik?**  
+Bezoek de [Aspose Aankoop](https://purchase.aspose.com/buy) pagina om licentieopties te bekijken die zijn afgestemd op uw behoeften.
+
 ## Bronnen
 - **Documentatie**: Uitgebreide gidsen beschikbaar op [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)
 - **Download**: Krijg toegang tot de nieuwste releases via [Aspose-downloads](https://releases.aspose.com/pdf/java/)

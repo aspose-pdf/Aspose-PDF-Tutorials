@@ -139,20 +139,20 @@ Készen állsz saját PDF füzeteid létrehozására? Merülj el az alábbi forr
 
 ## GYIK szekció
 
-1. **Mi az a PDF füzet?**
-   A füzet átrendezi a dokumentum oldalait, hogy azok kétoldalasan nyomtathatók, összehajthatók és könnyen köthetők legyenek.
+**Mi az a PDF füzet?**  
+A füzet átrendezi a dokumentum oldalait, hogy azok kétoldalasan nyomtathatók, összehajthatók és könnyen köthetők legyenek.
 
-2. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   Igen, kipróbálhatod egy ingyenes próbalicenccel.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, kipróbálhatod egy ingyenes próbalicenccel.
 
-3. **Hogyan kezelhetek hatékonyan nagy fájlokat .NET-ben az Aspose.PDF használatával?**
-   Használjon adatfolyamokat PDF-ek olvasására és írására anélkül, hogy a teljes fájlt a memóriába kellene tölteni.
+**Hogyan kezelhetek hatékonyan nagy fájlokat .NET-ben az Aspose.PDF használatával?**  
+Használjon adatfolyamokat PDF-ek olvasására és írására anélkül, hogy a teljes fájlt a memóriába kellene tölteni.
 
-4. **Milyen korlátai vannak az Aspose.PDF ingyenes próbaverziójának?**
-   Az ingyenes próbaverziók korlátozhatják a funkciókat vagy a dokumentum méretét.
+**Milyen korlátai vannak az Aspose.PDF ingyenes próbaverziójának?**  
+Az ingyenes próbaverziók korlátozhatják a funkciókat vagy a dokumentum méretét.
 
-5. **Hogyan optimalizálhatom a teljesítményt PDF füzetek létrehozásakor?**
-   Minimalizálja a felesleges műveleteket, használjon hatékony adatstruktúrákat, és gondosan kezelje az erőforrásokat.
+**Hogyan optimalizálhatom a teljesítményt PDF füzetek létrehozásakor?**  
+Minimalizálja a felesleges műveleteket, használjon hatékony adatstruktúrákat, és gondosan kezelje az erőforrásokat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

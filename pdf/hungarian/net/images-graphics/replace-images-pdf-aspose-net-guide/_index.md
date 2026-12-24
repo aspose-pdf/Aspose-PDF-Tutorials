@@ -120,16 +120,21 @@ Most már megtanultad, hogyan cserélhetsz ki képeket egy PDF-ben az Aspose.PDF
 Készen állsz a következő szintre emelni? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for .NET fájlt?**
-   - Ez egy átfogó könyvtár PDF fájlok programozott létrehozásához és kezeléséhez.
-2. **Lecserélhetem a képeket a PDF-em bármelyik oldalán?**
-   - Igen, bármelyik megadott oldalon lecserélheti a képeket a megfelelő index használatával.
-3. **Hogyan kezelhetek több képcserét egy dokumentumban?**
-   - Iterálja át az egyes oldalak erőforrásait, és szükség szerint alkalmazzon cseréket.
-4. **Mi történik, ha a csere kép nagyobb, mint az eredeti?**
-   - A könyvtár kezeli a méretezést, de az optimális eredmény érdekében szükség lehet az elrendezési beállítások módosítására.
-5. **Vannak-e korlátozások az Aspose.PDF-fel használható képformátumokra vonatkozóan?**
-   - A támogatott formátumok többek között a JPEG, PNG, BMP és GIF.
+
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy átfogó könyvtár PDF fájlok programozott létrehozásához és kezeléséhez.
+
+**Lecserélhetem a képeket a PDF-em bármelyik oldalán?**  
+Igen, bármelyik megadott oldalon lecserélheti a képeket a megfelelő index használatával.
+
+**Hogyan kezelhetek több képcserét egy dokumentumban?**  
+Iterálja át az egyes oldalak erőforrásait, és szükség szerint alkalmazzon cseréket.
+
+**Mi történik, ha a csere kép nagyobb, mint az eredeti?**  
+A könyvtár kezeli a méretezést, de az optimális eredmény érdekében szükség lehet az elrendezési beállítások módosítására.
+
+**Vannak-e korlátozások az Aspose.PDF-fel használható képformátumokra vonatkozóan?**  
+A támogatott formátumok többek között a JPEG, PNG, BMP és GIF.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -145,16 +145,21 @@ Los próximos pasos incluyen explorar las funciones avanzadas de Aspose.PDF, com
 **Llamada a la acción**Implemente las soluciones anteriores en sus proyectos y vea cómo transforman sus capacidades de procesamiento de PDF. 
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los errores al leer campos?**
-   - Asegúrese de que los nombres de los campos coincidan exactamente con los definidos en su PDF. Utilice bloques try-catch para la gestión de excepciones.
-2. **¿Puedo modificar varios campos a la vez?**
-   - Sí, llama `SetField` varias veces antes de guardar para actualizar varios campos simultáneamente.
-3. **¿Qué pasa si un campo no existe al intentar eliminarlo?**
-   - Maneje esto con elegancia usando verificaciones condicionales o bloques try-catch para administrar las excepciones.
-4. **¿Cómo puedo garantizar la compatibilidad con diferentes versiones de PDF?**
-   - Aspose.PDF admite varios estándares PDF, pero pruebe siempre con sus tipos de documentos específicos para comprobar la compatibilidad.
-5. **¿Dónde puedo encontrar funciones más avanzadas de Aspose.PDF?**
-   - Explora el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para guías detalladas y referencias API.
+
+**¿Cómo manejo los errores al leer campos?**  
+Asegúrese de que los nombres de los campos coincidan exactamente con los definidos en su PDF. Utilice bloques try-catch para la gestión de excepciones.
+
+**¿Puedo modificar varios campos a la vez?**  
+Sí, llama `SetField` varias veces antes de guardar para actualizar varios campos simultáneamente.
+
+**¿Qué pasa si un campo no existe al intentar eliminarlo?**  
+Maneje esto con elegancia usando verificaciones condicionales o bloques try-catch para administrar las excepciones.
+
+**¿Cómo puedo garantizar la compatibilidad con diferentes versiones de PDF?**  
+Aspose.PDF admite varios estándares PDF, pero pruebe siempre con sus tipos de documentos específicos para comprobar la compatibilidad.
+
+**¿Dónde puedo encontrar funciones más avanzadas de Aspose.PDF?**  
+Explora el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para guías detalladas y referencias API.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

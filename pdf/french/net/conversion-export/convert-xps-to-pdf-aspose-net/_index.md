@@ -118,16 +118,21 @@ Vous savez maintenant comment convertir des fichiers XPS en PDF avec Aspose.PDF 
 Prêt à vous lancer ? Expérimentez la conversion de différents types de documents et découvrez comment Aspose.PDF peut enrichir vos projets !
 
 ## Section FAQ
-1. **Quel est le principal avantage de l’utilisation d’Aspose.PDF pour .NET ?**
-   - Il fournit une bibliothèque robuste et facile à utiliser pour diverses conversions de fichiers, y compris XPS en PDF.
-2. **Puis-je convertir des fichiers XPS volumineux avec Aspose.PDF ?**
-   - Oui, Aspose.PDF gère efficacement les conversions de documents volumineux sans perte de performances significative.
-3. **Existe-t-il une limite au nombre de conversions que je peux effectuer avec un essai gratuit ?**
-   - L'essai gratuit comporte certaines limitations ; envisagez d'acquérir une licence temporaire ou complète pour une utilisation intensive.
-4. **Quels sont les problèmes courants lors de la conversion et comment les résoudre ?**
-   - Erreurs de chemin, autorisations insuffisantes ou formats de fichiers incorrects. Assurez-vous que les chemins sont corrects et accessibles.
-5. **Comment intégrer Aspose.PDF dans des applications .NET existantes ?**
-   - Suivez les étapes d’installation mentionnées ci-dessus et utilisez l’API comme démontré dans ce guide.
+
+**Quel est le principal avantage de l’utilisation d’Aspose.PDF pour .NET ?**  
+Il fournit une bibliothèque robuste et facile à utiliser pour diverses conversions de fichiers, y compris XPS en PDF.
+
+**Puis-je convertir des fichiers XPS volumineux avec Aspose.PDF ?**  
+Oui, Aspose.PDF gère efficacement les conversions de documents volumineux sans perte de performances significative.
+
+**Existe-t-il une limite au nombre de conversions que je peux effectuer avec un essai gratuit ?**  
+L'essai gratuit comporte certaines limitations ; envisagez d'acquérir une licence temporaire ou complète pour une utilisation intensive.
+
+**Quels sont les problèmes courants lors de la conversion et comment les résoudre ?**  
+Erreurs de chemin, autorisations insuffisantes ou formats de fichiers incorrects. Assurez-vous que les chemins sont corrects et accessibles.
+
+**Comment intégrer Aspose.PDF dans des applications .NET existantes ?**  
+Suivez les étapes d’installation mentionnées ci-dessus et utilisez l’API comme démontré dans ce guide.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/)

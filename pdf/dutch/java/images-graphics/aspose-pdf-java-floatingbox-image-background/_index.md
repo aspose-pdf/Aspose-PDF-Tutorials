@@ -127,20 +127,21 @@ Je hebt het toevoegen van een afbeelding als achtergrond in een PDF FloatingBox 
 Klaar om deze vaardigheden toe te passen? Probeer de oplossing eens in je volgende project!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor Java gebruikt?**
-   - Het is een bibliotheek waarmee u programmatisch PDF-bestanden kunt maken, wijzigen en weergeven met behulp van Java.
 
-2. **Kan ik Aspose.PDF zonder licentie gebruiken?**
-   - Ja, maar de proefversie heeft beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor volledige functionaliteit.
+**Waarvoor wordt Aspose.PDF voor Java gebruikt?**  
+Het is een bibliotheek waarmee u programmatisch PDF-bestanden kunt maken, wijzigen en weergeven met behulp van Java.
 
-3. **Hoe kan ik het uiterlijk van FloatingBox verder aanpassen?**
-   - Ontdek aanvullende eigenschappen zoals `setPadding` En `setWidth` om uw ontwerp te verfijnen.
+**Kan ik Aspose.PDF zonder licentie gebruiken?**  
+Ja, maar de proefversie heeft beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor volledige functionaliteit.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het instellen van afbeeldingachtergronden in PDF's?**
-   - Onjuiste bestandspaden of niet-ondersteunde formaten kunnen tot fouten leiden. Zorg voor compatibiliteit met Aspose.PDF.
+**Hoe kan ik het uiterlijk van FloatingBox verder aanpassen?**  
+Ontdek aanvullende eigenschappen zoals `setPadding` En `setWidth` om uw ontwerp te verfijnen.
 
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF voor Java?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) En [Downloadpagina](https://releases.aspose.com/pdf/java/).
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van afbeeldingachtergronden in PDF's?**  
+Onjuiste bestandspaden of niet-ondersteunde formaten kunnen tot fouten leiden. Zorg voor compatibiliteit met Aspose.PDF.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF voor Java?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) En [Downloadpagina](https://releases.aspose.com/pdf/java/).
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF Java-referentie](https://reference.aspose.com/pdf/java/)

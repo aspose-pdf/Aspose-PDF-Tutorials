@@ -111,16 +111,21 @@ Nauczyłeś się, jak walidować standardy PDF/A-1a przy użyciu Aspose.PDF dla 
 **Wezwanie do działania:** Wdróż to rozwiązanie w swoim projekcie już dziś, aby zapewnić zgodność z przepisami!
 
 ## Sekcja FAQ
-1. **Czym jest PDF/A-1a?**
-   - Podzbiór normy ISO 19005 dotyczącej długoterminowej archiwizacji.
-2. **Czy mogę za pomocą Aspose.PDF sprawdzać poprawność innych standardów PDF?**
-   - Tak, w tym PDF/A-1b i PDF/X.
-3. **Czy do korzystania z Aspose.PDF wymagana jest licencja?**
-   - Dostępna jest bezpłatna wersja próbna; w celu uruchomienia wersji produkcyjnej należy nabyć licencję.
-4. **Jak rozwiązywać problemy z walidacją?**
-   - Aby uzyskać szczegółowe komunikaty o błędach, przejrzyj plik wynikowy XML.
-5. **Czy ten kod można wykorzystać w zastosowaniach komercyjnych?**
-   - Tak, z odpowiednią licencją Aspose.
+
+**Czym jest PDF/A-1a?**  
+Podzbiór normy ISO 19005 dotyczącej długoterminowej archiwizacji.
+
+**Czy mogę za pomocą Aspose.PDF sprawdzać poprawność innych standardów PDF?**  
+Tak, w tym PDF/A-1b i PDF/X.
+
+**Czy do korzystania z Aspose.PDF wymagana jest licencja?**  
+Dostępna jest bezpłatna wersja próbna; w celu uruchomienia wersji produkcyjnej należy nabyć licencję.
+
+**Jak rozwiązywać problemy z walidacją?**  
+Aby uzyskać szczegółowe komunikaty o błędach, przejrzyj plik wynikowy XML.
+
+**Czy ten kod można wykorzystać w zastosowaniach komercyjnych?**  
+Tak, z odpowiednią licencją Aspose.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

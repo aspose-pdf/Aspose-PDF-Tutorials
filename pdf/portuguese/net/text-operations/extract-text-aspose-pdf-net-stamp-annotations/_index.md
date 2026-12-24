@@ -126,16 +126,21 @@ Agora você aprendeu a extrair texto de anotações de carimbo em PDFs usando o 
 Explore mais recursos do Aspose.PDF, como marca d'água ou preenchimento de formulários, para aprimorar suas capacidades de manipulação de PDF. Pronto para colocar isso em prática? Experimente implementar a solução em um cenário real hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso extrair texto de qualquer tipo de anotação usando o Aspose.PDF?**
-   - Sim, você pode extrair texto de vários tipos de anotação acessando suas propriedades e aparências específicas.
-2. **Quais são alguns problemas comuns ao extrair texto?**
-   - Problemas comuns incluem indexação de anotação incorreta ou inicialização inadequada do `TextAbsorber`.
-3. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Use técnicas de eficiência de memória, como descartar objetos rapidamente e processar documentos em blocos.
-4. **O Aspose.PDF é adequado para aplicações empresariais?**
-   - Com certeza! Ele foi projetado para oferecer suporte a soluções robustas e escaláveis de gerenciamento de documentos.
-5. **Posso usar o Aspose.PDF gratuitamente?**
-   - Sim, há uma avaliação gratuita disponível, mas considere obter uma licença para funcionalidade completa sem limitações.
+
+**Posso extrair texto de qualquer tipo de anotação usando o Aspose.PDF?**  
+Sim, você pode extrair texto de vários tipos de anotação acessando suas propriedades e aparências específicas.
+
+**Quais são alguns problemas comuns ao extrair texto?**  
+Problemas comuns incluem indexação de anotação incorreta ou inicialização inadequada do `TextAbsorber`.
+
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Use técnicas de eficiência de memória, como descartar objetos rapidamente e processar documentos em blocos.
+
+**O Aspose.PDF é adequado para aplicações empresariais?**  
+Com certeza! Ele foi projetado para oferecer suporte a soluções robustas e escaláveis de gerenciamento de documentos.
+
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, há uma avaliação gratuita disponível, mas considere obter uma licença para funcionalidade completa sem limitações.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

@@ -132,20 +132,20 @@ En este tutorial, aprendió a recuperar y mostrar información de versiones con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF si mi sistema tiene acceso restringido a Internet?**  
-   Puede descargar el paquete y sus dependencias manualmente desde [Descargas de Aspose](https://releases.aspose.com/pdf/net/) y luego agréguelos a su proyecto.
+**¿Cómo instalo Aspose.PDF si mi sistema tiene acceso restringido a Internet?**  
+Puede descargar el paquete y sus dependencias manualmente desde [Descargas de Aspose](https://releases.aspose.com/pdf/net/) y luego agréguelos a su proyecto.
 
-2. **¿Cuáles son algunos problemas comunes con la recuperación de versiones en proyectos .NET?**  
-   Asegúrese de que todos los paquetes NuGet estén actualizados, ya que las bibliotecas obsoletas pueden generar inconsistencias en la recuperación de datos de versiones.
+**¿Cuáles son algunos problemas comunes con la recuperación de versiones en proyectos .NET?**  
+Asegúrese de que todos los paquetes NuGet estén actualizados, ya que las bibliotecas obsoletas pueden generar inconsistencias en la recuperación de datos de versiones.
 
-3. **¿Puedo utilizar Aspose.PDF gratis?**  
-   Sí, puedes empezar con un [prueba gratuita](https://releases.aspose.com/pdf/net/) para evaluar las características antes de comprar una licencia.
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Sí, puedes empezar con un [prueba gratuita](https://releases.aspose.com/pdf/net/) para evaluar las características antes de comprar una licencia.
 
-4. **¿Dónde puedo obtener ayuda si tengo problemas con Aspose.PDF?**  
-   Visita el foro de la comunidad Aspose en [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda tanto de los desarrolladores como del personal de soporte de Aspose.
+**¿Dónde puedo obtener ayuda si tengo problemas con Aspose.PDF?**  
+Visita el foro de la comunidad Aspose en [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda tanto de los desarrolladores como del personal de soporte de Aspose.
 
-5. **¿Es posible recuperar información de la versión sin utilizar Aspose.PDF?**  
-   Si bien puede acceder a los metadatos del ensamblaje directamente en .NET, aprovechar Aspose.PDF simplifica el proceso con funcionalidades adicionales relacionadas con PDF.
+**¿Es posible recuperar información de la versión sin utilizar Aspose.PDF?**  
+Si bien puede acceder a los metadatos del ensamblaje directamente en .NET, aprovechar Aspose.PDF simplifica el proceso con funcionalidades adicionales relacionadas con PDF.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

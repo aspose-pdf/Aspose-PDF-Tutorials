@@ -171,20 +171,21 @@ Redo att börja extrahera text från dina PDF-filer? Implementera den här lösn
 ## FAQ-sektion
 
 ### Vanliga frågor
-1. **Hur installerar jag Aspose.PDF i ett .NET Core-projekt?**
-   - Använd `.NET CLI` kommando: `dotnet add package Aspose.PDF`.
 
-2. **Kan jag extrahera text från lösenordsskyddade PDF-filer?**
-   - Ja, ange lösenordet när du laddar dokumentet med `Document doc = new Document(dataDir, "password");`.
+**Hur installerar jag Aspose.PDF i ett .NET Core-projekt?**  
+Använd `.NET CLI` kommando: `dotnet add package Aspose.PDF`.
 
-3. **Hur hanterar jag stora dokument effektivt?**
-   - Bearbeta dokument i delar och hantera minnesanvändningen med de bästa metoderna som beskrivs ovan.
+**Kan jag extrahera text från lösenordsskyddade PDF-filer?**  
+Ja, ange lösenordet när du laddar dokumentet med `Document doc = new Document(dataDir, "password");`.
 
-4. **Är Aspose.PDF kompatibelt med både .NET Framework och .NET Core?**
-   - Ja, den stöder flera versioner av .NET Framework, inklusive .NET Core.
+**Hur hanterar jag stora dokument effektivt?**  
+Bearbeta dokument i delar och hantera minnesanvändningen med de bästa metoderna som beskrivs ovan.
 
-5. **Vilka är några vanliga problem när man extraherar text från PDF-filer?**
-   - Problemen inkluderar felaktig layoutigenkänning och överanvändning av minne; dessa kan åtgärdas genom att aktivera flerkolumnsbearbetning och optimera prestandainställningar.
+**Är Aspose.PDF kompatibelt med både .NET Framework och .NET Core?**  
+Ja, den stöder flera versioner av .NET Framework, inklusive .NET Core.
+
+**Vilka är några vanliga problem när man extraherar text från PDF-filer?**  
+Problemen inkluderar felaktig layoutigenkänning och överanvändning av minne; dessa kan åtgärdas genom att aktivera flerkolumnsbearbetning och optimera prestandainställningar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -156,20 +156,20 @@ Aspose.PDF for .NET 提供多种应用程序：
 
 ## 常见问题解答部分
 
-1. **如果我的项目使用 .NET Core，我该如何安装 Aspose.PDF？**  
-   使用 .NET CLI `dotnet add package Aspose。PDF`.
+**如果我的项目使用 .NET Core，我该如何安装 Aspose.PDF？**  
+使用 .NET CLI `dotnet add package Aspose。PDF`.
 
-2. **我可以一次修改多个书签吗？**  
-   是的，使用循环根据需要迭代和修改每个书签。
+**我可以一次修改多个书签吗？**  
+是的，使用循环根据需要迭代和修改每个书签。
 
-3. **如果书签标题不存在怎么办？**  
-   确保您的输入与现有标题匹配或在代码中适当处理异常。
+**如果书签标题不存在怎么办？**  
+确保您的输入与现有标题匹配或在代码中适当处理异常。
 
-4. **Aspose.PDF for .NET 是否与所有版本的 .NET Framework 兼容？**  
-   它支持各种 .NET 框架；请查看兼容性详细信息 [Aspose 官方网站](https://reference。aspose.com/pdf/net/).
+**Aspose.PDF for .NET 是否与所有版本的 .NET Framework 兼容？**  
+它支持各种 .NET 框架；请查看兼容性详细信息 [Aspose 官方网站](https://reference。aspose.com/pdf/net/).
 
-5. **处理大型 PDF 文件时如何优化性能？**  
-   考虑上面概述的批处理操作和适当的内存管理实践。
+**处理大型 PDF 文件时如何优化性能？**  
+考虑上面概述的批处理操作和适当的内存管理实践。
 
 ## 资源
 

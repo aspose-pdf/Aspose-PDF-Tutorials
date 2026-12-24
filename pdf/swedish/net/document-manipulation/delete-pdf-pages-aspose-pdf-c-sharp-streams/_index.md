@@ -129,16 +129,21 @@ För att fortsätta utforska Aspose.PDF-funktioner eller söka ytterligare hjäl
 **Nästa steg:** Försök att integrera den här lösningen i dina projekt och experimentera med andra PDF-manipulationstekniker!
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PDF-dokument i en .NET-miljö.
-2. **Hur hanterar jag fel när jag tar bort sidor?**
-   - Se till att filströmmarna är öppna före åtgärder och validera sidnummer.
-3. **Kan jag ta bort flera sidintervall samtidigt?**
-   - Ange för närvarande varje sidnummer i en array för borttagning.
-4. **Är Aspose.PDF gratis att använda?**
-   - En testversion finns tillgänglig; en licens krävs för full funktionalitet.
-5. **Vad ska jag göra om den ändrade PDF-storleken ökar oväntat?**
-   - Kontrollera om det finns några ytterligare inbäddade element eller metadata som kan inkluderas under bearbetningen.
+
+**Vad är Aspose.PDF för .NET?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PDF-dokument i en .NET-miljö.
+
+**Hur hanterar jag fel när jag tar bort sidor?**  
+Se till att filströmmarna är öppna före åtgärder och validera sidnummer.
+
+**Kan jag ta bort flera sidintervall samtidigt?**  
+Ange för närvarande varje sidnummer i en array för borttagning.
+
+**Är Aspose.PDF gratis att använda?**  
+En testversion finns tillgänglig; en licens krävs för full funktionalitet.
+
+**Vad ska jag göra om den ändrade PDF-storleken ökar oväntat?**  
+Kontrollera om det finns några ytterligare inbäddade element eller metadata som kan inkluderas under bearbetningen.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

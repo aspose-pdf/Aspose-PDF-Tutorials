@@ -159,16 +159,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een PDF-document maakt en 
 Probeer deze technieken eens in uw projecten toe te passen en zie hoe ze de betrokkenheid van gebruikers vergroten!
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een uitgebreide bibliotheek waarmee ontwikkelaars programmatisch PDF-documenten kunnen maken, bewerken, converteren en weergeven met behulp van .NET.
-2. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik de .NET CLI of Package Manager Console zoals beschreven in het installatiegedeelte.
-3. **Kunnen tooltips verder worden aangepast?**
-   - Ja, u kunt het uiterlijk en gedrag van tooltips aanpassen door de ButtonField-eigenschappen aan te passen.
-4. **Zit er een limiet aan het aantal tooltips dat ik kan toevoegen?**
-   - Hoewel er geen expliciete limiet is, kunnen de prestaties bij overmatig gebruik afnemen. Optimaliseer indien nodig.
-5. **Waar kan ik meer geavanceerde functies vinden in Aspose.PDF?**
-   - Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde handleidingen en API-referenties.
+
+**Wat is Aspose.PDF voor .NET?**  
+Een uitgebreide bibliotheek waarmee ontwikkelaars programmatisch PDF-documenten kunnen maken, bewerken, converteren en weergeven met behulp van .NET.
+
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik de .NET CLI of Package Manager Console zoals beschreven in het installatiegedeelte.
+
+**Kunnen tooltips verder worden aangepast?**  
+Ja, u kunt het uiterlijk en gedrag van tooltips aanpassen door de ButtonField-eigenschappen aan te passen.
+
+**Zit er een limiet aan het aantal tooltips dat ik kan toevoegen?**  
+Hoewel er geen expliciete limiet is, kunnen de prestaties bij overmatig gebruik afnemen. Optimaliseer indien nodig.
+
+**Waar kan ik meer geavanceerde functies vinden in Aspose.PDF?**  
+Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

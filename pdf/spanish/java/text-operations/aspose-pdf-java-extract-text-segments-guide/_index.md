@@ -182,17 +182,17 @@ Ya ha aprendido a buscar y extraer segmentos de texto de archivos PDF con la pot
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para Java?**  
-   Aspose.PDF para Java es una biblioteca que permite a los desarrolladores crear, modificar y extraer información de documentos PDF mediante programación.
+**¿Qué es Aspose.PDF para Java?**  
+Aspose.PDF para Java es una biblioteca que permite a los desarrolladores crear, modificar y extraer información de documentos PDF mediante programación.
 
-2. **¿Cómo configuro Aspose.PDF en mi proyecto?**  
-   Inclúyalo como una dependencia de Maven o Gradle y asegúrese de tener la licencia adecuada si es necesario.
+**¿Cómo configuro Aspose.PDF en mi proyecto?**  
+Inclúyalo como una dependencia de Maven o Gradle y asegúrese de tener la licencia adecuada si es necesario.
 
-3. **¿Puedo utilizar Aspose.PDF para proyectos comerciales?**  
-   Sí, pero asegúrese de adquirir una licencia adecuada. [Supongamos](https://purchase.aspose.com/buy).
+**¿Puedo utilizar Aspose.PDF para proyectos comerciales?**  
+Sí, pero asegúrese de adquirir una licencia adecuada. [Supongamos](https://purchase.aspose.com/buy).
 
-4. **¿Cuáles son algunos problemas comunes al extraer texto de archivos PDF?**  
-   Los problemas comunes incluyen rutas de archivos incorrectas y dependencias faltantes.
+**¿Cuáles son algunos problemas comunes al extraer texto de archivos PDF?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y dependencias faltantes.
 
-5. **¿Cómo puedo mejorar el rendimiento de mi aplicación de procesamiento de PDF?**  
-   Optimice el uso de la memoria, procese en lotes y considere operaciones asincrónicas si corresponde.
+**¿Cómo puedo mejorar el rendimiento de mi aplicación de procesamiento de PDF?**  
+Optimice el uso de la memoria, procese en lotes y considere operaciones asincrónicas si corresponde.

@@ -151,20 +151,21 @@ Sau đây là những tình huống thực tế mà việc vẽ đường chéo 
 Bạn đã học cách sử dụng Aspose.PDF cho Java để tạo tài liệu PDF với các đường chéo trải dài toàn bộ trang. Tính năng này tăng cường tính hấp dẫn trực quan và chức năng của tài liệu. Tiếp theo, hãy khám phá các tính năng nâng cao hơn của Aspose.PDF hoặc tích hợp khả năng này vào một dự án lớn hơn để thấy được tiềm năng đầy đủ của nó.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng mã này cho các hình dạng khác không?**
-   Có, Aspose.PDF hỗ trợ nhiều đối tượng vẽ như hình chữ nhật, hình elip và hình đa giác.
 
-2. **Nếu các dòng của tôi không trải dài toàn bộ trang thì sao?**
-   Kiểm tra lại cài đặt lề của bạn và đảm bảo `Graph` kích thước phù hợp với kích thước toàn trang.
+**Tôi có thể sử dụng mã này cho các hình dạng khác không?**  
+Có, Aspose.PDF hỗ trợ nhiều đối tượng vẽ như hình chữ nhật, hình elip và hình đa giác.
 
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình này như thế nào?**
-   Bao quanh mã của bạn bằng các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
+**Nếu các dòng của tôi không trải dài toàn bộ trang thì sao?**  
+Kiểm tra lại cài đặt lề của bạn và đảm bảo `Graph` kích thước phù hợp với kích thước toàn trang.
 
-4. **Aspose.PDF có thể vẽ đường cong hoặc cung tròn không?**
-   Có, nó cung cấp các lớp để vẽ các hình dạng phức tạp ngoài các đường thẳng.
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình này như thế nào?**  
+Bao quanh mã của bạn bằng các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**
-   Các [Tài liệu Java Aspose.PDF](https://reference.aspose.com/pdf/java/) cung cấp hướng dẫn chi tiết và mẫu mã.
+**Aspose.PDF có thể vẽ đường cong hoặc cung tròn không?**  
+Có, nó cung cấp các lớp để vẽ các hình dạng phức tạp ngoài các đường thẳng.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**  
+Các [Tài liệu Java Aspose.PDF](https://reference.aspose.com/pdf/java/) cung cấp hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Java Aspose.PDF](https://reference.aspose.com/pdf/java/).

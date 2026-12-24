@@ -170,20 +170,20 @@ Ya dominas la configuración y personalización de permisos de PDF con Aspose.PD
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito principal de establecer permisos de PDF?**
-   Configurar permisos de PDF ayuda a controlar las acciones del usuario, protegiendo la integridad y la confidencialidad del documento.
+**¿Cuál es el propósito principal de establecer permisos de PDF?**  
+Configurar permisos de PDF ayuda a controlar las acciones del usuario, protegiendo la integridad y la confidencialidad del documento.
 
-2. **¿Puedo establecer varios permisos a la vez?**
-   Sí, puedes configurar varios permisos como imprimir, copiar y modificar simultáneamente usando `DocumentPrivilege`.
+**¿Puedo establecer varios permisos a la vez?**  
+Sí, puedes configurar varios permisos como imprimir, copiar y modificar simultáneamente usando `DocumentPrivilege`.
 
-3. **¿Cómo manejo los errores en la configuración de permisos?**
-   Asegúrese de seguir la secuencia correcta de métodos: primero vincule el PDF y luego configure los permisos.
+**¿Cómo manejo los errores en la configuración de permisos?**  
+Asegúrese de seguir la secuencia correcta de métodos: primero vincule el PDF y luego configure los permisos.
 
-4. **¿Es Aspose.PDF para .NET adecuado para el procesamiento de documentos a gran escala?**
-   Sí, con técnicas adecuadas de optimización del rendimiento, como el procesamiento por lotes y la gestión eficiente de la memoria.
+**¿Es Aspose.PDF para .NET adecuado para el procesamiento de documentos a gran escala?**  
+Sí, con técnicas adecuadas de optimización del rendimiento, como el procesamiento por lotes y la gestión eficiente de la memoria.
 
-5. **¿Dónde puedo encontrar funciones más avanzadas en Aspose.PDF?**
-   Echa un vistazo a la [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) para guías detalladas sobre cifrado, manejo de formularios y otras funcionalidades avanzadas.
+**¿Dónde puedo encontrar funciones más avanzadas en Aspose.PDF?**  
+Echa un vistazo a la [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) para guías detalladas sobre cifrado, manejo de formularios y otras funcionalidades avanzadas.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -148,16 +148,20 @@ Ready to get started? Implement this solution in your application today!
 
 ## FAQ Section
 
-1. **How do I handle large PDF files during conversion?**
-   - Process pages individually and optimize memory usage by disposing of objects promptly.
-2. **Can I convert multiple PDFs at once with Aspose.PDF?**
-   - Yes, iterate through file collections to batch process conversions.
-3. **What if the output PNG images are too large?**
-   - Reduce DPI settings or compress image files post-conversion for smaller sizes.
-4. **Is it possible to select pages dynamically rather than a fixed index?**
-   - Absolutely, loop through `document.Pages` and apply conditions to choose specific pages.
-5. **How do I troubleshoot file access errors?**
-   - Check file permissions and ensure paths are correctly specified in your code.
+**How do I handle large PDF files during conversion?**  
+Process pages individually and optimize memory usage by disposing of objects promptly.
+
+**Can I convert multiple PDFs at once with Aspose.PDF?**  
+Yes, iterate through file collections to batch process conversions.
+
+**What if the output PNG images are too large?**  
+Reduce DPI settings or compress image files post-conversion for smaller sizes.
+
+**Is it possible to select pages dynamically rather than a fixed index?**  
+Absolutely, loop through `document.Pages` and apply conditions to choose specific pages.
+
+**How do I troubleshoot file access errors?**  
+Check file permissions and ensure paths are correctly specified in your code.
 
 ## Resources
 

@@ -159,16 +159,20 @@ Wir empfehlen Ihnen, diese Lösungen zu implementieren und die weiteren Funktion
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich mehrere PDF-Dateien gleichzeitig?**
-   - Verarbeiten Sie jede Datei in einer Schleife und wenden Sie dabei die `DeleteAnnotations` Methode individuell.
-2. **Kann ich Anmerkungen selektiv nach Typ oder Eigenschaften löschen?**
-   - Ja, verwenden Sie bedingte Logik, um Anmerkungen vor dem Löschen zu filtern.
-3. **Was passiert, wenn meine Aspose.PDF-Lizenz während der Verarbeitung abläuft?**
-   - Stellen Sie sicher, dass Ihre Lizenz rechtzeitig erneuert wird, und erwägen Sie die Implementierung einer Fehlerbehandlung für solche Szenarien.
-4. **Gibt es Einschränkungen beim Ausführen dieses Codes auf Nicht-Windows-Systemen?**
-   - Aspose.PDF unterstützt die plattformübergreifende Entwicklung, aber testen Sie die Implementierung in Ihrer Zielumgebung.
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Nutzen Sie die Ressourcen des offiziellen Support-Forums oder der Dokumentation von Aspose, um Hilfe bei der Fehlerbehebung zu erhalten.
+**Wie verarbeite ich mehrere PDF-Dateien gleichzeitig?**  
+Verarbeiten Sie jede Datei in einer Schleife und wenden Sie dabei die `DeleteAnnotations` Methode individuell.
+
+**Kann ich Anmerkungen selektiv nach Typ oder Eigenschaften löschen?**  
+Ja, verwenden Sie bedingte Logik, um Anmerkungen vor dem Löschen zu filtern.
+
+**Was passiert, wenn meine Aspose.PDF-Lizenz während der Verarbeitung abläuft?**  
+Stellen Sie sicher, dass Ihre Lizenz rechtzeitig erneuert wird, und erwägen Sie die Implementierung einer Fehlerbehandlung für solche Szenarien.
+
+**Gibt es Einschränkungen beim Ausführen dieses Codes auf Nicht-Windows-Systemen?**  
+Aspose.PDF unterstützt die plattformübergreifende Entwicklung, aber testen Sie die Implementierung in Ihrer Zielumgebung.
+
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Nutzen Sie die Ressourcen des offiziellen Support-Forums oder der Dokumentation von Aspose, um Hilfe bei der Fehlerbehebung zu erhalten.
 
 ## Ressourcen
 

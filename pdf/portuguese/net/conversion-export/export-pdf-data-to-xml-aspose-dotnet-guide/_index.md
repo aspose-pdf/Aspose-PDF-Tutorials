@@ -137,16 +137,21 @@ Parabéns! Você aprendeu a exportar dados de formulários PDF para XML usando o
 Pronto para implementar esta solução? Experimente no seu próximo projeto e veja como ela transforma seus processos de tratamento de dados!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF?**
-   - Uma biblioteca abrangente para .NET que permite aos desenvolvedores criar, manipular e converter arquivos PDF programaticamente.
-2. **Posso exportar dados não-formulários de um PDF usando o Aspose.PDF?**
-   - Sim, mas você precisará de métodos como `PdfExtractor` ou técnicas de análise personalizadas para conteúdo não formatado.
-3. **O Aspose.PDF .NET é compatível com todas as versões do .NET Framework?**
-   - Embora suporte muitas versões, verifique sempre os detalhes de compatibilidade mais recentes em [Site da Aspose](https://reference.aspose.com/pdf/net/).
-4. **Quais são alguns problemas comuns ao exportar dados PDF para XML?**
-   - Problemas comuns incluem caminhos de arquivo incorretos, falta de permissões de gravação e PDFs não formatados que não contêm campos extraíveis.
-5. **Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**
-   - Considere processar em partes ou usar métodos assíncronos, se disponível, e sempre gerencie os recursos descartando os objetos adequadamente.
+
+**O que é Aspose.PDF?**  
+Uma biblioteca abrangente para .NET que permite aos desenvolvedores criar, manipular e converter arquivos PDF programaticamente.
+
+**Posso exportar dados não-formulários de um PDF usando o Aspose.PDF?**  
+Sim, mas você precisará de métodos como `PdfExtractor` ou técnicas de análise personalizadas para conteúdo não formatado.
+
+**O Aspose.PDF .NET é compatível com todas as versões do .NET Framework?**  
+Embora suporte muitas versões, verifique sempre os detalhes de compatibilidade mais recentes em [Site da Aspose](https://reference.aspose.com/pdf/net/).
+
+**Quais são alguns problemas comuns ao exportar dados PDF para XML?**  
+Problemas comuns incluem caminhos de arquivo incorretos, falta de permissões de gravação e PDFs não formatados que não contêm campos extraíveis.
+
+**Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**  
+Considere processar em partes ou usar métodos assíncronos, se disponível, e sempre gerencie os recursos descartando os objetos adequadamente.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

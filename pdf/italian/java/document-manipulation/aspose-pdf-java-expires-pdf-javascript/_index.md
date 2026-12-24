@@ -108,16 +108,22 @@ Seguire le best practice per la gestione della memoria Java aiuterà a mantenere
 In questo tutorial, abbiamo spiegato come aggiungere una data di scadenza ai PDF utilizzando Aspose.PDF per Java. Questa funzionalità è essenziale per gestire la validità dei documenti in diversi contesti professionali. 
 Per migliorare ulteriormente le tue competenze, valuta la possibilità di esplorare ulteriori funzionalità di Aspose.PDF, come le firme digitali o la compilazione di moduli. Ti invitiamo a sperimentare queste funzionalità e a integrarle nei tuoi progetti.
 ## Sezione FAQ
-1. **Qual è lo scopo di impostare una data di scadenza su un PDF?**
-   - Per controllare la validità del documento e garantire che venga utilizzato solo entro un intervallo di tempo specifico.
-2. **Posso usare Aspose.PDF gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita per esplorarne le funzionalità.
-3. **Come gestisco gli errori JavaScript nel PDF?**
-   - Verifica la sintassi dello script e testalo attentamente prima di incorporarlo nel PDF.
-4. **È possibile impostare date di scadenza diverse per più documenti?**
-   - Assolutamente sì. Personalizza la logica JavaScript per ogni documento in base alle tue esigenze.
-5. **Cosa succede se la mia organizzazione necessita di una licenza a lungo termine?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per esplorare le opzioni di licenza adatte alle esigenze aziendali.
+
+**Qual è lo scopo di impostare una data di scadenza su un PDF?**  
+Per controllare la validità del documento e garantire che venga utilizzato solo entro un intervallo di tempo specifico.
+
+**Posso usare Aspose.PDF gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita per esplorarne le funzionalità.
+
+**Come gestisco gli errori JavaScript nel PDF?**  
+Verifica la sintassi dello script e testalo attentamente prima di incorporarlo nel PDF.
+
+**È possibile impostare date di scadenza diverse per più documenti?**  
+Assolutamente sì. Personalizza la logica JavaScript per ogni documento in base alle tue esigenze.
+
+**Cosa succede se la mia organizzazione necessita di una licenza a lungo termine?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per esplorare le opzioni di licenza adatte alle esigenze aziendali.
+
 ## Risorse
 - **Documentazione**: Approfondisci le funzionalità di Aspose.PDF su [Documentazione di Aspose](https://reference.aspose.com/pdf/java/).
 - **Scaricamento**: Ottieni l'ultima versione di Aspose.PDF da [Qui](https://releases.aspose.com/pdf/java/).

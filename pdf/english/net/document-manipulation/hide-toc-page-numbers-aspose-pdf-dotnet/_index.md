@@ -135,16 +135,22 @@ To optimize performance when working with Aspose.PDF:
 By following this guide, you've learned how to hide page numbers from a TOC in your PDF documents using Aspose.PDF for .NET. This feature can enhance the readability and appearance of your documents, making them more professional and user-friendly.
 **Next Steps**: Try integrating these techniques into your projects or explore additional features offered by Aspose.PDF to further customize your PDFs.
 ## FAQ Section
-1. **Can I add page numbers later?**
-   - Yes, you can update the TOC settings to show page numbers if needed.
-2. **Is it possible to change TOC styles dynamically?**
-   - Absolutely, adjust `TocFormat` properties based on your requirements.
-3. **How do I handle large documents efficiently?**
-   - Use Aspose.PDF's efficient memory management features and process in chunks if necessary.
-4. **Can this be integrated with other .NET applications?**
-   - Yes, Aspose.PDF integrates seamlessly within any .NET application.
-5. **What are the licensing options for production use?**
-   - Visit [Aspose Purchase](https://purchase.aspose.com/buy) to explore various licensing options suitable for your needs.
+
+**Can I add page numbers later?**  
+Yes, you can update the TOC settings to show page numbers if needed.
+
+**Is it possible to change TOC styles dynamically?**  
+Absolutely, adjust `TocFormat` properties based on your requirements.
+
+**How do I handle large documents efficiently?**  
+Use Aspose.PDF's efficient memory management features and process in chunks if necessary.
+
+**Can this be integrated with other .NET applications?**  
+Yes, Aspose.PDF integrates seamlessly within any .NET application.
+
+**What are the licensing options for production use?**  
+Visit [Aspose Purchase](https://purchase.aspose.com/buy) to explore various licensing options suitable for your needs.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/net/)

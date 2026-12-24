@@ -153,20 +153,20 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet belemerü
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, ingyenes próbaverzióval tesztelheti a funkcióit.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, ingyenes próbaverzióval tesztelheti a funkcióit.
 
-2. **Lehetséges az oldalak tömeges átrendezése?**
-   - Abszolút! A `MakeBooklet` A metódus hatékonyan kezel több oldalkészletet.
+**Lehetséges az oldalak tömeges átrendezése?**  
+Abszolút! A `MakeBooklet` A metódus hatékonyan kezel több oldalkészletet.
 
-3. **Milyen fájlformátumokat támogat az Aspose.PDF?**
-   - A PDF mellett támogatja a DOCX és az XLSX formátumokat is konvertálási célokra.
+**Milyen fájlformátumokat támogat az Aspose.PDF?**  
+A PDF mellett támogatja a DOCX és az XLSX formátumokat is konvertálási célokra.
 
-4. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Optimalizálja a memóriahasználatot kisebb darabokban történő feldolgozással, ha szükséges.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Optimalizálja a memóriahasználatot kisebb darabokban történő feldolgozással, ha szükséges.
 
-5. **Testreszabhatom az oldalak megjelenését?**
-   - Igen, az Aspose.PDF kiterjedt API-jával különféle formázási beállításokat alkalmazhatsz.
+**Testreszabhatom az oldalak megjelenését?**  
+Igen, az Aspose.PDF kiterjedt API-jával különféle formázási beállításokat alkalmazhatsz.
 
 ## Erőforrás
 

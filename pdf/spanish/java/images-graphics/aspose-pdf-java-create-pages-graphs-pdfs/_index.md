@@ -156,16 +156,21 @@ En este tutorial, aprendiste a usar Aspose.PDF para Java para crear páginas en 
 ¡Le invitamos a intentar implementar estas soluciones en sus proyectos y ver cómo pueden transformar sus capacidades de manejo de documentos!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para Java?**
-   - Es una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos PDF mediante programación utilizando Java.
-2. **¿Cómo agrego texto al gráfico en Aspose.PDF?**
-   - Utilice el `TextFragment` clase para agregar anotaciones textuales o etiquetas dentro de sus gráficos.
-3. **¿Puedo personalizar colores más allá de las opciones básicas como el rojo?**
-   - Sí, puedes definir valores de color personalizados usando parámetros RGB con `Color.fromRgb()` método.
-4. **¿Cuáles son los errores más comunes al agregar formas?**
-   - Asegúrese de que las dimensiones no excedan los límites de la página y verifique que todos los elementos estén referenciados correctamente en la estructura del documento.
-5. **¿Cómo manejo la licencia para Aspose.PDF?**
-   - Siga las pautas de su sitio web para adquirir una prueba gratuita, una licencia temporal u opciones de compra.
+
+**¿Qué es Aspose.PDF para Java?**  
+Es una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos PDF mediante programación utilizando Java.
+
+**¿Cómo agrego texto al gráfico en Aspose.PDF?**  
+Utilice el `TextFragment` clase para agregar anotaciones textuales o etiquetas dentro de sus gráficos.
+
+**¿Puedo personalizar colores más allá de las opciones básicas como el rojo?**  
+Sí, puedes definir valores de color personalizados usando parámetros RGB con `Color.fromRgb()` método.
+
+**¿Cuáles son los errores más comunes al agregar formas?**  
+Asegúrese de que las dimensiones no excedan los límites de la página y verifique que todos los elementos estén referenciados correctamente en la estructura del documento.
+
+**¿Cómo manejo la licencia para Aspose.PDF?**  
+Siga las pautas de su sitio web para adquirir una prueba gratuita, una licencia temporal u opciones de compra.
 
 ## Recursos
 - [Documentación de Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

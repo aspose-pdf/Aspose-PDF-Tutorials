@@ -142,16 +142,21 @@ Du har bemästrat export av PDF-formulärdata till XFDF med hjälp av Aspose.PDF
 - Utforska ytterligare funktioner som erbjuds av Aspose.PDF, som dokumentmanipulation eller konvertering.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, börja med en gratis provperiod och begär en tillfällig licens om det behövs.
-2. **Hur hanterar jag PDF-filer som inte går att fylla i?**
-   - Icke-ifyllbara PDF-filer kan inte exporteras till XFDF eftersom de saknar formulärfält. Se till att din PDF är ifyllbar innan du försöker exportera.
-3. **Vilka filformat kan Aspose.PDF konverteras från eller till?**
-   - Utöver PDF stöder Aspose.PDF olika dokumentformat, inklusive Word och Excel.
-4. **Påverkar export av data den ursprungliga PDF-filen?**
-   - Nej, export ändrar inte den ursprungliga PDF-filen; information extraheras utan att källfilen ändras.
-5. **Vad händer om min utdata-XFDF är tom?**
-   - Se till att din PDF-fil innehåller formulärfält med inmatad data. Tomma eller icke-ifyllbara formulär resulterar i en tom XFDF.
+
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, börja med en gratis provperiod och begär en tillfällig licens om det behövs.
+
+**Hur hanterar jag PDF-filer som inte går att fylla i?**  
+Icke-ifyllbara PDF-filer kan inte exporteras till XFDF eftersom de saknar formulärfält. Se till att din PDF är ifyllbar innan du försöker exportera.
+
+**Vilka filformat kan Aspose.PDF konverteras från eller till?**  
+Utöver PDF stöder Aspose.PDF olika dokumentformat, inklusive Word och Excel.
+
+**Påverkar export av data den ursprungliga PDF-filen?**  
+Nej, export ändrar inte den ursprungliga PDF-filen; information extraheras utan att källfilen ändras.
+
+**Vad händer om min utdata-XFDF är tom?**  
+Se till att din PDF-fil innehåller formulärfält med inmatad data. Tomma eller icke-ifyllbara formulär resulterar i en tom XFDF.
 
 ## Resurser
 För ytterligare läsning och resurser, utforska:

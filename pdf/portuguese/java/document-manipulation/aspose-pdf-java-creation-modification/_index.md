@@ -162,16 +162,21 @@ Utilizando o Aspose.PDF para Java, você pode criar e modificar documentos PDF f
 Pronto para mergulhar mais fundo? Visite o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para funcionalidades mais avançadas e comece a transformar suas capacidades de processamento de PDF hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com documentos grandes de forma eficiente?** 
-   Divida as tarefas em operações menores e mais gerenciáveis e processe-as em partes.
-2. **Posso personalizar layouts de página?**
-   Sim, o Aspose.PDF oferece amplas opções de personalização de layout.
-3. **E se meu PDF tiver informações confidenciais?**
-   Considere usar os recursos de criptografia fornecidos pelo Aspose.PDF para proteger seus documentos.
-4. **Existe uma maneira de automatizar tarefas repetitivas com o Aspose.PDF?**
-   Automatize fluxos de trabalho usando processamento em lote e recursos de script.
-5. **Como posso solucionar problemas de licenciamento?**
-   Certifique-se de ter definido a licença corretamente; consulte [Guia de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Como lidar com documentos grandes de forma eficiente?**  
+Divida as tarefas em operações menores e mais gerenciáveis e processe-as em partes.
+
+**Posso personalizar layouts de página?**  
+Sim, o Aspose.PDF oferece amplas opções de personalização de layout.
+
+**E se meu PDF tiver informações confidenciais?**  
+Considere usar os recursos de criptografia fornecidos pelo Aspose.PDF para proteger seus documentos.
+
+**Existe uma maneira de automatizar tarefas repetitivas com o Aspose.PDF?**  
+Automatize fluxos de trabalho usando processamento em lote e recursos de script.
+
+**Como posso solucionar problemas de licenciamento?**  
+Certifique-se de ter definido a licença corretamente; consulte [Guia de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Recursos
 - **Documentação**: Explore mais em [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

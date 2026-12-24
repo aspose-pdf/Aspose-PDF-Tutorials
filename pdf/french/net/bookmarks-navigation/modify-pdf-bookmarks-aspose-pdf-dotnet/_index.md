@@ -156,20 +156,20 @@ Prêt à passer à l'étape suivante ? Mettez en œuvre ces solutions dans vos 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF si mon projet utilise .NET Core ?**  
-   Utilisez la CLI .NET avec `dotnet add package Aspose.PDF`.
+**Comment installer Aspose.PDF si mon projet utilise .NET Core ?**  
+Utilisez la CLI .NET avec `dotnet add package Aspose.PDF`.
 
-2. **Puis-je modifier plusieurs signets à la fois ?**  
-   Oui, utilisez une boucle pour parcourir et modifier chaque signet selon vos besoins.
+**Puis-je modifier plusieurs signets à la fois ?**  
+Oui, utilisez une boucle pour parcourir et modifier chaque signet selon vos besoins.
 
-3. **Que dois-je faire si le titre du signet n'existe pas ?**  
-   Assurez-vous que votre entrée correspond aux titres existants ou gérez les exceptions de manière appropriée dans votre code.
+**Que dois-je faire si le titre du signet n'existe pas ?**  
+Assurez-vous que votre entrée correspond aux titres existants ou gérez les exceptions de manière appropriée dans votre code.
 
-4. **Aspose.PDF pour .NET est-il compatible avec toutes les versions de .NET Framework ?**  
-   Il prend en charge divers frameworks .NET ; vérifiez les détails de compatibilité sur [Site officiel d'Aspose](https://reference.aspose.com/pdf/net/).
+**Aspose.PDF pour .NET est-il compatible avec toutes les versions de .NET Framework ?**  
+Il prend en charge divers frameworks .NET ; vérifiez les détails de compatibilité sur [Site officiel d'Aspose](https://reference.aspose.com/pdf/net/).
 
-5. **Comment puis-je optimiser les performances lors du traitement de fichiers PDF volumineux ?**  
-   Tenez compte des opérations par lots et des pratiques de gestion de la mémoire appropriées comme indiqué ci-dessus.
+**Comment puis-je optimiser les performances lors du traitement de fichiers PDF volumineux ?**  
+Tenez compte des opérations par lots et des pratiques de gestion de la mémoire appropriées comme indiqué ci-dessus.
 
 ## Ressources
 

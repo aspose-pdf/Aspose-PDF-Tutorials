@@ -121,16 +121,21 @@ Para optimizar el rendimiento:
 ¿Listo para llevar tus habilidades de gestión documental al siguiente nivel? ¡Implementa esta solución hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo dividir archivos PDF sin una licencia completa?**
-   - Sí, usando una versión de prueba gratuita, aunque con algunas limitaciones.
-2. **¿Cómo manejo los errores durante las operaciones de transmisión de archivos?**
-   - Utilice bloques try-catch para gestionar excepciones con elegancia.
-3. **¿Qué pasa si mi aplicación falla al manejar archivos grandes?**
-   - Optimice el uso de la memoria procesando en fragmentos o aumentando el tamaño del búfer.
-4. **¿Es posible dividir archivos PDF en páginas no consecutivas?**
-   - Sí, utilizando métodos como `Extract` con números de página específicos.
-5. **¿Cómo integro Aspose.PDF con otros sistemas?**
-   - Utilice su compatibilidad API para conectarse con bases de datos y servicios web.
+
+**¿Puedo dividir archivos PDF sin una licencia completa?**  
+Sí, usando una versión de prueba gratuita, aunque con algunas limitaciones.
+
+**¿Cómo manejo los errores durante las operaciones de transmisión de archivos?**  
+Utilice bloques try-catch para gestionar excepciones con elegancia.
+
+**¿Qué pasa si mi aplicación falla al manejar archivos grandes?**  
+Optimice el uso de la memoria procesando en fragmentos o aumentando el tamaño del búfer.
+
+**¿Es posible dividir archivos PDF en páginas no consecutivas?**  
+Sí, utilizando métodos como `Extract` con números de página específicos.
+
+**¿Cómo integro Aspose.PDF con otros sistemas?**  
+Utilice su compatibilidad API para conectarse con bases de datos y servicios web.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

@@ -138,20 +138,20 @@ Verken vervolgens de geavanceerdere functies van Aspose.PDF voor .NET en overwee
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met dubbele veldnamen in PDF-formulieren?**
-   - Gebruik `PdfFileEditor` met `KeepFieldsUnique = true`.
+**Hoe ga ik om met dubbele veldnamen in PDF-formulieren?**  
+Gebruik `PdfFileEditor` met `KeepFieldsUnique = true`.
 
-2. **Kan Aspose.PDF voor .NET meer dan twee PDF-bestanden tegelijk samenvoegen?**
-   - Ja, door een reeks bestandspaden door te geven aan de `Concatenate` methode.
+**Kan Aspose.PDF voor .NET meer dan twee PDF-bestanden tegelijk samenvoegen?**  
+Ja, door een reeks bestandspaden door te geven aan de `Concatenate` methode.
 
-3. **Wat moet ik doen als ik een geheugenprobleem tegenkom tijdens het verwerken van grote PDF-bestanden?**
-   - Optimaliseer het gebruik van bronnen en overweeg om taken op te splitsen in kleinere batches.
+**Wat moet ik doen als ik een geheugenprobleem tegenkom tijdens het verwerken van grote PDF-bestanden?**  
+Optimaliseer het gebruik van bronnen en overweeg om taken op te splitsen in kleinere batches.
 
-4. **Is er ondersteuning voor niet-Latijnse tekens in veldnamen bij gebruik van Aspose.PDF?**
-   - Ja, Aspose.PDF ondersteunt Unicode-tekens.
+**Is er ondersteuning voor niet-Latijnse tekens in veldnamen bij gebruik van Aspose.PDF?**  
+Ja, Aspose.PDF ondersteunt Unicode-tekens.
 
-5. **Hoe kan ik het samenvoegen van PDF-formulieren in een CI/CD-pijplijn automatiseren?**
-   - Integreer Aspose.PDF voor .NET met uw buildscripts om het proces te stroomlijnen.
+**Hoe kan ik het samenvoegen van PDF-formulieren in een CI/CD-pijplijn automatiseren?**  
+Integreer Aspose.PDF voor .NET met uw buildscripts om het proces te stroomlijnen.
 
 ## Bronnen
 

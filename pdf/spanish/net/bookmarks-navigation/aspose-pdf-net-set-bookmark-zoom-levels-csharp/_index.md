@@ -122,16 +122,21 @@ Implementar el zoom de marcadores puede ser increíblemente útil en varios esce
 - Explore otras opciones de personalización disponibles en la biblioteca Aspose.PDF.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**
-   - Instálelo mediante NuGet e importe los espacios de nombres necesarios en su proyecto.
-2. **¿Puedo configurar diferentes niveles de zoom para múltiples marcadores?**
-   - Sí, crear por separado `OutlineItemCollection` objetos con distintos `XYZExplicitDestination` ajustes.
-3. **¿Qué significa el parámetro '0' en XYZExplicitDestination?**
-   - Representa la vista de página completa (nivel de zoom 0).
-4. **¿Es posible aplicar esta función a archivos PDF recién creados?**
-   - ¡Claro! Puedes añadir marcadores y configurar el zoom durante el proceso de creación.
-5. **¿Dónde puedo encontrar funciones más avanzadas de Aspose.PDF?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para una guía completa.
+
+**¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**  
+Instálelo mediante NuGet e importe los espacios de nombres necesarios en su proyecto.
+
+**¿Puedo configurar diferentes niveles de zoom para múltiples marcadores?**  
+Sí, crear por separado `OutlineItemCollection` objetos con distintos `XYZExplicitDestination` ajustes.
+
+**¿Qué significa el parámetro '0' en XYZExplicitDestination?**  
+Representa la vista de página completa (nivel de zoom 0).
+
+**¿Es posible aplicar esta función a archivos PDF recién creados?**  
+¡Claro! Puedes añadir marcadores y configurar el zoom durante el proceso de creación.
+
+**¿Dónde puedo encontrar funciones más avanzadas de Aspose.PDF?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para una guía completa.
 
 ## Recursos
 - **Documentación**: [Documentos PDF .NET de Aspose](https://reference.aspose.com/pdf/net/)

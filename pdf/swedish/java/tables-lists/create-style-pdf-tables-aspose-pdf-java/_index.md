@@ -177,9 +177,12 @@ den här handledningen har vi utforskat hur man skapar och formaterar PDF-tabell
 Nästa steg kan innefatta att experimentera med ytterligare dokumentelement eller integrera lösningen i större system. Börja implementera och se hur det förändrar din dokumentgenereringsprocess!
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.PDF för Java i ett kommersiellt projekt?**
-   - Ja, men du måste köpa en licens för kommersiellt bruk.
-2. **Hur hanterar jag stora bord effektivt?**
-   - Överväg att optimera dina datastrukturer och minimera operationer inom loopar.
-3. **Finns det stöd för flerspråkiga PDF-filer?**
-   - Ja, Aspose.PDF stöder flera språk; se till att textkodningen är korrekt inställd.
+
+**Kan jag använda Aspose.PDF för Java i ett kommersiellt projekt?**  
+Ja, men du måste köpa en licens för kommersiellt bruk.
+
+**Hur hanterar jag stora bord effektivt?**  
+Överväg att optimera dina datastrukturer och minimera operationer inom loopar.
+
+**Finns det stöd för flerspråkiga PDF-filer?**  
+Ja, Aspose.PDF stöder flera språk; se till att textkodningen är korrekt inställd.

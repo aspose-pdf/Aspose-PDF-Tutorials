@@ -132,16 +132,20 @@ Pour développer vos compétences, explorez toutes les fonctionnalités d'Aspose
   
 ## Section FAQ
 
-1. **Puis-je déplacer plusieurs champs à la fois ?**
-   - Oui, vous pouvez parcourir une collection de champs pour ajuster leurs positions en une seule fois.
-2. **Que se passe-t-il si la nouvelle position est en dehors des limites de la page ?**
-   - Assurez-vous que vos coordonnées sont dans les dimensions de la page PDF pour éviter les problèmes de mise en page.
-3. **Comment gérer les PDF cryptés ?**
-   - Utiliser `Document.Decrypt()` avant d'effectuer des modifications, à condition que vous disposiez des droits d'accès.
-4. **Cela peut-il être fait avec des PDF créés dans d’autres logiciels ?**
-   - Oui, Aspose.PDF prend en charge une large gamme de formats PDF provenant de diverses applications.
-5. **Est-il possible de revenir aux positions des champs ?**
-   - Gardez une trace des coordonnées d'origine ou enregistrez les versions pour annuler les modifications si nécessaire.
+**Puis-je déplacer plusieurs champs à la fois ?**  
+Oui, vous pouvez parcourir une collection de champs pour ajuster leurs positions en une seule fois.
+
+**Que se passe-t-il si la nouvelle position est en dehors des limites de la page ?**  
+Assurez-vous que vos coordonnées sont dans les dimensions de la page PDF pour éviter les problèmes de mise en page.
+
+**Comment gérer les PDF cryptés ?**  
+Utiliser `Document.Decrypt()` avant d'effectuer des modifications, à condition que vous disposiez des droits d'accès.
+
+**Cela peut-il être fait avec des PDF créés dans d’autres logiciels ?**  
+Oui, Aspose.PDF prend en charge une large gamme de formats PDF provenant de diverses applications.
+
+**Est-il possible de revenir aux positions des champs ?**  
+Gardez une trace des coordonnées d'origine ou enregistrez les versions pour annuler les modifications si nécessaire.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/)

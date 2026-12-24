@@ -148,20 +148,20 @@ Prêt à approfondir vos connaissances ? Essayez de mettre en œuvre vos soluti
 
 ## Section FAQ
 
-1. **Comment personnaliser l'alignement du texte dans un PDF à l'aide d'Aspose.PDF ?**
-   - Utiliser `TextState.HorizontalAlignment` propriété pour aligner le texte à gauche, au centre ou à droite.
+**Comment personnaliser l'alignement du texte dans un PDF à l'aide d'Aspose.PDF ?**  
+Utiliser `TextState.HorizontalAlignment` propriété pour aligner le texte à gauche, au centre ou à droite.
 
-2. **Puis-je ajouter plusieurs pages avec différents types de contenu (par exemple, des images et des tableaux) au même document ?**
-   - Oui, utilisez des méthodes comme `Page.Paragraphs.Add()` pour ajouter différents types de contenu à chaque page individuellement.
+**Puis-je ajouter plusieurs pages avec différents types de contenu (par exemple, des images et des tableaux) au même document ?**  
+Oui, utilisez des méthodes comme `Page.Paragraphs.Add()` pour ajouter différents types de contenu à chaque page individuellement.
 
-3. **Est-il possible d'enregistrer un PDF dans d'autres formats que PDF en utilisant Aspose.PDF ?**
-   - Bien que principalement conçu pour la manipulation de PDF, certaines fonctionnalités de conversion sont disponibles ; reportez-vous à la documentation pour plus de détails.
+**Est-il possible d'enregistrer un PDF dans d'autres formats que PDF en utilisant Aspose.PDF ?**  
+Bien que principalement conçu pour la manipulation de PDF, certaines fonctionnalités de conversion sont disponibles ; reportez-vous à la documentation pour plus de détails.
 
-4. **Comment gérer de grands ensembles de données lors de la génération de PDF ?**
-   - Utilisez la pagination et optimisez les stratégies de chargement des données pour gérer efficacement la mémoire.
+**Comment gérer de grands ensembles de données lors de la génération de PDF ?**  
+Utilisez la pagination et optimisez les stratégies de chargement des données pour gérer efficacement la mémoire.
 
-5. **Que faire si mon texte ne rentre pas dans les limites d’une page ?**
-   - Ajustez le positionnement de votre texte ou utilisez les fonctionnalités de pagination automatique fournies par Aspose.PDF.
+**Que faire si mon texte ne rentre pas dans les limites d’une page ?**  
+Ajustez le positionnement de votre texte ou utilisez les fonctionnalités de pagination automatique fournies par Aspose.PDF.
 
 ## Ressources
 

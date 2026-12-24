@@ -132,16 +132,20 @@ Sẵn sàng nâng cao ứng dụng của bạn? Hãy triển khai giải pháp n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi trong quá trình nhập XML như thế nào?**
-   - Đảm bảo rằng cấu trúc tệp XML của bạn phù hợp với các trường PDF và kiểm tra các ngoại lệ do thư viện đưa ra.
-2. **Tôi có thể sử dụng Aspose.PDF cho các định dạng dữ liệu khác không?**
-   - Có, ngoài XML, nó còn hỗ trợ nhiều định dạng khác nhau như JSON, CSV, v.v.
-3. **Nếu tệp XML của tôi quá lớn thì sao?**
-   - Hãy cân nhắc việc chia nhỏ tệp hoặc tối ưu hóa cấu trúc của tệp để cải thiện hiệu suất.
-4. **Có hỗ trợ nhiều phiên bản PDF khác nhau không?**
-   - Aspose.PDF hỗ trợ nhiều phiên bản và thông số kỹ thuật PDF.
-5. **Tôi có thể sửa đổi các biểu mẫu hiện có bằng phương pháp này không?**
-   - Có, bạn có thể điền và sửa đổi các biểu mẫu hiện có bằng cùng một cách.
+**Tôi phải xử lý lỗi trong quá trình nhập XML như thế nào?**  
+Đảm bảo rằng cấu trúc tệp XML của bạn phù hợp với các trường PDF và kiểm tra các ngoại lệ do thư viện đưa ra.
+
+**Tôi có thể sử dụng Aspose.PDF cho các định dạng dữ liệu khác không?**  
+Có, ngoài XML, nó còn hỗ trợ nhiều định dạng khác nhau như JSON, CSV, v.v.
+
+**Nếu tệp XML của tôi quá lớn thì sao?**  
+Hãy cân nhắc việc chia nhỏ tệp hoặc tối ưu hóa cấu trúc của tệp để cải thiện hiệu suất.
+
+**Có hỗ trợ nhiều phiên bản PDF khác nhau không?**  
+Aspose.PDF hỗ trợ nhiều phiên bản và thông số kỹ thuật PDF.
+
+**Tôi có thể sửa đổi các biểu mẫu hiện có bằng phương pháp này không?**  
+Có, bạn có thể điền và sửa đổi các biểu mẫu hiện có bằng cùng một cách.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

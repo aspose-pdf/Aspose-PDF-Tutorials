@@ -159,20 +159,20 @@ Explore further features offered by Aspose.PDF, such as adding different types o
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   - A powerful library for creating and manipulating PDF files in .NET applications.
-   
-2. **How do I handle licensing with Aspose.PDF?**
-   - Start with a free trial or request a temporary license to test the full features before purchasing.
+**What is Aspose.PDF for .NET?**  
+A powerful library for creating and manipulating PDF files in .NET applications.
 
-3. **Can I add other types of annotations besides free text?**
-   - Yes, Aspose.PDF supports various annotation types like stamps, highlights, and underlines.
+**How do I handle licensing with Aspose.PDF?**  
+Start with a free trial or request a temporary license to test the full features before purchasing.
 
-4. **Is there support for multi-page PDFs?**
-   - Absolutely! You can annotate any page in a multi-page document using the same methods.
+**Can I add other types of annotations besides free text?**  
+Yes, Aspose.PDF supports various annotation types like stamps, highlights, and underlines.
 
-5. **What are some common issues when adding annotations?**
-   - Ensure paths are correctly specified, and verify that your input PDF is not read-only or corrupted.
+**Is there support for multi-page PDFs?**  
+Absolutely! You can annotate any page in a multi-page document using the same methods.
+
+**What are some common issues when adding annotations?**  
+Ensure paths are correctly specified, and verify that your input PDF is not read-only or corrupted.
 
 ## Resources
 

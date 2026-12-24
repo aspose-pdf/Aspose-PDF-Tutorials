@@ -97,16 +97,22 @@ Aprendió a formatear cadenas HTML en sus documentos PDF con Aspose.PDF para .NE
 - Integre esta función en sus aplicaciones existentes y pruebe su potencial.
 **Llamada a la acción:** ¡Implemente estos pasos hoy para ver cómo Aspose.PDF puede mejorar sus capacidades de manejo de PDF!
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca sólida que permite a los desarrolladores crear, modificar y convertir archivos PDF dentro de aplicaciones .NET.
-2. **¿Cómo instalo Aspose.PDF en mi proyecto?**
-   - Utilice el Administrador de paquetes NuGet o los comandos CLI de .NET proporcionados anteriormente para agregarlo a su solución.
-3. **¿Puedo utilizar fuentes personalizadas con HtmlFragment?**
-   - Sí, siempre que sean accesibles en su sistema y estén referenciados correctamente mediante `FontRepository.FindFont()`.
-4. **¿Cuáles son los errores comunes al formatear HTML en archivos PDF?**
-   - Es posible que las etiquetas HTML o propiedades CSS no compatibles no se visualicen correctamente. Consulte la documentación de Aspose.PDF para conocer las funciones compatibles.
-5. **¿Tiene algún costo utilizar Aspose.PDF?**
-   - Hay una prueba gratuita disponible, pero se requiere una licencia para su uso en producción. Considere adquirir una licencia temporal o completa del [Página de compra de Aspose](https://purchase.aspose.com/buy).
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca sólida que permite a los desarrolladores crear, modificar y convertir archivos PDF dentro de aplicaciones .NET.
+
+**¿Cómo instalo Aspose.PDF en mi proyecto?**  
+Utilice el Administrador de paquetes NuGet o los comandos CLI de .NET proporcionados anteriormente para agregarlo a su solución.
+
+**¿Puedo utilizar fuentes personalizadas con HtmlFragment?**  
+Sí, siempre que sean accesibles en su sistema y estén referenciados correctamente mediante `FontRepository.FindFont()`.
+
+**¿Cuáles son los errores comunes al formatear HTML en archivos PDF?**  
+Es posible que las etiquetas HTML o propiedades CSS no compatibles no se visualicen correctamente. Consulte la documentación de Aspose.PDF para conocer las funciones compatibles.
+
+**¿Tiene algún costo utilizar Aspose.PDF?**  
+Hay una prueba gratuita disponible, pero se requiere una licencia para su uso en producción. Considere adquirir una licencia temporal o completa del [Página de compra de Aspose](https://purchase.aspose.com/buy).
+
 ## Recursos
 - **Documentación:** [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Descargar:** [Últimos lanzamientos](https://releases.aspose.com/pdf/net/)

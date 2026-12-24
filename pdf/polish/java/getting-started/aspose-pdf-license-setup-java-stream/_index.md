@@ -155,20 +155,20 @@ tym samouczku nauczyłeś się, jak ustawić licencję Aspose.PDF za pomocą str
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel ustawiania licencji za pomocą strumienia?**
-   - Umożliwia ładowanie licencji bezpośrednio z pamięci, co jest przydatne w środowiskach o ograniczonych możliwościach.
+**Jaki jest cel ustawiania licencji za pomocą strumienia?**  
+Umożliwia ładowanie licencji bezpośrednio z pamięci, co jest przydatne w środowiskach o ograniczonych możliwościach.
 
-2. **Jak poradzić sobie z wyjątkami „nie znaleziono pliku” w Aspose.PDF?**
-   - Używać `FileNotFoundException` w celu przechwytywania i rejestrowania błędów związanych z nieprawidłowymi ścieżkami.
+**Jak poradzić sobie z wyjątkami „nie znaleziono pliku” w Aspose.PDF?**  
+Używać `FileNotFoundException` w celu przechwytywania i rejestrowania błędów związanych z nieprawidłowymi ścieżkami.
 
-3. **Czy mogę używać Aspose.PDF dla Java bez licencji?**
-   - Tak, ale będzie działać w trybie ewaluacyjnym z ograniczeniami funkcjonalności.
+**Czy mogę używać Aspose.PDF dla Java bez licencji?**  
+Tak, ale będzie działać w trybie ewaluacyjnym z ograniczeniami funkcjonalności.
 
-4. **Jakie są korzyści z licencjonowania przy wykorzystaniu strumieni?**
-   - Strumienie zapewniają elastyczność w środowiskach, w których bezpośredni dostęp do plików nie jest możliwy.
+**Jakie są korzyści z licencjonowania przy wykorzystaniu strumieni?**  
+Strumienie zapewniają elastyczność w środowiskach, w których bezpośredni dostęp do plików nie jest możliwy.
 
-5. **Jak zoptymalizować wydajność pracy z dużymi plikami PDF?**
-   - Stosuj efektywne techniki zarządzania pamięcią i zadbaj o prawidłowe czyszczenie zasobów.
+**Jak zoptymalizować wydajność pracy z dużymi plikami PDF?**  
+Stosuj efektywne techniki zarządzania pamięcią i zadbaj o prawidłowe czyszczenie zasobów.
 
 ## Zasoby
 

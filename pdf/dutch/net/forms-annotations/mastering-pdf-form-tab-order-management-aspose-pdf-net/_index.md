@@ -178,14 +178,15 @@ In deze tutorial hebben we onderzocht hoe je de tabvolgorde van formuliervelden 
 Klaar om je PDF-beheervaardigheden naar een hoger niveau te tillen? Probeer deze oplossing vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Wat is tabvolgorde in PDF-formulieren?**
-   Tabvolgorde verwijst naar de volgorde waarin formuliervelden worden geopend wanneer gebruikers er met de Tab-toets doorheen navigeren.
 
-2. **Kan ik Aspose.PDF voor .NET gebruiken met andere programmeertalen?**
-   Aspose.PDF biedt vergelijkbare functionaliteit op verschillende platforms, maar deze tutorial richt zich specifiek op C#- en .NET-omgevingen.
+**Wat is tabvolgorde in PDF-formulieren?**  
+Tabvolgorde verwijst naar de volgorde waarin formuliervelden worden geopend wanneer gebruikers er met de Tab-toets doorheen navigeren.
 
-3. **Hoe los ik problemen op met het opslaan van tabvolgorde-instellingen?**
-   Zorg ervoor dat het document wordt opgeslagen nadat de tabvolgorde is ingesteld. Controleer op fouten tijdens het opslaan of controleer of u schrijfrechten hebt voor de uitvoermap.
+**Kan ik Aspose.PDF voor .NET gebruiken met andere programmeertalen?**  
+Aspose.PDF biedt vergelijkbare functionaliteit op verschillende platforms, maar deze tutorial richt zich specifiek op C#- en .NET-omgevingen.
 
-4. **Is Aspose.PDF gratis te gebruiken?**
-   Hoewel er een gratis proefversie beschikbaar is, moet u voor volledige functionaliteit een licentie kopen of een tijdelijke licentie verkrijgen. [Aspose's site](https://purchase.aspose.com/).
+**Hoe los ik problemen op met het opslaan van tabvolgorde-instellingen?**  
+Zorg ervoor dat het document wordt opgeslagen nadat de tabvolgorde is ingesteld. Controleer op fouten tijdens het opslaan of controleer of u schrijfrechten hebt voor de uitvoermap.
+
+**Is Aspose.PDF gratis te gebruiken?**  
+Hoewel er een gratis proefversie beschikbaar is, moet u voor volledige functionaliteit een licentie kopen of een tijdelijke licentie verkrijgen. [Aspose's site](https://purchase.aspose.com/).

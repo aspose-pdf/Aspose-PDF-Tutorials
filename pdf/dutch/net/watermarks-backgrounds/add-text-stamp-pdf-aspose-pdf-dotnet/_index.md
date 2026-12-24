@@ -142,16 +142,20 @@ In deze tutorial heb je geleerd hoe je een tekststempel toevoegt aan PDF-bestand
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF?**
-   - .NET Framework 4.0+ of .NET Core/.NET 5+ is vereist.
-2. **Kan ik in plaats van tekst ook afbeeldingen toevoegen aan een stempel?**
-   - Ja, je kunt gebruiken `stamp.BindImage` om een afbeeldingsstempel in te stellen.
-3. **Hoe verwijder ik een stempel uit een PDF?**
-   - Aspose.PDF biedt geen directe ondersteuning voor het verwijderen van stempels. U kunt overwegen het document opnieuw te verwerken zonder de ongewenste stempel toe te voegen.
-4. **Zijn er beperkingen aan de bestandsgrootte bij gebruik van Aspose.PDF voor .NET?**
-   - Hoewel de prestaties over het algemeen robuust zijn, kunnen ze bij zeer grote bestanden variëren.
-5. **Waar kan ik meer gedetailleerde documentatie vinden?**
-   - Bezoek [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/).
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF?**  
+.NET Framework 4.0+ of .NET Core/.NET 5+ is vereist.
+
+**Kan ik in plaats van tekst ook afbeeldingen toevoegen aan een stempel?**  
+Ja, je kunt gebruiken `stamp.BindImage` om een afbeeldingsstempel in te stellen.
+
+**Hoe verwijder ik een stempel uit een PDF?**  
+Aspose.PDF biedt geen directe ondersteuning voor het verwijderen van stempels. U kunt overwegen het document opnieuw te verwerken zonder de ongewenste stempel toe te voegen.
+
+**Zijn er beperkingen aan de bestandsgrootte bij gebruik van Aspose.PDF voor .NET?**  
+Hoewel de prestaties over het algemeen robuust zijn, kunnen ze bij zeer grote bestanden variëren.
+
+**Waar kan ik meer gedetailleerde documentatie vinden?**  
+Bezoek [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/).
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF voor .NET-documenten](https://reference.aspose.com/pdf/net/)

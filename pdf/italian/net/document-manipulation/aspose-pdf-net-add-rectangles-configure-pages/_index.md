@@ -182,20 +182,20 @@ Pronti ad approfondire? Implementate queste tecniche nel vostro prossimo progett
 
 ## Sezione FAQ
 
-1. **Come faccio a cambiare il colore di un rettangolo?**
-   - Modificare il `FillColor` proprietà del `Rectangle` oggetto in qualsiasi colore desiderato utilizzando `Color.Red`, `Color.Blue`, ecc.
+**Come faccio a cambiare il colore di un rettangolo?**  
+Modificare il `FillColor` proprietà del `Rectangle` oggetto in qualsiasi colore desiderato utilizzando `Color.Red`, `Color.Blue`, ecc.
 
-2. **Cosa controlla Z-Index in Aspose.PDF?**
-   - Lo z-index determina l'ordine di sovrapposizione delle forme su una pagina PDF, con i valori più alti che compaiono sopra quelli più bassi.
+**Cosa controlla Z-Index in Aspose.PDF?**  
+Lo z-index determina l'ordine di sovrapposizione delle forme su una pagina PDF, con i valori più alti che compaiono sopra quelli più bassi.
 
-3. **Posso aggiungere testo insieme ai rettangoli al mio PDF?**
-   - Sì, usa `TextFragment` O `TextBuilder` classi per posizionare e personalizzare il testo nel documento.
+**Posso aggiungere testo insieme ai rettangoli al mio PDF?**  
+Sì, usa `TextFragment` O `TextBuilder` classi per posizionare e personalizzare il testo nel documento.
 
-4. **È possibile salvare il PDF in formati diversi utilizzando Aspose.PDF?**
-   - Certamente, Aspose.PDF supporta la conversione in formati come HTML, immagini (JPEG/PNG) e altro ancora.
+**È possibile salvare il PDF in formati diversi utilizzando Aspose.PDF?**  
+Certamente, Aspose.PDF supporta la conversione in formati come HTML, immagini (JPEG/PNG) e altro ancora.
 
-5. **Come posso gestire l'elaborazione di PDF su larga scala con Aspose.PDF?**
-   - Utilizzare tecniche di elaborazione batch e gestire le risorse con attenzione per evitare problemi di overflow di memoria.
+**Come posso gestire l'elaborazione di PDF su larga scala con Aspose.PDF?**  
+Utilizzare tecniche di elaborazione batch e gestire le risorse con attenzione per evitare problemi di overflow di memoria.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://docs.aspose.com/pdf/net/)

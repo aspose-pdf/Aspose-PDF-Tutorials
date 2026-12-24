@@ -183,20 +183,20 @@ Próbálja ki a dokumentum jogosultságok megvalósítását a következő proje
 
 ### Gyakran Ismételt Kérdések
 
-1. **Mi az a DocumentPrivilege?**
-   - Ez egy osztály az Aspose.PDF-ben, amely lehetővé teszi a PDF dokumentumon engedélyezett műveletek meghatározását.
+**Mi az a DocumentPrivilege?**  
+Ez egy osztály az Aspose.PDF-ben, amely lehetővé teszi a PDF dokumentumon engedélyezett műveletek meghatározását.
 
-2. **Engedélyezhetek bizonyos felhasználóknak hozzáférést egy PDF bizonyos részeihez?**
-   - Igen, a megfelelő jogosultságok beállításával és jelszóvédelmi funkciók használatával.
+**Engedélyezhetek bizonyos felhasználóknak hozzáférést egy PDF bizonyos részeihez?**  
+Igen, a megfelelő jogosultságok beállításával és jelszóvédelmi funkciók használatával.
 
-3. **Hogyan kezeljem a hibákat a jogosultságok alkalmazásakor?**
-   - Kivételek ellenőrzése a folyamat során `bindPdf` vagy `setPrivilege` műveleteket, és győződjön meg arról, hogy a fájlelérési utak helyesek.
+**Hogyan kezeljem a hibákat a jogosultságok alkalmazásakor?**  
+Kivételek ellenőrzése a folyamat során `bindPdf` vagy `setPrivilege` műveleteket, és győződjön meg arról, hogy a fájlelérési utak helyesek.
 
-4. **Lehetséges módosítani az engedélyeket egy dokumentum megosztása után?**
-   - Igen, de először be kell állítani a megfelelő jogosultságokat, vagy módosítani azokat az Aspose.PDF funkcióival.
+**Lehetséges módosítani az engedélyeket egy dokumentum megosztása után?**  
+Igen, de először be kell állítani a megfelelő jogosultságokat, vagy módosítani azokat az Aspose.PDF funkcióival.
 
-5. **Hogyan befolyásolja a jogosultságok beállítása a PDF méretét?**
-   - A jogosultsági beállítások nem befolyásolják jelentősen a fájlméretet; elsősorban a metaadatokat módosítják.
+**Hogyan befolyásolja a jogosultságok beállítása a PDF méretét?**  
+A jogosultsági beállítások nem befolyásolják jelentősen a fájlméretet; elsősorban a metaadatokat módosítják.
 
 ## Erőforrás
 

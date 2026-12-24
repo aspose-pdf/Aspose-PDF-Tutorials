@@ -146,16 +146,20 @@ Bu çözümü uygulamaya başlamaya hazır mısınız? [Aspose.PDF belgeleri](ht
 
 ## SSS Bölümü
 
-1. **Birden fazla sayfaya aynı anda resim ekleyebilir miyim?**
-   - Evet, her sayfa üzerinde yineleme yapın ve çağırın `AddImage` ihtiyaç duyulduğu takdirde.
-2. **Aspose.PDF hangi resim formatlarını destekliyor?**
-   - JPEG, PNG, BMP gibi çeşitli formatları destekler.
-3. **İşlem sırasında oluşan hataları nasıl çözerim?**
-   - İstisnaları etkili bir şekilde yönetmek için try-catch bloklarını uygulayın.
-4. **Resim boyutu veya belge uzunluğu konusunda bir sınırlama var mı?**
-   - Performans sistem kaynaklarına bağlı olarak değişebilir; en iyi sonuçlar için görüntüleri her zaman optimize edin.
-5. **Aspose.PDF web uygulamalarında kullanılabilir mi?**
-   - Kesinlikle, ASP.NET ile uyumludur ve web projelerine entegre edilebilir.
+**Birden fazla sayfaya aynı anda resim ekleyebilir miyim?**  
+Evet, her sayfa üzerinde yineleme yapın ve çağırın `AddImage` ihtiyaç duyulduğu takdirde.
+
+**Aspose.PDF hangi resim formatlarını destekliyor?**  
+JPEG, PNG, BMP gibi çeşitli formatları destekler.
+
+**İşlem sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları etkili bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**Resim boyutu veya belge uzunluğu konusunda bir sınırlama var mı?**  
+Performans sistem kaynaklarına bağlı olarak değişebilir; en iyi sonuçlar için görüntüleri her zaman optimize edin.
+
+**Aspose.PDF web uygulamalarında kullanılabilir mi?**  
+Kesinlikle, ASP.NET ile uyumludur ve web projelerine entegre edilebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

@@ -105,16 +105,21 @@ Ya domina la conversión de imágenes CGM a PDF con Aspose.PDF para .NET. Esta h
 ¿Listo para empezar a convertir? ¡Implementa estos pasos en tu proyecto hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un archivo CGM?**
-   - Un metarchivo de gráficos de computadora utilizado para almacenar datos de gráficos vectoriales.
-2. **¿Puedo convertir otros formatos de imagen usando Aspose.PDF?**
-   - Sí, Aspose.PDF admite numerosos formatos como TIFF, PNG y más.
-3. **¿Cómo puedo manejar archivos grandes de manera eficiente?**
-   - Utilice prácticas que hagan un uso eficiente de la memoria y procesamiento por lotes cuando sea posible.
-4. **¿Qué pasa si mi licencia vence durante su uso?**
-   - Asegúrese de renovar o extender su licencia para evitar interrupciones del servicio.
-5. **¿Aspose.PDF es gratuito para uso comercial?**
-   - Hay una versión de prueba disponible, pero se requiere una licencia paga para el uso comercial completo.
+
+**¿Qué es un archivo CGM?**  
+Un metarchivo de gráficos de computadora utilizado para almacenar datos de gráficos vectoriales.
+
+**¿Puedo convertir otros formatos de imagen usando Aspose.PDF?**  
+Sí, Aspose.PDF admite numerosos formatos como TIFF, PNG y más.
+
+**¿Cómo puedo manejar archivos grandes de manera eficiente?**  
+Utilice prácticas que hagan un uso eficiente de la memoria y procesamiento por lotes cuando sea posible.
+
+**¿Qué pasa si mi licencia vence durante su uso?**  
+Asegúrese de renovar o extender su licencia para evitar interrupciones del servicio.
+
+**¿Aspose.PDF es gratuito para uso comercial?**  
+Hay una versión de prueba disponible, pero se requiere una licencia paga para el uso comercial completo.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

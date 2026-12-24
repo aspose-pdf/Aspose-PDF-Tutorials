@@ -148,16 +148,21 @@ Congratulazioni! Hai imparato come automatizzare la sostituzione del testo nei d
 Pronto a portare le tue competenze di manipolazione PDF a un livello superiore? Prova a mettere in pratica ciò che hai imparato oggi stesso!
 
 ## Sezione FAQ
-1. **Che cosa è un'espressione regolare e perché utilizzarla nella sostituzione del testo nei PDF?**
-   - Le espressioni regolari (regex) sono modelli utilizzati per trovare combinazioni di caratteri nelle stringhe. Consentono ricerche di testo flessibili e potenti all'interno dei documenti.
-2. **Posso sostituire il testo in tutte le pagine del documento?**
-   - Sì, iterando `pdfDocument.Pages` e applicando l'assorbitore a ogni pagina.
-3. **Come posso gestire i PDF con più font o stili?**
-   - Personalizza le impostazioni del testo per ogni frammento secondo necessità utilizzando `TextState`.
-4. **Cosa succede se il mio modello regex non corrisponde a nulla nel documento?**
-   - Assicurati che il tuo pattern sia definito correttamente e corrisponda al testo desiderato. Gli strumenti di debug possono aiutarti a visualizzare dove si verificano le corrispondenze.
-5. **Esistono delle limitazioni nella sostituzione del testo con Aspose.PDF per .NET?**
-   - Sebbene potenti, alcuni scenari (come i layout complessi) potrebbero richiedere ulteriore gestione o aggiustamenti.
+
+**Che cosa è un'espressione regolare e perché utilizzarla nella sostituzione del testo nei PDF?**  
+Le espressioni regolari (regex) sono modelli utilizzati per trovare combinazioni di caratteri nelle stringhe. Consentono ricerche di testo flessibili e potenti all'interno dei documenti.
+
+**Posso sostituire il testo in tutte le pagine del documento?**  
+Sì, iterando `pdfDocument.Pages` e applicando l'assorbitore a ogni pagina.
+
+**Come posso gestire i PDF con più font o stili?**  
+Personalizza le impostazioni del testo per ogni frammento secondo necessità utilizzando `TextState`.
+
+**Cosa succede se il mio modello regex non corrisponde a nulla nel documento?**  
+Assicurati che il tuo pattern sia definito correttamente e corrisponda al testo desiderato. Gli strumenti di debug possono aiutarti a visualizzare dove si verificano le corrispondenze.
+
+**Esistono delle limitazioni nella sostituzione del testo con Aspose.PDF per .NET?**  
+Sebbene potenti, alcuni scenari (come i layout complessi) potrebbero richiedere ulteriore gestione o aggiustamenti.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

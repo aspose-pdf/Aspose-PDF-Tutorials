@@ -171,20 +171,20 @@ Next steps? Try applying these techniques to your projects or explore other feat
 
 ## FAQ Section
 
-1. **How do I apply a temporary license?**
-   - Download it from [Aspose's website](https://purchase.aspose.com/temporary-license/) and include it in your code using `License.setLicense("path-to-license");`.
+**How do I apply a temporary license?**  
+Download it from [Aspose's website](https://purchase.aspose.com/temporary-license/) and include it in your code using `License.setLicense("path-to-license");`.
 
-2. **Can Aspose.PDF handle encrypted PDFs?**
-   - Yes, with the appropriate decryption key or password.
+**Can Aspose.PDF handle encrypted PDFs?**  
+Yes, with the appropriate decryption key or password.
 
-3. **What if I encounter performance issues?**
-   - Optimize rectangle sizes and process documents page by page to reduce memory load.
+**What if I encounter performance issues?**  
+Optimize rectangle sizes and process documents page by page to reduce memory load.
 
-4. **Is it possible to replace text across multiple pages?**
-   - You can loop through each page using `doc.getPages().size()` and apply the same logic.
+**Is it possible to replace text across multiple pages?**  
+You can loop through each page using `doc.getPages().size()` and apply the same logic.
 
-5. **How do I ensure precise rectangle coordinates?**
-   - Use PDF viewers that show coordinate grids or Aspose.PDF tools for accurate measurements.
+**How do I ensure precise rectangle coordinates?**  
+Use PDF viewers that show coordinate grids or Aspose.PDF tools for accurate measurements.
 
 ## Resources
 

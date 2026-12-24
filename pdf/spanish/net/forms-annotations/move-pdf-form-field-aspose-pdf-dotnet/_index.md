@@ -132,16 +132,20 @@ Para ampliar tus habilidades, explora todas las funciones que ofrece Aspose.PDF.
   
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo mover varios campos a la vez?**
-   - Sí, puedes iterar sobre una colección de campos para ajustar sus posiciones de una sola vez.
-2. **¿Qué pasa si la nueva posición está fuera de los límites de la página?**
-   - Asegúrese de que sus coordenadas estén dentro de las dimensiones de la página PDF para evitar problemas de diseño.
-3. **¿Cómo manejo los archivos PDF cifrados?**
-   - Usar `Document.Decrypt()` antes de realizar cambios, siempre que tenga derechos de acceso.
-4. **¿Se puede hacer esto con archivos PDF creados en otro software?**
-   - Sí, Aspose.PDF admite una amplia gama de formatos PDF de diversas aplicaciones.
-5. **¿Es posible revertir las posiciones del campo?**
-   - Mantenga un registro de las coordenadas originales o guarde versiones para revertir los cambios si es necesario.
+**¿Puedo mover varios campos a la vez?**  
+Sí, puedes iterar sobre una colección de campos para ajustar sus posiciones de una sola vez.
+
+**¿Qué pasa si la nueva posición está fuera de los límites de la página?**  
+Asegúrese de que sus coordenadas estén dentro de las dimensiones de la página PDF para evitar problemas de diseño.
+
+**¿Cómo manejo los archivos PDF cifrados?**  
+Usar `Document.Decrypt()` antes de realizar cambios, siempre que tenga derechos de acceso.
+
+**¿Se puede hacer esto con archivos PDF creados en otro software?**  
+Sí, Aspose.PDF admite una amplia gama de formatos PDF de diversas aplicaciones.
+
+**¿Es posible revertir las posiciones del campo?**  
+Mantenga un registro de las coordenadas originales o guarde versiones para revertir los cambios si es necesario.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

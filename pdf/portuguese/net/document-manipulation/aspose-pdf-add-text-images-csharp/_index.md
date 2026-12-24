@@ -158,16 +158,21 @@ Agora você domina a adição de fragmentos de texto e imagens em linha usando o
 Pronto para levar suas habilidades de manipulação de PDF para o próximo nível? Experimente implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso adicionar várias imagens em linha?**
-   - Sim, você pode adicionar sequencialmente vários objetos de imagem como parágrafos embutidos.
-2. **Como lidar com arquivos PDF grandes com o Aspose.PDF?**
-   - Use as melhores práticas de gerenciamento de memória e considere otimizar a estrutura do documento para desempenho.
-3. **É possível automatizar o posicionamento de texto em coordenadas específicas?**
-   - Com certeza. Utilize o `TextFragment.Position` propriedade para especificar localizações exatas em uma página.
-4. **Posso usar esta biblioteca com aplicativos baseados em nuvem?**
-   - Sim, o Aspose.PDF se integra bem com vários serviços de nuvem e oferece suporte a operações remotas.
-5. **Quais são as opções de licenciamento para ambientes de produção?**
-   - Você pode adquirir uma licença comercial ou explorar modelos de assinatura via [Página de compras da Aspose](https://purchase.aspose.com/buy).
+
+**Posso adicionar várias imagens em linha?**  
+Sim, você pode adicionar sequencialmente vários objetos de imagem como parágrafos embutidos.
+
+**Como lidar com arquivos PDF grandes com o Aspose.PDF?**  
+Use as melhores práticas de gerenciamento de memória e considere otimizar a estrutura do documento para desempenho.
+
+**É possível automatizar o posicionamento de texto em coordenadas específicas?**  
+Com certeza. Utilize o `TextFragment.Position` propriedade para especificar localizações exatas em uma página.
+
+**Posso usar esta biblioteca com aplicativos baseados em nuvem?**  
+Sim, o Aspose.PDF se integra bem com vários serviços de nuvem e oferece suporte a operações remotas.
+
+**Quais são as opções de licenciamento para ambientes de produção?**  
+Você pode adquirir uma licença comercial ou explorar modelos de assinatura via [Página de compras da Aspose](https://purchase.aspose.com/buy).
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

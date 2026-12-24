@@ -140,16 +140,21 @@ Nauczyłeś się, jak tworzyć i konfigurować adnotacje atramentowe za pomocą 
 Zintegruj tę funkcjonalność ze swoimi projektami lub eksperymentuj z różnymi stylami adnotacji, aby znaleźć ten, który najlepiej odpowiada Twoim potrzebom.
 
 ## Sekcja FAQ
-1. **Czym jest adnotacja tuszem?**
-   - Interaktywna funkcja umożliwiająca użytkownikom rysowanie odręczne na stronie pliku PDF.
-2. **Czy mogę dostosować wygląd adnotacji atramentowych?**
-   - Tak, właściwości takie jak kolor, krycie i szerokość obramowania można dostosować.
-3. **Jak obsługiwać wiele ścieżek atramentu w jednej adnotacji?**
-   - Użyj listy do zarządzania różnymi tablicami punktów reprezentującymi różne ścieżki.
-4. **Jakie są najczęstsze problemy przy dodawaniu adnotacji atramentowych?**
-   - Sprawdź, czy wymiary strony są ustawione poprawnie; w przeciwnym razie adnotacje mogą nie być wyświetlane zgodnie z oczekiwaniami.
-5. **Czy Aspose.PDF dla .NET nadaje się do zastosowań komercyjnych?**
-   - Zdecydowanie spełnia wymagania klasy korporacyjnej, oferując dostępne opcje wsparcia i licencjonowania.
+
+**Czym jest adnotacja tuszem?**  
+Interaktywna funkcja umożliwiająca użytkownikom rysowanie odręczne na stronie pliku PDF.
+
+**Czy mogę dostosować wygląd adnotacji atramentowych?**  
+Tak, właściwości takie jak kolor, krycie i szerokość obramowania można dostosować.
+
+**Jak obsługiwać wiele ścieżek atramentu w jednej adnotacji?**  
+Użyj listy do zarządzania różnymi tablicami punktów reprezentującymi różne ścieżki.
+
+**Jakie są najczęstsze problemy przy dodawaniu adnotacji atramentowych?**  
+Sprawdź, czy wymiary strony są ustawione poprawnie; w przeciwnym razie adnotacje mogą nie być wyświetlane zgodnie z oczekiwaniami.
+
+**Czy Aspose.PDF dla .NET nadaje się do zastosowań komercyjnych?**  
+Zdecydowanie spełnia wymagania klasy korporacyjnej, oferując dostępne opcje wsparcia i licencjonowania.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

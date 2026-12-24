@@ -195,20 +195,20 @@ Sind Sie bereit, dieses Wissen in die Tat umzusetzen? Erstellen Sie noch heute I
 
 ## FAQ-Bereich
 
-1. **Wie füge ich einem Optionsfeld mehr als drei Optionen hinzu?**
-   - Sie können beliebig viele Optionen hinzufügen, indem Sie zusätzliche `RadioButtonOptionField` Instanzen und Hinzufügen dieser zum übergeordneten `RadioButtonField`.
+**Wie füge ich einem Optionsfeld mehr als drei Optionen hinzu?**  
+Sie können beliebig viele Optionen hinzufügen, indem Sie zusätzliche `RadioButtonOptionField` Instanzen und Hinzufügen dieser zum übergeordneten `RadioButtonField`.
 
-2. **Kann ich das Erscheinungsbild von Optionsfeldern ändern?**
-   - Ja, Sie können Rahmenfarben und -breiten mithilfe von Eigenschaften wie `Characteristics.Border`.
+**Kann ich das Erscheinungsbild von Optionsfeldern ändern?**  
+Ja, Sie können Rahmenfarben und -breiten mithilfe von Eigenschaften wie `Characteristics.Border`.
 
-3. **Ist die Nutzung von Aspose.PDF kostenlos?**
-   - Zu Evaluierungszwecken steht eine Testversion zur Verfügung, für die volle Funktionalität muss jedoch eine Lizenz erworben werden.
+**Ist die Nutzung von Aspose.PDF kostenlos?**  
+Zu Evaluierungszwecken steht eine Testversion zur Verfügung, für die volle Funktionalität muss jedoch eine Lizenz erworben werden.
 
-4. **Kann ich Aspose.PDF in andere .NET-Bibliotheken integrieren?**
-   - Absolut! Aspose.PDF funktioniert nahtlos mit vielen beliebten .NET-Bibliotheken.
+**Kann ich Aspose.PDF in andere .NET-Bibliotheken integrieren?**  
+Absolut! Aspose.PDF funktioniert nahtlos mit vielen beliebten .NET-Bibliotheken.
 
-5. **Was passiert, wenn meine PDF-Formularfelder nicht richtig angezeigt werden?**
-   - Überprüfen Sie die Koordinaten und Abmessungen Ihrer Optionsfeldfelder, um sicherzustellen, dass sie innerhalb der Seitengrenzen passen.
+**Was passiert, wenn meine PDF-Formularfelder nicht richtig angezeigt werden?**  
+Überprüfen Sie die Koordinaten und Abmessungen Ihrer Optionsfeldfelder, um sicherzustellen, dass sie innerhalb der Seitengrenzen passen.
 
 ## Ressourcen
 

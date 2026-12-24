@@ -140,20 +140,20 @@ In questo tutorial, hai imparato a trasformare file PDF in opuscoli utilizzando 
 
 ## Sezione FAQ
 
-1. **Qual è l'utilizzo principale di Aspose.PDF per .NET?**
-   - Viene utilizzato per creare, modificare e convertire file PDF nelle applicazioni .NET.
+**Qual è l'utilizzo principale di Aspose.PDF per .NET?**  
+Viene utilizzato per creare, modificare e convertire file PDF nelle applicazioni .NET.
 
-2. **Posso creare opuscoli con dimensioni di pagina personalizzate?**
-   - Sì, puoi specificare qualsiasi `PageSize` valore di enumerazione durante la chiamata `MakeBooklet`.
+**Posso creare opuscoli con dimensioni di pagina personalizzate?**  
+Sì, puoi specificare qualsiasi `PageSize` valore di enumerazione durante la chiamata `MakeBooklet`.
 
-3. **Come posso gestire i problemi di licenza con Aspose.PDF?**
-   - Inizia con una prova gratuita o richiedi una licenza temporanea per scopi di valutazione.
+**Come posso gestire i problemi di licenza con Aspose.PDF?**  
+Inizia con una prova gratuita o richiedi una licenza temporanea per scopi di valutazione.
 
-4. **Quali sono alcuni errori comuni nella creazione di opuscoli?**
-   - Tra i problemi più comuni rientrano percorsi di file errati e autorizzazioni insufficienti, che possono essere risolti verificando la configurazione.
+**Quali sono alcuni errori comuni nella creazione di opuscoli?**  
+Tra i problemi più comuni rientrano percorsi di file errati e autorizzazioni insufficienti, che possono essere risolti verificando la configurazione.
 
-5. **Posso integrare Aspose.PDF nelle applicazioni .NET esistenti?**
-   - Assolutamente! È progettato per essere facilmente integrato con vari progetti .NET.
+**Posso integrare Aspose.PDF nelle applicazioni .NET esistenti?**  
+Assolutamente! È progettato per essere facilmente integrato con vari progetti .NET.
 
 ## Risorse
 

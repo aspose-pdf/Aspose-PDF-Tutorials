@@ -162,16 +162,21 @@ Most már elsajátítottad a metaadatok kinyerését és a titkosítás validál
 **Következő lépések:** Érdemes lehet mélyebben is megismerkedni az Aspose.PDF képességeivel a hivatalos verzió megtekintésével. [dokumentáció](https://reference.aspose.com/pdf/java/).
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Ha `isEncrypted()` igaz értéket ad vissza, az Aspose.PDF által biztosított visszafejtési metódusokat használja a tartalom eléréséhez.
-2. **Ki tudom nyerni a metaadatokat egy PDF-fájlkötegből?**
-   - Igen, több fájlútvonalon keresztül is végigmehet, és minden dokumentumra ugyanazt a logikát alkalmazhatja.
-3. **Mi van, ha a PDF-emet nem ismerik fel érvényesnek?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy eredeti PDF fájlformátumról van szó.
-4. **Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**
-   - Használd az Aspose.PDF Java API-ját az adatok kinyeréséhez, majd hasznosítsd ezeket az információkat a meglévő keretrendszereidben vagy adatbázisaidban.
-5. **Milyen gyakori hibák fordulhatnak elő az Aspose.PDF használata során?**
-   - Ellenőrizze a megfelelő könyvtárbeállításokat és az érvényes fájlútvonalakat. Lásd a [támogatási fórum](https://forum.aspose.com/c/pdf/10) hibaelhárítási tippekért.
+
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Ha `isEncrypted()` igaz értéket ad vissza, az Aspose.PDF által biztosított visszafejtési metódusokat használja a tartalom eléréséhez.
+
+**Ki tudom nyerni a metaadatokat egy PDF-fájlkötegből?**  
+Igen, több fájlútvonalon keresztül is végigmehet, és minden dokumentumra ugyanazt a logikát alkalmazhatja.
+
+**Mi van, ha a PDF-emet nem ismerik fel érvényesnek?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy eredeti PDF fájlformátumról van szó.
+
+**Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**  
+Használd az Aspose.PDF Java API-ját az adatok kinyeréséhez, majd hasznosítsd ezeket az információkat a meglévő keretrendszereidben vagy adatbázisaidban.
+
+**Milyen gyakori hibák fordulhatnak elő az Aspose.PDF használata során?**  
+Ellenőrizze a megfelelő könyvtárbeállításokat és az érvényes fájlútvonalakat. Lásd a [támogatási fórum](https://forum.aspose.com/c/pdf/10) hibaelhárítási tippekért.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutatók a következő címen: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java)

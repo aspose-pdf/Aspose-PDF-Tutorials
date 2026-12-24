@@ -156,20 +156,20 @@ Gotowy na kolejny krok? Wdróż te rozwiązania w swoich projektach i zobacz ró
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF, jeśli mój projekt korzysta z platformy .NET Core?**  
-   Użyj interfejsu wiersza poleceń .NET CLI z `dotnet add package Aspose.PDF`.
+**Jak zainstalować Aspose.PDF, jeśli mój projekt korzysta z platformy .NET Core?**  
+Użyj interfejsu wiersza poleceń .NET CLI z `dotnet add package Aspose.PDF`.
 
-2. **Czy mogę modyfikować wiele zakładek jednocześnie?**  
-   Tak, użyj pętli, aby powtórzyć i zmodyfikować każdą zakładkę według potrzeb.
+**Czy mogę modyfikować wiele zakładek jednocześnie?**  
+Tak, użyj pętli, aby powtórzyć i zmodyfikować każdą zakładkę według potrzeb.
 
-3. **Co mam zrobić, jeśli tytuł zakładki nie istnieje?**  
-   Upewnij się, że dane wejściowe są zgodne z istniejącymi tytułami lub odpowiednio obsługuj wyjątki w swoim kodzie.
+**Co mam zrobić, jeśli tytuł zakładki nie istnieje?**  
+Upewnij się, że dane wejściowe są zgodne z istniejącymi tytułami lub odpowiednio obsługuj wyjątki w swoim kodzie.
 
-4. **Czy Aspose.PDF dla .NET jest kompatybilny ze wszystkimi wersjami .NET Framework?**  
-   Obsługuje różne struktury .NET; sprawdź szczegóły dotyczące zgodności na [Oficjalna strona Aspose](https://reference.aspose.com/pdf/net/).
+**Czy Aspose.PDF dla .NET jest kompatybilny ze wszystkimi wersjami .NET Framework?**  
+Obsługuje różne struktury .NET; sprawdź szczegóły dotyczące zgodności na [Oficjalna strona Aspose](https://reference.aspose.com/pdf/net/).
 
-5. **Jak mogę zoptymalizować wydajność przetwarzania dużych plików PDF?**  
-   Należy wziąć pod uwagę operacje wsadowe i odpowiednie praktyki zarządzania pamięcią, jak opisano powyżej.
+**Jak mogę zoptymalizować wydajność przetwarzania dużych plików PDF?**  
+Należy wziąć pod uwagę operacje wsadowe i odpowiednie praktyki zarządzania pamięcią, jak opisano powyżej.
 
 ## Zasoby
 

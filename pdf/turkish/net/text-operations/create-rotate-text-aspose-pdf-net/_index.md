@@ -195,20 +195,20 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF'lerde metin oluşturmayı ve 
 
 ## SSS Bölümü
 
-1. **Yazı tipini nasıl değiştirebilirim?**
-   - Kullanmak `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` yeni bir yazı tipi stili ayarlamak için.
+**Yazı tipini nasıl değiştirebilirim?**  
+Kullanmak `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` yeni bir yazı tipi stili ayarlamak için.
 
-2. **Metnim düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Tüm gerekli yazı tiplerinin yüklü olduğundan ve uygulamanız tarafından erişilebilir olduğundan emin olun.
+**Metnim düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Tüm gerekli yazı tiplerinin yüklü olduğundan ve uygulamanız tarafından erişilebilir olduğundan emin olun.
 
-3. **Aspose.PDF'yi toplu işlem için kullanabilir miyim?**
-   - Evet, döngüler veya paralel işleme kullanarak birden fazla belgeyi verimli bir şekilde işleyecek şekilde çözümünüzü tasarlayın.
+**Aspose.PDF'yi toplu işlem için kullanabilir miyim?**  
+Evet, döngüler veya paralel işleme kullanarak birden fazla belgeyi verimli bir şekilde işleyecek şekilde çözümünüzü tasarlayın.
 
-4. **Farklı PDF versiyonları için destek var mı?**
-   - Aspose.PDF çeşitli PDF standartlarını destekler; gerektiğinde belge oluşturma sırasında istenilen sürümü belirterek uyumluluğu sağlayın.
+**Farklı PDF versiyonları için destek var mı?**  
+Aspose.PDF çeşitli PDF standartlarını destekler; gerektiğinde belge oluşturma sırasında istenilen sürümü belirterek uyumluluğu sağlayın.
 
-5. **Geçici ehliyet nasıl alınır?**
-   - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) birine başvurmak ve deneme sınırlamalarını kaldırmak.
+**Geçici ehliyet nasıl alınır?**  
+Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) birine başvurmak ve deneme sınırlamalarını kaldırmak.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı API belgelerini şu adreste keşfedin: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/).

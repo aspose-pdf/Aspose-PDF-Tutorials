@@ -179,20 +179,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo HTML của tôi tương thích với Aspose.PDF?**
-   - Sử dụng HTML được định dạng tốt và thử nghiệm với các thẻ đơn giản trước.
+**Làm thế nào để đảm bảo HTML của tôi tương thích với Aspose.PDF?**  
+Sử dụng HTML được định dạng tốt và thử nghiệm với các thẻ đơn giản trước.
 
-2. **Tôi có thể sử dụng phương pháp này trong ứng dụng web không?**
-   - Có, hãy tích hợp nó vào các ứng dụng ASP.NET bằng cách điều chỉnh đường dẫn và cấu hình cho phù hợp.
+**Tôi có thể sử dụng phương pháp này trong ứng dụng web không?**  
+Có, hãy tích hợp nó vào các ứng dụng ASP.NET bằng cách điều chỉnh đường dẫn và cấu hình cho phù hợp.
 
-3. **Giới hạn về kích thước bảng hoặc khối lượng dữ liệu là gì?**
-   - Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy tối ưu hóa DataTable của bạn khi cần.
+**Giới hạn về kích thước bảng hoặc khối lượng dữ liệu là gì?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy tối ưu hóa DataTable của bạn khi cần.
 
-4. **Tôi phải xử lý lỗi trong quá trình tạo PDF như thế nào?**
-   - Triển khai các khối try-catch xung quanh các hoạt động quan trọng để quản lý các ngoại lệ một cách hợp lý.
+**Tôi phải xử lý lỗi trong quá trình tạo PDF như thế nào?**  
+Triển khai các khối try-catch xung quanh các hoạt động quan trọng để quản lý các ngoại lệ một cách hợp lý.
 
-5. **Aspose.PDF có thể tạo ra các định dạng tài liệu khác có nội dung HTML không?**
-   - Có, hãy khám phá các chức năng bổ sung như chuyển đổi trực tiếp các trang HTML sang PDF hoặc các định dạng được hỗ trợ khác.
+**Aspose.PDF có thể tạo ra các định dạng tài liệu khác có nội dung HTML không?**  
+Có, hãy khám phá các chức năng bổ sung như chuyển đổi trực tiếp các trang HTML sang PDF hoặc các định dạng được hỗ trợ khác.
 
 ## Tài nguyên
 

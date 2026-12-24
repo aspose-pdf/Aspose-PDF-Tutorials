@@ -206,20 +206,20 @@ Opanowałeś już wyodrębnianie tekstu i obrazów z plików PDF za pomocą Aspo
 
 ## Sekcja FAQ
 
-1. **Jak postępować z plikami PDF chronionymi hasłem?**
-   - Ustaw `Password` własność `PdfExtractor` obiekt przed ekstrakcją.
+**Jak postępować z plikami PDF chronionymi hasłem?**  
+Ustaw `Password` własność `PdfExtractor` obiekt przed ekstrakcją.
 
-2. **Czy mogę wyodrębnić tekst z zaszyfrowanych plików PDF?**
-   - Tak, podaj prawidłowe hasło, aby uzyskać dostęp do treści.
+**Czy mogę wyodrębnić tekst z zaszyfrowanych plików PDF?**  
+Tak, podaj prawidłowe hasło, aby uzyskać dostęp do treści.
 
-3. **jakich formatach można zapisywać obrazy?**
-   - Użyj różnych formatów obrazu, takich jak PNG lub BMP, zmieniając parametr w `GetNextImage`.
+**jakich formatach można zapisywać obrazy?**  
+Użyj różnych formatów obrazu, takich jak PNG lub BMP, zmieniając parametr w `GetNextImage`.
 
-4. **Jak efektywnie zarządzać dużymi plikami?**
-   - Wykorzystaj strumienie i zoptymalizuj pliki PDF przed przetworzeniem.
+**Jak efektywnie zarządzać dużymi plikami?**  
+Wykorzystaj strumienie i zoptymalizuj pliki PDF przed przetworzeniem.
 
-5. **Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje szeroką gamę środowisk .NET.
+**Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje szeroką gamę środowisk .NET.
 
 ## Zasoby
 

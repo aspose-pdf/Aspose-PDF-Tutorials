@@ -148,16 +148,21 @@ Abbiamo esplorato come combinare efficacemente più documenti PDF utilizzando la
 Pronti a provarlo? Scoprite le nostre risorse e iniziate a implementare queste soluzioni oggi stesso!
 
 ## Sezione FAQ
-1. **In cosa consiste la funzionalità N-Up in Aspose.PDF?**
-   N-Up consente di combinare più pagine di PDF diversi in un unico documento, disponendole in formati griglia per un utilizzo efficiente dello spazio.
-2. **Posso utilizzare Aspose.PDF senza acquistare subito una licenza?**
-   Sì, inizia con la versione di prova gratuita per esplorare le funzionalità e decidere quali sono le tue esigenze prima di procedere all'acquisto.
-3. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   Utilizzare FileStreams per gestire i dati in blocchi, riducendo al minimo l'utilizzo di memoria durante l'elaborazione.
-4. **Quali problemi comuni potrebbero verificarsi durante l'unione di file PDF?**
-   Assicurati che i percorsi dei file siano corretti, che i flussi siano chiusi correttamente dopo l'uso e controlla la compatibilità con i formati PDF con cui stai lavorando.
-5. **Aspose.PDF è compatibile con tutte le piattaforme .NET?**
-   Sì, supporta varie versioni di .NET Framework e .NET Core, rendendolo versatile in diversi ambienti di sviluppo.
+
+**In cosa consiste la funzionalità N-Up in Aspose.PDF?**  
+N-Up consente di combinare più pagine di PDF diversi in un unico documento, disponendole in formati griglia per un utilizzo efficiente dello spazio.
+
+**Posso utilizzare Aspose.PDF senza acquistare subito una licenza?**  
+Sì, inizia con la versione di prova gratuita per esplorare le funzionalità e decidere quali sono le tue esigenze prima di procedere all'acquisto.
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Utilizzare FileStreams per gestire i dati in blocchi, riducendo al minimo l'utilizzo di memoria durante l'elaborazione.
+
+**Quali problemi comuni potrebbero verificarsi durante l'unione di file PDF?**  
+Assicurati che i percorsi dei file siano corretti, che i flussi siano chiusi correttamente dopo l'uso e controlla la compatibilità con i formati PDF con cui stai lavorando.
+
+**Aspose.PDF è compatibile con tutte le piattaforme .NET?**  
+Sì, supporta varie versioni di .NET Framework e .NET Core, rendendolo versatile in diversi ambienti di sviluppo.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

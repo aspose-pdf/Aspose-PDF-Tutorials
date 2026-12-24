@@ -163,20 +163,20 @@ Bereit es auszuprobieren? Tauchen Sie ein in die [Aspose.PDF-Dokumentation](http
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF auf macOS?**
-   - Verwenden Sie .NET Core und befolgen Sie die oben beschriebenen Installationsschritte mit einem kompatiblen Paketmanager.
+**Wie installiere ich Aspose.PDF auf macOS?**  
+Verwenden Sie .NET Core und befolgen Sie die oben beschriebenen Installationsschritte mit einem kompatiblen Paketmanager.
 
-2. **Kann ich passwortgeschützte PDFs konvertieren?**
-   - Ja, Sie können geschützte PDFs laden, indem Sie beim Laden des Dokuments die erforderlichen Passwörter eingeben.
+**Kann ich passwortgeschützte PDFs konvertieren?**  
+Ja, Sie können geschützte PDFs laden, indem Sie beim Laden des Dokuments die erforderlichen Passwörter eingeben.
 
-3. **Ist es möglich, die Bildqualität im Folien-als-Bilder-Modus anzupassen?**
-   - Während Aspose.PDF Folien als Bilder zulässt, erfordern weitere Anpassungen der Bildqualität möglicherweise eine Nachbearbeitung mit einer anderen Bibliothek oder einem anderen Tool.
+**Ist es möglich, die Bildqualität im Folien-als-Bilder-Modus anzupassen?**  
+Während Aspose.PDF Folien als Bilder zulässt, erfordern weitere Anpassungen der Bildqualität möglicherweise eine Nachbearbeitung mit einer anderen Bibliothek oder einem anderen Tool.
 
-4. **Was sind die Systemanforderungen zum Ausführen von Aspose.PDF?**
-   - Stellen Sie sicher, dass Sie über eine kompatible .NET-Umgebung und ausreichend Speicher verfügen, um Dokumentverarbeitungsaufgaben auszuführen.
+**Was sind die Systemanforderungen zum Ausführen von Aspose.PDF?**  
+Stellen Sie sicher, dass Sie über eine kompatible .NET-Umgebung und ausreichend Speicher verfügen, um Dokumentverarbeitungsaufgaben auszuführen.
 
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen [Asposes Support-Forum](https://forum.aspose.com/c/pdf/10) für Unterstützung bei allen Herausforderungen, denen Sie gegenüberstehen.
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen [Asposes Support-Forum](https://forum.aspose.com/c/pdf/10) für Unterstützung bei allen Herausforderungen, denen Sie gegenüberstehen.
 
 ## Ressourcen
 - **Dokumentation**: Weitere Einzelheiten finden Sie unter [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -190,20 +190,20 @@ Pronti a migliorare ulteriormente le vostre competenze? Sperimentate diverse con
 
 ## Sezione FAQ
 
-1. **Qual è l'utilizzo principale di Aspose.PDF per .NET?**
-   - Consente agli sviluppatori di creare, modificare e convertire file PDF a livello di programmazione all'interno delle applicazioni .NET.
-   
-2. **Posso usare Aspose.PDF gratuitamente?**
-   - Sì, è disponibile una prova gratuita con funzionalità limitate. Puoi anche richiedere una licenza temporanea.
+**Qual è l'utilizzo principale di Aspose.PDF per .NET?**  
+Consente agli sviluppatori di creare, modificare e convertire file PDF a livello di programmazione all'interno delle applicazioni .NET.
 
-3. **Come faccio a rimuovere più campi contemporaneamente?**
-   - Chiamata `RemoveField` metodo in modo iterativo per ogni campo che desideri eliminare.
+**Posso usare Aspose.PDF gratuitamente?**  
+Sì, è disponibile una prova gratuita con funzionalità limitate. Puoi anche richiedere una licenza temporanea.
 
-4. **Cosa succede se riscontro errori durante la rilegatura o il salvataggio dei PDF?**
-   - Assicurati che i percorsi dei file siano corretti e controlla le autorizzazioni del sistema. Consulta la documentazione di Aspose per suggerimenti sulla risoluzione dei problemi.
+**Come faccio a rimuovere più campi contemporaneamente?**  
+Chiamata `RemoveField` metodo in modo iterativo per ogni campo che desideri eliminare.
 
-5. **Aspose.PDF è in grado di gestire in modo efficiente file di grandi dimensioni?**
-   - Sì, è ottimizzato per la gestione di documenti di grandi dimensioni, ma è sempre consigliabile monitorare le prestazioni e l'utilizzo delle risorse.
+**Cosa succede se riscontro errori durante la rilegatura o il salvataggio dei PDF?**  
+Assicurati che i percorsi dei file siano corretti e controlla le autorizzazioni del sistema. Consulta la documentazione di Aspose per suggerimenti sulla risoluzione dei problemi.
+
+**Aspose.PDF è in grado di gestire in modo efficiente file di grandi dimensioni?**  
+Sì, è ottimizzato per la gestione di documenti di grandi dimensioni, ma è sempre consigliabile monitorare le prestazioni e l'utilizzo delle risorse.
 
 ## Risorse
 

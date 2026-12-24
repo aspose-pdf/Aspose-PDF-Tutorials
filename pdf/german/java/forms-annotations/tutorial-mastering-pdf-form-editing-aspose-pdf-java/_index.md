@@ -146,16 +146,20 @@ Sie beherrschen nun das Laden, Ändern und Speichern von PDF-Formularen mit Aspo
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große PDFs mit Aspose.PDF?**
-   - Verwenden Sie nach Möglichkeit speichereffiziente Methoden wie Streaming und stellen Sie sicher, dass Dokumente umgehend geschlossen werden.
-2. **Kann ich mit Aspose.PDF Formularfelder ändern, die nicht Text sind?**
-   - Ja, es unterstützt verschiedene Feldtypen, einschließlich Kontrollkästchen und Optionsfelder.
-3. **Gibt es eine Möglichkeit, einem vorhandenen PDF neue Formularfelder hinzuzufügen?**
-   - Absolut! Sie können bei Bedarf neue Felder erstellen und hinzufügen.
-4. **Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**
-   - Wenden Sie sich an den Aspose-Support, um Hilfe zu erhalten, oder aktualisieren Sie Ihre Lizenz vor Ablauf.
-5. **Wie behebe ich Fehler beim Laden von Dokumenten?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist, und prüfen Sie, ob das PDF-Format von Aspose.PDF unterstützt wird.
+**Wie verarbeite ich große PDFs mit Aspose.PDF?**  
+Verwenden Sie nach Möglichkeit speichereffiziente Methoden wie Streaming und stellen Sie sicher, dass Dokumente umgehend geschlossen werden.
+
+**Kann ich mit Aspose.PDF Formularfelder ändern, die nicht Text sind?**  
+Ja, es unterstützt verschiedene Feldtypen, einschließlich Kontrollkästchen und Optionsfelder.
+
+**Gibt es eine Möglichkeit, einem vorhandenen PDF neue Formularfelder hinzuzufügen?**  
+Absolut! Sie können bei Bedarf neue Felder erstellen und hinzufügen.
+
+**Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**  
+Wenden Sie sich an den Aspose-Support, um Hilfe zu erhalten, oder aktualisieren Sie Ihre Lizenz vor Ablauf.
+
+**Wie behebe ich Fehler beim Laden von Dokumenten?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist, und prüfen Sie, ob das PDF-Format von Aspose.PDF unterstützt wird.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

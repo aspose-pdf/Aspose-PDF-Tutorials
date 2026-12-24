@@ -177,16 +177,21 @@ Siguiendo esta guía, ha aprendido a crear y manipular texto rotado en un docume
 - Considere automatizar los procesos de generación de PDF en sus aplicaciones para ganar eficiencia.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo rotar el texto en cualquier ángulo?**
-   - Sí, el `Rotation` La propiedad admite una amplia gama de ángulos para adaptarse a sus necesidades.
-2. **¿Cómo cambio el tamaño de fuente dinámicamente?**
-   - Ajustar el `FontSize` atributo dentro del `TextState` objeto para cada fragmento de texto.
-3. **¿Qué pasa si mi texto rotado se superpone con otros elementos?**
-   - Experimente con diferentes posiciones iniciales o ajuste el diseño de la página para evitar superposiciones.
-4. **¿Hay alguna forma de guardar archivos PDF en modo por lotes?**
-   - Si bien Aspose.PDF no admite de forma nativa el guardado por lotes, puedes recorrer varios documentos y aplicar el mismo proceso mediante programación.
-5. **¿Cómo gestionar las licencias para uso comercial?**
-   - Para proyectos comerciales, compre una licencia o comuníquese con Aspose para obtener más detalles sobre las soluciones empresariales.
+
+**¿Puedo rotar el texto en cualquier ángulo?**  
+Sí, el `Rotation` La propiedad admite una amplia gama de ángulos para adaptarse a sus necesidades.
+
+**¿Cómo cambio el tamaño de fuente dinámicamente?**  
+Ajustar el `FontSize` atributo dentro del `TextState` objeto para cada fragmento de texto.
+
+**¿Qué pasa si mi texto rotado se superpone con otros elementos?**  
+Experimente con diferentes posiciones iniciales o ajuste el diseño de la página para evitar superposiciones.
+
+**¿Hay alguna forma de guardar archivos PDF en modo por lotes?**  
+Si bien Aspose.PDF no admite de forma nativa el guardado por lotes, puedes recorrer varios documentos y aplicar el mismo proceso mediante programación.
+
+**¿Cómo gestionar las licencias para uso comercial?**  
+Para proyectos comerciales, compre una licencia o comuníquese con Aspose para obtener más detalles sobre las soluciones empresariales.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

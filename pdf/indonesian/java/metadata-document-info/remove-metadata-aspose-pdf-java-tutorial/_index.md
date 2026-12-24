@@ -109,16 +109,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menghapus metadata tertentu dari
 **Langkah Berikutnya:** Cobalah menerapkan solusi ini dalam contoh proyek untuk memperdalam pemahaman Anda. Bereksperimenlah dengan bidang metadata lain dan amati bagaimana pengaruhnya terhadap struktur dan ukuran dokumen Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya menghapus semua metadata dari PDF?**
-   - Ya, Anda dapat mengulang semua entri menggunakan `doc.getMetadata().itemNames()` dan hapus masing-masing dengan memanggil `removeItemByKey`.
-2. **Apakah Aspose.PDF untuk Java gratis untuk digunakan?**
-   - Anda dapat mengunduh versi uji coba gratis untuk tujuan evaluasi. Untuk fungsionalitas penuh dalam lingkungan produksi, pembelian diperlukan.
-3. **Bagaimana cara memverifikasi penghapusan metadata?**
-   - Gunakan pembaca PDF seperti Adobe Acrobat atau alat daring untuk memeriksa properti dokumen dan memastikan entri tertentu tidak lagi ada.
-4. **Bagaimana jika versi perpustakaan berubah?**
-   - Selalu merujuk ke [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk pembaruan terkini tentang kompatibilitas versi dan fitur baru.
-5. **Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**
-   - Ya, Aspose menyediakan pustaka untuk berbagai platform termasuk .NET, C++, Android, dan lainnya. Periksa pustaka mereka [situs resmi](https://products.aspose.com/pdf) untuk rinciannya.
+
+**Bisakah saya menghapus semua metadata dari PDF?**  
+Ya, Anda dapat mengulang semua entri menggunakan `doc.getMetadata().itemNames()` dan hapus masing-masing dengan memanggil `removeItemByKey`.
+
+**Apakah Aspose.PDF untuk Java gratis untuk digunakan?**  
+Anda dapat mengunduh versi uji coba gratis untuk tujuan evaluasi. Untuk fungsionalitas penuh dalam lingkungan produksi, pembelian diperlukan.
+
+**Bagaimana cara memverifikasi penghapusan metadata?**  
+Gunakan pembaca PDF seperti Adobe Acrobat atau alat daring untuk memeriksa properti dokumen dan memastikan entri tertentu tidak lagi ada.
+
+**Bagaimana jika versi perpustakaan berubah?**  
+Selalu merujuk ke [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk pembaruan terkini tentang kompatibilitas versi dan fitur baru.
+
+**Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk berbagai platform termasuk .NET, C++, Android, dan lainnya. Periksa pustaka mereka [situs resmi](https://products.aspose.com/pdf) untuk rinciannya.
 
 ## Sumber daya
 - **Dokumentasi:** Referensi API terperinci dapat ditemukan di [Halaman dokumentasi Java Aspose PDF](https://reference.aspose.com/pdf/java/).

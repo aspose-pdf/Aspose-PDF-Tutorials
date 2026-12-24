@@ -145,16 +145,21 @@ Questa guida ti ha illustrato le potenti funzionalità di Aspose.PDF per .NET, d
 **Prossimi passi**sperimenta diverse azioni JavaScript o esplora le funzionalità aggiuntive offerte da Aspose.PDF per personalizzare ulteriormente i tuoi PDF.
 
 ## Sezione FAQ
-1. **Come posso iniziare a usare Aspose.PDF per .NET?**
-   - Scarica l'ultima versione da NuGet, imposta una licenza e inizializzala nel tuo progetto.
-2. **È possibile aggiungere JavaScript a tutte le pagine?**
-   - Sì, puoi assegnare azioni singolarmente o scorrere le pagine per applicare gli script globalmente.
-3. **Quali sono i problemi più comuni durante il salvataggio dei PDF?**
-   - Assicurarsi che i percorsi siano specificati correttamente e che il documento non sia bloccato da un altro processo.
-4. **Aspose.PDF è gratuito per uso commerciale?**
-   - È disponibile una versione di prova, ma per un utilizzo commerciale a lungo termine è necessaria una licenza.
-5. **Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**
-   - Utilizzare tecniche che consentano un uso efficiente della memoria e, se necessario, valutare l'elaborazione in blocchi.
+
+**Come posso iniziare a usare Aspose.PDF per .NET?**  
+Scarica l'ultima versione da NuGet, imposta una licenza e inizializzala nel tuo progetto.
+
+**È possibile aggiungere JavaScript a tutte le pagine?**  
+Sì, puoi assegnare azioni singolarmente o scorrere le pagine per applicare gli script globalmente.
+
+**Quali sono i problemi più comuni durante il salvataggio dei PDF?**  
+Assicurarsi che i percorsi siano specificati correttamente e che il documento non sia bloccato da un altro processo.
+
+**Aspose.PDF è gratuito per uso commerciale?**  
+È disponibile una versione di prova, ma per un utilizzo commerciale a lungo termine è necessaria una licenza.
+
+**Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**  
+Utilizzare tecniche che consentano un uso efficiente della memoria e, se necessario, valutare l'elaborazione in blocchi.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

@@ -148,20 +148,20 @@ Siap untuk menerapkan keterampilan baru Anda? Cobalah menerapkan solusinya dan j
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengimpor berbagai jenis anotasi menggunakan Aspose.PDF?**
-   - Ya, Anda dapat menentukan berbagai jenis anotasi seperti teks, tautan, atau anotasi khusus.
+**Bisakah saya mengimpor berbagai jenis anotasi menggunakan Aspose.PDF?**  
+Ya, Anda dapat menentukan berbagai jenis anotasi seperti teks, tautan, atau anotasi khusus.
 
-2. **Apa saja masalah umum saat mengimpor file XFDF?**
-   - Masalah umum meliputi jalur file yang salah dan format XFDF yang tidak kompatibel.
+**Apa saja masalah umum saat mengimpor file XFDF?**  
+Masalah umum meliputi jalur file yang salah dan format XFDF yang tidak kompatibel.
 
-3. **Bagaimana cara memastikan kinerja optimal saat memproses dokumen besar?**
-   - Manfaatkan teknik manajemen memori yang efisien dan pertimbangkan operasi asinkron untuk kinerja yang lebih baik.
+**Bagaimana cara memastikan kinerja optimal saat memproses dokumen besar?**  
+Manfaatkan teknik manajemen memori yang efisien dan pertimbangkan operasi asinkron untuk kinerja yang lebih baik.
 
-4. **Apakah Aspose.PDF cocok untuk pemrosesan dokumen batch?**
-   - Tentu saja, ini dirancang untuk menangani banyak file secara efisien dalam operasi batch.
+**Apakah Aspose.PDF cocok untuk pemrosesan dokumen batch?**  
+Tentu saja, ini dirancang untuk menangani banyak file secara efisien dalam operasi batch.
 
-5. **Di mana saya dapat menemukan fitur Aspose.PDF yang lebih canggih?**
-   - Periksa [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) dan jelajahi fungsi tambahan seperti konversi PDF, pengeditan, dan banyak lagi.
+**Di mana saya dapat menemukan fitur Aspose.PDF yang lebih canggih?**  
+Periksa [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) dan jelajahi fungsi tambahan seperti konversi PDF, pengeditan, dan banyak lagi.
 
 ## Sumber daya
 

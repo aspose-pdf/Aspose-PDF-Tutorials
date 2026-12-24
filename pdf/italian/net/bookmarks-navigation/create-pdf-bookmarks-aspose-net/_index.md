@@ -135,16 +135,21 @@ La creazione di segnalibri in un PDF migliora significativamente la navigazione 
 I passaggi successivi potrebbero includere l'esplorazione di ulteriori capacità di manipolazione dei PDF o l'automazione della creazione di segnalibri per grandi set di documenti.
 
 ## Sezione FAQ
-1. **Come posso iniziare a usare Aspose.PDF?**
-   - Per iniziare, installa la libreria tramite NuGet e registrati per una licenza di prova gratuita.
-2. **È possibile creare segnalibri in batch?**
-   - Sì, è possibile scorrere più documenti o aggiungere voci ai segnalibri a livello di programmazione utilizzando i cicli.
-3. **Cosa succede se il mio PDF è crittografato?**
-   - Utilizzare i metodi di decrittazione di Aspose.PDF per gestire i file crittografati prima della modifica.
-4. **Come posso risolvere i problemi di prestazioni con PDF di grandi dimensioni?**
-   - Ottimizzare gestendo in modo efficace la memoria e limitando i segnalibri nei documenti molto grandi.
-5. **Dove posso trovare ulteriore supporto o documentazione?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per guide complete e riferimenti API.
+
+**Come posso iniziare a usare Aspose.PDF?**  
+Per iniziare, installa la libreria tramite NuGet e registrati per una licenza di prova gratuita.
+
+**È possibile creare segnalibri in batch?**  
+Sì, è possibile scorrere più documenti o aggiungere voci ai segnalibri a livello di programmazione utilizzando i cicli.
+
+**Cosa succede se il mio PDF è crittografato?**  
+Utilizzare i metodi di decrittazione di Aspose.PDF per gestire i file crittografati prima della modifica.
+
+**Come posso risolvere i problemi di prestazioni con PDF di grandi dimensioni?**  
+Ottimizzare gestendo in modo efficace la memoria e limitando i segnalibri nei documenti molto grandi.
+
+**Dove posso trovare ulteriore supporto o documentazione?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione**: [Documenti Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

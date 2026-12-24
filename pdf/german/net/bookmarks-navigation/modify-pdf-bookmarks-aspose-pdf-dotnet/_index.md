@@ -156,20 +156,20 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Lösungen in Ihren P
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF, wenn mein Projekt .NET Core verwendet?**  
-   Verwenden Sie die .NET CLI mit `dotnet add package Aspose.PDF`.
+**Wie installiere ich Aspose.PDF, wenn mein Projekt .NET Core verwendet?**  
+Verwenden Sie die .NET CLI mit `dotnet add package Aspose.PDF`.
 
-2. **Kann ich mehrere Lesezeichen gleichzeitig ändern?**  
-   Ja, verwenden Sie eine Schleife, um jedes Lesezeichen nach Bedarf zu durchlaufen und zu ändern.
+**Kann ich mehrere Lesezeichen gleichzeitig ändern?**  
+Ja, verwenden Sie eine Schleife, um jedes Lesezeichen nach Bedarf zu durchlaufen und zu ändern.
 
-3. **Was soll ich tun, wenn der Lesezeichentitel nicht existiert?**  
-   Stellen Sie sicher, dass Ihre Eingabe mit vorhandenen Titeln übereinstimmt, oder behandeln Sie Ausnahmen in Ihrem Code entsprechend.
+**Was soll ich tun, wenn der Lesezeichentitel nicht existiert?**  
+Stellen Sie sicher, dass Ihre Eingabe mit vorhandenen Titeln übereinstimmt, oder behandeln Sie Ausnahmen in Ihrem Code entsprechend.
 
-4. **Ist Aspose.PDF für .NET mit allen Versionen von .NET Framework kompatibel?**  
-   Es unterstützt verschiedene .NET-Frameworks; überprüfen Sie die Kompatibilitätsdetails auf [Offizielle Website von Aspose](https://reference.aspose.com/pdf/net/).
+**Ist Aspose.PDF für .NET mit allen Versionen von .NET Framework kompatibel?**  
+Es unterstützt verschiedene .NET-Frameworks; überprüfen Sie die Kompatibilitätsdetails auf [Offizielle Website von Aspose](https://reference.aspose.com/pdf/net/).
 
-5. **Wie kann ich die Leistung bei der Verarbeitung großer PDF-Dateien optimieren?**  
-   Berücksichtigen Sie Stapelverarbeitungsvorgänge und geeignete Speicherverwaltungsverfahren, wie oben beschrieben.
+**Wie kann ich die Leistung bei der Verarbeitung großer PDF-Dateien optimieren?**  
+Berücksichtigen Sie Stapelverarbeitungsvorgänge und geeignete Speicherverwaltungsverfahren, wie oben beschrieben.
 
 ## Ressourcen
 

@@ -183,20 +183,20 @@ In questo tutorial, abbiamo spiegato come creare e configurare annotazioni di co
 
 ## Sezione FAQ
 
-1. **Che cosa è un'annotazione di collegamento in un PDF?**  
-   Un'annotazione di collegamento consente agli utenti di navigare tra le sezioni di un PDF o verso documenti esterni, migliorando l'efficienza della navigazione.
+**Che cosa è un'annotazione di collegamento in un PDF?**  
+Un'annotazione di collegamento consente agli utenti di navigare tra le sezioni di un PDF o verso documenti esterni, migliorando l'efficienza della navigazione.
 
-2. **Posso cambiare dinamicamente il colore delle annotazioni?**  
-   Sì, puoi impostare qualsiasi colore RGB utilizzando `Color.FromRgb()` metodo per le tue annotazioni.
+**Posso cambiare dinamicamente il colore delle annotazioni?**  
+Sì, puoi impostare qualsiasi colore RGB utilizzando `Color.FromRgb()` metodo per le tue annotazioni.
 
-3. **Come faccio a gestire più pagine con annotazioni?**  
-   Iterare su ogni pagina nel `Document.Pages` raccolta e applicare annotazioni secondo necessità.
+**Come faccio a gestire più pagine con annotazioni?**  
+Iterare su ogni pagina nel `Document.Pages` raccolta e applicare annotazioni secondo necessità.
 
-4. **Cosa devo fare se riscontro errori durante la creazione di annotazioni?**  
-   Assicuratevi che i percorsi siano corretti, controllate i riferimenti nulli e verificate che la struttura del documento supporti le modifiche previste.
+**Cosa devo fare se riscontro errori durante la creazione di annotazioni?**  
+Assicuratevi che i percorsi siano corretti, controllate i riferimenti nulli e verificate che la struttura del documento supporti le modifiche previste.
 
-5. **Dove posso trovare altre risorse su Aspose.PDF per .NET?**  
-   Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/pdf/net/) o il loro forum di supporto per guide dettagliate e aiuto dalla comunità.
+**Dove posso trovare altre risorse su Aspose.PDF per .NET?**  
+Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/pdf/net/) o il loro forum di supporto per guide dettagliate e aiuto dalla comunità.
 
 ## Risorse
 

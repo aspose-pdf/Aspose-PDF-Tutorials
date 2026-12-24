@@ -173,16 +173,21 @@ Ora hai imparato come aggiungere livelli di linee rosse, verdi e blu a un PDF ut
 **Prossimi passi**Sperimenta diversi colori e configurazioni di livelli per soddisfare le tue esigenze specifiche. Condividi le tue creazioni o contattaci sui forum per ricevere feedback!
 
 ## Sezione FAQ
-1. **Come faccio ad aggiungere più livelli contemporaneamente?**
-   - Aggiungi ogni strato individualmente all'interno dello stesso `page.Layers` elenco come mostrato sopra.
-2. **Posso modificare lo spessore delle linee?**
-   - Sì, usa `SetLineCap`, `SetLineJoin`, E `SetLineWidth` per un maggiore controllo sull'aspetto della linea.
-3. **Cosa succede se il mio documento non viene salvato correttamente?**
-   - Assicurati che il percorso del file sia corretto e di disporre dei permessi di scrittura. Consulta la documentazione di Aspose.PDF per suggerimenti sulla risoluzione dei problemi.
-4. **Esistono delle limitazioni all'uso delle linee colorate nei PDF?**
-   - Considerare la compatibilità del visualizzatore PDF e la coerenza della riproduzione dei colori su tutti i dispositivi.
-5. **Posso usare altri colori oltre al rosso, al verde e al blu?**
-   - Sì, personalizza i valori RGB in `SetRGBColorStroke` per qualsiasi colore desiderato.
+
+**Come faccio ad aggiungere più livelli contemporaneamente?**  
+Aggiungi ogni strato individualmente all'interno dello stesso `page.Layers` elenco come mostrato sopra.
+
+**Posso modificare lo spessore delle linee?**  
+Sì, usa `SetLineCap`, `SetLineJoin`, E `SetLineWidth` per un maggiore controllo sull'aspetto della linea.
+
+**Cosa succede se il mio documento non viene salvato correttamente?**  
+Assicurati che il percorso del file sia corretto e di disporre dei permessi di scrittura. Consulta la documentazione di Aspose.PDF per suggerimenti sulla risoluzione dei problemi.
+
+**Esistono delle limitazioni all'uso delle linee colorate nei PDF?**  
+Considerare la compatibilità del visualizzatore PDF e la coerenza della riproduzione dei colori su tutti i dispositivi.
+
+**Posso usare altri colori oltre al rosso, al verde e al blu?**  
+Sì, personalizza i valori RGB in `SetRGBColorStroke` per qualsiasi colore desiderato.
 
 ## Consigli per le parole chiave
 - "Aspose.PDF per .NET"

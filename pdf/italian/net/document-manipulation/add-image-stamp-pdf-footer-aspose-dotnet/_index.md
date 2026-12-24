@@ -144,16 +144,21 @@ Seguendo questo tutorial, hai imparato come aggiungere un timbro immagine al pi�
 Ti invitiamo a provare a implementare questa soluzione nei tuoi progetti e a scoprire di più su ciò che Aspose.PDF può offrire!
 
 ## Sezione FAQ
-1. **Come posso iniziare a usare Aspose.PDF per .NET?**
-   Inizia installando la libreria tramite NuGet, quindi configura una licenza di prova se necessario.
-2. **Posso usare qualsiasi file immagine come timbro?**
-   Sì, ma assicurati che sia accessibile tramite il percorso specificato nel codice.
-3. **Quali sono alcuni problemi comuni quando si aggiunge un timbro immagine?**
-   Percorsi di file errati o formati di immagine non supportati possono causare errori.
-4. **Questa funzionalità è disponibile anche per altri linguaggi di programmazione?**
-   Aspose.PDF offre funzionalità simili su più piattaforme, tra cui Java e C++.
-5. **Come posso aggiornare la mia licenza?**
-   Visita [Acquisto Aspose](https://purchase.aspose.com/buy) per gestire o aggiornare il tuo abbonamento.
+
+**Come posso iniziare a usare Aspose.PDF per .NET?**  
+Inizia installando la libreria tramite NuGet, quindi configura una licenza di prova se necessario.
+
+**Posso usare qualsiasi file immagine come timbro?**  
+Sì, ma assicurati che sia accessibile tramite il percorso specificato nel codice.
+
+**Quali sono alcuni problemi comuni quando si aggiunge un timbro immagine?**  
+Percorsi di file errati o formati di immagine non supportati possono causare errori.
+
+**Questa funzionalità è disponibile anche per altri linguaggi di programmazione?**  
+Aspose.PDF offre funzionalità simili su più piattaforme, tra cui Java e C++.
+
+**Come posso aggiornare la mia licenza?**  
+Visita [Acquisto Aspose](https://purchase.aspose.com/buy) per gestire o aggiornare il tuo abbonamento.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

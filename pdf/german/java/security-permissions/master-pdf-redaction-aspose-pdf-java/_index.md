@@ -160,16 +160,21 @@ Sie haben nun gelernt, wie Sie PDF-Bereiche mit Aspose.PDF für Java redigieren.
 Bereit zum Einstieg? Tauchen Sie ein in weitere Ressourcen und setzen Sie das Gelernte um!
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen Redaction Annotation und PdfAnnotationEditor?**
-   - Redaction Annotation bietet eine detaillierte Anpassung, während PdfAnnotationEditor einen unkomplizierten Redaktionsansatz bietet.
-2. **Kann ich Aspose.PDF kostenlos nutzen?**
-   - Ja, es steht eine kostenlose Testlizenz zu Evaluierungszwecken zur Verfügung.
-3. **Wie verarbeite ich große PDFs mit Aspose.PDF?**
-   - Verwenden Sie Streams und Stapelverarbeitung, um die Speichernutzung effektiv zu verwalten.
-4. **Ist die Redaktion im PDF dauerhaft?**
-   - Ja, nach der Anwendung werden die Informationen dauerhaft aus dem Dokumentinhalt entfernt.
-5. **Kann ich mehrere Schwärzungen auf einer einzigen Seite vornehmen?**
-   - Absolut! Sie können beliebig viele Schwärzungsanmerkungen definieren und hinzufügen.
+
+**Was ist der Unterschied zwischen Redaction Annotation und PdfAnnotationEditor?**  
+Redaction Annotation bietet eine detaillierte Anpassung, während PdfAnnotationEditor einen unkomplizierten Redaktionsansatz bietet.
+
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, es steht eine kostenlose Testlizenz zu Evaluierungszwecken zur Verfügung.
+
+**Wie verarbeite ich große PDFs mit Aspose.PDF?**  
+Verwenden Sie Streams und Stapelverarbeitung, um die Speichernutzung effektiv zu verwalten.
+
+**Ist die Redaktion im PDF dauerhaft?**  
+Ja, nach der Anwendung werden die Informationen dauerhaft aus dem Dokumentinhalt entfernt.
+
+**Kann ich mehrere Schwärzungen auf einer einzigen Seite vornehmen?**  
+Absolut! Sie können beliebig viele Schwärzungsanmerkungen definieren und hinzufügen.
 
 ## Ressourcen
 - [Aspose.PDF Java-Dokumentation](https://reference.aspose.com/pdf/java/)

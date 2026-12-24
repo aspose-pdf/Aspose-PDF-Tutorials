@@ -169,16 +169,21 @@ Membuat dan mengonfigurasi PDF yang diberi tag menggunakan Aspose.PDF untuk Java
 Langkah selanjutnya termasuk bereksperimen dengan fitur-fitur Aspose.PDF yang lebih canggih atau mengintegrasikannya ke dalam proyek-proyek yang lebih besar. Jelajahi sumber daya dan forum tambahan untuk memperdalam pemahaman Anda.
 
 ## Bagian FAQ
-1. **Apa itu PDF yang diberi tag?**
-   - PDF yang diberi tag menyertakan informasi terstruktur yang membantu aksesibilitas bagi pembaca layar.
-2. **Bagaimana cara memperoleh lisensi Aspose.PDF sementara?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara.
-3. **Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**
-   - Ya, Aspose.PDF tersedia untuk .NET dan C++. Lihat dokumentasi mereka untuk keterangan lebih lanjut.
-4. **Apa keuntungan menggunakan Aspose.PDF?**
-   - Menyediakan kemampuan manipulasi PDF yang kuat dengan fokus pada aksesibilitas dan kemudahan penggunaan.
-5. **Bagaimana cara memecahkan masalah dengan Aspose.PDF di Java?**
-   - Memanfaatkan [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk mendapatkan dukungan dan kiat pemecahan masalah.
+
+**Apa itu PDF yang diberi tag?**  
+PDF yang diberi tag menyertakan informasi terstruktur yang membantu aksesibilitas bagi pembaca layar.
+
+**Bagaimana cara memperoleh lisensi Aspose.PDF sementara?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara.
+
+**Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**  
+Ya, Aspose.PDF tersedia untuk .NET dan C++. Lihat dokumentasi mereka untuk keterangan lebih lanjut.
+
+**Apa keuntungan menggunakan Aspose.PDF?**  
+Menyediakan kemampuan manipulasi PDF yang kuat dengan fokus pada aksesibilitas dan kemudahan penggunaan.
+
+**Bagaimana cara memecahkan masalah dengan Aspose.PDF di Java?**  
+Memanfaatkan [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk mendapatkan dukungan dan kiat pemecahan masalah.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java/)

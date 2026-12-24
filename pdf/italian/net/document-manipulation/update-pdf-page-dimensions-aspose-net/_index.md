@@ -116,16 +116,21 @@ Ora hai imparato come aggiornare le dimensioni delle pagine PDF utilizzando Aspo
 **Prossimi passi:** Per migliorare le tue applicazioni, valuta la possibilità di esplorare funzionalità più avanzate di Aspose.PDF, come l'unione di documenti o l'aggiunta di filigrane.
 
 ## Sezione FAQ
-1. **Qual è la dimensione della pagina A4 in punti?**
-   - Le dimensioni A4 sono 842,4 x 597,6 punti (larghezza x altezza).
-2. **Posso aggiornare più pagine contemporaneamente con Aspose.PDF?**
-   - Sì, ripeti `PageCollection` per modificare più pagine.
-3. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni in .NET?**
-   - Utilizzare tecniche che utilizzano molta memoria ed elaborazione in batch.
-4. **Cosa devo fare se la mia patente sta per scadere?**
-   - Rinnova la tua licenza Aspose.PDF per continuare a utilizzare tutte le funzionalità senza limitazioni.
-5. **Questo metodo può essere utilizzato per formati diversi dall'A4?**
-   - Assolutamente, regola il `SetPageSize` parametri secondo necessità per diverse dimensioni.
+
+**Qual è la dimensione della pagina A4 in punti?**  
+Le dimensioni A4 sono 842,4 x 597,6 punti (larghezza x altezza).
+
+**Posso aggiornare più pagine contemporaneamente con Aspose.PDF?**  
+Sì, ripeti `PageCollection` per modificare più pagine.
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni in .NET?**  
+Utilizzare tecniche che utilizzano molta memoria ed elaborazione in batch.
+
+**Cosa devo fare se la mia patente sta per scadere?**  
+Rinnova la tua licenza Aspose.PDF per continuare a utilizzare tutte le funzionalità senza limitazioni.
+
+**Questo metodo può essere utilizzato per formati diversi dall'A4?**  
+Assolutamente, regola il `SetPageSize` parametri secondo necessità per diverse dimensioni.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

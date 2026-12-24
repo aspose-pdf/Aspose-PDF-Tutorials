@@ -148,16 +148,21 @@ Prêt à transformer votre gestion des PDF ? Essayez ces solutions dès aujourd
 
 ## Section FAQ
 ### Questions courantes
-1. **Comment définir un champ de texte comme facultatif au lieu d'obligatoire ?**
-   - Utiliser `PropertyFlag.Optional` lors de la définition de l'attribut de champ.
-2. **Puis-je appliquer ces techniques dans les applications ASP.NET ?**
-   - Absolument ! Aspose.PDF est compatible avec les applications Web.
-3. **Que faire si mon PDF contient des champs existants qui doivent être modifiés ?**
-   - Chargez le document et utilisez-le `FormEditor` pour modifier les champs existants comme démontré ci-dessus.
-4. **Comment puis-je gérer les erreurs lors de la définition des attributs de champ ?**
-   - Implémentez des blocs try-catch autour de votre code pour une gestion robuste des erreurs.
-5. **Existe-t-il une limite au nombre de champs que je peux ajouter à un PDF ?**
-   - Bien qu'aucune limite explicite ne soit appliquée, les performances peuvent se dégrader en cas de manipulation excessive du champ.
+
+**Comment définir un champ de texte comme facultatif au lieu d'obligatoire ?**  
+Utiliser `PropertyFlag.Optional` lors de la définition de l'attribut de champ.
+
+**Puis-je appliquer ces techniques dans les applications ASP.NET ?**  
+Absolument ! Aspose.PDF est compatible avec les applications Web.
+
+**Que faire si mon PDF contient des champs existants qui doivent être modifiés ?**  
+Chargez le document et utilisez-le `FormEditor` pour modifier les champs existants comme démontré ci-dessus.
+
+**Comment puis-je gérer les erreurs lors de la définition des attributs de champ ?**  
+Implémentez des blocs try-catch autour de votre code pour une gestion robuste des erreurs.
+
+**Existe-t-il une limite au nombre de champs que je peux ajouter à un PDF ?**  
+Bien qu'aucune limite explicite ne soit appliquée, les performances peuvent se dégrader en cas de manipulation excessive du champ.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

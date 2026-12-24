@@ -130,16 +130,21 @@ Você domina os conceitos básicos de extração de texto de documentos PDF usan
 Incentivamos você a implementar esta solução em seus projetos. Se tiver dúvidas, sinta-se à vontade para entrar em contato conosco pelos fóruns de suporte.
 
 ## Seção de perguntas frequentes
-1. **Como faço para lidar com a extração de texto de PDF de várias páginas?**
-   - Usar `ExtractText()` método iterativamente para cada página, se necessário, ou deixe o Aspose.PDF gerenciá-lo internamente, conforme mostrado no exemplo.
-2. **Posso extrair texto de PDFs protegidos por senha?**
-   - Sim, defina senhas usando métodos fornecidos pelo Aspose.PDF para descriptografar e extrair texto de arquivos protegidos.
-3. **Quais são algumas alternativas ao Aspose.PDF para extração de texto?**
-   - Bibliotecas como iTextSharp ou PdfFocus oferecem recursos de manipulação de PDF, mas o Aspose.PDF é conhecido por sua robustez e suporte.
-4. **Como posso melhorar o desempenho do meu aplicativo usando o Aspose.PDF?**
-   - Otimize gerenciando a memória de forma eficaz e considerando o processamento assíncrono quando aplicável.
-5. **Existe uma versão gratuita do Aspose.PDF disponível?**
-   - Um teste limitado de 30 dias está disponível, juntamente com uma opção de licença temporária para avaliação estendida.
+
+**Como faço para lidar com a extração de texto de PDF de várias páginas?**  
+Usar `ExtractText()` método iterativamente para cada página, se necessário, ou deixe o Aspose.PDF gerenciá-lo internamente, conforme mostrado no exemplo.
+
+**Posso extrair texto de PDFs protegidos por senha?**  
+Sim, defina senhas usando métodos fornecidos pelo Aspose.PDF para descriptografar e extrair texto de arquivos protegidos.
+
+**Quais são algumas alternativas ao Aspose.PDF para extração de texto?**  
+Bibliotecas como iTextSharp ou PdfFocus oferecem recursos de manipulação de PDF, mas o Aspose.PDF é conhecido por sua robustez e suporte.
+
+**Como posso melhorar o desempenho do meu aplicativo usando o Aspose.PDF?**  
+Otimize gerenciando a memória de forma eficaz e considerando o processamento assíncrono quando aplicável.
+
+**Existe uma versão gratuita do Aspose.PDF disponível?**  
+Um teste limitado de 30 dias está disponível, juntamente com uma opção de licença temporária para avaliação estendida.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

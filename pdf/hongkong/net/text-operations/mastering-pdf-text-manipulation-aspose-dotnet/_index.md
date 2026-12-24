@@ -133,16 +133,22 @@ textFragment.TextState.LineColor = Aspose.Pdf.Color.Red;
 ### 後續步驟
 嘗試不同的樣式選項並嘗試將 Aspose.PDF 整合到您現有的專案中以親眼見證其好處。
 ## 常見問題部分
-1. **什麼是 Aspose.PDF for .NET？**
-   - 一個用於在 .NET 應用程式中建立、編輯和轉換 PDF 文件的強大庫。
-2. **如何將文字新增至 PDF 中的特定位置？**
-   - 使用 `Position` 的財產 `TextFragment`。
-3. **我可以更改文字的字體大小嗎？**
-   - 是的，設定 `FontSize` 財產範圍之內 `TextState`。
-4. **Aspose.PDF 有哪些常見用例？**
-   - 產生報告、發票、表格和行銷材料。
-5. **是否可以添加超連結等互動元素？**
-   - 絕對地！使用 `LinkAnnotation` 類別來新增可點擊的連結。
+
+**什麼是 Aspose.PDF for .NET？**  
+一個用於在 .NET 應用程式中建立、編輯和轉換 PDF 文件的強大庫。
+
+**如何將文字新增至 PDF 中的特定位置？**  
+使用 `Position` 的財產 `TextFragment`。
+
+**我可以更改文字的字體大小嗎？**  
+是的，設定 `FontSize` 財產範圍之內 `TextState`。
+
+**Aspose.PDF 有哪些常見用例？**  
+產生報告、發票、表格和行銷材料。
+
+**是否可以添加超連結等互動元素？**  
+絕對地！使用 `LinkAnnotation` 類別來新增可點擊的連結。
+
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)
 - [下載 Aspose.PDF for .NET](https://releases.aspose.com/pdf/net/)

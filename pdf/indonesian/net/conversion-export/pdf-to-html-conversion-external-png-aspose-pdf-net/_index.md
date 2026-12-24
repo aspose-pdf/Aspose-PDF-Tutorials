@@ -138,20 +138,20 @@ Langkah selanjutnya termasuk bereksperimen dengan konfigurasi berbeda atau mengi
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengonversi beberapa PDF sekaligus?**
-   - Ya, dengan mengulangi daftar file dan menerapkan logika konversi yang sama untuk masing-masing file.
-   
-2. **Bagaimana jika gambar saya tidak dimuat dengan benar dalam HTML?**
-   - Verifikasi jalur file dan pastikan bahwa file PNG eksternal dapat diakses dari direktori keluaran HTML Anda.
+**Bisakah saya mengonversi beberapa PDF sekaligus?**  
+Ya, dengan mengulangi daftar file dan menerapkan logika konversi yang sama untuk masing-masing file.
 
-3. **Bagaimana saya dapat mempertahankan format teks selama konversi?**
-   - Menggunakan `FixedLayout` untuk menjaga format teks tetap konsisten dengan PDF asli.
+**Bagaimana jika gambar saya tidak dimuat dengan benar dalam HTML?**  
+Verifikasi jalur file dan pastikan bahwa file PNG eksternal dapat diakses dari direktori keluaran HTML Anda.
 
-4. **Apakah metode ini cocok untuk semua jenis PDF?**
-   - Meskipun berfungsi dengan baik untuk sebagian besar dokumen, tata letak yang sangat rumit mungkin memerlukan penyesuaian tambahan.
+**Bagaimana saya dapat mempertahankan format teks selama konversi?**  
+Menggunakan `FixedLayout` untuk menjaga format teks tetap konsisten dengan PDF asli.
 
-5. **Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**
-   - Ya, tetapi Anda akan menghadapi batasan seperti tanda air dan pembatasan uji coba.
+**Apakah metode ini cocok untuk semua jenis PDF?**  
+Meskipun berfungsi dengan baik untuk sebagian besar dokumen, tata letak yang sangat rumit mungkin memerlukan penyesuaian tambahan.
+
+**Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**  
+Ya, tetapi Anda akan menghadapi batasan seperti tanda air dan pembatasan uji coba.
 
 ## Sumber daya
 

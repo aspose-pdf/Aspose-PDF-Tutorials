@@ -175,11 +175,11 @@ Trong hướng dẫn này, bạn đã học cách hợp nhất các tệp PDF b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích chính của việc bảo toàn cấu trúc logic trong tệp PDF là gì?**
-   - Nó đảm bảo khả năng truy cập và duy trì siêu dữ liệu, rất quan trọng đối với các tài liệu được gắn thẻ mà trình đọc màn hình sử dụng.
+**Mục đích chính của việc bảo toàn cấu trúc logic trong tệp PDF là gì?**  
+Nó đảm bảo khả năng truy cập và duy trì siêu dữ liệu, rất quan trọng đối với các tài liệu được gắn thẻ mà trình đọc màn hình sử dụng.
 
-2. **Tôi có thể nối nhiều hơn hai tệp PDF cùng lúc bằng Aspose.PDF không?**
-   - Có, bạn có thể truyền một mảng các luồng tới `Concatenate` phương pháp ghép nhiều tệp PDF cùng một lúc.
+**Tôi có thể nối nhiều hơn hai tệp PDF cùng lúc bằng Aspose.PDF không?**  
+Có, bạn có thể truyền một mảng các luồng tới `Concatenate` phương pháp ghép nhiều tệp PDF cùng một lúc.
 
-3. **Tôi phải làm gì nếu gặp lỗi trong quá trình nối?**
-   - Đảm bảo các tệp đầu vào của bạn không bị hỏng và tất cả đường dẫn tệp đều được chỉ định chính xác.
+**Tôi phải làm gì nếu gặp lỗi trong quá trình nối?**  
+Đảm bảo các tệp đầu vào của bạn không bị hỏng và tất cả đường dẫn tệp đều được chỉ định chính xác.

@@ -137,16 +137,20 @@ Hướng dẫn này hướng dẫn bạn cách xác định hiệu quả các lo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý tài liệu thành từng phần và loại bỏ các đối tượng khi không còn cần thiết.
-2. **Aspose.PDF có thể sử dụng cho cả ứng dụng .NET Framework và .NET Core không?**
-   - Có, Aspose.PDF hỗ trợ cả hai nền tảng, mang lại tính linh hoạt trên nhiều môi trường khác nhau.
-3. **Aspose.PDF xác định những loại hình ảnh phổ biến nào?**
-   - Thang độ xám và RGB thường được xử lý, nhưng có thể kiểm tra các không gian màu khác bằng các cấu hình bổ sung.
-4. **Làm thế nào để khắc phục sự cố khi trích xuất hình ảnh?**
-   - Đảm bảo tệp PDF của bạn không bị hỏng và có đủ mọi quyền cần thiết để đọc tệp.
-5. **Có cách nào để xử lý hình ảnh sau khi nhận dạng không?**
-   - Có, hình ảnh được xác định có thể được xử lý bằng khả năng xử lý hình ảnh của Aspose.PDF hoặc tích hợp với các thư viện xử lý hình ảnh khác.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý tài liệu thành từng phần và loại bỏ các đối tượng khi không còn cần thiết.
+
+**Aspose.PDF có thể sử dụng cho cả ứng dụng .NET Framework và .NET Core không?**  
+Có, Aspose.PDF hỗ trợ cả hai nền tảng, mang lại tính linh hoạt trên nhiều môi trường khác nhau.
+
+**Aspose.PDF xác định những loại hình ảnh phổ biến nào?**  
+Thang độ xám và RGB thường được xử lý, nhưng có thể kiểm tra các không gian màu khác bằng các cấu hình bổ sung.
+
+**Làm thế nào để khắc phục sự cố khi trích xuất hình ảnh?**  
+Đảm bảo tệp PDF của bạn không bị hỏng và có đủ mọi quyền cần thiết để đọc tệp.
+
+**Có cách nào để xử lý hình ảnh sau khi nhận dạng không?**  
+Có, hình ảnh được xác định có thể được xử lý bằng khả năng xử lý hình ảnh của Aspose.PDF hoặc tích hợp với các thư viện xử lý hình ảnh khác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

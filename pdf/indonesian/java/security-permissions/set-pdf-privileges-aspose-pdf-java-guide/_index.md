@@ -129,16 +129,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur hak istimewa 
 **Langkah Berikutnya:** Bereksperimenlah dengan pengaturan hak istimewa yang berbeda dan integrasikan praktik ini ke dalam proyek Anda untuk memastikan berbagi dokumen yang aman.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF untuk Java?**
-   - Gunakan Maven atau Gradle seperti yang ditunjukkan di atas, atau unduh langsung dari [Situs web Aspose](https://releases.aspose.com/pdf/java/).
-2. **Algoritma enkripsi apa yang didukung oleh Aspose.PDF?**
-   - Aspose.PDF mendukung AESx128 dan algoritma tangguh lainnya untuk keamanan dokumen.
-3. **Bisakah saya mengatur hak istimewa pada dokumen PDF baru?**
-   - Ya, Anda dapat menentukan hak istimewa sebelum menyimpan konten apa pun ke PDF.
-4. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Optimalkan penggunaan memori dengan membuang `Document` objek dengan segera dan menyesuaikan ukuran tumpukan Java jika diperlukan.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.PDF?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan lengkap dan referensi API.
+
+**Bagaimana cara menginstal Aspose.PDF untuk Java?**  
+Gunakan Maven atau Gradle seperti yang ditunjukkan di atas, atau unduh langsung dari [Situs web Aspose](https://releases.aspose.com/pdf/java/).
+
+**Algoritma enkripsi apa yang didukung oleh Aspose.PDF?**  
+Aspose.PDF mendukung AESx128 dan algoritma tangguh lainnya untuk keamanan dokumen.
+
+**Bisakah saya mengatur hak istimewa pada dokumen PDF baru?**  
+Ya, Anda dapat menentukan hak istimewa sebelum menyimpan konten apa pun ke PDF.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Optimalkan penggunaan memori dengan membuang `Document` objek dengan segera dan menyesuaikan ukuran tumpukan Java jika diperlukan.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.PDF?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose PDF untuk Java](https://reference.aspose.com/pdf/java/)

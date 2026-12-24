@@ -142,16 +142,21 @@ Klaar om het te proberen? Implementeer deze stappen vandaag nog in uw project!
 ## FAQ-sectie
 
 ### Veelgestelde vragen:
-1. **Wat is het voornaamste nut van het converteren van EPUB naar PDF?**
-   - Om e-books toegankelijker te maken op verschillende platforms waarop PDF's breed worden ondersteund.
-2. **Kan ik meerdere bestanden tegelijk converteren met Aspose.PDF?**
-   - Ja, u kunt door meerdere EPUB-bestanden heen lussen en dezelfde conversielogica toepassen voor batchverwerking.
-3. **Wat moet ik doen als er tijdens de conversie een fout optreedt?**
-   - Controleer de code voor uitzonderingsafhandeling om inzicht te krijgen in het specifieke probleem en los het op.
-4. **Zijn er beperkingen aan de gratis proefversie van Aspose.PDF?**
-   - De gratis proefperiode kan enkele gebruiksbeperkingen met zich meebrengen, dus overweeg een tijdelijke of volledige licentie voor uitgebreide functies.
-5. **Hoe kan ik de conversieprestaties in een .NET-applicatie optimaliseren?**
-   - Gebruik efficiënte coderingsmethoden en beheer bronnen goed om een soepele verwerking te garanderen.
+
+**Wat is het voornaamste nut van het converteren van EPUB naar PDF?**  
+Om e-books toegankelijker te maken op verschillende platforms waarop PDF's breed worden ondersteund.
+
+**Kan ik meerdere bestanden tegelijk converteren met Aspose.PDF?**  
+Ja, u kunt door meerdere EPUB-bestanden heen lussen en dezelfde conversielogica toepassen voor batchverwerking.
+
+**Wat moet ik doen als er tijdens de conversie een fout optreedt?**  
+Controleer de code voor uitzonderingsafhandeling om inzicht te krijgen in het specifieke probleem en los het op.
+
+**Zijn er beperkingen aan de gratis proefversie van Aspose.PDF?**  
+De gratis proefperiode kan enkele gebruiksbeperkingen met zich meebrengen, dus overweeg een tijdelijke of volledige licentie voor uitgebreide functies.
+
+**Hoe kan ik de conversieprestaties in een .NET-applicatie optimaliseren?**  
+Gebruik efficiënte coderingsmethoden en beheer bronnen goed om een soepele verwerking te garanderen.
 
 ## Bronnen
 - **Documentatie**: Ontdek meer op [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/).

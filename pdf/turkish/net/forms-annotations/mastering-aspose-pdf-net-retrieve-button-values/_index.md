@@ -118,16 +118,21 @@ Sonraki adımlarda Aspose.PDF'nin daha gelişmiş özelliklerini keşfedin veya 
 **Harekete Geçme Çağrısı:** Bu stratejileri projelerinizde uygulayın ve Aspose.PDF .NET'in gücünü bizzat deneyimleyin!
 
 ## SSS Bölümü
-1. **Büyük PDF'leri nasıl işlerim?**
-   - Verimli bellek yönetimi uygulamalarını kullanın ve mümkünse belgeleri parçalar halinde işleyin.
-2. **Aspose.PDF her türlü buton alanını okuyabilir mi?**
-   - Evet, PDF formları içerisinde çeşitli buton alan tiplerini destekler.
-3. **PDF'deki buton seçeneklerini değiştirmenin bir yolu var mı?**
-   - Kesinlikle! Form alanlarını düzenleme ve oluşturma ile ilgili yöntemler için Aspose.PDF belgelerini inceleyin.
-4. **Alan adım tam olarak eşleşmezse ne olur?**
-   - PDF'deki alan adlarınızı iki kez kontrol edin; küçük tutarsızlıklar bile hatalara neden olabilir.
-5. **Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Bu kılavuz .NET'e odaklansa da, Aspose.PDF Java ve diğer platformlar için de mevcuttur.
+
+**Büyük PDF'leri nasıl işlerim?**  
+Verimli bellek yönetimi uygulamalarını kullanın ve mümkünse belgeleri parçalar halinde işleyin.
+
+**Aspose.PDF her türlü buton alanını okuyabilir mi?**  
+Evet, PDF formları içerisinde çeşitli buton alan tiplerini destekler.
+
+**PDF'deki buton seçeneklerini değiştirmenin bir yolu var mı?**  
+Kesinlikle! Form alanlarını düzenleme ve oluşturma ile ilgili yöntemler için Aspose.PDF belgelerini inceleyin.
+
+**Alan adım tam olarak eşleşmezse ne olur?**  
+PDF'deki alan adlarınızı iki kez kontrol edin; küçük tutarsızlıklar bile hatalara neden olabilir.
+
+**Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Bu kılavuz .NET'e odaklansa da, Aspose.PDF Java ve diğer platformlar için de mevcuttur.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

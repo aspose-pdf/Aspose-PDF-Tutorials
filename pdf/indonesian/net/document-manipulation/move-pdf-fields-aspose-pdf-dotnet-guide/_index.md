@@ -156,20 +156,20 @@ Sebagai langkah berikutnya, terapkan solusi ini dalam proyek dunia nyata untuk m
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
 
-2. **Bagaimana cara memindahkan beberapa bidang sekaligus?**
-   - Gunakan `MoveField` metode berulang kali untuk setiap bidang yang ingin Anda pindahkan.
+**Bagaimana cara memindahkan beberapa bidang sekaligus?**  
+Gunakan `MoveField` metode berulang kali untuk setiap bidang yang ingin Anda pindahkan.
 
-3. **Bisakah Aspose.PDF menangani PDF yang terenkripsi?**
-   - Ya, tetapi Anda harus memberikan kata sandi untuk mengakses dan mengubah dokumen tersebut.
+**Bisakah Aspose.PDF menangani PDF yang terenkripsi?**  
+Ya, tetapi Anda harus memberikan kata sandi untuk mengakses dan mengubah dokumen tersebut.
 
-4. **Apakah ada biaya yang terkait dengan penggunaan Aspose.PDF?**
-   - Uji coba gratis tersedia; setelah itu, Anda dapat memilih lisensi sementara atau berbayar tergantung kebutuhan Anda.
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.PDF?**  
+Uji coba gratis tersedia; setelah itu, Anda dapat memilih lisensi sementara atau berbayar tergantung kebutuhan Anda.
 
-5. **Platform apa yang didukung Aspose.PDF?**
-   - Mendukung berbagai lingkungan .NET termasuk .NET Framework dan .NET Core/5+.
+**Platform apa yang didukung Aspose.PDF?**  
+Mendukung berbagai lingkungan .NET termasuk .NET Framework dan .NET Core/5+.
 
 ## Sumber daya
 

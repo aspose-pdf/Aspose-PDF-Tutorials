@@ -134,16 +134,21 @@ Ebben az oktatóanyagban megtanultad, hogyan illeszthetsz be zökkenőmentesen o
 Készen áll a kipróbálásra? Vezesse be ezt a megoldást még ma a projektjébe, és egyszerűsítse dokumentumkezelési folyamatait!
 
 ## GYIK szekció
-1. **Milyen előfeltételei vannak az Aspose.PDF for .NET használatának?**
-   - Szükséged lesz a Visual Studio-ra, a C# alapvető ismeretére és az Aspose.PDF legújabb verziójára.
-2. **Beszúrhatok oldalakat a PDF bármely pontjára?**
-   - Igen, adja meg az indexet, ahonnan az oldalak beszúrását el szeretné kezdeni (0-tól kezdve).
-3. **Mi van, ha fájlhozzáférési hibákat tapasztalok?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy megfelelő jogosultságok vannak beállítva a fájlok olvasásához és írásához.
-4. **Hogyan optimalizálhatom a teljesítményt nagy PDF-ek kezelésekor?**
-   - A feleslegessé vált tárgyakat selejtezd ki, és fontold meg a dokumentumok kötegelt feldolgozását.
-5. **Hol találok további információt az Aspose.PDF funkcióiról?**
-   - Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
+
+**Milyen előfeltételei vannak az Aspose.PDF for .NET használatának?**  
+Szükséged lesz a Visual Studio-ra, a C# alapvető ismeretére és az Aspose.PDF legújabb verziójára.
+
+**Beszúrhatok oldalakat a PDF bármely pontjára?**  
+Igen, adja meg az indexet, ahonnan az oldalak beszúrását el szeretné kezdeni (0-tól kezdve).
+
+**Mi van, ha fájlhozzáférési hibákat tapasztalok?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy megfelelő jogosultságok vannak beállítva a fájlok olvasásához és írásához.
+
+**Hogyan optimalizálhatom a teljesítményt nagy PDF-ek kezelésekor?**  
+A feleslegessé vált tárgyakat selejtezd ki, és fontold meg a dokumentumok kötegelt feldolgozását.
+
+**Hol találok további információt az Aspose.PDF funkcióiról?**  
+Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákat itt talál: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/).

@@ -128,16 +128,21 @@ W tym samouczku nauczyłeś się, jak wyodrębniać cenne informacje z plików P
 Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Kompleksowa biblioteka do manipulowania plikami PDF w aplikacjach .NET, umożliwiająca tworzenie, modyfikowanie i wyodrębnianie informacji z plików PDF.
-2. **Jak obsługiwać zaszyfrowane pliki PDF za pomocą Aspose.PDF?**
-   - Podaj hasło za pomocą `PdfFileInfo` konstruktor lub otwarte dokumenty z `Document` metody klasy obsługujące parametry hasła.
-3. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Zacznij od bezpłatnego okresu próbnego zapewniającego pełny dostęp do funkcji, ale na plikach wyjściowych będą wyświetlane znaki wodne dotyczące oceny.
-4. **Jakie metadane z pliku PDF można wyodrębnić?**
-   - Łatwe pobieranie metadanych, takich jak temat, tytuł, słowa kluczowe, twórca, data utworzenia i data modyfikacji.
-5. **Jak zapewnić optymalną wydajność przetwarzania dużych plików PDF?**
-   - Stosuj efektywne techniki zarządzania pamięcią, takie jak szybkie usuwanie obiektów, i rozważ równoległe przetwarzanie dokumentów, jeśli to możliwe.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Kompleksowa biblioteka do manipulowania plikami PDF w aplikacjach .NET, umożliwiająca tworzenie, modyfikowanie i wyodrębnianie informacji z plików PDF.
+
+**Jak obsługiwać zaszyfrowane pliki PDF za pomocą Aspose.PDF?**  
+Podaj hasło za pomocą `PdfFileInfo` konstruktor lub otwarte dokumenty z `Document` metody klasy obsługujące parametry hasła.
+
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Zacznij od bezpłatnego okresu próbnego zapewniającego pełny dostęp do funkcji, ale na plikach wyjściowych będą wyświetlane znaki wodne dotyczące oceny.
+
+**Jakie metadane z pliku PDF można wyodrębnić?**  
+Łatwe pobieranie metadanych, takich jak temat, tytuł, słowa kluczowe, twórca, data utworzenia i data modyfikacji.
+
+**Jak zapewnić optymalną wydajność przetwarzania dużych plików PDF?**  
+Stosuj efektywne techniki zarządzania pamięcią, takie jak szybkie usuwanie obiektów, i rozważ równoległe przetwarzanie dokumentów, jeśli to możliwe.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

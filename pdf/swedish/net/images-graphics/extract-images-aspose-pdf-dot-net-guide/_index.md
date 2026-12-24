@@ -134,16 +134,21 @@ Grattis! Du har lärt dig hur du extraherar bilder från PDF-filer med Aspose.PD
 Redo att ta dina kunskaper vidare? Fördjupa dig i Aspose.PDF-dokumentationen för mer avancerade funktioner!
 
 ## FAQ-sektion
-1. **Vad används Aspose.PDF för .NET till?**
-   - Det är ett robust bibliotek för att skapa, modifiera och extrahera innehåll från PDF-dokument programmatiskt.
-2. **Kan jag extrahera bilder från alla sidor samtidigt?**
-   - Ja, iterera över varje sida och dess resurser för att hämta alla bilder.
-3. **Finns det en gräns för antalet bilder som kan extraheras samtidigt?**
-   - Ingen specifik gräns finns, men tänk på prestandapåverkan med stora filer eller många extraktioner.
-4. **Hur hanterar jag krypterade PDF-filer?**
-   - Använd Aspose.PDFs dekrypteringsfunktioner innan du försöker extrahera innehåll från skyddade dokument.
-5. **Kan detta integreras i befintliga applikationer?**
-   - Absolut! Aspose.PDF är utformat för sömlös integration i olika .NET-miljöer.
+
+**Vad används Aspose.PDF för .NET till?**  
+Det är ett robust bibliotek för att skapa, modifiera och extrahera innehåll från PDF-dokument programmatiskt.
+
+**Kan jag extrahera bilder från alla sidor samtidigt?**  
+Ja, iterera över varje sida och dess resurser för att hämta alla bilder.
+
+**Finns det en gräns för antalet bilder som kan extraheras samtidigt?**  
+Ingen specifik gräns finns, men tänk på prestandapåverkan med stora filer eller många extraktioner.
+
+**Hur hanterar jag krypterade PDF-filer?**  
+Använd Aspose.PDFs dekrypteringsfunktioner innan du försöker extrahera innehåll från skyddade dokument.
+
+**Kan detta integreras i befintliga applikationer?**  
+Absolut! Aspose.PDF är utformat för sömlös integration i olika .NET-miljöer.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

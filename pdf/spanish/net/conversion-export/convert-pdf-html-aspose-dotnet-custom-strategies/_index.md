@@ -212,13 +212,18 @@ Ya aprendió a convertir un PDF a HTML usando Aspose.PDF para .NET con estrategi
 ¿Listo para ir más allá? ¡Intenta implementar esta solución en tus proyectos!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.PDF para .NET?**
-   - Es una biblioteca para la manipulación de PDF, incluida la conversión y la edición.
-2. **¿Puedo convertir archivos PDF grandes de manera eficiente?**
-   - Sí, optimizando la gestión de la memoria y las estrategias de procesamiento.
-3. **¿Existen limitaciones al utilizar estrategias de ahorro personalizadas?**
-   - Las estrategias personalizadas ofrecen una gran flexibilidad pero requieren una implementación cuidadosa para garantizar los resultados deseados.
-4. **¿Cómo puedo solucionar problemas comunes durante la conversión?**
-   - Consulte la documentación de Aspose.PDF para obtener sugerencias para la solución de problemas y los foros de la comunidad para obtener asistencia.
-5. **¿Hay alguna forma de obtener una vista previa del HTML convertido antes de guardarlo?**
-   - Si bien la vista previa directa no está disponible, puede guardar resultados provisionales y verlos en un navegador web para su validación.
+
+**¿Para qué se utiliza Aspose.PDF para .NET?**  
+Es una biblioteca para la manipulación de PDF, incluida la conversión y la edición.
+
+**¿Puedo convertir archivos PDF grandes de manera eficiente?**  
+Sí, optimizando la gestión de la memoria y las estrategias de procesamiento.
+
+**¿Existen limitaciones al utilizar estrategias de ahorro personalizadas?**  
+Las estrategias personalizadas ofrecen una gran flexibilidad pero requieren una implementación cuidadosa para garantizar los resultados deseados.
+
+**¿Cómo puedo solucionar problemas comunes durante la conversión?**  
+Consulte la documentación de Aspose.PDF para obtener sugerencias para la solución de problemas y los foros de la comunidad para obtener asistencia.
+
+**¿Hay alguna forma de obtener una vista previa del HTML convertido antes de guardarlo?**  
+Si bien la vista previa directa no está disponible, puede guardar resultados provisionales y verlos en un navegador web para su validación.

@@ -141,20 +141,20 @@ Gotowy przejąć kontrolę nad zadaniami scalania plików PDF? Spróbuj wdroży�
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka do tworzenia, edytowania i manipulowania plikami PDF w aplikacjach .NET.
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka do tworzenia, edytowania i manipulowania plikami PDF w aplikacjach .NET.
 
-2. **Jak scalić pliki PDF zawierające określone zakresy stron za pomocą Aspose.PDF?**
-   - Użyj `Append` i określ stronę początkową i końcową, którą chcesz uwzględnić.
+**Jak scalić pliki PDF zawierające określone zakresy stron za pomocą Aspose.PDF?**  
+Użyj `Append` i określ stronę początkową i końcową, którą chcesz uwzględnić.
 
-3. **Czy mogę scalić więcej niż dwa pliki PDF jednocześnie?**
-   - Tak, zdefiniuj dodatkowe ścieżki w `sourceFiles` tablicę według potrzeb.
+**Czy mogę scalić więcej niż dwa pliki PDF jednocześnie?**  
+Tak, zdefiniuj dodatkowe ścieżki w `sourceFiles` tablicę według potrzeb.
 
-4. **Co powinienem zrobić, jeśli proces scalania się nie powiedzie?**
-   - Sprawdź ścieżki plików i uprawnienia oraz upewnij się, że Aspose.PDF jest prawidłowo zainstalowany i posiada licencję.
+**Co powinienem zrobić, jeśli proces scalania się nie powiedzie?**  
+Sprawdź ścieżki plików i uprawnienia oraz upewnij się, że Aspose.PDF jest prawidłowo zainstalowany i posiada licencję.
 
-5. **Czy istnieją jakieś ograniczenia co do liczby plików PDF, które można scalić?**
-   - Podstawowym ograniczeniem jest pamięć systemowa; w przeciwnym razie można scalić dowolną liczbę plików, w granicach praktycznych możliwości.
+**Czy istnieją jakieś ograniczenia co do liczby plików PDF, które można scalić?**  
+Podstawowym ograniczeniem jest pamięć systemowa; w przeciwnym razie można scalić dowolną liczbę plików, w granicach praktycznych możliwości.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

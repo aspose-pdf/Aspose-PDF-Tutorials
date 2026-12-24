@@ -146,16 +146,20 @@ Bereit zum Ausprobieren? Tauchen Sie ein in Ihre Projekte und sehen Sie, wie die
 
 ## FAQ-Bereich
 
-1. **Welchen Zweck hat das Präfixieren von CSS-Klassennamen bei der HTML-Konvertierung?**
-   - Um eine eindeutige Formatierung für mehrere konvertierte Dokumente sicherzustellen und Konflikte zu vermeiden.
-2. **Kann ich das Präfix für CSS-Klassen über zwei Segmente hinaus anpassen?**
-   - Ja, Sie können je nach Bedarf eine beliebige Zeichenfolge als Präfix angeben.
-3. **Wie gehe ich mit Ausnahmen während der PDF-zu-HTML-Konvertierung um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zur Fehlerbehebung zu erfassen und zu protokollieren.
-4. **Ist es möglich, mit Aspose.PDF mehrere PDFs gleichzeitig zu konvertieren?**
-   - Absolut! Die Stapelverarbeitung kann durch Iterationen durch eine Sammlung von Dokumenten implementiert werden.
-5. **Was sind die Systemanforderungen zum Ausführen von Aspose.PDF?**
-   - Stellen Sie sicher, dass Sie .NET Framework oder .NET Core installiert haben und über ausreichend Arbeitsspeicher für die Verarbeitung großer Dateien verfügen.
+**Welchen Zweck hat das Präfixieren von CSS-Klassennamen bei der HTML-Konvertierung?**  
+Um eine eindeutige Formatierung für mehrere konvertierte Dokumente sicherzustellen und Konflikte zu vermeiden.
+
+**Kann ich das Präfix für CSS-Klassen über zwei Segmente hinaus anpassen?**  
+Ja, Sie können je nach Bedarf eine beliebige Zeichenfolge als Präfix angeben.
+
+**Wie gehe ich mit Ausnahmen während der PDF-zu-HTML-Konvertierung um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zur Fehlerbehebung zu erfassen und zu protokollieren.
+
+**Ist es möglich, mit Aspose.PDF mehrere PDFs gleichzeitig zu konvertieren?**  
+Absolut! Die Stapelverarbeitung kann durch Iterationen durch eine Sammlung von Dokumenten implementiert werden.
+
+**Was sind die Systemanforderungen zum Ausführen von Aspose.PDF?**  
+Stellen Sie sicher, dass Sie .NET Framework oder .NET Core installiert haben und über ausreichend Arbeitsspeicher für die Verarbeitung großer Dateien verfügen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

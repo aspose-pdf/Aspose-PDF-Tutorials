@@ -117,20 +117,21 @@ Sie haben gelernt, wie Sie PDF-Dokumentinformationen mit Aspose.PDF für .NET fe
 **Handlungsaufforderung**: Implementieren Sie diese Lösung in Ihrem nächsten Projekt zur verbesserten Handhabung von PDF-Dokumenten!
 
 ## FAQ-Bereich
-1. **Kann ich Metadaten festlegen, ohne Aspose.PDF auf meinem Server zu installieren?**
-   - Ja, verwenden Sie die Cloud-Version von Aspose.PDF, wenn die lokale Installation ein Problem darstellt.
 
-2. **Ist es mit dieser Methode möglich, mehrere PDFs gleichzeitig zu bearbeiten?**
-   - Während `PdfFileInfo` verarbeitet jeweils eine Datei. Sie können in Ihrem Anwendungscode mehrere Dateien durchlaufen.
+**Kann ich Metadaten festlegen, ohne Aspose.PDF auf meinem Server zu installieren?**  
+Ja, verwenden Sie die Cloud-Version von Aspose.PDF, wenn die lokale Installation ein Problem darstellt.
 
-3. **Welche anderen Metadatenfelder kann ich mit Aspose.PDF festlegen?**
-   - Neben Autor und Titel können Sie mit ähnlichen Methoden auch Themen, Schöpfer, Produzenten usw. festlegen.
+**Ist es mit dieser Methode möglich, mehrere PDFs gleichzeitig zu bearbeiten?**  
+Während `PdfFileInfo` verarbeitet jeweils eine Datei. Sie können in Ihrem Anwendungscode mehrere Dateien durchlaufen.
 
-4. **Wie gehe ich mit verschlüsselten PDFs um?**
-   - Entschlüsseln Sie bei Bedarf zuerst das Dokument und fahren Sie dann mit dem Festlegen der Metadaten fort.
+**Welche anderen Metadatenfelder kann ich mit Aspose.PDF festlegen?**  
+Neben Autor und Titel können Sie mit ähnlichen Methoden auch Themen, Schöpfer, Produzenten usw. festlegen.
 
-5. **Hat das Festlegen von Metadaten Auswirkungen auf den ursprünglichen Inhalt der PDF-Datei?**
-   - Nein, es aktualisiert nur die Informationseigenschaften der Datei, ohne ihren Inhalt zu ändern.
+**Wie gehe ich mit verschlüsselten PDFs um?**  
+Entschlüsseln Sie bei Bedarf zuerst das Dokument und fahren Sie dann mit dem Festlegen der Metadaten fort.
+
+**Hat das Festlegen von Metadaten Auswirkungen auf den ursprünglichen Inhalt der PDF-Datei?**  
+Nein, es aktualisiert nur die Informationseigenschaften der Datei, ohne ihren Inhalt zu ändern.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

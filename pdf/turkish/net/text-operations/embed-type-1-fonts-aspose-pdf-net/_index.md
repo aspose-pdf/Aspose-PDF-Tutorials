@@ -143,20 +143,20 @@ PDF işleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bugü
 
 ## SSS Bölümü
 
-1. **Type 1 yazı tipi nedir?**
-   - Type 1 yazı tipi, Adobe tarafından geliştirilen ve profesyonel dizgi ve belge hazırlamada yaygın olarak kullanılan ölçeklenebilir bir yazı tipi biçimidir.
+**Type 1 yazı tipi nedir?**  
+Type 1 yazı tipi, Adobe tarafından geliştirilen ve profesyonel dizgi ve belge hazırlamada yaygın olarak kullanılan ölçeklenebilir bir yazı tipi biçimidir.
 
-2. **PDF'lerime neden yazı tipleri eklemeliyim?**
-   - Yazı tiplerini yerleştirmek, belgelerinizin amaçlanan görünümünü koruyarak tüm cihazlarda tutarlı bir şekilde görüntülenmesini sağlar.
+**PDF'lerime neden yazı tipleri eklemeliyim?**  
+Yazı tiplerini yerleştirmek, belgelerinizin amaçlanan görünümünü koruyarak tüm cihazlarda tutarlı bir şekilde görüntülenmesini sağlar.
 
-3. **Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, satın alma veya geçici lisans almaya karar vermeden önce özelliklerini keşfetmek için ücretsiz deneme sürümüyle başlayabilirsiniz.
+**Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, satın alma veya geçici lisans almaya karar vermeden önce özelliklerini keşfetmek için ücretsiz deneme sürümüyle başlayabilirsiniz.
 
-4. **Yazı tiplerim düzgün şekilde yerleştirilmiyorsa ne yapmalıyım?**
-   - Eksik yazı tipi dosyalarını kontrol edin ve belge yollarınızın doğru olduğundan emin olun.
+**Yazı tiplerim düzgün şekilde yerleştirilmiyorsa ne yapmalıyım?**  
+Eksik yazı tipi dosyalarını kontrol edin ve belge yollarınızın doğru olduğundan emin olun.
 
-5. **Yazı tiplerini yerleştirmek PDF boyutunu nasıl etkiler?**
-   - Yazı tiplerini yerleştirmek dosya boyutunu artırabilir, ancak belgenin nasıl görüntülendiği konusunda tutarlılık ve güvenilirlik sağlar.
+**Yazı tiplerini yerleştirmek PDF boyutunu nasıl etkiler?**  
+Yazı tiplerini yerleştirmek dosya boyutunu artırabilir, ancak belgenin nasıl görüntülendiği konusunda tutarlılık ve güvenilirlik sağlar.
 
 ## Kaynaklar
 

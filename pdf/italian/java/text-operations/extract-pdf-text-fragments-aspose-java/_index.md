@@ -204,13 +204,17 @@ Seguendo questa guida, ora avrai le competenze per estrarre e stampare frammenti
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per Java?**
-   - Aspose.PDF per Java è una libreria completa per creare, manipolare e convertire documenti PDF all'interno di applicazioni Java.
-2. **Posso estrarre il testo dai PDF scansionati?**
-   - Sì, utilizzando la funzionalità OCR fornita da Aspose.PDF, è possibile elaborare documenti scansionati per estrarne contenuto testuale.
-3. **Come faccio a gestire il testo ruotato nei miei PDF?**
-   - IL `TextFragmentState` La classe fornisce informazioni sulla rotazione dei frammenti di testo, consentendo di gestirla e regolarla di conseguenza.
-4. **L'utilizzo di Aspose.PDF per Java ha un costo?**
-   - È disponibile una prova gratuita, ma per sfruttare tutte le funzionalità, si consiglia di acquistare una licenza o di ottenerne una temporanea.
-5. **Dove posso trovare risorse aggiuntive e supporto per Aspose.PDF?**
-   - Visita il sito ufficiale [Documentazione di Aspose](https://docs.aspose.com/pdf/java/) e forum della comunità per ulteriori informazioni e assistenza.
+**Che cos'è Aspose.PDF per Java?**  
+Aspose.PDF per Java è una libreria completa per creare, manipolare e convertire documenti PDF all'interno di applicazioni Java.
+
+**Posso estrarre il testo dai PDF scansionati?**  
+Sì, utilizzando la funzionalità OCR fornita da Aspose.PDF, è possibile elaborare documenti scansionati per estrarne contenuto testuale.
+
+**Come faccio a gestire il testo ruotato nei miei PDF?**  
+IL `TextFragmentState` La classe fornisce informazioni sulla rotazione dei frammenti di testo, consentendo di gestirla e regolarla di conseguenza.
+
+**L'utilizzo di Aspose.PDF per Java ha un costo?**  
+È disponibile una prova gratuita, ma per sfruttare tutte le funzionalità, si consiglia di acquistare una licenza o di ottenerne una temporanea.
+
+**Dove posso trovare risorse aggiuntive e supporto per Aspose.PDF?**  
+Visita il sito ufficiale [Documentazione di Aspose](https://docs.aspose.com/pdf/java/) e forum della comunità per ulteriori informazioni e assistenza.

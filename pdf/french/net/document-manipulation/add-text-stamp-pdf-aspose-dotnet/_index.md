@@ -144,20 +144,21 @@ Vous savez maintenant comment ajouter un tampon texte à un PDF avec Aspose.PDF 
 - Découvrez des fonctionnalités plus avancées offertes par Aspose.PDF.
 
 ## Section FAQ (H2)
-1. **Comment ajouter plusieurs tampons à un PDF ?** 
-   Vous pouvez créer des éléments supplémentaires `TextStamp` objets et utiliser le `AddStamp()` méthode sur différentes pages ou sections de votre document.
 
-2. **Puis-je modifier l'angle de rotation du tampon ?**
-   Oui, utilisez le `Rotate` propriété permettant de définir n'importe quel angle souhaité à l'aide de constantes prédéfinies telles que `Rotation.on90`.
+**Comment ajouter plusieurs tampons à un PDF ?**  
+Vous pouvez créer des éléments supplémentaires `TextStamp` objets et utiliser le `AddStamp()` méthode sur différentes pages ou sections de votre document.
 
-3. **Est-il possible d'ajouter des tampons de texte dans d'autres langues que l'anglais ?**
-   Absolument ! Aspose.PDF prend en charge une large gamme de polices pour différents scripts et langues.
+**Puis-je modifier l'angle de rotation du tampon ?**  
+Oui, utilisez le `Rotate` propriété permettant de définir n'importe quel angle souhaité à l'aide de constantes prédéfinies telles que `Rotation.on90`.
 
-4. **Que faire si je souhaite ajouter un tampon d'image à la place ?**
-   Vous pouvez utiliser le `ImageStamp` classe permettant d'ajouter des images sous forme de tampons, qui offre des options de personnalisation similaires.
+**Est-il possible d'ajouter des tampons de texte dans d'autres langues que l'anglais ?**  
+Absolument ! Aspose.PDF prend en charge une large gamme de polices pour différents scripts et langues.
 
-5. **Comment gérer les erreurs lors de l’enregistrement d’un PDF ?**
-   Utilisez des blocs try-catch autour de vos opérations de sauvegarde et vérifiez les détails de l'exception pour le dépannage.
+**Que faire si je souhaite ajouter un tampon d'image à la place ?**  
+Vous pouvez utiliser le `ImageStamp` classe permettant d'ajouter des images sous forme de tampons, qui offre des options de personnalisation similaires.
+
+**Comment gérer les erreurs lors de l’enregistrement d’un PDF ?**  
+Utilisez des blocs try-catch autour de vos opérations de sauvegarde et vérifiez les détails de l'exception pour le dépannage.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

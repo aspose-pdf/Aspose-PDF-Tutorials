@@ -153,16 +153,21 @@ In questo tutorial, abbiamo esplorato come Aspose.PDF per .NET possa trasformare
 Pronti a mettere in pratica queste conoscenze? Provateci oggi stesso!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.PDF per .NET?**
-   - È una libreria che consente agli sviluppatori di creare, manipolare e convertire documenti PDF all'interno delle applicazioni .NET.
-2. **Come faccio a rimuovere file specifici da un portfolio PDF anziché tutti?**
-   - Utilizzare il `Delete(String name)` metodo sull'oggetto raccolta con il nome del file come argomento.
-3. **Aspose.PDF per .NET è in grado di gestire in modo efficiente grandi portafogli PDF?**
-   - Sì, è ottimizzato per gestire efficacemente anche le collezioni più estese.
-4. **Quali sono alcune alternative ad Aspose.PDF per la gestione dei PDF nelle applicazioni .NET?**
-   - Librerie come iTextSharp e PdfSharp offrono funzionalità simili, ma con set di caratteristiche diversi.
-5. **Come posso risolvere i problemi quando utilizzo Aspose.PDF nella mia applicazione?**
-   - Controllare il [Forum Aspose](https://forum.aspose.com/c/pdf/10) per supporto o fare riferimento alla documentazione dettagliata disponibile sul loro sito.
+
+**A cosa serve Aspose.PDF per .NET?**  
+È una libreria che consente agli sviluppatori di creare, manipolare e convertire documenti PDF all'interno delle applicazioni .NET.
+
+**Come faccio a rimuovere file specifici da un portfolio PDF anziché tutti?**  
+Utilizzare il `Delete(String name)` metodo sull'oggetto raccolta con il nome del file come argomento.
+
+**Aspose.PDF per .NET è in grado di gestire in modo efficiente grandi portafogli PDF?**  
+Sì, è ottimizzato per gestire efficacemente anche le collezioni più estese.
+
+**Quali sono alcune alternative ad Aspose.PDF per la gestione dei PDF nelle applicazioni .NET?**  
+Librerie come iTextSharp e PdfSharp offrono funzionalità simili, ma con set di caratteristiche diversi.
+
+**Come posso risolvere i problemi quando utilizzo Aspose.PDF nella mia applicazione?**  
+Controllare il [Forum Aspose](https://forum.aspose.com/c/pdf/10) per supporto o fare riferimento alla documentazione dettagliata disponibile sul loro sito.
 
 ## Risorse
 - **Documentazione:** Guide complete e riferimenti API possono essere trovati su [Documentazione di Aspose](https://reference.aspose.com/pdf/net/).

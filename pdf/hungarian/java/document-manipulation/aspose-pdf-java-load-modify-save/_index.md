@@ -162,11 +162,21 @@ Mostanra már magabiztosan kell tudnod betölteni, módosítani és menteni PDF 
 Készen állsz a belevágásra? Látogass el a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/) hogy többet megtudjon és máris elkezdhesse megvalósítani megoldásait!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for Java fájlt?** Ez egy olyan könyvtár, amely lehetővé teszi PDF fájlok létrehozását, módosítását és kezelését Java alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?** Függőségként hozzáadhatod Maven vagy Gradle használatával a fent megadott konfigurációkkal.
-3. **Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?** Igen, van ingyenes próbaverzió, de egyes funkciók korlátozottak lehetnek.
-4. **Milyen típusú módosításokat végezhetek a PDF fájlokon?** Hozzáadhat szöveget, képeket, megjegyzéseket és egyebeket.
-5. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?** Használjon streameket feldolgozáshoz, és kezelje a memóriát a nem használt objektumok törlésével.
+
+**Mire használják az Aspose.PDF for Java fájlt?**  
+Ez egy olyan könyvtár, amely lehetővé teszi PDF fájlok létrehozását, módosítását és kezelését Java alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?**  
+Függőségként hozzáadhatod Maven vagy Gradle használatával a fent megadott konfigurációkkal.
+
+**Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**  
+Igen, van ingyenes próbaverzió, de egyes funkciók korlátozottak lehetnek.
+
+**Milyen típusú módosításokat végezhetek a PDF fájlokon?**  
+Hozzáadhat szöveget, képeket, megjegyzéseket és egyebeket.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon streameket feldolgozáshoz, és kezelje a memóriát a nem használt objektumok törlésével.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

@@ -156,16 +156,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.PDF untuk Ja
 Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan melihat bagaimana solusi ini dapat mengubah kemampuan penanganan dokumen Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk Java?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file PDF secara terprogram menggunakan Java.
-2. **Bagaimana cara menambahkan teks ke grafik di Aspose.PDF?**
-   - Gunakan `TextFragment` kelas untuk menambahkan anotasi tekstual atau label dalam grafik Anda.
-3. **Bisakah saya menyesuaikan warna di luar pilihan dasar seperti merah?**
-   - Ya, Anda dapat menentukan nilai warna khusus menggunakan parameter RGB dengan `Color.fromRgb()` metode.
-4. **Apa saja kendala umum saat menambahkan bentuk?**
-   - Pastikan dimensi tidak melebihi batas halaman dan verifikasi semua elemen direferensikan dengan benar dalam struktur dokumen.
-5. **Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**
-   - Ikuti panduan di situs web mereka untuk mendapatkan uji coba gratis, lisensi sementara, atau opsi pembelian.
+
+**Apa itu Aspose.PDF untuk Java?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file PDF secara terprogram menggunakan Java.
+
+**Bagaimana cara menambahkan teks ke grafik di Aspose.PDF?**  
+Gunakan `TextFragment` kelas untuk menambahkan anotasi tekstual atau label dalam grafik Anda.
+
+**Bisakah saya menyesuaikan warna di luar pilihan dasar seperti merah?**  
+Ya, Anda dapat menentukan nilai warna khusus menggunakan parameter RGB dengan `Color.fromRgb()` metode.
+
+**Apa saja kendala umum saat menambahkan bentuk?**  
+Pastikan dimensi tidak melebihi batas halaman dan verifikasi semua elemen direferensikan dengan benar dalam struktur dokumen.
+
+**Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**  
+Ikuti panduan di situs web mereka untuk mendapatkan uji coba gratis, lisensi sementara, atau opsi pembelian.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

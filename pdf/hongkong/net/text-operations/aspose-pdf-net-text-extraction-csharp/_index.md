@@ -154,20 +154,20 @@ Console.WriteLine("\nText extracted successfully using text device from page of 
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF for .NET？**
-   - 它是一個允許開發人員使用 .NET 建立、修改和提取 PDF 文件資料的程式庫。
+**什麼是 Aspose.PDF for .NET？**  
+它是一個允許開發人員使用 .NET 建立、修改和提取 PDF 文件資料的程式庫。
 
-2. **如何有效率地處理大型 PDF？**
-   - 考慮以較小的區塊或頁面提取文字來管理記憶體使用情況。
+**如何有效率地處理大型 PDF？**  
+考慮以較小的區塊或頁面提取文字來管理記憶體使用情況。
 
-3. **Aspose.PDF 可以處理加密的 PDF 嗎？**
-   - 是的，但是您需要解密密碼才能開啟和處理它們。
+**Aspose.PDF 可以處理加密的 PDF 嗎？**  
+是的，但是您需要解密密碼才能開啟和處理它們。
 
-4. **使用 Aspose.PDF for .NET 時常見問題有哪些？**
-   - 如果您在試用版中遇到限制，請確保您擁有正確的授權設定。
+**使用 Aspose.PDF for .NET 時常見問題有哪些？**  
+如果您在試用版中遇到限制，請確保您擁有正確的授權設定。
 
-5. **如何提高提取準確率？**
-   - 使用 `TextExtractionOptions.TextFormattingMode.Pure` 保持原始格式，這通常會提高準確性。
+**如何提高提取準確率？**  
+使用 `TextExtractionOptions.TextFormattingMode.Pure` 保持原始格式，這通常會提高準確性。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

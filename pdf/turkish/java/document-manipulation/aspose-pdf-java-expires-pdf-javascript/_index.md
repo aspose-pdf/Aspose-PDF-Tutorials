@@ -108,16 +108,22 @@ Java bellek yönetimi için en iyi uygulamaları takip etmek, optimum performans
 Bu eğitimde, Java için Aspose.PDF kullanarak PDF'lere son kullanma tarihi eklemeyi inceledik. Bu özellik, çeşitli profesyonel bağlamlarda belge geçerliliğini yönetmek için önemlidir. 
 Becerilerinizi daha da geliştirmek için dijital imzalar veya form doldurma yetenekleri gibi ek Aspose.PDF işlevlerini keşfetmeyi düşünün. Bu özellikleri denemenizi ve projelerinize entegre etmenizi öneririz.
 ## SSS Bölümü
-1. **PDF'e son kullanma tarihi koymanın amacı nedir?**
-   - Belgenin geçerliliğini kontrol etmek ve yalnızca belirli bir zaman dilimi içerisinde kullanılmasını sağlamak.
-2. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
-3. **PDF'deki JavaScript hatalarını nasıl düzeltebilirim?**
-   - Komut dosyanızın sözdizimini doğrulayın ve PDF'e yerleştirmeden önce iyice test edin.
-4. **Birden fazla belge için farklı son kullanma tarihleri belirlemek mümkün müdür?**
-   - Kesinlikle. Her belge için JavaScript mantığını gerektiği gibi özelleştirin.
-5. **Kuruluşumun uzun vadeli bir lisansa ihtiyacı varsa ne olur?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) İşletme ihtiyaçlarına uygun lisanslama seçeneklerini keşfetmek.
+
+**PDF'e son kullanma tarihi koymanın amacı nedir?**  
+Belgenin geçerliliğini kontrol etmek ve yalnızca belirli bir zaman dilimi içerisinde kullanılmasını sağlamak.
+
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+
+**PDF'deki JavaScript hatalarını nasıl düzeltebilirim?**  
+Komut dosyanızın sözdizimini doğrulayın ve PDF'e yerleştirmeden önce iyice test edin.
+
+**Birden fazla belge için farklı son kullanma tarihleri belirlemek mümkün müdür?**  
+Kesinlikle. Her belge için JavaScript mantığını gerektiği gibi özelleştirin.
+
+**Kuruluşumun uzun vadeli bir lisansa ihtiyacı varsa ne olur?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) İşletme ihtiyaçlarına uygun lisanslama seçeneklerini keşfetmek.
+
 ## Kaynaklar
 - **Belgeleme**: Aspose.PDF yeteneklerini daha derinlemesine inceleyin [Aspose Belgeleri](https://reference.aspose.com/pdf/java/).
 - **İndirmek**: Aspose.PDF'in en son sürümünü şu adresten edinin: [Burada](https://releases.aspose.com/pdf/java/).

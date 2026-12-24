@@ -139,20 +139,21 @@ Je hebt geleerd hoe je een tekstvakveld toevoegt aan een PDF met Aspose.PDF voor
 Klaar om het uit te proberen? Duik in de Aspose.PDF-documentatie voor geavanceerde functies!
 
 ## FAQ-sectie
-1. **Wat is een tekstvakveld in PDF's?**
-   Met een tekstvak kunnen gebruikers rechtstreeks tekst invoeren, wat de interactiviteit en functionaliteit vergroot.
 
-2. **Kan ik tekstvakvelden aanpassen?**
-   Ja, u kunt randstijlen, kleuren en standaardwaarden instellen voor aanpassing.
+**Wat is een tekstvakveld in PDF's?**  
+Met een tekstvak kunnen gebruikers rechtstreeks tekst invoeren, wat de interactiviteit en functionaliteit vergroot.
 
-3. **Hoe voeg ik meerdere tekstvakvelden toe aan één document?**
-   Herhaal het proces van het maken en toevoegen van elk veld indien nodig.
+**Kan ik tekstvakvelden aanpassen?**  
+Ja, u kunt randstijlen, kleuren en standaardwaarden instellen voor aanpassing.
 
-4. **Wat zijn de beperkingen bij het gebruik van Aspose.PDF voor .NET?**
-   Er gelden licentiebeperkingen. Neem contact op met Aspose voor richtlijnen voor commercieel gebruik.
+**Hoe voeg ik meerdere tekstvakvelden toe aan één document?**  
+Herhaal het proces van het maken en toevoegen van elk veld indien nodig.
 
-5. **Waar kan ik ondersteuning vinden als er problemen ontstaan?**
-   Bezoek de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor gemeenschaps- en professionele ondersteuning.
+**Wat zijn de beperkingen bij het gebruik van Aspose.PDF voor .NET?**  
+Er gelden licentiebeperkingen. Neem contact op met Aspose voor richtlijnen voor commercieel gebruik.
+
+**Waar kan ik ondersteuning vinden als er problemen ontstaan?**  
+Bezoek de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor gemeenschaps- en professionele ondersteuning.
 
 ## Bronnen
 - **Documentatie:** Gedetailleerde gidsen op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/)

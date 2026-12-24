@@ -145,16 +145,21 @@ Les prochaines étapes incluent l’exploration des fonctionnalités avancées d
 **Appel à l'action**:Implémentez les solutions ci-dessus dans vos projets et voyez comment elles transforment vos capacités de traitement PDF. 
 
 ## Section FAQ
-1. **Comment gérer les erreurs lors de la lecture des champs ?**
-   - Assurez-vous que les noms de champs correspondent exactement à ceux définis dans votre PDF. Utilisez des blocs try-catch pour la gestion des exceptions.
-2. **Puis-je modifier plusieurs champs à la fois ?**
-   - Oui, appelez `SetField` plusieurs fois avant d'enregistrer pour mettre à jour plusieurs champs simultanément.
-3. **Que faire si un champ n'existe pas lorsque vous essayez de le supprimer ?**
-   - Gérez cela avec élégance en utilisant des vérifications conditionnelles ou des blocs try-catch pour gérer les exceptions.
-4. **Comment assurer la compatibilité avec différentes versions PDF ?**
-   - Aspose.PDF prend en charge diverses normes PDF, mais testez toujours avec vos types de documents spécifiques pour la compatibilité.
-5. **Où puis-je trouver des fonctionnalités plus avancées d'Aspose.PDF ?**
-   - Explorez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides détaillés et des références API.
+
+**Comment gérer les erreurs lors de la lecture des champs ?**  
+Assurez-vous que les noms de champs correspondent exactement à ceux définis dans votre PDF. Utilisez des blocs try-catch pour la gestion des exceptions.
+
+**Puis-je modifier plusieurs champs à la fois ?**  
+Oui, appelez `SetField` plusieurs fois avant d'enregistrer pour mettre à jour plusieurs champs simultanément.
+
+**Que faire si un champ n'existe pas lorsque vous essayez de le supprimer ?**  
+Gérez cela avec élégance en utilisant des vérifications conditionnelles ou des blocs try-catch pour gérer les exceptions.
+
+**Comment assurer la compatibilité avec différentes versions PDF ?**  
+Aspose.PDF prend en charge diverses normes PDF, mais testez toujours avec vos types de documents spécifiques pour la compatibilité.
+
+**Où puis-je trouver des fonctionnalités plus avancées d'Aspose.PDF ?**  
+Explorez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides détaillés et des références API.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

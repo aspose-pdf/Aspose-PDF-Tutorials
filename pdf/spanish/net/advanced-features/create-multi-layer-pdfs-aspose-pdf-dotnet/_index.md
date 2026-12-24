@@ -141,20 +141,21 @@ estas alturas, deberías poder crear fácilmente archivos PDF multicapa con Aspo
 ¿Listo para profundizar? ¡Empieza a experimentar hoy mismo!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo puedo cambiar el estilo de fuente en mi PDF?**
-   - Usar `TextState.FontStyle` dentro de un `TextFragment`.
 
-2. **¿Qué pasa si mis imágenes no se muestran correctamente?**
-   - Asegúrese de que las rutas de las imágenes sean correctas y accesibles.
+**¿Cómo puedo cambiar el estilo de fuente en mi PDF?**  
+Usar `TextState.FontStyle` dentro de un `TextFragment`.
 
-3. **¿Se puede utilizar Aspose.PDF para el procesamiento por lotes de documentos?**
-   - Sí, admite el manejo eficiente de múltiples archivos.
+**¿Qué pasa si mis imágenes no se muestran correctamente?**  
+Asegúrese de que las rutas de las imágenes sean correctas y accesibles.
 
-4. **¿Cómo manejo los problemas de licencia con Aspose.PDF?**
-   - Consulte la [Compra de Aspose](https://purchase.aspose.com/buy) Página para detalles de la licencia.
+**¿Se puede utilizar Aspose.PDF para el procesamiento por lotes de documentos?**  
+Sí, admite el manejo eficiente de múltiples archivos.
 
-5. **¿Cuáles son algunos pasos comunes de solución de problemas si mi PDF no se guarda?**
-   - Verifique las rutas de archivos, los permisos y asegúrese de la inicialización correcta del objeto Documento.
+**¿Cómo manejo los problemas de licencia con Aspose.PDF?**  
+Consulte la [Compra de Aspose](https://purchase.aspose.com/buy) Página para detalles de la licencia.
+
+**¿Cuáles son algunos pasos comunes de solución de problemas si mi PDF no se guarda?**  
+Verifique las rutas de archivos, los permisos y asegúrese de la inicialización correcta del objeto Documento.
 
 ## Recursos
 - **Documentación**: Guías completas en [Documentación de Aspose](https://reference.aspose.com/pdf/net/)

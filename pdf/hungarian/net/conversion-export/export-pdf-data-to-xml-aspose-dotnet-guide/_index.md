@@ -137,16 +137,21 @@ Gratulálunk! Megtanultad, hogyan exportálhatsz adatokat PDF űrlapokból XML f
 Készen áll a megoldás bevezetésére? Próbálja ki a következő projektjében, és nézze meg, hogyan alakítja át az adatkezelési folyamatait!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF?**
-   - Egy átfogó .NET könyvtár, amely lehetővé teszi a fejlesztők számára PDF-fájlok programozott létrehozását, kezelését és konvertálását.
-2. **Exportálhatok nem űrlapadatokat PDF-ből az Aspose.PDF segítségével?**
-   - Igen, de ehhez olyan módszerekre lesz szükséged, mint például `PdfExtractor` vagy egyéni elemzési technikákat a nem formázott tartalomhoz.
-3. **Az Aspose.PDF .NET kompatibilis a .NET-keretrendszer összes verziójával?**
-   - Bár számos verziót támogat, mindig ellenőrizze a legfrissebb kompatibilitási információkat a következő címen: [Aspose weboldala](https://reference.aspose.com/pdf/net/).
-4. **Milyen gyakori problémák merülnek fel PDF adatok XML-be exportálásakor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak, az írási jogosultságok hiánya és a nem formázott PDF-ek, amelyek nem tartalmaznak kinyerhető mezőket.
-5. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Fontold meg a darabokban történő feldolgozást, vagy ha lehetséges, aszinkron metódusok használatát, és mindig kezeld az erőforrásokat az objektumok megfelelő megsemmisítésével.
+
+**Mi az Aspose.PDF?**  
+Egy átfogó .NET könyvtár, amely lehetővé teszi a fejlesztők számára PDF-fájlok programozott létrehozását, kezelését és konvertálását.
+
+**Exportálhatok nem űrlapadatokat PDF-ből az Aspose.PDF segítségével?**  
+Igen, de ehhez olyan módszerekre lesz szükséged, mint például `PdfExtractor` vagy egyéni elemzési technikákat a nem formázott tartalomhoz.
+
+**Az Aspose.PDF .NET kompatibilis a .NET-keretrendszer összes verziójával?**  
+Bár számos verziót támogat, mindig ellenőrizze a legfrissebb kompatibilitási információkat a következő címen: [Aspose weboldala](https://reference.aspose.com/pdf/net/).
+
+**Milyen gyakori problémák merülnek fel PDF adatok XML-be exportálásakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak, az írási jogosultságok hiánya és a nem formázott PDF-ek, amelyek nem tartalmaznak kinyerhető mezőket.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Fontold meg a darabokban történő feldolgozást, vagy ha lehetséges, aszinkron metódusok használatát, és mindig kezeld az erőforrásokat az objektumok megfelelő megsemmisítésével.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

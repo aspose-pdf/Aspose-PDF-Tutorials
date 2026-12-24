@@ -133,16 +133,21 @@ Ora hai le conoscenze necessarie per aggiungere annotazioni agli allegati nei PD
 Per continuare l'esplorazione, valuta l'integrazione di questa soluzione con altri sistemi o sperimenta altri tipi di annotazione forniti da Aspose.PDF. Visita [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per ulteriori approfondimenti.
 
 ## Sezione FAQ
-1. **Qual è lo scopo delle annotazioni negli allegati dei file PDF?**
-   - Permettono di incorporare file supplementari direttamente all'interno di un documento, migliorandone l'usabilità e il contesto.
-2. **Come posso personalizzare l'icona utilizzata per gli allegati?**
-   - Specificare un tipo di icona durante la chiamata `CreateFileAttachment`Tra le opzioni disponibili c'è anche "Graffetta".
-3. **Posso allegare più file a una singola pagina PDF?**
-   - Sì, ripetendo il processo di creazione dell'annotazione con parametri diversi.
-4. **Quali sono alcuni problemi comuni quando si utilizza Aspose.PDF per .NET?**
-   - Percorsi di file errati e versioni di librerie incompatibili possono causare errori.
-5. **Come posso gestire in modo efficiente i PDF di grandi dimensioni con Aspose.PDF?**
-   - Prendi in considerazione le pratiche di gestione della memoria e ottimizza il tuo codice per gestire senza problemi file di grandi dimensioni.
+
+**Qual è lo scopo delle annotazioni negli allegati dei file PDF?**  
+Permettono di incorporare file supplementari direttamente all'interno di un documento, migliorandone l'usabilità e il contesto.
+
+**Come posso personalizzare l'icona utilizzata per gli allegati?**  
+Specificare un tipo di icona durante la chiamata `CreateFileAttachment`Tra le opzioni disponibili c'è anche "Graffetta".
+
+**Posso allegare più file a una singola pagina PDF?**  
+Sì, ripetendo il processo di creazione dell'annotazione con parametri diversi.
+
+**Quali sono alcuni problemi comuni quando si utilizza Aspose.PDF per .NET?**  
+Percorsi di file errati e versioni di librerie incompatibili possono causare errori.
+
+**Come posso gestire in modo efficiente i PDF di grandi dimensioni con Aspose.PDF?**  
+Prendi in considerazione le pratiche di gestione della memoria e ottimizza il tuo codice per gestire senza problemi file di grandi dimensioni.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/pdf/net/)

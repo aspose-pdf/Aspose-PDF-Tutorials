@@ -147,16 +147,21 @@ U hebt nu geleerd hoe u bladwijzers uit PDF-bestanden kunt extraheren met Aspose
 Klaar om dieper te duiken? Implementeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een bibliotheek die uitgebreide functionaliteit biedt voor PDF-manipulatie binnen .NET-toepassingen.
-2. **Hoe ga ik om met uitzonderingen bij het extraheren van bladwijzers?**
-   - Omhul uw code met try-catch-blokken om runtime-fouten effectief te beheren.
-3. **Kan ik bladwijzers uit versleutelde PDF's halen?**
-   - Ja, maar u moet het document eerst ontsleutelen met de ontsleutelingsmethoden van Aspose.PDF.
-4. **Wat zijn enkele veelvoorkomende problemen bij het extraheren van bladwijzers?**
-   - Er kunnen fouten optreden zoals 'Bestand niet gevonden' of 'Toegang geweigerd' vanwege onjuiste paden of machtigingen.
-5. **Hoe voeg ik een nieuwe bladwijzer toe aan een PDF?**
-   - Gebruik `PdfBookmarkEditor.CreateBookmarks()` Methode voor het programmatisch toevoegen van bladwijzers.
+
+**Wat is Aspose.PDF voor .NET?**  
+Een bibliotheek die uitgebreide functionaliteit biedt voor PDF-manipulatie binnen .NET-toepassingen.
+
+**Hoe ga ik om met uitzonderingen bij het extraheren van bladwijzers?**  
+Omhul uw code met try-catch-blokken om runtime-fouten effectief te beheren.
+
+**Kan ik bladwijzers uit versleutelde PDF's halen?**  
+Ja, maar u moet het document eerst ontsleutelen met de ontsleutelingsmethoden van Aspose.PDF.
+
+**Wat zijn enkele veelvoorkomende problemen bij het extraheren van bladwijzers?**  
+Er kunnen fouten optreden zoals 'Bestand niet gevonden' of 'Toegang geweigerd' vanwege onjuiste paden of machtigingen.
+
+**Hoe voeg ik een nieuwe bladwijzer toe aan een PDF?**  
+Gebruik `PdfBookmarkEditor.CreateBookmarks()` Methode voor het programmatisch toevoegen van bladwijzers.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

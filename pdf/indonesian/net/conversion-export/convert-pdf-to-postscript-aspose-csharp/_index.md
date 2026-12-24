@@ -152,16 +152,20 @@ Jangan ragu untuk mempelajari lebih dalam dokumentasi dan menjelajahi lebih bany
 
 ## Bagian FAQ
 
-1. **Apa itu berkas PostScript?**
-   - Berkas PS digunakan untuk mencetak dokumen berkualitas tinggi pada printer yang mendukung format ini.
-2. **Bisakah saya mengonversi beberapa halaman sekaligus?**
-   - Ya, sudah diatur `printerSettings.Copies` ke jumlah halaman yang ingin Anda proses.
-3. **Bagaimana cara memastikan kompatibilitas dengan printer saya?**
-   - Pastikan driver printer yang Anda tentukan telah terinstal dan didukung oleh sistem operasi Anda.
-4. **Bagaimana jika saya mendapatkan kesalahan selama konversi?**
-   - Periksa jalur berkas, izin, dan pastikan semua dependensi telah disiapkan dengan benar.
-5. **Apakah Aspose.PDF gratis untuk digunakan?**
-   - Anda dapat mengunduh versi uji coba gratis untuk tujuan pengujian dari [Situs web Aspose](https://releases.aspose.com/pdf/net/).
+**Apa itu berkas PostScript?**  
+Berkas PS digunakan untuk mencetak dokumen berkualitas tinggi pada printer yang mendukung format ini.
+
+**Bisakah saya mengonversi beberapa halaman sekaligus?**  
+Ya, sudah diatur `printerSettings.Copies` ke jumlah halaman yang ingin Anda proses.
+
+**Bagaimana cara memastikan kompatibilitas dengan printer saya?**  
+Pastikan driver printer yang Anda tentukan telah terinstal dan didukung oleh sistem operasi Anda.
+
+**Bagaimana jika saya mendapatkan kesalahan selama konversi?**  
+Periksa jalur berkas, izin, dan pastikan semua dependensi telah disiapkan dengan benar.
+
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Anda dapat mengunduh versi uji coba gratis untuk tujuan pengujian dari [Situs web Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

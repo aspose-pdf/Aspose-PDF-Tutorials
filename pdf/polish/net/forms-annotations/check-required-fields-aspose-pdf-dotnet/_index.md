@@ -132,16 +132,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z innymi funkcja
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel sprawdzania wymaganych pól w plikach PDF?**
-   - Upewnia się, że wszystkie niezbędne informacje zostaną podane przed wysłaniem formularza.
-2. **Czy mogę używać Aspose.PDF z dowolną wersją .NET?**
-   - Tak, obsługuje wiele wersji, w tym .NET Framework i .NET Core/5+.
-3. **Jak poradzić sobie z błędami podczas ładowania dokumentu PDF?**
-   - Użyj bloków try-catch do eleganckiego zarządzania wyjątkami podczas operacji na plikach.
-4. **Czy liczba pól, które można zaznaczyć, jest ograniczona?**
-   - Nie, możesz zaznaczyć tyle pól, ile zawiera formularz PDF.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF dla .NET?**
-   - Odkryj [oficjalna dokumentacja](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Jaki jest cel sprawdzania wymaganych pól w plikach PDF?**  
+Upewnia się, że wszystkie niezbędne informacje zostaną podane przed wysłaniem formularza.
+
+**Czy mogę używać Aspose.PDF z dowolną wersją .NET?**  
+Tak, obsługuje wiele wersji, w tym .NET Framework i .NET Core/5+.
+
+**Jak poradzić sobie z błędami podczas ładowania dokumentu PDF?**  
+Użyj bloków try-catch do eleganckiego zarządzania wyjątkami podczas operacji na plikach.
+
+**Czy liczba pól, które można zaznaczyć, jest ograniczona?**  
+Nie, możesz zaznaczyć tyle pól, ile zawiera formularz PDF.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF dla .NET?**  
+Odkryj [oficjalna dokumentacja](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/pdf/net/

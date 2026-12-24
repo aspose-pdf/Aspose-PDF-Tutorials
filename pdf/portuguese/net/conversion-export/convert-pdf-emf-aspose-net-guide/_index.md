@@ -138,16 +138,21 @@ Agora você tem uma compreensão clara de como converter páginas PDF para EMF u
 Experimente diferentes configurações e explore funcionalidades adicionais oferecidas pelo Aspose.PDF para aproveitar ao máximo seus recursos em seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **Posso converter páginas PDF para formatos diferentes de EMF?**
-   - Sim, o Aspose.PDF suporta vários formatos de imagem como PNG, JPEG, BMP, etc.
-2. **Quais são os requisitos de sistema para usar o Aspose.PDF?**
-   - É compatível com várias versões do .NET; certifique-se de que seu ambiente atenda a essas especificações.
-3. **Como posso lidar com arquivos PDF grandes de forma eficiente?**
-   - Processe páginas em blocos e gerencie a memória de forma eficaz para evitar sobrecargas.
-4. **É possível personalizar a resolução das imagens de saída?**
-   - Com certeza, você pode ajustar as configurações de DPI dentro do `Resolution` objeto conforme necessário.
-5. **Onde posso encontrar mais recursos sobre as funcionalidades do Aspose.PDF?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/pdf/net/) para guias detalhados e referências de API.
+
+**Posso converter páginas PDF para formatos diferentes de EMF?**  
+Sim, o Aspose.PDF suporta vários formatos de imagem como PNG, JPEG, BMP, etc.
+
+**Quais são os requisitos de sistema para usar o Aspose.PDF?**  
+É compatível com várias versões do .NET; certifique-se de que seu ambiente atenda a essas especificações.
+
+**Como posso lidar com arquivos PDF grandes de forma eficiente?**  
+Processe páginas em blocos e gerencie a memória de forma eficaz para evitar sobrecargas.
+
+**É possível personalizar a resolução das imagens de saída?**  
+Com certeza, você pode ajustar as configurações de DPI dentro do `Resolution` objeto conforme necessário.
+
+**Onde posso encontrar mais recursos sobre as funcionalidades do Aspose.PDF?**  
+Visita [Documentação Aspose](https://reference.aspose.com/pdf/net/) para guias detalhados e referências de API.
 
 ## Recursos
 - **Documentação:** [Referência Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

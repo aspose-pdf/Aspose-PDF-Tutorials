@@ -149,16 +149,21 @@ Sie haben erfolgreich gelernt, wie Sie mehrere PDF-Dateien mithilfe der .NET-Bib
 **Nächste Schritte**Entdecken Sie weitere Funktionen von Aspose.PDF für .NET und erwägen Sie die Integration dieser Funktionalität in größere Projekte oder Systeme.
 
 ## FAQ-Bereich
-1. **Welche .NET-Version benötige ich, um Aspose.PDF zu verwenden?**
-   - Sie benötigen .NET Framework 4.5 oder höher.
-2. **Kann ich mehr als drei PDF-Dateien gleichzeitig anhängen?**
-   - Ja, passen Sie die Größe an `portStreams` Array entsprechend.
-3. **Gibt es eine Möglichkeit, eine Vorschau der kombinierten PDF-Datei anzuzeigen, bevor sie dauerhaft gespeichert wird?**
-   - Obwohl Aspose.PDF keine direkte Vorschaumethode bietet, können Sie die Ausgabe in eine temporäre Datei vornehmen und diese zur Überprüfung öffnen.
-4. **Wie gehe ich mit passwortgeschützten PDFs um?**
-   - Verwenden `PdfFileSecurity` Klasse in Verbindung mit `PdfFileEditor` um Dateien vor dem Anhängen zu entsperren.
-5. **Welche Alternativen zu Aspose.PDF gibt es zum Zusammenführen von PDFs?**
-   - Zu den Alternativen zählen iTextSharp und PdfSharp, denen jedoch möglicherweise die umfassenden Funktionen von Aspose.PDF fehlen.
+
+**Welche .NET-Version benötige ich, um Aspose.PDF zu verwenden?**  
+Sie benötigen .NET Framework 4.5 oder höher.
+
+**Kann ich mehr als drei PDF-Dateien gleichzeitig anhängen?**  
+Ja, passen Sie die Größe an `portStreams` Array entsprechend.
+
+**Gibt es eine Möglichkeit, eine Vorschau der kombinierten PDF-Datei anzuzeigen, bevor sie dauerhaft gespeichert wird?**  
+Obwohl Aspose.PDF keine direkte Vorschaumethode bietet, können Sie die Ausgabe in eine temporäre Datei vornehmen und diese zur Überprüfung öffnen.
+
+**Wie gehe ich mit passwortgeschützten PDFs um?**  
+Verwenden `PdfFileSecurity` Klasse in Verbindung mit `PdfFileEditor` um Dateien vor dem Anhängen zu entsperren.
+
+**Welche Alternativen zu Aspose.PDF gibt es zum Zusammenführen von PDFs?**  
+Zu den Alternativen zählen iTextSharp und PdfSharp, denen jedoch möglicherweise die umfassenden Funktionen von Aspose.PDF fehlen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

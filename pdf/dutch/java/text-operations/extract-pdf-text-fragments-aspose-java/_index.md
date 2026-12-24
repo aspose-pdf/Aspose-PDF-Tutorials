@@ -204,13 +204,17 @@ Door deze handleiding te volgen, beschikt u nu over de vaardigheden om tekstfrag
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor Java?**
-   - Aspose.PDF voor Java is een uitgebreide bibliotheek voor het maken, bewerken en converteren van PDF-documenten binnen Java-toepassingen.
-2. **Kan ik tekst uit gescande PDF's halen?**
-   - Ja, met de OCR-functionaliteit van Aspose.PDF kunt u gescande documenten verwerken om tekstinhoud te extraheren.
-3. **Hoe ga ik om met gedraaide tekst in mijn PDF's?**
-   - De `TextFragmentState` klasse geeft informatie over de rotatie van tekstfragmenten, zodat u deze kunt beheren en aanpassen.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.PDF voor Java?**
-   - Er is een gratis proefversie beschikbaar, maar voor volledige functionaliteit kunt u overwegen een licentie aan te schaffen of een tijdelijke licentie aan te schaffen.
-5. **Waar kan ik aanvullende bronnen en ondersteuning voor Aspose.PDF vinden?**
-   - Bezoek de officiële [Aspose-documentatie](https://docs.aspose.com/pdf/java/) en communityforums voor meer informatie en assistentie.
+**Wat is Aspose.PDF voor Java?**  
+Aspose.PDF voor Java is een uitgebreide bibliotheek voor het maken, bewerken en converteren van PDF-documenten binnen Java-toepassingen.
+
+**Kan ik tekst uit gescande PDF's halen?**  
+Ja, met de OCR-functionaliteit van Aspose.PDF kunt u gescande documenten verwerken om tekstinhoud te extraheren.
+
+**Hoe ga ik om met gedraaide tekst in mijn PDF's?**  
+De `TextFragmentState` klasse geeft informatie over de rotatie van tekstfragmenten, zodat u deze kunt beheren en aanpassen.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.PDF voor Java?**  
+Er is een gratis proefversie beschikbaar, maar voor volledige functionaliteit kunt u overwegen een licentie aan te schaffen of een tijdelijke licentie aan te schaffen.
+
+**Waar kan ik aanvullende bronnen en ondersteuning voor Aspose.PDF vinden?**  
+Bezoek de officiële [Aspose-documentatie](https://docs.aspose.com/pdf/java/) en communityforums voor meer informatie en assistentie.

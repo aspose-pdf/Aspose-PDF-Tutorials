@@ -127,16 +127,20 @@ Możesz śmiało wdrożyć to rozwiązanie w swoich projektach i zobaczyć, jak 
 
 ## Sekcja FAQ
 
-1. **Czy mogę eksportować dane z wielu plików PDF jednocześnie?**
-   - Tak, możesz przeglądać zbiór plików PDF i stosować `ExportFdf` Metodę tę należy stosować indywidualnie.
-2. **Co zrobić, jeśli pola formularza nie eksportują się prawidłowo?**
-   - Sprawdź, czy wszystkie nazwy pól w dokumencie PDF są takie same. Wielkość liter ma znaczenie.
-3. **Czy Aspose.PDF dla .NET jest kompatybilny z innymi językami programowania?**
-   - Tak, jest dostępny między innymi dla języków Java i C++.
-4. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Użyj `Document` klasa, aby odblokować plik PDF przed dostępem do pól formularza.
-5. **Co zrobić, jeśli muszę wyeksportować dane do formatów innych niż FDF?**
-   - Aspose.PDF obsługuje różne formaty wyjściowe. Zapoznaj się z dokumentacją, aby poznać alternatywy, np. XFA lub XML.
+**Czy mogę eksportować dane z wielu plików PDF jednocześnie?**  
+Tak, możesz przeglądać zbiór plików PDF i stosować `ExportFdf` Metodę tę należy stosować indywidualnie.
+
+**Co zrobić, jeśli pola formularza nie eksportują się prawidłowo?**  
+Sprawdź, czy wszystkie nazwy pól w dokumencie PDF są takie same. Wielkość liter ma znaczenie.
+
+**Czy Aspose.PDF dla .NET jest kompatybilny z innymi językami programowania?**  
+Tak, jest dostępny między innymi dla języków Java i C++.
+
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Użyj `Document` klasa, aby odblokować plik PDF przed dostępem do pól formularza.
+
+**Co zrobić, jeśli muszę wyeksportować dane do formatów innych niż FDF?**  
+Aspose.PDF obsługuje różne formaty wyjściowe. Zapoznaj się z dokumentacją, aby poznać alternatywy, np. XFA lub XML.
 
 ## Zasoby
 

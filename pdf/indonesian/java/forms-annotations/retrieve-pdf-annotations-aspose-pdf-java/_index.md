@@ -136,16 +136,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengambil dan memanipu
 **Langkah Berikutnya**: Bereksperimenlah dengan berbagai jenis anotasi atau jelajahi fitur Aspose.PDF lainnya, seperti mengonversi PDF ke format lain.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF?**
-   - Aspose.PDF untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file PDF dalam aplikasi Java tanpa memerlukan Adobe Acrobat.
-2. **Bisakah saya mengambil anotasi dari semua jenis PDF?**
-   - Ya, selama PDF berisi anotasi yang didukung oleh Aspose.PDF, Anda dapat mengambilnya secara terprogram.
-3. **Bagaimana cara menangani berbagai jenis anotasi?**
-   - Gunakan kelas tertentu seperti `TextAnnotation` untuk anotasi terkait teks atau menjelajahi jenis lain yang disediakan di perpustakaan.
-4. **Apakah ada batasan jumlah anotasi yang dapat saya proses?**
-   - Keterbatasan utamanya adalah kapasitas memori sistem Anda, terutama saat menangani PDF yang sangat besar.
-5. **Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**
-   - Ya, tetapi Anda akan menghadapi batasan seperti tanda air pada file keluaran dan pembatasan jumlah halaman yang diproses.
+
+**Apa itu Aspose.PDF?**  
+Aspose.PDF untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file PDF dalam aplikasi Java tanpa memerlukan Adobe Acrobat.
+
+**Bisakah saya mengambil anotasi dari semua jenis PDF?**  
+Ya, selama PDF berisi anotasi yang didukung oleh Aspose.PDF, Anda dapat mengambilnya secara terprogram.
+
+**Bagaimana cara menangani berbagai jenis anotasi?**  
+Gunakan kelas tertentu seperti `TextAnnotation` untuk anotasi terkait teks atau menjelajahi jenis lain yang disediakan di perpustakaan.
+
+**Apakah ada batasan jumlah anotasi yang dapat saya proses?**  
+Keterbatasan utamanya adalah kapasitas memori sistem Anda, terutama saat menangani PDF yang sangat besar.
+
+**Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**  
+Ya, tetapi Anda akan menghadapi batasan seperti tanda air pada file keluaran dan pembatasan jumlah halaman yang diproses.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -143,16 +143,21 @@ Nauczyłeś się, jak skonfigurować środowisko z Aspose.PDF dla Java i wyodrę
 - Eksperymentuj z różnymi plikami PDF, aby sprawdzić, jak wyodrębnianie obrazu sprawdza się w różnych formatach.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF?**
-   - Jest to rozbudowana biblioteka umożliwiająca programistom zarządzanie i manipulowanie dokumentami PDF programowo w języku Java.
-2. **Czy mogę wyodrębnić właściwości z obrazów na wszystkich stronach?**
-   - Tak, przejrzyj zasoby każdej strony, aby uzyskać uniwersalny dostęp do obrazów.
-3. **Czy używanie Aspose.PDF w Javie jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do uzyskania pełnej funkcjonalności wymagana jest licencja.
-4. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Stosuj techniki zarządzania strumieniowego i przetwarzaj tylko niezbędne sekcje dokumentu.
-5. **Czy Aspose.PDF można zintegrować z innymi systemami?**
-   - Oczywiście! Obsługuje różne formaty i może bezproblemowo wpasować się w szersze ekosystemy oprogramowania.
+
+**Czym jest Aspose.PDF?**  
+Jest to rozbudowana biblioteka umożliwiająca programistom zarządzanie i manipulowanie dokumentami PDF programowo w języku Java.
+
+**Czy mogę wyodrębnić właściwości z obrazów na wszystkich stronach?**  
+Tak, przejrzyj zasoby każdej strony, aby uzyskać uniwersalny dostęp do obrazów.
+
+**Czy używanie Aspose.PDF w Javie jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak do uzyskania pełnej funkcjonalności wymagana jest licencja.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Stosuj techniki zarządzania strumieniowego i przetwarzaj tylko niezbędne sekcje dokumentu.
+
+**Czy Aspose.PDF można zintegrować z innymi systemami?**  
+Oczywiście! Obsługuje różne formaty i może bezproblemowo wpasować się w szersze ekosystemy oprogramowania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)

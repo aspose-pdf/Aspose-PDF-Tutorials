@@ -123,16 +123,21 @@ Erwägen Sie die Erkundung zusätzlicher Funktionen wie PDF-Konvertierung und -B
 Wir empfehlen Ihnen, diese Konzepte in Ihren Projekten anzuwenden und weitere Dokumentationen zu lesen, um weiteres Potenzial freizusetzen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit verschlüsselten PDFs mit Aspose.PDF um?**
-   - Verwenden Sie die `Document` Entschlüsselungsfunktionen der Klasse vor dem Extrahieren von Text.
-2. **Kann ich Bilder zusammen mit Text aus einer PDF-Datei extrahieren?**
-   - Ja, verwenden Sie die `ImagePlacementAbsorber` zur Bildextraktion neben Text.
-3. **Was passiert, wenn beim Extrahieren des Textes Formatierungsprobleme auftreten?**
-   - Passen Sie die Extraktoreinstellungen an oder verarbeiten Sie PDFs vor, um die Formatierung zu standardisieren.
-4. **Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**
-   - Es unterstützt eine breite Palette von .NET-Frameworks, überprüfen Sie jedoch immer die neuesten Kompatibilitätsdetails.
-5. **Wie behebe ich häufige Fehler bei der Textextraktion?**
-   - Überprüfen Sie die Fehlermeldungen sorgfältig und konsultieren Sie die Supportforen von Aspose, um Lösungen zu finden.
+
+**Wie gehe ich mit verschlüsselten PDFs mit Aspose.PDF um?**  
+Verwenden Sie die `Document` Entschlüsselungsfunktionen der Klasse vor dem Extrahieren von Text.
+
+**Kann ich Bilder zusammen mit Text aus einer PDF-Datei extrahieren?**  
+Ja, verwenden Sie die `ImagePlacementAbsorber` zur Bildextraktion neben Text.
+
+**Was passiert, wenn beim Extrahieren des Textes Formatierungsprobleme auftreten?**  
+Passen Sie die Extraktoreinstellungen an oder verarbeiten Sie PDFs vor, um die Formatierung zu standardisieren.
+
+**Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**  
+Es unterstützt eine breite Palette von .NET-Frameworks, überprüfen Sie jedoch immer die neuesten Kompatibilitätsdetails.
+
+**Wie behebe ich häufige Fehler bei der Textextraktion?**  
+Überprüfen Sie die Fehlermeldungen sorgfältig und konsultieren Sie die Supportforen von Aspose, um Lösungen zu finden.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

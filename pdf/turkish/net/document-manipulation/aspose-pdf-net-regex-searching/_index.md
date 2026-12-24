@@ -144,16 +144,20 @@ Artık Aspose.PDF for .NET kullanarak PDF belgelerini yükleme ve arama konusund
 
 ## SSS Bölümü
 
-1. **Büyük PDF dosyalarını hafızam dolmadan nasıl işleyebilirim?**
-   - Belgeleri daha küçük parçalara bölün ve ihtiyaç duyulmadığında imha edin.
-2. **Birden fazla sayfada aynı anda metin arayabilir miyim?**
-   - Evet, TextFragmentAbsorber'ı tek bir sayfaya uygulamak yerine tüm belgeye uygulayın.
-3. **Regex desenim hiçbir metinle eşleşmezse ne olur?**
-   - Deseninizin doğru olduğundan emin olun ve hata ayıklama amacıyla onu basitleştirmeyi deneyin.
-4. **Aspose.PDF ile ilgili lisanslama sorunlarını nasıl çözebilirim?**
-   - Test için geçici bir lisans kullanın, ardından üretim kullanımı için tam lisans satın alın.
-5. **Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, ancak her zaman kendi özel proje kurulumunuzla uyumluluğunu doğrulayın.
+**Büyük PDF dosyalarını hafızam dolmadan nasıl işleyebilirim?**  
+Belgeleri daha küçük parçalara bölün ve ihtiyaç duyulmadığında imha edin.
+
+**Birden fazla sayfada aynı anda metin arayabilir miyim?**  
+Evet, TextFragmentAbsorber'ı tek bir sayfaya uygulamak yerine tüm belgeye uygulayın.
+
+**Regex desenim hiçbir metinle eşleşmezse ne olur?**  
+Deseninizin doğru olduğundan emin olun ve hata ayıklama amacıyla onu basitleştirmeyi deneyin.
+
+**Aspose.PDF ile ilgili lisanslama sorunlarını nasıl çözebilirim?**  
+Test için geçici bir lisans kullanın, ardından üretim kullanımı için tam lisans satın alın.
+
+**Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, ancak her zaman kendi özel proje kurulumunuzla uyumluluğunu doğrulayın.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

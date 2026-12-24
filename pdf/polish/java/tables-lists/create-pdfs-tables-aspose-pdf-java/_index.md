@@ -163,20 +163,20 @@ W tym przewodniku przyjrzeliśmy się, jak używać Aspose.PDF dla Java do tworz
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla Java?**
-   - Dodaj zależność Maven lub Gradle, jak pokazano powyżej, a następnie pobierz licencję próbną z ich witryny internetowej.
+**Jak zainstalować Aspose.PDF dla Java?**  
+Dodaj zależność Maven lub Gradle, jak pokazano powyżej, a następnie pobierz licencję próbną z ich witryny internetowej.
 
-2. **Czy mogę generować pliki PDF bez zakupu licencji?**
-   - Tak, możesz skorzystać z bezpłatnej wersji próbnej, aby poznać funkcje i ograniczenia.
+**Czy mogę generować pliki PDF bez zakupu licencji?**  
+Tak, możesz skorzystać z bezpłatnej wersji próbnej, aby poznać funkcje i ograniczenia.
 
-3. **Jakie są najczęstsze błędy występujące przy korzystaniu z Aspose.PDF?**
-   - Upewnij się, że wersja Twojej biblioteki jest zgodna z tą określoną w zależnościach. Sprawdź również, czy nie ma wyjątków związanych ze ścieżkami plików lub problemami z licencjonowaniem.
+**Jakie są najczęstsze błędy występujące przy korzystaniu z Aspose.PDF?**  
+Upewnij się, że wersja Twojej biblioteki jest zgodna z tą określoną w zależnościach. Sprawdź również, czy nie ma wyjątków związanych ze ścieżkami plików lub problemami z licencjonowaniem.
 
-4. **Jak obsługiwać duże zbiory danych w tabelach?**
-   - Rozważ podzielenie danych na kilka stron lub zoptymalizowanie struktury tabel w celu uzyskania lepszej wydajności.
+**Jak obsługiwać duże zbiory danych w tabelach?**  
+Rozważ podzielenie danych na kilka stron lub zoptymalizowanie struktury tabel w celu uzyskania lepszej wydajności.
 
-5. **Czy można scalić wiele plików PDF utworzonych za pomocą Aspose.PDF?**
-   - Tak, Aspose.PDF udostępnia metody umożliwiające łączenie kilku dokumentów w jeden.
+**Czy można scalić wiele plików PDF utworzonych za pomocą Aspose.PDF?**  
+Tak, Aspose.PDF udostępnia metody umożliwiające łączenie kilku dokumentów w jeden.
 
 ## Zasoby
 

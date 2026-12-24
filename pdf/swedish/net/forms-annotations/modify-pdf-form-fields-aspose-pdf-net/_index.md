@@ -132,16 +132,22 @@ Genom att bemästra Aspose.PDF .NET för att modifiera PDF-formulärfält kan du
 
 **Nästa steg**Försök att integrera den här lösningen i ett större program eller utforska ytterligare funktioner som att sammanfoga PDF-filer eller lägga till säkerhet.
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett omfattande bibliotek för att hantera PDF-filer programmatiskt i .NET-miljöer.
-2. **Kan jag använda Aspose.PDF på Linux eller macOS?**
-   - Ja, genom .NET Core-kompatibilitet, vilket möjliggör utveckling över flera plattformar.
-3. **Hur hanterar jag fel när jag ändrar formulärfält?**
-   - Implementera try-catch-block för att smidigt hantera undantag och logga fel för felsökning.
-4. **Finns det en gräns för hur många formulärfält jag kan ändra?**
-   - Det finns ingen hård gräns; prestandan kan variera beroende på systemresurser.
-5. **Kan Aspose.PDF hantera krypterade PDF-filer?**
-   - Ja, förutsatt att du har tillgång till dekrypteringsnyckeln eller lösenordet.
+
+**Vad är Aspose.PDF för .NET?**  
+Ett omfattande bibliotek för att hantera PDF-filer programmatiskt i .NET-miljöer.
+
+**Kan jag använda Aspose.PDF på Linux eller macOS?**  
+Ja, genom .NET Core-kompatibilitet, vilket möjliggör utveckling över flera plattformar.
+
+**Hur hanterar jag fel när jag ändrar formulärfält?**  
+Implementera try-catch-block för att smidigt hantera undantag och logga fel för felsökning.
+
+**Finns det en gräns för hur många formulärfält jag kan ändra?**  
+Det finns ingen hård gräns; prestandan kan variera beroende på systemresurser.
+
+**Kan Aspose.PDF hantera krypterade PDF-filer?**  
+Ja, förutsatt att du har tillgång till dekrypteringsnyckeln eller lösenordet.
+
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)
 - [Ladda ner Aspose.PDF för .NET](https://releases.aspose.com/pdf/net/)

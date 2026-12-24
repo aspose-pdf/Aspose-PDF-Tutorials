@@ -140,16 +140,21 @@ Bạn đã học cách tạo và cấu hình chú thích mực bằng Aspose.PDF
 Tích hợp chức năng này vào dự án của bạn hoặc thử nghiệm nhiều kiểu chú thích khác nhau để tìm ra kiểu phù hợp nhất với nhu cầu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Chú thích mực là gì?**
-   - Một tính năng tương tác cho phép người dùng vẽ tự do trên trang PDF.
-2. **Tôi có thể tùy chỉnh giao diện của chú thích bằng mực không?**
-   - Có, các thuộc tính như màu sắc, độ mờ và độ rộng đường viền có thể được điều chỉnh.
-3. **Làm thế nào để xử lý nhiều đường dẫn mực trong một chú thích?**
-   - Sử dụng danh sách để quản lý các mảng điểm khác nhau biểu diễn nhiều đường dẫn khác nhau.
-4. **Một số vấn đề thường gặp khi thêm chú thích bằng mực là gì?**
-   - Đảm bảo kích thước trang được thiết lập chính xác; nếu không, chú thích có thể không hiển thị như mong đợi.
-5. **Aspose.PDF cho .NET có phù hợp cho các ứng dụng thương mại không?**
-   - Chắc chắn rồi, nó đáp ứng các yêu cầu cấp doanh nghiệp với các tùy chọn hỗ trợ và cấp phép có sẵn.
+
+**Chú thích mực là gì?**  
+Một tính năng tương tác cho phép người dùng vẽ tự do trên trang PDF.
+
+**Tôi có thể tùy chỉnh giao diện của chú thích bằng mực không?**  
+Có, các thuộc tính như màu sắc, độ mờ và độ rộng đường viền có thể được điều chỉnh.
+
+**Làm thế nào để xử lý nhiều đường dẫn mực trong một chú thích?**  
+Sử dụng danh sách để quản lý các mảng điểm khác nhau biểu diễn nhiều đường dẫn khác nhau.
+
+**Một số vấn đề thường gặp khi thêm chú thích bằng mực là gì?**  
+Đảm bảo kích thước trang được thiết lập chính xác; nếu không, chú thích có thể không hiển thị như mong đợi.
+
+**Aspose.PDF cho .NET có phù hợp cho các ứng dụng thương mại không?**  
+Chắc chắn rồi, nó đáp ứng các yêu cầu cấp doanh nghiệp với các tùy chọn hỗ trợ và cấp phép có sẵn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

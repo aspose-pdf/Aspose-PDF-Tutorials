@@ -157,20 +157,21 @@ Vous avez maintenant appris à créer un PDF balisé à l'aide de **Aspose.PDF p
 Prêt à approfondir le sujet ? Consultez nos ressources ci-dessous !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un PDF balisé ?**
-   Un PDF balisé utilise une structure logique de balises pour une meilleure accessibilité et une meilleure navigation.
-   
-2. **Comment puis-je m’assurer que mon document est accessible ?**
-   Utilisez les balises efficacement, définissez les attributs de langue et incluez du texte alternatif pour les images.
 
-3. **Aspose.PDF peut-il gérer efficacement des documents volumineux ?**
-   Oui, avec une gestion appropriée de la mémoire et des techniques d’optimisation des ressources.
+**Qu'est-ce qu'un PDF balisé ?**  
+Un PDF balisé utilise une structure logique de balises pour une meilleure accessibilité et une meilleure navigation.
 
-4. **Quelles versions de Java sont compatibles avec Aspose.PDF ?**
-   JDK 8 ou supérieur est recommandé.
+**Comment puis-je m’assurer que mon document est accessible ?**  
+Utilisez les balises efficacement, définissez les attributs de langue et incluez du texte alternatif pour les images.
 
-5. **Où puis-je trouver plus d'exemples et de documentation ?**
-   Visitez le [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java/).
+**Aspose.PDF peut-il gérer efficacement des documents volumineux ?**  
+Oui, avec une gestion appropriée de la mémoire et des techniques d’optimisation des ressources.
+
+**Quelles versions de Java sont compatibles avec Aspose.PDF ?**  
+JDK 8 ou supérieur est recommandé.
+
+**Où puis-je trouver plus d'exemples et de documentation ?**  
+Visitez le [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java/).
 
 ## Ressources
 - **Documentation**: [Documents PDF Aspose pour Java](https://reference.aspose.com/pdf/java/)

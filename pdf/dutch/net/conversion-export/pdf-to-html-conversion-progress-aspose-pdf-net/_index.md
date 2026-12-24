@@ -165,20 +165,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF-documenten kunt conver
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een krachtige bibliotheek voor het maken, wijzigen en converteren van PDF-documenten in .NET-toepassingen.
+**Wat is Aspose.PDF voor .NET?**  
+Een krachtige bibliotheek voor het maken, wijzigen en converteren van PDF-documenten in .NET-toepassingen.
 
-2. **Kan ik meerdere PDF's tegelijk converteren?**
-   - Ja, door asynchrone taken te beheren of bestanden in batches te verwerken.
+**Kan ik meerdere PDF's tegelijk converteren?**  
+Ja, door asynchrone taken te beheren of bestanden in batches te verwerken.
 
-3. **Hoe ga ik om met fouten tijdens de conversie?**
-   - Implementeer try-catch-blokken in uw code om uitzonderingen effectief te beheren.
+**Hoe ga ik om met fouten tijdens de conversie?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen effectief te beheren.
 
-4. **Is er een licentie vereist voor Aspose.PDF?**
-   - Voor uitgebreide functies die verder gaan dan de proefversie, is een tijdelijke of volledige licentie nodig.
+**Is er een licentie vereist voor Aspose.PDF?**  
+Voor uitgebreide functies die verder gaan dan de proefversie, is een tijdelijke of volledige licentie nodig.
 
-5. **Welke bestandsformaten kunnen met Aspose.PDF naar HTML worden geconverteerd?**
-   - Primair PDF, maar met aanvullende configuratie worden ook andere documenttypen ondersteund.
+**Welke bestandsformaten kunnen met Aspose.PDF naar HTML worden geconverteerd?**  
+Primair PDF, maar met aanvullende configuratie worden ook andere documenttypen ondersteund.
 
 ## Bronnen
 

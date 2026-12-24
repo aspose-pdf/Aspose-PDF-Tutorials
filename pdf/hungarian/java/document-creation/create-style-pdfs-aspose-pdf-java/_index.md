@@ -138,16 +138,21 @@ Az Aspose.PDF for Java segítségével PDF-ek létrehozása és formázása hat�
 Nyugodtan alkalmazd ezeket a technikákat a projektjeidben!
 
 ## GYIK szekció
-1. **Mi a különbség az ideiglenes és a megvásárolt licenc között?**
-   - Az ideiglenes licenc korlátozások nélkül biztosítja a teljes funkcionalitást a kiértékeléshez, míg a megvásárolt licenc lehetővé teszi az éles használatot.
-2. **Hozzáadhatok képeket a PDF-emhez az Aspose.PDF for Java segítségével?**
-   - Igen, az Aspose.PDF támogatja a képek hozzáadását a `Image` osztály.
-3. **Hogyan kezelhetek nagyméretű dokumentumokat hatékonyan az Aspose.PDF segítségével?**
-   - Optimalizálja a memóriahasználatot csak a szükséges részek betöltésével és hatékony adatkezelési gyakorlatok alkalmazásával.
-4. **Lehetséges több PDF fájlt egybe egyesíteni az Aspose.PDF segítségével?**
-   - Abszolút, használhatod a `PdfFileEditor` dokumentumok egyesítésére szolgáló osztály.
-5. **Testreszabhatom a szövegstílusokat a PDF dokumentumomon belül?**
-   - Igen, alkalmazzon különféle szövegstílus-beállításokat a `TextFragment` és `TextState` osztályok.
+
+**Mi a különbség az ideiglenes és a megvásárolt licenc között?**  
+Az ideiglenes licenc korlátozások nélkül biztosítja a teljes funkcionalitást a kiértékeléshez, míg a megvásárolt licenc lehetővé teszi az éles használatot.
+
+**Hozzáadhatok képeket a PDF-emhez az Aspose.PDF for Java segítségével?**  
+Igen, az Aspose.PDF támogatja a képek hozzáadását a `Image` osztály.
+
+**Hogyan kezelhetek nagyméretű dokumentumokat hatékonyan az Aspose.PDF segítségével?**  
+Optimalizálja a memóriahasználatot csak a szükséges részek betöltésével és hatékony adatkezelési gyakorlatok alkalmazásával.
+
+**Lehetséges több PDF fájlt egybe egyesíteni az Aspose.PDF segítségével?**  
+Abszolút, használhatod a `PdfFileEditor` dokumentumok egyesítésére szolgáló osztály.
+
+**Testreszabhatom a szövegstílusokat a PDF dokumentumomon belül?**  
+Igen, alkalmazzon különféle szövegstílus-beállításokat a `TextFragment` és `TextState` osztályok.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

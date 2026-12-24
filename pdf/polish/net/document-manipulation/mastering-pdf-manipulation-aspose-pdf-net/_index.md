@@ -128,16 +128,21 @@ Poznaj dodatkowe funkcje Aspose.PDF, zagłębiając się w dokumentację lub eks
 **Wezwanie do działania**:Spróbuj wdrożyć te rozwiązania w swoich projektach i zobacz, jak usprawnią one procesy obsługi plików PDF!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, zacznij od bezpłatnego okresu próbnego, aby przetestować jego możliwości.
-2. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Wykorzystuj praktyki zarządzania pamięcią i optymalizuj logikę kodu.
-3. **Czy istnieje możliwość modyfikacji faktycznej zawartości pliku PDF?**
-   - Choć niniejszy przewodnik skupia się na liczeniu stron, Aspose.PDF obsługuje rozbudowane funkcje manipulowania treścią.
-4. **Co zrobić, jeśli ścieżki dokumentów są nieprawidłowe?**
-   - Sprawdź strukturę katalogów i upewnij się, że ścieżki w kodzie są poprawnie ustawione.
-5. **Jak mogę nabyć licencję na Aspose.PDF?**
-   - Odwiedź oficjalną stronę zakupu, aby uzyskać pełną licencję lub poprosić o licencję tymczasową.
+
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, zacznij od bezpłatnego okresu próbnego, aby przetestować jego możliwości.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Wykorzystuj praktyki zarządzania pamięcią i optymalizuj logikę kodu.
+
+**Czy istnieje możliwość modyfikacji faktycznej zawartości pliku PDF?**  
+Choć niniejszy przewodnik skupia się na liczeniu stron, Aspose.PDF obsługuje rozbudowane funkcje manipulowania treścią.
+
+**Co zrobić, jeśli ścieżki dokumentów są nieprawidłowe?**  
+Sprawdź strukturę katalogów i upewnij się, że ścieżki w kodzie są poprawnie ustawione.
+
+**Jak mogę nabyć licencję na Aspose.PDF?**  
+Odwiedź oficjalną stronę zakupu, aby uzyskać pełną licencję lub poprosić o licencję tymczasową.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

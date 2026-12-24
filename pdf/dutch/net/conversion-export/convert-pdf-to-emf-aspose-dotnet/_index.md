@@ -140,20 +140,20 @@ In deze tutorial hebben we uitgelegd hoe je een PDF-pagina kunt converteren naar
 
 ## FAQ-sectie
 
-1. **Wat is de beste DPI-instelling voor het converteren van PDF-pagina's?**
-   - Een DPI van 300 is doorgaans een goede balans tussen kwaliteit en bestandsgrootte.
-   
-2. **Kan ik meerdere pagina's tegelijk converteren?**
-   - Ja, herhaal `pdfDocument.Pages` om extra pagina's te verwerken.
+**Wat is de beste DPI-instelling voor het converteren van PDF-pagina's?**  
+Een DPI van 300 is doorgaans een goede balans tussen kwaliteit en bestandsgrootte.
 
-3. **Hoe verwerk ik grote documenten efficiënt?**
-   - Denk erover na om pagina's in batches te verwerken en het geheugengebruik zorgvuldig te beheren.
+**Kan ik meerdere pagina's tegelijk converteren?**  
+Ja, herhaal `pdfDocument.Pages` om extra pagina's te verwerken.
 
-4. **Is Aspose.PDF voor .NET gratis?**
-   - Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik is een licentie vereist.
+**Hoe verwerk ik grote documenten efficiënt?**  
+Denk erover na om pagina's in batches te verwerken en het geheugengebruik zorgvuldig te beheren.
 
-5. **Welke bestandsformaten kunnen met Aspose.PDF naar EMF worden geconverteerd?**
-   - Voornamelijk PDF-documenten, maar Aspose.PDF ondersteunt meerdere invoer- en uitvoerformaten.
+**Is Aspose.PDF voor .NET gratis?**  
+Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik is een licentie vereist.
+
+**Welke bestandsformaten kunnen met Aspose.PDF naar EMF worden geconverteerd?**  
+Voornamelijk PDF-documenten, maar Aspose.PDF ondersteunt meerdere invoer- en uitvoerformaten.
 
 ## Bronnen
 

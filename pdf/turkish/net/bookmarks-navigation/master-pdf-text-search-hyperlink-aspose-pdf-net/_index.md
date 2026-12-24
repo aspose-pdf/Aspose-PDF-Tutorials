@@ -154,16 +154,21 @@ editor.Close();
 Aspose.PDF for .NET kullanarak PDF'lerde metin arama ve köprü metinleri eklemenin temellerinde ustalaştınız. Bu teknikler, belgeleri daha etkileşimli ve bilgileri daha erişilebilir hale getirerek iş akışınızı geliştirir. Aspose.PDF'nin yeteneklerini daha fazla keşfetmek için, [belgeleme](https://reference.aspose.com/pdf/net/) veya ek özellikler deneyin.
 
 ## SSS Bölümü
-1. **Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Core 3.1+ gerektirir ve Windows, Linux veya macOS ortamlarında kullanılabilir.
-2. **Birden fazla deseni aynı anda arayabilir miyim?**
-   - Evet, mantıksal VEYA operatörleriyle ayrılmış birden fazla deseni içerecek şekilde düzenli ifadeyi değiştirin (`|`).
-3. **Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işlerim?**
-   - Belgeleri daha küçük parçalar halinde işlemeyi ve verimli bellek yönetimi uygulamalarını kullanmayı düşünün.
-4. **Köprü metinlerin dışında farklı türde açıklamalar eklemek mümkün müdür?**
-   - Kesinlikle, Aspose.PDF metin notları, vurgulamalar ve daha fazlası gibi çeşitli açıklama türlerini destekler.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/pdf/10) Topluluk desteği için veya onlara danışmak için [belgeleme](https://reference.aspose.com/pdf/net/) Ayrıntılı rehberlik için.
+
+**Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Core 3.1+ gerektirir ve Windows, Linux veya macOS ortamlarında kullanılabilir.
+
+**Birden fazla deseni aynı anda arayabilir miyim?**  
+Evet, mantıksal VEYA operatörleriyle ayrılmış birden fazla deseni içerecek şekilde düzenli ifadeyi değiştirin (`|`).
+
+**Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işlerim?**  
+Belgeleri daha küçük parçalar halinde işlemeyi ve verimli bellek yönetimi uygulamalarını kullanmayı düşünün.
+
+**Köprü metinlerin dışında farklı türde açıklamalar eklemek mümkün müdür?**  
+Kesinlikle, Aspose.PDF metin notları, vurgulamalar ve daha fazlası gibi çeşitli açıklama türlerini destekler.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/pdf/10) Topluluk desteği için veya onlara danışmak için [belgeleme](https://reference.aspose.com/pdf/net/) Ayrıntılı rehberlik için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

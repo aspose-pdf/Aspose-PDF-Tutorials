@@ -118,16 +118,21 @@ Ontdek als volgende stap de geavanceerdere functies van Aspose.PDF of overweeg i
 **Oproep tot actie:** Implementeer deze strategieën in uw projecten en ervaar zelf de kracht van Aspose.PDF .NET!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote PDF-bestanden?**
-   - Maak gebruik van efficiënte geheugenbeheermethoden en verwerk documenten indien mogelijk in delen.
-2. **Kan Aspose.PDF alle soorten knopvelden lezen?**
-   - Ja, het ondersteunt verschillende typen knoppenvelden in PDF-formulieren.
-3. **Is er een manier om knopopties in een PDF te wijzigen?**
-   - Absoluut! Bekijk de Aspose.PDF-documentatie voor methoden voor het bewerken en aanmaken van formuliervelden.
-4. **Wat als mijn veldnaam niet precies overeenkomt?**
-   - Controleer de veldnamen in de PDF nogmaals; zelfs kleine afwijkingen kunnen fouten veroorzaken.
-5. **Kan ik Aspose.PDF gebruiken met andere programmeertalen?**
-   - Hoewel deze gids zich richt op .NET, is Aspose.PDF ook beschikbaar voor Java en andere platforms.
+
+**Hoe ga ik om met grote PDF-bestanden?**  
+Maak gebruik van efficiënte geheugenbeheermethoden en verwerk documenten indien mogelijk in delen.
+
+**Kan Aspose.PDF alle soorten knopvelden lezen?**  
+Ja, het ondersteunt verschillende typen knoppenvelden in PDF-formulieren.
+
+**Is er een manier om knopopties in een PDF te wijzigen?**  
+Absoluut! Bekijk de Aspose.PDF-documentatie voor methoden voor het bewerken en aanmaken van formuliervelden.
+
+**Wat als mijn veldnaam niet precies overeenkomt?**  
+Controleer de veldnamen in de PDF nogmaals; zelfs kleine afwijkingen kunnen fouten veroorzaken.
+
+**Kan ik Aspose.PDF gebruiken met andere programmeertalen?**  
+Hoewel deze gids zich richt op .NET, is Aspose.PDF ook beschikbaar voor Java en andere platforms.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

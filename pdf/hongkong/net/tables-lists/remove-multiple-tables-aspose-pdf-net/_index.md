@@ -148,20 +148,21 @@ Aspose.PDF for .NET 處理 PDF 的能力有多種實際應用：
 準備好進行下一步了嗎？探索 Aspose.PDF 的其他功能，例如新增或修改內容，以進一步增強您的應用程式。
 
 ## 常見問題部分
-1. **如何取得 Aspose.PDF 的免費試用授權？**
-   - 訪問 [Aspose 的發佈頁面](https://releases.aspose.com/pdf/net/) 下載並啟動免費試用版。
 
-2. **我可以一次從所有頁面中刪除表格嗎？**
-   - 是的，使用以下方法遍歷每個頁面 `pdfDocument.Pages` 並且應用相同的邏輯來刪除表格。
+**如何取得 Aspose.PDF 的免費試用授權？**  
+訪問 [Aspose 的發佈頁面](https://releases.aspose.com/pdf/net/) 下載並啟動免費試用版。
 
-3. **如果我的 PDF 檔案太大，該怎麼辦？**
-   - 考慮透過一次處理文件的較小部分來優化您的工作流程，以節省資源。
+**我可以一次從所有頁面中刪除表格嗎？**  
+是的，使用以下方法遍歷每個頁面 `pdfDocument.Pages` 並且應用相同的邏輯來刪除表格。
 
-4. **Aspose.PDF 與 .NET Core 相容嗎？**
-   - 是的，Aspose.PDF 同時支援 .NET Framework 和 .NET Core 應用程式。
+**如果我的 PDF 檔案太大，該怎麼辦？**  
+考慮透過一次處理文件的較小部分來優化您的工作流程，以節省資源。
 
-5. **在哪裡可以找到更高級的範例？**
-   - 探索 [Aspose 的文檔](https://reference.aspose.com/pdf/net/) 以獲得詳細的指南和程式碼範例。
+**Aspose.PDF 與 .NET Core 相容嗎？**  
+是的，Aspose.PDF 同時支援 .NET Framework 和 .NET Core 應用程式。
+
+**在哪裡可以找到更高級的範例？**  
+探索 [Aspose 的文檔](https://reference.aspose.com/pdf/net/) 以獲得詳細的指南和程式碼範例。
 
 ## 資源
 - **文件**：了解更多關於 Aspose.PDF 功能的信息 [Aspose PDF文檔](https://reference。aspose.com/pdf/net/).

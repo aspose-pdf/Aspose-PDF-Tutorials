@@ -168,20 +168,20 @@ Untuk lebih jauh mengeksplorasi apa yang ditawarkan Aspose.PDF, pertimbangkan un
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengubah warna batas kotak mengambang?**
-   - Ya, ubah `Color` properti di `BorderInfo`.
+**Bisakah saya mengubah warna batas kotak mengambang?**  
+Ya, ubah `Color` properti di `BorderInfo`.
 
-2. **Bagaimana cara menyelaraskan teks ke kiri dan kanan dalam kotak mengambang yang tunggal?**
-   - Ini memerlukan manajemen tata letak teks yang lebih maju di luar properti perataan dasar.
+**Bagaimana cara menyelaraskan teks ke kiri dan kanan dalam kotak mengambang yang tunggal?**  
+Ini memerlukan manajemen tata letak teks yang lebih maju di luar properti perataan dasar.
 
-3. **Bagaimana jika PDF saya memiliki beberapa halaman?**
-   - Anda dapat menerapkan logika serupa ke halaman mana pun dengan merujuk indeksnya di `doc.Pages`.
+**Bagaimana jika PDF saya memiliki beberapa halaman?**  
+Anda dapat menerapkan logika serupa ke halaman mana pun dengan merujuk indeksnya di `doc.Pages`.
 
-4. **Bisakah saya menambahkan gambar ke kotak mengambang?**
-   - Tentu saja! Gunakan `Image` kelas dalam `Paragraphs` koleksi suatu `FloatingBox`.
+**Bisakah saya menambahkan gambar ke kotak mengambang?**  
+Tentu saja! Gunakan `Image` kelas dalam `Paragraphs` koleksi suatu `FloatingBox`.
 
-5. **Bagaimana cara menangani perizinan untuk penggunaan produksi?**
-   - Beli atau minta lisensi sementara dari [Asumsikan](https://purchase.aspose.com/temporary-license/).
+**Bagaimana cara menangani perizinan untuk penggunaan produksi?**  
+Beli atau minta lisensi sementara dari [Asumsikan](https://purchase.aspose.com/temporary-license/).
 
 ## Sumber daya
 

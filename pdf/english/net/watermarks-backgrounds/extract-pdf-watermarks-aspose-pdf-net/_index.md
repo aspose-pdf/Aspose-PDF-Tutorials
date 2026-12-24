@@ -133,10 +133,11 @@ Explore further capabilities of Aspose.PDF by experimenting with other features 
 
 ## FAQ Section
 
-1. **How do I get started with Aspose.PDF for .NET?**
-   - Install the package via NuGet and initialize it in your project as shown above.
-3. **What are some common issues when setting up Aspose.PDF?**
-   - Common issues include incorrect file paths and missing license setups; ensure your environment is configured correctly.
+**How do I get started with Aspose.PDF for .NET?**  
+Install the package via NuGet and initialize it in your project as shown above.
+
+**What are some common issues when setting up Aspose.PDF?**  
+Common issues include incorrect file paths and missing license setups; ensure your environment is configured correctly.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

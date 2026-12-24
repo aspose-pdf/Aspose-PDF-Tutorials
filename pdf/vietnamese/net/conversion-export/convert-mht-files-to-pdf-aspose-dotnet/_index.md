@@ -175,20 +175,20 @@ Bạn đã sẵn sàng dùng thử chưa? Hãy tìm hiểu mã và bắt đầu 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp MHT là gì?**
-   - Tệp MHT là định dạng lưu trữ web lưu trữ nội dung HTML cùng với tất cả các tài nguyên liên quan (như hình ảnh, tập lệnh) trong một tệp duy nhất.
+**Tệp MHT là gì?**  
+Tệp MHT là định dạng lưu trữ web lưu trữ nội dung HTML cùng với tất cả các tài nguyên liên quan (như hình ảnh, tập lệnh) trong một tệp duy nhất.
 
-2. **Làm thế nào để khắc phục lỗi chuyển đổi?**
-   - Kiểm tra đường dẫn đúng và đảm bảo thư viện Aspose.PDF được cài đặt đúng cách. Xem lại bất kỳ thông báo lỗi nào để tìm manh mối về lỗi có thể xảy ra.
+**Làm thế nào để khắc phục lỗi chuyển đổi?**  
+Kiểm tra đường dẫn đúng và đảm bảo thư viện Aspose.PDF được cài đặt đúng cách. Xem lại bất kỳ thông báo lỗi nào để tìm manh mối về lỗi có thể xảy ra.
 
-3. **Tôi có thể chuyển đổi nhiều tệp MHT cùng lúc không?**
-   - Có, bạn có thể lặp qua một thư mục các tệp MHT và áp dụng quy trình chuyển đổi cho từng tệp.
+**Tôi có thể chuyển đổi nhiều tệp MHT cùng lúc không?**  
+Có, bạn có thể lặp qua một thư mục các tệp MHT và áp dụng quy trình chuyển đổi cho từng tệp.
 
-4. **Có giới hạn về kích thước tệp hoặc số trang không?**
-   - Aspose.PDF rất mạnh mẽ nhưng hãy luôn kiểm tra theo trường hợp sử dụng cụ thể của bạn để đảm bảo hiệu suất luôn ở mức tối ưu.
+**Có giới hạn về kích thước tệp hoặc số trang không?**  
+Aspose.PDF rất mạnh mẽ nhưng hãy luôn kiểm tra theo trường hợp sử dụng cụ thể của bạn để đảm bảo hiệu suất luôn ở mức tối ưu.
 
-5. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.PDF?**
-   - Ghé thăm [Trang tải xuống Aspose](https://releases.aspose.com/pdf/net/) và làm theo hướng dẫn để nhận phiên bản dùng thử hoặc giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.PDF?**  
+Ghé thăm [Trang tải xuống Aspose](https://releases.aspose.com/pdf/net/) và làm theo hướng dẫn để nhận phiên bản dùng thử hoặc giấy phép tạm thời.
 
 ## Tài nguyên
 

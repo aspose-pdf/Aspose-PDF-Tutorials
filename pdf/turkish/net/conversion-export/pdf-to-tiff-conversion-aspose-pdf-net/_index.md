@@ -181,20 +181,20 @@ Aspose.PDF'deki diğer işlevleri incelemek için [resmi belgeler](https://refer
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Ön koşullar bölümünde açıklandığı gibi NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
-   
-2. **Renkli PDF'leri gri tonlamalı TIFF'lere dönüştürebilir miyim?**
-   - Evet, ayarlayarak `TiffSettings` ve uygun dönüştürücüler kullanılarak.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Ön koşullar bölümünde açıklandığı gibi NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
 
-3. **PDF'yi TIFF'e dönüştürmede yaygın sorunlar nelerdir?**
-   - Çalışma zamanı hatalarını önlemek için uygun lisanslamayı ve kaynak bertarafını sağlayın.
+**Renkli PDF'leri gri tonlamalı TIFF'lere dönüştürebilir miyim?**  
+Evet, ayarlayarak `TiffSettings` ve uygun dönüştürücüler kullanılarak.
 
-4. **Dönüştürme sırasında büyük dosyaları nasıl işlerim?**
-   - Dosyayı parçalara ayırmayı veya Aspose.PDF ayarları aracılığıyla bellek kullanımını optimize etmeyi düşünün.
+**PDF'yi TIFF'e dönüştürmede yaygın sorunlar nelerdir?**  
+Çalışma zamanı hatalarını önlemek için uygun lisanslamayı ve kaynak bertarafını sağlayın.
 
-5. **Aspose.PDF for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/pdf/net/) ve ek yardım için destek forumları.
+**Dönüştürme sırasında büyük dosyaları nasıl işlerim?**  
+Dosyayı parçalara ayırmayı veya Aspose.PDF ayarları aracılığıyla bellek kullanımını optimize etmeyi düşünün.
+
+**Aspose.PDF for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/pdf/net/) ve ek yardım için destek forumları.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/).

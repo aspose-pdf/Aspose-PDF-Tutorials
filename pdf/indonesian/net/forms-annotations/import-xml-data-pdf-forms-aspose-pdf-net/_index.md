@@ -132,16 +132,20 @@ Siap untuk menyempurnakan aplikasi Anda? Terapkan solusi ini dan lihat perbedaan
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan selama impor XML?**
-   - Pastikan struktur file XML Anda selaras dengan bidang PDF, dan periksa pengecualian yang diberikan oleh pustaka.
-2. **Dapatkah saya menggunakan Aspose.PDF untuk format data lain?**
-   - Ya, ia mendukung berbagai format seperti JSON, CSV, dll., selain XML.
-3. **Bagaimana jika file XML saya terlalu besar?**
-   - Pertimbangkan untuk membagi berkas atau mengoptimalkan strukturnya untuk meningkatkan kinerja.
-4. **Apakah ada dukungan untuk versi PDF yang berbeda?**
-   - Aspose.PDF mendukung berbagai spesifikasi dan versi PDF.
-5. **Bisakah saya mengubah formulir yang ada dengan metode ini?**
-   - Ya, Anda dapat mengisi dan mengubah formulir yang ada menggunakan pendekatan yang sama.
+**Bagaimana cara menangani kesalahan selama impor XML?**  
+Pastikan struktur file XML Anda selaras dengan bidang PDF, dan periksa pengecualian yang diberikan oleh pustaka.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk format data lain?**  
+Ya, ia mendukung berbagai format seperti JSON, CSV, dll., selain XML.
+
+**Bagaimana jika file XML saya terlalu besar?**  
+Pertimbangkan untuk membagi berkas atau mengoptimalkan strukturnya untuk meningkatkan kinerja.
+
+**Apakah ada dukungan untuk versi PDF yang berbeda?**  
+Aspose.PDF mendukung berbagai spesifikasi dan versi PDF.
+
+**Bisakah saya mengubah formulir yang ada dengan metode ini?**  
+Ya, Anda dapat mengisi dan mengubah formulir yang ada menggunakan pendekatan yang sama.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

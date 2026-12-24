@@ -140,16 +140,21 @@ Aprendió a crear y configurar anotaciones manuscritas con Aspose.PDF para .NET.
 Integre esta funcionalidad en sus proyectos o experimente con diferentes estilos de anotación para encontrar lo que mejor se adapte a sus necesidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una anotación de tinta?**
-   - Una función interactiva que permite a los usuarios dibujar a mano alzada en una página PDF.
-2. **¿Puedo personalizar la apariencia de las anotaciones de tinta?**
-   - Sí, se pueden ajustar propiedades como el color, la opacidad y el ancho del borde.
-3. **¿Cómo manejo múltiples rutas de tinta en una anotación?**
-   - Utilice una lista para administrar diferentes matrices de puntos que representan varias rutas.
-4. **¿Cuáles son algunos problemas comunes al agregar anotaciones de tinta?**
-   - Asegúrese de que las dimensiones de la página estén configuradas correctamente; de lo contrario, es posible que las anotaciones no se muestren como se espera.
-5. **¿Es Aspose.PDF para .NET adecuado para aplicaciones comerciales?**
-   - Por supuesto, cumple con los requisitos de nivel empresarial con opciones de soporte y licencia disponibles.
+
+**¿Qué es una anotación de tinta?**  
+Una función interactiva que permite a los usuarios dibujar a mano alzada en una página PDF.
+
+**¿Puedo personalizar la apariencia de las anotaciones de tinta?**  
+Sí, se pueden ajustar propiedades como el color, la opacidad y el ancho del borde.
+
+**¿Cómo manejo múltiples rutas de tinta en una anotación?**  
+Utilice una lista para administrar diferentes matrices de puntos que representan varias rutas.
+
+**¿Cuáles son algunos problemas comunes al agregar anotaciones de tinta?**  
+Asegúrese de que las dimensiones de la página estén configuradas correctamente; de lo contrario, es posible que las anotaciones no se muestren como se espera.
+
+**¿Es Aspose.PDF para .NET adecuado para aplicaciones comerciales?**  
+Por supuesto, cumple con los requisitos de nivel empresarial con opciones de soporte y licencia disponibles.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

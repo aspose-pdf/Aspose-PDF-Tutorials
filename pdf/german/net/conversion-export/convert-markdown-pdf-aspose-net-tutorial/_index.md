@@ -106,16 +106,21 @@ Sie haben nun gelernt, wie Sie Markdown-Dateien mit Aspose.PDF für .NET mühelo
 **Nächste Schritte:** Entdecken Sie weitere Funktionen von Aspose.PDF und ziehen Sie die Integration in andere Systeme in Ihren Projekten in Betracht.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF?**
-   - Eine leistungsstarke Bibliothek zur PDF-Bearbeitung, die verschiedene Formate einschließlich Markdown-Konvertierung unterstützt.
-2. **Kann ich Aspose.PDF ohne Lizenz verwenden?**
-   - Sie können die Funktionen mit einer kostenlosen Testversion ausprobieren oder eine temporäre Lizenz anfordern.
-3. **Wie gehe ich mit großen Markdown-Dateien um?**
-   - Stellen Sie sicher, dass Ihr System über ausreichende Ressourcen verfügt, und optimieren Sie Ihren Code für eine bessere Leistung.
-4. **Wo finde ich weitere Dokumentation zu Aspose.PDF?**
-   - Besuchen [PDF .NET-Referenz von Aspose](https://reference.aspose.com/pdf/net/).
-5. **Was passiert, wenn bei der Konvertierung Fehler auftreten?**
-   - Sehen Sie im Abschnitt zur Fehlerbehebung nach oder konsultieren Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
+
+**Was ist Aspose.PDF?**  
+Eine leistungsstarke Bibliothek zur PDF-Bearbeitung, die verschiedene Formate einschließlich Markdown-Konvertierung unterstützt.
+
+**Kann ich Aspose.PDF ohne Lizenz verwenden?**  
+Sie können die Funktionen mit einer kostenlosen Testversion ausprobieren oder eine temporäre Lizenz anfordern.
+
+**Wie gehe ich mit großen Markdown-Dateien um?**  
+Stellen Sie sicher, dass Ihr System über ausreichende Ressourcen verfügt, und optimieren Sie Ihren Code für eine bessere Leistung.
+
+**Wo finde ich weitere Dokumentation zu Aspose.PDF?**  
+Besuchen [PDF .NET-Referenz von Aspose](https://reference.aspose.com/pdf/net/).
+
+**Was passiert, wenn bei der Konvertierung Fehler auftreten?**  
+Sehen Sie im Abschnitt zur Fehlerbehebung nach oder konsultieren Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose PDF .NET Referenz](https://reference.aspose.com/pdf/net/)

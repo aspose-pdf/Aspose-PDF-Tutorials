@@ -160,20 +160,20 @@ document.Save(outputPath);
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.PDF for .NET？**
-   - 使用 NuGet 套件管理器、CLI 或直接從下載 [Aspose 的下載頁面](https://releases。aspose.com/pdf/net/).
+**如何安裝 Aspose.PDF for .NET？**  
+使用 NuGet 套件管理器、CLI 或直接從下載 [Aspose 的下載頁面](https://releases。aspose.com/pdf/net/).
 
-2. **我可以使用 Aspose.PDF 新增外部 URL 連結嗎？**
-   - 是的，配置 `LaunchAction` 使用 URL 而不是文檔路徑。
+**我可以使用 Aspose.PDF 新增外部 URL 連結嗎？**  
+是的，配置 `LaunchAction` 使用 URL 而不是文檔路徑。
 
-3. **如果我的連結在 PDF 檢視器中不可點擊怎麼辦？**
-   - 確保您的檢視器支援互動功能並且註解配置正確。
+**如果我的連結在 PDF 檢視器中不可點擊怎麼辦？**  
+確保您的檢視器支援互動功能並且註解配置正確。
 
-4. **我可以向 PDF 添加的連結數量有限制嗎？**
-   - 效能可能因係統資源而異；根據需要使用大量連結進行測試。
+**我可以向 PDF 添加的連結數量有限制嗎？**  
+效能可能因係統資源而異；根據需要使用大量連結進行測試。
 
-5. **如何處理 Aspose.PDF 的許可？**
-   - 請依照「許可證取得」部分的步驟取得臨時或完整許可證。
+**如何處理 Aspose.PDF 的許可？**  
+請依照「許可證取得」部分的步驟取得臨時或完整許可證。
 
 ## 資源
 

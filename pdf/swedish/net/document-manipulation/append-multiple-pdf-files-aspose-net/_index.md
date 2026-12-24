@@ -149,16 +149,21 @@ Du har framgångsrikt lärt dig hur man lägger till flera PDF-filer med hjälp 
 **Nästa steg**Utforska fler funktioner i Aspose.PDF för .NET och överväg att integrera den här funktionen i större projekt eller system.
 
 ## FAQ-sektion
-1. **Vilken version av .NET behöver jag för att använda Aspose.PDF?**
-   - Du behöver .NET Framework 4.5 eller senare.
-2. **Kan jag lägga till fler än tre PDF-filer samtidigt?**
-   - Ja, justera storleken på `portStreams` array i enlighet därmed.
-3. **Finns det något sätt att förhandsgranska den kombinerade PDF-filen innan den sparas permanent?**
-   - Även om Aspose.PDF inte erbjuder en direkt förhandsgranskningsmetod, kan du mata ut det till en tillfällig fil och öppna den för granskning.
-4. **Hur hanterar jag lösenordsskyddade PDF-filer?**
-   - Använda `PdfFileSecurity` klass i samband med `PdfFileEditor` för att låsa upp filer innan de läggs till.
-5. **Vilka alternativ finns det till Aspose.PDF för att sammanfoga PDF-filer?**
-   - Alternativ inkluderar iTextSharp och PdfSharp, även om de kan sakna de omfattande funktioner som erbjuds av Aspose.PDF.
+
+**Vilken version av .NET behöver jag för att använda Aspose.PDF?**  
+Du behöver .NET Framework 4.5 eller senare.
+
+**Kan jag lägga till fler än tre PDF-filer samtidigt?**  
+Ja, justera storleken på `portStreams` array i enlighet därmed.
+
+**Finns det något sätt att förhandsgranska den kombinerade PDF-filen innan den sparas permanent?**  
+Även om Aspose.PDF inte erbjuder en direkt förhandsgranskningsmetod, kan du mata ut det till en tillfällig fil och öppna den för granskning.
+
+**Hur hanterar jag lösenordsskyddade PDF-filer?**  
+Använda `PdfFileSecurity` klass i samband med `PdfFileEditor` för att låsa upp filer innan de läggs till.
+
+**Vilka alternativ finns det till Aspose.PDF för att sammanfoga PDF-filer?**  
+Alternativ inkluderar iTextSharp och PdfSharp, även om de kan sakna de omfattande funktioner som erbjuds av Aspose.PDF.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -153,16 +153,21 @@ Vous avez appris à créer et valider des documents PDF balisés avec Aspose.PDF
 Explorez les fonctionnalités avancées d'Aspose.PDF ou intégrez ces fonctionnalités dans des applications plus volumineuses.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un PDF balisé ?**
-   - Un PDF balisé inclut des métadonnées décrivant la structure et les éléments, aidant ainsi les outils d'accessibilité tels que les lecteurs d'écran.
-2. **Comment puis-je m’assurer que mes PDF sont accessibles ?**
-   - Utilisez Aspose.PDF pour créer des documents structurés avec des balises, en les validant pour leur conformité à l'aide des normes PDF/UA.
-3. **Aspose.PDF peut-il gérer efficacement des documents volumineux ?**
-   - Oui, mais tenez toujours compte des pratiques de gestion de la mémoire lors du traitement de fichiers volumineux.
-4. **Que faire si mon document n'est pas conforme après validation ?**
-   - Consultez le fichier journal généré lors de la validation pour identifier les éléments non conformes et ajuster votre document en conséquence.
-5. **Existe-t-il un support pour d’autres langues que l’anglais dans Aspose.PDF ?**
-   - Oui, définissez divers attributs de langue à l'aide de `SetLanguage` méthode, prenant en charge les normes internationales d'accessibilité.
+
+**Qu'est-ce qu'un PDF balisé ?**  
+Un PDF balisé inclut des métadonnées décrivant la structure et les éléments, aidant ainsi les outils d'accessibilité tels que les lecteurs d'écran.
+
+**Comment puis-je m’assurer que mes PDF sont accessibles ?**  
+Utilisez Aspose.PDF pour créer des documents structurés avec des balises, en les validant pour leur conformité à l'aide des normes PDF/UA.
+
+**Aspose.PDF peut-il gérer efficacement des documents volumineux ?**  
+Oui, mais tenez toujours compte des pratiques de gestion de la mémoire lors du traitement de fichiers volumineux.
+
+**Que faire si mon document n'est pas conforme après validation ?**  
+Consultez le fichier journal généré lors de la validation pour identifier les éléments non conformes et ajuster votre document en conséquence.
+
+**Existe-t-il un support pour d’autres langues que l’anglais dans Aspose.PDF ?**  
+Oui, définissez divers attributs de langue à l'aide de `SetLanguage` méthode, prenant en charge les normes internationales d'accessibilité.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

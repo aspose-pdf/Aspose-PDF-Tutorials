@@ -145,20 +145,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách chuyển đ
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Tôi có thể chuyển đổi nhiều trang cùng lúc không?**
-   - Vâng, lặp lại qua `pdfDocument.Pages` bộ sưu tập để xử lý nhiều trang.
-   
-2. **Làm thế nào để thay đổi định dạng đầu ra?**
-   - Sử dụng các lớp thiết bị khác nhau như `JpegDevice`, `TiffDevice`, v.v., cho các định dạng khác.
+**Tôi có thể chuyển đổi nhiều trang cùng lúc không?**  
+Vâng, lặp lại qua `pdfDocument.Pages` bộ sưu tập để xử lý nhiều trang.
 
-3. **Nếu phông chữ mặc định không có sẵn trên hệ thống của tôi thì sao?**
-   - Đảm bảo phông chữ được chỉ định đã được cài đặt hoặc nhúng trong ứng dụng của bạn.
+**Làm thế nào để thay đổi định dạng đầu ra?**  
+Sử dụng các lớp thiết bị khác nhau như `JpegDevice`, `TiffDevice`, v.v., cho các định dạng khác.
 
-4. **Làm thế nào để tôi có thể cải thiện tốc độ chuyển đổi?**
-   - Tăng độ phân giải một cách thận trọng và xử lý hàng loạt tài liệu khi có thể.
+**Nếu phông chữ mặc định không có sẵn trên hệ thống của tôi thì sao?**  
+Đảm bảo phông chữ được chỉ định đã được cài đặt hoặc nhúng trong ứng dụng của bạn.
 
-5. **Aspose.PDF .NET có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng đầy đủ chức năng mà không bị giới hạn.
+**Làm thế nào để tôi có thể cải thiện tốc độ chuyển đổi?**  
+Tăng độ phân giải một cách thận trọng và xử lý hàng loạt tài liệu khi có thể.
+
+**Aspose.PDF .NET có miễn phí sử dụng không?**  
+Có phiên bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng đầy đủ chức năng mà không bị giới hạn.
 
 ## Tài nguyên
 

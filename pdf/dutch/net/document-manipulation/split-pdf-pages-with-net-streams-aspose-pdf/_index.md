@@ -125,20 +125,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF-bestanden vanaf een sp
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met fouten tijdens het splitsen van PDF's?**
-   - Zorg ervoor dat alle stromen goed worden beheerd en gebruik try-catch-blokken rondom kritieke bewerkingen.
+**Hoe ga ik om met fouten tijdens het splitsen van PDF's?**  
+Zorg ervoor dat alle stromen goed worden beheerd en gebruik try-catch-blokken rondom kritieke bewerkingen.
 
-2. **Kan ik een PDF opsplitsen in meerdere bestanden vanaf verschillende pagina's?**
-   - Ja, door gebruik te maken van PdfFileEditor's `SplitToPages` methode met specifieke paginabereiken.
+**Kan ik een PDF opsplitsen in meerdere bestanden vanaf verschillende pagina's?**  
+Ja, door gebruik te maken van PdfFileEditor's `SplitToPages` methode met specifieke paginabereiken.
 
-3. **Wat is het maximale aantal pagina's dat ik in één bewerking kan verwerken?**
-   - Met Aspose.PDF voor .NET kunt u grote documenten efficiënt beheren. Houd echter wel rekening met het geheugengebruik bij extreem grote bestanden.
+**Wat is het maximale aantal pagina's dat ik in één bewerking kan verwerken?**  
+Met Aspose.PDF voor .NET kunt u grote documenten efficiënt beheren. Houd echter wel rekening met het geheugengebruik bij extreem grote bestanden.
 
-4. **Hoe verkrijg ik een tijdelijke licentie voor uitgebreide tests?**
-   - Bezoek de website van Aspose en vraag een tijdelijke licentie aan via hun aankoopportal.
+**Hoe verkrijg ik een tijdelijke licentie voor uitgebreide tests?**  
+Bezoek de website van Aspose en vraag een tijdelijke licentie aan via hun aankoopportal.
 
-5. **Waar kan ik meer voorbeelden en documentatie over PDF-manipulatie vinden?**
-   - De officiële Aspose.PDF-documentatie biedt uitgebreide handleidingen en codevoorbeelden: [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)
+**Waar kan ik meer voorbeelden en documentatie over PDF-manipulatie vinden?**  
+De officiële Aspose.PDF-documentatie biedt uitgebreide handleidingen en codevoorbeelden: [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)
 
 ## Bronnen
 

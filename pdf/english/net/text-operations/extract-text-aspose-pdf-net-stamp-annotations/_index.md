@@ -137,12 +137,15 @@ You’ve now learned how to extract text from stamp annotations in PDFs using As
 Explore more features of Aspose.PDF, such as watermarking or form filling, to enhance your PDF manipulation capabilities. Ready to put this into practice? Try implementing the solution in a real-world scenario today!
 
 ## FAQ Section
-1. **What are some common issues when extracting text?**
-   - Common issues include incorrect annotation indexing or improper initialization of the `TextAbsorber`.
-2. **How do I handle large PDF files efficiently?**
-   - Use memory-efficient techniques, such as disposing of objects promptly and processing documents in chunks.
-3. **Can I use Aspose.PDF for free?**
-   - Yes, there is a free trial available, but consider obtaining a license for full functionality without limitations.
+
+**What are some common issues when extracting text?**  
+Common issues include incorrect annotation indexing or improper initialization of the `TextAbsorber`.
+
+**How do I handle large PDF files efficiently?**  
+Use memory-efficient techniques, such as disposing of objects promptly and processing documents in chunks.
+
+**Can I use Aspose.PDF for free?**  
+Yes, there is a free trial available, but consider obtaining a license for full functionality without limitations.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

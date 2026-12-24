@@ -128,16 +128,21 @@ Ce tutoriel vous permet d'acquérir les compétences nécessaires pour créer et
 **Prochaines étapes**: Explorez d'autres fonctionnalités d'Aspose.PDF telles que la fusion de PDF ou l'extraction de texte pour améliorer les capacités de gestion des documents.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Une bibliothèque robuste pour créer et manipuler des fichiers PDF dans les applications .NET.
-2. **Comment puis-je gérer des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez le traitement par blocs et les méthodes asynchrones pour gérer efficacement l’utilisation de la mémoire.
-3. **Aspose.PDF est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge différentes versions, notamment .NET Framework et .NET Core.
-4. **Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**
-   - Absolument, mais assurez-vous de disposer de la licence appropriée pour une utilisation commerciale.
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) et explorer leur [forum d'assistance](https://forum.aspose.com/c/pdf/10).
+
+**Qu'est-ce qu'Aspose.PDF ?**  
+Une bibliothèque robuste pour créer et manipuler des fichiers PDF dans les applications .NET.
+
+**Comment puis-je gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez le traitement par blocs et les méthodes asynchrones pour gérer efficacement l’utilisation de la mémoire.
+
+**Aspose.PDF est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge différentes versions, notamment .NET Framework et .NET Core.
+
+**Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**  
+Absolument, mais assurez-vous de disposer de la licence appropriée pour une utilisation commerciale.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) et explorer leur [forum d'assistance](https://forum.aspose.com/c/pdf/10).
 
 ## Ressources
 - **Documentation**: [Référence Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -161,20 +161,20 @@ Artık Aspose.PDF for .NET kullanarak otomatik olarak sığdırılan tabloya sah
 
 ## SSS Bölümü
 
-1. **Sütunlarım beklendiği gibi otomatik olarak sığmazsa ne olur?**
-   - Ayarladığınızdan emin olun `ColumnAdjustment` ile `AutoFitToWindow`.
+**Sütunlarım beklendiği gibi otomatik olarak sığmazsa ne olur?**  
+Ayarladığınızdan emin olun `ColumnAdjustment` ile `AutoFitToWindow`.
 
-2. **Hücrelerdeki yazı tipini özelleştirebilir miyim?**
-   - Evet, kullan `TextFragment` veya `TextState` Daha fazla stil seçeneği için nesneler.
+**Hücrelerdeki yazı tipini özelleştirebilir miyim?**  
+Evet, kullan `TextFragment` veya `TextState` Daha fazla stil seçeneği için nesneler.
 
-3. **Aspose.PDF'de tablo boyutunda bir sınır var mı?**
-   - Kütüphane büyük tabloları destekler ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+**Aspose.PDF'de tablo boyutunda bir sınır var mı?**  
+Kütüphane büyük tabloları destekler ancak performans sistem kaynaklarına bağlı olarak değişebilir.
 
-4. **Şifreleme gibi PDF güvenlik özelliklerini nasıl kullanırım?**
-   - Başvurun [Aspose'un Belgeleri](https://reference.aspose.com/pdf/net/) Güvenlik özelliklerinin uygulanmasına ilişkin rehberlik için.
+**Şifreleme gibi PDF güvenlik özelliklerini nasıl kullanırım?**  
+Başvurun [Aspose'un Belgeleri](https://reference.aspose.com/pdf/net/) Güvenlik özelliklerinin uygulanmasına ilişkin rehberlik için.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) toplum ve resmi yardım için.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) toplum ve resmi yardım için.
 
 ## Kaynaklar
 

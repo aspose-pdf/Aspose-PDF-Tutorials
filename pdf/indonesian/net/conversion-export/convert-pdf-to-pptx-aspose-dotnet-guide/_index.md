@@ -163,20 +163,20 @@ Siap untuk mencobanya? Terjunlah ke dalam [Dokumentasi Aspose.PDF](https://refer
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF di macOS?**
-   - Gunakan .NET Core dan ikuti langkah-langkah instalasi yang diuraikan di atas menggunakan manajer paket yang kompatibel.
+**Bagaimana cara menginstal Aspose.PDF di macOS?**  
+Gunakan .NET Core dan ikuti langkah-langkah instalasi yang diuraikan di atas menggunakan manajer paket yang kompatibel.
 
-2. **Bisakah saya mengonversi PDF yang dilindungi kata sandi?**
-   - Ya, Anda dapat memuat PDF yang dilindungi dengan memberikan kata sandi yang diperlukan selama pemuatan dokumen.
+**Bisakah saya mengonversi PDF yang dilindungi kata sandi?**  
+Ya, Anda dapat memuat PDF yang dilindungi dengan memberikan kata sandi yang diperlukan selama pemuatan dokumen.
 
-3. **Apakah mungkin untuk menyesuaikan kualitas gambar dalam mode slide sebagai gambar?**
-   - Sementara Aspose.PDF memperbolehkan slide sebagai gambar, penyesuaian kualitas gambar lebih lanjut mungkin memerlukan pasca-pemrosesan dengan pustaka atau alat lain.
+**Apakah mungkin untuk menyesuaikan kualitas gambar dalam mode slide sebagai gambar?**  
+Sementara Aspose.PDF memperbolehkan slide sebagai gambar, penyesuaian kualitas gambar lebih lanjut mungkin memerlukan pasca-pemrosesan dengan pustaka atau alat lain.
 
-4. **Apa persyaratan sistem untuk menjalankan Aspose.PDF?**
-   - Pastikan Anda memiliki lingkungan .NET yang kompatibel dan memori yang cukup untuk menangani tugas pemrosesan dokumen.
+**Apa persyaratan sistem untuk menjalankan Aspose.PDF?**  
+Pastikan Anda memiliki lingkungan .NET yang kompatibel dan memori yang cukup untuk menangani tugas pemrosesan dokumen.
 
-5. **Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan mengatasi tantangan apa pun yang Anda hadapi.
+**Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan mengatasi tantangan apa pun yang Anda hadapi.
 
 ## Sumber daya
 - **Dokumentasi**: Jelajahi detail lebih lanjut di [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -142,16 +142,21 @@ Ya dominas la adición de una tabla de contenidos a archivos PDF con Aspose.PDF 
 ¿Listo para probarlo? Consulta los recursos a continuación para obtener más información.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF .NET?**
-   - Una biblioteca completa para la manipulación de PDF en aplicaciones .NET.
-2. **¿Puedo agregar una tabla de contenidos a un documento de varias páginas?**
-   - Sí, siguiendo esta guía podrás insertar una página TOC al comienzo de cualquier PDF de varias páginas.
-3. **¿Cómo manejo los permisos al guardar archivos?**
-   - Asegúrese de que su aplicación tenga acceso de escritura al directorio de salida especificado en el código.
-4. **¿Existe un límite en la cantidad de encabezados que puedo agregar a la tabla de contenidos?**
-   - No, puede agregar tantos encabezados como necesite, aunque el rendimiento puede variar con documentos muy grandes.
-5. **¿Qué pasa si mi PDF está protegido con contraseña?**
-   - Desbloquéelo primero utilizando las funciones de descifrado de Aspose.PDF antes de realizar modificaciones.
+
+**¿Qué es Aspose.PDF .NET?**  
+Una biblioteca completa para la manipulación de PDF en aplicaciones .NET.
+
+**¿Puedo agregar una tabla de contenidos a un documento de varias páginas?**  
+Sí, siguiendo esta guía podrás insertar una página TOC al comienzo de cualquier PDF de varias páginas.
+
+**¿Cómo manejo los permisos al guardar archivos?**  
+Asegúrese de que su aplicación tenga acceso de escritura al directorio de salida especificado en el código.
+
+**¿Existe un límite en la cantidad de encabezados que puedo agregar a la tabla de contenidos?**  
+No, puede agregar tantos encabezados como necesite, aunque el rendimiento puede variar con documentos muy grandes.
+
+**¿Qué pasa si mi PDF está protegido con contraseña?**  
+Desbloquéelo primero utilizando las funciones de descifrado de Aspose.PDF antes de realizar modificaciones.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

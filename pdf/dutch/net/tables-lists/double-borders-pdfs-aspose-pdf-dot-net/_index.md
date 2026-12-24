@@ -142,16 +142,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u dubbele randen in tabellen
 Klaar om je PDF-aanpassingsvaardigheden naar een hoger niveau te tillen? Implementeer deze technieken vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor .NET gebruikt?**
-   - Het is een uitgebreide bibliotheek voor het maken, wijzigen en weergeven van PDF-documenten in .NET-toepassingen.
-2. **Hoe installeer ik Aspose.PDF voor mijn project?**
-   - U kunt NuGet of de .NET CLI gebruiken om het als een pakket afhankelijkheid toe te voegen.
-3. **Kan ik celranden aanpassen die groter zijn dan dubbele lijnen?**
-   - Ja, u kunt enkele lijnen, stippelpatronen en verschillende kleuren instellen met de uitgebreide stylingopties van Aspose.PDF.
-4. **Wat moet ik doen als mijn PDF-document erg groot is?**
-   - Overweeg om uw code te optimaliseren voor geheugenefficiëntie of gebruik streamverwerking om grote bestanden te verwerken.
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.PDF?**
-   - Bekijk de [officiële documentatie](https://reference.aspose.com/pdf/net/) en verken communityforums voor extra ondersteuning.
+
+**Waarvoor wordt Aspose.PDF voor .NET gebruikt?**  
+Het is een uitgebreide bibliotheek voor het maken, wijzigen en weergeven van PDF-documenten in .NET-toepassingen.
+
+**Hoe installeer ik Aspose.PDF voor mijn project?**  
+U kunt NuGet of de .NET CLI gebruiken om het als een pakket afhankelijkheid toe te voegen.
+
+**Kan ik celranden aanpassen die groter zijn dan dubbele lijnen?**  
+Ja, u kunt enkele lijnen, stippelpatronen en verschillende kleuren instellen met de uitgebreide stylingopties van Aspose.PDF.
+
+**Wat moet ik doen als mijn PDF-document erg groot is?**  
+Overweeg om uw code te optimaliseren voor geheugenefficiëntie of gebruik streamverwerking om grote bestanden te verwerken.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.PDF?**  
+Bekijk de [officiële documentatie](https://reference.aspose.com/pdf/net/) en verken communityforums voor extra ondersteuning.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

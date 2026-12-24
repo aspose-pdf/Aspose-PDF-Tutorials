@@ -130,20 +130,21 @@ Ora hai imparato come aggiornare i colori del testo dei link nei file PDF utiliz
 Come passaggi successivi, valuta la possibilità di esplorare altre funzionalità di Aspose.PDF, come la manipolazione dei moduli o le firme digitali, per migliorare ulteriormente le capacità della tua applicazione.
 
 ## Sezione FAQ
-1. **Qual è la funzione principale di Aspose.PDF per .NET?**
-   - Consente agli sviluppatori di creare, modificare e manipolare file PDF all'interno delle loro applicazioni.
 
-2. **Posso cambiare il colore del testo in altre parti di un PDF?**
-   - Sì, metodi simili possono essere utilizzati per aggiornare il colore di qualsiasi testo identificandone la posizione.
+**Qual è la funzione principale di Aspose.PDF per .NET?**  
+Consente agli sviluppatori di creare, modificare e manipolare file PDF all'interno delle loro applicazioni.
 
-3. **Cosa succede se il mio documento contiene più pagine con link?**
-   - Sarà necessario scorrere ogni pagina e applicare la stessa logica mostrata.
+**Posso cambiare il colore del testo in altre parti di un PDF?**  
+Sì, metodi simili possono essere utilizzati per aggiornare il colore di qualsiasi testo identificandone la posizione.
 
-4. **Come posso gestire le licenze per uso commerciale?**
-   - Visita [Portale di acquisto di Aspose](https://purchase.aspose.com/buy) per le opzioni di licenza.
+**Cosa succede se il mio documento contiene più pagine con link?**  
+Sarà necessario scorrere ogni pagina e applicare la stessa logica mostrata.
 
-5. **Quali sono alcuni problemi comuni durante l'aggiornamento dei colori dei link?**
-   - Assicurati che l'area di ricerca sia impostata correttamente e che le annotazioni siano identificate accuratamente per evitare di perdere frammenti di testo.
+**Come posso gestire le licenze per uso commerciale?**  
+Visita [Portale di acquisto di Aspose](https://purchase.aspose.com/buy) per le opzioni di licenza.
+
+**Quali sono alcuni problemi comuni durante l'aggiornamento dei colori dei link?**  
+Assicurati che l'area di ricerca sia impostata correttamente e che le annotazioni siano identificate accuratamente per evitare di perdere frammenti di testo.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

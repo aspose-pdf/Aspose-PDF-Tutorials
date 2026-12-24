@@ -189,20 +189,20 @@ Klaar om het uit te proberen? Download de bibliotheek van [De website van Aspose
 
 ## FAQ-sectie (H2)
 
-1. **Hoe installeer ik Aspose.PDF voor Java?**
-   - Gebruik Maven of Gradle zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.PDF voor Java?**  
+Gebruik Maven of Gradle zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik transparantie gebruiken met andere vormen?**
-   - Ja, vergelijkbare methoden zijn van toepassing op cirkels, lijnen en meer.
+**Kan ik transparantie gebruiken met andere vormen?**  
+Ja, vergelijkbare methoden zijn van toepassing op cirkels, lijnen en meer.
 
-3. **Wat moet ik doen als mijn PDF niet correct wordt weergegeven?**
-   - Controleer de kleurwaarden en zorg dat alle objecten correct zijn toegevoegd.
+**Wat moet ik doen als mijn PDF niet correct wordt weergegeven?**  
+Controleer de kleurwaarden en zorg dat alle objecten correct zijn toegevoegd.
 
-4. **Hoe verwerk ik grote documenten efficiënt?**
-   - Overweeg het gebruik van streams en optimaliseer het beheer van bronnen.
+**Hoe verwerk ik grote documenten efficiënt?**  
+Overweeg het gebruik van streams en optimaliseer het beheer van bronnen.
 
-5. **Waar kan ik aanvullende informatie of ondersteuning vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) of sluit je aan bij hun [ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
+**Waar kan ik aanvullende informatie of ondersteuning vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) of sluit je aan bij hun [ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
 
 ## Bronnen
 

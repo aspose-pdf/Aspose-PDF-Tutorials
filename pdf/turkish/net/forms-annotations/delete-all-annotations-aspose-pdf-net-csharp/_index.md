@@ -159,16 +159,20 @@ Bu çözümleri uygulamaya çalışmanızı ve Aspose.PDF for .NET'in daha fazla
 
 ## SSS Bölümü
 
-1. **Birden fazla PDF dosyasını aynı anda nasıl işlerim?**
-   - Her dosyayı bir döngüde işleyerek uygulayın `DeleteAnnotations` Yöntem bireysel olarak.
-2. **Açıklamaları tür veya özelliklere göre seçerek silebilir miyim?**
-   - Evet, açıklamaları silmeden önce filtrelemek için koşullu mantığı kullanın.
-3. **İşlem sırasında Aspose.PDF lisansım sona ererse ne olur?**
-   - Lisansınızın zamanında yenilendiğinden emin olun ve bu tür senaryolar için hata işleme uygulamasını göz önünde bulundurun.
-4. **Bu kodu Windows dışındaki sistemlerde çalıştırırken herhangi bir sınırlama var mı?**
-   - Aspose.PDF, platformlar arası geliştirmeyi destekler, ancak uygulamayı hedef ortamınızda test edin.
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Sorun giderme yardımı için Aspose'un resmi destek forumunun sağladığı kaynakları veya belgeleri kullanın.
+**Birden fazla PDF dosyasını aynı anda nasıl işlerim?**  
+Her dosyayı bir döngüde işleyerek uygulayın `DeleteAnnotations` Yöntem bireysel olarak.
+
+**Açıklamaları tür veya özelliklere göre seçerek silebilir miyim?**  
+Evet, açıklamaları silmeden önce filtrelemek için koşullu mantığı kullanın.
+
+**İşlem sırasında Aspose.PDF lisansım sona ererse ne olur?**  
+Lisansınızın zamanında yenilendiğinden emin olun ve bu tür senaryolar için hata işleme uygulamasını göz önünde bulundurun.
+
+**Bu kodu Windows dışındaki sistemlerde çalıştırırken herhangi bir sınırlama var mı?**  
+Aspose.PDF, platformlar arası geliştirmeyi destekler, ancak uygulamayı hedef ortamınızda test edin.
+
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Sorun giderme yardımı için Aspose'un resmi destek forumunun sağladığı kaynakları veya belgeleri kullanın.
 
 ## Kaynaklar
 

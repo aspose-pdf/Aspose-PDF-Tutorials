@@ -196,14 +196,14 @@ Bu kılavuz, Aspose.PDF for Java kullanarak mevcut veya yeni PDF belgelerine nas
 
 ## SSS Bölümü
 
-1. **Java için Aspose.PDF nedir?**
-   - Java uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphane.
+**Java için Aspose.PDF nedir?**  
+Java uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphane.
 
-2. **Tek bir PDF sayfasına birden fazla resim ekleyebilir miyim?**
-   - Evet, resim ekleme işlemini farklı koordinatlarda veya belgenizin farklı sayfalarında tekrarlayarak yapabilirsiniz.
+**Tek bir PDF sayfasına birden fazla resim ekleyebilir miyim?**  
+Evet, resim ekleme işlemini farklı koordinatlarda veya belgenizin farklı sayfalarında tekrarlayarak yapabilirsiniz.
 
-3. **Aspose.PDF kullanılarak PDF'lere hangi dosya formatları resim olarak eklenebilir?**
-   - JPEG, PNG ve BMP gibi yaygın formatlar PDF belgelerine yerleştirmek için desteklenir.
+**Aspose.PDF kullanılarak PDF'lere hangi dosya formatları resim olarak eklenebilir?**  
+JPEG, PNG ve BMP gibi yaygın formatlar PDF belgelerine yerleştirmek için desteklenir.
 
-4. **Aspose.PDF ile çalışırken istisnaları nasıl ele alırım?**
-   - Dosya işlemleri sırasında ortaya çıkabilecek IOException'ları veya diğer istisnaları yönetmek için try-catch bloklarını kullanın.
+**Aspose.PDF ile çalışırken istisnaları nasıl ele alırım?**  
+Dosya işlemleri sırasında ortaya çıkabilecek IOException'ları veya diğer istisnaları yönetmek için try-catch bloklarını kullanın.

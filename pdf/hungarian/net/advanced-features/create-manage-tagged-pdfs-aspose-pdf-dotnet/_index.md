@@ -158,20 +158,20 @@ Fedezze fel az Aspose.PDF további fejlett funkcióit, például a képek hozzá
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a PDF-fájljaim teljes mértékben akadálymentesek legyenek?**
-   - Használj széles körben címkézést, és a jobb hozzáférhetőség érdekében határozd meg a nyelvet és a címeket.
+**Hogyan biztosíthatom, hogy a PDF-fájljaim teljes mértékben akadálymentesek legyenek?**  
+Használj széles körben címkézést, és a jobb hozzáférhetőség érdekében határozd meg a nyelvet és a címeket.
 
-2. **Használhatom az Aspose.PDF-et kereskedelmi alkalmazásban?**
-   - Igen, miután megvásárolta a licencet, vagy ideiglenes licencet kapott értékelés céljából.
+**Használhatom az Aspose.PDF-et kereskedelmi alkalmazásban?**  
+Igen, miután megvásárolta a licencet, vagy ideiglenes licencet kapott értékelés céljából.
 
-3. **Mi van, ha a dokumentumom nem nyílik meg megfelelően?**
-   - Ellenőrizd a fájl elérési útját, és győződj meg arról, hogy a környezeted megfelelően van beállítva.
+**Mi van, ha a dokumentumom nem nyílik meg megfelelően?**  
+Ellenőrizd a fájl elérési útját, és győződj meg arról, hogy a környezeted megfelelően van beállítva.
 
-4. **Hogyan adhatok hozzá képeket a PDF-jeimhez?**
-   - Használat `Page` objektumok az Aspose.PDF-ből képek beszúrásához.
+**Hogyan adhatok hozzá képeket a PDF-jeimhez?**  
+Használat `Page` objektumok az Aspose.PDF-ből képek beszúrásához.
 
-5. **Van közösség vagy támogatás az Aspose.PDF-hez?**
-   - Igen, látogassa meg [Aspose Fórum](https://forum.aspose.com/c/pdf/10) segítségért és megbeszélésekért.
+**Van közösség vagy támogatás az Aspose.PDF-hez?**  
+Igen, látogassa meg [Aspose Fórum](https://forum.aspose.com/c/pdf/10) segítségért és megbeszélésekért.
 
 ## Erőforrás
 

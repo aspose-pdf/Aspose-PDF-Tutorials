@@ -173,16 +173,21 @@ Teraz wiesz, jak dodawać warstwy linii czerwonej, zielonej i niebieskiej do pli
 **Następne kroki**Eksperymentuj z różnymi kolorami i konfiguracjami warstw, aby dopasować je do swoich konkretnych potrzeb. Podziel się swoimi dziełami lub skontaktuj się na forach, aby uzyskać opinie!
 
 ## Sekcja FAQ
-1. **Jak dodać wiele warstw jednocześnie?**
-   - Dodaj każdą warstwę osobno w ramach tego samego `page.Layers` lista jak pokazano powyżej.
-2. **Czy mogę zmienić grubość linii?**
-   - Tak, użyj `SetLineCap`, `SetLineJoin`, I `SetLineWidth` dla większej kontroli nad wyglądem linii.
-3. **Co zrobić, jeśli mój dokument nie zostanie zapisany prawidłowo?**
-   - Upewnij się, że ścieżka pliku jest poprawna i że masz uprawnienia do zapisu. Sprawdź dokumentację Aspose.PDF, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
-4. **Czy istnieją jakieś ograniczenia w stosowaniu kolorowych linii w plikach PDF?**
-   - Weź pod uwagę kompatybilność przeglądarki PDF i spójność odwzorowania kolorów na różnych urządzeniach.
-5. **Czy mogę użyć innych kolorów oprócz czerwonego, zielonego i niebieskiego?**
-   - Tak, dostosuj wartości RGB w `SetRGBColorStroke` dla dowolnego wybranego koloru.
+
+**Jak dodać wiele warstw jednocześnie?**  
+Dodaj każdą warstwę osobno w ramach tego samego `page.Layers` lista jak pokazano powyżej.
+
+**Czy mogę zmienić grubość linii?**  
+Tak, użyj `SetLineCap`, `SetLineJoin`, I `SetLineWidth` dla większej kontroli nad wyglądem linii.
+
+**Co zrobić, jeśli mój dokument nie zostanie zapisany prawidłowo?**  
+Upewnij się, że ścieżka pliku jest poprawna i że masz uprawnienia do zapisu. Sprawdź dokumentację Aspose.PDF, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+
+**Czy istnieją jakieś ograniczenia w stosowaniu kolorowych linii w plikach PDF?**  
+Weź pod uwagę kompatybilność przeglądarki PDF i spójność odwzorowania kolorów na różnych urządzeniach.
+
+**Czy mogę użyć innych kolorów oprócz czerwonego, zielonego i niebieskiego?**  
+Tak, dostosuj wartości RGB w `SetRGBColorStroke` dla dowolnego wybranego koloru.
 
 ## Rekomendacje słów kluczowych
 - „Aspose.PDF dla .NET”

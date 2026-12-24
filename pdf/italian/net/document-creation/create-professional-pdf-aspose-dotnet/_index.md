@@ -179,20 +179,21 @@ In questo tutorial, abbiamo esplorato come utilizzare Aspose.PDF per .NET per im
 - Si consiglia di integrare Aspose.PDF in flussi di lavoro più ampi o in applicazioni per l'elaborazione automatizzata dei documenti.
 
 ## Sezione FAQ
-1. **Come posso impostare una licenza di prova per Aspose.PDF?**
-   - Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea, che consente l'accesso completo a tutte le funzionalità durante il periodo di valutazione.
 
-2. **Posso modificare dinamicamente le dimensioni della pagina nella mia applicazione?**
-   - Sì, puoi impostare dimensioni diverse per ogni pagina utilizzando `PageInfo.Width` E `PageInfo.Height`.
+**Come posso impostare una licenza di prova per Aspose.PDF?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea, che consente l'accesso completo a tutte le funzionalità durante il periodo di valutazione.
 
-3. **Quali sono alcuni problemi comuni quando si impostano i margini?**
-   - Assicurati che i valori dei margini non superino la metà della larghezza o dell'altezza della pagina per evitare che il contenuto venga tagliato.
+**Posso modificare dinamicamente le dimensioni della pagina nella mia applicazione?**  
+Sì, puoi impostare dimensioni diverse per ogni pagina utilizzando `PageInfo.Width` E `PageInfo.Height`.
 
-4. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Utilizzare flussi per la lettura e la scrittura e smaltire subito gli oggetti dopo l'uso per liberare memoria.
+**Quali sono alcuni problemi comuni quando si impostano i margini?**  
+Assicurati che i valori dei margini non superino la metà della larghezza o dell'altezza della pagina per evitare che il contenuto venga tagliato.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.PDF?**
-   - IL [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) fornisce ampi esempi di codice e guide.
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Utilizzare flussi per la lettura e la scrittura e smaltire subito gli oggetti dopo l'uso per liberare memoria.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.PDF?**  
+IL [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) fornisce ampi esempi di codice e guide.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.PDF per .NET](https://reference.aspose.com/pdf/net/)

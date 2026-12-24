@@ -188,20 +188,20 @@ In this tutorial, we covered how to create and configure document link annotatio
 
 ## FAQ Section
 
-1. **What is a link annotation in PDF?**  
-   A link annotation allows users to navigate between sections within a PDF or to external documents, enhancing navigation efficiency.
+**What is a link annotation in PDF?**  
+A link annotation allows users to navigate between sections within a PDF or to external documents, enhancing navigation efficiency.
 
-2. **Can I change the color of annotations dynamically?**  
-   Yes, you can set any RGB color using `Color.FromRgb()` method for your annotations.
+**Can I change the color of annotations dynamically?**  
+Yes, you can set any RGB color using `Color.FromRgb()` method for your annotations.
 
-3. **How do I handle multiple pages with annotations?**  
-   Iterate over each page in the `Document.Pages` collection and apply annotations as needed.
+**How do I handle multiple pages with annotations?**  
+Iterate over each page in the `Document.Pages` collection and apply annotations as needed.
 
-4. **What should I do if I encounter errors during annotation creation?**  
-   Ensure that paths are correct, check for null references, and verify that your document structure supports the intended changes.
+**What should I do if I encounter errors during annotation creation?**  
+Ensure that paths are correct, check for null references, and verify that your document structure supports the intended changes.
 
-5. **Where can I find more resources on Aspose.PDF for .NET?**  
-   Visit [Aspose’s official documentation](https://reference.aspose.com/pdf/net/) or their support forum for detailed guides and community help.
+**Where can I find more resources on Aspose.PDF for .NET?**  
+Visit [Aspose’s official documentation](https://reference.aspose.com/pdf/net/) or their support forum for detailed guides and community help.
 
 ## Resources
 

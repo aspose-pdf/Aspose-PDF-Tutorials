@@ -163,16 +163,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-werkbladgegevens kun
 - Experimenteer met het integreren van deze functionaliteit in grotere toepassingen of workflows.
 
 ## FAQ-sectie
-1. **Kan ik celranden en kleuren aanpassen?**
-   - Ja, je kunt gebruiken `BorderInfo` om randeigenschappen in te stellen en kleurinstellingen voor elke cel te gebruiken.
-2. **Wat als mijn Excel-bestand meerdere werkbladen bevat?**
-   - U moet opgeven welk werkblad u wilt exporteren door de index in `workbook.Worksheets`.
-3. **Hoe ga ik efficiënt om met grote datasets?**
-   - Overweeg om gegevens in batches te verwerken en asynchrone methoden te gebruiken voor het verwerken van grote bestanden.
-4. **Kan deze methode worden geïntegreerd met webapplicaties?**
-   - Ja, Aspose.PDF kan worden gebruikt in zowel desktop- als webapplicaties, inclusief ASP.NET-projecten.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en voorbeelden.
+
+**Kan ik celranden en kleuren aanpassen?**  
+Ja, je kunt gebruiken `BorderInfo` om randeigenschappen in te stellen en kleurinstellingen voor elke cel te gebruiken.
+
+**Wat als mijn Excel-bestand meerdere werkbladen bevat?**  
+U moet opgeven welk werkblad u wilt exporteren door de index in `workbook.Worksheets`.
+
+**Hoe ga ik efficiënt om met grote datasets?**  
+Overweeg om gegevens in batches te verwerken en asynchrone methoden te gebruiken voor het verwerken van grote bestanden.
+
+**Kan deze methode worden geïntegreerd met webapplicaties?**  
+Ja, Aspose.PDF kan worden gebruikt in zowel desktop- als webapplicaties, inclusief ASP.NET-projecten.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

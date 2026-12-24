@@ -154,16 +154,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và quản lý các tệp PDF theo chương trình trong các ứng dụng .NET.
-2. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Xử lý tài liệu theo từng đợt nhỏ và theo dõi mức sử dụng bộ nhớ để tối ưu hóa hiệu suất.
-3. **Tôi có thể tùy chỉnh giao diện của con dấu văn bản không?**
-   - Có, bạn có thể thiết lập kích thước phông chữ, kiểu chữ, màu sắc và độ trong suốt cho con dấu văn bản của mình.
-4. **Có hỗ trợ nhiều ngôn ngữ khác nhau ở phần chân trang không?**
-   - Aspose.PDF hỗ trợ nhiều bộ ký tự, cho phép bạn sử dụng nhiều ngôn ngữ khác nhau.
-5. **Tôi phải làm sao nếu chân trang của tôi không căn chỉnh đúng trên tất cả các trang?**
-   - Kiểm tra lại cài đặt căn chỉnh và lề trang; đảm bảo bố cục tài liệu của bạn nhất quán.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và quản lý các tệp PDF theo chương trình trong các ứng dụng .NET.
+
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Xử lý tài liệu theo từng đợt nhỏ và theo dõi mức sử dụng bộ nhớ để tối ưu hóa hiệu suất.
+
+**Tôi có thể tùy chỉnh giao diện của con dấu văn bản không?**  
+Có, bạn có thể thiết lập kích thước phông chữ, kiểu chữ, màu sắc và độ trong suốt cho con dấu văn bản của mình.
+
+**Có hỗ trợ nhiều ngôn ngữ khác nhau ở phần chân trang không?**  
+Aspose.PDF hỗ trợ nhiều bộ ký tự, cho phép bạn sử dụng nhiều ngôn ngữ khác nhau.
+
+**Tôi phải làm sao nếu chân trang của tôi không căn chỉnh đúng trên tất cả các trang?**  
+Kiểm tra lại cài đặt căn chỉnh và lề trang; đảm bảo bố cục tài liệu của bạn nhất quán.
 
 ## Tài nguyên
 

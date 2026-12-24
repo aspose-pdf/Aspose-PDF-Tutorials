@@ -139,20 +139,21 @@ En iyi uygulamaları takip etmek, uygulamanın sorunsuz bir şekilde çalışmas
 Denemeye hazır mısınız? Gelişmiş özellikler için Aspose.PDF belgelerine göz atın!
 
 ## SSS Bölümü
-1. **PDF'lerde TextBox alanı nedir?**
-   TextBox alanı kullanıcıların doğrudan metin girmesine olanak tanır, etkileşimi ve işlevselliği artırır.
 
-2. **TextBox alanlarını özelleştirebilir miyim?**
-   Evet, özelleştirme için kenarlık stilleri, renkleri ve varsayılan değerleri ayarlayabilirsiniz.
+**PDF'lerde TextBox alanı nedir?**  
+TextBox alanı kullanıcıların doğrudan metin girmesine olanak tanır, etkileşimi ve işlevselliği artırır.
 
-3. **Bir belgeye birden fazla TextBox alanı nasıl eklerim?**
-   İhtiyaç duyduğunuzda her alanı oluşturma ve ekleme sürecini tekrarlayın.
+**TextBox alanlarını özelleştirebilir miyim?**  
+Evet, özelleştirme için kenarlık stilleri, renkleri ve varsayılan değerleri ayarlayabilirsiniz.
 
-4. **Aspose.PDF for .NET'i kullanmanın sınırlamaları nelerdir?**
-   Lisans kısıtlamaları geçerlidir; ticari kullanım yönergeleri için Aspose ile iletişime geçin.
+**Bir belgeye birden fazla TextBox alanı nasıl eklerim?**  
+İhtiyaç duyduğunuzda her alanı oluşturma ve ekleme sürecini tekrarlayın.
 
-5. **Sorun çıkması durumunda nereden destek alabilirim?**
-   Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) Topluluk ve profesyonel destek için.
+**Aspose.PDF for .NET'i kullanmanın sınırlamaları nelerdir?**  
+Lisans kısıtlamaları geçerlidir; ticari kullanım yönergeleri için Aspose ile iletişime geçin.
+
+**Sorun çıkması durumunda nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) Topluluk ve profesyonel destek için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzlar [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/)

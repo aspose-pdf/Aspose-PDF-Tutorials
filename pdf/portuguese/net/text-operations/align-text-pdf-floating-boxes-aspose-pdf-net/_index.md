@@ -168,20 +168,20 @@ Para explorar mais o que o Aspose.PDF oferece, considere mergulhar em seu [docum
 
 ## Seção de perguntas frequentes
 
-1. **Posso alterar a cor da borda da caixa flutuante?**
-   - Sim, modifique o `Color` propriedade em `BorderInfo`.
+**Posso alterar a cor da borda da caixa flutuante?**  
+Sim, modifique o `Color` propriedade em `BorderInfo`.
 
-2. **Como alinho texto à esquerda e à direita dentro de uma única caixa flutuante?**
-   - Isso requer um gerenciamento de layout de texto mais avançado, além das propriedades básicas de alinhamento.
+**Como alinho texto à esquerda e à direita dentro de uma única caixa flutuante?**  
+Isso requer um gerenciamento de layout de texto mais avançado, além das propriedades básicas de alinhamento.
 
-3. **se meu PDF tiver várias páginas?**
-   - Você pode aplicar uma lógica semelhante a qualquer página referenciando seu índice em `doc.Pages`.
+**se meu PDF tiver várias páginas?**  
+Você pode aplicar uma lógica semelhante a qualquer página referenciando seu índice em `doc.Pages`.
 
-4. **É possível adicionar imagens a uma caixa flutuante?**
-   - Com certeza! Use o `Image` classe dentro da `Paragraphs` coleção de uma `FloatingBox`.
+**É possível adicionar imagens a uma caixa flutuante?**  
+Com certeza! Use o `Image` classe dentro da `Paragraphs` coleção de uma `FloatingBox`.
 
-5. **Como lidar com o licenciamento para uso em produção?**
-   - Compre ou solicite uma licença temporária de [Aspose](https://purchase.aspose.com/temporary-license/).
+**Como lidar com o licenciamento para uso em produção?**  
+Compre ou solicite uma licença temporária de [Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Recursos
 

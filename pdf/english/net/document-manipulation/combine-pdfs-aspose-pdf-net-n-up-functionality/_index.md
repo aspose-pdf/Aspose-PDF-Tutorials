@@ -153,16 +153,21 @@ We've explored how to effectively combine multiple PDF documents using Aspose.PD
 Ready to try it out? Dive into our resources and start implementing these solutions today!
 
 ## FAQ Section
-1. **What is N-Up functionality in Aspose.PDF?**
-   N-Up allows you to combine multiple pages from different PDFs into a single document, arranging them in grid formats for efficient space usage.
-2. **Can I use Aspose.PDF without purchasing a license immediately?**
-   Yes, start with the free trial version to explore features and decide on your needs before purchasing.
-3. **How do I handle large PDF files efficiently?**
-   Use FileStreams to manage data in chunks, minimizing memory usage during processing.
-4. **What common issues might arise when merging PDFs?**
-   Ensure file paths are correct, streams are properly closed after use, and check for compatibility with the PDF formats you're working with.
-5. **Is Aspose.PDF compatible with all .NET platforms?**
-   Yes, it supports various versions of .NET Framework and .NET Core, making it versatile across different development environments.
+
+**What is N-Up functionality in Aspose.PDF?**  
+N-Up allows you to combine multiple pages from different PDFs into a single document, arranging them in grid formats for efficient space usage.
+
+**Can I use Aspose.PDF without purchasing a license immediately?**  
+Yes, start with the free trial version to explore features and decide on your needs before purchasing.
+
+**How do I handle large PDF files efficiently?**  
+Use FileStreams to manage data in chunks, minimizing memory usage during processing.
+
+**What common issues might arise when merging PDFs?**  
+Ensure file paths are correct, streams are properly closed after use, and check for compatibility with the PDF formats you're working with.
+
+**Is Aspose.PDF compatible with all .NET platforms?**  
+Yes, it supports various versions of .NET Framework and .NET Core, making it versatile across different development environments.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

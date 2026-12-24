@@ -144,16 +144,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie już dziś i poznaj łatwo�
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Wszechstronna biblioteka do obsługi operacji PDF w aplikacjach .NET, oferująca szeroką gamę funkcjonalności, w tym tworzenie, przetwarzanie i konwersję plików PDF.
-2. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Korzystaj z przetwarzania wsadowego i efektywnie zarządzaj zasobami, aby zoptymalizować wydajność podczas pracy z dużymi plikami.
-3. **Czy mogę łączyć tylko określone strony?**
-   - Tak, możesz określić konkretne strony z dokumentów źródłowych za pomocą `Document.Pages` kolekcja.
-4. **Czy istnieje limit liczby plików PDF, które mogę scalić jednocześnie?**
-   - Nie ma sztywnego limitu, ale wydajność może się różnić w zależności od zasobów systemowych i rozmiarów dokumentów.
-5. **Co powinienem zrobić, jeśli podczas łączenia wystąpią błędy?**
-   - Sprawdź ścieżki plików i uprawnienia oraz upewnij się, że używasz zgodnych wersji platformy .NET, aby rozwiązać typowe problemy.
+**Czym jest Aspose.PDF dla .NET?**  
+Wszechstronna biblioteka do obsługi operacji PDF w aplikacjach .NET, oferująca szeroką gamę funkcjonalności, w tym tworzenie, przetwarzanie i konwersję plików PDF.
+
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Korzystaj z przetwarzania wsadowego i efektywnie zarządzaj zasobami, aby zoptymalizować wydajność podczas pracy z dużymi plikami.
+
+**Czy mogę łączyć tylko określone strony?**  
+Tak, możesz określić konkretne strony z dokumentów źródłowych za pomocą `Document.Pages` kolekcja.
+
+**Czy istnieje limit liczby plików PDF, które mogę scalić jednocześnie?**  
+Nie ma sztywnego limitu, ale wydajność może się różnić w zależności od zasobów systemowych i rozmiarów dokumentów.
+
+**Co powinienem zrobić, jeśli podczas łączenia wystąpią błędy?**  
+Sprawdź ścieżki plików i uprawnienia oraz upewnij się, że używasz zgodnych wersji platformy .NET, aby rozwiązać typowe problemy.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

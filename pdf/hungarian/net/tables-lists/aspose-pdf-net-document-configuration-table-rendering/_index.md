@@ -208,13 +208,17 @@ Fedezze fel az Aspose.PDF további fejlett funkcióit az átfogó áttekintésse
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és megjelenítsenek PDF dokumentumokat .NET alkalmazásokban.
-2. **Hogyan kezelhetem a nagyméretű dokumentumokat az Aspose.PDF for .NET segítségével?**
-   - Használjon hatékony memóriakezelési technikákat, mint például `using` utasítások és kötegelt frissítések a teljesítmény optimalizálása érdekében.
-3. **Az Aspose.PDF for .NET képes interaktív PDF fájlok létrehozására?**
-   - Igen, támogatja az olyan funkciókat, mint az űrlapmezők, hiperhivatkozások és multimédiás elemek interaktív dokumentumok létrehozásához.
-4. **Az Aspose.PDF kompatibilis a .NET Framework összes verziójával?**
-   - Kompatibilis a .NET Framework 2.0-s és újabb verzióival, valamint a .NET Core és .NET Standard projektekkel.
-5. **Milyen gyakori felhasználási esetei vannak az Aspose.PDF-nek vállalati környezetekben?**
-   - Dokumentumgenerálás automatizálása, PDF-feldolgozás integrálása üzleti alkalmazásokba és jelentéskészítési képességek fejlesztése.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és megjelenítsenek PDF dokumentumokat .NET alkalmazásokban.
+
+**Hogyan kezelhetem a nagyméretű dokumentumokat az Aspose.PDF for .NET segítségével?**  
+Használjon hatékony memóriakezelési technikákat, mint például `using` utasítások és kötegelt frissítések a teljesítmény optimalizálása érdekében.
+
+**Az Aspose.PDF for .NET képes interaktív PDF fájlok létrehozására?**  
+Igen, támogatja az olyan funkciókat, mint az űrlapmezők, hiperhivatkozások és multimédiás elemek interaktív dokumentumok létrehozásához.
+
+**Az Aspose.PDF kompatibilis a .NET Framework összes verziójával?**  
+Kompatibilis a .NET Framework 2.0-s és újabb verzióival, valamint a .NET Core és .NET Standard projektekkel.
+
+**Milyen gyakori felhasználási esetei vannak az Aspose.PDF-nek vállalati környezetekben?**  
+Dokumentumgenerálás automatizálása, PDF-feldolgozás integrálása üzleti alkalmazásokba és jelentéskészítési képességek fejlesztése.

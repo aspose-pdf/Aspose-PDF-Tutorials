@@ -186,16 +186,21 @@ En este tutorial, hemos explorado cómo crear y personalizar tablas en archivos 
 ¿Por qué no lo pruebas? ¡Mejora tus PDF hoy mismo con tablas personalizadas con Aspose.PDF para Java!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.PDF para Java?**
-   - Es una biblioteca utilizada para crear, modificar y manipular archivos PDF en aplicaciones Java.
-2. **¿Cómo agrego varias columnas a mi tabla en PDF?**
-   - Defina los anchos deseados como una matriz de cadenas y utilice `setColumnWidths()` método en su objeto Tabla.
-3. **¿Puedo ajustar el grosor del borde de una tabla en Aspose.PDF para Java?**
-   - Sí, puedes personalizar el grosor del borde usando el `BorderInfo` clase al establecer bordes.
-4. **¿Qué pasa si mi documento tiene muchas tablas? ¿El rendimiento será un problema?**
-   - El rendimiento se puede optimizar siguiendo las mejores prácticas, como la gestión eficiente de la memoria y el uso de la transmisión.
-5. **¿Cómo puedo obtener ayuda si encuentro problemas con Aspose.PDF para Java?**
-   - Utilice el foro de la comunidad o comuníquese con el soporte de Aspose a través de sus canales oficiales.
+
+**¿Para qué se utiliza Aspose.PDF para Java?**  
+Es una biblioteca utilizada para crear, modificar y manipular archivos PDF en aplicaciones Java.
+
+**¿Cómo agrego varias columnas a mi tabla en PDF?**  
+Defina los anchos deseados como una matriz de cadenas y utilice `setColumnWidths()` método en su objeto Tabla.
+
+**¿Puedo ajustar el grosor del borde de una tabla en Aspose.PDF para Java?**  
+Sí, puedes personalizar el grosor del borde usando el `BorderInfo` clase al establecer bordes.
+
+**¿Qué pasa si mi documento tiene muchas tablas? ¿El rendimiento será un problema?**  
+El rendimiento se puede optimizar siguiendo las mejores prácticas, como la gestión eficiente de la memoria y el uso de la transmisión.
+
+**¿Cómo puedo obtener ayuda si encuentro problemas con Aspose.PDF para Java?**  
+Utilice el foro de la comunidad o comuníquese con el soporte de Aspose a través de sus canales oficiales.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/java/)

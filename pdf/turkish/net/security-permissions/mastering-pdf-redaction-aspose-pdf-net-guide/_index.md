@@ -160,16 +160,21 @@ Bu kılavuzda, Aspose.PDF .NET kullanarak PDF sayfalarını etkili bir şekilde 
 Sonraki adımlar arasında daha büyük sistemlerde redaksiyon süreçlerinin otomatikleştirilmesi veya PDF işleme yeteneklerinin web uygulamalarına entegre edilmesi yer alabilir.
 
 ## SSS Bölümü
-1. **Aspose.PDF .NET nedir?**
-   - .NET uygulamalarında PDF belgelerini düzenlemek için kapsamlı özellikler sunan, redaksiyon da dahil olmak üzere güçlü bir kütüphane.
-2. **Aspose.PDF için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) Değerlendirme amaçlı ücretsiz geçici lisans talebinde bulunmak.
-3. **Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve daha fazlası dahil olmak üzere çeşitli diller için PDF kütüphaneleri sunuyor.
-4. **PDF'leri sansürlerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış açıklama yerleşimi veya renk uyuşmazlıkları yer alır; koordinatları ve görsel ayarları her zaman doğrulayın.
-5. **Büyük PDF dosyalarını işlerken performansı nasıl optimize edebilirim?**
-   - Verimli bellek yönetimi uygulamalarını hayata geçirin ve paralel işleme için belgeleri daha küçük bölümlere ayırmayı düşünün.
+
+**Aspose.PDF .NET nedir?**  
+.NET uygulamalarında PDF belgelerini düzenlemek için kapsamlı özellikler sunan, redaksiyon da dahil olmak üzere güçlü bir kütüphane.
+
+**Aspose.PDF için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) Değerlendirme amaçlı ücretsiz geçici lisans talebinde bulunmak.
+
+**Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası dahil olmak üzere çeşitli diller için PDF kütüphaneleri sunuyor.
+
+**PDF'leri sansürlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış açıklama yerleşimi veya renk uyuşmazlıkları yer alır; koordinatları ve görsel ayarları her zaman doğrulayın.
+
+**Büyük PDF dosyalarını işlerken performansı nasıl optimize edebilirim?**  
+Verimli bellek yönetimi uygulamalarını hayata geçirin ve paralel işleme için belgeleri daha küçük bölümlere ayırmayı düşünün.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

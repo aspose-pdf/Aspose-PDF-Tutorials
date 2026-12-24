@@ -159,20 +159,20 @@ Opanowałeś już podstawowe techniki manipulowania plikami PDF za pomocą Aspos
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.PDF dla .NET w aplikacjach komercyjnych?**
-   - Tak, można używać go w celach komercyjnych na podstawie zakupionej licencji.
+**Czy mogę używać Aspose.PDF dla .NET w aplikacjach komercyjnych?**  
+Tak, można używać go w celach komercyjnych na podstawie zakupionej licencji.
 
-2. **Czy istnieje ograniczenie liczby stron, którymi mogę manipulować jednocześnie?**
-   - Biblioteka sama w sobie nie narzuca żadnych ograniczeń; ograniczenia zależą od pamięci i mocy obliczeniowej systemu.
+**Czy istnieje ograniczenie liczby stron, którymi mogę manipulować jednocześnie?**  
+Biblioteka sama w sobie nie narzuca żadnych ograniczeń; ograniczenia zależą od pamięci i mocy obliczeniowej systemu.
 
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Użyj obsługi strumieniowej Aspose.PDF do obsługi większych dokumentów bez konieczności pełnego ładowania ich do pamięci.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Użyj obsługi strumieniowej Aspose.PDF do obsługi większych dokumentów bez konieczności pełnego ładowania ich do pamięci.
 
-4. **Co powinienem zrobić, jeśli aplikacja ulegnie awarii podczas edycji pliku PDF?**
-   - Upewnij się, że używasz najnowszej wersji biblioteki i sprawdź zasoby swojego systemu. Zapoznaj się z [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) w przypadku konkretnych problemów.
+**Co powinienem zrobić, jeśli aplikacja ulegnie awarii podczas edycji pliku PDF?**  
+Upewnij się, że używasz najnowszej wersji biblioteki i sprawdź zasoby swojego systemu. Zapoznaj się z [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) w przypadku konkretnych problemów.
 
-5. **Czy Aspose.PDF można zintegrować z innymi frameworkami lub językami .NET, np. VB.NET?**
-   - Tak, jest on kompatybilny z różnymi wersjami .NET i można go używać z VB.NET poprzez podobne adaptacje składni.
+**Czy Aspose.PDF można zintegrować z innymi frameworkami lub językami .NET, np. VB.NET?**  
+Tak, jest on kompatybilny z różnymi wersjami .NET i można go używać z VB.NET poprzez podobne adaptacje składni.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

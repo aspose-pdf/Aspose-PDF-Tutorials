@@ -144,16 +144,20 @@ Sie beherrschen nun das Laden und Durchsuchen von PDF-Dokumenten mit Aspose.PDF 
 
 ## FAQ-Bereich
 
-1. **Wie kann ich große PDF-Dateien verarbeiten, ohne dass mir der Speicher ausgeht?**
-   - Verarbeiten Sie Dokumente in kleineren Abschnitten und entsorgen Sie Objekte, wenn sie nicht benötigt werden.
-2. **Kann ich auf mehreren Seiten gleichzeitig nach Text suchen?**
-   - Ja, wenden Sie den TextFragmentAbsorber auf das gesamte Dokument an, anstatt auf eine einzelne Seite.
-3. **Was passiert, wenn mein Regex-Muster mit keinem Text übereinstimmt?**
-   - Stellen Sie sicher, dass Ihr Muster korrekt ist, und versuchen Sie, es zu Debugzwecken zu vereinfachen.
-4. **Wie gehe ich mit Lizenzproblemen mit Aspose.PDF um?**
-   - Verwenden Sie eine temporäre Lizenz zum Testen und erwerben Sie dann eine Volllizenz für den Produktionseinsatz.
-5. **Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**
-   - Ja, überprüfen Sie jedoch immer die Kompatibilität mit Ihrem spezifischen Projekt-Setup.
+**Wie kann ich große PDF-Dateien verarbeiten, ohne dass mir der Speicher ausgeht?**  
+Verarbeiten Sie Dokumente in kleineren Abschnitten und entsorgen Sie Objekte, wenn sie nicht benötigt werden.
+
+**Kann ich auf mehreren Seiten gleichzeitig nach Text suchen?**  
+Ja, wenden Sie den TextFragmentAbsorber auf das gesamte Dokument an, anstatt auf eine einzelne Seite.
+
+**Was passiert, wenn mein Regex-Muster mit keinem Text übereinstimmt?**  
+Stellen Sie sicher, dass Ihr Muster korrekt ist, und versuchen Sie, es zu Debugzwecken zu vereinfachen.
+
+**Wie gehe ich mit Lizenzproblemen mit Aspose.PDF um?**  
+Verwenden Sie eine temporäre Lizenz zum Testen und erwerben Sie dann eine Volllizenz für den Produktionseinsatz.
+
+**Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**  
+Ja, überprüfen Sie jedoch immer die Kompatibilität mit Ihrem spezifischen Projekt-Setup.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

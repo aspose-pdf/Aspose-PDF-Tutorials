@@ -152,16 +152,20 @@ Zapraszamy do zapoznania się ze szczegółową dokumentacją i odkrycia większ
 
 ## Sekcja FAQ
 
-1. **Czym jest plik PostScript?**
-   - Plik PS służy do drukowania wysokiej jakości dokumentów na drukarkach obsługujących ten format.
-2. **Czy mogę konwertować wiele stron jednocześnie?**
-   - Tak, ustaw `printerSettings.Copies` do liczby stron, które chcesz przetworzyć.
-3. **Jak zapewnić kompatybilność z moją drukarką?**
-   - Upewnij się, czy wybrany przez Ciebie sterownik drukarki jest zainstalowany i obsługiwany przez Twój system operacyjny.
-4. **Co zrobić, jeśli podczas konwersji pojawi się błąd?**
-   - Sprawdź ścieżki plików i uprawnienia oraz upewnij się, że wszystkie zależności są poprawnie skonfigurowane.
-5. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
-   - Bezpłatną wersję próbną do celów testowych można pobrać ze strony [Strona internetowa Aspose](https://releases.aspose.com/pdf/net/).
+**Czym jest plik PostScript?**  
+Plik PS służy do drukowania wysokiej jakości dokumentów na drukarkach obsługujących ten format.
+
+**Czy mogę konwertować wiele stron jednocześnie?**  
+Tak, ustaw `printerSettings.Copies` do liczby stron, które chcesz przetworzyć.
+
+**Jak zapewnić kompatybilność z moją drukarką?**  
+Upewnij się, czy wybrany przez Ciebie sterownik drukarki jest zainstalowany i obsługiwany przez Twój system operacyjny.
+
+**Co zrobić, jeśli podczas konwersji pojawi się błąd?**  
+Sprawdź ścieżki plików i uprawnienia oraz upewnij się, że wszystkie zależności są poprawnie skonfigurowane.
+
+**Czy korzystanie z Aspose.PDF jest bezpłatne?**  
+Bezpłatną wersję próbną do celów testowych można pobrać ze strony [Strona internetowa Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

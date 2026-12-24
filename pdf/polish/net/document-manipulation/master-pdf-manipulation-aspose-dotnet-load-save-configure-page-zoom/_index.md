@@ -136,16 +136,21 @@ Teraz powinieneś czuć się pewnie, ładując, zapisując i konfigurując pliki
 Gotowy na kolejny krok? Zanurz się głębiej w obszernej dokumentacji Aspose.PDF i zacznij eksperymentować z pełnym zakresem jego funkcjonalności.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Jest to biblioteka przeznaczona do tworzenia, edytowania i przetwarzania plików PDF w aplikacjach .NET.
-2. **Jak zainstalować Aspose.PDF w moim projekcie?**
-   - Aby dodać pakiet bezproblemowo, użyj menedżera pakietów NuGet lub .NET CLI, jak pokazano powyżej.
-3. **Czy mogę dynamicznie dostosowywać ustawienia powiększenia na podstawie treści?**
-   - Tak, używam `PdfPageEditor`, możesz skonfigurować poziomy powiększenia w zależności od wymiarów strony.
-4. **Jakie licencje są dostępne dla Aspose.PDF?**
-   - Dostępne opcje to bezpłatny okres próbny, tymczasowa licencja na potrzeby oceny lub pełny zakup do użytku komercyjnego.
-5. **Jak zoptymalizować wydajność przetwarzania plików PDF w środowisku .NET?**
-   - Szybko pozbywaj się przedmiotów i wykorzystuj wydajne algorytmy do obsługi dużych plików.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Jest to biblioteka przeznaczona do tworzenia, edytowania i przetwarzania plików PDF w aplikacjach .NET.
+
+**Jak zainstalować Aspose.PDF w moim projekcie?**  
+Aby dodać pakiet bezproblemowo, użyj menedżera pakietów NuGet lub .NET CLI, jak pokazano powyżej.
+
+**Czy mogę dynamicznie dostosowywać ustawienia powiększenia na podstawie treści?**  
+Tak, używam `PdfPageEditor`, możesz skonfigurować poziomy powiększenia w zależności od wymiarów strony.
+
+**Jakie licencje są dostępne dla Aspose.PDF?**  
+Dostępne opcje to bezpłatny okres próbny, tymczasowa licencja na potrzeby oceny lub pełny zakup do użytku komercyjnego.
+
+**Jak zoptymalizować wydajność przetwarzania plików PDF w środowisku .NET?**  
+Szybko pozbywaj się przedmiotów i wykorzystuj wydajne algorytmy do obsługi dużych plików.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

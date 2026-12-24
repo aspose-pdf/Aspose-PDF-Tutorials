@@ -151,16 +151,21 @@ Seguindo este guia, você aprendeu a utilizar o Aspose.PDF para .NET para adicio
 - Tente implementar essas técnicas em seus próprios projetos para ver como elas podem aprimorar os processos de gerenciamento de documentos.
 
 ## Seção de perguntas frequentes
-1. **O que é um carimbo de imagem?**
-   - Um carimbo de imagem é um elemento gráfico adicionado a PDFs, frequentemente usado para logotipos ou marcas d'água.
-2. **Posso adicionar vários carimbos na mesma página?**
-   - Sim, você pode repetir o processo de adição `ImageStamp` objetos para qualquer número de páginas.
-3. **Como faço para girar um carimbo de imagem?**
-   - Use o `Rotate` propriedade para definir ângulos diferentes, como 90, 180 ou 270 graus.
-4. **É possível ajustar a opacidade do carimbo?**
-   - Com certeza. O `Opacity` propriedade varia de 0 (totalmente transparente) a 1 (totalmente opaco).
-5. **Onde posso obter a biblioteca Aspose.PDF?**
-   - Baixe-o via NuGet conforme descrito anteriormente ou visite [Página de download do Aspose](https://releases.aspose.com/pdf/net/).
+
+**O que é um carimbo de imagem?**  
+Um carimbo de imagem é um elemento gráfico adicionado a PDFs, frequentemente usado para logotipos ou marcas d'água.
+
+**Posso adicionar vários carimbos na mesma página?**  
+Sim, você pode repetir o processo de adição `ImageStamp` objetos para qualquer número de páginas.
+
+**Como faço para girar um carimbo de imagem?**  
+Use o `Rotate` propriedade para definir ângulos diferentes, como 90, 180 ou 270 graus.
+
+**É possível ajustar a opacidade do carimbo?**  
+Com certeza. O `Opacity` propriedade varia de 0 (totalmente transparente) a 1 (totalmente opaco).
+
+**Onde posso obter a biblioteca Aspose.PDF?**  
+Baixe-o via NuGet conforme descrito anteriormente ou visite [Página de download do Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

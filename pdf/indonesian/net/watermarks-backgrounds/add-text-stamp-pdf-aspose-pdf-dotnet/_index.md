@@ -142,16 +142,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan stempel teks ke berk
 
 ## Bagian FAQ
 
-1. **Apa persyaratan sistem untuk menggunakan Aspose.PDF?**
-   - Diperlukan .NET Framework 4.0+ atau .NET Core/.NET 5+.
-2. **Bisakah saya menambahkan gambar alih-alih teks pada prangko?**
-   - Ya, Anda bisa menggunakannya `stamp.BindImage` untuk menetapkan cap gambar.
-3. **Bagaimana cara menghapus prangko dari PDF?**
-   - Aspose.PDF tidak secara langsung mendukung penghapusan prangko; pertimbangkan untuk memproses ulang dokumen tanpa menambahkan prangko yang tidak diinginkan.
-4. **Apakah ada batasan ukuran file saat menggunakan Aspose.PDF untuk .NET?**
-   - Meskipun secara umum kuat, kinerjanya dapat bervariasi jika file berukuran sangat besar.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci?**
-   - Mengunjungi [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/).
+**Apa persyaratan sistem untuk menggunakan Aspose.PDF?**  
+Diperlukan .NET Framework 4.0+ atau .NET Core/.NET 5+.
+
+**Bisakah saya menambahkan gambar alih-alih teks pada prangko?**  
+Ya, Anda bisa menggunakannya `stamp.BindImage` untuk menetapkan cap gambar.
+
+**Bagaimana cara menghapus prangko dari PDF?**  
+Aspose.PDF tidak secara langsung mendukung penghapusan prangko; pertimbangkan untuk memproses ulang dokumen tanpa menambahkan prangko yang tidak diinginkan.
+
+**Apakah ada batasan ukuran file saat menggunakan Aspose.PDF untuk .NET?**  
+Meskipun secara umum kuat, kinerjanya dapat bervariasi jika file berukuran sangat besar.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci?**  
+Mengunjungi [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/).
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose PDF untuk Dokumen .NET](https://reference.aspose.com/pdf/net/)

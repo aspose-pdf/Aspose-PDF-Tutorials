@@ -183,20 +183,20 @@ Sonraki adımlar arasında Aspose.PDF tarafından sağlanan daha gelişmiş işl
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - C# kullanarak PDF dosyalarını programlı olarak oluşturmak, düzenlemek ve düzenlemek için tasarlanmış bir kütüphane.
-   
-2. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, satın almadan önce yeteneklerini test edebilmeniz için deneme sürümü mevcuttur.
+**Aspose.PDF for .NET nedir?**  
+C# kullanarak PDF dosyalarını programlı olarak oluşturmak, düzenlemek ve düzenlemek için tasarlanmış bir kütüphane.
 
-3. **Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işlerim?**
-   - Asenkron yöntemleri kullanın ve nesneleri kullanımdan sonra atarak belleği yönetin.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, satın almadan önce yeteneklerini test edebilmeniz için deneme sürümü mevcuttur.
 
-4. **Aspose.PDF .NET, .NET Framework'ün tüm sürümleriyle uyumlu mudur?**
-   - Evet, .NET Framework ve .NET Core sürümlerinin geniş bir yelpazesini destekler.
+**Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işlerim?**  
+Asenkron yöntemleri kullanın ve nesneleri kullanımdan sonra atarak belleği yönetin.
 
-5. **Aspose.PDF for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Kontrol et [resmi belgeler](https://reference.aspose.com/pdf/net/) Ve [destek forumları](https://forum.aspose.com/c/pdf/10).
+**Aspose.PDF .NET, .NET Framework'ün tüm sürümleriyle uyumlu mudur?**  
+Evet, .NET Framework ve .NET Core sürümlerinin geniş bir yelpazesini destekler.
+
+**Aspose.PDF for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Kontrol et [resmi belgeler](https://reference.aspose.com/pdf/net/) Ve [destek forumları](https://forum.aspose.com/c/pdf/10).
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

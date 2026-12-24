@@ -151,20 +151,20 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?** 
-   Một thư viện để tạo và xử lý các tệp PDF theo chương trình sử dụng C#.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện để tạo và xử lý các tệp PDF theo chương trình sử dụng C#.
 
-2. **Làm thế nào để thêm nhiều hình ảnh vào PDF?**
-   Lặp qua các tệp hình ảnh, thêm từng tệp vào bộ sưu tập XImage như minh họa trong hướng dẫn này.
+**Làm thế nào để thêm nhiều hình ảnh vào PDF?**  
+Lặp qua các tệp hình ảnh, thêm từng tệp vào bộ sưu tập XImage như minh họa trong hướng dẫn này.
 
-3. **Tôi có thể sử dụng Aspose.PDF với các ứng dụng ASP.NET không?**
-   Có, có thể tích hợp vào các dự án trên nền tảng web để tạo PDF trên máy chủ.
+**Tôi có thể sử dụng Aspose.PDF với các ứng dụng ASP.NET không?**  
+Có, có thể tích hợp vào các dự án trên nền tảng web để tạo PDF trên máy chủ.
 
-4. **Biến đổi ma trận được sử dụng để làm gì?**
-   Chúng điều chỉnh vị trí hình ảnh trên trang PDF, cho phép kiểm soát chính xác vị trí và tỷ lệ.
+**Biến đổi ma trận được sử dụng để làm gì?**  
+Chúng điều chỉnh vị trí hình ảnh trên trang PDF, cho phép kiểm soát chính xác vị trí và tỷ lệ.
 
-5. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   Tối ưu hóa hình ảnh trước khi đưa vào, sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ luồng sau khi sử dụng và tận dụng các tính năng hiệu suất của Aspose.PDF.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Tối ưu hóa hình ảnh trước khi đưa vào, sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ luồng sau khi sử dụng và tận dụng các tính năng hiệu suất của Aspose.PDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

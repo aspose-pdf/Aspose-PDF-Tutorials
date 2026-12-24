@@ -130,15 +130,19 @@ In this tutorial, we’ve covered how to set up and utilize Aspose.PDF's `MakeNU
 Take this knowledge and start transforming your PDF workflows today!
 
 ## FAQ Section
-1. **What is N-up page layout?**
-   - N-up page layout refers to combining multiple pages of a document into one by specifying rows and columns, optimizing space usage.
-2. **How do I handle large PDF files with Aspose.PDF?**
-   - Use memory-efficient methods like processing in batches and ensure proper disposal of objects.
-   - Yes, it allows for additional parameters to customize the output page size beyond default settings.
-4. **What is a free trial version of Aspose.PDF?**
-   - A temporary license can be obtained for evaluation purposes from [Aspose’s download section](https://releases.aspose.com/pdf/net/).
-5. **Where can I find support if I encounter issues?**
-   - The Aspose community forum provides extensive resources and support options at their [support page](https://forum.aspose.com/c/pdf/10).
+
+**What is N-up page layout?**  
+N-up page layout refers to combining multiple pages of a document into one by specifying rows and columns, optimizing space usage.
+
+**How do I handle large PDF files with Aspose.PDF?**  
+Use memory-efficient methods like processing in batches and ensure proper disposal of objects.
+- Yes, it allows for additional parameters to customize the output page size beyond default settings.
+
+**What is a free trial version of Aspose.PDF?**  
+A temporary license can be obtained for evaluation purposes from [Aspose’s download section](https://releases.aspose.com/pdf/net/).
+
+**Where can I find support if I encounter issues?**  
+The Aspose community forum provides extensive resources and support options at their [support page](https://forum.aspose.com/c/pdf/10).
 
 ## Resources
 - **Documentation:** Explore detailed guides and API references on the [Aspose.PDF documentation page](https://reference.aspose.com/pdf/net/).

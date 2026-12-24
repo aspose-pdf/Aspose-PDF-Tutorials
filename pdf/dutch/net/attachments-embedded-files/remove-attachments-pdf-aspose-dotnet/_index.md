@@ -118,20 +118,21 @@ Je hebt geleerd hoe je effectief bijlagen uit een PDF verwijdert met Aspose.PDF 
 Probeer deze oplossing vandaag nog uit en ervaar zelf de voordelen!
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF .NET?**
-   Aspose.PDF voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch PDF-bestanden kunnen maken, bewerken en converteren.
 
-2. **Hoe verwerk ik grote PDF-bestanden met bijlagen met Aspose.PDF?**
-   Bij grote documenten kunt u overwegen om deze in delen te verwerken of het geheugengebruik te optimaliseren door objecten op de juiste manier te verwijderen.
+**Wat is Aspose.PDF .NET?**  
+Aspose.PDF voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch PDF-bestanden kunnen maken, bewerken en converteren.
 
-3. **Kan ik specifieke bijlagen uit een PDF verwijderen?**
-   Ja, gebruik `DeleteAttachment` door de naam van de bijlage op te geven om specifieke bestanden te targeten.
+**Hoe verwerk ik grote PDF-bestanden met bijlagen met Aspose.PDF?**  
+Bij grote documenten kunt u overwegen om deze in delen te verwerken of het geheugengebruik te optimaliseren door objecten op de juiste manier te verwijderen.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.PDF voor .NET?**
-   Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en problemen met versiecompatibiliteit.
+**Kan ik specifieke bijlagen uit een PDF verwijderen?**  
+Ja, gebruik `DeleteAttachment` door de naam van de bijlage op te geven om specifieke bestanden te targeten.
 
-5. **Waar kan ik meer informatie vinden over Aspose.PDF?**
-   Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en voorbeelden.
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.PDF voor .NET?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en problemen met versiecompatibiliteit.
+
+**Waar kan ik meer informatie vinden over Aspose.PDF?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: Bekijk gedetailleerde documentatie op [Aspose PDF .NET-referentie](https://reference.aspose.com/pdf/net/).

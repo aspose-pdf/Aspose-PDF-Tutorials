@@ -167,16 +167,21 @@ Vous maîtrisez désormais le chargement d'un PDF, la navigation entre ses pages
 Pour approfondir vos recherches, pensez à tester d'autres fonctionnalités d'Aspose.PDF, comme l'extraction de texte ou la conversion PDF. Essayez d'appliquer ces techniques à votre prochain projet pour voir comment elles peuvent optimiser votre flux de travail !
 
 ## Section FAQ
-1. **Quelle est la version Java minimale requise pour Aspose.PDF ?**
-   - JDK 8 ou supérieur est recommandé.
-2. **Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Traitez les pages de manière incrémentielle et gérez efficacement les ressources pour optimiser les performances.
-3. **Puis-je utiliser Aspose.PDF dans un projet commercial ?**
-   - Oui, mais vous devez acheter une licence pour une utilisation à long terme.
-4. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.PDF Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/java/) pour des guides complets et des exemples de code.
-5. **Comment résoudre les problèmes avec Aspose.PDF ?**
-   - Vérifiez les problèmes courants dans le [forum d'assistance](https://forum.aspose.com/c/pdf/10) ou consulter la documentation officielle.
+
+**Quelle est la version Java minimale requise pour Aspose.PDF ?**  
+JDK 8 ou supérieur est recommandé.
+
+**Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**  
+Traitez les pages de manière incrémentielle et gérez efficacement les ressources pour optimiser les performances.
+
+**Puis-je utiliser Aspose.PDF dans un projet commercial ?**  
+Oui, mais vous devez acheter une licence pour une utilisation à long terme.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.PDF Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/java/) pour des guides complets et des exemples de code.
+
+**Comment résoudre les problèmes avec Aspose.PDF ?**  
+Vérifiez les problèmes courants dans le [forum d'assistance](https://forum.aspose.com/c/pdf/10) ou consulter la documentation officielle.
 
 ## Ressources
 - **Documentation**: https://reference.aspose.com/pdf/java/

@@ -132,20 +132,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách chuyển đổi t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **PDF/A-3B là gì?**
-   - PDF/A-3B là phiên bản PDF chuẩn ISO chuyên dùng để bảo quản kỹ thuật số lâu dài.
-   
-2. **Tôi có thể sử dụng Aspose.PDF với các phiên bản .NET khác không?**
-   - Có, nó hỗ trợ .NET Framework và .NET Core (3.0+).
-   
-3. **Tôi phải xử lý lỗi chuyển đổi như thế nào?**
-   - Sử dụng `ConvertErrorAction.Delete` để quản lý các yếu tố không thể chuyển đổi.
-   
-4. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).
-   
-5. **Một số vấn đề thường gặp khi chuyển đổi PDF là gì?**
-   - Các tệp đầu vào không thể truy cập hoặc các loại nội dung không được hỗ trợ có thể dẫn đến lỗi.
+**PDF/A-3B là gì?**  
+PDF/A-3B là phiên bản PDF chuẩn ISO chuyên dùng để bảo quản kỹ thuật số lâu dài.
+
+**Tôi có thể sử dụng Aspose.PDF với các phiên bản .NET khác không?**  
+Có, nó hỗ trợ .NET Framework và .NET Core (3.0+).
+
+**Tôi phải xử lý lỗi chuyển đổi như thế nào?**  
+Sử dụng `ConvertErrorAction.Delete` để quản lý các yếu tố không thể chuyển đổi.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).
+
+**Một số vấn đề thường gặp khi chuyển đổi PDF là gì?**  
+Các tệp đầu vào không thể truy cập hoặc các loại nội dung không được hỗ trợ có thể dẫn đến lỗi.
 
 ## Tài nguyên
 

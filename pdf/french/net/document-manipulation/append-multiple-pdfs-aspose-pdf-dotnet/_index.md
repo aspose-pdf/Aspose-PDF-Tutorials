@@ -141,20 +141,20 @@ Prêt à prendre le contrôle de vos tâches de fusion PDF ? Essayez cette solu
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante pour créer, éditer et manipuler des fichiers PDF dans des applications .NET.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante pour créer, éditer et manipuler des fichiers PDF dans des applications .NET.
 
-2. **Comment fusionner des PDF avec des plages de pages spécifiques à l'aide d'Aspose.PDF ?**
-   - Utilisez le `Append` méthode et spécifiez les pages de début et de fin que vous souhaitez inclure.
+**Comment fusionner des PDF avec des plages de pages spécifiques à l'aide d'Aspose.PDF ?**  
+Utilisez le `Append` méthode et spécifiez les pages de début et de fin que vous souhaitez inclure.
 
-3. **Puis-je fusionner plus de deux fichiers PDF à la fois ?**
-   - Oui, définissez des chemins supplémentaires dans le `sourceFiles` tableau selon les besoins.
+**Puis-je fusionner plus de deux fichiers PDF à la fois ?**  
+Oui, définissez des chemins supplémentaires dans le `sourceFiles` tableau selon les besoins.
 
-4. **Que dois-je faire si le processus de fusion échoue ?**
-   - Vérifiez les chemins d'accès aux fichiers, les autorisations et assurez-vous qu'Aspose.PDF est correctement installé et sous licence.
+**Que dois-je faire si le processus de fusion échoue ?**  
+Vérifiez les chemins d'accès aux fichiers, les autorisations et assurez-vous qu'Aspose.PDF est correctement installé et sous licence.
 
-5. **Existe-t-il des limites au nombre de PDF pouvant être fusionnés ?**
-   - La principale limitation est la mémoire système ; sinon, vous pouvez fusionner autant de fichiers que nécessaire dans les limites pratiques.
+**Existe-t-il des limites au nombre de PDF pouvant être fusionnés ?**  
+La principale limitation est la mémoire système ; sinon, vous pouvez fusionner autant de fichiers que nécessaire dans les limites pratiques.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

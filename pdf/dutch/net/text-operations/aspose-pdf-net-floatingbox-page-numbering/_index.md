@@ -144,16 +144,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u paginanummering naadloos k
 
 ## FAQ-sectie
 
-1. **Hoe voeg ik paginanummers toe aan alle pagina's?**
-   - Loop door elke pagina en pas de FloatingBox toe met paginanummeringslogica.
-2. **Kan ik het lettertype van de paginanummertekst aanpassen?**
-   - Ja, gebruik `TextFragment` Eigenschappen om lettertypen en stijlen in te stellen.
-3. **Wat als mijn document meerdere secties met verschillende kopteksten heeft?**
-   - Gebruik voorwaardelijke logica in uw code om voor elke sectie een aparte opmaak toe te passen.
-4. **Is er een limiet aan het aantal pagina's waaraan ik paginanummers kan toevoegen?**
-   - Nee, Aspose.PDF verwerkt grote documenten efficiënt. Zorg ervoor dat u voldoende systeembronnen hebt.
-5. **Hoe ga ik om met dynamische documentinhoud waarbij het aantal pagina's kan veranderen?**
-   - Herbereken het totale aantal pagina's met behulp van `$P` tijdelijke aanduiding nadat alle inhoud is toegevoegd.
+**Hoe voeg ik paginanummers toe aan alle pagina's?**  
+Loop door elke pagina en pas de FloatingBox toe met paginanummeringslogica.
+
+**Kan ik het lettertype van de paginanummertekst aanpassen?**  
+Ja, gebruik `TextFragment` Eigenschappen om lettertypen en stijlen in te stellen.
+
+**Wat als mijn document meerdere secties met verschillende kopteksten heeft?**  
+Gebruik voorwaardelijke logica in uw code om voor elke sectie een aparte opmaak toe te passen.
+
+**Is er een limiet aan het aantal pagina's waaraan ik paginanummers kan toevoegen?**  
+Nee, Aspose.PDF verwerkt grote documenten efficiënt. Zorg ervoor dat u voldoende systeembronnen hebt.
+
+**Hoe ga ik om met dynamische documentinhoud waarbij het aantal pagina's kan veranderen?**  
+Herbereken het totale aantal pagina's met behulp van `$P` tijdelijke aanduiding nadat alle inhoud is toegevoegd.
 
 ## Bronnen
 

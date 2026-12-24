@@ -177,16 +177,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar och manipulerar 
 - Överväg att automatisera PDF-genereringsprocesser i dina applikationer för effektivitetsvinster.
 
 ## FAQ-sektion
-1. **Kan jag rotera text i valfri vinkel?**
-   - Ja, den `Rotation` Fastigheten stöder ett brett utbud av vinklar för att passa dina behov.
-2. **Hur ändrar jag teckenstorleken dynamiskt?**
-   - Justera `FontSize` attributet inom `TextState` objekt för varje textfragment.
-3. **Vad händer om min roterade text överlappar andra element?**
-   - Experimentera med olika startpositioner eller justera sidlayouten för att undvika överlappning.
-4. **Finns det något sätt att spara PDF-filer i batchläge?**
-   - Även om Aspose.PDF inte har stöd för batchsparande, kan du loopa igenom flera dokument och tillämpa samma process programmatiskt.
-5. **Hur hanterar jag licensiering för kommersiellt bruk?**
-   - För kommersiella projekt, köp en licens eller kontakta Aspose för mer information om företagslösningar.
+
+**Kan jag rotera text i valfri vinkel?**  
+Ja, den `Rotation` Fastigheten stöder ett brett utbud av vinklar för att passa dina behov.
+
+**Hur ändrar jag teckenstorleken dynamiskt?**  
+Justera `FontSize` attributet inom `TextState` objekt för varje textfragment.
+
+**Vad händer om min roterade text överlappar andra element?**  
+Experimentera med olika startpositioner eller justera sidlayouten för att undvika överlappning.
+
+**Finns det något sätt att spara PDF-filer i batchläge?**  
+Även om Aspose.PDF inte har stöd för batchsparande, kan du loopa igenom flera dokument och tillämpa samma process programmatiskt.
+
+**Hur hanterar jag licensiering för kommersiellt bruk?**  
+För kommersiella projekt, köp en licens eller kontakta Aspose för mer information om företagslösningar.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

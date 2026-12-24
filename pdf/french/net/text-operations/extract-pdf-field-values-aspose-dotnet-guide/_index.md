@@ -151,16 +151,20 @@ Prêt à commencer ? Rendez-vous sur [Documentation Aspose](https://reference.as
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.PDF pour .NET ?**
-   - Aspose.PDF pour .NET est une bibliothèque puissante pour créer, modifier et extraire des données à partir de documents PDF dans des applications C#.
-2. **Puis-je extraire des valeurs à partir de fichiers PDF protégés par mot de passe ?**
-   - Oui, mais vous devrez d’abord déverrouiller le document à l’aide des fonctionnalités de décryptage d’Aspose.PDF.
-3. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Utilisez le traitement par lots et assurez une gestion appropriée de la mémoire avec `Dispose()` appels.
-4. **Quels types de champs de formulaire peuvent être extraits ?**
-   - Tous les types de champs de formulaire standard, y compris les zones de texte, les boutons radio, les cases à cocher, etc.
-5. **Aspose.PDF pour .NET est-il adapté à un usage commercial ?**
-   - Absolument, mais assurez-vous de disposer d'une licence appropriée à vos besoins d'utilisation.
+**À quoi sert Aspose.PDF pour .NET ?**  
+Aspose.PDF pour .NET est une bibliothèque puissante pour créer, modifier et extraire des données à partir de documents PDF dans des applications C#.
+
+**Puis-je extraire des valeurs à partir de fichiers PDF protégés par mot de passe ?**  
+Oui, mais vous devrez d’abord déverrouiller le document à l’aide des fonctionnalités de décryptage d’Aspose.PDF.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Utilisez le traitement par lots et assurez une gestion appropriée de la mémoire avec `Dispose()` appels.
+
+**Quels types de champs de formulaire peuvent être extraits ?**  
+Tous les types de champs de formulaire standard, y compris les zones de texte, les boutons radio, les cases à cocher, etc.
+
+**Aspose.PDF pour .NET est-il adapté à un usage commercial ?**  
+Absolument, mais assurez-vous de disposer d'une licence appropriée à vos besoins d'utilisation.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/pdf/net/)

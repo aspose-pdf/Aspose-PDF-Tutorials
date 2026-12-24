@@ -151,16 +151,21 @@ So gewährleisten Sie eine optimale Leistung bei der Arbeit mit Aspose.PDF:
 In dieser Anleitung haben Sie gelernt, wie Sie Schriftarten in Ihren PDFs mit Aspose.PDF für .NET effektiv verwalten. Sie sind nun in der Lage, eine konsistente Darstellung und optimierte Dateigrößen plattformübergreifend sicherzustellen. Für weitere Informationen lesen Sie bitte die [Aspose.PDF-Dokumentation](https://reference.aspose.com/pdf/net/).
 
 ## FAQ-Bereich
-1. **Was ist eine Schriftart-Untergruppe?**
-   Beim Font-Subsetting werden zur Reduzierung der Größe nur die Teile einer Schriftart eingebettet, die in Ihrem Dokument benötigt werden.
-2. **Kann ich in nicht eingebetteten PDFs Schriftarten unterteilen?**
-   Ja, mit dem `SubsetAllFonts` Die Strategie umfasst nicht eingebettete Schriftarten als Teilmengen.
-3. **Wie geht Aspose.PDF mit verschiedenen Schriftarten um?**
-   Es unterstützt unter anderem TrueType-, OpenType- und Type1-Schriftarten.
-4. **Was soll ich tun, wenn eine Schriftart nicht richtig eingebettet wird?**
-   Überprüfen Sie die Verfügbarkeit der Schriftart und stellen Sie sicher, dass Sie über die richtigen Berechtigungen verfügen.
-5. **Gibt es Unterstützung für benutzerdefinierte Schriftartverzeichnisse?**
-   Ja, Aspose.PDF kann auf benutzerdefinierte Schriftartverzeichnisse zugreifen, die während der Einrichtung angegeben wurden.
+
+**Was ist eine Schriftart-Untergruppe?**  
+Beim Font-Subsetting werden zur Reduzierung der Größe nur die Teile einer Schriftart eingebettet, die in Ihrem Dokument benötigt werden.
+
+**Kann ich in nicht eingebetteten PDFs Schriftarten unterteilen?**  
+Ja, mit dem `SubsetAllFonts` Die Strategie umfasst nicht eingebettete Schriftarten als Teilmengen.
+
+**Wie geht Aspose.PDF mit verschiedenen Schriftarten um?**  
+Es unterstützt unter anderem TrueType-, OpenType- und Type1-Schriftarten.
+
+**Was soll ich tun, wenn eine Schriftart nicht richtig eingebettet wird?**  
+Überprüfen Sie die Verfügbarkeit der Schriftart und stellen Sie sicher, dass Sie über die richtigen Berechtigungen verfügen.
+
+**Gibt es Unterstützung für benutzerdefinierte Schriftartverzeichnisse?**  
+Ja, Aspose.PDF kann auf benutzerdefinierte Schriftartverzeichnisse zugreifen, die während der Einrichtung angegeben wurden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

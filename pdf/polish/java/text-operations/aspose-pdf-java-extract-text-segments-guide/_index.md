@@ -182,17 +182,17 @@ Spróbuj wdrożyć to rozwiązanie w jednym ze swoich projektów! Jeśli masz py
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla Java?**  
-   Aspose.PDF for Java to biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i wyodrębnianie informacji z dokumentów PDF.
+**Czym jest Aspose.PDF dla Java?**  
+Aspose.PDF for Java to biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i wyodrębnianie informacji z dokumentów PDF.
 
-2. **Jak skonfigurować Aspose.PDF w moim projekcie?**  
-   Dodaj go jako zależność Maven lub Gradle i upewnij się, że masz odpowiednią licencję, jeśli jest wymagana.
+**Jak skonfigurować Aspose.PDF w moim projekcie?**  
+Dodaj go jako zależność Maven lub Gradle i upewnij się, że masz odpowiednią licencję, jeśli jest wymagana.
 
-3. **Czy mogę używać Aspose.PDF w projektach komercyjnych?**  
-   Tak, ale upewnij się, że posiadasz odpowiednią licencję [Postawić](https://purchase.aspose.com/buy).
+**Czy mogę używać Aspose.PDF w projektach komercyjnych?**  
+Tak, ale upewnij się, że posiadasz odpowiednią licencję [Postawić](https://purchase.aspose.com/buy).
 
-4. **Jakie są najczęstsze problemy przy wyodrębnianiu tekstu z plików PDF?**  
-   Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i brakujące zależności.
+**Jakie są najczęstsze problemy przy wyodrębnianiu tekstu z plików PDF?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i brakujące zależności.
 
-5. **Jak mogę poprawić wydajność mojej aplikacji do przetwarzania plików PDF?**  
-   Zoptymalizuj wykorzystanie pamięci, przetwarzaj w partiach i rozważ zastosowanie operacji asynchronicznych, jeśli jest to możliwe.
+**Jak mogę poprawić wydajność mojej aplikacji do przetwarzania plików PDF?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzaj w partiach i rozważ zastosowanie operacji asynchronicznych, jeśli jest to możliwe.

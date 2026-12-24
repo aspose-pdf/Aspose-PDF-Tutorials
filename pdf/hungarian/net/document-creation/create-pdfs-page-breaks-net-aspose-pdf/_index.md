@@ -166,20 +166,20 @@ Készen áll a megoldás megvalósítására? Merüljön el mélyebben konzultá
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem az Aspose.PDF licencelését?**
-   - Kezdj egy ingyenes próbaverzióval, vagy szerezz be egy ideiglenes licencet a teljes hozzáféréshez. Hosszú távú projektek esetén érdemes megfontolni a vásárlást.
+**Hogyan kezelhetem az Aspose.PDF licencelését?**  
+Kezdj egy ingyenes próbaverzióval, vagy szerezz be egy ideiglenes licencet a teljes hozzáféréshez. Hosszú távú projektek esetén érdemes megfontolni a vásárlást.
 
-2. **Testreszabhatom a táblázatstílusokat tovább?**
-   - Igen! További formázási lehetőségeket, például cellamargókat és kitöltést a dokumentációban találsz.
+**Testreszabhatom a táblázatstílusokat tovább?**  
+Igen! További formázási lehetőségeket, például cellamargókat és kitöltést a dokumentációban találsz.
 
-3. **Mi van, ha a PDF-emnek egynél több táblázatra van szüksége?**
-   - Egyszerűen hozzon létre több `Table` objektumokat, és szükség szerint különböző oldalakhoz adjuk hozzá őket.
+**Mi van, ha a PDF-emnek egynél több táblázatra van szüksége?**  
+Egyszerűen hozzon létre több `Table` objektumokat, és szükség szerint különböző oldalakhoz adjuk hozzá őket.
 
-4. **Hogyan tudom elhárítani az Aspose.PDF fájllal kapcsolatos gyakori hibákat?**
-   - Forduljon a [támogatási fórum](https://forum.aspose.com/c/pdf/10) mind a fejlesztők, mind az Aspose támogatás megoldásaiért.
+**Hogyan tudom elhárítani az Aspose.PDF fájllal kapcsolatos gyakori hibákat?**  
+Forduljon a [támogatási fórum](https://forum.aspose.com/c/pdf/10) mind a fejlesztők, mind az Aspose támogatás megoldásaiért.
 
-5. **Lehetséges ezt a PDF-generálást integrálni egy webes alkalmazásba?**
-   - Abszolút! Az Aspose.PDF kompatibilis az ASP.NET alkalmazásokkal, így sokoldalúan használható webes megoldásokhoz.
+**Lehetséges ezt a PDF-generálást integrálni egy webes alkalmazásba?**  
+Abszolút! Az Aspose.PDF kompatibilis az ASP.NET alkalmazásokkal, így sokoldalúan használható webes megoldásokhoz.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

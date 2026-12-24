@@ -137,20 +137,20 @@ Jeśli chcesz dalej zgłębiać możliwości Aspose.PDF, rozważ dokładniejsze 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie dokumentami PDF w środowiskach .NET.
-   
-2. **Jak zainstalować Aspose.PDF?**
-   - Aby dodać go do projektu, należy skorzystać z menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
+**Czym jest Aspose.PDF?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie dokumentami PDF w środowiskach .NET.
 
-3. **Czy mogę zastosować zaokrąglone rogi w innych stylach tabel?**
-   - Tak, zaokrąglone rogi można łączyć z różnymi stylami i kolorami obramowań, aby uzyskać bardziej spersonalizowane projekty.
+**Jak zainstalować Aspose.PDF?**  
+Aby dodać go do projektu, należy skorzystać z menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
 
-4. **Jakie są najlepsze praktyki dotyczące wydajności podczas korzystania z Aspose.PDF?**
-   - Szybko pozbywaj się przedmiotów i wykorzystuj wbudowane funkcje do wydajnego wykonywania złożonych operacji.
+**Czy mogę zastosować zaokrąglone rogi w innych stylach tabel?**  
+Tak, zaokrąglone rogi można łączyć z różnymi stylami i kolorami obramowań, aby uzyskać bardziej spersonalizowane projekty.
 
-5. **Czy licencja jest konieczna do każdego wykorzystania Aspose.PDF?**
-   - Bezpłatna wersja próbna wystarczy na początek, ale do użytku produkcyjnego wymagana jest płatna licencja.
+**Jakie są najlepsze praktyki dotyczące wydajności podczas korzystania z Aspose.PDF?**  
+Szybko pozbywaj się przedmiotów i wykorzystuj wbudowane funkcje do wydajnego wykonywania złożonych operacji.
+
+**Czy licencja jest konieczna do każdego wykorzystania Aspose.PDF?**  
+Bezpłatna wersja próbna wystarczy na początek, ale do użytku produkcyjnego wymagana jest płatna licencja.
 
 ## Zasoby
 

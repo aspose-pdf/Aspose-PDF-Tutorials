@@ -153,11 +153,21 @@ Je weet nu hoe je Aspose.PDF voor Java kunt gebruiken om lettertypen in bestaand
 Probeer deze oplossing in uw projecten te implementeren en ontdek de extra functionaliteiten van Aspose.PDF. Heeft u vragen of ondersteuning nodig? Neem dan gerust contact met ons op via de [Aspose-forums](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ-sectie
-1. **Kan ik Aspose.PDF voor Java gebruiken met oudere JDK-versies?** Hoewel nieuwere functies mogelijk recente JDK's vereisen, ondersteunt Aspose.PDF verschillende versies. Controleer altijd de compatibiliteit.
-2. **Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?** Maak gebruik van de gratis proeflicentie om tijdelijk alle functionaliteiten zonder beperkingen uit te proberen.
-3. **Wat als lettertypevervanging niet voor alle tekstfragmenten werkt?** Zorg ervoor dat uw zoekcriteria in `TextFragmentAbsorber` correct zijn en dat de lettertypen in de repository van uw systeem aanwezig zijn.
-4. **Is Aspose.PDF geschikt voor grootschalige documentverwerking?** Ja, met de juiste configuratie en geheugenbeheer kan het uitgebreide documentbewerkingen effectief verwerken.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF voor Java?** Bezoek de [officiële documentatie](https://reference.aspose.com/pdf/java/) en bekijk codevoorbeelden voor extra inzichten.
+
+**Kan ik Aspose.PDF voor Java gebruiken met oudere JDK-versies?**  
+Hoewel nieuwere functies mogelijk recente JDK's vereisen, ondersteunt Aspose.PDF verschillende versies. Controleer altijd de compatibiliteit.
+
+**Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?**  
+Maak gebruik van de gratis proeflicentie om tijdelijk alle functionaliteiten zonder beperkingen uit te proberen.
+
+**Wat als lettertypevervanging niet voor alle tekstfragmenten werkt?**  
+Zorg ervoor dat uw zoekcriteria in `TextFragmentAbsorber` correct zijn en dat de lettertypen in de repository van uw systeem aanwezig zijn.
+
+**Is Aspose.PDF geschikt voor grootschalige documentverwerking?**  
+Ja, met de juiste configuratie en geheugenbeheer kan het uitgebreide documentbewerkingen effectief verwerken.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF voor Java?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/pdf/java/) en bekijk codevoorbeelden voor extra inzichten.
 
 ## Bronnen
 - **Documentatie:** [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/)

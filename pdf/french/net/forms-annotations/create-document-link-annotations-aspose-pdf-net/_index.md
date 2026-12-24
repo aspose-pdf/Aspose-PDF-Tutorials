@@ -183,20 +183,20 @@ Dans ce tutoriel, nous avons expliqué comment créer et configurer des annotati
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une annotation de lien dans un PDF ?**  
-   Une annotation de lien permet aux utilisateurs de naviguer entre les sections d'un PDF ou vers des documents externes, améliorant ainsi l'efficacité de la navigation.
+**Qu'est-ce qu'une annotation de lien dans un PDF ?**  
+Une annotation de lien permet aux utilisateurs de naviguer entre les sections d'un PDF ou vers des documents externes, améliorant ainsi l'efficacité de la navigation.
 
-2. **Puis-je modifier la couleur des annotations de manière dynamique ?**  
-   Oui, vous pouvez définir n'importe quelle couleur RVB en utilisant `Color.FromRgb()` méthode pour vos annotations.
+**Puis-je modifier la couleur des annotations de manière dynamique ?**  
+Oui, vous pouvez définir n'importe quelle couleur RVB en utilisant `Color.FromRgb()` méthode pour vos annotations.
 
-3. **Comment gérer plusieurs pages avec des annotations ?**  
-   Itérer sur chaque page du `Document.Pages` collectez et appliquez des annotations selon les besoins.
+**Comment gérer plusieurs pages avec des annotations ?**  
+Itérer sur chaque page du `Document.Pages` collectez et appliquez des annotations selon les besoins.
 
-4. **Que dois-je faire si je rencontre des erreurs lors de la création d’annotations ?**  
-   Assurez-vous que les chemins sont corrects, vérifiez les références nulles et vérifiez que la structure de votre document prend en charge les modifications prévues.
+**Que dois-je faire si je rencontre des erreurs lors de la création d’annotations ?**  
+Assurez-vous que les chemins sont corrects, vérifiez les références nulles et vérifiez que la structure de votre document prend en charge les modifications prévues.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**  
-   Visite [Documentation officielle d'Aspose](https://reference.aspose.com/pdf/net/) ou leur forum d'assistance pour des guides détaillés et de l'aide communautaire.
+**Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/pdf/net/) ou leur forum d'assistance pour des guides détaillés et de l'aide communautaire.
 
 ## Ressources
 

@@ -148,20 +148,20 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes áttanulmányoz
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy nagy teljesítményű könyvtár, amely lehetővé teszi a PDF-fájlok fejlett kezelését .NET alkalmazásokon belül.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy nagy teljesítményű könyvtár, amely lehetővé teszi a PDF-fájlok fejlett kezelését .NET alkalmazásokon belül.
 
-2. **Használhatom az Aspose.PDF-et Linuxon?**
-   - Igen, az Aspose.PDF támogatja a .NET Core-t, így kompatibilis a Linux környezetekkel.
+**Használhatom az Aspose.PDF-et Linuxon?**  
+Igen, az Aspose.PDF támogatja a .NET Core-t, így kompatibilis a Linux környezetekkel.
 
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használjon memóriahatékony módszereket és kötegelt feldolgozást az erőforrás-felhasználás hatékony kezeléséhez.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon memóriahatékony módszereket és kötegelt feldolgozást az erőforrás-felhasználás hatékony kezeléséhez.
 
-4. **Van támogatás a többoldalas bélyegző kinyeréséhez?**
-   - Igen, ismételje meg az egyes oldalakat a következővel: `GetStamps` bélyegzők kinyeréséhez több oldalról.
+**Van támogatás a többoldalas bélyegző kinyeréséhez?**  
+Igen, ismételje meg az egyes oldalakat a következővel: `GetStamps` bélyegzők kinyeréséhez több oldalról.
 
-5. **Milyen formátumban menthetők el a kivágott képek?**
-   - Az Aspose.PDF különféle képformátumokat támogat, például JPEG, PNG és BMP.
+**Milyen formátumban menthetők el a kivágott képek?**  
+Az Aspose.PDF különféle képformátumokat támogat, például JPEG, PNG és BMP.
 
 ## Erőforrás
 

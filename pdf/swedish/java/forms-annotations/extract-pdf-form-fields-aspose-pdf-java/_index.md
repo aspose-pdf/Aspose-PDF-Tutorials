@@ -124,16 +124,20 @@ Redo att anta fler utmaningar med Aspose.PDF? Sätt igång och experimentera med
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag krypterade PDF-filer med Aspose.PDF?**
-   - Du kan använda `Document` klassens inbyggda metoder för att dekryptera och komma åt säkra PDF-filer.
-2. **Kan jag extrahera formulärfält från flersidiga PDF-filer?**
-   - Ja, Aspose.PDF hanterar alla sidor enhetligt, vilket gör att du kan iterera igenom varje fält oavsett dess sidplats.
-3. **Vad händer om ett fält inte har något värde?**
-   - De `getValue()` Metoden returnerar en tom sträng eller null, så hantera dessa fall i din kodlogik.
-4. **Hur installerar jag Aspose.PDF på ett Linux-system?**
-   - Se till att du har Java installerat och följ samma beroendeinställningar som för andra plattformar som använder Maven eller Gradle.
-5. **Vilka alternativ finns det till Aspose.PDF för att extrahera PDF-data?**
-   - Andra bibliotek som Apache PDFBox och iText kan också utföra liknande uppgifter, även om Aspose.PDF erbjuder en robust uppsättning funktioner.
+**Hur hanterar jag krypterade PDF-filer med Aspose.PDF?**  
+Du kan använda `Document` klassens inbyggda metoder för att dekryptera och komma åt säkra PDF-filer.
+
+**Kan jag extrahera formulärfält från flersidiga PDF-filer?**  
+Ja, Aspose.PDF hanterar alla sidor enhetligt, vilket gör att du kan iterera igenom varje fält oavsett dess sidplats.
+
+**Vad händer om ett fält inte har något värde?**  
+De `getValue()` Metoden returnerar en tom sträng eller null, så hantera dessa fall i din kodlogik.
+
+**Hur installerar jag Aspose.PDF på ett Linux-system?**  
+Se till att du har Java installerat och följ samma beroendeinställningar som för andra plattformar som använder Maven eller Gradle.
+
+**Vilka alternativ finns det till Aspose.PDF för att extrahera PDF-data?**  
+Andra bibliotek som Apache PDFBox och iText kan också utföra liknande uppgifter, även om Aspose.PDF erbjuder en robust uppsättning funktioner.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

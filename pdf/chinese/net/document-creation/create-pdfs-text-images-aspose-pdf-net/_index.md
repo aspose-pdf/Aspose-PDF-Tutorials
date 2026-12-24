@@ -179,16 +179,20 @@ Install-Package Aspose.PDF
 
 ## 常见问题解答部分
 
-1. **如何向浮动框添加多张图片？**
-   - 您可以添加几个 `Image` 对象到段落集合 `FloatingBox`。
-2. **我可以自定义文本片段中的字体样式吗？**
-   - 是的，利用以下方法 `setFont()` 和 `setFontStyle()` 在 `TextState` 目的。
-3. **Aspose.PDF .NET 性能的最佳实践是什么？**
-   - 谨慎管理资源并在适用的情况下考虑异步处理。
-4. **是否可以使用 Aspose.PDF 批量生成 PDF？**
-   - 是的，您可以使用循环或批处理来自动化创建过程。
-5. **如何解决 Aspose.PDF 的常见问题？**
-   - 请参阅 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 以及指导文件。
+**如何向浮动框添加多张图片？**  
+您可以添加几个 `Image` 对象到段落集合 `FloatingBox`。
+
+**我可以自定义文本片段中的字体样式吗？**  
+是的，利用以下方法 `setFont()` 和 `setFontStyle()` 在 `TextState` 目的。
+
+**Aspose.PDF .NET 性能的最佳实践是什么？**  
+谨慎管理资源并在适用的情况下考虑异步处理。
+
+**是否可以使用 Aspose.PDF 批量生成 PDF？**  
+是的，您可以使用循环或批处理来自动化创建过程。
+
+**如何解决 Aspose.PDF 的常见问题？**  
+请参阅 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 以及指导文件。
 
 ## 关键词推荐
 - “使用 .NET 创建 PDF”

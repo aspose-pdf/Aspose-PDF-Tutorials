@@ -198,20 +198,20 @@ Következő lépések:
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a NuGet Package Managert, a .NET CLI-t vagy a Package Manager Console-t a fent leírtak szerint.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a NuGet Package Managert, a .NET CLI-t vagy a Package Manager Console-t a fent leírtak szerint.
 
-2. **Mi van, ha a tanúsítványom jelszava helytelen?**
-   - Ellenőrizze jelszavát, és győződjön meg arról, hogy megegyezik a PKCS#12 fájl védelméhez használt jelszóval.
+**Mi van, ha a tanúsítványom jelszava helytelen?**  
+Ellenőrizze jelszavát, és győződjön meg arról, hogy megegyezik a PKCS#12 fájl védelméhez használt jelszóval.
 
-3. **Aláírhatok több oldalt egy PDF-ben?**
-   - Igen, oldalakon keresztül haladva, és szükség szerint aláírásokat alkalmazva.
+**Aláírhatok több oldalt egy PDF-ben?**  
+Igen, oldalakon keresztül haladva, és szükség szerint aláírásokat alkalmazva.
 
-4. **Hogyan tudom egyszerre ellenőrizni egy dokumentum összes aláírását?**
-   - Használja az Aspose.PDF által biztosított ciklusokat vagy kötegelt ellenőrzési módszereket.
+**Hogyan tudom egyszerre ellenőrizni egy dokumentum összes aláírását?**  
+Használja az Aspose.PDF által biztosított ciklusokat vagy kötegelt ellenőrzési módszereket.
 
-5. **Van támogatás az aláírások egyéni megjelenéséhez?**
-   - Természetesen! Szabd testre a megjelenésedet képekkel vagy szöveggel.
+**Van támogatás az aláírások egyéni megjelenéséhez?**  
+Természetesen! Szabd testre a megjelenésedet képekkel vagy szöveggel.
 
 ## Erőforrás
 

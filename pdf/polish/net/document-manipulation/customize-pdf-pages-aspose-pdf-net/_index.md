@@ -165,20 +165,20 @@ Zachęcamy do wypróbowania tych rozwiązań w swoich projektach, aby zwiększy�
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj metod instalacji podanych powyżej za pośrednictwem .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj metod instalacji podanych powyżej za pośrednictwem .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet.
 
-2. **Czy mogę edytować wiele stron jednocześnie?**
-   - Tak, określ tablicę numerów stron w `pEditor.ProcessPages`.
+**Czy mogę edytować wiele stron jednocześnie?**  
+Tak, określ tablicę numerów stron w `pEditor.ProcessPages`.
 
-3. **Jaki jest domyślny poziom powiększenia podczas edycji pliku PDF?**
-   - Domyślny współczynnik powiększenia wynosi 100%, ale można go dostosować za pomocą `pEditor.Zoom`.
+**Jaki jest domyślny poziom powiększenia podczas edycji pliku PDF?**  
+Domyślny współczynnik powiększenia wynosi 100%, ale można go dostosować za pomocą `pEditor.Zoom`.
 
-4. **Jak obracać strony pod różnymi kątami?**
-   - Używać `pEditor.Rotation` i ustaw stopnie (np. 90, 180).
+**Jak obracać strony pod różnymi kątami?**  
+Używać `pEditor.Rotation` i ustaw stopnie (np. 90, 180).
 
-5. **Jakie typy przejść są dostępne w Aspose.PDF?**
-   - Można zastosować różne efekty przejścia; szczegółowe informacje można znaleźć w dokumentacji.
+**Jakie typy przejść są dostępne w Aspose.PDF?**  
+Można zastosować różne efekty przejścia; szczegółowe informacje można znaleźć w dokumentacji.
 
 ## Zasoby
 

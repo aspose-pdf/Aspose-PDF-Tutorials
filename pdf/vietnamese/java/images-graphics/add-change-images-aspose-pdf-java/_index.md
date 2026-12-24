@@ -153,16 +153,21 @@ Bây giờ bạn đã thành thạo cách thêm hình ảnh mới vào PDF và c
 Sẵn sàng thực hiện bước tiếp theo? Triển khai các giải pháp này vào dự án của bạn ngay hôm nay và xem chúng có thể biến đổi quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.PDF cho Java nếu tôi mới làm quen với việc xử lý PDF?**
-   - Bắt đầu bằng cách thiết lập thư viện như đã nêu và khám phá các đoạn mã mẫu để làm quen với các thao tác cơ bản.
-2. **Tôi có thể sử dụng Aspose.PDF cho Java trên cả môi trường Windows và Linux không?**
-   - Có, nó hỗ trợ đa nền tảng và tương thích với nhiều hệ điều hành khác nhau miễn là Java được hỗ trợ.
-3. **Một số vấn đề thường gặp khi thêm hình ảnh vào PDF bằng Aspose.PDF là gì?**
-   - Đảm bảo đường dẫn tệp hình ảnh là chính xác và bạn xử lý các ngoại lệ cho hoạt động I/O tệp đúng cách.
-4. **Có giới hạn số lượng hình ảnh hoặc trang tôi có thể thao tác trong PDF bằng Aspose.PDF không?**
-   - Mặc dù bị giới hạn về mặt kỹ thuật bởi tài nguyên hệ thống, Aspose.PDF được thiết kế để xử lý các tài liệu lớn một cách hiệu quả.
-5. **Việc thay đổi độ phân giải hình ảnh ảnh hưởng như thế nào đến chất lượng và kích thước tài liệu?**
-   - Độ phân giải thấp hơn làm giảm kích thước tệp nhưng có thể làm giảm chất lượng hình ảnh; cân bằng dựa trên yêu cầu của trường hợp sử dụng.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.PDF cho Java nếu tôi mới làm quen với việc xử lý PDF?**  
+Bắt đầu bằng cách thiết lập thư viện như đã nêu và khám phá các đoạn mã mẫu để làm quen với các thao tác cơ bản.
+
+**Tôi có thể sử dụng Aspose.PDF cho Java trên cả môi trường Windows và Linux không?**  
+Có, nó hỗ trợ đa nền tảng và tương thích với nhiều hệ điều hành khác nhau miễn là Java được hỗ trợ.
+
+**Một số vấn đề thường gặp khi thêm hình ảnh vào PDF bằng Aspose.PDF là gì?**  
+Đảm bảo đường dẫn tệp hình ảnh là chính xác và bạn xử lý các ngoại lệ cho hoạt động I/O tệp đúng cách.
+
+**Có giới hạn số lượng hình ảnh hoặc trang tôi có thể thao tác trong PDF bằng Aspose.PDF không?**  
+Mặc dù bị giới hạn về mặt kỹ thuật bởi tài nguyên hệ thống, Aspose.PDF được thiết kế để xử lý các tài liệu lớn một cách hiệu quả.
+
+**Việc thay đổi độ phân giải hình ảnh ảnh hưởng như thế nào đến chất lượng và kích thước tài liệu?**  
+Độ phân giải thấp hơn làm giảm kích thước tệp nhưng có thể làm giảm chất lượng hình ảnh; cân bằng dựa trên yêu cầu của trường hợp sử dụng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/java/)

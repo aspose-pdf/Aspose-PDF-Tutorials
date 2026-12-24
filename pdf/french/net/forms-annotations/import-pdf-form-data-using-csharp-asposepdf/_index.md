@@ -129,16 +129,21 @@ Pour explorer davantage les possibilités, envisagez d'expérimenter différents
 - Explorez la documentation complète d'Aspose.PDF pour des fonctionnalités supplémentaires.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier FDF ?**
-   - Un fichier FDF (Form Data Format) stocke les données des champs de formulaire pouvant être importées dans un document PDF. Il est souvent utilisé pour échanger des informations de formulaire entre applications.
-2. **Puis-je importer des données directement à partir de fichiers Excel ou CSV ?**
-   - Pas directement, mais vous pouvez convertir ces formats en FDF à l'aide de scripts ou de logiciels intermédiaires avant de les importer dans votre PDF.
-3. **Aspose.PDF est-il compatible avec .NET Core et .NET 5+ ?**
-   - Oui, Aspose.PDF prend en charge .NET Core, ainsi que les dernières versions comme .NET 5 et au-delà.
-4. **Quelle est la configuration système requise pour utiliser Aspose.PDF ?**
-   - Assurez-vous que votre environnement est conforme aux spécifications .NET Framework ou .NET Core/5+/6+.
-5. **Comment puis-je résoudre les erreurs d'importation avec Aspose.PDF ?**
-   - Vérifiez les chemins d'accès aux fichiers, assurez-vous que la configuration de la licence est correcte et validez la compatibilité du format de données entre les champs du formulaire PDF et le contenu FDF.
+
+**Qu'est-ce qu'un fichier FDF ?**  
+Un fichier FDF (Form Data Format) stocke les données des champs de formulaire pouvant être importées dans un document PDF. Il est souvent utilisé pour échanger des informations de formulaire entre applications.
+
+**Puis-je importer des données directement à partir de fichiers Excel ou CSV ?**  
+Pas directement, mais vous pouvez convertir ces formats en FDF à l'aide de scripts ou de logiciels intermédiaires avant de les importer dans votre PDF.
+
+**Aspose.PDF est-il compatible avec .NET Core et .NET 5+ ?**  
+Oui, Aspose.PDF prend en charge .NET Core, ainsi que les dernières versions comme .NET 5 et au-delà.
+
+**Quelle est la configuration système requise pour utiliser Aspose.PDF ?**  
+Assurez-vous que votre environnement est conforme aux spécifications .NET Framework ou .NET Core/5+/6+.
+
+**Comment puis-je résoudre les erreurs d'importation avec Aspose.PDF ?**  
+Vérifiez les chemins d'accès aux fichiers, assurez-vous que la configuration de la licence est correcte et validez la compatibilité du format de données entre les champs du formulaire PDF et le contenu FDF.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

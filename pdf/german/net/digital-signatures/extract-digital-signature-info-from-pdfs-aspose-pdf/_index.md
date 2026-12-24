@@ -204,20 +204,20 @@ Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Lösung in Ih
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.PDF für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zur Bearbeitung von PDF-Dokumenten, einschließlich der Extraktion und Überprüfung digitaler Signaturen.
-   
-2. **Kann ich Aspose.PDF verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
+**Wofür wird Aspose.PDF für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zur Bearbeitung von PDF-Dokumenten, einschließlich der Extraktion und Überprüfung digitaler Signaturen.
 
-3. **Wie gehe ich mit Fehlern beim Extrahieren von Zertifikaten um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, insbesondere bei Dateizugriffsproblemen.
+**Kann ich Aspose.PDF verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
 
-4. **Ist es möglich, mehrere Signaturen auf einmal zu extrahieren?**
-   - Absolut! Iterieren Sie über die Liste der Signaturnamen, die abgerufen wurden von `GetSignNames()`.
+**Wie gehe ich mit Fehlern beim Extrahieren von Zertifikaten um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, insbesondere bei Dateizugriffsproblemen.
 
-5. **Welche Arten digitaler Signaturen können verarbeitet werden?**
-   - Aspose.PDF verarbeitet verschiedene Typen, einschließlich PKCS#1 und PKCS#7.
+**Ist es möglich, mehrere Signaturen auf einmal zu extrahieren?**  
+Absolut! Iterieren Sie über die Liste der Signaturnamen, die abgerufen wurden von `GetSignNames()`.
+
+**Welche Arten digitaler Signaturen können verarbeitet werden?**  
+Aspose.PDF verarbeitet verschiedene Typen, einschließlich PKCS#1 und PKCS#7.
 
 ## Ressourcen
 

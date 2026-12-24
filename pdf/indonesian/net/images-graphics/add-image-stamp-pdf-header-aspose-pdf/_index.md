@@ -151,16 +151,21 @@ Untuk PDF berukuran besar, optimalkan kinerja dengan:
 Anda telah mempelajari cara menambahkan stempel gambar khusus ke tajuk PDF Anda menggunakan Aspose.PDF untuk .NET. Dari menyiapkan pustaka hingga menerapkan dan mengelola jalur file, Anda siap untuk mulai menyempurnakan PDF Anda dengan sentuhan profesional. Pertimbangkan untuk menjelajahi lebih banyak fitur seperti menggabungkan atau mengenkripsi PDF berikutnya.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka untuk memanipulasi dokumen PDF dalam aplikasi .NET.
-2. **Bagaimana cara menambahkan stempel gambar ke halaman tertentu dan bukan ke semua halaman?**
-   - Akses yang diinginkan `Page` objek dari `pdfDocument.Pages` dan terapkan `AddStamp`.
-3. **Dapatkah saya menggunakan Aspose.PDF untuk tujuan komersial?**
-   - Ya, dengan lisensi yang dibeli atau lisensi sementara.
-4. **Format gambar apa yang didukung oleh ImageStamp?**
-   - Format seperti JPEG, PNG, BMP, dll. didukung.
-5. **Bagaimana cara mengatasi kesalahan jalur file saat menyimpan dokumen?**
-   - Pastikan direktori keluaran ada dan jalur disiapkan dengan benar.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka untuk memanipulasi dokumen PDF dalam aplikasi .NET.
+
+**Bagaimana cara menambahkan stempel gambar ke halaman tertentu dan bukan ke semua halaman?**  
+Akses yang diinginkan `Page` objek dari `pdfDocument.Pages` dan terapkan `AddStamp`.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk tujuan komersial?**  
+Ya, dengan lisensi yang dibeli atau lisensi sementara.
+
+**Format gambar apa yang didukung oleh ImageStamp?**  
+Format seperti JPEG, PNG, BMP, dll. didukung.
+
+**Bagaimana cara mengatasi kesalahan jalur file saat menyimpan dokumen?**  
+Pastikan direktori keluaran ada dan jalur disiapkan dengan benar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

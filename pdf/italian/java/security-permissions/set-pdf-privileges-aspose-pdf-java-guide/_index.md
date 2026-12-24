@@ -129,16 +129,21 @@ Seguendo questa guida, hai imparato come impostare i privilegi per i documenti P
 **Prossimi passi:** Sperimenta diverse impostazioni dei privilegi e integra queste pratiche nei tuoi progetti per garantire una condivisione sicura dei documenti.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.PDF per Java?**
-   - Utilizzare Maven o Gradle come mostrato sopra, oppure scaricare direttamente da [Sito web di Aspose](https://releases.aspose.com/pdf/java/).
-2. **Quali algoritmi di crittografia sono supportati da Aspose.PDF?**
-   - Aspose.PDF supporta AESx128 e altri algoritmi robusti per la sicurezza dei documenti.
-3. **Posso impostare privilegi su un nuovo documento PDF?**
-   - Sì, puoi definire i privilegi prima di salvare qualsiasi contenuto nel PDF.
-4. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Ottimizzare l'utilizzo della memoria eliminando `Document` oggetti in modo rapido e, se necessario, regolando la dimensione dell'heap di Java.
-5. **Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.PDF?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/java/) per guide complete e riferimenti API.
+
+**Come faccio a installare Aspose.PDF per Java?**  
+Utilizzare Maven o Gradle come mostrato sopra, oppure scaricare direttamente da [Sito web di Aspose](https://releases.aspose.com/pdf/java/).
+
+**Quali algoritmi di crittografia sono supportati da Aspose.PDF?**  
+Aspose.PDF supporta AESx128 e altri algoritmi robusti per la sicurezza dei documenti.
+
+**Posso impostare privilegi su un nuovo documento PDF?**  
+Sì, puoi definire i privilegi prima di salvare qualsiasi contenuto nel PDF.
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Ottimizzare l'utilizzo della memoria eliminando `Document` oggetti in modo rapido e, se necessario, regolando la dimensione dell'heap di Java.
+
+**Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.PDF?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/java/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose PDF per Java](https://reference.aspose.com/pdf/java/)

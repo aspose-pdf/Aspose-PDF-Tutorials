@@ -157,16 +157,20 @@ Khám phá các tính năng bổ sung của thư viện Aspose.PDF hoặc cân n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý mật khẩu không chính xác trong mã của mình như thế nào?**
-   - Thực hiện xử lý ngoại lệ xung quanh `Document` nhà xây dựng để quản lý `IncorrectPasswordException`.
-2. **Tôi có thể giải mã tệp PDF mà không cần mật khẩu bằng Aspose.PDF không?**
-   - Có, nếu tệp PDF chưa được mã hóa hoặc đã có thể truy cập được.
-3. **Tôi phải làm gì nếu giải mã không thành công do tệp tin bị hỏng?**
-   - Xác minh tính toàn vẹn của tệp PDF và đảm bảo chúng không bị hỏng trước khi thử giải mã lại.
-4. **Có hỗ trợ giải mã nhiều tệp PDF trong cùng một quy trình không?**
-   - Có, bạn có thể lặp qua một tập hợp các tệp PDF và áp dụng cùng một logic giải mã theo trình tự.
-5. **Làm thế nào để xử lý hiệu quả khối lượng tài liệu lớn?**
-   - Hãy xem xét các kỹ thuật xử lý song song và tối ưu hóa cài đặt môi trường Java để cải thiện hiệu suất.
+**Tôi phải xử lý mật khẩu không chính xác trong mã của mình như thế nào?**  
+Thực hiện xử lý ngoại lệ xung quanh `Document` nhà xây dựng để quản lý `IncorrectPasswordException`.
+
+**Tôi có thể giải mã tệp PDF mà không cần mật khẩu bằng Aspose.PDF không?**  
+Có, nếu tệp PDF chưa được mã hóa hoặc đã có thể truy cập được.
+
+**Tôi phải làm gì nếu giải mã không thành công do tệp tin bị hỏng?**  
+Xác minh tính toàn vẹn của tệp PDF và đảm bảo chúng không bị hỏng trước khi thử giải mã lại.
+
+**Có hỗ trợ giải mã nhiều tệp PDF trong cùng một quy trình không?**  
+Có, bạn có thể lặp qua một tập hợp các tệp PDF và áp dụng cùng một logic giải mã theo trình tự.
+
+**Làm thế nào để xử lý hiệu quả khối lượng tài liệu lớn?**  
+Hãy xem xét các kỹ thuật xử lý song song và tối ưu hóa cài đặt môi trường Java để cải thiện hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/java/)

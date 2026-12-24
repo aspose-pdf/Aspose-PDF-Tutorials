@@ -158,20 +158,20 @@ Explorez des fonctionnalités plus avancées d'Aspose.PDF, comme l'ajout d'image
 
 ## Section FAQ
 
-1. **Comment puis-je m’assurer que mes PDF sont entièrement accessibles ?**
-   - Utilisez le balisage de manière intensive et définissez la langue et les titres pour une meilleure accessibilité.
+**Comment puis-je m’assurer que mes PDF sont entièrement accessibles ?**  
+Utilisez le balisage de manière intensive et définissez la langue et les titres pour une meilleure accessibilité.
 
-2. **Puis-je utiliser Aspose.PDF dans une application commerciale ?**
-   - Oui, après l'achat d'une licence ou l'obtention d'une licence temporaire pour évaluation.
+**Puis-je utiliser Aspose.PDF dans une application commerciale ?**  
+Oui, après l'achat d'une licence ou l'obtention d'une licence temporaire pour évaluation.
 
-3. **Que faire si mon document ne s'ouvre pas correctement ?**
-   - Vérifiez le chemin du fichier et assurez-vous que votre environnement est correctement configuré.
+**Que faire si mon document ne s'ouvre pas correctement ?**  
+Vérifiez le chemin du fichier et assurez-vous que votre environnement est correctement configuré.
 
-4. **Comment puis-je ajouter des images à mes PDF ?**
-   - Utiliser `Page` objets d'Aspose.PDF pour insérer des images.
+**Comment puis-je ajouter des images à mes PDF ?**  
+Utiliser `Page` objets d'Aspose.PDF pour insérer des images.
 
-5. **Existe-t-il une communauté ou un support pour Aspose.PDF ?**
-   - Oui, visitez [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour assistance et discussions.
+**Existe-t-il une communauté ou un support pour Aspose.PDF ?**  
+Oui, visitez [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour assistance et discussions.
 
 ## Ressources
 

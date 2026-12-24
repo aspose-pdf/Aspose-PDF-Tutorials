@@ -128,16 +128,21 @@ Ez az oktatóanyag felvértezi Önt a PdfFileEditor objektum létrehozásának �
 **Következő lépések**Fedezze fel az Aspose.PDF további funkcióit, például a PDF-ek egyesítését vagy a szöveg kinyerését a dokumentumkezelési képességek javítása érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF?**
-   - Robusztus könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
-2. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon hatékonyan adattömb-feldolgozást és aszinkron metódusokat a memóriahasználat kezeléséhez.
-3. **Az Aspose.PDF kompatibilis a .NET összes verziójával?**
-   - Igen, számos verziót támogat, beleértve a .NET Framework és a .NET Core verziókat is.
-4. **Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**
-   - Természetesen, de győződjön meg arról, hogy rendelkezik a megfelelő engedéllyel a kereskedelmi célú felhasználáshoz.
-5. **Hol találok további forrásokat az Aspose.PDF használatával kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) és fedezd fel a [támogatási fórum](https://forum.aspose.com/c/pdf/10).
+
+**Mi az Aspose.PDF?**  
+Robusztus könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
+
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon hatékonyan adattömb-feldolgozást és aszinkron metódusokat a memóriahasználat kezeléséhez.
+
+**Az Aspose.PDF kompatibilis a .NET összes verziójával?**  
+Igen, számos verziót támogat, beleértve a .NET Framework és a .NET Core verziókat is.
+
+**Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**  
+Természetesen, de győződjön meg arról, hogy rendelkezik a megfelelő engedéllyel a kereskedelmi célú felhasználáshoz.
+
+**Hol találok további forrásokat az Aspose.PDF használatával kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) és fedezd fel a [támogatási fórum](https://forum.aspose.com/c/pdf/10).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF .NET referencia](https://reference.aspose.com/pdf/net/)

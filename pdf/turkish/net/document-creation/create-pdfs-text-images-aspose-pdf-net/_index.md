@@ -179,16 +179,20 @@ Bu teknikleri bugün projelerinizde uygulamaya çalışın ve yarattığı fark�
 
 ## SSS Bölümü
 
-1. **Yüzen bir kutuya birden fazla resim nasıl eklerim?**
-   - Birkaç tane ekleyebilirsiniz `Image` bir paragraf koleksiyonuna ait nesneler `FloatingBox`.
-2. **Metin parçaları içindeki yazı tiplerini özelleştirebilir miyim?**
-   - Evet, şu yöntemleri kullanın: `setFont()` Ve `setFontStyle()` üzerinde `TextState` nesne.
-3. **Aspose.PDF .NET performansı için en iyi uygulamalar nelerdir?**
-   - Kaynakları dikkatli bir şekilde yönetin ve mümkün olduğunda eşzamansız işlemeyi göz önünde bulundurun.
-4. **Aspose.PDF ile toplu olarak PDF oluşturmak mümkün müdür?**
-   - Evet, döngüler veya toplu işlemler kullanarak oluşturma sürecini otomatikleştirebilirsiniz.
-5. **Aspose.PDF ile ilgili yaygın sorunları nasıl giderebilirim?**
-   - Şuna bakın: [Aspose destek forumu](https://forum.aspose.com/c/pdf/10) ve rehberlik amaçlı dokümanlar.
+**Yüzen bir kutuya birden fazla resim nasıl eklerim?**  
+Birkaç tane ekleyebilirsiniz `Image` bir paragraf koleksiyonuna ait nesneler `FloatingBox`.
+
+**Metin parçaları içindeki yazı tiplerini özelleştirebilir miyim?**  
+Evet, şu yöntemleri kullanın: `setFont()` Ve `setFontStyle()` üzerinde `TextState` nesne.
+
+**Aspose.PDF .NET performansı için en iyi uygulamalar nelerdir?**  
+Kaynakları dikkatli bir şekilde yönetin ve mümkün olduğunda eşzamansız işlemeyi göz önünde bulundurun.
+
+**Aspose.PDF ile toplu olarak PDF oluşturmak mümkün müdür?**  
+Evet, döngüler veya toplu işlemler kullanarak oluşturma sürecini otomatikleştirebilirsiniz.
+
+**Aspose.PDF ile ilgili yaygın sorunları nasıl giderebilirim?**  
+Şuna bakın: [Aspose destek forumu](https://forum.aspose.com/c/pdf/10) ve rehberlik amaçlı dokümanlar.
 
 ## Anahtar Kelime Önerileri
 - "PDF'ler .NET Oluştur"

@@ -131,16 +131,21 @@ Ebben az oktatóanyagban megtanultad, hogyan kérhetsz le és állíthatsz be eg
 Fedezze fel a további lehetőségeket ezen technikák meglévő projektekbe való integrálásával, vagy kísérletezzen az Aspose.PDF által kínált további funkciókkal.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.PDF-et PDF tartalom szerkesztésére?**
-   - Igen, átfogó eszközöket biztosít a szöveg és más elemek szerkesztéséhez egy PDF dokumentumban.
-2. **Van támogatás a PDF-ek kötegelt feldolgozásához?**
-   - Abszolút! Hatékonyan automatizálhatja az egyéni tulajdonságok kezelését több dokumentumban.
-3. **Hogyan kezeli az Aspose.PDF a titkosított PDF fájlokat?**
-   - Támogatja a titkosított fájlokon végzett műveleteket, feltéve, hogy rendelkezik a szükséges engedélyekkel vagy jelszavakkal.
-4. **Milyen gyakori problémák merülhetnek fel a metaadatok beállításával kapcsolatban?**
-   - Az adatvesztés elkerülése érdekében ügyeljen arra, hogy a tulajdonságkulcsai ne ütközzenek a meglévő attribútumokkal.
-5. **Használhatom az Aspose.PDF fájlt felhőalapú környezetben?**
-   - Igen, kompatibilis a különféle felhőplatformokkal, így sokoldalúan megfelel a modern fejlesztési igényeknek.
+
+**Használhatom az Aspose.PDF-et PDF tartalom szerkesztésére?**  
+Igen, átfogó eszközöket biztosít a szöveg és más elemek szerkesztéséhez egy PDF dokumentumban.
+
+**Van támogatás a PDF-ek kötegelt feldolgozásához?**  
+Abszolút! Hatékonyan automatizálhatja az egyéni tulajdonságok kezelését több dokumentumban.
+
+**Hogyan kezeli az Aspose.PDF a titkosított PDF fájlokat?**  
+Támogatja a titkosított fájlokon végzett műveleteket, feltéve, hogy rendelkezik a szükséges engedélyekkel vagy jelszavakkal.
+
+**Milyen gyakori problémák merülhetnek fel a metaadatok beállításával kapcsolatban?**  
+Az adatvesztés elkerülése érdekében ügyeljen arra, hogy a tulajdonságkulcsai ne ütközzenek a meglévő attribútumokkal.
+
+**Használhatom az Aspose.PDF fájlt felhőalapú környezetben?**  
+Igen, kompatibilis a különféle felhőplatformokkal, így sokoldalúan megfelel a modern fejlesztési igényeknek.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

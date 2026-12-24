@@ -151,16 +151,21 @@ Untuk memastikan kinerja optimal saat bekerja dengan Aspose.PDF:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola font secara efektif dalam PDF Anda menggunakan Aspose.PDF for .NET. Anda kini siap untuk memastikan presentasi yang konsisten dan ukuran file yang dioptimalkan di seluruh platform. Untuk eksplorasi lebih lanjut, pertimbangkan untuk menyelami [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Bagian FAQ
-1. **Apa itu subsetting font?**
-   Subset font melibatkan penyematan hanya bagian font yang diperlukan dalam dokumen Anda untuk mengurangi ukuran.
-2. **Bisakah saya membuat subset font dalam PDF yang tidak tertanam?**
-   Ya, menggunakan `SubsetAllFonts` strategi akan menyertakan font yang tidak tertanam sebagai subset.
-3. **Bagaimana Aspose.PDF menangani berbagai jenis font?**
-   Mendukung font TrueType, OpenType, dan Type1 antara lain.
-4. **Apa yang harus saya lakukan jika font tidak tertanam dengan benar?**
-   Periksa ketersediaan font dan pastikan Anda memiliki izin yang tepat.
-5. **Apakah ada dukungan untuk direktori font khusus?**
-   Ya, Aspose.PDF dapat mengakses direktori font kustom yang ditentukan selama penyiapan.
+
+**Apa itu subsetting font?**  
+Subset font melibatkan penyematan hanya bagian font yang diperlukan dalam dokumen Anda untuk mengurangi ukuran.
+
+**Bisakah saya membuat subset font dalam PDF yang tidak tertanam?**  
+Ya, menggunakan `SubsetAllFonts` strategi akan menyertakan font yang tidak tertanam sebagai subset.
+
+**Bagaimana Aspose.PDF menangani berbagai jenis font?**  
+Mendukung font TrueType, OpenType, dan Type1 antara lain.
+
+**Apa yang harus saya lakukan jika font tidak tertanam dengan benar?**  
+Periksa ketersediaan font dan pastikan Anda memiliki izin yang tepat.
+
+**Apakah ada dukungan untuk direktori font khusus?**  
+Ya, Aspose.PDF dapat mengakses direktori font kustom yang ditentukan selama penyiapan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

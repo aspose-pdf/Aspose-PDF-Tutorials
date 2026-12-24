@@ -165,20 +165,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak konwertować dokumenty PDF do f
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka do tworzenia, modyfikowania i konwertowania dokumentów PDF w aplikacjach .NET.
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka do tworzenia, modyfikowania i konwertowania dokumentów PDF w aplikacjach .NET.
 
-2. **Czy mogę konwertować wiele plików PDF jednocześnie?**
-   - Tak, poprzez zarządzanie zadaniami asynchronicznymi lub przetwarzanie plików w partiach.
+**Czy mogę konwertować wiele plików PDF jednocześnie?**  
+Tak, poprzez zarządzanie zadaniami asynchronicznymi lub przetwarzanie plików w partiach.
 
-3. **Jak radzić sobie z błędami podczas konwersji?**
-   - Zaimplementuj w kodzie bloki try-catch, aby skutecznie zarządzać wyjątkami.
+**Jak radzić sobie z błędami podczas konwersji?**  
+Zaimplementuj w kodzie bloki try-catch, aby skutecznie zarządzać wyjątkami.
 
-4. **Czy do korzystania z Aspose.PDF wymagana jest licencja?**
-   - W celu korzystania z rozszerzonych funkcji wykraczających poza wersję próbną wymagana jest licencja tymczasowa lub pełna.
+**Czy do korzystania z Aspose.PDF wymagana jest licencja?**  
+W celu korzystania z rozszerzonych funkcji wykraczających poza wersję próbną wymagana jest licencja tymczasowa lub pełna.
 
-5. **Jakie formaty plików można przekonwertować na HTML za pomocą Aspose.PDF?**
-   - Głównie PDF, ale po dodatkowej konfiguracji obsługuje także inne typy dokumentów.
+**Jakie formaty plików można przekonwertować na HTML za pomocą Aspose.PDF?**  
+Głównie PDF, ale po dodatkowej konfiguracji obsługuje także inne typy dokumentów.
 
 ## Zasoby
 

@@ -123,20 +123,20 @@ Próximos passos? Experimente diferentes configurações e integre esse recurso 
 
 ## Seção de perguntas frequentes
 
-1. **Como posso verificar se minha licença está ativa após carregá-la de um arquivo?** 
-   Verifique os logs do aplicativo para mensagens de confirmação ou use instruções de depuração no seu código para validar se a licença foi definida com sucesso.
+**Como posso verificar se minha licença está ativa após carregá-la de um arquivo?**  
+Verifique os logs do aplicativo para mensagens de confirmação ou use instruções de depuração no seu código para validar se a licença foi definida com sucesso.
 
-2. **Posso carregar várias licenças dinamicamente com base na entrada do usuário?**
-   Sim, ajuste o `LICENSE_PATH` variável em tempo de execução para alternar entre diferentes licenças conforme necessário.
+**Posso carregar várias licenças dinamicamente com base na entrada do usuário?**  
+Sim, ajuste o `LICENSE_PATH` variável em tempo de execução para alternar entre diferentes licenças conforme necessário.
 
-3. **O que acontece se meu arquivo de licença estiver corrompido ou inacessível?**
-   O aplicativo retornará ao modo de teste com funcionalidade limitada até que o problema seja resolvido.
+**O que acontece se meu arquivo de licença estiver corrompido ou inacessível?**  
+O aplicativo retornará ao modo de teste com funcionalidade limitada até que o problema seja resolvido.
 
-4. **É possível automatizar atualizações de licenças em vários servidores?**
-   Sim, ferramentas de implantação de script podem ajudar a distribuir arquivos de licença atualizados de forma eficiente em sua infraestrutura.
+**É possível automatizar atualizações de licenças em vários servidores?**  
+Sim, ferramentas de implantação de script podem ajudar a distribuir arquivos de licença atualizados de forma eficiente em sua infraestrutura.
 
-5. **Como obtenho uma licença temporária para fins de avaliação?**
-   Visite o site da Aspose e solicite uma licença temporária diretamente na página de licenciamento.
+**Como obtenho uma licença temporária para fins de avaliação?**  
+Visite o site da Aspose e solicite uma licença temporária diretamente na página de licenciamento.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

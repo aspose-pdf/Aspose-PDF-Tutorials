@@ -144,20 +144,20 @@ To continue exploring what Aspose.PDF has to offer, consider diving deeper into 
 
 ## FAQ Section
 
-1. **What is Aspose.PDF?**
-   - A powerful library for managing PDF documents programmatically in .NET environments.
-   
-2. **How do I install Aspose.PDF?**
-   - Use the package manager or NuGet UI as detailed above to add it to your project.
+**What is Aspose.PDF?**  
+A powerful library for managing PDF documents programmatically in .NET environments.
 
-3. **Can I use rounded corners with other table styles?**
-   - Yes, you can combine rounded corners with various border styles and colors for more customized designs.
+**How do I install Aspose.PDF?**  
+Use the package manager or NuGet UI as detailed above to add it to your project.
 
-4. **What are some performance best practices when using Aspose.PDF?**
-   - Dispose of objects promptly and leverage built-in functions to handle complex operations efficiently.
+**Can I use rounded corners with other table styles?**  
+Yes, you can combine rounded corners with various border styles and colors for more customized designs.
 
-5. **Is a license necessary for all uses of Aspose.PDF?**
-   - A free trial is sufficient for initial exploration, but a paid license is required for production use.
+**What are some performance best practices when using Aspose.PDF?**  
+Dispose of objects promptly and leverage built-in functions to handle complex operations efficiently.
+
+**Is a license necessary for all uses of Aspose.PDF?**  
+A free trial is sufficient for initial exploration, but a paid license is required for production use.
 
 ## Resources
 

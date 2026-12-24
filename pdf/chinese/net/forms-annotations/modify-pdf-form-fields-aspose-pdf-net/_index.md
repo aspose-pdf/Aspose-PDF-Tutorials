@@ -132,16 +132,22 @@ document.Save("YOUR_OUTPUT_DIRECTORY/UpdatedFillFormField.pdf");
 
 **后续步骤**：尝试将此解决方案集成到更大的应用程序中，或探索其他功能，如合并 PDF 或添加安全性。
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for .NET？**
-   - 用于在 .NET 环境中以编程方式管理 PDF 文件的综合库。
-2. **我可以在 Linux 或 macOS 上使用 Aspose.PDF 吗？**
-   - 是的，通过 .NET Core 兼容性，允许跨平台开发。
-3. **修改表单字段时如何处理错误？**
-   - 实现 try-catch 块以优雅地管理异常并记录错误以供调试。
-4. **我可以修改的表单字段数量有限制吗？**
-   - 不存在硬性限制；性能可能因系统资源而异。
-5. **Aspose.PDF 可以处理加密的 PDF 吗？**
-   - 是的，只要您有权访问解密密钥或密码。
+
+**什么是 Aspose.PDF for .NET？**  
+用于在 .NET 环境中以编程方式管理 PDF 文件的综合库。
+
+**我可以在 Linux 或 macOS 上使用 Aspose.PDF 吗？**  
+是的，通过 .NET Core 兼容性，允许跨平台开发。
+
+**修改表单字段时如何处理错误？**  
+实现 try-catch 块以优雅地管理异常并记录错误以供调试。
+
+**我可以修改的表单字段数量有限制吗？**  
+不存在硬性限制；性能可能因系统资源而异。
+
+**Aspose.PDF 可以处理加密的 PDF 吗？**  
+是的，只要您有权访问解密密钥或密码。
+
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)
 - [下载 Aspose.PDF for .NET](https://releases.aspose.com/pdf/net/)

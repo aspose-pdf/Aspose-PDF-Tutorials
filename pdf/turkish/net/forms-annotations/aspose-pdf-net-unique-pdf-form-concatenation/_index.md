@@ -138,20 +138,20 @@ Bir sonraki adım olarak, Aspose.PDF for .NET'in daha gelişmiş özelliklerini 
 
 ## SSS Bölümü
 
-1. **PDF formlarında yinelenen alan adlarını nasıl hallederim?**
-   - Kullanmak `PdfFileEditor` ile `KeepFieldsUnique = true`.
+**PDF formlarında yinelenen alan adlarını nasıl hallederim?**  
+Kullanmak `PdfFileEditor` ile `KeepFieldsUnique = true`.
 
-2. **Aspose.PDF for .NET aynı anda ikiden fazla PDF dosyasını birleştirebilir mi?**
-   - Evet, bir dizi dosya yolunu ileterek `Concatenate` yöntem.
+**Aspose.PDF for .NET aynı anda ikiden fazla PDF dosyasını birleştirebilir mi?**  
+Evet, bir dizi dosya yolunu ileterek `Concatenate` yöntem.
 
-3. **Büyük PDF'leri işlerken bellek sorunuyla karşılaşırsam ne olur?**
-   - Kaynak kullanımını optimize edin ve görevleri daha küçük gruplara ayırmayı düşünün.
+**Büyük PDF'leri işlerken bellek sorunuyla karşılaşırsam ne olur?**  
+Kaynak kullanımını optimize edin ve görevleri daha küçük gruplara ayırmayı düşünün.
 
-4. **Aspose.PDF kullanırken alan adlarında Latin olmayan karakterler için destek var mı?**
-   - Evet, Aspose.PDF Unicode karakterlerini destekler.
+**Aspose.PDF kullanırken alan adlarında Latin olmayan karakterler için destek var mı?**  
+Evet, Aspose.PDF Unicode karakterlerini destekler.
 
-5. **CI/CD veri hattında PDF form birleştirmeyi nasıl otomatikleştirebilirim?**
-   - Süreci kolaylaştırmak için Aspose.PDF for .NET'i derleme komut dosyalarınıza entegre edin.
+**CI/CD veri hattında PDF form birleştirmeyi nasıl otomatikleştirebilirim?**  
+Süreci kolaylaştırmak için Aspose.PDF for .NET'i derleme komut dosyalarınıza entegre edin.
 
 ## Kaynaklar
 

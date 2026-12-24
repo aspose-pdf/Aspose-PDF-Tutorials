@@ -130,20 +130,21 @@ Seguendo questo tutorial, hai imparato a sfruttare la potenza di Aspose.PDF per 
 Prova a implementare la soluzione nel tuo prossimo progetto per vedere in prima persona quanto può essere potente Aspose.PDF!
 
 ## Sezione FAQ
-1. **Qual è lo scopo principale del recupero delle informazioni sugli allegati da un PDF?**
-   - Viene utilizzato per la gestione dei documenti, l'audit dei dati e la verifica dei contenuti.
 
-2. **Posso recuperare più allegati contemporaneamente utilizzando Aspose.PDF?**
-   - Sì, puoi scorrere `document.EmbeddedFiles` per accedere a tutti i file incorporati.
+**Qual è lo scopo principale del recupero delle informazioni sugli allegati da un PDF?**  
+Viene utilizzato per la gestione dei documenti, l'audit dei dati e la verifica dei contenuti.
 
-3. **Ho bisogno di una licenza speciale per utilizzare Aspose.PDF per scopi commerciali?**
-   - Per l'utilizzo in produzione è richiesta una licenza commerciale; sono disponibili licenze di prova per i test.
+**Posso recuperare più allegati contemporaneamente utilizzando Aspose.PDF?**  
+Sì, puoi scorrere `document.EmbeddedFiles` per accedere a tutti i file incorporati.
 
-4. **Cosa devo fare se le proprietà dell'allegato restituiscono null?**
-   - Assicurati che il PDF contenga effettivamente allegati e controlla la logica di indicizzazione.
+**Ho bisogno di una licenza speciale per utilizzare Aspose.PDF per scopi commerciali?**  
+Per l'utilizzo in produzione è richiesta una licenza commerciale; sono disponibili licenze di prova per i test.
 
-5. **Come posso gestire in modo efficiente file PDF di grandi dimensioni con Aspose.PDF?**
-   - Ottimizza le prestazioni attraverso una gestione efficiente dei dati, strategie di memorizzazione nella cache e un'attenta gestione delle risorse.
+**Cosa devo fare se le proprietà dell'allegato restituiscono null?**  
+Assicurati che il PDF contenga effettivamente allegati e controlla la logica di indicizzazione.
+
+**Come posso gestire in modo efficiente file PDF di grandi dimensioni con Aspose.PDF?**  
+Ottimizza le prestazioni attraverso una gestione efficiente dei dati, strategie di memorizzazione nella cache e un'attenta gestione delle risorse.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

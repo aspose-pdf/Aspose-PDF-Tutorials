@@ -146,20 +146,20 @@ Pronto para implementar? Comece a explorar o poder das assinaturas digitais hoje
 
 ## Seção de perguntas frequentes
 
-1. **O que é um campo de assinatura de PDF?**
-   - Uma seção dentro de um documento PDF onde assinaturas digitais podem ser colocadas para verificação.
+**O que é um campo de assinatura de PDF?**  
+Uma seção dentro de um documento PDF onde assinaturas digitais podem ser colocadas para verificação.
 
-2. **Como instalo o Aspose.PDF no Linux?**
-   - Use a compatibilidade do .NET Core e siga etapas de instalação semelhantes às descritas acima.
+**Como instalo o Aspose.PDF no Linux?**  
+Use a compatibilidade do .NET Core e siga etapas de instalação semelhantes às descritas acima.
 
-3. **Posso extrair outras informações além de certificados de assinaturas?**
-   - Este guia se concentra na extração de certificados, mas explore a documentação da biblioteca para obter recursos adicionais.
+**Posso extrair outras informações além de certificados de assinaturas?**  
+Este guia se concentra na extração de certificados, mas explore a documentação da biblioteca para obter recursos adicionais.
 
-4. **Este recurso está disponível em todas as versões do Aspose.PDF?**
-   - Verifique o [Documentação Aspose](https://reference.aspose.com/pdf/net/) para detalhes específicos da versão.
+**Este recurso está disponível em todas as versões do Aspose.PDF?**  
+Verifique o [Documentação Aspose](https://reference.aspose.com/pdf/net/) para detalhes específicos da versão.
 
-5. **E se eu tiver problemas de desempenho?**
-   - Revise as práticas de gerenciamento de memória e otimize o uso de recursos conforme discutido.
+**E se eu tiver problemas de desempenho?**  
+Revise as práticas de gerenciamento de memória e otimize o uso de recursos conforme discutido.
 
 ## Recursos
 

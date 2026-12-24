@@ -196,20 +196,20 @@ Siguiendo este tutorial ahora sabes cómo **crear pdf interactivos** usando Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para Java?**  
-   - Aspose.PDF para Java es una biblioteca integral que permite crear, modificar e interactuar con documentos PDF mediante código Java.
+**¿Qué es Aspose.PDF para Java?**  
+Aspose.PDF para Java es una biblioteca integral que permite crear, modificar e interactuar con documentos PDF mediante código Java.
 
-2. **¿Puedo usar Aspose.PDF sin comprar una licencia?**  
-   - Sí, una prueba gratuita funciona en modo de evaluación pero agrega una marca de agua y limita algunas funciones.
+**¿Puedo usar Aspose.PDF sin comprar una licencia?**  
+Sí, una prueba gratuita funciona en modo de evaluación pero agrega una marca de agua y limita algunas funciones.
 
-3. **¿Cómo añado múltiples acciones JavaScript a una sola página PDF?**  
-   - Crea objetos `Rectangle` separados para cada área y llama a `createJavaScriptLink` para cada rectángulo.
+**¿Cómo añado múltiples acciones JavaScript a una sola página PDF?**  
+Crea objetos `Rectangle` separados para cada área y llama a `createJavaScriptLink` para cada rectángulo.
 
-4. **¿Cuáles son los problemas comunes al usar Aspose.PDF?**  
-   - Los PDFs grandes pueden consumir mucha memoria; usa `optimizeResources()` y mantén el JavaScript corto para evitar inflar el tamaño del archivo.
+**¿Cuáles son los problemas comunes al usar Aspose.PDF?**  
+Los PDFs grandes pueden consumir mucha memoria; usa `optimizeResources()` y mantén el JavaScript corto para evitar inflar el tamaño del archivo.
 
-5. **¿Dónde puedo encontrar ejemplos más avanzados de Aspose.PDF?**  
-   - La documentación oficial y los ejemplos de código proporcionan información más profunda sobre manejo de formularios, firmas digitales y conversión a PDF/A.
+**¿Dónde puedo encontrar ejemplos más avanzados de Aspose.PDF?**  
+La documentación oficial y los ejemplos de código proporcionan información más profunda sobre manejo de formularios, firmas digitales y conversión a PDF/A.
 
 ## Recursos
 

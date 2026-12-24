@@ -121,16 +121,21 @@ Opanowałeś już sztukę dzielenia plików PDF za pomocą Aspose.PDF w .NET! Dz
 Gotowy, aby przenieść swoje umiejętności zarządzania dokumentami na wyższy poziom? Wdróż to rozwiązanie już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę dzielić pliki PDF bez pełnej licencji?**
-   - Tak, korzystam z bezpłatnej wersji próbnej, choć istnieją pewne ograniczenia.
-2. **Jak radzić sobie z błędami podczas operacji strumieniowego przesyłania plików?**
-   - Użyj bloków try-catch do eleganckiego zarządzania wyjątkami.
-3. **Co się stanie, jeśli moja aplikacja ulegnie awarii podczas obsługi dużych plików?**
-   - Zoptymalizuj wykorzystanie pamięci poprzez przetwarzanie w blokach lub zwiększenie rozmiarów bufora.
-4. **Czy można podzielić plik PDF na strony, które nie występują kolejno po sobie?**
-   - Tak, stosując metody takie jak `Extract` ze szczegółowymi numerami stron.
-5. **Jak zintegrować Aspose.PDF z innymi systemami?**
-   - Wykorzystaj kompatybilność interfejsu API do łączenia się z bazami danych i usługami sieciowymi.
+
+**Czy mogę dzielić pliki PDF bez pełnej licencji?**  
+Tak, korzystam z bezpłatnej wersji próbnej, choć istnieją pewne ograniczenia.
+
+**Jak radzić sobie z błędami podczas operacji strumieniowego przesyłania plików?**  
+Użyj bloków try-catch do eleganckiego zarządzania wyjątkami.
+
+**Co się stanie, jeśli moja aplikacja ulegnie awarii podczas obsługi dużych plików?**  
+Zoptymalizuj wykorzystanie pamięci poprzez przetwarzanie w blokach lub zwiększenie rozmiarów bufora.
+
+**Czy można podzielić plik PDF na strony, które nie występują kolejno po sobie?**  
+Tak, stosując metody takie jak `Extract` ze szczegółowymi numerami stron.
+
+**Jak zintegrować Aspose.PDF z innymi systemami?**  
+Wykorzystaj kompatybilność interfejsu API do łączenia się z bazami danych i usługami sieciowymi.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

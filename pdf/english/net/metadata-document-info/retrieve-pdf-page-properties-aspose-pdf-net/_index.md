@@ -184,16 +184,20 @@ Ready to implement what you've learned? Dive deeper by exploring the [Aspose Doc
 
 ## FAQ Section
 
-1. **Can Aspose.PDF handle encrypted PDFs?**
-   - Yes, but additional steps are required to decrypt them first.
-2. **What is the difference between art box and crop box sizes?**
-   - The art box defines the boundaries of all page content including margins, while the crop box specifies the region to be displayed or printed.
-3. **How do I handle large PDF files without performance issues?**
-   - Use memory-efficient operations and process pages in batches if necessary.
-4. **Is Aspose.PDF compatible with .NET Core?**
-   - Yes, it is fully supported on .NET Core environments.
-5. **Where can I find more examples of using Aspose.PDF for .NET?**
-   - Visit the [Aspose GitHub Repository](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) for sample projects and code snippets.
+**Can Aspose.PDF handle encrypted PDFs?**  
+Yes, but additional steps are required to decrypt them first.
+
+**What is the difference between art box and crop box sizes?**  
+The art box defines the boundaries of all page content including margins, while the crop box specifies the region to be displayed or printed.
+
+**How do I handle large PDF files without performance issues?**  
+Use memory-efficient operations and process pages in batches if necessary.
+
+**Is Aspose.PDF compatible with .NET Core?**  
+Yes, it is fully supported on .NET Core environments.
+
+**Where can I find more examples of using Aspose.PDF for .NET?**  
+Visit the [Aspose GitHub Repository](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) for sample projects and code snippets.
 
 ## Resources
 

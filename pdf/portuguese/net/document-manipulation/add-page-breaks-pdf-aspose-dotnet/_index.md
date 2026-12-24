@@ -173,16 +173,21 @@ Agora você aprendeu a adicionar quebras de página em PDFs usando o Aspose.PDF 
 Para uma exploração mais aprofundada, considere se aprofundar em toda a gama de recursos oferecidos pelo Aspose.PDF, como extração de texto, preenchimento de formulários e conversão de documentos.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.PDF para .NET?**
-   - Você pode instalá-lo por meio do Gerenciador de Pacotes NuGet ou usando os comandos CLI fornecidos acima.
-2. **Posso adicionar várias quebras de página de uma só vez?**
-   - Sim, você pode especificar uma matriz de `PdfFileEditor.PageBreak` objetos para inserir várias quebras de página de uma só vez.
-3. **se a posição especificada para uma quebra de página for inválida?**
-   - Se a posição exceder o comprimento do documento, o Aspose.PDF lidará com isso normalmente, sem gerar erros; no entanto, é uma prática recomendada validar posições programaticamente.
-4. **É necessária alguma licença para usar o Aspose.PDF .NET?**
-   - Embora você possa usá-lo com uma avaliação gratuita, certos recursos podem exigir a compra ou a obtenção de uma licença temporária para funcionalidade completa.
-5. **Como lidar com arquivos PDF grandes ao adicionar quebras de página?**
-   - Para documentos grandes, garanta um gerenciamento de memória eficiente utilizando fluxos e processando em partes, se necessário.
+
+**Como instalo o Aspose.PDF para .NET?**  
+Você pode instalá-lo por meio do Gerenciador de Pacotes NuGet ou usando os comandos CLI fornecidos acima.
+
+**Posso adicionar várias quebras de página de uma só vez?**  
+Sim, você pode especificar uma matriz de `PdfFileEditor.PageBreak` objetos para inserir várias quebras de página de uma só vez.
+
+**se a posição especificada para uma quebra de página for inválida?**  
+Se a posição exceder o comprimento do documento, o Aspose.PDF lidará com isso normalmente, sem gerar erros; no entanto, é uma prática recomendada validar posições programaticamente.
+
+**É necessária alguma licença para usar o Aspose.PDF .NET?**  
+Embora você possa usá-lo com uma avaliação gratuita, certos recursos podem exigir a compra ou a obtenção de uma licença temporária para funcionalidade completa.
+
+**Como lidar com arquivos PDF grandes ao adicionar quebras de página?**  
+Para documentos grandes, garanta um gerenciamento de memória eficiente utilizando fluxos e processando em partes, se necessário.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

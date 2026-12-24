@@ -146,20 +146,21 @@ By now, you should be able to create multi-layer PDFs with ease using Aspose.PDF
 Ready to dive deeper? Start experimenting today!
 
 ## FAQ Section (H2)
-1. **How can I change the font style in my PDF?**
-   - Use `TextState.FontStyle` within a `TextFragment`.
 
-2. **What if my images are not displaying correctly?**
-   - Ensure image paths are correct and accessible.
+**How can I change the font style in my PDF?**  
+Use `TextState.FontStyle` within a `TextFragment`.
 
-3. **Can Aspose.PDF be used for batch processing of documents?**
-   - Yes, it supports handling multiple files efficiently.
+**What if my images are not displaying correctly?**  
+Ensure image paths are correct and accessible.
 
-4. **How do I handle licensing issues with Aspose.PDF?**
-   - Refer to the [Aspose Purchase](https://purchase.aspose.com/buy) page for license details.
+**Can Aspose.PDF be used for batch processing of documents?**  
+Yes, it supports handling multiple files efficiently.
 
-5. **What are some common troubleshooting steps if my PDF isn't saving?**
-   - Check file paths, permissions, and ensure proper initialization of the Document object.
+**How do I handle licensing issues with Aspose.PDF?**  
+Refer to the [Aspose Purchase](https://purchase.aspose.com/buy) page for license details.
+
+**What are some common troubleshooting steps if my PDF isn't saving?**  
+Check file paths, permissions, and ensure proper initialization of the Document object.
 
 ## Resources
 - **Documentation**: Comprehensive guides at [Aspose Documentation](https://reference.aspose.com/pdf/net/)

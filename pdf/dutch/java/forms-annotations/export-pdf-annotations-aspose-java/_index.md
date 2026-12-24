@@ -146,16 +146,20 @@ In deze tutorial wordt behandeld hoe u PDF-annotaties kunt exporteren met behulp
 
 ## FAQ-sectie
 
-1. **Welke bestandsformaten ondersteunt Aspose.PDF voor het exporteren van annotaties?**
-   - Het ondersteunt onder andere de formaten XFDF en FDF.
-2. **Kan ik aantekeningen van alle pagina's van een PDF-document exporteren?**
-   - Ja, u kunt het paginabereik opgeven of exporteren vanuit het hele document door parameters aan te passen in `exportAnnotationsXfdf`.
-3. **Welke soorten annotaties kunnen worden geëxporteerd met Aspose.PDF?**
-   - Verschillende typen worden ondersteund, zoals Tekst, Markering en meer.
-4. **Hoe ga ik om met grote PDF-bestanden met veel aantekeningen?**
-   - Verwerk in kleinere delen en optimaliseer het gebruik van bronnen om de prestaties te behouden.
-5. **Bestaat er een manier om dit proces voor batchverwerking van meerdere documenten te automatiseren?**
-   - Ja, u kunt het proces scripten met behulp van de bestandsverwerkingsmogelijkheden van Java om door mappen met PDF's te itereren.
+**Welke bestandsformaten ondersteunt Aspose.PDF voor het exporteren van annotaties?**  
+Het ondersteunt onder andere de formaten XFDF en FDF.
+
+**Kan ik aantekeningen van alle pagina's van een PDF-document exporteren?**  
+Ja, u kunt het paginabereik opgeven of exporteren vanuit het hele document door parameters aan te passen in `exportAnnotationsXfdf`.
+
+**Welke soorten annotaties kunnen worden geëxporteerd met Aspose.PDF?**  
+Verschillende typen worden ondersteund, zoals Tekst, Markering en meer.
+
+**Hoe ga ik om met grote PDF-bestanden met veel aantekeningen?**  
+Verwerk in kleinere delen en optimaliseer het gebruik van bronnen om de prestaties te behouden.
+
+**Bestaat er een manier om dit proces voor batchverwerking van meerdere documenten te automatiseren?**  
+Ja, u kunt het proces scripten met behulp van de bestandsverwerkingsmogelijkheden van Java om door mappen met PDF's te itereren.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

@@ -131,16 +131,21 @@ Artık C# dilinde Aspose.PDF for .NET kullanarak PDF'lere açıklamaları içe a
 Başlamaya hazır mısınız? Bu teknikleri projelerinize uygulayın ve farkı görün!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET kullanarak hangi tür açıklamaları içe aktarabilirim?**
-   - Kütüphane içindeki desteğe bağlı olarak FreeText, Line, Highlight vb. gibi çeşitli açıklama türlerini içe aktarabilirsiniz.
-2. **Aspose.PDF for .NET'i ticari bir uygulamada kullanabilir miyim?**
-   - Evet, ancak ticari kullanım için bir lisans satın almanız veya geçici bir lisans edinmeniz gerekecektir.
-3. **Açıklamaları içe aktarırken büyük PDF'leri nasıl işlerim?**
-   - Kaynaklarınızı dikkatli bir şekilde yöneterek kodunuzu optimize edin ve gerekirse parçalar halinde işlemeyi düşünün.
-4. **Aspose.PDF ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, Aspose sorularınızı sorabileceğiniz ve topluluktan yardım alabileceğiniz kapsamlı bir forum sunuyor.
-5. **Aspose.PDF'yi diğer .NET kütüphaneleriyle entegre edebilir miyim?**
-   - Kesinlikle! Aspose.PDF diğer .NET bileşenleriyle iyi çalışır ve daha büyük projelere sorunsuz entegrasyon sağlar.
+
+**Aspose.PDF for .NET kullanarak hangi tür açıklamaları içe aktarabilirim?**  
+Kütüphane içindeki desteğe bağlı olarak FreeText, Line, Highlight vb. gibi çeşitli açıklama türlerini içe aktarabilirsiniz.
+
+**Aspose.PDF for .NET'i ticari bir uygulamada kullanabilir miyim?**  
+Evet, ancak ticari kullanım için bir lisans satın almanız veya geçici bir lisans edinmeniz gerekecektir.
+
+**Açıklamaları içe aktarırken büyük PDF'leri nasıl işlerim?**  
+Kaynaklarınızı dikkatli bir şekilde yöneterek kodunuzu optimize edin ve gerekirse parçalar halinde işlemeyi düşünün.
+
+**Aspose.PDF ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, Aspose sorularınızı sorabileceğiniz ve topluluktan yardım alabileceğiniz kapsamlı bir forum sunuyor.
+
+**Aspose.PDF'yi diğer .NET kütüphaneleriyle entegre edebilir miyim?**  
+Kesinlikle! Aspose.PDF diğer .NET bileşenleriyle iyi çalışır ve daha büyük projelere sorunsuz entegrasyon sağlar.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

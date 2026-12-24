@@ -135,16 +135,21 @@ switch (pageColorType) {
 準備好實施解決方案了嗎？今天就開始吧！
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF for Java？**
-   - 一個強大的函式庫，允許 Java 開發人員以程式設計方式建立、操作和轉換 PDF 文件。
-2. **如何獲得 Aspose.PDF 的免費試用版？**
-   - 訪問 [Aspose 免費試用](https://releases.aspose.com/pdf/java/) 下載試用版。
-3. **我可以使用 Aspose.PDF 進行大型文件處理嗎？**
-   - 是的，但請考慮優化您的程式碼並有效地管理資源。
-4. **使用 Aspose.PDF 時有哪些常見問題？**
-   - 不正確的檔案路徑或版本可能會導致錯誤。請務必先檢查這些。
-5. **如何處理 PDF 頁面中未定義的顏色類型？**
-   - 使用案例 `3` 在 switch 語句中識別並適當管理此類頁面。
+
+**什麼是 Aspose.PDF for Java？**  
+一個強大的函式庫，允許 Java 開發人員以程式設計方式建立、操作和轉換 PDF 文件。
+
+**如何獲得 Aspose.PDF 的免費試用版？**  
+訪問 [Aspose 免費試用](https://releases.aspose.com/pdf/java/) 下載試用版。
+
+**我可以使用 Aspose.PDF 進行大型文件處理嗎？**  
+是的，但請考慮優化您的程式碼並有效地管理資源。
+
+**使用 Aspose.PDF 時有哪些常見問題？**  
+不正確的檔案路徑或版本可能會導致錯誤。請務必先檢查這些。
+
+**如何處理 PDF 頁面中未定義的顏色類型？**  
+使用案例 `3` 在 switch 語句中識別並適當管理此類頁面。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/java/)

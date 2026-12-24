@@ -144,16 +144,21 @@ Explorez davantage en intégrant des fonctionnalités Aspose.PDF supplémentaire
 Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et constatez par vous-même les avantages d'une conversion simplifiée de documents !
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer les fichiers SVG volumineux lors de la conversion ?**
-   - Assurez une bonne gestion de la mémoire en supprimant les objets après utilisation et envisagez de les traiter par morceaux si possible.
-2. **Puis-je personnaliser davantage les marges des pages ?**
-   - Oui, vous pouvez définir des valeurs de marge spécifiques selon vos besoins pour votre sortie PDF.
-3. **Comment résoudre les problèmes de mise à l’échelle avec le contenu SVG ?**
-   - Vérifiez deux fois `AdjustPageSize` paramètres et assurez-vous qu'il n'y a pas de styles conflictuels dans le SVG lui-même.
-4. **Aspose.PDF est-il adapté au traitement par lots de documents ?**
-   - Absolument, il est optimisé pour gérer efficacement plusieurs fichiers.
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF pour .NET ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
+
+**Quelle est la meilleure façon de gérer les fichiers SVG volumineux lors de la conversion ?**  
+Assurez une bonne gestion de la mémoire en supprimant les objets après utilisation et envisagez de les traiter par morceaux si possible.
+
+**Puis-je personnaliser davantage les marges des pages ?**  
+Oui, vous pouvez définir des valeurs de marge spécifiques selon vos besoins pour votre sortie PDF.
+
+**Comment résoudre les problèmes de mise à l’échelle avec le contenu SVG ?**  
+Vérifiez deux fois `AdjustPageSize` paramètres et assurez-vous qu'il n'y a pas de styles conflictuels dans le SVG lui-même.
+
+**Aspose.PDF est-il adapté au traitement par lots de documents ?**  
+Absolument, il est optimisé pour gérer efficacement plusieurs fichiers.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF pour .NET ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation**: [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/)

@@ -179,9 +179,12 @@ Bu eğitimde özetlenen adımları izleyerek, resim URL'lerini özelleştirerek 
 Bu çözümü projelerinize uygulamayı ve Aspose.PDF for .NET'in kapsamlı yeteneklerini keşfetmenizi öneririz!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - Aspose.PDF for .NET, geliştiricilerin Adobe Acrobat'a ihtiyaç duymadan PDF belgelerini programlı bir şekilde oluşturmalarına, düzenlemelerine, dönüştürmelerine, işlemelerine, güvenliğini sağlamalarına, yazdırmalarına ve analiz etmelerine olanak tanıyan bir kütüphanedir.
-2. **PDF'den HTML'e dönüştürme sırasında resimlerin nasıl kaydedileceğini özelleştirebilir miyim?**
-   - Evet, kullanarak `CustomResourceSavingStrategy`Dönüştürülen HTML dosyalarınızdaki görüntüleri kaydetmek ve referanslamak için özel mantık tanımlayabilirsiniz.
-3. **Aspose.PDF for .NET'i diğer diller veya platformlarla kullanmak mümkün müdür?**
-   - Bu eğitim C# ve .NET'e odaklansa da, Aspose.PDF, Java, Python, PHP vb. gibi birden fazla programlama dili ve platformu için kullanılabilir ve benzer yetenekler sunar.
+
+**Aspose.PDF for .NET nedir?**  
+Aspose.PDF for .NET, geliştiricilerin Adobe Acrobat'a ihtiyaç duymadan PDF belgelerini programlı bir şekilde oluşturmalarına, düzenlemelerine, dönüştürmelerine, işlemelerine, güvenliğini sağlamalarına, yazdırmalarına ve analiz etmelerine olanak tanıyan bir kütüphanedir.
+
+**PDF'den HTML'e dönüştürme sırasında resimlerin nasıl kaydedileceğini özelleştirebilir miyim?**  
+Evet, kullanarak `CustomResourceSavingStrategy`Dönüştürülen HTML dosyalarınızdaki görüntüleri kaydetmek ve referanslamak için özel mantık tanımlayabilirsiniz.
+
+**Aspose.PDF for .NET'i diğer diller veya platformlarla kullanmak mümkün müdür?**  
+Bu eğitim C# ve .NET'e odaklansa da, Aspose.PDF, Java, Python, PHP vb. gibi birden fazla programlama dili ve platformu için kullanılabilir ve benzer yetenekler sunar.

@@ -171,20 +171,20 @@ Per ulteriori approfondimenti, si consiglia di approfondire altre funzionalità 
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea per Aspose.PDF?**
-   - Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) e segui le istruzioni per richiedere una licenza temporanea.
+**Come posso ottenere una licenza temporanea per Aspose.PDF?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) e segui le istruzioni per richiedere una licenza temporanea.
 
-2. **Posso modificare i metadati dei PDF senza avere accesso al contenuto del file?**
-   - Sì, i metadati possono essere modificati indipendentemente dal contenuto del documento.
+**Posso modificare i metadati dei PDF senza avere accesso al contenuto del file?**  
+Sì, i metadati possono essere modificati indipendentemente dal contenuto del documento.
 
-3. **Qual è la procedura migliore per impostare le date di creazione dei PDF a livello di programmazione?**
-   - Utilizzo `new Date()` in Java per impostare la data e l'ora correnti come data di creazione o di modifica.
+**Qual è la procedura migliore per impostare le date di creazione dei PDF a livello di programmazione?**  
+Utilizzo `new Date()` in Java per impostare la data e l'ora correnti come data di creazione o di modifica.
 
-4. **Come posso risolvere gli errori di file non trovato con Aspose.PDF?**
-   - Verificare che i percorsi dei file di input siano corretti e che i file siano presenti in quelle posizioni prima di tentare di caricarli.
+**Come posso risolvere gli errori di file non trovato con Aspose.PDF?**  
+Verificare che i percorsi dei file di input siano corretti e che i file siano presenti in quelle posizioni prima di tentare di caricarli.
 
-5. **È possibile aggiornare più campi di metadati in un'unica operazione?**
-   - Sì, puoi concatenare gli aggiornamenti su `DocumentInfo` oggetto di efficienza.
+**È possibile aggiornare più campi di metadati in un'unica operazione?**  
+Sì, puoi concatenare gli aggiornamenti su `DocumentInfo` oggetto di efficienza.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

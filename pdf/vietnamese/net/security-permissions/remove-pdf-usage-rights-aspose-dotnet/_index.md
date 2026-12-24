@@ -131,20 +131,20 @@ Sẵn sàng để tiến xa hơn? Hãy thử nghiệm các chức năng khác v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Quyền sử dụng trong PDF là gì?**
-   - Quyền sử dụng kiểm soát cách tài liệu có thể được truy cập và sử dụng. Chúng hạn chế các hành động như in hoặc chỉnh sửa.
+**Quyền sử dụng trong PDF là gì?**  
+Quyền sử dụng kiểm soát cách tài liệu có thể được truy cập và sử dụng. Chúng hạn chế các hành động như in hoặc chỉnh sửa.
 
-2. **Tôi có thể xóa mọi loại hạn chế khỏi PDF bằng Aspose.PDF không?**
-   - Có, Aspose.PDF cho phép bạn sửa đổi nhiều hạn chế khác nhau, bao gồm cả quyền sử dụng.
+**Tôi có thể xóa mọi loại hạn chế khỏi PDF bằng Aspose.PDF không?**  
+Có, Aspose.PDF cho phép bạn sửa đổi nhiều hạn chế khác nhau, bao gồm cả quyền sử dụng.
 
-3. **Có thể xin lại quyền sử dụng sau khi xóa không?**
-   - Mặc dù trọng tâm ở đây là xóa quyền, Aspose.PDF cũng hỗ trợ áp dụng các hạn chế mới nếu cần.
+**Có thể xin lại quyền sử dụng sau khi xóa không?**  
+Mặc dù trọng tâm ở đây là xóa quyền, Aspose.PDF cũng hỗ trợ áp dụng các hạn chế mới nếu cần.
 
-4. **Aspose.PDF xử lý các tệp PDF được mã hóa như thế nào?**
-   - Aspose.PDF có thể giải mã và chỉnh sửa các tài liệu được mã hóa, miễn là bạn có đủ quyền hoặc mật khẩu cần thiết.
+**Aspose.PDF xử lý các tệp PDF được mã hóa như thế nào?**  
+Aspose.PDF có thể giải mã và chỉnh sửa các tài liệu được mã hóa, miễn là bạn có đủ quyền hoặc mật khẩu cần thiết.
 
-5. **Tôi có thể sử dụng Aspose.PDF với các ứng dụng đám mây không?**
-   - Có, Aspose cung cấp các giải pháp đám mây tích hợp với thư viện .NET của họ để hỗ trợ ứng dụng rộng hơn.
+**Tôi có thể sử dụng Aspose.PDF với các ứng dụng đám mây không?**  
+Có, Aspose cung cấp các giải pháp đám mây tích hợp với thư viện .NET của họ để hỗ trợ ứng dụng rộng hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

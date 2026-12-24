@@ -143,20 +143,20 @@ Nästa steg inkluderar att experimentera med olika metoder som finns tillgängli
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer när jag exporterar bokmärken?**
-   - Använd batchbearbetning och säkerställ effektiv minneshantering genom att kassera objekt på lämpligt sätt.
+**Hur hanterar jag stora PDF-filer när jag exporterar bokmärken?**  
+Använd batchbearbetning och säkerställ effektiv minneshantering genom att kassera objekt på lämpligt sätt.
 
-2. **Kan jag ändra bokmärken innan jag exporterar dem?**
-   - Ja, du kan manipulera bokmärken med Aspose.PDF-metoder innan du anropar dem. `ExportBookmarksToXML`.
+**Kan jag ändra bokmärken innan jag exporterar dem?**  
+Ja, du kan manipulera bokmärken med Aspose.PDF-metoder innan du anropar dem. `ExportBookmarksToXML`.
 
-3. **Vad händer om min XML-export misslyckas på grund av behörigheter?**
-   - Kontrollera sökvägsbehörigheterna för filen och se till att programmet har skrivåtkomst till den angivna katalogen.
+**Vad händer om min XML-export misslyckas på grund av behörigheter?**  
+Kontrollera sökvägsbehörigheterna för filen och se till att programmet har skrivåtkomst till den angivna katalogen.
 
-4. **Är det möjligt att anpassa det exporterade XML-formatet?**
-   - Även om strukturen hanteras av Aspose.PDF kan du omvandla utdata med XSLT eller liknande verktyg efter export.
+**Är det möjligt att anpassa det exporterade XML-formatet?**  
+Även om strukturen hanteras av Aspose.PDF kan du omvandla utdata med XSLT eller liknande verktyg efter export.
 
-5. **Kan jag använda den här metoden i en plattformsoberoende .NET Core-applikation?**
-   - Ja, Aspose.PDF för .NET stöder .NET Core och andra plattformsoberoende ramverk.
+**Kan jag använda den här metoden i en plattformsoberoende .NET Core-applikation?**  
+Ja, Aspose.PDF för .NET stöder .NET Core och andra plattformsoberoende ramverk.
 
 ## Resurser
 

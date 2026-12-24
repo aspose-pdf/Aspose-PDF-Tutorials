@@ -126,20 +126,20 @@ Per esplorare ulteriormente le funzionalità di Aspose.PDF, si consiglia di sper
 
 ## Sezione FAQ
 
-1. **Che cosa è lo standard PDF/A-1b?**  
-   *Il PDF/A-1b è una versione del PDF standardizzata ISO, specializzata nella conservazione digitale.*
+**Che cosa è lo standard PDF/A-1b?**  
+*Il PDF/A-1b è una versione del PDF standardizzata ISO, specializzata nella conservazione digitale.*
 
-2. **Posso convalidare altri standard PDF utilizzando Aspose.PDF?**  
-   *Sì, è possibile convalidare diversi formati come PDF/A-1a e altri modificando i parametri nel `validate` metodo.*
+**Posso convalidare altri standard PDF utilizzando Aspose.PDF?**  
+*Sì, è possibile convalidare diversi formati come PDF/A-1a e altri modificando i parametri nel `validate` metodo.*
 
-3. **Come posso risolvere gli errori di convalida?**  
-   *Esaminare il file di output XML per messaggi di errore dettagliati e risolvere ciascun problema di conseguenza.*
+**Come posso risolvere gli errori di convalida?**  
+*Esaminare il file di output XML per messaggi di errore dettagliati e risolvere ciascun problema di conseguenza.*
 
-4. **Aspose.PDF è gratuito per gli ambienti di produzione?**  
-   *È disponibile una versione di prova, ma per l'uso in produzione è necessaria una licenza a pagamento.*
+**Aspose.PDF è gratuito per gli ambienti di produzione?**  
+*È disponibile una versione di prova, ma per l'uso in produzione è necessaria una licenza a pagamento.*
 
-5. **Posso integrare la convalida PDF con altre applicazioni Java?**  
-   *Sì, puoi integrare perfettamente questa funzionalità nei progetti Java esistenti utilizzando l'API di Aspose.PDF.*
+**Posso integrare la convalida PDF con altre applicazioni Java?**  
+*Sì, puoi integrare perfettamente questa funzionalità nei progetti Java esistenti utilizzando l'API di Aspose.PDF.*
 
 ## Risorse
 

@@ -176,11 +176,21 @@ En suivant ce guide, vous avez appris à ajouter efficacement des annotations Fr
 Prêt à l'essayer ? Mettez en œuvre ces étapes dans votre projet dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.PDF pour .NET ?** C'est une bibliothèque puissante pour créer, éditer et manipuler des fichiers PDF par programmation.
-2. **Puis-je annoter toutes les pages d’un document PDF à la fois ?** Oui, vous pouvez parcourir `pdfDocument.Pages` pour ajouter des annotations à plusieurs pages.
-3. **Comment supprimer une annotation d'un PDF ?** Accédez à l'annotation spécifique via son index et utilisez le `Annotations.Delete(index)` méthode.
-4. **Existe-t-il des limitations sur les styles de texte avec FreeTextAnnotations ?** Vous pouvez personnaliser la police, la taille et la couleur, mais vous devez respecter les formats pris en charge par Aspose.PDF.
-5. **Que faire si je rencontre des erreurs lors de l’enregistrement du document ?** Assurez-vous que tous les chemins sont corrects et que vous disposez des autorisations d’écriture pour votre répertoire de sortie.
+
+**À quoi sert Aspose.PDF pour .NET ?**  
+C'est une bibliothèque puissante pour créer, éditer et manipuler des fichiers PDF par programmation.
+
+**Puis-je annoter toutes les pages d’un document PDF à la fois ?**  
+Oui, vous pouvez parcourir `pdfDocument.Pages` pour ajouter des annotations à plusieurs pages.
+
+**Comment supprimer une annotation d'un PDF ?**  
+Accédez à l'annotation spécifique via son index et utilisez le `Annotations.Delete(index)` méthode.
+
+**Existe-t-il des limitations sur les styles de texte avec FreeTextAnnotations ?**  
+Vous pouvez personnaliser la police, la taille et la couleur, mais vous devez respecter les formats pris en charge par Aspose.PDF.
+
+**Que faire si je rencontre des erreurs lors de l’enregistrement du document ?**  
+Assurez-vous que tous les chemins sont corrects et que vous disposez des autorisations d’écriture pour votre répertoire de sortie.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

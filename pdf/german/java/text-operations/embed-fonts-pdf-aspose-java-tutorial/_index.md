@@ -149,20 +149,20 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.PDF für Java Schriftar
 
 ## FAQ-Bereich
 
-1. **Was ist ein Problem beim Einbetten von Schriftarten?**
-   - Probleme beim Einbetten von Schriftarten treten auf, wenn Schriftarten nicht in der PDF-Datei selbst enthalten sind, was zu einer inkonsistenten Anzeige in verschiedenen Viewern führt.
+**Was ist ein Problem beim Einbetten von Schriftarten?**  
+Probleme beim Einbetten von Schriftarten treten auf, wenn Schriftarten nicht in der PDF-Datei selbst enthalten sind, was zu einer inkonsistenten Anzeige in verschiedenen Viewern führt.
 
-2. **Wie handhabt Aspose.PDF die Einbettung von Schriftarten?**
-   - Aspose.PDF bettet Schriftarten, die noch nicht eingebettet sind, automatisch während der Dokumentverarbeitung ein.
+**Wie handhabt Aspose.PDF die Einbettung von Schriftarten?**  
+Aspose.PDF bettet Schriftarten, die noch nicht eingebettet sind, automatisch während der Dokumentverarbeitung ein.
 
-3. **Kann ich diese Funktion mit kostenlosen Testlizenzen nutzen?**
-   - Ja, Sie können den vollen Funktionsumfang von Aspose.PDF mit einer temporären Lizenz zu Evaluierungszwecken testen.
+**Kann ich diese Funktion mit kostenlosen Testlizenzen nutzen?**  
+Ja, Sie können den vollen Funktionsumfang von Aspose.PDF mit einer temporären Lizenz zu Evaluierungszwecken testen.
 
-4. **Was ist, wenn mein PDF sehr groß ist?**
-   - Erwägen Sie die Optimierung Ihrer Java-Umgebung und eine effektive Verwaltung der Ressourcen, um größere Dateien reibungslos verarbeiten zu können.
+**Was ist, wenn mein PDF sehr groß ist?**  
+Erwägen Sie die Optimierung Ihrer Java-Umgebung und eine effektive Verwaltung der Ressourcen, um größere Dateien reibungslos verarbeiten zu können.
 
-5. **Gibt es Einschränkungen hinsichtlich der Schriftarten, die eingebettet werden können?**
-   - Aspose.PDF unterstützt das Einbetten der am häufigsten verwendeten Schriftarten, überprüfen Sie jedoch immer die Kompatibilität mit bestimmten Schriftartlizenzen oder -formaten.
+**Gibt es Einschränkungen hinsichtlich der Schriftarten, die eingebettet werden können?**  
+Aspose.PDF unterstützt das Einbetten der am häufigsten verwendeten Schriftarten, überprüfen Sie jedoch immer die Kompatibilität mit bestimmten Schriftartlizenzen oder -formaten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose PDF für Java-Dokumentation](https://reference.aspose.com/pdf/java/)

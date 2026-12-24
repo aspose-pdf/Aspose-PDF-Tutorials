@@ -142,16 +142,20 @@ Neem de stap naar het automatiseren van uw PDF-workflows door deze technieken in
 
 ## FAQ-sectie
 
-1. **Wat is een FormEditor in Aspose.PDF?**
-   - Het is een object waarmee u formuliervelden in PDF-documenten kunt manipuleren.
-2. **Kan ik meerdere tekstvelden tegelijk kopiëren met Aspose.PDF?**
-   - Ja, door te bellen `CopyOuterField` meerdere keren voor verschillende veldnamen en indices.
-3. **Hoe ga ik om met fouten bij het kopiëren van velden?**
-   - Implementeer try-catch-blokken om uitzonderingen tijdens bestandsbewerkingen te beheren.
-4. **Is er een limiet aan de grootte van de PDF-bestanden die verwerkt kunnen worden?**
-   - Over het algemeen kan Aspose.PDF grote bestanden efficiënt verwerken. Voor extreem grote documenten is geheugenbeheer echter essentieel.
-5. **Kan ik Aspose.PDF in andere programmeertalen gebruiken?**
-   - Ja, Aspose biedt bibliotheken voor Java, C++ en meer. Bekijk hun [documentatie](https://reference.aspose.com/pdf/net/) voor details.
+**Wat is een FormEditor in Aspose.PDF?**  
+Het is een object waarmee u formuliervelden in PDF-documenten kunt manipuleren.
+
+**Kan ik meerdere tekstvelden tegelijk kopiëren met Aspose.PDF?**  
+Ja, door te bellen `CopyOuterField` meerdere keren voor verschillende veldnamen en indices.
+
+**Hoe ga ik om met fouten bij het kopiëren van velden?**  
+Implementeer try-catch-blokken om uitzonderingen tijdens bestandsbewerkingen te beheren.
+
+**Is er een limiet aan de grootte van de PDF-bestanden die verwerkt kunnen worden?**  
+Over het algemeen kan Aspose.PDF grote bestanden efficiënt verwerken. Voor extreem grote documenten is geheugenbeheer echter essentieel.
+
+**Kan ik Aspose.PDF in andere programmeertalen gebruiken?**  
+Ja, Aspose biedt bibliotheken voor Java, C++ en meer. Bekijk hun [documentatie](https://reference.aspose.com/pdf/net/) voor details.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide handleidingen en API-referenties op [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/).

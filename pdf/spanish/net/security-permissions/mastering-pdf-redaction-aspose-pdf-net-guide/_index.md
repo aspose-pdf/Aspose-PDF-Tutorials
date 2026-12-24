@@ -160,16 +160,21 @@ En esta guía, ha aprendido a redactar páginas PDF eficazmente con Aspose.PDF .
 Los próximos pasos podrían incluir la automatización de procesos de redacción en sistemas más grandes o la integración de capacidades de manejo de PDF en aplicaciones web.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF .NET?**
-   - Una potente biblioteca para manipular documentos PDF en aplicaciones .NET, que ofrece amplias funciones, incluida la redacción.
-2. **¿Cómo obtengo una licencia temporal para Aspose.PDF?**
-   - Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal gratuita para fines de evaluación.
-3. **¿Puedo utilizar Aspose.PDF con otros lenguajes de programación?**
-   - Sí, Aspose ofrece bibliotecas PDF para varios lenguajes, incluidos Java, C++ y más.
-4. **¿Cuáles son algunos problemas comunes al redactar archivos PDF?**
-   - Los problemas comunes incluyen la ubicación incorrecta de las anotaciones o falta de coincidencia de colores: verifique siempre las coordenadas y la configuración visual.
-5. **¿Cómo optimizo el rendimiento al procesar archivos PDF grandes?**
-   - Implemente prácticas de gestión de memoria eficientes y considere dividir los documentos en secciones más pequeñas para su procesamiento en paralelo.
+
+**¿Qué es Aspose.PDF .NET?**  
+Una potente biblioteca para manipular documentos PDF en aplicaciones .NET, que ofrece amplias funciones, incluida la redacción.
+
+**¿Cómo obtengo una licencia temporal para Aspose.PDF?**  
+Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal gratuita para fines de evaluación.
+
+**¿Puedo utilizar Aspose.PDF con otros lenguajes de programación?**  
+Sí, Aspose ofrece bibliotecas PDF para varios lenguajes, incluidos Java, C++ y más.
+
+**¿Cuáles son algunos problemas comunes al redactar archivos PDF?**  
+Los problemas comunes incluyen la ubicación incorrecta de las anotaciones o falta de coincidencia de colores: verifique siempre las coordenadas y la configuración visual.
+
+**¿Cómo optimizo el rendimiento al procesar archivos PDF grandes?**  
+Implemente prácticas de gestión de memoria eficientes y considere dividir los documentos en secciones más pequeñas para su procesamiento en paralelo.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

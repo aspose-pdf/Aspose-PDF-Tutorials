@@ -126,16 +126,20 @@ Untuk meningkatkan keterampilan Anda dengan Aspose.PDF untuk Java, jelajahi fitu
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.PDF untuk Java?**
-   - Digunakan untuk membuat, memanipulasi, dan mengonversi berkas PDF dalam aplikasi Java.
-2. **Dapatkah saya menyesuaikan CSS yang diterapkan dalam PDF?**
-   - Ya, Anda dapat menentukan gaya CSS khusus untuk mengontrol tampilan konten HTML dalam PDF yang dihasilkan.
-3. **Bagaimana cara menangani dokumen besar dengan Aspose.PDF?**
-   - Gunakan teknik manajemen memori yang efisien dan proses hanya bagian yang diperlukan untuk menangani dokumen besar secara efektif.
-4. **Apakah mungkin untuk menambahkan tanda tangan digital ke PDF menggunakan Aspose.PDF untuk Java?**
-   - Ya, Aspose.PDF mendukung penambahan tanda tangan digital untuk memastikan integritas dan keaslian dokumen.
-5. **Di mana saya dapat menemukan sumber daya tambahan tentang penggunaan Aspose.PDF untuk Java?**
-   - Lihat di sini [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) dan menjelajahi tutorial dan panduan yang tersedia.
+**Apa kegunaan utama Aspose.PDF untuk Java?**  
+Digunakan untuk membuat, memanipulasi, dan mengonversi berkas PDF dalam aplikasi Java.
+
+**Dapatkah saya menyesuaikan CSS yang diterapkan dalam PDF?**  
+Ya, Anda dapat menentukan gaya CSS khusus untuk mengontrol tampilan konten HTML dalam PDF yang dihasilkan.
+
+**Bagaimana cara menangani dokumen besar dengan Aspose.PDF?**  
+Gunakan teknik manajemen memori yang efisien dan proses hanya bagian yang diperlukan untuk menangani dokumen besar secara efektif.
+
+**Apakah mungkin untuk menambahkan tanda tangan digital ke PDF menggunakan Aspose.PDF untuk Java?**  
+Ya, Aspose.PDF mendukung penambahan tanda tangan digital untuk memastikan integritas dan keaslian dokumen.
+
+**Di mana saya dapat menemukan sumber daya tambahan tentang penggunaan Aspose.PDF untuk Java?**  
+Lihat di sini [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) dan menjelajahi tutorial dan panduan yang tersedia.
 
 ## Sumber daya
 

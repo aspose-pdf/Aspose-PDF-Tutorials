@@ -117,20 +117,21 @@ Megtanulta, hogyan állíthat be PDF dokumentumok adatait az Aspose.PDF for .NET
 **Cselekvésre ösztönzés**: Implementálja ezt a megoldást a következő projektjében a PDF dokumentumok kezelésének javítása érdekében!
 
 ## GYIK szekció
-1. **Beállíthatok metaadatokat anélkül, hogy telepíteném az Aspose.PDF-et a szerveremre?**
-   - Igen, használd az Aspose.PDF felhőalapú verzióját, ha a helyi telepítés problémát jelent.
 
-2. **Lehetséges egyszerre több PDF fájlt szerkeszteni ezzel a módszerrel?**
-   - Míg `PdfFileInfo` egyszerre egy fájlt dolgoz fel, az alkalmazáskódban több fájlon is végigmehetsz.
+**Beállíthatok metaadatokat anélkül, hogy telepíteném az Aspose.PDF-et a szerveremre?**  
+Igen, használd az Aspose.PDF felhőalapú verzióját, ha a helyi telepítés problémát jelent.
 
-3. **Milyen egyéb metaadatmezőket állíthatok be az Aspose.PDF-ben?**
-   - A szerzőn és a címen kívül hasonló módszerekkel állíthat be témákat, alkotókat, producereket stb.
+**Lehetséges egyszerre több PDF fájlt szerkeszteni ezzel a módszerrel?**  
+Míg `PdfFileInfo` egyszerre egy fájlt dolgoz fel, az alkalmazáskódban több fájlon is végigmehetsz.
 
-4. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Először dekódolja a dokumentumot, ha szükséges, majd folytassa a metaadatok beállításával.
+**Milyen egyéb metaadatmezőket állíthatok be az Aspose.PDF-ben?**  
+A szerzőn és a címen kívül hasonló módszerekkel állíthat be témákat, alkotókat, producereket stb.
 
-5. **A metaadatok beállítása befolyásolja a PDF eredeti tartalmát?**
-   - Nem, csak a fájl információtulajdonságait frissíti a tartalmának megváltoztatása nélkül.
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Először dekódolja a dokumentumot, ha szükséges, majd folytassa a metaadatok beállításával.
+
+**A metaadatok beállítása befolyásolja a PDF eredeti tartalmát?**  
+Nem, csak a fájl információtulajdonságait frissíti a tartalmának megváltoztatása nélkül.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

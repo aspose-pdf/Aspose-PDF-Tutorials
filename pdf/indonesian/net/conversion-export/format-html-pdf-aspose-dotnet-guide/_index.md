@@ -97,16 +97,22 @@ Anda telah mempelajari cara memformat string HTML dalam dokumen PDF Anda menggun
 - Integrasikan fitur ini ke dalam aplikasi Anda yang sudah ada dan uji potensinya.
 **Ajakan Bertindak:** Terapkan langkah-langkah ini hari ini untuk melihat bagaimana Aspose.PDF dapat meningkatkan kemampuan penanganan PDF Anda!
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka tangguh yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file PDF dalam aplikasi .NET.
-2. **Bagaimana cara memasang Aspose.PDF di proyek saya?**
-   - Gunakan NuGet Package Manager atau perintah .NET CLI yang disediakan di atas untuk menambahkannya ke solusi Anda.
-3. **Bisakah saya menggunakan font khusus dengan HtmlFragment?**
-   - Ya, selama dapat diakses di sistem Anda dan direferensikan dengan benar menggunakan `FontRepository.FindFont()`.
-4. **Apa saja kesalahan umum saat memformat HTML dalam PDF?**
-   - Tag HTML atau properti CSS yang tidak didukung mungkin tidak ditampilkan dengan benar. Periksa dokumentasi Aspose.PDF untuk fitur yang didukung.
-5. **Apakah ada biaya untuk menggunakan Aspose.PDF?**
-   - Uji coba gratis tersedia, tetapi lisensi diperlukan untuk penggunaan produksi. Pertimbangkan untuk memperoleh lisensi sementara atau penuh dari [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka tangguh yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file PDF dalam aplikasi .NET.
+
+**Bagaimana cara memasang Aspose.PDF di proyek saya?**  
+Gunakan NuGet Package Manager atau perintah .NET CLI yang disediakan di atas untuk menambahkannya ke solusi Anda.
+
+**Bisakah saya menggunakan font khusus dengan HtmlFragment?**  
+Ya, selama dapat diakses di sistem Anda dan direferensikan dengan benar menggunakan `FontRepository.FindFont()`.
+
+**Apa saja kesalahan umum saat memformat HTML dalam PDF?**  
+Tag HTML atau properti CSS yang tidak didukung mungkin tidak ditampilkan dengan benar. Periksa dokumentasi Aspose.PDF untuk fitur yang didukung.
+
+**Apakah ada biaya untuk menggunakan Aspose.PDF?**  
+Uji coba gratis tersedia, tetapi lisensi diperlukan untuk penggunaan produksi. Pertimbangkan untuk memperoleh lisensi sementara atau penuh dari [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
+
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Unduh:** [Rilis Terbaru](https://releases.aspose.com/pdf/net/)

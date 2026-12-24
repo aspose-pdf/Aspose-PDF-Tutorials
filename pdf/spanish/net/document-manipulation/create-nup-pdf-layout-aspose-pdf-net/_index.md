@@ -130,20 +130,20 @@ Para profundizar su comprensión de las capacidades de Aspose.PDF, considere exp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un diseño N-up?**
-   - Un diseño N-up organiza varias páginas en una sola página con varias columnas y filas para reducir la longitud del documento y los costos de impresión.
-   
-2. **¿Puedo utilizar Aspose.PDF sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
+**¿Qué es un diseño N-up?**  
+Un diseño N-up organiza varias páginas en una sola página con varias columnas y filas para reducir la longitud del documento y los costos de impresión.
 
-3. **¿Es posible personalizar el número de columnas y filas para mi diseño N-up?**
-   - ¡Por supuesto! Personaliza estos parámetros según sea necesario usando `nUpRows` y `nUpColumns`.
+**¿Puedo utilizar Aspose.PDF sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
 
-4. **¿Cómo manejo archivos PDF grandes al crear un diseño N-up?**
-   - Utilice técnicas de gestión de memoria, como la eliminación de objetos con `using` Declaraciones para optimizar el rendimiento.
+**¿Es posible personalizar el número de columnas y filas para mi diseño N-up?**  
+¡Por supuesto! Personaliza estos parámetros según sea necesario usando `nUpRows` y `nUpColumns`.
 
-5. **¿Dónde puedo encontrar más información sobre las características de Aspose.PDF?**
-   - Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) para obtener detalles completos y ejemplos.
+**¿Cómo manejo archivos PDF grandes al crear un diseño N-up?**  
+Utilice técnicas de gestión de memoria, como la eliminación de objetos con `using` Declaraciones para optimizar el rendimiento.
+
+**¿Dónde puedo encontrar más información sobre las características de Aspose.PDF?**  
+Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) para obtener detalles completos y ejemplos.
 
 ## Recursos
 

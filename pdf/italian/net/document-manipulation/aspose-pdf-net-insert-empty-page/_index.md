@@ -143,16 +143,20 @@ Pronti a provarlo? Andate su [Documentazione di Aspose](https://reference.aspose
 
 ## Sezione FAQ
 
-1. **Posso inserire più pagine vuote contemporaneamente?**
-   - Sì, usa un ciclo per chiamare `Insert()` per ogni pagina che desideri aggiungere.
-2. **Cosa succede se l'indice è fuori intervallo quando si inserisce una pagina?**
-   - Assicuratevi che il vostro indice non superi il numero attuale di pagine più una.
-3. **Come gestire le eccezioni durante la manipolazione dei PDF?**
-   - Implementare blocchi try-catch attorno alle operazioni Aspose per gestire in modo efficiente eventuali errori di runtime.
-4. **Esiste un limite al numero di pagine che posso inserire in un PDF?**
-   - Non esiste un limite predefinito, ma le prestazioni potrebbero peggiorare con documenti di grandi dimensioni.
-5. **Posso rimuovere pagine utilizzando Aspose.PDF?**
-   - Sì, usa `pdfDocument1.Pages.Delete(int pageNumber)` per rimuovere le pagine indesiderate.
+**Posso inserire più pagine vuote contemporaneamente?**  
+Sì, usa un ciclo per chiamare `Insert()` per ogni pagina che desideri aggiungere.
+
+**Cosa succede se l'indice è fuori intervallo quando si inserisce una pagina?**  
+Assicuratevi che il vostro indice non superi il numero attuale di pagine più una.
+
+**Come gestire le eccezioni durante la manipolazione dei PDF?**  
+Implementare blocchi try-catch attorno alle operazioni Aspose per gestire in modo efficiente eventuali errori di runtime.
+
+**Esiste un limite al numero di pagine che posso inserire in un PDF?**  
+Non esiste un limite predefinito, ma le prestazioni potrebbero peggiorare con documenti di grandi dimensioni.
+
+**Posso rimuovere pagine utilizzando Aspose.PDF?**  
+Sì, usa `pdfDocument1.Pages.Delete(int pageNumber)` per rimuovere le pagine indesiderate.
 
 ## Risorse
 

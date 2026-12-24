@@ -159,20 +159,20 @@ Aspose.PDF for .NET ile PDF formlarını doldurmak ve bağlamak çocuk oyuncağ�
 
 ## SSS Bölümü
 
-1. **Visual Studio projemde .NET için Aspose.PDF'yi nasıl yüklerim?**
-   - NuGet Paket Yöneticisi'ni veya aşağıdaki gibi komut satırı araçlarını kullanın: `dotnet add package`.
+**Visual Studio projemde .NET için Aspose.PDF'yi nasıl yüklerim?**  
+NuGet Paket Yöneticisi'ni veya aşağıdaki gibi komut satırı araçlarını kullanın: `dotnet add package`.
 
-2. **Aspose.PDF kullanarak bir PDF formunu bağlama süreci nasıldır?**
-   - Form'un bir örneğini oluşturun ve BindPdf metodunu kullanın.
+**Aspose.PDF kullanarak bir PDF formunu bağlama süreci nasıldır?**  
+Form'un bir örneğini oluşturun ve BindPdf metodunu kullanın.
 
-3. **Aspose.PDF ile birden fazla alanı aynı anda doldurabilir miyim?**
-   - Evet, güncellemek istediğiniz her alan için FillField'ı tekrar tekrar çağırabilirsiniz.
+**Aspose.PDF ile birden fazla alanı aynı anda doldurabilir miyim?**  
+Evet, güncellemek istediğiniz her alan için FillField'ı tekrar tekrar çağırabilirsiniz.
 
-4. **Aspose.PDF kullanırken dosya boyutunda herhangi bir sınırlama var mı?**
-   - Genel olarak çoğu PDF boyutunu etkili bir şekilde işler; ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+**Aspose.PDF kullanırken dosya boyutunda herhangi bir sınırlama var mı?**  
+Genel olarak çoğu PDF boyutunu etkili bir şekilde işler; ancak performans sistem kaynaklarına bağlı olarak değişebilir.
 
-5. **Bağlama sırasında bir alan adı eşleşmezse ne yapmalıyım?**
-   - PDF'inizdeki alanın tam adını ve büyük/küçük harf duyarlılığını iki kez kontrol edin.
+**Bağlama sırasında bir alan adı eşleşmezse ne yapmalıyım?**  
+PDF'inizdeki alanın tam adını ve büyük/küçük harf duyarlılığını iki kez kontrol edin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

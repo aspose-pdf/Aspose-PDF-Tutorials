@@ -148,20 +148,20 @@ Para explorar más a fondo las capacidades de Aspose.PDF, considere sumergirse e
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca que permite la manipulación avanzada de PDF dentro de aplicaciones .NET.
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca que permite la manipulación avanzada de PDF dentro de aplicaciones .NET.
 
-2. **¿Puedo utilizar Aspose.PDF en Linux?**
-   - Sí, Aspose.PDF es compatible con .NET Core, lo que lo hace compatible con entornos Linux.
+**¿Puedo utilizar Aspose.PDF en Linux?**  
+Sí, Aspose.PDF es compatible con .NET Core, lo que lo hace compatible con entornos Linux.
 
-3. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Utilice métodos que hagan un uso eficiente de la memoria y procesamiento por lotes para gestionar el uso de recursos de manera eficaz.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Utilice métodos que hagan un uso eficiente de la memoria y procesamiento por lotes para gestionar el uso de recursos de manera eficaz.
 
-4. **¿Existe soporte para la extracción de sellos de varias páginas?**
-   - Sí, itera sobre cada página usando `GetStamps` para extraer sellos de varias páginas.
+**¿Existe soporte para la extracción de sellos de varias páginas?**  
+Sí, itera sobre cada página usando `GetStamps` para extraer sellos de varias páginas.
 
-5. **¿En qué formatos se pueden guardar las imágenes extraídas?**
-   - Aspose.PDF admite varios formatos de imagen como JPEG, PNG y BMP.
+**¿En qué formatos se pueden guardar las imágenes extraídas?**  
+Aspose.PDF admite varios formatos de imagen como JPEG, PNG y BMP.
 
 ## Recursos
 

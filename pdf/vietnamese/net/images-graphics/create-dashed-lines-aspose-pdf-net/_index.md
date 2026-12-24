@@ -139,20 +139,21 @@ Trong hướng dẫn này, bạn đã học cách tạo đường nét đứt tr
 - Hãy cân nhắc tích hợp tính năng tạo PDF vào các ứng dụng web hoặc máy tính để bàn để sử dụng rộng rãi hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi màu của đường đứt nét?**
-   - Đặt `GraphInfo.Color` tài sản cho bất kỳ hợp lệ `Aspose.Pdf.Color`.
 
-2. **Tôi có thể tạo các đường đứt nét với họa tiết phức tạp hơn không?**
-   - Vâng, điều chỉnh `DashArray` mảng để xác định các mẫu tùy chỉnh.
+**Làm thế nào để thay đổi màu của đường đứt nét?**  
+Đặt `GraphInfo.Color` tài sản cho bất kỳ hợp lệ `Aspose.Pdf.Color`.
 
-3. **Nếu tài liệu của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và có thể ghi được, đồng thời kiểm tra xem có bất kỳ ngoại lệ nào trong khi lưu không.
+**Tôi có thể tạo các đường đứt nét với họa tiết phức tạp hơn không?**  
+Vâng, điều chỉnh `DashArray` mảng để xác định các mẫu tùy chỉnh.
 
-4. **Aspose.PDF có phù hợp để tạo PDF khối lượng lớn không?**
-   - Chắc chắn rồi! Nó được thiết kế để tăng hiệu suất và khả năng mở rộng trong các ứng dụng doanh nghiệp.
+**Nếu tài liệu của tôi không lưu đúng cách thì sao?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và có thể ghi được, đồng thời kiểm tra xem có bất kỳ ngoại lệ nào trong khi lưu không.
 
-5. **Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?**
-   - Sử dụng giấy phép tạm thời để kiểm tra đầy đủ các tính năng mà không có giới hạn.
+**Aspose.PDF có phù hợp để tạo PDF khối lượng lớn không?**  
+Chắc chắn rồi! Nó được thiết kế để tăng hiệu suất và khả năng mở rộng trong các ứng dụng doanh nghiệp.
+
+**Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?**  
+Sử dụng giấy phép tạm thời để kiểm tra đầy đủ các tính năng mà không có giới hạn.
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

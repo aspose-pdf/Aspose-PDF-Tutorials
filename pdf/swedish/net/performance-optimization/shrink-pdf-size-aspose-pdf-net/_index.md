@@ -105,16 +105,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt minskar PDF-d
 Utforska ytterligare funktioner i Aspose.PDF genom att dyka ner i dess omfattande dokumentation och experimentera med olika optimeringsinställningar.
 
 ## FAQ-sektion
-1. **Vad är fördelen med att minska PDF-filstorleken?**
-   - Minskar filstorleken, vilket förbättrar lagringseffektiviteten och delningsbarheten.
-2. **Kan jag fortfarande se bilder av hög kvalitet efter komprimering?**
-   - Ja, Aspose.PDF optimerar utan att försämra bildkvaliteten avsevärt.
-3. **Är det nödvändigt att ha en licens för alla funktioner?**
-   - En tillfällig eller fullständig licens krävs för full funktionalitet efter testperioden.
-4. **Hur påverkar detta befintliga PDF-anteckningar?**
-   - Annoteringar bevaras om de inte uttryckligen tas bort under optimeringen.
-5. **Kan jag automatisera den här processen i batchläge?**
-   - Ja, skripta dessa operationer för att hantera flera filer effektivt.
+
+**Vad är fördelen med att minska PDF-filstorleken?**  
+Minskar filstorleken, vilket förbättrar lagringseffektiviteten och delningsbarheten.
+
+**Kan jag fortfarande se bilder av hög kvalitet efter komprimering?**  
+Ja, Aspose.PDF optimerar utan att försämra bildkvaliteten avsevärt.
+
+**Är det nödvändigt att ha en licens för alla funktioner?**  
+En tillfällig eller fullständig licens krävs för full funktionalitet efter testperioden.
+
+**Hur påverkar detta befintliga PDF-anteckningar?**  
+Annoteringar bevaras om de inte uttryckligen tas bort under optimeringen.
+
+**Kan jag automatisera den här processen i batchläge?**  
+Ja, skripta dessa operationer för att hantera flera filer effektivt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

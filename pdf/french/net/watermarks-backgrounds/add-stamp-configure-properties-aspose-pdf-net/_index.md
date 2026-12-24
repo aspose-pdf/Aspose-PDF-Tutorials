@@ -157,16 +157,21 @@ Dans ce tutoriel, vous avez appris à ajouter des tampons et à configurer les p
 Les prochaines étapes pourraient inclure l’exploration d’autres capacités de manipulation de documents telles que la fusion, le fractionnement ou la sécurisation des PDF.
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire et traitez les documents par lots si possible.
-2. **Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**
-   - Oui, après avoir obtenu une licence appropriée auprès d'Aspose.
-3. **Comment faire pivoter un tampon selon différents angles ?**
-   - Utilisez le `Rotation` énumération avec des options comme `on90`, `on180`, ou `on270`.
-4. **Est-il possible d'ajouter des tampons sur plusieurs pages ?**
-   - Absolument, créez et configurez des éléments supplémentaires `PdfPageStamp` objets pour chaque page.
-5. **Que faire si je rencontre des erreurs lors de l'installation ?**
-   - Assurez-vous que votre environnement de développement est compatible avec Aspose.PDF et vérifiez le gestionnaire de packages NuGet pour connaître les exigences de version spécifiques.
+
+**Quelle est la meilleure façon de gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et traitez les documents par lots si possible.
+
+**Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**  
+Oui, après avoir obtenu une licence appropriée auprès d'Aspose.
+
+**Comment faire pivoter un tampon selon différents angles ?**  
+Utilisez le `Rotation` énumération avec des options comme `on90`, `on180`, ou `on270`.
+
+**Est-il possible d'ajouter des tampons sur plusieurs pages ?**  
+Absolument, créez et configurez des éléments supplémentaires `PdfPageStamp` objets pour chaque page.
+
+**Que faire si je rencontre des erreurs lors de l'installation ?**  
+Assurez-vous que votre environnement de développement est compatible avec Aspose.PDF et vérifiez le gestionnaire de packages NuGet pour connaître les exigences de version spécifiques.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/).

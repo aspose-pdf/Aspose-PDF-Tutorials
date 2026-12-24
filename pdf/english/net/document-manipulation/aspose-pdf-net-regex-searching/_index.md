@@ -149,16 +149,20 @@ You've now mastered loading and searching PDF documents using Aspose.PDF for .NE
 
 ## FAQ Section
 
-1. **How do I handle large PDF files without running out of memory?**
-   - Process documents in smaller chunks and dispose of objects when not needed.
-2. **Can I search text across multiple pages at once?**
-   - Yes, apply the TextFragmentAbsorber to the entire document instead of a single page.
-3. **What if my regex pattern doesn't match any text?**
-   - Ensure your pattern is correct and try simplifying it for debugging purposes.
-4. **How do I handle licensing issues with Aspose.PDF?**
-   - Use a temporary license for testing, then purchase a full license for production use.
-5. **Is Aspose.PDF compatible with all .NET versions?**
-   - Yes, but always verify compatibility with your specific project setup.
+**How do I handle large PDF files without running out of memory?**  
+Process documents in smaller chunks and dispose of objects when not needed.
+
+**Can I search text across multiple pages at once?**  
+Yes, apply the TextFragmentAbsorber to the entire document instead of a single page.
+
+**What if my regex pattern doesn't match any text?**  
+Ensure your pattern is correct and try simplifying it for debugging purposes.
+
+**How do I handle licensing issues with Aspose.PDF?**  
+Use a temporary license for testing, then purchase a full license for production use.
+
+**Is Aspose.PDF compatible with all .NET versions?**  
+Yes, but always verify compatibility with your specific project setup.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

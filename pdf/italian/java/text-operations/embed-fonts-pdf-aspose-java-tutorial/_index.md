@@ -149,20 +149,20 @@ In questo tutorial, abbiamo spiegato come incorporare i font nei file PDF utiliz
 
 ## Sezione FAQ
 
-1. **Che cos'è un problema di incorporamento dei font?**
-   - I problemi di incorporamento dei font si verificano quando i font non sono inclusi nel file PDF stesso, causando una visualizzazione non uniforme su diversi visualizzatori.
+**Che cos'è un problema di incorporamento dei font?**  
+I problemi di incorporamento dei font si verificano quando i font non sono inclusi nel file PDF stesso, causando una visualizzazione non uniforme su diversi visualizzatori.
 
-2. **In che modo Aspose.PDF gestisce l'incorporamento dei font?**
-   - Aspose.PDF incorpora automaticamente i font che non sono già incorporati durante l'elaborazione del documento.
+**In che modo Aspose.PDF gestisce l'incorporamento dei font?**  
+Aspose.PDF incorpora automaticamente i font che non sono già incorporati durante l'elaborazione del documento.
 
-3. **Posso utilizzare questa funzionalità con le licenze di prova gratuite?**
-   - Sì, puoi testare tutte le funzionalità di Aspose.PDF utilizzando una licenza temporanea a scopo di valutazione.
+**Posso utilizzare questa funzionalità con le licenze di prova gratuite?**  
+Sì, puoi testare tutte le funzionalità di Aspose.PDF utilizzando una licenza temporanea a scopo di valutazione.
 
-4. **Cosa succede se il mio PDF è molto grande?**
-   - Si consiglia di ottimizzare l'ambiente Java e di gestire le risorse in modo efficace per gestire senza problemi file di grandi dimensioni.
+**Cosa succede se il mio PDF è molto grande?**  
+Si consiglia di ottimizzare l'ambiente Java e di gestire le risorse in modo efficace per gestire senza problemi file di grandi dimensioni.
 
-5. **Esistono delle limitazioni sui tipi di font che possono essere incorporati?**
-   - Aspose.PDF supporta l'incorporamento dei font più comunemente utilizzati, ma è sempre consigliabile verificare la compatibilità con licenze o formati di font specifici.
+**Esistono delle limitazioni sui tipi di font che possono essere incorporati?**  
+Aspose.PDF supporta l'incorporamento dei font più comunemente utilizzati, ma è sempre consigliabile verificare la compatibilità con licenze o formati di font specifici.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose PDF per Java](https://reference.aspose.com/pdf/java/)

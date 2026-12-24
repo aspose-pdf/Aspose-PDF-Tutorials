@@ -160,20 +160,20 @@ Fontolja meg további integrációs lehetőségek feltárását más rendszerekk
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a nagy PDF fájlok kezelésének .NET-ben?**
-   - Nagy PDF-fájlok kezelésekor használjon memóriahatékony technikákat, például streamelést és részleges betöltést.
+**Mi a legjobb módja a nagy PDF fájlok kezelésének .NET-ben?**  
+Nagy PDF-fájlok kezelésekor használjon memóriahatékony technikákat, például streamelést és részleges betöltést.
 
-2. **Nyomtathatok több oldalt egyetlen lapra az Aspose.PDF segítségével?**
-   - Igen, konfigurálja a `PrintDocument` beállítások a többoldalas elrendezések támogatásához.
+**Nyomtathatok több oldalt egyetlen lapra az Aspose.PDF segítségével?**  
+Igen, konfigurálja a `PrintDocument` beállítások a többoldalas elrendezések támogatásához.
 
-3. **Hogyan kezeljem a különböző papírméreteket nyomtatási alkalmazásokban?**
-   - A PageSettings osztály segítségével szükség szerint adhat meg egyéni dimenziókat.
+**Hogyan kezeljem a különböző papírméreteket nyomtatási alkalmazásokban?**  
+A PageSettings osztály segítségével szükség szerint adhat meg egyéni dimenziókat.
 
-4. **Milyen gyakori problémák merülhetnek fel a PDF nyomtatásával kapcsolatban, és hogyan lehet ezeket megoldani?**
-   - Gyakori problémák közé tartozik a helytelen nyomtatókonfiguráció, amelyet a nyomtatás előtti beállítások ellenőrzésével lehet megoldani.
+**Milyen gyakori problémák merülhetnek fel a PDF nyomtatásával kapcsolatban, és hogyan lehet ezeket megoldani?**  
+Gyakori problémák közé tartozik a helytelen nyomtatókonfiguráció, amelyet a nyomtatás előtti beállítások ellenőrzésével lehet megoldani.
 
-5. **Van mód a PDF-ek nyomtatás előtti előnézetére .NET alkalmazásokban?**
-   - Igen, a teljes megoldás érdekében az Aspose.PDF Viewer komponensekkel kell megtekintési funkciókat megvalósítani.
+**Van mód a PDF-ek nyomtatás előtti előnézetére .NET alkalmazásokban?**  
+Igen, a teljes megoldás érdekében az Aspose.PDF Viewer komponensekkel kell megtekintési funkciókat megvalósítani.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

@@ -204,20 +204,20 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümü bugün projenizde uy
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET ne için kullanılır?**
-   - Dijital imzaları çıkarma ve doğrulama da dahil olmak üzere PDF belgelerini işlemek için tasarlanmış bir kütüphanedir.
-   
-2. **Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+**Aspose.PDF for .NET ne için kullanılır?**  
+Dijital imzaları çıkarma ve doğrulama da dahil olmak üzere PDF belgelerini işlemek için tasarlanmış bir kütüphanedir.
 
-3. **Sertifikaları çıkarırken oluşan hataları nasıl halledebilirim?**
-   - Özellikle dosya erişim sorunları için istisnaları yönetmek amacıyla try-catch bloklarını kullanın.
+**Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
 
-4. **Tek seferde birden fazla imza çıkarmak mümkün müdür?**
-   - Kesinlikle! Alınan imza adları listesi üzerinde yineleme yapın `GetSignNames()`.
+**Sertifikaları çıkarırken oluşan hataları nasıl halledebilirim?**  
+Özellikle dosya erişim sorunları için istisnaları yönetmek amacıyla try-catch bloklarını kullanın.
 
-5. **Hangi tür dijital imzalar işlenebilir?**
-   - Aspose.PDF, PKCS#1 ve PKCS#7 dahil olmak üzere çeşitli türleri işler.
+**Tek seferde birden fazla imza çıkarmak mümkün müdür?**  
+Kesinlikle! Alınan imza adları listesi üzerinde yineleme yapın `GetSignNames()`.
+
+**Hangi tür dijital imzalar işlenebilir?**  
+Aspose.PDF, PKCS#1 ve PKCS#7 dahil olmak üzere çeşitli türleri işler.
 
 ## Kaynaklar
 

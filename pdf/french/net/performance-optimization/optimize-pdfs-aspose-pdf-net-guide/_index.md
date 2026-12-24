@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 L'optimisation des PDF avec Aspose.PDF pour .NET est un processus simple qui améliore considérablement les performances web. En suivant ce guide, vous pouvez garantir la simplicité et la rapidité de chargement de vos fichiers PDF sur toutes les plateformes. Pour explorer davantage les fonctionnalités d'Aspose.PDF, n'hésitez pas à consulter sa documentation complète ou à tester d'autres fonctionnalités.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   Aspose.PDF est une bibliothèque puissante pour créer, éditer et manipuler des fichiers PDF dans les applications .NET.
-2. **Puis-je utiliser Aspose.PDF sur les environnements Windows et Linux ?**
-   Oui, Aspose.PDF prend en charge le développement multiplateforme avec .NET Core.
-3. **Combien coûte la licence ?**
-   Les prix varient en fonction des besoins d'utilisation ; vérifier [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour plus de détails.
-4. **Existe-t-il un moyen de tester Aspose.PDF avant de l'acheter ?**
-   Un essai gratuit de 30 jours est disponible, permettant un accès complet aux fonctionnalités pendant la période d'évaluation.
-5. **Puis-je intégrer Aspose.PDF aux services cloud ?**
-   Oui, Aspose propose des API qui fonctionnent de manière transparente avec diverses plates-formes cloud pour une gestion améliorée des documents.
+
+**Qu'est-ce qu'Aspose.PDF ?**  
+Aspose.PDF est une bibliothèque puissante pour créer, éditer et manipuler des fichiers PDF dans les applications .NET.
+
+**Puis-je utiliser Aspose.PDF sur les environnements Windows et Linux ?**  
+Oui, Aspose.PDF prend en charge le développement multiplateforme avec .NET Core.
+
+**Combien coûte la licence ?**  
+Les prix varient en fonction des besoins d'utilisation ; vérifier [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour plus de détails.
+
+**Existe-t-il un moyen de tester Aspose.PDF avant de l'acheter ?**  
+Un essai gratuit de 30 jours est disponible, permettant un accès complet aux fonctionnalités pendant la période d'évaluation.
+
+**Puis-je intégrer Aspose.PDF aux services cloud ?**  
+Oui, Aspose propose des API qui fonctionnent de manière transparente avec diverses plates-formes cloud pour une gestion améliorée des documents.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

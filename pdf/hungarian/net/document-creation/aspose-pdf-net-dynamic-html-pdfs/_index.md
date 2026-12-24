@@ -150,20 +150,20 @@ Fedezze fel tovább ezeket a technikákat nagyobb projektekbe integrálva, vagy 
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.PDF for .NET fájlt webes alkalmazásokban?**
-   - Igen, teljesen kompatibilis az ASP.NET projektekkel.
-   
-2. **Hogyan tudom tovább testreszabni a HTML stílusát?**
-   - Használj CSS-t a HTML-kódrészletekben a speciális formázási lehetőségekhez.
-   
-3. **Van-e korlátozás a létrehozható PDF fájlok méretére vonatkozóan?**
-   - Az Aspose.PDF hatékonyan kezeli a nagy fájlokat, de mindig a várható adatmennyiséggel tesztelje.
+**Használhatom az Aspose.PDF for .NET fájlt webes alkalmazásokban?**  
+Igen, teljesen kompatibilis az ASP.NET projektekkel.
 
-4. **Mi van, ha a HTML-tartalmam nem a várt módon jelenik meg?**
-   - Győződj meg róla, hogy a HTML-kódod jól formázott és kompatibilis az Aspose.PDF renderelőmotorjával.
-   
-5. **Hogyan kezeljem a képeket a HTML-kódrészleteimben?**
-   - Illesszen be képcímkéket a HTML-be, biztosítva, hogy minden erőforrás futásidőben elérhető legyen.
+**Hogyan tudom tovább testreszabni a HTML stílusát?**  
+Használj CSS-t a HTML-kódrészletekben a speciális formázási lehetőségekhez.
+
+**Van-e korlátozás a létrehozható PDF fájlok méretére vonatkozóan?**  
+Az Aspose.PDF hatékonyan kezeli a nagy fájlokat, de mindig a várható adatmennyiséggel tesztelje.
+
+**Mi van, ha a HTML-tartalmam nem a várt módon jelenik meg?**  
+Győződj meg róla, hogy a HTML-kódod jól formázott és kompatibilis az Aspose.PDF renderelőmotorjával.
+
+**Hogyan kezeljem a képeket a HTML-kódrészleteimben?**  
+Illesszen be képcímkéket a HTML-be, biztosítva, hogy minden erőforrás futásidőben elérhető legyen.
 
 ## Erőforrás
 

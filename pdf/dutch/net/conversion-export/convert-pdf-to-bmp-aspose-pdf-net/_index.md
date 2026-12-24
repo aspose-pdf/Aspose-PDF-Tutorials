@@ -157,16 +157,20 @@ Deze tutorial heeft je geholpen bij het converteren van PDF-pagina's naar BMP-af
 
 ## FAQ-sectie
 
-1. **Kan ik kleuren-PDF's converteren naar grijstinten-BMP-afbeeldingen?**
-   - Ja, pas de beeldinstellingen binnenin aan `BmpDevice` om grijstintenuitvoer in te stellen.
-2. **Zit er een limiet aan het aantal pagina's dat ik tegelijk kan converteren?**
-   - Er bestaat geen inherente limiet. Houd rekening met prestatieproblemen bij grote documenten.
-3. **Kan Aspose.PDF versleutelde PDF's verwerken?**
-   - Ja, maar ontgrendel eerst het document met het juiste wachtwoord.
-4. **Hoe verwerk ik PDF-bestanden met meerdere pagina's bij batchverwerking?**
-   - Gebruik lussen of herhaal de procedure over een verzameling bestanden voor batchconversie.
-5. **Wat zijn enkele veelvoorkomende problemen bij BMP-conversie en hoe kunnen deze worden opgelost?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden, onvoldoende rechten en onjuiste resolutie-instellingen. Controleer de configuraties nogmaals om deze fouten op te lossen.
+**Kan ik kleuren-PDF's converteren naar grijstinten-BMP-afbeeldingen?**  
+Ja, pas de beeldinstellingen binnenin aan `BmpDevice` om grijstintenuitvoer in te stellen.
+
+**Zit er een limiet aan het aantal pagina's dat ik tegelijk kan converteren?**  
+Er bestaat geen inherente limiet. Houd rekening met prestatieproblemen bij grote documenten.
+
+**Kan Aspose.PDF versleutelde PDF's verwerken?**  
+Ja, maar ontgrendel eerst het document met het juiste wachtwoord.
+
+**Hoe verwerk ik PDF-bestanden met meerdere pagina's bij batchverwerking?**  
+Gebruik lussen of herhaal de procedure over een verzameling bestanden voor batchconversie.
+
+**Wat zijn enkele veelvoorkomende problemen bij BMP-conversie en hoe kunnen deze worden opgelost?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden, onvoldoende rechten en onjuiste resolutie-instellingen. Controleer de configuraties nogmaals om deze fouten op te lossen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

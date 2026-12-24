@@ -129,16 +129,21 @@ Untuk terus menjelajahi fitur Aspose.PDF atau mencari bantuan lebih lanjut:
 **Langkah Berikutnya:** Cobalah integrasikan solusi ini ke dalam proyek Anda, dan bereksperimenlah dengan teknik manipulasi PDF lainnya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi dokumen PDF dalam lingkungan .NET.
-2. **Bagaimana cara menangani kesalahan saat menghapus halaman?**
-   - Pastikan aliran berkas terbuka sebelum operasi dan validasi nomor halaman.
-3. **Bisakah saya menghapus beberapa halaman sekaligus?**
-   - Saat ini, tentukan setiap nomor halaman dalam array untuk dihapus.
-4. **Apakah Aspose.PDF gratis untuk digunakan?**
-   - Versi uji coba tersedia; lisensi diperlukan untuk fungsionalitas penuh.
-5. **Apa yang harus saya lakukan jika ukuran PDF yang dimodifikasi meningkat secara tidak terduga?**
-   - Periksa elemen tertanam atau metadata tambahan yang mungkin disertakan selama pemrosesan.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi dokumen PDF dalam lingkungan .NET.
+
+**Bagaimana cara menangani kesalahan saat menghapus halaman?**  
+Pastikan aliran berkas terbuka sebelum operasi dan validasi nomor halaman.
+
+**Bisakah saya menghapus beberapa halaman sekaligus?**  
+Saat ini, tentukan setiap nomor halaman dalam array untuk dihapus.
+
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Versi uji coba tersedia; lisensi diperlukan untuk fungsionalitas penuh.
+
+**Apa yang harus saya lakukan jika ukuran PDF yang dimodifikasi meningkat secara tidak terduga?**  
+Periksa elemen tertanam atau metadata tambahan yang mungkin disertakan selama pemrosesan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

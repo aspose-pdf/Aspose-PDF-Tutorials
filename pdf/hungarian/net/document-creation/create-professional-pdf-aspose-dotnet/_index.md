@@ -179,20 +179,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.PDF
 - Fontolja meg az Aspose.PDF integrálását nagyobb munkafolyamatokba vagy alkalmazásokba az automatizált dokumentumfeldolgozás érdekében.
 
 ## GYIK szekció
-1. **Hogyan állíthatok be próbalicencet az Aspose.PDF fájlhoz?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes licencet kérhet, amely teljes hozzáférést biztosít az összes funkcióhoz a próbaidőszak alatt.
 
-2. **Dinamikusan módosíthatom az oldalméretet az alkalmazásomban?**
-   - Igen, beállíthat különböző méreteket minden oldalhoz a következő használatával: `PageInfo.Width` és `PageInfo.Height`.
+**Hogyan állíthatok be próbalicencet az Aspose.PDF fájlhoz?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes licencet kérhet, amely teljes hozzáférést biztosít az összes funkcióhoz a próbaidőszak alatt.
 
-3. **Milyen gyakori problémák merülnek fel a margók beállításakor?**
-   - A tartalom levágásának elkerülése érdekében ügyeljen arra, hogy a margók értékei ne haladják meg az oldal szélességének vagy magasságának felét.
+**Dinamikusan módosíthatom az oldalméretet az alkalmazásomban?**  
+Igen, beállíthat különböző méreteket minden oldalhoz a következő használatával: `PageInfo.Width` és `PageInfo.Height`.
 
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használj streameket olvasásra és írásra, és használat után azonnal szabadulj meg az objektumoktól a memória felszabadítása érdekében.
+**Milyen gyakori problémák merülnek fel a margók beállításakor?**  
+A tartalom levágásának elkerülése érdekében ügyeljen arra, hogy a margók értékei ne haladják meg az oldal szélességének vagy magasságának felét.
 
-5. **Hol találok további példákat az Aspose.PDF használatára?**
-   - A [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) kiterjedt kódmintákat és útmutatókat kínál.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használj streameket olvasásra és írásra, és használat után azonnal szabadulj meg az objektumoktól a memória felszabadítása érdekében.
+
+**Hol találok további példákat az Aspose.PDF használatára?**  
+A [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) kiterjedt kódmintákat és útmutatókat kínál.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

@@ -134,16 +134,21 @@ Agora você aprendeu a extrair marcadores de arquivos PDF usando o Aspose.PDF pa
 Explore outros recursos do Aspose.PDF, como edição ou adição de marcadores, e considere integrar sua solução em sistemas maiores para melhorar a automação do fluxo de trabalho.
 
 ## Seção de perguntas frequentes
-1. **O que é um marcador em um PDF?**
-   - Um marcador atua como um link interativo para seções específicas dentro de um documento PDF.
-2. **Posso extrair favoritos de PDFs criptografados?**
-   - Sim, mas você precisará das permissões apropriadas ou da chave de descriptografia.
-3. **Como lidar com erros durante a extração?**
-   - Implemente blocos try-catch e verifique a documentação do Aspose.PDF para códigos de erro e técnicas de tratamento.
-4. **É possível modificar favoritos existentes?**
-   - Com certeza! Use `EditBookmark` métodos disponíveis na classe PdfBookmarkEditor.
-5. **O Aspose.PDF pode lidar com o processamento em lote de vários PDFs?**
-   - Sim, você pode percorrer um diretório de arquivos e aplicar a lógica de extração a cada documento.
+
+**O que é um marcador em um PDF?**  
+Um marcador atua como um link interativo para seções específicas dentro de um documento PDF.
+
+**Posso extrair favoritos de PDFs criptografados?**  
+Sim, mas você precisará das permissões apropriadas ou da chave de descriptografia.
+
+**Como lidar com erros durante a extração?**  
+Implemente blocos try-catch e verifique a documentação do Aspose.PDF para códigos de erro e técnicas de tratamento.
+
+**É possível modificar favoritos existentes?**  
+Com certeza! Use `EditBookmark` métodos disponíveis na classe PdfBookmarkEditor.
+
+**O Aspose.PDF pode lidar com o processamento em lote de vários PDFs?**  
+Sim, você pode percorrer um diretório de arquivos e aplicar a lógica de extração a cada documento.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -147,16 +147,21 @@ Seguindo este tutorial, você aprendeu a definir propriedades de impressão dupl
 Para exemplos mais detalhados e funcionalidades avançadas, visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Seção de perguntas frequentes (H2)
-1. **Como lidar com documentos grandes com o Aspose.PDF?**
-   - Divida o processamento em tarefas menores para gerenciar o uso da memória de forma eficaz.
-2. **Posso definir propriedades duplex sem criar um novo documento?**
-   - Sim, use `PdfContentEditor` para modificar as configurações de impressão de PDFs existentes.
-3. **Quais são as limitações de usar o Aspose.PDF para .NET?**
-   - Embora poderoso, ele requer uma licença para recursos completos além do uso de teste.
-4. **Como soluciono problemas com configurações duplex?**
-   - Certifique-se de que as propriedades do seu documento estejam alinhadas corretamente e verifique se há conflitos nas preferências do visualizador.
-5. **Onde posso encontrar mais exemplos de implementações do Aspose.PDF?**
-   - Explorar o [exemplos oficiais](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) no GitHub ou consulte o [documentação](https://reference.aspose.com/pdf/net/).
+
+**Como lidar com documentos grandes com o Aspose.PDF?**  
+Divida o processamento em tarefas menores para gerenciar o uso da memória de forma eficaz.
+
+**Posso definir propriedades duplex sem criar um novo documento?**  
+Sim, use `PdfContentEditor` para modificar as configurações de impressão de PDFs existentes.
+
+**Quais são as limitações de usar o Aspose.PDF para .NET?**  
+Embora poderoso, ele requer uma licença para recursos completos além do uso de teste.
+
+**Como soluciono problemas com configurações duplex?**  
+Certifique-se de que as propriedades do seu documento estejam alinhadas corretamente e verifique se há conflitos nas preferências do visualizador.
+
+**Onde posso encontrar mais exemplos de implementações do Aspose.PDF?**  
+Explorar o [exemplos oficiais](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) no GitHub ou consulte o [documentação](https://reference.aspose.com/pdf/net/).
 
 ## Recursos
 - **Documentação:** [Referência do Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

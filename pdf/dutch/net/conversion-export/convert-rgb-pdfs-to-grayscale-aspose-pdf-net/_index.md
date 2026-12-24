@@ -122,16 +122,21 @@ In deze tutorial hebben we uitgelegd hoe je RGB-PDF's naar grijstinten kunt conv
 Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project en zie het verschil!
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Het is een bibliotheek die geavanceerde PDF-manipulaties mogelijk maakt, waaronder conversies en bewerkingen.
-2. **Hoe ga ik aan de slag met Aspose.PDF?**
-   - Installeer via NuGet Package Manager of met behulp van de .NET CLI zoals hierboven weergegeven.
-3. **Kan ik deze functie gebruiken bij batchverwerking?**
-   - Ja, u kunt door meerdere bestanden heen lussen en dezelfde conversiestrategie toepassen.
-4. **Zijn er kosten verbonden aan Aspose.PDF?**
-   - Er is een gratis proefversie beschikbaar. Voor langdurig gebruik na de proefperiode dient u echter een licentie aan te schaffen.
-5. **Wat zijn de systeemvereisten?**
-   - Elke omgeving die .NET Framework of .NET Core ondersteunt, kan Aspose.PDF gebruiken.
+
+**Wat is Aspose.PDF voor .NET?**  
+Het is een bibliotheek die geavanceerde PDF-manipulaties mogelijk maakt, waaronder conversies en bewerkingen.
+
+**Hoe ga ik aan de slag met Aspose.PDF?**  
+Installeer via NuGet Package Manager of met behulp van de .NET CLI zoals hierboven weergegeven.
+
+**Kan ik deze functie gebruiken bij batchverwerking?**  
+Ja, u kunt door meerdere bestanden heen lussen en dezelfde conversiestrategie toepassen.
+
+**Zijn er kosten verbonden aan Aspose.PDF?**  
+Er is een gratis proefversie beschikbaar. Voor langdurig gebruik na de proefperiode dient u echter een licentie aan te schaffen.
+
+**Wat zijn de systeemvereisten?**  
+Elke omgeving die .NET Framework of .NET Core ondersteunt, kan Aspose.PDF gebruiken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

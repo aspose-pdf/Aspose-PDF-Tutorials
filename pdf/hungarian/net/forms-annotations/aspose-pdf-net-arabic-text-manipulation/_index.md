@@ -148,20 +148,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan tölthetsz be, módosíthatsz és m
 Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Vezesd be ezt a megoldást még ma, és tapasztald meg az automatizált PDF-manipuláció erejét!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Robusztus könyvtár PDF fájlok létrehozásához, szerkesztéséhez és konvertálásához .NET alkalmazásokban.
 
-2. **Hogyan kezelhetem a speciális karaktereket, például az arab szöveget a PDF fájlokban?**
-   - Győződjön meg arról, hogy az alkalmazás Unicode-ot használ a széles körű írásrendszerek, köztük az arab támogatásához.
+**Mi az Aspose.PDF .NET-hez?**  
+Robusztus könyvtár PDF fájlok létrehozásához, szerkesztéséhez és konvertálásához .NET alkalmazásokban.
 
-3. **Módosíthatja az Aspose.PDF a képeket egy PDF dokumentumban?**
-   - Igen, képmanipulációs módszereket kínál az űrlapmezők mellett.
+**Hogyan kezelhetem a speciális karaktereket, például az arab szöveget a PDF fájlokban?**  
+Győződjön meg arról, hogy az alkalmazás Unicode-ot használ a széles körű írásrendszerek, köztük az arab támogatásához.
 
-4. **Lehetséges több PDF fájlt egyesíteni az Aspose.PDF segítségével?**
-   - Az Aspose.PDF természetesen hatékony eszközöket kínál a dokumentumok zökkenőmentes egyesítéséhez.
+**Módosíthatja az Aspose.PDF a képeket egy PDF dokumentumban?**  
+Igen, képmanipulációs módszereket kínál az űrlapmezők mellett.
 
-5. **Milyen platformokat támogat az Aspose.PDF?**
-   - Támogatja a .NET Framework és a .NET Core alkalmazásokat Windows, Linux és macOS környezetekben.
+**Lehetséges több PDF fájlt egyesíteni az Aspose.PDF segítségével?**  
+Az Aspose.PDF természetesen hatékony eszközöket kínál a dokumentumok zökkenőmentes egyesítéséhez.
+
+**Milyen platformokat támogat az Aspose.PDF?**  
+Támogatja a .NET Framework és a .NET Core alkalmazásokat Windows, Linux és macOS környezetekben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

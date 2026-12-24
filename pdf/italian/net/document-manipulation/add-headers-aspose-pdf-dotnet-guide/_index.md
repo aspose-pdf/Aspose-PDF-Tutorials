@@ -154,16 +154,20 @@ In seguito, potresti provare ad aggiungere filigrane o altri tipi di timbri per 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per .NET?**
-   - È una libreria per creare, modificare e visualizzare file PDF nelle applicazioni .NET.
-2. **Posso aggiungere intestazioni solo a pagine specifiche?**
-   - Sì, modifica il ciclo nella guida all'implementazione in modo che prenda di mira numeri di pagina specifici anziché tutte le pagine.
-3. **Come posso modificare dinamicamente il testo dell'intestazione?**
-   - Modificare il `TextStamp` inizializzazione con una variabile o funzione che restituisce la stringa desiderata.
-4. **Cosa succede se il mio documento PDF è protetto da password?**
-   - Prima di aggiungere le intestazioni, utilizzare le funzionalità di decrittazione di Aspose.PDF, come mostrato nella relativa documentazione.
-5. **Posso aggiungere immagini alle intestazioni al posto del testo?**
-   - Assolutamente! Usa `ImageStamp` per sovrapporre immagini alle pagine PDF.
+**Che cos'è Aspose.PDF per .NET?**  
+È una libreria per creare, modificare e visualizzare file PDF nelle applicazioni .NET.
+
+**Posso aggiungere intestazioni solo a pagine specifiche?**  
+Sì, modifica il ciclo nella guida all'implementazione in modo che prenda di mira numeri di pagina specifici anziché tutte le pagine.
+
+**Come posso modificare dinamicamente il testo dell'intestazione?**  
+Modificare il `TextStamp` inizializzazione con una variabile o funzione che restituisce la stringa desiderata.
+
+**Cosa succede se il mio documento PDF è protetto da password?**  
+Prima di aggiungere le intestazioni, utilizzare le funzionalità di decrittazione di Aspose.PDF, come mostrato nella relativa documentazione.
+
+**Posso aggiungere immagini alle intestazioni al posto del testo?**  
+Assolutamente! Usa `ImageStamp` per sovrapporre immagini alle pagine PDF.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

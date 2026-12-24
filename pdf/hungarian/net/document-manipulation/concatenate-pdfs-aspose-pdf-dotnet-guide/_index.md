@@ -144,16 +144,20 @@ Készen áll a kipróbálásra? Telepítse ezt a megoldást még ma, és tapaszt
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Sokoldalú könyvtár a .NET alkalmazásokon belüli PDF-műveletek kezeléséhez, széleskörű funkciókat kínálva, beleértve a PDF-ek létrehozását, kezelését és konvertálását.
-2. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használja a kötegelt feldolgozást és kezelje hatékonyan az erőforrásokat a teljesítmény optimalizálása érdekében nagy fájlok kezelésekor.
-3. **Összefűzhetek csak bizonyos oldalakat?**
-   - Igen, megadhat bizonyos oldalakat a forrásdokumentumokból a `Document.Pages` gyűjtemény.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány PDF-et tudok egyszerre egyesíteni?**
-   - Nincs szigorú korlát, de a teljesítmény a rendszer erőforrásaitól és a dokumentumok méretétől függően változhat.
-5. **Mit tegyek, ha hibákat tapasztalok az összefűzés során?**
-   - A gyakori problémák megoldásához ellenőrizze a fájlelérési utakat és az engedélyeket, valamint győződjön meg arról, hogy kompatibilis .NET-verziókat használ.
+**Mi az Aspose.PDF .NET-hez?**  
+Sokoldalú könyvtár a .NET alkalmazásokon belüli PDF-műveletek kezeléséhez, széleskörű funkciókat kínálva, beleértve a PDF-ek létrehozását, kezelését és konvertálását.
+
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használja a kötegelt feldolgozást és kezelje hatékonyan az erőforrásokat a teljesítmény optimalizálása érdekében nagy fájlok kezelésekor.
+
+**Összefűzhetek csak bizonyos oldalakat?**  
+Igen, megadhat bizonyos oldalakat a forrásdokumentumokból a `Document.Pages` gyűjtemény.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány PDF-et tudok egyszerre egyesíteni?**  
+Nincs szigorú korlát, de a teljesítmény a rendszer erőforrásaitól és a dokumentumok méretétől függően változhat.
+
+**Mit tegyek, ha hibákat tapasztalok az összefűzés során?**  
+A gyakori problémák megoldásához ellenőrizze a fájlelérési utakat és az engedélyeket, valamint győződjön meg arról, hogy kompatibilis .NET-verziókat használ.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

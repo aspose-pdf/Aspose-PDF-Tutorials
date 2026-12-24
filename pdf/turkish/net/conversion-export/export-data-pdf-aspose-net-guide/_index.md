@@ -127,16 +127,20 @@ Bu çözümü projelerinize uygulayıp verimliliğin nasıl arttığını görü
 
 ## SSS Bölümü
 
-1. **Birden fazla PDF'den aynı anda veri aktarabilir miyim?**
-   - Evet, bir PDF dosyaları koleksiyonunda döngü oluşturabilir ve `ExportFdf` Yöntem bireysel olarak.
-2. **Form alanlarım doğru şekilde dışa aktarılmıyorsa ne yapmalıyım?**
-   - Tüm alan adlarının PDF belgenizde tam olarak eşleştiğinden emin olun; büyük/küçük harf duyarlılığı önemlidir.
-3. **Aspose.PDF for .NET diğer programlama dilleriyle uyumlu mudur?**
-   - Evet, Java ve C++ başta olmak üzere birçok dil için kullanılabilir.
-4. **Şifrelenmiş PDF'leri nasıl işleyebilirim?**
-   - Kullanın `Document` Form alanlarına erişmeden önce PDF'nin kilidini açmak için sınıf.
-5. **Verileri FDF dışındaki formatlara aktarmam gerekirse ne olur?**
-   - Aspose.PDF çeşitli çıktı formatlarını destekler; XFA veya XML gibi alternatifler için belgelere bakın.
+**Birden fazla PDF'den aynı anda veri aktarabilir miyim?**  
+Evet, bir PDF dosyaları koleksiyonunda döngü oluşturabilir ve `ExportFdf` Yöntem bireysel olarak.
+
+**Form alanlarım doğru şekilde dışa aktarılmıyorsa ne yapmalıyım?**  
+Tüm alan adlarının PDF belgenizde tam olarak eşleştiğinden emin olun; büyük/küçük harf duyarlılığı önemlidir.
+
+**Aspose.PDF for .NET diğer programlama dilleriyle uyumlu mudur?**  
+Evet, Java ve C++ başta olmak üzere birçok dil için kullanılabilir.
+
+**Şifrelenmiş PDF'leri nasıl işleyebilirim?**  
+Kullanın `Document` Form alanlarına erişmeden önce PDF'nin kilidini açmak için sınıf.
+
+**Verileri FDF dışındaki formatlara aktarmam gerekirse ne olur?**  
+Aspose.PDF çeşitli çıktı formatlarını destekler; XFA veya XML gibi alternatifler için belgelere bakın.
 
 ## Kaynaklar
 

@@ -132,16 +132,20 @@ Pronto para encarar mais desafios? Implemente esta solução e veja como ela apr
 
 ## Seção de perguntas frequentes
 
-1. **Posso converter arquivos PDF grandes sem problemas de desempenho?**
-   - Sim, otimizando o uso de memória e seguindo as melhores práticas para lidar com documentos grandes no .NET.
-2. **E se o caminho do meu diretório de saída estiver incorreto?**
-   - Certifique-se de que o caminho exista e tenha permissões de gravação para evitar erros de conversão.
-3. **É necessária uma licença para converter PDFs com o Aspose.PDF?**
-   - Embora opcional para recursos básicos, adquirir uma licença desbloqueia a funcionalidade completa sem limitações.
-4. **Como posso solucionar problemas se meu arquivo TeX não estiver formatado corretamente?**
-   - Verifique seu `TeXSaveOptions` configuração e garantir que todos os caminhos estejam corretos.
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para obter ajuda da comunidade ou entre em contato diretamente com o Suporte da Aspose.
+**Posso converter arquivos PDF grandes sem problemas de desempenho?**  
+Sim, otimizando o uso de memória e seguindo as melhores práticas para lidar com documentos grandes no .NET.
+
+**E se o caminho do meu diretório de saída estiver incorreto?**  
+Certifique-se de que o caminho exista e tenha permissões de gravação para evitar erros de conversão.
+
+**É necessária uma licença para converter PDFs com o Aspose.PDF?**  
+Embora opcional para recursos básicos, adquirir uma licença desbloqueia a funcionalidade completa sem limitações.
+
+**Como posso solucionar problemas se meu arquivo TeX não estiver formatado corretamente?**  
+Verifique seu `TeXSaveOptions` configuração e garantir que todos os caminhos estejam corretos.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para obter ajuda da comunidade ou entre em contato diretamente com o Suporte da Aspose.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

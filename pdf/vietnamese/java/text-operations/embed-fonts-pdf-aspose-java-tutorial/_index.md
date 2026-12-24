@@ -149,20 +149,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách nhúng phô
 
 ## Phần Câu hỏi thường gặp
 
-1. **Vấn đề nhúng phông chữ là gì?**
-   - Sự cố nhúng phông chữ xảy ra khi phông chữ không được bao gồm trong tệp PDF, dẫn đến hiển thị không nhất quán trên các trình xem khác nhau.
+**Vấn đề nhúng phông chữ là gì?**  
+Sự cố nhúng phông chữ xảy ra khi phông chữ không được bao gồm trong tệp PDF, dẫn đến hiển thị không nhất quán trên các trình xem khác nhau.
 
-2. **Aspose.PDF xử lý nhúng phông chữ như thế nào?**
-   - Aspose.PDF tự động nhúng các phông chữ chưa được nhúng trong quá trình xử lý tài liệu.
+**Aspose.PDF xử lý nhúng phông chữ như thế nào?**  
+Aspose.PDF tự động nhúng các phông chữ chưa được nhúng trong quá trình xử lý tài liệu.
 
-3. **Tôi có thể sử dụng tính năng này với bản dùng thử miễn phí không?**
-   - Có, bạn có thể kiểm tra toàn bộ khả năng của Aspose.PDF bằng cách sử dụng giấy phép tạm thời cho mục đích đánh giá.
+**Tôi có thể sử dụng tính năng này với bản dùng thử miễn phí không?**  
+Có, bạn có thể kiểm tra toàn bộ khả năng của Aspose.PDF bằng cách sử dụng giấy phép tạm thời cho mục đích đánh giá.
 
-4. **Nếu tệp PDF của tôi có dung lượng rất lớn thì sao?**
-   - Hãy cân nhắc việc tối ưu hóa môi trường Java và quản lý tài nguyên hiệu quả để xử lý các tệp lớn một cách trơn tru.
+**Nếu tệp PDF của tôi có dung lượng rất lớn thì sao?**  
+Hãy cân nhắc việc tối ưu hóa môi trường Java và quản lý tài nguyên hiệu quả để xử lý các tệp lớn một cách trơn tru.
 
-5. **Có giới hạn nào về loại phông chữ có thể nhúng không?**
-   - Aspose.PDF hỗ trợ nhúng hầu hết các phông chữ được sử dụng phổ biến, nhưng luôn xác minh khả năng tương thích với các giấy phép hoặc định dạng phông chữ cụ thể.
+**Có giới hạn nào về loại phông chữ có thể nhúng không?**  
+Aspose.PDF hỗ trợ nhúng hầu hết các phông chữ được sử dụng phổ biến, nhưng luôn xác minh khả năng tương thích với các giấy phép hoặc định dạng phông chữ cụ thể.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose PDF cho Java](https://reference.aspose.com/pdf/java/)

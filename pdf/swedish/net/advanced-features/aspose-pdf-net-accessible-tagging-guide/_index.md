@@ -150,16 +150,21 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.PDF .N
 **Nästa steg**Experimentera med ytterligare funktioner som erbjuds av Aspose.PDF, till exempel formulärskapande eller digitala signaturer, för att ytterligare utöka dina dokumentbehandlingsmöjligheter.
 
 ## FAQ-sektion
-1. **Hur ställer jag in ett språk för min PDF med Aspose.PDF?**
-   - Använda `SetLanguage("en-US")` på `ITaggedContent` objekt.
-2. **Kan jag lägga till flera avsnitt i ett PDF-dokument?**
-   - Ja, skapa och lägg till flera `SectElement` objekt till rotelementet.
-3. **Vad används anpassade taggar till i Aspose.PDF?**
-   - De definierar semantiska roller inom ditt innehåll, vilket underlättar tillgänglighetsverktyg.
-4. **Är det möjligt att spara PDF-filer med specifika metadata med hjälp av Aspose.PDF?**
-   - Ja, du kan ange olika metadataegenskaper innan du sparar dokumentet.
-5. **Kan jag använda Aspose.PDF i ett kommersiellt projekt?**
-   - Absolut, men se till att du har en lämplig licens för kommersiellt bruk.
+
+**Hur ställer jag in ett språk för min PDF med Aspose.PDF?**  
+Använda `SetLanguage("en-US")` på `ITaggedContent` objekt.
+
+**Kan jag lägga till flera avsnitt i ett PDF-dokument?**  
+Ja, skapa och lägg till flera `SectElement` objekt till rotelementet.
+
+**Vad används anpassade taggar till i Aspose.PDF?**  
+De definierar semantiska roller inom ditt innehåll, vilket underlättar tillgänglighetsverktyg.
+
+**Är det möjligt att spara PDF-filer med specifika metadata med hjälp av Aspose.PDF?**  
+Ja, du kan ange olika metadataegenskaper innan du sparar dokumentet.
+
+**Kan jag använda Aspose.PDF i ett kommersiellt projekt?**  
+Absolut, men se till att du har en lämplig licens för kommersiellt bruk.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

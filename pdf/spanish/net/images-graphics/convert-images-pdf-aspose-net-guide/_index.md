@@ -144,20 +144,21 @@ En este tutorial, explicamos los pasos necesarios para convertir imágenes a PDF
 - Explore funcionalidades adicionales de Aspose.PDF, como la extracción de texto y la fusión de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo convierto varias imágenes en un solo PDF?**
-   - Itere sobre cada archivo de imagen, agréguelos como páginas separadas al objeto de documento y luego guárdelo una vez que se hayan agregado todos.
 
-2. **¿Puedo utilizar esta biblioteca para imágenes de alta resolución?**
-   - Sí, Aspose.PDF maneja eficientemente imágenes grandes y de alta resolución sin pérdida de calidad.
+**¿Cómo convierto varias imágenes en un solo PDF?**  
+Itere sobre cada archivo de imagen, agréguelos como páginas separadas al objeto de documento y luego guárdelo una vez que se hayan agregado todos.
 
-3. **¿Existe un límite en la cantidad de imágenes por PDF?**
-   - No existe un límite estricto, pero tenga en cuenta el uso de la memoria cuando trabaje con cantidades muy grandes de imágenes.
+**¿Puedo utilizar esta biblioteca para imágenes de alta resolución?**  
+Sí, Aspose.PDF maneja eficientemente imágenes grandes y de alta resolución sin pérdida de calidad.
 
-4. **¿Cómo manejo diferentes formatos de imagen?**
-   - Aspose.PDF admite múltiples formatos de imagen como JPEG, PNG y BMP directamente sin necesidad de conversión.
+**¿Existe un límite en la cantidad de imágenes por PDF?**  
+No existe un límite estricto, pero tenga en cuenta el uso de la memoria cuando trabaje con cantidades muy grandes de imágenes.
 
-5. **¿Qué debo hacer si el PDF convertido es demasiado grande?**
-   - Considere optimizar el tamaño de las imágenes antes de la conversión o comprimir el PDF después de guardarlo.
+**¿Cómo manejo diferentes formatos de imagen?**  
+Aspose.PDF admite múltiples formatos de imagen como JPEG, PNG y BMP directamente sin necesidad de conversión.
+
+**¿Qué debo hacer si el PDF convertido es demasiado grande?**  
+Considere optimizar el tamaño de las imágenes antes de la conversión o comprimir el PDF después de guardarlo.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

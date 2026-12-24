@@ -173,16 +173,21 @@ You've now explored how to create PDF documents with advanced features using Asp
 **Next Steps**: Experiment by combining different elements in a single document or integrating this functionality into your existing applications. Don't hesitate to explore the [Aspose.PDF documentation](https://reference.aspose.com/pdf/net/) for more advanced features and capabilities.
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET?**
-   - A comprehensive library that allows developers to create, manipulate, and convert PDF files in .NET applications.
-2. **How do I install Aspose.PDF?**
-   - You can install it via the .NET CLI, Package Manager Console, or NuGet Package Manager UI by searching for "Aspose.PDF".
-3. **Can I use Aspose.PDF without a license?**
-   - Yes, but with limitations. A free trial is available to explore basic features.
-4. **Is it possible to add other shapes besides rectangles?**
-   - Absolutely! Aspose.PDF supports various shapes like ellipses and lines which can be added similarly.
-5. **How do I manage document size when adding many elements?**
-   - Consider optimizing your graphical objects and managing memory efficiently by disposing of unused resources promptly.
+
+**What is Aspose.PDF for .NET?**  
+A comprehensive library that allows developers to create, manipulate, and convert PDF files in .NET applications.
+
+**How do I install Aspose.PDF?**  
+You can install it via the .NET CLI, Package Manager Console, or NuGet Package Manager UI by searching for "Aspose.PDF".
+
+**Can I use Aspose.PDF without a license?**  
+Yes, but with limitations. A free trial is available to explore basic features.
+
+**Is it possible to add other shapes besides rectangles?**  
+Absolutely! Aspose.PDF supports various shapes like ellipses and lines which can be added similarly.
+
+**How do I manage document size when adding many elements?**  
+Consider optimizing your graphical objects and managing memory efficiently by disposing of unused resources promptly.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

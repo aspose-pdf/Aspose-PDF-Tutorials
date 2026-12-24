@@ -148,16 +148,21 @@ Aspose.PDF for .NET'in N-Up işlevselliğini kullanarak birden fazla PDF belgesi
 Denemeye hazır mısınız? Kaynaklarımıza göz atın ve bu çözümleri bugün uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Aspose.PDF'deki N-Up işlevi nedir?**
-   N-Up, farklı PDF'lerdeki birden fazla sayfayı tek bir belgede birleştirmenize, bunları verimli alan kullanımı için ızgara biçiminde düzenlemenize olanak tanır.
-2. **Lisans satın almadan Aspose.PDF'yi hemen kullanabilir miyim?**
-   Evet, satın almadan önce özellikleri keşfetmek ve ihtiyaçlarınıza karar vermek için ücretsiz deneme sürümünü kullanmaya başlayın.
-3. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   İşleme sırasında bellek kullanımını en aza indirmek için verileri parçalar halinde yönetmek üzere FileStreams'i kullanın.
-4. **PDF'leri birleştirirken hangi yaygın sorunlar ortaya çıkabilir?**
-   Dosya yollarının doğru olduğundan, akışların kullanımdan sonra düzgün bir şekilde kapatıldığından ve üzerinde çalıştığınız PDF formatlarıyla uyumluluğunu kontrol ettiğinizden emin olun.
-5. **Aspose.PDF tüm .NET platformlarıyla uyumlu mudur?**
-   Evet, .NET Framework ve .NET Core'un çeşitli sürümlerini destekler ve bu da onu farklı geliştirme ortamlarında çok yönlü hale getirir.
+
+**Aspose.PDF'deki N-Up işlevi nedir?**  
+N-Up, farklı PDF'lerdeki birden fazla sayfayı tek bir belgede birleştirmenize, bunları verimli alan kullanımı için ızgara biçiminde düzenlemenize olanak tanır.
+
+**Lisans satın almadan Aspose.PDF'yi hemen kullanabilir miyim?**  
+Evet, satın almadan önce özellikleri keşfetmek ve ihtiyaçlarınıza karar vermek için ücretsiz deneme sürümünü kullanmaya başlayın.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+İşleme sırasında bellek kullanımını en aza indirmek için verileri parçalar halinde yönetmek üzere FileStreams'i kullanın.
+
+**PDF'leri birleştirirken hangi yaygın sorunlar ortaya çıkabilir?**  
+Dosya yollarının doğru olduğundan, akışların kullanımdan sonra düzgün bir şekilde kapatıldığından ve üzerinde çalıştığınız PDF formatlarıyla uyumluluğunu kontrol ettiğinizden emin olun.
+
+**Aspose.PDF tüm .NET platformlarıyla uyumlu mudur?**  
+Evet, .NET Framework ve .NET Core'un çeşitli sürümlerini destekler ve bu da onu farklı geliştirme ortamlarında çok yönlü hale getirir.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

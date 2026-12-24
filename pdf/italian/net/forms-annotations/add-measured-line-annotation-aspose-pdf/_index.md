@@ -163,20 +163,20 @@ Esplora altre funzionalità offerte da Aspose.PDF .NET, come annotazioni di test
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - È possibile utilizzare .NET CLI, Package Manager Console o NuGet Package Manager UI per aggiungere Aspose.PDF al progetto.
+**Come faccio a installare Aspose.PDF per .NET?**  
+È possibile utilizzare .NET CLI, Package Manager Console o NuGet Package Manager UI per aggiungere Aspose.PDF al progetto.
 
-2. **Posso cambiare l'unità di misura nell'annotazione?**
-   - Sì, modifica il `UnitLabel` proprietà del `Measure.NumberFormat` oggetto per impostare unità diverse come pollici (`"in"`), centimetri (`"cm"`), ecc.
+**Posso cambiare l'unità di misura nell'annotazione?**  
+Sì, modifica il `UnitLabel` proprietà del `Measure.NumberFormat` oggetto per impostare unità diverse come pollici (`"in"`), centimetri (`"cm"`), ecc.
 
-3. **Cosa succede se il mio documento non viene caricato correttamente?**
-   - Verifica il percorso del file e assicurati che Aspose.PDF sia installato correttamente nel tuo progetto.
+**Cosa succede se il mio documento non viene caricato correttamente?**  
+Verifica il percorso del file e assicurati che Aspose.PDF sia installato correttamente nel tuo progetto.
 
-4. **Come posso personalizzare lo stile delle linee delle annotazioni?**
-   - Utilizzare proprietà come `StartingStyle` E `EndingStyle` per regolare il modo in cui le linee appaiono alle loro estremità.
+**Come posso personalizzare lo stile delle linee delle annotazioni?**  
+Utilizzare proprietà come `StartingStyle` E `EndingStyle` per regolare il modo in cui le linee appaiono alle loro estremità.
 
-5. **Esiste un modo per visualizzare in anteprima le modifiche prima di salvare il PDF?**
-   - Aspose.PDF non ha una funzione di anteprima integrata, ma è possibile salvare versioni intermedie a scopo di test.
+**Esiste un modo per visualizzare in anteprima le modifiche prima di salvare il PDF?**  
+Aspose.PDF non ha una funzione di anteprima integrata, ma è possibile salvare versioni intermedie a scopo di test.
 
 ## Risorse
 

@@ -132,20 +132,20 @@ Bereksperimenlah dengan lebih banyak fitur yang ditawarkan oleh Aspose.PDF untuk
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani penggantian font dalam pemrosesan batch?**
-   - Gunakan loop untuk memproses beberapa dokumen, terapkan logika penanganan peristiwa yang sama untuk setiap berkas.
+**Bagaimana cara menangani penggantian font dalam pemrosesan batch?**  
+Gunakan loop untuk memproses beberapa dokumen, terapkan logika penanganan peristiwa yang sama untuk setiap berkas.
 
-2. **Bisakah saya menyesuaikan font mana yang diganti?**
-   - Ya, terapkan pemeriksaan tambahan dalam pengendali peristiwa Anda untuk menentukan kriteria substitusi.
+**Bisakah saya menyesuaikan font mana yang diganti?**  
+Ya, terapkan pemeriksaan tambahan dalam pengendali peristiwa Anda untuk menentukan kriteria substitusi.
 
-3. **Apa yang harus saya lakukan jika penggantian font tidak berfungsi seperti yang diharapkan?**
-   - Pastikan Aspose.PDF terinstal dan direferensikan dengan benar dalam proyek Anda.
+**Apa yang harus saya lakukan jika penggantian font tidak berfungsi seperti yang diharapkan?**  
+Pastikan Aspose.PDF terinstal dan direferensikan dengan benar dalam proyek Anda.
 
-4. **Bagaimana penggantian font memengaruhi tampilan dokumen?**
-   - Font pengganti mungkin sedikit mengubah tata letak visual, jadi pilihlah pengganti dengan hati-hati.
+**Bagaimana penggantian font memengaruhi tampilan dokumen?**  
+Font pengganti mungkin sedikit mengubah tata letak visual, jadi pilihlah pengganti dengan hati-hati.
 
-5. **Apakah ada cara untuk mengembalikan penggantian yang telah diterapkan?**
-   - Penggantian font tidak dapat dibatalkan dalam Aspose.PDF; rencanakan dengan tepat dan catat perubahan untuk referensi.
+**Apakah ada cara untuk mengembalikan penggantian yang telah diterapkan?**  
+Penggantian font tidak dapat dibatalkan dalam Aspose.PDF; rencanakan dengan tepat dan catat perubahan untuk referensi.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

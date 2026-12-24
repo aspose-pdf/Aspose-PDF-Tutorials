@@ -143,16 +143,20 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet különb�
 
 ## GYIK szekció
 
-1. **Használhatok JavaScriptet az összes PDF-megjelenítőben?**
-   - A legtöbb modern PDF-megjelenítő támogatja az alapvető JavaScriptet, de a funkciók eltérőek lehetnek.
-2. **Van-e korlátja a használható JavaScript bonyolultságának?**
-   - Az egyszerűbb szkriptek nagyobb valószínűséggel működnek különböző platformokon; az összetett szkriptek kompatibilitási problémákba ütközhetnek.
-3. **Hogyan tudok JavaScript hibákat hibakeresni egy PDF-ben?**
-   - Használd a PDF-megjelenítődben elérhető fejlesztői eszközöket, vagy először teszteld a szkripteket egy elszigetelt környezetben.
-4. **Milyen egyéb műveleteket válthat ki a JavaScript a PDF-ekben?**
-   - A riasztások mellett URL-eket is megnyithat, különböző dokumentumszakaszokra navigálhat, és sok mást is tehet.
-5. **Használhatom az Aspose.PDF for .NET fájlt felhőalapú tárolási megoldásokkal?**
-   - Igen, az Aspose.PDF integrálása felhőalapú tárolási API-kkal lehetséges a dokumentumkezelés fejlesztése érdekében.
+**Használhatok JavaScriptet az összes PDF-megjelenítőben?**  
+A legtöbb modern PDF-megjelenítő támogatja az alapvető JavaScriptet, de a funkciók eltérőek lehetnek.
+
+**Van-e korlátja a használható JavaScript bonyolultságának?**  
+Az egyszerűbb szkriptek nagyobb valószínűséggel működnek különböző platformokon; az összetett szkriptek kompatibilitási problémákba ütközhetnek.
+
+**Hogyan tudok JavaScript hibákat hibakeresni egy PDF-ben?**  
+Használd a PDF-megjelenítődben elérhető fejlesztői eszközöket, vagy először teszteld a szkripteket egy elszigetelt környezetben.
+
+**Milyen egyéb műveleteket válthat ki a JavaScript a PDF-ekben?**  
+A riasztások mellett URL-eket is megnyithat, különböző dokumentumszakaszokra navigálhat, és sok mást is tehet.
+
+**Használhatom az Aspose.PDF for .NET fájlt felhőalapú tárolási megoldásokkal?**  
+Igen, az Aspose.PDF integrálása felhőalapú tárolási API-kkal lehetséges a dokumentumkezelés fejlesztése érdekében.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

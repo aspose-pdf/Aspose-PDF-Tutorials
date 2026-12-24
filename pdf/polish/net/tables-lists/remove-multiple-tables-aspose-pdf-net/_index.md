@@ -148,20 +148,21 @@ tym samouczku dowiedziałeś się, jak skutecznie usuwać wiele tabel z plików 
 Gotowy na kolejny krok? Poznaj inne funkcje Aspose.PDF, takie jak dodawanie lub modyfikowanie treści, aby jeszcze bardziej udoskonalić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Jak uzyskać bezpłatną licencję próbną na Aspose.PDF?**
-   - Odwiedzać [Strona wydania Aspose](https://releases.aspose.com/pdf/net/) aby pobrać i aktywować bezpłatną wersję próbną.
 
-2. **Czy mogę usunąć tabele ze wszystkich stron na raz?**
-   - Tak, powtórz każdą stronę, używając `pdfDocument.Pages` i zastosuj tę samą logikę do usuwania tabel.
+**Jak uzyskać bezpłatną licencję próbną na Aspose.PDF?**  
+Odwiedzać [Strona wydania Aspose](https://releases.aspose.com/pdf/net/) aby pobrać i aktywować bezpłatną wersję próbną.
 
-3. **Co zrobić, jeśli moje pliki PDF są za duże?**
-   - Rozważ optymalizację swojego przepływu pracy poprzez przetwarzanie mniejszych sekcji dokumentu na raz, aby zaoszczędzić zasoby.
+**Czy mogę usunąć tabele ze wszystkich stron na raz?**  
+Tak, powtórz każdą stronę, używając `pdfDocument.Pages` i zastosuj tę samą logikę do usuwania tabel.
 
-4. **Czy Aspose.PDF jest zgodny z platformą .NET Core?**
-   - Tak, Aspose.PDF obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
+**Co zrobić, jeśli moje pliki PDF są za duże?**  
+Rozważ optymalizację swojego przepływu pracy poprzez przetwarzanie mniejszych sekcji dokumentu na raz, aby zaoszczędzić zasoby.
 
-5. **Gdzie mogę znaleźć bardziej zaawansowane przykłady?**
-   - Badać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe instrukcje i przykłady kodu.
+**Czy Aspose.PDF jest zgodny z platformą .NET Core?**  
+Tak, Aspose.PDF obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
+
+**Gdzie mogę znaleźć bardziej zaawansowane przykłady?**  
+Badać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe instrukcje i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja**: Dowiedz się więcej o funkcjach Aspose.PDF na stronie [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/).

@@ -153,16 +153,21 @@ Aprendió a crear y validar documentos PDF etiquetados con Aspose.PDF para .NET.
 Explore las funciones avanzadas de Aspose.PDF o integre estas funcionalidades en aplicaciones más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un PDF etiquetado?**
-   - Un PDF etiquetado incluye metadatos que describen la estructura y los elementos, lo que facilita el uso de herramientas de accesibilidad como los lectores de pantalla.
-2. **¿Cómo puedo garantizar que mis archivos PDF sean accesibles?**
-   - Utilice Aspose.PDF para crear documentos estructurados con etiquetas y validarlos para garantizar su conformidad con los estándares PDF/UA.
-3. **¿Puede Aspose.PDF manejar documentos grandes de manera eficiente?**
-   - Sí, pero siempre tenga en cuenta las prácticas de gestión de memoria al procesar archivos grandes.
-4. **¿Qué pasa si mi documento no es compatible después de la validación?**
-   - Revise el archivo de registro generado durante la validación para identificar elementos no compatibles y ajustar su documento en consecuencia.
-5. **¿Hay soporte para otros idiomas además del inglés en Aspose.PDF?**
-   - Sí, configure varios atributos de idioma usando `SetLanguage` método, apoyando los estándares internacionales de accesibilidad.
+
+**¿Qué es un PDF etiquetado?**  
+Un PDF etiquetado incluye metadatos que describen la estructura y los elementos, lo que facilita el uso de herramientas de accesibilidad como los lectores de pantalla.
+
+**¿Cómo puedo garantizar que mis archivos PDF sean accesibles?**  
+Utilice Aspose.PDF para crear documentos estructurados con etiquetas y validarlos para garantizar su conformidad con los estándares PDF/UA.
+
+**¿Puede Aspose.PDF manejar documentos grandes de manera eficiente?**  
+Sí, pero siempre tenga en cuenta las prácticas de gestión de memoria al procesar archivos grandes.
+
+**¿Qué pasa si mi documento no es compatible después de la validación?**  
+Revise el archivo de registro generado durante la validación para identificar elementos no compatibles y ajustar su documento en consecuencia.
+
+**¿Hay soporte para otros idiomas además del inglés en Aspose.PDF?**  
+Sí, configure varios atributos de idioma usando `SetLanguage` método, apoyando los estándares internacionales de accesibilidad.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

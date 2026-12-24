@@ -180,20 +180,20 @@ By following this tutorial, you have learned how to convert a PDF into a binariz
 
 ## FAQ Section
 
-1. **What is the Bradley algorithm?**
-   - The Bradley algorithm is a thresholding method used in image processing to convert grayscale images into binary form, enhancing contrast by turning pixels black or white based on a calculated threshold.
+**What is the Bradley algorithm?**  
+The Bradley algorithm is a thresholding method used in image processing to convert grayscale images into binary form, enhancing contrast by turning pixels black or white based on a calculated threshold.
 
-2. **Can I process multiple PDF pages at once?**
-   - Yes, you can adjust the `TiffDevice.Process` method to handle multiple pages by specifying page ranges or iterating over all document pages.
+**Can I process multiple PDF pages at once?**  
+Yes, you can adjust the `TiffDevice.Process` method to handle multiple pages by specifying page ranges or iterating over all document pages.
 
-3. **What are some alternative compression types for TIFF images?**
-   - Besides LZW, other popular options include JPEG and ZIP, each offering different balances between file size and image quality.
+**What are some alternative compression types for TIFF images?**  
+Besides LZW, other popular options include JPEG and ZIP, each offering different balances between file size and image quality.
 
-4. **How can I troubleshoot issues with Aspose.PDF installation?**
-   - Ensure your .NET environment is correctly set up and that you have the latest version of Aspose.PDF installed. Check for any compatibility issues or missing dependencies.
+**How can I troubleshoot issues with Aspose.PDF installation?**  
+Ensure your .NET environment is correctly set up and that you have the latest version of Aspose.PDF installed. Check for any compatibility issues or missing dependencies.
 
-5. **What are some common use cases for binarized images?**
-   - Binarized images are used in OCR, image analysis, machine learning preprocessing, and digital archiving due to their simplicity and reduced data size.
+**What are some common use cases for binarized images?**  
+Binarized images are used in OCR, image analysis, machine learning preprocessing, and digital archiving due to their simplicity and reduced data size.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

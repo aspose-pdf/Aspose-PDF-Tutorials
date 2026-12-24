@@ -122,16 +122,21 @@ Gefeliciteerd! Je beheerst nu de kunst van het instellen van zoomniveaus voor bl
 - Ontdek andere aanpassingsopties die beschikbaar zijn in de Aspose.PDF-bibliotheek.
 
 ## FAQ-sectie
-1. **Hoe ga ik aan de slag met Aspose.PDF voor .NET?**
-   - Installeer via NuGet en importeer de benodigde naamruimten in uw project.
-2. **Kan ik verschillende zoomniveaus instellen voor meerdere bladwijzers?**
-   - Ja, maak aparte `OutlineItemCollection` objecten met verschillende `XYZExplicitDestination` instellingen.
-3. **Wat betekent de parameter '0' in XYZExplicitDestination?**
-   - Dit is een weergave op volledige pagina (zoomniveau 0).
-4. **Is het mogelijk om deze functie toe te passen op nieuw gemaakte PDF's?**
-   - Absoluut! Je kunt bladwijzers toevoegen en zoomniveaus instellen tijdens het maken.
-5. **Waar kan ik meer geavanceerde functies van Aspose.PDF vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor een uitgebreide gids.
+
+**Hoe ga ik aan de slag met Aspose.PDF voor .NET?**  
+Installeer via NuGet en importeer de benodigde naamruimten in uw project.
+
+**Kan ik verschillende zoomniveaus instellen voor meerdere bladwijzers?**  
+Ja, maak aparte `OutlineItemCollection` objecten met verschillende `XYZExplicitDestination` instellingen.
+
+**Wat betekent de parameter '0' in XYZExplicitDestination?**  
+Dit is een weergave op volledige pagina (zoomniveau 0).
+
+**Is het mogelijk om deze functie toe te passen op nieuw gemaakte PDF's?**  
+Absoluut! Je kunt bladwijzers toevoegen en zoomniveaus instellen tijdens het maken.
+
+**Waar kan ik meer geavanceerde functies van Aspose.PDF vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor een uitgebreide gids.
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

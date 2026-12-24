@@ -146,16 +146,20 @@ Készen állsz kipróbálni? Merülj el a projektjeidben, és nézd meg, hogyan 
 
 ## GYIK szekció
 
-1. **Mi a célja a CSS osztálynevek előtaggal való ellátásának a HTML konverzió során?**
-   - Az egyedi stílus biztosítása érdekében több konvertált dokumentumban, elkerülve az ütközéseket.
-2. **Testreszabhatom a CSS osztályok előtagját két szegmensen túl?**
-   - Igen, bármilyen karakterláncot megadhat előtagként az igényeinek megfelelően.
-3. **Hogyan kezeljem a kivételeket PDF-ből HTML-be konvertálás során?**
-   - Használj try-catch blokkokat a kivételek rögzítésére és naplózására a hibaelhárításhoz.
-4. **Lehetséges egyszerre több PDF fájlt konvertálni az Aspose.PDF segítségével?**
-   - Abszolút! A kötegelt feldolgozás megvalósítható dokumentumok egy gyűjteményén való iterációval.
-5. **Milyen rendszerkövetelmények vannak az Aspose.PDF futtatásához?**
-   - Győződjön meg róla, hogy telepítve van a .NET Framework vagy a .NET Core, és elegendő memória van a nagy fájlok kezeléséhez.
+**Mi a célja a CSS osztálynevek előtaggal való ellátásának a HTML konverzió során?**  
+Az egyedi stílus biztosítása érdekében több konvertált dokumentumban, elkerülve az ütközéseket.
+
+**Testreszabhatom a CSS osztályok előtagját két szegmensen túl?**  
+Igen, bármilyen karakterláncot megadhat előtagként az igényeinek megfelelően.
+
+**Hogyan kezeljem a kivételeket PDF-ből HTML-be konvertálás során?**  
+Használj try-catch blokkokat a kivételek rögzítésére és naplózására a hibaelhárításhoz.
+
+**Lehetséges egyszerre több PDF fájlt konvertálni az Aspose.PDF segítségével?**  
+Abszolút! A kötegelt feldolgozás megvalósítható dokumentumok egy gyűjteményén való iterációval.
+
+**Milyen rendszerkövetelmények vannak az Aspose.PDF futtatásához?**  
+Győződjön meg róla, hogy telepítve van a .NET Framework vagy a .NET Core, és elegendő memória van a nagy fájlok kezeléséhez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

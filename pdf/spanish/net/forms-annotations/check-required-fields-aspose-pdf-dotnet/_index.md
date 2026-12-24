@@ -132,16 +132,20 @@ Para explorar más a fondo, considere profundizar en otras características de A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de verificar los campos obligatorios en los archivos PDF?**
-   - Se garantiza que se proporcione toda la información necesaria antes de enviar el formulario.
-2. **¿Puedo utilizar Aspose.PDF con cualquier versión .NET?**
-   - Sí, es compatible con varias versiones, incluidas .NET Framework y .NET Core/5+.
-3. **¿Cómo manejo los errores al cargar un documento PDF?**
-   - Utilice bloques try-catch para gestionar con elegancia las excepciones durante las operaciones con archivos.
-4. **¿Existe un límite en la cantidad de campos que se pueden verificar?**
-   - No, puedes marcar tantos campos como estén presentes en tu formulario PDF.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF para .NET?**
-   - Explora el [documentación oficial](https://reference.aspose.com/pdf/net/) para guías completas y ejemplos.
+**¿Cuál es el propósito de verificar los campos obligatorios en los archivos PDF?**  
+Se garantiza que se proporcione toda la información necesaria antes de enviar el formulario.
+
+**¿Puedo utilizar Aspose.PDF con cualquier versión .NET?**  
+Sí, es compatible con varias versiones, incluidas .NET Framework y .NET Core/5+.
+
+**¿Cómo manejo los errores al cargar un documento PDF?**  
+Utilice bloques try-catch para gestionar con elegancia las excepciones durante las operaciones con archivos.
+
+**¿Existe un límite en la cantidad de campos que se pueden verificar?**  
+No, puedes marcar tantos campos como estén presentes en tu formulario PDF.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF para .NET?**  
+Explora el [documentación oficial](https://reference.aspose.com/pdf/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**: https://reference.aspose.com/pdf/net/

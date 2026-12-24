@@ -156,16 +156,21 @@ W tym samouczku nauczyłeś się, jak używać Aspose.PDF dla Java do tworzenia 
 Zachęcamy do wypróbowania tych rozwiązań w swoich projektach i przekonania się, jak mogą one odmienić sposób obsługi dokumentów!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla Java?**
-   - Jest to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF programowo przy użyciu języka Java.
-2. **Jak dodać tekst do wykresu w Aspose.PDF?**
-   - Użyj `TextFragment` Klasa umożliwiająca dodawanie adnotacji tekstowych lub etykiet w wykresach.
-3. **Czy mogę dostosować kolory poza podstawowymi opcjami, takimi jak czerwony?**
-   - Tak, możesz zdefiniować niestandardowe wartości kolorów za pomocą parametrów RGB `Color.fromRgb()` metoda.
-4. **Jakie są najczęstsze pułapki przy dodawaniu kształtów?**
-   - Upewnij się, że wymiary nie przekraczają granic strony i sprawdź, czy wszystkie elementy są prawidłowo odwoływane w strukturze dokumentu.
-5. **Jak uzyskać licencję na Aspose.PDF?**
-   - Aby skorzystać z bezpłatnej wersji próbnej, tymczasowej licencji lub opcji zakupu, postępuj zgodnie z wytycznymi na stronie internetowej.
+
+**Czym jest Aspose.PDF dla Java?**  
+Jest to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF programowo przy użyciu języka Java.
+
+**Jak dodać tekst do wykresu w Aspose.PDF?**  
+Użyj `TextFragment` Klasa umożliwiająca dodawanie adnotacji tekstowych lub etykiet w wykresach.
+
+**Czy mogę dostosować kolory poza podstawowymi opcjami, takimi jak czerwony?**  
+Tak, możesz zdefiniować niestandardowe wartości kolorów za pomocą parametrów RGB `Color.fromRgb()` metoda.
+
+**Jakie są najczęstsze pułapki przy dodawaniu kształtów?**  
+Upewnij się, że wymiary nie przekraczają granic strony i sprawdź, czy wszystkie elementy są prawidłowo odwoływane w strukturze dokumentu.
+
+**Jak uzyskać licencję na Aspose.PDF?**  
+Aby skorzystać z bezpłatnej wersji próbnej, tymczasowej licencji lub opcji zakupu, postępuj zgodnie z wytycznymi na stronie internetowej.
 
 ## Zasoby
 - [Aspose.PDF Dokumentacja Java](https://reference.aspose.com/pdf/java/)

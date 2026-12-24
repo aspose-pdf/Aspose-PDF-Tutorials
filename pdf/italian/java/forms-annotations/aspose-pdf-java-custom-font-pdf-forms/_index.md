@@ -138,16 +138,21 @@ Seguendo questa guida, hai imparato come caricare e impostare un font personaliz
 Pronti ad approfondire? Esplorate le risorse qui sotto o partecipate alle discussioni della nostra community!
 
 ## Sezione FAQ
-1. **Cosa succede se il mio font non è elencato nel repository?**
-   - Assicurati che il font sia installato sul tuo sistema oppure utilizza un font alternativo disponibile.
-2. **Posso cambiare i font per più campi contemporaneamente?**
-   - Sì, puoi scorrere i campi del modulo e applicare impostazioni simili a ciascuno di essi.
-3. **Aspose.PDF Java è gratuito?**
-   - È disponibile una versione di prova; tuttavia, per usufruire di tutte le funzionalità senza filigrane è necessaria una licenza.
-4. **Come gestisco gli errori durante la manipolazione dei PDF?**
-   - Implementare blocchi try-catch per gestire in modo efficiente le eccezioni e registrare gli errori.
-5. **Questo metodo può funzionare con altri linguaggi di programmazione supportati da Aspose.PDF?**
-   - Sì, funzionalità simili sono disponibili in .NET, C++ e altre versioni linguistiche di Aspose.PDF.
+
+**Cosa succede se il mio font non è elencato nel repository?**  
+Assicurati che il font sia installato sul tuo sistema oppure utilizza un font alternativo disponibile.
+
+**Posso cambiare i font per più campi contemporaneamente?**  
+Sì, puoi scorrere i campi del modulo e applicare impostazioni simili a ciascuno di essi.
+
+**Aspose.PDF Java è gratuito?**  
+È disponibile una versione di prova; tuttavia, per usufruire di tutte le funzionalità senza filigrane è necessaria una licenza.
+
+**Come gestisco gli errori durante la manipolazione dei PDF?**  
+Implementare blocchi try-catch per gestire in modo efficiente le eccezioni e registrare gli errori.
+
+**Questo metodo può funzionare con altri linguaggi di programmazione supportati da Aspose.PDF?**  
+Sì, funzionalità simili sono disponibili in .NET, C++ e altre versioni linguistiche di Aspose.PDF.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

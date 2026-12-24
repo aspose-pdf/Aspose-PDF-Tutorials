@@ -159,16 +159,21 @@ En suivant ce guide, vous avez appris à créer un document PDF et à l'enrichir
 Essayez d’implémenter ces techniques dans vos projets et voyez comment elles transforment l’engagement des utilisateurs !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque complète qui permet aux développeurs de créer, modifier, convertir et restituer des documents PDF par programmation à l'aide de .NET.
-2. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez la CLI .NET ou la console du gestionnaire de packages comme décrit dans la section de configuration.
-3. **Les infobulles peuvent-elles être davantage personnalisées ?**
-   - Oui, vous pouvez personnaliser l’apparence et le comportement des info-bulles en ajustant les propriétés de ButtonField.
-4. **Y a-t-il une limite au nombre d’infobulles que je peux ajouter ?**
-   - Bien qu'il n'y ait pas de limite explicite, les performances peuvent se dégrader en cas d'utilisation excessive ; optimisez si nécessaire.
-5. **Où puis-je trouver des fonctionnalités plus avancées dans Aspose.PDF ?**
-   - Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides détaillés et des références API.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque complète qui permet aux développeurs de créer, modifier, convertir et restituer des documents PDF par programmation à l'aide de .NET.
+
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez la CLI .NET ou la console du gestionnaire de packages comme décrit dans la section de configuration.
+
+**Les infobulles peuvent-elles être davantage personnalisées ?**  
+Oui, vous pouvez personnaliser l’apparence et le comportement des info-bulles en ajustant les propriétés de ButtonField.
+
+**Y a-t-il une limite au nombre d’infobulles que je peux ajouter ?**  
+Bien qu'il n'y ait pas de limite explicite, les performances peuvent se dégrader en cas d'utilisation excessive ; optimisez si nécessaire.
+
+**Où puis-je trouver des fonctionnalités plus avancées dans Aspose.PDF ?**  
+Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides détaillés et des références API.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

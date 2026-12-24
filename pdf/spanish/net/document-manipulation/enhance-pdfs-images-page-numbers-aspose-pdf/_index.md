@@ -147,16 +147,20 @@ Siguiendo este tutorial, ya sabe cómo agregar imágenes y números de página a
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia temporal para Aspose.PDF?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones.
-2. **¿Puedo agregar varias imágenes a un encabezado PDF?**
-   - Sí, simplemente crea más `Image` objetos y agregarlos a la `header.Paragraphs`.
-3. **¿Qué pasa si la ruta de mi archivo de imagen es incorrecta?**
-   - Asegúrese de que la ruta especificada sea correcta y accesible desde el entorno de ejecución de su aplicación.
-4. **¿Cómo puedo garantizar que los números de página se actualicen dinámicamente en todas las páginas?**
-   - El `$p of $P` sintaxis en el `TextFragment` garantiza una actualización dinámica para cada página.
-5. **¿Es posible cambiar la fuente y el tamaño del texto del número de página?**
-   - Sí, personaliza tu `TextFragment` con diferentes fuentes y tamaños utilizando propiedades como `txt.TextState.FontSize`.
+**¿Cómo obtengo una licencia temporal para Aspose.PDF?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones.
+
+**¿Puedo agregar varias imágenes a un encabezado PDF?**  
+Sí, simplemente crea más `Image` objetos y agregarlos a la `header.Paragraphs`.
+
+**¿Qué pasa si la ruta de mi archivo de imagen es incorrecta?**  
+Asegúrese de que la ruta especificada sea correcta y accesible desde el entorno de ejecución de su aplicación.
+
+**¿Cómo puedo garantizar que los números de página se actualicen dinámicamente en todas las páginas?**  
+El `$p of $P` sintaxis en el `TextFragment` garantiza una actualización dinámica para cada página.
+
+**¿Es posible cambiar la fuente y el tamaño del texto del número de página?**  
+Sí, personaliza tu `TextFragment` con diferentes fuentes y tamaños utilizando propiedades como `txt.TextState.FontSize`.
 
 ## Recursos
 

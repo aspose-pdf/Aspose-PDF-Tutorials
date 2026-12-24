@@ -147,20 +147,20 @@ Gotowy do wdrożenia tych rozwiązań? Zacznij eksperymentować i zobacz, jak mo
 
 ## Sekcja FAQ
 
-1. **Czym jest licencja licznikowa w pliku Aspose.PDF?**
-   - Licencja licznikowa ogranicza użytkowanie na podstawie określonych parametrów, umożliwiając okres próbny z ograniczeniami.
-   
-2. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak opisano powyżej.
+**Czym jest licencja licznikowa w pliku Aspose.PDF?**  
+Licencja licznikowa ogranicza użytkowanie na podstawie określonych parametrów, umożliwiając okres próbny z ograniczeniami.
 
-3. **Czy mogę używać Aspose.PDF bez licencji?**
-   - Tak, ale napotkasz ograniczenia dotyczące oceny, takie jak znaki wodne i limity przetwarzania stron.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak opisano powyżej.
 
-4. **Jak pobrać metadane z pliku PDF za pomocą Aspose.PDF?**
-   - Użyj `Document.Info` właściwość umożliwiająca dostęp do różnych szczegółów dokumentu, takich jak autor lub data utworzenia.
+**Czy mogę używać Aspose.PDF bez licencji?**  
+Tak, ale napotkasz ograniczenia dotyczące oceny, takie jak znaki wodne i limity przetwarzania stron.
 
-5. **Czy Aspose.PDF obsługuje platformę .NET Core?**
-   - Tak, Aspose.PDF jest zgodny z .NET Standard i dlatego działa w projektach .NET Core.
+**Jak pobrać metadane z pliku PDF za pomocą Aspose.PDF?**  
+Użyj `Document.Info` właściwość umożliwiająca dostęp do różnych szczegółów dokumentu, takich jak autor lub data utworzenia.
+
+**Czy Aspose.PDF obsługuje platformę .NET Core?**  
+Tak, Aspose.PDF jest zgodny z .NET Standard i dlatego działa w projektach .NET Core.
 
 ## Zasoby
 

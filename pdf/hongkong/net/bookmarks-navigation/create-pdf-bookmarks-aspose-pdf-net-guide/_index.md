@@ -116,16 +116,21 @@ bookmarkEditor.Save(dataDir + "CreateBookmarks-PagesProperties_out.pdf");
 準備好嘗試了嗎？前往 [Aspose 的文檔](https://reference.aspose.com/pdf/net/) 取得更多資源和支援選項。
 
 ## 常見問題部分
-1. **使用 Aspose.PDF .NET 作為書籤的主要目的是什麼？**
-   - 在 .NET 環境中以程式設計方式有效地新增、編輯或管理 PDF 書籤。
-2. **我可以自訂書籤的顏色和樣式嗎？**
-   - 是的，您可以在建立書籤時指定顏色和其他屬性。
-3. **是否可以使用 Aspose.PDF 建立巢狀書籤？**
-   - 絕對地！您可以按層次結構建立書籤，以便更好地導航。
-4. **如何處理 PDF 處理過程中的錯誤？**
-   - 在操作周圍實作 try-catch 區塊以優雅地管理異常。
-5. **Aspose.PDF 可以在雲端環境中使用嗎？**
-   - 是的，Aspose 提供雲端 API，支援在雲端應用程式中進行 PDF 操作。
+
+**使用 Aspose.PDF .NET 作為書籤的主要目的是什麼？**  
+在 .NET 環境中以程式設計方式有效地新增、編輯或管理 PDF 書籤。
+
+**我可以自訂書籤的顏色和樣式嗎？**  
+是的，您可以在建立書籤時指定顏色和其他屬性。
+
+**是否可以使用 Aspose.PDF 建立巢狀書籤？**  
+絕對地！您可以按層次結構建立書籤，以便更好地導航。
+
+**如何處理 PDF 處理過程中的錯誤？**  
+在操作周圍實作 try-catch 區塊以優雅地管理異常。
+
+**Aspose.PDF 可以在雲端環境中使用嗎？**  
+是的，Aspose 提供雲端 API，支援在雲端應用程式中進行 PDF 操作。
 
 ## 資源
 - [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)

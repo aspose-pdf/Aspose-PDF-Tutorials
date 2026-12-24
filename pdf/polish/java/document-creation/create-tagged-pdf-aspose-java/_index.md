@@ -169,16 +169,21 @@ Tworzenie i konfigurowanie oznaczonych plików PDF przy użyciu Aspose.PDF dla J
 Następne kroki obejmują eksperymentowanie z bardziej zaawansowanymi funkcjami Aspose.PDF lub integrowanie go z większymi projektami. Przeglądaj dodatkowe zasoby i fora, aby pogłębić swoje zrozumienie.
 
 ## Sekcja FAQ
-1. **Czym jest plik PDF z tagami?**
-   - Oznaczony plik PDF zawiera uporządkowane informacje ułatwiające dostęp czytnikom ekranu.
-2. **Jak uzyskać tymczasową licencję Aspose.PDF?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o tymczasową licencję.
-3. **Czy mogę używać Aspose.PDF z innymi językami programowania?**
-   - Tak, Aspose.PDF jest dostępny dla .NET i C++. Sprawdź ich dokumentację, aby uzyskać więcej szczegółów.
-4. **Jakie są korzyści ze stosowania Aspose.PDF?**
-   - Oferuje rozbudowane możliwości edycji plików PDF, kładąc nacisk na dostępność i łatwość użytkowania.
-5. **Jak rozwiązywać problemy z plikiem Aspose.PDF w języku Java?**
-   - Wykorzystaj [Forum Aspose](https://forum.aspose.com/c/pdf/10) aby uzyskać wsparcie i wskazówki dotyczące rozwiązywania problemów.
+
+**Czym jest plik PDF z tagami?**  
+Oznaczony plik PDF zawiera uporządkowane informacje ułatwiające dostęp czytnikom ekranu.
+
+**Jak uzyskać tymczasową licencję Aspose.PDF?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o tymczasową licencję.
+
+**Czy mogę używać Aspose.PDF z innymi językami programowania?**  
+Tak, Aspose.PDF jest dostępny dla .NET i C++. Sprawdź ich dokumentację, aby uzyskać więcej szczegółów.
+
+**Jakie są korzyści ze stosowania Aspose.PDF?**  
+Oferuje rozbudowane możliwości edycji plików PDF, kładąc nacisk na dostępność i łatwość użytkowania.
+
+**Jak rozwiązywać problemy z plikiem Aspose.PDF w języku Java?**  
+Wykorzystaj [Forum Aspose](https://forum.aspose.com/c/pdf/10) aby uzyskać wsparcie i wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/)

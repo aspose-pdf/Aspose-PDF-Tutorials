@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 Optimizar archivos PDF con Aspose.PDF para .NET es un proceso sencillo que mejora significativamente el rendimiento web. Siguiendo esta guía, podrá garantizar que sus archivos PDF sean ágiles y carguen rápidamente en todas las plataformas. Para explorar más a fondo las capacidades de Aspose.PDF, considere consultar su extensa documentación o experimentar con otras funciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF?**
-   Aspose.PDF es una potente biblioteca para crear, editar y manipular archivos PDF en aplicaciones .NET.
-2. **¿Puedo utilizar Aspose.PDF en entornos Windows y Linux?**
-   Sí, Aspose.PDF admite el desarrollo multiplataforma con .NET Core.
-3. **¿Cuanto cuesta la licencia?**
-   El precio varía según las necesidades de uso; consultar [Página de compra de Aspose](https://purchase.aspose.com/buy) Para más detalles.
-4. **¿Hay alguna forma de probar Aspose.PDF antes de comprarlo?**
-   Está disponible una prueba gratuita de 30 días, que permite el acceso a todas las funciones durante el período de evaluación.
-5. **¿Puedo integrar Aspose.PDF con servicios en la nube?**
-   Sí, Aspose ofrece API que funcionan perfectamente con varias plataformas en la nube para una mejor gestión de documentos.
+
+**¿Qué es Aspose.PDF?**  
+Aspose.PDF es una potente biblioteca para crear, editar y manipular archivos PDF en aplicaciones .NET.
+
+**¿Puedo utilizar Aspose.PDF en entornos Windows y Linux?**  
+Sí, Aspose.PDF admite el desarrollo multiplataforma con .NET Core.
+
+**¿Cuanto cuesta la licencia?**  
+El precio varía según las necesidades de uso; consultar [Página de compra de Aspose](https://purchase.aspose.com/buy) Para más detalles.
+
+**¿Hay alguna forma de probar Aspose.PDF antes de comprarlo?**  
+Está disponible una prueba gratuita de 30 días, que permite el acceso a todas las funciones durante el período de evaluación.
+
+**¿Puedo integrar Aspose.PDF con servicios en la nube?**  
+Sí, Aspose ofrece API que funcionan perfectamente con varias plataformas en la nube para una mejor gestión de documentos.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

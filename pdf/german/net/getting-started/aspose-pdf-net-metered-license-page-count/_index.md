@@ -147,20 +147,20 @@ Sind Sie bereit für die Implementierung dieser Lösungen? Experimentieren Sie n
 
 ## FAQ-Bereich
 
-1. **Was ist eine gemessene Lizenz in Aspose.PDF?**
-   - Eine mengengeregelte Lizenz beschränkt die Nutzung auf Grundlage festgelegter Parameter und ermöglicht eine Testversion mit Einschränkungen.
-   
-2. **Wie installiere ich Aspose.PDF für .NET?**
-   - Verwenden Sie den NuGet-Paketmanager oder die .NET-CLI wie oben beschrieben.
+**Was ist eine gemessene Lizenz in Aspose.PDF?**  
+Eine mengengeregelte Lizenz beschränkt die Nutzung auf Grundlage festgelegter Parameter und ermöglicht eine Testversion mit Einschränkungen.
 
-3. **Kann ich Aspose.PDF ohne Lizenz verwenden?**
-   - Ja, allerdings gelten bei der Auswertung Einschränkungen wie Wasserzeichen und Seitenverarbeitungslimits.
+**Wie installiere ich Aspose.PDF für .NET?**  
+Verwenden Sie den NuGet-Paketmanager oder die .NET-CLI wie oben beschrieben.
 
-4. **Wie rufe ich mit Aspose.PDF Metadaten aus einer PDF-Datei ab?**
-   - Verwenden Sie die `Document.Info` Eigenschaft, um auf verschiedene Dokumentdetails wie Autor oder Erstellungsdatum zuzugreifen.
+**Kann ich Aspose.PDF ohne Lizenz verwenden?**  
+Ja, allerdings gelten bei der Auswertung Einschränkungen wie Wasserzeichen und Seitenverarbeitungslimits.
 
-5. **Gibt es Unterstützung für .NET Core mit Aspose.PDF?**
-   - Ja, Aspose.PDF ist mit .NET Standard kompatibel und funktioniert daher in .NET Core-Projekten.
+**Wie rufe ich mit Aspose.PDF Metadaten aus einer PDF-Datei ab?**  
+Verwenden Sie die `Document.Info` Eigenschaft, um auf verschiedene Dokumentdetails wie Autor oder Erstellungsdatum zuzugreifen.
+
+**Gibt es Unterstützung für .NET Core mit Aspose.PDF?**  
+Ja, Aspose.PDF ist mit .NET Standard kompatibel und funktioniert daher in .NET Core-Projekten.
 
 ## Ressourcen
 

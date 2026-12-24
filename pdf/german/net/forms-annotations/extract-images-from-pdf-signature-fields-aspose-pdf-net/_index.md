@@ -145,16 +145,21 @@ In diesem Tutorial haben wir untersucht, wie man mit Aspose.PDF für .NET Bilder
 **Nächste Schritte:** Erwägen Sie die Erkundung erweiterter Funktionen von Aspose.PDF für .NET, wie z. B. das Ausfüllen von Formularen oder das digitale Signieren, um Ihre PDF-Verarbeitungsfunktionen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Kann ich Bilder aus Nicht-Signaturfeldern extrahieren?**
-   - Ja, aber Sie müssen den Code anpassen, um verschiedene Feldtypen anzusprechen.
-2. **In welchen Formaten kann ich extrahierte Bilder speichern?**
-   - Sie können jedes unterstützte Bildformat (JPEG, PNG usw.) auswählen mit `System.Drawing.Imaging.ImageFormat`.
-3. **Wie gehe ich mit mehreren Signaturfeldern mit Bildern um?**
-   - Durchlaufen Sie jedes Feld und wenden Sie die Extraktionslogik auf jedes anwendbare an `SignatureField`.
-4. **Ist die Nutzung von Aspose.PDF für .NET kostenlos?**
-   - Es gibt eine kostenlose Testversion, für die erweiterte oder kommerzielle Nutzung benötigen Sie jedoch möglicherweise eine Lizenz.
-5. **Was passiert, wenn bei großen PDF-Dateien Leistungsprobleme auftreten?**
-   - Erwägen Sie die Optimierung der Ressourcennutzung und die Stapelverarbeitung von Dokumenten.
+
+**Kann ich Bilder aus Nicht-Signaturfeldern extrahieren?**  
+Ja, aber Sie müssen den Code anpassen, um verschiedene Feldtypen anzusprechen.
+
+**In welchen Formaten kann ich extrahierte Bilder speichern?**  
+Sie können jedes unterstützte Bildformat (JPEG, PNG usw.) auswählen mit `System.Drawing.Imaging.ImageFormat`.
+
+**Wie gehe ich mit mehreren Signaturfeldern mit Bildern um?**  
+Durchlaufen Sie jedes Feld und wenden Sie die Extraktionslogik auf jedes anwendbare an `SignatureField`.
+
+**Ist die Nutzung von Aspose.PDF für .NET kostenlos?**  
+Es gibt eine kostenlose Testversion, für die erweiterte oder kommerzielle Nutzung benötigen Sie jedoch möglicherweise eine Lizenz.
+
+**Was passiert, wenn bei großen PDF-Dateien Leistungsprobleme auftreten?**  
+Erwägen Sie die Optimierung der Ressourcennutzung und die Stapelverarbeitung von Dokumenten.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -183,20 +183,20 @@ Hãy thử triển khai đặc quyền tài liệu trong dự án tiếp theo c�
 
 ### Những câu hỏi thường gặp
 
-1. **DocumentPrivilege là gì?**
-   - Đây là lớp trong Aspose.PDF cho phép bạn xác định những hành động được phép thực hiện trên tài liệu PDF.
+**DocumentPrivilege là gì?**  
+Đây là lớp trong Aspose.PDF cho phép bạn xác định những hành động được phép thực hiện trên tài liệu PDF.
 
-2. **Tôi có thể cho phép người dùng cụ thể truy cập vào một số phần nhất định của tệp PDF không?**
-   - Có, bằng cách thiết lập các quyền phù hợp và sử dụng tính năng bảo vệ bằng mật khẩu.
+**Tôi có thể cho phép người dùng cụ thể truy cập vào một số phần nhất định của tệp PDF không?**  
+Có, bằng cách thiết lập các quyền phù hợp và sử dụng tính năng bảo vệ bằng mật khẩu.
 
-3. **Tôi phải xử lý lỗi như thế nào khi áp dụng quyền?**
-   - Kiểm tra các trường hợp ngoại lệ trong `bindPdf` hoặc `setPrivilege` hoạt động và đảm bảo đường dẫn tệp của bạn là chính xác.
+**Tôi phải xử lý lỗi như thế nào khi áp dụng quyền?**  
+Kiểm tra các trường hợp ngoại lệ trong `bindPdf` hoặc `setPrivilege` hoạt động và đảm bảo đường dẫn tệp của bạn là chính xác.
 
-4. **Có thể thay đổi quyền sau khi chia sẻ tài liệu không?**
-   - Có, nhưng ban đầu bạn sẽ cần thiết lập các quyền phù hợp hoặc sửa đổi chúng bằng các tính năng của Aspose.PDF.
+**Có thể thay đổi quyền sau khi chia sẻ tài liệu không?**  
+Có, nhưng ban đầu bạn sẽ cần thiết lập các quyền phù hợp hoặc sửa đổi chúng bằng các tính năng của Aspose.PDF.
 
-5. **Thiết lập quyền tác động thế nào đến kích thước PDF?**
-   - Thiết lập quyền không ảnh hưởng đáng kể đến kích thước tệp; chúng chủ yếu thay đổi siêu dữ liệu.
+**Thiết lập quyền tác động thế nào đến kích thước PDF?**  
+Thiết lập quyền không ảnh hưởng đáng kể đến kích thước tệp; chúng chủ yếu thay đổi siêu dữ liệu.
 
 ## Tài nguyên
 

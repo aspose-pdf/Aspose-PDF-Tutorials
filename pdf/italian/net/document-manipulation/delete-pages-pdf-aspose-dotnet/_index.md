@@ -143,16 +143,21 @@ Eliminare pagine specifiche da un PDF è semplice con Aspose.PDF per .NET. Segue
 Sentiti libero di provare a implementare questa soluzione nella tua prossima applicazione .NET!
 
 ## Sezione FAQ
-1. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Utilizzare pratiche che consentano di utilizzare molta memoria, ad esempio elaborando i documenti pagina per pagina, quando possibile.
-2. **Posso eliminare pagine da più PDF contemporaneamente?**
-   - Sì, esegui un'iterazione su una raccolta di PDF e applica il processo di eliminazione a ciascuno di essi.
-3. **Cosa succede se la mia licenza sta per scadere durante lo sviluppo?**
-   - Estendi il periodo di prova o acquista una licenza temporanea per un accesso ininterrotto.
-4. **Come posso risolvere gli errori relativi al percorso dei file?**
-   - Verificare che i percorsi siano corretti e accessibili e utilizzare percorsi assoluti per evitare ambiguità.
-5. **Posso integrare Aspose.PDF con i servizi cloud?**
-   - Sì, Aspose offre API cloud che consentono l'integrazione con varie piattaforme cloud.
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Utilizzare pratiche che consentano di utilizzare molta memoria, ad esempio elaborando i documenti pagina per pagina, quando possibile.
+
+**Posso eliminare pagine da più PDF contemporaneamente?**  
+Sì, esegui un'iterazione su una raccolta di PDF e applica il processo di eliminazione a ciascuno di essi.
+
+**Cosa succede se la mia licenza sta per scadere durante lo sviluppo?**  
+Estendi il periodo di prova o acquista una licenza temporanea per un accesso ininterrotto.
+
+**Come posso risolvere gli errori relativi al percorso dei file?**  
+Verificare che i percorsi siano corretti e accessibili e utilizzare percorsi assoluti per evitare ambiguità.
+
+**Posso integrare Aspose.PDF con i servizi cloud?**  
+Sì, Aspose offre API cloud che consentono l'integrazione con varie piattaforme cloud.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.PDF per .NET](https://reference.aspose.com/pdf/net/)

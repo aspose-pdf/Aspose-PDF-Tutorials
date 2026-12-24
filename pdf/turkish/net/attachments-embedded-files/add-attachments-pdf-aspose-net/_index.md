@@ -129,20 +129,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF'lere eklerin nasıl eklenece�
 Sonraki adımlar arasında diğer belge düzenleme yöntemlerini denemek ve Aspose.PDF'in sunduğu gelişmiş yetenekleri keşfetmek yer alıyor.
 
 ## SSS Bölümü
-1. **Tek bir PDF'e birden fazla ek nasıl eklerim?**
-   - Kullanın `AddDocumentAttachment` Eklemek istediğiniz her dosya için yöntemi yinelemeli olarak uygulayın.
 
-2. **URL'lerden doğrudan dosya ekleyebilir miyim?**
-   - Öncelikle içeriği eklemeden önce yerel olarak bir akışa veya dosyaya indirin.
+**Tek bir PDF'e birden fazla ek nasıl eklerim?**  
+Kullanın `AddDocumentAttachment` Eklemek istediğiniz her dosya için yöntemi yinelemeli olarak uygulayın.
 
-3. **Aspose.PDF ile PDF'e hangi tür dosyalar eklenebilir?**
-   - İşletim sisteminiz ve .NET ortamınız tarafından desteklendiği sürece her türlü dosya türünü ekleyebilirsiniz.
+**URL'lerden doğrudan dosya ekleyebilir miyim?**  
+Öncelikle içeriği eklemeden önce yerel olarak bir akışa veya dosyaya indirin.
 
-4. **Aspose.PDF'de ekler için bir boyut sınırı var mı?**
-   - Belirli bir sınır olmamakla birlikte, disk alanı ve bellek gibi pratik kısıtlamalar kullandığınız ek boyutlarını yönlendirmelidir.
+**Aspose.PDF ile PDF'e hangi tür dosyalar eklenebilir?**  
+İşletim sisteminiz ve .NET ortamınız tarafından desteklendiği sürece her türlü dosya türünü ekleyebilirsiniz.
 
-5. **Aspose.PDF kullanarak bir PDF'den eki nasıl kaldırabilirim?**
-   - Kullanın `PdfContentEditor` belgeyi açmak ve çağırmak için sınıf `RemoveAttachments()` tüm ekleri temizlemek veya belirli bir eki isme göre belirtmek için.
+**Aspose.PDF'de ekler için bir boyut sınırı var mı?**  
+Belirli bir sınır olmamakla birlikte, disk alanı ve bellek gibi pratik kısıtlamalar kullandığınız ek boyutlarını yönlendirmelidir.
+
+**Aspose.PDF kullanarak bir PDF'den eki nasıl kaldırabilirim?**  
+Kullanın `PdfContentEditor` belgeyi açmak ve çağırmak için sınıf `RemoveAttachments()` tüm ekleri temizlemek veya belirli bir eki isme göre belirtmek için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

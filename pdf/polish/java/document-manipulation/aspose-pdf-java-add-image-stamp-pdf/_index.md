@@ -167,20 +167,20 @@ Gotowy, aby to wypróbować? Zastosuj te techniki w swoich projektach i podnieś
 
 ## Sekcja FAQ
 
-1. **W jaki sposób mogę dodatkowo dostosować wygląd pieczątki obrazkowej?**
-   - Poznaj więcej opcji konfiguracji, takich jak style obramowań, dostosowania kolorów i ustawienia wyrównania.
+**W jaki sposób mogę dodatkowo dostosować wygląd pieczątki obrazkowej?**  
+Poznaj więcej opcji konfiguracji, takich jak style obramowań, dostosowania kolorów i ustawienia wyrównania.
 
-2. **Czy mogę nakleić kilka znaczków na raz?**
-   - Tak, przejrzyj strony i dodaj do każdej z nich różne znaczki, jeśli zajdzie taka potrzeba.
+**Czy mogę nakleić kilka znaczków na raz?**  
+Tak, przejrzyj strony i dodaj do każdej z nich różne znaczki, jeśli zajdzie taka potrzeba.
 
-3. **Co zrobić, jeśli moje pliki PDF są bardzo duże?**
-   - Rozważ przetwarzanie ich w częściach lub skorzystanie z metod Aspose, które oszczędzają pamięć.
+**Co zrobić, jeśli moje pliki PDF są bardzo duże?**  
+Rozważ przetwarzanie ich w częściach lub skorzystanie z metod Aspose, które oszczędzają pamięć.
 
-4. **Czy istnieje limit na liczbę pieczątek graficznych, których mogę użyć?**
-   - Brak ograniczeń, ale wydajność może się różnić w zależności od rozmiaru i złożoności dokumentu.
+**Czy istnieje limit na liczbę pieczątek graficznych, których mogę użyć?**  
+Brak ograniczeń, ale wydajność może się różnić w zależności od rozmiaru i złożoności dokumentu.
 
-5. **Jak radzić sobie z wyjątkami podczas stemplowania?**
-   - Wdrożenie prawidłowej obsługi wyjątków w celu wychwytywania i rozwiązywania problemów, takich jak błędy dostępu do plików lub nieprawidłowe ścieżki.
+**Jak radzić sobie z wyjątkami podczas stemplowania?**  
+Wdrożenie prawidłowej obsługi wyjątków w celu wychwytywania i rozwiązywania problemów, takich jak błędy dostępu do plików lub nieprawidłowe ścieżki.
 
 ## Zasoby
 

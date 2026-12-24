@@ -151,16 +151,20 @@ Redo att börja? Gå till [Aspose-dokumentation](https://reference.aspose.com/pd
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.PDF för .NET till?**
-   - Aspose.PDF för .NET är ett kraftfullt bibliotek för att skapa, modifiera och extrahera data från PDF-dokument i C#-applikationer.
-2. **Kan jag extrahera värden från lösenordsskyddade PDF-filer?**
-   - Ja, men du måste först låsa upp dokumentet med hjälp av Aspose.PDFs dekrypteringsfunktioner.
-3. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Använd batchbehandling och säkerställ korrekt minneshantering med `Dispose()` samtal.
-4. **Vilka typer av formulärfält kan extraheras?**
-   - Alla standardformulärfälttyper, inklusive textrutor, radioknappar, kryssrutor med mera.
-5. **Är Aspose.PDF för .NET lämplig för kommersiellt bruk?**
-   - Absolut, men se till att du har en lämplig licens för dina användningsbehov.
+**Vad används Aspose.PDF för .NET till?**  
+Aspose.PDF för .NET är ett kraftfullt bibliotek för att skapa, modifiera och extrahera data från PDF-dokument i C#-applikationer.
+
+**Kan jag extrahera värden från lösenordsskyddade PDF-filer?**  
+Ja, men du måste först låsa upp dokumentet med hjälp av Aspose.PDFs dekrypteringsfunktioner.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd batchbehandling och säkerställ korrekt minneshantering med `Dispose()` samtal.
+
+**Vilka typer av formulärfält kan extraheras?**  
+Alla standardformulärfälttyper, inklusive textrutor, radioknappar, kryssrutor med mera.
+
+**Är Aspose.PDF för .NET lämplig för kommersiellt bruk?**  
+Absolut, men se till att du har en lämplig licens för dina användningsbehov.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/pdf/net/)

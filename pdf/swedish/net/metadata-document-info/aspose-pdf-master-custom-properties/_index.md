@@ -131,16 +131,21 @@ I den här handledningen har du lärt dig hur du hämtar och anger anpassade ege
 Utforska vidare genom att integrera dessa tekniker i dina befintliga projekt eller experimentera med ytterligare funktioner som erbjuds av Aspose.PDF.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.PDF för att redigera PDF-innehåll?**
-   - Ja, det tillhandahåller omfattande verktyg för att redigera text och andra element i ett PDF-dokument.
-2. **Finns det stöd för batchbehandling av PDF-filer?**
-   - Absolut! Du kan automatisera hanteringen av anpassade egenskaper över flera dokument effektivt.
-3. **Hur hanterar Aspose.PDF krypterade PDF-filer?**
-   - Den stöder operationer på krypterade filer, förutsatt att du har nödvändiga behörigheter eller lösenord.
-4. **Vilka är några vanliga problem med att ange metainformation?**
-   - Se till att dina egenskapsnycklar inte står i konflikt med befintliga attribut för att förhindra dataförlust.
-5. **Kan jag använda Aspose.PDF i en molnmiljö?**
-   - Ja, den är kompatibel med olika molnplattformar, vilket gör den mångsidig för moderna utvecklingsbehov.
+
+**Kan jag använda Aspose.PDF för att redigera PDF-innehåll?**  
+Ja, det tillhandahåller omfattande verktyg för att redigera text och andra element i ett PDF-dokument.
+
+**Finns det stöd för batchbehandling av PDF-filer?**  
+Absolut! Du kan automatisera hanteringen av anpassade egenskaper över flera dokument effektivt.
+
+**Hur hanterar Aspose.PDF krypterade PDF-filer?**  
+Den stöder operationer på krypterade filer, förutsatt att du har nödvändiga behörigheter eller lösenord.
+
+**Vilka är några vanliga problem med att ange metainformation?**  
+Se till att dina egenskapsnycklar inte står i konflikt med befintliga attribut för att förhindra dataförlust.
+
+**Kan jag använda Aspose.PDF i en molnmiljö?**  
+Ja, den är kompatibel med olika molnplattformar, vilket gör den mångsidig för moderna utvecklingsbehov.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -149,16 +149,20 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren und da
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit verschlüsselten PDFs um?**
-   - Verwenden `Document`'S `setPassword(String password)` Methode vor dem Laden des Dokuments.
-2. **Kann ich nicht zusammenhängende Seiten extrahieren?**
-   - Ja, erstellen Sie ein neues Dokument und fügen Sie ausgewählte Seiten nacheinander hinzu.
-3. **Ist es möglich, extrahierte Seiten in verschiedenen Formaten zu speichern?**
-   - Aspose.PDF unterstützt das Speichern von Dokumenten in verschiedenen Formaten wie XPS oder Bildern.
-4. **Was sollte ich tun, wenn Leistungsprobleme auftreten?**
-   - Optimieren Sie Ihren Code, um nur die erforderlichen Seiten zu verarbeiten und den Speicher effektiv zu verwalten.
-5. **Kann diese Funktion in eine Webanwendung integriert werden?**
-   - Absolut! Sie können Aspose.PDF als Teil von Backend-Diensten in Java-basierten Webanwendungen bereitstellen.
+**Wie gehe ich mit verschlüsselten PDFs um?**  
+Verwenden `Document`'S `setPassword(String password)` Methode vor dem Laden des Dokuments.
+
+**Kann ich nicht zusammenhängende Seiten extrahieren?**  
+Ja, erstellen Sie ein neues Dokument und fügen Sie ausgewählte Seiten nacheinander hinzu.
+
+**Ist es möglich, extrahierte Seiten in verschiedenen Formaten zu speichern?**  
+Aspose.PDF unterstützt das Speichern von Dokumenten in verschiedenen Formaten wie XPS oder Bildern.
+
+**Was sollte ich tun, wenn Leistungsprobleme auftreten?**  
+Optimieren Sie Ihren Code, um nur die erforderlichen Seiten zu verarbeiten und den Speicher effektiv zu verwalten.
+
+**Kann diese Funktion in eine Webanwendung integriert werden?**  
+Absolut! Sie können Aspose.PDF als Teil von Backend-Diensten in Java-basierten Webanwendungen bereitstellen.
 
 ## Ressourcen
 

@@ -148,20 +148,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menghapus beberapa tabel dari PD
 Siap untuk melangkah ke tahap berikutnya? Jelajahi fitur-fitur Aspose.PDF lainnya, seperti menambahkan atau memodifikasi konten, untuk lebih menyempurnakan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.PDF?**
-   - Mengunjungi [Halaman Rilis Aspose](https://releases.aspose.com/pdf/net/) untuk mengunduh dan mengaktifkan versi uji coba gratis.
 
-2. **Bisakah saya menghapus tabel dari semua halaman sekaligus?**
-   - Ya, ulangi setiap halaman menggunakan `pdfDocument.Pages` dan terapkan logika yang sama untuk penghapusan tabel.
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.PDF?**  
+Mengunjungi [Halaman Rilis Aspose](https://releases.aspose.com/pdf/net/) untuk mengunduh dan mengaktifkan versi uji coba gratis.
 
-3. **Apa yang harus saya lakukan jika file PDF saya terlalu besar?**
-   - Pertimbangkan untuk mengoptimalkan alur kerja Anda dengan memproses bagian-bagian dokumen yang lebih kecil dalam satu waktu untuk menghemat sumber daya.
+**Bisakah saya menghapus tabel dari semua halaman sekaligus?**  
+Ya, ulangi setiap halaman menggunakan `pdfDocument.Pages` dan terapkan logika yang sama untuk penghapusan tabel.
 
-4. **Apakah Aspose.PDF kompatibel dengan .NET Core?**
-   - Ya, Aspose.PDF mendukung aplikasi .NET Framework dan .NET Core.
+**Apa yang harus saya lakukan jika file PDF saya terlalu besar?**  
+Pertimbangkan untuk mengoptimalkan alur kerja Anda dengan memproses bagian-bagian dokumen yang lebih kecil dalam satu waktu untuk menghemat sumber daya.
 
-5. **Di mana saya dapat menemukan contoh yang lebih maju?**
-   - Mengeksplorasi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan contoh kode.
+**Apakah Aspose.PDF kompatibel dengan .NET Core?**  
+Ya, Aspose.PDF mendukung aplikasi .NET Framework dan .NET Core.
+
+**Di mana saya dapat menemukan contoh yang lebih maju?**  
+Mengeksplorasi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi**:Pelajari lebih lanjut tentang fitur Aspose.PDF di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/).

@@ -113,16 +113,21 @@ Bạn đã thành thạo việc thêm hành động đóng tài liệu bằng As
 Các bước tiếp theo bao gồm khám phá các tính năng tương tác khác do Aspose.PDF cung cấp hoặc tích hợp chức năng này vào các hệ thống lớn hơn để nâng cao khả năng của ứng dụng.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm sao để đảm bảo các sửa đổi PDF của tôi được lưu?**
-   - Luôn luôn gọi `Save` phương pháp sau khi thực hiện thay đổi để áp dụng chúng vĩnh viễn.
-2. **Nếu JavaScript không thực thi khi đóng tài liệu thì sao?**
-   - Xác minh rằng JavaScript đã được bật trong trình xem và kiểm tra lỗi cú pháp.
-3. **Tính năng này có thể sử dụng với các thư viện Aspose khác không?**
-   - Có, nó tích hợp tốt với bộ công cụ xử lý PDF của Aspose.
-4. **Có thể thêm các hành động khác ngoài việc đóng tài liệu không?**
-   - Chắc chắn rồi! Khám phá `PdfAction` các loại như mở liên kết hoặc kích hoạt điều hướng trang.
-5. **Những biện pháp tốt nhất để quản lý tệp PDF trong các ứng dụng .NET là gì?**
-   - Sử dụng tính năng quản lý bộ nhớ đệm và bộ nhớ đệm của Aspose.PDF và cập nhật thư viện của bạn.
+
+**Làm sao để đảm bảo các sửa đổi PDF của tôi được lưu?**  
+Luôn luôn gọi `Save` phương pháp sau khi thực hiện thay đổi để áp dụng chúng vĩnh viễn.
+
+**Nếu JavaScript không thực thi khi đóng tài liệu thì sao?**  
+Xác minh rằng JavaScript đã được bật trong trình xem và kiểm tra lỗi cú pháp.
+
+**Tính năng này có thể sử dụng với các thư viện Aspose khác không?**  
+Có, nó tích hợp tốt với bộ công cụ xử lý PDF của Aspose.
+
+**Có thể thêm các hành động khác ngoài việc đóng tài liệu không?**  
+Chắc chắn rồi! Khám phá `PdfAction` các loại như mở liên kết hoặc kích hoạt điều hướng trang.
+
+**Những biện pháp tốt nhất để quản lý tệp PDF trong các ứng dụng .NET là gì?**  
+Sử dụng tính năng quản lý bộ nhớ đệm và bộ nhớ đệm của Aspose.PDF và cập nhật thư viện của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

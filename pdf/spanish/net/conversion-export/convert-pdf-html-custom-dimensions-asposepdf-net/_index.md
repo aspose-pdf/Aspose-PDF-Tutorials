@@ -175,20 +175,20 @@ Como siguiente paso, explore las características adicionales que ofrece Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Aspose.PDF para .NET es una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos PDF en aplicaciones .NET.
-   
-2. **¿Puedo personalizar el estilo del borde de la página al convertir archivos PDF a HTML?**
-   - Sí, puedes configurar diferentes estilos de borde usando `HtmlSaveOptions`.
+**¿Qué es Aspose.PDF para .NET?**  
+Aspose.PDF para .NET es una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos PDF en aplicaciones .NET.
 
-3. **¿Cómo manejo documentos PDF grandes durante la conversión?**
-   - Utilice técnicas que aprovechen mejor la memoria, como `MemoryStream` y procesamiento por lotes.
+**¿Puedo personalizar el estilo del borde de la página al convertir archivos PDF a HTML?**  
+Sí, puedes configurar diferentes estilos de borde usando `HtmlSaveOptions`.
 
-4. **¿Aspose.PDF para .NET es compatible con todas las versiones de .NET?**
-   - Es compatible con .NET Framework y .NET Core, pero siempre verifique los últimos detalles de compatibilidad en su sitio de documentación.
+**¿Cómo manejo documentos PDF grandes durante la conversión?**  
+Utilice técnicas que aprovechen mejor la memoria, como `MemoryStream` y procesamiento por lotes.
 
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda de expertos de la comunidad y del personal de Aspose.
+**¿Aspose.PDF para .NET es compatible con todas las versiones de .NET?**  
+Es compatible con .NET Framework y .NET Core, pero siempre verifique los últimos detalles de compatibilidad en su sitio de documentación.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda de expertos de la comunidad y del personal de Aspose.
 
 ## Recursos
 

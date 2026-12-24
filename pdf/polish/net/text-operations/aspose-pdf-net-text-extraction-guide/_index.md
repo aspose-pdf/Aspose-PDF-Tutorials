@@ -123,16 +123,21 @@ Rozważ zapoznanie się z dodatkowymi funkcjami, takimi jak konwersja i edycja p
 Zachęcamy do stosowania tych koncepcji w swoich projektach i zapoznania się z dalszą dokumentacją w celu odkrycia większego potencjału.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać zaszyfrowane pliki PDF za pomocą Aspose.PDF?**
-   - Użyj `Document` funkcje deszyfrowania klasy przed wyodrębnieniem tekstu.
-2. **Czy mogę wyodrębnić obrazy razem z tekstem z pliku PDF?**
-   - Tak, użyj `ImagePlacementAbsorber` do wyodrębniania obrazu wraz z tekstem.
-3. **Co zrobić, jeśli podczas wyodrębniania tekstu wystąpią problemy z formatowaniem?**
-   - Dostosuj ustawienia ekstraktora lub wstępnie przetwórz pliki PDF, aby ujednolicić formatowanie.
-4. **Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje szeroką gamę środowisk .NET, ale zawsze należy sprawdzić najnowsze informacje dotyczące zgodności.
-5. **Jak rozwiązywać typowe błędy przy wyodrębnianiu tekstu?**
-   - Uważnie przeczytaj komunikaty o błędach i skorzystaj z forum wsparcia Aspose w celu znalezienia rozwiązań.
+
+**Jak obsługiwać zaszyfrowane pliki PDF za pomocą Aspose.PDF?**  
+Użyj `Document` funkcje deszyfrowania klasy przed wyodrębnieniem tekstu.
+
+**Czy mogę wyodrębnić obrazy razem z tekstem z pliku PDF?**  
+Tak, użyj `ImagePlacementAbsorber` do wyodrębniania obrazu wraz z tekstem.
+
+**Co zrobić, jeśli podczas wyodrębniania tekstu wystąpią problemy z formatowaniem?**  
+Dostosuj ustawienia ekstraktora lub wstępnie przetwórz pliki PDF, aby ujednolicić formatowanie.
+
+**Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje szeroką gamę środowisk .NET, ale zawsze należy sprawdzić najnowsze informacje dotyczące zgodności.
+
+**Jak rozwiązywać typowe błędy przy wyodrębnianiu tekstu?**  
+Uważnie przeczytaj komunikaty o błędach i skorzystaj z forum wsparcia Aspose w celu znalezienia rozwiązań.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

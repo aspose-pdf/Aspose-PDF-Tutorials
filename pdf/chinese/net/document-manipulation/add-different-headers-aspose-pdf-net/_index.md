@@ -141,16 +141,21 @@ Console.WriteLine("\nDifferent headers added successfully.\nFile saved at " + ou
 - 探索与其他系统集成以实现自动化 PDF 处理的可能性。
 
 ## 常见问题解答部分
-1. **Aspose.PDF 用于什么？**
-   - Aspose.PDF 允许开发人员以编程方式创建、修改和操作 PDF 文档。
-2. **如何安装 Aspose.PDF？**
-   - 使用 NuGet 包管理器或命令行工具（如上面描述的 .NET CLI）。
-3. **我可以免费使用 Aspose.PDF 吗？**
-   - 是的，您可以先免费试用来评估其功能。
-4. **在 PDF 中使用文本标记的主要好处是什么？**
-   - 它们允许在文档的不同页面或部分之间进行定制和一致的品牌推广。
-5. **如何使用 Aspose.PDF 处理 PDF 过程中的错误？**
-   - 使用异常处理技术来捕获和解决执行期间出现的任何问题。
+
+**Aspose.PDF 用于什么？**  
+Aspose.PDF 允许开发人员以编程方式创建、修改和操作 PDF 文档。
+
+**如何安装 Aspose.PDF？**  
+使用 NuGet 包管理器或命令行工具（如上面描述的 .NET CLI）。
+
+**我可以免费使用 Aspose.PDF 吗？**  
+是的，您可以先免费试用来评估其功能。
+
+**在 PDF 中使用文本标记的主要好处是什么？**  
+它们允许在文档的不同页面或部分之间进行定制和一致的品牌推广。
+
+**如何使用 Aspose.PDF 处理 PDF 过程中的错误？**  
+使用异常处理技术来捕获和解决执行期间出现的任何问题。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

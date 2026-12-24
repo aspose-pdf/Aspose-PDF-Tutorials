@@ -134,16 +134,21 @@ U hebt nu geleerd hoe u uw PDF-documenten kunt verbeteren met dynamische kopteks
 Voor verdere verkenning kunt u experimenteren met verschillende headerelementen of deze technieken integreren in grotere applicaties. Als u vragen heeft of hulp nodig heeft, kunt u contact met ons opnemen via [Aspose's ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ-sectie
-1. **Hoe voeg ik meer rijen toe aan de tabel in de koptekst?**
-   - Gebruik gewoon `tab1.Rows.Add()` en configureer elke rij naar behoefte.
-2. **Kan ik de lettergrootte van de tekst in de koptekst wijzigen?**
-   - Ja, wijzig de `Font` eigendom onder `DefaultCellTextState`.
-3. **Wat moet ik doen als mijn afbeelding niet correct wordt weergegeven?**
-   - Zorg ervoor dat het pad correct is en controleer of het bestandsformaat door Aspose.PDF wordt ondersteund.
-4. **Hoe verwerk ik meerdere kolommen in een headertabel?**
-   - Definieer de juiste kolombreedtes met behulp van `tab1.ColumnWidths` en beheer celoverspanningen met `ColSpan`.
-5. **Kan deze methode worden toegepast op bestaande PDF-documenten?**
-   - Ja, u kunt een bestaand document laden met behulp van `Aspose.Pdf.Document()` en de headers ervan wijzigen.
+
+**Hoe voeg ik meer rijen toe aan de tabel in de koptekst?**  
+Gebruik gewoon `tab1.Rows.Add()` en configureer elke rij naar behoefte.
+
+**Kan ik de lettergrootte van de tekst in de koptekst wijzigen?**  
+Ja, wijzig de `Font` eigendom onder `DefaultCellTextState`.
+
+**Wat moet ik doen als mijn afbeelding niet correct wordt weergegeven?**  
+Zorg ervoor dat het pad correct is en controleer of het bestandsformaat door Aspose.PDF wordt ondersteund.
+
+**Hoe verwerk ik meerdere kolommen in een headertabel?**  
+Definieer de juiste kolombreedtes met behulp van `tab1.ColumnWidths` en beheer celoverspanningen met `ColSpan`.
+
+**Kan deze methode worden toegepast op bestaande PDF-documenten?**  
+Ja, u kunt een bestaand document laden met behulp van `Aspose.Pdf.Document()` en de headers ervan wijzigen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

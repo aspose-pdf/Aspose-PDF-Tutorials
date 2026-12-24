@@ -115,16 +115,21 @@ Bu kılavuzu takip ederek, Aspose.PDF for .NET ile kullanılmayan nesneleri kald
 Bir sonraki adımı atmaya hazır mısınız? Aspose.PDF'nin diğer özelliklerini daha fazla deneyin veya belge yönetimi çözümlerinizi güçlendirmek için entegrasyon olanaklarını keşfedin!
 
 ## SSS Bölümü
-1. **Kullanılmayan tüm nesneler yerine belirli nesneleri kaldırabilir miyim?**
-   - Sırasında `RemoveUnusedObjects` kullanılmayan tüm öğeleri kaldırır, daha fazla kontrol için PDF yapılarını manuel olarak düzenleyerek nesne kaldırmayı özelleştirebilirsiniz.
-2. **Aspose.PDF optimizasyon sırasında şifrelenmiş belgeleri nasıl işler?**
-   - Şifrelenmiş belgeler, şifre çözme anahtarı mevcut olduğu sürece optimize edilebilir.
-3. **Bu işlem birden fazla PDF'nin toplu olarak işlenmesi için uygun mudur?**
-   - Evet, birden fazla dosyayı sırayla işlemek için bir döngü uygulayabilirsiniz.
-4. **Optimizasyon sonrasında belgemin bütünlüğü bozulursa ne yapmalıyım?**
-   - Çıktıyı gözden geçirerek ve ayarları gerektiği gibi düzenleyerek tüm kritik içeriğin korunduğundan emin olun.
-5. **Aspose.PDF mevcut .NET uygulamalarına entegre edilebilir mi?**
-   - Kesinlikle, işlevselliği artırmak için .NET projeleriyle kusursuz entegrasyon için tasarlanmıştır.
+
+**Kullanılmayan tüm nesneler yerine belirli nesneleri kaldırabilir miyim?**  
+Sırasında `RemoveUnusedObjects` kullanılmayan tüm öğeleri kaldırır, daha fazla kontrol için PDF yapılarını manuel olarak düzenleyerek nesne kaldırmayı özelleştirebilirsiniz.
+
+**Aspose.PDF optimizasyon sırasında şifrelenmiş belgeleri nasıl işler?**  
+Şifrelenmiş belgeler, şifre çözme anahtarı mevcut olduğu sürece optimize edilebilir.
+
+**Bu işlem birden fazla PDF'nin toplu olarak işlenmesi için uygun mudur?**  
+Evet, birden fazla dosyayı sırayla işlemek için bir döngü uygulayabilirsiniz.
+
+**Optimizasyon sonrasında belgemin bütünlüğü bozulursa ne yapmalıyım?**  
+Çıktıyı gözden geçirerek ve ayarları gerektiği gibi düzenleyerek tüm kritik içeriğin korunduğundan emin olun.
+
+**Aspose.PDF mevcut .NET uygulamalarına entegre edilebilir mi?**  
+Kesinlikle, işlevselliği artırmak için .NET projeleriyle kusursuz entegrasyon için tasarlanmıştır.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose PDF Referansı](https://reference.aspose.com/pdf/net/)

@@ -115,16 +115,22 @@ Lưu tài liệu vào một vị trí mới hoặc áp dụng bất kỳ sửa �
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tối ưu hóa PDF bằng Aspose.PDF cho .NET, đảm bảo chúng gọn gàng và duy trì tính thẩm mỹ chuyên nghiệp. Tiếp tục khám phá các tính năng bổ sung của thư viện để nâng cao khả năng xử lý tài liệu.
 **Các bước tiếp theo:** Thử nghiệm với nhiều cách chuyển đổi văn bản khác nhau và khám phá các kỹ thuật xử lý PDF tiên tiến hơn do Aspose.PDF cung cấp.
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích chính của việc xóa các phông chữ không sử dụng trong PDF là gì?**
-   - Giảm kích thước tệp, giúp thời gian tải nhanh hơn và sử dụng ít dung lượng lưu trữ hơn.
-2. **Tôi có thể thay thế bất kỳ phông chữ nào bằng Arial Bold bằng Aspose.PDF không?**
-   - Có, miễn là phông chữ đó tồn tại trong hệ thống của bạn hoặc kho lưu trữ mà bạn đang tham chiếu.
-3. **Aspose.PDF xử lý việc cấp phép cho mục đích thương mại như thế nào?**
-   - Cần phải có giấy phép mua cho các ứng dụng thương mại; có thể mua giấy phép tạm thời hoặc giấy phép dùng thử cho mục đích đánh giá.
-4. **Điều gì xảy ra nếu hệ thống của tôi không có phông chữ Arial Bold?**
-   - Ứng dụng sẽ cố gắng tìm phông chữ trong kho phông chữ mặc định do Aspose.PDF chỉ định.
-5. **Có cần thiết phải lưu tài liệu sau khi thực hiện thay đổi không?**
-   - Đúng, việc lưu lại rất quan trọng để áp dụng và giữ lại mọi sửa đổi được thực hiện trong quá trình xử lý.
+
+**Lợi ích chính của việc xóa các phông chữ không sử dụng trong PDF là gì?**  
+Giảm kích thước tệp, giúp thời gian tải nhanh hơn và sử dụng ít dung lượng lưu trữ hơn.
+
+**Tôi có thể thay thế bất kỳ phông chữ nào bằng Arial Bold bằng Aspose.PDF không?**  
+Có, miễn là phông chữ đó tồn tại trong hệ thống của bạn hoặc kho lưu trữ mà bạn đang tham chiếu.
+
+**Aspose.PDF xử lý việc cấp phép cho mục đích thương mại như thế nào?**  
+Cần phải có giấy phép mua cho các ứng dụng thương mại; có thể mua giấy phép tạm thời hoặc giấy phép dùng thử cho mục đích đánh giá.
+
+**Điều gì xảy ra nếu hệ thống của tôi không có phông chữ Arial Bold?**  
+Ứng dụng sẽ cố gắng tìm phông chữ trong kho phông chữ mặc định do Aspose.PDF chỉ định.
+
+**Có cần thiết phải lưu tài liệu sau khi thực hiện thay đổi không?**  
+Đúng, việc lưu lại rất quan trọng để áp dụng và giữ lại mọi sửa đổi được thực hiện trong quá trình xử lý.
+
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Tải xuống phiên bản mới nhất](https://releases.aspose.com/pdf/net/)

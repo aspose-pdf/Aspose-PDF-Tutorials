@@ -154,16 +154,20 @@ Die nächsten Schritte umfassen die Erkundung erweiterter Funktionen von Aspose.
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Verwalten von PDF-Dateien in .NET-Anwendungen.
-2. **Wie verarbeite ich große PDFs mit Aspose.PDF?**
-   - Verarbeiten Sie Dokumente in kleineren Stapeln und überwachen Sie die Speichernutzung, um die Leistung zu optimieren.
-3. **Kann ich das Erscheinungsbild meines Textstempels anpassen?**
-   - Ja, Sie können Schriftgröße, Stil, Farbe und Transparenz für Ihre Textstempel festlegen.
-4. **Gibt es Unterstützung für verschiedene Sprachen in Fußzeilen?**
-   - Aspose.PDF unterstützt eine große Bandbreite an Zeichensätzen, sodass Sie verschiedene Sprachen verwenden können.
-5. **Was ist, wenn meine Fußzeile nicht auf allen Seiten richtig ausgerichtet ist?**
-   - Überprüfen Sie die Ausrichtungseinstellungen und Seitenränder noch einmal und stellen Sie sicher, dass das Layout Ihres Dokuments einheitlich ist.
+**Was ist Aspose.PDF für .NET?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Verwalten von PDF-Dateien in .NET-Anwendungen.
+
+**Wie verarbeite ich große PDFs mit Aspose.PDF?**  
+Verarbeiten Sie Dokumente in kleineren Stapeln und überwachen Sie die Speichernutzung, um die Leistung zu optimieren.
+
+**Kann ich das Erscheinungsbild meines Textstempels anpassen?**  
+Ja, Sie können Schriftgröße, Stil, Farbe und Transparenz für Ihre Textstempel festlegen.
+
+**Gibt es Unterstützung für verschiedene Sprachen in Fußzeilen?**  
+Aspose.PDF unterstützt eine große Bandbreite an Zeichensätzen, sodass Sie verschiedene Sprachen verwenden können.
+
+**Was ist, wenn meine Fußzeile nicht auf allen Seiten richtig ausgerichtet ist?**  
+Überprüfen Sie die Ausrichtungseinstellungen und Seitenränder noch einmal und stellen Sie sicher, dass das Layout Ihres Dokuments einheitlich ist.
 
 ## Ressourcen
 

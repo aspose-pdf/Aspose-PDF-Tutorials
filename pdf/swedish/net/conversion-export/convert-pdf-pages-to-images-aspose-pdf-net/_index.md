@@ -133,16 +133,21 @@ Utforska andra funktioner i Aspose.PDF, som textutvinning eller formulärifyllni
 Försök att implementera den här lösningen i ditt projekt och se hur den effektiviserar dina dokumenthanteringsuppgifter!
 
 ## FAQ-sektion
-1. **Hur kan jag konvertera PDF-sidor till PNG istället för JPEG?**
-   - Använda `ImageFormat.Png` när man ringer `GetNextImage()` för PNG-utdata.
-2. **Är Aspose.PDF gratis att använda?**
-   - Det finns en gratis provperiod tillgänglig, men ytterligare funktioner kräver en licens.
-3. **Kan jag konvertera lösenordsskyddade PDF-filer?**
-   - Ja, ange lösenordet med hjälp av `BindPdf` med en överbelastning som accepterar det.
-4. **Vad ska jag göra om mina bilder är suddiga?**
-   - Justera bildupplösningsinställningarna före konvertering för bättre kvalitet.
-5. **Hur kan jag integrera Aspose.PDF med andra system?**
-   - Utforska REST API:er eller använd Aspose Cloud-tjänster för integrationsmöjligheter.
+
+**Hur kan jag konvertera PDF-sidor till PNG istället för JPEG?**  
+Använda `ImageFormat.Png` när man ringer `GetNextImage()` för PNG-utdata.
+
+**Är Aspose.PDF gratis att använda?**  
+Det finns en gratis provperiod tillgänglig, men ytterligare funktioner kräver en licens.
+
+**Kan jag konvertera lösenordsskyddade PDF-filer?**  
+Ja, ange lösenordet med hjälp av `BindPdf` med en överbelastning som accepterar det.
+
+**Vad ska jag göra om mina bilder är suddiga?**  
+Justera bildupplösningsinställningarna före konvertering för bättre kvalitet.
+
+**Hur kan jag integrera Aspose.PDF med andra system?**  
+Utforska REST API:er eller använd Aspose Cloud-tjänster för integrationsmöjligheter.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

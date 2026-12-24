@@ -134,16 +134,21 @@ Vous avez appris à ajouter un numéro de page à vos PDF avec Aspose.PDF pour .
 Pour explorer davantage les capacités d'Aspose.PDF, pensez à sa documentation complète ou à des fonctionnalités supplémentaires telles que le filigrane ou le cryptage.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un tampon de numéro de page ?**
-   - Un marqueur visuel sur chaque page indiquant sa séquence dans le document.
-2. **Puis-je personnaliser la position du tampon ?**
-   - Oui, ajustez les propriétés d'alignement horizontal et vertical pour placer le tampon comme vous le souhaitez.
-3. **Aspose.PDF est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge une large gamme de frameworks .NET ; vérifiez la compatibilité sur [Documentation Aspose](https://reference.aspose.com/pdf/net/).
-4. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Optimisez l’utilisation de la mémoire et envisagez de traiter les documents en lots plus petits.
-5. **Puis-je ajouter d’autres types de tampons ou de filigranes ?**
-   - Oui, Aspose.PDF offre de nombreuses options pour personnaliser l'apparence de votre document au-delà des numéros de page.
+
+**Qu'est-ce qu'un tampon de numéro de page ?**  
+Un marqueur visuel sur chaque page indiquant sa séquence dans le document.
+
+**Puis-je personnaliser la position du tampon ?**  
+Oui, ajustez les propriétés d'alignement horizontal et vertical pour placer le tampon comme vous le souhaitez.
+
+**Aspose.PDF est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge une large gamme de frameworks .NET ; vérifiez la compatibilité sur [Documentation Aspose](https://reference.aspose.com/pdf/net/).
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Optimisez l’utilisation de la mémoire et envisagez de traiter les documents en lots plus petits.
+
+**Puis-je ajouter d’autres types de tampons ou de filigranes ?**  
+Oui, Aspose.PDF offre de nombreuses options pour personnaliser l'apparence de votre document au-delà des numéros de page.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

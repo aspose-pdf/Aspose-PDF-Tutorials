@@ -128,16 +128,21 @@ Việc tích hợp Aspose.PDF với các hệ thống khác cho phép đóng d�
 Trong hướng dẫn này, chúng tôi đã khám phá cách thêm tem trang bằng Aspose.PDF cho .NET. Bằng cách làm theo các bước này, bạn có thể cải thiện tài liệu PDF của mình bằng tem hoặc hình mờ tùy chỉnh phù hợp với các trang cụ thể. Hãy cân nhắc thử nghiệm thêm bằng cách khám phá các tính năng khác của Aspose.PDF, chẳng hạn như thêm tiêu đề và chân trang hoặc thao tác cài đặt bảo mật tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.PDF cho .NET là gì?**
-   - Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong môi trường .NET.
-2. **Làm sao để đảm bảo con dấu của tôi xuất hiện chính xác trên trang?**
-   - Điều chỉnh `SetOrigin` tọa độ để định vị con dấu của bạn một cách chính xác.
-3. **Tôi có thể đóng dấu vào tất cả các trang của tài liệu không?**
-   - Có, bằng cách thiết lập `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Tôi phải làm gì nếu ứng dụng của tôi chạy chậm khi xử lý tệp PDF?**
-   - Kiểm tra quản lý tài nguyên và cân nhắc xử lý không đồng bộ cho các hoạt động hàng loạt lớn.
-5. **Tôi có thể nhận trợ giúp về các vấn đề liên quan đến Aspose.PDF như thế nào?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
+
+**Công dụng chính của Aspose.PDF cho .NET là gì?**  
+Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong môi trường .NET.
+
+**Làm sao để đảm bảo con dấu của tôi xuất hiện chính xác trên trang?**  
+Điều chỉnh `SetOrigin` tọa độ để định vị con dấu của bạn một cách chính xác.
+
+**Tôi có thể đóng dấu vào tất cả các trang của tài liệu không?**  
+Có, bằng cách thiết lập `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Tôi phải làm gì nếu ứng dụng của tôi chạy chậm khi xử lý tệp PDF?**  
+Kiểm tra quản lý tài nguyên và cân nhắc xử lý không đồng bộ cho các hoạt động hàng loạt lớn.
+
+**Tôi có thể nhận trợ giúp về các vấn đề liên quan đến Aspose.PDF như thế nào?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá sâu hơn các tính năng tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/)

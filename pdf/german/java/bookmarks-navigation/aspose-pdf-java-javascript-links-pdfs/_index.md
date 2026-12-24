@@ -194,20 +194,20 @@ Bereit, den nächsten Schritt zu gehen? Integrieren Sie diese interaktiven PDFs 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für Java?**  
-   - Aspose.PDF für Java ist eine umfassende Bibliothek, die die Erstellung, Modifizierung und Interaktion mit PDF‑Dokumenten mittels Java‑Code ermöglicht.
+**Was ist Aspose.PDF für Java?**  
+Aspose.PDF für Java ist eine umfassende Bibliothek, die die Erstellung, Modifizierung und Interaktion mit PDF‑Dokumenten mittels Java‑Code ermöglicht.
 
-2. **Kann ich Aspose.PDF ohne Kauf einer Lizenz verwenden?**  
-   - Ja, eine kostenlose Testversion funktioniert im Evaluierungsmodus, fügt jedoch ein Wasserzeichen hinzu und schränkt einige Funktionen ein.
+**Kann ich Aspose.PDF ohne Kauf einer Lizenz verwenden?**  
+Ja, eine kostenlose Testversion funktioniert im Evaluierungsmodus, fügt jedoch ein Wasserzeichen hinzu und schränkt einige Funktionen ein.
 
-3. **Wie füge ich mehrere JavaScript‑Aktionen zu einer einzelnen PDF‑Seite hinzu?**  
-   - Erstellen Sie separate `Rectangle`‑Objekte für jeden Bereich und rufen Sie `createJavaScriptLink` für jedes Rechteck auf.
+**Wie füge ich mehrere JavaScript‑Aktionen zu einer einzelnen PDF‑Seite hinzu?**  
+Erstellen Sie separate `Rectangle`‑Objekte für jeden Bereich und rufen Sie `createJavaScriptLink` für jedes Rechteck auf.
 
-4. **Was sind häufige Probleme bei der Verwendung von Aspose.PDF?**  
-   - Große PDFs können viel Speicher verbrauchen; verwenden Sie `optimizeResources()` und halten Sie JavaScript kurz, um eine Aufblähung der Dateigröße zu vermeiden.
+**Was sind häufige Probleme bei der Verwendung von Aspose.PDF?**  
+Große PDFs können viel Speicher verbrauchen; verwenden Sie `optimizeResources()` und halten Sie JavaScript kurz, um eine Aufblähung der Dateigröße zu vermeiden.
 
-5. **Wo finde ich weiterführende Aspose.PDF‑Beispiele?**  
-   - Die offizielle Dokumentation und Code‑Beispiele bieten tiefere Einblicke in Formularverarbeitung, digitale Signaturen und PDF/A‑Konvertierung.
+**Wo finde ich weiterführende Aspose.PDF‑Beispiele?**  
+Die offizielle Dokumentation und Code‑Beispiele bieten tiefere Einblicke in Formularverarbeitung, digitale Signaturen und PDF/A‑Konvertierung.
 
 ## Ressourcen
 

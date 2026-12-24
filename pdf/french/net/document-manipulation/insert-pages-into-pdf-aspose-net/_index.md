@@ -134,16 +134,21 @@ Dans ce tutoriel, vous avez appris à insérer facilement des pages d'un documen
 Prêt à l'essayer ? Implémentez cette solution dès aujourd'hui dans votre projet et optimisez vos processus de gestion documentaire !
 
 ## Section FAQ
-1. **Quelles sont les conditions préalables à l’utilisation d’Aspose.PDF pour .NET ?**
-   - Vous avez besoin de Visual Studio, d’une compréhension de base de C# et de la dernière version d’Aspose.PDF installée.
-2. **Puis-je insérer des pages à n’importe quel endroit du PDF ?**
-   - Oui, précisez l'index où vous souhaitez commencer à insérer les pages (à partir de 0).
-3. **Que faire si je rencontre des erreurs d’accès aux fichiers ?**
-   - Vérifiez vos chemins de fichiers et assurez-vous que les autorisations appropriées sont définies pour la lecture et l’écriture des fichiers.
-4. **Comment puis-je optimiser les performances lors de la gestion de fichiers PDF volumineux ?**
-   - Jetez les objets dès qu’ils ne sont plus nécessaires et envisagez de traiter les documents par lots.
-5. **Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.PDF ?**
-   - Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
+
+**Quelles sont les conditions préalables à l’utilisation d’Aspose.PDF pour .NET ?**  
+Vous avez besoin de Visual Studio, d’une compréhension de base de C# et de la dernière version d’Aspose.PDF installée.
+
+**Puis-je insérer des pages à n’importe quel endroit du PDF ?**  
+Oui, précisez l'index où vous souhaitez commencer à insérer les pages (à partir de 0).
+
+**Que faire si je rencontre des erreurs d’accès aux fichiers ?**  
+Vérifiez vos chemins de fichiers et assurez-vous que les autorisations appropriées sont définies pour la lecture et l’écriture des fichiers.
+
+**Comment puis-je optimiser les performances lors de la gestion de fichiers PDF volumineux ?**  
+Jetez les objets dès qu’ils ne sont plus nécessaires et envisagez de traiter les documents par lots.
+
+**Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.PDF ?**  
+Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation**: Explorez les références API détaillées sur [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/).

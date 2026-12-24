@@ -97,16 +97,22 @@ PDF-ek optimalizálásakor a zökkenőmentes teljesítmény biztosítása érdek
 Ebben az útmutatóban megtanultad, hogyan zsugoríthatod hatékonyan a képeket a PDF fájlokban az Aspose.PDF for .NET segítségével. A következő lépések követésével jelentősen csökkentheted a fájlméretet a minőség feláldozása nélkül, így a dokumentumok gyorsabban elérhetők és megoszthatók lesznek.
 Ezután fedezze fel az Aspose.PDF könyvtár további fejlett funkcióit, amelyekkel tovább javíthatja dokumentumfeldolgozási képességeit.
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, próbaverzióhoz ideiglenes engedély igényelhető. [itt](https://purchase.aspose.com/temporary-license/).
-2. **A képtömörítés befolyásolja a minőséget?**
-   - A `ImageQuality` paraméter lehetővé teszi az egyensúly megtalálását a méret és az áttekinthetőség között.
-3. **Az Aspose.PDF kompatibilis a .NET Core-ral?**
-   - Igen, támogatja mind a .NET Framework, mind a .NET Core 2.0-s vagy újabb verzióit.
-4. **Optimalizálhatom a PDF fájlokat kötegelt módban?**
-   - Feltétlenül! Használj ciklusokat több fájl feldolgozásához az alkalmazásod logikáján belül.
-5. **Hol találok további forrásokat az Aspose.PDF-en?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, próbaverzióhoz ideiglenes engedély igényelhető. [itt](https://purchase.aspose.com/temporary-license/).
+
+**A képtömörítés befolyásolja a minőséget?**  
+A `ImageQuality` paraméter lehetővé teszi az egyensúly megtalálását a méret és az áttekinthetőség között.
+
+**Az Aspose.PDF kompatibilis a .NET Core-ral?**  
+Igen, támogatja mind a .NET Framework, mind a .NET Core 2.0-s vagy újabb verzióit.
+
+**Optimalizálhatom a PDF fájlokat kötegelt módban?**  
+Feltétlenül! Használj ciklusokat több fájl feldolgozásához az alkalmazásod logikáján belül.
+
+**Hol találok további forrásokat az Aspose.PDF-en?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
+
 ## Erőforrás
 - **Dokumentáció**Részletes részletek itt: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Kiadások](https://releases.aspose.com/pdf/net/).

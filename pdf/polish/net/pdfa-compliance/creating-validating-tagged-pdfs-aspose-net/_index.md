@@ -153,16 +153,21 @@ Nauczyłeś się, jak tworzyć i weryfikować oznaczone dokumenty PDF przy użyc
 Poznaj zaawansowane funkcje Aspose.PDF lub zintegruj te funkcjonalności z większymi aplikacjami.
 
 ## Sekcja FAQ
-1. **Czym jest plik PDF z tagami?**
-   - Oznaczony plik PDF zawiera metadane opisujące strukturę i elementy, co ułatwia korzystanie z narzędzi ułatwiających dostępność, np. czytników ekranu.
-2. **Jak mogę mieć pewność, że moje pliki PDF będą dostępne?**
-   - Użyj Aspose.PDF do tworzenia ustrukturyzowanych dokumentów z tagami i sprawdzania ich zgodności ze standardami PDF/UA.
-3. **Czy Aspose.PDF sprawnie obsługuje duże dokumenty?**
-   - Tak, ale zawsze bierz pod uwagę zasady zarządzania pamięcią, przetwarzając duże pliki.
-4. **Co się stanie, jeśli mój dokument okaże się niezgodny z wymogami po sprawdzeniu?**
-   - Przejrzyj plik dziennika wygenerowany podczas walidacji, aby zidentyfikować niezgodne elementy i odpowiednio dostosować dokument.
-5. **Czy Aspose.PDF obsługuje języki inne niż angielski?**
-   - Tak, ustaw różne atrybuty języka za pomocą `SetLanguage` metoda, wspierająca międzynarodowe standardy dostępności.
+
+**Czym jest plik PDF z tagami?**  
+Oznaczony plik PDF zawiera metadane opisujące strukturę i elementy, co ułatwia korzystanie z narzędzi ułatwiających dostępność, np. czytników ekranu.
+
+**Jak mogę mieć pewność, że moje pliki PDF będą dostępne?**  
+Użyj Aspose.PDF do tworzenia ustrukturyzowanych dokumentów z tagami i sprawdzania ich zgodności ze standardami PDF/UA.
+
+**Czy Aspose.PDF sprawnie obsługuje duże dokumenty?**  
+Tak, ale zawsze bierz pod uwagę zasady zarządzania pamięcią, przetwarzając duże pliki.
+
+**Co się stanie, jeśli mój dokument okaże się niezgodny z wymogami po sprawdzeniu?**  
+Przejrzyj plik dziennika wygenerowany podczas walidacji, aby zidentyfikować niezgodne elementy i odpowiednio dostosować dokument.
+
+**Czy Aspose.PDF obsługuje języki inne niż angielski?**  
+Tak, ustaw różne atrybuty języka za pomocą `SetLanguage` metoda, wspierająca międzynarodowe standardy dostępności.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

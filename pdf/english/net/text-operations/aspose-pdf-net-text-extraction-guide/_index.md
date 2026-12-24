@@ -128,16 +128,21 @@ Consider exploring additional features like PDF conversion and manipulation or i
 We encourage you to apply these concepts in your projects and explore further documentation to unlock more potential.
 
 ## FAQ Section
-1. **How do I handle encrypted PDFs with Aspose.PDF?**
-   - Use the `Document` class’s decryption features before extracting text.
-2. **Can I extract images along with text from a PDF?**
-   - Yes, use the `ImagePlacementAbsorber` for image extraction alongside text.
-3. **What if I encounter formatting issues during text extraction?**
-   - Adjust extractor settings or preprocess PDFs to standardize formatting.
-4. **Is Aspose.PDF compatible with all .NET versions?**
-   - It supports a wide range of .NET frameworks, but always check the latest compatibility details.
-5. **How do I troubleshoot common errors in text extraction?**
-   - Review error messages carefully and consult Aspose’s support forums for solutions.
+
+**How do I handle encrypted PDFs with Aspose.PDF?**  
+Use the `Document` class’s decryption features before extracting text.
+
+**Can I extract images along with text from a PDF?**  
+Yes, use the `ImagePlacementAbsorber` for image extraction alongside text.
+
+**What if I encounter formatting issues during text extraction?**  
+Adjust extractor settings or preprocess PDFs to standardize formatting.
+
+**Is Aspose.PDF compatible with all .NET versions?**  
+It supports a wide range of .NET frameworks, but always check the latest compatibility details.
+
+**How do I troubleshoot common errors in text extraction?**  
+Review error messages carefully and consult Aspose’s support forums for solutions.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

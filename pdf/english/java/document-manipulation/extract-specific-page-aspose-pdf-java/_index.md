@@ -154,16 +154,20 @@ We encourage you to try implementing these solutions in your projects and explor
 
 ## FAQ Section
 
-1. **How do I handle encrypted PDFs?**
-   - Use `Document`'s `setPassword(String password)` method before loading the document.
-2. **Can I extract non-contiguous pages?**
-   - Yes, create a new document and add selected pages one by one.
-3. **Is it possible to save extracted pages in different formats?**
-   - Aspose.PDF supports saving documents in various formats like XPS or images.
-4. **What should I do if I encounter performance issues?**
-   - Optimize your code to handle only necessary pages and manage memory effectively.
-5. **Can this feature be integrated into a web application?**
-   - Absolutely! You can deploy Aspose.PDF as part of backend services in Java-based web applications.
+**How do I handle encrypted PDFs?**  
+Use `Document`'s `setPassword(String password)` method before loading the document.
+
+**Can I extract non-contiguous pages?**  
+Yes, create a new document and add selected pages one by one.
+
+**Is it possible to save extracted pages in different formats?**  
+Aspose.PDF supports saving documents in various formats like XPS or images.
+
+**What should I do if I encounter performance issues?**  
+Optimize your code to handle only necessary pages and manage memory effectively.
+
+**Can this feature be integrated into a web application?**  
+Absolutely! You can deploy Aspose.PDF as part of backend services in Java-based web applications.
 
 ## Resources
 

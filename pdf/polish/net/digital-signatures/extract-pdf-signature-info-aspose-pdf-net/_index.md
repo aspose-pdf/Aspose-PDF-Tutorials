@@ -146,20 +146,20 @@ Gotowy do wdrożenia? Zacznij odkrywać moc podpisów cyfrowych już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest pole podpisu PDF?**
-   - Sekcja w dokumencie PDF, w której można umieszczać podpisy cyfrowe w celu weryfikacji.
+**Czym jest pole podpisu PDF?**  
+Sekcja w dokumencie PDF, w której można umieszczać podpisy cyfrowe w celu weryfikacji.
 
-2. **Jak zainstalować Aspose.PDF w systemie Linux?**
-   - Użyj zgodności z platformą .NET Core i wykonaj podobne kroki instalacji, jak opisano powyżej.
+**Jak zainstalować Aspose.PDF w systemie Linux?**  
+Użyj zgodności z platformą .NET Core i wykonaj podobne kroki instalacji, jak opisano powyżej.
 
-3. **Czy mogę wyodrębnić z podpisów inne informacje oprócz certyfikatów?**
-   - W tym przewodniku skupiono się na wyodrębnianiu certyfikatów, ale zapoznaj się z dokumentacją biblioteki, aby poznać dodatkowe funkcje.
+**Czy mogę wyodrębnić z podpisów inne informacje oprócz certyfikatów?**  
+W tym przewodniku skupiono się na wyodrębnianiu certyfikatów, ale zapoznaj się z dokumentacją biblioteki, aby poznać dodatkowe funkcje.
 
-4. **Czy ta funkcja jest dostępna we wszystkich wersjach Aspose.PDF?**
-   - Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe informacje dotyczące konkretnej wersji.
+**Czy ta funkcja jest dostępna we wszystkich wersjach Aspose.PDF?**  
+Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe informacje dotyczące konkretnej wersji.
 
-5. **Co zrobić, jeśli wystąpią problemy z wydajnością?**
-   - Przeanalizuj praktyki zarządzania pamięcią i zoptymalizuj wykorzystanie zasobów zgodnie z omówieniem.
+**Co zrobić, jeśli wystąpią problemy z wydajnością?**  
+Przeanalizuj praktyki zarządzania pamięcią i zoptymalizuj wykorzystanie zasobów zgodnie z omówieniem.
 
 ## Zasoby
 

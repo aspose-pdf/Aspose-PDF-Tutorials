@@ -177,16 +177,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für .NET gedrehte
 - Erwägen Sie zur Effizienzsteigerung die Automatisierung der PDF-Generierungsprozesse in Ihren Anwendungen.
 
 ## FAQ-Bereich
-1. **Kann ich Text um jeden beliebigen Winkel drehen?**
-   - Ja, die `Rotation` Die Eigenschaft unterstützt eine große Auswahl an Winkeln, um Ihren Anforderungen gerecht zu werden.
-2. **Wie ändere ich die Schriftgröße dynamisch?**
-   - Passen Sie die `FontSize` Attribut innerhalb des `TextState` Objekt für jedes Textfragment.
-3. **Was passiert, wenn mein gedrehter Text andere Elemente überlappt?**
-   - Experimentieren Sie mit verschiedenen Startpositionen oder passen Sie das Seitenlayout an, um Überlappungen zu vermeiden.
-4. **Gibt es eine Möglichkeit, PDFs im Stapelmodus zu speichern?**
-   - Obwohl Aspose.PDF die Stapelspeicherung nicht nativ unterstützt, können Sie mehrere Dokumente durchlaufen und denselben Prozess programmgesteuert anwenden.
-5. **Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung?**
-   - Erwerben Sie für kommerzielle Projekte eine Lizenz oder wenden Sie sich an Aspose, um weitere Informationen zu Unternehmenslösungen zu erhalten.
+
+**Kann ich Text um jeden beliebigen Winkel drehen?**  
+Ja, die `Rotation` Die Eigenschaft unterstützt eine große Auswahl an Winkeln, um Ihren Anforderungen gerecht zu werden.
+
+**Wie ändere ich die Schriftgröße dynamisch?**  
+Passen Sie die `FontSize` Attribut innerhalb des `TextState` Objekt für jedes Textfragment.
+
+**Was passiert, wenn mein gedrehter Text andere Elemente überlappt?**  
+Experimentieren Sie mit verschiedenen Startpositionen oder passen Sie das Seitenlayout an, um Überlappungen zu vermeiden.
+
+**Gibt es eine Möglichkeit, PDFs im Stapelmodus zu speichern?**  
+Obwohl Aspose.PDF die Stapelspeicherung nicht nativ unterstützt, können Sie mehrere Dokumente durchlaufen und denselben Prozess programmgesteuert anwenden.
+
+**Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung?**  
+Erwerben Sie für kommerzielle Projekte eine Lizenz oder wenden Sie sich an Aspose, um weitere Informationen zu Unternehmenslösungen zu erhalten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

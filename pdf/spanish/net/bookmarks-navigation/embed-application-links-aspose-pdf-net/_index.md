@@ -135,16 +135,20 @@ Para obtener orientación o asistencia más detallada, visite [Foro de soporte d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo incrustar enlaces de aplicaciones en archivos PDF sin usar C#?**
-   - Sí, Aspose.PDF también está disponible para Java y Python.
-2. **¿Cuáles son las limitaciones de incrustar enlaces de aplicaciones con Aspose.PDF?**
-   - Asegúrese de que los archivos o aplicaciones de destino sean accesibles donde se utilizará el PDF.
-3. **¿Cómo puedo solucionar problemas de enlaces que no funcionan?**
-   - Verifique las rutas de archivos, la accesibilidad y asegúrese de que las coordenadas del rectángulo se asignen a las áreas visibles de la página.
-4. **¿Es posible crear enlaces que abran URL en lugar de archivos locales?**
-   - Sí, utiliza métodos como `CreateWebLink` para páginas web.
-5. **¿Puedo personalizar la apariencia de los enlaces de aplicaciones en archivos PDF?**
-   - Personalice modificando las propiedades del rectángulo o usando anotaciones.
+**¿Puedo incrustar enlaces de aplicaciones en archivos PDF sin usar C#?**  
+Sí, Aspose.PDF también está disponible para Java y Python.
+
+**¿Cuáles son las limitaciones de incrustar enlaces de aplicaciones con Aspose.PDF?**  
+Asegúrese de que los archivos o aplicaciones de destino sean accesibles donde se utilizará el PDF.
+
+**¿Cómo puedo solucionar problemas de enlaces que no funcionan?**  
+Verifique las rutas de archivos, la accesibilidad y asegúrese de que las coordenadas del rectángulo se asignen a las áreas visibles de la página.
+
+**¿Es posible crear enlaces que abran URL en lugar de archivos locales?**  
+Sí, utiliza métodos como `CreateWebLink` para páginas web.
+
+**¿Puedo personalizar la apariencia de los enlaces de aplicaciones en archivos PDF?**  
+Personalice modificando las propiedades del rectángulo o usando anotaciones.
 
 ## Recursos
 - **Documentación**:Explore guías y referencias de API en [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/).

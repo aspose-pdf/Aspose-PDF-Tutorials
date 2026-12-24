@@ -199,11 +199,11 @@ By following this tutorial, you have learned how to detect table page breaks usi
 
 ## FAQ Section (H2)
 
-1. **What is Aspose.PDF for .NET?**
-   - It's a comprehensive library allowing developers to create, modify, and convert PDF documents using C#.
-   
-2. **How do I handle large datasets without breaking tables?**
-   - Consider splitting data across multiple pages or adjusting the table layout.
+**What is Aspose.PDF for .NET?**  
+It's a comprehensive library allowing developers to create, modify, and convert PDF documents using C#.
+
+**How do I handle large datasets without breaking tables?**  
+Consider splitting data across multiple pages or adjusting the table layout.
 
 ## Resources
 

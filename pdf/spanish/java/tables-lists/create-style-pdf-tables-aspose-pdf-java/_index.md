@@ -177,9 +177,12 @@ En este tutorial, hemos explorado cómo crear y aplicar estilos a tablas PDF con
 Los próximos pasos podrían incluir experimentar con elementos adicionales del documento o integrar esta solución en sistemas más grandes. ¡Empiece a implementarla y vea cómo transforma su proceso de generación de documentos!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.PDF para Java en un proyecto comercial?**
-   - Sí, pero necesitarás comprar una licencia para uso comercial.
-2. **¿Cómo puedo manejar tablas grandes de manera eficiente?**
-   - Considere optimizar sus estructuras de datos y minimizar las operaciones dentro de los bucles.
-3. **¿Existe soporte para archivos PDF en varios idiomas?**
-   - Sí, Aspose.PDF admite varios idiomas; asegúrese de que la codificación del texto esté configurada correctamente.
+
+**¿Puedo utilizar Aspose.PDF para Java en un proyecto comercial?**  
+Sí, pero necesitarás comprar una licencia para uso comercial.
+
+**¿Cómo puedo manejar tablas grandes de manera eficiente?**  
+Considere optimizar sus estructuras de datos y minimizar las operaciones dentro de los bucles.
+
+**¿Existe soporte para archivos PDF en varios idiomas?**  
+Sí, Aspose.PDF admite varios idiomas; asegúrese de que la codificación del texto esté configurada correctamente.

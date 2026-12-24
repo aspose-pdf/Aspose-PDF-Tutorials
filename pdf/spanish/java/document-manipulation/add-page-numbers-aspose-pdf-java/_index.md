@@ -129,16 +129,21 @@ Aprendió a numerar páginas en documentos PDF con Aspose.PDF para Java. Esta fu
 **Próximos pasos**:Explore más funciones de Aspose.PDF, como la extracción de texto o la conversión de PDF, para ampliar sus capacidades de manejo de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la diferencia entre los sellos de primer plano y de fondo?**
-   - Los sellos de primer plano aparecen encima del contenido, mientras que los sellos de fondo aparecen detrás de él.
-2. **¿Puedo cambiar el estilo de fuente de los números de página?**
-   - Sí, usar `FontRepository` para seleccionar diferentes fuentes y estilos.
-3. **¿Cómo puedo gestionar archivos PDF grandes de manera eficiente?**
-   - Utilice las funciones de administración de memoria de Aspose.PDF y optimice su código para obtener un mejor rendimiento.
-4. **¿Qué pasa si la ruta del directorio de mis documentos es incorrecta?**
-   - Verifique nuevamente las rutas especificadas en `dataDir` y `outputDir`.
-5. **¿Puedo personalizar aún más el formato del número de página?**
-   - Sí, modificar el formato de la cadena dentro `setFormat()` para adaptarse a sus preferencias.
+
+**¿Cuál es la diferencia entre los sellos de primer plano y de fondo?**  
+Los sellos de primer plano aparecen encima del contenido, mientras que los sellos de fondo aparecen detrás de él.
+
+**¿Puedo cambiar el estilo de fuente de los números de página?**  
+Sí, usar `FontRepository` para seleccionar diferentes fuentes y estilos.
+
+**¿Cómo puedo gestionar archivos PDF grandes de manera eficiente?**  
+Utilice las funciones de administración de memoria de Aspose.PDF y optimice su código para obtener un mejor rendimiento.
+
+**¿Qué pasa si la ruta del directorio de mis documentos es incorrecta?**  
+Verifique nuevamente las rutas especificadas en `dataDir` y `outputDir`.
+
+**¿Puedo personalizar aún más el formato del número de página?**  
+Sí, modificar el formato de la cadena dentro `setFormat()` para adaptarse a sus preferencias.
 
 ## Recursos
 - [Documentación de Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

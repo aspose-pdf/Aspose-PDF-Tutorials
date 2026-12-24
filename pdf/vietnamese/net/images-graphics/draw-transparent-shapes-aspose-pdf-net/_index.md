@@ -194,20 +194,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách vẽ các hì
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và hiển thị các tài liệu PDF theo chương trình trong môi trường .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và hiển thị các tài liệu PDF theo chương trình trong môi trường .NET.
 
-2. **Làm thế nào để thiết lập mức độ trong suốt trong hình dạng?**
-   - Sử dụng `Color.FromArgb` phương pháp có giá trị alpha từ 0 (hoàn toàn trong suốt) đến 255 (mờ đục).
+**Làm thế nào để thiết lập mức độ trong suốt trong hình dạng?**  
+Sử dụng `Color.FromArgb` phương pháp có giá trị alpha từ 0 (hoàn toàn trong suốt) đến 255 (mờ đục).
 
-3. **Aspose.PDF có thể vẽ các hình dạng khác ngoài hình chữ nhật không?**
-   - Có, nó hỗ trợ nhiều hình dạng khác nhau như hình tròn, hình elip, đường thẳng, v.v.
+**Aspose.PDF có thể vẽ các hình dạng khác ngoài hình chữ nhật không?**  
+Có, nó hỗ trợ nhiều hình dạng khác nhau như hình tròn, hình elip, đường thẳng, v.v.
 
-4. **Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.PDF là gì?**
-   - Có thể giảm thiểu tình trạng sử dụng bộ nhớ cao với các tài liệu lớn bằng cách tối ưu hóa việc xử lý đối tượng và tận dụng các tính năng tích hợp.
+**Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.PDF là gì?**  
+Có thể giảm thiểu tình trạng sử dụng bộ nhớ cao với các tài liệu lớn bằng cách tối ưu hóa việc xử lý đối tượng và tận dụng các tính năng tích hợp.
 
-5. **Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**
-   - Truy cập diễn đàn Aspose để được hỗ trợ hoặc tham khảo tài liệu mở rộng có sẵn trên trang web của họ.
+**Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**  
+Truy cập diễn đàn Aspose để được hỗ trợ hoặc tham khảo tài liệu mở rộng có sẵn trên trang web của họ.
 
 ## Tài nguyên
 

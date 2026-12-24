@@ -158,16 +158,21 @@ Vous maîtrisez désormais l'ajout de fragments de texte et d'images en ligne av
 Prêt à améliorer vos compétences en manipulation de PDF ? Essayez d'appliquer ces techniques à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Puis-je ajouter plusieurs images en ligne ?**
-   - Oui, vous pouvez ajouter séquentiellement plusieurs objets image sous forme de paragraphes en ligne.
-2. **Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez les meilleures pratiques de gestion de la mémoire et envisagez d’optimiser la structure du document pour les performances.
-3. **Est-il possible d'automatiser le placement du texte dans des coordonnées spécifiques ?**
-   - Absolument. Utilisez le `TextFragment.Position` propriété permettant de spécifier des emplacements exacts sur une page.
-4. **Puis-je utiliser cette bibliothèque avec des applications basées sur le cloud ?**
-   - Oui, Aspose.PDF s'intègre bien à divers services cloud et prend en charge les opérations à distance.
-5. **Quelles sont les options de licence pour les environnements de production ?**
-   - Vous pouvez acheter une licence commerciale ou explorer les modèles d'abonnement via [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
+
+**Puis-je ajouter plusieurs images en ligne ?**  
+Oui, vous pouvez ajouter séquentiellement plusieurs objets image sous forme de paragraphes en ligne.
+
+**Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez les meilleures pratiques de gestion de la mémoire et envisagez d’optimiser la structure du document pour les performances.
+
+**Est-il possible d'automatiser le placement du texte dans des coordonnées spécifiques ?**  
+Absolument. Utilisez le `TextFragment.Position` propriété permettant de spécifier des emplacements exacts sur une page.
+
+**Puis-je utiliser cette bibliothèque avec des applications basées sur le cloud ?**  
+Oui, Aspose.PDF s'intègre bien à divers services cloud et prend en charge les opérations à distance.
+
+**Quelles sont les options de licence pour les environnements de production ?**  
+Vous pouvez acheter une licence commerciale ou explorer les modèles d'abonnement via [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

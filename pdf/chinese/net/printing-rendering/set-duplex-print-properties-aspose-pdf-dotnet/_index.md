@@ -147,16 +147,21 @@ using (PdfContentEditor editor = new PdfContentEditor())
 如需更详细的示例和高级功能，请访问 [Aspose.PDF文档](https://reference。aspose.com/pdf/net/).
 
 ## 常见问题解答部分（H2）
-1. **如何使用 Aspose.PDF 处理大型文档？**
-   - 将处理分解为更小的任务以有效地管理内存使用。
-2. **我可以在不创建新文档的情况下设置双面属性吗？**
-   - 是的，使用 `PdfContentEditor` 修改现有 PDF 的打印设置。
-3. **使用 Aspose.PDF for .NET 有哪些限制？**
-   - 虽然功能强大，但除了试用之外，它还需要许可证才能使用全部功能。
-4. **如何解决双工设置问题？**
-   - 确保文档的属性正确对齐并检查是否存在任何冲突的查看器偏好设置。
-5. **在哪里可以找到更多 Aspose.PDF 实现的示例？**
-   - 探索 [官方示例](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) 在 GitHub 上或查阅 [文档](https://reference。aspose.com/pdf/net/).
+
+**如何使用 Aspose.PDF 处理大型文档？**  
+将处理分解为更小的任务以有效地管理内存使用。
+
+**我可以在不创建新文档的情况下设置双面属性吗？**  
+是的，使用 `PdfContentEditor` 修改现有 PDF 的打印设置。
+
+**使用 Aspose.PDF for .NET 有哪些限制？**  
+虽然功能强大，但除了试用之外，它还需要许可证才能使用全部功能。
+
+**如何解决双工设置问题？**  
+确保文档的属性正确对齐并检查是否存在任何冲突的查看器偏好设置。
+
+**在哪里可以找到更多 Aspose.PDF 实现的示例？**  
+探索 [官方示例](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) 在 GitHub 上或查阅 [文档](https://reference。aspose.com/pdf/net/).
 
 ## 资源
 - **文档：** [Aspose.PDF for .NET 参考](https://reference.aspose.com/pdf/net/)

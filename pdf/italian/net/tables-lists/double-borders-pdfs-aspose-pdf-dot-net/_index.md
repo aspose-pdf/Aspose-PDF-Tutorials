@@ -142,16 +142,21 @@ Seguendo questa guida, hai imparato come implementare i doppi bordi nelle tabell
 Pronti a portare le vostre competenze di personalizzazione dei PDF a un livello superiore? Implementate queste tecniche nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.PDF per .NET?**
-   - Si tratta di una libreria completa per la creazione, la modifica e il rendering di documenti PDF nelle applicazioni .NET.
-2. **Come faccio a installare Aspose.PDF per il mio progetto?**
-   - È possibile utilizzare NuGet o la CLI .NET per aggiungerlo come dipendenza del pacchetto.
-3. **Posso personalizzare i bordi delle celle oltre le doppie linee?**
-   - Sì, puoi impostare linee singole, motivi tratteggiati e vari colori utilizzando le ampie opzioni di stile di Aspose.PDF.
-4. **Cosa devo fare se il mio documento PDF è molto grande?**
-   - Si consiglia di ottimizzare il codice per aumentare l'efficienza della memoria oppure di utilizzare l'elaborazione in streaming per gestire file di grandi dimensioni.
-5. **Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.PDF?**
-   - Dai un'occhiata al [documentazione ufficiale](https://reference.aspose.com/pdf/net/) ed esplora i forum della comunità per ulteriore supporto.
+
+**A cosa serve Aspose.PDF per .NET?**  
+Si tratta di una libreria completa per la creazione, la modifica e il rendering di documenti PDF nelle applicazioni .NET.
+
+**Come faccio a installare Aspose.PDF per il mio progetto?**  
+È possibile utilizzare NuGet o la CLI .NET per aggiungerlo come dipendenza del pacchetto.
+
+**Posso personalizzare i bordi delle celle oltre le doppie linee?**  
+Sì, puoi impostare linee singole, motivi tratteggiati e vari colori utilizzando le ampie opzioni di stile di Aspose.PDF.
+
+**Cosa devo fare se il mio documento PDF è molto grande?**  
+Si consiglia di ottimizzare il codice per aumentare l'efficienza della memoria oppure di utilizzare l'elaborazione in streaming per gestire file di grandi dimensioni.
+
+**Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.PDF?**  
+Dai un'occhiata al [documentazione ufficiale](https://reference.aspose.com/pdf/net/) ed esplora i forum della comunità per ulteriore supporto.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

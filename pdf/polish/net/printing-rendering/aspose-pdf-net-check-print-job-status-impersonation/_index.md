@@ -151,16 +151,21 @@ Poznałeś już sposób implementacji Aspose.PDF .NET w celu sprawdzenia statusu
 Możesz wykonać jeszcze więcej kroków, poznając dodatkowe funkcje biblioteki Aspose.PDF, takie jak możliwości konwersji i edycji plików PDF, aby w pełni wykorzystać jej potencjał.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF .NET?**
-   - Jest to kompleksowa biblioteka do zarządzania plikami PDF i manipulowania nimi w aplikacjach .NET.
-2. **Jak obsługiwać wyjątki zadań drukowania?**
-   - Użyj `PrintStatus` własność `PdfViewer` aby sprawdzić i usunąć ewentualne błędy podczas drukowania.
-3. **Czy mogę używać Aspose.PDF w różnych językach programowania?**
-   - Tak, obsługuje wiele platform, w tym Java, C++ i Python.
-4. **Jakie są korzyści ze stosowania podszywania się w druku?**
-   - Podszywanie się pod kogoś pozwala na wykonywanie zadań przy użyciu określonych uprawnień użytkownika, co zwiększa bezpieczeństwo.
-5. **Jak mogę zoptymalizować wydajność pracy z Aspose.PDF?**
-   - Skutecznie zarządzaj wykorzystaniem pamięci, usuwając obiekty po użyciu i rozważ asynchroniczne operacje w przypadku dużych plików.
+
+**Czym jest Aspose.PDF .NET?**  
+Jest to kompleksowa biblioteka do zarządzania plikami PDF i manipulowania nimi w aplikacjach .NET.
+
+**Jak obsługiwać wyjątki zadań drukowania?**  
+Użyj `PrintStatus` własność `PdfViewer` aby sprawdzić i usunąć ewentualne błędy podczas drukowania.
+
+**Czy mogę używać Aspose.PDF w różnych językach programowania?**  
+Tak, obsługuje wiele platform, w tym Java, C++ i Python.
+
+**Jakie są korzyści ze stosowania podszywania się w druku?**  
+Podszywanie się pod kogoś pozwala na wykonywanie zadań przy użyciu określonych uprawnień użytkownika, co zwiększa bezpieczeństwo.
+
+**Jak mogę zoptymalizować wydajność pracy z Aspose.PDF?**  
+Skutecznie zarządzaj wykorzystaniem pamięci, usuwając obiekty po użyciu i rozważ asynchroniczne operacje w przypadku dużych plików.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -167,20 +167,20 @@ Ya domina la adición de un sello de imagen a archivos PDF con Aspose.PDF para J
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo personalizar aún más la apariencia del sello de imagen?**
-   - Explore más opciones de configuración, como estilos de borde, ajustes de color y configuraciones de alineación.
+**¿Cómo puedo personalizar aún más la apariencia del sello de imagen?**  
+Explore más opciones de configuración, como estilos de borde, ajustes de color y configuraciones de alineación.
 
-2. **¿Puedo aplicar varios sellos a la vez?**
-   - Sí, recorra las páginas y agregue varios sellos a cada una según sea necesario.
+**¿Puedo aplicar varios sellos a la vez?**  
+Sí, recorra las páginas y agregue varios sellos a cada una según sea necesario.
 
-3. **¿Qué pasa si mis archivos PDF son muy grandes?**
-   - Considere procesarlos en fragmentos o utilizar los métodos de memoria eficientes de Aspose.
+**¿Qué pasa si mis archivos PDF son muy grandes?**  
+Considere procesarlos en fragmentos o utilizar los métodos de memoria eficientes de Aspose.
 
-4. **¿Existe un límite en la cantidad de sellos de imagen que puedo utilizar?**
-   - No hay un límite inherente, pero el rendimiento puede variar según el tamaño y la complejidad del documento.
+**¿Existe un límite en la cantidad de sellos de imagen que puedo utilizar?**  
+No hay un límite inherente, pero el rendimiento puede variar según el tamaño y la complejidad del documento.
 
-5. **¿Cómo manejo las excepciones durante el estampado?**
-   - Implemente un manejo de excepciones adecuado para capturar y resolver problemas como errores de acceso a archivos o rutas no válidas.
+**¿Cómo manejo las excepciones durante el estampado?**  
+Implemente un manejo de excepciones adecuado para capturar y resolver problemas como errores de acceso a archivos o rutas no válidas.
 
 ## Recursos
 

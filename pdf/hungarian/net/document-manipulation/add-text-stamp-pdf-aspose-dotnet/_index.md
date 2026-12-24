@@ -144,20 +144,21 @@ Most már megtanulta, hogyan adhat hozzá szövegbélyegzőt egy PDF-hez az Aspo
 - Fedezze fel az Aspose.PDF által kínált további fejlett funkciókat.
 
 ## GYIK szekció (H2)
-1. **Hogyan adhatok hozzá több bélyegzőt egy PDF-hez?** 
-   Továbbiakat is létrehozhatsz `TextStamp` tárgyakat és használd a `AddStamp()` metódust a dokumentum különböző oldalain vagy szakaszaiban.
 
-2. **Meg tudom változtatni a bélyegző elforgatási szögét?**
-   Igen, használd a `Rotate` tulajdonság, amellyel tetszőleges szöget állíthat be előre meghatározott konstansok segítségével, mint például `Rotation.on90`.
+**Hogyan adhatok hozzá több bélyegzőt egy PDF-hez?**  
+Továbbiakat is létrehozhatsz `TextStamp` tárgyakat és használd a `AddStamp()` metódust a dokumentum különböző oldalain vagy szakaszaiban.
 
-3. **Lehetséges szöveges bélyegzőket hozzáadni az angolon kívül más nyelven is?**
-   Abszolút! Az Aspose.PDF számos betűtípust támogat különböző írásrendszerekhez és nyelvekhez.
+**Meg tudom változtatni a bélyegző elforgatási szögét?**  
+Igen, használd a `Rotate` tulajdonság, amellyel tetszőleges szöget állíthat be előre meghatározott konstansok segítségével, mint például `Rotation.on90`.
 
-4. **Mi van, ha ehelyett egy képes bélyegzőt szeretnék hozzáadni?**
-   Használhatod a `ImageStamp` osztály képek bélyegzőként való hozzáadásához, amely hasonló testreszabási lehetőségeket kínál.
+**Lehetséges szöveges bélyegzőket hozzáadni az angolon kívül más nyelven is?**  
+Abszolút! Az Aspose.PDF számos betűtípust támogat különböző írásrendszerekhez és nyelvekhez.
 
-5. **Hogyan kezeljem a hibákat PDF mentése közben?**
-   Használj try-catch blokkokat a mentési műveletek körül, és a hibaelhárítás érdekében ellenőrizd a kivétel részleteit.
+**Mi van, ha ehelyett egy képes bélyegzőt szeretnék hozzáadni?**  
+Használhatod a `ImageStamp` osztály képek bélyegzőként való hozzáadásához, amely hasonló testreszabási lehetőségeket kínál.
+
+**Hogyan kezeljem a hibákat PDF mentése közben?**  
+Használj try-catch blokkokat a mentési műveletek körül, és a hibaelhárítás érdekében ellenőrizd a kivétel részleteit.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

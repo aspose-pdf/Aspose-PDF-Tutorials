@@ -153,20 +153,20 @@ För att utforska Aspose.PDFs möjligheter ytterligare, överväg att dyka in i 
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, du kan börja med en gratis provperiod för att testa dess funktioner.
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, du kan börja med en gratis provperiod för att testa dess funktioner.
 
-2. **Är det möjligt att ordna om sidor samtidigt?**
-   - Absolut! Den `MakeBooklet` Metoden hanterar flera siduppsättningar effektivt.
+**Är det möjligt att ordna om sidor samtidigt?**  
+Absolut! Den `MakeBooklet` Metoden hanterar flera siduppsättningar effektivt.
 
-3. **Vilka filformat stöder Aspose.PDF?**
-   - Förutom PDF stöder den format som DOCX och XLSX för konverteringsändamål.
+**Vilka filformat stöder Aspose.PDF?**  
+Förutom PDF stöder den format som DOCX och XLSX för konverteringsändamål.
 
-4. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Optimera minnesanvändningen genom att bearbeta i mindre bitar om det behövs.
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Optimera minnesanvändningen genom att bearbeta i mindre bitar om det behövs.
 
-5. **Kan jag anpassa sidornas utseende?**
-   - Ja, du kan använda olika formateringsalternativ med Aspose.PDF:s omfattande API.
+**Kan jag anpassa sidornas utseende?**  
+Ja, du kan använda olika formateringsalternativ med Aspose.PDF:s omfattande API.
 
 ## Resurser
 

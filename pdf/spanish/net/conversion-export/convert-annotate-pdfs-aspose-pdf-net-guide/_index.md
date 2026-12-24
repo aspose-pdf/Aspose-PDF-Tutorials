@@ -178,5 +178,6 @@ Has aprendido a convertir archivos PDF en imágenes y a resaltar texto con Aspos
 Los próximos pasos podrían incluir explorar funcionalidades adicionales proporcionadas por Aspose.PDF, como editar contenidos PDF o fusionar múltiples documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir todas las páginas de un PDF en imágenes?**
-   Sí, recorra cada página y aplique el proceso de conversión para extraer imágenes de cada página.
+
+**¿Puedo convertir todas las páginas de un PDF en imágenes?**  
+Sí, recorra cada página y aplique el proceso de conversión para extraer imágenes de cada página.

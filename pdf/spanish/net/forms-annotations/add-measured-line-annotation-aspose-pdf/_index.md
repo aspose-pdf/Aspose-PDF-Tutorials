@@ -163,20 +163,20 @@ Explore otras funciones que ofrece Aspose.PDF .NET, como anotaciones de texto o 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Puede utilizar la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet para agregar Aspose.PDF a su proyecto.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Puede utilizar la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet para agregar Aspose.PDF a su proyecto.
 
-2. **¿Puedo cambiar la unidad de medida en la anotación?**
-   - Sí, modificar el `UnitLabel` propiedad de la `Measure.NumberFormat` objeto para establecer diferentes unidades como pulgadas (`"in"`), centímetros (`"cm"`), etc.
+**¿Puedo cambiar la unidad de medida en la anotación?**  
+Sí, modificar el `UnitLabel` propiedad de la `Measure.NumberFormat` objeto para establecer diferentes unidades como pulgadas (`"in"`), centímetros (`"cm"`), etc.
 
-3. **¿Qué pasa si mi documento no se carga correctamente?**
-   - Verifique la ruta de su archivo y asegúrese de que Aspose.PDF esté instalado correctamente en su proyecto.
+**¿Qué pasa si mi documento no se carga correctamente?**  
+Verifique la ruta de su archivo y asegúrese de que Aspose.PDF esté instalado correctamente en su proyecto.
 
-4. **¿Cómo personalizo el estilo de línea de las anotaciones?**
-   - Utilice propiedades como `StartingStyle` y `EndingStyle` para ajustar cómo aparecen las líneas en sus puntos finales.
+**¿Cómo personalizo el estilo de línea de las anotaciones?**  
+Utilice propiedades como `StartingStyle` y `EndingStyle` para ajustar cómo aparecen las líneas en sus puntos finales.
 
-5. **¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar el PDF?**
-   - Aspose.PDF no tiene una función de vista previa incorporada, pero puedes guardar versiones intermedias para fines de prueba.
+**¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar el PDF?**  
+Aspose.PDF no tiene una función de vista previa incorporada, pero puedes guardar versiones intermedias para fines de prueba.
 
 ## Recursos
 

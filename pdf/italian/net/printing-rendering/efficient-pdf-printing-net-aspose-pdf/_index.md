@@ -160,20 +160,20 @@ Si consiglia di valutare ulteriori opportunità di integrazione con altri sistem
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per gestire file PDF di grandi dimensioni in .NET?**
-   - Quando si gestiscono PDF di grandi dimensioni, utilizzare tecniche che consentono di risparmiare memoria, come lo streaming e il caricamento parziale.
+**Qual è il modo migliore per gestire file PDF di grandi dimensioni in .NET?**  
+Quando si gestiscono PDF di grandi dimensioni, utilizzare tecniche che consentono di risparmiare memoria, come lo streaming e il caricamento parziale.
 
-2. **Posso stampare più pagine su un singolo foglio utilizzando Aspose.PDF?**
-   - Sì, configura il `PrintDocument` impostazioni per supportare layout multipagina.
+**Posso stampare più pagine su un singolo foglio utilizzando Aspose.PDF?**  
+Sì, configura il `PrintDocument` impostazioni per supportare layout multipagina.
 
-3. **Come gestire i diversi formati di carta nelle applicazioni di stampa?**
-   - Utilizzare la classe PageSettings per specificare dimensioni personalizzate in base alle esigenze.
+**Come gestire i diversi formati di carta nelle applicazioni di stampa?**  
+Utilizzare la classe PageSettings per specificare dimensioni personalizzate in base alle esigenze.
 
-4. **Quali sono i problemi più comuni con la stampa in formato PDF e come possono essere risolti?**
-   - Tra i problemi più comuni rientrano configurazioni errate della stampante, che possono essere risolte convalidando le impostazioni prima della stampa.
+**Quali sono i problemi più comuni con la stampa in formato PDF e come possono essere risolti?**  
+Tra i problemi più comuni rientrano configurazioni errate della stampante, che possono essere risolte convalidando le impostazioni prima della stampa.
 
-5. **Esiste un modo per visualizzare in anteprima i PDF prima di stamparli nelle applicazioni .NET?**
-   - Sì, implementa le funzionalità di visualizzazione utilizzando i componenti Aspose.PDF Viewer per una soluzione completa.
+**Esiste un modo per visualizzare in anteprima i PDF prima di stamparli nelle applicazioni .NET?**  
+Sì, implementa le funzionalità di visualizzazione utilizzando i componenti Aspose.PDF Viewer per una soluzione completa.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.PDF per .NET](https://reference.aspose.com/pdf/net/)

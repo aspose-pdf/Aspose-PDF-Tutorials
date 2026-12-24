@@ -161,20 +161,20 @@ Opanowałeś już, jak utworzyć dokument PDF z automatycznie dopasowaną tabel�
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli kolumny nie dopasowują się automatycznie zgodnie z oczekiwaniami?**
-   - Upewnij się, że ustawiłeś `ColumnAdjustment` Do `AutoFitToWindow`.
+**Co zrobić, jeśli kolumny nie dopasowują się automatycznie zgodnie z oczekiwaniami?**  
+Upewnij się, że ustawiłeś `ColumnAdjustment` Do `AutoFitToWindow`.
 
-2. **Czy mogę dostosować styl czcionki w komórkach?**
-   - Tak, użyj `TextFragment` Lub `TextState` obiektów, aby uzyskać więcej opcji stylizacji.
+**Czy mogę dostosować styl czcionki w komórkach?**  
+Tak, użyj `TextFragment` Lub `TextState` obiektów, aby uzyskać więcej opcji stylizacji.
 
-3. **Czy istnieje ograniczenie rozmiaru tabeli w Aspose.PDF?**
-   - Biblioteka obsługuje duże tabele, ale wydajność może się różnić w zależności od zasobów systemowych.
+**Czy istnieje ograniczenie rozmiaru tabeli w Aspose.PDF?**  
+Biblioteka obsługuje duże tabele, ale wydajność może się różnić w zależności od zasobów systemowych.
 
-4. **Jak korzystać z funkcji zabezpieczeń plików PDF, takich jak szyfrowanie?**
-   - Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać wskazówki dotyczące wdrażania funkcji bezpieczeństwa.
+**Jak korzystać z funkcji zabezpieczeń plików PDF, takich jak szyfrowanie?**  
+Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać wskazówki dotyczące wdrażania funkcji bezpieczeństwa.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) celu uzyskania pomocy społecznej i urzędowej.
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) celu uzyskania pomocy społecznej i urzędowej.
 
 ## Zasoby
 

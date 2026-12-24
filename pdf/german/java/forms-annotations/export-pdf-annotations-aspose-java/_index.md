@@ -146,16 +146,20 @@ Dieses Tutorial behandelte den Export von PDF-Anmerkungen mit **Aspose.PDF für 
 
 ## FAQ-Bereich
 
-1. **Welche Dateiformate unterstützt Aspose.PDF für den Anmerkungsexport?**
-   - Es unterstützt unter anderem die Formate XFDF und FDF.
-2. **Kann ich Anmerkungen von allen Seiten eines PDF-Dokuments exportieren?**
-   - Ja, Sie können den Seitenbereich angeben oder aus dem gesamten Dokument exportieren, indem Sie die Parameter in anpassen `exportAnnotationsXfdf`.
-3. **Welche Arten von Anmerkungen können mit Aspose.PDF exportiert werden?**
-   - Es werden verschiedene Typen wie Text, Hervorhebung und mehr unterstützt.
-4. **Wie gehe ich mit großen PDF-Dateien mit zahlreichen Anmerkungen um?**
-   - Verarbeiten Sie in kleineren Abschnitten und optimieren Sie die Ressourcennutzung, um die Leistung aufrechtzuerhalten.
-5. **Gibt es eine Möglichkeit, diesen Prozess für die Stapelverarbeitung mehrerer Dokumente zu automatisieren?**
-   - Ja, Sie können den Prozess mithilfe der Dateiverwaltungsfunktionen von Java skripten, um über PDF-Verzeichnisse zu iterieren.
+**Welche Dateiformate unterstützt Aspose.PDF für den Anmerkungsexport?**  
+Es unterstützt unter anderem die Formate XFDF und FDF.
+
+**Kann ich Anmerkungen von allen Seiten eines PDF-Dokuments exportieren?**  
+Ja, Sie können den Seitenbereich angeben oder aus dem gesamten Dokument exportieren, indem Sie die Parameter in anpassen `exportAnnotationsXfdf`.
+
+**Welche Arten von Anmerkungen können mit Aspose.PDF exportiert werden?**  
+Es werden verschiedene Typen wie Text, Hervorhebung und mehr unterstützt.
+
+**Wie gehe ich mit großen PDF-Dateien mit zahlreichen Anmerkungen um?**  
+Verarbeiten Sie in kleineren Abschnitten und optimieren Sie die Ressourcennutzung, um die Leistung aufrechtzuerhalten.
+
+**Gibt es eine Möglichkeit, diesen Prozess für die Stapelverarbeitung mehrerer Dokumente zu automatisieren?**  
+Ja, Sie können den Prozess mithilfe der Dateiverwaltungsfunktionen von Java skripten, um über PDF-Verzeichnisse zu iterieren.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

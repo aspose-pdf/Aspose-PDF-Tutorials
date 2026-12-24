@@ -140,20 +140,20 @@ Pronti a iniziare a implementare queste potenti funzionalità? Immergetevi e tra
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - Installare tramite NuGet Package Manager o .NET CLI come descritto sopra.
+**Come faccio a installare Aspose.PDF per .NET?**  
+Installare tramite NuGet Package Manager o .NET CLI come descritto sopra.
 
-2. **Posso modificare dinamicamente la dimensione del carattere dei frammenti di testo?**
-   - Sì, usa `TextFragment.TextState.FontSize` per impostare diverse dimensioni a livello di programmazione.
+**Posso modificare dinamicamente la dimensione del carattere dei frammenti di testo?**  
+Sì, usa `TextFragment.TextState.FontSize` per impostare diverse dimensioni a livello di programmazione.
 
-3. **È possibile estrarre contenuti da più pagine contemporaneamente?**
-   - Ripeti `doc.Pages` e applicare `GetNotifications()` per ogni pagina singolarmente.
+**È possibile estrarre contenuti da più pagine contemporaneamente?**  
+Ripeti `doc.Pages` e applicare `GetNotifications()` per ogni pagina singolarmente.
 
-4. **Cosa devo fare se il mio documento non viene salvato correttamente?**
-   - Controllare i percorsi dei file, le autorizzazioni e assicurarsi che la libreria Aspose.PDF sia aggiornata.
+**Cosa devo fare se il mio documento non viene salvato correttamente?**  
+Controllare i percorsi dei file, le autorizzazioni e assicurarsi che la libreria Aspose.PDF sia aggiornata.
 
-5. **Aspose.PDF può gestire PDF crittografati?**
-   - Sì, ma potrebbe essere necessario fornire una chiave di decrittazione o una password a seconda del livello di crittografia.
+**Aspose.PDF può gestire PDF crittografati?**  
+Sì, ma potrebbe essere necessario fornire una chiave di decrittazione o una password a seconda del livello di crittografia.
 
 ## Risorse
 

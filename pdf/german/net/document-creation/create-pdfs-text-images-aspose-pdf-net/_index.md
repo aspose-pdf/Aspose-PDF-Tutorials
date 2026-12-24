@@ -179,16 +179,20 @@ Versuchen Sie noch heute, diese Techniken in Ihren Projekten zu implementieren u
 
 ## FAQ-Bereich
 
-1. **Wie füge ich einer schwebenden Box mehrere Bilder hinzu?**
-   - Sie können mehrere hinzufügen `Image` Objekte zur Absatzsammlung eines `FloatingBox`.
-2. **Kann ich Schriftarten in Textfragmenten anpassen?**
-   - Ja, nutzen Sie Methoden wie `setFont()` Und `setFontStyle()` auf der `TextState` Objekt.
-3. **Was sind Best Practices für die Leistung von Aspose.PDF .NET?**
-   - Verwalten Sie Ressourcen sorgfältig und ziehen Sie gegebenenfalls eine asynchrone Verarbeitung in Betracht.
-4. **Ist es möglich, mit Aspose.PDF PDFs in großen Mengen zu generieren?**
-   - Ja, Sie können den Erstellungsprozess mithilfe von Schleifen oder Stapelverarbeitungen automatisieren.
-5. **Wie behebe ich häufige Probleme mit Aspose.PDF?**
-   - Weitere Informationen finden Sie im [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10) und Dokumentation zur Anleitung.
+**Wie füge ich einer schwebenden Box mehrere Bilder hinzu?**  
+Sie können mehrere hinzufügen `Image` Objekte zur Absatzsammlung eines `FloatingBox`.
+
+**Kann ich Schriftarten in Textfragmenten anpassen?**  
+Ja, nutzen Sie Methoden wie `setFont()` Und `setFontStyle()` auf der `TextState` Objekt.
+
+**Was sind Best Practices für die Leistung von Aspose.PDF .NET?**  
+Verwalten Sie Ressourcen sorgfältig und ziehen Sie gegebenenfalls eine asynchrone Verarbeitung in Betracht.
+
+**Ist es möglich, mit Aspose.PDF PDFs in großen Mengen zu generieren?**  
+Ja, Sie können den Erstellungsprozess mithilfe von Schleifen oder Stapelverarbeitungen automatisieren.
+
+**Wie behebe ich häufige Probleme mit Aspose.PDF?**  
+Weitere Informationen finden Sie im [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10) und Dokumentation zur Anleitung.
 
 ## Keyword-Empfehlungen
 - „PDFs erstellen .NET“

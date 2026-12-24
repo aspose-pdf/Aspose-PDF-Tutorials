@@ -127,16 +127,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PCL dosyalarını PDF'ye nasıl d
 - Dönüştürme işlevselliğini kendi projelerinize entegre edin.
 
 ## SSS Bölümü (H2)
-1. **Doğrudan ve akış tabanlı PCL'den PDF'e dönüştürme arasındaki fark nedir?**
-   - Doğrudan dönüştürme bir dosyadan okuma yaparken, akış tabanlı dönüştürme esneklik için bellek içi akışları kullanır.
-2. **Aspose.PDF'yi ASP.NET Core gibi diğer .NET framework'leriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.PDF, ASP.NET Core da dahil olmak üzere çeşitli .NET platformlarıyla uyumludur.
-3. **Dönüştürme sırasında büyük PCL dosyalarını nasıl işlerim?**
-   - Belleği daha verimli yönetmek için akış tabanlı dönüştürmeyi kullanmayı düşünün.
-4. **PCL'yi PDF'ye dönüştürmenin sınırlamaları nelerdir?**
-   - Aspose.PDF birçok özelliği desteklerken, bazı karmaşık PCL komutları mükemmel şekilde dönüştürülemeyebilir.
-5. **Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Doğrudan ve akış tabanlı PCL'den PDF'e dönüştürme arasındaki fark nedir?**  
+Doğrudan dönüştürme bir dosyadan okuma yaparken, akış tabanlı dönüştürme esneklik için bellek içi akışları kullanır.
+
+**Aspose.PDF'yi ASP.NET Core gibi diğer .NET framework'leriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.PDF, ASP.NET Core da dahil olmak üzere çeşitli .NET platformlarıyla uyumludur.
+
+**Dönüştürme sırasında büyük PCL dosyalarını nasıl işlerim?**  
+Belleği daha verimli yönetmek için akış tabanlı dönüştürmeyi kullanmayı düşünün.
+
+**PCL'yi PDF'ye dönüştürmenin sınırlamaları nelerdir?**  
+Aspose.PDF birçok özelliği desteklerken, bazı karmaşık PCL komutları mükemmel şekilde dönüştürülemeyebilir.
+
+**Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose PDF .NET Referansı](https://reference.aspose.com/pdf/net/).

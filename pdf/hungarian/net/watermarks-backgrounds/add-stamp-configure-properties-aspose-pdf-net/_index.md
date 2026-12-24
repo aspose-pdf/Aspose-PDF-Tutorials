@@ -157,16 +157,21 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá bélyegzőket és ho
 A következő lépések magukban foglalhatják más dokumentumkezelési lehetőségek, például a PDF-ek egyesítésének, felosztásának vagy védelmének feltárását.
 
 ## GYIK szekció
-1. **Mi a legjobb módja a nagy PDF fájlok kezelésének az Aspose.PDF segítségével?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, és lehetőség szerint kötegelt formában dolgozza fel a dokumentumokat.
-2. **Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**
-   - Igen, miután megszerezte a megfelelő engedélyt az Aspose-tól.
-3. **Hogyan tudok egy bélyegzőt különböző szögekbe forgatni?**
-   - Használd a `Rotation` felsorolás olyan opciókkal, mint `on90`, `on180`, vagy `on270`.
-4. **Lehetséges több oldalra is bélyegzőt helyezni?**
-   - Természetesen, továbbiakat kell létrehozni és konfigurálni `PdfPageStamp` objektumok minden oldalhoz.
-5. **Mi van, ha hibákba ütközöm a telepítés során?**
-   - Győződjön meg arról, hogy a fejlesztői környezete kompatibilis az Aspose.PDF fájllal, és ellenőrizze a NuGet csomagkezelőben a konkrét verziókövetelményeket.
+
+**Mi a legjobb módja a nagy PDF fájlok kezelésének az Aspose.PDF segítségével?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és lehetőség szerint kötegelt formában dolgozza fel a dokumentumokat.
+
+**Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**  
+Igen, miután megszerezte a megfelelő engedélyt az Aspose-tól.
+
+**Hogyan tudok egy bélyegzőt különböző szögekbe forgatni?**  
+Használd a `Rotation` felsorolás olyan opciókkal, mint `on90`, `on180`, vagy `on270`.
+
+**Lehetséges több oldalra is bélyegzőt helyezni?**  
+Természetesen, továbbiakat kell létrehozni és konfigurálni `PdfPageStamp` objektumok minden oldalhoz.
+
+**Mi van, ha hibákba ütközöm a telepítés során?**  
+Győződjön meg arról, hogy a fejlesztői környezete kompatibilis az Aspose.PDF fájllal, és ellenőrizze a NuGet csomagkezelőben a konkrét verziókövetelményeket.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/).

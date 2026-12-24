@@ -118,20 +118,21 @@ Explore further by integrating this functionality into larger applications or au
 **Call-to-Action**: Try implementing this solution in your next project, and unlock the full potential of managing PDF documents effortlessly!
 
 ## FAQ Section
-1. **Can I split a password-protected PDF?**
-   - You'll need to supply the correct password when opening the document using Aspose.PDF's `Document` class.
 
-2. **How does Aspose.PDF handle large files efficiently?**
-   - It uses efficient memory management techniques and allows batch processing for optimal performance.
+**Can I split a password-protected PDF?**  
+You'll need to supply the correct password when opening the document using Aspose.PDF's `Document` class.
 
-3. **Is splitting PDFs possible in .NET Core as well?**
-   - Yes, Aspose.PDF supports both .NET Framework and .NET Core environments.
+**How does Aspose.PDF handle large files efficiently?**  
+It uses efficient memory management techniques and allows batch processing for optimal performance.
 
-4. **Can I customize the output file names when saving split pages?**
-   - Absolutely! Modify the `newDocument.Save` path to include any desired naming conventions.
+**Is splitting PDFs possible in .NET Core as well?**  
+Yes, Aspose.PDF supports both .NET Framework and .NET Core environments.
 
-5. **What if I encounter a "file not found" error during processing?**
-   - Double-check your directory paths and ensure that all necessary permissions are set for reading and writing files.
+**Can I customize the output file names when saving split pages?**  
+Absolutely! Modify the `newDocument.Save` path to include any desired naming conventions.
+
+**What if I encounter a "file not found" error during processing?**  
+Double-check your directory paths and ensure that all necessary permissions are set for reading and writing files.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

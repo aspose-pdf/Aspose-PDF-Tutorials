@@ -126,20 +126,20 @@ Az Aspose.PDF funkcióinak további felfedezéséhez érdemes lehet kipróbálni
 
 ## GYIK szekció
 
-1. **Mi a PDF/A-1b szabvány?**  
-   *A PDF/A-1b a PDF ISO szabványú változata, amely kifejezetten digitális megőrzésre specializálódott.*
+**Mi a PDF/A-1b szabvány?**  
+*A PDF/A-1b a PDF ISO szabványú változata, amely kifejezetten digitális megőrzésre specializálódott.*
 
-2. **Érvényesíthetek más PDF szabványokat az Aspose.PDF segítségével?**  
-   *Igen, a paraméterek módosításával ellenőrizheti a különböző formátumokat, például a PDF/A-1a-t és másokat. `validate` módszer.*
+**Érvényesíthetek más PDF szabványokat az Aspose.PDF segítségével?**  
+*Igen, a paraméterek módosításával ellenőrizheti a különböző formátumokat, például a PDF/A-1a-t és másokat. `validate` módszer.*
 
-3. **Hogyan javíthatom ki az érvényesítési hibákat?**  
-   *Tekintse át az XML kimeneti fájlt a részletes hibaüzenetekért, és ennek megfelelően foglalkozzon az egyes problémákkal.*
+**Hogyan javíthatom ki az érvényesítési hibákat?**  
+*Tekintse át az XML kimeneti fájlt a részletes hibaüzenetekért, és ennek megfelelően foglalkozzon az egyes problémákkal.*
 
-4. **Ingyenesen használható az Aspose.PDF termelési környezetekben?**  
-   *Létezik próbaverzió, de éles használathoz licenc vásárlása szükséges.*
+**Ingyenesen használható az Aspose.PDF termelési környezetekben?**  
+*Létezik próbaverzió, de éles használathoz licenc vásárlása szükséges.*
 
-5. **Integrálhatom a PDF-érvényesítést más Java alkalmazásokkal?**  
-   *Igen, ezt a funkciót zökkenőmentesen integrálhatod a meglévő Java projektekbe az Aspose.PDF API-jával.*
+**Integrálhatom a PDF-érvényesítést más Java alkalmazásokkal?**  
+*Igen, ezt a funkciót zökkenőmentesen integrálhatod a meglévő Java projektekbe az Aspose.PDF API-jával.*
 
 ## Erőforrás
 

@@ -111,16 +111,21 @@ Megtanultad, hogyan kell validálni a PDF/A-1a szabványokat az Aspose.PDF for .
 **Cselekvésre ösztönzés:** Implementálja ezt a megoldást még ma a projektjében a megfelelőség biztosítása érdekében!
 
 ## GYIK szekció
-1. **Mi az a PDF/A-1a?**
-   - Az ISO 19005 szabvány egy részhalmaza a hosszú távú archiválásra.
-2. **Érvényesíthetek más PDF szabványokat az Aspose.PDF segítségével?**
-   - Igen, beleértve a PDF/A-1b és PDF/X fájlokat is.
-3. **Szükséges licenc az Aspose.PDF használatához?**
-   - Ingyenes próbaverzió érhető el; éles használathoz licencet kell vásárolni.
-4. **Hogyan javíthatom ki az érvényesítési hibákat?**
-   - A részletes hibaüzenetekért tekintse át az XML eredményfájlt.
-5. **Használható ez a kód kereskedelmi alkalmazásokban?**
-   - Igen, megfelelő Aspose licenccel.
+
+**Mi az a PDF/A-1a?**  
+Az ISO 19005 szabvány egy részhalmaza a hosszú távú archiválásra.
+
+**Érvényesíthetek más PDF szabványokat az Aspose.PDF segítségével?**  
+Igen, beleértve a PDF/A-1b és PDF/X fájlokat is.
+
+**Szükséges licenc az Aspose.PDF használatához?**  
+Ingyenes próbaverzió érhető el; éles használathoz licencet kell vásárolni.
+
+**Hogyan javíthatom ki az érvényesítési hibákat?**  
+A részletes hibaüzenetekért tekintse át az XML eredményfájlt.
+
+**Használható ez a kód kereskedelmi alkalmazásokban?**  
+Igen, megfelelő Aspose licenccel.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

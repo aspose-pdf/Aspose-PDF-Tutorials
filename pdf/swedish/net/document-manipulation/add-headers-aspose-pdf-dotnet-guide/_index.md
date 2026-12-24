@@ -154,16 +154,20 @@ Härnäst kan du undersöka hur du kan lägga till vattenstämplar eller andra t
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Det är ett bibliotek för att skapa, modifiera och rendera PDF-filer i .NET-applikationer.
-2. **Kan jag lägga till rubriker på endast specifika sidor?**
-   - Ja, justera loopen i implementeringsguiden för att rikta in sig på specifika sidnummer istället för alla sidor.
-3. **Hur ändrar jag rubriktexten dynamiskt?**
-   - Ändra `TextStamp` initialisering med en variabel eller funktion som returnerar önskad sträng.
-4. **Vad händer om mitt PDF-dokument är lösenordsskyddat?**
-   - Använd Aspose.PDFs dekrypteringsfunktioner innan du lägger till rubriker, vilket visas i deras dokumentation.
-5. **Kan jag lägga till bilder i rubriker istället för text?**
-   - Absolut! Använd `ImageStamp` för att lägga bilder över dina PDF-sidor.
+**Vad är Aspose.PDF för .NET?**  
+Det är ett bibliotek för att skapa, modifiera och rendera PDF-filer i .NET-applikationer.
+
+**Kan jag lägga till rubriker på endast specifika sidor?**  
+Ja, justera loopen i implementeringsguiden för att rikta in sig på specifika sidnummer istället för alla sidor.
+
+**Hur ändrar jag rubriktexten dynamiskt?**  
+Ändra `TextStamp` initialisering med en variabel eller funktion som returnerar önskad sträng.
+
+**Vad händer om mitt PDF-dokument är lösenordsskyddat?**  
+Använd Aspose.PDFs dekrypteringsfunktioner innan du lägger till rubriker, vilket visas i deras dokumentation.
+
+**Kan jag lägga till bilder i rubriker istället för text?**  
+Absolut! Använd `ImageStamp` för att lägga bilder över dina PDF-sidor.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

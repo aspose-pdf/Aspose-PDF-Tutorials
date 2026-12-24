@@ -134,16 +134,21 @@ Anda telah mempelajari cara mengekstrak dan menyimpan gambar dari berkas PDF men
 Siap untuk mencobanya? Terapkan teknik ini pada proyek Anda berikutnya dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF untuk Java menggunakan Maven?**  
-   Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
-2. **Bisakah saya mengekstrak gambar dari semua halaman PDF?**  
-   Ya, ulangi koleksi gambar setiap halaman dengan satu putaran.
-3. **Bagaimana jika PDF saya dilindungi kata sandi?**  
-   Aspose.PDF mendukung pembukaan dokumen terenkripsi menggunakan metode dekripsi yang tepat.
-4. **Bagaimana cara mengoptimalkan penggunaan memori saat memproses PDF berukuran besar?**  
-   Gunakan pemrosesan batch dan kelola aliran sumber daya secara efektif.
-5. **Apakah Aspose.PDF Java cocok untuk aplikasi perusahaan?**  
-   Tentu saja, fitur-fiturnya yang tangguh membuatnya ideal untuk lingkungan dengan tuntutan tinggi.
+
+**Bagaimana cara menginstal Aspose.PDF untuk Java menggunakan Maven?**  
+Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
+
+**Bisakah saya mengekstrak gambar dari semua halaman PDF?**  
+Ya, ulangi koleksi gambar setiap halaman dengan satu putaran.
+
+**Bagaimana jika PDF saya dilindungi kata sandi?**  
+Aspose.PDF mendukung pembukaan dokumen terenkripsi menggunakan metode dekripsi yang tepat.
+
+**Bagaimana cara mengoptimalkan penggunaan memori saat memproses PDF berukuran besar?**  
+Gunakan pemrosesan batch dan kelola aliran sumber daya secara efektif.
+
+**Apakah Aspose.PDF Java cocok untuk aplikasi perusahaan?**  
+Tentu saja, fitur-fiturnya yang tangguh membuatnya ideal untuk lingkungan dengan tuntutan tinggi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

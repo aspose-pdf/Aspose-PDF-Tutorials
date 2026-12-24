@@ -132,16 +132,21 @@ I den här guiden har du lärt dig hur du hämtar sidantal från PDF-dokument me
 **Nästa steg:** Utforska ytterligare funktioner i Aspose.PDF genom att dyka in i deras [dokumentation](https://reference.aspose.com/pdf/java/)Försök att integrera andra PDF-manipuleringsfunktioner för att förbättra programmets möjligheter.
 ## FAQ-sektion
 
-1. **Vad är det primära syftet med att hämta sidantal i PDF-filer?**
-   - Att hantera och organisera dokument effektivt baserat på längd eller innehållsvolym.
-2. **Kan jag använda Aspose.PDF för Java utan licens?**
-   - Ja, du kan prova det med en gratisversion men är begränsad till utvärderingsfunktioner.
-3. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Använd batchbehandling och optimera minnesanvändningen genom att stänga dokument efter användning.
-4. **Finns det någon begränsning på hur många sidor jag kan bearbeta?**
-   - Aspose.PDF är utformat för att hantera omfattande dokument, men övervaka alltid prestandan för storskaliga operationer.
-5. **Kan det här biblioteket användas i ett kommersiellt projekt?**
-   - Ja, men se till att du har en lämplig licens om ditt användningsfall kräver åtkomst till alla funktioner.
+**Vad är det primära syftet med att hämta sidantal i PDF-filer?**  
+Att hantera och organisera dokument effektivt baserat på längd eller innehållsvolym.
+
+**Kan jag använda Aspose.PDF för Java utan licens?**  
+Ja, du kan prova det med en gratisversion men är begränsad till utvärderingsfunktioner.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd batchbehandling och optimera minnesanvändningen genom att stänga dokument efter användning.
+
+**Finns det någon begränsning på hur många sidor jag kan bearbeta?**  
+Aspose.PDF är utformat för att hantera omfattande dokument, men övervaka alltid prestandan för storskaliga operationer.
+
+**Kan det här biblioteket användas i ett kommersiellt projekt?**  
+Ja, men se till att du har en lämplig licens om ditt användningsfall kräver åtkomst till alla funktioner.
+
 ## Resurser
 
 - **Dokumentation:** [Aspose PDF Java-dokumentation](https://reference.aspose.com/pdf/java/)

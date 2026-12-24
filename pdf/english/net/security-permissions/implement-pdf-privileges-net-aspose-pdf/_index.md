@@ -154,16 +154,20 @@ Feel free to explore further features offered by Aspose.PDF in the [official doc
 
 ## FAQ Section
 
-1. **What if I encounter an error during encryption?**
-   - Ensure your file paths are correct and that you have permission to read/write files.
-2. **Can I change privileges after encrypting a PDF?**
-   - Yes, re-encrypt the document with new privilege settings.
-3. **How do I choose the right encryption algorithm?**
-   - AES 128-bit is generally sufficient for most needs but consider stronger algorithms if handling highly sensitive data.
-4. **Is there support for other programming languages?**
-   - Aspose.PDF supports multiple languages, including Java and C++.
-5. **Where can I find more examples of using Aspose.PDF?**
-   - Check the [Aspose documentation](https://reference.aspose.com/pdf/net/) or community forums.
+**What if I encounter an error during encryption?**  
+Ensure your file paths are correct and that you have permission to read/write files.
+
+**Can I change privileges after encrypting a PDF?**  
+Yes, re-encrypt the document with new privilege settings.
+
+**How do I choose the right encryption algorithm?**  
+AES 128-bit is generally sufficient for most needs but consider stronger algorithms if handling highly sensitive data.
+
+**Is there support for other programming languages?**  
+Aspose.PDF supports multiple languages, including Java and C++.
+
+**Where can I find more examples of using Aspose.PDF?**  
+Check the [Aspose documentation](https://reference.aspose.com/pdf/net/) or community forums.
 
 ## Resources
 - **Documentation**: Comprehensive guides at [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/)

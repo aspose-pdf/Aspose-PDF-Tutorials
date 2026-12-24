@@ -131,16 +131,21 @@ Sie haben gelernt, wie Sie PDF-Seiten mit Aspose.PDF in .NET laden, durchlaufen 
 Entdecken Sie zusätzliche Funktionen von Aspose.PDF wie das Zusammenführen, Aufteilen oder Verschlüsseln von PDFs, um Ihre Anwendungen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Kann ich nur die Ausrichtung bestimmter Seiten ändern?**
-   - Ja, indem Sie mithilfe der Seitenzahlen über eine Teilmenge der Seiten iterieren.
-2. **Was ist, wenn mein Dokument ursprünglich gemischte Ausrichtungen aufweist?**
-   - Sie können bedingte Anpassungen basierend auf den aktuellen Abmessungen jeder Seite vornehmen.
-3. **Wie verarbeitet Aspose.PDF große Dokumente?**
-   - Es verwaltet den Speicher effizient, aber bei sehr großen Dateien sollten Sie die Verarbeitung in Blöcken in Betracht ziehen.
-4. **Gibt es eine Möglichkeit, Änderungen vor dem Speichern des Dokuments in der Vorschau anzuzeigen?**
-   - Obwohl die direkte Vorschau nicht unterstützt wird, können Sie Zwischenversionen speichern und manuell überprüfen.
-5. **Kann ich diesen Vorgang für mehrere PDFs automatisieren?**
-   - Absolut! Implementieren Sie die Stapelverarbeitung, indem Sie ein Verzeichnis mit PDF-Dateien durchlaufen.
+
+**Kann ich nur die Ausrichtung bestimmter Seiten ändern?**  
+Ja, indem Sie mithilfe der Seitenzahlen über eine Teilmenge der Seiten iterieren.
+
+**Was ist, wenn mein Dokument ursprünglich gemischte Ausrichtungen aufweist?**  
+Sie können bedingte Anpassungen basierend auf den aktuellen Abmessungen jeder Seite vornehmen.
+
+**Wie verarbeitet Aspose.PDF große Dokumente?**  
+Es verwaltet den Speicher effizient, aber bei sehr großen Dateien sollten Sie die Verarbeitung in Blöcken in Betracht ziehen.
+
+**Gibt es eine Möglichkeit, Änderungen vor dem Speichern des Dokuments in der Vorschau anzuzeigen?**  
+Obwohl die direkte Vorschau nicht unterstützt wird, können Sie Zwischenversionen speichern und manuell überprüfen.
+
+**Kann ich diesen Vorgang für mehrere PDFs automatisieren?**  
+Absolut! Implementieren Sie die Stapelverarbeitung, indem Sie ein Verzeichnis mit PDF-Dateien durchlaufen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

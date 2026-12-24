@@ -154,20 +154,20 @@ In deze tutorial hebben we uitgelegd hoe je Aspose.PDF voor .NET kunt gebruiken 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Het is een bibliotheek waarmee ontwikkelaars PDF-bestanden kunnen maken, wijzigen en er gegevens uit kunnen halen met behulp van .NET.
+**Wat is Aspose.PDF voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars PDF-bestanden kunnen maken, wijzigen en er gegevens uit kunnen halen met behulp van .NET.
 
-2. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Overweeg om tekst in kleinere stukken of pagina's te verdelen om het geheugengebruik te beheren.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Overweeg om tekst in kleinere stukken of pagina's te verdelen om het geheugengebruik te beheren.
 
-3. **Kan Aspose.PDF werken met gecodeerde PDF's?**
-   - Ja, maar u hebt het ontsleutelingswachtwoord nodig om ze te kunnen openen en verwerken.
+**Kan Aspose.PDF werken met gecodeerde PDF's?**  
+Ja, maar u hebt het ontsleutelingswachtwoord nodig om ze te kunnen openen en verwerken.
 
-4. **Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.PDF voor .NET?**
-   - Zorg ervoor dat u de juiste licentie hebt ingesteld als u beperkingen tegenkomt in een proefversie.
+**Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.PDF voor .NET?**  
+Zorg ervoor dat u de juiste licentie hebt ingesteld als u beperkingen tegenkomt in een proefversie.
 
-5. **Hoe kan ik de extractienauwkeurigheid verbeteren?**
-   - Gebruik `TextExtractionOptions.TextFormattingMode.Pure` om de originele opmaak te behouden, wat vaak de nauwkeurigheid verbetert.
+**Hoe kan ik de extractienauwkeurigheid verbeteren?**  
+Gebruik `TextExtractionOptions.TextFormattingMode.Pure` om de originele opmaak te behouden, wat vaak de nauwkeurigheid verbetert.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

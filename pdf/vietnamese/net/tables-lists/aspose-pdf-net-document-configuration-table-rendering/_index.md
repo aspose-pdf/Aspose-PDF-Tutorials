@@ -208,13 +208,17 @@ Khám phá các tính năng nâng cao hơn của Aspose.PDF bằng cách tìm hi
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và hiển thị tài liệu PDF theo chương trình trong các ứng dụng .NET.
-2. **Làm thế nào để xử lý các tài liệu có kích thước lớn bằng Aspose.PDF cho .NET?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả như `using` các câu lệnh và cập nhật hàng loạt để tối ưu hóa hiệu suất.
-3. **Aspose.PDF cho .NET có thể tạo tệp PDF tương tác không?**
-   - Có, nó hỗ trợ các tính năng như trường biểu mẫu, siêu liên kết và các thành phần đa phương tiện để tạo tài liệu tương tác.
-4. **Aspose.PDF có tương thích với tất cả các phiên bản .NET Framework không?**
-   - Nó tương thích với .NET Framework 2.0 trở lên, cũng như các dự án .NET Core và .NET Standard.
-5. **Một số trường hợp sử dụng phổ biến của Aspose.PDF trong môi trường doanh nghiệp là gì?**
-   - Tự động hóa việc tạo tài liệu, tích hợp xử lý PDF vào các ứng dụng kinh doanh và nâng cao khả năng báo cáo.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và hiển thị tài liệu PDF theo chương trình trong các ứng dụng .NET.
+
+**Làm thế nào để xử lý các tài liệu có kích thước lớn bằng Aspose.PDF cho .NET?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả như `using` các câu lệnh và cập nhật hàng loạt để tối ưu hóa hiệu suất.
+
+**Aspose.PDF cho .NET có thể tạo tệp PDF tương tác không?**  
+Có, nó hỗ trợ các tính năng như trường biểu mẫu, siêu liên kết và các thành phần đa phương tiện để tạo tài liệu tương tác.
+
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET Framework không?**  
+Nó tương thích với .NET Framework 2.0 trở lên, cũng như các dự án .NET Core và .NET Standard.
+
+**Một số trường hợp sử dụng phổ biến của Aspose.PDF trong môi trường doanh nghiệp là gì?**  
+Tự động hóa việc tạo tài liệu, tích hợp xử lý PDF vào các ứng dụng kinh doanh và nâng cao khả năng báo cáo.

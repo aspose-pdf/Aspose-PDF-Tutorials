@@ -152,20 +152,20 @@ Jelajahi fitur-fitur lain yang ditawarkan oleh Aspose.PDF, seperti menambahkan b
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang canggih untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
-   
-2. **Bagaimana cara saya menangani perizinan dengan Aspose.PDF?**
-   - Mulailah dengan uji coba gratis atau minta lisensi sementara untuk menguji fitur lengkap sebelum membeli.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang canggih untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
 
-3. **Bisakah saya menambahkan jenis anotasi lain selain teks bebas?**
-   - Ya, Aspose.PDF mendukung berbagai jenis anotasi seperti stempel, sorotan, dan garis bawah.
+**Bagaimana cara saya menangani perizinan dengan Aspose.PDF?**  
+Mulailah dengan uji coba gratis atau minta lisensi sementara untuk menguji fitur lengkap sebelum membeli.
 
-4. **Apakah ada dukungan untuk PDF multi-halaman?**
-   - Tentu saja! Anda dapat memberi anotasi pada halaman mana pun dalam dokumen multihalaman menggunakan metode yang sama.
+**Bisakah saya menambahkan jenis anotasi lain selain teks bebas?**  
+Ya, Aspose.PDF mendukung berbagai jenis anotasi seperti stempel, sorotan, dan garis bawah.
 
-5. **Apa saja masalah umum saat menambahkan anotasi?**
-   - Pastikan jalur ditentukan dengan benar, dan verifikasi bahwa PDF masukan Anda tidak hanya-baca atau rusak.
+**Apakah ada dukungan untuk PDF multi-halaman?**  
+Tentu saja! Anda dapat memberi anotasi pada halaman mana pun dalam dokumen multihalaman menggunakan metode yang sama.
+
+**Apa saja masalah umum saat menambahkan anotasi?**  
+Pastikan jalur ditentukan dengan benar, dan verifikasi bahwa PDF masukan Anda tidak hanya-baca atau rusak.
 
 ## Sumber daya
 

@@ -159,16 +159,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre PDF dokumentumo
 Próbáld ki ezeket a technikákat a projektjeidben, és nézd meg, hogyan alakítják át a felhasználói elköteleződést!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok programozott létrehozását, szerkesztését, konvertálását és renderelését .NET használatával.
-2. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a .NET CLI-t vagy a Package Manager Console-t a beállítási szakaszban leírtak szerint.
-3. **Lehet-e a tooltipeket tovább testreszabni?**
-   - Igen, a ButtonField tulajdonságainak módosításával testreszabhatja az eszköztippek megjelenését és viselkedését.
-4. **Van-e korlátozás a hozzáadható eszköztippek számára?**
-   - Bár nincs explicit korlát, a teljesítmény túlzott használattal romolhat; optimalizáljon szükség szerint.
-5. **Hol találok további haladó funkciókat az Aspose.PDF-ben?**
-   - Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok programozott létrehozását, szerkesztését, konvertálását és renderelését .NET használatával.
+
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a .NET CLI-t vagy a Package Manager Console-t a beállítási szakaszban leírtak szerint.
+
+**Lehet-e a tooltipeket tovább testreszabni?**  
+Igen, a ButtonField tulajdonságainak módosításával testreszabhatja az eszköztippek megjelenését és viselkedését.
+
+**Van-e korlátozás a hozzáadható eszköztippek számára?**  
+Bár nincs explicit korlát, a teljesítmény túlzott használattal romolhat; optimalizáljon szükség szerint.
+
+**Hol találok további haladó funkciókat az Aspose.PDF-ben?**  
+Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

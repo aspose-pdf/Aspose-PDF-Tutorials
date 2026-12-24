@@ -155,20 +155,20 @@ In this tutorial, you've learned how to add JavaScript to push button fields in 
 
 ## FAQ Section
 
-1. **How do I integrate Aspose.PDF into my existing .NET projects?**
-   - Install via NuGet and initialize using `FormEditor`.
+**How do I integrate Aspose.PDF into my existing .NET projects?**  
+Install via NuGet and initialize using `FormEditor`.
 
-2. **Can JavaScript be added to other form fields besides push buttons?**
-   - Yes, you can apply scripts to various interactive elements within a PDF.
+**Can JavaScript be added to other form fields besides push buttons?**  
+Yes, you can apply scripts to various interactive elements within a PDF.
 
-3. **What are the limitations of JavaScript in PDFs with Aspose.PDF?**
-   - Limited by PDF viewer capabilities and security settings.
+**What are the limitations of JavaScript in PDFs with Aspose.PDF?**  
+Limited by PDF viewer capabilities and security settings.
 
-4. **How do I troubleshoot issues with JavaScript not executing in PDF?**
-   - Ensure your script is correctly assigned, and verify compatibility with your PDF reader.
+**How do I troubleshoot issues with JavaScript not executing in PDF?**  
+Ensure your script is correctly assigned, and verify compatibility with your PDF reader.
 
-5. **Is it possible to test my scripts without purchasing a license?**
-   - Yes, utilize the free trial or temporary license for testing purposes.
+**Is it possible to test my scripts without purchasing a license?**  
+Yes, utilize the free trial or temporary license for testing purposes.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

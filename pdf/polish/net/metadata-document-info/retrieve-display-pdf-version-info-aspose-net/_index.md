@@ -132,20 +132,20 @@ Gotowy na kolejny krok? Spróbuj wdrożyć to rozwiązanie w swoim projekcie ju�
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF, jeśli mój system ma ograniczony dostęp do Internetu?**  
-   Możesz pobrać pakiet i jego zależności ręcznie z [Pobieranie Aspose](https://releases.aspose.com/pdf/net/) a następnie dodaj je do swojego projektu.
+**Jak zainstalować Aspose.PDF, jeśli mój system ma ograniczony dostęp do Internetu?**  
+Możesz pobrać pakiet i jego zależności ręcznie z [Pobieranie Aspose](https://releases.aspose.com/pdf/net/) a następnie dodaj je do swojego projektu.
 
-2. **Jakie są najczęstsze problemy związane z pobieraniem wersji w projektach .NET?**  
-   Upewnij się, że wszystkie pakiety NuGet są aktualne, ponieważ nieaktualne biblioteki mogą powodować niespójności w pobieraniu danych o wersji.
+**Jakie są najczęstsze problemy związane z pobieraniem wersji w projektach .NET?**  
+Upewnij się, że wszystkie pakiety NuGet są aktualne, ponieważ nieaktualne biblioteki mogą powodować niespójności w pobieraniu danych o wersji.
 
-3. **Czy mogę używać Aspose.PDF bezpłatnie?**  
-   Tak, możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/pdf/net/) aby ocenić funkcje przed zakupem licencji.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/pdf/net/) aby ocenić funkcje przed zakupem licencji.
 
-4. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z plikiem Aspose.PDF?**  
-   Odwiedź forum społeczności Aspose pod adresem [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10) aby uzyskać pomoc zarówno od deweloperów, jak i personelu wsparcia Aspose.
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z plikiem Aspose.PDF?**  
+Odwiedź forum społeczności Aspose pod adresem [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10) aby uzyskać pomoc zarówno od deweloperów, jak i personelu wsparcia Aspose.
 
-5. **Czy można pobrać informacje o wersji bez użycia Aspose.PDF?**  
-   Chociaż dostęp do metadanych zestawu można uzyskać bezpośrednio w środowisku .NET, wykorzystanie Aspose.PDF upraszcza ten proces dzięki dodatkowym funkcjom związanym z formatem PDF.
+**Czy można pobrać informacje o wersji bez użycia Aspose.PDF?**  
+Chociaż dostęp do metadanych zestawu można uzyskać bezpośrednio w środowisku .NET, wykorzystanie Aspose.PDF upraszcza ten proces dzięki dodatkowym funkcjom związanym z formatem PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

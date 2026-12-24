@@ -142,16 +142,20 @@ Wagen Sie den Sprung in die Automatisierung Ihrer PDF-Workflows, indem Sie diese
 
 ## FAQ-Bereich
 
-1. **Was ist ein FormEditor in Aspose.PDF?**
-   - Es handelt sich um ein Objekt, das die Bearbeitung von Formularfeldern in PDF-Dokumenten ermöglicht.
-2. **Kann ich mit Aspose.PDF mehrere Textfelder gleichzeitig kopieren?**
-   - Ja, telefonisch `CopyOuterField` mehrmals für unterschiedliche Feldnamen und Indizes.
-3. **Wie gehe ich mit Fehlern beim Kopieren von Feldern um?**
-   - Implementieren Sie Try-Catch-Blöcke, um Ausnahmen während Dateivorgängen zu verwalten.
-4. **Gibt es eine Größenbeschränkung für PDFs, die verarbeitet werden können?**
-   - Im Allgemeinen kann Aspose.PDF große Dateien effizient verarbeiten. Bei extrem großen Dokumenten ist jedoch die Speicherverwaltung entscheidend.
-5. **Kann ich Aspose.PDF in anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet Bibliotheken für Java, C++ und mehr. Überprüfen Sie ihre [Dokumentation](https://reference.aspose.com/pdf/net/) für Details.
+**Was ist ein FormEditor in Aspose.PDF?**  
+Es handelt sich um ein Objekt, das die Bearbeitung von Formularfeldern in PDF-Dokumenten ermöglicht.
+
+**Kann ich mit Aspose.PDF mehrere Textfelder gleichzeitig kopieren?**  
+Ja, telefonisch `CopyOuterField` mehrmals für unterschiedliche Feldnamen und Indizes.
+
+**Wie gehe ich mit Fehlern beim Kopieren von Feldern um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen während Dateivorgängen zu verwalten.
+
+**Gibt es eine Größenbeschränkung für PDFs, die verarbeitet werden können?**  
+Im Allgemeinen kann Aspose.PDF große Dateien effizient verarbeiten. Bei extrem großen Dokumenten ist jedoch die Speicherverwaltung entscheidend.
+
+**Kann ich Aspose.PDF in anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet Bibliotheken für Java, C++ und mehr. Überprüfen Sie ihre [Dokumentation](https://reference.aspose.com/pdf/net/) für Details.
 
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitungen und API-Referenzen unter [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/).

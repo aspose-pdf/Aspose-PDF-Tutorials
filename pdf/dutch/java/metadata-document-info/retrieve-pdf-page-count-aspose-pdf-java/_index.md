@@ -132,16 +132,21 @@ In deze handleiding hebt u geleerd hoe u paginaaantallen uit PDF-documenten kunt
 **Volgende stappen:** Ontdek de verdere functies van Aspose.PDF door er dieper op in te gaan [documentatie](https://reference.aspose.com/pdf/java/)Probeer andere PDF-manipulatiefuncties te integreren om de mogelijkheden van uw toepassing te verbeteren.
 ## FAQ-sectie
 
-1. **Wat is het primaire doel van het ophalen van pagina-aantallen in PDF's?**
-   - Om documenten effectief te beheren en organiseren op basis van lengte of inhoudsvolume.
-2. **Kan ik Aspose.PDF voor Java gebruiken zonder licentie?**
-   - Ja, u kunt het gratis uitproberen met een proefperiode, maar u bent dan wel beperkt tot de evaluatiefuncties.
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Gebruik batchverwerking en optimaliseer het geheugengebruik door documenten na gebruik te sluiten.
-4. **Zit er een beperking op het aantal pagina's dat ik kan verwerken?**
-   - Aspose.PDF is ontworpen voor het verwerken van omvangrijke documenten, maar houd bij grootschalige bewerkingen altijd de prestaties in de gaten.
-5. **Kan deze bibliotheek gebruikt worden in een commercieel project?**
-   - Ja, maar zorg ervoor dat u over de juiste licentie beschikt als uw use case volledige toegang tot de functies vereist.
+**Wat is het primaire doel van het ophalen van pagina-aantallen in PDF's?**  
+Om documenten effectief te beheren en organiseren op basis van lengte of inhoudsvolume.
+
+**Kan ik Aspose.PDF voor Java gebruiken zonder licentie?**  
+Ja, u kunt het gratis uitproberen met een proefperiode, maar u bent dan wel beperkt tot de evaluatiefuncties.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Gebruik batchverwerking en optimaliseer het geheugengebruik door documenten na gebruik te sluiten.
+
+**Zit er een beperking op het aantal pagina's dat ik kan verwerken?**  
+Aspose.PDF is ontworpen voor het verwerken van omvangrijke documenten, maar houd bij grootschalige bewerkingen altijd de prestaties in de gaten.
+
+**Kan deze bibliotheek gebruikt worden in een commercieel project?**  
+Ja, maar zorg ervoor dat u over de juiste licentie beschikt als uw use case volledige toegang tot de functies vereist.
+
 ## Bronnen
 
 - **Documentatie:** [Aspose PDF Java-documentatie](https://reference.aspose.com/pdf/java/)

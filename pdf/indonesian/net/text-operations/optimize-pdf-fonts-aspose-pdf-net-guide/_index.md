@@ -115,16 +115,22 @@ Simpan dokumen ke lokasi baru atau dengan modifikasi apa pun yang diterapkan.
 Dengan mengikuti panduan ini, Anda telah mempelajari cara mengoptimalkan PDF menggunakan Aspose.PDF untuk .NET, memastikannya ramping dan mempertahankan estetika profesional. Terus jelajahi fitur-fitur tambahan dari pustaka tersebut untuk meningkatkan kemampuan penanganan dokumen.
 **Langkah Berikutnya:** Bereksperimenlah dengan berbagai transformasi teks dan jelajahi teknik manipulasi PDF yang lebih canggih yang ditawarkan oleh Aspose.PDF.
 ## Bagian FAQ
-1. **Apa manfaat utama menghapus font yang tidak digunakan dalam PDF?**
-   - Mengurangi ukuran berkas, sehingga waktu muat lebih cepat dan penggunaan ruang penyimpanan lebih sedikit.
-2. **Bisakah saya mengganti font apa pun dengan Arial Bold menggunakan Aspose.PDF?**
-   - Ya, selama font tersebut ada di sistem Anda atau repositori yang Anda referensikan.
-3. **Bagaimana Aspose.PDF menangani perizinan untuk penggunaan komersial?**
-   - Lisensi pembelian diperlukan untuk aplikasi komersial; lisensi sementara atau uji coba dapat diperoleh untuk tujuan evaluasi.
-4. **Apa yang terjadi jika Arial Bold tidak tersedia di sistem saya?**
-   - Aplikasi akan mencoba menemukan font di repositori font default yang ditentukan oleh Aspose.PDF.
-5. **Apakah perlu menyimpan dokumen setelah membuat perubahan?**
-   - Ya, menyimpan sangat penting untuk menerapkan dan mempertahankan semua modifikasi yang dibuat selama pemrosesan.
+
+**Apa manfaat utama menghapus font yang tidak digunakan dalam PDF?**  
+Mengurangi ukuran berkas, sehingga waktu muat lebih cepat dan penggunaan ruang penyimpanan lebih sedikit.
+
+**Bisakah saya mengganti font apa pun dengan Arial Bold menggunakan Aspose.PDF?**  
+Ya, selama font tersebut ada di sistem Anda atau repositori yang Anda referensikan.
+
+**Bagaimana Aspose.PDF menangani perizinan untuk penggunaan komersial?**  
+Lisensi pembelian diperlukan untuk aplikasi komersial; lisensi sementara atau uji coba dapat diperoleh untuk tujuan evaluasi.
+
+**Apa yang terjadi jika Arial Bold tidak tersedia di sistem saya?**  
+Aplikasi akan mencoba menemukan font di repositori font default yang ditentukan oleh Aspose.PDF.
+
+**Apakah perlu menyimpan dokumen setelah membuat perubahan?**  
+Ya, menyimpan sangat penting untuk menerapkan dan mempertahankan semua modifikasi yang dibuat selama pemrosesan.
+
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Unduh Versi Terbaru](https://releases.aspose.com/pdf/net/)

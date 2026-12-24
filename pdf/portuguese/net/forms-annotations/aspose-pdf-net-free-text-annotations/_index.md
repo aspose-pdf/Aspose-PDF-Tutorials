@@ -152,20 +152,20 @@ Explore outros recursos oferecidos pelo Aspose.PDF, como adicionar diferentes ti
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca poderosa para criar e manipular arquivos PDF em aplicativos .NET.
-   
-2. **Como faço para gerenciar o licenciamento com o Aspose.PDF?**
-   - Comece com um teste gratuito ou solicite uma licença temporária para testar todos os recursos antes de comprar.
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca poderosa para criar e manipular arquivos PDF em aplicativos .NET.
 
-3. **Posso adicionar outros tipos de anotações além de texto livre?**
-   - Sim, o Aspose.PDF suporta vários tipos de anotações, como carimbos, destaques e sublinhados.
+**Como faço para gerenciar o licenciamento com o Aspose.PDF?**  
+Comece com um teste gratuito ou solicite uma licença temporária para testar todos os recursos antes de comprar.
 
-4. **Há suporte para PDFs de várias páginas?**
-   - Com certeza! Você pode anotar qualquer página de um documento com várias páginas usando os mesmos métodos.
+**Posso adicionar outros tipos de anotações além de texto livre?**  
+Sim, o Aspose.PDF suporta vários tipos de anotações, como carimbos, destaques e sublinhados.
 
-5. **Quais são alguns problemas comuns ao adicionar anotações?**
-   - Certifique-se de que os caminhos estejam especificados corretamente e verifique se o PDF de entrada não é somente leitura ou está corrompido.
+**Há suporte para PDFs de várias páginas?**  
+Com certeza! Você pode anotar qualquer página de um documento com várias páginas usando os mesmos métodos.
+
+**Quais são alguns problemas comuns ao adicionar anotações?**  
+Certifique-se de que os caminhos estejam especificados corretamente e verifique se o PDF de entrada não é somente leitura ou está corrompido.
 
 ## Recursos
 

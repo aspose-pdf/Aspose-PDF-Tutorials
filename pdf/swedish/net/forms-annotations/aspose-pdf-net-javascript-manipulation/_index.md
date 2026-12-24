@@ -145,16 +145,21 @@ Den här guiden har guidat dig genom de kraftfulla funktionerna i Aspose.PDF fö
 **Nästa steg**Experimentera med olika JavaScript-åtgärder eller utforska ytterligare funktioner som erbjuds av Aspose.PDF för att ytterligare anpassa dina PDF-filer.
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.PDF för .NET?**
-   - Ladda ner den senaste versionen från NuGet, konfigurera en licens och initiera den i ditt projekt.
-2. **Kan JavaScript läggas till på alla sidor?**
-   - Ja, du kan tilldela åtgärder individuellt eller loopa igenom sidor för att tillämpa skript globalt.
-3. **Vilka är vanliga problem när man sparar PDF-filer?**
-   - Se till att sökvägarna är korrekt angivna och att dokumentet inte är låst av en annan process.
-4. **Är Aspose.PDF gratis för kommersiellt bruk?**
-   - En testversion finns tillgänglig, men en licens krävs för långvarig kommersiell användning.
-5. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Använd minneseffektiva tekniker och överväg bearbetning i bitar om det behövs.
+
+**Hur kommer jag igång med Aspose.PDF för .NET?**  
+Ladda ner den senaste versionen från NuGet, konfigurera en licens och initiera den i ditt projekt.
+
+**Kan JavaScript läggas till på alla sidor?**  
+Ja, du kan tilldela åtgärder individuellt eller loopa igenom sidor för att tillämpa skript globalt.
+
+**Vilka är vanliga problem när man sparar PDF-filer?**  
+Se till att sökvägarna är korrekt angivna och att dokumentet inte är låst av en annan process.
+
+**Är Aspose.PDF gratis för kommersiellt bruk?**  
+En testversion finns tillgänglig, men en licens krävs för långvarig kommersiell användning.
+
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Använd minneseffektiva tekniker och överväg bearbetning i bitar om det behövs.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

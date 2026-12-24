@@ -143,16 +143,21 @@ Supprimer des pages spécifiques d'un PDF est simple avec Aspose.PDF pour .NET. 
 N'hésitez pas à essayer d'implémenter cette solution dans votre prochaine application .NET !
 
 ## Section FAQ
-1. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Utilisez des pratiques efficaces en termes de mémoire, telles que le traitement des documents page par page lorsque cela est possible.
-2. **Puis-je supprimer des pages de plusieurs PDF à la fois ?**
-   - Oui, parcourez une collection de PDF et appliquez le processus de suppression à chacun d'eux.
-3. **Que se passe-t-il si ma licence est sur le point d’expirer pendant le développement ?**
-   - Prolongez votre essai ou achetez une licence temporaire pour un accès ininterrompu.
-4. **Comment résoudre les erreurs de chemin de fichier ?**
-   - Vérifiez que les chemins sont corrects, accessibles et utilisez des chemins absolus pour éviter toute ambiguïté.
-5. **Puis-je intégrer Aspose.PDF aux services cloud ?**
-   - Oui, Aspose propose des API cloud qui permettent l'intégration avec diverses plateformes cloud.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Utilisez des pratiques efficaces en termes de mémoire, telles que le traitement des documents page par page lorsque cela est possible.
+
+**Puis-je supprimer des pages de plusieurs PDF à la fois ?**  
+Oui, parcourez une collection de PDF et appliquez le processus de suppression à chacun d'eux.
+
+**Que se passe-t-il si ma licence est sur le point d’expirer pendant le développement ?**  
+Prolongez votre essai ou achetez une licence temporaire pour un accès ininterrompu.
+
+**Comment résoudre les erreurs de chemin de fichier ?**  
+Vérifiez que les chemins sont corrects, accessibles et utilisez des chemins absolus pour éviter toute ambiguïté.
+
+**Puis-je intégrer Aspose.PDF aux services cloud ?**  
+Oui, Aspose propose des API cloud qui permettent l'intégration avec diverses plateformes cloud.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/)

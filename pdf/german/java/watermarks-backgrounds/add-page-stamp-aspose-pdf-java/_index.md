@@ -153,16 +153,21 @@ Sie beherrschen nun das Hinzufügen von Seitenstempeln zu Ihren PDF-Dokumenten m
 - Entdecken Sie weitere Funktionen wie Textanmerkungen oder das Ausfüllen von Formularen.
 
 ## Häufig gestellte Fragen
-1. **Was ist, wenn mein Stempel verschwommen erscheint?**
-   - Stellen Sie sicher, dass die PDF-Quelldatei aus Gründen der Übersichtlichkeit eine hohe Auflösung aufweist.
-2. **Kann ich diese Funktion in einer Webanwendung verwenden?**
-   - Ja, Aspose.PDF unterstützt serverseitige Java-Anwendungen.
-3. **Wie gehe ich mit mehreren Seiten um?**
-   - Verwenden Sie Schleifen, um Stempel bei Bedarf über mehrere Seiten hinweg anzubringen.
-4. **Gibt es Unterstützung für nicht-englische Zeichen?**
-   - Aspose.PDF unterstützt Unicode vollständig und gewährleistet so die Kompatibilität mit verschiedenen Zeichensätzen.
-5. **Wie hoch sind die Lizenzkosten?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für Preisdetails.
+
+**Was ist, wenn mein Stempel verschwommen erscheint?**  
+Stellen Sie sicher, dass die PDF-Quelldatei aus Gründen der Übersichtlichkeit eine hohe Auflösung aufweist.
+
+**Kann ich diese Funktion in einer Webanwendung verwenden?**  
+Ja, Aspose.PDF unterstützt serverseitige Java-Anwendungen.
+
+**Wie gehe ich mit mehreren Seiten um?**  
+Verwenden Sie Schleifen, um Stempel bei Bedarf über mehrere Seiten hinweg anzubringen.
+
+**Gibt es Unterstützung für nicht-englische Zeichen?**  
+Aspose.PDF unterstützt Unicode vollständig und gewährleistet so die Kompatibilität mit verschiedenen Zeichensätzen.
+
+**Wie hoch sind die Lizenzkosten?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für Preisdetails.
 
 ## Ressourcen
 Weitere Informationen und Tools finden Sie unter:

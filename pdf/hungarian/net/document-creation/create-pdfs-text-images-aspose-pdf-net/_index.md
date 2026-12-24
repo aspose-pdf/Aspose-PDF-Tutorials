@@ -179,16 +179,20 @@ Próbáld ki ezeket a technikákat a mai projektjeidben, és nézd meg a külön
 
 ## GYIK szekció
 
-1. **Hogyan adhatok hozzá több képet egy lebegő dobozhoz?**
-   - Többet is hozzáadhatsz `Image` a bekezdésgyűjteményhez tartozó tárgyak `FloatingBox`.
-2. **Testreszabhatom a betűtípusokat a szövegrészeken belül?**
-   - Igen, használjon olyan módszereket, mint a `setFont()` és `setFontStyle()` a `TextState` objektum.
-3. **Melyek az Aspose.PDF .NET teljesítményének javítására vonatkozó ajánlott gyakorlatok?**
-   - Az erőforrásokat körültekintően kell kezelni, és ahol alkalmazható, érdemes megfontolni az aszinkron feldolgozást.
-4. **Lehetséges tömegesen PDF fájlokat generálni az Aspose.PDF segítségével?**
-   - Igen, automatizálhatja a létrehozási folyamatot ciklusok vagy kötegelt feldolgozások segítségével.
-5. **Hogyan oldhatom meg az Aspose.PDF fájllal kapcsolatos gyakori problémákat?**
-   - Lásd a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10) és dokumentáció útmutatásként.
+**Hogyan adhatok hozzá több képet egy lebegő dobozhoz?**  
+Többet is hozzáadhatsz `Image` a bekezdésgyűjteményhez tartozó tárgyak `FloatingBox`.
+
+**Testreszabhatom a betűtípusokat a szövegrészeken belül?**  
+Igen, használjon olyan módszereket, mint a `setFont()` és `setFontStyle()` a `TextState` objektum.
+
+**Melyek az Aspose.PDF .NET teljesítményének javítására vonatkozó ajánlott gyakorlatok?**  
+Az erőforrásokat körültekintően kell kezelni, és ahol alkalmazható, érdemes megfontolni az aszinkron feldolgozást.
+
+**Lehetséges tömegesen PDF fájlokat generálni az Aspose.PDF segítségével?**  
+Igen, automatizálhatja a létrehozási folyamatot ciklusok vagy kötegelt feldolgozások segítségével.
+
+**Hogyan oldhatom meg az Aspose.PDF fájllal kapcsolatos gyakori problémákat?**  
+Lásd a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10) és dokumentáció útmutatásként.
 
 ## Kulcsszóajánlások
 - "PDF-ek létrehozása .NET-ben"

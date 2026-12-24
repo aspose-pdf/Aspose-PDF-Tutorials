@@ -136,16 +136,21 @@ Agora você deve se sentir confiante para carregar, salvar e configurar PDFs usa
 Pronto para dar o próximo passo? Explore a extensa documentação do Aspose.PDF e comece a experimentar toda a sua gama de funcionalidades.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - É uma biblioteca projetada para criar, editar e processar arquivos PDF em aplicativos .NET.
-2. **Como instalo o Aspose.PDF no meu projeto?**
-   - Use o gerenciador de pacotes NuGet ou o .NET CLI, conforme demonstrado acima, para adicioná-lo perfeitamente.
-3. **Posso ajustar as configurações de zoom dinamicamente com base no conteúdo?**
-   - Sim, usando `PdfPageEditor`, você pode configurar os níveis de zoom de acordo com as dimensões da página.
-4. **Quais licenças estão disponíveis para Aspose.PDF?**
-   - As opções incluem um teste gratuito, uma licença temporária para avaliação ou uma compra integral para uso comercial.
-5. **Como otimizar o desempenho do processamento de PDF no .NET?**
-   - Descarte objetos imediatamente e utilize algoritmos eficientes para lidar com arquivos grandes.
+
+**O que é Aspose.PDF para .NET?**  
+É uma biblioteca projetada para criar, editar e processar arquivos PDF em aplicativos .NET.
+
+**Como instalo o Aspose.PDF no meu projeto?**  
+Use o gerenciador de pacotes NuGet ou o .NET CLI, conforme demonstrado acima, para adicioná-lo perfeitamente.
+
+**Posso ajustar as configurações de zoom dinamicamente com base no conteúdo?**  
+Sim, usando `PdfPageEditor`, você pode configurar os níveis de zoom de acordo com as dimensões da página.
+
+**Quais licenças estão disponíveis para Aspose.PDF?**  
+As opções incluem um teste gratuito, uma licença temporária para avaliação ou uma compra integral para uso comercial.
+
+**Como otimizar o desempenho do processamento de PDF no .NET?**  
+Descarte objetos imediatamente e utilize algoritmos eficientes para lidar com arquivos grandes.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

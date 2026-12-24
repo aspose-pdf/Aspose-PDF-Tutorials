@@ -130,16 +130,20 @@ Bir sonraki adım olarak, Aspose.PDF'nin sunduğu belgeleri birleştirme veya fi
 
 ## SSS Bölümü
 
-1. **PDF belge bağlantıları oluşturmanın temel amacı nedir?**
-   - Büyük belgelerde kullanıcı gezinmesini iyileştirmek.
-2. **Aspose.PDF kullanarak harici URL'lere bağlantı verebilir miyim?**
-   - Evet, web sayfalarına ve diğer PDF'lere köprü metinleri oluşturabilirsiniz.
-3. **Aspose.PDF'de PDF dosyalarıyla çalışırken istisnaları nasıl ele alırım?**
-   - Dosya erişimi veya geçersiz parametrelerle ilgili hataları yönetmek için try-catch bloklarını kullanın.
-4. **PDF içindeki bağlantıların görünümünü özelleştirmek mümkün müdür?**
-   - Evet, ek yapılandırma seçeneklerini kullanarak bağlantı renklerini ve stillerini değiştirebilirsiniz.
-5. **Aspose.PDF'de belge bağlantıları oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın zorluklar arasında yanlış dikdörtgen boyutları ve yol hataları yer alır.
+**PDF belge bağlantıları oluşturmanın temel amacı nedir?**  
+Büyük belgelerde kullanıcı gezinmesini iyileştirmek.
+
+**Aspose.PDF kullanarak harici URL'lere bağlantı verebilir miyim?**  
+Evet, web sayfalarına ve diğer PDF'lere köprü metinleri oluşturabilirsiniz.
+
+**Aspose.PDF'de PDF dosyalarıyla çalışırken istisnaları nasıl ele alırım?**  
+Dosya erişimi veya geçersiz parametrelerle ilgili hataları yönetmek için try-catch bloklarını kullanın.
+
+**PDF içindeki bağlantıların görünümünü özelleştirmek mümkün müdür?**  
+Evet, ek yapılandırma seçeneklerini kullanarak bağlantı renklerini ve stillerini değiştirebilirsiniz.
+
+**Aspose.PDF'de belge bağlantıları oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında yanlış dikdörtgen boyutları ve yol hataları yer alır.
 
 ## Kaynaklar
 Daha detaylı inceleme ve dokümantasyon için:

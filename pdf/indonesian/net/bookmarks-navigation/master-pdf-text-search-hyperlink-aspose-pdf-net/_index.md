@@ -154,16 +154,21 @@ editor.Close();
 Anda telah menguasai dasar-dasar pencarian teks dan penambahan hyperlink dalam PDF menggunakan Aspose.PDF untuk .NET. Teknik-teknik ini meningkatkan alur kerja Anda dengan membuat dokumen lebih interaktif dan informasi lebih mudah diakses. Untuk lebih mengeksplorasi kemampuan Aspose.PDF, pelajari lebih lanjut [dokumentasi](https://reference.aspose.com/pdf/net/) atau bereksperimen dengan fitur tambahan.
 
 ## Bagian FAQ
-1. **Apa persyaratan sistem untuk menggunakan Aspose.PDF?**
-   - Memerlukan .NET Core 3.1+ dan dapat digunakan pada lingkungan Windows, Linux, atau macOS.
-2. **Bisakah saya mencari beberapa pola sekaligus?**
-   - Ya, ubah ekspresi reguler untuk menyertakan beberapa pola yang dipisahkan oleh operator logika ATAU (`|`).
-3. **Bagaimana cara menangani PDF besar secara efisien dengan Aspose.PDF?**
-   - Pertimbangkan untuk memproses dokumen dalam potongan yang lebih kecil dan manfaatkan praktik manajemen memori yang efisien.
-4. **Apakah mungkin untuk menambahkan berbagai jenis anotasi selain hyperlink?**
-   - Tentu saja, Aspose.PDF mendukung berbagai jenis anotasi seperti catatan teks, sorotan, dan banyak lagi.
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan komunitas atau konsultasikan dengan mereka [dokumentasi](https://reference.aspose.com/pdf/net/) untuk panduan terperinci.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.PDF?**  
+Memerlukan .NET Core 3.1+ dan dapat digunakan pada lingkungan Windows, Linux, atau macOS.
+
+**Bisakah saya mencari beberapa pola sekaligus?**  
+Ya, ubah ekspresi reguler untuk menyertakan beberapa pola yang dipisahkan oleh operator logika ATAU (`|`).
+
+**Bagaimana cara menangani PDF besar secara efisien dengan Aspose.PDF?**  
+Pertimbangkan untuk memproses dokumen dalam potongan yang lebih kecil dan manfaatkan praktik manajemen memori yang efisien.
+
+**Apakah mungkin untuk menambahkan berbagai jenis anotasi selain hyperlink?**  
+Tentu saja, Aspose.PDF mendukung berbagai jenis anotasi seperti catatan teks, sorotan, dan banyak lagi.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan komunitas atau konsultasikan dengan mereka [dokumentasi](https://reference.aspose.com/pdf/net/) untuk panduan terperinci.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

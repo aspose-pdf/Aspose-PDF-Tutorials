@@ -124,16 +124,21 @@ Nauczyłeś się, jak usunąć określoną stronę z pliku PDF za pomocą Aspose
 Poznaj dodatkowe funkcje, takie jak scalanie, dzielenie lub szyfrowanie plików PDF za pomocą Aspose.PDF dla Java, aby jeszcze bardziej zwiększyć możliwości przetwarzania dokumentów.
 
 ## Sekcja FAQ
-1. **Czy mogę usunąć wiele stron jednocześnie?**
-   - Tak, użyj `delete(int pageNumber)` metoda w pętli dla wielu stron.
-2. **Co się stanie, jeśli indeks strony będzie poza zakresem?**
-   - Sprawdź liczbę stron za pomocą `pdfDocument1.getPages().size()` przed usunięciem.
-3. **Czy istnieje wsparcie dla plików PDF w językach innych niż angielski?**
-   - Tak, Aspose.PDF bezproblemowo obsługuje różne języki i kodowania.
-4. **Jak mogę uzyskać pomoc techniczną?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) o wsparcie społeczności i profesjonalistów.
-5. **Czy są jakieś ograniczenia dotyczące bezpłatnych okresów próbnych?**
-   - Wersje próbne mogą zawierać znaki wodne lub ograniczenia funkcji. Aby uzyskać pełny dostęp, należy rozważyć wykupienie licencji tymczasowej.
+
+**Czy mogę usunąć wiele stron jednocześnie?**  
+Tak, użyj `delete(int pageNumber)` metoda w pętli dla wielu stron.
+
+**Co się stanie, jeśli indeks strony będzie poza zakresem?**  
+Sprawdź liczbę stron za pomocą `pdfDocument1.getPages().size()` przed usunięciem.
+
+**Czy istnieje wsparcie dla plików PDF w językach innych niż angielski?**  
+Tak, Aspose.PDF bezproblemowo obsługuje różne języki i kodowania.
+
+**Jak mogę uzyskać pomoc techniczną?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) o wsparcie społeczności i profesjonalistów.
+
+**Czy są jakieś ograniczenia dotyczące bezpłatnych okresów próbnych?**  
+Wersje próbne mogą zawierać znaki wodne lub ograniczenia funkcji. Aby uzyskać pełny dostęp, należy rozważyć wykupienie licencji tymczasowej.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

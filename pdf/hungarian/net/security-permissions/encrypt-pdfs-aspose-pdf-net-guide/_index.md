@@ -158,16 +158,21 @@ Ebben az oktatóanyagban megtanultad, hogyan titkosíthatod a PDF fájlokat az A
 Készen állsz a következő lépésre? Próbáld ki ezeket a funkciókat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan állíthatok be egyéni jogosultsági szintet egy titkosított PDF-hez?**
-   - Használat `DocumentPrivilege` különböző hozzáférési szintek megadásához, például nyomtatáshoz vagy tartalom módosításához.
-2. **Titkosíthatok egyszerre több PDF-et?**
-   - Igen, végigmehetsz a könyvtárakon, és minden fájlra alkalmazhatod a titkosítási folyamatot.
-3. **Mi van, ha az alkalmazásom összeomlik titkosítás közben?**
-   - Hibakezelés implementálása a kivételek szabályos kezelése és az adatok integritásának biztosítása érdekében.
-4. **Az Aspose.PDF támogat más titkosítási algoritmusokat is?**
-   - Jelenleg támogatja az AES 256 bites titkosítást a .NET alkalmazásokban található PDF-ekhez.
-5. **Hogyan tudom jelszó nélkül tesztelni a titkosított PDF-et?**
-   - Használjon ideiglenes felhasználói vagy tulajdonosi jelszót annak ellenőrzéséhez, hogy az engedélyek és a tartalomhozzáférés a várt módon működik-e.
+
+**Hogyan állíthatok be egyéni jogosultsági szintet egy titkosított PDF-hez?**  
+Használat `DocumentPrivilege` különböző hozzáférési szintek megadásához, például nyomtatáshoz vagy tartalom módosításához.
+
+**Titkosíthatok egyszerre több PDF-et?**  
+Igen, végigmehetsz a könyvtárakon, és minden fájlra alkalmazhatod a titkosítási folyamatot.
+
+**Mi van, ha az alkalmazásom összeomlik titkosítás közben?**  
+Hibakezelés implementálása a kivételek szabályos kezelése és az adatok integritásának biztosítása érdekében.
+
+**Az Aspose.PDF támogat más titkosítási algoritmusokat is?**  
+Jelenleg támogatja az AES 256 bites titkosítást a .NET alkalmazásokban található PDF-ekhez.
+
+**Hogyan tudom jelszó nélkül tesztelni a titkosított PDF-et?**  
+Használjon ideiglenes felhasználói vagy tulajdonosi jelszót annak ellenőrzéséhez, hogy az engedélyek és a tartalomhozzáférés a várt módon működik-e.
 
 ## Erőforrás
 - **Dokumentáció**Felfedezés [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

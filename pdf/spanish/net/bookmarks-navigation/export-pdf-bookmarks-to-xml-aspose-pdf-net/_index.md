@@ -143,20 +143,20 @@ Los próximos pasos incluyen experimentar con los diferentes métodos disponible
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos PDF grandes al exportar marcadores?**
-   - Utilice el procesamiento por lotes y garantice una gestión eficiente de la memoria eliminando los objetos de forma adecuada.
+**¿Cómo manejo archivos PDF grandes al exportar marcadores?**  
+Utilice el procesamiento por lotes y garantice una gestión eficiente de la memoria eliminando los objetos de forma adecuada.
 
-2. **¿Puedo modificar los marcadores antes de exportarlos?**
-   - Sí, puedes manipular marcadores usando los métodos Aspose.PDF antes de llamar `ExportBookmarksToXML`.
+**¿Puedo modificar los marcadores antes de exportarlos?**  
+Sí, puedes manipular marcadores usando los métodos Aspose.PDF antes de llamar `ExportBookmarksToXML`.
 
-3. **¿Qué pasa si mi exportación XML falla debido a los permisos?**
-   - Verifique los permisos de la ruta del archivo y asegúrese de que la aplicación tenga acceso de escritura al directorio especificado.
+**¿Qué pasa si mi exportación XML falla debido a los permisos?**  
+Verifique los permisos de la ruta del archivo y asegúrese de que la aplicación tenga acceso de escritura al directorio especificado.
 
-4. **¿Es posible personalizar el formato XML exportado?**
-   - Si bien la estructura la administra Aspose.PDF, puedes transformar la salida usando XSLT o herramientas similares después de la exportación.
+**¿Es posible personalizar el formato XML exportado?**  
+Si bien la estructura la administra Aspose.PDF, puedes transformar la salida usando XSLT o herramientas similares después de la exportación.
 
-5. **¿Puedo utilizar este método en una aplicación .NET Core multiplataforma?**
-   - Sí, Aspose.PDF para .NET es compatible con .NET Core y otros marcos multiplataforma.
+**¿Puedo utilizar este método en una aplicación .NET Core multiplataforma?**  
+Sí, Aspose.PDF para .NET es compatible con .NET Core y otros marcos multiplataforma.
 
 ## Recursos
 

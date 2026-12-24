@@ -172,20 +172,20 @@ Anda kini telah mempelajari cara membuat anotasi baris menggunakan Aspose.PDF un
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan salah satu manajer paket seperti dijelaskan di bagian pengaturan.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan salah satu manajer paket seperti dijelaskan di bagian pengaturan.
 
-2. **Bisakah saya menyesuaikan warna dan gaya garis?**
-   - Ya, properti seperti `LineColor` Dan `Dash` memungkinkan penyesuaian penuh.
+**Bisakah saya menyesuaikan warna dan gaya garis?**  
+Ya, properti seperti `LineColor` Dan `Dash` memungkinkan penyesuaian penuh.
 
-3. **Apa sajakah kegunaan anotasi?**
-   - Anotasi dapat digunakan untuk menyorot teks, menggambar garis, atau menambahkan komentar pada PDF.
+**Apa sajakah kegunaan anotasi?**  
+Anotasi dapat digunakan untuk menyorot teks, menggambar garis, atau menambahkan komentar pada PDF.
 
-4. **Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**
-   - Dapatkan lisensi sementara atau penuh dari [Situs web Aspose](https://purchase.aspose.com/buy).
+**Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**  
+Dapatkan lisensi sementara atau penuh dari [Situs web Aspose](https://purchase.aspose.com/buy).
 
-5. **Bagaimana jika anotasi saya tidak muncul dengan benar?**
-   - Pastikan koordinat dan properti Anda diatur secara akurat; periksa pengecualian apa pun di konsol.
+**Bagaimana jika anotasi saya tidak muncul dengan benar?**  
+Pastikan koordinat dan properti Anda diatur secara akurat; periksa pengecualian apa pun di konsol.
 
 ## Sumber daya
 

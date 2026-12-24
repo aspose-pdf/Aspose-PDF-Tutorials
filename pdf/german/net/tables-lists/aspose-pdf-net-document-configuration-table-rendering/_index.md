@@ -208,13 +208,17 @@ Entdecken Sie erweiterte Funktionen von Aspose.PDF, indem Sie sich in die umfass
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente programmgesteuert in .NET-Anwendungen zu erstellen, zu ändern und zu rendern.
-2. **Wie gehe ich mit Aspose.PDF für .NET mit großen Dokumentgrößen um?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken wie `using` Anweisungen und Stapelaktualisierungen zur Leistungsoptimierung.
-3. **Kann Aspose.PDF für .NET interaktive PDFs generieren?**
-   - Ja, es unterstützt Funktionen wie Formularfelder, Hyperlinks und Multimediaelemente zum Erstellen interaktiver Dokumente.
-4. **Ist Aspose.PDF mit allen Versionen von .NET Framework kompatibel?**
-   - Es ist mit .NET Framework 2.0 und höher sowie mit .NET Core- und .NET Standard-Projekten kompatibel.
-5. **Was sind einige gängige Anwendungsfälle für Aspose.PDF in Unternehmensumgebungen?**
-   - Automatisieren Sie die Dokumenterstellung, integrieren Sie die PDF-Verarbeitung in Geschäftsanwendungen und verbessern Sie die Berichtsfunktionen.
+**Was ist Aspose.PDF für .NET?**  
+Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente programmgesteuert in .NET-Anwendungen zu erstellen, zu ändern und zu rendern.
+
+**Wie gehe ich mit Aspose.PDF für .NET mit großen Dokumentgrößen um?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken wie `using` Anweisungen und Stapelaktualisierungen zur Leistungsoptimierung.
+
+**Kann Aspose.PDF für .NET interaktive PDFs generieren?**  
+Ja, es unterstützt Funktionen wie Formularfelder, Hyperlinks und Multimediaelemente zum Erstellen interaktiver Dokumente.
+
+**Ist Aspose.PDF mit allen Versionen von .NET Framework kompatibel?**  
+Es ist mit .NET Framework 2.0 und höher sowie mit .NET Core- und .NET Standard-Projekten kompatibel.
+
+**Was sind einige gängige Anwendungsfälle für Aspose.PDF in Unternehmensumgebungen?**  
+Automatisieren Sie die Dokumenterstellung, integrieren Sie die PDF-Verarbeitung in Geschäftsanwendungen und verbessern Sie die Berichtsfunktionen.

@@ -132,16 +132,20 @@ För ytterligare utforskning kan du överväga att dyka in i andra funktioner i 
 
 ## FAQ-sektion
 
-1. **Vad är syftet med att kontrollera obligatoriska fält i PDF-filer?**
-   - Säkerställer att all nödvändig information tillhandahålls innan formuläret skickas in.
-2. **Kan jag använda Aspose.PDF med vilken .NET-version som helst?**
-   - Ja, den stöder flera versioner inklusive .NET Framework och .NET Core/5+.
-3. **Hur hanterar jag fel när jag laddar ett PDF-dokument?**
-   - Använd try-catch-block för att hantera undantag på ett smidigt sätt under filoperationer.
-4. **Finns det en gräns för antalet fält som kan kontrolleras?**
-   - Nej, du kan markera så många fält som finns i ditt PDF-formulär.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.PDF för .NET?**
-   - Utforska [officiell dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och exempel.
+**Vad är syftet med att kontrollera obligatoriska fält i PDF-filer?**  
+Säkerställer att all nödvändig information tillhandahålls innan formuläret skickas in.
+
+**Kan jag använda Aspose.PDF med vilken .NET-version som helst?**  
+Ja, den stöder flera versioner inklusive .NET Framework och .NET Core/5+.
+
+**Hur hanterar jag fel när jag laddar ett PDF-dokument?**  
+Använd try-catch-block för att hantera undantag på ett smidigt sätt under filoperationer.
+
+**Finns det en gräns för antalet fält som kan kontrolleras?**  
+Nej, du kan markera så många fält som finns i ditt PDF-formulär.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.PDF för .NET?**  
+Utforska [officiell dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**: https://reference.aspose.com/pdf/net/

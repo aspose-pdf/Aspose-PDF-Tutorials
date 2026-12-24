@@ -134,16 +134,21 @@ Vous savez maintenant comment extraire les signets de fichiers PDF avec Aspose.P
 Explorez d'autres fonctionnalités d'Aspose.PDF telles que l'édition ou l'ajout de signets et envisagez d'intégrer votre solution dans des systèmes plus vastes pour une meilleure automatisation du flux de travail.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un signet dans un PDF ?**
-   - Un signet agit comme un lien interactif vers des sections spécifiques d'un document PDF.
-2. **Puis-je extraire des signets à partir de PDF cryptés ?**
-   - Oui, mais vous aurez besoin des autorisations appropriées ou de la clé de déchiffrement.
-3. **Comment gérer les erreurs lors de l'extraction ?**
-   - Implémentez les blocs try-catch et consultez la documentation d'Aspose.PDF pour les codes d'erreur et les techniques de gestion.
-4. **Est-il possible de modifier les signets existants ?**
-   - Absolument ! Utilisez `EditBookmark` méthodes disponibles dans la classe PdfBookmarkEditor.
-5. **Aspose.PDF peut-il gérer le traitement par lots de plusieurs PDF ?**
-   - Oui, vous pouvez parcourir un répertoire de fichiers et appliquer la logique d’extraction à chaque document.
+
+**Qu'est-ce qu'un signet dans un PDF ?**  
+Un signet agit comme un lien interactif vers des sections spécifiques d'un document PDF.
+
+**Puis-je extraire des signets à partir de PDF cryptés ?**  
+Oui, mais vous aurez besoin des autorisations appropriées ou de la clé de déchiffrement.
+
+**Comment gérer les erreurs lors de l'extraction ?**  
+Implémentez les blocs try-catch et consultez la documentation d'Aspose.PDF pour les codes d'erreur et les techniques de gestion.
+
+**Est-il possible de modifier les signets existants ?**  
+Absolument ! Utilisez `EditBookmark` méthodes disponibles dans la classe PdfBookmarkEditor.
+
+**Aspose.PDF peut-il gérer le traitement par lots de plusieurs PDF ?**  
+Oui, vous pouvez parcourir un répertoire de fichiers et appliquer la logique d’extraction à chaque document.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

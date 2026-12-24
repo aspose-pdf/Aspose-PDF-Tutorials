@@ -120,16 +120,21 @@ Trích xuất phông chữ từ PDF bằng Aspose.PDF cho .NET là một khả n
 **Kêu gọi hành động**:Hãy thử áp dụng tính năng trích xuất phông chữ vào dự án tiếp theo của bạn và trải nghiệm sự dễ dàng và hiệu quả mà nó mang lại!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF là gì?**
-   - Một thư viện đa năng để xử lý PDF trong các ứng dụng .NET, cung cấp nhiều tính năng bao gồm trích xuất phông chữ.
-2. **Tôi phải xử lý lỗi như thế nào trong quá trình trích xuất phông chữ?**
-   - Đảm bảo đường dẫn tài liệu của bạn là chính xác và kiểm tra bất kỳ ngoại lệ nào được đưa ra bởi `Document` hàm tạo hoặc phương thức.
-3. **Tôi có thể trích xuất phông chữ từ các tệp PDF được mã hóa không?**
-   - Có, nhưng trước tiên bạn cần giải mã tài liệu bằng tính năng giải mã của Aspose.PDF.
-4. **Có thể chỉ làm việc với phông chữ nhúng không?**
-   - Trong khi hướng dẫn này tập trung vào việc trích xuất tất cả phông chữ, Aspose.PDF cho phép lọc các loại phông chữ cụ thể thông qua các cấu hình bổ sung.
-5. **Làm thế nào để tích hợp Aspose.PDF với các hệ thống khác?**
-   - Khám phá API của Aspose.PDF và cân nhắc sử dụng trình kết nối hoặc REST API để tích hợp với các dịch vụ đám mây.
+
+**Aspose.PDF là gì?**  
+Một thư viện đa năng để xử lý PDF trong các ứng dụng .NET, cung cấp nhiều tính năng bao gồm trích xuất phông chữ.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình trích xuất phông chữ?**  
+Đảm bảo đường dẫn tài liệu của bạn là chính xác và kiểm tra bất kỳ ngoại lệ nào được đưa ra bởi `Document` hàm tạo hoặc phương thức.
+
+**Tôi có thể trích xuất phông chữ từ các tệp PDF được mã hóa không?**  
+Có, nhưng trước tiên bạn cần giải mã tài liệu bằng tính năng giải mã của Aspose.PDF.
+
+**Có thể chỉ làm việc với phông chữ nhúng không?**  
+Trong khi hướng dẫn này tập trung vào việc trích xuất tất cả phông chữ, Aspose.PDF cho phép lọc các loại phông chữ cụ thể thông qua các cấu hình bổ sung.
+
+**Làm thế nào để tích hợp Aspose.PDF với các hệ thống khác?**  
+Khám phá API của Aspose.PDF và cân nhắc sử dụng trình kết nối hoặc REST API để tích hợp với các dịch vụ đám mây.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

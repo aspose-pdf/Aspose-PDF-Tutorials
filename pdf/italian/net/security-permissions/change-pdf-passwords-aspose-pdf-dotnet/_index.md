@@ -128,16 +128,20 @@ Pronti a provarlo? Implementate questi passaggi nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
 
-1. **Cosa succede se dimentico la password del proprietario?**
-   - Per recuperare una password del proprietario dimenticata, in genere è necessario accedere al documento originale o utilizzare strumenti di recupero di terze parti.
-2. **Aspose.PDF può gestire PDF crittografati?**
-   - Sì, può aprire e modificare i PDF crittografati, a condizione che si disponga delle password necessarie.
-3. **Questo metodo è adatto all'elaborazione di grandi quantità di documenti?**
-   - Assolutamente! Valuta la possibilità di integrare questo codice in un processo batch per più file.
-4. **Come si confronta Aspose.PDF con le altre librerie PDF in .NET?**
-   - Aspose.PDF offre funzionalità estese e un supporto affidabile, rendendolo la scelta preferita per le applicazioni di livello aziendale.
-5. **Posso usare Aspose.PDF su piattaforme non .NET?**
-   - Sebbene questo tutorial si concentri su .NET, Aspose fornisce anche SDK per Java, C++ e altri linguaggi.
+**Cosa succede se dimentico la password del proprietario?**  
+Per recuperare una password del proprietario dimenticata, in genere è necessario accedere al documento originale o utilizzare strumenti di recupero di terze parti.
+
+**Aspose.PDF può gestire PDF crittografati?**  
+Sì, può aprire e modificare i PDF crittografati, a condizione che si disponga delle password necessarie.
+
+**Questo metodo è adatto all'elaborazione di grandi quantità di documenti?**  
+Assolutamente! Valuta la possibilità di integrare questo codice in un processo batch per più file.
+
+**Come si confronta Aspose.PDF con le altre librerie PDF in .NET?**  
+Aspose.PDF offre funzionalità estese e un supporto affidabile, rendendolo la scelta preferita per le applicazioni di livello aziendale.
+
+**Posso usare Aspose.PDF su piattaforme non .NET?**  
+Sebbene questo tutorial si concentri su .NET, Aspose fornisce anche SDK per Java, C++ e altri linguaggi.
 
 ## Risorse
 

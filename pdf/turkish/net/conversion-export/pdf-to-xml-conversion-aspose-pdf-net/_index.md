@@ -131,16 +131,21 @@ PDF'leri Aspose.PDF for .NET kullanarak XML'e dönüştürmek, belgelerinizin po
 **Harekete geçirici mesaj**:Bu çözümü bugün uygulayın ve belge işleme yeteneklerinizi yükseltin!
 
 ## SSS Bölümü
-1. **Lisans satın almadan PDF'leri dönüştürebilir miyim?**
-   - Evet, test amaçlı ücretsiz deneme sürümünü kullanabilirsiniz.
-2. **Ücretsiz denemenin sınırlamaları nelerdir?**
-   - Ücretsiz deneme sürümünde çıktı dosyalarında filigranlar ve 30 gün sonra kullanım kısıtlamaları olabilir.
-3. **Birden fazla PDF'yi aynı anda toplu olarak dönüştürmek mümkün mü?**
-   - Bu kılavuz tek dosya dönüştürmeye odaklansa da, toplu işlem için bir PDF dizininde dolaşabilirsiniz.
-4. **Dönüştürme sırasında XML yapısını özelleştirebilir miyim?**
-   - The `MobiXml` biçimi önceden tanımlanmıştır; ancak, ihtiyaçlarınıza uyacak şekilde sonuçta ortaya çıkan XML dönüştürme işlemini düzenleyebilirsiniz.
-5. **Dönüştürülen XML dosyam bozuk görünüyorsa ne yapmalıyım?**
-   - Girdiğiniz PDF'lerin şifrelenmemiş veya bozulmamış olduğundan emin olun ve dönüştürme sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
+
+**Lisans satın almadan PDF'leri dönüştürebilir miyim?**  
+Evet, test amaçlı ücretsiz deneme sürümünü kullanabilirsiniz.
+
+**Ücretsiz denemenin sınırlamaları nelerdir?**  
+Ücretsiz deneme sürümünde çıktı dosyalarında filigranlar ve 30 gün sonra kullanım kısıtlamaları olabilir.
+
+**Birden fazla PDF'yi aynı anda toplu olarak dönüştürmek mümkün mü?**  
+Bu kılavuz tek dosya dönüştürmeye odaklansa da, toplu işlem için bir PDF dizininde dolaşabilirsiniz.
+
+**Dönüştürme sırasında XML yapısını özelleştirebilir miyim?**  
+The `MobiXml` biçimi önceden tanımlanmıştır; ancak, ihtiyaçlarınıza uyacak şekilde sonuçta ortaya çıkan XML dönüştürme işlemini düzenleyebilirsiniz.
+
+**Dönüştürülen XML dosyam bozuk görünüyorsa ne yapmalıyım?**  
+Girdiğiniz PDF'lerin şifrelenmemiş veya bozulmamış olduğundan emin olun ve dönüştürme sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

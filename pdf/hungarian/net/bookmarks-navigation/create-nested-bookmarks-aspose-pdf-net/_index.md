@@ -164,20 +164,20 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet belemerü
 
 ## GYIK szekció
 
-1. **Létrehozhatok könyvjelzőket PDF-ben kód használata nélkül?**
-   - Igen, sok PDF-szerkesztő kínál grafikus felhasználói felületen alapuló könyvjelző-létrehozási lehetőségeket, de a kódolás nagyobb rugalmasságot kínál az automatizáláshoz.
+**Létrehozhatok könyvjelzőket PDF-ben kód használata nélkül?**  
+Igen, sok PDF-szerkesztő kínál grafikus felhasználói felületen alapuló könyvjelző-létrehozási lehetőségeket, de a kódolás nagyobb rugalmasságot kínál az automatizáláshoz.
 
-2. **Hogyan kezelhetek nagyméretű dokumentumokat hatékonyan az Aspose.PDF segítségével?**
-   - A dokumentumokat darabokban dolgozza fel, és az objektumokat azonnal selejtezze a memória megtakarítása érdekében.
+**Hogyan kezelhetek nagyméretű dokumentumokat hatékonyan az Aspose.PDF segítségével?**  
+A dokumentumokat darabokban dolgozza fel, és az objektumokat azonnal selejtezze a memória megtakarítása érdekében.
 
-3. **Milyen előnyei vannak a beágyazott könyvjelzők használatának?**
-   - Hierarchikus struktúrát kínálnak, amely javítja a navigációt, különösen az összetett dokumentumokban.
+**Milyen előnyei vannak a beágyazott könyvjelzők használatának?**  
+Hierarchikus struktúrát kínálnak, amely javítja a navigációt, különösen az összetett dokumentumokban.
 
-4. **Lehetséges a meglévő könyvjelzők frissítése?**
-   - Igen, programozottan módosíthatja a könyvjelzők tulajdonságait, például a címeket és a célhelyeket.
+**Lehetséges a meglévő könyvjelzők frissítése?**  
+Igen, programozottan módosíthatja a könyvjelzők tulajdonságait, például a címeket és a célhelyeket.
 
-5. **Exportálhatok könyvjelzőket más formátumba?**
-   - Míg az Aspose.PDF a PDF-ek kezelésére összpontosít, az adatok exportálása további feldolgozást vagy eszközöket igényelhet.
+**Exportálhatok könyvjelzőket más formátumba?**  
+Míg az Aspose.PDF a PDF-ek kezelésére összpontosít, az adatok exportálása további feldolgozást vagy eszközöket igényelhet.
 
 ## Erőforrás
 

@@ -128,16 +128,21 @@ Ora hai imparato ad aggiungere segnalibri secondari ai tuoi PDF utilizzando Aspo
 Pronti a migliorare i vostri PDF? Provate a implementare queste modifiche nel vostro prossimo progetto!
 
 ## Sezione FAQ
-1. **Come posso assicurarmi che i segnalibri siano visibili su tutti i dispositivi?**
-   - Per garantire la compatibilità, testare diversi lettori PDF, poiché alcuni potrebbero gestire i segnalibri in modo diverso.
-2. **Posso generare segnalibri tramite programmazione dalle intestazioni dei documenti?**
-   - Sì, utilizza le funzionalità di estrazione del testo di Aspose.PDF per identificare e creare segnalibri in base alle intestazioni.
-3. **Quali sono i vantaggi dell'utilizzo dei segnalibri per bambini?**
-   - Forniscono un sistema di navigazione strutturato che migliora l'esperienza dell'utente raggruppando i contenuti correlati.
-4. **È possibile aggiungere immagini o icone ai segnalibri in Aspose.PDF per .NET?**
-   - Sebbene l'inserimento diretto di immagini nel testo del segnalibro non sia supportato, è possibile implementare segnali visivi tramite lo stile e la progettazione del documento.
-5. **Come posso gestire gli aggiornamenti nei PDF di grandi dimensioni senza perdere i segnalibri esistenti?**
-   - Caricare il documento, applicare le modifiche, quindi salvare nuovamente per conservare i segnalibri a meno che non vengano modificati esplicitamente.
+
+**Come posso assicurarmi che i segnalibri siano visibili su tutti i dispositivi?**  
+Per garantire la compatibilità, testare diversi lettori PDF, poiché alcuni potrebbero gestire i segnalibri in modo diverso.
+
+**Posso generare segnalibri tramite programmazione dalle intestazioni dei documenti?**  
+Sì, utilizza le funzionalità di estrazione del testo di Aspose.PDF per identificare e creare segnalibri in base alle intestazioni.
+
+**Quali sono i vantaggi dell'utilizzo dei segnalibri per bambini?**  
+Forniscono un sistema di navigazione strutturato che migliora l'esperienza dell'utente raggruppando i contenuti correlati.
+
+**È possibile aggiungere immagini o icone ai segnalibri in Aspose.PDF per .NET?**  
+Sebbene l'inserimento diretto di immagini nel testo del segnalibro non sia supportato, è possibile implementare segnali visivi tramite lo stile e la progettazione del documento.
+
+**Come posso gestire gli aggiornamenti nei PDF di grandi dimensioni senza perdere i segnalibri esistenti?**  
+Caricare il documento, applicare le modifiche, quindi salvare nuovamente per conservare i segnalibri a meno che non vengano modificati esplicitamente.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

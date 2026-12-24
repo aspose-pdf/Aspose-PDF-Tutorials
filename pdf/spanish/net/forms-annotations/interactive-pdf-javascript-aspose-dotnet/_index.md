@@ -143,16 +143,20 @@ Para continuar explorando las capacidades de Aspose.PDF, considere experimentar 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar JavaScript en todos los visores de PDF?**
-   - La mayoría de los visores de PDF modernos admiten JavaScript básico, pero la funcionalidad puede variar.
-2. **¿Existe un límite en la complejidad de JavaScript que se puede utilizar?**
-   - Es más probable que los scripts más simples funcionen en diferentes plataformas; los scripts complejos pueden enfrentar problemas de compatibilidad.
-3. **¿Cómo depuro JavaScript en un PDF?**
-   - Utilice las herramientas de desarrollo disponibles en su visor de PDF o pruebe los scripts en un entorno aislado primero.
-4. **¿Qué otras acciones se pueden activar mediante JavaScript en archivos PDF?**
-   - Además de las alertas, puedes abrir URL, navegar a diferentes secciones de documentos y más.
-5. **¿Puedo utilizar Aspose.PDF para .NET con soluciones de almacenamiento en la nube?**
-   - Sí, es posible integrar Aspose.PDF con las API de almacenamiento en la nube para una mejor gestión de documentos.
+**¿Puedo usar JavaScript en todos los visores de PDF?**  
+La mayoría de los visores de PDF modernos admiten JavaScript básico, pero la funcionalidad puede variar.
+
+**¿Existe un límite en la complejidad de JavaScript que se puede utilizar?**  
+Es más probable que los scripts más simples funcionen en diferentes plataformas; los scripts complejos pueden enfrentar problemas de compatibilidad.
+
+**¿Cómo depuro JavaScript en un PDF?**  
+Utilice las herramientas de desarrollo disponibles en su visor de PDF o pruebe los scripts en un entorno aislado primero.
+
+**¿Qué otras acciones se pueden activar mediante JavaScript en archivos PDF?**  
+Además de las alertas, puedes abrir URL, navegar a diferentes secciones de documentos y más.
+
+**¿Puedo utilizar Aspose.PDF para .NET con soluciones de almacenamiento en la nube?**  
+Sí, es posible integrar Aspose.PDF con las API de almacenamiento en la nube para una mejor gestión de documentos.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

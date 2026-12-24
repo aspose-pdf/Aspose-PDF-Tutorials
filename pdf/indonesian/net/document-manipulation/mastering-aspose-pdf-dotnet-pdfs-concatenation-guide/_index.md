@@ -135,20 +135,21 @@ Selamat atas penerapan penggabungan PDF menggunakan Aspose.PDF untuk .NET! Pandu
 Siap untuk mempraktikkan keterampilan ini? Mulailah bereksperimen hari ini!
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menangani sejumlah besar file PDF untuk digabungkan?**
-   - Memprosesnya secara batch atau mengoptimalkan izin akses berkas.
 
-2. **Bisakah Aspose.PDF menggabungkan file non-PDF?**
-   - Tidak, program ini khusus menangani PDF. Ubah format lain ke PDF sebelum diproses.
+**Bagaimana cara menangani sejumlah besar file PDF untuk digabungkan?**  
+Memprosesnya secara batch atau mengoptimalkan izin akses berkas.
 
-3. **Bagaimana jika berkas gabungan saya terlalu besar?**
-   - Pertimbangkan untuk mengompresi output atau membaginya menjadi dokumen yang lebih kecil.
+**Bisakah Aspose.PDF menggabungkan file non-PDF?**  
+Tidak, program ini khusus menangani PDF. Ubah format lain ke PDF sebelum diproses.
 
-4. **Bagaimana cara memecahkan masalah kesalahan jalur file di .NET?**
-   - Periksa ulang jalur direktori dan pastikan jalur tersebut dapat diakses dengan izin yang sesuai.
+**Bagaimana jika berkas gabungan saya terlalu besar?**  
+Pertimbangkan untuk mengompresi output atau membaginya menjadi dokumen yang lebih kecil.
 
-5. **Apakah Aspose.PDF kompatibel dengan semua versi .NET?**
-   - Ya, ini mendukung berbagai versi .NET Framework dan Core.
+**Bagaimana cara memecahkan masalah kesalahan jalur file di .NET?**  
+Periksa ulang jalur direktori dan pastikan jalur tersebut dapat diakses dengan izin yang sesuai.
+
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET?**  
+Ya, ini mendukung berbagai versi .NET Framework dan Core.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

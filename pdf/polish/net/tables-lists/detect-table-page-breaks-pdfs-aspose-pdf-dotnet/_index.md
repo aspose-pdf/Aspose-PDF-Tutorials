@@ -196,20 +196,20 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak wykrywać podział
 
 ## Sekcja FAQ (H2)
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Jest to kompleksowa biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie dokumentów PDF przy użyciu języka C#.
-   
-2. **Jak obsługiwać duże zbiory danych, nie niszcząc tabel?**
-   - Rozważ podzielenie danych na kilka stron lub dostosowanie układu tabeli.
+**Czym jest Aspose.PDF dla .NET?**  
+Jest to kompleksowa biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie dokumentów PDF przy użyciu języka C#.
 
-3. **Czy Aspose.PDF może zarządzać różnymi wersjami PDF?**
-   - Tak, obsługuje szeroki zakres specyfikacji PDF.
+**Jak obsługiwać duże zbiory danych, nie niszcząc tabel?**  
+Rozważ podzielenie danych na kilka stron lub dostosowanie układu tabeli.
 
-4. **Co się stanie, jeśli mimo regulacji moje stoły nadal będą się łamać?**
-   - Sprawdź, czy nie występują ukryte problemy z formatowaniem i przejrzyj ustawienia struktury dokumentu.
+**Czy Aspose.PDF może zarządzać różnymi wersjami PDF?**  
+Tak, obsługuje szeroki zakres specyfikacji PDF.
 
-5. **Czy Aspose.PDF jest zgodny z platformą .NET Core?**
-   - Oczywiście, jest on stworzony do obsługi nowoczesnych aplikacji .NET, w tym .NET Core.
+**Co się stanie, jeśli mimo regulacji moje stoły nadal będą się łamać?**  
+Sprawdź, czy nie występują ukryte problemy z formatowaniem i przejrzyj ustawienia struktury dokumentu.
+
+**Czy Aspose.PDF jest zgodny z platformą .NET Core?**  
+Oczywiście, jest on stworzony do obsługi nowoczesnych aplikacji .NET, w tym .NET Core.
 
 ## Zasoby
 

@@ -128,16 +128,21 @@ Aby zapewnić płynną pracę podczas korzystania z Aspose.PDF:
 tym przewodniku przyjrzeliśmy się sposobowi dodawania stempli stron za pomocą Aspose.PDF dla .NET. Wykonując te kroki, możesz ulepszyć swoje dokumenty PDF za pomocą niestandardowych stempli lub znaków wodnych dostosowanych do konkretnych stron. Rozważ dalsze eksperymenty, badając inne funkcje Aspose.PDF, takie jak dodawanie nagłówków i stopek lub manipulowanie ustawieniami zabezpieczeń dokumentu.
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie pliku Aspose.PDF na platformie .NET?**
-   - Służy do tworzenia, edytowania i konwertowania dokumentów PDF w środowisku .NET.
-2. **Jak mogę mieć pewność, że mój znaczek będzie prawidłowo wyświetlany na stronie?**
-   - Dostosuj `SetOrigin` współrzędne umożliwiające precyzyjne umieszczenie znaczka.
-3. **Czy mogę opatrzyć stemplami wszystkie strony dokumentu?**
-   - Tak, poprzez ustawienie `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Co powinienem zrobić, jeśli moja aplikacja działa wolno podczas przetwarzania plików PDF?**
-   - Sprawdź zarządzanie zasobami i rozważ zastosowanie przetwarzania asynchronicznego w przypadku dużych operacji wsadowych.
-5. **Gdzie mogę uzyskać pomoc w rozwiązaniu problemów z plikiem Aspose.PDF?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) po pomoc.
+
+**Jakie jest główne zastosowanie pliku Aspose.PDF na platformie .NET?**  
+Służy do tworzenia, edytowania i konwertowania dokumentów PDF w środowisku .NET.
+
+**Jak mogę mieć pewność, że mój znaczek będzie prawidłowo wyświetlany na stronie?**  
+Dostosuj `SetOrigin` współrzędne umożliwiające precyzyjne umieszczenie znaczka.
+
+**Czy mogę opatrzyć stemplami wszystkie strony dokumentu?**  
+Tak, poprzez ustawienie `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Co powinienem zrobić, jeśli moja aplikacja działa wolno podczas przetwarzania plików PDF?**  
+Sprawdź zarządzanie zasobami i rozważ zastosowanie przetwarzania asynchronicznego w przypadku dużych operacji wsadowych.
+
+**Gdzie mogę uzyskać pomoc w rozwiązaniu problemów z plikiem Aspose.PDF?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) po pomoc.
 
 ## Zasoby
 - **Dokumentacja**:Zanurz się głębiej w funkcje na [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/)

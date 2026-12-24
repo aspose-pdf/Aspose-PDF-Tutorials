@@ -145,16 +145,21 @@ Dans ce tutoriel, nous avons exploré comment extraire des images des champs de 
 **Prochaines étapes :** Envisagez d’explorer des fonctionnalités plus avancées d’Aspose.PDF pour .NET, telles que le remplissage de formulaires ou la signature numérique, pour améliorer encore vos capacités de gestion PDF.
 
 ## Section FAQ
-1. **Puis-je extraire des images à partir de champs non signés ?**
-   - Oui, mais vous devrez ajuster le code pour cibler différents types de champs.
-2. **Dans quels formats puis-je enregistrer les images extraites ?**
-   - Vous pouvez choisir n'importe quel format d'image pris en charge (JPEG, PNG, etc.) à l'aide de `System.Drawing.Imaging.ImageFormat`.
-3. **Comment gérer plusieurs champs de signature avec des images ?**
-   - Parcourez chaque champ et appliquez la logique d'extraction à chaque champ applicable. `SignatureField`.
-4. **L'utilisation d'Aspose.PDF pour .NET est-elle gratuite ?**
-   - Il existe un essai gratuit, mais vous aurez peut-être besoin d'une licence pour une utilisation étendue ou commerciale.
-5. **Que faire si je rencontre des problèmes de performances avec des fichiers PDF volumineux ?**
-   - Envisagez d’optimiser l’utilisation des ressources et de traiter les documents par lots.
+
+**Puis-je extraire des images à partir de champs non signés ?**  
+Oui, mais vous devrez ajuster le code pour cibler différents types de champs.
+
+**Dans quels formats puis-je enregistrer les images extraites ?**  
+Vous pouvez choisir n'importe quel format d'image pris en charge (JPEG, PNG, etc.) à l'aide de `System.Drawing.Imaging.ImageFormat`.
+
+**Comment gérer plusieurs champs de signature avec des images ?**  
+Parcourez chaque champ et appliquez la logique d'extraction à chaque champ applicable. `SignatureField`.
+
+**L'utilisation d'Aspose.PDF pour .NET est-elle gratuite ?**  
+Il existe un essai gratuit, mais vous aurez peut-être besoin d'une licence pour une utilisation étendue ou commerciale.
+
+**Que faire si je rencontre des problèmes de performances avec des fichiers PDF volumineux ?**  
+Envisagez d’optimiser l’utilisation des ressources et de traiter les documents par lots.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

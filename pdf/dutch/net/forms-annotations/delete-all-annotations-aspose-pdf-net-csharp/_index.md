@@ -159,16 +159,20 @@ We raden u aan deze oplossingen te implementeren en de verdere mogelijkheden van
 
 ## FAQ-sectie
 
-1. **Hoe kan ik meerdere PDF-bestanden tegelijk verwerken?**
-   - Verwerk elk bestand in een lus en pas de `DeleteAnnotations` methode individueel.
-2. **Kan ik selectief annotaties verwijderen op basis van type of eigenschappen?**
-   - Ja, u kunt voorwaardelijke logica gebruiken om annotaties te filteren voordat u ze verwijdert.
-3. **Wat moet ik doen als mijn Aspose.PDF-licentie tijdens de verwerking verloopt?**
-   - Zorg ervoor dat uw licentie tijdig wordt verlengd en overweeg om foutbehandeling te implementeren voor dergelijke scenario's.
-4. **Zijn er beperkingen bij het uitvoeren van deze code op niet-Windows-systemen?**
-   - Aspose.PDF ondersteunt platformonafhankelijke ontwikkeling, maar test de implementatie in uw doelomgeving.
-5. **Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Maak gebruik van de bronnen die het officiële ondersteuningsforum of de documentatie van Aspose biedt voor hulp bij het oplossen van problemen.
+**Hoe kan ik meerdere PDF-bestanden tegelijk verwerken?**  
+Verwerk elk bestand in een lus en pas de `DeleteAnnotations` methode individueel.
+
+**Kan ik selectief annotaties verwijderen op basis van type of eigenschappen?**  
+Ja, u kunt voorwaardelijke logica gebruiken om annotaties te filteren voordat u ze verwijdert.
+
+**Wat moet ik doen als mijn Aspose.PDF-licentie tijdens de verwerking verloopt?**  
+Zorg ervoor dat uw licentie tijdig wordt verlengd en overweeg om foutbehandeling te implementeren voor dergelijke scenario's.
+
+**Zijn er beperkingen bij het uitvoeren van deze code op niet-Windows-systemen?**  
+Aspose.PDF ondersteunt platformonafhankelijke ontwikkeling, maar test de implementatie in uw doelomgeving.
+
+**Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Maak gebruik van de bronnen die het officiële ondersteuningsforum of de documentatie van Aspose biedt voor hulp bij het oplossen van problemen.
 
 ## Bronnen
 

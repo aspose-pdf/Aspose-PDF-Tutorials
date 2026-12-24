@@ -162,16 +162,21 @@ Ya domina la extracción de metadatos y la validación del cifrado con Aspose.PD
 **Próximos pasos:** Considere profundizar en las capacidades de Aspose.PDF explorando el sitio oficial [documentación](https://reference.aspose.com/pdf/java/).
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los archivos PDF cifrados?**
-   - Si `isEncrypted()` devuelve verdadero, utiliza los métodos de descifrado proporcionados por Aspose.PDF para acceder al contenido.
-2. **¿Puedo extraer metadatos de un lote de archivos PDF?**
-   - Sí, recorra múltiples rutas de archivos y aplique la misma lógica para cada documento.
-3. **¿Qué pasa si mi PDF no se reconoce como válido?**
-   - Asegúrese de que la ruta del archivo sea correcta y que sea un formato de archivo PDF original.
-4. **¿Cómo puedo integrar Aspose.PDF con otros sistemas?**
-   - Utilice la API Java de Aspose.PDF para extraer datos y luego aproveche esta información dentro de sus marcos o bases de datos existentes.
-5. **¿Cuáles son algunos errores comunes al utilizar Aspose.PDF?**
-   - Verifique la configuración correcta de la biblioteca y las rutas de archivo válidas. Consulte [foro de soporte](https://forum.aspose.com/c/pdf/10) para obtener sugerencias para la solución de problemas.
+
+**¿Cómo manejo los archivos PDF cifrados?**  
+Si `isEncrypted()` devuelve verdadero, utiliza los métodos de descifrado proporcionados por Aspose.PDF para acceder al contenido.
+
+**¿Puedo extraer metadatos de un lote de archivos PDF?**  
+Sí, recorra múltiples rutas de archivos y aplique la misma lógica para cada documento.
+
+**¿Qué pasa si mi PDF no se reconoce como válido?**  
+Asegúrese de que la ruta del archivo sea correcta y que sea un formato de archivo PDF original.
+
+**¿Cómo puedo integrar Aspose.PDF con otros sistemas?**  
+Utilice la API Java de Aspose.PDF para extraer datos y luego aproveche esta información dentro de sus marcos o bases de datos existentes.
+
+**¿Cuáles son algunos errores comunes al utilizar Aspose.PDF?**  
+Verifique la configuración correcta de la biblioteca y las rutas de archivo válidas. Consulte [foro de soporte](https://forum.aspose.com/c/pdf/10) para obtener sugerencias para la solución de problemas.
 
 ## Recursos
 - **Documentación:** Guías completas en [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/java)

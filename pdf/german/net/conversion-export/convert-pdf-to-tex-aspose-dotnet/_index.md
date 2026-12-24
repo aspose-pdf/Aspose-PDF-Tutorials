@@ -132,16 +132,20 @@ Bereit für neue Herausforderungen? Implementieren Sie diese Lösung und überze
 
 ## FAQ-Bereich
 
-1. **Kann ich große PDF-Dateien ohne Leistungsprobleme konvertieren?**
-   - Ja, indem Sie die Speichernutzung optimieren und Best Practices für die Verarbeitung großer Dokumente in .NET befolgen.
-2. **Was passiert, wenn mein Ausgabeverzeichnispfad falsch ist?**
-   - Stellen Sie sicher, dass der Pfad vorhanden ist und über Schreibberechtigungen verfügt, um Konvertierungsfehler zu vermeiden.
-3. **Ist für die Konvertierung von PDFs mit Aspose.PDF eine Lizenz erforderlich?**
-   - Während der Erwerb einer Lizenz für die Grundfunktionen optional ist, wird die volle Funktionalität ohne Einschränkungen freigeschaltet.
-4. **Wie kann ich das Problem beheben, wenn meine TeX-Datei nicht richtig formatiert ist?**
-   - Überprüfen Sie Ihre `TeXSaveOptions` Konfiguration und stellen Sie sicher, dass alle Pfade korrekt sind.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) für Community-Hilfe oder wenden Sie sich direkt an den Aspose-Support.
+**Kann ich große PDF-Dateien ohne Leistungsprobleme konvertieren?**  
+Ja, indem Sie die Speichernutzung optimieren und Best Practices für die Verarbeitung großer Dokumente in .NET befolgen.
+
+**Was passiert, wenn mein Ausgabeverzeichnispfad falsch ist?**  
+Stellen Sie sicher, dass der Pfad vorhanden ist und über Schreibberechtigungen verfügt, um Konvertierungsfehler zu vermeiden.
+
+**Ist für die Konvertierung von PDFs mit Aspose.PDF eine Lizenz erforderlich?**  
+Während der Erwerb einer Lizenz für die Grundfunktionen optional ist, wird die volle Funktionalität ohne Einschränkungen freigeschaltet.
+
+**Wie kann ich das Problem beheben, wenn meine TeX-Datei nicht richtig formatiert ist?**  
+Überprüfen Sie Ihre `TeXSaveOptions` Konfiguration und stellen Sie sicher, dass alle Pfade korrekt sind.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) für Community-Hilfe oder wenden Sie sich direkt an den Aspose-Support.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

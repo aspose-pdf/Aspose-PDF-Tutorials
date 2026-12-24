@@ -128,20 +128,20 @@ Sẵn sàng khai thác toàn bộ tiềm năng quản lý PDF của bạn? Tri�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF for .NET được sử dụng để làm gì?**
-   - Đây là thư viện toàn diện để tạo, chỉnh sửa và quản lý các tệp PDF trong các ứng dụng .NET.
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là thư viện toàn diện để tạo, chỉnh sửa và quản lý các tệp PDF trong các ứng dụng .NET.
 
-2. **Tôi có thể giải mã bất kỳ tệp PDF nào bằng Aspose.PDF không?**
-   - Có, miễn là bạn có đúng chủ sở hữu hoặc mật khẩu người dùng.
+**Tôi có thể giải mã bất kỳ tệp PDF nào bằng Aspose.PDF không?**  
+Có, miễn là bạn có đúng chủ sở hữu hoặc mật khẩu người dùng.
 
-3. **Một số công dụng thay thế của Aspose.PDF ngoài việc giải mã là gì?**
-   - Bạn có thể sử dụng nó để thêm hình mờ, chuyển đổi sang các định dạng khác và nhiều chức năng khác.
+**Một số công dụng thay thế của Aspose.PDF ngoài việc giải mã là gì?**  
+Bạn có thể sử dụng nó để thêm hình mờ, chuyển đổi sang các định dạng khác và nhiều chức năng khác.
 
-4. **Tôi phải xử lý lỗi trong quá trình giải mã như thế nào?**
-   - Đảm bảo mật khẩu của bạn là chính xác và kiểm tra các vấn đề về tính toàn vẹn của tệp.
+**Tôi phải xử lý lỗi trong quá trình giải mã như thế nào?**  
+Đảm bảo mật khẩu của bạn là chính xác và kiểm tra các vấn đề về tính toàn vẹn của tệp.
 
-5. **Có giới hạn về kích thước tệp PDF mà tôi có thể giải mã không?**
-   - Aspose.PDF hỗ trợ các tệp lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống có sẵn.
+**Có giới hạn về kích thước tệp PDF mà tôi có thể giải mã không?**  
+Aspose.PDF hỗ trợ các tệp lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống có sẵn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

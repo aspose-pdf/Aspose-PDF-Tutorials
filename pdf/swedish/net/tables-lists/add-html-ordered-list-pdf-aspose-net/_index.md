@@ -187,20 +187,20 @@ Redo att testa det? Implementera lösningen och se hur den förbättrar dina pro
 
 ## FAQ-sektion
 
-1. **Hur felsöker jag om mitt HTML-innehåll inte återges korrekt?**  
-   Se till att din HTML-syntax är korrekt och stöds av Aspose.PDF. Kontrollera om det finns taggar eller attribut som inte stöds.
+**Hur felsöker jag om mitt HTML-innehåll inte återges korrekt?**  
+Se till att din HTML-syntax är korrekt och stöds av Aspose.PDF. Kontrollera om det finns taggar eller attribut som inte stöds.
 
-2. **Kan jag lägga till flera HTML-fragment på en enda PDF-sida?**  
-   Ja, du kan lägga till flera `HtmlFragment` objekt till samma sidas styckesamling.
+**Kan jag lägga till flera HTML-fragment på en enda PDF-sida?**  
+Ja, du kan lägga till flera `HtmlFragment` objekt till samma sidas styckesamling.
 
-3. **Är det möjligt att formatera mina listor med CSS när jag använder HtmlFragment?**  
-   Även om direkt CSS-stöd är begränsat, kommer inbäddade stilar i ditt HTML-innehåll att tillämpas i PDF-filen.
+**Är det möjligt att formatera mina listor med CSS när jag använder HtmlFragment?**  
+Även om direkt CSS-stöd är begränsat, kommer inbäddade stilar i ditt HTML-innehåll att tillämpas i PDF-filen.
 
-4. **Hur hanterar jag licensiering för storskaliga applikationer?**  
-   Överväg att köpa en kommersiell licens om du behöver omfattande användning utöver testperiodens gränser.
+**Hur hanterar jag licensiering för storskaliga applikationer?**  
+Överväg att köpa en kommersiell licens om du behöver omfattande användning utöver testperiodens gränser.
 
-5. **Vilka är några vanliga problem när man konverterar HTML till PDF?**  
-   Vanliga problem inkluderar taggar som inte stöds, felaktig stil och prestandaflaskhalsar med komplexa layouter.
+**Vilka är några vanliga problem när man konverterar HTML till PDF?**  
+Vanliga problem inkluderar taggar som inte stöds, felaktig stil och prestandaflaskhalsar med komplexa layouter.
 
 ## Resurser
 

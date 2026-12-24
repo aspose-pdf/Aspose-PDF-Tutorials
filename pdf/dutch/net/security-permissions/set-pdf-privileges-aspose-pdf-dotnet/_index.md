@@ -170,20 +170,20 @@ Klaar om je nieuwe vaardigheden in de praktijk te brengen? Implementeer deze opl
 
 ## FAQ-sectie
 
-1. **Wat is het primaire doel van het instellen van PDF-machtigingen?**
-   Door PDF-machtigingen in te stellen, kunt u de acties van gebruikers beheren en de integriteit en vertrouwelijkheid van documenten beschermen.
+**Wat is het primaire doel van het instellen van PDF-machtigingen?**  
+Door PDF-machtigingen in te stellen, kunt u de acties van gebruikers beheren en de integriteit en vertrouwelijkheid van documenten beschermen.
 
-2. **Kan ik meerdere machtigingen tegelijk instellen?**
-   Ja, u kunt verschillende machtigingen configureren, zoals afdrukken, kopiëren en wijzigen, tegelijkertijd met behulp van `DocumentPrivilege`.
+**Kan ik meerdere machtigingen tegelijk instellen?**  
+Ja, u kunt verschillende machtigingen configureren, zoals afdrukken, kopiëren en wijzigen, tegelijkertijd met behulp van `DocumentPrivilege`.
 
-3. **Hoe ga ik om met fouten in de machtigingsinstellingen?**
-   Zorg ervoor dat de juiste volgorde van de methoden wordt gevolgd: bind eerst de PDF en stel vervolgens de machtigingen in.
+**Hoe ga ik om met fouten in de machtigingsinstellingen?**  
+Zorg ervoor dat de juiste volgorde van de methoden wordt gevolgd: bind eerst de PDF en stel vervolgens de machtigingen in.
 
-4. **Is Aspose.PDF voor .NET geschikt voor grootschalige documentverwerking?**
-   Ja, met de juiste prestatie-optimalisatietechnieken zoals batchverwerking en efficiënt geheugenbeheer.
+**Is Aspose.PDF voor .NET geschikt voor grootschalige documentverwerking?**  
+Ja, met de juiste prestatie-optimalisatietechnieken zoals batchverwerking en efficiënt geheugenbeheer.
 
-5. **Waar kan ik meer geavanceerde functies vinden in Aspose.PDF?**
-   Bekijk de [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde handleidingen over encryptie, formulierverwerking en andere geavanceerde functionaliteiten.
+**Waar kan ik meer geavanceerde functies vinden in Aspose.PDF?**  
+Bekijk de [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde handleidingen over encryptie, formulierverwerking en andere geavanceerde functionaliteiten.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

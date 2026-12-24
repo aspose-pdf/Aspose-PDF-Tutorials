@@ -105,16 +105,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách xóa
 **Các bước tiếp theo**:Thử nghiệm với các trang khác nhau và khám phá các chức năng bổ sung do Aspose.PDF cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xóa chú thích khỏi tất cả các trang không?**
-   - Có, lặp lại trên mỗi trang bằng cách sử dụng vòng lặp để áp dụng `delete()` phương pháp áp dụng cho toàn bộ tài liệu.
-2. **Có thể xóa những loại chú thích nào?**
-   - Tất cả các loại chú thích được PDF hỗ trợ (ví dụ: văn bản, liên kết) đều có thể xóa được.
-3. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   - Chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
-4. **Aspose.PDF có phù hợp để xử lý hàng loạt không?**
-   - Chắc chắn rồi! API mạnh mẽ của nó hỗ trợ xử lý nhiều tệp theo trình tự hoặc song song.
-5. **Có thể xóa chú thích có điều kiện được không?**
-   - Có, bạn có thể lọc chú thích dựa trên các tiêu chí cụ thể trước khi xóa chúng.
+
+**Tôi có thể xóa chú thích khỏi tất cả các trang không?**  
+Có, lặp lại trên mỗi trang bằng cách sử dụng vòng lặp để áp dụng `delete()` phương pháp áp dụng cho toàn bộ tài liệu.
+
+**Có thể xóa những loại chú thích nào?**  
+Tất cả các loại chú thích được PDF hỗ trợ (ví dụ: văn bản, liên kết) đều có thể xóa được.
+
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
+
+**Aspose.PDF có phù hợp để xử lý hàng loạt không?**  
+Chắc chắn rồi! API mạnh mẽ của nó hỗ trợ xử lý nhiều tệp theo trình tự hoặc song song.
+
+**Có thể xóa chú thích có điều kiện được không?**  
+Có, bạn có thể lọc chú thích dựa trên các tiêu chí cụ thể trước khi xóa chúng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/java/)

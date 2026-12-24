@@ -163,20 +163,21 @@ Tworzenie oznaczonych plików PDF za pomocą Aspose.PDF dla .NET zwiększa dost�
 Gotowy, aby zacząć tworzyć bardziej dostępne pliki PDF? Wdróż rozwiązanie już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest plik PDF z tagami?**
-   Oznaczony plik PDF zawiera znaczniki semantyczne, które zapewniają strukturę i znaczenie, poprawiając dostępność.
 
-2. **Jak obsługiwać wyjątki w Aspose.PDF?**
-   Stosuj bloki try-catch w kodzie, aby skutecznie zarządzać wyjątkami.
+**Czym jest plik PDF z tagami?**  
+Oznaczony plik PDF zawiera znaczniki semantyczne, które zapewniają strukturę i znaczenie, poprawiając dostępność.
 
-3. **Czy mogę używać Aspose.PDF w projektach komercyjnych?**
-   Tak, po zakupieniu licencji lub uzyskaniu licencji tymczasowej w celach testowych.
+**Jak obsługiwać wyjątki w Aspose.PDF?**  
+Stosuj bloki try-catch w kodzie, aby skutecznie zarządzać wyjątkami.
 
-4. **Czy można edytować istniejący plik PDF, aby dodać tagi?**
-   Tak, możesz załadować istniejący plik PDF i zmodyfikować jego oznaczoną zawartość za pomocą Aspose.PDF.
+**Czy mogę używać Aspose.PDF w projektach komercyjnych?**  
+Tak, po zakupieniu licencji lub uzyskaniu licencji tymczasowej w celach testowych.
 
-5. **Jakie są przypadki użycia tagowanych plików PDF?**
-   Są powszechnie stosowane w wydawnictwach, dokumentacji prawnej i w każdej dziedzinie wymagającej dostępnych formatów dokumentów.
+**Czy można edytować istniejący plik PDF, aby dodać tagi?**  
+Tak, możesz załadować istniejący plik PDF i zmodyfikować jego oznaczoną zawartość za pomocą Aspose.PDF.
+
+**Jakie są przypadki użycia tagowanych plików PDF?**  
+Są powszechnie stosowane w wydawnictwach, dokumentacji prawnej i w każdej dziedzinie wymagającej dostępnych formatów dokumentów.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

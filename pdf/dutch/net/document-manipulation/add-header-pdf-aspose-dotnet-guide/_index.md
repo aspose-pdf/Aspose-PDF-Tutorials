@@ -149,20 +149,21 @@ Je hebt geleerd hoe je een koptekst aan een PDF-document kunt toevoegen met Aspo
 Klaar om het uit te proberen? Begin met het implementeren van de meegeleverde codefragmenten en kijk hoe ze passen binnen jouw projecten!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik NuGet Package Manager, .NET CLI of de Package Manager Console zoals beschreven in deze handleiding.
 
-2. **Kan ik Aspose.PDF gebruiken zonder meteen een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie om de functies te evalueren.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik NuGet Package Manager, .NET CLI of de Package Manager Console zoals beschreven in deze handleiding.
 
-3. **Wat als mijn header-elementen elkaar overlappen in het PDF-bestand?**
-   - Pas afmetingen en positionering aan met behulp van eigenschappen zoals `FixWidth` En `FixHeight`.
+**Kan ik Aspose.PDF gebruiken zonder meteen een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie om de functies te evalueren.
 
-4. **Hoe kan ik dynamische gegevens toevoegen aan headers?**
-   - Gebruik variabelen in uw code om dynamische inhoud in tekstfragmenten of afbeeldingen in te voegen.
+**Wat als mijn header-elementen elkaar overlappen in het PDF-bestand?**  
+Pas afmetingen en positionering aan met behulp van eigenschappen zoals `FixWidth` En `FixHeight`.
 
-5. **Is het mogelijk om een header te verwijderen nadat ik deze heb toegevoegd?**
-   - Ja, u kunt de Header-eigenschap van de pagina op null instellen als u deze later wilt verwijderen.
+**Hoe kan ik dynamische gegevens toevoegen aan headers?**  
+Gebruik variabelen in uw code om dynamische inhoud in tekstfragmenten of afbeeldingen in te voegen.
+
+**Is het mogelijk om een header te verwijderen nadat ik deze heb toegevoegd?**  
+Ja, u kunt de Header-eigenschap van de pagina op null instellen als u deze later wilt verwijderen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

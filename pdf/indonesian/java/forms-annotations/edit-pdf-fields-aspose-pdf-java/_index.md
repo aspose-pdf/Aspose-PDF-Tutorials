@@ -127,16 +127,21 @@ Saat bekerja dengan PDF, terutama yang berukuran besar, pertimbangkan kiat-kiat 
 Kini Anda memiliki dasar yang kuat dalam menggunakan Aspose.PDF untuk Java guna mengedit bidang PDF. Pustaka yang canggih ini menyederhanakan tugas-tugas yang rumit, menjadikannya pilihan yang sangat baik untuk mengelola dokumen PDF secara terprogram. Jelajahi fungsionalitas lebih lanjut seperti konversi dokumen atau integrasi tanda tangan digital saat Anda melanjutkan dengan Aspose.PDF untuk Java.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani beberapa bidang kotak teks sekaligus?**
-   - Ulangi melalui `getFields()` daftar, casting masing-masing ke `TextBoxField` sesuai kebutuhan.
-2. **Bagaimana jika PDF saya tidak memiliki bidang dengan nama yang ditentukan?**
-   - Pastikan nama bidang cocok persis; jika tidak, Anda akan menerima `null`Terapkan penanganan kesalahan untuk mengelola kasus seperti itu dengan baik.
-3. **Dapatkah saya menggunakan Aspose.PDF untuk Java dalam aplikasi komersial?**
-   - Ya, setelah membeli lisensi dari Aspose. Uji coba sementara dapat digunakan selama pengembangan.
-4. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Pertimbangkan untuk menggunakan API streaming yang disediakan oleh Aspose untuk memproses dokumen tanpa memuatnya sepenuhnya ke dalam memori.
-5. **Apakah ada dukungan untuk jenis bidang formulir lainnya seperti kotak centang atau tombol radio?**
-   - Ya, kelas serupa ada untuk jenis bidang yang berbeda (`CheckBoxField`Bahasa Indonesia: `RadioButtonField`), yang memungkinkan Anda memanipulasinya juga.
+
+**Bagaimana cara menangani beberapa bidang kotak teks sekaligus?**  
+Ulangi melalui `getFields()` daftar, casting masing-masing ke `TextBoxField` sesuai kebutuhan.
+
+**Bagaimana jika PDF saya tidak memiliki bidang dengan nama yang ditentukan?**  
+Pastikan nama bidang cocok persis; jika tidak, Anda akan menerima `null`Terapkan penanganan kesalahan untuk mengelola kasus seperti itu dengan baik.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk Java dalam aplikasi komersial?**  
+Ya, setelah membeli lisensi dari Aspose. Uji coba sementara dapat digunakan selama pengembangan.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Pertimbangkan untuk menggunakan API streaming yang disediakan oleh Aspose untuk memproses dokumen tanpa memuatnya sepenuhnya ke dalam memori.
+
+**Apakah ada dukungan untuk jenis bidang formulir lainnya seperti kotak centang atau tombol radio?**  
+Ya, kelas serupa ada untuk jenis bidang yang berbeda (`CheckBoxField`Bahasa Indonesia: `RadioButtonField`), yang memungkinkan Anda memanipulasinya juga.
 
 ## Sumber daya
 Untuk informasi lebih rinci dan bantuan lebih lanjut:

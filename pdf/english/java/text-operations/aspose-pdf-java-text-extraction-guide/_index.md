@@ -193,20 +193,20 @@ To further enhance your skills, explore additional features of Aspose.PDF and co
 
 ## FAQ Section
 
-1. **How do I handle large PDF files efficiently?**
-   - Use batch processing and optimize memory management techniques to ensure smooth performance.
+**How do I handle large PDF files efficiently?**  
+Use batch processing and optimize memory management techniques to ensure smooth performance.
 
-2. **Can I extract images as well as text from a PDF using Aspose.PDF for Java?**
-   - Yes, Aspose.PDF supports image extraction; refer to the official documentation for guidance.
+**Can I extract images as well as text from a PDF using Aspose.PDF for Java?**  
+Yes, Aspose.PDF supports image extraction; refer to the official documentation for guidance.
 
-3. **What should I do if my extracted text is not formatted correctly?**
-   - Review your code for any missing parameters that might affect formatting and ensure correct usage of the `TextAbsorber` class.
+**What should I do if my extracted text is not formatted correctly?**  
+Review your code for any missing parameters that might affect formatting and ensure correct usage of the `TextAbsorber` class.
 
-4. **How long does a temporary license last, and can it be renewed?**
-   - A temporary license typically lasts 30 days but can be renewed upon request through the Aspose website.
+**How long does a temporary license last, and can it be renewed?**  
+A temporary license typically lasts 30 days but can be renewed upon request through the Aspose website.
 
-5. **Is there support available if I encounter issues with Aspose.PDF for Java?**
-   - Yes, you can access community forums or contact Aspose's professional support for assistance.
+**Is there support available if I encounter issues with Aspose.PDF for Java?**  
+Yes, you can access community forums or contact Aspose's professional support for assistance.
 
 ## Resources
 

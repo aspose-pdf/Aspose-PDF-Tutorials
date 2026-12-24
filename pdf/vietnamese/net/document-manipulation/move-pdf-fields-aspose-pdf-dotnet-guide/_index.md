@@ -156,20 +156,20 @@ Bước tiếp theo là triển khai giải pháp này vào một dự án thự
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
 
-2. **Làm thế nào để di chuyển nhiều trường cùng một lúc?**
-   - Sử dụng `MoveField` phương pháp lặp đi lặp lại cho mỗi trường bạn muốn di chuyển.
+**Làm thế nào để di chuyển nhiều trường cùng một lúc?**  
+Sử dụng `MoveField` phương pháp lặp đi lặp lại cho mỗi trường bạn muốn di chuyển.
 
-3. **Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**
-   - Có, nhưng bạn sẽ cần cung cấp mật khẩu để truy cập và chỉnh sửa những tài liệu này.
+**Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**  
+Có, nhưng bạn sẽ cần cung cấp mật khẩu để truy cập và chỉnh sửa những tài liệu này.
 
-4. **Có mất chi phí nào khi sử dụng Aspose.PDF không?**
-   - Có bản dùng thử miễn phí; sau đó, bạn có thể chọn giấy phép tạm thời hoặc mua tùy theo nhu cầu của mình.
+**Có mất chi phí nào khi sử dụng Aspose.PDF không?**  
+Có bản dùng thử miễn phí; sau đó, bạn có thể chọn giấy phép tạm thời hoặc mua tùy theo nhu cầu của mình.
 
-5. **Aspose.PDF hỗ trợ những nền tảng nào?**
-   - Nó hỗ trợ nhiều môi trường .NET khác nhau bao gồm .NET Framework và .NET Core/5+.
+**Aspose.PDF hỗ trợ những nền tảng nào?**  
+Nó hỗ trợ nhiều môi trường .NET khác nhau bao gồm .NET Framework và .NET Core/5+.
 
 ## Tài nguyên
 

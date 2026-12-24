@@ -147,16 +147,20 @@ Nach diesem Tutorial erfahren Sie nun, wie Sie mit Aspose.PDF für .NET Bilder u
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.PDF?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen.
-2. **Kann ich einer PDF-Kopfzeile mehrere Bilder hinzufügen?**
-   - Ja, einfach zusätzliche erstellen `Image` Objekte und fügen Sie sie dem `header.Paragraphs`.
-3. **Was ist, wenn mein Bilddateipfad falsch ist?**
-   - Stellen Sie sicher, dass der von Ihnen angegebene Pfad korrekt ist und von der Laufzeitumgebung Ihrer Anwendung aus darauf zugegriffen werden kann.
-4. **Wie stelle ich sicher, dass die Seitenzahlen auf allen Seiten dynamisch aktualisiert werden?**
-   - Der `$p of $P` Syntax in der `TextFragment` sorgt für eine dynamische Aktualisierung jeder Seite.
-5. **Ist es möglich, die Schriftart und Größe des Seitenzahlentextes zu ändern?**
-   - Ja, passen Sie Ihre `TextFragment` mit verschiedenen Schriftarten und Größen unter Verwendung von Eigenschaften wie `txt.TextState.FontSize`.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.PDF?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen.
+
+**Kann ich einer PDF-Kopfzeile mehrere Bilder hinzufügen?**  
+Ja, einfach zusätzliche erstellen `Image` Objekte und fügen Sie sie dem `header.Paragraphs`.
+
+**Was ist, wenn mein Bilddateipfad falsch ist?**  
+Stellen Sie sicher, dass der von Ihnen angegebene Pfad korrekt ist und von der Laufzeitumgebung Ihrer Anwendung aus darauf zugegriffen werden kann.
+
+**Wie stelle ich sicher, dass die Seitenzahlen auf allen Seiten dynamisch aktualisiert werden?**  
+Der `$p of $P` Syntax in der `TextFragment` sorgt für eine dynamische Aktualisierung jeder Seite.
+
+**Ist es möglich, die Schriftart und Größe des Seitenzahlentextes zu ändern?**  
+Ja, passen Sie Ihre `TextFragment` mit verschiedenen Schriftarten und Größen unter Verwendung von Eigenschaften wie `txt.TextState.FontSize`.
 
 ## Ressourcen
 

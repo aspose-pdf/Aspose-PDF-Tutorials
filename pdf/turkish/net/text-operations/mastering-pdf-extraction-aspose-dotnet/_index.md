@@ -206,20 +206,20 @@ Artık Aspose.PDF for .NET kullanarak PDF'lerden metin ve resim çıkarma konusu
 
 ## SSS Bölümü
 
-1. **Şifre korumalı PDF'leri nasıl işlerim?**
-   - Ayarla `Password` mülkiyeti `PdfExtractor` Çıkarımdan önceki nesne.
+**Şifre korumalı PDF'leri nasıl işlerim?**  
+Ayarla `Password` mülkiyeti `PdfExtractor` Çıkarımdan önceki nesne.
 
-2. **Şifrelenmiş PDF'lerden metin çıkarabilir miyim?**
-   - Evet, içeriğe erişmek için doğru şifreyi girin.
+**Şifrelenmiş PDF'lerden metin çıkarabilir miyim?**  
+Evet, içeriğe erişmek için doğru şifreyi girin.
 
-3. **Resimler hangi formatlarda kaydedilebilir?**
-   - Parametreyi değiştirerek PNG veya BMP gibi farklı görüntü formatlarını kullanın `GetNextImage`.
+**Resimler hangi formatlarda kaydedilebilir?**  
+Parametreyi değiştirerek PNG veya BMP gibi farklı görüntü formatlarını kullanın `GetNextImage`.
 
-4. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - PDF'leri işlemeden önce akışları kullanın ve optimize edin.
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+PDF'leri işlemeden önce akışları kullanın ve optimize edin.
 
-5. **Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, geniş yelpazede .NET framework'lerini destekler.
+**Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, geniş yelpazede .NET framework'lerini destekler.
 
 ## Kaynaklar
 

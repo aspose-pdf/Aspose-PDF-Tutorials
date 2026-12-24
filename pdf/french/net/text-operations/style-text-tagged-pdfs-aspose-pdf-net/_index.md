@@ -139,16 +139,21 @@ Pour explorer davantage les possibilités d'Aspose.PDF, pensez à expérimenter 
 Nous vous encourageons à tester la solution présentée aujourd'hui dans vos projets et à voir comment elle peut améliorer vos processus de création de documents. Bon codage !
 
 ## Section FAQ
-1. **Comment puis-je m’assurer que mon PDF balisé est accessible ?**
-   - Utilisez des titres significatifs, des paramètres de langue et des balises structurées pour améliorer l'accessibilité.
-2. **Puis-je styliser plusieurs éléments de texte dans un seul paragraphe ?**
-   - Oui, vous pouvez appliquer différents styles à des portions de texte en utilisant `SpanElement`.
-3. **Quels sont les problèmes courants lors de la mise en forme du texte dans les fichiers PDF ?**
-   - Les problèmes courants incluent des codes de couleur ou des unités de taille de police incorrects ; assurez-vous que ces paramètres suivent le format correct.
-4. **Aspose.PDF est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge une large gamme de frameworks .NET et .NET Core.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visite [Forum PDF d'Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien de la communauté ou consultez la documentation officielle.
+
+**Comment puis-je m’assurer que mon PDF balisé est accessible ?**  
+Utilisez des titres significatifs, des paramètres de langue et des balises structurées pour améliorer l'accessibilité.
+
+**Puis-je styliser plusieurs éléments de texte dans un seul paragraphe ?**  
+Oui, vous pouvez appliquer différents styles à des portions de texte en utilisant `SpanElement`.
+
+**Quels sont les problèmes courants lors de la mise en forme du texte dans les fichiers PDF ?**  
+Les problèmes courants incluent des codes de couleur ou des unités de taille de police incorrects ; assurez-vous que ces paramètres suivent le format correct.
+
+**Aspose.PDF est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge une large gamme de frameworks .NET et .NET Core.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visite [Forum PDF d'Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien de la communauté ou consultez la documentation officielle.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/)

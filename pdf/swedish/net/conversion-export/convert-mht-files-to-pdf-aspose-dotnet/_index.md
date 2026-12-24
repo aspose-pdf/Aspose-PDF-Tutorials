@@ -175,20 +175,20 @@ Redo att testa det? Fördjupa dig i koden och börja konvertera dina MHT-filer i
 
 ## FAQ-sektion
 
-1. **Vad är en MHT-fil?**
-   - En MHT-fil är ett webbarkivformat som lagrar HTML-innehåll tillsammans med alla tillhörande resurser (som bilder, skript) i en enda fil.
+**Vad är en MHT-fil?**  
+En MHT-fil är ett webbarkivformat som lagrar HTML-innehåll tillsammans med alla tillhörande resurser (som bilder, skript) i en enda fil.
 
-2. **Hur felsöker jag konverteringsfel?**
-   - Kontrollera att sökvägarna är korrekta och se till att Aspose.PDF-biblioteket är korrekt installerat. Granska eventuella felmeddelanden för att hitta ledtrådar till vad som kan vara fel.
+**Hur felsöker jag konverteringsfel?**  
+Kontrollera att sökvägarna är korrekta och se till att Aspose.PDF-biblioteket är korrekt installerat. Granska eventuella felmeddelanden för att hitta ledtrådar till vad som kan vara fel.
 
-3. **Kan jag konvertera flera MHT-filer samtidigt?**
-   - Ja, du kan gå igenom en katalog med MHT-filer och tillämpa konverteringsprocessen på var och en.
+**Kan jag konvertera flera MHT-filer samtidigt?**  
+Ja, du kan gå igenom en katalog med MHT-filer och tillämpa konverteringsprocessen på var och en.
 
-4. **Finns det någon gräns för filstorlek eller antal sidor?**
-   - Aspose.PDF är robust men testa alltid med ditt specifika användningsfall för att säkerställa att prestandan förblir optimal.
+**Finns det någon gräns för filstorlek eller antal sidor?**  
+Aspose.PDF är robust men testa alltid med ditt specifika användningsfall för att säkerställa att prestandan förblir optimal.
 
-5. **Hur får jag en gratis testlicens för Aspose.PDF?**
-   - Besök [Aspose nedladdningssida](https://releases.aspose.com/pdf/net/) och följ instruktionerna för att hämta en testversion eller tillfällig licens.
+**Hur får jag en gratis testlicens för Aspose.PDF?**  
+Besök [Aspose nedladdningssida](https://releases.aspose.com/pdf/net/) och följ instruktionerna för att hämta en testversion eller tillfällig licens.
 
 ## Resurser
 

@@ -157,16 +157,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản khi sử dụng Asp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý luồng và bộ nhớ để ngăn chặn việc sử dụng tài nguyên quá mức.
-2. **Có thể sử dụng Aspose.PDF trong ứng dụng web không?**
-   - Có, nó có thể được tích hợp liền mạch vào các ứng dụng web dựa trên Java để xử lý phía máy chủ.
-3. **Tôi phải làm gì nếu một trường không xóa như mong đợi?**
-   - Đảm bảo tên trường là chính xác và kiểm tra xem có lỗi nào trong quá trình tải hoặc lưu tài liệu không.
-4. **Aspose.PDF có an toàn với luồng Java không?**
-   - Có, nó hỗ trợ các hoạt động đồng thời trên nhiều luồng.
-5. **Làm thế nào để chuyển đổi PDF sang các định dạng khác?**
-   - Sử dụng các phương pháp như `save` với các tham số định dạng phù hợp có trong tài liệu.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý luồng và bộ nhớ để ngăn chặn việc sử dụng tài nguyên quá mức.
+
+**Có thể sử dụng Aspose.PDF trong ứng dụng web không?**  
+Có, nó có thể được tích hợp liền mạch vào các ứng dụng web dựa trên Java để xử lý phía máy chủ.
+
+**Tôi phải làm gì nếu một trường không xóa như mong đợi?**  
+Đảm bảo tên trường là chính xác và kiểm tra xem có lỗi nào trong quá trình tải hoặc lưu tài liệu không.
+
+**Aspose.PDF có an toàn với luồng Java không?**  
+Có, nó hỗ trợ các hoạt động đồng thời trên nhiều luồng.
+
+**Làm thế nào để chuyển đổi PDF sang các định dạng khác?**  
+Sử dụng các phương pháp như `save` với các tham số định dạng phù hợp có trong tài liệu.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/java/)

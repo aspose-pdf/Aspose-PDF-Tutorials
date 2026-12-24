@@ -158,16 +158,20 @@ Ya domina la configuración de una licencia de recursos integrada para Aspose.PD
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si no se reconoce mi archivo de licencia?**
-   - Asegúrese de que esté correctamente incrustado y que las rutas sean precisas.
-2. **¿Puedo utilizar una licencia de prueba para producción?**
-   - No, compre una licencia comercial para uso en producción.
-3. **¿Cómo puedo solucionar problemas de licencia?**
-   - Verifique la consistencia del espacio de nombres de su proyecto y asegúrese de que el recurso esté configurado como "Recurso integrado".
-4. **¿Hay soporte si encuentro problemas?**
-   - Sí, visite los foros de soporte de Aspose o comuníquese con su servicio de atención al cliente.
-5. **¿Puedo integrar varias licencias en una aplicación?**
-   - Puede administrar diferentes archivos de licencia para varios componentes, pero normalmente uno por componente es suficiente.
+**¿Qué pasa si no se reconoce mi archivo de licencia?**  
+Asegúrese de que esté correctamente incrustado y que las rutas sean precisas.
+
+**¿Puedo utilizar una licencia de prueba para producción?**  
+No, compre una licencia comercial para uso en producción.
+
+**¿Cómo puedo solucionar problemas de licencia?**  
+Verifique la consistencia del espacio de nombres de su proyecto y asegúrese de que el recurso esté configurado como "Recurso integrado".
+
+**¿Hay soporte si encuentro problemas?**  
+Sí, visite los foros de soporte de Aspose o comuníquese con su servicio de atención al cliente.
+
+**¿Puedo integrar varias licencias en una aplicación?**  
+Puede administrar diferentes archivos de licencia para varios componentes, pero normalmente uno por componente es suficiente.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

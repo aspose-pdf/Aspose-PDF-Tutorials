@@ -142,16 +142,21 @@ Ya domina la exportación de datos de formularios PDF a XFDF con Aspose.PDF para
 - Explore las funciones adicionales que ofrece Aspose.PDF, como la manipulación o conversión de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.PDF gratis?**
-   - Sí, comience con una prueba gratuita y solicite una licencia temporal si es necesario.
-2. **¿Cómo manejo los PDF que no se pueden rellenar?**
-   - Los PDF no rellenables no se pueden exportar a XFDF porque carecen de campos de formulario. Asegúrese de que su PDF sea rellenable antes de intentar exportarlo.
-3. **¿A qué formatos de archivos puede convertir Aspose.PDF?**
-   - Además de PDF, Aspose.PDF admite varios formatos de documentos, incluidos Word y Excel.
-4. **¿La exportación de datos afecta al PDF original?**
-   - No, exportar no modifica el PDF original; extrae información sin alterar el archivo fuente.
-5. **¿Qué pasa si mi salida XFDF está vacía?**
-   - Asegúrese de que su PDF de entrada contenga campos de formulario con los datos ingresados. Los formularios vacíos o que no se pueden rellenar generan un XFDF vacío.
+
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Sí, comience con una prueba gratuita y solicite una licencia temporal si es necesario.
+
+**¿Cómo manejo los PDF que no se pueden rellenar?**  
+Los PDF no rellenables no se pueden exportar a XFDF porque carecen de campos de formulario. Asegúrese de que su PDF sea rellenable antes de intentar exportarlo.
+
+**¿A qué formatos de archivos puede convertir Aspose.PDF?**  
+Además de PDF, Aspose.PDF admite varios formatos de documentos, incluidos Word y Excel.
+
+**¿La exportación de datos afecta al PDF original?**  
+No, exportar no modifica el PDF original; extrae información sin alterar el archivo fuente.
+
+**¿Qué pasa si mi salida XFDF está vacía?**  
+Asegúrese de que su PDF de entrada contenga campos de formulario con los datos ingresados. Los formularios vacíos o que no se pueden rellenar generan un XFDF vacío.
 
 ## Recursos
 Para obtener más información y recursos, explora:

@@ -151,16 +151,21 @@ Büyük PDF'ler için performansı şu şekilde optimize edin:
 Aspose.PDF for .NET kullanarak PDF başlıklarınıza özel resim damgaları eklemeyi öğrendiniz. Kütüphaneyi kurmaktan dosya yollarını uygulamaya ve yönetmeye kadar, PDF'lerinizi profesyonel dokunuşlarla geliştirmeye başlamaya hazırsınız. Daha sonra PDF'leri birleştirme veya şifreleme gibi daha fazla özelliği keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF belgelerini düzenlemek için bir kütüphane.
-2. **Tüm sayfalar yerine belirli bir sayfaya nasıl resim damgası eklerim?**
-   - İstenilen erişim `Page` nesneden `pdfDocument.Pages` ve uygula `AddStamp`.
-3. **Aspose.PDF'yi ticari amaçlarla kullanabilir miyim?**
-   - Evet, satın alınmış lisansla veya geçici lisansla.
-4. **ImageStamp hangi görüntü formatlarını destekliyor?**
-   - JPEG, PNG, BMP vb. formatlar desteklenmektedir.
-5. **Belgeleri kaydederken dosya yolu hatalarını nasıl çözebilirim?**
-   - Çıktı dizininin mevcut olduğundan ve yolların doğru şekilde ayarlandığından emin olun.
+
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF belgelerini düzenlemek için bir kütüphane.
+
+**Tüm sayfalar yerine belirli bir sayfaya nasıl resim damgası eklerim?**  
+İstenilen erişim `Page` nesneden `pdfDocument.Pages` ve uygula `AddStamp`.
+
+**Aspose.PDF'yi ticari amaçlarla kullanabilir miyim?**  
+Evet, satın alınmış lisansla veya geçici lisansla.
+
+**ImageStamp hangi görüntü formatlarını destekliyor?**  
+JPEG, PNG, BMP vb. formatlar desteklenmektedir.
+
+**Belgeleri kaydederken dosya yolu hatalarını nasıl çözebilirim?**  
+Çıktı dizininin mevcut olduğundan ve yolların doğru şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

@@ -183,20 +183,20 @@ Langkah selanjutnya termasuk mengeksplorasi fungsionalitas lebih canggih yang di
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang dirancang untuk membuat, mengedit, dan memanipulasi berkas PDF secara terprogram menggunakan C#.
-   
-2. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, versi uji coba tersedia untuk menguji kemampuannya sebelum membeli.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang dirancang untuk membuat, mengedit, dan memanipulasi berkas PDF secara terprogram menggunakan C#.
 
-3. **Bagaimana cara menangani PDF besar secara efisien dengan Aspose.PDF?**
-   - Gunakan metode asinkron dan kelola memori dengan membuang objek setelah digunakan.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, versi uji coba tersedia untuk menguji kemampuannya sebelum membeli.
 
-4. **Apakah Aspose.PDF .NET kompatibel dengan semua versi .NET Framework?**
-   - Ya, ini mendukung berbagai versi .NET Framework dan .NET Core.
+**Bagaimana cara menangani PDF besar secara efisien dengan Aspose.PDF?**  
+Gunakan metode asinkron dan kelola memori dengan membuang objek setelah digunakan.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF untuk .NET?**
-   - Periksa [dokumentasi resmi](https://reference.aspose.com/pdf/net/) Dan [forum dukungan](https://forum.aspose.com/c/pdf/10).
+**Apakah Aspose.PDF .NET kompatibel dengan semua versi .NET Framework?**  
+Ya, ini mendukung berbagai versi .NET Framework dan .NET Core.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF untuk .NET?**  
+Periksa [dokumentasi resmi](https://reference.aspose.com/pdf/net/) Dan [forum dukungan](https://forum.aspose.com/c/pdf/10).
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

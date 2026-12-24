@@ -204,13 +204,17 @@ Genom att följa den här guiden har du nu kunskaperna att extrahera och skriva 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för Java?**
-   - Aspose.PDF för Java är ett omfattande bibliotek för att skapa, manipulera och konvertera PDF-dokument i Java-applikationer.
-2. **Kan jag extrahera text från skannade PDF-filer?**
-   - Ja, med hjälp av OCR-funktionen som tillhandahålls av Aspose.PDF kan du bearbeta skannade dokument för att extrahera textinnehåll.
-3. **Hur hanterar jag roterad text i mina PDF-filer?**
-   - De `TextFragmentState` Klassen ger information om rotationen av textfragment, så att du kan hantera och justera därefter.
-4. **Kostar det något att använda Aspose.PDF för Java?**
-   - En gratis provperiod är tillgänglig, men för full funktionalitet kan du överväga att köpa en licens eller skaffa en tillfällig.
-5. **Var kan jag hitta ytterligare resurser och support för Aspose.PDF?**
-   - Besök den officiella [Aspose-dokumentation](https://docs.aspose.com/pdf/java/) och communityforum för mer information och hjälp.
+**Vad är Aspose.PDF för Java?**  
+Aspose.PDF för Java är ett omfattande bibliotek för att skapa, manipulera och konvertera PDF-dokument i Java-applikationer.
+
+**Kan jag extrahera text från skannade PDF-filer?**  
+Ja, med hjälp av OCR-funktionen som tillhandahålls av Aspose.PDF kan du bearbeta skannade dokument för att extrahera textinnehåll.
+
+**Hur hanterar jag roterad text i mina PDF-filer?**  
+De `TextFragmentState` Klassen ger information om rotationen av textfragment, så att du kan hantera och justera därefter.
+
+**Kostar det något att använda Aspose.PDF för Java?**  
+En gratis provperiod är tillgänglig, men för full funktionalitet kan du överväga att köpa en licens eller skaffa en tillfällig.
+
+**Var kan jag hitta ytterligare resurser och support för Aspose.PDF?**  
+Besök den officiella [Aspose-dokumentation](https://docs.aspose.com/pdf/java/) och communityforum för mer information och hjälp.

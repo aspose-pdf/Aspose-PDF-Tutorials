@@ -118,20 +118,21 @@ Ha aprendido a eliminar eficazmente los archivos adjuntos de un PDF con Aspose.P
 ¡Pruebe implementar esta solución hoy y experimente los beneficios de primera mano!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF .NET?**
-   Aspose.PDF para .NET es una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos PDF mediante programación.
 
-2. **¿Cómo manejo archivos PDF grandes con archivos adjuntos usando Aspose.PDF?**
-   Para documentos grandes, considere procesarlos en fragmentos u optimizar el uso de la memoria mediante la eliminación adecuada de los objetos.
+**¿Qué es Aspose.PDF .NET?**  
+Aspose.PDF para .NET es una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos PDF mediante programación.
 
-3. **¿Puedo eliminar archivos adjuntos específicos de un PDF?**
-   Sí, usar `DeleteAttachment` especificando el nombre del archivo adjunto para apuntar a archivos individuales.
+**¿Cómo manejo archivos PDF grandes con archivos adjuntos usando Aspose.PDF?**  
+Para documentos grandes, considere procesarlos en fragmentos u optimizar el uso de la memoria mediante la eliminación adecuada de los objetos.
 
-4. **¿Cuáles son algunos problemas comunes al utilizar Aspose.PDF para .NET?**
-   Los desafíos comunes incluyen rutas de archivos incorrectas y problemas de compatibilidad de versiones.
+**¿Puedo eliminar archivos adjuntos específicos de un PDF?**  
+Sí, usar `DeleteAttachment` especificando el nombre del archivo adjunto para apuntar a archivos individuales.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.PDF?**
-   Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para guías completas y ejemplos.
+**¿Cuáles son algunos problemas comunes al utilizar Aspose.PDF para .NET?**  
+Los desafíos comunes incluyen rutas de archivos incorrectas y problemas de compatibilidad de versiones.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.PDF?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**:Explora la documentación detallada en [Referencia de Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

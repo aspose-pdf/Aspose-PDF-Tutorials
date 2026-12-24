@@ -131,16 +131,21 @@ Megtanultad, hogyan kell betölteni, végigmenni PDF oldalakon, és hogyan kell 
 Fedezze fel az Aspose.PDF további funkcióit, például a PDF-ek egyesítését, felosztását vagy titkosítását az alkalmazások további fejlesztése érdekében.
 
 ## GYIK szekció
-1. **Meg tudom változtatni csak bizonyos oldalak tájolását?**
-   - Igen, az oldalak egy részhalmazán keresztül, oldalszámok használatával iterálva.
-2. **Mi van, ha a dokumentumom kezdetben vegyes tájolású?**
-   - Feltételesen módosíthatja az egyes oldalak aktuális méretei alapján.
-3. **Hogyan kezeli az Aspose.PDF a nagyméretű dokumentumokat?**
-   - Hatékonyan kezeli a memóriát, de a nagyon nagy fájlok feldolgozását darabokban végzi.
-4. **Van mód a módosítások előnézetére a dokumentum mentése előtt?**
-   - Bár a közvetlen előnézet nem támogatott, mentheti az ideiglenes verziókat, és manuálisan is áttekintheti azokat.
-5. **Automatizálhatom ezt a folyamatot több PDF fájl esetében?**
-   - Feltétlenül! Kötegelt feldolgozás implementálása PDF fájlok egy könyvtárának végigfutásával.
+
+**Meg tudom változtatni csak bizonyos oldalak tájolását?**  
+Igen, az oldalak egy részhalmazán keresztül, oldalszámok használatával iterálva.
+
+**Mi van, ha a dokumentumom kezdetben vegyes tájolású?**  
+Feltételesen módosíthatja az egyes oldalak aktuális méretei alapján.
+
+**Hogyan kezeli az Aspose.PDF a nagyméretű dokumentumokat?**  
+Hatékonyan kezeli a memóriát, de a nagyon nagy fájlok feldolgozását darabokban végzi.
+
+**Van mód a módosítások előnézetére a dokumentum mentése előtt?**  
+Bár a közvetlen előnézet nem támogatott, mentheti az ideiglenes verziókat, és manuálisan is áttekintheti azokat.
+
+**Automatizálhatom ezt a folyamatot több PDF fájl esetében?**  
+Feltétlenül! Kötegelt feldolgozás implementálása PDF fájlok egy könyvtárának végigfutásával.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -145,16 +145,21 @@ Seguendo questa guida, hai imparato a impostare un URL per un pulsante di invio 
 Per approfondire ulteriormente, ti consigliamo di approfondire altre funzionalità offerte da Aspose.PDF, come la compilazione di moduli o la gestione delle annotazioni.
 
 ## Sezione FAQ
-1. **Qual è lo scopo di impostare un URL del pulsante di invio in un PDF?**
-   - Automatizza il processo di invio dei moduli incorporati nei PDF.
-2. **Posso usare questa funzionalità con qualsiasi editor PDF?**
-   - Questa specifica implementazione richiede Aspose.PDF per .NET.
-3. **Come posso risolvere i problemi se il pulsante Invia non funziona?**
-   - Verificare il nome del campo e il formato URL; controllare la connettività di rete.
-4. **Esiste un limite al numero di invii per documento?**
-   - Non ci sono limitazioni intrinseche, ma potrebbero applicarsi vincoli lato server.
-5. **Questa funzionalità può essere integrata con altri sistemi, come il software CRM?**
-   - Sì, configurando l'URL di invio all'endpoint API del tuo CRM.
+
+**Qual è lo scopo di impostare un URL del pulsante di invio in un PDF?**  
+Automatizza il processo di invio dei moduli incorporati nei PDF.
+
+**Posso usare questa funzionalità con qualsiasi editor PDF?**  
+Questa specifica implementazione richiede Aspose.PDF per .NET.
+
+**Come posso risolvere i problemi se il pulsante Invia non funziona?**  
+Verificare il nome del campo e il formato URL; controllare la connettività di rete.
+
+**Esiste un limite al numero di invii per documento?**  
+Non ci sono limitazioni intrinseche, ma potrebbero applicarsi vincoli lato server.
+
+**Questa funzionalità può essere integrata con altri sistemi, come il software CRM?**  
+Sì, configurando l'URL di invio all'endpoint API del tuo CRM.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

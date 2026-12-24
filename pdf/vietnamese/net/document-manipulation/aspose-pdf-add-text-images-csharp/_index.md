@@ -158,16 +158,21 @@ Bây giờ bạn đã thành thạo việc thêm các đoạn văn bản và hì
 Sẵn sàng nâng cao kỹ năng xử lý PDF của bạn lên một tầm cao mới? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thêm nhiều hình ảnh trực tiếp vào dòng không?**
-   - Có, bạn có thể thêm tuần tự nhiều đối tượng hình ảnh dưới dạng đoạn văn nội tuyến.
-2. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng các biện pháp quản lý bộ nhớ tốt nhất và cân nhắc tối ưu hóa cấu trúc tài liệu để tăng hiệu suất.
-3. **Có thể tự động sắp xếp văn bản theo tọa độ cụ thể không?**
-   - Hoàn toàn. Sử dụng `TextFragment.Position` thuộc tính để chỉ định vị trí chính xác trên một trang.
-4. **Tôi có thể sử dụng thư viện này với các ứng dụng đám mây không?**
-   - Có, Aspose.PDF tích hợp tốt với nhiều dịch vụ đám mây khác nhau và hỗ trợ hoạt động từ xa.
-5. **Có những lựa chọn cấp phép nào cho môi trường sản xuất?**
-   - Bạn có thể mua giấy phép thương mại hoặc khám phá các mô hình đăng ký thông qua [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
+
+**Tôi có thể thêm nhiều hình ảnh trực tiếp vào dòng không?**  
+Có, bạn có thể thêm tuần tự nhiều đối tượng hình ảnh dưới dạng đoạn văn nội tuyến.
+
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng các biện pháp quản lý bộ nhớ tốt nhất và cân nhắc tối ưu hóa cấu trúc tài liệu để tăng hiệu suất.
+
+**Có thể tự động sắp xếp văn bản theo tọa độ cụ thể không?**  
+Hoàn toàn. Sử dụng `TextFragment.Position` thuộc tính để chỉ định vị trí chính xác trên một trang.
+
+**Tôi có thể sử dụng thư viện này với các ứng dụng đám mây không?**  
+Có, Aspose.PDF tích hợp tốt với nhiều dịch vụ đám mây khác nhau và hỗ trợ hoạt động từ xa.
+
+**Có những lựa chọn cấp phép nào cho môi trường sản xuất?**  
+Bạn có thể mua giấy phép thương mại hoặc khám phá các mô hình đăng ký thông qua [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

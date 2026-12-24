@@ -178,14 +178,15 @@ tym samouczku sprawdziliśmy, jak skutecznie zarządzać kolejnością tabulacji
 Gotowy, aby przenieść swoje umiejętności zarządzania PDF na wyższy poziom? Spróbuj wdrożyć to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest kolejność tabulatorów w formularzach PDF?**
-   Kolejność tabulatorów odnosi się do kolejności, w jakiej użytkownicy uzyskują dostęp do pól formularza, gdy poruszają się po nich za pomocą klawisza Tab.
 
-2. **Czy mogę używać Aspose.PDF dla .NET z innymi językami programowania?**
-   Aspose.PDF oferuje podobną funkcjonalność na różnych platformach, ale ten samouczek dotyczy konkretnie środowisk C# i .NET.
+**Czym jest kolejność tabulatorów w formularzach PDF?**  
+Kolejność tabulatorów odnosi się do kolejności, w jakiej użytkownicy uzyskują dostęp do pól formularza, gdy poruszają się po nich za pomocą klawisza Tab.
 
-3. **Jak rozwiązać problem z zapisywaniem ustawień kolejności kart?**
-   Upewnij się, że dokument został zapisany po ustawieniu kolejności tabulacji. Sprawdź, czy nie wystąpiły jakieś błędy podczas operacji zapisywania lub potwierdź, że masz uprawnienia do zapisu w katalogu wyjściowym.
+**Czy mogę używać Aspose.PDF dla .NET z innymi językami programowania?**  
+Aspose.PDF oferuje podobną funkcjonalność na różnych platformach, ale ten samouczek dotyczy konkretnie środowisk C# i .NET.
 
-4. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
-   Choć dostępna jest bezpłatna wersja próbna, pełna funkcjonalność wymaga zakupu licencji lub uzyskania licencji tymczasowej od [Strona Aspose'a](https://purchase.aspose.com/).
+**Jak rozwiązać problem z zapisywaniem ustawień kolejności kart?**  
+Upewnij się, że dokument został zapisany po ustawieniu kolejności tabulacji. Sprawdź, czy nie wystąpiły jakieś błędy podczas operacji zapisywania lub potwierdź, że masz uprawnienia do zapisu w katalogu wyjściowym.
+
+**Czy korzystanie z Aspose.PDF jest bezpłatne?**  
+Choć dostępna jest bezpłatna wersja próbna, pełna funkcjonalność wymaga zakupu licencji lub uzyskania licencji tymczasowej od [Strona Aspose'a](https://purchase.aspose.com/).

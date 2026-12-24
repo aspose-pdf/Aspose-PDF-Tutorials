@@ -134,16 +134,21 @@ Du har nu lärt dig hur du extraherar bokmärken från PDF-filer med hjälp av A
 Utforska andra funktioner i Aspose.PDF, som att redigera eller lägga till bokmärken, och överväg att integrera din lösning i större system för förbättrad automatisering av arbetsflöden.
 
 ## FAQ-sektion
-1. **Vad är ett bokmärke i en PDF?**
-   - Ett bokmärke fungerar som en interaktiv länk till specifika avsnitt i ett PDF-dokument.
-2. **Kan jag extrahera bokmärken från krypterade PDF-filer?**
-   - Ja, men du behöver lämpliga behörigheter eller dekrypteringsnyckel.
-3. **Hur hanterar jag fel under extraktion?**
-   - Implementera try-catch-block och kontrollera Aspose.PDF:s dokumentation för felkoder och hanteringstekniker.
-4. **Är det möjligt att ändra befintliga bokmärken?**
-   - Absolut! Använd `EditBookmark` metoder som finns tillgängliga i PdfBookmarkEditor-klassen.
-5. **Kan Aspose.PDF hantera batchbehandling av flera PDF-filer?**
-   - Ja, du kan loopa igenom en filkatalog och tillämpa extraheringslogiken på varje dokument.
+
+**Vad är ett bokmärke i en PDF?**  
+Ett bokmärke fungerar som en interaktiv länk till specifika avsnitt i ett PDF-dokument.
+
+**Kan jag extrahera bokmärken från krypterade PDF-filer?**  
+Ja, men du behöver lämpliga behörigheter eller dekrypteringsnyckel.
+
+**Hur hanterar jag fel under extraktion?**  
+Implementera try-catch-block och kontrollera Aspose.PDF:s dokumentation för felkoder och hanteringstekniker.
+
+**Är det möjligt att ändra befintliga bokmärken?**  
+Absolut! Använd `EditBookmark` metoder som finns tillgängliga i PdfBookmarkEditor-klassen.
+
+**Kan Aspose.PDF hantera batchbehandling av flera PDF-filer?**  
+Ja, du kan loopa igenom en filkatalog och tillämpa extraheringslogiken på varje dokument.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

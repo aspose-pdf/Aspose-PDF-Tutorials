@@ -135,16 +135,21 @@ Könyvjelzők létrehozása PDF-ben jelentősen javítja a dokumentumok navigác
 A következő lépések magukban foglalhatják további PDF-manipulációs lehetőségek feltárását vagy a könyvjelzők létrehozásának automatizálását nagyméretű dokumentumkészletek esetén.
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.PDF használatát?**
-   - Kezdje a könyvtár NuGet-en keresztüli telepítésével és egy ingyenes próbalicenc igénylésével.
-2. **Létrehozhatók könyvjelzők kötegekben?**
-   - Igen, ciklusok segítségével programozottan több dokumentumon vagy könyvjelzőbejegyzésen is végigmehet.
-3. **Mi van, ha a PDF-em titkosítva van?**
-   - Az Aspose.PDF visszafejtési metódusait használd a titkosított fájlok kezeléséhez a szerkesztés előtt.
-4. **Hogyan oldhatom meg a nagy PDF-fájlok teljesítményproblémáit?**
-   - Optimalizálás a memória hatékony kezelésével és a könyvjelzők korlátozásával a nagyon nagy dokumentumokban.
-5. **Hol találok további támogatást vagy dokumentációt?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
+
+**Hogyan kezdhetem el az Aspose.PDF használatát?**  
+Kezdje a könyvtár NuGet-en keresztüli telepítésével és egy ingyenes próbalicenc igénylésével.
+
+**Létrehozhatók könyvjelzők kötegekben?**  
+Igen, ciklusok segítségével programozottan több dokumentumon vagy könyvjelzőbejegyzésen is végigmehet.
+
+**Mi van, ha a PDF-em titkosítva van?**  
+Az Aspose.PDF visszafejtési metódusait használd a titkosított fájlok kezeléséhez a szerkesztés előtt.
+
+**Hogyan oldhatom meg a nagy PDF-fájlok teljesítményproblémáit?**  
+Optimalizálás a memória hatékony kezelésével és a könyvjelzők korlátozásával a nagyon nagy dokumentumokban.
+
+**Hol találok további támogatást vagy dokumentációt?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

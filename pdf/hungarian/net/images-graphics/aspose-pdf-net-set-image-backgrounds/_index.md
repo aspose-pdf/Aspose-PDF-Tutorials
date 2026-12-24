@@ -147,20 +147,20 @@ Fedezze fel az Aspose.PDF egyéb funkcióit, például a szövegszerkesztést va
 
 ## GYIK szekció (H2)
 
-1. **Használhatom ezt a funkciót egy webes alkalmazásban?**
-   Igen, az Aspose.PDF zökkenőmentesen integrálható ASP.NET alkalmazásokba.
+**Használhatom ezt a funkciót egy webes alkalmazásban?**  
+Igen, az Aspose.PDF zökkenőmentesen integrálható ASP.NET alkalmazásokba.
 
-2. **Lehetséges minden oldalhoz külön hátteret beállítani?**
-   Feltétlenül! Konfigurálja a `BackgroundArtifact` külön-külön minden oldalhoz.
+**Lehetséges minden oldalhoz külön hátteret beállítani?**  
+Feltétlenül! Konfigurálja a `BackgroundArtifact` külön-külön minden oldalhoz.
 
-3. **Milyen képformátumok támogatottak háttérként?**
-   JPEG, PNG és BMP formátumok támogatottak. Győződjön meg róla, hogy a képei kompatibilisek az Aspose.PDF fájllal.
+**Milyen képformátumok támogatottak háttérként?**  
+JPEG, PNG és BMP formátumok támogatottak. Győződjön meg róla, hogy a képei kompatibilisek az Aspose.PDF fájllal.
 
-4. **Hogyan kezeljem a licencelést, ha a projektem éles üzembe kerül?**
-   Vásároljon licencet a teljes hozzáféréshez az összes funkcióhoz korlátozások és vízjelek nélkül.
+**Hogyan kezeljem a licencelést, ha a projektem éles üzembe kerül?**  
+Vásároljon licencet a teljes hozzáféréshez az összes funkcióhoz korlátozások és vízjelek nélkül.
 
-5. **Automatizálható ez kötegelt feldolgozásban?**
-   Igen, automatizálja a folyamatot szkripteléssel és az Aspose.PDF átfogó API-jának használatával.
+**Automatizálható ez kötegelt feldolgozásban?**  
+Igen, automatizálja a folyamatot szkripteléssel és az Aspose.PDF átfogó API-jának használatával.
 
 ## Erőforrás
 

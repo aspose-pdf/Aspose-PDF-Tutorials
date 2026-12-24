@@ -134,16 +134,21 @@ Selamat! Anda telah mempelajari cara mengekstrak gambar dari PDF menggunakan Asp
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Pelajari dokumentasi Aspose.PDF untuk fungsi yang lebih canggih!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF for .NET digunakan?**
-   - Ini adalah pustaka yang tangguh untuk membuat, memodifikasi, dan mengekstrak konten dari dokumen PDF secara terprogram.
-2. **Bisakah saya mengekstrak gambar dari semua halaman sekaligus?**
-   - Ya, ulangi setiap halaman dan sumber dayanya untuk mengambil semua gambar.
-3. **Apakah ada batasan jumlah gambar yang diekstraksi sekaligus?**
-   - Tidak ada batasan khusus, tetapi pertimbangkan dampak kinerja dengan file besar atau banyak ekstraksi.
-4. **Bagaimana cara menangani PDF yang terenkripsi?**
-   - Gunakan fitur dekripsi Aspose.PDF sebelum mencoba mengekstrak konten dari dokumen yang dilindungi.
-5. **Bisakah ini diintegrasikan ke aplikasi yang sudah ada?**
-   - Tentu saja! Aspose.PDF dirancang untuk integrasi yang lancar ke dalam berbagai lingkungan .NET.
+
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah pustaka yang tangguh untuk membuat, memodifikasi, dan mengekstrak konten dari dokumen PDF secara terprogram.
+
+**Bisakah saya mengekstrak gambar dari semua halaman sekaligus?**  
+Ya, ulangi setiap halaman dan sumber dayanya untuk mengambil semua gambar.
+
+**Apakah ada batasan jumlah gambar yang diekstraksi sekaligus?**  
+Tidak ada batasan khusus, tetapi pertimbangkan dampak kinerja dengan file besar atau banyak ekstraksi.
+
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Gunakan fitur dekripsi Aspose.PDF sebelum mencoba mengekstrak konten dari dokumen yang dilindungi.
+
+**Bisakah ini diintegrasikan ke aplikasi yang sudah ada?**  
+Tentu saja! Aspose.PDF dirancang untuk integrasi yang lancar ke dalam berbagai lingkungan .NET.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

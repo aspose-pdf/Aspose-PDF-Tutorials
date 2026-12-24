@@ -134,16 +134,21 @@ U hebt nu geleerd hoe u bladwijzers uit PDF-bestanden kunt extraheren met Aspose
 Ontdek andere functies van Aspose.PDF, zoals bewerken of bladwijzers toevoegen, en overweeg om uw oplossing te integreren in grotere systemen voor verbeterde workflowautomatisering.
 
 ## FAQ-sectie
-1. **Wat is een bladwijzer in een PDF?**
-   - Een bladwijzer fungeert als een interactieve link naar specifieke secties in een PDF-document.
-2. **Kan ik bladwijzers uit versleutelde PDF's halen?**
-   - Ja, maar u hebt wel de juiste machtigingen of decoderingssleutel nodig.
-3. **Hoe ga ik om met fouten tijdens het extraheren?**
-   - Implementeer try-catch-blokken en raadpleeg de documentatie van Aspose.PDF voor foutcodes en afhandelingstechnieken.
-4. **Is het mogelijk om bestaande bladwijzers te wijzigen?**
-   - Absoluut! Gebruik `EditBookmark` methoden die beschikbaar zijn in de klasse PdfBookmarkEditor.
-5. **Kan Aspose.PDF batchverwerking van meerdere PDF's verwerken?**
-   - Ja, u kunt door een map met bestanden heen loopen en de extractielogica op elk document toepassen.
+
+**Wat is een bladwijzer in een PDF?**  
+Een bladwijzer fungeert als een interactieve link naar specifieke secties in een PDF-document.
+
+**Kan ik bladwijzers uit versleutelde PDF's halen?**  
+Ja, maar u hebt wel de juiste machtigingen of decoderingssleutel nodig.
+
+**Hoe ga ik om met fouten tijdens het extraheren?**  
+Implementeer try-catch-blokken en raadpleeg de documentatie van Aspose.PDF voor foutcodes en afhandelingstechnieken.
+
+**Is het mogelijk om bestaande bladwijzers te wijzigen?**  
+Absoluut! Gebruik `EditBookmark` methoden die beschikbaar zijn in de klasse PdfBookmarkEditor.
+
+**Kan Aspose.PDF batchverwerking van meerdere PDF's verwerken?**  
+Ja, u kunt door een map met bestanden heen loopen en de extractielogica op elk document toepassen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

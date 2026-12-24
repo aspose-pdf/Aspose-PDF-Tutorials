@@ -164,20 +164,20 @@ Untuk lebih mengeksplorasi kemampuan Aspose.PDF, pertimbangkan untuk menyelaminy
 
 ## Bagian FAQ
 
-1. **Bisakah saya membuat penanda buku dalam PDF tanpa menggunakan kode?**
-   - Ya, banyak editor PDF menyediakan opsi pembuatan penanda buku berbasis GUI, tetapi pengkodean menawarkan lebih banyak fleksibilitas untuk otomatisasi.
+**Bisakah saya membuat penanda buku dalam PDF tanpa menggunakan kode?**  
+Ya, banyak editor PDF menyediakan opsi pembuatan penanda buku berbasis GUI, tetapi pengkodean menawarkan lebih banyak fleksibilitas untuk otomatisasi.
 
-2. **Bagaimana cara menangani dokumen besar secara efisien dengan Aspose.PDF?**
-   - Memproses dokumen dalam potongan-potongan dan membuang objek dengan segera untuk menghemat memori.
+**Bagaimana cara menangani dokumen besar secara efisien dengan Aspose.PDF?**  
+Memproses dokumen dalam potongan-potongan dan membuang objek dengan segera untuk menghemat memori.
 
-3. **Apa manfaat menggunakan penanda halaman bersarang?**
-   - Mereka menawarkan struktur hierarkis yang meningkatkan navigasi, terutama dalam dokumen yang kompleks.
+**Apa manfaat menggunakan penanda halaman bersarang?**  
+Mereka menawarkan struktur hierarkis yang meningkatkan navigasi, terutama dalam dokumen yang kompleks.
 
-4. **Apakah mungkin untuk memperbarui penanda yang ada?**
-   - Ya, Anda dapat mengubah properti penanda seperti judul dan tujuan secara terprogram.
+**Apakah mungkin untuk memperbarui penanda yang ada?**  
+Ya, Anda dapat mengubah properti penanda seperti judul dan tujuan secara terprogram.
 
-5. **Bisakah saya mengekspor penanda buku ke format lain?**
-   - Sementara Aspose.PDF berfokus pada pengelolaan PDF, mengekspor data mungkin memerlukan pemrosesan atau alat tambahan.
+**Bisakah saya mengekspor penanda buku ke format lain?**  
+Sementara Aspose.PDF berfokus pada pengelolaan PDF, mengekspor data mungkin memerlukan pemrosesan atau alat tambahan.
 
 ## Sumber daya
 

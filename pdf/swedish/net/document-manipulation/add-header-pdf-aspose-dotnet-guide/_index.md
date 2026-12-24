@@ -149,20 +149,21 @@ Du har lärt dig hur du skapar och lägger till en rubrik i ett PDF-dokument med
 Redo att testa det? Börja med att implementera de medföljande kodavsnitten och se hur de passar in i dina projekt!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd NuGet Package Manager, .NET CLI eller Package Manager-konsolen enligt den här guiden.
 
-2. **Kan jag använda Aspose.PDF utan att köpa en licens omedelbart?**
-   - Ja, börja med en gratis provperiod eller tillfällig licens för att utvärdera dess funktioner.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd NuGet Package Manager, .NET CLI eller Package Manager-konsolen enligt den här guiden.
 
-3. **Vad händer om mina rubrikelement överlappar varandra i PDF-filen?**
-   - Justera dimensioner och positionering med hjälp av egenskaper som `FixWidth` och `FixHeight`.
+**Kan jag använda Aspose.PDF utan att köpa en licens omedelbart?**  
+Ja, börja med en gratis provperiod eller tillfällig licens för att utvärdera dess funktioner.
 
-4. **Hur kan jag lägga till dynamisk data i rubriker?**
-   - Använd variabler i din kod för att infoga dynamiskt innehåll i textfragment eller bilder.
+**Vad händer om mina rubrikelement överlappar varandra i PDF-filen?**  
+Justera dimensioner och positionering med hjälp av egenskaper som `FixWidth` och `FixHeight`.
 
-5. **Är det möjligt att ta bort en header efter att man lagt till den?**
-   - Ja, ange sidans Header-egenskap till null om du behöver ta bort den senare.
+**Hur kan jag lägga till dynamisk data i rubriker?**  
+Använd variabler i din kod för att infoga dynamiskt innehåll i textfragment eller bilder.
+
+**Är det möjligt att ta bort en header efter att man lagt till den?**  
+Ja, ange sidans Header-egenskap till null om du behöver ta bort den senare.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

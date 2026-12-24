@@ -141,20 +141,20 @@ Kísérletezzen olyan fejlettebb funkciókkal, mint az új könyvjelzők létreh
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a fent leírtak szerint.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a .NET CLI-t, a csomagkezelőt vagy a NuGet felhasználói felületét a fent leírtak szerint.
 
-2. **Frissíthetem a könyvjelzőket licenc nélkül?**
-   - Igen, az ideiglenes licenc használata teljes funkcionalitási hozzáférést biztosít teszteléshez.
+**Frissíthetem a könyvjelzőket licenc nélkül?**  
+Igen, az ideiglenes licenc használata teljes funkcionalitási hozzáférést biztosít teszteléshez.
 
-3. **Milyen gyakori hibák fordulnak elő könyvjelzők frissítésekor?**
-   - A mentési műveletek során ügyeljen a helyes indexelésre és ellenőrizze a fájlengedélyeket.
+**Milyen gyakori hibák fordulnak elő könyvjelzők frissítésekor?**  
+A mentési műveletek során ügyeljen a helyes indexelésre és ellenőrizze a fájlengedélyeket.
 
-4. **Az Aspose.PDF .NET kompatibilis a .NET Core összes verziójával?**
-   - Általában kompatibilis a .NET 4.6.1-es vagy újabb verziójával, beleértve a .NET Core/5+-t is.
+**Az Aspose.PDF .NET kompatibilis a .NET Core összes verziójával?**  
+Általában kompatibilis a .NET 4.6.1-es vagy újabb verziójával, beleértve a .NET Core/5+-t is.
 
-5. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Alkalmazzon memóriakezelési gyakorlatokat és kötegelt feldolgozási technikákat.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Alkalmazzon memóriakezelési gyakorlatokat és kötegelt feldolgozási technikákat.
 
 ## Erőforrás
 

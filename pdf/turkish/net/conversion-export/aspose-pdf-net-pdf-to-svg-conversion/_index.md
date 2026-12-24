@@ -128,16 +128,20 @@ Daha sonra Aspose.PDF'nin diğer özelliklerini keşfedin veya uygulamanızın y
 
 ## SSS Bölümü
 
-1. **SVG nedir?**
-   - Ölçeklenebilir Vektör Grafikleri (SVG), etkileşimi ve animasyonu destekleyen XML tabanlı vektör görüntüleridir.
-2. **Birden fazla sayfadan oluşan PDF'leri tek bir SVG dosyasına dönüştürebilir miyim?**
-   - Aspose.PDF her sayfayı ayrı bir SVG olarak kaydeder, ancak bunları ek araçlar veya komut dosyaları kullanarak birleştirebilirsiniz.
-3. **Çıktı SVG kalitesini özelleştirmek mümkün mü?**
-   - Evet, ayarları şu şekilde düzenleyin: `SvgSaveOptions` çözünürlük ve kaliteyi etkileyen diğer parametreler için.
-4. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   - Gerekirse dönüştürmeden önce Aspose.PDF'nin şifre çözme özelliğini kullanarak bir parola sağlayın.
-5. **Bu ticari uygulamalarda kullanılabilir mi?**
-   - Kesinlikle. Üretim ortamlarına dağıtım yaparken Aspose'dan uygun lisansa sahip olduğunuzdan emin olun.
+**SVG nedir?**  
+Ölçeklenebilir Vektör Grafikleri (SVG), etkileşimi ve animasyonu destekleyen XML tabanlı vektör görüntüleridir.
+
+**Birden fazla sayfadan oluşan PDF'leri tek bir SVG dosyasına dönüştürebilir miyim?**  
+Aspose.PDF her sayfayı ayrı bir SVG olarak kaydeder, ancak bunları ek araçlar veya komut dosyaları kullanarak birleştirebilirsiniz.
+
+**Çıktı SVG kalitesini özelleştirmek mümkün mü?**  
+Evet, ayarları şu şekilde düzenleyin: `SvgSaveOptions` çözünürlük ve kaliteyi etkileyen diğer parametreler için.
+
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+Gerekirse dönüştürmeden önce Aspose.PDF'nin şifre çözme özelliğini kullanarak bir parola sağlayın.
+
+**Bu ticari uygulamalarda kullanılabilir mi?**  
+Kesinlikle. Üretim ortamlarına dağıtım yaparken Aspose'dan uygun lisansa sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

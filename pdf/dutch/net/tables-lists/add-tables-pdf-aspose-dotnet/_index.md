@@ -179,9 +179,12 @@ In deze tutorial hebben we behandeld hoe je Aspose.PDF voor .NET kunt gebruiken 
 Als u de mogelijkheden van Aspose.PDF verder wilt ontdekken, kunt u de documentatie doornemen of experimenteren met extra functies, zoals het samenvoegen van PDF-bestanden of het bewerken van tekstinhoud.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Aspose.PDF voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch PDF-documenten kunnen maken en bewerken in .NET-omgevingen.
-2. **Kan ik tabelranden verder aanpassen?**
-   - Ja, u kunt de randstijlen, breedtes en kleuren aanpassen met behulp van de `BorderInfo` klasse voor meer maatwerk.
-3. **Is het mogelijk om tabellen aan meerdere pagina's toe te voegen?**
-   - Absoluut! Je kunt over meerdere pagina's itereren en indien nodig tabellen toevoegen.
+
+**Wat is Aspose.PDF voor .NET?**  
+Aspose.PDF voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch PDF-documenten kunnen maken en bewerken in .NET-omgevingen.
+
+**Kan ik tabelranden verder aanpassen?**  
+Ja, u kunt de randstijlen, breedtes en kleuren aanpassen met behulp van de `BorderInfo` klasse voor meer maatwerk.
+
+**Is het mogelijk om tabellen aan meerdere pagina's toe te voegen?**  
+Absoluut! Je kunt over meerdere pagina's itereren en indien nodig tabellen toevoegen.

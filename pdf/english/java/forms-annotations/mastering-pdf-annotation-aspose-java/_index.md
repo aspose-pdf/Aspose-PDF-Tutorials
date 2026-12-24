@@ -156,20 +156,20 @@ By now, you should have a solid understanding of how to open and loop through PD
 
 ## FAQ Section
 
-1. **What is Aspose.PDF?**
-   - Aspose.PDF for Java is a library that allows developers to create, manipulate, and convert PDF files within Java applications.
+**What is Aspose.PDF?**  
+Aspose.PDF for Java is a library that allows developers to create, manipulate, and convert PDF files within Java applications.
 
-2. **How do I handle licenses in Aspose.PDF?**
-   - You can apply for a temporary license or purchase one via the [purchase portal](https://purchase.aspose.com/buy).
+**How do I handle licenses in Aspose.PDF?**  
+You can apply for a temporary license or purchase one via the [purchase portal](https://purchase.aspose.com/buy).
 
-3. **Can I process multiple pages at once?**
-   - Yes, you can iterate through each page and access annotations similarly to how we processed the first page.
+**Can I process multiple pages at once?**  
+Yes, you can iterate through each page and access annotations similarly to how we processed the first page.
 
-4. **Is Aspose.PDF Java open-source?**
-   - No, it is a commercial library with free trials available for evaluation purposes.
+**Is Aspose.PDF Java open-source?**  
+No, it is a commercial library with free trials available for evaluation purposes.
 
-5. **How do I contribute to or report issues in Aspose.PDF?**
-   - For support and feedback, visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
+**How do I contribute to or report issues in Aspose.PDF?**  
+For support and feedback, visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 ## Resources
 

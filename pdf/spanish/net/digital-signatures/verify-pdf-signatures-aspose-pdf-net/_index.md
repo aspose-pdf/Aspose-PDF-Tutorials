@@ -113,16 +113,21 @@ En esta guía, ha aprendido a verificar firmas digitales en archivos PDF con Asp
 Ahora que ya sabe cómo verificar firmas PDF, intente implementar estas soluciones en su próximo proyecto. Para más información y documentación detallada, visite [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una firma digital?**
-   - Una firma digital garantiza la autenticidad de los documentos electrónicos.
-2. **¿Puedo verificar múltiples firmas en un documento?**
-   - Sí, usar `ContainsSignature` para comprobar si hay firmas antes de verificar las específicas.
-3. **¿Cómo manejo las excepciones durante la verificación?**
-   - Utilice bloques try-catch para gestionar y registrar errores potenciales de manera elegante.
-4. **¿Cuáles son los beneficios de utilizar Aspose.PDF?**
-   - Ofrece capacidades integrales de manipulación de PDF, incluida la verificación de firma.
-5. **¿Existe un límite en la cantidad de documentos que puedo procesar?**
-   - Si bien no existe un límite inherente, el rendimiento puede variar según los recursos del sistema y el tamaño del documento.
+
+**¿Qué es una firma digital?**  
+Una firma digital garantiza la autenticidad de los documentos electrónicos.
+
+**¿Puedo verificar múltiples firmas en un documento?**  
+Sí, usar `ContainsSignature` para comprobar si hay firmas antes de verificar las específicas.
+
+**¿Cómo manejo las excepciones durante la verificación?**  
+Utilice bloques try-catch para gestionar y registrar errores potenciales de manera elegante.
+
+**¿Cuáles son los beneficios de utilizar Aspose.PDF?**  
+Ofrece capacidades integrales de manipulación de PDF, incluida la verificación de firma.
+
+**¿Existe un límite en la cantidad de documentos que puedo procesar?**  
+Si bien no existe un límite inherente, el rendimiento puede variar según los recursos del sistema y el tamaño del documento.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

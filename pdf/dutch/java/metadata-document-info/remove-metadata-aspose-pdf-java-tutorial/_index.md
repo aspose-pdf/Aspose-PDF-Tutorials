@@ -109,16 +109,21 @@ In deze tutorial heb je geleerd hoe je specifieke metadata uit PDF-bestanden ver
 **Volgende stappen:** Probeer deze oplossing te implementeren in een voorbeeldproject om uw begrip te vergroten. Experimenteer met andere metadatavelden en observeer hoe deze de structuur en grootte van uw document beïnvloeden.
 
 ## FAQ-sectie
-1. **Kan ik alle metadata uit een PDF verwijderen?**
-   - Ja, u kunt door alle vermeldingen heen lussen met `doc.getMetadata().itemNames()` en verwijder ze elk door te bellen `removeItemByKey`.
-2. **Is Aspose.PDF voor Java gratis te gebruiken?**
-   - U kunt een gratis proefversie downloaden om te evalueren. Voor volledige functionaliteit in productieomgevingen is een aankoop vereist.
-3. **Hoe verifieer ik het verwijderen van metadata?**
-   - Gebruik PDF-lezers zoals Adobe Acrobat of online hulpmiddelen om de eigenschappen van het document te controleren en ervoor te zorgen dat bepaalde vermeldingen niet meer aanwezig zijn.
-4. **Wat als de bibliotheekversie verandert?**
-   - Raadpleeg altijd de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) voor de laatste updates over versiecompatibiliteit en nieuwe functies.
-5. **Kan ik Aspose.PDF gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor verschillende platforms, waaronder .NET, C++, Android en meer. Bekijk hun [officiële site](https://products.aspose.com/pdf) voor details.
+
+**Kan ik alle metadata uit een PDF verwijderen?**  
+Ja, u kunt door alle vermeldingen heen lussen met `doc.getMetadata().itemNames()` en verwijder ze elk door te bellen `removeItemByKey`.
+
+**Is Aspose.PDF voor Java gratis te gebruiken?**  
+U kunt een gratis proefversie downloaden om te evalueren. Voor volledige functionaliteit in productieomgevingen is een aankoop vereist.
+
+**Hoe verifieer ik het verwijderen van metadata?**  
+Gebruik PDF-lezers zoals Adobe Acrobat of online hulpmiddelen om de eigenschappen van het document te controleren en ervoor te zorgen dat bepaalde vermeldingen niet meer aanwezig zijn.
+
+**Wat als de bibliotheekversie verandert?**  
+Raadpleeg altijd de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) voor de laatste updates over versiecompatibiliteit en nieuwe functies.
+
+**Kan ik Aspose.PDF gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor verschillende platforms, waaronder .NET, C++, Android en meer. Bekijk hun [officiële site](https://products.aspose.com/pdf) voor details.
 
 ## Bronnen
 - **Documentatie:** Gedetailleerde API-referenties zijn te vinden op de [Aspose PDF Java-documentatiepagina](https://reference.aspose.com/pdf/java/).

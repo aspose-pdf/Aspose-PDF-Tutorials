@@ -145,20 +145,20 @@ Daha fazla keşif için Aspose.PDF'nin kapsamlı özelliklerini daha derinlemesi
 
 ## SSS Bölümü (H2)
 
-1. **Birden fazla sayfayı aynı anda dönüştürebilir miyim?**
-   - Evet, döngüden geç `pdfDocument.Pages` birden fazla sayfayı işlemek için koleksiyon.
-   
-2. **Çıktı formatını nasıl değiştirebilirim?**
-   - Farklı cihaz sınıfları kullanın: `JpegDevice`, `TiffDevice`, vb. diğer formatlar için.
+**Birden fazla sayfayı aynı anda dönüştürebilir miyim?**  
+Evet, döngüden geç `pdfDocument.Pages` birden fazla sayfayı işlemek için koleksiyon.
 
-3. **Sistemimde varsayılan yazı tipi yoksa ne olur?**
-   - Belirtilen yazı tipinin uygulamanıza yüklendiğinden veya yerleştirildiğinden emin olun.
+**Çıktı formatını nasıl değiştirebilirim?**  
+Farklı cihaz sınıfları kullanın: `JpegDevice`, `TiffDevice`, vb. diğer formatlar için.
 
-4. **Dönüşüm hızını nasıl artırabilirim?**
-   - Çözünürlük ayarlarını dikkatli bir şekilde artırın ve mümkün olduğunda belgeleri toplu olarak işleyin.
+**Sistemimde varsayılan yazı tipi yoksa ne olur?**  
+Belirtilen yazı tipinin uygulamanıza yüklendiğinden veya yerleştirildiğinden emin olun.
 
-5. **Aspose.PDF .NET'i kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut, ancak sınırlama olmaksızın tam işlevsellik için lisans gerekiyor.
+**Dönüşüm hızını nasıl artırabilirim?**  
+Çözünürlük ayarlarını dikkatli bir şekilde artırın ve mümkün olduğunda belgeleri toplu olarak işleyin.
+
+**Aspose.PDF .NET'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut, ancak sınırlama olmaksızın tam işlevsellik için lisans gerekiyor.
 
 ## Kaynaklar
 

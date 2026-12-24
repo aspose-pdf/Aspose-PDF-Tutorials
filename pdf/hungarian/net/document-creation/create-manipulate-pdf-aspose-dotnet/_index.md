@@ -168,16 +168,21 @@ Most már megismerkedtél azzal, hogyan hozhatsz létre PDF dokumentumokat speci
 **Következő lépések**Kísérletezz különböző elemek egyetlen dokumentumban történő kombinálásával, vagy integráld ezt a funkciót a meglévő alkalmazásaidba. Ne habozz felfedezni a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) a fejlettebb funkciókért és képességekért.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, kezelését és konvertálását .NET alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt?**
-   - Telepítheted a .NET CLI-n, a Package Manager Console-on vagy a NuGet Package Manager felhasználói felületén keresztül az „Aspose.PDF” fájlra keresve.
-3. **Használhatom az Aspose.PDF fájlt licenc nélkül?**
-   - Igen, de korlátozásokkal. Ingyenes próbaverzió áll rendelkezésre az alapvető funkciók megismeréséhez.
-4. **Lehetséges a téglalapokon kívül más alakzatokat is hozzáadni?**
-   - Abszolút! Az Aspose.PDF különféle alakzatokat támogat, például ellipsziseket és vonalakat, amelyek hasonlóképpen adhatók hozzá.
-5. **Hogyan kezelhetem a dokumentum méretét sok elem hozzáadásakor?**
-   - Fontolja meg a grafikus objektumok optimalizálását és a memória hatékony kezelését a nem használt erőforrások azonnali megszabadulásával.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, kezelését és konvertálását .NET alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt?**  
+Telepítheted a .NET CLI-n, a Package Manager Console-on vagy a NuGet Package Manager felhasználói felületén keresztül az „Aspose.PDF” fájlra keresve.
+
+**Használhatom az Aspose.PDF fájlt licenc nélkül?**  
+Igen, de korlátozásokkal. Ingyenes próbaverzió áll rendelkezésre az alapvető funkciók megismeréséhez.
+
+**Lehetséges a téglalapokon kívül más alakzatokat is hozzáadni?**  
+Abszolút! Az Aspose.PDF különféle alakzatokat támogat, például ellipsziseket és vonalakat, amelyek hasonlóképpen adhatók hozzá.
+
+**Hogyan kezelhetem a dokumentum méretét sok elem hozzáadásakor?**  
+Fontolja meg a grafikus objektumok optimalizálását és a memória hatékony kezelését a nem használt erőforrások azonnali megszabadulásával.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

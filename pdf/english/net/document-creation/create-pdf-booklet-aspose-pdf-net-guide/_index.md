@@ -140,20 +140,20 @@ Ready to start creating your own PDF booklets? Dive into the resources below and
 
 ## FAQ Section
 
-1. **What is a PDF booklet?**
-   A booklet reorganizes pages of a document so they can be printed double-sided, folded, and bound easily.
+**What is a PDF booklet?**  
+A booklet reorganizes pages of a document so they can be printed double-sided, folded, and bound easily.
 
-2. **Can I use Aspose.PDF for free?**
-   Yes, you can try it with a free trial license.
+**Can I use Aspose.PDF for free?**  
+Yes, you can try it with a free trial license.
 
-3. **How do I handle large files efficiently in .NET using Aspose.PDF?**
-   Utilize streams to read and write PDFs without loading the entire file into memory.
+**How do I handle large files efficiently in .NET using Aspose.PDF?**  
+Utilize streams to read and write PDFs without loading the entire file into memory.
 
-4. **What are some limitations of a free trial for Aspose.PDF?**
-   Free trials may have restrictions on features or document size.
+**What are some limitations of a free trial for Aspose.PDF?**  
+Free trials may have restrictions on features or document size.
 
-5. **How can I optimize performance when creating PDF booklets?**
-   Minimize unnecessary operations, use efficient data structures, and manage resources carefully.
+**How can I optimize performance when creating PDF booklets?**  
+Minimize unnecessary operations, use efficient data structures, and manage resources carefully.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

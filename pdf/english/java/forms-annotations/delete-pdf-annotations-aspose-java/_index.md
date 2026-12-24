@@ -110,16 +110,21 @@ By following this guide, you've learned how to efficiently remove all annotation
 **Next Steps**: Experiment with different pages and explore additional functionalities offered by Aspose.PDF.
 
 ## FAQ Section
-1. **Can I remove annotations from all pages?**
-   - Yes, iterate over each page using a loop to apply the `delete()` method across the entire document.
-2. **What types of annotations can be removed?**
-   - All annotation types supported by PDF (e.g., text, links) are removable.
-3. **How do I handle large documents efficiently?**
-   - Break down processing into smaller tasks and manage memory usage carefully.
-4. **Is Aspose.PDF suitable for batch processing?**
-   - Absolutely! Its robust API supports processing multiple files in sequence or parallel.
-5. **Can annotations be conditionally removed?**
-   - Yes, you can filter annotations based on specific criteria before deleting them.
+
+**Can I remove annotations from all pages?**  
+Yes, iterate over each page using a loop to apply the `delete()` method across the entire document.
+
+**What types of annotations can be removed?**  
+All annotation types supported by PDF (e.g., text, links) are removable.
+
+**How do I handle large documents efficiently?**  
+Break down processing into smaller tasks and manage memory usage carefully.
+
+**Is Aspose.PDF suitable for batch processing?**  
+Absolutely! Its robust API supports processing multiple files in sequence or parallel.
+
+**Can annotations be conditionally removed?**  
+Yes, you can filter annotations based on specific criteria before deleting them.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)

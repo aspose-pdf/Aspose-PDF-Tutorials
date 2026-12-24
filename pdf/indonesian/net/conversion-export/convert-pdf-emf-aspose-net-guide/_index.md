@@ -138,16 +138,21 @@ Kini Anda memiliki pemahaman yang jelas tentang cara mengonversi halaman PDF ke 
 Bereksperimenlah dengan konfigurasi berbeda dan jelajahi fungsionalitas tambahan yang ditawarkan oleh Aspose.PDF untuk memaksimalkan kemampuannya dalam aplikasi Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi halaman PDF ke format selain EMF?**
-   - Ya, Aspose.PDF mendukung berbagai format gambar seperti PNG, JPEG, BMP, dll.
-2. **Apa persyaratan sistem untuk menggunakan Aspose.PDF?**
-   - Kompatibel dengan berbagai versi .NET; pastikan lingkungan Anda memenuhi spesifikasi ini.
-3. **Bagaimana saya dapat menangani berkas PDF besar secara efisien?**
-   - Memproses halaman dalam beberapa bagian dan mengelola memori secara efektif untuk mencegah kelebihan beban.
-4. **Apakah mungkin untuk menyesuaikan resolusi gambar keluaran?**
-   - Tentu saja, Anda dapat menyesuaikan pengaturan DPI di dalam `Resolution` objek sesuai kebutuhan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang fungsi Aspose.PDF?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan referensi API.
+
+**Bisakah saya mengonversi halaman PDF ke format selain EMF?**  
+Ya, Aspose.PDF mendukung berbagai format gambar seperti PNG, JPEG, BMP, dll.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.PDF?**  
+Kompatibel dengan berbagai versi .NET; pastikan lingkungan Anda memenuhi spesifikasi ini.
+
+**Bagaimana saya dapat menangani berkas PDF besar secara efisien?**  
+Memproses halaman dalam beberapa bagian dan mengelola memori secara efektif untuk mencegah kelebihan beban.
+
+**Apakah mungkin untuk menyesuaikan resolusi gambar keluaran?**  
+Tentu saja, Anda dapat menyesuaikan pengaturan DPI di dalam `Resolution` objek sesuai kebutuhan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang fungsi Aspose.PDF?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

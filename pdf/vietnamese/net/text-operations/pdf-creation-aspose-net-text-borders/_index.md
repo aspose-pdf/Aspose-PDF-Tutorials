@@ -148,20 +148,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tùy chỉnh căn chỉnh văn bản trong PDF bằng Aspose.PDF?**
-   - Sử dụng `TextState.HorizontalAlignment` Thuộc tính căn chỉnh văn bản sang trái, giữa hoặc phải.
+**Làm thế nào để tùy chỉnh căn chỉnh văn bản trong PDF bằng Aspose.PDF?**  
+Sử dụng `TextState.HorizontalAlignment` Thuộc tính căn chỉnh văn bản sang trái, giữa hoặc phải.
 
-2. **Tôi có thể thêm nhiều trang có loại nội dung khác nhau (ví dụ: hình ảnh và bảng) vào cùng một tài liệu không?**
-   - Có, sử dụng các phương pháp như `Page.Paragraphs.Add()` để thêm nhiều loại nội dung khác nhau vào từng trang riêng lẻ.
+**Tôi có thể thêm nhiều trang có loại nội dung khác nhau (ví dụ: hình ảnh và bảng) vào cùng một tài liệu không?**  
+Có, sử dụng các phương pháp như `Page.Paragraphs.Add()` để thêm nhiều loại nội dung khác nhau vào từng trang riêng lẻ.
 
-3. **Có thể lưu PDF ở các định dạng khác ngoài PDF bằng Aspose.PDF không?**
-   - Mặc dù chủ yếu được thiết kế để thao tác với PDF, vẫn có một số tính năng chuyển đổi; hãy tham khảo tài liệu để biết thông tin chi tiết.
+**Có thể lưu PDF ở các định dạng khác ngoài PDF bằng Aspose.PDF không?**  
+Mặc dù chủ yếu được thiết kế để thao tác với PDF, vẫn có một số tính năng chuyển đổi; hãy tham khảo tài liệu để biết thông tin chi tiết.
 
-4. **Tôi phải xử lý các tập dữ liệu lớn như thế nào khi tạo PDF?**
-   - Sử dụng phân trang và tối ưu hóa các chiến lược tải dữ liệu để quản lý bộ nhớ hiệu quả.
+**Tôi phải xử lý các tập dữ liệu lớn như thế nào khi tạo PDF?**  
+Sử dụng phân trang và tối ưu hóa các chiến lược tải dữ liệu để quản lý bộ nhớ hiệu quả.
 
-5. **Phải làm sao nếu văn bản của tôi không vừa với ranh giới trang?**
-   - Điều chỉnh vị trí văn bản hoặc sử dụng tính năng phân trang tự động do Aspose.PDF cung cấp.
+**Phải làm sao nếu văn bản của tôi không vừa với ranh giới trang?**  
+Điều chỉnh vị trí văn bản hoặc sử dụng tính năng phân trang tự động do Aspose.PDF cung cấp.
 
 ## Tài nguyên
 

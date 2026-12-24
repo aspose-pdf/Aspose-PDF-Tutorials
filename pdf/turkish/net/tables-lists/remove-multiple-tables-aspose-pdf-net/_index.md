@@ -148,20 +148,21 @@ Bu eğitimde, Aspose.PDF for .NET kullanarak PDF'lerden birden fazla tabloyu etk
 Bir sonraki adımı atmaya hazır mısınız? Uygulamalarınızı daha da geliştirmek için içerik ekleme veya değiştirme gibi Aspose.PDF'nin diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un Yayın Sayfası](https://releases.aspose.com/pdf/net/) Ücretsiz deneme sürümünü indirip etkinleştirmek için.
 
-2. **Tüm sayfalardaki tabloları tek seferde kaldırabilir miyim?**
-   - Evet, her sayfa üzerinde şunu kullanarak yineleyin: `pdfDocument.Pages` ve aynı mantığı tablo kaldırma işlemi için de uygulayın.
+**Aspose.PDF için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un Yayın Sayfası](https://releases.aspose.com/pdf/net/) Ücretsiz deneme sürümünü indirip etkinleştirmek için.
 
-3. **PDF dosyalarım çok büyükse ne yapmalıyım?**
-   - Kaynakları korumak için belgenin daha küçük bölümlerini işleyerek iş akışınızı optimize etmeyi düşünün.
+**Tüm sayfalardaki tabloları tek seferde kaldırabilir miyim?**  
+Evet, her sayfa üzerinde şunu kullanarak yineleyin: `pdfDocument.Pages` ve aynı mantığı tablo kaldırma işlemi için de uygulayın.
 
-4. **Aspose.PDF .NET Core ile uyumlu mu?**
-   - Evet, Aspose.PDF hem .NET Framework hem de .NET Core uygulamalarını destekler.
+**PDF dosyalarım çok büyükse ne yapmalıyım?**  
+Kaynakları korumak için belgenin daha küçük bölümlerini işleyerek iş akışınızı optimize etmeyi düşünün.
 
-5. **Daha gelişmiş örnekleri nerede bulabilirim?**
-   - Keşfetmek [Aspose'un Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı kılavuzlar ve kod örnekleri için.
+**Aspose.PDF .NET Core ile uyumlu mu?**  
+Evet, Aspose.PDF hem .NET Framework hem de .NET Core uygulamalarını destekler.
+
+**Daha gelişmiş örnekleri nerede bulabilirim?**  
+Keşfetmek [Aspose'un Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeleme**: Aspose.PDF özellikleri hakkında daha fazla bilgi edinmek için şu adresi ziyaret edin: [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/).

@@ -124,16 +124,21 @@ Du har lärt dig hur du tar bort en specifik sida från en PDF-fil med hjälp av
 Utforska ytterligare funktioner som att sammanfoga, dela eller kryptera PDF-filer med Aspose.PDF för Java för att ytterligare förbättra dina dokumentbehandlingsmöjligheter.
 
 ## FAQ-sektion
-1. **Kan jag ta bort flera sidor samtidigt?**
-   - Ja, använd `delete(int pageNumber)` metod i en loop för flera sidor.
-2. **Vad händer om sidindexet är utanför intervallet?**
-   - Kontrollera antalet sidor med hjälp av `pdfDocument1.getPages().size()` före radering.
-3. **Finns det stöd för PDF-filer som inte är på engelska?**
-   - Ja, Aspose.PDF hanterar olika språk och kodningar sömlöst.
-4. **Hur kan jag få teknisk support?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för stöd från samhället och professionellt.
-5. **Finns det några begränsningar med gratis provperioder?**
-   - Gratis provperioder kan ha vattenstämplar eller funktionsbegränsningar; överväg en tillfällig licens för fullständig åtkomst.
+
+**Kan jag ta bort flera sidor samtidigt?**  
+Ja, använd `delete(int pageNumber)` metod i en loop för flera sidor.
+
+**Vad händer om sidindexet är utanför intervallet?**  
+Kontrollera antalet sidor med hjälp av `pdfDocument1.getPages().size()` före radering.
+
+**Finns det stöd för PDF-filer som inte är på engelska?**  
+Ja, Aspose.PDF hanterar olika språk och kodningar sömlöst.
+
+**Hur kan jag få teknisk support?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för stöd från samhället och professionellt.
+
+**Finns det några begränsningar med gratis provperioder?**  
+Gratis provperioder kan ha vattenstämplar eller funktionsbegränsningar; överväg en tillfällig licens för fullständig åtkomst.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF Java-referens](https://reference.aspose.com/pdf/java/)

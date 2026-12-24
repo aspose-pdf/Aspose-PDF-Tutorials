@@ -126,16 +126,20 @@ doc.save(outputDir + "escapeHTMLTagsAndSpecialCharacters.pdf");
 
 ## 常見問題部分
 
-1. **Aspose.PDF for Java 的主要用途是什麼？**
-   - 它用於在 Java 應用程式中建立、操作和轉換 PDF 文件。
-2. **我可以自訂 PDF 中應用的 CSS 嗎？**
-   - 是的，您可以定義自訂 CSS 樣式來控制生成的 PDF 中 HTML 內容的外觀。
-3. **如何使用 Aspose.PDF 處理大型文件？**
-   - 使用高效的記憶體管理技術並僅處理所需的部分以有效地處理大型文件。
-4. **是否可以使用 Aspose.PDF for Java 為 PDF 新增數位簽章？**
-   - 是的，Aspose.PDF 支援新增數位簽章以確保文件的完整性和真實性。
-5. **在哪裡可以找到有關使用 Aspose.PDF for Java 的其他資源？**
-   - 查看 [Aspose 文檔](https://reference.aspose.com/pdf/java/) 並探索可用的教程和指南。
+**Aspose.PDF for Java 的主要用途是什麼？**  
+它用於在 Java 應用程式中建立、操作和轉換 PDF 文件。
+
+**我可以自訂 PDF 中應用的 CSS 嗎？**  
+是的，您可以定義自訂 CSS 樣式來控制生成的 PDF 中 HTML 內容的外觀。
+
+**如何使用 Aspose.PDF 處理大型文件？**  
+使用高效的記憶體管理技術並僅處理所需的部分以有效地處理大型文件。
+
+**是否可以使用 Aspose.PDF for Java 為 PDF 新增數位簽章？**  
+是的，Aspose.PDF 支援新增數位簽章以確保文件的完整性和真實性。
+
+**在哪裡可以找到有關使用 Aspose.PDF for Java 的其他資源？**  
+查看 [Aspose 文檔](https://reference.aspose.com/pdf/java/) 並探索可用的教程和指南。
 
 ## 資源
 

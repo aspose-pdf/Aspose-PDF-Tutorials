@@ -143,20 +143,20 @@ Készen állsz arra, hogy PDF-feldolgozási készségeidet a következő szintre
 
 ## GYIK szekció
 
-1. **Mi az az 1-es típusú betűtípus?**
-   - Az 1-es típusú betűtípus egy Adobe által fejlesztett, méretezhető betűtípus-formátum, amelyet széles körben használnak professzionális szedéshez és dokumentumkészítéshez.
+**Mi az az 1-es típusú betűtípus?**  
+Az 1-es típusú betűtípus egy Adobe által fejlesztett, méretezhető betűtípus-formátum, amelyet széles körben használnak professzionális szedéshez és dokumentumkészítéshez.
 
-2. **Miért érdemes betűtípusokat beágyazni a PDF-jeimbe?**
-   - A betűtípusok beágyazása biztosítja, hogy a dokumentumok minden eszközön egységesen jelenjenek meg, megőrizve a kívánt megjelenést.
+**Miért érdemes betűtípusokat beágyazni a PDF-jeimbe?**  
+A betűtípusok beágyazása biztosítja, hogy a dokumentumok minden eszközön egységesen jelenjenek meg, megőrizve a kívánt megjelenést.
 
-3. **Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval kezdheted, hogy felfedezd a funkcióit, mielőtt a vásárlásról vagy az ideiglenes licencről döntenél.
+**Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval kezdheted, hogy felfedezd a funkcióit, mielőtt a vásárlásról vagy az ideiglenes licencről döntenél.
 
-4. **Mit tegyek, ha a betűtípusok nem ágyazódnak be megfelelően?**
-   - Ellenőrizze a hiányzó betűtípusfájlokat, és győződjön meg arról, hogy a dokumentum elérési útjai helyesek.
+**Mit tegyek, ha a betűtípusok nem ágyazódnak be megfelelően?**  
+Ellenőrizze a hiányzó betűtípusfájlokat, és győződjön meg arról, hogy a dokumentum elérési útjai helyesek.
 
-5. **Hogyan befolyásolja a betűtípusok beágyazása a PDF méretét?**
-   - Bár a betűtípusok beágyazása növelheti a fájlméretet, biztosítja a dokumentum megjelenítésének konzisztenciáját és megbízhatóságát.
+**Hogyan befolyásolja a betűtípusok beágyazása a PDF méretét?**  
+Bár a betűtípusok beágyazása növelheti a fájlméretet, biztosítja a dokumentum megjelenítésének konzisztenciáját és megbízhatóságát.
 
 ## Erőforrás
 

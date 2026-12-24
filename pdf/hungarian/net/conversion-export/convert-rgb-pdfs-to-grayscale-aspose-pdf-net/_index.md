@@ -122,16 +122,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan konvertálhat RGB PDF fájl
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a PDF-fájlok speciális kezelését, beleértve a konverziókat és a szerkesztést.
-2. **Hogyan kezdhetem el az Aspose.PDF használatát?**
-   - Telepítse a NuGet csomagkezelőn vagy a .NET parancssori felületén keresztül a fent látható módon.
-3. **Használhatom ezt a funkciót kötegelt feldolgozásban?**
-   - Igen, több fájlon keresztül is végigmehetsz, és ugyanazt a konvertálási stratégiát alkalmazhatod.
-4. **Vannak-e költségek az Aspose.PDF-hez kapcsolódóan?**
-   - Ingyenes próbaverzió érhető el; azonban a próbaidőszakon túli hosszabb használathoz licenc vásárlása szükséges.
-5. **Mik a rendszerkövetelmények?**
-   - Bármely .NET Framework vagy .NET Core támogató környezet használhatja az Aspose.PDF fájlt.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a PDF-fájlok speciális kezelését, beleértve a konverziókat és a szerkesztést.
+
+**Hogyan kezdhetem el az Aspose.PDF használatát?**  
+Telepítse a NuGet csomagkezelőn vagy a .NET parancssori felületén keresztül a fent látható módon.
+
+**Használhatom ezt a funkciót kötegelt feldolgozásban?**  
+Igen, több fájlon keresztül is végigmehetsz, és ugyanazt a konvertálási stratégiát alkalmazhatod.
+
+**Vannak-e költségek az Aspose.PDF-hez kapcsolódóan?**  
+Ingyenes próbaverzió érhető el; azonban a próbaidőszakon túli hosszabb használathoz licenc vásárlása szükséges.
+
+**Mik a rendszerkövetelmények?**  
+Bármely .NET Framework vagy .NET Core támogató környezet használhatja az Aspose.PDF fájlt.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

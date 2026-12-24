@@ -162,11 +162,21 @@ Artık, Java için Aspose.PDF'yi kullanarak PDF belgelerini yükleme, değiştir
 Dalmaya hazır mısınız? Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/) Daha fazlasını öğrenmek ve çözümlerinizi bugün uygulamaya başlamak için!
 
 ## SSS Bölümü
-1. **Java için Aspose.PDF ne için kullanılır?** Java uygulamalarında PDF dosyaları oluşturmanıza, değiştirmenize ve düzenlemenize olanak tanıyan bir kütüphanedir.
-2. **Java için Aspose.PDF'yi nasıl yüklerim?** Yukarıda verilen konfigürasyonlarla Maven veya Gradle kullanarak bağımlılık olarak ekleyebilirsiniz.
-3. **Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?** Evet, ücretsiz deneme sürümü mevcut, ancak bazı özellikler sınırlı olabilir.
-4. **PDF'lerde ne tür değişiklikler yapabilirim?** Metin, resim, açıklama ve daha fazlasını ekleyebilirsiniz.
-5. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?** İşleme için akışları kullanın ve kullanılmayan nesneleri temizleyerek belleği yönetin.
+
+**Java için Aspose.PDF ne için kullanılır?**  
+Java uygulamalarında PDF dosyaları oluşturmanıza, değiştirmenize ve düzenlemenize olanak tanıyan bir kütüphanedir.
+
+**Java için Aspose.PDF'yi nasıl yüklerim?**  
+Yukarıda verilen konfigürasyonlarla Maven veya Gradle kullanarak bağımlılık olarak ekleyebilirsiniz.
+
+**Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü mevcut, ancak bazı özellikler sınırlı olabilir.
+
+**PDF'lerde ne tür değişiklikler yapabilirim?**  
+Metin, resim, açıklama ve daha fazlasını ekleyebilirsiniz.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+İşleme için akışları kullanın ve kullanılmayan nesneleri temizleyerek belleği yönetin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

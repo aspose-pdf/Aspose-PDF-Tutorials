@@ -150,16 +150,21 @@ Siguiendo esta guía, ha aprendido a usar Aspose.PDF .NET para mejorar la accesi
 **Próximos pasos**Experimente con las funciones adicionales que ofrece Aspose.PDF, como la creación de formularios o firmas digitales, para ampliar aún más sus capacidades de procesamiento de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro un idioma para mi PDF usando Aspose.PDF?**
-   - Usar `SetLanguage("en-US")` en el `ITaggedContent` objeto.
-2. **¿Puedo agregar varias secciones en un documento PDF?**
-   - Sí, crear y agregar varios `SectElement` objetos al elemento raíz.
-3. **¿Para qué se utilizan las etiquetas personalizadas en Aspose.PDF?**
-   - Definen roles semánticos dentro de su contenido, ayudando a las herramientas de accesibilidad.
-4. **¿Es posible guardar archivos PDF con metadatos específicos usando Aspose.PDF?**
-   - Sí, puede configurar varias propiedades de metadatos antes de guardar el documento.
-5. **¿Puedo utilizar Aspose.PDF en un proyecto comercial?**
-   - Por supuesto, pero asegúrese de tener una licencia adecuada para uso comercial.
+
+**¿Cómo configuro un idioma para mi PDF usando Aspose.PDF?**  
+Usar `SetLanguage("en-US")` en el `ITaggedContent` objeto.
+
+**¿Puedo agregar varias secciones en un documento PDF?**  
+Sí, crear y agregar varios `SectElement` objetos al elemento raíz.
+
+**¿Para qué se utilizan las etiquetas personalizadas en Aspose.PDF?**  
+Definen roles semánticos dentro de su contenido, ayudando a las herramientas de accesibilidad.
+
+**¿Es posible guardar archivos PDF con metadatos específicos usando Aspose.PDF?**  
+Sí, puede configurar varias propiedades de metadatos antes de guardar el documento.
+
+**¿Puedo utilizar Aspose.PDF en un proyecto comercial?**  
+Por supuesto, pero asegúrese de tener una licencia adecuada para uso comercial.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

@@ -126,20 +126,20 @@ PDF'leri birleştirme veya filigran ekleme gibi Aspose.PDF'nin diğer özellikle
 
 ## SSS Bölümü
 
-1. **Büyük PDF dosyalarıyla başa çıkmanın en iyi yolu nedir?**
-   Tüm dosyayı belleğe yüklemeden bunları işlemek için akışları kullanın.
+**Büyük PDF dosyalarıyla başa çıkmanın en iyi yolu nedir?**  
+Tüm dosyayı belleğe yüklemeden bunları işlemek için akışları kullanın.
 
-2. **Sıralı olmayan sayfaları çıkarabilir miyim?**
-   Evet, dizide çıkarılacak sayfa numaralarını belirtin.
+**Sıralı olmayan sayfaları çıkarabilir miyim?**  
+Evet, dizide çıkarılacak sayfa numaralarını belirtin.
 
-3. **Aspose.PDF'i kullanmak ücretsiz mi?**
-   Ücretsiz deneme sürümü mevcut; tam erişim için lisans satın alabilirsiniz.
+**Aspose.PDF'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut; tam erişim için lisans satın alabilirsiniz.
 
-4. **Dosya işlemleri sırasında istisnaları nasıl ele alırım?**
-   IOException'ları veya diğer potansiyel hataları yönetmek için try-catch bloklarını kullanın.
+**Dosya işlemleri sırasında istisnaları nasıl ele alırım?**  
+IOException'ları veya diğer potansiyel hataları yönetmek için try-catch bloklarını kullanın.
 
-5. **Geçici ve kalıcı lisanslar arasındaki fark nedir?**
-   Geçici lisans, özellikleri değerlendirmenize olanak tanırken, satın alınan lisans ise uzun vadeli kullanım imkanı sağlar.
+**Geçici ve kalıcı lisanslar arasındaki fark nedir?**  
+Geçici lisans, özellikleri değerlendirmenize olanak tanırken, satın alınan lisans ise uzun vadeli kullanım imkanı sağlar.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

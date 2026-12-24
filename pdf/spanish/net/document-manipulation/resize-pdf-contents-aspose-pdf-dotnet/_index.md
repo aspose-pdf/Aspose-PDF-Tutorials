@@ -150,20 +150,20 @@ Los próximos pasos podrían incluir explorar otras características de Aspose.P
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF?**
-   - Una biblioteca para crear y manipular archivos PDF en aplicaciones .NET.
-   
-2. **¿Cómo obtengo una licencia para una funcionalidad completa?**
-   - Visite la página de compra en el sitio web de Aspose para explorar las opciones de licencia.
+**¿Qué es Aspose.PDF?**  
+Una biblioteca para crear y manipular archivos PDF en aplicaciones .NET.
 
-3. **¿Puedo cambiar el tamaño del contenido de todas las páginas a la vez?**
-   - Sí, ajustando la matriz de páginas pasadas a `ResizeContents`.
+**¿Cómo obtengo una licencia para una funcionalidad completa?**  
+Visite la página de compra en el sitio web de Aspose para explorar las opciones de licencia.
 
-4. **¿Qué pasa si el cambio de tamaño provoca una superposición de contenido?**
-   - Asegúrese de que sus márgenes no excedan el 100% cuando se combinen el ancho y la altura.
+**¿Puedo cambiar el tamaño del contenido de todas las páginas a la vez?**  
+Sí, ajustando la matriz de páginas pasadas a `ResizeContents`.
 
-5. **¿Es Aspose.PDF compatible con .NET Core?**
-   - Sí, es totalmente compatible con .NET Core y versiones posteriores.
+**¿Qué pasa si el cambio de tamaño provoca una superposición de contenido?**  
+Asegúrese de que sus márgenes no excedan el 100% cuando se combinen el ancho y la altura.
+
+**¿Es Aspose.PDF compatible con .NET Core?**  
+Sí, es totalmente compatible con .NET Core y versiones posteriores.
 
 ## Recursos
 

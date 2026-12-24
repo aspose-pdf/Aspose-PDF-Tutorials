@@ -152,20 +152,20 @@ Ya aprendió a convertir archivos de texto a PDF con Aspose.PDF para .NET. Esta 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet para agregar el paquete.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet para agregar el paquete.
 
-2. **¿Puedo personalizar las fuentes en mi documento PDF?**
-   - Sí, puedes configurar fuentes específicas usando `TextState.Font`.
+**¿Puedo personalizar las fuentes en mi documento PDF?**  
+Sí, puedes configurar fuentes específicas usando `TextState.Font`.
 
-3. **¿Qué pasa si encuentro errores durante la conversión?**
-   - Verifique la ruta de su archivo de texto y asegúrese de que se implemente el manejo adecuado de excepciones.
+**¿Qué pasa si encuentro errores durante la conversión?**  
+Verifique la ruta de su archivo de texto y asegúrese de que se implemente el manejo adecuado de excepciones.
 
-4. **¿Es Aspose.PDF .NET adecuado para archivos grandes?**
-   - ¡Por supuesto! Utilice prácticas de gestión de memoria eficientes para gestionar documentos grandes sin problemas.
+**¿Es Aspose.PDF .NET adecuado para archivos grandes?**  
+¡Por supuesto! Utilice prácticas de gestión de memoria eficientes para gestionar documentos grandes sin problemas.
 
-5. **¿Cómo puedo obtener una prueba gratuita de Aspose.PDF?**
-   - Visita el [Prueba gratuita de Aspose](https://releases.aspose.com/pdf/net/) Página para descargar y probar funciones sin limitaciones.
+**¿Cómo puedo obtener una prueba gratuita de Aspose.PDF?**  
+Visita el [Prueba gratuita de Aspose](https://releases.aspose.com/pdf/net/) Página para descargar y probar funciones sin limitaciones.
 
 ## Recursos
 

@@ -147,16 +147,21 @@ using (PdfContentEditor editor = new PdfContentEditor())
 如需更詳細的範例和高級功能，請訪問 [Aspose.PDF文檔](https://reference。aspose.com/pdf/net/).
 
 ## 常見問題部分（H2）
-1. **如何使用 Aspose.PDF 處理大型文件？**
-   - 將處理分解為更小的任務以有效地管理記憶體使用。
-2. **我可以在不建立新文件的情況下設定雙面屬性嗎？**
-   - 是的，使用 `PdfContentEditor` 修改現有 PDF 的列印設定。
-3. **使用 Aspose.PDF for .NET 有哪些限制？**
-   - 雖然功能強大，但除了試用之外，它還需要許可證才能使用全部功能。
-4. **如何解決雙工設定問題？**
-   - 確保文件的屬性正確對齊並檢查是否存在任何衝突的檢視器偏好設定。
-5. **在哪裡可以找到更多 Aspose.PDF 實現的範例？**
-   - 探索 [官方範例](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) 在 GitHub 上或查閱 [文件](https://reference。aspose.com/pdf/net/).
+
+**如何使用 Aspose.PDF 處理大型文件？**  
+將處理分解為更小的任務以有效地管理記憶體使用。
+
+**我可以在不建立新文件的情況下設定雙面屬性嗎？**  
+是的，使用 `PdfContentEditor` 修改現有 PDF 的列印設定。
+
+**使用 Aspose.PDF for .NET 有哪些限制？**  
+雖然功能強大，但除了試用之外，它還需要許可證才能使用全部功能。
+
+**如何解決雙工設定問題？**  
+確保文件的屬性正確對齊並檢查是否存在任何衝突的檢視器偏好設定。
+
+**在哪裡可以找到更多 Aspose.PDF 實現的範例？**  
+探索 [官方範例](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) 在 GitHub 上或查閱 [文件](https://reference。aspose.com/pdf/net/).
 
 ## 資源
 - **文件:** [Aspose.PDF for .NET 參考](https://reference.aspose.com/pdf/net/)

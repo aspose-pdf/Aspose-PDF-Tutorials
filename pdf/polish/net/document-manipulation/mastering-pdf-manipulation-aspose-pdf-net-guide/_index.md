@@ -179,16 +179,21 @@ Opanowałeś już podstawy Aspose.PDF dla .NET. Od konfiguracji środowiska i tw
 **Wezwanie do działania:** Zanurz się w dokumentacji Aspose.PDF [Tutaj](https://reference.aspose.com/pdf/net/) i zacznij wdrażać te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Stosuj metody oszczędzające pamięć, takie jak: `TextAbsorber` do ekstrakcji tekstu.
-2. **Czy Aspose.PDF obsługuje operacje wielowątkowe?**
-   - Tak, ale należy pamiętać o bezpieczeństwie wątków podczas manipulowania współdzielonymi zasobami.
-3. **Jakie są opcje licencjonowania dla Aspose.PDF?**
-   - Zapoznaj się z bezpłatnymi wersjami próbnymi, licencjami tymczasowymi lub kup pełną licencję, zależnie od swoich potrzeb.
-4. **Jak konwertować pliki PDF do innych formatów?**
-   - Używać `SaveFormat` aby określić typy danych wyjściowych, takie jak Word lub Excel podczas konwersji.
-5. **Czy społeczność udziela wsparcia w kwestiach związanych z Aspose.PDF?**
-   - Tak, odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) po pomoc.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Stosuj metody oszczędzające pamięć, takie jak: `TextAbsorber` do ekstrakcji tekstu.
+
+**Czy Aspose.PDF obsługuje operacje wielowątkowe?**  
+Tak, ale należy pamiętać o bezpieczeństwie wątków podczas manipulowania współdzielonymi zasobami.
+
+**Jakie są opcje licencjonowania dla Aspose.PDF?**  
+Zapoznaj się z bezpłatnymi wersjami próbnymi, licencjami tymczasowymi lub kup pełną licencję, zależnie od swoich potrzeb.
+
+**Jak konwertować pliki PDF do innych formatów?**  
+Używać `SaveFormat` aby określić typy danych wyjściowych, takie jak Word lub Excel podczas konwersji.
+
+**Czy społeczność udziela wsparcia w kwestiach związanych z Aspose.PDF?**  
+Tak, odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) po pomoc.
 
 ## Zasoby
 - **Dokumentacja:** Kompleksowe przewodniki i odniesienia do API są dostępne pod adresem [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/).

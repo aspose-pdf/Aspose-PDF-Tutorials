@@ -157,16 +157,21 @@ A questo punto, dovresti avere una buona conoscenza della creazione di PDF con t
 Pronti a creare i vostri PDF taggati? Provate a implementare la soluzione oggi stesso!
 
 ## Sezione FAQ
-1. **Che cosa è un PDF taggato?**
-   - Un PDF taggato include una struttura semantica, migliorando l'accessibilità per gli screen reader.
-2. **Posso aggiungere immagini al mio PDF taggato utilizzando Aspose.PDF?**
-   - Sì, puoi includere immagini e contrassegnarle in modo simile agli elementi di testo.
-3. **Come posso gestire in modo efficiente documenti di grandi dimensioni?**
-   - Suddividere il documento in sezioni e ottimizzare l'utilizzo delle risorse come spiegato sopra.
-4. **Quali lingue sono supportate per il tagging?**
-   - Sono supportati tutti i codici di lingua ISO 639-1; per i dettagli, fare riferimento alla documentazione di Aspose.
-5. **Esiste un limite al numero di intestazioni o blocchi di testo in un PDF?**
-   - No, ma le prestazioni possono variare in base alle dimensioni e alla complessità del documento.
+
+**Che cosa è un PDF taggato?**  
+Un PDF taggato include una struttura semantica, migliorando l'accessibilità per gli screen reader.
+
+**Posso aggiungere immagini al mio PDF taggato utilizzando Aspose.PDF?**  
+Sì, puoi includere immagini e contrassegnarle in modo simile agli elementi di testo.
+
+**Come posso gestire in modo efficiente documenti di grandi dimensioni?**  
+Suddividere il documento in sezioni e ottimizzare l'utilizzo delle risorse come spiegato sopra.
+
+**Quali lingue sono supportate per il tagging?**  
+Sono supportati tutti i codici di lingua ISO 639-1; per i dettagli, fare riferimento alla documentazione di Aspose.
+
+**Esiste un limite al numero di intestazioni o blocchi di testo in un PDF?**  
+No, ma le prestazioni possono variare in base alle dimensioni e alla complessità del documento.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

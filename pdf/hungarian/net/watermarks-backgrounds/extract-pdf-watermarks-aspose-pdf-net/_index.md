@@ -130,16 +130,20 @@ Fedezze fel az Aspose.PDF további lehetőségeit más funkciókkal való kísé
 
 ## GYIK szekció
 
-1. **Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**
-   - Telepítsd a csomagot a NuGet segítségével, és inicializáld a projektedben a fent látható módon.
-2. **Az Aspose.PDF hatékonyan tudja kezelni a nagy PDF fájlokat?**
-   - Igen, megfelelő memóriakezeléssel és kötegelt feldolgozási technikákkal hatékonyan képes kezelni a nagy dokumentumokat.
-3. **Van-e támogatás kifejezetten a képi vízjelek kinyerésére?**
-   - Igen, a képhibákat altípusuk alapján azonosíthatja a kinyerési folyamat során.
-4. **Milyen gyakori problémák merülhetnek fel az Aspose.PDF beállításakor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak és a hiányzó licencbeállítások; győződjön meg arról, hogy a környezete megfelelően van konfigurálva.
-5. **Ki tudok vonni vízjelet egyszerre több PDF-ből?**
-   - Feltétlenül használd az Aspose.PDF által biztosított kötegelt feldolgozási módszereket több fájl egyidejű kezeléséhez.
+**Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**  
+Telepítsd a csomagot a NuGet segítségével, és inicializáld a projektedben a fent látható módon.
+
+**Az Aspose.PDF hatékonyan tudja kezelni a nagy PDF fájlokat?**  
+Igen, megfelelő memóriakezeléssel és kötegelt feldolgozási technikákkal hatékonyan képes kezelni a nagy dokumentumokat.
+
+**Van-e támogatás kifejezetten a képi vízjelek kinyerésére?**  
+Igen, a képhibákat altípusuk alapján azonosíthatja a kinyerési folyamat során.
+
+**Milyen gyakori problémák merülhetnek fel az Aspose.PDF beállításakor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak és a hiányzó licencbeállítások; győződjön meg arról, hogy a környezete megfelelően van konfigurálva.
+
+**Ki tudok vonni vízjelet egyszerre több PDF-ből?**  
+Feltétlenül használd az Aspose.PDF által biztosított kötegelt feldolgozási módszereket több fájl egyidejű kezeléséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

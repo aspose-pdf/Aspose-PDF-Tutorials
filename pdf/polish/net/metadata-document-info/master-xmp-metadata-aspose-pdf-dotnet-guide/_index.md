@@ -150,16 +150,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak manipulować metadanymi XMP w p
 **Następne kroki**Spróbuj zastosować te techniki w swoich projektach i zapoznaj się z bardziej zaawansowanymi funkcjonalnościami w dokumentacji Aspose.
 
 ## Sekcja FAQ
-1. **Czym są metadane XMP?**
-   - Platforma eXtensible Metadata Platform (XMP) umożliwia osadzanie standardowych informacji w plikach, takich jak PDF, w celu lepszego zarządzania nimi.
-2. **Czy mogę używać Aspose.PDF z .NET Core?**
-   - Tak, Aspose.PDF obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
-3. **Jak radzić sobie z błędami podczas modyfikowania metadanych?**
-   - Zaimplementuj bloki try-catch, aby zarządzać wyjątkami podczas operacji na plikach.
-4. **Czy w XMP istnieją ograniczenia co do niestandardowych przestrzeni nazw?**
-   - Chociaż nie ma ścisłych ograniczeń, upewnij się, że identyfikatory URI przestrzeni nazw są unikalne i zrozumiałe dla potrzeb Twojej aplikacji.
-5. **Jakie korzyści daje zarządzanie metadanymi PDF?**
-   - Ulepszone zarządzanie dokumentacją, udoskonalone możliwości integracji i usprawniony przepływ pracy w środowiskach korporacyjnych.
+
+**Czym są metadane XMP?**  
+Platforma eXtensible Metadata Platform (XMP) umożliwia osadzanie standardowych informacji w plikach, takich jak PDF, w celu lepszego zarządzania nimi.
+
+**Czy mogę używać Aspose.PDF z .NET Core?**  
+Tak, Aspose.PDF obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
+
+**Jak radzić sobie z błędami podczas modyfikowania metadanych?**  
+Zaimplementuj bloki try-catch, aby zarządzać wyjątkami podczas operacji na plikach.
+
+**Czy w XMP istnieją ograniczenia co do niestandardowych przestrzeni nazw?**  
+Chociaż nie ma ścisłych ograniczeń, upewnij się, że identyfikatory URI przestrzeni nazw są unikalne i zrozumiałe dla potrzeb Twojej aplikacji.
+
+**Jakie korzyści daje zarządzanie metadanymi PDF?**  
+Ulepszone zarządzanie dokumentacją, udoskonalone możliwości integracji i usprawniony przepływ pracy w środowiskach korporacyjnych.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

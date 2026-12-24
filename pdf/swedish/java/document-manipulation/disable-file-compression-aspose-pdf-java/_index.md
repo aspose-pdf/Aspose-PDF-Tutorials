@@ -113,16 +113,21 @@ Genom att följa den här guiden har du lärt dig hur du inaktiverar filkomprime
 Utforska fler funktioner i Aspose.PDF genom att experimentera med olika konfigurationer eller integrera det i större projekt.
 
 ## FAQ-sektion
-1. **Kan jag använda den här metoden för att komprimera resurser igen?**
-   - Ja, aktivera komprimering genom att återställa kodningsegenskapen till standardvärdet.
-2. **Finns det någon gräns för storleken på inbäddade filer?**
-   - Hantera PDF-filstorlekar noggrant; stora storlekar kan påverka prestandan.
-3. **Vad händer om jag stöter på ett IOException?**
-   - Se till att alla sökvägar är korrekta och hantera undantag på ett smidigt sätt i din kod.
-4. **Behöver jag en licens för varje funktion?**
-   - Vissa funktioner kan kräva en licens; se Aspose-dokumentationen för mer information.
-5. **Kan jag använda den här metoden med filer som inte är textfiler?**
-   - Ja, alla filtyper kan bäddas in utan komprimering med samma metod.
+
+**Kan jag använda den här metoden för att komprimera resurser igen?**  
+Ja, aktivera komprimering genom att återställa kodningsegenskapen till standardvärdet.
+
+**Finns det någon gräns för storleken på inbäddade filer?**  
+Hantera PDF-filstorlekar noggrant; stora storlekar kan påverka prestandan.
+
+**Vad händer om jag stöter på ett IOException?**  
+Se till att alla sökvägar är korrekta och hantera undantag på ett smidigt sätt i din kod.
+
+**Behöver jag en licens för varje funktion?**  
+Vissa funktioner kan kräva en licens; se Aspose-dokumentationen för mer information.
+
+**Kan jag använda den här metoden med filer som inte är textfiler?**  
+Ja, alla filtyper kan bäddas in utan komprimering med samma metod.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF Java API-referens](https://reference.aspose.com/pdf/java/)

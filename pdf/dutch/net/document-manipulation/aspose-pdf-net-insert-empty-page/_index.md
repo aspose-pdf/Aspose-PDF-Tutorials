@@ -143,16 +143,20 @@ Klaar om het uit te proberen? Ga naar de [Aspose-documentatie](https://reference
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere lege pagina's tegelijk invoegen?**
-   - Ja, gebruik een lus om aan te roepen `Insert()` voor elke pagina die u wilt toevoegen.
-2. **Wat moet ik doen als de index buiten bereik valt bij het invoegen van een pagina?**
-   - Zorg ervoor dat uw index niet groter is dan het huidige aantal pagina's plus één.
-3. **Hoe ga ik om met uitzonderingen tijdens het bewerken van PDF's?**
-   - Implementeer try-catch-blokken rondom Aspose-bewerkingen om runtime-fouten op een soepele manier te beheren.
-4. **Zit er een limiet aan het aantal pagina's dat ik in een PDF kan invoegen?**
-   - Er is geen vooraf bepaalde limiet, maar bij zeer grote documenten kunnen de prestaties afnemen.
-5. **Kan ik pagina's verwijderen met Aspose.PDF?**
-   - Ja, gebruik `pdfDocument1.Pages.Delete(int pageNumber)` om ongewenste pagina's te verwijderen.
+**Kan ik meerdere lege pagina's tegelijk invoegen?**  
+Ja, gebruik een lus om aan te roepen `Insert()` voor elke pagina die u wilt toevoegen.
+
+**Wat moet ik doen als de index buiten bereik valt bij het invoegen van een pagina?**  
+Zorg ervoor dat uw index niet groter is dan het huidige aantal pagina's plus één.
+
+**Hoe ga ik om met uitzonderingen tijdens het bewerken van PDF's?**  
+Implementeer try-catch-blokken rondom Aspose-bewerkingen om runtime-fouten op een soepele manier te beheren.
+
+**Zit er een limiet aan het aantal pagina's dat ik in een PDF kan invoegen?**  
+Er is geen vooraf bepaalde limiet, maar bij zeer grote documenten kunnen de prestaties afnemen.
+
+**Kan ik pagina's verwijderen met Aspose.PDF?**  
+Ja, gebruik `pdfDocument1.Pages.Delete(int pageNumber)` om ongewenste pagina's te verwijderen.
 
 ## Bronnen
 

@@ -90,16 +90,22 @@ Door deze handleiding te volgen, heb je geleerd hoe je een geordende HTML-lijst 
 ### Oproep tot actie
 Probeer deze oplossing in uw volgende project! Ontdek verschillende HTML-formaten en ontgrendel nieuwe mogelijkheden met Aspose.PDF.
 ## FAQ-sectie
-1. **Kan ik deze methode gebruiken met andere soorten inhoud dan lijsten?**
-   - Ja, `HtmlFragment` kan verschillende HTML-elementen verwerken.
-2. **Wat moet ik doen als mijn lijst niet correct wordt weergegeven in de PDF?**
-   - Zorg ervoor dat uw HTML goed is opgemaakt en dat CSS-stijlen door Aspose.PDF worden ondersteund.
-3. **Hoe los ik problemen met Aspose.PDF op?**
-   - Raadpleeg de [Aspose Forums](https://forum.aspose.com/c/pdf/10) voor ondersteuning en begeleiding van de gemeenschap.
-4. **Zit er een limiet aan hoeveel content ik kan toevoegen met HtmlFragment?**
-   - Hoewel er geen strikte limiet is, kunnen de prestaties bij extreem grote HTML-inhoud afnemen.
-5. **Kan ik deze functionaliteit integreren in een bestaande Java-applicatie?**
-   - Absoluut! Aspose.PDF integreert naadloos met bestaande Java-projecten.
+
+**Kan ik deze methode gebruiken met andere soorten inhoud dan lijsten?**  
+Ja, `HtmlFragment` kan verschillende HTML-elementen verwerken.
+
+**Wat moet ik doen als mijn lijst niet correct wordt weergegeven in de PDF?**  
+Zorg ervoor dat uw HTML goed is opgemaakt en dat CSS-stijlen door Aspose.PDF worden ondersteund.
+
+**Hoe los ik problemen met Aspose.PDF op?**  
+Raadpleeg de [Aspose Forums](https://forum.aspose.com/c/pdf/10) voor ondersteuning en begeleiding van de gemeenschap.
+
+**Zit er een limiet aan hoeveel content ik kan toevoegen met HtmlFragment?**  
+Hoewel er geen strikte limiet is, kunnen de prestaties bij extreem grote HTML-inhoud afnemen.
+
+**Kan ik deze functionaliteit integreren in een bestaande Java-applicatie?**  
+Absoluut! Aspose.PDF integreert naadloos met bestaande Java-projecten.
+
 ## Bronnen
 - **Documentatie**: [Aspose PDF Java-documentatie](https://reference.aspose.com/pdf/java/)
 - **Download**: [Aspose PDF Java-releases](https://releases.aspose.com/pdf/java/)

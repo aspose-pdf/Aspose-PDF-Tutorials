@@ -146,20 +146,20 @@ Siap untuk menerapkannya? Mulailah mengeksplorasi kekuatan tanda tangan digital 
 
 ## Bagian FAQ
 
-1. **Apa itu bidang tanda tangan PDF?**
-   - Bagian dalam dokumen PDF tempat tanda tangan digital dapat ditempatkan untuk verifikasi.
+**Apa itu bidang tanda tangan PDF?**  
+Bagian dalam dokumen PDF tempat tanda tangan digital dapat ditempatkan untuk verifikasi.
 
-2. **Bagaimana cara menginstal Aspose.PDF di Linux?**
-   - Gunakan kompatibilitas .NET Core dan ikuti langkah-langkah instalasi serupa seperti yang diuraikan di atas.
+**Bagaimana cara menginstal Aspose.PDF di Linux?**  
+Gunakan kompatibilitas .NET Core dan ikuti langkah-langkah instalasi serupa seperti yang diuraikan di atas.
 
-3. **Bisakah saya mengekstrak informasi lain selain sertifikat dari tanda tangan?**
-   - Panduan ini berfokus pada ekstraksi sertifikat, tetapi jelajahi dokumentasi pustaka untuk fitur tambahan.
+**Bisakah saya mengekstrak informasi lain selain sertifikat dari tanda tangan?**  
+Panduan ini berfokus pada ekstraksi sertifikat, tetapi jelajahi dokumentasi pustaka untuk fitur tambahan.
 
-4. **Apakah fitur ini tersedia di semua versi Aspose.PDF?**
-   - Periksa [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk mengetahui rincian versi spesifiknya.
+**Apakah fitur ini tersedia di semua versi Aspose.PDF?**  
+Periksa [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk mengetahui rincian versi spesifiknya.
 
-5. **Bagaimana jika saya mengalami masalah kinerja?**
-   - Tinjau praktik manajemen memori dan optimalkan penggunaan sumber daya seperti yang dibahas.
+**Bagaimana jika saya mengalami masalah kinerja?**  
+Tinjau praktik manajemen memori dan optimalkan penggunaan sumber daya seperti yang dibahas.
 
 ## Sumber daya
 

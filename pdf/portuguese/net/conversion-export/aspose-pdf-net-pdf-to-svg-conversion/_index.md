@@ -128,16 +128,20 @@ Em seguida, explore mais recursos do Aspose.PDF ou tente converter diferentes ti
 
 ## Seção de perguntas frequentes
 
-1. **O que é SVG?**
-   - Scalable Vector Graphics (SVG) são imagens vetoriais baseadas em XML que oferecem suporte à interatividade e animação.
-2. **Posso converter PDFs com várias páginas em um único arquivo SVG?**
-   - O Aspose.PDF salva cada página como um SVG individual, mas você pode mesclá-las usando ferramentas ou scripts adicionais.
-3. **É possível personalizar a qualidade de saída do SVG?**
-   - Sim, ajuste as configurações dentro `SvgSaveOptions` para resolução e outros parâmetros que afetam a qualidade.
-4. **Como lidar com PDFs criptografados?**
-   - Use os recursos de descriptografia do Aspose.PDF antes da conversão, fornecendo uma senha, se necessário.
-5. **Isso pode ser usado em aplicações comerciais?**
-   - Com certeza. Certifique-se de ter a licença apropriada da Aspose ao implantar em ambientes de produção.
+**O que é SVG?**  
+Scalable Vector Graphics (SVG) são imagens vetoriais baseadas em XML que oferecem suporte à interatividade e animação.
+
+**Posso converter PDFs com várias páginas em um único arquivo SVG?**  
+O Aspose.PDF salva cada página como um SVG individual, mas você pode mesclá-las usando ferramentas ou scripts adicionais.
+
+**É possível personalizar a qualidade de saída do SVG?**  
+Sim, ajuste as configurações dentro `SvgSaveOptions` para resolução e outros parâmetros que afetam a qualidade.
+
+**Como lidar com PDFs criptografados?**  
+Use os recursos de descriptografia do Aspose.PDF antes da conversão, fornecendo uma senha, se necessário.
+
+**Isso pode ser usado em aplicações comerciais?**  
+Com certeza. Certifique-se de ter a licença apropriada da Aspose ao implantar em ambientes de produção.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

@@ -166,20 +166,20 @@ Prochaines étapes ? Essayez d'appliquer ces techniques à vos projets ou explo
 
 ## Section FAQ
 
-1. **Comment puis-je demander une licence temporaire ?**
-   - Téléchargez-le depuis [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et incluez-le dans votre code en utilisant `License.setLicense("path-to-license");`.
+**Comment puis-je demander une licence temporaire ?**  
+Téléchargez-le depuis [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et incluez-le dans votre code en utilisant `License.setLicense("path-to-license");`.
 
-2. **Aspose.PDF peut-il gérer les PDF cryptés ?**
-   - Oui, avec la clé de décryptage ou le mot de passe approprié.
+**Aspose.PDF peut-il gérer les PDF cryptés ?**  
+Oui, avec la clé de décryptage ou le mot de passe approprié.
 
-3. **Que faire si je rencontre des problèmes de performances ?**
-   - Optimisez les tailles des rectangles et traitez les documents page par page pour réduire la charge mémoire.
+**Que faire si je rencontre des problèmes de performances ?**  
+Optimisez les tailles des rectangles et traitez les documents page par page pour réduire la charge mémoire.
 
-4. **Est-il possible de remplacer du texte sur plusieurs pages ?**
-   - Vous pouvez parcourir chaque page en utilisant `doc.getPages().size()` et appliquer la même logique.
+**Est-il possible de remplacer du texte sur plusieurs pages ?**  
+Vous pouvez parcourir chaque page en utilisant `doc.getPages().size()` et appliquer la même logique.
 
-5. **Comment puis-je garantir des coordonnées rectangulaires précises ?**
-   - Utilisez des visionneuses PDF qui affichent des grilles de coordonnées ou des outils Aspose.PDF pour des mesures précises.
+**Comment puis-je garantir des coordonnées rectangulaires précises ?**  
+Utilisez des visionneuses PDF qui affichent des grilles de coordonnées ou des outils Aspose.PDF pour des mesures précises.
 
 ## Ressources
 

@@ -140,20 +140,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie PDF-Dateien mit Aspose.PDF für .N
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.PDF für .NET?**
-   - Es wird zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in .NET-Anwendungen verwendet.
+**Was ist die Hauptverwendung von Aspose.PDF für .NET?**  
+Es wird zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in .NET-Anwendungen verwendet.
 
-2. **Kann ich Broschüren mit benutzerdefinierten Seitengrößen erstellen?**
-   - Ja, Sie können beliebige `PageSize` Enumerationswert beim Aufruf `MakeBooklet`.
+**Kann ich Broschüren mit benutzerdefinierten Seitengrößen erstellen?**  
+Ja, Sie können beliebige `PageSize` Enumerationswert beim Aufruf `MakeBooklet`.
 
-3. **Wie gehe ich mit Lizenzproblemen mit Aspose.PDF um?**
-   - Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz zu Evaluierungszwecken an.
+**Wie gehe ich mit Lizenzproblemen mit Aspose.PDF um?**  
+Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz zu Evaluierungszwecken an.
 
-4. **Welche Fehler treten häufig bei der Broschürenerstellung auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade und unzureichende Berechtigungen. Diese können durch die Überprüfung Ihres Setups behoben werden.
+**Welche Fehler treten häufig bei der Broschürenerstellung auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade und unzureichende Berechtigungen. Diese können durch die Überprüfung Ihres Setups behoben werden.
 
-5. **Kann ich Aspose.PDF in bestehende .NET-Anwendungen integrieren?**
-   - Absolut! Es lässt sich problemlos in verschiedene .NET-Projekte integrieren.
+**Kann ich Aspose.PDF in bestehende .NET-Anwendungen integrieren?**  
+Absolut! Es lässt sich problemlos in verschiedene .NET-Projekte integrieren.
 
 ## Ressourcen
 

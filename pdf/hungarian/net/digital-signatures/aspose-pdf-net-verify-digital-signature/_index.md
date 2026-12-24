@@ -126,16 +126,21 @@ Mostanra már alaposan ismernie kell a digitális aláírások ellenőrzésének
 Következő lépésként érdemes lehet megfontolni az Aspose.PDF további funkcióit, vagy integrálni más rendszerekkel, például adatbázisokkal vagy felhőalapú tárolási megoldásokkal.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF?**
-   - Átfogó könyvtár PDF fájlok .NET alkalmazásokban történő feldolgozásához.
-2. **Használhatom az Aspose.PDF-et kereskedelmi projektekben?**
-   - Igen, vásárolhatsz licencet a kereskedelmi célú felhasználáshoz.
-3. **Van bármilyen támogatás, ha problémákba ütközöm?**
-   - Igen, látogassa meg [Aspose Fórum](https://forum.aspose.com/c/pdf/10) támogatásért és közösségi segítségért.
-4. **Az Aspose.PDF hatékonyan tudja kezelni a nagy PDF fájlokat?**
-   - Teljesítményre optimalizált, de a nagyon nagy dokumentumok kezeléséhez érdemes figyelembe venni a legjobb gyakorlatokat.
-5. **Hogyan frissíthetem az Aspose.PDF fájlt a projektemben?**
-   - Használd a csomagkezelőt a legújabb verzióra frissítéshez.
+
+**Mi az Aspose.PDF?**  
+Átfogó könyvtár PDF fájlok .NET alkalmazásokban történő feldolgozásához.
+
+**Használhatom az Aspose.PDF-et kereskedelmi projektekben?**  
+Igen, vásárolhatsz licencet a kereskedelmi célú felhasználáshoz.
+
+**Van bármilyen támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg [Aspose Fórum](https://forum.aspose.com/c/pdf/10) támogatásért és közösségi segítségért.
+
+**Az Aspose.PDF hatékonyan tudja kezelni a nagy PDF fájlokat?**  
+Teljesítményre optimalizált, de a nagyon nagy dokumentumok kezeléséhez érdemes figyelembe venni a legjobb gyakorlatokat.
+
+**Hogyan frissíthetem az Aspose.PDF fájlt a projektemben?**  
+Használd a csomagkezelőt a legújabb verzióra frissítéshez.
 
 ## Erőforrás
 - [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

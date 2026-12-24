@@ -108,16 +108,22 @@ Seguir as práticas recomendadas para gerenciamento de memória Java ajudará a 
 Neste tutorial, exploramos como adicionar uma data de validade a PDFs usando o Aspose.PDF para Java. Esse recurso é essencial para gerenciar a validade de documentos em diversos contextos profissionais. 
 Para aprimorar ainda mais suas habilidades, considere explorar funcionalidades adicionais do Aspose.PDF, como assinaturas digitais ou recursos de preenchimento de formulários. Incentivamos você a experimentar esses recursos e integrá-los aos seus projetos.
 ## Seção de perguntas frequentes
-1. **Qual é a finalidade de definir uma data de validade em um PDF?**
-   - Para controlar a validade do documento e garantir que ele seja usado somente dentro de um período específico.
-2. **Posso usar o Aspose.PDF gratuitamente?**
-   - Sim, você pode começar com um teste gratuito para explorar seus recursos.
-3. **Como lidar com erros de JavaScript no PDF?**
-   - Verifique a sintaxe do seu script e teste-o cuidadosamente antes de incorporá-lo ao PDF.
-4. **É possível definir datas de validade diferentes para vários documentos?**
-   - Com certeza. Personalize a lógica JavaScript para cada documento conforme necessário.
-5. **E se minha organização precisar de uma licença de longo prazo?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para explorar opções de licenciamento adequadas às necessidades comerciais.
+
+**Qual é a finalidade de definir uma data de validade em um PDF?**  
+Para controlar a validade do documento e garantir que ele seja usado somente dentro de um período específico.
+
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, você pode começar com um teste gratuito para explorar seus recursos.
+
+**Como lidar com erros de JavaScript no PDF?**  
+Verifique a sintaxe do seu script e teste-o cuidadosamente antes de incorporá-lo ao PDF.
+
+**É possível definir datas de validade diferentes para vários documentos?**  
+Com certeza. Personalize a lógica JavaScript para cada documento conforme necessário.
+
+**E se minha organização precisar de uma licença de longo prazo?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para explorar opções de licenciamento adequadas às necessidades comerciais.
+
 ## Recursos
 - **Documentação**: Mergulhe mais fundo nos recursos do Aspose.PDF em [Documentação Aspose](https://reference.aspose.com/pdf/java/).
 - **Download**: Obtenha a versão mais recente do Aspose.PDF em [aqui](https://releases.aspose.com/pdf/java/).

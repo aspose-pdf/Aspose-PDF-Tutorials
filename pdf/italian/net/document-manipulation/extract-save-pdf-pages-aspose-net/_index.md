@@ -124,20 +124,20 @@ Pronti ad affrontare manipolazioni PDF più avanzate? Prendete in considerazione
 
 ## Sezione FAQ
 
-1. **Come posso assicurarmi che le pagine estratte siano di alta qualità?**
-   - Utilizza le impostazioni integrate di Aspose.PDF per mantenere la qualità delle immagini e del testo durante l'estrazione.
+**Come posso assicurarmi che le pagine estratte siano di alta qualità?**  
+Utilizza le impostazioni integrate di Aspose.PDF per mantenere la qualità delle immagini e del testo durante l'estrazione.
 
-2. **Posso estrarre più pagine contemporaneamente?**
-   - Sì, modificando la logica del ciclo all'interno del frammento di codice.
+**Posso estrarre più pagine contemporaneamente?**  
+Sì, modificando la logica del ciclo all'interno del frammento di codice.
 
-3. **Esiste un limite per la dimensione del file PDF da estrarre?**
-   - Sebbene non esistano limiti rigorosi, le prestazioni possono variare con file di grandi dimensioni.
+**Esiste un limite per la dimensione del file PDF da estrarre?**  
+Sebbene non esistano limiti rigorosi, le prestazioni possono variare con file di grandi dimensioni.
 
-4. **Come gestire i PDF crittografati?**
-   - Utilizzare i metodi di decrittazione di Aspose.PDF per accedere alle pagine protette prima dell'estrazione.
+**Come gestire i PDF crittografati?**  
+Utilizzare i metodi di decrittazione di Aspose.PDF per accedere alle pagine protette prima dell'estrazione.
 
-5. **Cosa succede se il numero di pagina supera la lunghezza del documento?**
-   - Implementare la gestione degli errori per rilevare e gestire in modo appropriato le eccezioni di indice fuori intervallo.
+**Cosa succede se il numero di pagina supera la lunghezza del documento?**  
+Implementare la gestione degli errori per rilevare e gestire in modo appropriato le eccezioni di indice fuori intervallo.
 
 Comprendendo questi aspetti, puoi migliorare ulteriormente le tue capacità di manipolazione dei PDF con sicurezza.
 

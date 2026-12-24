@@ -129,20 +129,21 @@ contentEditor.Save(dataDir + "AddAttachment-Stream_out.pdf");
 下一步包括試驗其他文件操作並探索 Aspose.PDF 提供的高級功能。
 
 ## 常見問題部分
-1. **如何為單一 PDF 新增多個附件？**
-   - 使用 `AddDocumentAttachment` 對要附加的每個文件迭代該方法。
 
-2. **我可以直接從 URL 附加文件嗎？**
-   - 首先，將內容下載到本機的串流或檔案中，然後再附加。
+**如何為單一 PDF 新增多個附件？**  
+使用 `AddDocumentAttachment` 對要附加的每個文件迭代該方法。
 
-3. **使用 Aspose.PDF 可以將哪些類型的文件附加到 PDF？**
-   - 只要您的作業系統和 .NET 環境支持，就可以附加任何檔案類型。
+**我可以直接從 URL 附加文件嗎？**  
+首先，將內容下載到本機的串流或檔案中，然後再附加。
 
-4. **Aspose.PDF 中的附件大小有限制嗎？**
-   - 雖然沒有具體的限制，但磁碟空間和記憶體等實際限制應該會指導您使用的附件大小。
+**使用 Aspose.PDF 可以將哪些類型的文件附加到 PDF？**  
+只要您的作業系統和 .NET 環境支持，就可以附加任何檔案類型。
 
-5. **如何使用 Aspose.PDF 從 PDF 中刪除附件？**
-   - 使用 `PdfContentEditor` 開啟文件並呼叫的類 `RemoveAttachments()` 清除所有附件或按名稱指定特定附件。
+**Aspose.PDF 中的附件大小有限制嗎？**  
+雖然沒有具體的限制，但磁碟空間和記憶體等實際限制應該會指導您使用的附件大小。
+
+**如何使用 Aspose.PDF 從 PDF 中刪除附件？**  
+使用 `PdfContentEditor` 開啟文件並呼叫的類 `RemoveAttachments()` 清除所有附件或按名稱指定特定附件。
 
 ## 資源
 - [文件](https://reference.aspose.com/pdf/net/)

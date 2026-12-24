@@ -125,20 +125,20 @@ Becerilerinizi daha da geliştirmek için Aspose.PDF'nin şifreleme, açıklama 
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i ticari uygulamalarda kullanabilir miyim?**
-   - Evet, bir lisans satın aldıktan sonra [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
+**Aspose.PDF for .NET'i ticari uygulamalarda kullanabilir miyim?**  
+Evet, bir lisans satın aldıktan sonra [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
 
-2. **Aspose.PDF for .NET'i kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework 4.0 veya üzeri; Visual Studio 2015 veya daha yenisi.
+**Aspose.PDF for .NET'i kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework 4.0 veya üzeri; Visual Studio 2015 veya daha yenisi.
 
-3. **Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
-   - Dosyanın bölümlerini işlemek için akış özelliğini kullanın ve bellek kullanımını azaltın.
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
+Dosyanın bölümlerini işlemek için akış özelliğini kullanın ve bellek kullanımını azaltın.
 
-4. **C# dışında başka diller için destek var mı?**
-   - Evet, Aspose.PDF ilgili API'leri aracılığıyla Java ve Python da dahil olmak üzere birden fazla dili destekler.
+**C# dışında başka diller için destek var mı?**  
+Evet, Aspose.PDF ilgili API'leri aracılığıyla Java ve Python da dahil olmak üzere birden fazla dili destekler.
 
-5. **Şifre çözme sırasında bir hatayla karşılaşırsam ne olur?**
-   - Şifrenizin geçerliliğini kontrol edin ve dosya izinlerinin uygun olduğundan emin olun.
+**Şifre çözme sırasında bir hatayla karşılaşırsam ne olur?**  
+Şifrenizin geçerliliğini kontrol edin ve dosya izinlerinin uygun olduğundan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

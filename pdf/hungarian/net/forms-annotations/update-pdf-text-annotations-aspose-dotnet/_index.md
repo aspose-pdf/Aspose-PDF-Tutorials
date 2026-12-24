@@ -154,16 +154,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Próbáld k
 
 ## GYIK szekció
 
-1. **Hogyan frissíthetek egyszerre több megjegyzést?**
-   - Hurok végig a `Annotations` gyűjteményt, és szükség szerint alkalmazza a módosításokat.
-2. **Módosíthatom a betűméreten és -színen kívül más annotációs tulajdonságokat?**
-   - Igen, az Aspose.PDF számos tulajdonságot támogat, mint például a szegélystílus, az átlátszóság stb.
-3. **Mi van, ha nincsenek megjegyzések az oldalon?**
-   - Végezzen el ellenőrzéseket az ilyen esetek szabályos kezelésére.
-4. **Hogyan biztosíthatom a kompatibilitást a különböző PDF-verziókkal?**
-   - Az Aspose.PDF fájlt különféle PDF szabványokhoz tervezték, azonban tesztelése ajánlott.
-5. **Lehetséges automatizálni ezt a folyamatot nagy dokumentumkötegek esetén?**
-   - Feltétlenül! Használj ciklusokat és kötegelt feldolgozási technikákat több fájl hatékony kezeléséhez.
+**Hogyan frissíthetek egyszerre több megjegyzést?**  
+Hurok végig a `Annotations` gyűjteményt, és szükség szerint alkalmazza a módosításokat.
+
+**Módosíthatom a betűméreten és -színen kívül más annotációs tulajdonságokat?**  
+Igen, az Aspose.PDF számos tulajdonságot támogat, mint például a szegélystílus, az átlátszóság stb.
+
+**Mi van, ha nincsenek megjegyzések az oldalon?**  
+Végezzen el ellenőrzéseket az ilyen esetek szabályos kezelésére.
+
+**Hogyan biztosíthatom a kompatibilitást a különböző PDF-verziókkal?**  
+Az Aspose.PDF fájlt különféle PDF szabványokhoz tervezték, azonban tesztelése ajánlott.
+
+**Lehetséges automatizálni ezt a folyamatot nagy dokumentumkötegek esetén?**  
+Feltétlenül! Használj ciklusokat és kötegelt feldolgozási technikákat több fájl hatékony kezeléséhez.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

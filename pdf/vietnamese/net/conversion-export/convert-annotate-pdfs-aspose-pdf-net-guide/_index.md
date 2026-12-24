@@ -178,5 +178,6 @@ Bạn đã học cách chuyển đổi PDF thành hình ảnh và làm nổi b�
 Các bước tiếp theo có thể bao gồm khám phá các chức năng bổ sung do Aspose.PDF cung cấp, chẳng hạn như chỉnh sửa nội dung PDF hoặc hợp nhất nhiều tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi tất cả các trang của tệp PDF thành hình ảnh không?**
-   Có, lặp qua từng trang và áp dụng quy trình chuyển đổi để trích xuất hình ảnh từ mọi trang.
+
+**Tôi có thể chuyển đổi tất cả các trang của tệp PDF thành hình ảnh không?**  
+Có, lặp qua từng trang và áp dụng quy trình chuyển đổi để trích xuất hình ảnh từ mọi trang.

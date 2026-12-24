@@ -178,14 +178,15 @@ In diesem Tutorial haben wir untersucht, wie Sie die Tabulatorreihenfolge von Fo
 Sind Sie bereit, Ihre PDF-Verwaltungsfähigkeiten auf die nächste Stufe zu heben? Versuchen Sie, diese Lösung noch heute in Ihre Projekte zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist eine Tabulatorreihenfolge in PDF-Formularen?**
-   Mit der Tabulatorreihenfolge wird die Reihenfolge bezeichnet, in der auf Formularfelder zugegriffen wird, wenn Benutzer mit der Tabulatortaste durch sie navigieren.
 
-2. **Kann ich Aspose.PDF für .NET mit anderen Programmiersprachen verwenden?**
-   Aspose.PDF bietet ähnliche Funktionen auf verschiedenen Plattformen, aber dieses Tutorial befasst sich speziell mit C#- und .NET-Umgebungen.
+**Was ist eine Tabulatorreihenfolge in PDF-Formularen?**  
+Mit der Tabulatorreihenfolge wird die Reihenfolge bezeichnet, in der auf Formularfelder zugegriffen wird, wenn Benutzer mit der Tabulatortaste durch sie navigieren.
 
-3. **Wie behebe ich Probleme mit Einstellungen für die Tabulatorreihenfolge, die nicht gespeichert werden?**
-   Stellen Sie sicher, dass das Dokument nach dem Festlegen der Tabulatorreihenfolge gespeichert wird. Überprüfen Sie den Speichervorgang auf Fehler und stellen Sie sicher, dass Sie Schreibberechtigungen für das Ausgabeverzeichnis haben.
+**Kann ich Aspose.PDF für .NET mit anderen Programmiersprachen verwenden?**  
+Aspose.PDF bietet ähnliche Funktionen auf verschiedenen Plattformen, aber dieses Tutorial befasst sich speziell mit C#- und .NET-Umgebungen.
 
-4. **Ist die Nutzung von Aspose.PDF kostenlos?**
-   Obwohl eine kostenlose Testversion verfügbar ist, ist für die volle Funktionalität der Kauf einer Lizenz oder der Erhalt einer temporären Lizenz von [Asposes Website](https://purchase.aspose.com/).
+**Wie behebe ich Probleme mit Einstellungen für die Tabulatorreihenfolge, die nicht gespeichert werden?**  
+Stellen Sie sicher, dass das Dokument nach dem Festlegen der Tabulatorreihenfolge gespeichert wird. Überprüfen Sie den Speichervorgang auf Fehler und stellen Sie sicher, dass Sie Schreibberechtigungen für das Ausgabeverzeichnis haben.
+
+**Ist die Nutzung von Aspose.PDF kostenlos?**  
+Obwohl eine kostenlose Testversion verfügbar ist, ist für die volle Funktionalität der Kauf einer Lizenz oder der Erhalt einer temporären Lizenz von [Asposes Website](https://purchase.aspose.com/).

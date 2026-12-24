@@ -128,16 +128,21 @@ Wykorzystanie Aspose.PDF dla .NET usprawnia przepływ pracy drukowania dokument�
 Gotowy przejąć kontrolę nad procesami drukowania? Zanurz się głębiej, eksperymentując z podanymi przykładami kodu i odkryj dodatkowe funkcje Aspose.PDF!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Aby dodać bibliotekę, należy użyć interfejsu .NET CLI, Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet.
-2. **Czy mogę drukować bezpośrednio do pliku, nie otwierając okna dialogowego drukarki?**
-   - Tak, skonfiguruj `PrintToFile` w PrinterSettings i podaj nazwę pliku wyjściowego.
-3. **Czym jest natywne renderowanie czcionek?**
-   - Umożliwia renderowanie czcionek przy użyciu domyślnych ustawień systemu, co zapewnia lepszą kompatybilność i wygląd.
-4. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Optymalizuj wykorzystanie zasobów, ostrożnie zarządzając pamięcią i usuwając obiekty, gdy nie są już potrzebne.
-5. **Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**
-   - Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Aby dodać bibliotekę, należy użyć interfejsu .NET CLI, Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet.
+
+**Czy mogę drukować bezpośrednio do pliku, nie otwierając okna dialogowego drukarki?**  
+Tak, skonfiguruj `PrintToFile` w PrinterSettings i podaj nazwę pliku wyjściowego.
+
+**Czym jest natywne renderowanie czcionek?**  
+Umożliwia renderowanie czcionek przy użyciu domyślnych ustawień systemu, co zapewnia lepszą kompatybilność i wygląd.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Optymalizuj wykorzystanie zasobów, ostrożnie zarządzając pamięcią i usuwając obiekty, gdy nie są już potrzebne.
+
+**Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**  
+Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - Dokumentacja: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

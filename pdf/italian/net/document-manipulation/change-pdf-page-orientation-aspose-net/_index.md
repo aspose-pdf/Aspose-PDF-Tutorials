@@ -131,16 +131,21 @@ Hai imparato a caricare, scorrere le pagine PDF e modificarne l'orientamento uti
 Esplora le funzionalità aggiuntive di Aspose.PDF, come l'unione, la divisione o la crittografia dei PDF, per migliorare ulteriormente le tue applicazioni.
 
 ## Sezione FAQ
-1. **Posso modificare l'orientamento solo di pagine specifiche?**
-   - Sì, eseguendo l'iterazione su un sottoinsieme di pagine utilizzando i numeri di pagina.
-2. **Cosa succede se inizialmente il mio documento presenta orientamenti misti?**
-   - È possibile effettuare regolazioni condizionali in base alle dimensioni correnti di ogni pagina.
-3. **In che modo Aspose.PDF gestisce i documenti di grandi dimensioni?**
-   - Gestisce in modo efficiente la memoria, ma per i file di grandi dimensioni è consigliabile l'elaborazione in blocchi.
-4. **Esiste un modo per visualizzare in anteprima le modifiche prima di salvare il documento?**
-   - Sebbene l'anteprima diretta non sia supportata, è possibile salvare versioni provvisorie e rivederle manualmente.
-5. **Posso automatizzare questo processo per più PDF?**
-   - Assolutamente! Implementa l'elaborazione batch eseguendo un ciclo su una directory di file PDF.
+
+**Posso modificare l'orientamento solo di pagine specifiche?**  
+Sì, eseguendo l'iterazione su un sottoinsieme di pagine utilizzando i numeri di pagina.
+
+**Cosa succede se inizialmente il mio documento presenta orientamenti misti?**  
+È possibile effettuare regolazioni condizionali in base alle dimensioni correnti di ogni pagina.
+
+**In che modo Aspose.PDF gestisce i documenti di grandi dimensioni?**  
+Gestisce in modo efficiente la memoria, ma per i file di grandi dimensioni è consigliabile l'elaborazione in blocchi.
+
+**Esiste un modo per visualizzare in anteprima le modifiche prima di salvare il documento?**  
+Sebbene l'anteprima diretta non sia supportata, è possibile salvare versioni provvisorie e rivederle manualmente.
+
+**Posso automatizzare questo processo per più PDF?**  
+Assolutamente! Implementa l'elaborazione batch eseguendo un ciclo su una directory di file PDF.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

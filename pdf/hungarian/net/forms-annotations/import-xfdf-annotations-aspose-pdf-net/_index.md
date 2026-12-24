@@ -148,20 +148,20 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Prób�
 
 ## GYIK szekció
 
-1. **Importálhatok különböző típusú annotációkat az Aspose.PDF használatával?**
-   - Igen, megadhat különféle megjegyzéstípusokat, például szöveget, hivatkozást vagy egyéni megjegyzéseket.
+**Importálhatok különböző típusú annotációkat az Aspose.PDF használatával?**  
+Igen, megadhat különféle megjegyzéstípusokat, például szöveget, hivatkozást vagy egyéni megjegyzéseket.
 
-2. **Milyen gyakori problémák merülnek fel az XFDF fájlok importálásakor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az inkompatibilis XFDF formátumok.
+**Milyen gyakori problémák merülnek fel az XFDF fájlok importálásakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az inkompatibilis XFDF formátumok.
 
-3. **Hogyan biztosíthatom az optimális teljesítményt nagyméretű dokumentumok feldolgozása közben?**
-   - Használjon hatékony memóriakezelési technikákat, és a jobb teljesítmény érdekében vegye figyelembe az aszinkron műveleteket.
+**Hogyan biztosíthatom az optimális teljesítményt nagyméretű dokumentumok feldolgozása közben?**  
+Használjon hatékony memóriakezelési technikákat, és a jobb teljesítmény érdekében vegye figyelembe az aszinkron műveleteket.
 
-4. **Alkalmas az Aspose.PDF dokumentumok kötegelt feldolgozására?**
-   - Abszolút úgy tervezték, hogy hatékonyan kezeljen több fájlt kötegelt műveletekben.
+**Alkalmas az Aspose.PDF dokumentumok kötegelt feldolgozására?**  
+Abszolút úgy tervezték, hogy hatékonyan kezeljen több fájlt kötegelt műveletekben.
 
-5. **Hol találom az Aspose.PDF további, haladóbb funkcióit?**
-   - Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) és fedezzen fel további funkciókat, mint például a PDF konvertálása, szerkesztése és egyebek.
+**Hol találom az Aspose.PDF további, haladóbb funkcióit?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) és fedezzen fel további funkciókat, mint például a PDF konvertálása, szerkesztése és egyebek.
 
 ## Erőforrás
 

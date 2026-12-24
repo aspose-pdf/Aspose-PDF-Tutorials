@@ -111,16 +111,21 @@ Aspose.PDF for .NET kullanarak PDF/A-1a standartlarını nasıl doğrulayacağı
 **Harekete Geçme Çağrısı:** Uyumluluğu sağlamak için bu çözümü bugün projenize uygulayın!
 
 ## SSS Bölümü
-1. **PDF/A-1a nedir?**
-   - Uzun vadeli arşivleme için ISO 19005 standardının bir alt kümesidir.
-2. **Aspose.PDF ile diğer PDF standartlarını doğrulayabilir miyim?**
-   - Evet, PDF/A-1b ve PDF/X dahil.
-3. **Aspose.PDF'i kullanmak için lisansa ihtiyaç var mı?**
-   - Ücretsiz deneme sürümü mevcut; üretim için lisans satın almanız gerekiyor.
-4. **Doğrulama hatalarını nasıl giderebilirim?**
-   - Ayrıntılı hata mesajları için XML sonuç dosyasını inceleyin.
-5. **Bu kod ticari uygulamalarda kullanılabilir mi?**
-   - Evet, uygun bir Aspose lisansı ile.
+
+**PDF/A-1a nedir?**  
+Uzun vadeli arşivleme için ISO 19005 standardının bir alt kümesidir.
+
+**Aspose.PDF ile diğer PDF standartlarını doğrulayabilir miyim?**  
+Evet, PDF/A-1b ve PDF/X dahil.
+
+**Aspose.PDF'i kullanmak için lisansa ihtiyaç var mı?**  
+Ücretsiz deneme sürümü mevcut; üretim için lisans satın almanız gerekiyor.
+
+**Doğrulama hatalarını nasıl giderebilirim?**  
+Ayrıntılı hata mesajları için XML sonuç dosyasını inceleyin.
+
+**Bu kod ticari uygulamalarda kullanılabilir mi?**  
+Evet, uygun bir Aspose lisansı ile.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -105,16 +105,21 @@ In dieser Anleitung erfahren Sie, wie Sie die Größe von PDF-Dokumenten mit Asp
 Entdecken Sie weitere Funktionen von Aspose.PDF, indem Sie in die umfassende Dokumentation eintauchen und mit verschiedenen Optimierungseinstellungen experimentieren.
 
 ## FAQ-Bereich
-1. **Welchen Vorteil bietet die Reduzierung der PDF-Dateigröße?**
-   - Reduziert die Dateigröße und verbessert die Speichereffizienz und die gemeinsame Nutzung.
-2. **Kann ich nach der Komprimierung immer noch qualitativ hochwertige Bilder anzeigen?**
-   - Ja, Aspose.PDF optimiert, ohne die Bildqualität wesentlich zu beeinträchtigen.
-3. **Ist für alle Funktionen eine Lizenz erforderlich?**
-   - Für die volle Funktionalität über die Testphase hinaus ist eine temporäre oder Volllizenz erforderlich.
-4. **Welche Auswirkungen hat dies auf vorhandene PDF-Anmerkungen?**
-   - Anmerkungen bleiben erhalten, sofern sie während der Optimierung nicht ausdrücklich entfernt werden.
-5. **Kann ich diesen Prozess im Batchmodus automatisieren?**
-   - Ja, Skripten Sie diese Vorgänge, um mehrere Dateien effizient zu verarbeiten.
+
+**Welchen Vorteil bietet die Reduzierung der PDF-Dateigröße?**  
+Reduziert die Dateigröße und verbessert die Speichereffizienz und die gemeinsame Nutzung.
+
+**Kann ich nach der Komprimierung immer noch qualitativ hochwertige Bilder anzeigen?**  
+Ja, Aspose.PDF optimiert, ohne die Bildqualität wesentlich zu beeinträchtigen.
+
+**Ist für alle Funktionen eine Lizenz erforderlich?**  
+Für die volle Funktionalität über die Testphase hinaus ist eine temporäre oder Volllizenz erforderlich.
+
+**Welche Auswirkungen hat dies auf vorhandene PDF-Anmerkungen?**  
+Anmerkungen bleiben erhalten, sofern sie während der Optimierung nicht ausdrücklich entfernt werden.
+
+**Kann ich diesen Prozess im Batchmodus automatisieren?**  
+Ja, Skripten Sie diese Vorgänge, um mehrere Dateien effizient zu verarbeiten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

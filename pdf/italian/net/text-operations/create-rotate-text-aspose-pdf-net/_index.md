@@ -195,20 +195,20 @@ In questo tutorial, hai imparato a creare e manipolare il testo nei PDF utilizza
 
 ## Sezione FAQ
 
-1. **Come posso cambiare lo stile del carattere?**
-   - Utilizzo `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` per impostare un nuovo stile di carattere.
+**Come posso cambiare lo stile del carattere?**  
+Utilizzo `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` per impostare un nuovo stile di carattere.
 
-2. **Cosa succede se il mio testo non viene visualizzato correttamente?**
-   - Assicurati che tutti i font richiesti siano installati e accessibili dalla tua applicazione.
+**Cosa succede se il mio testo non viene visualizzato correttamente?**  
+Assicurati che tutti i font richiesti siano installati e accessibili dalla tua applicazione.
 
-3. **Posso usare Aspose.PDF per l'elaborazione batch?**
-   - Sì, progetta la tua soluzione in modo che gestisca più documenti in modo efficiente utilizzando cicli o elaborazione parallela.
+**Posso usare Aspose.PDF per l'elaborazione batch?**  
+Sì, progetta la tua soluzione in modo che gestisca più documenti in modo efficiente utilizzando cicli o elaborazione parallela.
 
-4. **Sono supportate diverse versioni PDF?**
-   - Aspose.PDF supporta vari standard PDF; se necessario, assicura la compatibilità specificando la versione desiderata durante la creazione del documento.
+**Sono supportate diverse versioni PDF?**  
+Aspose.PDF supporta vari standard PDF; se necessario, assicura la compatibilità specificando la versione desiderata durante la creazione del documento.
 
-5. **Come posso ottenere una licenza temporanea?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno e rimuovere le limitazioni alla sperimentazione.
+**Come posso ottenere una licenza temporanea?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno e rimuovere le limitazioni alla sperimentazione.
 
 ## Risorse
 - **Documentazione**: Esplora la documentazione API completa su [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).

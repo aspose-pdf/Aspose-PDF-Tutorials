@@ -166,20 +166,20 @@ Pronto para implementar esta solução? Aprofunde-se consultando [Documentação
 
 ## Seção de perguntas frequentes
 
-1. **Como faço para gerenciar o licenciamento do Aspose.PDF?**
-   - Comece com um teste gratuito ou obtenha uma licença temporária para acesso total. Para projetos de longo prazo, considere comprar.
+**Como faço para gerenciar o licenciamento do Aspose.PDF?**  
+Comece com um teste gratuito ou obtenha uma licença temporária para acesso total. Para projetos de longo prazo, considere comprar.
 
-2. **Posso personalizar ainda mais os estilos de tabela?**
-   - Sim! Explore mais opções de estilo, como margens de células e preenchimento, na documentação.
+**Posso personalizar ainda mais os estilos de tabela?**  
+Sim! Explore mais opções de estilo, como margens de células e preenchimento, na documentação.
 
-3. **E se meu PDF precisar de mais de uma tabela?**
-   - Basta criar vários `Table` objetos e adicioná-los a diferentes páginas, conforme necessário.
+**E se meu PDF precisar de mais de uma tabela?**  
+Basta criar vários `Table` objetos e adicioná-los a diferentes páginas, conforme necessário.
 
-4. **Como posso solucionar erros comuns com o Aspose.PDF?**
-   - Consulte o [fórum de suporte](https://forum.aspose.com/c/pdf/10) para soluções de desenvolvedores e do suporte da Aspose.
+**Como posso solucionar erros comuns com o Aspose.PDF?**  
+Consulte o [fórum de suporte](https://forum.aspose.com/c/pdf/10) para soluções de desenvolvedores e do suporte da Aspose.
 
-5. **É possível integrar essa geração de PDF em um aplicativo web?**
-   - Com certeza! O Aspose.PDF é compatível com aplicativos ASP.NET, o que o torna versátil para soluções baseadas na web.
+**É possível integrar essa geração de PDF em um aplicativo web?**  
+Com certeza! O Aspose.PDF é compatível com aplicativos ASP.NET, o que o torna versátil para soluções baseadas na web.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

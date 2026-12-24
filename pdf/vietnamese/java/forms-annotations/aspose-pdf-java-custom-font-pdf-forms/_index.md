@@ -138,16 +138,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và thi
 Sẵn sàng để tiến xa hơn? Hãy khám phá các tài nguyên bên dưới hoặc tham gia thảo luận cộng đồng của chúng tôi!
 
 ## Phần Câu hỏi thường gặp
-1. **Nếu phông chữ của tôi không có trong kho lưu trữ thì sao?**
-   - Đảm bảo phông chữ được cài đặt trên hệ thống của bạn hoặc sử dụng phông chữ thay thế có sẵn.
-2. **Tôi có thể thay đổi phông chữ cho nhiều trường cùng lúc không?**
-   - Có, lặp lại các trường biểu mẫu và áp dụng các thiết lập tương tự cho từng trường.
-3. **Aspose.PDF Java có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử; tuy nhiên, cần phải có giấy phép để sử dụng đầy đủ chức năng mà không có hình mờ.
-4. **Tôi phải xử lý lỗi trong quá trình chỉnh sửa PDF như thế nào?**
-   - Triển khai các khối try-catch để quản lý ngoại lệ và lỗi nhật ký một cách khéo léo.
-5. **Phương pháp này có thể sử dụng được với các ngôn ngữ lập trình khác được Aspose.PDF hỗ trợ không?**
-   - Có, các chức năng tương tự có sẵn trong .NET, C++ và các phiên bản ngôn ngữ khác của Aspose.PDF.
+
+**Nếu phông chữ của tôi không có trong kho lưu trữ thì sao?**  
+Đảm bảo phông chữ được cài đặt trên hệ thống của bạn hoặc sử dụng phông chữ thay thế có sẵn.
+
+**Tôi có thể thay đổi phông chữ cho nhiều trường cùng lúc không?**  
+Có, lặp lại các trường biểu mẫu và áp dụng các thiết lập tương tự cho từng trường.
+
+**Aspose.PDF Java có miễn phí sử dụng không?**  
+Có phiên bản dùng thử; tuy nhiên, cần phải có giấy phép để sử dụng đầy đủ chức năng mà không có hình mờ.
+
+**Tôi phải xử lý lỗi trong quá trình chỉnh sửa PDF như thế nào?**  
+Triển khai các khối try-catch để quản lý ngoại lệ và lỗi nhật ký một cách khéo léo.
+
+**Phương pháp này có thể sử dụng được với các ngôn ngữ lập trình khác được Aspose.PDF hỗ trợ không?**  
+Có, các chức năng tương tự có sẵn trong .NET, C++ và các phiên bản ngôn ngữ khác của Aspose.PDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

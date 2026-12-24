@@ -164,20 +164,20 @@ Para explorar melhor os recursos do Aspose.PDF, considere mergulhar em seus [doc
 
 ## Seção de perguntas frequentes
 
-1. **Posso criar marcadores em um PDF sem usar código?**
-   - Sim, muitos editores de PDF oferecem opções de criação de marcadores baseadas em GUI, mas a codificação oferece mais flexibilidade para automação.
+**Posso criar marcadores em um PDF sem usar código?**  
+Sim, muitos editores de PDF oferecem opções de criação de marcadores baseadas em GUI, mas a codificação oferece mais flexibilidade para automação.
 
-2. **Como posso lidar com documentos grandes de forma eficiente com o Aspose.PDF?**
-   - Processe documentos em blocos e descarte objetos prontamente para conservar memória.
+**Como posso lidar com documentos grandes de forma eficiente com o Aspose.PDF?**  
+Processe documentos em blocos e descarte objetos prontamente para conservar memória.
 
-3. **Quais são os benefícios de usar marcadores aninhados?**
-   - Eles oferecem uma estrutura hierárquica que melhora a navegação, especialmente em documentos complexos.
+**Quais são os benefícios de usar marcadores aninhados?**  
+Eles oferecem uma estrutura hierárquica que melhora a navegação, especialmente em documentos complexos.
 
-4. **É possível atualizar favoritos existentes?**
-   - Sim, você pode modificar propriedades de favoritos, como títulos e destinos, programaticamente.
+**É possível atualizar favoritos existentes?**  
+Sim, você pode modificar propriedades de favoritos, como títulos e destinos, programaticamente.
 
-5. **Posso exportar favoritos para outro formato?**
-   - Embora o Aspose.PDF se concentre no gerenciamento de PDFs, a exportação de dados pode exigir processamento ou ferramentas adicionais.
+**Posso exportar favoritos para outro formato?**  
+Embora o Aspose.PDF se concentre no gerenciamento de PDFs, a exportação de dados pode exigir processamento ou ferramentas adicionais.
 
 ## Recursos
 

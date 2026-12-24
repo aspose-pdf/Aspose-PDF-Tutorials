@@ -140,20 +140,20 @@ File.WriteAllText("path/to/output/notifications_out.txt", notifications);
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.PDF for .NET？**
-   - 按照上述说明通过 NuGet 包管理器或 .NET CLI 安装。
+**如何安装 Aspose.PDF for .NET？**  
+按照上述说明通过 NuGet 包管理器或 .NET CLI 安装。
 
-2. **我可以动态修改文本片段的字体大小吗？**
-   - 是的，使用 `TextFragment.TextState.FontSize` 以编程方式设置不同的尺寸。
+**我可以动态修改文本片段的字体大小吗？**  
+是的，使用 `TextFragment.TextState.FontSize` 以编程方式设置不同的尺寸。
 
-3. **是否可以一次从多个页面提取内容？**
-   - 迭代 `doc.Pages` 并申请 `GetNotifications()` 针对每个页面单独进行。
+**是否可以一次从多个页面提取内容？**  
+迭代 `doc.Pages` 并申请 `GetNotifications()` 针对每个页面单独进行。
 
-4. **如果我的文档无法正确保存，我该怎么办？**
-   - 检查文件路径、权限并确保 Aspose.PDF 库已更新。
+**如果我的文档无法正确保存，我该怎么办？**  
+检查文件路径、权限并确保 Aspose.PDF 库已更新。
 
-5. **Aspose.PDF 可以处理加密的 PDF 吗？**
-   - 是的，但您可能需要根据加密级别提供解密密钥或密码。
+**Aspose.PDF 可以处理加密的 PDF 吗？**  
+是的，但您可能需要根据加密级别提供解密密钥或密码。
 
 ## 资源
 

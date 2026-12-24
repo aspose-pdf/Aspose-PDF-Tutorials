@@ -138,16 +138,21 @@ Das Erstellen und Gestalten von PDFs mit Aspose.PDF für Java ist eine leistungs
 Setzen Sie diese Techniken gerne in Ihren Projekten ein!
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen einer temporären Lizenz und einer gekauften Lizenz?**
-   - Eine temporäre Lizenz bietet die volle Funktionalität ohne Einschränkungen zur Evaluierung, während eine gekaufte Lizenz die Nutzung in der Produktion ermöglicht.
-2. **Kann ich mit Aspose.PDF für Java Bilder zu meiner PDF-Datei hinzufügen?**
-   - Ja, Aspose.PDF unterstützt das Hinzufügen von Bildern durch seine `Image` Klasse.
-3. **Wie verarbeite ich große Dokumente effizient mit Aspose.PDF?**
-   - Optimieren Sie die Speichernutzung, indem Sie nur die erforderlichen Teile laden und effiziente Datenverarbeitungsverfahren nutzen.
-4. **Ist es möglich, mit Aspose.PDF mehrere PDFs zu einer zusammenzuführen?**
-   - Natürlich können Sie die `PdfFileEditor` Klasse zum Zusammenführen von Dokumenten.
-5. **Kann ich Textstile in meinem PDF-Dokument anpassen?**
-   - Ja, wenden Sie verschiedene Textgestaltungsoptionen über die `TextFragment` Und `TextState` Klassen.
+
+**Was ist der Unterschied zwischen einer temporären Lizenz und einer gekauften Lizenz?**  
+Eine temporäre Lizenz bietet die volle Funktionalität ohne Einschränkungen zur Evaluierung, während eine gekaufte Lizenz die Nutzung in der Produktion ermöglicht.
+
+**Kann ich mit Aspose.PDF für Java Bilder zu meiner PDF-Datei hinzufügen?**  
+Ja, Aspose.PDF unterstützt das Hinzufügen von Bildern durch seine `Image` Klasse.
+
+**Wie verarbeite ich große Dokumente effizient mit Aspose.PDF?**  
+Optimieren Sie die Speichernutzung, indem Sie nur die erforderlichen Teile laden und effiziente Datenverarbeitungsverfahren nutzen.
+
+**Ist es möglich, mit Aspose.PDF mehrere PDFs zu einer zusammenzuführen?**  
+Natürlich können Sie die `PdfFileEditor` Klasse zum Zusammenführen von Dokumenten.
+
+**Kann ich Textstile in meinem PDF-Dokument anpassen?**  
+Ja, wenden Sie verschiedene Textgestaltungsoptionen über die `TextFragment` Und `TextState` Klassen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

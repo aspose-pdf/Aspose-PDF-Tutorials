@@ -125,20 +125,20 @@ Para aprimorar ainda mais suas habilidades, considere explorar outros recursos d
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.PDF para .NET em aplicativos comerciais?**
-   - Sim, após adquirir uma licença de [Página de compras da Aspose](https://purchase.aspose.com/buy).
+**Posso usar o Aspose.PDF para .NET em aplicativos comerciais?**  
+Sim, após adquirir uma licença de [Página de compras da Aspose](https://purchase.aspose.com/buy).
 
-2. **Quais são os requisitos de sistema para usar o Aspose.PDF para .NET?**
-   - .NET Framework 4.0 ou posterior; Visual Studio 2015 ou mais recente.
+**Quais são os requisitos de sistema para usar o Aspose.PDF para .NET?**  
+.NET Framework 4.0 ou posterior; Visual Studio 2015 ou mais recente.
 
-3. **Como lidar com arquivos PDF grandes com o Aspose.PDF?**
-   - Use streaming para processar partes do arquivo, reduzindo o uso de memória.
+**Como lidar com arquivos PDF grandes com o Aspose.PDF?**  
+Use streaming para processar partes do arquivo, reduzindo o uso de memória.
 
-4. **Há suporte para outras linguagens além de C#?**
-   - Sim, o Aspose.PDF oferece suporte a diversas linguagens, incluindo Java e Python, por meio de suas respectivas APIs.
+**Há suporte para outras linguagens além de C#?**  
+Sim, o Aspose.PDF oferece suporte a diversas linguagens, incluindo Java e Python, por meio de suas respectivas APIs.
 
-5. **E se eu encontrar um erro durante a descriptografia?**
-   - Verifique a validade da sua senha e garanta as permissões de arquivo corretas.
+**E se eu encontrar um erro durante a descriptografia?**  
+Verifique a validade da sua senha e garanta as permissões de arquivo corretas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

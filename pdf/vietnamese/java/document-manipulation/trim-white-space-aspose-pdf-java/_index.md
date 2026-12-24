@@ -92,16 +92,22 @@ Khi làm việc với Aspose.PDF, hãy lưu ý đến hiệu suất:
 ## Phần kết luận
 Việc cắt khoảng trắng xung quanh các trang trong tài liệu PDF bằng Aspose.PDF for Java giúp cải thiện khả năng trình bày tài liệu. Hướng dẫn này sẽ giúp bạn thiết lập và triển khai tính năng này một cách liền mạch. Để khám phá thêm, hãy cân nhắc thử nghiệm các tính năng khác của thư viện Aspose.PDF hoặc tích hợp nó vào các quy trình làm việc lớn hơn liên quan đến xử lý tài liệu.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho Java là gì?**
-   - Một thư viện toàn diện để quản lý các tệp PDF trong các ứng dụng Java, cung cấp các chức năng như tạo, chỉnh sửa và chuyển đổi.
-2. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ và cân nhắc xử lý tài liệu thành nhiều phần nếu cần thiết.
-3. **Tôi có thể cắt khoảng trắng ở tất cả các trang cùng một lúc không?**
-   - Vâng, lặp lại thông qua `document.getPages()` bộ sưu tập để áp dụng logic cắt xén trên nhiều trang.
-4. **Có hạn chế nào khi dùng thử Aspose.PDF miễn phí không?**
-   - Bản dùng thử miễn phí thường có giới hạn thời gian và có thể bao gồm hình mờ trên tài liệu.
-5. **Làm thế nào để tôi mua giấy phép sử dụng lâu dài?**
-   - Ghé thăm [Mua Aspose](https://purchase.aspose.com/buy) trang để khám phá các tùy chọn cấp phép phù hợp với nhu cầu của bạn.
+
+**Aspose.PDF dành cho Java là gì?**  
+Một thư viện toàn diện để quản lý các tệp PDF trong các ứng dụng Java, cung cấp các chức năng như tạo, chỉnh sửa và chuyển đổi.
+
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ và cân nhắc xử lý tài liệu thành nhiều phần nếu cần thiết.
+
+**Tôi có thể cắt khoảng trắng ở tất cả các trang cùng một lúc không?**  
+Vâng, lặp lại thông qua `document.getPages()` bộ sưu tập để áp dụng logic cắt xén trên nhiều trang.
+
+**Có hạn chế nào khi dùng thử Aspose.PDF miễn phí không?**  
+Bản dùng thử miễn phí thường có giới hạn thời gian và có thể bao gồm hình mờ trên tài liệu.
+
+**Làm thế nào để tôi mua giấy phép sử dụng lâu dài?**  
+Ghé thăm [Mua Aspose](https://purchase.aspose.com/buy) trang để khám phá các tùy chọn cấp phép phù hợp với nhu cầu của bạn.
+
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện có sẵn tại [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **Tải về**: Truy cập các bản phát hành mới nhất qua [Tải xuống Aspose](https://releases.aspose.com/pdf/java/)

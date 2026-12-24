@@ -151,16 +151,20 @@ We encourage you to try implementing these solutions and explore the full potent
 
 ## FAQ Section
 
-1. **How do I handle large PDFs efficiently?**
-   - Consider processing one page at a time, and manage memory usage by disposing of objects after use.
-2. **Can I extract images from password-protected PDFs?**
-   - Yes, Aspose.PDF supports opening encrypted documents with the appropriate permissions.
-3. **What are some common issues during image extraction?**
-   - Incorrect file paths or missing dependencies can cause errors; ensure all prerequisites are met.
-4. **How do I save extracted images to disk?**
-   - Use the `image.Save()` method after extracting, specifying a valid path and format.
-5. **Is Aspose.PDF free to use for commercial applications?**
-   - A trial version is available, but you'll need a license for long-term or commercial usage.
+**How do I handle large PDFs efficiently?**  
+Consider processing one page at a time, and manage memory usage by disposing of objects after use.
+
+**Can I extract images from password-protected PDFs?**  
+Yes, Aspose.PDF supports opening encrypted documents with the appropriate permissions.
+
+**What are some common issues during image extraction?**  
+Incorrect file paths or missing dependencies can cause errors; ensure all prerequisites are met.
+
+**How do I save extracted images to disk?**  
+Use the `image.Save()` method after extracting, specifying a valid path and format.
+
+**Is Aspose.PDF free to use for commercial applications?**  
+A trial version is available, but you'll need a license for long-term or commercial usage.
 
 ## Resources
 - [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

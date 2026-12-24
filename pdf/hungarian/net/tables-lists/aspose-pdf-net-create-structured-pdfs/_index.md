@@ -159,20 +159,20 @@ Készen állsz arra, hogy tudásodat a gyakorlatban is alkalmazd? Alkalmazd a me
 
 ## GYIK szekció
 
-1. **Mi a címkézett tartalom PDF-ekben való használatának fő előnye?**
-   A címkézett tartalom javítja az akadálymentességet és a keresőoptimalizálást (SEO), így a dokumentumok könnyebben navigálhatók a képernyőolvasók és a keresőmotorok számára.
+**Mi a címkézett tartalom PDF-ekben való használatának fő előnye?**  
+A címkézett tartalom javítja az akadálymentességet és a keresőoptimalizálást (SEO), így a dokumentumok könnyebben navigálhatók a képernyőolvasók és a keresőmotorok számára.
 
-2. **Használhatom az Aspose.PDF for .NET fájlt meglévő projektekkel?**
-   Igen, az Aspose.PDF könnyen integrálható a meglévő .NET alkalmazásaiba NuGet vagy közvetlen csomagtelepítés segítségével.
+**Használhatom az Aspose.PDF for .NET fájlt meglévő projektekkel?**  
+Igen, az Aspose.PDF könnyen integrálható a meglévő .NET alkalmazásaiba NuGet vagy közvetlen csomagtelepítés segítségével.
 
-3. **Vannak-e költségei az Aspose.PDF használatának?**
-   Ingyenes próbaverzió érhető el, de a hosszabb használathoz vagy további funkciókhoz licencet kell vásárolni.
+**Vannak-e költségei az Aspose.PDF használatának?**  
+Ingyenes próbaverzió érhető el, de a hosszabb használathoz vagy további funkciókhoz licencet kell vásárolni.
 
-4. **Hogyan biztosíthatom, hogy a PDF-fájljaim akadálymentesek legyenek?**
-   Használjon címkézett elemeket, például szakaszokat és fejléceket logikus struktúra létrehozásához és akadálymentesítési metaadatok, például nyelv beállításához.
+**Hogyan biztosíthatom, hogy a PDF-fájljaim akadálymentesek legyenek?**  
+Használjon címkézett elemeket, például szakaszokat és fejléceket logikus struktúra létrehozásához és akadálymentesítési metaadatok, például nyelv beállításához.
 
-5. **Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**
-   Igen, megfelelő memóriakezelési gyakorlatokkal az Aspose.PDF hatékonyan képes feldolgozni a nagy fájlokat.
+**Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**  
+Igen, megfelelő memóriakezelési gyakorlatokkal az Aspose.PDF hatékonyan képes feldolgozni a nagy fájlokat.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

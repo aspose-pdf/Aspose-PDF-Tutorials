@@ -136,16 +136,21 @@ You now have the tools and knowledge to import annotations into PDFs using Aspos
 Ready to get started? Implement these techniques in your projects and see the difference!
 
 ## FAQ Section
-1. **What types of annotations can I import using Aspose.PDF for .NET?**
-   - You can import various annotation types such as FreeText, Line, Highlight, etc., depending on support within the library.
-2. **Can I use Aspose.PDF for .NET in a commercial application?**
-   - Yes, but you will need to purchase a license or obtain a temporary one for commercial usage.
-3. **How do I handle large PDFs when importing annotations?**
-   - Optimize your code by managing resources carefully and consider processing in chunks if necessary.
-4. **Is there support available if I encounter issues with Aspose.PDF?**
-   - Yes, Aspose offers a comprehensive forum where you can ask questions and get help from the community.
-5. **Can I integrate Aspose.PDF with other .NET libraries?**
-   - Absolutely! Aspose.PDF works well with other .NET components, enabling seamless integration into larger projects.
+
+**What types of annotations can I import using Aspose.PDF for .NET?**  
+You can import various annotation types such as FreeText, Line, Highlight, etc., depending on support within the library.
+
+**Can I use Aspose.PDF for .NET in a commercial application?**  
+Yes, but you will need to purchase a license or obtain a temporary one for commercial usage.
+
+**How do I handle large PDFs when importing annotations?**  
+Optimize your code by managing resources carefully and consider processing in chunks if necessary.
+
+**Is there support available if I encounter issues with Aspose.PDF?**  
+Yes, Aspose offers a comprehensive forum where you can ask questions and get help from the community.
+
+**Can I integrate Aspose.PDF with other .NET libraries?**  
+Absolutely! Aspose.PDF works well with other .NET components, enabling seamless integration into larger projects.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

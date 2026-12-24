@@ -143,20 +143,20 @@ Gotowy, aby przenieść swoje umiejętności przetwarzania PDF na wyższy poziom
 
 ## Sekcja FAQ
 
-1. **Czym jest czcionka Type 1?**
-   - Czcionka Type 1 to skalowalny format czcionki opracowany przez firmę Adobe, szeroko stosowany do profesjonalnego składu tekstu i przygotowywania dokumentów.
+**Czym jest czcionka Type 1?**  
+Czcionka Type 1 to skalowalny format czcionki opracowany przez firmę Adobe, szeroko stosowany do profesjonalnego składu tekstu i przygotowywania dokumentów.
 
-2. **Dlaczego warto osadzać czcionki w plikach PDF?**
-   - Osadzanie czcionek zapewnia spójny wygląd dokumentów na wszystkich urządzeniach i ich spójne wyświetlanie.
+**Dlaczego warto osadzać czcionki w plikach PDF?**  
+Osadzanie czcionek zapewnia spójny wygląd dokumentów na wszystkich urządzeniach i ich spójne wyświetlanie.
 
-3. **Czy mogę używać Aspose.PDF bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje, zanim podejmiesz decyzję o zakupie lub wykupieniu tymczasowej licencji.
+**Czy mogę używać Aspose.PDF bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje, zanim podejmiesz decyzję o zakupie lub wykupieniu tymczasowej licencji.
 
-4. **Co zrobić, jeśli czcionki nie osadzają się prawidłowo?**
-   - Sprawdź, czy nie brakuje plików czcionek i upewnij się, że ścieżki do dokumentów są poprawne.
+**Co zrobić, jeśli czcionki nie osadzają się prawidłowo?**  
+Sprawdź, czy nie brakuje plików czcionek i upewnij się, że ścieżki do dokumentów są poprawne.
 
-5. **Jak osadzanie czcionek wpływa na rozmiar pliku PDF?**
-   - Osadzanie czcionek może zwiększyć rozmiar pliku, jednak zapewnia spójność i niezawodność wyświetlania dokumentu.
+**Jak osadzanie czcionek wpływa na rozmiar pliku PDF?**  
+Osadzanie czcionek może zwiększyć rozmiar pliku, jednak zapewnia spójność i niezawodność wyświetlania dokumentu.
 
 ## Zasoby
 

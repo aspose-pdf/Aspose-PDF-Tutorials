@@ -158,16 +158,21 @@ Je beheerst nu het toevoegen van tekstfragmenten en inline afbeeldingen met Aspo
 Klaar om je vaardigheden in PDF-manipulatie naar een hoger niveau te tillen? Probeer deze technieken vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Kan ik meerdere afbeeldingen inline toevoegen?**
-   - Ja, u kunt meerdere afbeeldingsobjecten opeenvolgend toevoegen als inline-alinea's.
-2. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Maak gebruik van best practices voor geheugenbeheer en overweeg om de documentstructuur te optimaliseren voor betere prestaties.
-3. **Is het mogelijk om de plaatsing van tekst op specifieke coördinaten te automatiseren?**
-   - Absoluut. Gebruik de `TextFragment.Position` eigenschap om exacte locaties op een pagina te specificeren.
-4. **Kan ik deze bibliotheek gebruiken met cloudgebaseerde applicaties?**
-   - Ja, Aspose.PDF integreert goed met diverse cloudservices en ondersteunt bewerkingen op afstand.
-5. **Welke licentieopties zijn er voor productieomgevingen?**
-   - U kunt een commerciële licentie aanschaffen of abonnementsmodellen bekijken via [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
+
+**Kan ik meerdere afbeeldingen inline toevoegen?**  
+Ja, u kunt meerdere afbeeldingsobjecten opeenvolgend toevoegen als inline-alinea's.
+
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Maak gebruik van best practices voor geheugenbeheer en overweeg om de documentstructuur te optimaliseren voor betere prestaties.
+
+**Is het mogelijk om de plaatsing van tekst op specifieke coördinaten te automatiseren?**  
+Absoluut. Gebruik de `TextFragment.Position` eigenschap om exacte locaties op een pagina te specificeren.
+
+**Kan ik deze bibliotheek gebruiken met cloudgebaseerde applicaties?**  
+Ja, Aspose.PDF integreert goed met diverse cloudservices en ondersteunt bewerkingen op afstand.
+
+**Welke licentieopties zijn er voor productieomgevingen?**  
+U kunt een commerciële licentie aanschaffen of abonnementsmodellen bekijken via [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

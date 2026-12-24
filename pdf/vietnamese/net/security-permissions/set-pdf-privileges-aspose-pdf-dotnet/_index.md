@@ -170,20 +170,20 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Tri�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích chính của việc thiết lập quyền đối với PDF là gì?**
-   Thiết lập quyền PDF giúp kiểm soát hành động của người dùng, bảo vệ tính toàn vẹn và bảo mật của tài liệu.
+**Mục đích chính của việc thiết lập quyền đối với PDF là gì?**  
+Thiết lập quyền PDF giúp kiểm soát hành động của người dùng, bảo vệ tính toàn vẹn và bảo mật của tài liệu.
 
-2. **Tôi có thể thiết lập nhiều quyền cùng một lúc không?**
-   Có, bạn có thể cấu hình nhiều quyền khác nhau như in, sao chép và sửa đổi đồng thời bằng cách sử dụng `DocumentPrivilege`.
+**Tôi có thể thiết lập nhiều quyền cùng một lúc không?**  
+Có, bạn có thể cấu hình nhiều quyền khác nhau như in, sao chép và sửa đổi đồng thời bằng cách sử dụng `DocumentPrivilege`.
 
-3. **Tôi phải xử lý lỗi trong cài đặt quyền như thế nào?**
-   Đảm bảo thực hiện đúng trình tự các phương pháp: liên kết PDF trước, sau đó thiết lập quyền.
+**Tôi phải xử lý lỗi trong cài đặt quyền như thế nào?**  
+Đảm bảo thực hiện đúng trình tự các phương pháp: liên kết PDF trước, sau đó thiết lập quyền.
 
-4. **Aspose.PDF cho .NET có phù hợp để xử lý tài liệu quy mô lớn không?**
-   Có, với các kỹ thuật tối ưu hóa hiệu suất phù hợp như xử lý hàng loạt và quản lý bộ nhớ hiệu quả.
+**Aspose.PDF cho .NET có phù hợp để xử lý tài liệu quy mô lớn không?**  
+Có, với các kỹ thuật tối ưu hóa hiệu suất phù hợp như xử lý hàng loạt và quản lý bộ nhớ hiệu quả.
 
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn trong Aspose.PDF ở đâu?**
-   Kiểm tra các [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết về mã hóa, xử lý biểu mẫu và các chức năng nâng cao khác.
+**Tôi có thể tìm thấy các tính năng nâng cao hơn trong Aspose.PDF ở đâu?**  
+Kiểm tra các [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết về mã hóa, xử lý biểu mẫu và các chức năng nâng cao khác.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

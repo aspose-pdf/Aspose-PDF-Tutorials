@@ -163,16 +163,21 @@ Siguiendo esta guía, ha aprendido a exportar datos de una hoja de cálculo de E
 - Experimente con la integración de esta funcionalidad en aplicaciones o flujos de trabajo más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo personalizar los bordes y colores de las celdas?**
-   - Sí, puedes utilizarlo `BorderInfo` para establecer las propiedades del borde y utilizar configuraciones de color para cada celda.
-2. **¿Qué pasa si mi archivo de Excel tiene varias hojas de cálculo?**
-   - Debe especificar qué hoja de cálculo desea exportar cambiando el índice en `workbook.Worksheets`.
-3. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**
-   - Considere procesar datos en lotes y utilizar métodos asincrónicos para manejar archivos grandes.
-4. **¿Puede este método integrarse con aplicaciones web?**
-   - Sí, Aspose.PDF se puede utilizar tanto en aplicaciones de escritorio como web, incluidos proyectos ASP.NET.
-5. **¿Dónde puedo encontrar más ejemplos de uso de Aspose.PDF?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para guías completas y ejemplos.
+
+**¿Puedo personalizar los bordes y colores de las celdas?**  
+Sí, puedes utilizarlo `BorderInfo` para establecer las propiedades del borde y utilizar configuraciones de color para cada celda.
+
+**¿Qué pasa si mi archivo de Excel tiene varias hojas de cálculo?**  
+Debe especificar qué hoja de cálculo desea exportar cambiando el índice en `workbook.Worksheets`.
+
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Considere procesar datos en lotes y utilizar métodos asincrónicos para manejar archivos grandes.
+
+**¿Puede este método integrarse con aplicaciones web?**  
+Sí, Aspose.PDF se puede utilizar tanto en aplicaciones de escritorio como web, incluidos proyectos ASP.NET.
+
+**¿Dónde puedo encontrar más ejemplos de uso de Aspose.PDF?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

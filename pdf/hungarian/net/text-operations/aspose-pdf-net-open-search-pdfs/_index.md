@@ -159,16 +159,20 @@ Javasoljuk, hogy próbáld ki ezeket a technikákat a projektjeidben, és fedezd
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.PDF fájlt licenc nélkül?**
-   - Igen, de lesznek korlátok a funkcionalitásban.
-2. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Fontolja meg a darabokban történő feldolgozást, vagy aszinkron metódusok használatát a memória és a teljesítmény kezelésére.
-3. **Mi van, ha a szöveg nem található a megadott oldalon?**
-   - Ellenőrizd a keresési kifejezést, és győződj meg róla, hogy létezik az oldalon; ennek megfelelően igazítsd a logikádat.
-4. **Az Aspose.PDF kompatibilis a .NET összes verziójával?**
-   - Igen, a .NET verziók széles skáláját támogatja, beleértve a Framework 4.6.1+ és a .NET Core/5+/6+ verziókat.
-5. **Hogyan oldhatom meg a szöveges kereséssel kapcsolatos problémákat?**
-   - Ellenőrizd a keresési kifejezés helyességét, és gondoskodj a speciális karakterek vagy kódolások megfelelő kezeléséről.
+**Használhatom az Aspose.PDF fájlt licenc nélkül?**  
+Igen, de lesznek korlátok a funkcionalitásban.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Fontolja meg a darabokban történő feldolgozást, vagy aszinkron metódusok használatát a memória és a teljesítmény kezelésére.
+
+**Mi van, ha a szöveg nem található a megadott oldalon?**  
+Ellenőrizd a keresési kifejezést, és győződj meg róla, hogy létezik az oldalon; ennek megfelelően igazítsd a logikádat.
+
+**Az Aspose.PDF kompatibilis a .NET összes verziójával?**  
+Igen, a .NET verziók széles skáláját támogatja, beleértve a Framework 4.6.1+ és a .NET Core/5+/6+ verziókat.
+
+**Hogyan oldhatom meg a szöveges kereséssel kapcsolatos problémákat?**  
+Ellenőrizd a keresési kifejezés helyességét, és gondoskodj a speciális karakterek vagy kódolások megfelelő kezeléséről.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -151,20 +151,20 @@ Con Aspose.PDF para .NET, puede administrar fácilmente los marcadores PDF, mejo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Es una biblioteca que permite la creación, manipulación y conversión de PDF en aplicaciones .NET.
+**¿Qué es Aspose.PDF para .NET?**  
+Es una biblioteca que permite la creación, manipulación y conversión de PDF en aplicaciones .NET.
 
-2. **¿Cómo instalo Aspose.PDF?**
-   - Utilice los comandos de instalación proporcionados a través de .NET CLI o el Administrador de paquetes.
+**¿Cómo instalo Aspose.PDF?**  
+Utilice los comandos de instalación proporcionados a través de .NET CLI o el Administrador de paquetes.
 
-3. **¿Puedo usar esto sólo con C#?**
-   - Sí, está diseñado para C# pero se puede utilizar con cualquier lenguaje compatible con .NET.
+**¿Puedo usar esto sólo con C#?**  
+Sí, está diseñado para C# pero se puede utilizar con cualquier lenguaje compatible con .NET.
 
-4. **¿Cuáles son algunos problemas comunes al importar marcadores?**
-   - Asegúrese de que la estructura XML coincida con los formatos esperados; las rutas incorrectas también pueden causar errores.
+**¿Cuáles son algunos problemas comunes al importar marcadores?**  
+Asegúrese de que la estructura XML coincida con los formatos esperados; las rutas incorrectas también pueden causar errores.
 
-5. **¿Existe una diferencia de rendimiento entre archivos PDF grandes y pequeños?**
-   - Sí, los archivos más grandes pueden requerir más consideraciones de gestión de memoria.
+**¿Existe una diferencia de rendimiento entre archivos PDF grandes y pequeños?**  
+Sí, los archivos más grandes pueden requerir más consideraciones de gestión de memoria.
 
 ## Recursos
 

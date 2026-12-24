@@ -135,16 +135,21 @@ La création de signets dans un PDF améliore considérablement la navigation da
 Les prochaines étapes pourraient inclure l’exploration de capacités supplémentaires de manipulation de PDF ou l’automatisation de la création de signets pour les grands ensembles de documents.
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.PDF ?**
-   - Commencez par installer la bibliothèque via NuGet et inscrivez-vous pour une licence d’essai gratuite.
-2. **Les signets peuvent-ils être créés par lots ?**
-   - Oui, parcourez plusieurs documents ou ajoutez des entrées de signets par programmation à l'aide de boucles.
-3. **Que faire si mon PDF est crypté ?**
-   - Utilisez les méthodes de décryptage d'Aspose.PDF pour gérer les fichiers cryptés avant de les modifier.
-4. **Comment résoudre les problèmes de performances avec les fichiers PDF volumineux ?**
-   - Optimisez en gérant efficacement la mémoire et en limitant les signets sur les documents très volumineux.
-5. **Où puis-je trouver une assistance ou une documentation supplémentaire ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
+
+**Comment démarrer avec Aspose.PDF ?**  
+Commencez par installer la bibliothèque via NuGet et inscrivez-vous pour une licence d’essai gratuite.
+
+**Les signets peuvent-ils être créés par lots ?**  
+Oui, parcourez plusieurs documents ou ajoutez des entrées de signets par programmation à l'aide de boucles.
+
+**Que faire si mon PDF est crypté ?**  
+Utilisez les méthodes de décryptage d'Aspose.PDF pour gérer les fichiers cryptés avant de les modifier.
+
+**Comment résoudre les problèmes de performances avec les fichiers PDF volumineux ?**  
+Optimisez en gérant efficacement la mémoire et en limitant les signets sur les documents très volumineux.
+
+**Où puis-je trouver une assistance ou une documentation supplémentaire ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

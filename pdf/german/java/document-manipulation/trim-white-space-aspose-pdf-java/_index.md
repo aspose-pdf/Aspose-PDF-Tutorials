@@ -92,16 +92,22 @@ Beachten Sie bei der Arbeit mit Aspose.PDF die Leistung:
 ## Abschluss
 Das Beschneiden von Leerraum um Seiten in PDF-Dokumenten mit Aspose.PDF für Java verbessert die Dokumentdarstellung. Diese Anleitung hilft Ihnen bei der nahtlosen Einrichtung und Implementierung dieser Funktion. Experimentieren Sie zur weiteren Erkundung mit anderen Funktionen der Aspose.PDF-Bibliothek oder integrieren Sie sie in größere Workflows zur Dokumentenverarbeitung.
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für Java?**
-   - Eine umfassende Bibliothek zum Verwalten von PDF-Dateien in Java-Anwendungen, die Funktionen wie Erstellen, Bearbeiten und Konvertieren bietet.
-2. **Wie verarbeite ich große PDFs mit Aspose.PDF?**
-   - Verwenden Sie speichereffiziente Techniken und ziehen Sie in Erwägung, Dokumente bei Bedarf in Blöcken zu verarbeiten.
-3. **Kann ich Leerraum von allen Seiten gleichzeitig entfernen?**
-   - Ja, iterieren Sie durch die `document.getPages()` Sammlung, um die Trimmlogik auf mehrere Seiten anzuwenden.
-4. **Gibt es Einschränkungen bei den kostenlosen Testversionen von Aspose.PDF?**
-   - Kostenlose Testversionen sind normalerweise zeitlich begrenzt und können ein Wasserzeichen auf den Dokumenten enthalten.
-5. **Wie erwerbe ich eine Lizenz zur Langzeitnutzung?**
-   - Besuchen Sie die [Aspose Kauf](https://purchase.aspose.com/buy) Seite, um Lizenzierungsoptionen zu erkunden, die auf Ihre Bedürfnisse zugeschnitten sind.
+
+**Was ist Aspose.PDF für Java?**  
+Eine umfassende Bibliothek zum Verwalten von PDF-Dateien in Java-Anwendungen, die Funktionen wie Erstellen, Bearbeiten und Konvertieren bietet.
+
+**Wie verarbeite ich große PDFs mit Aspose.PDF?**  
+Verwenden Sie speichereffiziente Techniken und ziehen Sie in Erwägung, Dokumente bei Bedarf in Blöcken zu verarbeiten.
+
+**Kann ich Leerraum von allen Seiten gleichzeitig entfernen?**  
+Ja, iterieren Sie durch die `document.getPages()` Sammlung, um die Trimmlogik auf mehrere Seiten anzuwenden.
+
+**Gibt es Einschränkungen bei den kostenlosen Testversionen von Aspose.PDF?**  
+Kostenlose Testversionen sind normalerweise zeitlich begrenzt und können ein Wasserzeichen auf den Dokumenten enthalten.
+
+**Wie erwerbe ich eine Lizenz zur Langzeitnutzung?**  
+Besuchen Sie die [Aspose Kauf](https://purchase.aspose.com/buy) Seite, um Lizenzierungsoptionen zu erkunden, die auf Ihre Bedürfnisse zugeschnitten sind.
+
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitungen verfügbar unter [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)
 - **Herunterladen**: Zugriff auf die neuesten Veröffentlichungen über [Aspose Downloads](https://releases.aspose.com/pdf/java/)

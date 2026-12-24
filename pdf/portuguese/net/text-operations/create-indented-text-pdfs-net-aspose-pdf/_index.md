@@ -147,20 +147,20 @@ Agora você aprendeu a criar PDFs com linhas de texto recuadas usando o Aspose.P
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF?**
-   - Uma biblioteca que permite que desenvolvedores .NET criem, manipulem e convertam documentos PDF em seus aplicativos.
-   
-2. **Como lidar com grandes volumes de dados de texto de forma eficiente com o Aspose.PDF?**
-   - Considere dividir o conteúdo em fragmentos gerenciáveis ou utilizar métodos de streaming para processamento.
+**O que é Aspose.PDF?**  
+Uma biblioteca que permite que desenvolvedores .NET criem, manipulem e convertam documentos PDF em seus aplicativos.
 
-3. **Posso usar esse método para gerar faturas automaticamente?**
-   - Sim, é perfeito para criar faturas estruturadas e legíveis.
+**Como lidar com grandes volumes de dados de texto de forma eficiente com o Aspose.PDF?**  
+Considere dividir o conteúdo em fragmentos gerenciáveis ou utilizar métodos de streaming para processamento.
 
-4. **Quais são as melhores práticas para gerenciamento de memória no .NET com Aspose.PDF?**
-   - Garantir o descarte adequado de objetos utilizando `using` declarações ou métodos de descarte manual.
+**Posso usar esse método para gerar faturas automaticamente?**  
+Sim, é perfeito para criar faturas estruturadas e legíveis.
 
-5. **Onde posso encontrar mais documentação sobre os recursos do Aspose.PDF?**
-   - Visita [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para guias abrangentes e referências de API.
+**Quais são as melhores práticas para gerenciamento de memória no .NET com Aspose.PDF?**  
+Garantir o descarte adequado de objetos utilizando `using` declarações ou métodos de descarte manual.
+
+**Onde posso encontrar mais documentação sobre os recursos do Aspose.PDF?**  
+Visita [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 

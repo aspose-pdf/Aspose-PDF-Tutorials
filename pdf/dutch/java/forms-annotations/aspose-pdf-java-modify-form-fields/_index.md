@@ -103,16 +103,22 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.PDF voor Java kunt 
 - Ontdek extra functies zoals het toevoegen van aantekeningen of digitale handtekeningen.
 **Oproep tot actie**: Probeer deze oplossing in uw volgende Java-project te implementeren en ervaar de kracht van automatisering met Aspose.PDF voor Java!
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor Java?**
-   - Een robuuste bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, bewerken en converteren in Java-toepassingen.
-2. **Hoe verkrijg ik een licentie voor volledige functionaliteit?**
-   - Koop of vraag een tijdelijke licentie aan via de Aspose-website.
-3. **Kan ik andere typen formuliervelden dan tekstvakken wijzigen?**
-   - Ja, u kunt ook selectievakjes, keuzerondjes en vervolgkeuzelijsten op vergelijkbare wijze aanpassen.
-4. **Wat zijn enkele veelvoorkomende problemen bij het wijzigen van PDF's met Aspose.PDF?**
-   - Zorg ervoor dat uw PDF niet is gecodeerd of beveiligd tegen wijzigingen. Controleer de versiecompatibiliteit.
-5. **Waar kan ik meer informatie vinden over het werken met Aspose.PDF in Java?**
-   - Bezoek het officiële documentatie- en ondersteuningsforum voor uitgebreide handleidingen en communitydiscussies.
+
+**Wat is Aspose.PDF voor Java?**  
+Een robuuste bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, bewerken en converteren in Java-toepassingen.
+
+**Hoe verkrijg ik een licentie voor volledige functionaliteit?**  
+Koop of vraag een tijdelijke licentie aan via de Aspose-website.
+
+**Kan ik andere typen formuliervelden dan tekstvakken wijzigen?**  
+Ja, u kunt ook selectievakjes, keuzerondjes en vervolgkeuzelijsten op vergelijkbare wijze aanpassen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het wijzigen van PDF's met Aspose.PDF?**  
+Zorg ervoor dat uw PDF niet is gecodeerd of beveiligd tegen wijzigingen. Controleer de versiecompatibiliteit.
+
+**Waar kan ik meer informatie vinden over het werken met Aspose.PDF in Java?**  
+Bezoek het officiële documentatie- en ondersteuningsforum voor uitgebreide handleidingen en communitydiscussies.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/java/)
 - [Download](https://releases.aspose.com/pdf/java/)

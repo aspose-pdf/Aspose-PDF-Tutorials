@@ -144,16 +144,20 @@ Pronti a provarlo? Implementate questa soluzione oggi stesso e scoprite la facil
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una libreria versatile per la gestione delle operazioni PDF all'interno delle applicazioni .NET, che offre un'ampia gamma di funzionalità, tra cui la creazione, la manipolazione e la conversione di PDF.
-2. **Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**
-   - Utilizza l'elaborazione in batch e gestisci le risorse in modo efficiente per ottimizzare le prestazioni quando hai a che fare con file di grandi dimensioni.
-3. **Posso concatenare solo pagine specifiche?**
-   - Sì, puoi specificare pagine particolari dai documenti di origine utilizzando `Document.Pages` collezione.
-4. **Esiste un limite al numero di PDF che posso unire contemporaneamente?**
-   - Non esiste un limite massimo, ma le prestazioni possono variare in base alle risorse del sistema e alle dimensioni dei documenti.
-5. **Cosa devo fare se riscontro errori durante la concatenazione?**
-   - Controllare i percorsi dei file, le autorizzazioni e assicurarsi di utilizzare versioni .NET compatibili per risolvere i problemi più comuni.
+**Che cos'è Aspose.PDF per .NET?**  
+Una libreria versatile per la gestione delle operazioni PDF all'interno delle applicazioni .NET, che offre un'ampia gamma di funzionalità, tra cui la creazione, la manipolazione e la conversione di PDF.
+
+**Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**  
+Utilizza l'elaborazione in batch e gestisci le risorse in modo efficiente per ottimizzare le prestazioni quando hai a che fare con file di grandi dimensioni.
+
+**Posso concatenare solo pagine specifiche?**  
+Sì, puoi specificare pagine particolari dai documenti di origine utilizzando `Document.Pages` collezione.
+
+**Esiste un limite al numero di PDF che posso unire contemporaneamente?**  
+Non esiste un limite massimo, ma le prestazioni possono variare in base alle risorse del sistema e alle dimensioni dei documenti.
+
+**Cosa devo fare se riscontro errori durante la concatenazione?**  
+Controllare i percorsi dei file, le autorizzazioni e assicurarsi di utilizzare versioni .NET compatibili per risolvere i problemi più comuni.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

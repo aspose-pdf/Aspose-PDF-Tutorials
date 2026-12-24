@@ -240,16 +240,20 @@ Jste připraveni implementovat? Pořiďte si knihovnu, zkopírujte úryvky kódu
 
 ## Sekce FAQ
 
-1. **Jak vyřešit chyby „soubor nenalezen“ při načítání SVG souborů?**  
-   - Zkontrolujte své cesty k souborům a ujistěte se, že jsou relativní k kořenu projektu nebo použijte absolutní cestu.  
-2. **Dokáže Aspose.PDF efektivně zpracovat složité SVG grafiky?**  
-   - Ano, zpracovává složité vektorové obrázky, i když extrémně velké soubory mohou těžit ze streamovacích možností.  
-3. **Co dělat, když výstupní PDF vypadá deformovaně?**  
-   - Zkontrolujte nastavení škálování a velikosti stránky v `SvgLoadOptions`; úprava `setScale` často vyřeší nesoulad velikostí.  
-4. **Existuje způsob, jak hromadně konvertovat více SVG na PDF?**  
-   - Rozhodně – zabalte konverzní kód do `for` smyčky, která iteruje soubory v adresáři.  
-5. **Jak integrovat Aspose.PDF s jinými Java knihovnami?**  
-   - Knihovna dodržuje standardní Java konvence, takže ji můžete kombinovat se Spring, Jakarta EE nebo jakýmkoli jiným frameworkem pomocí Maven/Gradle závislostí.
+**Jak vyřešit chyby „soubor nenalezen“ při načítání SVG souborů?**  
+Zkontrolujte své cesty k souborům a ujistěte se, že jsou relativní k kořenu projektu nebo použijte absolutní cestu.  
+
+**Dokáže Aspose.PDF efektivně zpracovat složité SVG grafiky?**  
+Ano, zpracovává složité vektorové obrázky, i když extrémně velké soubory mohou těžit ze streamovacích možností.  
+
+**Co dělat, když výstupní PDF vypadá deformovaně?**  
+Zkontrolujte nastavení škálování a velikosti stránky v `SvgLoadOptions`; úprava `setScale` často vyřeší nesoulad velikostí.  
+
+**Existuje způsob, jak hromadně konvertovat více SVG na PDF?**  
+Rozhodně – zabalte konverzní kód do `for` smyčky, která iteruje soubory v adresáři.  
+
+**Jak integrovat Aspose.PDF s jinými Java knihovnami?**  
+Knihovna dodržuje standardní Java konvence, takže ji můžete kombinovat se Spring, Jakarta EE nebo jakýmkoli jiným frameworkem pomocí Maven/Gradle závislostí.
 
 ## Často kladené otázky
 

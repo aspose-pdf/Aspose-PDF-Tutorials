@@ -90,16 +90,22 @@ doc.save(outputDir + "/AddHTMLOrderedListIntoDocuments_out.pdf");
 ### 행동 촉구
 다음 프로젝트에 이 솔루션을 구현해 보세요! Aspose.PDF로 다양한 HTML 형식을 살펴보고 새로운 가능성을 열어보세요.
 ## FAQ 섹션
-1. **목록 외의 다른 유형의 콘텐츠에도 이 방법을 사용할 수 있나요?**
-   - 예, `HtmlFragment` 다양한 HTML 요소를 처리할 수 있습니다.
-2. **내 목록이 PDF에 올바르게 나타나지 않으면 어떻게 되나요?**
-   - HTML이 잘 구성되었고 Aspose.PDF가 CSS 스타일을 지원하는지 확인하세요.
-3. **Aspose.PDF의 문제를 해결하려면 어떻게 해야 하나요?**
-   - 를 참조하십시오 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 지역사회의 지원과 지침을 위해.
-4. **HtmlFragment를 사용하여 추가할 수 있는 콘텐츠의 양에 제한이 있습니까?**
-   - 엄격한 제한은 없지만 HTML 콘텐츠가 매우 클 경우 성능이 저하될 수 있습니다.
-5. **이 기능을 기존 Java 애플리케이션에 통합할 수 있나요?**
-   - 물론입니다! Aspose.PDF는 기존 Java 프로젝트와 원활하게 통합됩니다.
+
+**목록 외의 다른 유형의 콘텐츠에도 이 방법을 사용할 수 있나요?**  
+예, `HtmlFragment` 다양한 HTML 요소를 처리할 수 있습니다.
+
+**내 목록이 PDF에 올바르게 나타나지 않으면 어떻게 되나요?**  
+HTML이 잘 구성되었고 Aspose.PDF가 CSS 스타일을 지원하는지 확인하세요.
+
+**Aspose.PDF의 문제를 해결하려면 어떻게 해야 하나요?**  
+를 참조하십시오 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 지역사회의 지원과 지침을 위해.
+
+**HtmlFragment를 사용하여 추가할 수 있는 콘텐츠의 양에 제한이 있습니까?**  
+엄격한 제한은 없지만 HTML 콘텐츠가 매우 클 경우 성능이 저하될 수 있습니다.
+
+**이 기능을 기존 Java 애플리케이션에 통합할 수 있나요?**  
+물론입니다! Aspose.PDF는 기존 Java 프로젝트와 원활하게 통합됩니다.
+
 ## 자원
 - **선적 서류 비치**: [Aspose PDF Java 문서](https://reference.aspose.com/pdf/java/)
 - **다운로드**: [Aspose PDF Java 릴리스](https://releases.aspose.com/pdf/java/)

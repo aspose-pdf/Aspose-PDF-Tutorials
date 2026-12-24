@@ -182,20 +182,20 @@ Prêt à approfondir vos connaissances ? Implémentez ces techniques dans votre
 
 ## Section FAQ
 
-1. **Comment changer la couleur d'un rectangle ?**
-   - Modifier le `FillColor` propriété de la `Rectangle` objet à n'importe quelle couleur désirée en utilisant `Color.Red`, `Color.Blue`, etc.
+**Comment changer la couleur d'un rectangle ?**  
+Modifier le `FillColor` propriété de la `Rectangle` objet à n'importe quelle couleur désirée en utilisant `Color.Red`, `Color.Blue`, etc.
 
-2. **Que contrôle Z-Index dans Aspose.PDF ?**
-   - L'index z détermine l'ordre de superposition des formes sur une page PDF, les valeurs les plus élevées apparaissant au-dessus des valeurs les plus basses.
+**Que contrôle Z-Index dans Aspose.PDF ?**  
+L'index z détermine l'ordre de superposition des formes sur une page PDF, les valeurs les plus élevées apparaissant au-dessus des valeurs les plus basses.
 
-3. **Puis-je ajouter du texte avec des rectangles à mon PDF ?**
-   - Oui, utilisez `TextFragment` ou `TextBuilder` classes pour placer et personnaliser du texte dans votre document.
+**Puis-je ajouter du texte avec des rectangles à mon PDF ?**  
+Oui, utilisez `TextFragment` ou `TextBuilder` classes pour placer et personnaliser du texte dans votre document.
 
-4. **Est-il possible d'enregistrer le PDF sous différents formats à l'aide d'Aspose.PDF ?**
-   - Absolument, Aspose.PDF prend en charge la conversion vers des formats tels que HTML, images (JPEG/PNG) et plus encore.
+**Est-il possible d'enregistrer le PDF sous différents formats à l'aide d'Aspose.PDF ?**  
+Absolument, Aspose.PDF prend en charge la conversion vers des formats tels que HTML, images (JPEG/PNG) et plus encore.
 
-5. **Comment gérer le traitement PDF à grande échelle avec Aspose.PDF ?**
-   - Utilisez des techniques de traitement par lots et gérez soigneusement les ressources pour éviter les problèmes de dépassement de mémoire.
+**Comment gérer le traitement PDF à grande échelle avec Aspose.PDF ?**  
+Utilisez des techniques de traitement par lots et gérez soigneusement les ressources pour éviter les problèmes de dépassement de mémoire.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://docs.aspose.com/pdf/net/)

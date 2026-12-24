@@ -127,16 +127,21 @@ PDF form alanlarının nasıl düzenleneceğini ve erişileceğini anlamak çok 
 Artık PDF alanlarını düzenlemek için Aspose.PDF for Java'yı kullanmada sağlam bir temele sahipsiniz. Bu güçlü kütüphane karmaşık görevleri basitleştirerek PDF belgelerini programatik olarak yönetmek için mükemmel bir seçim haline getirir. Aspose.PDF for Java ile devam ederken belge dönüştürme veya dijital imza entegrasyonu gibi diğer işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Birden fazla metin kutusu alanını aynı anda nasıl işlerim?**
-   - Döngü boyunca `getFields()` liste, her birini döküm `TextBoxField` ihtiyaç duyulduğu takdirde.
-2. **Ya PDF'imde belirtilen isimde bir alan yoksa?**
-   - Alan adının tam olarak eşleştiğinden emin olun; aksi takdirde, bir `null`Bu tür durumları zarif bir şekilde yönetmek için hata işlemeyi uygulayın.
-3. **Aspose.PDF for Java'yı ticari uygulamalarda kullanabilir miyim?**
-   - Evet, Aspose'dan bir lisans satın aldıktan sonra. Geliştirme sırasında geçici bir deneme kullanılabilir.
-4. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Belgeleri belleğe tam olarak yüklemeden işlemek için Aspose tarafından sağlanan akış API'lerini kullanmayı düşünün.
-5. **Onay kutuları veya radyo düğmeleri gibi diğer form alanı türleri için destek var mı?**
-   - Evet, farklı alan türleri için benzer sınıflar mevcuttur (`CheckBoxField`, `RadioButtonField`), bunları da manipüle etmenize olanak tanır.
+
+**Birden fazla metin kutusu alanını aynı anda nasıl işlerim?**  
+Döngü boyunca `getFields()` liste, her birini döküm `TextBoxField` ihtiyaç duyulduğu takdirde.
+
+**Ya PDF'imde belirtilen isimde bir alan yoksa?**  
+Alan adının tam olarak eşleştiğinden emin olun; aksi takdirde, bir `null`Bu tür durumları zarif bir şekilde yönetmek için hata işlemeyi uygulayın.
+
+**Aspose.PDF for Java'yı ticari uygulamalarda kullanabilir miyim?**  
+Evet, Aspose'dan bir lisans satın aldıktan sonra. Geliştirme sırasında geçici bir deneme kullanılabilir.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Belgeleri belleğe tam olarak yüklemeden işlemek için Aspose tarafından sağlanan akış API'lerini kullanmayı düşünün.
+
+**Onay kutuları veya radyo düğmeleri gibi diğer form alanı türleri için destek var mı?**  
+Evet, farklı alan türleri için benzer sınıflar mevcuttur (`CheckBoxField`, `RadioButtonField`), bunları da manipüle etmenize olanak tanır.
 
 ## Kaynaklar
 Daha detaylı bilgi ve daha fazla yardım için:

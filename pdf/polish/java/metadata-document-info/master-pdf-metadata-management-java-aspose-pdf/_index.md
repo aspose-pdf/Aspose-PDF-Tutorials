@@ -171,20 +171,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.PDF?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby poprosić o tymczasową licencję.
+**Jak uzyskać tymczasową licencję na Aspose.PDF?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby poprosić o tymczasową licencję.
 
-2. **Czy mogę modyfikować metadane plików PDF, nie mając dostępu do zawartości pliku?**
-   - Tak, metadane można modyfikować niezależnie od zawartości dokumentu.
+**Czy mogę modyfikować metadane plików PDF, nie mając dostępu do zawartości pliku?**  
+Tak, metadane można modyfikować niezależnie od zawartości dokumentu.
 
-3. **Jaki jest najlepszy sposób programowego ustawiania dat utworzenia plików PDF?**
-   - Używać `new Date()` w Javie, aby ustawić bieżącą datę i godzinę jako datę utworzenia lub modyfikacji.
+**Jaki jest najlepszy sposób programowego ustawiania dat utworzenia plików PDF?**  
+Używać `new Date()` w Javie, aby ustawić bieżącą datę i godzinę jako datę utworzenia lub modyfikacji.
 
-4. **Jak rozwiązywać problemy z brakiem znalezionego pliku w pliku Aspose.PDF?**
-   - Przed próbą załadowania plików sprawdź, czy ścieżki do nich są poprawne i upewnij się, że w tych lokalizacjach znajdują się pliki.
+**Jak rozwiązywać problemy z brakiem znalezionego pliku w pliku Aspose.PDF?**  
+Przed próbą załadowania plików sprawdź, czy ścieżki do nich są poprawne i upewnij się, że w tych lokalizacjach znajdują się pliki.
 
-5. **Czy wiele pól metadanych można aktualizować w ramach jednej operacji?**
-   - Tak, możesz łączyć aktualizacje w łańcuchy `DocumentInfo` obiekt dla wydajności.
+**Czy wiele pól metadanych można aktualizować w ramach jednej operacji?**  
+Tak, możesz łączyć aktualizacje w łańcuchy `DocumentInfo` obiekt dla wydajności.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

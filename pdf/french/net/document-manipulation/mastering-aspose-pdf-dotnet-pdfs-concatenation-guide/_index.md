@@ -135,20 +135,21 @@ Félicitations pour l'implémentation de la concaténation PDF avec Aspose.PDF p
 Prêt à mettre ces compétences en pratique ? Commencez à expérimenter dès aujourd'hui !
 
 ## Section FAQ (H2)
-1. **Comment gérer un grand nombre de fichiers PDF pour la concaténation ?**
-   - Traitez-les par lots ou optimisez les autorisations d’accès aux fichiers.
 
-2. **Aspose.PDF peut-il concaténer des fichiers non PDF ?**
-   - Non, il gère spécifiquement les PDF. Convertissez les autres formats en PDF avant le traitement.
+**Comment gérer un grand nombre de fichiers PDF pour la concaténation ?**  
+Traitez-les par lots ou optimisez les autorisations d’accès aux fichiers.
 
-3. **Que faire si mon fichier concaténé est trop volumineux ?**
-   - Envisagez de compresser la sortie ou de la diviser en documents plus petits.
+**Aspose.PDF peut-il concaténer des fichiers non PDF ?**  
+Non, il gère spécifiquement les PDF. Convertissez les autres formats en PDF avant le traitement.
 
-4. **Comment résoudre les erreurs de chemin de fichier dans .NET ?**
-   - Vérifiez les chemins d’accès aux répertoires et assurez-vous qu’ils sont accessibles avec les autorisations appropriées.
+**Que faire si mon fichier concaténé est trop volumineux ?**  
+Envisagez de compresser la sortie ou de la diviser en documents plus petits.
 
-5. **Aspose.PDF est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge diverses versions de .NET Frameworks et Core.
+**Comment résoudre les erreurs de chemin de fichier dans .NET ?**  
+Vérifiez les chemins d’accès aux répertoires et assurez-vous qu’ils sont accessibles avec les autorisations appropriées.
+
+**Aspose.PDF est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge diverses versions de .NET Frameworks et Core.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

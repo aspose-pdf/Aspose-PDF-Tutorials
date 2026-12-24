@@ -97,16 +97,22 @@ pdfDocument.Save(outputPath);
 在本指南中，您学习了如何使用 Aspose.PDF for .NET 高效地缩小 PDF 中的图像。按照这些步骤，您可以在不影响质量的情况下显著减小文件大小，从而更快地访问和共享文档。
 接下来，探索Aspose.PDF库的更多高级功能，以进一步增强您的文档处理能力。
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.PDF 吗？**
-   - 是的，可以使用临时许可证进行试用 [这里](https://purchase。aspose.com/temporary-license/).
-2. **图像压缩会影响质量吗？**
-   - 调整 `ImageQuality` 参数允许您在尺寸和清晰度之间找到平衡。
-3. **Aspose.PDF 与 .NET Core 兼容吗？**
-   - 是的，它支持 .NET Framework 和 .NET Core 2.0 或更高版本。
-4. **我可以以批处理模式优化 PDF 吗？**
-   - 当然！使用循环在应用程序逻辑中处理多个文件。
-5. **在哪里可以找到有关 Aspose.PDF 的更多资源？**
-   - 访问 [官方文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和 API 参考。
+
+**我可以免费使用 Aspose.PDF 吗？**  
+是的，可以使用临时许可证进行试用 [这里](https://purchase。aspose.com/temporary-license/).
+
+**图像压缩会影响质量吗？**  
+调整 `ImageQuality` 参数允许您在尺寸和清晰度之间找到平衡。
+
+**Aspose.PDF 与 .NET Core 兼容吗？**  
+是的，它支持 .NET Framework 和 .NET Core 2.0 或更高版本。
+
+**我可以以批处理模式优化 PDF 吗？**  
+当然！使用循环在应用程序逻辑中处理多个文件。
+
+**在哪里可以找到有关 Aspose.PDF 的更多资源？**  
+访问 [官方文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和 API 参考。
+
 ## 资源
 - **文档**：深入了解 [Aspose 文档](https://reference。aspose.com/pdf/net/).
 - **下载**：从获取最新版本 [发布](https://releases。aspose.com/pdf/net/).

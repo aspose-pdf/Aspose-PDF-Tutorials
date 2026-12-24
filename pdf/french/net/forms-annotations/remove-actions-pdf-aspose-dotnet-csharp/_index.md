@@ -153,16 +153,20 @@ Dans ce tutoriel, nous avons découvert comment supprimer efficacement les actio
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une action d'ouverture de document dans un PDF ?**
-   - Une action d'ouverture de document se déclenche automatiquement lorsqu'un fichier PDF est ouvert, comme l'ouverture d'un autre document ou la navigation vers une URL.
-2. **Puis-je supprimer d'autres actions en plus de l'action d'ouverture de document avec Aspose.PDF ?**
-   - Oui, Aspose.PDF vous permet de manipuler différents types d’actions dans les fichiers PDF.
-3. **Y a-t-il des frais associés à l’utilisation d’Aspose.PDF pour .NET ?**
-   - Un essai gratuit est disponible. Pour bénéficier de fonctionnalités étendues, l'achat ou l'obtention d'une licence temporaire est nécessaire.
-4. **Comment puis-je garantir la sécurité de mes fichiers PDF lors de la suppression d'actions ?**
-   - Mettez régulièrement à jour votre logiciel et suivez les meilleures pratiques de gestion des documents sensibles pour maintenir l’intégrité de la sécurité.
-5. **Que dois-je faire si je rencontre des erreurs lors de l’utilisation d’Aspose.PDF pour .NET ?**
-   - Vérifiez le site officiel [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) ou reportez-vous à la documentation détaillée pour obtenir des conseils de dépannage.
+**Qu'est-ce qu'une action d'ouverture de document dans un PDF ?**  
+Une action d'ouverture de document se déclenche automatiquement lorsqu'un fichier PDF est ouvert, comme l'ouverture d'un autre document ou la navigation vers une URL.
+
+**Puis-je supprimer d'autres actions en plus de l'action d'ouverture de document avec Aspose.PDF ?**  
+Oui, Aspose.PDF vous permet de manipuler différents types d’actions dans les fichiers PDF.
+
+**Y a-t-il des frais associés à l’utilisation d’Aspose.PDF pour .NET ?**  
+Un essai gratuit est disponible. Pour bénéficier de fonctionnalités étendues, l'achat ou l'obtention d'une licence temporaire est nécessaire.
+
+**Comment puis-je garantir la sécurité de mes fichiers PDF lors de la suppression d'actions ?**  
+Mettez régulièrement à jour votre logiciel et suivez les meilleures pratiques de gestion des documents sensibles pour maintenir l’intégrité de la sécurité.
+
+**Que dois-je faire si je rencontre des erreurs lors de l’utilisation d’Aspose.PDF pour .NET ?**  
+Vérifiez le site officiel [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) ou reportez-vous à la documentation détaillée pour obtenir des conseils de dépannage.
 
 ## Ressources
 - **Documentation**:Pour des informations plus détaillées, visitez le [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/).

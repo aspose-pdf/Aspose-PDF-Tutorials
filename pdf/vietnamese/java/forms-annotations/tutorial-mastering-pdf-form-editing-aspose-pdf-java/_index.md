@@ -146,16 +146,20 @@ Bây giờ bạn đã thành thạo việc tải, sửa đổi và lưu biểu m
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ như phát trực tuyến khi có thể và đảm bảo đóng tài liệu kịp thời.
-2. **Tôi có thể sửa đổi các trường biểu mẫu không phải văn bản bằng Aspose.PDF không?**
-   - Có, nó hỗ trợ nhiều loại trường khác nhau bao gồm hộp kiểm và nút radio.
-3. **Có cách nào để thêm trường biểu mẫu mới vào tệp PDF hiện có không?**
-   - Hoàn toàn có thể! Bạn có thể tạo và thêm các trường mới khi cần.
-4. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   - Liên hệ với bộ phận hỗ trợ của Aspose để được trợ giúp hoặc nâng cấp giấy phép trước khi hết hạn.
-5. **Làm thế nào để khắc phục lỗi khi tải tài liệu?**
-   - Đảm bảo đường dẫn tệp là chính xác và kiểm tra xem định dạng PDF có được Aspose.PDF hỗ trợ hay không.
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ như phát trực tuyến khi có thể và đảm bảo đóng tài liệu kịp thời.
+
+**Tôi có thể sửa đổi các trường biểu mẫu không phải văn bản bằng Aspose.PDF không?**  
+Có, nó hỗ trợ nhiều loại trường khác nhau bao gồm hộp kiểm và nút radio.
+
+**Có cách nào để thêm trường biểu mẫu mới vào tệp PDF hiện có không?**  
+Hoàn toàn có thể! Bạn có thể tạo và thêm các trường mới khi cần.
+
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Liên hệ với bộ phận hỗ trợ của Aspose để được trợ giúp hoặc nâng cấp giấy phép trước khi hết hạn.
+
+**Làm thế nào để khắc phục lỗi khi tải tài liệu?**  
+Đảm bảo đường dẫn tệp là chính xác và kiểm tra xem định dạng PDF có được Aspose.PDF hỗ trợ hay không.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/java/)

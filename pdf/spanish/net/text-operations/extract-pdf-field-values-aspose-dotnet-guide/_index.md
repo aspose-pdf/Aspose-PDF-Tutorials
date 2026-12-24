@@ -151,16 +151,20 @@ Siguiendo esta guía, ha aprendido a extraer valores de campo de archivos PDF co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.PDF para .NET?**
-   - Aspose.PDF para .NET es una potente biblioteca para crear, modificar y extraer datos de documentos PDF en aplicaciones C#.
-2. **¿Puedo extraer valores de archivos PDF protegidos con contraseña?**
-   - Sí, pero primero deberás desbloquear el documento utilizando las funciones de descifrado de Aspose.PDF.
-3. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Utilice el procesamiento por lotes y garantice una gestión adecuada de la memoria con `Dispose()` llamadas.
-4. **¿Qué tipos de campos de formulario se pueden extraer?**
-   - Todos los tipos de campos de formulario estándar, incluidos cuadros de texto, botones de opción, casillas de verificación y más.
-5. **¿Es Aspose.PDF para .NET adecuado para uso comercial?**
-   - Por supuesto, pero asegúrese de tener una licencia adecuada para sus necesidades de uso.
+**¿Para qué se utiliza Aspose.PDF para .NET?**  
+Aspose.PDF para .NET es una potente biblioteca para crear, modificar y extraer datos de documentos PDF en aplicaciones C#.
+
+**¿Puedo extraer valores de archivos PDF protegidos con contraseña?**  
+Sí, pero primero deberás desbloquear el documento utilizando las funciones de descifrado de Aspose.PDF.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Utilice el procesamiento por lotes y garantice una gestión adecuada de la memoria con `Dispose()` llamadas.
+
+**¿Qué tipos de campos de formulario se pueden extraer?**  
+Todos los tipos de campos de formulario estándar, incluidos cuadros de texto, botones de opción, casillas de verificación y más.
+
+**¿Es Aspose.PDF para .NET adecuado para uso comercial?**  
+Por supuesto, pero asegúrese de tener una licencia adecuada para sus necesidades de uso.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/pdf/net/)

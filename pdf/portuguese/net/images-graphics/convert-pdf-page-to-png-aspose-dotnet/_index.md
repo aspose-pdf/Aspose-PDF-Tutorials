@@ -143,16 +143,20 @@ Pronto para começar? Implemente esta solução em seu aplicativo hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos PDF grandes durante a conversão?**
-   - Processe páginas individualmente e otimize o uso de memória descartando objetos imediatamente.
-2. **Posso converter vários PDFs de uma vez com o Aspose.PDF?**
-   - Sim, itere por coleções de arquivos para processar conversões em lote.
-3. **E se as imagens PNG de saída forem muito grandes?**
-   - Reduza as configurações de DPI ou compacte os arquivos de imagem após a conversão para tamanhos menores.
-4. **É possível selecionar páginas dinamicamente em vez de um índice fixo?**
-   - Com certeza, faça um loop `document.Pages` e aplicar condições para escolher páginas específicas.
-5. **Como soluciono erros de acesso a arquivos?**
-   - Verifique as permissões do arquivo e certifique-se de que os caminhos estejam especificados corretamente no seu código.
+**Como lidar com arquivos PDF grandes durante a conversão?**  
+Processe páginas individualmente e otimize o uso de memória descartando objetos imediatamente.
+
+**Posso converter vários PDFs de uma vez com o Aspose.PDF?**  
+Sim, itere por coleções de arquivos para processar conversões em lote.
+
+**E se as imagens PNG de saída forem muito grandes?**  
+Reduza as configurações de DPI ou compacte os arquivos de imagem após a conversão para tamanhos menores.
+
+**É possível selecionar páginas dinamicamente em vez de um índice fixo?**  
+Com certeza, faça um loop `document.Pages` e aplicar condições para escolher páginas específicas.
+
+**Como soluciono erros de acesso a arquivos?**  
+Verifique as permissões do arquivo e certifique-se de que os caminhos estejam especificados corretamente no seu código.
 
 ## Recursos
 

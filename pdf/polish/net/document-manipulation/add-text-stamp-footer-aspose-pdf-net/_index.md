@@ -154,16 +154,20 @@ Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.PD
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zarządzanie plikami PDF w aplikacjach .NET.
-2. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Przetwarzaj dokumenty w mniejszych partiach i monitoruj wykorzystanie pamięci, aby zoptymalizować wydajność.
-3. **Czy mogę dostosować wygląd mojego stempla tekstowego?**
-   - Tak, możesz ustawić rozmiar czcionki, styl, kolor i przezroczystość dla swoich stempli tekstowych.
-4. **Czy stopki obsługują różne języki?**
-   - Aspose.PDF obsługuje szeroką gamę zestawów znaków, co pozwala na używanie wielu języków.
-5. **Co zrobić, jeśli stopka nie jest prawidłowo wyrównana na wszystkich stronach?**
-   - Sprawdź dokładnie ustawienia wyrównania i marginesy strony, aby mieć pewność, że układ całego dokumentu jest spójny.
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zarządzanie plikami PDF w aplikacjach .NET.
+
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Przetwarzaj dokumenty w mniejszych partiach i monitoruj wykorzystanie pamięci, aby zoptymalizować wydajność.
+
+**Czy mogę dostosować wygląd mojego stempla tekstowego?**  
+Tak, możesz ustawić rozmiar czcionki, styl, kolor i przezroczystość dla swoich stempli tekstowych.
+
+**Czy stopki obsługują różne języki?**  
+Aspose.PDF obsługuje szeroką gamę zestawów znaków, co pozwala na używanie wielu języków.
+
+**Co zrobić, jeśli stopka nie jest prawidłowo wyrównana na wszystkich stronach?**  
+Sprawdź dokładnie ustawienia wyrównania i marginesy strony, aby mieć pewność, że układ całego dokumentu jest spójny.
 
 ## Zasoby
 

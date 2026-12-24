@@ -151,16 +151,20 @@ W tym przewodniku przyjrzeliśmy się sposobowi modyfikowania preferencji przegl
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla Java?**
-   - Biblioteka umożliwiająca programistom tworzenie, modyfikowanie i manipulowanie dokumentami PDF w aplikacjach Java.
-2. **Jak rozpocząć modyfikowanie preferencji widzów?**
-   - Wykonaj kroki konfiguracji, aby uwzględnić plik Aspose.PDF w swoim projekcie, a następnie użyj `PdfContentEditor` jak pokazano powyżej.
-3. **Czy mogę zmienić preferencje wielu widzów jednocześnie?**
-   - Tak, możesz zadzwonić do wielu osób `changeViewerPreference` metod sekwencyjnie w pojedynczym dokumencie PDF.
-4. **Jakie typowe problemy występują podczas modyfikowania plików PDF za pomocą Aspose.PDF?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i obsługa wyjątków podczas operacji na plikach.
-5. **Czy są obsługiwane duże pliki PDF?**
-   - Tak, Aspose.PDF jest zaprojektowany do wydajnej obsługi dużych plików, ale należy upewnić się, że zasoby systemu są wystarczające.
+**Czym jest Aspose.PDF dla Java?**  
+Biblioteka umożliwiająca programistom tworzenie, modyfikowanie i manipulowanie dokumentami PDF w aplikacjach Java.
+
+**Jak rozpocząć modyfikowanie preferencji widzów?**  
+Wykonaj kroki konfiguracji, aby uwzględnić plik Aspose.PDF w swoim projekcie, a następnie użyj `PdfContentEditor` jak pokazano powyżej.
+
+**Czy mogę zmienić preferencje wielu widzów jednocześnie?**  
+Tak, możesz zadzwonić do wielu osób `changeViewerPreference` metod sekwencyjnie w pojedynczym dokumencie PDF.
+
+**Jakie typowe problemy występują podczas modyfikowania plików PDF za pomocą Aspose.PDF?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i obsługa wyjątków podczas operacji na plikach.
+
+**Czy są obsługiwane duże pliki PDF?**  
+Tak, Aspose.PDF jest zaprojektowany do wydajnej obsługi dużych plików, ale należy upewnić się, że zasoby systemu są wystarczające.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)

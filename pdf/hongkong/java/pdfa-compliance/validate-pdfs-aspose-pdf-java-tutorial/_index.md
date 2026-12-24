@@ -126,20 +126,20 @@ pdfDocument.validate(outputDir + "/validation-result-A1B.xml", PdfFormat.PDF_A_1
 
 ## 常見問題部分
 
-1. **什麼是 PDF/A-1b 標準？**  
-   *PDF/A-1b 是 PDF 的 ISO 標準化版本，專門用於數位保存。*
+**什麼是 PDF/A-1b 標準？**  
+*PDF/A-1b 是 PDF 的 ISO 標準化版本，專門用於數位保存。*
 
-2. **我可以使用 Aspose.PDF 驗證其他 PDF 標準嗎？**  
-   *是的，您可以透過調整 `validate` 方法。*
+**我可以使用 Aspose.PDF 驗證其他 PDF 標準嗎？**  
+*是的，您可以透過調整 `validate` 方法。*
 
-3. **如何解決驗證錯誤？**  
-   *查看 XML 輸出檔案中的詳細錯誤訊息並相應地解決每個問題。*
+**如何解決驗證錯誤？**  
+*查看 XML 輸出檔案中的詳細錯誤訊息並相應地解決每個問題。*
 
-4. **Aspose.PDF 可以免費用於生產環境嗎？**  
-   *有試用版可用，但生產使用需要購買許可證。*
+**Aspose.PDF 可以免費用於生產環境嗎？**  
+*有試用版可用，但生產使用需要購買許可證。*
 
-5. **我可以將 PDF 驗證與其他 Java 應用程式整合嗎？**  
-   *是的，您可以使用 Aspose.PDF 的 API 將此功能無縫整合到現有的 Java 專案中。*
+**我可以將 PDF 驗證與其他 Java 應用程式整合嗎？**  
+*是的，您可以使用 Aspose.PDF 的 API 將此功能無縫整合到現有的 Java 專案中。*
 
 ## 資源
 

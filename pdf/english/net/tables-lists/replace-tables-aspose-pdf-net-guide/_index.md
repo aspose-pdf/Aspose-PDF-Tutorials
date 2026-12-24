@@ -194,14 +194,15 @@ Throughout this guide, you've learned how to load, manipulate, replace tables in
 As a next step, consider exploring more advanced features of Aspose.PDF like text extraction or annotations handling. Try implementing this solution in your projects to experience its full potential!
 
 ## FAQ Section
-1. **How do I install Aspose.PDF?**
-   - Use NuGet Package Manager in Visual Studio or the .NET CLI as shown above.
 
-2. **Can I replace tables on multiple pages at once?**
-   - Yes, loop through pages using `pdfDocument.Pages` and apply similar logic for each page.
+**How do I install Aspose.PDF?**  
+Use NuGet Package Manager in Visual Studio or the .NET CLI as shown above.
 
-3. **Is it possible to merge two PDFs after modifying them?**
-   - Absolutely! Aspose.PDF provides methods to concatenate documents seamlessly.
+**Can I replace tables on multiple pages at once?**  
+Yes, loop through pages using `pdfDocument.Pages` and apply similar logic for each page.
 
-4. **What should I do if my document is too large to process efficiently?**
-   - Consider splitting the document or optimizing your code by processing only necessary pages.
+**Is it possible to merge two PDFs after modifying them?**  
+Absolutely! Aspose.PDF provides methods to concatenate documents seamlessly.
+
+**What should I do if my document is too large to process efficiently?**  
+Consider splitting the document or optimizing your code by processing only necessary pages.

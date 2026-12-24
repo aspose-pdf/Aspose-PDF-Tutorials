@@ -175,11 +175,11 @@ In deze tutorial heb je geleerd hoe je PDF-bestanden kunt samenvoegen met behulp
 
 ## FAQ-sectie
 
-1. **Wat is het voornaamste doel van het behouden van de logische structuur in PDF's?**
-   - Het zorgt voor toegankelijkheid en onderhoudt metagegevens, wat cruciaal is voor getagde documenten die worden gebruikt door schermlezers.
+**Wat is het voornaamste doel van het behouden van de logische structuur in PDF's?**  
+Het zorgt voor toegankelijkheid en onderhoudt metagegevens, wat cruciaal is voor getagde documenten die worden gebruikt door schermlezers.
 
-2. **Kan ik met Aspose.PDF meer dan twee PDF-bestanden tegelijk samenvoegen?**
-   - Ja, u kunt een reeks stromen naar de `Concatenate` Methode om meerdere PDF's in één keer samen te voegen.
+**Kan ik met Aspose.PDF meer dan twee PDF-bestanden tegelijk samenvoegen?**  
+Ja, u kunt een reeks stromen naar de `Concatenate` Methode om meerdere PDF's in één keer samen te voegen.
 
-3. **Wat moet ik doen als ik fouten tegenkom tijdens het samenvoegen?**
-   - Controleer of uw invoerbestanden niet beschadigd zijn en of alle bestandspaden correct zijn opgegeven.
+**Wat moet ik doen als ik fouten tegenkom tijdens het samenvoegen?**  
+Controleer of uw invoerbestanden niet beschadigd zijn en of alle bestandspaden correct zijn opgegeven.

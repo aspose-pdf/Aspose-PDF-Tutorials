@@ -158,16 +158,20 @@ In this tutorial, we explored how to effectively remove document open actions fr
 
 ## FAQ Section
 
-1. **What is an open document action in a PDF?**
-   - An open document action automatically triggers when a PDF file is opened, such as opening another document or navigating to a URL.
-2. **Can I remove other actions besides the open document action with Aspose.PDF?**
-   - Yes, Aspose.PDF allows you to manipulate various types of actions within PDF files.
-3. **Is there any cost associated with using Aspose.PDF for .NET?**
-   - There is a free trial available. For extended features, purchasing or obtaining a temporary license is necessary.
-4. **How can I ensure the security of my PDF files when removing actions?**
-   - Regularly update your software and follow best practices in handling sensitive documents to maintain security integrity.
-5. **What should I do if I encounter errors while using Aspose.PDF for .NET?**
-   - Check the official [Aspose support forum](https://forum.aspose.com/c/pdf/10) or refer to detailed documentation for troubleshooting tips.
+**What is an open document action in a PDF?**  
+An open document action automatically triggers when a PDF file is opened, such as opening another document or navigating to a URL.
+
+**Can I remove other actions besides the open document action with Aspose.PDF?**  
+Yes, Aspose.PDF allows you to manipulate various types of actions within PDF files.
+
+**Is there any cost associated with using Aspose.PDF for .NET?**  
+There is a free trial available. For extended features, purchasing or obtaining a temporary license is necessary.
+
+**How can I ensure the security of my PDF files when removing actions?**  
+Regularly update your software and follow best practices in handling sensitive documents to maintain security integrity.
+
+**What should I do if I encounter errors while using Aspose.PDF for .NET?**  
+Check the official [Aspose support forum](https://forum.aspose.com/c/pdf/10) or refer to detailed documentation for troubleshooting tips.
 
 ## Resources
 - **Documentation**: For more in-depth information, visit the [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/).

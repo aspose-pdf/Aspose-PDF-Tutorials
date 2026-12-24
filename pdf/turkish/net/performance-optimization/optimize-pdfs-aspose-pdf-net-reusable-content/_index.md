@@ -162,20 +162,20 @@ Bir sonraki zorluğa hazır mısınız? Bugün bir PDF'yi optimize etmeyi deneyi
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - NuGet Paket Yöneticisi'ni, .NET CLI'yi kullanın veya doğrudan şuradan indirin: [Aspose web sitesi](https://releases.aspose.com/pdf/net/).
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+NuGet Paket Yöneticisi'ni, .NET CLI'yi kullanın veya doğrudan şuradan indirin: [Aspose web sitesi](https://releases.aspose.com/pdf/net/).
 
-2. **Tekrar kullanılabilir sayfa içeriği özelliği nedir?**
-   - PDF'lerin sayfalar arasında tekrarlanan öğeleri tek bir konumda depolamasına olanak tanır ve böylece dosya boyutunu azaltır.
+**Tekrar kullanılabilir sayfa içeriği özelliği nedir?**  
+PDF'lerin sayfalar arasında tekrarlanan öğeleri tek bir konumda depolamasına olanak tanır ve böylece dosya boyutunu azaltır.
 
-3. **Lisans satın almadan Aspose.PDF for .NET'i kullanabilir miyim?**
-   - Evet, ücretsiz deneme veya geçici lisansla başlayarak tüm özelliklere geçici olarak erişebilirsiniz.
+**Lisans satın almadan Aspose.PDF for .NET'i kullanabilir miyim?**  
+Evet, ücretsiz deneme veya geçici lisansla başlayarak tüm özelliklere geçici olarak erişebilirsiniz.
 
-4. **PDF dosyalarını optimize etmenin faydaları nelerdir?**
-   - Azaltılmış depolama gereksinimleri, daha hızlı yükleme süreleri ve geliştirilmiş paylaşım yetenekleri.
+**PDF dosyalarını optimize etmenin faydaları nelerdir?**  
+Azaltılmış depolama gereksinimleri, daha hızlı yükleme süreleri ve geliştirilmiş paylaşım yetenekleri.
 
-5. **Aspose.PDF'de lisans başvurusunu nasıl yaparım?**
-   - Kullanmak `SetLicense` Tüm özelliklerin kilidini açmak için lisans dosyanızın yolunu kullanın.
+**Aspose.PDF'de lisans başvurusunu nasıl yaparım?**  
+Kullanmak `SetLicense` Tüm özelliklerin kilidini açmak için lisans dosyanızın yolunu kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

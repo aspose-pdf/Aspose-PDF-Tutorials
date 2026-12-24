@@ -132,20 +132,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan konvertálhatunk PDF fájlo
 
 ## GYIK szekció
 
-1. **Mi az a PDF/A-3B?**
-   - A PDF/A-3B a PDF ISO szabványú változata, amely kifejezetten a hosszú távú digitális megőrzésre specializálódott.
-   
-2. **Használhatom az Aspose.PDF fájlt más .NET verziókkal?**
-   - Igen, támogatja a .NET Framework és a .NET Core (3.0+) rendszereket.
-   
-3. **Hogyan kezeljem a konverziós hibákat?**
-   - Használat `ConvertErrorAction.Delete` konvertálhatatlan elemek kezelésére.
-   
-4. **Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).
-   
-5. **Milyen gyakori problémák merülhetnek fel a PDF konvertálással kapcsolatban?**
-   - A nem elérhető bemeneti fájlok vagy a nem támogatott tartalomtípusok hibákhoz vezethetnek.
+**Mi az a PDF/A-3B?**  
+A PDF/A-3B a PDF ISO szabványú változata, amely kifejezetten a hosszú távú digitális megőrzésre specializálódott.
+
+**Használhatom az Aspose.PDF fájlt más .NET verziókkal?**  
+Igen, támogatja a .NET Framework és a .NET Core (3.0+) rendszereket.
+
+**Hogyan kezeljem a konverziós hibákat?**  
+Használat `ConvertErrorAction.Delete` konvertálhatatlan elemek kezelésére.
+
+**Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).
+
+**Milyen gyakori problémák merülhetnek fel a PDF konvertálással kapcsolatban?**  
+A nem elérhető bemeneti fájlok vagy a nem támogatott tartalomtípusok hibákhoz vezethetnek.
 
 ## Erőforrás
 

@@ -147,20 +147,20 @@ Vous savez maintenant comment créer des PDF avec des lignes de texte en retrait
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Une bibliothèque permettant aux développeurs .NET de créer, manipuler et convertir des documents PDF dans leurs applications.
-   
-2. **Comment gérer efficacement des données textuelles volumineuses avec Aspose.PDF ?**
-   - Envisagez de décomposer le contenu en fragments gérables ou d’utiliser des méthodes de streaming pour le traitement.
+**Qu'est-ce qu'Aspose.PDF ?**  
+Une bibliothèque permettant aux développeurs .NET de créer, manipuler et convertir des documents PDF dans leurs applications.
 
-3. **Puis-je utiliser cette méthode pour générer des factures automatiquement ?**
-   - Oui, c'est parfait pour créer des factures structurées et lisibles.
+**Comment gérer efficacement des données textuelles volumineuses avec Aspose.PDF ?**  
+Envisagez de décomposer le contenu en fragments gérables ou d’utiliser des méthodes de streaming pour le traitement.
 
-4. **Quelles sont les meilleures pratiques de gestion de la mémoire dans .NET avec Aspose.PDF ?**
-   - Assurer l'élimination appropriée des objets en utilisant `using` déclarations ou méthodes d'élimination manuelle.
+**Puis-je utiliser cette méthode pour générer des factures automatiquement ?**  
+Oui, c'est parfait pour créer des factures structurées et lisibles.
 
-5. **Où puis-je trouver plus de documentation sur les fonctionnalités d'Aspose.PDF ?**
-   - Visite [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
+**Quelles sont les meilleures pratiques de gestion de la mémoire dans .NET avec Aspose.PDF ?**  
+Assurer l'élimination appropriée des objets en utilisant `using` déclarations ou méthodes d'élimination manuelle.
+
+**Où puis-je trouver plus de documentation sur les fonctionnalités d'Aspose.PDF ?**  
+Visite [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
 
 ## Ressources
 

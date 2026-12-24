@@ -143,16 +143,21 @@ By following this guide, you've learned how to load and set a custom font for fo
 Ready to take it further? Dive into the resources below or join our community discussions!
 
 ## FAQ Section
-1. **What if my font isn't listed in the repository?**
-   - Ensure the font is installed on your system, or use an alternative available font.
-2. **Can I change fonts for multiple fields at once?**
-   - Yes, iterate over form fields and apply similar settings to each one.
-3. **Is Aspose.PDF Java free to use?**
-   - A trial version is available; however, a license is required for full functionality without watermarks.
-4. **How do I handle errors during PDF manipulation?**
-   - Implement try-catch blocks to gracefully manage exceptions and log errors.
-5. **Can this method work with other programming languages supported by Aspose.PDF?**
-   - Yes, similar functionalities are available in .NET, C++, and other language versions of Aspose.PDF.
+
+**What if my font isn't listed in the repository?**  
+Ensure the font is installed on your system, or use an alternative available font.
+
+**Can I change fonts for multiple fields at once?**  
+Yes, iterate over form fields and apply similar settings to each one.
+
+**Is Aspose.PDF Java free to use?**  
+A trial version is available; however, a license is required for full functionality without watermarks.
+
+**How do I handle errors during PDF manipulation?**  
+Implement try-catch blocks to gracefully manage exceptions and log errors.
+
+**Can this method work with other programming languages supported by Aspose.PDF?**  
+Yes, similar functionalities are available in .NET, C++, and other language versions of Aspose.PDF.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

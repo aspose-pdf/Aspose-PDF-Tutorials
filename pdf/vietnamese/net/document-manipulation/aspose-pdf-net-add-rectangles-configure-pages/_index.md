@@ -182,20 +182,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy triển khai các kỹ thuật nà
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thay đổi màu sắc của hình chữ nhật?**
-   - Sửa đổi `FillColor` tài sản của `Rectangle` phản đối bất kỳ màu sắc mong muốn bằng cách sử dụng `Color.Red`, `Color.Blue`, vân vân.
+**Làm thế nào để thay đổi màu sắc của hình chữ nhật?**  
+Sửa đổi `FillColor` tài sản của `Rectangle` phản đối bất kỳ màu sắc mong muốn bằng cách sử dụng `Color.Red`, `Color.Blue`, vân vân.
 
-2. **Z-Index kiểm soát những gì trong Aspose.PDF?**
-   - Chỉ số z xác định thứ tự phân lớp của các hình dạng trên một trang PDF, giá trị cao hơn sẽ xuất hiện ở trên giá trị thấp hơn.
+**Z-Index kiểm soát những gì trong Aspose.PDF?**  
+Chỉ số z xác định thứ tự phân lớp của các hình dạng trên một trang PDF, giá trị cao hơn sẽ xuất hiện ở trên giá trị thấp hơn.
 
-3. **Tôi có thể thêm văn bản cùng với hình chữ nhật vào tệp PDF của mình không?**
-   - Có, sử dụng `TextFragment` hoặc `TextBuilder` các lớp để đặt và tùy chỉnh văn bản trong tài liệu của bạn.
+**Tôi có thể thêm văn bản cùng với hình chữ nhật vào tệp PDF của mình không?**  
+Có, sử dụng `TextFragment` hoặc `TextBuilder` các lớp để đặt và tùy chỉnh văn bản trong tài liệu của bạn.
 
-4. **Có thể lưu PDF ở nhiều định dạng khác nhau bằng Aspose.PDF không?**
-   - Hoàn toàn có thể, Aspose.PDF hỗ trợ chuyển đổi sang các định dạng như HTML, hình ảnh (JPEG/PNG) và nhiều định dạng khác.
+**Có thể lưu PDF ở nhiều định dạng khác nhau bằng Aspose.PDF không?**  
+Hoàn toàn có thể, Aspose.PDF hỗ trợ chuyển đổi sang các định dạng như HTML, hình ảnh (JPEG/PNG) và nhiều định dạng khác.
 
-5. **Làm thế nào để xử lý PDF quy mô lớn bằng Aspose.PDF?**
-   - Sử dụng các kỹ thuật xử lý hàng loạt và quản lý tài nguyên cẩn thận để tránh sự cố tràn bộ nhớ.
+**Làm thế nào để xử lý PDF quy mô lớn bằng Aspose.PDF?**  
+Sử dụng các kỹ thuật xử lý hàng loạt và quản lý tài nguyên cẩn thận để tránh sự cố tràn bộ nhớ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://docs.aspose.com/pdf/net/)

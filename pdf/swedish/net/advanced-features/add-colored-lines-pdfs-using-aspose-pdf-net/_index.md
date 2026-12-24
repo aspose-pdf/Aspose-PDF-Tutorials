@@ -173,16 +173,21 @@ Du har nu lärt dig hur du lägger till röda, gröna och blå linjelager i en P
 **Nästa steg**Experimentera med olika färger och lagerkonfigurationer för att passa dina specifika behov. Dela dina skapelser eller kontakta dem i forum för feedback!
 
 ## FAQ-sektion
-1. **Hur lägger jag till flera lager samtidigt?**
-   - Lägg till varje lager individuellt inom samma `page.Layers` lista som visas ovan.
-2. **Kan jag ändra tjockleken på linjerna?**
-   - Ja, använd `SetLineCap`, `SetLineJoin`och `SetLineWidth` för mer kontroll över linjernas utseende.
-3. **Vad händer om mitt dokument inte sparas korrekt?**
-   - Se till att din sökväg till filen är korrekt och att du har skrivbehörighet. Kontrollera Aspose.PDF-dokumentationen för felsökningstips.
-4. **Finns det några begränsningar för att använda färgade linjer i PDF-filer?**
-   - Tänk på PDF-läsarens kompatibilitet och enhetlighet i färgåtergivningen mellan olika enheter.
-5. **Kan jag använda andra färger förutom rött, grönt och blått?**
-   - Ja, anpassa RGB-värdena i `SetRGBColorStroke` för valfri önskad färg.
+
+**Hur lägger jag till flera lager samtidigt?**  
+Lägg till varje lager individuellt inom samma `page.Layers` lista som visas ovan.
+
+**Kan jag ändra tjockleken på linjerna?**  
+Ja, använd `SetLineCap`, `SetLineJoin`och `SetLineWidth` för mer kontroll över linjernas utseende.
+
+**Vad händer om mitt dokument inte sparas korrekt?**  
+Se till att din sökväg till filen är korrekt och att du har skrivbehörighet. Kontrollera Aspose.PDF-dokumentationen för felsökningstips.
+
+**Finns det några begränsningar för att använda färgade linjer i PDF-filer?**  
+Tänk på PDF-läsarens kompatibilitet och enhetlighet i färgåtergivningen mellan olika enheter.
+
+**Kan jag använda andra färger förutom rött, grönt och blått?**  
+Ja, anpassa RGB-värdena i `SetRGBColorStroke` för valfri önskad färg.
 
 ## Nyckelordsrekommendationer
 - "Aspose.PDF för .NET"

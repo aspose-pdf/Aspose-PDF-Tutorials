@@ -115,16 +115,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyederhanakan berkas
 Siap untuk melangkah ke tahap berikutnya? Bereksperimenlah lebih jauh dengan fitur-fitur Aspose.PDF lainnya atau jelajahi kemungkinan integrasi untuk meningkatkan solusi manajemen dokumen Anda!
 
 ## Bagian FAQ
-1. **Bisakah saya menghapus objek tertentu dan bukan semua objek yang tidak digunakan?**
-   - Ketika `RemoveUnusedObjects` menghapus semua elemen yang tidak digunakan, Anda dapat menyesuaikan penghapusan objek dengan mengedit struktur PDF secara manual untuk kontrol lebih lanjut.
-2. **Bagaimana Aspose.PDF menangani dokumen terenkripsi selama pengoptimalan?**
-   - Dokumen terenkripsi dapat dioptimalkan selama kunci dekripsi tersedia.
-3. **Apakah proses ini cocok untuk pemrosesan batch beberapa PDF?**
-   - Ya, Anda dapat menerapkan loop untuk memproses beberapa berkas secara berurutan.
-4. **Apa yang harus saya lakukan jika integritas dokumen saya terganggu setelah pengoptimalan?**
-   - Pastikan semua konten penting dipertahankan dengan meninjau keluaran dan menyesuaikan pengaturan seperlunya.
-5. **Bisakah Aspose.PDF diintegrasikan ke aplikasi .NET yang ada?**
-   - Tentu saja, ini dirancang untuk integrasi yang mulus dengan proyek .NET untuk meningkatkan fungsionalitas.
+
+**Bisakah saya menghapus objek tertentu dan bukan semua objek yang tidak digunakan?**  
+Ketika `RemoveUnusedObjects` menghapus semua elemen yang tidak digunakan, Anda dapat menyesuaikan penghapusan objek dengan mengedit struktur PDF secara manual untuk kontrol lebih lanjut.
+
+**Bagaimana Aspose.PDF menangani dokumen terenkripsi selama pengoptimalan?**  
+Dokumen terenkripsi dapat dioptimalkan selama kunci dekripsi tersedia.
+
+**Apakah proses ini cocok untuk pemrosesan batch beberapa PDF?**  
+Ya, Anda dapat menerapkan loop untuk memproses beberapa berkas secara berurutan.
+
+**Apa yang harus saya lakukan jika integritas dokumen saya terganggu setelah pengoptimalan?**  
+Pastikan semua konten penting dipertahankan dengan meninjau keluaran dan menyesuaikan pengaturan seperlunya.
+
+**Bisakah Aspose.PDF diintegrasikan ke aplikasi .NET yang ada?**  
+Tentu saja, ini dirancang untuk integrasi yang mulus dengan proyek .NET untuk meningkatkan fungsionalitas.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi PDF Aspose](https://reference.aspose.com/pdf/net/)

@@ -144,16 +144,20 @@ Most már elsajátítottad a PDF dokumentumok betöltését és keresését az A
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy PDF fájlokat anélkül, hogy elfogyna a memória?**
-   - A dokumentumokat kisebb darabokban dolgozza fel, és a feleslegessé vált tárgyakat dobja ki.
-2. **Kereshetek egyszerre több oldalon lévő szöveget?**
-   - Igen, alkalmazza a TextFragmentAbsorber függvényt az egész dokumentumra egyetlen oldal helyett.
-3. **Mi van, ha a reguláris kifejezésmintám nem egyezik semmilyen szöveggel?**
-   - Győződjön meg róla, hogy a minta helyes, és próbálja meg egyszerűsíteni hibakeresési célokra.
-4. **Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**
-   - Használjon ideiglenes licencet teszteléshez, majd vásároljon teljes licencet éles használatra.
-5. **Az Aspose.PDF kompatibilis az összes .NET verzióval?**
-   - Igen, de mindig ellenőrizze a kompatibilitást az adott projekt beállításával.
+**Hogyan kezelhetek nagy PDF fájlokat anélkül, hogy elfogyna a memória?**  
+A dokumentumokat kisebb darabokban dolgozza fel, és a feleslegessé vált tárgyakat dobja ki.
+
+**Kereshetek egyszerre több oldalon lévő szöveget?**  
+Igen, alkalmazza a TextFragmentAbsorber függvényt az egész dokumentumra egyetlen oldal helyett.
+
+**Mi van, ha a reguláris kifejezésmintám nem egyezik semmilyen szöveggel?**  
+Győződjön meg róla, hogy a minta helyes, és próbálja meg egyszerűsíteni hibakeresési célokra.
+
+**Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**  
+Használjon ideiglenes licencet teszteléshez, majd vásároljon teljes licencet éles használatra.
+
+**Az Aspose.PDF kompatibilis az összes .NET verzióval?**  
+Igen, de mindig ellenőrizze a kompatibilitást az adott projekt beállításával.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

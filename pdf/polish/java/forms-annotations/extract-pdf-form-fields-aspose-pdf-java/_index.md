@@ -124,16 +124,20 @@ Gotowy na więcej wyzwań z Aspose.PDF? Idź i eksperymentuj z różnymi funkcjo
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać zaszyfrowane pliki PDF za pomocą Aspose.PDF?**
-   - Możesz użyć `Document` Wbudowane metody klasy umożliwiające odszyfrowanie i dostęp do zabezpieczonych plików PDF.
-2. **Czy mogę wyodrębnić pola formularzy z wielostronicowych plików PDF?**
-   - Tak, Aspose.PDF obsługuje wszystkie strony w jednolity sposób, umożliwiając przeglądanie każdego pola niezależnie od jego lokalizacji na stronie.
-3. **A co jeśli pole nie ma wartości?**
-   - Ten `getValue()` Metoda zwróci pusty ciąg znaków lub wartość null, dlatego należy obsłużyć takie przypadki w logice kodu.
-4. **Jak zainstalować Aspose.PDF w systemie Linux?**
-   - Upewnij się, że masz zainstalowaną Javę i wykonaj tę samą konfigurację zależności, co na innych platformach, używając Maven lub Gradle.
-5. **Jakie są alternatywy dla Aspose.PDF do wyodrębniania danych PDF?**
-   - Podobne zadania mogą wykonywać również inne biblioteki, np. Apache PDFBox i iText, choć Aspose.PDF oferuje bogaty zestaw funkcji.
+**Jak obsługiwać zaszyfrowane pliki PDF za pomocą Aspose.PDF?**  
+Możesz użyć `Document` Wbudowane metody klasy umożliwiające odszyfrowanie i dostęp do zabezpieczonych plików PDF.
+
+**Czy mogę wyodrębnić pola formularzy z wielostronicowych plików PDF?**  
+Tak, Aspose.PDF obsługuje wszystkie strony w jednolity sposób, umożliwiając przeglądanie każdego pola niezależnie od jego lokalizacji na stronie.
+
+**A co jeśli pole nie ma wartości?**  
+Ten `getValue()` Metoda zwróci pusty ciąg znaków lub wartość null, dlatego należy obsłużyć takie przypadki w logice kodu.
+
+**Jak zainstalować Aspose.PDF w systemie Linux?**  
+Upewnij się, że masz zainstalowaną Javę i wykonaj tę samą konfigurację zależności, co na innych platformach, używając Maven lub Gradle.
+
+**Jakie są alternatywy dla Aspose.PDF do wyodrębniania danych PDF?**  
+Podobne zadania mogą wykonywać również inne biblioteki, np. Apache PDFBox i iText, choć Aspose.PDF oferuje bogaty zestaw funkcji.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -134,16 +134,21 @@ You've learned how to add page numbers to PDF documents using Aspose.PDF for Jav
 **Next Steps**: Explore further features of Aspose.PDF, such as text extraction or PDF conversion, to broaden your document handling capabilities.
 
 ## FAQ Section
-1. **What is the difference between foreground and background stamps?**
-   - Foreground stamps appear on top of the content, while background stamps are behind it.
-2. **Can I change the font style of the page numbers?**
-   - Yes, use `FontRepository` to select different fonts and styles.
-3. **How can I handle large PDF files efficiently?**
-   - Utilize Aspose.PDF's memory management features and optimize your code for better performance.
-4. **What if my document directory path is incorrect?**
-   - Double-check the paths specified in `dataDir` and `outputDir`.
-5. **Can I customize the page number format further?**
-   - Yes, modify the string format within `setFormat()` to suit your preferences.
+
+**What is the difference between foreground and background stamps?**  
+Foreground stamps appear on top of the content, while background stamps are behind it.
+
+**Can I change the font style of the page numbers?**  
+Yes, use `FontRepository` to select different fonts and styles.
+
+**How can I handle large PDF files efficiently?**  
+Utilize Aspose.PDF's memory management features and optimize your code for better performance.
+
+**What if my document directory path is incorrect?**  
+Double-check the paths specified in `dataDir` and `outputDir`.
+
+**Can I customize the page number format further?**  
+Yes, modify the string format within `setFormat()` to suit your preferences.
 
 ## Resources
 - [Aspose.PDF Java Documentation](https://reference.aspose.com/pdf/java/)

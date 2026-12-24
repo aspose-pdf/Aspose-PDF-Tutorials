@@ -146,16 +146,20 @@ Redo att börja implementera den här lösningen? Dyk ner i [Aspose.PDF-dokument
 
 ## FAQ-sektion
 
-1. **Kan jag lägga till bilder på flera sidor samtidigt?**
-   - Ja, iterera över varje sida och anropa `AddImage` efter behov.
-2. **Vilka bildformat stöds av Aspose.PDF?**
-   - Den stöder en mängd olika format, inklusive JPEG, PNG, BMP, etc.
-3. **Hur hanterar jag fel under processens gång?**
-   - Implementera try-catch-block för att hantera undantag effektivt.
-4. **Finns det någon gräns för bildstorlek eller dokumentlängd?**
-   - Prestandan kan variera beroende på systemresurser; optimera alltid bilder för bästa resultat.
-5. **Kan Aspose.PDF användas i webbapplikationer?**
-   - Absolut, den är kompatibel med ASP.NET och kan integreras i webbprojekt.
+**Kan jag lägga till bilder på flera sidor samtidigt?**  
+Ja, iterera över varje sida och anropa `AddImage` efter behov.
+
+**Vilka bildformat stöds av Aspose.PDF?**  
+Den stöder en mängd olika format, inklusive JPEG, PNG, BMP, etc.
+
+**Hur hanterar jag fel under processens gång?**  
+Implementera try-catch-block för att hantera undantag effektivt.
+
+**Finns det någon gräns för bildstorlek eller dokumentlängd?**  
+Prestandan kan variera beroende på systemresurser; optimera alltid bilder för bästa resultat.
+
+**Kan Aspose.PDF användas i webbapplikationer?**  
+Absolut, den är kompatibel med ASP.NET och kan integreras i webbprojekt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

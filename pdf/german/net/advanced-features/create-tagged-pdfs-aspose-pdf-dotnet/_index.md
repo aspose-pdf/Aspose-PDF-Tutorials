@@ -153,16 +153,21 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, indem Sie mit anderen Inhaltsty
 Bereit zum Ausprobieren? Setzen Sie das Gelernte um und erstellen Sie barrierefreie PDFs!
 
 ## FAQ-Bereich
-1. **Was ist ein getaggtes PDF?**
-   - Ein getaggtes PDF enthält strukturierte Elemente, die semantische Informationen über den Inhalt liefern und so die Zugänglichkeit für Bildschirmlesegeräte verbessern.
-2. **Wie kann ich eine kostenlose Testversion von Aspose.PDF erhalten?**
-   - Laden Sie die Testversion herunter von [Asposes Release-Seite](https://releases.aspose.com/pdf/net/).
-3. **Kann ich Aspose.PDF mit .NET Core verwenden?**
-   - Ja, Aspose.PDF unterstützt .NET Core-Anwendungen.
-4. **Wozu dienen Alternativtexte in PDFs?**
-   - Alternative Texte bieten Beschreibungen für Bilder und Illustrationen und helfen sehbehinderten Benutzern, die auf Bildschirmleseprogramme angewiesen sind.
-5. **Wo erhalte ich Unterstützung, wenn ich Probleme mit Aspose.PDF habe?**
-   - Besuchen Sie die [Aspose-Foren](https://forum.aspose.com/c/pdf/10) für die Unterstützung und Anleitung durch die Community.
+
+**Was ist ein getaggtes PDF?**  
+Ein getaggtes PDF enthält strukturierte Elemente, die semantische Informationen über den Inhalt liefern und so die Zugänglichkeit für Bildschirmlesegeräte verbessern.
+
+**Wie kann ich eine kostenlose Testversion von Aspose.PDF erhalten?**  
+Laden Sie die Testversion herunter von [Asposes Release-Seite](https://releases.aspose.com/pdf/net/).
+
+**Kann ich Aspose.PDF mit .NET Core verwenden?**  
+Ja, Aspose.PDF unterstützt .NET Core-Anwendungen.
+
+**Wozu dienen Alternativtexte in PDFs?**  
+Alternative Texte bieten Beschreibungen für Bilder und Illustrationen und helfen sehbehinderten Benutzern, die auf Bildschirmleseprogramme angewiesen sind.
+
+**Wo erhalte ich Unterstützung, wenn ich Probleme mit Aspose.PDF habe?**  
+Besuchen Sie die [Aspose-Foren](https://forum.aspose.com/c/pdf/10) für die Unterstützung und Anleitung durch die Community.
 
 ## Ressourcen
 - **Dokumentation**: Zugriff auf umfassende Anleitungen unter [Aspose PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

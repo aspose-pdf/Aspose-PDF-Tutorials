@@ -154,20 +154,20 @@ Bu eğitimde, PDF dosyalarından metni etkili bir şekilde çıkarmak için Aspo
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - Geliştiricilerin .NET kullanarak PDF dosyalarından veri oluşturmalarına, düzenlemelerine ve çıkarmalarına olanak tanıyan bir kütüphanedir.
+**Aspose.PDF for .NET nedir?**  
+Geliştiricilerin .NET kullanarak PDF dosyalarından veri oluşturmalarına, düzenlemelerine ve çıkarmalarına olanak tanıyan bir kütüphanedir.
 
-2. **Büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**
-   - Bellek kullanımını yönetmek için metni daha küçük parçalara veya sayfalara çıkarmayı düşünün.
+**Büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**  
+Bellek kullanımını yönetmek için metni daha küçük parçalara veya sayfalara çıkarmayı düşünün.
 
-3. **Aspose.PDF şifreli PDF'lerle çalışabilir mi?**
-   - Evet, ancak bunları açıp işlem yapabilmek için şifre çözme şifresine ihtiyacınız olacak.
+**Aspose.PDF şifreli PDF'lerle çalışabilir mi?**  
+Evet, ancak bunları açıp işlem yapabilmek için şifre çözme şifresine ihtiyacınız olacak.
 
-4. **Aspose.PDF for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Deneme sürümünde sınırlamalarla karşılaşırsanız doğru lisans kurulumuna sahip olduğunuzdan emin olun.
+**Aspose.PDF for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Deneme sürümünde sınırlamalarla karşılaşırsanız doğru lisans kurulumuna sahip olduğunuzdan emin olun.
 
-5. **Çıkarım doğruluğunu nasıl artırabilirim?**
-   - Kullanmak `TextExtractionOptions.TextFormattingMode.Pure` Orijinal biçimlendirmeyi korumak, doğruluğu sıklıkla artırır.
+**Çıkarım doğruluğunu nasıl artırabilirim?**  
+Kullanmak `TextExtractionOptions.TextFormattingMode.Pure` Orijinal biçimlendirmeyi korumak, doğruluğu sıklıkla artırır.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

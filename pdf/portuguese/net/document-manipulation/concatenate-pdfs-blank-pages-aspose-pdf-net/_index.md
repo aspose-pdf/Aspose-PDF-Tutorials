@@ -146,16 +146,20 @@ Para explorar mais a fundo, considere se aprofundar em outros recursos oferecido
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.PDF gratuitamente?**
-   - Sim, há um teste gratuito disponível que fornece acesso total temporariamente.
-2. **Quais são os requisitos do sistema?**
-   - .NET Framework 4.0 ou posterior e IDEs compatíveis, como o Visual Studio.
-3. **Como lidar com exceções durante a concatenação?**
-   - Implemente blocos try-catch para gerenciar potenciais IOExceptions de forma eficaz.
-4. **É possível adicionar páginas em branco entre quaisquer arquivos PDF?**
-   - Sim, você pode inserir quantas páginas em branco forem necessárias entre seus documentos.
-5. **Existe um limite para o número de PDFs que posso concatenar?**
-   - O Aspose.PDF não impõe um limite explícito; no entanto, o desempenho pode variar de acordo com o tamanho e a contagem do arquivo.
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, há um teste gratuito disponível que fornece acesso total temporariamente.
+
+**Quais são os requisitos do sistema?**  
+.NET Framework 4.0 ou posterior e IDEs compatíveis, como o Visual Studio.
+
+**Como lidar com exceções durante a concatenação?**  
+Implemente blocos try-catch para gerenciar potenciais IOExceptions de forma eficaz.
+
+**É possível adicionar páginas em branco entre quaisquer arquivos PDF?**  
+Sim, você pode inserir quantas páginas em branco forem necessárias entre seus documentos.
+
+**Existe um limite para o número de PDFs que posso concatenar?**  
+O Aspose.PDF não impõe um limite explícito; no entanto, o desempenho pode variar de acordo com o tamanho e a contagem do arquivo.
 
 ## Recursos
 

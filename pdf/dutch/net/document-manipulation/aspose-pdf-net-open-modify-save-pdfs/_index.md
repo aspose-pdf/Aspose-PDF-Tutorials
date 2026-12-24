@@ -190,20 +190,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Experimenteer met verschillende 
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.PDF voor .NET voornamelijk gebruikt?**
-   - Hiermee kunnen ontwikkelaars programmatisch PDF-bestanden maken, wijzigen en converteren in .NET-toepassingen.
-   
-2. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, er is een gratis proefversie met beperkte functionaliteit beschikbaar. U kunt ook een tijdelijke licentie aanvragen.
+**Waarvoor wordt Aspose.PDF voor .NET voornamelijk gebruikt?**  
+Hiermee kunnen ontwikkelaars programmatisch PDF-bestanden maken, wijzigen en converteren in .NET-toepassingen.
 
-3. **Hoe verwijder ik meerdere velden tegelijk?**
-   - Telefoongesprek `RemoveField` Voer de methode iteratief uit voor elk veld dat u wilt verwijderen.
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, er is een gratis proefversie met beperkte functionaliteit beschikbaar. U kunt ook een tijdelijke licentie aanvragen.
 
-4. **Wat moet ik doen als ik fouten tegenkom tijdens het binden of opslaan van PDF's?**
-   - Zorg ervoor dat de bestandspaden correct zijn en controleer de systeemrechten. Raadpleeg de Aspose-documentatie voor tips voor probleemoplossing.
+**Hoe verwijder ik meerdere velden tegelijk?**  
+Telefoongesprek `RemoveField` Voer de methode iteratief uit voor elk veld dat u wilt verwijderen.
 
-5. **Kan Aspose.PDF grote bestanden efficiënt verwerken?**
-   - Ja, het is geoptimaliseerd voor het verwerken van grote documenten, maar houd altijd de prestaties en het resourcegebruik in de gaten.
+**Wat moet ik doen als ik fouten tegenkom tijdens het binden of opslaan van PDF's?**  
+Zorg ervoor dat de bestandspaden correct zijn en controleer de systeemrechten. Raadpleeg de Aspose-documentatie voor tips voor probleemoplossing.
+
+**Kan Aspose.PDF grote bestanden efficiënt verwerken?**  
+Ja, het is geoptimaliseerd voor het verwerken van grote documenten, maar houd altijd de prestaties en het resourcegebruik in de gaten.
 
 ## Bronnen
 

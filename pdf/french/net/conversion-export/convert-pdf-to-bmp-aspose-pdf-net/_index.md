@@ -157,16 +157,20 @@ Ce tutoriel vous explique comment convertir des pages PDF en images BMP avec Asp
 
 ## Section FAQ
 
-1. **Puis-je convertir des PDF couleur en images BMP en niveaux de gris ?**
-   - Oui, ajustez les paramètres de l'image dans `BmpDevice` pour définir la sortie en niveaux de gris.
-2. **Existe-t-il une limite au nombre de pages que je peux convertir à la fois ?**
-   - Il n’existe aucune limite inhérente ; tenez compte des implications en termes de performances avec des documents volumineux.
-3. **Aspose.PDF peut-il gérer les PDF cryptés ?**
-   - Oui, mais déverrouillez d’abord le document à l’aide du mot de passe approprié.
-4. **Comment gérer des PDF multipages dans le traitement par lots ?**
-   - Utilisez des boucles ou parcourez une collection de fichiers pour les conversions par lots.
-5. **Quels sont les problèmes courants liés à la conversion BMP et comment peuvent-ils être résolus ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects, des autorisations insuffisantes et des paramètres de résolution incorrects. Vérifiez les configurations pour résoudre ces erreurs.
+**Puis-je convertir des PDF couleur en images BMP en niveaux de gris ?**  
+Oui, ajustez les paramètres de l'image dans `BmpDevice` pour définir la sortie en niveaux de gris.
+
+**Existe-t-il une limite au nombre de pages que je peux convertir à la fois ?**  
+Il n’existe aucune limite inhérente ; tenez compte des implications en termes de performances avec des documents volumineux.
+
+**Aspose.PDF peut-il gérer les PDF cryptés ?**  
+Oui, mais déverrouillez d’abord le document à l’aide du mot de passe approprié.
+
+**Comment gérer des PDF multipages dans le traitement par lots ?**  
+Utilisez des boucles ou parcourez une collection de fichiers pour les conversions par lots.
+
+**Quels sont les problèmes courants liés à la conversion BMP et comment peuvent-ils être résolus ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects, des autorisations insuffisantes et des paramètres de résolution incorrects. Vérifiez les configurations pour résoudre ces erreurs.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

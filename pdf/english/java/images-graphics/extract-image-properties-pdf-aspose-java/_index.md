@@ -148,16 +148,21 @@ You've learned how to set up your environment with Aspose.PDF for Java and extra
 - Experiment with different PDF files to see how image extraction adapts to various formats.
 
 ## FAQ Section
-1. **What is Aspose.PDF?**
-   - It's a robust library enabling developers to manage and manipulate PDF documents programmatically in Java.
-2. **Can I extract properties from images on all pages?**
-   - Yes, iterate through each page’s resources to access images universally.
-3. **Is it free to use Aspose.PDF for Java?**
-   - A free trial is available, but a license is needed for full functionality.
-4. **How do I handle large PDF files efficiently?**
-   - Use stream management techniques and process only necessary sections of the document.
-5. **Can Aspose.PDF integrate with other systems?**
-   - Absolutely! It supports various formats and can fit into broader software ecosystems seamlessly.
+
+**What is Aspose.PDF?**  
+It's a robust library enabling developers to manage and manipulate PDF documents programmatically in Java.
+
+**Can I extract properties from images on all pages?**  
+Yes, iterate through each page’s resources to access images universally.
+
+**Is it free to use Aspose.PDF for Java?**  
+A free trial is available, but a license is needed for full functionality.
+
+**How do I handle large PDF files efficiently?**  
+Use stream management techniques and process only necessary sections of the document.
+
+**Can Aspose.PDF integrate with other systems?**  
+Absolutely! It supports various formats and can fit into broader software ecosystems seamlessly.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)

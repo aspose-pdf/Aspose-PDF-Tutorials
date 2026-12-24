@@ -126,16 +126,20 @@ Para mejorar sus habilidades con Aspose.PDF para Java, explore funciones adicion
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de Aspose.PDF para Java?**
-   - Se utiliza para crear, manipular y convertir archivos PDF en aplicaciones Java.
-2. **¿Puedo personalizar el CSS aplicado dentro del PDF?**
-   - Sí, puedes definir estilos CSS personalizados para controlar la apariencia de tu contenido HTML en el PDF generado.
-3. **¿Cómo manejo documentos grandes con Aspose.PDF?**
-   - Utilice técnicas de gestión de memoria eficientes y procese sólo las secciones necesarias para gestionar documentos grandes de manera eficaz.
-4. **¿Es posible agregar firmas digitales a un PDF usando Aspose.PDF para Java?**
-   - Sí, Aspose.PDF admite la adición de firmas digitales para garantizar la integridad y autenticidad del documento.
-5. **¿Dónde puedo encontrar recursos adicionales sobre el uso de Aspose.PDF para Java?**
-   - Echa un vistazo a la [Documentación de Aspose](https://reference.aspose.com/pdf/java/) y explorar los tutoriales y guías disponibles.
+**¿Cuál es el uso principal de Aspose.PDF para Java?**  
+Se utiliza para crear, manipular y convertir archivos PDF en aplicaciones Java.
+
+**¿Puedo personalizar el CSS aplicado dentro del PDF?**  
+Sí, puedes definir estilos CSS personalizados para controlar la apariencia de tu contenido HTML en el PDF generado.
+
+**¿Cómo manejo documentos grandes con Aspose.PDF?**  
+Utilice técnicas de gestión de memoria eficientes y procese sólo las secciones necesarias para gestionar documentos grandes de manera eficaz.
+
+**¿Es posible agregar firmas digitales a un PDF usando Aspose.PDF para Java?**  
+Sí, Aspose.PDF admite la adición de firmas digitales para garantizar la integridad y autenticidad del documento.
+
+**¿Dónde puedo encontrar recursos adicionales sobre el uso de Aspose.PDF para Java?**  
+Echa un vistazo a la [Documentación de Aspose](https://reference.aspose.com/pdf/java/) y explorar los tutoriales y guías disponibles.
 
 ## Recursos
 

@@ -151,16 +151,20 @@ In questa guida, abbiamo illustrato come modificare le preferenze del visualizza
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per Java?**
-   - Una libreria che consente agli sviluppatori di creare, modificare e manipolare documenti PDF nelle applicazioni Java.
-2. **Come posso iniziare a modificare le preferenze del visualizzatore?**
-   - Segui i passaggi di configurazione per includere Aspose.PDF nel tuo progetto, quindi usa `PdfContentEditor` come mostrato sopra.
-3. **Posso modificare più preferenze di visualizzazione contemporaneamente?**
-   - Sì, puoi chiamare più persone `changeViewerPreference` metodi in sequenza su un singolo documento PDF.
-4. **Quali sono alcuni problemi comuni quando si modificano i PDF con Aspose.PDF?**
-   - Tra le sfide più comuni rientrano percorsi di file errati e la gestione delle eccezioni durante le operazioni sui file.
-5. **Sono supportati i file PDF di grandi dimensioni?**
-   - Sì, Aspose.PDF è progettato per gestire in modo efficiente file di grandi dimensioni, ma assicurati che le risorse di sistema siano adeguate.
+**Che cos'è Aspose.PDF per Java?**  
+Una libreria che consente agli sviluppatori di creare, modificare e manipolare documenti PDF nelle applicazioni Java.
+
+**Come posso iniziare a modificare le preferenze del visualizzatore?**  
+Segui i passaggi di configurazione per includere Aspose.PDF nel tuo progetto, quindi usa `PdfContentEditor` come mostrato sopra.
+
+**Posso modificare più preferenze di visualizzazione contemporaneamente?**  
+Sì, puoi chiamare più persone `changeViewerPreference` metodi in sequenza su un singolo documento PDF.
+
+**Quali sono alcuni problemi comuni quando si modificano i PDF con Aspose.PDF?**  
+Tra le sfide più comuni rientrano percorsi di file errati e la gestione delle eccezioni durante le operazioni sui file.
+
+**Sono supportati i file PDF di grandi dimensioni?**  
+Sì, Aspose.PDF è progettato per gestire in modo efficiente file di grandi dimensioni, ma assicurati che le risorse di sistema siano adeguate.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/java/)

@@ -134,20 +134,20 @@ Bereit, Ihre Fähigkeiten zu erweitern? Tauchen Sie ein in die [Aspose.PDF-Dokum
 
 ## FAQ-Bereich
 
-1. **Was ist PDF/A?**
-   - Portable Document Format for Archiving gewährleistet die langfristige Aufbewahrung elektronischer Dokumente.
+**Was ist PDF/A?**  
+Portable Document Format for Archiving gewährleistet die langfristige Aufbewahrung elektronischer Dokumente.
 
-2. **Kann ich mit Aspose.PDF Nicht-PDF/A-Dateien validieren?**
-   - Aspose.PDF konzentriert sich auf die Validierung anhand von PDF/A-Standards; andere Dateiformate erfordern andere Tools oder Bibliotheken.
+**Kann ich mit Aspose.PDF Nicht-PDF/A-Dateien validieren?**  
+Aspose.PDF konzentriert sich auf die Validierung anhand von PDF/A-Standards; andere Dateiformate erfordern andere Tools oder Bibliotheken.
 
-3. **Wie gehe ich mit Validierungsfehlern um?**
-   - Untersuchen Sie den generierten XML-Bericht auf bestimmte Probleme und passen Sie Ihr Dokument entsprechend an, um diese zu beheben.
+**Wie gehe ich mit Validierungsfehlern um?**  
+Untersuchen Sie den generierten XML-Bericht auf bestimmte Probleme und passen Sie Ihr Dokument entsprechend an, um diese zu beheben.
 
-4. **Gibt es eine Möglichkeit, die PDF/A-Validierung im Batchmodus zu automatisieren?**
-   - Ja, erstellen Sie Skripte, die mehrere Dokumente durchlaufen und so den Validierungsprozess effizient automatisieren.
+**Gibt es eine Möglichkeit, die PDF/A-Validierung im Batchmodus zu automatisieren?**  
+Ja, erstellen Sie Skripte, die mehrere Dokumente durchlaufen und so den Validierungsprozess effizient automatisieren.
 
-5. **Was sind die Unterschiede zwischen PDF/A-1a und PDF/A-1b?**
-   - PDF/A-1a erfordert die Einbettung aller verwendeten Schriftarten, während PDF/A-1b diese Anforderung nicht hat, aber Farbmanagementfunktionen unterstützt.
+**Was sind die Unterschiede zwischen PDF/A-1a und PDF/A-1b?**  
+PDF/A-1a erfordert die Einbettung aller verwendeten Schriftarten, während PDF/A-1b diese Anforderung nicht hat, aber Farbmanagementfunktionen unterstützt.
 
 ## Ressourcen
 

@@ -140,20 +140,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mã hóa và 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa mật khẩu người dùng và mật khẩu chủ sở hữu là gì?**
-   - Mật khẩu người dùng hạn chế quyền truy cập vào tài liệu, trong khi mật khẩu chủ sở hữu kiểm soát các quyền như chỉnh sửa hoặc in.
+**Sự khác biệt giữa mật khẩu người dùng và mật khẩu chủ sở hữu là gì?**  
+Mật khẩu người dùng hạn chế quyền truy cập vào tài liệu, trong khi mật khẩu chủ sở hữu kiểm soát các quyền như chỉnh sửa hoặc in.
 
-2. **Tôi có thể mã hóa tệp PDF bằng các thuật toán khác ngoài RC4x128 không?**
-   - Có, Aspose.PDF hỗ trợ một số thuật toán mã hóa, bao gồm AESx256.
+**Tôi có thể mã hóa tệp PDF bằng các thuật toán khác ngoài RC4x128 không?**  
+Có, Aspose.PDF hỗ trợ một số thuật toán mã hóa, bao gồm AESx256.
 
-3. **Làm thế nào để quản lý việc cấp phép cho Aspose.PDF trong một tổ chức lớn?**
-   - Mua giấy phép số lượng lớn và phân phối cho nhóm phát triển của bạn khi cần.
+**Làm thế nào để quản lý việc cấp phép cho Aspose.PDF trong một tổ chức lớn?**  
+Mua giấy phép số lượng lớn và phân phối cho nhóm phát triển của bạn khi cần.
 
-4. **Có thể mã hóa chỉ những trang cụ thể của tệp PDF không?**
-   - Aspose.PDF hiện hỗ trợ mã hóa toàn bộ tài liệu; tuy nhiên, bạn có thể chia tài liệu thành các tệp riêng biệt trước khi áp dụng mã hóa nếu cần.
+**Có thể mã hóa chỉ những trang cụ thể của tệp PDF không?**  
+Aspose.PDF hiện hỗ trợ mã hóa toàn bộ tài liệu; tuy nhiên, bạn có thể chia tài liệu thành các tệp riêng biệt trước khi áp dụng mã hóa nếu cần.
 
-5. **Tôi phải làm gì nếu tài liệu không giải mã được bằng mật khẩu chủ sở hữu đúng?**
-   - Đảm bảo không có lỗi đánh máy nào trong mật khẩu của bạn và kiểm tra xem có bất kỳ vấn đề hỏng hóc tiềm ẩn nào trong tệp PDF không.
+**Tôi phải làm gì nếu tài liệu không giải mã được bằng mật khẩu chủ sở hữu đúng?**  
+Đảm bảo không có lỗi đánh máy nào trong mật khẩu của bạn và kiểm tra xem có bất kỳ vấn đề hỏng hóc tiềm ẩn nào trong tệp PDF không.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -162,20 +162,21 @@ You've now learned how to create a tagged PDF using **Aspose.PDF for Java**. Thi
 Ready to dive deeper? Check out our resources below!
 
 ## FAQ Section
-1. **What is a tagged PDF?**
-   A tagged PDF uses a logical structure of tags for better accessibility and navigation.
-   
-2. **How do I ensure my document is accessible?**
-   Use tags effectively, set language attributes, and include alternative text for images.
 
-3. **Can Aspose.PDF handle large documents efficiently?**
-   Yes, with proper memory management and resource optimization techniques.
+**What is a tagged PDF?**  
+A tagged PDF uses a logical structure of tags for better accessibility and navigation.
 
-4. **What versions of Java are compatible with Aspose.PDF?**
-   JDK 8 or higher is recommended.
+**How do I ensure my document is accessible?**  
+Use tags effectively, set language attributes, and include alternative text for images.
 
-5. **Where can I find more examples and documentation?**
-   Visit the [Aspose PDF Documentation](https://reference.aspose.com/pdf/java/).
+**Can Aspose.PDF handle large documents efficiently?**  
+Yes, with proper memory management and resource optimization techniques.
+
+**What versions of Java are compatible with Aspose.PDF?**  
+JDK 8 or higher is recommended.
+
+**Where can I find more examples and documentation?**  
+Visit the [Aspose PDF Documentation](https://reference.aspose.com/pdf/java/).
 
 ## Resources
 - **Documentation**: [Aspose PDF for Java Docs](https://reference.aspose.com/pdf/java/)

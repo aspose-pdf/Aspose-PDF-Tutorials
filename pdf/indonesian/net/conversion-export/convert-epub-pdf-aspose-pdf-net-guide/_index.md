@@ -142,16 +142,21 @@ Siap untuk mencobanya? Terapkan langkah-langkah ini dalam proyek Anda hari ini!
 ## Bagian FAQ
 
 ### Pertanyaan Umum:
-1. **Apa kegunaan utama mengonversi EPUB ke PDF?**
-   - Untuk membuat buku elektronik lebih mudah diakses di berbagai platform tempat PDF didukung secara luas.
-2. **Bisakah saya mengonversi beberapa file sekaligus menggunakan Aspose.PDF?**
-   - Ya, Anda dapat melakukan pengulangan melalui beberapa file EPUB dan menerapkan logika konversi yang sama untuk pemrosesan batch.
-3. **Apa yang harus saya lakukan jika terjadi kesalahan selama konversi?**
-   - Periksa kode penanganan pengecualian Anda untuk memahami masalah spesifik dan menyelesaikannya sebagaimana mestinya.
-4. **Apakah ada batasan dengan versi uji coba gratis Aspose.PDF?**
-   - Uji coba gratis mungkin menyertakan beberapa batasan penggunaan, jadi pertimbangkan lisensi sementara atau penuh untuk fitur yang diperluas.
-5. **Bagaimana saya dapat mengoptimalkan kinerja konversi dalam aplikasi .NET?**
-   - Gunakan praktik pengkodean yang efisien dan kelola sumber daya dengan baik untuk memastikan pemrosesan yang lancar.
+
+**Apa kegunaan utama mengonversi EPUB ke PDF?**  
+Untuk membuat buku elektronik lebih mudah diakses di berbagai platform tempat PDF didukung secara luas.
+
+**Bisakah saya mengonversi beberapa file sekaligus menggunakan Aspose.PDF?**  
+Ya, Anda dapat melakukan pengulangan melalui beberapa file EPUB dan menerapkan logika konversi yang sama untuk pemrosesan batch.
+
+**Apa yang harus saya lakukan jika terjadi kesalahan selama konversi?**  
+Periksa kode penanganan pengecualian Anda untuk memahami masalah spesifik dan menyelesaikannya sebagaimana mestinya.
+
+**Apakah ada batasan dengan versi uji coba gratis Aspose.PDF?**  
+Uji coba gratis mungkin menyertakan beberapa batasan penggunaan, jadi pertimbangkan lisensi sementara atau penuh untuk fitur yang diperluas.
+
+**Bagaimana saya dapat mengoptimalkan kinerja konversi dalam aplikasi .NET?**  
+Gunakan praktik pengkodean yang efisien dan kelola sumber daya dengan baik untuk memastikan pemrosesan yang lancar.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi lebih lanjut di [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).

@@ -123,16 +123,21 @@ Hãy cân nhắc khám phá các tính năng bổ sung như chuyển đổi và 
 Chúng tôi khuyến khích bạn áp dụng những khái niệm này vào dự án của mình và khám phá thêm tài liệu để khai thác thêm tiềm năng.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp PDF được mã hóa bằng Aspose.PDF?**
-   - Sử dụng `Document` Các tính năng giải mã của lớp trước khi trích xuất văn bản.
-2. **Tôi có thể trích xuất hình ảnh cùng với văn bản từ tệp PDF không?**
-   - Vâng, sử dụng `ImagePlacementAbsorber` để trích xuất hình ảnh cùng với văn bản.
-3. **Tôi phải làm sao nếu gặp phải sự cố định dạng trong quá trình trích xuất văn bản?**
-   - Điều chỉnh cài đặt trình trích xuất hoặc xử lý trước tệp PDF để chuẩn hóa định dạng.
-4. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều loại .NET framework, nhưng hãy luôn kiểm tra thông tin chi tiết về khả năng tương thích mới nhất.
-5. **Làm thế nào để khắc phục những lỗi thường gặp khi trích xuất văn bản?**
-   - Xem xét kỹ các thông báo lỗi và tham khảo diễn đàn hỗ trợ của Aspose để tìm giải pháp.
+
+**Làm thế nào để xử lý các tệp PDF được mã hóa bằng Aspose.PDF?**  
+Sử dụng `Document` Các tính năng giải mã của lớp trước khi trích xuất văn bản.
+
+**Tôi có thể trích xuất hình ảnh cùng với văn bản từ tệp PDF không?**  
+Vâng, sử dụng `ImagePlacementAbsorber` để trích xuất hình ảnh cùng với văn bản.
+
+**Tôi phải làm sao nếu gặp phải sự cố định dạng trong quá trình trích xuất văn bản?**  
+Điều chỉnh cài đặt trình trích xuất hoặc xử lý trước tệp PDF để chuẩn hóa định dạng.
+
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều loại .NET framework, nhưng hãy luôn kiểm tra thông tin chi tiết về khả năng tương thích mới nhất.
+
+**Làm thế nào để khắc phục những lỗi thường gặp khi trích xuất văn bản?**  
+Xem xét kỹ các thông báo lỗi và tham khảo diễn đàn hỗ trợ của Aspose để tìm giải pháp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

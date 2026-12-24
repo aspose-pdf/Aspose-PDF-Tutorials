@@ -115,16 +115,21 @@ Dzięki temu przewodnikowi dowiedziałeś się, jak usprawnić pliki PDF, usuwaj
 Gotowy na kolejny krok? Eksperymentuj dalej z innymi funkcjami Aspose.PDF lub odkryj możliwości integracji, aby zwiększyć swoje rozwiązania do zarządzania dokumentami!
 
 ## Sekcja FAQ
-1. **Czy mogę usunąć konkretne obiekty zamiast wszystkich nieużywanych?**
-   - Chwila `RemoveUnusedObjects` usuwa wszystkie nieużywane elementy. Aby uzyskać większą kontrolę, możesz dostosować usuwanie obiektów, ręcznie edytując struktury PDF.
-2. **W jaki sposób Aspose.PDF obsługuje zaszyfrowane dokumenty podczas optymalizacji?**
-   - Zaszyfrowane dokumenty można optymalizować, jeśli dostępny jest klucz deszyfrujący.
-3. **Czy ten proces nadaje się do przetwarzania wsadowego wielu plików PDF?**
-   - Tak, można zaimplementować pętlę w celu przetworzenia wielu plików po kolei.
-4. **Co powinienem zrobić, jeśli po optymalizacji integralność mojego dokumentu zostanie naruszona?**
-   - Upewnij się, że cała ważna treść została zachowana, przeglądając dane wyjściowe i dostosowując ustawienia w razie potrzeby.
-5. **Czy Aspose.PDF można zintegrować z istniejącymi aplikacjami .NET?**
-   - Oczywiście, został zaprojektowany z myślą o bezproblemowej integracji z projektami .NET w celu zwiększenia funkcjonalności.
+
+**Czy mogę usunąć konkretne obiekty zamiast wszystkich nieużywanych?**  
+Chwila `RemoveUnusedObjects` usuwa wszystkie nieużywane elementy. Aby uzyskać większą kontrolę, możesz dostosować usuwanie obiektów, ręcznie edytując struktury PDF.
+
+**W jaki sposób Aspose.PDF obsługuje zaszyfrowane dokumenty podczas optymalizacji?**  
+Zaszyfrowane dokumenty można optymalizować, jeśli dostępny jest klucz deszyfrujący.
+
+**Czy ten proces nadaje się do przetwarzania wsadowego wielu plików PDF?**  
+Tak, można zaimplementować pętlę w celu przetworzenia wielu plików po kolei.
+
+**Co powinienem zrobić, jeśli po optymalizacji integralność mojego dokumentu zostanie naruszona?**  
+Upewnij się, że cała ważna treść została zachowana, przeglądając dane wyjściowe i dostosowując ustawienia w razie potrzeby.
+
+**Czy Aspose.PDF można zintegrować z istniejącymi aplikacjami .NET?**  
+Oczywiście, został zaprojektowany z myślą o bezproblemowej integracji z projektami .NET w celu zwiększenia funkcjonalności.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose PDF Odniesienie](https://reference.aspose.com/pdf/net/)

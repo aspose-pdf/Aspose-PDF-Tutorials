@@ -130,20 +130,21 @@ Genom att följa den här handledningen har du lärt dig hur du utnyttjar krafte
 Försök att implementera lösningen i ditt nästa projekt för att se själv hur kraftfull Aspose.PDF kan vara!
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av att hämta bilagor från en PDF?**
-   - Den används för dokumenthantering, datarevision och innehållsverifiering.
 
-2. **Kan jag hämta flera bilagor samtidigt med Aspose.PDF?**
-   - Ja, du kan iterera igenom `document.EmbeddedFiles` för att komma åt alla inbäddade filer.
+**Vad är den primära användningen av att hämta bilagor från en PDF?**  
+Den används för dokumenthantering, datarevision och innehållsverifiering.
 
-3. **Behöver jag en särskild licens för att använda Aspose.PDF för kommersiella ändamål?**
-   - En kommersiell licens krävs för produktionsanvändning; testlicenser finns tillgängliga för testning.
+**Kan jag hämta flera bilagor samtidigt med Aspose.PDF?**  
+Ja, du kan iterera igenom `document.EmbeddedFiles` för att komma åt alla inbäddade filer.
 
-4. **Vad ska jag göra om egenskaperna för bilagan returnerar null?**
-   - Se till att PDF-filen verkligen innehåller bilagor och kontrollera din indexeringslogik.
+**Behöver jag en särskild licens för att använda Aspose.PDF för kommersiella ändamål?**  
+En kommersiell licens krävs för produktionsanvändning; testlicenser finns tillgängliga för testning.
 
-5. **Hur kan jag hantera stora PDF-filer effektivt med Aspose.PDF?**
-   - Optimera prestanda genom effektiv datahantering, cachningsstrategier och noggrann resurshantering.
+**Vad ska jag göra om egenskaperna för bilagan returnerar null?**  
+Se till att PDF-filen verkligen innehåller bilagor och kontrollera din indexeringslogik.
+
+**Hur kan jag hantera stora PDF-filer effektivt med Aspose.PDF?**  
+Optimera prestanda genom effektiv datahantering, cachningsstrategier och noggrann resurshantering.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

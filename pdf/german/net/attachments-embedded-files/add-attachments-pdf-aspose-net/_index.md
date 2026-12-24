@@ -129,20 +129,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.PDF für .NET Anhänge 
 Zu den nächsten Schritten gehören das Experimentieren mit anderen Dokumentmanipulationen und das Erkunden der erweiterten Funktionen von Aspose.PDF.
 
 ## FAQ-Bereich
-1. **Wie füge ich einer einzelnen PDF-Datei mehrere Anhänge hinzu?**
-   - Verwenden Sie die `AddDocumentAttachment` Methode iterativ für jede Datei, die Sie anhängen möchten.
 
-2. **Kann ich Dateien direkt von URLs anhängen?**
-   - Laden Sie den Inhalt zunächst lokal in einen Stream oder eine Datei herunter, bevor Sie ihn anhängen.
+**Wie füge ich einer einzelnen PDF-Datei mehrere Anhänge hinzu?**  
+Verwenden Sie die `AddDocumentAttachment` Methode iterativ für jede Datei, die Sie anhängen möchten.
 
-3. **Welche Dateitypen können mit Aspose.PDF an ein PDF angehängt werden?**
-   - Es kann jeder beliebige Dateityp angehängt werden, sofern dieser von Ihrem Betriebssystem und Ihrer .NET-Umgebung unterstützt wird.
+**Kann ich Dateien direkt von URLs anhängen?**  
+Laden Sie den Inhalt zunächst lokal in einen Stream oder eine Datei herunter, bevor Sie ihn anhängen.
 
-4. **Gibt es eine Größenbeschränkung für Anhänge in Aspose.PDF?**
-   - Obwohl es keine konkrete Begrenzung gibt, sollten Sie sich bei der Auswahl der Anhangsgrößen an praktischen Einschränkungen wie Festplattenspeicher und Arbeitsspeicher orientieren.
+**Welche Dateitypen können mit Aspose.PDF an ein PDF angehängt werden?**  
+Es kann jeder beliebige Dateityp angehängt werden, sofern dieser von Ihrem Betriebssystem und Ihrer .NET-Umgebung unterstützt wird.
 
-5. **Wie entferne ich mit Aspose.PDF einen Anhang aus einer PDF-Datei?**
-   - Verwenden Sie die `PdfContentEditor` Klasse, um das Dokument zu öffnen und aufzurufen `RemoveAttachments()` um alle Anhänge zu löschen oder einen bestimmten mit Namen anzugeben.
+**Gibt es eine Größenbeschränkung für Anhänge in Aspose.PDF?**  
+Obwohl es keine konkrete Begrenzung gibt, sollten Sie sich bei der Auswahl der Anhangsgrößen an praktischen Einschränkungen wie Festplattenspeicher und Arbeitsspeicher orientieren.
+
+**Wie entferne ich mit Aspose.PDF einen Anhang aus einer PDF-Datei?**  
+Verwenden Sie die `PdfContentEditor` Klasse, um das Dokument zu öffnen und aufzurufen `RemoveAttachments()` um alle Anhänge zu löschen oder einen bestimmten mit Namen anzugeben.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

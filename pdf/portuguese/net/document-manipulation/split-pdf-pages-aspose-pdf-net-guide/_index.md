@@ -95,16 +95,21 @@ Para otimizar o desempenho ao trabalhar com PDFs:
 Este guia fornece as ferramentas para dividir páginas de PDF com eficiência usando o Aspose.PDF para .NET. Essa funcionalidade aprimora o gerenciamento de documentos e oferece flexibilidade na entrega de conteúdo. Considere explorar recursos mais avançados do Aspose.PDF ou integrá-lo a outros sistemas, como bancos de dados ou aplicativos web, como seu próximo passo.
 
 ## Seção de perguntas frequentes
-1. **Qual é o requisito mínimo para usar o Aspose.PDF para .NET?**
-   - São necessários um ambiente .NET compatível e a biblioteca Aspose.PDF instalada no seu projeto.
-2. **Como obtenho uma licença para uso em produção?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para comprar uma licença.
-3. **O Aspose.PDF pode dividir PDFs a partir de qualquer ponto de partida?**
-   - Sim, o `SplitToEnd` O método permite que você especifique qualquer página inicial.
-4. **O que devo fazer se meu arquivo de saída estiver vazio após a divisão?**
-   - Verifique se os caminhos de entrada estão corretos e se há espaço em disco suficiente disponível.
-5. **Existem limitações no tamanho do PDF com o Aspose.PDF para .NET?**
-   - Documentos maiores podem exigir mais memória e poder de processamento, embora não haja limites de tamanho explícitos.
+
+**Qual é o requisito mínimo para usar o Aspose.PDF para .NET?**  
+São necessários um ambiente .NET compatível e a biblioteca Aspose.PDF instalada no seu projeto.
+
+**Como obtenho uma licença para uso em produção?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para comprar uma licença.
+
+**O Aspose.PDF pode dividir PDFs a partir de qualquer ponto de partida?**  
+Sim, o `SplitToEnd` O método permite que você especifique qualquer página inicial.
+
+**O que devo fazer se meu arquivo de saída estiver vazio após a divisão?**  
+Verifique se os caminhos de entrada estão corretos e se há espaço em disco suficiente disponível.
+
+**Existem limitações no tamanho do PDF com o Aspose.PDF para .NET?**  
+Documentos maiores podem exigir mais memória e poder de processamento, embora não haja limites de tamanho explícitos.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

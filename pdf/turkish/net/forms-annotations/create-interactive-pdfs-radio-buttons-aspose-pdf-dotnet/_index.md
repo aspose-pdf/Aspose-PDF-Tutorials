@@ -153,16 +153,21 @@ Entegrasyon olanakları arasında bu PDF'lerin veri toplama ve analizi için ver
 .NET'te Aspose.PDF kullanarak radyo düğmeleriyle PDF belgeleri oluşturmak ve yapılandırmak basit bir işlemdir. Bu öğreticiyi takip ederek, kullanıcı etkileşimini artırabilen ve veri toplama süreçlerini kolaylaştırabilen etkileşimli PDF'ler oluşturmak için gereken becerileri edindiniz. Daha gelişmiş belge düzenleme yetenekleri için Aspose.PDF'nin ek özelliklerini keşfetmeye devam edin.
 
 ## SSS Bölümü
-1. **.NET için Aspose.PDF'e alternatifler nelerdir?**
-   - Alternatifler arasında iTextSharp, PDFsharp ve Docotic.Pdf bulunur. Her birinin kendine özgü özellikleri ve lisanslama modelleri vardır.
-2. **Daha fazla radyo düğmesi seçeneği nasıl eklerim?**
-   - Basitçe ek yaratın `RadioButtonOptionField` örnekler ve bunları ekleyin `RadioButtonField`.
-3. **Radyo düğmelerinin görünümünü daha fazla özelleştirebilir miyim?**
-   - Evet, özelliklerini keşfedin `RadioButtonOptionField` Gelişmiş stil için.
-4. **Aspose.PDF büyük ölçekli belge işleme için uygun mudur?**
-   - Kesinlikle, kapsamlı PDF işlemlerini etkin bir şekilde halletmek için tasarlanmıştır.
-5. **Belgeleri kaydederken oluşan sorunları nasıl giderebilirim?**
-   - Dosya yollarını kontrol edin ve gerekli izinlere sahip olduğunuzdan emin olun.
+
+**.NET için Aspose.PDF'e alternatifler nelerdir?**  
+Alternatifler arasında iTextSharp, PDFsharp ve Docotic.Pdf bulunur. Her birinin kendine özgü özellikleri ve lisanslama modelleri vardır.
+
+**Daha fazla radyo düğmesi seçeneği nasıl eklerim?**  
+Basitçe ek yaratın `RadioButtonOptionField` örnekler ve bunları ekleyin `RadioButtonField`.
+
+**Radyo düğmelerinin görünümünü daha fazla özelleştirebilir miyim?**  
+Evet, özelliklerini keşfedin `RadioButtonOptionField` Gelişmiş stil için.
+
+**Aspose.PDF büyük ölçekli belge işleme için uygun mudur?**  
+Kesinlikle, kapsamlı PDF işlemlerini etkin bir şekilde halletmek için tasarlanmıştır.
+
+**Belgeleri kaydederken oluşan sorunları nasıl giderebilirim?**  
+Dosya yollarını kontrol edin ve gerekli izinlere sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

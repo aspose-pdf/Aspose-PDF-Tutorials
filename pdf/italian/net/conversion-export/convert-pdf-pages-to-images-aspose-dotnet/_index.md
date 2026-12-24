@@ -145,20 +145,20 @@ Per approfondire ulteriormente, ti consigliamo di approfondire le ampie funziona
 
 ## Sezione FAQ (H2)
 
-1. **Posso convertire più pagine contemporaneamente?**
-   - Sì, fai un giro attraverso il `pdfDocument.Pages` raccolta per elaborare più pagine.
-   
-2. **Come posso modificare il formato di output?**
-   - Utilizzare diverse classi di dispositivi come `JpegDevice`, `TiffDevice`, ecc., per altri formati.
+**Posso convertire più pagine contemporaneamente?**  
+Sì, fai un giro attraverso il `pdfDocument.Pages` raccolta per elaborare più pagine.
 
-3. **Cosa succede se il font predefinito non è disponibile sul mio sistema?**
-   - Assicurati che il font specificato sia installato o incorporato nella tua applicazione.
+**Come posso modificare il formato di output?**  
+Utilizzare diverse classi di dispositivi come `JpegDevice`, `TiffDevice`, ecc., per altri formati.
 
-4. **Come posso migliorare la velocità di conversione?**
-   - Aumentare giudiziosamente le impostazioni di risoluzione ed elaborare i documenti in batch quando possibile.
+**Cosa succede se il font predefinito non è disponibile sul mio sistema?**  
+Assicurati che il font specificato sia installato o incorporato nella tua applicazione.
 
-5. **Aspose.PDF .NET è gratuito?**
-   - È disponibile una versione di prova gratuita, ma per usufruire di tutte le funzionalità senza limitazioni è necessaria una licenza.
+**Come posso migliorare la velocità di conversione?**  
+Aumentare giudiziosamente le impostazioni di risoluzione ed elaborare i documenti in batch quando possibile.
+
+**Aspose.PDF .NET è gratuito?**  
+È disponibile una versione di prova gratuita, ma per usufruire di tutte le funzionalità senza limitazioni è necessaria una licenza.
 
 ## Risorse
 

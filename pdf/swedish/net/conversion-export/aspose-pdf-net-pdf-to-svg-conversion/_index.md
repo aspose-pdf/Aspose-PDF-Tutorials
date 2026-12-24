@@ -128,16 +128,20 @@ Utforska sedan fler funktioner i Aspose.PDF eller försök att konvertera olika 
 
 ## FAQ-sektion
 
-1. **Vad är SVG?**
-   - Skalbar vektorgrafik (SVG) är XML-baserade vektorbilder som stöder interaktivitet och animering.
-2. **Kan jag konvertera PDF-filer med flera sidor till en enda SVG-fil?**
-   - Aspose.PDF sparar varje sida som en individuell SVG, men du kan sammanfoga dem med hjälp av ytterligare verktyg eller skript.
-3. **Är det möjligt att anpassa SVG-kvaliteten för utdata?**
-   - Ja, justera inställningarna inom `SvgSaveOptions` för upplösning och andra parametrar som påverkar kvaliteten.
-4. **Hur hanterar jag krypterade PDF-filer?**
-   - Använd Aspose.PDFs dekrypteringsfunktioner före konvertering genom att ange ett lösenord om det behövs.
-5. **Kan detta användas i kommersiella tillämpningar?**
-   - Absolut. Se till att du har rätt licens från Aspose när du driftsätter i produktionsmiljöer.
+**Vad är SVG?**  
+Skalbar vektorgrafik (SVG) är XML-baserade vektorbilder som stöder interaktivitet och animering.
+
+**Kan jag konvertera PDF-filer med flera sidor till en enda SVG-fil?**  
+Aspose.PDF sparar varje sida som en individuell SVG, men du kan sammanfoga dem med hjälp av ytterligare verktyg eller skript.
+
+**Är det möjligt att anpassa SVG-kvaliteten för utdata?**  
+Ja, justera inställningarna inom `SvgSaveOptions` för upplösning och andra parametrar som påverkar kvaliteten.
+
+**Hur hanterar jag krypterade PDF-filer?**  
+Använd Aspose.PDFs dekrypteringsfunktioner före konvertering genom att ange ett lösenord om det behövs.
+
+**Kan detta användas i kommersiella tillämpningar?**  
+Absolut. Se till att du har rätt licens från Aspose när du driftsätter i produktionsmiljöer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

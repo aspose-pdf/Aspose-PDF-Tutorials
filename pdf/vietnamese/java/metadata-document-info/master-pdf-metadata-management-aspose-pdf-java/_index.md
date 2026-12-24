@@ -164,20 +164,20 @@ Sẵn sàng dùng thử chưa? Triển khai giải pháp vào các dự án củ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi trong quá trình chỉnh sửa siêu dữ liệu PDF như thế nào?**
-   - Luôn gói các hoạt động của bạn trong các khối try-catch để quản lý các ngoại lệ một cách hợp lý.
+**Tôi phải xử lý lỗi trong quá trình chỉnh sửa siêu dữ liệu PDF như thế nào?**  
+Luôn gói các hoạt động của bạn trong các khối try-catch để quản lý các ngoại lệ một cách hợp lý.
 
-2. **Tôi có thể sửa đổi siêu dữ liệu cho nhiều tệp PDF cùng lúc không?**
-   - Có, lặp lại một tập hợp các tệp và áp dụng cùng một logic siêu dữ liệu cho từng tệp.
+**Tôi có thể sửa đổi siêu dữ liệu cho nhiều tệp PDF cùng lúc không?**  
+Có, lặp lại một tập hợp các tệp và áp dụng cùng một logic siêu dữ liệu cho từng tệp.
 
-3. **Có thể thêm siêu dữ liệu dựa trên hình ảnh (ví dụ: EXIF) không?**
-   - Aspose.PDF tập trung vào siêu dữ liệu dạng văn bản; hãy cân nhắc sử dụng Aspose.Imaging cho dữ liệu EXIF.
+**Có thể thêm siêu dữ liệu dựa trên hình ảnh (ví dụ: EXIF) không?**  
+Aspose.PDF tập trung vào siêu dữ liệu dạng văn bản; hãy cân nhắc sử dụng Aspose.Imaging cho dữ liệu EXIF.
 
-4. **Không gian tên nào có sẵn theo mặc định?**
-   - Các không gian tên phổ biến bao gồm Dublin Core, XMP Basic và các không gian tên khác được định nghĩa trong các tiêu chuẩn PDF.
+**Không gian tên nào có sẵn theo mặc định?**  
+Các không gian tên phổ biến bao gồm Dublin Core, XMP Basic và các không gian tên khác được định nghĩa trong các tiêu chuẩn PDF.
 
-5. **Làm thế nào tôi có thể đảm bảo những thay đổi siêu dữ liệu của mình tuân thủ các tiêu chuẩn của ngành?**
-   - Tham khảo tài liệu chính thức về các không gian tên và thuộc tính được hỗ trợ.
+**Làm thế nào tôi có thể đảm bảo những thay đổi siêu dữ liệu của mình tuân thủ các tiêu chuẩn của ngành?**  
+Tham khảo tài liệu chính thức về các không gian tên và thuộc tính được hỗ trợ.
 
 ## Tài nguyên
 

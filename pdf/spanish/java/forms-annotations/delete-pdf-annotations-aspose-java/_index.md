@@ -105,16 +105,21 @@ Siguiendo esta guía, ha aprendido a eliminar eficazmente todas las anotaciones 
 **Próximos pasos**:Experimente con diferentes páginas y explore las funcionalidades adicionales que ofrece Aspose.PDF.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo eliminar anotaciones de todas las páginas?**
-   - Sí, itere sobre cada página usando un bucle para aplicar el `delete()` método en todo el documento.
-2. **¿Qué tipos de anotaciones se pueden eliminar?**
-   - Todos los tipos de anotaciones admitidos por PDF (por ejemplo, texto, enlaces) se pueden eliminar.
-3. **¿Cómo puedo manejar documentos grandes de manera eficiente?**
-   - Divida el procesamiento en tareas más pequeñas y administre el uso de la memoria con cuidado.
-4. **¿Es Aspose.PDF adecuado para el procesamiento por lotes?**
-   - ¡Por supuesto! Su robusta API permite procesar múltiples archivos en secuencia o en paralelo.
-5. **¿Se pueden eliminar las anotaciones de forma condicional?**
-   - Sí, puedes filtrar las anotaciones según criterios específicos antes de eliminarlas.
+
+**¿Puedo eliminar anotaciones de todas las páginas?**  
+Sí, itere sobre cada página usando un bucle para aplicar el `delete()` método en todo el documento.
+
+**¿Qué tipos de anotaciones se pueden eliminar?**  
+Todos los tipos de anotaciones admitidos por PDF (por ejemplo, texto, enlaces) se pueden eliminar.
+
+**¿Cómo puedo manejar documentos grandes de manera eficiente?**  
+Divida el procesamiento en tareas más pequeñas y administre el uso de la memoria con cuidado.
+
+**¿Es Aspose.PDF adecuado para el procesamiento por lotes?**  
+¡Por supuesto! Su robusta API permite procesar múltiples archivos en secuencia o en paralelo.
+
+**¿Se pueden eliminar las anotaciones de forma condicional?**  
+Sí, puedes filtrar las anotaciones según criterios específicos antes de eliminarlas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/java/)

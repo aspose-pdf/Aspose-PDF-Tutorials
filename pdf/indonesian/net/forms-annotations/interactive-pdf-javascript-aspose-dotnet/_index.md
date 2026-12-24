@@ -143,16 +143,20 @@ Untuk terus mengeksplorasi kemampuan Aspose.PDF, pertimbangkan untuk bereksperim
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan JavaScript di semua penampil PDF?**
-   - Sebagian besar penampil PDF modern mendukung JavaScript dasar, tetapi fungsinya mungkin bervariasi.
-2. **Apakah ada batasan kompleksitas JavaScript yang dapat digunakan?**
-   - Skrip yang lebih sederhana cenderung dapat berfungsi di berbagai platform; skrip yang rumit mungkin menghadapi masalah kompatibilitas.
-3. **Bagaimana cara men-debug JavaScript dalam PDF?**
-   - Gunakan alat pengembang yang tersedia di penampil PDF Anda, atau uji skrip di lingkungan yang terisolasi terlebih dahulu.
-4. **Tindakan apa lagi yang dapat dipicu oleh JavaScript dalam PDF?**
-   - Selain peringatan, Anda dapat membuka URL, menavigasi ke berbagai bagian dokumen, dan banyak lagi.
-5. **Dapatkah saya menggunakan Aspose.PDF untuk .NET dengan solusi penyimpanan cloud?**
-   - Ya, mengintegrasikan Aspose.PDF dengan API penyimpanan cloud dimungkinkan untuk meningkatkan pengelolaan dokumen.
+**Bisakah saya menggunakan JavaScript di semua penampil PDF?**  
+Sebagian besar penampil PDF modern mendukung JavaScript dasar, tetapi fungsinya mungkin bervariasi.
+
+**Apakah ada batasan kompleksitas JavaScript yang dapat digunakan?**  
+Skrip yang lebih sederhana cenderung dapat berfungsi di berbagai platform; skrip yang rumit mungkin menghadapi masalah kompatibilitas.
+
+**Bagaimana cara men-debug JavaScript dalam PDF?**  
+Gunakan alat pengembang yang tersedia di penampil PDF Anda, atau uji skrip di lingkungan yang terisolasi terlebih dahulu.
+
+**Tindakan apa lagi yang dapat dipicu oleh JavaScript dalam PDF?**  
+Selain peringatan, Anda dapat membuka URL, menavigasi ke berbagai bagian dokumen, dan banyak lagi.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk .NET dengan solusi penyimpanan cloud?**  
+Ya, mengintegrasikan Aspose.PDF dengan API penyimpanan cloud dimungkinkan untuk meningkatkan pengelolaan dokumen.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

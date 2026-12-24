@@ -208,13 +208,17 @@ Explore funciones más avanzadas de Aspose.PDF profundizando en su completo [doc
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores crear, modificar y renderizar documentos PDF mediante programación en aplicaciones .NET.
-2. **¿Cómo manejo documentos de gran tamaño con Aspose.PDF para .NET?**
-   - Utilice técnicas de gestión de memoria eficientes como `using` declaraciones y actualizaciones por lotes para optimizar el rendimiento.
-3. **¿Puede Aspose.PDF para .NET generar PDF interactivos?**
-   - Sí, admite funciones como campos de formulario, hipervínculos y elementos multimedia para crear documentos interactivos.
-4. **¿Aspose.PDF es compatible con todas las versiones de .NET Framework?**
-   - Es compatible con .NET Framework 2.0 y posteriores, así como con proyectos .NET Core y .NET Standard.
-5. **¿Cuáles son algunos casos de uso comunes de Aspose.PDF en entornos empresariales?**
-   - Automatizar la generación de documentos, integrar el procesamiento de PDF en aplicaciones comerciales y mejorar las capacidades de generación de informes.
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca que permite a los desarrolladores crear, modificar y renderizar documentos PDF mediante programación en aplicaciones .NET.
+
+**¿Cómo manejo documentos de gran tamaño con Aspose.PDF para .NET?**  
+Utilice técnicas de gestión de memoria eficientes como `using` declaraciones y actualizaciones por lotes para optimizar el rendimiento.
+
+**¿Puede Aspose.PDF para .NET generar PDF interactivos?**  
+Sí, admite funciones como campos de formulario, hipervínculos y elementos multimedia para crear documentos interactivos.
+
+**¿Aspose.PDF es compatible con todas las versiones de .NET Framework?**  
+Es compatible con .NET Framework 2.0 y posteriores, así como con proyectos .NET Core y .NET Standard.
+
+**¿Cuáles son algunos casos de uso comunes de Aspose.PDF en entornos empresariales?**  
+Automatizar la generación de documentos, integrar el procesamiento de PDF en aplicaciones comerciales y mejorar las capacidades de generación de informes.

@@ -151,20 +151,20 @@ Möchten Sie Ihre digitalen Dokumente optimieren? Probieren Sie diese Lösungen 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Es handelt sich um eine Bibliothek, die die Erstellung, Bearbeitung und Konvertierung von PDFs in .NET-Anwendungen ermöglicht.
+**Was ist Aspose.PDF für .NET?**  
+Es handelt sich um eine Bibliothek, die die Erstellung, Bearbeitung und Konvertierung von PDFs in .NET-Anwendungen ermöglicht.
 
-2. **Wie installiere ich Aspose.PDF?**
-   - Verwenden Sie die bereitgestellten Installationsbefehle über .NET CLI oder Package Manager.
+**Wie installiere ich Aspose.PDF?**  
+Verwenden Sie die bereitgestellten Installationsbefehle über .NET CLI oder Package Manager.
 
-3. **Kann ich dies nur mit C# verwenden?**
-   - Ja, es ist für C# konzipiert, kann aber mit jeder .NET-kompatiblen Sprache verwendet werden.
+**Kann ich dies nur mit C# verwenden?**  
+Ja, es ist für C# konzipiert, kann aber mit jeder .NET-kompatiblen Sprache verwendet werden.
 
-4. **Welche Probleme treten häufig beim Importieren von Lesezeichen auf?**
-   - Stellen Sie sicher, dass die XML-Struktur den erwarteten Formaten entspricht. Auch falsche Pfade können zu Fehlern führen.
+**Welche Probleme treten häufig beim Importieren von Lesezeichen auf?**  
+Stellen Sie sicher, dass die XML-Struktur den erwarteten Formaten entspricht. Auch falsche Pfade können zu Fehlern führen.
 
-5. **Gibt es einen Leistungsunterschied zwischen großen und kleinen PDF-Dateien?**
-   - Ja, bei größeren Dateien kann eine umfassendere Speicherverwaltung erforderlich sein.
+**Gibt es einen Leistungsunterschied zwischen großen und kleinen PDF-Dateien?**  
+Ja, bei größeren Dateien kann eine umfassendere Speicherverwaltung erforderlich sein.
 
 ## Ressourcen
 

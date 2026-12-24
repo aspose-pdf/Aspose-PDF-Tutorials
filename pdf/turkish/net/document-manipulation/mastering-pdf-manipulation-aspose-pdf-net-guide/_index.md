@@ -179,16 +179,21 @@ Artık Aspose.PDF for .NET'in temellerine hakim oldunuz. Ortamınızı kurmaktan
 **Harekete Geçme Çağrısı:** Aspose.PDF belgelerine göz atın [Burada](https://reference.aspose.com/pdf/net/) ve bu teknikleri projelerinize bugün uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Hafızayı verimli kullanan yöntemler kullanın: `TextAbsorber` metin çıkarma için.
-2. **Aspose.PDF çoklu iş parçacıklı işlemleri destekleyebilir mi?**
-   - Evet, ancak paylaşımlı kaynakları yönetirken iş parçacığı güvenliğini sağlayın.
-3. **Aspose.PDF için lisanslama seçenekleri nelerdir?**
-   - İhtiyaçlarınıza göre ücretsiz denemeleri, geçici lisansları keşfedin veya tam lisans satın alın.
-4. **PDF'leri diğer formatlara nasıl dönüştürebilirim?**
-   - Kullanmak `SaveFormat` Dönüştürme sırasında Word veya Excel gibi çıktı türlerini belirtmek için.
-5. **Aspose.PDF sorunları için topluluk desteği var mı?**
-   - Evet, ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) yardım için.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Hafızayı verimli kullanan yöntemler kullanın: `TextAbsorber` metin çıkarma için.
+
+**Aspose.PDF çoklu iş parçacıklı işlemleri destekleyebilir mi?**  
+Evet, ancak paylaşımlı kaynakları yönetirken iş parçacığı güvenliğini sağlayın.
+
+**Aspose.PDF için lisanslama seçenekleri nelerdir?**  
+İhtiyaçlarınıza göre ücretsiz denemeleri, geçici lisansları keşfedin veya tam lisans satın alın.
+
+**PDF'leri diğer formatlara nasıl dönüştürebilirim?**  
+Kullanmak `SaveFormat` Dönüştürme sırasında Word veya Excel gibi çıktı türlerini belirtmek için.
+
+**Aspose.PDF sorunları için topluluk desteği var mı?**  
+Evet, ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) yardım için.
 
 ## Kaynaklar
 - **Belgeler:** Kapsamlı kılavuzlar ve API referansları şu adreste mevcuttur: [Aspose Belgeleri](https://reference.aspose.com/pdf/net/).

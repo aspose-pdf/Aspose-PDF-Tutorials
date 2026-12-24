@@ -156,16 +156,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.PDF for Jav
 Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào dự án của mình và xem chúng có thể cải thiện khả năng xử lý tài liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho Java là gì?**
-   - Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo chương trình bằng Java.
-2. **Làm thế nào để thêm văn bản vào biểu đồ trong Aspose.PDF?**
-   - Sử dụng `TextFragment` lớp để thêm chú thích dạng văn bản hoặc nhãn vào biểu đồ của bạn.
-3. **Tôi có thể tùy chỉnh màu sắc ngoài các tùy chọn cơ bản như màu đỏ không?**
-   - Có, bạn có thể xác định các giá trị màu tùy chỉnh bằng cách sử dụng các tham số RGB với `Color.fromRgb()` phương pháp.
-4. **Những sai lầm thường gặp khi thêm hình dạng là gì?**
-   - Đảm bảo kích thước không vượt quá giới hạn trang và xác minh tất cả các thành phần được tham chiếu chính xác trong cấu trúc tài liệu.
-5. **Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**
-   - Thực hiện theo hướng dẫn trên trang web của họ để nhận bản dùng thử miễn phí, giấy phép tạm thời hoặc tùy chọn mua.
+
+**Aspose.PDF dành cho Java là gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo chương trình bằng Java.
+
+**Làm thế nào để thêm văn bản vào biểu đồ trong Aspose.PDF?**  
+Sử dụng `TextFragment` lớp để thêm chú thích dạng văn bản hoặc nhãn vào biểu đồ của bạn.
+
+**Tôi có thể tùy chỉnh màu sắc ngoài các tùy chọn cơ bản như màu đỏ không?**  
+Có, bạn có thể xác định các giá trị màu tùy chỉnh bằng cách sử dụng các tham số RGB với `Color.fromRgb()` phương pháp.
+
+**Những sai lầm thường gặp khi thêm hình dạng là gì?**  
+Đảm bảo kích thước không vượt quá giới hạn trang và xác minh tất cả các thành phần được tham chiếu chính xác trong cấu trúc tài liệu.
+
+**Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**  
+Thực hiện theo hướng dẫn trên trang web của họ để nhận bản dùng thử miễn phí, giấy phép tạm thời hoặc tùy chọn mua.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

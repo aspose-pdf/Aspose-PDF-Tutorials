@@ -128,16 +128,21 @@ Aspose.PDF kullanırken sorunsuz bir performans sağlamak için:
 Bu kılavuzda, .NET için Aspose.PDF kullanarak sayfa damgalarının nasıl ekleneceğini inceledik. Bu adımları izleyerek, PDF belgelerinizi belirli sayfalara göre uyarlanmış özel damgalar veya filigranlarla geliştirebilirsiniz. Başlıklar ve altbilgiler ekleme veya belge güvenlik ayarlarını değiştirme gibi Aspose.PDF'nin diğer özelliklerini keşfederek daha fazla deneme yapmayı düşünün.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'in birincil kullanımı nedir?**
-   - .NET ortamında PDF dokümanları oluşturmak, düzenlemek ve dönüştürmek için kullanılır.
-2. **Damgamın sayfada doğru şekilde göründüğünden nasıl emin olabilirim?**
-   - Ayarla `SetOrigin` Pulunuzu tam olarak konumlandırmak için koordinatları kullanın.
-3. **Bir belgenin tüm sayfalarına damga uygulayabilir miyim?**
-   - Evet, ayarlayarak `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Uygulamam PDF'leri işlerken yavaş çalışıyorsa ne yapmalıyım?**
-   - Kaynak yönetimini kontrol edin ve büyük toplu işlemler için eşzamansız işlemeyi göz önünde bulundurun.
-5. **Aspose.PDF sorunlarıyla ilgili nasıl yardım alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) yardım için.
+
+**Aspose.PDF for .NET'in birincil kullanımı nedir?**  
+.NET ortamında PDF dokümanları oluşturmak, düzenlemek ve dönüştürmek için kullanılır.
+
+**Damgamın sayfada doğru şekilde göründüğünden nasıl emin olabilirim?**  
+Ayarla `SetOrigin` Pulunuzu tam olarak konumlandırmak için koordinatları kullanın.
+
+**Bir belgenin tüm sayfalarına damga uygulayabilir miyim?**  
+Evet, ayarlayarak `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Uygulamam PDF'leri işlerken yavaş çalışıyorsa ne yapmalıyım?**  
+Kaynak yönetimini kontrol edin ve büyük toplu işlemler için eşzamansız işlemeyi göz önünde bulundurun.
+
+**Aspose.PDF sorunlarıyla ilgili nasıl yardım alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) yardım için.
 
 ## Kaynaklar
 - **Belgeleme**: Özelliklere daha derinlemesine dalın [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/)

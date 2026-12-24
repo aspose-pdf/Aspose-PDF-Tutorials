@@ -141,20 +141,20 @@ Experimentera med mer avancerade funktioner som att skapa nya bokmärken eller s
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet enligt beskrivningen ovan.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet enligt beskrivningen ovan.
 
-2. **Kan jag uppdatera bokmärken utan licens?**
-   - Ja, med en tillfällig licens får du fullständig åtkomst till funktionerna för testning.
+**Kan jag uppdatera bokmärken utan licens?**  
+Ja, med en tillfällig licens får du fullständig åtkomst till funktionerna för testning.
 
-3. **Vilka är några vanliga fel när man uppdaterar bokmärken?**
-   - Säkerställ korrekt indexering och kontrollera filbehörigheterna under sparningsåtgärder.
+**Vilka är några vanliga fel när man uppdaterar bokmärken?**  
+Säkerställ korrekt indexering och kontrollera filbehörigheterna under sparningsåtgärder.
 
-4. **Är Aspose.PDF .NET kompatibelt med alla versioner av .NET Core?**
-   - Den är generellt kompatibel med .NET 4.6.1 eller senare, inklusive .NET Core/5+.
+**Är Aspose.PDF .NET kompatibelt med alla versioner av .NET Core?**  
+Den är generellt kompatibel med .NET 4.6.1 eller senare, inklusive .NET Core/5+.
 
-5. **Hur kan jag hantera stora PDF-filer effektivt?**
-   - Använd minneshanteringsmetoder och batchbehandlingstekniker.
+**Hur kan jag hantera stora PDF-filer effektivt?**  
+Använd minneshanteringsmetoder och batchbehandlingstekniker.
 
 ## Resurser
 

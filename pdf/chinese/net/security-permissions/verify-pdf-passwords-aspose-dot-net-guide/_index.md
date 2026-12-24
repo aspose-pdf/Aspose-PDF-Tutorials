@@ -135,20 +135,20 @@ for (int passwordcount = 0; passwordcount < passwords.Length; passwordcount++)
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.PDF for .NET？**
-   - 您可以使用 NuGet 安装它 `dotnet add package Aspose.PDF` 或者通过包管理器 `Install-Package Aspose。PDF`.
+**如何安装 Aspose.PDF for .NET？**  
+您可以使用 NuGet 安装它 `dotnet add package Aspose.PDF` 或者通过包管理器 `Install-Package Aspose。PDF`.
 
-2. **如果我的 PDF 没有密码保护怎么办？**
-   - 该代码只会表明不存在密码保护，您可以继续操作而无需验证密码。
+**如果我的 PDF 没有密码保护怎么办？**  
+该代码只会表明不存在密码保护，您可以继续操作而无需验证密码。
 
-3. **我可以使用它来批量处理多个文件吗？**
-   - 是的，修改脚本以遍历文件目录并应用相同的验证逻辑。
+**我可以使用它来批量处理多个文件吗？**  
+是的，修改脚本以遍历文件目录并应用相同的验证逻辑。
 
-4. **如果输入了错误的密码会发生什么情况？**
-   - 一个 `InvalidPasswordException` 将被捕获，以便您可以在应用程序中优雅地处理它。
+**如果输入了错误的密码会发生什么情况？**  
+一个 `InvalidPasswordException` 将被捕获，以便您可以在应用程序中优雅地处理它。
 
-5. **在哪里可以找到有关 Aspose.PDF for .NET 的更多资源？**
-   - 访问 [Aspose.PDF文档](https://reference.aspose.com/pdf/net/) 并探索其他功能。
+**在哪里可以找到有关 Aspose.PDF for .NET 的更多资源？**  
+访问 [Aspose.PDF文档](https://reference.aspose.com/pdf/net/) 并探索其他功能。
 
 ## 资源
 - **文档**： [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

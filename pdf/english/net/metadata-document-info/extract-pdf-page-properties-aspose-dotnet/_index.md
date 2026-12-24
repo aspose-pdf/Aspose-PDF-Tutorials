@@ -144,16 +144,21 @@ In this tutorial, we've covered how to retrieve various properties from PDF page
 Ready to start experimenting? Try implementing this solution in your projects today!
 
 ## FAQ Section
-1. **What is the difference between ArtBox and MediaBox?**
-   - *ArtBox* defines the area intended for displaying content, while *MediaBox* represents the full physical size of the page including non-printable areas.
-2. **Can I extract properties from all pages in a PDF document?**
-   - Yes, iterate over `pdfDocument.Pages` to access and retrieve properties from each page individually.
-3. **How do I handle encrypted PDFs with Aspose.PDF for .NET?**
-   - Use the `Decrypt()` method if you have permission to access the content or use credentials provided by the document's owner.
-4. **What are common issues when retrieving PDF properties?**
-   - Incorrect file paths, unsupported PDF formats, and missing dependencies can lead to errors. Ensure all prerequisites are met before running your code.
-5. **Is there a limit to the number of pages I can process with Aspose.PDF for .NET?**
-   - There is no inherent page limit, but performance may vary based on system resources and document complexity.
+
+**What is the difference between ArtBox and MediaBox?**  
+*ArtBox* defines the area intended for displaying content, while *MediaBox* represents the full physical size of the page including non-printable areas.
+
+**Can I extract properties from all pages in a PDF document?**  
+Yes, iterate over `pdfDocument.Pages` to access and retrieve properties from each page individually.
+
+**How do I handle encrypted PDFs with Aspose.PDF for .NET?**  
+Use the `Decrypt()` method if you have permission to access the content or use credentials provided by the document's owner.
+
+**What are common issues when retrieving PDF properties?**  
+Incorrect file paths, unsupported PDF formats, and missing dependencies can lead to errors. Ensure all prerequisites are met before running your code.
+
+**Is there a limit to the number of pages I can process with Aspose.PDF for .NET?**  
+There is no inherent page limit, but performance may vary based on system resources and document complexity.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

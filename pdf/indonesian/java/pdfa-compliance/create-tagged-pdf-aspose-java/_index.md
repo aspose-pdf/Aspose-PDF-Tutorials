@@ -157,20 +157,21 @@ Anda sekarang telah mempelajari cara membuat PDF yang diberi tag menggunakan **A
 Siap untuk menyelami lebih dalam? Lihat sumber daya kami di bawah ini!
 
 ## Bagian FAQ
-1. **Apa itu PDF yang diberi tag?**
-   PDF yang diberi tag menggunakan struktur tag yang logis untuk aksesibilitas dan navigasi yang lebih baik.
-   
-2. **Bagaimana cara memastikan dokumen saya dapat diakses?**
-   Gunakan tag secara efektif, atur atribut bahasa, dan sertakan teks alternatif untuk gambar.
 
-3. **Bisakah Aspose.PDF menangani dokumen besar secara efisien?**
-   Ya, dengan manajemen memori dan teknik pengoptimalan sumber daya yang tepat.
+**Apa itu PDF yang diberi tag?**  
+PDF yang diberi tag menggunakan struktur tag yang logis untuk aksesibilitas dan navigasi yang lebih baik.
 
-4. **Versi Java apa yang kompatibel dengan Aspose.PDF?**
-   JDK 8 atau lebih tinggi direkomendasikan.
+**Bagaimana cara memastikan dokumen saya dapat diakses?**  
+Gunakan tag secara efektif, atur atribut bahasa, dan sertakan teks alternatif untuk gambar.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?**
-   Kunjungi [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java/).
+**Bisakah Aspose.PDF menangani dokumen besar secara efisien?**  
+Ya, dengan manajemen memori dan teknik pengoptimalan sumber daya yang tepat.
+
+**Versi Java apa yang kompatibel dengan Aspose.PDF?**  
+JDK 8 atau lebih tinggi direkomendasikan.
+
+**Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?**  
+Kunjungi [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java/).
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose PDF untuk Dokumen Java](https://reference.aspose.com/pdf/java/)

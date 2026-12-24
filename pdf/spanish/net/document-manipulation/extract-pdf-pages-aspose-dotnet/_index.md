@@ -152,20 +152,20 @@ En este tutorial, aprendiste a extraer páginas específicas de un PDF con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo extraer páginas no secuenciales usando Aspose.PDF?**
-   - Sí, puede especificar varios rangos de páginas mediante una sola llamada modificando el `Extract` parámetros del método en consecuencia.
-   
-2. **¿Cómo manejo archivos PDF grandes con Aspose.PDF?**
-   - Supervise el uso de la memoria y considere dividir el procesamiento en tareas más pequeñas para optimizar el rendimiento.
+**¿Puedo extraer páginas no secuenciales usando Aspose.PDF?**  
+Sí, puede especificar varios rangos de páginas mediante una sola llamada modificando el `Extract` parámetros del método en consecuencia.
 
-3. **¿Hay algún soporte gratuito disponible para los usuarios de Aspose.PDF?**
-   - Sí, puedes acceder a los foros de la comunidad y a la [página de soporte oficial](https://forum.aspose.com/c/pdf/10) para obtener ayuda.
+**¿Cómo manejo archivos PDF grandes con Aspose.PDF?**  
+Supervise el uso de la memoria y considere dividir el procesamiento en tareas más pequeñas para optimizar el rendimiento.
 
-4. **¿Cuáles son algunas alternativas a Aspose.PDF para .NET?**
-   - Considere bibliotecas como iTextSharp o PDFsharp si está buscando opciones gratuitas o de código abierto, aunque es posible que no ofrezcan todas las funciones de Aspose.PDF.
+**¿Hay algún soporte gratuito disponible para los usuarios de Aspose.PDF?**  
+Sí, puedes acceder a los foros de la comunidad y a la [página de soporte oficial](https://forum.aspose.com/c/pdf/10) para obtener ayuda.
 
-5. **¿Puedo extraer páginas de archivos PDF protegidos con contraseña?**
-   - Sí, Aspose.PDF admite la extracción de páginas de documentos cifrados; solo asegúrese de tener disponible la clave de descifrado o la contraseña correctas.
+**¿Cuáles son algunas alternativas a Aspose.PDF para .NET?**  
+Considere bibliotecas como iTextSharp o PDFsharp si está buscando opciones gratuitas o de código abierto, aunque es posible que no ofrezcan todas las funciones de Aspose.PDF.
+
+**¿Puedo extraer páginas de archivos PDF protegidos con contraseña?**  
+Sí, Aspose.PDF admite la extracción de páginas de documentos cifrados; solo asegúrese de tener disponible la clave de descifrado o la contraseña correctas.
 
 ## Recursos
 

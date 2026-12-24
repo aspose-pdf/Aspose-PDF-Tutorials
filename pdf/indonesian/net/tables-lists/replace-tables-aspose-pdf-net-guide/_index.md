@@ -189,14 +189,15 @@ Sepanjang panduan ini, Anda telah mempelajari cara memuat, memanipulasi, menggan
 Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur-fitur Aspose.PDF yang lebih canggih seperti ekstraksi teks atau penanganan anotasi. Cobalah menerapkan solusi ini dalam proyek Anda untuk merasakan potensinya secara penuh!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF?**
-   - Gunakan NuGet Package Manager di Visual Studio atau .NET CLI seperti yang ditunjukkan di atas.
 
-2. **Bisakah saya mengganti tabel di beberapa halaman sekaligus?**
-   - Ya, ulangi halaman menggunakan `pdfDocument.Pages` dan menerapkan logika serupa untuk setiap halaman.
+**Bagaimana cara menginstal Aspose.PDF?**  
+Gunakan NuGet Package Manager di Visual Studio atau .NET CLI seperti yang ditunjukkan di atas.
 
-3. **Apakah mungkin untuk menggabungkan dua PDF setelah memodifikasinya?**
-   - Tentu saja! Aspose.PDF menyediakan metode untuk menggabungkan dokumen dengan mudah.
+**Bisakah saya mengganti tabel di beberapa halaman sekaligus?**  
+Ya, ulangi halaman menggunakan `pdfDocument.Pages` dan menerapkan logika serupa untuk setiap halaman.
 
-4. **Apa yang harus saya lakukan jika dokumen saya terlalu besar untuk diproses secara efisien?**
-   - Pertimbangkan untuk membagi dokumen atau mengoptimalkan kode Anda dengan memproses hanya halaman yang diperlukan.
+**Apakah mungkin untuk menggabungkan dua PDF setelah memodifikasinya?**  
+Tentu saja! Aspose.PDF menyediakan metode untuk menggabungkan dokumen dengan mudah.
+
+**Apa yang harus saya lakukan jika dokumen saya terlalu besar untuk diproses secara efisien?**  
+Pertimbangkan untuk membagi dokumen atau mengoptimalkan kode Anda dengan memproses hanya halaman yang diperlukan.

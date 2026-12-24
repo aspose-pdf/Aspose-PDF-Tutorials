@@ -146,16 +146,20 @@ Opanowałeś już ładowanie, modyfikowanie i zapisywanie formularzy PDF za pomo
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - W miarę możliwości należy stosować metody oszczędzające pamięć, takie jak przesyłanie strumieniowe, i pamiętać o szybkim zamykaniu dokumentów.
-2. **Czy mogę modyfikować pola formularza inne niż tekstowe za pomocą Aspose.PDF?**
-   - Tak, obsługuje różne typy pól, w tym pola wyboru i przyciski radiowe.
-3. **Czy istnieje sposób na dodanie nowych pól formularza do istniejącego pliku PDF?**
-   - Oczywiście! Możesz tworzyć i dołączać nowe pola w razie potrzeby.
-4. **Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**
-   - Skontaktuj się z pomocą techniczną Aspose, aby uzyskać wsparcie lub uaktualnić licencję przed jej wygaśnięciem.
-5. **Jak rozwiązywać problemy z ładowaniem dokumentów?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy Aspose.PDF obsługuje format PDF.
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+W miarę możliwości należy stosować metody oszczędzające pamięć, takie jak przesyłanie strumieniowe, i pamiętać o szybkim zamykaniu dokumentów.
+
+**Czy mogę modyfikować pola formularza inne niż tekstowe za pomocą Aspose.PDF?**  
+Tak, obsługuje różne typy pól, w tym pola wyboru i przyciski radiowe.
+
+**Czy istnieje sposób na dodanie nowych pól formularza do istniejącego pliku PDF?**  
+Oczywiście! Możesz tworzyć i dołączać nowe pola w razie potrzeby.
+
+**Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**  
+Skontaktuj się z pomocą techniczną Aspose, aby uzyskać wsparcie lub uaktualnić licencję przed jej wygaśnięciem.
+
+**Jak rozwiązywać problemy z ładowaniem dokumentów?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy Aspose.PDF obsługuje format PDF.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)

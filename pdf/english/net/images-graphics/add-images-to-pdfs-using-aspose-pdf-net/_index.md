@@ -148,12 +148,14 @@ Ready to start implementing this solution? Dive into the [Aspose.PDF documentati
 
 ## FAQ Section
 
-1. **Can I add images to multiple pages simultaneously?**
-   - Yes, iterate over each page and call `AddImage` as needed.
-3. **How do I handle errors during the process?**
-   - Implement try-catch blocks to manage exceptions effectively.
-4. **Is there a limit on image size or document length?**
-   - Performance may vary based on system resources; always optimize images for best results.
+**Can I add images to multiple pages simultaneously?**  
+Yes, iterate over each page and call `AddImage` as needed.
+
+**How do I handle errors during the process?**  
+Implement try-catch blocks to manage exceptions effectively.
+
+**Is there a limit on image size or document length?**  
+Performance may vary based on system resources; always optimize images for best results.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

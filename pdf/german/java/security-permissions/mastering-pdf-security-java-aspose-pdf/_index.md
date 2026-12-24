@@ -183,20 +183,20 @@ Versuchen Sie, in Ihrem nächsten Projekt Dokumentberechtigungen mit Aspose.PDF 
 
 ### Häufig gestellte Fragen
 
-1. **Was ist DocumentPrivilege?**
-   - Es handelt sich um eine Klasse in Aspose.PDF, mit der Sie definieren können, welche Aktionen für ein PDF-Dokument zulässig sind.
+**Was ist DocumentPrivilege?**  
+Es handelt sich um eine Klasse in Aspose.PDF, mit der Sie definieren können, welche Aktionen für ein PDF-Dokument zulässig sind.
 
-2. **Kann ich bestimmten Benutzern Zugriff auf bestimmte Teile einer PDF-Datei gewähren?**
-   - Ja, indem Sie entsprechende Berechtigungen festlegen und Kennwortschutzfunktionen verwenden.
+**Kann ich bestimmten Benutzern Zugriff auf bestimmte Teile einer PDF-Datei gewähren?**  
+Ja, indem Sie entsprechende Berechtigungen festlegen und Kennwortschutzfunktionen verwenden.
 
-3. **Wie gehe ich mit Fehlern beim Anwenden von Berechtigungen um?**
-   - Überprüfen Sie auf Ausnahmen während der `bindPdf` oder `setPrivilege` Vorgänge und stellen Sie sicher, dass Ihre Dateipfade korrekt sind.
+**Wie gehe ich mit Fehlern beim Anwenden von Berechtigungen um?**  
+Überprüfen Sie auf Ausnahmen während der `bindPdf` oder `setPrivilege` Vorgänge und stellen Sie sicher, dass Ihre Dateipfade korrekt sind.
 
-4. **Ist es möglich, Berechtigungen zu ändern, nachdem ein Dokument freigegeben wurde?**
-   - Ja, aber Sie müssen zunächst die entsprechenden Berechtigungen festlegen oder diese mithilfe der Funktionen von Aspose.PDF ändern.
+**Ist es möglich, Berechtigungen zu ändern, nachdem ein Dokument freigegeben wurde?**  
+Ja, aber Sie müssen zunächst die entsprechenden Berechtigungen festlegen oder diese mithilfe der Funktionen von Aspose.PDF ändern.
 
-5. **Welchen Einfluss hat das Festlegen von Berechtigungen auf die PDF-Größe?**
-   - Die Berechtigungseinstellungen haben keinen nennenswerten Einfluss auf die Dateigröße; sie ändern in erster Linie die Metadaten.
+**Welchen Einfluss hat das Festlegen von Berechtigungen auf die PDF-Größe?**  
+Die Berechtigungseinstellungen haben keinen nennenswerten Einfluss auf die Dateigröße; sie ändern in erster Linie die Metadaten.
 
 ## Ressourcen
 

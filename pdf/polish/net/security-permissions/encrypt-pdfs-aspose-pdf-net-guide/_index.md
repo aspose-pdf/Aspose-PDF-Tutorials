@@ -158,16 +158,21 @@ W tym samouczku nauczyłeś się, jak szyfrować pliki PDF za pomocą Aspose.PDF
 Gotowy na kolejny krok? Spróbuj wdrożyć te funkcje w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak ustawić niestandardowy poziom uprawnień w zaszyfrowanym pliku PDF?**
-   - Używać `DocumentPrivilege` aby określić różne poziomy dostępu, takie jak drukowanie lub modyfikowanie treści.
-2. **Czy mogę zaszyfrować wiele plików PDF jednocześnie?**
-   - Tak, możesz przeglądać katalogi i stosować proces szyfrowania do każdego pliku.
-3. **Co się stanie, jeśli moja aplikacja ulegnie awarii w trakcie szyfrowania?**
-   - Wdrożenie obsługi błędów w celu sprawnego zarządzania wyjątkami i zagwarantowania integralności danych.
-4. **Czy Aspose.PDF obsługuje inne algorytmy szyfrowania?**
-   - Obecnie obsługuje szyfrowanie AES 256-bitowe dla plików PDF w aplikacjach .NET.
-5. **Jak mogę przetestować zaszyfrowany plik PDF bez użycia hasła?**
-   - Użyj tymczasowego hasła użytkownika lub właściciela, aby sprawdzić, czy uprawnienia i dostęp do treści działają prawidłowo.
+
+**Jak ustawić niestandardowy poziom uprawnień w zaszyfrowanym pliku PDF?**  
+Używać `DocumentPrivilege` aby określić różne poziomy dostępu, takie jak drukowanie lub modyfikowanie treści.
+
+**Czy mogę zaszyfrować wiele plików PDF jednocześnie?**  
+Tak, możesz przeglądać katalogi i stosować proces szyfrowania do każdego pliku.
+
+**Co się stanie, jeśli moja aplikacja ulegnie awarii w trakcie szyfrowania?**  
+Wdrożenie obsługi błędów w celu sprawnego zarządzania wyjątkami i zagwarantowania integralności danych.
+
+**Czy Aspose.PDF obsługuje inne algorytmy szyfrowania?**  
+Obecnie obsługuje szyfrowanie AES 256-bitowe dla plików PDF w aplikacjach .NET.
+
+**Jak mogę przetestować zaszyfrowany plik PDF bez użycia hasła?**  
+Użyj tymczasowego hasła użytkownika lub właściciela, aby sprawdzić, czy uprawnienia i dostęp do treści działają prawidłowo.
 
 ## Zasoby
 - **Dokumentacja**: Badać [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

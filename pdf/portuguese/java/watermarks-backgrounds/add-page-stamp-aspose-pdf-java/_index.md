@@ -153,16 +153,21 @@ Agora você domina a arte de adicionar carimbos de página aos seus documentos P
 - Explore outras funcionalidades, como anotações de texto ou preenchimento de formulários.
 
 ## Perguntas frequentes
-1. **E se meu carimbo estiver borrado?**
-   - Certifique-se de que o PDF de origem tenha alta resolução para maior clareza.
-2. **Posso usar esse recurso em um aplicativo web?**
-   - Sim, o Aspose.PDF suporta aplicativos Java do lado do servidor.
-3. **Como lidar com várias páginas?**
-   - Use laços para aplicar carimbos em várias páginas, conforme necessário.
-4. **Há suporte para caracteres não ingleses?**
-   - Aspose.PDF oferece suporte total a Unicode, garantindo compatibilidade com vários conjuntos de caracteres.
-5. **Quais são os custos de licenciamento?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para obter detalhes sobre preços.
+
+**E se meu carimbo estiver borrado?**  
+Certifique-se de que o PDF de origem tenha alta resolução para maior clareza.
+
+**Posso usar esse recurso em um aplicativo web?**  
+Sim, o Aspose.PDF suporta aplicativos Java do lado do servidor.
+
+**Como lidar com várias páginas?**  
+Use laços para aplicar carimbos em várias páginas, conforme necessário.
+
+**Há suporte para caracteres não ingleses?**  
+Aspose.PDF oferece suporte total a Unicode, garantindo compatibilidade com vários conjuntos de caracteres.
+
+**Quais são os custos de licenciamento?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para obter detalhes sobre preços.
 
 ## Recursos
 Para leitura adicional e ferramentas, consulte:

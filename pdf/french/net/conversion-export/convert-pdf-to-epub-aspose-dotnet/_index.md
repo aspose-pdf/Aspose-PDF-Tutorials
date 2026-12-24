@@ -124,16 +124,21 @@ Dans ce tutoriel, nous avons expliqué comment convertir un document PDF au form
 Prêt à essayer ? Mettez la solution en œuvre dès aujourd'hui !
 
 ## Section FAQ
-1. **Quelle est la fonction principale d'Aspose.PDF pour .NET ?**
-   - Il permet aux développeurs de créer, manipuler et convertir des documents PDF dans des applications .NET.
-2. **Puis-je utiliser Aspose.PDF sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire à des fins de test.
-3. **Quelles sont les erreurs courantes lors de la conversion de PDF en EPUB ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des fichiers de licence manquants si nécessaire.
-4. **Est-il possible de personnaliser le processus de conversion ?**
-   - Oui, en utilisant `EpubSaveOptions`, vous pouvez personnaliser la manière dont vos documents sont convertis.
-5. **Comment Aspose.PDF gère-t-il efficacement les fichiers PDF volumineux ?**
-   - En suivant les meilleures pratiques de gestion de la mémoire et en optimisant l'utilisation des ressources, Aspose.PDF garantit une gestion efficace des fichiers volumineux.
+
+**Quelle est la fonction principale d'Aspose.PDF pour .NET ?**  
+Il permet aux développeurs de créer, manipuler et convertir des documents PDF dans des applications .NET.
+
+**Puis-je utiliser Aspose.PDF sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit ou obtenir une licence temporaire à des fins de test.
+
+**Quelles sont les erreurs courantes lors de la conversion de PDF en EPUB ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des fichiers de licence manquants si nécessaire.
+
+**Est-il possible de personnaliser le processus de conversion ?**  
+Oui, en utilisant `EpubSaveOptions`, vous pouvez personnaliser la manière dont vos documents sont convertis.
+
+**Comment Aspose.PDF gère-t-il efficacement les fichiers PDF volumineux ?**  
+En suivant les meilleures pratiques de gestion de la mémoire et en optimisant l'utilisation des ressources, Aspose.PDF garantit une gestion efficace des fichiers volumineux.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

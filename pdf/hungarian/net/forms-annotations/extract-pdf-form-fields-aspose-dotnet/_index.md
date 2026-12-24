@@ -149,20 +149,20 @@ Következő lépésként érdemes lehet megfontolni a fejlettebb funkciók, pél
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF fájlt Linuxra?**
-   A platformfüggetlen .NET Core segítségével futtathatod az Aspose.PDF fájlt tartalmazó alkalmazásaidat.
+**Hogyan telepíthetem az Aspose.PDF fájlt Linuxra?**  
+A platformfüggetlen .NET Core segítségével futtathatod az Aspose.PDF fájlt tartalmazó alkalmazásaidat.
 
-2. **Lekérhetek értékeket egyszerre az összes űrlapmezőből?**
-   Igen, iterálja át a mezőket a következő használatával: `pdfForm.FieldNames` és minden területen hasonló technikákat alkalmazzon.
+**Lekérhetek értékeket egyszerre az összes űrlapmezőből?**  
+Igen, iterálja át a mezőket a következő használatával: `pdfForm.FieldNames` és minden területen hasonló technikákat alkalmazzon.
 
-3. **Mi van, ha a PDF űrlapom beágyazott vagy összetett struktúrákat tartalmaz?**
-   Az Aspose.PDF által biztosított fejlett lekérdezési módszerek segítségével eligazodhat az ilyen bonyolultságokban.
+**Mi van, ha a PDF űrlapom beágyazott vagy összetett struktúrákat tartalmaz?**  
+Az Aspose.PDF által biztosított fejlett lekérdezési módszerek segítségével eligazodhat az ilyen bonyolultságokban.
 
-4. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   Először dekódolnia kell a dokumentumot a következővel: `pdfForm.Decrypt("password")`.
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Először dekódolnia kell a dokumentumot a következővel: `pdfForm.Decrypt("password")`.
 
-5. **Van mód az űrlapmezőértékek frissítésére az Aspose.PDF segítségével?**
-   Mindenképpen használjon olyan módszereket, mint a `pdfForm.SetField("field_name", "new_value")` a meglévő mezők módosításához.
+**Van mód az űrlapmezőértékek frissítésére az Aspose.PDF segítségével?**  
+Mindenképpen használjon olyan módszereket, mint a `pdfForm.SetField("field_name", "new_value")` a meglévő mezők módosításához.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

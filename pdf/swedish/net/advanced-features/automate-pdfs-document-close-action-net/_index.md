@@ -113,16 +113,21 @@ Du har bemästrat hur man lägger till en dokumentstängningsåtgärd med Aspose
 Nästa steg inkluderar att utforska andra interaktiva funktioner som erbjuds av Aspose.PDF eller integrera denna funktionalitet i större system för att förbättra programmets funktioner.
 
 ## FAQ-sektion
-1. **Hur säkerställer jag att mina PDF-ändringar sparas?**
-   - Ring alltid `Save` metod efter att du har gjort ändringar för att tillämpa dem permanent.
-2. **Vad händer om JavaScript inte körs när dokumentet stängs?**
-   - Kontrollera att JavaScript är aktiverat i visningsprogrammet och kontrollera syntaxen för fel.
-3. **Kan den här funktionen användas med andra Aspose-bibliotek?**
-   - Ja, det integreras bra med Asposes svit av PDF-manipulationsverktyg.
-4. **Är det möjligt att lägga till andra åtgärder förutom att stänga ett dokument?**
-   - Absolut! Utforska `PdfAction` typer som att öppna länkar eller utlösa sidnavigering.
-5. **Vilka är de bästa metoderna för att hantera PDF-filer i .NET-applikationer?**
-   - Använd Aspose.PDFs cachnings- och minneshanteringsfunktioner och håll dina bibliotek uppdaterade.
+
+**Hur säkerställer jag att mina PDF-ändringar sparas?**  
+Ring alltid `Save` metod efter att du har gjort ändringar för att tillämpa dem permanent.
+
+**Vad händer om JavaScript inte körs när dokumentet stängs?**  
+Kontrollera att JavaScript är aktiverat i visningsprogrammet och kontrollera syntaxen för fel.
+
+**Kan den här funktionen användas med andra Aspose-bibliotek?**  
+Ja, det integreras bra med Asposes svit av PDF-manipulationsverktyg.
+
+**Är det möjligt att lägga till andra åtgärder förutom att stänga ett dokument?**  
+Absolut! Utforska `PdfAction` typer som att öppna länkar eller utlösa sidnavigering.
+
+**Vilka är de bästa metoderna för att hantera PDF-filer i .NET-applikationer?**  
+Använd Aspose.PDFs cachnings- och minneshanteringsfunktioner och håll dina bibliotek uppdaterade.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

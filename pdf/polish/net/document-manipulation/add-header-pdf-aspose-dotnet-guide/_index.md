@@ -149,20 +149,21 @@ Nauczyłeś się, jak tworzyć i dodawać nagłówek do dokumentu PDF za pomocą
 Gotowy, aby to wypróbować? Zacznij od wdrożenia dostarczonych fragmentów kodu i zobacz, jak pasują do Twoich projektów!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj Menedżera pakietów NuGet, .NET CLI lub konsoli Menedżera pakietów, jak pokazano w tym przewodniku.
 
-2. **Czy mogę używać Aspose.PDF bez natychmiastowego zakupu licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego lub licencji tymczasowej, aby ocenić jego funkcje.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj Menedżera pakietów NuGet, .NET CLI lub konsoli Menedżera pakietów, jak pokazano w tym przewodniku.
 
-3. **Co się stanie, jeśli elementy nagłówka będą się na siebie nakładać w pliku PDF?**
-   - Dostosuj wymiary i położenie za pomocą właściwości, takich jak `FixWidth` I `FixHeight`.
+**Czy mogę używać Aspose.PDF bez natychmiastowego zakupu licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego lub licencji tymczasowej, aby ocenić jego funkcje.
 
-4. **Jak mogę dodać dynamiczne dane do nagłówków?**
-   - Użyj zmiennych w swoim kodzie, aby wstawiać dynamiczną zawartość do fragmentów tekstu lub obrazów.
+**Co się stanie, jeśli elementy nagłówka będą się na siebie nakładać w pliku PDF?**  
+Dostosuj wymiary i położenie za pomocą właściwości, takich jak `FixWidth` I `FixHeight`.
 
-5. **Czy można usunąć nagłówek po jego dodaniu?**
-   - Tak, ustaw właściwość Header strony na null, jeśli później będziesz chciał ją usunąć.
+**Jak mogę dodać dynamiczne dane do nagłówków?**  
+Użyj zmiennych w swoim kodzie, aby wstawiać dynamiczną zawartość do fragmentów tekstu lub obrazów.
+
+**Czy można usunąć nagłówek po jego dodaniu?**  
+Tak, ustaw właściwość Header strony na null, jeśli później będziesz chciał ją usunąć.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

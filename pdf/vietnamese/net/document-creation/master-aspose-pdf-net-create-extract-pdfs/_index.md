@@ -140,20 +140,20 @@ Bạn đã sẵn sàng bắt đầu triển khai những tính năng mạnh mẽ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Cài đặt thông qua NuGet Package Manager hoặc .NET CLI như mô tả ở trên.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Cài đặt thông qua NuGet Package Manager hoặc .NET CLI như mô tả ở trên.
 
-2. **Tôi có thể thay đổi kích thước phông chữ của đoạn văn bản một cách linh hoạt không?**
-   - Có, sử dụng `TextFragment.TextState.FontSize` để thiết lập các kích thước khác nhau theo chương trình.
+**Tôi có thể thay đổi kích thước phông chữ của đoạn văn bản một cách linh hoạt không?**  
+Có, sử dụng `TextFragment.TextState.FontSize` để thiết lập các kích thước khác nhau theo chương trình.
 
-3. **Có thể trích xuất nội dung từ nhiều trang cùng một lúc không?**
-   - Lặp lại `doc.Pages` và áp dụng `GetNotifications()` cho từng trang riêng lẻ.
+**Có thể trích xuất nội dung từ nhiều trang cùng một lúc không?**  
+Lặp lại `doc.Pages` và áp dụng `GetNotifications()` cho từng trang riêng lẻ.
 
-4. **Tôi phải làm gì nếu tài liệu của tôi không lưu đúng cách?**
-   - Kiểm tra đường dẫn tệp, quyền và đảm bảo thư viện Aspose.PDF được cập nhật.
+**Tôi phải làm gì nếu tài liệu của tôi không lưu đúng cách?**  
+Kiểm tra đường dẫn tệp, quyền và đảm bảo thư viện Aspose.PDF được cập nhật.
 
-5. **Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**
-   - Có, nhưng bạn có thể cần cung cấp khóa giải mã hoặc mật khẩu tùy thuộc vào mức độ mã hóa.
+**Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**  
+Có, nhưng bạn có thể cần cung cấp khóa giải mã hoặc mật khẩu tùy thuộc vào mức độ mã hóa.
 
 ## Tài nguyên
 

@@ -161,20 +161,20 @@ Sonraki adımlar arasında Aspose.PDF'nin diğer özelliklerini keşfetmek veya 
 
 ## SSS Bölümü
 
-1. **Sekme durağı nedir?**
-   - Sekme durağı, metin hizalamasının nerede değiştiğini tanımlayarak belgeler içinde düzenli düzenler oluşturulmasına olanak tanır.
+**Sekme durağı nedir?**  
+Sekme durağı, metin hizalamasının nerede değiştiğini tanımlayarak belgeler içinde düzenli düzenler oluşturulmasına olanak tanır.
 
-2. **Bir sekme durağının lider türünü nasıl değiştiririm?**
-   - Değiştir `LeaderType` senin mülkün `TabStop` Düz, kesik çizgi veya noktalı liderler arasında seçim yapmayı gerektirir.
+**Bir sekme durağının lider türünü nasıl değiştiririm?**  
+Değiştir `LeaderType` senin mülkün `TabStop` Düz, kesik çizgi veya noktalı liderler arasında seçim yapmayı gerektirir.
 
-3. **Mevcut PDF'lerde özel sekme durakları kullanabilir miyim?**
-   - Evet, mevcut PDF'leri Aspose.PDF ile açıp gerektiğinde sekme durdurucuları uygulayarak düzenleyebilirsiniz.
+**Mevcut PDF'lerde özel sekme durakları kullanabilir miyim?**  
+Evet, mevcut PDF'leri Aspose.PDF ile açıp gerektiğinde sekme durdurucuları uygulayarak düzenleyebilirsiniz.
 
-4. **Aspose.PDF for .NET kullanmanın faydaları nelerdir?**
-   - Aspose.PDF, PDF belgelerini programlı bir şekilde oluşturmak, düzenlemek ve yönetmek için güçlü işlevler sunar.
+**Aspose.PDF for .NET kullanmanın faydaları nelerdir?**  
+Aspose.PDF, PDF belgelerini programlı bir şekilde oluşturmak, düzenlemek ve yönetmek için güçlü işlevler sunar.
 
-5. **Özel sekme duraklarıyla ilgili sorunları nasıl giderebilirim?**
-   - Doğru hizalama türleri ve lider ayarları için kodunuzu kontrol edin; koşullu sekmeler kullanıyorsanız segmentleri uygun şekilde eklediğinizden emin olun.
+**Özel sekme duraklarıyla ilgili sorunları nasıl giderebilirim?**  
+Doğru hizalama türleri ve lider ayarları için kodunuzu kontrol edin; koşullu sekmeler kullanıyorsanız segmentleri uygun şekilde eklediğinizden emin olun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Referansı](https://reference.aspose.com/pdf/net/)

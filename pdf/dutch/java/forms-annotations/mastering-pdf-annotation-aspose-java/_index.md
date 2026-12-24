@@ -151,20 +151,20 @@ U zou nu een goed begrip moeten hebben van hoe u PDF-annotaties kunt openen en d
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF?**
-   - Aspose.PDF voor Java is een bibliotheek waarmee ontwikkelaars PDF-bestanden kunnen maken, bewerken en converteren in Java-toepassingen.
+**Wat is Aspose.PDF?**  
+Aspose.PDF voor Java is een bibliotheek waarmee ontwikkelaars PDF-bestanden kunnen maken, bewerken en converteren in Java-toepassingen.
 
-2. **Hoe ga ik om met licenties in Aspose.PDF?**
-   - U kunt een tijdelijke vergunning aanvragen of er een kopen via de [aankoopportaal](https://purchase.aspose.com/buy).
+**Hoe ga ik om met licenties in Aspose.PDF?**  
+U kunt een tijdelijke vergunning aanvragen of er een kopen via de [aankoopportaal](https://purchase.aspose.com/buy).
 
-3. **Kan ik meerdere pagina's tegelijk verwerken?**
-   - Ja, u kunt door iedere pagina bladeren en toegang krijgen tot aantekeningen, net zoals we dat op de eerste pagina hebben gedaan.
+**Kan ik meerdere pagina's tegelijk verwerken?**  
+Ja, u kunt door iedere pagina bladeren en toegang krijgen tot aantekeningen, net zoals we dat op de eerste pagina hebben gedaan.
 
-4. **Is Aspose.PDF Java open-source?**
-   - Nee, het is een commerciële bibliotheek met gratis proefversies die u kunt gebruiken voor evaluatiedoeleinden.
+**Is Aspose.PDF Java open-source?**  
+Nee, het is een commerciële bibliotheek met gratis proefversies die u kunt gebruiken voor evaluatiedoeleinden.
 
-5. **Hoe kan ik bijdragen aan of problemen melden in Aspose.PDF?**
-   - Voor ondersteuning en feedback kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
+**Hoe kan ik bijdragen aan of problemen melden in Aspose.PDF?**  
+Voor ondersteuning en feedback kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 ## Bronnen
 

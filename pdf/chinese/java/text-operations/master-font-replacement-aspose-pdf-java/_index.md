@@ -153,11 +153,21 @@ PDF 中的字体替换在各种情况下都有用：
 尝试在您的项目中实施此解决方案，并探索 Aspose.PDF 提供的其他功能。如果您有任何疑问或需要支持，请随时通过 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
 
 ## 常见问题解答部分
-1. **我可以将 Aspose.PDF for Java 与旧版 JDK 一起使用吗？** 虽然较新的功能可能需要较新的 JDK，但 Aspose.PDF 支持多个版本。请务必检查兼容性。
-2. **如何处理开发过程中的许可问题？** 利用免费试用许可证暂时不受限制地测试所有功能。
-3. **如果字体替换不适用于所有文本片段怎么办？** 确保您的搜索条件 `TextFragmentAbsorber` 是正确的，并且字体存在于您的系统存储库中。
-4. **Aspose.PDF适合大规模文档处理吗？** 是的，通过适当的配置和内存管理，它可以有效地处理大量文档操作。
-5. **在哪里可以找到更多使用 Aspose.PDF for Java 的示例？** 访问 [官方文档](https://reference.aspose.com/pdf/java/) 并探索代码示例以获得更多见解。
+
+**我可以将 Aspose.PDF for Java 与旧版 JDK 一起使用吗？**  
+虽然较新的功能可能需要较新的 JDK，但 Aspose.PDF 支持多个版本。请务必检查兼容性。
+
+**如何处理开发过程中的许可问题？**  
+利用免费试用许可证暂时不受限制地测试所有功能。
+
+**如果字体替换不适用于所有文本片段怎么办？**  
+确保您的搜索条件 `TextFragmentAbsorber` 是正确的，并且字体存在于您的系统存储库中。
+
+**Aspose.PDF适合大规模文档处理吗？**  
+是的，通过适当的配置和内存管理，它可以有效地处理大量文档操作。
+
+**在哪里可以找到更多使用 Aspose.PDF for Java 的示例？**  
+访问 [官方文档](https://reference.aspose.com/pdf/java/) 并探索代码示例以获得更多见解。
 
 ## 资源
 - **文档：** [Aspose PDF文档](https://reference.aspose.com/pdf/java/)

@@ -146,16 +146,20 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.DocumentConversion.PDFToHTMLForma
 
 ## 常见问题解答部分
 
-1. **HTML 转换时添加 CSS 类名前缀的目的是什么？**
-   - 确保多个转换文档具有独特的样式，避免冲突。
-2. **我可以自定义两个段以外的 CSS 类的前缀吗？**
-   - 是的，您可以指定任何字符串作为前缀来满足您的需求。
-3. **如何处理 PDF 到 HTML 转换过程中的异常？**
-   - 使用 try-catch 块来捕获和记录异常以进行故障排除。
-4. **是否可以使用 Aspose.PDF 一次转换多个 PDF？**
-   - 当然！批处理可以通过遍历文档集合来实现。
-5. **运行 Aspose.PDF 的系统要求是什么？**
-   - 确保您已安装 .NET Framework 或 .NET Core，并且拥有足够的内存来处理大文件。
+**HTML 转换时添加 CSS 类名前缀的目的是什么？**  
+确保多个转换文档具有独特的样式，避免冲突。
+
+**我可以自定义两个段以外的 CSS 类的前缀吗？**  
+是的，您可以指定任何字符串作为前缀来满足您的需求。
+
+**如何处理 PDF 到 HTML 转换过程中的异常？**  
+使用 try-catch 块来捕获和记录异常以进行故障排除。
+
+**是否可以使用 Aspose.PDF 一次转换多个 PDF？**  
+当然！批处理可以通过遍历文档集合来实现。
+
+**运行 Aspose.PDF 的系统要求是什么？**  
+确保您已安装 .NET Framework 或 .NET Core，并且拥有足够的内存来处理大文件。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

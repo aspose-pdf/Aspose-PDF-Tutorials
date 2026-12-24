@@ -135,16 +135,21 @@ Tworzenie zakładek w pliku PDF znacznie poprawia nawigację w dokumencie i doś
 Kolejne kroki mogą obejmować zbadanie dodatkowych możliwości manipulowania plikami PDF lub automatyzację tworzenia zakładek dla dużych zestawów dokumentów.
 
 ## Sekcja FAQ
-1. **Jak rozpocząć pracę z Aspose.PDF?**
-   - Zacznij od zainstalowania biblioteki za pośrednictwem NuGet i zarejestrowania się w celu uzyskania bezpłatnej licencji próbnej.
-2. **Czy zakładki można tworzyć zbiorczo?**
-   - Tak, można iterować po wielu dokumentach lub dodawać zakładki programowo, używając pętli.
-3. **A co jeśli mój plik PDF jest zaszyfrowany?**
-   - Przed edycją plików zaszyfrowanych należy obsłużyć je za pomocą metod deszyfrowania programu Aspose.PDF.
-4. **Jak rozwiązać problemy z wydajnością w przypadku dużych plików PDF?**
-   - Zoptymalizuj, skutecznie zarządzając pamięcią i ograniczając liczbę zakładek w bardzo obszernych dokumentach.
-5. **Gdzie mogę znaleźć dalszą pomoc lub dokumentację?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Jak rozpocząć pracę z Aspose.PDF?**  
+Zacznij od zainstalowania biblioteki za pośrednictwem NuGet i zarejestrowania się w celu uzyskania bezpłatnej licencji próbnej.
+
+**Czy zakładki można tworzyć zbiorczo?**  
+Tak, można iterować po wielu dokumentach lub dodawać zakładki programowo, używając pętli.
+
+**A co jeśli mój plik PDF jest zaszyfrowany?**  
+Przed edycją plików zaszyfrowanych należy obsłużyć je za pomocą metod deszyfrowania programu Aspose.PDF.
+
+**Jak rozwiązać problemy z wydajnością w przypadku dużych plików PDF?**  
+Zoptymalizuj, skutecznie zarządzając pamięcią i ograniczając liczbę zakładek w bardzo obszernych dokumentach.
+
+**Gdzie mogę znaleźć dalszą pomoc lub dokumentację?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja PDF .NET Aspose](https://reference.aspose.com/pdf/net/)

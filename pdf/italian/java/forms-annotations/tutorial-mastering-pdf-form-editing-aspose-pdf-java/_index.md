@@ -146,16 +146,20 @@ Ora hai imparato a caricare, modificare e salvare moduli PDF con Aspose.PDF per 
 
 ## Sezione FAQ
 
-1. **Come posso gestire PDF di grandi dimensioni con Aspose.PDF?**
-   - Se possibile, utilizzare metodi che consentono di utilizzare molta memoria, come lo streaming, e assicurarsi di chiudere prontamente i documenti.
-2. **Posso modificare i campi di un modulo non testuale utilizzando Aspose.PDF?**
-   - Sì, supporta vari tipi di campo, tra cui caselle di controllo e pulsanti di scelta.
-3. **Esiste un modo per aggiungere nuovi campi modulo a un PDF esistente?**
-   - Assolutamente! Puoi creare e aggiungere nuovi campi a seconda delle tue esigenze.
-4. **Cosa succede se la mia licenza scade durante lo sviluppo?**
-   - Contatta il supporto Aspose per ricevere assistenza o aggiorna la tua licenza prima della scadenza.
-5. **Come posso risolvere gli errori durante il caricamento dei documenti?**
-   - Assicurati che il percorso del file sia corretto e controlla se il formato PDF è supportato da Aspose.PDF.
+**Come posso gestire PDF di grandi dimensioni con Aspose.PDF?**  
+Se possibile, utilizzare metodi che consentono di utilizzare molta memoria, come lo streaming, e assicurarsi di chiudere prontamente i documenti.
+
+**Posso modificare i campi di un modulo non testuale utilizzando Aspose.PDF?**  
+Sì, supporta vari tipi di campo, tra cui caselle di controllo e pulsanti di scelta.
+
+**Esiste un modo per aggiungere nuovi campi modulo a un PDF esistente?**  
+Assolutamente! Puoi creare e aggiungere nuovi campi a seconda delle tue esigenze.
+
+**Cosa succede se la mia licenza scade durante lo sviluppo?**  
+Contatta il supporto Aspose per ricevere assistenza o aggiorna la tua licenza prima della scadenza.
+
+**Come posso risolvere gli errori durante il caricamento dei documenti?**  
+Assicurati che il percorso del file sia corretto e controlla se il formato PDF è supportato da Aspose.PDF.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/java/)

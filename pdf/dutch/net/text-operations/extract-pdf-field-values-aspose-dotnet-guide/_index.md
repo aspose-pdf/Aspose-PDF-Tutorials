@@ -151,16 +151,20 @@ Klaar om te beginnen? Ga naar de [Aspose-documentatie](https://reference.aspose.
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.PDF voor .NET gebruikt?**
-   - Aspose.PDF voor .NET is een krachtige bibliotheek voor het maken, wijzigen en extraheren van gegevens uit PDF-documenten in C#-toepassingen.
-2. **Kan ik waarden uit wachtwoordbeveiligde PDF's halen?**
-   - Ja, maar u moet het document eerst ontgrendelen met de ontsleutelingsfuncties van Aspose.PDF.
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Gebruik batchverwerking en zorg voor een goed geheugenbeheer met `Dispose()` oproepen.
-4. **Welke typen formuliervelden kunnen worden geëxtraheerd?**
-   - Alle standaardformulierveldtypen, inclusief tekstvakken, keuzerondjes, selectievakjes en meer.
-5. **Is Aspose.PDF voor .NET geschikt voor commercieel gebruik?**
-   - Jazeker, maar zorg ervoor dat u over een licentie beschikt die past bij uw gebruiksbehoeften.
+**Waarvoor wordt Aspose.PDF voor .NET gebruikt?**  
+Aspose.PDF voor .NET is een krachtige bibliotheek voor het maken, wijzigen en extraheren van gegevens uit PDF-documenten in C#-toepassingen.
+
+**Kan ik waarden uit wachtwoordbeveiligde PDF's halen?**  
+Ja, maar u moet het document eerst ontgrendelen met de ontsleutelingsfuncties van Aspose.PDF.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Gebruik batchverwerking en zorg voor een goed geheugenbeheer met `Dispose()` oproepen.
+
+**Welke typen formuliervelden kunnen worden geëxtraheerd?**  
+Alle standaardformulierveldtypen, inclusief tekstvakken, keuzerondjes, selectievakjes en meer.
+
+**Is Aspose.PDF voor .NET geschikt voor commercieel gebruik?**  
+Jazeker, maar zorg ervoor dat u over een licentie beschikt die past bij uw gebruiksbehoeften.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/pdf/net/)

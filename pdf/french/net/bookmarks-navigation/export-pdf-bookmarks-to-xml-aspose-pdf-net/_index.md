@@ -143,20 +143,20 @@ Les prochaines étapes consistent à tester différentes méthodes disponibles d
 
 ## Section FAQ
 
-1. **Comment gérer les fichiers PDF volumineux lors de l’exportation de signets ?**
-   - Utilisez le traitement par lots et assurez une gestion efficace de la mémoire en supprimant les objets de manière appropriée.
+**Comment gérer les fichiers PDF volumineux lors de l’exportation de signets ?**  
+Utilisez le traitement par lots et assurez une gestion efficace de la mémoire en supprimant les objets de manière appropriée.
 
-2. **Puis-je modifier les signets avant de les exporter ?**
-   - Oui, vous pouvez manipuler les signets à l'aide des méthodes Aspose.PDF avant d'appeler `ExportBookmarksToXML`.
+**Puis-je modifier les signets avant de les exporter ?**  
+Oui, vous pouvez manipuler les signets à l'aide des méthodes Aspose.PDF avant d'appeler `ExportBookmarksToXML`.
 
-3. **Que se passe-t-il si mon exportation XML échoue en raison d’autorisations ?**
-   - Vérifiez les autorisations du chemin d’accès au fichier et assurez-vous que l’application dispose d’un accès en écriture au répertoire spécifié.
+**Que se passe-t-il si mon exportation XML échoue en raison d’autorisations ?**  
+Vérifiez les autorisations du chemin d’accès au fichier et assurez-vous que l’application dispose d’un accès en écriture au répertoire spécifié.
 
-4. **Est-il possible de personnaliser le format XML exporté ?**
-   - Bien que la structure soit gérée par Aspose.PDF, vous pouvez transformer la sortie à l'aide de XSLT ou d'outils similaires après l'exportation.
+**Est-il possible de personnaliser le format XML exporté ?**  
+Bien que la structure soit gérée par Aspose.PDF, vous pouvez transformer la sortie à l'aide de XSLT ou d'outils similaires après l'exportation.
 
-5. **Puis-je utiliser cette méthode dans une application .NET Core multiplateforme ?**
-   - Oui, Aspose.PDF pour .NET prend en charge .NET Core et d’autres frameworks multiplateformes.
+**Puis-je utiliser cette méthode dans une application .NET Core multiplateforme ?**  
+Oui, Aspose.PDF pour .NET prend en charge .NET Core et d’autres frameworks multiplateformes.
 
 ## Ressources
 

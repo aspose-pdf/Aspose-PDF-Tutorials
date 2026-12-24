@@ -120,20 +120,21 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz XML adatokat PDF do
 Próbáljon ki különböző XML sémákat, és fedezze fel az Aspose.PDF további funkcióit, például a megjegyzések kezelését vagy a speciális formázási beállításokat.
 
 ## GYIK szekció (H2)
-1. **Hogyan igényelhetek ideiglenes licencet az Aspose.PDF fájlhoz?**  
-   Kérje meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és használd a `SetLicense` metódus a kódodban.
-   
-2. **Konvertálhatok egyéni névterekkel rendelkező XML-t PDF-be?**  
-   Igen, a sikeres konverzió érdekében győződjön meg róla, hogy az XML megfelel az Aspose.PDF elvárt sémájának.
 
-3. **Mekkora egy XML fájl maximális mérete, amit konvertálhatok?**  
-   Bár nincsenek szigorú korlátok, a nagy fájlok befolyásolhatják a teljesítményt és a memóriahasználatot.
+**Hogyan igényelhetek ideiglenes licencet az Aspose.PDF fájlhoz?**  
+Kérje meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és használd a `SetLicense` metódus a kódodban.
 
-4. **Hogyan kezeljem a konvertálási folyamat során felmerülő hibákat?**  
-   A kivételek hatékony kezelése érdekében implementálj try-catch blokkokat a konverziós logikád köré.
+**Konvertálhatok egyéni névterekkel rendelkező XML-t PDF-be?**  
+Igen, a sikeres konverzió érdekében győződjön meg róla, hogy az XML megfelel az Aspose.PDF elvárt sémájának.
 
-5. **Használható az Aspose.PDF felhőalapú alkalmazásokban?**  
-   Abszolút! Különböző környezetekbe integrálható, beleértve az Azure Functions-t vagy az AWS Lambdát.
+**Mekkora egy XML fájl maximális mérete, amit konvertálhatok?**  
+Bár nincsenek szigorú korlátok, a nagy fájlok befolyásolhatják a teljesítményt és a memóriahasználatot.
+
+**Hogyan kezeljem a konvertálási folyamat során felmerülő hibákat?**  
+A kivételek hatékony kezelése érdekében implementálj try-catch blokkokat a konverziós logikád köré.
+
+**Használható az Aspose.PDF felhőalapú alkalmazásokban?**  
+Abszolút! Különböző környezetekbe integrálható, beleértve az Azure Functions-t vagy az AWS Lambdát.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

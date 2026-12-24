@@ -156,20 +156,20 @@ Redo att prova själv? Implementera dessa tekniker i ditt nästa .NET PDF-projek
 
 ## FAQ-sektion
 
-1. **Hur säkerställer jag att texten förblir sökbar även när den är dold?**
-   - Ställ in `Invisible` egendom tillhörande en `TextFragment`, men håll det inom en `Paragraph`.
+**Hur säkerställer jag att texten förblir sökbar även när den är dold?**  
+Ställ in `Invisible` egendom tillhörande en `TextFragment`, men håll det inom en `Paragraph`.
 
-2. **Kan jag dölja hela sidor istället för specifika textfragment?**
-   - Använd synlighetsinställningar för sidobjekt, men var försiktig eftersom detta påverkar allt innehåll.
+**Kan jag dölja hela sidor istället för specifika textfragment?**  
+Använd synlighetsinställningar för sidobjekt, men var försiktig eftersom detta påverkar allt innehåll.
 
-3. **Vilka är några vanliga fel när man använder TextFragmentAbsorber?**
-   - Se till att dokumentet är korrekt laddat och att sökvägarna är korrekt angivna.
+**Vilka är några vanliga fel när man använder TextFragmentAbsorber?**  
+Se till att dokumentet är korrekt laddat och att sökvägarna är korrekt angivna.
 
-4. **Är det möjligt att slå osynlighet dynamiskt?**
-   - Ja, du kan ändra `Invisible` egenskapen vid körning baserat på din applikationslogik.
+**Är det möjligt att slå osynlighet dynamiskt?**  
+Ja, du kan ändra `Invisible` egenskapen vid körning baserat på din applikationslogik.
 
-5. **Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**
-   - Använd strömmar för filoperationer och optimera minnet genom att snabbt kassera objekt.
+**Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**  
+Använd strömmar för filoperationer och optimera minnet genom att snabbt kassera objekt.
 
 ## Resurser
 För ytterligare information och support:

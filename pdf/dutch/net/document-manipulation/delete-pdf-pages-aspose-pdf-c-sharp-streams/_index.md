@@ -129,16 +129,21 @@ Wilt u de functies van Aspose.PDF verder verkennen of verdere hulp nodig hebben?
 **Volgende stappen:** Probeer deze oplossing in uw projecten te integreren en experimenteer met andere PDF-manipulatietechnieken!
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een krachtige bibliotheek voor het maken, wijzigen en converteren van PDF-documenten binnen een .NET-omgeving.
-2. **Hoe ga ik om met fouten bij het verwijderen van pagina's?**
-   - Zorg ervoor dat de bestandsstromen open zijn voordat u bewerkingen uitvoert en valideer paginanummers.
-3. **Kan ik meerdere paginareeksen in één keer verwijderen?**
-   - Geef momenteel elk paginanummer in een array op voor verwijdering.
-4. **Is Aspose.PDF gratis te gebruiken?**
-   - Er is een proefversie beschikbaar. Voor volledige functionaliteit is een licentie vereist.
-5. **Wat moet ik doen als de gewijzigde PDF-grootte onverwachts toeneemt?**
-   - Controleer of er extra ingesloten elementen of metagegevens zijn toegevoegd tijdens de verwerking.
+
+**Wat is Aspose.PDF voor .NET?**  
+Een krachtige bibliotheek voor het maken, wijzigen en converteren van PDF-documenten binnen een .NET-omgeving.
+
+**Hoe ga ik om met fouten bij het verwijderen van pagina's?**  
+Zorg ervoor dat de bestandsstromen open zijn voordat u bewerkingen uitvoert en valideer paginanummers.
+
+**Kan ik meerdere paginareeksen in één keer verwijderen?**  
+Geef momenteel elk paginanummer in een array op voor verwijdering.
+
+**Is Aspose.PDF gratis te gebruiken?**  
+Er is een proefversie beschikbaar. Voor volledige functionaliteit is een licentie vereist.
+
+**Wat moet ik doen als de gewijzigde PDF-grootte onverwachts toeneemt?**  
+Controleer of er extra ingesloten elementen of metagegevens zijn toegevoegd tijdens de verwerking.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

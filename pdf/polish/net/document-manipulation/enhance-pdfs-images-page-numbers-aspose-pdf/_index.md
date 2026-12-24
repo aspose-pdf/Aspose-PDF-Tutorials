@@ -147,16 +147,20 @@ Po wykonaniu tego samouczka wiesz już, jak dodawać obrazy i numery stron do na
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.PDF?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami.
-2. **Czy mogę dodać wiele obrazów do nagłówka pliku PDF?**
-   - Tak, po prostu utwórz dodatkowe `Image` obiekty i dodaj je do `header.Paragraphs`.
-3. **Co zrobić, jeśli ścieżka do pliku obrazu jest nieprawidłowa?**
-   - Sprawdź, czy określona ścieżka jest prawidłowa i dostępna w środowisku wykonawczym Twojej aplikacji.
-4. **Jak mogę zagwarantować dynamiczną aktualizację numerów stron na wszystkich stronach?**
-   - Ten `$p of $P` składnia w `TextFragment` zapewnia dynamiczną aktualizację każdej strony.
-5. **Czy można zmienić czcionkę i rozmiar tekstu numeru strony?**
-   - Tak, dostosuj swoje `TextFragment` z różnymi czcionkami i rozmiarami, korzystając z właściwości takich jak `txt.TextState.FontSize`.
+**Jak uzyskać tymczasową licencję na Aspose.PDF?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami.
+
+**Czy mogę dodać wiele obrazów do nagłówka pliku PDF?**  
+Tak, po prostu utwórz dodatkowe `Image` obiekty i dodaj je do `header.Paragraphs`.
+
+**Co zrobić, jeśli ścieżka do pliku obrazu jest nieprawidłowa?**  
+Sprawdź, czy określona ścieżka jest prawidłowa i dostępna w środowisku wykonawczym Twojej aplikacji.
+
+**Jak mogę zagwarantować dynamiczną aktualizację numerów stron na wszystkich stronach?**  
+Ten `$p of $P` składnia w `TextFragment` zapewnia dynamiczną aktualizację każdej strony.
+
+**Czy można zmienić czcionkę i rozmiar tekstu numeru strony?**  
+Tak, dostosuj swoje `TextFragment` z różnymi czcionkami i rozmiarami, korzystając z właściwości takich jak `txt.TextState.FontSize`.
 
 ## Zasoby
 

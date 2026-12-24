@@ -144,16 +144,20 @@ Opanowałeś już podstawy ładowania i manipulowania plikami PDF za pomocą Asp
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Wykonaj instrukcje dotyczące konfiguracji zawarte w sekcji „Konfigurowanie Aspose.PDF dla platformy .NET” przy użyciu preferowanego menedżera pakietów.
-2. **Czy za pomocą Aspose.PDF mogę manipulować wieloma stronami jednocześnie?**
-   - Tak, powtórz `doc.Pages` aby zastosować zmiany na wielu stronach jednego dokumentu.
-3. **Czym jest XYZExplicitDestination?**
-   - To rodzaj celu podróży, który umożliwia precyzyjną nawigację poprzez określenie współrzędnych i poziomów powiększenia na stronie PDF.
-4. **Czy są jakieś ograniczenia wersji próbnej?**
-   - Bezpłatna wersja próbna może mieć ograniczenia użytkowania, takie jak znaki wodne lub ograniczony czasowo dostęp do funkcji.
-5. **Jak radzić sobie z błędami podczas edycji plików PDF?**
-   - Zaimplementuj bloki try-catch w swoim kodzie i zapoznaj się z dokumentacją Aspose.PDF, aby uzyskać informacje na temat obsługi konkretnych wyjątków.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Wykonaj instrukcje dotyczące konfiguracji zawarte w sekcji „Konfigurowanie Aspose.PDF dla platformy .NET” przy użyciu preferowanego menedżera pakietów.
+
+**Czy za pomocą Aspose.PDF mogę manipulować wieloma stronami jednocześnie?**  
+Tak, powtórz `doc.Pages` aby zastosować zmiany na wielu stronach jednego dokumentu.
+
+**Czym jest XYZExplicitDestination?**  
+To rodzaj celu podróży, który umożliwia precyzyjną nawigację poprzez określenie współrzędnych i poziomów powiększenia na stronie PDF.
+
+**Czy są jakieś ograniczenia wersji próbnej?**  
+Bezpłatna wersja próbna może mieć ograniczenia użytkowania, takie jak znaki wodne lub ograniczony czasowo dostęp do funkcji.
+
+**Jak radzić sobie z błędami podczas edycji plików PDF?**  
+Zaimplementuj bloki try-catch w swoim kodzie i zapoznaj się z dokumentacją Aspose.PDF, aby uzyskać informacje na temat obsługi konkretnych wyjątków.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

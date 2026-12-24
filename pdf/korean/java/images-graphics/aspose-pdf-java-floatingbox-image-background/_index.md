@@ -127,20 +127,21 @@ Aspose.PDF for Java를 사용하여 PDF FloatingBox에 이미지를 배경으로
 이 기술을 적용할 준비가 되셨나요? 다음 프로젝트에서 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.PDF for Java는 무엇에 사용되나요?**
-   - Java를 사용하여 PDF 파일을 프로그래밍 방식으로 만들고, 수정하고, 렌더링하기 위한 라이브러리입니다.
 
-2. **라이선스 없이 Aspose.PDF를 사용할 수 있나요?**
-   - 네, 하지만 체험판에는 제약이 있습니다. 모든 기능을 사용하려면 임시 또는 정식 라이선스를 구매하는 것이 좋습니다.
+**Aspose.PDF for Java는 무엇에 사용되나요?**  
+Java를 사용하여 PDF 파일을 프로그래밍 방식으로 만들고, 수정하고, 렌더링하기 위한 라이브러리입니다.
 
-3. **FloatingBox의 모양을 더욱 세부적으로 사용자 지정하려면 어떻게 해야 하나요?**
-   - 다음과 같은 추가 속성을 탐색하세요. `setPadding` 그리고 `setWidth` 디자인을 개선하세요.
+**라이선스 없이 Aspose.PDF를 사용할 수 있나요?**  
+네, 하지만 체험판에는 제약이 있습니다. 모든 기능을 사용하려면 임시 또는 정식 라이선스를 구매하는 것이 좋습니다.
 
-4. **PDF에서 이미지 배경을 설정할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 잘못된 파일 경로나 지원되지 않는 형식으로 인해 오류가 발생할 수 있습니다. Aspose.PDF와의 호환성을 확인하세요.
+**FloatingBox의 모양을 더욱 세부적으로 사용자 지정하려면 어떻게 해야 하나요?**  
+다음과 같은 추가 속성을 탐색하세요. `setPadding` 그리고 `setWidth` 디자인을 개선하세요.
 
-5. **Java에서 Aspose.PDF를 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/pdf/java/) 그리고 [다운로드 페이지](https://releases.aspose.com/pdf/java/).
+**PDF에서 이미지 배경을 설정할 때 흔히 발생하는 문제는 무엇입니까?**  
+잘못된 파일 경로나 지원되지 않는 형식으로 인해 오류가 발생할 수 있습니다. Aspose.PDF와의 호환성을 확인하세요.
+
+**Java에서 Aspose.PDF를 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/pdf/java/) 그리고 [다운로드 페이지](https://releases.aspose.com/pdf/java/).
 
 ## 자원
 - **선적 서류 비치**: [Aspose PDF Java 참조](https://reference.aspose.com/pdf/java/)

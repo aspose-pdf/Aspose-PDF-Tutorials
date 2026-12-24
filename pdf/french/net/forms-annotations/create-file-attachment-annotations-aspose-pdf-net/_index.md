@@ -133,16 +133,21 @@ Vous savez désormais comment ajouter des annotations aux pièces jointes de vos
 Pour poursuivre votre exploration, pensez à intégrer cette solution à d'autres systèmes ou à expérimenter avec d'autres types d'annotations fournis par Aspose.PDF. Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour plus d'informations.
 
 ## Section FAQ
-1. **Quel est le but des annotations de pièces jointes dans les fichiers PDF ?**
-   - Ils permettent d'intégrer des fichiers supplémentaires directement dans un document, améliorant ainsi la convivialité et le contexte.
-2. **Comment puis-je personnaliser l'icône utilisée pour les pièces jointes ?**
-   - Spécifiez un type d'icône lors de l'appel `CreateFileAttachment`Les options incluent « Trombone » entre autres.
-3. **Puis-je joindre plusieurs fichiers à une seule page PDF ?**
-   - Oui, en répétant le processus de création d'annotation avec des paramètres différents.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF pour .NET ?**
-   - Des chemins de fichiers incorrects et des versions de bibliothèque incompatibles peuvent provoquer des erreurs.
-5. **Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Tenez compte des pratiques de gestion de la mémoire et optimisez votre code pour gérer les fichiers volumineux en douceur.
+
+**Quel est le but des annotations de pièces jointes dans les fichiers PDF ?**  
+Ils permettent d'intégrer des fichiers supplémentaires directement dans un document, améliorant ainsi la convivialité et le contexte.
+
+**Comment puis-je personnaliser l'icône utilisée pour les pièces jointes ?**  
+Spécifiez un type d'icône lors de l'appel `CreateFileAttachment`Les options incluent « Trombone » entre autres.
+
+**Puis-je joindre plusieurs fichiers à une seule page PDF ?**  
+Oui, en répétant le processus de création d'annotation avec des paramètres différents.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF pour .NET ?**  
+Des chemins de fichiers incorrects et des versions de bibliothèque incompatibles peuvent provoquer des erreurs.
+
+**Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**  
+Tenez compte des pratiques de gestion de la mémoire et optimisez votre code pour gérer les fichiers volumineux en douceur.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/pdf/net/)

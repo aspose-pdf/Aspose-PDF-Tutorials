@@ -144,16 +144,21 @@ Jelajahi lebih jauh dengan mengintegrasikan fitur Aspose.PDF tambahan ke dalam p
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat sendiri manfaat konversi dokumen yang efisien!
 
 ## Bagian FAQ
-1. **Apa cara terbaik untuk menangani file SVG besar selama konversi?**
-   - Pastikan manajemen memori yang tepat dengan membuang objek setelah digunakan, dan pertimbangkan pemrosesan dalam potongan-potongan jika memungkinkan.
-2. **Bisakah saya menyesuaikan margin halaman lebih lanjut?**
-   - Ya, Anda dapat mengatur nilai margin tertentu sesuai kebutuhan untuk keluaran PDF Anda.
-3. **Bagaimana cara memecahkan masalah penskalaan dengan konten SVG?**
-   - Periksa ulang `AdjustPageSize` pengaturan dan memastikan tidak ada gaya yang saling bertentangan dalam SVG itu sendiri.
-4. **Apakah Aspose.PDF cocok untuk pemrosesan dokumen batch?**
-   - Benar sekali, ini dioptimalkan untuk menangani banyak file secara efisien.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF untuk .NET?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
+
+**Apa cara terbaik untuk menangani file SVG besar selama konversi?**  
+Pastikan manajemen memori yang tepat dengan membuang objek setelah digunakan, dan pertimbangkan pemrosesan dalam potongan-potongan jika memungkinkan.
+
+**Bisakah saya menyesuaikan margin halaman lebih lanjut?**  
+Ya, Anda dapat mengatur nilai margin tertentu sesuai kebutuhan untuk keluaran PDF Anda.
+
+**Bagaimana cara memecahkan masalah penskalaan dengan konten SVG?**  
+Periksa ulang `AdjustPageSize` pengaturan dan memastikan tidak ada gaya yang saling bertentangan dalam SVG itu sendiri.
+
+**Apakah Aspose.PDF cocok untuk pemrosesan dokumen batch?**  
+Benar sekali, ini dioptimalkan untuk menangani banyak file secara efisien.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF untuk .NET?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/)

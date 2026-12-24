@@ -129,16 +129,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF-documentrechten instel
 **Volgende stappen:** Experimenteer met verschillende privilege-instellingen en integreer deze werkwijzen in uw projecten om het veilig delen van documenten te garanderen.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.PDF voor Java?**
-   - Gebruik Maven of Gradle zoals hierboven weergegeven, of download rechtstreeks van de [Aspose-website](https://releases.aspose.com/pdf/java/).
-2. **Welke encryptie-algoritmen worden ondersteund door Aspose.PDF?**
-   - Aspose.PDF ondersteunt AESx128 en andere robuuste algoritmen voor documentbeveiliging.
-3. **Kan ik rechten instellen voor een nieuw PDF-document?**
-   - Ja, u kunt rechten definiëren voordat u inhoud in het PDF-bestand opslaat.
-4. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Optimaliseer het geheugengebruik door het weg te gooien `Document` objecten snel en indien nodig wordt de heapgrootte van Java aangepast.
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.PDF?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en API-referenties.
+
+**Hoe installeer ik Aspose.PDF voor Java?**  
+Gebruik Maven of Gradle zoals hierboven weergegeven, of download rechtstreeks van de [Aspose-website](https://releases.aspose.com/pdf/java/).
+
+**Welke encryptie-algoritmen worden ondersteund door Aspose.PDF?**  
+Aspose.PDF ondersteunt AESx128 en andere robuuste algoritmen voor documentbeveiliging.
+
+**Kan ik rechten instellen voor een nieuw PDF-document?**  
+Ja, u kunt rechten definiëren voordat u inhoud in het PDF-bestand opslaat.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Optimaliseer het geheugengebruik door het weg te gooien `Document` objecten snel en indien nodig wordt de heapgrootte van Java aangepast.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.PDF?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie:** [Aspose PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/)

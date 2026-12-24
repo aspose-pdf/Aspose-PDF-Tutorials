@@ -149,20 +149,21 @@ Megtanultad, hogyan hozhatsz létre és adhatsz hozzá fejlécet egy PDF dokumen
 Készen állsz kipróbálni? Kezdd a mellékelt kódrészletek megvalósításával, és nézd meg, hogyan illeszkednek a projektjeidbe!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a NuGet Package Managert, a .NET CLI-t vagy a Package Manager Console-t az útmutatóban bemutatottak szerint.
 
-2. **Használhatom az Aspose.PDF fájlt anélkül, hogy azonnal licencet vásárolnék?**
-   - Igen, kezdje egy ingyenes próbaverzióval vagy ideiglenes licenccel a funkcióinak kiértékeléséhez.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a NuGet Package Managert, a .NET CLI-t vagy a Package Manager Console-t az útmutatóban bemutatottak szerint.
 
-3. **Mi van, ha a fejléc elemeim átfedésben vannak a PDF-ben?**
-   - Méretek és pozicionálás beállítása olyan tulajdonságokkal, mint `FixWidth` és `FixHeight`.
+**Használhatom az Aspose.PDF fájlt anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, kezdje egy ingyenes próbaverzióval vagy ideiglenes licenccel a funkcióinak kiértékeléséhez.
 
-4. **Hogyan adhatok hozzá dinamikus adatokat a fejlécekhez?**
-   - Használj változókat a kódodban, hogy dinamikus tartalmat illessz be szövegrészekbe vagy képekbe.
+**Mi van, ha a fejléc elemeim átfedésben vannak a PDF-ben?**  
+Méretek és pozicionálás beállítása olyan tulajdonságokkal, mint `FixWidth` és `FixHeight`.
 
-5. **Lehetséges eltávolítani egy fejlécet a hozzáadás után?**
-   - Igen, állítsd a lap Header tulajdonságát null értékre, ha később el kell távolítanod.
+**Hogyan adhatok hozzá dinamikus adatokat a fejlécekhez?**  
+Használj változókat a kódodban, hogy dinamikus tartalmat illessz be szövegrészekbe vagy képekbe.
+
+**Lehetséges eltávolítani egy fejlécet a hozzáadás után?**  
+Igen, állítsd a lap Header tulajdonságát null értékre, ha később el kell távolítanod.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

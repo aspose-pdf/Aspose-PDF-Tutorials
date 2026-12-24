@@ -138,20 +138,20 @@ Następnym krokiem jest zapoznanie się z bardziej zaawansowanymi funkcjami Aspo
 
 ## Sekcja FAQ
 
-1. **Jak poradzić sobie ze zduplikowanymi nazwami pól w formularzach PDF?**
-   - Używać `PdfFileEditor` z `KeepFieldsUnique = true`.
+**Jak poradzić sobie ze zduplikowanymi nazwami pól w formularzach PDF?**  
+Używać `PdfFileEditor` z `KeepFieldsUnique = true`.
 
-2. **Czy Aspose.PDF dla .NET może łączyć więcej niż dwa pliki PDF jednocześnie?**
-   - Tak, przekazując tablicę ścieżek plików do `Concatenate` metoda.
+**Czy Aspose.PDF dla .NET może łączyć więcej niż dwa pliki PDF jednocześnie?**  
+Tak, przekazując tablicę ścieżek plików do `Concatenate` metoda.
 
-3. **Co zrobić, jeśli podczas przetwarzania dużych plików PDF wystąpią problemy z pamięcią?**
-   - Zoptymalizuj wykorzystanie zasobów i rozważ podzielenie zadań na mniejsze partie.
+**Co zrobić, jeśli podczas przetwarzania dużych plików PDF wystąpią problemy z pamięcią?**  
+Zoptymalizuj wykorzystanie zasobów i rozważ podzielenie zadań na mniejsze partie.
 
-4. **Czy w Aspose.PDF jest obsługiwane używanie znaków spoza alfabetu łacińskiego w nazwach pól?**
-   - Tak, Aspose.PDF obsługuje znaki Unicode.
+**Czy w Aspose.PDF jest obsługiwane używanie znaków spoza alfabetu łacińskiego w nazwach pól?**  
+Tak, Aspose.PDF obsługuje znaki Unicode.
 
-5. **W jaki sposób mogę zautomatyzować łączenie formularzy PDF w procesie CI/CD?**
-   - Zintegruj Aspose.PDF dla .NET ze skryptami kompilacji, aby usprawnić ten proces.
+**W jaki sposób mogę zautomatyzować łączenie formularzy PDF w procesie CI/CD?**  
+Zintegruj Aspose.PDF dla .NET ze skryptami kompilacji, aby usprawnić ten proces.
 
 ## Zasoby
 

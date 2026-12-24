@@ -106,16 +106,21 @@ Anda kini telah mempelajari cara mengonversi file Markdown ke PDF dengan mudah m
 **Langkah Berikutnya:** Jelajahi lebih jauh fitur Aspose.PDF dan pertimbangkan untuk mengintegrasikannya dengan sistem lain dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF?**
-   - Pustaka yang hebat untuk manipulasi PDF, mendukung berbagai format termasuk konversi Markdown.
-2. **Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**
-   - Anda dapat mencoba fitur-fiturnya menggunakan uji coba gratis atau meminta lisensi sementara.
-3. **Bagaimana cara menangani file Markdown yang besar?**
-   - Pastikan sistem Anda memiliki sumber daya yang memadai dan optimalkan kode Anda untuk kinerja yang lebih baik.
-4. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF?**
-   - Mengunjungi [Referensi PDF .NET Aspose](https://reference.aspose.com/pdf/net/).
-5. **Bagaimana jika saya menemukan kesalahan selama konversi?**
-   - Periksa bagian pemecahan masalah atau konsultasikan [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan.
+
+**Apa itu Aspose.PDF?**  
+Pustaka yang hebat untuk manipulasi PDF, mendukung berbagai format termasuk konversi Markdown.
+
+**Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**  
+Anda dapat mencoba fitur-fiturnya menggunakan uji coba gratis atau meminta lisensi sementara.
+
+**Bagaimana cara menangani file Markdown yang besar?**  
+Pastikan sistem Anda memiliki sumber daya yang memadai dan optimalkan kode Anda untuk kinerja yang lebih baik.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF?**  
+Mengunjungi [Referensi PDF .NET Aspose](https://reference.aspose.com/pdf/net/).
+
+**Bagaimana jika saya menemukan kesalahan selama konversi?**  
+Periksa bagian pemecahan masalah atau konsultasikan [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

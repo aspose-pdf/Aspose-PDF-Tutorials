@@ -157,20 +157,21 @@ Du har nu lärt dig hur man skapar en taggad PDF med hjälp av **Aspose.PDF för
 Redo att dyka djupare? Kolla in våra resurser nedan!
 
 ## FAQ-sektion
-1. **Vad är en taggad PDF?**
-   En taggad PDF använder en logisk struktur av taggar för bättre tillgänglighet och navigering.
-   
-2. **Hur säkerställer jag att mitt dokument är tillgängligt?**
-   Använd taggar effektivt, ange språkattribut och inkludera alternativ text för bilder.
 
-3. **Kan Aspose.PDF hantera stora dokument effektivt?**
-   Ja, med korrekt minneshantering och resursoptimeringstekniker.
+**Vad är en taggad PDF?**  
+En taggad PDF använder en logisk struktur av taggar för bättre tillgänglighet och navigering.
 
-4. **Vilka versioner av Java är kompatibla med Aspose.PDF?**
-   JDK 8 eller högre rekommenderas.
+**Hur säkerställer jag att mitt dokument är tillgängligt?**  
+Använd taggar effektivt, ange språkattribut och inkludera alternativ text för bilder.
 
-5. **Var kan jag hitta fler exempel och dokumentation?**
-   Besök [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java/).
+**Kan Aspose.PDF hantera stora dokument effektivt?**  
+Ja, med korrekt minneshantering och resursoptimeringstekniker.
+
+**Vilka versioner av Java är kompatibla med Aspose.PDF?**  
+JDK 8 eller högre rekommenderas.
+
+**Var kan jag hitta fler exempel och dokumentation?**  
+Besök [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java/).
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF för Java-dokument](https://reference.aspose.com/pdf/java/)

@@ -147,16 +147,20 @@ Genom att följa den här handledningen vet du nu hur du lägger till bilder och
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.PDF?**
-   - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) och följ instruktionerna.
-2. **Kan jag lägga till flera bilder i en PDF-rubrik?**
-   - Ja, skapa bara ytterligare `Image` objekt och lägg till dem i `header.Paragraphs`.
-3. **Vad händer om min sökväg till bildfilen är felaktig?**
-   - Se till att den angivna sökvägen är korrekt och tillgänglig från programmets runtime-miljö.
-4. **Hur säkerställer jag att sidnumren uppdateras dynamiskt på alla sidor?**
-   - De `$p of $P` syntax i `TextFragment` säkerställer dynamisk uppdatering för varje sida.
-5. **Är det möjligt att ändra teckensnitt och storlek på sidnumreringstexten?**
-   - Ja, anpassa din `TextFragment` med olika teckensnitt och storlekar med hjälp av egenskaper som `txt.TextState.FontSize`.
+**Hur får jag en tillfällig licens för Aspose.PDF?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) och följ instruktionerna.
+
+**Kan jag lägga till flera bilder i en PDF-rubrik?**  
+Ja, skapa bara ytterligare `Image` objekt och lägg till dem i `header.Paragraphs`.
+
+**Vad händer om min sökväg till bildfilen är felaktig?**  
+Se till att den angivna sökvägen är korrekt och tillgänglig från programmets runtime-miljö.
+
+**Hur säkerställer jag att sidnumren uppdateras dynamiskt på alla sidor?**  
+De `$p of $P` syntax i `TextFragment` säkerställer dynamisk uppdatering för varje sida.
+
+**Är det möjligt att ändra teckensnitt och storlek på sidnumreringstexten?**  
+Ja, anpassa din `TextFragment` med olika teckensnitt och storlekar med hjälp av egenskaper som `txt.TextState.FontSize`.
 
 ## Resurser
 

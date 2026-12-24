@@ -153,16 +153,21 @@ Explorez les fonctionnalités d'Aspose.PDF en expérimentant d'autres types de c
 Prêt à l'essayer ? Mettez en pratique ce que vous avez appris aujourd'hui et commencez à créer des PDF plus accessibles !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un PDF balisé ?**
-   - Un PDF balisé comprend des éléments structurés qui fournissent des informations sémantiques sur le contenu, améliorant ainsi l'accessibilité pour les lecteurs d'écran.
-2. **Comment puis-je obtenir un essai gratuit d'Aspose.PDF ?**
-   - Téléchargez la version d'essai à partir de [Page de sortie d'Aspose](https://releases.aspose.com/pdf/net/).
-3. **Puis-je utiliser Aspose.PDF avec .NET Core ?**
-   - Oui, Aspose.PDF prend en charge les applications .NET Core.
-4. **À quoi servent les textes alternatifs dans les PDF ?**
-   - Les textes alternatifs fournissent des descriptions d'images et d'illustrations, aidant ainsi les utilisateurs malvoyants qui dépendent des lecteurs d'écran.
-5. **Où puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.PDF ?**
-   - Visitez le [Forums Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien et l’orientation de la communauté.
+
+**Qu'est-ce qu'un PDF balisé ?**  
+Un PDF balisé comprend des éléments structurés qui fournissent des informations sémantiques sur le contenu, améliorant ainsi l'accessibilité pour les lecteurs d'écran.
+
+**Comment puis-je obtenir un essai gratuit d'Aspose.PDF ?**  
+Téléchargez la version d'essai à partir de [Page de sortie d'Aspose](https://releases.aspose.com/pdf/net/).
+
+**Puis-je utiliser Aspose.PDF avec .NET Core ?**  
+Oui, Aspose.PDF prend en charge les applications .NET Core.
+
+**À quoi servent les textes alternatifs dans les PDF ?**  
+Les textes alternatifs fournissent des descriptions d'images et d'illustrations, aidant ainsi les utilisateurs malvoyants qui dépendent des lecteurs d'écran.
+
+**Où puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.PDF ?**  
+Visitez le [Forums Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien et l’orientation de la communauté.
 
 ## Ressources
 - **Documentation**:Accédez à des guides complets sur [Documentation PDF .NET d'Aspose](https://reference.aspose.com/pdf/net/)

@@ -157,16 +157,21 @@ In questo tutorial, hai imparato come aggiungere timbri e configurare le proprie
 I passaggi successivi potrebbero includere l'esplorazione di altre funzionalità di manipolazione dei documenti, come l'unione, la divisione o la protezione dei PDF.
 
 ## Sezione FAQ
-1. **Qual è il modo migliore per gestire file PDF di grandi dimensioni con Aspose.PDF?**
-   - Se possibile, utilizzare pratiche di gestione efficiente della memoria ed elaborare i documenti in batch.
-2. **Posso usare Aspose.PDF per progetti commerciali?**
-   - Sì, dopo aver ottenuto la licenza appropriata da Aspose.
-3. **Come faccio a ruotare un francobollo in diverse angolazioni?**
-   - Utilizzare il `Rotation` enum con opzioni come `on90`, `on180`, O `on270`.
-4. **È possibile aggiungere timbri su più pagine?**
-   - Assolutamente, crea e configura ulteriori `PdfPageStamp` oggetti per ogni pagina.
-5. **Cosa succede se riscontro degli errori durante l'installazione?**
-   - Assicurati che il tuo ambiente di sviluppo sia compatibile con Aspose.PDF e controlla il gestore pacchetti NuGet per i requisiti di versione specifici.
+
+**Qual è il modo migliore per gestire file PDF di grandi dimensioni con Aspose.PDF?**  
+Se possibile, utilizzare pratiche di gestione efficiente della memoria ed elaborare i documenti in batch.
+
+**Posso usare Aspose.PDF per progetti commerciali?**  
+Sì, dopo aver ottenuto la licenza appropriata da Aspose.
+
+**Come faccio a ruotare un francobollo in diverse angolazioni?**  
+Utilizzare il `Rotation` enum con opzioni come `on90`, `on180`, O `on270`.
+
+**È possibile aggiungere timbri su più pagine?**  
+Assolutamente, crea e configura ulteriori `PdfPageStamp` oggetti per ogni pagina.
+
+**Cosa succede se riscontro degli errori durante l'installazione?**  
+Assicurati che il tuo ambiente di sviluppo sia compatibile con Aspose.PDF e controlla il gestore pacchetti NuGet per i requisiti di versione specifici.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/net/).

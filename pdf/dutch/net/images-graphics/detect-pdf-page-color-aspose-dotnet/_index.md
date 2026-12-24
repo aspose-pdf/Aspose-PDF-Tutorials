@@ -145,20 +145,20 @@ In deze tutorial heb je geleerd hoe je de paginakleur van PDF's kunt bepalen met
 
 ## FAQ-sectie
 
-1. **Kan ik deze code gebruiken om het kleurtype van gescande afbeeldingen te bepalen?**
-   - Ja, Aspose.PDF kan gescande afbeeldingen analyseren die in PDF's zijn ingesloten.
+**Kan ik deze code gebruiken om het kleurtype van gescande afbeeldingen te bepalen?**  
+Ja, Aspose.PDF kan gescande afbeeldingen analyseren die in PDF's zijn ingesloten.
 
-2. **Wat zijn de beperkingen van gratis proefversies van Aspose.PDF?**
-   - Met gratis proefversies krijgt u voor een beperkte tijd volledige toegang tot de functies of kunt u gebruikmaken van watermerken.
+**Wat zijn de beperkingen van gratis proefversies van Aspose.PDF?**  
+Met gratis proefversies krijgt u voor een beperkte tijd volledige toegang tot de functies of kunt u gebruikmaken van watermerken.
 
-3. **Hoe verwerkt Aspose.PDF versleutelde PDF-bestanden?**
-   - dient decoderingsinformatie te verstrekken als u deze heeft. Anders is de toegang beperkt.
+**Hoe verwerkt Aspose.PDF versleutelde PDF-bestanden?**  
+dient decoderingsinformatie te verstrekken als u deze heeft. Anders is de toegang beperkt.
 
-4. **Is Aspose.PDF compatibel met alle versies van .NET?**
-   - Ja, Aspose.PDF ondersteunt zowel .NET Framework als .NET Core.
+**Is Aspose.PDF compatibel met alle versies van .NET?**  
+Ja, Aspose.PDF ondersteunt zowel .NET Framework als .NET Core.
 
-5. **Kan ik dit proces automatiseren voor meerdere PDF-bestanden?**
-   - Absoluut! Je kunt de code uitbreiden om over mappen te itereren of integreren in grotere workflows.
+**Kan ik dit proces automatiseren voor meerdere PDF-bestanden?**  
+Absoluut! Je kunt de code uitbreiden om over mappen te itereren of integreren in grotere workflows.
 
 ## Bronnen
 

@@ -173,16 +173,21 @@ Most már megtanultad, hogyan adhatsz hozzá piros, zöld és kék vonalrétegek
 **Következő lépések**Kísérletezz különböző színekkel és rétegkonfigurációkkal az igényeidnek megfelelően. Oszd meg alkotásaidat, vagy keress minket a fórumokon visszajelzésért!
 
 ## GYIK szekció
-1. **Hogyan adhatok hozzá több réteget egyszerre?**
-   - Minden réteget külön-külön adj hozzá ugyanahhoz a `page.Layers` listát, ahogy fentebb látható.
-2. **Meg tudom változtatni a vonalak vastagságát?**
-   - Igen, használom `SetLineCap`, `SetLineJoin`, és `SetLineWidth` a vonalak megjelenésének nagyobb kontrollja érdekében.
-3. **Mi van, ha a dokumentumom nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik írási jogosultságokkal. Hibaelhárítási tippekért tekintse meg az Aspose.PDF dokumentációját.
-4. **Vannak-e korlátozások a színes vonalak PDF-ekben való használatára?**
-   - Vegye figyelembe a PDF-megjelenítő kompatibilitását és a színvisszaadás egységességét az eszközök között.
-5. **Használhatok más színeket is a piros, zöld és kék mellett?**
-   - Igen, testreszabom az RGB értékeket a `SetRGBColorStroke` bármilyen kívánt színhez.
+
+**Hogyan adhatok hozzá több réteget egyszerre?**  
+Minden réteget külön-külön adj hozzá ugyanahhoz a `page.Layers` listát, ahogy fentebb látható.
+
+**Meg tudom változtatni a vonalak vastagságát?**  
+Igen, használom `SetLineCap`, `SetLineJoin`, és `SetLineWidth` a vonalak megjelenésének nagyobb kontrollja érdekében.
+
+**Mi van, ha a dokumentumom nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik írási jogosultságokkal. Hibaelhárítási tippekért tekintse meg az Aspose.PDF dokumentációját.
+
+**Vannak-e korlátozások a színes vonalak PDF-ekben való használatára?**  
+Vegye figyelembe a PDF-megjelenítő kompatibilitását és a színvisszaadás egységességét az eszközök között.
+
+**Használhatok más színeket is a piros, zöld és kék mellett?**  
+Igen, testreszabom az RGB értékeket a `SetRGBColorStroke` bármilyen kívánt színhez.
 
 ## Kulcsszóajánlások
 - "Aspose.PDF .NET-hez"

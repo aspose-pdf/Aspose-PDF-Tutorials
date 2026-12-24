@@ -153,16 +153,21 @@ Jelajahi fitur-fitur Aspose.PDF lebih lanjut dengan bereksperimen dengan jenis k
 Siap untuk mencobanya? Terapkan apa yang telah Anda pelajari hari ini dan mulailah membuat PDF yang lebih mudah diakses!
 
 ## Bagian FAQ
-1. **Apa itu PDF yang diberi tag?**
-   - PDF yang diberi tag menyertakan elemen terstruktur yang menyediakan informasi semantik tentang konten, meningkatkan aksesibilitas bagi pembaca layar.
-2. **Bagaimana saya bisa mendapatkan uji coba gratis Aspose.PDF?**
-   - Unduh versi uji coba dari [Halaman rilis Aspose](https://releases.aspose.com/pdf/net/).
-3. **Bisakah saya menggunakan Aspose.PDF dengan .NET Core?**
-   - Ya, Aspose.PDF mendukung aplikasi .NET Core.
-4. **Apa kegunaan teks alternatif dalam PDF?**
-   - Teks alternatif menyediakan deskripsi untuk gambar dan ilustrasi, membantu pengguna tunanetra yang mengandalkan pembaca layar.
-5. **Di mana saya bisa mendapatkan dukungan jika saya menghadapi masalah dengan Aspose.PDF?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan dan panduan komunitas.
+
+**Apa itu PDF yang diberi tag?**  
+PDF yang diberi tag menyertakan elemen terstruktur yang menyediakan informasi semantik tentang konten, meningkatkan aksesibilitas bagi pembaca layar.
+
+**Bagaimana saya bisa mendapatkan uji coba gratis Aspose.PDF?**  
+Unduh versi uji coba dari [Halaman rilis Aspose](https://releases.aspose.com/pdf/net/).
+
+**Bisakah saya menggunakan Aspose.PDF dengan .NET Core?**  
+Ya, Aspose.PDF mendukung aplikasi .NET Core.
+
+**Apa kegunaan teks alternatif dalam PDF?**  
+Teks alternatif menyediakan deskripsi untuk gambar dan ilustrasi, membantu pengguna tunanetra yang mengandalkan pembaca layar.
+
+**Di mana saya bisa mendapatkan dukungan jika saya menghadapi masalah dengan Aspose.PDF?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan dan panduan komunitas.
 
 ## Sumber daya
 - **Dokumentasi**:Akses panduan lengkap di [Dokumentasi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

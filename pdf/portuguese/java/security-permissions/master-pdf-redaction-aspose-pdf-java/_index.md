@@ -160,16 +160,21 @@ Agora você aprendeu a redigir regiões de PDF usando o Aspose.PDF para Java. Se
 Pronto para começar? Explore mais recursos e tente implementar o que você aprendeu!
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre Redaction Annotation e PdfAnnotationEditor?**
-   - Anotação de Redação oferece personalização detalhada, enquanto o PdfAnnotationEditor fornece uma abordagem de redação direta.
-2. **Posso usar o Aspose.PDF gratuitamente?**
-   - Sim, há uma licença de teste gratuita disponível para fins de avaliação.
-3. **Como lidar com PDFs grandes com o Aspose.PDF?**
-   - Use fluxos e processamento em lote para gerenciar o uso de memória de forma eficaz.
-4. **A redação é permanente no PDF?**
-   - Sim, uma vez aplicada, a informação é removida permanentemente do conteúdo do documento.
-5. **Posso aplicar várias redações em uma única página?**
-   - Com certeza! Você pode definir e adicionar quantas anotações de redação forem necessárias.
+
+**Qual é a diferença entre Redaction Annotation e PdfAnnotationEditor?**  
+Anotação de Redação oferece personalização detalhada, enquanto o PdfAnnotationEditor fornece uma abordagem de redação direta.
+
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, há uma licença de teste gratuita disponível para fins de avaliação.
+
+**Como lidar com PDFs grandes com o Aspose.PDF?**  
+Use fluxos e processamento em lote para gerenciar o uso de memória de forma eficaz.
+
+**A redação é permanente no PDF?**  
+Sim, uma vez aplicada, a informação é removida permanentemente do conteúdo do documento.
+
+**Posso aplicar várias redações em uma única página?**  
+Com certeza! Você pode definir e adicionar quantas anotações de redação forem necessárias.
 
 ## Recursos
 - [Documentação Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

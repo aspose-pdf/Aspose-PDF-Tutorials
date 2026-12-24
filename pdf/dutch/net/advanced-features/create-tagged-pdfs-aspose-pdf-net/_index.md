@@ -163,20 +163,21 @@ Het maken van getagde PDF's met Aspose.PDF voor .NET verbetert de toegankelijkhe
 Klaar om toegankelijkere PDF's te maken? Implementeer de oplossing vandaag nog!
 
 ## FAQ-sectie
-1. **Wat is een getagde PDF?**
-   Een getagde PDF bevat semantische tags die structuur en betekenis bieden en zo de toegankelijkheid verbeteren.
 
-2. **Hoe ga ik om met uitzonderingen in Aspose.PDF?**
-   Gebruik try-catch-blokken in uw code om uitzonderingen effectief te beheren.
+**Wat is een getagde PDF?**  
+Een getagde PDF bevat semantische tags die structuur en betekenis bieden en zo de toegankelijkheid verbeteren.
 
-3. **Kan ik Aspose.PDF gebruiken voor commerciële projecten?**
-   Ja, met een gekochte licentie of door een tijdelijke licentie aan te schaffen voor testdoeleinden.
+**Hoe ga ik om met uitzonderingen in Aspose.PDF?**  
+Gebruik try-catch-blokken in uw code om uitzonderingen effectief te beheren.
 
-4. **Is het mogelijk om een bestaand PDF-bestand te bewerken en tags toe te voegen?**
-   Ja, u kunt een bestaand PDF-bestand laden en de getagde inhoud ervan wijzigen met Aspose.PDF.
+**Kan ik Aspose.PDF gebruiken voor commerciële projecten?**  
+Ja, met een gekochte licentie of door een tijdelijke licentie aan te schaffen voor testdoeleinden.
 
-5. **Wat zijn enkele toepassingsgevallen voor getagde PDF's?**
-   Ze worden veel gebruikt in de uitgeverijsector, juridische documentatie en op alle gebieden waar toegankelijke documentformaten vereist zijn.
+**Is het mogelijk om een bestaand PDF-bestand te bewerken en tags toe te voegen?**  
+Ja, u kunt een bestaand PDF-bestand laden en de getagde inhoud ervan wijzigen met Aspose.PDF.
+
+**Wat zijn enkele toepassingsgevallen voor getagde PDF's?**  
+Ze worden veel gebruikt in de uitgeverijsector, juridische documentatie en op alle gebieden waar toegankelijke documentformaten vereist zijn.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

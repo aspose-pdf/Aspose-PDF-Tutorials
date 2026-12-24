@@ -134,16 +134,21 @@ Teraz wiesz, jak ulepszyć swoje dokumenty PDF za pomocą dynamicznych nagłówk
 W celu dalszej eksploracji rozważ eksperymentowanie z różnymi elementami nagłówka lub integrowanie tych technik w większych aplikacjach. Jeśli masz pytania lub potrzebujesz pomocy, skontaktuj się z nami za pośrednictwem [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Sekcja FAQ
-1. **Jak dodać więcej wierszy do tabeli w nagłówku?**
-   - Po prostu użyj `tab1.Rows.Add()` skonfiguruj każdy wiersz według potrzeb.
-2. **Czy mogę zmienić rozmiar czcionki tekstu w nagłówku?**
-   - Tak, zmodyfikuj `Font` nieruchomość pod `DefaultCellTextState`.
-3. **Co zrobić, jeśli mój obraz nie wyświetla się prawidłowo?**
-   - Sprawdź, czy ścieżka jest prawidłowa i czy format pliku jest obsługiwany przez Aspose.PDF.
-4. **Jak poradzić sobie z wieloma kolumnami w tabeli nagłówka?**
-   - Zdefiniuj odpowiednie szerokości kolumn za pomocą `tab1.ColumnWidths` i zarządzaj zakresami komórek za pomocą `ColSpan`.
-5. **Czy tę metodę można zastosować do istniejących dokumentów PDF?**
-   - Tak, możesz załadować istniejący dokument za pomocą `Aspose.Pdf.Document()` i zmodyfikuj jego nagłówki.
+
+**Jak dodać więcej wierszy do tabeli w nagłówku?**  
+Po prostu użyj `tab1.Rows.Add()` skonfiguruj każdy wiersz według potrzeb.
+
+**Czy mogę zmienić rozmiar czcionki tekstu w nagłówku?**  
+Tak, zmodyfikuj `Font` nieruchomość pod `DefaultCellTextState`.
+
+**Co zrobić, jeśli mój obraz nie wyświetla się prawidłowo?**  
+Sprawdź, czy ścieżka jest prawidłowa i czy format pliku jest obsługiwany przez Aspose.PDF.
+
+**Jak poradzić sobie z wieloma kolumnami w tabeli nagłówka?**  
+Zdefiniuj odpowiednie szerokości kolumn za pomocą `tab1.ColumnWidths` i zarządzaj zakresami komórek za pomocą `ColSpan`.
+
+**Czy tę metodę można zastosować do istniejących dokumentów PDF?**  
+Tak, możesz załadować istniejący dokument za pomocą `Aspose.Pdf.Document()` i zmodyfikuj jego nagłówki.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

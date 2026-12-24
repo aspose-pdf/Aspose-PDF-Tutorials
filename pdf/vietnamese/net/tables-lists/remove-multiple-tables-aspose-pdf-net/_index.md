@@ -148,20 +148,21 @@ Trong hướng dẫn này, bạn đã học cách xóa nhiều bảng khỏi PDF
 Sẵn sàng thực hiện bước tiếp theo? Khám phá các tính năng khác của Aspose.PDF, chẳng hạn như thêm hoặc sửa đổi nội dung, để nâng cao hơn nữa ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.PDF?**
-   - Thăm nom [Trang phát hành của Aspose](https://releases.aspose.com/pdf/net/) để tải xuống và kích hoạt phiên bản dùng thử miễn phí.
 
-2. **Tôi có thể xóa bảng khỏi tất cả các trang cùng một lúc không?**
-   - Có, lặp lại trên mỗi trang bằng cách sử dụng `pdfDocument.Pages` và áp dụng logic tương tự để xóa bảng.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.PDF?**  
+Thăm nom [Trang phát hành của Aspose](https://releases.aspose.com/pdf/net/) để tải xuống và kích hoạt phiên bản dùng thử miễn phí.
 
-3. **Tôi phải làm gì nếu tệp PDF của tôi quá lớn?**
-   - Hãy cân nhắc việc tối ưu hóa quy trình làm việc của bạn bằng cách xử lý từng phần nhỏ của tài liệu cùng một lúc để tiết kiệm tài nguyên.
+**Tôi có thể xóa bảng khỏi tất cả các trang cùng một lúc không?**  
+Có, lặp lại trên mỗi trang bằng cách sử dụng `pdfDocument.Pages` và áp dụng logic tương tự để xóa bảng.
 
-4. **Aspose.PDF có tương thích với .NET Core không?**
-   - Có, Aspose.PDF hỗ trợ cả ứng dụng .NET Framework và .NET Core.
+**Tôi phải làm gì nếu tệp PDF của tôi quá lớn?**  
+Hãy cân nhắc việc tối ưu hóa quy trình làm việc của bạn bằng cách xử lý từng phần nhỏ của tài liệu cùng một lúc để tiết kiệm tài nguyên.
 
-5. **Tôi có thể tìm thêm ví dụ nâng cao ở đâu?**
-   - Khám phá [Tài liệu của Aspose](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết và mẫu mã.
+**Aspose.PDF có tương thích với .NET Core không?**  
+Có, Aspose.PDF hỗ trợ cả ứng dụng .NET Framework và .NET Core.
+
+**Tôi có thể tìm thêm ví dụ nâng cao ở đâu?**  
+Khám phá [Tài liệu của Aspose](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: Tìm hiểu thêm về các tính năng của Aspose.PDF tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/).

@@ -144,16 +144,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách tíc
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thêm số trang vào tất cả các trang?**
-   - Lặp qua từng trang và áp dụng FloatingBox với logic đánh số trang.
-2. **Tôi có thể tùy chỉnh phông chữ của văn bản số trang không?**
-   - Có, sử dụng `TextFragment` thuộc tính để thiết lập phông chữ và kiểu dáng.
-3. **Nếu tài liệu của tôi có nhiều phần với tiêu đề khác nhau thì sao?**
-   - Sử dụng logic có điều kiện trong mã của bạn để áp dụng định dạng riêng biệt cho từng phần.
-4. **Có giới hạn số trang tôi có thể thêm số trang không?**
-   - Không, Aspose.PDF xử lý các tài liệu lớn một cách hiệu quả. Đảm bảo bạn có đủ tài nguyên hệ thống.
-5. **Tôi phải xử lý nội dung tài liệu động khi số trang có thể thay đổi như thế nào?**
-   - Tính toán lại tổng số trang bằng cách sử dụng `$P` chỗ giữ chỗ sau khi tất cả nội dung được thêm vào.
+**Làm thế nào để thêm số trang vào tất cả các trang?**  
+Lặp qua từng trang và áp dụng FloatingBox với logic đánh số trang.
+
+**Tôi có thể tùy chỉnh phông chữ của văn bản số trang không?**  
+Có, sử dụng `TextFragment` thuộc tính để thiết lập phông chữ và kiểu dáng.
+
+**Nếu tài liệu của tôi có nhiều phần với tiêu đề khác nhau thì sao?**  
+Sử dụng logic có điều kiện trong mã của bạn để áp dụng định dạng riêng biệt cho từng phần.
+
+**Có giới hạn số trang tôi có thể thêm số trang không?**  
+Không, Aspose.PDF xử lý các tài liệu lớn một cách hiệu quả. Đảm bảo bạn có đủ tài nguyên hệ thống.
+
+**Tôi phải xử lý nội dung tài liệu động khi số trang có thể thay đổi như thế nào?**  
+Tính toán lại tổng số trang bằng cách sử dụng `$P` chỗ giữ chỗ sau khi tất cả nội dung được thêm vào.
 
 ## Tài nguyên
 

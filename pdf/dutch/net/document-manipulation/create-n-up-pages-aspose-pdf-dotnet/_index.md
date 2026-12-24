@@ -153,20 +153,20 @@ Klaar om deze kennis in de praktijk te brengen? Duik dieper in de materie door d
 
 ## FAQ-sectie
 
-1. **Wat is een N-Up-pagina-indeling?**
-   - Een methode om meerdere PDF-pagina's in een rasterformaat op één pagina te ordenen. Vaak gebruikt om ruimte te besparen of om samenvattingsdocumenten te maken.
-   
-2. **Kan ik Aspose.PDF gebruiken met andere programmeertalen?**
-   - Ja, Aspose.PDF ondersteunt verschillende talen, waaronder Java en Python.
+**Wat is een N-Up-pagina-indeling?**  
+Een methode om meerdere PDF-pagina's in een rasterformaat op één pagina te ordenen. Vaak gebruikt om ruimte te besparen of om samenvattingsdocumenten te maken.
 
-3. **Hoe los ik streamfouten op?**
-   - Zorg ervoor dat streams correct worden geopend en dat de bestandspaden correct zijn. Controleer de bestandsrechten als de problemen aanhouden.
+**Kan ik Aspose.PDF gebruiken met andere programmeertalen?**  
+Ja, Aspose.PDF ondersteunt verschillende talen, waaronder Java en Python.
 
-4. **Zit er een limiet aan het aantal pagina's bij N-Up-transformatie?**
-   - De limiet is afhankelijk van de geheugenbeperkingen; zorg voor efficiënte verwerking van grote documenten.
+**Hoe los ik streamfouten op?**  
+Zorg ervoor dat streams correct worden geopend en dat de bestandspaden correct zijn. Controleer de bestandsrechten als de problemen aanhouden.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**
-   - Bezoek de [Aspose GitHub-repository](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) voor codevoorbeelden en tutorials.
+**Zit er een limiet aan het aantal pagina's bij N-Up-transformatie?**  
+De limiet is afhankelijk van de geheugenbeperkingen; zorg voor efficiënte verwerking van grote documenten.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**  
+Bezoek de [Aspose GitHub-repository](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) voor codevoorbeelden en tutorials.
 
 ## Bronnen
 

@@ -152,17 +152,18 @@ In this tutorial, you've learned how to efficiently remove multiple tables from 
 Ready to take the next step? Explore other features of Aspose.PDF, such as adding or modifying content, to further enhance your applications.
 
 ## FAQ Section
-1. **How do I obtain a free trial license for Aspose.PDF?**
-   - Visit [Aspose's Release Page](https://releases.aspose.com/pdf/net/) to download and activate the free trial version.
 
-2. **Can I remove tables from all pages in one go?**
-   - Yes, iterate over each page using `pdfDocument.Pages` and apply the same logic for table removal.
+**How do I obtain a free trial license for Aspose.PDF?**  
+Visit [Aspose's Release Page](https://releases.aspose.com/pdf/net/) to download and activate the free trial version.
 
-3. **What should I do if my PDF files are too large?**
-   - Consider optimizing your workflow by processing smaller sections of the document at a time to conserve resources.
+**Can I remove tables from all pages in one go?**  
+Yes, iterate over each page using `pdfDocument.Pages` and apply the same logic for table removal.
 
-5. **Where can I find more advanced examples?**
-   - Explore [Aspose's Documentation](https://reference.aspose.com/pdf/net/) for detailed guides and code samples.
+**What should I do if my PDF files are too large?**  
+Consider optimizing your workflow by processing smaller sections of the document at a time to conserve resources.
+
+**Where can I find more advanced examples?**  
+Explore [Aspose's Documentation](https://reference.aspose.com/pdf/net/) for detailed guides and code samples.
 
 ## Resources
 - **Documentation**: Learn more about Aspose.PDF features at [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/).

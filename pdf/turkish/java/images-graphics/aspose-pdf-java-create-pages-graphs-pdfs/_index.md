@@ -156,16 +156,21 @@ Bu eğitimde, bir PDF belgesinde sayfalar oluşturmak ve özel yapılandırmalar
 Bu çözümleri projelerinize uygulamayı ve bunların belge işleme yeteneklerinizi nasıl dönüştürebileceğini görmenizi öneririz!
 
 ## SSS Bölümü
-1. **Java için Aspose.PDF nedir?**
-   - Geliştiricilerin Java kullanarak PDF dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
-2. **Aspose.PDF'de grafiğe nasıl metin eklerim?**
-   - Kullanın `TextFragment` Grafiklerinize metinsel açıklamalar veya etiketler eklemek için sınıf.
-3. **Kırmızı gibi temel seçeneklerin ötesinde renkleri özelleştirebilir miyim?**
-   - Evet, RGB parametrelerini kullanarak özel renk değerleri tanımlayabilirsiniz. `Color.fromRgb()` yöntem.
-4. **Şekil eklerken sık karşılaşılan hatalar nelerdir?**
-   - Boyutların sayfa sınırlarını aşmadığından emin olun ve tüm öğelerin belge yapısında doğru şekilde referanslandırıldığından emin olun.
-5. **Aspose.PDF için lisanslama işlemini nasıl yaparım?**
-   - Ücretsiz deneme, geçici lisans veya satın alma seçeneklerini edinmek için web sitelerindeki yönergeleri izleyin.
+
+**Java için Aspose.PDF nedir?**  
+Geliştiricilerin Java kullanarak PDF dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
+
+**Aspose.PDF'de grafiğe nasıl metin eklerim?**  
+Kullanın `TextFragment` Grafiklerinize metinsel açıklamalar veya etiketler eklemek için sınıf.
+
+**Kırmızı gibi temel seçeneklerin ötesinde renkleri özelleştirebilir miyim?**  
+Evet, RGB parametrelerini kullanarak özel renk değerleri tanımlayabilirsiniz. `Color.fromRgb()` yöntem.
+
+**Şekil eklerken sık karşılaşılan hatalar nelerdir?**  
+Boyutların sayfa sınırlarını aşmadığından emin olun ve tüm öğelerin belge yapısında doğru şekilde referanslandırıldığından emin olun.
+
+**Aspose.PDF için lisanslama işlemini nasıl yaparım?**  
+Ücretsiz deneme, geçici lisans veya satın alma seçeneklerini edinmek için web sitelerindeki yönergeleri izleyin.
 
 ## Kaynaklar
 - [Aspose.PDF Java Belgeleri](https://reference.aspose.com/pdf/java/)

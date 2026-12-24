@@ -195,20 +195,20 @@ Prêt à mettre ces connaissances en pratique ? Créez vos propres PDF interact
 
 ## Section FAQ
 
-1. **Comment ajouter plus de trois options dans un champ de bouton radio ?**
-   - Vous pouvez ajouter autant d'options que nécessaire en créant des options supplémentaires. `RadioButtonOptionField` instances et les ajouter au parent `RadioButtonField`.
+**Comment ajouter plus de trois options dans un champ de bouton radio ?**  
+Vous pouvez ajouter autant d'options que nécessaire en créant des options supplémentaires. `RadioButtonOptionField` instances et les ajouter au parent `RadioButtonField`.
 
-2. **Puis-je modifier l’apparence des boutons radio ?**
-   - Oui, vous pouvez personnaliser les couleurs et les largeurs des bordures à l’aide de propriétés telles que `Characteristics.Border`.
+**Puis-je modifier l’apparence des boutons radio ?**  
+Oui, vous pouvez personnaliser les couleurs et les largeurs des bordures à l’aide de propriétés telles que `Characteristics.Border`.
 
-3. **L'utilisation d'Aspose.PDF est-elle gratuite ?**
-   - Une version d'essai est disponible à des fins d'évaluation, mais une licence doit être achetée pour bénéficier de toutes les fonctionnalités.
+**L'utilisation d'Aspose.PDF est-elle gratuite ?**  
+Une version d'essai est disponible à des fins d'évaluation, mais une licence doit être achetée pour bénéficier de toutes les fonctionnalités.
 
-4. **Puis-je intégrer Aspose.PDF avec d’autres bibliothèques .NET ?**
-   - Absolument ! Aspose.PDF fonctionne parfaitement avec de nombreuses bibliothèques .NET populaires.
+**Puis-je intégrer Aspose.PDF avec d’autres bibliothèques .NET ?**  
+Absolument ! Aspose.PDF fonctionne parfaitement avec de nombreuses bibliothèques .NET populaires.
 
-5. **Que faire si les champs de mon formulaire PDF ne s’affichent pas correctement ?**
-   - Vérifiez les coordonnées et les dimensions de vos champs de boutons radio pour vous assurer qu'ils s'intègrent dans les limites de la page.
+**Que faire si les champs de mon formulaire PDF ne s’affichent pas correctement ?**  
+Vérifiez les coordonnées et les dimensions de vos champs de boutons radio pour vous assurer qu'ils s'intègrent dans les limites de la page.
 
 ## Ressources
 

@@ -154,20 +154,20 @@ As a next step, consider exploring more advanced features like creating or modif
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF on Linux?**
-   You can use .NET Core, which is cross-platform, to run your applications that include Aspose.PDF.
+**How do I install Aspose.PDF on Linux?**  
+You can use .NET Core, which is cross-platform, to run your applications that include Aspose.PDF.
 
-2. **Can I retrieve values from all form fields at once?**
-   Yes, iterate over the fields using `pdfForm.FieldNames` and apply similar techniques for each field.
+**Can I retrieve values from all form fields at once?**  
+Yes, iterate over the fields using `pdfForm.FieldNames` and apply similar techniques for each field.
 
-3. **What if my PDF form has nested or complex structures?**
-   Use advanced querying methods provided by Aspose.PDF to navigate through such complexities.
+**What if my PDF form has nested or complex structures?**  
+Use advanced querying methods provided by Aspose.PDF to navigate through such complexities.
 
-4. **How do I handle encrypted PDFs?**
-   You'll need to decrypt the document first using `pdfForm.Decrypt("password")`.
+**How do I handle encrypted PDFs?**  
+You'll need to decrypt the document first using `pdfForm.Decrypt("password")`.
 
-5. **Is there a way to update form field values with Aspose.PDF?**
-   Absolutely, use methods like `pdfForm.SetField("field_name", "new_value")` to modify existing fields.
+**Is there a way to update form field values with Aspose.PDF?**  
+Absolutely, use methods like `pdfForm.SetField("field_name", "new_value")` to modify existing fields.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

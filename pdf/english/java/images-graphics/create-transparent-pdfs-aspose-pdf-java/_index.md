@@ -183,20 +183,20 @@ You've learned how to create a PDF with transparent elements using Aspose.PDF fo
 
 ## FAQ Section
 
-1. **Can I use Aspose.PDF for Java without purchasing a license?**
-   - Yes, you can try the free trial version with limited functionality.
+**Can I use Aspose.PDF for Java without purchasing a license?**  
+Yes, you can try the free trial version with limited functionality.
 
-2. **How do I handle large PDF files in Java with Aspose.PDF?**
-   - Optimize resource usage and manage memory efficiently to handle larger documents.
+**How do I handle large PDF files in Java with Aspose.PDF?**  
+Optimize resource usage and manage memory efficiently to handle larger documents.
 
-3. **What are some common issues when setting up Aspose.PDF?**
-   - Ensure all dependencies are correctly added, and the environment is properly configured.
+**What are some common issues when setting up Aspose.PDF?**  
+Ensure all dependencies are correctly added, and the environment is properly configured.
 
-4. **Can I add transparency to images as well?**
-   - While this tutorial focuses on shapes and text, you can apply similar concepts to images using `ImageStamp`.
+**Can I add transparency to images as well?**  
+While this tutorial focuses on shapes and text, you can apply similar concepts to images using `ImageStamp`.
 
-5. **Where can I find more examples of using Aspose.PDF for Java?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and examples.
+**Where can I find more examples of using Aspose.PDF for Java?**  
+Visit the [Aspose documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose PDF Documentation](https://reference.aspose.com/pdf/java/).

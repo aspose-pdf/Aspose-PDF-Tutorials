@@ -143,20 +143,21 @@ Has aprendido a recortar una región de una página PDF y convertirla en una ima
 **Llamada a la acción:** ¡Pruebe implementar estas técnicas en sus proyectos para agilizar sus procesos de gestión documental!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los beneficios de utilizar Aspose.PDF para .NET?**
-   - Proporciona sólidas capacidades de manipulación de PDF, incluida conversión, edición y renderizado.
 
-2. **¿Cómo puedo gestionar documentos más grandes de manera eficiente con Aspose.PDF?**
-   - Considere procesar en fragmentos o lotes para administrar el uso de memoria de manera efectiva.
+**¿Cuáles son los beneficios de utilizar Aspose.PDF para .NET?**  
+Proporciona sólidas capacidades de manipulación de PDF, incluida conversión, edición y renderizado.
 
-3. **¿Puedo ajustar la resolución de las imágenes generadas a partir de un PDF?**
-   - Sí, usa el `Resolution` clase para especificar la configuración de calidad de imagen deseada.
+**¿Cómo puedo gestionar documentos más grandes de manera eficiente con Aspose.PDF?**  
+Considere procesar en fragmentos o lotes para administrar el uso de memoria de manera efectiva.
 
-4. **¿Cuál es la mejor práctica para gestionar licencias con Aspose.PDF?**
-   - Configure y valide su licencia al inicio de la ruta de ejecución de su aplicación.
+**¿Puedo ajustar la resolución de las imágenes generadas a partir de un PDF?**  
+Sí, usa el `Resolution` clase para especificar la configuración de calidad de imagen deseada.
 
-5. **¿Cómo puedo solucionar problemas al convertir archivos PDF a imágenes?**
-   - Verifique los registros de errores, asegúrese de que las rutas de archivos sean correctas y verifique que todos los recursos se administren adecuadamente (por ejemplo, transmisiones cerradas).
+**¿Cuál es la mejor práctica para gestionar licencias con Aspose.PDF?**  
+Configure y valide su licencia al inicio de la ruta de ejecución de su aplicación.
+
+**¿Cómo puedo solucionar problemas al convertir archivos PDF a imágenes?**  
+Verifique los registros de errores, asegúrese de que las rutas de archivos sean correctas y verifique que todos los recursos se administren adecuadamente (por ejemplo, transmisiones cerradas).
 
 ## Recursos
 Para mayor exploración y soporte:

@@ -152,20 +152,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET bestimmte
 
 ## FAQ-Bereich
 
-1. **Kann ich mit Aspose.PDF nicht-sequenzielle Seiten extrahieren?**
-   - Ja, Sie können mehrere Seitenbereiche mit einem einzigen Aufruf angeben, indem Sie die `Extract` Methodenparameter entsprechend.
-   
-2. **Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**
-   - Überwachen Sie die Speichernutzung und erwägen Sie die Aufteilung der Verarbeitung in kleinere Aufgaben, um die Leistung zu optimieren.
+**Kann ich mit Aspose.PDF nicht-sequenzielle Seiten extrahieren?**  
+Ja, Sie können mehrere Seitenbereiche mit einem einzigen Aufruf angeben, indem Sie die `Extract` Methodenparameter entsprechend.
 
-3. **Gibt es kostenlosen Support für Aspose.PDF-Benutzer?**
-   - Ja, Sie können auf Community-Foren und die [offizielle Support-Seite](https://forum.aspose.com/c/pdf/10) um Hilfe.
+**Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**  
+Überwachen Sie die Speichernutzung und erwägen Sie die Aufteilung der Verarbeitung in kleinere Aufgaben, um die Leistung zu optimieren.
 
-4. **Was sind einige Alternativen zu Aspose.PDF für .NET?**
-   - Ziehen Sie Bibliotheken wie iTextSharp oder PDFsharp in Betracht, wenn Sie nach kostenlosen oder Open-Source-Optionen suchen, obwohl diese möglicherweise nicht alle Funktionen von Aspose.PDF bieten.
+**Gibt es kostenlosen Support für Aspose.PDF-Benutzer?**  
+Ja, Sie können auf Community-Foren und die [offizielle Support-Seite](https://forum.aspose.com/c/pdf/10) um Hilfe.
 
-5. **Kann ich Seiten aus passwortgeschützten PDFs extrahieren?**
-   - Ja, Aspose.PDF unterstützt das Extrahieren von Seiten aus verschlüsselten Dokumenten. Stellen Sie einfach sicher, dass Sie den richtigen Entschlüsselungsschlüssel oder das richtige Kennwort zur Hand haben.
+**Was sind einige Alternativen zu Aspose.PDF für .NET?**  
+Ziehen Sie Bibliotheken wie iTextSharp oder PDFsharp in Betracht, wenn Sie nach kostenlosen oder Open-Source-Optionen suchen, obwohl diese möglicherweise nicht alle Funktionen von Aspose.PDF bieten.
+
+**Kann ich Seiten aus passwortgeschützten PDFs extrahieren?**  
+Ja, Aspose.PDF unterstützt das Extrahieren von Seiten aus verschlüsselten Dokumenten. Stellen Sie einfach sicher, dass Sie den richtigen Entschlüsselungsschlüssel oder das richtige Kennwort zur Hand haben.
 
 ## Ressourcen
 

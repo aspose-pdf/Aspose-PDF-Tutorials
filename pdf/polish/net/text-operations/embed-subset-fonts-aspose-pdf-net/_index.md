@@ -151,16 +151,21 @@ Aby zapewnić optymalną wydajność pracy z Aspose.PDF:
 Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zarządzać czcionkami w plikach PDF za pomocą Aspose.PDF dla .NET. Teraz jesteś przygotowany, aby zapewnić spójną prezentację i zoptymalizowane rozmiary plików na różnych platformach. Aby uzyskać dalsze informacje, rozważ zanurzenie się w [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Sekcja FAQ
-1. **Czym jest podzbiór czcionek?**
-   Podział czcionek polega na osadzeniu tylko części czcionki potrzebnej w dokumencie, by zmniejszyć jego rozmiar.
-2. **Czy mogę utworzyć podzbiory czcionek w plikach PDF, które nie są osadzone?**
-   Tak, używając `SubsetAllFonts` strategia będzie obejmować czcionki nieosadzone jako podzbiory.
-3. **W jaki sposób Aspose.PDF obsługuje różne typy czcionek?**
-   Obsługuje m.in. czcionki TrueType, OpenType i Type1.
-4. **Co zrobić, jeśli czcionka nie jest osadzona prawidłowo?**
-   Sprawdź dostępność czcionki i upewnij się, że masz odpowiednie uprawnienia.
-5. **Czy istnieje wsparcie dla niestandardowych katalogów czcionek?**
-   Tak, Aspose.PDF może uzyskać dostęp do niestandardowych katalogów czcionek określonych podczas konfiguracji.
+
+**Czym jest podzbiór czcionek?**  
+Podział czcionek polega na osadzeniu tylko części czcionki potrzebnej w dokumencie, by zmniejszyć jego rozmiar.
+
+**Czy mogę utworzyć podzbiory czcionek w plikach PDF, które nie są osadzone?**  
+Tak, używając `SubsetAllFonts` strategia będzie obejmować czcionki nieosadzone jako podzbiory.
+
+**W jaki sposób Aspose.PDF obsługuje różne typy czcionek?**  
+Obsługuje m.in. czcionki TrueType, OpenType i Type1.
+
+**Co zrobić, jeśli czcionka nie jest osadzona prawidłowo?**  
+Sprawdź dostępność czcionki i upewnij się, że masz odpowiednie uprawnienia.
+
+**Czy istnieje wsparcie dla niestandardowych katalogów czcionek?**  
+Tak, Aspose.PDF może uzyskać dostęp do niestandardowych katalogów czcionek określonych podczas konfiguracji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

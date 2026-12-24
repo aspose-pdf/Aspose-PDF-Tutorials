@@ -132,16 +132,20 @@ Becerilerinizi daha da geliştirmek için Aspose.PDF tarafından sunulan özelli
   
 ## SSS Bölümü
 
-1. **Birden fazla alanı aynı anda taşıyabilir miyim?**
-   - Evet, bir alan koleksiyonu üzerinde yineleme yaparak konumlarını tek seferde ayarlayabilirsiniz.
-2. **Peki ya yeni pozisyon sayfa sınırlarının dışındaysa?**
-   - Düzen sorunlarını önlemek için koordinatlarınızın PDF sayfasının boyutları içerisinde olduğundan emin olun.
-3. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   - Kullanmak `Document.Decrypt()` Değişiklik yapmadan önce erişim haklarınız varsa.
-4. **Başka yazılımlarda oluşturulmuş PDF'lerle bu yapılabilir mi?**
-   - Evet, Aspose.PDF çeşitli uygulamalardan gelen geniş yelpazedeki PDF formatlarını destekler.
-5. **Saha pozisyonlarını geri almak mümkün müdür?**
-   - Orijinal koordinatları takip edin veya gerekirse değişiklikleri geri almak için sürümleri kaydedin.
+**Birden fazla alanı aynı anda taşıyabilir miyim?**  
+Evet, bir alan koleksiyonu üzerinde yineleme yaparak konumlarını tek seferde ayarlayabilirsiniz.
+
+**Peki ya yeni pozisyon sayfa sınırlarının dışındaysa?**  
+Düzen sorunlarını önlemek için koordinatlarınızın PDF sayfasının boyutları içerisinde olduğundan emin olun.
+
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+Kullanmak `Document.Decrypt()` Değişiklik yapmadan önce erişim haklarınız varsa.
+
+**Başka yazılımlarda oluşturulmuş PDF'lerle bu yapılabilir mi?**  
+Evet, Aspose.PDF çeşitli uygulamalardan gelen geniş yelpazedeki PDF formatlarını destekler.
+
+**Saha pozisyonlarını geri almak mümkün müdür?**  
+Orijinal koordinatları takip edin veya gerekirse değişiklikleri geri almak için sürümleri kaydedin.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

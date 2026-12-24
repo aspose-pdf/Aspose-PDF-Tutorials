@@ -169,16 +169,21 @@ Het maken en configureren van getagde PDF's met Aspose.PDF voor Java verbetert d
 De volgende stappen omvatten het experimenteren met geavanceerdere functies van Aspose.PDF of het integreren ervan in grotere projecten. Ontdek aanvullende bronnen en forums om uw kennis te vergroten.
 
 ## FAQ-sectie
-1. **Wat is een getagde PDF?**
-   - Een getagde PDF bevat gestructureerde informatie die de toegankelijkheid voor schermlezers vergroot.
-2. **Hoe verkrijg ik een tijdelijke Aspose.PDF-licentie?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
-3. **Kan ik Aspose.PDF gebruiken met andere programmeertalen?**
-   - Ja, Aspose.PDF is beschikbaar voor .NET en C++. Raadpleeg hun documentatie voor meer informatie.
-4. **Wat zijn de voordelen van het gebruik van Aspose.PDF?**
-   - Het biedt robuuste PDF-manipulatiemogelijkheden met de nadruk op toegankelijkheid en gebruiksgemak.
-5. **Hoe los ik problemen met Aspose.PDF in Java op?**
-   - Gebruik de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor ondersteuning en tips voor probleemoplossing.
+
+**Wat is een getagde PDF?**  
+Een getagde PDF bevat gestructureerde informatie die de toegankelijkheid voor schermlezers vergroot.
+
+**Hoe verkrijg ik een tijdelijke Aspose.PDF-licentie?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+
+**Kan ik Aspose.PDF gebruiken met andere programmeertalen?**  
+Ja, Aspose.PDF is beschikbaar voor .NET en C++. Raadpleeg hun documentatie voor meer informatie.
+
+**Wat zijn de voordelen van het gebruik van Aspose.PDF?**  
+Het biedt robuuste PDF-manipulatiemogelijkheden met de nadruk op toegankelijkheid en gebruiksgemak.
+
+**Hoe los ik problemen met Aspose.PDF in Java op?**  
+Gebruik de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor ondersteuning en tips voor probleemoplossing.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/)

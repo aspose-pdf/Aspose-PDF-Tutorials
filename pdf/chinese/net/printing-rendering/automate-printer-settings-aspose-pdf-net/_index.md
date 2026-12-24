@@ -128,16 +128,21 @@ viewer.RenderingOptions.SystemFontsNativeRendering = true;
 准备好掌控您的打印流程了吗？通过尝试提供的代码示例进行更深入的探索，并探索更多 Aspose.PDF 功能！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.PDF for .NET？**
-   - 使用 .NET CLI、包管理器或 NuGet 包管理器 UI 添加库。
-2. **我可以不使用打印机对话框直接打印到文件吗？**
-   - 是的，配置 `PrintToFile` 在 PrinterSettings 中指定输出文件名。
-3. **什么是原生字体渲染？**
-   - 它可以使用系统的默认设置来呈现字体，以获得更好的兼容性和外观。
-4. **如何高效地处理大型 PDF 文件？**
-   - 通过仔细管理内存并在不再需要时处置对象来优化资源使用。
-5. **在哪里可以找到有关 Aspose.PDF for .NET 的更多资源？**
-   - 访问 [Aspose.PDF文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
+
+**如何安装 Aspose.PDF for .NET？**  
+使用 .NET CLI、包管理器或 NuGet 包管理器 UI 添加库。
+
+**我可以不使用打印机对话框直接打印到文件吗？**  
+是的，配置 `PrintToFile` 在 PrinterSettings 中指定输出文件名。
+
+**什么是原生字体渲染？**  
+它可以使用系统的默认设置来呈现字体，以获得更好的兼容性和外观。
+
+**如何高效地处理大型 PDF 文件？**  
+通过仔细管理内存并在不再需要时处置对象来优化资源使用。
+
+**在哪里可以找到有关 Aspose.PDF for .NET 的更多资源？**  
+访问 [Aspose.PDF文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
 
 ## 资源
 - 文档： [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

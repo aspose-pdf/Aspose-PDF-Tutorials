@@ -138,16 +138,21 @@ You now have the knowledge to add file attachment annotations in PDFs using Aspo
 To continue exploring, consider integrating this solution with other systems or experimenting with additional annotation types provided by Aspose.PDF. Visit the [Aspose documentation](https://reference.aspose.com/pdf/net/) for more insights.
 
 ## FAQ Section
-1. **What is the purpose of file attachment annotations in PDFs?**
-   - They allow embedding supplementary files directly within a document, enhancing usability and context.
-2. **How can I customize the icon used for file attachments?**
-   - Specify an icon type when calling `CreateFileAttachment`. Options include "Paperclip" among others.
-3. **Can I attach multiple files to a single PDF page?**
-   - Yes, by repeating the annotation creation process with different parameters.
-4. **What are some common issues when using Aspose.PDF for .NET?**
-   - Incorrect file paths and incompatible library versions can cause errors.
-5. **How do I handle large PDFs efficiently with Aspose.PDF?**
-   - Consider memory management practices and optimize your code to handle large files smoothly.
+
+**What is the purpose of file attachment annotations in PDFs?**  
+They allow embedding supplementary files directly within a document, enhancing usability and context.
+
+**How can I customize the icon used for file attachments?**  
+Specify an icon type when calling `CreateFileAttachment`. Options include "Paperclip" among others.
+
+**Can I attach multiple files to a single PDF page?**  
+Yes, by repeating the annotation creation process with different parameters.
+
+**What are some common issues when using Aspose.PDF for .NET?**  
+Incorrect file paths and incompatible library versions can cause errors.
+
+**How do I handle large PDFs efficiently with Aspose.PDF?**  
+Consider memory management practices and optimize your code to handle large files smoothly.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/pdf/net/)

@@ -132,16 +132,22 @@ Dzięki opanowaniu Aspose.PDF .NET do modyfikowania pól formularzy PDF możesz 
 
 **Następne kroki**: Spróbuj zintegrować to rozwiązanie z większą aplikacją lub zapoznaj się z dodatkowymi funkcjami, takimi jak scalanie plików PDF lub dodawanie zabezpieczeń.
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programowe zarządzanie plikami PDF w środowiskach .NET.
-2. **Czy mogę używać Aspose.PDF na systemie Linux lub macOS?**
-   - Tak, dzięki zgodności z platformą .NET Core, co umożliwia tworzenie oprogramowania międzyplatformowego.
-3. **Jak radzić sobie z błędami podczas modyfikowania pól formularza?**
-   - Zaimplementuj bloki try-catch, aby sprawnie zarządzać wyjątkami i rejestrować błędy w celu debugowania.
-4. **Czy liczba pól formularza, które mogę modyfikować, jest ograniczona?**
-   - Nie ma sztywnego limitu; wydajność może się różnić w zależności od zasobów systemowych.
-5. **Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**
-   - Tak, pod warunkiem, że masz dostęp do klucza deszyfrującego lub hasła.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programowe zarządzanie plikami PDF w środowiskach .NET.
+
+**Czy mogę używać Aspose.PDF na systemie Linux lub macOS?**  
+Tak, dzięki zgodności z platformą .NET Core, co umożliwia tworzenie oprogramowania międzyplatformowego.
+
+**Jak radzić sobie z błędami podczas modyfikowania pól formularza?**  
+Zaimplementuj bloki try-catch, aby sprawnie zarządzać wyjątkami i rejestrować błędy w celu debugowania.
+
+**Czy liczba pól formularza, które mogę modyfikować, jest ograniczona?**  
+Nie ma sztywnego limitu; wydajność może się różnić w zależności od zasobów systemowych.
+
+**Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**  
+Tak, pod warunkiem, że masz dostęp do klucza deszyfrującego lub hasła.
+
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Pobierz Aspose.PDF dla .NET](https://releases.aspose.com/pdf/net/)

@@ -125,16 +125,21 @@ if (doc != null) {
 
 ## قسم الأسئلة المتكررة
 ### أسئلة شائعة حول تحويل PDF باستخدام Aspose.PDF Java
-1. **What formats can I convert a PDF into using Aspose.PDF?**  
-   - يمكنك تحويل ملفات PDF إلى صيغ متعددة بما فيها MobiXML وHTML وغيرها.  
-2. **How do I handle large files when converting to MobiXML?**  
-   - فكر في المعالجة على دفعات وراقب موارد النظام عن كثب.  
-3. **Is it possible to convert without a license?**  
-   - نعم، ولكن مع قيود مثل علامات مائية للتقييم على الناتج.  
-4. **Can this process be automated for multiple files?**  
-   - بالتأكيد! استخدم سكريبتات أو دمجها في عمليات دفعة للتنفيذ الآلي.  
-5. **What if I encounter memory issues during conversion?**  
-   - حرّر كائنات Document فورًا وحسّن بيئة Java الخاصة بك.
+
+**What formats can I convert a PDF into using Aspose.PDF?**  
+يمكنك تحويل ملفات PDF إلى صيغ متعددة بما فيها MobiXML وHTML وغيرها.  
+
+**How do I handle large files when converting to MobiXML?**  
+فكر في المعالجة على دفعات وراقب موارد النظام عن كثب.  
+
+**Is it possible to convert without a license?**  
+نعم، ولكن مع قيود مثل علامات مائية للتقييم على الناتج.  
+
+**Can this process be automated for multiple files?**  
+بالتأكيد! استخدم سكريبتات أو دمجها في عمليات دفعة للتنفيذ الآلي.  
+
+**What if I encounter memory issues during conversion?**  
+حرّر كائنات Document فورًا وحسّن بيئة Java الخاصة بك.
 
 ## أسئلة متكررة إضافية
 **س: كيف يختلف الترخيص المؤقت aspose pdf عن الترخيص الكامل؟**  

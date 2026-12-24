@@ -153,16 +153,21 @@ Vous maîtrisez désormais l'ajout de tampons de page à vos documents PDF avec 
 - Explorez d’autres fonctionnalités telles que les annotations de texte ou le remplissage de formulaires.
 
 ## FAQ
-1. **Que faire si mon tampon apparaît flou ?**
-   - Assurez-vous que le PDF source est en haute résolution pour plus de clarté.
-2. **Puis-je utiliser cette fonctionnalité dans une application Web ?**
-   - Oui, Aspose.PDF prend en charge les applications Java côté serveur.
-3. **Comment gérer plusieurs pages ?**
-   - Utilisez des boucles pour appliquer des tampons sur plusieurs pages selon vos besoins.
-4. **Existe-t-il un support pour les caractères non anglais ?**
-   - Aspose.PDF prend entièrement en charge Unicode, garantissant la compatibilité avec divers jeux de caractères.
-5. **Quels sont les coûts de licence ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour les détails des prix.
+
+**Que faire si mon tampon apparaît flou ?**  
+Assurez-vous que le PDF source est en haute résolution pour plus de clarté.
+
+**Puis-je utiliser cette fonctionnalité dans une application Web ?**  
+Oui, Aspose.PDF prend en charge les applications Java côté serveur.
+
+**Comment gérer plusieurs pages ?**  
+Utilisez des boucles pour appliquer des tampons sur plusieurs pages selon vos besoins.
+
+**Existe-t-il un support pour les caractères non anglais ?**  
+Aspose.PDF prend entièrement en charge Unicode, garantissant la compatibilité avec divers jeux de caractères.
+
+**Quels sont les coûts de licence ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour les détails des prix.
 
 ## Ressources
 Pour plus de lectures et d'outils, reportez-vous à :

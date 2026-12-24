@@ -182,20 +182,20 @@ Gotowy na głębsze zanurzenie? Wdróż te techniki w swoim kolejnym projekcie l
 
 ## Sekcja FAQ
 
-1. **Jak zmienić kolor prostokąta?**
-   - Modyfikuj `FillColor` własność `Rectangle` obiekt o dowolnym pożądanym kolorze za pomocą `Color.Red`, `Color.Blue`itd.
+**Jak zmienić kolor prostokąta?**  
+Modyfikuj `FillColor` własność `Rectangle` obiekt o dowolnym pożądanym kolorze za pomocą `Color.Red`, `Color.Blue`itd.
 
-2. **Za co odpowiada Z-Index w Aspose.PDF?**
-   - Indeks Z określa kolejność warstwowania kształtów na stronie pliku PDF, przy czym wyższe wartości pojawiają się nad niższymi.
+**Za co odpowiada Z-Index w Aspose.PDF?**  
+Indeks Z określa kolejność warstwowania kształtów na stronie pliku PDF, przy czym wyższe wartości pojawiają się nad niższymi.
 
-3. **Czy mogę dodać do pliku PDF tekst i prostokąty?**
-   - Tak, użyj `TextFragment` Lub `TextBuilder` Klasy umożliwiające umieszczanie i dostosowywanie tekstu w dokumencie.
+**Czy mogę dodać do pliku PDF tekst i prostokąty?**  
+Tak, użyj `TextFragment` Lub `TextBuilder` Klasy umożliwiające umieszczanie i dostosowywanie tekstu w dokumencie.
 
-4. **Czy za pomocą Aspose.PDF można zapisać plik PDF w różnych formatach?**
-   - Oczywiście, Aspose.PDF obsługuje konwersję do formatów takich jak HTML, obrazy (JPEG/PNG) i inne.
+**Czy za pomocą Aspose.PDF można zapisać plik PDF w różnych formatach?**  
+Oczywiście, Aspose.PDF obsługuje konwersję do formatów takich jak HTML, obrazy (JPEG/PNG) i inne.
 
-5. **Jak poradzić sobie z przetwarzaniem dużych plików PDF za pomocą Aspose.PDF?**
-   - Stosuj techniki przetwarzania wsadowego i ostrożnie zarządzaj zasobami, aby uniknąć problemów z przepełnieniem pamięci.
+**Jak poradzić sobie z przetwarzaniem dużych plików PDF za pomocą Aspose.PDF?**  
+Stosuj techniki przetwarzania wsadowego i ostrożnie zarządzaj zasobami, aby uniknąć problemów z przepełnieniem pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://docs.aspose.com/pdf/net/)

@@ -136,16 +136,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak pobierać i manipulować adnota
 **Następne kroki**: Eksperymentuj z różnymi typami adnotacji lub poznaj inne funkcje programu Aspose.PDF, takie jak konwersja plików PDF do innych formatów.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF?**
-   - Aspose.PDF for Java to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF w aplikacjach Java bez konieczności korzystania z programu Adobe Acrobat.
-2. **Czy mogę pobierać adnotacje ze wszystkich typów plików PDF?**
-   - Tak, jeśli plik PDF zawiera adnotacje obsługiwane przez Aspose.PDF, można je pobrać programowo.
-3. **Jak obsługiwać różne typy adnotacji?**
-   - Użyj określonych klas, takich jak `TextAnnotation` aby uzyskać adnotacje tekstowe lub zapoznać się z innymi typami adnotacji udostępnionymi w bibliotece.
-4. **Czy liczba adnotacji, które mogę przetworzyć, jest ograniczona?**
-   - Podstawowym ograniczeniem jest pojemność pamięci systemu, zwłaszcza w przypadku bardzo dużych plików PDF.
-5. **Czy mogę używać Aspose.PDF bez zakupu licencji?**
-   - Tak, ale napotkasz ograniczenia, takie jak stosowanie znaku wodnego w plikach wyjściowych i ograniczenia dotyczące liczby przetwarzanych stron.
+
+**Czym jest Aspose.PDF?**  
+Aspose.PDF for Java to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF w aplikacjach Java bez konieczności korzystania z programu Adobe Acrobat.
+
+**Czy mogę pobierać adnotacje ze wszystkich typów plików PDF?**  
+Tak, jeśli plik PDF zawiera adnotacje obsługiwane przez Aspose.PDF, można je pobrać programowo.
+
+**Jak obsługiwać różne typy adnotacji?**  
+Użyj określonych klas, takich jak `TextAnnotation` aby uzyskać adnotacje tekstowe lub zapoznać się z innymi typami adnotacji udostępnionymi w bibliotece.
+
+**Czy liczba adnotacji, które mogę przetworzyć, jest ograniczona?**  
+Podstawowym ograniczeniem jest pojemność pamięci systemu, zwłaszcza w przypadku bardzo dużych plików PDF.
+
+**Czy mogę używać Aspose.PDF bez zakupu licencji?**  
+Tak, ale napotkasz ograniczenia, takie jak stosowanie znaku wodnego w plikach wyjściowych i ograniczenia dotyczące liczby przetwarzanych stron.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

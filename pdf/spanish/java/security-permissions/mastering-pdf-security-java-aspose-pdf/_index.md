@@ -183,20 +183,20 @@ Experimente con diferentes configuraciones de privilegios y explore la extensa d
 
 ### Preguntas frecuentes
 
-1. **¿Qué es DocumentPrivilege?**
-   - Es una clase en Aspose.PDF que le permite definir qué acciones están permitidas en un documento PDF.
+**¿Qué es DocumentPrivilege?**  
+Es una clase en Aspose.PDF que le permite definir qué acciones están permitidas en un documento PDF.
 
-2. **¿Puedo permitir que usuarios específicos accedan a ciertas partes de un PDF?**
-   - Sí, estableciendo privilegios apropiados y utilizando funciones de protección con contraseña.
+**¿Puedo permitir que usuarios específicos accedan a ciertas partes de un PDF?**  
+Sí, estableciendo privilegios apropiados y utilizando funciones de protección con contraseña.
 
-3. **¿Cómo manejo los errores al aplicar privilegios?**
-   - Compruebe si hay excepciones durante el `bindPdf` o `setPrivilege` operaciones y asegúrese de que las rutas de sus archivos sean correctas.
+**¿Cómo manejo los errores al aplicar privilegios?**  
+Compruebe si hay excepciones durante el `bindPdf` o `setPrivilege` operaciones y asegúrese de que las rutas de sus archivos sean correctas.
 
-4. **¿Es posible cambiar los permisos después de compartir un documento?**
-   - Sí, pero necesitarás establecer los permisos adecuados inicialmente o modificarlos usando las funciones de Aspose.PDF.
+**¿Es posible cambiar los permisos después de compartir un documento?**  
+Sí, pero necesitarás establecer los permisos adecuados inicialmente o modificarlos usando las funciones de Aspose.PDF.
 
-5. **¿Cómo afecta la configuración de privilegios al tamaño del PDF?**
-   - La configuración de privilegios no afecta significativamente el tamaño del archivo; modifican principalmente los metadatos.
+**¿Cómo afecta la configuración de privilegios al tamaño del PDF?**  
+La configuración de privilegios no afecta significativamente el tamaño del archivo; modifican principalmente los metadatos.
 
 ## Recursos
 

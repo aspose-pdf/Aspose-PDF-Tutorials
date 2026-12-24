@@ -146,16 +146,21 @@ Du har lärt dig hur man konverterar PDF-dokument till HTML med hjälp av Aspose
 - Utforska ytterligare funktioner i Aspose.PDF för att förbättra ditt programs kapacitet.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF?**
-   - Ett .NET-bibliotek för att skapa, bearbeta och konvertera PDF-filer.
-2. **Kan jag konvertera stora PDF-filer effektivt?**
-   - Ja, att använda strömutdata hjälper till att hantera minnesanvändningen effektivt.
-3. **Hur hanterar jag teckensnitt under konvertering?**
-   - Använda `HtmlSaveOptions.FontSavingModes` för att kontrollera inbäddning av teckensnitt.
-4. **Vad händer om min HTML-utdata inte renderas korrekt?**
-   - Kontrollera din `HtmlSaveOptions` inställningar och se till att sökvägarna är korrekta.
-5. **Är Aspose.PDF fri att använda för kommersiella ändamål?**
-   - En testversion finns tillgänglig; för alla funktioner krävs en licens.
+
+**Vad är Aspose.PDF?**  
+Ett .NET-bibliotek för att skapa, bearbeta och konvertera PDF-filer.
+
+**Kan jag konvertera stora PDF-filer effektivt?**  
+Ja, att använda strömutdata hjälper till att hantera minnesanvändningen effektivt.
+
+**Hur hanterar jag teckensnitt under konvertering?**  
+Använda `HtmlSaveOptions.FontSavingModes` för att kontrollera inbäddning av teckensnitt.
+
+**Vad händer om min HTML-utdata inte renderas korrekt?**  
+Kontrollera din `HtmlSaveOptions` inställningar och se till att sökvägarna är korrekta.
+
+**Är Aspose.PDF fri att använda för kommersiella ändamål?**  
+En testversion finns tillgänglig; för alla funktioner krävs en licens.
 
 ## Resurser
 - [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

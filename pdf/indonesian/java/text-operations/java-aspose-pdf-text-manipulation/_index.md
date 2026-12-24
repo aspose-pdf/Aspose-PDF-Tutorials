@@ -169,20 +169,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanipulasi teks PDF 
 
 ## Bagian FAQ
 
-1. **Berapa versi JDK minimum yang diperlukan untuk Aspose.PDF?**
-   - JDK 8 atau lebih tinggi direkomendasikan untuk kompatibilitas.
+**Berapa versi JDK minimum yang diperlukan untuk Aspose.PDF?**  
+JDK 8 atau lebih tinggi direkomendasikan untuk kompatibilitas.
 
-2. **Bagaimana cara mendapatkan lisensi uji coba gratis?**
-   - Mengunjungi [Halaman Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/java/) untuk memulai.
+**Bagaimana cara mendapatkan lisensi uji coba gratis?**  
+Mengunjungi [Halaman Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/java/) untuk memulai.
 
-3. **Dapatkah saya memproses berkas PDF besar secara efisien dengan Aspose.PDF?**
-   - Ya, mengoptimalkan penggunaan memori dan hanya memproses bagian yang diperlukan dapat meningkatkan kinerja.
+**Dapatkah saya memproses berkas PDF besar secara efisien dengan Aspose.PDF?**  
+Ya, mengoptimalkan penggunaan memori dan hanya memproses bagian yang diperlukan dapat meningkatkan kinerja.
 
-4. **Apa saja masalah umum selama penggantian teks dalam PDF?**
-   - Pastikan halaman yang benar ditargetkan; verifikasi ketersediaan font untuk menghindari pengecualian.
+**Apa saja masalah umum selama penggantian teks dalam PDF?**  
+Pastikan halaman yang benar ditargetkan; verifikasi ketersediaan font untuk menghindari pengecualian.
 
-5. **Bagaimana cara memperbarui proyek Maven atau Gradle saya dengan versi baru Aspose.PDF?**
-   - Perbarui tag versi dependensi di berkas konfigurasi Anda sebagaimana mestinya.
+**Bagaimana cara memperbarui proyek Maven atau Gradle saya dengan versi baru Aspose.PDF?**  
+Perbarui tag versi dependensi di berkas konfigurasi Anda sebagaimana mestinya.
 
 ## Sumber daya
 

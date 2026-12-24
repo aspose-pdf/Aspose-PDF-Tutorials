@@ -137,20 +137,20 @@ För att fortsätta utforska vad Aspose.PDF har att erbjuda, överväg att förd
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF?**
-   - Ett kraftfullt bibliotek för att hantera PDF-dokument programmatiskt i .NET-miljöer.
-   
-2. **Hur installerar jag Aspose.PDF?**
-   - Använd pakethanteraren eller NuGet-gränssnittet enligt beskrivningen ovan för att lägga till den i ditt projekt.
+**Vad är Aspose.PDF?**  
+Ett kraftfullt bibliotek för att hantera PDF-dokument programmatiskt i .NET-miljöer.
 
-3. **Kan jag använda rundade hörn med andra bordsstilar?**
-   - Ja, du kan kombinera rundade hörn med olika kantstilar och färger för mer anpassade designer.
+**Hur installerar jag Aspose.PDF?**  
+Använd pakethanteraren eller NuGet-gränssnittet enligt beskrivningen ovan för att lägga till den i ditt projekt.
 
-4. **Vilka är några bästa prestandatips när du använder Aspose.PDF?**
-   - Kassera föremål snabbt och utnyttja inbyggda funktioner för att hantera komplexa operationer effektivt.
+**Kan jag använda rundade hörn med andra bordsstilar?**  
+Ja, du kan kombinera rundade hörn med olika kantstilar och färger för mer anpassade designer.
 
-5. **Krävs en licens för all användning av Aspose.PDF?**
-   - En gratis provperiod räcker för den första utforskningen, men en betald licens krävs för produktionsanvändning.
+**Vilka är några bästa prestandatips när du använder Aspose.PDF?**  
+Kassera föremål snabbt och utnyttja inbyggda funktioner för att hantera komplexa operationer effektivt.
+
+**Krävs en licens för all användning av Aspose.PDF?**  
+En gratis provperiod räcker för den första utforskningen, men en betald licens krävs för produktionsanvändning.
 
 ## Resurser
 

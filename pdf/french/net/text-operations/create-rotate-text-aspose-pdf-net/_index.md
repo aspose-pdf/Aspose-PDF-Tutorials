@@ -195,20 +195,20 @@ Dans ce tutoriel, vous avez appris à créer et manipuler du texte dans des PDF 
 
 ## Section FAQ
 
-1. **Comment puis-je changer le style de police ?**
-   - Utiliser `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` pour définir un nouveau style de police.
+**Comment puis-je changer le style de police ?**  
+Utiliser `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` pour définir un nouveau style de police.
 
-2. **Que faire si mon texte ne s'affiche pas correctement ?**
-   - Assurez-vous que toutes les polices requises sont installées et accessibles par votre application.
+**Que faire si mon texte ne s'affiche pas correctement ?**  
+Assurez-vous que toutes les polices requises sont installées et accessibles par votre application.
 
-3. **Puis-je utiliser Aspose.PDF pour le traitement par lots ?**
-   - Oui, concevez votre solution pour gérer efficacement plusieurs documents à l’aide de boucles ou d’un traitement parallèle.
+**Puis-je utiliser Aspose.PDF pour le traitement par lots ?**  
+Oui, concevez votre solution pour gérer efficacement plusieurs documents à l’aide de boucles ou d’un traitement parallèle.
 
-4. **Existe-t-il un support pour différentes versions PDF ?**
-   - Aspose.PDF prend en charge diverses normes PDF ; assurez la compatibilité en spécifiant la version souhaitée lors de la création du document si nécessaire.
+**Existe-t-il un support pour différentes versions PDF ?**  
+Aspose.PDF prend en charge diverses normes PDF ; assurez la compatibilité en spécifiant la version souhaitée lors de la création du document si nécessaire.
 
-5. **Comment obtenir un permis temporaire ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un et supprimer les limitations d'essai.
+**Comment obtenir un permis temporaire ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un et supprimer les limitations d'essai.
 
 ## Ressources
 - **Documentation**: Explorez la documentation complète de l'API sur [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/).

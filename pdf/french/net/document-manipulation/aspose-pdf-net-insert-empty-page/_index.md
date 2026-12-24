@@ -143,16 +143,20 @@ Prêt à l'essayer ? Rendez-vous sur [Documentation Aspose](https://reference.as
 
 ## Section FAQ
 
-1. **Puis-je insérer plusieurs pages vides à la fois ?**
-   - Oui, utilisez une boucle pour appeler `Insert()` pour chaque page que vous souhaitez ajouter.
-2. **Que faire si l'index est hors de portée lors de l'insertion d'une page ?**
-   - Assurez-vous que votre index ne dépasse pas le nombre actuel de pages plus un.
-3. **Comment gérer les exceptions lors de la manipulation de PDF ?**
-   - Implémentez des blocs try-catch autour des opérations Aspose pour gérer correctement les erreurs d'exécution.
-4. **Existe-t-il une limite au nombre de pages que je peux insérer dans un PDF ?**
-   - Il n'y a pas de limite prédéfinie, mais les performances peuvent se dégrader avec des documents très volumineux.
-5. **Puis-je supprimer des pages à l'aide d'Aspose.PDF ?**
-   - Oui, utilisez `pdfDocument1.Pages.Delete(int pageNumber)` pour supprimer les pages indésirables.
+**Puis-je insérer plusieurs pages vides à la fois ?**  
+Oui, utilisez une boucle pour appeler `Insert()` pour chaque page que vous souhaitez ajouter.
+
+**Que faire si l'index est hors de portée lors de l'insertion d'une page ?**  
+Assurez-vous que votre index ne dépasse pas le nombre actuel de pages plus un.
+
+**Comment gérer les exceptions lors de la manipulation de PDF ?**  
+Implémentez des blocs try-catch autour des opérations Aspose pour gérer correctement les erreurs d'exécution.
+
+**Existe-t-il une limite au nombre de pages que je peux insérer dans un PDF ?**  
+Il n'y a pas de limite prédéfinie, mais les performances peuvent se dégrader avec des documents très volumineux.
+
+**Puis-je supprimer des pages à l'aide d'Aspose.PDF ?**  
+Oui, utilisez `pdfDocument1.Pages.Delete(int pageNumber)` pour supprimer les pages indésirables.
 
 ## Ressources
 

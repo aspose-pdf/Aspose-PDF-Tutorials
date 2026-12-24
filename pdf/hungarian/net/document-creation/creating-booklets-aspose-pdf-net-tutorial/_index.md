@@ -140,20 +140,20 @@ Ebben az oktatóanyagban megtanultad, hogyan alakíthatsz át PDF fájlokat füz
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF elsődleges felhasználási módja .NET-en?**
-   - PDF fájlok létrehozására, szerkesztésére és konvertálására szolgál .NET alkalmazásokban.
+**Mi az Aspose.PDF elsődleges felhasználási módja .NET-en?**  
+PDF fájlok létrehozására, szerkesztésére és konvertálására szolgál .NET alkalmazásokban.
 
-2. **Létrehozhatok füzeteket egyedi oldalméretekkel?**
-   - Igen, bármelyiket megadhatja `PageSize` felsorolási érték híváskor `MakeBooklet`.
+**Létrehozhatok füzeteket egyedi oldalméretekkel?**  
+Igen, bármelyiket megadhatja `PageSize` felsorolási érték híváskor `MakeBooklet`.
 
-3. **Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**
-   - Kezdj egy ingyenes próbaverzióval, vagy kérj ideiglenes licencet kiértékelési célokra.
+**Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**  
+Kezdj egy ingyenes próbaverzióval, vagy kérj ideiglenes licencet kiértékelési célokra.
 
-4. **Milyen gyakori hibákat követhet el a füzetkészítés során?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak és a nem megfelelő jogosultságok, amelyeket a beállítások ellenőrzésével lehet megoldani.
+**Milyen gyakori hibákat követhet el a füzetkészítés során?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak és a nem megfelelő jogosultságok, amelyeket a beállítások ellenőrzésével lehet megoldani.
 
-5. **Integrálhatom az Aspose.PDF-et meglévő .NET alkalmazásokba?**
-   - Abszolút! Úgy tervezték, hogy könnyen integrálható legyen különféle .NET projektekkel.
+**Integrálhatom az Aspose.PDF-et meglévő .NET alkalmazásokba?**  
+Abszolút! Úgy tervezték, hogy könnyen integrálható legyen különféle .NET projektekkel.
 
 ## Erőforrás
 

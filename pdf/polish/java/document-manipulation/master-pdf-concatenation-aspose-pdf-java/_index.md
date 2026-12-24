@@ -134,16 +134,21 @@ Gratulacje! Nauczyłeś się, jak łączyć pliki PDF za pomocą Aspose.PDF dla 
 Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoich projektach i usprawnij procesy obsługi plików PDF już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF for Java?**
-   - To potężna biblioteka umożliwiająca programowe tworzenie, edycję i manipulowanie plikami PDF przy użyciu języka Java.
-2. **Jak mogę rozpocząć pracę z Aspose.PDF dla Java?**
-   - Zacznij od zintegrowania biblioteki ze swoim projektem za pomocą Maven lub Gradle, jak pokazano powyżej.
-3. **Czy korzystanie z Aspose.PDF wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu korzystania z usługi przez dłuższy czas należy zakupić licencję.
-4. **Czy mogę scalić więcej niż dwa pliki PDF jednocześnie?**
-   - Tak, można iteracyjnie dodawać kolejne dokumenty do dokumentu docelowego.
-5. **Jakie są wymagania systemowe dla korzystania z Aspose.PDF Java?**
-   - Wymagany jest JDK i środowisko przygotowane do tworzenia oprogramowania Java.
+
+**Do czego służy Aspose.PDF for Java?**  
+To potężna biblioteka umożliwiająca programowe tworzenie, edycję i manipulowanie plikami PDF przy użyciu języka Java.
+
+**Jak mogę rozpocząć pracę z Aspose.PDF dla Java?**  
+Zacznij od zintegrowania biblioteki ze swoim projektem za pomocą Maven lub Gradle, jak pokazano powyżej.
+
+**Czy korzystanie z Aspose.PDF wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu korzystania z usługi przez dłuższy czas należy zakupić licencję.
+
+**Czy mogę scalić więcej niż dwa pliki PDF jednocześnie?**  
+Tak, można iteracyjnie dodawać kolejne dokumenty do dokumentu docelowego.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.PDF Java?**  
+Wymagany jest JDK i środowisko przygotowane do tworzenia oprogramowania Java.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

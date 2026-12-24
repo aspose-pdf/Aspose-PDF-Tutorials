@@ -151,16 +151,20 @@ Dans ce guide, nous avons expliqué comment modifier les préférences de la vis
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour Java ?**
-   - Une bibliothèque qui permet aux développeurs de créer, modifier et manipuler des documents PDF dans des applications Java.
-2. **Comment puis-je commencer à modifier les préférences du spectateur ?**
-   - Suivez les étapes de configuration pour inclure Aspose.PDF dans votre projet, puis utilisez `PdfContentEditor` comme indiqué ci-dessus.
-3. **Puis-je modifier les préférences de plusieurs spectateurs à la fois ?**
-   - Oui, vous pouvez appeler plusieurs `changeViewerPreference` méthodes séquentiellement sur un seul document PDF.
-4. **Quels sont les problèmes courants lors de la modification de fichiers PDF avec Aspose.PDF ?**
-   - Les défis courants incluent des chemins de fichiers incorrects et la gestion des exceptions lors des opérations sur les fichiers.
-5. **Existe-t-il un support pour les fichiers PDF volumineux ?**
-   - Oui, Aspose.PDF est conçu pour gérer efficacement les fichiers volumineux, mais assurez-vous que les ressources de votre système sont adéquates.
+**Qu'est-ce qu'Aspose.PDF pour Java ?**  
+Une bibliothèque qui permet aux développeurs de créer, modifier et manipuler des documents PDF dans des applications Java.
+
+**Comment puis-je commencer à modifier les préférences du spectateur ?**  
+Suivez les étapes de configuration pour inclure Aspose.PDF dans votre projet, puis utilisez `PdfContentEditor` comme indiqué ci-dessus.
+
+**Puis-je modifier les préférences de plusieurs spectateurs à la fois ?**  
+Oui, vous pouvez appeler plusieurs `changeViewerPreference` méthodes séquentiellement sur un seul document PDF.
+
+**Quels sont les problèmes courants lors de la modification de fichiers PDF avec Aspose.PDF ?**  
+Les défis courants incluent des chemins de fichiers incorrects et la gestion des exceptions lors des opérations sur les fichiers.
+
+**Existe-t-il un support pour les fichiers PDF volumineux ?**  
+Oui, Aspose.PDF est conçu pour gérer efficacement les fichiers volumineux, mais assurez-vous que les ressources de votre système sont adéquates.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/java/)

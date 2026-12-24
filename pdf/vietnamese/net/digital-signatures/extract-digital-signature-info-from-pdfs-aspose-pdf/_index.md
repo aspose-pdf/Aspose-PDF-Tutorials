@@ -204,20 +204,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải ph
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF for .NET được sử dụng để làm gì?**
-   - Đây là thư viện được thiết kế để xử lý các tài liệu PDF, bao gồm trích xuất và xác minh chữ ký số.
-   
-2. **Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là thư viện được thiết kế để xử lý các tài liệu PDF, bao gồm trích xuất và xác minh chữ ký số.
 
-3. **Tôi phải xử lý lỗi như thế nào khi trích xuất chứng chỉ?**
-   - Sử dụng khối try-catch để quản lý ngoại lệ, đặc biệt là đối với các vấn đề truy cập tệp.
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
 
-4. **Có thể trích xuất nhiều chữ ký cùng một lúc không?**
-   - Chắc chắn rồi! Lặp lại danh sách các tên chữ ký được lấy ra bởi `GetSignNames()`.
+**Tôi phải xử lý lỗi như thế nào khi trích xuất chứng chỉ?**  
+Sử dụng khối try-catch để quản lý ngoại lệ, đặc biệt là đối với các vấn đề truy cập tệp.
 
-5. **Có thể xử lý những loại chữ ký số nào?**
-   - Aspose.PDF xử lý nhiều loại khác nhau, bao gồm PKCS#1 và PKCS#7.
+**Có thể trích xuất nhiều chữ ký cùng một lúc không?**  
+Chắc chắn rồi! Lặp lại danh sách các tên chữ ký được lấy ra bởi `GetSignNames()`.
+
+**Có thể xử lý những loại chữ ký số nào?**  
+Aspose.PDF xử lý nhiều loại khác nhau, bao gồm PKCS#1 và PKCS#7.
 
 ## Tài nguyên
 

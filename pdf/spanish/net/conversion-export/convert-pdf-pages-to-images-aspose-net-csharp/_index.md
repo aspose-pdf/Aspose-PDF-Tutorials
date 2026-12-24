@@ -160,20 +160,20 @@ Ya ha aprendido a convertir páginas PDF en imágenes con Aspose.PDF para .NET. 
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Puedo convertir páginas PDF a otros formatos de imagen usando Aspose.PDF?**
-   - Sí, también puedes convertir páginas PDF a PNG o TIFF cambiando el `JpegDevice` clase a la clase de dispositivo respectiva.
+**¿Puedo convertir páginas PDF a otros formatos de imagen usando Aspose.PDF?**  
+Sí, también puedes convertir páginas PDF a PNG o TIFF cambiando el `JpegDevice` clase a la clase de dispositivo respectiva.
 
-2. **¿Cómo manejo los errores durante la conversión?**
-   - Implemente bloques try-catch alrededor de su código para capturar y manejar excepciones de manera efectiva.
+**¿Cómo manejo los errores durante la conversión?**  
+Implemente bloques try-catch alrededor de su código para capturar y manejar excepciones de manera efectiva.
 
-3. **¿Aspose.PDF es gratuito para uso comercial?**
-   - Hay una versión de prueba disponible, pero para uso comercial es necesario adquirir una licencia.
+**¿Aspose.PDF es gratuito para uso comercial?**  
+Hay una versión de prueba disponible, pero para uso comercial es necesario adquirir una licencia.
 
-4. **¿Puedo ajustar la calidad y la resolución de la imagen de forma dinámica?**
-   - Sí, los parámetros son ajustables según sus necesidades específicas en términos de calidad y resolución.
+**¿Puedo ajustar la calidad y la resolución de la imagen de forma dinámica?**  
+Sí, los parámetros son ajustables según sus necesidades específicas en términos de calidad y resolución.
 
-5. **¿Cuáles son algunas prácticas recomendadas para la gestión de memoria con archivos PDF de gran tamaño?**
-   - Utilice los flujos de trabajo de manera eficiente y considere procesar los documentos en partes si son excepcionalmente grandes para administrar el uso de la memoria.
+**¿Cuáles son algunas prácticas recomendadas para la gestión de memoria con archivos PDF de gran tamaño?**  
+Utilice los flujos de trabajo de manera eficiente y considere procesar los documentos en partes si son excepcionalmente grandes para administrar el uso de la memoria.
 
 ## Recursos
 

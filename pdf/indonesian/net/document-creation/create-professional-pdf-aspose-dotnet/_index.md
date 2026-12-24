@@ -179,20 +179,21 @@ Dalam tutorial ini, kami telah mempelajari cara menggunakan Aspose.PDF untuk .NE
 - Pertimbangkan untuk mengintegrasikan Aspose.PDF ke dalam alur kerja atau aplikasi yang lebih besar untuk pemrosesan dokumen otomatis.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengatur lisensi uji coba untuk Aspose.PDF?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara, yang memungkinkan akses penuh ke semua fitur selama periode evaluasi Anda.
 
-2. **Bisakah saya mengubah ukuran halaman secara dinamis di aplikasi saya?**
-   - Ya, Anda dapat mengatur dimensi yang berbeda untuk setiap halaman menggunakan `PageInfo.Width` Dan `PageInfo.Height`.
+**Bagaimana cara mengatur lisensi uji coba untuk Aspose.PDF?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara, yang memungkinkan akses penuh ke semua fitur selama periode evaluasi Anda.
 
-3. **Apa saja masalah umum saat mengatur margin?**
-   - Pastikan nilai margin tidak melebihi setengah lebar atau tinggi halaman Anda untuk menghindari terpotongnya konten.
+**Bisakah saya mengubah ukuran halaman secara dinamis di aplikasi saya?**  
+Ya, Anda dapat mengatur dimensi yang berbeda untuk setiap halaman menggunakan `PageInfo.Width` Dan `PageInfo.Height`.
 
-4. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan aliran untuk membaca dan menulis, dan buang objek segera setelah digunakan untuk mengosongkan memori.
+**Apa saja masalah umum saat mengatur margin?**  
+Pastikan nilai margin tidak melebihi setengah lebar atau tinggi halaman Anda untuk menghindari terpotongnya konten.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**
-   - Itu [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) menyediakan contoh kode dan panduan yang lengkap.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan aliran untuk membaca dan menulis, dan buang objek segera setelah digunakan untuk mengosongkan memori.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**  
+Itu [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) menyediakan contoh kode dan panduan yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

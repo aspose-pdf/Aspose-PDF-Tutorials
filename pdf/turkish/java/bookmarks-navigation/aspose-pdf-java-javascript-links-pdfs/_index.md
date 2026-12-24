@@ -197,20 +197,20 @@ Bir adım daha ileri gitmeye hazır mısınız? Bu etkileşimli PDF'leri web por
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for Java nedir?**  
-   - Aspose.PDF for Java, Java kodu kullanarak PDF belgeleri oluşturma, değiştirme ve etkileşim kurma imkanı sağlayan kapsamlı bir kütüphanedir.
+**Aspose.PDF for Java nedir?**  
+Aspose.PDF for Java, Java kodu kullanarak PDF belgeleri oluşturma, değiştirme ve etkileşim kurma imkanı sağlayan kapsamlı bir kütüphanedir.
 
-2. **Aspose.PDF'i lisans satın almadan kullanabilir miyim?**  
-   - Evet, ücretsiz deneme sürümü değerlendirme modunda çalışır ancak bir filigran ekler ve bazı özellikleri kısıtlar.
+**Aspose.PDF'i lisans satın almadan kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü değerlendirme modunda çalışır ancak bir filigran ekler ve bazı özellikleri kısıtlar.
 
-3. **Tek bir PDF sayfasına birden fazla JavaScript eylemi nasıl eklerim?**  
-   - Her alan için ayrı `Rectangle` nesneleri oluşturun ve her dikdörtgen için `createJavaScriptLink` çağırın.
+**Tek bir PDF sayfasına birden fazla JavaScript eylemi nasıl eklerim?**  
+Her alan için ayrı `Rectangle` nesneleri oluşturun ve her dikdörtgen için `createJavaScriptLink` çağırın.
 
-4. **Aspose.PDF kullanırken yaygın sorunlar nelerdir?**  
-   - Büyük PDF'ler bellek tüketebilir; `optimizeResources()` kullanın ve dosya boyutu şişmesini önlemek için JavaScript'i kısa tutun.
+**Aspose.PDF kullanırken yaygın sorunlar nelerdir?**  
+Büyük PDF'ler bellek tüketebilir; `optimizeResources()` kullanın ve dosya boyutu şişmesini önlemek için JavaScript'i kısa tutun.
 
-5. **Aspose.PDF'in daha gelişmiş örneklerini nerede bulabilirim?**  
-   - Resmi dokümantasyon ve kod örnekleri, form işleme, dijital imzalar ve PDF/A dönüşümü hakkında daha derin bilgiler sunar.
+**Aspose.PDF'in daha gelişmiş örneklerini nerede bulabilirim?**  
+Resmi dokümantasyon ve kod örnekleri, form işleme, dijital imzalar ve PDF/A dönüşümü hakkında daha derin bilgiler sunar.
 
 ## Kaynaklar
 

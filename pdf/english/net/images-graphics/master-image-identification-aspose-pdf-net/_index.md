@@ -140,8 +140,8 @@ This tutorial guided you through efficiently identifying image types within a PD
 
 ## FAQ Section
 
-3. **How do I troubleshoot issues when extracting images?**
-   - Ensure your PDF file is not corrupted and that all necessary permissions to read the file are in place.
+**How do I troubleshoot issues when extracting images?**  
+Ensure your PDF file is not corrupted and that all necessary permissions to read the file are in place.
 
 ## Resources
 - [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

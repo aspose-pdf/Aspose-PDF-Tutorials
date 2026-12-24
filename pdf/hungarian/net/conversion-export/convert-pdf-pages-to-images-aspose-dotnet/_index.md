@@ -145,20 +145,20 @@ További felfedezéshez érdemes mélyebben is elmerülni az Aspose.PDF kiterjed
 
 ## GYIK szekció (H2)
 
-1. **Több oldalt is konvertálhatok egyszerre?**
-   - Igen, ismételje meg a `pdfDocument.Pages` gyűjtemény több oldal feldolgozásához.
-   
-2. **Hogyan tudom megváltoztatni a kimeneti formátumot?**
-   - Használjon különböző eszközosztályokat, például `JpegDevice`, `TiffDevice`stb., más formátumokhoz.
+**Több oldalt is konvertálhatok egyszerre?**  
+Igen, ismételje meg a `pdfDocument.Pages` gyűjtemény több oldal feldolgozásához.
 
-3. **Mi van, ha az alapértelmezett betűtípus nem érhető el a rendszeremen?**
-   - Győződjön meg arról, hogy a megadott betűtípus telepítve van vagy be van ágyazva az alkalmazásába.
+**Hogyan tudom megváltoztatni a kimeneti formátumot?**  
+Használjon különböző eszközosztályokat, például `JpegDevice`, `TiffDevice`stb., más formátumokhoz.
 
-4. **Hogyan javíthatom a konverziós sebességet?**
-   - A felbontási beállításokat körültekintően növelje, és lehetőség szerint kötegelt feldolgozással dolgozza fel a dokumentumokat.
+**Mi van, ha az alapértelmezett betűtípus nem érhető el a rendszeremen?**  
+Győződjön meg arról, hogy a megadott betűtípus telepítve van vagy be van ágyazva az alkalmazásába.
 
-5. **Ingyenesen használható az Aspose.PDF .NET?**
-   - Ingyenes próbaverzió érhető el, de a korlátozások nélküli teljes funkcionalitáshoz licenc szükséges.
+**Hogyan javíthatom a konverziós sebességet?**  
+A felbontási beállításokat körültekintően növelje, és lehetőség szerint kötegelt feldolgozással dolgozza fel a dokumentumokat.
+
+**Ingyenesen használható az Aspose.PDF .NET?**  
+Ingyenes próbaverzió érhető el, de a korlátozások nélküli teljes funkcionalitáshoz licenc szükséges.
 
 ## Erőforrás
 

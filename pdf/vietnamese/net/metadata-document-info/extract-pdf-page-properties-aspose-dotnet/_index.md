@@ -139,16 +139,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách lấy các 
 Sẵn sàng để bắt đầu thử nghiệm? Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa ArtBox và MediaBox là gì?**
-   - *Hộp nghệ thuật* xác định khu vực dự định hiển thị nội dung, trong khi *Hộp phương tiện* thể hiện toàn bộ kích thước vật lý của trang bao gồm cả các vùng không in được.
-2. **Tôi có thể trích xuất thuộc tính từ tất cả các trang trong tài liệu PDF không?**
-   - Vâng, lặp lại `pdfDocument.Pages` để truy cập và lấy các thuộc tính từ từng trang riêng lẻ.
-3. **Làm thế nào để xử lý các tệp PDF được mã hóa bằng Aspose.PDF cho .NET?**
-   - Sử dụng `Decrypt()` phương pháp này nếu bạn được phép truy cập nội dung hoặc sử dụng thông tin đăng nhập do chủ sở hữu tài liệu cung cấp.
-4. **Những vấn đề thường gặp khi lấy thuộc tính PDF là gì?**
-   - Đường dẫn tệp không đúng, định dạng PDF không được hỗ trợ và thiếu phụ thuộc có thể dẫn đến lỗi. Đảm bảo đáp ứng mọi điều kiện tiên quyết trước khi chạy mã của bạn.
-5. **Có giới hạn số trang tôi có thể xử lý bằng Aspose.PDF cho .NET không?**
-   - Không có giới hạn trang cố định, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tài liệu.
+
+**Sự khác biệt giữa ArtBox và MediaBox là gì?**  
+*Hộp nghệ thuật* xác định khu vực dự định hiển thị nội dung, trong khi *Hộp phương tiện* thể hiện toàn bộ kích thước vật lý của trang bao gồm cả các vùng không in được.
+
+**Tôi có thể trích xuất thuộc tính từ tất cả các trang trong tài liệu PDF không?**  
+Vâng, lặp lại `pdfDocument.Pages` để truy cập và lấy các thuộc tính từ từng trang riêng lẻ.
+
+**Làm thế nào để xử lý các tệp PDF được mã hóa bằng Aspose.PDF cho .NET?**  
+Sử dụng `Decrypt()` phương pháp này nếu bạn được phép truy cập nội dung hoặc sử dụng thông tin đăng nhập do chủ sở hữu tài liệu cung cấp.
+
+**Những vấn đề thường gặp khi lấy thuộc tính PDF là gì?**  
+Đường dẫn tệp không đúng, định dạng PDF không được hỗ trợ và thiếu phụ thuộc có thể dẫn đến lỗi. Đảm bảo đáp ứng mọi điều kiện tiên quyết trước khi chạy mã của bạn.
+
+**Có giới hạn số trang tôi có thể xử lý bằng Aspose.PDF cho .NET không?**  
+Không có giới hạn trang cố định, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tài liệu.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

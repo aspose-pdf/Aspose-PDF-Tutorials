@@ -171,16 +171,21 @@ Nu har du sett hur du kan utnyttja kraften i Aspose.PDF för .NET för att skapa
 - Automatisera genereringsprocessen med hjälp av schemalagda uppgifter eller tjänster.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett bibliotek som underlättar skapandet, ändringen och hanteringen av PDF-dokument i .NET-applikationer.
-2. **Hur hanterar jag stora datatabeller effektivt?**
-   - Överväg att bearbeta data i bitar eller använda minneseffektiva tekniker som tillhandahålls av .NET.
-3. **Kan jag anpassa utseendet på PDF-tabellen?**
-   - Ja, Aspose.PDF tillåter detaljerad anpassning inklusive ramar, färger och teckensnitt.
-4. **Är det möjligt att lägga till bilder i en PDF som skapats med Aspose.PDF?**
-   - Absolut! Aspose.PDF stöder enkelt inbäddning av bilder i dina dokument.
-5. **Vilka licensalternativ finns det för Aspose.PDF?**
-   - Du kan börja med en gratis provperiod, skaffa en tillfällig licens eller köpa en prenumeration för långvarig användning.
+
+**Vad är Aspose.PDF för .NET?**  
+Ett bibliotek som underlättar skapandet, ändringen och hanteringen av PDF-dokument i .NET-applikationer.
+
+**Hur hanterar jag stora datatabeller effektivt?**  
+Överväg att bearbeta data i bitar eller använda minneseffektiva tekniker som tillhandahålls av .NET.
+
+**Kan jag anpassa utseendet på PDF-tabellen?**  
+Ja, Aspose.PDF tillåter detaljerad anpassning inklusive ramar, färger och teckensnitt.
+
+**Är det möjligt att lägga till bilder i en PDF som skapats med Aspose.PDF?**  
+Absolut! Aspose.PDF stöder enkelt inbäddning av bilder i dina dokument.
+
+**Vilka licensalternativ finns det för Aspose.PDF?**  
+Du kan börja med en gratis provperiod, skaffa en tillfällig licens eller köpa en prenumeration för långvarig användning.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -113,16 +113,21 @@ Teraz wiesz, jak optymalizować pliki PDF, łącząc zduplikowane strumienie za 
 - Rozważ zautomatyzowanie procesu optymalizacji w aplikacjach wsadowych.
 
 ## Sekcja FAQ
-1. **Czym jest łączenie strumieni zduplikowanych?**
-   - Jest to metoda zmniejszania rozmiaru pliku PDF poprzez łączenie identycznych strumieni danych w obrębie dokumentu.
-2. **Czy mogę optymalizować obrazy w pliku PDF za pomocą Aspose.PDF?**
-   - Tak, sprawdź dodatkowe `OptimizationOptions` do kompresji obrazu i redukcji rozdzielczości.
-3. **Czy łączenie zduplikowanych strumieni wpływa na jakość wizualną pliku PDF?**
-   - Nie, dotyczy to tylko danych nadmiarowych i nie zmienia widocznej zawartości.
-4. **Czy mogę użyć pliku Aspose.PDF w dowolnym projekcie .NET?**
-   - Tak, Aspose.PDF jest kompatybilny z różnymi środowiskami i frameworkami .NET.
-5. **Jak radzić sobie z błędami podczas optymalizacji?**
-   - Sprawdź prawidłowe ścieżki i ustawienia plików; zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+
+**Czym jest łączenie strumieni zduplikowanych?**  
+Jest to metoda zmniejszania rozmiaru pliku PDF poprzez łączenie identycznych strumieni danych w obrębie dokumentu.
+
+**Czy mogę optymalizować obrazy w pliku PDF za pomocą Aspose.PDF?**  
+Tak, sprawdź dodatkowe `OptimizationOptions` do kompresji obrazu i redukcji rozdzielczości.
+
+**Czy łączenie zduplikowanych strumieni wpływa na jakość wizualną pliku PDF?**  
+Nie, dotyczy to tylko danych nadmiarowych i nie zmienia widocznej zawartości.
+
+**Czy mogę użyć pliku Aspose.PDF w dowolnym projekcie .NET?**  
+Tak, Aspose.PDF jest kompatybilny z różnymi środowiskami i frameworkami .NET.
+
+**Jak radzić sobie z błędami podczas optymalizacji?**  
+Sprawdź prawidłowe ścieżki i ustawienia plików; zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -199,20 +199,20 @@ Ya ha aprendido a crear tablas con estilos en archivos PDF etiquetados con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Es una biblioteca integral diseñada para manipular documentos PDF de diversas maneras, incluida su creación, edición y conversión.
+**¿Qué es Aspose.PDF para .NET?**  
+Es una biblioteca integral diseñada para manipular documentos PDF de diversas maneras, incluida su creación, edición y conversión.
 
-2. **¿Cómo puedo asegurarme de que mis mesas sean accesibles?**
-   - Utilice texto alternativo para los encabezados de tabla y celdas, y mantenga la estructura lógica dentro de su documento.
+**¿Cómo puedo asegurarme de que mis mesas sean accesibles?**  
+Utilice texto alternativo para los encabezados de tabla y celdas, y mantenga la estructura lógica dentro de su documento.
 
-3. **¿Puede Aspose.PDF manejar documentos grandes de manera eficiente?**
-   - Sí, con técnicas adecuadas de gestión de memoria en .NET, puedes administrar documentos grandes de manera efectiva.
+**¿Puede Aspose.PDF manejar documentos grandes de manera eficiente?**  
+Sí, con técnicas adecuadas de gestión de memoria en .NET, puedes administrar documentos grandes de manera efectiva.
 
-4. **¿Qué es la conformidad con PDF/UA?**
-   - Se refiere a la adhesión a los estándares de accesibilidad universal del formato PDF, garantizando que los documentos sean accesibles para todos los usuarios.
+**¿Qué es la conformidad con PDF/UA?**  
+Se refiere a la adhesión a los estándares de accesibilidad universal del formato PDF, garantizando que los documentos sean accesibles para todos los usuarios.
 
-5. **¿Existen algunas limitaciones al utilizar Aspose.PDF de forma gratuita?**
-   - La versión de prueba gratuita puede tener algunas restricciones en el tamaño del documento y las funciones en comparación con la versión con licencia.
+**¿Existen algunas limitaciones al utilizar Aspose.PDF de forma gratuita?**  
+La versión de prueba gratuita puede tener algunas restricciones en el tamaño del documento y las funciones en comparación con la versión con licencia.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://docs.aspose.com/pdf/net/)

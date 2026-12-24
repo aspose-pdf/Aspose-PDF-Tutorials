@@ -157,16 +157,20 @@ Este tutorial le mostró cómo convertir páginas PDF a imágenes BMP con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo convertir archivos PDF en color a imágenes BMP en escala de grises?**
-   - Sí, ajuste la configuración de la imagen dentro `BmpDevice` para configurar la salida en escala de grises.
-2. **¿Existe un límite en la cantidad de páginas que puedo convertir a la vez?**
-   - No existe un límite inherente; considere las implicaciones de rendimiento con documentos grandes.
-3. **¿Puede Aspose.PDF manejar archivos PDF encriptados?**
-   - Sí, pero primero desbloquee el documento usando la contraseña adecuada.
-4. **¿Cómo manejo archivos PDF de varias páginas en el procesamiento por lotes?**
-   - Utilice bucles o itere sobre una colección de archivos para realizar conversiones por lotes.
-5. **¿Cuáles son algunos problemas comunes con la conversión BMP y cómo se pueden resolver?**
-   - Los problemas comunes incluyen rutas de archivo incorrectas, permisos insuficientes y configuraciones de resolución incorrectas. Revise las configuraciones para solucionar estos errores.
+**¿Puedo convertir archivos PDF en color a imágenes BMP en escala de grises?**  
+Sí, ajuste la configuración de la imagen dentro `BmpDevice` para configurar la salida en escala de grises.
+
+**¿Existe un límite en la cantidad de páginas que puedo convertir a la vez?**  
+No existe un límite inherente; considere las implicaciones de rendimiento con documentos grandes.
+
+**¿Puede Aspose.PDF manejar archivos PDF encriptados?**  
+Sí, pero primero desbloquee el documento usando la contraseña adecuada.
+
+**¿Cómo manejo archivos PDF de varias páginas en el procesamiento por lotes?**  
+Utilice bucles o itere sobre una colección de archivos para realizar conversiones por lotes.
+
+**¿Cuáles son algunos problemas comunes con la conversión BMP y cómo se pueden resolver?**  
+Los problemas comunes incluyen rutas de archivo incorrectas, permisos insuficientes y configuraciones de resolución incorrectas. Revise las configuraciones para solucionar estos errores.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -151,16 +151,21 @@ Aspose.PDF ile çalışırken en iyi performansı sağlamak için:
 Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak PDF'lerinizdeki yazı tiplerini etkili bir şekilde nasıl yöneteceğinizi öğrendiniz. Artık platformlar arasında tutarlı sunum ve optimize edilmiş dosya boyutları sağlamak için donanımlısınız. Daha fazla araştırma için, [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/).
 
 ## SSS Bölümü
-1. **Font alt kümelemesi nedir?**
-   Yazı tipi alt kümelemesi, boyutunu küçültmek için yalnızca belgenize ihtiyaç duyduğunuz yazı tipinin bölümlerini yerleştirmeyi içerir.
-2. **Gömülü olmayan PDF'lerde yazı tiplerini alt kümeye ayırabilir miyim?**
-   Evet, kullanarak `SubsetAllFonts` strateji, gömülü olmayan fontları alt kümeler olarak içerecektir.
-3. **Aspose.PDF farklı yazı tiplerini nasıl işler?**
-   TrueType, OpenType ve Type1 yazı tiplerini destekler.
-4. **Bir yazı tipi düzgün şekilde yerleştirilmiyorsa ne yapmalıyım?**
-   Yazı tipinin kullanılabilirliğini kontrol edin ve doğru izinlere sahip olduğunuzdan emin olun.
-5. **Özel yazı tipi dizinleri için destek var mı?**
-   Evet, Aspose.PDF kurulum sırasında belirtilen özel yazı tipi dizinlerine erişebilir.
+
+**Font alt kümelemesi nedir?**  
+Yazı tipi alt kümelemesi, boyutunu küçültmek için yalnızca belgenize ihtiyaç duyduğunuz yazı tipinin bölümlerini yerleştirmeyi içerir.
+
+**Gömülü olmayan PDF'lerde yazı tiplerini alt kümeye ayırabilir miyim?**  
+Evet, kullanarak `SubsetAllFonts` strateji, gömülü olmayan fontları alt kümeler olarak içerecektir.
+
+**Aspose.PDF farklı yazı tiplerini nasıl işler?**  
+TrueType, OpenType ve Type1 yazı tiplerini destekler.
+
+**Bir yazı tipi düzgün şekilde yerleştirilmiyorsa ne yapmalıyım?**  
+Yazı tipinin kullanılabilirliğini kontrol edin ve doğru izinlere sahip olduğunuzdan emin olun.
+
+**Özel yazı tipi dizinleri için destek var mı?**  
+Evet, Aspose.PDF kurulum sırasında belirtilen özel yazı tipi dizinlerine erişebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

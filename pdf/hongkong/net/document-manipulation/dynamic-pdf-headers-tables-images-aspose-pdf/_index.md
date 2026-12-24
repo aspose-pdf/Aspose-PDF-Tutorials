@@ -134,16 +134,21 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/TableInHeaderFooterSection_out.pdf");
 為了進一步探索，請考慮嘗試不同的標題元素或將這些技術整合到更大的應用程式中。如果您有任何疑問或需要協助，請隨時透過 [Aspose 的支援論壇](https://forum。aspose.com/c/pdf/10).
 
 ## 常見問題部分
-1. **如何在表頭中新增更多行？**
-   - 只需使用 `tab1.Rows.Add()` 並根據需要配置每一行。
-2. **我可以更改頁眉中文字的字體大小嗎？**
-   - 是的，修改 `Font` 財產 `DefaultCellTextState`。
-3. **如果我的影像顯示不正確怎麼辦？**
-   - 確保路徑正確並檢查文件格式是否受 Aspose.PDF 支援。
-4. **如何處理標題表中的多列？**
-   - 使用以下方式定義適當的列寬 `tab1.ColumnWidths` 並使用 `ColSpan`。
-5. **該方法可以應用於現有的PDF文件嗎？**
-   - 是的，您可以使用以下方式載入現有文檔 `Aspose.Pdf.Document()` 並修改其標題。
+
+**如何在表頭中新增更多行？**  
+只需使用 `tab1.Rows.Add()` 並根據需要配置每一行。
+
+**我可以更改頁眉中文字的字體大小嗎？**  
+是的，修改 `Font` 財產 `DefaultCellTextState`。
+
+**如果我的影像顯示不正確怎麼辦？**  
+確保路徑正確並檢查文件格式是否受 Aspose.PDF 支援。
+
+**如何處理標題表中的多列？**  
+使用以下方式定義適當的列寬 `tab1.ColumnWidths` 並使用 `ColSpan`。
+
+**該方法可以應用於現有的PDF文件嗎？**  
+是的，您可以使用以下方式載入現有文檔 `Aspose.Pdf.Document()` 並修改其標題。
 
 ## 資源
 - [文件](https://reference.aspose.com/pdf/net/)

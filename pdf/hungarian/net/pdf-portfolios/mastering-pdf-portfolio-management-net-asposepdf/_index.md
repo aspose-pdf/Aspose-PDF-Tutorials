@@ -153,16 +153,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan alakíthatja át az Aspose.
 Készen állsz, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld ki még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for .NET fájlt?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását .NET alkalmazásokon belül.
-2. **Hogyan távolíthatok el bizonyos fájlokat egy PDF portfólióból az összes helyett?**
-   - Használd ki a `Delete(String name)` metódust a gyűjteményobjektumon, argumentumként a fájl nevét megadva.
-3. **Az Aspose.PDF for .NET hatékonyan tudja kezelni a nagyméretű PDF portfóliókat?**
-   - Igen, optimalizálva van a kiterjedt gyűjtemények hatékony kezelésére is.
-4. **Milyen alternatívái vannak az Aspose.PDF-nek a PDF-ek .NET alkalmazásokban történő kezelésére?**
-   - Az olyan könyvtárak, mint az iTextSharp és a PdfSharp, hasonló funkciókat kínálnak, de eltérő szolgáltatáskészletekkel.
-5. **Hogyan oldhatom meg az Aspose.PDF alkalmazásban való használatakor felmerülő problémákat?**
-   - Ellenőrizze a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) támogatásért, vagy tekintse meg a weboldalukon elérhető részletes dokumentációt.
+
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását .NET alkalmazásokon belül.
+
+**Hogyan távolíthatok el bizonyos fájlokat egy PDF portfólióból az összes helyett?**  
+Használd ki a `Delete(String name)` metódust a gyűjteményobjektumon, argumentumként a fájl nevét megadva.
+
+**Az Aspose.PDF for .NET hatékonyan tudja kezelni a nagyméretű PDF portfóliókat?**  
+Igen, optimalizálva van a kiterjedt gyűjtemények hatékony kezelésére is.
+
+**Milyen alternatívái vannak az Aspose.PDF-nek a PDF-ek .NET alkalmazásokban történő kezelésére?**  
+Az olyan könyvtárak, mint az iTextSharp és a PdfSharp, hasonló funkciókat kínálnak, de eltérő szolgáltatáskészletekkel.
+
+**Hogyan oldhatom meg az Aspose.PDF alkalmazásban való használatakor felmerülő problémákat?**  
+Ellenőrizze a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) támogatásért, vagy tekintse meg a weboldalukon elérhető részletes dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutatók és API-referenciák találhatók a következő címen: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).

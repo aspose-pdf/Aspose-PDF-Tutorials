@@ -208,13 +208,17 @@ Jelajahi fitur Aspose.PDF yang lebih canggih dengan mempelajari lebih dalam [dok
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang membuat, memodifikasi, dan menyajikan dokumen PDF secara terprogram dalam aplikasi .NET.
-2. **Bagaimana cara menangani ukuran dokumen besar dengan Aspose.PDF untuk .NET?**
-   - Gunakan teknik manajemen memori yang efisien seperti `using` pernyataan dan pembaruan batch untuk mengoptimalkan kinerja.
-3. **Bisakah Aspose.PDF untuk .NET menghasilkan PDF interaktif?**
-   - Ya, ini mendukung fitur seperti kolom formulir, hyperlink, dan elemen multimedia untuk membuat dokumen interaktif.
-4. **Apakah Aspose.PDF kompatibel dengan semua versi .NET Framework?**
-   - Kompatibel dengan .NET Framework 2.0 dan yang lebih baru, serta proyek .NET Core dan .NET Standard.
-5. **Apa sajakah kasus penggunaan umum untuk Aspose.PDF di lingkungan perusahaan?**
-   - Mengotomatiskan pembuatan dokumen, mengintegrasikan pemrosesan PDF dalam aplikasi bisnis, dan meningkatkan kemampuan pelaporan.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang membuat, memodifikasi, dan menyajikan dokumen PDF secara terprogram dalam aplikasi .NET.
+
+**Bagaimana cara menangani ukuran dokumen besar dengan Aspose.PDF untuk .NET?**  
+Gunakan teknik manajemen memori yang efisien seperti `using` pernyataan dan pembaruan batch untuk mengoptimalkan kinerja.
+
+**Bisakah Aspose.PDF untuk .NET menghasilkan PDF interaktif?**  
+Ya, ini mendukung fitur seperti kolom formulir, hyperlink, dan elemen multimedia untuk membuat dokumen interaktif.
+
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET Framework?**  
+Kompatibel dengan .NET Framework 2.0 dan yang lebih baru, serta proyek .NET Core dan .NET Standard.
+
+**Apa sajakah kasus penggunaan umum untuk Aspose.PDF di lingkungan perusahaan?**  
+Mengotomatiskan pembuatan dokumen, mengintegrasikan pemrosesan PDF dalam aplikasi bisnis, dan meningkatkan kemampuan pelaporan.

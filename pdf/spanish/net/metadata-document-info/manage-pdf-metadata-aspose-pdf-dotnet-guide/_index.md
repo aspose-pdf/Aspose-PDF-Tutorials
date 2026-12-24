@@ -139,20 +139,21 @@ Has aprendido a gestionar metadatos de PDF con Aspose.PDF para .NET. Esta guía 
 - Explore las posibilidades de integración con servicios en la nube para flujos de trabajo automatizados.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.PDF en mi proyecto?**
-   - Utilice el administrador de paquetes NuGet, la CLI de .NET o el Administrador de paquetes para agregar Aspose.PDF a su solución.
 
-2. **¿Puedo actualizar los metadatos sin abrir un archivo PDF?**
-   - No, debes abrir el documento usando Aspose.PDF `Document` clase antes de acceder a sus propiedades.
+**¿Cómo instalo Aspose.PDF en mi proyecto?**  
+Utilice el administrador de paquetes NuGet, la CLI de .NET o el Administrador de paquetes para agregar Aspose.PDF a su solución.
 
-3. **¿Cuáles son algunos problemas comunes al configurar la información PDF?**
-   - Asegúrese de que el PDF de entrada no esté dañado y de que las rutas de los archivos estén especificadas correctamente.
+**¿Puedo actualizar los metadatos sin abrir un archivo PDF?**  
+No, debes abrir el documento usando Aspose.PDF `Document` clase antes de acceder a sus propiedades.
 
-4. **¿Existe un límite en la cantidad de documentos que puedo procesar a la vez?**
-   - No existe un límite inherente, pero el rendimiento puede degradarse con lotes o tamaños de archivo muy grandes.
+**¿Cuáles son algunos problemas comunes al configurar la información PDF?**  
+Asegúrese de que el PDF de entrada no esté dañado y de que las rutas de los archivos estén especificadas correctamente.
 
-5. **¿Cómo obtengo una licencia temporal para Aspose.PDF?**
-   - Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) en el sitio web de Aspose para solicitar uno.
+**¿Existe un límite en la cantidad de documentos que puedo procesar a la vez?**  
+No existe un límite inherente, pero el rendimiento puede degradarse con lotes o tamaños de archivo muy grandes.
+
+**¿Cómo obtengo una licencia temporal para Aspose.PDF?**  
+Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) en el sitio web de Aspose para solicitar uno.
 
 ## Recursos
 - **Documentación**:Explore guías detalladas y referencias API en [Documentación de Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

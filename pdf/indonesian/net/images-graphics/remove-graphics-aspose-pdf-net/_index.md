@@ -129,16 +129,21 @@ Dalam panduan ini, kami telah menjajaki cara menghapus gambar dari PDF menggunak
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini dalam proyek Anda hari ini untuk melihat bagaimana solusi ini meningkatkan penanganan dokumen!
 
 ## Bagian FAQ
-1. **Bisakah saya menghapus gambar dari PDF mana pun?**
-   - Ya, selama dokumen tersebut dapat diakses dan tidak dienkripsi.
-2. **Bagaimana jika ukuran dokumen saya tidak berkurang setelah menghapus grafik?**
-   - Periksa elemen lain yang mungkin masih berkontribusi terhadap ukuran file.
-3. **Bagaimana cara menangani dokumen dengan banyak halaman secara efisien?**
-   - Pertimbangkan pemrosesan secara batch atau gunakan multi-threading jika memungkinkan.
-4. **Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa file?**
-   - Ya, buat skrip untuk mengulang direktori PDF dan menerapkan logika penghapusan.
-5. **Di mana saya dapat menemukan contoh yang lebih kompleks?**
-   - Mengunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk skenario lanjutan dan contoh kode.
+
+**Bisakah saya menghapus gambar dari PDF mana pun?**  
+Ya, selama dokumen tersebut dapat diakses dan tidak dienkripsi.
+
+**Bagaimana jika ukuran dokumen saya tidak berkurang setelah menghapus grafik?**  
+Periksa elemen lain yang mungkin masih berkontribusi terhadap ukuran file.
+
+**Bagaimana cara menangani dokumen dengan banyak halaman secara efisien?**  
+Pertimbangkan pemrosesan secara batch atau gunakan multi-threading jika memungkinkan.
+
+**Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa file?**  
+Ya, buat skrip untuk mengulang direktori PDF dan menerapkan logika penghapusan.
+
+**Di mana saya dapat menemukan contoh yang lebih kompleks?**  
+Mengunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk skenario lanjutan dan contoh kode.
 
 ## Sumber daya
 - **Dokumentasi:** [Pelajari Lebih Lanjut Tentang Aspose.PDF](https://reference.aspose.com/pdf/net/)

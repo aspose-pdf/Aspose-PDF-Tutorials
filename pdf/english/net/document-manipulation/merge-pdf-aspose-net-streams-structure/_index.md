@@ -180,11 +180,11 @@ In this tutorial, you’ve learned how to merge PDF files using input streams an
 
 ## FAQ Section
 
-1. **What is the primary purpose of preserving logical structure in PDFs?**
-   - It ensures accessibility and maintains metadata, crucial for tagged documents used by screen readers.
+**What is the primary purpose of preserving logical structure in PDFs?**  
+It ensures accessibility and maintains metadata, crucial for tagged documents used by screen readers.
 
-2. **Can I concatenate more than two PDF files at once with Aspose.PDF?**
-   - Yes, you can pass an array of streams to the `Concatenate` method to merge multiple PDFs in one go.
+**Can I concatenate more than two PDF files at once with Aspose.PDF?**  
+Yes, you can pass an array of streams to the `Concatenate` method to merge multiple PDFs in one go.
 
-3. **What should I do if I encounter errors during concatenation?**
-   - Ensure your input files are not corrupted and that all file paths are correctly specified.
+**What should I do if I encounter errors during concatenation?**  
+Ensure your input files are not corrupted and that all file paths are correctly specified.

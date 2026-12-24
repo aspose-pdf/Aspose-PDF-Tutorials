@@ -128,20 +128,20 @@ Next steps? Experiment with different configurations and integrate this feature 
 
 ## FAQ Section
 
-1. **How do I verify my license is active after loading it from a file?** 
-   Check the application logs for confirmation messages or use debug statements in your code to validate that the license has been set successfully.
+**How do I verify my license is active after loading it from a file?**  
+Check the application logs for confirmation messages or use debug statements in your code to validate that the license has been set successfully.
 
-2. **Can I load multiple licenses dynamically based on user input?**
-   Yes, adjust the `LICENSE_PATH` variable at runtime to switch between different licenses as needed.
+**Can I load multiple licenses dynamically based on user input?**  
+Yes, adjust the `LICENSE_PATH` variable at runtime to switch between different licenses as needed.
 
-3. **What happens if my license file is corrupted or inaccessible?**
-   The application will revert to trial mode with limited functionality until the issue is resolved.
+**What happens if my license file is corrupted or inaccessible?**  
+The application will revert to trial mode with limited functionality until the issue is resolved.
 
-4. **Is it possible to automate license updates across multiple servers?**
-   Yes, script deployment tools can help distribute updated license files efficiently across your infrastructure.
+**Is it possible to automate license updates across multiple servers?**  
+Yes, script deployment tools can help distribute updated license files efficiently across your infrastructure.
 
-5. **How do I obtain a temporary license for evaluation purposes?**
-   Visit Aspose’s website and apply for a temporary license directly from their licensing page.
+**How do I obtain a temporary license for evaluation purposes?**  
+Visit Aspose’s website and apply for a temporary license directly from their licensing page.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

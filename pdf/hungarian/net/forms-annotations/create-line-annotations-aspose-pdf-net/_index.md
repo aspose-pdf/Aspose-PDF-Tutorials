@@ -172,20 +172,20 @@ Most már megtanultad, hogyan hozhatsz létre soros megjegyzéseket az Aspose.PD
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a telepítési részben leírtak szerint bármelyik csomagkezelőt.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a telepítési részben leírtak szerint bármelyik csomagkezelőt.
 
-2. **Testreszabhatom a vonalszíneket és stílusokat?**
-   - Igen, olyan tulajdonságok, mint `LineColor` és `Dash` teljes testreszabást tesz lehetővé.
+**Testreszabhatom a vonalszíneket és stílusokat?**  
+Igen, olyan tulajdonságok, mint `LineColor` és `Dash` teljes testreszabást tesz lehetővé.
 
-3. **Milyen felhasználási esetei vannak az annotációknak?**
-   - jegyzetek használhatók szöveg kiemelésére, vonalak rajzolására vagy megjegyzések PDF-ekhez való hozzáadására.
+**Milyen felhasználási esetei vannak az annotációknak?**  
+jegyzetek használhatók szöveg kiemelésére, vonalak rajzolására vagy megjegyzések PDF-ekhez való hozzáadására.
 
-4. **Hogyan kezelhetem az Aspose.PDF licencelését?**
-   - Szerezzen be ideiglenes vagy teljes jogosítványt a [Aspose weboldal](https://purchase.aspose.com/buy).
+**Hogyan kezelhetem az Aspose.PDF licencelését?**  
+Szerezzen be ideiglenes vagy teljes jogosítványt a [Aspose weboldal](https://purchase.aspose.com/buy).
 
-5. **Mi van, ha a megjegyzéseim nem jelennek meg helyesen?**
-   - Győződjön meg arról, hogy a koordináták és a tulajdonságok pontosan vannak beállítva; ellenőrizze a konzolon az esetleges kivételeket.
+**Mi van, ha a megjegyzéseim nem jelennek meg helyesen?**  
+Győződjön meg arról, hogy a koordináták és a tulajdonságok pontosan vannak beállítva; ellenőrizze a konzolon az esetleges kivételeket.
 
 ## Erőforrás
 

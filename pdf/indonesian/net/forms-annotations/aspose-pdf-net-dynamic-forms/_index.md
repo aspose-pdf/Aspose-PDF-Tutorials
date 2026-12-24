@@ -148,16 +148,21 @@ Siap mengubah penanganan PDF Anda? Cobalah terapkan solusi ini hari ini!
 
 ## Bagian FAQ
 ### Pertanyaan Umum
-1. **Bagaimana cara menetapkan kolom teks sebagai opsional, bukan wajib?**
-   - Menggunakan `PropertyFlag.Optional` saat mengatur atribut bidang.
-2. **Bisakah saya menerapkan teknik ini dalam aplikasi ASP.NET?**
-   - Tentu saja! Aspose.PDF kompatibel dengan aplikasi web.
-3. **Bagaimana jika PDF saya memiliki bidang yang perlu dimodifikasi?**
-   - Muat dokumen dan gunakan `FormEditor` untuk mengubah bidang yang ada seperti ditunjukkan di atas.
-4. **Bagaimana saya dapat menangani kesalahan saat mengatur atribut bidang?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk penanganan kesalahan yang kuat.
-5. **Apakah ada batasan jumlah bidang yang dapat saya tambahkan ke PDF?**
-   - Meskipun tidak ada batasan tegas yang diterapkan, kinerja dapat menurun jika terjadi manipulasi bidang yang berlebihan.
+
+**Bagaimana cara menetapkan kolom teks sebagai opsional, bukan wajib?**  
+Menggunakan `PropertyFlag.Optional` saat mengatur atribut bidang.
+
+**Bisakah saya menerapkan teknik ini dalam aplikasi ASP.NET?**  
+Tentu saja! Aspose.PDF kompatibel dengan aplikasi web.
+
+**Bagaimana jika PDF saya memiliki bidang yang perlu dimodifikasi?**  
+Muat dokumen dan gunakan `FormEditor` untuk mengubah bidang yang ada seperti ditunjukkan di atas.
+
+**Bagaimana saya dapat menangani kesalahan saat mengatur atribut bidang?**  
+Terapkan blok try-catch di sekitar kode Anda untuk penanganan kesalahan yang kuat.
+
+**Apakah ada batasan jumlah bidang yang dapat saya tambahkan ke PDF?**  
+Meskipun tidak ada batasan tegas yang diterapkan, kinerja dapat menurun jika terjadi manipulasi bidang yang berlebihan.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

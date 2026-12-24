@@ -151,16 +151,21 @@ Các tình huống thực tế để thêm tem hình ảnh bao gồm:
 Bạn đã học cách thêm tem hình ảnh tùy chỉnh vào tiêu đề PDF của mình bằng Aspose.PDF cho .NET. Từ việc thiết lập thư viện đến triển khai và quản lý đường dẫn tệp, bạn đã sẵn sàng bắt đầu cải thiện PDF của mình bằng các nét chuyên nghiệp. Hãy cân nhắc khám phá thêm các tính năng như hợp nhất hoặc mã hóa PDF tiếp theo.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện để xử lý tài liệu PDF trong các ứng dụng .NET.
-2. **Làm thế nào để thêm dấu hình ảnh vào một trang cụ thể thay vì tất cả các trang?**
-   - Truy cập mong muốn `Page` đối tượng từ `pdfDocument.Pages` và áp dụng `AddStamp`.
-3. **Tôi có thể sử dụng Aspose.PDF cho mục đích thương mại không?**
-   - Có, dù là giấy phép đã mua hay giấy phép tạm thời.
-4. **ImageStamp hỗ trợ những định dạng hình ảnh nào?**
-   - Các định dạng như JPEG, PNG, BMP, v.v. đều được hỗ trợ.
-5. **Làm thế nào để giải quyết lỗi đường dẫn tệp khi lưu tài liệu?**
-   - Đảm bảo thư mục đầu ra tồn tại và đường dẫn được thiết lập chính xác.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện để xử lý tài liệu PDF trong các ứng dụng .NET.
+
+**Làm thế nào để thêm dấu hình ảnh vào một trang cụ thể thay vì tất cả các trang?**  
+Truy cập mong muốn `Page` đối tượng từ `pdfDocument.Pages` và áp dụng `AddStamp`.
+
+**Tôi có thể sử dụng Aspose.PDF cho mục đích thương mại không?**  
+Có, dù là giấy phép đã mua hay giấy phép tạm thời.
+
+**ImageStamp hỗ trợ những định dạng hình ảnh nào?**  
+Các định dạng như JPEG, PNG, BMP, v.v. đều được hỗ trợ.
+
+**Làm thế nào để giải quyết lỗi đường dẫn tệp khi lưu tài liệu?**  
+Đảm bảo thư mục đầu ra tồn tại và đường dẫn được thiết lập chính xác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

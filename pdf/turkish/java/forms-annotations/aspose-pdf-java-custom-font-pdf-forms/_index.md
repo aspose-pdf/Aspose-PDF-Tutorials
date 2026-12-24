@@ -138,16 +138,21 @@ Bu kılavuzu takip ederek, Java için Aspose.PDF kullanarak bir PDF'deki form al
 Daha ileri gitmeye hazır mısınız? Aşağıdaki kaynaklara göz atın veya topluluk tartışmalarımıza katılın!
 
 ## SSS Bölümü
-1. **Fontum depoda listelenmemişse ne yapmalıyım?**
-   - Yazı tipinin sisteminizde yüklü olduğundan emin olun veya alternatif bir yazı tipi kullanın.
-2. **Birden fazla alanın yazı tipini aynı anda değiştirebilir miyim?**
-   - Evet, form alanları üzerinde yineleme yapın ve her birine benzer ayarları uygulayın.
-3. **Aspose.PDF Java'yı kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut; ancak filigran olmadan tam işlevsellik için lisans gerekiyor.
-4. **PDF düzenleme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - İstisnaları ve günlük hatalarını zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
-5. **Bu yöntem Aspose.PDF tarafından desteklenen diğer programlama dilleriyle de çalışabilir mi?**
-   - Evet, Aspose.PDF'in .NET, C++ ve diğer dil sürümlerinde benzer işlevler mevcuttur.
+
+**Fontum depoda listelenmemişse ne yapmalıyım?**  
+Yazı tipinin sisteminizde yüklü olduğundan emin olun veya alternatif bir yazı tipi kullanın.
+
+**Birden fazla alanın yazı tipini aynı anda değiştirebilir miyim?**  
+Evet, form alanları üzerinde yineleme yapın ve her birine benzer ayarları uygulayın.
+
+**Aspose.PDF Java'yı kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut; ancak filigran olmadan tam işlevsellik için lisans gerekiyor.
+
+**PDF düzenleme sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları ve günlük hatalarını zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**Bu yöntem Aspose.PDF tarafından desteklenen diğer programlama dilleriyle de çalışabilir mi?**  
+Evet, Aspose.PDF'in .NET, C++ ve diğer dil sürümlerinde benzer işlevler mevcuttur.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

@@ -124,20 +124,21 @@ Entdecken Sie die zusätzlichen Funktionen von Aspose.PDF zur weiteren Anpassung
 Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren, um zu sehen, wie sie Ihre PDF-Workflows verbessern können!
 
 ## FAQ-Bereich
-1. **Kann ich JavaScript-Aktionen auf alle Formularfelder anwenden?**
-   - Ja, Sie können JavaScript-Aktionen auf jedes Formularfeld anwenden, indem Sie es anhand seines Namens abrufen und die entsprechende Aktion festlegen.
 
-2. **Was sind einige gängige Anwendungsfälle für JavaScript in PDFs?**
-   - Zu den üblichen Anwendungsfällen zählen Eingabevalidierung, dynamische Berechnungen und bedingte Formatierung.
+**Kann ich JavaScript-Aktionen auf alle Formularfelder anwenden?**  
+Ja, Sie können JavaScript-Aktionen auf jedes Formularfeld anwenden, indem Sie es anhand seines Namens abrufen und die entsprechende Aktion festlegen.
 
-3. **Wie gehe ich mit Fehlern beim Einrichten von JavaScript-Aktionen um?**
-   - Überprüfen Sie Ihre Skripte auf Syntaxfehler und stellen Sie sicher, dass die Feldnamen genau mit denen im Dokument übereinstimmen.
+**Was sind einige gängige Anwendungsfälle für JavaScript in PDFs?**  
+Zu den üblichen Anwendungsfällen zählen Eingabevalidierung, dynamische Berechnungen und bedingte Formatierung.
 
-4. **Ist es möglich, Aspose.PDF in andere Systeme zu integrieren?**
-   - Ja, Aspose.PDF kann in verschiedene Systeme wie Datenbanken oder CRM-Tools integriert werden, um die Datenverarbeitung zu optimieren.
+**Wie gehe ich mit Fehlern beim Einrichten von JavaScript-Aktionen um?**  
+Überprüfen Sie Ihre Skripte auf Syntaxfehler und stellen Sie sicher, dass die Feldnamen genau mit denen im Dokument übereinstimmen.
 
-5. **Wie lässt sich die Leistung beim Arbeiten mit großen PDF-Dateien am besten verwalten?**
-   - Eine effiziente Speicherverwaltung und die Optimierung der Skriptausführung sind für die Aufrechterhaltung der Leistung bei großen Dokumenten von entscheidender Bedeutung.
+**Ist es möglich, Aspose.PDF in andere Systeme zu integrieren?**  
+Ja, Aspose.PDF kann in verschiedene Systeme wie Datenbanken oder CRM-Tools integriert werden, um die Datenverarbeitung zu optimieren.
+
+**Wie lässt sich die Leistung beim Arbeiten mit großen PDF-Dateien am besten verwalten?**  
+Eine effiziente Speicherverwaltung und die Optimierung der Skriptausführung sind für die Aufrechterhaltung der Leistung bei großen Dokumenten von entscheidender Bedeutung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

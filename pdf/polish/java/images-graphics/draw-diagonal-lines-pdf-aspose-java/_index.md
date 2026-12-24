@@ -151,20 +151,21 @@ Aby zapewnić płynne działanie aplikacji podczas generowania plików PDF, nale
 Nauczyłeś się, jak używać Aspose.PDF dla Java do tworzenia dokumentów PDF z liniami ukośnymi rozciągającymi się na całą stronę. Ta funkcja poprawia atrakcyjność wizualną i funkcjonalność dokumentu. Następnie zapoznaj się z bardziej zaawansowanymi funkcjami Aspose.PDF lub zintegruj tę możliwość z większym projektem, aby zobaczyć jej pełny potencjał.
 
 ## Sekcja FAQ
-1. **Czy mogę użyć tego kodu do innych kształtów?**
-   Tak, Aspose.PDF obsługuje różne obiekty rysunkowe, takie jak prostokąty, elipsy i wielokąty.
 
-2. **Co się stanie, jeśli moje wiersze nie będą obejmowały całej strony?**
-   Sprawdź dokładnie ustawienia marginesów i upewnij się, że `Graph` wymiary odpowiadają pełnemu rozmiarowi strony.
+**Czy mogę użyć tego kodu do innych kształtów?**  
+Tak, Aspose.PDF obsługuje różne obiekty rysunkowe, takie jak prostokąty, elipsy i wielokąty.
 
-3. **Jak radzić sobie z wyjątkami w tym procesie?**
-   Otaczaj swój kod blokami try-catch, aby sprawnie zarządzać potencjalnymi błędami.
+**Co się stanie, jeśli moje wiersze nie będą obejmowały całej strony?**  
+Sprawdź dokładnie ustawienia marginesów i upewnij się, że `Graph` wymiary odpowiadają pełnemu rozmiarowi strony.
 
-4. **Czy Aspose.PDF potrafi rysować krzywe i łuki?**
-   Tak, zawiera zajęcia umożliwiające rysowanie skomplikowanych kształtów wykraczających poza linie proste.
+**Jak radzić sobie z wyjątkami w tym procesie?**  
+Otaczaj swój kod blokami try-catch, aby sprawnie zarządzać potencjalnymi błędami.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**
-   Ten [Aspose.PDF Dokumentacja Java](https://reference.aspose.com/pdf/java/) oferują obszerne przewodniki i przykłady kodu.
+**Czy Aspose.PDF potrafi rysować krzywe i łuki?**  
+Tak, zawiera zajęcia umożliwiające rysowanie skomplikowanych kształtów wykraczających poza linie proste.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**  
+Ten [Aspose.PDF Dokumentacja Java](https://reference.aspose.com/pdf/java/) oferują obszerne przewodniki i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Aspose.PDF Dokumentacja Java](https://reference.aspose.com/pdf/java/).

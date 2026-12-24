@@ -151,20 +151,20 @@ Sẵn sàng cải thiện tài liệu kỹ thuật số của bạn? Hãy thử 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Đây là thư viện cho phép tạo, chỉnh sửa và chuyển đổi PDF trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện cho phép tạo, chỉnh sửa và chuyển đổi PDF trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.PDF?**
-   - Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc Package Manager.
+**Làm thế nào để cài đặt Aspose.PDF?**  
+Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc Package Manager.
 
-3. **Tôi chỉ có thể sử dụng nó với C# thôi phải không?**
-   - Có, nó được thiết kế cho C# nhưng có thể sử dụng với bất kỳ ngôn ngữ nào tương thích với .NET.
+**Tôi chỉ có thể sử dụng nó với C# thôi phải không?**  
+Có, nó được thiết kế cho C# nhưng có thể sử dụng với bất kỳ ngôn ngữ nào tương thích với .NET.
 
-4. **Một số vấn đề thường gặp khi nhập dấu trang là gì?**
-   - Đảm bảo cấu trúc XML khớp với định dạng mong muốn; đường dẫn không chính xác cũng có thể gây ra lỗi.
+**Một số vấn đề thường gặp khi nhập dấu trang là gì?**  
+Đảm bảo cấu trúc XML khớp với định dạng mong muốn; đường dẫn không chính xác cũng có thể gây ra lỗi.
 
-5. **Có sự khác biệt về hiệu suất giữa các tệp PDF lớn và nhỏ không?**
-   - Có, các tệp lớn hơn có thể yêu cầu phải quản lý bộ nhớ nhiều hơn.
+**Có sự khác biệt về hiệu suất giữa các tệp PDF lớn và nhỏ không?**  
+Có, các tệp lớn hơn có thể yêu cầu phải quản lý bộ nhớ nhiều hơn.
 
 ## Tài nguyên
 

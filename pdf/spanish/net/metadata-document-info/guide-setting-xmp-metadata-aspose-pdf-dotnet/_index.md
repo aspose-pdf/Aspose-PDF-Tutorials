@@ -129,20 +129,20 @@ Explore la extensa documentación o experimente con otras funciones como la extr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué son los metadatos XMP?**
-   - XMP (Extensible Metadata Platform) es un estándar para gestionar metainformación sobre documentos y medios digitales.
+**¿Qué son los metadatos XMP?**  
+XMP (Extensible Metadata Platform) es un estándar para gestionar metainformación sobre documentos y medios digitales.
 
-2. **¿Cómo manejo archivos PDF grandes con Aspose.PDF?**
-   - Utilice prácticas eficientes de manejo de archivos, cargue sólo las partes necesarias del documento cuando sea posible y asegúrese de la eliminación adecuada de los objetos.
+**¿Cómo manejo archivos PDF grandes con Aspose.PDF?**  
+Utilice prácticas eficientes de manejo de archivos, cargue sólo las partes necesarias del documento cuando sea posible y asegúrese de la eliminación adecuada de los objetos.
 
-3. **¿Puedo modificar metadatos existentes en un PDF usando Aspose.PDF?**
-   - Sí, puede leer y sobrescribir campos de metadatos existentes dentro de un documento PDF.
+**¿Puedo modificar metadatos existentes en un PDF usando Aspose.PDF?**  
+Sí, puede leer y sobrescribir campos de metadatos existentes dentro de un documento PDF.
 
-4. **¿Cuáles son algunos errores comunes al configurar metadatos XMP?**
-   - Los problemas comunes incluyen el registro incorrecto del espacio de nombres o el intento de acceder a propiedades de metadatos inexistentes.
+**¿Cuáles son algunos errores comunes al configurar metadatos XMP?**  
+Los problemas comunes incluyen el registro incorrecto del espacio de nombres o el intento de acceder a propiedades de metadatos inexistentes.
 
-5. **¿Existe soporte para procesar por lotes varios archivos PDF?**
-   - Aspose.PDF admite la iteración sobre directorios de archivos PDF y la aplicación de operaciones en un bucle, lo que permite el procesamiento por lotes.
+**¿Existe soporte para procesar por lotes varios archivos PDF?**  
+Aspose.PDF admite la iteración sobre directorios de archivos PDF y la aplicación de operaciones en un bucle, lo que permite el procesamiento por lotes.
 
 ## Recursos
 

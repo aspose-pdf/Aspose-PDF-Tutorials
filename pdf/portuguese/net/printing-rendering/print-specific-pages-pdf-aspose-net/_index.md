@@ -152,16 +152,21 @@ Agora você aprendeu a usar o Aspose.PDF para .NET para imprimir intervalos de p
 Explore outros recursos do Aspose.PDF, como edição ou mesclagem de documentos, para aprimorar ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **Posso imprimir vários intervalos de páginas de uma só vez?**
-   Sim, configure vários conjuntos de `PageSettings` e `PrinterSettings`.
-2. **E se minha impressora não estiver listada?**
-   Verifique a lista de impressoras disponíveis no seu sistema e atualize-a `PrinterName` de acordo.
-3. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   Considere dividi-los em documentos menores ou usar os métodos de eficiência de memória do Aspose.PDF.
-4. **Existe algum custo para usar o Aspose.PDF?**
-   Embora um teste gratuito esteja disponível, é necessária a compra de uma licença para uso a longo prazo.
-5. **Posso personalizar ainda mais o layout de impressão?**
-   Sim, explore configurações adicionais em `PageSettings` para margens, orientação e muito mais.
+
+**Posso imprimir vários intervalos de páginas de uma só vez?**  
+Sim, configure vários conjuntos de `PageSettings` e `PrinterSettings`.
+
+**E se minha impressora não estiver listada?**  
+Verifique a lista de impressoras disponíveis no seu sistema e atualize-a `PrinterName` de acordo.
+
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Considere dividi-los em documentos menores ou usar os métodos de eficiência de memória do Aspose.PDF.
+
+**Existe algum custo para usar o Aspose.PDF?**  
+Embora um teste gratuito esteja disponível, é necessária a compra de uma licença para uso a longo prazo.
+
+**Posso personalizar ainda mais o layout de impressão?**  
+Sim, explore configurações adicionais em `PageSettings` para margens, orientação e muito mais.
 
 ## Recursos
 - **Documentação**: [Aspose PDF .NET Docs](https://reference.aspose.com/pdf/net/)

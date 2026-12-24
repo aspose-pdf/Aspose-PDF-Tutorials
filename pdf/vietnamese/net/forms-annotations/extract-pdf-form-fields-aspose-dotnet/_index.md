@@ -149,20 +149,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF trên Linux?**
-   Bạn có thể sử dụng .NET Core, nền tảng đa nền tảng, để chạy các ứng dụng có bao gồm Aspose.PDF.
+**Làm thế nào để cài đặt Aspose.PDF trên Linux?**  
+Bạn có thể sử dụng .NET Core, nền tảng đa nền tảng, để chạy các ứng dụng có bao gồm Aspose.PDF.
 
-2. **Tôi có thể lấy giá trị từ tất cả các trường biểu mẫu cùng một lúc không?**
-   Có, lặp lại các trường bằng cách sử dụng `pdfForm.FieldNames` và áp dụng các kỹ thuật tương tự cho từng lĩnh vực.
+**Tôi có thể lấy giá trị từ tất cả các trường biểu mẫu cùng một lúc không?**  
+Có, lặp lại các trường bằng cách sử dụng `pdfForm.FieldNames` và áp dụng các kỹ thuật tương tự cho từng lĩnh vực.
 
-3. **Nếu biểu mẫu PDF của tôi có cấu trúc lồng nhau hoặc phức tạp thì sao?**
-   Sử dụng các phương pháp truy vấn nâng cao do Aspose.PDF cung cấp để giải quyết những vấn đề phức tạp như vậy.
+**Nếu biểu mẫu PDF của tôi có cấu trúc lồng nhau hoặc phức tạp thì sao?**  
+Sử dụng các phương pháp truy vấn nâng cao do Aspose.PDF cung cấp để giải quyết những vấn đề phức tạp như vậy.
 
-4. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   Trước tiên, bạn cần giải mã tài liệu bằng cách sử dụng `pdfForm.Decrypt("password")`.
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Trước tiên, bạn cần giải mã tài liệu bằng cách sử dụng `pdfForm.Decrypt("password")`.
 
-5. **Có cách nào để cập nhật giá trị trường biểu mẫu bằng Aspose.PDF không?**
-   Chắc chắn, hãy sử dụng các phương pháp như `pdfForm.SetField("field_name", "new_value")` để sửa đổi các trường hiện có.
+**Có cách nào để cập nhật giá trị trường biểu mẫu bằng Aspose.PDF không?**  
+Chắc chắn, hãy sử dụng các phương pháp như `pdfForm.SetField("field_name", "new_value")` để sửa đổi các trường hiện có.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

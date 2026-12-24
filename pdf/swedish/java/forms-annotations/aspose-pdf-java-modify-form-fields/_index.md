@@ -103,16 +103,22 @@ Genom att följa den här guiden har du lärt dig att använda Aspose.PDF för J
 - Utforska ytterligare funktioner som att lägga till anteckningar eller digitala signaturer.
 **Uppmaning till handling**Försök att implementera den här lösningen i ditt nästa Java-projekt och upplev kraften i automatisering med Aspose.PDF för Java!
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för Java?**
-   - Ett robust bibliotek som låter utvecklare skapa, manipulera och konvertera PDF-dokument i Java-applikationer.
-2. **Hur får jag en licens för full funktionalitet?**
-   - Köp eller begär en tillfällig licens via Asposes webbplats.
-3. **Kan jag ändra andra typer av formulärfält förutom textrutor?**
-   - Ja, du kan också justera kryssrutor, radioknappar och rullgardinsmenyer med liknande metoder.
-4. **Vilka är några vanliga problem när man redigerar PDF-filer med Aspose.PDF?**
-   - Se till att din PDF inte är krypterad eller skyddad mot ändringar; kontrollera versionskompatibilitet.
-5. **Var kan jag hitta fler resurser om hur man arbetar med Aspose.PDF i Java?**
-   - Besök det officiella dokumentations- och supportforumet för omfattande guider och diskussioner i gemenskapen.
+
+**Vad är Aspose.PDF för Java?**  
+Ett robust bibliotek som låter utvecklare skapa, manipulera och konvertera PDF-dokument i Java-applikationer.
+
+**Hur får jag en licens för full funktionalitet?**  
+Köp eller begär en tillfällig licens via Asposes webbplats.
+
+**Kan jag ändra andra typer av formulärfält förutom textrutor?**  
+Ja, du kan också justera kryssrutor, radioknappar och rullgardinsmenyer med liknande metoder.
+
+**Vilka är några vanliga problem när man redigerar PDF-filer med Aspose.PDF?**  
+Se till att din PDF inte är krypterad eller skyddad mot ändringar; kontrollera versionskompatibilitet.
+
+**Var kan jag hitta fler resurser om hur man arbetar med Aspose.PDF i Java?**  
+Besök det officiella dokumentations- och supportforumet för omfattande guider och diskussioner i gemenskapen.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/java/)
 - [Ladda ner](https://releases.aspose.com/pdf/java/)

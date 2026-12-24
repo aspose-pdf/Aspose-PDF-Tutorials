@@ -116,16 +116,21 @@ bookmarkEditor.Save(dataDir + "CreateBookmarks-PagesProperties_out.pdf");
 准备好尝试了吗？前往 [Aspose 的文档](https://reference.aspose.com/pdf/net/) 获取更多资源和支持选项。
 
 ## 常见问题解答部分
-1. **使用 Aspose.PDF .NET 作为书签的主要目的是什么？**
-   - 在 .NET 环境中以编程方式有效地添加、编辑或管理 PDF 书签。
-2. **我可以自定义书签的颜色和样式吗？**
-   - 是的，您可以在创建书签时指定颜色和其他属性。
-3. **是否可以使用 Aspose.PDF 创建嵌套书签？**
-   - 当然！你可以按层级结构构建书签，以便更好地导航。
-4. **如何处理 PDF 处理过程中的错误？**
-   - 在操作周围实现 try-catch 块以优雅地管理异常。
-5. **Aspose.PDF 可以在云环境中使用吗？**
-   - 是的，Aspose 提供云 API，支持在云应用程序中进行 PDF 操作。
+
+**使用 Aspose.PDF .NET 作为书签的主要目的是什么？**  
+在 .NET 环境中以编程方式有效地添加、编辑或管理 PDF 书签。
+
+**我可以自定义书签的颜色和样式吗？**  
+是的，您可以在创建书签时指定颜色和其他属性。
+
+**是否可以使用 Aspose.PDF 创建嵌套书签？**  
+当然！你可以按层级结构构建书签，以便更好地导航。
+
+**如何处理 PDF 处理过程中的错误？**  
+在操作周围实现 try-catch 块以优雅地管理异常。
+
+**Aspose.PDF 可以在云环境中使用吗？**  
+是的，Aspose 提供云 API，支持在云应用程序中进行 PDF 操作。
 
 ## 资源
 - [Aspose.PDF .NET文档](https://reference.aspose.com/pdf/net/)

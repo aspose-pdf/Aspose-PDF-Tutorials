@@ -162,16 +162,21 @@ Vous savez maintenant comment utiliser Aspose.PDF pour .NET pour mettre à jour 
 **Prêt à relever le défi ? Essayez ces techniques et découvrez comment elles peuvent optimiser vos processus de gestion PDF !**
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque offrant des fonctionnalités complètes pour la création, l'édition et la conversion de fichiers PDF dans les applications .NET.
-2. **Puis-je mettre à jour les annotations sans modifier l’apparence du document d’origine ?**
-   - Oui, vous pouvez modifier de manière sélective les propriétés d’annotation sans altérer l’aspect général de votre document.
-3. **Quels types d’annotations peuvent être mis à jour à l’aide d’Aspose.PDF ?**
-   - Différents types d'annotations tels que FreeTextAnnotation et HighlightAnnotation peuvent être manipulés par programmation.
-4. **Est-il possible d'utiliser Aspose.PDF dans une application .NET multiplateforme ?**
-   - Absolument ! Aspose.PDF prend en charge .NET Core, permettant une utilisation sur différents systèmes d'exploitation, notamment Windows, macOS et Linux.
-5. **Comment gérer les erreurs lors de la mise à jour des annotations avec Aspose.PDF ?**
-   - Implémentez la gestion des erreurs en interceptant les exceptions lors des mises à jour d'annotations pour garantir un comportement robuste de l'application.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque offrant des fonctionnalités complètes pour la création, l'édition et la conversion de fichiers PDF dans les applications .NET.
+
+**Puis-je mettre à jour les annotations sans modifier l’apparence du document d’origine ?**  
+Oui, vous pouvez modifier de manière sélective les propriétés d’annotation sans altérer l’aspect général de votre document.
+
+**Quels types d’annotations peuvent être mis à jour à l’aide d’Aspose.PDF ?**  
+Différents types d'annotations tels que FreeTextAnnotation et HighlightAnnotation peuvent être manipulés par programmation.
+
+**Est-il possible d'utiliser Aspose.PDF dans une application .NET multiplateforme ?**  
+Absolument ! Aspose.PDF prend en charge .NET Core, permettant une utilisation sur différents systèmes d'exploitation, notamment Windows, macOS et Linux.
+
+**Comment gérer les erreurs lors de la mise à jour des annotations avec Aspose.PDF ?**  
+Implémentez la gestion des erreurs en interceptant les exceptions lors des mises à jour d'annotations pour garantir un comportement robuste de l'application.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/)

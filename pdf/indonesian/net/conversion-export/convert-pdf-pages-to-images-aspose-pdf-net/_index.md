@@ -133,16 +133,21 @@ Jelajahi fitur Aspose.PDF lainnya, seperti ekstraksi teks atau pengisian formuli
 Cobalah menerapkan solusi ini dalam proyek Anda dan lihat bagaimana ia menyederhanakan tugas pemrosesan dokumen Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara mengonversi halaman PDF ke PNG, bukan JPEG?**
-   - Menggunakan `ImageFormat.Png` saat menelepon `GetNextImage()` untuk keluaran PNG.
-2. **Apakah Aspose.PDF gratis untuk digunakan?**
-   - Tersedia uji coba gratis, tetapi fitur tambahan memerlukan lisensi.
-3. **Bisakah saya mengonversi PDF yang dilindungi kata sandi?**
-   - Ya, berikan kata sandi menggunakan `BindPdf` dengan kelebihan beban yang menerimanya.
-4. **Apa yang harus saya lakukan jika gambar saya buram?**
-   - Sesuaikan pengaturan resolusi gambar sebelum konversi untuk kualitas yang lebih baik.
-5. **Bagaimana saya dapat mengintegrasikan Aspose.PDF dengan sistem lain?**
-   - Jelajahi REST API atau gunakan layanan Aspose Cloud untuk kemungkinan integrasi.
+
+**Bagaimana cara mengonversi halaman PDF ke PNG, bukan JPEG?**  
+Menggunakan `ImageFormat.Png` saat menelepon `GetNextImage()` untuk keluaran PNG.
+
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Tersedia uji coba gratis, tetapi fitur tambahan memerlukan lisensi.
+
+**Bisakah saya mengonversi PDF yang dilindungi kata sandi?**  
+Ya, berikan kata sandi menggunakan `BindPdf` dengan kelebihan beban yang menerimanya.
+
+**Apa yang harus saya lakukan jika gambar saya buram?**  
+Sesuaikan pengaturan resolusi gambar sebelum konversi untuk kualitas yang lebih baik.
+
+**Bagaimana saya dapat mengintegrasikan Aspose.PDF dengan sistem lain?**  
+Jelajahi REST API atau gunakan layanan Aspose Cloud untuk kemungkinan integrasi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

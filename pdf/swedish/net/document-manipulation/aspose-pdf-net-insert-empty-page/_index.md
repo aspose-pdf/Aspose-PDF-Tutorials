@@ -143,16 +143,20 @@ Redo att prova det? Gå till [Aspose-dokumentation](https://reference.aspose.com
 
 ## FAQ-sektion
 
-1. **Kan jag infoga flera tomma sidor samtidigt?**
-   - Ja, använd en loop för att ringa `Insert()` för varje sida du vill lägga till.
-2. **Vad händer om indexet är utanför intervallet när man infogar en sida?**
-   - Se till att ditt index inte överstiger det aktuella antalet sidor plus ett.
-3. **Hur hanterar jag undantag vid PDF-manipulation?**
-   - Implementera try-catch-block runt Aspose-operationer för att hantera eventuella körtidsfel på ett smidigt sätt.
-4. **Finns det en gräns för hur många sidor jag kan infoga i en PDF?**
-   - Det finns ingen fördefinierad gräns, men prestandan kan försämras med mycket stora dokument.
-5. **Kan jag ta bort sidor med Aspose.PDF?**
-   - Ja, använd `pdfDocument1.Pages.Delete(int pageNumber)` för att ta bort oönskade sidor.
+**Kan jag infoga flera tomma sidor samtidigt?**  
+Ja, använd en loop för att ringa `Insert()` för varje sida du vill lägga till.
+
+**Vad händer om indexet är utanför intervallet när man infogar en sida?**  
+Se till att ditt index inte överstiger det aktuella antalet sidor plus ett.
+
+**Hur hanterar jag undantag vid PDF-manipulation?**  
+Implementera try-catch-block runt Aspose-operationer för att hantera eventuella körtidsfel på ett smidigt sätt.
+
+**Finns det en gräns för hur många sidor jag kan infoga i en PDF?**  
+Det finns ingen fördefinierad gräns, men prestandan kan försämras med mycket stora dokument.
+
+**Kan jag ta bort sidor med Aspose.PDF?**  
+Ja, använd `pdfDocument1.Pages.Delete(int pageNumber)` för att ta bort oönskade sidor.
 
 ## Resurser
 

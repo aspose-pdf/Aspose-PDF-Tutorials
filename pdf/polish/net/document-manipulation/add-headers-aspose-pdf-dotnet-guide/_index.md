@@ -154,16 +154,20 @@ Następnie możesz rozważyć dodanie znaków wodnych lub innych rodzajów piecz
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Jest to biblioteka umożliwiająca tworzenie, modyfikowanie i renderowanie plików PDF w aplikacjach .NET.
-2. **Czy mogę dodać nagłówki tylko do wybranych stron?**
-   - Tak, dostosuj pętlę w przewodniku implementacji, aby kierować ją na konkretne numery stron, a nie na wszystkie strony.
-3. **Jak dynamicznie zmieniać tekst nagłówka?**
-   - Modyfikuj `TextStamp` inicjalizacja za pomocą zmiennej lub funkcji zwracającej żądany ciąg znaków.
-4. **Co zrobić, jeśli mój dokument PDF jest chroniony hasłem?**
-   - Przed dodaniem nagłówków należy skorzystać z funkcji odszyfrowywania Aspose.PDF, zgodnie z opisem w dokumentacji.
-5. **Czy mogę dodać do nagłówków obrazy zamiast tekstu?**
-   - Oczywiście! Użyj `ImageStamp` aby nakładać obrazy na strony PDF.
+**Czym jest Aspose.PDF dla .NET?**  
+Jest to biblioteka umożliwiająca tworzenie, modyfikowanie i renderowanie plików PDF w aplikacjach .NET.
+
+**Czy mogę dodać nagłówki tylko do wybranych stron?**  
+Tak, dostosuj pętlę w przewodniku implementacji, aby kierować ją na konkretne numery stron, a nie na wszystkie strony.
+
+**Jak dynamicznie zmieniać tekst nagłówka?**  
+Modyfikuj `TextStamp` inicjalizacja za pomocą zmiennej lub funkcji zwracającej żądany ciąg znaków.
+
+**Co zrobić, jeśli mój dokument PDF jest chroniony hasłem?**  
+Przed dodaniem nagłówków należy skorzystać z funkcji odszyfrowywania Aspose.PDF, zgodnie z opisem w dokumentacji.
+
+**Czy mogę dodać do nagłówków obrazy zamiast tekstu?**  
+Oczywiście! Użyj `ImageStamp` aby nakładać obrazy na strony PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

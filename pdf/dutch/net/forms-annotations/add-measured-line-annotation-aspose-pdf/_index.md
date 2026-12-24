@@ -163,20 +163,20 @@ Ontdek andere functies van Aspose.PDF .NET, zoals tekstannotaties of formulierve
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - U kunt de .NET CLI, Package Manager Console of NuGet Package Manager UI gebruiken om Aspose.PDF aan uw project toe te voegen.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+U kunt de .NET CLI, Package Manager Console of NuGet Package Manager UI gebruiken om Aspose.PDF aan uw project toe te voegen.
 
-2. **Kan ik de meeteenheid in de aantekening wijzigen?**
-   - Ja, wijzig de `UnitLabel` eigendom van de `Measure.NumberFormat` object om verschillende eenheden in te stellen, zoals inches (`"in"`), centimeter (`"cm"`), enz.
+**Kan ik de meeteenheid in de aantekening wijzigen?**  
+Ja, wijzig de `UnitLabel` eigendom van de `Measure.NumberFormat` object om verschillende eenheden in te stellen, zoals inches (`"in"`), centimeter (`"cm"`), enz.
 
-3. **Wat moet ik doen als mijn document niet goed wordt geladen?**
-   - Controleer het bestandspad en zorg dat Aspose.PDF correct in uw project is geïnstalleerd.
+**Wat moet ik doen als mijn document niet goed wordt geladen?**  
+Controleer het bestandspad en zorg dat Aspose.PDF correct in uw project is geïnstalleerd.
 
-4. **Hoe pas ik de lijnstijl van aantekeningen aan?**
-   - Gebruik eigenschappen zoals `StartingStyle` En `EndingStyle` om aan te passen hoe lijnen aan hun eindpunten worden weergegeven.
+**Hoe pas ik de lijnstijl van aantekeningen aan?**  
+Gebruik eigenschappen zoals `StartingStyle` En `EndingStyle` om aan te passen hoe lijnen aan hun eindpunten worden weergegeven.
 
-5. **Is er een manier om de wijzigingen te bekijken voordat ik de PDF opsla?**
-   - Aspose.PDF heeft geen ingebouwde voorvertoningsfunctie, maar u kunt tussenliggende versies opslaan voor testdoeleinden.
+**Is er een manier om de wijzigingen te bekijken voordat ik de PDF opsla?**  
+Aspose.PDF heeft geen ingebouwde voorvertoningsfunctie, maar u kunt tussenliggende versies opslaan voor testdoeleinden.
 
 ## Bronnen
 

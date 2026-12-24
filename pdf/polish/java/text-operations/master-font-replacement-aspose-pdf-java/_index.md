@@ -153,11 +153,21 @@ Teraz wiesz, jak używać Aspose.PDF for Java do ładowania i zastępowania czci
 Spróbuj wdrożyć to rozwiązanie w swoich projektach i poznaj dodatkowe funkcjonalności udostępniane przez Aspose.PDF. Jeśli masz jakieś pytania lub potrzebujesz wsparcia, nie wahaj się skontaktować z nami za pośrednictwem [Fora Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.PDF dla Java ze starszymi wersjami JDK?** Chociaż nowsze funkcje mogą wymagać najnowszych JDK, Aspose.PDF obsługuje szereg wersji. Zawsze sprawdzaj zgodność.
-2. **Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?** Skorzystaj z bezpłatnej licencji próbnej, aby tymczasowo przetestować wszystkie funkcjonalności bez ograniczeń.
-3. **Co się stanie, jeśli zamiana czcionek nie będzie działać dla wszystkich fragmentów tekstu?** Upewnij się, że kryteria wyszukiwania są prawidłowe `TextFragmentAbsorber` są poprawne i że czcionki znajdują się w repozytorium Twojego systemu.
-4. **Czy Aspose.PDF nadaje się do przetwarzania dokumentów na dużą skalę?** Tak, przy odpowiedniej konfiguracji i zarządzaniu pamięcią może on efektywnie obsługiwać rozbudowane operacje na dokumentach.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF w Javie?** Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/pdf/java/) i przejrzyj przykłady kodu, aby uzyskać dodatkowe informacje.
+
+**Czy mogę używać Aspose.PDF dla Java ze starszymi wersjami JDK?**  
+Chociaż nowsze funkcje mogą wymagać najnowszych JDK, Aspose.PDF obsługuje szereg wersji. Zawsze sprawdzaj zgodność.
+
+**Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?**  
+Skorzystaj z bezpłatnej licencji próbnej, aby tymczasowo przetestować wszystkie funkcjonalności bez ograniczeń.
+
+**Co się stanie, jeśli zamiana czcionek nie będzie działać dla wszystkich fragmentów tekstu?**  
+Upewnij się, że kryteria wyszukiwania są prawidłowe `TextFragmentAbsorber` są poprawne i że czcionki znajdują się w repozytorium Twojego systemu.
+
+**Czy Aspose.PDF nadaje się do przetwarzania dokumentów na dużą skalę?**  
+Tak, przy odpowiedniej konfiguracji i zarządzaniu pamięcią może on efektywnie obsługiwać rozbudowane operacje na dokumentach.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF w Javie?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/pdf/java/) i przejrzyj przykłady kodu, aby uzyskać dodatkowe informacje.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/)

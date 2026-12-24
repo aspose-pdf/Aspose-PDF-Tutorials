@@ -179,20 +179,20 @@ Következő lépésként érdemes lehet az Aspose.PDF egyéb funkcióit is megvi
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a HTML-fájlom kompatibilis az Aspose.PDF-fel?**
-   - Használj jól formázott HTML-t, és először egyszerű címkékkel tesztelj.
+**Hogyan biztosíthatom, hogy a HTML-fájlom kompatibilis az Aspose.PDF-fel?**  
+Használj jól formázott HTML-t, és először egyszerű címkékkel tesztelj.
 
-2. **Használhatom ezt a módszert egy webes alkalmazásban?**
-   - Igen, integrálható ASP.NET alkalmazásokba az elérési utak és konfigurációk megfelelő módosításával.
+**Használhatom ezt a módszert egy webes alkalmazásban?**  
+Igen, integrálható ASP.NET alkalmazásokba az elérési utak és konfigurációk megfelelő módosításával.
 
-3. **Milyen korlátai vannak a tábla méretének vagy az adatmennyiségnek?**
-   - A teljesítmény a rendszer erőforrásaitól függően változhat; optimalizálja az adattáblát szükség szerint.
+**Milyen korlátai vannak a tábla méretének vagy az adatmennyiségnek?**  
+A teljesítmény a rendszer erőforrásaitól függően változhat; optimalizálja az adattáblát szükség szerint.
 
-4. **Hogyan kezeljem a PDF generálása során fellépő hibákat?**
-   - A kritikus műveletek köré try-catch blokkokat kell implementálni a kivételek szabályos kezelése érdekében.
+**Hogyan kezeljem a PDF generálása során fellépő hibákat?**  
+A kritikus műveletek köré try-catch blokkokat kell implementálni a kivételek szabályos kezelése érdekében.
 
-5. **Az Aspose.PDF képes más HTML tartalmú dokumentumformátumokat is létrehozni?**
-   - Igen, további funkciókat is felfedezhet, például a HTML-oldalak közvetlen PDF-be vagy más támogatott formátumba konvertálását.
+**Az Aspose.PDF képes más HTML tartalmú dokumentumformátumokat is létrehozni?**  
+Igen, további funkciókat is felfedezhet, például a HTML-oldalak közvetlen PDF-be vagy más támogatott formátumba konvertálását.
 
 ## Erőforrás
 

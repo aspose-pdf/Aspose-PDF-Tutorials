@@ -121,16 +121,21 @@ Agora você domina a arte de dividir PDFs usando o Aspose.PDF no .NET! Ao entend
 Pronto para levar suas habilidades de gerenciamento de documentos para o próximo nível? Implemente esta solução hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso dividir PDFs sem uma licença completa?**
-   - Sim, usando uma versão de teste gratuita, embora com algumas limitações.
-2. **Como lidar com erros durante operações de fluxo de arquivos?**
-   - Use blocos try-catch para gerenciar exceções com elegância.
-3. **E se meu aplicativo travar ao manipular arquivos grandes?**
-   - Otimize o uso da memória processando em partes ou aumentando o tamanho dos buffers.
-4. **É possível dividir PDFs em páginas não consecutivas?**
-   - Sim, usando métodos como `Extract` com números de página específicos.
-5. **Como integro o Aspose.PDF com outros sistemas?**
-   - Utilize sua compatibilidade de API para se conectar com bancos de dados e serviços web.
+
+**Posso dividir PDFs sem uma licença completa?**  
+Sim, usando uma versão de teste gratuita, embora com algumas limitações.
+
+**Como lidar com erros durante operações de fluxo de arquivos?**  
+Use blocos try-catch para gerenciar exceções com elegância.
+
+**E se meu aplicativo travar ao manipular arquivos grandes?**  
+Otimize o uso da memória processando em partes ou aumentando o tamanho dos buffers.
+
+**É possível dividir PDFs em páginas não consecutivas?**  
+Sim, usando métodos como `Extract` com números de página específicos.
+
+**Como integro o Aspose.PDF com outros sistemas?**  
+Utilize sua compatibilidade de API para se conectar com bancos de dados e serviços web.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

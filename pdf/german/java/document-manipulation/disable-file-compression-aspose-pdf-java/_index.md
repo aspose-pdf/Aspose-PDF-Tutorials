@@ -113,16 +113,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie die Dateikomprimierung für einge
 Entdecken Sie weitere Funktionen von Aspose.PDF, indem Sie mit verschiedenen Konfigurationen experimentieren oder es in größere Projekte integrieren.
 
 ## FAQ-Bereich
-1. **Kann ich mit dieser Methode Ressourcen erneut komprimieren?**
-   - Ja, aktivieren Sie die Komprimierung, indem Sie die Codierungseigenschaft auf den Standardwert zurücksetzen.
-2. **Gibt es eine Größenbeschränkung für eingebettete Dateien?**
-   - Gehen Sie mit der Größe von PDF-Dateien sorgfältig um. Große Größen können die Leistung beeinträchtigen.
-3. **Was passiert, wenn ich auf eine IOException stoße?**
-   - Stellen Sie sicher, dass alle Pfade korrekt sind, und behandeln Sie Ausnahmen in Ihrem Code ordnungsgemäß.
-4. **Benötige ich für jede Funktion eine Lizenz?**
-   - Für einige Funktionen ist möglicherweise eine Lizenz erforderlich. Weitere Einzelheiten finden Sie in der Aspose-Dokumentation.
-5. **Kann ich diese Methode mit Nicht-Textdateien verwenden?**
-   - Ja, jeder Dateityp kann mit demselben Ansatz ohne Komprimierung eingebettet werden.
+
+**Kann ich mit dieser Methode Ressourcen erneut komprimieren?**  
+Ja, aktivieren Sie die Komprimierung, indem Sie die Codierungseigenschaft auf den Standardwert zurücksetzen.
+
+**Gibt es eine Größenbeschränkung für eingebettete Dateien?**  
+Gehen Sie mit der Größe von PDF-Dateien sorgfältig um. Große Größen können die Leistung beeinträchtigen.
+
+**Was passiert, wenn ich auf eine IOException stoße?**  
+Stellen Sie sicher, dass alle Pfade korrekt sind, und behandeln Sie Ausnahmen in Ihrem Code ordnungsgemäß.
+
+**Benötige ich für jede Funktion eine Lizenz?**  
+Für einige Funktionen ist möglicherweise eine Lizenz erforderlich. Weitere Einzelheiten finden Sie in der Aspose-Dokumentation.
+
+**Kann ich diese Methode mit Nicht-Textdateien verwenden?**  
+Ja, jeder Dateityp kann mit demselben Ansatz ohne Komprimierung eingebettet werden.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF Java API-Referenz](https://reference.aspose.com/pdf/java/)

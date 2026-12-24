@@ -151,16 +151,21 @@ W przypadku dużych plików PDF zoptymalizuj wydajność, wykonując następują
 Nauczyłeś się, jak dodawać niestandardowe stemple graficzne do nagłówków PDF za pomocą Aspose.PDF dla .NET. Od skonfigurowania biblioteki po wdrożenie i zarządzanie ścieżkami plików, jesteś gotowy, aby zacząć ulepszać swoje pliki PDF za pomocą profesjonalnych akcentów. Rozważ następnie zapoznanie się z innymi funkcjami, takimi jak scalanie lub szyfrowanie plików PDF.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Biblioteka umożliwiająca manipulowanie dokumentami PDF w aplikacjach .NET.
-2. **Jak dodać stempel graficzny do konkretnej strony, a nie do wszystkich stron?**
-   - Uzyskaj dostęp do żądanego `Page` obiekt z `pdfDocument.Pages` i zastosuj `AddStamp`.
-3. **Czy mogę używać Aspose.PDF w celach komercyjnych?**
-   - Tak, z zakupioną licencją lub licencją czasową.
-4. **Jakie formaty obrazów obsługuje ImageStamp?**
-   - Obsługiwane są formaty JPEG, PNG, BMP itp.
-5. **Jak rozwiązać błędy ścieżki pliku podczas zapisywania dokumentów?**
-   - Sprawdź, czy katalog wyjściowy istnieje i ścieżki są poprawnie skonfigurowane.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Biblioteka umożliwiająca manipulowanie dokumentami PDF w aplikacjach .NET.
+
+**Jak dodać stempel graficzny do konkretnej strony, a nie do wszystkich stron?**  
+Uzyskaj dostęp do żądanego `Page` obiekt z `pdfDocument.Pages` i zastosuj `AddStamp`.
+
+**Czy mogę używać Aspose.PDF w celach komercyjnych?**  
+Tak, z zakupioną licencją lub licencją czasową.
+
+**Jakie formaty obrazów obsługuje ImageStamp?**  
+Obsługiwane są formaty JPEG, PNG, BMP itp.
+
+**Jak rozwiązać błędy ścieżki pliku podczas zapisywania dokumentów?**  
+Sprawdź, czy katalog wyjściowy istnieje i ścieżki są poprawnie skonfigurowane.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

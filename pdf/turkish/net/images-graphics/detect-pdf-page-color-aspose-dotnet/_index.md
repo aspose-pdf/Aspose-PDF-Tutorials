@@ -145,20 +145,20 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF'lerin sayfa rengini nasıl be
 
 ## SSS Bölümü
 
-1. **Taranan görüntülerin renk türünü belirlemek için bu kodu kullanabilir miyim?**
-   - Evet, Aspose.PDF PDF'lere gömülü taranmış görüntüleri analiz edebilir.
+**Taranan görüntülerin renk türünü belirlemek için bu kodu kullanabilir miyim?**  
+Evet, Aspose.PDF PDF'lere gömülü taranmış görüntüleri analiz edebilir.
 
-2. **Aspose.PDF'nin ücretsiz deneme sürümlerinin sınırlamaları nelerdir?**
-   - Ücretsiz denemeler, sınırlı bir süre için veya filigranlarla özelliklere tam erişim sağlar.
+**Aspose.PDF'nin ücretsiz deneme sürümlerinin sınırlamaları nelerdir?**  
+Ücretsiz denemeler, sınırlı bir süre için veya filigranlarla özelliklere tam erişim sağlar.
 
-3. **Aspose.PDF şifrelenmiş PDF dosyalarını nasıl işler?**
-   - Eğer varsa şifre çözme bilgilerinizi vermeniz gerekmektedir; aksi takdirde erişim kısıtlanacaktır.
+**Aspose.PDF şifrelenmiş PDF dosyalarını nasıl işler?**  
+Eğer varsa şifre çözme bilgilerinizi vermeniz gerekmektedir; aksi takdirde erişim kısıtlanacaktır.
 
-4. **Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, Aspose.PDF hem .NET Framework'ü hem de .NET Core'u destekler.
+**Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, Aspose.PDF hem .NET Framework'ü hem de .NET Core'u destekler.
 
-5. **Bu işlemi birden fazla PDF dosyası için otomatikleştirebilir miyim?**
-   - Kesinlikle! Kodu dizinler üzerinde yinelemek veya daha büyük iş akışlarına entegre etmek için genişletebilirsiniz.
+**Bu işlemi birden fazla PDF dosyası için otomatikleştirebilir miyim?**  
+Kesinlikle! Kodu dizinler üzerinde yinelemek veya daha büyük iş akışlarına entegre etmek için genişletebilirsiniz.
 
 ## Kaynaklar
 

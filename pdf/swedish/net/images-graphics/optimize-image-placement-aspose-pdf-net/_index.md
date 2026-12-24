@@ -154,20 +154,20 @@ Utforska vidare genom att integrera Aspose.PDF-funktioner i större projekt elle
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett bibliotek utformat för att skapa, redigera och konvertera PDF-filer i .NET-applikationer.
+**Vad är Aspose.PDF för .NET?**  
+Ett bibliotek utformat för att skapa, redigera och konvertera PDF-filer i .NET-applikationer.
 
-2. **Hur installerar jag Aspose.PDF för .NET med hjälp av Visual Studio?**
-   - Använd NuGet Package Manager för att söka efter och installera "Aspose.PDF".
+**Hur installerar jag Aspose.PDF för .NET med hjälp av Visual Studio?**  
+Använd NuGet Package Manager för att söka efter och installera "Aspose.PDF".
 
-3. **Kan jag använda det här biblioteket med .NET Core-projekt?**
-   - Ja, Aspose.PDF stöder både .NET Framework och .NET Core.
+**Kan jag använda det här biblioteket med .NET Core-projekt?**  
+Ja, Aspose.PDF stöder både .NET Framework och .NET Core.
 
-4. **Vilka licensalternativ finns det för Aspose.PDF?**
-   - Alternativen inkluderar en gratis provperiod, en tillfällig licens eller att köpa en fullständig licens.
+**Vilka licensalternativ finns det för Aspose.PDF?**  
+Alternativen inkluderar en gratis provperiod, en tillfällig licens eller att köpa en fullständig licens.
 
-5. **Hur kan jag optimera bildprestandan i PDF-filer med Aspose.PDF?**
-   - Justera bildupplösningar och hantera resursutnyttjandet effektivt under bearbetningen.
+**Hur kan jag optimera bildprestandan i PDF-filer med Aspose.PDF?**  
+Justera bildupplösningar och hantera resursutnyttjandet effektivt under bearbetningen.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

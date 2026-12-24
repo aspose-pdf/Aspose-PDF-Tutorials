@@ -90,16 +90,22 @@ Az optimális teljesítmény érdekében:
 Az útmutató követésével megtanultad, hogyan konvertálhatsz XFA űrlapokat AcroForms formátumba az Aspose.PDF for Java használatával. Ez a készség javítja a PDF-ek kompatibilitását és egyszerűsíti a PDF-manipulációra támaszkodó munkafolyamatokat.
 **Következő lépések**Fedezze fel az Aspose.PDF további funkcióit, és fontolja meg azok integrálását szélesebb körű alkalmazásokba, például automatizált dokumentumkezelő rendszerekbe vagy egyéni adatfeldolgozási megoldásokba.
 ## GYIK szekció (H2)
-1. **Mi az XFA?**
-   - XML Forms Architecture, egy technológia, amelyet egyes PDF űrlapokban használnak az űrlapmezők dinamikus kezelésére.
-2. **Miért érdemes az XFA-t AcroForm-má konvertálni?**
-   - Az AcroForms szélesebb körben támogatott a különböző platformokon és alkalmazásokban.
-3. **Visszaállíthatok egy AcroForm űrlapot XFA űrlappá?**
-   - Ez az átalakítás nem közvetlenül visszafordítható; kompatibilitási okokból jellemzően egyirányú folyamat.
-4. **Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**
-   - Használd az ingyenes próbaverziót a kezdeti teszteléshez, kérj ideiglenes licencet a teljes funkciókhoz, vagy vásárolj hosszú távúat, ha szükséges.
-5. **Milyen gyakori buktatók vannak az Aspose.PDF Java-ban történő használatakor?**
-   - Gondoskodjon a helyes verziótelepítésről, és gondosan kezelje a fájlelérési utakat a futásidejű hibák elkerülése érdekében.
+
+**Mi az XFA?**  
+XML Forms Architecture, egy technológia, amelyet egyes PDF űrlapokban használnak az űrlapmezők dinamikus kezelésére.
+
+**Miért érdemes az XFA-t AcroForm-má konvertálni?**  
+Az AcroForms szélesebb körben támogatott a különböző platformokon és alkalmazásokban.
+
+**Visszaállíthatok egy AcroForm űrlapot XFA űrlappá?**  
+Ez az átalakítás nem közvetlenül visszafordítható; kompatibilitási okokból jellemzően egyirányú folyamat.
+
+**Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**  
+Használd az ingyenes próbaverziót a kezdeti teszteléshez, kérj ideiglenes licencet a teljes funkciókhoz, vagy vásárolj hosszú távúat, ha szükséges.
+
+**Milyen gyakori buktatók vannak az Aspose.PDF Java-ban történő használatakor?**  
+Gondoskodjon a helyes verziótelepítésről, és gondosan kezelje a fájlelérési utakat a futásidejű hibák elkerülése érdekében.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF Java referencia](https://reference.aspose.com/pdf/java/)
 - **Letöltés**: [Aspose PDF kiadások Java-hoz](https://releases.aspose.com/pdf/java/)

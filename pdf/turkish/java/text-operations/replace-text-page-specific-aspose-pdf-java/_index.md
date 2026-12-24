@@ -174,20 +174,20 @@ Neden bunu deneyip belge düzenleme görevlerinizi nasıl kolaylaştırabileceğ
 
 ## SSS Bölümü
 
-1. **Bir sayfadaki bir kelimenin birden fazla örneğini değiştirebilir miyim?**
-   Evet, `TextFragmentAbsorber` belirtilen parametreler içindeki tüm oluşumları değiştirir.
+**Bir sayfadaki bir kelimenin birden fazla örneğini değiştirebilir miyim?**  
+Evet, `TextFragmentAbsorber` belirtilen parametreler içindeki tüm oluşumları değiştirir.
 
-2. **Ya PDF'im şifreyle korunuyorsa?**
-   Aspose.PDF'in şifre çözme yöntemlerini kullanarak düzenleme yapmadan önce PDF'nin kilidini açmanız gerekecektir.
+**Ya PDF'im şifreyle korunuyorsa?**  
+Aspose.PDF'in şifre çözme yöntemlerini kullanarak düzenleme yapmadan önce PDF'nin kilidini açmanız gerekecektir.
 
-3. **Birden fazla belgede aynı anda metin değiştirmeyi nasıl halledebilirim?**
-   Dosyalar üzerinde yineleme yapmak ve uygulamak için bir döngü uygulayın `TextFragmentAbsorber` toplu işleme için.
+**Birden fazla belgede aynı anda metin değiştirmeyi nasıl halledebilirim?**  
+Dosyalar üzerinde yineleme yapmak ve uygulamak için bir döngü uygulayın `TextFragmentAbsorber` toplu işleme için.
 
-4. **Bu yöntem biçimlendirmeyi korur mu?**
-   Evet, özel olarak değiştirilmediği sürece değiştirilen metnin etrafındaki mevcut biçimlendirmeyi korur.
+**Bu yöntem biçimlendirmeyi korur mu?**  
+Evet, özel olarak değiştirilmediği sürece değiştirilen metnin etrafındaki mevcut biçimlendirmeyi korur.
 
-5. **Aspose.PDF'i Java ile kullanmaya ilişkin daha fazla örneği nerede bulabilirim?**
-   Ziyaret edin [Aspose PDF belgeleri](https://reference.aspose.com/pdf/java/) kapsamlı rehberler ve örnekler için.
+**Aspose.PDF'i Java ile kullanmaya ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose PDF belgeleri](https://reference.aspose.com/pdf/java/) kapsamlı rehberler ve örnekler için.
 
 ## Kaynaklar
 

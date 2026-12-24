@@ -161,20 +161,20 @@ Je hebt nu onder de knie hoe je een PDF-document met een automatisch aangepaste 
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als mijn kolommen niet automatisch worden aangepast zoals verwacht?**
-   - Zorg ervoor dat u het volgende hebt ingesteld `ColumnAdjustment` naar `AutoFitToWindow`.
+**Wat moet ik doen als mijn kolommen niet automatisch worden aangepast zoals verwacht?**  
+Zorg ervoor dat u het volgende hebt ingesteld `ColumnAdjustment` naar `AutoFitToWindow`.
 
-2. **Kan ik het lettertype in cellen aanpassen?**
-   - Ja, gebruik `TextFragment` of `TextState` objecten voor meer stylingopties.
+**Kan ik het lettertype in cellen aanpassen?**  
+Ja, gebruik `TextFragment` of `TextState` objecten voor meer stylingopties.
 
-3. **Is er een limiet aan de tabelgrootte in Aspose.PDF?**
-   - De bibliotheek ondersteunt grote tabellen, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
+**Is er een limiet aan de tabelgrootte in Aspose.PDF?**  
+De bibliotheek ondersteunt grote tabellen, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
 
-4. **Hoe ga ik om met PDF-beveiligingsfuncties zoals encryptie?**
-   - Verwijzen naar [Aspose's documentatie](https://reference.aspose.com/pdf/net/) voor begeleiding bij het implementeren van beveiligingsfuncties.
+**Hoe ga ik om met PDF-beveiligingsfuncties zoals encryptie?**  
+Verwijzen naar [Aspose's documentatie](https://reference.aspose.com/pdf/net/) voor begeleiding bij het implementeren van beveiligingsfuncties.
 
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor gemeenschaps- en overheidshulp.
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor gemeenschaps- en overheidshulp.
 
 ## Bronnen
 

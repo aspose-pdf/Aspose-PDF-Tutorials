@@ -145,16 +145,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak skonfigurować a
 Jeśli chcesz dowiedzieć się więcej, warto zapoznać się z innymi funkcjonalnościami oferowanymi przez Aspose.PDF, takimi jak wypełnianie formularzy lub zarządzanie adnotacjami.
 
 ## Sekcja FAQ
-1. **Jaki jest cel ustawiania adresu URL przycisku „Prześlij” w pliku PDF?**
-   - Automatyzuje proces przesyłania formularzy osadzonych w plikach PDF.
-2. **Czy mogę używać tej funkcji w dowolnym edytorze PDF?**
-   - Ta konkretna implementacja wymaga Aspose.PDF dla .NET.
-3. **Jak rozwiązać problem, jeśli przycisk „Prześlij” nie działa?**
-   - Sprawdź nazwę pola i format adresu URL; sprawdź łączność sieciową.
-4. **Czy istnieje limit liczby zgłoszeń w ramach jednego dokumentu?**
-   - Nie ma tu żadnych wewnętrznych ograniczeń, ale mogą występować ograniczenia po stronie serwera.
-5. **Czy tę funkcję można zintegrować z innymi systemami, np. oprogramowaniem CRM?**
-   - Tak, poprzez skonfigurowanie adresu URL przesyłania do punktu końcowego API Twojego CRM.
+
+**Jaki jest cel ustawiania adresu URL przycisku „Prześlij” w pliku PDF?**  
+Automatyzuje proces przesyłania formularzy osadzonych w plikach PDF.
+
+**Czy mogę używać tej funkcji w dowolnym edytorze PDF?**  
+Ta konkretna implementacja wymaga Aspose.PDF dla .NET.
+
+**Jak rozwiązać problem, jeśli przycisk „Prześlij” nie działa?**  
+Sprawdź nazwę pola i format adresu URL; sprawdź łączność sieciową.
+
+**Czy istnieje limit liczby zgłoszeń w ramach jednego dokumentu?**  
+Nie ma tu żadnych wewnętrznych ograniczeń, ale mogą występować ograniczenia po stronie serwera.
+
+**Czy tę funkcję można zintegrować z innymi systemami, np. oprogramowaniem CRM?**  
+Tak, poprzez skonfigurowanie adresu URL przesyłania do punktu końcowego API Twojego CRM.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

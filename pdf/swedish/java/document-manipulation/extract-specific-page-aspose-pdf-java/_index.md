@@ -149,16 +149,20 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt och
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag krypterade PDF-filer?**
-   - Använda `Document`s `setPassword(String password)` metod innan dokumentet laddas.
-2. **Kan jag extrahera icke-sammanhängande sidor?**
-   - Ja, skapa ett nytt dokument och lägg till valda sidor en i taget.
-3. **Är det möjligt att spara extraherade sidor i olika format?**
-   - Aspose.PDF stöder att spara dokument i olika format som XPS eller bilder.
-4. **Vad ska jag göra om jag stöter på prestandaproblem?**
-   - Optimera din kod för att endast hantera nödvändiga sidor och hantera minne effektivt.
-5. **Kan den här funktionen integreras i en webbapplikation?**
-   - Absolut! Du kan driftsätta Aspose.PDF som en del av backend-tjänster i Java-baserade webbapplikationer.
+**Hur hanterar jag krypterade PDF-filer?**  
+Använda `Document`s `setPassword(String password)` metod innan dokumentet laddas.
+
+**Kan jag extrahera icke-sammanhängande sidor?**  
+Ja, skapa ett nytt dokument och lägg till valda sidor en i taget.
+
+**Är det möjligt att spara extraherade sidor i olika format?**  
+Aspose.PDF stöder att spara dokument i olika format som XPS eller bilder.
+
+**Vad ska jag göra om jag stöter på prestandaproblem?**  
+Optimera din kod för att endast hantera nödvändiga sidor och hantera minne effektivt.
+
+**Kan den här funktionen integreras i en webbapplikation?**  
+Absolut! Du kan driftsätta Aspose.PDF som en del av backend-tjänster i Java-baserade webbapplikationer.
 
 ## Resurser
 

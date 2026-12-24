@@ -151,16 +151,20 @@ En esta guía, hemos explorado cómo modificar las preferencias del visor de PDF
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para Java?**
-   - Una biblioteca que permite a los desarrolladores crear, modificar y manipular documentos PDF en aplicaciones Java.
-2. **¿Cómo puedo empezar a modificar las preferencias del espectador?**
-   - Siga los pasos de configuración para incluir Aspose.PDF en su proyecto, luego use `PdfContentEditor` como se muestra arriba.
-3. **¿Puedo cambiar varias preferencias de visualización a la vez?**
-   - Sí, puedes llamar a varios `changeViewerPreference` métodos secuencialmente en un solo documento PDF.
-4. **¿Cuáles son algunos problemas comunes al modificar archivos PDF con Aspose.PDF?**
-   - Los desafíos comunes incluyen rutas de archivos incorrectas y manejo de excepciones durante las operaciones de archivos.
-5. **¿Hay soporte para archivos PDF grandes?**
-   - Sí, Aspose.PDF está diseñado para manejar archivos grandes de manera eficiente, pero asegúrese de que los recursos de su sistema sean adecuados.
+**¿Qué es Aspose.PDF para Java?**  
+Una biblioteca que permite a los desarrolladores crear, modificar y manipular documentos PDF en aplicaciones Java.
+
+**¿Cómo puedo empezar a modificar las preferencias del espectador?**  
+Siga los pasos de configuración para incluir Aspose.PDF en su proyecto, luego use `PdfContentEditor` como se muestra arriba.
+
+**¿Puedo cambiar varias preferencias de visualización a la vez?**  
+Sí, puedes llamar a varios `changeViewerPreference` métodos secuencialmente en un solo documento PDF.
+
+**¿Cuáles son algunos problemas comunes al modificar archivos PDF con Aspose.PDF?**  
+Los desafíos comunes incluyen rutas de archivos incorrectas y manejo de excepciones durante las operaciones de archivos.
+
+**¿Hay soporte para archivos PDF grandes?**  
+Sí, Aspose.PDF está diseñado para manejar archivos grandes de manera eficiente, pero asegúrese de que los recursos de su sistema sean adecuados.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/java/)

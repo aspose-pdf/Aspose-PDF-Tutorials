@@ -140,20 +140,20 @@ Seguendo questa guida, hai imparato come crittografare e decrittografare in modo
 
 ## Sezione FAQ
 
-1. **Qual è la differenza tra password utente e password proprietario?**
-   - La password utente limita l'accesso al documento, mentre la password proprietario controlla autorizzazioni come la modifica o la stampa.
+**Qual è la differenza tra password utente e password proprietario?**  
+La password utente limita l'accesso al documento, mentre la password proprietario controlla autorizzazioni come la modifica o la stampa.
 
-2. **Posso crittografare i PDF con altri algoritmi oltre a RC4x128?**
-   - Sì, Aspose.PDF supporta diversi algoritmi di crittografia, tra cui AESx256.
+**Posso crittografare i PDF con altri algoritmi oltre a RC4x128?**  
+Sì, Aspose.PDF supporta diversi algoritmi di crittografia, tra cui AESx256.
 
-3. **Come posso gestire le licenze per Aspose.PDF in una grande organizzazione?**
-   - Acquista licenze in blocco e distribuiscile ai tuoi team di sviluppo in base alle necessità.
+**Come posso gestire le licenze per Aspose.PDF in una grande organizzazione?**  
+Acquista licenze in blocco e distribuiscile ai tuoi team di sviluppo in base alle necessità.
 
-4. **È possibile crittografare solo pagine specifiche di un PDF?**
-   - Aspose.PDF supporta attualmente la crittografia dell'intero documento; tuttavia, se necessario, è possibile suddividere i documenti in file separati prima di applicare la crittografia.
+**È possibile crittografare solo pagine specifiche di un PDF?**  
+Aspose.PDF supporta attualmente la crittografia dell'intero documento; tuttavia, se necessario, è possibile suddividere i documenti in file separati prima di applicare la crittografia.
 
-5. **Cosa devo fare se il documento non riesce a essere decifrato con la password del proprietario corretta?**
-   - Assicurati che la tua password non contenga errori di battitura e controlla eventuali problemi di danneggiamento del file PDF.
+**Cosa devo fare se il documento non riesce a essere decifrato con la password del proprietario corretta?**  
+Assicurati che la tua password non contenga errori di battitura e controlla eventuali problemi di danneggiamento del file PDF.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

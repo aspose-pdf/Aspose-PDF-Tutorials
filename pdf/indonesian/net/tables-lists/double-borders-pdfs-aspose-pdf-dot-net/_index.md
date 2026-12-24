@@ -142,16 +142,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menerapkan batas ganda
 Siap untuk membawa keterampilan kustomisasi PDF Anda ke tingkat berikutnya? Terapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF for .NET digunakan?**
-   - Ini adalah pustaka komprehensif untuk membuat, memodifikasi, dan merender dokumen PDF dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.PDF untuk proyek saya?**
-   - Anda dapat menggunakan NuGet atau .NET CLI untuk menambahkannya sebagai dependensi paket.
-3. **Bisakah saya menyesuaikan batas sel melebihi garis ganda?**
-   - Ya, Anda dapat mengatur garis tunggal, pola putus-putus, dan berbagai warna menggunakan opsi gaya Aspose.PDF yang luas.
-4. **Apa yang harus saya lakukan jika dokumen PDF saya sangat besar?**
-   - Pertimbangkan untuk mengoptimalkan kode Anda untuk efisiensi memori atau gunakan pemrosesan aliran untuk menangani file besar.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.PDF?**
-   - Lihat di sini [dokumentasi resmi](https://reference.aspose.com/pdf/net/) dan menjelajahi forum komunitas untuk dukungan tambahan.
+
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah pustaka komprehensif untuk membuat, memodifikasi, dan merender dokumen PDF dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.PDF untuk proyek saya?**  
+Anda dapat menggunakan NuGet atau .NET CLI untuk menambahkannya sebagai dependensi paket.
+
+**Bisakah saya menyesuaikan batas sel melebihi garis ganda?**  
+Ya, Anda dapat mengatur garis tunggal, pola putus-putus, dan berbagai warna menggunakan opsi gaya Aspose.PDF yang luas.
+
+**Apa yang harus saya lakukan jika dokumen PDF saya sangat besar?**  
+Pertimbangkan untuk mengoptimalkan kode Anda untuk efisiensi memori atau gunakan pemrosesan aliran untuk menangani file besar.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.PDF?**  
+Lihat di sini [dokumentasi resmi](https://reference.aspose.com/pdf/net/) dan menjelajahi forum komunitas untuk dukungan tambahan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

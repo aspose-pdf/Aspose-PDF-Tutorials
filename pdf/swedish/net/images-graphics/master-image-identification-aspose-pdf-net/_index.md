@@ -137,16 +137,20 @@ Den här handledningen guidade dig genom att effektivt identifiera bildtyper i e
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Optimera minnesanvändningen genom att bearbeta dokument i bitar och kassera objekt när de inte längre behövs.
-2. **Kan Aspose.PDF användas för både .NET Framework- och .NET Core-applikationer?**
-   - Ja, Aspose.PDF stöder båda plattformarna, vilket ger flexibilitet i olika miljöer.
-3. **Vilka vanliga bildtyper identifieras av Aspose.PDF?**
-   - Gråskala och RGB hanteras vanligtvis, men andra färgrymder kan kontrolleras med ytterligare konfigurationer.
-4. **Hur felsöker jag problem när jag extraherar bilder?**
-   - Se till att din PDF-fil inte är skadad och att alla nödvändiga behörigheter för att läsa filen finns på plats.
-5. **Finns det något sätt att bearbeta bilder efter identifiering?**
-   - Ja, identifierade bilder kan manipuleras med hjälp av Aspose.PDFs bildbehandlingsfunktioner eller integreras med andra bildhanteringsbibliotek.
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Optimera minnesanvändningen genom att bearbeta dokument i bitar och kassera objekt när de inte längre behövs.
+
+**Kan Aspose.PDF användas för både .NET Framework- och .NET Core-applikationer?**  
+Ja, Aspose.PDF stöder båda plattformarna, vilket ger flexibilitet i olika miljöer.
+
+**Vilka vanliga bildtyper identifieras av Aspose.PDF?**  
+Gråskala och RGB hanteras vanligtvis, men andra färgrymder kan kontrolleras med ytterligare konfigurationer.
+
+**Hur felsöker jag problem när jag extraherar bilder?**  
+Se till att din PDF-fil inte är skadad och att alla nödvändiga behörigheter för att läsa filen finns på plats.
+
+**Finns det något sätt att bearbeta bilder efter identifiering?**  
+Ja, identifierade bilder kan manipuleras med hjälp av Aspose.PDFs bildbehandlingsfunktioner eller integreras med andra bildhanteringsbibliotek.
 
 ## Resurser
 - [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

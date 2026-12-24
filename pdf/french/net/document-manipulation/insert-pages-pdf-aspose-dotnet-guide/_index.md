@@ -132,16 +132,21 @@ Dans ce tutoriel, vous avez appris à insérer des pages dans un PDF avec Aspose
 Prêt à l'essayer ? Implémentez la solution dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Puis-je insérer des pages de plusieurs PDF dans un seul document ?**  
-   Oui, en traitant séquentiellement chaque fichier source et en ajustant les indices en conséquence.
-2. **Que faire si je rencontre une erreur avec les numéros de page ?**  
-   Vérifiez les plages d'index et assurez-vous qu'elles se situent dans les limites du nombre total de pages de votre document.
-3. **Comment puis-je gérer efficacement des fichiers PDF volumineux ?**  
-   Utilisez des flux pour minimiser l’empreinte mémoire et envisagez le traitement par morceaux si nécessaire.
-4. **Existe-t-il un moyen de prévisualiser les modifications avant de les enregistrer ?**  
-   Actuellement, Aspose.PDF ne prend pas en charge les aperçus en direct, mais vous pouvez générer des sorties intermédiaires pour révision.
-5. **Quels sont les coûts de licence pour une utilisation commerciale ?**  
-   Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour des plans tarifaires et des options détaillés.
+
+**Puis-je insérer des pages de plusieurs PDF dans un seul document ?**  
+Oui, en traitant séquentiellement chaque fichier source et en ajustant les indices en conséquence.
+
+**Que faire si je rencontre une erreur avec les numéros de page ?**  
+Vérifiez les plages d'index et assurez-vous qu'elles se situent dans les limites du nombre total de pages de votre document.
+
+**Comment puis-je gérer efficacement des fichiers PDF volumineux ?**  
+Utilisez des flux pour minimiser l’empreinte mémoire et envisagez le traitement par morceaux si nécessaire.
+
+**Existe-t-il un moyen de prévisualiser les modifications avant de les enregistrer ?**  
+Actuellement, Aspose.PDF ne prend pas en charge les aperçus en direct, mais vous pouvez générer des sorties intermédiaires pour révision.
+
+**Quels sont les coûts de licence pour une utilisation commerciale ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour des plans tarifaires et des options détaillés.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

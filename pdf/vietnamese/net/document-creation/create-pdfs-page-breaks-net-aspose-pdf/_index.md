@@ -166,20 +166,20 @@ Sẵn sàng triển khai giải pháp này? Hãy tìm hiểu sâu hơn bằng c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc lấy giấy phép tạm thời để có quyền truy cập đầy đủ. Đối với các dự án dài hạn, hãy cân nhắc mua.
+**Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc lấy giấy phép tạm thời để có quyền truy cập đầy đủ. Đối với các dự án dài hạn, hãy cân nhắc mua.
 
-2. **Tôi có thể tùy chỉnh thêm kiểu bảng không?**
-   - Có! Khám phá thêm các tùy chọn kiểu dáng như lề ô và khoảng đệm trong tài liệu.
+**Tôi có thể tùy chỉnh thêm kiểu bảng không?**  
+Có! Khám phá thêm các tùy chọn kiểu dáng như lề ô và khoảng đệm trong tài liệu.
 
-3. **Nếu tệp PDF của tôi cần nhiều hơn một bảng thì sao?**
-   - Chỉ cần tạo nhiều `Table` các đối tượng và thêm chúng vào các trang khác nhau khi cần.
+**Nếu tệp PDF của tôi cần nhiều hơn một bảng thì sao?**  
+Chỉ cần tạo nhiều `Table` các đối tượng và thêm chúng vào các trang khác nhau khi cần.
 
-4. **Làm thế nào để khắc phục những lỗi thường gặp với Aspose.PDF?**
-   - Tham khảo [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để có giải pháp từ cả nhà phát triển và bộ phận hỗ trợ của Aspose.
+**Làm thế nào để khắc phục những lỗi thường gặp với Aspose.PDF?**  
+Tham khảo [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để có giải pháp từ cả nhà phát triển và bộ phận hỗ trợ của Aspose.
 
-5. **Có thể tích hợp chức năng tạo PDF này vào ứng dụng web không?**
-   - Hoàn toàn đúng! Aspose.PDF tương thích với các ứng dụng ASP.NET, khiến nó trở nên linh hoạt cho các giải pháp dựa trên web.
+**Có thể tích hợp chức năng tạo PDF này vào ứng dụng web không?**  
+Hoàn toàn đúng! Aspose.PDF tương thích với các ứng dụng ASP.NET, khiến nó trở nên linh hoạt cho các giải pháp dựa trên web.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

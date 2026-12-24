@@ -151,20 +151,21 @@ Um eine reibungslose Anwendungsleistung beim Generieren von PDFs sicherzustellen
 Sie haben gelernt, wie Sie mit Aspose.PDF für Java PDF-Dokumente mit diagonalen Linien über die gesamte Seite erstellen. Diese Funktion verbessert die Optik und Funktionalität Ihres Dokuments. Entdecken Sie als Nächstes die erweiterten Funktionen von Aspose.PDF oder integrieren Sie diese Funktion in ein größeres Projekt, um ihr volles Potenzial zu entfalten.
 
 ## FAQ-Bereich
-1. **Kann ich diesen Code für andere Formen verwenden?**
-   Ja, Aspose.PDF unterstützt verschiedene Zeichenobjekte wie Rechtecke, Ellipsen und Polygone.
 
-2. **Was passiert, wenn meine Zeilen nicht die gesamte Seite umfassen?**
-   Überprüfen Sie Ihre Margin-Einstellungen und stellen Sie sicher, dass Ihre `Graph` Die Abmessungen entsprechen der vollen Seitengröße.
+**Kann ich diesen Code für andere Formen verwenden?**  
+Ja, Aspose.PDF unterstützt verschiedene Zeichenobjekte wie Rechtecke, Ellipsen und Polygone.
 
-3. **Wie gehe ich mit Ausnahmen in diesem Prozess um?**
-   Umgeben Sie Ihren Code mit Try-Catch-Blöcken, um potenzielle Fehler elegant zu bewältigen.
+**Was passiert, wenn meine Zeilen nicht die gesamte Seite umfassen?**  
+Überprüfen Sie Ihre Margin-Einstellungen und stellen Sie sicher, dass Ihre `Graph` Die Abmessungen entsprechen der vollen Seitengröße.
 
-4. **Kann Aspose.PDF Kurven oder Bögen zeichnen?**
-   Ja, es bietet Klassen zum Zeichnen komplexer Formen, die über gerade Linien hinausgehen.
+**Wie gehe ich mit Ausnahmen in diesem Prozess um?**  
+Umgeben Sie Ihren Code mit Try-Catch-Blöcken, um potenzielle Fehler elegant zu bewältigen.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?**
-   Der [Aspose.PDF Java-Dokumente](https://reference.aspose.com/pdf/java/) bieten umfangreiche Anleitungen und Codebeispiele.
+**Kann Aspose.PDF Kurven oder Bögen zeichnen?**  
+Ja, es bietet Klassen zum Zeichnen komplexer Formen, die über gerade Linien hinausgehen.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?**  
+Der [Aspose.PDF Java-Dokumente](https://reference.aspose.com/pdf/java/) bieten umfangreiche Anleitungen und Codebeispiele.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen unter [Aspose.PDF Java-Dokumente](https://reference.aspose.com/pdf/java/).

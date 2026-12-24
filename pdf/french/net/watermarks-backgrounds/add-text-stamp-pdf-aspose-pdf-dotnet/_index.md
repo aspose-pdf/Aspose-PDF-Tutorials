@@ -142,16 +142,20 @@ Dans ce tutoriel, vous avez appris à ajouter un tampon texte à vos fichiers PD
 
 ## Section FAQ
 
-1. **Quelle est la configuration système requise pour utiliser Aspose.PDF ?**
-   - .NET Framework 4.0+ ou .NET Core/.NET 5+ est requis.
-2. **Puis-je ajouter des images au lieu de texte comme tampon ?**
-   - Oui, vous pouvez utiliser `stamp.BindImage` pour définir un tampon d'image.
-3. **Comment supprimer un tampon d'un PDF ?**
-   - Aspose.PDF ne prend pas directement en charge la suppression des tampons ; envisagez de retraiter le document sans ajouter le tampon indésirable.
-4. **Existe-t-il une limitation de taille de fichier lors de l'utilisation d'Aspose.PDF pour .NET ?**
-   - Bien que généralement robustes, les performances peuvent varier avec des fichiers très volumineux.
-5. **Où puis-je trouver une documentation plus détaillée ?**
-   - Visite [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/).
+**Quelle est la configuration système requise pour utiliser Aspose.PDF ?**  
+.NET Framework 4.0+ ou .NET Core/.NET 5+ est requis.
+
+**Puis-je ajouter des images au lieu de texte comme tampon ?**  
+Oui, vous pouvez utiliser `stamp.BindImage` pour définir un tampon d'image.
+
+**Comment supprimer un tampon d'un PDF ?**  
+Aspose.PDF ne prend pas directement en charge la suppression des tampons ; envisagez de retraiter le document sans ajouter le tampon indésirable.
+
+**Existe-t-il une limitation de taille de fichier lors de l'utilisation d'Aspose.PDF pour .NET ?**  
+Bien que généralement robustes, les performances peuvent varier avec des fichiers très volumineux.
+
+**Où puis-je trouver une documentation plus détaillée ?**  
+Visite [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/).
 
 ## Ressources
 - **Documentation**: [Documentation Aspose PDF pour .NET](https://reference.aspose.com/pdf/net/)

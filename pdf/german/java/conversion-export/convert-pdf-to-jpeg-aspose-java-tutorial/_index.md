@@ -159,20 +159,21 @@ Durch Befolgen dieses Leitfadens verfügen Sie nun über eine solide, produktion
 **Nächste Schritte:** Erkunden Sie weitere Aspose.PDF‑Funktionen wie das Zusammenführen von PDFs, Hinzufügen von Wasserzeichen oder das Extrahieren von Text.
 
 ## FAQ‑Abschnitt
-1. **Was tun bei einem „Datei nicht gefunden“-Fehler?**  
-   Stellen Sie sicher, dass die Variablen `dataDir` und `outputDir` auf die richtigen Pfade relativ zum Projekt‑Root verweisen.
 
-2. **Kann ich nur bestimmte Seiten konvertieren?**  
-   Ja – passen Sie die Konvertierungsschleife an, um den Seitenindex zu prüfen und nicht benötigte Seiten zu überspringen.
+**Was tun bei einem „Datei nicht gefunden“-Fehler?**  
+Stellen Sie sicher, dass die Variablen `dataDir` und `outputDir` auf die richtigen Pfade relativ zum Projekt‑Root verweisen.
 
-3. **Ist Aspose.PDF Java kostenlos nutzbar?**  
-   Es gibt eine **kostenlose Testversion** mit begrenzter Seitenkonvertierung; eine Voll‑Lizenz entfernt alle Beschränkungen.
+**Kann ich nur bestimmte Seiten konvertieren?**  
+Ja – passen Sie die Konvertierungsschleife an, um den Seitenindex zu prüfen und nicht benötigte Seiten zu überspringen.
 
-4. **Wie optimiere ich die Leistung bei großen Dateien?**  
-   Verarbeiten Sie Dokumente in Batches, erhöhen Sie die Heap‑Größe und erwägen Sie asynchrone Konvertierung, wie oben beschrieben.
+**Ist Aspose.PDF Java kostenlos nutzbar?**  
+Es gibt eine **kostenlose Testversion** mit begrenzter Seitenkonvertierung; eine Voll‑Lizenz entfernt alle Beschränkungen.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.PDF?**  
-   Besuchen Sie die offizielle Dokumentation und die Community‑Foren, die im Abschnitt Ressourcen verlinkt sind.
+**Wie optimiere ich die Leistung bei großen Dateien?**  
+Verarbeiten Sie Dokumente in Batches, erhöhen Sie die Heap‑Größe und erwägen Sie asynchrone Konvertierung, wie oben beschrieben.
+
+**Wo finde ich weitere Ressourcen zu Aspose.PDF?**  
+Besuchen Sie die offizielle Dokumentation und die Community‑Foren, die im Abschnitt Ressourcen verlinkt sind.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

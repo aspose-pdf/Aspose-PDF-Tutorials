@@ -161,20 +161,20 @@ Most már elsajátítottad, hogyan hozhatsz létre automatikusan illesztett táb
 
 ## GYIK szekció
 
-1. **Mi van, ha az oszlopaim nem illeszkednek automatikusan a várt módon?**
-   - Győződjön meg róla, hogy beállította `ColumnAdjustment` hogy `AutoFitToWindow`.
+**Mi van, ha az oszlopaim nem illeszkednek automatikusan a várt módon?**  
+Győződjön meg róla, hogy beállította `ColumnAdjustment` hogy `AutoFitToWindow`.
 
-2. **Testreszabhatom a betűtípust a cellákon belül?**
-   - Igen, használom `TextFragment` vagy `TextState` objektumok további stíluslehetőségekért.
+**Testreszabhatom a betűtípust a cellákon belül?**  
+Igen, használom `TextFragment` vagy `TextState` objektumok további stíluslehetőségekért.
 
-3. **Van korlátozás a táblázat méretére az Aspose.PDF-ben?**
-   - A könyvtár nagyméretű táblázatokat támogat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+**Van korlátozás a táblázat méretére az Aspose.PDF-ben?**  
+A könyvtár nagyméretű táblázatokat támogat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-4. **Hogyan kezelhetem a PDF biztonsági funkcióit, például a titkosítást?**
-   - Lásd a következőt: [Aspose dokumentációja](https://reference.aspose.com/pdf/net/) útmutatást a biztonsági funkciók megvalósításához.
+**Hogyan kezelhetem a PDF biztonsági funkcióit, például a titkosítást?**  
+Lásd a következőt: [Aspose dokumentációja](https://reference.aspose.com/pdf/net/) útmutatást a biztonsági funkciók megvalósításához.
 
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) közösségi és hivatalos segítségért.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) közösségi és hivatalos segítségért.
 
 ## Erőforrás
 

@@ -207,16 +207,20 @@ Nyní jste se naučili, jak **convert pdf to png** pomocí Aspose.PDF pro Java. 
 
 ## Sekce FAQ
 
-1. **Co je Aspose.PDF pro Java?**  
-   - Aspose.PDF pro Java je robustní knihovna, která umožňuje vytváření, manipulaci, konverzi a vykreslování PDF souborů přímo z Java aplikací.  
-2. **Jak začít s bezplatnou zkušební verzí Aspose.PDF?**  
-   - Stáhněte ze [Aspose releases page](https://releases.aspose.com/pdf/java/).  
-3. **Mohu převést všechny stránky do jediného souboru obrázku?**  
-   - Ano, ale budete potřebovat další logiku pro sloučení vygenerovaných PNG do jednoho kompozitního obrázku po převodu.  
-4. **Jaké jsou některé běžné problémy při převodu PDF na PNG?**  
-   - Nesprávné cesty, nedostatek paměti nebo nastavení příliš vysokého DPI mohou způsobit selhání; ujistěte se, že cesty jsou platné a sledujte využití paměti.  
-5. **Je Aspose.PDF kompatibilní se všemi verzemi Javy?**  
-   - Ano, podporuje širokou škálu verzí JDK – od Java 8 až po nejnovější LTS vydání – podívejte se na oficiální matici kompatibility pro podrobnosti.
+**Co je Aspose.PDF pro Java?**  
+Aspose.PDF pro Java je robustní knihovna, která umožňuje vytváření, manipulaci, konverzi a vykreslování PDF souborů přímo z Java aplikací.  
+
+**Jak začít s bezplatnou zkušební verzí Aspose.PDF?**  
+Stáhněte ze [Aspose releases page](https://releases.aspose.com/pdf/java/).  
+
+**Mohu převést všechny stránky do jediného souboru obrázku?**  
+Ano, ale budete potřebovat další logiku pro sloučení vygenerovaných PNG do jednoho kompozitního obrázku po převodu.  
+
+**Jaké jsou některé běžné problémy při převodu PDF na PNG?**  
+Nesprávné cesty, nedostatek paměti nebo nastavení příliš vysokého DPI mohou způsobit selhání; ujistěte se, že cesty jsou platné a sledujte využití paměti.  
+
+**Je Aspose.PDF kompatibilní se všemi verzemi Javy?**  
+Ano, podporuje širokou škálu verzí JDK – od Java 8 až po nejnovější LTS vydání – podívejte se na oficiální matici kompatibility pro podrobnosti.
 
 ## Často kladené otázky
 

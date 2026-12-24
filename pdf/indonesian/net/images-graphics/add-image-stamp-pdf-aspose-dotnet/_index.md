@@ -151,16 +151,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.PD
 - Cobalah menerapkan teknik ini dalam proyek Anda sendiri untuk melihat bagaimana teknik ini dapat meningkatkan proses manajemen dokumen.
 
 ## Bagian FAQ
-1. **Apa itu prangko gambar?**
-   - Stempel gambar adalah elemen grafis yang ditambahkan ke PDF, sering digunakan untuk logo atau tanda air.
-2. **Bisakah saya menambahkan beberapa prangko di halaman yang sama?**
-   - Ya, Anda dapat mengulangi proses penambahan `ImageStamp` objek ke sejumlah halaman.
-3. **Bagaimana cara memutar prangko gambar?**
-   - Gunakan `Rotate` properti untuk mengatur sudut yang berbeda seperti 90, 180, atau 270 derajat.
-4. **Bisakah saya menyesuaikan opasitas prangko?**
-   - Tentu saja. `Opacity` properti berkisar dari 0 (sepenuhnya transparan) hingga 1 (sepenuhnya buram).
-5. **Di mana saya bisa mendapatkan pustaka Aspose.PDF?**
-   - Unduh melalui NuGet seperti yang dijelaskan sebelumnya atau kunjungi [Halaman unduhan Aspose](https://releases.aspose.com/pdf/net/).
+
+**Apa itu prangko gambar?**  
+Stempel gambar adalah elemen grafis yang ditambahkan ke PDF, sering digunakan untuk logo atau tanda air.
+
+**Bisakah saya menambahkan beberapa prangko di halaman yang sama?**  
+Ya, Anda dapat mengulangi proses penambahan `ImageStamp` objek ke sejumlah halaman.
+
+**Bagaimana cara memutar prangko gambar?**  
+Gunakan `Rotate` properti untuk mengatur sudut yang berbeda seperti 90, 180, atau 270 derajat.
+
+**Bisakah saya menyesuaikan opasitas prangko?**  
+Tentu saja. `Opacity` properti berkisar dari 0 (sepenuhnya transparan) hingga 1 (sepenuhnya buram).
+
+**Di mana saya bisa mendapatkan pustaka Aspose.PDF?**  
+Unduh melalui NuGet seperti yang dijelaskan sebelumnya atau kunjungi [Halaman unduhan Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

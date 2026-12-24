@@ -152,16 +152,20 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności:
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego. Aby uzyskać rozszerzone funkcje, rozważ uzyskanie tymczasowej lub pełnej licencji.
-2. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Sprawdź, czy plik PDF nie jest chroniony hasłem lub podaj dane uwierzytelniające umożliwiające odszyfrowanie, jeśli są dostępne.
-3. **Jakie są najczęstsze problemy przy wyodrębnianiu tekstu?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i próba wyodrębnienia elementów nietekstowych, np. obrazów.
-4. **Czy Aspose.PDF współpracuje z innymi bibliotekami Java?**
-   - Tak, integruje się dobrze z różnymi frameworkami i bibliotekami Java, co zapewnia większą funkcjonalność.
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.PDF?**
-   - Odwiedź [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego. Aby uzyskać rozszerzone funkcje, rozważ uzyskanie tymczasowej lub pełnej licencji.
+
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Sprawdź, czy plik PDF nie jest chroniony hasłem lub podaj dane uwierzytelniające umożliwiające odszyfrowanie, jeśli są dostępne.
+
+**Jakie są najczęstsze problemy przy wyodrębnianiu tekstu?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i próba wyodrębnienia elementów nietekstowych, np. obrazów.
+
+**Czy Aspose.PDF współpracuje z innymi bibliotekami Java?**  
+Tak, integruje się dobrze z różnymi frameworkami i bibliotekami Java, co zapewnia większą funkcjonalność.
+
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.PDF?**  
+Odwiedź [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose PDF Java Reference](https://reference.aspose.com/pdf/java/)

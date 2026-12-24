@@ -144,20 +144,20 @@ Sẵn sàng áp dụng những kỹ thuật này chưa? Hãy bắt đầu thử 
 
 ## Phần Câu hỏi thường gặp
 
-1. **PDF có gắn thẻ là gì và tại sao nó lại quan trọng?**
-   - Các tệp PDF được gắn thẻ cung cấp thông tin có cấu trúc giúp tăng cường khả năng truy cập, giúp trình đọc màn hình dễ điều hướng nội dung hơn.
+**PDF có gắn thẻ là gì và tại sao nó lại quan trọng?**  
+Các tệp PDF được gắn thẻ cung cấp thông tin có cấu trúc giúp tăng cường khả năng truy cập, giúp trình đọc màn hình dễ điều hướng nội dung hơn.
 
-2. **Làm sao để đảm bảo tệp PDF được gắn thẻ của tôi có thể truy cập được?**
-   - Thực hiện theo hướng dẫn của WCAG và sử dụng các tính năng gắn thẻ của Aspose.PDF để cấu trúc tài liệu của bạn một cách hợp lý.
+**Làm sao để đảm bảo tệp PDF được gắn thẻ của tôi có thể truy cập được?**  
+Thực hiện theo hướng dẫn của WCAG và sử dụng các tính năng gắn thẻ của Aspose.PDF để cấu trúc tài liệu của bạn một cách hợp lý.
 
-3. **Tôi có thể tùy chỉnh thuộc tính ngôn ngữ trong PDF không?**
-   - Vâng, thiết lập `Language` tài sản sử dụng mã ngôn ngữ BCP 47 để đảm bảo độ chính xác.
+**Tôi có thể tùy chỉnh thuộc tính ngôn ngữ trong PDF không?**  
+Vâng, thiết lập `Language` tài sản sử dụng mã ngôn ngữ BCP 47 để đảm bảo độ chính xác.
 
-4. **Tôi phải làm gì nếu nội dung được gắn thẻ của tôi không hiển thị chính xác?**
-   - Xác minh rằng tất cả các phần tử được lồng nhau và có cấu trúc đúng trong phân cấp tài liệu.
+**Tôi phải làm gì nếu nội dung được gắn thẻ của tôi không hiển thị chính xác?**  
+Xác minh rằng tất cả các phần tử được lồng nhau và có cấu trúc đúng trong phân cấp tài liệu.
 
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Có, Aspose cung cấp tài liệu đầy đủ và cộng đồng diễn đàn hỗ trợ để giải đáp mọi thắc mắc.
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Có, Aspose cung cấp tài liệu đầy đủ và cộng đồng diễn đàn hỗ trợ để giải đáp mọi thắc mắc.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

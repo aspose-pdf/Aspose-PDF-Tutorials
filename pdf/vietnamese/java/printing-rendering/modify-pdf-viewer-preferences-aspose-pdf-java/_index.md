@@ -151,16 +151,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sửa đổi tùy c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho Java là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tài liệu PDF trong các ứng dụng Java.
-2. **Tôi phải bắt đầu thay đổi tùy chọn của người xem như thế nào?**
-   - Thực hiện theo các bước thiết lập để đưa Aspose.PDF vào dự án của bạn, sau đó sử dụng `PdfContentEditor` như hình minh họa ở trên.
-3. **Tôi có thể thay đổi nhiều tùy chọn của người xem cùng lúc không?**
-   - Có, bạn có thể gọi nhiều `changeViewerPreference` phương pháp tuần tự trên một tài liệu PDF duy nhất.
-4. **Một số vấn đề thường gặp khi chỉnh sửa PDF bằng Aspose.PDF là gì?**
-   - Những thách thức thường gặp bao gồm đường dẫn tệp không chính xác và xử lý ngoại lệ trong quá trình vận hành tệp.
-5. **Có hỗ trợ cho các tập tin PDF lớn không?**
-   - Có, Aspose.PDF được thiết kế để xử lý các tệp lớn một cách hiệu quả, nhưng phải đảm bảo tài nguyên hệ thống của bạn đủ.
+**Aspose.PDF dành cho Java là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tài liệu PDF trong các ứng dụng Java.
+
+**Tôi phải bắt đầu thay đổi tùy chọn của người xem như thế nào?**  
+Thực hiện theo các bước thiết lập để đưa Aspose.PDF vào dự án của bạn, sau đó sử dụng `PdfContentEditor` như hình minh họa ở trên.
+
+**Tôi có thể thay đổi nhiều tùy chọn của người xem cùng lúc không?**  
+Có, bạn có thể gọi nhiều `changeViewerPreference` phương pháp tuần tự trên một tài liệu PDF duy nhất.
+
+**Một số vấn đề thường gặp khi chỉnh sửa PDF bằng Aspose.PDF là gì?**  
+Những thách thức thường gặp bao gồm đường dẫn tệp không chính xác và xử lý ngoại lệ trong quá trình vận hành tệp.
+
+**Có hỗ trợ cho các tập tin PDF lớn không?**  
+Có, Aspose.PDF được thiết kế để xử lý các tệp lớn một cách hiệu quả, nhưng phải đảm bảo tài nguyên hệ thống của bạn đủ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/java/)

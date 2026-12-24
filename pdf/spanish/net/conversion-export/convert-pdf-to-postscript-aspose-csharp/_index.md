@@ -152,16 +152,20 @@ En este tutorial, explicamos cómo convertir un documento PDF a formato PostScri
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo PostScript?**
-   - Un archivo PS se utiliza para imprimir documentos de alta calidad en impresoras que admiten este formato.
-2. **¿Puedo convertir varias páginas a la vez?**
-   - Sí, listo `printerSettings.Copies` al número de páginas que desea procesar.
-3. **¿Cómo puedo garantizar la compatibilidad con mi impresora?**
-   - Asegúrese de que el controlador de impresora especificado esté instalado y sea compatible con su sistema operativo.
-4. **¿Qué pasa si obtengo un error durante la conversión?**
-   - Verifique las rutas de archivos, los permisos y asegúrese de que todas las dependencias estén configuradas correctamente.
-5. **¿Aspose.PDF es de uso gratuito?**
-   - Puede descargar una versión de prueba gratuita para fines de prueba desde [Sitio web de Aspose](https://releases.aspose.com/pdf/net/).
+**¿Qué es un archivo PostScript?**  
+Un archivo PS se utiliza para imprimir documentos de alta calidad en impresoras que admiten este formato.
+
+**¿Puedo convertir varias páginas a la vez?**  
+Sí, listo `printerSettings.Copies` al número de páginas que desea procesar.
+
+**¿Cómo puedo garantizar la compatibilidad con mi impresora?**  
+Asegúrese de que el controlador de impresora especificado esté instalado y sea compatible con su sistema operativo.
+
+**¿Qué pasa si obtengo un error durante la conversión?**  
+Verifique las rutas de archivos, los permisos y asegúrese de que todas las dependencias estén configuradas correctamente.
+
+**¿Aspose.PDF es de uso gratuito?**  
+Puede descargar una versión de prueba gratuita para fines de prueba desde [Sitio web de Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

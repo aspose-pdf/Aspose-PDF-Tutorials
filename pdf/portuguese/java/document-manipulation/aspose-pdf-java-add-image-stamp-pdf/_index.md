@@ -167,20 +167,20 @@ Pronto para experimentar? Aplique essas técnicas aos seus projetos e aprimore s
 
 ## Seção de perguntas frequentes
 
-1. **Como posso personalizar ainda mais a aparência do carimbo de imagem?**
-   - Explore mais opções de configuração, como estilos de borda, ajustes de cor e configurações de alinhamento.
+**Como posso personalizar ainda mais a aparência do carimbo de imagem?**  
+Explore mais opções de configuração, como estilos de borda, ajustes de cor e configurações de alinhamento.
 
-2. **Posso aplicar vários carimbos de uma só vez?**
-   - Sim, percorra as páginas e adicione vários carimbos a cada uma, conforme necessário.
+**Posso aplicar vários carimbos de uma só vez?**  
+Sim, percorra as páginas e adicione vários carimbos a cada uma, conforme necessário.
 
-3. **E se meus arquivos PDF forem muito grandes?**
-   - Considere processá-los em pedaços ou usar os métodos de eficiência de memória do Aspose.
+**E se meus arquivos PDF forem muito grandes?**  
+Considere processá-los em pedaços ou usar os métodos de eficiência de memória do Aspose.
 
-4. **Existe um limite para o número de carimbos de imagem que posso usar?**
-   - Não há limite inerente, mas o desempenho pode variar de acordo com o tamanho e a complexidade do documento.
+**Existe um limite para o número de carimbos de imagem que posso usar?**  
+Não há limite inerente, mas o desempenho pode variar de acordo com o tamanho e a complexidade do documento.
 
-5. **Como lidar com exceções durante a marcação?**
-   - Implemente o tratamento de exceções adequado para capturar e resolver problemas como erros de acesso a arquivos ou caminhos inválidos.
+**Como lidar com exceções durante a marcação?**  
+Implemente o tratamento de exceções adequado para capturar e resolver problemas como erros de acesso a arquivos ou caminhos inválidos.
 
 ## Recursos
 

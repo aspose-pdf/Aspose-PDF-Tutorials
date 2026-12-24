@@ -139,16 +139,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nhúng phông
 Để tiếp tục khám phá khả năng của Aspose.PDF, hãy cân nhắc tìm hiểu các tính năng khác như xử lý biểu mẫu hoặc chữ ký số. Bắt đầu triển khai các kỹ thuật này ngay hôm nay để nâng cao quy trình xử lý tài liệu của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể nhúng nhiều phông chữ tùy chỉnh vào một tệp PDF không?**
-   - Có, bạn có thể nhúng nhiều phông chữ tùy chỉnh bằng cách cấu hình nhiều `TextState` các đối tượng có phông chữ khác nhau.
-2. **Nếu phông chữ nhúng của tôi không hiển thị đúng trên máy khác thì sao?**
-   - Đảm bảo phông chữ được cấp phép nhúng hợp lệ và có đầy đủ tất cả các ký tự cần thiết.
-3. **Tôi phải xử lý việc cấp phép sử dụng Aspose.PDF cho mục đích thương mại như thế nào?**
-   - Mua giấy phép từ [Trang web của Aspose](https://purchase.aspose.com/buy) để loại bỏ những hạn chế trong thử nghiệm.
-4. **Có thể tự động hóa quy trình này trong một hoạt động hàng loạt không?**
-   - Có, bạn có thể viết tập lệnh để tạo nhiều tệp PDF có nhúng phông chữ theo chương trình.
-5. **Có một số giải pháp thay thế nào cho Aspose.PDF để nhúng phông chữ tùy chỉnh không?**
-   - Các thư viện khác như iText hoặc Apache PDFBox cũng cung cấp khả năng nhúng phông chữ.
+
+**Tôi có thể nhúng nhiều phông chữ tùy chỉnh vào một tệp PDF không?**  
+Có, bạn có thể nhúng nhiều phông chữ tùy chỉnh bằng cách cấu hình nhiều `TextState` các đối tượng có phông chữ khác nhau.
+
+**Nếu phông chữ nhúng của tôi không hiển thị đúng trên máy khác thì sao?**  
+Đảm bảo phông chữ được cấp phép nhúng hợp lệ và có đầy đủ tất cả các ký tự cần thiết.
+
+**Tôi phải xử lý việc cấp phép sử dụng Aspose.PDF cho mục đích thương mại như thế nào?**  
+Mua giấy phép từ [Trang web của Aspose](https://purchase.aspose.com/buy) để loại bỏ những hạn chế trong thử nghiệm.
+
+**Có thể tự động hóa quy trình này trong một hoạt động hàng loạt không?**  
+Có, bạn có thể viết tập lệnh để tạo nhiều tệp PDF có nhúng phông chữ theo chương trình.
+
+**Có một số giải pháp thay thế nào cho Aspose.PDF để nhúng phông chữ tùy chỉnh không?**  
+Các thư viện khác như iText hoặc Apache PDFBox cũng cung cấp khả năng nhúng phông chữ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

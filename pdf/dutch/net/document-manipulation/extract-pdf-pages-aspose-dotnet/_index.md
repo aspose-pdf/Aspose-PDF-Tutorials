@@ -152,20 +152,20 @@ In deze tutorial heb je geleerd hoe je specifieke pagina's uit een PDF kunt extr
 
 ## FAQ-sectie
 
-1. **Kan ik niet-sequentiële pagina's extraheren met Aspose.PDF?**
-   - Ja, u kunt meerdere paginabereiken opgeven met één enkele oproep door de `Extract` methodeparameters dienovereenkomstig.
-   
-2. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Houd het geheugengebruik in de gaten en overweeg om de verwerking op te splitsen in kleinere taken om de prestaties te optimaliseren.
+**Kan ik niet-sequentiële pagina's extraheren met Aspose.PDF?**  
+Ja, u kunt meerdere paginabereiken opgeven met één enkele oproep door de `Extract` methodeparameters dienovereenkomstig.
 
-3. **Is er gratis ondersteuning beschikbaar voor Aspose.PDF-gebruikers?**
-   - Ja, u kunt toegang krijgen tot communityforums en de [officiële ondersteuningspagina](https://forum.aspose.com/c/pdf/10) voor hulp.
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Houd het geheugengebruik in de gaten en overweeg om de verwerking op te splitsen in kleinere taken om de prestaties te optimaliseren.
 
-4. **Wat zijn enkele alternatieven voor Aspose.PDF voor .NET?**
-   - Overweeg bibliotheken als iTextSharp of PDFsharp als u op zoek bent naar gratis of open source opties. Deze bieden echter mogelijk niet alle functies van Aspose.PDF.
+**Is er gratis ondersteuning beschikbaar voor Aspose.PDF-gebruikers?**  
+Ja, u kunt toegang krijgen tot communityforums en de [officiële ondersteuningspagina](https://forum.aspose.com/c/pdf/10) voor hulp.
 
-5. **Kan ik pagina's uit wachtwoordbeveiligde PDF's halen?**
-   - Ja, Aspose.PDF ondersteunt het extraheren van pagina's uit gecodeerde documenten. Zorg er alleen voor dat u over de juiste decoderingssleutel of het juiste wachtwoord beschikt.
+**Wat zijn enkele alternatieven voor Aspose.PDF voor .NET?**  
+Overweeg bibliotheken als iTextSharp of PDFsharp als u op zoek bent naar gratis of open source opties. Deze bieden echter mogelijk niet alle functies van Aspose.PDF.
+
+**Kan ik pagina's uit wachtwoordbeveiligde PDF's halen?**  
+Ja, Aspose.PDF ondersteunt het extraheren van pagina's uit gecodeerde documenten. Zorg er alleen voor dat u over de juiste decoderingssleutel of het juiste wachtwoord beschikt.
 
 ## Bronnen
 

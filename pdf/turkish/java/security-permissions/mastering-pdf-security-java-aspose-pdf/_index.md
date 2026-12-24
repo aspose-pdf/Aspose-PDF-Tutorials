@@ -183,20 +183,20 @@ Bir sonraki projenizde Aspose.PDF kullanarak belge ayrıcalıklarını uygulamay
 
 ### Sıkça Sorulan Sorular
 
-1. **DocumentPrivilege Nedir?**
-   - Bu, bir PDF belgesinde hangi eylemlere izin verileceğini tanımlamanıza olanak tanıyan Aspose.PDF'deki bir sınıftır.
+**DocumentPrivilege Nedir?**  
+Bu, bir PDF belgesinde hangi eylemlere izin verileceğini tanımlamanıza olanak tanıyan Aspose.PDF'deki bir sınıftır.
 
-2. **Belirli kullanıcılara PDF'in belirli bölümlerine erişim izni verebilir miyim?**
-   - Evet, uygun ayrıcalıkları ayarlayarak ve parola koruma özelliklerini kullanarak.
+**Belirli kullanıcılara PDF'in belirli bölümlerine erişim izni verebilir miyim?**  
+Evet, uygun ayrıcalıkları ayarlayarak ve parola koruma özelliklerini kullanarak.
 
-3. **Ayrıcalıkları uygularken oluşan hataları nasıl çözerim?**
-   - İstisnaları kontrol edin `bindPdf` veya `setPrivilege` işlemleri gerçekleştirin ve dosya yollarınızın doğru olduğundan emin olun.
+**Ayrıcalıkları uygularken oluşan hataları nasıl çözerim?**  
+İstisnaları kontrol edin `bindPdf` veya `setPrivilege` işlemleri gerçekleştirin ve dosya yollarınızın doğru olduğundan emin olun.
 
-4. **Bir belge paylaşıldıktan sonra izinleri değiştirmek mümkün müdür?**
-   - Evet, ancak başlangıçta uygun izinleri ayarlamanız veya Aspose.PDF'nin özelliklerini kullanarak bunları değiştirmeniz gerekir.
+**Bir belge paylaşıldıktan sonra izinleri değiştirmek mümkün müdür?**  
+Evet, ancak başlangıçta uygun izinleri ayarlamanız veya Aspose.PDF'nin özelliklerini kullanarak bunları değiştirmeniz gerekir.
 
-5. **Ayrıcalıkların ayarlanması PDF boyutunu nasıl etkiler?**
-   - Ayrıcalık ayarları dosya boyutunu önemli ölçüde etkilemez; esas olarak meta verileri değiştirir.
+**Ayrıcalıkların ayarlanması PDF boyutunu nasıl etkiler?**  
+Ayrıcalık ayarları dosya boyutunu önemli ölçüde etkilemez; esas olarak meta verileri değiştirir.
 
 ## Kaynaklar
 

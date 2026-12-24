@@ -128,20 +128,20 @@ Készen áll arra, hogy kiaknázza PDF-kezelésében rejlő összes lehetősége
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.PDF for .NET fájlt?**
-   - Ez egy átfogó könyvtár PDF fájlok létrehozásához, módosításához és kezeléséhez .NET alkalmazásokon belül.
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy átfogó könyvtár PDF fájlok létrehozásához, módosításához és kezeléséhez .NET alkalmazásokon belül.
 
-2. **Visszafejthetek bármilyen PDF fájlt az Aspose.PDF segítségével?**
-   - Igen, amennyiben rendelkezik a megfelelő tulajdonosi vagy felhasználói jelszóval.
+**Visszafejthetek bármilyen PDF fájlt az Aspose.PDF segítségével?**  
+Igen, amennyiben rendelkezik a megfelelő tulajdonosi vagy felhasználói jelszóval.
 
-3. **Milyen alternatív felhasználási módjai vannak az Aspose.PDF-nek a dekódoláson kívül?**
-   - Használhatod vízjelek hozzáadására, más formátumokba konvertálásra és egyebekre.
+**Milyen alternatív felhasználási módjai vannak az Aspose.PDF-nek a dekódoláson kívül?**  
+Használhatod vízjelek hozzáadására, más formátumokba konvertálásra és egyebekre.
 
-4. **Hogyan kezeljem a dekódolás során fellépő hibákat?**
-   - Győződjön meg a jelszavak helyességéről, és ellenőrizze a fájlok integritását.
+**Hogyan kezeljem a dekódolás során fellépő hibákat?**  
+Győződjön meg a jelszavak helyességéről, és ellenőrizze a fájlok integritását.
 
-5. **Van-e korlátozás a visszafejthető PDF-ek méretére?**
-   - Az Aspose.PDF támogatja a nagy fájlokat, de a teljesítmény a rendelkezésre álló rendszererőforrásoktól függően változhat.
+**Van-e korlátozás a visszafejthető PDF-ek méretére?**  
+Az Aspose.PDF támogatja a nagy fájlokat, de a teljesítmény a rendelkezésre álló rendszererőforrásoktól függően változhat.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -153,16 +153,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách Aspose.PDF for .NET
 Bạn đã sẵn sàng áp dụng kiến thức này vào thực tế chưa? Hãy thử ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for .NET được sử dụng để làm gì?**
-   - Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
-2. **Làm thế nào để xóa các tệp cụ thể khỏi danh mục PDF thay vì xóa tất cả chúng?**
-   - Sử dụng `Delete(String name)` phương thức trên đối tượng bộ sưu tập với tên tệp làm đối số.
-3. **Aspose.PDF cho .NET có thể xử lý hiệu quả các danh mục PDF lớn không?**
-   - Có, nó được tối ưu hóa để quản lý hiệu quả ngay cả những bộ sưu tập lớn.
-4. **Có một số giải pháp thay thế nào cho Aspose.PDF để quản lý PDF trong các ứng dụng .NET không?**
-   - Các thư viện như iTextSharp và PdfSharp cung cấp các chức năng tương tự nhưng có bộ tính năng khác nhau.
-5. **Làm thế nào để khắc phục sự cố khi sử dụng Aspose.PDF trong ứng dụng của tôi?**
-   - Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ hoặc tham khảo tài liệu chi tiết có sẵn trên trang web của họ.
+
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
+
+**Làm thế nào để xóa các tệp cụ thể khỏi danh mục PDF thay vì xóa tất cả chúng?**  
+Sử dụng `Delete(String name)` phương thức trên đối tượng bộ sưu tập với tên tệp làm đối số.
+
+**Aspose.PDF cho .NET có thể xử lý hiệu quả các danh mục PDF lớn không?**  
+Có, nó được tối ưu hóa để quản lý hiệu quả ngay cả những bộ sưu tập lớn.
+
+**Có một số giải pháp thay thế nào cho Aspose.PDF để quản lý PDF trong các ứng dụng .NET không?**  
+Các thư viện như iTextSharp và PdfSharp cung cấp các chức năng tương tự nhưng có bộ tính năng khác nhau.
+
+**Làm thế nào để khắc phục sự cố khi sử dụng Aspose.PDF trong ứng dụng của tôi?**  
+Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ hoặc tham khảo tài liệu chi tiết có sẵn trên trang web của họ.
 
 ## Tài nguyên
 - **Tài liệu:** Có thể tìm thấy hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).

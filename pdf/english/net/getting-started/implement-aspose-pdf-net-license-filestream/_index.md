@@ -159,11 +159,11 @@ Ready to take your .NET PDF manipulation skills to the next level? Try implement
 
 ## FAQ Section
 
-1. **How do I troubleshoot if my license isn't recognized?**
-   - Ensure the file path is correct and accessible, and check that the license hasn’t expired or been corrupted.
+**How do I troubleshoot if my license isn't recognized?**  
+Ensure the file path is correct and accessible, and check that the license hasn’t expired or been corrupted.
 
-5. **Where can I find more information about Aspose.PDF .NET features?**
-   - Visit the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) for detailed guides and API references.
+**Where can I find more information about Aspose.PDF .NET features?**  
+Visit the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) for detailed guides and API references.
 
 ## Resources
 

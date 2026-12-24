@@ -140,20 +140,21 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo abrir, bus
 Para llevar tus habilidades al siguiente nivel, explora la extensa documentación disponible en [El sitio web de Aspose](https://reference.aspose.com/pdf/net/) o intente experimentar con diferentes técnicas de modificación de texto para adaptarlas a sus necesidades específicas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Puede instalarlo a través de la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet buscando "Aspose.PDF".
 
-2. **¿Puedo modificar varias páginas a la vez?**
-   - Sí, iterar sobre el `pdfDocument.Pages` colección y aplicar cambios a cada página según sea necesario.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Puede instalarlo a través de la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet buscando "Aspose.PDF".
 
-3. **¿Qué pasa si mi modificación de texto no funciona?**
-   - Asegúrese de que la frase de búsqueda coincida exactamente, incluida la distinción entre mayúsculas y minúsculas, y verifique si hay errores tipográficos en su código.
+**¿Puedo modificar varias páginas a la vez?**  
+Sí, iterar sobre el `pdfDocument.Pages` colección y aplicar cambios a cada página según sea necesario.
 
-4. **¿Cómo puedo cambiar el color del texto usando Aspose.PDF?**
-   - Usar `TextState.ForegroundColor` para establecer el color deseado usando `Aspose.Pdf.Color.FromRgb()`.
+**¿Qué pasa si mi modificación de texto no funciona?**  
+Asegúrese de que la frase de búsqueda coincida exactamente, incluida la distinción entre mayúsculas y minúsculas, y verifique si hay errores tipográficos en su código.
 
-5. **¿Existe un límite en la cantidad de archivos PDF que puedo procesar con Aspose.PDF?**
-   - No hay límites inherentes, pero procesar grandes cantidades de archivos puede requerir una gestión eficiente de los recursos y posiblemente técnicas de procesamiento por lotes.
+**¿Cómo puedo cambiar el color del texto usando Aspose.PDF?**  
+Usar `TextState.ForegroundColor` para establecer el color deseado usando `Aspose.Pdf.Color.FromRgb()`.
+
+**¿Existe un límite en la cantidad de archivos PDF que puedo procesar con Aspose.PDF?**  
+No hay límites inherentes, pero procesar grandes cantidades de archivos puede requerir una gestión eficiente de los recursos y posiblemente técnicas de procesamiento por lotes.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

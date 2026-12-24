@@ -153,16 +153,21 @@ Az Aspose.PDF for .NET használatakor vegye figyelembe a következő teljesítm�
 PDF dokumentumok létrehozása és konfigurálása választógombokkal .NET-ben az Aspose.PDF használatával egyszerű folyamat. Ezzel az oktatóanyaggal elsajátította azokat a készségeket, amelyek segítségével interaktív PDF dokumentumokat hozhat létre, amelyek fokozhatják a felhasználói elköteleződést és egyszerűsíthetik az adatgyűjtési folyamatokat. Folytassa az Aspose.PDF további funkcióinak felfedezését a fejlettebb dokumentumkezelési lehetőségekért.
 
 ## GYIK szekció
-1. **Milyen alternatívái vannak az Aspose.PDF for .NET fájlnak?**
-   - Alternatívák az iTextSharp, a PDFsharp és a Docotic.Pdf. Mindegyik egyedi funkciókkal és licencmodellekkel rendelkezik.
-2. **Hogyan adhatok hozzá további választógomb-opciókat?**
-   - Egyszerűen hozzon létre további `RadioButtonOptionField` példányokat, és add hozzá őket a `RadioButtonField`.
-3. **Testreszabhatom a rádiógombok megjelenését?**
-   - Igen, vizsgálja meg a tulajdonságait `RadioButtonOptionField` haladó stílusokhoz.
-4. **Alkalmas az Aspose.PDF nagyméretű dokumentumfeldolgozásra?**
-   - Abszolút, úgy tervezték, hogy hatékonyan kezelje a kiterjedt PDF-műveleteket.
-5. **Hogyan oldhatom meg a dokumentumok mentésével kapcsolatos problémákat?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy rendelkezel a szükséges jogosultságokkal.
+
+**Milyen alternatívái vannak az Aspose.PDF for .NET fájlnak?**  
+Alternatívák az iTextSharp, a PDFsharp és a Docotic.Pdf. Mindegyik egyedi funkciókkal és licencmodellekkel rendelkezik.
+
+**Hogyan adhatok hozzá további választógomb-opciókat?**  
+Egyszerűen hozzon létre további `RadioButtonOptionField` példányokat, és add hozzá őket a `RadioButtonField`.
+
+**Testreszabhatom a rádiógombok megjelenését?**  
+Igen, vizsgálja meg a tulajdonságait `RadioButtonOptionField` haladó stílusokhoz.
+
+**Alkalmas az Aspose.PDF nagyméretű dokumentumfeldolgozásra?**  
+Abszolút, úgy tervezték, hogy hatékonyan kezelje a kiterjedt PDF-műveleteket.
+
+**Hogyan oldhatom meg a dokumentumok mentésével kapcsolatos problémákat?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg róla, hogy rendelkezel a szükséges jogosultságokkal.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

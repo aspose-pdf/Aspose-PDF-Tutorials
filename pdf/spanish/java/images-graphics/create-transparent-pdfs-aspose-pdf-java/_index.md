@@ -178,20 +178,20 @@ Aprendió a crear un PDF con elementos transparentes usando Aspose.PDF para Java
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar Aspose.PDF para Java sin comprar una licencia?**
-   - Sí, puedes probar la versión de prueba gratuita con funcionalidad limitada.
+**¿Puedo usar Aspose.PDF para Java sin comprar una licencia?**  
+Sí, puedes probar la versión de prueba gratuita con funcionalidad limitada.
 
-2. **¿Cómo manejo archivos PDF grandes en Java con Aspose.PDF?**
-   - Optimice el uso de recursos y administre la memoria de manera eficiente para manejar documentos más grandes.
+**¿Cómo manejo archivos PDF grandes en Java con Aspose.PDF?**  
+Optimice el uso de recursos y administre la memoria de manera eficiente para manejar documentos más grandes.
 
-3. **¿Cuáles son algunos problemas comunes al configurar Aspose.PDF?**
-   - Asegúrese de que todas las dependencias se hayan agregado correctamente y que el entorno esté configurado correctamente.
+**¿Cuáles son algunos problemas comunes al configurar Aspose.PDF?**  
+Asegúrese de que todas las dependencias se hayan agregado correctamente y que el entorno esté configurado correctamente.
 
-4. **¿Puedo agregar transparencia también a las imágenes?**
-   - Si bien este tutorial se centra en formas y texto, puedes aplicar conceptos similares a imágenes usando `ImageStamp`.
+**¿Puedo agregar transparencia también a las imágenes?**  
+Si bien este tutorial se centra en formas y texto, puedes aplicar conceptos similares a imágenes usando `ImageStamp`.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF para Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para guías completas y ejemplos.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF para Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/java/).

@@ -161,20 +161,20 @@ Bạn đã sẵn sàng cải thiện PDF của mình chưa? Hãy bắt đầu á
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc đóng dấu văn bản ở giữa trong tài liệu là gì?**
-   - Nó mang lại sự rõ ràng và tính chuyên nghiệp bằng cách đảm bảo thông tin quan trọng được hiển thị nổi bật.
+**Lợi ích của việc đóng dấu văn bản ở giữa trong tài liệu là gì?**  
+Nó mang lại sự rõ ràng và tính chuyên nghiệp bằng cách đảm bảo thông tin quan trọng được hiển thị nổi bật.
 
-2. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng.
 
-3. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Xử lý chúng theo từng đợt và theo dõi chặt chẽ việc sử dụng tài nguyên.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Xử lý chúng theo từng đợt và theo dõi chặt chẽ việc sử dụng tài nguyên.
 
-4. **Tôi có thể tìm thêm hướng dẫn nâng cao về Aspose.PDF ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn toàn diện.
+**Tôi có thể tìm thêm hướng dẫn nâng cao về Aspose.PDF ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn toàn diện.
 
-5. **Tôi phải làm gì nếu căn chỉnh văn bản không chính xác?**
-   - Kiểm tra lại các thiết lập căn chỉnh của bạn và đảm bảo chúng được áp dụng chính xác trong `TextStamp` sự vật.
+**Tôi phải làm gì nếu căn chỉnh văn bản không chính xác?**  
+Kiểm tra lại các thiết lập căn chỉnh của bạn và đảm bảo chúng được áp dụng chính xác trong `TextStamp` sự vật.
 
 ## Tài nguyên
 

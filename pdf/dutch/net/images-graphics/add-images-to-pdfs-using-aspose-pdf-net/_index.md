@@ -146,16 +146,20 @@ Klaar om deze oplossing te implementeren? Duik in de [Aspose.PDF-documentatie](h
 
 ## FAQ-sectie
 
-1. **Kan ik afbeeldingen aan meerdere pagina's tegelijk toevoegen?**
-   - Ja, herhaal elke pagina en roep `AddImage` indien nodig.
-2. **Welke afbeeldingformaten worden ondersteund door Aspose.PDF?**
-   - Het ondersteunt verschillende formaten, waaronder JPEG, PNG, BMP, etc.
-3. **Hoe ga ik om met fouten tijdens het proces?**
-   - Implementeer try-catch-blokken om uitzonderingen effectief te beheren.
-4. **Is er een limiet aan de afbeeldingsgrootte of documentlengte?**
-   - Prestaties kunnen variëren afhankelijk van systeembronnen. Optimaliseer afbeeldingen altijd voor de beste resultaten.
-5. **Kan Aspose.PDF gebruikt worden in webapplicaties?**
-   - Jazeker, het is compatibel met ASP.NET en kan worden geïntegreerd in webprojecten.
+**Kan ik afbeeldingen aan meerdere pagina's tegelijk toevoegen?**  
+Ja, herhaal elke pagina en roep `AddImage` indien nodig.
+
+**Welke afbeeldingformaten worden ondersteund door Aspose.PDF?**  
+Het ondersteunt verschillende formaten, waaronder JPEG, PNG, BMP, etc.
+
+**Hoe ga ik om met fouten tijdens het proces?**  
+Implementeer try-catch-blokken om uitzonderingen effectief te beheren.
+
+**Is er een limiet aan de afbeeldingsgrootte of documentlengte?**  
+Prestaties kunnen variëren afhankelijk van systeembronnen. Optimaliseer afbeeldingen altijd voor de beste resultaten.
+
+**Kan Aspose.PDF gebruikt worden in webapplicaties?**  
+Jazeker, het is compatibel met ASP.NET en kan worden geïntegreerd in webprojecten.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

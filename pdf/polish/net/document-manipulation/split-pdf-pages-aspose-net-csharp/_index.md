@@ -168,20 +168,20 @@ Wypróbuj to rozwiązanie w swoich projektach i zobacz, jaką różnicę zrobi!
 
 ## Sekcja FAQ
 
-1. **Czy mogę podzielić plik PDF na pliki wielostronicowe zamiast pojedynczych stron?**
-   - Tak, zmodyfikuj `SplitToPages` metodę dostosowaną do potrzeb wielostronicowych.
+**Czy mogę podzielić plik PDF na pliki wielostronicowe zamiast pojedynczych stron?**  
+Tak, zmodyfikuj `SplitToPages` metodę dostosowaną do potrzeb wielostronicowych.
 
-2. **Co zrobić, jeśli mój plik PDF jest chroniony hasłem?**
-   - Przed podziałem użyj metod deszyfrowania Aspose.PDF.
+**Co zrobić, jeśli mój plik PDF jest chroniony hasłem?**  
+Przed podziałem użyj metod deszyfrowania Aspose.PDF.
 
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Wykorzystaj najlepsze praktyki zarządzania strumieniami i pamięcią, aby zoptymalizować wydajność.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Wykorzystaj najlepsze praktyki zarządzania strumieniami i pamięcią, aby zoptymalizować wydajność.
 
-4. **Czy ta metoda jest zgodna ze wszystkimi wersjami .NET?**
-   - Aby mieć pewność zgodności, sprawdź najnowszą wersję pliku Aspose.PDF pod kątem Twojej konkretnej platformy .NET.
+**Czy ta metoda jest zgodna ze wszystkimi wersjami .NET?**  
+Aby mieć pewność zgodności, sprawdź najnowszą wersję pliku Aspose.PDF pod kątem Twojej konkretnej platformy .NET.
 
-5. **Jakie inne funkcje oferuje Aspose.PDF?**
-   - Poznaj więcej możliwości, takich jak scalanie, konwersja formatów i edycja treści PDF.
+**Jakie inne funkcje oferuje Aspose.PDF?**  
+Poznaj więcej możliwości, takich jak scalanie, konwersja formatów i edycja treści PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

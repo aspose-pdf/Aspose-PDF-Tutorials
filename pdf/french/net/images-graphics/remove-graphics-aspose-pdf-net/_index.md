@@ -129,16 +129,21 @@ Dans ce guide, nous avons découvert comment supprimer des graphiques de PDF ave
 **Appel à l'action :** Essayez d’implémenter cette solution dans vos projets dès aujourd’hui pour voir comment elle améliore la gestion des documents !
 
 ## Section FAQ
-1. **Puis-je supprimer des graphiques de n’importe quel PDF ?**
-   - Oui, à condition que le document soit accessible et non crypté.
-2. **Que faire si la taille de mon document ne diminue pas après la suppression des graphiques ?**
-   - Vérifiez les autres éléments qui peuvent encore contribuer à la taille du fichier.
-3. **Comment gérer efficacement des documents comportant de nombreuses pages ?**
-   - Envisagez de traiter par lots ou d’utiliser le multithreading, le cas échéant.
-4. **Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**
-   - Oui, créez un script pour parcourir les répertoires de PDF et appliquer la logique de suppression.
-5. **Où puis-je trouver des exemples plus complexes ?**
-   - Visite [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des scénarios avancés et des exemples de code.
+
+**Puis-je supprimer des graphiques de n’importe quel PDF ?**  
+Oui, à condition que le document soit accessible et non crypté.
+
+**Que faire si la taille de mon document ne diminue pas après la suppression des graphiques ?**  
+Vérifiez les autres éléments qui peuvent encore contribuer à la taille du fichier.
+
+**Comment gérer efficacement des documents comportant de nombreuses pages ?**  
+Envisagez de traiter par lots ou d’utiliser le multithreading, le cas échéant.
+
+**Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**  
+Oui, créez un script pour parcourir les répertoires de PDF et appliquer la logique de suppression.
+
+**Où puis-je trouver des exemples plus complexes ?**  
+Visite [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des scénarios avancés et des exemples de code.
 
 ## Ressources
 - **Documentation:** [En savoir plus sur Aspose.PDF](https://reference.aspose.com/pdf/net/)

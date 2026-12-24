@@ -136,16 +136,21 @@ System.out.printf("Title: %s%nSubject: %s%nContents: %s%n", title, subject, cont
 **后续步骤**：尝试不同类型的注释或探索 Aspose.PDF 的其他功能，例如将 PDF 转换为其他格式。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF？**
-   - Aspose.PDF for Java 是一个库，允许开发人员在 Java 应用程序中创建、修改和转换 PDF 文件，而无需 Adobe Acrobat。
-2. **我可以从所有类型的 PDF 中检索注释吗？**
-   - 是的，只要 PDF 包含 Aspose.PDF 支持的注释，您就可以通过编程检索它们。
-3. **如何处理不同的注释类型？**
-   - 使用特定的类，例如 `TextAnnotation` 用于文本相关的注释或探索库中提供的其他类型。
-4. **我可以处理的注释数量有限制吗？**
-   - 主要的限制是系统的内存容量，尤其是在处理非常大的 PDF 时。
-5. **我可以在不购买许可证的情况下使用 Aspose.PDF 吗？**
-   - 是的，但是您会遇到一些限制，例如输出文件中的水印和处理的页数限制。
+
+**什么是 Aspose.PDF？**  
+Aspose.PDF for Java 是一个库，允许开发人员在 Java 应用程序中创建、修改和转换 PDF 文件，而无需 Adobe Acrobat。
+
+**我可以从所有类型的 PDF 中检索注释吗？**  
+是的，只要 PDF 包含 Aspose.PDF 支持的注释，您就可以通过编程检索它们。
+
+**如何处理不同的注释类型？**  
+使用特定的类，例如 `TextAnnotation` 用于文本相关的注释或探索库中提供的其他类型。
+
+**我可以处理的注释数量有限制吗？**  
+主要的限制是系统的内存容量，尤其是在处理非常大的 PDF 时。
+
+**我可以在不购买许可证的情况下使用 Aspose.PDF 吗？**  
+是的，但是您会遇到一些限制，例如输出文件中的水印和处理的页数限制。
 
 ## 资源
 - **文档**： [Aspose.PDF Java 参考](https://reference.aspose.com/pdf/java/)

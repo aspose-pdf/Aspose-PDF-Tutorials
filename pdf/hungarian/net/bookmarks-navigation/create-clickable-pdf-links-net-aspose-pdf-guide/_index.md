@@ -160,20 +160,20 @@ Ebben az útmutatóban megtanulta, hogyan gazdagíthatja PDF-dokumentumait katti
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a NuGet csomagkezelőt, a parancssori parancssori felületet, vagy töltse le közvetlenül innen: [Aspose letöltési oldala](https://releases.aspose.com/pdf/net/).
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a NuGet csomagkezelőt, a parancssori parancssori felületet, vagy töltse le közvetlenül innen: [Aspose letöltési oldala](https://releases.aspose.com/pdf/net/).
 
-2. **Hozzáadhatok külső URL-ekre mutató hivatkozásokat az Aspose.PDF segítségével?**
-   - Igen, konfigurálja a `LaunchAction` URL-címmel a dokumentum elérési útja helyett.
+**Hozzáadhatok külső URL-ekre mutató hivatkozásokat az Aspose.PDF segítségével?**  
+Igen, konfigurálja a `LaunchAction` URL-címmel a dokumentum elérési útja helyett.
 
-3. **Mi van, ha a linkem nem kattintható a PDF-megjelenítőben?**
-   - Győződjön meg arról, hogy a megjelenítő támogatja az interaktív funkciókat, és hogy a jegyzetek megfelelően vannak konfigurálva.
+**Mi van, ha a linkem nem kattintható a PDF-megjelenítőben?**  
+Győződjön meg arról, hogy a megjelenítő támogatja az interaktív funkciókat, és hogy a jegyzetek megfelelően vannak konfigurálva.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány hivatkozást adhatok hozzá egy PDF-hez?**
-   - A teljesítmény a rendszer erőforrásaitól függően változhat; szükség szerint teszteljen nagyszámú kapcsolattal.
+**Van-e korlátozás arra vonatkozóan, hogy hány hivatkozást adhatok hozzá egy PDF-hez?**  
+A teljesítmény a rendszer erőforrásaitól függően változhat; szükség szerint teszteljen nagyszámú kapcsolattal.
 
-5. **Hogyan kezelhetem az Aspose.PDF licencelését?**
-   - Ideiglenes vagy teljes licencek igényléséhez kövesse a „Licenc beszerzése” részben leírt lépéseket.
+**Hogyan kezelhetem az Aspose.PDF licencelését?**  
+Ideiglenes vagy teljes licencek igényléséhez kövesse a „Licenc beszerzése” részben leírt lépéseket.
 
 ## Erőforrás
 

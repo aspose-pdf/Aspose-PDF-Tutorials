@@ -199,20 +199,20 @@ Vous savez maintenant comment créer des tableaux stylisés dans des PDF balisé
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque complète conçue pour manipuler des documents PDF de différentes manières, notamment en les créant, en les modifiant et en les convertissant.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque complète conçue pour manipuler des documents PDF de différentes manières, notamment en les créant, en les modifiant et en les convertissant.
 
-2. **Comment puis-je m'assurer que mes tables sont accessibles ?**
-   - Utilisez du texte alternatif pour les en-têtes de tableau et les cellules et conservez la structure logique de votre document.
+**Comment puis-je m'assurer que mes tables sont accessibles ?**  
+Utilisez du texte alternatif pour les en-têtes de tableau et les cellules et conservez la structure logique de votre document.
 
-3. **Aspose.PDF peut-il gérer efficacement des documents volumineux ?**
-   - Oui, avec des techniques de gestion de la mémoire appropriées dans .NET, vous pouvez gérer efficacement des documents volumineux.
+**Aspose.PDF peut-il gérer efficacement des documents volumineux ?**  
+Oui, avec des techniques de gestion de la mémoire appropriées dans .NET, vous pouvez gérer efficacement des documents volumineux.
 
-4. **Qu'est-ce que la conformité PDF/UA ?**
-   - Il fait référence au respect des normes d'accessibilité universelle PDF, garantissant que les documents sont accessibles à tous les utilisateurs.
+**Qu'est-ce que la conformité PDF/UA ?**  
+Il fait référence au respect des normes d'accessibilité universelle PDF, garantissant que les documents sont accessibles à tous les utilisateurs.
 
-5. **Existe-t-il des limitations lors de l’utilisation gratuite d’Aspose.PDF ?**
-   - La version d'essai gratuite peut avoir certaines restrictions sur la taille du document et les fonctionnalités par rapport à la version sous licence.
+**Existe-t-il des limitations lors de l’utilisation gratuite d’Aspose.PDF ?**  
+La version d'essai gratuite peut avoir certaines restrictions sur la taille du document et les fonctionnalités par rapport à la version sous licence.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://docs.aspose.com/pdf/net/)

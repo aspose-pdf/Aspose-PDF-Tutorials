@@ -150,20 +150,20 @@ Khám phá thêm bằng cách tích hợp các kỹ thuật này vào các dự 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.PDF cho .NET trong các ứng dụng web không?**
-   - Có, nó hoàn toàn tương thích với các dự án ASP.NET.
-   
-2. **Tôi có thể tùy chỉnh thêm kiểu HTML như thế nào?**
-   - Sử dụng CSS trong các đoạn mã HTML của bạn để có các tùy chọn kiểu dáng nâng cao.
-   
-3. **Có giới hạn về kích thước tệp PDF tôi có thể tạo không?**
-   - Aspose.PDF xử lý các tệp lớn một cách hiệu quả, nhưng luôn phải kiểm tra với khối lượng dữ liệu dự kiến.
+**Tôi có thể sử dụng Aspose.PDF cho .NET trong các ứng dụng web không?**  
+Có, nó hoàn toàn tương thích với các dự án ASP.NET.
 
-4. **Nếu nội dung HTML của tôi không hiển thị như mong đợi thì sao?**
-   - Đảm bảo HTML của bạn được định dạng tốt và tương thích với công cụ kết xuất của Aspose.PDF.
-   
-5. **Tôi phải xử lý hình ảnh trong các đoạn HTML của mình như thế nào?**
-   - Bao gồm các thẻ hình ảnh trong HTML, đảm bảo tất cả tài nguyên đều có thể truy cập được khi chạy.
+**Tôi có thể tùy chỉnh thêm kiểu HTML như thế nào?**  
+Sử dụng CSS trong các đoạn mã HTML của bạn để có các tùy chọn kiểu dáng nâng cao.
+
+**Có giới hạn về kích thước tệp PDF tôi có thể tạo không?**  
+Aspose.PDF xử lý các tệp lớn một cách hiệu quả, nhưng luôn phải kiểm tra với khối lượng dữ liệu dự kiến.
+
+**Nếu nội dung HTML của tôi không hiển thị như mong đợi thì sao?**  
+Đảm bảo HTML của bạn được định dạng tốt và tương thích với công cụ kết xuất của Aspose.PDF.
+
+**Tôi phải xử lý hình ảnh trong các đoạn HTML của mình như thế nào?**  
+Bao gồm các thẻ hình ảnh trong HTML, đảm bảo tất cả tài nguyên đều có thể truy cập được khi chạy.
 
 ## Tài nguyên
 

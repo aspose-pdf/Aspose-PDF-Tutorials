@@ -175,20 +175,20 @@ Gotowy, aby to wypróbować? Zanurz się w kodzie i zacznij konwertować pliki M
 
 ## Sekcja FAQ
 
-1. **Czym jest plik MHT?**
-   - Plik MHT to format archiwum internetowego, który przechowuje zawartość HTML wraz ze wszystkimi powiązanymi zasobami (takimi jak obrazy, skrypty) w jednym pliku.
+**Czym jest plik MHT?**  
+Plik MHT to format archiwum internetowego, który przechowuje zawartość HTML wraz ze wszystkimi powiązanymi zasobami (takimi jak obrazy, skrypty) w jednym pliku.
 
-2. **Jak rozwiązywać problemy z błędami konwersji?**
-   - Sprawdź, czy ścieżki są poprawne i upewnij się, że biblioteka Aspose.PDF jest poprawnie zainstalowana. Przejrzyj wszelkie komunikaty o błędach, aby znaleźć wskazówki, co może być nie tak.
+**Jak rozwiązywać problemy z błędami konwersji?**  
+Sprawdź, czy ścieżki są poprawne i upewnij się, że biblioteka Aspose.PDF jest poprawnie zainstalowana. Przejrzyj wszelkie komunikaty o błędach, aby znaleźć wskazówki, co może być nie tak.
 
-3. **Czy mogę przekonwertować wiele plików MHT jednocześnie?**
-   - Tak, możesz przejrzeć katalog plików MHT i zastosować proces konwersji do każdego z nich.
+**Czy mogę przekonwertować wiele plików MHT jednocześnie?**  
+Tak, możesz przejrzeć katalog plików MHT i zastosować proces konwersji do każdego z nich.
 
-4. **Czy istnieje ograniczenie rozmiaru pliku lub liczby stron?**
-   - Aspose.PDF jest programem stabilnym, jednak zawsze należy go testować w konkretnym przypadku, aby mieć pewność, że wydajność jest optymalna.
+**Czy istnieje ograniczenie rozmiaru pliku lub liczby stron?**  
+Aspose.PDF jest programem stabilnym, jednak zawsze należy go testować w konkretnym przypadku, aby mieć pewność, że wydajność jest optymalna.
 
-5. **Jak uzyskać bezpłatną licencję próbną na Aspose.PDF?**
-   - Odwiedź [Strona pobierania Aspose](https://releases.aspose.com/pdf/net/) i postępuj zgodnie z instrukcjami, aby uzyskać wersję próbną lub licencję tymczasową.
+**Jak uzyskać bezpłatną licencję próbną na Aspose.PDF?**  
+Odwiedź [Strona pobierania Aspose](https://releases.aspose.com/pdf/net/) i postępuj zgodnie z instrukcjami, aby uzyskać wersję próbną lub licencję tymczasową.
 
 ## Zasoby
 

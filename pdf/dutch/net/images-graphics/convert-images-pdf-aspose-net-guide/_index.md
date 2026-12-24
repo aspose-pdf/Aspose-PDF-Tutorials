@@ -144,20 +144,21 @@ In deze tutorial hebben we de stappen doorlopen die nodig zijn om afbeeldingen t
 - Ontdek extra Aspose.PDF-functionaliteiten zoals het extraheren van tekst en het samenvoegen van documenten.
 
 ## FAQ-sectie
-1. **Hoe converteer ik meerdere afbeeldingen naar één PDF?**
-   - Loop over elk afbeeldingsbestand, voeg ze als aparte pagina's toe aan het documentobject en sla het op nadat u alles hebt toegevoegd.
 
-2. **Kan ik deze bibliotheek gebruiken voor afbeeldingen met een hoge resolutie?**
-   - Ja, Aspose.PDF kan grote en hoge-resolutieafbeeldingen efficiënt verwerken zonder kwaliteitsverlies.
+**Hoe converteer ik meerdere afbeeldingen naar één PDF?**  
+Loop over elk afbeeldingsbestand, voeg ze als aparte pagina's toe aan het documentobject en sla het op nadat u alles hebt toegevoegd.
 
-3. **Is er een limiet aan het aantal afbeeldingen per PDF?**
-   - Er is geen vaste limiet, maar houd rekening met het geheugengebruik als u met zeer grote aantallen afbeeldingen werkt.
+**Kan ik deze bibliotheek gebruiken voor afbeeldingen met een hoge resolutie?**  
+Ja, Aspose.PDF kan grote en hoge-resolutieafbeeldingen efficiënt verwerken zonder kwaliteitsverlies.
 
-4. **Hoe ga ik om met verschillende afbeeldingsformaten?**
-   - Aspose.PDF ondersteunt meerdere afbeeldingsformaten, zoals JPEG, PNG en BMP, zonder dat conversie nodig is.
+**Is er een limiet aan het aantal afbeeldingen per PDF?**  
+Er is geen vaste limiet, maar houd rekening met het geheugengebruik als u met zeer grote aantallen afbeeldingen werkt.
 
-5. **Wat moet ik doen als het geconverteerde PDF-bestand te groot is?**
-   - Overweeg om de afbeeldingsgroottes te optimaliseren vóór de conversie of om de PDF te comprimeren na het opslaan.
+**Hoe ga ik om met verschillende afbeeldingsformaten?**  
+Aspose.PDF ondersteunt meerdere afbeeldingsformaten, zoals JPEG, PNG en BMP, zonder dat conversie nodig is.
+
+**Wat moet ik doen als het geconverteerde PDF-bestand te groot is?**  
+Overweeg om de afbeeldingsgroottes te optimaliseren vóór de conversie of om de PDF te comprimeren na het opslaan.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

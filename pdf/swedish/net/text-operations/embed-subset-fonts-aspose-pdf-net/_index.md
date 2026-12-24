@@ -151,16 +151,21 @@ För att säkerställa optimal prestanda när du arbetar med Aspose.PDF:
 Genom att följa den här guiden har du lärt dig hur du effektivt hanterar teckensnitt i dina PDF-filer med Aspose.PDF för .NET. Du är nu rustad för att säkerställa konsekvent presentation och optimerade filstorlekar över olika plattformar. För ytterligare utforskning kan du överväga att dyka ner i [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/).
 
 ## FAQ-sektion
-1. **Vad är teckensnittsunderinställning?**
-   Att använda delmängder av teckensnitt innebär att bara bädda in delar av ett teckensnitt som behövs i dokumentet för att minska storleken.
-2. **Kan jag dela upp delmängder av teckensnitt i icke-inbäddade PDF-filer?**
-   Ja, med hjälp av `SubsetAllFonts` Strategin kommer att inkludera icke-inbäddade teckensnitt som delmängder.
-3. **Hur hanterar Aspose.PDF olika teckensnitt?**
-   Den stöder bland annat TrueType-, OpenType- och Type1-teckensnitt.
-4. **Vad ska jag göra om ett teckensnitt inte bäddas in korrekt?**
-   Kontrollera teckensnittets tillgänglighet och se till att du har rätt behörigheter.
-5. **Finns det stöd för anpassade typsnittskataloger?**
-   Ja, Aspose.PDF kan komma åt anpassade teckensnittskataloger som anges under installationen.
+
+**Vad är teckensnittsunderinställning?**  
+Att använda delmängder av teckensnitt innebär att bara bädda in delar av ett teckensnitt som behövs i dokumentet för att minska storleken.
+
+**Kan jag dela upp delmängder av teckensnitt i icke-inbäddade PDF-filer?**  
+Ja, med hjälp av `SubsetAllFonts` Strategin kommer att inkludera icke-inbäddade teckensnitt som delmängder.
+
+**Hur hanterar Aspose.PDF olika teckensnitt?**  
+Den stöder bland annat TrueType-, OpenType- och Type1-teckensnitt.
+
+**Vad ska jag göra om ett teckensnitt inte bäddas in korrekt?**  
+Kontrollera teckensnittets tillgänglighet och se till att du har rätt behörigheter.
+
+**Finns det stöd för anpassade typsnittskataloger?**  
+Ja, Aspose.PDF kan komma åt anpassade teckensnittskataloger som anges under installationen.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

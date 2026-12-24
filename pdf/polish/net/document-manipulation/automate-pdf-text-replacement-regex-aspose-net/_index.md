@@ -148,16 +148,21 @@ Gratulacje! Nauczyłeś się, jak automatyzować zamianę tekstu w dokumentach P
 Gotowy, aby przenieść swoje umiejętności manipulacji PDF na wyższy poziom? Spróbuj wdrożyć to, czego nauczyłeś się dzisiaj!
 
 ## Sekcja FAQ
-1. **Czym jest wyrażenie regularne i dlaczego warto go używać do zastępowania tekstu w plikach PDF?**
-   - Wyrażenia regularne (regex) to wzorce używane do dopasowywania kombinacji znaków w ciągach znaków. Umożliwiają elastyczne i wydajne wyszukiwanie tekstu w dokumentach.
-2. **Czy mogę zamienić tekst na wszystkich stronach dokumentu?**
-   - Tak, poprzez iterację `pdfDocument.Pages` i stosując absorber do każdej strony.
-3. **Jak radzić sobie z plikami PDF zawierającymi wiele czcionek i stylów?**
-   - Dostosuj ustawienia tekstu dla każdego fragmentu według potrzeb, używając `TextState`.
-4. **Co zrobić, jeśli mój wzorzec wyrażenia regularnego nie pasuje do niczego w dokumencie?**
-   - Upewnij się, że Twój wzór jest poprawnie zdefiniowany i pasuje do zamierzonego tekstu. Narzędzia do debugowania mogą pomóc w wizualizacji, gdzie występują dopasowania.
-5. **Czy istnieją jakieś ograniczenia dotyczące zastępowania tekstu w pliku Aspose.PDF dla platformy .NET?**
-   - Mimo że jest to potężne narzędzie, pewne scenariusze (np. skomplikowane układy) mogą wymagać dodatkowej obsługi lub dostosowań.
+
+**Czym jest wyrażenie regularne i dlaczego warto go używać do zastępowania tekstu w plikach PDF?**  
+Wyrażenia regularne (regex) to wzorce używane do dopasowywania kombinacji znaków w ciągach znaków. Umożliwiają elastyczne i wydajne wyszukiwanie tekstu w dokumentach.
+
+**Czy mogę zamienić tekst na wszystkich stronach dokumentu?**  
+Tak, poprzez iterację `pdfDocument.Pages` i stosując absorber do każdej strony.
+
+**Jak radzić sobie z plikami PDF zawierającymi wiele czcionek i stylów?**  
+Dostosuj ustawienia tekstu dla każdego fragmentu według potrzeb, używając `TextState`.
+
+**Co zrobić, jeśli mój wzorzec wyrażenia regularnego nie pasuje do niczego w dokumencie?**  
+Upewnij się, że Twój wzór jest poprawnie zdefiniowany i pasuje do zamierzonego tekstu. Narzędzia do debugowania mogą pomóc w wizualizacji, gdzie występują dopasowania.
+
+**Czy istnieją jakieś ograniczenia dotyczące zastępowania tekstu w pliku Aspose.PDF dla platformy .NET?**  
+Mimo że jest to potężne narzędzie, pewne scenariusze (np. skomplikowane układy) mogą wymagać dodatkowej obsługi lub dostosowań.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

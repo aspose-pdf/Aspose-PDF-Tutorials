@@ -156,20 +156,20 @@ Grattis! Du har precis skapat ditt första PDF-dokument med texten "Hello World!
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF?**
-   - Ett kraftfullt bibliotek för att skapa och manipulera PDF-filer i .NET-applikationer.
+**Vad är Aspose.PDF?**  
+Ett kraftfullt bibliotek för att skapa och manipulera PDF-filer i .NET-applikationer.
 
-2. **Hur installerar jag Aspose.PDF i mitt projekt?**
-   - Använd NuGet Package Manager, .NET CLI eller Package Manager-konsolen enligt beskrivningen tidigare.
+**Hur installerar jag Aspose.PDF i mitt projekt?**  
+Använd NuGet Package Manager, .NET CLI eller Package Manager-konsolen enligt beskrivningen tidigare.
 
-3. **Kan jag använda Aspose.PDF utan licens?**
-   - Du kan börja med en gratis provperiod för att testa dess funktioner, men en giltig licens krävs för kommersiellt bruk.
+**Kan jag använda Aspose.PDF utan licens?**  
+Du kan börja med en gratis provperiod för att testa dess funktioner, men en giltig licens krävs för kommersiellt bruk.
 
-4. **Var kan jag hitta mer avancerade exempel på hur man använder Aspose.PDF?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/pdf/net/) eller utforska communityforum för delade kodavsnitt och lösningar.
+**Var kan jag hitta mer avancerade exempel på hur man använder Aspose.PDF?**  
+Besök [officiell dokumentation](https://reference.aspose.com/pdf/net/) eller utforska communityforum för delade kodavsnitt och lösningar.
 
-5. **Vilka typer av PDF-operationer kan jag utföra med Aspose.PDF?**
-   - Förutom att skapa enkla textdokument kan du manipulera befintliga PDF-filer, lägga till bilder och grafik, hantera sidor och mycket mer.
+**Vilka typer av PDF-operationer kan jag utföra med Aspose.PDF?**  
+Förutom att skapa enkla textdokument kan du manipulera befintliga PDF-filer, lägga till bilder och grafik, hantera sidor och mycket mer.
 
 ## Resurser
 

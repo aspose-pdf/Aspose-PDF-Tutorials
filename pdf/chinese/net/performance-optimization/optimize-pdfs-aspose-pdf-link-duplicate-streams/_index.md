@@ -113,16 +113,21 @@ Console.WriteLine("\nLinked duplicate streams successfully.\nFile saved at " + d
 - 考虑在批处理应用程序中自动化优化过程。
 
 ## 常见问题解答部分
-1. **什么是重复流链接？**
-   - 这是一种通过合并文档中的相同数据流来减小 PDF 文件大小的方法。
-2. **我可以使用 Aspose.PDF 优化 PDF 中的图像吗？**
-   - 是的，探索更多 `OptimizationOptions` 用于图像压缩和分辨率降低。
-3. **链接重复的流会影响 PDF 的视觉质量吗？**
-   - 不会，它只会影响冗余数据，而不会改变可见内容。
-4. **我可以在任何 .NET 项目中使用 Aspose.PDF 吗？**
-   - 是的，Aspose.PDF 与各种 .NET 环境和框架兼容。
-5. **如何处理优化过程中的错误？**
-   - 确保文件路径和设置正确；查阅 Aspose 文档以获取故障排除提示。
+
+**什么是重复流链接？**  
+这是一种通过合并文档中的相同数据流来减小 PDF 文件大小的方法。
+
+**我可以使用 Aspose.PDF 优化 PDF 中的图像吗？**  
+是的，探索更多 `OptimizationOptions` 用于图像压缩和分辨率降低。
+
+**链接重复的流会影响 PDF 的视觉质量吗？**  
+不会，它只会影响冗余数据，而不会改变可见内容。
+
+**我可以在任何 .NET 项目中使用 Aspose.PDF 吗？**  
+是的，Aspose.PDF 与各种 .NET 环境和框架兼容。
+
+**如何处理优化过程中的错误？**  
+确保文件路径和设置正确；查阅 Aspose 文档以获取故障排除提示。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

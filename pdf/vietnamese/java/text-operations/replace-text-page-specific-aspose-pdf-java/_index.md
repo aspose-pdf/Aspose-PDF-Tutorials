@@ -174,20 +174,20 @@ Tại sao không thử và xem bạn có thể sắp xếp hợp lý các tác v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thay thế nhiều lần một từ trên một trang không?**
-   Đúng, `TextFragmentAbsorber` thay thế tất cả các lần xuất hiện trong các tham số được chỉ định.
+**Tôi có thể thay thế nhiều lần một từ trên một trang không?**  
+Đúng, `TextFragmentAbsorber` thay thế tất cả các lần xuất hiện trong các tham số được chỉ định.
 
-2. **Nếu tệp PDF của tôi được bảo vệ bằng mật khẩu thì sao?**
-   Bạn sẽ cần mở khóa PDF trước khi chỉnh sửa bằng phương pháp giải mã của Aspose.PDF.
+**Nếu tệp PDF của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Bạn sẽ cần mở khóa PDF trước khi chỉnh sửa bằng phương pháp giải mã của Aspose.PDF.
 
-3. **Tôi có thể xử lý việc thay thế văn bản trên nhiều tài liệu cùng lúc như thế nào?**
-   Thực hiện một vòng lặp để lặp lại các tệp và áp dụng `TextFragmentAbsorber` để xử lý hàng loạt.
+**Tôi có thể xử lý việc thay thế văn bản trên nhiều tài liệu cùng lúc như thế nào?**  
+Thực hiện một vòng lặp để lặp lại các tệp và áp dụng `TextFragmentAbsorber` để xử lý hàng loạt.
 
-4. **Phương pháp này có giữ nguyên định dạng không?**
-   Có, nó vẫn giữ nguyên định dạng hiện tại xung quanh văn bản được thay thế trừ khi có thay đổi cụ thể.
+**Phương pháp này có giữ nguyên định dạng không?**  
+Có, nó vẫn giữ nguyên định dạng hiện tại xung quanh văn bản được thay thế trừ khi có thay đổi cụ thể.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF với Java ở đâu?**
-   Ghé thăm [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn và mẫu đầy đủ.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF với Java ở đâu?**  
+Ghé thăm [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn và mẫu đầy đủ.
 
 ## Tài nguyên
 

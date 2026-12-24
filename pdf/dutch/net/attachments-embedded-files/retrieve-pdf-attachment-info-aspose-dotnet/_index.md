@@ -130,20 +130,21 @@ Door deze tutorial te volgen, hebt u geleerd hoe u de kracht van Aspose.PDF voor
 Probeer de oplossing in uw volgende project uit en zie zelf hoe krachtig Aspose.PDF kan zijn!
 
 ## FAQ-sectie
-1. **Wat is het voornaamste nut van het ophalen van bijlage-informatie uit een PDF?**
-   - Het wordt gebruikt voor documentbeheer, gegevenscontrole en inhoudsverificatie.
 
-2. **Kan ik meerdere bijlagen tegelijk ophalen met Aspose.PDF?**
-   - Ja, je kunt itereren door `document.EmbeddedFiles` om toegang te krijgen tot alle ingesloten bestanden.
+**Wat is het voornaamste nut van het ophalen van bijlage-informatie uit een PDF?**  
+Het wordt gebruikt voor documentbeheer, gegevenscontrole en inhoudsverificatie.
 
-3. **Heb ik een speciale licentie nodig om Aspose.PDF voor commerciële doeleinden te gebruiken?**
-   - Voor gebruik in productieomgevingen is een commerciële licentie vereist. Voor testen zijn proeflicenties beschikbaar.
+**Kan ik meerdere bijlagen tegelijk ophalen met Aspose.PDF?**  
+Ja, je kunt itereren door `document.EmbeddedFiles` om toegang te krijgen tot alle ingesloten bestanden.
 
-4. **Wat moet ik doen als de bijlage-eigenschappen null retourneren?**
-   - Controleer of het PDF-bestand daadwerkelijk bijlagen bevat en controleer uw indexeringslogica.
+**Heb ik een speciale licentie nodig om Aspose.PDF voor commerciële doeleinden te gebruiken?**  
+Voor gebruik in productieomgevingen is een commerciële licentie vereist. Voor testen zijn proeflicenties beschikbaar.
 
-5. **Hoe kan ik grote PDF-bestanden efficiënt verwerken met Aspose.PDF?**
-   - Optimaliseer prestaties door efficiënte gegevensverwerking, cachingstrategieën en zorgvuldig beheer van bronnen.
+**Wat moet ik doen als de bijlage-eigenschappen null retourneren?**  
+Controleer of het PDF-bestand daadwerkelijk bijlagen bevat en controleer uw indexeringslogica.
+
+**Hoe kan ik grote PDF-bestanden efficiënt verwerken met Aspose.PDF?**  
+Optimaliseer prestaties door efficiënte gegevensverwerking, cachingstrategieën en zorgvuldig beheer van bronnen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -159,20 +159,20 @@ Con Aspose.PDF para .NET, rellenar y encuadernar formularios PDF es facilísimo.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET en mi proyecto de Visual Studio?**
-   - Utilice el Administrador de paquetes NuGet o herramientas de línea de comandos como `dotnet add package`.
+**¿Cómo instalo Aspose.PDF para .NET en mi proyecto de Visual Studio?**  
+Utilice el Administrador de paquetes NuGet o herramientas de línea de comandos como `dotnet add package`.
 
-2. **¿Cuál es el proceso para vincular un formulario PDF utilizando Aspose.PDF?**
-   - Cree una instancia de Formulario y utilice el método BindPdf.
+**¿Cuál es el proceso para vincular un formulario PDF utilizando Aspose.PDF?**  
+Cree una instancia de Formulario y utilice el método BindPdf.
 
-3. **¿Puedo llenar varios campos a la vez con Aspose.PDF?**
-   - Sí, puedes llamar a FillField repetidamente para cada campo que desees actualizar.
+**¿Puedo llenar varios campos a la vez con Aspose.PDF?**  
+Sí, puedes llamar a FillField repetidamente para cada campo que desees actualizar.
 
-4. **¿Existen limitaciones en el tamaño de archivo al utilizar Aspose.PDF?**
-   - En general, maneja la mayoría de los tamaños de PDF de manera efectiva; sin embargo, el rendimiento puede variar según los recursos del sistema.
+**¿Existen limitaciones en el tamaño de archivo al utilizar Aspose.PDF?**  
+En general, maneja la mayoría de los tamaños de PDF de manera efectiva; sin embargo, el rendimiento puede variar según los recursos del sistema.
 
-5. **¿Qué debo hacer si un nombre de campo no coincide durante la vinculación?**
-   - Verifique nuevamente el nombre exacto y la distinción entre mayúsculas y minúsculas del campo en su PDF.
+**¿Qué debo hacer si un nombre de campo no coincide durante la vinculación?**  
+Verifique nuevamente el nombre exacto y la distinción entre mayúsculas y minúsculas del campo en su PDF.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

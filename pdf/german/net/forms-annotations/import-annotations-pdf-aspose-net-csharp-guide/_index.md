@@ -131,16 +131,21 @@ Sie verfügen nun über die Werkzeuge und Kenntnisse, um mit Aspose.PDF für .NE
 Bereit loszulegen? Implementieren Sie diese Techniken in Ihren Projekten und erleben Sie den Unterschied!
 
 ## FAQ-Bereich
-1. **Welche Arten von Anmerkungen kann ich mit Aspose.PDF für .NET importieren?**
-   - Sie können je nach Unterstützung innerhalb der Bibliothek verschiedene Anmerkungstypen wie FreeText, Line, Highlight usw. importieren.
-2. **Kann ich Aspose.PDF für .NET in einer kommerziellen Anwendung verwenden?**
-   - Ja, aber Sie müssen eine Lizenz erwerben oder für die kommerzielle Nutzung eine temporäre Lizenz erwerben.
-3. **Wie gehe ich beim Importieren von Anmerkungen mit großen PDFs um?**
-   - Optimieren Sie Ihren Code durch sorgfältige Verwaltung der Ressourcen und ziehen Sie bei Bedarf eine Verarbeitung in Blöcken in Betracht.
-4. **Gibt es Support, wenn ich Probleme mit Aspose.PDF habe?**
-   - Ja, Aspose bietet ein umfassendes Forum, in dem Sie Fragen stellen und Hilfe von der Community erhalten können.
-5. **Kann ich Aspose.PDF in andere .NET-Bibliotheken integrieren?**
-   - Absolut! Aspose.PDF funktioniert gut mit anderen .NET-Komponenten und ermöglicht eine nahtlose Integration in größere Projekte.
+
+**Welche Arten von Anmerkungen kann ich mit Aspose.PDF für .NET importieren?**  
+Sie können je nach Unterstützung innerhalb der Bibliothek verschiedene Anmerkungstypen wie FreeText, Line, Highlight usw. importieren.
+
+**Kann ich Aspose.PDF für .NET in einer kommerziellen Anwendung verwenden?**  
+Ja, aber Sie müssen eine Lizenz erwerben oder für die kommerzielle Nutzung eine temporäre Lizenz erwerben.
+
+**Wie gehe ich beim Importieren von Anmerkungen mit großen PDFs um?**  
+Optimieren Sie Ihren Code durch sorgfältige Verwaltung der Ressourcen und ziehen Sie bei Bedarf eine Verarbeitung in Blöcken in Betracht.
+
+**Gibt es Support, wenn ich Probleme mit Aspose.PDF habe?**  
+Ja, Aspose bietet ein umfassendes Forum, in dem Sie Fragen stellen und Hilfe von der Community erhalten können.
+
+**Kann ich Aspose.PDF in andere .NET-Bibliotheken integrieren?**  
+Absolut! Aspose.PDF funktioniert gut mit anderen .NET-Komponenten und ermöglicht eine nahtlose Integration in größere Projekte.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -126,20 +126,20 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.PDF cho .NE
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   - Giải mã bằng cách sử dụng `Document.Decrypt("password")` trước khi xử lý các trường.
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Giải mã bằng cách sử dụng `Document.Decrypt("password")` trước khi xử lý các trường.
 
-2. **Tôi có thể trích xuất hình ảnh từ biểu mẫu PDF không?**
-   - Có, sử dụng `XImageCollection` trong mô hình đối tượng tài liệu để truy cập hình ảnh.
+**Tôi có thể trích xuất hình ảnh từ biểu mẫu PDF không?**  
+Có, sử dụng `XImageCollection` trong mô hình đối tượng tài liệu để truy cập hình ảnh.
 
-3. **Nếu tên trường không đúng thì sao?**
-   - Đảm bảo bạn sử dụng đúng chữ hoa và chữ thường như đã định nghĩa trong tệp PDF.
+**Nếu tên trường không đúng thì sao?**  
+Đảm bảo bạn sử dụng đúng chữ hoa và chữ thường như đã định nghĩa trong tệp PDF.
 
-4. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Xử lý từng trang riêng lẻ hoặc chỉ trích xuất các phần cần thiết khi có thể.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Xử lý từng trang riêng lẻ hoặc chỉ trích xuất các phần cần thiết khi có thể.
 
-5. **Tôi có thể sử dụng Aspose.PDF cho các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện cho Java, C++ và nhiều ngôn ngữ khác!
+**Tôi có thể sử dụng Aspose.PDF cho các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện cho Java, C++ và nhiều ngôn ngữ khác!
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

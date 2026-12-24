@@ -92,16 +92,22 @@ document.save(outputFilePath);
 ## 結論
 使用 Aspose.PDF for Java 修剪 PDF 文件中頁面周圍的空白可增強文件的顯示效果。本指南應該可以幫助您無縫設定和實現此功能。為了進一步探索，請考慮試驗 Aspose.PDF 庫的其他功能或將其整合到涉及文件處理的更大的工作流程中。
 ## 常見問題部分
-1. **什麼是 Aspose.PDF for Java？**
-   - 用於在 Java 應用程式中管理 PDF 檔案的綜合庫，提供建立、操作和轉換等功能。
-2. **如何使用 Aspose.PDF 處理大型 PDF？**
-   - 使用節省記憶體的技術，並在必要時考慮分塊處理文件。
-3. **我可以一次修剪所有頁面上的空白嗎？**
-   - 是的，迭代 `document.getPages()` 集合以在多個頁面上應用修剪邏輯。
-4. **Aspose.PDF 免費試用版有什麼限制嗎？**
-   - 免費試用通常有時間限制，且文件上可能會有浮水印。
-5. **如何購買長期使用的授權？**
-   - 訪問 [Aspose 購買](https://purchase.aspose.com/buy) 頁面來探索適合您需求的授權選項。
+
+**什麼是 Aspose.PDF for Java？**  
+用於在 Java 應用程式中管理 PDF 檔案的綜合庫，提供建立、操作和轉換等功能。
+
+**如何使用 Aspose.PDF 處理大型 PDF？**  
+使用節省記憶體的技術，並在必要時考慮分塊處理文件。
+
+**我可以一次修剪所有頁面上的空白嗎？**  
+是的，迭代 `document.getPages()` 集合以在多個頁面上應用修剪邏輯。
+
+**Aspose.PDF 免費試用版有什麼限制嗎？**  
+免費試用通常有時間限制，且文件上可能會有浮水印。
+
+**如何購買長期使用的授權？**  
+訪問 [Aspose 購買](https://purchase.aspose.com/buy) 頁面來探索適合您需求的授權選項。
+
 ## 資源
 - **文件**：綜合指南可訪問 [Aspose.PDF文檔](https://reference.aspose.com/pdf/java/)
 - **下載**：透過以下方式存取最新版本 [Aspose 下載](https://releases.aspose.com/pdf/java/)

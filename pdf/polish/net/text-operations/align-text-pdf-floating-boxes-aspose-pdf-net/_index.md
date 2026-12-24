@@ -168,20 +168,20 @@ Aby lepiej poznać ofertę Aspose.PDF, rozważ zapoznanie się z jej treścią [
 
 ## Sekcja FAQ
 
-1. **Czy mogę zmienić kolor obramowania pływającego pola?**
-   - Tak, zmodyfikuj `Color` nieruchomość w `BorderInfo`.
+**Czy mogę zmienić kolor obramowania pływającego pola?**  
+Tak, zmodyfikuj `Color` nieruchomość w `BorderInfo`.
 
-2. **Jak wyrównać tekst do lewej i prawej strony w jednym ruchomym polu?**
-   - Wymaga to bardziej zaawansowanego zarządzania układem tekstu, wykraczającego poza podstawowe właściwości wyrównania.
+**Jak wyrównać tekst do lewej i prawej strony w jednym ruchomym polu?**  
+Wymaga to bardziej zaawansowanego zarządzania układem tekstu, wykraczającego poza podstawowe właściwości wyrównania.
 
-3. **Co zrobić, jeśli mój plik PDF ma wiele stron?**
-   - Podobną logikę można zastosować do dowolnej strony, odwołując się do jej indeksu w `doc.Pages`.
+**Co zrobić, jeśli mój plik PDF ma wiele stron?**  
+Podobną logikę można zastosować do dowolnej strony, odwołując się do jej indeksu w `doc.Pages`.
 
-4. **Czy można dodawać obrazy do pływającego pola?**
-   - Oczywiście! Użyj `Image` klasa w ramach `Paragraphs` kolekcja a `FloatingBox`.
+**Czy można dodawać obrazy do pływającego pola?**  
+Oczywiście! Użyj `Image` klasa w ramach `Paragraphs` kolekcja a `FloatingBox`.
 
-5. **Jak postępować w przypadku licencjonowania do użytku produkcyjnego?**
-   - Kup lub poproś o tymczasową licencję [Postawić](https://purchase.aspose.com/temporary-license/).
+**Jak postępować w przypadku licencjonowania do użytku produkcyjnego?**  
+Kup lub poproś o tymczasową licencję [Postawić](https://purchase.aspose.com/temporary-license/).
 
 ## Zasoby
 

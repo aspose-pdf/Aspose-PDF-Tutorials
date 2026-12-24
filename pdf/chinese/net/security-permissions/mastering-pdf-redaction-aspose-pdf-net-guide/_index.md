@@ -160,16 +160,21 @@ editor.Save(outputDir);
 下一步可能包括在更大的系统中自动化编辑过程或将 PDF 处理功能集成到 Web 应用程序中。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF .NET？**
-   - 一个用于在 .NET 应用程序中操作 PDF 文档的强大库，提供包括编辑在内的广泛功能。
-2. **如何获得 Aspose.PDF 的临时许可证？**
-   - 访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 申请免费临时许可证以用于评估目的。
-3. **我可以将 Aspose.PDF 与其他编程语言一起使用吗？**
-   - 是的，Aspose 提供各种语言的 PDF 库，包括 Java、C++ 等。
-4. **编辑 PDF 时有哪些常见问题？**
-   - 常见问题包括注释位置不正确或颜色不匹配——始终验证坐标和视觉设置。
-5. **处理大型 PDF 文件时如何优化性能？**
-   - 实施高效的内存管理实践，并考虑将文档分成更小的部分以进行并行处理。
+
+**什么是 Aspose.PDF .NET？**  
+一个用于在 .NET 应用程序中操作 PDF 文档的强大库，提供包括编辑在内的广泛功能。
+
+**如何获得 Aspose.PDF 的临时许可证？**  
+访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 申请免费临时许可证以用于评估目的。
+
+**我可以将 Aspose.PDF 与其他编程语言一起使用吗？**  
+是的，Aspose 提供各种语言的 PDF 库，包括 Java、C++ 等。
+
+**编辑 PDF 时有哪些常见问题？**  
+常见问题包括注释位置不正确或颜色不匹配——始终验证坐标和视觉设置。
+
+**处理大型 PDF 文件时如何优化性能？**  
+实施高效的内存管理实践，并考虑将文档分成更小的部分以进行并行处理。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

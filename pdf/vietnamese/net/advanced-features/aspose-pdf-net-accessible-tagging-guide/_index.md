@@ -150,16 +150,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 **Các bước tiếp theo**:Thử nghiệm các tính năng bổ sung do Aspose.PDF cung cấp, chẳng hạn như tạo biểu mẫu hoặc chữ ký số, để mở rộng thêm khả năng xử lý tài liệu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt ngôn ngữ cho tệp PDF của tôi bằng Aspose.PDF?**
-   - Sử dụng `SetLanguage("en-US")` trên `ITaggedContent` sự vật.
-2. **Tôi có thể thêm nhiều phần vào một tài liệu PDF không?**
-   - Có, tạo và thêm nhiều `SectElement` đối tượng đến phần tử gốc.
-3. **Thẻ tùy chỉnh được sử dụng để làm gì trong Aspose.PDF?**
-   - Chúng xác định vai trò ngữ nghĩa trong nội dung của bạn, hỗ trợ các công cụ trợ năng.
-4. **Có thể lưu tệp PDF có siêu dữ liệu cụ thể bằng Aspose.PDF không?**
-   - Có, bạn có thể thiết lập nhiều thuộc tính siêu dữ liệu khác nhau trước khi lưu tài liệu.
-5. **Tôi có thể sử dụng Aspose.PDF trong dự án thương mại không?**
-   - Hoàn toàn có thể, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng cho mục đích thương mại.
+
+**Làm thế nào để cài đặt ngôn ngữ cho tệp PDF của tôi bằng Aspose.PDF?**  
+Sử dụng `SetLanguage("en-US")` trên `ITaggedContent` sự vật.
+
+**Tôi có thể thêm nhiều phần vào một tài liệu PDF không?**  
+Có, tạo và thêm nhiều `SectElement` đối tượng đến phần tử gốc.
+
+**Thẻ tùy chỉnh được sử dụng để làm gì trong Aspose.PDF?**  
+Chúng xác định vai trò ngữ nghĩa trong nội dung của bạn, hỗ trợ các công cụ trợ năng.
+
+**Có thể lưu tệp PDF có siêu dữ liệu cụ thể bằng Aspose.PDF không?**  
+Có, bạn có thể thiết lập nhiều thuộc tính siêu dữ liệu khác nhau trước khi lưu tài liệu.
+
+**Tôi có thể sử dụng Aspose.PDF trong dự án thương mại không?**  
+Hoàn toàn có thể, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng cho mục đích thương mại.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

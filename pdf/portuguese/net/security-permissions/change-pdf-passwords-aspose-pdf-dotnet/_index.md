@@ -128,16 +128,20 @@ Pronto para experimentar? Implemente estes passos nos seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **E se eu esquecer a senha do proprietário?**
-   - Recuperar uma senha de proprietário esquecida normalmente requer acesso ao documento original ou o uso de ferramentas de recuperação de terceiros.
-2. **O Aspose.PDF pode manipular PDFs criptografados?**
-   - Sim, ele pode abrir e modificar PDFs criptografados, desde que você tenha as senhas necessárias.
-3. **Este método é adequado para processamento em massa de documentos?**
-   - Com certeza! Considere integrar este código a um processo em lote para vários arquivos.
-4. **Como o Aspose.PDF se compara a outras bibliotecas de PDF no .NET?**
-   - O Aspose.PDF oferece recursos abrangentes e suporte robusto, o que o torna a escolha preferida para aplicativos de nível empresarial.
-5. **Posso usar o Aspose.PDF em plataformas que não sejam .NET?**
-   - Embora este tutorial se concentre no .NET, a Aspose também fornece SDKs para Java, C++ e outras linguagens.
+**E se eu esquecer a senha do proprietário?**  
+Recuperar uma senha de proprietário esquecida normalmente requer acesso ao documento original ou o uso de ferramentas de recuperação de terceiros.
+
+**O Aspose.PDF pode manipular PDFs criptografados?**  
+Sim, ele pode abrir e modificar PDFs criptografados, desde que você tenha as senhas necessárias.
+
+**Este método é adequado para processamento em massa de documentos?**  
+Com certeza! Considere integrar este código a um processo em lote para vários arquivos.
+
+**Como o Aspose.PDF se compara a outras bibliotecas de PDF no .NET?**  
+O Aspose.PDF oferece recursos abrangentes e suporte robusto, o que o torna a escolha preferida para aplicativos de nível empresarial.
+
+**Posso usar o Aspose.PDF em plataformas que não sejam .NET?**  
+Embora este tutorial se concentre no .NET, a Aspose também fornece SDKs para Java, C++ e outras linguagens.
 
 ## Recursos
 

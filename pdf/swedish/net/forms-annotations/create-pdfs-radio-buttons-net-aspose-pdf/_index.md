@@ -195,20 +195,20 @@ Redo att omsätta denna kunskap i praktiken? Försök att skapa dina egna intera
 
 ## FAQ-sektion
 
-1. **Hur lägger jag till fler än tre alternativ i ett radioknappsfält?**
-   - Du kan lägga till så många alternativ som behövs genom att skapa ytterligare `RadioButtonOptionField` instanser och lägga till dem i den överordnade `RadioButtonField`.
+**Hur lägger jag till fler än tre alternativ i ett radioknappsfält?**  
+Du kan lägga till så många alternativ som behövs genom att skapa ytterligare `RadioButtonOptionField` instanser och lägga till dem i den överordnade `RadioButtonField`.
 
-2. **Kan jag ändra utseendet på radioknappar?**
-   - Ja, du kan anpassa kantfärger och bredder med hjälp av egenskaper som `Characteristics.Border`.
+**Kan jag ändra utseendet på radioknappar?**  
+Ja, du kan anpassa kantfärger och bredder med hjälp av egenskaper som `Characteristics.Border`.
 
-3. **Är Aspose.PDF gratis att använda?**
-   - En testversion finns tillgänglig för utvärderingsändamål, men en licens måste köpas för full funktionalitet.
+**Är Aspose.PDF gratis att använda?**  
+En testversion finns tillgänglig för utvärderingsändamål, men en licens måste köpas för full funktionalitet.
 
-4. **Kan jag integrera Aspose.PDF med andra .NET-bibliotek?**
-   - Absolut! Aspose.PDF fungerar sömlöst tillsammans med många populära .NET-bibliotek.
+**Kan jag integrera Aspose.PDF med andra .NET-bibliotek?**  
+Absolut! Aspose.PDF fungerar sömlöst tillsammans med många populära .NET-bibliotek.
 
-5. **Vad händer om mina PDF-formulärfält inte visas korrekt?**
-   - Kontrollera koordinaterna och måtten för dina radioknappsfält för att säkerställa att de passar inom sidans gränser.
+**Vad händer om mina PDF-formulärfält inte visas korrekt?**  
+Kontrollera koordinaterna och måtten för dina radioknappsfält för att säkerställa att de passar inom sidans gränser.
 
 ## Resurser
 

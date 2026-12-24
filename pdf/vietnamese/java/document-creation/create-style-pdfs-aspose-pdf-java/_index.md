@@ -138,16 +138,21 @@ Tạo và định dạng PDF bằng Aspose.PDF for Java là một cách mạnh m
 Hãy thoải mái áp dụng những kỹ thuật này vào dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa giấy phép tạm thời và giấy phép mua là gì?**
-   - Giấy phép tạm thời cung cấp đầy đủ chức năng mà không có hạn chế nào trong việc đánh giá, trong khi giấy phép đã mua cho phép sử dụng sản xuất.
-2. **Tôi có thể thêm hình ảnh vào PDF của mình bằng Aspose.PDF cho Java không?**
-   - Có, Aspose.PDF hỗ trợ thêm hình ảnh thông qua `Image` lớp học.
-3. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách chỉ tải các phần cần thiết và tận dụng các phương pháp xử lý dữ liệu hiệu quả.
-4. **Có thể ghép nhiều tệp PDF thành một bằng Aspose.PDF không?**
-   - Hoàn toàn có thể sử dụng `PdfFileEditor` lớp để hợp nhất tài liệu.
-5. **Tôi có thể tùy chỉnh kiểu văn bản trong tài liệu PDF của mình không?**
-   - Có, áp dụng nhiều tùy chọn kiểu văn bản khác nhau thông qua `TextFragment` Và `TextState` lớp học.
+
+**Sự khác biệt giữa giấy phép tạm thời và giấy phép mua là gì?**  
+Giấy phép tạm thời cung cấp đầy đủ chức năng mà không có hạn chế nào trong việc đánh giá, trong khi giấy phép đã mua cho phép sử dụng sản xuất.
+
+**Tôi có thể thêm hình ảnh vào PDF của mình bằng Aspose.PDF cho Java không?**  
+Có, Aspose.PDF hỗ trợ thêm hình ảnh thông qua `Image` lớp học.
+
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.PDF?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách chỉ tải các phần cần thiết và tận dụng các phương pháp xử lý dữ liệu hiệu quả.
+
+**Có thể ghép nhiều tệp PDF thành một bằng Aspose.PDF không?**  
+Hoàn toàn có thể sử dụng `PdfFileEditor` lớp để hợp nhất tài liệu.
+
+**Tôi có thể tùy chỉnh kiểu văn bản trong tài liệu PDF của mình không?**  
+Có, áp dụng nhiều tùy chọn kiểu văn bản khác nhau thông qua `TextFragment` Và `TextState` lớp học.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

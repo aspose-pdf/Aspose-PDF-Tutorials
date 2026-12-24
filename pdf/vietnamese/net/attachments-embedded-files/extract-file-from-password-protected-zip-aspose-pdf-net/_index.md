@@ -159,20 +159,20 @@ Khám phá thêm các chức năng của Aspose.PDF bằng cách tìm hiểu sâ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ionic.Zip là gì?**
-   - Đây là thư viện .NET được sử dụng để xử lý các hoạt động lưu trữ ZIP, bao gồm bảo vệ bằng mật khẩu.
+**Ionic.Zip là gì?**  
+Đây là thư viện .NET được sử dụng để xử lý các hoạt động lưu trữ ZIP, bao gồm bảo vệ bằng mật khẩu.
 
-2. **Tôi có thể giải nén nhiều tập tin cùng lúc không?**
-   - Vâng, lặp lại qua `zf.Entries` và áp dụng logic trích xuất tương tự cho mỗi tệp.
+**Tôi có thể giải nén nhiều tập tin cùng lúc không?**  
+Vâng, lặp lại qua `zf.Entries` và áp dụng logic trích xuất tương tự cho mỗi tệp.
 
-3. **Tôi phải xử lý mật khẩu không đúng trong ứng dụng của mình như thế nào?**
-   - Thực hiện bắt lỗi xung quanh `ExtractWithPassword` phương pháp quản lý ngoại lệ một cách khéo léo.
+**Tôi phải xử lý mật khẩu không đúng trong ứng dụng của mình như thế nào?**  
+Thực hiện bắt lỗi xung quanh `ExtractWithPassword` phương pháp quản lý ngoại lệ một cách khéo léo.
 
-4. **Có cách nào để cải thiện hiệu suất với các tệp ZIP lớn không?**
-   - Hãy cân nhắc xử lý kho lưu trữ thành nhiều phần nhỏ hơn hoặc sử dụng phương pháp không đồng bộ để có hiệu suất tốt hơn.
+**Có cách nào để cải thiện hiệu suất với các tệp ZIP lớn không?**  
+Hãy cân nhắc xử lý kho lưu trữ thành nhiều phần nhỏ hơn hoặc sử dụng phương pháp không đồng bộ để có hiệu suất tốt hơn.
 
-5. **Thực hành tốt nhất để quản lý bộ nhớ trong các ứng dụng .NET là gì?**
-   - Sử dụng `using` tuyên bố, loại bỏ kịp thời các tài nguyên không được quản lý và tận dụng các cấu trúc dữ liệu hiệu quả.
+**Thực hành tốt nhất để quản lý bộ nhớ trong các ứng dụng .NET là gì?**  
+Sử dụng `using` tuyên bố, loại bỏ kịp thời các tài nguyên không được quản lý và tận dụng các cấu trúc dữ liệu hiệu quả.
 
 ## Tài nguyên
 

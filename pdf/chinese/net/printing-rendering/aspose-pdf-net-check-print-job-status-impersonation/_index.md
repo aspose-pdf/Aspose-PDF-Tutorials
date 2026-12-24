@@ -151,16 +151,21 @@ using (new Impersonator("OwnerUserName", "SomeDomain", "OwnerUserNamePassword"))
 通过探索 Aspose.PDF 库中的其他功能（例如 PDF 转换和编辑功能）来进一步采取这些步骤，以充分利用其潜力。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF .NET？**
-   - 它是一个用于在 .NET 应用程序中管理和操作 PDF 文件的综合库。
-2. **如何处理打印作业异常？**
-   - 使用 `PrintStatus` 的财产 `PdfViewer` 检查和管理打印过程中的任何错误。
-3. **我可以将 Aspose.PDF 与不同的编程语言一起使用吗？**
-   - 是的，它支持多种平台，包括 Java、C++ 和 Python。
-4. **在打印中使用模拟有什么好处？**
-   - 模拟允许任务在特定用户权限下运行，从而增强安全性。
-5. **使用 Aspose.PDF 时如何优化性能？**
-   - 通过处置使用后的对象来有效地管理内存使用情况，并考虑对大文件进行异步操作。
+
+**什么是 Aspose.PDF .NET？**  
+它是一个用于在 .NET 应用程序中管理和操作 PDF 文件的综合库。
+
+**如何处理打印作业异常？**  
+使用 `PrintStatus` 的财产 `PdfViewer` 检查和管理打印过程中的任何错误。
+
+**我可以将 Aspose.PDF 与不同的编程语言一起使用吗？**  
+是的，它支持多种平台，包括 Java、C++ 和 Python。
+
+**在打印中使用模拟有什么好处？**  
+模拟允许任务在特定用户权限下运行，从而增强安全性。
+
+**使用 Aspose.PDF 时如何优化性能？**  
+通过处置使用后的对象来有效地管理内存使用情况，并考虑对大文件进行异步操作。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

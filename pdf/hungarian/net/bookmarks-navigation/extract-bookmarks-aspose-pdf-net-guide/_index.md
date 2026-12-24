@@ -147,16 +147,21 @@ Most már megtanultad, hogyan kinyerhetsz könyvjelzőket PDF fájlokból az Asp
 Készen állsz a mélyebb elmélyülésre? Alkalmazd ezt a megoldást még ma a projektjeidben!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy könyvtár, amely átfogó funkciókat biztosít a PDF-szerkesztéshez .NET alkalmazásokon belül.
-2. **Hogyan kezeljem a kivételeket könyvjelzők kibontásakor?**
-   - Csomagold be a kódodat try-catch blokkokba a futásidejű hibák hatékony kezelése érdekében.
-3. **Ki tudom nyerni a könyvjelzőket titkosított PDF-ekből?**
-   - Igen, de először vissza kell dekódolnod a dokumentumot az Aspose.PDF dekódolási metódusaival.
-4. **Milyen gyakori problémák merülhetnek fel könyvjelzők kinyerésekor?**
-   - A helytelen elérési utak vagy engedélyek miatt előfordulhatnak „A fájl nem található” vagy „Hozzáférés megtagadva” hibák.
-5. **Hogyan adhatok hozzá új könyvjelzőt egy PDF-hez?**
-   - Használat `PdfBookmarkEditor.CreateBookmarks()` könyvjelzők programozott hozzáadásának módja.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy könyvtár, amely átfogó funkciókat biztosít a PDF-szerkesztéshez .NET alkalmazásokon belül.
+
+**Hogyan kezeljem a kivételeket könyvjelzők kibontásakor?**  
+Csomagold be a kódodat try-catch blokkokba a futásidejű hibák hatékony kezelése érdekében.
+
+**Ki tudom nyerni a könyvjelzőket titkosított PDF-ekből?**  
+Igen, de először vissza kell dekódolnod a dokumentumot az Aspose.PDF dekódolási metódusaival.
+
+**Milyen gyakori problémák merülhetnek fel könyvjelzők kinyerésekor?**  
+A helytelen elérési utak vagy engedélyek miatt előfordulhatnak „A fájl nem található” vagy „Hozzáférés megtagadva” hibák.
+
+**Hogyan adhatok hozzá új könyvjelzőt egy PDF-hez?**  
+Használat `PdfBookmarkEditor.CreateBookmarks()` könyvjelzők programozott hozzáadásának módja.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

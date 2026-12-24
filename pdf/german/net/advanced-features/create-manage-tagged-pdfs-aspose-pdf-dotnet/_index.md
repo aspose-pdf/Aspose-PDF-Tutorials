@@ -158,20 +158,20 @@ Entdecken Sie erweiterte Funktionen von Aspose.PDF, wie das Hinzufügen von Bild
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass meine PDFs vollständig zugänglich sind?**
-   - Verwenden Sie Tagging umfassend und definieren Sie Sprache und Titel für eine bessere Zugänglichkeit.
+**Wie stelle ich sicher, dass meine PDFs vollständig zugänglich sind?**  
+Verwenden Sie Tagging umfassend und definieren Sie Sprache und Titel für eine bessere Zugänglichkeit.
 
-2. **Kann ich Aspose.PDF in einer kommerziellen Anwendung verwenden?**
-   - Ja, nachdem Sie eine Lizenz erworben oder eine temporäre Lizenz zur Evaluierung erhalten haben.
+**Kann ich Aspose.PDF in einer kommerziellen Anwendung verwenden?**  
+Ja, nachdem Sie eine Lizenz erworben oder eine temporäre Lizenz zur Evaluierung erhalten haben.
 
-3. **Was ist, wenn mein Dokument nicht richtig geöffnet wird?**
-   - Überprüfen Sie den Dateipfad und stellen Sie sicher, dass Ihre Umgebung richtig eingerichtet ist.
+**Was ist, wenn mein Dokument nicht richtig geöffnet wird?**  
+Überprüfen Sie den Dateipfad und stellen Sie sicher, dass Ihre Umgebung richtig eingerichtet ist.
 
-4. **Wie kann ich meinen PDFs Bilder hinzufügen?**
-   - Verwenden `Page` Objekte aus Aspose.PDF, um Bilder einzufügen.
+**Wie kann ich meinen PDFs Bilder hinzufügen?**  
+Verwenden `Page` Objekte aus Aspose.PDF, um Bilder einzufügen.
 
-5. **Gibt es eine Community oder Support für Aspose.PDF?**
-   - Ja, besuchen [Aspose Forum](https://forum.aspose.com/c/pdf/10) für Hilfe und Diskussionen.
+**Gibt es eine Community oder Support für Aspose.PDF?**  
+Ja, besuchen [Aspose Forum](https://forum.aspose.com/c/pdf/10) für Hilfe und Diskussionen.
 
 ## Ressourcen
 

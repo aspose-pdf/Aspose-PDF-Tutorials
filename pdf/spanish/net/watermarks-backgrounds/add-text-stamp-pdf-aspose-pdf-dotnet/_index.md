@@ -142,16 +142,20 @@ En este tutorial, aprendiste a añadir un sello de texto a archivos PDF con Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.PDF?**
-   - Se requiere .NET Framework 4.0+ o .NET Core/.NET 5+.
-2. **¿Puedo agregar imágenes en lugar de texto como sello?**
-   - Sí, puedes utilizarlo `stamp.BindImage` para establecer un sello de imagen.
-3. **¿Cómo elimino un sello de un PDF?**
-   - Aspose.PDF no admite directamente la eliminación de sellos; considere reprocesar el documento sin agregar el sello no deseado.
-4. **¿Existe alguna limitación en el tamaño de archivo al utilizar Aspose.PDF para .NET?**
-   - Si bien en general es robusto, el rendimiento puede variar con archivos muy grandes.
-5. **¿Dónde puedo encontrar documentación más detallada?**
-   - Visita [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/net/).
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.PDF?**  
+Se requiere .NET Framework 4.0+ o .NET Core/.NET 5+.
+
+**¿Puedo agregar imágenes en lugar de texto como sello?**  
+Sí, puedes utilizarlo `stamp.BindImage` para establecer un sello de imagen.
+
+**¿Cómo elimino un sello de un PDF?**  
+Aspose.PDF no admite directamente la eliminación de sellos; considere reprocesar el documento sin agregar el sello no deseado.
+
+**¿Existe alguna limitación en el tamaño de archivo al utilizar Aspose.PDF para .NET?**  
+Si bien en general es robusto, el rendimiento puede variar con archivos muy grandes.
+
+**¿Dónde puedo encontrar documentación más detallada?**  
+Visita [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/net/).
 
 ## Recursos
 - **Documentación**: [PDF de Aspose para documentos .NET](https://reference.aspose.com/pdf/net/)

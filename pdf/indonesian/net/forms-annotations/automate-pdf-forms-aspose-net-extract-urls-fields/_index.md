@@ -126,20 +126,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.PDF untuk .NE
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani PDF yang terenkripsi?**
-   - Dekripsi menggunakan `Document.Decrypt("password")` sebelum memproses bidang.
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Dekripsi menggunakan `Document.Decrypt("password")` sebelum memproses bidang.
 
-2. **Bisakah saya mengekstrak gambar dari formulir PDF?**
-   - Ya, gunakan `XImageCollection` dalam model objek dokumen untuk mengakses gambar.
+**Bisakah saya mengekstrak gambar dari formulir PDF?**  
+Ya, gunakan `XImageCollection` dalam model objek dokumen untuk mengakses gambar.
 
-3. **Bagaimana jika nama bidang salah?**
-   - Pastikan Anda menggunakan huruf besar dan ejaan yang benar seperti yang dijelaskan dalam PDF Anda.
+**Bagaimana jika nama bidang salah?**  
+Pastikan Anda menggunakan huruf besar dan ejaan yang benar seperti yang dijelaskan dalam PDF Anda.
 
-4. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Proses halaman satu per satu atau ekstrak hanya bagian yang diperlukan jika memungkinkan.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Proses halaman satu per satu atau ekstrak hanya bagian yang diperlukan jika memungkinkan.
 
-5. **Dapatkah saya menggunakan Aspose.PDF untuk bahasa pemrograman lain?**
-   - Ya, Aspose menawarkan pustaka untuk Java, C++, dan banyak lagi!
+**Dapatkah saya menggunakan Aspose.PDF untuk bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka untuk Java, C++, dan banyak lagi!
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

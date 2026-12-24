@@ -165,20 +165,20 @@ Gelişmiş PDF yönetim yetenekleri için bu çözümleri projelerinize uygulama
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Yukarıda verilen kurulum yöntemlerini .NET CLI, Paket Yöneticisi veya NuGet UI aracılığıyla kullanın.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Yukarıda verilen kurulum yöntemlerini .NET CLI, Paket Yöneticisi veya NuGet UI aracılığıyla kullanın.
 
-2. **Birden fazla sayfayı aynı anda düzenleyebilir miyim?**
-   - Evet, sayfa numaralarının bir dizisini belirtin `pEditor.ProcessPages`.
+**Birden fazla sayfayı aynı anda düzenleyebilir miyim?**  
+Evet, sayfa numaralarının bir dizisini belirtin `pEditor.ProcessPages`.
 
-3. **PDF düzenlerken varsayılan yakınlaştırma düzeyi nedir?**
-   - Varsayılan yakınlaştırma faktörü %100'dür, ancak bunu kullanarak ayarlayabilirsiniz. `pEditor.Zoom`.
+**PDF düzenlerken varsayılan yakınlaştırma düzeyi nedir?**  
+Varsayılan yakınlaştırma faktörü %100'dür, ancak bunu kullanarak ayarlayabilirsiniz. `pEditor.Zoom`.
 
-4. **Sayfaları farklı açılara nasıl döndürebilirim?**
-   - Kullanmak `pEditor.Rotation` ve dereceleri ayarlayın (örneğin, 90, 180).
+**Sayfaları farklı açılara nasıl döndürebilirim?**  
+Kullanmak `pEditor.Rotation` ve dereceleri ayarlayın (örneğin, 90, 180).
 
-5. **Aspose.PDF'de hangi geçiş türleri mevcuttur?**
-   - Çeşitli geçiş efektleri uygulanabilir; ayrıntılar için dokümanlara bakın.
+**Aspose.PDF'de hangi geçiş türleri mevcuttur?**  
+Çeşitli geçiş efektleri uygulanabilir; ayrıntılar için dokümanlara bakın.
 
 ## Kaynaklar
 

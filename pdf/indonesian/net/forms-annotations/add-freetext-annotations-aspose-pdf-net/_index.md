@@ -176,11 +176,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menambahkan anotasi Fr
 Siap untuk mencobanya? Terapkan langkah-langkah ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF for .NET digunakan?** Ini adalah pustaka yang hebat untuk membuat, mengedit, dan memanipulasi berkas PDF secara terprogram.
-2. **Bisakah saya memberi anotasi pada semua halaman dokumen PDF sekaligus?** Ya, Anda dapat mengulanginya `pdfDocument.Pages` untuk menambahkan anotasi ke beberapa halaman.
-3. **Bagaimana cara menghapus anotasi dari PDF?** Akses anotasi spesifik melalui indeksnya dan gunakan `Annotations.Delete(index)` metode.
-4. **Apakah ada batasan pada gaya teks dengan FreeTextAnnotations?** Anda dapat menyesuaikan font, ukuran, dan warna tetapi harus mematuhi format yang didukung oleh Aspose.PDF.
-5. **Bagaimana jika saya menemukan kesalahan saat menyimpan dokumen?** Pastikan semua jalur sudah benar dan Anda mempunyai izin menulis untuk direktori keluaran Anda.
+
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat, mengedit, dan memanipulasi berkas PDF secara terprogram.
+
+**Bisakah saya memberi anotasi pada semua halaman dokumen PDF sekaligus?**  
+Ya, Anda dapat mengulanginya `pdfDocument.Pages` untuk menambahkan anotasi ke beberapa halaman.
+
+**Bagaimana cara menghapus anotasi dari PDF?**  
+Akses anotasi spesifik melalui indeksnya dan gunakan `Annotations.Delete(index)` metode.
+
+**Apakah ada batasan pada gaya teks dengan FreeTextAnnotations?**  
+Anda dapat menyesuaikan font, ukuran, dan warna tetapi harus mematuhi format yang didukung oleh Aspose.PDF.
+
+**Bagaimana jika saya menemukan kesalahan saat menyimpan dokumen?**  
+Pastikan semua jalur sudah benar dan Anda mempunyai izin menulis untuk direktori keluaran Anda.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

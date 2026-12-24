@@ -133,16 +133,21 @@ Sie wissen nun, wie Sie mit Aspose.PDF für .NET Anmerkungen zu Dateianhängen i
 Um die Erkundung fortzusetzen, sollten Sie diese Lösung in andere Systeme integrieren oder mit zusätzlichen Anmerkungstypen von Aspose.PDF experimentieren. Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für weitere Einblicke.
 
 ## FAQ-Bereich
-1. **Was ist der Zweck von Dateianhangskommentaren in PDFs?**
-   - Sie ermöglichen das Einbetten zusätzlicher Dateien direkt in ein Dokument und verbessern so Benutzerfreundlichkeit und Kontext.
-2. **Wie kann ich das für Dateianhänge verwendete Symbol anpassen?**
-   - Geben Sie beim Anrufen einen Symboltyp an `CreateFileAttachment`. Zu den Optionen gehört unter anderem „Büroklammer“.
-3. **Kann ich mehrere Dateien an eine einzelne PDF-Seite anhängen?**
-   - Ja, indem Sie den Vorgang der Anmerkungserstellung mit unterschiedlichen Parametern wiederholen.
-4. **Welche häufigen Probleme treten bei der Verwendung von Aspose.PDF für .NET auf?**
-   - Falsche Dateipfade und inkompatible Bibliotheksversionen können Fehler verursachen.
-5. **Wie verarbeite ich große PDFs effizient mit Aspose.PDF?**
-   - Berücksichtigen Sie Speicherverwaltungspraktiken und optimieren Sie Ihren Code, um große Dateien reibungslos verarbeiten zu können.
+
+**Was ist der Zweck von Dateianhangskommentaren in PDFs?**  
+Sie ermöglichen das Einbetten zusätzlicher Dateien direkt in ein Dokument und verbessern so Benutzerfreundlichkeit und Kontext.
+
+**Wie kann ich das für Dateianhänge verwendete Symbol anpassen?**  
+Geben Sie beim Anrufen einen Symboltyp an `CreateFileAttachment`. Zu den Optionen gehört unter anderem „Büroklammer“.
+
+**Kann ich mehrere Dateien an eine einzelne PDF-Seite anhängen?**  
+Ja, indem Sie den Vorgang der Anmerkungserstellung mit unterschiedlichen Parametern wiederholen.
+
+**Welche häufigen Probleme treten bei der Verwendung von Aspose.PDF für .NET auf?**  
+Falsche Dateipfade und inkompatible Bibliotheksversionen können Fehler verursachen.
+
+**Wie verarbeite ich große PDFs effizient mit Aspose.PDF?**  
+Berücksichtigen Sie Speicherverwaltungspraktiken und optimieren Sie Ihren Code, um große Dateien reibungslos verarbeiten zu können.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/)

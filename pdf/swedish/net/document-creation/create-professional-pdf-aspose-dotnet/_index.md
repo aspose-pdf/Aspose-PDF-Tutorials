@@ -179,20 +179,21 @@ I den här handledningen har vi utforskat hur man använder Aspose.PDF för .NET
 - Överväg att integrera Aspose.PDF i större arbetsflöden eller applikationer för automatiserad dokumentbehandling.
 
 ## FAQ-sektion
-1. **Hur konfigurerar jag en testlicens för Aspose.PDF?**
-   - Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att begära en tillfällig licens, som ger fullständig åtkomst till alla funktioner under din utvärderingsperiod.
 
-2. **Kan jag ändra sidstorleken dynamiskt i mitt program?**
-   - Ja, du kan ange olika dimensioner för varje sida med hjälp av `PageInfo.Width` och `PageInfo.Height`.
+**Hur konfigurerar jag en testlicens för Aspose.PDF?**  
+Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att begära en tillfällig licens, som ger fullständig åtkomst till alla funktioner under din utvärderingsperiod.
 
-3. **Vilka är några vanliga problem när man sätter marginaler?**
-   - Se till att marginalvärdena inte överstiger hälften av sidans bredd eller höjd för att undvika innehållsklippning.
+**Kan jag ändra sidstorleken dynamiskt i mitt program?**  
+Ja, du kan ange olika dimensioner för varje sida med hjälp av `PageInfo.Width` och `PageInfo.Height`.
 
-4. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Använd strömmar för läsning och skrivning och kassera objekt omedelbart efter användning för att frigöra minne.
+**Vilka är några vanliga problem när man sätter marginaler?**  
+Se till att marginalvärdena inte överstiger hälften av sidans bredd eller höjd för att undvika innehållsklippning.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.PDF?**
-   - De [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) tillhandahåller omfattande kodexempel och guider.
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd strömmar för läsning och skrivning och kassera objekt omedelbart efter användning för att frigöra minne.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.PDF?**  
+De [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) tillhandahåller omfattande kodexempel och guider.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF för .NET-dokumentation](https://reference.aspose.com/pdf/net/)

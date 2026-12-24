@@ -161,20 +161,20 @@ Vous maîtrisez désormais la création d'un document PDF avec un tableau ajust�
 
 ## Section FAQ
 
-1. **Que se passe-t-il si mes colonnes ne s'ajustent pas automatiquement comme prévu ?**
-   - Assurez-vous d'avoir défini `ColumnAdjustment` à `AutoFitToWindow`.
+**Que se passe-t-il si mes colonnes ne s'ajustent pas automatiquement comme prévu ?**  
+Assurez-vous d'avoir défini `ColumnAdjustment` à `AutoFitToWindow`.
 
-2. **Puis-je personnaliser le style de police dans les cellules ?**
-   - Oui, utilisez `TextFragment` ou `TextState` objets pour plus d'options de style.
+**Puis-je personnaliser le style de police dans les cellules ?**  
+Oui, utilisez `TextFragment` ou `TextState` objets pour plus d'options de style.
 
-3. **Existe-t-il une limite à la taille du tableau avec Aspose.PDF ?**
-   - La bibliothèque prend en charge les grandes tables, mais les performances peuvent varier en fonction des ressources système.
+**Existe-t-il une limite à la taille du tableau avec Aspose.PDF ?**  
+La bibliothèque prend en charge les grandes tables, mais les performances peuvent varier en fonction des ressources système.
 
-4. **Comment gérer les fonctionnalités de sécurité PDF comme le cryptage ?**
-   - Se référer à [Documentation d'Aspose](https://reference.aspose.com/pdf/net/) pour obtenir des conseils sur la mise en œuvre des fonctionnalités de sécurité.
+**Comment gérer les fonctionnalités de sécurité PDF comme le cryptage ?**  
+Se référer à [Documentation d'Aspose](https://reference.aspose.com/pdf/net/) pour obtenir des conseils sur la mise en œuvre des fonctionnalités de sécurité.
 
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour l'aide communautaire et officielle.
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour l'aide communautaire et officielle.
 
 ## Ressources
 

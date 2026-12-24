@@ -161,20 +161,20 @@ Aspose.PDF for .NET의 자동 맞춤 기능은 다양한 시나리오에서 유�
 
 ## FAQ 섹션
 
-1. **예상대로 열이 자동으로 맞춰지지 않으면 어떻게 되나요?**
-   - 설정했는지 확인하세요 `ColumnAdjustment` 에게 `AutoFitToWindow`.
+**예상대로 열이 자동으로 맞춰지지 않으면 어떻게 되나요?**  
+설정했는지 확인하세요 `ColumnAdjustment` 에게 `AutoFitToWindow`.
 
-2. **셀 내의 글꼴 스타일을 사용자 정의할 수 있나요?**
-   - 네, 사용하세요 `TextFragment` 또는 `TextState` 더 많은 스타일링 옵션을 위한 객체.
+**셀 내의 글꼴 스타일을 사용자 정의할 수 있나요?**  
+네, 사용하세요 `TextFragment` 또는 `TextState` 더 많은 스타일링 옵션을 위한 객체.
 
-3. **Aspose.PDF에는 표 크기에 제한이 있나요?**
-   - 라이브러리는 대규모 테이블을 지원하지만 성능은 시스템 리소스에 따라 달라질 수 있습니다.
+**Aspose.PDF에는 표 크기에 제한이 있나요?**  
+라이브러리는 대규모 테이블을 지원하지만 성능은 시스템 리소스에 따라 달라질 수 있습니다.
 
-4. **암호화와 같은 PDF 보안 기능을 어떻게 처리하나요?**
-   - 참조하다 [Aspose의 문서](https://reference.aspose.com/pdf/net/) 보안 기능 구현에 대한 지침을 확인하세요.
+**암호화와 같은 PDF 보안 기능을 어떻게 처리하나요?**  
+참조하다 [Aspose의 문서](https://reference.aspose.com/pdf/net/) 보안 기능 구현에 대한 지침을 확인하세요.
 
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10) 지역사회와 공식적인 지원을 위해.
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10) 지역사회와 공식적인 지원을 위해.
 
 ## 자원
 

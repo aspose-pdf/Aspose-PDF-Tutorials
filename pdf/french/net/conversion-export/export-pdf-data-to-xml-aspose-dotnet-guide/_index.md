@@ -137,16 +137,21 @@ Félicitations ! Vous avez appris à exporter des données de formulaires PDF v
 Prêt à mettre en œuvre cette solution ? Essayez-la dans votre prochain projet et découvrez comment elle transforme vos processus de traitement des données !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Une bibliothèque complète pour .NET qui permet aux développeurs de créer, manipuler et convertir des fichiers PDF par programmation.
-2. **Puis-je exporter des données non formatées à partir d'un PDF à l'aide d'Aspose.PDF ?**
-   - Oui, mais vous aurez besoin de méthodes comme `PdfExtractor` ou des techniques d'analyse personnalisées pour le contenu non formaté.
-3. **Aspose.PDF .NET est-il compatible avec toutes les versions du .NET Framework ?**
-   - Bien qu'il prenne en charge de nombreuses versions, vérifiez toujours les derniers détails de compatibilité sur [Site Web d'Aspose](https://reference.aspose.com/pdf/net/).
-4. **Quels sont les problèmes courants lors de l’exportation de données PDF vers XML ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects, un manque d’autorisations d’écriture et des fichiers PDF non formatés qui ne contiennent pas de champs extractibles.
-5. **Comment puis-je gérer efficacement des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Envisagez de traiter par morceaux ou d'utiliser des méthodes asynchrones si disponibles, et gérez toujours les ressources en supprimant correctement les objets.
+
+**Qu'est-ce qu'Aspose.PDF ?**  
+Une bibliothèque complète pour .NET qui permet aux développeurs de créer, manipuler et convertir des fichiers PDF par programmation.
+
+**Puis-je exporter des données non formatées à partir d'un PDF à l'aide d'Aspose.PDF ?**  
+Oui, mais vous aurez besoin de méthodes comme `PdfExtractor` ou des techniques d'analyse personnalisées pour le contenu non formaté.
+
+**Aspose.PDF .NET est-il compatible avec toutes les versions du .NET Framework ?**  
+Bien qu'il prenne en charge de nombreuses versions, vérifiez toujours les derniers détails de compatibilité sur [Site Web d'Aspose](https://reference.aspose.com/pdf/net/).
+
+**Quels sont les problèmes courants lors de l’exportation de données PDF vers XML ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects, un manque d’autorisations d’écriture et des fichiers PDF non formatés qui ne contiennent pas de champs extractibles.
+
+**Comment puis-je gérer efficacement des fichiers PDF volumineux avec Aspose.PDF ?**  
+Envisagez de traiter par morceaux ou d'utiliser des méthodes asynchrones si disponibles, et gérez toujours les ressources en supprimant correctement les objets.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

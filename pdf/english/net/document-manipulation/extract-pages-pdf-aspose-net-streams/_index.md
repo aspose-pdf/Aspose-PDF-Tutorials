@@ -131,20 +131,20 @@ Explore other features of Aspose.PDF such as merging PDFs or adding watermarks. 
 
 ## FAQ Section
 
-1. **What is the best way to handle large PDF files?**
-   Use streams to process them without loading the entire file into memory.
+**What is the best way to handle large PDF files?**  
+Use streams to process them without loading the entire file into memory.
 
-2. **Can I extract non-sequential pages?**
-   Yes, specify any page numbers in the array for extraction.
+**Can I extract non-sequential pages?**  
+Yes, specify any page numbers in the array for extraction.
 
-3. **Is Aspose.PDF free to use?**
-   There's a free trial available; you can purchase a license for full access.
+**Is Aspose.PDF free to use?**  
+There's a free trial available; you can purchase a license for full access.
 
-4. **How do I handle exceptions during file operations?**
-   Use try-catch blocks to manage IOExceptions or other potential errors.
+**How do I handle exceptions during file operations?**  
+Use try-catch blocks to manage IOExceptions or other potential errors.
 
-5. **What is the difference between temporary and permanent licenses?**
-   A temporary license lets you evaluate features, while a purchased license provides long-term use.
+**What is the difference between temporary and permanent licenses?**  
+A temporary license lets you evaluate features, while a purchased license provides long-term use.
 
 ## Resources
 - **Documentation**: [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)

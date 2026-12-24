@@ -156,16 +156,21 @@ I den här handledningen har du lärt dig hur du använder Aspose.PDF för Java 
 Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt och se hur de kan förändra dina dokumenthanteringsmöjligheter!
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för Java?**
-   - Det är ett bibliotek som gör det möjligt för utvecklare att skapa, manipulera och konvertera PDF-filer programmatiskt med hjälp av Java.
-2. **Hur lägger jag till text i grafen i Aspose.PDF?**
-   - Använd `TextFragment` klass för att lägga till textanteckningar eller etiketter i dina grafer.
-3. **Kan jag anpassa färger utöver grundläggande alternativ som rött?**
-   - Ja, du kan definiera anpassade färgvärden med hjälp av RGB-parametrar med `Color.fromRgb()` metod.
-4. **Vilka är vanliga fallgropar när man lägger till former?**
-   - Se till att måtten inte överskrider sidgränserna och verifiera att alla element refereras korrekt i dokumentstrukturen.
-5. **Hur hanterar jag licensiering för Aspose.PDF?**
-   - Följ riktlinjerna på deras webbplats för att få en gratis provperiod, en tillfällig licens eller köpoptioner.
+
+**Vad är Aspose.PDF för Java?**  
+Det är ett bibliotek som gör det möjligt för utvecklare att skapa, manipulera och konvertera PDF-filer programmatiskt med hjälp av Java.
+
+**Hur lägger jag till text i grafen i Aspose.PDF?**  
+Använd `TextFragment` klass för att lägga till textanteckningar eller etiketter i dina grafer.
+
+**Kan jag anpassa färger utöver grundläggande alternativ som rött?**  
+Ja, du kan definiera anpassade färgvärden med hjälp av RGB-parametrar med `Color.fromRgb()` metod.
+
+**Vilka är vanliga fallgropar när man lägger till former?**  
+Se till att måtten inte överskrider sidgränserna och verifiera att alla element refereras korrekt i dokumentstrukturen.
+
+**Hur hanterar jag licensiering för Aspose.PDF?**  
+Följ riktlinjerna på deras webbplats för att få en gratis provperiod, en tillfällig licens eller köpoptioner.
 
 ## Resurser
 - [Aspose.PDF Java-dokumentation](https://reference.aspose.com/pdf/java/)

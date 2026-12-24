@@ -158,16 +158,20 @@ Bây giờ bạn đã thành thạo việc thiết lập giấy phép tài nguy�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao nếu tệp giấy phép của tôi không được công nhận?**
-   - Đảm bảo nó được nhúng đúng cách và đường dẫn chính xác.
-2. **Tôi có thể sử dụng giấy phép dùng thử cho mục đích sản xuất không?**
-   - Không, hãy mua giấy phép thương mại để sử dụng sản xuất.
-3. **Làm thế nào để khắc phục sự cố cấp phép?**
-   - Kiểm tra tính nhất quán của không gian tên dự án và đảm bảo tài nguyên được đặt thành "Tài nguyên nhúng".
-4. **Có hỗ trợ nào nếu tôi gặp vấn đề không?**
-   - Có, hãy truy cập diễn đàn hỗ trợ của Aspose hoặc liên hệ với bộ phận dịch vụ khách hàng của họ.
-5. **Tôi có thể nhúng nhiều giấy phép vào một ứng dụng không?**
-   - Bạn có thể quản lý nhiều tệp giấy phép khác nhau cho nhiều thành phần khác nhau nhưng thông thường chỉ cần một tệp cho mỗi thành phần là đủ.
+**Tôi phải làm sao nếu tệp giấy phép của tôi không được công nhận?**  
+Đảm bảo nó được nhúng đúng cách và đường dẫn chính xác.
+
+**Tôi có thể sử dụng giấy phép dùng thử cho mục đích sản xuất không?**  
+Không, hãy mua giấy phép thương mại để sử dụng sản xuất.
+
+**Làm thế nào để khắc phục sự cố cấp phép?**  
+Kiểm tra tính nhất quán của không gian tên dự án và đảm bảo tài nguyên được đặt thành "Tài nguyên nhúng".
+
+**Có hỗ trợ nào nếu tôi gặp vấn đề không?**  
+Có, hãy truy cập diễn đàn hỗ trợ của Aspose hoặc liên hệ với bộ phận dịch vụ khách hàng của họ.
+
+**Tôi có thể nhúng nhiều giấy phép vào một ứng dụng không?**  
+Bạn có thể quản lý nhiều tệp giấy phép khác nhau cho nhiều thành phần khác nhau nhưng thông thường chỉ cần một tệp cho mỗi thành phần là đủ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

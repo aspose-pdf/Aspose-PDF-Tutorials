@@ -176,11 +176,21 @@ pdfDocument.Save(outputDir);
 準備好嘗試了嗎？今天就在您的專案中實施這些步驟！
 
 ## 常見問題部分
-1. **Aspose.PDF for .NET 用於什麼？** 它是一個功能強大的庫，用於以程式設計方式建立、編輯和操作 PDF 文件。
-2. **我可以一次性註釋 PDF 文件的所有頁面嗎？** 是的，你可以迭代 `pdfDocument.Pages` 在多個頁面中新增註解。
-3. **如何從 PDF 中刪除註釋？** 透過索引存取特定註釋並使用 `Annotations.Delete(index)` 方法。
-4. **FreeTextAnnotations 對文字樣式有任何限制嗎？** 您可以自訂字體、大小和顏色，但必須遵守 Aspose.PDF 支援的格式。
-5. **如果我在儲存文件時遇到錯誤怎麼辦？** 確保所有路徑正確並且您對輸出目錄具有寫入權限。
+
+**Aspose.PDF for .NET 用於什麼？**  
+它是一個功能強大的庫，用於以程式設計方式建立、編輯和操作 PDF 文件。
+
+**我可以一次性註釋 PDF 文件的所有頁面嗎？**  
+是的，你可以迭代 `pdfDocument.Pages` 在多個頁面中新增註解。
+
+**如何從 PDF 中刪除註釋？**  
+透過索引存取特定註釋並使用 `Annotations.Delete(index)` 方法。
+
+**FreeTextAnnotations 對文字樣式有任何限制嗎？**  
+您可以自訂字體、大小和顏色，但必須遵守 Aspose.PDF 支援的格式。
+
+**如果我在儲存文件時遇到錯誤怎麼辦？**  
+確保所有路徑正確並且您對輸出目錄具有寫入權限。
 
 ## 資源
 - [文件](https://reference.aspose.com/pdf/net/)

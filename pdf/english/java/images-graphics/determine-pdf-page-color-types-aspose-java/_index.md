@@ -140,16 +140,21 @@ This tutorial explored how to use Aspose.PDF for Java to determine PDF page colo
 Ready to implement the solution? Start today!
 
 ## FAQ Section
-1. **What is Aspose.PDF for Java?**
-   - A powerful library that allows Java developers to create, manipulate, and convert PDF documents programmatically.
-2. **How do I get a free trial of Aspose.PDF?**
-   - Visit [Aspose Free Trial](https://releases.aspose.com/pdf/java/) to download the trial version.
-3. **Can I use Aspose.PDF for large document processing?**
-   - Yes, but consider optimizing your code and managing resources effectively.
-4. **What are some common issues when using Aspose.PDF?**
-   - Incorrect file paths or versions can lead to errors. Always check these first.
-5. **How do I handle undefined color types in PDF pages?**
-   - Use the case `3` in the switch statement to identify and manage such pages appropriately.
+
+**What is Aspose.PDF for Java?**  
+A powerful library that allows Java developers to create, manipulate, and convert PDF documents programmatically.
+
+**How do I get a free trial of Aspose.PDF?**  
+Visit [Aspose Free Trial](https://releases.aspose.com/pdf/java/) to download the trial version.
+
+**Can I use Aspose.PDF for large document processing?**  
+Yes, but consider optimizing your code and managing resources effectively.
+
+**What are some common issues when using Aspose.PDF?**  
+Incorrect file paths or versions can lead to errors. Always check these first.
+
+**How do I handle undefined color types in PDF pages?**  
+Use the case `3` in the switch statement to identify and manage such pages appropriately.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

@@ -177,9 +177,12 @@ Trong hướng dẫn này, bạn đã học cách tải và liên kết dữ li�
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và trải nghiệm sức mạnh của việc tạo tài liệu tự động với Aspose.PDF cho .NET!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp XML lớn bằng Aspose.PDF?**
-   - Chia nhỏ tệp XML thành các phần dễ quản lý hoặc sử dụng kỹ thuật phát trực tuyến để cải thiện hiệu suất.
-2. **Tôi có thể chỉnh sửa các tệp PDF hiện có thay vì tạo tệp PDF mới không?**
-   - Có, bạn có thể tải tệp PDF hiện có và áp dụng các thay đổi bằng các phương pháp tương tự được trình bày tại đây.
-3. **Có những tùy chọn cấp phép nào cho Aspose.PDF?**
-   - Bạn có thể dùng thử miễn phí để kiểm tra các tính năng hoặc mua giấy phép để sử dụng chính thức.
+
+**Làm thế nào để xử lý các tệp XML lớn bằng Aspose.PDF?**  
+Chia nhỏ tệp XML thành các phần dễ quản lý hoặc sử dụng kỹ thuật phát trực tuyến để cải thiện hiệu suất.
+
+**Tôi có thể chỉnh sửa các tệp PDF hiện có thay vì tạo tệp PDF mới không?**  
+Có, bạn có thể tải tệp PDF hiện có và áp dụng các thay đổi bằng các phương pháp tương tự được trình bày tại đây.
+
+**Có những tùy chọn cấp phép nào cho Aspose.PDF?**  
+Bạn có thể dùng thử miễn phí để kiểm tra các tính năng hoặc mua giấy phép để sử dụng chính thức.

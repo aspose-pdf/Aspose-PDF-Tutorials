@@ -134,16 +134,21 @@ Xin chúc mừng! Bạn đã học cách trích xuất hình ảnh từ PDF bằ
 Sẵn sàng nâng cao kỹ năng của bạn? Hãy khám phá tài liệu Aspose.PDF để biết thêm nhiều chức năng nâng cao!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for .NET được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và trích xuất nội dung từ các tài liệu PDF theo chương trình.
-2. **Tôi có thể trích xuất hình ảnh từ tất cả các trang cùng một lúc không?**
-   - Có, lặp lại từng trang và tài nguyên của trang đó để lấy tất cả hình ảnh.
-3. **Có giới hạn số lượng hình ảnh được trích xuất cùng một lúc không?**
-   - Không có giới hạn cụ thể nào, nhưng hãy cân nhắc đến tác động về hiệu suất với các tệp lớn hoặc nhiều lần trích xuất.
-4. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   - Sử dụng tính năng giải mã của Aspose.PDF trước khi cố gắng trích xuất nội dung từ các tài liệu được bảo vệ.
-5. **Có thể tích hợp tính năng này vào các ứng dụng hiện có không?**
-   - Hoàn toàn có thể! Aspose.PDF được thiết kế để tích hợp liền mạch vào nhiều môi trường .NET khác nhau.
+
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và trích xuất nội dung từ các tài liệu PDF theo chương trình.
+
+**Tôi có thể trích xuất hình ảnh từ tất cả các trang cùng một lúc không?**  
+Có, lặp lại từng trang và tài nguyên của trang đó để lấy tất cả hình ảnh.
+
+**Có giới hạn số lượng hình ảnh được trích xuất cùng một lúc không?**  
+Không có giới hạn cụ thể nào, nhưng hãy cân nhắc đến tác động về hiệu suất với các tệp lớn hoặc nhiều lần trích xuất.
+
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Sử dụng tính năng giải mã của Aspose.PDF trước khi cố gắng trích xuất nội dung từ các tài liệu được bảo vệ.
+
+**Có thể tích hợp tính năng này vào các ứng dụng hiện có không?**  
+Hoàn toàn có thể! Aspose.PDF được thiết kế để tích hợp liền mạch vào nhiều môi trường .NET khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

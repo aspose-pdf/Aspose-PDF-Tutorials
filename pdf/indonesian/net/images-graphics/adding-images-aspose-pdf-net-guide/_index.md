@@ -151,20 +151,20 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan ubah 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?** 
-   Pustaka untuk membuat dan memanipulasi berkas PDF secara terprogram menggunakan C#.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka untuk membuat dan memanipulasi berkas PDF secara terprogram menggunakan C#.
 
-2. **Bagaimana cara menambahkan beberapa gambar ke PDF?**
-   Ulangi berkas gambar, tambahkan setiap berkas ke koleksi XImage seperti diperagakan dalam panduan ini.
+**Bagaimana cara menambahkan beberapa gambar ke PDF?**  
+Ulangi berkas gambar, tambahkan setiap berkas ke koleksi XImage seperti diperagakan dalam panduan ini.
 
-3. **Dapatkah saya menggunakan Aspose.PDF dengan aplikasi ASP.NET?**
-   Ya, dapat diintegrasikan ke dalam proyek berbasis web untuk pembuatan PDF sisi server.
+**Dapatkah saya menggunakan Aspose.PDF dengan aplikasi ASP.NET?**  
+Ya, dapat diintegrasikan ke dalam proyek berbasis web untuk pembuatan PDF sisi server.
 
-4. **Untuk apa transformasi matriks digunakan?**
-   Mereka menyesuaikan penempatan gambar pada halaman PDF, memungkinkan kontrol yang tepat atas posisi dan penskalaan.
+**Untuk apa transformasi matriks digunakan?**  
+Mereka menyesuaikan penempatan gambar pada halaman PDF, memungkinkan kontrol yang tepat atas posisi dan penskalaan.
 
-5. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   Optimalkan gambar sebelum disertakan, gunakan teknik manajemen memori seperti membuang aliran setelah digunakan, dan manfaatkan fitur kinerja Aspose.PDF.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Optimalkan gambar sebelum disertakan, gunakan teknik manajemen memori seperti membuang aliran setelah digunakan, dan manfaatkan fitur kinerja Aspose.PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

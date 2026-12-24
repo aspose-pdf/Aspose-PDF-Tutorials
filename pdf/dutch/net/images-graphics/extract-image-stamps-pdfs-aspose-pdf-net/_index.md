@@ -148,20 +148,20 @@ Als u de mogelijkheden van Aspose.PDF verder wilt ontdekken, kunt u de uitgebrei
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een krachtige bibliotheek die geavanceerde PDF-manipulatie binnen .NET-toepassingen mogelijk maakt.
+**Wat is Aspose.PDF voor .NET?**  
+Een krachtige bibliotheek die geavanceerde PDF-manipulatie binnen .NET-toepassingen mogelijk maakt.
 
-2. **Kan ik Aspose.PDF op Linux gebruiken?**
-   - Ja, Aspose.PDF ondersteunt .NET Core, waardoor het compatibel is met Linux-omgevingen.
+**Kan ik Aspose.PDF op Linux gebruiken?**  
+Ja, Aspose.PDF ondersteunt .NET Core, waardoor het compatibel is met Linux-omgevingen.
 
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Gebruik geheugenefficiënte methoden en batchverwerking om het resourcegebruik effectief te beheren.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Gebruik geheugenefficiënte methoden en batchverwerking om het resourcegebruik effectief te beheren.
 
-4. **Is er ondersteuning voor het extraheren van postzegels over meerdere pagina's?**
-   - Ja, herhaal over elke pagina met behulp van `GetStamps` om postzegels van meerdere pagina's te halen.
+**Is er ondersteuning voor het extraheren van postzegels over meerdere pagina's?**  
+Ja, herhaal over elke pagina met behulp van `GetStamps` om postzegels van meerdere pagina's te halen.
 
-5. **In welke formaten kunnen de geëxtraheerde afbeeldingen worden opgeslagen?**
-   - Aspose.PDF ondersteunt verschillende afbeeldingformaten, zoals JPEG, PNG en BMP.
+**In welke formaten kunnen de geëxtraheerde afbeeldingen worden opgeslagen?**  
+Aspose.PDF ondersteunt verschillende afbeeldingformaten, zoals JPEG, PNG en BMP.
 
 ## Bronnen
 

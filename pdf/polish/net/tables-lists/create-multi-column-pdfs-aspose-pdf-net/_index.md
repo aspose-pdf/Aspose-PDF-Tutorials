@@ -158,20 +158,21 @@ Tworzenie wielokolumnowych plików PDF za pomocą Aspose.PDF dla .NET jest prost
 Aby lepiej poznać możliwości Aspose.PDF, rozważ zagłębienie się w bardziej zaawansowane funkcje, takie jak szyfrowanie PDF lub podpisy cyfrowe. Spróbuj wdrożyć te koncepcje w swoim kolejnym projekcie i zobacz, jaką robią różnicę!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, możesz zacząć od licencji tymczasowej w celach ewaluacyjnych.
 
-2. **Jak dodać obrazy do pliku PDF zawierającego wiele kolumn?**
-   - Użyj `Image` klasa w twoim `FloatingBox` lub innych sekcji dokumentu.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, możesz zacząć od licencji tymczasowej w celach ewaluacyjnych.
 
-3. **Czy można połączyć kilka plików PDF w jeden?**
-   - Oczywiście! Aspose.PDF obsługuje łatwe łączenie kilku dokumentów.
+**Jak dodać obrazy do pliku PDF zawierającego wiele kolumn?**  
+Użyj `Image` klasa w twoim `FloatingBox` lub innych sekcji dokumentu.
 
-4. **Czy mogę dostosować style czcionek w blokach tekstowych?**
-   - Tak, użyj `TextState` Właściwości umożliwiające dostosowanie czcionek, rozmiarów i stylów.
+**Czy można połączyć kilka plików PDF w jeden?**  
+Oczywiście! Aspose.PDF obsługuje łatwe łączenie kilku dokumentów.
 
-5. **Co zrobić, jeśli mój dokument jest za duży?**
-   - Zoptymalizuj swój plik PDF poprzez kompresję obrazów i minimalizację osadzonych zasobów.
+**Czy mogę dostosować style czcionek w blokach tekstowych?**  
+Tak, użyj `TextState` Właściwości umożliwiające dostosowanie czcionek, rozmiarów i stylów.
+
+**Co zrobić, jeśli mój dokument jest za duży?**  
+Zoptymalizuj swój plik PDF poprzez kompresję obrazów i minimalizację osadzonych zasobów.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -162,20 +162,20 @@ Siap menghadapi tantangan berikutnya? Cobalah mengoptimalkan PDF hari ini dan li
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan NuGet Package Manager, .NET CLI, atau unduh langsung dari [Situs web Aspose](https://releases.aspose.com/pdf/net/).
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan NuGet Package Manager, .NET CLI, atau unduh langsung dari [Situs web Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **Apa itu fitur konten halaman yang dapat digunakan kembali?**
-   - Fitur ini memungkinkan PDF untuk menyimpan elemen berulang di seluruh halaman dalam satu lokasi, sehingga mengurangi ukuran file.
+**Apa itu fitur konten halaman yang dapat digunakan kembali?**  
+Fitur ini memungkinkan PDF untuk menyimpan elemen berulang di seluruh halaman dalam satu lokasi, sehingga mengurangi ukuran file.
 
-3. **Dapatkah saya menggunakan Aspose.PDF untuk .NET tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk akses fitur lengkap sementara.
+**Dapatkah saya menggunakan Aspose.PDF untuk .NET tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk akses fitur lengkap sementara.
 
-4. **Apa manfaat mengoptimalkan berkas PDF?**
-   - Persyaratan penyimpanan berkurang, waktu pemuatan lebih cepat, dan kemampuan berbagi ditingkatkan.
+**Apa manfaat mengoptimalkan berkas PDF?**  
+Persyaratan penyimpanan berkurang, waktu pemuatan lebih cepat, dan kemampuan berbagi ditingkatkan.
 
-5. **Bagaimana cara menerapkan lisensi di Aspose.PDF?**
-   - Menggunakan `SetLicense` metode dengan jalur berkas lisensi Anda untuk membuka kunci semua fitur.
+**Bagaimana cara menerapkan lisensi di Aspose.PDF?**  
+Menggunakan `SetLicense` metode dengan jalur berkas lisensi Anda untuk membuka kunci semua fitur.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

@@ -120,20 +120,21 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi dữ liệu XM
 Hãy thử nghiệm với các lược đồ XML khác nhau và khám phá thêm các tính năng của Aspose.PDF, chẳng hạn như xử lý chú thích hoặc các tùy chọn định dạng nâng cao.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để tôi áp dụng giấy phép tạm thời cho Aspose.PDF?**  
-   Yêu cầu nó từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và sử dụng `SetLicense` phương pháp trong mã của bạn.
-   
-2. **Tôi có thể chuyển đổi XML có không gian tên tùy chỉnh sang PDF không?**  
-   Có, hãy đảm bảo rằng XML của bạn tuân thủ lược đồ mong đợi của Aspose.PDF để chuyển đổi thành công.
 
-3. **Kích thước tối đa của tệp XML tôi có thể chuyển đổi là bao nhiêu?**  
-   Mặc dù không có giới hạn nghiêm ngặt, các tệp lớn có thể ảnh hưởng đến hiệu suất và mức sử dụng bộ nhớ.
+**Làm thế nào để tôi áp dụng giấy phép tạm thời cho Aspose.PDF?**  
+Yêu cầu nó từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và sử dụng `SetLicense` phương pháp trong mã của bạn.
 
-4. **Tôi phải xử lý lỗi như thế nào trong quá trình chuyển đổi?**  
-   Triển khai các khối try-catch xung quanh logic chuyển đổi của bạn để quản lý các ngoại lệ một cách hiệu quả.
+**Tôi có thể chuyển đổi XML có không gian tên tùy chỉnh sang PDF không?**  
+Có, hãy đảm bảo rằng XML của bạn tuân thủ lược đồ mong đợi của Aspose.PDF để chuyển đổi thành công.
 
-5. **Aspose.PDF có thể được sử dụng trong các ứng dụng đám mây không?**  
-   Chắc chắn rồi! Nó có thể được tích hợp vào nhiều môi trường khác nhau, bao gồm Azure Functions hoặc AWS Lambda.
+**Kích thước tối đa của tệp XML tôi có thể chuyển đổi là bao nhiêu?**  
+Mặc dù không có giới hạn nghiêm ngặt, các tệp lớn có thể ảnh hưởng đến hiệu suất và mức sử dụng bộ nhớ.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình chuyển đổi?**  
+Triển khai các khối try-catch xung quanh logic chuyển đổi của bạn để quản lý các ngoại lệ một cách hiệu quả.
+
+**Aspose.PDF có thể được sử dụng trong các ứng dụng đám mây không?**  
+Chắc chắn rồi! Nó có thể được tích hợp vào nhiều môi trường khác nhau, bao gồm Azure Functions hoặc AWS Lambda.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

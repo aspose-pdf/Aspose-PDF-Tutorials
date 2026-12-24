@@ -179,9 +179,12 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách sử dụng
 Để khám phá thêm các khả năng của Aspose.PDF, hãy cân nhắc tìm hiểu tài liệu hoặc thử nghiệm các tính năng bổ sung như hợp nhất các tệp PDF hoặc thao tác nội dung văn bản.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Aspose.PDF for .NET là thư viện cho phép các nhà phát triển tạo và xử lý tài liệu PDF theo chương trình trong môi trường .NET.
-2. **Tôi có thể tùy chỉnh thêm đường viền bảng không?**
-   - Có, bạn có thể điều chỉnh kiểu đường viền, độ rộng và màu sắc bằng cách sử dụng `BorderInfo` lớp để tùy chỉnh nhiều hơn.
-3. **Có thể thêm bảng vào nhiều trang không?**
-   - Chắc chắn rồi! Bạn có thể lặp lại nhiều trang và thêm bảng khi cần.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Aspose.PDF for .NET là thư viện cho phép các nhà phát triển tạo và xử lý tài liệu PDF theo chương trình trong môi trường .NET.
+
+**Tôi có thể tùy chỉnh thêm đường viền bảng không?**  
+Có, bạn có thể điều chỉnh kiểu đường viền, độ rộng và màu sắc bằng cách sử dụng `BorderInfo` lớp để tùy chỉnh nhiều hơn.
+
+**Có thể thêm bảng vào nhiều trang không?**  
+Chắc chắn rồi! Bạn có thể lặp lại nhiều trang và thêm bảng khi cần.

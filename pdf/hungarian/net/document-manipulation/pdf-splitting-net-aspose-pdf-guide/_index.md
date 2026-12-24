@@ -121,16 +121,21 @@ Most már elsajátítottad a PDF-ek felosztásának művészetét az Aspose.PDF 
 Készen állsz arra, hogy dokumentumkezelési készségeidet a következő szintre emeld? Vezesd be ezt a megoldást még ma!
 
 ## GYIK szekció
-1. **Feloszthatok PDF fájlokat teljes licenc nélkül?**
-   - Igen, egy ingyenes próbaverziót használok, bár bizonyos korlátozásokkal.
-2. **Hogyan kezeljem a fájlok streamelésével kapcsolatos hibákat?**
-   - A kivételek szabályos kezeléséhez használj try-catch blokkokat.
-3. **Mi van, ha az alkalmazásom összeomlik nagy fájlok kezelésekor?**
-   - Optimalizálja a memóriahasználatot darabokban történő feldolgozással vagy a pufferméret növelésével.
-4. **Lehetséges a PDF fájlokat nem egymást követő oldalakra bontani?**
-   - Igen, olyan módszereket használva, mint `Extract` meghatározott oldalszámokkal.
-5. **Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**
-   - Használja ki az API-kompatibilitását az adatbázisokhoz és webszolgáltatásokhoz való csatlakozáshoz.
+
+**Feloszthatok PDF fájlokat teljes licenc nélkül?**  
+Igen, egy ingyenes próbaverziót használok, bár bizonyos korlátozásokkal.
+
+**Hogyan kezeljem a fájlok streamelésével kapcsolatos hibákat?**  
+A kivételek szabályos kezeléséhez használj try-catch blokkokat.
+
+**Mi van, ha az alkalmazásom összeomlik nagy fájlok kezelésekor?**  
+Optimalizálja a memóriahasználatot darabokban történő feldolgozással vagy a pufferméret növelésével.
+
+**Lehetséges a PDF fájlokat nem egymást követő oldalakra bontani?**  
+Igen, olyan módszereket használva, mint `Extract` meghatározott oldalszámokkal.
+
+**Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**  
+Használja ki az API-kompatibilitását az adatbázisokhoz és webszolgáltatásokhoz való csatlakozáshoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

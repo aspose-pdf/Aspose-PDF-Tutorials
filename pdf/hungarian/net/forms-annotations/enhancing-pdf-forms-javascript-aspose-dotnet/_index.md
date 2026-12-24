@@ -124,20 +124,21 @@ Fedezze fel az Aspose.PDF további funkcióit a PDF-fájlok további testreszab�
 Próbáld ki ezeket a technikákat a projektjeidben, hogy lásd, hogyan javíthatják a PDF-munkafolyamataidat!
 
 ## GYIK szekció
-1. **Alkalmazhatok JavaScript műveleteket az összes űrlapmezőre?**
-   - Igen, JavaScript műveleteket alkalmazhatsz bármelyik űrlapmezőre a nevének megadásával, és a megfelelő művelet beállításával.
 
-2. **Milyen gyakori felhasználási esetei vannak a JavaScriptnek PDF-ekben?**
-   - A gyakori használati esetek közé tartozik a beviteli validáció, a dinamikus számítások és a feltételes formázás.
+**Alkalmazhatok JavaScript műveleteket az összes űrlapmezőre?**  
+Igen, JavaScript műveleteket alkalmazhatsz bármelyik űrlapmezőre a nevének megadásával, és a megfelelő művelet beállításával.
 
-3. **Hogyan kezeljem a hibákat JavaScript műveletek beállításakor?**
-   - Ellenőrizd a szkripteid szintaktikai hibáit, és győződj meg arról, hogy a mezőnevek pontosan megegyeznek a dokumentumban szereplőkkel.
+**Milyen gyakori felhasználási esetei vannak a JavaScriptnek PDF-ekben?**  
+A gyakori használati esetek közé tartozik a beviteli validáció, a dinamikus számítások és a feltételes formázás.
 
-4. **Lehetséges az Aspose.PDF integrálása más rendszerekkel?**
-   - Igen, az Aspose.PDF integrálható különféle rendszerekkel, például adatbázisokkal vagy CRM-eszközökkel az adatfeldolgozás egyszerűsítése érdekében.
+**Hogyan kezeljem a hibákat JavaScript műveletek beállításakor?**  
+Ellenőrizd a szkripteid szintaktikai hibáit, és győződj meg arról, hogy a mezőnevek pontosan megegyeznek a dokumentumban szereplőkkel.
 
-5. **Mi a legjobb módja a teljesítmény kezelésének nagy PDF-fájlok kezelésekor?**
-   - A hatékony memóriakezelés és a szkriptek végrehajtásának optimalizálása kulcsfontosságú a nagy dokumentumokkal végzett teljesítmény fenntartásához.
+**Lehetséges az Aspose.PDF integrálása más rendszerekkel?**  
+Igen, az Aspose.PDF integrálható különféle rendszerekkel, például adatbázisokkal vagy CRM-eszközökkel az adatfeldolgozás egyszerűsítése érdekében.
+
+**Mi a legjobb módja a teljesítmény kezelésének nagy PDF-fájlok kezelésekor?**  
+A hatékony memóriakezelés és a szkriptek végrehajtásának optimalizálása kulcsfontosságú a nagy dokumentumokkal végzett teljesítmény fenntartásához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

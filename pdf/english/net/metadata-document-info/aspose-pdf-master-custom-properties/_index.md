@@ -136,16 +136,21 @@ In this tutorial, you've learned how to retrieve and set custom properties in PD
 Explore further by integrating these techniques into your existing projects or experimenting with additional features offered by Aspose.PDF.
 
 ## FAQ Section
-1. **Can I use Aspose.PDF to edit PDF content?**
-   - Yes, it provides comprehensive tools for editing text and other elements within a PDF document.
-2. **Is there support for batch processing of PDFs?**
-   - Absolutely! You can automate the management of custom properties across multiple documents efficiently.
-3. **How does Aspose.PDF handle encrypted PDF files?**
-   - It supports operations on encrypted files, provided you have necessary permissions or passwords.
-4. **What are some common issues with setting meta information?**
-   - Ensure your property keys do not conflict with existing attributes to prevent data loss.
-5. **Can I use Aspose.PDF in a cloud environment?**
-   - Yes, it's compatible with various cloud platforms, making it versatile for modern development needs.
+
+**Can I use Aspose.PDF to edit PDF content?**  
+Yes, it provides comprehensive tools for editing text and other elements within a PDF document.
+
+**Is there support for batch processing of PDFs?**  
+Absolutely! You can automate the management of custom properties across multiple documents efficiently.
+
+**How does Aspose.PDF handle encrypted PDF files?**  
+It supports operations on encrypted files, provided you have necessary permissions or passwords.
+
+**What are some common issues with setting meta information?**  
+Ensure your property keys do not conflict with existing attributes to prevent data loss.
+
+**Can I use Aspose.PDF in a cloud environment?**  
+Yes, it's compatible with various cloud platforms, making it versatile for modern development needs.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

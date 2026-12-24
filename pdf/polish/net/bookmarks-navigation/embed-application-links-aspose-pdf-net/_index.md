@@ -135,16 +135,20 @@ Aby uzyskać bardziej szczegółowe wskazówki lub pomoc, odwiedź stronę [Foru
 
 ## Sekcja FAQ
 
-1. **Czy mogę osadzać linki do aplikacji w plikach PDF bez użycia języka C#?**
-   - Tak, Aspose.PDF jest dostępny również dla języków Java i Python.
-2. **Jakie są ograniczenia osadzania linków aplikacji w Aspose.PDF?**
-   - Upewnij się, że pliki docelowe lub aplikacje będą dostępne tam, gdzie będzie używany plik PDF.
-3. **Jak rozwiązywać problemy z niedziałającymi linkami?**
-   - Sprawdź ścieżki plików, dostępność i upewnij się, że współrzędne prostokątów odpowiadają widocznym obszarom strony.
-4. **Czy można tworzyć linki otwierające adresy URL zamiast plików lokalnych?**
-   - Tak, użyj metod takich jak `CreateWebLink` dla stron internetowych.
-5. **Czy mogę dostosować wygląd łączy do aplikacji w plikach PDF?**
-   - Można je dostosować, modyfikując właściwości prostokąta lub używając adnotacji.
+**Czy mogę osadzać linki do aplikacji w plikach PDF bez użycia języka C#?**  
+Tak, Aspose.PDF jest dostępny również dla języków Java i Python.
+
+**Jakie są ograniczenia osadzania linków aplikacji w Aspose.PDF?**  
+Upewnij się, że pliki docelowe lub aplikacje będą dostępne tam, gdzie będzie używany plik PDF.
+
+**Jak rozwiązywać problemy z niedziałającymi linkami?**  
+Sprawdź ścieżki plików, dostępność i upewnij się, że współrzędne prostokątów odpowiadają widocznym obszarom strony.
+
+**Czy można tworzyć linki otwierające adresy URL zamiast plików lokalnych?**  
+Tak, użyj metod takich jak `CreateWebLink` dla stron internetowych.
+
+**Czy mogę dostosować wygląd łączy do aplikacji w plikach PDF?**  
+Można je dostosować, modyfikując właściwości prostokąta lub używając adnotacji.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj przewodniki i odniesienia do API na stronie [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/).

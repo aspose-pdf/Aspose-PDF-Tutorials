@@ -141,20 +141,20 @@ Pronto para assumir o controle das suas tarefas de mesclagem de PDFs? Experiment
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca poderosa para criar, editar e manipular arquivos PDF em aplicativos .NET.
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca poderosa para criar, editar e manipular arquivos PDF em aplicativos .NET.
 
-2. **Como faço para mesclar PDFs com intervalos de páginas específicos usando o Aspose.PDF?**
-   - Use o `Append` método e especifique as páginas inicial e final que deseja incluir.
+**Como faço para mesclar PDFs com intervalos de páginas específicos usando o Aspose.PDF?**  
+Use o `Append` método e especifique as páginas inicial e final que deseja incluir.
 
-3. **Posso mesclar mais de dois arquivos PDF de uma só vez?**
-   - Sim, defina caminhos adicionais no `sourceFiles` matriz conforme necessário.
+**Posso mesclar mais de dois arquivos PDF de uma só vez?**  
+Sim, defina caminhos adicionais no `sourceFiles` matriz conforme necessário.
 
-4. **O que devo fazer se o processo de mesclagem falhar?**
-   - Verifique os caminhos dos arquivos, as permissões e certifique-se de que o Aspose.PDF esteja instalado e licenciado corretamente.
+**O que devo fazer se o processo de mesclagem falhar?**  
+Verifique os caminhos dos arquivos, as permissões e certifique-se de que o Aspose.PDF esteja instalado e licenciado corretamente.
 
-5. **Há alguma limitação quanto ao número de PDFs que podem ser mesclados?**
-   - A principal limitação é a memória do sistema; caso contrário, você pode mesclar quantos arquivos forem necessários dentro de limites práticos.
+**Há alguma limitação quanto ao número de PDFs que podem ser mesclados?**  
+A principal limitação é a memória do sistema; caso contrário, você pode mesclar quantos arquivos forem necessários dentro de limites práticos.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

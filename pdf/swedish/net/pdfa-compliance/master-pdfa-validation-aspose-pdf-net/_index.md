@@ -134,20 +134,20 @@ Redo att ta dina färdigheter vidare? Dyk ner i [Aspose.PDF-dokumentation](https
 
 ## FAQ-sektion
 
-1. **Vad är PDF/A?**
-   - Portable Document Format för arkivering säkerställer långsiktigt bevarande av elektroniska dokument.
+**Vad är PDF/A?**  
+Portable Document Format för arkivering säkerställer långsiktigt bevarande av elektroniska dokument.
 
-2. **Kan jag validera filer som inte är PDF/A med Aspose.PDF?**
-   - Aspose.PDF fokuserar på validering mot PDF/A-standarder; andra filformat kräver andra verktyg eller bibliotek.
+**Kan jag validera filer som inte är PDF/A med Aspose.PDF?**  
+Aspose.PDF fokuserar på validering mot PDF/A-standarder; andra filformat kräver andra verktyg eller bibliotek.
 
-3. **Hur hanterar jag valideringsfel?**
-   - Undersök den genererade XML-rapporten för specifika problem och justera dokumentet därefter för att lösa dem.
+**Hur hanterar jag valideringsfel?**  
+Undersök den genererade XML-rapporten för specifika problem och justera dokumentet därefter för att lösa dem.
 
-4. **Finns det ett sätt att automatisera PDF/A-validering i batchläge?**
-   - Ja, skapa skript som itererar över flera dokument, vilket automatiserar valideringsprocessen effektivt.
+**Finns det ett sätt att automatisera PDF/A-validering i batchläge?**  
+Ja, skapa skript som itererar över flera dokument, vilket automatiserar valideringsprocessen effektivt.
 
-5. **Vilka är skillnaderna mellan PDF/A-1a och PDF/A-1b?**
-   - PDF/A-1a kräver att alla teckensnitt som används är inbäddade, medan PDF/A-1b inte har detta krav men stöder färghanteringsfunktioner.
+**Vilka är skillnaderna mellan PDF/A-1a och PDF/A-1b?**  
+PDF/A-1a kräver att alla teckensnitt som används är inbäddade, medan PDF/A-1b inte har detta krav men stöder färghanteringsfunktioner.
 
 ## Resurser
 

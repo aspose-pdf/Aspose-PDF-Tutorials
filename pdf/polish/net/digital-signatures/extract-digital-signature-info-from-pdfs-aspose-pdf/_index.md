@@ -204,20 +204,20 @@ Gotowy na kolejny krok? Spróbuj wdrożyć to rozwiązanie w swoim projekcie ju�
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.PDF for .NET?**
-   - Jest to biblioteka przeznaczona do manipulowania dokumentami PDF, w tym do wyodrębniania i weryfikowania podpisów cyfrowych.
-   
-2. **Czy mogę używać Aspose.PDF bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
+**Do czego służy Aspose.PDF for .NET?**  
+Jest to biblioteka przeznaczona do manipulowania dokumentami PDF, w tym do wyodrębniania i weryfikowania podpisów cyfrowych.
 
-3. **Jak poradzić sobie z błędami podczas wyodrębniania certyfikatów?**
-   - Użyj bloków try-catch do zarządzania wyjątkami, zwłaszcza w przypadku problemów z dostępem do plików.
+**Czy mogę używać Aspose.PDF bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
 
-4. **Czy możliwe jest wyodrębnienie wielu podpisów na raz?**
-   - Oczywiście! Przejrzyj listę nazw podpisów pobranych przez `GetSignNames()`.
+**Jak poradzić sobie z błędami podczas wyodrębniania certyfikatów?**  
+Użyj bloków try-catch do zarządzania wyjątkami, zwłaszcza w przypadku problemów z dostępem do plików.
 
-5. **Jakie rodzaje podpisów cyfrowych można przetwarzać?**
-   - Aspose.PDF obsługuje różne typy plików, w tym PKCS#1 i PKCS#7.
+**Czy możliwe jest wyodrębnienie wielu podpisów na raz?**  
+Oczywiście! Przejrzyj listę nazw podpisów pobranych przez `GetSignNames()`.
+
+**Jakie rodzaje podpisów cyfrowych można przetwarzać?**  
+Aspose.PDF obsługuje różne typy plików, w tym PKCS#1 i PKCS#7.
 
 ## Zasoby
 

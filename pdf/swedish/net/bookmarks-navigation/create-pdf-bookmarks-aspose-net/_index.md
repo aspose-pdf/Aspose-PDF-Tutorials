@@ -135,16 +135,21 @@ Att skapa bokmärken i en PDF förbättrar dokumentnavigering och användarupple
 Nästa steg kan innefatta att utforska ytterligare PDF-manipuleringsmöjligheter eller automatisera bokmärkesskapande för stora dokumentuppsättningar.
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.PDF?**
-   - Börja med att installera biblioteket via NuGet och registrera dig för en gratis testlicens.
-2. **Kan bokmärken skapas i omgångar?**
-   - Ja, iterera över flera dokument eller bokmärk poster programmatiskt med hjälp av loopar.
-3. **Vad händer om min PDF är krypterad?**
-   - Använd Aspose.PDFs dekrypteringsmetoder för att hantera krypterade filer innan redigering.
-4. **Hur löser jag prestandaproblem med stora PDF-filer?**
-   - Optimera genom att hantera minne effektivt och begränsa bokmärken på mycket stora dokument.
-5. **Var kan jag hitta ytterligare stöd eller dokumentation?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
+
+**Hur kommer jag igång med Aspose.PDF?**  
+Börja med att installera biblioteket via NuGet och registrera dig för en gratis testlicens.
+
+**Kan bokmärken skapas i omgångar?**  
+Ja, iterera över flera dokument eller bokmärk poster programmatiskt med hjälp av loopar.
+
+**Vad händer om min PDF är krypterad?**  
+Använd Aspose.PDFs dekrypteringsmetoder för att hantera krypterade filer innan redigering.
+
+**Hur löser jag prestandaproblem med stora PDF-filer?**  
+Optimera genom att hantera minne effektivt och begränsa bokmärken på mycket stora dokument.
+
+**Var kan jag hitta ytterligare stöd eller dokumentation?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF .NET-dokument](https://reference.aspose.com/pdf/net/)

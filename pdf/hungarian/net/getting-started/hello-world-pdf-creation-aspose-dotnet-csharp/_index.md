@@ -156,20 +156,20 @@ Gratulálunk! Elkészítetted első PDF dokumentumodat a "Hello World!" szövegg
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF?**
-   - Egy hatékony könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
+**Mi az Aspose.PDF?**  
+Egy hatékony könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**
-   - Használja a NuGet Package Managert, a .NET CLI-t vagy a Package Manager Console-t a korábban leírtak szerint.
+**Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**  
+Használja a NuGet Package Managert, a .NET CLI-t vagy a Package Manager Console-t a korábban leírtak szerint.
 
-3. **Használhatom az Aspose.PDF fájlt licenc nélkül?**
-   - Ingyenes próbaverzióval kezdheted a funkciók tesztelését, de kereskedelmi célú felhasználáshoz érvényes licenc szükséges.
+**Használhatom az Aspose.PDF fájlt licenc nélkül?**  
+Ingyenes próbaverzióval kezdheted a funkciók tesztelését, de kereskedelmi célú felhasználáshoz érvényes licenc szükséges.
 
-4. **Hol találok haladóbb példákat az Aspose.PDF használatára?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) vagy böngésszen közösségi fórumokon megosztott kódrészletek és megoldásokért.
+**Hol találok haladóbb példákat az Aspose.PDF használatára?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) vagy böngésszen közösségi fórumokon megosztott kódrészletek és megoldásokért.
 
-5. **Milyen PDF műveleteket végezhetek az Aspose.PDF segítségével?**
-   - Az egyszerű szöveges dokumentumok létrehozásán túl a meglévő PDF-fájlokat is módosíthatja, képeket és grafikákat adhat hozzá, oldalakat kezelhet és még sok minden mást is tehet.
+**Milyen PDF műveleteket végezhetek az Aspose.PDF segítségével?**  
+Az egyszerű szöveges dokumentumok létrehozásán túl a meglévő PDF-fájlokat is módosíthatja, képeket és grafikákat adhat hozzá, oldalakat kezelhet és még sok minden mást is tehet.
 
 ## Erőforrás
 

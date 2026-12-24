@@ -123,16 +123,21 @@ Seguendo questa guida, hai imparato a creare e configurare tabelle PDF con Aspos
 Pronti a portare le vostre competenze di gestione dei PDF a un livello superiore? Provate a implementare queste tecniche nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come gestire grandi set di dati in una tabella PDF?**
-   - Per mantenere le prestazioni, si consiglia di suddividere i dati in blocchi ed elaborarli in modo iterativo.
-2. **Aspose.PDF può regolare dinamicamente la dimensione del testo all'interno delle celle?**
-   - Sì, impostando `AutoFitRows = true` sul tuo `Table` oggetto.
-3. **È possibile unire le celle in una tabella PDF?**
-   - Assolutamente! Usa il `Row.Cells.Merge()` metodo per combinare celle adiacenti secondo necessità.
-4. **Cosa devo fare se la mia tabella non rientra in una sola pagina?**
-   - È possibile regolare la larghezza delle colonne o suddividere la tabella su più pagine aggiungendo nuove tabelle nelle pagine successive.
-5. **Dove posso trovare ulteriore documentazione e supporto per Aspose.PDF?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per guide complete e usa le loro [Forum di supporto](https://forum.aspose.com/c/pdf/10) per assistenza.
+
+**Come gestire grandi set di dati in una tabella PDF?**  
+Per mantenere le prestazioni, si consiglia di suddividere i dati in blocchi ed elaborarli in modo iterativo.
+
+**Aspose.PDF può regolare dinamicamente la dimensione del testo all'interno delle celle?**  
+Sì, impostando `AutoFitRows = true` sul tuo `Table` oggetto.
+
+**È possibile unire le celle in una tabella PDF?**  
+Assolutamente! Usa il `Row.Cells.Merge()` metodo per combinare celle adiacenti secondo necessità.
+
+**Cosa devo fare se la mia tabella non rientra in una sola pagina?**  
+È possibile regolare la larghezza delle colonne o suddividere la tabella su più pagine aggiungendo nuove tabelle nelle pagine successive.
+
+**Dove posso trovare ulteriore documentazione e supporto per Aspose.PDF?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per guide complete e usa le loro [Forum di supporto](https://forum.aspose.com/c/pdf/10) per assistenza.
 
 ## Risorse
 - **Documentazione**: https://reference.aspose.com/pdf/net/

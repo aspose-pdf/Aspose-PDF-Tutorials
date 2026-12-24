@@ -204,13 +204,17 @@ Seguindo este guia, você agora tem as habilidades necessárias para extrair e i
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para Java?**
-   - Aspose.PDF para Java é uma biblioteca abrangente para criar, manipular e converter documentos PDF em aplicativos Java.
-2. **Posso extrair texto de PDFs digitalizados?**
-   - Sim, usando a funcionalidade OCR fornecida pelo Aspose.PDF, você pode processar documentos digitalizados para extrair conteúdo textual.
-3. **Como lidar com texto girado em meus PDFs?**
-   - O `TextFragmentState` A classe fornece informações sobre a rotação de fragmentos de texto, permitindo que você gerencie e ajuste adequadamente.
-4. **Existe algum custo associado ao uso do Aspose.PDF para Java?**
-   - Uma avaliação gratuita está disponível, mas para obter a funcionalidade completa, considere comprar uma licença ou obter uma temporária.
-5. **Onde posso encontrar recursos adicionais e suporte para o Aspose.PDF?**
-   - Visite o site oficial [Documentação Aspose](https://docs.aspose.com/pdf/java/) e fóruns da comunidade para obter mais informações e assistência.
+**O que é Aspose.PDF para Java?**  
+Aspose.PDF para Java é uma biblioteca abrangente para criar, manipular e converter documentos PDF em aplicativos Java.
+
+**Posso extrair texto de PDFs digitalizados?**  
+Sim, usando a funcionalidade OCR fornecida pelo Aspose.PDF, você pode processar documentos digitalizados para extrair conteúdo textual.
+
+**Como lidar com texto girado em meus PDFs?**  
+O `TextFragmentState` A classe fornece informações sobre a rotação de fragmentos de texto, permitindo que você gerencie e ajuste adequadamente.
+
+**Existe algum custo associado ao uso do Aspose.PDF para Java?**  
+Uma avaliação gratuita está disponível, mas para obter a funcionalidade completa, considere comprar uma licença ou obter uma temporária.
+
+**Onde posso encontrar recursos adicionais e suporte para o Aspose.PDF?**  
+Visite o site oficial [Documentação Aspose](https://docs.aspose.com/pdf/java/) e fóruns da comunidade para obter mais informações e assistência.

@@ -181,20 +181,20 @@ Utforska ytterligare funktioner i Aspose.PDF genom att granska [officiell dokume
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd NuGet Package Manager eller .NET CLI enligt beskrivningen i avsnittet om krav.
-   
-2. **Kan jag konvertera färg-PDF:er till gråskaliga TIFF-filer?**
-   - Ja, genom att justera `TiffSettings` och med hjälp av lämpliga omvandlare.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd NuGet Package Manager eller .NET CLI enligt beskrivningen i avsnittet om krav.
 
-3. **Vilka är vanliga problem med konvertering av PDF till TIFF?**
-   - Säkerställ korrekt licensiering och resurshantering för att undvika körtidsfel.
+**Kan jag konvertera färg-PDF:er till gråskaliga TIFF-filer?**  
+Ja, genom att justera `TiffSettings` och med hjälp av lämpliga omvandlare.
 
-4. **Hur hanterar jag stora filer under konvertering?**
-   - Överväg att dela upp filen i chunkar eller optimera minnesanvändningen via Aspose.PDF-inställningarna.
+**Vilka är vanliga problem med konvertering av PDF till TIFF?**  
+Säkerställ korrekt licensiering och resurshantering för att undvika körtidsfel.
 
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.PDF för .NET?**
-   - Besök [Asposes officiella dokumentation](https://reference.aspose.com/pdf/net/) och supportforum för ytterligare hjälp.
+**Hur hanterar jag stora filer under konvertering?**  
+Överväg att dela upp filen i chunkar eller optimera minnesanvändningen via Aspose.PDF-inställningarna.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.PDF för .NET?**  
+Besök [Asposes officiella dokumentation](https://reference.aspose.com/pdf/net/) och supportforum för ytterligare hjälp.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/).

@@ -173,16 +173,21 @@ Je hebt nu geleerd hoe je pagina-einden in PDF's kunt toevoegen met Aspose.PDF v
 Voor meer informatie kunt u zich verdiepen in het volledige scala aan functies dat Aspose.PDF biedt, zoals tekst extractie, formulieren invullen en documenten converteren.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - U kunt het installeren via NuGet Package Manager of met behulp van de hierboven genoemde CLI-opdrachten.
-2. **Kan ik meerdere pagina-einden in één keer toevoegen?**
-   - Ja, u kunt een reeks opgeven `PdfFileEditor.PageBreak` objecten om meerdere pagina-einden tegelijk in te voegen.
-3. **Wat moet ik doen als de opgegeven positie voor een pagina-einde ongeldig is?**
-   - Als de positie de lengte van het document overschrijdt, verwerkt Aspose.PDF dit zonder fouten. Het is echter raadzaam om posities programmatisch te valideren.
-4. **Is er een licentie vereist voor het gebruik van Aspose.PDF .NET?**
-   - U kunt het programma gratis uitproberen, maar voor bepaalde functies moet u mogelijk een tijdelijke licentie aanschaffen of aanschaffen om de volledige functionaliteit te kunnen gebruiken.
-5. **Hoe ga ik om met grote PDF-bestanden als ik pagina-einden toevoeg?**
-   - Zorg bij grote documenten voor efficiënt geheugenbeheer door indien nodig streams te gebruiken en de gegevens in delen te verwerken.
+
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+U kunt het installeren via NuGet Package Manager of met behulp van de hierboven genoemde CLI-opdrachten.
+
+**Kan ik meerdere pagina-einden in één keer toevoegen?**  
+Ja, u kunt een reeks opgeven `PdfFileEditor.PageBreak` objecten om meerdere pagina-einden tegelijk in te voegen.
+
+**Wat moet ik doen als de opgegeven positie voor een pagina-einde ongeldig is?**  
+Als de positie de lengte van het document overschrijdt, verwerkt Aspose.PDF dit zonder fouten. Het is echter raadzaam om posities programmatisch te valideren.
+
+**Is er een licentie vereist voor het gebruik van Aspose.PDF .NET?**  
+U kunt het programma gratis uitproberen, maar voor bepaalde functies moet u mogelijk een tijdelijke licentie aanschaffen of aanschaffen om de volledige functionaliteit te kunnen gebruiken.
+
+**Hoe ga ik om met grote PDF-bestanden als ik pagina-einden toevoeg?**  
+Zorg bij grote documenten voor efficiënt geheugenbeheer door indien nodig streams te gebruiken en de gegevens in delen te verwerken.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

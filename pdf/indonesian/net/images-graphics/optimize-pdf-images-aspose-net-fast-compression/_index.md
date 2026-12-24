@@ -97,16 +97,22 @@ Saat mengoptimalkan PDF, pertimbangkan hal berikut untuk memastikan kinerja yang
 Dalam panduan ini, Anda telah mempelajari cara mengecilkan gambar dalam PDF secara efisien menggunakan Aspose.PDF for .NET. Dengan mengikuti langkah-langkah ini, Anda dapat mengurangi ukuran file secara signifikan tanpa mengurangi kualitas, sehingga dokumen Anda dapat diakses dan dibagikan dengan lebih cepat.
 Berikutnya, jelajahi fitur-fitur yang lebih canggih dari pustaka Aspose.PDF untuk lebih meningkatkan kemampuan pemrosesan dokumen Anda.
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, lisensi sementara tersedia untuk tujuan uji coba [Di Sini](https://purchase.aspose.com/temporary-license/).
-2. **Apakah kompresi gambar mempengaruhi kualitas?**
-   - Menyesuaikan `ImageQuality` parameter memungkinkan Anda menemukan keseimbangan antara ukuran dan kejelasan.
-3. **Apakah Aspose.PDF kompatibel dengan .NET Core?**
-   - Ya, ini mendukung .NET Framework dan .NET Core versi 2.0 atau lebih tinggi.
-4. **Bisakah saya mengoptimalkan PDF dalam mode batch?**
-   - Tentu saja! Gunakan loop untuk memproses beberapa file dalam logika aplikasi Anda.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
+
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, lisensi sementara tersedia untuk tujuan uji coba [Di Sini](https://purchase.aspose.com/temporary-license/).
+
+**Apakah kompresi gambar mempengaruhi kualitas?**  
+Menyesuaikan `ImageQuality` parameter memungkinkan Anda menemukan keseimbangan antara ukuran dan kejelasan.
+
+**Apakah Aspose.PDF kompatibel dengan .NET Core?**  
+Ya, ini mendukung .NET Framework dan .NET Core versi 2.0 atau lebih tinggi.
+
+**Bisakah saya mengoptimalkan PDF dalam mode batch?**  
+Tentu saja! Gunakan loop untuk memproses beberapa file dalam logika aplikasi Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
+
 ## Sumber daya
 - **Dokumentasi**:Jelajahi detail lebih dalam di [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/).
 - **Unduh**:Dapatkan versi terbaru dari [Rilis](https://releases.aspose.com/pdf/net/).

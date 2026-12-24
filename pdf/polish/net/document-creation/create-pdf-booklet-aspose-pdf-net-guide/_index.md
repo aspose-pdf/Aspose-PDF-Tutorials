@@ -139,20 +139,20 @@ Gotowy, aby zacząć tworzyć własne broszury PDF? Zanurz się w poniższych za
 
 ## Sekcja FAQ
 
-1. **Czym jest broszura w formacie PDF?**
-   Broszura umożliwia uporządkowanie stron dokumentu w taki sposób, aby można je było łatwo wydrukować dwustronnie, złożyć i oprawić.
+**Czym jest broszura w formacie PDF?**  
+Broszura umożliwia uporządkowanie stron dokumentu w taki sposób, aby można je było łatwo wydrukować dwustronnie, złożyć i oprawić.
 
-2. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   Tak, możesz wypróbować aplikację, korzystając z bezpłatnej licencji próbnej.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, możesz wypróbować aplikację, korzystając z bezpłatnej licencji próbnej.
 
-3. **Jak wydajnie obsługiwać duże pliki w środowisku .NET za pomocą Aspose.PDF?**
-   Wykorzystaj strumienie do odczytu i zapisu plików PDF bez konieczności ładowania całego pliku do pamięci.
+**Jak wydajnie obsługiwać duże pliki w środowisku .NET za pomocą Aspose.PDF?**  
+Wykorzystaj strumienie do odczytu i zapisu plików PDF bez konieczności ładowania całego pliku do pamięci.
 
-4. **Jakie są ograniczenia bezpłatnej wersji próbnej Aspose.PDF?**
-   Bezpłatne wersje próbne mogą mieć ograniczenia dotyczące funkcji lub rozmiaru dokumentu.
+**Jakie są ograniczenia bezpłatnej wersji próbnej Aspose.PDF?**  
+Bezpłatne wersje próbne mogą mieć ograniczenia dotyczące funkcji lub rozmiaru dokumentu.
 
-5. **Jak mogę zoptymalizować wydajność podczas tworzenia broszur w formacie PDF?**
-   Zminimalizuj liczbę niepotrzebnych operacji, wykorzystuj wydajne struktury danych i ostrożnie zarządzaj zasobami.
+**Jak mogę zoptymalizować wydajność podczas tworzenia broszur w formacie PDF?**  
+Zminimalizuj liczbę niepotrzebnych operacji, wykorzystuj wydajne struktury danych i ostrożnie zarządzaj zasobami.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

@@ -152,16 +152,20 @@ for (int pageNumber = 1; pageNumber <= pdfDocument.getPages().size(); pageNumber
 
 ## 常見問題部分
 
-1. **我可以免費使用 Aspose.PDF 嗎？**
-   - 是的，您可以先免費試用。對於擴充功能，請考慮取得臨時或完整許可證。
-2. **如何處理加密的 PDF？**
-   - 確保 PDF 沒有受密碼保護，或提供解密憑證（如果有）。
-3. **擷取文字時有哪些常見問題？**
-   - 常見問題包括文件路徑不正確以及嘗試從圖像等非文字元素中提取。
-4. **Aspose.PDF 可以與其他 Java 程式庫一起使用嗎？**
-   - 是的，它與各種 Java 框架和庫很好地整合以增強功能。
-5. **在哪裡可以找到更多有關使用 Aspose.PDF 的資源？**
-   - 訪問 [Aspose PDF文檔](https://reference.aspose.com/pdf/java/) 以獲得全面的指南和 API 參考。
+**我可以免費使用 Aspose.PDF 嗎？**  
+是的，您可以先免費試用。對於擴充功能，請考慮取得臨時或完整許可證。
+
+**如何處理加密的 PDF？**  
+確保 PDF 沒有受密碼保護，或提供解密憑證（如果有）。
+
+**擷取文字時有哪些常見問題？**  
+常見問題包括文件路徑不正確以及嘗試從圖像等非文字元素中提取。
+
+**Aspose.PDF 可以與其他 Java 程式庫一起使用嗎？**  
+是的，它與各種 Java 框架和庫很好地整合以增強功能。
+
+**在哪裡可以找到更多有關使用 Aspose.PDF 的資源？**  
+訪問 [Aspose PDF文檔](https://reference.aspose.com/pdf/java/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件**： [Aspose PDF Java 參考](https://reference.aspose.com/pdf/java/)

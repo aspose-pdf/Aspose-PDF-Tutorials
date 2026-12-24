@@ -103,16 +103,22 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.PDF for
 - Fedezzen fel további funkciókat, például jegyzetek vagy digitális aláírások hozzáadását.
 **Cselekvésre ösztönzés**Próbáld ki ezt a megoldást a következő Java projektedben, és tapasztald meg az Aspose.PDF for Java automatizálásának erejét!
 ## GYIK szekció
-1. **Mi az Aspose.PDF Java-hoz?**
-   - Egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását Java alkalmazásokban.
-2. **Hogyan szerezhetek licencet a teljes funkcionalitáshoz?**
-   - Vásároljon vagy igényeljen ideiglenes licencet az Aspose weboldalán keresztül.
-3. **Módosíthatok más típusú űrlapmezőket is a szövegdobozokon kívül?**
-   - Igen, a jelölőnégyzeteket, választógombokat és legördülő listákat is hasonló módszerekkel módosíthatja.
-4. **Milyen gyakori problémák merülnek fel PDF-ek Aspose.PDF segítségével történő módosításakor?**
-   - Győződjön meg arról, hogy a PDF fájlja nincs titkosítva vagy módosítások ellen védve; ellenőrizze a verziók kompatibilitását.
-5. **Hol találok további forrásokat az Aspose.PDF Java nyelven történő használatáról?**
-   - Látogass el a hivatalos dokumentációs és támogatási fórumra az átfogó útmutatókért és közösségi beszélgetésekért.
+
+**Mi az Aspose.PDF Java-hoz?**  
+Egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását Java alkalmazásokban.
+
+**Hogyan szerezhetek licencet a teljes funkcionalitáshoz?**  
+Vásároljon vagy igényeljen ideiglenes licencet az Aspose weboldalán keresztül.
+
+**Módosíthatok más típusú űrlapmezőket is a szövegdobozokon kívül?**  
+Igen, a jelölőnégyzeteket, választógombokat és legördülő listákat is hasonló módszerekkel módosíthatja.
+
+**Milyen gyakori problémák merülnek fel PDF-ek Aspose.PDF segítségével történő módosításakor?**  
+Győződjön meg arról, hogy a PDF fájlja nincs titkosítva vagy módosítások ellen védve; ellenőrizze a verziók kompatibilitását.
+
+**Hol találok további forrásokat az Aspose.PDF Java nyelven történő használatáról?**  
+Látogass el a hivatalos dokumentációs és támogatási fórumra az átfogó útmutatókért és közösségi beszélgetésekért.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)
 - [Letöltés](https://releases.aspose.com/pdf/java/)

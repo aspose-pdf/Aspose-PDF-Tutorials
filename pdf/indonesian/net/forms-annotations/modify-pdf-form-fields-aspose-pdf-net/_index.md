@@ -132,16 +132,22 @@ Dengan menguasai Aspose.PDF .NET untuk memodifikasi bidang formulir PDF, Anda da
 
 **Langkah Berikutnya**: Coba integrasikan solusi ini ke aplikasi yang lebih besar atau jelajahi fitur tambahan seperti menggabungkan PDF atau menambahkan keamanan.
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka lengkap untuk mengelola berkas PDF secara terprogram dalam lingkungan .NET.
-2. **Dapatkah saya menggunakan Aspose.PDF di Linux atau macOS?**
-   - Ya, melalui kompatibilitas .NET Core, memungkinkan pengembangan lintas-platform.
-3. **Bagaimana cara menangani kesalahan saat memodifikasi kolom formulir?**
-   - Terapkan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan dengan baik untuk debugging.
-4. **Apakah ada batasan jumlah bidang formulir yang dapat saya ubah?**
-   - Tidak ada batasan yang tegas; kinerja dapat bervariasi berdasarkan sumber daya sistem.
-5. **Bisakah Aspose.PDF menangani PDF yang terenkripsi?**
-   - Ya, asalkan Anda memiliki akses ke kunci dekripsi atau kata sandi.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka lengkap untuk mengelola berkas PDF secara terprogram dalam lingkungan .NET.
+
+**Dapatkah saya menggunakan Aspose.PDF di Linux atau macOS?**  
+Ya, melalui kompatibilitas .NET Core, memungkinkan pengembangan lintas-platform.
+
+**Bagaimana cara menangani kesalahan saat memodifikasi kolom formulir?**  
+Terapkan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan dengan baik untuk debugging.
+
+**Apakah ada batasan jumlah bidang formulir yang dapat saya ubah?**  
+Tidak ada batasan yang tegas; kinerja dapat bervariasi berdasarkan sumber daya sistem.
+
+**Bisakah Aspose.PDF menangani PDF yang terenkripsi?**  
+Ya, asalkan Anda memiliki akses ke kunci dekripsi atau kata sandi.
+
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Unduh Aspose.PDF untuk .NET](https://releases.aspose.com/pdf/net/)

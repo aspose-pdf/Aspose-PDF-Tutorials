@@ -162,16 +162,21 @@ In this tutorial, you've learned how to add stamps and configure document proper
 Next steps could include exploring other document manipulation capabilities like merging, splitting, or securing PDFs.
 
 ## FAQ Section
-1. **What is the best way to handle large PDF files with Aspose.PDF?**
-   - Utilize efficient memory management practices and process documents in batches if possible.
-2. **Can I use Aspose.PDF for commercial projects?**
-   - Yes, after obtaining a proper license from Aspose.
-3. **How do I rotate a stamp to different angles?**
-   - Use the `Rotation` enum with options like `on90`, `on180`, or `on270`.
-4. **Is it possible to add stamps on multiple pages?**
-   - Absolutely, create and configure additional `PdfPageStamp` objects for each page.
-5. **What if I encounter errors during installation?**
-   - Ensure your development environment is compatible with Aspose.PDF and check the NuGet package manager for specific version requirements.
+
+**What is the best way to handle large PDF files with Aspose.PDF?**  
+Utilize efficient memory management practices and process documents in batches if possible.
+
+**Can I use Aspose.PDF for commercial projects?**  
+Yes, after obtaining a proper license from Aspose.
+
+**How do I rotate a stamp to different angles?**  
+Use the `Rotation` enum with options like `on90`, `on180`, or `on270`.
+
+**Is it possible to add stamps on multiple pages?**  
+Absolutely, create and configure additional `PdfPageStamp` objects for each page.
+
+**What if I encounter errors during installation?**  
+Ensure your development environment is compatible with Aspose.PDF and check the NuGet package manager for specific version requirements.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/).

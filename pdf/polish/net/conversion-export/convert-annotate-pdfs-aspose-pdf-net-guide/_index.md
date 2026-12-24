@@ -178,5 +178,6 @@ Nauczyłeś się, jak konwertować pliki PDF na obrazy i wyróżniać tekst za p
 Kolejne kroki mogą obejmować eksplorację dodatkowych funkcjonalności udostępnianych przez Aspose.PDF, takich jak edycja zawartości PDF lub scalanie wielu dokumentów.
 
 ## Sekcja FAQ
-1. **Czy mogę przekonwertować wszystkie strony pliku PDF na obrazy?**
-   Tak, przejrzyj każdą stronę i zastosuj proces konwersji, aby wyodrębnić obrazy z każdej strony.
+
+**Czy mogę przekonwertować wszystkie strony pliku PDF na obrazy?**  
+Tak, przejrzyj każdą stronę i zastosuj proces konwersji, aby wyodrębnić obrazy z każdej strony.

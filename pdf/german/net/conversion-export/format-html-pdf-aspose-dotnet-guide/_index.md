@@ -97,16 +97,22 @@ Sie haben gelernt, wie Sie HTML-Strings in Ihren PDF-Dokumenten mit Aspose.PDF f
 - Integrieren Sie diese Funktion in Ihre vorhandenen Anwendungen und testen Sie ihr Potenzial.
 **Aufruf zum Handeln:** Führen Sie diese Schritte noch heute durch, um zu sehen, wie Aspose.PDF Ihre PDF-Verarbeitungsfunktionen verbessern kann!
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine robuste Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien in .NET-Anwendungen zu erstellen, zu ändern und zu konvertieren.
-2. **Wie installiere ich Aspose.PDF in meinem Projekt?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die oben angegebenen .NET-CLI-Befehle, um es zu Ihrer Lösung hinzuzufügen.
-3. **Kann ich mit HtmlFragment benutzerdefinierte Schriftarten verwenden?**
-   - Ja, solange sie auf Ihrem System zugänglich sind und korrekt referenziert werden mit `FontRepository.FindFont()`.
-4. **Welche Fehler treten häufig beim Formatieren von HTML in PDFs auf?**
-   - Nicht unterstützte HTML-Tags oder CSS-Eigenschaften werden möglicherweise nicht korrekt dargestellt. Informationen zu unterstützten Funktionen finden Sie in der Dokumentation von Aspose.PDF.
-5. **Fallen für die Nutzung von Aspose.PDF Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar, für den produktiven Einsatz ist jedoch eine Lizenz erforderlich. Erwägen Sie den Erwerb einer temporären oder Volllizenz von der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
+
+**Was ist Aspose.PDF für .NET?**  
+Eine robuste Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien in .NET-Anwendungen zu erstellen, zu ändern und zu konvertieren.
+
+**Wie installiere ich Aspose.PDF in meinem Projekt?**  
+Verwenden Sie den NuGet-Paket-Manager oder die oben angegebenen .NET-CLI-Befehle, um es zu Ihrer Lösung hinzuzufügen.
+
+**Kann ich mit HtmlFragment benutzerdefinierte Schriftarten verwenden?**  
+Ja, solange sie auf Ihrem System zugänglich sind und korrekt referenziert werden mit `FontRepository.FindFont()`.
+
+**Welche Fehler treten häufig beim Formatieren von HTML in PDFs auf?**  
+Nicht unterstützte HTML-Tags oder CSS-Eigenschaften werden möglicherweise nicht korrekt dargestellt. Informationen zu unterstützten Funktionen finden Sie in der Dokumentation von Aspose.PDF.
+
+**Fallen für die Nutzung von Aspose.PDF Kosten an?**  
+Eine kostenlose Testversion ist verfügbar, für den produktiven Einsatz ist jedoch eine Lizenz erforderlich. Erwägen Sie den Erwerb einer temporären oder Volllizenz von der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)
 - **Herunterladen:** [Neuerscheinungen](https://releases.aspose.com/pdf/net/)

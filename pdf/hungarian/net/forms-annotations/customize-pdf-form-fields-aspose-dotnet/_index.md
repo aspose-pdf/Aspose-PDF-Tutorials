@@ -142,16 +142,21 @@ Az útmutató követésével megtanultad, hogyan használhatod hatékonyan az As
 Próbáld ki ezeket a technikákat a következő projektedben, és nézd meg, hogyan javíthatják a PDF-fájljaid minőségét!
 
 ## GYIK szekció
-1. **Alkalmazhatok stílusokat egyszerre az összes mezőre?**
-   - Igen, iterálja át az űrlapmezőket a következővel: `form.FormFields` és a beállításokat egyenként alkalmazza.
-2. **Hogyan kezeljem a hibákat az Aspose.PDF fájlban?**
-   - Használj try-catch blokkokat a kódod körül a kivételek elkapására és naplózására hibakeresés céljából.
-3. **Van-e korlátozás a testreszabások számára?**
-   - Bár a gyakorlati korlátok a fájlmérettől és a rendszer erőforrásaitól függenek, az Aspose.PDF elég robusztus a széleskörű testreszabáshoz.
-4. **Mi van, ha segítségre van szükségem, vagy konkrét kérdéseim vannak?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) hogy kérdéseket tegyen fel és megossza tapasztalatait.
-5. **Automatizálhatók ezek a testreszabások kötegelt feldolgozás során?**
-   - Abszolút! Az Aspose.PDF támogatja a kötegelt műveleteket, így ideális több fájl egyidejű feldolgozására.
+
+**Alkalmazhatok stílusokat egyszerre az összes mezőre?**  
+Igen, iterálja át az űrlapmezőket a következővel: `form.FormFields` és a beállításokat egyenként alkalmazza.
+
+**Hogyan kezeljem a hibákat az Aspose.PDF fájlban?**  
+Használj try-catch blokkokat a kódod körül a kivételek elkapására és naplózására hibakeresés céljából.
+
+**Van-e korlátozás a testreszabások számára?**  
+Bár a gyakorlati korlátok a fájlmérettől és a rendszer erőforrásaitól függenek, az Aspose.PDF elég robusztus a széleskörű testreszabáshoz.
+
+**Mi van, ha segítségre van szükségem, vagy konkrét kérdéseim vannak?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) hogy kérdéseket tegyen fel és megossza tapasztalatait.
+
+**Automatizálhatók ezek a testreszabások kötegelt feldolgozás során?**  
+Abszolút! Az Aspose.PDF támogatja a kötegelt műveleteket, így ideális több fájl egyidejű feldolgozására.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -172,20 +172,20 @@ Je hebt nu geleerd hoe je lijnannotaties maakt met Aspose.PDF voor .NET. Door de
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik een van de pakketbeheerders zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik een van de pakketbeheerders zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik lijnkleuren en -stijlen aanpassen?**
-   - Ja, eigenschappen zoals `LineColor` En `Dash` volledige aanpassing mogelijk maken.
+**Kan ik lijnkleuren en -stijlen aanpassen?**  
+Ja, eigenschappen zoals `LineColor` En `Dash` volledige aanpassing mogelijk maken.
 
-3. **Wat zijn enkele toepassingsgevallen voor annotaties?**
-   - Met aantekeningen kunt u tekst markeren, lijnen tekenen of opmerkingen toevoegen aan PDF's.
+**Wat zijn enkele toepassingsgevallen voor annotaties?**  
+Met aantekeningen kunt u tekst markeren, lijnen tekenen of opmerkingen toevoegen aan PDF's.
 
-4. **Hoe regel ik de licentie voor Aspose.PDF?**
-   - Verkrijg een tijdelijke of volledige licentie van de [Aspose-website](https://purchase.aspose.com/buy).
+**Hoe regel ik de licentie voor Aspose.PDF?**  
+Verkrijg een tijdelijke of volledige licentie van de [Aspose-website](https://purchase.aspose.com/buy).
 
-5. **Wat moet ik doen als mijn aantekeningen niet correct worden weergegeven?**
-   - Zorg ervoor dat uw coördinaten en eigenschappen correct zijn ingesteld. Controleer of er uitzonderingen zijn in de console.
+**Wat moet ik doen als mijn aantekeningen niet correct worden weergegeven?**  
+Zorg ervoor dat uw coördinaten en eigenschappen correct zijn ingesteld. Controleer of er uitzonderingen zijn in de console.
 
 ## Bronnen
 

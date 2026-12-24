@@ -149,20 +149,20 @@ W kolejnym kroku rozważ zbadanie bardziej zaawansowanych funkcji, takich jak pr
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF w systemie Linux?**
-   Do uruchamiania aplikacji zawierających Aspose.PDF można używać środowiska .NET Core, które jest wieloplatformowe.
+**Jak zainstalować Aspose.PDF w systemie Linux?**  
+Do uruchamiania aplikacji zawierających Aspose.PDF można używać środowiska .NET Core, które jest wieloplatformowe.
 
-2. **Czy mogę pobrać wartości ze wszystkich pól formularza jednocześnie?**
-   Tak, powtórz pola używając `pdfForm.FieldNames` i stosować podobne techniki w każdej dziedzinie.
+**Czy mogę pobrać wartości ze wszystkich pól formularza jednocześnie?**  
+Tak, powtórz pola używając `pdfForm.FieldNames` i stosować podobne techniki w każdej dziedzinie.
 
-3. **Co zrobić, jeśli mój formularz PDF ma zagnieżdżone lub złożone struktury?**
-   Użyj zaawansowanych metod zapytań udostępnianych przez Aspose.PDF, aby poruszać się po takich zawiłościach.
+**Co zrobić, jeśli mój formularz PDF ma zagnieżdżone lub złożone struktury?**  
+Użyj zaawansowanych metod zapytań udostępnianych przez Aspose.PDF, aby poruszać się po takich zawiłościach.
 
-4. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   Najpierw musisz odszyfrować dokument za pomocą `pdfForm.Decrypt("password")`.
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Najpierw musisz odszyfrować dokument za pomocą `pdfForm.Decrypt("password")`.
 
-5. **Czy istnieje sposób na aktualizację wartości pól formularza za pomocą Aspose.PDF?**
-   Zdecydowanie, użyj metod takich jak `pdfForm.SetField("field_name", "new_value")` aby zmodyfikować istniejące pola.
+**Czy istnieje sposób na aktualizację wartości pól formularza za pomocą Aspose.PDF?**  
+Zdecydowanie, użyj metod takich jak `pdfForm.SetField("field_name", "new_value")` aby zmodyfikować istniejące pola.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

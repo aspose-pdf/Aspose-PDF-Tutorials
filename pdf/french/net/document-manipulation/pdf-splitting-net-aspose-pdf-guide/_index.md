@@ -121,16 +121,21 @@ Vous maîtrisez désormais l'art du fractionnement de PDF avec Aspose.PDF dans .
 Prêt à améliorer vos compétences en gestion documentaire ? Adoptez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Puis-je diviser des PDF sans licence complète ?**
-   - Oui, en utilisant une version d'essai gratuite, mais avec certaines limitations.
-2. **Comment gérer les erreurs lors des opérations de flux de fichiers ?**
-   - Utilisez les blocs try-catch pour gérer les exceptions avec élégance.
-3. **Que se passe-t-il si mon application plante lors du traitement de fichiers volumineux ?**
-   - Optimisez l'utilisation de la mémoire en traitant par blocs ou en augmentant la taille des tampons.
-4. **Est-il possible de diviser des PDF en pages non consécutives ?**
-   - Oui, en utilisant des méthodes comme `Extract` avec des numéros de page spécifiques.
-5. **Comment intégrer Aspose.PDF avec d'autres systèmes ?**
-   - Utilisez sa compatibilité API pour vous connecter aux bases de données et aux services Web.
+
+**Puis-je diviser des PDF sans licence complète ?**  
+Oui, en utilisant une version d'essai gratuite, mais avec certaines limitations.
+
+**Comment gérer les erreurs lors des opérations de flux de fichiers ?**  
+Utilisez les blocs try-catch pour gérer les exceptions avec élégance.
+
+**Que se passe-t-il si mon application plante lors du traitement de fichiers volumineux ?**  
+Optimisez l'utilisation de la mémoire en traitant par blocs ou en augmentant la taille des tampons.
+
+**Est-il possible de diviser des PDF en pages non consécutives ?**  
+Oui, en utilisant des méthodes comme `Extract` avec des numéros de page spécifiques.
+
+**Comment intégrer Aspose.PDF avec d'autres systèmes ?**  
+Utilisez sa compatibilité API pour vous connecter aux bases de données et aux services Web.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

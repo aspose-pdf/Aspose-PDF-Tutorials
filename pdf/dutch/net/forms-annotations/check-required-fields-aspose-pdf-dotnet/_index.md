@@ -132,16 +132,20 @@ Voor verdere verkenning kunt u ook dieper ingaan op andere functies van Aspose.P
 
 ## FAQ-sectie
 
-1. **Wat is het doel van het controleren van verplichte velden in PDF's?**
-   - Zorgt ervoor dat alle benodigde informatie is verstrekt voordat het formulier wordt ingediend.
-2. **Kan ik Aspose.PDF gebruiken met elke .NET-versie?**
-   - Ja, het ondersteunt meerdere versies, waaronder .NET Framework en .NET Core/5+.
-3. **Hoe ga ik om met fouten bij het laden van een PDF-document?**
-   - Gebruik try-catch-blokken om uitzonderingen tijdens bestandsbewerkingen op een elegante manier te beheren.
-4. **Is er een limiet aan het aantal velden dat kan worden gecontroleerd?**
-   - Nee, u kunt zoveel velden aanvinken als er in uw PDF-formulier aanwezig zijn.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF voor .NET?**
-   - Ontdek de [officiële documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en voorbeelden.
+**Wat is het doel van het controleren van verplichte velden in PDF's?**  
+Zorgt ervoor dat alle benodigde informatie is verstrekt voordat het formulier wordt ingediend.
+
+**Kan ik Aspose.PDF gebruiken met elke .NET-versie?**  
+Ja, het ondersteunt meerdere versies, waaronder .NET Framework en .NET Core/5+.
+
+**Hoe ga ik om met fouten bij het laden van een PDF-document?**  
+Gebruik try-catch-blokken om uitzonderingen tijdens bestandsbewerkingen op een elegante manier te beheren.
+
+**Is er een limiet aan het aantal velden dat kan worden gecontroleerd?**  
+Nee, u kunt zoveel velden aanvinken als er in uw PDF-formulier aanwezig zijn.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF voor .NET?**  
+Ontdek de [officiële documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/pdf/net/

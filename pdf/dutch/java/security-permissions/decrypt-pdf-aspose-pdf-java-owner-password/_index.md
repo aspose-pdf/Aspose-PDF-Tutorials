@@ -157,16 +157,20 @@ Ontdek de extra functies van de Aspose.PDF-bibliotheek of overweeg om deze oplos
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met onjuiste wachtwoorden in mijn code?**
-   - Implementeer uitzonderingsafhandeling rondom de `Document` constructor om te beheren `IncorrectPasswordException`.
-2. **Kan ik PDF's zonder wachtwoord decoderen met Aspose.PDF?**
-   - Ja, als de PDF niet versleuteld of al toegankelijk is.
-3. **Wat moet ik doen als het decoderen mislukt vanwege een beschadigd bestand?**
-   - Controleer de integriteit van uw PDF-bestanden en zorg ervoor dat ze niet beschadigd zijn voordat u ze opnieuw probeert te decoderen.
-4. **Is er ondersteuning voor het decoderen van meerdere PDF's in een batchproces?**
-   - Ja, u kunt door een verzameling PDF-bestanden heen loopen en dezelfde ontsleutelingslogica sequentieel toepassen.
-5. **Hoe kan ik grootschalige documentverwerking efficiënt aanpakken?**
-   - Overweeg parallelle verwerkingstechnieken en optimaliseer de instellingen van uw Java-omgeving om de prestaties te verbeteren.
+**Hoe ga ik om met onjuiste wachtwoorden in mijn code?**  
+Implementeer uitzonderingsafhandeling rondom de `Document` constructor om te beheren `IncorrectPasswordException`.
+
+**Kan ik PDF's zonder wachtwoord decoderen met Aspose.PDF?**  
+Ja, als de PDF niet versleuteld of al toegankelijk is.
+
+**Wat moet ik doen als het decoderen mislukt vanwege een beschadigd bestand?**  
+Controleer de integriteit van uw PDF-bestanden en zorg ervoor dat ze niet beschadigd zijn voordat u ze opnieuw probeert te decoderen.
+
+**Is er ondersteuning voor het decoderen van meerdere PDF's in een batchproces?**  
+Ja, u kunt door een verzameling PDF-bestanden heen loopen en dezelfde ontsleutelingslogica sequentieel toepassen.
+
+**Hoe kan ik grootschalige documentverwerking efficiënt aanpakken?**  
+Overweeg parallelle verwerkingstechnieken en optimaliseer de instellingen van uw Java-omgeving om de prestaties te verbeteren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/java/)

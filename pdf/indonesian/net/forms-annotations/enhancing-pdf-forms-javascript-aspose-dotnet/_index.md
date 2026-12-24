@@ -124,20 +124,21 @@ Jelajahi fitur tambahan yang ditawarkan oleh Aspose.PDF untuk penyesuaian dan ot
 Cobalah menerapkan teknik ini dalam proyek Anda untuk melihat bagaimana teknik ini dapat meningkatkan alur kerja PDF Anda!
 
 ## Bagian FAQ
-1. **Dapatkah saya menerapkan tindakan JavaScript ke semua kolom formulir?**
-   - Ya, Anda dapat menerapkan tindakan JavaScript ke bidang formulir apa pun dengan mengambilnya menggunakan namanya dan mengatur tindakan yang sesuai.
 
-2. **Apa sajakah kasus penggunaan umum JavaScript dalam PDF?**
-   - Kasus penggunaan umum meliputi validasi input, perhitungan dinamis, dan pemformatan bersyarat.
+**Dapatkah saya menerapkan tindakan JavaScript ke semua kolom formulir?**  
+Ya, Anda dapat menerapkan tindakan JavaScript ke bidang formulir apa pun dengan mengambilnya menggunakan namanya dan mengatur tindakan yang sesuai.
 
-3. **Bagaimana cara menangani kesalahan saat menyiapkan tindakan JavaScript?**
-   - Periksa kesalahan sintaksis dalam skrip Anda dan pastikan nama bidang sama persis dengan nama dalam dokumen.
+**Apa sajakah kasus penggunaan umum JavaScript dalam PDF?**  
+Kasus penggunaan umum meliputi validasi input, perhitungan dinamis, dan pemformatan bersyarat.
 
-4. **Apakah mungkin untuk mengintegrasikan Aspose.PDF dengan sistem lain?**
-   - Ya, Aspose.PDF dapat diintegrasikan dengan berbagai sistem seperti basis data atau alat CRM untuk menyederhanakan pemrosesan data.
+**Bagaimana cara menangani kesalahan saat menyiapkan tindakan JavaScript?**  
+Periksa kesalahan sintaksis dalam skrip Anda dan pastikan nama bidang sama persis dengan nama dalam dokumen.
 
-5. **Apa cara terbaik untuk mengelola kinerja saat bekerja dengan PDF berukuran besar?**
-   - Manajemen memori yang efisien dan mengoptimalkan eksekusi skrip adalah kunci untuk mempertahankan kinerja dengan dokumen besar.
+**Apakah mungkin untuk mengintegrasikan Aspose.PDF dengan sistem lain?**  
+Ya, Aspose.PDF dapat diintegrasikan dengan berbagai sistem seperti basis data atau alat CRM untuk menyederhanakan pemrosesan data.
+
+**Apa cara terbaik untuk mengelola kinerja saat bekerja dengan PDF berukuran besar?**  
+Manajemen memori yang efisien dan mengoptimalkan eksekusi skrip adalah kunci untuk mempertahankan kinerja dengan dokumen besar.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

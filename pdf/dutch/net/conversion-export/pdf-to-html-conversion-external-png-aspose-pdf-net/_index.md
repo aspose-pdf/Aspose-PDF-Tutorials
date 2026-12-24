@@ -138,20 +138,20 @@ De volgende stappen zijn het experimenteren met verschillende configuraties of h
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere PDF's tegelijk converteren?**
-   - Ja, door een lijst met bestanden te doorlopen en dezelfde conversielogica op elk bestand toe te passen.
-   
-2. **Wat moet ik doen als mijn afbeeldingen niet correct worden geladen in HTML?**
-   - Controleer de bestandspaden en zorg dat externe PNG-bestanden toegankelijk zijn vanuit uw HTML-uitvoermap.
+**Kan ik meerdere PDF's tegelijk converteren?**  
+Ja, door een lijst met bestanden te doorlopen en dezelfde conversielogica op elk bestand toe te passen.
 
-3. **Hoe kan ik de tekstopmaak behouden tijdens de conversie?**
-   - Gebruik `FixedLayout` om de opmaak van de tekst consistent te houden met de originele PDF.
+**Wat moet ik doen als mijn afbeeldingen niet correct worden geladen in HTML?**  
+Controleer de bestandspaden en zorg dat externe PNG-bestanden toegankelijk zijn vanuit uw HTML-uitvoermap.
 
-4. **Is deze methode geschikt voor alle soorten PDF's?**
-   - Hoewel dit voor de meeste documenten prima werkt, zijn er bij zeer complexe lay-outs mogelijk extra aanpassingen nodig.
+**Hoe kan ik de tekstopmaak behouden tijdens de conversie?**  
+Gebruik `FixedLayout` om de opmaak van de tekst consistent te houden met de originele PDF.
 
-5. **Kan ik Aspose.PDF zonder licentie gebruiken?**
-   - Ja, maar u loopt dan tegen beperkingen aan, zoals watermerken en beperkingen voor proefversies.
+**Is deze methode geschikt voor alle soorten PDF's?**  
+Hoewel dit voor de meeste documenten prima werkt, zijn er bij zeer complexe lay-outs mogelijk extra aanpassingen nodig.
+
+**Kan ik Aspose.PDF zonder licentie gebruiken?**  
+Ja, maar u loopt dan tegen beperkingen aan, zoals watermerken en beperkingen voor proefversies.
 
 ## Bronnen
 

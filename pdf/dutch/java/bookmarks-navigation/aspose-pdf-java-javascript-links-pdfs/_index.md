@@ -197,20 +197,20 @@ Klaar om een stap verder te gaan? Integreer deze interactieve PDF’s in webport
 
 ## Veelgestelde vragen
 
-1. **Wat is Aspose.PDF voor Java?**  
-   - Aspose.PDF voor Java is een uitgebreide bibliotheek die het maken, wijzigen en interactief maken van PDF‑documenten mogelijk maakt met Java‑code.
+**Wat is Aspose.PDF voor Java?**  
+Aspose.PDF voor Java is een uitgebreide bibliotheek die het maken, wijzigen en interactief maken van PDF‑documenten mogelijk maakt met Java‑code.
 
-2. **Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**  
-   - Ja, een gratis proefversie werkt in evaluatiemodus maar voegt een watermerk toe en beperkt enkele functies.
+**Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**  
+Ja, een gratis proefversie werkt in evaluatiemodus maar voegt een watermerk toe en beperkt enkele functies.
 
-3. **Hoe voeg ik meerdere JavaScript‑acties toe aan één PDF‑pagina?**  
-   - Maak afzonderlijke `Rectangle`‑objecten voor elk gebied en roep `createJavaScriptLink` aan voor elke rechthoek.
+**Hoe voeg ik meerdere JavaScript‑acties toe aan één PDF‑pagina?**  
+Maak afzonderlijke `Rectangle`‑objecten voor elk gebied en roep `createJavaScriptLink` aan voor elke rechthoek.
 
-4. **Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.PDF?**  
-   - Grote PDF’s kunnen veel geheugen verbruiken; gebruik `optimizeResources()` en houd JavaScript kort om bestandsgrootte‑bloat te voorkomen.
+**Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.PDF?**  
+Grote PDF’s kunnen veel geheugen verbruiken; gebruik `optimizeResources()` en houd JavaScript kort om bestandsgrootte‑bloat te voorkomen.
 
-5. **Waar vind ik meer geavanceerde Aspose.PDF‑voorbeelden?**  
-   - De officiële documentatie en code‑samples bieden diepere inzichten in formulierverwerking, digitale handtekeningen en PDF/A‑conversie.
+**Waar vind ik meer geavanceerde Aspose.PDF‑voorbeelden?**  
+De officiële documentatie en code‑samples bieden diepere inzichten in formulierverwerking, digitale handtekeningen en PDF/A‑conversie.
 
 ## Bronnen
 

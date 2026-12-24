@@ -127,16 +127,21 @@ PDF-fájlokkal, különösen a nagyméretűekkel végzett munka során vegye fig
 Most már szilárd alapokkal rendelkezik az Aspose.PDF for Java használatához PDF-mezők szerkesztéséhez. Ez a hatékony könyvtár leegyszerűsíti az összetett feladatokat, így kiváló választás a PDF-dokumentumok programozott kezeléséhez. Fedezzen fel további funkciókat, mint például a dokumentumkonvertálás vagy a digitális aláírás integrációja, miközben folytatja az Aspose.PDF for Java használatát.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek egyszerre több szövegmezőt?**
-   - Hurok végig a `getFields()` listát, mindegyiket a következőre cserélve `TextBoxField` szükség szerint.
-2. **Mi van, ha a PDF-ben nincs a megadott nevű mező?**
-   - Győződjön meg róla, hogy a mező neve pontosan megegyezik, különben hibaüzenetet kap. `null`Hibakezelést kell bevezetni az ilyen esetek szabályos kezeléséhez.
-3. **Használhatom az Aspose.PDF-et Java-ban kereskedelmi alkalmazásokban?**
-   - Igen, miután megvásárolta az Aspose licencét. Ideiglenes próbaverzió használható a fejlesztés során.
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Fontold meg az Aspose által biztosított streaming API-k használatát a dokumentumok feldolgozásához anélkül, hogy azok teljesen a memóriába töltődnének.
-5. **Vannak támogatások más típusú űrlapmezőkhöz, például jelölőnégyzetekhez vagy választógombokhoz?**
-   - Igen, hasonló osztályok léteznek a különböző mezőtípusokhoz (`CheckBoxField`, `RadioButtonField`), ami lehetővé teszi ezek manipulálását is.
+
+**Hogyan kezelhetek egyszerre több szövegmezőt?**  
+Hurok végig a `getFields()` listát, mindegyiket a következőre cserélve `TextBoxField` szükség szerint.
+
+**Mi van, ha a PDF-ben nincs a megadott nevű mező?**  
+Győződjön meg róla, hogy a mező neve pontosan megegyezik, különben hibaüzenetet kap. `null`Hibakezelést kell bevezetni az ilyen esetek szabályos kezeléséhez.
+
+**Használhatom az Aspose.PDF-et Java-ban kereskedelmi alkalmazásokban?**  
+Igen, miután megvásárolta az Aspose licencét. Ideiglenes próbaverzió használható a fejlesztés során.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Fontold meg az Aspose által biztosított streaming API-k használatát a dokumentumok feldolgozásához anélkül, hogy azok teljesen a memóriába töltődnének.
+
+**Vannak támogatások más típusú űrlapmezőkhöz, például jelölőnégyzetekhez vagy választógombokhoz?**  
+Igen, hasonló osztályok léteznek a különböző mezőtípusokhoz (`CheckBoxField`, `RadioButtonField`), ami lehetővé teszi ezek manipulálását is.
 
 ## Erőforrás
 Részletesebb információkért és további segítségért:

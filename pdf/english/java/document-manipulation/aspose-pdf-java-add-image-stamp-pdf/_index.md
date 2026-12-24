@@ -172,20 +172,20 @@ Ready to try it out? Apply these techniques to your projects and elevate your PD
 
 ## FAQ Section
 
-1. **How do I customize the image stamp's appearance further?**
-   - Explore more configuration options such as border styles, color adjustments, and alignment settings.
+**How do I customize the image stamp's appearance further?**  
+Explore more configuration options such as border styles, color adjustments, and alignment settings.
 
-2. **Can I apply multiple stamps in one go?**
-   - Yes, iterate through pages and add various stamps to each as needed.
+**Can I apply multiple stamps in one go?**  
+Yes, iterate through pages and add various stamps to each as needed.
 
-3. **What if my PDF files are very large?**
-   - Consider processing them in chunks or using Aspose's memory-efficient methods.
+**What if my PDF files are very large?**  
+Consider processing them in chunks or using Aspose's memory-efficient methods.
 
-4. **Is there a limit on the number of image stamps I can use?**
-   - No inherent limit, but performance may vary with document size and complexity.
+**Is there a limit on the number of image stamps I can use?**  
+No inherent limit, but performance may vary with document size and complexity.
 
-5. **How do I handle exceptions during stamping?**
-   - Implement proper exception handling to capture and resolve issues like file access errors or invalid paths.
+**How do I handle exceptions during stamping?**  
+Implement proper exception handling to capture and resolve issues like file access errors or invalid paths.
 
 ## Resources
 

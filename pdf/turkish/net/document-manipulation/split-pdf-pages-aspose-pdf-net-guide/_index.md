@@ -95,16 +95,21 @@ PDF'lerle çalışırken performansı en iyi duruma getirmek için:
 Bu kılavuz, Aspose.PDF for .NET kullanarak PDF sayfalarını verimli bir şekilde bölmeniz için gereken araçları sağlar. Bu işlevsellik belge yönetimini geliştirir ve içerik dağıtımında esneklik sunar. Bir sonraki adımınız olarak Aspose.PDF'nin daha gelişmiş özelliklerini keşfetmeyi veya veritabanları veya web uygulamaları gibi diğer sistemlerle entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'i kullanmak için minimum gereksinimler nelerdir?**
-   - Projenizde uyumlu bir .NET ortamının ve Aspose.PDF kütüphanesinin yüklü olması gerekmektedir.
-2. **Üretim amaçlı kullanım için lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) lisans satın almak.
-3. **Aspose.PDF, PDF'leri herhangi bir başlangıç noktasından bölebilir mi?**
-   - Evet, `SplitToEnd` yöntemi herhangi bir başlangıç sayfasını belirtmenize olanak tanır.
-4. **Bölme işleminden sonra çıktı dosyam boşsa ne yapmalıyım?**
-   - Giriş yollarının doğru olduğundan ve yeterli disk alanının mevcut olduğundan emin olun.
-5. **Aspose.PDF for .NET'te PDF boyutunda sınırlama var mı?**
-   - Daha büyük belgeler daha fazla bellek ve işlem gücü gerektirebilir, ancak açık bir boyut sınırı yoktur.
+
+**Aspose.PDF for .NET'i kullanmak için minimum gereksinimler nelerdir?**  
+Projenizde uyumlu bir .NET ortamının ve Aspose.PDF kütüphanesinin yüklü olması gerekmektedir.
+
+**Üretim amaçlı kullanım için lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) lisans satın almak.
+
+**Aspose.PDF, PDF'leri herhangi bir başlangıç noktasından bölebilir mi?**  
+Evet, `SplitToEnd` yöntemi herhangi bir başlangıç sayfasını belirtmenize olanak tanır.
+
+**Bölme işleminden sonra çıktı dosyam boşsa ne yapmalıyım?**  
+Giriş yollarının doğru olduğundan ve yeterli disk alanının mevcut olduğundan emin olun.
+
+**Aspose.PDF for .NET'te PDF boyutunda sınırlama var mı?**  
+Daha büyük belgeler daha fazla bellek ve işlem gücü gerektirebilir, ancak açık bir boyut sınırı yoktur.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

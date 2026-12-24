@@ -142,16 +142,21 @@ Vous maîtrisez l'ajout d'une table des matières aux PDF avec Aspose.PDF pour .
 Prêt à l'essayer ? Consultez les ressources ci-dessous pour plus d'informations.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF .NET ?**
-   - Une bibliothèque complète pour la manipulation de PDF dans les applications .NET.
-2. **Puis-je ajouter une table des matières à un document de plusieurs pages ?**
-   - Oui, en suivant ce guide, vous pouvez insérer une page de table des matières au début de n'importe quel PDF multipage.
-3. **Comment gérer les autorisations lors de l’enregistrement de fichiers ?**
-   - Assurez-vous que votre application dispose d’un accès en écriture au répertoire de sortie spécifié dans le code.
-4. **Existe-t-il une limite au nombre de titres que je peux ajouter à la table des matières ?**
-   - Non, vous pouvez ajouter autant de titres que nécessaire, bien que les performances puissent varier avec des documents très volumineux.
-5. **Que faire si mon PDF est protégé par un mot de passe ?**
-   - Déverrouillez-le d'abord à l'aide des fonctionnalités de décryptage d'Aspose.PDF avant d'apporter des modifications.
+
+**Qu'est-ce qu'Aspose.PDF .NET ?**  
+Une bibliothèque complète pour la manipulation de PDF dans les applications .NET.
+
+**Puis-je ajouter une table des matières à un document de plusieurs pages ?**  
+Oui, en suivant ce guide, vous pouvez insérer une page de table des matières au début de n'importe quel PDF multipage.
+
+**Comment gérer les autorisations lors de l’enregistrement de fichiers ?**  
+Assurez-vous que votre application dispose d’un accès en écriture au répertoire de sortie spécifié dans le code.
+
+**Existe-t-il une limite au nombre de titres que je peux ajouter à la table des matières ?**  
+Non, vous pouvez ajouter autant de titres que nécessaire, bien que les performances puissent varier avec des documents très volumineux.
+
+**Que faire si mon PDF est protégé par un mot de passe ?**  
+Déverrouillez-le d'abord à l'aide des fonctionnalités de décryptage d'Aspose.PDF avant d'apporter des modifications.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

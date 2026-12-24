@@ -134,16 +134,21 @@ Du har lärt dig hur du extraherar och sparar bilder från PDF-filer med Aspose.
 Redo att testa det? Implementera dessa tekniker i ditt nästa projekt och se skillnaden!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.PDF för Java med hjälp av Maven?**  
-   Lägg till beroendekodssnippet som anges ovan till din `pom.xml`.
-2. **Kan jag extrahera bilder från alla sidor i en PDF?**  
-   Ja, iterera över varje sidas bildsamling med en loop.
-3. **Vad händer om min PDF är lösenordsskyddad?**  
-   Aspose.PDF stöder öppning av krypterade dokument med lämplig dekrypteringsmetod.
-4. **Hur optimerar jag minnesanvändningen vid bearbetning av stora PDF-filer?**  
-   Använd batchbearbetning och hantera resursströmmar effektivt.
-5. **Är Aspose.PDF Java lämplig för företagsapplikationer?**  
-   Absolut, dess robusta funktioner gör den idealisk för miljöer med hög krävande egenskaper.
+
+**Hur installerar jag Aspose.PDF för Java med hjälp av Maven?**  
+Lägg till beroendekodssnippet som anges ovan till din `pom.xml`.
+
+**Kan jag extrahera bilder från alla sidor i en PDF?**  
+Ja, iterera över varje sidas bildsamling med en loop.
+
+**Vad händer om min PDF är lösenordsskyddad?**  
+Aspose.PDF stöder öppning av krypterade dokument med lämplig dekrypteringsmetod.
+
+**Hur optimerar jag minnesanvändningen vid bearbetning av stora PDF-filer?**  
+Använd batchbearbetning och hantera resursströmmar effektivt.
+
+**Är Aspose.PDF Java lämplig för företagsapplikationer?**  
+Absolut, dess robusta funktioner gör den idealisk för miljöer med hög krävande egenskaper.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

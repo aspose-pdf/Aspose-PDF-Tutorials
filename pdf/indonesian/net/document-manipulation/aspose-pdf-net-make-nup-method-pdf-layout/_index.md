@@ -127,16 +127,21 @@ Dalam tutorial ini, kami telah membahas cara mengatur dan memanfaatkan Aspose.PD
 Manfaatkan pengetahuan ini dan mulailah mengubah alur kerja PDF Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu tata letak halaman N-up?**
-   - Tata letak halaman N-up mengacu pada penggabungan beberapa halaman dokumen menjadi satu dengan menentukan baris dan kolom, mengoptimalkan penggunaan ruang.
-2. **Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**
-   - Gunakan metode yang hemat memori seperti pemrosesan secara batch dan pastikan pembuangan objek dengan benar.
-3. **Bisakah MakeNUp menyesuaikan ukuran halaman secara otomatis?**
-   - Ya, ini memungkinkan parameter tambahan untuk menyesuaikan ukuran halaman keluaran di luar pengaturan default.
-4. **Apa itu versi uji coba gratis Aspose.PDF?**
-   - Lisensi sementara dapat diperoleh untuk tujuan evaluasi dari [Bagian unduhan Aspose](https://releases.aspose.com/pdf/net/).
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Forum komunitas Aspose menyediakan sumber daya dan opsi dukungan yang luas di [halaman dukungan](https://forum.aspose.com/c/pdf/10).
+
+**Apa itu tata letak halaman N-up?**  
+Tata letak halaman N-up mengacu pada penggabungan beberapa halaman dokumen menjadi satu dengan menentukan baris dan kolom, mengoptimalkan penggunaan ruang.
+
+**Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**  
+Gunakan metode yang hemat memori seperti pemrosesan secara batch dan pastikan pembuangan objek dengan benar.
+
+**Bisakah MakeNUp menyesuaikan ukuran halaman secara otomatis?**  
+Ya, ini memungkinkan parameter tambahan untuk menyesuaikan ukuran halaman keluaran di luar pengaturan default.
+
+**Apa itu versi uji coba gratis Aspose.PDF?**  
+Lisensi sementara dapat diperoleh untuk tujuan evaluasi dari [Bagian unduhan Aspose](https://releases.aspose.com/pdf/net/).
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Forum komunitas Aspose menyediakan sumber daya dan opsi dukungan yang luas di [halaman dukungan](https://forum.aspose.com/c/pdf/10).
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan terperinci dan referensi API di [Halaman dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).

@@ -133,16 +133,22 @@ Megtanultad, hogyan adhatsz hozzá és formázhatsz szöveget PDF-fájlokban az 
 ### Következő lépések
 Kísérletezzen különböző formázási lehetőségekkel, és próbálja meg integrálni az Aspose.PDF-et a meglévő projektjeibe, hogy első kézből tapasztalja meg az előnyeit.
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Hatékony könyvtár PDF fájlok létrehozásához, szerkesztéséhez és konvertálásához .NET alkalmazásokban.
-2. **Hogyan adhatok hozzá szöveget egy adott pozícióhoz egy PDF-ben?**
-   - Használd a `Position` egy tulajdona `TextFragment`.
-3. **Meg tudom változtatni a szövegem betűméretét?**
-   - Igen, állítsa be a `FontSize` ingatlan belül `TextState`.
-4. **Milyen gyakori felhasználási esetei vannak az Aspose.PDF-nek?**
-   - Jelentések, számlák, űrlapok és marketinganyagok generálása.
-5. **Lehetséges interaktív elemeket, például hiperhivatkozásokat hozzáadni?**
-   - Feltétlenül! Használd a `LinkAnnotation` osztály kattintható linkek hozzáadásához.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Hatékony könyvtár PDF fájlok létrehozásához, szerkesztéséhez és konvertálásához .NET alkalmazásokban.
+
+**Hogyan adhatok hozzá szöveget egy adott pozícióhoz egy PDF-ben?**  
+Használd a `Position` egy tulajdona `TextFragment`.
+
+**Meg tudom változtatni a szövegem betűméretét?**  
+Igen, állítsa be a `FontSize` ingatlan belül `TextState`.
+
+**Milyen gyakori felhasználási esetei vannak az Aspose.PDF-nek?**  
+Jelentések, számlák, űrlapok és marketinganyagok generálása.
+
+**Lehetséges interaktív elemeket, például hiperhivatkozásokat hozzáadni?**  
+Feltétlenül! Használd a `LinkAnnotation` osztály kattintható linkek hozzáadásához.
+
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)
 - [Aspose.PDF letöltése .NET-hez](https://releases.aspose.com/pdf/net/)

@@ -124,16 +124,21 @@ pdfDocument1.save(outputDir + "/Updated_document.pdf");
 探索使用 Aspose.PDF for Java 合併、分割或加密 PDF 檔案等附加功能，以進一步增強您的文件處理能力。
 
 ## 常見問題部分
-1. **我可以一次刪除多個頁面嗎？**
-   - 是的，使用 `delete(int pageNumber)` 方法在多個頁面的循環中。
-2. **如果頁面索引超出範圍怎麼辦？**
-   - 使用以下方法驗證頁數 `pdfDocument1.getPages().size()` 刪除之前。
-3. **是否支援非英語 PDF？**
-   - 是的，Aspose.PDF 可以無縫處理各種語言和編碼。
-4. **我如何獲得技術支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求社區和專業支援。
-5. **免費試用有什麼限制嗎？**
-   - 免費試用可能會帶有浮水印或有功能限制；考慮一個臨時許可證以獲得完全訪問權限。
+
+**我可以一次刪除多個頁面嗎？**  
+是的，使用 `delete(int pageNumber)` 方法在多個頁面的循環中。
+
+**如果頁面索引超出範圍怎麼辦？**  
+使用以下方法驗證頁數 `pdfDocument1.getPages().size()` 刪除之前。
+
+**是否支援非英語 PDF？**  
+是的，Aspose.PDF 可以無縫處理各種語言和編碼。
+
+**我如何獲得技術支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求社區和專業支援。
+
+**免費試用有什麼限制嗎？**  
+免費試用可能會帶有浮水印或有功能限制；考慮一個臨時許可證以獲得完全訪問權限。
 
 ## 資源
 - **文件**： [Aspose.PDF Java 參考](https://reference.aspose.com/pdf/java/)

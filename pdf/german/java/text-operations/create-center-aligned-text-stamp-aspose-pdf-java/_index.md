@@ -161,20 +161,20 @@ Bereit, Ihre PDFs zu verbessern? Beginnen Sie noch heute mit der Implementierung
 
 ## FAQ-Bereich
 
-1. **Welche Vorteile bietet die Verwendung eines zentrierten Textstempels in Dokumenten?**
-   - Es sorgt für Klarheit und Professionalität, indem es sicherstellt, dass wichtige Informationen gut sichtbar angezeigt werden.
+**Welche Vorteile bietet die Verwendung eines zentrierten Textstempels in Dokumenten?**  
+Es sorgt für Klarheit und Professionalität, indem es sicherstellt, dass wichtige Informationen gut sichtbar angezeigt werden.
 
-2. **Kann ich Aspose.PDF kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
 
-3. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Verarbeiten Sie sie stapelweise und überwachen Sie die Ressourcennutzung genau.
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verarbeiten Sie sie stapelweise und überwachen Sie die Ressourcennutzung genau.
 
-4. **Wo finde ich fortgeschrittenere Tutorials zu Aspose.PDF?**
-   - Besuchen [Asposes Dokumentation](https://reference.aspose.com/pdf/java/) für umfassende Anleitungen.
+**Wo finde ich fortgeschrittenere Tutorials zu Aspose.PDF?**  
+Besuchen [Asposes Dokumentation](https://reference.aspose.com/pdf/java/) für umfassende Anleitungen.
 
-5. **Was kann ich tun, wenn die Textausrichtung nicht stimmt?**
-   - Überprüfen Sie Ihre Ausrichtungseinstellungen und stellen Sie sicher, dass sie innerhalb der `TextStamp` Objekt.
+**Was kann ich tun, wenn die Textausrichtung nicht stimmt?**  
+Überprüfen Sie Ihre Ausrichtungseinstellungen und stellen Sie sicher, dass sie innerhalb der `TextStamp` Objekt.
 
 ## Ressourcen
 

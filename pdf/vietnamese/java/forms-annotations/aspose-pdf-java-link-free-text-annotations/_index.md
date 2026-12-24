@@ -181,16 +181,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách thêm chú 
 Nếu bạn đã sẵn sàng thử tự mình triển khai các giải pháp này, hãy nhớ xem qua các tài nguyên bên dưới để được hỗ trợ thêm.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF cho Java?**
-   - Thêm nó dưới dạng phụ thuộc Maven hoặc Gradle vào tệp cấu hình dự án của bạn.
-2. **Tôi có thể thêm nhiều chú thích vào một trang không?**
-   - Có, sử dụng `page.getAnnotations().add(annotation)` lặp lại cho mỗi chú thích.
-3. **Một số vấn đề thường gặp với Aspose.PDF cho Java là gì?**
-   - Lỗi cấp phép nếu giấy phép không được thiết lập đúng. Đảm bảo đường dẫn tệp giấy phép là chính xác.
-4. **Tôi có thể tùy chỉnh thêm giao diện của chú thích không?**
-   - Chắc chắn rồi, hãy khám phá các thuộc tính như cỡ chữ, màu sắc và đường viền để làm nổi bật chú thích của bạn.
-5. **Tôi phải làm gì nếu tệp PDF của tôi không cập nhật sau khi lưu?**
-   - Xác minh rằng bạn đang lưu các thay đổi vào đúng đường dẫn tệp và đảm bảo không có vấn đề nào về quyền ghi.
+
+**Làm thế nào để cài đặt Aspose.PDF cho Java?**  
+Thêm nó dưới dạng phụ thuộc Maven hoặc Gradle vào tệp cấu hình dự án của bạn.
+
+**Tôi có thể thêm nhiều chú thích vào một trang không?**  
+Có, sử dụng `page.getAnnotations().add(annotation)` lặp lại cho mỗi chú thích.
+
+**Một số vấn đề thường gặp với Aspose.PDF cho Java là gì?**  
+Lỗi cấp phép nếu giấy phép không được thiết lập đúng. Đảm bảo đường dẫn tệp giấy phép là chính xác.
+
+**Tôi có thể tùy chỉnh thêm giao diện của chú thích không?**  
+Chắc chắn rồi, hãy khám phá các thuộc tính như cỡ chữ, màu sắc và đường viền để làm nổi bật chú thích của bạn.
+
+**Tôi phải làm gì nếu tệp PDF của tôi không cập nhật sau khi lưu?**  
+Xác minh rằng bạn đang lưu các thay đổi vào đúng đường dẫn tệp và đảm bảo không có vấn đề nào về quyền ghi.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/)

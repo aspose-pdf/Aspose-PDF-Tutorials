@@ -173,16 +173,21 @@ Bây giờ bạn đã biết cách thêm các lớp đường màu đỏ, xanh l
 **Các bước tiếp theo**Thử nghiệm với các màu sắc và cấu hình lớp khác nhau để phù hợp với nhu cầu cụ thể của bạn. Chia sẻ sáng tạo của bạn hoặc liên hệ trên diễn đàn để nhận phản hồi!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thêm nhiều lớp cùng một lúc?**
-   - Thêm từng lớp riêng lẻ trong cùng một `page.Layers` danh sách như hiển thị ở trên.
-2. **Tôi có thể thay đổi độ dày của đường kẻ không?**
-   - Có, sử dụng `SetLineCap`, `SetLineJoin`, Và `SetLineWidth` để kiểm soát tốt hơn hình dáng của đường nét.
-3. **Nếu tài liệu của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo đường dẫn tệp của bạn là chính xác và bạn có quyền ghi. Kiểm tra tài liệu Aspose.PDF để biết mẹo khắc phục sự cố.
-4. **Có hạn chế nào khi sử dụng đường màu trong tệp PDF không?**
-   - Hãy xem xét khả năng tương thích của trình xem PDF và tính nhất quán trong việc tái tạo màu sắc trên nhiều thiết bị.
-5. **Tôi có thể sử dụng màu khác ngoài màu đỏ, xanh lá cây và xanh dương không?**
-   - Có, tùy chỉnh các giá trị RGB trong `SetRGBColorStroke` cho bất kỳ màu sắc mong muốn nào.
+
+**Làm thế nào để thêm nhiều lớp cùng một lúc?**  
+Thêm từng lớp riêng lẻ trong cùng một `page.Layers` danh sách như hiển thị ở trên.
+
+**Tôi có thể thay đổi độ dày của đường kẻ không?**  
+Có, sử dụng `SetLineCap`, `SetLineJoin`, Và `SetLineWidth` để kiểm soát tốt hơn hình dáng của đường nét.
+
+**Nếu tài liệu của tôi không lưu đúng cách thì sao?**  
+Đảm bảo đường dẫn tệp của bạn là chính xác và bạn có quyền ghi. Kiểm tra tài liệu Aspose.PDF để biết mẹo khắc phục sự cố.
+
+**Có hạn chế nào khi sử dụng đường màu trong tệp PDF không?**  
+Hãy xem xét khả năng tương thích của trình xem PDF và tính nhất quán trong việc tái tạo màu sắc trên nhiều thiết bị.
+
+**Tôi có thể sử dụng màu khác ngoài màu đỏ, xanh lá cây và xanh dương không?**  
+Có, tùy chỉnh các giá trị RGB trong `SetRGBColorStroke` cho bất kỳ màu sắc mong muốn nào.
 
 ## Khuyến nghị từ khóa
 - "Aspose.PDF cho .NET"

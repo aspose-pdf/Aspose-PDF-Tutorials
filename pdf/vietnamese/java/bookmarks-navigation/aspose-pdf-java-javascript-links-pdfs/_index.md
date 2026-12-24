@@ -195,20 +195,20 @@ Sẵn sàng tiến một bước nữa? Tích hợp các PDF tương tác này v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF for Java là gì?**  
-   - Aspose.PDF for Java là một thư viện toàn diện cho phép tạo, sửa đổi và tương tác với tài liệu PDF bằng mã Java.
+**Aspose.PDF for Java là gì?**  
+Aspose.PDF for Java là một thư viện toàn diện cho phép tạo, sửa đổi và tương tác với tài liệu PDF bằng mã Java.
 
-2. **Tôi có thể sử dụng Aspose.PDF mà không mua giấy phép không?**  
-   - Có, bản dùng thử miễn phí hoạt động ở chế độ đánh giá nhưng sẽ thêm watermark và giới hạn một số tính năng.
+**Tôi có thể sử dụng Aspose.PDF mà không mua giấy phép không?**  
+Có, bản dùng thử miễn phí hoạt động ở chế độ đánh giá nhưng sẽ thêm watermark và giới hạn một số tính năng.
 
-3. **Làm thế nào để thêm nhiều hành động JavaScript vào một trang PDF duy nhất?**  
-   - Tạo các đối tượng `Rectangle` riêng biệt cho mỗi khu vực và gọi `createJavaScriptLink` cho mỗi hình chữ nhật.
+**Làm thế nào để thêm nhiều hành động JavaScript vào một trang PDF duy nhất?**  
+Tạo các đối tượng `Rectangle` riêng biệt cho mỗi khu vực và gọi `createJavaScriptLink` cho mỗi hình chữ nhật.
 
-4. **Những vấn đề thường gặp khi sử dụng Aspose.PDF là gì?**  
-   - PDF lớn có thể tiêu tốn bộ nhớ; sử dụng `optimizeResources()` và giữ JavaScript ngắn để tránh tăng kích thước tệp.
+**Những vấn đề thường gặp khi sử dụng Aspose.PDF là gì?**  
+PDF lớn có thể tiêu tốn bộ nhớ; sử dụng `optimizeResources()` và giữ JavaScript ngắn để tránh tăng kích thước tệp.
 
-5. **Tôi có thể tìm các ví dụ nâng cao về Aspose.PDF ở đâu?**  
-   - Tài liệu chính thức và các mẫu mã cung cấp thông tin chi tiết hơn về xử lý biểu mẫu, chữ ký số, và chuyển đổi PDF/A.
+**Tôi có thể tìm các ví dụ nâng cao về Aspose.PDF ở đâu?**  
+Tài liệu chính thức và các mẫu mã cung cấp thông tin chi tiết hơn về xử lý biểu mẫu, chữ ký số, và chuyển đổi PDF/A.
 
 ## Tài nguyên
 

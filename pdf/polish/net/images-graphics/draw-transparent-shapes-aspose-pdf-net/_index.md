@@ -194,20 +194,20 @@ Dzięki temu samouczkowi nauczyłeś się rysować przezroczyste kształty na st
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i renderowanie dokumentów PDF w środowiskach .NET.
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i renderowanie dokumentów PDF w środowiskach .NET.
 
-2. **Jak ustawić poziom przezroczystości kształtów?**
-   - Użyj `Color.FromArgb` metoda z wartością alfa pomiędzy 0 (całkowicie przezroczysty) i 255 (nieprzezroczysty).
+**Jak ustawić poziom przezroczystości kształtów?**  
+Użyj `Color.FromArgb` metoda z wartością alfa pomiędzy 0 (całkowicie przezroczysty) i 255 (nieprzezroczysty).
 
-3. **Czy Aspose.PDF potrafi rysować inne kształty niż prostokąty?**
-   - Tak, obsługuje różne kształty, takie jak koła, elipsy, linie i inne.
+**Czy Aspose.PDF potrafi rysować inne kształty niż prostokąty?**  
+Tak, obsługuje różne kształty, takie jak koła, elipsy, linie i inne.
 
-4. **Jakie są najczęstsze problemy z wydajnością podczas korzystania z Aspose.PDF?**
-   - Duże zużycie pamięci w przypadku obszernych dokumentów można ograniczyć poprzez optymalizację obsługi obiektów i wykorzystanie wbudowanych funkcji.
+**Jakie są najczęstsze problemy z wydajnością podczas korzystania z Aspose.PDF?**  
+Duże zużycie pamięci w przypadku obszernych dokumentów można ograniczyć poprzez optymalizację obsługi obiektów i wykorzystanie wbudowanych funkcji.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź fora Aspose, aby uzyskać pomoc, lub zapoznaj się z obszerną dokumentacją dostępną na ich stronie internetowej.
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź fora Aspose, aby uzyskać pomoc, lub zapoznaj się z obszerną dokumentacją dostępną na ich stronie internetowej.
 
 ## Zasoby
 

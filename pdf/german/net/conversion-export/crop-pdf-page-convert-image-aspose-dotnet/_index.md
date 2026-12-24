@@ -143,20 +143,21 @@ Sie haben erfolgreich gelernt, wie Sie mit Aspose.PDF für .NET einen Bereich ei
 **Handlungsaufforderung:** Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren, um Ihre Dokumentenverwaltungsprozesse zu optimieren!
 
 ## FAQ-Bereich
-1. **Welche Vorteile bietet die Verwendung von Aspose.PDF für .NET?**
-   - Es bietet robuste PDF-Bearbeitungsfunktionen, einschließlich Konvertierung, Bearbeitung und Rendering.
 
-2. **Wie kann ich mit Aspose.PDF größere Dokumente effizient verarbeiten?**
-   - Erwägen Sie die Verarbeitung in Blöcken oder Stapeln, um die Speichernutzung effektiv zu verwalten.
+**Welche Vorteile bietet die Verwendung von Aspose.PDF für .NET?**  
+Es bietet robuste PDF-Bearbeitungsfunktionen, einschließlich Konvertierung, Bearbeitung und Rendering.
 
-3. **Kann ich die Auflösung von aus einer PDF-Datei generierten Bildern anpassen?**
-   - Ja, verwenden Sie die `Resolution` Klasse, um die gewünschten Bildqualitätseinstellungen festzulegen.
+**Wie kann ich mit Aspose.PDF größere Dokumente effizient verarbeiten?**  
+Erwägen Sie die Verarbeitung in Blöcken oder Stapeln, um die Speichernutzung effektiv zu verwalten.
 
-4. **Was ist die beste Vorgehensweise zum Verwalten von Lizenzen mit Aspose.PDF?**
-   - Richten Sie Ihre Lizenz zu Beginn des Ausführungspfads Ihrer Anwendung ein und validieren Sie sie.
+**Kann ich die Auflösung von aus einer PDF-Datei generierten Bildern anpassen?**  
+Ja, verwenden Sie die `Resolution` Klasse, um die gewünschten Bildqualitätseinstellungen festzulegen.
 
-5. **Wie behebe ich Probleme beim Konvertieren von PDFs in Bilder?**
-   - Überprüfen Sie die Fehlerprotokolle, stellen Sie die korrekten Dateipfade sicher und überprüfen Sie, ob alle Ressourcen ordnungsgemäß verwaltet werden (z. B. Streams geschlossen).
+**Was ist die beste Vorgehensweise zum Verwalten von Lizenzen mit Aspose.PDF?**  
+Richten Sie Ihre Lizenz zu Beginn des Ausführungspfads Ihrer Anwendung ein und validieren Sie sie.
+
+**Wie behebe ich Probleme beim Konvertieren von PDFs in Bilder?**  
+Überprüfen Sie die Fehlerprotokolle, stellen Sie die korrekten Dateipfade sicher und überprüfen Sie, ob alle Ressourcen ordnungsgemäß verwaltet werden (z. B. Streams geschlossen).
 
 ## Ressourcen
 Zur weiteren Erkundung und Unterstützung:

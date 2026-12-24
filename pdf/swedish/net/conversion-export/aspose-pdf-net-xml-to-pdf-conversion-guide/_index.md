@@ -177,9 +177,12 @@ För att ytterligare förbättra din expertis:
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt och upplev kraften i automatiserad dokumentgenerering med Aspose.PDF för .NET!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora XML-filer med Aspose.PDF?**
-   - Bryt upp XML-filen i hanterbara avsnitt eller använd strömningstekniker för att förbättra prestandan.
-2. **Kan jag ändra befintliga PDF-filer istället för att skapa nya?**
-   - Ja, du kan ladda en befintlig PDF och tillämpa ändringarna med liknande metoder som visas här.
-3. **Vilka licensalternativ finns det för Aspose.PDF?**
-   - Du kan få en gratis provperiod för att testa funktioner eller köpa en licens för produktionsanvändning.
+
+**Hur hanterar jag stora XML-filer med Aspose.PDF?**  
+Bryt upp XML-filen i hanterbara avsnitt eller använd strömningstekniker för att förbättra prestandan.
+
+**Kan jag ändra befintliga PDF-filer istället för att skapa nya?**  
+Ja, du kan ladda en befintlig PDF och tillämpa ändringarna med liknande metoder som visas här.
+
+**Vilka licensalternativ finns det för Aspose.PDF?**  
+Du kan få en gratis provperiod för att testa funktioner eller köpa en licens för produktionsanvändning.

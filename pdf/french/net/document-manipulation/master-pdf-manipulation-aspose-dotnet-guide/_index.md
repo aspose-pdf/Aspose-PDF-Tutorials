@@ -183,20 +183,20 @@ Les prochaines étapes incluent l’exploration de fonctionnalités plus avancé
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque conçue pour créer, éditer et manipuler des fichiers PDF par programmation à l'aide de C#.
-   
-2. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, une version d'essai est disponible pour tester ses capacités avant l'achat.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque conçue pour créer, éditer et manipuler des fichiers PDF par programmation à l'aide de C#.
 
-3. **Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des méthodes asynchrones et gérez la mémoire en supprimant les objets après utilisation.
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, une version d'essai est disponible pour tester ses capacités avant l'achat.
 
-4. **Aspose.PDF .NET est-il compatible avec toutes les versions de .NET Framework ?**
-   - Oui, il prend en charge une large gamme de versions de .NET Framework et .NET Core.
+**Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des méthodes asynchrones et gérez la mémoire en supprimant les objets après utilisation.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF pour .NET ?**
-   - Vérifiez le [documentation officielle](https://reference.aspose.com/pdf/net/) et [forums d'assistance](https://forum.aspose.com/c/pdf/10).
+**Aspose.PDF .NET est-il compatible avec toutes les versions de .NET Framework ?**  
+Oui, il prend en charge une large gamme de versions de .NET Framework et .NET Core.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF pour .NET ?**  
+Vérifiez le [documentation officielle](https://reference.aspose.com/pdf/net/) et [forums d'assistance](https://forum.aspose.com/c/pdf/10).
 
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

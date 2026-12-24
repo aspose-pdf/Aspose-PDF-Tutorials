@@ -149,20 +149,20 @@ Bu eğitimde, Java için Aspose.PDF kullanarak PDF dosyalarına fontların nası
 
 ## SSS Bölümü
 
-1. **Yazı tipi yerleştirme sorunu nedir?**
-   - Yazı tipi yerleştirme sorunları, yazı tipleri PDF dosyasının kendisine dahil edilmediğinde ortaya çıkar ve farklı görüntüleyicilerde tutarsız görüntülemeye yol açar.
+**Yazı tipi yerleştirme sorunu nedir?**  
+Yazı tipi yerleştirme sorunları, yazı tipleri PDF dosyasının kendisine dahil edilmediğinde ortaya çıkar ve farklı görüntüleyicilerde tutarsız görüntülemeye yol açar.
 
-2. **Aspose.PDF yazı tipi yerleştirmeyi nasıl işler?**
-   - Aspose.PDF, belge işleme sırasında henüz gömülmemiş olan yazı tiplerini otomatik olarak gömer.
+**Aspose.PDF yazı tipi yerleştirmeyi nasıl işler?**  
+Aspose.PDF, belge işleme sırasında henüz gömülmemiş olan yazı tiplerini otomatik olarak gömer.
 
-3. **Ücretsiz deneme lisanslarıyla bu özelliği kullanabilir miyim?**
-   - Evet, değerlendirme amaçlı geçici bir lisans kullanarak Aspose.PDF'nin tüm yeteneklerini test edebilirsiniz.
+**Ücretsiz deneme lisanslarıyla bu özelliği kullanabilir miyim?**  
+Evet, değerlendirme amaçlı geçici bir lisans kullanarak Aspose.PDF'nin tüm yeteneklerini test edebilirsiniz.
 
-4. **Ya PDF'im çok büyükse?**
-   - Daha büyük dosyaları sorunsuz bir şekilde işlemek için Java ortamınızı optimize etmeyi ve kaynakları etkili bir şekilde yönetmeyi düşünün.
+**Ya PDF'im çok büyükse?**  
+Daha büyük dosyaları sorunsuz bir şekilde işlemek için Java ortamınızı optimize etmeyi ve kaynakları etkili bir şekilde yönetmeyi düşünün.
 
-5. **Gömülebilecek yazı tiplerinde sınırlama var mı?**
-   - Aspose.PDF en sık kullanılan fontların gömülmesini destekler, ancak her zaman belirli font lisansları veya formatlarıyla uyumluluğu doğrulayın.
+**Gömülebilecek yazı tiplerinde sınırlama var mı?**  
+Aspose.PDF en sık kullanılan fontların gömülmesini destekler, ancak her zaman belirli font lisansları veya formatlarıyla uyumluluğu doğrulayın.
 
 ## Kaynaklar
 - **Belgeleme**: [Java Belgeleri için Aspose PDF](https://reference.aspose.com/pdf/java/)

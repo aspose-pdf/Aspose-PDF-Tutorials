@@ -113,16 +113,22 @@ Bạn đã học cách cải thiện biểu mẫu PDF bằng cách thêm các m�
 - Hãy cân nhắc việc tích hợp các tác vụ thao tác PDF của bạn vào các dự án hoặc hệ thống lớn hơn.
 Sẵn sàng thử chưa? Triển khai các giải pháp này vào dự án tiếp theo của bạn và xem chúng có thể hợp lý hóa quy trình của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tài liệu PDF theo chương trình sử dụng công nghệ .NET.
-2. **Tôi có thể thêm các mục danh sách vào trường biểu mẫu hiện có không?**
-   - Có, bạn có thể cập nhật bất kỳ trường biểu mẫu nào trong PDF bằng các phương pháp được cung cấp bởi `FormEditor`.
-3. **Có giới hạn số lượng mục tôi có thể thêm vào hộp danh sách không?**
-   - Aspose.PDF không đặt ra giới hạn cố hữu nào cho .NET, nhưng giới hạn thực tế có thể phụ thuộc vào hiệu suất và khả năng sử dụng.
-4. **Tôi phải xử lý lỗi như thế nào khi làm việc với biểu mẫu PDF?**
-   - Triển khai các khối try-catch trong mã của bạn để quản lý các ngoại lệ một cách hợp lý và ghi lại mọi sự cố để gỡ lỗi.
-5. **Tôi có thể thêm các loại trường khác bằng Aspose.PDF không?**
-   - Chắc chắn rồi! Aspose.PDF hỗ trợ nhiều loại trường khác nhau, bao gồm hộp văn bản, hộp kiểm, nút radio, v.v.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tài liệu PDF theo chương trình sử dụng công nghệ .NET.
+
+**Tôi có thể thêm các mục danh sách vào trường biểu mẫu hiện có không?**  
+Có, bạn có thể cập nhật bất kỳ trường biểu mẫu nào trong PDF bằng các phương pháp được cung cấp bởi `FormEditor`.
+
+**Có giới hạn số lượng mục tôi có thể thêm vào hộp danh sách không?**  
+Aspose.PDF không đặt ra giới hạn cố hữu nào cho .NET, nhưng giới hạn thực tế có thể phụ thuộc vào hiệu suất và khả năng sử dụng.
+
+**Tôi phải xử lý lỗi như thế nào khi làm việc với biểu mẫu PDF?**  
+Triển khai các khối try-catch trong mã của bạn để quản lý các ngoại lệ một cách hợp lý và ghi lại mọi sự cố để gỡ lỗi.
+
+**Tôi có thể thêm các loại trường khác bằng Aspose.PDF không?**  
+Chắc chắn rồi! Aspose.PDF hỗ trợ nhiều loại trường khác nhau, bao gồm hộp văn bản, hộp kiểm, nút radio, v.v.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)
 - [Tải về](https://releases.aspose.com/pdf/net/)

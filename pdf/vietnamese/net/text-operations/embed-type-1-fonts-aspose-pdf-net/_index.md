@@ -143,20 +143,20 @@ Sẵn sàng nâng cao kỹ năng xử lý PDF của bạn lên một tầm cao m
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phông chữ Type 1 là gì?**
-   - Phông chữ Type 1 là định dạng phông chữ có thể mở rộng do Adobe phát triển, được sử dụng rộng rãi cho việc sắp chữ chuyên nghiệp và chuẩn bị tài liệu.
+**Phông chữ Type 1 là gì?**  
+Phông chữ Type 1 là định dạng phông chữ có thể mở rộng do Adobe phát triển, được sử dụng rộng rãi cho việc sắp chữ chuyên nghiệp và chuẩn bị tài liệu.
 
-2. **Tại sao tôi nên nhúng phông chữ vào tệp PDF của mình?**
-   - Việc nhúng phông chữ đảm bảo tài liệu của bạn hiển thị nhất quán trên mọi thiết bị, duy trì giao diện mong muốn.
+**Tại sao tôi nên nhúng phông chữ vào tệp PDF của mình?**  
+Việc nhúng phông chữ đảm bảo tài liệu của bạn hiển thị nhất quán trên mọi thiết bị, duy trì giao diện mong muốn.
 
-3. **Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu dùng thử miễn phí để khám phá các tính năng trước khi quyết định mua hoặc cấp phép tạm thời.
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu dùng thử miễn phí để khám phá các tính năng trước khi quyết định mua hoặc cấp phép tạm thời.
 
-4. **Tôi phải làm gì nếu phông chữ của tôi không được nhúng đúng cách?**
-   - Kiểm tra các tệp phông chữ bị thiếu và đảm bảo đường dẫn tài liệu của bạn là chính xác.
+**Tôi phải làm gì nếu phông chữ của tôi không được nhúng đúng cách?**  
+Kiểm tra các tệp phông chữ bị thiếu và đảm bảo đường dẫn tài liệu của bạn là chính xác.
 
-5. **Phông chữ nhúng ảnh hưởng thế nào đến kích thước PDF?**
-   - Mặc dù việc nhúng phông chữ có thể làm tăng kích thước tệp nhưng nó đảm bảo tính nhất quán và độ tin cậy khi xem tài liệu.
+**Phông chữ nhúng ảnh hưởng thế nào đến kích thước PDF?**  
+Mặc dù việc nhúng phông chữ có thể làm tăng kích thước tệp nhưng nó đảm bảo tính nhất quán và độ tin cậy khi xem tài liệu.
 
 ## Tài nguyên
 

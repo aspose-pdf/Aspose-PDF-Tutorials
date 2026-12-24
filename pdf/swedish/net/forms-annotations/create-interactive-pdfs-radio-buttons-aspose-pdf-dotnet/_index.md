@@ -153,16 +153,21 @@ När du arbetar med Aspose.PDF för .NET, tänk på följande prestandatips:
 Att skapa och konfigurera PDF-dokument med radioknappar i .NET med hjälp av Aspose.PDF är en enkel process. Genom att följa den här handledningen har du fått de kunskaper som behövs för att generera interaktiva PDF-filer som kan förbättra användarengagemang och effektivisera datainsamlingsprocesser. Fortsätt utforska ytterligare funktioner i Aspose.PDF för mer avancerade dokumenthanteringsfunktioner.
 
 ## FAQ-sektion
-1. **Vilka alternativ finns det till Aspose.PDF för .NET?**
-   - Alternativ inkluderar iTextSharp, PDFsharp och Docotic.Pdf. Var och en har unika funktioner och licensmodeller.
-2. **Hur lägger jag till fler alternativ för radioknappar?**
-   - Skapa helt enkelt ytterligare `RadioButtonOptionField` instanser och lägg till dem i `RadioButtonField`.
-3. **Kan jag anpassa utseendet på radioknappar ytterligare?**
-   - Ja, utforska egenskaperna hos `RadioButtonOptionField` för avancerad styling.
-4. **Är Aspose.PDF lämplig för storskalig dokumentbehandling?**
-   - Absolut, den är utformad för att hantera omfattande PDF-operationer effektivt.
-5. **Hur felsöker jag problem med att spara dokument?**
-   - Kontrollera filsökvägarna och se till att du har nödvändiga behörigheter.
+
+**Vilka alternativ finns det till Aspose.PDF för .NET?**  
+Alternativ inkluderar iTextSharp, PDFsharp och Docotic.Pdf. Var och en har unika funktioner och licensmodeller.
+
+**Hur lägger jag till fler alternativ för radioknappar?**  
+Skapa helt enkelt ytterligare `RadioButtonOptionField` instanser och lägg till dem i `RadioButtonField`.
+
+**Kan jag anpassa utseendet på radioknappar ytterligare?**  
+Ja, utforska egenskaperna hos `RadioButtonOptionField` för avancerad styling.
+
+**Är Aspose.PDF lämplig för storskalig dokumentbehandling?**  
+Absolut, den är utformad för att hantera omfattande PDF-operationer effektivt.
+
+**Hur felsöker jag problem med att spara dokument?**  
+Kontrollera filsökvägarna och se till att du har nödvändiga behörigheter.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

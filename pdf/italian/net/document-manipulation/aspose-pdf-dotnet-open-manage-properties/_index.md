@@ -141,16 +141,21 @@ Imparare ad usare Aspose.PDF per .NET per aprire i PDF e gestirne le proprietà 
 Per ulteriori approfondimenti, si consiglia di integrare queste funzionalità con altri sistemi o di sperimentare ulteriori funzionalità di Aspose.PDF.
 
 ## Sezione FAQ
-1. **Qual è lo scopo principale dell'utilizzo di Aspose.PDF per .NET?**
-   - Semplifica la creazione, la manipolazione e la gestione dei PDF nelle applicazioni .NET.
-2. **Come faccio a installare Aspose.PDF per il mio progetto?**
-   - Utilizzare NuGet Package Manager o .NET CLI come mostrato nella sezione di configurazione.
-3. **Posso utilizzare Aspose.PDF con le applicazioni ASP.NET?**
-   - Sì, funziona perfettamente sia con i progetti .NET Framework che con quelli .NET Core/5+.
-4. **Cosa succede se riscontro delle limitazioni durante l'utilizzo della versione di prova?**
-   - Richiedi una licenza temporanea per usufruire di tutte le funzionalità durante il periodo di valutazione.
-5. **Dove posso trovare altre risorse su Aspose.PDF?**
-   - Visita il [documentazione ufficiale](https://reference.aspose.com/pdf/net/) ed esplorare ulteriori risorse di apprendimento.
+
+**Qual è lo scopo principale dell'utilizzo di Aspose.PDF per .NET?**  
+Semplifica la creazione, la manipolazione e la gestione dei PDF nelle applicazioni .NET.
+
+**Come faccio a installare Aspose.PDF per il mio progetto?**  
+Utilizzare NuGet Package Manager o .NET CLI come mostrato nella sezione di configurazione.
+
+**Posso utilizzare Aspose.PDF con le applicazioni ASP.NET?**  
+Sì, funziona perfettamente sia con i progetti .NET Framework che con quelli .NET Core/5+.
+
+**Cosa succede se riscontro delle limitazioni durante l'utilizzo della versione di prova?**  
+Richiedi una licenza temporanea per usufruire di tutte le funzionalità durante il periodo di valutazione.
+
+**Dove posso trovare altre risorse su Aspose.PDF?**  
+Visita il [documentazione ufficiale](https://reference.aspose.com/pdf/net/) ed esplorare ulteriori risorse di apprendimento.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose](https://reference.aspose.com/pdf/net/).

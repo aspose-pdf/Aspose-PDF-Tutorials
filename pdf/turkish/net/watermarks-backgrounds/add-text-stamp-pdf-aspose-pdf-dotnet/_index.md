@@ -142,16 +142,20 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF dosyalarına metin damgası e
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework 4.0+ veya .NET Core/.NET 5+ gereklidir.
-2. **Damgaya metin yerine resim ekleyebilir miyim?**
-   - Evet, kullanabilirsiniz `stamp.BindImage` Bir resim damgası ayarlamak için.
-3. **PDF'den damgayı nasıl kaldırabilirim?**
-   - Aspose.PDF damgaların doğrudan kaldırılmasını desteklemez; istenmeyen damgayı eklemeden belgeyi yeniden işlemeyi düşünün.
-4. **Aspose.PDF for .NET kullanırken dosya boyutunda herhangi bir sınırlama var mı?**
-   - Genel olarak sağlam olsa da, çok büyük dosyalarda performans değişebilir.
-5. **Daha detaylı dokümanları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/).
+**Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework 4.0+ veya .NET Core/.NET 5+ gereklidir.
+
+**Damgaya metin yerine resim ekleyebilir miyim?**  
+Evet, kullanabilirsiniz `stamp.BindImage` Bir resim damgası ayarlamak için.
+
+**PDF'den damgayı nasıl kaldırabilirim?**  
+Aspose.PDF damgaların doğrudan kaldırılmasını desteklemez; istenmeyen damgayı eklemeden belgeyi yeniden işlemeyi düşünün.
+
+**Aspose.PDF for .NET kullanırken dosya boyutunda herhangi bir sınırlama var mı?**  
+Genel olarak sağlam olsa da, çok büyük dosyalarda performans değişebilir.
+
+**Daha detaylı dokümanları nerede bulabilirim?**  
+Ziyaret etmek [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/).
 
 ## Kaynaklar
 - **Belgeleme**: [.NET Belgeleri için Aspose PDF](https://reference.aspose.com/pdf/net/)

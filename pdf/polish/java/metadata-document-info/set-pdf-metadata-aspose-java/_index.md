@@ -127,20 +127,21 @@ Dzięki ustawieniu metadanych PDF za pomocą Aspose.PDF dla Java, nauczyłeś si
 Następnie rozważ zbadanie zaawansowanych funkcji Aspose.PDF lub zintegrowanie tej funkcjonalności z większymi systemami. Spróbuj wdrożyć rozwiązanie w swoich projektach i zobacz, jaką różnicę to robi!
 
 ## Sekcja FAQ
-1. **Czym są metadane w pliku PDF?**
-   - Metadane w pliku PDF obejmują informacje takie jak autor, tytuł, słowa kluczowe i szczegóły dotyczące twórcy.
 
-2. **Czy mogę używać Aspose.PDF bez zakupu licencji?**
-   - Tak, możesz wypróbować bezpłatną wersję próbną, ale będą obowiązywać ograniczenia dotyczące użytkowania.
+**Czym są metadane w pliku PDF?**  
+Metadane w pliku PDF obejmują informacje takie jak autor, tytuł, słowa kluczowe i szczegóły dotyczące twórcy.
 
-3. **Jak zaktualizować metadane istniejącego pliku PDF?**
-   - Używać `PdfFileInfo` aby otworzyć dokument i ustawić nowe wartości dla pól metadanych przed zapisaniem.
+**Czy mogę używać Aspose.PDF bez zakupu licencji?**  
+Tak, możesz wypróbować bezpłatną wersję próbną, ale będą obowiązywać ograniczenia dotyczące użytkowania.
 
-4. **Co powinienem zrobić, jeśli wprowadzone przeze mnie zmiany nie zostaną uwzględnione w pliku PDF?**
-   - Sprawdź, czy ścieżka wyjściowa jest prawidłowa i upewnij się, że korzystasz z najnowszej wersji pliku Aspose.PDF.
+**Jak zaktualizować metadane istniejącego pliku PDF?**  
+Używać `PdfFileInfo` aby otworzyć dokument i ustawić nowe wartości dla pól metadanych przed zapisaniem.
 
-5. **Czy można zautomatyzować ten proces dla wielu plików?**
-   - Tak, można przeglądać zbiór plików PDF i stosować te metody programowo.
+**Co powinienem zrobić, jeśli wprowadzone przeze mnie zmiany nie zostaną uwzględnione w pliku PDF?**  
+Sprawdź, czy ścieżka wyjściowa jest prawidłowa i upewnij się, że korzystasz z najnowszej wersji pliku Aspose.PDF.
+
+**Czy można zautomatyzować ten proces dla wielu plików?**  
+Tak, można przeglądać zbiór plików PDF i stosować te metody programowo.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

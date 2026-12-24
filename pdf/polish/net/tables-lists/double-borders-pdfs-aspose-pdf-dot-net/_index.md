@@ -142,16 +142,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wdrażać podwójne obramowania
 Gotowy, aby przenieść swoje umiejętności dostosowywania PDF na wyższy poziom? Wdrażaj te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF for .NET?**
-   - Jest to kompleksowa biblioteka do tworzenia, modyfikowania i renderowania dokumentów PDF w aplikacjach .NET.
-2. **Jak zainstalować Aspose.PDF w moim projekcie?**
-   - Można użyć NuGet lub .NET CLI, aby dodać go jako zależność pakietu.
-3. **Czy mogę dostosować obramowania komórek poza podwójnymi liniami?**
-   - Tak, możesz ustawić pojedyncze linie, wzory przerywane i różne kolory, korzystając z rozbudowanych opcji stylizacji Aspose.PDF.
-4. **Co zrobić, jeśli mój dokument PDF jest bardzo duży?**
-   - Rozważ zoptymalizowanie kodu pod kątem efektywności wykorzystania pamięci lub skorzystaj z przetwarzania strumieniowego w celu obsługi dużych plików.
-5. **Gdzie mogę znaleźć więcej informacji o funkcjach pliku Aspose.PDF?**
-   - Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/pdf/net/) i odwiedź fora społeczności, aby uzyskać dodatkową pomoc.
+
+**Do czego służy Aspose.PDF for .NET?**  
+Jest to kompleksowa biblioteka do tworzenia, modyfikowania i renderowania dokumentów PDF w aplikacjach .NET.
+
+**Jak zainstalować Aspose.PDF w moim projekcie?**  
+Można użyć NuGet lub .NET CLI, aby dodać go jako zależność pakietu.
+
+**Czy mogę dostosować obramowania komórek poza podwójnymi liniami?**  
+Tak, możesz ustawić pojedyncze linie, wzory przerywane i różne kolory, korzystając z rozbudowanych opcji stylizacji Aspose.PDF.
+
+**Co zrobić, jeśli mój dokument PDF jest bardzo duży?**  
+Rozważ zoptymalizowanie kodu pod kątem efektywności wykorzystania pamięci lub skorzystaj z przetwarzania strumieniowego w celu obsługi dużych plików.
+
+**Gdzie mogę znaleźć więcej informacji o funkcjach pliku Aspose.PDF?**  
+Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/pdf/net/) i odwiedź fora społeczności, aby uzyskać dodatkową pomoc.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -130,20 +130,20 @@ Tạo bố cục N-up bằng Aspose.PDF cho .NET là một quy trình đơn gi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Bố cục N-up là gì?**
-   - Bố cục N-up sắp xếp nhiều trang thành một trang duy nhất với nhiều cột và hàng để giảm độ dài tài liệu và chi phí in ấn.
-   
-2. **Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
+**Bố cục N-up là gì?**  
+Bố cục N-up sắp xếp nhiều trang thành một trang duy nhất với nhiều cột và hàng để giảm độ dài tài liệu và chi phí in ấn.
 
-3. **Tôi có thể tùy chỉnh số cột và số hàng cho bố cục N-up của mình không?**
-   - Chắc chắn rồi! Tùy chỉnh các thông số này khi cần bằng cách sử dụng `nUpRows` Và `nUpColumns`.
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
 
-4. **Làm thế nào để xử lý các tệp PDF lớn khi tạo bố cục N-up?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng có `using` các tuyên bố để tối ưu hóa hiệu suất.
+**Tôi có thể tùy chỉnh số cột và số hàng cho bố cục N-up của mình không?**  
+Chắc chắn rồi! Tùy chỉnh các thông số này khi cần bằng cách sử dụng `nUpRows` Và `nUpColumns`.
 
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.PDF ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết thông tin chi tiết và ví dụ đầy đủ.
+**Làm thế nào để xử lý các tệp PDF lớn khi tạo bố cục N-up?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng có `using` các tuyên bố để tối ưu hóa hiệu suất.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.PDF ở đâu?**  
+Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết thông tin chi tiết và ví dụ đầy đủ.
 
 ## Tài nguyên
 

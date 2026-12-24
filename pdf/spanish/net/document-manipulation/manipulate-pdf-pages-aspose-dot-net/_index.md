@@ -159,20 +159,20 @@ Ya domina las técnicas esenciales para manipular archivos PDF con Aspose.PDF pa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.PDF para .NET en aplicaciones comerciales?**
-   - Sí, puedes usarlo con una licencia adquirida para fines comerciales.
+**¿Puedo utilizar Aspose.PDF para .NET en aplicaciones comerciales?**  
+Sí, puedes usarlo con una licencia adquirida para fines comerciales.
 
-2. **¿Existe un límite en la cantidad de páginas que puedo manipular a la vez?**
-   - No existe un límite inherente dentro de la biblioteca en sí; las restricciones dependen de la memoria y la potencia de procesamiento de su sistema.
+**¿Existe un límite en la cantidad de páginas que puedo manipular a la vez?**  
+No existe un límite inherente dentro de la biblioteca en sí; las restricciones dependen de la memoria y la potencia de procesamiento de su sistema.
 
-3. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Utilice la compatibilidad de transmisión de Aspose.PDF para manejar documentos más grandes sin cargarlos completamente en la memoria.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Utilice la compatibilidad de transmisión de Aspose.PDF para manejar documentos más grandes sin cargarlos completamente en la memoria.
 
-4. **¿Qué debo hacer si mi aplicación falla mientras edito un PDF?**
-   - Asegúrese de utilizar la última versión de la biblioteca y verifique los recursos de su sistema. Consulte [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para cuestiones específicas.
+**¿Qué debo hacer si mi aplicación falla mientras edito un PDF?**  
+Asegúrese de utilizar la última versión de la biblioteca y verifique los recursos de su sistema. Consulte [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para cuestiones específicas.
 
-5. **¿Puede Aspose.PDF integrarse con otros marcos .NET o lenguajes como VB.NET?**
-   - Sí, es compatible con diferentes versiones de .NET y se puede utilizar con VB.NET a través de adaptaciones de sintaxis similares.
+**¿Puede Aspose.PDF integrarse con otros marcos .NET o lenguajes como VB.NET?**  
+Sí, es compatible con diferentes versiones de .NET y se puede utilizar con VB.NET a través de adaptaciones de sintaxis similares.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

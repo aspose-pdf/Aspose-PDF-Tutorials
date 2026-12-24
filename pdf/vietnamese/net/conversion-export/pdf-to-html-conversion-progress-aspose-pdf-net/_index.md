@@ -165,20 +165,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
 
-2. **Tôi có thể chuyển đổi nhiều tệp PDF cùng lúc không?**
-   - Có, bằng cách quản lý các tác vụ không đồng bộ hoặc xử lý tệp theo từng đợt.
+**Tôi có thể chuyển đổi nhiều tệp PDF cùng lúc không?**  
+Có, bằng cách quản lý các tác vụ không đồng bộ hoặc xử lý tệp theo từng đợt.
 
-3. **Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách hiệu quả.
+**Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách hiệu quả.
 
-4. **Aspose.PDF có cần giấy phép không?**
-   - Cần có giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng ngoài phiên bản dùng thử.
+**Aspose.PDF có cần giấy phép không?**  
+Cần có giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng ngoài phiên bản dùng thử.
 
-5. **Có thể chuyển đổi những định dạng tệp nào sang HTML bằng Aspose.PDF?**
-   - Chủ yếu là PDF, nhưng cũng hỗ trợ các loại tài liệu khác bằng cấu hình bổ sung.
+**Có thể chuyển đổi những định dạng tệp nào sang HTML bằng Aspose.PDF?**  
+Chủ yếu là PDF, nhưng cũng hỗ trợ các loại tài liệu khác bằng cấu hình bổ sung.
 
 ## Tài nguyên
 

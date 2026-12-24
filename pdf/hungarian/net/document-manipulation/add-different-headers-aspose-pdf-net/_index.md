@@ -141,16 +141,21 @@ Most már megtanultad, hogyan adhatsz hozzá különböző fejléceket PDF-ekhez
 - Fedezze fel az integrációs lehetőségeket más rendszerekkel az automatizált PDF-feldolgozáshoz.
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF-et?**
-   - Az Aspose.PDF lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak PDF dokumentumokat.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt?**
-   - Használja a NuGet csomagkezelőt vagy a parancssori eszközöket, például a .NET CLI-t a fent leírtak szerint.
-3. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
-4. **Melyek a szövegbélyegzők PDF-ekben való használatának legfontosabb előnyei?**
-   - Lehetővé teszik a testreszabást és az egységes márkaépítést a dokumentumok különböző oldalain vagy szakaszain.
-5. **Hogyan kezeljem a hibákat a PDF feldolgozása során az Aspose.PDF segítségével?**
-   - Kivételkezelési technikákat alkalmazzon a végrehajtás során felmerülő problémák rögzítésére és kezelésére.
+
+**Mire használják az Aspose.PDF-et?**  
+Az Aspose.PDF lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak PDF dokumentumokat.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt?**  
+Használja a NuGet csomagkezelőt vagy a parancssori eszközöket, például a .NET CLI-t a fent leírtak szerint.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
+
+**Melyek a szövegbélyegzők PDF-ekben való használatának legfontosabb előnyei?**  
+Lehetővé teszik a testreszabást és az egységes márkaépítést a dokumentumok különböző oldalain vagy szakaszain.
+
+**Hogyan kezeljem a hibákat a PDF feldolgozása során az Aspose.PDF segítségével?**  
+Kivételkezelési technikákat alkalmazzon a végrehajtás során felmerülő problémák rögzítésére és kezelésére.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

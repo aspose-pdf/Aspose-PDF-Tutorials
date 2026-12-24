@@ -186,16 +186,21 @@ In questo tutorial abbiamo spiegato come creare e personalizzare tabelle nei PDF
 Perché non provarlo? Migliora i tuoi PDF oggi stesso con tabelle personalizzate usando Aspose.PDF per Java!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.PDF per Java?**
-   - È una libreria utilizzata per creare, modificare e manipolare file PDF nelle applicazioni Java.
-2. **Come faccio ad aggiungere più colonne alla mia tabella in PDF?**
-   - Definisci le larghezze desiderate come un array di stringhe e usa `setColumnWidths()` sull'oggetto Tabella.
-3. **Posso regolare lo spessore del bordo di una tabella in Aspose.PDF per Java?**
-   - Sì, puoi personalizzare lo spessore del bordo utilizzando `BorderInfo` classe quando si impostano i confini.
-4. **Cosa succede se il mio documento contiene molte tabelle? Le prestazioni saranno un problema?**
-   - Le prestazioni possono essere ottimizzate seguendo le best practice, come la gestione efficiente della memoria e l'utilizzo del flusso.
-5. **Come posso ottenere supporto se riscontro problemi con Aspose.PDF per Java?**
-   - Utilizza il forum della community o contatta l'assistenza Aspose tramite i canali ufficiali.
+
+**A cosa serve Aspose.PDF per Java?**  
+È una libreria utilizzata per creare, modificare e manipolare file PDF nelle applicazioni Java.
+
+**Come faccio ad aggiungere più colonne alla mia tabella in PDF?**  
+Definisci le larghezze desiderate come un array di stringhe e usa `setColumnWidths()` sull'oggetto Tabella.
+
+**Posso regolare lo spessore del bordo di una tabella in Aspose.PDF per Java?**  
+Sì, puoi personalizzare lo spessore del bordo utilizzando `BorderInfo` classe quando si impostano i confini.
+
+**Cosa succede se il mio documento contiene molte tabelle? Le prestazioni saranno un problema?**  
+Le prestazioni possono essere ottimizzate seguendo le best practice, come la gestione efficiente della memoria e l'utilizzo del flusso.
+
+**Come posso ottenere supporto se riscontro problemi con Aspose.PDF per Java?**  
+Utilizza il forum della community o contatta l'assistenza Aspose tramite i canali ufficiali.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/java/)

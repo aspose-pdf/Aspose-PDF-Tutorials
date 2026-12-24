@@ -159,20 +159,20 @@ Avec Aspose.PDF pour .NET, remplir et relier des formulaires PDF devient un jeu 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET dans mon projet Visual Studio ?**
-   - Utilisez le gestionnaire de packages NuGet ou des outils de ligne de commande tels que `dotnet add package`.
+**Comment installer Aspose.PDF pour .NET dans mon projet Visual Studio ?**  
+Utilisez le gestionnaire de packages NuGet ou des outils de ligne de commande tels que `dotnet add package`.
 
-2. **Quel est le processus pour lier un formulaire PDF à l'aide d'Aspose.PDF ?**
-   - Créez une instance de Form et utilisez la méthode BindPdf.
+**Quel est le processus pour lier un formulaire PDF à l'aide d'Aspose.PDF ?**  
+Créez une instance de Form et utilisez la méthode BindPdf.
 
-3. **Puis-je remplir plusieurs champs à la fois avec Aspose.PDF ?**
-   - Oui, vous pouvez appeler FillField à plusieurs reprises pour chaque champ que vous souhaitez mettre à jour.
+**Puis-je remplir plusieurs champs à la fois avec Aspose.PDF ?**  
+Oui, vous pouvez appeler FillField à plusieurs reprises pour chaque champ que vous souhaitez mettre à jour.
 
-4. **Existe-t-il des limitations sur la taille du fichier lors de l'utilisation d'Aspose.PDF ?**
-   - En général, il gère efficacement la plupart des tailles de PDF ; cependant, les performances peuvent varier en fonction des ressources système.
+**Existe-t-il des limitations sur la taille du fichier lors de l'utilisation d'Aspose.PDF ?**  
+En général, il gère efficacement la plupart des tailles de PDF ; cependant, les performances peuvent varier en fonction des ressources système.
 
-5. **Que dois-je faire si un nom de champ ne correspond pas lors de la liaison ?**
-   - Vérifiez le nom exact et la sensibilité à la casse du champ dans votre PDF.
+**Que dois-je faire si un nom de champ ne correspond pas lors de la liaison ?**  
+Vérifiez le nom exact et la sensibilité à la casse du champ dans votre PDF.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

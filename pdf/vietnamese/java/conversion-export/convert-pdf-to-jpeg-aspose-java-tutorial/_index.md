@@ -159,20 +159,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã có một phương pháp 
 **Bước tiếp theo:** Khám phá các tính năng bổ sung của Aspose.PDF như hợp nhất PDF, thêm watermark, hoặc trích xuất văn bản.
 
 ## Mục FAQ
-1. **Nếu gặp lỗi 'file not found' thì sao?**  
-   Đảm bảo các biến `dataDir` và `outputDir` trỏ tới đúng vị trí tương đối so với thư mục gốc dự án.
 
-2. **Có thể chuyển đổi chỉ các trang cụ thể không?**  
-   Có – chỉnh sửa vòng lặp chuyển đổi để kiểm tra chỉ số trang và bỏ qua các trang không cần.
+**Nếu gặp lỗi 'file not found' thì sao?**  
+Đảm bảo các biến `dataDir` và `outputDir` trỏ tới đúng vị trí tương đối so với thư mục gốc dự án.
 
-3. **Aspose.PDF Java có miễn phí không?**  
-   Nó cung cấp **bản dùng thử miễn phí** với giới hạn số trang chuyển đổi; giấy phép đầy đủ sẽ loại bỏ mọi hạn chế.
+**Có thể chuyển đổi chỉ các trang cụ thể không?**  
+Có – chỉnh sửa vòng lặp chuyển đổi để kiểm tra chỉ số trang và bỏ qua các trang không cần.
 
-4. **Làm sao tối ưu hiệu năng cho các tệp lớn?**  
-   Xử lý tài liệu theo batch, tăng kích thước heap, và cân nhắc chuyển đổi bất đồng bộ như mô tả ở trên.
+**Aspose.PDF Java có miễn phí không?**  
+Nó cung cấp **bản dùng thử miễn phí** với giới hạn số trang chuyển đổi; giấy phép đầy đủ sẽ loại bỏ mọi hạn chế.
 
-5. **Tìm thêm tài nguyên về Aspose.PDF ở đâu?**  
-   Truy cập tài liệu chính thức và diễn đàn cộng đồng được liên kết trong phần Tài nguyên.
+**Làm sao tối ưu hiệu năng cho các tệp lớn?**  
+Xử lý tài liệu theo batch, tăng kích thước heap, và cân nhắc chuyển đổi bất đồng bộ như mô tả ở trên.
+
+**Tìm thêm tài nguyên về Aspose.PDF ở đâu?**  
+Truy cập tài liệu chính thức và diễn đàn cộng đồng được liên kết trong phần Tài nguyên.
 
 ## Tài nguyên
 - **Tài liệu tham khảo Aspose.PDF Java:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Siguiendo esta guía, puede automatizar la copia de campos en documentos PDF con Aspose.PDF y C#. Esto le ahorrará tiempo y garantizará la precisión y la consistencia en el procesamiento de documentos. Explore más funciones de Aspose.PDF, como la extracción de texto o la firma digital, para optimizar sus capacidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice el Administrador de paquetes NuGet: busque “Aspose.PDF” y haga clic en Instalar.
-2. **¿Puedo utilizar Aspose.PDF sin una licencia?**
-   - Sí, pero con limitaciones. Considere adquirir una licencia temporal o completa para disfrutar de todas las funciones.
-3. **¿Qué pasa si el campo a copiar no existe?**
-   - La operación fallará; asegúrese de que los nombres de los campos sean correctos antes de copiar.
-4. **¿Es posible copiar campos entre diferentes PDF?**
-   - Sí, abriendo los documentos de origen y de destino con `FormEditor`.
-5. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Procese las páginas de forma incremental y utilice técnicas de gestión de memoria, como la eliminación de secuencias después de su uso.
+
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice el Administrador de paquetes NuGet: busque “Aspose.PDF” y haga clic en Instalar.
+
+**¿Puedo utilizar Aspose.PDF sin una licencia?**  
+Sí, pero con limitaciones. Considere adquirir una licencia temporal o completa para disfrutar de todas las funciones.
+
+**¿Qué pasa si el campo a copiar no existe?**  
+La operación fallará; asegúrese de que los nombres de los campos sean correctos antes de copiar.
+
+**¿Es posible copiar campos entre diferentes PDF?**  
+Sí, abriendo los documentos de origen y de destino con `FormEditor`.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Procese las páginas de forma incremental y utilice técnicas de gestión de memoria, como la eliminación de secuencias después de su uso.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

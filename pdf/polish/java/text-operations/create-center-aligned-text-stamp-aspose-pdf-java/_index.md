@@ -161,20 +161,20 @@ Gotowy na ulepszenie swoich plików PDF? Zacznij wdrażać te techniki już dzi�
 
 ## Sekcja FAQ
 
-1. **Jakie są korzyści ze stosowania wyśrodkowanego stempla tekstowego w dokumentach?**
-   - Zapewnia przejrzystość i profesjonalizm poprzez eksponowanie ważnych informacji.
+**Jakie są korzyści ze stosowania wyśrodkowanego stempla tekstowego w dokumentach?**  
+Zapewnia przejrzystość i profesjonalizm poprzez eksponowanie ważnych informacji.
 
-2. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić funkcje.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić funkcje.
 
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Przetwarzaj je partiami i uważnie monitoruj wykorzystanie zasobów.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Przetwarzaj je partiami i uważnie monitoruj wykorzystanie zasobów.
 
-4. **Gdzie mogę znaleźć bardziej zaawansowane samouczki dotyczące pliku Aspose.PDF?**
-   - Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki.
+**Gdzie mogę znaleźć bardziej zaawansowane samouczki dotyczące pliku Aspose.PDF?**  
+Odwiedzać [Dokumentacja Aspose'a](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki.
 
-5. **Co zrobić, jeśli wyrównanie tekstu jest nieprawidłowe?**
-   - Sprawdź dokładnie ustawienia wyrównania i upewnij się, że są one prawidłowo stosowane. `TextStamp` obiekt.
+**Co zrobić, jeśli wyrównanie tekstu jest nieprawidłowe?**  
+Sprawdź dokładnie ustawienia wyrównania i upewnij się, że są one prawidłowo stosowane. `TextStamp` obiekt.
 
 ## Zasoby
 

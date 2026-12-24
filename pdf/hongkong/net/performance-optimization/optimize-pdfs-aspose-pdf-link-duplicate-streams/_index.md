@@ -113,16 +113,21 @@ Console.WriteLine("\nLinked duplicate streams successfully.\nFile saved at " + d
 - 考慮在批次應用程式中自動化最佳化過程。
 
 ## 常見問題部分
-1. **什麼是重複流連結？**
-   - 這是一種透過合併文件中的相同資料流來減少 PDF 文件大小的方法。
-2. **我可以使用 Aspose.PDF 來優化 PDF 中的影像嗎？**
-   - 是的，探索更多 `OptimizationOptions` 用於影像壓縮和解析度降低。
-3. **連結重複的串流會影響 PDF 的視覺品質嗎？**
-   - 不會，它只會影響冗餘數據，而不會改變可見內容。
-4. **我可以在任何 .NET 專案中使用 Aspose.PDF 嗎？**
-   - 是的，Aspose.PDF 與各種 .NET 環境和框架相容。
-5. **如何處理優化過程中的錯誤？**
-   - 確保檔案路徑和設定正確；請參閱 Aspose 文件以取得故障排除提示。
+
+**什麼是重複流連結？**  
+這是一種透過合併文件中的相同資料流來減少 PDF 文件大小的方法。
+
+**我可以使用 Aspose.PDF 來優化 PDF 中的影像嗎？**  
+是的，探索更多 `OptimizationOptions` 用於影像壓縮和解析度降低。
+
+**連結重複的串流會影響 PDF 的視覺品質嗎？**  
+不會，它只會影響冗餘數據，而不會改變可見內容。
+
+**我可以在任何 .NET 專案中使用 Aspose.PDF 嗎？**  
+是的，Aspose.PDF 與各種 .NET 環境和框架相容。
+
+**如何處理優化過程中的錯誤？**  
+確保檔案路徑和設定正確；請參閱 Aspose 文件以取得故障排除提示。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

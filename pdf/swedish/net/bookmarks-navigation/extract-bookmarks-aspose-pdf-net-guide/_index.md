@@ -147,16 +147,21 @@ Du har nu lärt dig hur du extraherar bokmärken från PDF-filer med Aspose.PDF 
 Redo att dyka djupare? Implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett bibliotek som erbjuder omfattande funktioner för PDF-hantering i .NET-applikationer.
-2. **Hur hanterar jag undantag när jag extraherar bokmärken?**
-   - Slå in din kod i try-catch-block för att hantera eventuella körtidsfel effektivt.
-3. **Kan jag extrahera bokmärken från krypterade PDF-filer?**
-   - Ja, men du måste först dekryptera dokumentet med Aspose.PDFs dekrypteringsmetoder.
-4. **Vilka är några vanliga problem när man extraherar bokmärken?**
-   - Fel på grund av felaktiga sökvägar eller behörigheter kan uppstå.
-5. **Hur lägger jag till ett nytt bokmärke i en PDF?**
-   - Använda `PdfBookmarkEditor.CreateBookmarks()` metod för att lägga till bokmärken programmatiskt.
+
+**Vad är Aspose.PDF för .NET?**  
+Ett bibliotek som erbjuder omfattande funktioner för PDF-hantering i .NET-applikationer.
+
+**Hur hanterar jag undantag när jag extraherar bokmärken?**  
+Slå in din kod i try-catch-block för att hantera eventuella körtidsfel effektivt.
+
+**Kan jag extrahera bokmärken från krypterade PDF-filer?**  
+Ja, men du måste först dekryptera dokumentet med Aspose.PDFs dekrypteringsmetoder.
+
+**Vilka är några vanliga problem när man extraherar bokmärken?**  
+Fel på grund av felaktiga sökvägar eller behörigheter kan uppstå.
+
+**Hur lägger jag till ett nytt bokmärke i en PDF?**  
+Använda `PdfBookmarkEditor.CreateBookmarks()` metod för att lägga till bokmärken programmatiskt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

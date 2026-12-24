@@ -150,20 +150,20 @@ Next steps include experimenting with different methods available in Aspose.PDF 
 
 ## FAQ Section
 
-1. **How do I handle large PDF files when exporting bookmarks?**
-   - Use batch processing and ensure efficient memory management by disposing of objects appropriately.
+**How do I handle large PDF files when exporting bookmarks?**  
+Use batch processing and ensure efficient memory management by disposing of objects appropriately.
 
-2. **Can I modify bookmarks before exporting them?**
-   - Yes, you can manipulate bookmarks using Aspose.PDF methods before calling `ExportBookmarksToXML`.
+**Can I modify bookmarks before exporting them?**  
+Yes, you can manipulate bookmarks using Aspose.PDF methods before calling `ExportBookmarksToXML`.
 
-3. **What if my XML export fails due to permissions?**
-   - Check file path permissions and ensure the application has write access to the specified directory.
+**What if my XML export fails due to permissions?**  
+Check file path permissions and ensure the application has write access to the specified directory.
 
-4. **Is it possible to customize the exported XML format?**
-   - While the structure is managed by Aspose.PDF, you can transform the output using XSLT or similar tools post-export.
+**Is it possible to customize the exported XML format?**  
+While the structure is managed by Aspose.PDF, you can transform the output using XSLT or similar tools post-export.
 
-5. **Can I use this method in a cross-platform .NET Core application?**
-   - Yes, Aspose.PDF for .NET supports .NET Core and other cross-platform frameworks.
+**Can I use this method in a cross-platform .NET Core application?**  
+Yes, Aspose.PDF for .NET supports .NET Core and other cross-platform frameworks.
 
 ## Resources
 

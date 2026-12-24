@@ -188,20 +188,20 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowym
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Aby zapewnić płynną pracę, korzystaj z przetwarzania wsadowego i optymalizuj techniki zarządzania pamięcią.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Aby zapewnić płynną pracę, korzystaj z przetwarzania wsadowego i optymalizuj techniki zarządzania pamięcią.
 
-2. **Czy korzystając z Aspose.PDF dla Java mogę wyodrębnić zarówno obrazy, jak i tekst z pliku PDF?**
-   - Tak, Aspose.PDF obsługuje wyodrębnianie obrazów; szczegółowe informacje można znaleźć w oficjalnej dokumentacji.
+**Czy korzystając z Aspose.PDF dla Java mogę wyodrębnić zarówno obrazy, jak i tekst z pliku PDF?**  
+Tak, Aspose.PDF obsługuje wyodrębnianie obrazów; szczegółowe informacje można znaleźć w oficjalnej dokumentacji.
 
-3. **Co mam zrobić, jeśli wyodrębniony tekst nie jest poprawnie sformatowany?**
-   - Przejrzyj kod pod kątem brakujących parametrów, które mogą mieć wpływ na formatowanie, i upewnij się, że używasz go poprawnie. `TextAbsorber` klasa.
+**Co mam zrobić, jeśli wyodrębniony tekst nie jest poprawnie sformatowany?**  
+Przejrzyj kod pod kątem brakujących parametrów, które mogą mieć wpływ na formatowanie, i upewnij się, że używasz go poprawnie. `TextAbsorber` klasa.
 
-4. **Jak długi jest okres ważności licencji tymczasowej i czy można ją odnowić?**
-   - Tymczasowa licencja zazwyczaj jest ważna przez 30 dni, ale można ją odnowić na żądanie za pośrednictwem strony internetowej Aspose.
+**Jak długi jest okres ważności licencji tymczasowej i czy można ją odnowić?**  
+Tymczasowa licencja zazwyczaj jest ważna przez 30 dni, ale można ją odnowić na żądanie za pośrednictwem strony internetowej Aspose.
 
-5. **Czy jest dostępna pomoc techniczna, jeśli napotkam problemy z Aspose.PDF dla Java?**
-   - Tak, możesz uzyskać pomoc na forach społecznościowych lub skontaktować się z profesjonalnym działem wsparcia Aspose.
+**Czy jest dostępna pomoc techniczna, jeśli napotkam problemy z Aspose.PDF dla Java?**  
+Tak, możesz uzyskać pomoc na forach społecznościowych lub skontaktować się z profesjonalnym działem wsparcia Aspose.
 
 ## Zasoby
 

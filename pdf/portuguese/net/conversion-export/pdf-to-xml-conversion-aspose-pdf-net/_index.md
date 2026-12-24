@@ -131,16 +131,21 @@ Converter PDFs em XML usando o Aspose.PDF para .NET é uma maneira poderosa de l
 **Chamada para ação**: Implemente esta solução hoje mesmo e eleve suas capacidades de processamento de documentos!
 
 ## Seção de perguntas frequentes
-1. **Posso converter PDFs sem comprar uma licença?**
-   - Sim, você pode usar a versão de teste gratuita para fins de teste.
-2. **Quais são as limitações do teste gratuito?**
-   - O teste gratuito pode ter marcas d'água nos arquivos de saída e restrições de uso após 30 dias.
-3. **É possível converter vários PDFs de uma só vez?**
-   - Embora este guia se concentre na conversão de arquivos únicos, você pode percorrer um diretório de PDFs para processamento em lote.
-4. **Posso personalizar a estrutura XML durante a conversão?**
-   - O `MobiXml` O formato é predefinido; no entanto, você pode manipular o XML resultante após a conversão para atender às suas necessidades.
-5. **O que devo fazer se meu arquivo XML convertido parecer corrompido?**
-   - Certifique-se de que seus PDFs de entrada não estejam criptografados ou corrompidos e verifique se há alguma exceção gerada durante a conversão.
+
+**Posso converter PDFs sem comprar uma licença?**  
+Sim, você pode usar a versão de teste gratuita para fins de teste.
+
+**Quais são as limitações do teste gratuito?**  
+O teste gratuito pode ter marcas d'água nos arquivos de saída e restrições de uso após 30 dias.
+
+**É possível converter vários PDFs de uma só vez?**  
+Embora este guia se concentre na conversão de arquivos únicos, você pode percorrer um diretório de PDFs para processamento em lote.
+
+**Posso personalizar a estrutura XML durante a conversão?**  
+O `MobiXml` O formato é predefinido; no entanto, você pode manipular o XML resultante após a conversão para atender às suas necessidades.
+
+**O que devo fazer se meu arquivo XML convertido parecer corrompido?**  
+Certifique-se de que seus PDFs de entrada não estejam criptografados ou corrompidos e verifique se há alguma exceção gerada durante a conversão.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

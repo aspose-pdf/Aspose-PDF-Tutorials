@@ -122,20 +122,21 @@ You've learned how to set PDF document information using Aspose.PDF for .NET. Th
 **Call-to-action**: Implement this solution in your next project for enhanced PDF document handling!
 
 ## FAQ Section
-1. **Can I set metadata without installing Aspose.PDF on my server?**
-   - Yes, use the cloud version of Aspose.PDF if local installation is an issue.
 
-2. **Is it possible to edit multiple PDFs at once using this method?**
-   - While `PdfFileInfo` processes one file at a time, you can loop through multiple files in your application code.
+**Can I set metadata without installing Aspose.PDF on my server?**  
+Yes, use the cloud version of Aspose.PDF if local installation is an issue.
 
-3. **What other metadata fields can I set with Aspose.PDF?**
-   - Apart from author and title, you can set subjects, creators, producers, etc., using similar methods.
+**Is it possible to edit multiple PDFs at once using this method?**  
+While `PdfFileInfo` processes one file at a time, you can loop through multiple files in your application code.
 
-4. **How do I handle encrypted PDFs?**
-   - Decrypt the document first if needed, then proceed with setting metadata.
+**What other metadata fields can I set with Aspose.PDF?**  
+Apart from author and title, you can set subjects, creators, producers, etc., using similar methods.
 
-5. **Does setting metadata affect the original content of the PDF?**
-   - No, it only updates the file’s information properties without altering its content.
+**How do I handle encrypted PDFs?**  
+Decrypt the document first if needed, then proceed with setting metadata.
+
+**Does setting metadata affect the original content of the PDF?**  
+No, it only updates the file’s information properties without altering its content.
 
 ## Resources
 - **Documentation**: [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

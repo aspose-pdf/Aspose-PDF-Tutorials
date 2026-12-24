@@ -154,20 +154,20 @@ Fedezze fel a lehetőségeket az Aspose.PDF funkcióinak nagyobb projektekbe val
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy .NET alkalmazásokban PDF fájlok létrehozására, szerkesztésére és konvertálására tervezett könyvtár.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy .NET alkalmazásokban PDF fájlok létrehozására, szerkesztésére és konvertálására tervezett könyvtár.
 
-2. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt Visual Studio használatával?**
-   - A NuGet csomagkezelővel keresd meg és telepítsd az „Aspose.PDF” fájlt.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt Visual Studio használatával?**  
+A NuGet csomagkezelővel keresd meg és telepítsd az „Aspose.PDF” fájlt.
 
-3. **Használhatom ezt a könyvtárat .NET Core projektekkel?**
-   - Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core rendszert.
+**Használhatom ezt a könyvtárat .NET Core projektekkel?**  
+Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core rendszert.
 
-4. **Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc, vagy a teljes licenc megvásárlása.
+**Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc, vagy a teljes licenc megvásárlása.
 
-5. **Hogyan optimalizálhatom a képek teljesítményét PDF fájlokban az Aspose.PDF segítségével?**
-   - Állítsa be a képfelbontást és kezelje hatékonyan az erőforrás-felhasználást a feldolgozás során.
+**Hogyan optimalizálhatom a képek teljesítményét PDF fájlokban az Aspose.PDF segítségével?**  
+Állítsa be a képfelbontást és kezelje hatékonyan az erőforrás-felhasználást a feldolgozás során.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

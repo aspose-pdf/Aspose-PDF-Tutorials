@@ -182,20 +182,20 @@ Siap untuk menyelami lebih dalam? Terapkan teknik-teknik ini dalam proyek Anda b
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah warna persegi panjang?**
-   - Ubah `FillColor` milik `Rectangle` objek ke warna yang diinginkan menggunakan `Color.Red`Bahasa Indonesia: `Color.Blue`, dll.
+**Bagaimana cara mengubah warna persegi panjang?**  
+Ubah `FillColor` milik `Rectangle` objek ke warna yang diinginkan menggunakan `Color.Red`Bahasa Indonesia: `Color.Blue`, dll.
 
-2. **Apa yang dikontrol Z-Index di Aspose.PDF?**
-   - Indeks-z menentukan urutan pelapisan bentuk pada halaman PDF, dengan nilai yang lebih tinggi muncul di atas nilai yang lebih rendah.
+**Apa yang dikontrol Z-Index di Aspose.PDF?**  
+Indeks-z menentukan urutan pelapisan bentuk pada halaman PDF, dengan nilai yang lebih tinggi muncul di atas nilai yang lebih rendah.
 
-3. **Bisakah saya menambahkan teks beserta persegi panjang ke PDF saya?**
-   - Ya, gunakan `TextFragment` atau `TextBuilder` kelas untuk menempatkan dan menyesuaikan teks dalam dokumen Anda.
+**Bisakah saya menambahkan teks beserta persegi panjang ke PDF saya?**  
+Ya, gunakan `TextFragment` atau `TextBuilder` kelas untuk menempatkan dan menyesuaikan teks dalam dokumen Anda.
 
-4. **Apakah mungkin untuk menyimpan PDF dalam format berbeda menggunakan Aspose.PDF?**
-   - Tentu saja, Aspose.PDF mendukung konversi ke format seperti HTML, gambar (JPEG/PNG), dan banyak lagi.
+**Apakah mungkin untuk menyimpan PDF dalam format berbeda menggunakan Aspose.PDF?**  
+Tentu saja, Aspose.PDF mendukung konversi ke format seperti HTML, gambar (JPEG/PNG), dan banyak lagi.
 
-5. **Bagaimana cara menangani pemrosesan PDF skala besar dengan Aspose.PDF?**
-   - Manfaatkan teknik pemrosesan batch dan kelola sumber daya dengan hati-hati untuk menghindari masalah kelebihan memori.
+**Bagaimana cara menangani pemrosesan PDF skala besar dengan Aspose.PDF?**  
+Manfaatkan teknik pemrosesan batch dan kelola sumber daya dengan hati-hati untuk menghindari masalah kelebihan memori.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://docs.aspose.com/pdf/net/)

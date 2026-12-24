@@ -153,16 +153,21 @@ Hai imparato a creare e convalidare documenti PDF con tag utilizzando Aspose.PDF
 Esplora le funzionalità avanzate di Aspose.PDF o integra queste funzionalità in applicazioni più grandi.
 
 ## Sezione FAQ
-1. **Che cosa è un PDF taggato?**
-   - Un PDF taggato include metadati che descrivono la struttura e gli elementi, facilitando gli strumenti di accessibilità come gli screen reader.
-2. **Come posso assicurarmi che i miei PDF siano accessibili?**
-   - Utilizzare Aspose.PDF per creare documenti strutturati con tag, convalidandoli per la conformità mediante gli standard PDF/UA.
-3. **Aspose.PDF è in grado di gestire in modo efficiente documenti di grandi dimensioni?**
-   - Sì, ma quando si elaborano file di grandi dimensioni è sempre opportuno considerare le pratiche di gestione della memoria.
-4. **Cosa succede se il mio documento non è conforme dopo la convalida?**
-   - Esaminare il file di registro generato durante la convalida per identificare gli elementi non conformi e modificare di conseguenza il documento.
-5. **Aspose.PDF supporta lingue diverse dall'inglese?**
-   - Sì, imposta vari attributi della lingua utilizzando `SetLanguage` metodo, supportando gli standard internazionali di accessibilità.
+
+**Che cosa è un PDF taggato?**  
+Un PDF taggato include metadati che descrivono la struttura e gli elementi, facilitando gli strumenti di accessibilità come gli screen reader.
+
+**Come posso assicurarmi che i miei PDF siano accessibili?**  
+Utilizzare Aspose.PDF per creare documenti strutturati con tag, convalidandoli per la conformità mediante gli standard PDF/UA.
+
+**Aspose.PDF è in grado di gestire in modo efficiente documenti di grandi dimensioni?**  
+Sì, ma quando si elaborano file di grandi dimensioni è sempre opportuno considerare le pratiche di gestione della memoria.
+
+**Cosa succede se il mio documento non è conforme dopo la convalida?**  
+Esaminare il file di registro generato durante la convalida per identificare gli elementi non conformi e modificare di conseguenza il documento.
+
+**Aspose.PDF supporta lingue diverse dall'inglese?**  
+Sì, imposta vari attributi della lingua utilizzando `SetLanguage` metodo, supportando gli standard internazionali di accessibilità.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -113,20 +113,21 @@ Możesz dowiedzieć się więcej, integrując tę funkcjonalność z większymi 
 **Wezwanie do działania**:Wypróbuj to rozwiązanie w swoim kolejnym projekcie i wykorzystaj cały potencjał łatwego zarządzania dokumentami PDF!
 
 ## Sekcja FAQ
-1. **Czy mogę podzielić plik PDF chroniony hasłem?**
-   - Podczas otwierania dokumentu za pomocą Aspose.PDF konieczne będzie podanie prawidłowego hasła `Document` klasa.
 
-2. **W jaki sposób Aspose.PDF efektywnie obsługuje duże pliki?**
-   - Wykorzystuje efektywne techniki zarządzania pamięcią i umożliwia przetwarzanie wsadowe w celu uzyskania optymalnej wydajności.
+**Czy mogę podzielić plik PDF chroniony hasłem?**  
+Podczas otwierania dokumentu za pomocą Aspose.PDF konieczne będzie podanie prawidłowego hasła `Document` klasa.
 
-3. **Czy dzielenie plików PDF jest możliwe również w środowisku .NET Core?**
-   - Tak, Aspose.PDF obsługuje zarówno środowiska .NET Framework, jak i .NET Core.
+**W jaki sposób Aspose.PDF efektywnie obsługuje duże pliki?**  
+Wykorzystuje efektywne techniki zarządzania pamięcią i umożliwia przetwarzanie wsadowe w celu uzyskania optymalnej wydajności.
 
-4. **Czy mogę dostosować nazwy plików wyjściowych podczas zapisywania podzielonych stron?**
-   - Oczywiście! Zmodyfikuj `newDocument.Save` ścieżka umożliwiająca uwzględnienie wszelkich pożądanych konwencji nazewnictwa.
+**Czy dzielenie plików PDF jest możliwe również w środowisku .NET Core?**  
+Tak, Aspose.PDF obsługuje zarówno środowiska .NET Framework, jak i .NET Core.
 
-5. **Co zrobić, jeśli podczas przetwarzania pojawi się błąd „plik nie został znaleziony”?**
-   - Sprawdź dokładnie ścieżki katalogów i upewnij się, że wszystkie niezbędne uprawnienia do odczytu i zapisu plików są ustawione.
+**Czy mogę dostosować nazwy plików wyjściowych podczas zapisywania podzielonych stron?**  
+Oczywiście! Zmodyfikuj `newDocument.Save` ścieżka umożliwiająca uwzględnienie wszelkich pożądanych konwencji nazewnictwa.
+
+**Co zrobić, jeśli podczas przetwarzania pojawi się błąd „plik nie został znaleziony”?**  
+Sprawdź dokładnie ścieżki katalogów i upewnij się, że wszystkie niezbędne uprawnienia do odczytu i zapisu plików są ustawione.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

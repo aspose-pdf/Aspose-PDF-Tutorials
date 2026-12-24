@@ -127,16 +127,21 @@ In this tutorial, we've explored how to convert RGB PDFs to grayscale using Aspo
 Ready to try it out? Implement this solution in your next project and see the difference!
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET?**
-   - It's a library that facilitates advanced PDF manipulations, including conversions and editing.
-2. **How do I get started with Aspose.PDF?**
-   - Install via NuGet Package Manager or using the .NET CLI as shown above.
-3. **Can I use this feature in batch processing?**
-   - Yes, you can loop through multiple files and apply the same conversion strategy.
-4. **Is there a cost associated with Aspose.PDF?**
-   - A free trial is available; however, purchasing a license is necessary for extended usage beyond the trial period.
-5. **What are the system requirements?**
-   - Any environment supporting .NET Framework or .NET Core can use Aspose.PDF.
+
+**What is Aspose.PDF for .NET?**  
+It's a library that facilitates advanced PDF manipulations, including conversions and editing.
+
+**How do I get started with Aspose.PDF?**  
+Install via NuGet Package Manager or using the .NET CLI as shown above.
+
+**Can I use this feature in batch processing?**  
+Yes, you can loop through multiple files and apply the same conversion strategy.
+
+**Is there a cost associated with Aspose.PDF?**  
+A free trial is available; however, purchasing a license is necessary for extended usage beyond the trial period.
+
+**What are the system requirements?**  
+Any environment supporting .NET Framework or .NET Core can use Aspose.PDF.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

@@ -158,20 +158,20 @@ Khám phá các tính năng nâng cao hơn của Aspose.PDF, như thêm hình �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm sao để đảm bảo tệp PDF của tôi có thể truy cập được hoàn toàn?**
-   - Sử dụng thẻ rộng rãi và xác định ngôn ngữ và tiêu đề để dễ truy cập hơn.
+**Làm sao để đảm bảo tệp PDF của tôi có thể truy cập được hoàn toàn?**  
+Sử dụng thẻ rộng rãi và xác định ngôn ngữ và tiêu đề để dễ truy cập hơn.
 
-2. **Tôi có thể sử dụng Aspose.PDF trong ứng dụng thương mại không?**
-   - Có, sau khi mua giấy phép hoặc xin giấy phép tạm thời để đánh giá.
+**Tôi có thể sử dụng Aspose.PDF trong ứng dụng thương mại không?**  
+Có, sau khi mua giấy phép hoặc xin giấy phép tạm thời để đánh giá.
 
-3. **Nếu tài liệu của tôi không mở đúng cách thì sao?**
-   - Kiểm tra đường dẫn tệp và đảm bảo môi trường của bạn được thiết lập chính xác.
+**Nếu tài liệu của tôi không mở đúng cách thì sao?**  
+Kiểm tra đường dẫn tệp và đảm bảo môi trường của bạn được thiết lập chính xác.
 
-4. **Làm thế nào để thêm hình ảnh vào tệp PDF của tôi?**
-   - Sử dụng `Page` các đối tượng từ Aspose.PDF để chèn hình ảnh.
+**Làm thế nào để thêm hình ảnh vào tệp PDF của tôi?**  
+Sử dụng `Page` các đối tượng từ Aspose.PDF để chèn hình ảnh.
 
-5. **Có cộng đồng hoặc hỗ trợ nào cho Aspose.PDF không?**
-   - Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ và thảo luận.
+**Có cộng đồng hoặc hỗ trợ nào cho Aspose.PDF không?**  
+Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ và thảo luận.
 
 ## Tài nguyên
 

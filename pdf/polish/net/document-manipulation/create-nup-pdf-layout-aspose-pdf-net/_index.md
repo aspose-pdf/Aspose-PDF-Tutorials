@@ -130,20 +130,20 @@ Aby lepiej zrozumieć możliwości programu Aspose.PDF, warto zapoznać się z d
 
 ## Sekcja FAQ
 
-1. **Czym jest układ N-up?**
-   - Układ N-up umożliwia uporządkowanie wielu stron na jednej stronie z kilkoma kolumnami i wierszami, co pozwala zmniejszyć długość dokumentu i koszty drukowania.
-   
-2. **Czy mogę używać Aspose.PDF bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
+**Czym jest układ N-up?**  
+Układ N-up umożliwia uporządkowanie wielu stron na jednej stronie z kilkoma kolumnami i wierszami, co pozwala zmniejszyć długość dokumentu i koszty drukowania.
 
-3. **Czy mogę dostosować liczbę kolumn i wierszy w moim układzie N-up?**
-   - Oczywiście! Dostosuj te parametry według potrzeb za pomocą `nUpRows` I `nUpColumns`.
+**Czy mogę używać Aspose.PDF bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
 
-4. **Jak radzić sobie z dużymi plikami PDF podczas tworzenia układu N-up?**
-   - Wykorzystaj techniki zarządzania pamięcią, takie jak usuwanie obiektów za pomocą `using` oświadczenia mające na celu optymalizację wydajności.
+**Czy mogę dostosować liczbę kolumn i wierszy w moim układzie N-up?**  
+Oczywiście! Dostosuj te parametry według potrzeb za pomocą `nUpRows` I `nUpColumns`.
 
-5. **Gdzie mogę znaleźć więcej informacji o funkcjach pliku Aspose.PDF?**
-   - Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe informacje i przykłady.
+**Jak radzić sobie z dużymi plikami PDF podczas tworzenia układu N-up?**  
+Wykorzystaj techniki zarządzania pamięcią, takie jak usuwanie obiektów za pomocą `using` oświadczenia mające na celu optymalizację wydajności.
+
+**Gdzie mogę znaleźć więcej informacji o funkcjach pliku Aspose.PDF?**  
+Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe informacje i przykłady.
 
 ## Zasoby
 

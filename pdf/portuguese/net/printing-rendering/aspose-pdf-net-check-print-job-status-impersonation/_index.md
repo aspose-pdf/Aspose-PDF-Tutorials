@@ -151,16 +151,21 @@ Agora você explorou como implementar o Aspose.PDF .NET para verificar o status 
 Vá além explorando recursos adicionais na biblioteca Aspose.PDF, como recursos de conversão e edição de PDF, para aproveitar ao máximo seu potencial.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF .NET?**
-   - É uma biblioteca abrangente para gerenciar e manipular arquivos PDF em aplicativos .NET.
-2. **Como lidar com exceções de trabalhos de impressão?**
-   - Use o `PrintStatus` propriedade de `PdfViewer` para verificar e gerenciar quaisquer erros durante a impressão.
-3. **Posso usar o Aspose.PDF com diferentes linguagens de programação?**
-   - Sim, ele suporta diversas plataformas, incluindo Java, C++ e Python.
-4. **Quais são os benefícios de usar representação na impressão?**
-   - A representação permite que tarefas sejam executadas sob permissões de usuário específicas, aumentando a segurança.
-5. **Como posso otimizar o desempenho ao trabalhar com Aspose.PDF?**
-   - Gerencie o uso da memória de forma eficaz descartando objetos após o uso e considere operações assíncronas para arquivos grandes.
+
+**O que é Aspose.PDF .NET?**  
+É uma biblioteca abrangente para gerenciar e manipular arquivos PDF em aplicativos .NET.
+
+**Como lidar com exceções de trabalhos de impressão?**  
+Use o `PrintStatus` propriedade de `PdfViewer` para verificar e gerenciar quaisquer erros durante a impressão.
+
+**Posso usar o Aspose.PDF com diferentes linguagens de programação?**  
+Sim, ele suporta diversas plataformas, incluindo Java, C++ e Python.
+
+**Quais são os benefícios de usar representação na impressão?**  
+A representação permite que tarefas sejam executadas sob permissões de usuário específicas, aumentando a segurança.
+
+**Como posso otimizar o desempenho ao trabalhar com Aspose.PDF?**  
+Gerencie o uso da memória de forma eficaz descartando objetos após o uso e considere operações assíncronas para arquivos grandes.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -138,20 +138,20 @@ Som nästa steg, utforska mer avancerade funktioner i Aspose.PDF för .NET och �
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag dubbletter av fältnamn i PDF-formulär?**
-   - Använda `PdfFileEditor` med `KeepFieldsUnique = true`.
+**Hur hanterar jag dubbletter av fältnamn i PDF-formulär?**  
+Använda `PdfFileEditor` med `KeepFieldsUnique = true`.
 
-2. **Kan Aspose.PDF för .NET sammanfoga fler än två PDF-filer samtidigt?**
-   - Ja, genom att skicka en array med filsökvägar till `Concatenate` metod.
+**Kan Aspose.PDF för .NET sammanfoga fler än två PDF-filer samtidigt?**  
+Ja, genom att skicka en array med filsökvägar till `Concatenate` metod.
 
-3. **Vad händer om jag stöter på minnesproblem när jag bearbetar stora PDF-filer?**
-   - Optimera resursanvändningen och överväg att dela upp uppgifter i mindre omgångar.
+**Vad händer om jag stöter på minnesproblem när jag bearbetar stora PDF-filer?**  
+Optimera resursanvändningen och överväg att dela upp uppgifter i mindre omgångar.
 
-4. **Finns det stöd för icke-latinska tecken i fältnamn när man använder Aspose.PDF?**
-   - Ja, Aspose.PDF stöder Unicode-tecken.
+**Finns det stöd för icke-latinska tecken i fältnamn när man använder Aspose.PDF?**  
+Ja, Aspose.PDF stöder Unicode-tecken.
 
-5. **Hur kan jag automatisera sammankoppling av PDF-formulär i en CI/CD-pipeline?**
-   - Integrera Aspose.PDF för .NET med dina byggskript för att effektivisera processen.
+**Hur kan jag automatisera sammankoppling av PDF-formulär i en CI/CD-pipeline?**  
+Integrera Aspose.PDF för .NET med dina byggskript för att effektivisera processen.
 
 ## Resurser
 

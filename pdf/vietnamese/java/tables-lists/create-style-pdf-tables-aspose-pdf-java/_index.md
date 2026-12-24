@@ -177,9 +177,12 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và định d
 Các bước tiếp theo có thể bao gồm thử nghiệm với các thành phần tài liệu bổ sung hoặc tích hợp giải pháp này vào các hệ thống lớn hơn. Bắt đầu triển khai và xem cách nó biến đổi quy trình tạo tài liệu của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.PDF cho Java trong một dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng cho mục đích thương mại.
-2. **Làm sao để xử lý các bảng lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc tối ưu hóa cấu trúc dữ liệu và giảm thiểu các hoạt động trong vòng lặp.
-3. **Có hỗ trợ PDF đa ngôn ngữ không?**
-   - Có, Aspose.PDF hỗ trợ nhiều ngôn ngữ; hãy đảm bảo mã hóa văn bản được thiết lập chính xác.
+
+**Tôi có thể sử dụng Aspose.PDF cho Java trong một dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng cho mục đích thương mại.
+
+**Làm sao để xử lý các bảng lớn một cách hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa cấu trúc dữ liệu và giảm thiểu các hoạt động trong vòng lặp.
+
+**Có hỗ trợ PDF đa ngôn ngữ không?**  
+Có, Aspose.PDF hỗ trợ nhiều ngôn ngữ; hãy đảm bảo mã hóa văn bản được thiết lập chính xác.

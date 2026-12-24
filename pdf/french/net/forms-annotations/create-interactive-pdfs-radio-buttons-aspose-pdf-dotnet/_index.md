@@ -153,16 +153,21 @@ Lorsque vous travaillez avec Aspose.PDF pour .NET, tenez compte des conseils de 
 Créer et configurer des documents PDF avec des boutons radio dans .NET avec Aspose.PDF est un processus simple. En suivant ce tutoriel, vous avez acquis les compétences nécessaires pour générer des PDF interactifs qui améliorent l'engagement des utilisateurs et simplifient la collecte de données. Poursuivez votre exploration des fonctionnalités supplémentaires d'Aspose.PDF pour des capacités de manipulation de documents plus avancées.
 
 ## Section FAQ
-1. **Quelles sont les alternatives à Aspose.PDF pour .NET ?**
-   - Les alternatives incluent iTextSharp, PDFsharp et Docotic.Pdf. Chacune possède des fonctionnalités et des modèles de licence uniques.
-2. **Comment ajouter plus d’options de boutons radio ?**
-   - Créez simplement des éléments supplémentaires `RadioButtonOptionField` instances et les ajouter à la `RadioButtonField`.
-3. **Puis-je personnaliser davantage l’apparence des boutons radio ?**
-   - Oui, explorez les propriétés de `RadioButtonOptionField` pour un style avancé.
-4. **Aspose.PDF est-il adapté au traitement de documents à grande échelle ?**
-   - Absolument, il est conçu pour gérer efficacement des opérations PDF étendues.
-5. **Comment résoudre les problèmes d’enregistrement de documents ?**
-   - Vérifiez les chemins d’accès aux fichiers et assurez-vous que vous disposez des autorisations nécessaires.
+
+**Quelles sont les alternatives à Aspose.PDF pour .NET ?**  
+Les alternatives incluent iTextSharp, PDFsharp et Docotic.Pdf. Chacune possède des fonctionnalités et des modèles de licence uniques.
+
+**Comment ajouter plus d’options de boutons radio ?**  
+Créez simplement des éléments supplémentaires `RadioButtonOptionField` instances et les ajouter à la `RadioButtonField`.
+
+**Puis-je personnaliser davantage l’apparence des boutons radio ?**  
+Oui, explorez les propriétés de `RadioButtonOptionField` pour un style avancé.
+
+**Aspose.PDF est-il adapté au traitement de documents à grande échelle ?**  
+Absolument, il est conçu pour gérer efficacement des opérations PDF étendues.
+
+**Comment résoudre les problèmes d’enregistrement de documents ?**  
+Vérifiez les chemins d’accès aux fichiers et assurez-vous que vous disposez des autorisations nécessaires.
 
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -178,14 +178,15 @@ Dans ce tutoriel, nous avons exploré comment gérer efficacement l'ordre de tab
 Prêt à améliorer vos compétences en gestion PDF ? Essayez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un ordre de tabulation dans les formulaires PDF ?**
-   L'ordre de tabulation fait référence à la séquence dans laquelle les champs de formulaire sont accessibles lorsque les utilisateurs les parcourent à l'aide de la touche Tab.
 
-2. **Puis-je utiliser Aspose.PDF pour .NET avec d'autres langages de programmation ?**
-   Aspose.PDF fournit des fonctionnalités similaires sur différentes plates-formes, mais ce didacticiel s'adresse spécifiquement aux environnements C# et .NET.
+**Qu'est-ce qu'un ordre de tabulation dans les formulaires PDF ?**  
+L'ordre de tabulation fait référence à la séquence dans laquelle les champs de formulaire sont accessibles lorsque les utilisateurs les parcourent à l'aide de la touche Tab.
 
-3. **Comment résoudre les problèmes liés aux paramètres d’ordre des onglets qui ne sont pas enregistrés ?**
-   Assurez-vous que le document est enregistré après avoir défini l'ordre des tabulations. Vérifiez l'absence d'erreurs lors de l'enregistrement ou vérifiez que vous disposez des droits d'écriture sur le répertoire de sortie.
+**Puis-je utiliser Aspose.PDF pour .NET avec d'autres langages de programmation ?**  
+Aspose.PDF fournit des fonctionnalités similaires sur différentes plates-formes, mais ce didacticiel s'adresse spécifiquement aux environnements C# et .NET.
 
-4. **L'utilisation d'Aspose.PDF est-elle gratuite ?**
-   Bien qu'une version d'essai gratuite soit disponible, toutes les fonctionnalités nécessitent l'achat d'une licence ou l'obtention d'une licence temporaire auprès de [Le site d'Aspose](https://purchase.aspose.com/).
+**Comment résoudre les problèmes liés aux paramètres d’ordre des onglets qui ne sont pas enregistrés ?**  
+Assurez-vous que le document est enregistré après avoir défini l'ordre des tabulations. Vérifiez l'absence d'erreurs lors de l'enregistrement ou vérifiez que vous disposez des droits d'écriture sur le répertoire de sortie.
+
+**L'utilisation d'Aspose.PDF est-elle gratuite ?**  
+Bien qu'une version d'essai gratuite soit disponible, toutes les fonctionnalités nécessitent l'achat d'une licence ou l'obtention d'une licence temporaire auprès de [Le site d'Aspose](https://purchase.aspose.com/).

@@ -150,20 +150,20 @@ In deze tutorial heb je geleerd hoe je JavaScript kunt toevoegen aan push-button
 
 ## FAQ-sectie
 
-1. **Hoe integreer ik Aspose.PDF in mijn bestaande .NET-projecten?**
-   - Installeren via NuGet en initialiseren met `FormEditor`.
+**Hoe integreer ik Aspose.PDF in mijn bestaande .NET-projecten?**  
+Installeren via NuGet en initialiseren met `FormEditor`.
 
-2. **Kan JavaScript worden toegevoegd aan andere formuliervelden dan drukknoppen?**
-   - Ja, u kunt scripts toepassen op verschillende interactieve elementen in een PDF.
+**Kan JavaScript worden toegevoegd aan andere formuliervelden dan drukknoppen?**  
+Ja, u kunt scripts toepassen op verschillende interactieve elementen in een PDF.
 
-3. **Wat zijn de beperkingen van JavaScript in PDF's met Aspose.PDF?**
-   - Beperkt door de mogelijkheden van de PDF-viewer en beveiligingsinstellingen.
+**Wat zijn de beperkingen van JavaScript in PDF's met Aspose.PDF?**  
+Beperkt door de mogelijkheden van de PDF-viewer en beveiligingsinstellingen.
 
-4. **Hoe los ik problemen op als JavaScript niet wordt uitgevoerd in PDF?**
-   - Zorg ervoor dat uw script correct is toegewezen en controleer de compatibiliteit met uw PDF-lezer.
+**Hoe los ik problemen op als JavaScript niet wordt uitgevoerd in PDF?**  
+Zorg ervoor dat uw script correct is toegewezen en controleer de compatibiliteit met uw PDF-lezer.
 
-5. **Kan ik mijn scripts testen zonder een licentie aan te schaffen?**
-   - Ja, u kunt de gratis proefversie of tijdelijke licentie gebruiken voor testdoeleinden.
+**Kan ik mijn scripts testen zonder een licentie aan te schaffen?**  
+Ja, u kunt de gratis proefversie of tijdelijke licentie gebruiken voor testdoeleinden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

@@ -181,16 +181,21 @@ I den här handledningen går vi igenom hur man lägger till länk- och fritexta
 Om du är redo att prova att implementera dessa lösningar själv, se till att kolla in resurserna nedan för ytterligare hjälp.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.PDF för Java?**
-   - Lägg till det som ett Maven- eller Gradle-beroende i din projektkonfigurationsfil.
-2. **Kan jag lägga till flera anteckningar på en sida?**
-   - Ja, använd `page.getAnnotations().add(annotation)` upprepade gånger för varje anteckning.
-3. **Vilka är några vanliga problem med Aspose.PDF för Java?**
-   - Licensfel om en licens inte är korrekt inställd. Kontrollera att licensfilens sökväg är korrekt.
-4. **Kan jag anpassa utseendet på annoteringar ytterligare?**
-   - Absolut, utforska egenskaper som teckenstorlek, färg och ramar för att förbättra dina anteckningar.
-5. **Vad ska jag göra om min PDF inte uppdateras efter att jag har sparat den?**
-   - Kontrollera att du sparar ändringar till rätt sökväg och att det inte finns några problem med skrivbehörigheter.
+
+**Hur installerar jag Aspose.PDF för Java?**  
+Lägg till det som ett Maven- eller Gradle-beroende i din projektkonfigurationsfil.
+
+**Kan jag lägga till flera anteckningar på en sida?**  
+Ja, använd `page.getAnnotations().add(annotation)` upprepade gånger för varje anteckning.
+
+**Vilka är några vanliga problem med Aspose.PDF för Java?**  
+Licensfel om en licens inte är korrekt inställd. Kontrollera att licensfilens sökväg är korrekt.
+
+**Kan jag anpassa utseendet på annoteringar ytterligare?**  
+Absolut, utforska egenskaper som teckenstorlek, färg och ramar för att förbättra dina anteckningar.
+
+**Vad ska jag göra om min PDF inte uppdateras efter att jag har sparat den?**  
+Kontrollera att du sparar ändringar till rätt sökväg och att det inte finns några problem med skrivbehörigheter.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF för Java-referens](https://reference.aspose.com/pdf/java/)

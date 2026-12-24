@@ -132,20 +132,20 @@ Aspose.PDF를 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **PDF/A-3B란 무엇인가요?**
-   - PDF/A-3B는 장기간 디지털 보존에 특화된 ISO 표준화된 PDF 버전입니다.
-   
-2. **Aspose.PDF를 다른 .NET 버전과 함께 사용할 수 있나요?**
-   - 네, .NET Framework와 .NET Core(3.0+)를 지원합니다.
-   
-3. **변환 오류는 어떻게 처리하나요?**
-   - 사용 `ConvertErrorAction.Delete` 변환할 수 없는 요소를 관리합니다.
-   
-4. **.NET용 Aspose.PDF에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/pdf/net/).
-   
-5. **PDF 변환과 관련된 일반적인 문제는 무엇입니까?**
-   - 접근이 불가능한 입력 파일이나 지원되지 않는 콘텐츠 유형으로 인해 오류가 발생할 수 있습니다.
+**PDF/A-3B란 무엇인가요?**  
+PDF/A-3B는 장기간 디지털 보존에 특화된 ISO 표준화된 PDF 버전입니다.
+
+**Aspose.PDF를 다른 .NET 버전과 함께 사용할 수 있나요?**  
+네, .NET Framework와 .NET Core(3.0+)를 지원합니다.
+
+**변환 오류는 어떻게 처리하나요?**  
+사용 `ConvertErrorAction.Delete` 변환할 수 없는 요소를 관리합니다.
+
+**.NET용 Aspose.PDF에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/pdf/net/).
+
+**PDF 변환과 관련된 일반적인 문제는 무엇입니까?**  
+접근이 불가능한 입력 파일이나 지원되지 않는 콘텐츠 유형으로 인해 오류가 발생할 수 있습니다.
 
 ## 자원
 

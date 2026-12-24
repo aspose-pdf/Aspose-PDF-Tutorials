@@ -131,16 +131,21 @@ Att konvertera PDF-filer till XML med Aspose.PDF för .NET är ett kraftfullt s�
 **Uppmaning till handling**Implementera den här lösningen idag och höj dina dokumenthanteringsmöjligheter!
 
 ## FAQ-sektion
-1. **Kan jag konvertera PDF-filer utan att köpa en licens?**
-   - Ja, du kan använda den kostnadsfria testversionen för teständamål.
-2. **Vilka är begränsningarna med den kostnadsfria provperioden?**
-   - Den kostnadsfria provperioden kan ha vattenstämplar på utdatafiler och användningsbegränsningar efter 30 dagar.
-3. **Är det möjligt att batchkonvertera flera PDF-filer samtidigt?**
-   - Även om den här guiden fokuserar på konvertering av enskilda filer, kan du loopa igenom en katalog med PDF-filer för batchbearbetning.
-4. **Kan jag anpassa XML-strukturen under konverteringen?**
-   - De `MobiXml` Formatet är fördefinierat; du kan dock manipulera den resulterande XML-efterkonverteringen för att passa dina behov.
-5. **Vad ska jag göra om min konverterade XML-fil verkar skadad?**
-   - Se till att dina inmatade PDF-filer inte är krypterade eller skadade och kontrollera om det finns några undantag som genereras under konverteringen.
+
+**Kan jag konvertera PDF-filer utan att köpa en licens?**  
+Ja, du kan använda den kostnadsfria testversionen för teständamål.
+
+**Vilka är begränsningarna med den kostnadsfria provperioden?**  
+Den kostnadsfria provperioden kan ha vattenstämplar på utdatafiler och användningsbegränsningar efter 30 dagar.
+
+**Är det möjligt att batchkonvertera flera PDF-filer samtidigt?**  
+Även om den här guiden fokuserar på konvertering av enskilda filer, kan du loopa igenom en katalog med PDF-filer för batchbearbetning.
+
+**Kan jag anpassa XML-strukturen under konverteringen?**  
+De `MobiXml` Formatet är fördefinierat; du kan dock manipulera den resulterande XML-efterkonverteringen för att passa dina behov.
+
+**Vad ska jag göra om min konverterade XML-fil verkar skadad?**  
+Se till att dina inmatade PDF-filer inte är krypterade eller skadade och kontrollera om det finns några undantag som genereras under konverteringen.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

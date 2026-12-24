@@ -156,20 +156,20 @@ Pronto para colocar esse conhecimento em prática? Experimente implementá-lo em
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e converter arquivos PDF programaticamente em C#.
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e converter arquivos PDF programaticamente em C#.
 
-2. **Posso excluir vários favoritos de uma vez?**
-   - A API permite a exclusão de favoritos individualmente por título. Considere iterar pelos títulos se precisar remover vários.
+**Posso excluir vários favoritos de uma vez?**  
+A API permite a exclusão de favoritos individualmente por título. Considere iterar pelos títulos se precisar remover vários.
 
-3. **O Aspose.PDF é gratuito para usar?**
-   - Você pode começar com um teste gratuito e depois optar por uma licença temporária ou completa, dependendo de suas necessidades.
+**O Aspose.PDF é gratuito para usar?**  
+Você pode começar com um teste gratuito e depois optar por uma licença temporária ou completa, dependendo de suas necessidades.
 
-4. **Como lidar com exceções ao excluir favoritos?**
-   - Implemente blocos try-catch em suas operações de PDF para gerenciar erros como problemas de acesso a arquivos ou documentos corrompidos com elegância.
+**Como lidar com exceções ao excluir favoritos?**  
+Implemente blocos try-catch em suas operações de PDF para gerenciar erros como problemas de acesso a arquivos ou documentos corrompidos com elegância.
 
-5. **Este método pode ser usado em aplicações comerciais?**
-   - Sim, mas uma licença adquirida é necessária para uso comercial completo sem limitações de avaliação.
+**Este método pode ser usado em aplicações comerciais?**  
+Sim, mas uma licença adquirida é necessária para uso comercial completo sem limitações de avaliação.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

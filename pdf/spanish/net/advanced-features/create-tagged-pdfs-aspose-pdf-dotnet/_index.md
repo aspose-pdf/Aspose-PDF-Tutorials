@@ -153,16 +153,21 @@ Explore más funciones de Aspose.PDF experimentando con otros tipos de contenido
 ¿Listo para probarlo? ¡Pon en práctica lo aprendido hoy y empieza a crear PDF más accesibles!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un PDF etiquetado?**
-   - Un PDF etiquetado incluye elementos estructurados que proporcionan información semántica sobre el contenido, mejorando la accesibilidad para los lectores de pantalla.
-2. **¿Cómo puedo obtener una prueba gratuita de Aspose.PDF?**
-   - Descargue la versión de prueba desde [Página de lanzamiento de Aspose](https://releases.aspose.com/pdf/net/).
-3. **¿Puedo usar Aspose.PDF con .NET Core?**
-   - Sí, Aspose.PDF es compatible con aplicaciones .NET Core.
-4. **¿Para qué sirven los textos alternativos en los PDF?**
-   - Los textos alternativos proporcionan descripciones de imágenes e ilustraciones, lo que ayuda a los usuarios con discapacidad visual que dependen de lectores de pantalla.
-5. **¿Dónde puedo obtener ayuda si tengo problemas con Aspose.PDF?**
-   - Visita el [Foros de Aspose](https://forum.aspose.com/c/pdf/10) para apoyo y orientación de la comunidad.
+
+**¿Qué es un PDF etiquetado?**  
+Un PDF etiquetado incluye elementos estructurados que proporcionan información semántica sobre el contenido, mejorando la accesibilidad para los lectores de pantalla.
+
+**¿Cómo puedo obtener una prueba gratuita de Aspose.PDF?**  
+Descargue la versión de prueba desde [Página de lanzamiento de Aspose](https://releases.aspose.com/pdf/net/).
+
+**¿Puedo usar Aspose.PDF con .NET Core?**  
+Sí, Aspose.PDF es compatible con aplicaciones .NET Core.
+
+**¿Para qué sirven los textos alternativos en los PDF?**  
+Los textos alternativos proporcionan descripciones de imágenes e ilustraciones, lo que ayuda a los usuarios con discapacidad visual que dependen de lectores de pantalla.
+
+**¿Dónde puedo obtener ayuda si tengo problemas con Aspose.PDF?**  
+Visita el [Foros de Aspose](https://forum.aspose.com/c/pdf/10) para apoyo y orientación de la comunidad.
 
 ## Recursos
 - **Documentación**:Acceda a guías completas en [Documentación de Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -133,11 +133,15 @@ Untuk memastikan kinerja optimal saat bekerja dengan Aspose.PDF:
 ## Kesimpulan
 Tutorial ini menyediakan panduan lengkap tentang cara menggunakan Aspose.PDF untuk .NET guna menyempurnakan PDF dengan konten LaTeX. Dengan mengikuti langkah-langkah ini, Anda dapat membuat dokumen canggih yang memenuhi kebutuhan berbagai industri. Langkah berikutnya adalah bereksperimen lebih lanjut dengan mengeksplorasi fitur-fitur tambahan dan mengintegrasikannya ke dalam aplikasi Anda.
 ## Bagian FAQ
-1. **Apa saja prasyarat untuk menggunakan Aspose.PDF untuk .NET?**
-   - Lingkungan pengembangan yang disiapkan dengan .NET, dan keakraban dengan pemrograman C# diperlukan.
-2. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, Anda dapat mencobanya dengan lisensi sementara untuk mengevaluasi fitur-fiturnya.
-3. **Bagaimana cara menangani dokumen PDF berukuran besar secara efisien?**
-   - Optimalkan konten sebelum menanamkan dan kelola sumber daya dengan hati-hati.
-4. **Jenis konten LaTeX apa yang dapat diintegrasikan?**
-   - Semua teks berformat LaTeX, termasuk ekspresi matematika dan notasi ilmiah.
+
+**Apa saja prasyarat untuk menggunakan Aspose.PDF untuk .NET?**  
+Lingkungan pengembangan yang disiapkan dengan .NET, dan keakraban dengan pemrograman C# diperlukan.
+
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, Anda dapat mencobanya dengan lisensi sementara untuk mengevaluasi fitur-fiturnya.
+
+**Bagaimana cara menangani dokumen PDF berukuran besar secara efisien?**  
+Optimalkan konten sebelum menanamkan dan kelola sumber daya dengan hati-hati.
+
+**Jenis konten LaTeX apa yang dapat diintegrasikan?**  
+Semua teks berformat LaTeX, termasuk ekspresi matematika dan notasi ilmiah.

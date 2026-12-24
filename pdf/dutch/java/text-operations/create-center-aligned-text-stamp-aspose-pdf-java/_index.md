@@ -161,20 +161,20 @@ Klaar om je PDF's te verbeteren? Begin vandaag nog met het implementeren van dez
 
 ## FAQ-sectie
 
-1. **Wat zijn de voordelen van het gebruik van een gecentreerde tekststempel in documenten?**
-   - Het zorgt voor duidelijkheid en professionaliteit doordat belangrijke informatie prominent wordt weergegeven.
+**Wat zijn de voordelen van het gebruik van een gecentreerde tekststempel in documenten?**  
+Het zorgt voor duidelijkheid en professionaliteit doordat belangrijke informatie prominent wordt weergegeven.
 
-2. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
 
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Verwerk ze in batches en houd het resourcegebruik nauwlettend in de gaten.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Verwerk ze in batches en houd het resourcegebruik nauwlettend in de gaten.
 
-4. **Waar kan ik meer geavanceerde tutorials over Aspose.PDF vinden?**
-   - Bezoek [Aspose's documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide gidsen.
+**Waar kan ik meer geavanceerde tutorials over Aspose.PDF vinden?**  
+Bezoek [Aspose's documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide gidsen.
 
-5. **Wat moet ik doen als de tekstuitlijning niet correct is?**
-   - Controleer uw uitlijningsinstellingen nogmaals en zorg ervoor dat ze correct worden toegepast binnen de `TextStamp` voorwerp.
+**Wat moet ik doen als de tekstuitlijning niet correct is?**  
+Controleer uw uitlijningsinstellingen nogmaals en zorg ervoor dat ze correct worden toegepast binnen de `TextStamp` voorwerp.
 
 ## Bronnen
 

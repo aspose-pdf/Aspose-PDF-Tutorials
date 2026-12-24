@@ -150,16 +150,21 @@ Siguiendo esta guía, ha aprendido a incrustar fuentes en archivos PDF con Aspos
 ¿Listo para probarlo? ¡Implementa estos pasos en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es la incrustación de fuentes y por qué es importante para los archivos PDF?**
-   - La incrustación de fuentes garantiza que el texto aparezca de manera uniforme en diferentes dispositivos al incluir los datos de la fuente dentro del archivo PDF.
-2. **¿Puedo incrustar sólo fuentes específicas en lugar de todas?**
-   - Sí, puedes elegir selectivamente qué fuentes incorporar según tus necesidades.
-3. **¿Cómo gestiona Aspose.PDF las licencias para incrustar fuentes?**
-   - Aspose ofrece varias opciones de licencia, incluidas pruebas gratuitas y licencias temporales para fines de evaluación.
-4. **¿Cuáles son algunos problemas comunes que se encuentran al incrustar fuentes?**
-   - Los problemas comunes incluyen rutas de fuente incorrectas o formatos de fuente no compatibles. Asegúrese de que Aspose.PDF pueda acceder a sus rutas de PDF y archivos de fuente y que estos sean compatibles.
-5. **¿Puedo automatizar el proceso de incrustar fuentes en varios documentos?**
-   - Sí, puedes crear un script para este proceso usando la API de Aspose.PDF para gestionar el procesamiento por lotes de manera eficiente.
+
+**¿Qué es la incrustación de fuentes y por qué es importante para los archivos PDF?**  
+La incrustación de fuentes garantiza que el texto aparezca de manera uniforme en diferentes dispositivos al incluir los datos de la fuente dentro del archivo PDF.
+
+**¿Puedo incrustar sólo fuentes específicas en lugar de todas?**  
+Sí, puedes elegir selectivamente qué fuentes incorporar según tus necesidades.
+
+**¿Cómo gestiona Aspose.PDF las licencias para incrustar fuentes?**  
+Aspose ofrece varias opciones de licencia, incluidas pruebas gratuitas y licencias temporales para fines de evaluación.
+
+**¿Cuáles son algunos problemas comunes que se encuentran al incrustar fuentes?**  
+Los problemas comunes incluyen rutas de fuente incorrectas o formatos de fuente no compatibles. Asegúrese de que Aspose.PDF pueda acceder a sus rutas de PDF y archivos de fuente y que estos sean compatibles.
+
+**¿Puedo automatizar el proceso de incrustar fuentes en varios documentos?**  
+Sí, puedes crear un script para este proceso usando la API de Aspose.PDF para gestionar el procesamiento por lotes de manera eficiente.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

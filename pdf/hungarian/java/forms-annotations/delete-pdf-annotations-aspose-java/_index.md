@@ -105,16 +105,21 @@ Az útmutató követésével megtanultad, hogyan távolíthatsz el hatékonyan m
 **Következő lépések**Kísérletezzen különböző oldalakkal, és fedezze fel az Aspose.PDF által kínált további funkciókat.
 
 ## GYIK szekció
-1. **Eltávolíthatom a megjegyzéseket az összes oldalról?**
-   - Igen, ciklusonként ismételje meg az egyes oldalakat az alkalmazáshoz `delete()` metódus a teljes dokumentumban.
-2. **Milyen típusú megjegyzéseket lehet eltávolítani?**
-   - A PDF által támogatott összes megjegyzéstípus (pl. szöveg, hivatkozások) eltávolítható.
-3. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   - Bontsd le a feldolgozást kisebb feladatokra, és kezeld gondosan a memóriahasználatot.
-4. **Alkalmas az Aspose.PDF kötegelt feldolgozásra?**
-   - Abszolút! A robusztus API-ja támogatja több fájl egymás utáni vagy párhuzamos feldolgozását.
-5. **Feltételesen eltávolíthatók a megjegyzések?**
-   - Igen, a megjegyzéseket törlés előtt szűrheti meghatározott kritériumok alapján.
+
+**Eltávolíthatom a megjegyzéseket az összes oldalról?**  
+Igen, ciklusonként ismételje meg az egyes oldalakat az alkalmazáshoz `delete()` metódus a teljes dokumentumban.
+
+**Milyen típusú megjegyzéseket lehet eltávolítani?**  
+A PDF által támogatott összes megjegyzéstípus (pl. szöveg, hivatkozások) eltávolítható.
+
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Bontsd le a feldolgozást kisebb feladatokra, és kezeld gondosan a memóriahasználatot.
+
+**Alkalmas az Aspose.PDF kötegelt feldolgozásra?**  
+Abszolút! A robusztus API-ja támogatja több fájl egymás utáni vagy párhuzamos feldolgozását.
+
+**Feltételesen eltávolíthatók a megjegyzések?**  
+Igen, a megjegyzéseket törlés előtt szűrheti meghatározott kritériumok alapján.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)

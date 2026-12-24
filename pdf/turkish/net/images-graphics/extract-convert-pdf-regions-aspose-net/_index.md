@@ -172,20 +172,20 @@ PDF işleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Aspos
 
 ## SSS Bölümü
 
-1. **Aspose.PDF .NET ne için kullanılır?**
-   - Aspose.PDF for .NET, geliştiricilerin PDF dosyalarını programlı bir şekilde oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanır.
+**Aspose.PDF .NET ne için kullanılır?**  
+Aspose.PDF for .NET, geliştiricilerin PDF dosyalarını programlı bir şekilde oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanır.
 
-2. **Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işlerim?**
-   - Akışları derhal kapatarak ve kaynak yoğun işlemleri dikkatli bir şekilde yöneterek bellek kullanımını optimize edin.
+**Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işlerim?**  
+Akışları derhal kapatarak ve kaynak yoğun işlemleri dikkatli bir şekilde yöneterek bellek kullanımını optimize edin.
 
-3. **PDF sayfasının belirli bir bölgesinden metin çıkarabilir miyim?**
-   - Evet, kullanarak `PdfExtractor` sınıf, koordinatlarla birlikte tanımlandı `MovePosition`.
+**PDF sayfasının belirli bir bölgesinden metin çıkarabilir miyim?**  
+Evet, kullanarak `PdfExtractor` sınıf, koordinatlarla birlikte tanımlandı `MovePosition`.
 
-4. **Birden fazla bölgeyi aynı anda görüntüye dönüştürmek mümkün müdür?**
-   - Mevcut örnekte her seferinde bir bölge ele alınsa da, konumları buna göre ayarlayarak birden fazla bölge arasında geçiş yapabilirsiniz.
+**Birden fazla bölgeyi aynı anda görüntüye dönüştürmek mümkün müdür?**  
+Mevcut örnekte her seferinde bir bölge ele alınsa da, konumları buna göre ayarlayarak birden fazla bölge arasında geçiş yapabilirsiniz.
 
-5. **Aspose.PDF dönüştürme için hangi resim formatlarını destekler?**
-   - JPEG, PNG, BMP ve TIFF gibi çeşitli formatları destekler.
+**Aspose.PDF dönüştürme için hangi resim formatlarını destekler?**  
+JPEG, PNG, BMP ve TIFF gibi çeşitli formatları destekler.
 
 ## Kaynaklar
 

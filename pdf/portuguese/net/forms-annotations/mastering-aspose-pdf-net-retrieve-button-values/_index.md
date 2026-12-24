@@ -118,16 +118,21 @@ Como próximos passos, explore recursos mais avançados do Aspose.PDF ou conside
 **Chamada para ação:** Implemente essas estratégias em seus projetos e experimente em primeira mão o poder do Aspose.PDF .NET!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com PDFs grandes?**
-   - Use práticas eficientes de gerenciamento de memória e processe documentos em partes, se possível.
-2. **O Aspose.PDF pode ler todos os tipos de campos de botão?**
-   - Sim, ele suporta vários tipos de campos de botão em formulários PDF.
-3. **Existe uma maneira de modificar as opções de botões em um PDF?**
-   - Com certeza! Explore a documentação do Aspose.PDF para métodos relacionados à edição e criação de campos de formulário.
-4. **E se o nome do meu campo não corresponder exatamente?**
-   - Verifique novamente os nomes dos campos no PDF; mesmo pequenas discrepâncias podem causar erros.
-5. **Posso usar o Aspose.PDF com outras linguagens de programação?**
-   - Embora este guia se concentre no .NET, o Aspose.PDF também está disponível para Java e outras plataformas.
+
+**Como lidar com PDFs grandes?**  
+Use práticas eficientes de gerenciamento de memória e processe documentos em partes, se possível.
+
+**O Aspose.PDF pode ler todos os tipos de campos de botão?**  
+Sim, ele suporta vários tipos de campos de botão em formulários PDF.
+
+**Existe uma maneira de modificar as opções de botões em um PDF?**  
+Com certeza! Explore a documentação do Aspose.PDF para métodos relacionados à edição e criação de campos de formulário.
+
+**E se o nome do meu campo não corresponder exatamente?**  
+Verifique novamente os nomes dos campos no PDF; mesmo pequenas discrepâncias podem causar erros.
+
+**Posso usar o Aspose.PDF com outras linguagens de programação?**  
+Embora este guia se concentre no .NET, o Aspose.PDF também está disponível para Java e outras plataformas.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

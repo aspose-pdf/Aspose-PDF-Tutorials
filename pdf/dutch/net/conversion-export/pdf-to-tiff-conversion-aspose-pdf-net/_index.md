@@ -181,20 +181,20 @@ Ontdek verdere functionaliteiten in Aspose.PDF door de [officiële documentatie]
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik NuGet Package Manager of .NET CLI zoals beschreven in het gedeelte Vereisten.
-   
-2. **Kan ik kleuren-PDF's converteren naar grijstinten-TIFF's?**
-   - Ja, door aanpassing `TiffSettings` en gebruik makend van geschikte converters.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik NuGet Package Manager of .NET CLI zoals beschreven in het gedeelte Vereisten.
 
-3. **Wat zijn veelvoorkomende problemen bij het converteren van PDF naar TIFF?**
-   - Zorg voor de juiste licenties en toewijzing van bronnen om runtime-fouten te voorkomen.
+**Kan ik kleuren-PDF's converteren naar grijstinten-TIFF's?**  
+Ja, door aanpassing `TiffSettings` en gebruik makend van geschikte converters.
 
-4. **Hoe ga ik om met grote bestanden tijdens de conversie?**
-   - Overweeg het bestand op te delen of het geheugengebruik te optimaliseren via de Aspose.PDF-instellingen.
+**Wat zijn veelvoorkomende problemen bij het converteren van PDF naar TIFF?**  
+Zorg voor de juiste licenties en toewijzing van bronnen om runtime-fouten te voorkomen.
 
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF voor .NET?**
-   - Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/pdf/net/) en ondersteuningsforums voor extra hulp.
+**Hoe ga ik om met grote bestanden tijdens de conversie?**  
+Overweeg het bestand op te delen of het geheugengebruik te optimaliseren via de Aspose.PDF-instellingen.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF voor .NET?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/pdf/net/) en ondersteuningsforums voor extra hulp.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/).

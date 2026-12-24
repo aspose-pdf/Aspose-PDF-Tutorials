@@ -139,16 +139,21 @@ In deze tutorial hebben we behandeld hoe u verschillende eigenschappen uit PDF-p
 Klaar om te experimenteren? Implementeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen ArtBox en MediaBox?**
-   - *Kunstdoos* definieert het gebied dat bedoeld is voor het weergeven van inhoud, terwijl *MediaBox* geeft de volledige fysieke grootte van de pagina weer, inclusief niet-afdrukbare gedeelten.
-2. **Kan ik eigenschappen van alle pagina's in een PDF-document extraheren?**
-   - Ja, herhaal `pdfDocument.Pages` om eigenschappen van elke pagina afzonderlijk te openen en op te halen.
-3. **Hoe verwerk ik versleutelde PDF's met Aspose.PDF voor .NET?**
-   - Gebruik de `Decrypt()` methode als u toestemming hebt om toegang te krijgen tot de inhoud of om de inloggegevens te gebruiken die u van de eigenaar van het document hebt gekregen.
-4. **Wat zijn veelvoorkomende problemen bij het ophalen van PDF-eigenschappen?**
-   - Onjuiste bestandspaden, niet-ondersteunde PDF-indelingen en ontbrekende afhankelijkheden kunnen tot fouten leiden. Zorg ervoor dat aan alle vereisten is voldaan voordat u uw code uitvoert.
-5. **Zit er een limiet aan het aantal pagina's dat ik kan verwerken met Aspose.PDF voor .NET?**
-   - Er is geen inherente paginalimiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de complexiteit van het document.
+
+**Wat is het verschil tussen ArtBox en MediaBox?**  
+*Kunstdoos* definieert het gebied dat bedoeld is voor het weergeven van inhoud, terwijl *MediaBox* geeft de volledige fysieke grootte van de pagina weer, inclusief niet-afdrukbare gedeelten.
+
+**Kan ik eigenschappen van alle pagina's in een PDF-document extraheren?**  
+Ja, herhaal `pdfDocument.Pages` om eigenschappen van elke pagina afzonderlijk te openen en op te halen.
+
+**Hoe verwerk ik versleutelde PDF's met Aspose.PDF voor .NET?**  
+Gebruik de `Decrypt()` methode als u toestemming hebt om toegang te krijgen tot de inhoud of om de inloggegevens te gebruiken die u van de eigenaar van het document hebt gekregen.
+
+**Wat zijn veelvoorkomende problemen bij het ophalen van PDF-eigenschappen?**  
+Onjuiste bestandspaden, niet-ondersteunde PDF-indelingen en ontbrekende afhankelijkheden kunnen tot fouten leiden. Zorg ervoor dat aan alle vereisten is voldaan voordat u uw code uitvoert.
+
+**Zit er een limiet aan het aantal pagina's dat ik kan verwerken met Aspose.PDF voor .NET?**  
+Er is geen inherente paginalimiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de complexiteit van het document.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

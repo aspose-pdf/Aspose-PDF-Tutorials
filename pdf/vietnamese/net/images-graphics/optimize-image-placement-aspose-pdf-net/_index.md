@@ -154,20 +154,20 @@ Khám phá thêm bằng cách tích hợp các chức năng của Aspose.PDF và
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện được thiết kế để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện được thiết kế để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.PDF cho .NET bằng Visual Studio?**
-   - Sử dụng NuGet Package Manager để tìm kiếm và cài đặt "Aspose.PDF."
+**Làm thế nào để cài đặt Aspose.PDF cho .NET bằng Visual Studio?**  
+Sử dụng NuGet Package Manager để tìm kiếm và cài đặt "Aspose.PDF."
 
-3. **Tôi có thể sử dụng thư viện này với các dự án .NET Core không?**
-   - Có, Aspose.PDF hỗ trợ cả .NET Framework và .NET Core.
+**Tôi có thể sử dụng thư viện này với các dự án .NET Core không?**  
+Có, Aspose.PDF hỗ trợ cả .NET Framework và .NET Core.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.PDF?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ.
+**Có những tùy chọn cấp phép nào cho Aspose.PDF?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất hình ảnh trong tệp PDF bằng Aspose.PDF?**
-   - Điều chỉnh độ phân giải hình ảnh và quản lý việc sử dụng tài nguyên hiệu quả trong quá trình xử lý.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất hình ảnh trong tệp PDF bằng Aspose.PDF?**  
+Điều chỉnh độ phân giải hình ảnh và quản lý việc sử dụng tài nguyên hiệu quả trong quá trình xử lý.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

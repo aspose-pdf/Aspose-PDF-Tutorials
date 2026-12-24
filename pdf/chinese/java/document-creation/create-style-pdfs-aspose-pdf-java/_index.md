@@ -138,16 +138,21 @@ Aspose.PDF for Java 功能多样，可用于多种实际场景：
 请随意在您的项目中实施这些技术！
 
 ## 常见问题解答部分
-1. **临时许可证和购买的许可证有什么区别？**
-   - 临时许可证提供完整的功能，不受评估限制，而购买的许可证允许生产使用。
-2. **我可以使用 Aspose.PDF for Java 向我的 PDF 添加图像吗？**
-   - 是的，Aspose.PDF 支持通过其添加图像 `Image` 班级。
-3. **如何使用 Aspose.PDF 高效处理大型文档？**
-   - 通过仅加载必要的部分并利用高效的数据处理实践来优化内存使用情况。
-4. **是否可以使用 Aspose.PDF 将多个 PDF 合并为一个？**
-   - 当然，你可以使用 `PdfFileEditor` 用于合并文档的类。
-5. **我可以自定义 PDF 文档中的文本样式吗？**
-   - 是的，通过 `TextFragment` 和 `TextState` 课程。
+
+**临时许可证和购买的许可证有什么区别？**  
+临时许可证提供完整的功能，不受评估限制，而购买的许可证允许生产使用。
+
+**我可以使用 Aspose.PDF for Java 向我的 PDF 添加图像吗？**  
+是的，Aspose.PDF 支持通过其添加图像 `Image` 班级。
+
+**如何使用 Aspose.PDF 高效处理大型文档？**  
+通过仅加载必要的部分并利用高效的数据处理实践来优化内存使用情况。
+
+**是否可以使用 Aspose.PDF 将多个 PDF 合并为一个？**  
+当然，你可以使用 `PdfFileEditor` 用于合并文档的类。
+
+**我可以自定义 PDF 文档中的文本样式吗？**  
+是的，通过 `TextFragment` 和 `TextState` 课程。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/java/)

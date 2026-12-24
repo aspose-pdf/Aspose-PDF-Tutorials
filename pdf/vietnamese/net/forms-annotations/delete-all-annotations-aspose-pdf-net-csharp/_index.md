@@ -159,16 +159,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này và 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý nhiều tệp PDF cùng lúc?**
-   - Xử lý từng tệp trong một vòng lặp, áp dụng `DeleteAnnotations` phương pháp riêng lẻ.
-2. **Tôi có thể xóa chú thích có chọn lọc dựa trên loại hoặc thuộc tính không?**
-   - Có, hãy sử dụng logic có điều kiện để lọc chú thích trước khi xóa chúng.
-3. **Nếu giấy phép Aspose.PDF của tôi hết hạn trong quá trình xử lý thì sao?**
-   - Đảm bảo giấy phép của bạn được gia hạn kịp thời và cân nhắc triển khai xử lý lỗi cho những tình huống như vậy.
-4. **Có hạn chế nào khi chạy mã này trên các hệ thống không phải Windows không?**
-   - Aspose.PDF hỗ trợ phát triển đa nền tảng, nhưng hãy thử nghiệm việc triển khai trong môi trường mục tiêu của bạn.
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Sử dụng các tài nguyên do diễn đàn hỗ trợ chính thức hoặc tài liệu của Aspose cung cấp để được trợ giúp khắc phục sự cố.
+**Làm thế nào để xử lý nhiều tệp PDF cùng lúc?**  
+Xử lý từng tệp trong một vòng lặp, áp dụng `DeleteAnnotations` phương pháp riêng lẻ.
+
+**Tôi có thể xóa chú thích có chọn lọc dựa trên loại hoặc thuộc tính không?**  
+Có, hãy sử dụng logic có điều kiện để lọc chú thích trước khi xóa chúng.
+
+**Nếu giấy phép Aspose.PDF của tôi hết hạn trong quá trình xử lý thì sao?**  
+Đảm bảo giấy phép của bạn được gia hạn kịp thời và cân nhắc triển khai xử lý lỗi cho những tình huống như vậy.
+
+**Có hạn chế nào khi chạy mã này trên các hệ thống không phải Windows không?**  
+Aspose.PDF hỗ trợ phát triển đa nền tảng, nhưng hãy thử nghiệm việc triển khai trong môi trường mục tiêu của bạn.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Sử dụng các tài nguyên do diễn đàn hỗ trợ chính thức hoặc tài liệu của Aspose cung cấp để được trợ giúp khắc phục sự cố.
 
 ## Tài nguyên
 

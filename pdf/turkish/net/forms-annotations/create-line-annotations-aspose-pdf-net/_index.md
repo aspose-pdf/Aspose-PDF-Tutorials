@@ -172,20 +172,20 @@ Artık Aspose.PDF for .NET kullanarak satır ek açıklamaları oluşturmayı ö
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Kurulum bölümünde anlatıldığı gibi herhangi bir paket yöneticisini kullanın.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Kurulum bölümünde anlatıldığı gibi herhangi bir paket yöneticisini kullanın.
 
-2. **Çizgi renklerini ve stillerini özelleştirebilir miyim?**
-   - Evet, şu özellikler gibi: `LineColor` Ve `Dash` tam özelleştirmeye izin verin.
+**Çizgi renklerini ve stillerini özelleştirebilir miyim?**  
+Evet, şu özellikler gibi: `LineColor` Ve `Dash` tam özelleştirmeye izin verin.
 
-3. **Açıklamaların bazı kullanım durumları nelerdir?**
-   - Açıklamalar, metni vurgulamak, çizgi çizmek veya PDF'lere yorum eklemek için kullanılabilir.
+**Açıklamaların bazı kullanım durumları nelerdir?**  
+Açıklamalar, metni vurgulamak, çizgi çizmek veya PDF'lere yorum eklemek için kullanılabilir.
 
-4. **Aspose.PDF için lisanslama işlemini nasıl yaparım?**
-   - Geçici veya tam lisans alın [Aspose web sitesi](https://purchase.aspose.com/buy).
+**Aspose.PDF için lisanslama işlemini nasıl yaparım?**  
+Geçici veya tam lisans alın [Aspose web sitesi](https://purchase.aspose.com/buy).
 
-5. **Açıklamalarım düzgün görüntülenmezse ne olur?**
-   - Koordinatlarınızın ve özelliklerinizin doğru ayarlandığından emin olun; konsolda herhangi bir istisna olup olmadığını kontrol edin.
+**Açıklamalarım düzgün görüntülenmezse ne olur?**  
+Koordinatlarınızın ve özelliklerinizin doğru ayarlandığından emin olun; konsolda herhangi bir istisna olup olmadığını kontrol edin.
 
 ## Kaynaklar
 

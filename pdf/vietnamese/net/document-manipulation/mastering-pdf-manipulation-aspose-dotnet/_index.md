@@ -144,16 +144,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản về tải và thao
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Thực hiện theo hướng dẫn thiết lập trong phần "Thiết lập Aspose.PDF cho .NET" bằng trình quản lý gói bạn thích.
-2. **Tôi có thể thao tác nhiều trang cùng lúc bằng Aspose.PDF không?**
-   - Vâng, lặp lại `doc.Pages` để áp dụng các thay đổi trên nhiều trang trong một tài liệu.
-3. **XYZExplicitDestination là gì?**
-   - Đây là loại đích cho phép điều hướng chính xác bằng cách chỉ định tọa độ và mức thu phóng trên trang PDF.
-4. **Phiên bản dùng thử miễn phí có hạn chế nào không?**
-   - Bản dùng thử miễn phí có thể có những hạn chế về sử dụng, như hình mờ hoặc giới hạn thời gian truy cập vào các tính năng.
-5. **Tôi phải xử lý lỗi như thế nào khi thao tác với tệp PDF?**
-   - Triển khai các khối try-catch xung quanh mã của bạn và tham khảo tài liệu Aspose.PDF để xử lý các ngoại lệ cụ thể.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Thực hiện theo hướng dẫn thiết lập trong phần "Thiết lập Aspose.PDF cho .NET" bằng trình quản lý gói bạn thích.
+
+**Tôi có thể thao tác nhiều trang cùng lúc bằng Aspose.PDF không?**  
+Vâng, lặp lại `doc.Pages` để áp dụng các thay đổi trên nhiều trang trong một tài liệu.
+
+**XYZExplicitDestination là gì?**  
+Đây là loại đích cho phép điều hướng chính xác bằng cách chỉ định tọa độ và mức thu phóng trên trang PDF.
+
+**Phiên bản dùng thử miễn phí có hạn chế nào không?**  
+Bản dùng thử miễn phí có thể có những hạn chế về sử dụng, như hình mờ hoặc giới hạn thời gian truy cập vào các tính năng.
+
+**Tôi phải xử lý lỗi như thế nào khi thao tác với tệp PDF?**  
+Triển khai các khối try-catch xung quanh mã của bạn và tham khảo tài liệu Aspose.PDF để xử lý các ngoại lệ cụ thể.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

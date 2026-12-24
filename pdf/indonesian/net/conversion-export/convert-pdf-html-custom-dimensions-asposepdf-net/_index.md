@@ -175,20 +175,20 @@ Sebagai langkah berikutnya, jelajahi fitur tambahan yang ditawarkan oleh Aspose.
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Aspose.PDF untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file PDF dalam aplikasi .NET.
-   
-2. **Dapatkah saya menyesuaikan gaya batas halaman saat mengonversi PDF ke HTML?**
-   - Ya, Anda dapat mengonfigurasi gaya batas yang berbeda menggunakan `HtmlSaveOptions`.
+**Apa itu Aspose.PDF untuk .NET?**  
+Aspose.PDF untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file PDF dalam aplikasi .NET.
 
-3. **Bagaimana cara menangani dokumen PDF berukuran besar selama konversi?**
-   - Gunakan teknik yang hemat memori seperti `MemoryStream` dan pemrosesan batch.
+**Dapatkah saya menyesuaikan gaya batas halaman saat mengonversi PDF ke HTML?**  
+Ya, Anda dapat mengonfigurasi gaya batas yang berbeda menggunakan `HtmlSaveOptions`.
 
-4. **Apakah Aspose.PDF untuk .NET kompatibel dengan semua versi .NET?**
-   - Mendukung .NET Framework dan .NET Core, tetapi selalu periksa detail kompatibilitas terbaru di situs dokumentasinya.
+**Bagaimana cara menangani dokumen PDF berukuran besar selama konversi?**  
+Gunakan teknik yang hemat memori seperti `MemoryStream` dan pemrosesan batch.
 
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dari pakar komunitas dan staf Aspose.
+**Apakah Aspose.PDF untuk .NET kompatibel dengan semua versi .NET?**  
+Mendukung .NET Framework dan .NET Core, tetapi selalu periksa detail kompatibilitas terbaru di situs dokumentasinya.
+
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dari pakar komunitas dan staf Aspose.
 
 ## Sumber daya
 

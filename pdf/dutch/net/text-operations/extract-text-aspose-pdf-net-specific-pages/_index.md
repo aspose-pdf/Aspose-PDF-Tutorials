@@ -161,20 +161,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog en strooml
 
 ## FAQ-sectie
 
-1. **Hoe kan ik multi-threaded extractie uitvoeren met Aspose.PDF?**
-   - Zorg voor threadveiligheid door voor elk PDF-bestand instantiegebaseerde bewerkingen te gebruiken.
+**Hoe kan ik multi-threaded extractie uitvoeren met Aspose.PDF?**  
+Zorg voor threadveiligheid door voor elk PDF-bestand instantiegebaseerde bewerkingen te gebruiken.
 
-2. **Kan Aspose.PDF tekst uit wachtwoordbeveiligde PDF's halen?**
-   - Ja, u kunt het document eerst decoderen of tijdens het binden een wachtwoord opgeven.
+**Kan Aspose.PDF tekst uit wachtwoordbeveiligde PDF's halen?**  
+Ja, u kunt het document eerst decoderen of tijdens het binden een wachtwoord opgeven.
 
-3. **Wat is de beste manier om grote PDF-bestanden te beheren met Aspose.PDF?**
-   - Gebruik streaming- en geheugenefficiënte methoden voor verwerking.
+**Wat is de beste manier om grote PDF-bestanden te beheren met Aspose.PDF?**  
+Gebruik streaming- en geheugenefficiënte methoden voor verwerking.
 
-4. **Hoe integreer ik Aspose.PDF met andere systemen, zoals databases?**
-   - Gebruik functies voor gegevensextractie om databasevelden rechtstreeks vanuit PDF's in te vullen.
+**Hoe integreer ik Aspose.PDF met andere systemen, zoals databases?**  
+Gebruik functies voor gegevensextractie om databasevelden rechtstreeks vanuit PDF's in te vullen.
 
-5. **Zit er een limiet aan het aantal pagina's waaruit ik tekst kan halen?**
-   - Hoewel er geen specifieke limiet bestaat, moet u rekening houden met de gevolgen voor de prestaties bij zeer grote documenten.
+**Zit er een limiet aan het aantal pagina's waaruit ik tekst kan halen?**  
+Hoewel er geen specifieke limiet bestaat, moet u rekening houden met de gevolgen voor de prestaties bij zeer grote documenten.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-referentie](https://reference.aspose.com/pdf/net/)

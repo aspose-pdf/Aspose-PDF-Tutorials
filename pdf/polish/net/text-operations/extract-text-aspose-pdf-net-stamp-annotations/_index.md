@@ -126,16 +126,21 @@ Teraz wiesz, jak wyodrębnić tekst z adnotacji stempli w plikach PDF za pomocą
 Poznaj więcej funkcji Aspose.PDF, takich jak znakowanie wodne lub wypełnianie formularzy, aby zwiększyć możliwości manipulacji plikami PDF. Gotowy, aby wdrożyć to w praktyce? Spróbuj wdrożyć rozwiązanie w rzeczywistym scenariuszu już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę wyodrębnić tekst z dowolnego typu adnotacji za pomocą Aspose.PDF?**
-   - Tak, można wyodrębnić tekst z różnych typów adnotacji, uzyskując dostęp do ich określonych właściwości i wyglądów.
-2. **Jakie są najczęstsze problemy przy wyodrębnianiu tekstu?**
-   - Do typowych problemów należą nieprawidłowe indeksowanie adnotacji lub nieprawidłowa inicjalizacja `TextAbsorber`.
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Stosuj techniki oszczędzające pamięć, takie jak szybkie pozbywanie się przedmiotów i przetwarzanie dokumentów w częściach.
-4. **Czy Aspose.PDF nadaje się do zastosowań korporacyjnych?**
-   - Oczywiście! Jest zaprojektowany do obsługi solidnych, skalowalnych rozwiązań do zarządzania dokumentami.
-5. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, dostępna jest bezpłatna wersja próbna, jednak warto rozważyć nabycie licencji zapewniającej pełną funkcjonalność bez ograniczeń.
+
+**Czy mogę wyodrębnić tekst z dowolnego typu adnotacji za pomocą Aspose.PDF?**  
+Tak, można wyodrębnić tekst z różnych typów adnotacji, uzyskując dostęp do ich określonych właściwości i wyglądów.
+
+**Jakie są najczęstsze problemy przy wyodrębnianiu tekstu?**  
+Do typowych problemów należą nieprawidłowe indeksowanie adnotacji lub nieprawidłowa inicjalizacja `TextAbsorber`.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Stosuj techniki oszczędzające pamięć, takie jak szybkie pozbywanie się przedmiotów i przetwarzanie dokumentów w częściach.
+
+**Czy Aspose.PDF nadaje się do zastosowań korporacyjnych?**  
+Oczywiście! Jest zaprojektowany do obsługi solidnych, skalowalnych rozwiązań do zarządzania dokumentami.
+
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, dostępna jest bezpłatna wersja próbna, jednak warto rozważyć nabycie licencji zapewniającej pełną funkcjonalność bez ograniczeń.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

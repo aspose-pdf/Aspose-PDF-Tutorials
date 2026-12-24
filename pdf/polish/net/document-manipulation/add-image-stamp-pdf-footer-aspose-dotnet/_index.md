@@ -144,16 +144,21 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak dodać stempel obr
 Zachęcamy do wypróbowania tego rozwiązania w swoich projektach i poznania szerszego potencjału Aspose.PDF!
 
 ## Sekcja FAQ
-1. **Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**
-   Zacznij od zainstalowania biblioteki za pośrednictwem NuGet, a następnie, jeśli to konieczne, skonfiguruj licencję próbną.
-2. **Czy mogę użyć dowolnego pliku graficznego jako stempla?**
-   Tak, ale upewnij się, że jest on dostępny w określonej ścieżce w kodzie.
-3. **Jakie są najczęstsze problemy przy dodawaniu stempla graficznego?**
-   Nieprawidłowe ścieżki plików lub nieobsługiwane formaty obrazów mogą być przyczyną błędów.
-4. **Czy ta funkcja jest dostępna dla innych języków programowania?**
-   Aspose.PDF oferuje podobne funkcje na wielu platformach, w tym Java i C++.
-5. **Jak zaktualizować licencję?**
-   Odwiedzać [Zakup Aspose](https://purchase.aspose.com/buy) aby zarządzać swoją subskrypcją lub ją uaktualniać.
+
+**Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**  
+Zacznij od zainstalowania biblioteki za pośrednictwem NuGet, a następnie, jeśli to konieczne, skonfiguruj licencję próbną.
+
+**Czy mogę użyć dowolnego pliku graficznego jako stempla?**  
+Tak, ale upewnij się, że jest on dostępny w określonej ścieżce w kodzie.
+
+**Jakie są najczęstsze problemy przy dodawaniu stempla graficznego?**  
+Nieprawidłowe ścieżki plików lub nieobsługiwane formaty obrazów mogą być przyczyną błędów.
+
+**Czy ta funkcja jest dostępna dla innych języków programowania?**  
+Aspose.PDF oferuje podobne funkcje na wielu platformach, w tym Java i C++.
+
+**Jak zaktualizować licencję?**  
+Odwiedzać [Zakup Aspose](https://purchase.aspose.com/buy) aby zarządzać swoją subskrypcją lub ją uaktualniać.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose PDF .NET Referencja](https://reference.aspose.com/pdf/net/)

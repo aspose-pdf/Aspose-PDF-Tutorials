@@ -139,20 +139,20 @@ Prêt à créer vos propres brochures PDF ? Explorez les ressources ci-dessous 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un livret PDF ?**
-   Un livret réorganise les pages d’un document afin qu’elles puissent être imprimées recto verso, pliées et reliées facilement.
+**Qu'est-ce qu'un livret PDF ?**  
+Un livret réorganise les pages d’un document afin qu’elles puissent être imprimées recto verso, pliées et reliées facilement.
 
-2. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   Oui, vous pouvez l'essayer avec une licence d'essai gratuite.
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, vous pouvez l'essayer avec une licence d'essai gratuite.
 
-3. **Comment gérer efficacement les fichiers volumineux dans .NET à l'aide d'Aspose.PDF ?**
-   Utilisez des flux pour lire et écrire des PDF sans charger l’intégralité du fichier en mémoire.
+**Comment gérer efficacement les fichiers volumineux dans .NET à l'aide d'Aspose.PDF ?**  
+Utilisez des flux pour lire et écrire des PDF sans charger l’intégralité du fichier en mémoire.
 
-4. **Quelles sont les limites d’un essai gratuit pour Aspose.PDF ?**
-   Les essais gratuits peuvent avoir des restrictions sur les fonctionnalités ou la taille du document.
+**Quelles sont les limites d’un essai gratuit pour Aspose.PDF ?**  
+Les essais gratuits peuvent avoir des restrictions sur les fonctionnalités ou la taille du document.
 
-5. **Comment puis-je optimiser les performances lors de la création de livrets PDF ?**
-   Minimisez les opérations inutiles, utilisez des structures de données efficaces et gérez les ressources avec soin.
+**Comment puis-je optimiser les performances lors de la création de livrets PDF ?**  
+Minimisez les opérations inutiles, utilisez des structures de données efficaces et gérez les ressources avec soin.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

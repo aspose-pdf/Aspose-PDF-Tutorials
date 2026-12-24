@@ -141,20 +141,20 @@ Pronti a prendere il controllo delle vostre attività di unione PDF? Provate a i
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una potente libreria per creare, modificare e manipolare file PDF all'interno di applicazioni .NET.
+**Che cos'è Aspose.PDF per .NET?**  
+Una potente libreria per creare, modificare e manipolare file PDF all'interno di applicazioni .NET.
 
-2. **Come faccio a unire i PDF con intervalli di pagine specifici utilizzando Aspose.PDF?**
-   - Utilizzare il `Append` metodo e specifica le pagine iniziale e finale che vuoi includere.
+**Come faccio a unire i PDF con intervalli di pagine specifici utilizzando Aspose.PDF?**  
+Utilizzare il `Append` metodo e specifica le pagine iniziale e finale che vuoi includere.
 
-3. **Posso unire più di due file PDF contemporaneamente?**
-   - Sì, definire percorsi aggiuntivi nel `sourceFiles` array secondo necessità.
+**Posso unire più di due file PDF contemporaneamente?**  
+Sì, definire percorsi aggiuntivi nel `sourceFiles` array secondo necessità.
 
-4. **Cosa devo fare se il processo di unione fallisce?**
-   - Controllare i percorsi dei file, le autorizzazioni e assicurarsi che Aspose.PDF sia installato correttamente e abbia la licenza.
+**Cosa devo fare se il processo di unione fallisce?**  
+Controllare i percorsi dei file, le autorizzazioni e assicurarsi che Aspose.PDF sia installato correttamente e abbia la licenza.
 
-5. **Ci sono limitazioni al numero di PDF che possono essere uniti?**
-   - La limitazione principale è la memoria di sistema; altrimenti è possibile unire tutti i file necessari entro limiti pratici.
+**Ci sono limitazioni al numero di PDF che possono essere uniti?**  
+La limitazione principale è la memoria di sistema; altrimenti è possibile unire tutti i file necessari entro limiti pratici.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

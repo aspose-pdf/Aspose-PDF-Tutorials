@@ -123,20 +123,20 @@ Ya domina la carga de una licencia de Aspose.PDF desde un archivo mediante .NET.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo verifico que mi licencia esté activa después de cargarla desde un archivo?** 
-   Revise los registros de la aplicación para ver si hay mensajes de confirmación o utilice declaraciones de depuración en su código para validar que la licencia se haya configurado correctamente.
+**¿Cómo verifico que mi licencia esté activa después de cargarla desde un archivo?**  
+Revise los registros de la aplicación para ver si hay mensajes de confirmación o utilice declaraciones de depuración en su código para validar que la licencia se haya configurado correctamente.
 
-2. **¿Puedo cargar múltiples licencias dinámicamente según la entrada del usuario?**
-   Sí, ajusta el `LICENSE_PATH` variable en tiempo de ejecución para cambiar entre diferentes licencias según sea necesario.
+**¿Puedo cargar múltiples licencias dinámicamente según la entrada del usuario?**  
+Sí, ajusta el `LICENSE_PATH` variable en tiempo de ejecución para cambiar entre diferentes licencias según sea necesario.
 
-3. **¿Qué sucede si mi archivo de licencia está dañado o no es accesible?**
-   La aplicación volverá al modo de prueba con funcionalidad limitada hasta que se resuelva el problema.
+**¿Qué sucede si mi archivo de licencia está dañado o no es accesible?**  
+La aplicación volverá al modo de prueba con funcionalidad limitada hasta que se resuelva el problema.
 
-4. **¿Es posible automatizar las actualizaciones de licencias en múltiples servidores?**
-   Sí, las herramientas de implementación de scripts pueden ayudar a distribuir archivos de licencia actualizados de manera eficiente en toda su infraestructura.
+**¿Es posible automatizar las actualizaciones de licencias en múltiples servidores?**  
+Sí, las herramientas de implementación de scripts pueden ayudar a distribuir archivos de licencia actualizados de manera eficiente en toda su infraestructura.
 
-5. **¿Cómo obtengo una licencia temporal para fines de evaluación?**
-   Visite el sitio web de Aspose y solicite una licencia temporal directamente desde su página de licencias.
+**¿Cómo obtengo una licencia temporal para fines de evaluación?**  
+Visite el sitio web de Aspose y solicite una licencia temporal directamente desde su página de licencias.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

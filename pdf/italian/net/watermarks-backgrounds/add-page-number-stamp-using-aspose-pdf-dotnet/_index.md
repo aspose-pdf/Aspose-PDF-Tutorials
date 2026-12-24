@@ -134,16 +134,21 @@ Ora hai imparato ad aggiungere un timbro con il numero di pagina ai tuoi PDF uti
 Per esplorare ulteriormente le capacità di Aspose.PDF, consulta la sua ampia documentazione o le funzionalità aggiuntive come la filigrana o la crittografia.
 
 ## Sezione FAQ
-1. **Che cosa è un timbro con numerazione delle pagine?**
-   - Un indicatore visivo su ogni pagina che ne indica la sequenza all'interno del documento.
-2. **Posso personalizzare la posizione del timbro?**
-   - Sì, regola le proprietà di allineamento orizzontale e verticale per posizionare il timbro come desideri.
-3. **Aspose.PDF è compatibile con tutte le versioni .NET?**
-   - Supporta un'ampia gamma di .NET Framework; verifica la compatibilità su [Documentazione di Aspose](https://reference.aspose.com/pdf/net/).
-4. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Ottimizzare l'utilizzo della memoria e prendere in considerazione l'elaborazione dei documenti in batch più piccoli.
-5. **Posso aggiungere altri tipi di timbri o filigrane?**
-   - Sì, Aspose.PDF offre numerose opzioni per personalizzare l'aspetto del documento, oltre alla numerazione delle pagine.
+
+**Che cosa è un timbro con numerazione delle pagine?**  
+Un indicatore visivo su ogni pagina che ne indica la sequenza all'interno del documento.
+
+**Posso personalizzare la posizione del timbro?**  
+Sì, regola le proprietà di allineamento orizzontale e verticale per posizionare il timbro come desideri.
+
+**Aspose.PDF è compatibile con tutte le versioni .NET?**  
+Supporta un'ampia gamma di .NET Framework; verifica la compatibilità su [Documentazione di Aspose](https://reference.aspose.com/pdf/net/).
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Ottimizzare l'utilizzo della memoria e prendere in considerazione l'elaborazione dei documenti in batch più piccoli.
+
+**Posso aggiungere altri tipi di timbri o filigrane?**  
+Sì, Aspose.PDF offre numerose opzioni per personalizzare l'aspetto del documento, oltre alla numerazione delle pagine.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

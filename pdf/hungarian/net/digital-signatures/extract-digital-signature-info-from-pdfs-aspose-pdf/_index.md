@@ -204,20 +204,20 @@ Készen áll a következő lépésre? Próbálja ki ezt a megoldást a projektj�
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.PDF for .NET fájlt?**
-   - Ez egy olyan könyvtár, amelyet PDF dokumentumok kezelésére terveztek, beleértve a digitális aláírások kinyerését és ellenőrzését.
-   
-2. **Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy olyan könyvtár, amelyet PDF dokumentumok kezelésére terveztek, beleértve a digitális aláírások kinyerését és ellenőrzését.
 
-3. **Hogyan kezeljem a hibákat a tanúsítványok kinyerése során?**
-   - A kivételek kezelésére try-catch blokkokat használj, különösen a fájlhozzáférési problémák esetén.
+**Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
 
-4. **Lehetséges egyszerre több aláírást is kinyerni?**
-   - Feltétlenül! Ismételje át a lekért aláírásnevek listáját. `GetSignNames()`.
+**Hogyan kezeljem a hibákat a tanúsítványok kinyerése során?**  
+A kivételek kezelésére try-catch blokkokat használj, különösen a fájlhozzáférési problémák esetén.
 
-5. **Milyen típusú digitális aláírások dolgozhatók fel?**
-   - Az Aspose.PDF különféle típusokat kezel, beleértve a PKCS#1-et és a PKCS#7-et.
+**Lehetséges egyszerre több aláírást is kinyerni?**  
+Feltétlenül! Ismételje át a lekért aláírásnevek listáját. `GetSignNames()`.
+
+**Milyen típusú digitális aláírások dolgozhatók fel?**  
+Az Aspose.PDF különféle típusokat kezel, beleértve a PKCS#1-et és a PKCS#7-et.
 
 ## Erőforrás
 

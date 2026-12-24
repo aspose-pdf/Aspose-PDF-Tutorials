@@ -127,16 +127,21 @@ Dalam tutorial ini, kami membahas cara mengonversi file PCL ke PDF menggunakan A
 - Integrasikan fungsi konversi ke dalam proyek Anda sendiri.
 
 ## Bagian FAQ (H2)
-1. **Apa perbedaan antara konversi PCL ke PDF secara langsung dan berbasis aliran?**
-   - Konversi langsung membaca dari sebuah berkas, sementara konversi berbasis aliran menggunakan aliran dalam memori untuk fleksibilitas.
-2. **Dapatkah saya menggunakan Aspose.PDF dengan framework .NET lain seperti ASP.NET Core?**
-   - Ya, Aspose.PDF kompatibel dengan berbagai platform .NET termasuk ASP.NET Core.
-3. **Bagaimana cara menangani file PCL berukuran besar selama konversi?**
-   - Pertimbangkan untuk menggunakan konversi berbasis aliran untuk mengelola memori secara lebih efisien.
-4. **Apa saja batasan dalam mengonversi PCL ke PDF?**
-   - Meskipun Aspose.PDF mendukung banyak fitur, perintah PCL tertentu yang rumit mungkin tidak dapat dikonversi dengan sempurna.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
+
+**Apa perbedaan antara konversi PCL ke PDF secara langsung dan berbasis aliran?**  
+Konversi langsung membaca dari sebuah berkas, sementara konversi berbasis aliran menggunakan aliran dalam memori untuk fleksibilitas.
+
+**Dapatkah saya menggunakan Aspose.PDF dengan framework .NET lain seperti ASP.NET Core?**  
+Ya, Aspose.PDF kompatibel dengan berbagai platform .NET termasuk ASP.NET Core.
+
+**Bagaimana cara menangani file PCL berukuran besar selama konversi?**  
+Pertimbangkan untuk menggunakan konversi berbasis aliran untuk mengelola memori secara lebih efisien.
+
+**Apa saja batasan dalam mengonversi PCL ke PDF?**  
+Meskipun Aspose.PDF mendukung banyak fitur, perintah PCL tertentu yang rumit mungkin tidak dapat dikonversi dengan sempurna.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Referensi Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

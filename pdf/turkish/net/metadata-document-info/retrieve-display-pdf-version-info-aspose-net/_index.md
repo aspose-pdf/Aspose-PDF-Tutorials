@@ -132,20 +132,20 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümü bugün projenizde uy
 
 ## SSS Bölümü
 
-1. **Sistemimde internet erişimi kısıtlıysa Aspose.PDF'yi nasıl yüklerim?**  
-   Paketi ve bağımlılıklarını manuel olarak şu adresten indirebilirsiniz: [Aspose İndirmeleri](https://releases.aspose.com/pdf/net/) ve sonra bunları projenize ekleyin.
+**Sistemimde internet erişimi kısıtlıysa Aspose.PDF'yi nasıl yüklerim?**  
+Paketi ve bağımlılıklarını manuel olarak şu adresten indirebilirsiniz: [Aspose İndirmeleri](https://releases.aspose.com/pdf/net/) ve sonra bunları projenize ekleyin.
 
-2. **.NET projelerinde sürüm alma ile ilgili yaygın sorunlar nelerdir?**  
-   Tüm NuGet paketlerinin güncel olduğundan emin olun; çünkü güncel olmayan kitaplıklar sürüm verilerinin alınmasında tutarsızlıklara yol açabilir.
+**.NET projelerinde sürüm alma ile ilgili yaygın sorunlar nelerdir?**  
+Tüm NuGet paketlerinin güncel olduğundan emin olun; çünkü güncel olmayan kitaplıklar sürüm verilerinin alınmasında tutarsızlıklara yol açabilir.
 
-3. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
-   Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/pdf/net/) Lisans satın almadan önce özelliklerini değerlendirmek.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/pdf/net/) Lisans satın almadan önce özelliklerini değerlendirmek.
 
-4. **Aspose.PDF ile ilgili sorunlarla karşılaşırsam nereden destek alabilirim?**  
-   Aspose topluluk forumunu şu adresten ziyaret edin: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) Hem geliştiricilerden hem de Aspose destek ekibinden yardım isteyin.
+**Aspose.PDF ile ilgili sorunlarla karşılaşırsam nereden destek alabilirim?**  
+Aspose topluluk forumunu şu adresten ziyaret edin: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) Hem geliştiricilerden hem de Aspose destek ekibinden yardım isteyin.
 
-5. **Aspose.PDF kullanmadan sürüm bilgisini almak mümkün müdür?**  
-   .NET'te montaj meta verilerine doğrudan erişebilmenize rağmen, Aspose.PDF'den yararlanmak, PDF ile ilgili ek işlevlerle süreci basitleştirir.
+**Aspose.PDF kullanmadan sürüm bilgisini almak mümkün müdür?**  
+.NET'te montaj meta verilerine doğrudan erişebilmenize rağmen, Aspose.PDF'den yararlanmak, PDF ile ilgili ek işlevlerle süreci basitleştirir.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

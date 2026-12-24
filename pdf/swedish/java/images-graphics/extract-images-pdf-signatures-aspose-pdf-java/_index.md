@@ -146,16 +146,20 @@ Nästa steg kan innefatta att integrera dessa funktioner i större system eller 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF?**
-   - Aspose.PDF är ett omfattande bibliotek för att bearbeta PDF-filer i Java, och erbjuder robusta funktioner för att skapa och manipulera dokument.
-2. **Hur installerar jag Aspose.PDF för mitt projekt?**
-   - Lägg till beroendet i din Maven- eller Gradle-byggfil som visas i den här guiden.
-3. **Kan jag extrahera bilder från fält som inte är signaturfält?**
-   - Den här handledningen fokuserar på signaturfält, men du kan anpassa liknande metoder för andra fälttyper med ytterligare logik.
-4. **Finns det några begränsningar när man använder en gratis provversion av Aspose.PDF?**
-   - Den kostnadsfria provperioden ger fullständig åtkomst till bibliotekets funktioner, begränsad endast av utvärderingsmeddelanden i dina dokument.
-5. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Överväg att bearbeta dem i bitar och se till att korrekta metoder för resurshantering följs.
+**Vad är Aspose.PDF?**  
+Aspose.PDF är ett omfattande bibliotek för att bearbeta PDF-filer i Java, och erbjuder robusta funktioner för att skapa och manipulera dokument.
+
+**Hur installerar jag Aspose.PDF för mitt projekt?**  
+Lägg till beroendet i din Maven- eller Gradle-byggfil som visas i den här guiden.
+
+**Kan jag extrahera bilder från fält som inte är signaturfält?**  
+Den här handledningen fokuserar på signaturfält, men du kan anpassa liknande metoder för andra fälttyper med ytterligare logik.
+
+**Finns det några begränsningar när man använder en gratis provversion av Aspose.PDF?**  
+Den kostnadsfria provperioden ger fullständig åtkomst till bibliotekets funktioner, begränsad endast av utvärderingsmeddelanden i dina dokument.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Överväg att bearbeta dem i bitar och se till att korrekta metoder för resurshantering följs.
 
 ## Resurser
 - [Aspose.PDF Java-dokumentation](https://reference.aspose.com/pdf/java/)

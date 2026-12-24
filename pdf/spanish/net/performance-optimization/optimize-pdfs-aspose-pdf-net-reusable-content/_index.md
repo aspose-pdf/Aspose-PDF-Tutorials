@@ -162,20 +162,20 @@ Optimizar archivos PDF con contenido de página reutilizable con Aspose.PDF para
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice el Administrador de paquetes NuGet, la CLI de .NET o descárguelo directamente desde [Sitio web de Aspose](https://releases.aspose.com/pdf/net/).
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice el Administrador de paquetes NuGet, la CLI de .NET o descárguelo directamente desde [Sitio web de Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **¿Qué es una función de contenido de página reutilizable?**
-   - Permite que los archivos PDF almacenen elementos repetidos en varias páginas en una sola ubicación, lo que reduce el tamaño del archivo.
+**¿Qué es una función de contenido de página reutilizable?**  
+Permite que los archivos PDF almacenen elementos repetidos en varias páginas en una sola ubicación, lo que reduce el tamaño del archivo.
 
-3. **¿Puedo usar Aspose.PDF para .NET sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita o una licencia temporal para tener acceso a todas las funciones temporalmente.
+**¿Puedo usar Aspose.PDF para .NET sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita o una licencia temporal para tener acceso a todas las funciones temporalmente.
 
-4. **¿Cuáles son los beneficios de optimizar archivos PDF?**
-   - Requisitos de almacenamiento reducidos, tiempos de carga más rápidos y capacidades de uso compartido mejoradas.
+**¿Cuáles son los beneficios de optimizar archivos PDF?**  
+Requisitos de almacenamiento reducidos, tiempos de carga más rápidos y capacidades de uso compartido mejoradas.
 
-5. **¿Cómo aplico una licencia en Aspose.PDF?**
-   - Usar `SetLicense` Método con la ruta del archivo de licencia para desbloquear todas las funciones.
+**¿Cómo aplico una licencia en Aspose.PDF?**  
+Usar `SetLicense` Método con la ruta del archivo de licencia para desbloquear todas las funciones.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

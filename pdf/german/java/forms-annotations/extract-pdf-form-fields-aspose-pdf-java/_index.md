@@ -124,16 +124,20 @@ Bereit für weitere Herausforderungen mit Aspose.PDF? Experimentieren Sie mit ve
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit verschlüsselten PDFs mit Aspose.PDF um?**
-   - Sie können die `Document` Integrierte Methoden der Klasse zum Entschlüsseln und Zugreifen auf gesicherte PDFs.
-2. **Kann ich Formularfelder aus mehrseitigen PDFs extrahieren?**
-   - Ja, Aspose.PDF verarbeitet alle Seiten einheitlich, sodass Sie jedes Feld unabhängig von seinem Seitenstandort durchlaufen können.
-3. **Was passiert, wenn ein Feld keinen Wert hat?**
-   - Der `getValue()` Die Methode gibt eine leere Zeichenfolge oder Null zurück. Behandeln Sie diese Fälle daher in Ihrer Codelogik.
-4. **Wie installiere ich Aspose.PDF auf einem Linux-System?**
-   - Stellen Sie sicher, dass Sie Java installiert haben, und befolgen Sie die gleichen Abhängigkeitseinstellungen wie für andere Plattformen, die Maven oder Gradle verwenden.
-5. **Welche Alternativen zu Aspose.PDF gibt es zum Extrahieren von PDF-Daten?**
-   - Andere Bibliotheken wie Apache PDFBox und iText können ebenfalls ähnliche Aufgaben ausführen, obwohl Aspose.PDF einen robusten Funktionsumfang bietet.
+**Wie gehe ich mit verschlüsselten PDFs mit Aspose.PDF um?**  
+Sie können die `Document` Integrierte Methoden der Klasse zum Entschlüsseln und Zugreifen auf gesicherte PDFs.
+
+**Kann ich Formularfelder aus mehrseitigen PDFs extrahieren?**  
+Ja, Aspose.PDF verarbeitet alle Seiten einheitlich, sodass Sie jedes Feld unabhängig von seinem Seitenstandort durchlaufen können.
+
+**Was passiert, wenn ein Feld keinen Wert hat?**  
+Der `getValue()` Die Methode gibt eine leere Zeichenfolge oder Null zurück. Behandeln Sie diese Fälle daher in Ihrer Codelogik.
+
+**Wie installiere ich Aspose.PDF auf einem Linux-System?**  
+Stellen Sie sicher, dass Sie Java installiert haben, und befolgen Sie die gleichen Abhängigkeitseinstellungen wie für andere Plattformen, die Maven oder Gradle verwenden.
+
+**Welche Alternativen zu Aspose.PDF gibt es zum Extrahieren von PDF-Daten?**  
+Andere Bibliotheken wie Apache PDFBox und iText können ebenfalls ähnliche Aufgaben ausführen, obwohl Aspose.PDF einen robusten Funktionsumfang bietet.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

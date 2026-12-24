@@ -141,20 +141,21 @@ Agora, você já deve conseguir criar PDFs multicamadas com facilidade usando o 
 Pronto para mergulhar mais fundo? Comece a experimentar hoje mesmo!
 
 ## Seção de perguntas frequentes (H2)
-1. **Como posso alterar o estilo da fonte no meu PDF?**
-   - Usar `TextState.FontStyle` dentro de um `TextFragment`.
 
-2. **E se minhas imagens não forem exibidas corretamente?**
-   - Certifique-se de que os caminhos das imagens estejam corretos e acessíveis.
+**Como posso alterar o estilo da fonte no meu PDF?**  
+Usar `TextState.FontStyle` dentro de um `TextFragment`.
 
-3. **O Aspose.PDF pode ser usado para processamento em lote de documentos?**
-   - Sim, ele suporta o manuseio eficiente de múltiplos arquivos.
+**E se minhas imagens não forem exibidas corretamente?**  
+Certifique-se de que os caminhos das imagens estejam corretos e acessíveis.
 
-4. **Como lidar com problemas de licenciamento com o Aspose.PDF?**
-   - Consulte o [Aspose Compra](https://purchase.aspose.com/buy) página para detalhes da licença.
+**O Aspose.PDF pode ser usado para processamento em lote de documentos?**  
+Sim, ele suporta o manuseio eficiente de múltiplos arquivos.
 
-5. **Quais são algumas etapas comuns de solução de problemas se meu PDF não estiver salvando?**
-   - Verifique os caminhos dos arquivos, as permissões e garanta a inicialização correta do objeto Documento.
+**Como lidar com problemas de licenciamento com o Aspose.PDF?**  
+Consulte o [Aspose Compra](https://purchase.aspose.com/buy) página para detalhes da licença.
+
+**Quais são algumas etapas comuns de solução de problemas se meu PDF não estiver salvando?**  
+Verifique os caminhos dos arquivos, as permissões e garanta a inicialização correta do objeto Documento.
 
 ## Recursos
 - **Documentação**: Guias completos em [Documentação Aspose](https://reference.aspose.com/pdf/net/)

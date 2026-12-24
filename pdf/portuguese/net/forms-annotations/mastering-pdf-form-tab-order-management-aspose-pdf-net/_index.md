@@ -178,14 +178,15 @@ Neste tutorial, exploramos como gerenciar com eficiência a ordem de tabulação
 Pronto para levar suas habilidades de gerenciamento de PDF para o próximo nível? Experimente implementar esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é uma ordem de tabulação em formulários PDF?**
-   A ordem de tabulação refere-se à sequência na qual os campos do formulário são acessados quando os usuários navegam por eles usando a tecla Tab.
 
-2. **Posso usar o Aspose.PDF para .NET com outras linguagens de programação?**
-   O Aspose.PDF oferece funcionalidade semelhante em diferentes plataformas, mas este tutorial aborda especificamente ambientes C# e .NET.
+**O que é uma ordem de tabulação em formulários PDF?**  
+A ordem de tabulação refere-se à sequência na qual os campos do formulário são acessados quando os usuários navegam por eles usando a tecla Tab.
 
-3. **Como posso solucionar problemas com configurações de ordem de tabulação que não são salvas?**
-   Certifique-se de que o documento seja salvo após definir a ordem das tabulações. Verifique se há erros durante a operação de salvamento ou confirme se você possui permissões de gravação no diretório de saída.
+**Posso usar o Aspose.PDF para .NET com outras linguagens de programação?**  
+O Aspose.PDF oferece funcionalidade semelhante em diferentes plataformas, mas este tutorial aborda especificamente ambientes C# e .NET.
 
-4. **O Aspose.PDF é gratuito para usar?**
-   Embora uma versão de teste gratuita esteja disponível, a funcionalidade completa requer a compra de uma licença ou a obtenção de uma temporária. [Site da Aspose](https://purchase.aspose.com/).
+**Como posso solucionar problemas com configurações de ordem de tabulação que não são salvas?**  
+Certifique-se de que o documento seja salvo após definir a ordem das tabulações. Verifique se há erros durante a operação de salvamento ou confirme se você possui permissões de gravação no diretório de saída.
+
+**O Aspose.PDF é gratuito para usar?**  
+Embora uma versão de teste gratuita esteja disponível, a funcionalidade completa requer a compra de uma licença ou a obtenção de uma temporária. [Site da Aspose](https://purchase.aspose.com/).

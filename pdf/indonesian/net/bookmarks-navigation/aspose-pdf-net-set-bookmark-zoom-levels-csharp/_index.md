@@ -122,16 +122,21 @@ Selamat! Anda kini telah menguasai seni pengaturan level zoom penanda halaman me
 - Jelajahi pilihan penyesuaian lain yang tersedia di pustaka Aspose.PDF.
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**
-   - Instal melalui NuGet dan impor namespace yang diperlukan dalam proyek Anda.
-2. **Dapatkah saya mengatur tingkat zoom yang berbeda untuk beberapa penanda buku?**
-   - Ya, buat terpisah `OutlineItemCollection` objek dengan perbedaan `XYZExplicitDestination` pengaturan.
-3. **Apa arti parameter '0' di XYZExplicitDestination?**
-   - Ini mewakili tampilan halaman penuh (tingkat zoom 0).
-4. **Dapatkah fitur ini diterapkan pada PDF yang baru dibuat?**
-   - Tentu saja! Anda dapat menambahkan penanda halaman dan mengatur tingkat pembesaran gambar selama proses pembuatan.
-5. **Di mana saya dapat menemukan fitur Aspose.PDF yang lebih canggih?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan lengkap.
+
+**Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**  
+Instal melalui NuGet dan impor namespace yang diperlukan dalam proyek Anda.
+
+**Dapatkah saya mengatur tingkat zoom yang berbeda untuk beberapa penanda buku?**  
+Ya, buat terpisah `OutlineItemCollection` objek dengan perbedaan `XYZExplicitDestination` pengaturan.
+
+**Apa arti parameter '0' di XYZExplicitDestination?**  
+Ini mewakili tampilan halaman penuh (tingkat zoom 0).
+
+**Dapatkah fitur ini diterapkan pada PDF yang baru dibuat?**  
+Tentu saja! Anda dapat menambahkan penanda halaman dan mengatur tingkat pembesaran gambar selama proses pembuatan.
+
+**Di mana saya dapat menemukan fitur Aspose.PDF yang lebih canggih?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose Dokumen PDF .NET](https://reference.aspose.com/pdf/net/)

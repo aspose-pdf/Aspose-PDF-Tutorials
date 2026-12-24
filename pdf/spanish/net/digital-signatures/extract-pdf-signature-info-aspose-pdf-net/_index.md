@@ -146,20 +146,20 @@ Ahora sabe cómo extraer información de firma de archivos PDF con Aspose.PDF pa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un campo de firma PDF?**
-   - Una sección dentro de un documento PDF donde se pueden colocar firmas digitales para verificación.
+**¿Qué es un campo de firma PDF?**  
+Una sección dentro de un documento PDF donde se pueden colocar firmas digitales para verificación.
 
-2. **¿Cómo instalo Aspose.PDF en Linux?**
-   - Utilice la compatibilidad .NET Core y siga pasos de instalación similares a los descritos anteriormente.
+**¿Cómo instalo Aspose.PDF en Linux?**  
+Utilice la compatibilidad .NET Core y siga pasos de instalación similares a los descritos anteriormente.
 
-3. **¿Puedo extraer otra información además de los certificados de las firmas?**
-   - Esta guía se centra en la extracción de certificados, pero explore la documentación de la biblioteca para obtener funciones adicionales.
+**¿Puedo extraer otra información además de los certificados de las firmas?**  
+Esta guía se centra en la extracción de certificados, pero explore la documentación de la biblioteca para obtener funciones adicionales.
 
-4. **¿Esta función está disponible en todas las versiones de Aspose.PDF?**
-   - Comprueba el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para obtener detalles específicos de la versión.
+**¿Esta función está disponible en todas las versiones de Aspose.PDF?**  
+Comprueba el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para obtener detalles específicos de la versión.
 
-5. **¿Qué pasa si encuentro problemas de rendimiento?**
-   - Revise las prácticas de administración de memoria y optimice el uso de recursos según lo discutido.
+**¿Qué pasa si encuentro problemas de rendimiento?**  
+Revise las prácticas de administración de memoria y optimice el uso de recursos según lo discutido.
 
 ## Recursos
 

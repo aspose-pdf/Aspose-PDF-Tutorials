@@ -143,20 +143,20 @@ Siap untuk meningkatkan keterampilan pemrosesan PDF Anda ke tingkat berikutnya? 
 
 ## Bagian FAQ
 
-1. **Apa itu font Tipe 1?**
-   - Font Tipe 1 adalah format font berskala yang dikembangkan oleh Adobe dan digunakan secara luas untuk penataan huruf profesional dan persiapan dokumen.
+**Apa itu font Tipe 1?**  
+Font Tipe 1 adalah format font berskala yang dikembangkan oleh Adobe dan digunakan secara luas untuk penataan huruf profesional dan persiapan dokumen.
 
-2. **Mengapa saya harus menanamkan font di PDF saya?**
-   - Menanamkan font memastikan dokumen Anda ditampilkan secara konsisten di semua perangkat, mempertahankan tampilan yang diinginkan.
+**Mengapa saya harus menanamkan font di PDF saya?**  
+Menanamkan font memastikan dokumen Anda ditampilkan secara konsisten di semua perangkat, mempertahankan tampilan yang diinginkan.
 
-3. **Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya sebelum memutuskan pembelian atau lisensi sementara.
+**Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya sebelum memutuskan pembelian atau lisensi sementara.
 
-4. **Apa yang harus saya lakukan jika font saya tidak tertanam dengan benar?**
-   - Periksa berkas font yang hilang dan pastikan jalur dokumen Anda benar.
+**Apa yang harus saya lakukan jika font saya tidak tertanam dengan benar?**  
+Periksa berkas font yang hilang dan pastikan jalur dokumen Anda benar.
 
-5. **Bagaimana pengaruh penyematan font terhadap ukuran PDF?**
-   - Meskipun menyematkan font dapat meningkatkan ukuran berkas, hal itu memastikan konsistensi dan keandalan dalam cara dokumen dilihat.
+**Bagaimana pengaruh penyematan font terhadap ukuran PDF?**  
+Meskipun menyematkan font dapat meningkatkan ukuran berkas, hal itu memastikan konsistensi dan keandalan dalam cara dokumen dilihat.
 
 ## Sumber daya
 

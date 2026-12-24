@@ -153,20 +153,20 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Daha derinlere dalarak keşfedi
 
 ## SSS Bölümü
 
-1. **N-Up sayfa düzeni nedir?**
-   - Birden fazla PDF sayfasını tek bir sayfada ızgara biçiminde düzenleme yöntemi; genellikle yerden tasarruf etmek veya özet belgeler oluşturmak için kullanılır.
-   
-2. **Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.PDF Java ve Python da dahil olmak üzere birçok dili destekler.
+**N-Up sayfa düzeni nedir?**  
+Birden fazla PDF sayfasını tek bir sayfada ızgara biçiminde düzenleme yöntemi; genellikle yerden tasarruf etmek veya özet belgeler oluşturmak için kullanılır.
 
-3. **Akış hatalarını nasıl giderebilirim?**
-   - Akışların doğru şekilde açıldığından ve dosya yollarının doğru olduğundan emin olun. Sorunlar devam ederse dosya izinlerini kontrol edin.
+**Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.PDF Java ve Python da dahil olmak üzere birçok dili destekler.
 
-4. **N-Up dönüşümünde sayfa sayısında bir sınırlama var mıdır?**
-   - Sınır, bellek kısıtlamalarına bağlıdır; büyük belgeler için verimli bir kullanım sağlayın.
+**Akış hatalarını nasıl giderebilirim?**  
+Akışların doğru şekilde açıldığından ve dosya yollarının doğru olduğundan emin olun. Sorunlar devam ederse dosya izinlerini kontrol edin.
 
-5. **Aspose.PDF kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose GitHub deposu](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) Kod örnekleri ve eğitimler için.
+**N-Up dönüşümünde sayfa sayısında bir sınırlama var mıdır?**  
+Sınır, bellek kısıtlamalarına bağlıdır; büyük belgeler için verimli bir kullanım sağlayın.
+
+**Aspose.PDF kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose GitHub deposu](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) Kod örnekleri ve eğitimler için.
 
 ## Kaynaklar
 

@@ -137,20 +137,20 @@ To deepen your understanding of Aspose.PDF's capabilities, consider exploring ad
 
 ## FAQ Section
 
-1. **What is an N-up layout?**
-   - An N-up layout arranges multiple pages into a single page with several columns and rows to reduce document length and printing costs.
-   
-2. **Can I use Aspose.PDF without purchasing a license?**
-   - Yes, you can start with a free trial to evaluate its features.
+**What is an N-up layout?**  
+An N-up layout arranges multiple pages into a single page with several columns and rows to reduce document length and printing costs.
 
-3. **Is it possible to customize the column and row count for my N-up layout?**
-   - Absolutely! Customize these parameters as needed using `nUpRows` and `nUpColumns`.
+**Can I use Aspose.PDF without purchasing a license?**  
+Yes, you can start with a free trial to evaluate its features.
 
-4. **How do I handle large PDF files when creating an N-up layout?**
-   - Utilize memory management techniques such as disposing of objects with `using` statements to optimize performance.
+**Is it possible to customize the column and row count for my N-up layout?**  
+Absolutely! Customize these parameters as needed using `nUpRows` and `nUpColumns`.
 
-5. **Where can I find more information about Aspose.PDF features?**
-   - Visit the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) for comprehensive details and examples.
+**How do I handle large PDF files when creating an N-up layout?**  
+Utilize memory management techniques such as disposing of objects with `using` statements to optimize performance.
+
+**Where can I find more information about Aspose.PDF features?**  
+Visit the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) for comprehensive details and examples.
 
 ## Resources
 

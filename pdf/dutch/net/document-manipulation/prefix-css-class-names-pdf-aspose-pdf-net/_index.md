@@ -146,16 +146,20 @@ Klaar om het uit te proberen? Duik in uw projecten en ontdek hoe deze oplossing 
 
 ## FAQ-sectie
 
-1. **Wat is het doel van het toevoegen van CSS-klassenamen als voorvoegsel bij HTML-conversie?**
-   - Om een unieke stijl te garanderen voor meerdere geconverteerde documenten, zodat conflicten worden voorkomen.
-2. **Kan ik het voorvoegsel voor CSS-klassen met meer dan twee segmenten aanpassen?**
-   - Ja, u kunt elke gewenste tekenreeks als voorvoegsel opgeven, afhankelijk van uw behoeften.
-3. **Hoe ga ik om met uitzonderingen tijdens de conversie van PDF naar HTML?**
-   - Gebruik try-catch-blokken om uitzonderingen vast te leggen en te loggen voor probleemoplossing.
-4. **Is het mogelijk om meerdere PDF's tegelijk te converteren met Aspose.PDF?**
-   - Absoluut! Batchverwerking kan worden geïmplementeerd door iteraties door een verzameling documenten te maken.
-5. **Wat zijn de systeemvereisten voor het uitvoeren van Aspose.PDF?**
-   - Zorg ervoor dat u .NET Framework of .NET Core hebt geïnstalleerd en dat er voldoende geheugen is om grote bestanden te verwerken.
+**Wat is het doel van het toevoegen van CSS-klassenamen als voorvoegsel bij HTML-conversie?**  
+Om een unieke stijl te garanderen voor meerdere geconverteerde documenten, zodat conflicten worden voorkomen.
+
+**Kan ik het voorvoegsel voor CSS-klassen met meer dan twee segmenten aanpassen?**  
+Ja, u kunt elke gewenste tekenreeks als voorvoegsel opgeven, afhankelijk van uw behoeften.
+
+**Hoe ga ik om met uitzonderingen tijdens de conversie van PDF naar HTML?**  
+Gebruik try-catch-blokken om uitzonderingen vast te leggen en te loggen voor probleemoplossing.
+
+**Is het mogelijk om meerdere PDF's tegelijk te converteren met Aspose.PDF?**  
+Absoluut! Batchverwerking kan worden geïmplementeerd door iteraties door een verzameling documenten te maken.
+
+**Wat zijn de systeemvereisten voor het uitvoeren van Aspose.PDF?**  
+Zorg ervoor dat u .NET Framework of .NET Core hebt geïnstalleerd en dat er voldoende geheugen is om grote bestanden te verwerken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

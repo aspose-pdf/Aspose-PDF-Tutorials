@@ -123,20 +123,20 @@ Nächste Schritte? Experimentieren Sie mit verschiedenen Konfigurationen und int
 
 ## FAQ-Bereich
 
-1. **Wie überprüfe ich, ob meine Lizenz aktiv ist, nachdem ich sie aus einer Datei geladen habe?** 
-   Suchen Sie in den Anwendungsprotokollen nach Bestätigungsmeldungen oder verwenden Sie Debug-Anweisungen in Ihrem Code, um zu überprüfen, ob die Lizenz erfolgreich eingerichtet wurde.
+**Wie überprüfe ich, ob meine Lizenz aktiv ist, nachdem ich sie aus einer Datei geladen habe?**  
+Suchen Sie in den Anwendungsprotokollen nach Bestätigungsmeldungen oder verwenden Sie Debug-Anweisungen in Ihrem Code, um zu überprüfen, ob die Lizenz erfolgreich eingerichtet wurde.
 
-2. **Kann ich basierend auf Benutzereingaben mehrere Lizenzen dynamisch laden?**
-   Ja, passen Sie die `LICENSE_PATH` Variable zur Laufzeit, um bei Bedarf zwischen verschiedenen Lizenzen zu wechseln.
+**Kann ich basierend auf Benutzereingaben mehrere Lizenzen dynamisch laden?**  
+Ja, passen Sie die `LICENSE_PATH` Variable zur Laufzeit, um bei Bedarf zwischen verschiedenen Lizenzen zu wechseln.
 
-3. **Was passiert, wenn meine Lizenzdatei beschädigt oder nicht zugänglich ist?**
-   Bis das Problem behoben ist, wird die Anwendung in den Testmodus mit eingeschränkter Funktionalität zurückgesetzt.
+**Was passiert, wenn meine Lizenzdatei beschädigt oder nicht zugänglich ist?**  
+Bis das Problem behoben ist, wird die Anwendung in den Testmodus mit eingeschränkter Funktionalität zurückgesetzt.
 
-4. **Ist es möglich, Lizenzaktualisierungen über mehrere Server hinweg zu automatisieren?**
-   Ja, Skriptbereitstellungstools können dabei helfen, aktualisierte Lizenzdateien effizient in Ihrer Infrastruktur zu verteilen.
+**Ist es möglich, Lizenzaktualisierungen über mehrere Server hinweg zu automatisieren?**  
+Ja, Skriptbereitstellungstools können dabei helfen, aktualisierte Lizenzdateien effizient in Ihrer Infrastruktur zu verteilen.
 
-5. **Wie erhalte ich eine temporäre Lizenz zu Evaluierungszwecken?**
-   Besuchen Sie die Website von Aspose und beantragen Sie direkt auf der Lizenzierungsseite eine temporäre Lizenz.
+**Wie erhalte ich eine temporäre Lizenz zu Evaluierungszwecken?**  
+Besuchen Sie die Website von Aspose und beantragen Sie direkt auf der Lizenzierungsseite eine temporäre Lizenz.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

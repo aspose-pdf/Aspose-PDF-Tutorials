@@ -127,16 +127,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET ein getaggtes PDF mit ei
 Entdecken Sie zusätzliche Funktionen von Aspose.PDF, z. B. die Bearbeitung vorhandener Dokumente oder die Konvertierung zwischen Formaten.
 
 ## FAQ-Bereich
-1. **Was ist ein getaggtes PDF?**
-   - Ein getaggtes PDF bietet Strukturinformationen, die Bildschirmlesegeräten dabei helfen, den Dokumentinhalt richtig zu interpretieren.
-2. **Warum hochauflösende Bilder in PDFs verwenden?**
-   - Hochauflösende Bilder gewährleisten Klarheit und Detailgenauigkeit, was für Zugänglichkeit und Qualität entscheidend ist.
-3. **Kann ich Tags in meiner PDF anpassen?**
-   - Ja, Sie können verschiedenen Elementen in Ihrer PDF-Datei benutzerdefinierte Tags zuweisen, um mehr Kontext bereitzustellen.
-4. **Was sind die Vorteile der Verwendung von Aspose.PDF?**
-   - Aspose.PDF vereinfacht die Erstellung, Bearbeitung und Konvertierung von PDFs mit Schwerpunkt auf Zugänglichkeit und Leistung.
-5. **Wie handhabe ich die Lizenzierung für Aspose.PDF?**
-   - Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz beantragen, um alle Funktionen von Aspose.PDF zu erkunden.
+
+**Was ist ein getaggtes PDF?**  
+Ein getaggtes PDF bietet Strukturinformationen, die Bildschirmlesegeräten dabei helfen, den Dokumentinhalt richtig zu interpretieren.
+
+**Warum hochauflösende Bilder in PDFs verwenden?**  
+Hochauflösende Bilder gewährleisten Klarheit und Detailgenauigkeit, was für Zugänglichkeit und Qualität entscheidend ist.
+
+**Kann ich Tags in meiner PDF anpassen?**  
+Ja, Sie können verschiedenen Elementen in Ihrer PDF-Datei benutzerdefinierte Tags zuweisen, um mehr Kontext bereitzustellen.
+
+**Was sind die Vorteile der Verwendung von Aspose.PDF?**  
+Aspose.PDF vereinfacht die Erstellung, Bearbeitung und Konvertierung von PDFs mit Schwerpunkt auf Zugänglichkeit und Leistung.
+
+**Wie handhabe ich die Lizenzierung für Aspose.PDF?**  
+Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz beantragen, um alle Funktionen von Aspose.PDF zu erkunden.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -128,16 +128,21 @@ Ebben az oktatóanyagban megtanultad, hogyan kinyerhetsz értékes információk
 Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Átfogó könyvtár PDF fájlok .NET alkalmazásokban történő kezeléséhez, lehetővé téve a PDF fájlok létrehozását, módosítását és információk kinyerését.
-2. **Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**
-   - Adja meg a jelszót a következő használatával: `PdfFileInfo` konstruktor vagy dokumentumok megnyitása a következővel: `Document` jelszó paramétereket támogató osztálymetódusok.
-3. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Kezdj egy ingyenes próbaverzióval, amely teljes hozzáférést biztosít a funkciókhoz, de a próbaverzióhoz tartozó vízjelek megjelennek a kimeneti fájlokon.
-4. **Milyen PDF metaadatok kinyerhetők?**
-   - Könnyen lekérhető metaadatok, például tárgy, cím, kulcsszavak, létrehozó, létrehozási dátum és módosítási dátum.
-5. **Hogyan biztosíthatom az optimális teljesítményt nagy PDF-ek feldolgozásakor?**
-   - Használjon hatékony memóriakezelési technikákat, például az objektumok azonnali megsemmisítését, és ahol lehetséges, vegye fontolóra a párhuzamos dokumentumfeldolgozást.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Átfogó könyvtár PDF fájlok .NET alkalmazásokban történő kezeléséhez, lehetővé téve a PDF fájlok létrehozását, módosítását és információk kinyerését.
+
+**Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**  
+Adja meg a jelszót a következő használatával: `PdfFileInfo` konstruktor vagy dokumentumok megnyitása a következővel: `Document` jelszó paramétereket támogató osztálymetódusok.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Kezdj egy ingyenes próbaverzióval, amely teljes hozzáférést biztosít a funkciókhoz, de a próbaverzióhoz tartozó vízjelek megjelennek a kimeneti fájlokon.
+
+**Milyen PDF metaadatok kinyerhetők?**  
+Könnyen lekérhető metaadatok, például tárgy, cím, kulcsszavak, létrehozó, létrehozási dátum és módosítási dátum.
+
+**Hogyan biztosíthatom az optimális teljesítményt nagy PDF-ek feldolgozásakor?**  
+Használjon hatékony memóriakezelési technikákat, például az objektumok azonnali megsemmisítését, és ahol lehetséges, vegye fontolóra a párhuzamos dokumentumfeldolgozást.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

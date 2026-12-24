@@ -167,20 +167,20 @@ I den här handledningen utforskade vi hur man manipulerar PDF-annoteringar med 
 
 ## FAQ-sektion
 
-1. **Hur ändrar jag anteckningar i en PDF med C#?**
-   - Använda `PdfAnnotationEditor` och dess metoder för att läsa in, ändra och spara din PDF-fil med uppdaterade anteckningar.
+**Hur ändrar jag anteckningar i en PDF med C#?**  
+Använda `PdfAnnotationEditor` och dess metoder för att läsa in, ändra och spara din PDF-fil med uppdaterade anteckningar.
 
-2. **Kan jag ta bort specifika typer av annoteringar?**
-   - Ja, använd `DeleteAnnotation` metod som anger vilken typ du vill ta bort.
+**Kan jag ta bort specifika typer av annoteringar?**  
+Ja, använd `DeleteAnnotation` metod som anger vilken typ du vill ta bort.
 
-3. **Vilka är några praktiska användningsområden för Aspose.PDFs annoteringsfunktioner?**
-   - Användningsområden inkluderar dokumentgranskning, förbättring av utbildningsmaterial, hantering av juridiska dokument, projektuppföljning och marknadsföring.
+**Vilka är några praktiska användningsområden för Aspose.PDFs annoteringsfunktioner?**  
+Användningsområden inkluderar dokumentgranskning, förbättring av utbildningsmaterial, hantering av juridiska dokument, projektuppföljning och marknadsföring.
 
-4. **Hur kan jag importera anteckningar från en annan PDF?**
-   - Använd `ImportAnnotations` metod för att lägga till anteckningar i ditt aktuella dokument.
+**Hur kan jag importera anteckningar från en annan PDF?**  
+Använd `ImportAnnotations` metod för att lägga till anteckningar i ditt aktuella dokument.
 
-5. **Finns det några prestandaaspekter när man arbetar med stora PDF-filer?**
-   - Ja, säkerställ effektiv resursanvändning genom att kassera objekt på rätt sätt och överväg batchbearbetning för bättre prestanda.
+**Finns det några prestandaaspekter när man arbetar med stora PDF-filer?**  
+Ja, säkerställ effektiv resursanvändning genom att kassera objekt på rätt sätt och överväg batchbearbetning för bättre prestanda.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

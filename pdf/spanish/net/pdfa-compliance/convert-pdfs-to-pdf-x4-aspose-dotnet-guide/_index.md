@@ -150,20 +150,20 @@ Los próximos pasos podrían incluir explorar otras funciones de Aspose.PDF o in
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es PDF/X-4?**
-   - Es un formato estandarizado para impresión de alta calidad que admite la transparencia y la gestión del color.
+**¿Qué es PDF/X-4?**  
+Es un formato estandarizado para impresión de alta calidad que admite la transparencia y la gestión del color.
 
-2. **¿Puedo utilizar Aspose.PDF sin comprarlo inmediatamente?**
-   - Sí, comience con una prueba gratuita o una licencia temporal para explorar sus funciones.
+**¿Puedo utilizar Aspose.PDF sin comprarlo inmediatamente?**  
+Sí, comience con una prueba gratuita o una licencia temporal para explorar sus funciones.
 
-3. **¿La conversión a PDF/X-4 afecta el contenido del documento original?**
-   - El proceso de conversión garantiza el cumplimiento pero puede alterar elementos no admitidos para lograr compatibilidad.
+**¿La conversión a PDF/X-4 afecta el contenido del documento original?**  
+El proceso de conversión garantiza el cumplimiento pero puede alterar elementos no admitidos para lograr compatibilidad.
 
-4. **¿Qué pasa si encuentro errores durante la conversión?**
-   - Verifique sus perfiles ICC y asegúrese de que todas las dependencias estén configuradas correctamente.
+**¿Qué pasa si encuentro errores durante la conversión?**  
+Verifique sus perfiles ICC y asegúrese de que todas las dependencias estén configuradas correctamente.
 
-5. **¿Cómo puedo optimizar el rendimiento al convertir documentos grandes?**
-   - Utilice técnicas de gestión de memoria eficientes y considere dividir las tareas en partes más pequeñas y manejables.
+**¿Cómo puedo optimizar el rendimiento al convertir documentos grandes?**  
+Utilice técnicas de gestión de memoria eficientes y considere dividir las tareas en partes más pequeñas y manejables.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

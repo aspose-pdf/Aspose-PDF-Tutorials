@@ -153,16 +153,20 @@ En este tutorial, exploramos cómo eliminar eficazmente las acciones de apertura
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una acción de abrir documento en un PDF?**
-   - Una acción de abrir documento se activa automáticamente cuando se abre un archivo PDF, como abrir otro documento o navegar a una URL.
-2. **¿Puedo eliminar otras acciones además de la acción de abrir documento con Aspose.PDF?**
-   - Sí, Aspose.PDF le permite manipular varios tipos de acciones dentro de archivos PDF.
-3. **¿Existe algún costo asociado con el uso de Aspose.PDF para .NET?**
-   - Hay una prueba gratuita disponible. Para ampliar las funciones, es necesario adquirir una licencia temporal.
-4. **¿Cómo puedo garantizar la seguridad de mis archivos PDF al eliminar acciones?**
-   - Actualice periódicamente su software y siga las mejores prácticas en el manejo de documentos confidenciales para mantener la integridad de la seguridad.
-5. **¿Qué debo hacer si encuentro errores al utilizar Aspose.PDF para .NET?**
-   - Consulta el oficial [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) o consulte la documentación detallada para obtener sugerencias para la solución de problemas.
+**¿Qué es una acción de abrir documento en un PDF?**  
+Una acción de abrir documento se activa automáticamente cuando se abre un archivo PDF, como abrir otro documento o navegar a una URL.
+
+**¿Puedo eliminar otras acciones además de la acción de abrir documento con Aspose.PDF?**  
+Sí, Aspose.PDF le permite manipular varios tipos de acciones dentro de archivos PDF.
+
+**¿Existe algún costo asociado con el uso de Aspose.PDF para .NET?**  
+Hay una prueba gratuita disponible. Para ampliar las funciones, es necesario adquirir una licencia temporal.
+
+**¿Cómo puedo garantizar la seguridad de mis archivos PDF al eliminar acciones?**  
+Actualice periódicamente su software y siga las mejores prácticas en el manejo de documentos confidenciales para mantener la integridad de la seguridad.
+
+**¿Qué debo hacer si encuentro errores al utilizar Aspose.PDF para .NET?**  
+Consulta el oficial [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) o consulte la documentación detallada para obtener sugerencias para la solución de problemas.
 
 ## Recursos
 - **Documentación**:Para obtener información más detallada, visite el sitio [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/net/).

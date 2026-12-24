@@ -127,16 +127,21 @@ Khi làm việc với tệp PDF, đặc biệt là tệp lớn, hãy cân nhắc
 Bây giờ bạn đã có nền tảng vững chắc khi sử dụng Aspose.PDF for Java để chỉnh sửa các trường PDF. Thư viện mạnh mẽ này đơn giản hóa các tác vụ phức tạp, khiến nó trở thành lựa chọn tuyệt vời để quản lý tài liệu PDF theo chương trình. Khám phá thêm các chức năng như chuyển đổi tài liệu hoặc tích hợp chữ ký số khi bạn tiếp tục sử dụng Aspose.PDF for Java.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý nhiều trường hộp văn bản cùng một lúc?**
-   - Lặp lại qua `getFields()` danh sách, đúc mỗi `TextBoxField` khi cần thiết.
-2. **Nếu tệp PDF của tôi không có trường có tên đã chỉ định thì sao?**
-   - Đảm bảo rằng tên trường khớp chính xác; nếu không, bạn sẽ nhận được `null`. Triển khai xử lý lỗi để quản lý những trường hợp như vậy một cách hiệu quả.
-3. **Tôi có thể sử dụng Aspose.PDF cho Java trong các ứng dụng thương mại không?**
-   - Có, sau khi mua giấy phép từ Aspose. Có thể sử dụng bản dùng thử tạm thời trong quá trình phát triển.
-4. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Hãy cân nhắc sử dụng API phát trực tuyến do Aspose cung cấp để xử lý tài liệu mà không cần tải toàn bộ tài liệu vào bộ nhớ.
-5. **Có hỗ trợ cho các loại trường biểu mẫu khác như hộp kiểm hoặc nút radio không?**
-   - Có, các lớp tương tự tồn tại cho các loại trường khác nhau (`CheckBoxField`, `RadioButtonField`), cho phép bạn cũng có thể thao tác những điều này.
+
+**Làm thế nào để xử lý nhiều trường hộp văn bản cùng một lúc?**  
+Lặp lại qua `getFields()` danh sách, đúc mỗi `TextBoxField` khi cần thiết.
+
+**Nếu tệp PDF của tôi không có trường có tên đã chỉ định thì sao?**  
+Đảm bảo rằng tên trường khớp chính xác; nếu không, bạn sẽ nhận được `null`. Triển khai xử lý lỗi để quản lý những trường hợp như vậy một cách hiệu quả.
+
+**Tôi có thể sử dụng Aspose.PDF cho Java trong các ứng dụng thương mại không?**  
+Có, sau khi mua giấy phép từ Aspose. Có thể sử dụng bản dùng thử tạm thời trong quá trình phát triển.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Hãy cân nhắc sử dụng API phát trực tuyến do Aspose cung cấp để xử lý tài liệu mà không cần tải toàn bộ tài liệu vào bộ nhớ.
+
+**Có hỗ trợ cho các loại trường biểu mẫu khác như hộp kiểm hoặc nút radio không?**  
+Có, các lớp tương tự tồn tại cho các loại trường khác nhau (`CheckBoxField`, `RadioButtonField`), cho phép bạn cũng có thể thao tác những điều này.
 
 ## Tài nguyên
 Để biết thêm thông tin chi tiết và hỗ trợ thêm:

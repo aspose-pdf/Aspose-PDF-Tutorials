@@ -151,16 +151,21 @@ Para garantizar un rendimiento óptimo al trabajar con Aspose.PDF:
 Siguiendo esta guía, ha aprendido a administrar eficazmente las fuentes en sus archivos PDF con Aspose.PDF para .NET. Ahora está preparado para garantizar una presentación consistente y tamaños de archivo optimizados en todas las plataformas. Para más información, considere profundizar en... [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es el subconjunto de fuentes?**
-   La creación de subconjuntos de fuentes implica incrustar solo partes de una fuente necesarias en el documento para reducir el tamaño.
-2. **¿Puedo crear subconjuntos de fuentes en archivos PDF no incrustados?**
-   Sí, usando el `SubsetAllFonts` La estrategia incluirá fuentes no integradas como subconjuntos.
-3. **¿Cómo maneja Aspose.PDF los diferentes tipos de fuentes?**
-   Admite fuentes TrueType, OpenType y Type1, entre otras.
-4. **¿Qué debo hacer si una fuente no se integra correctamente?**
-   Verifique la disponibilidad de la fuente y asegúrese de tener los permisos correctos.
-5. **¿Existe soporte para directorios de fuentes personalizados?**
-   Sí, Aspose.PDF puede acceder a directorios de fuentes personalizados especificados durante la configuración.
+
+**¿Qué es el subconjunto de fuentes?**  
+La creación de subconjuntos de fuentes implica incrustar solo partes de una fuente necesarias en el documento para reducir el tamaño.
+
+**¿Puedo crear subconjuntos de fuentes en archivos PDF no incrustados?**  
+Sí, usando el `SubsetAllFonts` La estrategia incluirá fuentes no integradas como subconjuntos.
+
+**¿Cómo maneja Aspose.PDF los diferentes tipos de fuentes?**  
+Admite fuentes TrueType, OpenType y Type1, entre otras.
+
+**¿Qué debo hacer si una fuente no se integra correctamente?**  
+Verifique la disponibilidad de la fuente y asegúrese de tener los permisos correctos.
+
+**¿Existe soporte para directorios de fuentes personalizados?**  
+Sí, Aspose.PDF puede acceder a directorios de fuentes personalizados especificados durante la configuración.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

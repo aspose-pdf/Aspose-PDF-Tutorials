@@ -132,16 +132,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xác định 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc kiểm tra các trường bắt buộc trong tệp PDF là gì?**
-   - Đảm bảo cung cấp đầy đủ thông tin cần thiết trước khi nộp biểu mẫu.
-2. **Tôi có thể sử dụng Aspose.PDF với bất kỳ phiên bản .NET nào không?**
-   - Có, nó hỗ trợ nhiều phiên bản bao gồm .NET Framework và .NET Core/5+.
-3. **Tôi phải xử lý lỗi như thế nào khi tải tài liệu PDF?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ một cách khéo léo trong quá trình xử lý tệp.
-4. **Có giới hạn số lượng trường có thể kiểm tra không?**
-   - Không, bạn có thể chọn nhiều trường tùy theo số lượng trường có trong biểu mẫu PDF của bạn.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF cho .NET ở đâu?**
-   - Khám phá [tài liệu chính thức](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
+**Mục đích của việc kiểm tra các trường bắt buộc trong tệp PDF là gì?**  
+Đảm bảo cung cấp đầy đủ thông tin cần thiết trước khi nộp biểu mẫu.
+
+**Tôi có thể sử dụng Aspose.PDF với bất kỳ phiên bản .NET nào không?**  
+Có, nó hỗ trợ nhiều phiên bản bao gồm .NET Framework và .NET Core/5+.
+
+**Tôi phải xử lý lỗi như thế nào khi tải tài liệu PDF?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ một cách khéo léo trong quá trình xử lý tệp.
+
+**Có giới hạn số lượng trường có thể kiểm tra không?**  
+Không, bạn có thể chọn nhiều trường tùy theo số lượng trường có trong biểu mẫu PDF của bạn.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF cho .NET ở đâu?**  
+Khám phá [tài liệu chính thức](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/pdf/net/

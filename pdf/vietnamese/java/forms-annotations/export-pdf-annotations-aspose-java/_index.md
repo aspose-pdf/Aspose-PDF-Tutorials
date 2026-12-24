@@ -146,16 +146,20 @@ Hướng dẫn này đã đề cập đến cách xuất chú thích PDF bằng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF hỗ trợ những định dạng tệp nào để xuất chú thích?**
-   - Nó hỗ trợ các định dạng XFDF và FDF.
-2. **Tôi có thể xuất chú thích từ tất cả các trang của tài liệu PDF không?**
-   - Có, bạn có thể chỉ định phạm vi trang hoặc xuất từ toàn bộ tài liệu bằng cách điều chỉnh các tham số trong `exportAnnotationsXfdf`.
-3. **Có thể xuất những loại chú thích nào bằng Aspose.PDF?**
-   - Nhiều loại nội dung như Văn bản, Tô sáng và nhiều loại khác được hỗ trợ.
-4. **Làm thế nào để xử lý các tệp PDF lớn có nhiều chú thích?**
-   - Xử lý theo từng phần nhỏ hơn và tối ưu hóa việc sử dụng tài nguyên để duy trì hiệu suất.
-5. **Có cách nào để tự động hóa quy trình này khi xử lý hàng loạt nhiều tài liệu không?**
-   - Có, bạn có thể lập trình quy trình bằng cách sử dụng khả năng xử lý tệp của Java để lặp lại các thư mục PDF.
+**Aspose.PDF hỗ trợ những định dạng tệp nào để xuất chú thích?**  
+Nó hỗ trợ các định dạng XFDF và FDF.
+
+**Tôi có thể xuất chú thích từ tất cả các trang của tài liệu PDF không?**  
+Có, bạn có thể chỉ định phạm vi trang hoặc xuất từ toàn bộ tài liệu bằng cách điều chỉnh các tham số trong `exportAnnotationsXfdf`.
+
+**Có thể xuất những loại chú thích nào bằng Aspose.PDF?**  
+Nhiều loại nội dung như Văn bản, Tô sáng và nhiều loại khác được hỗ trợ.
+
+**Làm thế nào để xử lý các tệp PDF lớn có nhiều chú thích?**  
+Xử lý theo từng phần nhỏ hơn và tối ưu hóa việc sử dụng tài nguyên để duy trì hiệu suất.
+
+**Có cách nào để tự động hóa quy trình này khi xử lý hàng loạt nhiều tài liệu không?**  
+Có, bạn có thể lập trình quy trình bằng cách sử dụng khả năng xử lý tệp của Java để lặp lại các thư mục PDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

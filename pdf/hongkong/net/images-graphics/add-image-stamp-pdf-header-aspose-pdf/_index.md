@@ -151,16 +151,21 @@ if (!Directory.Exists(outputDirectory))
 您已經了解如何使用 Aspose.PDF for .NET 將自訂影像圖章新增至 PDF 標題。從設定庫到實作和管理文件路徑，您已準備好開始使用專業方式增強您的 PDF。接下來考慮探索更多功能，例如合併或加密 PDF。
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF for .NET？**
-   - 用於在 .NET 應用程式中操作 PDF 文件的庫。
-2. **如何將圖像印章添加到特定頁面而不是所有頁面？**
-   - 訪問所需的 `Page` 物件來自 `pdfDocument.Pages` 並申請 `AddStamp`。
-3. **我可以將 Aspose.PDF 用於商業用途嗎？**
-   - 是的，使用購買的許可證或臨時許可證。
-4. **ImageStamp 支援哪些影像格式？**
-   - 支援 JPEG、PNG、BMP 等格式。
-5. **儲存文件時如何解決文件路徑錯誤？**
-   - 確保輸出目錄存在且路徑設定正確。
+
+**什麼是 Aspose.PDF for .NET？**  
+用於在 .NET 應用程式中操作 PDF 文件的庫。
+
+**如何將圖像印章添加到特定頁面而不是所有頁面？**  
+訪問所需的 `Page` 物件來自 `pdfDocument.Pages` 並申請 `AddStamp`。
+
+**我可以將 Aspose.PDF 用於商業用途嗎？**  
+是的，使用購買的許可證或臨時許可證。
+
+**ImageStamp 支援哪些影像格式？**  
+支援 JPEG、PNG、BMP 等格式。
+
+**儲存文件時如何解決文件路徑錯誤？**  
+確保輸出目錄存在且路徑設定正確。
 
 ## 資源
 - [文件](https://reference.aspose.com/pdf/net/)

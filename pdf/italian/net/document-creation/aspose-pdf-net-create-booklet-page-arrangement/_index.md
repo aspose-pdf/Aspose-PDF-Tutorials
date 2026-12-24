@@ -153,20 +153,20 @@ Per esplorare ulteriormente le funzionalità di Aspose.PDF, valuta la possibilit
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.PDF gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita per testarne le funzionalità.
+**Posso usare Aspose.PDF gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita per testarne le funzionalità.
 
-2. **È possibile riorganizzare le pagine in blocco?**
-   - Assolutamente! Il `MakeBooklet` metodo gestisce in modo efficiente più set di pagine.
+**È possibile riorganizzare le pagine in blocco?**  
+Assolutamente! Il `MakeBooklet` metodo gestisce in modo efficiente più set di pagine.
 
-3. **Quali formati di file supporta Aspose.PDF?**
-   - Oltre al PDF, supporta formati come DOCX e XLSX per scopi di conversione.
+**Quali formati di file supporta Aspose.PDF?**  
+Oltre al PDF, supporta formati come DOCX e XLSX per scopi di conversione.
 
-4. **Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**
-   - Se necessario, ottimizzare l'utilizzo della memoria elaborando in blocchi più piccoli.
+**Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**  
+Se necessario, ottimizzare l'utilizzo della memoria elaborando in blocchi più piccoli.
 
-5. **Posso personalizzare l'aspetto delle pagine?**
-   - Sì, puoi applicare varie opzioni di formattazione utilizzando l'ampia API di Aspose.PDF.
+**Posso personalizzare l'aspetto delle pagine?**  
+Sì, puoi applicare varie opzioni di formattazione utilizzando l'ampia API di Aspose.PDF.
 
 ## Risorse
 

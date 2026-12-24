@@ -149,20 +149,20 @@ den här handledningen har vi gått igenom hur man bäddar in teckensnitt i PDF-
 
 ## FAQ-sektion
 
-1. **Vad är ett problem med inbäddning av teckensnitt?**
-   - Problem med inbäddning av teckensnitt uppstår när teckensnitt inte ingår i själva PDF-filen, vilket leder till inkonsekvent visning i olika visningsprogram.
+**Vad är ett problem med inbäddning av teckensnitt?**  
+Problem med inbäddning av teckensnitt uppstår när teckensnitt inte ingår i själva PDF-filen, vilket leder till inkonsekvent visning i olika visningsprogram.
 
-2. **Hur hanterar Aspose.PDF inbäddning av teckensnitt?**
-   - Aspose.PDF bäddar automatiskt in teckensnitt som inte redan är inbäddade under dokumentbearbetningen.
+**Hur hanterar Aspose.PDF inbäddning av teckensnitt?**  
+Aspose.PDF bäddar automatiskt in teckensnitt som inte redan är inbäddade under dokumentbearbetningen.
 
-3. **Kan jag använda den här funktionen med kostnadsfria testlicenser?**
-   - Ja, du kan testa alla funktioner i Aspose.PDF med en tillfällig licens för utvärderingsändamål.
+**Kan jag använda den här funktionen med kostnadsfria testlicenser?**  
+Ja, du kan testa alla funktioner i Aspose.PDF med en tillfällig licens för utvärderingsändamål.
 
-4. **Vad händer om min PDF-fil är väldigt stor?**
-   - Överväg att optimera din Java-miljö och hantera resurser effektivt för att hantera större filer smidigt.
+**Vad händer om min PDF-fil är väldigt stor?**  
+Överväg att optimera din Java-miljö och hantera resurser effektivt för att hantera större filer smidigt.
 
-5. **Finns det begränsningar för vilka teckensnitt som kan bäddas in?**
-   - Aspose.PDF stöder inbäddning av de vanligaste teckensnitten, men kontrollera alltid kompatibiliteten med specifika teckensnittslicenser eller format.
+**Finns det begränsningar för vilka teckensnitt som kan bäddas in?**  
+Aspose.PDF stöder inbäddning av de vanligaste teckensnitten, men kontrollera alltid kompatibiliteten med specifika teckensnittslicenser eller format.
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF för Java-dokumentation](https://reference.aspose.com/pdf/java/)

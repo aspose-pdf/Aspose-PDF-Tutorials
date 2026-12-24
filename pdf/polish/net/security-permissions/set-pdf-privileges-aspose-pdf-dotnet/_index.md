@@ -170,20 +170,20 @@ Gotowy, aby wykorzystać swoje nowe umiejętności w działaniu? Wdróż to rozw
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny cel ustawiania uprawnień do plików PDF?**
-   Konfigurowanie uprawnień do plików PDF pozwala kontrolować działania użytkowników, chroniąc integralność i poufność dokumentu.
+**Jaki jest główny cel ustawiania uprawnień do plików PDF?**  
+Konfigurowanie uprawnień do plików PDF pozwala kontrolować działania użytkowników, chroniąc integralność i poufność dokumentu.
 
-2. **Czy mogę ustawić wiele uprawnień jednocześnie?**
-   Tak, możesz skonfigurować różne uprawnienia, takie jak drukowanie, kopiowanie i modyfikowanie jednocześnie, używając `DocumentPrivilege`.
+**Czy mogę ustawić wiele uprawnień jednocześnie?**  
+Tak, możesz skonfigurować różne uprawnienia, takie jak drukowanie, kopiowanie i modyfikowanie jednocześnie, używając `DocumentPrivilege`.
 
-3. **Jak radzić sobie z błędami w ustawieniach uprawnień?**
-   Upewnij się, że zastosowana została właściwa kolejność wykonywania czynności: najpierw powiąż plik PDF, a następnie ustaw uprawnienia.
+**Jak radzić sobie z błędami w ustawieniach uprawnień?**  
+Upewnij się, że zastosowana została właściwa kolejność wykonywania czynności: najpierw powiąż plik PDF, a następnie ustaw uprawnienia.
 
-4. **Czy Aspose.PDF dla platformy .NET nadaje się do przetwarzania dokumentów na dużą skalę?**
-   Tak, przy zastosowaniu odpowiednich technik optymalizacji wydajności, takich jak przetwarzanie wsadowe i efektywne zarządzanie pamięcią.
+**Czy Aspose.PDF dla platformy .NET nadaje się do przetwarzania dokumentów na dużą skalę?**  
+Tak, przy zastosowaniu odpowiednich technik optymalizacji wydajności, takich jak przetwarzanie wsadowe i efektywne zarządzanie pamięcią.
 
-5. **Gdzie mogę znaleźć bardziej zaawansowane funkcje w Aspose.PDF?**
-   Sprawdź [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe instrukcje dotyczące szyfrowania, obsługi formularzy i innych zaawansowanych funkcji.
+**Gdzie mogę znaleźć bardziej zaawansowane funkcje w Aspose.PDF?**  
+Sprawdź [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe instrukcje dotyczące szyfrowania, obsługi formularzy i innych zaawansowanych funkcji.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

@@ -116,16 +116,21 @@ Att skapa bokmärken i PDF-filer med Aspose.PDF .NET är enkelt och kraftfullt. 
 Redo att prova det? Gå till [Asposes dokumentation](https://reference.aspose.com/pdf/net/) för fler resurser och supportalternativ.
 
 ## FAQ-sektion
-1. **Vad är det primära syftet med att använda Aspose.PDF .NET för bokmärken?**
-   - För att programmatiskt lägga till, redigera eller hantera PDF-bokmärken effektivt i en .NET-miljö.
-2. **Kan jag anpassa bokmärkesfärger och stilar?**
-   - Ja, du kan ange färger och andra egenskaper när du skapar bokmärken.
-3. **Är det möjligt att skapa kapslade bokmärken med Aspose.PDF?**
-   - Absolut! Du kan strukturera dina bokmärken hierarkiskt för bättre navigering.
-4. **Hur hanterar jag fel under PDF-bearbetning?**
-   - Implementera try-catch-block runt operationer för att hantera undantag på ett smidigt sätt.
-5. **Kan Aspose.PDF användas i en molnmiljö?**
-   - Ja, Aspose erbjuder moln-API:er som möjliggör PDF-manipulation i molnapplikationer.
+
+**Vad är det primära syftet med att använda Aspose.PDF .NET för bokmärken?**  
+För att programmatiskt lägga till, redigera eller hantera PDF-bokmärken effektivt i en .NET-miljö.
+
+**Kan jag anpassa bokmärkesfärger och stilar?**  
+Ja, du kan ange färger och andra egenskaper när du skapar bokmärken.
+
+**Är det möjligt att skapa kapslade bokmärken med Aspose.PDF?**  
+Absolut! Du kan strukturera dina bokmärken hierarkiskt för bättre navigering.
+
+**Hur hanterar jag fel under PDF-bearbetning?**  
+Implementera try-catch-block runt operationer för att hantera undantag på ett smidigt sätt.
+
+**Kan Aspose.PDF användas i en molnmiljö?**  
+Ja, Aspose erbjuder moln-API:er som möjliggör PDF-manipulation i molnapplikationer.
 
 ## Resurser
 - [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

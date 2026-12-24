@@ -128,16 +128,21 @@ So gewährleisten Sie eine reibungslose Leistung bei der Verwendung von Aspose.P
 In dieser Anleitung haben wir gezeigt, wie Sie mit Aspose.PDF für .NET Seitenstempel hinzufügen. Mit diesen Schritten können Sie Ihre PDF-Dokumente mit individuellen Stempeln oder Wasserzeichen für bestimmte Seiten versehen. Experimentieren Sie weiter mit weiteren Funktionen von Aspose.PDF, z. B. dem Hinzufügen von Kopf- und Fußzeilen oder der Bearbeitung der Dokumentsicherheitseinstellungen.
 
 ## FAQ-Bereich
-1. **Was ist die Hauptverwendung von Aspose.PDF für .NET?**
-   - Es wird zum Erstellen, Bearbeiten und Konvertieren von PDF-Dokumenten in einer .NET-Umgebung verwendet.
-2. **Wie stelle ich sicher, dass mein Stempel auf der Seite richtig angezeigt wird?**
-   - Passen Sie die `SetOrigin` Koordinaten, um Ihren Stempel präzise zu positionieren.
-3. **Kann ich alle Seiten eines Dokuments stempeln?**
-   - Ja, durch die Einstellung `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Was kann ich tun, wenn meine Anwendung bei der Verarbeitung von PDFs langsam läuft?**
-   - Überprüfen Sie die Ressourcenverwaltung und ziehen Sie die asynchrone Verarbeitung für große Batchvorgänge in Betracht.
-5. **Wie kann ich Hilfe bei Aspose.PDF-Problemen erhalten?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
+
+**Was ist die Hauptverwendung von Aspose.PDF für .NET?**  
+Es wird zum Erstellen, Bearbeiten und Konvertieren von PDF-Dokumenten in einer .NET-Umgebung verwendet.
+
+**Wie stelle ich sicher, dass mein Stempel auf der Seite richtig angezeigt wird?**  
+Passen Sie die `SetOrigin` Koordinaten, um Ihren Stempel präzise zu positionieren.
+
+**Kann ich alle Seiten eines Dokuments stempeln?**  
+Ja, durch die Einstellung `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Was kann ich tun, wenn meine Anwendung bei der Verarbeitung von PDFs langsam läuft?**  
+Überprüfen Sie die Ressourcenverwaltung und ziehen Sie die asynchrone Verarbeitung für große Batchvorgänge in Betracht.
+
+**Wie kann ich Hilfe bei Aspose.PDF-Problemen erhalten?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
 
 ## Ressourcen
 - **Dokumentation**: Tauchen Sie tiefer in die Funktionen ein unter [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/net/)

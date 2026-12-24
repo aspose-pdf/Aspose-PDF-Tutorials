@@ -149,16 +149,20 @@ Aspose.PDF'in sunduğu diğer özellikleri keşfetmekten çekinmeyin [resmi belg
 
 ## SSS Bölümü
 
-1. **Şifreleme sırasında bir hatayla karşılaşırsam ne olur?**
-   - Dosya yollarınızın doğru olduğundan ve dosyaları okuma/yazma izninizin olduğundan emin olun.
-2. **PDF'i şifreledikten sonra ayrıcalıkları değiştirebilir miyim?**
-   - Evet, belgeyi yeni ayrıcalık ayarlarıyla yeniden şifreleyin.
-3. **Doğru şifreleme algoritmasını nasıl seçerim?**
-   - AES 128-bit çoğu ihtiyaç için yeterlidir ancak çok hassas verilerle çalışıyorsanız daha güçlü algoritmaları göz önünde bulundurun.
-4. **Diğer programlama dilleri için destek var mı?**
-   - Aspose.PDF, Java ve C++ dahil olmak üzere birden fazla dili destekler.
-5. **Aspose.PDF kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Kontrol et [Aspose belgeleri](https://reference.aspose.com/pdf/net/) veya topluluk forumları.
+**Şifreleme sırasında bir hatayla karşılaşırsam ne olur?**  
+Dosya yollarınızın doğru olduğundan ve dosyaları okuma/yazma izninizin olduğundan emin olun.
+
+**PDF'i şifreledikten sonra ayrıcalıkları değiştirebilir miyim?**  
+Evet, belgeyi yeni ayrıcalık ayarlarıyla yeniden şifreleyin.
+
+**Doğru şifreleme algoritmasını nasıl seçerim?**  
+AES 128-bit çoğu ihtiyaç için yeterlidir ancak çok hassas verilerle çalışıyorsanız daha güçlü algoritmaları göz önünde bulundurun.
+
+**Diğer programlama dilleri için destek var mı?**  
+Aspose.PDF, Java ve C++ dahil olmak üzere birden fazla dili destekler.
+
+**Aspose.PDF kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Kontrol et [Aspose belgeleri](https://reference.aspose.com/pdf/net/) veya topluluk forumları.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı rehberler [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -155,16 +155,21 @@ By following this guide, you've learned how to use Aspose.PDF .NET to enhance th
 **Next Steps**: Experiment with additional features offered by Aspose.PDF, such as form creation or digital signatures, to further extend your document processing capabilities.
 
 ## FAQ Section
-1. **How do I set a language for my PDF using Aspose.PDF?**
-   - Use `SetLanguage("en-US")` on the `ITaggedContent` object.
-2. **Can I add multiple sections in one PDF document?**
-   - Yes, create and append multiple `SectElement` objects to the root element.
-3. **What are custom tags used for in Aspose.PDF?**
-   - They define semantic roles within your content, aiding accessibility tools.
-4. **Is it possible to save PDFs with specific metadata using Aspose.PDF?**
-   - Yes, you can set various metadata properties before saving the document.
-5. **Can I use Aspose.PDF in a commercial project?**
-   - Absolutely, but ensure you have an appropriate license for commercial usage.
+
+**How do I set a language for my PDF using Aspose.PDF?**  
+Use `SetLanguage("en-US")` on the `ITaggedContent` object.
+
+**Can I add multiple sections in one PDF document?**  
+Yes, create and append multiple `SectElement` objects to the root element.
+
+**What are custom tags used for in Aspose.PDF?**  
+They define semantic roles within your content, aiding accessibility tools.
+
+**Is it possible to save PDFs with specific metadata using Aspose.PDF?**  
+Yes, you can set various metadata properties before saving the document.
+
+**Can I use Aspose.PDF in a commercial project?**  
+Absolutely, but ensure you have an appropriate license for commercial usage.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

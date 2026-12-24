@@ -153,16 +153,21 @@ Bạn đã học cách tạo và xác thực các tài liệu PDF được gắn
 Khám phá các tính năng nâng cao của Aspose.PDF hoặc tích hợp các chức năng này vào các ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **PDF có gắn thẻ là gì?**
-   - Tệp PDF được gắn thẻ bao gồm siêu dữ liệu mô tả cấu trúc và thành phần, hỗ trợ các công cụ trợ năng như trình đọc màn hình.
-2. **Làm sao để đảm bảo tệp PDF của tôi có thể truy cập được?**
-   - Sử dụng Aspose.PDF để tạo các tài liệu có cấu trúc với thẻ, xác thực chúng để tuân thủ theo tiêu chuẩn PDF/UA.
-3. **Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**
-   - Có, nhưng hãy luôn cân nhắc đến các biện pháp quản lý bộ nhớ khi xử lý các tệp lớn.
-4. **Nếu tài liệu của tôi không tuân thủ sau khi xác thực thì sao?**
-   - Xem lại tệp nhật ký được tạo trong quá trình xác thực để xác định các thành phần không tuân thủ và điều chỉnh tài liệu của bạn cho phù hợp.
-5. **Aspose.PDF có hỗ trợ ngôn ngữ khác ngoài tiếng Anh không?**
-   - Có, thiết lập các thuộc tính ngôn ngữ khác nhau bằng cách sử dụng `SetLanguage` phương pháp hỗ trợ các tiêu chuẩn tiếp cận quốc tế.
+
+**PDF có gắn thẻ là gì?**  
+Tệp PDF được gắn thẻ bao gồm siêu dữ liệu mô tả cấu trúc và thành phần, hỗ trợ các công cụ trợ năng như trình đọc màn hình.
+
+**Làm sao để đảm bảo tệp PDF của tôi có thể truy cập được?**  
+Sử dụng Aspose.PDF để tạo các tài liệu có cấu trúc với thẻ, xác thực chúng để tuân thủ theo tiêu chuẩn PDF/UA.
+
+**Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**  
+Có, nhưng hãy luôn cân nhắc đến các biện pháp quản lý bộ nhớ khi xử lý các tệp lớn.
+
+**Nếu tài liệu của tôi không tuân thủ sau khi xác thực thì sao?**  
+Xem lại tệp nhật ký được tạo trong quá trình xác thực để xác định các thành phần không tuân thủ và điều chỉnh tài liệu của bạn cho phù hợp.
+
+**Aspose.PDF có hỗ trợ ngôn ngữ khác ngoài tiếng Anh không?**  
+Có, thiết lập các thuộc tính ngôn ngữ khác nhau bằng cách sử dụng `SetLanguage` phương pháp hỗ trợ các tiêu chuẩn tiếp cận quốc tế.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -134,16 +134,21 @@ Ya dominas la función de añadir un número de página a tus archivos PDF con A
 Para explorar más a fondo las capacidades de Aspose.PDF, considere su extensa documentación o características adicionales como marca de agua o cifrado.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un sello de número de página?**
-   - Un marcador visual en cada página que indica su secuencia dentro del documento.
-2. **¿Puedo personalizar la posición del sello?**
-   - Sí, ajuste las propiedades de alineación horizontal y vertical para colocar el sello como desee.
-3. **¿Aspose.PDF es compatible con todas las versiones .NET?**
-   - Admite una amplia gama de .NET Frameworks; verifique la compatibilidad en [Documentación de Aspose](https://reference.aspose.com/pdf/net/).
-4. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Optimice el uso de la memoria y considere procesar documentos en lotes más pequeños.
-5. **¿Puedo agregar otros tipos de sellos o marcas de agua?**
-   - Sí, Aspose.PDF ofrece amplias opciones para personalizar la apariencia de su documento más allá de los números de página.
+
+**¿Qué es un sello de número de página?**  
+Un marcador visual en cada página que indica su secuencia dentro del documento.
+
+**¿Puedo personalizar la posición del sello?**  
+Sí, ajuste las propiedades de alineación horizontal y vertical para colocar el sello como desee.
+
+**¿Aspose.PDF es compatible con todas las versiones .NET?**  
+Admite una amplia gama de .NET Frameworks; verifique la compatibilidad en [Documentación de Aspose](https://reference.aspose.com/pdf/net/).
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Optimice el uso de la memoria y considere procesar documentos en lotes más pequeños.
+
+**¿Puedo agregar otros tipos de sellos o marcas de agua?**  
+Sí, Aspose.PDF ofrece amplias opciones para personalizar la apariencia de su documento más allá de los números de página.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -144,20 +144,20 @@ Prêt à mettre en œuvre ces techniques ? Commencez à expérimenter vos proje
 
 ## Section FAQ
 
-1. **Qu’est-ce qu’un PDF balisé et pourquoi est-il important ?**
-   - Les PDF balisés fournissent des informations structurelles qui améliorent l'accessibilité, rendant le contenu plus navigable pour les lecteurs d'écran.
+**Qu’est-ce qu’un PDF balisé et pourquoi est-il important ?**  
+Les PDF balisés fournissent des informations structurelles qui améliorent l'accessibilité, rendant le contenu plus navigable pour les lecteurs d'écran.
 
-2. **Comment puis-je m’assurer que mon PDF balisé est accessible ?**
-   - Suivez les directives WCAG et utilisez les fonctionnalités de balisage d'Aspose.PDF pour structurer votre document de manière logique.
+**Comment puis-je m’assurer que mon PDF balisé est accessible ?**  
+Suivez les directives WCAG et utilisez les fonctionnalités de balisage d'Aspose.PDF pour structurer votre document de manière logique.
 
-3. **Puis-je personnaliser l’attribut de langue dans un PDF ?**
-   - Oui, définissez le `Language` propriété utilisant les codes de langue BCP 47 pour plus de précision.
+**Puis-je personnaliser l’attribut de langue dans un PDF ?**  
+Oui, définissez le `Language` propriété utilisant les codes de langue BCP 47 pour plus de précision.
 
-4. **Que dois-je faire si mon contenu balisé ne s'affiche pas correctement ?**
-   - Vérifiez que tous les éléments sont correctement imbriqués et structurés dans la hiérarchie du document.
+**Que dois-je faire si mon contenu balisé ne s'affiche pas correctement ?**  
+Vérifiez que tous les éléments sont correctement imbriqués et structurés dans la hiérarchie du document.
 
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, Aspose fournit une documentation complète et une communauté de forum de soutien pour répondre à toutes vos questions.
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, Aspose fournit une documentation complète et une communauté de forum de soutien pour répondre à toutes vos questions.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

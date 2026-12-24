@@ -168,20 +168,20 @@ Az Aspose.PDF további funkcióinak megismeréséhez érdemes lehet belemerülni
 
 ## GYIK szekció
 
-1. **Meg tudom változtatni a lebegő doboz szegélyének színét?**
-   - Igen, módosítsa a `Color` ingatlan `BorderInfo`.
+**Meg tudom változtatni a lebegő doboz szegélyének színét?**  
+Igen, módosítsa a `Color` ingatlan `BorderInfo`.
 
-2. **Hogyan igazíthatom a szöveget balra és jobbra is egyetlen lebegő dobozon belül?**
-   - Ez az alapvető igazítási tulajdonságokon túlmutató, fejlettebb szövegelrendezés-kezelést igényel.
+**Hogyan igazíthatom a szöveget balra és jobbra is egyetlen lebegő dobozon belül?**  
+Ez az alapvető igazítási tulajdonságokon túlmutató, fejlettebb szövegelrendezés-kezelést igényel.
 
-3. **Mi van, ha a PDF-em több oldalas?**
-   - Hasonló logikát alkalmazhatsz bármely oldalra, ha az indexére hivatkozol a `doc.Pages`.
+**Mi van, ha a PDF-em több oldalas?**  
+Hasonló logikát alkalmazhatsz bármely oldalra, ha az indexére hivatkozol a `doc.Pages`.
 
-4. **Lehet képeket hozzáadni egy lebegő dobozhoz?**
-   - Feltétlenül! Használd a `Image` osztályon belül `Paragraphs` egy gyűjtemény `FloatingBox`.
+**Lehet képeket hozzáadni egy lebegő dobozhoz?**  
+Feltétlenül! Használd a `Image` osztályon belül `Paragraphs` egy gyűjtemény `FloatingBox`.
 
-5. **Hogyan kezeljem a licencelést termelési célú felhasználásra?**
-   - Vásároljon vagy igényeljen ideiglenes licencet a következő címen: [Aspose](https://purchase.aspose.com/temporary-license/).
+**Hogyan kezeljem a licencelést termelési célú felhasználásra?**  
+Vásároljon vagy igényeljen ideiglenes licencet a következő címen: [Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Erőforrás
 

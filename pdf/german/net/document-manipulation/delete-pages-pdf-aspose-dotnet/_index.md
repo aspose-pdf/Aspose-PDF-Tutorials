@@ -143,16 +143,21 @@ Das Löschen bestimmter Seiten aus einer PDF-Datei ist mit Aspose.PDF für .NET 
 Versuchen Sie, diese Lösung in Ihrer nächsten .NET-Anwendung zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Verwenden Sie speichereffiziente Verfahren, z. B. die Verarbeitung von Dokumenten, wenn möglich, seitenweise.
-2. **Kann ich Seiten aus mehreren PDFs gleichzeitig löschen?**
-   - Ja, iterieren Sie über eine Sammlung von PDFs und wenden Sie den Löschvorgang auf jede einzelne an.
-3. **Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**
-   - Verlängern Sie Ihre Testversion oder erwerben Sie eine temporäre Lizenz für unterbrechungsfreien Zugriff.
-4. **Wie behebe ich Dateipfadfehler?**
-   - Überprüfen Sie, ob die Pfade korrekt und zugänglich sind, und verwenden Sie absolute Pfade, um Mehrdeutigkeiten zu vermeiden.
-5. **Kann ich Aspose.PDF in Cloud-Dienste integrieren?**
-   - Ja, Aspose bietet Cloud-APIs, die eine Integration mit verschiedenen Cloud-Plattformen ermöglichen.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verwenden Sie speichereffiziente Verfahren, z. B. die Verarbeitung von Dokumenten, wenn möglich, seitenweise.
+
+**Kann ich Seiten aus mehreren PDFs gleichzeitig löschen?**  
+Ja, iterieren Sie über eine Sammlung von PDFs und wenden Sie den Löschvorgang auf jede einzelne an.
+
+**Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**  
+Verlängern Sie Ihre Testversion oder erwerben Sie eine temporäre Lizenz für unterbrechungsfreien Zugriff.
+
+**Wie behebe ich Dateipfadfehler?**  
+Überprüfen Sie, ob die Pfade korrekt und zugänglich sind, und verwenden Sie absolute Pfade, um Mehrdeutigkeiten zu vermeiden.
+
+**Kann ich Aspose.PDF in Cloud-Dienste integrieren?**  
+Ja, Aspose bietet Cloud-APIs, die eine Integration mit verschiedenen Cloud-Plattformen ermöglichen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF für .NET-Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -123,16 +123,21 @@ Fontolja meg további funkciók, például a PDF-konvertálás és -szerkesztés
 Javasoljuk, hogy alkalmazza ezeket a koncepciókat projektjeiben, és tekintse át a további dokumentációkat a további lehetőségek kiaknázása érdekében.
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**
-   - Használd a `Document` az osztály dekódolási funkcióit a szöveg kinyerése előtt.
-2. **Ki tudok nyerni képeket a szöveggel együtt egy PDF-ből?**
-   - Igen, használd a `ImagePlacementAbsorber` a szöveg melletti képkinyeréshez.
-3. **Mi van, ha formázási problémákba ütközöm a szövegkiemelés során?**
-   - Módosítsa a kicsomagoló beállításait, vagy dolgozza fel elő a PDF-eket a formázás szabványosítása érdekében.
-4. **Az Aspose.PDF kompatibilis az összes .NET verzióval?**
-   - Számos .NET keretrendszert támogat, de mindig ellenőrizd a legfrissebb kompatibilitási információkat.
-5. **Hogyan javíthatom ki a szövegkiemelés során gyakran előforduló hibákat?**
-   - Gondosan olvassa el a hibaüzeneteket, és a megoldásokért forduljon az Aspose támogatási fórumaihoz.
+
+**Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**  
+Használd a `Document` az osztály dekódolási funkcióit a szöveg kinyerése előtt.
+
+**Ki tudok nyerni képeket a szöveggel együtt egy PDF-ből?**  
+Igen, használd a `ImagePlacementAbsorber` a szöveg melletti képkinyeréshez.
+
+**Mi van, ha formázási problémákba ütközöm a szövegkiemelés során?**  
+Módosítsa a kicsomagoló beállításait, vagy dolgozza fel elő a PDF-eket a formázás szabványosítása érdekében.
+
+**Az Aspose.PDF kompatibilis az összes .NET verzióval?**  
+Számos .NET keretrendszert támogat, de mindig ellenőrizd a legfrissebb kompatibilitási információkat.
+
+**Hogyan javíthatom ki a szövegkiemelés során gyakran előforduló hibákat?**  
+Gondosan olvassa el a hibaüzeneteket, és a megoldásokért forduljon az Aspose támogatási fórumaihoz.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

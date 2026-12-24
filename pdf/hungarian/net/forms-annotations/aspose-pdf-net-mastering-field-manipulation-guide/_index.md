@@ -145,16 +145,21 @@ A következő lépések közé tartozik az Aspose.PDF fejlett funkcióinak, pél
 **Cselekvésre ösztönzés**Implementálja a fenti megoldásokat a projektjeiben, és figyelje meg, hogyan alakítják át PDF-feldolgozási képességeit. 
 
 ## GYIK szekció
-1. **Hogyan kezeljem a mezők olvasása közben fellépő hibákat?**
-   - Győződjön meg arról, hogy a mezőnevek pontosan megegyeznek a PDF-ben definiáltakkal. Használjon try-catch blokkokat a kivételek kezeléséhez.
-2. **Módosíthatok egyszerre több mezőt?**
-   - Igen, hívj `SetField` többször is mentés előtt, hogy több mezőt egyszerre frissíthessen.
-3. **Mi van, ha egy mező nem létezik, amikor megpróbálom törölni?**
-   - Kezeld ezt elegánsan feltételes ellenőrzésekkel vagy try-catch blokkokkal a kivételek kezelésére.
-4. **Hogyan biztosíthatom a kompatibilitást a különböző PDF-verziókkal?**
-   - Az Aspose.PDF számos PDF szabványt támogat, de mindig tesztelje a kompatibilitást az adott dokumentumtípussal.
-5. **Hol találom az Aspose.PDF további, haladóbb funkcióit?**
-   - Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
+
+**Hogyan kezeljem a mezők olvasása közben fellépő hibákat?**  
+Győződjön meg arról, hogy a mezőnevek pontosan megegyeznek a PDF-ben definiáltakkal. Használjon try-catch blokkokat a kivételek kezeléséhez.
+
+**Módosíthatok egyszerre több mezőt?**  
+Igen, hívj `SetField` többször is mentés előtt, hogy több mezőt egyszerre frissíthessen.
+
+**Mi van, ha egy mező nem létezik, amikor megpróbálom törölni?**  
+Kezeld ezt elegánsan feltételes ellenőrzésekkel vagy try-catch blokkokkal a kivételek kezelésére.
+
+**Hogyan biztosíthatom a kompatibilitást a különböző PDF-verziókkal?**  
+Az Aspose.PDF számos PDF szabványt támogat, de mindig tesztelje a kompatibilitást az adott dokumentumtípussal.
+
+**Hol találom az Aspose.PDF további, haladóbb funkcióit?**  
+Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

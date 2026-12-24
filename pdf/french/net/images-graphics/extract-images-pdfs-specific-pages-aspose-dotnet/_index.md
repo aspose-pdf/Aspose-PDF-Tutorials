@@ -136,16 +136,21 @@ Dans ce tutoriel, vous avez appris à extraire des images de pages spécifiques 
 N'hésitez pas à nous contacter sur les forums communautaires si vous rencontrez des difficultés ou si vous avez des questions. Bon codage !
 
 ## Section FAQ
-1. **Comment gérer les fichiers PDF volumineux ?**
-   - Utilisez des techniques de gestion de la mémoire et envisagez de répartir les tâches sur plusieurs threads.
-2. **Puis-je extraire des images de toutes les pages à la fois ?**
-   - Oui, en ajustant le `StartPage` et `EndPage` propriétés pour couvrir la gamme souhaitée.
-3. **Dans quels formats les images extraites peuvent-elles être enregistrées ?**
-   - Alors que l'exemple est enregistré au format JPEG, Aspose.PDF prend en charge divers formats d'image tels que PNG et BMP.
-4. **Existe-t-il une version gratuite d'Aspose.PDF pour .NET ?**
-   - Oui, avec certaines limitations. Vous devrez peut-être acheter une licence pour bénéficier de toutes les fonctionnalités.
-5. **Comment résoudre les problèmes d’extraction ?**
-   - Vérifiez les messages d'erreur dans votre console ou vos journaux ; assurez-vous que le PDF n'est pas corrompu et que les chemins sont correctement définis.
+
+**Comment gérer les fichiers PDF volumineux ?**  
+Utilisez des techniques de gestion de la mémoire et envisagez de répartir les tâches sur plusieurs threads.
+
+**Puis-je extraire des images de toutes les pages à la fois ?**  
+Oui, en ajustant le `StartPage` et `EndPage` propriétés pour couvrir la gamme souhaitée.
+
+**Dans quels formats les images extraites peuvent-elles être enregistrées ?**  
+Alors que l'exemple est enregistré au format JPEG, Aspose.PDF prend en charge divers formats d'image tels que PNG et BMP.
+
+**Existe-t-il une version gratuite d'Aspose.PDF pour .NET ?**  
+Oui, avec certaines limitations. Vous devrez peut-être acheter une licence pour bénéficier de toutes les fonctionnalités.
+
+**Comment résoudre les problèmes d’extraction ?**  
+Vérifiez les messages d'erreur dans votre console ou vos journaux ; assurez-vous que le PDF n'est pas corrompu et que les chemins sont correctement définis.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

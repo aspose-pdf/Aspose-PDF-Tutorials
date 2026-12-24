@@ -132,16 +132,20 @@ Készségeid további bővítéséhez fedezd fel az Aspose.PDF által kínált f
   
 ## GYIK szekció
 
-1. **Több mezőt is át lehet helyezni egyszerre?**
-   - Igen, egy mezőgyűjteményen végighaladva egyszerre módosíthatja a pozíciójukat.
-2. **Mi van, ha az új pozíció az oldal határain kívül esik?**
-   - Az elrendezési problémák elkerülése érdekében győződjön meg arról, hogy a koordináták a PDF oldal méretein belül vannak.
-3. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Használat `Document.Decrypt()` módosítások elvégzése előtt, feltéve, hogy rendelkezik hozzáférési jogosultságokkal.
-4. **Meg lehet ezt csinálni más szoftverben létrehozott PDF fájlokkal?**
-   - Igen, az Aspose.PDF számos PDF formátumot támogat különféle alkalmazásokból.
-5. **Vissza lehet állítani a mezők pozícióit?**
-   - Tartsa meg az eredeti koordinátákat, vagy mentse el a verziókat a módosítások visszaállításához, ha szükséges.
+**Több mezőt is át lehet helyezni egyszerre?**  
+Igen, egy mezőgyűjteményen végighaladva egyszerre módosíthatja a pozíciójukat.
+
+**Mi van, ha az új pozíció az oldal határain kívül esik?**  
+Az elrendezési problémák elkerülése érdekében győződjön meg arról, hogy a koordináták a PDF oldal méretein belül vannak.
+
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Használat `Document.Decrypt()` módosítások elvégzése előtt, feltéve, hogy rendelkezik hozzáférési jogosultságokkal.
+
+**Meg lehet ezt csinálni más szoftverben létrehozott PDF fájlokkal?**  
+Igen, az Aspose.PDF számos PDF formátumot támogat különféle alkalmazásokból.
+
+**Vissza lehet állítani a mezők pozícióit?**  
+Tartsa meg az eredeti koordinátákat, vagy mentse el a verziókat a módosítások visszaállításához, ha szükséges.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

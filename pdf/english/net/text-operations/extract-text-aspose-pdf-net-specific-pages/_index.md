@@ -166,20 +166,20 @@ Ready to try it out? Implement this solution today and streamline your document 
 
 ## FAQ Section
 
-1. **How do I handle multi-threaded extraction with Aspose.PDF?**
-   - Ensure thread safety by using instance-based operations for each PDF file.
+**How do I handle multi-threaded extraction with Aspose.PDF?**  
+Ensure thread safety by using instance-based operations for each PDF file.
 
-2. **Can Aspose.PDF extract text from password-protected PDFs?**
-   - Yes, you can decrypt the document first or provide a password during binding.
+**Can Aspose.PDF extract text from password-protected PDFs?**  
+Yes, you can decrypt the document first or provide a password during binding.
 
-3. **What's the best way to manage large PDF files with Aspose.PDF?**
-   - Use streaming and memory-efficient methods for processing.
+**What's the best way to manage large PDF files with Aspose.PDF?**  
+Use streaming and memory-efficient methods for processing.
 
-4. **How do I integrate Aspose.PDF with other systems like databases?**
-   - Utilize data extraction features to populate database fields directly from PDFs.
+**How do I integrate Aspose.PDF with other systems like databases?**  
+Utilize data extraction features to populate database fields directly from PDFs.
 
-5. **Is there a limit on the number of pages I can extract text from?**
-   - While no specific limit exists, consider performance impacts for very large documents.
+**Is there a limit on the number of pages I can extract text from?**  
+While no specific limit exists, consider performance impacts for very large documents.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Reference](https://reference.aspose.com/pdf/net/)

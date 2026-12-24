@@ -143,16 +143,20 @@ Sẵn sàng bắt đầu chưa? Triển khai giải pháp này vào ứng dụng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tệp PDF lớn như thế nào trong quá trình chuyển đổi?**
-   - Xử lý từng trang riêng lẻ và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
-2. **Tôi có thể chuyển đổi nhiều tệp PDF cùng lúc bằng Aspose.PDF không?**
-   - Có, lặp lại qua các bộ sưu tập tệp để xử lý chuyển đổi hàng loạt.
-3. **Nếu hình ảnh PNG đầu ra quá lớn thì sao?**
-   - Giảm cài đặt DPI hoặc nén tệp hình ảnh sau khi chuyển đổi để có kích thước nhỏ hơn.
-4. **Có thể chọn trang động thay vì chọn chỉ mục cố định không?**
-   - Hoàn toàn, lặp lại `document.Pages` và áp dụng các điều kiện để chọn các trang cụ thể.
-5. **Làm thế nào để khắc phục lỗi truy cập tệp?**
-   - Kiểm tra quyền tệp và đảm bảo đường dẫn được chỉ định chính xác trong mã của bạn.
+**Tôi phải xử lý các tệp PDF lớn như thế nào trong quá trình chuyển đổi?**  
+Xử lý từng trang riêng lẻ và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
+
+**Tôi có thể chuyển đổi nhiều tệp PDF cùng lúc bằng Aspose.PDF không?**  
+Có, lặp lại qua các bộ sưu tập tệp để xử lý chuyển đổi hàng loạt.
+
+**Nếu hình ảnh PNG đầu ra quá lớn thì sao?**  
+Giảm cài đặt DPI hoặc nén tệp hình ảnh sau khi chuyển đổi để có kích thước nhỏ hơn.
+
+**Có thể chọn trang động thay vì chọn chỉ mục cố định không?**  
+Hoàn toàn, lặp lại `document.Pages` và áp dụng các điều kiện để chọn các trang cụ thể.
+
+**Làm thế nào để khắc phục lỗi truy cập tệp?**  
+Kiểm tra quyền tệp và đảm bảo đường dẫn được chỉ định chính xác trong mã của bạn.
 
 ## Tài nguyên
 

@@ -134,16 +134,21 @@ Ora hai imparato come migliorare i tuoi documenti PDF con intestazioni dinamiche
 Per ulteriori approfondimenti, si consiglia di sperimentare con diversi elementi di intestazione o di integrare queste tecniche in applicazioni più ampie. Per domande o assistenza, non esitate a contattarci tramite [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Sezione FAQ
-1. **Come posso aggiungere altre righe alla tabella nell'intestazione?**
-   - Usa semplicemente `tab1.Rows.Add()` configurare ogni riga in base alle proprie esigenze.
-2. **Posso cambiare la dimensione del carattere del testo nell'intestazione?**
-   - Sì, modifica il `Font` proprietà sotto `DefaultCellTextState`.
-3. **Cosa succede se la mia immagine non viene visualizzata correttamente?**
-   - Assicurati che il percorso sia corretto e controlla che il formato del file sia supportato da Aspose.PDF.
-4. **Come gestire più colonne in una tabella di intestazione?**
-   - Definisci le larghezze appropriate delle colonne utilizzando `tab1.ColumnWidths` e gestire gli intervalli di celle con `ColSpan`.
-5. **Questo metodo può essere applicato ai documenti PDF esistenti?**
-   - Sì, puoi caricare un documento esistente utilizzando `Aspose.Pdf.Document()` e modificarne le intestazioni.
+
+**Come posso aggiungere altre righe alla tabella nell'intestazione?**  
+Usa semplicemente `tab1.Rows.Add()` configurare ogni riga in base alle proprie esigenze.
+
+**Posso cambiare la dimensione del carattere del testo nell'intestazione?**  
+Sì, modifica il `Font` proprietà sotto `DefaultCellTextState`.
+
+**Cosa succede se la mia immagine non viene visualizzata correttamente?**  
+Assicurati che il percorso sia corretto e controlla che il formato del file sia supportato da Aspose.PDF.
+
+**Come gestire più colonne in una tabella di intestazione?**  
+Definisci le larghezze appropriate delle colonne utilizzando `tab1.ColumnWidths` e gestire gli intervalli di celle con `ColSpan`.
+
+**Questo metodo può essere applicato ai documenti PDF esistenti?**  
+Sì, puoi caricare un documento esistente utilizzando `Aspose.Pdf.Document()` e modificarne le intestazioni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

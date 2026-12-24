@@ -144,16 +144,21 @@ U beschikt nu over de kennis om tekst uit stempelaantekeningen in PDF-documenten
 Klaar om te beginnen? Duik in de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/) voor meer gedetailleerde inzichten!
 
 ## FAQ-sectie
-1. **Wat is een postzegelannotatie in een PDF?**
-   - Een visuele markering die wordt gebruikt om goedkeuring, beoordelingsstatus of certificering van een document aan te geven.
-2. **Hoe ga ik om met meerdere stempelaantekeningen op één pagina?**
-   - Herhaal over de `Annotations` verzameling en pas een vergelijkbare logica toe voor elk item dat u moet verwerken.
-3. **Kan ik tekst uit andere annotatietypen halen met Aspose.PDF?**
-   - Ja, Aspose.PDF ondersteunt verschillende annotatietypen. Raadpleeg de documentatie voor specifieke methoden.
-4. **Wat moet ik doen als mijn licentie verlopen is of nog niet is aangevraagd?**
-   - Pas een tijdelijke of gekochte licentie toe om de volledige functionaliteit te ontgrendelen en beperkingen te verwijderen.
-5. **Is het mogelijk om deze functionaliteit te integreren in een bestaande Java-applicatie?**
-   - Absoluut! De API van Aspose.PDF is ontworpen voor naadloze integratie in bestaande workflows.
+
+**Wat is een postzegelannotatie in een PDF?**  
+Een visuele markering die wordt gebruikt om goedkeuring, beoordelingsstatus of certificering van een document aan te geven.
+
+**Hoe ga ik om met meerdere stempelaantekeningen op één pagina?**  
+Herhaal over de `Annotations` verzameling en pas een vergelijkbare logica toe voor elk item dat u moet verwerken.
+
+**Kan ik tekst uit andere annotatietypen halen met Aspose.PDF?**  
+Ja, Aspose.PDF ondersteunt verschillende annotatietypen. Raadpleeg de documentatie voor specifieke methoden.
+
+**Wat moet ik doen als mijn licentie verlopen is of nog niet is aangevraagd?**  
+Pas een tijdelijke of gekochte licentie toe om de volledige functionaliteit te ontgrendelen en beperkingen te verwijderen.
+
+**Is het mogelijk om deze functionaliteit te integreren in een bestaande Java-applicatie?**  
+Absoluut! De API van Aspose.PDF is ontworpen voor naadloze integratie in bestaande workflows.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

@@ -145,16 +145,21 @@ Dalam tutorial ini, kami telah mempelajari cara mengekstrak gambar dari kolom ta
 **Langkah Berikutnya:** Pertimbangkan untuk menjelajahi fitur Aspose.PDF yang lebih canggih untuk .NET, seperti pengisian formulir atau penandatanganan digital, untuk lebih meningkatkan kemampuan penanganan PDF Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya mengekstrak gambar dari bidang non-tanda tangan?**
-   - Ya, tetapi Anda perlu menyesuaikan kode untuk menargetkan jenis bidang yang berbeda.
-2. **Dalam format apa saya dapat menyimpan gambar yang diekstrak?**
-   - Anda dapat memilih format gambar yang didukung (JPEG, PNG, dll.) menggunakan `System.Drawing.Imaging.ImageFormat`.
-3. **Bagaimana cara menangani beberapa bidang tanda tangan dengan gambar?**
-   - Ulangi setiap bidang dan terapkan logika ekstraksi ke setiap bidang yang berlaku `SignatureField`.
-4. **Apakah Aspose.PDF untuk .NET gratis untuk digunakan?**
-   - Ada uji coba gratis, tetapi Anda mungkin memerlukan lisensi untuk penggunaan jangka panjang atau komersial.
-5. **Bagaimana jika saya mengalami masalah kinerja dengan PDF berukuran besar?**
-   - Pertimbangkan untuk mengoptimalkan penggunaan sumber daya dan memproses dokumen secara batch.
+
+**Bisakah saya mengekstrak gambar dari bidang non-tanda tangan?**  
+Ya, tetapi Anda perlu menyesuaikan kode untuk menargetkan jenis bidang yang berbeda.
+
+**Dalam format apa saya dapat menyimpan gambar yang diekstrak?**  
+Anda dapat memilih format gambar yang didukung (JPEG, PNG, dll.) menggunakan `System.Drawing.Imaging.ImageFormat`.
+
+**Bagaimana cara menangani beberapa bidang tanda tangan dengan gambar?**  
+Ulangi setiap bidang dan terapkan logika ekstraksi ke setiap bidang yang berlaku `SignatureField`.
+
+**Apakah Aspose.PDF untuk .NET gratis untuk digunakan?**  
+Ada uji coba gratis, tetapi Anda mungkin memerlukan lisensi untuk penggunaan jangka panjang atau komersial.
+
+**Bagaimana jika saya mengalami masalah kinerja dengan PDF berukuran besar?**  
+Pertimbangkan untuk mengoptimalkan penggunaan sumber daya dan memproses dokumen secara batch.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

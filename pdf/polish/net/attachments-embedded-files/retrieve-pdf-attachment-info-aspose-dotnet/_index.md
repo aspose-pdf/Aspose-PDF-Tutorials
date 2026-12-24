@@ -130,20 +130,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak wykorzystać moc Aspose.PDF dla .
 Wypróbuj rozwiązanie w swoim kolejnym projekcie i przekonaj się na własne oczy, jak potężny może być Aspose.PDF!
 
 ## Sekcja FAQ
-1. **Jaki jest główny cel pobierania informacji o załącznikach z pliku PDF?**
-   - Służy do zarządzania dokumentacją, audytu danych i weryfikacji treści.
 
-2. **Czy korzystając z Aspose.PDF mogę pobrać wiele załączników jednocześnie?**
-   - Tak, możesz to powtórzyć `document.EmbeddedFiles` aby uzyskać dostęp do wszystkich osadzonych plików.
+**Jaki jest główny cel pobierania informacji o załącznikach z pliku PDF?**  
+Służy do zarządzania dokumentacją, audytu danych i weryfikacji treści.
 
-3. **Czy potrzebuję specjalnej licencji, aby używać Aspose.PDF w celach komercyjnych?**
-   - Do użytkowania produkcyjnego wymagana jest licencja komercyjna; do celów testowych dostępne są licencje próbne.
+**Czy korzystając z Aspose.PDF mogę pobrać wiele załączników jednocześnie?**  
+Tak, możesz to powtórzyć `document.EmbeddedFiles` aby uzyskać dostęp do wszystkich osadzonych plików.
 
-4. **Co powinienem zrobić, jeśli właściwości załącznika zwrócą wartość null?**
-   - Upewnij się, że plik PDF rzeczywiście zawiera załączniki i sprawdź logikę indeksowania.
+**Czy potrzebuję specjalnej licencji, aby używać Aspose.PDF w celach komercyjnych?**  
+Do użytkowania produkcyjnego wymagana jest licencja komercyjna; do celów testowych dostępne są licencje próbne.
 
-5. **Jak mogę wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Optymalizacja wydajności poprzez efektywne przetwarzanie danych, strategie buforowania i ostrożne zarządzanie zasobami.
+**Co powinienem zrobić, jeśli właściwości załącznika zwrócą wartość null?**  
+Upewnij się, że plik PDF rzeczywiście zawiera załączniki i sprawdź logikę indeksowania.
+
+**Jak mogę wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Optymalizacja wydajności poprzez efektywne przetwarzanie danych, strategie buforowania i ostrożne zarządzanie zasobami.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

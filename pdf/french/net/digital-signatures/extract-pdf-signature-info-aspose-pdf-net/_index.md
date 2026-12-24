@@ -146,20 +146,20 @@ Prêt à mettre en œuvre cette solution ? Explorez dès aujourd'hui le potenti
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un champ de signature PDF ?**
-   - Une section dans un document PDF où des signatures numériques peuvent être placées pour vérification.
+**Qu'est-ce qu'un champ de signature PDF ?**  
+Une section dans un document PDF où des signatures numériques peuvent être placées pour vérification.
 
-2. **Comment installer Aspose.PDF sur Linux ?**
-   - Utilisez la compatibilité .NET Core et suivez les étapes d’installation similaires à celles décrites ci-dessus.
+**Comment installer Aspose.PDF sur Linux ?**  
+Utilisez la compatibilité .NET Core et suivez les étapes d’installation similaires à celles décrites ci-dessus.
 
-3. **Puis-je extraire d’autres informations en plus des certificats des signatures ?**
-   - Ce guide se concentre sur l'extraction de certificats, mais explorez la documentation de la bibliothèque pour des fonctionnalités supplémentaires.
+**Puis-je extraire d’autres informations en plus des certificats des signatures ?**  
+Ce guide se concentre sur l'extraction de certificats, mais explorez la documentation de la bibliothèque pour des fonctionnalités supplémentaires.
 
-4. **Cette fonctionnalité est-elle disponible dans toutes les versions d'Aspose.PDF ?**
-   - Vérifiez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour les détails spécifiques à la version.
+**Cette fonctionnalité est-elle disponible dans toutes les versions d'Aspose.PDF ?**  
+Vérifiez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour les détails spécifiques à la version.
 
-5. **Que faire si je rencontre des problèmes de performances ?**
-   - Passez en revue les pratiques de gestion de la mémoire et optimisez l’utilisation des ressources comme indiqué.
+**Que faire si je rencontre des problèmes de performances ?**  
+Passez en revue les pratiques de gestion de la mémoire et optimisez l’utilisation des ressources comme indiqué.
 
 ## Ressources
 

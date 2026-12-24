@@ -90,16 +90,22 @@ document.save(outputDir + "/Standard_AcroForm.pdf");
 透過遵循本指南，您已經了解如何使用 Aspose.PDF for Java 將 XFA 表單轉換為 AcroForms。此技能增強了 PDF 的兼容性並簡化了依賴 PDF 操作的工作流程。
 **後續步驟**：探索 Aspose.PDF 的更多功能，並考慮將它們整合到更廣泛的應用程式中，例如自動化文件管理系統或自訂資料處理解決方案。
 ## 常見問題部分（H2）
-1. **什麼是 XFA？**
-   - XML 表單架構，一些 PDF 表單中用來動態管理表單欄位的技術。
-2. **為什麼要將 XFA 轉換為 AcroForm？**
-   - AcroForms 在各種平台和應用程式上得到更廣泛的支援。
-3. **我可以將 AcroForm 還原為 XFA 表單嗎？**
-   - 這種轉換不是直接可逆的；出於兼容性的原因，這通常是單向過程。
-4. **如何處理 Aspose.PDF 的許可問題？**
-   - 使用免費試用版進行初步測試，申請臨時許可證以獲得完整功能，或在需要長期使用時購買。
-5. **在 Java 中使用 Aspose.PDF 時常見的陷阱有哪些？**
-   - 確保正確安裝版本並認真管理文件路徑以避免運行時錯誤。
+
+**什麼是 XFA？**  
+XML 表單架構，一些 PDF 表單中用來動態管理表單欄位的技術。
+
+**為什麼要將 XFA 轉換為 AcroForm？**  
+AcroForms 在各種平台和應用程式上得到更廣泛的支援。
+
+**我可以將 AcroForm 還原為 XFA 表單嗎？**  
+這種轉換不是直接可逆的；出於兼容性的原因，這通常是單向過程。
+
+**如何處理 Aspose.PDF 的許可問題？**  
+使用免費試用版進行初步測試，申請臨時許可證以獲得完整功能，或在需要長期使用時購買。
+
+**在 Java 中使用 Aspose.PDF 時常見的陷阱有哪些？**  
+確保正確安裝版本並認真管理文件路徑以避免運行時錯誤。
+
 ## 資源
 - **文件**： [Aspose PDF Java 參考](https://reference.aspose.com/pdf/java/)
 - **下載**： [Aspose PDF Java 版本](https://releases.aspose.com/pdf/java/)

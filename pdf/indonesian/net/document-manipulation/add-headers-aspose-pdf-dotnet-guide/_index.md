@@ -154,16 +154,20 @@ Selanjutnya, Anda dapat mencoba menambahkan tanda air atau jenis stempel lain un
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Ini adalah pustaka untuk membuat, memodifikasi, dan merender berkas PDF dalam aplikasi .NET.
-2. **Bisakah saya menambahkan header hanya pada halaman tertentu?**
-   - Ya, sesuaikan putaran dalam panduan penerapan untuk menargetkan nomor halaman tertentu, bukan semua halaman.
-3. **Bagaimana cara mengubah teks header secara dinamis?**
-   - Ubah `TextStamp` inisialisasi dengan variabel atau fungsi yang mengembalikan string yang Anda inginkan.
-4. **Bagaimana jika dokumen PDF saya dilindungi kata sandi?**
-   - Gunakan fitur dekripsi Aspose.PDF sebelum menambahkan header, seperti yang ditunjukkan dalam dokumentasinya.
-5. **Bisakah saya menambahkan gambar pada header, bukan teks?**
-   - Tentu saja! Gunakan `ImageStamp` untuk melapisi gambar pada halaman PDF Anda.
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka untuk membuat, memodifikasi, dan merender berkas PDF dalam aplikasi .NET.
+
+**Bisakah saya menambahkan header hanya pada halaman tertentu?**  
+Ya, sesuaikan putaran dalam panduan penerapan untuk menargetkan nomor halaman tertentu, bukan semua halaman.
+
+**Bagaimana cara mengubah teks header secara dinamis?**  
+Ubah `TextStamp` inisialisasi dengan variabel atau fungsi yang mengembalikan string yang Anda inginkan.
+
+**Bagaimana jika dokumen PDF saya dilindungi kata sandi?**  
+Gunakan fitur dekripsi Aspose.PDF sebelum menambahkan header, seperti yang ditunjukkan dalam dokumentasinya.
+
+**Bisakah saya menambahkan gambar pada header, bukan teks?**  
+Tentu saja! Gunakan `ImageStamp` untuk melapisi gambar pada halaman PDF Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

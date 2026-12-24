@@ -124,16 +124,20 @@ Sẵn sàng thử thách nhiều hơn với Aspose.PDF? Hãy tiếp tục và th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp PDF được mã hóa bằng Aspose.PDF?**
-   - Bạn có thể sử dụng `Document` các phương thức tích hợp của lớp để giải mã và truy cập các tệp PDF được bảo mật.
-2. **Tôi có thể trích xuất các trường biểu mẫu từ các tệp PDF nhiều trang không?**
-   - Có, Aspose.PDF xử lý tất cả các trang một cách thống nhất, cho phép bạn lặp lại từng trường bất kể vị trí trang của trường đó.
-3. **Nếu một trường không có giá trị thì sao?**
-   - Các `getValue()` phương thức này sẽ trả về một chuỗi rỗng hoặc null, vì vậy hãy xử lý những trường hợp này trong logic mã của bạn.
-4. **Làm thế nào để cài đặt Aspose.PDF trên hệ thống Linux?**
-   - Đảm bảo bạn đã cài đặt Java và thực hiện thiết lập phụ thuộc giống như đối với các nền tảng khác sử dụng Maven hoặc Gradle.
-5. **Có giải pháp thay thế nào cho Aspose.PDF để trích xuất dữ liệu PDF không?**
-   - Các thư viện khác như Apache PDFBox và iText cũng có thể thực hiện các tác vụ tương tự, mặc dù Aspose.PDF cung cấp một bộ tính năng mạnh mẽ.
+**Làm thế nào để xử lý các tệp PDF được mã hóa bằng Aspose.PDF?**  
+Bạn có thể sử dụng `Document` các phương thức tích hợp của lớp để giải mã và truy cập các tệp PDF được bảo mật.
+
+**Tôi có thể trích xuất các trường biểu mẫu từ các tệp PDF nhiều trang không?**  
+Có, Aspose.PDF xử lý tất cả các trang một cách thống nhất, cho phép bạn lặp lại từng trường bất kể vị trí trang của trường đó.
+
+**Nếu một trường không có giá trị thì sao?**  
+Các `getValue()` phương thức này sẽ trả về một chuỗi rỗng hoặc null, vì vậy hãy xử lý những trường hợp này trong logic mã của bạn.
+
+**Làm thế nào để cài đặt Aspose.PDF trên hệ thống Linux?**  
+Đảm bảo bạn đã cài đặt Java và thực hiện thiết lập phụ thuộc giống như đối với các nền tảng khác sử dụng Maven hoặc Gradle.
+
+**Có giải pháp thay thế nào cho Aspose.PDF để trích xuất dữ liệu PDF không?**  
+Các thư viện khác như Apache PDFBox và iText cũng có thể thực hiện các tác vụ tương tự, mặc dù Aspose.PDF cung cấp một bộ tính năng mạnh mẽ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

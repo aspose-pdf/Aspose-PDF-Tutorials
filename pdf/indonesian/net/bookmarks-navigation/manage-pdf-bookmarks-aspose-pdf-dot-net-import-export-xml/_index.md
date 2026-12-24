@@ -151,20 +151,20 @@ Siap menyempurnakan dokumen digital Anda? Cobalah terapkan solusi ini hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Ini adalah pustaka yang memungkinkan pembuatan, manipulasi, dan konversi PDF dalam aplikasi .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pembuatan, manipulasi, dan konversi PDF dalam aplikasi .NET.
 
-2. **Bagaimana cara menginstal Aspose.PDF?**
-   - Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Package Manager.
+**Bagaimana cara menginstal Aspose.PDF?**  
+Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Package Manager.
 
-3. **Bisakah saya menggunakan ini dengan C# saja?**
-   - Ya, ini dirancang untuk C# tetapi dapat digunakan dengan bahasa apa pun yang kompatibel dengan .NET.
+**Bisakah saya menggunakan ini dengan C# saja?**  
+Ya, ini dirancang untuk C# tetapi dapat digunakan dengan bahasa apa pun yang kompatibel dengan .NET.
 
-4. **Apa saja masalah umum saat mengimpor penanda buku?**
-   - Pastikan struktur XML sesuai dengan format yang diharapkan; jalur yang salah juga dapat menyebabkan kesalahan.
+**Apa saja masalah umum saat mengimpor penanda buku?**  
+Pastikan struktur XML sesuai dengan format yang diharapkan; jalur yang salah juga dapat menyebabkan kesalahan.
 
-5. **Apakah ada perbedaan kinerja antara file PDF besar dan kecil?**
-   - Ya, file yang lebih besar mungkin memerlukan lebih banyak pertimbangan manajemen memori.
+**Apakah ada perbedaan kinerja antara file PDF besar dan kecil?**  
+Ya, file yang lebih besar mungkin memerlukan lebih banyak pertimbangan manajemen memori.
 
 ## Sumber daya
 

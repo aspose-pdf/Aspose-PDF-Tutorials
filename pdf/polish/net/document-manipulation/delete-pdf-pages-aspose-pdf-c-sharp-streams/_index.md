@@ -129,16 +129,21 @@ Aby kontynuować poznawanie funkcji Aspose.PDF lub uzyskać dalszą pomoc:
 **Następne kroki:** Spróbuj zintegrować to rozwiązanie ze swoimi projektami i poeksperymentuj z innymi technikami obróbki plików PDF!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka umożliwiająca tworzenie, modyfikowanie i konwertowanie dokumentów PDF w środowisku .NET.
-2. **Jak postępować w przypadku błędów podczas usuwania stron?**
-   - Przed wykonaniem operacji upewnij się, że strumienie plików są otwarte i sprawdź numery stron.
-3. **Czy mogę usunąć wiele zakresów stron jednocześnie?**
-   - Obecnie każdy numer strony w tablicy można określić w celu usunięcia.
-4. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
-   - Dostępna jest wersja próbna. W celu uzyskania pełnej funkcjonalności wymagana jest licencja.
-5. **Co powinienem zrobić, jeśli rozmiar zmodyfikowanego pliku PDF nieoczekiwanie wzrośnie?**
-   - Sprawdź, czy podczas przetwarzania nie zostały uwzględnione żadne dodatkowe osadzone elementy lub metadane.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka umożliwiająca tworzenie, modyfikowanie i konwertowanie dokumentów PDF w środowisku .NET.
+
+**Jak postępować w przypadku błędów podczas usuwania stron?**  
+Przed wykonaniem operacji upewnij się, że strumienie plików są otwarte i sprawdź numery stron.
+
+**Czy mogę usunąć wiele zakresów stron jednocześnie?**  
+Obecnie każdy numer strony w tablicy można określić w celu usunięcia.
+
+**Czy korzystanie z Aspose.PDF jest bezpłatne?**  
+Dostępna jest wersja próbna. W celu uzyskania pełnej funkcjonalności wymagana jest licencja.
+
+**Co powinienem zrobić, jeśli rozmiar zmodyfikowanego pliku PDF nieoczekiwanie wzrośnie?**  
+Sprawdź, czy podczas przetwarzania nie zostały uwzględnione żadne dodatkowe osadzone elementy lub metadane.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

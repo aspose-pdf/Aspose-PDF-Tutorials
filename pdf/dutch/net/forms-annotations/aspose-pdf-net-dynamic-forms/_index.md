@@ -148,16 +148,21 @@ Klaar om uw PDF-verwerking te transformeren? Probeer deze oplossingen vandaag no
 
 ## FAQ-sectie
 ### Veelgestelde vragen
-1. **Hoe stel ik een tekstveld in als optioneel in plaats van verplicht?**
-   - Gebruik `PropertyFlag.Optional` bij het instellen van het veldkenmerk.
-2. **Kan ik deze technieken toepassen in ASP.NET-toepassingen?**
-   - Absoluut! Aspose.PDF is compatibel met webapplicaties.
-3. **Wat moet ik doen als er bestaande velden in mijn PDF zijn die aangepast moeten worden?**
-   - Laad het document en gebruik `FormEditor` om bestaande velden te wijzigen zoals hierboven gedemonstreerd.
-4. **Hoe kan ik fouten bij het instellen van veldkenmerken oplossen?**
-   - Implementeer try-catch-blokken in uw code voor robuuste foutverwerking.
-5. **Zit er een limiet aan het aantal velden dat ik aan een PDF kan toevoegen?**
-   - Ook al wordt er geen expliciete limiet opgelegd, toch kunnen de prestaties verslechteren bij overmatige veldmanipulatie.
+
+**Hoe stel ik een tekstveld in als optioneel in plaats van verplicht?**  
+Gebruik `PropertyFlag.Optional` bij het instellen van het veldkenmerk.
+
+**Kan ik deze technieken toepassen in ASP.NET-toepassingen?**  
+Absoluut! Aspose.PDF is compatibel met webapplicaties.
+
+**Wat moet ik doen als er bestaande velden in mijn PDF zijn die aangepast moeten worden?**  
+Laad het document en gebruik `FormEditor` om bestaande velden te wijzigen zoals hierboven gedemonstreerd.
+
+**Hoe kan ik fouten bij het instellen van veldkenmerken oplossen?**  
+Implementeer try-catch-blokken in uw code voor robuuste foutverwerking.
+
+**Zit er een limiet aan het aantal velden dat ik aan een PDF kan toevoegen?**  
+Ook al wordt er geen expliciete limiet opgelegd, toch kunnen de prestaties verslechteren bij overmatige veldmanipulatie.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-referentie](https://reference.aspose.com/pdf/net/)

@@ -132,16 +132,21 @@ Dalam panduan ini, Anda telah mempelajari cara mengambil jumlah halaman dari dok
 **Langkah Berikutnya:** Jelajahi lebih jauh fitur Aspose.PDF dengan menyelami [dokumentasi](https://reference.aspose.com/pdf/java/)Cobalah mengintegrasikan fungsi manipulasi PDF lainnya untuk meningkatkan kemampuan aplikasi Anda.
 ## Bagian FAQ
 
-1. **Apa tujuan utama mengambil jumlah halaman dalam PDF?**
-   - Untuk mengelola dan mengatur dokumen secara efektif berdasarkan panjang atau volume konten.
-2. **Dapatkah saya menggunakan Aspose.PDF untuk Java tanpa lisensi?**
-   - Ya, Anda dapat mencobanya dengan uji coba gratis tetapi terbatas pada fitur evaluasi.
-3. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan pemrosesan batch dan optimalkan penggunaan memori dengan menutup dokumen setelah digunakan.
-4. **Apakah ada batasan jumlah halaman yang dapat saya proses?**
-   - Aspose.PDF dirancang untuk menangani dokumen yang ekstensif, tetapi selalu memantau kinerja untuk operasi berskala besar.
-5. **Bisakah pustaka ini digunakan dalam proyek komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai jika kasus penggunaan Anda memerlukan akses fitur penuh.
+**Apa tujuan utama mengambil jumlah halaman dalam PDF?**  
+Untuk mengelola dan mengatur dokumen secara efektif berdasarkan panjang atau volume konten.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk Java tanpa lisensi?**  
+Ya, Anda dapat mencobanya dengan uji coba gratis tetapi terbatas pada fitur evaluasi.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan pemrosesan batch dan optimalkan penggunaan memori dengan menutup dokumen setelah digunakan.
+
+**Apakah ada batasan jumlah halaman yang dapat saya proses?**  
+Aspose.PDF dirancang untuk menangani dokumen yang ekstensif, tetapi selalu memantau kinerja untuk operasi berskala besar.
+
+**Bisakah pustaka ini digunakan dalam proyek komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai jika kasus penggunaan Anda memerlukan akses fitur penuh.
+
 ## Sumber daya
 
 - **Dokumentasi:** [Dokumentasi Java Aspose PDF](https://reference.aspose.com/pdf/java/)

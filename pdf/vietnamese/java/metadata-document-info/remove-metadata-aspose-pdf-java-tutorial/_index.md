@@ -109,16 +109,21 @@ Trong hướng dẫn này, bạn đã học cách xóa siêu dữ liệu cụ th
 **Các bước tiếp theo:** Hãy thử triển khai giải pháp này trong một dự án mẫu để hiểu sâu hơn. Thử nghiệm với các trường siêu dữ liệu khác và quan sát cách chúng ảnh hưởng đến cấu trúc và kích thước tài liệu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xóa toàn bộ siêu dữ liệu khỏi PDF không?**
-   - Có, bạn có thể lặp qua tất cả các mục nhập bằng cách sử dụng `doc.getMetadata().itemNames()` và loại bỏ từng cái một bằng cách gọi `removeItemByKey`.
-2. **Aspose.PDF cho Java có miễn phí sử dụng không?**
-   - Bạn có thể tải xuống bản dùng thử miễn phí để đánh giá. Để có đầy đủ chức năng trong môi trường sản xuất, bạn phải mua.
-3. **Làm thế nào để xác minh việc xóa siêu dữ liệu?**
-   - Sử dụng trình đọc PDF như Adobe Acrobat hoặc các công cụ trực tuyến để kiểm tra các thuộc tính của tài liệu và đảm bảo rằng các mục đã chỉ định không còn nữa.
-4. **Nếu phiên bản thư viện thay đổi thì sao?**
-   - Luôn luôn tham khảo [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để biết thông tin cập nhật mới nhất về khả năng tương thích của phiên bản và các tính năng mới.
-5. **Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện cho nhiều nền tảng khác nhau bao gồm .NET, C++, Android, v.v. Kiểm tra [trang web chính thức](https://products.aspose.com/pdf) để biết thêm chi tiết.
+
+**Tôi có thể xóa toàn bộ siêu dữ liệu khỏi PDF không?**  
+Có, bạn có thể lặp qua tất cả các mục nhập bằng cách sử dụng `doc.getMetadata().itemNames()` và loại bỏ từng cái một bằng cách gọi `removeItemByKey`.
+
+**Aspose.PDF cho Java có miễn phí sử dụng không?**  
+Bạn có thể tải xuống bản dùng thử miễn phí để đánh giá. Để có đầy đủ chức năng trong môi trường sản xuất, bạn phải mua.
+
+**Làm thế nào để xác minh việc xóa siêu dữ liệu?**  
+Sử dụng trình đọc PDF như Adobe Acrobat hoặc các công cụ trực tuyến để kiểm tra các thuộc tính của tài liệu và đảm bảo rằng các mục đã chỉ định không còn nữa.
+
+**Nếu phiên bản thư viện thay đổi thì sao?**  
+Luôn luôn tham khảo [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để biết thông tin cập nhật mới nhất về khả năng tương thích của phiên bản và các tính năng mới.
+
+**Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện cho nhiều nền tảng khác nhau bao gồm .NET, C++, Android, v.v. Kiểm tra [trang web chính thức](https://products.aspose.com/pdf) để biết thêm chi tiết.
 
 ## Tài nguyên
 - **Tài liệu:** Tài liệu tham khảo API chi tiết có thể được tìm thấy trên [Trang tài liệu Java PDF Aspose](https://reference.aspose.com/pdf/java/).

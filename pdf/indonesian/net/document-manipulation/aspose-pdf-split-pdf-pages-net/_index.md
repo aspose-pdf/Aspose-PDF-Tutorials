@@ -113,20 +113,21 @@ Jelajahi lebih jauh dengan mengintegrasikan fungsi ini ke dalam aplikasi yang le
 **Ajakan Bertindak**:Coba terapkan solusi ini di proyek Anda berikutnya, dan dapatkan potensi penuh dalam mengelola dokumen PDF dengan mudah!
 
 ## Bagian FAQ
-1. **Bisakah saya membagi PDF yang dilindungi kata sandi?**
-   - Anda harus memberikan kata sandi yang benar saat membuka dokumen menggunakan Aspose.PDF `Document` kelas.
 
-2. **Bagaimana Aspose.PDF menangani berkas besar secara efisien?**
-   - Ia menggunakan teknik manajemen memori yang efisien dan memungkinkan pemrosesan batch untuk kinerja optimal.
+**Bisakah saya membagi PDF yang dilindungi kata sandi?**  
+Anda harus memberikan kata sandi yang benar saat membuka dokumen menggunakan Aspose.PDF `Document` kelas.
 
-3. **Apakah PDF juga dapat dibagi dalam .NET Core?**
-   - Ya, Aspose.PDF mendukung lingkungan .NET Framework dan .NET Core.
+**Bagaimana Aspose.PDF menangani berkas besar secara efisien?**  
+Ia menggunakan teknik manajemen memori yang efisien dan memungkinkan pemrosesan batch untuk kinerja optimal.
 
-4. **Dapatkah saya menyesuaikan nama file keluaran saat menyimpan halaman terpisah?**
-   - Tentu saja! Ubah `newDocument.Save` jalur untuk menyertakan konvensi penamaan yang diinginkan.
+**Apakah PDF juga dapat dibagi dalam .NET Core?**  
+Ya, Aspose.PDF mendukung lingkungan .NET Framework dan .NET Core.
 
-5. **Bagaimana jika saya mengalami kesalahan "file tidak ditemukan" selama pemrosesan?**
-   - Periksa ulang jalur direktori Anda dan pastikan semua izin yang diperlukan telah ditetapkan untuk membaca dan menulis file.
+**Dapatkah saya menyesuaikan nama file keluaran saat menyimpan halaman terpisah?**  
+Tentu saja! Ubah `newDocument.Save` jalur untuk menyertakan konvensi penamaan yang diinginkan.
+
+**Bagaimana jika saya mengalami kesalahan "file tidak ditemukan" selama pemrosesan?**  
+Periksa ulang jalur direktori Anda dan pastikan semua izin yang diperlukan telah ditetapkan untuk membaca dan menulis file.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

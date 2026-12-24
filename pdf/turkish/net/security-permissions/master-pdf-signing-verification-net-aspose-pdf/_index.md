@@ -198,20 +198,20 @@ Sonraki Adımlar:
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Yukarıda belirtildiği gibi NuGet Paket Yöneticisi'ni, .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanın.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Yukarıda belirtildiği gibi NuGet Paket Yöneticisi'ni, .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanın.
 
-2. **Sertifika şifrem yanlışsa ne olur?**
-   - Şifrenizi doğrulayın ve PKCS#12 dosyanızı güvence altına almak için kullanılan şifreyle eşleştiğinden emin olun.
+**Sertifika şifrem yanlışsa ne olur?**  
+Şifrenizi doğrulayın ve PKCS#12 dosyanızı güvence altına almak için kullanılan şifreyle eşleştiğinden emin olun.
 
-3. **PDF'de birden fazla sayfayı imzalayabilir miyim?**
-   - Evet, sayfalar arasında gezinin ve gerektiğinde imzaları uygulayın.
+**PDF'de birden fazla sayfayı imzalayabilir miyim?**  
+Evet, sayfalar arasında gezinin ve gerektiğinde imzaları uygulayın.
 
-4. **Bir belgedeki tüm imzaları aynı anda nasıl doğrulayabilirim?**
-   - Aspose.PDF tarafından sağlanan döngüleri veya toplu doğrulama yöntemlerini kullanın.
+**Bir belgedeki tüm imzaları aynı anda nasıl doğrulayabilirim?**  
+Aspose.PDF tarafından sağlanan döngüleri veya toplu doğrulama yöntemlerini kullanın.
 
-5. **Özel imza görünümleri için destek var mı?**
-   - Kesinlikle! Görüntülerinizi veya metinlerinizi kullanarak görünümünüzü özelleştirin.
+**Özel imza görünümleri için destek var mı?**  
+Kesinlikle! Görüntülerinizi veya metinlerinizi kullanarak görünümünüzü özelleştirin.
 
 ## Kaynaklar
 

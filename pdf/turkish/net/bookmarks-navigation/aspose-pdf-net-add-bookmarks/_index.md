@@ -155,20 +155,20 @@ Kendi PDF'lerinize yer imleri eklemeyi denemeye hazır mısınız? Hemen deneyin
 
 ## SSS Bölümü
 
-1. **Aspose.PDF .NET nedir?**
-   - Geliştiricilerin C# gibi .NET dillerini kullanarak PDF dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve düzenlemelerine olanak tanıyan bir kütüphanedir.
-   
-2. **Aspose.PDF for .NET'i kullanmaya nasıl başlarım?**
-   - Paketi kurulum bölümünde anlatıldığı gibi NuGet veya Paket Yöneticisi aracılığıyla yükleyin.
+**Aspose.PDF .NET nedir?**  
+Geliştiricilerin C# gibi .NET dillerini kullanarak PDF dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve düzenlemelerine olanak tanıyan bir kütüphanedir.
 
-3. **Tek bir PDF belgesine birden fazla yer imi ekleyebilir miyim?**
-   - Evet, birden fazla oluşturabilir ve ekleyebilirsiniz `OutlineItemCollection` aynı belgenin anahat koleksiyonuna ait nesneler.
+**Aspose.PDF for .NET'i kullanmaya nasıl başlarım?**  
+Paketi kurulum bölümünde anlatıldığı gibi NuGet veya Paket Yöneticisi aracılığıyla yükleyin.
 
-4. **Yer imleri eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve Aspose.PDF kitaplığıyla ilgili sürüm uyumluluk sorunları yer almaktadır.
+**Tek bir PDF belgesine birden fazla yer imi ekleyebilir miyim?**  
+Evet, birden fazla oluşturabilir ve ekleyebilirsiniz `OutlineItemCollection` aynı belgenin anahat koleksiyonuna ait nesneler.
 
-5. **Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) veya keşfetmek [destek forumu](https://forum.aspose.com/c/pdf/10) Ek yardım ve rehberlik için.
+**Yer imleri eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve Aspose.PDF kitaplığıyla ilgili sürüm uyumluluk sorunları yer almaktadır.
+
+**Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) veya keşfetmek [destek forumu](https://forum.aspose.com/c/pdf/10) Ek yardım ve rehberlik için.
 
 ## Kaynaklar
 

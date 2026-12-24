@@ -138,16 +138,21 @@ Criar e estilizar PDFs com o Aspose.PDF para Java é uma maneira poderosa de aut
 Sinta-se à vontade para implementar essas técnicas em seus projetos!
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre uma licença temporária e uma licença adquirida?**
-   - Uma licença temporária fornece funcionalidade completa sem restrições para avaliação, enquanto uma licença adquirida permite uso em produção.
-2. **Posso adicionar imagens ao meu PDF usando o Aspose.PDF para Java?**
-   - Sim, o Aspose.PDF suporta a adição de imagens por meio de seu `Image` aula.
-3. **Como posso lidar com documentos grandes de forma eficiente com o Aspose.PDF?**
-   - Otimize o uso da memória carregando apenas as partes necessárias e aproveitando práticas eficientes de tratamento de dados.
-4. **É possível mesclar vários PDFs em um usando o Aspose.PDF?**
-   - Com certeza, você pode usar o `PdfFileEditor` classe para mesclar documentos.
-5. **Posso personalizar estilos de texto no meu documento PDF?**
-   - Sim, aplique várias opções de estilo de texto por meio do `TextFragment` e `TextState` aulas.
+
+**Qual é a diferença entre uma licença temporária e uma licença adquirida?**  
+Uma licença temporária fornece funcionalidade completa sem restrições para avaliação, enquanto uma licença adquirida permite uso em produção.
+
+**Posso adicionar imagens ao meu PDF usando o Aspose.PDF para Java?**  
+Sim, o Aspose.PDF suporta a adição de imagens por meio de seu `Image` aula.
+
+**Como posso lidar com documentos grandes de forma eficiente com o Aspose.PDF?**  
+Otimize o uso da memória carregando apenas as partes necessárias e aproveitando práticas eficientes de tratamento de dados.
+
+**É possível mesclar vários PDFs em um usando o Aspose.PDF?**  
+Com certeza, você pode usar o `PdfFileEditor` classe para mesclar documentos.
+
+**Posso personalizar estilos de texto no meu documento PDF?**  
+Sim, aplique várias opções de estilo de texto por meio do `TextFragment` e `TextState` aulas.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

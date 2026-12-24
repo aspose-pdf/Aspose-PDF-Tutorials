@@ -150,20 +150,20 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz JavaScriptet nyomógombos m
 
 ## GYIK szekció
 
-1. **Hogyan integrálhatom az Aspose.PDF fájlt a meglévő .NET projektjeimbe?**
-   - Telepítés NuGet-en keresztül és inicializálás a következővel: `FormEditor`.
+**Hogyan integrálhatom az Aspose.PDF fájlt a meglévő .NET projektjeimbe?**  
+Telepítés NuGet-en keresztül és inicializálás a következővel: `FormEditor`.
 
-2. **Hozzáadható JavaScript más űrlapmezőkhöz is a nyomógombokon kívül?**
-   - Igen, szkripteket alkalmazhat a PDF-ben található különféle interaktív elemekre.
+**Hozzáadható JavaScript más űrlapmezőkhöz is a nyomógombokon kívül?**  
+Igen, szkripteket alkalmazhat a PDF-ben található különféle interaktív elemekre.
 
-3. **Milyen korlátai vannak a JavaScript használatának az Aspose.PDF fájlokkal készült PDF-ekben?**
-   - A PDF-megjelenítő képességei és a biztonsági beállítások korlátozzák.
+**Milyen korlátai vannak a JavaScript használatának az Aspose.PDF fájlokkal készült PDF-ekben?**  
+A PDF-megjelenítő képességei és a biztonsági beállítások korlátozzák.
 
-4. **Hogyan oldhatom meg a JavaScript futtatásával kapcsolatos problémákat PDF-ben?**
-   - Győződjön meg arról, hogy a szkript megfelelően van hozzárendelve, és ellenőrizze a kompatibilitást a PDF-olvasójával.
+**Hogyan oldhatom meg a JavaScript futtatásával kapcsolatos problémákat PDF-ben?**  
+Győződjön meg arról, hogy a szkript megfelelően van hozzárendelve, és ellenőrizze a kompatibilitást a PDF-olvasójával.
 
-5. **Lehetséges a szkriptek tesztelése licenc vásárlása nélkül?**
-   - Igen, tesztelési célokra használja az ingyenes próbaverziót vagy az ideiglenes licencet.
+**Lehetséges a szkriptek tesztelése licenc vásárlása nélkül?**  
+Igen, tesztelési célokra használja az ingyenes próbaverziót vagy az ideiglenes licencet.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

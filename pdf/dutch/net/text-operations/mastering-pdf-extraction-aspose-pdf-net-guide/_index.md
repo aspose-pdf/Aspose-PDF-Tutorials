@@ -171,20 +171,21 @@ Klaar om tekst uit uw PDF's te halen? Implementeer deze oplossing en ontgrendel 
 ## FAQ-sectie
 
 ### Veelgestelde vragen
-1. **Hoe installeer ik Aspose.PDF in een .NET Core-project?**
-   - Gebruik de `.NET CLI` commando: `dotnet add package Aspose.PDF`.
 
-2. **Kan ik tekst uit wachtwoordbeveiligde PDF's halen?**
-   - Ja, geef het wachtwoord op bij het laden van het document met behulp van `Document doc = new Document(dataDir, "password");`.
+**Hoe installeer ik Aspose.PDF in een .NET Core-project?**  
+Gebruik de `.NET CLI` commando: `dotnet add package Aspose.PDF`.
 
-3. **Hoe verwerk ik grote documenten efficiënt?**
-   - Verwerk documenten in delen en beheer het geheugengebruik met de hierboven beschreven best practices.
+**Kan ik tekst uit wachtwoordbeveiligde PDF's halen?**  
+Ja, geef het wachtwoord op bij het laden van het document met behulp van `Document doc = new Document(dataDir, "password");`.
 
-4. **Is Aspose.PDF compatibel met zowel .NET Framework als .NET Core?**
-   - Ja, het ondersteunt meerdere versies van het .NET Framework, waaronder .NET Core.
+**Hoe verwerk ik grote documenten efficiënt?**  
+Verwerk documenten in delen en beheer het geheugengebruik met de hierboven beschreven best practices.
 
-5. **Wat zijn enkele veelvoorkomende problemen bij het extraheren van tekst uit PDF's?**
-   - Problemen zijn onder andere een onjuiste herkenning van de lay-out en overmatig geheugengebruik. Deze kunnen worden verholpen door verwerking van meerdere kolommen in te schakelen en de prestatie-instellingen te optimaliseren.
+**Is Aspose.PDF compatibel met zowel .NET Framework als .NET Core?**  
+Ja, het ondersteunt meerdere versies van het .NET Framework, waaronder .NET Core.
+
+**Wat zijn enkele veelvoorkomende problemen bij het extraheren van tekst uit PDF's?**  
+Problemen zijn onder andere een onjuiste herkenning van de lay-out en overmatig geheugengebruik. Deze kunnen worden verholpen door verwerking van meerdere kolommen in te schakelen en de prestatie-instellingen te optimaliseren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

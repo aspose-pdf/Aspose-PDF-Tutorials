@@ -171,20 +171,20 @@ Voor verdere verkenning kunt u dieper ingaan op de andere functies van Aspose.PD
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.PDF?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) en volg de instructies om een tijdelijke licentie aan te vragen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.PDF?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) en volg de instructies om een tijdelijke licentie aan te vragen.
 
-2. **Kan ik metagegevens van PDF's wijzigen zonder toegang te hebben tot de inhoud van het bestand?**
-   - Ja, metagegevens kunnen onafhankelijk van de inhoud van het document worden gewijzigd.
+**Kan ik metagegevens van PDF's wijzigen zonder toegang te hebben tot de inhoud van het bestand?**  
+Ja, metagegevens kunnen onafhankelijk van de inhoud van het document worden gewijzigd.
 
-3. **Wat is de beste manier om PDF-aanmaakdata programmatisch in te stellen?**
-   - Gebruik `new Date()` in Java om de huidige datum en tijd in te stellen als de aanmaak- of wijzigingsdatum.
+**Wat is de beste manier om PDF-aanmaakdata programmatisch in te stellen?**  
+Gebruik `new Date()` in Java om de huidige datum en tijd in te stellen als de aanmaak- of wijzigingsdatum.
 
-4. **Hoe los ik het foutbericht 'Bestand niet gevonden' in Aspose.PDF op?**
-   - Controleer of de paden naar uw invoerbestanden juist zijn en dat de bestanden op de desbetreffende locaties aanwezig zijn voordat u ze probeert te laden.
+**Hoe los ik het foutbericht 'Bestand niet gevonden' in Aspose.PDF op?**  
+Controleer of de paden naar uw invoerbestanden juist zijn en dat de bestanden op de desbetreffende locaties aanwezig zijn voordat u ze probeert te laden.
 
-5. **Kunnen meerdere metagegevensvelden in één bewerking worden bijgewerkt?**
-   - Ja, u kunt updates aan elkaar koppelen op de `DocumentInfo` object voor efficiëntie.
+**Kunnen meerdere metagegevensvelden in één bewerking worden bijgewerkt?**  
+Ja, u kunt updates aan elkaar koppelen op de `DocumentInfo` object voor efficiëntie.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

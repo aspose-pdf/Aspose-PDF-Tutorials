@@ -158,16 +158,20 @@ Je hebt nu de basisprincipes van het instellen van een embedded resourcelicentie
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als mijn licentiebestand niet wordt herkend?**
-   - Zorg ervoor dat het correct is ingesloten en dat de paden nauwkeurig zijn.
-2. **Kan ik een proeflicentie gebruiken voor productie?**
-   - Nee, koop een commerciële licentie voor productiegebruik.
-3. **Hoe los ik licentieproblemen op?**
-   - Controleer de naamruimteconsistentie van uw project en zorg dat de resource is ingesteld op 'Embedded Resource'.
-4. **Is er ondersteuning als ik problemen ondervind?**
-   - Ja, bezoek de supportforums van Aspose of neem contact op met hun klantenservice.
-5. **Kan ik meerdere licenties in één applicatie insluiten?**
-   - U kunt verschillende licentiebestanden voor verschillende componenten beheren, maar doorgaans is één bestand per component voldoende.
+**Wat moet ik doen als mijn licentiebestand niet wordt herkend?**  
+Zorg ervoor dat het correct is ingesloten en dat de paden nauwkeurig zijn.
+
+**Kan ik een proeflicentie gebruiken voor productie?**  
+Nee, koop een commerciële licentie voor productiegebruik.
+
+**Hoe los ik licentieproblemen op?**  
+Controleer de naamruimteconsistentie van uw project en zorg dat de resource is ingesteld op 'Embedded Resource'.
+
+**Is er ondersteuning als ik problemen ondervind?**  
+Ja, bezoek de supportforums van Aspose of neem contact op met hun klantenservice.
+
+**Kan ik meerdere licenties in één applicatie insluiten?**  
+U kunt verschillende licentiebestanden voor verschillende componenten beheren, maar doorgaans is één bestand per component voldoende.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

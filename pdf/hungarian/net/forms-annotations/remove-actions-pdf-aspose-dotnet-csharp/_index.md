@@ -153,16 +153,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan távolíthatjuk el hatékon
 
 ## GYIK szekció
 
-1. **Mi a dokumentum megnyitása művelet egy PDF dokumentumban?**
-   - A dokumentum megnyitása művelet automatikusan elindul, amikor megnyit egy PDF-fájlt, például egy másik dokumentum megnyitásakor vagy egy URL-cím megnyitásakor.
-2. **Eltávolíthatok más műveleteket is a dokumentum megnyitása műveleten kívül az Aspose.PDF-ből?**
-   - Igen, az Aspose.PDF lehetővé teszi különféle műveletek manipulálását a PDF fájlokon belül.
-3. **Vannak-e költségek az Aspose.PDF for .NET használatának?**
-   - Ingyenes próbaverzió érhető el. A bővített funkciókhoz ideiglenes licenc vásárlása vagy beszerzése szükséges.
-4. **Hogyan biztosíthatom a PDF-fájljaim biztonságát a műveletek eltávolításakor?**
-   - Rendszeresen frissítse szoftverét, és kövesse a legjobb gyakorlatokat az érzékeny dokumentumok kezelésében a biztonság integritásának megőrzése érdekében.
-5. **Mit tegyek, ha hibákat tapasztalok az Aspose.PDF for .NET használata közben?**
-   - Ellenőrizze a hivatalos [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10) vagy tekintse meg a részletes dokumentációt a hibaelhárítási tippekért.
+**Mi a dokumentum megnyitása művelet egy PDF dokumentumban?**  
+A dokumentum megnyitása művelet automatikusan elindul, amikor megnyit egy PDF-fájlt, például egy másik dokumentum megnyitásakor vagy egy URL-cím megnyitásakor.
+
+**Eltávolíthatok más műveleteket is a dokumentum megnyitása műveleten kívül az Aspose.PDF-ből?**  
+Igen, az Aspose.PDF lehetővé teszi különféle műveletek manipulálását a PDF fájlokon belül.
+
+**Vannak-e költségek az Aspose.PDF for .NET használatának?**  
+Ingyenes próbaverzió érhető el. A bővített funkciókhoz ideiglenes licenc vásárlása vagy beszerzése szükséges.
+
+**Hogyan biztosíthatom a PDF-fájljaim biztonságát a műveletek eltávolításakor?**  
+Rendszeresen frissítse szoftverét, és kövesse a legjobb gyakorlatokat az érzékeny dokumentumok kezelésében a biztonság integritásának megőrzése érdekében.
+
+**Mit tegyek, ha hibákat tapasztalok az Aspose.PDF for .NET használata közben?**  
+Ellenőrizze a hivatalos [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10) vagy tekintse meg a részletes dokumentációt a hibaelhárítási tippekért.
 
 ## Erőforrás
 - **Dokumentáció**Részletesebb információkért látogassa meg a [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/).

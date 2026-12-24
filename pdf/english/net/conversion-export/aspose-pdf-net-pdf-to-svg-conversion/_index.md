@@ -133,16 +133,20 @@ Next, explore more features of Aspose.PDF or try converting different document t
 
 ## FAQ Section
 
-1. **What is SVG?**
-   - Scalable Vector Graphics (SVG) are XML-based vector images that support interactivity and animation.
-2. **Can I convert PDFs with multiple pages into a single SVG file?**
-   - Aspose.PDF saves each page as an individual SVG, but you can merge them using additional tools or scripts.
-3. **Is it possible to customize the output SVG quality?**
-   - Yes, adjust settings within `SvgSaveOptions` for resolution and other parameters affecting quality.
-4. **How do I handle encrypted PDFs?**
-   - Use Aspose.PDF's decryption features before conversion by providing a password if necessary.
-5. **Can this be used in commercial applications?**
-   - Absolutely. Ensure you have the appropriate license from Aspose when deploying in production environments.
+**What is SVG?**  
+Scalable Vector Graphics (SVG) are XML-based vector images that support interactivity and animation.
+
+**Can I convert PDFs with multiple pages into a single SVG file?**  
+Aspose.PDF saves each page as an individual SVG, but you can merge them using additional tools or scripts.
+
+**Is it possible to customize the output SVG quality?**  
+Yes, adjust settings within `SvgSaveOptions` for resolution and other parameters affecting quality.
+
+**How do I handle encrypted PDFs?**  
+Use Aspose.PDF's decryption features before conversion by providing a password if necessary.
+
+**Can this be used in commercial applications?**  
+Absolutely. Ensure you have the appropriate license from Aspose when deploying in production environments.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

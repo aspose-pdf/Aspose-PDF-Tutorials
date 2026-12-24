@@ -168,20 +168,20 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a technikákat egy v
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF Java-hoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását és kezelését Java alkalmazásokban.
+**Mi az Aspose.PDF Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását és kezelését Java alkalmazásokban.
 
-2. **Hogyan oldhatom meg a LaTeX szkriptemben előforduló renderelési problémákat?**
-   - Ellenőrizd a LaTeX kódod szintaxisát, és győződj meg róla, hogy minden szükséges csomag benne van.
+**Hogyan oldhatom meg a LaTeX szkriptemben előforduló renderelési problémákat?**  
+Ellenőrizd a LaTeX kódod szintaxisát, és győződj meg róla, hogy minden szükséges csomag benne van.
 
-3. **Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**
-   - Igen, vásárolhat licencet hosszú távú kereskedelmi használatra.
+**Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**  
+Igen, vásárolhat licencet hosszú távú kereskedelmi használatra.
 
-4. **Mit tegyek, ha túl nagy a dokumentumom?**
-   - Optimalizáljon a képméret csökkentésével és a nem használt betűtípusok eltávolításával a PDF méretének csökkentése érdekében.
+**Mit tegyek, ha túl nagy a dokumentumom?**  
+Optimalizáljon a képméret csökkentésével és a nem használt betűtípusok eltávolításával a PDF méretének csökkentése érdekében.
 
-5. **Hol találok további példákat az Aspose.PDF Java-val való használatára?**
-   - Látogatás [Aspose dokumentációja](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és példákért.
+**Hol találok további példákat az Aspose.PDF Java-val való használatára?**  
+Látogatás [Aspose dokumentációja](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

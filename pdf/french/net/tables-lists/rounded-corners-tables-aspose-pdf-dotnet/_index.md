@@ -137,20 +137,20 @@ Pour continuer à explorer ce qu'Aspose.PDF a à offrir, pensez à approfondir s
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Une bibliothèque puissante pour gérer les documents PDF par programmation dans les environnements .NET.
-   
-2. **Comment installer Aspose.PDF ?**
-   - Utilisez le gestionnaire de packages ou l’interface utilisateur NuGet comme détaillé ci-dessus pour l’ajouter à votre projet.
+**Qu'est-ce qu'Aspose.PDF ?**  
+Une bibliothèque puissante pour gérer les documents PDF par programmation dans les environnements .NET.
 
-3. **Puis-je utiliser des coins arrondis avec d’autres styles de table ?**
-   - Oui, vous pouvez combiner des coins arrondis avec différents styles et couleurs de bordures pour des conceptions plus personnalisées.
+**Comment installer Aspose.PDF ?**  
+Utilisez le gestionnaire de packages ou l’interface utilisateur NuGet comme détaillé ci-dessus pour l’ajouter à votre projet.
 
-4. **Quelles sont les meilleures pratiques en matière de performances lors de l’utilisation d’Aspose.PDF ?**
-   - Éliminez rapidement les objets et exploitez les fonctions intégrées pour gérer efficacement les opérations complexes.
+**Puis-je utiliser des coins arrondis avec d’autres styles de table ?**  
+Oui, vous pouvez combiner des coins arrondis avec différents styles et couleurs de bordures pour des conceptions plus personnalisées.
 
-5. **Une licence est-elle nécessaire pour toutes les utilisations d'Aspose.PDF ?**
-   - Un essai gratuit est suffisant pour une exploration initiale, mais une licence payante est requise pour une utilisation en production.
+**Quelles sont les meilleures pratiques en matière de performances lors de l’utilisation d’Aspose.PDF ?**  
+Éliminez rapidement les objets et exploitez les fonctions intégrées pour gérer efficacement les opérations complexes.
+
+**Une licence est-elle nécessaire pour toutes les utilisations d'Aspose.PDF ?**  
+Un essai gratuit est suffisant pour une exploration initiale, mais une licence payante est requise pour une utilisation en production.
 
 ## Ressources
 

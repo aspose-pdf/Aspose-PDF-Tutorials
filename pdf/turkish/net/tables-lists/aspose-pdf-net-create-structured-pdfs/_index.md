@@ -159,20 +159,20 @@ Bilginizi eyleme geçirmeye hazır mısınız? Çözümü bugün projelerinize u
 
 ## SSS Bölümü
 
-1. **PDF'lerde etiketli içerik kullanmanın temel faydası nedir?**
-   Etiketli içerik erişilebilirliği ve SEO'yu artırır, ekran okuyucular ve arama motorları için belgelerin gezinmesini kolaylaştırır.
+**PDF'lerde etiketli içerik kullanmanın temel faydası nedir?**  
+Etiketli içerik erişilebilirliği ve SEO'yu artırır, ekran okuyucular ve arama motorları için belgelerin gezinmesini kolaylaştırır.
 
-2. **Aspose.PDF for .NET'i mevcut projelerimle kullanabilir miyim?**
-   Evet, Aspose.PDF, NuGet veya doğrudan paket kurulumu yoluyla mevcut .NET uygulamalarınıza kolayca entegre edilebilir.
+**Aspose.PDF for .NET'i mevcut projelerimle kullanabilir miyim?**  
+Evet, Aspose.PDF, NuGet veya doğrudan paket kurulumu yoluyla mevcut .NET uygulamalarınıza kolayca entegre edilebilir.
 
-3. **Aspose.PDF'i kullanmanın bir maliyeti var mı?**
-   Ücretsiz deneme sürümü mevcuttur, ancak daha uzun süreli kullanım veya ek özellikler için lisans satın almanız gerekebilir.
+**Aspose.PDF'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcuttur, ancak daha uzun süreli kullanım veya ek özellikler için lisans satın almanız gerekebilir.
 
-4. **PDF'lerimin erişilebilir olduğundan nasıl emin olabilirim?**
-   Mantıksal yapı oluşturmak ve dil gibi erişilebilirlik meta verilerini ayarlamak için bölümler ve başlıklar gibi etiketli öğeleri kullanın.
+**PDF'lerimin erişilebilir olduğundan nasıl emin olabilirim?**  
+Mantıksal yapı oluşturmak ve dil gibi erişilebilirlik meta verilerini ayarlamak için bölümler ve başlıklar gibi etiketli öğeleri kullanın.
 
-5. **Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**
-   Evet, doğru bellek yönetimi uygulamalarıyla Aspose.PDF büyük dosyaları etkili bir şekilde işleyebilir.
+**Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**  
+Evet, doğru bellek yönetimi uygulamalarıyla Aspose.PDF büyük dosyaları etkili bir şekilde işleyebilir.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

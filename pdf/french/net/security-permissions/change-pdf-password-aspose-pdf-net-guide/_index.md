@@ -155,20 +155,20 @@ Nous vous encourageons à essayer d'implémenter ces solutions dans vos projets.
 
 ## Section FAQ
 
-1. **Quelle est l’utilité principale de la modification des mots de passe PDF ?**
-   - Améliorer la sécurité des documents et contrôler l’accès.
+**Quelle est l’utilité principale de la modification des mots de passe PDF ?**  
+Améliorer la sécurité des documents et contrôler l’accès.
 
-2. **Puis-je modifier simultanément les mots de passe de l'utilisateur et du propriétaire ?**
-   - Oui, vous pouvez mettre à jour les deux en utilisant le `ChangePasswords` méthode.
+**Puis-je modifier simultanément les mots de passe de l'utilisateur et du propriétaire ?**  
+Oui, vous pouvez mettre à jour les deux en utilisant le `ChangePasswords` méthode.
 
-3. **Comment gérer les erreurs de mot de passe incorrectes ?**
-   - Vérifiez à nouveau le mot de passe du propriétaire actuel utilisé pour ouvrir le fichier PDF.
+**Comment gérer les erreurs de mot de passe incorrectes ?**  
+Vérifiez à nouveau le mot de passe du propriétaire actuel utilisé pour ouvrir le fichier PDF.
 
-4. **Que faire si mon application doit traiter plusieurs PDF à la fois ?**
-   - Envisagez de mettre en œuvre un traitement par lots et d’optimiser la gestion des ressources.
+**Que faire si mon application doit traiter plusieurs PDF à la fois ?**  
+Envisagez de mettre en œuvre un traitement par lots et d’optimiser la gestion des ressources.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) ou leur forum d'assistance pour des guides détaillés et une assistance communautaire.
+**Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) ou leur forum d'assistance pour des guides détaillés et une assistance communautaire.
 
 ## Ressources
 

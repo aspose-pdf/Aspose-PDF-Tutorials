@@ -144,20 +144,21 @@ Ora hai imparato come aggiungere un timbro di testo a un PDF utilizzando Aspose.
 - Esplora le funzionalità più avanzate offerte da Aspose.PDF.
 
 ## Sezione FAQ (H2)
-1. **Come faccio ad aggiungere più timbri a un PDF?** 
-   Puoi creare ulteriori `TextStamp` oggetti e utilizzare il `AddStamp()` metodo su diverse pagine o sezioni del documento.
 
-2. **Posso modificare l'angolo di rotazione del francobollo?**
-   Sì, usa il `Rotate` proprietà per impostare qualsiasi angolo desiderato utilizzando costanti predefinite come `Rotation.on90`.
+**Come faccio ad aggiungere più timbri a un PDF?**  
+Puoi creare ulteriori `TextStamp` oggetti e utilizzare il `AddStamp()` metodo su diverse pagine o sezioni del documento.
 
-3. **È possibile aggiungere timbri di testo in lingue diverse dall'inglese?**
-   Assolutamente sì! Aspose.PDF supporta un'ampia gamma di font per diversi alfabeti e lingue.
+**Posso modificare l'angolo di rotazione del francobollo?**  
+Sì, usa il `Rotate` proprietà per impostare qualsiasi angolo desiderato utilizzando costanti predefinite come `Rotation.on90`.
 
-4. **Cosa succede se invece voglio aggiungere un timbro con un'immagine?**
-   Puoi usare il `ImageStamp` classe per aggiungere immagini come timbri, che offre opzioni di personalizzazione simili.
+**È possibile aggiungere timbri di testo in lingue diverse dall'inglese?**  
+Assolutamente sì! Aspose.PDF supporta un'ampia gamma di font per diversi alfabeti e lingue.
 
-5. **Come gestisco gli errori durante il salvataggio di un PDF?**
-   Utilizza blocchi try-catch per le operazioni di salvataggio e controlla i dettagli delle eccezioni per la risoluzione dei problemi.
+**Cosa succede se invece voglio aggiungere un timbro con un'immagine?**  
+Puoi usare il `ImageStamp` classe per aggiungere immagini come timbri, che offre opzioni di personalizzazione simili.
+
+**Come gestisco gli errori durante il salvataggio di un PDF?**  
+Utilizza blocchi try-catch per le operazioni di salvataggio e controlla i dettagli delle eccezioni per la risoluzione dei problemi.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

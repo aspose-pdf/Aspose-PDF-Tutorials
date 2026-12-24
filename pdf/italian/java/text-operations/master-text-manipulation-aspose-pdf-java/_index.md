@@ -166,20 +166,20 @@ Prossimi passi? Prova ad applicare queste tecniche ai tuoi progetti o esplora al
 
 ## Sezione FAQ
 
-1. **Come posso richiedere una licenza temporanea?**
-   - Scaricalo da [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/) e includilo nel tuo codice usando `License.setLicense("path-to-license");`.
+**Come posso richiedere una licenza temporanea?**  
+Scaricalo da [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/) e includilo nel tuo codice usando `License.setLicense("path-to-license");`.
 
-2. **Aspose.PDF può gestire PDF crittografati?**
-   - Sì, con la chiave di decrittazione o la password appropriate.
+**Aspose.PDF può gestire PDF crittografati?**  
+Sì, con la chiave di decrittazione o la password appropriate.
 
-3. **Cosa succede se riscontro problemi di prestazioni?**
-   - Ottimizza le dimensioni dei rettangoli ed elabora i documenti pagina per pagina per ridurre il carico di memoria.
+**Cosa succede se riscontro problemi di prestazioni?**  
+Ottimizza le dimensioni dei rettangoli ed elabora i documenti pagina per pagina per ridurre il carico di memoria.
 
-4. **È possibile sostituire il testo su più pagine?**
-   - È possibile scorrere ogni pagina utilizzando `doc.getPages().size()` e applicare la stessa logica.
+**È possibile sostituire il testo su più pagine?**  
+È possibile scorrere ogni pagina utilizzando `doc.getPages().size()` e applicare la stessa logica.
 
-5. **Come posso garantire coordinate rettangolari precise?**
-   - Per misurazioni precise, utilizzare visualizzatori PDF che mostrano griglie di coordinate o strumenti Aspose.PDF.
+**Come posso garantire coordinate rettangolari precise?**  
+Per misurazioni precise, utilizzare visualizzatori PDF che mostrano griglie di coordinate o strumenti Aspose.PDF.
 
 ## Risorse
 

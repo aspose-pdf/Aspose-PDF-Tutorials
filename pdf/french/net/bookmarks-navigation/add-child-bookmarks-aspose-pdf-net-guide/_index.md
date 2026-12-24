@@ -128,16 +128,21 @@ Vous maîtrisez désormais l'ajout de signets enfants à vos PDF avec Aspose.PDF
 Prêt à améliorer vos PDF ? Essayez d'intégrer ces changements à votre prochain projet !
 
 ## Section FAQ
-1. **Comment puis-je m’assurer que les signets sont visibles sur tous les appareils ?**
-   - Assurez la compatibilité en testant sur différents lecteurs PDF, car certains peuvent gérer les signets différemment.
-2. **Puis-je générer par programmation des signets à partir des en-têtes de documents ?**
-   - Oui, utilisez les fonctionnalités d'extraction de texte d'Aspose.PDF pour identifier et créer des signets basés sur des titres.
-3. **Quels sont les avantages d’utiliser des marque-pages pour enfants ?**
-   - Ils fournissent un système de navigation structuré qui améliore l'expérience utilisateur en regroupant le contenu associé.
-4. **Est-il possible d'ajouter des images ou des icônes aux signets dans Aspose.PDF pour .NET ?**
-   - Bien que l'insertion directe d'images dans le texte des signets ne soit pas prise en charge, des repères visuels peuvent être mis en œuvre via le style et la conception du document.
-5. **Comment gérer les mises à jour dans les fichiers PDF volumineux sans perdre les signets existants ?**
-   - Chargez le document, appliquez les modifications, puis réenregistrez-le pour conserver les signets, sauf modification explicite.
+
+**Comment puis-je m’assurer que les signets sont visibles sur tous les appareils ?**  
+Assurez la compatibilité en testant sur différents lecteurs PDF, car certains peuvent gérer les signets différemment.
+
+**Puis-je générer par programmation des signets à partir des en-têtes de documents ?**  
+Oui, utilisez les fonctionnalités d'extraction de texte d'Aspose.PDF pour identifier et créer des signets basés sur des titres.
+
+**Quels sont les avantages d’utiliser des marque-pages pour enfants ?**  
+Ils fournissent un système de navigation structuré qui améliore l'expérience utilisateur en regroupant le contenu associé.
+
+**Est-il possible d'ajouter des images ou des icônes aux signets dans Aspose.PDF pour .NET ?**  
+Bien que l'insertion directe d'images dans le texte des signets ne soit pas prise en charge, des repères visuels peuvent être mis en œuvre via le style et la conception du document.
+
+**Comment gérer les mises à jour dans les fichiers PDF volumineux sans perdre les signets existants ?**  
+Chargez le document, appliquez les modifications, puis réenregistrez-le pour conserver les signets, sauf modification explicite.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

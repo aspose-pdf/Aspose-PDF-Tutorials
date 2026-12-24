@@ -156,20 +156,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld k
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PDF-fájlok programozott létrehozását, módosítását és konvertálását C#-ban.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PDF-fájlok programozott létrehozását, módosítását és konvertálását C#-ban.
 
-2. **Törölhetek egyszerre több könyvjelzőt?**
-   - Az API támogatja a könyvjelzők cím szerinti egyenkénti törlését. Ha többet kell eltávolítania, érdemes lehet végigmenni a címeken.
+**Törölhetek egyszerre több könyvjelzőt?**  
+Az API támogatja a könyvjelzők cím szerinti egyenkénti törlését. Ha többet kell eltávolítania, érdemes lehet végigmenni a címeken.
 
-3. **Ingyenesen használható az Aspose.PDF?**
-   - Ingyenes próbaverzióval kezdheted, majd igény szerint választhatsz ideiglenes vagy teljes licencet.
+**Ingyenesen használható az Aspose.PDF?**  
+Ingyenes próbaverzióval kezdheted, majd igény szerint választhatsz ideiglenes vagy teljes licencet.
 
-4. **Hogyan kezeljem a kivételeket könyvjelzők törlésekor?**
-   - Implementáljon try-catch blokkokat a PDF-műveletek köré, hogy szabályosan kezelhesse az olyan hibákat, mint a fájlhozzáférési problémák vagy a sérült dokumentumok.
+**Hogyan kezeljem a kivételeket könyvjelzők törlésekor?**  
+Implementáljon try-catch blokkokat a PDF-műveletek köré, hogy szabályosan kezelhesse az olyan hibákat, mint a fájlhozzáférési problémák vagy a sérült dokumentumok.
 
-5. **Használható ez a módszer kereskedelmi alkalmazásokban?**
-   - Igen, de a teljes körű kereskedelmi használathoz, értékelési korlátozások nélkül, megvásárolt licenc szükséges.
+**Használható ez a módszer kereskedelmi alkalmazásokban?**  
+Igen, de a teljes körű kereskedelmi használathoz, értékelési korlátozások nélkül, megvásárolt licenc szükséges.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

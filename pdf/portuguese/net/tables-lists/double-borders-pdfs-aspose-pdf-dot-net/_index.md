@@ -142,16 +142,21 @@ Seguindo este guia, você aprendeu como implementar bordas duplas em tabelas usa
 Pronto para levar suas habilidades de personalização de PDF para o próximo nível? Implemente essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.PDF para .NET?**
-   - É uma biblioteca abrangente para criar, modificar e renderizar documentos PDF em aplicativos .NET.
-2. **Como instalo o Aspose.PDF no meu projeto?**
-   - Você pode usar o NuGet ou o .NET CLI para adicioná-lo como uma dependência de pacote.
-3. **Posso personalizar bordas de células além das linhas duplas?**
-   - Sim, você pode definir linhas simples, padrões tracejados e várias cores usando as amplas opções de estilo do Aspose.PDF.
-4. **O que devo fazer se meu documento PDF for muito grande?**
-   - Considere otimizar seu código para eficiência de memória ou usar processamento de fluxo para lidar com arquivos grandes.
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.PDF?**
-   - Confira o [documentação oficial](https://reference.aspose.com/pdf/net/) e explore fóruns da comunidade para obter suporte adicional.
+
+**Para que é usado o Aspose.PDF para .NET?**  
+É uma biblioteca abrangente para criar, modificar e renderizar documentos PDF em aplicativos .NET.
+
+**Como instalo o Aspose.PDF no meu projeto?**  
+Você pode usar o NuGet ou o .NET CLI para adicioná-lo como uma dependência de pacote.
+
+**Posso personalizar bordas de células além das linhas duplas?**  
+Sim, você pode definir linhas simples, padrões tracejados e várias cores usando as amplas opções de estilo do Aspose.PDF.
+
+**O que devo fazer se meu documento PDF for muito grande?**  
+Considere otimizar seu código para eficiência de memória ou usar processamento de fluxo para lidar com arquivos grandes.
+
+**Onde posso encontrar mais informações sobre os recursos do Aspose.PDF?**  
+Confira o [documentação oficial](https://reference.aspose.com/pdf/net/) e explore fóruns da comunidade para obter suporte adicional.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

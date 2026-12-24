@@ -146,16 +146,20 @@ Artık Aspose.PDF for Java ile PDF formlarını yükleme, değiştirme ve kaydet
 
 ## SSS Bölümü
 
-1. **Aspose.PDF ile büyük PDF'leri nasıl işlerim?**
-   - Mümkün olduğunda akış gibi hafızayı verimli kullanan yöntemleri kullanın ve belgeleri derhal kapattığınızdan emin olun.
-2. **Aspose.PDF kullanarak metin olmayan form alanlarını değiştirebilir miyim?**
-   - Evet, onay kutuları ve radyo düğmeleri de dahil olmak üzere çeşitli alan türlerini destekler.
-3. **Mevcut bir PDF'e yeni form alanları eklemenin bir yolu var mı?**
-   - Kesinlikle! İhtiyaç duyduğunuzda yeni alanlar oluşturabilir ve ekleyebilirsiniz.
-4. **Geliştirme sırasında lisansım sona ererse ne olur?**
-   - Yardım için Aspose destek ekibiyle iletişime geçin veya lisansınızın süresi dolmadan önce lisansınızı yükseltin.
-5. **Belge yüklemeyle ilgili hataları nasıl giderebilirim?**
-   - Dosya yolunun doğru olduğundan emin olun ve PDF formatının Aspose.PDF tarafından desteklenip desteklenmediğini kontrol edin.
+**Aspose.PDF ile büyük PDF'leri nasıl işlerim?**  
+Mümkün olduğunda akış gibi hafızayı verimli kullanan yöntemleri kullanın ve belgeleri derhal kapattığınızdan emin olun.
+
+**Aspose.PDF kullanarak metin olmayan form alanlarını değiştirebilir miyim?**  
+Evet, onay kutuları ve radyo düğmeleri de dahil olmak üzere çeşitli alan türlerini destekler.
+
+**Mevcut bir PDF'e yeni form alanları eklemenin bir yolu var mı?**  
+Kesinlikle! İhtiyaç duyduğunuzda yeni alanlar oluşturabilir ve ekleyebilirsiniz.
+
+**Geliştirme sırasında lisansım sona ererse ne olur?**  
+Yardım için Aspose destek ekibiyle iletişime geçin veya lisansınızın süresi dolmadan önce lisansınızı yükseltin.
+
+**Belge yüklemeyle ilgili hataları nasıl giderebilirim?**  
+Dosya yolunun doğru olduğundan emin olun ve PDF formatının Aspose.PDF tarafından desteklenip desteklenmediğini kontrol edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/java/)

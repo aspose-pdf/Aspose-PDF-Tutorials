@@ -199,20 +199,20 @@ Artık Aspose.PDF for .NET kullanarak etiketli PDF'lerde biçimlendirilmiş tabl
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - PDF belgelerini oluşturma, düzenleme ve dönüştürme dahil olmak üzere çeşitli şekillerde işlemek için tasarlanmış kapsamlı bir kütüphanedir.
+**Aspose.PDF for .NET nedir?**  
+PDF belgelerini oluşturma, düzenleme ve dönüştürme dahil olmak üzere çeşitli şekillerde işlemek için tasarlanmış kapsamlı bir kütüphanedir.
 
-2. **Tablolarımın erişilebilir olduğundan nasıl emin olabilirim?**
-   - Tablo başlıkları ve hücreler için alternatif metin kullanın ve belgeniz içinde mantıksal yapıyı koruyun.
+**Tablolarımın erişilebilir olduğundan nasıl emin olabilirim?**  
+Tablo başlıkları ve hücreler için alternatif metin kullanın ve belgeniz içinde mantıksal yapıyı koruyun.
 
-3. **Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**
-   - Evet, .NET'te doğru bellek yönetimi teknikleriyle büyük belgeleri etkili bir şekilde yönetebilirsiniz.
+**Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**  
+Evet, .NET'te doğru bellek yönetimi teknikleriyle büyük belgeleri etkili bir şekilde yönetebilirsiniz.
 
-4. **PDF/UA uyumluluğu nedir?**
-   - PDF Evrensel Erişilebilirlik standartlarına uyulması, belgelerin tüm kullanıcılar tarafından erişilebilir olmasının sağlanması anlamına gelir.
+**PDF/UA uyumluluğu nedir?**  
+PDF Evrensel Erişilebilirlik standartlarına uyulması, belgelerin tüm kullanıcılar tarafından erişilebilir olmasının sağlanması anlamına gelir.
 
-5. **Aspose.PDF'yi ücretsiz kullanmanın herhangi bir sınırlaması var mı?**
-   - Ücretsiz deneme sürümünde, lisanslı sürüme kıyasla belge boyutu ve özellikler açısından bazı kısıtlamalar olabilir.
+**Aspose.PDF'yi ücretsiz kullanmanın herhangi bir sınırlaması var mı?**  
+Ücretsiz deneme sürümünde, lisanslı sürüme kıyasla belge boyutu ve özellikler açısından bazı kısıtlamalar olabilir.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)

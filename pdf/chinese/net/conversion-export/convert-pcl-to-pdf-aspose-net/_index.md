@@ -127,16 +127,21 @@ memoryStream.Seek(0, SeekOrigin.Begin);
 - 将转换功能集成到您自己的项目中。
 
 ## 常见问题解答部分（H2）
-1. **直接和基于流的 PCL 到 PDF 转换之间有什么区别？**
-   - 直接转换从文件读取，而基于流的转换使用内存流以实现灵活性。
-2. **我可以将 Aspose.PDF 与其他 .NET 框架（如 ASP.NET Core）一起使用吗？**
-   - 是的，Aspose.PDF 与各种 .NET 平台兼容，包括 ASP.NET Core。
-3. **转换过程中如何处理大型 PCL 文件？**
-   - 考虑使用基于流的转换来更有效地管理内存。
-4. **将 PCL 转换为 PDF 有哪些限制？**
-   - 虽然 Aspose.PDF 支持许多功能，但某些复杂的 PCL 命令可能无法完美转换。
-5. **在哪里可以找到有关 Aspose.PDF 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
+
+**直接和基于流的 PCL 到 PDF 转换之间有什么区别？**  
+直接转换从文件读取，而基于流的转换使用内存流以实现灵活性。
+
+**我可以将 Aspose.PDF 与其他 .NET 框架（如 ASP.NET Core）一起使用吗？**  
+是的，Aspose.PDF 与各种 .NET 平台兼容，包括 ASP.NET Core。
+
+**转换过程中如何处理大型 PCL 文件？**  
+考虑使用基于流的转换来更有效地管理内存。
+
+**将 PCL 转换为 PDF 有哪些限制？**  
+虽然 Aspose.PDF 支持许多功能，但某些复杂的 PCL 命令可能无法完美转换。
+
+**在哪里可以找到有关 Aspose.PDF 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose PDF .NET 参考](https://reference。aspose.com/pdf/net/).

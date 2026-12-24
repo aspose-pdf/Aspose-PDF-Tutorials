@@ -144,20 +144,21 @@ Bu eğitimde, Aspose.PDF for .NET kullanarak görüntüleri PDF belgesine dönü
 - Metin çıkarma ve belgeleri birleştirme gibi ek Aspose.PDF işlevlerini keşfedin.
 
 ## SSS Bölümü
-1. **Birden fazla görseli tek bir PDF'e nasıl dönüştürebilirim?**
-   - Her resim dosyası üzerinde yineleme yapın, bunları belge nesnesine ayrı sayfalar olarak ekleyin ve hepsi eklendikten sonra kaydedin.
 
-2. **Bu kütüphaneyi yüksek çözünürlüklü görseller için kullanabilir miyim?**
-   - Evet, Aspose.PDF büyük ve yüksek çözünürlüklü görselleri kalite kaybı olmadan verimli bir şekilde işler.
+**Birden fazla görseli tek bir PDF'e nasıl dönüştürebilirim?**  
+Her resim dosyası üzerinde yineleme yapın, bunları belge nesnesine ayrı sayfalar olarak ekleyin ve hepsi eklendikten sonra kaydedin.
 
-3. **PDF başına resim sayısında bir sınırlama var mı?**
-   - Kesin bir sınır yoktur, ancak çok sayıda resimle uğraşırken bellek kullanımına dikkat edin.
+**Bu kütüphaneyi yüksek çözünürlüklü görseller için kullanabilir miyim?**  
+Evet, Aspose.PDF büyük ve yüksek çözünürlüklü görselleri kalite kaybı olmadan verimli bir şekilde işler.
 
-4. **Farklı resim formatlarını nasıl işlerim?**
-   - Aspose.PDF, JPEG, PNG ve BMP gibi birden fazla resim formatını dönüştürmeye gerek kalmadan doğrudan destekler.
+**PDF başına resim sayısında bir sınırlama var mı?**  
+Kesin bir sınır yoktur, ancak çok sayıda resimle uğraşırken bellek kullanımına dikkat edin.
 
-5. **Dönüştürülen PDF çok büyükse ne yapmalıyım?**
-   - Dönüştürmeden önce resim boyutlarını optimize etmeyi veya kaydettikten sonra PDF'yi sıkıştırmayı düşünün.
+**Farklı resim formatlarını nasıl işlerim?**  
+Aspose.PDF, JPEG, PNG ve BMP gibi birden fazla resim formatını dönüştürmeye gerek kalmadan doğrudan destekler.
+
+**Dönüştürülen PDF çok büyükse ne yapmalıyım?**  
+Dönüştürmeden önce resim boyutlarını optimize etmeyi veya kaydettikten sonra PDF'yi sıkıştırmayı düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

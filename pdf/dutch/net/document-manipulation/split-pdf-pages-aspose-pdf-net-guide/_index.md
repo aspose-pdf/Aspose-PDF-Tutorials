@@ -95,16 +95,21 @@ Om de prestaties bij het werken met PDF's te optimaliseren:
 Deze handleiding geeft u de tools om PDF-pagina's efficiënt te splitsen met Aspose.PDF voor .NET. Deze functionaliteit verbetert documentbeheer en biedt flexibiliteit bij het leveren van content. Overweeg om de geavanceerdere functies van Aspose.PDF te verkennen of het te integreren met andere systemen, zoals databases of webapplicaties, als volgende stap.
 
 ## FAQ-sectie
-1. **Wat zijn de minimale vereisten om Aspose.PDF voor .NET te gebruiken?**
-   - Er zijn een compatibele .NET-omgeving en de Aspose.PDF-bibliotheek in uw project vereist.
-2. **Hoe verkrijg ik een licentie voor productiegebruik?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om een licentie te kopen.
-3. **Kan Aspose.PDF PDF's splitsen vanaf elk startpunt?**
-   - Ja, de `SplitToEnd` Met deze methode kunt u een willekeurige startpagina opgeven.
-4. **Wat moet ik doen als mijn uitvoerbestand leeg is na splitsing?**
-   - Zorg ervoor dat de invoerpaden correct zijn en dat er voldoende schijfruimte beschikbaar is.
-5. **Zijn er beperkingen aan de PDF-grootte van Aspose.PDF voor .NET?**
-   - Grotere documenten vereisen mogelijk meer geheugen en verwerkingskracht, hoewel er geen expliciete limieten voor de grootte bestaan.
+
+**Wat zijn de minimale vereisten om Aspose.PDF voor .NET te gebruiken?**  
+Er zijn een compatibele .NET-omgeving en de Aspose.PDF-bibliotheek in uw project vereist.
+
+**Hoe verkrijg ik een licentie voor productiegebruik?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om een licentie te kopen.
+
+**Kan Aspose.PDF PDF's splitsen vanaf elk startpunt?**  
+Ja, de `SplitToEnd` Met deze methode kunt u een willekeurige startpagina opgeven.
+
+**Wat moet ik doen als mijn uitvoerbestand leeg is na splitsing?**  
+Zorg ervoor dat de invoerpaden correct zijn en dat er voldoende schijfruimte beschikbaar is.
+
+**Zijn er beperkingen aan de PDF-grootte van Aspose.PDF voor .NET?**  
+Grotere documenten vereisen mogelijk meer geheugen en verwerkingskracht, hoewel er geen expliciete limieten voor de grootte bestaan.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF voor .NET-documentatie](https://reference.aspose.com/pdf/net/)

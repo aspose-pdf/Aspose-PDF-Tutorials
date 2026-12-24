@@ -146,16 +146,20 @@ Pronti a provarla? Immergetevi nei vostri progetti e scoprite come questa soluzi
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo di aggiungere un prefisso ai nomi delle classi CSS nella conversione HTML?**
-   - Per garantire uno stile univoco nei vari documenti convertiti, evitando conflitti.
-2. **Posso personalizzare il prefisso per le classi CSS oltre i due segmenti?**
-   - Sì, puoi specificare qualsiasi stringa come prefisso in base alle tue esigenze.
-3. **Come gestisco le eccezioni durante la conversione da PDF a HTML?**
-   - Utilizzare blocchi try-catch per catturare e registrare le eccezioni per la risoluzione dei problemi.
-4. **È possibile convertire più PDF contemporaneamente utilizzando Aspose.PDF?**
-   - Assolutamente! L'elaborazione batch può essere implementata iterando una raccolta di documenti.
-5. **Quali sono i requisiti di sistema per eseguire Aspose.PDF?**
-   - Assicurati di aver installato .NET Framework o .NET Core e di avere memoria sufficiente per gestire file di grandi dimensioni.
+**Qual è lo scopo di aggiungere un prefisso ai nomi delle classi CSS nella conversione HTML?**  
+Per garantire uno stile univoco nei vari documenti convertiti, evitando conflitti.
+
+**Posso personalizzare il prefisso per le classi CSS oltre i due segmenti?**  
+Sì, puoi specificare qualsiasi stringa come prefisso in base alle tue esigenze.
+
+**Come gestisco le eccezioni durante la conversione da PDF a HTML?**  
+Utilizzare blocchi try-catch per catturare e registrare le eccezioni per la risoluzione dei problemi.
+
+**È possibile convertire più PDF contemporaneamente utilizzando Aspose.PDF?**  
+Assolutamente! L'elaborazione batch può essere implementata iterando una raccolta di documenti.
+
+**Quali sono i requisiti di sistema per eseguire Aspose.PDF?**  
+Assicurati di aver installato .NET Framework o .NET Core e di avere memoria sufficiente per gestire file di grandi dimensioni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

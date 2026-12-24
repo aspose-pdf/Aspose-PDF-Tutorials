@@ -140,20 +140,20 @@ Genom att följa den här guiden har du lärt dig hur du säkert krypterar och d
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan användar- och ägarlösenord?**
-   - Användarlösenordet begränsar åtkomsten till dokumentet, medan ägarlösenordet styr behörigheter som redigering eller utskrift.
+**Vad är skillnaden mellan användar- och ägarlösenord?**  
+Användarlösenordet begränsar åtkomsten till dokumentet, medan ägarlösenordet styr behörigheter som redigering eller utskrift.
 
-2. **Kan jag kryptera PDF-filer med andra algoritmer förutom RC4x128?**
-   - Ja, Aspose.PDF stöder flera krypteringsalgoritmer, inklusive AESx256.
+**Kan jag kryptera PDF-filer med andra algoritmer förutom RC4x128?**  
+Ja, Aspose.PDF stöder flera krypteringsalgoritmer, inklusive AESx256.
 
-3. **Hur hanterar jag licenser för Aspose.PDF i en stor organisation?**
-   - Köp bulklicenser och distribuera dem till dina utvecklingsteam efter behov.
+**Hur hanterar jag licenser för Aspose.PDF i en stor organisation?**  
+Köp bulklicenser och distribuera dem till dina utvecklingsteam efter behov.
 
-4. **Är det möjligt att kryptera endast specifika sidor i en PDF?**
-   - Aspose.PDF stöder för närvarande kryptering av hela dokumentet; du kan dock dela upp dokument i separata filer innan du tillämpar kryptering om det behövs.
+**Är det möjligt att kryptera endast specifika sidor i en PDF?**  
+Aspose.PDF stöder för närvarande kryptering av hela dokumentet; du kan dock dela upp dokument i separata filer innan du tillämpar kryptering om det behövs.
 
-5. **Vad ska jag göra om dokumentet inte dekrypteras med rätt ägarlösenord?**
-   - Se till att det inte finns några stavfel i ditt lösenord och kontrollera om det finns några potentiella problem med korruption i PDF-filen.
+**Vad ska jag göra om dokumentet inte dekrypteras med rätt ägarlösenord?**  
+Se till att det inte finns några stavfel i ditt lösenord och kontrollera om det finns några potentiella problem med korruption i PDF-filen.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

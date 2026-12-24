@@ -162,16 +162,21 @@ if (isEncrypted) {
 **后续步骤：** 考虑通过探索官方 [文档](https://reference。aspose.com/pdf/java/).
 
 ## 常见问题解答部分
-1. **如何处理加密的 PDF？**
-   - 如果 `isEncrypted()` 返回 true，使用 Aspose.PDF 提供的解密方法访问内容。
-2. **我可以从一批 PDF 文件中提取元数据吗？**
-   - 是的，循环遍历多个文件路径并对每个文档应用相同的逻辑。
-3. **如果我的 PDF 未被识别为有效，该怎么办？**
-   - 确保文件路径正确并且是真正的 PDF 文件格式。
-4. **如何将 Aspose.PDF 与其他系统集成？**
-   - 使用 Aspose.PDF 的 Java API 提取数据，然后在现有框架或数据库中利用这些信息。
-5. **使用 Aspose.PDF 时有哪些常见错误？**
-   - 检查库设置是否正确以及文件路径是否有效。请参阅 [支持论坛](https://forum.aspose.com/c/pdf/10) 以获得故障排除提示。
+
+**如何处理加密的 PDF？**  
+如果 `isEncrypted()` 返回 true，使用 Aspose.PDF 提供的解密方法访问内容。
+
+**我可以从一批 PDF 文件中提取元数据吗？**  
+是的，循环遍历多个文件路径并对每个文档应用相同的逻辑。
+
+**如果我的 PDF 未被识别为有效，该怎么办？**  
+确保文件路径正确并且是真正的 PDF 文件格式。
+
+**如何将 Aspose.PDF 与其他系统集成？**  
+使用 Aspose.PDF 的 Java API 提取数据，然后在现有框架或数据库中利用这些信息。
+
+**使用 Aspose.PDF 时有哪些常见错误？**  
+检查库设置是否正确以及文件路径是否有效。请参阅 [支持论坛](https://forum.aspose.com/c/pdf/10) 以获得故障排除提示。
 
 ## 资源
 - **文档：** 综合指南 [Aspose PDF文档](https://reference.aspose.com/pdf/java)

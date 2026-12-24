@@ -163,20 +163,20 @@ Belgelerinizi daha da özelleştirmek için Aspose.PDF .NET'in sunduğu metin a�
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Aspose.PDF'yi projenize eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanabilirsiniz.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Aspose.PDF'yi projenize eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanabilirsiniz.
 
-2. **Açıklamadaki ölçü birimini değiştirebilir miyim?**
-   - Evet, değiştirin `UnitLabel` mülkiyeti `Measure.NumberFormat` inç gibi farklı birimleri ayarlamak için nesne (`"in"`), santimetre (`"cm"`), vesaire.
+**Açıklamadaki ölçü birimini değiştirebilir miyim?**  
+Evet, değiştirin `UnitLabel` mülkiyeti `Measure.NumberFormat` inç gibi farklı birimleri ayarlamak için nesne (`"in"`), santimetre (`"cm"`), vesaire.
 
-3. **Belgem düzgün yüklenmezse ne olur?**
-   - Dosya yolunuzu doğrulayın ve Aspose.PDF'nin projenize düzgün şekilde yüklendiğinden emin olun.
+**Belgem düzgün yüklenmezse ne olur?**  
+Dosya yolunuzu doğrulayın ve Aspose.PDF'nin projenize düzgün şekilde yüklendiğinden emin olun.
 
-4. **Açıklamaların satır stilini nasıl özelleştirebilirim?**
-   - Şu gibi özellikleri kullanın: `StartingStyle` Ve `EndingStyle` çizgilerin uç noktalarında nasıl görüneceğini ayarlamak için.
+**Açıklamaların satır stilini nasıl özelleştirebilirim?**  
+Şu gibi özellikleri kullanın: `StartingStyle` Ve `EndingStyle` çizgilerin uç noktalarında nasıl görüneceğini ayarlamak için.
 
-5. **PDF'i kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**
-   - Aspose.PDF'de yerleşik bir önizleme özelliği yoktur, ancak test amaçlı ara sürümleri kaydedebilirsiniz.
+**PDF'i kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**  
+Aspose.PDF'de yerleşik bir önizleme özelliği yoktur, ancak test amaçlı ara sürümleri kaydedebilirsiniz.
 
 ## Kaynaklar
 

@@ -148,16 +148,21 @@ Redo att transformera din PDF-hantering? Testa att implementera dessa lösningar
 
 ## FAQ-sektion
 ### Vanliga frågor
-1. **Hur ställer jag in ett textfält som valfritt istället för obligatoriskt?**
-   - Använda `PropertyFlag.Optional` när du anger fältattributet.
-2. **Kan jag tillämpa dessa tekniker i ASP.NET-applikationer?**
-   - Absolut! Aspose.PDF är kompatibel med webbapplikationer.
-3. **Vad händer om min PDF har befintliga fält som behöver ändras?**
-   - Ladda dokumentet och använd `FormEditor` för att ändra befintliga fält enligt ovan.
-4. **Hur kan jag hantera fel när jag anger fältattribut?**
-   - Implementera try-catch-block runt din kod för robust felhantering.
-5. **Finns det en gräns för hur många fält jag kan lägga till i en PDF?**
-   - Även om ingen explicit gräns tillämpas, kan prestandan försämras med överdriven fältmanipulation.
+
+**Hur ställer jag in ett textfält som valfritt istället för obligatoriskt?**  
+Använda `PropertyFlag.Optional` när du anger fältattributet.
+
+**Kan jag tillämpa dessa tekniker i ASP.NET-applikationer?**  
+Absolut! Aspose.PDF är kompatibel med webbapplikationer.
+
+**Vad händer om min PDF har befintliga fält som behöver ändras?**  
+Ladda dokumentet och använd `FormEditor` för att ändra befintliga fält enligt ovan.
+
+**Hur kan jag hantera fel när jag anger fältattribut?**  
+Implementera try-catch-block runt din kod för robust felhantering.
+
+**Finns det en gräns för hur många fält jag kan lägga till i en PDF?**  
+Även om ingen explicit gräns tillämpas, kan prestandan försämras med överdriven fältmanipulation.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-referens](https://reference.aspose.com/pdf/net/)

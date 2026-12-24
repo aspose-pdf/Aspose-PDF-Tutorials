@@ -124,16 +124,21 @@ In questo tutorial abbiamo spiegato come convertire un documento PDF in formato 
 Pronti a provarlo? Implementate la soluzione oggi stesso!
 
 ## Sezione FAQ
-1. **Qual è la funzione principale di Aspose.PDF per .NET?**
-   - Consente agli sviluppatori di creare, manipolare e convertire documenti PDF nelle applicazioni .NET.
-2. **Posso utilizzare Aspose.PDF senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per scopi di test.
-3. **Quali sono gli errori più comuni durante la conversione da PDF a EPUB?**
-   - Problemi comuni includono percorsi di file errati e file di licenza mancanti, se richiesti.
-4. **È possibile personalizzare il processo di conversione?**
-   - Sì, usando `EpubSaveOptions`puoi personalizzare il modo in cui i tuoi documenti vengono convertiti.
-5. **In che modo Aspose.PDF gestisce in modo efficiente i PDF di grandi dimensioni?**
-   - Seguendo le migliori pratiche di gestione della memoria e ottimizzando l'utilizzo delle risorse, Aspose.PDF garantisce la gestione efficiente di file di grandi dimensioni.
+
+**Qual è la funzione principale di Aspose.PDF per .NET?**  
+Consente agli sviluppatori di creare, manipolare e convertire documenti PDF nelle applicazioni .NET.
+
+**Posso utilizzare Aspose.PDF senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita o ottenere una licenza temporanea per scopi di test.
+
+**Quali sono gli errori più comuni durante la conversione da PDF a EPUB?**  
+Problemi comuni includono percorsi di file errati e file di licenza mancanti, se richiesti.
+
+**È possibile personalizzare il processo di conversione?**  
+Sì, usando `EpubSaveOptions`puoi personalizzare il modo in cui i tuoi documenti vengono convertiti.
+
+**In che modo Aspose.PDF gestisce in modo efficiente i PDF di grandi dimensioni?**  
+Seguendo le migliori pratiche di gestione della memoria e ottimizzando l'utilizzo delle risorse, Aspose.PDF garantisce la gestione efficiente di file di grandi dimensioni.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

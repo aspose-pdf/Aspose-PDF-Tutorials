@@ -161,20 +161,21 @@ You’ve now mastered the basics of rendering LaTeX scripts into PDFs using Aspo
 **Call-to-action:** Try implementing this solution in your next project! Dive deeper into the Aspose.PDF documentation for more advanced techniques: [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/).
 
 ## FAQ Section (H2)
-1. **How can I customize LaTeX rendering in PDFs?**
-   - Use different configuration options provided by `TeXFragment` to adjust the appearance and behavior of your rendered scripts.
 
-2. **Is there a limit on the size of the LaTeX script that can be rendered?**
-   - While Aspose.PDF is designed for efficiency, excessively large documents may require optimization in terms of memory usage.
+**How can I customize LaTeX rendering in PDFs?**  
+Use different configuration options provided by `TeXFragment` to adjust the appearance and behavior of your rendered scripts.
 
-3. **Can I render multiple LaTeX scripts within a single PDF document?**
-   - Yes, add multiple `TeXFragment` instances to different or the same pages as needed.
+**Is there a limit on the size of the LaTeX script that can be rendered?**  
+While Aspose.PDF is designed for efficiency, excessively large documents may require optimization in terms of memory usage.
 
-4. **What should I do if my LaTeX script isn't rendering correctly?**
-   - Check for unsupported LaTeX commands or packages and consult the Aspose.PDF documentation for compatibility notes.
+**Can I render multiple LaTeX scripts within a single PDF document?**  
+Yes, add multiple `TeXFragment` instances to different or the same pages as needed.
 
-5. **Can I integrate this solution with other programming languages or frameworks?**
-   - While this tutorial focuses on .NET, Aspose.PDF offers similar functionality in Java, C++, and other environments.
+**What should I do if my LaTeX script isn't rendering correctly?**  
+Check for unsupported LaTeX commands or packages and consult the Aspose.PDF documentation for compatibility notes.
+
+**Can I integrate this solution with other programming languages or frameworks?**  
+While this tutorial focuses on .NET, Aspose.PDF offers similar functionality in Java, C++, and other environments.
 
 ## Resources
 - **Documentation**: [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

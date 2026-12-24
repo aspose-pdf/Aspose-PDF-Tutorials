@@ -131,16 +131,21 @@ Anda telah mempelajari cara memuat, mengulang halaman PDF, dan menyesuaikan orie
 Jelajahi fungsionalitas tambahan Aspose.PDF seperti menggabungkan, membagi, atau mengenkripsi PDF untuk lebih menyempurnakan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya mengubah orientasi halaman tertentu saja?**
-   - Ya, dengan mengulangi sebagian halaman menggunakan nomor halaman.
-2. **Bagaimana jika dokumen saya awalnya memiliki orientasi campuran?**
-   - Anda dapat menyesuaikan secara kondisional berdasarkan dimensi halaman saat ini.
-3. **Bagaimana Aspose.PDF menangani dokumen besar?**
-   - Ia mengelola memori secara efisien tetapi mempertimbangkan pemrosesan dalam potongan-potongan untuk file yang sangat besar.
-4. **Apakah ada cara untuk melihat perubahan sebelum menyimpan dokumen?**
-   - Meskipun pratinjau langsung tidak didukung, Anda dapat menyimpan versi sementara dan meninjaunya secara manual.
-5. **Bisakah saya mengotomatiskan proses ini untuk beberapa PDF?**
-   - Tentu saja! Terapkan pemrosesan batch dengan melakukan pengulangan pada direktori file PDF.
+
+**Bisakah saya mengubah orientasi halaman tertentu saja?**  
+Ya, dengan mengulangi sebagian halaman menggunakan nomor halaman.
+
+**Bagaimana jika dokumen saya awalnya memiliki orientasi campuran?**  
+Anda dapat menyesuaikan secara kondisional berdasarkan dimensi halaman saat ini.
+
+**Bagaimana Aspose.PDF menangani dokumen besar?**  
+Ia mengelola memori secara efisien tetapi mempertimbangkan pemrosesan dalam potongan-potongan untuk file yang sangat besar.
+
+**Apakah ada cara untuk melihat perubahan sebelum menyimpan dokumen?**  
+Meskipun pratinjau langsung tidak didukung, Anda dapat menyimpan versi sementara dan meninjaunya secara manual.
+
+**Bisakah saya mengotomatiskan proses ini untuk beberapa PDF?**  
+Tentu saja! Terapkan pemrosesan batch dengan melakukan pengulangan pada direktori file PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

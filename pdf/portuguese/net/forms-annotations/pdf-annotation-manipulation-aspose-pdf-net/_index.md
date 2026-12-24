@@ -167,20 +167,20 @@ Ao longo deste tutorial, exploramos como manipular anotações em PDF usando o A
 
 ## Seção de perguntas frequentes
 
-1. **Como modifico anotações em um PDF usando C#?**
-   - Usar `PdfAnnotationEditor` e seus métodos para carregar, modificar e salvar seu arquivo PDF com anotações atualizadas.
+**Como modifico anotações em um PDF usando C#?**  
+Usar `PdfAnnotationEditor` e seus métodos para carregar, modificar e salvar seu arquivo PDF com anotações atualizadas.
 
-2. **Posso excluir tipos específicos de anotações?**
-   - Sim, use o `DeleteAnnotation` método que especifica o tipo que você deseja remover.
+**Posso excluir tipos específicos de anotações?**  
+Sim, use o `DeleteAnnotation` método que especifica o tipo que você deseja remover.
 
-3. **Quais são alguns usos práticos para os recursos de anotação do Aspose.PDF?**
-   - As aplicações incluem revisão de documentos, aprimoramento de material educacional, gerenciamento de documentos legais, acompanhamento de projetos e marketing.
+**Quais são alguns usos práticos para os recursos de anotação do Aspose.PDF?**  
+As aplicações incluem revisão de documentos, aprimoramento de material educacional, gerenciamento de documentos legais, acompanhamento de projetos e marketing.
 
-4. **Como posso importar anotações de outro PDF?**
-   - Utilize o `ImportAnnotations` método para trazer anotações para seu documento atual.
+**Como posso importar anotações de outro PDF?**  
+Utilize o `ImportAnnotations` método para trazer anotações para seu documento atual.
 
-5. **Há considerações de desempenho ao trabalhar com PDFs grandes?**
-   - Sim, garanta o uso eficiente de recursos descartando objetos corretamente e considere o processamento em lote para melhor desempenho.
+**Há considerações de desempenho ao trabalhar com PDFs grandes?**  
+Sim, garanta o uso eficiente de recursos descartando objetos corretamente e considere o processamento em lote para melhor desempenho.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -108,16 +108,22 @@ Mengikuti praktik terbaik untuk manajemen memori Java akan membantu mempertahank
 Dalam tutorial ini, kami membahas cara menambahkan tanggal kedaluwarsa ke PDF menggunakan Aspose.PDF untuk Java. Fitur ini penting untuk mengelola validitas dokumen dalam berbagai konteks profesional. 
 Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fungsi Aspose.PDF tambahan, seperti tanda tangan digital atau kemampuan mengisi formulir. Kami mendorong Anda untuk bereksperimen dengan fitur-fitur ini dan mengintegrasikannya ke dalam proyek Anda.
 ## Bagian FAQ
-1. **Apa tujuan menetapkan tanggal kedaluwarsa pada PDF?**
-   - Untuk mengontrol keabsahan dokumen dan memastikannya hanya digunakan dalam jangka waktu tertentu.
-2. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
-3. **Bagaimana cara menangani kesalahan JavaScript dalam PDF?**
-   - Verifikasi sintaksis skrip Anda dan uji secara menyeluruh sebelum menyematkannya ke dalam PDF.
-4. **Apakah mungkin untuk menetapkan tanggal kedaluwarsa yang berbeda untuk beberapa dokumen?**
-   - Tentu saja. Sesuaikan logika JavaScript untuk setiap dokumen sesuai kebutuhan.
-5. **Bagaimana jika organisasi saya memerlukan lisensi jangka panjang?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk mengeksplorasi pilihan perizinan yang sesuai dengan kebutuhan bisnis.
+
+**Apa tujuan menetapkan tanggal kedaluwarsa pada PDF?**  
+Untuk mengontrol keabsahan dokumen dan memastikannya hanya digunakan dalam jangka waktu tertentu.
+
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Bagaimana cara menangani kesalahan JavaScript dalam PDF?**  
+Verifikasi sintaksis skrip Anda dan uji secara menyeluruh sebelum menyematkannya ke dalam PDF.
+
+**Apakah mungkin untuk menetapkan tanggal kedaluwarsa yang berbeda untuk beberapa dokumen?**  
+Tentu saja. Sesuaikan logika JavaScript untuk setiap dokumen sesuai kebutuhan.
+
+**Bagaimana jika organisasi saya memerlukan lisensi jangka panjang?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk mengeksplorasi pilihan perizinan yang sesuai dengan kebutuhan bisnis.
+
 ## Sumber daya
 - **Dokumentasi**: Pelajari lebih dalam kemampuan Aspose.PDF di [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/).
 - **Unduh**:Dapatkan versi terbaru Aspose.PDF dari [Di Sini](https://releases.aspose.com/pdf/java/).

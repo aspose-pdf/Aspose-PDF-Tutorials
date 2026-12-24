@@ -136,16 +136,21 @@ Artık Aspose.PDF for .NET kullanarak PDF'leri yükleme, kaydetme ve yapılandı
 Bir sonraki adımı atmaya hazır mısınız? Aspose.PDF'nin kapsamlı belgelerine daha derinlemesine dalın ve tüm işlevsellik yelpazesini denemeye başlayın.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve işlemek için tasarlanmış bir kütüphanedir.
-2. **Aspose.PDF'yi projeme nasıl yüklerim?**
-   - Sorunsuz bir şekilde eklemek için yukarıda gösterildiği gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
-3. **İçeriğe göre yakınlaştırma ayarlarını dinamik olarak ayarlayabilir miyim?**
-   - Evet, kullanarak `PdfPageEditor`, sayfa boyutlarına göre yakınlaştırma seviyelerini yapılandırabilirsiniz.
-4. **Aspose.PDF için hangi lisanslar mevcuttur?**
-   - Seçenekler arasında ücretsiz deneme, değerlendirme için geçici lisans veya ticari kullanım için tam satın alma yer alıyor.
-5. **.NET'te PDF işleme performansını nasıl optimize edebilirim?**
-   - Nesneleri derhal ortadan kaldırın ve büyük dosyaları işlemek için etkili algoritmalardan yararlanın.
+
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve işlemek için tasarlanmış bir kütüphanedir.
+
+**Aspose.PDF'yi projeme nasıl yüklerim?**  
+Sorunsuz bir şekilde eklemek için yukarıda gösterildiği gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
+
+**İçeriğe göre yakınlaştırma ayarlarını dinamik olarak ayarlayabilir miyim?**  
+Evet, kullanarak `PdfPageEditor`, sayfa boyutlarına göre yakınlaştırma seviyelerini yapılandırabilirsiniz.
+
+**Aspose.PDF için hangi lisanslar mevcuttur?**  
+Seçenekler arasında ücretsiz deneme, değerlendirme için geçici lisans veya ticari kullanım için tam satın alma yer alıyor.
+
+**.NET'te PDF işleme performansını nasıl optimize edebilirim?**  
+Nesneleri derhal ortadan kaldırın ve büyük dosyaları işlemek için etkili algoritmalardan yararlanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -136,16 +136,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für Java Anmerkun
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Arten von Anmerkungen oder erkunden Sie andere Funktionen von Aspose.PDF, z. B. das Konvertieren von PDFs in andere Formate.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF?**
-   - Aspose.PDF für Java ist eine Bibliothek, mit der Entwickler PDF-Dateien in Java-Anwendungen erstellen, ändern und konvertieren können, ohne Adobe Acrobat zu benötigen.
-2. **Kann ich Anmerkungen aus allen PDF-Typen abrufen?**
-   - Ja, solange das PDF von Aspose.PDF unterstützte Anmerkungen enthält, können Sie diese programmgesteuert abrufen.
-3. **Wie gehe ich mit verschiedenen Anmerkungstypen um?**
-   - Verwenden Sie bestimmte Klassen wie `TextAnnotation` für textbezogene Anmerkungen oder erkunden Sie andere in der Bibliothek bereitgestellte Typen.
-4. **Gibt es eine Begrenzung für die Anzahl der Anmerkungen, die ich verarbeiten kann?**
-   - Die Haupteinschränkung ist die Speicherkapazität Ihres Systems, insbesondere beim Umgang mit sehr großen PDFs.
-5. **Kann ich Aspose.PDF verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, allerdings treten dabei Einschränkungen auf, beispielsweise Wasserzeichen in den Ausgabedateien und Beschränkungen hinsichtlich der Anzahl der verarbeiteten Seiten.
+
+**Was ist Aspose.PDF?**  
+Aspose.PDF für Java ist eine Bibliothek, mit der Entwickler PDF-Dateien in Java-Anwendungen erstellen, ändern und konvertieren können, ohne Adobe Acrobat zu benötigen.
+
+**Kann ich Anmerkungen aus allen PDF-Typen abrufen?**  
+Ja, solange das PDF von Aspose.PDF unterstützte Anmerkungen enthält, können Sie diese programmgesteuert abrufen.
+
+**Wie gehe ich mit verschiedenen Anmerkungstypen um?**  
+Verwenden Sie bestimmte Klassen wie `TextAnnotation` für textbezogene Anmerkungen oder erkunden Sie andere in der Bibliothek bereitgestellte Typen.
+
+**Gibt es eine Begrenzung für die Anzahl der Anmerkungen, die ich verarbeiten kann?**  
+Die Haupteinschränkung ist die Speicherkapazität Ihres Systems, insbesondere beim Umgang mit sehr großen PDFs.
+
+**Kann ich Aspose.PDF verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, allerdings treten dabei Einschränkungen auf, beispielsweise Wasserzeichen in den Ausgabedateien und Beschränkungen hinsichtlich der Anzahl der verarbeiteten Seiten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF Java-Referenz](https://reference.aspose.com/pdf/java/)

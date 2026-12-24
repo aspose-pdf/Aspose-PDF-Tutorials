@@ -153,16 +153,21 @@ Anda telah mempelajari cara membuat dan memvalidasi dokumen PDF yang diberi tag 
 Jelajahi fitur-fitur canggih Aspose.PDF atau integrasikan fungsi-fungsi ini dalam aplikasi yang lebih besar.
 
 ## Bagian FAQ
-1. **Apa itu PDF yang diberi tag?**
-   - PDF yang diberi tag menyertakan metadata yang menjelaskan struktur dan elemen, membantu alat aksesibilitas seperti pembaca layar.
-2. **Bagaimana cara memastikan PDF saya dapat diakses?**
-   - Gunakan Aspose.PDF untuk membuat dokumen terstruktur dengan tag, memvalidasinya untuk kepatuhan menggunakan standar PDF/UA.
-3. **Bisakah Aspose.PDF menangani dokumen besar secara efisien?**
-   - Ya, tetapi selalu pertimbangkan praktik manajemen memori saat memproses file besar.
-4. **Bagaimana jika dokumen saya tidak sesuai setelah validasi?**
-   - Tinjau berkas log yang dihasilkan selama validasi untuk mengidentifikasi elemen yang tidak sesuai dan sesuaikan dokumen Anda sebagaimana mestinya.
-5. **Apakah ada dukungan untuk bahasa selain bahasa Inggris di Aspose.PDF?**
-   - Ya, atur berbagai atribut bahasa menggunakan `SetLanguage` metode yang mendukung standar aksesibilitas internasional.
+
+**Apa itu PDF yang diberi tag?**  
+PDF yang diberi tag menyertakan metadata yang menjelaskan struktur dan elemen, membantu alat aksesibilitas seperti pembaca layar.
+
+**Bagaimana cara memastikan PDF saya dapat diakses?**  
+Gunakan Aspose.PDF untuk membuat dokumen terstruktur dengan tag, memvalidasinya untuk kepatuhan menggunakan standar PDF/UA.
+
+**Bisakah Aspose.PDF menangani dokumen besar secara efisien?**  
+Ya, tetapi selalu pertimbangkan praktik manajemen memori saat memproses file besar.
+
+**Bagaimana jika dokumen saya tidak sesuai setelah validasi?**  
+Tinjau berkas log yang dihasilkan selama validasi untuk mengidentifikasi elemen yang tidak sesuai dan sesuaikan dokumen Anda sebagaimana mestinya.
+
+**Apakah ada dukungan untuk bahasa selain bahasa Inggris di Aspose.PDF?**  
+Ya, atur berbagai atribut bahasa menggunakan `SetLanguage` metode yang mendukung standar aksesibilitas internasional.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

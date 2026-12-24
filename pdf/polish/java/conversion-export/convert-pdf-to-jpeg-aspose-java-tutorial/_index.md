@@ -160,20 +160,21 @@ Korzystając z tego przewodnika, masz teraz solidną, gotową do produkcji metod
 **Kolejne kroki:** Zbadaj dodatkowe funkcje Aspose.PDF, takie jak scalanie PDFów, dodawanie znaków wodnych lub wyodrębnianie tekstu.
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli napotkam błąd 'file not found'?**  
-   Upewnij się, że zmienne `dataDir` i `outputDir` wskazują prawidłowe lokalizacje względem katalogu głównego projektu.
 
-2. **Czy mogę konwertować tylko wybrane strony?**  
-   Tak – zmodyfikuj pętlę konwersji, aby sprawdzać indeks strony i pomijać niepotrzebne strony.
+**Co zrobić, jeśli napotkam błąd 'file not found'?**  
+Upewnij się, że zmienne `dataDir` i `outputDir` wskazują prawidłowe lokalizacje względem katalogu głównego projektu.
 
-3. **Czy Aspose.PDF Java jest darmowy?**  
-   Oferuje **bezpłatną wersję próbną** z ograniczoną liczbą konwertowanych stron; pełna licencja usuwa wszystkie ograniczenia.
+**Czy mogę konwertować tylko wybrane strony?**  
+Tak – zmodyfikuj pętlę konwersji, aby sprawdzać indeks strony i pomijać niepotrzebne strony.
 
-4. **Jak zoptymalizować wydajność przy dużych plikach?**  
-   Przetwarzaj dokumenty w partiach, zwiększ rozmiar sterty i rozważ asynchroniczną konwersję, jak opisano powyżej.
+**Czy Aspose.PDF Java jest darmowy?**  
+Oferuje **bezpłatną wersję próbną** z ograniczoną liczbą konwertowanych stron; pełna licencja usuwa wszystkie ograniczenia.
 
-5. **Gdzie mogę znaleźć więcej zasobów o Aspose.PDF?**  
-   Odwiedź oficjalną dokumentację i fora społecznościowe wymienione w sekcji Zasoby.
+**Jak zoptymalizować wydajność przy dużych plikach?**  
+Przetwarzaj dokumenty w partiach, zwiększ rozmiar sterty i rozważ asynchroniczną konwersję, jak opisano powyżej.
+
+**Gdzie mogę znaleźć więcej zasobów o Aspose.PDF?**  
+Odwiedź oficjalną dokumentację i fora społecznościowe wymienione w sekcji Zasoby.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

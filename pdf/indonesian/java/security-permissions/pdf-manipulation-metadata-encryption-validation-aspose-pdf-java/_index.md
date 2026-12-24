@@ -162,16 +162,21 @@ Anda kini telah menguasai ekstraksi metadata dan validasi enkripsi menggunakan A
 **Langkah Berikutnya:** Pertimbangkan untuk mempelajari lebih dalam kemampuan Aspose.PDF dengan menjelajahi situs web resmi [dokumentasi](https://reference.aspose.com/pdf/java/).
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani PDF yang terenkripsi?**
-   - Jika `isEncrypted()` mengembalikan true, gunakan metode dekripsi yang disediakan oleh Aspose.PDF untuk mengakses konten.
-2. **Bisakah saya mengekstrak metadata dari sekumpulan file PDF?**
-   - Ya, lakukan pengulangan melalui beberapa jalur berkas dan terapkan logika yang sama untuk setiap dokumen.
-3. **Bagaimana jika PDF saya tidak dikenali sebagai valid?**
-   - Pastikan jalur berkas benar dan merupakan format berkas PDF asli.
-4. **Bagaimana saya dapat mengintegrasikan Aspose.PDF dengan sistem lain?**
-   - Gunakan Java API Aspose.PDF untuk mengekstrak data, lalu manfaatkan informasi ini dalam kerangka kerja atau basis data Anda yang sudah ada.
-5. **Apa saja kesalahan umum saat menggunakan Aspose.PDF?**
-   - Periksa pengaturan pustaka yang tepat dan jalur file yang valid. Lihat [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk kiat pemecahan masalah.
+
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Jika `isEncrypted()` mengembalikan true, gunakan metode dekripsi yang disediakan oleh Aspose.PDF untuk mengakses konten.
+
+**Bisakah saya mengekstrak metadata dari sekumpulan file PDF?**  
+Ya, lakukan pengulangan melalui beberapa jalur berkas dan terapkan logika yang sama untuk setiap dokumen.
+
+**Bagaimana jika PDF saya tidak dikenali sebagai valid?**  
+Pastikan jalur berkas benar dan merupakan format berkas PDF asli.
+
+**Bagaimana saya dapat mengintegrasikan Aspose.PDF dengan sistem lain?**  
+Gunakan Java API Aspose.PDF untuk mengekstrak data, lalu manfaatkan informasi ini dalam kerangka kerja atau basis data Anda yang sudah ada.
+
+**Apa saja kesalahan umum saat menggunakan Aspose.PDF?**  
+Periksa pengaturan pustaka yang tepat dan jalur file yang valid. Lihat [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk kiat pemecahan masalah.
 
 ## Sumber daya
 - **Dokumentasi:** Panduan lengkap di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java)

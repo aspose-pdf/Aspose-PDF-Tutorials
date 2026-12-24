@@ -162,16 +162,20 @@ Explore additional features of the Aspose.PDF library or consider integrating th
 
 ## FAQ Section
 
-1. **How do I handle incorrect passwords in my code?**
-   - Implement exception handling around the `Document` constructor to manage `IncorrectPasswordException`.
-2. **Can I decrypt PDFs without a password using Aspose.PDF?**
-   - Yes, if the PDF is not encrypted or already accessible.
-3. **What should I do if decryption fails due to file corruption?**
-   - Verify your PDF files' integrity and ensure they are not damaged before attempting decryption again.
-4. **Is there support for decrypting multiple PDFs in a batch process?**
-   - Yes, you can loop through a collection of PDF files and apply the same decryption logic sequentially.
-5. **How do I handle large-scale document processing efficiently?**
-   - Consider parallel processing techniques and optimize your Java environment settings to improve performance.
+**How do I handle incorrect passwords in my code?**  
+Implement exception handling around the `Document` constructor to manage `IncorrectPasswordException`.
+
+**Can I decrypt PDFs without a password using Aspose.PDF?**  
+Yes, if the PDF is not encrypted or already accessible.
+
+**What should I do if decryption fails due to file corruption?**  
+Verify your PDF files' integrity and ensure they are not damaged before attempting decryption again.
+
+**Is there support for decrypting multiple PDFs in a batch process?**  
+Yes, you can loop through a collection of PDF files and apply the same decryption logic sequentially.
+
+**How do I handle large-scale document processing efficiently?**  
+Consider parallel processing techniques and optimize your Java environment settings to improve performance.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)

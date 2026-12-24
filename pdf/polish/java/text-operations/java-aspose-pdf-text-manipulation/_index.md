@@ -169,20 +169,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie manipulować tekstem
 
 ## Sekcja FAQ
 
-1. **Jaka jest minimalna wersja JDK wymagana dla Aspose.PDF?**
-   - Aby zapewnić kompatybilność, zaleca się używanie JDK w wersji 8 lub nowszej.
+**Jaka jest minimalna wersja JDK wymagana dla Aspose.PDF?**  
+Aby zapewnić kompatybilność, zaleca się używanie JDK w wersji 8 lub nowszej.
 
-2. **Jak uzyskać bezpłatną licencję próbną?**
-   - Odwiedzać [Strona bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/pdf/java/) aby zacząć.
+**Jak uzyskać bezpłatną licencję próbną?**  
+Odwiedzać [Strona bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/pdf/java/) aby zacząć.
 
-3. **Czy mogę wydajnie przetwarzać duże pliki PDF za pomocą Aspose.PDF?**
-   - Tak, optymalizacja wykorzystania pamięci i przetwarzanie tylko niezbędnych sekcji może poprawić wydajność.
+**Czy mogę wydajnie przetwarzać duże pliki PDF za pomocą Aspose.PDF?**  
+Tak, optymalizacja wykorzystania pamięci i przetwarzanie tylko niezbędnych sekcji może poprawić wydajność.
 
-4. **Jakie są najczęstsze problemy występujące podczas zastępowania tekstu w plikach PDF?**
-   - Upewnij się, że wybrano właściwą stronę docelową i zweryfikuj dostępność czcionek, aby uniknąć wyjątków.
+**Jakie są najczęstsze problemy występujące podczas zastępowania tekstu w plikach PDF?**  
+Upewnij się, że wybrano właściwą stronę docelową i zweryfikuj dostępność czcionek, aby uniknąć wyjątków.
 
-5. **Jak zaktualizować mój projekt Maven lub Gradle, korzystając z nowej wersji pliku Aspose.PDF?**
-   - Odpowiednio zaktualizuj tag wersji zależności w pliku konfiguracyjnym.
+**Jak zaktualizować mój projekt Maven lub Gradle, korzystając z nowej wersji pliku Aspose.PDF?**  
+Odpowiednio zaktualizuj tag wersji zależności w pliku konfiguracyjnym.
 
 ## Zasoby
 

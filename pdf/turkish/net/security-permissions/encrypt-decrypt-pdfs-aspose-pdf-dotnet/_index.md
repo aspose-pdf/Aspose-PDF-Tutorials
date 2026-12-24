@@ -140,20 +140,20 @@ Bu kılavuzu takip ederek, .NET için Aspose.PDF kullanarak PDF belgelerini güv
 
 ## SSS Bölümü
 
-1. **Kullanıcı ve sahip şifreleri arasındaki fark nedir?**
-   - Kullanıcı şifresi belgeye erişimi kısıtlarken, sahip şifresi düzenleme veya yazdırma gibi izinleri kontrol eder.
+**Kullanıcı ve sahip şifreleri arasındaki fark nedir?**  
+Kullanıcı şifresi belgeye erişimi kısıtlarken, sahip şifresi düzenleme veya yazdırma gibi izinleri kontrol eder.
 
-2. **PDF'leri RC4x128 dışında başka algoritmalarla şifreleyebilir miyim?**
-   - Evet, Aspose.PDF AESx256 da dahil olmak üzere birçok şifreleme algoritmasını destekler.
+**PDF'leri RC4x128 dışında başka algoritmalarla şifreleyebilir miyim?**  
+Evet, Aspose.PDF AESx256 da dahil olmak üzere birçok şifreleme algoritmasını destekler.
 
-3. **Büyük bir organizasyonda Aspose.PDF için lisanslamayı nasıl yönetebilirim?**
-   - Toplu lisans satın alın ve ihtiyaç halinde bunları geliştirme ekiplerinize dağıtın.
+**Büyük bir organizasyonda Aspose.PDF için lisanslamayı nasıl yönetebilirim?**  
+Toplu lisans satın alın ve ihtiyaç halinde bunları geliştirme ekiplerinize dağıtın.
 
-4. **Bir PDF'in sadece belirli sayfalarını şifrelemek mümkün müdür?**
-   - Aspose.PDF şu anda tüm belgenin şifrelenmesini destekliyor; ancak gerekirse şifrelemeyi uygulamadan önce belgeleri ayrı dosyalara bölebilirsiniz.
+**Bir PDF'in sadece belirli sayfalarını şifrelemek mümkün müdür?**  
+Aspose.PDF şu anda tüm belgenin şifrelenmesini destekliyor; ancak gerekirse şifrelemeyi uygulamadan önce belgeleri ayrı dosyalara bölebilirsiniz.
 
-5. **Belge doğru sahip şifresiyle çözülemezse ne yapmalıyım?**
-   - Şifrenizde yazım yanlışı olmadığından emin olun ve PDF dosyasında herhangi bir bozulma olup olmadığını kontrol edin.
+**Belge doğru sahip şifresiyle çözülemezse ne yapmalıyım?**  
+Şifrenizde yazım yanlışı olmadığından emin olun ve PDF dosyasında herhangi bir bozulma olup olmadığını kontrol edin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -163,20 +163,20 @@ En esta guía, exploramos cómo usar Aspose.PDF para Java para crear archivos PD
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para Java?**
-   - Agregue la dependencia de Maven o Gradle como se muestra arriba, luego descargue una licencia de prueba de su sitio web.
+**¿Cómo instalo Aspose.PDF para Java?**  
+Agregue la dependencia de Maven o Gradle como se muestra arriba, luego descargue una licencia de prueba de su sitio web.
 
-2. **¿Puedo generar archivos PDF sin comprar una licencia?**
-   - Sí, puede utilizar la versión de prueba gratuita para evaluar las características y limitaciones.
+**¿Puedo generar archivos PDF sin comprar una licencia?**  
+Sí, puede utilizar la versión de prueba gratuita para evaluar las características y limitaciones.
 
-3. **¿Cuáles son algunos errores comunes al utilizar Aspose.PDF?**
-   - Asegúrese de que la versión de su biblioteca coincida con la especificada en las dependencias. Además, verifique si hay excepciones relacionadas con rutas de archivos o problemas de licencia.
+**¿Cuáles son algunos errores comunes al utilizar Aspose.PDF?**  
+Asegúrese de que la versión de su biblioteca coincida con la especificada en las dependencias. Además, verifique si hay excepciones relacionadas con rutas de archivos o problemas de licencia.
 
-4. **¿Cómo manejo grandes conjuntos de datos en tablas?**
-   - Considere dividir los datos en varias páginas u optimizar las estructuras de las tablas para obtener un mejor rendimiento.
+**¿Cómo manejo grandes conjuntos de datos en tablas?**  
+Considere dividir los datos en varias páginas u optimizar las estructuras de las tablas para obtener un mejor rendimiento.
 
-5. **¿Es posible fusionar varios PDF creados con Aspose.PDF?**
-   - Sí, Aspose.PDF proporciona métodos para combinar varios documentos en uno.
+**¿Es posible fusionar varios PDF creados con Aspose.PDF?**  
+Sí, Aspose.PDF proporciona métodos para combinar varios documentos en uno.
 
 ## Recursos
 

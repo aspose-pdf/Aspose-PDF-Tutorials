@@ -168,16 +168,21 @@ Hai ora scoperto come creare documenti PDF con funzionalità avanzate utilizzand
 **Prossimi passi**: Sperimenta combinando diversi elementi in un unico documento o integrando questa funzionalità nelle tue applicazioni esistenti. Non esitare a esplorare [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) per funzionalità e capacità più avanzate.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una libreria completa che consente agli sviluppatori di creare, manipolare e convertire file PDF nelle applicazioni .NET.
-2. **Come faccio a installare Aspose.PDF?**
-   - È possibile installarlo tramite .NET CLI, Package Manager Console o NuGet Package Manager UI cercando "Aspose.PDF".
-3. **Posso usare Aspose.PDF senza licenza?**
-   - Sì, ma con alcune limitazioni. È disponibile una prova gratuita per esplorare le funzionalità di base.
-4. **È possibile aggiungere altre forme oltre ai rettangoli?**
-   - Assolutamente sì! Aspose.PDF supporta varie forme, come ellissi e linee, che possono essere aggiunte in modo simile.
-5. **Come faccio a gestire le dimensioni del documento quando aggiungo molti elementi?**
-   - Si consiglia di ottimizzare gli oggetti grafici e di gestire la memoria in modo efficiente, eliminando tempestivamente le risorse inutilizzate.
+
+**Che cos'è Aspose.PDF per .NET?**  
+Una libreria completa che consente agli sviluppatori di creare, manipolare e convertire file PDF nelle applicazioni .NET.
+
+**Come faccio a installare Aspose.PDF?**  
+È possibile installarlo tramite .NET CLI, Package Manager Console o NuGet Package Manager UI cercando "Aspose.PDF".
+
+**Posso usare Aspose.PDF senza licenza?**  
+Sì, ma con alcune limitazioni. È disponibile una prova gratuita per esplorare le funzionalità di base.
+
+**È possibile aggiungere altre forme oltre ai rettangoli?**  
+Assolutamente sì! Aspose.PDF supporta varie forme, come ellissi e linee, che possono essere aggiunte in modo simile.
+
+**Come faccio a gestire le dimensioni del documento quando aggiungo molti elementi?**  
+Si consiglia di ottimizzare gli oggetti grafici e di gestire la memoria in modo efficiente, eliminando tempestivamente le risorse inutilizzate.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

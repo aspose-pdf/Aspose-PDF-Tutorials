@@ -169,20 +169,20 @@ Pronto para levar suas habilidades de gerenciamento de PDF para o próximo níve
 
 ## Seção de perguntas frequentes
 
-1. **O que é substituição de fonte?**
-   - A substituição de fonte substitui uma fonte indisponível por uma alternativa especificada, mantendo a aparência do documento.
+**O que é substituição de fonte?**  
+A substituição de fonte substitui uma fonte indisponível por uma alternativa especificada, mantendo a aparência do documento.
 
-2. **Como faço para converter um PDF usando o Aspose.PDF .NET?**
-   - Use o `Convert` método para transformar seu documento em formatos como PDF/A-1b.
+**Como faço para converter um PDF usando o Aspose.PDF .NET?**  
+Use o `Convert` método para transformar seu documento em formatos como PDF/A-1b.
 
-3. **O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**
-   - Sim, com estratégias adequadas de gerenciamento de recursos e tratamento de erros.
+**O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**  
+Sim, com estratégias adequadas de gerenciamento de recursos e tratamento de erros.
 
-4. **que é uma licença temporária para Aspose.PDF .NET?**
-   - Uma licença temporária fornece acesso estendido além do período de teste gratuito, útil durante as fases de desenvolvimento.
+**que é uma licença temporária para Aspose.PDF .NET?**  
+Uma licença temporária fornece acesso estendido além do período de teste gratuito, útil durante as fases de desenvolvimento.
 
-5. **Onde posso encontrar mais recursos sobre como usar o Aspose.PDF?**
-   - Visita [Documentação do Aspose](https://reference.aspose.com/pdf/net/) e explore seus fóruns para obter suporte.
+**Onde posso encontrar mais recursos sobre como usar o Aspose.PDF?**  
+Visita [Documentação do Aspose](https://reference.aspose.com/pdf/net/) e explore seus fóruns para obter suporte.
 
 ## Recursos
 

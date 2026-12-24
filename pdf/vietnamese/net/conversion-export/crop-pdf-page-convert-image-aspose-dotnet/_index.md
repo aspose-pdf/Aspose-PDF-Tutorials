@@ -143,20 +143,21 @@ Bạn đã học thành công cách cắt một vùng của trang PDF và chuy�
 **Kêu gọi hành động:** Hãy thử áp dụng những kỹ thuật này vào dự án của bạn để hợp lý hóa quy trình quản lý tài liệu!
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích của việc sử dụng Aspose.PDF cho .NET là gì?**
-   - Nó cung cấp khả năng xử lý PDF mạnh mẽ, bao gồm chuyển đổi, chỉnh sửa và kết xuất.
 
-2. **Làm thế nào tôi có thể xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Hãy cân nhắc xử lý theo từng phần hoặc từng đợt để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Lợi ích của việc sử dụng Aspose.PDF cho .NET là gì?**  
+Nó cung cấp khả năng xử lý PDF mạnh mẽ, bao gồm chuyển đổi, chỉnh sửa và kết xuất.
 
-3. **Tôi có thể điều chỉnh độ phân giải của hình ảnh được tạo từ PDF không?**
-   - Vâng, sử dụng `Resolution` lớp để chỉ định cài đặt chất lượng hình ảnh mong muốn của bạn.
+**Làm thế nào tôi có thể xử lý các tài liệu lớn một cách hiệu quả bằng Aspose.PDF?**  
+Hãy cân nhắc xử lý theo từng phần hoặc từng đợt để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-4. **Thực hành tốt nhất để quản lý giấy phép với Aspose.PDF là gì?**
-   - Thiết lập và xác thực giấy phép của bạn khi bắt đầu thực thi ứng dụng.
+**Tôi có thể điều chỉnh độ phân giải của hình ảnh được tạo từ PDF không?**  
+Vâng, sử dụng `Resolution` lớp để chỉ định cài đặt chất lượng hình ảnh mong muốn của bạn.
 
-5. **Làm thế nào để khắc phục sự cố khi chuyển đổi PDF sang hình ảnh?**
-   - Kiểm tra nhật ký lỗi, đảm bảo đường dẫn tệp chính xác và xác minh rằng tất cả tài nguyên đều được quản lý phù hợp (ví dụ: luồng đã đóng).
+**Thực hành tốt nhất để quản lý giấy phép với Aspose.PDF là gì?**  
+Thiết lập và xác thực giấy phép của bạn khi bắt đầu thực thi ứng dụng.
+
+**Làm thế nào để khắc phục sự cố khi chuyển đổi PDF sang hình ảnh?**  
+Kiểm tra nhật ký lỗi, đảm bảo đường dẫn tệp chính xác và xác minh rằng tất cả tài nguyên đều được quản lý phù hợp (ví dụ: luồng đã đóng).
 
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm:

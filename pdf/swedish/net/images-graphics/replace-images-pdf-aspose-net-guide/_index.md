@@ -120,16 +120,21 @@ Du har nu lärt dig hur du ersätter bilder i en PDF med Aspose.PDF för .NET. D
 Redo att ta det till nästa nivå? Försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.PDF för .NET till?**
-   - Det är ett omfattande bibliotek för att skapa och manipulera PDF-filer programmatiskt.
-2. **Kan jag ersätta bilder på vilken sida som helst i min PDF?**
-   - Ja, du kan ersätta bilder på vilken specifik sida som helst med hjälp av korrekt index.
-3. **Hur hanterar jag flera bildersättningar i ett dokument?**
-   - Gå igenom varje sidas resurser och ersätt dem efter behov.
-4. **Vad händer om ersättningsbilden är större än originalet?**
-   - Biblioteket hanterar skalning, men du kan behöva justera layoutinställningarna för optimala resultat.
-5. **Finns det några begränsningar för bildformat jag kan använda med Aspose.PDF?**
-   - Format som stöds inkluderar bland annat JPEG, PNG, BMP och GIF.
+
+**Vad används Aspose.PDF för .NET till?**  
+Det är ett omfattande bibliotek för att skapa och manipulera PDF-filer programmatiskt.
+
+**Kan jag ersätta bilder på vilken sida som helst i min PDF?**  
+Ja, du kan ersätta bilder på vilken specifik sida som helst med hjälp av korrekt index.
+
+**Hur hanterar jag flera bildersättningar i ett dokument?**  
+Gå igenom varje sidas resurser och ersätt dem efter behov.
+
+**Vad händer om ersättningsbilden är större än originalet?**  
+Biblioteket hanterar skalning, men du kan behöva justera layoutinställningarna för optimala resultat.
+
+**Finns det några begränsningar för bildformat jag kan använda med Aspose.PDF?**  
+Format som stöds inkluderar bland annat JPEG, PNG, BMP och GIF.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF .NET-dokument](https://reference.aspose.com/pdf/net/)

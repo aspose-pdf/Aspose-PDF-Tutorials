@@ -128,16 +128,21 @@ Deze tutorial leert u hoe u een PdfFileEditor-object kunt maken en configureren 
 **Volgende stappen**: Ontdek andere Aspose.PDF-functies, zoals het samenvoegen van PDF's of het extraheren van tekst om de mogelijkheden voor documentverwerking te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF?**
-   - Een robuuste bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
-2. **Hoe kan ik grote PDF-bestanden verwerken met Aspose.PDF?**
-   - Gebruik chunkverwerking en asynchrone methoden om het geheugengebruik effectief te beheren.
-3. **Is Aspose.PDF compatibel met alle versies van .NET?**
-   - Ja, het ondersteunt verschillende versies, waaronder .NET Framework en .NET Core.
-4. **Kan ik Aspose.PDF gebruiken voor commerciële projecten?**
-   - Jazeker, maar zorg ervoor dat u de juiste licentie heeft voor commercieel gebruik.
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) en hun verkennen [ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
+
+**Wat is Aspose.PDF?**  
+Een robuuste bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
+
+**Hoe kan ik grote PDF-bestanden verwerken met Aspose.PDF?**  
+Gebruik chunkverwerking en asynchrone methoden om het geheugengebruik effectief te beheren.
+
+**Is Aspose.PDF compatibel met alle versies van .NET?**  
+Ja, het ondersteunt verschillende versies, waaronder .NET Framework en .NET Core.
+
+**Kan ik Aspose.PDF gebruiken voor commerciële projecten?**  
+Jazeker, maar zorg ervoor dat u de juiste licentie heeft voor commercieel gebruik.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) en hun verkennen [ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF .NET-referentie](https://reference.aspose.com/pdf/net/)

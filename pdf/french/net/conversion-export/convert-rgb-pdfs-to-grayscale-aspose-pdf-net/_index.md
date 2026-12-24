@@ -122,16 +122,21 @@ Dans ce tutoriel, nous avons découvert comment convertir des PDF RVB en niveaux
 Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et constatez la différence !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - C'est une bibliothèque qui facilite les manipulations PDF avancées, y compris les conversions et l'édition.
-2. **Comment démarrer avec Aspose.PDF ?**
-   - Installez via le gestionnaire de packages NuGet ou à l’aide de l’interface de ligne de commande .NET comme indiqué ci-dessus.
-3. **Puis-je utiliser cette fonctionnalité dans le traitement par lots ?**
-   - Oui, vous pouvez parcourir plusieurs fichiers et appliquer la même stratégie de conversion.
-4. **Y a-t-il un coût associé à Aspose.PDF ?**
-   - Un essai gratuit est disponible ; cependant, l'achat d'une licence est nécessaire pour une utilisation prolongée au-delà de la période d'essai.
-5. **Quelle est la configuration système requise ?**
-   - Tout environnement prenant en charge .NET Framework ou .NET Core peut utiliser Aspose.PDF.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+C'est une bibliothèque qui facilite les manipulations PDF avancées, y compris les conversions et l'édition.
+
+**Comment démarrer avec Aspose.PDF ?**  
+Installez via le gestionnaire de packages NuGet ou à l’aide de l’interface de ligne de commande .NET comme indiqué ci-dessus.
+
+**Puis-je utiliser cette fonctionnalité dans le traitement par lots ?**  
+Oui, vous pouvez parcourir plusieurs fichiers et appliquer la même stratégie de conversion.
+
+**Y a-t-il un coût associé à Aspose.PDF ?**  
+Un essai gratuit est disponible ; cependant, l'achat d'une licence est nécessaire pour une utilisation prolongée au-delà de la période d'essai.
+
+**Quelle est la configuration système requise ?**  
+Tout environnement prenant en charge .NET Framework ou .NET Core peut utiliser Aspose.PDF.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

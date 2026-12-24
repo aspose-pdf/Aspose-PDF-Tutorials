@@ -113,16 +113,21 @@ Bu kılavuzda, .NET için Aspose.PDF kullanarak PDF dosyalarındaki dijital imza
 Artık PDF imzalarını doğrulama konusunda bilgi sahibi olduğunuza göre, bu çözümleri bir sonraki projenizde uygulamaya çalışın. Daha fazla araştırma ve ayrıntılı dokümantasyon için şurayı ziyaret edin: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/).
 
 ## SSS Bölümü
-1. **Dijital imza nedir?**
-   - Dijital imza, elektronik belgelerin gerçekliğini garanti eder.
-2. **Bir belgede birden fazla imzayı doğrulayabilir miyim?**
-   - Evet, kullan `ContainsSignature` Belirli imzaları doğrulamadan önce herhangi bir imza olup olmadığını kontrol etmek.
-3. **Doğrulama sırasında istisnaları nasıl ele alırım?**
-   - Potansiyel hataları düzgün bir şekilde yönetmek ve kaydetmek için try-catch bloklarını kullanın.
-4. **Aspose.PDF kullanmanın faydaları nelerdir?**
-   - İmza doğrulaması da dahil olmak üzere kapsamlı PDF düzenleme yetenekleri sunar.
-5. **İşleyebileceğim belge sayısında bir sınırlama var mı?**
-   - Doğal bir sınır olmamakla birlikte, performans sistem kaynaklarına ve belge boyutuna bağlı olarak değişiklik gösterebilir.
+
+**Dijital imza nedir?**  
+Dijital imza, elektronik belgelerin gerçekliğini garanti eder.
+
+**Bir belgede birden fazla imzayı doğrulayabilir miyim?**  
+Evet, kullan `ContainsSignature` Belirli imzaları doğrulamadan önce herhangi bir imza olup olmadığını kontrol etmek.
+
+**Doğrulama sırasında istisnaları nasıl ele alırım?**  
+Potansiyel hataları düzgün bir şekilde yönetmek ve kaydetmek için try-catch bloklarını kullanın.
+
+**Aspose.PDF kullanmanın faydaları nelerdir?**  
+İmza doğrulaması da dahil olmak üzere kapsamlı PDF düzenleme yetenekleri sunar.
+
+**İşleyebileceğim belge sayısında bir sınırlama var mı?**  
+Doğal bir sınır olmamakla birlikte, performans sistem kaynaklarına ve belge boyutuna bağlı olarak değişiklik gösterebilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

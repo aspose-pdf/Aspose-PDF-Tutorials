@@ -194,20 +194,20 @@ Genom att följa den här handledningen har du lärt dig hur du ritar transparen
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett kraftfullt bibliotek för att skapa, manipulera och rendera PDF-dokument programmatiskt i .NET-miljöer.
+**Vad är Aspose.PDF för .NET?**  
+Ett kraftfullt bibliotek för att skapa, manipulera och rendera PDF-dokument programmatiskt i .NET-miljöer.
 
-2. **Hur ställer jag in genomskinlighetsnivåer i former?**
-   - Använd `Color.FromArgb` metod med ett alfavärde mellan 0 (helt transparent) och 255 (ogenomskinlig).
+**Hur ställer jag in genomskinlighetsnivåer i former?**  
+Använd `Color.FromArgb` metod med ett alfavärde mellan 0 (helt transparent) och 255 (ogenomskinlig).
 
-3. **Kan Aspose.PDF rita andra former förutom rektanglar?**
-   - Ja, den stöder olika former som cirklar, ellipser, linjer och mer.
+**Kan Aspose.PDF rita andra former förutom rektanglar?**  
+Ja, den stöder olika former som cirklar, ellipser, linjer och mer.
 
-4. **Vilka är några vanliga prestandaproblem när man använder Aspose.PDF?**
-   - Hög minnesanvändning med stora dokument kan minskas genom att optimera objekthanteringen och utnyttja inbyggda funktioner.
+**Vilka är några vanliga prestandaproblem när man använder Aspose.PDF?**  
+Hög minnesanvändning med stora dokument kan minskas genom att optimera objekthanteringen och utnyttja inbyggda funktioner.
 
-5. **Var kan jag få hjälp om jag stöter på problem?**
-   - Besök Aspose-forumen för support eller se den omfattande dokumentationen som finns tillgänglig på deras webbplats.
+**Var kan jag få hjälp om jag stöter på problem?**  
+Besök Aspose-forumen för support eller se den omfattande dokumentationen som finns tillgänglig på deras webbplats.
 
 ## Resurser
 

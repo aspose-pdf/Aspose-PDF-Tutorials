@@ -134,16 +134,21 @@ Neste tutorial, você aprendeu a inserir páginas de um documento PDF em outro c
 Pronto para experimentar? Implemente esta solução no seu projeto hoje mesmo e simplifique seus processos de gerenciamento de documentos!
 
 ## Seção de perguntas frequentes
-1. **Quais são os pré-requisitos para usar o Aspose.PDF para .NET?**
-   - Você precisa do Visual Studio, um conhecimento básico de C# e da versão mais recente do Aspose.PDF instalada.
-2. **Posso inserir páginas em qualquer posição do PDF?**
-   - Sim, especifique o índice onde você deseja começar a inserir páginas (começando do 0).
-3. **E se eu encontrar erros de acesso a arquivos?**
-   - Verifique os caminhos dos arquivos e certifique-se de que as permissões apropriadas estejam definidas para leitura e gravação de arquivos.
-4. **Como posso otimizar o desempenho ao lidar com PDFs grandes?**
-   - Descarte objetos quando eles não forem mais necessários e considere processar documentos em lotes.
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.PDF?**
-   - Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para guias abrangentes e referências de API.
+
+**Quais são os pré-requisitos para usar o Aspose.PDF para .NET?**  
+Você precisa do Visual Studio, um conhecimento básico de C# e da versão mais recente do Aspose.PDF instalada.
+
+**Posso inserir páginas em qualquer posição do PDF?**  
+Sim, especifique o índice onde você deseja começar a inserir páginas (começando do 0).
+
+**E se eu encontrar erros de acesso a arquivos?**  
+Verifique os caminhos dos arquivos e certifique-se de que as permissões apropriadas estejam definidas para leitura e gravação de arquivos.
+
+**Como posso otimizar o desempenho ao lidar com PDFs grandes?**  
+Descarte objetos quando eles não forem mais necessários e considere processar documentos em lotes.
+
+**Onde posso encontrar mais informações sobre os recursos do Aspose.PDF?**  
+Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação**: Explore referências detalhadas de API em [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/).

@@ -155,20 +155,20 @@ Denemeye hazır mısınız? Aspose.PDF'nin ücretsiz deneme sürümünü indirer
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Kurulum bölümünde özetlendiği gibi NuGet Paket Yöneticisi'ni veya .NET CLI komutlarını kullanın.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Kurulum bölümünde özetlendiği gibi NuGet Paket Yöneticisi'ni veya .NET CLI komutlarını kullanın.
 
-2. **MakeNUp yöntemi ne için kullanılır?**
-   - Belirtilen sütun ve satırlara göre PDF sayfalarını yeni bir düzende yeniden düzenler.
+**MakeNUp yöntemi ne için kullanılır?**  
+Belirtilen sütun ve satırlara göre PDF sayfalarını yeni bir düzende yeniden düzenler.
 
-3. **Aspose.PDF'i kullanarak sayfa boyutlarını dinamik olarak değiştirebilir miyim?**
-   - Evet, ayarlayarak `PageSize` Kodunuzda parametreleri buna göre ayarlayın.
+**Aspose.PDF'i kullanarak sayfa boyutlarını dinamik olarak değiştirebilir miyim?**  
+Evet, ayarlayarak `PageSize` Kodunuzda parametreleri buna göre ayarlayın.
 
-4. **Aynı anda işleyebileceğim sayfa sayısında bir sınırlama var mı?**
-   - Kesin bir sınır olmamakla birlikte, performans sistem kaynaklarına ve belge boyutuna bağlı olarak değişiklik gösterebilir.
+**Aynı anda işleyebileceğim sayfa sayısında bir sınırlama var mı?**  
+Kesin bir sınır olmamakla birlikte, performans sistem kaynaklarına ve belge boyutuna bağlı olarak değişiklik gösterebilir.
 
-5. **PDF düzenleme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - Sağlam hata yönetimi için dosya işlemleri etrafında try-catch bloklarını uygulayın.
+**PDF düzenleme sırasında oluşan hataları nasıl düzeltebilirim?**  
+Sağlam hata yönetimi için dosya işlemleri etrafında try-catch bloklarını uygulayın.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

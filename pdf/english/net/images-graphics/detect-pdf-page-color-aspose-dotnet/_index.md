@@ -150,20 +150,20 @@ In this tutorial, you've learned how to determine the page color of PDFs using A
 
 ## FAQ Section
 
-1. **Can I use this code to determine the color type of scanned images?**
-   - Yes, Aspose.PDF can analyze scanned images embedded in PDFs.
+**Can I use this code to determine the color type of scanned images?**  
+Yes, Aspose.PDF can analyze scanned images embedded in PDFs.
 
-2. **What are the limitations of free trial versions of Aspose.PDF?**
-   - Free trials allow full access to features for a limited time or with watermarks.
+**What are the limitations of free trial versions of Aspose.PDF?**  
+Free trials allow full access to features for a limited time or with watermarks.
 
-3. **How does Aspose.PDF handle encrypted PDF files?**
-   - You need to provide decryption information if you have it; otherwise, access is restricted.
+**How does Aspose.PDF handle encrypted PDF files?**  
+You need to provide decryption information if you have it; otherwise, access is restricted.
 
-4. **Is Aspose.PDF compatible with all versions of .NET?**
-   - Yes, Aspose.PDF supports both .NET Framework and .NET Core.
+**Is Aspose.PDF compatible with all versions of .NET?**  
+Yes, Aspose.PDF supports both .NET Framework and .NET Core.
 
-5. **Can I automate this process for multiple PDF files?**
-   - Absolutely! You can extend the code to iterate over directories or integrate it into larger workflows.
+**Can I automate this process for multiple PDF files?**  
+Absolutely! You can extend the code to iterate over directories or integrate it into larger workflows.
 
 ## Resources
 

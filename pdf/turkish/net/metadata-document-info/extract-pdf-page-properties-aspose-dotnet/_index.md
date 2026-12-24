@@ -139,16 +139,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF sayfalarından çeşitli öze
 Deney yapmaya hazır mısınız? Bu çözümü bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **ArtBox ile MediaBox arasındaki fark nedir?**
-   - *Sanat Kutusu* içeriğin görüntülenmesi için tasarlanan alanı tanımlarken, *Medya Kutusu* yazdırılamayan alanlar dahil olmak üzere sayfanın tam fiziksel boyutunu temsil eder.
-2. **PDF belgesindeki tüm sayfalardan özellikleri çıkarabilir miyim?**
-   - Evet, tekrarla `pdfDocument.Pages` her sayfadaki özelliklere ayrı ayrı erişmek ve bunları almak için.
-3. **Aspose.PDF for .NET ile şifrelenmiş PDF'leri nasıl işlerim?**
-   - Kullanın `Decrypt()` İçeriğe erişim izniniz varsa veya belgenin sahibi tarafından sağlanan kimlik bilgilerini kullanıyorsanız bu yöntemi kullanabilirsiniz.
-4. **PDF özelliklerini alırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış dosya yolları, desteklenmeyen PDF biçimleri ve eksik bağımlılıklar hatalara yol açabilir. Kodunuzu çalıştırmadan önce tüm ön koşulların karşılandığından emin olun.
-5. **Aspose.PDF for .NET ile işleyebileceğim sayfa sayısında bir sınır var mı?**
-   - Doğal bir sayfa sınırı yoktur, ancak performans sistem kaynaklarına ve belgenin karmaşıklığına bağlı olarak değişebilir.
+
+**ArtBox ile MediaBox arasındaki fark nedir?**  
+*Sanat Kutusu* içeriğin görüntülenmesi için tasarlanan alanı tanımlarken, *Medya Kutusu* yazdırılamayan alanlar dahil olmak üzere sayfanın tam fiziksel boyutunu temsil eder.
+
+**PDF belgesindeki tüm sayfalardan özellikleri çıkarabilir miyim?**  
+Evet, tekrarla `pdfDocument.Pages` her sayfadaki özelliklere ayrı ayrı erişmek ve bunları almak için.
+
+**Aspose.PDF for .NET ile şifrelenmiş PDF'leri nasıl işlerim?**  
+Kullanın `Decrypt()` İçeriğe erişim izniniz varsa veya belgenin sahibi tarafından sağlanan kimlik bilgilerini kullanıyorsanız bu yöntemi kullanabilirsiniz.
+
+**PDF özelliklerini alırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış dosya yolları, desteklenmeyen PDF biçimleri ve eksik bağımlılıklar hatalara yol açabilir. Kodunuzu çalıştırmadan önce tüm ön koşulların karşılandığından emin olun.
+
+**Aspose.PDF for .NET ile işleyebileceğim sayfa sayısında bir sınır var mı?**  
+Doğal bir sayfa sınırı yoktur, ancak performans sistem kaynaklarına ve belgenin karmaşıklığına bağlı olarak değişebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

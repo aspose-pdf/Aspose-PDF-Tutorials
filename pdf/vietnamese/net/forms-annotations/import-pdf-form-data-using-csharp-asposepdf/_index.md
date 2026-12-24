@@ -129,16 +129,21 @@ Khi làm việc với Aspose.PDF cho .NET:
 - Khám phá tài liệu toàn diện của Aspose.PDF để biết thêm các chức năng bổ sung.
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp FDF là gì?**
-   - Tệp FDF (Form Data Format) lưu trữ dữ liệu trường biểu mẫu có thể được nhập vào tài liệu PDF. Tệp này thường được sử dụng để trao đổi thông tin biểu mẫu giữa các ứng dụng.
-2. **Tôi có thể nhập dữ liệu trực tiếp từ tệp Excel hoặc CSV không?**
-   - Không trực tiếp, nhưng bạn có thể chuyển đổi các định dạng này thành FDF bằng các tập lệnh hoặc phần mềm trung gian trước khi nhập chúng vào PDF của bạn.
-3. **Aspose.PDF có tương thích với .NET Core và .NET 5+ không?**
-   - Có, Aspose.PDF hỗ trợ .NET Core cũng như các phiên bản mới nhất như .NET 5 trở lên.
-4. **Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**
-   - Đảm bảo môi trường của bạn đáp ứng các thông số kỹ thuật .NET Framework hoặc .NET Core/5+/6+.
-5. **Làm thế nào để khắc phục lỗi nhập bằng Aspose.PDF?**
-   - Kiểm tra đường dẫn tệp, đảm bảo thiết lập giấy phép phù hợp và xác thực tính tương thích định dạng dữ liệu giữa các trường biểu mẫu PDF và nội dung FDF.
+
+**Tệp FDF là gì?**  
+Tệp FDF (Form Data Format) lưu trữ dữ liệu trường biểu mẫu có thể được nhập vào tài liệu PDF. Tệp này thường được sử dụng để trao đổi thông tin biểu mẫu giữa các ứng dụng.
+
+**Tôi có thể nhập dữ liệu trực tiếp từ tệp Excel hoặc CSV không?**  
+Không trực tiếp, nhưng bạn có thể chuyển đổi các định dạng này thành FDF bằng các tập lệnh hoặc phần mềm trung gian trước khi nhập chúng vào PDF của bạn.
+
+**Aspose.PDF có tương thích với .NET Core và .NET 5+ không?**  
+Có, Aspose.PDF hỗ trợ .NET Core cũng như các phiên bản mới nhất như .NET 5 trở lên.
+
+**Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**  
+Đảm bảo môi trường của bạn đáp ứng các thông số kỹ thuật .NET Framework hoặc .NET Core/5+/6+.
+
+**Làm thế nào để khắc phục lỗi nhập bằng Aspose.PDF?**  
+Kiểm tra đường dẫn tệp, đảm bảo thiết lập giấy phép phù hợp và xác thực tính tương thích định dạng dữ liệu giữa các trường biểu mẫu PDF và nội dung FDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

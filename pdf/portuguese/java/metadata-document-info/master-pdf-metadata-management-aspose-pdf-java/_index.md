@@ -164,20 +164,20 @@ Pronto para experimentar? Implemente a solução em seus projetos e veja como o 
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros durante a manipulação de metadados em PDF?**
-   - Sempre envolva suas operações em blocos try-catch para gerenciar exceções com elegância.
+**Como lidar com erros durante a manipulação de metadados em PDF?**  
+Sempre envolva suas operações em blocos try-catch para gerenciar exceções com elegância.
 
-2. **Posso modificar metadados de vários PDFs de uma só vez?**
-   - Sim, itere sobre uma coleção de arquivos e aplique a mesma lógica de metadados a cada um.
+**Posso modificar metadados de vários PDFs de uma só vez?**  
+Sim, itere sobre uma coleção de arquivos e aplique a mesma lógica de metadados a cada um.
 
-3. **É possível adicionar metadados baseados em imagem (por exemplo, EXIF)?**
-   - O Aspose.PDF se concentra em metadados baseados em texto; considere usar o Aspose.Imaging para dados EXIF.
+**É possível adicionar metadados baseados em imagem (por exemplo, EXIF)?**  
+O Aspose.PDF se concentra em metadados baseados em texto; considere usar o Aspose.Imaging para dados EXIF.
 
-4. **Quais namespaces estão disponíveis por padrão?**
-   - Os namespaces comuns incluem Dublin Core, XMP Basic e outros definidos em padrões PDF.
+**Quais namespaces estão disponíveis por padrão?**  
+Os namespaces comuns incluem Dublin Core, XMP Basic e outros definidos em padrões PDF.
 
-5. **Como posso garantir que minhas alterações de metadados estejam em conformidade com os padrões do setor?**
-   - Consulte a documentação oficial sobre namespaces e propriedades suportados.
+**Como posso garantir que minhas alterações de metadados estejam em conformidade com os padrões do setor?**  
+Consulte a documentação oficial sobre namespaces e propriedades suportados.
 
 ## Recursos
 

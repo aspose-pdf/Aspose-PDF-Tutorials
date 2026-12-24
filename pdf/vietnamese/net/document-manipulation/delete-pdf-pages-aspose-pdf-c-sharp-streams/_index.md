@@ -129,16 +129,21 @@ Trong hướng dẫn này, bạn đã học cách xóa các trang cụ thể kh�
 **Các bước tiếp theo:** Hãy thử tích hợp giải pháp này vào các dự án của bạn và thử nghiệm các kỹ thuật xử lý PDF khác!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong môi trường .NET.
-2. **Tôi phải xử lý lỗi như thế nào khi xóa trang?**
-   - Đảm bảo các luồng tệp được mở trước khi thực hiện thao tác và xác thực số trang.
-3. **Tôi có thể xóa nhiều phạm vi trang cùng một lúc không?**
-   - Hiện tại, hãy chỉ định từng số trang trong một mảng để xóa.
-4. **Aspose.PDF có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử; cần phải có giấy phép để sử dụng đầy đủ chức năng.
-5. **Tôi phải làm gì nếu kích thước tệp PDF đã sửa đổi tăng đột ngột?**
-   - Kiểm tra bất kỳ thành phần nhúng hoặc siêu dữ liệu bổ sung nào có thể được đưa vào trong quá trình xử lý.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong môi trường .NET.
+
+**Tôi phải xử lý lỗi như thế nào khi xóa trang?**  
+Đảm bảo các luồng tệp được mở trước khi thực hiện thao tác và xác thực số trang.
+
+**Tôi có thể xóa nhiều phạm vi trang cùng một lúc không?**  
+Hiện tại, hãy chỉ định từng số trang trong một mảng để xóa.
+
+**Aspose.PDF có miễn phí sử dụng không?**  
+Có phiên bản dùng thử; cần phải có giấy phép để sử dụng đầy đủ chức năng.
+
+**Tôi phải làm gì nếu kích thước tệp PDF đã sửa đổi tăng đột ngột?**  
+Kiểm tra bất kỳ thành phần nhúng hoặc siêu dữ liệu bổ sung nào có thể được đưa vào trong quá trình xử lý.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

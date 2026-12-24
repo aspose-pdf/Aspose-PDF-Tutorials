@@ -158,16 +158,21 @@ Anda kini telah menguasai penambahan fragmen teks dan gambar sebaris menggunakan
 Siap untuk meningkatkan keterampilan manipulasi PDF Anda ke tingkat berikutnya? Cobalah menerapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya menambahkan beberapa gambar sebaris?**
-   - Ya, Anda dapat menambahkan beberapa objek gambar secara berurutan sebagai paragraf sebaris.
-2. **Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**
-   - Gunakan praktik terbaik manajemen memori dan pertimbangkan untuk mengoptimalkan struktur dokumen untuk kinerja.
-3. **Apakah mungkin untuk mengotomatiskan penempatan teks pada koordinat tertentu?**
-   - Tentu saja. Manfaatkan `TextFragment.Position` properti untuk menentukan lokasi pasti pada suatu halaman.
-4. **Dapatkah saya menggunakan pustaka ini dengan aplikasi berbasis cloud?**
-   - Ya, Aspose.PDF terintegrasi dengan baik dengan berbagai layanan cloud dan mendukung operasi jarak jauh.
-5. **Apa saja pilihan lisensi untuk lingkungan produksi?**
-   - Anda dapat membeli lisensi komersial atau menjelajahi model berlangganan melalui [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
+
+**Bisakah saya menambahkan beberapa gambar sebaris?**  
+Ya, Anda dapat menambahkan beberapa objek gambar secara berurutan sebagai paragraf sebaris.
+
+**Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**  
+Gunakan praktik terbaik manajemen memori dan pertimbangkan untuk mengoptimalkan struktur dokumen untuk kinerja.
+
+**Apakah mungkin untuk mengotomatiskan penempatan teks pada koordinat tertentu?**  
+Tentu saja. Manfaatkan `TextFragment.Position` properti untuk menentukan lokasi pasti pada suatu halaman.
+
+**Dapatkah saya menggunakan pustaka ini dengan aplikasi berbasis cloud?**  
+Ya, Aspose.PDF terintegrasi dengan baik dengan berbagai layanan cloud dan mendukung operasi jarak jauh.
+
+**Apa saja pilihan lisensi untuk lingkungan produksi?**  
+Anda dapat membeli lisensi komersial atau menjelajahi model berlangganan melalui [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -131,16 +131,21 @@ Trong hướng dẫn này, bạn đã học cách truy xuất và thiết lập 
 Khám phá thêm bằng cách tích hợp các kỹ thuật này vào các dự án hiện tại của bạn hoặc thử nghiệm các tính năng bổ sung do Aspose.PDF cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.PDF để chỉnh sửa nội dung PDF không?**
-   - Có, nó cung cấp các công cụ toàn diện để chỉnh sửa văn bản và các thành phần khác trong tài liệu PDF.
-2. **Có hỗ trợ xử lý hàng loạt tệp PDF không?**
-   - Chắc chắn rồi! Bạn có thể tự động hóa việc quản lý các thuộc tính tùy chỉnh trên nhiều tài liệu một cách hiệu quả.
-3. **Aspose.PDF xử lý các tệp PDF được mã hóa như thế nào?**
-   - Nó hỗ trợ các thao tác trên các tập tin được mã hóa, miễn là bạn có đủ quyền hoặc mật khẩu cần thiết.
-4. **Một số vấn đề thường gặp khi thiết lập thông tin meta là gì?**
-   - Đảm bảo khóa thuộc tính của bạn không xung đột với các thuộc tính hiện có để tránh mất dữ liệu.
-5. **Tôi có thể sử dụng Aspose.PDF trong môi trường đám mây không?**
-   - Có, nó tương thích với nhiều nền tảng đám mây khác nhau, giúp nó trở nên linh hoạt cho nhu cầu phát triển hiện đại.
+
+**Tôi có thể sử dụng Aspose.PDF để chỉnh sửa nội dung PDF không?**  
+Có, nó cung cấp các công cụ toàn diện để chỉnh sửa văn bản và các thành phần khác trong tài liệu PDF.
+
+**Có hỗ trợ xử lý hàng loạt tệp PDF không?**  
+Chắc chắn rồi! Bạn có thể tự động hóa việc quản lý các thuộc tính tùy chỉnh trên nhiều tài liệu một cách hiệu quả.
+
+**Aspose.PDF xử lý các tệp PDF được mã hóa như thế nào?**  
+Nó hỗ trợ các thao tác trên các tập tin được mã hóa, miễn là bạn có đủ quyền hoặc mật khẩu cần thiết.
+
+**Một số vấn đề thường gặp khi thiết lập thông tin meta là gì?**  
+Đảm bảo khóa thuộc tính của bạn không xung đột với các thuộc tính hiện có để tránh mất dữ liệu.
+
+**Tôi có thể sử dụng Aspose.PDF trong môi trường đám mây không?**  
+Có, nó tương thích với nhiều nền tảng đám mây khác nhau, giúp nó trở nên linh hoạt cho nhu cầu phát triển hiện đại.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

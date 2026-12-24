@@ -150,20 +150,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET JavaScrip
 
 ## FAQ-Bereich
 
-1. **Wie integriere ich Aspose.PDF in meine bestehenden .NET-Projekte?**
-   - Installieren Sie über NuGet und initialisieren Sie mit `FormEditor`.
+**Wie integriere ich Aspose.PDF in meine bestehenden .NET-Projekte?**  
+Installieren Sie über NuGet und initialisieren Sie mit `FormEditor`.
 
-2. **Kann JavaScript außer zu Schaltflächen auch zu anderen Formularfeldern hinzugefügt werden?**
-   - Ja, Sie können Skripte auf verschiedene interaktive Elemente in einer PDF-Datei anwenden.
+**Kann JavaScript außer zu Schaltflächen auch zu anderen Formularfeldern hinzugefügt werden?**  
+Ja, Sie können Skripte auf verschiedene interaktive Elemente in einer PDF-Datei anwenden.
 
-3. **Welche Einschränkungen gibt es bei JavaScript in PDFs mit Aspose.PDF?**
-   - Eingeschränkt durch PDF-Viewer-Funktionen und Sicherheitseinstellungen.
+**Welche Einschränkungen gibt es bei JavaScript in PDFs mit Aspose.PDF?**  
+Eingeschränkt durch PDF-Viewer-Funktionen und Sicherheitseinstellungen.
 
-4. **Wie behebe ich Probleme, wenn JavaScript in PDF nicht ausgeführt wird?**
-   - Stellen Sie sicher, dass Ihr Skript richtig zugewiesen ist, und überprüfen Sie die Kompatibilität mit Ihrem PDF-Reader.
+**Wie behebe ich Probleme, wenn JavaScript in PDF nicht ausgeführt wird?**  
+Stellen Sie sicher, dass Ihr Skript richtig zugewiesen ist, und überprüfen Sie die Kompatibilität mit Ihrem PDF-Reader.
 
-5. **Ist es möglich, meine Skripte zu testen, ohne eine Lizenz zu erwerben?**
-   - Ja, nutzen Sie die kostenlose Testversion oder die temporäre Lizenz zu Testzwecken.
+**Ist es möglich, meine Skripte zu testen, ohne eine Lizenz zu erwerben?**  
+Ja, nutzen Sie die kostenlose Testversion oder die temporäre Lizenz zu Testzwecken.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

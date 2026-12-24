@@ -188,20 +188,20 @@ Trong hướng dẫn này, chúng ta đã khám phá cách trích xuất văn b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa các kỹ thuật quản lý bộ nhớ để đảm bảo hiệu suất mượt mà.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa các kỹ thuật quản lý bộ nhớ để đảm bảo hiệu suất mượt mà.
 
-2. **Tôi có thể trích xuất hình ảnh cũng như văn bản từ PDF bằng Aspose.PDF cho Java không?**
-   - Có, Aspose.PDF hỗ trợ trích xuất hình ảnh; hãy tham khảo tài liệu chính thức để biết hướng dẫn.
+**Tôi có thể trích xuất hình ảnh cũng như văn bản từ PDF bằng Aspose.PDF cho Java không?**  
+Có, Aspose.PDF hỗ trợ trích xuất hình ảnh; hãy tham khảo tài liệu chính thức để biết hướng dẫn.
 
-3. **Tôi phải làm gì nếu văn bản trích xuất của tôi không được định dạng đúng?**
-   - Xem lại mã của bạn để tìm bất kỳ tham số nào bị thiếu có thể ảnh hưởng đến định dạng và đảm bảo sử dụng đúng `TextAbsorber` lớp học.
+**Tôi phải làm gì nếu văn bản trích xuất của tôi không được định dạng đúng?**  
+Xem lại mã của bạn để tìm bất kỳ tham số nào bị thiếu có thể ảnh hưởng đến định dạng và đảm bảo sử dụng đúng `TextAbsorber` lớp học.
 
-4. **Giấy phép tạm thời có thời hạn bao lâu và có thể gia hạn được không?**
-   - Giấy phép tạm thời thường có hiệu lực trong 30 ngày nhưng có thể được gia hạn theo yêu cầu thông qua trang web Aspose.
+**Giấy phép tạm thời có thời hạn bao lâu và có thể gia hạn được không?**  
+Giấy phép tạm thời thường có hiệu lực trong 30 ngày nhưng có thể được gia hạn theo yêu cầu thông qua trang web Aspose.
 
-5. **Có hỗ trợ nào không nếu tôi gặp sự cố khi sử dụng Aspose.PDF cho Java?**
-   - Có, bạn có thể truy cập diễn đàn cộng đồng hoặc liên hệ với bộ phận hỗ trợ chuyên nghiệp của Aspose để được trợ giúp.
+**Có hỗ trợ nào không nếu tôi gặp sự cố khi sử dụng Aspose.PDF cho Java?**  
+Có, bạn có thể truy cập diễn đàn cộng đồng hoặc liên hệ với bộ phận hỗ trợ chuyên nghiệp của Aspose để được trợ giúp.
 
 ## Tài nguyên
 

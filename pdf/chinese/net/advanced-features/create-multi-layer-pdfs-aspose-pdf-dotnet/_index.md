@@ -141,20 +141,21 @@ pdf.Save("path\to\your\CreateMultiLayerPdf_out.pdf");
 准备好深入探索了吗？今天就开始尝试吧！
 
 ## 常见问题解答部分（H2）
-1. **如何更改 PDF 中的字体样式？**
-   - 使用 `TextState.FontStyle` 在 `TextFragment`。
 
-2. **如果我的图像显示不正确怎么办？**
-   - 确保图像路径正确且可访问。
+**如何更改 PDF 中的字体样式？**  
+使用 `TextState.FontStyle` 在 `TextFragment`。
 
-3. **Aspose.PDF 可以用于文档的批量处理吗？**
-   - 是的，它支持有效地处理多个文件。
+**如果我的图像显示不正确怎么办？**  
+确保图像路径正确且可访问。
 
-4. **如何处理 Aspose.PDF 的许可问题？**
-   - 请参阅 [Aspose 购买](https://purchase.aspose.com/buy) 页面以获取许可证详细信息。
+**Aspose.PDF 可以用于文档的批量处理吗？**  
+是的，它支持有效地处理多个文件。
 
-5. **如果我的 PDF 无法保存，有哪些常见的故障排除步骤？**
-   - 检查文件路径、权限并确保 Document 对象正确初始化。
+**如何处理 Aspose.PDF 的许可问题？**  
+请参阅 [Aspose 购买](https://purchase.aspose.com/buy) 页面以获取许可证详细信息。
+
+**如果我的 PDF 无法保存，有哪些常见的故障排除步骤？**  
+检查文件路径、权限并确保 Document 对象正确初始化。
 
 ## 资源
 - **文档**：综合指南 [Aspose 文档](https://reference.aspose.com/pdf/net/)

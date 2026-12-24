@@ -108,16 +108,22 @@ Att följa bästa praxis för Java-minneshantering hjälper till att upprätthå
 I den här handledningen utforskade vi hur man lägger till ett utgångsdatum i PDF-filer med hjälp av Aspose.PDF för Java. Den här funktionen är viktig för att hantera dokumentgiltighet i olika professionella sammanhang. 
 För att ytterligare förbättra dina färdigheter kan du överväga att utforska ytterligare funktioner i Aspose.PDF, såsom digitala signaturer eller formulärfyllningsmöjligheter. Vi uppmuntrar dig att experimentera med dessa funktioner och integrera dem i dina projekt.
 ## FAQ-sektion
-1. **Vad är syftet med att ange ett utgångsdatum på en PDF?**
-   - För att kontrollera dokumentets giltighet och säkerställa att det endast används inom en viss tidsram.
-2. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
-3. **Hur hanterar jag JavaScript-fel i PDF-filen?**
-   - Verifiera din skriptsyntax och testa den noggrant innan du bäddar in den i PDF-filen.
-4. **Är det möjligt att ange olika utgångsdatum för flera dokument?**
-   - Absolut. Anpassa JavaScript-logiken för varje dokument efter behov.
-5. **Vad händer om min organisation kräver en långsiktig licens?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) att utforska licensalternativ som är lämpliga för affärsbehov.
+
+**Vad är syftet med att ange ett utgångsdatum på en PDF?**  
+För att kontrollera dokumentets giltighet och säkerställa att det endast används inom en viss tidsram.
+
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
+
+**Hur hanterar jag JavaScript-fel i PDF-filen?**  
+Verifiera din skriptsyntax och testa den noggrant innan du bäddar in den i PDF-filen.
+
+**Är det möjligt att ange olika utgångsdatum för flera dokument?**  
+Absolut. Anpassa JavaScript-logiken för varje dokument efter behov.
+
+**Vad händer om min organisation kräver en långsiktig licens?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) att utforska licensalternativ som är lämpliga för affärsbehov.
+
 ## Resurser
 - **Dokumentation**Fördjupa dig i Aspose.PDF-funktionerna på [Aspose-dokumentation](https://reference.aspose.com/pdf/java/).
 - **Ladda ner**Hämta den senaste versionen av Aspose.PDF från [här](https://releases.aspose.com/pdf/java/).

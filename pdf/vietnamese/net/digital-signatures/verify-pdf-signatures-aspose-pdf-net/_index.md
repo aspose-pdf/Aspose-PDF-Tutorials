@@ -113,16 +113,21 @@ Trong hướng dẫn này, bạn đã học cách xác minh chữ ký số trong
 Bây giờ bạn đã được trang bị kiến thức về xác minh chữ ký PDF, hãy thử triển khai các giải pháp này trong dự án tiếp theo của bạn. Để khám phá thêm và tài liệu chi tiết, hãy truy cập [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Chữ ký số là gì?**
-   - Chữ ký số đảm bảo tính xác thực của tài liệu điện tử.
-2. **Tôi có thể xác minh nhiều chữ ký trong một tài liệu không?**
-   - Có, sử dụng `ContainsSignature` để kiểm tra bất kỳ chữ ký nào trước khi xác minh chữ ký cụ thể.
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình xác minh như thế nào?**
-   - Sử dụng khối try-catch để quản lý và ghi lại các lỗi tiềm ẩn một cách chính xác.
-4. **Lợi ích của việc sử dụng Aspose.PDF là gì?**
-   - Nó cung cấp khả năng xử lý PDF toàn diện, bao gồm xác minh chữ ký.
-5. **Có giới hạn số lượng tài liệu tôi có thể xử lý không?**
-   - Mặc dù không có giới hạn cố hữu, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước tài liệu.
+
+**Chữ ký số là gì?**  
+Chữ ký số đảm bảo tính xác thực của tài liệu điện tử.
+
+**Tôi có thể xác minh nhiều chữ ký trong một tài liệu không?**  
+Có, sử dụng `ContainsSignature` để kiểm tra bất kỳ chữ ký nào trước khi xác minh chữ ký cụ thể.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình xác minh như thế nào?**  
+Sử dụng khối try-catch để quản lý và ghi lại các lỗi tiềm ẩn một cách chính xác.
+
+**Lợi ích của việc sử dụng Aspose.PDF là gì?**  
+Nó cung cấp khả năng xử lý PDF toàn diện, bao gồm xác minh chữ ký.
+
+**Có giới hạn số lượng tài liệu tôi có thể xử lý không?**  
+Mặc dù không có giới hạn cố hữu, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước tài liệu.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

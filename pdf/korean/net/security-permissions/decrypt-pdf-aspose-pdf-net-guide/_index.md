@@ -125,20 +125,20 @@ Aspose.PDF for .NET을 사용하여 PDF를 복호화하는 것은 여러 시나�
 
 ## FAQ 섹션
 
-1. **상업용 애플리케이션에서 Aspose.PDF for .NET을 사용할 수 있나요?**
-   - 네, 라이센스를 구매한 후 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
+**상업용 애플리케이션에서 Aspose.PDF for .NET을 사용할 수 있나요?**  
+네, 라이센스를 구매한 후 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 
-2. **.NET에서 Aspose.PDF를 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - .NET Framework 4.0 이상; Visual Studio 2015 이상.
+**.NET에서 Aspose.PDF를 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+.NET Framework 4.0 이상; Visual Studio 2015 이상.
 
-3. **Aspose.PDF로 큰 PDF 파일을 어떻게 처리하나요?**
-   - 스트리밍을 사용하여 파일의 일부를 처리하면 메모리 사용량이 줄어듭니다.
+**Aspose.PDF로 큰 PDF 파일을 어떻게 처리하나요?**  
+스트리밍을 사용하여 파일의 일부를 처리하면 메모리 사용량이 줄어듭니다.
 
-4. **C# 외에 다른 언어도 지원되나요?**
-   - 네, Aspose.PDF는 각각의 API를 통해 Java와 Python을 포함한 여러 언어를 지원합니다.
+**C# 외에 다른 언어도 지원되나요?**  
+네, Aspose.PDF는 각각의 API를 통해 Java와 Python을 포함한 여러 언어를 지원합니다.
 
-5. **복호화 중에 오류가 발생하면 어떻게 되나요?**
-   - 비밀번호의 유효성을 확인하고 적절한 파일 권한이 있는지 확인하세요.
+**복호화 중에 오류가 발생하면 어떻게 되나요?**  
+비밀번호의 유효성을 확인하고 적절한 파일 권한이 있는지 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/pdf/net/)

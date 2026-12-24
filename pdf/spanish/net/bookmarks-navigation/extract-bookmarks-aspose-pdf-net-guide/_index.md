@@ -147,16 +147,21 @@ Ya aprendió a extraer marcadores de archivos PDF con Aspose.PDF para .NET. Esta
 ¿Listo para profundizar? ¡Implementa esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca que proporciona una funcionalidad integral para la manipulación de PDF dentro de aplicaciones .NET.
-2. **¿Cómo manejo las excepciones al extraer marcadores?**
-   - Envuelva su código en bloques try-catch para gestionar eficazmente cualquier error de tiempo de ejecución.
-3. **¿Puedo extraer marcadores de archivos PDF cifrados?**
-   - Sí, pero primero deberás descifrar el documento utilizando los métodos de descifrado de Aspose.PDF.
-4. **¿Cuáles son algunos problemas comunes al extraer marcadores?**
-   - Pueden ocurrir errores de archivo no encontrado o acceso denegado debido a rutas o permisos incorrectos.
-5. **¿Cómo agrego un nuevo marcador a un PDF?**
-   - Usar `PdfBookmarkEditor.CreateBookmarks()` Método para agregar marcadores mediante programación.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca que proporciona una funcionalidad integral para la manipulación de PDF dentro de aplicaciones .NET.
+
+**¿Cómo manejo las excepciones al extraer marcadores?**  
+Envuelva su código en bloques try-catch para gestionar eficazmente cualquier error de tiempo de ejecución.
+
+**¿Puedo extraer marcadores de archivos PDF cifrados?**  
+Sí, pero primero deberás descifrar el documento utilizando los métodos de descifrado de Aspose.PDF.
+
+**¿Cuáles son algunos problemas comunes al extraer marcadores?**  
+Pueden ocurrir errores de archivo no encontrado o acceso denegado debido a rutas o permisos incorrectos.
+
+**¿Cómo agrego un nuevo marcador a un PDF?**  
+Usar `PdfBookmarkEditor.CreateBookmarks()` Método para agregar marcadores mediante programación.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

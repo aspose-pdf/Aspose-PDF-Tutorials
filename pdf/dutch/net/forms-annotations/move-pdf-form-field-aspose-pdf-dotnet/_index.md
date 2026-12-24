@@ -132,16 +132,20 @@ Om je vaardigheden verder uit te breiden, kun je het volledige scala aan functie
   
 ## FAQ-sectie
 
-1. **Kan ik meerdere velden tegelijk verplaatsen?**
-   - Ja, u kunt over een verzameling velden itereren om hun posities in één keer aan te passen.
-2. **Wat als de nieuwe positie buiten de paginagrenzen valt?**
-   - Zorg ervoor dat uw coördinaten binnen de afmetingen van de PDF-pagina vallen om lay-outproblemen te voorkomen.
-3. **Hoe ga ik om met versleutelde PDF's?**
-   - Gebruik `Document.Decrypt()` voordat u wijzigingen aanbrengt, mits u over de juiste toegangsrechten beschikt.
-4. **Kan dit ook met PDF's die met andere software zijn gemaakt?**
-   - Ja, Aspose.PDF ondersteunt een breed scala aan PDF-formaten uit verschillende applicaties.
-5. **Is het mogelijk om de veldposities terug te zetten naar de oorspronkelijke positie?**
-   - Bewaar de originele coördinaten of sla versies op om indien nodig de wijzigingen ongedaan te maken.
+**Kan ik meerdere velden tegelijk verplaatsen?**  
+Ja, u kunt over een verzameling velden itereren om hun posities in één keer aan te passen.
+
+**Wat als de nieuwe positie buiten de paginagrenzen valt?**  
+Zorg ervoor dat uw coördinaten binnen de afmetingen van de PDF-pagina vallen om lay-outproblemen te voorkomen.
+
+**Hoe ga ik om met versleutelde PDF's?**  
+Gebruik `Document.Decrypt()` voordat u wijzigingen aanbrengt, mits u over de juiste toegangsrechten beschikt.
+
+**Kan dit ook met PDF's die met andere software zijn gemaakt?**  
+Ja, Aspose.PDF ondersteunt een breed scala aan PDF-formaten uit verschillende applicaties.
+
+**Is het mogelijk om de veldposities terug te zetten naar de oorspronkelijke positie?**  
+Bewaar de originele coördinaten of sla versies op om indien nodig de wijzigingen ongedaan te maken.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF voor .NET-documentatie](https://reference.aspose.com/pdf/net/)

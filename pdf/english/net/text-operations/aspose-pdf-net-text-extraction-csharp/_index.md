@@ -159,20 +159,20 @@ In this tutorial, we explored how to use Aspose.PDF for .NET to extract text fro
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   - It's a library that allows developers to create, modify, and extract data from PDF files using .NET.
+**What is Aspose.PDF for .NET?**  
+It's a library that allows developers to create, modify, and extract data from PDF files using .NET.
 
-2. **How do I handle large PDFs efficiently?**
-   - Consider extracting text in smaller chunks or pages to manage memory usage.
+**How do I handle large PDFs efficiently?**  
+Consider extracting text in smaller chunks or pages to manage memory usage.
 
-3. **Can Aspose.PDF work with encrypted PDFs?**
-   - Yes, but you'll need the decryption password to open and process them.
+**Can Aspose.PDF work with encrypted PDFs?**  
+Yes, but you'll need the decryption password to open and process them.
 
-4. **What are common issues when using Aspose.PDF for .NET?**
-   - Ensure that you have the correct license setup if you encounter limitations in a trial version.
+**What are common issues when using Aspose.PDF for .NET?**  
+Ensure that you have the correct license setup if you encounter limitations in a trial version.
 
-5. **How do I improve extraction accuracy?**
-   - Use `TextExtractionOptions.TextFormattingMode.Pure` to maintain original formatting, which often improves accuracy.
+**How do I improve extraction accuracy?**  
+Use `TextExtractionOptions.TextFormattingMode.Pure` to maintain original formatting, which often improves accuracy.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

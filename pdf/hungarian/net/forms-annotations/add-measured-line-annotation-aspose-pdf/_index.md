@@ -163,20 +163,20 @@ Fedezze fel az Aspose.PDF .NET által kínált egyéb funkciókat, például a s
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Az Aspose.PDF hozzáadásához a projektedhez használhatod a .NET CLI-t, a Package Manager Console-t vagy a NuGet Package Manager felhasználói felületét.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Az Aspose.PDF hozzáadásához a projektedhez használhatod a .NET CLI-t, a Package Manager Console-t vagy a NuGet Package Manager felhasználói felületét.
 
-2. **Megváltoztathatom a mértékegységet a megjegyzésben?**
-   - Igen, módosítsa a `UnitLabel` a tulajdona `Measure.NumberFormat` objektum különböző mértékegységek, például hüvelyk (`"in"`), centiméter (`"cm"`), stb.
+**Megváltoztathatom a mértékegységet a megjegyzésben?**  
+Igen, módosítsa a `UnitLabel` a tulajdona `Measure.NumberFormat` objektum különböző mértékegységek, például hüvelyk (`"in"`), centiméter (`"cm"`), stb.
 
-3. **Mi van, ha a dokumentumom nem töltődik be megfelelően?**
-   - Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy az Aspose.PDF megfelelően telepítve van a projektben.
+**Mi van, ha a dokumentumom nem töltődik be megfelelően?**  
+Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy az Aspose.PDF megfelelően telepítve van a projektben.
 
-4. **Hogyan szabhatom testre a jegyzetek vonalstílusát?**
-   - Használjon olyan tulajdonságokat, mint `StartingStyle` és `EndingStyle` a vonalak végpontjain való megjelenésének beállításához.
+**Hogyan szabhatom testre a jegyzetek vonalstílusát?**  
+Használjon olyan tulajdonságokat, mint `StartingStyle` és `EndingStyle` a vonalak végpontjain való megjelenésének beállításához.
 
-5. **Van mód a PDF mentése előtt megtekinteni a módosításokat?**
-   - Az Aspose.PDF nem rendelkezik beépített előnézeti funkcióval, de tesztelési célokra menthet köztes verziókat.
+**Van mód a PDF mentése előtt megtekinteni a módosításokat?**  
+Az Aspose.PDF nem rendelkezik beépített előnézeti funkcióval, de tesztelési célokra menthet köztes verziókat.
 
 ## Erőforrás
 

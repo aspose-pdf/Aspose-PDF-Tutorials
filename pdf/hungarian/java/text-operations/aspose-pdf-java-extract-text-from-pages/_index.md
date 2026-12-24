@@ -152,16 +152,20 @@ A készségeid további fejlesztéséhez:
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, ingyenes próbaverzióval kezdheti. Bővített funkciókért érdemes lehet ideiglenes vagy teljes licencet vásárolnia.
-2. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Győződjön meg arról, hogy a PDF nincs jelszóval védve, vagy adja meg a visszafejtési hitelesítő adatokat, ha vannak ilyenek.
-3. **Milyen gyakori problémák merülhetnek fel szöveg kinyerésekor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a nem szöveges elemekből, például képekből való kinyerésre tett kísérletek.
-4. **Működhet az Aspose.PDF más Java könyvtárakkal?**
-   - Igen, jól integrálható különféle Java keretrendszerekkel és könyvtárakkal a fokozott funkcionalitás érdekében.
-5. **Hol találok további forrásokat az Aspose.PDF használatával kapcsolatban?**
-   - Látogassa meg a [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és API-referenciákért.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, ingyenes próbaverzióval kezdheti. Bővített funkciókért érdemes lehet ideiglenes vagy teljes licencet vásárolnia.
+
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Győződjön meg arról, hogy a PDF nincs jelszóval védve, vagy adja meg a visszafejtési hitelesítő adatokat, ha vannak ilyenek.
+
+**Milyen gyakori problémák merülhetnek fel szöveg kinyerésekor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a nem szöveges elemekből, például képekből való kinyerésre tett kísérletek.
+
+**Működhet az Aspose.PDF más Java könyvtárakkal?**  
+Igen, jól integrálható különféle Java keretrendszerekkel és könyvtárakkal a fokozott funkcionalitás érdekében.
+
+**Hol találok további forrásokat az Aspose.PDF használatával kapcsolatban?**  
+Látogassa meg a [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF Java referencia](https://reference.aspose.com/pdf/java/)

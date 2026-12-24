@@ -152,16 +152,20 @@ Bu çözümü bir projede uygulamaya hazır mısınız? Deneyin!
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET kullanarak parola korumalı PDF'lerden resim çıkarabilir miyim?** 
-   Evet, belgeyi ciltlerken doğru şifreyi girerek.
-2. **Çıkardığım görüntüleri hangi görüntü formatlarında kaydedebilirim?** 
-   İhtiyaçlarınıza göre JPEG, PNG vb. formatları belirleyebilirsiniz.
-3. **Çıkarım sırasında oluşan hataları nasıl düzeltebilirim?** 
-   İstisnaları zarif bir şekilde yönetmek için çıkarma mantığının etrafına try-catch bloklarını uygulayın.
-4. **Sadece belirli sayfaları çıkarmak mümkün mü?**
-   Evet, sayfa aralığını kullanarak ayarlayın `pdfExtractor.StartPage` Ve `pdfExtractor.EndPage`.
-5. **Ya PDF'den başka medya türlerini de çıkarmam gerekirse?** 
-   Aspose.PDF, metin, ek ve daha fazlasının çıkarılmasını destekler; ayrıntılar için belgelerine bakın.
+**Aspose.PDF for .NET kullanarak parola korumalı PDF'lerden resim çıkarabilir miyim?**  
+Evet, belgeyi ciltlerken doğru şifreyi girerek.
+
+**Çıkardığım görüntüleri hangi görüntü formatlarında kaydedebilirim?**  
+İhtiyaçlarınıza göre JPEG, PNG vb. formatları belirleyebilirsiniz.
+
+**Çıkarım sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları zarif bir şekilde yönetmek için çıkarma mantığının etrafına try-catch bloklarını uygulayın.
+
+**Sadece belirli sayfaları çıkarmak mümkün mü?**  
+Evet, sayfa aralığını kullanarak ayarlayın `pdfExtractor.StartPage` Ve `pdfExtractor.EndPage`.
+
+**Ya PDF'den başka medya türlerini de çıkarmam gerekirse?**  
+Aspose.PDF, metin, ek ve daha fazlasının çıkarılmasını destekler; ayrıntılar için belgelerine bakın.
 
 ## Kaynaklar
 - [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

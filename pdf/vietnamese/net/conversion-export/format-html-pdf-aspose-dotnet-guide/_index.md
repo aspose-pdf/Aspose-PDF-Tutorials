@@ -97,16 +97,22 @@ Bạn đã học cách định dạng chuỗi HTML trong tài liệu PDF của m
 - Tích hợp tính năng này vào các ứng dụng hiện có của bạn và kiểm tra tiềm năng của nó.
 **Kêu gọi hành động:** Hãy thực hiện các bước này ngay hôm nay để xem Aspose.PDF có thể nâng cao khả năng xử lý PDF của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.PDF vào dự án của tôi?**
-   - Sử dụng NuGet Package Manager hoặc lệnh .NET CLI được cung cấp ở trên để thêm nó vào giải pháp của bạn.
-3. **Tôi có thể sử dụng phông chữ tùy chỉnh với HtmlFragment không?**
-   - Có, miễn là chúng có thể truy cập được trên hệ thống của bạn và được tham chiếu chính xác bằng cách sử dụng `FontRepository.FindFont()`.
-4. **Những lỗi thường gặp khi định dạng HTML trong PDF là gì?**
-   - Các thẻ HTML hoặc thuộc tính CSS không được hỗ trợ có thể không hiển thị đúng. Kiểm tra tài liệu của Aspose.PDF để biết các tính năng được hỗ trợ.
-5. **Sử dụng Aspose.PDF có mất phí không?**
-   - Có bản dùng thử miễn phí, nhưng cần có giấy phép để sử dụng sản xuất. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.PDF vào dự án của tôi?**  
+Sử dụng NuGet Package Manager hoặc lệnh .NET CLI được cung cấp ở trên để thêm nó vào giải pháp của bạn.
+
+**Tôi có thể sử dụng phông chữ tùy chỉnh với HtmlFragment không?**  
+Có, miễn là chúng có thể truy cập được trên hệ thống của bạn và được tham chiếu chính xác bằng cách sử dụng `FontRepository.FindFont()`.
+
+**Những lỗi thường gặp khi định dạng HTML trong PDF là gì?**  
+Các thẻ HTML hoặc thuộc tính CSS không được hỗ trợ có thể không hiển thị đúng. Kiểm tra tài liệu của Aspose.PDF để biết các tính năng được hỗ trợ.
+
+**Sử dụng Aspose.PDF có mất phí không?**  
+Có bản dùng thử miễn phí, nhưng cần có giấy phép để sử dụng sản xuất. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Tải xuống:** [Bản phát hành mới nhất](https://releases.aspose.com/pdf/net/)

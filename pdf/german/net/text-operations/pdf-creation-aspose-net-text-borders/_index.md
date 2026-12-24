@@ -148,20 +148,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie, Ihre Lösungen zu implementieren, un
 
 ## FAQ-Bereich
 
-1. **Wie passe ich die Textausrichtung in einer PDF-Datei mit Aspose.PDF an?**
-   - Verwenden `TextState.HorizontalAlignment` Eigenschaft zum Ausrichten von Text links, zentriert oder rechts.
+**Wie passe ich die Textausrichtung in einer PDF-Datei mit Aspose.PDF an?**  
+Verwenden `TextState.HorizontalAlignment` Eigenschaft zum Ausrichten von Text links, zentriert oder rechts.
 
-2. **Kann ich demselben Dokument mehrere Seiten mit unterschiedlichen Inhaltstypen (z. B. Bilder und Tabellen) hinzufügen?**
-   - Ja, verwenden Sie Methoden wie `Page.Paragraphs.Add()` zum individuellen Hinzufügen verschiedener Inhaltstypen zu jeder Seite.
+**Kann ich demselben Dokument mehrere Seiten mit unterschiedlichen Inhaltstypen (z. B. Bilder und Tabellen) hinzufügen?**  
+Ja, verwenden Sie Methoden wie `Page.Paragraphs.Add()` zum individuellen Hinzufügen verschiedener Inhaltstypen zu jeder Seite.
 
-3. **Ist es möglich, mit Aspose.PDF eine PDF-Datei in anderen Formaten als PDF zu speichern?**
-   - Obwohl es in erster Linie für die PDF-Bearbeitung konzipiert ist, stehen auch einige Konvertierungsfunktionen zur Verfügung. Einzelheiten finden Sie in der Dokumentation.
+**Ist es möglich, mit Aspose.PDF eine PDF-Datei in anderen Formaten als PDF zu speichern?**  
+Obwohl es in erster Linie für die PDF-Bearbeitung konzipiert ist, stehen auch einige Konvertierungsfunktionen zur Verfügung. Einzelheiten finden Sie in der Dokumentation.
 
-4. **Wie gehe ich mit großen Datensätzen beim Generieren von PDFs um?**
-   - Nutzen Sie Paging und optimieren Sie Datenladestrategien, um den Speicher effektiv zu verwalten.
+**Wie gehe ich mit großen Datensätzen beim Generieren von PDFs um?**  
+Nutzen Sie Paging und optimieren Sie Datenladestrategien, um den Speicher effektiv zu verwalten.
 
-5. **Was passiert, wenn mein Text nicht innerhalb einer Seitenbegrenzung passt?**
-   - Passen Sie Ihre Textpositionierung an oder verwenden Sie die automatischen Paginierungsfunktionen von Aspose.PDF.
+**Was passiert, wenn mein Text nicht innerhalb einer Seitenbegrenzung passt?**  
+Passen Sie Ihre Textpositionierung an oder verwenden Sie die automatischen Paginierungsfunktionen von Aspose.PDF.
 
 ## Ressourcen
 

@@ -139,20 +139,20 @@ Bereit, Ihre PDFs zu optimieren? Probieren Sie es noch heute aus!
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   Aspose.PDF für .NET ist eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente programmgesteuert in C# zu erstellen, zu bearbeiten und zu konvertieren.
+**Was ist Aspose.PDF für .NET?**  
+Aspose.PDF für .NET ist eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente programmgesteuert in C# zu erstellen, zu bearbeiten und zu konvertieren.
 
-2. **Kann ich diese Lösung mit anderen Bildformaten verwenden?**
-   Ja, Aspose.PDF unterstützt verschiedene Bildformate, darunter JPEG, PNG, BMP und GIF.
+**Kann ich diese Lösung mit anderen Bildformaten verwenden?**  
+Ja, Aspose.PDF unterstützt verschiedene Bildformate, darunter JPEG, PNG, BMP und GIF.
 
-3. **Wie gehe ich mit großen PDF-Dateien um?**
-   Verarbeiten Sie das Dokument in Blöcken oder nutzen Sie speichereffiziente Methoden, um große Dateien zu verwalten, ohne die Systemressourcen zu überlasten.
+**Wie gehe ich mit großen PDF-Dateien um?**  
+Verarbeiten Sie das Dokument in Blöcken oder nutzen Sie speichereffiziente Methoden, um große Dateien zu verwalten, ohne die Systemressourcen zu überlasten.
 
-4. **Ist es möglich, Fußzeilen nur zu bestimmten Seiten hinzuzufügen?**
-   Ja, Sie können beim Hinzufügen der Fußzeile mithilfe zusätzlicher Parameter bestimmte Seitenzahlen angeben.
+**Ist es möglich, Fußzeilen nur zu bestimmten Seiten hinzuzufügen?**  
+Ja, Sie können beim Hinzufügen der Fußzeile mithilfe zusätzlicher Parameter bestimmte Seitenzahlen angeben.
 
-5. **Wo finde ich weitere Dokumentation zu Aspose.PDF für .NET?**
-   Besuchen [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und API-Referenzen.
+**Wo finde ich weitere Dokumentation zu Aspose.PDF für .NET?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

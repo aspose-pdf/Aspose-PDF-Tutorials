@@ -204,13 +204,17 @@ Siguiendo esta guía, ya podrá extraer e imprimir fragmentos de texto de archiv
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para Java?**
-   - Aspose.PDF para Java es una biblioteca integral para crear, manipular y convertir documentos PDF dentro de aplicaciones Java.
-2. **¿Puedo extraer texto de archivos PDF escaneados?**
-   - Sí, al utilizar la funcionalidad OCR proporcionada por Aspose.PDF, puede procesar documentos escaneados para extraer contenido textual.
-3. **¿Cómo manejo el texto rotado en mis archivos PDF?**
-   - El `TextFragmentState` La clase proporciona información sobre la rotación de fragmentos de texto, lo que le permite administrarlos y ajustarlos en consecuencia.
-4. **¿Existe algún costo asociado con el uso de Aspose.PDF para Java?**
-   - Hay una prueba gratuita disponible, pero para obtener una funcionalidad completa, considere comprar una licencia u obtener una temporal.
-5. **¿Dónde puedo encontrar recursos adicionales y soporte para Aspose.PDF?**
-   - Visita la página oficial [Documentación de Aspose](https://docs.aspose.com/pdf/java/) y foros comunitarios para obtener más información y asistencia.
+**¿Qué es Aspose.PDF para Java?**  
+Aspose.PDF para Java es una biblioteca integral para crear, manipular y convertir documentos PDF dentro de aplicaciones Java.
+
+**¿Puedo extraer texto de archivos PDF escaneados?**  
+Sí, al utilizar la funcionalidad OCR proporcionada por Aspose.PDF, puede procesar documentos escaneados para extraer contenido textual.
+
+**¿Cómo manejo el texto rotado en mis archivos PDF?**  
+El `TextFragmentState` La clase proporciona información sobre la rotación de fragmentos de texto, lo que le permite administrarlos y ajustarlos en consecuencia.
+
+**¿Existe algún costo asociado con el uso de Aspose.PDF para Java?**  
+Hay una prueba gratuita disponible, pero para obtener una funcionalidad completa, considere comprar una licencia u obtener una temporal.
+
+**¿Dónde puedo encontrar recursos adicionales y soporte para Aspose.PDF?**  
+Visita la página oficial [Documentación de Aspose](https://docs.aspose.com/pdf/java/) y foros comunitarios para obtener más información y asistencia.

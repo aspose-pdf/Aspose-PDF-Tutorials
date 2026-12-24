@@ -166,20 +166,20 @@ Klaar om deze oplossing te implementeren? Duik dieper in de materie door te over
 
 ## FAQ-sectie
 
-1. **Hoe regel ik de licentie voor Aspose.PDF?**
-   - Begin met een gratis proefperiode of neem een tijdelijke licentie voor volledige toegang. Overweeg voor langetermijnprojecten een aankoop.
+**Hoe regel ik de licentie voor Aspose.PDF?**  
+Begin met een gratis proefperiode of neem een tijdelijke licentie voor volledige toegang. Overweeg voor langetermijnprojecten een aankoop.
 
-2. **Kan ik de tabelstijlen verder aanpassen?**
-   - Ja! Ontdek meer stylingopties zoals celmarges en opvulling in de documentatie.
+**Kan ik de tabelstijlen verder aanpassen?**  
+Ja! Ontdek meer stylingopties zoals celmarges en opvulling in de documentatie.
 
-3. **Wat als mijn PDF meer dan één tabel nodig heeft?**
-   - Maak eenvoudig meerdere `Table` objecten en voeg ze indien nodig toe aan verschillende pagina's.
+**Wat als mijn PDF meer dan één tabel nodig heeft?**  
+Maak eenvoudig meerdere `Table` objecten en voeg ze indien nodig toe aan verschillende pagina's.
 
-4. **Hoe los ik veelvoorkomende fouten met Aspose.PDF op?**
-   - Raadpleeg de [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor oplossingen van zowel ontwikkelaars als Aspose-ondersteuning.
+**Hoe los ik veelvoorkomende fouten met Aspose.PDF op?**  
+Raadpleeg de [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor oplossingen van zowel ontwikkelaars als Aspose-ondersteuning.
 
-5. **Is het mogelijk om deze PDF-generatie in een webapplicatie te integreren?**
-   - Absoluut! Aspose.PDF is compatibel met ASP.NET-toepassingen, waardoor het veelzijdig is voor webgebaseerde oplossingen.
+**Is het mogelijk om deze PDF-generatie in een webapplicatie te integreren?**  
+Absoluut! Aspose.PDF is compatibel met ASP.NET-toepassingen, waardoor het veelzijdig is voor webgebaseerde oplossingen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

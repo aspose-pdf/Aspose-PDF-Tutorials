@@ -175,20 +175,20 @@ exportDoc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedWithBorders_out.html", htmlOption
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.PDF for .NET？**
-   - Aspose.PDF for .NET 是一个库，允许开发人员在 .NET 应用程序中创建、修改和转换 PDF 文件。
-   
-2. **将 PDF 转换为 HTML 时，我可以自定义页面边框样式吗？**
-   - 是的，您可以使用配置不同的边框样式 `HtmlSaveOptions`。
+**什么是 Aspose.PDF for .NET？**  
+Aspose.PDF for .NET 是一个库，允许开发人员在 .NET 应用程序中创建、修改和转换 PDF 文件。
 
-3. **转换过程中如何处理大型 PDF 文档？**
-   - 使用内存高效的技术，例如 `MemoryStream` 和批处理。
+**将 PDF 转换为 HTML 时，我可以自定义页面边框样式吗？**  
+是的，您可以使用配置不同的边框样式 `HtmlSaveOptions`。
 
-4. **Aspose.PDF for .NET 是否与所有 .NET 版本兼容？**
-   - 它同时支持 .NET Framework 和 .NET Core，但请务必在其文档站点上检查最新的兼容性详细信息。
+**转换过程中如何处理大型 PDF 文档？**  
+使用内存高效的技术，例如 `MemoryStream` 和批处理。
 
-5. **如果遇到问题，我可以在哪里获得支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 寻求社区专家和 Aspose 员工的帮助。
+**Aspose.PDF for .NET 是否与所有 .NET 版本兼容？**  
+它同时支持 .NET Framework 和 .NET Core，但请务必在其文档站点上检查最新的兼容性详细信息。
+
+**如果遇到问题，我可以在哪里获得支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 寻求社区专家和 Aspose 员工的帮助。
 
 ## 资源
 

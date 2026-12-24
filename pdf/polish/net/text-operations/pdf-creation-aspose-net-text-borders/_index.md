@@ -148,20 +148,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć swoje rozwiązania i przejrzy
 
 ## Sekcja FAQ
 
-1. **Jak mogę dostosować wyrównanie tekstu w pliku PDF za pomocą Aspose.PDF?**
-   - Używać `TextState.HorizontalAlignment` właściwość umożliwiająca wyrównanie tekstu do lewej, środka lub prawej.
+**Jak mogę dostosować wyrównanie tekstu w pliku PDF za pomocą Aspose.PDF?**  
+Używać `TextState.HorizontalAlignment` właściwość umożliwiająca wyrównanie tekstu do lewej, środka lub prawej.
 
-2. **Czy mogę dodać do tego samego dokumentu wiele stron z różnymi typami treści (np. obrazami i tabelami)?**
-   - Tak, użyj metod takich jak `Page.Paragraphs.Add()` do dodawania różnych typów treści do każdej strony osobno.
+**Czy mogę dodać do tego samego dokumentu wiele stron z różnymi typami treści (np. obrazami i tabelami)?**  
+Tak, użyj metod takich jak `Page.Paragraphs.Add()` do dodawania różnych typów treści do każdej strony osobno.
 
-3. **Czy za pomocą Aspose.PDF można zapisać plik PDF w formatach innych niż PDF?**
-   - Chociaż program został zaprojektowany przede wszystkim do edycji plików PDF, dostępne są w nim pewne funkcje konwersji; szczegółowe informacje można znaleźć w dokumentacji.
+**Czy za pomocą Aspose.PDF można zapisać plik PDF w formatach innych niż PDF?**  
+Chociaż program został zaprojektowany przede wszystkim do edycji plików PDF, dostępne są w nim pewne funkcje konwersji; szczegółowe informacje można znaleźć w dokumentacji.
 
-4. **Jak radzić sobie z dużymi zbiorami danych podczas generowania plików PDF?**
-   - Wykorzystaj stronicowanie i zoptymalizuj strategie ładowania danych, aby efektywnie zarządzać pamięcią.
+**Jak radzić sobie z dużymi zbiorami danych podczas generowania plików PDF?**  
+Wykorzystaj stronicowanie i zoptymalizuj strategie ładowania danych, aby efektywnie zarządzać pamięcią.
 
-5. **Co zrobić, jeśli mój tekst nie mieści się w granicach strony?**
-   - Dostosuj położenie tekstu lub użyj funkcji automatycznej paginacji udostępnianej przez Aspose.PDF.
+**Co zrobić, jeśli mój tekst nie mieści się w granicach strony?**  
+Dostosuj położenie tekstu lub użyj funkcji automatycznej paginacji udostępnianej przez Aspose.PDF.
 
 ## Zasoby
 

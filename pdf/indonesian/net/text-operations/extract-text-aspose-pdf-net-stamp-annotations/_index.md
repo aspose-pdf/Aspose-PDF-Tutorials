@@ -126,16 +126,21 @@ Anda kini telah mempelajari cara mengekstrak teks dari anotasi prangko dalam PDF
 Jelajahi lebih banyak fitur Aspose.PDF, seperti pemberian tanda air atau pengisian formulir, untuk meningkatkan kemampuan manipulasi PDF Anda. Siap untuk mempraktikkannya? Cobalah menerapkan solusi ini dalam skenario dunia nyata hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya mengekstrak teks dari jenis anotasi apa pun menggunakan Aspose.PDF?**
-   - Ya, Anda dapat mengekstrak teks dari berbagai jenis anotasi dengan mengakses properti dan tampilan spesifiknya.
-2. **Apa saja masalah umum saat mengekstrak teks?**
-   - Masalah umum termasuk pengindeksan anotasi yang salah atau inisialisasi yang tidak tepat `TextAbsorber`.
-3. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan teknik yang menghemat memori, seperti membuang objek dengan segera dan memproses dokumen dalam beberapa bagian.
-4. **Apakah Aspose.PDF cocok untuk aplikasi perusahaan?**
-   - Tentu saja! Dirancang untuk mendukung solusi manajemen dokumen yang tangguh dan dapat diskalakan.
-5. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, ada uji coba gratis yang tersedia, tetapi pertimbangkan untuk mendapatkan lisensi untuk fungsionalitas penuh tanpa batasan.
+
+**Bisakah saya mengekstrak teks dari jenis anotasi apa pun menggunakan Aspose.PDF?**  
+Ya, Anda dapat mengekstrak teks dari berbagai jenis anotasi dengan mengakses properti dan tampilan spesifiknya.
+
+**Apa saja masalah umum saat mengekstrak teks?**  
+Masalah umum termasuk pengindeksan anotasi yang salah atau inisialisasi yang tidak tepat `TextAbsorber`.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan teknik yang menghemat memori, seperti membuang objek dengan segera dan memproses dokumen dalam beberapa bagian.
+
+**Apakah Aspose.PDF cocok untuk aplikasi perusahaan?**  
+Tentu saja! Dirancang untuk mendukung solusi manajemen dokumen yang tangguh dan dapat diskalakan.
+
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, ada uji coba gratis yang tersedia, tetapi pertimbangkan untuk mendapatkan lisensi untuk fungsionalitas penuh tanpa batasan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

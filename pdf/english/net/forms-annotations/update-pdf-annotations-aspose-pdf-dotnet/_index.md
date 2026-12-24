@@ -167,16 +167,21 @@ You've now learned how to use Aspose.PDF for .NET to update PDF annotations effi
 **Ready to take on the challenge? Try implementing these techniques and see how they can streamline your PDF management processes!**
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET?**
-   - A library providing comprehensive functionalities for creating, editing, and converting PDF files in .NET applications.
-2. **Can I update annotations without modifying the original document's appearance?**
-   - Yes, you can selectively modify annotation properties without altering the overall look of your document.
-3. **What types of annotations can be updated using Aspose.PDF?**
-   - Various annotation types such as FreeTextAnnotation and HighlightAnnotation can be manipulated programmatically.
-4. **Is it possible to use Aspose.PDF in a cross-platform .NET application?**
-   - Absolutely! Aspose.PDF supports .NET Core, allowing usage across different operating systems including Windows, macOS, and Linux.
-5. **How do I handle errors when updating annotations with Aspose.PDF?**
-   - Implement error handling by catching exceptions during annotation updates to ensure robust application behavior.
+
+**What is Aspose.PDF for .NET?**  
+A library providing comprehensive functionalities for creating, editing, and converting PDF files in .NET applications.
+
+**Can I update annotations without modifying the original document's appearance?**  
+Yes, you can selectively modify annotation properties without altering the overall look of your document.
+
+**What types of annotations can be updated using Aspose.PDF?**  
+Various annotation types such as FreeTextAnnotation and HighlightAnnotation can be manipulated programmatically.
+
+**Is it possible to use Aspose.PDF in a cross-platform .NET application?**  
+Absolutely! Aspose.PDF supports .NET Core, allowing usage across different operating systems including Windows, macOS, and Linux.
+
+**How do I handle errors when updating annotations with Aspose.PDF?**  
+Implement error handling by catching exceptions during annotation updates to ensure robust application behavior.
 
 ## Resources
 - **Documentation**: [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)

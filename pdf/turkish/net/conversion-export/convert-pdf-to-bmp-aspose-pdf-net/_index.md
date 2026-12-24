@@ -157,16 +157,20 @@ Bu eğitim, Aspose.PDF for .NET kullanarak PDF sayfalarını BMP görüntülerin
 
 ## SSS Bölümü
 
-1. **Renkli PDF'leri gri tonlamalı BMP görüntülerine dönüştürebilir miyim?**
-   - Evet, görüntü ayarlarını şu şekilde ayarlayın: `BmpDevice` gri tonlamalı çıktıyı ayarlamak için.
-2. **Aynı anda dönüştürebileceğim sayfa sayısında bir sınırlama var mı?**
-   - Doğal bir sınır yoktur; büyük belgelerdeki performans etkilerini göz önünde bulundurun.
-3. **Aspose.PDF şifreli PDF'leri işleyebilir mi?**
-   - Evet, ancak öncelikle uygun şifreyi kullanarak belgenin kilidini açın.
-4. **Toplu işlemde çok sayfalı PDF'leri nasıl işlerim?**
-   - Toplu dönüştürmeler için döngüleri kullanın veya bir dosya koleksiyonu üzerinde yineleme yapın.
-5. **BMP dönüşümünde karşılaşılan yaygın sorunlar nelerdir ve bunlar nasıl çözülebilir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları, yetersiz izinler ve yanlış çözünürlük ayarları bulunur. Bu hataları çözmek için yapılandırmaları iki kez kontrol edin.
+**Renkli PDF'leri gri tonlamalı BMP görüntülerine dönüştürebilir miyim?**  
+Evet, görüntü ayarlarını şu şekilde ayarlayın: `BmpDevice` gri tonlamalı çıktıyı ayarlamak için.
+
+**Aynı anda dönüştürebileceğim sayfa sayısında bir sınırlama var mı?**  
+Doğal bir sınır yoktur; büyük belgelerdeki performans etkilerini göz önünde bulundurun.
+
+**Aspose.PDF şifreli PDF'leri işleyebilir mi?**  
+Evet, ancak öncelikle uygun şifreyi kullanarak belgenin kilidini açın.
+
+**Toplu işlemde çok sayfalı PDF'leri nasıl işlerim?**  
+Toplu dönüştürmeler için döngüleri kullanın veya bir dosya koleksiyonu üzerinde yineleme yapın.
+
+**BMP dönüşümünde karşılaşılan yaygın sorunlar nelerdir ve bunlar nasıl çözülebilir?**  
+Yaygın sorunlar arasında yanlış dosya yolları, yetersiz izinler ve yanlış çözünürlük ayarları bulunur. Bu hataları çözmek için yapılandırmaları iki kez kontrol edin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

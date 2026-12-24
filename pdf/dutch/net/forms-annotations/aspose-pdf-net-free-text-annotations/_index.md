@@ -152,20 +152,20 @@ Ontdek de verdere functies van Aspose.PDF, zoals het toevoegen van verschillende
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een krachtige bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
-   
-2. **Hoe ga ik om met licenties voor Aspose.PDF?**
-   - Begin met een gratis proefversie of vraag een tijdelijke licentie aan om de volledige functies te testen voordat u tot aankoop overgaat.
+**Wat is Aspose.PDF voor .NET?**  
+Een krachtige bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
 
-3. **Kan ik naast vrije tekst ook andere soorten aantekeningen toevoegen?**
-   - Ja, Aspose.PDF ondersteunt verschillende soorten annotaties, zoals stempels, markeringen en onderstrepingen.
+**Hoe ga ik om met licenties voor Aspose.PDF?**  
+Begin met een gratis proefversie of vraag een tijdelijke licentie aan om de volledige functies te testen voordat u tot aankoop overgaat.
 
-4. **Is er ondersteuning voor PDF-bestanden met meerdere pagina's?**
-   - Absoluut! Je kunt op dezelfde manier aantekeningen maken op elke pagina in een document met meerdere pagina's.
+**Kan ik naast vrije tekst ook andere soorten aantekeningen toevoegen?**  
+Ja, Aspose.PDF ondersteunt verschillende soorten annotaties, zoals stempels, markeringen en onderstrepingen.
 
-5. **Wat zijn enkele veelvoorkomende problemen bij het toevoegen van aantekeningen?**
-   - Zorg ervoor dat de paden correct zijn opgegeven en controleer of uw invoer-PDF niet alleen-lezen is of beschadigd is.
+**Is er ondersteuning voor PDF-bestanden met meerdere pagina's?**  
+Absoluut! Je kunt op dezelfde manier aantekeningen maken op elke pagina in een document met meerdere pagina's.
+
+**Wat zijn enkele veelvoorkomende problemen bij het toevoegen van aantekeningen?**  
+Zorg ervoor dat de paden correct zijn opgegeven en controleer of uw invoer-PDF niet alleen-lezen is of beschadigd is.
 
 ## Bronnen
 

@@ -196,14 +196,14 @@ Esta guía exploró cómo agregar imágenes a documentos PDF existentes o nuevos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para Java?**
-   - Una potente biblioteca para crear, manipular y convertir archivos PDF en aplicaciones Java.
+**¿Qué es Aspose.PDF para Java?**  
+Una potente biblioteca para crear, manipular y convertir archivos PDF en aplicaciones Java.
 
-2. **¿Puedo agregar varias imágenes a una sola página PDF?**
-   - Sí, repitiendo el proceso de inserción de imágenes con diferentes coordenadas o en diferentes páginas dentro de su documento.
+**¿Puedo agregar varias imágenes a una sola página PDF?**  
+Sí, repitiendo el proceso de inserción de imágenes con diferentes coordenadas o en diferentes páginas dentro de su documento.
 
-3. **¿Qué formatos de archivos se pueden agregar como imágenes en archivos PDF usando Aspose.PDF?**
-   - Se admiten formatos comunes como JPEG, PNG y BMP para incrustar en documentos PDF.
+**¿Qué formatos de archivos se pueden agregar como imágenes en archivos PDF usando Aspose.PDF?**  
+Se admiten formatos comunes como JPEG, PNG y BMP para incrustar en documentos PDF.
 
-4. **¿Cómo manejo las excepciones cuando trabajo con Aspose.PDF?**
-   - Utilice bloques try-catch para administrar IOExceptions u otras excepciones que puedan surgir durante las operaciones de archivos.
+**¿Cómo manejo las excepciones cuando trabajo con Aspose.PDF?**  
+Utilice bloques try-catch para administrar IOExceptions u otras excepciones que puedan surgir durante las operaciones de archivos.

@@ -146,20 +146,20 @@ Essayez d’implémenter ces concepts dans vos projets pour voir comment ils peu
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une annotation invisible ?**
-   - Une annotation invisible vous permet d'intégrer des informations dans un PDF qui ne sont pas visibles lors de la visualisation du document mais qui peuvent être utilisées par programmation ou lors d'opérations spécifiques comme l'impression.
+**Qu'est-ce qu'une annotation invisible ?**  
+Une annotation invisible vous permet d'intégrer des informations dans un PDF qui ne sont pas visibles lors de la visualisation du document mais qui peuvent être utilisées par programmation ou lors d'opérations spécifiques comme l'impression.
 
-2. **Puis-je modifier la taille de la police d’une annotation invisible ?**
-   - Oui, ajustez-le via le `DefaultAppearance` paramètre lors de la création de l'objet d'annotation.
+**Puis-je modifier la taille de la police d’une annotation invisible ?**  
+Oui, ajustez-le via le `DefaultAppearance` paramètre lors de la création de l'objet d'annotation.
 
-3. **Comment puis-je m'assurer que mes annotations sont uniquement imprimées et non visualisées à l'écran ?**
-   - Utilisez le `AnnotationFlags.NoView | AnnotationFlags.Print` combinaison dans vos paramètres d'indicateurs d'annotation.
+**Comment puis-je m'assurer que mes annotations sont uniquement imprimées et non visualisées à l'écran ?**  
+Utilisez le `AnnotationFlags.NoView | AnnotationFlags.Print` combinaison dans vos paramètres d'indicateurs d'annotation.
 
-4. **Aspose.PDF est-il gratuit à utiliser pour des projets commerciaux ?**
-   - Un essai gratuit est disponible, mais l'achat d'une licence est requis pour une utilisation commerciale complète sans limitations.
+**Aspose.PDF est-il gratuit à utiliser pour des projets commerciaux ?**  
+Un essai gratuit est disponible, mais l'achat d'une licence est requis pour une utilisation commerciale complète sans limitations.
 
-5. **Que dois-je faire si mes annotations ne sont pas enregistrées correctement ?**
-   - Assurez-vous que vous utilisez la dernière version d'Aspose.PDF et vérifiez que les chemins de vos documents sont correctement définis avant d'enregistrer.
+**Que dois-je faire si mes annotations ne sont pas enregistrées correctement ?**  
+Assurez-vous que vous utilisez la dernière version d'Aspose.PDF et vérifiez que les chemins de vos documents sont correctement définis avant d'enregistrer.
 
 ## Ressources
 

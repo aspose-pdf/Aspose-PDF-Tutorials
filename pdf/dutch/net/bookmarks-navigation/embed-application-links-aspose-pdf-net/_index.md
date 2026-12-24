@@ -135,16 +135,20 @@ Voor meer gedetailleerde begeleiding of assistentie, bezoek [Aspose's Support Fo
 
 ## FAQ-sectie
 
-1. **Kan ik applicatiekoppelingen in PDF's insluiten zonder C# te gebruiken?**
-   - Ja, Aspose.PDF is ook beschikbaar voor Java en Python.
-2. **Wat zijn de beperkingen van het insluiten van applicatiekoppelingen met Aspose.PDF?**
-   - Zorg ervoor dat de doelbestanden of -toepassingen toegankelijk zijn op de plek waar de PDF gebruikt gaat worden.
-3. **Hoe los ik problemen met niet-functionele links op?**
-   - Controleer bestandspaden, toegankelijkheid en zorg dat rechthoekige coördinaten overeenkomen met zichtbare paginagebieden.
-4. **Is het mogelijk om links te maken die URL's openen in plaats van lokale bestanden?**
-   - Ja, gebruik methoden zoals `CreateWebLink` voor webpagina's.
-5. **Kan ik het uiterlijk van applicatiekoppelingen in PDF's aanpassen?**
-   - Pas het aan door de rechthoekeigenschappen te wijzigen of annotaties te gebruiken.
+**Kan ik applicatiekoppelingen in PDF's insluiten zonder C# te gebruiken?**  
+Ja, Aspose.PDF is ook beschikbaar voor Java en Python.
+
+**Wat zijn de beperkingen van het insluiten van applicatiekoppelingen met Aspose.PDF?**  
+Zorg ervoor dat de doelbestanden of -toepassingen toegankelijk zijn op de plek waar de PDF gebruikt gaat worden.
+
+**Hoe los ik problemen met niet-functionele links op?**  
+Controleer bestandspaden, toegankelijkheid en zorg dat rechthoekige coördinaten overeenkomen met zichtbare paginagebieden.
+
+**Is het mogelijk om links te maken die URL's openen in plaats van lokale bestanden?**  
+Ja, gebruik methoden zoals `CreateWebLink` voor webpagina's.
+
+**Kan ik het uiterlijk van applicatiekoppelingen in PDF's aanpassen?**  
+Pas het aan door de rechthoekeigenschappen te wijzigen of annotaties te gebruiken.
 
 ## Bronnen
 - **Documentatie**: Ontdek handleidingen en API-referenties op [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/).

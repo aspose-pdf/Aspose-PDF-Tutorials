@@ -104,20 +104,21 @@ Das Aktualisieren von PDF-Links mit Aspose.PDF für .NET vereinfacht die Dokumen
 Um die Möglichkeiten weiter zu erkunden, können Sie auch mit anderen von Aspose.PDF angebotenen Funktionen experimentieren, beispielsweise mit dem Hinzufügen von Anmerkungen oder der programmgesteuerten Bearbeitung von PDF-Inhalten.
 
 ## FAQ-Bereich
-1. **Wie lassen sich mehrere Links in einem einzigen Dokument am besten handhaben?**
-   - Durchlaufen Sie alle Anmerkungen auf jeder Seite mithilfe von Schleifen, um effizient auf mehrere Links zuzugreifen und sie zu ändern.
 
-2. **Kann ich auch externe Hyperlinks aktualisieren?**
-   - Ja, Aspose.PDF unterstützt die Aktualisierung sowohl interner als auch externer Hyperlinks in Ihren Dokumenten.
+**Wie lassen sich mehrere Links in einem einzigen Dokument am besten handhaben?**  
+Durchlaufen Sie alle Anmerkungen auf jeder Seite mithilfe von Schleifen, um effizient auf mehrere Links zuzugreifen und sie zu ändern.
 
-3. **Wie behebe ich Probleme mit Link-Updates, die nicht funktionieren?**
-   - Stellen Sie sicher, dass auf die Dokumentstruktur richtig zugegriffen wird und die Seitenzahlen in Ihrer Codelogik korrekt sind.
+**Kann ich auch externe Hyperlinks aktualisieren?**  
+Ja, Aspose.PDF unterstützt die Aktualisierung sowohl interner als auch externer Hyperlinks in Ihren Dokumenten.
 
-4. **Was ist, wenn meine PDF-Datei verschachtelte Anmerkungen enthält?**
-   - Navigieren Sie mithilfe der Methoden von Aspose.PDF vorsichtig durch die Anmerkungsebenen, um zum gewünschten Linkobjekt zu gelangen.
+**Wie behebe ich Probleme mit Link-Updates, die nicht funktionieren?**  
+Stellen Sie sicher, dass auf die Dokumentstruktur richtig zugegriffen wird und die Seitenzahlen in Ihrer Codelogik korrekt sind.
 
-5. **Kann ich diese Bibliothek mit ASP.NET-Anwendungen verwenden?**
-   - Absolut! Aspose.PDF für .NET ist mit verschiedenen .NET-Umgebungen kompatibel, einschließlich ASP.NET-Projekten.
+**Was ist, wenn meine PDF-Datei verschachtelte Anmerkungen enthält?**  
+Navigieren Sie mithilfe der Methoden von Aspose.PDF vorsichtig durch die Anmerkungsebenen, um zum gewünschten Linkobjekt zu gelangen.
+
+**Kann ich diese Bibliothek mit ASP.NET-Anwendungen verwenden?**  
+Absolut! Aspose.PDF für .NET ist mit verschiedenen .NET-Umgebungen kompatibel, einschließlich ASP.NET-Projekten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

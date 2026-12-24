@@ -90,16 +90,22 @@ Para um desempenho ideal:
 Seguindo este guia, você aprendeu a converter formulários XFA em AcroForms usando o Aspose.PDF para Java. Essa habilidade melhora a compatibilidade dos seus PDFs e otimiza os fluxos de trabalho que dependem da manipulação de PDFs.
 **Próximos passos**: Explore outros recursos do Aspose.PDF e considere integrá-los a aplicativos mais amplos, como sistemas automatizados de gerenciamento de documentos ou soluções personalizadas de processamento de dados.
 ## Seção de perguntas frequentes (H2)
-1. **O que é XFA?**
-   - Arquitetura de Formulários XML, uma tecnologia usada em alguns formulários PDF para gerenciar campos de formulário dinamicamente.
-2. **Por que converter XFA para AcroForm?**
-   - Os AcroForms têm suporte mais amplo em diversas plataformas e aplicativos.
-3. **Posso reverter um AcroForm para um formulário XFA?**
-   - Essa conversão não é diretamente reversível; normalmente é um processo unidirecional por questões de compatibilidade.
-4. **Como lidar com problemas de licenciamento com o Aspose.PDF?**
-   - Use a avaliação gratuita para testes iniciais, solicite uma licença temporária para todos os recursos ou compre se precisar a longo prazo.
-5. **Quais são as armadilhas comuns ao usar Aspose.PDF em Java?**
-   - Garanta a instalação correta da versão e gerencie os caminhos dos arquivos cuidadosamente para evitar erros de tempo de execução.
+
+**O que é XFA?**  
+Arquitetura de Formulários XML, uma tecnologia usada em alguns formulários PDF para gerenciar campos de formulário dinamicamente.
+
+**Por que converter XFA para AcroForm?**  
+Os AcroForms têm suporte mais amplo em diversas plataformas e aplicativos.
+
+**Posso reverter um AcroForm para um formulário XFA?**  
+Essa conversão não é diretamente reversível; normalmente é um processo unidirecional por questões de compatibilidade.
+
+**Como lidar com problemas de licenciamento com o Aspose.PDF?**  
+Use a avaliação gratuita para testes iniciais, solicite uma licença temporária para todos os recursos ou compre se precisar a longo prazo.
+
+**Quais são as armadilhas comuns ao usar Aspose.PDF em Java?**  
+Garanta a instalação correta da versão e gerencie os caminhos dos arquivos cuidadosamente para evitar erros de tempo de execução.
+
 ## Recursos
 - **Documentação**: [Referência Java do Aspose PDF](https://reference.aspose.com/pdf/java/)
 - **Download**: [Lançamentos do Aspose PDF para Java](https://releases.aspose.com/pdf/java/)

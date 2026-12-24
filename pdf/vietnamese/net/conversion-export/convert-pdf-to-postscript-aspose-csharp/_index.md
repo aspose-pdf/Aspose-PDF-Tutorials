@@ -152,16 +152,20 @@ Hãy thoải mái tìm hiểu sâu hơn về tài liệu và khám phá thêm nh
 
 ## Phần Câu hỏi thường gặp
 
-1. **File PostScript là gì?**
-   - Tệp PS được sử dụng để in tài liệu chất lượng cao trên các máy in hỗ trợ định dạng này.
-2. **Tôi có thể chuyển đổi nhiều trang cùng lúc không?**
-   - Vâng, thiết lập `printerSettings.Copies` theo số trang bạn muốn xử lý.
-3. **Làm sao để đảm bảo khả năng tương thích với máy in của tôi?**
-   - Hãy đảm bảo trình điều khiển máy in bạn chỉ định đã được cài đặt và được hệ điều hành của bạn hỗ trợ.
-4. **Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**
-   - Kiểm tra đường dẫn tệp, quyền và đảm bảo mọi phụ thuộc được thiết lập chính xác.
-5. **Aspose.PDF có miễn phí sử dụng không?**
-   - Bạn có thể tải xuống phiên bản dùng thử miễn phí cho mục đích thử nghiệm từ [Trang web Aspose](https://releases.aspose.com/pdf/net/).
+**File PostScript là gì?**  
+Tệp PS được sử dụng để in tài liệu chất lượng cao trên các máy in hỗ trợ định dạng này.
+
+**Tôi có thể chuyển đổi nhiều trang cùng lúc không?**  
+Vâng, thiết lập `printerSettings.Copies` theo số trang bạn muốn xử lý.
+
+**Làm sao để đảm bảo khả năng tương thích với máy in của tôi?**  
+Hãy đảm bảo trình điều khiển máy in bạn chỉ định đã được cài đặt và được hệ điều hành của bạn hỗ trợ.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**  
+Kiểm tra đường dẫn tệp, quyền và đảm bảo mọi phụ thuộc được thiết lập chính xác.
+
+**Aspose.PDF có miễn phí sử dụng không?**  
+Bạn có thể tải xuống phiên bản dùng thử miễn phí cho mục đích thử nghiệm từ [Trang web Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

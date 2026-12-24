@@ -154,16 +154,20 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.PDF eller
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett kraftfullt bibliotek för att skapa, modifiera och hantera PDF-filer programmatiskt i .NET-applikationer.
-2. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Bearbeta dokument i mindre omgångar och övervaka minnesanvändningen för att optimera prestandan.
-3. **Kan jag anpassa utseendet på min textstämpel?**
-   - Ja, du kan ställa in teckenstorlek, stil, färg och genomskinlighet för dina textstämplar.
-4. **Finns det stöd för olika språk i sidfoten?**
-   - Aspose.PDF stöder en mängd olika teckenuppsättningar, vilket gör att du kan använda olika språk.
-5. **Vad händer om min sidfot inte är korrekt justerad på alla sidor?**
-   - Dubbelkolla justeringsinställningar och sidmarginaler; se till att dokumentets layout är konsekvent.
+**Vad är Aspose.PDF för .NET?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och hantera PDF-filer programmatiskt i .NET-applikationer.
+
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Bearbeta dokument i mindre omgångar och övervaka minnesanvändningen för att optimera prestandan.
+
+**Kan jag anpassa utseendet på min textstämpel?**  
+Ja, du kan ställa in teckenstorlek, stil, färg och genomskinlighet för dina textstämplar.
+
+**Finns det stöd för olika språk i sidfoten?**  
+Aspose.PDF stöder en mängd olika teckenuppsättningar, vilket gör att du kan använda olika språk.
+
+**Vad händer om min sidfot inte är korrekt justerad på alla sidor?**  
+Dubbelkolla justeringsinställningar och sidmarginaler; se till att dokumentets layout är konsekvent.
 
 ## Resurser
 

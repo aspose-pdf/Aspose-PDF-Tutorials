@@ -128,16 +128,21 @@ Para garantir um desempenho suave ao usar o Aspose.PDF:
 Neste guia, exploramos como adicionar carimbos de página usando o Aspose.PDF para .NET. Seguindo esses passos, você pode aprimorar seus documentos PDF com carimbos ou marcas d'água personalizados, adaptados a páginas específicas. Considere experimentar mais explorando outros recursos do Aspose.PDF, como adicionar cabeçalhos e rodapés ou manipular as configurações de segurança do documento.
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do Aspose.PDF para .NET?**
-   - Ele é usado para criar, editar e converter documentos PDF em um ambiente .NET.
-2. **Como posso garantir que meu carimbo apareça corretamente na página?**
-   - Ajuste o `SetOrigin` coordenadas para posicionar seu carimbo com precisão.
-3. **Posso aplicar carimbos em todas as páginas de um documento?**
-   - Sim, configurando `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **O que devo fazer se meu aplicativo estiver lento ao processar PDFs?**
-   - Verifique o gerenciamento de recursos e considere o processamento assíncrono para grandes operações em lote.
-5. **Como posso obter ajuda com problemas no Aspose.PDF?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para assistência.
+
+**Qual é o uso principal do Aspose.PDF para .NET?**  
+Ele é usado para criar, editar e converter documentos PDF em um ambiente .NET.
+
+**Como posso garantir que meu carimbo apareça corretamente na página?**  
+Ajuste o `SetOrigin` coordenadas para posicionar seu carimbo com precisão.
+
+**Posso aplicar carimbos em todas as páginas de um documento?**  
+Sim, configurando `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**O que devo fazer se meu aplicativo estiver lento ao processar PDFs?**  
+Verifique o gerenciamento de recursos e considere o processamento assíncrono para grandes operações em lote.
+
+**Como posso obter ajuda com problemas no Aspose.PDF?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para assistência.
 
 ## Recursos
 - **Documentação**:Aprofunde-se nos recursos em [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/net/)

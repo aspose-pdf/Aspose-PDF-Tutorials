@@ -160,20 +160,20 @@ Most már megtanultad, hogyan konvertálhatsz PDF oldalakat képekké az Aspose.
 
 ## GYIK szekció (H2)
 
-1. **Konvertálhatok PDF oldalakat más képformátumokba az Aspose.PDF segítségével?**
-   - Igen, PDF oldalakat PNG vagy TIFF formátumba is konvertálhat a `JpegDevice` osztályt a megfelelő eszközosztályhoz.
+**Konvertálhatok PDF oldalakat más képformátumokba az Aspose.PDF segítségével?**  
+Igen, PDF oldalakat PNG vagy TIFF formátumba is konvertálhat a `JpegDevice` osztályt a megfelelő eszközosztályhoz.
 
-2. **Hogyan kezeljem a konvertálás során fellépő hibákat?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek hatékony elkapásához és kezeléséhez.
+**Hogyan kezeljem a konvertálás során fellépő hibákat?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek hatékony elkapásához és kezeléséhez.
 
-3. **Ingyenes az Aspose.PDF kereskedelmi célú felhasználásra?**
-   - Létezik próbaverzió, de kereskedelmi használatra licencet kell vásárolni.
+**Ingyenes az Aspose.PDF kereskedelmi célú felhasználásra?**  
+Létezik próbaverzió, de kereskedelmi használatra licencet kell vásárolni.
 
-4. **Dinamikusan állítható a képminőség és a felbontás?**
-   - Igen, a paraméterek a minőség és a felbontás tekintetében az Ön egyedi igényei szerint állíthatók.
+**Dinamikusan állítható a képminőség és a felbontás?**  
+Igen, a paraméterek a minőség és a felbontás tekintetében az Ön egyedi igényei szerint állíthatók.
 
-5. **Milyen bevált gyakorlatok vannak a memóriakezelésre nagy PDF-ek esetén?**
-   - Használd hatékonyan a streameket, és ha a dokumentumok rendkívül nagyok, érdemes azokat részletekben feldolgozni a memóriahasználat kezelése érdekében.
+**Milyen bevált gyakorlatok vannak a memóriakezelésre nagy PDF-ek esetén?**  
+Használd hatékonyan a streameket, és ha a dokumentumok rendkívül nagyok, érdemes azokat részletekben feldolgozni a memóriahasználat kezelése érdekében.
 
 ## Erőforrás
 

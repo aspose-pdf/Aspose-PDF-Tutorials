@@ -196,14 +196,14 @@ Den här guiden utforskade hur man lägger till bilder i befintliga eller nya PD
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för Java?**
-   - Ett kraftfullt bibliotek för att skapa, manipulera och konvertera PDF-filer i Java-program.
+**Vad är Aspose.PDF för Java?**  
+Ett kraftfullt bibliotek för att skapa, manipulera och konvertera PDF-filer i Java-program.
 
-2. **Kan jag lägga till flera bilder på en enda PDF-sida?**
-   - Ja, genom att upprepa bildinsättningsprocessen med olika koordinater eller på olika sidor i dokumentet.
+**Kan jag lägga till flera bilder på en enda PDF-sida?**  
+Ja, genom att upprepa bildinsättningsprocessen med olika koordinater eller på olika sidor i dokumentet.
 
-3. **Vilka filformat kan läggas till som bilder i PDF-filer med Aspose.PDF?**
-   - Vanliga format som JPEG, PNG och BMP stöds för inbäddning i PDF-dokument.
+**Vilka filformat kan läggas till som bilder i PDF-filer med Aspose.PDF?**  
+Vanliga format som JPEG, PNG och BMP stöds för inbäddning i PDF-dokument.
 
-4. **Hur hanterar jag undantag när jag arbetar med Aspose.PDF?**
-   - Använd try-catch-block för att hantera IOExceptions eller andra undantag som kan uppstå under filoperationer.
+**Hur hanterar jag undantag när jag arbetar med Aspose.PDF?**  
+Använd try-catch-block för att hantera IOExceptions eller andra undantag som kan uppstå under filoperationer.

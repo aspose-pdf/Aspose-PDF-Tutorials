@@ -139,20 +139,20 @@ Bereit, Ihre eigenen PDF-Broschüren zu erstellen? Tauchen Sie ein in die folgen
 
 ## FAQ-Bereich
 
-1. **Was ist eine PDF-Broschüre?**
-   Eine Broschüre organisiert die Seiten eines Dokuments neu, sodass sie problemlos doppelseitig gedruckt, gefaltet und gebunden werden können.
+**Was ist eine PDF-Broschüre?**  
+Eine Broschüre organisiert die Seiten eines Dokuments neu, sodass sie problemlos doppelseitig gedruckt, gefaltet und gebunden werden können.
 
-2. **Kann ich Aspose.PDF kostenlos nutzen?**
-   Ja, Sie können es mit einer kostenlosen Testlizenz ausprobieren.
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, Sie können es mit einer kostenlosen Testlizenz ausprobieren.
 
-3. **Wie verarbeite ich große Dateien in .NET effizient mit Aspose.PDF?**
-   Nutzen Sie Streams zum Lesen und Schreiben von PDFs, ohne die gesamte Datei in den Speicher zu laden.
+**Wie verarbeite ich große Dateien in .NET effizient mit Aspose.PDF?**  
+Nutzen Sie Streams zum Lesen und Schreiben von PDFs, ohne die gesamte Datei in den Speicher zu laden.
 
-4. **Welche Einschränkungen gibt es bei einer kostenlosen Testversion von Aspose.PDF?**
-   Bei kostenlosen Testversionen können die Funktionen oder die Dokumentgröße eingeschränkt sein.
+**Welche Einschränkungen gibt es bei einer kostenlosen Testversion von Aspose.PDF?**  
+Bei kostenlosen Testversionen können die Funktionen oder die Dokumentgröße eingeschränkt sein.
 
-5. **Wie kann ich die Leistung beim Erstellen von PDF-Broschüren optimieren?**
-   Minimieren Sie unnötige Vorgänge, verwenden Sie effiziente Datenstrukturen und verwalten Sie Ressourcen sorgfältig.
+**Wie kann ich die Leistung beim Erstellen von PDF-Broschüren optimieren?**  
+Minimieren Sie unnötige Vorgänge, verwenden Sie effiziente Datenstrukturen und verwalten Sie Ressourcen sorgfältig.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

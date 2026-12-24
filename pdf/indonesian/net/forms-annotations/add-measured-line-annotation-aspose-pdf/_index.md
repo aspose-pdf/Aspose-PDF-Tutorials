@@ -163,20 +163,20 @@ Jelajahi fitur lain yang ditawarkan oleh Aspose.PDF .NET, seperti anotasi teks a
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Anda dapat menggunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet untuk menambahkan Aspose.PDF ke proyek Anda.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Anda dapat menggunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet untuk menambahkan Aspose.PDF ke proyek Anda.
 
-2. **Bisakah saya mengubah satuan pengukuran dalam anotasi?**
-   - Ya, ubah `UnitLabel` milik `Measure.NumberFormat` objek untuk mengatur unit yang berbeda seperti inci (`"in"`), sentimeter (`"cm"`), dll.
+**Bisakah saya mengubah satuan pengukuran dalam anotasi?**  
+Ya, ubah `UnitLabel` milik `Measure.NumberFormat` objek untuk mengatur unit yang berbeda seperti inci (`"in"`), sentimeter (`"cm"`), dll.
 
-3. **Bagaimana jika dokumen saya tidak dimuat dengan benar?**
-   - Verifikasi jalur berkas Anda dan pastikan Aspose.PDF terinstal dengan benar di proyek Anda.
+**Bagaimana jika dokumen saya tidak dimuat dengan benar?**  
+Verifikasi jalur berkas Anda dan pastikan Aspose.PDF terinstal dengan benar di proyek Anda.
 
-4. **Bagaimana cara menyesuaikan gaya garis anotasi?**
-   - Gunakan properti seperti `StartingStyle` Dan `EndingStyle` untuk menyesuaikan bagaimana garis muncul di titik akhirnya.
+**Bagaimana cara menyesuaikan gaya garis anotasi?**  
+Gunakan properti seperti `StartingStyle` Dan `EndingStyle` untuk menyesuaikan bagaimana garis muncul di titik akhirnya.
 
-5. **Apakah ada cara untuk melihat perubahan sebelum menyimpan PDF?**
-   - Aspose.PDF tidak memiliki fitur pratinjau bawaan, tetapi Anda dapat menyimpan versi antara untuk tujuan pengujian.
+**Apakah ada cara untuk melihat perubahan sebelum menyimpan PDF?**  
+Aspose.PDF tidak memiliki fitur pratinjau bawaan, tetapi Anda dapat menyimpan versi antara untuk tujuan pengujian.
 
 ## Sumber daya
 

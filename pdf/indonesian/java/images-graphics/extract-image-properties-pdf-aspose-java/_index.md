@@ -143,16 +143,21 @@ Anda telah mempelajari cara menyiapkan lingkungan Anda dengan Aspose.PDF untuk J
 - Bereksperimenlah dengan berbagai file PDF untuk melihat bagaimana ekstraksi gambar beradaptasi dengan berbagai format.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF?**
-   - Ini adalah pustaka tangguh yang memungkinkan pengembang untuk mengelola dan memanipulasi dokumen PDF secara terprogram dalam Java.
-2. **Bisakah saya mengekstrak properti dari gambar di semua halaman?**
-   - Ya, ulangi sumber daya setiap halaman untuk mengakses gambar secara universal.
-3. **Apakah Aspose.PDF untuk Java gratis digunakan?**
-   - Uji coba gratis tersedia, tetapi lisensi diperlukan untuk fungsionalitas penuh.
-4. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan teknik manajemen aliran dan proses hanya bagian dokumen yang diperlukan.
-5. **Bisakah Aspose.PDF terintegrasi dengan sistem lain?**
-   - Tentu saja! Mendukung berbagai format dan dapat disesuaikan dengan ekosistem perangkat lunak yang lebih luas dengan mudah.
+
+**Apa itu Aspose.PDF?**  
+Ini adalah pustaka tangguh yang memungkinkan pengembang untuk mengelola dan memanipulasi dokumen PDF secara terprogram dalam Java.
+
+**Bisakah saya mengekstrak properti dari gambar di semua halaman?**  
+Ya, ulangi sumber daya setiap halaman untuk mengakses gambar secara universal.
+
+**Apakah Aspose.PDF untuk Java gratis digunakan?**  
+Uji coba gratis tersedia, tetapi lisensi diperlukan untuk fungsionalitas penuh.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan teknik manajemen aliran dan proses hanya bagian dokumen yang diperlukan.
+
+**Bisakah Aspose.PDF terintegrasi dengan sistem lain?**  
+Tentu saja! Mendukung berbagai format dan dapat disesuaikan dengan ekosistem perangkat lunak yang lebih luas dengan mudah.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)

@@ -190,20 +190,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Eksperymentuj z różnymi konfigura
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie pliku Aspose.PDF na platformie .NET?**
-   - Umożliwia programistom tworzenie, modyfikowanie i konwertowanie plików PDF programowo w aplikacjach .NET.
-   
-2. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, dostępna jest bezpłatna wersja próbna z ograniczonymi funkcjami. Możesz również poprosić o tymczasową licencję.
+**Jakie jest główne zastosowanie pliku Aspose.PDF na platformie .NET?**  
+Umożliwia programistom tworzenie, modyfikowanie i konwertowanie plików PDF programowo w aplikacjach .NET.
 
-3. **Jak usunąć wiele pól jednocześnie?**
-   - Dzwonić `RemoveField` Metodę tę należy używać iteracyjnie dla każdego pola, które chcesz usunąć.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, dostępna jest bezpłatna wersja próbna z ograniczonymi funkcjami. Możesz również poprosić o tymczasową licencję.
 
-4. **Co zrobić, jeśli podczas oprawiania lub zapisywania plików PDF wystąpią błędy?**
-   - Upewnij się, że ścieżki plików są poprawne i sprawdź uprawnienia swojego systemu. Zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+**Jak usunąć wiele pól jednocześnie?**  
+Dzwonić `RemoveField` Metodę tę należy używać iteracyjnie dla każdego pola, które chcesz usunąć.
 
-5. **Czy Aspose.PDF sprawnie obsługuje duże pliki?**
-   - Tak, jest zoptymalizowany pod kątem obsługi obszernych dokumentów, jednak należy zawsze monitorować wydajność i wykorzystanie zasobów.
+**Co zrobić, jeśli podczas oprawiania lub zapisywania plików PDF wystąpią błędy?**  
+Upewnij się, że ścieżki plików są poprawne i sprawdź uprawnienia swojego systemu. Zapoznaj się z dokumentacją Aspose, aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+
+**Czy Aspose.PDF sprawnie obsługuje duże pliki?**  
+Tak, jest zoptymalizowany pod kątem obsługi obszernych dokumentów, jednak należy zawsze monitorować wydajność i wykorzystanie zasobów.
 
 ## Zasoby
 

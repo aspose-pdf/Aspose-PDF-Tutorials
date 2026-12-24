@@ -130,16 +130,20 @@ Esplora ulteriori funzionalità di Aspose.PDF sperimentando altre funzionalità 
 
 ## Sezione FAQ
 
-1. **Come posso iniziare a usare Aspose.PDF per .NET?**
-   - Installa il pacchetto tramite NuGet e inizializzalo nel tuo progetto come mostrato sopra.
-2. **Aspose.PDF è in grado di gestire in modo efficiente file PDF di grandi dimensioni?**
-   - Sì, con un'adeguata gestione della memoria e tecniche di elaborazione batch, è possibile gestire efficacemente documenti di grandi dimensioni.
-3. **Esiste un supporto specifico per l'estrazione delle filigrane dalle immagini?**
-   - Sì, è possibile identificare gli artefatti delle immagini in base al loro sottotipo durante il processo di estrazione.
-4. **Quali sono alcuni problemi comuni durante la configurazione di Aspose.PDF?**
-   - Tra i problemi più comuni rientrano percorsi di file errati e configurazioni di licenza mancanti; assicurati che il tuo ambiente sia configurato correttamente.
-5. **Posso estrarre le filigrane da più PDF contemporaneamente?**
-   - Certamente, utilizza i metodi di elaborazione batch forniti da Aspose.PDF per gestire più file contemporaneamente.
+**Come posso iniziare a usare Aspose.PDF per .NET?**  
+Installa il pacchetto tramite NuGet e inizializzalo nel tuo progetto come mostrato sopra.
+
+**Aspose.PDF è in grado di gestire in modo efficiente file PDF di grandi dimensioni?**  
+Sì, con un'adeguata gestione della memoria e tecniche di elaborazione batch, è possibile gestire efficacemente documenti di grandi dimensioni.
+
+**Esiste un supporto specifico per l'estrazione delle filigrane dalle immagini?**  
+Sì, è possibile identificare gli artefatti delle immagini in base al loro sottotipo durante il processo di estrazione.
+
+**Quali sono alcuni problemi comuni durante la configurazione di Aspose.PDF?**  
+Tra i problemi più comuni rientrano percorsi di file errati e configurazioni di licenza mancanti; assicurati che il tuo ambiente sia configurato correttamente.
+
+**Posso estrarre le filigrane da più PDF contemporaneamente?**  
+Certamente, utilizza i metodi di elaborazione batch forniti da Aspose.PDF per gestire più file contemporaneamente.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

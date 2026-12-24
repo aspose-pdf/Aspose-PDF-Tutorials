@@ -144,16 +144,21 @@ En suivant ce tutoriel, vous avez appris à ajouter un tampon d'image au pied de
 Nous vous encourageons à essayer d’implémenter cette solution dans vos projets et à explorer davantage ce qu’Aspose.PDF peut offrir !
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.PDF pour .NET ?**
-   Commencez par installer la bibliothèque via NuGet, puis configurez une licence d’essai si nécessaire.
-2. **Puis-je utiliser n’importe quel fichier image comme tampon ?**
-   Oui, mais assurez-vous qu'il est accessible au chemin spécifié dans votre code.
-3. **Quels sont les problèmes courants lors de l’ajout d’un tampon d’image ?**
-   Des chemins de fichiers incorrects ou des formats d'image non pris en charge peuvent provoquer des erreurs.
-4. **Cette fonctionnalité est-elle disponible pour d’autres langages de programmation ?**
-   Aspose.PDF offre des fonctionnalités similaires sur plusieurs plates-formes, notamment Java et C++.
-5. **Comment mettre à jour ma licence ?**
-   Visite [Achat Aspose](https://purchase.aspose.com/buy) pour gérer ou mettre à niveau votre abonnement.
+
+**Comment démarrer avec Aspose.PDF pour .NET ?**  
+Commencez par installer la bibliothèque via NuGet, puis configurez une licence d’essai si nécessaire.
+
+**Puis-je utiliser n’importe quel fichier image comme tampon ?**  
+Oui, mais assurez-vous qu'il est accessible au chemin spécifié dans votre code.
+
+**Quels sont les problèmes courants lors de l’ajout d’un tampon d’image ?**  
+Des chemins de fichiers incorrects ou des formats d'image non pris en charge peuvent provoquer des erreurs.
+
+**Cette fonctionnalité est-elle disponible pour d’autres langages de programmation ?**  
+Aspose.PDF offre des fonctionnalités similaires sur plusieurs plates-formes, notamment Java et C++.
+
+**Comment mettre à jour ma licence ?**  
+Visite [Achat Aspose](https://purchase.aspose.com/buy) pour gérer ou mettre à niveau votre abonnement.
 
 ## Ressources
 - **Documentation:** [Référence Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

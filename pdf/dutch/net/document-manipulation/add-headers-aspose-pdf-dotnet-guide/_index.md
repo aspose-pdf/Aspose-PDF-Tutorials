@@ -154,16 +154,20 @@ Vervolgens kunt u watermerken of andere soorten stempels toevoegen om uw PDF's v
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Het is een bibliotheek voor het maken, wijzigen en weergeven van PDF-bestanden in .NET-toepassingen.
-2. **Kan ik alleen headers aan specifieke pagina's toevoegen?**
-   - Ja, pas de lus in de implementatiehandleiding aan om specifieke paginanummers te targeten in plaats van alle pagina's.
-3. **Hoe kan ik de koptekst dynamisch wijzigen?**
-   - Wijzig de `TextStamp` initialisatie met een variabele of functie die de gewenste string retourneert.
-4. **Wat als mijn PDF-document met een wachtwoord is beveiligd?**
-   - Gebruik de ontsleutelingsfuncties van Aspose.PDF voordat u headers toevoegt, zoals beschreven in de documentatie.
-5. **Kan ik afbeeldingen in plaats van tekst aan kopteksten toevoegen?**
-   - Absoluut! Gebruik `ImageStamp` om afbeeldingen over uw PDF-pagina's heen te leggen.
+**Wat is Aspose.PDF voor .NET?**  
+Het is een bibliotheek voor het maken, wijzigen en weergeven van PDF-bestanden in .NET-toepassingen.
+
+**Kan ik alleen headers aan specifieke pagina's toevoegen?**  
+Ja, pas de lus in de implementatiehandleiding aan om specifieke paginanummers te targeten in plaats van alle pagina's.
+
+**Hoe kan ik de koptekst dynamisch wijzigen?**  
+Wijzig de `TextStamp` initialisatie met een variabele of functie die de gewenste string retourneert.
+
+**Wat als mijn PDF-document met een wachtwoord is beveiligd?**  
+Gebruik de ontsleutelingsfuncties van Aspose.PDF voordat u headers toevoegt, zoals beschreven in de documentatie.
+
+**Kan ik afbeeldingen in plaats van tekst aan kopteksten toevoegen?**  
+Absoluut! Gebruik `ImageStamp` om afbeeldingen over uw PDF-pagina's heen te leggen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

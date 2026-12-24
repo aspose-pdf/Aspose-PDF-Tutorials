@@ -158,16 +158,21 @@ I den här handledningen har du lärt dig hur du krypterar PDF-filer med Aspose.
 Redo att ta nästa steg? Försök att implementera dessa funktioner i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur ställer jag in en anpassad behörighetsnivå på en krypterad PDF?**
-   - Använda `DocumentPrivilege` för att ange olika åtkomstnivåer, till exempel utskrift eller ändring av innehåll.
-2. **Kan jag kryptera flera PDF-filer samtidigt?**
-   - Ja, du kan loopa igenom kataloger och tillämpa krypteringsprocessen på varje fil.
-3. **Vad händer om mitt program kraschar under kryptering?**
-   - Implementera felhantering för att hantera undantag på ett smidigt sätt och säkerställa dataintegritet.
-4. **Stöder Aspose.PDF andra krypteringsalgoritmer?**
-   - För närvarande stöder den AES 256-bitars kryptering för PDF-filer i .NET-applikationer.
-5. **Hur kan jag testa den krypterade PDF-filen utan att använda ett lösenord?**
-   - Använd ett tillfälligt användar- eller ägarlösenord för att verifiera att behörigheter och åtkomst till innehåll fungerar som förväntat.
+
+**Hur ställer jag in en anpassad behörighetsnivå på en krypterad PDF?**  
+Använda `DocumentPrivilege` för att ange olika åtkomstnivåer, till exempel utskrift eller ändring av innehåll.
+
+**Kan jag kryptera flera PDF-filer samtidigt?**  
+Ja, du kan loopa igenom kataloger och tillämpa krypteringsprocessen på varje fil.
+
+**Vad händer om mitt program kraschar under kryptering?**  
+Implementera felhantering för att hantera undantag på ett smidigt sätt och säkerställa dataintegritet.
+
+**Stöder Aspose.PDF andra krypteringsalgoritmer?**  
+För närvarande stöder den AES 256-bitars kryptering för PDF-filer i .NET-applikationer.
+
+**Hur kan jag testa den krypterade PDF-filen utan att använda ett lösenord?**  
+Använd ett tillfälligt användar- eller ägarlösenord för att verifiera att behörigheter och åtkomst till innehåll fungerar som förväntat.
 
 ## Resurser
 - **Dokumentation**Utforska [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

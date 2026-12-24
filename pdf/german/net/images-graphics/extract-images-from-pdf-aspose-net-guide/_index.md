@@ -152,16 +152,20 @@ Bereit, diese Lösung in einem Projekt zu implementieren? Probieren Sie es aus!
 
 ## FAQ-Bereich
 
-1. **Kann ich mit Aspose.PDF für .NET Bilder aus passwortgeschützten PDFs extrahieren?** 
-   Ja, indem Sie beim Binden des Dokuments das richtige Passwort eingeben.
-2. **In welchen Bildformaten kann ich extrahierte Bilder speichern?** 
-   Sie können je nach Bedarf Formate wie JPEG, PNG usw. angeben.
-3. **Wie gehe ich mit Fehlern während der Extraktion um?** 
-   Implementieren Sie Try-Catch-Blöcke um die Extraktionslogik, um Ausnahmen ordnungsgemäß zu verwalten.
-4. **Ist es möglich, nur bestimmte Seiten zu extrahieren?**
-   Ja, Seitenbereich festlegen mit `pdfExtractor.StartPage` Und `pdfExtractor.EndPage`.
-5. **Was ist, wenn ich andere Medientypen aus einer PDF-Datei extrahieren muss?** 
-   Aspose.PDF unterstützt die Extraktion von Text, Anhängen und mehr. Weitere Einzelheiten finden Sie in der Dokumentation.
+**Kann ich mit Aspose.PDF für .NET Bilder aus passwortgeschützten PDFs extrahieren?**  
+Ja, indem Sie beim Binden des Dokuments das richtige Passwort eingeben.
+
+**In welchen Bildformaten kann ich extrahierte Bilder speichern?**  
+Sie können je nach Bedarf Formate wie JPEG, PNG usw. angeben.
+
+**Wie gehe ich mit Fehlern während der Extraktion um?**  
+Implementieren Sie Try-Catch-Blöcke um die Extraktionslogik, um Ausnahmen ordnungsgemäß zu verwalten.
+
+**Ist es möglich, nur bestimmte Seiten zu extrahieren?**  
+Ja, Seitenbereich festlegen mit `pdfExtractor.StartPage` Und `pdfExtractor.EndPage`.
+
+**Was ist, wenn ich andere Medientypen aus einer PDF-Datei extrahieren muss?**  
+Aspose.PDF unterstützt die Extraktion von Text, Anhängen und mehr. Weitere Einzelheiten finden Sie in der Dokumentation.
 
 ## Ressourcen
 - [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

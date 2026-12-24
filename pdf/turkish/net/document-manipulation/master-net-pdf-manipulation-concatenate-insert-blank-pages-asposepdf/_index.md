@@ -145,20 +145,20 @@ Bu çözümü projelerinize uygulamanızı ve PDF işleme yeteneklerinizi nasıl
 
 ## SSS Bölümü
 
-1. **Aspose.PDF .NET nedir?**
-   - Geliştiricilerin C# veya VB.NET kullanarak PDF belgeleri oluşturmasına, değiştirmesine, dönüştürmesine ve yazdırmasına olanak tanıyan kapsamlı bir kütüphane.
+**Aspose.PDF .NET nedir?**  
+Geliştiricilerin C# veya VB.NET kullanarak PDF belgeleri oluşturmasına, değiştirmesine, dönüştürmesine ve yazdırmasına olanak tanıyan kapsamlı bir kütüphane.
 
-2. **Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
-   - Parçalar halinde işleme ve asenkron yöntemlerden yararlanma gibi hafızayı verimli kullanan teknikleri kullanın.
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
+Parçalar halinde işleme ve asenkron yöntemlerden yararlanma gibi hafızayı verimli kullanan teknikleri kullanın.
 
-3. **Aspose.PDF'yi lisans olmadan ticari amaçlarla kullanabilir miyim?**
-   - Ücretsiz deneme sürümü mevcut, ancak ticari kullanım için geçici bir lisans satın almanız veya edinmeniz gerekiyor.
+**Aspose.PDF'yi lisans olmadan ticari amaçlarla kullanabilir miyim?**  
+Ücretsiz deneme sürümü mevcut, ancak ticari kullanım için geçici bir lisans satın almanız veya edinmeniz gerekiyor.
 
-4. **PDF'leri birleştirirken birden fazla boş sayfa eklemek mümkün müdür?**
-   - Evet, çok sayfalı boş bir belgenin yolunu belirtin veya `Concatenate` yöntemi farklı boş dosyalarla sırayla uygulayın.
+**PDF'leri birleştirirken birden fazla boş sayfa eklemek mümkün müdür?**  
+Evet, çok sayfalı boş bir belgenin yolunu belirtin veya `Concatenate` yöntemi farklı boş dosyalarla sırayla uygulayın.
 
-5. **.NET için Aspose.PDF'e alternatifler nelerdir?**
-   - iTextSharp ve PdfSharp gibi kütüphaneler benzer işlevler sunar ancak özellikler ve lisanslama koşulları açısından farklılık gösterebilir.
+**.NET için Aspose.PDF'e alternatifler nelerdir?**  
+iTextSharp ve PdfSharp gibi kütüphaneler benzer işlevler sunar ancak özellikler ve lisanslama koşulları açısından farklılık gösterebilir.
 
 ## Kaynaklar
 

@@ -173,16 +173,21 @@ Artık çeşitli yöntemlerle Aspose.PDF for .NET kullanarak PDF'lere sayfa sonl
 Daha fazla keşif için Aspose.PDF'nin sunduğu metin çıkarma, form doldurma ve belge dönüştürme gibi özelliklerin tam yelpazesini daha derinlemesine incelemeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - NuGet Paket Yöneticisi üzerinden veya yukarıda verilen CLI komutlarını kullanarak kurulumunu yapabilirsiniz.
-2. **Tek seferde birden fazla sayfa sonu ekleyebilir miyim?**
-   - Evet, bir dizi belirtebilirsiniz `PdfFileEditor.PageBreak` birden fazla sayfa sonu eklemek için nesneler.
-3. **Sayfa sonu için belirtilen konum geçersizse ne olur?**
-   - Eğer pozisyon belgenin uzunluğunu aşarsa, Aspose.PDF hata vermeden bunu zarif bir şekilde halledecektir; ancak pozisyonları program aracılığıyla doğrulamak en iyi uygulamadır.
-4. **Aspose.PDF .NET'i kullanmak için herhangi bir lisansa ihtiyaç var mı?**
-   - Ücretsiz deneme sürümüyle kullanabilirsiniz ancak bazı özelliklerin tam işlevselliğe sahip olması için satın almanız veya geçici lisans edinmeniz gerekebilir.
-5. **Sayfa sonları eklerken büyük PDF dosyalarını nasıl işlerim?**
-   - Büyük belgeler için, gerektiğinde akışları kullanarak ve parçalar halinde işleyerek verimli bellek yönetimini sağlayın.
+
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+NuGet Paket Yöneticisi üzerinden veya yukarıda verilen CLI komutlarını kullanarak kurulumunu yapabilirsiniz.
+
+**Tek seferde birden fazla sayfa sonu ekleyebilir miyim?**  
+Evet, bir dizi belirtebilirsiniz `PdfFileEditor.PageBreak` birden fazla sayfa sonu eklemek için nesneler.
+
+**Sayfa sonu için belirtilen konum geçersizse ne olur?**  
+Eğer pozisyon belgenin uzunluğunu aşarsa, Aspose.PDF hata vermeden bunu zarif bir şekilde halledecektir; ancak pozisyonları program aracılığıyla doğrulamak en iyi uygulamadır.
+
+**Aspose.PDF .NET'i kullanmak için herhangi bir lisansa ihtiyaç var mı?**  
+Ücretsiz deneme sürümüyle kullanabilirsiniz ancak bazı özelliklerin tam işlevselliğe sahip olması için satın almanız veya geçici lisans edinmeniz gerekebilir.
+
+**Sayfa sonları eklerken büyük PDF dosyalarını nasıl işlerim?**  
+Büyük belgeler için, gerektiğinde akışları kullanarak ve parçalar halinde işleyerek verimli bellek yönetimini sağlayın.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

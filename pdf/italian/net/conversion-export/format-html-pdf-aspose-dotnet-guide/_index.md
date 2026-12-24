@@ -97,16 +97,22 @@ Hai imparato a formattare le stringhe HTML nei tuoi documenti PDF utilizzando As
 - Integra questa funzionalità nelle tue applicazioni esistenti e testane il potenziale.
 **Chiamata all'azione:** Esegui questi passaggi oggi stesso per scoprire come Aspose.PDF può migliorare le tue capacità di gestione dei PDF!
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una libreria solida che consente agli sviluppatori di creare, modificare e convertire file PDF all'interno delle applicazioni .NET.
-2. **Come faccio a installare Aspose.PDF nel mio progetto?**
-   - Per aggiungerlo alla soluzione, utilizza NuGet Package Manager o i comandi .NET CLI forniti sopra.
-3. **Posso usare font personalizzati con HtmlFragment?**
-   - Sì, a condizione che siano accessibili sul tuo sistema e correttamente referenziati utilizzando `FontRepository.FindFont()`.
-4. **Quali sono gli errori più comuni nella formattazione dell'HTML nei PDF?**
-   - Tag HTML o proprietà CSS non supportati potrebbero non essere visualizzati correttamente. Consulta la documentazione di Aspose.PDF per le funzionalità supportate.
-5. **L'utilizzo di Aspose.PDF ha un costo?**
-   - È disponibile una prova gratuita, ma per l'utilizzo in produzione è richiesta una licenza. Si consiglia di acquistare una licenza temporanea o completa da [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).
+
+**Che cos'è Aspose.PDF per .NET?**  
+Una libreria solida che consente agli sviluppatori di creare, modificare e convertire file PDF all'interno delle applicazioni .NET.
+
+**Come faccio a installare Aspose.PDF nel mio progetto?**  
+Per aggiungerlo alla soluzione, utilizza NuGet Package Manager o i comandi .NET CLI forniti sopra.
+
+**Posso usare font personalizzati con HtmlFragment?**  
+Sì, a condizione che siano accessibili sul tuo sistema e correttamente referenziati utilizzando `FontRepository.FindFont()`.
+
+**Quali sono gli errori più comuni nella formattazione dell'HTML nei PDF?**  
+Tag HTML o proprietà CSS non supportati potrebbero non essere visualizzati correttamente. Consulta la documentazione di Aspose.PDF per le funzionalità supportate.
+
+**L'utilizzo di Aspose.PDF ha un costo?**  
+È disponibile una prova gratuita, ma per l'utilizzo in produzione è richiesta una licenza. Si consiglia di acquistare una licenza temporanea o completa da [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).
+
 ## Risorse
 - **Documentazione:** [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Scaricamento:** [Ultime uscite](https://releases.aspose.com/pdf/net/)

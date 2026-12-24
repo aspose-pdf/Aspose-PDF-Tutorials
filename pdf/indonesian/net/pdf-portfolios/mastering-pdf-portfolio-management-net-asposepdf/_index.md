@@ -153,16 +153,21 @@ Dalam tutorial ini, kami telah mengeksplorasi bagaimana Aspose.PDF untuk .NET da
 Siap untuk mempraktikkan pengetahuan ini? Cobalah hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF for .NET digunakan?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
-2. **Bagaimana cara menghapus file tertentu dari portofolio PDF, bukan semuanya?**
-   - Memanfaatkan `Delete(String name)` metode pada objek koleksi dengan nama file sebagai argumen.
-3. **Bisakah Aspose.PDF untuk .NET menangani portofolio PDF besar secara efisien?**
-   - Ya, dioptimalkan untuk mengelola koleksi yang banyak sekalipun secara efektif.
-4. **Apa sajakah alternatif Aspose.PDF untuk mengelola PDF dalam aplikasi .NET?**
-   - Pustaka seperti iTextSharp dan PdfSharp menawarkan fungsionalitas serupa tetapi dengan rangkaian fitur berbeda.
-5. **Bagaimana cara memecahkan masalah saat menggunakan Aspose.PDF di aplikasi saya?**
-   - Periksa [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan atau lihat dokumentasi terperinci yang tersedia di situs mereka.
+
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
+
+**Bagaimana cara menghapus file tertentu dari portofolio PDF, bukan semuanya?**  
+Memanfaatkan `Delete(String name)` metode pada objek koleksi dengan nama file sebagai argumen.
+
+**Bisakah Aspose.PDF untuk .NET menangani portofolio PDF besar secara efisien?**  
+Ya, dioptimalkan untuk mengelola koleksi yang banyak sekalipun secara efektif.
+
+**Apa sajakah alternatif Aspose.PDF untuk mengelola PDF dalam aplikasi .NET?**  
+Pustaka seperti iTextSharp dan PdfSharp menawarkan fungsionalitas serupa tetapi dengan rangkaian fitur berbeda.
+
+**Bagaimana cara memecahkan masalah saat menggunakan Aspose.PDF di aplikasi saya?**  
+Periksa [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan atau lihat dokumentasi terperinci yang tersedia di situs mereka.
 
 ## Sumber daya
 - **Dokumentasi:** Panduan lengkap dan referensi API dapat ditemukan di [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/).

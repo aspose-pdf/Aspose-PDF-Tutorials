@@ -142,16 +142,21 @@ Ya aprendió a convertir archivos EPUB a PDF con la potente biblioteca Aspose.PD
 ## Sección de preguntas frecuentes
 
 ### Preguntas frecuentes:
-1. **¿Cuál es el uso principal de convertir EPUB a PDF?**
-   - Hacer que los libros electrónicos sean más accesibles en diferentes plataformas donde los archivos PDF sean ampliamente compatibles.
-2. **¿Puedo convertir varios archivos a la vez usando Aspose.PDF?**
-   - Sí, puede recorrer varios archivos EPUB y aplicar la misma lógica de conversión para el procesamiento por lotes.
-3. **¿Qué debo hacer si ocurre un error durante la conversión?**
-   - Revise su código de manejo de excepciones para comprender el problema específico y resolverlo en consecuencia.
-4. **¿Existe alguna limitación con la versión de prueba gratuita de Aspose.PDF?**
-   - La prueba gratuita puede incluir algunas restricciones de uso, así que considere una licencia temporal o completa para funciones ampliadas.
-5. **¿Cómo puedo optimizar el rendimiento de conversión en una aplicación .NET?**
-   - Utilice prácticas de codificación eficientes y administre bien los recursos para garantizar un procesamiento sin problemas.
+
+**¿Cuál es el uso principal de convertir EPUB a PDF?**  
+Hacer que los libros electrónicos sean más accesibles en diferentes plataformas donde los archivos PDF sean ampliamente compatibles.
+
+**¿Puedo convertir varios archivos a la vez usando Aspose.PDF?**  
+Sí, puede recorrer varios archivos EPUB y aplicar la misma lógica de conversión para el procesamiento por lotes.
+
+**¿Qué debo hacer si ocurre un error durante la conversión?**  
+Revise su código de manejo de excepciones para comprender el problema específico y resolverlo en consecuencia.
+
+**¿Existe alguna limitación con la versión de prueba gratuita de Aspose.PDF?**  
+La prueba gratuita puede incluir algunas restricciones de uso, así que considere una licencia temporal o completa para funciones ampliadas.
+
+**¿Cómo puedo optimizar el rendimiento de conversión en una aplicación .NET?**  
+Utilice prácticas de codificación eficientes y administre bien los recursos para garantizar un procesamiento sin problemas.
 
 ## Recursos
 - **Documentación**:Explora más en [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/).

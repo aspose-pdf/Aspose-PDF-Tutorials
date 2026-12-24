@@ -149,16 +149,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   - Sử dụng `Document`'S `setPassword(String password)` phương pháp trước khi tải tài liệu.
-2. **Tôi có thể trích xuất các trang không liền kề không?**
-   - Có, hãy tạo một tài liệu mới và thêm từng trang đã chọn.
-3. **Có thể lưu các trang đã trích xuất ở nhiều định dạng khác nhau không?**
-   - Aspose.PDF hỗ trợ lưu tài liệu ở nhiều định dạng khác nhau như XPS hoặc hình ảnh.
-4. **Tôi phải làm gì nếu gặp phải vấn đề về hiệu suất?**
-   - Tối ưu hóa mã của bạn để chỉ xử lý các trang cần thiết và quản lý bộ nhớ hiệu quả.
-5. **Tính năng này có thể tích hợp vào ứng dụng web không?**
-   - Hoàn toàn có thể! Bạn có thể triển khai Aspose.PDF như một phần của dịch vụ phụ trợ trong các ứng dụng web dựa trên Java.
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Sử dụng `Document`'S `setPassword(String password)` phương pháp trước khi tải tài liệu.
+
+**Tôi có thể trích xuất các trang không liền kề không?**  
+Có, hãy tạo một tài liệu mới và thêm từng trang đã chọn.
+
+**Có thể lưu các trang đã trích xuất ở nhiều định dạng khác nhau không?**  
+Aspose.PDF hỗ trợ lưu tài liệu ở nhiều định dạng khác nhau như XPS hoặc hình ảnh.
+
+**Tôi phải làm gì nếu gặp phải vấn đề về hiệu suất?**  
+Tối ưu hóa mã của bạn để chỉ xử lý các trang cần thiết và quản lý bộ nhớ hiệu quả.
+
+**Tính năng này có thể tích hợp vào ứng dụng web không?**  
+Hoàn toàn có thể! Bạn có thể triển khai Aspose.PDF như một phần của dịch vụ phụ trợ trong các ứng dụng web dựa trên Java.
 
 ## Tài nguyên
 

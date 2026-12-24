@@ -150,16 +150,21 @@ Az útmutató követésével megtanultad, hogyan ágyazhatsz be betűtípusokat 
 Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket még ma a projektjeidben!
 
 ## GYIK szekció
-1. **Mi a betűtípus-beágyazás, és miért fontos a PDF-ek esetében?**
-   - A betűtípus-beágyazás biztosítja, hogy a szöveg egységesen jelenjen meg a különböző eszközökön azáltal, hogy a betűtípus-adatokat a PDF-fájlba foglalja.
-2. **Beágyazhatok csak bizonyos betűtípusokat az összes helyett?**
-   - Igen, igényeid alapján kiválaszthatod, hogy mely betűtípusokat szeretnéd beágyazni.
-3. **Hogyan kezeli az Aspose.PDF a betűtípusok beágyazásának licencelését?**
-   - Az Aspose különféle licencelési lehetőségeket kínál, beleértve az ingyenes próbaverziókat és az ideiglenes licenceket értékelési célokra.
-4. **Milyen gyakori problémák merülhetnek fel betűtípusok beágyazásakor?**
-   - Gyakori problémák lehetnek a helytelen betűtípus-útvonalak vagy a nem támogatott betűtípus-formátumok. Győződjön meg arról, hogy a PDF-útvonalak és betűtípusfájlok elérhetők és támogatottak az Aspose.PDF által.
-5. **Automatizálhatom a betűtípusok több dokumentumba való beágyazásának folyamatát?**
-   - Igen, ezt a folyamatot szkriptelheted az Aspose.PDF API-jával a kötegelt feldolgozás hatékony kezeléséhez.
+
+**Mi a betűtípus-beágyazás, és miért fontos a PDF-ek esetében?**  
+A betűtípus-beágyazás biztosítja, hogy a szöveg egységesen jelenjen meg a különböző eszközökön azáltal, hogy a betűtípus-adatokat a PDF-fájlba foglalja.
+
+**Beágyazhatok csak bizonyos betűtípusokat az összes helyett?**  
+Igen, igényeid alapján kiválaszthatod, hogy mely betűtípusokat szeretnéd beágyazni.
+
+**Hogyan kezeli az Aspose.PDF a betűtípusok beágyazásának licencelését?**  
+Az Aspose különféle licencelési lehetőségeket kínál, beleértve az ingyenes próbaverziókat és az ideiglenes licenceket értékelési célokra.
+
+**Milyen gyakori problémák merülhetnek fel betűtípusok beágyazásakor?**  
+Gyakori problémák lehetnek a helytelen betűtípus-útvonalak vagy a nem támogatott betűtípus-formátumok. Győződjön meg arról, hogy a PDF-útvonalak és betűtípusfájlok elérhetők és támogatottak az Aspose.PDF által.
+
+**Automatizálhatom a betűtípusok több dokumentumba való beágyazásának folyamatát?**  
+Igen, ezt a folyamatot szkriptelheted az Aspose.PDF API-jával a kötegelt feldolgozás hatékony kezeléséhez.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

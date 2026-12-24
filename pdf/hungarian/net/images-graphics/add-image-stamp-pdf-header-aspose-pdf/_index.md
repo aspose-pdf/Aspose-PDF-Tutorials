@@ -151,16 +151,21 @@ Nagy PDF-ek esetén a teljesítmény optimalizálása a következőkkel lehetsé
 Megtanultad, hogyan adhatsz hozzá egyéni képbélyegzőket a PDF-fejlécekhez az Aspose.PDF for .NET segítségével. A könyvtár beállításától kezdve a fájlelérési utak megvalósításán és kezelésén át készen állsz arra, hogy professzionális részletekkel gazdagítsd PDF-eidet. Legközelebb érdemes lehet további funkciókat is felfedezni, például a PDF-ek egyesítését vagy titkosítását.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy könyvtár PDF dokumentumok .NET alkalmazásokban történő kezeléséhez.
-2. **Hogyan adhatok hozzá képes bélyegzőt egy adott oldalhoz az összes oldal helyett?**
-   - Hozzáférés a kívánthoz `Page` tárgy innen `pdfDocument.Pages` és alkalmazza `AddStamp`.
-3. **Használhatom az Aspose.PDF-et kereskedelmi célokra?**
-   - Igen, megvásárolt vagy ideiglenes licenccel.
-4. **Milyen képformátumokat támogat az ImageStamp?**
-   - A támogatott formátumok közé tartozik a JPEG, PNG, BMP stb.
-5. **Hogyan oldhatom meg a fájlelérési útvonal hibáit dokumentumok mentésekor?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár létezik, és az elérési utak megfelelően vannak beállítva.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy könyvtár PDF dokumentumok .NET alkalmazásokban történő kezeléséhez.
+
+**Hogyan adhatok hozzá képes bélyegzőt egy adott oldalhoz az összes oldal helyett?**  
+Hozzáférés a kívánthoz `Page` tárgy innen `pdfDocument.Pages` és alkalmazza `AddStamp`.
+
+**Használhatom az Aspose.PDF-et kereskedelmi célokra?**  
+Igen, megvásárolt vagy ideiglenes licenccel.
+
+**Milyen képformátumokat támogat az ImageStamp?**  
+A támogatott formátumok közé tartozik a JPEG, PNG, BMP stb.
+
+**Hogyan oldhatom meg a fájlelérési útvonal hibáit dokumentumok mentésekor?**  
+Győződjön meg arról, hogy a kimeneti könyvtár létezik, és az elérési utak megfelelően vannak beállítva.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

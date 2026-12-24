@@ -116,16 +116,21 @@ Agora você aprendeu a atualizar as dimensões de páginas em PDF usando o Aspos
 **Próximos passos:** Considere explorar recursos mais avançados do Aspose.PDF, como mesclar documentos ou adicionar marcas d'água, para aprimorar seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **Qual é o tamanho da página A4 em pontos?**
-   - As dimensões do A4 são 842,4 x 597,6 pontos (largura x altura).
-2. **Posso atualizar várias páginas de uma vez com o Aspose.PDF?**
-   - Sim, itere sobre `PageCollection` para modificar várias páginas.
-3. **Como lidar com arquivos PDF grandes de forma eficiente no .NET?**
-   - Use técnicas de eficiência de memória e processamento em lote.
-4. **O que devo fazer se minha licença estiver expirando em breve?**
-   - Renove sua licença do Aspose.PDF para continuar usando todos os recursos sem limitações.
-5. **Esse método pode ser usado para tamanhos que não sejam A4?**
-   - Com certeza, ajuste o `SetPageSize` parâmetros conforme necessário para diferentes dimensões.
+
+**Qual é o tamanho da página A4 em pontos?**  
+As dimensões do A4 são 842,4 x 597,6 pontos (largura x altura).
+
+**Posso atualizar várias páginas de uma vez com o Aspose.PDF?**  
+Sim, itere sobre `PageCollection` para modificar várias páginas.
+
+**Como lidar com arquivos PDF grandes de forma eficiente no .NET?**  
+Use técnicas de eficiência de memória e processamento em lote.
+
+**O que devo fazer se minha licença estiver expirando em breve?**  
+Renove sua licença do Aspose.PDF para continuar usando todos os recursos sem limitações.
+
+**Esse método pode ser usado para tamanhos que não sejam A4?**  
+Com certeza, ajuste o `SetPageSize` parâmetros conforme necessário para diferentes dimensões.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

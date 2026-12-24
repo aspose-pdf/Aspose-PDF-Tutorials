@@ -157,20 +157,21 @@ Artık etiketli bir PDF'nin nasıl oluşturulacağını öğrendiniz **Java içi
 Daha derinlere dalmaya hazır mısınız? Aşağıdaki kaynaklarımıza göz atın!
 
 ## SSS Bölümü
-1. **Etiketli PDF nedir?**
-   Etiketli PDF, daha iyi erişilebilirlik ve gezinme için mantıksal bir etiket yapısı kullanır.
-   
-2. **Belgelerimin erişilebilir olduğundan nasıl emin olabilirim?**
-   Etiketleri etkili bir şekilde kullanın, dil özelliklerini ayarlayın ve görseller için alternatif metin ekleyin.
 
-3. **Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**
-   Evet, uygun bellek yönetimi ve kaynak optimizasyon teknikleriyle.
+**Etiketli PDF nedir?**  
+Etiketli PDF, daha iyi erişilebilirlik ve gezinme için mantıksal bir etiket yapısı kullanır.
 
-4. **Aspose.PDF ile hangi Java sürümleri uyumludur?**
-   JDK 8 veya üzeri önerilir.
+**Belgelerimin erişilebilir olduğundan nasıl emin olabilirim?**  
+Etiketleri etkili bir şekilde kullanın, dil özelliklerini ayarlayın ve görseller için alternatif metin ekleyin.
 
-5. **Daha fazla örnek ve dokümanı nerede bulabilirim?**
-   Ziyaret edin [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/java/).
+**Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**  
+Evet, uygun bellek yönetimi ve kaynak optimizasyon teknikleriyle.
+
+**Aspose.PDF ile hangi Java sürümleri uyumludur?**  
+JDK 8 veya üzeri önerilir.
+
+**Daha fazla örnek ve dokümanı nerede bulabilirim?**  
+Ziyaret edin [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/java/).
 
 ## Kaynaklar
 - **Belgeleme**: [Java Belgeleri için Aspose PDF](https://reference.aspose.com/pdf/java/)

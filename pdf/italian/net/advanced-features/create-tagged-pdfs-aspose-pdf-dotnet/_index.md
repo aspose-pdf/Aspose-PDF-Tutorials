@@ -153,16 +153,21 @@ Esplora ulteriori funzionalità di Aspose.PDF sperimentando altri tipi di conten
 Pronti a provarlo? Mettete in pratica ciò che avete imparato oggi e iniziate a creare PDF più accessibili!
 
 ## Sezione FAQ
-1. **Che cosa è un PDF taggato?**
-   - Un PDF taggato include elementi strutturati che forniscono informazioni semantiche sul contenuto, migliorando l'accessibilità per gli screen reader.
-2. **Come posso ottenere una prova gratuita di Aspose.PDF?**
-   - Scarica la versione di prova da [Pagina di rilascio di Aspose](https://releases.aspose.com/pdf/net/).
-3. **Posso usare Aspose.PDF con .NET Core?**
-   - Sì, Aspose.PDF supporta le applicazioni .NET Core.
-4. **A cosa servono i testi alternativi nei PDF?**
-   - I testi alternativi forniscono descrizioni di immagini e illustrazioni, agevolando gli utenti ipovedenti che utilizzano lettori di schermo.
-5. **Dove posso ottenere assistenza se riscontro problemi con Aspose.PDF?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/pdf/10) per il supporto e la guida della comunità.
+
+**Che cosa è un PDF taggato?**  
+Un PDF taggato include elementi strutturati che forniscono informazioni semantiche sul contenuto, migliorando l'accessibilità per gli screen reader.
+
+**Come posso ottenere una prova gratuita di Aspose.PDF?**  
+Scarica la versione di prova da [Pagina di rilascio di Aspose](https://releases.aspose.com/pdf/net/).
+
+**Posso usare Aspose.PDF con .NET Core?**  
+Sì, Aspose.PDF supporta le applicazioni .NET Core.
+
+**A cosa servono i testi alternativi nei PDF?**  
+I testi alternativi forniscono descrizioni di immagini e illustrazioni, agevolando gli utenti ipovedenti che utilizzano lettori di schermo.
+
+**Dove posso ottenere assistenza se riscontro problemi con Aspose.PDF?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/pdf/10) per il supporto e la guida della comunità.
 
 ## Risorse
 - **Documentazione**: Accedi alle guide complete su [Documentazione di Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

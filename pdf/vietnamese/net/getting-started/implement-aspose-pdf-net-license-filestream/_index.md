@@ -156,20 +156,20 @@ Sẵn sàng nâng cao kỹ năng thao tác PDF .NET của bạn lên một tầm
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao để khắc phục sự cố nếu giấy phép của tôi không được công nhận?**
-   - Đảm bảo đường dẫn tệp chính xác và có thể truy cập được, đồng thời kiểm tra xem giấy phép có hết hạn hay bị hỏng không.
+**Tôi phải làm sao để khắc phục sự cố nếu giấy phép của tôi không được công nhận?**  
+Đảm bảo đường dẫn tệp chính xác và có thể truy cập được, đồng thời kiểm tra xem giấy phép có hết hạn hay bị hỏng không.
 
-2. **Tôi có thể sử dụng giấy phép tạm thời cho mục đích phát triển không?**
-   - Có, Aspose cung cấp tùy chọn cấp phép tạm thời dành riêng cho các bản dùng thử phát triển.
+**Tôi có thể sử dụng giấy phép tạm thời cho mục đích phát triển không?**  
+Có, Aspose cung cấp tùy chọn cấp phép tạm thời dành riêng cho các bản dùng thử phát triển.
 
-3. **Lợi ích của việc sử dụng FileStream để thiết lập giấy phép là gì?**
-   - Nó cung cấp tính linh hoạt trong việc quản lý các tệp cấp phép trực tiếp trong cơ sở mã của bạn, hữu ích cho các đường dẫn tệp động hoặc môi trường bảo mật.
+**Lợi ích của việc sử dụng FileStream để thiết lập giấy phép là gì?**  
+Nó cung cấp tính linh hoạt trong việc quản lý các tệp cấp phép trực tiếp trong cơ sở mã của bạn, hữu ích cho các đường dẫn tệp động hoặc môi trường bảo mật.
 
-4. **Có giới hạn số lượng giấy phép tôi có thể mua cho Aspose.PDF .NET không?**
-   - Không có giới hạn cố hữu; bạn có thể mua nhiều giấy phép tùy theo nhu cầu cho các dự án hoặc nhóm khác nhau.
+**Có giới hạn số lượng giấy phép tôi có thể mua cho Aspose.PDF .NET không?**  
+Không có giới hạn cố hữu; bạn có thể mua nhiều giấy phép tùy theo nhu cầu cho các dự án hoặc nhóm khác nhau.
 
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.PDF .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.PDF .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 

@@ -156,20 +156,20 @@ Bu bilgiyi eyleme geçirmeye hazır mısınız? Bunu bugün gerçek bir dünya p
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - Geliştiricilerin C# dilinde programlı olarak PDF dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan güçlü bir kütüphane.
+**Aspose.PDF for .NET nedir?**  
+Geliştiricilerin C# dilinde programlı olarak PDF dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan güçlü bir kütüphane.
 
-2. **Birden fazla yer imini aynı anda silebilir miyim?**
-   - API, yer imlerini başlığa göre tek tek silmeyi destekler. Birkaçını kaldırmanız gerekiyorsa başlıklar arasında yinelemeyi düşünün.
+**Birden fazla yer imini aynı anda silebilir miyim?**  
+API, yer imlerini başlığa göre tek tek silmeyi destekler. Birkaçını kaldırmanız gerekiyorsa başlıklar arasında yinelemeyi düşünün.
 
-3. **Aspose.PDF'i kullanmak ücretsiz mi?**
-   - Ücretsiz denemeyle başlayabilir ve daha sonra ihtiyaçlarınıza bağlı olarak geçici veya tam lisansı seçebilirsiniz.
+**Aspose.PDF'i kullanmak ücretsiz mi?**  
+Ücretsiz denemeyle başlayabilir ve daha sonra ihtiyaçlarınıza bağlı olarak geçici veya tam lisansı seçebilirsiniz.
 
-4. **Yer imlerini silerken istisnaları nasıl ele alırım?**
-   - Dosya erişim sorunları veya bozuk belgeler gibi hataları zarif bir şekilde yönetmek için PDF işlemlerinizin etrafına try-catch blokları uygulayın.
+**Yer imlerini silerken istisnaları nasıl ele alırım?**  
+Dosya erişim sorunları veya bozuk belgeler gibi hataları zarif bir şekilde yönetmek için PDF işlemlerinizin etrafına try-catch blokları uygulayın.
 
-5. **Bu yöntem ticari uygulamalarda kullanılabilir mi?**
-   - Evet, ancak değerlendirme sınırlamaları olmaksızın tam ticari kullanım için satın alınmış bir lisansa ihtiyaç vardır.
+**Bu yöntem ticari uygulamalarda kullanılabilir mi?**  
+Evet, ancak değerlendirme sınırlamaları olmaksızın tam ticari kullanım için satın alınmış bir lisansa ihtiyaç vardır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

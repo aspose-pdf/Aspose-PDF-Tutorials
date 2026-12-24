@@ -150,16 +150,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak używać Aspose.PDF .NET, aby z
 **Następne kroki**:Eksperymentuj z dodatkowymi funkcjami oferowanymi przez Aspose.PDF, takimi jak tworzenie formularzy lub podpisy cyfrowe, aby jeszcze bardziej rozszerzyć możliwości przetwarzania dokumentów.
 
 ## Sekcja FAQ
-1. **Jak ustawić język pliku PDF za pomocą Aspose.PDF?**
-   - Używać `SetLanguage("en-US")` na `ITaggedContent` obiekt.
-2. **Czy mogę dodać wiele sekcji do jednego dokumentu PDF?**
-   - Tak, twórz i dodawaj wiele `SectElement` obiekty do elementu głównego.
-3. **Do czego służą niestandardowe tagi w pliku Aspose.PDF?**
-   - Definiują role semantyczne w obrębie treści, wspomagając narzędzia ułatwiające dostęp.
-4. **Czy można zapisywać pliki PDF ze szczegółowymi metadanymi za pomocą Aspose.PDF?**
-   - Tak, przed zapisaniem dokumentu możesz ustawić różne właściwości metadanych.
-5. **Czy mogę używać Aspose.PDF w projekcie komercyjnym?**
-   - Oczywiście, ale upewnij się, że posiadasz odpowiednią licencję na użytkowanie komercyjne.
+
+**Jak ustawić język pliku PDF za pomocą Aspose.PDF?**  
+Używać `SetLanguage("en-US")` na `ITaggedContent` obiekt.
+
+**Czy mogę dodać wiele sekcji do jednego dokumentu PDF?**  
+Tak, twórz i dodawaj wiele `SectElement` obiekty do elementu głównego.
+
+**Do czego służą niestandardowe tagi w pliku Aspose.PDF?**  
+Definiują role semantyczne w obrębie treści, wspomagając narzędzia ułatwiające dostęp.
+
+**Czy można zapisywać pliki PDF ze szczegółowymi metadanymi za pomocą Aspose.PDF?**  
+Tak, przed zapisaniem dokumentu możesz ustawić różne właściwości metadanych.
+
+**Czy mogę używać Aspose.PDF w projekcie komercyjnym?**  
+Oczywiście, ale upewnij się, że posiadasz odpowiednią licencję na użytkowanie komercyjne.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

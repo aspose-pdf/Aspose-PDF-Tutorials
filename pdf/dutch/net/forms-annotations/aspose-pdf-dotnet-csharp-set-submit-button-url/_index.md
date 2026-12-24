@@ -145,16 +145,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een URL voor een verzendkn
 Voor meer informatie kunt u zich ook verdiepen in de andere functionaliteiten van Aspose.PDF, zoals het invullen van formulieren of het beheren van aantekeningen.
 
 ## FAQ-sectie
-1. **Wat is het doel van het instellen van een URL voor een verzendknop in een PDF?**
-   - Het automatiseert het indieningsproces voor formulieren die in PDF's zijn ingesloten.
-2. **Kan ik deze functie met elke PDF-editor gebruiken?**
-   - Voor deze specifieke implementatie is Aspose.PDF voor .NET vereist.
-3. **Hoe los ik het probleem op als mijn verzendknop niet werkt?**
-   - Controleer de veldnaam en de URL-indeling en controleer de netwerkconnectiviteit.
-4. **Is er een limiet aan het aantal inzendingen per document?**
-   - Er zijn geen inherente beperkingen, maar er kunnen server-side beperkingen van toepassing zijn.
-5. **Kan deze functie worden geïntegreerd met andere systemen, zoals CRM-software?**
-   - Ja, door de verzend-URL te configureren naar het API-eindpunt van uw CRM.
+
+**Wat is het doel van het instellen van een URL voor een verzendknop in een PDF?**  
+Het automatiseert het indieningsproces voor formulieren die in PDF's zijn ingesloten.
+
+**Kan ik deze functie met elke PDF-editor gebruiken?**  
+Voor deze specifieke implementatie is Aspose.PDF voor .NET vereist.
+
+**Hoe los ik het probleem op als mijn verzendknop niet werkt?**  
+Controleer de veldnaam en de URL-indeling en controleer de netwerkconnectiviteit.
+
+**Is er een limiet aan het aantal inzendingen per document?**  
+Er zijn geen inherente beperkingen, maar er kunnen server-side beperkingen van toepassing zijn.
+
+**Kan deze functie worden geïntegreerd met andere systemen, zoals CRM-software?**  
+Ja, door de verzend-URL te configureren naar het API-eindpunt van uw CRM.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

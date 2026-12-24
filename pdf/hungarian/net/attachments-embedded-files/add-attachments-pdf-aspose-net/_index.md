@@ -129,20 +129,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatsz mellékleteket PDF-
 A következő lépések közé tartozik más dokumentummanipulációkkal való kísérletezés és az Aspose.PDF által kínált fejlett funkciók feltárása.
 
 ## GYIK szekció
-1. **Hogyan adhatok hozzá több mellékletet egyetlen PDF-hez?**
-   - Használd a `AddDocumentAttachment` metódust iteratívan alkalmazza minden csatolni kívánt fájlra.
 
-2. **Csatolhatok fájlokat közvetlenül URL-címekről?**
-   - Először töltse le a tartalmat egy helyi adatfolyamba vagy fájlba, mielőtt csatolná.
+**Hogyan adhatok hozzá több mellékletet egyetlen PDF-hez?**  
+Használd a `AddDocumentAttachment` metódust iteratívan alkalmazza minden csatolni kívánt fájlra.
 
-3. **Milyen típusú fájlok csatolhatók PDF-hez az Aspose.PDF segítségével?**
-   - Bármilyen fájltípus csatolható, amennyiben azt az operációs rendszer és a .NET környezet támogatja.
+**Csatolhatok fájlokat közvetlenül URL-címekről?**  
+Először töltse le a tartalmat egy helyi adatfolyamba vagy fájlba, mielőtt csatolná.
 
-4. **Van méretkorlát az Aspose.PDF mellékleteinek?**
-   - Bár nincs konkrét korlát, a gyakorlati korlátok, mint például a lemezterület és a memória, irányíthatják a használt mellékletek méretét.
+**Milyen típusú fájlok csatolhatók PDF-hez az Aspose.PDF segítségével?**  
+Bármilyen fájltípus csatolható, amennyiben azt az operációs rendszer és a .NET környezet támogatja.
 
-5. **Hogyan távolíthatok el egy mellékletet egy PDF-ből az Aspose.PDF segítségével?**
-   - Használd a `PdfContentEditor` osztály a dokumentum megnyitásához és meghívásához `RemoveAttachments()` az összes melléklet törléséhez, vagy egy adott melléklet név szerinti megadásához.
+**Van méretkorlát az Aspose.PDF mellékleteinek?**  
+Bár nincs konkrét korlát, a gyakorlati korlátok, mint például a lemezterület és a memória, irányíthatják a használt mellékletek méretét.
+
+**Hogyan távolíthatok el egy mellékletet egy PDF-ből az Aspose.PDF segítségével?**  
+Használd a `PdfContentEditor` osztály a dokumentum megnyitásához és meghívásához `RemoveAttachments()` az összes melléklet törléséhez, vagy egy adott melléklet név szerinti megadásához.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

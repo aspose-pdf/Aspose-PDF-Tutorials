@@ -171,16 +171,21 @@ Most már láthatta, hogyan használhatja ki az Aspose.PDF for .NET erejét dina
 - Automatizálja a generálási folyamatot ütemezett feladatok vagy szolgáltatások használatával.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy könyvtár, amely megkönnyíti a PDF dokumentumok létrehozását, módosítását és kezelését .NET alkalmazásokban.
-2. **Hogyan kezeljem hatékonyan a nagy adattáblákat?**
-   - Fontolja meg az adatok darabokban történő feldolgozását, vagy a .NET által biztosított memóriahatékony technikák használatát.
-3. **Testreszabhatom a PDF táblázat megjelenését?**
-   - Igen, az Aspose.PDF részletes testreszabást tesz lehetővé, beleértve a szegélyeket, színeket és betűtípusokat.
-4. **Lehet képeket hozzáadni egy Aspose.PDF-fel létrehozott PDF-hez?**
-   - Abszolút! Az Aspose.PDF támogatja a képek egyszerű beágyazását a dokumentumokba.
-5. **Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**
-   - Ingyenes próbaverzióval kezdheted, szerezhetsz be ideiglenes licencet, vagy vásárolhatsz előfizetést hosszú távú használatra.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy könyvtár, amely megkönnyíti a PDF dokumentumok létrehozását, módosítását és kezelését .NET alkalmazásokban.
+
+**Hogyan kezeljem hatékonyan a nagy adattáblákat?**  
+Fontolja meg az adatok darabokban történő feldolgozását, vagy a .NET által biztosított memóriahatékony technikák használatát.
+
+**Testreszabhatom a PDF táblázat megjelenését?**  
+Igen, az Aspose.PDF részletes testreszabást tesz lehetővé, beleértve a szegélyeket, színeket és betűtípusokat.
+
+**Lehet képeket hozzáadni egy Aspose.PDF-fel létrehozott PDF-hez?**  
+Abszolút! Az Aspose.PDF támogatja a képek egyszerű beágyazását a dokumentumokba.
+
+**Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**  
+Ingyenes próbaverzióval kezdheted, szerezhetsz be ideiglenes licencet, vagy vásárolhatsz előfizetést hosszú távú használatra.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

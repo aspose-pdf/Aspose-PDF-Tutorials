@@ -133,16 +133,21 @@ Nu har du kunskapen om hur du lägger till anteckningar för filbilagor i PDF-fi
 För att fortsätta utforska, överväg att integrera den här lösningen med andra system eller experimentera med ytterligare annoteringstyper som tillhandahålls av Aspose.PDF. Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för mer insikter.
 
 ## FAQ-sektion
-1. **Vad är syftet med annoteringar för filbilagor i PDF-filer?**
-   - De gör det möjligt att bädda in kompletterande filer direkt i ett dokument, vilket förbättrar användbarhet och sammanhang.
-2. **Hur kan jag anpassa ikonen som används för filbilagor?**
-   - Ange en ikontyp vid anrop `CreateFileAttachment`Alternativen inkluderar bland annat "Gems".
-3. **Kan jag bifoga flera filer till en enda PDF-sida?**
-   - Ja, genom att upprepa processen för att skapa annoteringar med olika parametrar.
-4. **Vilka är några vanliga problem när man använder Aspose.PDF för .NET?**
-   - Felaktiga filsökvägar och inkompatibla biblioteksversioner kan orsaka fel.
-5. **Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**
-   - Tänk på minneshanteringsmetoder och optimera din kod för att hantera stora filer smidigt.
+
+**Vad är syftet med annoteringar för filbilagor i PDF-filer?**  
+De gör det möjligt att bädda in kompletterande filer direkt i ett dokument, vilket förbättrar användbarhet och sammanhang.
+
+**Hur kan jag anpassa ikonen som används för filbilagor?**  
+Ange en ikontyp vid anrop `CreateFileAttachment`Alternativen inkluderar bland annat "Gems".
+
+**Kan jag bifoga flera filer till en enda PDF-sida?**  
+Ja, genom att upprepa processen för att skapa annoteringar med olika parametrar.
+
+**Vilka är några vanliga problem när man använder Aspose.PDF för .NET?**  
+Felaktiga filsökvägar och inkompatibla biblioteksversioner kan orsaka fel.
+
+**Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**  
+Tänk på minneshanteringsmetoder och optimera din kod för att hantera stora filer smidigt.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/pdf/net/)

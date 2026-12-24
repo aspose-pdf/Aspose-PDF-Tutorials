@@ -130,16 +130,20 @@ Als nächsten Schritt können Sie sich eingehender mit den anderen Funktionen vo
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck der Erstellung von PDF-Dokumentlinks?**
-   - Um die Benutzernavigation in großen Dokumenten zu verbessern.
-2. **Kann ich mit Aspose.PDF auf externe URLs verlinken?**
-   - Ja, Sie können Hyperlinks zu Webseiten und anderen PDFs erstellen.
-3. **Wie gehe ich mit Ausnahmen um, wenn ich mit PDF-Dateien in Aspose.PDF arbeite?**
-   - Verwenden Sie Try-Catch-Blöcke, um Fehler im Zusammenhang mit Dateizugriffen oder ungültigen Parametern zu verwalten.
-4. **Ist es möglich, das Erscheinungsbild von Links in einer PDF-Datei anzupassen?**
-   - Ja, Sie können Linkfarben und -stile mithilfe zusätzlicher Konfigurationsoptionen ändern.
-5. **Welche häufigen Probleme treten beim Erstellen von Dokumentlinks in Aspose.PDF auf?**
-   - Zu den häufigsten Problemen zählen falsche Rechteckabmessungen und Pfadfehler.
+**Was ist der Hauptzweck der Erstellung von PDF-Dokumentlinks?**  
+Um die Benutzernavigation in großen Dokumenten zu verbessern.
+
+**Kann ich mit Aspose.PDF auf externe URLs verlinken?**  
+Ja, Sie können Hyperlinks zu Webseiten und anderen PDFs erstellen.
+
+**Wie gehe ich mit Ausnahmen um, wenn ich mit PDF-Dateien in Aspose.PDF arbeite?**  
+Verwenden Sie Try-Catch-Blöcke, um Fehler im Zusammenhang mit Dateizugriffen oder ungültigen Parametern zu verwalten.
+
+**Ist es möglich, das Erscheinungsbild von Links in einer PDF-Datei anzupassen?**  
+Ja, Sie können Linkfarben und -stile mithilfe zusätzlicher Konfigurationsoptionen ändern.
+
+**Welche häufigen Probleme treten beim Erstellen von Dokumentlinks in Aspose.PDF auf?**  
+Zu den häufigsten Problemen zählen falsche Rechteckabmessungen und Pfadfehler.
 
 ## Ressourcen
 Zur weiteren Erkundung und detaillierten Dokumentation:

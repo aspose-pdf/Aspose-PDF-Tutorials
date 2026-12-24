@@ -129,20 +129,21 @@ En este tutorial, exploramos cómo agregar archivos adjuntos a archivos PDF con 
 Los próximos pasos incluyen experimentar con otras manipulaciones de documentos y explorar las capacidades avanzadas que ofrece Aspose.PDF.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo agregar varios archivos adjuntos a un solo PDF?**
-   - Utilice el `AddDocumentAttachment` método iterativamente para cada archivo que desee adjuntar.
 
-2. **¿Puedo adjuntar archivos desde URL directamente?**
-   - Primero, descargue el contenido en un stream o archivo localmente antes de adjuntarlo.
+**¿Cómo puedo agregar varios archivos adjuntos a un solo PDF?**  
+Utilice el `AddDocumentAttachment` método iterativamente para cada archivo que desee adjuntar.
 
-3. **¿Qué tipos de archivos se pueden adjuntar a un PDF con Aspose.PDF?**
-   - Se puede adjuntar cualquier tipo de archivo siempre que sea compatible con su sistema operativo y entorno .NET.
+**¿Puedo adjuntar archivos desde URL directamente?**  
+Primero, descargue el contenido en un stream o archivo localmente antes de adjuntarlo.
 
-4. **¿Existe un límite de tamaño para los archivos adjuntos en Aspose.PDF?**
-   - Si bien no existe un límite específico, las restricciones prácticas, como el espacio en disco y la memoria, deben guiar los tamaños de archivos adjuntos que utilice.
+**¿Qué tipos de archivos se pueden adjuntar a un PDF con Aspose.PDF?**  
+Se puede adjuntar cualquier tipo de archivo siempre que sea compatible con su sistema operativo y entorno .NET.
 
-5. **¿Cómo puedo eliminar un archivo adjunto de un PDF usando Aspose.PDF?**
-   - Utilice el `PdfContentEditor` Clase para abrir el documento y llamar `RemoveAttachments()` para borrar todos los archivos adjuntos o especificar uno en particular por nombre.
+**¿Existe un límite de tamaño para los archivos adjuntos en Aspose.PDF?**  
+Si bien no existe un límite específico, las restricciones prácticas, como el espacio en disco y la memoria, deben guiar los tamaños de archivos adjuntos que utilice.
+
+**¿Cómo puedo eliminar un archivo adjunto de un PDF usando Aspose.PDF?**  
+Utilice el `PdfContentEditor` Clase para abrir el documento y llamar `RemoveAttachments()` para borrar todos los archivos adjuntos o especificar uno en particular por nombre.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

@@ -148,16 +148,21 @@ Pronti a trasformare la gestione dei PDF? Provate a implementare queste soluzion
 
 ## Sezione FAQ
 ### Domande frequenti
-1. **Come faccio a impostare un campo di testo come facoltativo anziché obbligatorio?**
-   - Utilizzo `PropertyFlag.Optional` quando si imposta l'attributo del campo.
-2. **Posso applicare queste tecniche nelle applicazioni ASP.NET?**
-   - Assolutamente sì! Aspose.PDF è compatibile con le applicazioni web.
-3. **Cosa succede se il mio PDF contiene campi esistenti che devono essere modificati?**
-   - Carica il documento e usalo `FormEditor` per modificare i campi esistenti come dimostrato sopra.
-4. **Come posso gestire gli errori durante l'impostazione degli attributi dei campi?**
-   - Implementa blocchi try-catch nel tuo codice per una gestione affidabile degli errori.
-5. **Esiste un limite al numero di campi che posso aggiungere a un PDF?**
-   - Sebbene non venga imposto alcun limite esplicito, le prestazioni potrebbero peggiorare in caso di manipolazione eccessiva dei campi.
+
+**Come faccio a impostare un campo di testo come facoltativo anziché obbligatorio?**  
+Utilizzo `PropertyFlag.Optional` quando si imposta l'attributo del campo.
+
+**Posso applicare queste tecniche nelle applicazioni ASP.NET?**  
+Assolutamente sì! Aspose.PDF è compatibile con le applicazioni web.
+
+**Cosa succede se il mio PDF contiene campi esistenti che devono essere modificati?**  
+Carica il documento e usalo `FormEditor` per modificare i campi esistenti come dimostrato sopra.
+
+**Come posso gestire gli errori durante l'impostazione degli attributi dei campi?**  
+Implementa blocchi try-catch nel tuo codice per una gestione affidabile degli errori.
+
+**Esiste un limite al numero di campi che posso aggiungere a un PDF?**  
+Sebbene non venga imposto alcun limite esplicito, le prestazioni potrebbero peggiorare in caso di manipolazione eccessiva dei campi.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

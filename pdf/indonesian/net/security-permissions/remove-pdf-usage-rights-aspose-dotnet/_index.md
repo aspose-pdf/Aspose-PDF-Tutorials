@@ -131,20 +131,20 @@ Siap untuk melangkah lebih jauh? Bereksperimenlah dengan fungsi lain dan integra
 
 ## Bagian FAQ
 
-1. **Apa hak penggunaan dalam PDF?**
-   - Hak penggunaan mengontrol bagaimana dokumen dapat diakses dan digunakan. Hak ini membatasi tindakan seperti pencetakan atau penyuntingan.
+**Apa hak penggunaan dalam PDF?**  
+Hak penggunaan mengontrol bagaimana dokumen dapat diakses dan digunakan. Hak ini membatasi tindakan seperti pencetakan atau penyuntingan.
 
-2. **Bisakah saya menghapus semua jenis batasan dari PDF menggunakan Aspose.PDF?**
-   - Ya, Aspose.PDF memungkinkan Anda mengubah berbagai batasan, termasuk hak penggunaan.
+**Bisakah saya menghapus semua jenis batasan dari PDF menggunakan Aspose.PDF?**  
+Ya, Aspose.PDF memungkinkan Anda mengubah berbagai batasan, termasuk hak penggunaan.
 
-3. **Apakah mungkin untuk mengajukan kembali hak penggunaan setelah pencabutan?**
-   - Meskipun fokus di sini adalah pada penghapusan hak, Aspose.PDF juga mendukung penerapan pembatasan baru jika diperlukan.
+**Apakah mungkin untuk mengajukan kembali hak penggunaan setelah pencabutan?**  
+Meskipun fokus di sini adalah pada penghapusan hak, Aspose.PDF juga mendukung penerapan pembatasan baru jika diperlukan.
 
-4. **Bagaimana Aspose.PDF menangani PDF terenkripsi?**
-   - Aspose.PDF dapat mendekripsi dan memodifikasi dokumen terenkripsi, asalkan Anda memiliki izin atau kata sandi yang diperlukan.
+**Bagaimana Aspose.PDF menangani PDF terenkripsi?**  
+Aspose.PDF dapat mendekripsi dan memodifikasi dokumen terenkripsi, asalkan Anda memiliki izin atau kata sandi yang diperlukan.
 
-5. **Dapatkah saya menggunakan Aspose.PDF dengan aplikasi cloud?**
-   - Ya, Aspose menawarkan solusi cloud yang terintegrasi dengan pustaka .NET mereka untuk dukungan aplikasi yang lebih luas.
+**Dapatkah saya menggunakan Aspose.PDF dengan aplikasi cloud?**  
+Ya, Aspose menawarkan solusi cloud yang terintegrasi dengan pustaka .NET mereka untuk dukungan aplikasi yang lebih luas.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

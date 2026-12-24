@@ -143,16 +143,20 @@ Başlamaya hazır mısınız? Bu çözümü bugün uygulamanıza uygulayın!
 
 ## SSS Bölümü
 
-1. **Dönüştürme sırasında büyük PDF dosyalarını nasıl işlerim?**
-   - Sayfaları tek tek işleyin ve nesneleri hemen ortadan kaldırarak bellek kullanımını optimize edin.
-2. **Aspose.PDF ile birden fazla PDF'yi aynı anda dönüştürebilir miyim?**
-   - Evet, toplu işlem dönüştürmeleri için dosya koleksiyonları arasında yineleme yapın.
-3. **Çıktı PNG resimleri çok büyük olursa ne olur?**
-   - Daha küçük boyutlar için DPI ayarlarını düşürün veya dönüştürme sonrası görüntü dosyalarını sıkıştırın.
-4. **Sabit bir indeks yerine sayfaları dinamik olarak seçmek mümkün müdür?**
-   - Kesinlikle, döngü `document.Pages` ve belirli sayfaları seçmek için koşullar uygulayın.
-5. **Dosya erişim hatalarını nasıl giderebilirim?**
-   - Dosya izinlerini kontrol edin ve yolların kodunuzda doğru şekilde belirtildiğinden emin olun.
+**Dönüştürme sırasında büyük PDF dosyalarını nasıl işlerim?**  
+Sayfaları tek tek işleyin ve nesneleri hemen ortadan kaldırarak bellek kullanımını optimize edin.
+
+**Aspose.PDF ile birden fazla PDF'yi aynı anda dönüştürebilir miyim?**  
+Evet, toplu işlem dönüştürmeleri için dosya koleksiyonları arasında yineleme yapın.
+
+**Çıktı PNG resimleri çok büyük olursa ne olur?**  
+Daha küçük boyutlar için DPI ayarlarını düşürün veya dönüştürme sonrası görüntü dosyalarını sıkıştırın.
+
+**Sabit bir indeks yerine sayfaları dinamik olarak seçmek mümkün müdür?**  
+Kesinlikle, döngü `document.Pages` ve belirli sayfaları seçmek için koşullar uygulayın.
+
+**Dosya erişim hatalarını nasıl giderebilirim?**  
+Dosya izinlerini kontrol edin ve yolların kodunuzda doğru şekilde belirtildiğinden emin olun.
 
 ## Kaynaklar
 

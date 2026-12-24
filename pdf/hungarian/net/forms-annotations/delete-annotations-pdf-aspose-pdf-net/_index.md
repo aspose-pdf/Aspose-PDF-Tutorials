@@ -121,20 +121,20 @@ Készen állsz mélyebbre merülni? Alkalmazd ezeket a technikákat a következ�
 
 ## GYIK szekció
 
-1. **Hogyan törölhetem az összes megjegyzést egy oldalról?**
-   - Használat `Annotations.Delete()` index nélkül, amely eltávolítaná az összes megjegyzést az adott oldalon.
+**Hogyan törölhetem az összes megjegyzést egy oldalról?**  
+Használat `Annotations.Delete()` index nélkül, amely eltávolítaná az összes megjegyzést az adott oldalon.
 
-2. **Használhatom az Aspose.PDF for .NET fájlt más programozási nyelvekkel?**
-   - Az Aspose.PDF elsősorban .NET-re készült, de hasonló könyvtárak léteznek Java és C++ nyelvekhez is.
+**Használhatom az Aspose.PDF for .NET fájlt más programozási nyelvekkel?**  
+Az Aspose.PDF elsősorban .NET-re készült, de hasonló könyvtárak léteznek Java és C++ nyelvekhez is.
 
-3. **Lehetséges bizonyos típusú megjegyzéseket törölni?**
-   - Igen, a megjegyzéseket típus szerint szűrheti olyan tulajdonságok használatával, mint például `AnnotationType`.
+**Lehetséges bizonyos típusú megjegyzéseket törölni?**  
+Igen, a megjegyzéseket típus szerint szűrheti olyan tulajdonságok használatával, mint például `AnnotationType`.
 
-4. **Mi van, ha licencelési problémába ütközöm az Aspose.PDF fájllal?**
-   - Győződjön meg arról, hogy a licence megfelelően van konfigurálva a projektben; konzultáljon [Aspose támogatás](https://forum.aspose.com/c/pdf/10) segítségért.
+**Mi van, ha licencelési problémába ütközöm az Aspose.PDF fájllal?**  
+Győződjön meg arról, hogy a licence megfelelően van konfigurálva a projektben; konzultáljon [Aspose támogatás](https://forum.aspose.com/c/pdf/10) segítségért.
 
-5. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Fontolja meg a fájlkezelés és a memóriahasználat optimalizálását a korábban tárgyaltak szerint.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Fontolja meg a fájlkezelés és a memóriahasználat optimalizálását a korábban tárgyaltak szerint.
 
 ## Erőforrás
 - **Dokumentáció**További információkért látogasson el a következő oldalra: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

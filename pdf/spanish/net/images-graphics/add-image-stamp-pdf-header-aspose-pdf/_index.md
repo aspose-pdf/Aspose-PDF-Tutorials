@@ -151,16 +151,21 @@ Para archivos PDF de gran tamaño, optimice el rendimiento mediante lo siguiente
 Has aprendido a añadir sellos de imagen personalizados a los encabezados de tus PDF con Aspose.PDF para .NET. Desde la configuración de la biblioteca hasta la implementación y gestión de rutas de archivo, estás listo para empezar a mejorar tus PDF con toques profesionales. A continuación, explora más funciones como la fusión o el cifrado de PDF.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca para manipular documentos PDF en aplicaciones .NET.
-2. **¿Cómo puedo agregar un sello de imagen a una página específica en lugar de a todas las páginas?**
-   - Acceda al deseado `Page` objeto de `pdfDocument.Pages` y aplicar `AddStamp`.
-3. **¿Puedo utilizar Aspose.PDF para fines comerciales?**
-   - Sí, con licencia comprada o temporal.
-4. **¿Qué formatos de imagen admite ImageStamp?**
-   - Se admiten formatos como JPEG, PNG, BMP, etc.
-5. **¿Cómo resuelvo errores de ruta de archivo al guardar documentos?**
-   - Asegúrese de que el directorio de salida exista y que las rutas estén configuradas correctamente.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca para manipular documentos PDF en aplicaciones .NET.
+
+**¿Cómo puedo agregar un sello de imagen a una página específica en lugar de a todas las páginas?**  
+Acceda al deseado `Page` objeto de `pdfDocument.Pages` y aplicar `AddStamp`.
+
+**¿Puedo utilizar Aspose.PDF para fines comerciales?**  
+Sí, con licencia comprada o temporal.
+
+**¿Qué formatos de imagen admite ImageStamp?**  
+Se admiten formatos como JPEG, PNG, BMP, etc.
+
+**¿Cómo resuelvo errores de ruta de archivo al guardar documentos?**  
+Asegúrese de que el directorio de salida exista y que las rutas estén configuradas correctamente.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

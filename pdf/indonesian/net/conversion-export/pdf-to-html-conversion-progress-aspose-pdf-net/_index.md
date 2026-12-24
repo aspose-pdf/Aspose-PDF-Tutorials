@@ -165,20 +165,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi dokumen PD
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
 
-2. **Bisakah saya mengonversi beberapa PDF secara bersamaan?**
-   - Ya, dengan mengelola tugas-tugas asinkron atau memproses berkas secara batch.
+**Bisakah saya mengonversi beberapa PDF secara bersamaan?**  
+Ya, dengan mengelola tugas-tugas asinkron atau memproses berkas secara batch.
 
-3. **Bagaimana cara menangani kesalahan selama konversi?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian secara efektif.
+**Bagaimana cara menangani kesalahan selama konversi?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian secara efektif.
 
-4. **Apakah Aspose.PDF memerlukan lisensi?**
-   - Lisensi sementara atau penuh diperlukan untuk fitur yang diperluas di luar versi uji coba.
+**Apakah Aspose.PDF memerlukan lisensi?**  
+Lisensi sementara atau penuh diperlukan untuk fitur yang diperluas di luar versi uji coba.
 
-5. **Format file apa yang dapat dikonversi ke HTML menggunakan Aspose.PDF?**
-   - Terutama PDF, tetapi juga mendukung jenis dokumen lain dengan konfigurasi tambahan.
+**Format file apa yang dapat dikonversi ke HTML menggunakan Aspose.PDF?**  
+Terutama PDF, tetapi juga mendukung jenis dokumen lain dengan konfigurasi tambahan.
 
 ## Sumber daya
 

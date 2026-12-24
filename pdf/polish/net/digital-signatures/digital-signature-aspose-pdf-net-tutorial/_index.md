@@ -141,16 +141,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak cyfrowo podpisywać pliki PDF z
 
 ## Sekcja FAQ
 
-1. **Co to jest PKCS#1?**
-   - Kryptograficzny standard bezpiecznego tworzenia podpisów.
-2. **Jak mogę uzyskać bezpłatną wersję próbną Aspose.PDF?**
-   - Odwiedź [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/) strona na ich stronie internetowej.
-3. **Czy mogę podpisać kilka stron na raz?**
-   - Tak, możesz określić różne szczegóły podpisu dla każdej strony.
-4. **Co zrobić, jeśli mój podpis cyfrowy nie jest wyświetlany prawidłowo?**
-   - Sprawdź ustawienia prostokątów i ścieżki obrazów.
-5. **Jak bezpieczny jest proces podpisywania plików Aspose.PDF?**
-   - Wykorzystuje standardowe w branży metody szyfrowania, co gwarantuje wysoki poziom bezpieczeństwa.
+**Co to jest PKCS#1?**  
+Kryptograficzny standard bezpiecznego tworzenia podpisów.
+
+**Jak mogę uzyskać bezpłatną wersję próbną Aspose.PDF?**  
+Odwiedź [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/) strona na ich stronie internetowej.
+
+**Czy mogę podpisać kilka stron na raz?**  
+Tak, możesz określić różne szczegóły podpisu dla każdej strony.
+
+**Co zrobić, jeśli mój podpis cyfrowy nie jest wyświetlany prawidłowo?**  
+Sprawdź ustawienia prostokątów i ścieżki obrazów.
+
+**Jak bezpieczny jest proces podpisywania plików Aspose.PDF?**  
+Wykorzystuje standardowe w branży metody szyfrowania, co gwarantuje wysoki poziom bezpieczeństwa.
 
 ## Zasoby
 

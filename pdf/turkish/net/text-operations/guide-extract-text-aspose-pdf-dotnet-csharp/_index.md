@@ -130,16 +130,21 @@ Aspose.PDF for .NET kullanarak PDF belgelerinden metin çıkarma temellerinde us
 Bu çözümü projelerinizde uygulamanızı öneririz. Sorularınız varsa, destek forumları aracılığıyla bize ulaşmaktan çekinmeyin.
 
 ## SSS Bölümü
-1. **Çok sayfalı PDF metin ayıklama işlemini nasıl yaparım?**
-   - Kullanmak `ExtractText()` Gerekirse her sayfa için yöntemi yinelemeli olarak çalıştırın veya örnekte gösterildiği gibi Aspose.PDF'nin bunu dahili olarak yönetmesine izin verin.
-2. **Şifreyle korunan PDF'lerden metin çıkarabilir miyim?**
-   - Evet, korumalı dosyalardan metni çözmek ve çıkarmak için Aspose.PDF tarafından sağlanan yöntemleri kullanarak parolalar belirleyin.
-3. **Metin çıkarmak için Aspose.PDF'e alternatifler nelerdir?**
-   - iTextSharp veya PdfFocus gibi kütüphaneler PDF düzenleme yetenekleri sunar, ancak Aspose.PDF sağlamlığı ve desteğiyle ünlüdür.
-4. **Aspose.PDF kullanarak uygulamamın performansını nasıl artırabilirim?**
-   - Belleği etkili bir şekilde yöneterek ve mümkün olduğunda asenkron işlemeyi göz önünde bulundurarak optimize edin.
-5. **Aspose.PDF'in ücretsiz bir sürümü var mı?**
-   - 30 günlük sınırlı bir deneme sürümü mevcut olup, genişletilmiş değerlendirme için geçici lisans seçeneği de mevcuttur.
+
+**Çok sayfalı PDF metin ayıklama işlemini nasıl yaparım?**  
+Kullanmak `ExtractText()` Gerekirse her sayfa için yöntemi yinelemeli olarak çalıştırın veya örnekte gösterildiği gibi Aspose.PDF'nin bunu dahili olarak yönetmesine izin verin.
+
+**Şifreyle korunan PDF'lerden metin çıkarabilir miyim?**  
+Evet, korumalı dosyalardan metni çözmek ve çıkarmak için Aspose.PDF tarafından sağlanan yöntemleri kullanarak parolalar belirleyin.
+
+**Metin çıkarmak için Aspose.PDF'e alternatifler nelerdir?**  
+iTextSharp veya PdfFocus gibi kütüphaneler PDF düzenleme yetenekleri sunar, ancak Aspose.PDF sağlamlığı ve desteğiyle ünlüdür.
+
+**Aspose.PDF kullanarak uygulamamın performansını nasıl artırabilirim?**  
+Belleği etkili bir şekilde yöneterek ve mümkün olduğunda asenkron işlemeyi göz önünde bulundurarak optimize edin.
+
+**Aspose.PDF'in ücretsiz bir sürümü var mı?**  
+30 günlük sınırlı bir deneme sürümü mevcut olup, genişletilmiş değerlendirme için geçici lisans seçeneği de mevcuttur.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

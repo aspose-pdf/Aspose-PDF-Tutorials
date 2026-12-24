@@ -113,16 +113,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak wyłączyć komp
 Poznaj więcej funkcji Aspose.PDF, eksperymentując z różnymi konfiguracjami lub integrując go z większymi projektami.
 
 ## Sekcja FAQ
-1. **Czy mogę użyć tej metody do ponownej kompresji zasobów?**
-   - Tak, włącz kompresję, ustawiając właściwość kodowania z powrotem na wartość domyślną.
-2. **Czy istnieje ograniczenie rozmiaru osadzonych plików?**
-   - Ostrożnie zarządzaj rozmiarami plików PDF; duże rozmiary mogą mieć wpływ na wydajność.
-3. **Co zrobić, jeżeli napotkam wyjątek IOException?**
-   - Upewnij się, że wszystkie ścieżki są poprawne i odpowiednio obsługuj wyjątki w swoim kodzie.
-4. **Czy potrzebuję licencji na każdą funkcję?**
-   - Niektóre funkcje mogą wymagać licencji. Więcej szczegółów można znaleźć w dokumentacji Aspose.
-5. **Czy mogę stosować tę metodę w przypadku plików innych niż tekstowe?**
-   - Tak, każdy typ pliku można osadzić bez kompresji, stosując to samo podejście.
+
+**Czy mogę użyć tej metody do ponownej kompresji zasobów?**  
+Tak, włącz kompresję, ustawiając właściwość kodowania z powrotem na wartość domyślną.
+
+**Czy istnieje ograniczenie rozmiaru osadzonych plików?**  
+Ostrożnie zarządzaj rozmiarami plików PDF; duże rozmiary mogą mieć wpływ na wydajność.
+
+**Co zrobić, jeżeli napotkam wyjątek IOException?**  
+Upewnij się, że wszystkie ścieżki są poprawne i odpowiednio obsługuj wyjątki w swoim kodzie.
+
+**Czy potrzebuję licencji na każdą funkcję?**  
+Niektóre funkcje mogą wymagać licencji. Więcej szczegółów można znaleźć w dokumentacji Aspose.
+
+**Czy mogę stosować tę metodę w przypadku plików innych niż tekstowe?**  
+Tak, każdy typ pliku można osadzić bez kompresji, stosując to samo podejście.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF Dokumentacja API Java](https://reference.aspose.com/pdf/java/)

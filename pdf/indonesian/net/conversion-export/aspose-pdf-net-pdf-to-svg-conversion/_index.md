@@ -128,16 +128,20 @@ Selanjutnya, jelajahi lebih banyak fitur Aspose.PDF atau coba konversi berbagai 
 
 ## Bagian FAQ
 
-1. **Apa itu SVG?**
-   - Scalable Vector Graphics (SVG) adalah gambar vektor berbasis XML yang mendukung interaktivitas dan animasi.
-2. **Bisakah saya mengonversi PDF dengan beberapa halaman menjadi satu berkas SVG?**
-   - Aspose.PDF menyimpan setiap halaman sebagai SVG individual, tetapi Anda dapat menggabungkannya menggunakan alat atau skrip tambahan.
-3. **Apakah mungkin untuk menyesuaikan kualitas keluaran SVG?**
-   - Ya, sesuaikan pengaturan dalam `SvgSaveOptions` untuk resolusi dan parameter lain yang memengaruhi kualitas.
-4. **Bagaimana cara menangani PDF yang terenkripsi?**
-   - Gunakan fitur dekripsi Aspose.PDF sebelum konversi dengan memberikan kata sandi jika perlu.
-5. **Bisakah ini digunakan dalam aplikasi komersial?**
-   - Tentu saja. Pastikan Anda memiliki lisensi yang sesuai dari Aspose saat melakukan deploy di lingkungan produksi.
+**Apa itu SVG?**  
+Scalable Vector Graphics (SVG) adalah gambar vektor berbasis XML yang mendukung interaktivitas dan animasi.
+
+**Bisakah saya mengonversi PDF dengan beberapa halaman menjadi satu berkas SVG?**  
+Aspose.PDF menyimpan setiap halaman sebagai SVG individual, tetapi Anda dapat menggabungkannya menggunakan alat atau skrip tambahan.
+
+**Apakah mungkin untuk menyesuaikan kualitas keluaran SVG?**  
+Ya, sesuaikan pengaturan dalam `SvgSaveOptions` untuk resolusi dan parameter lain yang memengaruhi kualitas.
+
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Gunakan fitur dekripsi Aspose.PDF sebelum konversi dengan memberikan kata sandi jika perlu.
+
+**Bisakah ini digunakan dalam aplikasi komersial?**  
+Tentu saja. Pastikan Anda memiliki lisensi yang sesuai dari Aspose saat melakukan deploy di lingkungan produksi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

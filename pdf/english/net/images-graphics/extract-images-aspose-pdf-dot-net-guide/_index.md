@@ -139,16 +139,21 @@ Congratulations! You've learned how to extract images from PDFs using Aspose.PDF
 Ready to take your skills further? Dive into the Aspose.PDF documentation for more advanced functionalities!
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET used for?**
-   - It's a robust library for creating, modifying, and extracting content from PDF documents programmatically.
-2. **Can I extract images from all pages at once?**
-   - Yes, iterate over each page and its resources to retrieve all images.
-3. **Is there a limit on the number of images extracted at once?**
-   - No specific limit exists, but consider performance impacts with large files or many extractions.
-4. **How do I handle encrypted PDFs?**
-   - Use Aspose.PDF's decryption features before attempting to extract content from protected documents.
-5. **Can this be integrated into existing applications?**
-   - Absolutely! Aspose.PDF is designed for seamless integration into various .NET environments.
+
+**What is Aspose.PDF for .NET used for?**  
+It's a robust library for creating, modifying, and extracting content from PDF documents programmatically.
+
+**Can I extract images from all pages at once?**  
+Yes, iterate over each page and its resources to retrieve all images.
+
+**Is there a limit on the number of images extracted at once?**  
+No specific limit exists, but consider performance impacts with large files or many extractions.
+
+**How do I handle encrypted PDFs?**  
+Use Aspose.PDF's decryption features before attempting to extract content from protected documents.
+
+**Can this be integrated into existing applications?**  
+Absolutely! Aspose.PDF is designed for seamless integration into various .NET environments.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

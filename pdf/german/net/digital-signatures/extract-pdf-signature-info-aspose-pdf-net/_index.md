@@ -146,20 +146,20 @@ Bereit zur Implementierung? Entdecken Sie noch heute die Möglichkeiten digitale
 
 ## FAQ-Bereich
 
-1. **Was ist ein PDF-Signaturfeld?**
-   - Ein Abschnitt innerhalb eines PDF-Dokuments, in dem digitale Signaturen zur Überprüfung platziert werden können.
+**Was ist ein PDF-Signaturfeld?**  
+Ein Abschnitt innerhalb eines PDF-Dokuments, in dem digitale Signaturen zur Überprüfung platziert werden können.
 
-2. **Wie installiere ich Aspose.PDF unter Linux?**
-   - Nutzen Sie die .NET Core-Kompatibilität und befolgen Sie ähnliche Installationsschritte wie oben beschrieben.
+**Wie installiere ich Aspose.PDF unter Linux?**  
+Nutzen Sie die .NET Core-Kompatibilität und befolgen Sie ähnliche Installationsschritte wie oben beschrieben.
 
-3. **Kann ich aus Signaturen neben Zertifikaten auch andere Informationen extrahieren?**
-   - In diesem Handbuch steht die Zertifikatsextraktion im Mittelpunkt. Weitere Funktionen finden Sie jedoch in der Dokumentation der Bibliothek.
+**Kann ich aus Signaturen neben Zertifikaten auch andere Informationen extrahieren?**  
+In diesem Handbuch steht die Zertifikatsextraktion im Mittelpunkt. Weitere Funktionen finden Sie jedoch in der Dokumentation der Bibliothek.
 
-4. **Ist diese Funktion in allen Versionen von Aspose.PDF verfügbar?**
-   - Überprüfen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für versionsspezifische Details.
+**Ist diese Funktion in allen Versionen von Aspose.PDF verfügbar?**  
+Überprüfen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für versionsspezifische Details.
 
-5. **Was passiert, wenn ich auf Leistungsprobleme stoße?**
-   - Überprüfen Sie die Speicherverwaltungspraktiken und optimieren Sie die Ressourcennutzung wie besprochen.
+**Was passiert, wenn ich auf Leistungsprobleme stoße?**  
+Überprüfen Sie die Speicherverwaltungspraktiken und optimieren Sie die Ressourcennutzung wie besprochen.
 
 ## Ressourcen
 

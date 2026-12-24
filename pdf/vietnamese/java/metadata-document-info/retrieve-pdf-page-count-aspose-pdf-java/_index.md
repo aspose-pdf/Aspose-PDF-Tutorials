@@ -132,16 +132,21 @@ Trong hướng dẫn này, bạn đã học cách lấy số trang từ tài li�
 **Các bước tiếp theo:** Khám phá thêm các tính năng của Aspose.PDF bằng cách tìm hiểu sâu hơn về chúng [tài liệu](https://reference.aspose.com/pdf/java/). Hãy thử tích hợp các chức năng xử lý PDF khác để nâng cao khả năng của ứng dụng.
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích chính của việc lấy số trang trong tệp PDF là gì?**
-   - Quản lý và sắp xếp tài liệu hiệu quả theo độ dài hoặc khối lượng nội dung.
-2. **Tôi có thể sử dụng Aspose.PDF cho Java mà không cần giấy phép không?**
-   - Có, bạn có thể dùng thử miễn phí nhưng chỉ giới hạn ở các tính năng đánh giá.
-3. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách đóng tài liệu sau khi sử dụng.
-4. **Có giới hạn nào về số trang tôi có thể xử lý không?**
-   - Aspose.PDF được thiết kế để xử lý các tài liệu lớn nhưng luôn theo dõi hiệu suất cho các hoạt động quy mô lớn.
-5. **Thư viện này có thể được sử dụng trong dự án thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp nếu trường hợp sử dụng của bạn yêu cầu quyền truy cập đầy đủ tính năng.
+**Mục đích chính của việc lấy số trang trong tệp PDF là gì?**  
+Quản lý và sắp xếp tài liệu hiệu quả theo độ dài hoặc khối lượng nội dung.
+
+**Tôi có thể sử dụng Aspose.PDF cho Java mà không cần giấy phép không?**  
+Có, bạn có thể dùng thử miễn phí nhưng chỉ giới hạn ở các tính năng đánh giá.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách đóng tài liệu sau khi sử dụng.
+
+**Có giới hạn nào về số trang tôi có thể xử lý không?**  
+Aspose.PDF được thiết kế để xử lý các tài liệu lớn nhưng luôn theo dõi hiệu suất cho các hoạt động quy mô lớn.
+
+**Thư viện này có thể được sử dụng trong dự án thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp nếu trường hợp sử dụng của bạn yêu cầu quyền truy cập đầy đủ tính năng.
+
 ## Tài nguyên
 
 - **Tài liệu:** [Tài liệu Java PDF Aspose](https://reference.aspose.com/pdf/java/)

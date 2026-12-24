@@ -142,16 +142,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.PDF
 Cobalah menerapkan teknik ini dalam proyek Anda berikutnya, dan lihat bagaimana teknik ini dapat meningkatkan kualitas PDF Anda!
 
 ## Bagian FAQ
-1. **Bisakah saya menerapkan gaya ke semua bidang sekaligus?**
-   - Ya, ulangi melalui bidang formulir menggunakan `form.FormFields` dan menerapkan pengaturan secara individual.
-2. **Bagaimana cara menangani kesalahan dengan Aspose.PDF?**
-   - Gunakan blok try-catch di sekitar kode Anda untuk menangkap pengecualian dan mencatatnya untuk debugging.
-3. **Apakah ada batasan jumlah penyesuaian?**
-   - Meskipun batasan praktis bergantung pada ukuran file dan sumber daya sistem, Aspose.PDF cukup tangguh untuk kustomisasi yang luas.
-4. **Bagaimana jika saya memerlukan dukungan atau memiliki pertanyaan tertentu?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk mengajukan pertanyaan dan berbagi pengalaman.
-5. **Bisakah penyesuaian ini diotomatisasi dalam pemrosesan batch?**
-   - Tentu saja! Aspose.PDF mendukung operasi batch, sehingga ideal untuk memproses beberapa file secara bersamaan.
+
+**Bisakah saya menerapkan gaya ke semua bidang sekaligus?**  
+Ya, ulangi melalui bidang formulir menggunakan `form.FormFields` dan menerapkan pengaturan secara individual.
+
+**Bagaimana cara menangani kesalahan dengan Aspose.PDF?**  
+Gunakan blok try-catch di sekitar kode Anda untuk menangkap pengecualian dan mencatatnya untuk debugging.
+
+**Apakah ada batasan jumlah penyesuaian?**  
+Meskipun batasan praktis bergantung pada ukuran file dan sumber daya sistem, Aspose.PDF cukup tangguh untuk kustomisasi yang luas.
+
+**Bagaimana jika saya memerlukan dukungan atau memiliki pertanyaan tertentu?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk mengajukan pertanyaan dan berbagi pengalaman.
+
+**Bisakah penyesuaian ini diotomatisasi dalam pemrosesan batch?**  
+Tentu saja! Aspose.PDF mendukung operasi batch, sehingga ideal untuk memproses beberapa file secara bersamaan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

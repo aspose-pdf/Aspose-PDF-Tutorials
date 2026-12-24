@@ -142,16 +142,20 @@ Automatizálja PDF-munkafolyamatait ezen technikák alkalmazásával projektjeib
 
 ## GYIK szekció
 
-1. **Mi az a FormEditor az Aspose.PDF-ben?**
-   - Ez egy olyan objektum, amely lehetővé teszi az űrlapmezők manipulálását a PDF dokumentumokban.
-2. **Több szövegmezőt is másolhatok egyszerre az Aspose.PDF-fel?**
-   - Igen, hívással `CopyOuterField` többször is különböző mezőnevekhez és indexekhez.
-3. **Hogyan kezeljem a mezők másolásakor fellépő hibákat?**
-   - Implementáljon try-catch blokkokat a fájlműveletek során előforduló kivételek kezelésére.
-4. **Van-e korlátozás a feldolgozható PDF-ek méretére vonatkozóan?**
-   - Az Aspose.PDF általában hatékonyan képes kezelni a nagy fájlokat; azonban a memóriakezelés kulcsfontosságú a rendkívül nagy dokumentumok esetében.
-5. **Használhatom az Aspose.PDF-et más programozási nyelveken?**
-   - Igen, az Aspose biztosít Java, C++ és más nyelvekhez kapcsolódó könyvtárakat. Nézd meg a következőt: [dokumentáció](https://reference.aspose.com/pdf/net/) a részletekért.
+**Mi az a FormEditor az Aspose.PDF-ben?**  
+Ez egy olyan objektum, amely lehetővé teszi az űrlapmezők manipulálását a PDF dokumentumokban.
+
+**Több szövegmezőt is másolhatok egyszerre az Aspose.PDF-fel?**  
+Igen, hívással `CopyOuterField` többször is különböző mezőnevekhez és indexekhez.
+
+**Hogyan kezeljem a mezők másolásakor fellépő hibákat?**  
+Implementáljon try-catch blokkokat a fájlműveletek során előforduló kivételek kezelésére.
+
+**Van-e korlátozás a feldolgozható PDF-ek méretére vonatkozóan?**  
+Az Aspose.PDF általában hatékonyan képes kezelni a nagy fájlokat; azonban a memóriakezelés kulcsfontosságú a rendkívül nagy dokumentumok esetében.
+
+**Használhatom az Aspose.PDF-et más programozási nyelveken?**  
+Igen, az Aspose biztosít Java, C++ és más nyelvekhez kapcsolódó könyvtárakat. Nézd meg a következőt: [dokumentáció](https://reference.aspose.com/pdf/net/) a részletekért.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók és API-hivatkozások a következő címen: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/).

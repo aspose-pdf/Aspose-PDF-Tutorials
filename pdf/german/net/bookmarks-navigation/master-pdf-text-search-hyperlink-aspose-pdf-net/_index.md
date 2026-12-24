@@ -154,16 +154,21 @@ editor.Close();
 Sie beherrschen die Grundlagen der Textsuche und des Hinzufügens von Hyperlinks in PDFs mit Aspose.PDF für .NET. Diese Techniken verbessern Ihren Workflow, indem sie Dokumente interaktiver und Informationen zugänglicher machen. Um die Funktionen von Aspose.PDF weiter zu erkunden, vertiefen Sie sich in seine [Dokumentation](https://reference.aspose.com/pdf/net/) oder experimentieren Sie mit zusätzlichen Funktionen.
 
 ## FAQ-Bereich
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.PDF?**
-   - Erfordert .NET Core 3.1+ und kann in Windows-, Linux- oder macOS-Umgebungen verwendet werden.
-2. **Kann ich nach mehreren Mustern gleichzeitig suchen?**
-   - Ja, ändern Sie den regulären Ausdruck, um mehrere Muster einzuschließen, die durch logische ODER-Operatoren getrennt sind (`|`).
-3. **Wie verarbeite ich große PDFs effizient mit Aspose.PDF?**
-   - Erwägen Sie die Verarbeitung von Dokumenten in kleineren Abschnitten und nutzen Sie effiziente Speicherverwaltungsverfahren.
-4. **Ist es möglich, neben Hyperlinks auch andere Arten von Anmerkungen hinzuzufügen?**
-   - Absolut, Aspose.PDF unterstützt verschiedene Anmerkungstypen wie Textnotizen, Hervorhebungen und mehr.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose-Foren](https://forum.aspose.com/c/pdf/10) für Community-Support oder wenden Sie sich an ihre [Dokumentation](https://reference.aspose.com/pdf/net/) für eine ausführliche Anleitung.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.PDF?**  
+Erfordert .NET Core 3.1+ und kann in Windows-, Linux- oder macOS-Umgebungen verwendet werden.
+
+**Kann ich nach mehreren Mustern gleichzeitig suchen?**  
+Ja, ändern Sie den regulären Ausdruck, um mehrere Muster einzuschließen, die durch logische ODER-Operatoren getrennt sind (`|`).
+
+**Wie verarbeite ich große PDFs effizient mit Aspose.PDF?**  
+Erwägen Sie die Verarbeitung von Dokumenten in kleineren Abschnitten und nutzen Sie effiziente Speicherverwaltungsverfahren.
+
+**Ist es möglich, neben Hyperlinks auch andere Arten von Anmerkungen hinzuzufügen?**  
+Absolut, Aspose.PDF unterstützt verschiedene Anmerkungstypen wie Textnotizen, Hervorhebungen und mehr.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose-Foren](https://forum.aspose.com/c/pdf/10) für Community-Support oder wenden Sie sich an ihre [Dokumentation](https://reference.aspose.com/pdf/net/) für eine ausführliche Anleitung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -135,20 +135,20 @@ C#을 사용하여 Aspose.PDF for .NET에서 PDF 비밀번호를 확인하는 �
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.PDF를 어떻게 설치하나요?**
-   - NuGet을 사용하여 설치할 수 있습니다. `dotnet add package Aspose.PDF` 또는 패키지 관리자를 통해 `Install-Package Aspose.PDF`.
+**.NET용 Aspose.PDF를 어떻게 설치하나요?**  
+NuGet을 사용하여 설치할 수 있습니다. `dotnet add package Aspose.PDF` 또는 패키지 관리자를 통해 `Install-Package Aspose.PDF`.
 
-2. **내 PDF가 암호로 보호되지 않은 경우는 어떻게 되나요?**
-   - 이 코드는 단순히 비밀번호 보호가 존재하지 않음을 나타내며, 비밀번호를 확인하지 않고도 계속 진행할 수 있습니다.
+**내 PDF가 암호로 보호되지 않은 경우는 어떻게 되나요?**  
+이 코드는 단순히 비밀번호 보호가 존재하지 않음을 나타내며, 비밀번호를 확인하지 않고도 계속 진행할 수 있습니다.
 
-3. **이걸 사용해서 여러 파일을 일괄 처리할 수 있나요?**
-   - 네, 스크립트를 수정하여 파일 디렉토리를 반복하고 동일한 검증 논리를 적용합니다.
+**이걸 사용해서 여러 파일을 일괄 처리할 수 있나요?**  
+네, 스크립트를 수정하여 파일 디렉토리를 반복하고 동일한 검증 논리를 적용합니다.
 
-4. **잘못된 비밀번호를 입력하면 어떻게 되나요?**
-   - 안 `InvalidPasswordException` 이를 포착하여 애플리케이션에서 우아하게 처리할 수 있습니다.
+**잘못된 비밀번호를 입력하면 어떻게 되나요?**  
+안 `InvalidPasswordException` 이를 포착하여 애플리케이션에서 우아하게 처리할 수 있습니다.
 
-5. **.NET용 Aspose.PDF에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/) 추가 기능을 살펴보세요.
+**.NET용 Aspose.PDF에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/) 추가 기능을 살펴보세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/)

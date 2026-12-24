@@ -145,16 +145,21 @@ Elsajátítottad a szöveg oldalankénti kinyerését PDF-ekből az Aspose.PDF f
 Készen állsz a továbblépésre? Alkalmazd ezeket a technikákat a következő projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Ki tudok nyerni szöveget jelszóval védett PDF fájlokból az Aspose.PDF segítségével?**
-   - Igen, az Aspose.PDF támogatja a védett fájlok megnyitását a jelszó megadásával az inicializálás során.
-2. **Mit tegyek, ha egy oldal nem ad vissza szöveget a kinyeréskor?**
-   - Ellenőrizze, hogy az oldal valódi szöveget tartalmaz-e, nem csak képeket vagy szkennelt tartalmat.
-3. **Hogyan optimalizálhatom a teljesítményt nagy PDF-ek feldolgozásakor?**
-   - Fontold meg a dokumentum kisebb részekre bontását, a memóriahasználat optimalizálását és ahol lehetséges, aszinkron metódusok használatát.
-4. **Alkalmas az Aspose.PDF .NET nagy mennyiségű adat kinyerési feladatokra?**
-   - Abszolút! Úgy tervezték, hogy hatékonyan és skálázhatóan kezelje a kiterjedt műveleteket.
-5. **Hol találok további forrásokat vagy támogatást, ha szükségem van rá?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) és a [Támogatási fórum](https://forum.aspose.com/c/pdf/10) útmutatásért és közösségi segítségért.
+
+**Ki tudok nyerni szöveget jelszóval védett PDF fájlokból az Aspose.PDF segítségével?**  
+Igen, az Aspose.PDF támogatja a védett fájlok megnyitását a jelszó megadásával az inicializálás során.
+
+**Mit tegyek, ha egy oldal nem ad vissza szöveget a kinyeréskor?**  
+Ellenőrizze, hogy az oldal valódi szöveget tartalmaz-e, nem csak képeket vagy szkennelt tartalmat.
+
+**Hogyan optimalizálhatom a teljesítményt nagy PDF-ek feldolgozásakor?**  
+Fontold meg a dokumentum kisebb részekre bontását, a memóriahasználat optimalizálását és ahol lehetséges, aszinkron metódusok használatát.
+
+**Alkalmas az Aspose.PDF .NET nagy mennyiségű adat kinyerési feladatokra?**  
+Abszolút! Úgy tervezték, hogy hatékonyan és skálázhatóan kezelje a kiterjedt műveleteket.
+
+**Hol találok további forrásokat vagy támogatást, ha szükségem van rá?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) és a [Támogatási fórum](https://forum.aspose.com/c/pdf/10) útmutatásért és közösségi segítségért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/)

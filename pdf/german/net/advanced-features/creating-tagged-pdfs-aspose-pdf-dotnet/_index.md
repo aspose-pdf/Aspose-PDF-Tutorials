@@ -144,20 +144,20 @@ Bereit, diese Techniken umzusetzen? Beginnen Sie noch heute mit dem Experimentie
 
 ## FAQ-Bereich
 
-1. **Was ist ein getaggtes PDF und warum ist es wichtig?**
-   - Mit Tags versehene PDF-Dateien bieten Strukturinformationen, die die Zugänglichkeit verbessern und die Navigation im Inhalt für Bildschirmleseprogramme erleichtern.
+**Was ist ein getaggtes PDF und warum ist es wichtig?**  
+Mit Tags versehene PDF-Dateien bieten Strukturinformationen, die die Zugänglichkeit verbessern und die Navigation im Inhalt für Bildschirmleseprogramme erleichtern.
 
-2. **Wie stelle ich sicher, dass mein mit Tags versehenes PDF zugänglich ist?**
-   - Befolgen Sie die WCAG-Richtlinien und verwenden Sie die Tagging-Funktionen von Aspose.PDF, um Ihr Dokument logisch zu strukturieren.
+**Wie stelle ich sicher, dass mein mit Tags versehenes PDF zugänglich ist?**  
+Befolgen Sie die WCAG-Richtlinien und verwenden Sie die Tagging-Funktionen von Aspose.PDF, um Ihr Dokument logisch zu strukturieren.
 
-3. **Kann ich das Sprachattribut in einem PDF anpassen?**
-   - Ja, stellen Sie die `Language` Eigenschaft unter Verwendung der BCP 47-Sprachcodes zur Genauigkeit.
+**Kann ich das Sprachattribut in einem PDF anpassen?**  
+Ja, stellen Sie die `Language` Eigenschaft unter Verwendung der BCP 47-Sprachcodes zur Genauigkeit.
 
-4. **Was soll ich tun, wenn mein getaggter Inhalt nicht richtig angezeigt wird?**
-   - Überprüfen Sie, ob alle Elemente innerhalb der Dokumenthierarchie richtig verschachtelt und strukturiert sind.
+**Was soll ich tun, wenn mein getaggter Inhalt nicht richtig angezeigt wird?**  
+Überprüfen Sie, ob alle Elemente innerhalb der Dokumenthierarchie richtig verschachtelt und strukturiert sind.
 
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Ja, Aspose bietet umfangreiche Dokumentation und eine unterstützende Forum-Community, die bei allen Fragen hilft.
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Ja, Aspose bietet umfangreiche Dokumentation und eine unterstützende Forum-Community, die bei allen Fragen hilft.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -149,20 +149,20 @@ Dans ce tutoriel, nous avons expliqué comment intégrer des polices dans des fi
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un problème d'intégration de police ?**
-   - Des problèmes d'intégration de polices se produisent lorsque les polices ne sont pas incluses dans le fichier PDF lui-même, ce qui entraîne un affichage incohérent entre les différents visualiseurs.
+**Qu'est-ce qu'un problème d'intégration de police ?**  
+Des problèmes d'intégration de polices se produisent lorsque les polices ne sont pas incluses dans le fichier PDF lui-même, ce qui entraîne un affichage incohérent entre les différents visualiseurs.
 
-2. **Comment Aspose.PDF gère-t-il l'intégration des polices ?**
-   - Aspose.PDF intègre automatiquement les polices qui ne sont pas déjà intégrées lors du traitement du document.
+**Comment Aspose.PDF gère-t-il l'intégration des polices ?**  
+Aspose.PDF intègre automatiquement les polices qui ne sont pas déjà intégrées lors du traitement du document.
 
-3. **Puis-je utiliser cette fonctionnalité avec des licences d’essai gratuites ?**
-   - Oui, vous pouvez tester toutes les fonctionnalités d'Aspose.PDF en utilisant une licence temporaire à des fins d'évaluation.
+**Puis-je utiliser cette fonctionnalité avec des licences d’essai gratuites ?**  
+Oui, vous pouvez tester toutes les fonctionnalités d'Aspose.PDF en utilisant une licence temporaire à des fins d'évaluation.
 
-4. **Que faire si mon PDF est très volumineux ?**
-   - Pensez à optimiser votre environnement Java et à gérer efficacement les ressources pour gérer en douceur les fichiers plus volumineux.
+**Que faire si mon PDF est très volumineux ?**  
+Pensez à optimiser votre environnement Java et à gérer efficacement les ressources pour gérer en douceur les fichiers plus volumineux.
 
-5. **Existe-t-il des limitations concernant les types de polices pouvant être intégrés ?**
-   - Aspose.PDF prend en charge l'intégration des polices les plus couramment utilisées, mais vérifiez toujours la compatibilité avec les licences ou formats de polices spécifiques.
+**Existe-t-il des limitations concernant les types de polices pouvant être intégrés ?**  
+Aspose.PDF prend en charge l'intégration des polices les plus couramment utilisées, mais vérifiez toujours la compatibilité avec les licences ou formats de polices spécifiques.
 
 ## Ressources
 - **Documentation**: [Documentation PDF Aspose pour Java](https://reference.aspose.com/pdf/java/)

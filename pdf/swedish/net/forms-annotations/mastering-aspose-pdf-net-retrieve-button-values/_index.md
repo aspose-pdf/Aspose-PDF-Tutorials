@@ -118,16 +118,21 @@ Som nästa steg, utforska mer avancerade funktioner i Aspose.PDF eller överväg
 **Uppmaning till handling:** Implementera dessa strategier i dina projekt och upplev kraften hos Aspose.PDF .NET på nära håll!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora PDF-filer?**
-   - Använd effektiva minneshanteringsmetoder och bearbeta dokument i block om möjligt.
-2. **Kan Aspose.PDF läsa alla typer av knappfält?**
-   - Ja, den stöder olika knappfälttyper i PDF-formulär.
-3. **Finns det ett sätt att ändra knappalternativ i en PDF?**
-   - Absolut! Utforska Aspose.PDF-dokumentationen för metoder relaterade till redigering och skapande av formulärfält.
-4. **Vad händer om mitt fältnamn inte matchar exakt?**
-   - Dubbelkolla dina fältnamn i PDF-filen; även små avvikelser kan orsaka fel.
-5. **Kan jag använda Aspose.PDF med andra programmeringsspråk?**
-   - Även om den här guiden fokuserar på .NET, är Aspose.PDF även tillgängligt för Java och andra plattformar.
+
+**Hur hanterar jag stora PDF-filer?**  
+Använd effektiva minneshanteringsmetoder och bearbeta dokument i block om möjligt.
+
+**Kan Aspose.PDF läsa alla typer av knappfält?**  
+Ja, den stöder olika knappfälttyper i PDF-formulär.
+
+**Finns det ett sätt att ändra knappalternativ i en PDF?**  
+Absolut! Utforska Aspose.PDF-dokumentationen för metoder relaterade till redigering och skapande av formulärfält.
+
+**Vad händer om mitt fältnamn inte matchar exakt?**  
+Dubbelkolla dina fältnamn i PDF-filen; även små avvikelser kan orsaka fel.
+
+**Kan jag använda Aspose.PDF med andra programmeringsspråk?**  
+Även om den här guiden fokuserar på .NET, är Aspose.PDF även tillgängligt för Java och andra plattformar.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

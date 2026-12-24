@@ -146,16 +146,20 @@ Este tutorial ha explicado cómo exportar anotaciones en PDF utilizando **Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué formatos de archivos admite Aspose.PDF para las exportaciones de anotaciones?**
-   - Admite formatos XFDF y FDF entre otros.
-2. **¿Puedo exportar anotaciones de todas las páginas de un documento PDF?**
-   - Sí, puede especificar el rango de páginas o exportar desde todo el documento ajustando los parámetros en `exportAnnotationsXfdf`.
-3. **¿Qué tipos de anotaciones se pueden exportar utilizando Aspose.PDF?**
-   - Se admiten varios tipos, como Texto, Resaltado y más.
-4. **¿Cómo manejo archivos PDF grandes con numerosas anotaciones?**
-   - Procese en fragmentos más pequeños y optimice el uso de recursos para mantener el rendimiento.
-5. **¿Hay alguna manera de automatizar este proceso para procesar por lotes varios documentos?**
-   - Sí, puedes crear un script para el proceso usando las capacidades de manejo de archivos de Java para iterar sobre directorios de archivos PDF.
+**¿Qué formatos de archivos admite Aspose.PDF para las exportaciones de anotaciones?**  
+Admite formatos XFDF y FDF entre otros.
+
+**¿Puedo exportar anotaciones de todas las páginas de un documento PDF?**  
+Sí, puede especificar el rango de páginas o exportar desde todo el documento ajustando los parámetros en `exportAnnotationsXfdf`.
+
+**¿Qué tipos de anotaciones se pueden exportar utilizando Aspose.PDF?**  
+Se admiten varios tipos, como Texto, Resaltado y más.
+
+**¿Cómo manejo archivos PDF grandes con numerosas anotaciones?**  
+Procese en fragmentos más pequeños y optimice el uso de recursos para mantener el rendimiento.
+
+**¿Hay alguna manera de automatizar este proceso para procesar por lotes varios documentos?**  
+Sí, puedes crear un script para el proceso usando las capacidades de manejo de archivos de Java para iterar sobre directorios de archivos PDF.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

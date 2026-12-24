@@ -126,16 +126,21 @@ Vous savez maintenant comment extraire du texte des annotations de tampons dans 
 Découvrez d'autres fonctionnalités d'Aspose.PDF, comme le filigrane ou le remplissage de formulaires, pour améliorer vos capacités de manipulation de PDF. Prêt à mettre cela en pratique ? Essayez dès aujourd'hui la solution en situation réelle !
 
 ## Section FAQ
-1. **Puis-je extraire du texte de n'importe quel type d'annotation à l'aide d'Aspose.PDF ?**
-   - Oui, vous pouvez extraire du texte de différents types d’annotations en accédant à leurs propriétés et apparences spécifiques.
-2. **Quels sont les problèmes courants lors de l’extraction de texte ?**
-   - Les problèmes courants incluent une indexation d'annotation incorrecte ou une initialisation incorrecte du `TextAbsorber`.
-3. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Utilisez des techniques efficaces en termes de mémoire, telles que l’élimination rapide des objets et le traitement des documents par blocs.
-4. **Aspose.PDF est-il adapté aux applications d’entreprise ?**
-   - Absolument ! Il est conçu pour prendre en charge des solutions de gestion documentaire robustes et évolutives.
-5. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, un essai gratuit est disponible, mais envisagez d'obtenir une licence pour bénéficier de toutes les fonctionnalités sans limitations.
+
+**Puis-je extraire du texte de n'importe quel type d'annotation à l'aide d'Aspose.PDF ?**  
+Oui, vous pouvez extraire du texte de différents types d’annotations en accédant à leurs propriétés et apparences spécifiques.
+
+**Quels sont les problèmes courants lors de l’extraction de texte ?**  
+Les problèmes courants incluent une indexation d'annotation incorrecte ou une initialisation incorrecte du `TextAbsorber`.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Utilisez des techniques efficaces en termes de mémoire, telles que l’élimination rapide des objets et le traitement des documents par blocs.
+
+**Aspose.PDF est-il adapté aux applications d’entreprise ?**  
+Absolument ! Il est conçu pour prendre en charge des solutions de gestion documentaire robustes et évolutives.
+
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, un essai gratuit est disponible, mais envisagez d'obtenir une licence pour bénéficier de toutes les fonctionnalités sans limitations.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

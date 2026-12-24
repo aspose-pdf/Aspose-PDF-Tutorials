@@ -163,16 +163,21 @@ pdfDocument.Save("Exceldata_toPdf_table.pdf");
 - 尝试将此功能集成到更大的应用程序或工作流程中。
 
 ## 常见问题解答部分
-1. **我可以自定义单元格边框和颜色吗？**
-   - 是的，你可以使用 `BorderInfo` 设置边框属性并为每个单元格使用颜色设置。
-2. **如果我的 Excel 文件有多个工作表怎么办？**
-   - 您需要通过更改索引来指定要导出的工作表 `workbook。Worksheets`.
-3. **如何有效地处理大型数据集？**
-   - 考虑批量处理数据并使用异步方法处理大文件。
-4. **这种方法可以与Web应用程序集成吗？**
-   - 是的，Aspose.PDF 可用于桌面和 Web 应用程序，包括 ASP.NET 项目。
-5. **在哪里可以找到更多 Aspose.PDF 使用示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
+
+**我可以自定义单元格边框和颜色吗？**  
+是的，你可以使用 `BorderInfo` 设置边框属性并为每个单元格使用颜色设置。
+
+**如果我的 Excel 文件有多个工作表怎么办？**  
+您需要通过更改索引来指定要导出的工作表 `workbook。Worksheets`.
+
+**如何有效地处理大型数据集？**  
+考虑批量处理数据并使用异步方法处理大文件。
+
+**这种方法可以与Web应用程序集成吗？**  
+是的，Aspose.PDF 可用于桌面和 Web 应用程序，包括 ASP.NET 项目。
+
+**在哪里可以找到更多 Aspose.PDF 使用示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**： [Aspose PDF .NET 文档](https://reference.aspose.com/pdf/net/)

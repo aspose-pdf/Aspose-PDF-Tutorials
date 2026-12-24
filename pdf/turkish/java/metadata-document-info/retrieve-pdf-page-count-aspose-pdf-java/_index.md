@@ -132,16 +132,21 @@ Bu kılavuzda, Java için Aspose.PDF kullanarak PDF belgelerinden sayfa sayılar
 **Sonraki Adımlar:** Aspose.PDF'nin diğer özelliklerini keşfetmek için şuraya göz atın: [belgeleme](https://reference.aspose.com/pdf/java/)Uygulamanızın yeteneklerini geliştirmek için diğer PDF düzenleme işlevlerini entegre etmeyi deneyin.
 ## SSS Bölümü
 
-1. **PDF'lerde sayfa sayısını almanın temel amacı nedir?**
-   - Belgeleri uzunluk veya içerik hacmine göre etkili bir şekilde yönetmek ve düzenlemek.
-2. **Lisans olmadan Aspose.PDF for Java'yı kullanabilir miyim?**
-   - Evet, ücretsiz deneme ile deneyebilirsiniz ancak değerlendirme özellikleriyle sınırlıdır.
-3. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Toplu işlemeyi kullanın ve belgeleri kullandıktan sonra kapatarak bellek kullanımını optimize edin.
-4. **İşleyebileceğim sayfa sayısında herhangi bir sınırlama var mı?**
-   - Aspose.PDF kapsamlı belgeleri işleyecek şekilde tasarlanmıştır ancak büyük ölçekli işlemlerde performansı her zaman izler.
-5. **Bu kütüphane ticari bir projede kullanılabilir mi?**
-   - Evet, ancak kullanım durumunuz tüm özelliklere erişim gerektiriyorsa uygun bir lisansa sahip olduğunuzdan emin olun.
+**PDF'lerde sayfa sayısını almanın temel amacı nedir?**  
+Belgeleri uzunluk veya içerik hacmine göre etkili bir şekilde yönetmek ve düzenlemek.
+
+**Lisans olmadan Aspose.PDF for Java'yı kullanabilir miyim?**  
+Evet, ücretsiz deneme ile deneyebilirsiniz ancak değerlendirme özellikleriyle sınırlıdır.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Toplu işlemeyi kullanın ve belgeleri kullandıktan sonra kapatarak bellek kullanımını optimize edin.
+
+**İşleyebileceğim sayfa sayısında herhangi bir sınırlama var mı?**  
+Aspose.PDF kapsamlı belgeleri işleyecek şekilde tasarlanmıştır ancak büyük ölçekli işlemlerde performansı her zaman izler.
+
+**Bu kütüphane ticari bir projede kullanılabilir mi?**  
+Evet, ancak kullanım durumunuz tüm özelliklere erişim gerektiriyorsa uygun bir lisansa sahip olduğunuzdan emin olun.
+
 ## Kaynaklar
 
 - **Belgeler:** [Aspose PDF Java Belgeleri](https://reference.aspose.com/pdf/java/)

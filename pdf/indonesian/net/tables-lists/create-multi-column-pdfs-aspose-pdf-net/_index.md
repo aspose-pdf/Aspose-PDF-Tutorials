@@ -158,20 +158,21 @@ Membuat PDF multi-kolom dengan Aspose.PDF untuk .NET mudah dilakukan setelah And
 Untuk lebih mengeksplorasi apa yang ditawarkan Aspose.PDF, pertimbangkan untuk mempelajari fitur yang lebih canggih seperti enkripsi PDF atau tanda tangan digital. Cobalah menerapkan konsep ini dalam proyek Anda berikutnya dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, Anda dapat memulai dengan lisensi sementara untuk tujuan evaluasi.
 
-2. **Bagaimana cara menambahkan gambar ke PDF multikolom saya?**
-   - Gunakan `Image` kelas dalam kelasmu `FloatingBox` atau bagian dokumen lainnya.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, Anda dapat memulai dengan lisensi sementara untuk tujuan evaluasi.
 
-3. **Apakah mungkin untuk menggabungkan beberapa PDF menjadi satu?**
-   - Tentu saja! Aspose.PDF mendukung penggabungan beberapa dokumen dengan mudah.
+**Bagaimana cara menambahkan gambar ke PDF multikolom saya?**  
+Gunakan `Image` kelas dalam kelasmu `FloatingBox` atau bagian dokumen lainnya.
 
-4. **Bisakah saya menyesuaikan gaya font di blok teks?**
-   - Ya, gunakan `TextState` properti untuk menyesuaikan font, ukuran, dan gaya.
+**Apakah mungkin untuk menggabungkan beberapa PDF menjadi satu?**  
+Tentu saja! Aspose.PDF mendukung penggabungan beberapa dokumen dengan mudah.
 
-5. **Apa yang harus saya lakukan jika dokumen saya terlalu besar?**
-   - Optimalkan PDF Anda dengan mengompresi gambar dan meminimalkan sumber daya yang tertanam.
+**Bisakah saya menyesuaikan gaya font di blok teks?**  
+Ya, gunakan `TextState` properti untuk menyesuaikan font, ukuran, dan gaya.
+
+**Apa yang harus saya lakukan jika dokumen saya terlalu besar?**  
+Optimalkan PDF Anda dengan mengompresi gambar dan meminimalkan sumber daya yang tertanam.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

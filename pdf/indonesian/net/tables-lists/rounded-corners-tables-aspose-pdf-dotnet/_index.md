@@ -137,20 +137,20 @@ Untuk terus menjelajahi apa yang ditawarkan Aspose.PDF, pertimbangkan untuk memp
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF?**
-   - Pustaka yang canggih untuk mengelola dokumen PDF secara terprogram dalam lingkungan .NET.
-   
-2. **Bagaimana cara menginstal Aspose.PDF?**
-   - Gunakan pengelola paket atau UI NuGet seperti yang dijelaskan di atas untuk menambahkannya ke proyek Anda.
+**Apa itu Aspose.PDF?**  
+Pustaka yang canggih untuk mengelola dokumen PDF secara terprogram dalam lingkungan .NET.
 
-3. **Bisakah saya menggunakan sudut membulat dengan gaya meja lainnya?**
-   - Ya, Anda dapat memadukan sudut membulat dengan berbagai gaya dan warna tepian untuk desain yang lebih disesuaikan.
+**Bagaimana cara menginstal Aspose.PDF?**  
+Gunakan pengelola paket atau UI NuGet seperti yang dijelaskan di atas untuk menambahkannya ke proyek Anda.
 
-4. **Apa sajakah praktik terbaik kinerja saat menggunakan Aspose.PDF?**
-   - Buang objek dengan segera dan manfaatkan fungsi bawaan untuk menangani operasi rumit secara efisien.
+**Bisakah saya menggunakan sudut membulat dengan gaya meja lainnya?**  
+Ya, Anda dapat memadukan sudut membulat dengan berbagai gaya dan warna tepian untuk desain yang lebih disesuaikan.
 
-5. **Apakah lisensi diperlukan untuk semua penggunaan Aspose.PDF?**
-   - Uji coba gratis cukup untuk eksplorasi awal, tetapi lisensi berbayar diperlukan untuk penggunaan produksi.
+**Apa sajakah praktik terbaik kinerja saat menggunakan Aspose.PDF?**  
+Buang objek dengan segera dan manfaatkan fungsi bawaan untuk menangani operasi rumit secara efisien.
+
+**Apakah lisensi diperlukan untuk semua penggunaan Aspose.PDF?**  
+Uji coba gratis cukup untuk eksplorasi awal, tetapi lisensi berbayar diperlukan untuk penggunaan produksi.
 
 ## Sumber daya
 

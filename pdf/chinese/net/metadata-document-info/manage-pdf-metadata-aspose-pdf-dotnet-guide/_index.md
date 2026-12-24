@@ -139,20 +139,21 @@ Console.WriteLine("File information setup successfully.\nFile saved at " + outpu
 - 探索与云服务集成以实现自动化工作流程的可能性。
 
 ## 常见问题解答部分
-1. **如何在我的项目中安装 Aspose.PDF？**
-   - 使用 NuGet 包管理器、.NET CLI 或包管理器将 Aspose.PDF 添加到您的解决方案中。
 
-2. **我可以在不打开 PDF 文件的情况下更新元数据吗？**
-   - 不，您必须使用 Aspose.PDF 打开文档 `Document` 类，然后才能访问其属性。
+**如何在我的项目中安装 Aspose.PDF？**  
+使用 NuGet 包管理器、.NET CLI 或包管理器将 Aspose.PDF 添加到您的解决方案中。
 
-3. **设置PDF信息时常见问题有哪些？**
-   - 确保输入的 PDF 没有损坏并且文件路径指定正确。
+**我可以在不打开 PDF 文件的情况下更新元数据吗？**  
+不，您必须使用 Aspose.PDF 打开文档 `Document` 类，然后才能访问其属性。
 
-4. **我一次可以处理的文件数量有限制吗？**
-   - 没有固有的限制，但是批量或文件大小过大可能会导致性能下降。
+**设置PDF信息时常见问题有哪些？**  
+确保输入的 PDF 没有损坏并且文件路径指定正确。
 
-5. **如何获得 Aspose.PDF 的临时许可证？**
-   - 访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 在 Aspose 网站上申请一个。
+**我一次可以处理的文件数量有限制吗？**  
+没有固有的限制，但是批量或文件大小过大可能会导致性能下降。
+
+**如何获得 Aspose.PDF 的临时许可证？**  
+访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 在 Aspose 网站上申请一个。
 
 ## 资源
 - **文档**：查看详细指南和 API 参考 [Aspose PDF .NET 文档](https://reference。aspose.com/pdf/net/).

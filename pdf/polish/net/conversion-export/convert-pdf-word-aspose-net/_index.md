@@ -163,16 +163,21 @@ Ten samouczek zawiera przewodnik krok po kroku dotyczący konwersji plików PDF 
 Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z możliwościami Aspose.PDF i zintegrowanie tych funkcji z innymi aplikacjami lub usługami, z których możesz korzystać.
 
 ## Sekcja FAQ
-1. **Jakie są główne korzyści ze stosowania Aspose.PDF dla .NET?**
-   - Oferuje szeroki zakres opcji edycji plików PDF, w tym konwersję do wielu formatów.
-2. **Czy mogę konwertować pliki PDF chronione hasłem za pomocą Aspose.PDF?**
-   - Tak, pod warunkiem posiadania niezbędnych uprawnień i haseł.
-3. **Jak postępować z dużymi plikami podczas konwersji?**
-   - Aby zoptymalizować wydajność, należy stosować techniki przetwarzania wsadowego lub zarządzania pamięcią.
-4. **Czy istnieje możliwość konwersji obrazów z pliku PDF do formatu DOCX?**
-   - Tak, Aspose.PDF zachowuje integralność obrazu podczas konwersji.
-5. **Co zrobić, jeśli mój przekonwertowany plik DOC/DOCX nie zachowa formatowania?**
-   - Dostosuj `DocSaveOptions` parametry, aby lepiej dopasować je do układu dokumentu źródłowego.
+
+**Jakie są główne korzyści ze stosowania Aspose.PDF dla .NET?**  
+Oferuje szeroki zakres opcji edycji plików PDF, w tym konwersję do wielu formatów.
+
+**Czy mogę konwertować pliki PDF chronione hasłem za pomocą Aspose.PDF?**  
+Tak, pod warunkiem posiadania niezbędnych uprawnień i haseł.
+
+**Jak postępować z dużymi plikami podczas konwersji?**  
+Aby zoptymalizować wydajność, należy stosować techniki przetwarzania wsadowego lub zarządzania pamięcią.
+
+**Czy istnieje możliwość konwersji obrazów z pliku PDF do formatu DOCX?**  
+Tak, Aspose.PDF zachowuje integralność obrazu podczas konwersji.
+
+**Co zrobić, jeśli mój przekonwertowany plik DOC/DOCX nie zachowa formatowania?**  
+Dostosuj `DocSaveOptions` parametry, aby lepiej dopasować je do układu dokumentu źródłowego.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

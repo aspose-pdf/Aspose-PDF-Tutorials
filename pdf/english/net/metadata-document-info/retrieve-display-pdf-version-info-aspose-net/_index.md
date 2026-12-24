@@ -137,20 +137,20 @@ Ready to take the next step? Try implementing this solution in your project toda
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF if my system has restricted internet access?**  
-   You can download the package and its dependencies manually from [Aspose Downloads](https://releases.aspose.com/pdf/net/) and then add them to your project.
+**How do I install Aspose.PDF if my system has restricted internet access?**  
+You can download the package and its dependencies manually from [Aspose Downloads](https://releases.aspose.com/pdf/net/) and then add them to your project.
 
-2. **What are some common issues with version retrieval in .NET projects?**  
-   Ensure that all NuGet packages are up-to-date, as outdated libraries can lead to inconsistencies in version data retrieval.
+**What are some common issues with version retrieval in .NET projects?**  
+Ensure that all NuGet packages are up-to-date, as outdated libraries can lead to inconsistencies in version data retrieval.
 
-3. **Can I use Aspose.PDF for free?**  
-   Yes, you can start with a [free trial](https://releases.aspose.com/pdf/net/) to evaluate the features before purchasing a license.
+**Can I use Aspose.PDF for free?**  
+Yes, you can start with a [free trial](https://releases.aspose.com/pdf/net/) to evaluate the features before purchasing a license.
 
-4. **Where can I get support if I encounter issues with Aspose.PDF?**  
-   Visit the Aspose community forum at [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) for assistance from both developers and Aspose support staff.
+**Where can I get support if I encounter issues with Aspose.PDF?**  
+Visit the Aspose community forum at [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) for assistance from both developers and Aspose support staff.
 
-5. **Is it possible to retrieve version information without using Aspose.PDF?**  
-   While you can access assembly metadata directly in .NET, leveraging Aspose.PDF simplifies the process with additional PDF-related functionalities.
+**Is it possible to retrieve version information without using Aspose.PDF?**  
+While you can access assembly metadata directly in .NET, leveraging Aspose.PDF simplifies the process with additional PDF-related functionalities.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

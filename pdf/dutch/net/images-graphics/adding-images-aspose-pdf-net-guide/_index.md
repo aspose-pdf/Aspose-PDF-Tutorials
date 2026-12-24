@@ -151,20 +151,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?** 
-   Een bibliotheek voor het programmatisch maken en bewerken van PDF-bestanden met behulp van C#.
+**Wat is Aspose.PDF voor .NET?**  
+Een bibliotheek voor het programmatisch maken en bewerken van PDF-bestanden met behulp van C#.
 
-2. **Hoe voeg ik meerdere afbeeldingen toe aan een PDF?**
-   Doorloop de afbeeldingsbestanden en voeg elke afbeelding toe aan de XImage-verzameling zoals uitgelegd in deze handleiding.
+**Hoe voeg ik meerdere afbeeldingen toe aan een PDF?**  
+Doorloop de afbeeldingsbestanden en voeg elke afbeelding toe aan de XImage-verzameling zoals uitgelegd in deze handleiding.
 
-3. **Kan ik Aspose.PDF gebruiken met ASP.NET-toepassingen?**
-   Ja, het kan worden geïntegreerd in webgebaseerde projecten voor server-side PDF-generatie.
+**Kan ik Aspose.PDF gebruiken met ASP.NET-toepassingen?**  
+Ja, het kan worden geïntegreerd in webgebaseerde projecten voor server-side PDF-generatie.
 
-4. **Waarvoor worden matrixtransformaties gebruikt?**
-   Ze passen de plaatsing van afbeeldingen op een PDF-pagina aan, waardoor u nauwkeurige controle hebt over de positionering en schaal.
+**Waarvoor worden matrixtransformaties gebruikt?**  
+Ze passen de plaatsing van afbeeldingen op een PDF-pagina aan, waardoor u nauwkeurige controle hebt over de positionering en schaal.
 
-5. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   Optimaliseer afbeeldingen voordat u ze opneemt, gebruik geheugenbeheertechnieken zoals het verwijderen van streams na gebruik en benut de prestatiefuncties van Aspose.PDF.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Optimaliseer afbeeldingen voordat u ze opneemt, gebruik geheugenbeheertechnieken zoals het verwijderen van streams na gebruik en benut de prestatiefuncties van Aspose.PDF.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -180,16 +180,21 @@ A címek, alternatív szövegek és elrendezési attribútumok beállításával
 Próbálja ki ezeket a fejlesztéseket különféle dokumentumtípusokon megvalósítani, és fedezze fel a további funkciókat, például az űrlapkitöltést vagy a titkosítást az Aspose.PDF for .NET segítségével.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF fájlt?**  
-   Telepítse NuGet, CLI vagy Package Manager segítségével a fent leírtak szerint.
-2. **Mi az alternatív szöveg a PDF fájlokban?**  
-   Ez egy leíró szöveg képekhez, amely segíti a képernyőolvasókat.
-3. **Használhatom az Aspose.PDF fájlt dokumentumok kötegelt feldolgozására?**  
-   Igen, több fájlt is feldolgozhatsz a könyvtárakon keresztüli iterációval.
-4. **Hogyan befolyásolják a határolókeretek a dokumentum elrendezését?**  
-   Ezek határozzák meg az elemek térbeli tulajdonságait és pozícióját egy oldalon.
-5. **Mi van, ha a PDF-em nem támogatja a címkézést?**  
-   Az Aspose.PDF lehetővé teszi címkék hozzáadását a meglévő dokumentumokhoz a jobb hozzáférhetőség érdekében.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt?**  
+Telepítse NuGet, CLI vagy Package Manager segítségével a fent leírtak szerint.
+
+**Mi az alternatív szöveg a PDF fájlokban?**  
+Ez egy leíró szöveg képekhez, amely segíti a képernyőolvasókat.
+
+**Használhatom az Aspose.PDF fájlt dokumentumok kötegelt feldolgozására?**  
+Igen, több fájlt is feldolgozhatsz a könyvtárakon keresztüli iterációval.
+
+**Hogyan befolyásolják a határolókeretek a dokumentum elrendezését?**  
+Ezek határozzák meg az elemek térbeli tulajdonságait és pozícióját egy oldalon.
+
+**Mi van, ha a PDF-em nem támogatja a címkézést?**  
+Az Aspose.PDF lehetővé teszi címkék hozzáadását a meglévő dokumentumokhoz a jobb hozzáférhetőség érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

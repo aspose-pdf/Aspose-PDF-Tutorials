@@ -138,16 +138,21 @@ Att skapa och formatera PDF-filer med Aspose.PDF för Java är ett kraftfullt s�
 Känn dig fri att implementera dessa tekniker i dina projekt!
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan en tillfällig licens och en köpt licens?**
-   - En tillfällig licens ger full funktionalitet utan begränsningar för utvärdering, medan en köpt licens tillåter produktionsanvändning.
-2. **Kan jag lägga till bilder i min PDF med Aspose.PDF för Java?**
-   - Ja, Aspose.PDF stöder att lägga till bilder via dess `Image` klass.
-3. **Hur hanterar jag stora dokument effektivt med Aspose.PDF?**
-   - Optimera minnesanvändningen genom att endast ladda nödvändiga delar och utnyttja effektiva datahanteringsmetoder.
-4. **Är det möjligt att sammanfoga flera PDF-filer till en med Aspose.PDF?**
-   - Absolut, du kan använda `PdfFileEditor` klass för att sammanfoga dokument.
-5. **Kan jag anpassa textstilar i mitt PDF-dokument?**
-   - Ja, använd olika textformateringsalternativ via `TextFragment` och `TextState` klasser.
+
+**Vad är skillnaden mellan en tillfällig licens och en köpt licens?**  
+En tillfällig licens ger full funktionalitet utan begränsningar för utvärdering, medan en köpt licens tillåter produktionsanvändning.
+
+**Kan jag lägga till bilder i min PDF med Aspose.PDF för Java?**  
+Ja, Aspose.PDF stöder att lägga till bilder via dess `Image` klass.
+
+**Hur hanterar jag stora dokument effektivt med Aspose.PDF?**  
+Optimera minnesanvändningen genom att endast ladda nödvändiga delar och utnyttja effektiva datahanteringsmetoder.
+
+**Är det möjligt att sammanfoga flera PDF-filer till en med Aspose.PDF?**  
+Absolut, du kan använda `PdfFileEditor` klass för att sammanfoga dokument.
+
+**Kan jag anpassa textstilar i mitt PDF-dokument?**  
+Ja, använd olika textformateringsalternativ via `TextFragment` och `TextState` klasser.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

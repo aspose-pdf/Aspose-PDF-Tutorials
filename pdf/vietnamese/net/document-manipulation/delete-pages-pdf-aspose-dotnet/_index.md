@@ -143,16 +143,21 @@ Việc xóa các trang cụ thể khỏi PDF rất đơn giản với Aspose.PDF
 Hãy thử áp dụng giải pháp này vào ứng dụng .NET tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng các biện pháp tiết kiệm bộ nhớ, chẳng hạn như xử lý tài liệu theo từng trang khi có thể.
-2. **Tôi có thể xóa các trang khỏi nhiều tệp PDF cùng lúc không?**
-   - Có, hãy lặp lại một bộ sưu tập PDF và áp dụng quy trình xóa cho từng tệp.
-3. **Nếu giấy phép của tôi sắp hết hạn trong quá trình phát triển thì sao?**
-   - Gia hạn thời gian dùng thử hoặc mua giấy phép tạm thời để truy cập liên tục.
-4. **Làm thế nào để khắc phục lỗi đường dẫn tệp?**
-   - Xác minh rằng đường dẫn là chính xác, có thể truy cập được và sử dụng đường dẫn tuyệt đối để tránh mơ hồ.
-5. **Tôi có thể tích hợp Aspose.PDF với các dịch vụ đám mây không?**
-   - Có, Aspose cung cấp API đám mây cho phép tích hợp với nhiều nền tảng đám mây khác nhau.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng các biện pháp tiết kiệm bộ nhớ, chẳng hạn như xử lý tài liệu theo từng trang khi có thể.
+
+**Tôi có thể xóa các trang khỏi nhiều tệp PDF cùng lúc không?**  
+Có, hãy lặp lại một bộ sưu tập PDF và áp dụng quy trình xóa cho từng tệp.
+
+**Nếu giấy phép của tôi sắp hết hạn trong quá trình phát triển thì sao?**  
+Gia hạn thời gian dùng thử hoặc mua giấy phép tạm thời để truy cập liên tục.
+
+**Làm thế nào để khắc phục lỗi đường dẫn tệp?**  
+Xác minh rằng đường dẫn là chính xác, có thể truy cập được và sử dụng đường dẫn tuyệt đối để tránh mơ hồ.
+
+**Tôi có thể tích hợp Aspose.PDF với các dịch vụ đám mây không?**  
+Có, Aspose cung cấp API đám mây cho phép tích hợp với nhiều nền tảng đám mây khác nhau.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

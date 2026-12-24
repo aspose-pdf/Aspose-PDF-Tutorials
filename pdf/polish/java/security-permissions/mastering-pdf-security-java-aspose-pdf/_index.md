@@ -183,20 +183,20 @@ Spróbuj wdrożyć uprawnienia dokumentu w swoim kolejnym projekcie za pomocą A
 
 ### Często zadawane pytania
 
-1. **Czym jest DocumentPrivilege?**
-   - To klasa w Aspose.PDF umożliwiająca zdefiniowanie, jakie akcje są dozwolone w dokumencie PDF.
+**Czym jest DocumentPrivilege?**  
+To klasa w Aspose.PDF umożliwiająca zdefiniowanie, jakie akcje są dozwolone w dokumencie PDF.
 
-2. **Czy mogę zezwolić konkretnym użytkownikom na dostęp do wybranych części pliku PDF?**
-   - Tak, poprzez ustawienie odpowiednich uprawnień i użycie funkcji ochrony hasłem.
+**Czy mogę zezwolić konkretnym użytkownikom na dostęp do wybranych części pliku PDF?**  
+Tak, poprzez ustawienie odpowiednich uprawnień i użycie funkcji ochrony hasłem.
 
-3. **Jak poradzić sobie z błędami podczas stosowania uprawnień?**
-   - Sprawdź, czy występują wyjątki podczas `bindPdf` Lub `setPrivilege` operacje i upewnij się, że ścieżki plików są poprawne.
+**Jak poradzić sobie z błędami podczas stosowania uprawnień?**  
+Sprawdź, czy występują wyjątki podczas `bindPdf` Lub `setPrivilege` operacje i upewnij się, że ścieżki plików są poprawne.
 
-4. **Czy można zmienić uprawnienia po udostępnieniu dokumentu?**
-   - Tak, ale konieczne będzie ustawienie odpowiednich uprawnień na początku lub zmodyfikowanie ich za pomocą funkcji Aspose.PDF.
+**Czy można zmienić uprawnienia po udostępnieniu dokumentu?**  
+Tak, ale konieczne będzie ustawienie odpowiednich uprawnień na początku lub zmodyfikowanie ich za pomocą funkcji Aspose.PDF.
 
-5. **Jak uprawnienia wpływają na rozmiar pliku PDF?**
-   - Ustawienia uprawnień nie mają znaczącego wpływu na rozmiar pliku, zmieniają głównie metadane.
+**Jak uprawnienia wpływają na rozmiar pliku PDF?**  
+Ustawienia uprawnień nie mają znaczącego wpływu na rozmiar pliku, zmieniają głównie metadane.
 
 ## Zasoby
 

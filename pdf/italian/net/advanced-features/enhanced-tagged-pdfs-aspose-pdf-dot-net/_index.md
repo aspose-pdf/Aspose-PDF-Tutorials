@@ -180,16 +180,21 @@ Impostando titoli, testo alternativo e attributi di layout, hai migliorato signi
 Prova a implementare questi miglioramenti su vari tipi di documenti ed esplora funzionalità aggiuntive come la compilazione di moduli o la crittografia con Aspose.PDF per .NET.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.PDF?**  
-   Installare tramite NuGet, CLI o Package Manager come descritto sopra.
-2. **Cos'è il testo alternativo nei PDF?**  
-   È un testo descrittivo per le immagini, utile per gli screen reader.
-3. **Posso usare Aspose.PDF per l'elaborazione batch di documenti?**  
-   Sì, è possibile elaborare più file scorrendo le directory.
-4. **In che modo i riquadri di delimitazione influiscono sul layout del documento?**  
-   Definiscono le proprietà spaziali e la posizione degli elementi su una pagina.
-5. **Cosa succede se il mio PDF non supporta i tag?**  
-   Aspose.PDF consente di aggiungere tag ai documenti esistenti per una migliore accessibilità.
+
+**Come faccio a installare Aspose.PDF?**  
+Installare tramite NuGet, CLI o Package Manager come descritto sopra.
+
+**Cos'è il testo alternativo nei PDF?**  
+È un testo descrittivo per le immagini, utile per gli screen reader.
+
+**Posso usare Aspose.PDF per l'elaborazione batch di documenti?**  
+Sì, è possibile elaborare più file scorrendo le directory.
+
+**In che modo i riquadri di delimitazione influiscono sul layout del documento?**  
+Definiscono le proprietà spaziali e la posizione degli elementi su una pagina.
+
+**Cosa succede se il mio PDF non supporta i tag?**  
+Aspose.PDF consente di aggiungere tag ai documenti esistenti per una migliore accessibilità.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

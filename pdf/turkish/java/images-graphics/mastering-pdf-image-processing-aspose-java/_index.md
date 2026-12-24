@@ -167,16 +167,21 @@ Artık bir PDF'i nasıl yükleyeceğinizi, sayfalarında nasıl gezineceğinizi,
 Daha fazla araştırma için, Aspose.PDF tarafından sunulan metin çıkarma veya PDF dönüştürme gibi diğer özellikleri denemeyi düşünün. Bu teknikleri bir sonraki projenizde uygulayarak iş akışınızı nasıl kolaylaştırabileceklerini görün!
 
 ## SSS Bölümü
-1. **Aspose.PDF için gereken minimum Java sürümü nedir?**
-   - JDK 8 veya üzeri önerilir.
-2. **Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Performansı optimize etmek için sayfaları artımlı olarak işleyin ve kaynakları etkili bir şekilde yönetin.
-3. **Aspose.PDF'yi ticari bir projede kullanabilir miyim?**
-   - Evet, ancak uzun süreli kullanım için lisans satın almanız gerekir.
-4. **Aspose.PDF Java kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/pdf/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
-5. **Aspose.PDF ile ilgili sorunları nasıl giderebilirim?**
-   - Ortak sorunları kontrol edin [destek forumu](https://forum.aspose.com/c/pdf/10) veya resmi belgelere bakın.
+
+**Aspose.PDF için gereken minimum Java sürümü nedir?**  
+JDK 8 veya üzeri önerilir.
+
+**Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Performansı optimize etmek için sayfaları artımlı olarak işleyin ve kaynakları etkili bir şekilde yönetin.
+
+**Aspose.PDF'yi ticari bir projede kullanabilir miyim?**  
+Evet, ancak uzun süreli kullanım için lisans satın almanız gerekir.
+
+**Aspose.PDF Java kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/pdf/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
+
+**Aspose.PDF ile ilgili sorunları nasıl giderebilirim?**  
+Ortak sorunları kontrol edin [destek forumu](https://forum.aspose.com/c/pdf/10) veya resmi belgelere bakın.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/pdf/java/

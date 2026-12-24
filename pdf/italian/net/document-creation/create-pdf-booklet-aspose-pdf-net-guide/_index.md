@@ -139,20 +139,20 @@ Pronti a iniziare a creare i vostri opuscoli PDF? Esplorate le risorse qui sotto
 
 ## Sezione FAQ
 
-1. **Che cosa è un opuscolo PDF?**
-   Un opuscolo riorganizza le pagine di un documento in modo che possano essere stampate fronte retro, piegate e rilegate facilmente.
+**Che cosa è un opuscolo PDF?**  
+Un opuscolo riorganizza le pagine di un documento in modo che possano essere stampate fronte retro, piegate e rilegate facilmente.
 
-2. **Posso usare Aspose.PDF gratuitamente?**
-   Sì, puoi provarlo con una licenza di prova gratuita.
+**Posso usare Aspose.PDF gratuitamente?**  
+Sì, puoi provarlo con una licenza di prova gratuita.
 
-3. **Come posso gestire in modo efficiente file di grandi dimensioni in .NET utilizzando Aspose.PDF?**
-   Utilizza i flussi per leggere e scrivere file PDF senza caricare l'intero file nella memoria.
+**Come posso gestire in modo efficiente file di grandi dimensioni in .NET utilizzando Aspose.PDF?**  
+Utilizza i flussi per leggere e scrivere file PDF senza caricare l'intero file nella memoria.
 
-4. **Quali sono alcune limitazioni della prova gratuita di Aspose.PDF?**
-   Le prove gratuite potrebbero prevedere restrizioni sulle funzionalità o sulle dimensioni dei documenti.
+**Quali sono alcune limitazioni della prova gratuita di Aspose.PDF?**  
+Le prove gratuite potrebbero prevedere restrizioni sulle funzionalità o sulle dimensioni dei documenti.
 
-5. **Come posso ottimizzare le prestazioni durante la creazione di opuscoli PDF?**
-   Ridurre al minimo le operazioni non necessarie, utilizzare strutture dati efficienti e gestire le risorse con attenzione.
+**Come posso ottimizzare le prestazioni durante la creazione di opuscoli PDF?**  
+Ridurre al minimo le operazioni non necessarie, utilizzare strutture dati efficienti e gestire le risorse con attenzione.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

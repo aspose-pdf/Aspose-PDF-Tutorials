@@ -162,20 +162,20 @@ Ready to try adding bookmarks to your own PDFs? Dive in and see the results!
 
 ## FAQ Section
 
-1. **What is Aspose.PDF .NET?**
-   - It's a library that allows developers to create, modify, and manipulate PDF files programmatically using .NET languages like C#.
-   
-2. **How do I get started with Aspose.PDF for .NET?**
-   - Install the package via NuGet or Package Manager as described in the setup section.
+**What is Aspose.PDF .NET?**  
+It's a library that allows developers to create, modify, and manipulate PDF files programmatically using .NET languages like C#.
 
-3. **Can I add multiple bookmarks to a single PDF document?**
-   - Yes, you can create and add multiple `OutlineItemCollection` objects to the same document's outline collection.
+**How do I get started with Aspose.PDF for .NET?**  
+Install the package via NuGet or Package Manager as described in the setup section.
 
-4. **What are some common issues when adding bookmarks?**
-   - Common problems include incorrect file paths and version compatibility issues with the Aspose.PDF library.
+**Can I add multiple bookmarks to a single PDF document?**  
+Yes, you can create and add multiple `OutlineItemCollection` objects to the same document's outline collection.
 
-5. **Where can I find more resources on Aspose.PDF for .NET?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/pdf/net/) or explore their [support forum](https://forum.aspose.com/c/pdf/10) for additional help and guidance.
+**What are some common issues when adding bookmarks?**  
+Common problems include incorrect file paths and version compatibility issues with the Aspose.PDF library.
+
+**Where can I find more resources on Aspose.PDF for .NET?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/pdf/net/) or explore their [support forum](https://forum.aspose.com/c/pdf/10) for additional help and guidance.
 
 ## Resources
 

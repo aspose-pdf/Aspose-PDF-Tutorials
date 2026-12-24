@@ -141,13 +141,18 @@ Gratulálunk! Most már elsajátítottad a hitelesített HTTP-kérések létreho
 - Integrálja ezt a megoldást nagyobb projektekbe vagy munkafolyamatokba.
 **Cselekvésre ösztönzés:** Próbáld meg megvalósítani ezt a megoldást a következő projektedben. Oszd meg a tapasztalataidat és az esetleges testreszabásokat!
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Az Aspose.PDF for .NET egy hatékony könyvtár, amely programozott módon hozhat létre, manipulálhat és konvertálhat PDF dokumentumokat.
-2. **Ezzel a módszerrel konvertálhatok JavaScriptet tartalmazó HTML oldalakat PDF-be?**
-   - Igen, de győződjön meg arról, hogy az összes szkript lefut a konvertálás előtt, hogy rögzítse a HTML-tartalom végső renderelt állapotát.
-3. **Hogyan kezelhetem hatékonyan a nagy HTTP válaszokat?**
-   - Az adatokat fokozatosan streamelheted, és darabokban dolgozhatod fel, ahelyett, hogy egyszerre mindent betöltenél a memóriába.
-4. **Mi van, ha a PDF-fájljaimnak speciális formázásra vagy stílusra van szükségük?**
-   - Testreszabás az Aspose.PDF kiterjedt API-jával a stílusok, betűtípusok, elrendezések stb. módosításához.
-5. **Használhatom ezt a módszert más programozási nyelvekkel?**
-   - Igen, az Aspose.PDF elérhető Java, C++ és más nyelveken. A koncepciók platformonként hasonlóak.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Az Aspose.PDF for .NET egy hatékony könyvtár, amely programozott módon hozhat létre, manipulálhat és konvertálhat PDF dokumentumokat.
+
+**Ezzel a módszerrel konvertálhatok JavaScriptet tartalmazó HTML oldalakat PDF-be?**  
+Igen, de győződjön meg arról, hogy az összes szkript lefut a konvertálás előtt, hogy rögzítse a HTML-tartalom végső renderelt állapotát.
+
+**Hogyan kezelhetem hatékonyan a nagy HTTP válaszokat?**  
+Az adatokat fokozatosan streamelheted, és darabokban dolgozhatod fel, ahelyett, hogy egyszerre mindent betöltenél a memóriába.
+
+**Mi van, ha a PDF-fájljaimnak speciális formázásra vagy stílusra van szükségük?**  
+Testreszabás az Aspose.PDF kiterjedt API-jával a stílusok, betűtípusok, elrendezések stb. módosításához.
+
+**Használhatom ezt a módszert más programozási nyelvekkel?**  
+Igen, az Aspose.PDF elérhető Java, C++ és más nyelveken. A koncepciók platformonként hasonlóak.

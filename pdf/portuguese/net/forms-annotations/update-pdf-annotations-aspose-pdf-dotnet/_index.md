@@ -162,16 +162,21 @@ Agora você aprendeu a usar o Aspose.PDF para .NET para atualizar anotações em
 **Pronto para encarar o desafio? Experimente implementar estas técnicas e veja como elas podem otimizar seus processos de gerenciamento de PDF!**
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca que fornece funcionalidades abrangentes para criar, editar e converter arquivos PDF em aplicativos .NET.
-2. **Posso atualizar anotações sem modificar a aparência do documento original?**
-   - Sim, você pode modificar seletivamente as propriedades de anotação sem alterar a aparência geral do seu documento.
-3. **Que tipos de anotações podem ser atualizadas usando o Aspose.PDF?**
-   - Vários tipos de anotação, como FreeTextAnnotation e HighlightAnnotation, podem ser manipulados programaticamente.
-4. **É possível usar o Aspose.PDF em um aplicativo .NET multiplataforma?**
-   - Com certeza! O Aspose.PDF é compatível com .NET Core, permitindo o uso em diferentes sistemas operacionais, incluindo Windows, macOS e Linux.
-5. **Como lidar com erros ao atualizar anotações com o Aspose.PDF?**
-   - Implemente o tratamento de erros capturando exceções durante atualizações de anotações para garantir um comportamento robusto do aplicativo.
+
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca que fornece funcionalidades abrangentes para criar, editar e converter arquivos PDF em aplicativos .NET.
+
+**Posso atualizar anotações sem modificar a aparência do documento original?**  
+Sim, você pode modificar seletivamente as propriedades de anotação sem alterar a aparência geral do seu documento.
+
+**Que tipos de anotações podem ser atualizadas usando o Aspose.PDF?**  
+Vários tipos de anotação, como FreeTextAnnotation e HighlightAnnotation, podem ser manipulados programaticamente.
+
+**É possível usar o Aspose.PDF em um aplicativo .NET multiplataforma?**  
+Com certeza! O Aspose.PDF é compatível com .NET Core, permitindo o uso em diferentes sistemas operacionais, incluindo Windows, macOS e Linux.
+
+**Como lidar com erros ao atualizar anotações com o Aspose.PDF?**  
+Implemente o tratamento de erros capturando exceções durante atualizações de anotações para garantir um comportamento robusto do aplicativo.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

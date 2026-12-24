@@ -151,16 +151,21 @@ document.Save("YOUR_OUTPUT_DIRECTORY/" + "AddImageStampAsBackgroundInFloatingBox
 - 嘗試在您自己的專案中實施這些技術，看看它們如何增強文件管理流程。
 
 ## 常見問題部分
-1. **什麼是圖像印章？**
-   - 圖像印章是添加到 PDF 的圖形元素，通常用於徽標或浮水印。
-2. **我可以在同一頁上新增多個圖章嗎？**
-   - 是的，您可以重複添加 `ImageStamp` 物件到任意數量的頁面。
-3. **如何旋轉影像印章？**
-   - 使用 `Rotate` 屬性來設定不同的角度，例如 90 度、180 度或 270 度。
-4. **可以調整印章不透明度嗎？**
-   - 絕對地。這 `Opacity` 屬性範圍從 0（完全透明）到 1（完全不透明）。
-5. **在哪裡可以獲得 Aspose.PDF 庫？**
-   - 按照前面所述透過 NuGet 下載或訪問 [Aspose的下載頁面](https://releases。aspose.com/pdf/net/).
+
+**什麼是圖像印章？**  
+圖像印章是添加到 PDF 的圖形元素，通常用於徽標或浮水印。
+
+**我可以在同一頁上新增多個圖章嗎？**  
+是的，您可以重複添加 `ImageStamp` 物件到任意數量的頁面。
+
+**如何旋轉影像印章？**  
+使用 `Rotate` 屬性來設定不同的角度，例如 90 度、180 度或 270 度。
+
+**可以調整印章不透明度嗎？**  
+絕對地。這 `Opacity` 屬性範圍從 0（完全透明）到 1（完全不透明）。
+
+**在哪裡可以獲得 Aspose.PDF 庫？**  
+按照前面所述透過 NuGet 下載或訪問 [Aspose的下載頁面](https://releases。aspose.com/pdf/net/).
 
 ## 資源
 - **文件:** [Aspose PDF .NET 文檔](https://reference.aspose.com/pdf/net/)

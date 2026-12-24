@@ -145,16 +145,21 @@ Metni verimli bir şekilde çıkarmak performans için çok önemlidir. İşte b
 Daha ileri gitmeye hazır mısınız? Bu teknikleri bir sonraki projenizde uygulayın ve farkı görün!
 
 ## SSS Bölümü
-1. **Aspose.PDF kullanarak parola korumalı PDF'lerden metin çıkarabilir miyim?**
-   - Evet, Aspose.PDF başlatma sırasında parola girerek korumalı dosyaların açılmasını destekler.
-2. **Bir sayfadan veri çıkarıldığında metin dönmezse ne yapmalıyım?**
-   - Sayfanın gerçek metin içerdiğini ve yalnızca resim veya taranmış içerik içermediğini doğrulayın.
-3. **Büyük PDF'leri işlerken performansı nasıl optimize edebilirim?**
-   - Belgeyi daha küçük parçalara ayırmayı, bellek kullanımını optimize etmeyi ve mümkün olan durumlarda eşzamansız yöntemlerden yararlanmayı düşünün.
-4. **Aspose.PDF .NET yüksek hacimli veri çıkarma görevleri için uygun mudur?**
-   - Kesinlikle! Kapsamlı operasyonları verimlilik ve ölçeklenebilirlikle idare edecek şekilde tasarlanmıştır.
-5. **Gerektiğinde ek kaynakları veya desteği nereden bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) ve [Destek Forumu](https://forum.aspose.com/c/pdf/10) rehberlik ve toplum desteği için.
+
+**Aspose.PDF kullanarak parola korumalı PDF'lerden metin çıkarabilir miyim?**  
+Evet, Aspose.PDF başlatma sırasında parola girerek korumalı dosyaların açılmasını destekler.
+
+**Bir sayfadan veri çıkarıldığında metin dönmezse ne yapmalıyım?**  
+Sayfanın gerçek metin içerdiğini ve yalnızca resim veya taranmış içerik içermediğini doğrulayın.
+
+**Büyük PDF'leri işlerken performansı nasıl optimize edebilirim?**  
+Belgeyi daha küçük parçalara ayırmayı, bellek kullanımını optimize etmeyi ve mümkün olan durumlarda eşzamansız yöntemlerden yararlanmayı düşünün.
+
+**Aspose.PDF .NET yüksek hacimli veri çıkarma görevleri için uygun mudur?**  
+Kesinlikle! Kapsamlı operasyonları verimlilik ve ölçeklenebilirlikle idare edecek şekilde tasarlanmıştır.
+
+**Gerektiğinde ek kaynakları veya desteği nereden bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) ve [Destek Forumu](https://forum.aspose.com/c/pdf/10) rehberlik ve toplum desteği için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/)

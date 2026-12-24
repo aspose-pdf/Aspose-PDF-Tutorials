@@ -177,9 +177,12 @@ In diesem Tutorial haben wir untersucht, wie Sie PDF-Tabellen mit Aspose.PDF fü
 Nächste Schritte könnten das Experimentieren mit zusätzlichen Dokumentelementen oder die Integration dieser Lösung in größere Systeme sein. Beginnen Sie mit der Implementierung und erleben Sie, wie sich Ihr Dokumentenerstellungsprozess verändert!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.PDF für Java in einem kommerziellen Projekt verwenden?**
-   - Ja, aber für die kommerzielle Nutzung müssen Sie eine Lizenz erwerben.
-2. **Wie gehe ich effizient mit großen Tabellen um?**
-   - Erwägen Sie die Optimierung Ihrer Datenstrukturen und die Minimierung von Vorgängen innerhalb von Schleifen.
-3. **Gibt es Unterstützung für mehrsprachige PDFs?**
-   - Ja, Aspose.PDF unterstützt mehrere Sprachen. Stellen Sie sicher, dass die Textkodierung richtig eingestellt ist.
+
+**Kann ich Aspose.PDF für Java in einem kommerziellen Projekt verwenden?**  
+Ja, aber für die kommerzielle Nutzung müssen Sie eine Lizenz erwerben.
+
+**Wie gehe ich effizient mit großen Tabellen um?**  
+Erwägen Sie die Optimierung Ihrer Datenstrukturen und die Minimierung von Vorgängen innerhalb von Schleifen.
+
+**Gibt es Unterstützung für mehrsprachige PDFs?**  
+Ja, Aspose.PDF unterstützt mehrere Sprachen. Stellen Sie sicher, dass die Textkodierung richtig eingestellt ist.

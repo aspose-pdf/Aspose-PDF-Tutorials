@@ -115,16 +115,22 @@ Enregistrez le document dans un nouvel emplacement ou avec toutes les modificati
 En suivant ce guide, vous avez appris à optimiser vos PDF avec Aspose.PDF pour .NET, en veillant à ce qu'ils soient légers et conservent une esthétique professionnelle. Explorez les fonctionnalités supplémentaires de la bibliothèque pour améliorer la gestion des documents.
 **Prochaines étapes :** Expérimentez différentes transformations de texte et explorez des techniques de manipulation PDF plus avancées proposées par Aspose.PDF.
 ## Section FAQ
-1. **Quel est le principal avantage de la suppression des polices inutilisées dans un PDF ?**
-   - Réduit la taille du fichier, ce qui entraîne des temps de chargement plus rapides et une utilisation moindre de l'espace de stockage.
-2. **Puis-je remplacer n'importe quelle police par Arial Bold en utilisant Aspose.PDF ?**
-   - Oui, tant que la police existe dans votre système ou dans le référentiel auquel vous faites référence.
-3. **Comment Aspose.PDF gère-t-il les licences pour une utilisation commerciale ?**
-   - Une licence d'achat est requise pour les applications commerciales ; une licence temporaire ou d'essai peut être acquise à des fins d'évaluation.
-4. **Que se passe-t-il si Arial Bold n'est pas disponible sur mon système ?**
-   - L'application tentera de trouver la police dans le référentiel de polices par défaut spécifié par Aspose.PDF.
-5. **Est-il nécessaire de sauvegarder le document après avoir apporté des modifications ?**
-   - Oui, la sauvegarde est essentielle pour appliquer et conserver toutes les modifications apportées lors du traitement.
+
+**Quel est le principal avantage de la suppression des polices inutilisées dans un PDF ?**  
+Réduit la taille du fichier, ce qui entraîne des temps de chargement plus rapides et une utilisation moindre de l'espace de stockage.
+
+**Puis-je remplacer n'importe quelle police par Arial Bold en utilisant Aspose.PDF ?**  
+Oui, tant que la police existe dans votre système ou dans le référentiel auquel vous faites référence.
+
+**Comment Aspose.PDF gère-t-il les licences pour une utilisation commerciale ?**  
+Une licence d'achat est requise pour les applications commerciales ; une licence temporaire ou d'essai peut être acquise à des fins d'évaluation.
+
+**Que se passe-t-il si Arial Bold n'est pas disponible sur mon système ?**  
+L'application tentera de trouver la police dans le référentiel de polices par défaut spécifié par Aspose.PDF.
+
+**Est-il nécessaire de sauvegarder le document après avoir apporté des modifications ?**  
+Oui, la sauvegarde est essentielle pour appliquer et conserver toutes les modifications apportées lors du traitement.
+
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Télécharger la dernière version](https://releases.aspose.com/pdf/net/)

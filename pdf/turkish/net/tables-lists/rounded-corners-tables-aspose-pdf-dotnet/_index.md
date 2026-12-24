@@ -137,20 +137,20 @@ Aspose.PDF'nin sunduklarını keşfetmeye devam etmek için, belgelerini daha de
 
 ## SSS Bölümü
 
-1. **Aspose.PDF nedir?**
-   - .NET ortamlarında PDF belgelerini programlı olarak yönetmek için güçlü bir kütüphane.
-   
-2. **Aspose.PDF'yi nasıl yüklerim?**
-   - Yukarıda ayrıntılı olarak açıklandığı gibi paket yöneticisini veya NuGet kullanıcı arayüzünü kullanarak projenize ekleyin.
+**Aspose.PDF nedir?**  
+.NET ortamlarında PDF belgelerini programlı olarak yönetmek için güçlü bir kütüphane.
 
-3. **Yuvarlatılmış köşeleri diğer masa stillerinde de kullanabilir miyim?**
-   - Evet, daha özelleştirilmiş tasarımlar için yuvarlatılmış köşeleri çeşitli kenarlık stilleri ve renkleriyle birleştirebilirsiniz.
+**Aspose.PDF'yi nasıl yüklerim?**  
+Yukarıda ayrıntılı olarak açıklandığı gibi paket yöneticisini veya NuGet kullanıcı arayüzünü kullanarak projenize ekleyin.
 
-4. **Aspose.PDF kullanırken performans açısından en iyi uygulamalar nelerdir?**
-   - Nesneleri derhal elden çıkarın ve karmaşık işlemleri verimli bir şekilde yönetmek için yerleşik işlevlerden yararlanın.
+**Yuvarlatılmış köşeleri diğer masa stillerinde de kullanabilir miyim?**  
+Evet, daha özelleştirilmiş tasarımlar için yuvarlatılmış köşeleri çeşitli kenarlık stilleri ve renkleriyle birleştirebilirsiniz.
 
-5. **Aspose.PDF'in tüm kullanımları için lisans gerekli midir?**
-   - İlk keşif için ücretsiz deneme yeterlidir, ancak üretim kullanımı için ücretli lisans gereklidir.
+**Aspose.PDF kullanırken performans açısından en iyi uygulamalar nelerdir?**  
+Nesneleri derhal elden çıkarın ve karmaşık işlemleri verimli bir şekilde yönetmek için yerleşik işlevlerden yararlanın.
+
+**Aspose.PDF'in tüm kullanımları için lisans gerekli midir?**  
+İlk keşif için ücretsiz deneme yeterlidir, ancak üretim kullanımı için ücretli lisans gereklidir.
 
 ## Kaynaklar
 

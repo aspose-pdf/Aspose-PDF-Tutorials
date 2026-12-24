@@ -187,20 +187,20 @@ Denemeye hazır mısınız? Çözümü uygulayın ve projelerinizi nasıl geliş
 
 ## SSS Bölümü
 
-1. **HTML içeriğim düzgün şekilde görüntülenmiyorsa sorunu nasıl giderebilirim?**  
-   HTML sözdiziminizin doğru olduğundan ve Aspose.PDF tarafından desteklendiğinden emin olun. Desteklenmeyen etiketler veya öznitelikler olup olmadığını kontrol edin.
+**HTML içeriğim düzgün şekilde görüntülenmiyorsa sorunu nasıl giderebilirim?**  
+HTML sözdiziminizin doğru olduğundan ve Aspose.PDF tarafından desteklendiğinden emin olun. Desteklenmeyen etiketler veya öznitelikler olup olmadığını kontrol edin.
 
-2. **Tek bir PDF sayfasına birden fazla HTML parçası ekleyebilir miyim?**  
-   Evet, birden fazla ekleyebilirsiniz `HtmlFragment` Aynı sayfanın paragraf koleksiyonuna ait nesneler.
+**Tek bir PDF sayfasına birden fazla HTML parçası ekleyebilir miyim?**  
+Evet, birden fazla ekleyebilirsiniz `HtmlFragment` Aynı sayfanın paragraf koleksiyonuna ait nesneler.
 
-3. **HtmlFragment kullanırken listelerimi CSS ile biçimlendirmek mümkün mü?**  
-   Doğrudan CSS desteği sınırlı olsa da, HTML içeriğinizdeki satır içi stiller PDF'e uygulanacaktır.
+**HtmlFragment kullanırken listelerimi CSS ile biçimlendirmek mümkün mü?**  
+Doğrudan CSS desteği sınırlı olsa da, HTML içeriğinizdeki satır içi stiller PDF'e uygulanacaktır.
 
-4. **Büyük ölçekli uygulamalar için lisanslamayı nasıl yaparım?**  
-   Deneme sınırlarının ötesinde kapsamlı bir kullanım gerekiyorsa ticari bir lisans satın almayı düşünün.
+**Büyük ölçekli uygulamalar için lisanslamayı nasıl yaparım?**  
+Deneme sınırlarının ötesinde kapsamlı bir kullanım gerekiyorsa ticari bir lisans satın almayı düşünün.
 
-5. **HTML'yi PDF'ye dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
-   Yaygın sorunlar arasında desteklenmeyen etiketler, yanlış biçimlendirme ve karmaşık düzenlerde performans darboğazları yer alır.
+**HTML'yi PDF'ye dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında desteklenmeyen etiketler, yanlış biçimlendirme ve karmaşık düzenlerde performans darboğazları yer alır.
 
 ## Kaynaklar
 

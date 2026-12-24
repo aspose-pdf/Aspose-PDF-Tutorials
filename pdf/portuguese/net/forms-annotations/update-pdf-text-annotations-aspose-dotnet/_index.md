@@ -154,16 +154,20 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar essas
 
 ## Seção de perguntas frequentes
 
-1. **Como posso atualizar várias anotações de uma só vez?**
-   - Faça um loop através do `Annotations` coleta e aplica alterações conforme necessário.
-2. **Posso alterar propriedades de anotação além do tamanho e da cor da fonte?**
-   - Sim, o Aspose.PDF suporta várias propriedades, como estilo de borda, opacidade, etc.
-3. **E se não houver anotações em uma página?**
-   - Implemente verificações para lidar com esses casos com elegância.
-4. **Como posso garantir a compatibilidade com diferentes versões de PDF?**
-   - O Aspose.PDF foi projetado para vários padrões de PDF; no entanto, testes são recomendados.
-5. **É possível automatizar esse processo para grandes lotes de documentos?**
-   - Com certeza! Use loops e técnicas de processamento em lote para lidar com múltiplos arquivos com eficiência.
+**Como posso atualizar várias anotações de uma só vez?**  
+Faça um loop através do `Annotations` coleta e aplica alterações conforme necessário.
+
+**Posso alterar propriedades de anotação além do tamanho e da cor da fonte?**  
+Sim, o Aspose.PDF suporta várias propriedades, como estilo de borda, opacidade, etc.
+
+**E se não houver anotações em uma página?**  
+Implemente verificações para lidar com esses casos com elegância.
+
+**Como posso garantir a compatibilidade com diferentes versões de PDF?**  
+O Aspose.PDF foi projetado para vários padrões de PDF; no entanto, testes são recomendados.
+
+**É possível automatizar esse processo para grandes lotes de documentos?**  
+Com certeza! Use loops e técnicas de processamento em lote para lidar com múltiplos arquivos com eficiência.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

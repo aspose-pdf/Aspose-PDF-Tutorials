@@ -132,16 +132,21 @@ Trong hướng dẫn này, bạn đã học cách chèn trang vào PDF bằng As
 Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chèn các trang từ nhiều tệp PDF vào một tài liệu không?**  
-   Có, bằng cách xử lý tuần tự từng tệp nguồn và điều chỉnh chỉ mục cho phù hợp.
-2. **Tôi phải làm sao nếu gặp lỗi về số trang?**  
-   Kiểm tra lại phạm vi chỉ mục và đảm bảo chúng nằm trong giới hạn tổng số trang của tài liệu.
-3. **Làm thế nào tôi có thể xử lý các tập tin PDF lớn một cách hiệu quả?**  
-   Sử dụng luồng để giảm thiểu dung lượng bộ nhớ và cân nhắc xử lý theo từng phần nếu cần thiết.
-4. **Có cách nào để xem trước những thay đổi trước khi lưu không?**  
-   Hiện tại, Aspose.PDF không hỗ trợ xem trước trực tiếp, nhưng bạn có thể tạo đầu ra trung gian để xem lại.
-5. **Chi phí cấp phép sử dụng cho mục đích thương mại là bao nhiêu?**  
-   Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thông tin chi tiết về giá cả và các lựa chọn.
+
+**Tôi có thể chèn các trang từ nhiều tệp PDF vào một tài liệu không?**  
+Có, bằng cách xử lý tuần tự từng tệp nguồn và điều chỉnh chỉ mục cho phù hợp.
+
+**Tôi phải làm sao nếu gặp lỗi về số trang?**  
+Kiểm tra lại phạm vi chỉ mục và đảm bảo chúng nằm trong giới hạn tổng số trang của tài liệu.
+
+**Làm thế nào tôi có thể xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng luồng để giảm thiểu dung lượng bộ nhớ và cân nhắc xử lý theo từng phần nếu cần thiết.
+
+**Có cách nào để xem trước những thay đổi trước khi lưu không?**  
+Hiện tại, Aspose.PDF không hỗ trợ xem trước trực tiếp, nhưng bạn có thể tạo đầu ra trung gian để xem lại.
+
+**Chi phí cấp phép sử dụng cho mục đích thương mại là bao nhiêu?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thông tin chi tiết về giá cả và các lựa chọn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

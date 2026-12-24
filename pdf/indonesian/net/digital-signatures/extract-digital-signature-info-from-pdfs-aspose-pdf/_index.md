@@ -204,20 +204,20 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam pr
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.PDF for .NET digunakan?**
-   - Ini adalah pustaka yang dirancang untuk memanipulasi dokumen PDF, termasuk mengekstrak dan memverifikasi tanda tangan digital.
-   
-2. **Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah pustaka yang dirancang untuk memanipulasi dokumen PDF, termasuk mengekstrak dan memverifikasi tanda tangan digital.
 
-3. **Bagaimana cara menangani kesalahan saat mengekstrak sertifikat?**
-   - Gunakan blok try-catch untuk mengelola pengecualian, terutama untuk masalah akses berkas.
+**Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
 
-4. **Apakah mungkin untuk mengekstrak beberapa tanda tangan sekaligus?**
-   - Tentu saja! Ulangi daftar nama tanda tangan yang diambil oleh `GetSignNames()`.
+**Bagaimana cara menangani kesalahan saat mengekstrak sertifikat?**  
+Gunakan blok try-catch untuk mengelola pengecualian, terutama untuk masalah akses berkas.
 
-5. **Jenis tanda tangan digital apa yang dapat diproses?**
-   - Aspose.PDF menangani berbagai jenis, termasuk PKCS#1 dan PKCS#7.
+**Apakah mungkin untuk mengekstrak beberapa tanda tangan sekaligus?**  
+Tentu saja! Ulangi daftar nama tanda tangan yang diambil oleh `GetSignNames()`.
+
+**Jenis tanda tangan digital apa yang dapat diproses?**  
+Aspose.PDF menangani berbagai jenis, termasuk PKCS#1 dan PKCS#7.
 
 ## Sumber daya
 

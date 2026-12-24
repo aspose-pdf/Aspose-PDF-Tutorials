@@ -144,20 +144,20 @@ La création de PDF avec des marges de page personnalisées et le traçage de li
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque complète qui permet aux développeurs de créer, modifier et convertir des documents PDF dans des applications .NET.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque complète qui permet aux développeurs de créer, modifier et convertir des documents PDF dans des applications .NET.
 
-2. **Puis-je définir des marges différentes pour chaque page ?**
-   - Oui, vous pouvez personnaliser le `Margin` propriétés individuellement pour chaque page de votre document.
+**Puis-je définir des marges différentes pour chaque page ?**  
+Oui, vous pouvez personnaliser le `Margin` propriétés individuellement pour chaque page de votre document.
 
-3. **Comment puis-je m'assurer que mes lignes sont visibles sur un arrière-plan ?**
-   - Définissez la couleur de la ligne sur une teinte contrastée à l'aide de la `Color` propriété de la `Line` objet.
+**Comment puis-je m'assurer que mes lignes sont visibles sur un arrière-plan ?**  
+Définissez la couleur de la ligne sur une teinte contrastée à l'aide de la `Color` propriété de la `Line` objet.
 
-4. **L'utilisation d'Aspose.PDF est-elle gratuite ?**
-   - Vous pouvez l'utiliser avec une licence temporaire ou acheter une version complète pour des fonctionnalités et un support étendus.
+**L'utilisation d'Aspose.PDF est-elle gratuite ?**  
+Vous pouvez l'utiliser avec une licence temporaire ou acheter une version complète pour des fonctionnalités et un support étendus.
 
-5. **Puis-je dessiner d’autres formes en plus des lignes ?**
-   - Absolument, Aspose.PDF prend en charge diverses formes telles que les rectangles, les ellipses et les polygones.
+**Puis-je dessiner d’autres formes en plus des lignes ?**  
+Absolument, Aspose.PDF prend en charge diverses formes telles que les rectangles, les ellipses et les polygones.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

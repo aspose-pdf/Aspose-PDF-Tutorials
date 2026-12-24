@@ -152,16 +152,20 @@ Bạn đã sẵn sàng triển khai giải pháp này vào một dự án chưa?
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể trích xuất hình ảnh từ các tệp PDF được bảo vệ bằng mật khẩu bằng Aspose.PDF cho .NET không?** 
-   Có, bằng cách cung cấp mật khẩu chính xác khi đóng tài liệu.
-2. **Tôi có thể lưu hình ảnh đã trích xuất dưới định dạng nào?** 
-   Bạn có thể chỉ định các định dạng như JPEG, PNG, v.v., tùy theo nhu cầu của mình.
-3. **Tôi phải xử lý lỗi trong quá trình trích xuất như thế nào?** 
-   Triển khai các khối try-catch xung quanh logic trích xuất để quản lý các ngoại lệ một cách hợp lý.
-4. **Có thể trích xuất chỉ những trang cụ thể không?**
-   Có, thiết lập phạm vi trang bằng cách sử dụng `pdfExtractor.StartPage` Và `pdfExtractor.EndPage`.
-5. **Tôi phải làm sao nếu cần trích xuất các loại phương tiện khác từ PDF?** 
-   Aspose.PDF hỗ trợ trích xuất văn bản, tệp đính kèm, v.v.; hãy tham khảo tài liệu của họ để biết thông tin chi tiết.
+**Tôi có thể trích xuất hình ảnh từ các tệp PDF được bảo vệ bằng mật khẩu bằng Aspose.PDF cho .NET không?**  
+Có, bằng cách cung cấp mật khẩu chính xác khi đóng tài liệu.
+
+**Tôi có thể lưu hình ảnh đã trích xuất dưới định dạng nào?**  
+Bạn có thể chỉ định các định dạng như JPEG, PNG, v.v., tùy theo nhu cầu của mình.
+
+**Tôi phải xử lý lỗi trong quá trình trích xuất như thế nào?**  
+Triển khai các khối try-catch xung quanh logic trích xuất để quản lý các ngoại lệ một cách hợp lý.
+
+**Có thể trích xuất chỉ những trang cụ thể không?**  
+Có, thiết lập phạm vi trang bằng cách sử dụng `pdfExtractor.StartPage` Và `pdfExtractor.EndPage`.
+
+**Tôi phải làm sao nếu cần trích xuất các loại phương tiện khác từ PDF?**  
+Aspose.PDF hỗ trợ trích xuất văn bản, tệp đính kèm, v.v.; hãy tham khảo tài liệu của họ để biết thông tin chi tiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

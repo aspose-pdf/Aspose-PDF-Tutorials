@@ -147,20 +147,20 @@ Készen áll a megoldások bevezetésére? Kezdjen kísérletezni, és fedezze f
 
 ## GYIK szekció
 
-1. **Mi az a mért licenc az Aspose.PDF-ben?**
-   - A mért licenc meghatározott paraméterek alapján korlátozza a használatot, lehetővé téve a korlátozott próbaverziót.
-   
-2. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a NuGet csomagkezelőt vagy a .NET CLI-t a fent leírtak szerint.
+**Mi az a mért licenc az Aspose.PDF-ben?**  
+A mért licenc meghatározott paraméterek alapján korlátozza a használatot, lehetővé téve a korlátozott próbaverziót.
 
-3. **Használhatom az Aspose.PDF fájlt licenc nélkül?**
-   - Igen, de olyan értékelési korlátozásokkal fog találkozni, mint a vízjelek és az oldalfeldolgozási korlátok.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a NuGet csomagkezelőt vagy a .NET CLI-t a fent leírtak szerint.
 
-4. **Hogyan kérhetek le metaadatokat egy PDF-ből az Aspose.PDF használatával?**
-   - Használd a `Document.Info` tulajdonság a dokumentum különböző részleteinek, például a szerző vagy a létrehozási dátum elérésére.
+**Használhatom az Aspose.PDF fájlt licenc nélkül?**  
+Igen, de olyan értékelési korlátozásokkal fog találkozni, mint a vízjelek és az oldalfeldolgozási korlátok.
 
-5. **Van támogatás a .NET Core-hoz az Aspose.PDF fájllal?**
-   - Igen, az Aspose.PDF kompatibilis a .NET Standarddal, így működik a .NET Core projekteken.
+**Hogyan kérhetek le metaadatokat egy PDF-ből az Aspose.PDF használatával?**  
+Használd a `Document.Info` tulajdonság a dokumentum különböző részleteinek, például a szerző vagy a létrehozási dátum elérésére.
+
+**Van támogatás a .NET Core-hoz az Aspose.PDF fájllal?**  
+Igen, az Aspose.PDF kompatibilis a .NET Standarddal, így működik a .NET Core projekteken.
 
 ## Erőforrás
 

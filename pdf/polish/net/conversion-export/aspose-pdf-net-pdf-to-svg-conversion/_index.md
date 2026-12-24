@@ -128,16 +128,20 @@ Następnie zapoznaj się z dodatkowymi funkcjami Aspose.PDF lub spróbuj przekon
 
 ## Sekcja FAQ
 
-1. **Czym jest SVG?**
-   - Skalowalna grafika wektorowa (SVG) to obrazy wektorowe oparte na formacie XML, które obsługują interaktywność i animację.
-2. **Czy mogę przekonwertować wielostronicowe pliki PDF do pojedynczego pliku SVG?**
-   - Aspose.PDF zapisuje każdą stronę jako osobny plik SVG, ale można je scalić, korzystając z dodatkowych narzędzi lub skryptów.
-3. **Czy można dostosować jakość wyjściowego pliku SVG?**
-   - Tak, dostosuj ustawienia w `SvgSaveOptions` dla rozdzielczości i innych parametrów mających wpływ na jakość.
-4. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Przed konwersją skorzystaj z funkcji odszyfrowywania pliku Aspose.PDF, podając w razie potrzeby hasło.
-5. **Czy można go używać w zastosowaniach komercyjnych?**
-   - Oczywiście. Upewnij się, że masz odpowiednią licencję od Aspose podczas wdrażania w środowiskach produkcyjnych.
+**Czym jest SVG?**  
+Skalowalna grafika wektorowa (SVG) to obrazy wektorowe oparte na formacie XML, które obsługują interaktywność i animację.
+
+**Czy mogę przekonwertować wielostronicowe pliki PDF do pojedynczego pliku SVG?**  
+Aspose.PDF zapisuje każdą stronę jako osobny plik SVG, ale można je scalić, korzystając z dodatkowych narzędzi lub skryptów.
+
+**Czy można dostosować jakość wyjściowego pliku SVG?**  
+Tak, dostosuj ustawienia w `SvgSaveOptions` dla rozdzielczości i innych parametrów mających wpływ na jakość.
+
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Przed konwersją skorzystaj z funkcji odszyfrowywania pliku Aspose.PDF, podając w razie potrzeby hasło.
+
+**Czy można go używać w zastosowaniach komercyjnych?**  
+Oczywiście. Upewnij się, że masz odpowiednią licencję od Aspose podczas wdrażania w środowiskach produkcyjnych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

@@ -113,20 +113,21 @@ Explore mais integrando essa funcionalidade em aplicativos maiores ou automatiza
 **Chamada para ação**Experimente implementar esta solução em seu próximo projeto e libere todo o potencial do gerenciamento de documentos PDF sem esforço!
 
 ## Seção de perguntas frequentes
-1. **Posso dividir um PDF protegido por senha?**
-   - Você precisará fornecer a senha correta ao abrir o documento usando o Aspose.PDF `Document` aula.
 
-2. **Como o Aspose.PDF lida com arquivos grandes de forma eficiente?**
-   - Ele usa técnicas eficientes de gerenciamento de memória e permite processamento em lote para desempenho ideal.
+**Posso dividir um PDF protegido por senha?**  
+Você precisará fornecer a senha correta ao abrir o documento usando o Aspose.PDF `Document` aula.
 
-3. **É possível dividir PDFs também no .NET Core?**
-   - Sim, o Aspose.PDF suporta ambientes .NET Framework e .NET Core.
+**Como o Aspose.PDF lida com arquivos grandes de forma eficiente?**  
+Ele usa técnicas eficientes de gerenciamento de memória e permite processamento em lote para desempenho ideal.
 
-4. **Posso personalizar os nomes dos arquivos de saída ao salvar páginas divididas?**
-   - Com certeza! Modifique o `newDocument.Save` caminho para incluir quaisquer convenções de nomenclatura desejadas.
+**É possível dividir PDFs também no .NET Core?**  
+Sim, o Aspose.PDF suporta ambientes .NET Framework e .NET Core.
 
-5. **O que acontece se eu encontrar um erro "arquivo não encontrado" durante o processamento?**
-   - Verifique novamente os caminhos do diretório e certifique-se de que todas as permissões necessárias estejam definidas para leitura e gravação de arquivos.
+**Posso personalizar os nomes dos arquivos de saída ao salvar páginas divididas?**  
+Com certeza! Modifique o `newDocument.Save` caminho para incluir quaisquer convenções de nomenclatura desejadas.
+
+**O que acontece se eu encontrar um erro "arquivo não encontrado" durante o processamento?**  
+Verifique novamente os caminhos do diretório e certifique-se de que todas as permissões necessárias estejam definidas para leitura e gravação de arquivos.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -146,20 +146,20 @@ Försök att implementera dessa koncept i dina projekt för att se hur de kan f�
 
 ## FAQ-sektion
 
-1. **Vad är en osynlig annotering?**
-   - En osynlig anteckning låter dig bädda in information i en PDF-fil som inte är synlig när dokumentet visas, men som kan användas programmatiskt eller under specifika åtgärder som utskrift.
+**Vad är en osynlig annotering?**  
+En osynlig anteckning låter dig bädda in information i en PDF-fil som inte är synlig när dokumentet visas, men som kan användas programmatiskt eller under specifika åtgärder som utskrift.
 
-2. **Kan jag ändra teckenstorleken på en osynlig anteckning?**
-   - Ja, justera det via `DefaultAppearance` parametern när annoteringsobjektet skapas.
+**Kan jag ändra teckenstorleken på en osynlig anteckning?**  
+Ja, justera det via `DefaultAppearance` parametern när annoteringsobjektet skapas.
 
-3. **Hur säkerställer jag att mina anteckningar bara skrivs ut och inte visas på skärmen?**
-   - Använd `AnnotationFlags.NoView | AnnotationFlags.Print` kombination i dina inställningar för annoteringsflaggor.
+**Hur säkerställer jag att mina anteckningar bara skrivs ut och inte visas på skärmen?**  
+Använd `AnnotationFlags.NoView | AnnotationFlags.Print` kombination i dina inställningar för annoteringsflaggor.
 
-4. **Är Aspose.PDF gratis att använda för kommersiella projekt?**
-   - En gratis provperiod är tillgänglig, men ett licensköp krävs för fullständig kommersiell användning utan begränsningar.
+**Är Aspose.PDF gratis att använda för kommersiella projekt?**  
+En gratis provperiod är tillgänglig, men ett licensköp krävs för fullständig kommersiell användning utan begränsningar.
 
-5. **Vad ska jag göra om mina anteckningar inte sparas korrekt?**
-   - Se till att du använder den senaste versionen av Aspose.PDF och kontrollera att dina dokumentsökvägar är korrekt inställda innan du sparar.
+**Vad ska jag göra om mina anteckningar inte sparas korrekt?**  
+Se till att du använder den senaste versionen av Aspose.PDF och kontrollera att dina dokumentsökvägar är korrekt inställda innan du sparar.
 
 ## Resurser
 

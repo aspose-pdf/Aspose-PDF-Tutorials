@@ -126,20 +126,20 @@ Découvrez d'autres fonctionnalités d'Aspose.PDF, comme la fusion de PDF ou l'a
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon de gérer les fichiers PDF volumineux ?**
-   Utilisez des flux pour les traiter sans charger le fichier entier en mémoire.
+**Quelle est la meilleure façon de gérer les fichiers PDF volumineux ?**  
+Utilisez des flux pour les traiter sans charger le fichier entier en mémoire.
 
-2. **Puis-je extraire des pages non séquentielles ?**
-   Oui, spécifiez tous les numéros de page dans le tableau pour l'extraction.
+**Puis-je extraire des pages non séquentielles ?**  
+Oui, spécifiez tous les numéros de page dans le tableau pour l'extraction.
 
-3. **L'utilisation d'Aspose.PDF est-elle gratuite ?**
-   Un essai gratuit est disponible ; vous pouvez acheter une licence pour un accès complet.
+**L'utilisation d'Aspose.PDF est-elle gratuite ?**  
+Un essai gratuit est disponible ; vous pouvez acheter une licence pour un accès complet.
 
-4. **Comment gérer les exceptions lors des opérations sur les fichiers ?**
-   Utilisez des blocs try-catch pour gérer les IOExceptions ou d’autres erreurs potentielles.
+**Comment gérer les exceptions lors des opérations sur les fichiers ?**  
+Utilisez des blocs try-catch pour gérer les IOExceptions ou d’autres erreurs potentielles.
 
-5. **Quelle est la différence entre les permis temporaires et permanents ?**
-   Une licence temporaire vous permet d'évaluer les fonctionnalités, tandis qu'une licence achetée offre une utilisation à long terme.
+**Quelle est la différence entre les permis temporaires et permanents ?**  
+Une licence temporaire vous permet d'évaluer les fonctionnalités, tandis qu'une licence achetée offre une utilisation à long terme.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/)

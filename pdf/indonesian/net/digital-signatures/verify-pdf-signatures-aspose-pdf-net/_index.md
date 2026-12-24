@@ -113,16 +113,21 @@ Dalam panduan ini, Anda telah mempelajari cara memverifikasi tanda tangan digita
 Sekarang Anda telah dibekali dengan pengetahuan tentang verifikasi tanda tangan PDF, cobalah menerapkan solusi ini dalam proyek Anda berikutnya. Untuk eksplorasi lebih lanjut dan dokumentasi terperinci, kunjungi [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 
 ## Bagian FAQ
-1. **Apa itu tanda tangan digital?**
-   - Tanda tangan digital memastikan keaslian dokumen elektronik.
-2. **Bisakah saya memverifikasi beberapa tanda tangan dalam satu dokumen?**
-   - Ya, gunakan `ContainsSignature` untuk memeriksa tanda-tanda apa pun sebelum memverifikasi tanda-tanda tertentu.
-3. **Bagaimana cara menangani pengecualian selama verifikasi?**
-   - Gunakan blok try-catch untuk mengelola dan mencatat potensi kesalahan dengan baik.
-4. **Apa keuntungan menggunakan Aspose.PDF?**
-   - Menawarkan kemampuan manipulasi PDF yang komprehensif, termasuk verifikasi tanda tangan.
-5. **Apakah ada batasan jumlah dokumen yang dapat saya proses?**
-   - Meskipun tidak ada batasan yang melekat, kinerja dapat bervariasi berdasarkan sumber daya sistem dan ukuran dokumen.
+
+**Apa itu tanda tangan digital?**  
+Tanda tangan digital memastikan keaslian dokumen elektronik.
+
+**Bisakah saya memverifikasi beberapa tanda tangan dalam satu dokumen?**  
+Ya, gunakan `ContainsSignature` untuk memeriksa tanda-tanda apa pun sebelum memverifikasi tanda-tanda tertentu.
+
+**Bagaimana cara menangani pengecualian selama verifikasi?**  
+Gunakan blok try-catch untuk mengelola dan mencatat potensi kesalahan dengan baik.
+
+**Apa keuntungan menggunakan Aspose.PDF?**  
+Menawarkan kemampuan manipulasi PDF yang komprehensif, termasuk verifikasi tanda tangan.
+
+**Apakah ada batasan jumlah dokumen yang dapat saya proses?**  
+Meskipun tidak ada batasan yang melekat, kinerja dapat bervariasi berdasarkan sumber daya sistem dan ukuran dokumen.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -184,11 +184,11 @@ Redo att dyka djupare? Implementera dessa idéer i dina projekt och se hur de f�
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Det är ett bibliotek som låter utvecklare skapa, manipulera och konvertera PDF-dokument i .NET-applikationer.
+**Vad är Aspose.PDF för .NET?**  
+Det är ett bibliotek som låter utvecklare skapa, manipulera och konvertera PDF-dokument i .NET-applikationer.
 
-2. **Kan jag använda den här funktionen i vilket .NET-program som helst?**
-   - Ja, så länge din applikation kan köra C#-kod och har den nödvändiga miljön konfigurerad kan du implementera dessa funktioner.
+**Kan jag använda den här funktionen i vilket .NET-program som helst?**  
+Ja, så länge din applikation kan köra C#-kod och har den nödvändiga miljön konfigurerad kan du implementera dessa funktioner.
 
-3. **Vilka är några vanliga problem när man lägger till interaktivitet i PDF-filer?**
-   - Vanliga problem inkluderar felaktig placering av element eller att åtgärder inte utlöses på grund av felkonfigurerade egenskaper. Se till att alla koordinater och inställningar verifieras mot din dokumentlayout.
+**Vilka är några vanliga problem när man lägger till interaktivitet i PDF-filer?**  
+Vanliga problem inkluderar felaktig placering av element eller att åtgärder inte utlöses på grund av felkonfigurerade egenskaper. Se till att alla koordinater och inställningar verifieras mot din dokumentlayout.

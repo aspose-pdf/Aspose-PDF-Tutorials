@@ -164,20 +164,20 @@ Um die Möglichkeiten von Aspose.PDF weiter zu erkunden, sollten Sie in deren [D
 
 ## FAQ-Bereich
 
-1. **Kann ich in einer PDF-Datei Lesezeichen erstellen, ohne Code zu verwenden?**
-   - Ja, viele PDF-Editoren bieten GUI-basierte Optionen zum Erstellen von Lesezeichen, aber die Codierung bietet mehr Flexibilität für die Automatisierung.
+**Kann ich in einer PDF-Datei Lesezeichen erstellen, ohne Code zu verwenden?**  
+Ja, viele PDF-Editoren bieten GUI-basierte Optionen zum Erstellen von Lesezeichen, aber die Codierung bietet mehr Flexibilität für die Automatisierung.
 
-2. **Wie verarbeite ich große Dokumente effizient mit Aspose.PDF?**
-   - Verarbeiten Sie Dokumente stückweise und entsorgen Sie Objekte umgehend, um Speicherplatz zu sparen.
+**Wie verarbeite ich große Dokumente effizient mit Aspose.PDF?**  
+Verarbeiten Sie Dokumente stückweise und entsorgen Sie Objekte umgehend, um Speicherplatz zu sparen.
 
-3. **Welche Vorteile bietet die Verwendung verschachtelter Lesezeichen?**
-   - Sie bieten eine hierarchische Struktur, die die Navigation insbesondere in komplexen Dokumenten verbessert.
+**Welche Vorteile bietet die Verwendung verschachtelter Lesezeichen?**  
+Sie bieten eine hierarchische Struktur, die die Navigation insbesondere in komplexen Dokumenten verbessert.
 
-4. **Ist es möglich, vorhandene Lesezeichen zu aktualisieren?**
-   - Ja, Sie können Lesezeicheneigenschaften wie Titel und Ziele programmgesteuert ändern.
+**Ist es möglich, vorhandene Lesezeichen zu aktualisieren?**  
+Ja, Sie können Lesezeicheneigenschaften wie Titel und Ziele programmgesteuert ändern.
 
-5. **Kann ich Lesezeichen in ein anderes Format exportieren?**
-   - Während sich Aspose.PDF auf die Verwaltung von PDFs konzentriert, erfordert das Exportieren von Daten möglicherweise zusätzliche Verarbeitung oder Tools.
+**Kann ich Lesezeichen in ein anderes Format exportieren?**  
+Während sich Aspose.PDF auf die Verwaltung von PDFs konzentriert, erfordert das Exportieren von Daten möglicherweise zusätzliche Verarbeitung oder Tools.
 
 ## Ressourcen
 

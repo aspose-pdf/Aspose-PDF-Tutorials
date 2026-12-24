@@ -190,20 +190,20 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử nghiệm với các c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.PDF cho .NET là gì?**
-   - Nó cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo chương trình trong các ứng dụng .NET.
-   
-2. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bản dùng thử miễn phí với các tính năng hạn chế. Bạn cũng có thể yêu cầu cấp giấy phép tạm thời.
+**Công dụng chính của Aspose.PDF cho .NET là gì?**  
+Nó cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo chương trình trong các ứng dụng .NET.
 
-3. **Làm thế nào để xóa nhiều trường cùng một lúc?**
-   - Gọi `RemoveField` phương pháp lặp đi lặp lại cho mỗi trường bạn muốn xóa.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bản dùng thử miễn phí với các tính năng hạn chế. Bạn cũng có thể yêu cầu cấp giấy phép tạm thời.
 
-4. **Tôi phải làm sao nếu gặp lỗi trong quá trình đóng gói hoặc lưu tệp PDF?**
-   - Đảm bảo đường dẫn tệp chính xác và kiểm tra quyền của hệ thống. Tham khảo tài liệu Aspose để biết mẹo khắc phục sự cố.
+**Làm thế nào để xóa nhiều trường cùng một lúc?**  
+Gọi `RemoveField` phương pháp lặp đi lặp lại cho mỗi trường bạn muốn xóa.
 
-5. **Aspose.PDF có thể xử lý các tập tin lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa để xử lý các tài liệu lớn, nhưng hãy luôn theo dõi hiệu suất và mức sử dụng tài nguyên.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình đóng gói hoặc lưu tệp PDF?**  
+Đảm bảo đường dẫn tệp chính xác và kiểm tra quyền của hệ thống. Tham khảo tài liệu Aspose để biết mẹo khắc phục sự cố.
+
+**Aspose.PDF có thể xử lý các tập tin lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa để xử lý các tài liệu lớn, nhưng hãy luôn theo dõi hiệu suất và mức sử dụng tài nguyên.
 
 ## Tài nguyên
 

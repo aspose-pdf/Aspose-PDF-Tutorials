@@ -155,16 +155,25 @@ Denemeye hazır mısınız? Bu adımları projelerinize uygulayın ve gelişmele
 
 ## SSS Bölümü
 
-1. **Q:** Sayfa güncellemelerinin doğru şekilde kaydedildiğinden nasıl emin olabilirim?
-   - **A:** Her zaman ara `save()` Değişiklikleri yaptıktan sonra geçerli bir çıktı yolu belirterek.
-2. **Q:** Tüm sayfaların boyutunu aynı anda değiştirebilir miyim?
-   - **A:** Evet, belgenin sayfaları arasında dolaşın ve her birine boyut değişiklikleri uygulayın.
-3. **Q:** Sayfamın yeniden boyutlandırılması kaydedilen dosyada görünmüyorsa ne yapmalıyım?
-   - **A:** Belgenizin doğru şekilde yüklendiğini ve kaydedilen yolların erişilebilir olduğunu doğrulayın.
-4. **Q:** İnçten puana doğru dönüşümü nasıl yapabilirim?
-   - **A:** Dönüşüm faktörünü kullanın: 1 inç = 72 puan.
-5. **Q:** Tek seferde yeniden boyutlandırılabilecek sayfa sayısında bir sınır var mı?
-   - **A:** Belirli bir sınır yok, ancak performans sistem kaynaklarına ve belge boyutuna göre değişiklik gösterebilir.
+****  
+Sayfa güncellemelerinin doğru şekilde kaydedildiğinden nasıl emin olabilirim?
+- **A:** Her zaman ara `save()` Değişiklikleri yaptıktan sonra geçerli bir çıktı yolu belirterek.
+
+****  
+Tüm sayfaların boyutunu aynı anda değiştirebilir miyim?
+- **A:** Evet, belgenin sayfaları arasında dolaşın ve her birine boyut değişiklikleri uygulayın.
+
+****  
+Sayfamın yeniden boyutlandırılması kaydedilen dosyada görünmüyorsa ne yapmalıyım?
+- **A:** Belgenizin doğru şekilde yüklendiğini ve kaydedilen yolların erişilebilir olduğunu doğrulayın.
+
+****  
+İnçten puana doğru dönüşümü nasıl yapabilirim?
+- **A:** Dönüşüm faktörünü kullanın: 1 inç = 72 puan.
+
+****  
+Tek seferde yeniden boyutlandırılabilecek sayfa sayısında bir sınır var mı?
+- **A:** Belirli bir sınır yok, ancak performans sistem kaynaklarına ve belge boyutuna göre değişiklik gösterebilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose PDF Java Referansı](https://reference.aspose.com/pdf/java/)

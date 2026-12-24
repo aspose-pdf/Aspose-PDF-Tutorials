@@ -155,16 +155,25 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a projektjeidben, é
 
 ## GYIK szekció
 
-1. **K:** Hogyan biztosíthatom, hogy az oldalfrissítések megfelelően mentésre kerüljenek?
-   - **V:** Mindig hívj `save()` a módosítások elvégzése után érvényes kimeneti útvonal megadásával.
-2. **K:** Átméretezhetem az összes oldalt egyszerre?
-   - **V:** Igen, ismételje meg a dokumentum oldalait, és mindegyikre alkalmazza a méretmódosításokat.
-3. **K:** Mi van, ha az oldal átméretezése nem jelenik meg a mentett fájlban?
-   - **V:** Ellenőrizze, hogy a dokumentum megfelelően be van-e töltve, és a mentett elérési utak elérhetők-e.
-4. **K:** Hogyan válthatok át pontosan hüvelykből pontba?
-   - **V:** Használja az átváltási tényezőt: 1 hüvelyk = 72 pont.
-5. **K:** Van-e korlátozás arra vonatkozóan, hogy hány oldal méretezhető át egyszerre?
-   - **V:** Nincs konkrét korlát, de a teljesítmény a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
+****  
+Hogyan biztosíthatom, hogy az oldalfrissítések megfelelően mentésre kerüljenek?
+- **V:** Mindig hívj `save()` a módosítások elvégzése után érvényes kimeneti útvonal megadásával.
+
+****  
+Átméretezhetem az összes oldalt egyszerre?
+- **V:** Igen, ismételje meg a dokumentum oldalait, és mindegyikre alkalmazza a méretmódosításokat.
+
+****  
+Mi van, ha az oldal átméretezése nem jelenik meg a mentett fájlban?
+- **V:** Ellenőrizze, hogy a dokumentum megfelelően be van-e töltve, és a mentett elérési utak elérhetők-e.
+
+****  
+Hogyan válthatok át pontosan hüvelykből pontba?
+- **V:** Használja az átváltási tényezőt: 1 hüvelyk = 72 pont.
+
+****  
+Van-e korlátozás arra vonatkozóan, hogy hány oldal méretezhető át egyszerre?
+- **V:** Nincs konkrét korlát, de a teljesítmény a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF Java referencia](https://reference.aspose.com/pdf/java/)

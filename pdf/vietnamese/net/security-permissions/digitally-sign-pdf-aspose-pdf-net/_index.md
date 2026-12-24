@@ -175,9 +175,12 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách ký số PDF 
 Sẵn sàng đưa khả năng xử lý PDF của bạn lên một tầm cao mới? Hãy thử triển khai các giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp .pfx là gì và tại sao tôi cần nó cho chữ ký số?**
-   - Tệp .pfx chứa khóa riêng cần thiết để tạo chứng chỉ số dùng trong việc ký tài liệu.
-2. **Tôi có thể sử dụng Aspose.PDF để ký nhiều tệp PDF cùng lúc không?**
-   - Có, bạn có thể lặp qua nhiều tệp PDF, áp dụng quy trình ký theo từng bước bằng cách sử dụng các kỹ thuật xử lý hàng loạt.
-3. **Tôi phải xử lý các loại quyền truy cập khác nhau trong quá trình xác minh chữ ký như thế nào?**
-   - Sử dụng `DocMDPAccessPermissions` để chỉ định và kiểm tra các mức quyền khác nhau khi xác minh các tài liệu đã ký.
+
+**Tệp .pfx là gì và tại sao tôi cần nó cho chữ ký số?**  
+Tệp .pfx chứa khóa riêng cần thiết để tạo chứng chỉ số dùng trong việc ký tài liệu.
+
+**Tôi có thể sử dụng Aspose.PDF để ký nhiều tệp PDF cùng lúc không?**  
+Có, bạn có thể lặp qua nhiều tệp PDF, áp dụng quy trình ký theo từng bước bằng cách sử dụng các kỹ thuật xử lý hàng loạt.
+
+**Tôi phải xử lý các loại quyền truy cập khác nhau trong quá trình xác minh chữ ký như thế nào?**  
+Sử dụng `DocMDPAccessPermissions` để chỉ định và kiểm tra các mức quyền khác nhau khi xác minh các tài liệu đã ký.

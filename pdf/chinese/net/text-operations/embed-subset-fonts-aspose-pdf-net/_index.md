@@ -151,16 +151,21 @@ doc.Save(outputPath + "/Output_Embedded_Fonts_Subset.pdf");
 通过本指南，您已经学会了如何使用 Aspose.PDF for .NET 有效地管理 PDF 中的字体。现在，您能够确保跨平台的一致性呈现和优化的文件大小。如需进一步探索，请考虑深入研究 [Aspose.PDF文档](https://reference。aspose.com/pdf/net/).
 
 ## 常见问题解答部分
-1. **什么是字体子集？**
-   字体子集涉及仅嵌入文档中所需的字体部分以减小尺寸。
-2. **我可以对非嵌入 PDF 中的字体进行子集吗？**
-   是的，使用 `SubsetAllFonts` 该策略将包括非嵌入字体作为子集。
-3. **Aspose.PDF 如何处理不同的字体类型？**
-   它支持 TrueType、OpenType 和 Type1 字体等。
-4. **如果字体嵌入不正确我该怎么办？**
-   检查字体的可用性并确保您拥有正确的权限。
-5. **是否支持自定义字体目录？**
-   是的，Aspose.PDF 可以访问安装期间指定的自定义字体目录。
+
+**什么是字体子集？**  
+字体子集涉及仅嵌入文档中所需的字体部分以减小尺寸。
+
+**我可以对非嵌入 PDF 中的字体进行子集吗？**  
+是的，使用 `SubsetAllFonts` 该策略将包括非嵌入字体作为子集。
+
+**Aspose.PDF 如何处理不同的字体类型？**  
+它支持 TrueType、OpenType 和 Type1 字体等。
+
+**如果字体嵌入不正确我该怎么办？**  
+检查字体的可用性并确保您拥有正确的权限。
+
+**是否支持自定义字体目录？**  
+是的，Aspose.PDF 可以访问安装期间指定的自定义字体目录。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

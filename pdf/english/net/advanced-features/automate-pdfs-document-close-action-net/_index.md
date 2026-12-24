@@ -118,16 +118,21 @@ You've mastered adding a document close action using Aspose.PDF for .NET. This f
 Next steps include exploring other interactive features offered by Aspose.PDF or integrating this functionality into larger systems to enhance your application's capabilities.
 
 ## FAQ Section
-1. **How do I ensure my PDF modifications are saved?**
-   - Always call the `Save` method after making changes to apply them permanently.
-2. **What if JavaScript doesn't execute on document close?**
-   - Verify that JavaScript is enabled in the viewer and check syntax for errors.
-3. **Can this feature be used with other Aspose libraries?**
-   - Yes, it integrates well with Aspose's suite of PDF manipulation tools.
-4. **Is it possible to add different actions besides closing a document?**
-   - Absolutely! Explore `PdfAction` types like opening links or triggering page navigations.
-5. **What are the best practices for managing PDFs in .NET applications?**
-   - Use Aspose.PDF's caching and memory management features, and keep your libraries updated.
+
+**How do I ensure my PDF modifications are saved?**  
+Always call the `Save` method after making changes to apply them permanently.
+
+**What if JavaScript doesn't execute on document close?**  
+Verify that JavaScript is enabled in the viewer and check syntax for errors.
+
+**Can this feature be used with other Aspose libraries?**  
+Yes, it integrates well with Aspose's suite of PDF manipulation tools.
+
+**Is it possible to add different actions besides closing a document?**  
+Absolutely! Explore `PdfAction` types like opening links or triggering page navigations.
+
+**What are the best practices for managing PDFs in .NET applications?**  
+Use Aspose.PDF's caching and memory management features, and keep your libraries updated.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

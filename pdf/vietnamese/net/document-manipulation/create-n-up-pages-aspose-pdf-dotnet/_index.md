@@ -153,20 +153,20 @@ Sẵn sàng đưa kiến thức này vào thực tế? Hãy khám phá sâu hơn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Bố cục trang N-Up là gì?**
-   - Một phương pháp sắp xếp nhiều trang PDF theo dạng lưới trên một trang, thường được sử dụng để tiết kiệm không gian hoặc tạo tài liệu tóm tắt.
-   
-2. **Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose.PDF hỗ trợ nhiều ngôn ngữ khác nhau bao gồm Java và Python.
+**Bố cục trang N-Up là gì?**  
+Một phương pháp sắp xếp nhiều trang PDF theo dạng lưới trên một trang, thường được sử dụng để tiết kiệm không gian hoặc tạo tài liệu tóm tắt.
 
-3. **Làm thế nào để khắc phục lỗi phát trực tuyến?**
-   - Đảm bảo luồng được mở đúng cách và đường dẫn tệp chính xác. Kiểm tra quyền tệp nếu sự cố vẫn tiếp diễn.
+**Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**  
+Có, Aspose.PDF hỗ trợ nhiều ngôn ngữ khác nhau bao gồm Java và Python.
 
-4. **Có giới hạn số trang trong phép chuyển đổi N-Up không?**
-   - Giới hạn phụ thuộc vào hạn chế bộ nhớ; đảm bảo xử lý hiệu quả các tài liệu lớn.
+**Làm thế nào để khắc phục lỗi phát trực tuyến?**  
+Đảm bảo luồng được mở đúng cách và đường dẫn tệp chính xác. Kiểm tra quyền tệp nếu sự cố vẫn tiếp diễn.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**
-   - Ghé thăm [Kho lưu trữ GitHub Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) để có mã mẫu và hướng dẫn.
+**Có giới hạn số trang trong phép chuyển đổi N-Up không?**  
+Giới hạn phụ thuộc vào hạn chế bộ nhớ; đảm bảo xử lý hiệu quả các tài liệu lớn.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**  
+Ghé thăm [Kho lưu trữ GitHub Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) để có mã mẫu và hướng dẫn.
 
 ## Tài nguyên
 

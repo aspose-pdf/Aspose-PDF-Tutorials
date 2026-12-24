@@ -143,16 +143,20 @@ Pronto para experimentar? Vá para o [Documentação Aspose](https://reference.a
 
 ## Seção de perguntas frequentes
 
-1. **Posso inserir várias páginas em branco de uma só vez?**
-   - Sim, use um loop para chamar `Insert()` para cada página que você deseja adicionar.
-2. **E se o índice estiver fora do intervalo ao inserir uma página?**
-   - Certifique-se de que seu índice não exceda o número atual de páginas mais uma.
-3. **Como lidar com exceções durante a manipulação de PDF?**
-   - Implemente blocos try-catch em torno de operações Aspose para gerenciar quaisquer erros de tempo de execução com elegância.
-4. **Existe um limite para o número de páginas que posso inserir em um PDF?**
-   - Não há limite predefinido, mas o desempenho pode diminuir com documentos muito grandes.
-5. **Posso remover páginas usando o Aspose.PDF?**
-   - Sim, use `pdfDocument1.Pages.Delete(int pageNumber)` para remover páginas indesejadas.
+**Posso inserir várias páginas em branco de uma só vez?**  
+Sim, use um loop para chamar `Insert()` para cada página que você deseja adicionar.
+
+**E se o índice estiver fora do intervalo ao inserir uma página?**  
+Certifique-se de que seu índice não exceda o número atual de páginas mais uma.
+
+**Como lidar com exceções durante a manipulação de PDF?**  
+Implemente blocos try-catch em torno de operações Aspose para gerenciar quaisquer erros de tempo de execução com elegância.
+
+**Existe um limite para o número de páginas que posso inserir em um PDF?**  
+Não há limite predefinido, mas o desempenho pode diminuir com documentos muito grandes.
+
+**Posso remover páginas usando o Aspose.PDF?**  
+Sim, use `pdfDocument1.Pages.Delete(int pageNumber)` para remover páginas indesejadas.
 
 ## Recursos
 

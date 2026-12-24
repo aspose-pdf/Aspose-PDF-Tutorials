@@ -114,16 +114,22 @@ String customProperty = pdfDocument.getMetadata().get_Item("xmp:CustomProperty")
 在本教程中，我们介绍了如何使用 Aspose.PDF for Java 打开和加载 PDF，以及如何访问关键的 XMP 元数据。本指南将帮助您更高效地处理 PDF 任务。接下来，探索丰富的 [Aspose.PDF文档](https://reference.aspose.com/pdf/java/) 深入了解其他功能。
 **后续步骤**：尝试使用 Aspose.PDF 编辑和保存 PDF 文档，或将其与现有的 Java 应用程序集成，以实现复杂的工作流程自动化。
 ## 常见问题解答部分
-1. **如何安装 Aspose.PDF for Java？**
-   - 将其作为依赖项包含在 Maven 或 Gradle 中，如前所示。
-2. **我可以在不购买许可证的情况下使用 Aspose.PDF 吗？**
-   - 是的，您可以从免费试用版开始，但在您获得完整许可之前，某些功能会受到限制。
-3. **如果我的 PDF 没有 XMP 元数据怎么办？**
-   - 您可以在访问元数据之前使用 Aspose.PDF 的方法添加或修改元数据。
-4. **Aspose.PDF 是否与所有 Java 版本兼容？**
-   - 是的，但请确保您所使用的特定库版本支持您的 JDK 版本。
-5. **我可以用 Java 完全自动化 PDF 工作流程吗？**
-   - 当然！Aspose.PDF 提供了强大的工具，可自动执行合并、拆分和转换 PDF 等任务。
+
+**如何安装 Aspose.PDF for Java？**  
+将其作为依赖项包含在 Maven 或 Gradle 中，如前所示。
+
+**我可以在不购买许可证的情况下使用 Aspose.PDF 吗？**  
+是的，您可以从免费试用版开始，但在您获得完整许可之前，某些功能会受到限制。
+
+**如果我的 PDF 没有 XMP 元数据怎么办？**  
+您可以在访问元数据之前使用 Aspose.PDF 的方法添加或修改元数据。
+
+**Aspose.PDF 是否与所有 Java 版本兼容？**  
+是的，但请确保您所使用的特定库版本支持您的 JDK 版本。
+
+**我可以用 Java 完全自动化 PDF 工作流程吗？**  
+当然！Aspose.PDF 提供了强大的工具，可自动执行合并、拆分和转换 PDF 等任务。
+
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/java/)
 - [下载 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)

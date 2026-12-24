@@ -167,20 +167,20 @@ Bereit zum Ausprobieren? Setzen Sie das Gelernte um und sehen Sie, wie Ihre PDF-
 
 ## FAQ-Bereich
 
-1. **Was ist ein getaggtes PDF?**
-   Ein getaggtes PDF enthält logische Strukturelemente wie Überschriften, Absätze usw., wodurch das Dokument für Bildschirmleseprogramme zugänglich wird.
+**Was ist ein getaggtes PDF?**  
+Ein getaggtes PDF enthält logische Strukturelemente wie Überschriften, Absätze usw., wodurch das Dokument für Bildschirmleseprogramme zugänglich wird.
 
-2. **Wie verbessert Aspose.PDF die SEO für meine Dokumente?**
-   Durch die logische Strukturierung von Inhalten mit Tags können Suchmaschinen Ihre PDFs besser verstehen und indizieren.
+**Wie verbessert Aspose.PDF die SEO für meine Dokumente?**  
+Durch die logische Strukturierung von Inhalten mit Tags können Suchmaschinen Ihre PDFs besser verstehen und indizieren.
 
-3. **Kann ich Aspose.PDF kostenlos nutzen?**
-   Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern, um alle Funktionen zu erkunden.
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern, um alle Funktionen zu erkunden.
 
-4. **Ist es notwendig, in getaggten PDFs die Sprache festzulegen?**
-   Ja, durch das Festlegen der Dokumentsprache können unterstützende Technologien eine bessere Unterstützung bieten.
+**Ist es notwendig, in getaggten PDFs die Sprache festzulegen?**  
+Ja, durch das Festlegen der Dokumentsprache können unterstützende Technologien eine bessere Unterstützung bieten.
 
-5. **Wie gehe ich effizient mit großen Dokumenten um?**
-   Optimieren Sie die Ressourcennutzung und sorgen Sie für eine ordnungsgemäße Speicherverwaltung innerhalb Ihrer Anwendung.
+**Wie gehe ich effizient mit großen Dokumenten um?**  
+Optimieren Sie die Ressourcennutzung und sorgen Sie für eine ordnungsgemäße Speicherverwaltung innerhalb Ihrer Anwendung.
 
 ## Ressourcen
 

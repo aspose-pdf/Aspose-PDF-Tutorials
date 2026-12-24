@@ -90,16 +90,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengintegrasikan dafta
 ### Ajakan Bertindak
 Cobalah menerapkan solusi ini di proyek Anda berikutnya! Jelajahi berbagai format HTML dan temukan kemungkinan baru dengan Aspose.PDF.
 ## Bagian FAQ
-1. **Bisakah saya menggunakan metode ini dengan jenis konten lain selain daftar?**
-   - Ya, `HtmlFragment` dapat menangani berbagai elemen HTML.
-2. **Bagaimana jika daftar saya tidak muncul dengan benar dalam PDF?**
-   - Pastikan HTML Anda terbentuk dengan baik dan gaya CSS didukung oleh Aspose.PDF.
-3. **Bagaimana cara memecahkan masalah dengan Aspose.PDF?**
-   - Konsultasikan dengan [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan dan panduan komunitas.
-4. **Apakah ada batasan berapa banyak konten yang dapat saya tambahkan menggunakan HtmlFragment?**
-   - Meskipun tidak ada batasan yang ketat, kinerja dapat menurun jika konten HTML sangat besar.
-5. **Dapatkah saya mengintegrasikan fungsi ini ke dalam aplikasi Java yang ada?**
-   - Tentu saja! Aspose.PDF terintegrasi dengan lancar dengan proyek Java yang ada.
+
+**Bisakah saya menggunakan metode ini dengan jenis konten lain selain daftar?**  
+Ya, `HtmlFragment` dapat menangani berbagai elemen HTML.
+
+**Bagaimana jika daftar saya tidak muncul dengan benar dalam PDF?**  
+Pastikan HTML Anda terbentuk dengan baik dan gaya CSS didukung oleh Aspose.PDF.
+
+**Bagaimana cara memecahkan masalah dengan Aspose.PDF?**  
+Konsultasikan dengan [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan dan panduan komunitas.
+
+**Apakah ada batasan berapa banyak konten yang dapat saya tambahkan menggunakan HtmlFragment?**  
+Meskipun tidak ada batasan yang ketat, kinerja dapat menurun jika konten HTML sangat besar.
+
+**Dapatkah saya mengintegrasikan fungsi ini ke dalam aplikasi Java yang ada?**  
+Tentu saja! Aspose.PDF terintegrasi dengan lancar dengan proyek Java yang ada.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Java Aspose PDF](https://reference.aspose.com/pdf/java/)
 - **Unduh**: [Rilis Java Aspose PDF](https://releases.aspose.com/pdf/java/)

@@ -131,16 +131,21 @@ Mengonversi PDF ke XML menggunakan Aspose.PDF untuk .NET merupakan cara yang amp
 **Panggilan untuk bertindak**Terapkan solusi ini hari ini dan tingkatkan kemampuan pemrosesan dokumen Anda!
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi PDF tanpa membeli lisensi?**
-   - Ya, Anda dapat menggunakan versi uji coba gratis untuk tujuan pengujian.
-2. **Apa batasan uji coba gratis?**
-   - Uji coba gratis mungkin memiliki tanda air pada file keluaran dan pembatasan penggunaan setelah 30 hari.
-3. **Bisakah mengonversi beberapa PDF sekaligus secara batch?**
-   - Meskipun panduan ini berfokus pada konversi file tunggal, Anda dapat mengulang direktori PDF untuk pemrosesan batch.
-4. **Dapatkah saya menyesuaikan struktur XML selama konversi?**
-   - Itu `MobiXml` formatnya sudah ditentukan sebelumnya; namun, Anda dapat memanipulasi XML yang dihasilkan pasca-konversi agar sesuai dengan kebutuhan Anda.
-5. **Apa yang harus saya lakukan jika berkas XML hasil konversi saya tampak rusak?**
-   - Pastikan PDF masukan Anda tidak dienkripsi atau rusak, dan periksa pengecualian apa pun yang muncul selama konversi.
+
+**Bisakah saya mengonversi PDF tanpa membeli lisensi?**  
+Ya, Anda dapat menggunakan versi uji coba gratis untuk tujuan pengujian.
+
+**Apa batasan uji coba gratis?**  
+Uji coba gratis mungkin memiliki tanda air pada file keluaran dan pembatasan penggunaan setelah 30 hari.
+
+**Bisakah mengonversi beberapa PDF sekaligus secara batch?**  
+Meskipun panduan ini berfokus pada konversi file tunggal, Anda dapat mengulang direktori PDF untuk pemrosesan batch.
+
+**Dapatkah saya menyesuaikan struktur XML selama konversi?**  
+Itu `MobiXml` formatnya sudah ditentukan sebelumnya; namun, Anda dapat memanipulasi XML yang dihasilkan pasca-konversi agar sesuai dengan kebutuhan Anda.
+
+**Apa yang harus saya lakukan jika berkas XML hasil konversi saya tampak rusak?**  
+Pastikan PDF masukan Anda tidak dienkripsi atau rusak, dan periksa pengecualian apa pun yang muncul selama konversi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

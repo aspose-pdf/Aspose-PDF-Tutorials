@@ -124,20 +124,20 @@ Gotowy na bardziej zaawansowane manipulacje PDF? Rozważ głębsze zanurzenie si
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że wyodrębnione strony będą wysokiej jakości?**
-   - Użyj wbudowanych ustawień Aspose.PDF, aby zachować jakość obrazu i tekstu podczas wyodrębniania.
+**Jak mogę mieć pewność, że wyodrębnione strony będą wysokiej jakości?**  
+Użyj wbudowanych ustawień Aspose.PDF, aby zachować jakość obrazu i tekstu podczas wyodrębniania.
 
-2. **Czy mogę wyodrębnić wiele stron jednocześnie?**
-   - Tak, poprzez dostosowanie logiki pętli w fragmencie kodu.
+**Czy mogę wyodrębnić wiele stron jednocześnie?**  
+Tak, poprzez dostosowanie logiki pętli w fragmencie kodu.
 
-3. **Czy istnieje limit rozmiaru pliku PDF do wyodrębnienia?**
-   - Chociaż nie ma ścisłych ograniczeń, wydajność może się różnić w przypadku bardzo dużych plików.
+**Czy istnieje limit rozmiaru pliku PDF do wyodrębnienia?**  
+Chociaż nie ma ścisłych ograniczeń, wydajność może się różnić w przypadku bardzo dużych plików.
 
-4. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Przed ekstrakcją uzyskaj dostęp do zabezpieczonych stron, korzystając z metod deszyfrowania Aspose.PDF.
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Przed ekstrakcją uzyskaj dostęp do zabezpieczonych stron, korzystając z metod deszyfrowania Aspose.PDF.
 
-5. **Co się stanie, jeśli liczba stron przekroczy długość dokumentu?**
-   - Wdrożenie obsługi błędów w celu prawidłowego wychwytywania i zarządzania wyjątkami wykraczającymi poza zakres indeksu.
+**Co się stanie, jeśli liczba stron przekroczy długość dokumentu?**  
+Wdrożenie obsługi błędów w celu prawidłowego wychwytywania i zarządzania wyjątkami wykraczającymi poza zakres indeksu.
 
 Dzięki zrozumieniu tych aspektów będziesz mógł jeszcze bardziej zwiększyć pewność siebie w zakresie manipulowania plikami PDF.
 

@@ -135,20 +135,21 @@ Al trabajar con archivos PDF grandes, tenga en cuenta estos consejos:
 ¿Listo para poner en práctica estas habilidades? ¡Empieza a experimentar hoy mismo!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo manejo grandes cantidades de archivos PDF para concatenar?**
-   - Procesarlos en lotes u optimizar los permisos de acceso a los archivos.
 
-2. **¿Puede Aspose.PDF concatenar archivos que no sean PDF?**
-   - No, procesa específicamente archivos PDF. Convierte otros formatos a PDF antes de procesarlos.
+**¿Cómo manejo grandes cantidades de archivos PDF para concatenar?**  
+Procesarlos en lotes u optimizar los permisos de acceso a los archivos.
 
-3. **¿Qué pasa si mi archivo concatenado es demasiado grande?**
-   - Considere comprimir la salida o dividirla en documentos más pequeños.
+**¿Puede Aspose.PDF concatenar archivos que no sean PDF?**  
+No, procesa específicamente archivos PDF. Convierte otros formatos a PDF antes de procesarlos.
 
-4. **¿Cómo puedo solucionar errores de ruta de archivo en .NET?**
-   - Verifique nuevamente las rutas de directorio y asegúrese de que sean accesibles con los permisos adecuados.
+**¿Qué pasa si mi archivo concatenado es demasiado grande?**  
+Considere comprimir la salida o dividirla en documentos más pequeños.
 
-5. **¿Aspose.PDF es compatible con todas las versiones .NET?**
-   - Sí, es compatible con varias versiones de .NET Framework y Core.
+**¿Cómo puedo solucionar errores de ruta de archivo en .NET?**  
+Verifique nuevamente las rutas de directorio y asegúrese de que sean accesibles con los permisos adecuados.
+
+**¿Aspose.PDF es compatible con todas las versiones .NET?**  
+Sí, es compatible con varias versiones de .NET Framework y Core.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

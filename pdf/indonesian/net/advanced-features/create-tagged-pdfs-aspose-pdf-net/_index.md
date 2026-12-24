@@ -163,20 +163,21 @@ Membuat PDF yang diberi tag dengan Aspose.PDF untuk .NET meningkatkan aksesibili
 Siap untuk mulai membuat PDF yang lebih mudah diakses? Terapkan solusinya hari ini!
 
 ## Bagian FAQ
-1. **Apa itu PDF yang diberi tag?**
-   PDF yang diberi tag menyertakan tag semantik yang menyediakan struktur dan makna, meningkatkan aksesibilitas.
 
-2. **Bagaimana cara menangani pengecualian di Aspose.PDF?**
-   Gunakan blok try-catch di sekitar kode Anda untuk mengelola pengecualian secara efektif.
+**Apa itu PDF yang diberi tag?**  
+PDF yang diberi tag menyertakan tag semantik yang menyediakan struktur dan makna, meningkatkan aksesibilitas.
 
-3. **Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**
-   Ya, dengan lisensi yang dibeli atau dengan memperoleh lisensi sementara untuk tujuan pengujian.
+**Bagaimana cara menangani pengecualian di Aspose.PDF?**  
+Gunakan blok try-catch di sekitar kode Anda untuk mengelola pengecualian secara efektif.
 
-4. **Apakah mungkin untuk mengedit PDF yang ada untuk menambahkan tag?**
-   Ya, Anda dapat memuat PDF yang ada dan mengubah konten yang diberi tag menggunakan Aspose.PDF.
+**Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**  
+Ya, dengan lisensi yang dibeli atau dengan memperoleh lisensi sementara untuk tujuan pengujian.
 
-5. **Apa sajakah kegunaan PDF yang diberi tag?**
-   Mereka banyak digunakan dalam penerbitan, dokumentasi hukum, dan bidang apa pun yang memerlukan format dokumen yang dapat diakses.
+**Apakah mungkin untuk mengedit PDF yang ada untuk menambahkan tag?**  
+Ya, Anda dapat memuat PDF yang ada dan mengubah konten yang diberi tag menggunakan Aspose.PDF.
+
+**Apa sajakah kegunaan PDF yang diberi tag?**  
+Mereka banyak digunakan dalam penerbitan, dokumentasi hukum, dan bidang apa pun yang memerlukan format dokumen yang dapat diakses.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

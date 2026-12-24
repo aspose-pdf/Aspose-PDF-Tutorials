@@ -131,16 +131,21 @@ Você aprendeu a carregar, iterar entre páginas de PDF e ajustar sua orientaç�
 Explore funcionalidades adicionais do Aspose.PDF, como mesclar, dividir ou criptografar PDFs para aprimorar ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **Posso alterar apenas a orientação de páginas específicas?**
-   - Sim, iterando sobre um subconjunto de páginas usando números de página.
-2. **E se meu documento tiver orientações mistas inicialmente?**
-   - Você pode fazer ajustes condicionalmente com base nas dimensões atuais de cada página.
-3. **Como o Aspose.PDF lida com documentos grandes?**
-   - Ele gerencia a memória com eficiência, mas considere o processamento em blocos para arquivos muito grandes.
-4. **Existe uma maneira de visualizar as alterações antes de salvar o documento?**
-   - Embora a visualização direta não seja suportada, você pode salvar versões provisórias e revisá-las manualmente.
-5. **Posso automatizar esse processo para vários PDFs?**
-   - Com certeza! Implemente o processamento em lote executando um loop em um diretório de arquivos PDF.
+
+**Posso alterar apenas a orientação de páginas específicas?**  
+Sim, iterando sobre um subconjunto de páginas usando números de página.
+
+**E se meu documento tiver orientações mistas inicialmente?**  
+Você pode fazer ajustes condicionalmente com base nas dimensões atuais de cada página.
+
+**Como o Aspose.PDF lida com documentos grandes?**  
+Ele gerencia a memória com eficiência, mas considere o processamento em blocos para arquivos muito grandes.
+
+**Existe uma maneira de visualizar as alterações antes de salvar o documento?**  
+Embora a visualização direta não seja suportada, você pode salvar versões provisórias e revisá-las manualmente.
+
+**Posso automatizar esse processo para vários PDFs?**  
+Com certeza! Implemente o processamento em lote executando um loop em um diretório de arquivos PDF.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

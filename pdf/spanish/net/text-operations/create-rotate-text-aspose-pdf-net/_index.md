@@ -195,20 +195,20 @@ En este tutorial, aprendiste a crear y manipular texto en archivos PDF con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo cambiar el estilo de fuente?**
-   - Usar `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` para establecer un nuevo estilo de fuente.
+**¿Cómo puedo cambiar el estilo de fuente?**  
+Usar `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` para establecer un nuevo estilo de fuente.
 
-2. **¿Qué pasa si mi texto no se representa correctamente?**
-   - Asegúrese de que todas las fuentes necesarias estén instaladas y sean accesibles para su aplicación.
+**¿Qué pasa si mi texto no se representa correctamente?**  
+Asegúrese de que todas las fuentes necesarias estén instaladas y sean accesibles para su aplicación.
 
-3. **¿Puedo utilizar Aspose.PDF para el procesamiento por lotes?**
-   - Sí, diseñe su solución para gestionar múltiples documentos de manera eficiente utilizando bucles o procesamiento paralelo.
+**¿Puedo utilizar Aspose.PDF para el procesamiento por lotes?**  
+Sí, diseñe su solución para gestionar múltiples documentos de manera eficiente utilizando bucles o procesamiento paralelo.
 
-4. **¿Hay soporte para diferentes versiones de PDF?**
-   - Aspose.PDF admite varios estándares PDF; asegúrese de la compatibilidad especificando la versión deseada durante la creación del documento si es necesario.
+**¿Hay soporte para diferentes versiones de PDF?**  
+Aspose.PDF admite varios estándares PDF; asegúrese de la compatibilidad especificando la versión deseada durante la creación del documento si es necesario.
 
-5. **¿Cómo obtengo una licencia temporal?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno y eliminar las limitaciones de prueba.
+**¿Cómo obtengo una licencia temporal?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno y eliminar las limitaciones de prueba.
 
 ## Recursos
 - **Documentación**:Explore la documentación completa de la API en [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).

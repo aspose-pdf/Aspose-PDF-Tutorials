@@ -189,14 +189,15 @@ Tout au long de ce guide, vous avez appris à charger, manipuler, remplacer des 
 Pour une prochaine étape, explorez les fonctionnalités plus avancées d'Aspose.PDF, comme l'extraction de texte ou la gestion des annotations. Essayez d'implémenter cette solution dans vos projets pour en exploiter tout le potentiel !
 
 ## Section FAQ
-1. **Comment installer Aspose.PDF ?**
-   - Utilisez le gestionnaire de packages NuGet dans Visual Studio ou l’interface de ligne de commande .NET comme indiqué ci-dessus.
 
-2. **Puis-je remplacer des tableaux sur plusieurs pages à la fois ?**
-   - Oui, parcourez les pages en utilisant `pdfDocument.Pages` et appliquez une logique similaire pour chaque page.
+**Comment installer Aspose.PDF ?**  
+Utilisez le gestionnaire de packages NuGet dans Visual Studio ou l’interface de ligne de commande .NET comme indiqué ci-dessus.
 
-3. **Est-il possible de fusionner deux PDF après les avoir modifiés ?**
-   - Absolument ! Aspose.PDF propose des méthodes pour concaténer des documents de manière transparente.
+**Puis-je remplacer des tableaux sur plusieurs pages à la fois ?**  
+Oui, parcourez les pages en utilisant `pdfDocument.Pages` et appliquez une logique similaire pour chaque page.
 
-4. **Que dois-je faire si mon document est trop volumineux pour être traité efficacement ?**
-   - Envisagez de diviser le document ou d’optimiser votre code en traitant uniquement les pages nécessaires.
+**Est-il possible de fusionner deux PDF après les avoir modifiés ?**  
+Absolument ! Aspose.PDF propose des méthodes pour concaténer des documents de manière transparente.
+
+**Que dois-je faire si mon document est trop volumineux pour être traité efficacement ?**  
+Envisagez de diviser le document ou d’optimiser votre code en traitant uniquement les pages nécessaires.

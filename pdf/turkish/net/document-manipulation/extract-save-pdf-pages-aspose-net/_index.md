@@ -124,20 +124,20 @@ Daha gelişmiş PDF manipülasyonlarını üstlenmeye hazır mısınız? Daha de
 
 ## SSS Bölümü
 
-1. **Çıkardığım sayfaların yüksek kalitede olduğundan nasıl emin olabilirim?**
-   - Çıkarma sırasında görüntü ve metin kalitesini korumak için Aspose.PDF'nin yerleşik ayarlarını kullanın.
+**Çıkardığım sayfaların yüksek kalitede olduğundan nasıl emin olabilirim?**  
+Çıkarma sırasında görüntü ve metin kalitesini korumak için Aspose.PDF'nin yerleşik ayarlarını kullanın.
 
-2. **Birden fazla sayfayı aynı anda çıkarabilir miyim?**
-   - Evet, kod parçacığınızdaki döngü mantığını ayarlayarak.
+**Birden fazla sayfayı aynı anda çıkarabilir miyim?**  
+Evet, kod parçacığınızdaki döngü mantığını ayarlayarak.
 
-3. **Çıkarım için PDF dosya boyutunda bir sınır var mı?**
-   - Çok sıkı sınırlamalar bulunmamakla birlikte, çok büyük dosyalarda performans farklılık gösterebilir.
+**Çıkarım için PDF dosya boyutunda bir sınır var mı?**  
+Çok sıkı sınırlamalar bulunmamakla birlikte, çok büyük dosyalarda performans farklılık gösterebilir.
 
-4. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   - Çıkarmadan önce güvenli sayfalara erişmek için Aspose.PDF'in şifre çözme yöntemlerini kullanın.
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+Çıkarmadan önce güvenli sayfalara erişmek için Aspose.PDF'in şifre çözme yöntemlerini kullanın.
 
-5. **Sayfa numarası belgenin uzunluğunu aşarsa ne olur?**
-   - Dizin dışı istisnaları zarif bir şekilde yakalamak ve yönetmek için hata işlemeyi uygulayın.
+**Sayfa numarası belgenin uzunluğunu aşarsa ne olur?**  
+Dizin dışı istisnaları zarif bir şekilde yakalamak ve yönetmek için hata işlemeyi uygulayın.
 
 Bu yönleri anlayarak PDF düzenleme yeteneklerinizi güvenle daha da geliştirebilirsiniz.
 

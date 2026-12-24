@@ -155,20 +155,20 @@ We moedigen u aan om deze oplossingen in uw projecten te implementeren. Ontdek m
 
 ## FAQ-sectie
 
-1. **Wat is het belangrijkste nut van het wijzigen van PDF-wachtwoorden?**
-   - Verbeter de beveiliging van documenten en controleer de toegang.
+**Wat is het belangrijkste nut van het wijzigen van PDF-wachtwoorden?**  
+Verbeter de beveiliging van documenten en controleer de toegang.
 
-2. **Kan ik zowel het gebruikers- als het eigenaarswachtwoord tegelijk wijzigen?**
-   - Ja, u kunt beide bijwerken met behulp van de `ChangePasswords` methode.
+**Kan ik zowel het gebruikers- als het eigenaarswachtwoord tegelijk wijzigen?**  
+Ja, u kunt beide bijwerken met behulp van de `ChangePasswords` methode.
 
-3. **Hoe ga ik om met fouten als ik een onjuist wachtwoord invoer?**
-   - Controleer nogmaals het huidige eigenaarswachtwoord dat wordt gebruikt om het PDF-bestand te openen.
+**Hoe ga ik om met fouten als ik een onjuist wachtwoord invoer?**  
+Controleer nogmaals het huidige eigenaarswachtwoord dat wordt gebruikt om het PDF-bestand te openen.
 
-4. **Wat als mijn applicatie veel PDF's tegelijk moet verwerken?**
-   - Overweeg batchverwerking te implementeren en het resourcebeheer te optimaliseren.
+**Wat als mijn applicatie veel PDF's tegelijk moet verwerken?**  
+Overweeg batchverwerking te implementeren en het resourcebeheer te optimaliseren.
 
-5. **Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) of hun ondersteuningsforum voor gedetailleerde handleidingen en community-ondersteuning.
+**Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) of hun ondersteuningsforum voor gedetailleerde handleidingen en community-ondersteuning.
 
 ## Bronnen
 

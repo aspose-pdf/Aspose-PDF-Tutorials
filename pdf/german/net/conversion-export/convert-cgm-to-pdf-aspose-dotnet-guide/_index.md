@@ -105,16 +105,21 @@ Sie beherrschen die Konvertierung von CGM-Bildern in PDF mit Aspose.PDF für .NE
 Bereit für die Konvertierung? Implementieren Sie diese Schritte noch heute in Ihrem Projekt!
 
 ## FAQ-Bereich
-1. **Was ist eine CGM-Datei?**
-   - Eine Computergrafik-Metadatei zum Speichern von Vektorgrafikdaten.
-2. **Kann ich mit Aspose.PDF andere Bildformate konvertieren?**
-   - Ja, Aspose.PDF unterstützt zahlreiche Formate wie TIFF, PNG und mehr.
-3. **Wie gehe ich effizient mit großen Dateien um?**
-   - Verwenden Sie speichereffiziente Verfahren und Stapelverarbeitung, wo dies möglich ist.
-4. **Was passiert, wenn meine Lizenz während der Nutzung abläuft?**
-   - Stellen Sie sicher, dass Sie Ihre Lizenz erneuern oder verlängern, um Dienstunterbrechungen zu vermeiden.
-5. **Ist Aspose.PDF für die kommerzielle Nutzung kostenlos?**
-   - Eine Testversion ist verfügbar, für die uneingeschränkte kommerzielle Nutzung ist jedoch eine kostenpflichtige Lizenz erforderlich.
+
+**Was ist eine CGM-Datei?**  
+Eine Computergrafik-Metadatei zum Speichern von Vektorgrafikdaten.
+
+**Kann ich mit Aspose.PDF andere Bildformate konvertieren?**  
+Ja, Aspose.PDF unterstützt zahlreiche Formate wie TIFF, PNG und mehr.
+
+**Wie gehe ich effizient mit großen Dateien um?**  
+Verwenden Sie speichereffiziente Verfahren und Stapelverarbeitung, wo dies möglich ist.
+
+**Was passiert, wenn meine Lizenz während der Nutzung abläuft?**  
+Stellen Sie sicher, dass Sie Ihre Lizenz erneuern oder verlängern, um Dienstunterbrechungen zu vermeiden.
+
+**Ist Aspose.PDF für die kommerzielle Nutzung kostenlos?**  
+Eine Testversion ist verfügbar, für die uneingeschränkte kommerzielle Nutzung ist jedoch eine kostenpflichtige Lizenz erforderlich.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

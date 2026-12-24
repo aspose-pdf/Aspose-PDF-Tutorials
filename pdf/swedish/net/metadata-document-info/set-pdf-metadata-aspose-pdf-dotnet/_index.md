@@ -117,20 +117,21 @@ Du har lärt dig hur du ställer in PDF-dokumentinformation med Aspose.PDF för 
 **Uppmaning till handling**Implementera den här lösningen i ditt nästa projekt för förbättrad hantering av PDF-dokument!
 
 ## FAQ-sektion
-1. **Kan jag ange metadata utan att installera Aspose.PDF på min server?**
-   - Ja, använd molnversionen av Aspose.PDF om lokal installation är ett problem.
 
-2. **Är det möjligt att redigera flera PDF-filer samtidigt med den här metoden?**
-   - Medan `PdfFileInfo` bearbetar en fil i taget kan du loopa igenom flera filer i din applikationskod.
+**Kan jag ange metadata utan att installera Aspose.PDF på min server?**  
+Ja, använd molnversionen av Aspose.PDF om lokal installation är ett problem.
 
-3. **Vilka andra metadatafält kan jag ställa in med Aspose.PDF?**
-   - Förutom författare och titel kan du ange ämnen, skapare, producenter etc. med liknande metoder.
+**Är det möjligt att redigera flera PDF-filer samtidigt med den här metoden?**  
+Medan `PdfFileInfo` bearbetar en fil i taget kan du loopa igenom flera filer i din applikationskod.
 
-4. **Hur hanterar jag krypterade PDF-filer?**
-   - Dekryptera dokumentet först om det behövs, fortsätt sedan med att ställa in metadata.
+**Vilka andra metadatafält kan jag ställa in med Aspose.PDF?**  
+Förutom författare och titel kan du ange ämnen, skapare, producenter etc. med liknande metoder.
 
-5. **Påverkar inställningen av metadata PDF-filens ursprungliga innehåll?**
-   - Nej, den uppdaterar bara filens informationsegenskaper utan att ändra dess innehåll.
+**Hur hanterar jag krypterade PDF-filer?**  
+Dekryptera dokumentet först om det behövs, fortsätt sedan med att ställa in metadata.
+
+**Påverkar inställningen av metadata PDF-filens ursprungliga innehåll?**  
+Nej, den uppdaterar bara filens informationsegenskaper utan att ändra dess innehåll.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

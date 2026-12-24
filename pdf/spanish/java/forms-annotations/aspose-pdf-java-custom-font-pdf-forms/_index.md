@@ -138,16 +138,21 @@ Siguiendo esta guía, ha aprendido a cargar y configurar una fuente personalizad
 ¿Listo para ir más allá? ¡Explora los recursos a continuación o únete a las discusiones de nuestra comunidad!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué pasa si mi fuente no está en el repositorio?**
-   - Asegúrese de que la fuente esté instalada en su sistema o utilice una fuente alternativa disponible.
-2. **¿Puedo cambiar las fuentes de varios campos a la vez?**
-   - Sí, itere sobre los campos del formulario y aplique configuraciones similares a cada uno.
-3. **¿Aspose.PDF Java es de uso gratuito?**
-   - Hay una versión de prueba disponible; sin embargo, se requiere una licencia para obtener una funcionalidad completa sin marcas de agua.
-4. **¿Cómo manejo los errores durante la manipulación de PDF?**
-   - Implemente bloques try-catch para administrar con elegancia las excepciones y registrar errores.
-5. **¿Puede este método funcionar con otros lenguajes de programación compatibles con Aspose.PDF?**
-   - Sí, hay funcionalidades similares disponibles en .NET, C++ y otras versiones de lenguaje de Aspose.PDF.
+
+**¿Qué pasa si mi fuente no está en el repositorio?**  
+Asegúrese de que la fuente esté instalada en su sistema o utilice una fuente alternativa disponible.
+
+**¿Puedo cambiar las fuentes de varios campos a la vez?**  
+Sí, itere sobre los campos del formulario y aplique configuraciones similares a cada uno.
+
+**¿Aspose.PDF Java es de uso gratuito?**  
+Hay una versión de prueba disponible; sin embargo, se requiere una licencia para obtener una funcionalidad completa sin marcas de agua.
+
+**¿Cómo manejo los errores durante la manipulación de PDF?**  
+Implemente bloques try-catch para administrar con elegancia las excepciones y registrar errores.
+
+**¿Puede este método funcionar con otros lenguajes de programación compatibles con Aspose.PDF?**  
+Sí, hay funcionalidades similares disponibles en .NET, C++ y otras versiones de lenguaje de Aspose.PDF.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

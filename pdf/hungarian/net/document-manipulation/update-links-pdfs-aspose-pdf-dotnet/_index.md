@@ -104,20 +104,21 @@ A PDF-hivatkozások frissítése az Aspose.PDF for .NET segítségével leegysze
 További felfedezés céljából érdemes lehet kipróbálni az Aspose.PDF által kínált egyéb funkciókat, például jegyzetek hozzáadását vagy a PDF-tartalom programozott kezelését.
 
 ## GYIK szekció
-1. **Mi a legjobb módja több hivatkozás kezelésének egyetlen dokumentumban?**
-   - Ciklusok segítségével haladjon végig az egyes oldalakon található összes annotáción, hogy hatékonyan hozzáférhessen és módosíthassa a hivatkozásokat.
 
-2. **Frissíthetem a külső hiperhivatkozásokat is?**
-   - Igen, az Aspose.PDF támogatja mind a belső, mind a külső hiperhivatkozások frissítését a dokumentumokon belül.
+**Mi a legjobb módja több hivatkozás kezelésének egyetlen dokumentumban?**  
+Ciklusok segítségével haladjon végig az egyes oldalakon található összes annotáción, hogy hatékonyan hozzáférhessen és módosíthassa a hivatkozásokat.
 
-3. **Hogyan oldhatom meg a nem működő linkfrissítések hibáit?**
-   - Győződjön meg arról, hogy a dokumentumstruktúrához megfelelően hozzáfér, és az oldalszámok pontosak a kódlogikában.
+**Frissíthetem a külső hiperhivatkozásokat is?**  
+Igen, az Aspose.PDF támogatja mind a belső, mind a külső hiperhivatkozások frissítését a dokumentumokon belül.
 
-4. **Mi van, ha a PDF-em beágyazott jegyzeteket tartalmaz?**
-   - Óvatosan navigálj az annotációs rétegek között az Aspose.PDF metódusaival, hogy elérd a kívánt hivatkozásobjektumot.
+**Hogyan oldhatom meg a nem működő linkfrissítések hibáit?**  
+Győződjön meg arról, hogy a dokumentumstruktúrához megfelelően hozzáfér, és az oldalszámok pontosak a kódlogikában.
 
-5. **Használhatom ezt a könyvtárat ASP.NET alkalmazásokkal?**
-   - Abszolút! Az Aspose.PDF for .NET kompatibilis a különféle .NET környezetekkel, beleértve az ASP.NET projekteket is.
+**Mi van, ha a PDF-em beágyazott jegyzeteket tartalmaz?**  
+Óvatosan navigálj az annotációs rétegek között az Aspose.PDF metódusaival, hogy elérd a kívánt hivatkozásobjektumot.
+
+**Használhatom ezt a könyvtárat ASP.NET alkalmazásokkal?**  
+Abszolút! Az Aspose.PDF for .NET kompatibilis a különféle .NET környezetekkel, beleértve az ASP.NET projekteket is.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

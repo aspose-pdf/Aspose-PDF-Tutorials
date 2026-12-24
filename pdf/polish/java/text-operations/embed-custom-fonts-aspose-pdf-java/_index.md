@@ -139,16 +139,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak osadzać niestandardowe czcionki 
 Aby kontynuować eksplorację możliwości Aspose.PDF, rozważ zanurzenie się w innych funkcjach, takich jak obsługa formularzy lub podpisy cyfrowe. Zacznij wdrażać te techniki już dziś, aby ulepszyć swoje przepływy pracy przetwarzania dokumentów!
 
 ## Sekcja FAQ
-1. **Czy mogę osadzić wiele niestandardowych czcionek w jednym pliku PDF?**
-   - Tak, możesz osadzić kilka niestandardowych czcionek, konfigurując wiele `TextState` obiekty z różnymi czcionkami.
-2. **Co zrobić, jeśli osadzona czcionka nie jest wyświetlana prawidłowo na innym komputerze?**
-   - Upewnij się, że czcionka posiada odpowiednią licencję na osadzanie i zawiera wszystkie niezbędne znaki.
-3. **Jak uzyskać licencję na komercyjne wykorzystanie pliku Aspose.PDF?**
-   - Kup licencję od [Strona internetowa Aspose](https://purchase.aspose.com/buy) aby usunąć ograniczenia wersji próbnej.
-4. **Czy można zautomatyzować ten proces w operacji wsadowej?**
-   - Tak, można pisać skrypty w celu programowego generowania wielu plików PDF z osadzonymi czcionkami.
-5. **Jakie są alternatywy dla Aspose.PDF umożliwiające osadzanie niestandardowych czcionek?**
-   - Inne biblioteki, takie jak iText czy Apache PDFBox również oferują możliwość osadzania czcionek.
+
+**Czy mogę osadzić wiele niestandardowych czcionek w jednym pliku PDF?**  
+Tak, możesz osadzić kilka niestandardowych czcionek, konfigurując wiele `TextState` obiekty z różnymi czcionkami.
+
+**Co zrobić, jeśli osadzona czcionka nie jest wyświetlana prawidłowo na innym komputerze?**  
+Upewnij się, że czcionka posiada odpowiednią licencję na osadzanie i zawiera wszystkie niezbędne znaki.
+
+**Jak uzyskać licencję na komercyjne wykorzystanie pliku Aspose.PDF?**  
+Kup licencję od [Strona internetowa Aspose](https://purchase.aspose.com/buy) aby usunąć ograniczenia wersji próbnej.
+
+**Czy można zautomatyzować ten proces w operacji wsadowej?**  
+Tak, można pisać skrypty w celu programowego generowania wielu plików PDF z osadzonymi czcionkami.
+
+**Jakie są alternatywy dla Aspose.PDF umożliwiające osadzanie niestandardowych czcionek?**  
+Inne biblioteki, takie jak iText czy Apache PDFBox również oferują możliwość osadzania czcionek.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

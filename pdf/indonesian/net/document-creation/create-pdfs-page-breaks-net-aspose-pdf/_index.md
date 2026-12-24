@@ -166,20 +166,20 @@ Siap menerapkan solusi ini? Pelajari lebih lanjut dengan berkonsultasi [Dokument
 
 ## Bagian FAQ
 
-1. **Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**
-   - Mulailah dengan uji coba gratis atau dapatkan lisensi sementara untuk akses penuh. Untuk proyek jangka panjang, pertimbangkan untuk membeli.
+**Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**  
+Mulailah dengan uji coba gratis atau dapatkan lisensi sementara untuk akses penuh. Untuk proyek jangka panjang, pertimbangkan untuk membeli.
 
-2. **Bisakah saya menyesuaikan gaya tabel lebih lanjut?**
-   - Ya! Jelajahi lebih banyak pilihan gaya seperti margin sel dan padding dalam dokumentasi.
+**Bisakah saya menyesuaikan gaya tabel lebih lanjut?**  
+Ya! Jelajahi lebih banyak pilihan gaya seperti margin sel dan padding dalam dokumentasi.
 
-3. **Bagaimana jika PDF saya memerlukan lebih dari satu tabel?**
-   - Cukup buat beberapa `Table` objek dan menambahkannya ke halaman berbeda sesuai kebutuhan.
+**Bagaimana jika PDF saya memerlukan lebih dari satu tabel?**  
+Cukup buat beberapa `Table` objek dan menambahkannya ke halaman berbeda sesuai kebutuhan.
 
-4. **Bagaimana cara memecahkan masalah kesalahan umum dengan Aspose.PDF?**
-   - Konsultasikan dengan [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk solusi dari pengembang dan dukungan Aspose.
+**Bagaimana cara memecahkan masalah kesalahan umum dengan Aspose.PDF?**  
+Konsultasikan dengan [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk solusi dari pengembang dan dukungan Aspose.
 
-5. **Apakah mungkin untuk mengintegrasikan pembuatan PDF ini ke dalam aplikasi web?**
-   - Tentu saja! Aspose.PDF kompatibel dengan aplikasi ASP.NET, sehingga serbaguna untuk solusi berbasis web.
+**Apakah mungkin untuk mengintegrasikan pembuatan PDF ini ke dalam aplikasi web?**  
+Tentu saja! Aspose.PDF kompatibel dengan aplikasi ASP.NET, sehingga serbaguna untuk solusi berbasis web.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -165,20 +165,20 @@ Bu kılavuzu takip ederek, ilerlemeyi izlerken Aspose.PDF for .NET kullanarak PD
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF belgeleri oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF belgeleri oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
 
-2. **Birden fazla PDF'yi aynı anda dönüştürebilir miyim?**
-   - Evet, asenkron görevleri yöneterek veya dosyaları toplu olarak işleyerek.
+**Birden fazla PDF'yi aynı anda dönüştürebilir miyim?**  
+Evet, asenkron görevleri yöneterek veya dosyaları toplu olarak işleyerek.
 
-3. **Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - İstisnaları etkili bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+**Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları etkili bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
 
-4. **Aspose.PDF için lisans gerekli mi?**
-   - Deneme sürümünün ötesindeki genişletilmiş özellikler için geçici veya tam lisansa ihtiyaç vardır.
+**Aspose.PDF için lisans gerekli mi?**  
+Deneme sürümünün ötesindeki genişletilmiş özellikler için geçici veya tam lisansa ihtiyaç vardır.
 
-5. **Aspose.PDF kullanılarak hangi dosya formatları HTML'ye dönüştürülebilir?**
-   - Öncelikle PDF, ancak ek yapılandırmayla diğer belge türlerini de destekler.
+**Aspose.PDF kullanılarak hangi dosya formatları HTML'ye dönüştürülebilir?**  
+Öncelikle PDF, ancak ek yapılandırmayla diğer belge türlerini de destekler.
 
 ## Kaynaklar
 

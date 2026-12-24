@@ -138,16 +138,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat dan mengatur fo
 Siap untuk melangkah lebih jauh? Pelajari sumber daya di bawah ini atau bergabunglah dalam diskusi komunitas kami!
 
 ## Bagian FAQ
-1. **Bagaimana jika font saya tidak tercantum dalam repositori?**
-   - Pastikan font terinstal pada sistem Anda, atau gunakan font alternatif yang tersedia.
-2. **Bisakah saya mengubah font untuk beberapa bidang sekaligus?**
-   - Ya, ulangi pada kolom formulir dan terapkan pengaturan serupa pada setiap kolom.
-3. **Apakah Aspose.PDF Java gratis untuk digunakan?**
-   - Versi uji coba tersedia; namun, lisensi diperlukan untuk fungsionalitas penuh tanpa tanda air.
-4. **Bagaimana cara menangani kesalahan selama manipulasi PDF?**
-   - Terapkan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan dengan baik.
-5. **Apakah metode ini dapat bekerja dengan bahasa pemrograman lain yang didukung oleh Aspose.PDF?**
-   - Ya, fungsi serupa tersedia dalam .NET, C++, dan versi bahasa Aspose.PDF lainnya.
+
+**Bagaimana jika font saya tidak tercantum dalam repositori?**  
+Pastikan font terinstal pada sistem Anda, atau gunakan font alternatif yang tersedia.
+
+**Bisakah saya mengubah font untuk beberapa bidang sekaligus?**  
+Ya, ulangi pada kolom formulir dan terapkan pengaturan serupa pada setiap kolom.
+
+**Apakah Aspose.PDF Java gratis untuk digunakan?**  
+Versi uji coba tersedia; namun, lisensi diperlukan untuk fungsionalitas penuh tanpa tanda air.
+
+**Bagaimana cara menangani kesalahan selama manipulasi PDF?**  
+Terapkan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan dengan baik.
+
+**Apakah metode ini dapat bekerja dengan bahasa pemrograman lain yang didukung oleh Aspose.PDF?**  
+Ya, fungsi serupa tersedia dalam .NET, C++, dan versi bahasa Aspose.PDF lainnya.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

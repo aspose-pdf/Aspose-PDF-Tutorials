@@ -148,20 +148,20 @@ Prêt à mettre en pratique vos nouvelles compétences ? Essayez la solution et
 
 ## Section FAQ
 
-1. **Puis-je importer différents types d’annotations à l’aide d’Aspose.PDF ?**
-   - Oui, vous pouvez spécifier différents types d’annotations comme du texte, un lien ou des annotations personnalisées.
+**Puis-je importer différents types d’annotations à l’aide d’Aspose.PDF ?**  
+Oui, vous pouvez spécifier différents types d’annotations comme du texte, un lien ou des annotations personnalisées.
 
-2. **Quels sont les problèmes courants lors de l’importation de fichiers XFDF ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des formats XFDF incompatibles.
+**Quels sont les problèmes courants lors de l’importation de fichiers XFDF ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des formats XFDF incompatibles.
 
-3. **Comment garantir des performances optimales lors du traitement de documents volumineux ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et envisagez des opérations asynchrones pour de meilleures performances.
+**Comment garantir des performances optimales lors du traitement de documents volumineux ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et envisagez des opérations asynchrones pour de meilleures performances.
 
-4. **Aspose.PDF est-il adapté au traitement par lots de documents ?**
-   - Absolument, il est conçu pour gérer efficacement plusieurs fichiers dans des opérations par lots.
+**Aspose.PDF est-il adapté au traitement par lots de documents ?**  
+Absolument, il est conçu pour gérer efficacement plusieurs fichiers dans des opérations par lots.
 
-5. **Où puis-je trouver des fonctionnalités plus avancées d'Aspose.PDF ?**
-   - Vérifiez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) et explorez des fonctionnalités supplémentaires telles que la conversion PDF, l'édition et bien plus encore.
+**Où puis-je trouver des fonctionnalités plus avancées d'Aspose.PDF ?**  
+Vérifiez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) et explorez des fonctionnalités supplémentaires telles que la conversion PDF, l'édition et bien plus encore.
 
 ## Ressources
 

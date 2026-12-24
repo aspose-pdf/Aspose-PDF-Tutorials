@@ -159,20 +159,21 @@ En suivant ce guide, vous disposez maintenant d’une méthode solide et prête 
 **Prochaines étapes :** Explorez d’autres fonctionnalités d’Aspose.PDF telles que la fusion de PDF, l’ajout de filigranes ou l’extraction de texte.
 
 ## Section FAQ
-1. **Que faire en cas d’erreur « file not found » ?**  
-   Assurez‑vous que les variables `dataDir` et `outputDir` pointent vers les emplacements corrects par rapport à la racine de votre projet.
 
-2. **Puis‑je convertir uniquement des pages spécifiques ?**  
-   Oui – modifiez la boucle de conversion pour vérifier l’indice de page et ignorer celles dont vous n’avez pas besoin.
+**Que faire en cas d’erreur « file not found » ?**  
+Assurez‑vous que les variables `dataDir` et `outputDir` pointent vers les emplacements corrects par rapport à la racine de votre projet.
 
-3. **Aspose.PDF Java est‑il gratuit ?**  
-   Il propose un **essai gratuit** avec une conversion de pages limitée ; une licence complète supprime toutes les restrictions.
+**Puis‑je convertir uniquement des pages spécifiques ?**  
+Oui – modifiez la boucle de conversion pour vérifier l’indice de page et ignorer celles dont vous n’avez pas besoin.
 
-4. **Comment optimiser les performances pour les gros fichiers ?**  
-   Traitez les documents par lots, augmentez la taille du tas et envisagez la conversion asynchrone comme décrit ci‑dessus.
+**Aspose.PDF Java est‑il gratuit ?**  
+Il propose un **essai gratuit** avec une conversion de pages limitée ; une licence complète supprime toutes les restrictions.
 
-5. **Où trouver plus de ressources sur Aspose.PDF ?**  
-   Consultez la documentation officielle et les forums communautaires indiqués dans la section Ressources.
+**Comment optimiser les performances pour les gros fichiers ?**  
+Traitez les documents par lots, augmentez la taille du tas et envisagez la conversion asynchrone comme décrit ci‑dessus.
+
+**Où trouver plus de ressources sur Aspose.PDF ?**  
+Consultez la documentation officielle et les forums communautaires indiqués dans la section Ressources.
 
 ## Ressources
 - **Documentation :** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

@@ -132,16 +132,21 @@ Dans ce guide, vous avez appris à récupérer le nombre de pages de documents P
 **Prochaines étapes :** Explorez d'autres fonctionnalités d'Aspose.PDF en plongeant dans leur [documentation](https://reference.aspose.com/pdf/java/)Essayez d'intégrer d'autres fonctionnalités de manipulation PDF pour améliorer les capacités de votre application.
 ## Section FAQ
 
-1. **Quel est l’objectif principal de la récupération du nombre de pages dans les fichiers PDF ?**
-   - Gérer et organiser efficacement les documents en fonction de leur longueur ou de leur volume de contenu.
-2. **Puis-je utiliser Aspose.PDF pour Java sans licence ?**
-   - Oui, vous pouvez l'essayer avec un essai gratuit, mais vous êtes limité aux fonctionnalités d'évaluation.
-3. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Utilisez le traitement par lots et optimisez l'utilisation de la mémoire en fermant les documents après utilisation.
-4. **Existe-t-il une limite au nombre de pages que je peux traiter ?**
-   - Aspose.PDF est conçu pour gérer des documents volumineux, mais surveillez toujours les performances pour les opérations à grande échelle.
-5. **Cette bibliothèque peut-elle être utilisée dans un projet commercial ?**
-   - Oui, mais assurez-vous de disposer d’une licence appropriée si votre cas d’utilisation nécessite un accès à toutes les fonctionnalités.
+**Quel est l’objectif principal de la récupération du nombre de pages dans les fichiers PDF ?**  
+Gérer et organiser efficacement les documents en fonction de leur longueur ou de leur volume de contenu.
+
+**Puis-je utiliser Aspose.PDF pour Java sans licence ?**  
+Oui, vous pouvez l'essayer avec un essai gratuit, mais vous êtes limité aux fonctionnalités d'évaluation.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Utilisez le traitement par lots et optimisez l'utilisation de la mémoire en fermant les documents après utilisation.
+
+**Existe-t-il une limite au nombre de pages que je peux traiter ?**  
+Aspose.PDF est conçu pour gérer des documents volumineux, mais surveillez toujours les performances pour les opérations à grande échelle.
+
+**Cette bibliothèque peut-elle être utilisée dans un projet commercial ?**  
+Oui, mais assurez-vous de disposer d’une licence appropriée si votre cas d’utilisation nécessite un accès à toutes les fonctionnalités.
+
 ## Ressources
 
 - **Documentation:** [Documentation PDF Java d'Aspose](https://reference.aspose.com/pdf/java/)

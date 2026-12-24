@@ -157,16 +157,21 @@ In deze tutorial heb je geleerd hoe je stempels toevoegt en documenteigenschappe
 Volgende stappen kunnen zijn dat u andere mogelijkheden voor documentmanipulatie gaat verkennen, zoals het samenvoegen, splitsen of beveiligen van PDF's.
 
 ## FAQ-sectie
-1. **Wat is de beste manier om grote PDF-bestanden te verwerken met Aspose.PDF?**
-   - Maak gebruik van efficiënte geheugenbeheermethoden en verwerk documenten indien mogelijk in batches.
-2. **Kan ik Aspose.PDF gebruiken voor commerciële projecten?**
-   - Ja, nadat u de juiste licentie van Aspose hebt verkregen.
-3. **Hoe kan ik een postzegel in verschillende hoeken draaien?**
-   - Gebruik de `Rotation` enum met opties zoals `on90`, `on180`, of `on270`.
-4. **Is het mogelijk om postzegels op meerdere pagina's te plaatsen?**
-   - Absoluut, maak en configureer extra `PdfPageStamp` objecten voor elke pagina.
-5. **Wat moet ik doen als er fouten optreden tijdens de installatie?**
-   - Zorg ervoor dat uw ontwikkelomgeving compatibel is met Aspose.PDF en raadpleeg de NuGet-pakketbeheerder voor specifieke versievereisten.
+
+**Wat is de beste manier om grote PDF-bestanden te verwerken met Aspose.PDF?**  
+Maak gebruik van efficiënte geheugenbeheermethoden en verwerk documenten indien mogelijk in batches.
+
+**Kan ik Aspose.PDF gebruiken voor commerciële projecten?**  
+Ja, nadat u de juiste licentie van Aspose hebt verkregen.
+
+**Hoe kan ik een postzegel in verschillende hoeken draaien?**  
+Gebruik de `Rotation` enum met opties zoals `on90`, `on180`, of `on270`.
+
+**Is het mogelijk om postzegels op meerdere pagina's te plaatsen?**  
+Absoluut, maak en configureer extra `PdfPageStamp` objecten voor elke pagina.
+
+**Wat moet ik doen als er fouten optreden tijdens de installatie?**  
+Zorg ervoor dat uw ontwikkelomgeving compatibel is met Aspose.PDF en raadpleeg de NuGet-pakketbeheerder voor specifieke versievereisten.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/).

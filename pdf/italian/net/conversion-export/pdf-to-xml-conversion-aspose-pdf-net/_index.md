@@ -131,16 +131,21 @@ Convertire i PDF in XML utilizzando Aspose.PDF per .NET è un modo efficace per 
 **Invito all'azione**: Implementa questa soluzione oggi stesso e potenzia le tue capacità di elaborazione dei documenti!
 
 ## Sezione FAQ
-1. **Posso convertire i PDF senza acquistare una licenza?**
-   - Sì, puoi utilizzare la versione di prova gratuita a scopo di test.
-2. **Quali sono le limitazioni della prova gratuita?**
-   - La versione di prova gratuita potrebbe presentare filigrane sui file di output e restrizioni d'uso dopo 30 giorni.
-3. **È possibile convertire più PDF contemporaneamente?**
-   - Sebbene questa guida si concentri sulla conversione di singoli file, è possibile scorrere una directory di PDF per l'elaborazione in batch.
-4. **Posso personalizzare la struttura XML durante la conversione?**
-   - IL `MobiXml` Il formato è predefinito; tuttavia, è possibile manipolare il file XML risultante dopo la conversione per adattarlo alle proprie esigenze.
-5. **Cosa devo fare se il mio file XML convertito appare danneggiato?**
-   - Assicurati che i PDF di input non siano crittografati o danneggiati e controlla eventuali eccezioni generate durante la conversione.
+
+**Posso convertire i PDF senza acquistare una licenza?**  
+Sì, puoi utilizzare la versione di prova gratuita a scopo di test.
+
+**Quali sono le limitazioni della prova gratuita?**  
+La versione di prova gratuita potrebbe presentare filigrane sui file di output e restrizioni d'uso dopo 30 giorni.
+
+**È possibile convertire più PDF contemporaneamente?**  
+Sebbene questa guida si concentri sulla conversione di singoli file, è possibile scorrere una directory di PDF per l'elaborazione in batch.
+
+**Posso personalizzare la struttura XML durante la conversione?**  
+IL `MobiXml` Il formato è predefinito; tuttavia, è possibile manipolare il file XML risultante dopo la conversione per adattarlo alle proprie esigenze.
+
+**Cosa devo fare se il mio file XML convertito appare danneggiato?**  
+Assicurati che i PDF di input non siano crittografati o danneggiati e controlla eventuali eccezioni generate durante la conversione.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

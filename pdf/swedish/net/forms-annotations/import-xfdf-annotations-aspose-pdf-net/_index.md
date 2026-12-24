@@ -148,20 +148,20 @@ Redo att omsätta dina nya färdigheter i praktiken? Testa att implementera lös
 
 ## FAQ-sektion
 
-1. **Kan jag importera olika typer av anteckningar med Aspose.PDF?**
-   - Ja, du kan ange olika anteckningstyper som text, länk eller anpassade anteckningar.
+**Kan jag importera olika typer av anteckningar med Aspose.PDF?**  
+Ja, du kan ange olika anteckningstyper som text, länk eller anpassade anteckningar.
 
-2. **Vilka är några vanliga problem vid import av XFDF-filer?**
-   - Vanliga problem inkluderar felaktiga filsökvägar och inkompatibla XFDF-format.
+**Vilka är några vanliga problem vid import av XFDF-filer?**  
+Vanliga problem inkluderar felaktiga filsökvägar och inkompatibla XFDF-format.
 
-3. **Hur säkerställer jag optimal prestanda vid bearbetning av stora dokument?**
-   - Använd effektiva minneshanteringstekniker och överväg asynkrona operationer för bättre prestanda.
+**Hur säkerställer jag optimal prestanda vid bearbetning av stora dokument?**  
+Använd effektiva minneshanteringstekniker och överväg asynkrona operationer för bättre prestanda.
 
-4. **Är Aspose.PDF lämplig för batchbehandling av dokument?**
-   - Absolut, den är utformad för att hantera flera filer effektivt i batchoperationer.
+**Är Aspose.PDF lämplig för batchbehandling av dokument?**  
+Absolut, den är utformad för att hantera flera filer effektivt i batchoperationer.
 
-5. **Var kan jag hitta mer avancerade funktioner i Aspose.PDF?**
-   - Kontrollera [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) och utforska ytterligare funktioner som PDF-konvertering, redigering och mer.
+**Var kan jag hitta mer avancerade funktioner i Aspose.PDF?**  
+Kontrollera [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) och utforska ytterligare funktioner som PDF-konvertering, redigering och mer.
 
 ## Resurser
 

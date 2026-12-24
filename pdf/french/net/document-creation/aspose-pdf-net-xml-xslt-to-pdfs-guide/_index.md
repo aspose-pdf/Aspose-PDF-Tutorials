@@ -114,16 +114,21 @@ En suivant ce guide, vous avez appris à transformer des données XML au format 
 Essayez d’implémenter cette solution dans vos projets dès aujourd’hui !
 
 ## Section FAQ
-1. **Qu'est-ce que XSLT et pourquoi l'utiliser ?**
-   - XSLT (Extensible Stylesheet Language Transformations) transforme les données XML en d'autres formats comme HTML ou PDF, permettant une présentation de contenu flexible.
-2. **Puis-je convertir des fichiers XML volumineux ?**
-   - Oui, mais les performances peuvent varier selon la taille et la complexité du fichier. Optimisez votre structure XML pour une meilleure efficacité.
-3. **Comment gérer les erreurs lors de la conversion ?**
-   - Vérifiez les détails des exceptions dans votre code pour diagnostiquer les problèmes liés à la syntaxe XML/XSLT ou aux chemins de fichiers.
-4. **L'utilisation d'Aspose.PDF est-elle gratuite ?**
-   - Une version d'essai est disponible, mais une licence est requise pour une utilisation commerciale sans limitations.
-5. **Cette méthode peut-elle être utilisée pour le traitement par lots ?**
-   - Absolument ! Automatisez la conversion de plusieurs fichiers XML/XSLT en PDF grâce à des boucles dans la logique de votre application.
+
+**Qu'est-ce que XSLT et pourquoi l'utiliser ?**  
+XSLT (Extensible Stylesheet Language Transformations) transforme les données XML en d'autres formats comme HTML ou PDF, permettant une présentation de contenu flexible.
+
+**Puis-je convertir des fichiers XML volumineux ?**  
+Oui, mais les performances peuvent varier selon la taille et la complexité du fichier. Optimisez votre structure XML pour une meilleure efficacité.
+
+**Comment gérer les erreurs lors de la conversion ?**  
+Vérifiez les détails des exceptions dans votre code pour diagnostiquer les problèmes liés à la syntaxe XML/XSLT ou aux chemins de fichiers.
+
+**L'utilisation d'Aspose.PDF est-elle gratuite ?**  
+Une version d'essai est disponible, mais une licence est requise pour une utilisation commerciale sans limitations.
+
+**Cette méthode peut-elle être utilisée pour le traitement par lots ?**  
+Absolument ! Automatisez la conversion de plusieurs fichiers XML/XSLT en PDF grâce à des boucles dans la logique de votre application.
 
 ## Ressources
 Pour plus d'informations et de ressources :

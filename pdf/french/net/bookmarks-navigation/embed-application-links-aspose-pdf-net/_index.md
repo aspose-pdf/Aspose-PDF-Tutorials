@@ -135,16 +135,20 @@ Pour des conseils ou une assistance plus détaillés, visitez [Forum d'assistanc
 
 ## Section FAQ
 
-1. **Puis-je intégrer des liens d’application dans des fichiers PDF sans utiliser C# ?**
-   - Oui, Aspose.PDF est également disponible pour Java et Python.
-2. **Quelles sont les limites de l’intégration de liens d’application avec Aspose.PDF ?**
-   - Assurez-vous que les fichiers ou applications cibles sont accessibles là où le PDF sera utilisé.
-3. **Comment résoudre les problèmes de liens non fonctionnels ?**
-   - Vérifiez les chemins d'accès aux fichiers, l'accessibilité et assurez-vous que les coordonnées du rectangle correspondent aux zones de page visibles.
-4. **Est-il possible de créer des liens qui ouvrent des URL au lieu de fichiers locaux ?**
-   - Oui, utilisez des méthodes comme `CreateWebLink` pour les pages Web.
-5. **Puis-je personnaliser l’apparence des liens d’application dans les fichiers PDF ?**
-   - Personnalisez en modifiant les propriétés du rectangle ou en utilisant des annotations.
+**Puis-je intégrer des liens d’application dans des fichiers PDF sans utiliser C# ?**  
+Oui, Aspose.PDF est également disponible pour Java et Python.
+
+**Quelles sont les limites de l’intégration de liens d’application avec Aspose.PDF ?**  
+Assurez-vous que les fichiers ou applications cibles sont accessibles là où le PDF sera utilisé.
+
+**Comment résoudre les problèmes de liens non fonctionnels ?**  
+Vérifiez les chemins d'accès aux fichiers, l'accessibilité et assurez-vous que les coordonnées du rectangle correspondent aux zones de page visibles.
+
+**Est-il possible de créer des liens qui ouvrent des URL au lieu de fichiers locaux ?**  
+Oui, utilisez des méthodes comme `CreateWebLink` pour les pages Web.
+
+**Puis-je personnaliser l’apparence des liens d’application dans les fichiers PDF ?**  
+Personnalisez en modifiant les propriétés du rectangle ou en utilisant des annotations.
 
 ## Ressources
 - **Documentation**: Explorez les guides et les références API sur [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/).

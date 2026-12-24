@@ -152,16 +152,20 @@ doc.Save(outputPath);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF for .NET？**
-   - 一個用於在 .NET 應用程式中建立、修改和轉換 PDF 文件的強大庫。
-2. **我可以使用 Aspose.PDF 修改 PDF 中的文字嗎？**
-   - 是的，您可以使用 Aspose.PDF 的豐富功能來編輯文字和其他內容。
-3. **Aspose.PDF for .NET 是否需要付費？**
-   - 可以免費試用，但完全存取需要購買許可證或取得臨時許可證。
-4. **如何在 Aspose.PDF 中有效處理大型 PDF？**
-   - 使用節省記憶體的做法，例如及時處理物件並儘可能分段處理文件。
-5. **我可以使用 Aspose.PDF for .NET 將 PDF 頁面轉換為圖片嗎？**
-   - 是的，該程式庫支援將 PDF 內容轉換為各種圖像格式。
+**什麼是 Aspose.PDF for .NET？**  
+一個用於在 .NET 應用程式中建立、修改和轉換 PDF 文件的強大庫。
+
+**我可以使用 Aspose.PDF 修改 PDF 中的文字嗎？**  
+是的，您可以使用 Aspose.PDF 的豐富功能來編輯文字和其他內容。
+
+**Aspose.PDF for .NET 是否需要付費？**  
+可以免費試用，但完全存取需要購買許可證或取得臨時許可證。
+
+**如何在 Aspose.PDF 中有效處理大型 PDF？**  
+使用節省記憶體的做法，例如及時處理物件並儘可能分段處理文件。
+
+**我可以使用 Aspose.PDF for .NET 將 PDF 頁面轉換為圖片嗎？**  
+是的，該程式庫支援將 PDF 內容轉換為各種圖像格式。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

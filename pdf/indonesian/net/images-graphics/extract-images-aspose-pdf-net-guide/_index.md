@@ -146,16 +146,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan mengeksplorasi po
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani PDF berukuran besar secara efisien?**
-   - Pertimbangkan untuk memproses satu halaman dalam satu waktu, dan kelola penggunaan memori dengan membuang objek setelah digunakan.
-2. **Bisakah saya mengekstrak gambar dari PDF yang dilindungi kata sandi?**
-   - Ya, Aspose.PDF mendukung pembukaan dokumen terenkripsi dengan izin yang sesuai.
-3. **Apa saja masalah umum selama ekstraksi gambar?**
-   - Jalur berkas yang salah atau dependensi yang hilang dapat menyebabkan kesalahan; pastikan semua prasyarat terpenuhi.
-4. **Bagaimana cara menyimpan gambar yang diekstrak ke dalam disk?**
-   - Gunakan `image.Save()` metode setelah mengekstrak, menentukan jalur dan format yang valid.
-5. **Apakah Aspose.PDF gratis untuk digunakan untuk aplikasi komersial?**
-   - Versi uji coba tersedia, tetapi Anda memerlukan lisensi untuk penggunaan jangka panjang atau komersial.
+**Bagaimana cara menangani PDF berukuran besar secara efisien?**  
+Pertimbangkan untuk memproses satu halaman dalam satu waktu, dan kelola penggunaan memori dengan membuang objek setelah digunakan.
+
+**Bisakah saya mengekstrak gambar dari PDF yang dilindungi kata sandi?**  
+Ya, Aspose.PDF mendukung pembukaan dokumen terenkripsi dengan izin yang sesuai.
+
+**Apa saja masalah umum selama ekstraksi gambar?**  
+Jalur berkas yang salah atau dependensi yang hilang dapat menyebabkan kesalahan; pastikan semua prasyarat terpenuhi.
+
+**Bagaimana cara menyimpan gambar yang diekstrak ke dalam disk?**  
+Gunakan `image.Save()` metode setelah mengekstrak, menentukan jalur dan format yang valid.
+
+**Apakah Aspose.PDF gratis untuk digunakan untuk aplikasi komersial?**  
+Versi uji coba tersedia, tetapi Anda memerlukan lisensi untuk penggunaan jangka panjang atau komersial.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

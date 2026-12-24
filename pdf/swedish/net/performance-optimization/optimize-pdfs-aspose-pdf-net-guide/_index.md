@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 Att optimera PDF-filer med Aspose.PDF för .NET är en enkel process som avsevärt förbättrar webbprestanda. Genom att följa den här guiden kan du säkerställa att dina PDF-filer är smidiga och laddas snabbt på alla plattformar. För att utforska funktionerna i Aspose.PDF ytterligare, överväg att dyka ner i dess omfattande dokumentation eller experimentera med andra funktioner.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF?**
-   Aspose.PDF är ett kraftfullt bibliotek för att skapa, redigera och manipulera PDF-filer i .NET-applikationer.
-2. **Kan jag använda Aspose.PDF i både Windows- och Linux-miljöer?**
-   Ja, Aspose.PDF stöder plattformsoberoende utveckling med .NET Core.
-3. **Hur mycket kostar licensen?**
-   Priset varierar beroende på användningsbehov; kontrollera [Asposes köpsida](https://purchase.aspose.com/buy) för detaljer.
-4. **Finns det ett sätt att testa Aspose.PDF innan man köper?**
-   En 30-dagars gratis provperiod är tillgänglig, vilket ger tillgång till alla funktioner under utvärderingsperioden.
-5. **Kan jag integrera Aspose.PDF med molntjänster?**
-   Ja, Aspose erbjuder API:er som fungerar sömlöst med olika molnplattformar för förbättrad dokumenthantering.
+
+**Vad är Aspose.PDF?**  
+Aspose.PDF är ett kraftfullt bibliotek för att skapa, redigera och manipulera PDF-filer i .NET-applikationer.
+
+**Kan jag använda Aspose.PDF i både Windows- och Linux-miljöer?**  
+Ja, Aspose.PDF stöder plattformsoberoende utveckling med .NET Core.
+
+**Hur mycket kostar licensen?**  
+Priset varierar beroende på användningsbehov; kontrollera [Asposes köpsida](https://purchase.aspose.com/buy) för detaljer.
+
+**Finns det ett sätt att testa Aspose.PDF innan man köper?**  
+En 30-dagars gratis provperiod är tillgänglig, vilket ger tillgång till alla funktioner under utvärderingsperioden.
+
+**Kan jag integrera Aspose.PDF med molntjänster?**  
+Ja, Aspose erbjuder API:er som fungerar sömlöst med olika molnplattformar för förbättrad dokumenthantering.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

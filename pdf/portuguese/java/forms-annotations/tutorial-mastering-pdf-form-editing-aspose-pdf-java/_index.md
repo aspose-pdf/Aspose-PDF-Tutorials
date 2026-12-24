@@ -146,16 +146,20 @@ Agora você domina o carregamento, a modificação e o salvamento de formulário
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com PDFs grandes com o Aspose.PDF?**
-   - Use métodos que economizam memória, como streaming, sempre que possível, e feche os documentos imediatamente.
-2. **Posso modificar campos de formulário não textuais usando o Aspose.PDF?**
-   - Sim, ele suporta vários tipos de campos, incluindo caixas de seleção e botões de opção.
-3. **Existe uma maneira de adicionar novos campos de formulário a um PDF existente?**
-   - Com certeza! Você pode criar e adicionar novos campos conforme necessário.
-4. **E se minha licença expirar durante o desenvolvimento?**
-   - Entre em contato com o suporte da Aspose para obter assistência ou atualize sua licença antes do vencimento.
-5. **Como soluciono erros no carregamento de documentos?**
-   - Certifique-se de que o caminho do arquivo esteja correto e verifique se o formato PDF é suportado pelo Aspose.PDF.
+**Como lidar com PDFs grandes com o Aspose.PDF?**  
+Use métodos que economizam memória, como streaming, sempre que possível, e feche os documentos imediatamente.
+
+**Posso modificar campos de formulário não textuais usando o Aspose.PDF?**  
+Sim, ele suporta vários tipos de campos, incluindo caixas de seleção e botões de opção.
+
+**Existe uma maneira de adicionar novos campos de formulário a um PDF existente?**  
+Com certeza! Você pode criar e adicionar novos campos conforme necessário.
+
+**E se minha licença expirar durante o desenvolvimento?**  
+Entre em contato com o suporte da Aspose para obter assistência ou atualize sua licença antes do vencimento.
+
+**Como soluciono erros no carregamento de documentos?**  
+Certifique-se de que o caminho do arquivo esteja correto e verifique se o formato PDF é suportado pelo Aspose.PDF.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/java/)

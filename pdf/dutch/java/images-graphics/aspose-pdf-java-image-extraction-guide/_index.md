@@ -134,16 +134,21 @@ Je hebt geleerd hoe je afbeeldingen uit PDF-bestanden kunt extraheren en opslaan
 Klaar om het uit te proberen? Implementeer deze technieken in je volgende project en zie het verschil!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.PDF voor Java met behulp van Maven?**  
-   Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
-2. **Kan ik afbeeldingen uit alle pagina's van een PDF halen?**  
-   Ja, herhaal de afbeeldingsverzameling op elke pagina met een lus.
-3. **Wat als mijn PDF met een wachtwoord is beveiligd?**  
-   Aspose.PDF ondersteunt het openen van versleutelde documenten met behulp van de juiste ontsleutelingsmethode.
-4. **Hoe optimaliseer ik het geheugengebruik bij het verwerken van grote PDF's?**  
-   Maak gebruik van batchverwerking en beheer resourcestromen effectief.
-5. **Is Aspose.PDF Java geschikt voor bedrijfsapplicaties?**  
-   Absoluut, dankzij de robuuste eigenschappen is het apparaat ideaal voor omgevingen met hoge eisen.
+
+**Hoe installeer ik Aspose.PDF voor Java met behulp van Maven?**  
+Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
+
+**Kan ik afbeeldingen uit alle pagina's van een PDF halen?**  
+Ja, herhaal de afbeeldingsverzameling op elke pagina met een lus.
+
+**Wat als mijn PDF met een wachtwoord is beveiligd?**  
+Aspose.PDF ondersteunt het openen van versleutelde documenten met behulp van de juiste ontsleutelingsmethode.
+
+**Hoe optimaliseer ik het geheugengebruik bij het verwerken van grote PDF's?**  
+Maak gebruik van batchverwerking en beheer resourcestromen effectief.
+
+**Is Aspose.PDF Java geschikt voor bedrijfsapplicaties?**  
+Absoluut, dankzij de robuuste eigenschappen is het apparaat ideaal voor omgevingen met hoge eisen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

@@ -184,20 +184,21 @@ In this tutorial, we've explored how to use Aspose.PDF for .NET to set up a docu
 - Consider integrating Aspose.PDF into larger workflows or applications for automated document processing.
 
 ## FAQ Section
-1. **How do I set up a trial license for Aspose.PDF?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license, which allows full access to all features during your evaluation period.
 
-2. **Can I change the page size dynamically in my application?**
-   - Yes, you can set different dimensions for each page using `PageInfo.Width` and `PageInfo.Height`.
+**How do I set up a trial license for Aspose.PDF?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license, which allows full access to all features during your evaluation period.
 
-3. **What are some common issues when setting margins?**
-   - Ensure that margin values do not exceed half of your page's width or height to avoid content clipping.
+**Can I change the page size dynamically in my application?**  
+Yes, you can set different dimensions for each page using `PageInfo.Width` and `PageInfo.Height`.
 
-4. **How do I handle large PDF files efficiently?**
-   - Use streams for reading and writing, and dispose of objects promptly after use to free up memory.
+**What are some common issues when setting margins?**  
+Ensure that margin values do not exceed half of your page's width or height to avoid content clipping.
 
-5. **Where can I find more examples of using Aspose.PDF?**
-   - The [Aspose.PDF documentation](https://reference.aspose.com/pdf/net/) provides extensive code samples and guides.
+**How do I handle large PDF files efficiently?**  
+Use streams for reading and writing, and dispose of objects promptly after use to free up memory.
+
+**Where can I find more examples of using Aspose.PDF?**  
+The [Aspose.PDF documentation](https://reference.aspose.com/pdf/net/) provides extensive code samples and guides.
 
 ## Resources
 - **Documentation**: [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)

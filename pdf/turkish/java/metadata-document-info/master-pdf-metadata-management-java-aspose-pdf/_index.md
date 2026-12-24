@@ -171,20 +171,20 @@ Daha detaylı araştırma için Aspose.PDF'nin sunduğu diğer özellikleri daha
 
 ## SSS Bölümü
 
-1. **Aspose.PDF için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve geçici lisans talebinde bulunmak için talimatları izleyin.
+**Aspose.PDF için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve geçici lisans talebinde bulunmak için talimatları izleyin.
 
-2. **Dosya içeriğine erişmeden PDF'lerin meta verilerini değiştirebilir miyim?**
-   - Evet, meta veriler belge içeriğinden bağımsız olarak değiştirilebilir.
+**Dosya içeriğine erişmeden PDF'lerin meta verilerini değiştirebilir miyim?**  
+Evet, meta veriler belge içeriğinden bağımsız olarak değiştirilebilir.
 
-3. **PDF oluşturma tarihlerini programatik olarak ayarlamanın en iyi uygulaması nedir?**
-   - Kullanmak `new Date()` Java'da oluşturma veya değiştirme tarihini geçerli tarih ve saate ayarlamak için kullanılır.
+**PDF oluşturma tarihlerini programatik olarak ayarlamanın en iyi uygulaması nedir?**  
+Kullanmak `new Date()` Java'da oluşturma veya değiştirme tarihini geçerli tarih ve saate ayarlamak için kullanılır.
 
-4. **Aspose.PDF'de dosya bulunamadı hatalarını nasıl giderebilirim?**
-   - Giriş dosya yollarınızın doğru olduğundan emin olun ve yüklemeyi denemeden önce dosyaların bu konumlarda mevcut olduğundan emin olun.
+**Aspose.PDF'de dosya bulunamadı hatalarını nasıl giderebilirim?**  
+Giriş dosya yollarınızın doğru olduğundan emin olun ve yüklemeyi denemeden önce dosyaların bu konumlarda mevcut olduğundan emin olun.
 
-5. **Tek bir işlemde birden fazla meta veri alanı güncellenebilir mi?**
-   - Evet, güncellemeleri zincirleyebilirsiniz `DocumentInfo` verimlilik nesnesi.
+**Tek bir işlemde birden fazla meta veri alanı güncellenebilir mi?**  
+Evet, güncellemeleri zincirleyebilirsiniz `DocumentInfo` verimlilik nesnesi.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

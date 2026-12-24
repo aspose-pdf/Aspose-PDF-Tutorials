@@ -97,16 +97,22 @@ Khi tối ưu hóa PDF, hãy cân nhắc những điều sau để đảm bảo 
 Trong hướng dẫn này, bạn đã học cách thu nhỏ hình ảnh hiệu quả trong PDF bằng Aspose.PDF cho .NET. Bằng cách làm theo các bước này, bạn có thể giảm đáng kể kích thước tệp mà không làm giảm chất lượng, giúp truy cập và chia sẻ tài liệu nhanh hơn.
 Tiếp theo, hãy khám phá các tính năng nâng cao hơn của thư viện Aspose.PDF để nâng cao hơn nữa khả năng xử lý tài liệu của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, giấy phép tạm thời có sẵn cho mục đích dùng thử [đây](https://purchase.aspose.com/temporary-license/).
-2. **Nén hình ảnh có ảnh hưởng đến chất lượng không?**
-   - Điều chỉnh `ImageQuality` tham số cho phép bạn tìm được sự cân bằng giữa kích thước và độ rõ nét.
-3. **Aspose.PDF có tương thích với .NET Core không?**
-   - Có, nó hỗ trợ cả .NET Framework và .NET Core phiên bản 2.0 trở lên.
-4. **Tôi có thể tối ưu hóa PDF ở chế độ hàng loạt không?**
-   - Hoàn toàn có thể! Sử dụng vòng lặp để xử lý nhiều tệp trong logic ứng dụng của bạn.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, giấy phép tạm thời có sẵn cho mục đích dùng thử [đây](https://purchase.aspose.com/temporary-license/).
+
+**Nén hình ảnh có ảnh hưởng đến chất lượng không?**  
+Điều chỉnh `ImageQuality` tham số cho phép bạn tìm được sự cân bằng giữa kích thước và độ rõ nét.
+
+**Aspose.PDF có tương thích với .NET Core không?**  
+Có, nó hỗ trợ cả .NET Framework và .NET Core phiên bản 2.0 trở lên.
+
+**Tôi có thể tối ưu hóa PDF ở chế độ hàng loạt không?**  
+Hoàn toàn có thể! Sử dụng vòng lặp để xử lý nhiều tệp trong logic ứng dụng của bạn.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá chi tiết sâu sắc tại [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).
 - **Tải về**: Nhận phiên bản mới nhất từ [Phát hành](https://releases.aspose.com/pdf/net/).

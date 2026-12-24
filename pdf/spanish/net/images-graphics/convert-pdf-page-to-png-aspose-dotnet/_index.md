@@ -143,16 +143,20 @@ Siguiendo esta guía, ha aprendido a convertir páginas PDF a imágenes PNG con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos PDF grandes durante la conversión?**
-   - Procese páginas individualmente y optimice el uso de la memoria eliminando objetos rápidamente.
-2. **¿Puedo convertir varios PDF a la vez con Aspose.PDF?**
-   - Sí, iterar a través de colecciones de archivos para procesar conversiones por lotes.
-3. **¿Qué pasa si las imágenes PNG de salida son demasiado grandes?**
-   - Reduzca la configuración de DPI o comprima los archivos de imagen después de la conversión para obtener tamaños más pequeños.
-4. **¿Es posible seleccionar páginas dinámicamente en lugar de un índice fijo?**
-   - Por supuesto, pasar por el bucle `document.Pages` y aplicar condiciones para elegir páginas específicas.
-5. **¿Cómo puedo solucionar errores de acceso a archivos?**
-   - Verifique los permisos de archivo y asegúrese de que las rutas estén especificadas correctamente en su código.
+**¿Cómo manejo archivos PDF grandes durante la conversión?**  
+Procese páginas individualmente y optimice el uso de la memoria eliminando objetos rápidamente.
+
+**¿Puedo convertir varios PDF a la vez con Aspose.PDF?**  
+Sí, iterar a través de colecciones de archivos para procesar conversiones por lotes.
+
+**¿Qué pasa si las imágenes PNG de salida son demasiado grandes?**  
+Reduzca la configuración de DPI o comprima los archivos de imagen después de la conversión para obtener tamaños más pequeños.
+
+**¿Es posible seleccionar páginas dinámicamente en lugar de un índice fijo?**  
+Por supuesto, pasar por el bucle `document.Pages` y aplicar condiciones para elegir páginas específicas.
+
+**¿Cómo puedo solucionar errores de acceso a archivos?**  
+Verifique los permisos de archivo y asegúrese de que las rutas estén especificadas correctamente en su código.
 
 ## Recursos
 

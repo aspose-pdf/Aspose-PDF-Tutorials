@@ -118,20 +118,21 @@ contentEditor.Save("YOUR_OUTPUT_DIRECTORY\DeleteAllAttachments_out.pdf");
 立即尝试实施该解决方案并亲身体验其好处！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF .NET？**
-   Aspose.PDF for .NET 是一个库，使开发人员能够以编程方式创建、操作和转换 PDF 文件。
 
-2. **如何使用 Aspose.PDF 处理带有附件的大型 PDF？**
-   对于大型文档，请考虑分块处理或通过适当处理对象来优化内存使用。
+**什么是 Aspose.PDF .NET？**  
+Aspose.PDF for .NET 是一个库，使开发人员能够以编程方式创建、操作和转换 PDF 文件。
 
-3. **我可以从 PDF 中删除特定附件吗？**
-   是的，使用 `DeleteAttachment` 通过指定附件名称来定位单个文件。
+**如何使用 Aspose.PDF 处理带有附件的大型 PDF？**  
+对于大型文档，请考虑分块处理或通过适当处理对象来优化内存使用。
 
-4. **使用 Aspose.PDF for .NET 时有哪些常见问题？**
-   常见的挑战包括不正确的文件路径和版本兼容性问题。
+**我可以从 PDF 中删除特定附件吗？**  
+是的，使用 `DeleteAttachment` 通过指定附件名称来定位单个文件。
 
-5. **在哪里可以找到有关 Aspose.PDF 的更多资源？**
-   访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
+**使用 Aspose.PDF for .NET 时有哪些常见问题？**  
+常见的挑战包括不正确的文件路径和版本兼容性问题。
+
+**在哪里可以找到有关 Aspose.PDF 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**：查看详细文档 [Aspose PDF .NET 参考](https://reference。aspose.com/pdf/net/).

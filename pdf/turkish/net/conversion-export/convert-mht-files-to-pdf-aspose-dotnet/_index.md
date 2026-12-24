@@ -175,20 +175,20 @@ Denemeye hazır mısınız? Koda dalın ve bugün MHT dosyalarınızı dönüşt
 
 ## SSS Bölümü
 
-1. **MHT dosyası nedir?**
-   - MHT dosyası, HTML içeriğini tüm ilişkili kaynaklarıyla (resimler, betikler gibi) birlikte tek bir dosyada depolayan bir web arşivi biçimidir.
+**MHT dosyası nedir?**  
+MHT dosyası, HTML içeriğini tüm ilişkili kaynaklarıyla (resimler, betikler gibi) birlikte tek bir dosyada depolayan bir web arşivi biçimidir.
 
-2. **Dönüştürme hatalarını nasıl giderebilirim?**
-   - Doğru yolları kontrol edin ve Aspose.PDF kütüphanesinin düzgün bir şekilde yüklendiğinden emin olun. Neyin yanlış olabileceğine dair ipuçları için hata mesajlarını inceleyin.
+**Dönüştürme hatalarını nasıl giderebilirim?**  
+Doğru yolları kontrol edin ve Aspose.PDF kütüphanesinin düzgün bir şekilde yüklendiğinden emin olun. Neyin yanlış olabileceğine dair ipuçları için hata mesajlarını inceleyin.
 
-3. **Birden fazla MHT dosyasını aynı anda dönüştürebilir miyim?**
-   - Evet, MHT dosyalarının bulunduğu bir dizinde dolaşabilir ve dönüştürme işlemini her birine uygulayabilirsiniz.
+**Birden fazla MHT dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, MHT dosyalarının bulunduğu bir dizinde dolaşabilir ve dönüştürme işlemini her birine uygulayabilirsiniz.
 
-4. **Dosya boyutu veya sayfa sayısı için bir sınır var mı?**
-   - Aspose.PDF sağlamdır ancak performansın optimum kaldığından emin olmak için her zaman kendi özel kullanım durumunuzu test edin.
+**Dosya boyutu veya sayfa sayısı için bir sınır var mı?**  
+Aspose.PDF sağlamdır ancak performansın optimum kaldığından emin olmak için her zaman kendi özel kullanım durumunuzu test edin.
 
-5. **Aspose.PDF için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret edin [Aspose indirme sayfası](https://releases.aspose.com/pdf/net/) ve deneme sürümü veya geçici lisans almak için talimatları izleyin.
+**Aspose.PDF için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret edin [Aspose indirme sayfası](https://releases.aspose.com/pdf/net/) ve deneme sürümü veya geçici lisans almak için talimatları izleyin.
 
 ## Kaynaklar
 

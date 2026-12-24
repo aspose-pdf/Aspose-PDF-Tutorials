@@ -143,20 +143,20 @@ Các bước tiếp theo bao gồm thử nghiệm các phương pháp khác nhau
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp PDF lớn khi xuất dấu trang?**
-   - Sử dụng xử lý hàng loạt và đảm bảo quản lý bộ nhớ hiệu quả bằng cách xử lý các đối tượng một cách thích hợp.
+**Làm thế nào để xử lý các tệp PDF lớn khi xuất dấu trang?**  
+Sử dụng xử lý hàng loạt và đảm bảo quản lý bộ nhớ hiệu quả bằng cách xử lý các đối tượng một cách thích hợp.
 
-2. **Tôi có thể sửa đổi dấu trang trước khi xuất chúng không?**
-   - Có, bạn có thể thao tác các dấu trang bằng các phương thức Aspose.PDF trước khi gọi `ExportBookmarksToXML`.
+**Tôi có thể sửa đổi dấu trang trước khi xuất chúng không?**  
+Có, bạn có thể thao tác các dấu trang bằng các phương thức Aspose.PDF trước khi gọi `ExportBookmarksToXML`.
 
-3. **Phải làm sao nếu việc xuất XML của tôi không thành công do thiếu quyền?**
-   - Kiểm tra quyền đường dẫn tệp và đảm bảo ứng dụng có quyền ghi vào thư mục đã chỉ định.
+**Phải làm sao nếu việc xuất XML của tôi không thành công do thiếu quyền?**  
+Kiểm tra quyền đường dẫn tệp và đảm bảo ứng dụng có quyền ghi vào thư mục đã chỉ định.
 
-4. **Có thể tùy chỉnh định dạng XML đã xuất không?**
-   - Trong khi cấu trúc được quản lý bởi Aspose.PDF, bạn có thể chuyển đổi đầu ra bằng XSLT hoặc các công cụ tương tự sau khi xuất.
+**Có thể tùy chỉnh định dạng XML đã xuất không?**  
+Trong khi cấu trúc được quản lý bởi Aspose.PDF, bạn có thể chuyển đổi đầu ra bằng XSLT hoặc các công cụ tương tự sau khi xuất.
 
-5. **Tôi có thể sử dụng phương pháp này trong ứng dụng .NET Core đa nền tảng không?**
-   - Có, Aspose.PDF cho .NET hỗ trợ .NET Core và các nền tảng đa nền tảng khác.
+**Tôi có thể sử dụng phương pháp này trong ứng dụng .NET Core đa nền tảng không?**  
+Có, Aspose.PDF cho .NET hỗ trợ .NET Core và các nền tảng đa nền tảng khác.
 
 ## Tài nguyên
 

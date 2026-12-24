@@ -115,16 +115,22 @@ Guarde el documento en una nueva ubicación o con las modificaciones aplicadas.
 Siguiendo esta guía, ha aprendido a optimizar archivos PDF con Aspose.PDF para .NET, garantizando que sean ágiles y mantengan una estética profesional. Continúe explorando las funciones adicionales de la biblioteca para mejorar la gestión de documentos.
 **Próximos pasos:** Experimente con diferentes transformaciones de texto y explore técnicas de manipulación de PDF más avanzadas que ofrece Aspose.PDF.
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el beneficio principal de eliminar fuentes no utilizadas en un PDF?**
-   - Reduce el tamaño del archivo, lo que genera tiempos de carga más rápidos y un menor uso de espacio de almacenamiento.
-2. **¿Puedo reemplazar cualquier fuente con Arial Bold usando Aspose.PDF?**
-   - Sí, siempre que la fuente exista en su sistema o en el repositorio al que hace referencia.
-3. **¿Cómo gestiona Aspose.PDF las licencias para uso comercial?**
-   - Se requiere una licencia de compra para aplicaciones comerciales; se puede adquirir una licencia temporal o de prueba para fines de evaluación.
-4. **¿Qué sucede si Arial Bold no está disponible en mi sistema?**
-   - La aplicación intentará encontrar la fuente en el repositorio de fuentes predeterminado especificado por Aspose.PDF.
-5. **¿Es necesario guardar el documento después de realizar cambios?**
-   - Sí, guardar es crucial para aplicar y conservar todas las modificaciones realizadas durante el procesamiento.
+
+**¿Cuál es el beneficio principal de eliminar fuentes no utilizadas en un PDF?**  
+Reduce el tamaño del archivo, lo que genera tiempos de carga más rápidos y un menor uso de espacio de almacenamiento.
+
+**¿Puedo reemplazar cualquier fuente con Arial Bold usando Aspose.PDF?**  
+Sí, siempre que la fuente exista en su sistema o en el repositorio al que hace referencia.
+
+**¿Cómo gestiona Aspose.PDF las licencias para uso comercial?**  
+Se requiere una licencia de compra para aplicaciones comerciales; se puede adquirir una licencia temporal o de prueba para fines de evaluación.
+
+**¿Qué sucede si Arial Bold no está disponible en mi sistema?**  
+La aplicación intentará encontrar la fuente en el repositorio de fuentes predeterminado especificado por Aspose.PDF.
+
+**¿Es necesario guardar el documento después de realizar cambios?**  
+Sí, guardar es crucial para aplicar y conservar todas las modificaciones realizadas durante el procesamiento.
+
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Descargar la última versión](https://releases.aspose.com/pdf/net/)

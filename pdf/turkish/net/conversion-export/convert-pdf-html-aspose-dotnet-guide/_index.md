@@ -146,16 +146,21 @@ Dönüşüm sürecinizi optimize etmek performans açısından çok önemlidir:
 - Uygulamanızın yeteneklerini geliştirmek için Aspose.PDF'nin ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF nedir?**
-   - PDF dosyalarını oluşturmak, işlemek ve dönüştürmek için bir .NET kütüphanesi.
-2. **Büyük PDF'leri verimli bir şekilde dönüştürebilir miyim?**
-   - Evet, akış çıkışını kullanmak bellek kullanımını etkili bir şekilde yönetmenize yardımcı olur.
-3. **Dönüştürme sırasında yazı tiplerini nasıl işlerim?**
-   - Kullanmak `HtmlSaveOptions.FontSavingModes` yazı tipi yerleştirmeyi kontrol etmek için.
-4. **HTML çıktım düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Kontrol et `HtmlSaveOptions` ayarlarını yapın ve yolların doğru olduğundan emin olun.
-5. **Aspose.PDF'i ticari amaçlarla kullanmak ücretsiz midir?**
-   - Deneme sürümü mevcut; tüm özellikler için lisans gerekiyor.
+
+**Aspose.PDF nedir?**  
+PDF dosyalarını oluşturmak, işlemek ve dönüştürmek için bir .NET kütüphanesi.
+
+**Büyük PDF'leri verimli bir şekilde dönüştürebilir miyim?**  
+Evet, akış çıkışını kullanmak bellek kullanımını etkili bir şekilde yönetmenize yardımcı olur.
+
+**Dönüştürme sırasında yazı tiplerini nasıl işlerim?**  
+Kullanmak `HtmlSaveOptions.FontSavingModes` yazı tipi yerleştirmeyi kontrol etmek için.
+
+**HTML çıktım düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Kontrol et `HtmlSaveOptions` ayarlarını yapın ve yolların doğru olduğundan emin olun.
+
+**Aspose.PDF'i ticari amaçlarla kullanmak ücretsiz midir?**  
+Deneme sürümü mevcut; tüm özellikler için lisans gerekiyor.
 
 ## Kaynaklar
 - [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

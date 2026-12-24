@@ -179,16 +179,20 @@ Wypróbuj te techniki już dziś w swoich projektach i zobacz, jaką różnicę 
 
 ## Sekcja FAQ
 
-1. **Jak dodać wiele obrazów do pływającego pola?**
-   - Możesz dodać kilka `Image` obiekty do zbioru akapitów `FloatingBox`.
-2. **Czy mogę dostosować style czcionek we fragmentach tekstu?**
-   - Tak, wykorzystaj metody takie jak `setFont()` I `setFontStyle()` na `TextState` obiekt.
-3. **Jakie są najlepsze praktyki dotyczące wydajności Aspose.PDF .NET?**
-   - Zarządzaj zasobami ostrożnie i rozważ zastosowanie przetwarzania asynchronicznego, gdy jest to możliwe.
-4. **Czy za pomocą Aspose.PDF można generować pliki PDF hurtowo?**
-   - Tak, możesz zautomatyzować proces tworzenia, używając pętli lub procesów wsadowych.
-5. **Jak rozwiązywać typowe problemy z plikiem Aspose.PDF?**
-   - Odnieś się do [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) i dokumentację w celach informacyjnych.
+**Jak dodać wiele obrazów do pływającego pola?**  
+Możesz dodać kilka `Image` obiekty do zbioru akapitów `FloatingBox`.
+
+**Czy mogę dostosować style czcionek we fragmentach tekstu?**  
+Tak, wykorzystaj metody takie jak `setFont()` I `setFontStyle()` na `TextState` obiekt.
+
+**Jakie są najlepsze praktyki dotyczące wydajności Aspose.PDF .NET?**  
+Zarządzaj zasobami ostrożnie i rozważ zastosowanie przetwarzania asynchronicznego, gdy jest to możliwe.
+
+**Czy za pomocą Aspose.PDF można generować pliki PDF hurtowo?**  
+Tak, możesz zautomatyzować proces tworzenia, używając pętli lub procesów wsadowych.
+
+**Jak rozwiązywać typowe problemy z plikiem Aspose.PDF?**  
+Odnieś się do [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) i dokumentację w celach informacyjnych.
 
 ## Rekomendacje słów kluczowych
 - „Tworzenie plików PDF .NET”

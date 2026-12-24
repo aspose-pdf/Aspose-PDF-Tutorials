@@ -152,20 +152,20 @@ E ora? Prova a implementare questa soluzione in uno scenario reale ed esplora le
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - Per aggiungere il pacchetto, utilizzare la CLI .NET, la console di Gestione pacchetti o l'interfaccia utente di Gestione pacchetti NuGet.
+**Come faccio a installare Aspose.PDF per .NET?**  
+Per aggiungere il pacchetto, utilizzare la CLI .NET, la console di Gestione pacchetti o l'interfaccia utente di Gestione pacchetti NuGet.
 
-2. **Posso personalizzare i font nel mio documento PDF?**
-   - Sì, puoi impostare caratteri specifici utilizzando `TextState.Font`.
+**Posso personalizzare i font nel mio documento PDF?**  
+Sì, puoi impostare caratteri specifici utilizzando `TextState.Font`.
 
-3. **Cosa succede se riscontro degli errori durante la conversione?**
-   - Controlla il percorso del file di testo e assicurati che sia implementata una corretta gestione delle eccezioni.
+**Cosa succede se riscontro degli errori durante la conversione?**  
+Controlla il percorso del file di testo e assicurati che sia implementata una corretta gestione delle eccezioni.
 
-4. **Aspose.PDF .NET è adatto per file di grandi dimensioni?**
-   - Assolutamente! Utilizza pratiche di gestione della memoria efficienti per gestire documenti di grandi dimensioni senza problemi.
+**Aspose.PDF .NET è adatto per file di grandi dimensioni?**  
+Assolutamente! Utilizza pratiche di gestione della memoria efficienti per gestire documenti di grandi dimensioni senza problemi.
 
-5. **Come posso ottenere una prova gratuita di Aspose.PDF?**
-   - Visita il [Prova gratuita di Aspose](https://releases.aspose.com/pdf/net/) pagina per scaricare e provare le funzionalità senza limitazioni.
+**Come posso ottenere una prova gratuita di Aspose.PDF?**  
+Visita il [Prova gratuita di Aspose](https://releases.aspose.com/pdf/net/) pagina per scaricare e provare le funzionalità senza limitazioni.
 
 ## Risorse
 

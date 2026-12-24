@@ -142,16 +142,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET einen Tex
 
 ## FAQ-Bereich
 
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.PDF?**
-   - .NET Framework 4.0+ oder .NET Core/.NET 5+ ist erforderlich.
-2. **Kann ich als Stempel statt Text auch Bilder hinzufügen?**
-   - Ja, Sie können `stamp.BindImage` um einen Bildstempel zu setzen.
-3. **Wie entferne ich einen Stempel aus einer PDF?**
-   - Aspose.PDF unterstützt das Entfernen von Stempeln nicht direkt. Erwägen Sie eine erneute Verarbeitung des Dokuments, ohne den unerwünschten Stempel hinzuzufügen.
-4. **Gibt es eine Beschränkung der Dateigröße bei der Verwendung von Aspose.PDF für .NET?**
-   - Obwohl sie im Allgemeinen robust ist, kann die Leistung bei sehr großen Dateien variieren.
-5. **Wo finde ich ausführlichere Dokumentation?**
-   - Besuchen [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/net/).
+**Was sind die Systemanforderungen für die Verwendung von Aspose.PDF?**  
+.NET Framework 4.0+ oder .NET Core/.NET 5+ ist erforderlich.
+
+**Kann ich als Stempel statt Text auch Bilder hinzufügen?**  
+Ja, Sie können `stamp.BindImage` um einen Bildstempel zu setzen.
+
+**Wie entferne ich einen Stempel aus einer PDF?**  
+Aspose.PDF unterstützt das Entfernen von Stempeln nicht direkt. Erwägen Sie eine erneute Verarbeitung des Dokuments, ohne den unerwünschten Stempel hinzuzufügen.
+
+**Gibt es eine Beschränkung der Dateigröße bei der Verwendung von Aspose.PDF für .NET?**  
+Obwohl sie im Allgemeinen robust ist, kann die Leistung bei sehr großen Dateien variieren.
+
+**Wo finde ich ausführlichere Dokumentation?**  
+Besuchen [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/net/).
 
 ## Ressourcen
 - **Dokumentation**: [Aspose PDF für .NET-Dokumente](https://reference.aspose.com/pdf/net/)

@@ -147,20 +147,20 @@ Sẵn sàng triển khai các giải pháp này? Hãy bắt đầu thử nghiệ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Giấy phép tính theo dung lượng trong Aspose.PDF là gì?**
-   - Giấy phép giới hạn sử dụng dựa trên các thông số đã chỉ định, cho phép dùng thử có giới hạn.
-   
-2. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng trình quản lý gói NuGet hoặc .NET CLI như mô tả ở trên.
+**Giấy phép tính theo dung lượng trong Aspose.PDF là gì?**  
+Giấy phép giới hạn sử dụng dựa trên các thông số đã chỉ định, cho phép dùng thử có giới hạn.
 
-3. **Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**
-   - Có, nhưng bạn sẽ gặp phải những hạn chế về đánh giá như hình mờ và giới hạn xử lý trang.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng trình quản lý gói NuGet hoặc .NET CLI như mô tả ở trên.
 
-4. **Làm thế nào để lấy siêu dữ liệu từ PDF bằng Aspose.PDF?**
-   - Sử dụng `Document.Info` thuộc tính để truy cập vào nhiều thông tin chi tiết khác nhau của tài liệu như tác giả hoặc ngày tạo.
+**Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**  
+Có, nhưng bạn sẽ gặp phải những hạn chế về đánh giá như hình mờ và giới hạn xử lý trang.
 
-5. **Có hỗ trợ .NET Core trong Aspose.PDF không?**
-   - Có, Aspose.PDF tương thích với .NET Standard và do đó có thể hoạt động trên các dự án .NET Core.
+**Làm thế nào để lấy siêu dữ liệu từ PDF bằng Aspose.PDF?**  
+Sử dụng `Document.Info` thuộc tính để truy cập vào nhiều thông tin chi tiết khác nhau của tài liệu như tác giả hoặc ngày tạo.
+
+**Có hỗ trợ .NET Core trong Aspose.PDF không?**  
+Có, Aspose.PDF tương thích với .NET Standard và do đó có thể hoạt động trên các dự án .NET Core.
 
 ## Tài nguyên
 

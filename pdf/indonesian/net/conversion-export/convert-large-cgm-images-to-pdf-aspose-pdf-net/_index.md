@@ -117,16 +117,21 @@ Dalam panduan ini, kami telah membahas cara mengonversi gambar CGM berukuran bes
 Berikutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspose.PDF atau mengintegrasikannya dengan sistem lain untuk solusi manajemen dokumen yang lebih baik.
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menangani ukuran file besar selama konversi?**
-   - Optimalkan ukuran halaman dan proses file batch untuk mengelola sumber daya secara efisien.
-2. **Bisakah saya mengonversi format gambar lain menggunakan Aspose.PDF?**
-   - Ya, Aspose.PDF mendukung berbagai format gambar selain CGM.
-3. **Apa cara terbaik untuk memecahkan masalah kesalahan konversi?**
-   - Periksa jalur berkas input dan pastikan semua dependensi terpasang dengan benar.
-4. **Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa file?**
-   - Tentu saja! Terapkan pemrosesan batch dalam skrip Anda demi efisiensi.
-5. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan lisensi percobaan gratis.
+
+**Bagaimana cara menangani ukuran file besar selama konversi?**  
+Optimalkan ukuran halaman dan proses file batch untuk mengelola sumber daya secara efisien.
+
+**Bisakah saya mengonversi format gambar lain menggunakan Aspose.PDF?**  
+Ya, Aspose.PDF mendukung berbagai format gambar selain CGM.
+
+**Apa cara terbaik untuk memecahkan masalah kesalahan konversi?**  
+Periksa jalur berkas input dan pastikan semua dependensi terpasang dengan benar.
+
+**Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa file?**  
+Tentu saja! Terapkan pemrosesan batch dalam skrip Anda demi efisiensi.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan lisensi percobaan gratis.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci dan referensi API di [Dokumentasi Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

@@ -141,16 +141,20 @@ Az útmutató követésével megtanulta, hogyan írhat digitálisan alá PDF-fá
 
 ## GYIK szekció
 
-1. **Mi az a PKCS#1?**
-   - Kriptográfiai szabvány a biztonságos aláírás létrehozásához.
-2. **Hogyan szerezhetem meg az Aspose.PDF ingyenes próbaverzióját?**
-   - Látogassa meg a [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/) oldal a weboldalukon.
-3. **Aláírhatok több oldalt egyszerre?**
-   - Igen, minden oldalhoz megadhat különböző aláírási adatokat.
-4. **Mi van, ha a digitális aláírásom nem jelenik meg megfelelően?**
-   - Ellenőrizd a téglalap beállításait és a kép elérési útját.
-5. **Mennyire biztonságos az Aspose.PDF aláírási folyamata?**
-   - Iparági szabványoknak megfelelő titkosítási módszereket használ, amelyek garantálják a robusztus biztonságot.
+**Mi az a PKCS#1?**  
+Kriptográfiai szabvány a biztonságos aláírás létrehozásához.
+
+**Hogyan szerezhetem meg az Aspose.PDF ingyenes próbaverzióját?**  
+Látogassa meg a [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/) oldal a weboldalukon.
+
+**Aláírhatok több oldalt egyszerre?**  
+Igen, minden oldalhoz megadhat különböző aláírási adatokat.
+
+**Mi van, ha a digitális aláírásom nem jelenik meg megfelelően?**  
+Ellenőrizd a téglalap beállításait és a kép elérési útját.
+
+**Mennyire biztonságos az Aspose.PDF aláírási folyamata?**  
+Iparági szabványoknak megfelelő titkosítási módszereket használ, amelyek garantálják a robusztus biztonságot.
 
 ## Erőforrás
 

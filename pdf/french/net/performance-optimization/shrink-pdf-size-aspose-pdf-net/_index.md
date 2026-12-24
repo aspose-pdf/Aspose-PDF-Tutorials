@@ -105,16 +105,21 @@ En suivant ce guide, vous avez appris à réduire efficacement la taille de vos 
 Explorez d'autres fonctionnalités d'Aspose.PDF en plongeant dans sa documentation complète et en expérimentant différents paramètres d'optimisation.
 
 ## Section FAQ
-1. **Quel est l’avantage de réduire la taille des fichiers PDF ?**
-   - Réduit la taille du fichier, améliorant ainsi l'efficacité du stockage et la possibilité de partage.
-2. **Puis-je toujours visualiser des images de haute qualité après compression ?**
-   - Oui, Aspose.PDF optimise sans dégrader significativement la qualité de l'image.
-3. **Est-il nécessaire d'avoir une licence pour toutes les fonctionnalités ?**
-   - Une licence temporaire ou complète est nécessaire pour bénéficier de toutes les fonctionnalités au-delà de la période d'essai.
-4. **Comment cela affecte-t-il les annotations PDF existantes ?**
-   - Les annotations sont conservées sauf si elles sont explicitement supprimées lors de l'optimisation.
-5. **Puis-je automatiser ce processus en mode batch ?**
-   - Oui, écrivez ces opérations pour gérer efficacement plusieurs fichiers.
+
+**Quel est l’avantage de réduire la taille des fichiers PDF ?**  
+Réduit la taille du fichier, améliorant ainsi l'efficacité du stockage et la possibilité de partage.
+
+**Puis-je toujours visualiser des images de haute qualité après compression ?**  
+Oui, Aspose.PDF optimise sans dégrader significativement la qualité de l'image.
+
+**Est-il nécessaire d'avoir une licence pour toutes les fonctionnalités ?**  
+Une licence temporaire ou complète est nécessaire pour bénéficier de toutes les fonctionnalités au-delà de la période d'essai.
+
+**Comment cela affecte-t-il les annotations PDF existantes ?**  
+Les annotations sont conservées sauf si elles sont explicitement supprimées lors de l'optimisation.
+
+**Puis-je automatiser ce processus en mode batch ?**  
+Oui, écrivez ces opérations pour gérer efficacement plusieurs fichiers.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

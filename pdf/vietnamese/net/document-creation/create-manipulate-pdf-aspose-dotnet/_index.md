@@ -168,16 +168,21 @@ Bây giờ bạn đã khám phá cách tạo tài liệu PDF với các tính n�
 **Các bước tiếp theo**:Thử nghiệm bằng cách kết hợp các yếu tố khác nhau trong một tài liệu duy nhất hoặc tích hợp chức năng này vào các ứng dụng hiện có của bạn. Đừng ngần ngại khám phá [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để có nhiều tính năng và khả năng nâng cao hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.PDF?**
-   - Bạn có thể cài đặt nó thông qua .NET CLI, Package Manager Console hoặc NuGet Package Manager UI bằng cách tìm kiếm "Aspose.PDF".
-3. **Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Có bản dùng thử miễn phí để khám phá các tính năng cơ bản.
-4. **Có thể thêm các hình dạng khác ngoài hình chữ nhật không?**
-   - Chắc chắn rồi! Aspose.PDF hỗ trợ nhiều hình dạng khác nhau như hình elip và đường thẳng có thể được thêm vào theo cách tương tự.
-5. **Làm thế nào để quản lý kích thước tài liệu khi thêm nhiều phần tử?**
-   - Hãy cân nhắc việc tối ưu hóa các đối tượng đồ họa và quản lý bộ nhớ hiệu quả bằng cách loại bỏ kịp thời các tài nguyên không sử dụng.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.PDF?**  
+Bạn có thể cài đặt nó thông qua .NET CLI, Package Manager Console hoặc NuGet Package Manager UI bằng cách tìm kiếm "Aspose.PDF".
+
+**Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Có bản dùng thử miễn phí để khám phá các tính năng cơ bản.
+
+**Có thể thêm các hình dạng khác ngoài hình chữ nhật không?**  
+Chắc chắn rồi! Aspose.PDF hỗ trợ nhiều hình dạng khác nhau như hình elip và đường thẳng có thể được thêm vào theo cách tương tự.
+
+**Làm thế nào để quản lý kích thước tài liệu khi thêm nhiều phần tử?**  
+Hãy cân nhắc việc tối ưu hóa các đối tượng đồ họa và quản lý bộ nhớ hiệu quả bằng cách loại bỏ kịp thời các tài nguyên không sử dụng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

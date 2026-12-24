@@ -183,5 +183,6 @@ You've learned how to convert PDFs into images and highlight text using Aspose.P
 Next steps could involve exploring additional functionalities provided by Aspose.PDF, such as editing PDF contents or merging multiple documents.
 
 ## FAQ Section
-1. **Can I convert all pages of a PDF into images?**
-   Yes, loop through each page and apply the conversion process to extract images from every page.
+
+**Can I convert all pages of a PDF into images?**  
+Yes, loop through each page and apply the conversion process to extract images from every page.

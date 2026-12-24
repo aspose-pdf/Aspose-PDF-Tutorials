@@ -136,16 +136,21 @@ Bây giờ bạn có thể tự tin tải, lưu và cấu hình PDF bằng Aspos
 Sẵn sàng thực hiện bước tiếp theo? Hãy tìm hiểu sâu hơn về tài liệu mở rộng của Aspose.PDF và bắt đầu thử nghiệm với đầy đủ các chức năng của nó.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Đây là thư viện được thiết kế để tạo, chỉnh sửa và xử lý các tệp PDF trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.PDF vào dự án của tôi?**
-   - Sử dụng trình quản lý gói NuGet hoặc .NET CLI như đã trình bày ở trên để thêm gói này một cách liền mạch.
-3. **Tôi có thể điều chỉnh cài đặt thu phóng động dựa trên nội dung không?**
-   - Có, sử dụng `PdfPageEditor`, bạn có thể cấu hình mức độ thu phóng theo kích thước trang.
-4. **Có những loại giấy phép nào cho Aspose.PDF?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá hoặc mua toàn bộ để sử dụng cho mục đích thương mại.
-5. **Làm thế nào để tối ưu hóa hiệu suất xử lý PDF trong .NET?**
-   - Loại bỏ các đối tượng kịp thời và sử dụng các thuật toán hiệu quả để xử lý các tệp lớn.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện được thiết kế để tạo, chỉnh sửa và xử lý các tệp PDF trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.PDF vào dự án của tôi?**  
+Sử dụng trình quản lý gói NuGet hoặc .NET CLI như đã trình bày ở trên để thêm gói này một cách liền mạch.
+
+**Tôi có thể điều chỉnh cài đặt thu phóng động dựa trên nội dung không?**  
+Có, sử dụng `PdfPageEditor`, bạn có thể cấu hình mức độ thu phóng theo kích thước trang.
+
+**Có những loại giấy phép nào cho Aspose.PDF?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá hoặc mua toàn bộ để sử dụng cho mục đích thương mại.
+
+**Làm thế nào để tối ưu hóa hiệu suất xử lý PDF trong .NET?**  
+Loại bỏ các đối tượng kịp thời và sử dụng các thuật toán hiệu quả để xử lý các tệp lớn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

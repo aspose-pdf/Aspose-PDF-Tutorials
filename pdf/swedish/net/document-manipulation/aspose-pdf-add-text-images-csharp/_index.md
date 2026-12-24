@@ -158,16 +158,21 @@ Du har nu bemästrat hur man lägger till textfragment och inline-bilder med Asp
 Redo att ta dina PDF-hanteringsfärdigheter till nästa nivå? Försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Kan jag lägga till flera bilder inline?**
-   - Ja, du kan lägga till flera bildobjekt i rad i taget.
-2. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Använd bästa praxis för minneshantering och överväg att optimera dokumentstrukturen för prestanda.
-3. **Är det möjligt att automatisera textplacering i specifika koordinater?**
-   - Absolut. Använd `TextFragment.Position` egenskap för att ange exakta platser på en sida.
-4. **Kan jag använda det här biblioteket med molnbaserade applikationer?**
-   - Ja, Aspose.PDF integreras bra med olika molntjänster och stöder fjärrstyrning.
-5. **Vilka licensalternativ finns det för produktionsmiljöer?**
-   - Du kan köpa en kommersiell licens eller utforska prenumerationsmodeller via [Asposes köpsida](https://purchase.aspose.com/buy).
+
+**Kan jag lägga till flera bilder inline?**  
+Ja, du kan lägga till flera bildobjekt i rad i taget.
+
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Använd bästa praxis för minneshantering och överväg att optimera dokumentstrukturen för prestanda.
+
+**Är det möjligt att automatisera textplacering i specifika koordinater?**  
+Absolut. Använd `TextFragment.Position` egenskap för att ange exakta platser på en sida.
+
+**Kan jag använda det här biblioteket med molnbaserade applikationer?**  
+Ja, Aspose.PDF integreras bra med olika molntjänster och stöder fjärrstyrning.
+
+**Vilka licensalternativ finns det för produktionsmiljöer?**  
+Du kan köpa en kommersiell licens eller utforska prenumerationsmodeller via [Asposes köpsida](https://purchase.aspose.com/buy).
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

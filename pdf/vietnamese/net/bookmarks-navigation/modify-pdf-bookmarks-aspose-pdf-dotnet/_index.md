@@ -156,20 +156,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF nếu dự án của tôi sử dụng .NET Core?**  
-   Sử dụng .NET CLI với `dotnet add package Aspose.PDF`.
+**Làm thế nào để cài đặt Aspose.PDF nếu dự án của tôi sử dụng .NET Core?**  
+Sử dụng .NET CLI với `dotnet add package Aspose.PDF`.
 
-2. **Tôi có thể sửa đổi nhiều dấu trang cùng lúc không?**  
-   Có, hãy sử dụng vòng lặp để lặp lại và sửa đổi từng dấu trang khi cần.
+**Tôi có thể sửa đổi nhiều dấu trang cùng lúc không?**  
+Có, hãy sử dụng vòng lặp để lặp lại và sửa đổi từng dấu trang khi cần.
 
-3. **Tôi phải làm gì nếu tiêu đề dấu trang không tồn tại?**  
-   Đảm bảo dữ liệu đầu vào của bạn khớp với tiêu đề hiện có hoặc xử lý ngoại lệ một cách phù hợp trong mã của bạn.
+**Tôi phải làm gì nếu tiêu đề dấu trang không tồn tại?**  
+Đảm bảo dữ liệu đầu vào của bạn khớp với tiêu đề hiện có hoặc xử lý ngoại lệ một cách phù hợp trong mã của bạn.
 
-4. **Aspose.PDF cho .NET có tương thích với tất cả các phiên bản .NET Framework không?**  
-   Nó hỗ trợ nhiều khuôn khổ .NET khác nhau; hãy kiểm tra chi tiết về khả năng tương thích trên [Trang web chính thức của Aspose](https://reference.aspose.com/pdf/net/).
+**Aspose.PDF cho .NET có tương thích với tất cả các phiên bản .NET Framework không?**  
+Nó hỗ trợ nhiều khuôn khổ .NET khác nhau; hãy kiểm tra chi tiết về khả năng tương thích trên [Trang web chính thức của Aspose](https://reference.aspose.com/pdf/net/).
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp PDF lớn?**  
-   Hãy xem xét các hoạt động hàng loạt và các biện pháp quản lý bộ nhớ phù hợp như đã nêu ở trên.
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp PDF lớn?**  
+Hãy xem xét các hoạt động hàng loạt và các biện pháp quản lý bộ nhớ phù hợp như đã nêu ở trên.
 
 ## Tài nguyên
 

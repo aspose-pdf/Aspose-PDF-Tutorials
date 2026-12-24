@@ -161,20 +161,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tab stop là gì?**
-   - Điểm dừng tab xác định vị trí căn chỉnh văn bản thay đổi, cho phép sắp xếp bố cục có tổ chức trong tài liệu.
+**Tab stop là gì?**  
+Điểm dừng tab xác định vị trí căn chỉnh văn bản thay đổi, cho phép sắp xếp bố cục có tổ chức trong tài liệu.
 
-2. **Làm thế nào để thay đổi kiểu dấu dừng tab?**
-   - Sửa đổi `LeaderType` tài sản của bạn `TabStop` đối tượng để lựa chọn giữa các đường dẫn nét liền, nét gạch ngang hoặc nét chấm.
+**Làm thế nào để thay đổi kiểu dấu dừng tab?**  
+Sửa đổi `LeaderType` tài sản của bạn `TabStop` đối tượng để lựa chọn giữa các đường dẫn nét liền, nét gạch ngang hoặc nét chấm.
 
-3. **Tôi có thể sử dụng điểm dừng tab tùy chỉnh trong các tệp PDF hiện có không?**
-   - Có, bạn có thể chỉnh sửa các tệp PDF hiện có bằng cách mở chúng bằng Aspose.PDF và áp dụng các điểm dừng tab khi cần.
+**Tôi có thể sử dụng điểm dừng tab tùy chỉnh trong các tệp PDF hiện có không?**  
+Có, bạn có thể chỉnh sửa các tệp PDF hiện có bằng cách mở chúng bằng Aspose.PDF và áp dụng các điểm dừng tab khi cần.
 
-4. **Lợi ích của việc sử dụng Aspose.PDF cho .NET là gì?**
-   - Aspose.PDF cung cấp chức năng mạnh mẽ để tạo, thao tác và quản lý tài liệu PDF theo chương trình.
+**Lợi ích của việc sử dụng Aspose.PDF cho .NET là gì?**  
+Aspose.PDF cung cấp chức năng mạnh mẽ để tạo, thao tác và quản lý tài liệu PDF theo chương trình.
 
-5. **Làm thế nào để khắc phục sự cố liên quan đến điểm dừng tab tùy chỉnh?**
-   - Kiểm tra mã của bạn để biết kiểu căn chỉnh và cài đặt đường dẫn chính xác; đảm bảo bạn đang thêm các phân đoạn một cách thích hợp nếu sử dụng tab có điều kiện.
+**Làm thế nào để khắc phục sự cố liên quan đến điểm dừng tab tùy chỉnh?**  
+Kiểm tra mã của bạn để biết kiểu căn chỉnh và cài đặt đường dẫn chính xác; đảm bảo bạn đang thêm các phân đoạn một cách thích hợp nếu sử dụng tab có điều kiện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tham khảo Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

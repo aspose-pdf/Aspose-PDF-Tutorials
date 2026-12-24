@@ -157,16 +157,21 @@ Neste tutorial, você aprendeu a adicionar carimbos e configurar propriedades de
 Os próximos passos podem incluir explorar outros recursos de manipulação de documentos, como mesclar, dividir ou proteger PDFs.
 
 ## Seção de perguntas frequentes
-1. **Qual é a melhor maneira de lidar com arquivos PDF grandes com o Aspose.PDF?**
-   - Utilize práticas eficientes de gerenciamento de memória e processe documentos em lotes, se possível.
-2. **Posso usar o Aspose.PDF para projetos comerciais?**
-   - Sim, após obter uma licença adequada da Aspose.
-3. **Como faço para girar um carimbo em ângulos diferentes?**
-   - Use o `Rotation` enum com opções como `on90`, `on180`, ou `on270`.
-4. **É possível adicionar carimbos em várias páginas?**
-   - Com certeza, crie e configure adicionais `PdfPageStamp` objetos para cada página.
-5. **E se eu encontrar erros durante a instalação?**
-   - Certifique-se de que seu ambiente de desenvolvimento seja compatível com Aspose.PDF e verifique o gerenciador de pacotes NuGet para requisitos de versão específicos.
+
+**Qual é a melhor maneira de lidar com arquivos PDF grandes com o Aspose.PDF?**  
+Utilize práticas eficientes de gerenciamento de memória e processe documentos em lotes, se possível.
+
+**Posso usar o Aspose.PDF para projetos comerciais?**  
+Sim, após obter uma licença adequada da Aspose.
+
+**Como faço para girar um carimbo em ângulos diferentes?**  
+Use o `Rotation` enum com opções como `on90`, `on180`, ou `on270`.
+
+**É possível adicionar carimbos em várias páginas?**  
+Com certeza, crie e configure adicionais `PdfPageStamp` objetos para cada página.
+
+**E se eu encontrar erros durante a instalação?**  
+Certifique-se de que seu ambiente de desenvolvimento seja compatível com Aspose.PDF e verifique o gerenciador de pacotes NuGet para requisitos de versão específicos.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/net/).

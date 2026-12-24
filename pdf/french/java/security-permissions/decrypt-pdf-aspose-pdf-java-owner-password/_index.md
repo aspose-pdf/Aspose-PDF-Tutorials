@@ -157,16 +157,20 @@ Explorez les fonctionnalités supplémentaires de la bibliothèque Aspose.PDF ou
 
 ## Section FAQ
 
-1. **Comment gérer les mots de passe incorrects dans mon code ?**
-   - Implémenter la gestion des exceptions autour du `Document` constructeur à gérer `IncorrectPasswordException`.
-2. **Puis-je décrypter des PDF sans mot de passe en utilisant Aspose.PDF ?**
-   - Oui, si le PDF n'est pas chiffré ou déjà accessible.
-3. **Que dois-je faire si le décryptage échoue en raison d’une corruption de fichier ?**
-   - Vérifiez l’intégrité de vos fichiers PDF et assurez-vous qu’ils ne sont pas endommagés avant de tenter à nouveau le décryptage.
-4. **Existe-t-il un support pour le décryptage de plusieurs PDF dans un processus par lots ?**
-   - Oui, vous pouvez parcourir une collection de fichiers PDF et appliquer la même logique de décryptage de manière séquentielle.
-5. **Comment gérer efficacement le traitement de documents à grande échelle ?**
-   - Envisagez des techniques de traitement parallèle et optimisez les paramètres de votre environnement Java pour améliorer les performances.
+**Comment gérer les mots de passe incorrects dans mon code ?**  
+Implémenter la gestion des exceptions autour du `Document` constructeur à gérer `IncorrectPasswordException`.
+
+**Puis-je décrypter des PDF sans mot de passe en utilisant Aspose.PDF ?**  
+Oui, si le PDF n'est pas chiffré ou déjà accessible.
+
+**Que dois-je faire si le décryptage échoue en raison d’une corruption de fichier ?**  
+Vérifiez l’intégrité de vos fichiers PDF et assurez-vous qu’ils ne sont pas endommagés avant de tenter à nouveau le décryptage.
+
+**Existe-t-il un support pour le décryptage de plusieurs PDF dans un processus par lots ?**  
+Oui, vous pouvez parcourir une collection de fichiers PDF et appliquer la même logique de décryptage de manière séquentielle.
+
+**Comment gérer efficacement le traitement de documents à grande échelle ?**  
+Envisagez des techniques de traitement parallèle et optimisez les paramètres de votre environnement Java pour améliorer les performances.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/java/)

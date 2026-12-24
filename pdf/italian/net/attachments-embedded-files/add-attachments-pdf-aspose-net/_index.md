@@ -129,20 +129,21 @@ In questo tutorial abbiamo illustrato come aggiungere allegati ai PDF utilizzand
 I prossimi passi prevedono la sperimentazione di altre manipolazioni di documenti e l'esplorazione delle funzionalità avanzate offerte da Aspose.PDF.
 
 ## Sezione FAQ
-1. **Come faccio ad aggiungere più allegati a un singolo PDF?**
-   - Utilizzare il `AddDocumentAttachment` metodo in modo iterativo per ogni file che si desidera allegare.
 
-2. **Posso allegare file direttamente dagli URL?**
-   - Per prima cosa, scarica il contenuto in un flusso o in un file locale prima di allegarlo.
+**Come faccio ad aggiungere più allegati a un singolo PDF?**  
+Utilizzare il `AddDocumentAttachment` metodo in modo iterativo per ogni file che si desidera allegare.
 
-3. **Quali tipi di file possono essere allegati a un PDF con Aspose.PDF?**
-   - È possibile allegare qualsiasi tipo di file, purché supportato dal sistema operativo e dall'ambiente .NET in uso.
+**Posso allegare file direttamente dagli URL?**  
+Per prima cosa, scarica il contenuto in un flusso o in un file locale prima di allegarlo.
 
-4. **Esiste un limite di dimensione per gli allegati in Aspose.PDF?**
-   - Sebbene non ci siano limiti specifici, le dimensioni degli allegati da utilizzare dovrebbero essere determinate da vincoli pratici, come lo spazio su disco e la memoria.
+**Quali tipi di file possono essere allegati a un PDF con Aspose.PDF?**  
+È possibile allegare qualsiasi tipo di file, purché supportato dal sistema operativo e dall'ambiente .NET in uso.
 
-5. **Come posso rimuovere un allegato da un PDF utilizzando Aspose.PDF?**
-   - Utilizzare il `PdfContentEditor` classe per aprire il documento e chiamare `RemoveAttachments()` per cancellare tutti gli allegati o specificarne uno in particolare per nome.
+**Esiste un limite di dimensione per gli allegati in Aspose.PDF?**  
+Sebbene non ci siano limiti specifici, le dimensioni degli allegati da utilizzare dovrebbero essere determinate da vincoli pratici, come lo spazio su disco e la memoria.
+
+**Come posso rimuovere un allegato da un PDF utilizzando Aspose.PDF?**  
+Utilizzare il `PdfContentEditor` classe per aprire il documento e chiamare `RemoveAttachments()` per cancellare tutti gli allegati o specificarne uno in particolare per nome.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

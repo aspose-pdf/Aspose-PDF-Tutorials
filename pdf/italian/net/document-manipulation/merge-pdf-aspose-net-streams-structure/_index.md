@@ -175,11 +175,11 @@ In questo tutorial, hai imparato come unire file PDF utilizzando flussi di input
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo principale della conservazione della struttura logica nei PDF?**
-   - Garantisce l'accessibilità e conserva i metadati, fondamentali per i documenti taggati utilizzati dagli screen reader.
+**Qual è lo scopo principale della conservazione della struttura logica nei PDF?**  
+Garantisce l'accessibilità e conserva i metadati, fondamentali per i documenti taggati utilizzati dagli screen reader.
 
-2. **Posso concatenare più di due file PDF contemporaneamente con Aspose.PDF?**
-   - Sì, puoi passare un array di flussi al `Concatenate` Metodo per unire più PDF in una sola volta.
+**Posso concatenare più di due file PDF contemporaneamente con Aspose.PDF?**  
+Sì, puoi passare un array di flussi al `Concatenate` Metodo per unire più PDF in una sola volta.
 
-3. **Cosa devo fare se riscontro errori durante la concatenazione?**
-   - Assicurati che i file di input non siano danneggiati e che tutti i percorsi dei file siano specificati correttamente.
+**Cosa devo fare se riscontro errori durante la concatenazione?**  
+Assicurati che i file di input non siano danneggiati e che tutti i percorsi dei file siano specificati correttamente.

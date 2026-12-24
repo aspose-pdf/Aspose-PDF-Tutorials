@@ -158,20 +158,21 @@ Ezzel az útmutatóval most már van egy stabil, termelés‑kész módszered a 
 **Következő lépések:** Fedezd fel az Aspose.PDF további funkcióit, mint a PDF-ek egyesítése, vízjelek hozzáadása vagy szöveg kinyerése.
 
 ## GyIK szekció
-1. **Mi a teendő, ha 'file not found' hibát kapok?**  
-   Győződj meg róla, hogy a `dataDir` és `outputDir` változók a projekt gyökeréhez képest a megfelelő helyekre mutatnak.
 
-2. **Konvertálhatok csak meghatározott oldalakat?**  
-   Igen – módosítsd a konvertálási ciklust, hogy ellenőrizze az oldal indexét és kihagyja a nem szükséges oldalakat.
+**Mi a teendő, ha 'file not found' hibát kapok?**  
+Győződj meg róla, hogy a `dataDir` és `outputDir` változók a projekt gyökeréhez képest a megfelelő helyekre mutatnak.
 
-3. **Az Aspose.PDF Java ingyenes használatra?**  
-   A **free trial** korlátozott oldalkonvertálással érhető el; egy teljes licenc eltávolítja az összes korlátozást.
+**Konvertálhatok csak meghatározott oldalakat?**  
+Igen – módosítsd a konvertálási ciklust, hogy ellenőrizze az oldal indexét és kihagyja a nem szükséges oldalakat.
 
-4. **Hogyan optimalizáljam a teljesítményt nagy fájlok esetén?**  
-   Feldolgozd a dokumentumokat kötegekben, növeld a heap méretét, és fontold meg az aszinkron konvertálást, ahogy fent leírtuk.
+**Az Aspose.PDF Java ingyenes használatra?**  
+A **free trial** korlátozott oldalkonvertálással érhető el; egy teljes licenc eltávolítja az összes korlátozást.
 
-5. **Hol találok további forrásokat az Aspose.PDF‑ről?**  
-   Látogasd meg a hivatalos dokumentációt és a közösségi fórumokat, amelyek a Források szekcióban vannak linkelve.
+**Hogyan optimalizáljam a teljesítményt nagy fájlok esetén?**  
+Feldolgozd a dokumentumokat kötegekben, növeld a heap méretét, és fontold meg az aszinkron konvertálást, ahogy fent leírtuk.
+
+**Hol találok további forrásokat az Aspose.PDF‑ről?**  
+Látogasd meg a hivatalos dokumentációt és a közösségi fórumokat, amelyek a Források szekcióban vannak linkelve.
 
 ## Források
 - **Dokumentáció:** [Aspose.PDF Java referencia](https://reference.aspose.com/pdf/java/)

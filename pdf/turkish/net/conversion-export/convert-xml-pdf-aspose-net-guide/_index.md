@@ -120,20 +120,21 @@ Bu eğitimde, Aspose.PDF for .NET kullanarak XML verilerini PDF belgelerine nas�
 Farklı XML şemalarını deneyin ve Aspose.PDF'in açıklama işleme veya gelişmiş biçimlendirme seçenekleri gibi daha fazla özelliğini keşfedin.
 
 ## SSS Bölümü (H2)
-1. **Aspose.PDF için geçici lisans başvurusunu nasıl yapabilirim?**  
-   Bunu şuradan talep edin: [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve kullan `SetLicense` Kodunuzdaki yöntem.
-   
-2. **Özel ad alanlarına sahip XML'i PDF'ye dönüştürebilir miyim?**  
-   Evet, başarılı bir dönüşüm için XML'inizin Aspose.PDF'in beklenen şemasına uyduğundan emin olun.
 
-3. **Dönüştürebileceğim XML dosyasının maksimum boyutu nedir?**  
-   Kesin bir sınır olmamakla birlikte, büyük dosyalar performansı ve bellek kullanımını etkileyebilir.
+**Aspose.PDF için geçici lisans başvurusunu nasıl yapabilirim?**  
+Bunu şuradan talep edin: [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve kullan `SetLicense` Kodunuzdaki yöntem.
 
-4. **Dönüştürme işlemi sırasında oluşan hataları nasıl çözerim?**  
-   İstisnaları etkili bir şekilde yönetmek için dönüşüm mantığınız etrafına try-catch blokları uygulayın.
+**Özel ad alanlarına sahip XML'i PDF'ye dönüştürebilir miyim?**  
+Evet, başarılı bir dönüşüm için XML'inizin Aspose.PDF'in beklenen şemasına uyduğundan emin olun.
 
-5. **Aspose.PDF bulut uygulamalarında kullanılabilir mi?**  
-   Kesinlikle! Azure Functions veya AWS Lambda dahil olmak üzere çeşitli ortamlara entegre edilebilir.
+**Dönüştürebileceğim XML dosyasının maksimum boyutu nedir?**  
+Kesin bir sınır olmamakla birlikte, büyük dosyalar performansı ve bellek kullanımını etkileyebilir.
+
+**Dönüştürme işlemi sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları etkili bir şekilde yönetmek için dönüşüm mantığınız etrafına try-catch blokları uygulayın.
+
+**Aspose.PDF bulut uygulamalarında kullanılabilir mi?**  
+Kesinlikle! Azure Functions veya AWS Lambda dahil olmak üzere çeşitli ortamlara entegre edilebilir.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

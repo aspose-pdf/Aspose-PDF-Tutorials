@@ -174,20 +174,20 @@ Miért ne próbálnád ki, és nézd meg, hogyan egyszerűsítheted a dokumentum
 
 ## GYIK szekció
 
-1. **Lecserélhetek egy szó több előfordulását egy oldalon?**
-   Igen, `TextFragmentAbsorber` lecseréli az összes előfordulást a megadott paramétereken belül.
+**Lecserélhetek egy szó több előfordulását egy oldalon?**  
+Igen, `TextFragmentAbsorber` lecseréli az összes előfordulást a megadott paramétereken belül.
 
-2. **Mi van, ha a PDF-em jelszóval védett?**
-   A PDF fájl zárolását fel kell oldani, mielőtt az Aspose.PDF dekódolási módszereivel szerkesztést végezned.
+**Mi van, ha a PDF-em jelszóval védett?**  
+A PDF fájl zárolását fel kell oldani, mielőtt az Aspose.PDF dekódolási módszereivel szerkesztést végezned.
 
-3. **Hogyan tudom egyszerre több dokumentumban is elvégezni a szövegcserét?**
-   Implementáljon egy ciklust a fájlokon való végighaladáshoz és alkalmazásához `TextFragmentAbsorber` kötegelt feldolgozáshoz.
+**Hogyan tudom egyszerre több dokumentumban is elvégezni a szövegcserét?**  
+Implementáljon egy ciklust a fájlokon való végighaladáshoz és alkalmazásához `TextFragmentAbsorber` kötegelt feldolgozáshoz.
 
-4. **Ez a módszer megőrzi a formázást?**
-   Igen, megőrzi a lecserélt szöveg körüli meglévő formázást, hacsak kifejezetten nem módosítják.
+**Ez a módszer megőrzi a formázást?**  
+Igen, megőrzi a lecserélt szöveg körüli meglévő formázást, hacsak kifejezetten nem módosítják.
 
-5. **Hol találok további példákat az Aspose.PDF Java-val való használatára?**
-   Látogassa meg a [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és mintákért.
+**Hol találok további példákat az Aspose.PDF Java-val való használatára?**  
+Látogassa meg a [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és mintákért.
 
 ## Erőforrás
 

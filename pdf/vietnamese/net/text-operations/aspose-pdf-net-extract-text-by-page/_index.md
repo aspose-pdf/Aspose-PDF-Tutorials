@@ -145,16 +145,21 @@ Bạn đã thành thạo việc trích xuất văn bản từ PDF theo trang b�
 Sẵn sàng để tiến xa hơn? Áp dụng các kỹ thuật này vào dự án tiếp theo của bạn và xem sự khác biệt!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu bằng Aspose.PDF không?**
-   - Có, Aspose.PDF hỗ trợ mở các tệp được bảo vệ bằng cách cung cấp mật khẩu trong quá trình khởi tạo.
-2. **Tôi phải làm gì nếu một trang không trả về văn bản khi trích xuất?**
-   - Xác minh rằng trang đó chứa văn bản thực tế chứ không chỉ có hình ảnh hoặc nội dung được quét.
-3. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp PDF lớn?**
-   - Hãy cân nhắc việc chia nhỏ tài liệu thành các phần nhỏ hơn, tối ưu hóa việc sử dụng bộ nhớ và sử dụng các phương pháp không đồng bộ khi có thể.
-4. **Aspose.PDF .NET có phù hợp cho các tác vụ trích xuất dữ liệu khối lượng lớn không?**
-   - Chắc chắn rồi! Nó được thiết kế để xử lý các hoạt động mở rộng một cách hiệu quả và có khả năng mở rộng.
-5. **Tôi có thể tìm thêm nguồn lực hoặc hỗ trợ ở đâu nếu cần?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được hướng dẫn và hỗ trợ cộng đồng.
+
+**Tôi có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu bằng Aspose.PDF không?**  
+Có, Aspose.PDF hỗ trợ mở các tệp được bảo vệ bằng cách cung cấp mật khẩu trong quá trình khởi tạo.
+
+**Tôi phải làm gì nếu một trang không trả về văn bản khi trích xuất?**  
+Xác minh rằng trang đó chứa văn bản thực tế chứ không chỉ có hình ảnh hoặc nội dung được quét.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp PDF lớn?**  
+Hãy cân nhắc việc chia nhỏ tài liệu thành các phần nhỏ hơn, tối ưu hóa việc sử dụng bộ nhớ và sử dụng các phương pháp không đồng bộ khi có thể.
+
+**Aspose.PDF .NET có phù hợp cho các tác vụ trích xuất dữ liệu khối lượng lớn không?**  
+Chắc chắn rồi! Nó được thiết kế để xử lý các hoạt động mở rộng một cách hiệu quả và có khả năng mở rộng.
+
+**Tôi có thể tìm thêm nguồn lực hoặc hỗ trợ ở đâu nếu cần?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được hướng dẫn và hỗ trợ cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/)

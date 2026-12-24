@@ -139,20 +139,20 @@ Klaar om je eigen PDF-boekjes te maken? Duik in de onderstaande bronnen en ga aa
 
 ## FAQ-sectie
 
-1. **Wat is een PDF-boekje?**
-   Met een boekje worden de pagina's van een document opnieuw ingedeeld, zodat ze eenvoudig dubbelzijdig kunnen worden afgedrukt, gevouwen en gebonden.
+**Wat is een PDF-boekje?**  
+Met een boekje worden de pagina's van een document opnieuw ingedeeld, zodat ze eenvoudig dubbelzijdig kunnen worden afgedrukt, gevouwen en gebonden.
 
-2. **Kan ik Aspose.PDF gratis gebruiken?**
-   Ja, u kunt het uitproberen met een gratis proeflicentie.
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, u kunt het uitproberen met een gratis proeflicentie.
 
-3. **Hoe kan ik grote bestanden efficiënt verwerken in .NET met behulp van Aspose.PDF?**
-   Gebruik streams om PDF's te lezen en schrijven zonder dat het hele bestand in het geheugen hoeft te worden geladen.
+**Hoe kan ik grote bestanden efficiënt verwerken in .NET met behulp van Aspose.PDF?**  
+Gebruik streams om PDF's te lezen en schrijven zonder dat het hele bestand in het geheugen hoeft te worden geladen.
 
-4. **Wat zijn enkele beperkingen van een gratis proefversie voor Aspose.PDF?**
-   Bij gratis proefversies kunnen er beperkingen gelden wat betreft functies of documentgrootte.
+**Wat zijn enkele beperkingen van een gratis proefversie voor Aspose.PDF?**  
+Bij gratis proefversies kunnen er beperkingen gelden wat betreft functies of documentgrootte.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het maken van PDF-boekjes?**
-   Beperk onnodige bewerkingen, gebruik efficiënte gegevensstructuren en beheer uw middelen zorgvuldig.
+**Hoe kan ik de prestaties optimaliseren bij het maken van PDF-boekjes?**  
+Beperk onnodige bewerkingen, gebruik efficiënte gegevensstructuren en beheer uw middelen zorgvuldig.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

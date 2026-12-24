@@ -131,16 +131,21 @@ Du har lärt dig hur du laddar, itererar igenom PDF-sidor och justerar deras ori
 Utforska ytterligare funktioner i Aspose.PDF, som att slå samman, dela eller kryptera PDF-filer för att ytterligare förbättra dina applikationer.
 
 ## FAQ-sektion
-1. **Kan jag ändra orienteringen på endast specifika sidor?**
-   - Ja, genom att iterera över en delmängd av sidor med hjälp av sidnummer.
-2. **Vad händer om mitt dokument har blandade orienteringar från början?**
-   - Du kan villkorligt justera baserat på varje sidas aktuella dimensioner.
-3. **Hur hanterar Aspose.PDF stora dokument?**
-   - Den hanterar minne effektivt, men överväg att bearbeta i bitar för mycket stora filer.
-4. **Finns det något sätt att förhandsgranska ändringarna innan dokumentet sparas?**
-   - Även om direkt förhandsgranskning inte stöds kan du spara interimversioner och granska dem manuellt.
-5. **Kan jag automatisera den här processen för flera PDF-filer?**
-   - Absolut! Implementera batchbehandling genom att loopa över en katalog med PDF-filer.
+
+**Kan jag ändra orienteringen på endast specifika sidor?**  
+Ja, genom att iterera över en delmängd av sidor med hjälp av sidnummer.
+
+**Vad händer om mitt dokument har blandade orienteringar från början?**  
+Du kan villkorligt justera baserat på varje sidas aktuella dimensioner.
+
+**Hur hanterar Aspose.PDF stora dokument?**  
+Den hanterar minne effektivt, men överväg att bearbeta i bitar för mycket stora filer.
+
+**Finns det något sätt att förhandsgranska ändringarna innan dokumentet sparas?**  
+Även om direkt förhandsgranskning inte stöds kan du spara interimversioner och granska dem manuellt.
+
+**Kan jag automatisera den här processen för flera PDF-filer?**  
+Absolut! Implementera batchbehandling genom att loopa över en katalog med PDF-filer.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

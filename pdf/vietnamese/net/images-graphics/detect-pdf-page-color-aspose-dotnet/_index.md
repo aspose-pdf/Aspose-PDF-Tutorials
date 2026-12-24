@@ -145,20 +145,20 @@ Trong hướng dẫn này, bạn đã học cách xác định màu trang của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng mã này để xác định loại màu của hình ảnh được quét không?**
-   - Có, Aspose.PDF có thể phân tích hình ảnh được quét nhúng trong tệp PDF.
+**Tôi có thể sử dụng mã này để xác định loại màu của hình ảnh được quét không?**  
+Có, Aspose.PDF có thể phân tích hình ảnh được quét nhúng trong tệp PDF.
 
-2. **Phiên bản dùng thử miễn phí của Aspose.PDF có những hạn chế gì?**
-   - Bản dùng thử miễn phí cho phép truy cập đầy đủ vào các tính năng trong thời gian giới hạn hoặc có hình mờ.
+**Phiên bản dùng thử miễn phí của Aspose.PDF có những hạn chế gì?**  
+Bản dùng thử miễn phí cho phép truy cập đầy đủ vào các tính năng trong thời gian giới hạn hoặc có hình mờ.
 
-3. **Aspose.PDF xử lý các tệp PDF được mã hóa như thế nào?**
-   - Bạn cần cung cấp thông tin giải mã nếu có; nếu không, quyền truy cập sẽ bị hạn chế.
+**Aspose.PDF xử lý các tệp PDF được mã hóa như thế nào?**  
+Bạn cần cung cấp thông tin giải mã nếu có; nếu không, quyền truy cập sẽ bị hạn chế.
 
-4. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Có, Aspose.PDF hỗ trợ cả .NET Framework và .NET Core.
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Có, Aspose.PDF hỗ trợ cả .NET Framework và .NET Core.
 
-5. **Tôi có thể tự động hóa quy trình này cho nhiều tệp PDF không?**
-   - Hoàn toàn có thể! Bạn có thể mở rộng mã để lặp lại qua các thư mục hoặc tích hợp nó vào các quy trình làm việc lớn hơn.
+**Tôi có thể tự động hóa quy trình này cho nhiều tệp PDF không?**  
+Hoàn toàn có thể! Bạn có thể mở rộng mã để lặp lại qua các thư mục hoặc tích hợp nó vào các quy trình làm việc lớn hơn.
 
 ## Tài nguyên
 

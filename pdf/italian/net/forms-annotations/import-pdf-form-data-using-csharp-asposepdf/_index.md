@@ -129,16 +129,21 @@ Per esplorare ulteriormente le possibilità, valuta la possibilità di speriment
 - Per funzionalità aggiuntive, esplora la documentazione completa di Aspose.PDF.
 
 ## Sezione FAQ
-1. **Che cos'è un file FDF?**
-   - Un file FDF (Form Data Format) memorizza i dati dei campi di un modulo che possono essere importati in un documento PDF. Viene spesso utilizzato per scambiare informazioni sui moduli tra applicazioni.
-2. **Posso importare direttamente i dati da file Excel o CSV?**
-   - Non direttamente, ma è possibile convertire questi formati in FDF utilizzando script o software intermedi prima di importarli nel PDF.
-3. **Aspose.PDF è compatibile con .NET Core e .NET 5+?**
-   - Sì, Aspose.PDF supporta .NET Core, nonché le versioni più recenti come .NET 5 e successive.
-4. **Quali sono i requisiti di sistema per utilizzare Aspose.PDF?**
-   - Assicurati che il tuo ambiente soddisfi le specifiche .NET Framework o .NET Core/5+/6+.
-5. **Come posso risolvere gli errori di importazione con Aspose.PDF?**
-   - Controllare i percorsi dei file, accertarsi della corretta configurazione della licenza e convalidare la compatibilità del formato dati tra i campi del modulo PDF e il contenuto FDF.
+
+**Che cos'è un file FDF?**  
+Un file FDF (Form Data Format) memorizza i dati dei campi di un modulo che possono essere importati in un documento PDF. Viene spesso utilizzato per scambiare informazioni sui moduli tra applicazioni.
+
+**Posso importare direttamente i dati da file Excel o CSV?**  
+Non direttamente, ma è possibile convertire questi formati in FDF utilizzando script o software intermedi prima di importarli nel PDF.
+
+**Aspose.PDF è compatibile con .NET Core e .NET 5+?**  
+Sì, Aspose.PDF supporta .NET Core, nonché le versioni più recenti come .NET 5 e successive.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.PDF?**  
+Assicurati che il tuo ambiente soddisfi le specifiche .NET Framework o .NET Core/5+/6+.
+
+**Come posso risolvere gli errori di importazione con Aspose.PDF?**  
+Controllare i percorsi dei file, accertarsi della corretta configurazione della licenza e convalidare la compatibilità del formato dati tra i campi del modulo PDF e il contenuto FDF.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

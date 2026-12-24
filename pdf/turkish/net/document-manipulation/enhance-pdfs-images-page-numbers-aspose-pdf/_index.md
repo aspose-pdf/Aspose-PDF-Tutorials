@@ -147,16 +147,20 @@ Bu öğreticiyi takip ederek artık Aspose.PDF for .NET kullanarak PDF başlıkl
 
 ## SSS Bölümü
 
-1. **Aspose.PDF için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) ve talimatları izleyin.
-2. **PDF başlığına birden fazla resim ekleyebilir miyim?**
-   - Evet, sadece ek oluşturun `Image` nesneleri ekleyin ve bunları `header.Paragraphs`.
-3. **Resim dosyamın yolu yanlışsa ne olur?**
-   - Belirlediğiniz yolun doğru olduğundan ve uygulamanızın çalışma zamanı ortamından erişilebilir olduğundan emin olun.
-4. **Sayfa numaralarının tüm sayfalarda dinamik olarak güncellenmesini nasıl sağlarım?**
-   - The `$p of $P` sözdizimi `TextFragment` her sayfa için dinamik güncellemeyi sağlar.
-5. **Sayfa numarası metninin yazı tipi ve boyutunu değiştirmek mümkün müdür?**
-   - Evet, özelleştirin `TextFragment` gibi özellikleri kullanarak farklı yazı tipleri ve boyutlarıyla `txt.TextState.FontSize`.
+**Aspose.PDF için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) ve talimatları izleyin.
+
+**PDF başlığına birden fazla resim ekleyebilir miyim?**  
+Evet, sadece ek oluşturun `Image` nesneleri ekleyin ve bunları `header.Paragraphs`.
+
+**Resim dosyamın yolu yanlışsa ne olur?**  
+Belirlediğiniz yolun doğru olduğundan ve uygulamanızın çalışma zamanı ortamından erişilebilir olduğundan emin olun.
+
+**Sayfa numaralarının tüm sayfalarda dinamik olarak güncellenmesini nasıl sağlarım?**  
+The `$p of $P` sözdizimi `TextFragment` her sayfa için dinamik güncellemeyi sağlar.
+
+**Sayfa numarası metninin yazı tipi ve boyutunu değiştirmek mümkün müdür?**  
+Evet, özelleştirin `TextFragment` gibi özellikleri kullanarak farklı yazı tipleri ve boyutlarıyla `txt.TextState.FontSize`.
 
 ## Kaynaklar
 

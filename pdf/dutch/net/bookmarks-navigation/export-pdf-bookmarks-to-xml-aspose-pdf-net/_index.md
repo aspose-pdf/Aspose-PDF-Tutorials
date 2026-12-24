@@ -143,20 +143,20 @@ De volgende stappen omvatten het experimenteren met verschillende methoden die b
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met grote PDF-bestanden bij het exporteren van bladwijzers?**
-   - Maak gebruik van batchverwerking en zorg voor efficiënt geheugenbeheer door objecten op de juiste manier te verwijderen.
+**Hoe ga ik om met grote PDF-bestanden bij het exporteren van bladwijzers?**  
+Maak gebruik van batchverwerking en zorg voor efficiënt geheugenbeheer door objecten op de juiste manier te verwijderen.
 
-2. **Kan ik bladwijzers wijzigen voordat ik ze exporteer?**
-   - Ja, u kunt bladwijzers bewerken met behulp van Aspose.PDF-methoden voordat u ze aanroept `ExportBookmarksToXML`.
+**Kan ik bladwijzers wijzigen voordat ik ze exporteer?**  
+Ja, u kunt bladwijzers bewerken met behulp van Aspose.PDF-methoden voordat u ze aanroept `ExportBookmarksToXML`.
 
-3. **Wat moet ik doen als mijn XML-export mislukt vanwege verkeerde machtigingen?**
-   - Controleer de bestandspadmachtigingen en zorg dat de toepassing schrijftoegang heeft tot de opgegeven directory.
+**Wat moet ik doen als mijn XML-export mislukt vanwege verkeerde machtigingen?**  
+Controleer de bestandspadmachtigingen en zorg dat de toepassing schrijftoegang heeft tot de opgegeven directory.
 
-4. **Is het mogelijk om het geëxporteerde XML-formaat aan te passen?**
-   - De structuur wordt beheerd door Aspose.PDF, maar u kunt de uitvoer na de export transformeren met XSLT of vergelijkbare hulpmiddelen.
+**Is het mogelijk om het geëxporteerde XML-formaat aan te passen?**  
+De structuur wordt beheerd door Aspose.PDF, maar u kunt de uitvoer na de export transformeren met XSLT of vergelijkbare hulpmiddelen.
 
-5. **Kan ik deze methode gebruiken in een platformonafhankelijke .NET Core-toepassing?**
-   - Ja, Aspose.PDF voor .NET ondersteunt .NET Core en andere platformonafhankelijke frameworks.
+**Kan ik deze methode gebruiken in een platformonafhankelijke .NET Core-toepassing?**  
+Ja, Aspose.PDF voor .NET ondersteunt .NET Core en andere platformonafhankelijke frameworks.
 
 ## Bronnen
 

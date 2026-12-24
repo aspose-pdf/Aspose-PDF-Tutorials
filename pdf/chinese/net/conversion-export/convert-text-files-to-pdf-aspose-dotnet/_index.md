@@ -152,20 +152,20 @@ doc.Save(outputDir + "/TexttoPDF_out.pdf");
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.PDF for .NET？**
-   - 使用 .NET CLI、包管理器控制台或 NuGet 包管理器 UI 添加包。
+**如何安装 Aspose.PDF for .NET？**  
+使用 .NET CLI、包管理器控制台或 NuGet 包管理器 UI 添加包。
 
-2. **我可以自定义 PDF 文档中的字体吗？**
-   - 是的，你可以使用以下方式设置特定字体 `TextState。Font`.
+**我可以自定义 PDF 文档中的字体吗？**  
+是的，你可以使用以下方式设置特定字体 `TextState。Font`.
 
-3. **如果我在转换过程中遇到错误怎么办？**
-   - 检查您的文本文件路径并确保实施了正确的异常处理。
+**如果我在转换过程中遇到错误怎么办？**  
+检查您的文本文件路径并确保实施了正确的异常处理。
 
-4. **Aspose.PDF .NET 适合大文件吗？**
-   - 当然！使用高效的内存管理方法，可以顺利处理大型文档。
+**Aspose.PDF .NET 适合大文件吗？**  
+当然！使用高效的内存管理方法，可以顺利处理大型文档。
 
-5. **如何获得 Aspose.PDF 的免费试用版？**
-   - 访问 [Aspose 免费试用](https://releases.aspose.com/pdf/net/) 页面下载并测试功能，不受限制。
+**如何获得 Aspose.PDF 的免费试用版？**  
+访问 [Aspose 免费试用](https://releases.aspose.com/pdf/net/) 页面下载并测试功能，不受限制。
 
 ## 资源
 

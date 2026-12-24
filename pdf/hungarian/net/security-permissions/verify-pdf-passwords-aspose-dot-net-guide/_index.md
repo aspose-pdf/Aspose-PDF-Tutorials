@@ -135,20 +135,20 @@ Készen állsz a megvalósításra? Próbáld meg még ma megvalósítani a mego
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - NuGet segítségével telepítheted `dotnet add package Aspose.PDF` vagy a csomagkezelőn keresztül a következővel: `Install-Package Aspose.PDF`.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+NuGet segítségével telepítheted `dotnet add package Aspose.PDF` vagy a csomagkezelőn keresztül a következővel: `Install-Package Aspose.PDF`.
 
-2. **Mi van, ha a PDF-em nincs jelszóval védve?**
-   - A kód egyszerűen azt jelzi, hogy nincs jelszóvédelem, és folytathatja a jelszavak ellenőrzése nélkül.
+**Mi van, ha a PDF-em nincs jelszóval védve?**  
+A kód egyszerűen azt jelzi, hogy nincs jelszóvédelem, és folytathatja a jelszavak ellenőrzése nélkül.
 
-3. **Használhatom ezt több fájl kötegelt feldolgozására?**
-   - Igen, módosítsa a szkriptet úgy, hogy egy fájlkönyvtáron haladjon végig, és ugyanazt az ellenőrzési logikát alkalmazza.
+**Használhatom ezt több fájl kötegelt feldolgozására?**  
+Igen, módosítsa a szkriptet úgy, hogy egy fájlkönyvtáron haladjon végig, és ugyanazt az ellenőrzési logikát alkalmazza.
 
-4. **Mi történik, ha helytelen jelszót ad meg?**
-   - Egy `InvalidPasswordException` el lesz fogva, így kecsesen kezelheti az alkalmazásában.
+**Mi történik, ha helytelen jelszót ad meg?**  
+Egy `InvalidPasswordException` el lesz fogva, így kecsesen kezelheti az alkalmazásában.
 
-5. **Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**
-   - Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) és fedezze fel a további funkciókat.
+**Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**  
+Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) és fedezze fel a további funkciókat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

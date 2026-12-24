@@ -145,16 +145,21 @@ You've learned how to create and configure ink annotations using Aspose.PDF for 
 Integrate this functionality into your projects or experiment with different annotation styles to find what suits your needs best.
 
 ## FAQ Section
-1. **What is an ink annotation?**
-   - An interactive feature allowing users to draw freehand on a PDF page.
-2. **Can I customize the appearance of ink annotations?**
-   - Yes, properties like color, opacity, and border width can be adjusted.
-3. **How do I handle multiple ink paths in one annotation?**
-   - Use a list to manage different Point arrays representing various paths.
-4. **What are some common issues when adding ink annotations?**
-   - Ensure page dimensions are correctly set; otherwise, annotations may not display as expected.
-5. **Is Aspose.PDF for .NET suitable for commercial applications?**
-   - Absolutely, it meets enterprise-level requirements with support and licensing options available.
+
+**What is an ink annotation?**  
+An interactive feature allowing users to draw freehand on a PDF page.
+
+**Can I customize the appearance of ink annotations?**  
+Yes, properties like color, opacity, and border width can be adjusted.
+
+**How do I handle multiple ink paths in one annotation?**  
+Use a list to manage different Point arrays representing various paths.
+
+**What are some common issues when adding ink annotations?**  
+Ensure page dimensions are correctly set; otherwise, annotations may not display as expected.
+
+**Is Aspose.PDF for .NET suitable for commercial applications?**  
+Absolutely, it meets enterprise-level requirements with support and licensing options available.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

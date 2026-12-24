@@ -123,16 +123,21 @@ double tableWidth = table.GetWidth();
 準備好將您的 PDF 處理技能提升到新的水平嗎？今天就嘗試在您的專案中實施這些技術吧！
 
 ## 常見問題部分
-1. **如何處理 PDF 表中的大型資料集？**
-   - 考慮將資料分成區塊並迭代處理它們以保持效能。
-2. **Aspose.PDF 可以動態調整儲存格內的文字大小嗎？**
-   - 是的，透過設定 `AutoFitRows = true` 在你的 `Table` 目的。
-3. **可以合併 PDF 表格中的儲存格嗎？**
-   - 絕對地！使用 `Row.Cells.Merge()` 方法根據需要組合相鄰單元格。
-4. **如果我的表格無法放在一頁上，我該怎麼辦？**
-   - 透過在後續頁面上新增表格來調整列寬或將表格分割到多個頁面上。
-5. **在哪裡可以找到其他 Aspose.PDF 文件和支援？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 獲得全面的指南，並使用他們的 [支援論壇](https://forum.aspose.com/c/pdf/10) 尋求幫助。
+
+**如何處理 PDF 表中的大型資料集？**  
+考慮將資料分成區塊並迭代處理它們以保持效能。
+
+**Aspose.PDF 可以動態調整儲存格內的文字大小嗎？**  
+是的，透過設定 `AutoFitRows = true` 在你的 `Table` 目的。
+
+**可以合併 PDF 表格中的儲存格嗎？**  
+絕對地！使用 `Row.Cells.Merge()` 方法根據需要組合相鄰單元格。
+
+**如果我的表格無法放在一頁上，我該怎麼辦？**  
+透過在後續頁面上新增表格來調整列寬或將表格分割到多個頁面上。
+
+**在哪裡可以找到其他 Aspose.PDF 文件和支援？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 獲得全面的指南，並使用他們的 [支援論壇](https://forum.aspose.com/c/pdf/10) 尋求幫助。
 
 ## 資源
 - **文件**：https://reference.aspose.com/pdf/net/

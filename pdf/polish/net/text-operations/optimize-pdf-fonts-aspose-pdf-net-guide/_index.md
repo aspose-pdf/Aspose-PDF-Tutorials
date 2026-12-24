@@ -115,16 +115,22 @@ Zapisz dokument w nowej lokalizacji lub z wprowadzonymi modyfikacjami.
 Dzięki temu przewodnikowi nauczyłeś się, jak optymalizować pliki PDF za pomocą Aspose.PDF dla .NET, zapewniając, że są one szczupłe i zachowują profesjonalną estetykę. Kontynuuj eksplorację dodatkowych funkcji biblioteki, aby zwiększyć możliwości obsługi dokumentów.
 **Następne kroki:** Eksperymentuj z różnymi transformacjami tekstu i poznaj bardziej zaawansowane techniki obróbki plików PDF oferowane przez Aspose.PDF.
 ## Sekcja FAQ
-1. **Jaka jest główna korzyść z usuwania nieużywanych czcionek z pliku PDF?**
-   - Zmniejsza rozmiar pliku, co przekłada się na szybszy czas ładowania i mniejsze zużycie miejsca na dysku.
-2. **Czy mogę zastąpić dowolną czcionkę czcionką Arial Bold używając Aspose.PDF?**
-   - Tak, pod warunkiem, że czcionka znajduje się w Twoim systemie lub repozytorium, do którego się odwołujesz.
-3. **W jaki sposób Aspose.PDF obsługuje licencjonowanie w przypadku zastosowań komercyjnych?**
-   - przypadku zastosowań komercyjnych wymagana jest licencja zakupowa; w celach ewaluacyjnych można nabyć licencję tymczasową lub próbną.
-4. **Co się stanie, jeśli czcionka Arial Bold nie będzie dostępna w moim systemie?**
-   - Aplikacja spróbuje znaleźć czcionkę w domyślnym repozytorium czcionek określonym w pliku Aspose.PDF.
-5. **Czy konieczne jest zapisanie dokumentu po wprowadzeniu zmian?**
-   - Tak, zapisanie jest niezbędne, aby zastosować i zachować wszystkie zmiany wprowadzone podczas przetwarzania.
+
+**Jaka jest główna korzyść z usuwania nieużywanych czcionek z pliku PDF?**  
+Zmniejsza rozmiar pliku, co przekłada się na szybszy czas ładowania i mniejsze zużycie miejsca na dysku.
+
+**Czy mogę zastąpić dowolną czcionkę czcionką Arial Bold używając Aspose.PDF?**  
+Tak, pod warunkiem, że czcionka znajduje się w Twoim systemie lub repozytorium, do którego się odwołujesz.
+
+**W jaki sposób Aspose.PDF obsługuje licencjonowanie w przypadku zastosowań komercyjnych?**  
+przypadku zastosowań komercyjnych wymagana jest licencja zakupowa; w celach ewaluacyjnych można nabyć licencję tymczasową lub próbną.
+
+**Co się stanie, jeśli czcionka Arial Bold nie będzie dostępna w moim systemie?**  
+Aplikacja spróbuje znaleźć czcionkę w domyślnym repozytorium czcionek określonym w pliku Aspose.PDF.
+
+**Czy konieczne jest zapisanie dokumentu po wprowadzeniu zmian?**  
+Tak, zapisanie jest niezbędne, aby zastosować i zachować wszystkie zmiany wprowadzone podczas przetwarzania.
+
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Pobierz najnowszą wersję](https://releases.aspose.com/pdf/net/)

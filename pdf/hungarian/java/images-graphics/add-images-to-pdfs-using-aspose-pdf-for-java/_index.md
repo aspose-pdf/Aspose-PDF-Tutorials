@@ -196,14 +196,14 @@ Ez az útmutató azt vizsgálta, hogyan adhatsz hozzá képeket meglévő vagy �
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF Java-hoz?**
-   - Egy hatékony könyvtár PDF fájlok létrehozásához, kezeléséhez és konvertálásához Java alkalmazásokban.
+**Mi az Aspose.PDF Java-hoz?**  
+Egy hatékony könyvtár PDF fájlok létrehozásához, kezeléséhez és konvertálásához Java alkalmazásokban.
 
-2. **Több képet is hozzáadhatok egyetlen PDF oldalhoz?**
-   - Igen, a kép beszúrási folyamatának megismétlésével különböző koordinátákkal vagy a dokumentum különböző oldalain.
+**Több képet is hozzáadhatok egyetlen PDF oldalhoz?**  
+Igen, a kép beszúrási folyamatának megismétlésével különböző koordinátákkal vagy a dokumentum különböző oldalain.
 
-3. **Milyen fájlformátumokat lehet képként hozzáadni PDF fájlokhoz az Aspose.PDF használatával?**
-   - Az olyan elterjedt formátumok, mint a JPEG, PNG és BMP, támogatottak a PDF dokumentumokba való beágyazáshoz.
+**Milyen fájlformátumokat lehet képként hozzáadni PDF fájlokhoz az Aspose.PDF használatával?**  
+Az olyan elterjedt formátumok, mint a JPEG, PNG és BMP, támogatottak a PDF dokumentumokba való beágyazáshoz.
 
-4. **Hogyan kezeljem a kivételeket az Aspose.PDF fájllal való munka során?**
-   - A try-catch blokkokkal kezelheti az IOException-öket vagy más, a fájlműveletek során felmerülő kivételeket.
+**Hogyan kezeljem a kivételeket az Aspose.PDF fájllal való munka során?**  
+A try-catch blokkokkal kezelheti az IOException-öket vagy más, a fájlműveletek során felmerülő kivételeket.

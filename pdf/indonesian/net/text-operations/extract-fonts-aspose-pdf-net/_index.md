@@ -120,16 +120,21 @@ Mengekstrak font dari PDF menggunakan Aspose.PDF untuk .NET merupakan kemampuan 
 **Ajakan Bertindak**:Coba terapkan ekstraksi font di proyek Anda berikutnya dan rasakan kemudahan dan efisiensinya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF?**
-   - Pustaka serbaguna untuk manipulasi PDF dalam aplikasi .NET, menawarkan berbagai fitur termasuk ekstraksi font.
-2. **Bagaimana cara menangani kesalahan selama ekstraksi font?**
-   - Pastikan jalur dokumen Anda benar dan periksa pengecualian apa pun yang diberikan oleh `Document` konstruktor atau metode.
-3. **Bisakah saya mengekstrak font dari PDF yang dienkripsi?**
-   - Ya, tetapi Anda harus mendekripsi dokumen terlebih dahulu menggunakan fitur dekripsi Aspose.PDF.
-4. **Bisakah saya bekerja hanya dengan font tertanam?**
-   - Sementara tutorial ini berfokus pada ekstraksi semua font, Aspose.PDF memungkinkan pemfilteran untuk jenis font tertentu melalui konfigurasi tambahan.
-5. **Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain?**
-   - Jelajahi API Aspose.PDF dan pertimbangkan untuk menggunakan konektornya atau REST API untuk integrasi dengan layanan cloud.
+
+**Apa itu Aspose.PDF?**  
+Pustaka serbaguna untuk manipulasi PDF dalam aplikasi .NET, menawarkan berbagai fitur termasuk ekstraksi font.
+
+**Bagaimana cara menangani kesalahan selama ekstraksi font?**  
+Pastikan jalur dokumen Anda benar dan periksa pengecualian apa pun yang diberikan oleh `Document` konstruktor atau metode.
+
+**Bisakah saya mengekstrak font dari PDF yang dienkripsi?**  
+Ya, tetapi Anda harus mendekripsi dokumen terlebih dahulu menggunakan fitur dekripsi Aspose.PDF.
+
+**Bisakah saya bekerja hanya dengan font tertanam?**  
+Sementara tutorial ini berfokus pada ekstraksi semua font, Aspose.PDF memungkinkan pemfilteran untuk jenis font tertentu melalui konfigurasi tambahan.
+
+**Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain?**  
+Jelajahi API Aspose.PDF dan pertimbangkan untuk menggunakan konektornya atau REST API untuk integrasi dengan layanan cloud.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

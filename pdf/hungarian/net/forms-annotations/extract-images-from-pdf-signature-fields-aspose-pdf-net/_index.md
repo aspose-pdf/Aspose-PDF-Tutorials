@@ -145,16 +145,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet képeket kinyerni PDF
 **Következő lépések:** Érdemes lehet megfontolni az Aspose.PDF for .NET fejlettebb funkcióit, például az űrlapkitöltést vagy a digitális aláírást, hogy tovább javítsa PDF-kezelési képességeit.
 
 ## GYIK szekció
-1. **Ki tudok nyerni képeket nem aláírás mezőkből?**
-   - Igen, de módosítania kell a kódot, hogy különböző mezőtípusokat célozzon meg.
-2. **Milyen formátumban menthetem el a kivágott képeket?**
-   - Bármely támogatott képformátumot (JPEG, PNG stb.) választhat a következő használatával: `System.Drawing.Imaging.ImageFormat`.
-3. **Hogyan kezelhetek több, képeket tartalmazó aláírásmezőt?**
-   - Menj végig minden mezőn, és alkalmazd a kinyerési logikát minden alkalmazhatóra. `SignatureField`.
-4. **Ingyenesen használható az Aspose.PDF for .NET?**
-   - Van egy ingyenes próbaverzió, de kiterjesztett vagy kereskedelmi használathoz licencre lehet szükséged.
-5. **Mi van, ha teljesítményproblémákat tapasztalok nagy PDF-fájlok esetén?**
-   - Fontolja meg az erőforrás-felhasználás optimalizálását és a dokumentumok kötegelt feldolgozását.
+
+**Ki tudok nyerni képeket nem aláírás mezőkből?**  
+Igen, de módosítania kell a kódot, hogy különböző mezőtípusokat célozzon meg.
+
+**Milyen formátumban menthetem el a kivágott képeket?**  
+Bármely támogatott képformátumot (JPEG, PNG stb.) választhat a következő használatával: `System.Drawing.Imaging.ImageFormat`.
+
+**Hogyan kezelhetek több, képeket tartalmazó aláírásmezőt?**  
+Menj végig minden mezőn, és alkalmazd a kinyerési logikát minden alkalmazhatóra. `SignatureField`.
+
+**Ingyenesen használható az Aspose.PDF for .NET?**  
+Van egy ingyenes próbaverzió, de kiterjesztett vagy kereskedelmi használathoz licencre lehet szükséged.
+
+**Mi van, ha teljesítményproblémákat tapasztalok nagy PDF-fájlok esetén?**  
+Fontolja meg az erőforrás-felhasználás optimalizálását és a dokumentumok kötegelt feldolgozását.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

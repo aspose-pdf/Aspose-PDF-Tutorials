@@ -142,16 +142,21 @@ En suivant ce guide, vous avez appris à implémenter des bordures doubles dans 
 Prêt à améliorer vos compétences en personnalisation PDF ? Mettez en œuvre ces techniques dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque complète permettant de créer, de modifier et de restituer des documents PDF dans des applications .NET.
-2. **Comment installer Aspose.PDF pour mon projet ?**
-   - Vous pouvez utiliser NuGet ou l’interface de ligne de commande .NET pour l’ajouter en tant que dépendance de package.
-3. **Puis-je personnaliser les bordures des cellules au-delà des doubles lignes ?**
-   - Oui, vous pouvez définir des lignes simples, des motifs en pointillés et différentes couleurs à l'aide des nombreuses options de style d'Aspose.PDF.
-4. **Que dois-je faire si mon document PDF est très volumineux ?**
-   - Envisagez d’optimiser votre code pour l’efficacité de la mémoire ou utilisez le traitement de flux pour gérer les fichiers volumineux.
-5. **Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.PDF ?**
-   - Découvrez le [documentation officielle](https://reference.aspose.com/pdf/net/) et explorez les forums communautaires pour obtenir un soutien supplémentaire.
+
+**À quoi sert Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque complète permettant de créer, de modifier et de restituer des documents PDF dans des applications .NET.
+
+**Comment installer Aspose.PDF pour mon projet ?**  
+Vous pouvez utiliser NuGet ou l’interface de ligne de commande .NET pour l’ajouter en tant que dépendance de package.
+
+**Puis-je personnaliser les bordures des cellules au-delà des doubles lignes ?**  
+Oui, vous pouvez définir des lignes simples, des motifs en pointillés et différentes couleurs à l'aide des nombreuses options de style d'Aspose.PDF.
+
+**Que dois-je faire si mon document PDF est très volumineux ?**  
+Envisagez d’optimiser votre code pour l’efficacité de la mémoire ou utilisez le traitement de flux pour gérer les fichiers volumineux.
+
+**Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.PDF ?**  
+Découvrez le [documentation officielle](https://reference.aspose.com/pdf/net/) et explorez les forums communautaires pour obtenir un soutien supplémentaire.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

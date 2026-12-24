@@ -155,20 +155,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda. Je
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama mengubah kata sandi PDF?**
-   - Meningkatkan keamanan dokumen dan mengendalikan akses.
+**Apa kegunaan utama mengubah kata sandi PDF?**  
+Meningkatkan keamanan dokumen dan mengendalikan akses.
 
-2. **Bisakah saya mengubah kata sandi pengguna dan pemilik secara bersamaan?**
-   - Ya, Anda dapat memperbarui keduanya menggunakan `ChangePasswords` metode.
+**Bisakah saya mengubah kata sandi pengguna dan pemilik secara bersamaan?**  
+Ya, Anda dapat memperbarui keduanya menggunakan `ChangePasswords` metode.
 
-3. **Bagaimana cara menangani kesalahan kata sandi?**
-   - Periksa kembali kata sandi pemilik saat ini yang digunakan untuk membuka berkas PDF.
+**Bagaimana cara menangani kesalahan kata sandi?**  
+Periksa kembali kata sandi pemilik saat ini yang digunakan untuk membuka berkas PDF.
 
-4. **Bagaimana jika aplikasi saya perlu memproses banyak PDF sekaligus?**
-   - Pertimbangkan penerapan pemrosesan batch dan optimalkan manajemen sumber daya.
+**Bagaimana jika aplikasi saya perlu memproses banyak PDF sekaligus?**  
+Pertimbangkan penerapan pemrosesan batch dan optimalkan manajemen sumber daya.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) atau forum dukungan mereka untuk panduan terperinci dan dukungan komunitas.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) atau forum dukungan mereka untuk panduan terperinci dan dukungan komunitas.
 
 ## Sumber daya
 

@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Seguendo questa guida, puoi automatizzare la copia dei campi nei documenti PDF utilizzando Aspose.PDF e C#. Questo ti farà risparmiare tempo, garantendo al contempo accuratezza e coerenza in tutte le attività di elaborazione dei documenti. Esplora altre funzionalità di Aspose.PDF, come l'estrazione di testo o la firma digitale, per migliorare ulteriormente le tue capacità!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - Utilizzare NuGet Package Manager: cercare "Aspose.PDF" e fare clic su Installa.
-2. **Posso usare Aspose.PDF senza licenza?**
-   - Sì, ma con delle limitazioni. Valuta l'acquisto di una licenza temporanea o completa per usufruire di tutte le funzionalità.
-3. **Cosa succede se il campo da copiare non esiste?**
-   - L'operazione fallirà. Assicurarsi che i nomi dei campi siano corretti prima di copiare.
-4. **È possibile copiare i campi tra PDF diversi?**
-   - Sì, aprendo sia i documenti di origine che quelli di destinazione con `FormEditor`.
-5. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Elaborare le pagine in modo incrementale e utilizzare tecniche di gestione della memoria come l'eliminazione dei flussi dopo l'uso.
+
+**Come faccio a installare Aspose.PDF per .NET?**  
+Utilizzare NuGet Package Manager: cercare "Aspose.PDF" e fare clic su Installa.
+
+**Posso usare Aspose.PDF senza licenza?**  
+Sì, ma con delle limitazioni. Valuta l'acquisto di una licenza temporanea o completa per usufruire di tutte le funzionalità.
+
+**Cosa succede se il campo da copiare non esiste?**  
+L'operazione fallirà. Assicurarsi che i nomi dei campi siano corretti prima di copiare.
+
+**È possibile copiare i campi tra PDF diversi?**  
+Sì, aprendo sia i documenti di origine che quelli di destinazione con `FormEditor`.
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Elaborare le pagine in modo incrementale e utilizzare tecniche di gestione della memoria come l'eliminazione dei flussi dopo l'uso.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

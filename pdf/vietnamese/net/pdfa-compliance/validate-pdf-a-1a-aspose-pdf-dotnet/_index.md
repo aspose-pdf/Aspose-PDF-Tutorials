@@ -111,16 +111,21 @@ Bạn đã học cách xác thực các tiêu chuẩn PDF/A-1a bằng Aspose.PDF
 **Kêu gọi hành động:** Triển khai giải pháp này vào dự án của bạn ngay hôm nay để đảm bảo tuân thủ!
 
 ## Phần Câu hỏi thường gặp
-1. **PDF/A-1a là gì?**
-   - Một tập hợp con của tiêu chuẩn ISO 19005 dành cho lưu trữ dài hạn.
-2. **Tôi có thể xác thực các tiêu chuẩn PDF khác bằng Aspose.PDF không?**
-   - Có, bao gồm PDF/A-1b và PDF/X.
-3. **Tôi có cần giấy phép để sử dụng Aspose.PDF không?**
-   - Có bản dùng thử miễn phí; để sản xuất, hãy mua giấy phép.
-4. **Làm thế nào để khắc phục lỗi xác thực?**
-   - Xem lại tệp kết quả XML để biết thông báo lỗi chi tiết.
-5. **Mã này có thể sử dụng trong các ứng dụng thương mại không?**
-   - Có, với giấy phép Aspose phù hợp.
+
+**PDF/A-1a là gì?**  
+Một tập hợp con của tiêu chuẩn ISO 19005 dành cho lưu trữ dài hạn.
+
+**Tôi có thể xác thực các tiêu chuẩn PDF khác bằng Aspose.PDF không?**  
+Có, bao gồm PDF/A-1b và PDF/X.
+
+**Tôi có cần giấy phép để sử dụng Aspose.PDF không?**  
+Có bản dùng thử miễn phí; để sản xuất, hãy mua giấy phép.
+
+**Làm thế nào để khắc phục lỗi xác thực?**  
+Xem lại tệp kết quả XML để biết thông báo lỗi chi tiết.
+
+**Mã này có thể sử dụng trong các ứng dụng thương mại không?**  
+Có, với giấy phép Aspose phù hợp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

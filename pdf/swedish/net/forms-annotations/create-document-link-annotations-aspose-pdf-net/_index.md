@@ -183,20 +183,20 @@ den här handledningen går vi igenom hur man skapar och konfigurerar dokumentl�
 
 ## FAQ-sektion
 
-1. **Vad är en länkannotering i PDF?**  
-   En länkanteckning låter användare navigera mellan avsnitt i en PDF eller till externa dokument, vilket förbättrar navigeringseffektiviteten.
+**Vad är en länkannotering i PDF?**  
+En länkanteckning låter användare navigera mellan avsnitt i en PDF eller till externa dokument, vilket förbättrar navigeringseffektiviteten.
 
-2. **Kan jag ändra färgen på annoteringar dynamiskt?**  
-   Ja, du kan ställa in vilken RGB-färg som helst med `Color.FromRgb()` metod för dina anteckningar.
+**Kan jag ändra färgen på annoteringar dynamiskt?**  
+Ja, du kan ställa in vilken RGB-färg som helst med `Color.FromRgb()` metod för dina anteckningar.
 
-3. **Hur hanterar jag flera sidor med anteckningar?**  
-   Iterera över varje sida i `Document.Pages` insamling och applicera anteckningar efter behov.
+**Hur hanterar jag flera sidor med anteckningar?**  
+Iterera över varje sida i `Document.Pages` insamling och applicera anteckningar efter behov.
 
-4. **Vad ska jag göra om jag stöter på fel när jag skapar anteckningar?**  
-   Se till att sökvägarna är korrekta, kontrollera om det finns nullreferenser och verifiera att din dokumentstruktur stöder de avsedda ändringarna.
+**Vad ska jag göra om jag stöter på fel när jag skapar anteckningar?**  
+Se till att sökvägarna är korrekta, kontrollera om det finns nullreferenser och verifiera att din dokumentstruktur stöder de avsedda ändringarna.
 
-5. **Var kan jag hitta fler resurser om Aspose.PDF för .NET?**  
-   Besök [Asposes officiella dokumentation](https://reference.aspose.com/pdf/net/) eller deras supportforum för detaljerade guider och communityhjälp.
+**Var kan jag hitta fler resurser om Aspose.PDF för .NET?**  
+Besök [Asposes officiella dokumentation](https://reference.aspose.com/pdf/net/) eller deras supportforum för detaljerade guider och communityhjälp.
 
 ## Resurser
 

@@ -148,20 +148,20 @@ Siguiendo esta guía, ha aprendido a crear un documento PDF con Aspose.PDF para 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo personalizo la alineación del texto en un PDF usando Aspose.PDF?**
-   - Usar `TextState.HorizontalAlignment` Propiedad para alinear el texto a la izquierda, al centro o a la derecha.
+**¿Cómo personalizo la alineación del texto en un PDF usando Aspose.PDF?**  
+Usar `TextState.HorizontalAlignment` Propiedad para alinear el texto a la izquierda, al centro o a la derecha.
 
-2. **¿Puedo agregar varias páginas con diferentes tipos de contenido (por ejemplo, imágenes y tablas) al mismo documento?**
-   - Sí, utiliza métodos como `Page.Paragraphs.Add()` para agregar varios tipos de contenido a cada página individualmente.
+**¿Puedo agregar varias páginas con diferentes tipos de contenido (por ejemplo, imágenes y tablas) al mismo documento?**  
+Sí, utiliza métodos como `Page.Paragraphs.Add()` para agregar varios tipos de contenido a cada página individualmente.
 
-3. **¿Es posible guardar un PDF en formatos distintos a PDF usando Aspose.PDF?**
-   - Si bien está diseñado principalmente para la manipulación de PDF, hay algunas funciones de conversión disponibles; consulte la documentación para obtener detalles específicos.
+**¿Es posible guardar un PDF en formatos distintos a PDF usando Aspose.PDF?**  
+Si bien está diseñado principalmente para la manipulación de PDF, hay algunas funciones de conversión disponibles; consulte la documentación para obtener detalles específicos.
 
-4. **¿Cómo manejo conjuntos de datos grandes al generar archivos PDF?**
-   - Utilice paginación y optimice las estrategias de carga de datos para administrar la memoria de manera eficaz.
+**¿Cómo manejo conjuntos de datos grandes al generar archivos PDF?**  
+Utilice paginación y optimice las estrategias de carga de datos para administrar la memoria de manera eficaz.
 
-5. **¿Qué pasa si mi texto no cabe dentro del límite de una página?**
-   - Ajuste la posición del texto o utilice las funciones de paginación automática proporcionadas por Aspose.PDF.
+**¿Qué pasa si mi texto no cabe dentro del límite de una página?**  
+Ajuste la posición del texto o utilice las funciones de paginación automática proporcionadas por Aspose.PDF.
 
 ## Recursos
 

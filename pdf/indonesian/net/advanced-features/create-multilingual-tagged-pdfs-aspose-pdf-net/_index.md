@@ -181,20 +181,21 @@ Membuat PDF bertag multibahasa dengan Aspose.PDF untuk .NET memastikan dokumen A
 Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur lain seperti tanda tangan digital atau enkripsi untuk meningkatkan keamanan dan fungsionalitas.
 
 ## Bagian FAQ
-1. **Bagaimana saya bisa mendapatkan uji coba gratis Aspose.PDF untuk .NET?**
-   Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/pdf/net/) untuk mengunduh lisensi sementara Anda.
 
-2. **Dapatkah saya membuat PDF yang diberi tag dengan bahasa selain yang ditunjukkan?**
-   Ya, Anda dapat menentukan bahasa apa pun menggunakan tag bahasa BCP 47 yang sesuai.
+**Bagaimana saya bisa mendapatkan uji coba gratis Aspose.PDF untuk .NET?**  
+Mengunjungi [Halaman uji coba gratis Aspose](https://releases.aspose.com/pdf/net/) untuk mengunduh lisensi sementara Anda.
 
-3. **Apa saja masalah umum saat bekerja dengan PDF multibahasa?**
-   Pastikan semua elemen teks memiliki atribut bahasa tertentu untuk menghindari salah tafsir oleh pembaca layar.
+**Dapatkah saya membuat PDF yang diberi tag dengan bahasa selain yang ditunjukkan?**  
+Ya, Anda dapat menentukan bahasa apa pun menggunakan tag bahasa BCP 47 yang sesuai.
 
-4. **Apakah ada cara untuk mengotomatiskan penandaan dalam dokumen besar?**
-   Pertimbangkan untuk menggunakan fitur otomatisasi Aspose.PDF atau integrasikan skrip khusus untuk memproses dokumen secara batch.
+**Apa saja masalah umum saat bekerja dengan PDF multibahasa?**  
+Pastikan semua elemen teks memiliki atribut bahasa tertentu untuk menghindari salah tafsir oleh pembaca layar.
 
-5. **Dapatkah saya menggunakan pustaka ini untuk tugas konversi PDF juga?**
-   Tentu saja! Aspose.PDF mendukung konversi antara berbagai format file, sehingga meningkatkan kegunaannya di berbagai proyek.
+**Apakah ada cara untuk mengotomatiskan penandaan dalam dokumen besar?**  
+Pertimbangkan untuk menggunakan fitur otomatisasi Aspose.PDF atau integrasikan skrip khusus untuk memproses dokumen secara batch.
+
+**Dapatkah saya menggunakan pustaka ini untuk tugas konversi PDF juga?**  
+Tentu saja! Aspose.PDF mendukung konversi antara berbagai format file, sehingga meningkatkan kegunaannya di berbagai proyek.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

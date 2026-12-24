@@ -179,16 +179,20 @@ Probeer deze technieken vandaag nog in uw projecten toe te passen en zie het ver
 
 ## FAQ-sectie
 
-1. **Hoe voeg ik meerdere afbeeldingen toe aan een zwevend vak?**
-   - Je kunt er meerdere toevoegen `Image` objecten op de paragrafenverzameling van een `FloatingBox`.
-2. **Kan ik het lettertype binnen tekstfragmenten aanpassen?**
-   - Ja, gebruik methoden zoals `setFont()` En `setFontStyle()` op de `TextState` voorwerp.
-3. **Wat zijn de beste werkwijzen voor de prestaties van Aspose.PDF .NET?**
-   - Beheer uw bronnen zorgvuldig en overweeg waar mogelijk asynchrone verwerking.
-4. **Is het mogelijk om met Aspose.PDF PDF's in bulk te genereren?**
-   - Ja, u kunt het creatieproces automatiseren met behulp van lussen of batchprocessen.
-5. **Hoe los ik veelvoorkomende problemen met Aspose.PDF op?**
-   - Raadpleeg de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10) en documentatie ter begeleiding.
+**Hoe voeg ik meerdere afbeeldingen toe aan een zwevend vak?**  
+Je kunt er meerdere toevoegen `Image` objecten op de paragrafenverzameling van een `FloatingBox`.
+
+**Kan ik het lettertype binnen tekstfragmenten aanpassen?**  
+Ja, gebruik methoden zoals `setFont()` En `setFontStyle()` op de `TextState` voorwerp.
+
+**Wat zijn de beste werkwijzen voor de prestaties van Aspose.PDF .NET?**  
+Beheer uw bronnen zorgvuldig en overweeg waar mogelijk asynchrone verwerking.
+
+**Is het mogelijk om met Aspose.PDF PDF's in bulk te genereren?**  
+Ja, u kunt het creatieproces automatiseren met behulp van lussen of batchprocessen.
+
+**Hoe los ik veelvoorkomende problemen met Aspose.PDF op?**  
+Raadpleeg de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10) en documentatie ter begeleiding.
 
 ## Aanbevelingen voor trefwoorden
 - "PDF's maken .NET"

@@ -154,16 +154,21 @@ editor.Close();
 Vous maîtrisez les bases de la recherche de texte et de l'ajout d'hyperliens dans les PDF avec Aspose.PDF pour .NET. Ces techniques optimisent votre flux de travail en rendant les documents plus interactifs et les informations plus accessibles. Pour explorer davantage les fonctionnalités d'Aspose.PDF, découvrez ses fonctionnalités. [documentation](https://reference.aspose.com/pdf/net/) ou expérimentez des fonctionnalités supplémentaires.
 
 ## Section FAQ
-1. **Quelle est la configuration système requise pour utiliser Aspose.PDF ?**
-   - Nécessite .NET Core 3.1+ et peut être utilisé sur les environnements Windows, Linux ou macOS.
-2. **Puis-je rechercher plusieurs modèles à la fois ?**
-   - Oui, modifiez l'expression régulière pour inclure plusieurs modèles séparés par des opérateurs OU logiques (`|`).
-3. **Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Envisagez de traiter les documents en morceaux plus petits et d’utiliser des pratiques efficaces de gestion de la mémoire.
-4. **Est-il possible d'ajouter différents types d'annotations en plus des hyperliens ?**
-   - Absolument, Aspose.PDF prend en charge divers types d'annotations tels que les notes de texte, les surlignages, etc.
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forums Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien de la communauté ou consultez leur [documentation](https://reference.aspose.com/pdf/net/) pour des conseils détaillés.
+
+**Quelle est la configuration système requise pour utiliser Aspose.PDF ?**  
+Nécessite .NET Core 3.1+ et peut être utilisé sur les environnements Windows, Linux ou macOS.
+
+**Puis-je rechercher plusieurs modèles à la fois ?**  
+Oui, modifiez l'expression régulière pour inclure plusieurs modèles séparés par des opérateurs OU logiques (`|`).
+
+**Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**  
+Envisagez de traiter les documents en morceaux plus petits et d’utiliser des pratiques efficaces de gestion de la mémoire.
+
+**Est-il possible d'ajouter différents types d'annotations en plus des hyperliens ?**  
+Absolument, Aspose.PDF prend en charge divers types d'annotations tels que les notes de texte, les surlignages, etc.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forums Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien de la communauté ou consultez leur [documentation](https://reference.aspose.com/pdf/net/) pour des conseils détaillés.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -159,20 +159,20 @@ Explore mais funcionalidades do Aspose.PDF aprofundando-se em sua extensa docume
 
 ## Seção de perguntas frequentes
 
-1. **O que é Ionic.Zip?**
-   - É uma biblioteca .NET usada para manipular operações de arquivamento ZIP, incluindo proteção por senha.
+**O que é Ionic.Zip?**  
+É uma biblioteca .NET usada para manipular operações de arquivamento ZIP, incluindo proteção por senha.
 
-2. **Posso extrair vários arquivos simultaneamente?**
-   - Sim, itere através de `zf.Entries` aplicar lógica de extração semelhante para cada arquivo.
+**Posso extrair vários arquivos simultaneamente?**  
+Sim, itere através de `zf.Entries` aplicar lógica de extração semelhante para cada arquivo.
 
-3. **Como lidar com senhas incorretas no meu aplicativo?**
-   - Implementar a captura de erros em torno do `ExtractWithPassword` método para gerenciar exceções com elegância.
+**Como lidar com senhas incorretas no meu aplicativo?**  
+Implementar a captura de erros em torno do `ExtractWithPassword` método para gerenciar exceções com elegância.
 
-4. **Existe uma maneira de melhorar o desempenho com arquivos ZIP grandes?**
-   - Considere processar arquivos em pedaços menores ou usar métodos assíncronos para melhor desempenho.
+**Existe uma maneira de melhorar o desempenho com arquivos ZIP grandes?**  
+Considere processar arquivos em pedaços menores ou usar métodos assíncronos para melhor desempenho.
 
-5. **Quais são as melhores práticas para gerenciamento de memória em aplicativos .NET?**
-   - Usar `using` declarações, descarte recursos não gerenciados prontamente e aproveite estruturas de dados eficientes.
+**Quais são as melhores práticas para gerenciamento de memória em aplicativos .NET?**  
+Usar `using` declarações, descarte recursos não gerenciados prontamente e aproveite estruturas de dados eficientes.
 
 ## Recursos
 

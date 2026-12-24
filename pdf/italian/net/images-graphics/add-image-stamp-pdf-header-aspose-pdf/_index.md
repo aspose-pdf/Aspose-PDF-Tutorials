@@ -151,16 +151,21 @@ Per PDF di grandi dimensioni, ottimizza le prestazioni:
 Hai imparato come aggiungere timbri immagine personalizzati alle intestazioni dei tuoi PDF utilizzando Aspose.PDF per .NET. Dalla configurazione della libreria all'implementazione e gestione dei percorsi dei file, sei pronto per iniziare a migliorare i tuoi PDF con un tocco professionale. Valuta la possibilità di esplorare altre funzionalità, come l'unione o la crittografia dei PDF.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una libreria per la manipolazione di documenti PDF nelle applicazioni .NET.
-2. **Come faccio ad aggiungere un timbro immagine a una pagina specifica invece che a tutte le pagine?**
-   - Accedi al desiderato `Page` oggetto da `pdfDocument.Pages` e applicare `AddStamp`.
-3. **Posso utilizzare Aspose.PDF per scopi commerciali?**
-   - Sì, con una licenza acquistata o temporanea.
-4. **Quali formati di immagine sono supportati da ImageStamp?**
-   - Sono supportati formati come JPEG, PNG, BMP, ecc.
-5. **Come posso risolvere gli errori relativi al percorso dei file durante il salvataggio dei documenti?**
-   - Assicurarsi che la directory di output esista e che i percorsi siano impostati correttamente.
+
+**Che cos'è Aspose.PDF per .NET?**  
+Una libreria per la manipolazione di documenti PDF nelle applicazioni .NET.
+
+**Come faccio ad aggiungere un timbro immagine a una pagina specifica invece che a tutte le pagine?**  
+Accedi al desiderato `Page` oggetto da `pdfDocument.Pages` e applicare `AddStamp`.
+
+**Posso utilizzare Aspose.PDF per scopi commerciali?**  
+Sì, con una licenza acquistata o temporanea.
+
+**Quali formati di immagine sono supportati da ImageStamp?**  
+Sono supportati formati come JPEG, PNG, BMP, ecc.
+
+**Come posso risolvere gli errori relativi al percorso dei file durante il salvataggio dei documenti?**  
+Assicurarsi che la directory di output esista e che i percorsi siano impostati correttamente.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

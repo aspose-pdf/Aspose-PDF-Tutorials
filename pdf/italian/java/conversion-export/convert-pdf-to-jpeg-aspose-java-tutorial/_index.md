@@ -159,20 +159,21 @@ Seguendo questa guida ora disponi di un metodo solido e pronto per la produzione
 **Passi successivi:** Esplora ulteriori funzionalità di Aspose.PDF come l'unione di PDF, l'aggiunta di filigrane o l'estrazione di testo.
 
 ## Sezione FAQ
-1. **Cosa fare se si verifica un errore 'file non trovato'?**  
-   Assicurati che le variabili `dataDir` e `outputDir` puntino alle posizioni corrette relative alla radice del tuo progetto.
 
-2. **Posso convertire solo pagine specifiche?**  
-   Sì – modifica il ciclo di conversione per controllare l'indice della pagina e saltare le pagine non necessarie.
+**Cosa fare se si verifica un errore 'file non trovato'?**  
+Assicurati che le variabili `dataDir` e `outputDir` puntino alle posizioni corrette relative alla radice del tuo progetto.
 
-3. **Aspose.PDF Java è gratuito?**  
-   Offre una **prova gratuita** con conversione di pagine limitata; una licenza completa rimuove tutte le restrizioni.
+**Posso convertire solo pagine specifiche?**  
+Sì – modifica il ciclo di conversione per controllare l'indice della pagina e saltare le pagine non necessarie.
 
-4. **Come ottimizzare le prestazioni per file di grandi dimensioni?**  
-   Elabora i documenti in batch, aumenta la dimensione dell'heap e considera la conversione asincrona come descritto sopra.
+**Aspose.PDF Java è gratuito?**  
+Offre una **prova gratuita** con conversione di pagine limitata; una licenza completa rimuove tutte le restrizioni.
 
-5. **Dove posso trovare più risorse su Aspose.PDF?**  
-   Visita la documentazione ufficiale e i forum della community collegati nella sezione Risorse.
+**Come ottimizzare le prestazioni per file di grandi dimensioni?**  
+Elabora i documenti in batch, aumenta la dimensione dell'heap e considera la conversione asincrona come descritto sopra.
+
+**Dove posso trovare più risorse su Aspose.PDF?**  
+Visita la documentazione ufficiale e i forum della community collegati nella sezione Risorse.
 
 ## Risorse
 - **Documentazione:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

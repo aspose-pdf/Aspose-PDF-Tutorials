@@ -157,16 +157,20 @@ Aspose.PDF kütüphanesinin ek özelliklerini keşfedin veya bu çözümü mevcu
 
 ## SSS Bölümü
 
-1. **Kodumdaki hatalı şifreleri nasıl hallederim?**
-   - Çevresinde istisna işlemeyi uygulayın `Document` yönetmek için inşaatçı `IncorrectPasswordException`.
-2. **Aspose.PDF kullanarak şifresiz PDF'leri çözebilir miyim?**
-   - Evet, PDF şifrelenmemişse veya halihazırda erişilebilir durumdaysa.
-3. **Dosya bozulması nedeniyle şifre çözme işlemi başarısız olursa ne yapmalıyım?**
-   - Tekrar şifre çözmeyi denemeden önce PDF dosyalarınızın bütünlüğünü doğrulayın ve hasarlı olmadıklarından emin olun.
-4. **Toplu işlemde birden fazla PDF'yi şifre çözme desteği var mı?**
-   - Evet, bir dizi PDF dosyası arasında geçiş yapabilir ve aynı şifre çözme mantığını sırayla uygulayabilirsiniz.
-5. **Büyük ölçekli belge işlemeyi nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı artırmak için paralel işleme tekniklerini göz önünde bulundurun ve Java ortam ayarlarınızı optimize edin.
+**Kodumdaki hatalı şifreleri nasıl hallederim?**  
+Çevresinde istisna işlemeyi uygulayın `Document` yönetmek için inşaatçı `IncorrectPasswordException`.
+
+**Aspose.PDF kullanarak şifresiz PDF'leri çözebilir miyim?**  
+Evet, PDF şifrelenmemişse veya halihazırda erişilebilir durumdaysa.
+
+**Dosya bozulması nedeniyle şifre çözme işlemi başarısız olursa ne yapmalıyım?**  
+Tekrar şifre çözmeyi denemeden önce PDF dosyalarınızın bütünlüğünü doğrulayın ve hasarlı olmadıklarından emin olun.
+
+**Toplu işlemde birden fazla PDF'yi şifre çözme desteği var mı?**  
+Evet, bir dizi PDF dosyası arasında geçiş yapabilir ve aynı şifre çözme mantığını sırayla uygulayabilirsiniz.
+
+**Büyük ölçekli belge işlemeyi nasıl verimli bir şekilde yönetebilirim?**  
+Performansı artırmak için paralel işleme tekniklerini göz önünde bulundurun ve Java ortam ayarlarınızı optimize edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/java/)

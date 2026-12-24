@@ -179,16 +179,20 @@ Sẵn sàng thực hiện những gì bạn đã học? Hãy tìm hiểu sâu h�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**
-   - Có, nhưng cần thực hiện thêm các bước để giải mã chúng trước.
-2. **Sự khác biệt giữa kích thước hộp nghệ thuật và hộp cắt xén là gì?**
-   - Hộp nghệ thuật xác định ranh giới của toàn bộ nội dung trang bao gồm cả lề, trong khi hộp cắt xác định vùng sẽ hiển thị hoặc in.
-3. **Làm thế nào để xử lý các tệp PDF lớn mà không gặp vấn đề về hiệu suất?**
-   - Sử dụng các thao tác tiết kiệm bộ nhớ và xử lý các trang theo từng đợt nếu cần.
-4. **Aspose.PDF có tương thích với .NET Core không?**
-   - Có, nó được hỗ trợ đầy đủ trên môi trường .NET Core.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF cho .NET ở đâu?**
-   - Ghé thăm [Kho lưu trữ GitHub Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) để có các dự án mẫu và đoạn mã.
+**Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**  
+Có, nhưng cần thực hiện thêm các bước để giải mã chúng trước.
+
+**Sự khác biệt giữa kích thước hộp nghệ thuật và hộp cắt xén là gì?**  
+Hộp nghệ thuật xác định ranh giới của toàn bộ nội dung trang bao gồm cả lề, trong khi hộp cắt xác định vùng sẽ hiển thị hoặc in.
+
+**Làm thế nào để xử lý các tệp PDF lớn mà không gặp vấn đề về hiệu suất?**  
+Sử dụng các thao tác tiết kiệm bộ nhớ và xử lý các trang theo từng đợt nếu cần.
+
+**Aspose.PDF có tương thích với .NET Core không?**  
+Có, nó được hỗ trợ đầy đủ trên môi trường .NET Core.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF cho .NET ở đâu?**  
+Ghé thăm [Kho lưu trữ GitHub Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) để có các dự án mẫu và đoạn mã.
 
 ## Tài nguyên
 

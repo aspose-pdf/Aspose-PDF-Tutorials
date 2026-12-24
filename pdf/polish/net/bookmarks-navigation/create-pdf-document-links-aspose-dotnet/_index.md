@@ -130,16 +130,20 @@ Następnym krokiem może być dokładniejsze zapoznanie się z innymi funkcjami 
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny cel tworzenia łączy do dokumentów PDF?**
-   - Aby usprawnić nawigację użytkownika w obrębie obszernych dokumentów.
-2. **Czy mogę linkować do zewnętrznych adresów URL za pomocą Aspose.PDF?**
-   - Tak, możesz tworzyć hiperłącza do stron internetowych i innych plików PDF.
-3. **Jak radzić sobie z wyjątkami podczas pracy z plikami PDF w Aspose.PDF?**
-   - Użyj bloków try-catch do zarządzania błędami związanymi z dostępem do plików lub nieprawidłowymi parametrami.
-4. **Czy można dostosować wygląd linków w pliku PDF?**
-   - Tak, możesz modyfikować kolory i style linków, korzystając z dodatkowych opcji konfiguracji.
-5. **Jakie są najczęstsze problemy przy tworzeniu łączy do dokumentów w Aspose.PDF?**
-   - Do typowych problemów zaliczają się nieprawidłowe wymiary prostokątów i błędy ścieżki.
+**Jaki jest główny cel tworzenia łączy do dokumentów PDF?**  
+Aby usprawnić nawigację użytkownika w obrębie obszernych dokumentów.
+
+**Czy mogę linkować do zewnętrznych adresów URL za pomocą Aspose.PDF?**  
+Tak, możesz tworzyć hiperłącza do stron internetowych i innych plików PDF.
+
+**Jak radzić sobie z wyjątkami podczas pracy z plikami PDF w Aspose.PDF?**  
+Użyj bloków try-catch do zarządzania błędami związanymi z dostępem do plików lub nieprawidłowymi parametrami.
+
+**Czy można dostosować wygląd linków w pliku PDF?**  
+Tak, możesz modyfikować kolory i style linków, korzystając z dodatkowych opcji konfiguracji.
+
+**Jakie są najczęstsze problemy przy tworzeniu łączy do dokumentów w Aspose.PDF?**  
+Do typowych problemów zaliczają się nieprawidłowe wymiary prostokątów i błędy ścieżki.
 
 ## Zasoby
 W celu dalszych badań i uzyskania szczegółowej dokumentacji:

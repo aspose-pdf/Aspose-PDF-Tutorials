@@ -130,20 +130,21 @@ Sie haben nun gelernt, wie Sie die Farben von Linktexten in PDF-Dateien mit Aspo
 Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.PDF zu erkunden, wie z. B. Formularmanipulation oder digitale Signaturen, um die Fähigkeiten Ihrer Anwendung weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist die Hauptfunktion von Aspose.PDF für .NET?**
-   - Es ermöglicht Entwicklern, PDF-Dateien in ihren Anwendungen zu erstellen, zu ändern und zu bearbeiten.
 
-2. **Kann ich die Textfarbe in anderen Teilen einer PDF-Datei ändern?**
-   - Ja, ähnliche Methoden können verwendet werden, um die Farbe eines beliebigen Textes durch Identifizierung seines Standorts zu aktualisieren.
+**Was ist die Hauptfunktion von Aspose.PDF für .NET?**  
+Es ermöglicht Entwicklern, PDF-Dateien in ihren Anwendungen zu erstellen, zu ändern und zu bearbeiten.
 
-3. **Was ist, wenn mein Dokument mehrere Seiten mit Links enthält?**
-   - Sie müssen jede Seite durchlaufen und dieselbe Logik wie gezeigt anwenden.
+**Kann ich die Textfarbe in anderen Teilen einer PDF-Datei ändern?**  
+Ja, ähnliche Methoden können verwendet werden, um die Farbe eines beliebigen Textes durch Identifizierung seines Standorts zu aktualisieren.
 
-4. **Wie verwalte ich Lizenzen für die kommerzielle Nutzung?**
-   - Besuchen [Asposes Einkaufsportal](https://purchase.aspose.com/buy) für Lizenzierungsoptionen.
+**Was ist, wenn mein Dokument mehrere Seiten mit Links enthält?**  
+Sie müssen jede Seite durchlaufen und dieselbe Logik wie gezeigt anwenden.
 
-5. **Welche Probleme treten häufig beim Aktualisieren der Linkfarben auf?**
-   - Stellen Sie sicher, dass Ihr Suchbereich richtig eingestellt ist und Anmerkungen genau identifiziert werden, um fehlende Textfragmente zu vermeiden.
+**Wie verwalte ich Lizenzen für die kommerzielle Nutzung?**  
+Besuchen [Asposes Einkaufsportal](https://purchase.aspose.com/buy) für Lizenzierungsoptionen.
+
+**Welche Probleme treten häufig beim Aktualisieren der Linkfarben auf?**  
+Stellen Sie sicher, dass Ihr Suchbereich richtig eingestellt ist und Anmerkungen genau identifiziert werden, um fehlende Textfragmente zu vermeiden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

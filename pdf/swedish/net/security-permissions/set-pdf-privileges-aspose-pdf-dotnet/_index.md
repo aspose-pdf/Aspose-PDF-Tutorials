@@ -170,20 +170,20 @@ Redo att omsätta dina nya färdigheter i praktiken? Implementera den här lösn
 
 ## FAQ-sektion
 
-1. **Vad är det primära syftet med att ställa in PDF-behörigheter?**
-   Att ställa in PDF-behörigheter hjälper till att kontrollera användaråtgärder och skydda dokumentets integritet och konfidentialitet.
+**Vad är det primära syftet med att ställa in PDF-behörigheter?**  
+Att ställa in PDF-behörigheter hjälper till att kontrollera användaråtgärder och skydda dokumentets integritet och konfidentialitet.
 
-2. **Kan jag ställa in flera behörigheter samtidigt?**
-   Ja, du kan konfigurera olika behörigheter som utskrift, kopiering och ändring samtidigt med hjälp av `DocumentPrivilege`.
+**Kan jag ställa in flera behörigheter samtidigt?**  
+Ja, du kan konfigurera olika behörigheter som utskrift, kopiering och ändring samtidigt med hjälp av `DocumentPrivilege`.
 
-3. **Hur hanterar jag fel i behörighetsinställningar?**
-   Se till att rätt metodsekvens följs: bind PDF-filen först och ange sedan behörigheter.
+**Hur hanterar jag fel i behörighetsinställningar?**  
+Se till att rätt metodsekvens följs: bind PDF-filen först och ange sedan behörigheter.
 
-4. **Är Aspose.PDF för .NET lämpligt för storskalig dokumentbehandling?**
-   Ja, med lämpliga prestandaoptimeringstekniker som batchbehandling och effektiv minneshantering.
+**Är Aspose.PDF för .NET lämpligt för storskalig dokumentbehandling?**  
+Ja, med lämpliga prestandaoptimeringstekniker som batchbehandling och effektiv minneshantering.
 
-5. **Var kan jag hitta mer avancerade funktioner i Aspose.PDF?**
-   Kolla in [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/) för detaljerade guider om kryptering, formulärhantering och andra avancerade funktioner.
+**Var kan jag hitta mer avancerade funktioner i Aspose.PDF?**  
+Kolla in [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/) för detaljerade guider om kryptering, formulärhantering och andra avancerade funktioner.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

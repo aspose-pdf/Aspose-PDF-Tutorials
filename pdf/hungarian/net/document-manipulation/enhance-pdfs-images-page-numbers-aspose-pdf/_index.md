@@ -147,16 +147,20 @@ Ezzel az oktatóanyaggal most már megtudhatja, hogyan adhat hozzá képeket és
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat.
-2. **Hozzáadhatok több képet egy PDF fejlécéhez?**
-   - Igen, egyszerűen hozzon létre továbbiakat `Image` tárgyakat, és add hozzá őket a `header.Paragraphs`.
-3. **Mi van, ha a képfájlom elérési útja helytelen?**
-   - Győződjön meg arról, hogy a megadott elérési út helyes és elérhető az alkalmazás futási környezetéből.
-4. **Hogyan biztosíthatom, hogy az oldalszámok dinamikusan frissüljenek az összes oldalon?**
-   - A `$p of $P` szintaxis a `TextFragment` biztosítja az egyes oldalak dinamikus frissítését.
-5. **Lehetséges az oldalszámozás szövegének betűméretét és méretét megváltoztatni?**
-   - Igen, szabd testre a `TextFragment` különböző betűtípusokkal és méretekkel olyan tulajdonságok használatával, mint `txt.TextState.FontSize`.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat.
+
+**Hozzáadhatok több képet egy PDF fejlécéhez?**  
+Igen, egyszerűen hozzon létre továbbiakat `Image` tárgyakat, és add hozzá őket a `header.Paragraphs`.
+
+**Mi van, ha a képfájlom elérési útja helytelen?**  
+Győződjön meg arról, hogy a megadott elérési út helyes és elérhető az alkalmazás futási környezetéből.
+
+**Hogyan biztosíthatom, hogy az oldalszámok dinamikusan frissüljenek az összes oldalon?**  
+A `$p of $P` szintaxis a `TextFragment` biztosítja az egyes oldalak dinamikus frissítését.
+
+**Lehetséges az oldalszámozás szövegének betűméretét és méretét megváltoztatni?**  
+Igen, szabd testre a `TextFragment` különböző betűtípusokkal és méretekkel olyan tulajdonságok használatával, mint `txt.TextState.FontSize`.
 
 ## Erőforrás
 

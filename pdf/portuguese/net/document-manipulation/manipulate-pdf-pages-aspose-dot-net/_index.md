@@ -159,20 +159,20 @@ Agora você domina técnicas essenciais para manipular PDFs usando o Aspose.PDF 
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.PDF para .NET em aplicativos comerciais?**
-   - Sim, você pode usá-lo sob uma licença adquirida para fins comerciais.
+**Posso usar o Aspose.PDF para .NET em aplicativos comerciais?**  
+Sim, você pode usá-lo sob uma licença adquirida para fins comerciais.
 
-2. **Existe um limite para o número de páginas que posso manipular ao mesmo tempo?**
-   - Não há limite inerente à biblioteca em si; as restrições dependem da memória e do poder de processamento do seu sistema.
+**Existe um limite para o número de páginas que posso manipular ao mesmo tempo?**  
+Não há limite inerente à biblioteca em si; as restrições dependem da memória e do poder de processamento do seu sistema.
 
-3. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Use o suporte de fluxo do Aspose.PDF para manipular documentos maiores sem carregá-los totalmente na memória.
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Use o suporte de fluxo do Aspose.PDF para manipular documentos maiores sem carregá-los totalmente na memória.
 
-4. **O que devo fazer se meu aplicativo travar durante a edição de um PDF?**
-   - Certifique-se de que está usando a versão mais recente da biblioteca e verifique os recursos do sistema. Consulte o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para questões específicas.
+**O que devo fazer se meu aplicativo travar durante a edição de um PDF?**  
+Certifique-se de que está usando a versão mais recente da biblioteca e verifique os recursos do sistema. Consulte o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para questões específicas.
 
-5. **O Aspose.PDF pode ser integrado com outras estruturas .NET ou linguagens como VB.NET?**
-   - Sim, ele é compatível com diferentes versões do .NET e pode ser usado com o VB.NET por meio de adaptações de sintaxe semelhantes.
+**O Aspose.PDF pode ser integrado com outras estruturas .NET ou linguagens como VB.NET?**  
+Sim, ele é compatível com diferentes versões do .NET e pode ser usado com o VB.NET por meio de adaptações de sintaxe semelhantes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

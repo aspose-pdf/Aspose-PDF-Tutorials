@@ -152,16 +152,20 @@ Duik gerust dieper in de documentatie en ontdek nog meer functionaliteiten die A
 
 ## FAQ-sectie
 
-1. **Wat is een PostScript-bestand?**
-   - Een PS-bestand wordt gebruikt voor het afdrukken van documenten van hoge kwaliteit op printers die dit formaat ondersteunen.
-2. **Kan ik meerdere pagina's tegelijk converteren?**
-   - Ja, ingesteld `printerSettings.Copies` naar het aantal pagina's dat u wilt verwerken.
-3. **Hoe zorg ik ervoor dat mijn printer compatibel is?**
-   - Controleer of het door u opgegeven printerstuurprogramma is geïnstalleerd en door uw besturingssysteem wordt ondersteund.
-4. **Wat moet ik doen als er een foutmelding verschijnt tijdens de conversie?**
-   - Controleer bestandspaden, machtigingen en zorg dat alle afhankelijkheden correct zijn ingesteld.
-5. **Is Aspose.PDF gratis te gebruiken?**
-   - U kunt een gratis proefversie voor testdoeleinden downloaden van de [Aspose-website](https://releases.aspose.com/pdf/net/).
+**Wat is een PostScript-bestand?**  
+Een PS-bestand wordt gebruikt voor het afdrukken van documenten van hoge kwaliteit op printers die dit formaat ondersteunen.
+
+**Kan ik meerdere pagina's tegelijk converteren?**  
+Ja, ingesteld `printerSettings.Copies` naar het aantal pagina's dat u wilt verwerken.
+
+**Hoe zorg ik ervoor dat mijn printer compatibel is?**  
+Controleer of het door u opgegeven printerstuurprogramma is geïnstalleerd en door uw besturingssysteem wordt ondersteund.
+
+**Wat moet ik doen als er een foutmelding verschijnt tijdens de conversie?**  
+Controleer bestandspaden, machtigingen en zorg dat alle afhankelijkheden correct zijn ingesteld.
+
+**Is Aspose.PDF gratis te gebruiken?**  
+U kunt een gratis proefversie voor testdoeleinden downloaden van de [Aspose-website](https://releases.aspose.com/pdf/net/).
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -132,16 +132,21 @@ Neste guia, você aprendeu a recuperar contagens de páginas de documentos PDF u
 **Próximos passos:** Explore mais recursos do Aspose.PDF mergulhando em seus [documentação](https://reference.aspose.com/pdf/java/). Tente integrar outras funcionalidades de manipulação de PDF para melhorar os recursos do seu aplicativo.
 ## Seção de perguntas frequentes
 
-1. **Qual é o objetivo principal de recuperar contagens de páginas em PDFs?**
-   - Gerenciar e organizar documentos de forma eficaz com base no comprimento ou volume de conteúdo.
-2. **Posso usar o Aspose.PDF para Java sem uma licença?**
-   - Sim, você pode experimentar com uma avaliação gratuita, mas os recursos estão limitados.
-3. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Use o processamento em lote e otimize o uso de memória fechando documentos após o uso.
-4. **Existe alguma limitação quanto ao número de páginas que posso processar?**
-   - O Aspose.PDF foi projetado para lidar com documentos extensos, mas sempre monitora o desempenho de operações de larga escala.
-5. **Esta biblioteca pode ser usada em um projeto comercial?**
-   - Sim, mas certifique-se de ter uma licença apropriada se seu caso de uso exigir acesso total aos recursos.
+**Qual é o objetivo principal de recuperar contagens de páginas em PDFs?**  
+Gerenciar e organizar documentos de forma eficaz com base no comprimento ou volume de conteúdo.
+
+**Posso usar o Aspose.PDF para Java sem uma licença?**  
+Sim, você pode experimentar com uma avaliação gratuita, mas os recursos estão limitados.
+
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Use o processamento em lote e otimize o uso de memória fechando documentos após o uso.
+
+**Existe alguma limitação quanto ao número de páginas que posso processar?**  
+O Aspose.PDF foi projetado para lidar com documentos extensos, mas sempre monitora o desempenho de operações de larga escala.
+
+**Esta biblioteca pode ser usada em um projeto comercial?**  
+Sim, mas certifique-se de ter uma licença apropriada se seu caso de uso exigir acesso total aos recursos.
+
 ## Recursos
 
 - **Documentação:** [Documentação Java do Aspose PDF](https://reference.aspose.com/pdf/java/)

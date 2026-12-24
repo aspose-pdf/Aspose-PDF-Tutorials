@@ -155,20 +155,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.PDF for Jav
 
 ## GYIK szekció
 
-1. **Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**
-   - Az Aspose.PDF kiterjedt API-ját használva programozottan kommunikálhat PDF-ekkel a meglévő rendszerarchitektúráján belül.
+**Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**  
+Az Aspose.PDF kiterjedt API-ját használva programozottan kommunikálhat PDF-ekkel a meglévő rendszerarchitektúráján belül.
 
-2. **Automatizálhatom a PDF optimalizálási feladatokat?**
-   - Igen, ezeket a feladatokat szkriptelheti és ütemezheti a Java párhuzamossági segédprogramjaival vagy külső ütemezőeszközökkel.
+**Automatizálhatom a PDF optimalizálási feladatokat?**  
+Igen, ezeket a feladatokat szkriptelheti és ütemezheti a Java párhuzamossági segédprogramjaival vagy külső ütemezőeszközökkel.
 
-3. **Milyen korlátai vannak az ingyenes próbalicencnek?**
-   - Az ingyenes próbaverzió korlátozásokkal rendelkezhet a fájlméretre vagy a feldolgozható dokumentumok számára vonatkozóan; a részletekért lásd az Aspose licencdokumentációját.
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
+Az ingyenes próbaverzió korlátozásokkal rendelkezhet a fájlméretre vagy a feldolgozható dokumentumok számára vonatkozóan; a részletekért lásd az Aspose licencdokumentációját.
 
-4. **Hogyan kezelhetek nagyon nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Fontold meg a darabokban történő feldolgozásukat, különösen memóriaigényes feladatok, például képtömörítés esetén.
+**Hogyan kezelhetek nagyon nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Fontold meg a darabokban történő feldolgozásukat, különösen memóriaigényes feladatok, például képtömörítés esetén.
 
-5. **Hol találom az Aspose.PDF további, haladóbb funkcióit?**
-   - Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/pdf/java/) a képességek és példák átfogó listájáért.
+**Hol találom az Aspose.PDF további, haladóbb funkcióit?**  
+Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/pdf/java/) a képességek és példák átfogó listájáért.
 
 ## Erőforrás
 

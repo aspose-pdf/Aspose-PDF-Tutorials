@@ -142,16 +142,20 @@ Hãy bắt đầu tự động hóa quy trình làm việc PDF của bạn bằn
 
 ## Phần Câu hỏi thường gặp
 
-1. **FormEditor trong Aspose.PDF là gì?**
-   - Đây là đối tượng cho phép thao tác các trường biểu mẫu trong tài liệu PDF.
-2. **Tôi có thể sao chép nhiều trường văn bản cùng lúc bằng Aspose.PDF không?**
-   - Có, bằng cách gọi `CopyOuterField` nhiều lần cho các tên trường và chỉ mục khác nhau.
-3. **Tôi phải xử lý lỗi như thế nào khi sao chép các trường?**
-   - Triển khai các khối try-catch để quản lý các ngoại lệ trong quá trình xử lý tệp.
-4. **Có giới hạn về kích thước của tệp PDF có thể xử lý không?**
-   - Nhìn chung, Aspose.PDF có thể xử lý các tệp lớn một cách hiệu quả; tuy nhiên, quản lý bộ nhớ là chìa khóa đối với các tài liệu cực lớn.
-5. **Tôi có thể sử dụng Aspose.PDF bằng các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện cho Java, C++ và nhiều hơn nữa. Kiểm tra [tài liệu](https://reference.aspose.com/pdf/net/) để biết thêm chi tiết.
+**FormEditor trong Aspose.PDF là gì?**  
+Đây là đối tượng cho phép thao tác các trường biểu mẫu trong tài liệu PDF.
+
+**Tôi có thể sao chép nhiều trường văn bản cùng lúc bằng Aspose.PDF không?**  
+Có, bằng cách gọi `CopyOuterField` nhiều lần cho các tên trường và chỉ mục khác nhau.
+
+**Tôi phải xử lý lỗi như thế nào khi sao chép các trường?**  
+Triển khai các khối try-catch để quản lý các ngoại lệ trong quá trình xử lý tệp.
+
+**Có giới hạn về kích thước của tệp PDF có thể xử lý không?**  
+Nhìn chung, Aspose.PDF có thể xử lý các tệp lớn một cách hiệu quả; tuy nhiên, quản lý bộ nhớ là chìa khóa đối với các tài liệu cực lớn.
+
+**Tôi có thể sử dụng Aspose.PDF bằng các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện cho Java, C++ và nhiều hơn nữa. Kiểm tra [tài liệu](https://reference.aspose.com/pdf/net/) để biết thêm chi tiết.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).

@@ -132,16 +132,20 @@ Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari fitur lain Aspo
 
 ## Bagian FAQ
 
-1. **Apa tujuan memeriksa bidang yang diperlukan dalam PDF?**
-   - Memastikan semua informasi yang diperlukan disediakan sebelum penyerahan formulir.
-2. **Dapatkah saya menggunakan Aspose.PDF dengan versi .NET apa pun?**
-   - Ya, ia mendukung beberapa versi termasuk .NET Framework dan .NET Core/5+.
-3. **Bagaimana cara menangani kesalahan saat memuat dokumen PDF?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dengan baik selama operasi file.
-4. **Apakah ada batasan jumlah bidang yang dapat diperiksa?**
-   - Tidak, Anda dapat mencentang sebanyak mungkin bidang yang ada pada formulir PDF Anda.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF untuk .NET?**
-   - Jelajahi [dokumentasi resmi](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
+**Apa tujuan memeriksa bidang yang diperlukan dalam PDF?**  
+Memastikan semua informasi yang diperlukan disediakan sebelum penyerahan formulir.
+
+**Dapatkah saya menggunakan Aspose.PDF dengan versi .NET apa pun?**  
+Ya, ia mendukung beberapa versi termasuk .NET Framework dan .NET Core/5+.
+
+**Bagaimana cara menangani kesalahan saat memuat dokumen PDF?**  
+Gunakan blok try-catch untuk mengelola pengecualian dengan baik selama operasi file.
+
+**Apakah ada batasan jumlah bidang yang dapat diperiksa?**  
+Tidak, Anda dapat mencentang sebanyak mungkin bidang yang ada pada formulir PDF Anda.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF untuk .NET?**  
+Jelajahi [dokumentasi resmi](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/pdf/net/

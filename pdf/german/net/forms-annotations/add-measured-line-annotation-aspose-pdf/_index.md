@@ -163,20 +163,20 @@ Entdecken Sie weitere von Aspose.PDF .NET angebotene Funktionen, wie z. B. Texta
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Sie können die .NET-CLI, die Package Manager-Konsole oder die NuGet Package Manager-Benutzeroberfläche verwenden, um Aspose.PDF zu Ihrem Projekt hinzuzufügen.
+**Wie installiere ich Aspose.PDF für .NET?**  
+Sie können die .NET-CLI, die Package Manager-Konsole oder die NuGet Package Manager-Benutzeroberfläche verwenden, um Aspose.PDF zu Ihrem Projekt hinzuzufügen.
 
-2. **Kann ich die Maßeinheit in der Anmerkung ändern?**
-   - Ja, ändern Sie die `UnitLabel` Eigentum der `Measure.NumberFormat` Objekt, um verschiedene Einheiten wie Zoll (`"in"`), Zentimeter (`"cm"`), usw.
+**Kann ich die Maßeinheit in der Anmerkung ändern?**  
+Ja, ändern Sie die `UnitLabel` Eigentum der `Measure.NumberFormat` Objekt, um verschiedene Einheiten wie Zoll (`"in"`), Zentimeter (`"cm"`), usw.
 
-3. **Was passiert, wenn mein Dokument nicht richtig geladen wird?**
-   - Überprüfen Sie Ihren Dateipfad und stellen Sie sicher, dass Aspose.PDF ordnungsgemäß in Ihrem Projekt installiert ist.
+**Was passiert, wenn mein Dokument nicht richtig geladen wird?**  
+Überprüfen Sie Ihren Dateipfad und stellen Sie sicher, dass Aspose.PDF ordnungsgemäß in Ihrem Projekt installiert ist.
 
-4. **Wie passe ich den Linienstil von Anmerkungen an?**
-   - Verwenden Sie Eigenschaften wie `StartingStyle` Und `EndingStyle` um anzupassen, wie Linien an ihren Endpunkten angezeigt werden.
+**Wie passe ich den Linienstil von Anmerkungen an?**  
+Verwenden Sie Eigenschaften wie `StartingStyle` Und `EndingStyle` um anzupassen, wie Linien an ihren Endpunkten angezeigt werden.
 
-5. **Gibt es eine Möglichkeit, Änderungen vor dem Speichern der PDF-Datei in der Vorschau anzuzeigen?**
-   - Aspose.PDF verfügt nicht über eine integrierte Vorschaufunktion, Sie können jedoch Zwischenversionen zu Testzwecken speichern.
+**Gibt es eine Möglichkeit, Änderungen vor dem Speichern der PDF-Datei in der Vorschau anzuzeigen?**  
+Aspose.PDF verfügt nicht über eine integrierte Vorschaufunktion, Sie können jedoch Zwischenversionen zu Testzwecken speichern.
 
 ## Ressourcen
 

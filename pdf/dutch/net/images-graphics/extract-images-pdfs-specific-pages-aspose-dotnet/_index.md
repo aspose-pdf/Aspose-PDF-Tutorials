@@ -136,16 +136,21 @@ In deze tutorial heb je geleerd hoe je afbeeldingen uit specifieke pagina's in e
 Neem gerust contact op met de communityforums als je problemen ondervindt of vragen hebt. Veel plezier met coderen!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote PDF-bestanden?**
-   - Maak gebruik van geheugenbeheertechnieken en overweeg om taken over meerdere threads te verdelen.
-2. **Kan ik afbeeldingen van alle pagina's in één keer extraheren?**
-   - Ja, door de `StartPage` En `EndPage` eigenschappen om het door u gewenste bereik te dekken.
-3. **In welke formaten kunnen geëxtraheerde afbeeldingen worden opgeslagen?**
-   - Hoewel het voorbeeld wordt opgeslagen als JPEG, ondersteunt Aspose.PDF verschillende afbeeldingsformaten, zoals PNG en BMP.
-4. **Is er een gratis versie van Aspose.PDF voor .NET?**
-   - Ja, met beperkingen. Mogelijk moet u een licentie aanschaffen voor volledige functionaliteit.
-5. **Hoe los ik problemen met extractie op?**
-   - Controleer de foutmeldingen in uw console of logboeken, zorg dat het PDF-bestand niet beschadigd is en dat de paden correct zijn ingesteld.
+
+**Hoe ga ik om met grote PDF-bestanden?**  
+Maak gebruik van geheugenbeheertechnieken en overweeg om taken over meerdere threads te verdelen.
+
+**Kan ik afbeeldingen van alle pagina's in één keer extraheren?**  
+Ja, door de `StartPage` En `EndPage` eigenschappen om het door u gewenste bereik te dekken.
+
+**In welke formaten kunnen geëxtraheerde afbeeldingen worden opgeslagen?**  
+Hoewel het voorbeeld wordt opgeslagen als JPEG, ondersteunt Aspose.PDF verschillende afbeeldingsformaten, zoals PNG en BMP.
+
+**Is er een gratis versie van Aspose.PDF voor .NET?**  
+Ja, met beperkingen. Mogelijk moet u een licentie aanschaffen voor volledige functionaliteit.
+
+**Hoe los ik problemen met extractie op?**  
+Controleer de foutmeldingen in uw console of logboeken, zorg dat het PDF-bestand niet beschadigd is en dat de paden correct zijn ingesteld.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

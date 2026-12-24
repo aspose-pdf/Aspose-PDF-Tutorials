@@ -148,20 +148,20 @@ image.Save(dataDir + "image_out.jpg");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF for .NET？**
-   - 一個強大的庫，支援在 .NET 應用程式中進行高級 PDF 操作。
+**什麼是 Aspose.PDF for .NET？**  
+一個強大的庫，支援在 .NET 應用程式中進行高級 PDF 操作。
 
-2. **我可以在 Linux 上使用 Aspose.PDF 嗎？**
-   - 是的，Aspose.PDF 支援 .NET Core，使其與 Linux 環境相容。
+**我可以在 Linux 上使用 Aspose.PDF 嗎？**  
+是的，Aspose.PDF 支援 .NET Core，使其與 Linux 環境相容。
 
-3. **如何有效率地處理大型 PDF 檔案？**
-   - 使用記憶體高效的方法和批次來有效地管理資源使用情況。
+**如何有效率地處理大型 PDF 檔案？**  
+使用記憶體高效的方法和批次來有效地管理資源使用情況。
 
-4. **是否支援多頁印章提取？**
-   - 是的，使用以下方法遍歷每個頁面 `GetStamps` 從多頁中提取印章。
+**是否支援多頁印章提取？**  
+是的，使用以下方法遍歷每個頁面 `GetStamps` 從多頁中提取印章。
 
-5. **擷取的影像可以儲存為哪些格式？**
-   - Aspose.PDF 支援各種影像格式，如 JPEG、PNG 和 BMP。
+**擷取的影像可以儲存為哪些格式？**  
+Aspose.PDF 支援各種影像格式，如 JPEG、PNG 和 BMP。
 
 ## 資源
 

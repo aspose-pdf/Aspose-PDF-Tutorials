@@ -153,16 +153,21 @@ Megtanultad, hogyan hozhatsz létre és validálhatsz címkézett PDF dokumentum
 Fedezze fel az Aspose.PDF speciális funkcióit, vagy integrálja ezeket a funkciókat nagyobb alkalmazásokba.
 
 ## GYIK szekció
-1. **Mi az a címkézett PDF?**
-   - A címkézett PDF metaadatokat tartalmaz, amelyek leírják a szerkezetet és az elemeket, segítve az akadálymentesítési eszközöket, például a képernyőolvasókat.
-2. **Hogyan biztosíthatom, hogy a PDF-fájljaim akadálymentesek legyenek?**
-   - Az Aspose.PDF segítségével strukturált dokumentumokat hozhat létre címkékkel, és ellenőrizheti azok megfelelőségét a PDF/UA szabványok használatával.
-3. **Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**
-   - Igen, de nagy fájlok feldolgozásakor mindig vegye figyelembe a memóriakezelési gyakorlatokat.
-4. **Mi van, ha a dokumentumom az ellenőrzés után sem felel meg az előírásoknak?**
-   - Tekintse át az érvényesítés során generált naplófájlt, hogy azonosítsa a nem megfelelő elemeket, és ennek megfelelően módosítsa a dokumentumot.
-5. **Az Aspose.PDF támogatja az angolon kívül más nyelveket is?**
-   - Igen, különféle nyelvi attribútumok beállítása a következővel: `SetLanguage` módszer, amely támogatja a nemzetközi akadálymentesítési szabványokat.
+
+**Mi az a címkézett PDF?**  
+A címkézett PDF metaadatokat tartalmaz, amelyek leírják a szerkezetet és az elemeket, segítve az akadálymentesítési eszközöket, például a képernyőolvasókat.
+
+**Hogyan biztosíthatom, hogy a PDF-fájljaim akadálymentesek legyenek?**  
+Az Aspose.PDF segítségével strukturált dokumentumokat hozhat létre címkékkel, és ellenőrizheti azok megfelelőségét a PDF/UA szabványok használatával.
+
+**Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**  
+Igen, de nagy fájlok feldolgozásakor mindig vegye figyelembe a memóriakezelési gyakorlatokat.
+
+**Mi van, ha a dokumentumom az ellenőrzés után sem felel meg az előírásoknak?**  
+Tekintse át az érvényesítés során generált naplófájlt, hogy azonosítsa a nem megfelelő elemeket, és ennek megfelelően módosítsa a dokumentumot.
+
+**Az Aspose.PDF támogatja az angolon kívül más nyelveket is?**  
+Igen, különféle nyelvi attribútumok beállítása a következővel: `SetLanguage` módszer, amely támogatja a nemzetközi akadálymentesítési szabványokat.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Door deze handleiding te volgen, kunt u het kopiëren van velden in PDF-documenten automatiseren met Aspose.PDF en C#. Dit bespaart tijd en zorgt voor nauwkeurigheid en consistentie bij documentverwerkingstaken. Ontdek meer functies van Aspose.PDF, zoals tekstextractie of digitale ondertekening, om uw mogelijkheden verder te vergroten!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik NuGet Package Manager: zoek naar "Aspose.PDF" en klik op Installeren.
-2. **Kan ik Aspose.PDF zonder licentie gebruiken?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor volledige functionaliteit.
-3. **Wat gebeurt er als het te kopiëren veld niet bestaat?**
-   - De bewerking zal mislukken. Controleer of de veldnamen correct zijn voordat u gaat kopiëren.
-4. **Is het mogelijk om velden tussen verschillende PDF's te kopiëren?**
-   - Ja, door zowel de bron- als de doeldocumenten te openen met `FormEditor`.
-5. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Verwerk pagina's stapsgewijs en maak gebruik van geheugenbeheertechnieken, zoals het verwijderen van streams na gebruik.
+
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik NuGet Package Manager: zoek naar "Aspose.PDF" en klik op Installeren.
+
+**Kan ik Aspose.PDF zonder licentie gebruiken?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor volledige functionaliteit.
+
+**Wat gebeurt er als het te kopiëren veld niet bestaat?**  
+De bewerking zal mislukken. Controleer of de veldnamen correct zijn voordat u gaat kopiëren.
+
+**Is het mogelijk om velden tussen verschillende PDF's te kopiëren?**  
+Ja, door zowel de bron- als de doeldocumenten te openen met `FormEditor`.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Verwerk pagina's stapsgewijs en maak gebruik van geheugenbeheertechnieken, zoals het verwijderen van streams na gebruik.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

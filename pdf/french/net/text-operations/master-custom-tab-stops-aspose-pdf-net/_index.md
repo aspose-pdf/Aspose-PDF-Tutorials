@@ -161,20 +161,20 @@ Les prochaines étapes pourraient inclure l’exploration d’autres fonctionnal
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un taquet de tabulation ?**
-   - Une tabulation définit où l'alignement du texte change, permettant des mises en page organisées dans les documents.
+**Qu'est-ce qu'un taquet de tabulation ?**  
+Une tabulation définit où l'alignement du texte change, permettant des mises en page organisées dans les documents.
 
-2. **Comment puis-je modifier le type de leader d'un taquet de tabulation ?**
-   - Modifier le `LeaderType` propriété de votre `TabStop` objet à choisir entre des lignes de repère pleines, en tirets ou en points.
+**Comment puis-je modifier le type de leader d'un taquet de tabulation ?**  
+Modifier le `LeaderType` propriété de votre `TabStop` objet à choisir entre des lignes de repère pleines, en tirets ou en points.
 
-3. **Puis-je utiliser des tabulations personnalisées dans des fichiers PDF existants ?**
-   - Oui, vous pouvez modifier les fichiers PDF existants en les ouvrant avec Aspose.PDF et en appliquant des tabulations selon vos besoins.
+**Puis-je utiliser des tabulations personnalisées dans des fichiers PDF existants ?**  
+Oui, vous pouvez modifier les fichiers PDF existants en les ouvrant avec Aspose.PDF et en appliquant des tabulations selon vos besoins.
 
-4. **Quels sont les avantages de l’utilisation d’Aspose.PDF pour .NET ?**
-   - Aspose.PDF offre des fonctionnalités robustes pour créer, manipuler et gérer des documents PDF par programmation.
+**Quels sont les avantages de l’utilisation d’Aspose.PDF pour .NET ?**  
+Aspose.PDF offre des fonctionnalités robustes pour créer, manipuler et gérer des documents PDF par programmation.
 
-5. **Comment résoudre les problèmes liés aux taquets de tabulation personnalisés ?**
-   - Vérifiez votre code pour les types d'alignement et les paramètres de leader corrects ; assurez-vous d'ajouter des segments de manière appropriée si vous utilisez des tabulations conditionnelles.
+**Comment résoudre les problèmes liés aux taquets de tabulation personnalisés ?**  
+Vérifiez votre code pour les types d'alignement et les paramètres de leader corrects ; assurez-vous d'ajouter des segments de manière appropriée si vous utilisez des tabulations conditionnelles.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

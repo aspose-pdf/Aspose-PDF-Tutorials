@@ -163,16 +163,21 @@ Este tutorial oferece um guia passo a passo para converter arquivos PDF para os 
 Para uma exploração mais aprofundada, considere se aprofundar nos recursos do Aspose.PDF e integrar esses recursos com outros aplicativos ou serviços que você possa usar.
 
 ## Seção de perguntas frequentes
-1. **Quais são os principais benefícios de usar o Aspose.PDF para .NET?**
-   - Ele oferece uma ampla gama de opções de manipulação de PDF, incluindo conversão para vários formatos.
-2. **Posso converter PDFs protegidos por senha usando o Aspose.PDF?**
-   - Sim, desde que você tenha as permissões e senhas necessárias.
-3. **Como lidar com arquivos grandes durante a conversão?**
-   - Use técnicas de gerenciamento de memória ou de processamento em lote para otimizar o desempenho.
-4. **Há suporte para converter imagens de um PDF para DOCX?**
-   - Sim, o Aspose.PDF mantém a integridade da imagem nas conversões.
-5. **E se meu arquivo DOC/DOCX convertido não mantiver a formatação?**
-   - Ajuste o `DocSaveOptions` parâmetros para melhor corresponder ao layout do seu documento de origem.
+
+**Quais são os principais benefícios de usar o Aspose.PDF para .NET?**  
+Ele oferece uma ampla gama de opções de manipulação de PDF, incluindo conversão para vários formatos.
+
+**Posso converter PDFs protegidos por senha usando o Aspose.PDF?**  
+Sim, desde que você tenha as permissões e senhas necessárias.
+
+**Como lidar com arquivos grandes durante a conversão?**  
+Use técnicas de gerenciamento de memória ou de processamento em lote para otimizar o desempenho.
+
+**Há suporte para converter imagens de um PDF para DOCX?**  
+Sim, o Aspose.PDF mantém a integridade da imagem nas conversões.
+
+**E se meu arquivo DOC/DOCX convertido não mantiver a formatação?**  
+Ajuste o `DocSaveOptions` parâmetros para melhor corresponder ao layout do seu documento de origem.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

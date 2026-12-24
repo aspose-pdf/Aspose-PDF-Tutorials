@@ -146,16 +146,20 @@ következő lépések magukban foglalhatják ezen funkciók integrálását nagy
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF?**
-   - Az Aspose.PDF egy átfogó könyvtár PDF fájlok Java nyelven történő feldolgozásához, amely robusztus funkciókat kínál dokumentumok létrehozásához és kezeléséhez.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt a projektemhez?**
-   - Add hozzá a függőséget a Maven vagy Gradle build fájlodhoz az ebben az útmutatóban látható módon.
-3. **Ki tudok nyerni képeket nem aláírás mezőkből?**
-   - Ez az oktatóanyag az aláírásmezőkre összpontosít, de hasonló metódusokat más mezőtípusokhoz is adaptálhat további logikával.
-4. **Vannak-e korlátozások az Aspose.PDF ingyenes próbaverziójának használatára vonatkozóan?**
-   - Az ingyenes próbaverzió teljes hozzáférést biztosít a könyvtár funkcióihoz, amelyet csak a dokumentumokban megjelenő értékelő üzenetek korlátoznak.
-5. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Fontolja meg a darabokban történő feldolgozást, és gondoskodjon a megfelelő erőforrás-gazdálkodási gyakorlatok betartásáról.
+**Mi az Aspose.PDF?**  
+Az Aspose.PDF egy átfogó könyvtár PDF fájlok Java nyelven történő feldolgozásához, amely robusztus funkciókat kínál dokumentumok létrehozásához és kezeléséhez.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt a projektemhez?**  
+Add hozzá a függőséget a Maven vagy Gradle build fájlodhoz az ebben az útmutatóban látható módon.
+
+**Ki tudok nyerni képeket nem aláírás mezőkből?**  
+Ez az oktatóanyag az aláírásmezőkre összpontosít, de hasonló metódusokat más mezőtípusokhoz is adaptálhat további logikával.
+
+**Vannak-e korlátozások az Aspose.PDF ingyenes próbaverziójának használatára vonatkozóan?**  
+Az ingyenes próbaverzió teljes hozzáférést biztosít a könyvtár funkcióihoz, amelyet csak a dokumentumokban megjelenő értékelő üzenetek korlátoznak.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Fontolja meg a darabokban történő feldolgozást, és gondoskodjon a megfelelő erőforrás-gazdálkodási gyakorlatok betartásáról.
 
 ## Erőforrás
 - [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/)

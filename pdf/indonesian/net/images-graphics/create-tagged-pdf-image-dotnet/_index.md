@@ -127,16 +127,21 @@ Anda kini telah mempelajari cara membuat PDF bertag dengan gambar tertanam mengg
 Jelajahi fitur tambahan Aspose.PDF, seperti memanipulasi dokumen yang ada atau mengonversi antarformat.
 
 ## Bagian FAQ
-1. **Apa itu PDF yang diberi tag?**
-   - PDF yang diberi tag menyediakan informasi struktural yang membantu pembaca layar dalam menafsirkan konten dokumen secara akurat.
-2. **Mengapa menggunakan gambar beresolusi tinggi dalam PDF?**
-   - Gambar beresolusi tinggi memastikan kejelasan dan detail, yang sangat penting untuk aksesibilitas dan kualitas.
-3. **Bisakah saya menyesuaikan tag di PDF saya?**
-   - Ya, Anda dapat menetapkan tag khusus ke berbagai elemen dalam PDF Anda untuk memberikan lebih banyak konteks.
-4. **Apa keuntungan menggunakan Aspose.PDF?**
-   - Aspose.PDF menyederhanakan pembuatan, manipulasi, dan konversi PDF dengan fokus pada aksesibilitas dan kinerja.
-5. **Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**
-   - Anda dapat memulai dengan uji coba gratis atau mengajukan lisensi sementara untuk menjelajahi kemampuan lengkap Aspose.PDF.
+
+**Apa itu PDF yang diberi tag?**  
+PDF yang diberi tag menyediakan informasi struktural yang membantu pembaca layar dalam menafsirkan konten dokumen secara akurat.
+
+**Mengapa menggunakan gambar beresolusi tinggi dalam PDF?**  
+Gambar beresolusi tinggi memastikan kejelasan dan detail, yang sangat penting untuk aksesibilitas dan kualitas.
+
+**Bisakah saya menyesuaikan tag di PDF saya?**  
+Ya, Anda dapat menetapkan tag khusus ke berbagai elemen dalam PDF Anda untuk memberikan lebih banyak konteks.
+
+**Apa keuntungan menggunakan Aspose.PDF?**  
+Aspose.PDF menyederhanakan pembuatan, manipulasi, dan konversi PDF dengan fokus pada aksesibilitas dan kinerja.
+
+**Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**  
+Anda dapat memulai dengan uji coba gratis atau mengajukan lisensi sementara untuk menjelajahi kemampuan lengkap Aspose.PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

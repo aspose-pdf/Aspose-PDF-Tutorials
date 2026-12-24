@@ -169,16 +169,21 @@ Créer et configurer des PDF balisés avec Aspose.PDF pour Java améliore l'acce
 Les prochaines étapes incluent l'expérimentation de fonctionnalités plus avancées d'Aspose.PDF ou son intégration à des projets plus vastes. Explorez d'autres ressources et forums pour approfondir votre compréhension.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un PDF balisé ?**
-   - Un PDF balisé comprend des informations structurées qui facilitent l’accessibilité pour les lecteurs d’écran.
-2. **Comment obtenir une licence temporaire Aspose.PDF ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire.
-3. **Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**
-   - Oui, Aspose.PDF est disponible pour .NET et C++. Consultez leur documentation pour plus de détails.
-4. **Quels sont les avantages d’utiliser Aspose.PDF ?**
-   - Il offre des capacités robustes de manipulation de PDF en mettant l'accent sur l'accessibilité et la facilité d'utilisation.
-5. **Comment résoudre les problèmes avec Aspose.PDF en Java ?**
-   - Utilisez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide et des conseils de dépannage.
+
+**Qu'est-ce qu'un PDF balisé ?**  
+Un PDF balisé comprend des informations structurées qui facilitent l’accessibilité pour les lecteurs d’écran.
+
+**Comment obtenir une licence temporaire Aspose.PDF ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/temporary-license/) demander un permis temporaire.
+
+**Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**  
+Oui, Aspose.PDF est disponible pour .NET et C++. Consultez leur documentation pour plus de détails.
+
+**Quels sont les avantages d’utiliser Aspose.PDF ?**  
+Il offre des capacités robustes de manipulation de PDF en mettant l'accent sur l'accessibilité et la facilité d'utilisation.
+
+**Comment résoudre les problèmes avec Aspose.PDF en Java ?**  
+Utilisez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide et des conseils de dépannage.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java/)

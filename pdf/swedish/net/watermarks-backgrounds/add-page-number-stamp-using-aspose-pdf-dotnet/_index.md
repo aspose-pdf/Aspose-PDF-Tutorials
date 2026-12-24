@@ -134,16 +134,21 @@ Du har bemästrat hur man lägger till en sidnummerstämpel i dina PDF-filer med
 För att ytterligare utforska funktionerna i Aspose.PDF, överväg dess omfattande dokumentation eller ytterligare funktioner som vattenstämpel eller kryptering.
 
 ## FAQ-sektion
-1. **Vad är en sidnummerstämpel?**
-   - En visuell markör på varje sida som anger dess ordningsföljd inom dokumentet.
-2. **Kan jag anpassa stämpelns position?**
-   - Ja, justera de horisontella och vertikala justeringsegenskaperna för att placera stämpeln som önskat.
-3. **Är Aspose.PDF kompatibel med alla .NET-versioner?**
-   - Den stöder ett brett utbud av .NET Frameworks; kontrollera kompatibilitet på [Aspose-dokumentation](https://reference.aspose.com/pdf/net/).
-4. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Optimera minnesanvändningen och överväg att bearbeta dokument i mindre omgångar.
-5. **Kan jag lägga till andra typer av stämplar eller vattenstämplar?**
-   - Ja, Aspose.PDF erbjuder omfattande alternativ för att anpassa dokumentets utseende utöver sidnummer.
+
+**Vad är en sidnummerstämpel?**  
+En visuell markör på varje sida som anger dess ordningsföljd inom dokumentet.
+
+**Kan jag anpassa stämpelns position?**  
+Ja, justera de horisontella och vertikala justeringsegenskaperna för att placera stämpeln som önskat.
+
+**Är Aspose.PDF kompatibel med alla .NET-versioner?**  
+Den stöder ett brett utbud av .NET Frameworks; kontrollera kompatibilitet på [Aspose-dokumentation](https://reference.aspose.com/pdf/net/).
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Optimera minnesanvändningen och överväg att bearbeta dokument i mindre omgångar.
+
+**Kan jag lägga till andra typer av stämplar eller vattenstämplar?**  
+Ja, Aspose.PDF erbjuder omfattande alternativ för att anpassa dokumentets utseende utöver sidnummer.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

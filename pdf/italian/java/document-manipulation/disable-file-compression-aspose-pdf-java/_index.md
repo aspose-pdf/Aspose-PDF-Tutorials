@@ -113,16 +113,21 @@ Seguendo questa guida, hai imparato a disabilitare la compressione dei file per 
 Esplora altre funzionalità di Aspose.PDF sperimentando diverse configurazioni o integrandolo in progetti più ampi.
 
 ## Sezione FAQ
-1. **Posso usare questo metodo per comprimere nuovamente le risorse?**
-   - Sì, abilita la compressione reimpostando la proprietà di codifica sul valore predefinito.
-2. **Esiste un limite alla dimensione dei file incorporati?**
-   - Gestire con attenzione le dimensioni dei file PDF: dimensioni elevate possono influire sulle prestazioni.
-3. **Cosa succede se riscontro un IOException?**
-   - Assicurati che tutti i percorsi siano corretti e gestisci le eccezioni in modo appropriato nel tuo codice.
-4. **Ho bisogno di una licenza per ogni funzionalità?**
-   - Alcune funzionalità potrebbero richiedere una licenza; per i dettagli, fare riferimento alla documentazione di Aspose.
-5. **Posso usare questo metodo con file non di testo?**
-   - Sì, qualsiasi tipo di file può essere incorporato senza compressione utilizzando lo stesso approccio.
+
+**Posso usare questo metodo per comprimere nuovamente le risorse?**  
+Sì, abilita la compressione reimpostando la proprietà di codifica sul valore predefinito.
+
+**Esiste un limite alla dimensione dei file incorporati?**  
+Gestire con attenzione le dimensioni dei file PDF: dimensioni elevate possono influire sulle prestazioni.
+
+**Cosa succede se riscontro un IOException?**  
+Assicurati che tutti i percorsi siano corretti e gestisci le eccezioni in modo appropriato nel tuo codice.
+
+**Ho bisogno di una licenza per ogni funzionalità?**  
+Alcune funzionalità potrebbero richiedere una licenza; per i dettagli, fare riferimento alla documentazione di Aspose.
+
+**Posso usare questo metodo con file non di testo?**  
+Sì, qualsiasi tipo di file può essere incorporato senza compressione utilizzando lo stesso approccio.
 
 ## Risorse
 - **Documentazione:** [Riferimento API Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

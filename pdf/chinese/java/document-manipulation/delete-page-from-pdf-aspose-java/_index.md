@@ -124,16 +124,21 @@ pdfDocument1.save(outputDir + "/Updated_document.pdf");
 探索使用 Aspose.PDF for Java 合并、拆分或加密 PDF 文件等附加功能，以进一步增强您的文档处理能力。
 
 ## 常见问题解答部分
-1. **我可以一次删除多个页面吗？**
-   - 是的，使用 `delete(int pageNumber)` 方法在多个页面的循环中。
-2. **如果页面索引超出范围怎么办？**
-   - 使用以下方法验证页数 `pdfDocument1.getPages().size()` 删除之前。
-3. **是否支持非英语 PDF？**
-   - 是的，Aspose.PDF 可以无缝处理各种语言和编码。
-4. **我如何获得技术支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区和专业支持。
-5. **免费试用有什么限制吗？**
-   - 免费试用版可能会带有水印或有功能限制；请考虑购买临时许可证以获得完全访问权限。
+
+**我可以一次删除多个页面吗？**  
+是的，使用 `delete(int pageNumber)` 方法在多个页面的循环中。
+
+**如果页面索引超出范围怎么办？**  
+使用以下方法验证页数 `pdfDocument1.getPages().size()` 删除之前。
+
+**是否支持非英语 PDF？**  
+是的，Aspose.PDF 可以无缝处理各种语言和编码。
+
+**我如何获得技术支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区和专业支持。
+
+**免费试用有什么限制吗？**  
+免费试用版可能会带有水印或有功能限制；请考虑购买临时许可证以获得完全访问权限。
 
 ## 资源
 - **文档**： [Aspose.PDF Java 参考](https://reference.aspose.com/pdf/java/)

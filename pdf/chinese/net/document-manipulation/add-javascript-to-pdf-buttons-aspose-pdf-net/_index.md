@@ -150,20 +150,20 @@ form.Save(outputDir + "/UpdatedPDF_out.pdf");
 
 ## 常见问题解答部分
 
-1. **如何将 Aspose.PDF 集成到我现有的 .NET 项目中？**
-   - 通过 NuGet 安装并使用初始化 `FormEditor`。
+**如何将 Aspose.PDF 集成到我现有的 .NET 项目中？**  
+通过 NuGet 安装并使用初始化 `FormEditor`。
 
-2. **除了按钮之外，还可以将 JavaScript 添加到其他表单字段吗？**
-   - 是的，您可以将脚本应用于 PDF 中的各种交互元素。
+**除了按钮之外，还可以将 JavaScript 添加到其他表单字段吗？**  
+是的，您可以将脚本应用于 PDF 中的各种交互元素。
 
-3. **使用 Aspose.PDF 的 PDF 中的 JavaScript 有哪些限制？**
-   - 受 PDF 查看器功能和安全设置的限制。
+**使用 Aspose.PDF 的 PDF 中的 JavaScript 有哪些限制？**  
+受 PDF 查看器功能和安全设置的限制。
 
-4. **如何解决 JavaScript 无法在 PDF 中执行的问题？**
-   - 确保您的脚本已正确分配，并验证与您的 PDF 阅读器的兼容性。
+**如何解决 JavaScript 无法在 PDF 中执行的问题？**  
+确保您的脚本已正确分配，并验证与您的 PDF 阅读器的兼容性。
 
-5. **不购买许可证就可以测试我的脚本吗？**
-   - 是的，利用免费试用版或临时许可证进行测试。
+**不购买许可证就可以测试我的脚本吗？**  
+是的，利用免费试用版或临时许可证进行测试。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

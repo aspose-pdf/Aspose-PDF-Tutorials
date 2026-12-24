@@ -165,20 +165,20 @@ In this guide, you've learned how to enhance your PDF documents with clickable l
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF for .NET?**
-   - Use NuGet Package Manager, CLI, or download directly from [Aspose's Download Page](https://releases.aspose.com/pdf/net/).
+**How do I install Aspose.PDF for .NET?**  
+Use NuGet Package Manager, CLI, or download directly from [Aspose's Download Page](https://releases.aspose.com/pdf/net/).
 
-2. **Can I add links to external URLs using Aspose.PDF?**
-   - Yes, configure the `LaunchAction` with a URL instead of a document path.
+**Can I add links to external URLs using Aspose.PDF?**  
+Yes, configure the `LaunchAction` with a URL instead of a document path.
 
-3. **What if my link isn't clickable in the PDF viewer?**
-   - Ensure your viewer supports interactive features and that the annotation is correctly configured.
+**What if my link isn't clickable in the PDF viewer?**  
+Ensure your viewer supports interactive features and that the annotation is correctly configured.
 
-4. **Is there a limit to how many links I can add to a PDF?**
-   - Performance may vary based on system resources; test with large numbers of links as needed.
+**Is there a limit to how many links I can add to a PDF?**  
+Performance may vary based on system resources; test with large numbers of links as needed.
 
-5. **How do I handle licensing for Aspose.PDF?**
-   - Follow steps in the "License Acquisition" section for temporary or full licenses.
+**How do I handle licensing for Aspose.PDF?**  
+Follow steps in the "License Acquisition" section for temporary or full licenses.
 
 ## Resources
 

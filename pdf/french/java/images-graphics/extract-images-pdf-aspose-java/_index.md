@@ -128,16 +128,21 @@ Vous savez désormais extraire des images de documents PDF avec Aspose.PDF pour 
 Nous vous encourageons à tester le code et à l'adapter à vos besoins spécifiques. N'hésitez pas à explorer les autres fonctionnalités offertes par Aspose.PDF pour des solutions complètes de gestion de PDF.
 
 ## Section FAQ
-1. **Puis-je extraire des images à partir de fichiers PDF protégés par mot de passe ?**
-   - Oui, mais vous devrez fournir le mot de passe lors de la liaison du document à l'aide de `PdfExtractor`.
-2. **Quels formats d'image peuvent être extraits ?**
-   - Aspose.PDF prend en charge l'extraction dans divers formats tels que JPEG, PNG, BMP.
-3. **Comment gérer efficacement des documents volumineux ?**
-   - Utilisez le traitement par lots et surveillez de près l’utilisation de la mémoire pour garantir des performances fluides.
-4. **Est-il possible d'extraire des images uniquement de pages spécifiques ?**
-   - Oui, utilisez le `setStartPage` et `setEndPage` méthodes avant d'appeler `extractImage()`.
-5. **Cette méthode peut-elle être utilisée dans un environnement cloud ?**
-   - Absolument ! Aspose.PDF pour Java est compatible avec les applications cloud.
+
+**Puis-je extraire des images à partir de fichiers PDF protégés par mot de passe ?**  
+Oui, mais vous devrez fournir le mot de passe lors de la liaison du document à l'aide de `PdfExtractor`.
+
+**Quels formats d'image peuvent être extraits ?**  
+Aspose.PDF prend en charge l'extraction dans divers formats tels que JPEG, PNG, BMP.
+
+**Comment gérer efficacement des documents volumineux ?**  
+Utilisez le traitement par lots et surveillez de près l’utilisation de la mémoire pour garantir des performances fluides.
+
+**Est-il possible d'extraire des images uniquement de pages spécifiques ?**  
+Oui, utilisez le `setStartPage` et `setEndPage` méthodes avant d'appeler `extractImage()`.
+
+**Cette méthode peut-elle être utilisée dans un environnement cloud ?**  
+Absolument ! Aspose.PDF pour Java est compatible avec les applications cloud.
 
 ## Ressources
 - [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java/)

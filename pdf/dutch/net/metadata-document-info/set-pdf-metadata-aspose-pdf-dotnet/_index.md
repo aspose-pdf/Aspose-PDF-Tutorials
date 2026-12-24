@@ -117,20 +117,21 @@ U hebt geleerd hoe u PDF-documentinformatie kunt instellen met Aspose.PDF voor .
 **Oproep tot actie**: Implementeer deze oplossing in uw volgende project voor verbeterde PDF-documentverwerking!
 
 ## FAQ-sectie
-1. **Kan ik metagegevens instellen zonder Aspose.PDF op mijn server te installeren?**
-   - Ja, gebruik de cloudversie van Aspose.PDF als lokale installatie een probleem is.
 
-2. **Is het mogelijk om met deze methode meerdere PDF's tegelijk te bewerken?**
-   - Terwijl `PdfFileInfo` verwerkt één bestand tegelijk, u kunt door meerdere bestanden in uw toepassingscode heen loopen.
+**Kan ik metagegevens instellen zonder Aspose.PDF op mijn server te installeren?**  
+Ja, gebruik de cloudversie van Aspose.PDF als lokale installatie een probleem is.
 
-3. **Welke andere metagegevensvelden kan ik instellen met Aspose.PDF?**
-   - Naast auteur en titel kunt u op vergelijkbare wijze ook onderwerpen, makers, producenten, etc. instellen.
+**Is het mogelijk om met deze methode meerdere PDF's tegelijk te bewerken?**  
+Terwijl `PdfFileInfo` verwerkt één bestand tegelijk, u kunt door meerdere bestanden in uw toepassingscode heen loopen.
 
-4. **Hoe ga ik om met versleutelde PDF's?**
-   - Decodeer indien nodig eerst het document en ga vervolgens verder met het instellen van de metagegevens.
+**Welke andere metagegevensvelden kan ik instellen met Aspose.PDF?**  
+Naast auteur en titel kunt u op vergelijkbare wijze ook onderwerpen, makers, producenten, etc. instellen.
 
-5. **Heeft het instellen van metagegevens invloed op de originele inhoud van het PDF-bestand?**
-   - Nee, hiermee worden alleen de informatie-eigenschappen van het bestand bijgewerkt, zonder de inhoud te wijzigen.
+**Hoe ga ik om met versleutelde PDF's?**  
+Decodeer indien nodig eerst het document en ga vervolgens verder met het instellen van de metagegevens.
+
+**Heeft het instellen van metagegevens invloed op de originele inhoud van het PDF-bestand?**  
+Nee, hiermee worden alleen de informatie-eigenschappen van het bestand bijgewerkt, zonder de inhoud te wijzigen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

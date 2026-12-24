@@ -164,16 +164,20 @@ We encourage you to try implementing these solutions and explore further capabil
 
 ## FAQ Section
 
-1. **How do I handle multiple PDF files at once?**
-   - Process each file in a loop, applying the `DeleteAnnotations` method individually.
-2. **Can I selectively delete annotations based on type or properties?**
-   - Yes, use conditional logic to filter annotations before deleting them.
-3. **What if my Aspose.PDF license expires during processing?**
-   - Ensure your license is renewed timely and consider implementing error handling for such scenarios.
-4. **Are there any limitations when running this code on non-Windows systems?**
-   - Aspose.PDF supports cross-platform development, but test the implementation in your target environment.
-5. **How can I get support if I encounter issues?**
-   - Utilize resources provided by Aspose's official support forum or documentation for troubleshooting assistance.
+**How do I handle multiple PDF files at once?**  
+Process each file in a loop, applying the `DeleteAnnotations` method individually.
+
+**Can I selectively delete annotations based on type or properties?**  
+Yes, use conditional logic to filter annotations before deleting them.
+
+**What if my Aspose.PDF license expires during processing?**  
+Ensure your license is renewed timely and consider implementing error handling for such scenarios.
+
+**Are there any limitations when running this code on non-Windows systems?**  
+Aspose.PDF supports cross-platform development, but test the implementation in your target environment.
+
+**How can I get support if I encounter issues?**  
+Utilize resources provided by Aspose's official support forum or documentation for troubleshooting assistance.
 
 ## Resources
 

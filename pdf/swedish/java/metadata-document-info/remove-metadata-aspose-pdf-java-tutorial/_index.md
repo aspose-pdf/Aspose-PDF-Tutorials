@@ -109,16 +109,21 @@ I den här handledningen har du lärt dig hur du tar bort specifika metadata fr�
 **Nästa steg:** Försök att implementera den här lösningen i ett exempelprojekt för att fördjupa din förståelse. Experimentera med andra metadatafält och observera hur de påverkar dokumentets struktur och storlek.
 
 ## FAQ-sektion
-1. **Kan jag ta bort alla metadata från en PDF?**
-   - Ja, du kan gå igenom alla poster med hjälp av `doc.getMetadata().itemNames()` och ta bort var och en genom att anropa `removeItemByKey`.
-2. **Är Aspose.PDF för Java gratis att använda?**
-   - Du kan ladda ner en gratis testversion för utvärdering. För full funktionalitet i produktionsmiljöer krävs köp.
-3. **Hur verifierar jag borttagning av metadata?**
-   - Använd PDF-läsare som Adobe Acrobat eller onlineverktyg för att granska dokumentets egenskaper och se till att angivna poster inte längre finns.
-4. **Vad händer om biblioteksversionen ändras?**
-   - Hänvisa alltid till [Aspose-dokumentation](https://reference.aspose.com/pdf/java/) för de senaste uppdateringarna om versionskompatibilitet och nya funktioner.
-5. **Kan jag använda Aspose.PDF med andra programmeringsspråk?**
-   - Ja, Aspose tillhandahåller bibliotek för olika plattformar inklusive .NET, C++, Android med flera. Kolla deras [officiell webbplats](https://products.aspose.com/pdf) för detaljer.
+
+**Kan jag ta bort alla metadata från en PDF?**  
+Ja, du kan gå igenom alla poster med hjälp av `doc.getMetadata().itemNames()` och ta bort var och en genom att anropa `removeItemByKey`.
+
+**Är Aspose.PDF för Java gratis att använda?**  
+Du kan ladda ner en gratis testversion för utvärdering. För full funktionalitet i produktionsmiljöer krävs köp.
+
+**Hur verifierar jag borttagning av metadata?**  
+Använd PDF-läsare som Adobe Acrobat eller onlineverktyg för att granska dokumentets egenskaper och se till att angivna poster inte längre finns.
+
+**Vad händer om biblioteksversionen ändras?**  
+Hänvisa alltid till [Aspose-dokumentation](https://reference.aspose.com/pdf/java/) för de senaste uppdateringarna om versionskompatibilitet och nya funktioner.
+
+**Kan jag använda Aspose.PDF med andra programmeringsspråk?**  
+Ja, Aspose tillhandahåller bibliotek för olika plattformar inklusive .NET, C++, Android med flera. Kolla deras [officiell webbplats](https://products.aspose.com/pdf) för detaljer.
 
 ## Resurser
 - **Dokumentation:** Detaljerade API-referenser finns på [Aspose PDF Java-dokumentationssida](https://reference.aspose.com/pdf/java/).

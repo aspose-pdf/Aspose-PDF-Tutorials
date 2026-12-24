@@ -161,20 +161,20 @@ Készen állsz PDF-jeid fejlesztésére? Kezdd el alkalmazni ezeket a technikák
 
 ## GYIK szekció
 
-1. **Milyen előnyei vannak a középre igazított szövegbélyegző használatának a dokumentumokban?**
-   - Világosságot és professzionalizmust biztosít azáltal, hogy a fontos információk jól látható helyen jelennek meg.
+**Milyen előnyei vannak a középre igazított szövegbélyegző használatának a dokumentumokban?**  
+Világosságot és professzionalizmust biztosít azáltal, hogy a fontos információk jól látható helyen jelennek meg.
 
-2. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, ingyenes próbaverzióval kezdheti a funkciók kiértékelését.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, ingyenes próbaverzióval kezdheti a funkciók kiértékelését.
 
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Dolgozd fel őket kötegekben, és figyeld szorosan az erőforrás-felhasználást.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Dolgozd fel őket kötegekben, és figyeld szorosan az erőforrás-felhasználást.
 
-4. **Hol találok haladóbb oktatóanyagokat az Aspose.PDF fájlban?**
-   - Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/pdf/java/) átfogó útmutatókért.
+**Hol találok haladóbb oktatóanyagokat az Aspose.PDF fájlban?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/pdf/java/) átfogó útmutatókért.
 
-5. **Mit tegyek, ha a szöveg igazítása nem megfelelő?**
-   - Ellenőrizd az igazítási beállításokat, és győződj meg róla, hogy helyesen vannak alkalmazva a `TextStamp` objektum.
+**Mit tegyek, ha a szöveg igazítása nem megfelelő?**  
+Ellenőrizd az igazítási beállításokat, és győződj meg róla, hogy helyesen vannak alkalmazva a `TextStamp` objektum.
 
 ## Erőforrás
 

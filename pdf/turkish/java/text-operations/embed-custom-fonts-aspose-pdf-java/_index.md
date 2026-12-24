@@ -139,16 +139,21 @@ Bu öğreticiyi takip ederek, Java için Aspose.PDF kullanarak PDF'lere özel ya
 Aspose.PDF'nin yeteneklerini keşfetmeye devam etmek için form işleme veya dijital imzalar gibi diğer özelliklere dalmayı düşünün. Belge işleme iş akışlarınızı geliştirmek için bu teknikleri bugün uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Tek bir PDF'e birden fazla özel yazı tipi ekleyebilir miyim?**
-   - Evet, birden fazla yazı tipini yapılandırarak birkaç özel yazı tipini gömebilirsiniz. `TextState` farklı yazı tiplerine sahip nesneler.
-2. **Gömülü fontum başka bir bilgisayarda düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Yazı tipinin gömülmeye uygun şekilde lisanslandığından ve gerekli tüm karakterlerin dahil edildiğinden emin olun.
-3. **Aspose.PDF'in ticari kullanımına yönelik lisanslama işlemini nasıl yaparım?**
-   - Lisans satın al [Aspose'un web sitesi](https://purchase.aspose.com/buy) deneme sınırlamalarını kaldırmak için.
-4. **Bu işlemi toplu bir işlemde otomatikleştirmek mümkün müdür?**
-   - Evet, gömülü yazı tipleriyle birden fazla PDF oluşturmak için programatik olarak komut dosyaları yazabilirsiniz.
-5. **Özel yazı tiplerini yerleştirmek için Aspose.PDF'e alternatifler nelerdir?**
-   - iText veya Apache PDFBox gibi diğer kütüphaneler de yazı tipi yerleştirme yetenekleri sunar.
+
+**Tek bir PDF'e birden fazla özel yazı tipi ekleyebilir miyim?**  
+Evet, birden fazla yazı tipini yapılandırarak birkaç özel yazı tipini gömebilirsiniz. `TextState` farklı yazı tiplerine sahip nesneler.
+
+**Gömülü fontum başka bir bilgisayarda düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Yazı tipinin gömülmeye uygun şekilde lisanslandığından ve gerekli tüm karakterlerin dahil edildiğinden emin olun.
+
+**Aspose.PDF'in ticari kullanımına yönelik lisanslama işlemini nasıl yaparım?**  
+Lisans satın al [Aspose'un web sitesi](https://purchase.aspose.com/buy) deneme sınırlamalarını kaldırmak için.
+
+**Bu işlemi toplu bir işlemde otomatikleştirmek mümkün müdür?**  
+Evet, gömülü yazı tipleriyle birden fazla PDF oluşturmak için programatik olarak komut dosyaları yazabilirsiniz.
+
+**Özel yazı tiplerini yerleştirmek için Aspose.PDF'e alternatifler nelerdir?**  
+iText veya Apache PDFBox gibi diğer kütüphaneler de yazı tipi yerleştirme yetenekleri sunar.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

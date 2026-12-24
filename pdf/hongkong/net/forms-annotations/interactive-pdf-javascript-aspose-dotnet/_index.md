@@ -143,16 +143,20 @@ class PdfContentEditor contentEditor.Save("YOUR_OUTPUT_DIRECTORY\\CreateJSLink_o
 
 ## 常見問題部分
 
-1. **我可以在所有 PDF 檢視器中使用 JavaScript 嗎？**
-   - 大多數現代 PDF 檢視器都支援基本的 JavaScript，但功能可能有所不同。
-2. **可以使用的 JavaScript 的複雜度是否有限制？**
-   - 更簡單的腳本更有可能在不同的平台上運行；複雜的腳本可能會面臨相容性問題。
-3. **如何在 PDF 中調試 JavaScript？**
-   - 使用 PDF 檢視器中提供的開發人員工具，或先在隔離環境中測試腳本。
-4. **PDF 中的 JavaScript 還能觸發哪些其他操作？**
-   - 除了警報之外，您還可以打開 URL、導航到不同的文件部分等等。
-5. **我可以將 Aspose.PDF for .NET 與雲端儲存解決方案一起使用嗎？**
-   - 是的，可以將 Aspose.PDF 與雲端儲存 API 整合以增強文件管理。
+**我可以在所有 PDF 檢視器中使用 JavaScript 嗎？**  
+大多數現代 PDF 檢視器都支援基本的 JavaScript，但功能可能有所不同。
+
+**可以使用的 JavaScript 的複雜度是否有限制？**  
+更簡單的腳本更有可能在不同的平台上運行；複雜的腳本可能會面臨相容性問題。
+
+**如何在 PDF 中調試 JavaScript？**  
+使用 PDF 檢視器中提供的開發人員工具，或先在隔離環境中測試腳本。
+
+**PDF 中的 JavaScript 還能觸發哪些其他操作？**  
+除了警報之外，您還可以打開 URL、導航到不同的文件部分等等。
+
+**我可以將 Aspose.PDF for .NET 與雲端儲存解決方案一起使用嗎？**  
+是的，可以將 Aspose.PDF 與雲端儲存 API 整合以增強文件管理。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

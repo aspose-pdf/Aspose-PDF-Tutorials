@@ -163,16 +163,21 @@ In dieser Anleitung erfahren Sie, wie Sie Excel-Arbeitsblattdaten mit Aspose.PDF
 - Experimentieren Sie mit der Integration dieser Funktionalität in größere Anwendungen oder Arbeitsabläufe.
 
 ## FAQ-Bereich
-1. **Kann ich Zellenränder und -farben anpassen?**
-   - Ja, Sie können `BorderInfo` um Rahmeneigenschaften festzulegen und Farbeinstellungen für jede Zelle zu verwenden.
-2. **Was ist, wenn meine Excel-Datei mehrere Arbeitsblätter enthält?**
-   - Sie müssen angeben, welches Arbeitsblatt exportiert werden soll, indem Sie den Index in `workbook.Worksheets`.
-3. **Wie gehe ich effizient mit großen Datensätzen um?**
-   - Erwägen Sie die Verarbeitung von Daten in Stapeln und die Verwendung asynchroner Methoden zur Handhabung großer Dateien.
-4. **Kann diese Methode in Webanwendungen integriert werden?**
-   - Ja, Aspose.PDF kann sowohl in Desktop- als auch in Webanwendungen verwendet werden, einschließlich ASP.NET-Projekten.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und Beispiele.
+
+**Kann ich Zellenränder und -farben anpassen?**  
+Ja, Sie können `BorderInfo` um Rahmeneigenschaften festzulegen und Farbeinstellungen für jede Zelle zu verwenden.
+
+**Was ist, wenn meine Excel-Datei mehrere Arbeitsblätter enthält?**  
+Sie müssen angeben, welches Arbeitsblatt exportiert werden soll, indem Sie den Index in `workbook.Worksheets`.
+
+**Wie gehe ich effizient mit großen Datensätzen um?**  
+Erwägen Sie die Verarbeitung von Daten in Stapeln und die Verwendung asynchroner Methoden zur Handhabung großer Dateien.
+
+**Kann diese Methode in Webanwendungen integriert werden?**  
+Ja, Aspose.PDF kann sowohl in Desktop- als auch in Webanwendungen verwendet werden, einschließlich ASP.NET-Projekten.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

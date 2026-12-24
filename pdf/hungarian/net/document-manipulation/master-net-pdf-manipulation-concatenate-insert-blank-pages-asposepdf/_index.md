@@ -145,20 +145,20 @@ Javasoljuk, hogy alkalmazza ezt a megoldást a projektjeiben, és nézze meg, ho
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET?**
-   - Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását, konvertálását és nyomtatását C# vagy VB.NET használatával.
+**Mi az Aspose.PDF .NET?**  
+Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását, konvertálását és nyomtatását C# vagy VB.NET használatával.
 
-2. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon memóriahatékony technikákat, például a darabokban történő feldolgozást és az aszinkron metódusok kihasználását.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon memóriahatékony technikákat, például a darabokban történő feldolgozást és az aszinkron metódusok kihasználását.
 
-3. **Használhatom az Aspose.PDF fájlt kereskedelmi célokra licenc nélkül?**
-   - Ingyenes próbaverzió érhető el, de kereskedelmi használatra ideiglenes licencet kell vásárolnia vagy beszereznie.
+**Használhatom az Aspose.PDF fájlt kereskedelmi célokra licenc nélkül?**  
+Ingyenes próbaverzió érhető el, de kereskedelmi használatra ideiglenes licencet kell vásárolnia vagy beszereznie.
 
-4. **Lehetséges több üres oldalt beszúrni PDF fájlok összefűzésekor?**
-   - Igen, adja meg egy többoldalas üres dokumentum elérési útját, vagy hívja meg a `Concatenate` módszert szekvenciálisan különböző üres fájlokkal.
+**Lehetséges több üres oldalt beszúrni PDF fájlok összefűzésekor?**  
+Igen, adja meg egy többoldalas üres dokumentum elérési útját, vagy hívja meg a `Concatenate` módszert szekvenciálisan különböző üres fájlokkal.
 
-5. **Milyen alternatívái vannak az Aspose.PDF for .NET fájlnak?**
-   - Az olyan könyvtárak, mint az iTextSharp és a PdfSharp, hasonló funkciókat kínálnak, de eltérőek lehetnek a jellemzőkben és a licencfeltételekben.
+**Milyen alternatívái vannak az Aspose.PDF for .NET fájlnak?**  
+Az olyan könyvtárak, mint az iTextSharp és a PdfSharp, hasonló funkciókat kínálnak, de eltérőek lehetnek a jellemzőkben és a licencfeltételekben.
 
 ## Erőforrás
 

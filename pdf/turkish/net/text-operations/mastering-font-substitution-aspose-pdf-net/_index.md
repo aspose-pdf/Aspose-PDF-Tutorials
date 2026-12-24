@@ -132,20 +132,20 @@ PDF işleme yeteneklerinizi geliştirmek için Aspose.PDF'nin sunduğu daha fazl
 
 ## SSS Bölümü
 
-1. **Toplu işlemlerde font değişimlerini nasıl hallederim?**
-   - Her dosya için aynı olay işleyici mantığını uygulayarak birden fazla belgeyi işlemek için bir döngü kullanın.
+**Toplu işlemlerde font değişimlerini nasıl hallederim?**  
+Her dosya için aynı olay işleyici mantığını uygulayarak birden fazla belgeyi işlemek için bir döngü kullanın.
 
-2. **Hangi yazı tiplerinin değiştirileceğini özelleştirebilir miyim?**
-   - Evet, ikame ölçütlerini belirtmek için olay işleyicinizde ek kontroller uygulayın.
+**Hangi yazı tiplerinin değiştirileceğini özelleştirebilir miyim?**  
+Evet, ikame ölçütlerini belirtmek için olay işleyicinizde ek kontroller uygulayın.
 
-3. **Yazı tipi değiştirme işlemi beklendiği gibi çalışmıyorsa ne yapmalıyım?**
-   - Aspose.PDF'nin projenizde doğru şekilde yüklendiğinden ve referanslandığından emin olun.
+**Yazı tipi değiştirme işlemi beklendiği gibi çalışmıyorsa ne yapmalıyım?**  
+Aspose.PDF'nin projenizde doğru şekilde yüklendiğinden ve referanslandığından emin olun.
 
-4. **Yazı tipi değiştirme belge görünümünü nasıl etkiler?**
-   - Değiştirilen yazı tipleri görsel düzeni biraz değiştirebilir, bu yüzden yedek yazı tiplerini dikkatli seçin.
+**Yazı tipi değiştirme belge görünümünü nasıl etkiler?**  
+Değiştirilen yazı tipleri görsel düzeni biraz değiştirebilir, bu yüzden yedek yazı tiplerini dikkatli seçin.
 
-5. **Bir kez uygulandıktan sonra ikameleri geri almanın bir yolu var mı?**
-   - Aspose.PDF içerisinde font değişimleri geri alınamaz; buna göre planlama yapın ve referans olması için değişiklikleri günlüğe kaydedin.
+**Bir kez uygulandıktan sonra ikameleri geri almanın bir yolu var mı?**  
+Aspose.PDF içerisinde font değişimleri geri alınamaz; buna göre planlama yapın ve referans olması için değişiklikleri günlüğe kaydedin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

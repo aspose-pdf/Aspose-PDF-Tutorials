@@ -159,20 +159,20 @@ Prêt à mettre vos connaissances en pratique ? Mettez en œuvre la solution da
 
 ## Section FAQ
 
-1. **Quel est le principal avantage de l’utilisation de contenu balisé dans les PDF ?**
-   Le contenu balisé améliore l'accessibilité et le référencement, rendant les documents plus faciles à parcourir pour les lecteurs d'écran et les moteurs de recherche.
+**Quel est le principal avantage de l’utilisation de contenu balisé dans les PDF ?**  
+Le contenu balisé améliore l'accessibilité et le référencement, rendant les documents plus faciles à parcourir pour les lecteurs d'écran et les moteurs de recherche.
 
-2. **Puis-je utiliser Aspose.PDF pour .NET avec des projets existants ?**
-   Oui, Aspose.PDF peut être facilement intégré dans vos applications .NET existantes via NuGet ou l'installation directe du package.
+**Puis-je utiliser Aspose.PDF pour .NET avec des projets existants ?**  
+Oui, Aspose.PDF peut être facilement intégré dans vos applications .NET existantes via NuGet ou l'installation directe du package.
 
-3. **Y a-t-il un coût associé à l’utilisation d’Aspose.PDF ?**
-   Un essai gratuit est disponible, mais vous devrez peut-être acheter une licence pour une utilisation étendue ou des fonctionnalités supplémentaires.
+**Y a-t-il un coût associé à l’utilisation d’Aspose.PDF ?**  
+Un essai gratuit est disponible, mais vous devrez peut-être acheter une licence pour une utilisation étendue ou des fonctionnalités supplémentaires.
 
-4. **Comment puis-je m’assurer que mes PDF sont accessibles ?**
-   Utilisez des éléments balisés tels que des sections et des en-têtes pour créer une structure logique et définir des métadonnées d'accessibilité telles que la langue.
+**Comment puis-je m’assurer que mes PDF sont accessibles ?**  
+Utilisez des éléments balisés tels que des sections et des en-têtes pour créer une structure logique et définir des métadonnées d'accessibilité telles que la langue.
 
-5. **Aspose.PDF peut-il gérer efficacement des documents volumineux ?**
-   Oui, avec des pratiques de gestion de la mémoire appropriées, Aspose.PDF peut traiter efficacement des fichiers volumineux.
+**Aspose.PDF peut-il gérer efficacement des documents volumineux ?**  
+Oui, avec des pratiques de gestion de la mémoire appropriées, Aspose.PDF peut traiter efficacement des fichiers volumineux.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

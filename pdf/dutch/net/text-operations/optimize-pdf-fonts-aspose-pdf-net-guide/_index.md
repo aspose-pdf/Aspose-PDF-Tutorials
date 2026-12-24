@@ -115,16 +115,22 @@ Sla het document op een nieuwe locatie of met de toegepaste wijzigingen op.
 Door deze handleiding te volgen, hebt u geleerd hoe u PDF's kunt optimaliseren met Aspose.PDF voor .NET, zodat ze er strak uitzien en een professionele uitstraling behouden. Ontdek de extra functies van de bibliotheek om de documentverwerking te verbeteren.
 **Volgende stappen:** Experimenteer met verschillende teksttransformaties en ontdek de geavanceerdere PDF-manipulatietechnieken die Aspose.PDF biedt.
 ## FAQ-sectie
-1. **Wat is het belangrijkste voordeel van het verwijderen van ongebruikte lettertypen uit een PDF?**
-   - Verkleint de bestandsgrootte, wat leidt tot snellere laadtijden en minder gebruik van opslagruimte.
-2. **Kan ik elk lettertype vervangen door Arial Bold met behulp van Aspose.PDF?**
-   - Ja, zolang het lettertype bestaat op uw systeem of in de repository waarnaar u verwijst.
-3. **Hoe gaat Aspose.PDF om met licenties voor commercieel gebruik?**
-   - Voor commerciële toepassingen is een aankooplicentie vereist; een tijdelijke of proeflicentie kan worden aangeschaft voor evaluatiedoeleinden.
-4. **Wat gebeurt er als Arial Bold niet beschikbaar is op mijn systeem?**
-   - De toepassing probeert het lettertype te vinden in de standaardlettertypeopslagplaats die is opgegeven door Aspose.PDF.
-5. **Moet ik het document opslaan nadat ik wijzigingen heb aangebracht?**
-   - Ja, opslaan is noodzakelijk om alle wijzigingen die tijdens het verwerkingsproces zijn gemaakt, toe te passen en te behouden.
+
+**Wat is het belangrijkste voordeel van het verwijderen van ongebruikte lettertypen uit een PDF?**  
+Verkleint de bestandsgrootte, wat leidt tot snellere laadtijden en minder gebruik van opslagruimte.
+
+**Kan ik elk lettertype vervangen door Arial Bold met behulp van Aspose.PDF?**  
+Ja, zolang het lettertype bestaat op uw systeem of in de repository waarnaar u verwijst.
+
+**Hoe gaat Aspose.PDF om met licenties voor commercieel gebruik?**  
+Voor commerciële toepassingen is een aankooplicentie vereist; een tijdelijke of proeflicentie kan worden aangeschaft voor evaluatiedoeleinden.
+
+**Wat gebeurt er als Arial Bold niet beschikbaar is op mijn systeem?**  
+De toepassing probeert het lettertype te vinden in de standaardlettertypeopslagplaats die is opgegeven door Aspose.PDF.
+
+**Moet ik het document opslaan nadat ik wijzigingen heb aangebracht?**  
+Ja, opslaan is noodzakelijk om alle wijzigingen die tijdens het verwerkingsproces zijn gemaakt, toe te passen en te behouden.
+
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)
 - [Download nieuwste versie](https://releases.aspose.com/pdf/net/)

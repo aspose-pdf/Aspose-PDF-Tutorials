@@ -147,20 +147,20 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, wie Textbearbeitung oder das Hi
 
 ## FAQ-Bereich (H2)
 
-1. **Kann ich diese Funktion in einer Webanwendung verwenden?**
-   Ja, Aspose.PDF kann nahtlos in ASP.NET-Anwendungen integriert werden.
+**Kann ich diese Funktion in einer Webanwendung verwenden?**  
+Ja, Aspose.PDF kann nahtlos in ASP.NET-Anwendungen integriert werden.
 
-2. **Ist es möglich, für jede Seite einen anderen Hintergrund festzulegen?**
-   Absolut! Konfigurieren Sie die `BackgroundArtifact` einzeln für jede Seite.
+**Ist es möglich, für jede Seite einen anderen Hintergrund festzulegen?**  
+Absolut! Konfigurieren Sie die `BackgroundArtifact` einzeln für jede Seite.
 
-3. **Welche Bildformate werden als Hintergründe unterstützt?**
-   Formate wie JPEG, PNG und BMP werden unterstützt. Stellen Sie sicher, dass Ihre Bilder mit Aspose.PDF kompatibel sind.
+**Welche Bildformate werden als Hintergründe unterstützt?**  
+Formate wie JPEG, PNG und BMP werden unterstützt. Stellen Sie sicher, dass Ihre Bilder mit Aspose.PDF kompatibel sind.
 
-4. **Wie handhabe ich die Lizenzierung, wenn mein Projekt in Produktion geht?**
-   Erwerben Sie eine Lizenz für den vollständigen Zugriff auf alle Funktionen ohne Einschränkungen oder Wasserzeichen.
+**Wie handhabe ich die Lizenzierung, wenn mein Projekt in Produktion geht?**  
+Erwerben Sie eine Lizenz für den vollständigen Zugriff auf alle Funktionen ohne Einschränkungen oder Wasserzeichen.
 
-5. **Kann dies in der Stapelverarbeitung automatisiert werden?**
-   Ja, automatisieren Sie den Prozess durch Skripting und Verwendung der umfassenden API von Aspose.PDF.
+**Kann dies in der Stapelverarbeitung automatisiert werden?**  
+Ja, automatisieren Sie den Prozess durch Skripting und Verwendung der umfassenden API von Aspose.PDF.
 
 ## Ressourcen
 

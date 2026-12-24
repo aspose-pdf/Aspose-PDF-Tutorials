@@ -164,20 +164,20 @@ Redo att testa det? Implementera lösningen i dina projekt och se hur Aspose.PDF
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag fel vid manipulation av PDF-metadata?**
-   - Slå alltid in dina operationer i try-catch-block för att hantera undantag på ett smidigt sätt.
+**Hur hanterar jag fel vid manipulation av PDF-metadata?**  
+Slå alltid in dina operationer i try-catch-block för att hantera undantag på ett smidigt sätt.
 
-2. **Kan jag ändra metadata för flera PDF-filer samtidigt?**
-   - Ja, iterera över en samling filer och tillämpa samma metadatalogik på var och en.
+**Kan jag ändra metadata för flera PDF-filer samtidigt?**  
+Ja, iterera över en samling filer och tillämpa samma metadatalogik på var och en.
 
-3. **Är det möjligt att lägga till bildbaserade metadata (t.ex. EXIF)?**
-   - Aspose.PDF fokuserar på textbaserade metadata; överväg att använda Aspose.Imaging för EXIF-data.
+**Är det möjligt att lägga till bildbaserade metadata (t.ex. EXIF)?**  
+Aspose.PDF fokuserar på textbaserade metadata; överväg att använda Aspose.Imaging för EXIF-data.
 
-4. **Vilka namnrymder är tillgängliga som standard?**
-   - Vanliga namnrymder inkluderar Dublin Core, XMP Basic och andra som definieras i PDF-standarder.
+**Vilka namnrymder är tillgängliga som standard?**  
+Vanliga namnrymder inkluderar Dublin Core, XMP Basic och andra som definieras i PDF-standarder.
 
-5. **Hur kan jag säkerställa att mina metadataändringar följer branschstandarder?**
-   - Se den officiella dokumentationen för information om namnrymder och egenskaper som stöds.
+**Hur kan jag säkerställa att mina metadataändringar följer branschstandarder?**  
+Se den officiella dokumentationen för information om namnrymder och egenskaper som stöds.
 
 ## Resurser
 

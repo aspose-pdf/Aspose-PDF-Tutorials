@@ -135,16 +135,21 @@ Tạo dấu trang trong PDF giúp cải thiện đáng kể khả năng điều 
 Các bước tiếp theo có thể bao gồm khám phá các khả năng thao tác PDF bổ sung hoặc tự động tạo dấu trang cho các bộ tài liệu lớn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.PDF?**
-   - Bắt đầu bằng cách cài đặt thư viện thông qua NuGet và đăng ký giấy phép dùng thử miễn phí.
-2. **Có thể tạo dấu trang theo từng đợt không?**
-   - Có, lặp lại nhiều tài liệu hoặc mục đánh dấu theo chương trình bằng cách sử dụng vòng lặp.
-3. **Nếu tệp PDF của tôi bị mã hóa thì sao?**
-   - Sử dụng phương pháp giải mã của Aspose.PDF để xử lý các tệp được mã hóa trước khi chỉnh sửa.
-4. **Làm thế nào để giải quyết các vấn đề về hiệu suất với các tệp PDF lớn?**
-   - Tối ưu hóa bằng cách quản lý bộ nhớ hiệu quả và hạn chế đánh dấu trang trên các tài liệu có dung lượng rất lớn.
-5. **Tôi có thể tìm thêm hỗ trợ hoặc tài liệu ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.PDF?**  
+Bắt đầu bằng cách cài đặt thư viện thông qua NuGet và đăng ký giấy phép dùng thử miễn phí.
+
+**Có thể tạo dấu trang theo từng đợt không?**  
+Có, lặp lại nhiều tài liệu hoặc mục đánh dấu theo chương trình bằng cách sử dụng vòng lặp.
+
+**Nếu tệp PDF của tôi bị mã hóa thì sao?**  
+Sử dụng phương pháp giải mã của Aspose.PDF để xử lý các tệp được mã hóa trước khi chỉnh sửa.
+
+**Làm thế nào để giải quyết các vấn đề về hiệu suất với các tệp PDF lớn?**  
+Tối ưu hóa bằng cách quản lý bộ nhớ hiệu quả và hạn chế đánh dấu trang trên các tài liệu có dung lượng rất lớn.
+
+**Tôi có thể tìm thêm hỗ trợ hoặc tài liệu ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

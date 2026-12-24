@@ -177,16 +177,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan memanipula
 - Pertimbangkan untuk mengotomatiskan proses pembuatan PDF di aplikasi Anda untuk meningkatkan efisiensi.
 
 ## Bagian FAQ
-1. **Bisakah saya memutar teks pada sudut mana pun?**
-   - Ya, itu `Rotation` Properti mendukung berbagai sudut untuk memenuhi kebutuhan Anda.
-2. **Bagaimana cara mengubah ukuran font secara dinamis?**
-   - Sesuaikan `FontSize` atribut dalam `TextState` objek untuk setiap fragmen teks.
-3. **Bagaimana jika teks saya yang diputar tumpang tindih dengan elemen lainnya?**
-   - Bereksperimenlah dengan posisi awal yang berbeda atau sesuaikan tata letak halaman untuk mencegah tumpang tindih.
-4. **Apakah ada cara untuk menyimpan PDF dalam mode batch?**
-   - Meskipun Aspose.PDF tidak secara asli mendukung penyimpanan batch, Anda dapat mengulang beberapa dokumen dan menerapkan proses yang sama secara terprogram.
-5. **Bagaimana cara saya menangani perizinan untuk penggunaan komersial?**
-   - Untuk proyek komersial, beli lisensi atau hubungi Aspose untuk detail lebih lanjut tentang solusi perusahaan.
+
+**Bisakah saya memutar teks pada sudut mana pun?**  
+Ya, itu `Rotation` Properti mendukung berbagai sudut untuk memenuhi kebutuhan Anda.
+
+**Bagaimana cara mengubah ukuran font secara dinamis?**  
+Sesuaikan `FontSize` atribut dalam `TextState` objek untuk setiap fragmen teks.
+
+**Bagaimana jika teks saya yang diputar tumpang tindih dengan elemen lainnya?**  
+Bereksperimenlah dengan posisi awal yang berbeda atau sesuaikan tata letak halaman untuk mencegah tumpang tindih.
+
+**Apakah ada cara untuk menyimpan PDF dalam mode batch?**  
+Meskipun Aspose.PDF tidak secara asli mendukung penyimpanan batch, Anda dapat mengulang beberapa dokumen dan menerapkan proses yang sama secara terprogram.
+
+**Bagaimana cara saya menangani perizinan untuk penggunaan komersial?**  
+Untuk proyek komersial, beli lisensi atau hubungi Aspose untuk detail lebih lanjut tentang solusi perusahaan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

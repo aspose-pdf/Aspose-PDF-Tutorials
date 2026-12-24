@@ -152,16 +152,21 @@ You've now learned how to extract bookmarks from PDF files using Aspose.PDF for 
 Ready to dive deeper? Implement this solution in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET?**
-   - A library that provides comprehensive functionality for PDF manipulation within .NET applications.
-2. **How do I handle exceptions when extracting bookmarks?**
-   - Wrap your code in try-catch blocks to manage any runtime errors effectively.
-3. **Can I extract bookmarks from encrypted PDFs?**
-   - Yes, but you'll need to decrypt the document first using Aspose.PDF's decryption methods.
-4. **What are some common issues when extracting bookmarks?**
-   - File not found or access denied errors due to incorrect paths or permissions can occur.
-5. **How do I add a new bookmark to a PDF?**
-   - Use `PdfBookmarkEditor.CreateBookmarks()` method for adding bookmarks programmatically.
+
+**What is Aspose.PDF for .NET?**  
+A library that provides comprehensive functionality for PDF manipulation within .NET applications.
+
+**How do I handle exceptions when extracting bookmarks?**  
+Wrap your code in try-catch blocks to manage any runtime errors effectively.
+
+**Can I extract bookmarks from encrypted PDFs?**  
+Yes, but you'll need to decrypt the document first using Aspose.PDF's decryption methods.
+
+**What are some common issues when extracting bookmarks?**  
+File not found or access denied errors due to incorrect paths or permissions can occur.
+
+**How do I add a new bookmark to a PDF?**  
+Use `PdfBookmarkEditor.CreateBookmarks()` method for adding bookmarks programmatically.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

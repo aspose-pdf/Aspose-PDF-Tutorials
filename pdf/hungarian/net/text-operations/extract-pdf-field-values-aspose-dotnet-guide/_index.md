@@ -151,16 +151,20 @@ Készen állsz, hogy elkezdjed? Menj a következő oldalra: [Aspose dokumentáci
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.PDF for .NET fájlt?**
-   - Az Aspose.PDF for .NET egy hatékony könyvtár, amely C# alkalmazásokban PDF dokumentumok létrehozásához, módosításához és adatok kinyeréséhez használható.
-2. **Kinyerhetek értékeket jelszóval védett PDF fájlokból?**
-   - Igen, de először fel kell oldania a dokumentum zárolását az Aspose.PDF visszafejtési funkcióival.
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használja a kötegelt feldolgozást és biztosítsa a megfelelő memóriakezelést `Dispose()` hívások.
-4. **Milyen típusú űrlapmezők kinyerhetők?**
-   - Minden szabványos űrlapmezőtípus, beleértve a szövegmezőket, választógombokat, jelölőnégyzeteket és egyebeket.
-5. **Alkalmas az Aspose.PDF for .NET kereskedelmi használatra?**
-   - Természetesen, de győződjön meg arról, hogy rendelkezik a felhasználási igényeinek megfelelő licenccel.
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Az Aspose.PDF for .NET egy hatékony könyvtár, amely C# alkalmazásokban PDF dokumentumok létrehozásához, módosításához és adatok kinyeréséhez használható.
+
+**Kinyerhetek értékeket jelszóval védett PDF fájlokból?**  
+Igen, de először fel kell oldania a dokumentum zárolását az Aspose.PDF visszafejtési funkcióival.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használja a kötegelt feldolgozást és biztosítsa a megfelelő memóriakezelést `Dispose()` hívások.
+
+**Milyen típusú űrlapmezők kinyerhetők?**  
+Minden szabványos űrlapmezőtípus, beleértve a szövegmezőket, választógombokat, jelölőnégyzeteket és egyebeket.
+
+**Alkalmas az Aspose.PDF for .NET kereskedelmi használatra?**  
+Természetesen, de győződjön meg arról, hogy rendelkezik a felhasználási igényeinek megfelelő licenccel.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/pdf/net/)

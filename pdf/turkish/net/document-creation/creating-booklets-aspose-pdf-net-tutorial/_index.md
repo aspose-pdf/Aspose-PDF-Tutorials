@@ -140,20 +140,20 @@ Bu eğitimde, Aspose.PDF for .NET kullanarak PDF dosyalarını kitapçıklara na
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'in birincil kullanımı nedir?**
-   - .NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için kullanılır.
+**Aspose.PDF for .NET'in birincil kullanımı nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için kullanılır.
 
-2. **Özel sayfa boyutlarına sahip kitapçıklar oluşturabilir miyim?**
-   - Evet, herhangi birini belirtebilirsiniz `PageSize` çağrılırken numaralandırma değeri `MakeBooklet`.
+**Özel sayfa boyutlarına sahip kitapçıklar oluşturabilir miyim?**  
+Evet, herhangi birini belirtebilirsiniz `PageSize` çağrılırken numaralandırma değeri `MakeBooklet`.
 
-3. **Aspose.PDF ile ilgili lisanslama sorunlarını nasıl çözebilirim?**
-   - Ücretsiz denemeyle başlayın veya değerlendirme amaçlı geçici bir lisans talep edin.
+**Aspose.PDF ile ilgili lisanslama sorunlarını nasıl çözebilirim?**  
+Ücretsiz denemeyle başlayın veya değerlendirme amaçlı geçici bir lisans talep edin.
 
-4. **Kitapçık oluşturmada sık yapılan hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve yetersiz izinler yer alır; bunlar kurulumunuzu doğrulayarak çözülebilir.
+**Kitapçık oluşturmada sık yapılan hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve yetersiz izinler yer alır; bunlar kurulumunuzu doğrulayarak çözülebilir.
 
-5. **Aspose.PDF'yi mevcut .NET uygulamalarına entegre edebilir miyim?**
-   - Kesinlikle! Çeşitli .NET projeleriyle kolayca entegre edilebilecek şekilde tasarlanmıştır.
+**Aspose.PDF'yi mevcut .NET uygulamalarına entegre edebilir miyim?**  
+Kesinlikle! Çeşitli .NET projeleriyle kolayca entegre edilebilecek şekilde tasarlanmıştır.
 
 ## Kaynaklar
 

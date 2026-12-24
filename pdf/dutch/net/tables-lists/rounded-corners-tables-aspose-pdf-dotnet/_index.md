@@ -137,20 +137,20 @@ Als u verder wilt ontdekken wat Aspose.PDF te bieden heeft, kunt u zich verdiepe
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van PDF-documenten in .NET-omgevingen.
-   
-2. **Hoe installeer ik Aspose.PDF?**
-   - Gebruik de pakketbeheerder of NuGet UI zoals hierboven beschreven om het aan uw project toe te voegen.
+**Wat is Aspose.PDF?**  
+Een krachtige bibliotheek voor het programmatisch beheren van PDF-documenten in .NET-omgevingen.
 
-3. **Kan ik afgeronde hoeken gebruiken bij andere tafelstijlen?**
-   - Ja, u kunt afgeronde hoeken combineren met diverse randstijlen en kleuren voor een meer persoonlijk ontwerp.
+**Hoe installeer ik Aspose.PDF?**  
+Gebruik de pakketbeheerder of NuGet UI zoals hierboven beschreven om het aan uw project toe te voegen.
 
-4. **Wat zijn enkele best practices voor prestaties bij het gebruik van Aspose.PDF?**
-   - Gooi objecten snel weg en maak gebruik van ingebouwde functies om complexe handelingen efficiënt uit te voeren.
+**Kan ik afgeronde hoeken gebruiken bij andere tafelstijlen?**  
+Ja, u kunt afgeronde hoeken combineren met diverse randstijlen en kleuren voor een meer persoonlijk ontwerp.
 
-5. **Is voor alle vormen van gebruik van Aspose.PDF een licentie vereist?**
-   - Voor een eerste verkenning is een gratis proefversie voldoende, maar voor productiegebruik is een betaalde licentie vereist.
+**Wat zijn enkele best practices voor prestaties bij het gebruik van Aspose.PDF?**  
+Gooi objecten snel weg en maak gebruik van ingebouwde functies om complexe handelingen efficiënt uit te voeren.
+
+**Is voor alle vormen van gebruik van Aspose.PDF een licentie vereist?**  
+Voor een eerste verkenning is een gratis proefversie voldoende, maar voor productiegebruik is een betaalde licentie vereist.
 
 ## Bronnen
 

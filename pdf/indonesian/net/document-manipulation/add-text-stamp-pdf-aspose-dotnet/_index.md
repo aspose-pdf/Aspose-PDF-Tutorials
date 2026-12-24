@@ -144,20 +144,21 @@ Anda kini telah mempelajari cara menambahkan stempel teks ke PDF menggunakan Asp
 - Jelajahi fitur-fitur lebih canggih yang ditawarkan oleh Aspose.PDF.
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menambahkan beberapa prangko ke PDF?** 
-   Anda dapat membuat tambahan `TextStamp` objek dan menggunakan `AddStamp()` metode pada halaman atau bagian berbeda di dokumen Anda.
 
-2. **Bisakah saya mengubah sudut putaran prangko?**
-   Ya, gunakan `Rotate` properti untuk mengatur sudut yang diinginkan menggunakan konstanta yang telah ditentukan sebelumnya seperti `Rotation.on90`.
+**Bagaimana cara menambahkan beberapa prangko ke PDF?**  
+Anda dapat membuat tambahan `TextStamp` objek dan menggunakan `AddStamp()` metode pada halaman atau bagian berbeda di dokumen Anda.
 
-3. **Apakah mungkin untuk menambahkan prangko teks dalam bahasa selain bahasa Inggris?**
-   Tentu saja! Aspose.PDF mendukung berbagai macam font untuk berbagai skrip dan bahasa.
+**Bisakah saya mengubah sudut putaran prangko?**  
+Ya, gunakan `Rotate` properti untuk mengatur sudut yang diinginkan menggunakan konstanta yang telah ditentukan sebelumnya seperti `Rotation.on90`.
 
-4. **Bagaimana jika saya ingin menambahkan prangko gambar?**
-   Anda dapat menggunakan `ImageStamp` kelas untuk menambahkan gambar sebagai prangko, yang menawarkan opsi penyesuaian serupa.
+**Apakah mungkin untuk menambahkan prangko teks dalam bahasa selain bahasa Inggris?**  
+Tentu saja! Aspose.PDF mendukung berbagai macam font untuk berbagai skrip dan bahasa.
 
-5. **Bagaimana cara menangani kesalahan saat menyimpan PDF?**
-   Gunakan blok try-catch di sekitar operasi penyimpanan Anda dan periksa detail pengecualian untuk pemecahan masalah.
+**Bagaimana jika saya ingin menambahkan prangko gambar?**  
+Anda dapat menggunakan `ImageStamp` kelas untuk menambahkan gambar sebagai prangko, yang menawarkan opsi penyesuaian serupa.
+
+**Bagaimana cara menangani kesalahan saat menyimpan PDF?**  
+Gunakan blok try-catch di sekitar operasi penyimpanan Anda dan periksa detail pengecualian untuk pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

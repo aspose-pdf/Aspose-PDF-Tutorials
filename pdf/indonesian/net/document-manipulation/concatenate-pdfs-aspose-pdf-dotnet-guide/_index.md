@@ -144,16 +144,20 @@ Siap untuk mencobanya? Terapkan solusi ini hari ini dan rasakan kemudahan mengel
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka serbaguna untuk menangani operasi PDF dalam aplikasi .NET, menawarkan berbagai fungsi termasuk pembuatan, manipulasi, dan konversi PDF.
-2. **Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**
-   - Gunakan pemrosesan batch dan kelola sumber daya secara efisien untuk mengoptimalkan kinerja saat menangani file besar.
-3. **Bisakah saya menggabungkan halaman tertentu saja?**
-   - Ya, Anda dapat menentukan halaman tertentu dari dokumen sumber menggunakan `Document.Pages` koleksi.
-4. **Apakah ada batasan jumlah PDF yang dapat saya gabungkan sekaligus?**
-   - Tidak ada batasan yang pasti, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan ukuran dokumen.
-5. **Apa yang harus saya lakukan jika saya menemukan kesalahan selama penggabungan?**
-   - Periksa jalur file, izin, dan pastikan Anda menggunakan versi .NET yang kompatibel untuk mengatasi masalah umum.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka serbaguna untuk menangani operasi PDF dalam aplikasi .NET, menawarkan berbagai fungsi termasuk pembuatan, manipulasi, dan konversi PDF.
+
+**Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**  
+Gunakan pemrosesan batch dan kelola sumber daya secara efisien untuk mengoptimalkan kinerja saat menangani file besar.
+
+**Bisakah saya menggabungkan halaman tertentu saja?**  
+Ya, Anda dapat menentukan halaman tertentu dari dokumen sumber menggunakan `Document.Pages` koleksi.
+
+**Apakah ada batasan jumlah PDF yang dapat saya gabungkan sekaligus?**  
+Tidak ada batasan yang pasti, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan ukuran dokumen.
+
+**Apa yang harus saya lakukan jika saya menemukan kesalahan selama penggabungan?**  
+Periksa jalur file, izin, dan pastikan Anda menggunakan versi .NET yang kompatibel untuk mengatasi masalah umum.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

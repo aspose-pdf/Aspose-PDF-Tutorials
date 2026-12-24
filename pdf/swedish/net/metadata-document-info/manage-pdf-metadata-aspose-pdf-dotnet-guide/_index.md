@@ -139,20 +139,21 @@ Du har framgångsrikt lärt dig hur man hanterar PDF-metadata med Aspose.PDF fö
 - Utforska integrationsmöjligheter med molntjänster för automatiserade arbetsflöden.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.PDF i mitt projekt?**
-   - Använd pakethanteraren NuGet, .NET CLI eller pakethanteraren för att lägga till Aspose.PDF i din lösning.
 
-2. **Kan jag uppdatera metadata utan att öppna en PDF-fil?**
-   - Nej, du måste öppna dokumentet med Aspose.PDF:er `Document` klassen innan den får åtkomst till dess egenskaper.
+**Hur installerar jag Aspose.PDF i mitt projekt?**  
+Använd pakethanteraren NuGet, .NET CLI eller pakethanteraren för att lägga till Aspose.PDF i din lösning.
 
-3. **Vilka är några vanliga problem när man ställer in PDF-information?**
-   - Se till att den inmatade PDF-filen inte är skadad och att sökvägarna till filerna är korrekt angivna.
+**Kan jag uppdatera metadata utan att öppna en PDF-fil?**  
+Nej, du måste öppna dokumentet med Aspose.PDF:er `Document` klassen innan den får åtkomst till dess egenskaper.
 
-4. **Finns det en gräns för hur många dokument jag kan behandla samtidigt?**
-   - Det finns ingen inneboende gräns, men prestandan kan försämras med mycket stora batcher eller filstorlekar.
+**Vilka är några vanliga problem när man ställer in PDF-information?**  
+Se till att den inmatade PDF-filen inte är skadad och att sökvägarna till filerna är korrekt angivna.
 
-5. **Hur får jag en tillfällig licens för Aspose.PDF?**
-   - Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) på Asposes webbplats för att begära en.
+**Finns det en gräns för hur många dokument jag kan behandla samtidigt?**  
+Det finns ingen inneboende gräns, men prestandan kan försämras med mycket stora batcher eller filstorlekar.
+
+**Hur får jag en tillfällig licens för Aspose.PDF?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) på Asposes webbplats för att begära en.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider och API-referenser på [Aspose PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/).

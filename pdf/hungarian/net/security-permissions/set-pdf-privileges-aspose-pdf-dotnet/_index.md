@@ -170,20 +170,20 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Alkalm
 
 ## GYIK szekció
 
-1. **Mi a PDF-engedélyek beállításának elsődleges célja?**
-   A PDF-engedélyek beállítása segít a felhasználói műveletek szabályozásában, védve a dokumentum integritását és bizalmas jellegét.
+**Mi a PDF-engedélyek beállításának elsődleges célja?**  
+A PDF-engedélyek beállítása segít a felhasználói műveletek szabályozásában, védve a dokumentum integritását és bizalmas jellegét.
 
-2. **Beállíthatok egyszerre több jogosultságot is?**
-   Igen, különféle engedélyeket, például nyomtatást, másolást és módosítást egyszerre konfigurálhat a `DocumentPrivilege`.
+**Beállíthatok egyszerre több jogosultságot is?**  
+Igen, különféle engedélyeket, például nyomtatást, másolást és módosítást egyszerre konfigurálhat a `DocumentPrivilege`.
 
-3. **Hogyan kezeljem a jogosultságbeállításokban előforduló hibákat?**
-   Győződjön meg arról, hogy a módszerek helyes sorrendjét követte: először kösse össze a PDF-et, majd állítsa be az engedélyeket.
+**Hogyan kezeljem a jogosultságbeállításokban előforduló hibákat?**  
+Győződjön meg arról, hogy a módszerek helyes sorrendjét követte: először kösse össze a PDF-et, majd állítsa be az engedélyeket.
 
-4. **Alkalmas-e az Aspose.PDF for .NET nagyméretű dokumentumfeldolgozásra?**
-   Igen, megfelelő teljesítményoptimalizálási technikákkal, mint például a kötegelt feldolgozás és a hatékony memóriakezelés.
+**Alkalmas-e az Aspose.PDF for .NET nagyméretű dokumentumfeldolgozásra?**  
+Igen, megfelelő teljesítményoptimalizálási technikákkal, mint például a kötegelt feldolgozás és a hatékony memóriakezelés.
 
-5. **Hol találok további haladó funkciókat az Aspose.PDF-ben?**
-   Nézd meg a [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókat talál a titkosításról, az űrlapkezelésről és más speciális funkciókról.
+**Hol találok további haladó funkciókat az Aspose.PDF-ben?**  
+Nézd meg a [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókat talál a titkosításról, az űrlapkezelésről és más speciális funkciókról.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

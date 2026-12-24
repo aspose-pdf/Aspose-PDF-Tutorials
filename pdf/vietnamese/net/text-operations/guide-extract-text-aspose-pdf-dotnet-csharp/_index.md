@@ -130,16 +130,21 @@ Bạn đã nắm vững những kiến thức cơ bản về trích xuất văn 
 Chúng tôi khuyến khích bạn triển khai giải pháp này trong các dự án của mình. Nếu bạn có thắc mắc, hãy liên hệ qua diễn đàn hỗ trợ.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý việc trích xuất văn bản PDF nhiều trang như thế nào?**
-   - Sử dụng `ExtractText()` phương pháp lặp đi lặp lại cho từng trang nếu cần hoặc để Aspose.PDF quản lý nội bộ như trong ví dụ.
-2. **Tôi có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Có, hãy đặt mật khẩu bằng phương pháp do Aspose.PDF cung cấp để giải mã và trích xuất văn bản từ các tệp được bảo vệ.
-3. **Có một số giải pháp thay thế nào cho Aspose.PDF để trích xuất văn bản không?**
-   - Các thư viện như iTextSharp hoặc PdfFocus cung cấp khả năng xử lý PDF, nhưng Aspose.PDF nổi tiếng về tính mạnh mẽ và hỗ trợ.
-4. **Làm thế nào để cải thiện hiệu suất ứng dụng của tôi khi sử dụng Aspose.PDF?**
-   - Tối ưu hóa bằng cách quản lý bộ nhớ hiệu quả và cân nhắc xử lý không đồng bộ khi có thể.
-5. **Có phiên bản miễn phí của Aspose.PDF không?**
-   - Có bản dùng thử giới hạn 30 ngày, cùng với tùy chọn cấp phép tạm thời để đánh giá mở rộng.
+
+**Tôi phải xử lý việc trích xuất văn bản PDF nhiều trang như thế nào?**  
+Sử dụng `ExtractText()` phương pháp lặp đi lặp lại cho từng trang nếu cần hoặc để Aspose.PDF quản lý nội bộ như trong ví dụ.
+
+**Tôi có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu không?**  
+Có, hãy đặt mật khẩu bằng phương pháp do Aspose.PDF cung cấp để giải mã và trích xuất văn bản từ các tệp được bảo vệ.
+
+**Có một số giải pháp thay thế nào cho Aspose.PDF để trích xuất văn bản không?**  
+Các thư viện như iTextSharp hoặc PdfFocus cung cấp khả năng xử lý PDF, nhưng Aspose.PDF nổi tiếng về tính mạnh mẽ và hỗ trợ.
+
+**Làm thế nào để cải thiện hiệu suất ứng dụng của tôi khi sử dụng Aspose.PDF?**  
+Tối ưu hóa bằng cách quản lý bộ nhớ hiệu quả và cân nhắc xử lý không đồng bộ khi có thể.
+
+**Có phiên bản miễn phí của Aspose.PDF không?**  
+Có bản dùng thử giới hạn 30 ngày, cùng với tùy chọn cấp phép tạm thời để đánh giá mở rộng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

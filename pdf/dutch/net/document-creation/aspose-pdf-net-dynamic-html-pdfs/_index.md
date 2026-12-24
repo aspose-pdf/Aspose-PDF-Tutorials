@@ -150,20 +150,20 @@ Ontdek het verder door deze technieken te integreren in grotere projecten of te 
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.PDF voor .NET gebruiken in webapplicaties?**
-   - Ja, het is volledig compatibel met ASP.NET-projecten.
-   
-2. **Hoe kan ik de HTML-stijl verder aanpassen?**
-   - Gebruik CSS binnen uw HTML-fragmenten voor geavanceerde stylingopties.
-   
-3. **Zit er een limiet aan de grootte van het PDF-bestand dat ik kan maken?**
-   - Aspose.PDF kan grote bestanden efficiënt verwerken, maar test altijd met de verwachte datavolumes.
+**Kan ik Aspose.PDF voor .NET gebruiken in webapplicaties?**  
+Ja, het is volledig compatibel met ASP.NET-projecten.
 
-4. **Wat moet ik doen als mijn HTML-inhoud niet wordt weergegeven zoals verwacht?**
-   - Zorg ervoor dat uw HTML goed is opgemaakt en compatibel is met de rendering engine van Aspose.PDF.
-   
-5. **Hoe ga ik om met afbeeldingen in mijn HTML-fragmenten?**
-   - Voeg afbeeldingslabels toe aan de HTML, zodat alle bronnen tijdens runtime toegankelijk zijn.
+**Hoe kan ik de HTML-stijl verder aanpassen?**  
+Gebruik CSS binnen uw HTML-fragmenten voor geavanceerde stylingopties.
+
+**Zit er een limiet aan de grootte van het PDF-bestand dat ik kan maken?**  
+Aspose.PDF kan grote bestanden efficiënt verwerken, maar test altijd met de verwachte datavolumes.
+
+**Wat moet ik doen als mijn HTML-inhoud niet wordt weergegeven zoals verwacht?**  
+Zorg ervoor dat uw HTML goed is opgemaakt en compatibel is met de rendering engine van Aspose.PDF.
+
+**Hoe ga ik om met afbeeldingen in mijn HTML-fragmenten?**  
+Voeg afbeeldingslabels toe aan de HTML, zodat alle bronnen tijdens runtime toegankelijk zijn.
 
 ## Bronnen
 

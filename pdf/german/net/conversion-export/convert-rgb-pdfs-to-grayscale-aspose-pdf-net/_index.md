@@ -122,16 +122,21 @@ In diesem Tutorial haben wir untersucht, wie Sie RGB-PDFs mit Aspose.PDF für .N
 Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Projekt und erleben Sie den Unterschied!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Es handelt sich um eine Bibliothek, die erweiterte PDF-Manipulationen, einschließlich Konvertierungen und Bearbeitungen, ermöglicht.
-2. **Wie beginne ich mit Aspose.PDF?**
-   - Installieren Sie über den NuGet-Paket-Manager oder mithilfe der .NET-CLI, wie oben gezeigt.
-3. **Kann ich diese Funktion in der Stapelverarbeitung verwenden?**
-   - Ja, Sie können mehrere Dateien durchlaufen und dieselbe Konvertierungsstrategie anwenden.
-4. **Fallen für Aspose.PDF Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar. Für eine längere Nutzung über den Testzeitraum hinaus ist jedoch der Erwerb einer Lizenz erforderlich.
-5. **Was sind die Systemanforderungen?**
-   - Jede Umgebung, die .NET Framework oder .NET Core unterstützt, kann Aspose.PDF verwenden.
+
+**Was ist Aspose.PDF für .NET?**  
+Es handelt sich um eine Bibliothek, die erweiterte PDF-Manipulationen, einschließlich Konvertierungen und Bearbeitungen, ermöglicht.
+
+**Wie beginne ich mit Aspose.PDF?**  
+Installieren Sie über den NuGet-Paket-Manager oder mithilfe der .NET-CLI, wie oben gezeigt.
+
+**Kann ich diese Funktion in der Stapelverarbeitung verwenden?**  
+Ja, Sie können mehrere Dateien durchlaufen und dieselbe Konvertierungsstrategie anwenden.
+
+**Fallen für Aspose.PDF Kosten an?**  
+Eine kostenlose Testversion ist verfügbar. Für eine längere Nutzung über den Testzeitraum hinaus ist jedoch der Erwerb einer Lizenz erforderlich.
+
+**Was sind die Systemanforderungen?**  
+Jede Umgebung, die .NET Framework oder .NET Core unterstützt, kann Aspose.PDF verwenden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

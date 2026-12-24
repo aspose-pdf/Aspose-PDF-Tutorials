@@ -129,20 +129,20 @@ Erkunden Sie die umfangreiche Dokumentation oder experimentieren Sie mit anderen
 
 ## FAQ-Bereich
 
-1. **Was sind XMP-Metadaten?**
-   - XMP (Extensible Metadata Platform) ist ein Standard zur Verwaltung von Metainformationen über digitale Dokumente und Medien.
+**Was sind XMP-Metadaten?**  
+XMP (Extensible Metadata Platform) ist ein Standard zur Verwaltung von Metainformationen über digitale Dokumente und Medien.
 
-2. **Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**
-   - Gehen Sie bei der Dateiverwaltung effizient vor, laden Sie wenn möglich nur die erforderlichen Teile des Dokuments und stellen Sie die ordnungsgemäße Entsorgung von Objekten sicher.
+**Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**  
+Gehen Sie bei der Dateiverwaltung effizient vor, laden Sie wenn möglich nur die erforderlichen Teile des Dokuments und stellen Sie die ordnungsgemäße Entsorgung von Objekten sicher.
 
-3. **Kann ich mit Aspose.PDF vorhandene Metadaten in einer PDF-Datei ändern?**
-   - Ja, Sie können vorhandene Metadatenfelder in einem PDF-Dokument lesen und überschreiben.
+**Kann ich mit Aspose.PDF vorhandene Metadaten in einer PDF-Datei ändern?**  
+Ja, Sie können vorhandene Metadatenfelder in einem PDF-Dokument lesen und überschreiben.
 
-4. **Welche häufigen Fehler treten beim Festlegen von XMP-Metadaten auf?**
-   - Zu den häufigsten Problemen zählen eine falsche Namespace-Registrierung oder der Versuch, auf nicht vorhandene Metadateneigenschaften zuzugreifen.
+**Welche häufigen Fehler treten beim Festlegen von XMP-Metadaten auf?**  
+Zu den häufigsten Problemen zählen eine falsche Namespace-Registrierung oder der Versuch, auf nicht vorhandene Metadateneigenschaften zuzugreifen.
 
-5. **Gibt es Unterstützung für die Stapelverarbeitung mehrerer PDFs?**
-   - Aspose.PDF unterstützt das Durchlaufen von Verzeichnissen mit PDF-Dateien und das Anwenden von Vorgängen in einer Schleife, wodurch die Stapelverarbeitung ermöglicht wird.
+**Gibt es Unterstützung für die Stapelverarbeitung mehrerer PDFs?**  
+Aspose.PDF unterstützt das Durchlaufen von Verzeichnissen mit PDF-Dateien und das Anwenden von Vorgängen in einer Schleife, wodurch die Stapelverarbeitung ermöglicht wird.
 
 ## Ressourcen
 

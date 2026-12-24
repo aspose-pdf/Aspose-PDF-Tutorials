@@ -202,20 +202,20 @@ By following this tutorial, you've learned how to draw transparent shapes on PDF
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   - A powerful library to create, manipulate, and render PDF documents programmatically in .NET environments.
+**What is Aspose.PDF for .NET?**  
+A powerful library to create, manipulate, and render PDF documents programmatically in .NET environments.
 
-2. **How do I set transparency levels in shapes?**
-   - Use the `Color.FromArgb` method with an alpha value between 0 (fully transparent) and 255 (opaque).
+**How do I set transparency levels in shapes?**  
+Use the `Color.FromArgb` method with an alpha value between 0 (fully transparent) and 255 (opaque).
 
-3. **Can Aspose.PDF draw other shapes besides rectangles?**
-   - Yes, it supports various shapes like circles, ellipses, lines, and more.
+**Can Aspose.PDF draw other shapes besides rectangles?**  
+Yes, it supports various shapes like circles, ellipses, lines, and more.
 
-4. **What are some common performance issues when using Aspose.PDF?**
-   - High memory usage with large documents can be mitigated by optimizing object handling and leveraging built-in features.
+**What are some common performance issues when using Aspose.PDF?**  
+High memory usage with large documents can be mitigated by optimizing object handling and leveraging built-in features.
 
-5. **Where can I get help if I encounter issues?**
-   - Visit the Aspose forums for support or consult the extensive documentation available on their website.
+**Where can I get help if I encounter issues?**  
+Visit the Aspose forums for support or consult the extensive documentation available on their website.
 
 ## Resources
 

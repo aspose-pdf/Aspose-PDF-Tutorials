@@ -156,20 +156,20 @@ Siap untuk menerapkan pengetahuan ini? Cobalah menerapkannya dalam proyek nyata 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka canggih yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi berkas PDF secara terprogram dalam C#.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka canggih yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi berkas PDF secara terprogram dalam C#.
 
-2. **Bisakah saya menghapus beberapa penanda sekaligus?**
-   - API mendukung penghapusan bookmark secara individual berdasarkan judul. Pertimbangkan untuk mengulangi judul jika Anda perlu menghapus beberapa bookmark.
+**Bisakah saya menghapus beberapa penanda sekaligus?**  
+API mendukung penghapusan bookmark secara individual berdasarkan judul. Pertimbangkan untuk mengulangi judul jika Anda perlu menghapus beberapa bookmark.
 
-3. **Apakah Aspose.PDF gratis untuk digunakan?**
-   - Anda dapat memulai dengan uji coba gratis dan kemudian memilih lisensi sementara atau penuh tergantung kebutuhan Anda.
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Anda dapat memulai dengan uji coba gratis dan kemudian memilih lisensi sementara atau penuh tergantung kebutuhan Anda.
 
-4. **Bagaimana cara menangani pengecualian saat menghapus penanda buku?**
-   - Terapkan blok try-catch di sekitar operasi PDF Anda untuk mengelola kesalahan seperti masalah akses file atau dokumen rusak dengan baik.
+**Bagaimana cara menangani pengecualian saat menghapus penanda buku?**  
+Terapkan blok try-catch di sekitar operasi PDF Anda untuk mengelola kesalahan seperti masalah akses file atau dokumen rusak dengan baik.
 
-5. **Bisakah metode ini digunakan dalam aplikasi komersial?**
-   - Ya, tetapi lisensi yang dibeli diperlukan untuk penggunaan komersial penuh tanpa batasan evaluasi.
+**Bisakah metode ini digunakan dalam aplikasi komersial?**  
+Ya, tetapi lisensi yang dibeli diperlukan untuk penggunaan komersial penuh tanpa batasan evaluasi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

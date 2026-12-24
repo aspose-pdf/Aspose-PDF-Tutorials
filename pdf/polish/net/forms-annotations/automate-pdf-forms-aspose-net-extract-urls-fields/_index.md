@@ -126,20 +126,20 @@ tym samouczku dowiedziałeś się, jak używać Aspose.PDF dla .NET do automatyz
 
 ## Sekcja FAQ
 
-1. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Odszyfruj za pomocą `Document.Decrypt("password")` przed przetworzeniem pól.
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Odszyfruj za pomocą `Document.Decrypt("password")` przed przetworzeniem pól.
 
-2. **Czy mogę wyodrębnić obrazy z formularza PDF?**
-   - Tak, użyj `XImageCollection` w modelu obiektów dokumentu w celu uzyskania dostępu do obrazów.
+**Czy mogę wyodrębnić obrazy z formularza PDF?**  
+Tak, użyj `XImageCollection` w modelu obiektów dokumentu w celu uzyskania dostępu do obrazów.
 
-3. **Co się stanie, jeśli nazwa pola jest nieprawidłowa?**
-   - Upewnij się, że stosujesz poprawną wielkość liter i pisownię, zgodnie z definicją podaną w pliku PDF.
+**Co się stanie, jeśli nazwa pola jest nieprawidłowa?**  
+Upewnij się, że stosujesz poprawną wielkość liter i pisownię, zgodnie z definicją podaną w pliku PDF.
 
-4. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Przetwarzaj strony pojedynczo lub, jeśli to możliwe, wyodrębniaj tylko potrzebne sekcje.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Przetwarzaj strony pojedynczo lub, jeśli to możliwe, wyodrębniaj tylko potrzebne sekcje.
 
-5. **Czy mogę używać Aspose.PDF w innych językach programowania?**
-   - Tak, Aspose oferuje biblioteki dla języków Java, C++ i innych!
+**Czy mogę używać Aspose.PDF w innych językach programowania?**  
+Tak, Aspose oferuje biblioteki dla języków Java, C++ i innych!
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

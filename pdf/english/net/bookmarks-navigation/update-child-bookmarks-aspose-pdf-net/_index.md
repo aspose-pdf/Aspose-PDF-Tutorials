@@ -146,20 +146,20 @@ Experiment with more advanced features like creating new bookmarks or merging mu
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF for .NET?**
-   - Use the .NET CLI, Package Manager, or NuGet UI as described above.
+**How do I install Aspose.PDF for .NET?**  
+Use the .NET CLI, Package Manager, or NuGet UI as described above.
 
-2. **Can I update bookmarks without a license?**
-   - Yes, using a temporary license provides full feature access for testing.
+**Can I update bookmarks without a license?**  
+Yes, using a temporary license provides full feature access for testing.
 
-3. **What are some common errors when updating bookmarks?**
-   - Ensure correct indexing and check file permissions during save operations.
+**What are some common errors when updating bookmarks?**  
+Ensure correct indexing and check file permissions during save operations.
 
-4. **Is Aspose.PDF .NET compatible with all versions of .NET Core?**
-   - It is generally compatible with .NET 4.6.1 or later, including .NET Core/5+.
+**Is Aspose.PDF .NET compatible with all versions of .NET Core?**  
+It is generally compatible with .NET 4.6.1 or later, including .NET Core/5+.
 
-5. **How can I handle large PDFs efficiently?**
-   - Employ memory management practices and batch processing techniques.
+**How can I handle large PDFs efficiently?**  
+Employ memory management practices and batch processing techniques.
 
 ## Resources
 

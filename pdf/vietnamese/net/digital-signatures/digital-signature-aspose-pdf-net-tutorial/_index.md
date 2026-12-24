@@ -141,16 +141,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách ký số PDF 
 
 ## Phần Câu hỏi thường gặp
 
-1. **PKCS#1 là gì?**
-   - Một tiêu chuẩn mật mã để tạo chữ ký an toàn.
-2. **Làm thế nào để tôi có thể dùng thử Aspose.PDF miễn phí?**
-   - Ghé thăm [Dùng thử miễn phí](https://releases.aspose.com/pdf/net/) trang trên trang web của họ.
-3. **Tôi có thể ký nhiều trang cùng một lúc không?**
-   - Có, bạn có thể chỉ định thông tin chữ ký khác nhau cho mỗi trang.
-4. **Nếu chữ ký số của tôi không hiển thị đúng thì sao?**
-   - Kiểm tra cài đặt hình chữ nhật và đường dẫn hình ảnh.
-5. **Quy trình ký của Aspose.PDF an toàn đến mức nào?**
-   - Nó sử dụng các phương pháp mã hóa theo tiêu chuẩn công nghiệp để đảm bảo tính bảo mật mạnh mẽ.
+**PKCS#1 là gì?**  
+Một tiêu chuẩn mật mã để tạo chữ ký an toàn.
+
+**Làm thế nào để tôi có thể dùng thử Aspose.PDF miễn phí?**  
+Ghé thăm [Dùng thử miễn phí](https://releases.aspose.com/pdf/net/) trang trên trang web của họ.
+
+**Tôi có thể ký nhiều trang cùng một lúc không?**  
+Có, bạn có thể chỉ định thông tin chữ ký khác nhau cho mỗi trang.
+
+**Nếu chữ ký số của tôi không hiển thị đúng thì sao?**  
+Kiểm tra cài đặt hình chữ nhật và đường dẫn hình ảnh.
+
+**Quy trình ký của Aspose.PDF an toàn đến mức nào?**  
+Nó sử dụng các phương pháp mã hóa theo tiêu chuẩn công nghiệp để đảm bảo tính bảo mật mạnh mẽ.
 
 ## Tài nguyên
 

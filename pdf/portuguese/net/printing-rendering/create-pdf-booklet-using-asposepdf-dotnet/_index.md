@@ -125,16 +125,21 @@ Criar livretos em PDF com o Aspose.PDF .NET é uma maneira poderosa de aprimorar
 Sinta-se à vontade para tentar implementar o que aprendeu em um projeto ou compartilhe suas experiências conosco!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF .NET?**
-   - Uma biblioteca que permite aos desenvolvedores criar e manipular arquivos PDF em aplicativos .NET.
-2. **Posso usar o Aspose.PDF para projetos comerciais?**
-   - Sim, mas você precisará comprar uma licença para uso de longo prazo além do período de teste.
-3. **Quais formatos podem ser convertidos em livretos?**
-   - Qualquer formato de arquivo PDF padrão é elegível para conversão de livreto com o Aspose.PDF.
-4. **Como lidar com arquivos PDF grandes?**
-   - Otimize seu código gerenciando a memória de forma eficiente e considere processar arquivos em lotes.
-5. **Posso integrar esse recurso em um aplicativo web?**
-   - Sim, você pode usar o Aspose.PDF em aplicativos .NET do lado do servidor para gerar livretos dinamicamente.
+
+**O que é Aspose.PDF .NET?**  
+Uma biblioteca que permite aos desenvolvedores criar e manipular arquivos PDF em aplicativos .NET.
+
+**Posso usar o Aspose.PDF para projetos comerciais?**  
+Sim, mas você precisará comprar uma licença para uso de longo prazo além do período de teste.
+
+**Quais formatos podem ser convertidos em livretos?**  
+Qualquer formato de arquivo PDF padrão é elegível para conversão de livreto com o Aspose.PDF.
+
+**Como lidar com arquivos PDF grandes?**  
+Otimize seu código gerenciando a memória de forma eficiente e considere processar arquivos em lotes.
+
+**Posso integrar esse recurso em um aplicativo web?**  
+Sim, você pode usar o Aspose.PDF em aplicativos .NET do lado do servidor para gerar livretos dinamicamente.
 
 ## Recursos
 - **Documentação**: Para obter informações mais detalhadas sobre os recursos do Aspose.PDF, visite [Documentação Aspose](https://reference.aspose.com/pdf/net/).

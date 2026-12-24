@@ -141,13 +141,18 @@ Selamat! Anda kini telah menguasai pembuatan permintaan HTTP terautentikasi dan 
 - Integrasikan solusi ini ke dalam proyek atau alur kerja yang lebih besar.
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini pada proyek Anda berikutnya. Bagikan pengalaman dan kustomisasi yang Anda buat!
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Aspose.PDF untuk .NET adalah pustaka yang hebat untuk membuat, memanipulasi, dan mengonversi dokumen PDF secara terprogram.
-2. **Bisakah saya mengonversi halaman HTML dengan JavaScript menjadi PDF menggunakan metode ini?**
-   - Ya, tetapi pastikan semua skrip dijalankan sebelum konversi untuk menangkap status akhir konten HTML Anda.
-3. **Bagaimana cara menangani respons HTTP yang besar secara efisien?**
-   - Alirkan data secara bertahap dan proses dalam potongan-potongan kecil daripada memuat semuanya ke dalam memori sekaligus.
-4. **Bagaimana jika file PDF saya memerlukan format atau gaya khusus?**
-   - Sesuaikan menggunakan API Aspose.PDF yang luas untuk menyesuaikan gaya, font, tata letak, dll.
-5. **Bisakah saya menggunakan metode ini dengan bahasa pemrograman lain?**
-   - Ya, Aspose.PDF tersedia untuk Java, C++, dan lainnya. Konsepnya serupa di semua platform.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Aspose.PDF untuk .NET adalah pustaka yang hebat untuk membuat, memanipulasi, dan mengonversi dokumen PDF secara terprogram.
+
+**Bisakah saya mengonversi halaman HTML dengan JavaScript menjadi PDF menggunakan metode ini?**  
+Ya, tetapi pastikan semua skrip dijalankan sebelum konversi untuk menangkap status akhir konten HTML Anda.
+
+**Bagaimana cara menangani respons HTTP yang besar secara efisien?**  
+Alirkan data secara bertahap dan proses dalam potongan-potongan kecil daripada memuat semuanya ke dalam memori sekaligus.
+
+**Bagaimana jika file PDF saya memerlukan format atau gaya khusus?**  
+Sesuaikan menggunakan API Aspose.PDF yang luas untuk menyesuaikan gaya, font, tata letak, dll.
+
+**Bisakah saya menggunakan metode ini dengan bahasa pemrograman lain?**  
+Ya, Aspose.PDF tersedia untuk Java, C++, dan lainnya. Konsepnya serupa di semua platform.

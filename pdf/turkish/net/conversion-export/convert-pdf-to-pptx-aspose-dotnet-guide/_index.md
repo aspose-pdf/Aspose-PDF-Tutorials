@@ -163,20 +163,20 @@ Denemeye hazır mısınız? Dalın [Aspose.PDF belgeleri](https://reference.aspo
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'yi macOS'a nasıl yüklerim?**
-   - .NET Core kullanın ve uyumlu bir paket yöneticisi kullanarak yukarıda belirtilen kurulum adımlarını izleyin.
+**Aspose.PDF'yi macOS'a nasıl yüklerim?**  
+.NET Core kullanın ve uyumlu bir paket yöneticisi kullanarak yukarıda belirtilen kurulum adımlarını izleyin.
 
-2. **Şifreli PDF'leri dönüştürebilir miyim?**
-   - Evet, belge yükleme sırasında gerekli şifreleri girerek korumalı PDF'leri yükleyebilirsiniz.
+**Şifreli PDF'leri dönüştürebilir miyim?**  
+Evet, belge yükleme sırasında gerekli şifreleri girerek korumalı PDF'leri yükleyebilirsiniz.
 
-3. **Slaytları resim olarak görüntüleme modunda görüntü kalitesini ayarlamak mümkün müdür?**
-   - Aspose.PDF slaytların görüntü olarak sunulmasına izin verse de, daha ileri görüntü kalitesi ayarlamaları başka bir kütüphane veya araçla son işlem gerektirebilir.
+**Slaytları resim olarak görüntüleme modunda görüntü kalitesini ayarlamak mümkün müdür?**  
+Aspose.PDF slaytların görüntü olarak sunulmasına izin verse de, daha ileri görüntü kalitesi ayarlamaları başka bir kütüphane veya araçla son işlem gerektirebilir.
 
-4. **Aspose.PDF'i çalıştırmak için sistem gereksinimleri nelerdir?**
-   - Belge işleme görevlerini yerine getirmek için uyumlu bir .NET ortamınız ve yeterli belleğiniz olduğundan emin olun.
+**Aspose.PDF'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+Belge işleme görevlerini yerine getirmek için uyumlu bir .NET ortamınız ve yeterli belleğiniz olduğundan emin olun.
 
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/pdf/10) Karşılaştığınız herhangi bir zorlukta yardım için.
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/pdf/10) Karşılaştığınız herhangi bir zorlukta yardım için.
 
 ## Kaynaklar
 - **Belgeleme**: Daha fazla ayrıntıyı şu adreste keşfedin: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

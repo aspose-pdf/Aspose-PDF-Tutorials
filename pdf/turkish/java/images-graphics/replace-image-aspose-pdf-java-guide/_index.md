@@ -135,16 +135,21 @@ Büyük PDF dosyalarını işlerken performansı optimize etmek için şu ipuçl
 Java için Aspose.PDF kullanarak bir PDF içindeki bir görüntüyü etkili bir şekilde nasıl değiştireceğinizi öğrendiniz. Bu özellik, belgeleri güncellerken zamandan ve emekten tasarruf sağlar. Becerilerinizi geliştirmek için Aspose.PDF tarafından sunulan ek özellikleri keşfedin ve bu işlevselliği daha büyük projelere veya sistemlere entegre etmeyi düşünün. Bu değişiklikleri iş akışınıza uygulamaya hazır mısınız? Deneyin!
 
 ## SSS Bölümü
-1. **Aspose.PDF for Java'yı kullanarak birden fazla resmi aynı anda değiştirebilir miyim?**
-   - Kütüphane çağrı başına bir görselin değiştirilmesine izin verirken, sayfalar ve yuvalar arasında programatik olarak geçiş yapabilirsiniz.
-2. **Değiştirme görüntüleri için hangi dosya biçimleri destekleniyor?**
-   - JPEG, PNG, BMP ve GIF gibi yaygın formatlar desteklenmektedir; PDF sürümünüzle uyumluluğunu doğrulayın.
-3. **Aspose.PDF'i kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümüyle başlayın, ancak tam erişim için bir lisans satın almanız veya geçici bir lisans talep etmeniz gerekir.
-4. **Görüntü değiştirme sırasında istisnaları nasıl ele alırım?**
-   - Dosya bulunamadı veya geçersiz sayfa numaraları gibi olası hataları yönetmek için kodunuzun etrafında try-catch blokları kullanın.
-5. **Bu özellik mevcut Java uygulamalarına entegre edilebilir mi?**
-   - Evet, Aspose.PDF kolay entegrasyon için tasarlanmıştır ve PDF düzenlemeleri gerektiren her türlü Java uygulamasını geliştirebilir.
+
+**Aspose.PDF for Java'yı kullanarak birden fazla resmi aynı anda değiştirebilir miyim?**  
+Kütüphane çağrı başına bir görselin değiştirilmesine izin verirken, sayfalar ve yuvalar arasında programatik olarak geçiş yapabilirsiniz.
+
+**Değiştirme görüntüleri için hangi dosya biçimleri destekleniyor?**  
+JPEG, PNG, BMP ve GIF gibi yaygın formatlar desteklenmektedir; PDF sürümünüzle uyumluluğunu doğrulayın.
+
+**Aspose.PDF'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümüyle başlayın, ancak tam erişim için bir lisans satın almanız veya geçici bir lisans talep etmeniz gerekir.
+
+**Görüntü değiştirme sırasında istisnaları nasıl ele alırım?**  
+Dosya bulunamadı veya geçersiz sayfa numaraları gibi olası hataları yönetmek için kodunuzun etrafında try-catch blokları kullanın.
+
+**Bu özellik mevcut Java uygulamalarına entegre edilebilir mi?**  
+Evet, Aspose.PDF kolay entegrasyon için tasarlanmıştır ve PDF düzenlemeleri gerektiren her türlü Java uygulamasını geliştirebilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF Java Belgeleri](https://reference.aspose.com/pdf/java/)

@@ -145,16 +145,21 @@ Ez az útmutató végigvezetett az Aspose.PDF for .NET hatékony funkcióin, a P
 **Következő lépések**Kísérletezzen különböző JavaScript műveletekkel, vagy fedezze fel az Aspose.PDF által kínált további funkciókat a PDF-fájlok további testreszabásához.
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**
-   - Töltsd le a legújabb verziót a NuGet-ről, állíts be egy licencet, és inicializáld a projektedben.
-2. **Hozzáadható JavaScript az összes oldalhoz?**
-   - Igen, a műveleteket egyenként is hozzárendelheti, vagy végigmehet oldalakon a szkriptek globális alkalmazásához.
-3. **Milyen gyakori problémák merülnek fel PDF fájlok mentésekor?**
-   - Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, és hogy a dokumentumot nem zárolta másik folyamat.
-4. **Ingyenes az Aspose.PDF kereskedelmi célú felhasználásra?**
-   - Létezik próbaverzió, de hosszú távú kereskedelmi használathoz licenc szükséges.
-5. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon memóriahatékony technikákat, és szükség esetén fontolja meg a darabokban (chunkokban) történő feldolgozást.
+
+**Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**  
+Töltsd le a legújabb verziót a NuGet-ről, állíts be egy licencet, és inicializáld a projektedben.
+
+**Hozzáadható JavaScript az összes oldalhoz?**  
+Igen, a műveleteket egyenként is hozzárendelheti, vagy végigmehet oldalakon a szkriptek globális alkalmazásához.
+
+**Milyen gyakori problémák merülnek fel PDF fájlok mentésekor?**  
+Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, és hogy a dokumentumot nem zárolta másik folyamat.
+
+**Ingyenes az Aspose.PDF kereskedelmi célú felhasználásra?**  
+Létezik próbaverzió, de hosszú távú kereskedelmi használathoz licenc szükséges.
+
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon memóriahatékony technikákat, és szükség esetén fontolja meg a darabokban (chunkokban) történő feldolgozást.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

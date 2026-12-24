@@ -145,16 +145,21 @@ In deze tutorial hebben we onderzocht hoe je afbeeldingen uit PDF-handtekeningve
 **Volgende stappen:** Overweeg om de meer geavanceerde functies van Aspose.PDF voor .NET, zoals het invullen van formulieren of digitaal ondertekenen, te verkennen om uw PDF-verwerkingsmogelijkheden verder te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik afbeeldingen uit niet-handtekeningvelden halen?**
-   - Ja, maar u moet de code aanpassen om verschillende veldtypen te targeten.
-2. **In welke formaten kan ik geëxtraheerde afbeeldingen opslaan?**
-   - U kunt elk ondersteund afbeeldingformaat (JPEG, PNG, enz.) kiezen met behulp van `System.Drawing.Imaging.ImageFormat`.
-3. **Hoe ga ik om met meerdere handtekeningvelden bij afbeeldingen?**
-   - Loop door elk veld en pas de extractielogica toe op elk toepasselijk veld. `SignatureField`.
-4. **Is Aspose.PDF voor .NET gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor uitgebreid of commercieel gebruik hebt u mogelijk een licentie nodig.
-5. **Wat moet ik doen als ik prestatieproblemen ervaar bij grote PDF-bestanden?**
-   - Overweeg het optimaliseren van resourcegebruik en het verwerken van documenten in batches.
+
+**Kan ik afbeeldingen uit niet-handtekeningvelden halen?**  
+Ja, maar u moet de code aanpassen om verschillende veldtypen te targeten.
+
+**In welke formaten kan ik geëxtraheerde afbeeldingen opslaan?**  
+U kunt elk ondersteund afbeeldingformaat (JPEG, PNG, enz.) kiezen met behulp van `System.Drawing.Imaging.ImageFormat`.
+
+**Hoe ga ik om met meerdere handtekeningvelden bij afbeeldingen?**  
+Loop door elk veld en pas de extractielogica toe op elk toepasselijk veld. `SignatureField`.
+
+**Is Aspose.PDF voor .NET gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor uitgebreid of commercieel gebruik hebt u mogelijk een licentie nodig.
+
+**Wat moet ik doen als ik prestatieproblemen ervaar bij grote PDF-bestanden?**  
+Overweeg het optimaliseren van resourcegebruik en het verwerken van documenten in batches.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

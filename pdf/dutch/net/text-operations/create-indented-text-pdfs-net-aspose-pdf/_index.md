@@ -147,20 +147,20 @@ Je hebt nu geleerd hoe je PDF's met ingesprongen tekstregels kunt maken met Aspo
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF?**
-   - Een bibliotheek waarmee .NET-ontwikkelaars PDF-documenten in hun toepassingen kunnen maken, bewerken en converteren.
-   
-2. **Hoe verwerk ik grote tekstgegevens efficiënt met Aspose.PDF?**
-   - Overweeg om de content op te delen in hanteerbare fragmenten of streamingmethoden te gebruiken voor de verwerking.
+**Wat is Aspose.PDF?**  
+Een bibliotheek waarmee .NET-ontwikkelaars PDF-documenten in hun toepassingen kunnen maken, bewerken en converteren.
 
-3. **Kan ik deze methode gebruiken om automatisch facturen te genereren?**
-   - Ja, het is perfect voor het maken van gestructureerde en leesbare facturen.
+**Hoe verwerk ik grote tekstgegevens efficiënt met Aspose.PDF?**  
+Overweeg om de content op te delen in hanteerbare fragmenten of streamingmethoden te gebruiken voor de verwerking.
 
-4. **Wat zijn de beste werkwijzen voor geheugenbeheer in .NET met Aspose.PDF?**
-   - Zorg voor een correcte afvoer van voorwerpen met behulp van `using` verklaringen of handmatige verwijderingsmethoden.
+**Kan ik deze methode gebruiken om automatisch facturen te genereren?**  
+Ja, het is perfect voor het maken van gestructureerde en leesbare facturen.
 
-5. **Waar kan ik meer documentatie over de functies van Aspose.PDF vinden?**
-   - Bezoek [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en API-referenties.
+**Wat zijn de beste werkwijzen voor geheugenbeheer in .NET met Aspose.PDF?**  
+Zorg voor een correcte afvoer van voorwerpen met behulp van `using` verklaringen of handmatige verwijderingsmethoden.
+
+**Waar kan ik meer documentatie over de functies van Aspose.PDF vinden?**  
+Bezoek [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 

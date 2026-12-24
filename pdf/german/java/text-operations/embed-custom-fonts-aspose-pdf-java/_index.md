@@ -139,16 +139,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für Java benutzerd
 Um die Möglichkeiten von Aspose.PDF weiter zu erkunden, sollten Sie auch andere Funktionen wie Formularverarbeitung oder digitale Signaturen in Betracht ziehen. Implementieren Sie diese Techniken noch heute und verbessern Sie Ihre Dokumentenverarbeitungs-Workflows!
 
 ## FAQ-Bereich
-1. **Kann ich mehrere benutzerdefinierte Schriftarten in eine PDF-Datei einbetten?**
-   - Ja, Sie können mehrere benutzerdefinierte Schriftarten einbetten, indem Sie mehrere konfigurieren `TextState` Objekte mit unterschiedlichen Schriftarten.
-2. **Was passiert, wenn meine eingebettete Schriftart auf einem anderen Computer nicht richtig angezeigt wird?**
-   - Stellen Sie sicher, dass die Schriftart über die richtige Lizenz zum Einbetten verfügt und dass alle erforderlichen Zeichen enthalten sind.
-3. **Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung von Aspose.PDF?**
-   - Erwerben Sie eine Lizenz von [Asposes Website](https://purchase.aspose.com/buy) um Testbeschränkungen aufzuheben.
-4. **Ist es möglich, diesen Prozess im Batchbetrieb zu automatisieren?**
-   - Ja, Sie können Skripte schreiben, um programmgesteuert mehrere PDFs mit eingebetteten Schriftarten zu generieren.
-5. **Welche Alternativen zu Aspose.PDF gibt es zum Einbetten benutzerdefinierter Schriftarten?**
-   - Andere Bibliotheken wie iText oder Apache PDFBox bieten ebenfalls Funktionen zum Einbetten von Schriftarten.
+
+**Kann ich mehrere benutzerdefinierte Schriftarten in eine PDF-Datei einbetten?**  
+Ja, Sie können mehrere benutzerdefinierte Schriftarten einbetten, indem Sie mehrere konfigurieren `TextState` Objekte mit unterschiedlichen Schriftarten.
+
+**Was passiert, wenn meine eingebettete Schriftart auf einem anderen Computer nicht richtig angezeigt wird?**  
+Stellen Sie sicher, dass die Schriftart über die richtige Lizenz zum Einbetten verfügt und dass alle erforderlichen Zeichen enthalten sind.
+
+**Wie handhabe ich die Lizenzierung für die kommerzielle Nutzung von Aspose.PDF?**  
+Erwerben Sie eine Lizenz von [Asposes Website](https://purchase.aspose.com/buy) um Testbeschränkungen aufzuheben.
+
+**Ist es möglich, diesen Prozess im Batchbetrieb zu automatisieren?**  
+Ja, Sie können Skripte schreiben, um programmgesteuert mehrere PDFs mit eingebetteten Schriftarten zu generieren.
+
+**Welche Alternativen zu Aspose.PDF gibt es zum Einbetten benutzerdefinierter Schriftarten?**  
+Andere Bibliotheken wie iText oder Apache PDFBox bieten ebenfalls Funktionen zum Einbetten von Schriftarten.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

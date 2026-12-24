@@ -187,20 +187,20 @@ Prêt à l'essayer ? Implémentez la solution et découvrez comment elle améli
 
 ## Section FAQ
 
-1. **Comment résoudre les problèmes si mon contenu HTML ne s'affiche pas correctement ?**  
-   Assurez-vous que votre syntaxe HTML est correcte et prise en charge par Aspose.PDF. Vérifiez la présence de balises ou d'attributs non pris en charge.
+**Comment résoudre les problèmes si mon contenu HTML ne s'affiche pas correctement ?**  
+Assurez-vous que votre syntaxe HTML est correcte et prise en charge par Aspose.PDF. Vérifiez la présence de balises ou d'attributs non pris en charge.
 
-2. **Puis-je ajouter plusieurs fragments HTML à une seule page PDF ?**  
-   Oui, vous pouvez ajouter plusieurs `HtmlFragment` objets à la collection de paragraphes de la même page.
+**Puis-je ajouter plusieurs fragments HTML à une seule page PDF ?**  
+Oui, vous pouvez ajouter plusieurs `HtmlFragment` objets à la collection de paragraphes de la même page.
 
-3. **Est-il possible de styliser mes listes avec CSS lors de l'utilisation de HtmlFragment ?**  
-   Bien que la prise en charge CSS directe soit limitée, les styles en ligne dans votre contenu HTML seront appliqués dans le PDF.
+**Est-il possible de styliser mes listes avec CSS lors de l'utilisation de HtmlFragment ?**  
+Bien que la prise en charge CSS directe soit limitée, les styles en ligne dans votre contenu HTML seront appliqués dans le PDF.
 
-4. **Comment gérer les licences pour les applications à grande échelle ?**  
-   Envisagez d’acheter une licence commerciale si vous avez besoin d’une utilisation étendue au-delà des limites de la période d’essai.
+**Comment gérer les licences pour les applications à grande échelle ?**  
+Envisagez d’acheter une licence commerciale si vous avez besoin d’une utilisation étendue au-delà des limites de la période d’essai.
 
-5. **Quels sont les problèmes courants lors de la conversion de HTML en PDF ?**  
-   Les problèmes courants incluent des balises non prises en charge, un style incorrect et des goulots d'étranglement des performances avec des mises en page complexes.
+**Quels sont les problèmes courants lors de la conversion de HTML en PDF ?**  
+Les problèmes courants incluent des balises non prises en charge, un style incorrect et des goulots d'étranglement des performances avec des mises en page complexes.
 
 ## Ressources
 

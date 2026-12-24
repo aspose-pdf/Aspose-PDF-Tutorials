@@ -154,16 +154,20 @@ Sonraki adımlar arasında Aspose.PDF'nin daha gelişmiş özelliklerini keşfet
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF dosyalarını programlı olarak oluşturmak, değiştirmek ve yönetmek için güçlü bir kütüphane.
-2. **Aspose.PDF ile büyük PDF'leri nasıl işlerim?**
-   - Belgeleri daha küçük gruplar halinde işleyin ve performansı optimize etmek için bellek kullanımını izleyin.
-3. **Metin damgamın görünümünü özelleştirebilir miyim?**
-   - Evet, metin damgalarınızın yazı tipi boyutunu, stilini, rengini ve şeffaflığını ayarlayabilirsiniz.
-4. **Footer'larda farklı dil desteği var mı?**
-   - Aspose.PDF, çeşitli dilleri kullanmanıza olanak tanıyan geniş bir karakter kümesi yelpazesini destekler.
-5. **Altbilgim tüm sayfalarda doğru şekilde hizalanmazsa ne olur?**
-   - Hizalama ayarlarını ve sayfa kenar boşluklarını iki kez kontrol edin; belgenizin düzeninin tutarlı olduğundan emin olun.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF dosyalarını programlı olarak oluşturmak, değiştirmek ve yönetmek için güçlü bir kütüphane.
+
+**Aspose.PDF ile büyük PDF'leri nasıl işlerim?**  
+Belgeleri daha küçük gruplar halinde işleyin ve performansı optimize etmek için bellek kullanımını izleyin.
+
+**Metin damgamın görünümünü özelleştirebilir miyim?**  
+Evet, metin damgalarınızın yazı tipi boyutunu, stilini, rengini ve şeffaflığını ayarlayabilirsiniz.
+
+**Footer'larda farklı dil desteği var mı?**  
+Aspose.PDF, çeşitli dilleri kullanmanıza olanak tanıyan geniş bir karakter kümesi yelpazesini destekler.
+
+**Altbilgim tüm sayfalarda doğru şekilde hizalanmazsa ne olur?**  
+Hizalama ayarlarını ve sayfa kenar boşluklarını iki kez kontrol edin; belgenizin düzeninin tutarlı olduğundan emin olun.
 
 ## Kaynaklar
 

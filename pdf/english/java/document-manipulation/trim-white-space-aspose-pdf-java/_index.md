@@ -97,16 +97,22 @@ When working with Aspose.PDF, keep performance in mind:
 ## Conclusion
 Trimming white space around pages in PDF documents using Aspose.PDF for Java enhances document presentation. This guide should help you set up and implement this feature seamlessly. For further exploration, consider experimenting with other features of the Aspose.PDF library or integrating it into larger workflows involving document processing.
 ## FAQ Section
-1. **What is Aspose.PDF for Java?**
-   - A comprehensive library for managing PDF files in Java applications, offering functionalities like creation, manipulation, and conversion.
-2. **How do I handle large PDFs with Aspose.PDF?**
-   - Use memory-efficient techniques and consider processing documents in chunks if necessary.
-3. **Can I trim white space from all pages at once?**
-   - Yes, iterate through the `document.getPages()` collection to apply trimming logic across multiple pages.
-4. **Are there any limitations with free trials of Aspose.PDF?**
-   - Free trials are typically time-limited and might include a watermark on documents.
-5. **How do I purchase a license for long-term use?**
-   - Visit the [Aspose Purchase](https://purchase.aspose.com/buy) page to explore licensing options tailored to your needs.
+
+**What is Aspose.PDF for Java?**  
+A comprehensive library for managing PDF files in Java applications, offering functionalities like creation, manipulation, and conversion.
+
+**How do I handle large PDFs with Aspose.PDF?**  
+Use memory-efficient techniques and consider processing documents in chunks if necessary.
+
+**Can I trim white space from all pages at once?**  
+Yes, iterate through the `document.getPages()` collection to apply trimming logic across multiple pages.
+
+**Are there any limitations with free trials of Aspose.PDF?**  
+Free trials are typically time-limited and might include a watermark on documents.
+
+**How do I purchase a license for long-term use?**  
+Visit the [Aspose Purchase](https://purchase.aspose.com/buy) page to explore licensing options tailored to your needs.
+
 ## Resources
 - **Documentation**: Comprehensive guides available at [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)
 - **Download**: Access the latest releases via [Aspose Downloads](https://releases.aspose.com/pdf/java/)

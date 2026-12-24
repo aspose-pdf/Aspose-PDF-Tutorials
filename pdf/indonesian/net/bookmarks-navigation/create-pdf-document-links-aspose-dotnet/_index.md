@@ -130,16 +130,20 @@ Sebagai langkah berikutnya, pertimbangkan untuk mempelajari lebih dalam fitur la
 
 ## Bagian FAQ
 
-1. **Apa tujuan utama membuat tautan dokumen PDF?**
-   - Untuk meningkatkan navigasi pengguna dalam dokumen besar.
-2. **Bisakah saya menautkan ke URL eksternal menggunakan Aspose.PDF?**
-   - Ya, Anda dapat membuat hyperlink ke halaman web dan PDF lainnya.
-3. **Bagaimana cara menangani pengecualian saat bekerja dengan berkas PDF di Aspose.PDF?**
-   - Gunakan blok try-catch untuk mengelola kesalahan yang terkait dengan akses file atau parameter yang tidak valid.
-4. **Apakah mungkin untuk menyesuaikan tampilan tautan dalam PDF?**
-   - Ya, Anda dapat mengubah warna dan gaya tautan menggunakan opsi konfigurasi tambahan.
-5. **Apa saja masalah umum saat membuat tautan dokumen di Aspose.PDF?**
-   - Tantangan umum meliputi dimensi persegi panjang yang salah dan kesalahan jalur.
+**Apa tujuan utama membuat tautan dokumen PDF?**  
+Untuk meningkatkan navigasi pengguna dalam dokumen besar.
+
+**Bisakah saya menautkan ke URL eksternal menggunakan Aspose.PDF?**  
+Ya, Anda dapat membuat hyperlink ke halaman web dan PDF lainnya.
+
+**Bagaimana cara menangani pengecualian saat bekerja dengan berkas PDF di Aspose.PDF?**  
+Gunakan blok try-catch untuk mengelola kesalahan yang terkait dengan akses file atau parameter yang tidak valid.
+
+**Apakah mungkin untuk menyesuaikan tampilan tautan dalam PDF?**  
+Ya, Anda dapat mengubah warna dan gaya tautan menggunakan opsi konfigurasi tambahan.
+
+**Apa saja masalah umum saat membuat tautan dokumen di Aspose.PDF?**  
+Tantangan umum meliputi dimensi persegi panjang yang salah dan kesalahan jalur.
 
 ## Sumber daya
 Untuk eksplorasi lebih lanjut dan dokumentasi terperinci:

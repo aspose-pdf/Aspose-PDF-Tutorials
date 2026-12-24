@@ -181,16 +181,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.PDF für Java Links und
 Wenn Sie bereit sind, diese Lösungen selbst zu implementieren, sehen Sie sich unbedingt die folgenden Ressourcen an, um weitere Unterstützung zu erhalten.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.PDF für Java?**
-   - Fügen Sie es als Maven- oder Gradle-Abhängigkeit in Ihre Projektkonfigurationsdatei ein.
-2. **Kann ich einer Seite mehrere Anmerkungen hinzufügen?**
-   - Ja, verwenden `page.getAnnotations().add(annotation)` für jede Anmerkung wiederholt.
-3. **Was sind einige häufige Probleme mit Aspose.PDF für Java?**
-   - Lizenzierungsfehler, wenn eine Lizenz nicht richtig eingestellt ist. Stellen Sie sicher, dass der Lizenzdateipfad korrekt ist.
-4. **Kann ich das Erscheinungsbild von Anmerkungen weiter anpassen?**
-   - Erkunden Sie unbedingt Eigenschaften wie Schriftgröße, Farbe und Ränder, um Ihre Anmerkungen zu verbessern.
-5. **Was soll ich tun, wenn mein PDF nach dem Speichern nicht aktualisiert wird?**
-   - Überprüfen Sie, ob Sie die Änderungen im richtigen Dateipfad speichern und stellen Sie sicher, dass keine Probleme mit den Schreibberechtigungen vorliegen.
+
+**Wie installiere ich Aspose.PDF für Java?**  
+Fügen Sie es als Maven- oder Gradle-Abhängigkeit in Ihre Projektkonfigurationsdatei ein.
+
+**Kann ich einer Seite mehrere Anmerkungen hinzufügen?**  
+Ja, verwenden `page.getAnnotations().add(annotation)` für jede Anmerkung wiederholt.
+
+**Was sind einige häufige Probleme mit Aspose.PDF für Java?**  
+Lizenzierungsfehler, wenn eine Lizenz nicht richtig eingestellt ist. Stellen Sie sicher, dass der Lizenzdateipfad korrekt ist.
+
+**Kann ich das Erscheinungsbild von Anmerkungen weiter anpassen?**  
+Erkunden Sie unbedingt Eigenschaften wie Schriftgröße, Farbe und Ränder, um Ihre Anmerkungen zu verbessern.
+
+**Was soll ich tun, wenn mein PDF nach dem Speichern nicht aktualisiert wird?**  
+Überprüfen Sie, ob Sie die Änderungen im richtigen Dateipfad speichern und stellen Sie sicher, dass keine Probleme mit den Schreibberechtigungen vorliegen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF für Java-Referenz](https://reference.aspose.com/pdf/java/)

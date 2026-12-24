@@ -167,20 +167,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a projektjeidben, �
 
 ## GYIK szekció
 
-1. **Hogyan tudom tovább testreszabni a képbélyegző megjelenését?**
-   - Fedezzen fel további konfigurációs lehetőségeket, például szegélystílusokat, színkorrekciókat és igazítási beállításokat.
+**Hogyan tudom tovább testreszabni a képbélyegző megjelenését?**  
+Fedezzen fel további konfigurációs lehetőségeket, például szegélystílusokat, színkorrekciókat és igazítási beállításokat.
 
-2. **Több bélyegzőt is felvihetek egyszerre?**
-   - Igen, lapozgasd végig az oldalakat, és adj hozzájuk különböző bélyegzőket szükség szerint.
+**Több bélyegzőt is felvihetek egyszerre?**  
+Igen, lapozgasd végig az oldalakat, és adj hozzájuk különböző bélyegzőket szükség szerint.
 
-3. **Mi van, ha a PDF fájljaim nagyon nagyok?**
-   - Fontold meg a darabokban történő feldolgozásukat, vagy az Aspose memóriahatékony módszereinek használatát.
+**Mi van, ha a PDF fájljaim nagyon nagyok?**  
+Fontold meg a darabokban történő feldolgozásukat, vagy az Aspose memóriahatékony módszereinek használatát.
 
-4. **Van-e korlátozás a felhasználható képes pecsétek számára?**
-   - Nincsenek inherens korlátok, de a teljesítmény a dokumentum méretétől és összetettségétől függően változhat.
+**Van-e korlátozás a felhasználható képes pecsétek számára?**  
+Nincsenek inherens korlátok, de a teljesítmény a dokumentum méretétől és összetettségétől függően változhat.
 
-5. **Hogyan kezeljem a kivételeket bélyegzés közben?**
-   - Megfelelő kivételkezelést kell alkalmazni a fájlhozzáférési hibákhoz vagy érvénytelen elérési utakhoz hasonló problémák rögzítésére és megoldására.
+**Hogyan kezeljem a kivételeket bélyegzés közben?**  
+Megfelelő kivételkezelést kell alkalmazni a fájlhozzáférési hibákhoz vagy érvénytelen elérési utakhoz hasonló problémák rögzítésére és megoldására.
 
 ## Erőforrás
 

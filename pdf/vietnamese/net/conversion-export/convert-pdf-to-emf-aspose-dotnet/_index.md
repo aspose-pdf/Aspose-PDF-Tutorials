@@ -140,20 +140,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách chuyển đ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cài đặt DPI nào là tốt nhất để chuyển đổi các trang PDF?**
-   - DPI 300 thường là sự cân bằng tốt giữa chất lượng và kích thước tệp.
-   
-2. **Tôi có thể chuyển đổi nhiều trang cùng lúc không?**
-   - Vâng, lặp lại `pdfDocument.Pages` để xử lý các trang bổ sung.
+**Cài đặt DPI nào là tốt nhất để chuyển đổi các trang PDF?**  
+DPI 300 thường là sự cân bằng tốt giữa chất lượng và kích thước tệp.
 
-3. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý các trang theo từng đợt và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
+**Tôi có thể chuyển đổi nhiều trang cùng lúc không?**  
+Vâng, lặp lại `pdfDocument.Pages` để xử lý các trang bổ sung.
 
-4. **Aspose.PDF cho .NET có miễn phí không?**
-   - Có bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng lâu dài.
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý các trang theo từng đợt và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
 
-5. **Có thể chuyển đổi những định dạng tệp nào sang EMF bằng Aspose.PDF?**
-   - Chủ yếu là các tài liệu PDF, nhưng Aspose.PDF hỗ trợ nhiều định dạng đầu vào và đầu ra.
+**Aspose.PDF cho .NET có miễn phí không?**  
+Có bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng lâu dài.
+
+**Có thể chuyển đổi những định dạng tệp nào sang EMF bằng Aspose.PDF?**  
+Chủ yếu là các tài liệu PDF, nhưng Aspose.PDF hỗ trợ nhiều định dạng đầu vào và đầu ra.
 
 ## Tài nguyên
 

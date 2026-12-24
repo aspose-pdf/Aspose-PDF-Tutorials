@@ -187,20 +187,20 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie i zobacz, jak ulepszy ono Twoj
 
 ## Sekcja FAQ
 
-1. **Jak rozwiązać problem, jeśli zawartość HTML nie renderuje się prawidłowo?**  
-   Upewnij się, że składnia HTML jest poprawna i obsługiwana przez Aspose.PDF. Sprawdź, czy nie ma nieobsługiwanych tagów lub atrybutów.
+**Jak rozwiązać problem, jeśli zawartość HTML nie renderuje się prawidłowo?**  
+Upewnij się, że składnia HTML jest poprawna i obsługiwana przez Aspose.PDF. Sprawdź, czy nie ma nieobsługiwanych tagów lub atrybutów.
 
-2. **Czy mogę dodać wiele fragmentów HTML do jednej strony PDF?**  
-   Tak, możesz dodać wiele `HtmlFragment` obiekty do zbioru akapitów na tej samej stronie.
+**Czy mogę dodać wiele fragmentów HTML do jednej strony PDF?**  
+Tak, możesz dodać wiele `HtmlFragment` obiekty do zbioru akapitów na tej samej stronie.
 
-3. **Czy mogę stylizować listy za pomocą CSS, używając HtmlFragment?**  
-   Mimo że bezpośrednie wsparcie CSS jest ograniczone, style wbudowane w treść HTML zostaną zastosowane w pliku PDF.
+**Czy mogę stylizować listy za pomocą CSS, używając HtmlFragment?**  
+Mimo że bezpośrednie wsparcie CSS jest ograniczone, style wbudowane w treść HTML zostaną zastosowane w pliku PDF.
 
-4. **Jak radzić sobie z licencjonowaniem aplikacji na dużą skalę?**  
-   Jeśli zamierzasz korzystać z oprogramowania dłużej niż przez okres próbny, rozważ zakup licencji komercyjnej.
+**Jak radzić sobie z licencjonowaniem aplikacji na dużą skalę?**  
+Jeśli zamierzasz korzystać z oprogramowania dłużej niż przez okres próbny, rozważ zakup licencji komercyjnej.
 
-5. **Jakie są najczęstsze problemy przy konwersji HTML do PDF?**  
-   Do typowych problemów zaliczają się nieobsługiwane tagi, nieprawidłowy styl i wąskie gardła wydajnościowe w przypadku skomplikowanych układów.
+**Jakie są najczęstsze problemy przy konwersji HTML do PDF?**  
+Do typowych problemów zaliczają się nieobsługiwane tagi, nieprawidłowy styl i wąskie gardła wydajnościowe w przypadku skomplikowanych układów.
 
 ## Zasoby
 

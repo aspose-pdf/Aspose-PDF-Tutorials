@@ -152,16 +152,20 @@ Készen állsz további kihívásokra? Vezesd be ezt a megoldást még ma!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Hatékony könyvtár PDF dokumentumok létrehozásához, módosításához és konvertálásához .NET alkalmazásokon belül.
-2. **Módosíthatok szöveget egy PDF-ben az Aspose.PDF segítségével?**
-   - Igen, az Aspose.PDF gazdag funkciókészletével szerkeszthet szöveget és más tartalmakat.
-3. **Vannak-e költségek az Aspose.PDF for .NET használatához?**
-   - Ingyenes próbaverzió érhető el, de a teljes hozzáféréshez licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF-ben?**
-   - Használjon memóriahatékony gyakorlatokat, például az objektumok azonnali megsemmisítését és a dokumentumok lehetőség szerinti szegmensekben történő feldolgozását.
-5. **Átalakíthatok PDF oldalakat képekké az Aspose.PDF for .NET segítségével?**
-   - Igen, a könyvtár támogatja a PDF-tartalom különféle képformátumokba konvertálását.
+**Mi az Aspose.PDF .NET-hez?**  
+Hatékony könyvtár PDF dokumentumok létrehozásához, módosításához és konvertálásához .NET alkalmazásokon belül.
+
+**Módosíthatok szöveget egy PDF-ben az Aspose.PDF segítségével?**  
+Igen, az Aspose.PDF gazdag funkciókészletével szerkeszthet szöveget és más tartalmakat.
+
+**Vannak-e költségek az Aspose.PDF for .NET használatához?**  
+Ingyenes próbaverzió érhető el, de a teljes hozzáféréshez licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF-ben?**  
+Használjon memóriahatékony gyakorlatokat, például az objektumok azonnali megsemmisítését és a dokumentumok lehetőség szerinti szegmensekben történő feldolgozását.
+
+**Átalakíthatok PDF oldalakat képekké az Aspose.PDF for .NET segítségével?**  
+Igen, a könyvtár támogatja a PDF-tartalom különféle képformátumokba konvertálását.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

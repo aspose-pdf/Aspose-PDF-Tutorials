@@ -148,20 +148,20 @@ Pronto para se aprofundar? Experimente implementar suas soluções e explore a e
 
 ## Seção de perguntas frequentes
 
-1. **Como posso personalizar o alinhamento de texto em um PDF usando o Aspose.PDF?**
-   - Usar `TextState.HorizontalAlignment` propriedade para alinhar texto à esquerda, ao centro ou à direita.
+**Como posso personalizar o alinhamento de texto em um PDF usando o Aspose.PDF?**  
+Usar `TextState.HorizontalAlignment` propriedade para alinhar texto à esquerda, ao centro ou à direita.
 
-2. **Posso adicionar várias páginas com diferentes tipos de conteúdo (por exemplo, imagens e tabelas) ao mesmo documento?**
-   - Sim, use métodos como `Page.Paragraphs.Add()` para adicionar vários tipos de conteúdo a cada página individualmente.
+**Posso adicionar várias páginas com diferentes tipos de conteúdo (por exemplo, imagens e tabelas) ao mesmo documento?**  
+Sim, use métodos como `Page.Paragraphs.Add()` para adicionar vários tipos de conteúdo a cada página individualmente.
 
-3. **É possível salvar um PDF em formatos diferentes de PDF usando o Aspose.PDF?**
-   - Embora tenha sido projetado principalmente para manipulação de PDF, alguns recursos de conversão estão disponíveis; consulte a documentação para obter detalhes.
+**É possível salvar um PDF em formatos diferentes de PDF usando o Aspose.PDF?**  
+Embora tenha sido projetado principalmente para manipulação de PDF, alguns recursos de conversão estão disponíveis; consulte a documentação para obter detalhes.
 
-4. **Como lidar com grandes conjuntos de dados ao gerar PDFs?**
-   - Utilize paginação e otimize estratégias de carregamento de dados para gerenciar a memória de forma eficaz.
+**Como lidar com grandes conjuntos de dados ao gerar PDFs?**  
+Utilize paginação e otimize estratégias de carregamento de dados para gerenciar a memória de forma eficaz.
 
-5. **E se meu texto não couber dentro dos limites da página?**
-   - Ajuste o posicionamento do seu texto ou use os recursos de paginação automática fornecidos pelo Aspose.PDF.
+**E se meu texto não couber dentro dos limites da página?**  
+Ajuste o posicionamento do seu texto ou use os recursos de paginação automática fornecidos pelo Aspose.PDF.
 
 ## Recursos
 

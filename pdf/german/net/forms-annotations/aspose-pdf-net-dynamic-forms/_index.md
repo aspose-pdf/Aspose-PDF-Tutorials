@@ -148,16 +148,21 @@ Bereit für eine Transformation Ihrer PDF-Verarbeitung? Probieren Sie diese Lös
 
 ## FAQ-Bereich
 ### Häufig gestellte Fragen
-1. **Wie lege ich ein Textfeld als optional statt als erforderlich fest?**
-   - Verwenden `PropertyFlag.Optional` beim Setzen des Feldattributs.
-2. **Kann ich diese Techniken in ASP.NET-Anwendungen anwenden?**
-   - Absolut! Aspose.PDF ist mit Webanwendungen kompatibel.
-3. **Was ist, wenn meine PDF-Datei vorhandene Felder enthält, die geändert werden müssen?**
-   - Laden Sie das Dokument und verwenden Sie `FormEditor` um vorhandene Felder wie oben gezeigt zu ändern.
-4. **Wie kann ich mit Fehlern beim Festlegen von Feldattributen umgehen?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code herum, um eine robuste Fehlerbehandlung zu gewährleisten.
-5. **Gibt es eine Begrenzung für die Anzahl der Felder, die ich zu einer PDF-Datei hinzufügen kann?**
-   - Obwohl keine explizite Begrenzung erzwungen wird, kann die Leistung durch übermäßige Feldmanipulation beeinträchtigt werden.
+
+**Wie lege ich ein Textfeld als optional statt als erforderlich fest?**  
+Verwenden `PropertyFlag.Optional` beim Setzen des Feldattributs.
+
+**Kann ich diese Techniken in ASP.NET-Anwendungen anwenden?**  
+Absolut! Aspose.PDF ist mit Webanwendungen kompatibel.
+
+**Was ist, wenn meine PDF-Datei vorhandene Felder enthält, die geändert werden müssen?**  
+Laden Sie das Dokument und verwenden Sie `FormEditor` um vorhandene Felder wie oben gezeigt zu ändern.
+
+**Wie kann ich mit Fehlern beim Festlegen von Feldattributen umgehen?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code herum, um eine robuste Fehlerbehandlung zu gewährleisten.
+
+**Gibt es eine Begrenzung für die Anzahl der Felder, die ich zu einer PDF-Datei hinzufügen kann?**  
+Obwohl keine explizite Begrenzung erzwungen wird, kann die Leistung durch übermäßige Feldmanipulation beeinträchtigt werden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET-Referenz](https://reference.aspose.com/pdf/net/)

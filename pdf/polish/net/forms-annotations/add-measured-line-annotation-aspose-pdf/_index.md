@@ -163,20 +163,20 @@ Poznaj inne funkcje oferowane przez Aspose.PDF .NET, takie jak adnotacje tekstow
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Aby dodać Aspose.PDF do projektu, możesz użyć interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Aby dodać Aspose.PDF do projektu, możesz użyć interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet.
 
-2. **Czy mogę zmienić jednostkę miary w adnotacji?**
-   - Tak, zmodyfikuj `UnitLabel` własność `Measure.NumberFormat` obiekt umożliwiający ustawienie różnych jednostek, np. cali (`"in"`), centymetry (`"cm"`), itp.
+**Czy mogę zmienić jednostkę miary w adnotacji?**  
+Tak, zmodyfikuj `UnitLabel` własność `Measure.NumberFormat` obiekt umożliwiający ustawienie różnych jednostek, np. cali (`"in"`), centymetry (`"cm"`), itp.
 
-3. **Co zrobić, jeśli mój dokument nie załaduje się prawidłowo?**
-   - Sprawdź ścieżkę pliku i upewnij się, że Aspose.PDF jest prawidłowo zainstalowany w Twoim projekcie.
+**Co zrobić, jeśli mój dokument nie załaduje się prawidłowo?**  
+Sprawdź ścieżkę pliku i upewnij się, że Aspose.PDF jest prawidłowo zainstalowany w Twoim projekcie.
 
-4. **Jak dostosować styl linii adnotacji?**
-   - Użyj właściwości takich jak `StartingStyle` I `EndingStyle` aby dostosować wygląd linii w punktach końcowych.
+**Jak dostosować styl linii adnotacji?**  
+Użyj właściwości takich jak `StartingStyle` I `EndingStyle` aby dostosować wygląd linii w punktach końcowych.
 
-5. **Czy istnieje możliwość podglądu zmian przed zapisaniem pliku PDF?**
-   - Aspose.PDF nie ma wbudowanej funkcji podglądu, ale można zapisać wersje pośrednie w celu testowania.
+**Czy istnieje możliwość podglądu zmian przed zapisaniem pliku PDF?**  
+Aspose.PDF nie ma wbudowanej funkcji podglądu, ale można zapisać wersje pośrednie w celu testowania.
 
 ## Zasoby
 

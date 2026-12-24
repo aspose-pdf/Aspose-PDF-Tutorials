@@ -156,20 +156,21 @@ Artık Aspose.PDF for .NET kullanarak LaTeX betiklerini PDF'lere dönüştürmen
 **Harekete geçirici mesaj:** Bu çözümü bir sonraki projenizde uygulamaya çalışın! Daha gelişmiş teknikler için Aspose.PDF belgelerine daha derinlemesine bakın: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/).
 
 ## SSS Bölümü (H2)
-1. **PDF'lerde LaTeX gösterimini nasıl özelleştirebilirim?**
-   - Tarafından sağlanan farklı yapılandırma seçeneklerini kullanın `TeXFragment` Oluşturduğunuz betiklerin görünümünü ve davranışını ayarlamak için.
 
-2. **Oluşturulabilecek LaTeX betiğinin boyutunda bir sınır var mı?**
-   - Aspose.PDF verimlilik için tasarlanmış olsa da, aşırı büyük belgeler bellek kullanımı açısından optimizasyon gerektirebilir.
+**PDF'lerde LaTeX gösterimini nasıl özelleştirebilirim?**  
+Tarafından sağlanan farklı yapılandırma seçeneklerini kullanın `TeXFragment` Oluşturduğunuz betiklerin görünümünü ve davranışını ayarlamak için.
 
-3. **Tek bir PDF belgesi içerisinde birden fazla LaTeX betiğini işleyebilir miyim?**
-   - Evet, birden fazla ekle `TeXFragment` İhtiyaç halinde örnekleri farklı veya aynı sayfalara aktarın.
+**Oluşturulabilecek LaTeX betiğinin boyutunda bir sınır var mı?**  
+Aspose.PDF verimlilik için tasarlanmış olsa da, aşırı büyük belgeler bellek kullanımı açısından optimizasyon gerektirebilir.
 
-4. **LaTeX betiğim düzgün bir şekilde görüntülenmiyorsa ne yapmalıyım?**
-   - Desteklenmeyen LaTeX komutlarını veya paketlerini kontrol edin ve uyumluluk notları için Aspose.PDF belgelerine bakın.
+**Tek bir PDF belgesi içerisinde birden fazla LaTeX betiğini işleyebilir miyim?**  
+Evet, birden fazla ekle `TeXFragment` İhtiyaç halinde örnekleri farklı veya aynı sayfalara aktarın.
 
-5. **Bu çözümü diğer programlama dilleri veya çerçeveleriyle entegre edebilir miyim?**
-   - Bu eğitim .NET'e odaklansa da, Aspose.PDF Java, C++ ve diğer ortamlarda benzer işlevler sunar.
+**LaTeX betiğim düzgün bir şekilde görüntülenmiyorsa ne yapmalıyım?**  
+Desteklenmeyen LaTeX komutlarını veya paketlerini kontrol edin ve uyumluluk notları için Aspose.PDF belgelerine bakın.
+
+**Bu çözümü diğer programlama dilleri veya çerçeveleriyle entegre edebilir miyim?**  
+Bu eğitim .NET'e odaklansa da, Aspose.PDF Java, C++ ve diğer ortamlarda benzer işlevler sunar.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

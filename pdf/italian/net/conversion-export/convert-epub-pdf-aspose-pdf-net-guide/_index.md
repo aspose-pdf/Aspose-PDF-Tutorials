@@ -142,16 +142,21 @@ Pronti a provarci? Implementate questi passaggi nel vostro progetto oggi stesso!
 ## Sezione FAQ
 
 ### Domande frequenti:
-1. **Qual è lo scopo principale della conversione da EPUB a PDF?**
-   - Per rendere gli e-book più accessibili sulle diverse piattaforme in cui i PDF sono ampiamente supportati.
-2. **Posso convertire più file contemporaneamente utilizzando Aspose.PDF?**
-   - Sì, è possibile scorrere più file EPUB e applicare la stessa logica di conversione per l'elaborazione in batch.
-3. **Cosa devo fare se si verifica un errore durante la conversione?**
-   - Controlla il codice di gestione delle eccezioni per comprendere il problema specifico e risolverlo di conseguenza.
-4. **Ci sono delle limitazioni con la versione di prova gratuita di Aspose.PDF?**
-   - La prova gratuita potrebbe prevedere alcune restrizioni d'uso, pertanto per le funzionalità estese è consigliabile prendere in considerazione una licenza temporanea o completa.
-5. **Come posso ottimizzare le prestazioni di conversione in un'applicazione .NET?**
-   - Utilizzare pratiche di codifica efficienti e gestire bene le risorse per garantire un'elaborazione fluida.
+
+**Qual è lo scopo principale della conversione da EPUB a PDF?**  
+Per rendere gli e-book più accessibili sulle diverse piattaforme in cui i PDF sono ampiamente supportati.
+
+**Posso convertire più file contemporaneamente utilizzando Aspose.PDF?**  
+Sì, è possibile scorrere più file EPUB e applicare la stessa logica di conversione per l'elaborazione in batch.
+
+**Cosa devo fare se si verifica un errore durante la conversione?**  
+Controlla il codice di gestione delle eccezioni per comprendere il problema specifico e risolverlo di conseguenza.
+
+**Ci sono delle limitazioni con la versione di prova gratuita di Aspose.PDF?**  
+La prova gratuita potrebbe prevedere alcune restrizioni d'uso, pertanto per le funzionalità estese è consigliabile prendere in considerazione una licenza temporanea o completa.
+
+**Come posso ottimizzare le prestazioni di conversione in un'applicazione .NET?**  
+Utilizzare pratiche di codifica efficienti e gestire bene le risorse per garantire un'elaborazione fluida.
 
 ## Risorse
 - **Documentazione**: Scopri di più su [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/).

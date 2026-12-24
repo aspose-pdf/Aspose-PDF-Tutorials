@@ -124,16 +124,21 @@ Bạn đã học cách xóa một trang cụ thể khỏi PDF bằng Aspose.PDF 
 Khám phá các tính năng bổ sung như hợp nhất, tách hoặc mã hóa tệp PDF bằng Aspose.PDF cho Java để nâng cao hơn nữa khả năng xử lý tài liệu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xóa nhiều trang cùng lúc không?**
-   - Vâng, sử dụng `delete(int pageNumber)` phương pháp lặp lại cho nhiều trang.
-2. **Nếu chỉ mục trang nằm ngoài phạm vi thì sao?**
-   - Xác minh số trang bằng cách sử dụng `pdfDocument1.getPages().size()` trước khi xóa.
-3. **Có hỗ trợ cho các tệp PDF không phải tiếng Anh không?**
-   - Có, Aspose.PDF xử lý nhiều ngôn ngữ và mã hóa khác nhau một cách liền mạch.
-4. **Tôi có thể nhận được hỗ trợ kỹ thuật bằng cách nào?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để hỗ trợ cộng đồng và chuyên môn.
-5. **Có hạn chế nào khi dùng thử miễn phí không?**
-   - Bản dùng thử miễn phí có thể áp dụng hình mờ hoặc có giới hạn tính năng; hãy cân nhắc sử dụng giấy phép tạm thời để có quyền truy cập đầy đủ.
+
+**Tôi có thể xóa nhiều trang cùng lúc không?**  
+Vâng, sử dụng `delete(int pageNumber)` phương pháp lặp lại cho nhiều trang.
+
+**Nếu chỉ mục trang nằm ngoài phạm vi thì sao?**  
+Xác minh số trang bằng cách sử dụng `pdfDocument1.getPages().size()` trước khi xóa.
+
+**Có hỗ trợ cho các tệp PDF không phải tiếng Anh không?**  
+Có, Aspose.PDF xử lý nhiều ngôn ngữ và mã hóa khác nhau một cách liền mạch.
+
+**Tôi có thể nhận được hỗ trợ kỹ thuật bằng cách nào?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để hỗ trợ cộng đồng và chuyên môn.
+
+**Có hạn chế nào khi dùng thử miễn phí không?**  
+Bản dùng thử miễn phí có thể áp dụng hình mờ hoặc có giới hạn tính năng; hãy cân nhắc sử dụng giấy phép tạm thời để có quyền truy cập đầy đủ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

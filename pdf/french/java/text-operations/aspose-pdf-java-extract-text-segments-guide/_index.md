@@ -182,17 +182,17 @@ Essayez d'implémenter cette solution dans l'un de vos projets ! Si vous avez d
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour Java ?**  
-   Aspose.PDF pour Java est une bibliothèque qui permet aux développeurs de créer, modifier et extraire des informations à partir de documents PDF par programmation.
+**Qu'est-ce qu'Aspose.PDF pour Java ?**  
+Aspose.PDF pour Java est une bibliothèque qui permet aux développeurs de créer, modifier et extraire des informations à partir de documents PDF par programmation.
 
-2. **Comment configurer Aspose.PDF dans mon projet ?**  
-   Incluez-le en tant que dépendance Maven ou Gradle et assurez-vous de disposer de la licence appropriée si nécessaire.
+**Comment configurer Aspose.PDF dans mon projet ?**  
+Incluez-le en tant que dépendance Maven ou Gradle et assurez-vous de disposer de la licence appropriée si nécessaire.
 
-3. **Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**  
-   Oui, mais assurez-vous d'acquérir une licence appropriée auprès de [Aspose](https://purchase.aspose.com/buy).
+**Puis-je utiliser Aspose.PDF pour des projets commerciaux ?**  
+Oui, mais assurez-vous d'acquérir une licence appropriée auprès de [Aspose](https://purchase.aspose.com/buy).
 
-4. **Quels sont les problèmes courants lors de l’extraction de texte à partir de fichiers PDF ?**  
-   Les problèmes courants incluent des chemins de fichiers incorrects et des dépendances manquantes.
+**Quels sont les problèmes courants lors de l’extraction de texte à partir de fichiers PDF ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des dépendances manquantes.
 
-5. **Comment puis-je améliorer les performances de mon application de traitement PDF ?**  
-   Optimisez l'utilisation de la mémoire, traitez par lots et envisagez des opérations asynchrones si applicable.
+**Comment puis-je améliorer les performances de mon application de traitement PDF ?**  
+Optimisez l'utilisation de la mémoire, traitez par lots et envisagez des opérations asynchrones si applicable.

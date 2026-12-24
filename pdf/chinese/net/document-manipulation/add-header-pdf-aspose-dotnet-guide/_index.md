@@ -149,20 +149,21 @@ document.Save("YOUR_OUTPUT_DIRECTORY/ImageAndPageNumberInHeaderFooter_UsingInlin
 准备好尝试了吗？先实现提供的代码片段，看看它们如何融入你的项目！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.PDF for .NET？**
-   - 使用 NuGet 包管理器、.NET CLI 或包管理器控制台，如本指南所示。
 
-2. **我可以立即使用 Aspose.PDF 而不购买许可证吗？**
-   - 是的，先从免费试用或临时许可证开始评估其功能。
+**如何安装 Aspose.PDF for .NET？**  
+使用 NuGet 包管理器、.NET CLI 或包管理器控制台，如本指南所示。
 
-3. **如果我的页眉元素在 PDF 中重叠怎么办？**
-   - 使用以下属性调整尺寸和定位 `FixWidth` 和 `FixHeight`。
+**我可以立即使用 Aspose.PDF 而不购买许可证吗？**  
+是的，先从免费试用或临时许可证开始评估其功能。
 
-4. **如何向标题添加动态数据？**
-   - 使用代码中的变量将动态内容插入文本片段或图像。
+**如果我的页眉元素在 PDF 中重叠怎么办？**  
+使用以下属性调整尺寸和定位 `FixWidth` 和 `FixHeight`。
 
-5. **添加标题后可以将其删除吗？**
-   - 是的，如果您以后需要删除它，请将页面的 Header 属性设置为 null。
+**如何向标题添加动态数据？**  
+使用代码中的变量将动态内容插入文本片段或图像。
+
+**添加标题后可以将其删除吗？**  
+是的，如果您以后需要删除它，请将页面的 Header 属性设置为 null。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

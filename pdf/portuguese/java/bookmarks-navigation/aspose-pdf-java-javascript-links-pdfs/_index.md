@@ -195,20 +195,20 @@ Pronto para avançar? Integre esses PDFs interativos em portais web, automatize 
 
 ## Seção de Perguntas Frequentes
 
-1. **O que é Aspose.PDF para Java?**  
-   - Aspose.PDF para Java é uma biblioteca abrangente que permite criar, modificar e interagir com documentos PDF usando código Java.
+**O que é Aspose.PDF para Java?**  
+Aspose.PDF para Java é uma biblioteca abrangente que permite criar, modificar e interagir com documentos PDF usando código Java.
 
-2. **Posso usar Aspose.PDF sem comprar uma licença?**  
-   - Sim, uma avaliação gratuita funciona em modo de avaliação, mas adiciona marca d’água e limita alguns recursos.
+**Posso usar Aspose.PDF sem comprar uma licença?**  
+Sim, uma avaliação gratuita funciona em modo de avaliação, mas adiciona marca d’água e limita alguns recursos.
 
-3. **Como adiciono múltiplas ações JavaScript a uma única página PDF?**  
-   - Crie objetos `Rectangle` separados para cada área e chame `createJavaScriptLink` para cada retângulo.
+**Como adiciono múltiplas ações JavaScript a uma única página PDF?**  
+Crie objetos `Rectangle` separados para cada área e chame `createJavaScriptLink` para cada retângulo.
 
-4. **Quais são os problemas comuns ao usar Aspose.PDF?**  
-   - PDFs grandes podem consumir muita memória; use `optimizeResources()` e mantenha o JavaScript curto para evitar aumento excessivo do tamanho do arquivo.
+**Quais são os problemas comuns ao usar Aspose.PDF?**  
+PDFs grandes podem consumir muita memória; use `optimizeResources()` e mantenha o JavaScript curto para evitar aumento excessivo do tamanho do arquivo.
 
-5. **Onde posso encontrar exemplos avançados de Aspose.PDF?**  
-   - A documentação oficial e os exemplos de código fornecem insights mais profundos sobre manipulação de formulários, assinaturas digitais e conversão PDF/A.
+**Onde posso encontrar exemplos avançados de Aspose.PDF?**  
+A documentação oficial e os exemplos de código fornecem insights mais profundos sobre manipulação de formulários, assinaturas digitais e conversão PDF/A.
 
 ## Recursos
 

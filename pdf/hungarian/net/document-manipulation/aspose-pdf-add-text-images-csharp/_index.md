@@ -158,16 +158,21 @@ Most már elsajátítottad a szövegrészek és a beágyazott képek hozzáadás
 Készen állsz arra, hogy PDF-manipulációs készségeidet a következő szintre emeld? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Több képet is beilleszthetek a sorba?**
-   - Igen, több képobjektumot is hozzáadhat egymás után beágyazott bekezdésként.
-2. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használja a memóriakezelés legjobb gyakorlatait, és fontolja meg a dokumentumstruktúra optimalizálását a teljesítmény érdekében.
-3. **Lehetséges automatizálni a szöveg elhelyezését adott koordináták szerint?**
-   - Feltétlenül. Használd a `TextFragment.Position` tulajdonság a pontos helyek megadásához egy oldalon.
-4. **Használhatom ezt a könyvtárat felhőalapú alkalmazásokkal?**
-   - Igen, az Aspose.PDF jól integrálható különféle felhőszolgáltatásokkal, és támogatja a távoli műveleteket.
-5. **Milyen licencelési lehetőségek vannak termelési környezetekben?**
-   - Kereskedelmi licencet vásárolhat, vagy előfizetéses modelleket is felfedezhet a következő címen: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
+
+**Több képet is beilleszthetek a sorba?**  
+Igen, több képobjektumot is hozzáadhat egymás után beágyazott bekezdésként.
+
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használja a memóriakezelés legjobb gyakorlatait, és fontolja meg a dokumentumstruktúra optimalizálását a teljesítmény érdekében.
+
+**Lehetséges automatizálni a szöveg elhelyezését adott koordináták szerint?**  
+Feltétlenül. Használd a `TextFragment.Position` tulajdonság a pontos helyek megadásához egy oldalon.
+
+**Használhatom ezt a könyvtárat felhőalapú alkalmazásokkal?**  
+Igen, az Aspose.PDF jól integrálható különféle felhőszolgáltatásokkal, és támogatja a távoli műveleteket.
+
+**Milyen licencelési lehetőségek vannak termelési környezetekben?**  
+Kereskedelmi licencet vásárolhat, vagy előfizetéses modelleket is felfedezhet a következő címen: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

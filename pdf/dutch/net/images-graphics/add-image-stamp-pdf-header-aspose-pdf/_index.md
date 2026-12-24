@@ -151,16 +151,21 @@ Voor grote PDF's kunt u de prestaties als volgt optimaliseren:
 Je hebt geleerd hoe je aangepaste afbeeldingstempels toevoegt aan je PDF-headers met Aspose.PDF voor .NET. Van het instellen van de bibliotheek tot het implementeren en beheren van bestandspaden, je bent klaar om je PDF's te verbeteren met een professionele touch. Overweeg om meer functies te verkennen, zoals het samenvoegen of versleutelen van PDF's.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een bibliotheek voor het bewerken van PDF-documenten in .NET-toepassingen.
-2. **Hoe voeg ik een afbeeldingenstempel toe aan een specifieke pagina in plaats van aan alle pagina's?**
-   - Toegang tot de gewenste `Page` object van `pdfDocument.Pages` en toepassen `AddStamp`.
-3. **Mag ik Aspose.PDF voor commerciële doeleinden gebruiken?**
-   - Ja, met een gekochte licentie of een tijdelijke licentie.
-4. **Welke afbeeldingformaten worden door ImageStamp ondersteund?**
-   - Formaten zoals JPEG, PNG, BMP, etc. worden ondersteund.
-5. **Hoe los ik fouten met het bestandspad op bij het opslaan van documenten?**
-   - Controleer of de uitvoermap bestaat en of de paden correct zijn ingesteld.
+
+**Wat is Aspose.PDF voor .NET?**  
+Een bibliotheek voor het bewerken van PDF-documenten in .NET-toepassingen.
+
+**Hoe voeg ik een afbeeldingenstempel toe aan een specifieke pagina in plaats van aan alle pagina's?**  
+Toegang tot de gewenste `Page` object van `pdfDocument.Pages` en toepassen `AddStamp`.
+
+**Mag ik Aspose.PDF voor commerciële doeleinden gebruiken?**  
+Ja, met een gekochte licentie of een tijdelijke licentie.
+
+**Welke afbeeldingformaten worden door ImageStamp ondersteund?**  
+Formaten zoals JPEG, PNG, BMP, etc. worden ondersteund.
+
+**Hoe los ik fouten met het bestandspad op bij het opslaan van documenten?**  
+Controleer of de uitvoermap bestaat en of de paden correct zijn ingesteld.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

@@ -174,20 +174,20 @@ Probieren Sie es doch einfach mal aus und sehen Sie, wie Sie Ihre Dokumentbearbe
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Vorkommen eines Wortes auf einer Seite ersetzen?**
-   Ja, `TextFragmentAbsorber` ersetzt alle Vorkommen innerhalb der angegebenen Parameter.
+**Kann ich mehrere Vorkommen eines Wortes auf einer Seite ersetzen?**  
+Ja, `TextFragmentAbsorber` ersetzt alle Vorkommen innerhalb der angegebenen Parameter.
 
-2. **Was ist, wenn mein PDF passwortgeschützt ist?**
-   Sie müssen die PDF-Datei entsperren, bevor Sie mit den Entschlüsselungsmethoden von Aspose.PDF Änderungen vornehmen können.
+**Was ist, wenn mein PDF passwortgeschützt ist?**  
+Sie müssen die PDF-Datei entsperren, bevor Sie mit den Entschlüsselungsmethoden von Aspose.PDF Änderungen vornehmen können.
 
-3. **Wie kann ich Textersetzungen in mehreren Dokumenten gleichzeitig durchführen?**
-   Implementieren Sie eine Schleife, um über Dateien zu iterieren und anzuwenden `TextFragmentAbsorber` für die Stapelverarbeitung.
+**Wie kann ich Textersetzungen in mehreren Dokumenten gleichzeitig durchführen?**  
+Implementieren Sie eine Schleife, um über Dateien zu iterieren und anzuwenden `TextFragmentAbsorber` für die Stapelverarbeitung.
 
-4. **Bleibt die Formatierung bei dieser Methode erhalten?**
-   Ja, die vorhandene Formatierung um den ersetzten Text wird beibehalten, sofern sie nicht ausdrücklich geändert wird.
+**Bleibt die Formatierung bei dieser Methode erhalten?**  
+Ja, die vorhandene Formatierung um den ersetzten Text wird beibehalten, sofern sie nicht ausdrücklich geändert wird.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF mit Java?**
-   Besuchen Sie die [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/java/) für umfassende Anleitungen und Beispiele.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF mit Java?**  
+Besuchen Sie die [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/java/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 

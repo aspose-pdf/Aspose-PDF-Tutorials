@@ -123,20 +123,20 @@ Következő lépések? Kísérletezz különböző konfigurációkkal, és integ
 
 ## GYIK szekció
 
-1. **Hogyan ellenőrizhetem, hogy a licencem aktív-e, miután betöltöttem egy fájlból?** 
-   Ellenőrizze az alkalmazás naplóit megerősítő üzenetekért, vagy használjon hibakeresési utasításokat a kódjában annak ellenőrzésére, hogy a licenc beállítása sikeresen megtörtént.
+**Hogyan ellenőrizhetem, hogy a licencem aktív-e, miután betöltöttem egy fájlból?**  
+Ellenőrizze az alkalmazás naplóit megerősítő üzenetekért, vagy használjon hibakeresési utasításokat a kódjában annak ellenőrzésére, hogy a licenc beállítása sikeresen megtörtént.
 
-2. **Betölthetek több licencet dinamikusan a felhasználói bevitel alapján?**
-   Igen, állítsa be a `LICENSE_PATH` változó futásidejű használatával válthat a különböző licencek között szükség szerint.
+**Betölthetek több licencet dinamikusan a felhasználói bevitel alapján?**  
+Igen, állítsa be a `LICENSE_PATH` változó futásidejű használatával válthat a különböző licencek között szükség szerint.
 
-3. **Mi történik, ha a licencfájlom sérült vagy elérhetetlen?**
-   Az alkalmazás próbaverzióba tér vissza korlátozott funkcionalitással, amíg a probléma meg nem oldódik.
+**Mi történik, ha a licencfájlom sérült vagy elérhetetlen?**  
+Az alkalmazás próbaverzióba tér vissza korlátozott funkcionalitással, amíg a probléma meg nem oldódik.
 
-4. **Lehetséges automatizálni a licencfrissítéseket több szerveren?**
-   Igen, a szkripttelepítő eszközök segíthetnek a frissített licencfájlok hatékony terjesztésében az infrastruktúrában.
+**Lehetséges automatizálni a licencfrissítéseket több szerveren?**  
+Igen, a szkripttelepítő eszközök segíthetnek a frissített licencfájlok hatékony terjesztésében az infrastruktúrában.
 
-5. **Hogyan szerezhetek ideiglenes engedélyt értékelési célokra?**
-   Látogasson el az Aspose weboldalára, és igényeljen ideiglenes licencet közvetlenül a licencelési oldalukról.
+**Hogyan szerezhetek ideiglenes engedélyt értékelési célokra?**  
+Látogasson el az Aspose weboldalára, és igényeljen ideiglenes licencet közvetlenül a licencelési oldalukról.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

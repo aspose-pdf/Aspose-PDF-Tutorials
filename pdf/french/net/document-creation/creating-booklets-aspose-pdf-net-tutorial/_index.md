@@ -140,20 +140,20 @@ Dans ce tutoriel, vous avez appris à transformer des fichiers PDF en brochures 
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale d’Aspose.PDF pour .NET ?**
-   - Il est utilisé pour créer, éditer et convertir des fichiers PDF dans les applications .NET.
+**Quelle est l’utilisation principale d’Aspose.PDF pour .NET ?**  
+Il est utilisé pour créer, éditer et convertir des fichiers PDF dans les applications .NET.
 
-2. **Puis-je créer des livrets avec des tailles de page personnalisées ?**
-   - Oui, vous pouvez spécifier n'importe quel `PageSize` valeur d'énumération lors de l'appel `MakeBooklet`.
+**Puis-je créer des livrets avec des tailles de page personnalisées ?**  
+Oui, vous pouvez spécifier n'importe quel `PageSize` valeur d'énumération lors de l'appel `MakeBooklet`.
 
-3. **Comment gérer les problèmes de licence avec Aspose.PDF ?**
-   - Commencez par un essai gratuit ou demandez une licence temporaire à des fins d'évaluation.
+**Comment gérer les problèmes de licence avec Aspose.PDF ?**  
+Commencez par un essai gratuit ou demandez une licence temporaire à des fins d'évaluation.
 
-4. **Quelles sont les erreurs courantes lors de la création de livrets ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des autorisations insuffisantes, qui peuvent être résolus en vérifiant votre configuration.
+**Quelles sont les erreurs courantes lors de la création de livrets ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des autorisations insuffisantes, qui peuvent être résolus en vérifiant votre configuration.
 
-5. **Puis-je intégrer Aspose.PDF dans des applications .NET existantes ?**
-   - Absolument ! Il est conçu pour s'intégrer facilement à divers projets .NET.
+**Puis-je intégrer Aspose.PDF dans des applications .NET existantes ?**  
+Absolument ! Il est conçu pour s'intégrer facilement à divers projets .NET.
 
 ## Ressources
 

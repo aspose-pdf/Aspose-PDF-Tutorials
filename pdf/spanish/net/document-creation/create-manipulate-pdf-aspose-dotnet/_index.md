@@ -168,16 +168,21 @@ Ya has explorado cómo crear documentos PDF con funciones avanzadas usando Aspos
 **Próximos pasos**Experimente combinando diferentes elementos en un solo documento o integrando esta funcionalidad en sus aplicaciones existentes. No dude en explorar... [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) para funciones y capacidades más avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca completa que permite a los desarrolladores crear, manipular y convertir archivos PDF en aplicaciones .NET.
-2. **¿Cómo instalo Aspose.PDF?**
-   - Puede instalarlo a través de la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet buscando "Aspose.PDF".
-3. **¿Puedo utilizar Aspose.PDF sin una licencia?**
-   - Sí, pero con limitaciones. Hay una prueba gratuita disponible para explorar las funciones básicas.
-4. **¿Es posible agregar otras formas además de rectángulos?**
-   - ¡Por supuesto! Aspose.PDF admite diversas formas, como elipses y líneas, que se pueden agregar de forma similar.
-5. **¿Cómo administro el tamaño del documento al agregar muchos elementos?**
-   - Considere optimizar sus objetos gráficos y administrar la memoria de manera eficiente eliminando rápidamente los recursos no utilizados.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca completa que permite a los desarrolladores crear, manipular y convertir archivos PDF en aplicaciones .NET.
+
+**¿Cómo instalo Aspose.PDF?**  
+Puede instalarlo a través de la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet buscando "Aspose.PDF".
+
+**¿Puedo utilizar Aspose.PDF sin una licencia?**  
+Sí, pero con limitaciones. Hay una prueba gratuita disponible para explorar las funciones básicas.
+
+**¿Es posible agregar otras formas además de rectángulos?**  
+¡Por supuesto! Aspose.PDF admite diversas formas, como elipses y líneas, que se pueden agregar de forma similar.
+
+**¿Cómo administro el tamaño del documento al agregar muchos elementos?**  
+Considere optimizar sus objetos gráficos y administrar la memoria de manera eficiente eliminando rápidamente los recursos no utilizados.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

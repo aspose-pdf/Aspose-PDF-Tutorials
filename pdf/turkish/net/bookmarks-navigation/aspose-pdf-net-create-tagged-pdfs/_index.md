@@ -157,16 +157,21 @@ Artık, .NET için Aspose.PDF kullanarak etiketli PDF'ler oluşturma konusunda i
 Kendi etiketli PDF'lerinizi oluşturmaya hazır mısınız? Çözümü bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Etiketli PDF nedir?**
-   - Etiketli PDF, ekran okuyucular için erişilebilirliği artıran semantik bir yapı içerir.
-2. **Aspose.PDF kullanarak etiketli PDF'ime resim ekleyebilir miyim?**
-   - Evet, metin öğelerine benzer şekilde görseller ekleyebilir ve bunları etiketleyebilirsiniz.
-3. **Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   - Yukarıda anlatıldığı gibi belgeyi bölümlere ayırın ve kaynak kullanımını optimize edin.
-4. **Etiketleme için hangi diller destekleniyor?**
-   - Herhangi bir ISO 639-1 dil kodu desteklenir; ayrıntılar için Aspose belgelerine bakın.
-5. **PDF'de başlık veya metin bloğu sayısında bir sınırlama var mı?**
-   - Hayır, ancak performans belgenin boyutuna ve karmaşıklığına göre değişebilir.
+
+**Etiketli PDF nedir?**  
+Etiketli PDF, ekran okuyucular için erişilebilirliği artıran semantik bir yapı içerir.
+
+**Aspose.PDF kullanarak etiketli PDF'ime resim ekleyebilir miyim?**  
+Evet, metin öğelerine benzer şekilde görseller ekleyebilir ve bunları etiketleyebilirsiniz.
+
+**Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Yukarıda anlatıldığı gibi belgeyi bölümlere ayırın ve kaynak kullanımını optimize edin.
+
+**Etiketleme için hangi diller destekleniyor?**  
+Herhangi bir ISO 639-1 dil kodu desteklenir; ayrıntılar için Aspose belgelerine bakın.
+
+**PDF'de başlık veya metin bloğu sayısında bir sınırlama var mı?**  
+Hayır, ancak performans belgenin boyutuna ve karmaşıklığına göre değişebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

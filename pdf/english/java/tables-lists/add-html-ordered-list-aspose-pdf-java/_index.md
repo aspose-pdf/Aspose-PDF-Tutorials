@@ -95,16 +95,22 @@ By following this guide, you've learned how to integrate an HTML ordered list in
 ### Call-to-Action
 Try implementing this solution in your next project! Explore various HTML formats and unlock new possibilities with Aspose.PDF.
 ## FAQ Section
-1. **Can I use this method with other types of content besides lists?**
-   - Yes, `HtmlFragment` can handle various HTML elements.
-2. **What if my list doesn't appear correctly in the PDF?**
-   - Ensure your HTML is well-formed and CSS styles are supported by Aspose.PDF.
-3. **How do I troubleshoot issues with Aspose.PDF?**
-   - Consult the [Aspose Forums](https://forum.aspose.com/c/pdf/10) for community support and guidance.
-4. **Is there a limit to how much content I can add using HtmlFragment?**
-   - While there’s no strict limit, performance may degrade with extremely large HTML content.
-5. **Can I integrate this functionality into an existing Java application?**
-   - Absolutely! Aspose.PDF integrates smoothly with existing Java projects.
+
+**Can I use this method with other types of content besides lists?**  
+Yes, `HtmlFragment` can handle various HTML elements.
+
+**What if my list doesn't appear correctly in the PDF?**  
+Ensure your HTML is well-formed and CSS styles are supported by Aspose.PDF.
+
+**How do I troubleshoot issues with Aspose.PDF?**  
+Consult the [Aspose Forums](https://forum.aspose.com/c/pdf/10) for community support and guidance.
+
+**Is there a limit to how much content I can add using HtmlFragment?**  
+While there’s no strict limit, performance may degrade with extremely large HTML content.
+
+**Can I integrate this functionality into an existing Java application?**  
+Absolutely! Aspose.PDF integrates smoothly with existing Java projects.
+
 ## Resources
 - **Documentation**: [Aspose PDF Java Documentation](https://reference.aspose.com/pdf/java/)
 - **Download**: [Aspose PDF Java Releases](https://releases.aspose.com/pdf/java/)

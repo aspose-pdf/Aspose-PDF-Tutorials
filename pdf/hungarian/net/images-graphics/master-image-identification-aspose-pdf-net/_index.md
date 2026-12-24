@@ -137,16 +137,20 @@ Ez az oktatóanyag végigvezetett azon, hogyan azonosíthatod hatékonyan a kép
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Optimalizálja a memóriahasználatot a dokumentumok darabokban történő feldolgozásával és a már nem szükséges objektumok eltávolításával.
-2. **Használható az Aspose.PDF mind a .NET Framework, mind a .NET Core alkalmazásokhoz?**
-   - Igen, az Aspose.PDF mindkét platformot támogatja, így rugalmasságot biztosít a különböző környezetekben.
-3. **Milyen gyakori képtípusokat azonosít az Aspose.PDF?**
-   - A szürkeárnyalatos és az RGB színtereket általában kezelik, de más színterek további konfigurációkkal ellenőrizhetők.
-4. **Hogyan oldhatom meg a képek kinyerésével kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a PDF-fájl nem sérült, és hogy minden szükséges engedély a fájl olvasásához rendelkezésre áll.
-5. **Van mód a képek feldolgozására az azonosítás után?**
-   - Igen, az azonosított képek manipulálhatók az Aspose.PDF képfeldolgozó képességeivel, vagy integrálhatók más képkezelő könyvtárakkal.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Optimalizálja a memóriahasználatot a dokumentumok darabokban történő feldolgozásával és a már nem szükséges objektumok eltávolításával.
+
+**Használható az Aspose.PDF mind a .NET Framework, mind a .NET Core alkalmazásokhoz?**  
+Igen, az Aspose.PDF mindkét platformot támogatja, így rugalmasságot biztosít a különböző környezetekben.
+
+**Milyen gyakori képtípusokat azonosít az Aspose.PDF?**  
+A szürkeárnyalatos és az RGB színtereket általában kezelik, de más színterek további konfigurációkkal ellenőrizhetők.
+
+**Hogyan oldhatom meg a képek kinyerésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a PDF-fájl nem sérült, és hogy minden szükséges engedély a fájl olvasásához rendelkezésre áll.
+
+**Van mód a képek feldolgozására az azonosítás után?**  
+Igen, az azonosított képek manipulálhatók az Aspose.PDF képfeldolgozó képességeivel, vagy integrálhatók más képkezelő könyvtárakkal.
 
 ## Erőforrás
 - [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

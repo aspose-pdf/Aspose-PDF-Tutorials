@@ -138,16 +138,21 @@ for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
 尝试不同的配置并探索 Aspose.PDF 提供的其他功能，以便在您的应用程序中充分利用其功能。
 
 ## 常见问题解答部分
-1. **我可以将 PDF 页面转换为 EMF 以外的格式吗？**
-   - 是的，Aspose.PDF 支持多种图像格式，如 PNG、JPEG、BMP 等。
-2. **使用 Aspose.PDF 的系统要求是什么？**
-   - 它与各种 .NET 版本兼容；确保您的环境符合这些规范。
-3. **如何高效地处理大型 PDF 文件？**
-   - 分块处理页面并有效管理内存以防止过载。
-4. **是否可以自定义输出图像的分辨率？**
-   - 当然，你可以在 `Resolution` 根据需要选择对象。
-5. **在哪里可以找到有关 Aspose.PDF 功能的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获取详细指南和 API 参考。
+
+**我可以将 PDF 页面转换为 EMF 以外的格式吗？**  
+是的，Aspose.PDF 支持多种图像格式，如 PNG、JPEG、BMP 等。
+
+**使用 Aspose.PDF 的系统要求是什么？**  
+它与各种 .NET 版本兼容；确保您的环境符合这些规范。
+
+**如何高效地处理大型 PDF 文件？**  
+分块处理页面并有效管理内存以防止过载。
+
+**是否可以自定义输出图像的分辨率？**  
+当然，你可以在 `Resolution` 根据需要选择对象。
+
+**在哪里可以找到有关 Aspose.PDF 功能的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获取详细指南和 API 参考。
 
 ## 资源
 - **文档：** [Aspose PDF .NET 参考](https://reference.aspose.com/pdf/net/)

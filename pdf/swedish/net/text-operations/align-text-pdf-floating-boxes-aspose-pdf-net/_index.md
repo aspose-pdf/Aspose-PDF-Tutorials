@@ -168,20 +168,20 @@ För att utforska mer om vad Aspose.PDF erbjuder, överväg att dyka in i dess [
 
 ## FAQ-sektion
 
-1. **Kan jag ändra färgen på den flytande rutans kantlinje?**
-   - Ja, ändra `Color` fastighet i `BorderInfo`.
+**Kan jag ändra färgen på den flytande rutans kantlinje?**  
+Ja, ändra `Color` fastighet i `BorderInfo`.
 
-2. **Hur justerar jag text till både vänster och höger i en enda flytande ruta?**
-   - Detta kräver mer avancerad textlayouthantering utöver grundläggande justeringsegenskaper.
+**Hur justerar jag text till både vänster och höger i en enda flytande ruta?**  
+Detta kräver mer avancerad textlayouthantering utöver grundläggande justeringsegenskaper.
 
-3. **Vad händer om min PDF har flera sidor?**
-   - Du kan tillämpa liknande logik på vilken sida som helst genom att referera till dess index i `doc.Pages`.
+**Vad händer om min PDF har flera sidor?**  
+Du kan tillämpa liknande logik på vilken sida som helst genom att referera till dess index i `doc.Pages`.
 
-4. **Är det möjligt att lägga till bilder i en flytande ruta?**
-   - Absolut! Använd `Image` klass inom `Paragraphs` samling av en `FloatingBox`.
+**Är det möjligt att lägga till bilder i en flytande ruta?**  
+Absolut! Använd `Image` klass inom `Paragraphs` samling av en `FloatingBox`.
 
-5. **Hur hanterar jag licensiering för produktionsanvändning?**
-   - Köp eller begär en tillfällig licens från [Aspose](https://purchase.aspose.com/temporary-license/).
+**Hur hanterar jag licensiering för produktionsanvändning?**  
+Köp eller begär en tillfällig licens från [Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Resurser
 

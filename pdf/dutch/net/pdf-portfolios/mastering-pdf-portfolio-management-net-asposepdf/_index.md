@@ -153,16 +153,21 @@ In deze tutorial hebben we onderzocht hoe Aspose.PDF voor .NET uw aanpak van PDF
 Klaar om deze kennis in de praktijk te brengen? Probeer het vandaag nog!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor .NET gebruikt?**
-   - Het is een bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, bewerken en converteren in .NET-toepassingen.
-2. **Hoe verwijder ik specifieke bestanden uit een PDF-portfolio in plaats van allemaal?**
-   - Gebruik de `Delete(String name)` methode op het verzamelobject met de bestandsnaam als argument.
-3. **Kan Aspose.PDF voor .NET grote PDF-portfolio's efficiënt verwerken?**
-   - Ja, het is geoptimaliseerd om zelfs grote collecties effectief te beheren.
-4. **Wat zijn enkele alternatieven voor Aspose.PDF voor het beheren van PDF's in .NET-toepassingen?**
-   - Bibliotheken zoals iTextSharp en PdfSharp bieden vergelijkbare functionaliteiten, maar met verschillende functiesets.
-5. **Hoe los ik problemen op bij het gebruik van Aspose.PDF in mijn applicatie?**
-   - Controleer de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor ondersteuning of raadpleeg de gedetailleerde documentatie die op hun site beschikbaar is.
+
+**Waarvoor wordt Aspose.PDF voor .NET gebruikt?**  
+Het is een bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, bewerken en converteren in .NET-toepassingen.
+
+**Hoe verwijder ik specifieke bestanden uit een PDF-portfolio in plaats van allemaal?**  
+Gebruik de `Delete(String name)` methode op het verzamelobject met de bestandsnaam als argument.
+
+**Kan Aspose.PDF voor .NET grote PDF-portfolio's efficiënt verwerken?**  
+Ja, het is geoptimaliseerd om zelfs grote collecties effectief te beheren.
+
+**Wat zijn enkele alternatieven voor Aspose.PDF voor het beheren van PDF's in .NET-toepassingen?**  
+Bibliotheken zoals iTextSharp en PdfSharp bieden vergelijkbare functionaliteiten, maar met verschillende functiesets.
+
+**Hoe los ik problemen op bij het gebruik van Aspose.PDF in mijn applicatie?**  
+Controleer de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor ondersteuning of raadpleeg de gedetailleerde documentatie die op hun site beschikbaar is.
 
 ## Bronnen
 - **Documentatie:** Uitgebreide handleidingen en API-referenties vindt u op [Aspose-documentatie](https://reference.aspose.com/pdf/net/).

@@ -105,16 +105,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zmniejszać rozmiary
 Poznaj więcej funkcji Aspose.PDF, zagłębiając się w jego obszerną dokumentację i eksperymentując z różnymi ustawieniami optymalizacji.
 
 ## Sekcja FAQ
-1. **Jakie są korzyści ze zmniejszania rozmiaru plików PDF?**
-   - Zmniejsza rozmiar pliku, zwiększając efektywność przechowywania i możliwości udostępniania.
-2. **Czy po kompresji nadal będę mógł oglądać obrazy wysokiej jakości?**
-   - Tak, Aspose.PDF optymalizuje się bez znaczącego pogorszenia jakości obrazu.
-3. **Czy konieczne jest posiadanie licencji na wszystkie funkcje?**
-   - Aby móc korzystać z pełnej funkcjonalności po zakończeniu okresu próbnego, wymagana jest licencja tymczasowa lub pełna.
-4. **Jak to wpływa na istniejące adnotacje w plikach PDF?**
-   - Adnotacje są zachowywane, chyba że zostaną usunięte podczas optymalizacji.
-5. **Czy mogę zautomatyzować ten proces w trybie wsadowym?**
-   - Tak, zapisz te operacje w skryptach, aby wydajnie obsługiwać wiele plików.
+
+**Jakie są korzyści ze zmniejszania rozmiaru plików PDF?**  
+Zmniejsza rozmiar pliku, zwiększając efektywność przechowywania i możliwości udostępniania.
+
+**Czy po kompresji nadal będę mógł oglądać obrazy wysokiej jakości?**  
+Tak, Aspose.PDF optymalizuje się bez znaczącego pogorszenia jakości obrazu.
+
+**Czy konieczne jest posiadanie licencji na wszystkie funkcje?**  
+Aby móc korzystać z pełnej funkcjonalności po zakończeniu okresu próbnego, wymagana jest licencja tymczasowa lub pełna.
+
+**Jak to wpływa na istniejące adnotacje w plikach PDF?**  
+Adnotacje są zachowywane, chyba że zostaną usunięte podczas optymalizacji.
+
+**Czy mogę zautomatyzować ten proces w trybie wsadowym?**  
+Tak, zapisz te operacje w skryptach, aby wydajnie obsługiwać wiele plików.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

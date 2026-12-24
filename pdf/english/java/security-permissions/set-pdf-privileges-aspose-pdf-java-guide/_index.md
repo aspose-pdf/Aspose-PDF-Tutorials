@@ -134,16 +134,21 @@ By following this guide, you've learned how to set PDF document privileges using
 **Next Steps:** Experiment with different privilege settings and integrate these practices into your projects to ensure secure document sharing.
 
 ## FAQ Section
-1. **How do I install Aspose.PDF for Java?**
-   - Use Maven or Gradle as shown above, or download directly from the [Aspose website](https://releases.aspose.com/pdf/java/).
-2. **What encryption algorithms are supported by Aspose.PDF?**
-   - Aspose.PDF supports AESx128 and other robust algorithms for document security.
-3. **Can I set privileges on a new PDF document?**
-   - Yes, you can define privileges before saving any content to the PDF.
-4. **How do I handle large PDF files efficiently?**
-   - Optimize memory usage by disposing of `Document` objects promptly and adjusting Java's heap size if necessary.
-5. **Where can I find more information on Aspose.PDF features?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and API references.
+
+**How do I install Aspose.PDF for Java?**  
+Use Maven or Gradle as shown above, or download directly from the [Aspose website](https://releases.aspose.com/pdf/java/).
+
+**What encryption algorithms are supported by Aspose.PDF?**  
+Aspose.PDF supports AESx128 and other robust algorithms for document security.
+
+**Can I set privileges on a new PDF document?**  
+Yes, you can define privileges before saving any content to the PDF.
+
+**How do I handle large PDF files efficiently?**  
+Optimize memory usage by disposing of `Document` objects promptly and adjusting Java's heap size if necessary.
+
+**Where can I find more information on Aspose.PDF features?**  
+Visit the [Aspose documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation:** [Aspose PDF for Java Documentation](https://reference.aspose.com/pdf/java/)

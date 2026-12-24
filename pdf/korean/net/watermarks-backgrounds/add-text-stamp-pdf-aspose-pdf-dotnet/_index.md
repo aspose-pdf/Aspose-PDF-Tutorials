@@ -142,16 +142,20 @@ Install-Package Aspose.PDF
 
 ## FAQ 섹션
 
-1. **Aspose.PDF를 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - .NET Framework 4.0 이상 또는 .NET Core/.NET 5 이상이 필요합니다.
-2. **스탬프에 텍스트 대신 이미지를 추가할 수 있나요?**
-   - 네, 사용할 수 있습니다 `stamp.BindImage` 이미지 스탬프를 설정합니다.
-3. **PDF에서 스탬프를 제거하려면 어떻게 해야 하나요?**
-   - Aspose.PDF에서는 스탬프 제거를 직접 지원하지 않습니다. 원치 않는 스탬프를 추가하지 않고 문서를 다시 처리하는 것을 고려해 보세요.
-4. **.NET에서 Aspose.PDF를 사용할 때 파일 크기에 제한이 있나요?**
-   - 일반적으로 견고하지만, 매우 큰 파일의 경우 성능이 달라질 수 있습니다.
-5. **더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose PDF 문서](https://reference.aspose.com/pdf/net/).
+**Aspose.PDF를 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+.NET Framework 4.0 이상 또는 .NET Core/.NET 5 이상이 필요합니다.
+
+**스탬프에 텍스트 대신 이미지를 추가할 수 있나요?**  
+네, 사용할 수 있습니다 `stamp.BindImage` 이미지 스탬프를 설정합니다.
+
+**PDF에서 스탬프를 제거하려면 어떻게 해야 하나요?**  
+Aspose.PDF에서는 스탬프 제거를 직접 지원하지 않습니다. 원치 않는 스탬프를 추가하지 않고 문서를 다시 처리하는 것을 고려해 보세요.
+
+**.NET에서 Aspose.PDF를 사용할 때 파일 크기에 제한이 있나요?**  
+일반적으로 견고하지만, 매우 큰 파일의 경우 성능이 달라질 수 있습니다.
+
+**더 자세한 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose PDF 문서](https://reference.aspose.com/pdf/net/).
 
 ## 자원
 - **선적 서류 비치**: [.NET용 Aspose PDF 문서](https://reference.aspose.com/pdf/net/)

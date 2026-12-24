@@ -156,20 +156,20 @@ Herzlichen Glückwunsch! Sie haben gerade Ihr erstes PDF-Dokument mit dem Text �
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF?**
-   - Eine leistungsstarke Bibliothek zum Erstellen und Bearbeiten von PDF-Dateien in .NET-Anwendungen.
+**Was ist Aspose.PDF?**  
+Eine leistungsstarke Bibliothek zum Erstellen und Bearbeiten von PDF-Dateien in .NET-Anwendungen.
 
-2. **Wie installiere ich Aspose.PDF in meinem Projekt?**
-   - Verwenden Sie den NuGet-Paket-Manager, die .NET-CLI oder die Paket-Manager-Konsole wie zuvor beschrieben.
+**Wie installiere ich Aspose.PDF in meinem Projekt?**  
+Verwenden Sie den NuGet-Paket-Manager, die .NET-CLI oder die Paket-Manager-Konsole wie zuvor beschrieben.
 
-3. **Kann ich Aspose.PDF ohne Lizenz verwenden?**
-   - Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen, für die kommerzielle Nutzung ist jedoch eine gültige Lizenz erforderlich.
+**Kann ich Aspose.PDF ohne Lizenz verwenden?**  
+Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen, für die kommerzielle Nutzung ist jedoch eine gültige Lizenz erforderlich.
 
-4. **Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.PDF?**
-   - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/pdf/net/) oder durchsuchen Sie Community-Foren nach gemeinsam genutzten Codeausschnitten und Lösungen.
+**Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.PDF?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/pdf/net/) oder durchsuchen Sie Community-Foren nach gemeinsam genutzten Codeausschnitten und Lösungen.
 
-5. **Welche Arten von PDF-Operationen kann ich mit Aspose.PDF durchführen?**
-   - Über das Erstellen einfacher Textdokumente hinaus können Sie vorhandene PDFs bearbeiten, Bilder und Grafiken hinzufügen, Seiten verwalten und vieles mehr.
+**Welche Arten von PDF-Operationen kann ich mit Aspose.PDF durchführen?**  
+Über das Erstellen einfacher Textdokumente hinaus können Sie vorhandene PDFs bearbeiten, Bilder und Grafiken hinzufügen, Seiten verwalten und vieles mehr.
 
 ## Ressourcen
 

@@ -127,16 +127,21 @@ W tym samouczku omówimy, jak skonfigurować i używać Aspose.PDF `MakeNUp` met
 Skorzystaj z tej wiedzy i zacznij już dziś przekształcać swoje procesy związane z plikami PDF!
 
 ## Sekcja FAQ
-1. **Czym jest układ stron N-up?**
-   - Układ stron N-up polega na łączeniu wielu stron dokumentu w jedną, poprzez określenie wierszy i kolumn, co pozwala zoptymalizować wykorzystanie przestrzeni.
-2. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Stosuj metody oszczędzające pamięć, takie jak przetwarzanie wsadowe, i zadbaj o prawidłową utylizację obiektów.
-3. **Czy MakeNUp może automatycznie dostosować rozmiar strony?**
-   - Tak, pozwala na wprowadzenie dodatkowych parametrów w celu dostosowania rozmiaru strony wyjściowej poza ustawienia domyślne.
-4. **Czym jest bezpłatna wersja próbna Aspose.PDF?**
-   - Tymczasową licencję do celów ewaluacyjnych można uzyskać od [Sekcja pobierania Aspose](https://releases.aspose.com/pdf/net/).
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Forum społeczności Aspose zapewnia obszerne zasoby i opcje wsparcia na swoim [strona wsparcia](https://forum.aspose.com/c/pdf/10).
+
+**Czym jest układ stron N-up?**  
+Układ stron N-up polega na łączeniu wielu stron dokumentu w jedną, poprzez określenie wierszy i kolumn, co pozwala zoptymalizować wykorzystanie przestrzeni.
+
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Stosuj metody oszczędzające pamięć, takie jak przetwarzanie wsadowe, i zadbaj o prawidłową utylizację obiektów.
+
+**Czy MakeNUp może automatycznie dostosować rozmiar strony?**  
+Tak, pozwala na wprowadzenie dodatkowych parametrów w celu dostosowania rozmiaru strony wyjściowej poza ustawienia domyślne.
+
+**Czym jest bezpłatna wersja próbna Aspose.PDF?**  
+Tymczasową licencję do celów ewaluacyjnych można uzyskać od [Sekcja pobierania Aspose](https://releases.aspose.com/pdf/net/).
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Forum społeczności Aspose zapewnia obszerne zasoby i opcje wsparcia na swoim [strona wsparcia](https://forum.aspose.com/c/pdf/10).
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki i odniesienia do API na stronie [Strona dokumentacji Aspose.PDF](https://reference.aspose.com/pdf/net/).

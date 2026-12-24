@@ -144,16 +144,21 @@ Sie verfügen jetzt über das Wissen, wie Sie mit Aspose.PDF für Java Text aus 
 Bereit loszulegen? Tauchen Sie ein in die [Aspose.PDF-Dokumentation](https://reference.aspose.com/pdf/java/) für detailliertere Einblicke!
 
 ## FAQ-Bereich
-1. **Was ist eine Stempelanmerkung in einem PDF?**
-   - Eine visuelle Markierung, die zur Anzeige der Genehmigung, des Überprüfungsstatus oder der Dokumentenzertifizierung verwendet wird.
-2. **Wie gehe ich mit mehreren Stempelanmerkungen auf einer Seite um?**
-   - Iterieren Sie über die `Annotations` Sammlung und wenden Sie eine ähnliche Logik für jedes Element an, das Sie verarbeiten müssen.
-3. **Kann ich mit Aspose.PDF Text aus anderen Anmerkungstypen extrahieren?**
-   - Ja, Aspose.PDF unterstützt verschiedene Anmerkungstypen. Informationen zu den spezifischen Methoden finden Sie in der Dokumentation.
-4. **Was muss ich tun, wenn meine Lizenz abgelaufen ist oder noch nicht beantragt wurde?**
-   - Wenden Sie eine temporäre oder gekaufte Lizenz an, um die volle Funktionalität freizuschalten und Einschränkungen zu beseitigen.
-5. **Ist es möglich, diese Funktionalität in eine vorhandene Java-Anwendung zu integrieren?**
-   - Absolut! Die API von Aspose.PDF ist für die nahtlose Integration in bestehende Arbeitsabläufe konzipiert.
+
+**Was ist eine Stempelanmerkung in einem PDF?**  
+Eine visuelle Markierung, die zur Anzeige der Genehmigung, des Überprüfungsstatus oder der Dokumentenzertifizierung verwendet wird.
+
+**Wie gehe ich mit mehreren Stempelanmerkungen auf einer Seite um?**  
+Iterieren Sie über die `Annotations` Sammlung und wenden Sie eine ähnliche Logik für jedes Element an, das Sie verarbeiten müssen.
+
+**Kann ich mit Aspose.PDF Text aus anderen Anmerkungstypen extrahieren?**  
+Ja, Aspose.PDF unterstützt verschiedene Anmerkungstypen. Informationen zu den spezifischen Methoden finden Sie in der Dokumentation.
+
+**Was muss ich tun, wenn meine Lizenz abgelaufen ist oder noch nicht beantragt wurde?**  
+Wenden Sie eine temporäre oder gekaufte Lizenz an, um die volle Funktionalität freizuschalten und Einschränkungen zu beseitigen.
+
+**Ist es möglich, diese Funktionalität in eine vorhandene Java-Anwendung zu integrieren?**  
+Absolut! Die API von Aspose.PDF ist für die nahtlose Integration in bestehende Arbeitsabläufe konzipiert.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

@@ -177,9 +177,12 @@ Om uw expertise verder te vergroten:
 **Oproep tot actie:** Probeer deze oplossing in uw volgende project en ervaar de kracht van automatische documentgeneratie met Aspose.PDF voor .NET!
 
 ## FAQ-sectie
-1. **Hoe verwerk ik grote XML-bestanden met Aspose.PDF?**
-   - Verdeel het XML-bestand in beheersbare secties of gebruik streamingtechnieken om de prestaties te verbeteren.
-2. **Kan ik bestaande PDF's wijzigen in plaats van nieuwe te maken?**
-   - Ja, u kunt een bestaand PDF-bestand laden en wijzigingen toepassen met behulp van vergelijkbare methoden die hier worden gedemonstreerd.
-3. **Wat zijn de licentieopties voor Aspose.PDF?**
-   - U kunt een gratis proefversie aanvragen om de functies te testen of een licentie aanschaffen voor productiegebruik.
+
+**Hoe verwerk ik grote XML-bestanden met Aspose.PDF?**  
+Verdeel het XML-bestand in beheersbare secties of gebruik streamingtechnieken om de prestaties te verbeteren.
+
+**Kan ik bestaande PDF's wijzigen in plaats van nieuwe te maken?**  
+Ja, u kunt een bestaand PDF-bestand laden en wijzigingen toepassen met behulp van vergelijkbare methoden die hier worden gedemonstreerd.
+
+**Wat zijn de licentieopties voor Aspose.PDF?**  
+U kunt een gratis proefversie aanvragen om de functies te testen of een licentie aanschaffen voor productiegebruik.

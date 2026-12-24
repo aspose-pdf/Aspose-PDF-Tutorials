@@ -183,20 +183,20 @@ tym samouczku omówiliśmy, jak tworzyć i konfigurować adnotacje linków dokum
 
 ## Sekcja FAQ
 
-1. **Czym jest adnotacja linku w pliku PDF?**  
-   Adnotacje w postaci linków umożliwiają użytkownikom nawigację pomiędzy sekcjami w dokumencie PDF lub do dokumentów zewnętrznych, co zwiększa efektywność nawigacji.
+**Czym jest adnotacja linku w pliku PDF?**  
+Adnotacje w postaci linków umożliwiają użytkownikom nawigację pomiędzy sekcjami w dokumencie PDF lub do dokumentów zewnętrznych, co zwiększa efektywność nawigacji.
 
-2. **Czy mogę dynamicznie zmieniać kolor adnotacji?**  
-   Tak, możesz ustawić dowolny kolor RGB za pomocą `Color.FromRgb()` metodę dla Twoich adnotacji.
+**Czy mogę dynamicznie zmieniać kolor adnotacji?**  
+Tak, możesz ustawić dowolny kolor RGB za pomocą `Color.FromRgb()` metodę dla Twoich adnotacji.
 
-3. **Jak radzić sobie z wieloma stronami zawierającymi adnotacje?**  
-   Przejrzyj każdą stronę w `Document.Pages` kolekcję i stosować adnotacje według potrzeb.
+**Jak radzić sobie z wieloma stronami zawierającymi adnotacje?**  
+Przejrzyj każdą stronę w `Document.Pages` kolekcję i stosować adnotacje według potrzeb.
 
-4. **Co powinienem zrobić, jeśli podczas tworzenia adnotacji wystąpią błędy?**  
-   Sprawdź, czy ścieżki są poprawne, czy nie ma odwołań zerowych i czy struktura Twojego dokumentu obsługuje zamierzone zmiany.
+**Co powinienem zrobić, jeśli podczas tworzenia adnotacji wystąpią błędy?**  
+Sprawdź, czy ścieżki są poprawne, czy nie ma odwołań zerowych i czy struktura Twojego dokumentu obsługuje zamierzone zmiany.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**  
-   Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/pdf/net/) lub na forum wsparcia, gdzie znajdziesz szczegółowe przewodniki i pomoc społeczności.
+**Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**  
+Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/pdf/net/) lub na forum wsparcia, gdzie znajdziesz szczegółowe przewodniki i pomoc społeczności.
 
 ## Zasoby
 

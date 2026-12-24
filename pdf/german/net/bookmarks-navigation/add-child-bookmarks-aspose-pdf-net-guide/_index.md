@@ -128,16 +128,21 @@ Sie beherrschen nun das Hinzufügen untergeordneter Lesezeichen zu Ihren PDFs mi
 Bereit, Ihre PDFs zu verbessern? Versuchen Sie, diese Änderungen in Ihrem nächsten Projekt umzusetzen!
 
 ## FAQ-Bereich
-1. **Wie stelle ich sicher, dass Lesezeichen auf allen Geräten sichtbar sind?**
-   - Stellen Sie die Kompatibilität sicher, indem Sie Tests mit verschiedenen PDF-Readern durchführen, da einige Lesezeichen möglicherweise unterschiedlich verarbeiten.
-2. **Kann ich programmgesteuert Lesezeichen aus Dokumentüberschriften generieren?**
-   - Ja, verwenden Sie die Textextraktionsfunktionen von Aspose.PDF, um Lesezeichen basierend auf Überschriften zu identifizieren und zu erstellen.
-3. **Welche Vorteile bietet die Verwendung untergeordneter Lesezeichen?**
-   - Sie bieten ein strukturiertes Navigationssystem, das das Benutzererlebnis durch die Gruppierung verwandter Inhalte verbessert.
-4. **Ist es möglich, in Aspose.PDF für .NET Bilder oder Symbole zu Lesezeichen hinzuzufügen?**
-   - Während das direkte Einfügen von Bildern in Lesezeichentexte nicht unterstützt wird, können visuelle Hinweise durch Stil und Dokumentdesign implementiert werden.
-5. **Wie gehe ich mit Aktualisierungen in großen PDFs um, ohne vorhandene Lesezeichen zu verlieren?**
-   - Laden Sie das Dokument, wenden Sie die Änderungen an und speichern Sie es erneut, um die Lesezeichen beizubehalten, sofern sie nicht ausdrücklich geändert werden.
+
+**Wie stelle ich sicher, dass Lesezeichen auf allen Geräten sichtbar sind?**  
+Stellen Sie die Kompatibilität sicher, indem Sie Tests mit verschiedenen PDF-Readern durchführen, da einige Lesezeichen möglicherweise unterschiedlich verarbeiten.
+
+**Kann ich programmgesteuert Lesezeichen aus Dokumentüberschriften generieren?**  
+Ja, verwenden Sie die Textextraktionsfunktionen von Aspose.PDF, um Lesezeichen basierend auf Überschriften zu identifizieren und zu erstellen.
+
+**Welche Vorteile bietet die Verwendung untergeordneter Lesezeichen?**  
+Sie bieten ein strukturiertes Navigationssystem, das das Benutzererlebnis durch die Gruppierung verwandter Inhalte verbessert.
+
+**Ist es möglich, in Aspose.PDF für .NET Bilder oder Symbole zu Lesezeichen hinzuzufügen?**  
+Während das direkte Einfügen von Bildern in Lesezeichentexte nicht unterstützt wird, können visuelle Hinweise durch Stil und Dokumentdesign implementiert werden.
+
+**Wie gehe ich mit Aktualisierungen in großen PDFs um, ohne vorhandene Lesezeichen zu verlieren?**  
+Laden Sie das Dokument, wenden Sie die Änderungen an und speichern Sie es erneut, um die Lesezeichen beizubehalten, sofern sie nicht ausdrücklich geändert werden.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

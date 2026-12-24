@@ -153,16 +153,20 @@ Bu eğitimde, C# dilinde Aspose.PDF for .NET kullanarak PDF dosyalarından belge
 
 ## SSS Bölümü
 
-1. **PDF'de açık belge eylemi nedir?**
-   - Başka bir belgeyi açma veya bir URL'ye gitme gibi bir PDF dosyası açıldığında otomatik olarak bir açık belge eylemi tetiklenir.
-2. **Aspose.PDF ile belge açma eyleminin dışında diğer eylemleri kaldırabilir miyim?**
-   - Evet, Aspose.PDF PDF dosyaları içerisinde çeşitli türden eylemleri düzenlemenize olanak tanır.
-3. **Aspose.PDF for .NET kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme mevcuttur. Genişletilmiş özellikler için geçici bir lisans satın almak veya edinmek gerekir.
-4. **İşlemleri kaldırırken PDF dosyalarımın güvenliğini nasıl sağlayabilirim?**
-   - Güvenlik bütünlüğünü korumak için yazılımınızı düzenli olarak güncelleyin ve hassas belgeleri ele almada en iyi uygulamaları izleyin.
-5. **Aspose.PDF for .NET kullanırken hatalarla karşılaşırsam ne yapmalıyım?**
-   - Resmi kontrol edin [Aspose destek forumu](https://forum.aspose.com/c/pdf/10) veya sorun giderme ipuçları için ayrıntılı belgelere bakın.
+**PDF'de açık belge eylemi nedir?**  
+Başka bir belgeyi açma veya bir URL'ye gitme gibi bir PDF dosyası açıldığında otomatik olarak bir açık belge eylemi tetiklenir.
+
+**Aspose.PDF ile belge açma eyleminin dışında diğer eylemleri kaldırabilir miyim?**  
+Evet, Aspose.PDF PDF dosyaları içerisinde çeşitli türden eylemleri düzenlemenize olanak tanır.
+
+**Aspose.PDF for .NET kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme mevcuttur. Genişletilmiş özellikler için geçici bir lisans satın almak veya edinmek gerekir.
+
+**İşlemleri kaldırırken PDF dosyalarımın güvenliğini nasıl sağlayabilirim?**  
+Güvenlik bütünlüğünü korumak için yazılımınızı düzenli olarak güncelleyin ve hassas belgeleri ele almada en iyi uygulamaları izleyin.
+
+**Aspose.PDF for .NET kullanırken hatalarla karşılaşırsam ne yapmalıyım?**  
+Resmi kontrol edin [Aspose destek forumu](https://forum.aspose.com/c/pdf/10) veya sorun giderme ipuçları için ayrıntılı belgelere bakın.
 
 ## Kaynaklar
 - **Belgeleme**: Daha ayrıntılı bilgi için şu adresi ziyaret edin: [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/).

@@ -140,16 +140,21 @@ Aspose.PDF for .NET kullanarak mürekkep açıklamalarının nasıl oluşturulac
 Bu işlevselliği projelerinize entegre edin veya ihtiyaçlarınıza en uygun olanı bulmak için farklı açıklama stilleri deneyin.
 
 ## SSS Bölümü
-1. **Mürekkep açıklaması nedir?**
-   - Kullanıcıların PDF sayfası üzerinde serbest çizim yapmalarına olanak tanıyan etkileşimli bir özellik.
-2. **Mürekkep açıklamalarının görünümünü özelleştirebilir miyim?**
-   - Evet, renk, opaklık ve kenarlık genişliği gibi özellikler ayarlanabilir.
-3. **Tek bir açıklamada birden fazla mürekkep yolunu nasıl idare edebilirim?**
-   - Çeşitli yolları temsil eden farklı Nokta dizilerini yönetmek için bir liste kullanın.
-4. **Mürekkep açıklamaları eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sayfa boyutlarının doğru ayarlandığından emin olun; aksi takdirde açıklamalar beklendiği gibi görüntülenmeyebilir.
-5. **Aspose.PDF for .NET ticari uygulamalar için uygun mudur?**
-   - Kesinlikle, mevcut destek ve lisanslama seçenekleriyle kurumsal düzeydeki gereksinimleri karşılıyor.
+
+**Mürekkep açıklaması nedir?**  
+Kullanıcıların PDF sayfası üzerinde serbest çizim yapmalarına olanak tanıyan etkileşimli bir özellik.
+
+**Mürekkep açıklamalarının görünümünü özelleştirebilir miyim?**  
+Evet, renk, opaklık ve kenarlık genişliği gibi özellikler ayarlanabilir.
+
+**Tek bir açıklamada birden fazla mürekkep yolunu nasıl idare edebilirim?**  
+Çeşitli yolları temsil eden farklı Nokta dizilerini yönetmek için bir liste kullanın.
+
+**Mürekkep açıklamaları eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Sayfa boyutlarının doğru ayarlandığından emin olun; aksi takdirde açıklamalar beklendiği gibi görüntülenmeyebilir.
+
+**Aspose.PDF for .NET ticari uygulamalar için uygun mudur?**  
+Kesinlikle, mevcut destek ve lisanslama seçenekleriyle kurumsal düzeydeki gereksinimleri karşılıyor.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

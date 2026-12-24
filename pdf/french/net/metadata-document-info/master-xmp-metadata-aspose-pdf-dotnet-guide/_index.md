@@ -150,16 +150,21 @@ Vous devriez maintenant maîtriser parfaitement la manipulation des métadonnée
 **Prochaines étapes**:Essayez d'implémenter ces techniques dans vos projets et explorez des fonctionnalités plus avancées grâce à la documentation d'Aspose.
 
 ## Section FAQ
-1. **Que sont les métadonnées XMP ?**
-   - La plateforme de métadonnées extensible (XMP) permet d'intégrer des informations standardisées dans des fichiers tels que des PDF pour une meilleure gestion.
-2. **Puis-je utiliser Aspose.PDF avec .NET Core ?**
-   - Oui, Aspose.PDF prend en charge les applications .NET Framework et .NET Core.
-3. **Comment gérer les erreurs lors de la modification des métadonnées ?**
-   - Implémentez des blocs try-catch pour gérer les exceptions lors des opérations sur les fichiers.
-4. **Existe-t-il une limite aux espaces de noms personnalisés dans XMP ?**
-   - Bien qu'il n'existe aucune limite stricte, assurez-vous que les URI d'espace de noms sont uniques et significatifs pour les besoins de votre application.
-5. **Quels avantages offre la gestion des métadonnées PDF ?**
-   - Gestion améliorée des documents, capacités d’intégration améliorées et flux de travail rationalisés au sein des environnements d’entreprise.
+
+**Que sont les métadonnées XMP ?**  
+La plateforme de métadonnées extensible (XMP) permet d'intégrer des informations standardisées dans des fichiers tels que des PDF pour une meilleure gestion.
+
+**Puis-je utiliser Aspose.PDF avec .NET Core ?**  
+Oui, Aspose.PDF prend en charge les applications .NET Framework et .NET Core.
+
+**Comment gérer les erreurs lors de la modification des métadonnées ?**  
+Implémentez des blocs try-catch pour gérer les exceptions lors des opérations sur les fichiers.
+
+**Existe-t-il une limite aux espaces de noms personnalisés dans XMP ?**  
+Bien qu'il n'existe aucune limite stricte, assurez-vous que les URI d'espace de noms sont uniques et significatifs pour les besoins de votre application.
+
+**Quels avantages offre la gestion des métadonnées PDF ?**  
+Gestion améliorée des documents, capacités d’intégration améliorées et flux de travail rationalisés au sein des environnements d’entreprise.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

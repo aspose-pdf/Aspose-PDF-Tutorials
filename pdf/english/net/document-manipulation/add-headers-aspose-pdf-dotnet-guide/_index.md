@@ -159,16 +159,20 @@ Next, you might explore adding watermarks or other types of stamps to further cu
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   - It's a library for creating, modifying, and rendering PDF files within .NET applications.
-2. **Can I add headers to only specific pages?**
-   - Yes, adjust the loop in the implementation guide to target specific page numbers instead of all pages.
-3. **How do I change header text dynamically?**
-   - Modify the `TextStamp` initialization with a variable or function returning your desired string.
-4. **What if my PDF document is password protected?**
-   - Use Aspose.PDF’s decryption features before adding headers, as shown in their documentation.
-5. **Can I add images to headers instead of text?**
-   - Absolutely! Use `ImageStamp` to overlay images on your PDF pages.
+**What is Aspose.PDF for .NET?**  
+It's a library for creating, modifying, and rendering PDF files within .NET applications.
+
+**Can I add headers to only specific pages?**  
+Yes, adjust the loop in the implementation guide to target specific page numbers instead of all pages.
+
+**How do I change header text dynamically?**  
+Modify the `TextStamp` initialization with a variable or function returning your desired string.
+
+**What if my PDF document is password protected?**  
+Use Aspose.PDF’s decryption features before adding headers, as shown in their documentation.
+
+**Can I add images to headers instead of text?**  
+Absolutely! Use `ImageStamp` to overlay images on your PDF pages.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

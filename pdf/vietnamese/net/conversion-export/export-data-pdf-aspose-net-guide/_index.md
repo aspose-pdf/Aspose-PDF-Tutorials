@@ -127,16 +127,20 @@ Hãy thoải mái triển khai giải pháp này vào dự án của bạn và x
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể xuất dữ liệu từ nhiều tệp PDF cùng lúc không?**
-   - Có, bạn có thể lặp qua một bộ sưu tập các tệp PDF và áp dụng `ExportFdf` phương pháp riêng lẻ.
-2. **Tôi phải làm sao nếu các trường biểu mẫu của tôi không xuất đúng cách?**
-   - Kiểm tra xem tất cả tên trường có khớp chính xác trong tài liệu PDF của bạn không; phân biệt chữ hoa chữ thường rất quan trọng.
-3. **Aspose.PDF cho .NET có tương thích với các ngôn ngữ lập trình khác không?**
-   - Có, nó có sẵn cho Java và C++, cùng nhiều ngôn ngữ khác.
-4. **Tôi có thể xử lý các tệp PDF được mã hóa như thế nào?**
-   - Sử dụng `Document` lớp để mở khóa PDF trước khi truy cập vào các trường biểu mẫu.
-5. **Tôi phải làm sao nếu cần xuất dữ liệu sang các định dạng khác ngoài FDF?**
-   - Aspose.PDF hỗ trợ nhiều định dạng đầu ra khác nhau; tham khảo tài liệu để biết các định dạng thay thế như XFA hoặc XML.
+**Tôi có thể xuất dữ liệu từ nhiều tệp PDF cùng lúc không?**  
+Có, bạn có thể lặp qua một bộ sưu tập các tệp PDF và áp dụng `ExportFdf` phương pháp riêng lẻ.
+
+**Tôi phải làm sao nếu các trường biểu mẫu của tôi không xuất đúng cách?**  
+Kiểm tra xem tất cả tên trường có khớp chính xác trong tài liệu PDF của bạn không; phân biệt chữ hoa chữ thường rất quan trọng.
+
+**Aspose.PDF cho .NET có tương thích với các ngôn ngữ lập trình khác không?**  
+Có, nó có sẵn cho Java và C++, cùng nhiều ngôn ngữ khác.
+
+**Tôi có thể xử lý các tệp PDF được mã hóa như thế nào?**  
+Sử dụng `Document` lớp để mở khóa PDF trước khi truy cập vào các trường biểu mẫu.
+
+**Tôi phải làm sao nếu cần xuất dữ liệu sang các định dạng khác ngoài FDF?**  
+Aspose.PDF hỗ trợ nhiều định dạng đầu ra khác nhau; tham khảo tài liệu để biết các định dạng thay thế như XFA hoặc XML.
 
 ## Tài nguyên
 

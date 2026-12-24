@@ -129,20 +129,21 @@ In deze tutorial hebben we uitgelegd hoe je bijlagen aan PDF's kunt toevoegen me
 De volgende stappen zijn het experimenteren met andere documentmanipulaties en het verkennen van de geavanceerde mogelijkheden die Aspose.PDF biedt.
 
 ## FAQ-sectie
-1. **Hoe voeg ik meerdere bijlagen toe aan één PDF-bestand?**
-   - Gebruik de `AddDocumentAttachment` iteratief uit voor elk bestand dat u wilt bijvoegen.
 
-2. **Kan ik bestanden rechtstreeks vanuit URL's toevoegen?**
-   - Download eerst de content lokaal naar een stream of bestand voordat u deze bijvoegt.
+**Hoe voeg ik meerdere bijlagen toe aan één PDF-bestand?**  
+Gebruik de `AddDocumentAttachment` iteratief uit voor elk bestand dat u wilt bijvoegen.
 
-3. **Welke bestandstypen kunnen met Aspose.PDF aan een PDF worden toegevoegd?**
-   - U kunt elk bestandstype bijvoegen, zolang het maar wordt ondersteund door uw besturingssysteem en de .NET-omgeving.
+**Kan ik bestanden rechtstreeks vanuit URL's toevoegen?**  
+Download eerst de content lokaal naar een stream of bestand voordat u deze bijvoegt.
 
-4. **Is er een limiet aan de bestandsgrootte van bijlagen in Aspose.PDF?**
-   - Hoewel er geen specifieke limiet is, moeten praktische beperkingen zoals schijfruimte en geheugen bepalen welke bijlagegroottes u gebruikt.
+**Welke bestandstypen kunnen met Aspose.PDF aan een PDF worden toegevoegd?**  
+U kunt elk bestandstype bijvoegen, zolang het maar wordt ondersteund door uw besturingssysteem en de .NET-omgeving.
 
-5. **Hoe verwijder ik een bijlage uit een PDF met Aspose.PDF?**
-   - Gebruik de `PdfContentEditor` klasse om het document te openen en aan te roepen `RemoveAttachments()` om alle bijlagen te wissen of om een specifieke bijlage bij naam te specificeren.
+**Is er een limiet aan de bestandsgrootte van bijlagen in Aspose.PDF?**  
+Hoewel er geen specifieke limiet is, moeten praktische beperkingen zoals schijfruimte en geheugen bepalen welke bijlagegroottes u gebruikt.
+
+**Hoe verwijder ik een bijlage uit een PDF met Aspose.PDF?**  
+Gebruik de `PdfContentEditor` klasse om het document te openen en aan te roepen `RemoveAttachments()` om alle bijlagen te wissen of om een specifieke bijlage bij naam te specificeren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

@@ -146,16 +146,20 @@ Javasoljuk, hogy próbáld ki ezeket a megoldásokat, és fedezd fel az Aspose.P
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Egyszerre csak egy oldalt dolgozz fel, és a memóriahasználatot az objektumok használat utáni megsemmisítésével kezeld.
-2. **Ki tudok nyerni képeket jelszóval védett PDF fájlokból?**
-   - Igen, az Aspose.PDF támogatja a titkosított dokumentumok megnyitását a megfelelő engedélyekkel.
-3. **Milyen gyakori problémák merülhetnek fel a képkivonás során?**
-   - A helytelen fájlelérési utak vagy a hiányzó függőségek hibákat okozhatnak; győződjön meg arról, hogy minden előfeltétel teljesül.
-4. **Hogyan menthetem a kibontott képeket lemezre?**
-   - Használd a `image.Save()` metódus a kibontás után, érvényes elérési utat és formátumot megadva.
-5. **Ingyenesen használható az Aspose.PDF kereskedelmi alkalmazásokhoz?**
-   - Létezik próbaverzió, de hosszú távú vagy kereskedelmi használathoz licenc szükséges.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Egyszerre csak egy oldalt dolgozz fel, és a memóriahasználatot az objektumok használat utáni megsemmisítésével kezeld.
+
+**Ki tudok nyerni képeket jelszóval védett PDF fájlokból?**  
+Igen, az Aspose.PDF támogatja a titkosított dokumentumok megnyitását a megfelelő engedélyekkel.
+
+**Milyen gyakori problémák merülhetnek fel a képkivonás során?**  
+A helytelen fájlelérési utak vagy a hiányzó függőségek hibákat okozhatnak; győződjön meg arról, hogy minden előfeltétel teljesül.
+
+**Hogyan menthetem a kibontott képeket lemezre?**  
+Használd a `image.Save()` metódus a kibontás után, érvényes elérési utat és formátumot megadva.
+
+**Ingyenesen használható az Aspose.PDF kereskedelmi alkalmazásokhoz?**  
+Létezik próbaverzió, de hosszú távú vagy kereskedelmi használathoz licenc szükséges.
 
 ## Erőforrás
 - [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

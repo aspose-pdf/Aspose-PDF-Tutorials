@@ -153,11 +153,21 @@ Bây giờ bạn đã biết cách sử dụng Aspose.PDF cho Java để tải v
 Hãy thử triển khai giải pháp này trong các dự án của bạn và khám phá các chức năng bổ sung do Aspose.PDF cung cấp. Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ, đừng ngần ngại liên hệ qua [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.PDF cho Java với các phiên bản JDK cũ hơn không?** Trong khi các tính năng mới hơn có thể yêu cầu JDK mới, Aspose.PDF hỗ trợ nhiều phiên bản. Luôn kiểm tra khả năng tương thích.
-2. **Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?** Sử dụng giấy phép dùng thử miễn phí để kiểm tra tạm thời mọi chức năng mà không có giới hạn.
-3. **Nếu việc thay thế phông chữ không hiệu quả với tất cả các đoạn văn bản thì sao?** Đảm bảo tiêu chí tìm kiếm của bạn trong `TextFragmentAbsorber` là chính xác và phông chữ tồn tại trong kho lưu trữ của hệ thống bạn.
-4. **Aspose.PDF có phù hợp để xử lý tài liệu quy mô lớn không?** Có, với cấu hình và quản lý bộ nhớ phù hợp, nó có thể xử lý hiệu quả các hoạt động tài liệu mở rộng.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF cho Java ở đâu?** Ghé thăm [tài liệu chính thức](https://reference.aspose.com/pdf/java/) và khám phá các mẫu mã để có thêm hiểu biết sâu sắc.
+
+**Tôi có thể sử dụng Aspose.PDF cho Java với các phiên bản JDK cũ hơn không?**  
+Trong khi các tính năng mới hơn có thể yêu cầu JDK mới, Aspose.PDF hỗ trợ nhiều phiên bản. Luôn kiểm tra khả năng tương thích.
+
+**Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?**  
+Sử dụng giấy phép dùng thử miễn phí để kiểm tra tạm thời mọi chức năng mà không có giới hạn.
+
+**Nếu việc thay thế phông chữ không hiệu quả với tất cả các đoạn văn bản thì sao?**  
+Đảm bảo tiêu chí tìm kiếm của bạn trong `TextFragmentAbsorber` là chính xác và phông chữ tồn tại trong kho lưu trữ của hệ thống bạn.
+
+**Aspose.PDF có phù hợp để xử lý tài liệu quy mô lớn không?**  
+Có, với cấu hình và quản lý bộ nhớ phù hợp, nó có thể xử lý hiệu quả các hoạt động tài liệu mở rộng.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF cho Java ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/pdf/java/) và khám phá các mẫu mã để có thêm hiểu biết sâu sắc.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/)

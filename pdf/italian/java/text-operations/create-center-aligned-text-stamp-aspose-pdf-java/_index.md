@@ -161,20 +161,20 @@ Pronti a migliorare i vostri PDF? Iniziate a implementare queste tecniche oggi s
 
 ## Sezione FAQ
 
-1. **Quali sono i vantaggi dell'utilizzo di un timbro di testo centrato nei documenti?**
-   - Garantisce chiarezza e professionalità, assicurando che le informazioni importanti siano visualizzate in modo ben visibile.
+**Quali sono i vantaggi dell'utilizzo di un timbro di testo centrato nei documenti?**  
+Garantisce chiarezza e professionalità, assicurando che le informazioni importanti siano visualizzate in modo ben visibile.
 
-2. **Posso usare Aspose.PDF gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita per valutarne le funzionalità.
+**Posso usare Aspose.PDF gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita per valutarne le funzionalità.
 
-3. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Elaborali in batch e monitora attentamente l'utilizzo delle risorse.
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Elaborali in batch e monitora attentamente l'utilizzo delle risorse.
 
-4. **Dove posso trovare tutorial più avanzati su Aspose.PDF?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/pdf/java/) per guide complete.
+**Dove posso trovare tutorial più avanzati su Aspose.PDF?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/pdf/java/) per guide complete.
 
-5. **Cosa devo fare se l'allineamento del testo non è corretto?**
-   - Controlla nuovamente le impostazioni di allineamento e assicurati che siano applicate correttamente all'interno `TextStamp` oggetto.
+**Cosa devo fare se l'allineamento del testo non è corretto?**  
+Controlla nuovamente le impostazioni di allineamento e assicurati che siano applicate correttamente all'interno `TextStamp` oggetto.
 
 ## Risorse
 

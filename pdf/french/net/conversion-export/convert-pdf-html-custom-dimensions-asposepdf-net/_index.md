@@ -175,20 +175,20 @@ Dans une prochaine étape, explorez les fonctionnalités supplémentaires offert
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Aspose.PDF pour .NET est une bibliothèque qui permet aux développeurs de créer, modifier et convertir des fichiers PDF dans des applications .NET.
-   
-2. **Puis-je personnaliser le style de bordure de page lors de la conversion de fichiers PDF en HTML ?**
-   - Oui, vous pouvez configurer différents styles de bordure en utilisant `HtmlSaveOptions`.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Aspose.PDF pour .NET est une bibliothèque qui permet aux développeurs de créer, modifier et convertir des fichiers PDF dans des applications .NET.
 
-3. **Comment gérer les documents PDF volumineux lors de la conversion ?**
-   - Utilisez des techniques efficaces en termes de mémoire, comme `MemoryStream` et le traitement par lots.
+**Puis-je personnaliser le style de bordure de page lors de la conversion de fichiers PDF en HTML ?**  
+Oui, vous pouvez configurer différents styles de bordure en utilisant `HtmlSaveOptions`.
 
-4. **Aspose.PDF pour .NET est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge à la fois .NET Framework et .NET Core, mais vérifiez toujours les derniers détails de compatibilité sur leur site de documentation.
+**Comment gérer les documents PDF volumineux lors de la conversion ?**  
+Utilisez des techniques efficaces en termes de mémoire, comme `MemoryStream` et le traitement par lots.
 
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
+**Aspose.PDF pour .NET est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge à la fois .NET Framework et .NET Core, mais vérifiez toujours les derniers détails de compatibilité sur leur site de documentation.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
 
 ## Ressources
 

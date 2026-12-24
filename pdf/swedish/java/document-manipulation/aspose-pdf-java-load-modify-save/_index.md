@@ -162,11 +162,21 @@ Vid det här laget borde du vara bekväm med att ladda, modifiera och spara PDF-
 Redo att dyka i? Besök [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/) för att lära dig mer och börja implementera dina lösningar idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.PDF för Java till?** Det är ett bibliotek som låter dig skapa, modifiera och manipulera PDF-filer i Java-program.
-2. **Hur installerar jag Aspose.PDF för Java?** Du kan lägga till det som ett beroende med hjälp av Maven eller Gradle med konfigurationerna som anges ovan.
-3. **Kan jag använda Aspose.PDF utan att köpa en licens?** Ja, det finns en gratis provperiod tillgänglig, men vissa funktioner kan vara begränsade.
-4. **Vilka typer av ändringar kan jag göra i PDF-filer?** Du kan lägga till text, bilder, anteckningar och mer.
-5. **Hur hanterar jag stora PDF-filer effektivt?** Använd strömmar för bearbetning och hantera minne genom att rensa oanvända objekt.
+
+**Vad används Aspose.PDF för Java till?**  
+Det är ett bibliotek som låter dig skapa, modifiera och manipulera PDF-filer i Java-program.
+
+**Hur installerar jag Aspose.PDF för Java?**  
+Du kan lägga till det som ett beroende med hjälp av Maven eller Gradle med konfigurationerna som anges ovan.
+
+**Kan jag använda Aspose.PDF utan att köpa en licens?**  
+Ja, det finns en gratis provperiod tillgänglig, men vissa funktioner kan vara begränsade.
+
+**Vilka typer av ändringar kan jag göra i PDF-filer?**  
+Du kan lägga till text, bilder, anteckningar och mer.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd strömmar för bearbetning och hantera minne genom att rensa oanvända objekt.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

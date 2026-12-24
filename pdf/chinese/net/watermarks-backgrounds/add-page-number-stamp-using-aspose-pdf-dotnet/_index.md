@@ -134,16 +134,21 @@ document.Save("YOUR_OUTPUT_DIRECTORY/PageNumberStamp_out.pdf");
 为了进一步探索 Aspose.PDF 的功能，请考虑其广泛的文档或水印或加密等附加功能。
 
 ## 常见问题解答部分
-1. **什么是页码戳？**
-   - 每页上都有一个视觉标记，指示其在文档中的顺序。
-2. **我可以自定义印章的位置吗？**
-   - 是的，调整水平和垂直对齐属性以根据需要放置图章。
-3. **Aspose.PDF 是否与所有 .NET 版本兼容？**
-   - 它支持多种 .NET Framework；检查兼容性 [Aspose 文档](https://reference。aspose.com/pdf/net/).
-4. **如何高效地处理大型 PDF 文件？**
-   - 优化内存使用并考虑以较小的批次处理文档。
-5. **我可以添加其他类型的印章或水印吗？**
-   - 是的，Aspose.PDF 提供了除页码之外的大量选项来自定义文档外观。
+
+**什么是页码戳？**  
+每页上都有一个视觉标记，指示其在文档中的顺序。
+
+**我可以自定义印章的位置吗？**  
+是的，调整水平和垂直对齐属性以根据需要放置图章。
+
+**Aspose.PDF 是否与所有 .NET 版本兼容？**  
+它支持多种 .NET Framework；检查兼容性 [Aspose 文档](https://reference。aspose.com/pdf/net/).
+
+**如何高效地处理大型 PDF 文件？**  
+优化内存使用并考虑以较小的批次处理文档。
+
+**我可以添加其他类型的印章或水印吗？**  
+是的，Aspose.PDF 提供了除页码之外的大量选项来自定义文档外观。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

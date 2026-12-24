@@ -129,16 +129,21 @@ Az Aspose.PDF funkcióinak további felfedezéséhez vagy további segítségér
 **Következő lépések:** Próbáld meg integrálni ezt a megoldást a projektjeidbe, és kísérletezz más PDF-manipulációs technikákkal!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy hatékony könyvtár PDF dokumentumok létrehozásához, módosításához és konvertálásához .NET környezetben.
-2. **Hogyan kezeljem a hibákat oldalak törlésekor?**
-   - A műveletek előtt győződjön meg arról, hogy a fájlfolyamok meg vannak nyitva, és ellenőrizze az oldalszámokat.
-3. **Törölhetek egyszerre több oldaltartományt?**
-   - Jelenleg minden oldalszámot egy tömbben kell megadni a törléshez.
-4. **Ingyenesen használható az Aspose.PDF?**
-   - Próbaverzió érhető el; a teljes funkcionalitás eléréséhez licenc szükséges.
-5. **Mit tegyek, ha a módosított PDF mérete váratlanul megnő?**
-   - Ellenőrizze, hogy vannak-e további beágyazott elemek vagy metaadatok, amelyek a feldolgozás során bekerülhetnek.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy hatékony könyvtár PDF dokumentumok létrehozásához, módosításához és konvertálásához .NET környezetben.
+
+**Hogyan kezeljem a hibákat oldalak törlésekor?**  
+A műveletek előtt győződjön meg arról, hogy a fájlfolyamok meg vannak nyitva, és ellenőrizze az oldalszámokat.
+
+**Törölhetek egyszerre több oldaltartományt?**  
+Jelenleg minden oldalszámot egy tömbben kell megadni a törléshez.
+
+**Ingyenesen használható az Aspose.PDF?**  
+Próbaverzió érhető el; a teljes funkcionalitás eléréséhez licenc szükséges.
+
+**Mit tegyek, ha a módosított PDF mérete váratlanul megnő?**  
+Ellenőrizze, hogy vannak-e további beágyazott elemek vagy metaadatok, amelyek a feldolgozás során bekerülhetnek.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

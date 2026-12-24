@@ -146,16 +146,20 @@ Redo att testa det? Fördjupa dig i dina projekt och se hur den här lösningen 
 
 ## FAQ-sektion
 
-1. **Vad är syftet med att prefixera CSS-klassnamn i HTML-konvertering?**
-   - För att säkerställa unik stil i flera konverterade dokument och undvika konflikter.
-2. **Kan jag anpassa prefixet för CSS-klasser utöver två segment?**
-   - Ja, du kan ange vilken sträng som helst som prefix för att möta dina behov.
-3. **Hur hanterar jag undantag vid konvertering från PDF till HTML?**
-   - Använd try-catch-block för att fånga och logga undantag för felsökning.
-4. **Är det möjligt att konvertera flera PDF-filer samtidigt med Aspose.PDF?**
-   - Absolut! Batchbehandling kan implementeras genom att iterera igenom en samling dokument.
-5. **Vilka systemkrav finns det för att köra Aspose.PDF?**
-   - Se till att du har .NET Framework eller .NET Core installerat och tillräckligt med minne för att hantera stora filer.
+**Vad är syftet med att prefixera CSS-klassnamn i HTML-konvertering?**  
+För att säkerställa unik stil i flera konverterade dokument och undvika konflikter.
+
+**Kan jag anpassa prefixet för CSS-klasser utöver två segment?**  
+Ja, du kan ange vilken sträng som helst som prefix för att möta dina behov.
+
+**Hur hanterar jag undantag vid konvertering från PDF till HTML?**  
+Använd try-catch-block för att fånga och logga undantag för felsökning.
+
+**Är det möjligt att konvertera flera PDF-filer samtidigt med Aspose.PDF?**  
+Absolut! Batchbehandling kan implementeras genom att iterera igenom en samling dokument.
+
+**Vilka systemkrav finns det för att köra Aspose.PDF?**  
+Se till att du har .NET Framework eller .NET Core installerat och tillräckligt med minne för att hantera stora filer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

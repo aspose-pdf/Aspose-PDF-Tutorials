@@ -173,20 +173,20 @@ Tiếp theo là gì? Khám phá thêm nhiều tính năng trong [Tài liệu Asp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng các kỹ thuật hiệu quả về trí nhớ như `MemoryStream` và tối ưu hóa các yếu tố tỷ lệ để đạt hiệu suất.
-   
-2. **Tôi có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Vâng, sử dụng `Document` hàm tạo chấp nhận tham số mật khẩu.
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng các kỹ thuật hiệu quả về trí nhớ như `MemoryStream` và tối ưu hóa các yếu tố tỷ lệ để đạt hiệu suất.
 
-3. **Cách tốt nhất để xử lý lỗi trong quá trình trích xuất là gì?**
-   - Triển khai các khối try-catch xung quanh logic trích xuất của bạn và ghi lại các thông báo lỗi chi tiết để khắc phục sự cố.
+**Tôi có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu không?**  
+Vâng, sử dụng `Document` hàm tạo chấp nhận tham số mật khẩu.
 
-4. **Làm thế nào để cải thiện độ chính xác khi trích xuất văn bản?**
-   - Tinh chỉnh các yếu tố tỷ lệ và điều chỉnh kích thước phông chữ dựa trên đặc điểm của tài liệu.
+**Cách tốt nhất để xử lý lỗi trong quá trình trích xuất là gì?**  
+Triển khai các khối try-catch xung quanh logic trích xuất của bạn và ghi lại các thông báo lỗi chi tiết để khắc phục sự cố.
 
-5. **Aspose.PDF có phù hợp cho các ứng dụng thời gian thực không?**
-   - Có, với khả năng tối ưu hóa hiệu suất, sản phẩm này rất phù hợp với các môi trường có nhu cầu cao.
+**Làm thế nào để cải thiện độ chính xác khi trích xuất văn bản?**  
+Tinh chỉnh các yếu tố tỷ lệ và điều chỉnh kích thước phông chữ dựa trên đặc điểm của tài liệu.
+
+**Aspose.PDF có phù hợp cho các ứng dụng thời gian thực không?**  
+Có, với khả năng tối ưu hóa hiệu suất, sản phẩm này rất phù hợp với các môi trường có nhu cầu cao.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

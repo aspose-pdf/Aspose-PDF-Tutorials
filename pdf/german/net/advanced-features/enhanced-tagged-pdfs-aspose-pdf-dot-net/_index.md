@@ -180,16 +180,21 @@ Durch das Festlegen von Titeln, Alternativtexten und Layoutattributen verbessern
 Versuchen Sie, diese Verbesserungen für verschiedene Dokumenttypen zu implementieren, und erkunden Sie zusätzliche Funktionen wie das Ausfüllen von Formularen oder die Verschlüsselung mit Aspose.PDF für .NET.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.PDF?**  
-   Installieren Sie es wie oben beschrieben über NuGet, CLI oder Package Manager.
-2. **Was ist Alternativtext in PDFs?**  
-   Es handelt sich um einen beschreibenden Text für Bilder, der Bildschirmlesegeräten helfen soll.
-3. **Kann ich Aspose.PDF für die Stapelverarbeitung von Dokumenten verwenden?**  
-   Ja, Sie können mehrere Dateien verarbeiten, indem Sie durch Verzeichnisse iterieren.
-4. **Wie wirken sich Begrenzungsrahmen auf das Dokumentlayout aus?**  
-   Sie definieren die räumlichen Eigenschaften und die Position von Elementen auf einer Seite.
-5. **Was ist, wenn mein PDF kein Tagging unterstützt?**  
-   Aspose.PDF ermöglicht das Hinzufügen von Tags zu vorhandenen Dokumenten für eine bessere Zugänglichkeit.
+
+**Wie installiere ich Aspose.PDF?**  
+Installieren Sie es wie oben beschrieben über NuGet, CLI oder Package Manager.
+
+**Was ist Alternativtext in PDFs?**  
+Es handelt sich um einen beschreibenden Text für Bilder, der Bildschirmlesegeräten helfen soll.
+
+**Kann ich Aspose.PDF für die Stapelverarbeitung von Dokumenten verwenden?**  
+Ja, Sie können mehrere Dateien verarbeiten, indem Sie durch Verzeichnisse iterieren.
+
+**Wie wirken sich Begrenzungsrahmen auf das Dokumentlayout aus?**  
+Sie definieren die räumlichen Eigenschaften und die Position von Elementen auf einer Seite.
+
+**Was ist, wenn mein PDF kein Tagging unterstützt?**  
+Aspose.PDF ermöglicht das Hinzufügen von Tags zu vorhandenen Dokumenten für eine bessere Zugänglichkeit.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

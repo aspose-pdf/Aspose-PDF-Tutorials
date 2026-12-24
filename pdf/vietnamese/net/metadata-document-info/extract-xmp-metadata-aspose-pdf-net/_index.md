@@ -175,20 +175,20 @@ Sẵn sàng áp dụng kiến thức mới học được vào thực tế? Hãy
 
 ## Phần Câu hỏi thường gặp
 
-1. **Siêu dữ liệu XMP là gì và tại sao nó lại quan trọng?**
-   - XMP (nền tảng siêu dữ liệu mở rộng) cung cấp siêu dữ liệu chuẩn cho các tài liệu kỹ thuật số. Nó rất quan trọng để quản lý các thuộc tính tài liệu như tác giả và ngày tạo.
+**Siêu dữ liệu XMP là gì và tại sao nó lại quan trọng?**  
+XMP (nền tảng siêu dữ liệu mở rộng) cung cấp siêu dữ liệu chuẩn cho các tài liệu kỹ thuật số. Nó rất quan trọng để quản lý các thuộc tính tài liệu như tác giả và ngày tạo.
 
-2. **Tôi có thể sửa đổi siêu dữ liệu XMP hiện có bằng Aspose.PDF không?**
-   - Có, Aspose.PDF không chỉ cho phép trích xuất mà còn cho phép sửa đổi siêu dữ liệu XMP trong tệp PDF.
+**Tôi có thể sửa đổi siêu dữ liệu XMP hiện có bằng Aspose.PDF không?**  
+Có, Aspose.PDF không chỉ cho phép trích xuất mà còn cho phép sửa đổi siêu dữ liệu XMP trong tệp PDF.
 
-3. **Có giới hạn về kích thước hoặc loại tệp PDF mà tôi có thể xử lý bằng Aspose.PDF không?**
-   - Mặc dù Aspose.PDF hỗ trợ nhiều loại PDF nhưng hiệu suất có thể thay đổi tùy theo độ phức tạp của tệp và tài nguyên hệ thống.
+**Có giới hạn về kích thước hoặc loại tệp PDF mà tôi có thể xử lý bằng Aspose.PDF không?**  
+Mặc dù Aspose.PDF hỗ trợ nhiều loại PDF nhưng hiệu suất có thể thay đổi tùy theo độ phức tạp của tệp và tài nguyên hệ thống.
 
-4. **Tôi phải làm sao để khắc phục sự cố khi trích xuất siêu dữ liệu không thành công?**
-   - Đảm bảo tệp PDF của bạn chứa dữ liệu XMP. Kiểm tra xem thư viện đã được cài đặt đúng chưa và đường dẫn tệp có chính xác không.
+**Tôi phải làm sao để khắc phục sự cố khi trích xuất siêu dữ liệu không thành công?**  
+Đảm bảo tệp PDF của bạn chứa dữ liệu XMP. Kiểm tra xem thư viện đã được cài đặt đúng chưa và đường dẫn tệp có chính xác không.
 
-5. **Aspose.PDF có thể xử lý các tệp PDF được mã hóa để trích xuất siêu dữ liệu không?**
-   - Có, miễn là bạn có khóa giải mã hoặc mật khẩu cần thiết.
+**Aspose.PDF có thể xử lý các tệp PDF được mã hóa để trích xuất siêu dữ liệu không?**  
+Có, miễn là bạn có khóa giải mã hoặc mật khẩu cần thiết.
 
 ## Tài nguyên
 

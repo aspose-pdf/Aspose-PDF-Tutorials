@@ -124,16 +124,21 @@ Dalam tutorial ini, kami telah membahas cara mengonversi dokumen PDF ke format E
 Siap untuk mencobanya? Terapkan solusinya hari ini!
 
 ## Bagian FAQ
-1. **Apa fungsi utama Aspose.PDF untuk .NET?**
-   - Memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
-2. **Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk tujuan pengujian.
-3. **Apa saja kesalahan umum saat mengonversi PDF ke EPUB?**
-   - Masalah umum meliputi jalur file yang salah dan file lisensi yang hilang jika diperlukan.
-4. **Apakah mungkin untuk menyesuaikan proses konversi?**
-   - Ya, menggunakan `EpubSaveOptions`, Anda dapat menyesuaikan cara dokumen Anda dikonversi.
-5. **Bagaimana Aspose.PDF menangani PDF besar secara efisien?**
-   - Dengan mengikuti praktik terbaik manajemen memori dan mengoptimalkan penggunaan sumber daya, Aspose.PDF memastikan penanganan file besar yang efisien.
+
+**Apa fungsi utama Aspose.PDF untuk .NET?**  
+Memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
+
+**Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk tujuan pengujian.
+
+**Apa saja kesalahan umum saat mengonversi PDF ke EPUB?**  
+Masalah umum meliputi jalur file yang salah dan file lisensi yang hilang jika diperlukan.
+
+**Apakah mungkin untuk menyesuaikan proses konversi?**  
+Ya, menggunakan `EpubSaveOptions`, Anda dapat menyesuaikan cara dokumen Anda dikonversi.
+
+**Bagaimana Aspose.PDF menangani PDF besar secara efisien?**  
+Dengan mengikuti praktik terbaik manajemen memori dan mengoptimalkan penggunaan sumber daya, Aspose.PDF memastikan penanganan file besar yang efisien.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

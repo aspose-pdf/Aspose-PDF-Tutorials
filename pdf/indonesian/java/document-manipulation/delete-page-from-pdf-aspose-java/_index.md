@@ -124,16 +124,21 @@ Anda telah mempelajari cara menghapus halaman tertentu dari PDF menggunakan Aspo
 Jelajahi fitur tambahan seperti menggabungkan, membagi, atau mengenkripsi file PDF dengan Aspose.PDF untuk Java untuk lebih meningkatkan kemampuan pemrosesan dokumen Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya menghapus beberapa halaman sekaligus?**
-   - Ya, gunakan `delete(int pageNumber)` metode dalam satu lingkaran untuk beberapa halaman.
-2. **Bagaimana jika indeks halaman berada di luar jangkauan?**
-   - Verifikasi jumlah halaman menggunakan `pdfDocument1.getPages().size()` sebelum dihapus.
-3. **Apakah ada dukungan untuk PDF non-Inggris?**
-   - Ya, Aspose.PDF menangani berbagai bahasa dan penyandian dengan lancar.
-4. **Bagaimana saya bisa mendapatkan dukungan teknis?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan komunitas dan profesional.
-5. **Apakah ada batasan dengan uji coba gratis?**
-   - Uji coba gratis mungkin menerapkan tanda air atau memiliki batasan fitur; pertimbangkan lisensi sementara untuk akses penuh.
+
+**Bisakah saya menghapus beberapa halaman sekaligus?**  
+Ya, gunakan `delete(int pageNumber)` metode dalam satu lingkaran untuk beberapa halaman.
+
+**Bagaimana jika indeks halaman berada di luar jangkauan?**  
+Verifikasi jumlah halaman menggunakan `pdfDocument1.getPages().size()` sebelum dihapus.
+
+**Apakah ada dukungan untuk PDF non-Inggris?**  
+Ya, Aspose.PDF menangani berbagai bahasa dan penyandian dengan lancar.
+
+**Bagaimana saya bisa mendapatkan dukungan teknis?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan komunitas dan profesional.
+
+**Apakah ada batasan dengan uji coba gratis?**  
+Uji coba gratis mungkin menerapkan tanda air atau memiliki batasan fitur; pertimbangkan lisensi sementara untuk akses penuh.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

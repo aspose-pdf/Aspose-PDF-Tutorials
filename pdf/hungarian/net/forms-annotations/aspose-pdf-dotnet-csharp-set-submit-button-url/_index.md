@@ -145,16 +145,21 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be egy beküldés 
 További információkért érdemes lehet mélyebben is megvizsgálni az Aspose.PDF által kínált egyéb funkciókat, például az űrlapkitöltést vagy a jegyzetkezelést.
 
 ## GYIK szekció
-1. **Mi a célja a beküldés gomb URL-címének beállításának egy PDF-ben?**
-   - Automatizálja a PDF-ekbe ágyazott űrlapok beküldési folyamatát.
-2. **Bármelyik PDF-szerkesztővel használhatom ezt a funkciót?**
-   - Ehhez a konkrét implementációhoz Aspose.PDF for .NET szükséges.
-3. **Hogyan javítsam ki a hibát, ha a beküldés gomb nem működik?**
-   - Ellenőrizze a mező nevét és az URL formátumát; ellenőrizze a hálózati kapcsolatot.
-4. **Van-e korlátja a benyújtható dokumentumok számának?**
-   - Nincsenek eredendő korlátozások, de szerveroldali megkötések érvényesek lehetnek.
-5. **Integrálható ez a funkció más rendszerekkel, például CRM szoftverrel?**
-   - Igen, a beküldési URL konfigurálásával a CRM API-végpontjához.
+
+**Mi a célja a beküldés gomb URL-címének beállításának egy PDF-ben?**  
+Automatizálja a PDF-ekbe ágyazott űrlapok beküldési folyamatát.
+
+**Bármelyik PDF-szerkesztővel használhatom ezt a funkciót?**  
+Ehhez a konkrét implementációhoz Aspose.PDF for .NET szükséges.
+
+**Hogyan javítsam ki a hibát, ha a beküldés gomb nem működik?**  
+Ellenőrizze a mező nevét és az URL formátumát; ellenőrizze a hálózati kapcsolatot.
+
+**Van-e korlátja a benyújtható dokumentumok számának?**  
+Nincsenek eredendő korlátozások, de szerveroldali megkötések érvényesek lehetnek.
+
+**Integrálható ez a funkció más rendszerekkel, például CRM szoftverrel?**  
+Igen, a beküldési URL konfigurálásával a CRM API-végpontjához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

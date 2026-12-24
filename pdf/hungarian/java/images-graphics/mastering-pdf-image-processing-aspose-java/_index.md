@@ -167,16 +167,21 @@ Most már elsajátítottad, hogyan kell betölteni egy PDF-et, végigmenni az ol
 További felfedezéshez érdemes lehet kipróbálni az Aspose.PDF által kínált egyéb funkciókat, például a szövegkinyerést vagy a PDF-konvertálást. Próbáld ki ezeket a technikákat a következő projektedben, hogy lásd, hogyan egyszerűsíthetik a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Mi a minimális Java verzió, amire szükségem van az Aspose.PDF fájlhoz?**
-   - JDK 8 vagy újabb verzió ajánlott.
-2. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Dolgozd fel fokozatosan az oldalakat, és kezeld hatékonyan az erőforrásokat a teljesítmény optimalizálása érdekében.
-3. **Használhatom az Aspose.PDF-et egy kereskedelmi projektben?**
-   - Igen, de hosszú távú használathoz licencet kell vásárolnia.
-4. **Hol találok további példákat az Aspose.PDF Java használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és kódmintákért.
-5. **Hogyan tudom elhárítani az Aspose.PDF fájllal kapcsolatos problémákat?**
-   - Ellenőrizze a gyakori problémákat a [támogatási fórum](https://forum.aspose.com/c/pdf/10) vagy tekintse meg a hivatalos dokumentációt.
+
+**Mi a minimális Java verzió, amire szükségem van az Aspose.PDF fájlhoz?**  
+JDK 8 vagy újabb verzió ajánlott.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Dolgozd fel fokozatosan az oldalakat, és kezeld hatékonyan az erőforrásokat a teljesítmény optimalizálása érdekében.
+
+**Használhatom az Aspose.PDF-et egy kereskedelmi projektben?**  
+Igen, de hosszú távú használathoz licencet kell vásárolnia.
+
+**Hol találok további példákat az Aspose.PDF Java használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és kódmintákért.
+
+**Hogyan tudom elhárítani az Aspose.PDF fájllal kapcsolatos problémákat?**  
+Ellenőrizze a gyakori problémákat a [támogatási fórum](https://forum.aspose.com/c/pdf/10) vagy tekintse meg a hivatalos dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/pdf/java/

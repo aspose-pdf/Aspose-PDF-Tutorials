@@ -120,16 +120,21 @@ Extraer fuentes de archivos PDF con Aspose.PDF para .NET es una potente función
 **Llamada a la acción**¡Pruebe implementar la extracción de fuentes en su próximo proyecto y experimente la facilidad y eficiencia que aporta!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF?**
-   - Una biblioteca versátil para la manipulación de PDF en aplicaciones .NET, que ofrece una amplia gama de funciones, incluida la extracción de fuentes.
-2. **¿Cómo manejo los errores durante la extracción de fuentes?**
-   - Asegúrese de que la ruta de su documento sea correcta y verifique si hay excepciones generadas por el `Document` constructor o métodos.
-3. **¿Puedo extraer fuentes de archivos PDF cifrados?**
-   - Sí, pero primero deberás descifrar el documento utilizando las funciones de descifrado de Aspose.PDF.
-4. **¿Es posible trabajar sólo con fuentes incrustadas?**
-   - Si bien este tutorial se centra en la extracción de todas las fuentes, Aspose.PDF permite filtrar tipos de fuentes específicos a través de configuraciones adicionales.
-5. **¿Cómo integro Aspose.PDF con otros sistemas?**
-   - Explore las API de Aspose.PDF y considere usar sus conectores o API REST para la integración con servicios en la nube.
+
+**¿Qué es Aspose.PDF?**  
+Una biblioteca versátil para la manipulación de PDF en aplicaciones .NET, que ofrece una amplia gama de funciones, incluida la extracción de fuentes.
+
+**¿Cómo manejo los errores durante la extracción de fuentes?**  
+Asegúrese de que la ruta de su documento sea correcta y verifique si hay excepciones generadas por el `Document` constructor o métodos.
+
+**¿Puedo extraer fuentes de archivos PDF cifrados?**  
+Sí, pero primero deberás descifrar el documento utilizando las funciones de descifrado de Aspose.PDF.
+
+**¿Es posible trabajar sólo con fuentes incrustadas?**  
+Si bien este tutorial se centra en la extracción de todas las fuentes, Aspose.PDF permite filtrar tipos de fuentes específicos a través de configuraciones adicionales.
+
+**¿Cómo integro Aspose.PDF con otros sistemas?**  
+Explore las API de Aspose.PDF y considere usar sus conectores o API REST para la integración con servicios en la nube.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

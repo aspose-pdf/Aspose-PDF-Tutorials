@@ -151,13 +151,18 @@ Poznaj zaawansowane funkcje, takie jak scalanie plików PDF lub dodawanie adnota
 Wdróż te techniki w rzeczywistym projekcie, pobierając już dziś Aspose.PDF dla .NET i ciesz się zwiększoną wydajnością obsługi dokumentów.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Biblioteka umożliwiająca tworzenie, edytowanie i konwertowanie plików PDF w aplikacjach .NET.
-2. **Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Stosuj metody oszczędzające pamięć, takie jak: `Dispose()` aby zwolnić zasoby po przetworzeniu.
-3. **Czy wyrażenia regularne można stosować do opisywania złożonych wzorców tekstowych w plikach PDF?**
-   - Tak, Aspose.PDF obsługuje zastępowanie tekstu za pomocą wyrażeń regularnych w przypadku skomplikowanych struktur tekstowych.
-4. **Jakie są opcje licencjonowania dla Aspose.PDF?**
-   - Zacznij od bezpłatnego okresu próbnego, a później wybierz licencje tymczasowe lub stałe, w zależności od swoich potrzeb.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**
-   - Odwiedź [Dokumentacja Aspose.PDF](https://docs.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i samouczki.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Biblioteka umożliwiająca tworzenie, edytowanie i konwertowanie plików PDF w aplikacjach .NET.
+
+**Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Stosuj metody oszczędzające pamięć, takie jak: `Dispose()` aby zwolnić zasoby po przetworzeniu.
+
+**Czy wyrażenia regularne można stosować do opisywania złożonych wzorców tekstowych w plikach PDF?**  
+Tak, Aspose.PDF obsługuje zastępowanie tekstu za pomocą wyrażeń regularnych w przypadku skomplikowanych struktur tekstowych.
+
+**Jakie są opcje licencjonowania dla Aspose.PDF?**  
+Zacznij od bezpłatnego okresu próbnego, a później wybierz licencje tymczasowe lub stałe, w zależności od swoich potrzeb.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**  
+Odwiedź [Dokumentacja Aspose.PDF](https://docs.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i samouczki.

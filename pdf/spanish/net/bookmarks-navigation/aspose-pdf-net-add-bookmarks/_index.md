@@ -155,20 +155,20 @@ Ya aprendió a agregar marcadores a documentos PDF con Aspose.PDF para .NET. Est
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF .NET?**
-   - Es una biblioteca que permite a los desarrolladores crear, modificar y manipular archivos PDF mediante programación utilizando lenguajes .NET como C#.
-   
-2. **¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**
-   - Instale el paquete a través de NuGet o el Administrador de paquetes como se describe en la sección de configuración.
+**¿Qué es Aspose.PDF .NET?**  
+Es una biblioteca que permite a los desarrolladores crear, modificar y manipular archivos PDF mediante programación utilizando lenguajes .NET como C#.
 
-3. **¿Puedo agregar varios marcadores a un solo documento PDF?**
-   - Sí, puedes crear y agregar varios `OutlineItemCollection` objetos a la colección de esquemas del mismo documento.
+**¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**  
+Instale el paquete a través de NuGet o el Administrador de paquetes como se describe en la sección de configuración.
 
-4. **¿Cuáles son algunos problemas comunes al agregar marcadores?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y problemas de compatibilidad de versiones con la biblioteca Aspose.PDF.
+**¿Puedo agregar varios marcadores a un solo documento PDF?**  
+Sí, puedes crear y agregar varios `OutlineItemCollection` objetos a la colección de esquemas del mismo documento.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.PDF para .NET?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) o explorar sus [foro de soporte](https://forum.aspose.com/c/pdf/10) para obtener ayuda y orientación adicional.
+**¿Cuáles son algunos problemas comunes al agregar marcadores?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y problemas de compatibilidad de versiones con la biblioteca Aspose.PDF.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.PDF para .NET?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) o explorar sus [foro de soporte](https://forum.aspose.com/c/pdf/10) para obtener ayuda y orientación adicional.
 
 ## Recursos
 

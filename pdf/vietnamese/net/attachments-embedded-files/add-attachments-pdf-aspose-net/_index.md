@@ -129,20 +129,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm tệp đính 
 Các bước tiếp theo bao gồm thử nghiệm các thao tác xử lý tài liệu khác và khám phá các khả năng nâng cao do Aspose.PDF cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thêm nhiều tệp đính kèm vào một tệp PDF?**
-   - Sử dụng `AddDocumentAttachment` phương pháp lặp đi lặp lại cho mỗi tệp bạn muốn đính kèm.
 
-2. **Tôi có thể đính kèm tệp trực tiếp từ URL không?**
-   - Đầu tiên, hãy tải nội dung xuống luồng hoặc tệp cục bộ trước khi đính kèm.
+**Làm thế nào để thêm nhiều tệp đính kèm vào một tệp PDF?**  
+Sử dụng `AddDocumentAttachment` phương pháp lặp đi lặp lại cho mỗi tệp bạn muốn đính kèm.
 
-3. **Có thể đính kèm những loại tập tin nào vào PDF bằng Aspose.PDF?**
-   - Bạn có thể đính kèm bất kỳ loại tệp nào miễn là hệ điều hành và môi trường .NET của bạn hỗ trợ.
+**Tôi có thể đính kèm tệp trực tiếp từ URL không?**  
+Đầu tiên, hãy tải nội dung xuống luồng hoặc tệp cục bộ trước khi đính kèm.
 
-4. **Có giới hạn kích thước tệp đính kèm trong Aspose.PDF không?**
-   - Mặc dù không có giới hạn cụ thể, nhưng những hạn chế thực tế như dung lượng đĩa và bộ nhớ sẽ quyết định kích thước tệp đính kèm mà bạn sử dụng.
+**Có thể đính kèm những loại tập tin nào vào PDF bằng Aspose.PDF?**  
+Bạn có thể đính kèm bất kỳ loại tệp nào miễn là hệ điều hành và môi trường .NET của bạn hỗ trợ.
 
-5. **Làm thế nào để xóa tệp đính kèm khỏi PDF bằng Aspose.PDF?**
-   - Sử dụng `PdfContentEditor` lớp để mở tài liệu và gọi `RemoveAttachments()` để xóa tất cả các tệp đính kèm hoặc chỉ định một tệp đính kèm cụ thể theo tên.
+**Có giới hạn kích thước tệp đính kèm trong Aspose.PDF không?**  
+Mặc dù không có giới hạn cụ thể, nhưng những hạn chế thực tế như dung lượng đĩa và bộ nhớ sẽ quyết định kích thước tệp đính kèm mà bạn sử dụng.
+
+**Làm thế nào để xóa tệp đính kèm khỏi PDF bằng Aspose.PDF?**  
+Sử dụng `PdfContentEditor` lớp để mở tài liệu và gọi `RemoveAttachments()` để xóa tất cả các tệp đính kèm hoặc chỉ định một tệp đính kèm cụ thể theo tên.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

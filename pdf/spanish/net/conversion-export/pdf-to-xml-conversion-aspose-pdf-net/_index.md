@@ -131,16 +131,21 @@ Convertir archivos PDF a XML con Aspose.PDF para .NET es una forma eficaz de apr
 **Llamada a la acción**¡Implemente esta solución hoy y mejore sus capacidades de procesamiento de documentos!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir archivos PDF sin comprar una licencia?**
-   - Sí, puedes utilizar la versión de prueba gratuita para realizar pruebas.
-2. **¿Cuáles son las limitaciones de la prueba gratuita?**
-   - La prueba gratuita puede tener marcas de agua en los archivos de salida y restricciones de uso después de 30 días.
-3. **¿Es posible convertir varios archivos PDF a la vez?**
-   - Si bien esta guía se centra en la conversión de un solo archivo, puede recorrer un directorio de archivos PDF para procesarlos por lotes.
-4. **¿Puedo personalizar la estructura XML durante la conversión?**
-   - El `MobiXml` El formato está predefinido; sin embargo, puede manipular el XML resultante después de la conversión para adaptarlo a sus necesidades.
-5. **¿Qué debo hacer si mi archivo XML convertido aparece dañado?**
-   - Asegúrese de que sus archivos PDF de entrada no estén encriptados o dañados y verifique si se producen excepciones durante la conversión.
+
+**¿Puedo convertir archivos PDF sin comprar una licencia?**  
+Sí, puedes utilizar la versión de prueba gratuita para realizar pruebas.
+
+**¿Cuáles son las limitaciones de la prueba gratuita?**  
+La prueba gratuita puede tener marcas de agua en los archivos de salida y restricciones de uso después de 30 días.
+
+**¿Es posible convertir varios archivos PDF a la vez?**  
+Si bien esta guía se centra en la conversión de un solo archivo, puede recorrer un directorio de archivos PDF para procesarlos por lotes.
+
+**¿Puedo personalizar la estructura XML durante la conversión?**  
+El `MobiXml` El formato está predefinido; sin embargo, puede manipular el XML resultante después de la conversión para adaptarlo a sus necesidades.
+
+**¿Qué debo hacer si mi archivo XML convertido aparece dañado?**  
+Asegúrese de que sus archivos PDF de entrada no estén encriptados o dañados y verifique si se producen excepciones durante la conversión.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

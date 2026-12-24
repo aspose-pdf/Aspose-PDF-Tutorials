@@ -151,13 +151,18 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/UpdatedContent.pdf");
 立即下载 Aspose.PDF for .NET，在实际项目中实施这些技术，体验文档处理效率的提升。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for .NET？**
-   - 用于在 .NET 应用程序中创建、操作和转换 PDF 文件的库。
-2. **如何使用 Aspose.PDF 高效处理大型 PDF 文件？**
-   - 使用内存高效的方法，例如 `Dispose()` 处理完毕后释放资源。
-3. **正则表达式可以用于 PDF 中的复杂文本模式吗？**
-   - 是的，Aspose.PDF 支持基于正则表达式的复杂文本结构文本替换。
-4. **Aspose.PDF 有哪些许可选项？**
-   - 从免费试用开始，然后根据您的需要选择临时或永久许可证。
-5. **在哪里可以找到有关 Aspose.PDF 的更多资源？**
-   - 访问 [Aspose.PDF文档](https://docs.aspose.com/pdf/net/) 提供全面的指南和教程。
+
+**什么是 Aspose.PDF for .NET？**  
+用于在 .NET 应用程序中创建、操作和转换 PDF 文件的库。
+
+**如何使用 Aspose.PDF 高效处理大型 PDF 文件？**  
+使用内存高效的方法，例如 `Dispose()` 处理完毕后释放资源。
+
+**正则表达式可以用于 PDF 中的复杂文本模式吗？**  
+是的，Aspose.PDF 支持基于正则表达式的复杂文本结构文本替换。
+
+**Aspose.PDF 有哪些许可选项？**  
+从免费试用开始，然后根据您的需要选择临时或永久许可证。
+
+**在哪里可以找到有关 Aspose.PDF 的更多资源？**  
+访问 [Aspose.PDF文档](https://docs.aspose.com/pdf/net/) 提供全面的指南和教程。

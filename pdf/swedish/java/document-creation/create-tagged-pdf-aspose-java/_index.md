@@ -169,16 +169,21 @@ Att skapa och konfigurera taggade PDF-filer med Aspose.PDF för Java förbättra
 Nästa steg inkluderar att experimentera med mer avancerade funktioner i Aspose.PDF eller integrera det i större projekt. Utforska ytterligare resurser och forum för att fördjupa din förståelse.
 
 ## FAQ-sektion
-1. **Vad är en taggad PDF?**
-   - En taggad PDF-fil innehåller strukturerad information som underlättar tillgängligheten för skärmläsare.
-2. **Hur får jag tag i en tillfällig Aspose.PDF-licens?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/temporary-license/) att ansöka om en tillfällig licens.
-3. **Kan jag använda Aspose.PDF med andra programmeringsspråk?**
-   - Ja, Aspose.PDF är tillgängligt för .NET och C++. Se deras dokumentation för mer information.
-4. **Vilka är fördelarna med att använda Aspose.PDF?**
-   - Den erbjuder robusta PDF-manipuleringsfunktioner med fokus på tillgänglighet och användarvänlighet.
-5. **Hur felsöker jag problem med Aspose.PDF i Java?**
-   - Använd [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för support och felsökningstips.
+
+**Vad är en taggad PDF?**  
+En taggad PDF-fil innehåller strukturerad information som underlättar tillgängligheten för skärmläsare.
+
+**Hur får jag tag i en tillfällig Aspose.PDF-licens?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/temporary-license/) att ansöka om en tillfällig licens.
+
+**Kan jag använda Aspose.PDF med andra programmeringsspråk?**  
+Ja, Aspose.PDF är tillgängligt för .NET och C++. Se deras dokumentation för mer information.
+
+**Vilka är fördelarna med att använda Aspose.PDF?**  
+Den erbjuder robusta PDF-manipuleringsfunktioner med fokus på tillgänglighet och användarvänlighet.
+
+**Hur felsöker jag problem med Aspose.PDF i Java?**  
+Använd [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för support och felsökningstips.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java/)

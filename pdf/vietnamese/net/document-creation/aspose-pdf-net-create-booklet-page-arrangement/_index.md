@@ -153,20 +153,20 @@ Trong hướng dẫn này, bạn đã học cách tạo một tập sách PDF b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng.
 
-2. **Có thể sắp xếp lại các trang hàng loạt không?**
-   - Chắc chắn rồi! `MakeBooklet` phương pháp xử lý nhiều tập trang một cách hiệu quả.
+**Có thể sắp xếp lại các trang hàng loạt không?**  
+Chắc chắn rồi! `MakeBooklet` phương pháp xử lý nhiều tập trang một cách hiệu quả.
 
-3. **Aspose.PDF hỗ trợ những định dạng tệp nào?**
-   - Ngoài PDF, nó còn hỗ trợ các định dạng như DOCX và XLSX cho mục đích chuyển đổi.
+**Aspose.PDF hỗ trợ những định dạng tệp nào?**  
+Ngoài PDF, nó còn hỗ trợ các định dạng như DOCX và XLSX cho mục đích chuyển đổi.
 
-4. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý thành nhiều phần nhỏ hơn nếu cần thiết.
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý thành nhiều phần nhỏ hơn nếu cần thiết.
 
-5. **Tôi có thể tùy chỉnh giao diện của trang không?**
-   - Có, bạn có thể áp dụng nhiều tùy chọn định dạng khác nhau bằng API mở rộng của Aspose.PDF.
+**Tôi có thể tùy chỉnh giao diện của trang không?**  
+Có, bạn có thể áp dụng nhiều tùy chọn định dạng khác nhau bằng API mở rộng của Aspose.PDF.
 
 ## Tài nguyên
 

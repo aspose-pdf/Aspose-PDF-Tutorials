@@ -146,16 +146,21 @@ Anda telah mempelajari cara mengonversi dokumen PDF ke HTML menggunakan pustaka 
 - Jelajahi fitur tambahan Aspose.PDF untuk meningkatkan kemampuan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF?**
-   - Pustaka .NET untuk membuat, memproses, dan mengonversi berkas PDF.
-2. **Bisakah saya mengonversi PDF berukuran besar secara efisien?**
-   - Ya, penggunaan keluaran aliran membantu mengelola penggunaan memori secara efektif.
-3. **Bagaimana cara menangani font selama konversi?**
-   - Menggunakan `HtmlSaveOptions.FontSavingModes` untuk mengontrol penyisipan font.
-4. **Bagaimana jika output HTML saya tidak ditampilkan dengan benar?**
-   - Periksa Anda `HtmlSaveOptions` pengaturan dan pastikan jalurnya benar.
-5. **Apakah Aspose.PDF gratis untuk digunakan untuk tujuan komersial?**
-   - Versi uji coba tersedia; untuk fitur lengkap, diperlukan lisensi.
+
+**Apa itu Aspose.PDF?**  
+Pustaka .NET untuk membuat, memproses, dan mengonversi berkas PDF.
+
+**Bisakah saya mengonversi PDF berukuran besar secara efisien?**  
+Ya, penggunaan keluaran aliran membantu mengelola penggunaan memori secara efektif.
+
+**Bagaimana cara menangani font selama konversi?**  
+Menggunakan `HtmlSaveOptions.FontSavingModes` untuk mengontrol penyisipan font.
+
+**Bagaimana jika output HTML saya tidak ditampilkan dengan benar?**  
+Periksa Anda `HtmlSaveOptions` pengaturan dan pastikan jalurnya benar.
+
+**Apakah Aspose.PDF gratis untuk digunakan untuk tujuan komersial?**  
+Versi uji coba tersedia; untuk fitur lengkap, diperlukan lisensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

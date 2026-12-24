@@ -123,12 +123,15 @@ Extracting fonts from PDFs using Aspose.PDF for .NET is a powerful capability th
 **Call-to-Action**: Try implementing font extraction in your next project and experience the ease and efficiency it brings!
 
 ## FAQ Section
-1. **What is Aspose.PDF?**
-   - A versatile library for PDF manipulation in .NET applications, offering a wide range of features including font extraction.
-2. **How do I handle errors during font extraction?**
-   - Ensure your document path is correct and check for any exceptions thrown by the `Document` constructor or methods.
-3. **Can I extract fonts from encrypted PDFs?**
-   - Yes, but you'll need to decrypt the document first using Aspose.PDF's decryption features.
+
+**What is Aspose.PDF?**  
+A versatile library for PDF manipulation in .NET applications, offering a wide range of features including font extraction.
+
+**How do I handle errors during font extraction?**  
+Ensure your document path is correct and check for any exceptions thrown by the `Document` constructor or methods.
+
+**Can I extract fonts from encrypted PDFs?**  
+Yes, but you'll need to decrypt the document first using Aspose.PDF's decryption features.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

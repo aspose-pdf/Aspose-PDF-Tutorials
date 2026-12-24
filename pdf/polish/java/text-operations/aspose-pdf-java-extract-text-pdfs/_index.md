@@ -175,16 +175,20 @@ W kolejnych krokach zapoznaj się z dodatkowymi funkcjami oferowanymi przez Aspo
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.PDF bezpłatnie?** 
-   Tak, dostępna jest bezpłatna wersja próbna, dzięki której możesz przetestować funkcje programu przed zakupem licencji.
-2. **Jak wyodrębnić tekst w różnych formatach?**
-   Biblioteka obsługuje różne tryby wyodrębniania tekstu; szczegółowe informacje można znaleźć w dokumentacji.
-3. **Jakie są wymagania systemowe dla Aspose.PDF Java?**
-   Wymaga JDK 1.8 lub nowszego. Upewnij się, że Twoje środowisko jest odpowiednio skonfigurowane.
-4. **Czy mogę przetwarzać zaszyfrowane pliki PDF?**
-   Tak, ale będziesz musiał podać hasło podczas inicjalizacji, jeśli będzie tego wymagał dokument.
-5. **Jak wydajnie obsługiwać duże pliki PDF?**
-   Należy rozważyć optymalizację wykorzystania pamięci i przetwarzanie w mniejszych blokach lub wątkach równoległych.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, dostępna jest bezpłatna wersja próbna, dzięki której możesz przetestować funkcje programu przed zakupem licencji.
+
+**Jak wyodrębnić tekst w różnych formatach?**  
+Biblioteka obsługuje różne tryby wyodrębniania tekstu; szczegółowe informacje można znaleźć w dokumentacji.
+
+**Jakie są wymagania systemowe dla Aspose.PDF Java?**  
+Wymaga JDK 1.8 lub nowszego. Upewnij się, że Twoje środowisko jest odpowiednio skonfigurowane.
+
+**Czy mogę przetwarzać zaszyfrowane pliki PDF?**  
+Tak, ale będziesz musiał podać hasło podczas inicjalizacji, jeśli będzie tego wymagał dokument.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Należy rozważyć optymalizację wykorzystania pamięci i przetwarzanie w mniejszych blokach lub wątkach równoległych.
 
 ## Zasoby
 

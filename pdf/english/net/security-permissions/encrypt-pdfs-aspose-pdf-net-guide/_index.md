@@ -163,16 +163,21 @@ In this tutorial, you've learned how to encrypt PDF files using Aspose.PDF for .
 Ready to take the next step? Try implementing these features in your projects today!
 
 ## FAQ Section
-1. **How do I set a custom permission level on an encrypted PDF?**
-   - Use `DocumentPrivilege` to specify different access levels, such as printing or modifying content.
-2. **Can I encrypt multiple PDFs at once?**
-   - Yes, you can loop through directories and apply the encryption process to each file.
-3. **What if my application crashes during encryption?**
-   - Implement error handling to manage exceptions gracefully and ensure data integrity.
-4. **Does Aspose.PDF support other encryption algorithms?**
-   - Currently, it supports AES 256-bit encryption for PDFs in .NET applications.
-5. **How can I test the encrypted PDF without using a password?**
-   - Use a temporary user or owner password to verify that permissions and content access work as expected.
+
+**How do I set a custom permission level on an encrypted PDF?**  
+Use `DocumentPrivilege` to specify different access levels, such as printing or modifying content.
+
+**Can I encrypt multiple PDFs at once?**  
+Yes, you can loop through directories and apply the encryption process to each file.
+
+**What if my application crashes during encryption?**  
+Implement error handling to manage exceptions gracefully and ensure data integrity.
+
+**Does Aspose.PDF support other encryption algorithms?**  
+Currently, it supports AES 256-bit encryption for PDFs in .NET applications.
+
+**How can I test the encrypted PDF without using a password?**  
+Use a temporary user or owner password to verify that permissions and content access work as expected.
 
 ## Resources
 - **Documentation**: Explore [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

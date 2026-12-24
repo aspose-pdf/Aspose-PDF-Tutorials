@@ -120,16 +120,21 @@ Wyodrębnianie czcionek z plików PDF za pomocą Aspose.PDF dla .NET to potężn
 **Wezwanie do działania**:Wypróbuj implementację ekstrakcji czcionek w swoim kolejnym projekcie i przekonaj się, jaką to daje łatwość i wydajność!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF?**
-   - Wszechstronna biblioteka do obróbki plików PDF w aplikacjach .NET, oferująca szeroki zakres funkcji, w tym wyodrębnianie czcionek.
-2. **Jak poradzić sobie z błędami podczas wyodrębniania czcionek?**
-   - Upewnij się, że ścieżka do dokumentu jest poprawna i sprawdź, czy nie występują żadne wyjątki zgłoszone przez `Document` konstruktor lub metody.
-3. **Czy mogę wyodrębnić czcionki z zaszyfrowanych plików PDF?**
-   - Tak, ale najpierw musisz odszyfrować dokument, korzystając z funkcji odszyfrowywania Aspose.PDF.
-4. **Czy można pracować tylko z osadzonymi czcionkami?**
-   - Choć ten samouczek skupia się na wyodrębnianiu wszystkich czcionek, Aspose.PDF umożliwia filtrowanie według określonych typów czcionek poprzez dodatkowe konfiguracje.
-5. **Jak zintegrować Aspose.PDF z innymi systemami?**
-   - Zapoznaj się z interfejsami API Aspose.PDF i rozważ użycie jego łączników lub interfejsu API REST w celu integracji z usługami w chmurze.
+
+**Czym jest Aspose.PDF?**  
+Wszechstronna biblioteka do obróbki plików PDF w aplikacjach .NET, oferująca szeroki zakres funkcji, w tym wyodrębnianie czcionek.
+
+**Jak poradzić sobie z błędami podczas wyodrębniania czcionek?**  
+Upewnij się, że ścieżka do dokumentu jest poprawna i sprawdź, czy nie występują żadne wyjątki zgłoszone przez `Document` konstruktor lub metody.
+
+**Czy mogę wyodrębnić czcionki z zaszyfrowanych plików PDF?**  
+Tak, ale najpierw musisz odszyfrować dokument, korzystając z funkcji odszyfrowywania Aspose.PDF.
+
+**Czy można pracować tylko z osadzonymi czcionkami?**  
+Choć ten samouczek skupia się na wyodrębnianiu wszystkich czcionek, Aspose.PDF umożliwia filtrowanie według określonych typów czcionek poprzez dodatkowe konfiguracje.
+
+**Jak zintegrować Aspose.PDF z innymi systemami?**  
+Zapoznaj się z interfejsami API Aspose.PDF i rozważ użycie jego łączników lub interfejsu API REST w celu integracji z usługami w chmurze.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

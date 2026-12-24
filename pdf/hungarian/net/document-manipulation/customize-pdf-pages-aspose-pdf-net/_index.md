@@ -165,20 +165,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a fent megadott telepítési módszereket a .NET CLI, a Package Manager vagy a NuGet felhasználói felületén keresztül.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a fent megadott telepítési módszereket a .NET CLI, a Package Manager vagy a NuGet felhasználói felületén keresztül.
 
-2. **Szerkeszthetek egyszerre több oldalt?**
-   - Igen, adjon meg oldalszámozási tömböt a `pEditor.ProcessPages`.
+**Szerkeszthetek egyszerre több oldalt?**  
+Igen, adjon meg oldalszámozási tömböt a `pEditor.ProcessPages`.
 
-3. **Mi az alapértelmezett nagyítási szint PDF szerkesztésekor?**
-   - Az alapértelmezett nagyítási tényező 100%, de ezt a gombbal módosíthatja. `pEditor.Zoom`.
+**Mi az alapértelmezett nagyítási szint PDF szerkesztésekor?**  
+Az alapértelmezett nagyítási tényező 100%, de ezt a gombbal módosíthatja. `pEditor.Zoom`.
 
-4. **Hogyan tudom az oldalakat különböző szögekbe forgatni?**
-   - Használat `pEditor.Rotation` és állítsa be a fokokat (pl. 90, 180).
+**Hogyan tudom az oldalakat különböző szögekbe forgatni?**  
+Használat `pEditor.Rotation` és állítsa be a fokokat (pl. 90, 180).
 
-5. **Milyen típusú átmenetek érhetők el az Aspose.PDF fájlban?**
-   - Különböző átmeneti effektusok alkalmazhatók; a részletekért lásd a dokumentációt.
+**Milyen típusú átmenetek érhetők el az Aspose.PDF fájlban?**  
+Különböző átmeneti effektusok alkalmazhatók; a részletekért lásd a dokumentációt.
 
 ## Erőforrás
 

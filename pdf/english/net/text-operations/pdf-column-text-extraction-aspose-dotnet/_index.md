@@ -178,20 +178,20 @@ What's next? Explore more features in the [Aspose documentation](https://referen
 
 ## FAQ Section
 
-1. **How do I handle large PDFs with Aspose.PDF?**
-   - Use memory-efficient techniques like `MemoryStream` and optimize scale factors for performance.
-   
-2. **Can I extract text from password-protected PDFs?**
-   - Yes, use the `Document` constructor that accepts a password parameter.
+**How do I handle large PDFs with Aspose.PDF?**  
+Use memory-efficient techniques like `MemoryStream` and optimize scale factors for performance.
 
-3. **What is the best way to handle errors during extraction?**
-   - Implement try-catch blocks around your extraction logic and log detailed error messages for troubleshooting.
+**Can I extract text from password-protected PDFs?**  
+Yes, use the `Document` constructor that accepts a password parameter.
 
-4. **How can I improve accuracy in text extraction?**
-   - Fine-tune scale factors and font size adjustments based on document characteristics.
+**What is the best way to handle errors during extraction?**  
+Implement try-catch blocks around your extraction logic and log detailed error messages for troubleshooting.
 
-5. **Is Aspose.PDF suitable for real-time applications?**
-   - Yes, with performance optimizations, it's well-suited for high-demand environments.
+**How can I improve accuracy in text extraction?**  
+Fine-tune scale factors and font size adjustments based on document characteristics.
+
+**Is Aspose.PDF suitable for real-time applications?**  
+Yes, with performance optimizations, it's well-suited for high-demand environments.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

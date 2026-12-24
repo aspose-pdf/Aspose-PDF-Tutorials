@@ -150,20 +150,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan JavaScript ke kolom 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengintegrasikan Aspose.PDF ke dalam proyek .NET saya yang sudah ada?**
-   - Instal melalui NuGet dan inisialisasi menggunakan `FormEditor`.
+**Bagaimana cara mengintegrasikan Aspose.PDF ke dalam proyek .NET saya yang sudah ada?**  
+Instal melalui NuGet dan inisialisasi menggunakan `FormEditor`.
 
-2. **Bisakah JavaScript ditambahkan ke kolom formulir lain selain tombol tekan?**
-   - Ya, Anda dapat menerapkan skrip ke berbagai elemen interaktif dalam PDF.
+**Bisakah JavaScript ditambahkan ke kolom formulir lain selain tombol tekan?**  
+Ya, Anda dapat menerapkan skrip ke berbagai elemen interaktif dalam PDF.
 
-3. **Apa batasan JavaScript dalam PDF dengan Aspose.PDF?**
-   - Dibatasi oleh kemampuan penampil PDF dan pengaturan keamanan.
+**Apa batasan JavaScript dalam PDF dengan Aspose.PDF?**  
+Dibatasi oleh kemampuan penampil PDF dan pengaturan keamanan.
 
-4. **Bagaimana cara memecahkan masalah JavaScript yang tidak dapat dijalankan dalam PDF?**
-   - Pastikan skrip Anda ditetapkan dengan benar, dan verifikasi kompatibilitas dengan pembaca PDF Anda.
+**Bagaimana cara memecahkan masalah JavaScript yang tidak dapat dijalankan dalam PDF?**  
+Pastikan skrip Anda ditetapkan dengan benar, dan verifikasi kompatibilitas dengan pembaca PDF Anda.
 
-5. **Bisakah saya menguji skrip saya tanpa membeli lisensi?**
-   - Ya, manfaatkan uji coba gratis atau lisensi sementara untuk tujuan pengujian.
+**Bisakah saya menguji skrip saya tanpa membeli lisensi?**  
+Ya, manfaatkan uji coba gratis atau lisensi sementara untuk tujuan pengujian.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

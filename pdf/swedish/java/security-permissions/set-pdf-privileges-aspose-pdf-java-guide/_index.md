@@ -129,16 +129,21 @@ Genom att följa den här guiden har du lärt dig hur du ställer in PDF-dokumen
 **Nästa steg:** Experimentera med olika behörighetsinställningar och integrera dessa metoder i dina projekt för att säkerställa säker dokumentdelning.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.PDF för Java?**
-   - Använd Maven eller Gradle som visas ovan, eller ladda ner direkt från [Aspose webbplats](https://releases.aspose.com/pdf/java/).
-2. **Vilka krypteringsalgoritmer stöds av Aspose.PDF?**
-   - Aspose.PDF stöder AESx128 och andra robusta algoritmer för dokumentsäkerhet.
-3. **Kan jag ange behörigheter för ett nytt PDF-dokument?**
-   - Ja, du kan definiera behörigheter innan du sparar något innehåll i PDF-filen.
-4. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Optimera minnesanvändningen genom att göra dig av med `Document` objekt snabbt och justera Javas heap-storlek om det behövs.
-5. **Var kan jag hitta mer information om Aspose.PDF-funktioner?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/java/) för omfattande guider och API-referenser.
+
+**Hur installerar jag Aspose.PDF för Java?**  
+Använd Maven eller Gradle som visas ovan, eller ladda ner direkt från [Aspose webbplats](https://releases.aspose.com/pdf/java/).
+
+**Vilka krypteringsalgoritmer stöds av Aspose.PDF?**  
+Aspose.PDF stöder AESx128 och andra robusta algoritmer för dokumentsäkerhet.
+
+**Kan jag ange behörigheter för ett nytt PDF-dokument?**  
+Ja, du kan definiera behörigheter innan du sparar något innehåll i PDF-filen.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Optimera minnesanvändningen genom att göra dig av med `Document` objekt snabbt och justera Javas heap-storlek om det behövs.
+
+**Var kan jag hitta mer information om Aspose.PDF-funktioner?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/java/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation:** [Aspose PDF för Java-dokumentation](https://reference.aspose.com/pdf/java/)

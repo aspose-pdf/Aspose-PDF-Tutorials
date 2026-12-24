@@ -153,16 +153,21 @@ Quando si lavora con Aspose.PDF per .NET, tenere presenti i seguenti suggeriment
 Creare e configurare documenti PDF con pulsanti di opzione in .NET utilizzando Aspose.PDF è un processo semplice. Seguendo questo tutorial, hai acquisito le competenze necessarie per generare PDF interattivi in grado di migliorare il coinvolgimento degli utenti e semplificare i processi di raccolta dati. Continua a esplorare le funzionalità aggiuntive di Aspose.PDF per funzionalità di manipolazione dei documenti più avanzate.
 
 ## Sezione FAQ
-1. **Quali sono alcune alternative ad Aspose.PDF per .NET?**
-   - Le alternative includono iTextSharp, PDFsharp e Docotic.Pdf. Ognuno di essi ha caratteristiche e modelli di licenza unici.
-2. **Come posso aggiungere altre opzioni ai pulsanti di scelta rapida?**
-   - Crea semplicemente ulteriori `RadioButtonOptionField` istanze e aggiungerle al `RadioButtonField`.
-3. **Posso personalizzare ulteriormente l'aspetto dei pulsanti di scelta?**
-   - Sì, esplora le proprietà di `RadioButtonOptionField` per uno stile avanzato.
-4. **Aspose.PDF è adatto all'elaborazione di documenti su larga scala?**
-   - Assolutamente sì, è progettato per gestire in modo efficiente operazioni PDF estese.
-5. **Come posso risolvere i problemi relativi al salvataggio dei documenti?**
-   - Controlla i percorsi dei file e assicurati di disporre delle autorizzazioni necessarie.
+
+**Quali sono alcune alternative ad Aspose.PDF per .NET?**  
+Le alternative includono iTextSharp, PDFsharp e Docotic.Pdf. Ognuno di essi ha caratteristiche e modelli di licenza unici.
+
+**Come posso aggiungere altre opzioni ai pulsanti di scelta rapida?**  
+Crea semplicemente ulteriori `RadioButtonOptionField` istanze e aggiungerle al `RadioButtonField`.
+
+**Posso personalizzare ulteriormente l'aspetto dei pulsanti di scelta?**  
+Sì, esplora le proprietà di `RadioButtonOptionField` per uno stile avanzato.
+
+**Aspose.PDF è adatto all'elaborazione di documenti su larga scala?**  
+Assolutamente sì, è progettato per gestire in modo efficiente operazioni PDF estese.
+
+**Come posso risolvere i problemi relativi al salvataggio dei documenti?**  
+Controlla i percorsi dei file e assicurati di disporre delle autorizzazioni necessarie.
 
 ## Risorse
 - **Documentazione:** [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

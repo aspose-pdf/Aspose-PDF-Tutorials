@@ -131,20 +131,20 @@ Redo att ta det vidare? Experimentera med andra funktioner och integrera dem i d
 
 ## FAQ-sektion
 
-1. **Vad är användningsrättigheter i en PDF?**
-   - Användarrättigheter styr hur ett dokument kan nås och användas. De begränsar åtgärder som utskrift eller redigering.
+**Vad är användningsrättigheter i en PDF?**  
+Användarrättigheter styr hur ett dokument kan nås och användas. De begränsar åtgärder som utskrift eller redigering.
 
-2. **Kan jag ta bort alla typer av begränsningar från en PDF med hjälp av Aspose.PDF?**
-   - Ja, Aspose.PDF låter dig ändra olika begränsningar, inklusive användningsrättigheter.
+**Kan jag ta bort alla typer av begränsningar från en PDF med hjälp av Aspose.PDF?**  
+Ja, Aspose.PDF låter dig ändra olika begränsningar, inklusive användningsrättigheter.
 
-3. **Är det möjligt att återansöka användningsrättigheter efter borttagning?**
-   - Även om fokus här ligger på att ta bort rättigheter, stöder Aspose.PDF även tillämpning av nya begränsningar om det behövs.
+**Är det möjligt att återansöka användningsrättigheter efter borttagning?**  
+Även om fokus här ligger på att ta bort rättigheter, stöder Aspose.PDF även tillämpning av nya begränsningar om det behövs.
 
-4. **Hur hanterar Aspose.PDF krypterade PDF-filer?**
-   - Aspose.PDF kan dekryptera och modifiera krypterade dokument, förutsatt att du har nödvändiga behörigheter eller lösenord.
+**Hur hanterar Aspose.PDF krypterade PDF-filer?**  
+Aspose.PDF kan dekryptera och modifiera krypterade dokument, förutsatt att du har nödvändiga behörigheter eller lösenord.
 
-5. **Kan jag använda Aspose.PDF med molnapplikationer?**
-   - Ja, Aspose erbjuder molnlösningar som integreras med deras .NET-bibliotek för bredare applikationsstöd.
+**Kan jag använda Aspose.PDF med molnapplikationer?**  
+Ja, Aspose erbjuder molnlösningar som integreras med deras .NET-bibliotek för bredare applikationsstöd.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

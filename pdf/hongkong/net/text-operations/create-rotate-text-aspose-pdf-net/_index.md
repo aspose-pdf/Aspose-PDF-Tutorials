@@ -195,20 +195,20 @@ using Aspose.Pdf;
 
 ## 常見問題部分
 
-1. **我怎麼能改變字體樣式？**
-   - 使用 `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` 設定新的字體樣式。
+**我怎麼能改變字體樣式？**  
+使用 `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` 設定新的字體樣式。
 
-2. **如果我的文字無法正確呈現怎麼辦？**
-   - 確保您的應用程式已安裝並可存取所有必需的字體。
+**如果我的文字無法正確呈現怎麼辦？**  
+確保您的應用程式已安裝並可存取所有必需的字體。
 
-3. **我可以使用 Aspose.PDF 進行批次嗎？**
-   - 是的，設計您的解決方案以使用循環或並行處理有效地處理多個文件。
+**我可以使用 Aspose.PDF 進行批次嗎？**  
+是的，設計您的解決方案以使用循環或並行處理有效地處理多個文件。
 
-4. **是否支援不同的 PDF 版本？**
-   - Aspose.PDF支援各種PDF標準；如果需要，請在建立文件時指定所需的版本以確保相容性。
+**是否支援不同的 PDF 版本？**  
+Aspose.PDF支援各種PDF標準；如果需要，請在建立文件時指定所需的版本以確保相容性。
 
-5. **如何取得臨時執照？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請一個並取消試用限制。
+**如何取得臨時執照？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請一個並取消試用限制。
 
 ## 資源
 - **文件**：探索全面的 API 文檔 [Aspose.PDF .NET文檔](https://reference。aspose.com/pdf/net/).

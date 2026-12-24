@@ -141,16 +141,21 @@ By following this guide, you've learned how to retrieve and manipulate annotatio
 **Next Steps**: Experiment with different types of annotations or explore other features of Aspose.PDF, such as converting PDFs to other formats.
 
 ## FAQ Section
-1. **What is Aspose.PDF?**
-   - Aspose.PDF for Java is a library that allows developers to create, modify, and convert PDF files in Java applications without needing Adobe Acrobat.
-2. **Can I retrieve annotations from all types of PDFs?**
-   - Yes, as long as the PDF contains annotations supported by Aspose.PDF, you can retrieve them programmatically.
-3. **How do I handle different annotation types?**
-   - Use specific classes like `TextAnnotation` for text-related annotations or explore other types provided in the library.
-4. **Is there a limit to the number of annotations I can process?**
-   - The primary limitation is your system's memory capacity, especially when dealing with very large PDFs.
-5. **Can I use Aspose.PDF without purchasing a license?**
-   - Yes, but you'll encounter limitations such as watermarking in output files and restrictions on the number of pages processed.
+
+**What is Aspose.PDF?**  
+Aspose.PDF for Java is a library that allows developers to create, modify, and convert PDF files in Java applications without needing Adobe Acrobat.
+
+**Can I retrieve annotations from all types of PDFs?**  
+Yes, as long as the PDF contains annotations supported by Aspose.PDF, you can retrieve them programmatically.
+
+**How do I handle different annotation types?**  
+Use specific classes like `TextAnnotation` for text-related annotations or explore other types provided in the library.
+
+**Is there a limit to the number of annotations I can process?**  
+The primary limitation is your system's memory capacity, especially when dealing with very large PDFs.
+
+**Can I use Aspose.PDF without purchasing a license?**  
+Yes, but you'll encounter limitations such as watermarking in output files and restrictions on the number of pages processed.
 
 ## Resources
 - **Documentation**: [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

@@ -150,16 +150,21 @@ In this tutorial, we've explored how to extract images from PDF signature fields
 **Next Steps:** Consider exploring more advanced features of Aspose.PDF for .NET, such as form filling or digital signing, to further enhance your PDF handling capabilities.
 
 ## FAQ Section
-1. **Can I extract images from non-signature fields?**
-   - Yes, but you'll need to adjust the code to target different field types.
-2. **What formats can I save extracted images in?**
-   - You can choose any supported image format (JPEG, PNG, etc.) using `System.Drawing.Imaging.ImageFormat`.
-3. **How do I handle multiple signature fields with images?**
-   - Iterate through each field and apply the extraction logic to every applicable `SignatureField`.
-4. **Is Aspose.PDF for .NET free to use?**
-   - There is a free trial, but you may need a license for extended or commercial use.
-5. **What if I encounter performance issues with large PDFs?**
-   - Consider optimizing resource usage and processing documents in batches.
+
+**Can I extract images from non-signature fields?**  
+Yes, but you'll need to adjust the code to target different field types.
+
+**What formats can I save extracted images in?**  
+You can choose any supported image format (JPEG, PNG, etc.) using `System.Drawing.Imaging.ImageFormat`.
+
+**How do I handle multiple signature fields with images?**  
+Iterate through each field and apply the extraction logic to every applicable `SignatureField`.
+
+**Is Aspose.PDF for .NET free to use?**  
+There is a free trial, but you may need a license for extended or commercial use.
+
+**What if I encounter performance issues with large PDFs?**  
+Consider optimizing resource usage and processing documents in batches.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

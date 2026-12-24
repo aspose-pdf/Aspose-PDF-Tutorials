@@ -171,20 +171,20 @@ További kutatáshoz érdemes lehet mélyebben is megismerkedni az Aspose.PDF á
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat az ideiglenes engedély igényléséhez.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat az ideiglenes engedély igényléséhez.
 
-2. **Módosíthatom a PDF-ek metaadatait anélkül, hogy hozzáférnék a fájl tartalmához?**
-   - Igen, a metaadatok a dokumentum tartalmától függetlenül módosíthatók.
+**Módosíthatom a PDF-ek metaadatait anélkül, hogy hozzáférnék a fájl tartalmához?**  
+Igen, a metaadatok a dokumentum tartalmától függetlenül módosíthatók.
 
-3. **Mi a legjobb gyakorlat a PDF-létrehozási dátumok programozott beállítására?**
-   - Használat `new Date()` Java-ban az aktuális dátum és idő beállításához létrehozási vagy módosítási dátumként.
+**Mi a legjobb gyakorlat a PDF-létrehozási dátumok programozott beállítására?**  
+Használat `new Date()` Java-ban az aktuális dátum és idő beállításához létrehozási vagy módosítási dátumként.
 
-4. **Hogyan tudom elhárítani a „fájl nem található” hibákat az Aspose.PDF-ben?**
-   - Ellenőrizze, hogy a bemeneti fájlok elérési útja helyes-e, és győződjön meg arról, hogy a fájlok léteznek ezeken a helyeken, mielőtt megpróbálná betölteni őket.
+**Hogyan tudom elhárítani a „fájl nem található” hibákat az Aspose.PDF-ben?**  
+Ellenőrizze, hogy a bemeneti fájlok elérési útja helyes-e, és győződjön meg arról, hogy a fájlok léteznek ezeken a helyeken, mielőtt megpróbálná betölteni őket.
 
-5. **Frissíthető több metaadatmező egyetlen művelettel?**
-   - Igen, láncolhatja a frissítéseket a `DocumentInfo` hatékonysági célú tárgy.
+**Frissíthető több metaadatmező egyetlen művelettel?**  
+Igen, láncolhatja a frissítéseket a `DocumentInfo` hatékonysági célú tárgy.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

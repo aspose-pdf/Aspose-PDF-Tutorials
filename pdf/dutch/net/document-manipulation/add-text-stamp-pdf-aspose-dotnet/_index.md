@@ -144,20 +144,21 @@ hebt nu geleerd hoe u met Aspose.PDF voor .NET een tekststempel aan een PDF kunt
 - Ontdek de meer geavanceerde functies van Aspose.PDF.
 
 ## FAQ-sectie (H2)
-1. **Hoe voeg ik meerdere stempels toe aan een PDF?** 
-   U kunt extra `TextStamp` objecten en gebruik de `AddStamp()` op verschillende pagina's of secties van uw document.
 
-2. **Kan ik de rotatiehoek van de postzegel wijzigen?**
-   Ja, gebruik de `Rotate` eigenschap om elke gewenste hoek in te stellen met behulp van vooraf gedefinieerde constanten zoals `Rotation.on90`.
+**Hoe voeg ik meerdere stempels toe aan een PDF?**  
+U kunt extra `TextStamp` objecten en gebruik de `AddStamp()` op verschillende pagina's of secties van uw document.
 
-3. **Is het mogelijk om tekststempels toe te voegen in andere talen dan Engels?**
-   Absoluut! Aspose.PDF ondersteunt een breed scala aan lettertypen voor verschillende schriften en talen.
+**Kan ik de rotatiehoek van de postzegel wijzigen?**  
+Ja, gebruik de `Rotate` eigenschap om elke gewenste hoek in te stellen met behulp van vooraf gedefinieerde constanten zoals `Rotation.on90`.
 
-4. **Wat als ik in plaats daarvan een afbeeldingsstempel wil toevoegen?**
-   Je kunt de `ImageStamp` klasse voor het toevoegen van afbeeldingen als postzegels, die vergelijkbare aanpassingsopties biedt.
+**Is het mogelijk om tekststempels toe te voegen in andere talen dan Engels?**  
+Absoluut! Aspose.PDF ondersteunt een breed scala aan lettertypen voor verschillende schriften en talen.
 
-5. **Hoe ga ik om met fouten bij het opslaan van een PDF?**
-   Gebruik try-catch-blokken rondom uw opslagbewerkingen en controleer de uitzonderingsdetails om problemen op te lossen.
+**Wat als ik in plaats daarvan een afbeeldingsstempel wil toevoegen?**  
+Je kunt de `ImageStamp` klasse voor het toevoegen van afbeeldingen als postzegels, die vergelijkbare aanpassingsopties biedt.
+
+**Hoe ga ik om met fouten bij het opslaan van een PDF?**  
+Gebruik try-catch-blokken rondom uw opslagbewerkingen en controleer de uitzonderingsdetails om problemen op te lossen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

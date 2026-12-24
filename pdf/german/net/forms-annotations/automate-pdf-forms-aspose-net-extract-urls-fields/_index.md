@@ -126,20 +126,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET die Daten
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit verschlüsselten PDFs um?**
-   - Entschlüsseln mit `Document.Decrypt("password")` vor der Verarbeitung von Feldern.
+**Wie gehe ich mit verschlüsselten PDFs um?**  
+Entschlüsseln mit `Document.Decrypt("password")` vor der Verarbeitung von Feldern.
 
-2. **Kann ich Bilder aus einem PDF-Formular extrahieren?**
-   - Ja, verwenden `XImageCollection` innerhalb des Dokumentobjektmodells, um auf Bilder zuzugreifen.
+**Kann ich Bilder aus einem PDF-Formular extrahieren?**  
+Ja, verwenden `XImageCollection` innerhalb des Dokumentobjektmodells, um auf Bilder zuzugreifen.
 
-3. **Was ist, wenn der Feldname falsch ist?**
-   - Stellen Sie sicher, dass Sie die richtige Groß- und Kleinschreibung und Rechtschreibung verwenden, wie in Ihrem PDF definiert.
+**Was ist, wenn der Feldname falsch ist?**  
+Stellen Sie sicher, dass Sie die richtige Groß- und Kleinschreibung und Rechtschreibung verwenden, wie in Ihrem PDF definiert.
 
-4. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Verarbeiten Sie Seiten einzeln oder extrahieren Sie nach Möglichkeit nur die benötigten Abschnitte.
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verarbeiten Sie Seiten einzeln oder extrahieren Sie nach Möglichkeit nur die benötigten Abschnitte.
 
-5. **Kann ich Aspose.PDF für andere Programmiersprachen verwenden?**
-   - Ja, Aspose bietet Bibliotheken für Java, C++ und mehr!
+**Kann ich Aspose.PDF für andere Programmiersprachen verwenden?**  
+Ja, Aspose bietet Bibliotheken für Java, C++ und mehr!
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

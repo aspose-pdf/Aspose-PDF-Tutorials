@@ -95,16 +95,21 @@ Pour optimiser les performances lorsque vous travaillez avec des fichiers PDF :
 Ce guide vous fournit les outils nécessaires pour fractionner efficacement des pages PDF avec Aspose.PDF pour .NET. Cette fonctionnalité améliore la gestion des documents et offre une plus grande flexibilité dans la diffusion du contenu. N'hésitez pas à explorer les fonctionnalités plus avancées d'Aspose.PDF ou à l'intégrer à d'autres systèmes, comme des bases de données ou des applications web.
 
 ## Section FAQ
-1. **Quelle est la configuration minimale requise pour utiliser Aspose.PDF pour .NET ?**
-   - Un environnement .NET compatible et la bibliothèque Aspose.PDF installée dans votre projet sont nécessaires.
-2. **Comment obtenir une licence d'utilisation en production ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) acheter une licence.
-3. **Aspose.PDF peut-il diviser des PDF à partir de n'importe quel point de départ ?**
-   - Oui, le `SplitToEnd` La méthode vous permet de spécifier n'importe quelle page de démarrage.
-4. **Que dois-je faire si mon fichier de sortie est vide après le fractionnement ?**
-   - Assurez-vous que les chemins d’entrée sont corrects et que suffisamment d’espace disque est disponible.
-5. **Existe-t-il des limitations de taille de PDF avec Aspose.PDF pour .NET ?**
-   - Les documents plus volumineux peuvent nécessiter davantage de mémoire et de puissance de traitement, bien qu'aucune limite de taille explicite n'existe.
+
+**Quelle est la configuration minimale requise pour utiliser Aspose.PDF pour .NET ?**  
+Un environnement .NET compatible et la bibliothèque Aspose.PDF installée dans votre projet sont nécessaires.
+
+**Comment obtenir une licence d'utilisation en production ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) acheter une licence.
+
+**Aspose.PDF peut-il diviser des PDF à partir de n'importe quel point de départ ?**  
+Oui, le `SplitToEnd` La méthode vous permet de spécifier n'importe quelle page de démarrage.
+
+**Que dois-je faire si mon fichier de sortie est vide après le fractionnement ?**  
+Assurez-vous que les chemins d’entrée sont corrects et que suffisamment d’espace disque est disponible.
+
+**Existe-t-il des limitations de taille de PDF avec Aspose.PDF pour .NET ?**  
+Les documents plus volumineux peuvent nécessiter davantage de mémoire et de puissance de traitement, bien qu'aucune limite de taille explicite n'existe.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/)

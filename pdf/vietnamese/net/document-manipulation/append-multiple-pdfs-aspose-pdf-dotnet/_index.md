@@ -141,20 +141,20 @@ Sẵn sàng kiểm soát các tác vụ hợp nhất PDF của bạn? Hãy thử
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tệp PDF trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tệp PDF trong các ứng dụng .NET.
 
-2. **Làm cách nào để ghép các tệp PDF có phạm vi trang cụ thể bằng Aspose.PDF?**
-   - Sử dụng `Append` phương pháp và chỉ định trang bắt đầu và kết thúc mà bạn muốn đưa vào.
+**Làm cách nào để ghép các tệp PDF có phạm vi trang cụ thể bằng Aspose.PDF?**  
+Sử dụng `Append` phương pháp và chỉ định trang bắt đầu và kết thúc mà bạn muốn đưa vào.
 
-3. **Tôi có thể ghép nhiều hơn hai tệp PDF cùng một lúc không?**
-   - Có, xác định các đường dẫn bổ sung trong `sourceFiles` mảng khi cần thiết.
+**Tôi có thể ghép nhiều hơn hai tệp PDF cùng một lúc không?**  
+Có, xác định các đường dẫn bổ sung trong `sourceFiles` mảng khi cần thiết.
 
-4. **Tôi phải làm gì nếu quá trình hợp nhất không thành công?**
-   - Kiểm tra đường dẫn tệp, quyền và đảm bảo Aspose.PDF được cài đặt và cấp phép đúng cách.
+**Tôi phải làm gì nếu quá trình hợp nhất không thành công?**  
+Kiểm tra đường dẫn tệp, quyền và đảm bảo Aspose.PDF được cài đặt và cấp phép đúng cách.
 
-5. **Có giới hạn nào về số lượng tệp PDF có thể được ghép lại không?**
-   - Hạn chế chính là bộ nhớ hệ thống; nếu không, bạn có thể hợp nhất nhiều tệp tùy theo nhu cầu trong giới hạn thực tế.
+**Có giới hạn nào về số lượng tệp PDF có thể được ghép lại không?**  
+Hạn chế chính là bộ nhớ hệ thống; nếu không, bạn có thể hợp nhất nhiều tệp tùy theo nhu cầu trong giới hạn thực tế.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

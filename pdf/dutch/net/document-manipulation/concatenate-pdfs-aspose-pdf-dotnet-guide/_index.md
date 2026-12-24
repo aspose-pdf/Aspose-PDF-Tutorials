@@ -144,16 +144,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog en ervaar 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een veelzijdige bibliotheek voor het verwerken van PDF-bewerkingen binnen .NET-toepassingen, met een breed scala aan functionaliteiten, waaronder het maken, bewerken en converteren van PDF-bestanden.
-2. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Gebruik batchverwerking en beheer bronnen efficiënt om de prestaties bij het verwerken van grote bestanden te optimaliseren.
-3. **Kan ik alleen specifieke pagina's samenvoegen?**
-   - Ja, u kunt specifieke pagina's uit brondocumenten opgeven met behulp van de `Document.Pages` verzameling.
-4. **Zit er een limiet aan het aantal PDF-bestanden dat ik tegelijk kan samenvoegen?**
-   - Er is geen vaste limiet, maar de prestaties kunnen variëren afhankelijk van systeembronnen en documentgroottes.
-5. **Wat moet ik doen als ik fouten tegenkom tijdens het samenvoegen?**
-   - Controleer bestandspaden, machtigingen en zorg dat u compatibele .NET-versies gebruikt om veelvoorkomende problemen op te lossen.
+**Wat is Aspose.PDF voor .NET?**  
+Een veelzijdige bibliotheek voor het verwerken van PDF-bewerkingen binnen .NET-toepassingen, met een breed scala aan functionaliteiten, waaronder het maken, bewerken en converteren van PDF-bestanden.
+
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Gebruik batchverwerking en beheer bronnen efficiënt om de prestaties bij het verwerken van grote bestanden te optimaliseren.
+
+**Kan ik alleen specifieke pagina's samenvoegen?**  
+Ja, u kunt specifieke pagina's uit brondocumenten opgeven met behulp van de `Document.Pages` verzameling.
+
+**Zit er een limiet aan het aantal PDF-bestanden dat ik tegelijk kan samenvoegen?**  
+Er is geen vaste limiet, maar de prestaties kunnen variëren afhankelijk van systeembronnen en documentgroottes.
+
+**Wat moet ik doen als ik fouten tegenkom tijdens het samenvoegen?**  
+Controleer bestandspaden, machtigingen en zorg dat u compatibele .NET-versies gebruikt om veelvoorkomende problemen op te lossen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -155,16 +155,21 @@ By now, you should have a solid understanding of how to manipulate XMP metadata 
 **Next Steps**: Try implementing these techniques in your projects, and explore more advanced functionalities through Aspose's documentation.
 
 ## FAQ Section
-1. **What is XMP metadata?**
-   - eXtensible Metadata Platform (XMP) allows embedding standardized information into files like PDFs for better management.
-2. **Can I use Aspose.PDF with .NET Core?**
-   - Yes, Aspose.PDF supports both .NET Framework and .NET Core applications.
-3. **How do I handle errors when modifying metadata?**
-   - Implement try-catch blocks to manage exceptions during file operations.
-4. **Is there a limit to custom namespaces in XMP?**
-   - While no strict limits exist, ensure namespace URIs are unique and meaningful for your application needs.
-5. **What benefits does managing PDF metadata offer?**
-   - Improved document management, enhanced integration capabilities, and streamlined workflows within enterprise environments.
+
+**What is XMP metadata?**  
+eXtensible Metadata Platform (XMP) allows embedding standardized information into files like PDFs for better management.
+
+**Can I use Aspose.PDF with .NET Core?**  
+Yes, Aspose.PDF supports both .NET Framework and .NET Core applications.
+
+**How do I handle errors when modifying metadata?**  
+Implement try-catch blocks to manage exceptions during file operations.
+
+**Is there a limit to custom namespaces in XMP?**  
+While no strict limits exist, ensure namespace URIs are unique and meaningful for your application needs.
+
+**What benefits does managing PDF metadata offer?**  
+Improved document management, enhanced integration capabilities, and streamlined workflows within enterprise environments.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

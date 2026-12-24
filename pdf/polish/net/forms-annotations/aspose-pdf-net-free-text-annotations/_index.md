@@ -152,20 +152,20 @@ Poznaj inne funkcje oferowane przez Aspose.PDF, takie jak dodawanie różnych ty
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka do tworzenia i edytowania plików PDF w aplikacjach .NET.
-   
-2. **Jak obsługiwać licencjonowanie w przypadku Aspose.PDF?**
-   - Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję, aby przetestować wszystkie funkcje przed zakupem.
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka do tworzenia i edytowania plików PDF w aplikacjach .NET.
 
-3. **Czy mogę dodać inne rodzaje adnotacji oprócz tekstu swobodnego?**
-   - Tak, Aspose.PDF obsługuje różne typy adnotacji, takie jak stemple, wyróżnienia i podkreślenia.
+**Jak obsługiwać licencjonowanie w przypadku Aspose.PDF?**  
+Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję, aby przetestować wszystkie funkcje przed zakupem.
 
-4. **Czy są obsługiwane wielostronicowe pliki PDF?**
-   - Oczywiście! Możesz adnotować dowolną stronę w dokumencie wielostronicowym, używając tych samych metod.
+**Czy mogę dodać inne rodzaje adnotacji oprócz tekstu swobodnego?**  
+Tak, Aspose.PDF obsługuje różne typy adnotacji, takie jak stemple, wyróżnienia i podkreślenia.
 
-5. **Jakie są najczęstsze problemy występujące przy dodawaniu adnotacji?**
-   - Sprawdź, czy ścieżki są poprawnie określone i czy plik PDF wejściowy nie jest przeznaczony tylko do odczytu lub nie jest uszkodzony.
+**Czy są obsługiwane wielostronicowe pliki PDF?**  
+Oczywiście! Możesz adnotować dowolną stronę w dokumencie wielostronicowym, używając tych samych metod.
+
+**Jakie są najczęstsze problemy występujące przy dodawaniu adnotacji?**  
+Sprawdź, czy ścieżki są poprawnie określone i czy plik PDF wejściowy nie jest przeznaczony tylko do odczytu lub nie jest uszkodzony.
 
 ## Zasoby
 

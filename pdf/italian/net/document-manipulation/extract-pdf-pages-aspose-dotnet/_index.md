@@ -152,20 +152,20 @@ In questo tutorial, hai imparato come estrarre pagine specifiche da un PDF utili
 
 ## Sezione FAQ
 
-1. **Posso estrarre pagine non sequenziali utilizzando Aspose.PDF?**
-   - Sì, è possibile specificare più intervalli di pagine utilizzando una singola chiamata modificando `Extract` parametri del metodo di conseguenza.
-   
-2. **Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**
-   - Monitorare l'utilizzo della memoria e valutare la possibilità di suddividere l'elaborazione in attività più piccole per ottimizzare le prestazioni.
+**Posso estrarre pagine non sequenziali utilizzando Aspose.PDF?**  
+Sì, è possibile specificare più intervalli di pagine utilizzando una singola chiamata modificando `Extract` parametri del metodo di conseguenza.
 
-3. **Esiste un supporto gratuito disponibile per gli utenti di Aspose.PDF?**
-   - Sì, puoi accedere ai forum della comunità e al [pagina di supporto ufficiale](https://forum.aspose.com/c/pdf/10) per assistenza.
+**Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**  
+Monitorare l'utilizzo della memoria e valutare la possibilità di suddividere l'elaborazione in attività più piccole per ottimizzare le prestazioni.
 
-4. **Quali sono alcune alternative ad Aspose.PDF per .NET?**
-   - Se stai cercando soluzioni gratuite o open source, prendi in considerazione librerie come iTextSharp o PDFsharp, anche se potrebbero non offrire tutte le funzionalità di Aspose.PDF.
+**Esiste un supporto gratuito disponibile per gli utenti di Aspose.PDF?**  
+Sì, puoi accedere ai forum della comunità e al [pagina di supporto ufficiale](https://forum.aspose.com/c/pdf/10) per assistenza.
 
-5. **Posso estrarre pagine da PDF protetti da password?**
-   - Sì, Aspose.PDF supporta l'estrazione di pagine da documenti crittografati; assicurati solo di avere a disposizione la chiave di decrittazione o la password corretta.
+**Quali sono alcune alternative ad Aspose.PDF per .NET?**  
+Se stai cercando soluzioni gratuite o open source, prendi in considerazione librerie come iTextSharp o PDFsharp, anche se potrebbero non offrire tutte le funzionalità di Aspose.PDF.
+
+**Posso estrarre pagine da PDF protetti da password?**  
+Sì, Aspose.PDF supporta l'estrazione di pagine da documenti crittografati; assicurati solo di avere a disposizione la chiave di decrittazione o la password corretta.
 
 ## Risorse
 

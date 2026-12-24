@@ -160,20 +160,20 @@ In deze handleiding hebt u geleerd hoe u uw PDF-documenten kunt verbeteren met k
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik NuGet Package Manager, CLI of download direct van [Aspose's downloadpagina](https://releases.aspose.com/pdf/net/).
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik NuGet Package Manager, CLI of download direct van [Aspose's downloadpagina](https://releases.aspose.com/pdf/net/).
 
-2. **Kan ik links naar externe URL's toevoegen met Aspose.PDF?**
-   - Ja, configureer de `LaunchAction` met een URL in plaats van een documentpad.
+**Kan ik links naar externe URL's toevoegen met Aspose.PDF?**  
+Ja, configureer de `LaunchAction` met een URL in plaats van een documentpad.
 
-3. **Wat als mijn link niet klikbaar is in de PDF-viewer?**
-   - Zorg ervoor dat uw viewer interactieve functies ondersteunt en dat de annotatie correct is geconfigureerd.
+**Wat als mijn link niet klikbaar is in de PDF-viewer?**  
+Zorg ervoor dat uw viewer interactieve functies ondersteunt en dat de annotatie correct is geconfigureerd.
 
-4. **Is er een limiet aan het aantal links dat ik aan een PDF kan toevoegen?**
-   - Prestaties kunnen variëren afhankelijk van de systeembronnen. Test indien nodig met een groot aantal koppelingen.
+**Is er een limiet aan het aantal links dat ik aan een PDF kan toevoegen?**  
+Prestaties kunnen variëren afhankelijk van de systeembronnen. Test indien nodig met een groot aantal koppelingen.
 
-5. **Hoe regel ik de licentie voor Aspose.PDF?**
-   - Volg de stappen in het gedeelte 'Licentie aanschaffen' voor tijdelijke of volledige licenties.
+**Hoe regel ik de licentie voor Aspose.PDF?**  
+Volg de stappen in het gedeelte 'Licentie aanschaffen' voor tijdelijke of volledige licenties.
 
 ## Bronnen
 

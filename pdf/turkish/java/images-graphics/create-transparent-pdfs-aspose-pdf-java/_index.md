@@ -178,20 +178,20 @@ Java için Aspose.PDF kullanarak şeffaf öğelerle PDF oluşturmayı öğrendin
 
 ## SSS Bölümü
 
-1. **Lisans satın almadan Aspose.PDF for Java'yı kullanabilir miyim?**
-   - Evet, sınırlı işlevselliğe sahip ücretsiz deneme sürümünü deneyebilirsiniz.
+**Lisans satın almadan Aspose.PDF for Java'yı kullanabilir miyim?**  
+Evet, sınırlı işlevselliğe sahip ücretsiz deneme sürümünü deneyebilirsiniz.
 
-2. **Aspose.PDF ile Java'da büyük PDF dosyalarını nasıl işlerim?**
-   - Daha büyük belgeleri yönetmek için kaynak kullanımını optimize edin ve belleği verimli bir şekilde yönetin.
+**Aspose.PDF ile Java'da büyük PDF dosyalarını nasıl işlerim?**  
+Daha büyük belgeleri yönetmek için kaynak kullanımını optimize edin ve belleği verimli bir şekilde yönetin.
 
-3. **Aspose.PDF kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Tüm bağımlılıkların doğru şekilde eklendiğinden ve ortamın düzgün şekilde yapılandırıldığından emin olun.
+**Aspose.PDF kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Tüm bağımlılıkların doğru şekilde eklendiğinden ve ortamın düzgün şekilde yapılandırıldığından emin olun.
 
-4. **Resimlere şeffaflık da ekleyebilir miyim?**
-   - Bu eğitim şekillere ve metne odaklansa da, benzer kavramları kullanarak resimlere de uygulayabilirsiniz `ImageStamp`.
+**Resimlere şeffaflık da ekleyebilir miyim?**  
+Bu eğitim şekillere ve metne odaklansa da, benzer kavramları kullanarak resimlere de uygulayabilirsiniz `ImageStamp`.
 
-5. **Java için Aspose.PDF kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/pdf/java/) Kapsamlı kılavuzlar ve örnekler için.
+**Java için Aspose.PDF kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/pdf/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/java/).

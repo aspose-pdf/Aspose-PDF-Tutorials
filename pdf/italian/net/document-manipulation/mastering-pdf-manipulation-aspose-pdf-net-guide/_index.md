@@ -179,16 +179,21 @@ Ora hai acquisito le basi di Aspose.PDF per .NET. Dalla configurazione dell'ambi
 **Invito all'azione:** Immergiti nella documentazione di Aspose.PDF [Qui](https://reference.aspose.com/pdf/net/) e inizia subito a implementare queste tecniche nei tuoi progetti!
 
 ## Sezione FAQ
-1. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Utilizzare metodi efficienti in termini di memoria come `TextAbsorber` per l'estrazione del testo.
-2. **Aspose.PDF può supportare operazioni multi-thread?**
-   - Sì, ma assicuratevi della sicurezza dei thread quando manipolate risorse condivise.
-3. **Quali sono le opzioni di licenza per Aspose.PDF?**
-   - Esplora le prove gratuite, le licenze temporanee o acquista una licenza completa in base alle tue esigenze.
-4. **Come posso convertire i PDF in altri formati?**
-   - Utilizzo `SaveFormat` per specificare tipi di output come Word o Excel durante la conversione.
-5. **Esiste un supporto da parte della comunità per i problemi relativi ad Aspose.PDF?**
-   - Sì, visita [Forum Aspose](https://forum.aspose.com/c/pdf/10) per assistenza.
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Utilizzare metodi efficienti in termini di memoria come `TextAbsorber` per l'estrazione del testo.
+
+**Aspose.PDF può supportare operazioni multi-thread?**  
+Sì, ma assicuratevi della sicurezza dei thread quando manipolate risorse condivise.
+
+**Quali sono le opzioni di licenza per Aspose.PDF?**  
+Esplora le prove gratuite, le licenze temporanee o acquista una licenza completa in base alle tue esigenze.
+
+**Come posso convertire i PDF in altri formati?**  
+Utilizzo `SaveFormat` per specificare tipi di output come Word o Excel durante la conversione.
+
+**Esiste un supporto da parte della comunità per i problemi relativi ad Aspose.PDF?**  
+Sì, visita [Forum Aspose](https://forum.aspose.com/c/pdf/10) per assistenza.
 
 ## Risorse
 - **Documentazione:** Guide complete e riferimenti API sono disponibili su [Documentazione di Aspose](https://reference.aspose.com/pdf/net/).

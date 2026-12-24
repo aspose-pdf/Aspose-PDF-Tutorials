@@ -147,16 +147,21 @@ By following this guide, you've learned how to implement double borders in table
 Ready to take your PDF customization skills to the next level? Implement these techniques in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET used for?**
-   - It's a comprehensive library for creating, modifying, and rendering PDF documents in .NET applications.
-2. **How do I install Aspose.PDF for my project?**
-   - You can use NuGet or the .NET CLI to add it as a package dependency.
-3. **Can I customize cell borders beyond double lines?**
-   - Yes, you can set single lines, dashed patterns, and various colors using Aspose.PDF's extensive styling options.
-4. **What should I do if my PDF document is very large?**
-   - Consider optimizing your code for memory efficiency or use stream processing to handle large files.
-5. **Where can I find more information on Aspose.PDF features?**
-   - Check out the [official documentation](https://reference.aspose.com/pdf/net/) and explore community forums for additional support.
+
+**What is Aspose.PDF for .NET used for?**  
+It's a comprehensive library for creating, modifying, and rendering PDF documents in .NET applications.
+
+**How do I install Aspose.PDF for my project?**  
+You can use NuGet or the .NET CLI to add it as a package dependency.
+
+**Can I customize cell borders beyond double lines?**  
+Yes, you can set single lines, dashed patterns, and various colors using Aspose.PDF's extensive styling options.
+
+**What should I do if my PDF document is very large?**  
+Consider optimizing your code for memory efficiency or use stream processing to handle large files.
+
+**Where can I find more information on Aspose.PDF features?**  
+Check out the [official documentation](https://reference.aspose.com/pdf/net/) and explore community forums for additional support.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

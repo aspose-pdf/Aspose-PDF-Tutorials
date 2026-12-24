@@ -115,16 +115,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u uw PDF-bestanden kunt stro
 Klaar voor de volgende stap? Experimenteer verder met andere functies van Aspose.PDF of verken integratiemogelijkheden om uw documentbeheeroplossingen te verbeteren!
 
 ## FAQ-sectie
-1. **Kan ik specifieke objecten verwijderen in plaats van alle ongebruikte objecten?**
-   - Terwijl `RemoveUnusedObjects` verwijdert alle ongebruikte elementen. U kunt het verwijderen van objecten aanpassen door de PDF-structuren handmatig te bewerken voor meer controle.
-2. **Hoe gaat Aspose.PDF om met versleutelde documenten tijdens de optimalisatie?**
-   - Versleutelde documenten kunnen worden geoptimaliseerd zolang de decoderingssleutel beschikbaar is.
-3. **Is dit proces geschikt voor batchverwerking van meerdere PDF's?**
-   - Ja, u kunt een lus implementeren om meerdere bestanden achter elkaar te verwerken.
-4. **Wat moet ik doen als de integriteit van mijn document na optimalisatie in gevaar is?**
-   - Zorg ervoor dat alle belangrijke inhoud behouden blijft door de uitvoer te controleren en indien nodig de instellingen aan te passen.
-5. **Kan Aspose.PDF worden geïntegreerd in bestaande .NET-toepassingen?**
-   - Absoluut, het is ontworpen voor naadloze integratie met .NET-projecten om de functionaliteit te verbeteren.
+
+**Kan ik specifieke objecten verwijderen in plaats van alle ongebruikte objecten?**  
+Terwijl `RemoveUnusedObjects` verwijdert alle ongebruikte elementen. U kunt het verwijderen van objecten aanpassen door de PDF-structuren handmatig te bewerken voor meer controle.
+
+**Hoe gaat Aspose.PDF om met versleutelde documenten tijdens de optimalisatie?**  
+Versleutelde documenten kunnen worden geoptimaliseerd zolang de decoderingssleutel beschikbaar is.
+
+**Is dit proces geschikt voor batchverwerking van meerdere PDF's?**  
+Ja, u kunt een lus implementeren om meerdere bestanden achter elkaar te verwerken.
+
+**Wat moet ik doen als de integriteit van mijn document na optimalisatie in gevaar is?**  
+Zorg ervoor dat alle belangrijke inhoud behouden blijft door de uitvoer te controleren en indien nodig de instellingen aan te passen.
+
+**Kan Aspose.PDF worden geïntegreerd in bestaande .NET-toepassingen?**  
+Absoluut, het is ontworpen voor naadloze integratie met .NET-projecten om de functionaliteit te verbeteren.
 
 ## Bronnen
 - **Documentatie:** [Aspose PDF-referentie](https://reference.aspose.com/pdf/net/)

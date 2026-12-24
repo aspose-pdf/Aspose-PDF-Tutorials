@@ -105,16 +105,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF-documenten effectief k
 Ontdek de verdere functies van Aspose.PDF door de uitgebreide documentatie te raadplegen en te experimenteren met verschillende optimalisatie-instellingen.
 
 ## FAQ-sectie
-1. **Wat is het voordeel van het verkleinen van PDF-bestandsgroottes?**
-   - Verkleint de bestandsgrootte, verbetert de opslagefficiëntie en deelbaarheid.
-2. **Kan ik na compressie nog steeds afbeeldingen van hoge kwaliteit bekijken?**
-   - Ja, Aspose.PDF optimaliseert zonder dat de beeldkwaliteit significant afneemt.
-3. **Is het nodig om voor alle functies een licentie te hebben?**
-   - Voor volledige functionaliteit na de proefperiode is een tijdelijke of volledige licentie nodig.
-4. **Welke invloed heeft dit op bestaande PDF-annotaties?**
-   - Annotaties blijven behouden, tenzij ze expliciet worden verwijderd tijdens de optimalisatie.
-5. **Kan ik dit proces in batchmodus automatiseren?**
-   - Ja, u kunt deze bewerkingen met scripts uitvoeren om meerdere bestanden efficiënt te verwerken.
+
+**Wat is het voordeel van het verkleinen van PDF-bestandsgroottes?**  
+Verkleint de bestandsgrootte, verbetert de opslagefficiëntie en deelbaarheid.
+
+**Kan ik na compressie nog steeds afbeeldingen van hoge kwaliteit bekijken?**  
+Ja, Aspose.PDF optimaliseert zonder dat de beeldkwaliteit significant afneemt.
+
+**Is het nodig om voor alle functies een licentie te hebben?**  
+Voor volledige functionaliteit na de proefperiode is een tijdelijke of volledige licentie nodig.
+
+**Welke invloed heeft dit op bestaande PDF-annotaties?**  
+Annotaties blijven behouden, tenzij ze expliciet worden verwijderd tijdens de optimalisatie.
+
+**Kan ik dit proces in batchmodus automatiseren?**  
+Ja, u kunt deze bewerkingen met scripts uitvoeren om meerdere bestanden efficiënt te verwerken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

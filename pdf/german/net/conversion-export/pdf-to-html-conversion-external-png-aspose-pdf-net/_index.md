@@ -138,20 +138,20 @@ Zu den nächsten Schritten gehört das Experimentieren mit verschiedenen Konfigu
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere PDFs gleichzeitig konvertieren?**
-   - Ja, indem Sie eine Liste von Dateien durchlaufen und für jede die gleiche Konvertierungslogik anwenden.
-   
-2. **Was ist, wenn meine Bilder in HTML nicht richtig geladen werden?**
-   - Überprüfen Sie die Dateipfade und stellen Sie sicher, dass von Ihrem HTML-Ausgabeverzeichnis aus auf externe PNG-Dateien zugegriffen werden kann.
+**Kann ich mehrere PDFs gleichzeitig konvertieren?**  
+Ja, indem Sie eine Liste von Dateien durchlaufen und für jede die gleiche Konvertierungslogik anwenden.
 
-3. **Wie kann ich die Textformatierung während der Konvertierung beibehalten?**
-   - Verwenden `FixedLayout` um die Textformatierung mit der Original-PDF konsistent zu halten.
+**Was ist, wenn meine Bilder in HTML nicht richtig geladen werden?**  
+Überprüfen Sie die Dateipfade und stellen Sie sicher, dass von Ihrem HTML-Ausgabeverzeichnis aus auf externe PNG-Dateien zugegriffen werden kann.
 
-4. **Ist diese Methode für alle PDF-Typen geeignet?**
-   - Während es für die meisten Dokumente gut funktioniert, können bei sehr komplexen Layouts zusätzliche Anpassungen erforderlich sein.
+**Wie kann ich die Textformatierung während der Konvertierung beibehalten?**  
+Verwenden `FixedLayout` um die Textformatierung mit der Original-PDF konsistent zu halten.
 
-5. **Kann ich Aspose.PDF ohne Lizenz verwenden?**
-   - Ja, aber Sie werden auf Einschränkungen wie Wasserzeichen und Testbeschränkungen stoßen.
+**Ist diese Methode für alle PDF-Typen geeignet?**  
+Während es für die meisten Dokumente gut funktioniert, können bei sehr komplexen Layouts zusätzliche Anpassungen erforderlich sein.
+
+**Kann ich Aspose.PDF ohne Lizenz verwenden?**  
+Ja, aber Sie werden auf Einschränkungen wie Wasserzeichen und Testbeschränkungen stoßen.
 
 ## Ressourcen
 

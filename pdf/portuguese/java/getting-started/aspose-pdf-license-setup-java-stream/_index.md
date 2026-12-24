@@ -155,20 +155,20 @@ Neste tutorial, você aprendeu a definir uma licença Aspose.PDF usando um fluxo
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o propósito de definir uma licença usando um fluxo?**
-   - Permite carregar licenças diretamente da memória, útil em ambientes restritos.
+**Qual é o propósito de definir uma licença usando um fluxo?**  
+Permite carregar licenças diretamente da memória, útil em ambientes restritos.
 
-2. **Como lidar com exceções de arquivo não encontrado com Aspose.PDF?**
-   - Usar `FileNotFoundException` para capturar e registrar erros relacionados a caminhos incorretos.
+**Como lidar com exceções de arquivo não encontrado com Aspose.PDF?**  
+Usar `FileNotFoundException` para capturar e registrar erros relacionados a caminhos incorretos.
 
-3. **Posso usar o Aspose.PDF para Java sem uma licença?**
-   - Sim, mas ele operará em modo de avaliação com limitações de funcionalidade.
+**Posso usar o Aspose.PDF para Java sem uma licença?**  
+Sim, mas ele operará em modo de avaliação com limitações de funcionalidade.
 
-4. **Quais são os benefícios de usar fluxos para licenciamento?**
-   - Os fluxos oferecem flexibilidade em ambientes onde o acesso direto aos arquivos não é viável.
+**Quais são os benefícios de usar fluxos para licenciamento?**  
+Os fluxos oferecem flexibilidade em ambientes onde o acesso direto aos arquivos não é viável.
 
-5. **Como otimizo o desempenho ao trabalhar com PDFs grandes?**
-   - Use técnicas eficientes de gerenciamento de memória e garanta a limpeza adequada dos recursos.
+**Como otimizo o desempenho ao trabalhar com PDFs grandes?**  
+Use técnicas eficientes de gerenciamento de memória e garanta a limpeza adequada dos recursos.
 
 ## Recursos
 

@@ -167,20 +167,20 @@ Ya has aprendido a crear PDF etiquetados con Aspose.PDF para .NET, lo que mejora
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un PDF etiquetado?**
-   Un PDF etiquetado contiene elementos de estructura lógica como encabezados, párrafos, etc., lo que hace que el documento sea accesible para los lectores de pantalla.
+**¿Qué es un PDF etiquetado?**  
+Un PDF etiquetado contiene elementos de estructura lógica como encabezados, párrafos, etc., lo que hace que el documento sea accesible para los lectores de pantalla.
 
-2. **¿Cómo mejora Aspose.PDF el SEO de mis documentos?**
-   Al estructurar el contenido de forma lógica con etiquetas, los motores de búsqueda pueden comprender e indexar mejor sus PDF.
+**¿Cómo mejora Aspose.PDF el SEO de mis documentos?**  
+Al estructurar el contenido de forma lógica con etiquetas, los motores de búsqueda pueden comprender e indexar mejor sus PDF.
 
-3. **¿Puedo utilizar Aspose.PDF gratis?**
-   Puede comenzar con una prueba gratuita o solicitar una licencia temporal para explorar las funciones completas.
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Puede comenzar con una prueba gratuita o solicitar una licencia temporal para explorar las funciones completas.
 
-4. **¿Es necesario configurar el idioma en los PDF etiquetados?**
-   Sí, configurar el idioma del documento ayuda a que las tecnologías de asistencia brinden un mejor soporte.
+**¿Es necesario configurar el idioma en los PDF etiquetados?**  
+Sí, configurar el idioma del documento ayuda a que las tecnologías de asistencia brinden un mejor soporte.
 
-5. **¿Cómo puedo manejar documentos grandes de manera eficiente?**
-   Optimice el uso de recursos y garantice una gestión adecuada de la memoria dentro de su aplicación.
+**¿Cómo puedo manejar documentos grandes de manera eficiente?**  
+Optimice el uso de recursos y garantice una gestión adecuada de la memoria dentro de su aplicación.
 
 ## Recursos
 

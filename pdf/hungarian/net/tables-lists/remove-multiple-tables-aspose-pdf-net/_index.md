@@ -148,20 +148,21 @@ Ebben az oktatóanyagban megtanultad, hogyan távolíthatsz el hatékonyan több
 Készen áll a következő lépésre? Fedezze fel az Aspose.PDF további funkcióit, például a tartalom hozzáadását vagy módosítását, hogy továbbfejlessze alkalmazásait.
 
 ## GYIK szekció
-1. **Hogyan szerezhetek ingyenes próbalicencet az Aspose.PDF fájlhoz?**
-   - Látogatás [Aspose kiadási oldala](https://releases.aspose.com/pdf/net/) az ingyenes próbaverzió letöltéséhez és aktiválásához.
 
-2. **Eltávolíthatok táblázatokat az összes oldalról egyszerre?**
-   - Igen, ismételje meg az egyes oldalakat a következővel: `pdfDocument.Pages` és ugyanazt a logikát alkalmazza a tábla eltávolítására.
+**Hogyan szerezhetek ingyenes próbalicencet az Aspose.PDF fájlhoz?**  
+Látogatás [Aspose kiadási oldala](https://releases.aspose.com/pdf/net/) az ingyenes próbaverzió letöltéséhez és aktiválásához.
 
-3. **Mit tegyek, ha a PDF fájljaim túl nagyok?**
-   - Fontolja meg a munkafolyamat optimalizálását a dokumentum kisebb részeinek egyszerre történő feldolgozásával az erőforrások megtakarítása érdekében.
+**Eltávolíthatok táblázatokat az összes oldalról egyszerre?**  
+Igen, ismételje meg az egyes oldalakat a következővel: `pdfDocument.Pages` és ugyanazt a logikát alkalmazza a tábla eltávolítására.
 
-4. **Az Aspose.PDF kompatibilis a .NET Core-ral?**
-   - Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
+**Mit tegyek, ha a PDF fájljaim túl nagyok?**  
+Fontolja meg a munkafolyamat optimalizálását a dokumentum kisebb részeinek egyszerre történő feldolgozásával az erőforrások megtakarítása érdekében.
 
-5. **Hol találok bonyolultabb példákat?**
-   - Felfedezés [Aspose dokumentációja](https://reference.aspose.com/pdf/net/) részletes útmutatókért és kódmintákért.
+**Az Aspose.PDF kompatibilis a .NET Core-ral?**  
+Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
+
+**Hol találok bonyolultabb példákat?**  
+Felfedezés [Aspose dokumentációja](https://reference.aspose.com/pdf/net/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**Tudjon meg többet az Aspose.PDF funkcióiról itt: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/).

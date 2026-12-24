@@ -142,16 +142,21 @@ Bạn đã thành thạo việc xuất dữ liệu biểu mẫu PDF sang XFDF b�
 - Khám phá các tính năng bổ sung do Aspose.PDF cung cấp như chỉnh sửa hoặc chuyển đổi tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời nếu cần.
-2. **Tôi phải xử lý các tệp PDF không thể điền như thế nào?**
-   - Không thể xuất PDF không thể điền sang XFDF vì chúng thiếu trường biểu mẫu. Đảm bảo PDF của bạn có thể điền trước khi thử xuất.
-3. **Aspose.PDF có thể chuyển đổi từ hoặc sang định dạng tệp nào?**
-   - Ngoài PDF, Aspose.PDF còn hỗ trợ nhiều định dạng tài liệu khác nhau bao gồm Word và Excel.
-4. **Việc xuất dữ liệu có ảnh hưởng tới tệp PDF gốc không?**
-   - Không, việc xuất tệp không làm thay đổi tệp PDF gốc; nó chỉ trích xuất thông tin mà không làm thay đổi tệp nguồn.
-5. **Nếu đầu ra XFDF của tôi trống thì sao?**
-   - Đảm bảo PDF đầu vào của bạn chứa các trường biểu mẫu có dữ liệu đã nhập. Biểu mẫu trống hoặc không thể điền sẽ dẫn đến XFDF trống.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời nếu cần.
+
+**Tôi phải xử lý các tệp PDF không thể điền như thế nào?**  
+Không thể xuất PDF không thể điền sang XFDF vì chúng thiếu trường biểu mẫu. Đảm bảo PDF của bạn có thể điền trước khi thử xuất.
+
+**Aspose.PDF có thể chuyển đổi từ hoặc sang định dạng tệp nào?**  
+Ngoài PDF, Aspose.PDF còn hỗ trợ nhiều định dạng tài liệu khác nhau bao gồm Word và Excel.
+
+**Việc xuất dữ liệu có ảnh hưởng tới tệp PDF gốc không?**  
+Không, việc xuất tệp không làm thay đổi tệp PDF gốc; nó chỉ trích xuất thông tin mà không làm thay đổi tệp nguồn.
+
+**Nếu đầu ra XFDF của tôi trống thì sao?**  
+Đảm bảo PDF đầu vào của bạn chứa các trường biểu mẫu có dữ liệu đã nhập. Biểu mẫu trống hoặc không thể điền sẽ dẫn đến XFDF trống.
 
 ## Tài nguyên
 Để biết thêm thông tin và tài nguyên, hãy khám phá:

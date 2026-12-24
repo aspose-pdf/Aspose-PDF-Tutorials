@@ -156,20 +156,20 @@ Prêt à essayer ? Mettez en œuvre ces techniques dans votre prochain projet P
 
 ## Section FAQ
 
-1. **Comment puis-je m'assurer que le texte reste consultable lorsqu'il est masqué ?**
-   - Réglez le `Invisible` propriété d'un `TextFragment`, mais gardez-le dans un `Paragraph`.
+**Comment puis-je m'assurer que le texte reste consultable lorsqu'il est masqué ?**  
+Réglez le `Invisible` propriété d'un `TextFragment`, mais gardez-le dans un `Paragraph`.
 
-2. **Puis-je masquer des pages entières au lieu de fragments de texte spécifiques ?**
-   - Utilisez les paramètres de visibilité sur les objets de page, mais soyez prudent car cela affecte tout le contenu.
+**Puis-je masquer des pages entières au lieu de fragments de texte spécifiques ?**  
+Utilisez les paramètres de visibilité sur les objets de page, mais soyez prudent car cela affecte tout le contenu.
 
-3. **Quelles sont les erreurs courantes lors de l’utilisation de TextFragmentAbsorber ?**
-   - Assurez-vous que le document est correctement chargé et que les chemins sont correctement spécifiés.
+**Quelles sont les erreurs courantes lors de l’utilisation de TextFragmentAbsorber ?**  
+Assurez-vous que le document est correctement chargé et que les chemins sont correctement spécifiés.
 
-4. **Est-il possible de basculer l'invisibilité de manière dynamique ?**
-   - Oui, vous pouvez modifier le `Invisible` propriété au moment de l'exécution en fonction de la logique de votre application.
+**Est-il possible de basculer l'invisibilité de manière dynamique ?**  
+Oui, vous pouvez modifier le `Invisible` propriété au moment de l'exécution en fonction de la logique de votre application.
 
-5. **Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des flux pour les opérations sur les fichiers et optimisez la mémoire en supprimant rapidement les objets.
+**Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des flux pour les opérations sur les fichiers et optimisez la mémoire en supprimant rapidement les objets.
 
 ## Ressources
 Pour plus d'informations et d'assistance :

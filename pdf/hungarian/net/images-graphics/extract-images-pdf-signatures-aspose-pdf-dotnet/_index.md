@@ -144,20 +144,20 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Kezd
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - PDF fájlok létrehozására, kezelésére és adatok kinyerésére tervezett könyvtár.
+**Mi az Aspose.PDF .NET-hez?**  
+PDF fájlok létrehozására, kezelésére és adatok kinyerésére tervezett könyvtár.
 
-2. **Mindenféle PDF aláírásból ki tudok nyerni képeket?**
-   - Ez a módszer olyan digitális aláírásokkal működik, amelyek beágyazott képeket tartalmaznak.
+**Mindenféle PDF aláírásból ki tudok nyerni képeket?**  
+Ez a módszer olyan digitális aláírásokkal működik, amelyek beágyazott képeket tartalmaznak.
 
-3. **Szükséges licenc az Aspose.PDF for .NET használatához?**
-   - Igen, de elkezdheted egy ingyenes próbaverzióval vagy ideiglenes licenccel.
+**Szükséges licenc az Aspose.PDF for .NET használatához?**  
+Igen, de elkezdheted egy ingyenes próbaverzióval vagy ideiglenes licenccel.
 
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Megfelelő erőforrás-gazdálkodást kell alkalmazni, és a dokumentumnak csak a legszükségesebb részeit kell feldolgozni.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Megfelelő erőforrás-gazdálkodást kell alkalmazni, és a dokumentumnak csak a legszükségesebb részeit kell feldolgozni.
 
-5. **Integrálható ez a módszer a meglévő rendszerekbe?**
-   - Abszolút! Úgy tervezték, hogy zökkenőmentesen illeszkedjen a legtöbb .NET alkalmazásba.
+**Integrálható ez a módszer a meglévő rendszerekbe?**  
+Abszolút! Úgy tervezték, hogy zökkenőmentesen illeszkedjen a legtöbb .NET alkalmazásba.
 
 ## Erőforrás
 

@@ -132,16 +132,20 @@ Um die Funktionen noch weiter zu erkunden, können Sie sich auch mit anderen Fun
 
 ## FAQ-Bereich
 
-1. **Welchen Zweck hat die Überprüfung der Pflichtfelder in PDFs?**
-   - Stellt sicher, dass vor dem Absenden des Formulars alle erforderlichen Informationen bereitgestellt werden.
-2. **Kann ich Aspose.PDF mit jeder .NET-Version verwenden?**
-   - Ja, es unterstützt mehrere Versionen, einschließlich .NET Framework und .NET Core/5+.
-3. **Wie gehe ich mit Fehlern beim Laden eines PDF-Dokuments um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen während Dateivorgängen ordnungsgemäß zu verwalten.
-4. **Gibt es eine Begrenzung für die Anzahl der Felder, die markiert werden können?**
-   - Nein, Sie können so viele Felder markieren, wie in Ihrem PDF-Formular vorhanden sind.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF für .NET?**
-   - Entdecken Sie die [offizielle Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und Beispiele.
+**Welchen Zweck hat die Überprüfung der Pflichtfelder in PDFs?**  
+Stellt sicher, dass vor dem Absenden des Formulars alle erforderlichen Informationen bereitgestellt werden.
+
+**Kann ich Aspose.PDF mit jeder .NET-Version verwenden?**  
+Ja, es unterstützt mehrere Versionen, einschließlich .NET Framework und .NET Core/5+.
+
+**Wie gehe ich mit Fehlern beim Laden eines PDF-Dokuments um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen während Dateivorgängen ordnungsgemäß zu verwalten.
+
+**Gibt es eine Begrenzung für die Anzahl der Felder, die markiert werden können?**  
+Nein, Sie können so viele Felder markieren, wie in Ihrem PDF-Formular vorhanden sind.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF für .NET?**  
+Entdecken Sie die [offizielle Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: https://reference.aspose.com/pdf/net/

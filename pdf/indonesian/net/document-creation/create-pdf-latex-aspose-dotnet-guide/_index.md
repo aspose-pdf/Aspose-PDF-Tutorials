@@ -144,20 +144,21 @@ Jelajahi opsi penyesuaian lebih lanjut yang tersedia di Aspose.PDF, seperti mena
 Siap untuk mempraktikkan keterampilan Anda? Terapkan solusi ini sekarang dan lihat bagaimana solusi ini dapat memperlancar proses pembuatan dokumen Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**  
-   Ini adalah pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET secara efisien.
 
-2. **Bisakah saya menggunakan skrip LaTeX dengan pustaka lain?**  
-   Jika memungkinkan, penggunaan Aspose.PDF memastikan integrasi yang mulus dan fitur-fitur tangguh yang dirancang untuk pembuatan dokumen yang kompleks.
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET secara efisien.
 
-3. **Bagaimana cara menangani ekspresi matematika yang besar?**  
-   Pecah ekspresi menjadi bagian-bagian yang lebih kecil atau optimalkan pengaturan rendering di Aspose.PDF.
+**Bisakah saya menggunakan skrip LaTeX dengan pustaka lain?**  
+Jika memungkinkan, penggunaan Aspose.PDF memastikan integrasi yang mulus dan fitur-fitur tangguh yang dirancang untuk pembuatan dokumen yang kompleks.
 
-4. **Apakah ada batasan jumlah halaman dalam PDF saya?**  
-   Tidak ada batasan ketat dalam kendala memori praktis, tetapi selalu pertimbangkan teknik pengoptimalan kinerja.
+**Bagaimana cara menangani ekspresi matematika yang besar?**  
+Pecah ekspresi menjadi bagian-bagian yang lebih kecil atau optimalkan pengaturan rendering di Aspose.PDF.
 
-5. **Platform apa yang didukung Aspose.PDF untuk .NET?**  
-   Mendukung berbagai lingkungan .NET termasuk Windows, Linux, dan macOS yang mendukung .NET.
+**Apakah ada batasan jumlah halaman dalam PDF saya?**  
+Tidak ada batasan ketat dalam kendala memori praktis, tetapi selalu pertimbangkan teknik pengoptimalan kinerja.
+
+**Platform apa yang didukung Aspose.PDF untuk .NET?**  
+Mendukung berbagai lingkungan .NET termasuk Windows, Linux, dan macOS yang mendukung .NET.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -175,9 +175,12 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF's digitaal kunt ondert
 Klaar om uw PDF-verwerkingsmogelijkheden naar een hoger niveau te tillen? Probeer deze oplossingen vandaag nog!
 
 ## FAQ-sectie
-1. **Wat is een .pfx-bestand en waarom heb ik het nodig voor digitale handtekeningen?**
-   - Een .pfx-bestand bevat een persoonlijke sleutel die nodig is voor het maken van digitale certificaten die worden gebruikt voor het ondertekenen van documenten.
-2. **Kan ik Aspose.PDF gebruiken om meerdere PDF's tegelijk te ondertekenen?**
-   - Ja, u kunt meerdere PDF-bestanden doorlopen en het ondertekeningsproces iteratief toepassen met behulp van batchverwerkingstechnieken.
-3. **Hoe ga ik om met verschillende soorten toegangsrechten tijdens de handtekeningverificatie?**
-   - Gebruik `DocMDPAccessPermissions` om verschillende machtigingsniveaus op te geven en te controleren bij het verifiëren van ondertekende documenten.
+
+**Wat is een .pfx-bestand en waarom heb ik het nodig voor digitale handtekeningen?**  
+Een .pfx-bestand bevat een persoonlijke sleutel die nodig is voor het maken van digitale certificaten die worden gebruikt voor het ondertekenen van documenten.
+
+**Kan ik Aspose.PDF gebruiken om meerdere PDF's tegelijk te ondertekenen?**  
+Ja, u kunt meerdere PDF-bestanden doorlopen en het ondertekeningsproces iteratief toepassen met behulp van batchverwerkingstechnieken.
+
+**Hoe ga ik om met verschillende soorten toegangsrechten tijdens de handtekeningverificatie?**  
+Gebruik `DocMDPAccessPermissions` om verschillende machtigingsniveaus op te geven en te controleren bij het verifiëren van ondertekende documenten.

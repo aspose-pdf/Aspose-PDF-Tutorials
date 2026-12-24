@@ -122,16 +122,21 @@ Console.WriteLine("\nBookmarks updated successfully.\nFile saved at " + dataDir)
 - Aspose.PDF 라이브러리에서 제공되는 다른 사용자 정의 옵션을 살펴보세요.
 
 ## FAQ 섹션
-1. **.NET용 Aspose.PDF를 시작하려면 어떻게 해야 하나요?**
-   - NuGet을 통해 설치하고 프로젝트에 필요한 네임스페이스를 가져옵니다.
-2. **여러 개의 북마크에 대해 서로 다른 확대/축소 수준을 설정할 수 있나요?**
-   - 네, 별도로 생성하세요 `OutlineItemCollection` 뚜렷한 특징을 가진 객체 `XYZExplicitDestination` 설정.
-3. **XYZExplicitDestination의 '0' 매개변수는 무엇을 의미합니까?**
-   - 전체 페이지 보기(확대 레벨 0)를 나타냅니다.
-4. **새로 생성된 PDF에도 이 기능을 적용할 수 있나요?**
-   - 물론입니다! 제작 과정에서 북마크를 추가하고 확대/축소 수준을 설정할 수 있습니다.
-5. **Aspose.PDF의 고급 기능은 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/pdf/net/) 포괄적인 가이드를 보려면 클릭하세요.
+
+**.NET용 Aspose.PDF를 시작하려면 어떻게 해야 하나요?**  
+NuGet을 통해 설치하고 프로젝트에 필요한 네임스페이스를 가져옵니다.
+
+**여러 개의 북마크에 대해 서로 다른 확대/축소 수준을 설정할 수 있나요?**  
+네, 별도로 생성하세요 `OutlineItemCollection` 뚜렷한 특징을 가진 객체 `XYZExplicitDestination` 설정.
+
+**XYZExplicitDestination의 '0' 매개변수는 무엇을 의미합니까?**  
+전체 페이지 보기(확대 레벨 0)를 나타냅니다.
+
+**새로 생성된 PDF에도 이 기능을 적용할 수 있나요?**  
+물론입니다! 제작 과정에서 북마크를 추가하고 확대/축소 수준을 설정할 수 있습니다.
+
+**Aspose.PDF의 고급 기능은 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/pdf/net/) 포괄적인 가이드를 보려면 클릭하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose PDF .NET 문서](https://reference.aspose.com/pdf/net/)

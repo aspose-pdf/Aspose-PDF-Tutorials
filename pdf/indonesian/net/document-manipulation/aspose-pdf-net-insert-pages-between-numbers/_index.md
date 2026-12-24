@@ -134,16 +134,20 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur tambahan yang disediakan ol
 
 ## Bagian FAQ
 
-1. **Berapa jumlah halaman maksimum yang dapat saya sisipkan?**
-   - Aspose.PDF mendukung penyisipan sejumlah besar halaman; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem.
-2. **Dapatkah saya menggunakan fitur ini dalam proyek komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dari Aspose.
-3. **Bagaimana cara menangani kesalahan saat penyisipan?**
-   - Terapkan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan untuk pemecahan masalah.
-4. **Apakah mungkin untuk menyisipkan halaman di awal atau akhir dokumen?**
-   - Tentu saja! Sesuaikan indeks halaman sesuai dengan kode Anda.
-5. **Bisakah saya menggunakan fitur ini dengan bahasa pemrograman lain?**
-   - Aspose.PDF menawarkan API untuk berbagai bahasa; periksa dokumentasinya untuk informasi lebih spesifik.
+**Berapa jumlah halaman maksimum yang dapat saya sisipkan?**  
+Aspose.PDF mendukung penyisipan sejumlah besar halaman; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem.
+
+**Dapatkah saya menggunakan fitur ini dalam proyek komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dari Aspose.
+
+**Bagaimana cara menangani kesalahan saat penyisipan?**  
+Terapkan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan untuk pemecahan masalah.
+
+**Apakah mungkin untuk menyisipkan halaman di awal atau akhir dokumen?**  
+Tentu saja! Sesuaikan indeks halaman sesuai dengan kode Anda.
+
+**Bisakah saya menggunakan fitur ini dengan bahasa pemrograman lain?**  
+Aspose.PDF menawarkan API untuk berbagai bahasa; periksa dokumentasinya untuk informasi lebih spesifik.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

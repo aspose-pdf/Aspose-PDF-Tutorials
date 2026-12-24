@@ -168,20 +168,20 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan teknik-teknik ini d
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk Java?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi berkas PDF dalam aplikasi Java.
+**Apa itu Aspose.PDF untuk Java?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi berkas PDF dalam aplikasi Java.
 
-2. **Bagaimana cara memecahkan masalah rendering dalam skrip LaTeX saya?**
-   - Verifikasi sintaksis kode LaTeX Anda dan pastikan semua paket yang diperlukan telah disertakan.
+**Bagaimana cara memecahkan masalah rendering dalam skrip LaTeX saya?**  
+Verifikasi sintaksis kode LaTeX Anda dan pastikan semua paket yang diperlukan telah disertakan.
 
-3. **Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**
-   - Ya, Anda dapat membeli lisensi untuk penggunaan komersial jangka panjang.
+**Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**  
+Ya, Anda dapat membeli lisensi untuk penggunaan komersial jangka panjang.
 
-4. **Apa yang harus saya lakukan jika dokumen saya terlalu besar?**
-   - Optimalkan dengan mengurangi ukuran gambar dan menghapus font yang tidak digunakan untuk memperkecil ukuran PDF.
+**Apa yang harus saya lakukan jika dokumen saya terlalu besar?**  
+Optimalkan dengan mengurangi ukuran gambar dan menghapus font yang tidak digunakan untuk memperkecil ukuran PDF.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF dengan Java?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan dan contoh yang lengkap.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF dengan Java?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 

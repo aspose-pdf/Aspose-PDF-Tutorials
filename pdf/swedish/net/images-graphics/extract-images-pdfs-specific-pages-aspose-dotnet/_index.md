@@ -136,16 +136,21 @@ I den här handledningen har du lärt dig hur du extraherar bilder från specifi
 Hör gärna av dig på communityforum om du stöter på några utmaningar eller har frågor. Lycka till med kodningen!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora PDF-filer?**
-   - Använd minneshanteringstekniker och överväg att dela upp uppgifter över flera trådar.
-2. **Kan jag extrahera bilder från alla sidor samtidigt?**
-   - Ja, genom att justera `StartPage` och `EndPage` egenskaper för att täcka ditt önskade intervall.
-3. **I vilka format kan extraherade bilder sparas?**
-   - Medan exemplet sparas som JPEG, stöder Aspose.PDF olika bildformat som PNG och BMP.
-4. **Finns det en gratisversion av Aspose.PDF för .NET?**
-   - Ja, med begränsningar. Du kan behöva köpa en licens för full funktionalitet.
-5. **Hur felsöker jag problem med extraktion?**
-   - Kontrollera felmeddelanden i din konsol eller loggar; se till att PDF-filen inte är skadad och att sökvägarna är korrekt angivna.
+
+**Hur hanterar jag stora PDF-filer?**  
+Använd minneshanteringstekniker och överväg att dela upp uppgifter över flera trådar.
+
+**Kan jag extrahera bilder från alla sidor samtidigt?**  
+Ja, genom att justera `StartPage` och `EndPage` egenskaper för att täcka ditt önskade intervall.
+
+**I vilka format kan extraherade bilder sparas?**  
+Medan exemplet sparas som JPEG, stöder Aspose.PDF olika bildformat som PNG och BMP.
+
+**Finns det en gratisversion av Aspose.PDF för .NET?**  
+Ja, med begränsningar. Du kan behöva köpa en licens för full funktionalitet.
+
+**Hur felsöker jag problem med extraktion?**  
+Kontrollera felmeddelanden i din konsol eller loggar; se till att PDF-filen inte är skadad och att sökvägarna är korrekt angivna.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

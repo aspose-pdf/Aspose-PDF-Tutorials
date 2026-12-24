@@ -148,19 +148,19 @@ Sẵn sàng triển khai giải pháp này chưa? Hãy bắt đầu bằng cách
 
 ## Phần Câu hỏi thường gặp
 
-1. **PDF/UA là gì?**
+**PDF/UA là gì?**  
 Tiêu chuẩn PDF/UA xác định các yêu cầu để làm cho tài liệu PDF có thể truy cập được ở mọi nơi, đặc biệt là đối với người khuyết tật.
 
-2. **Tôi có thể xác thực các phiên bản khác của tiêu chuẩn PDF/UA không?**
+**Tôi có thể xác thực các phiên bản khác của tiêu chuẩn PDF/UA không?**  
 Có, Aspose.PDF hỗ trợ nhiều phiên bản khác nhau; hãy kiểm tra tài liệu để biết thêm chi tiết.
 
-3. **Tôi phải xử lý các tệp PDF lớn trong quá trình xác thực như thế nào?**
+**Tôi phải xử lý các tệp PDF lớn trong quá trình xác thực như thế nào?**  
 Đảm bảo bạn có đủ tài nguyên hệ thống và cân nhắc chia nhỏ các tác vụ nếu cần thiết.
 
-4. **Có hỗ trợ sử dụng Aspose.PDF không?**
+**Có hỗ trợ sử dụng Aspose.PDF không?**  
 Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
 
-5. **Tôi có thể tích hợp quy trình xác thực này vào phần mềm hiện có của mình không?**
+**Tôi có thể tích hợp quy trình xác thực này vào phần mềm hiện có của mình không?**  
 Hoàn toàn có thể tích hợp thư viện này với các ứng dụng và dịch vụ .NET một cách liền mạch.
 
 ## Tài nguyên

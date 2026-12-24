@@ -157,16 +157,20 @@ Este tutorial orientou você na conversão de páginas PDF em imagens BMP usando
 
 ## Seção de perguntas frequentes
 
-1. **Posso converter PDFs coloridos em imagens BMP em tons de cinza?**
-   - Sim, ajuste as configurações de imagem dentro `BmpDevice` para definir a saída em escala de cinza.
-2. **Existe um limite para o número de páginas que posso converter de uma só vez?**
-   - Não existe limite inerente; considere as implicações de desempenho com documentos grandes.
-3. **O Aspose.PDF pode manipular PDFs criptografados?**
-   - Sim, mas primeiro desbloqueie o documento usando a senha apropriada.
-4. **Como lidar com PDFs de várias páginas no processamento em lote?**
-   - Use loops ou itere sobre uma coleção de arquivos para conversões em lote.
-5. **Quais são alguns problemas comuns com a conversão de BMP e como eles podem ser resolvidos?**
-   - Problemas comuns incluem caminhos de arquivo incorretos, permissões insuficientes e configurações de resolução incorretas. Verifique as configurações para resolver esses erros.
+**Posso converter PDFs coloridos em imagens BMP em tons de cinza?**  
+Sim, ajuste as configurações de imagem dentro `BmpDevice` para definir a saída em escala de cinza.
+
+**Existe um limite para o número de páginas que posso converter de uma só vez?**  
+Não existe limite inerente; considere as implicações de desempenho com documentos grandes.
+
+**O Aspose.PDF pode manipular PDFs criptografados?**  
+Sim, mas primeiro desbloqueie o documento usando a senha apropriada.
+
+**Como lidar com PDFs de várias páginas no processamento em lote?**  
+Use loops ou itere sobre uma coleção de arquivos para conversões em lote.
+
+**Quais são alguns problemas comuns com a conversão de BMP e como eles podem ser resolvidos?**  
+Problemas comuns incluem caminhos de arquivo incorretos, permissões insuficientes e configurações de resolução incorretas. Verifique as configurações para resolver esses erros.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

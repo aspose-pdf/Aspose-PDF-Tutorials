@@ -168,20 +168,20 @@ Om verder te ontdekken wat Aspose.PDF te bieden heeft, kunt u overwegen om in de
 
 ## FAQ-sectie
 
-1. **Kan ik de kleur van de rand van het zwevende vak wijzigen?**
-   - Ja, wijzig de `Color` eigendom in `BorderInfo`.
+**Kan ik de kleur van de rand van het zwevende vak wijzigen?**  
+Ja, wijzig de `Color` eigendom in `BorderInfo`.
 
-2. **Hoe kan ik tekst in één zwevend vak zowel links als rechts uitlijnen?**
-   - Hiervoor is een geavanceerder tekstlay-outbeheer nodig dat verder gaat dan de basiseigenschappen voor uitlijning.
+**Hoe kan ik tekst in één zwevend vak zowel links als rechts uitlijnen?**  
+Hiervoor is een geavanceerder tekstlay-outbeheer nodig dat verder gaat dan de basiseigenschappen voor uitlijning.
 
-3. **Wat als mijn PDF meerdere pagina's heeft?**
-   - U kunt een soortgelijke logica op elke pagina toepassen door naar de index ervan te verwijzen in `doc.Pages`.
+**Wat als mijn PDF meerdere pagina's heeft?**  
+U kunt een soortgelijke logica op elke pagina toepassen door naar de index ervan te verwijzen in `doc.Pages`.
 
-4. **Is het mogelijk om afbeeldingen toe te voegen aan een zwevend vak?**
-   - Absoluut! Gebruik de `Image` klasse binnen de `Paragraphs` verzameling van een `FloatingBox`.
+**Is het mogelijk om afbeeldingen toe te voegen aan een zwevend vak?**  
+Absoluut! Gebruik de `Image` klasse binnen de `Paragraphs` verzameling van een `FloatingBox`.
 
-5. **Hoe ga ik om met licenties voor productiegebruik?**
-   - Koop of vraag een tijdelijke licentie aan bij [Aspose](https://purchase.aspose.com/temporary-license/).
+**Hoe ga ik om met licenties voor productiegebruik?**  
+Koop of vraag een tijdelijke licentie aan bij [Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Bronnen
 

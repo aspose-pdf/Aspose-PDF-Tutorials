@@ -162,16 +162,21 @@ Je beheerst nu het extraheren van metadata en het valideren van encryptie met As
 **Volgende stappen:** Overweeg om dieper in te gaan op de mogelijkheden van Aspose.PDF door de officiële [documentatie](https://reference.aspose.com/pdf/java/).
 
 ## FAQ-sectie
-1. **Hoe ga ik om met versleutelde PDF's?**
-   - Als `isEncrypted()` retourneert true, gebruik decoderingsmethoden die door Aspose.PDF worden geleverd om toegang te krijgen tot de inhoud.
-2. **Kan ik metagegevens uit een batch PDF-bestanden halen?**
-   - Ja, u kunt door meerdere bestandspaden heen loopen en dezelfde logica op elk document toepassen.
-3. **Wat moet ik doen als mijn PDF niet als geldig wordt herkend?**
-   - Controleer of het bestandspad correct is en of het een origineel PDF-bestand is.
-4. **Hoe kan ik Aspose.PDF integreren met andere systemen?**
-   - Gebruik de Java API van Aspose.PDF om gegevens te extraheren en gebruik deze informatie vervolgens binnen uw bestaande frameworks of databases.
-5. **Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.PDF?**
-   - Controleer of de bibliotheek correct is ingesteld en of de bestandspaden geldig zijn. Raadpleeg de [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor tips voor probleemoplossing.
+
+**Hoe ga ik om met versleutelde PDF's?**  
+Als `isEncrypted()` retourneert true, gebruik decoderingsmethoden die door Aspose.PDF worden geleverd om toegang te krijgen tot de inhoud.
+
+**Kan ik metagegevens uit een batch PDF-bestanden halen?**  
+Ja, u kunt door meerdere bestandspaden heen loopen en dezelfde logica op elk document toepassen.
+
+**Wat moet ik doen als mijn PDF niet als geldig wordt herkend?**  
+Controleer of het bestandspad correct is en of het een origineel PDF-bestand is.
+
+**Hoe kan ik Aspose.PDF integreren met andere systemen?**  
+Gebruik de Java API van Aspose.PDF om gegevens te extraheren en gebruik deze informatie vervolgens binnen uw bestaande frameworks of databases.
+
+**Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.PDF?**  
+Controleer of de bibliotheek correct is ingesteld en of de bestandspaden geldig zijn. Raadpleeg de [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor tips voor probleemoplossing.
 
 ## Bronnen
 - **Documentatie:** Uitgebreide gidsen op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java)

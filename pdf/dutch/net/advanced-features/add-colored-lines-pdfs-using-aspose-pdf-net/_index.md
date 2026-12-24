@@ -173,16 +173,21 @@ Je hebt nu geleerd hoe je rode, groene en blauwe lijnlagen aan een PDF kunt toev
 **Volgende stappen**Experimenteer met verschillende kleuren en laagconfiguraties om aan je specifieke behoeften te voldoen. Deel je creaties of vraag feedback in de forums!
 
 ## FAQ-sectie
-1. **Hoe voeg ik meerdere lagen tegelijk toe?**
-   - Voeg elke laag afzonderlijk toe binnen dezelfde `page.Layers` lijst zoals hierboven weergegeven.
-2. **Kan ik de dikte van de lijnen veranderen?**
-   - Ja, gebruik `SetLineCap`, `SetLineJoin`, En `SetLineWidth` voor meer controle over het uiterlijk van de lijn.
-3. **Wat moet ik doen als mijn document niet correct wordt opgeslagen?**
-   - Zorg ervoor dat het bestandspad correct is en dat u schrijfrechten hebt. Raadpleeg de Aspose.PDF-documentatie voor tips voor probleemoplossing.
-4. **Zijn er beperkingen aan het gebruik van gekleurde lijnen in PDF's?**
-   - Houd rekening met de compatibiliteit van de PDF-viewer en consistente kleurweergave op alle apparaten.
-5. **Kan ik andere kleuren gebruiken dan rood, groen en blauw?**
-   - Ja, pas de RGB-waarden aan in `SetRGBColorStroke` voor elke gewenste kleur.
+
+**Hoe voeg ik meerdere lagen tegelijk toe?**  
+Voeg elke laag afzonderlijk toe binnen dezelfde `page.Layers` lijst zoals hierboven weergegeven.
+
+**Kan ik de dikte van de lijnen veranderen?**  
+Ja, gebruik `SetLineCap`, `SetLineJoin`, En `SetLineWidth` voor meer controle over het uiterlijk van de lijn.
+
+**Wat moet ik doen als mijn document niet correct wordt opgeslagen?**  
+Zorg ervoor dat het bestandspad correct is en dat u schrijfrechten hebt. Raadpleeg de Aspose.PDF-documentatie voor tips voor probleemoplossing.
+
+**Zijn er beperkingen aan het gebruik van gekleurde lijnen in PDF's?**  
+Houd rekening met de compatibiliteit van de PDF-viewer en consistente kleurweergave op alle apparaten.
+
+**Kan ik andere kleuren gebruiken dan rood, groen en blauw?**  
+Ja, pas de RGB-waarden aan in `SetRGBColorStroke` voor elke gewenste kleur.
 
 ## Aanbevelingen voor trefwoorden
 - "Aspose.PDF voor .NET"

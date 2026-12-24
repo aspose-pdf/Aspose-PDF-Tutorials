@@ -135,20 +135,21 @@ Gefeliciteerd met de implementatie van PDF-samenvoeging met Aspose.PDF voor .NET
 Klaar om deze vaardigheden in de praktijk te brengen? Begin vandaag nog met experimenteren!
 
 ## FAQ-sectie (H2)
-1. **Hoe kan ik een groot aantal PDF-bestanden samenvoegen?**
-   - Verwerk ze in batches of optimaliseer de toegangsrechten tot bestanden.
 
-2. **Kan Aspose.PDF niet-PDF-bestanden samenvoegen?**
-   - Nee, het verwerkt specifiek PDF's. Converteer andere formaten naar PDF voordat u ze verwerkt.
+**Hoe kan ik een groot aantal PDF-bestanden samenvoegen?**  
+Verwerk ze in batches of optimaliseer de toegangsrechten tot bestanden.
 
-3. **Wat als mijn gecombineerde bestand te groot is?**
-   - Overweeg om de uitvoer te comprimeren of op te splitsen in kleinere documenten.
+**Kan Aspose.PDF niet-PDF-bestanden samenvoegen?**  
+Nee, het verwerkt specifiek PDF's. Converteer andere formaten naar PDF voordat u ze verwerkt.
 
-4. **Hoe los ik problemen met bestandspaden in .NET op?**
-   - Controleer de directorypaden nogmaals en zorg ervoor dat ze toegankelijk zijn met de juiste machtigingen.
+**Wat als mijn gecombineerde bestand te groot is?**  
+Overweeg om de uitvoer te comprimeren of op te splitsen in kleinere documenten.
 
-5. **Is Aspose.PDF compatibel met alle versies van .NET?**
-   - Ja, het ondersteunt verschillende .NET Frameworks en Core-versies.
+**Hoe los ik problemen met bestandspaden in .NET op?**  
+Controleer de directorypaden nogmaals en zorg ervoor dat ze toegankelijk zijn met de juiste machtigingen.
+
+**Is Aspose.PDF compatibel met alle versies van .NET?**  
+Ja, het ondersteunt verschillende .NET Frameworks en Core-versies.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

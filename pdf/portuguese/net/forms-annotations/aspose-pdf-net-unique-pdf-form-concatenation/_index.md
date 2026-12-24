@@ -138,20 +138,20 @@ Como próximo passo, explore recursos mais avançados do Aspose.PDF para .NET e 
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com nomes de campos duplicados em formulários PDF?**
-   - Usar `PdfFileEditor` com `KeepFieldsUnique = true`.
+**Como lidar com nomes de campos duplicados em formulários PDF?**  
+Usar `PdfFileEditor` com `KeepFieldsUnique = true`.
 
-2. **O Aspose.PDF para .NET pode concatenar mais de dois arquivos PDF de uma só vez?**
-   - Sim, passando uma série de caminhos de arquivo para o `Concatenate` método.
+**O Aspose.PDF para .NET pode concatenar mais de dois arquivos PDF de uma só vez?**  
+Sim, passando uma série de caminhos de arquivo para o `Concatenate` método.
 
-3. **que acontece se eu tiver um problema de memória ao processar PDFs grandes?**
-   - Otimize o uso de recursos e considere dividir as tarefas em lotes menores.
+**que acontece se eu tiver um problema de memória ao processar PDFs grandes?**  
+Otimize o uso de recursos e considere dividir as tarefas em lotes menores.
 
-4. **Há suporte para caracteres não latinos em nomes de campos ao usar Aspose.PDF?**
-   - Sim, o Aspose.PDF suporta caracteres Unicode.
+**Há suporte para caracteres não latinos em nomes de campos ao usar Aspose.PDF?**  
+Sim, o Aspose.PDF suporta caracteres Unicode.
 
-5. **Como posso automatizar a concatenação de formulários PDF em um pipeline de CI/CD?**
-   - Integre o Aspose.PDF para .NET com seus scripts de compilação para agilizar o processo.
+**Como posso automatizar a concatenação de formulários PDF em um pipeline de CI/CD?**  
+Integre o Aspose.PDF para .NET com seus scripts de compilação para agilizar o processo.
 
 ## Recursos
 

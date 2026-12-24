@@ -134,16 +134,21 @@ Artık Aspose.PDF for .NET kullanarak PDF dosyalarından yer imlerini nasıl ç�
 Aspose.PDF'in düzenleme veya yer imi ekleme gibi diğer özelliklerini keşfedin ve gelişmiş iş akışı otomasyonu için çözümünüzü daha büyük sistemlere entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **PDF'de yer imi nedir?**
-   - Yer imi, PDF belgesinin belirli bölümlerine etkileşimli bir bağlantı görevi görür.
-2. **Şifrelenmiş PDF'lerden yer imlerini çıkarabilir miyim?**
-   - Evet, ancak uygun izinlere veya şifre çözme anahtarına ihtiyacınız olacak.
-3. **Çıkarım sırasında oluşan hataları nasıl düzeltebilirim?**
-   - Try-catch bloklarını uygulayın ve hata kodları ve işleme teknikleri için Aspose.PDF'nin belgelerini kontrol edin.
-4. **Mevcut yer imlerini değiştirmek mümkün müdür?**
-   - Kesinlikle! Kullan `EditBookmark` PdfBookmarkEditor sınıfında bulunan yöntemler.
-5. **Aspose.PDF birden fazla PDF'nin toplu işlenmesini sağlayabilir mi?**
-   - Evet, bir dosya dizininde dolaşabilir ve çıkarma mantığını her belgeye uygulayabilirsiniz.
+
+**PDF'de yer imi nedir?**  
+Yer imi, PDF belgesinin belirli bölümlerine etkileşimli bir bağlantı görevi görür.
+
+**Şifrelenmiş PDF'lerden yer imlerini çıkarabilir miyim?**  
+Evet, ancak uygun izinlere veya şifre çözme anahtarına ihtiyacınız olacak.
+
+**Çıkarım sırasında oluşan hataları nasıl düzeltebilirim?**  
+Try-catch bloklarını uygulayın ve hata kodları ve işleme teknikleri için Aspose.PDF'nin belgelerini kontrol edin.
+
+**Mevcut yer imlerini değiştirmek mümkün müdür?**  
+Kesinlikle! Kullan `EditBookmark` PdfBookmarkEditor sınıfında bulunan yöntemler.
+
+**Aspose.PDF birden fazla PDF'nin toplu işlenmesini sağlayabilir mi?**  
+Evet, bir dosya dizininde dolaşabilir ve çıkarma mantığını her belgeye uygulayabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

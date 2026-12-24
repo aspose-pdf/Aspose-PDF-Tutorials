@@ -123,16 +123,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar och konfigurerar
 Redo att ta dina PDF-hanteringsfärdigheter till nästa nivå? Försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora datamängder i en PDF-tabell?**
-   - Överväg att dela upp data i bitar och bearbeta dem iterativt för att bibehålla prestandan.
-2. **Kan Aspose.PDF dynamiskt justera textstorleken i celler?**
-   - Ja, genom att ställa in `AutoFitRows = true` på din `Table` objekt.
-3. **Är det möjligt att sammanfoga celler i en PDF-tabell?**
-   - Absolut! Använd `Row.Cells.Merge()` metod för att kombinera intilliggande celler efter behov.
-4. **Vad ska jag göra om min tabell inte får plats på en sida?**
-   - Justera kolumnbredder eller dela upp tabellen över flera sidor genom att lägga till nya tabeller på efterföljande sidor.
-5. **Var kan jag hitta ytterligare dokumentation och support för Aspose.PDF?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och använd deras [Supportforum](https://forum.aspose.com/c/pdf/10) för hjälp.
+
+**Hur hanterar jag stora datamängder i en PDF-tabell?**  
+Överväg att dela upp data i bitar och bearbeta dem iterativt för att bibehålla prestandan.
+
+**Kan Aspose.PDF dynamiskt justera textstorleken i celler?**  
+Ja, genom att ställa in `AutoFitRows = true` på din `Table` objekt.
+
+**Är det möjligt att sammanfoga celler i en PDF-tabell?**  
+Absolut! Använd `Row.Cells.Merge()` metod för att kombinera intilliggande celler efter behov.
+
+**Vad ska jag göra om min tabell inte får plats på en sida?**  
+Justera kolumnbredder eller dela upp tabellen över flera sidor genom att lägga till nya tabeller på efterföljande sidor.
+
+**Var kan jag hitta ytterligare dokumentation och support för Aspose.PDF?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och använd deras [Supportforum](https://forum.aspose.com/c/pdf/10) för hjälp.
 
 ## Resurser
 - **Dokumentation**: https://reference.aspose.com/pdf/net/

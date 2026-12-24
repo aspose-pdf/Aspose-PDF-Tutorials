@@ -104,20 +104,21 @@ Att uppdatera PDF-länkar med Aspose.PDF för .NET förenklar dokumenthanteringe
 För vidare utforskning kan du experimentera med andra funktioner som erbjuds av Aspose.PDF, till exempel att lägga till anteckningar eller manipulera PDF-innehåll programmatiskt.
 
 ## FAQ-sektion
-1. **Vilket är det bästa sättet att hantera flera länkar i ett enda dokument?**
-   - Iterera igenom alla anteckningar på varje sida med hjälp av loopar för att effektivt komma åt och ändra flera länkar.
 
-2. **Kan jag även uppdatera externa hyperlänkar?**
-   - Ja, Aspose.PDF stöder uppdatering av både interna och externa hyperlänkar i dina dokument.
+**Vilket är det bästa sättet att hantera flera länkar i ett enda dokument?**  
+Iterera igenom alla anteckningar på varje sida med hjälp av loopar för att effektivt komma åt och ändra flera länkar.
 
-3. **Hur felsöker jag länkuppdateringar som inte fungerar?**
-   - Se till att dokumentstrukturen är korrekt åtkommen och att sidnumren är korrekta i din kodlogik.
+**Kan jag även uppdatera externa hyperlänkar?**  
+Ja, Aspose.PDF stöder uppdatering av både interna och externa hyperlänkar i dina dokument.
 
-4. **Vad händer om min PDF innehåller kapslade anteckningar?**
-   - Navigera försiktigt genom annoteringslagren med hjälp av Aspose.PDF:s metoder för att nå önskat länkobjekt.
+**Hur felsöker jag länkuppdateringar som inte fungerar?**  
+Se till att dokumentstrukturen är korrekt åtkommen och att sidnumren är korrekta i din kodlogik.
 
-5. **Kan jag använda det här biblioteket med ASP.NET-applikationer?**
-   - Absolut! Aspose.PDF för .NET är kompatibelt med olika .NET-miljöer, inklusive ASP.NET-projekt.
+**Vad händer om min PDF innehåller kapslade anteckningar?**  
+Navigera försiktigt genom annoteringslagren med hjälp av Aspose.PDF:s metoder för att nå önskat länkobjekt.
+
+**Kan jag använda det här biblioteket med ASP.NET-applikationer?**  
+Absolut! Aspose.PDF för .NET är kompatibelt med olika .NET-miljöer, inklusive ASP.NET-projekt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

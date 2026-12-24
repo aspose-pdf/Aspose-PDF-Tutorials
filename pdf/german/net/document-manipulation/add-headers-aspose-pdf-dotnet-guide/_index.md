@@ -154,16 +154,20 @@ Als Nächstes können Sie Wasserzeichen oder andere Stempel hinzufügen, um Ihre
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Es handelt sich um eine Bibliothek zum Erstellen, Ändern und Rendern von PDF-Dateien in .NET-Anwendungen.
-2. **Kann ich nur bestimmten Seiten Kopfzeilen hinzufügen?**
-   - Ja, passen Sie die Schleife im Implementierungshandbuch an, um bestimmte Seitenzahlen statt aller Seiten anzusprechen.
-3. **Wie ändere ich den Kopfzeilentext dynamisch?**
-   - Ändern Sie die `TextStamp` Initialisierung mit einer Variablen oder Funktion, die die gewünschte Zeichenfolge zurückgibt.
-4. **Was ist, wenn mein PDF-Dokument passwortgeschützt ist?**
-   - Verwenden Sie die Entschlüsselungsfunktionen von Aspose.PDF, bevor Sie Kopfzeilen hinzufügen, wie in der Dokumentation gezeigt.
-5. **Kann ich Überschriften Bilder statt Text hinzufügen?**
-   - Absolut! Verwenden `ImageStamp` um Bilder auf Ihre PDF-Seiten zu legen.
+**Was ist Aspose.PDF für .NET?**  
+Es handelt sich um eine Bibliothek zum Erstellen, Ändern und Rendern von PDF-Dateien in .NET-Anwendungen.
+
+**Kann ich nur bestimmten Seiten Kopfzeilen hinzufügen?**  
+Ja, passen Sie die Schleife im Implementierungshandbuch an, um bestimmte Seitenzahlen statt aller Seiten anzusprechen.
+
+**Wie ändere ich den Kopfzeilentext dynamisch?**  
+Ändern Sie die `TextStamp` Initialisierung mit einer Variablen oder Funktion, die die gewünschte Zeichenfolge zurückgibt.
+
+**Was ist, wenn mein PDF-Dokument passwortgeschützt ist?**  
+Verwenden Sie die Entschlüsselungsfunktionen von Aspose.PDF, bevor Sie Kopfzeilen hinzufügen, wie in der Dokumentation gezeigt.
+
+**Kann ich Überschriften Bilder statt Text hinzufügen?**  
+Absolut! Verwenden `ImageStamp` um Bilder auf Ihre PDF-Seiten zu legen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

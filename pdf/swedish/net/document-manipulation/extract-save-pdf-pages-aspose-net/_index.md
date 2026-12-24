@@ -124,20 +124,20 @@ Redo att ta dig an mer avancerade PDF-manipulationer? Överväg att fördjupa di
 
 ## FAQ-sektion
 
-1. **Hur säkerställer jag att mina extraherade sidor håller hög kvalitet?**
-   - Använd Aspose.PDFs inbyggda inställningar för att bibehålla bild- och textkvalitet under extrahering.
+**Hur säkerställer jag att mina extraherade sidor håller hög kvalitet?**  
+Använd Aspose.PDFs inbyggda inställningar för att bibehålla bild- och textkvalitet under extrahering.
 
-2. **Kan jag extrahera flera sidor samtidigt?**
-   - Ja, genom att justera looplogiken i ditt kodavsnitt.
+**Kan jag extrahera flera sidor samtidigt?**  
+Ja, genom att justera looplogiken i ditt kodavsnitt.
 
-3. **Finns det en gräns för PDF-filstorleken för extrahering?**
-   - Även om det inte finns några strikta gränser kan prestandan variera med mycket stora filer.
+**Finns det en gräns för PDF-filstorleken för extrahering?**  
+Även om det inte finns några strikta gränser kan prestandan variera med mycket stora filer.
 
-4. **Hur hanterar jag krypterade PDF-filer?**
-   - Använd Aspose.PDFs dekrypteringsmetoder för att komma åt säkra sidor före extrahering.
+**Hur hanterar jag krypterade PDF-filer?**  
+Använd Aspose.PDFs dekrypteringsmetoder för att komma åt säkra sidor före extrahering.
 
-5. **Vad händer om sidnumret överstiger dokumentets längd?**
-   - Implementera felhantering för att på ett smidigt sätt fånga och hantera indexundantag utanför intervallet.
+**Vad händer om sidnumret överstiger dokumentets längd?**  
+Implementera felhantering för att på ett smidigt sätt fånga och hantera indexundantag utanför intervallet.
 
 Genom att förstå dessa aspekter kan du ytterligare förbättra dina PDF-hanteringsförmågor med självförtroende.
 

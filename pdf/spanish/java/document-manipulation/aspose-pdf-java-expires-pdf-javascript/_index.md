@@ -108,16 +108,22 @@ Seguir las mejores prácticas para la gestión de memoria de Java ayudará a man
 En este tutorial, exploramos cómo agregar una fecha de caducidad a archivos PDF con Aspose.PDF para Java. Esta función es esencial para gestionar la validez de los documentos en diversos contextos profesionales. 
 Para mejorar aún más sus habilidades, considere explorar las funcionalidades adicionales de Aspose.PDF, como las firmas digitales o la capacidad de rellenar formularios. Le animamos a experimentar con estas funciones e integrarlas en sus proyectos.
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito de establecer una fecha de vencimiento en un PDF?**
-   - Para controlar la validez del documento y garantizar que solo se utilice dentro de un período de tiempo específico.
-2. **¿Puedo utilizar Aspose.PDF gratis?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar sus funciones.
-3. **¿Cómo manejo los errores de JavaScript en el PDF?**
-   - Verifique la sintaxis de su script y pruébelo exhaustivamente antes de incrustarlo en el PDF.
-4. **¿Es posible establecer diferentes fechas de vencimiento para múltiples documentos?**
-   - Por supuesto. Personaliza la lógica de JavaScript para cada documento según sea necesario.
-5. **¿Qué pasa si mi organización requiere una licencia a largo plazo?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para explorar opciones de licencia adecuadas a las necesidades del negocio.
+
+**¿Cuál es el propósito de establecer una fecha de vencimiento en un PDF?**  
+Para controlar la validez del documento y garantizar que solo se utilice dentro de un período de tiempo específico.
+
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Sí, puedes comenzar con una prueba gratuita para explorar sus funciones.
+
+**¿Cómo manejo los errores de JavaScript en el PDF?**  
+Verifique la sintaxis de su script y pruébelo exhaustivamente antes de incrustarlo en el PDF.
+
+**¿Es posible establecer diferentes fechas de vencimiento para múltiples documentos?**  
+Por supuesto. Personaliza la lógica de JavaScript para cada documento según sea necesario.
+
+**¿Qué pasa si mi organización requiere una licencia a largo plazo?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para explorar opciones de licencia adecuadas a las necesidades del negocio.
+
 ## Recursos
 - **Documentación**: Profundice en las capacidades de Aspose.PDF en [Documentación de Aspose](https://reference.aspose.com/pdf/java/).
 - **Descargar**: Obtenga la última versión de Aspose.PDF desde [aquí](https://releases.aspose.com/pdf/java/).

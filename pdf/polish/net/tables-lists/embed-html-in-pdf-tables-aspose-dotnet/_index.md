@@ -179,20 +179,20 @@ kolejnych krokach rozważ eksplorację innych funkcji Aspose.PDF i zintegrowanie
 
 ## Sekcja FAQ
 
-1. **Jak mogę się upewnić, że mój kod HTML jest zgodny z Aspose.PDF?**
-   - Używaj poprawnie sformatowanego kodu HTML i najpierw przetestuj go przy użyciu prostych tagów.
+**Jak mogę się upewnić, że mój kod HTML jest zgodny z Aspose.PDF?**  
+Używaj poprawnie sformatowanego kodu HTML i najpierw przetestuj go przy użyciu prostych tagów.
 
-2. **Czy mogę użyć tej metody w aplikacji internetowej?**
-   - Tak, zintegruj go z aplikacjami ASP.NET, odpowiednio dostosowując ścieżki i konfiguracje.
+**Czy mogę użyć tej metody w aplikacji internetowej?**  
+Tak, zintegruj go z aplikacjami ASP.NET, odpowiednio dostosowując ścieżki i konfiguracje.
 
-3. **Jakie są ograniczenia rozmiaru tabeli i ilości danych?**
-   - Wydajność może się różnić w zależności od zasobów systemowych. Optymalizuj DataTable według potrzeb.
+**Jakie są ograniczenia rozmiaru tabeli i ilości danych?**  
+Wydajność może się różnić w zależności od zasobów systemowych. Optymalizuj DataTable według potrzeb.
 
-4. **Jak radzić sobie z błędami podczas generowania pliku PDF?**
-   - Wdrażaj bloki try-catch wokół operacji krytycznych, aby sprawnie zarządzać wyjątkami.
+**Jak radzić sobie z błędami podczas generowania pliku PDF?**  
+Wdrażaj bloki try-catch wokół operacji krytycznych, aby sprawnie zarządzać wyjątkami.
 
-5. **Czy Aspose.PDF może generować inne formaty dokumentów z zawartością HTML?**
-   - Tak, zapoznaj się z dodatkowymi funkcjami, takimi jak konwersja stron HTML bezpośrednio do plików PDF lub innych obsługiwanych formatów.
+**Czy Aspose.PDF może generować inne formaty dokumentów z zawartością HTML?**  
+Tak, zapoznaj się z dodatkowymi funkcjami, takimi jak konwersja stron HTML bezpośrednio do plików PDF lub innych obsługiwanych formatów.
 
 ## Zasoby
 

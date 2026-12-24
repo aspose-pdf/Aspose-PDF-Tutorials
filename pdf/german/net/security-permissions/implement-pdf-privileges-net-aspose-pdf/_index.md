@@ -149,16 +149,20 @@ Entdecken Sie weitere Funktionen von Aspose.PDF in der [offizielle Dokumentation
 
 ## FAQ-Bereich
 
-1. **Was passiert, wenn bei der Verschlüsselung ein Fehler auftritt?**
-   - Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und dass Sie über die Berechtigung zum Lesen/Schreiben von Dateien verfügen.
-2. **Kann ich die Berechtigungen nach der Verschlüsselung einer PDF-Datei ändern?**
-   - Ja, verschlüsseln Sie das Dokument mit neuen Berechtigungseinstellungen erneut.
-3. **Wie wähle ich den richtigen Verschlüsselungsalgorithmus aus?**
-   - AES 128-Bit ist im Allgemeinen für die meisten Anforderungen ausreichend, bei der Verarbeitung hochsensibler Daten sollten Sie jedoch stärkere Algorithmen in Betracht ziehen.
-4. **Gibt es Unterstützung für andere Programmiersprachen?**
-   - Aspose.PDF unterstützt mehrere Sprachen, darunter Java und C++.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?**
-   - Überprüfen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) oder Community-Foren.
+**Was passiert, wenn bei der Verschlüsselung ein Fehler auftritt?**  
+Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und dass Sie über die Berechtigung zum Lesen/Schreiben von Dateien verfügen.
+
+**Kann ich die Berechtigungen nach der Verschlüsselung einer PDF-Datei ändern?**  
+Ja, verschlüsseln Sie das Dokument mit neuen Berechtigungseinstellungen erneut.
+
+**Wie wähle ich den richtigen Verschlüsselungsalgorithmus aus?**  
+AES 128-Bit ist im Allgemeinen für die meisten Anforderungen ausreichend, bei der Verarbeitung hochsensibler Daten sollten Sie jedoch stärkere Algorithmen in Betracht ziehen.
+
+**Gibt es Unterstützung für andere Programmiersprachen?**  
+Aspose.PDF unterstützt mehrere Sprachen, darunter Java und C++.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?**  
+Überprüfen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) oder Community-Foren.
 
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitungen unter [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -158,16 +158,20 @@ Sie haben nun die Einrichtung einer eingebetteten Ressourcenlizenz für Aspose.P
 
 ## FAQ-Bereich
 
-1. **Was ist, wenn meine Lizenzdatei nicht erkannt wird?**
-   - Stellen Sie sicher, dass es richtig eingebettet ist und die Pfade korrekt sind.
-2. **Kann ich eine Testlizenz für die Produktion verwenden?**
-   - Nein, erwerben Sie eine kommerzielle Lizenz für den Produktionseinsatz.
-3. **Wie behebe ich Lizenzprobleme?**
-   - Überprüfen Sie die Namespace-Konsistenz Ihres Projekts und stellen Sie sicher, dass die Ressource auf „Eingebettete Ressource“ eingestellt ist.
-4. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Ja, besuchen Sie die Support-Foren von Aspose oder wenden Sie sich an den Kundendienst.
-5. **Kann ich mehrere Lizenzen in eine Anwendung einbetten?**
-   - Sie können für verschiedene Komponenten unterschiedliche Lizenzdateien verwalten, normalerweise reicht jedoch eine pro Komponente aus.
+**Was ist, wenn meine Lizenzdatei nicht erkannt wird?**  
+Stellen Sie sicher, dass es richtig eingebettet ist und die Pfade korrekt sind.
+
+**Kann ich eine Testlizenz für die Produktion verwenden?**  
+Nein, erwerben Sie eine kommerzielle Lizenz für den Produktionseinsatz.
+
+**Wie behebe ich Lizenzprobleme?**  
+Überprüfen Sie die Namespace-Konsistenz Ihres Projekts und stellen Sie sicher, dass die Ressource auf „Eingebettete Ressource“ eingestellt ist.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Ja, besuchen Sie die Support-Foren von Aspose oder wenden Sie sich an den Kundendienst.
+
+**Kann ich mehrere Lizenzen in eine Anwendung einbetten?**  
+Sie können für verschiedene Komponenten unterschiedliche Lizenzdateien verwalten, normalerweise reicht jedoch eine pro Komponente aus.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

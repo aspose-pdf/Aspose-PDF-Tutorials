@@ -151,20 +151,20 @@ public class PDFHandler {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF？**
-   - Aspose.PDF for Java 是一個函式庫，可讓開發人員在 Java 應用程式內建立、操作和轉換 PDF 檔案。
+**什麼是 Aspose.PDF？**  
+Aspose.PDF for Java 是一個函式庫，可讓開發人員在 Java 應用程式內建立、操作和轉換 PDF 檔案。
 
-2. **如何處理 Aspose.PDF 中的授權？**
-   - 您可以申請臨時許可證或通過 [購買門戶](https://purchase。aspose.com/buy).
+**如何處理 Aspose.PDF 中的授權？**  
+您可以申請臨時許可證或通過 [購買門戶](https://purchase。aspose.com/buy).
 
-3. **我可以一次處理多個頁面嗎？**
-   - 是的，您可以遍歷每個頁面並以類似於我們處理第一頁的方式存取註釋。
+**我可以一次處理多個頁面嗎？**  
+是的，您可以遍歷每個頁面並以類似於我們處理第一頁的方式存取註釋。
 
-4. **Aspose.PDF Java 是開源的嗎？**
-   - 不，它是一個商業圖書館，提供免費試用以供評估。
+**Aspose.PDF Java 是開源的嗎？**  
+不，它是一個商業圖書館，提供免費試用以供評估。
 
-5. **我該如何對 Aspose.PDF 做出貢獻或回報問題？**
-   - 如需支援和回饋，請訪問 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
+**我該如何對 Aspose.PDF 做出貢獻或回報問題？**  
+如需支援和回饋，請訪問 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
 
 ## 資源
 

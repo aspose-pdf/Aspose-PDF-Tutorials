@@ -158,20 +158,20 @@ Poznaj bardziej zaawansowane funkcje programu Aspose.PDF, takie jak dodawanie ob
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że moje pliki PDF będą w pełni dostępne?**
-   - Stosuj szeroko rozumiane tagowanie oraz definiuj język i tytuły, aby zapewnić lepszą dostępność.
+**Jak mogę mieć pewność, że moje pliki PDF będą w pełni dostępne?**  
+Stosuj szeroko rozumiane tagowanie oraz definiuj język i tytuły, aby zapewnić lepszą dostępność.
 
-2. **Czy mogę używać Aspose.PDF w aplikacjach komercyjnych?**
-   - Tak, po zakupieniu licencji lub uzyskaniu licencji tymczasowej w celu oceny.
+**Czy mogę używać Aspose.PDF w aplikacjach komercyjnych?**  
+Tak, po zakupieniu licencji lub uzyskaniu licencji tymczasowej w celu oceny.
 
-3. **Co zrobić, jeśli mój dokument nie otwiera się prawidłowo?**
-   - Sprawdź ścieżkę pliku i upewnij się, że środowisko jest skonfigurowane prawidłowo.
+**Co zrobić, jeśli mój dokument nie otwiera się prawidłowo?**  
+Sprawdź ścieżkę pliku i upewnij się, że środowisko jest skonfigurowane prawidłowo.
 
-4. **Jak mogę dodawać obrazy do plików PDF?**
-   - Używać `Page` obiekty z Aspose.PDF do wstawiania obrazków.
+**Jak mogę dodawać obrazy do plików PDF?**  
+Używać `Page` obiekty z Aspose.PDF do wstawiania obrazków.
 
-5. **Czy istnieje społeczność lub wsparcie dla Aspose.PDF?**
-   - Tak, odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) w celu uzyskania pomocy i dyskusji.
+**Czy istnieje społeczność lub wsparcie dla Aspose.PDF?**  
+Tak, odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) w celu uzyskania pomocy i dyskusji.
 
 ## Zasoby
 

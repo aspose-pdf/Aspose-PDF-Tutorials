@@ -153,16 +153,21 @@ Ya dominas el arte de añadir sellos de página a tus documentos PDF con Aspose.
 - Explora otras funcionalidades como anotaciones de texto o rellenar formularios.
 
 ## Preguntas frecuentes
-1. **¿Qué pasa si mi sello aparece borroso?**
-   - Asegúrese de que el PDF de origen tenga alta resolución para mayor claridad.
-2. **¿Puedo utilizar esta función en una aplicación web?**
-   - Sí, Aspose.PDF admite aplicaciones Java del lado del servidor.
-3. **¿Cómo manejo varias páginas?**
-   - Utilice bucles para aplicar sellos en varias páginas según sea necesario.
-4. **¿Hay soporte para caracteres no ingleses?**
-   - Aspose.PDF es totalmente compatible con Unicode, lo que garantiza la compatibilidad con varios conjuntos de caracteres.
-5. **¿Cuales son los costos de licencia?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) Para detalles de precios.
+
+**¿Qué pasa si mi sello aparece borroso?**  
+Asegúrese de que el PDF de origen tenga alta resolución para mayor claridad.
+
+**¿Puedo utilizar esta función en una aplicación web?**  
+Sí, Aspose.PDF admite aplicaciones Java del lado del servidor.
+
+**¿Cómo manejo varias páginas?**  
+Utilice bucles para aplicar sellos en varias páginas según sea necesario.
+
+**¿Hay soporte para caracteres no ingleses?**  
+Aspose.PDF es totalmente compatible con Unicode, lo que garantiza la compatibilidad con varios conjuntos de caracteres.
+
+**¿Cuales son los costos de licencia?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) Para detalles de precios.
 
 ## Recursos
 Para obtener más información y herramientas, consulte:

@@ -153,20 +153,20 @@ pdfEditor.MakeNUp(inputStream, outputStream, columns, rows);
 
 ## 常見問題部分
 
-1. **什麼是 N-Up 頁面佈局？**
-   - 將多個 PDF 頁面以網格格式排列在單一頁面上的方法，通常用於節省空間或建立摘要文件。
-   
-2. **我可以將 Aspose.PDF 與其他程式語言一起使用嗎？**
-   - 是的，Aspose.PDF 支援多種語言，包括 Java 和 Python。
+**什麼是 N-Up 頁面佈局？**  
+將多個 PDF 頁面以網格格式排列在單一頁面上的方法，通常用於節省空間或建立摘要文件。
 
-3. **如何解決流錯誤？**
-   - 確保流正確開啟並且檔案路徑準確。如果問題仍然存在，請檢查檔案權限。
+**我可以將 Aspose.PDF 與其他程式語言一起使用嗎？**  
+是的，Aspose.PDF 支援多種語言，包括 Java 和 Python。
 
-4. **N-Up 轉換的頁數有限制嗎？**
-   - 此限制取決於記憶體限制；確保高效處理大型文件。
+**如何解決流錯誤？**  
+確保流正確開啟並且檔案路徑準確。如果問題仍然存在，請檢查檔案權限。
 
-5. **在哪裡可以找到更多使用 Aspose.PDF 的範例？**
-   - 訪問 [Aspose GitHub 儲存庫](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) 以獲取程式碼範例和教程。
+**N-Up 轉換的頁數有限制嗎？**  
+此限制取決於記憶體限制；確保高效處理大型文件。
+
+**在哪裡可以找到更多使用 Aspose.PDF 的範例？**  
+訪問 [Aspose GitHub 儲存庫](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) 以獲取程式碼範例和教程。
 
 ## 資源
 

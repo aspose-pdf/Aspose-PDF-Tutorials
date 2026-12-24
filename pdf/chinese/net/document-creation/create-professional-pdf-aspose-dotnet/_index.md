@@ -179,20 +179,21 @@ Aspose.PDF for .NET 提供多种应用程序：
 - 考虑将 Aspose.PDF 集成到更大的工作流程或应用程序中，以实现自动化文档处理。
 
 ## 常见问题解答部分
-1. **如何为 Aspose.PDF 设置试用许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时许可证，该许可证允许您在评估期间完全访问所有功能。
 
-2. **我可以在我的应用程序中动态更改页面大小吗？**
-   - 是的，您可以使用为每个页面设置不同的尺寸 `PageInfo.Width` 和 `PageInfo。Height`.
+**如何为 Aspose.PDF 设置试用许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时许可证，该许可证允许您在评估期间完全访问所有功能。
 
-3. **设置边距时有哪些常见问题？**
-   - 确保边距值不超过页面宽度或高度的一半，以避免内容被剪切。
+**我可以在我的应用程序中动态更改页面大小吗？**  
+是的，您可以使用为每个页面设置不同的尺寸 `PageInfo.Width` 和 `PageInfo。Height`.
 
-4. **如何高效地处理大型 PDF 文件？**
-   - 使用流进行读写，并在使用后及时处理对象以释放内存。
+**设置边距时有哪些常见问题？**  
+确保边距值不超过页面宽度或高度的一半，以避免内容被剪切。
 
-5. **在哪里可以找到更多使用 Aspose.PDF 的示例？**
-   - 这 [Aspose.PDF文档](https://reference.aspose.com/pdf/net/) 提供大量代码示例和指南。
+**如何高效地处理大型 PDF 文件？**  
+使用流进行读写，并在使用后及时处理对象以释放内存。
+
+**在哪里可以找到更多使用 Aspose.PDF 的示例？**  
+这 [Aspose.PDF文档](https://reference.aspose.com/pdf/net/) 提供大量代码示例和指南。
 
 ## 资源
 - **文档**： [Aspose.PDF for .NET 文档](https://reference.aspose.com/pdf/net/)

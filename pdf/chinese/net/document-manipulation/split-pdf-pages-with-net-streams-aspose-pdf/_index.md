@@ -125,20 +125,20 @@ PdfFileEditor pdfEditor = new PdfFileEditor();
 
 ## 常见问题解答部分
 
-1. **如何处理 PDF 拆分过程中的错误？**
-   - 确保所有流都得到正确管理，并在关键操作周围使用 try-catch 块。
+**如何处理 PDF 拆分过程中的错误？**  
+确保所有流都得到正确管理，并在关键操作周围使用 try-catch 块。
 
-2. **我可以从不同的页面开始将 PDF 拆分为多个文件吗？**
-   - 是的，通过使用 PdfFileEditor 的 `SplitToPages` 具有特定页面范围的方法。
+**我可以从不同的页面开始将 PDF 拆分为多个文件吗？**  
+是的，通过使用 PdfFileEditor 的 `SplitToPages` 具有特定页面范围的方法。
 
-3. **一次操作最多可以处理多少页？**
-   - Aspose.PDF for .NET 可以有效地管理大型文档；但是，需要监控极大文件的内存使用情况。
+**一次操作最多可以处理多少页？**  
+Aspose.PDF for .NET 可以有效地管理大型文档；但是，需要监控极大文件的内存使用情况。
 
-4. **如何获得延长测试的临时许可证？**
-   - 访问 Aspose 网站并通过其购买门户申请临时许可证。
+**如何获得延长测试的临时许可证？**  
+访问 Aspose 网站并通过其购买门户申请临时许可证。
 
-5. **在哪里可以找到有关 PDF 操作的更多示例和文档？**
-   - 官方 Aspose.PDF 文档提供了全面的指南和代码示例： [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)
+**在哪里可以找到有关 PDF 操作的更多示例和文档？**  
+官方 Aspose.PDF 文档提供了全面的指南和代码示例： [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)
 
 ## 资源
 

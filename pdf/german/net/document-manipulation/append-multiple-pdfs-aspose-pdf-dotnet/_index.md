@@ -141,20 +141,20 @@ Sind Sie bereit, Ihre PDF-Zusammenführungsaufgaben selbst in die Hand zu nehmen
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine leistungsstarke Bibliothek zum Erstellen, Bearbeiten und Manipulieren von PDF-Dateien in .NET-Anwendungen.
+**Was ist Aspose.PDF für .NET?**  
+Eine leistungsstarke Bibliothek zum Erstellen, Bearbeiten und Manipulieren von PDF-Dateien in .NET-Anwendungen.
 
-2. **Wie füge ich mit Aspose.PDF PDFs mit bestimmten Seitenbereichen zusammen?**
-   - Verwenden Sie die `Append` Methode und geben Sie die Start- und Endseiten an, die Sie einschließen möchten.
+**Wie füge ich mit Aspose.PDF PDFs mit bestimmten Seitenbereichen zusammen?**  
+Verwenden Sie die `Append` Methode und geben Sie die Start- und Endseiten an, die Sie einschließen möchten.
 
-3. **Kann ich mehr als zwei PDF-Dateien gleichzeitig zusammenführen?**
-   - Ja, definieren Sie zusätzliche Pfade in der `sourceFiles` Array nach Bedarf.
+**Kann ich mehr als zwei PDF-Dateien gleichzeitig zusammenführen?**  
+Ja, definieren Sie zusätzliche Pfade in der `sourceFiles` Array nach Bedarf.
 
-4. **Was soll ich tun, wenn der Zusammenführungsprozess fehlschlägt?**
-   - Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass Aspose.PDF korrekt installiert und lizenziert ist.
+**Was soll ich tun, wenn der Zusammenführungsprozess fehlschlägt?**  
+Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass Aspose.PDF korrekt installiert und lizenziert ist.
 
-5. **Gibt es Beschränkungen hinsichtlich der Anzahl der PDFs, die zusammengeführt werden können?**
-   - Die Hauptbeschränkung ist der Systemspeicher. Ansonsten können Sie innerhalb praktischer Grenzen so viele Dateien wie nötig zusammenführen.
+**Gibt es Beschränkungen hinsichtlich der Anzahl der PDFs, die zusammengeführt werden können?**  
+Die Hauptbeschränkung ist der Systemspeicher. Ansonsten können Sie innerhalb praktischer Grenzen so viele Dateien wie nötig zusammenführen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -158,20 +158,20 @@ Ready to put this knowledge into practice? Dive deeper by exploring the [Aspose.
 
 ## FAQ Section
 
-1. **What is N-Up page layout?**
-   - A method of arranging multiple PDF pages in a grid format on a single page, often used to save space or create summary documents.
-   
-2. **Can I use Aspose.PDF with other programming languages?**
-   - Yes, Aspose.PDF supports various languages including Java and Python.
+**What is N-Up page layout?**  
+A method of arranging multiple PDF pages in a grid format on a single page, often used to save space or create summary documents.
 
-3. **How do I troubleshoot stream errors?**
-   - Ensure streams are opened correctly and file paths are accurate. Check file permissions if issues persist.
+**Can I use Aspose.PDF with other programming languages?**  
+Yes, Aspose.PDF supports various languages including Java and Python.
 
-4. **Is there a limit on the number of pages in N-Up transformation?**
-   - The limit depends on memory constraints; ensure efficient handling for large documents.
+**How do I troubleshoot stream errors?**  
+Ensure streams are opened correctly and file paths are accurate. Check file permissions if issues persist.
 
-5. **Where can I find more examples of using Aspose.PDF?**
-   - Visit the [Aspose GitHub repository](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) for code samples and tutorials.
+**Is there a limit on the number of pages in N-Up transformation?**  
+The limit depends on memory constraints; ensure efficient handling for large documents.
+
+**Where can I find more examples of using Aspose.PDF?**  
+Visit the [Aspose GitHub repository](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) for code samples and tutorials.
 
 ## Resources
 

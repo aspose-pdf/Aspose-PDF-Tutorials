@@ -198,20 +198,20 @@ Nächste Schritte:
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager, die .NET-CLI oder die Paket-Manager-Konsole wie oben beschrieben.
+**Wie installiere ich Aspose.PDF für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager, die .NET-CLI oder die Paket-Manager-Konsole wie oben beschrieben.
 
-2. **Was passiert, wenn mein Zertifikatskennwort falsch ist?**
-   - Überprüfen Sie Ihr Passwort und stellen Sie sicher, dass es mit dem Passwort übereinstimmt, das zum Sichern Ihrer PKCS#12-Datei verwendet wurde.
+**Was passiert, wenn mein Zertifikatskennwort falsch ist?**  
+Überprüfen Sie Ihr Passwort und stellen Sie sicher, dass es mit dem Passwort übereinstimmt, das zum Sichern Ihrer PKCS#12-Datei verwendet wurde.
 
-3. **Kann ich mehrere Seiten in einer PDF-Datei unterschreiben?**
-   - Ja, iterieren Sie über die Seiten und wenden Sie nach Bedarf Signaturen an.
+**Kann ich mehrere Seiten in einer PDF-Datei unterschreiben?**  
+Ja, iterieren Sie über die Seiten und wenden Sie nach Bedarf Signaturen an.
 
-4. **Wie kann ich alle Unterschriften in einem Dokument auf einmal überprüfen?**
-   - Verwenden Sie Schleifen oder Batch-Verifizierungsmethoden von Aspose.PDF.
+**Wie kann ich alle Unterschriften in einem Dokument auf einmal überprüfen?**  
+Verwenden Sie Schleifen oder Batch-Verifizierungsmethoden von Aspose.PDF.
 
-5. **Gibt es Unterstützung für benutzerdefinierte Signaturdarstellungen?**
-   - Absolut! Passen Sie Ihr Erscheinungsbild mit Bildern oder Text an.
+**Gibt es Unterstützung für benutzerdefinierte Signaturdarstellungen?**  
+Absolut! Passen Sie Ihr Erscheinungsbild mit Bildern oder Text an.
 
 ## Ressourcen
 

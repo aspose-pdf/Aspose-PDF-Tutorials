@@ -121,20 +121,20 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri bugün bir sonraki proje
 
 ## SSS Bölümü
 
-1. **Bir sayfadaki tüm açıklamaları nasıl silerim?**
-   - Kullanmak `Annotations.Delete()` o sayfadaki tüm açıklamaları kaldıracak bir dizin olmadan.
+**Bir sayfadaki tüm açıklamaları nasıl silerim?**  
+Kullanmak `Annotations.Delete()` o sayfadaki tüm açıklamaları kaldıracak bir dizin olmadan.
 
-2. **Aspose.PDF for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Aspose.PDF öncelikli olarak .NET için tasarlanmıştır, ancak Java ve C++ için de benzer kütüphaneler mevcuttur.
+**Aspose.PDF for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Aspose.PDF öncelikli olarak .NET için tasarlanmıştır, ancak Java ve C++ için de benzer kütüphaneler mevcuttur.
 
-3. **Belirli türdeki açıklamaları silmek mümkün müdür?**
-   - Evet, şu gibi özellikleri kullanarak açıklamaları türe göre filtreleyebilirsiniz: `AnnotationType`.
+**Belirli türdeki açıklamaları silmek mümkün müdür?**  
+Evet, şu gibi özellikleri kullanarak açıklamaları türe göre filtreleyebilirsiniz: `AnnotationType`.
 
-4. **Aspose.PDF ile ilgili bir lisans sorunuyla karşılaşırsam ne olur?**
-   - Lisansınızın projenizde doğru şekilde yapılandırıldığından emin olun; danışın [Aspose Desteği](https://forum.aspose.com/c/pdf/10) yardım için.
+**Aspose.PDF ile ilgili bir lisans sorunuyla karşılaşırsam ne olur?**  
+Lisansınızın projenizde doğru şekilde yapılandırıldığından emin olun; danışın [Aspose Desteği](https://forum.aspose.com/c/pdf/10) yardım için.
 
-5. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Daha önce tartışıldığı gibi dosya işleme ve bellek kullanımını optimize etmeyi düşünün.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Daha önce tartışıldığı gibi dosya işleme ve bellek kullanımını optimize etmeyi düşünün.
 
 ## Kaynaklar
 - **Belgeleme**: Daha fazlasını keşfedin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

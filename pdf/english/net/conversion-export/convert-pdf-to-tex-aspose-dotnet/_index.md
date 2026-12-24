@@ -137,16 +137,20 @@ Ready to take on more challenges? Implement this solution and see how it enhance
 
 ## FAQ Section
 
-1. **Can I convert large PDF files without performance issues?**
-   - Yes, by optimizing memory usage and following best practices for handling large documents in .NET.
-2. **What if my output directory path is incorrect?**
-   - Ensure the path exists and has write permissions to avoid conversion errors.
-3. **Is a license necessary for converting PDFs with Aspose.PDF?**
-   - While optional for basic features, acquiring a license unlocks full functionality without limitations.
-4. **How can I troubleshoot if my TeX file isn't formatted correctly?**
-   - Check your `TeXSaveOptions` configuration and ensure all paths are correct.
-5. **Where can I find support if I encounter issues?**
-   - Visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10) for community help or reach out to Aspose Support directly.
+**Can I convert large PDF files without performance issues?**  
+Yes, by optimizing memory usage and following best practices for handling large documents in .NET.
+
+**What if my output directory path is incorrect?**  
+Ensure the path exists and has write permissions to avoid conversion errors.
+
+**Is a license necessary for converting PDFs with Aspose.PDF?**  
+While optional for basic features, acquiring a license unlocks full functionality without limitations.
+
+**How can I troubleshoot if my TeX file isn't formatted correctly?**  
+Check your `TeXSaveOptions` configuration and ensure all paths are correct.
+
+**Where can I find support if I encounter issues?**  
+Visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10) for community help or reach out to Aspose Support directly.
 
 ## Resources
 - **Documentation**: [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

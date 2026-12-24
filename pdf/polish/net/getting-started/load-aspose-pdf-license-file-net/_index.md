@@ -123,20 +123,20 @@ Następne kroki? Eksperymentuj z różnymi konfiguracjami i zintegruj tę funkcj
 
 ## Sekcja FAQ
 
-1. **Jak mogę sprawdzić, czy licencja jest aktywna po pobraniu jej z pliku?** 
-   Sprawdź dzienniki aplikacji pod kątem komunikatów potwierdzających lub użyj instrukcji debugowania w kodzie, aby upewnić się, że licencja została pomyślnie ustawiona.
+**Jak mogę sprawdzić, czy licencja jest aktywna po pobraniu jej z pliku?**  
+Sprawdź dzienniki aplikacji pod kątem komunikatów potwierdzających lub użyj instrukcji debugowania w kodzie, aby upewnić się, że licencja została pomyślnie ustawiona.
 
-2. **Czy mogę dynamicznie ładować wiele licencji na podstawie danych wprowadzonych przez użytkownika?**
-   Tak, dostosuj `LICENSE_PATH` zmienna w czasie wykonywania, umożliwiająca przełączanie się między różnymi licencjami w razie potrzeby.
+**Czy mogę dynamicznie ładować wiele licencji na podstawie danych wprowadzonych przez użytkownika?**  
+Tak, dostosuj `LICENSE_PATH` zmienna w czasie wykonywania, umożliwiająca przełączanie się między różnymi licencjami w razie potrzeby.
 
-3. **Co się stanie, jeśli mój plik licencji będzie uszkodzony lub niedostępny?**
-   Aplikacja powróci do trybu próbnego z ograniczoną funkcjonalnością do momentu rozwiązania problemu.
+**Co się stanie, jeśli mój plik licencji będzie uszkodzony lub niedostępny?**  
+Aplikacja powróci do trybu próbnego z ograniczoną funkcjonalnością do momentu rozwiązania problemu.
 
-4. **Czy możliwe jest zautomatyzowanie aktualizacji licencji na wielu serwerach?**
-   Tak, narzędzia do wdrażania skryptów mogą pomóc w efektywnym rozpowszechnianiu zaktualizowanych plików licencji w obrębie całej infrastruktury.
+**Czy możliwe jest zautomatyzowanie aktualizacji licencji na wielu serwerach?**  
+Tak, narzędzia do wdrażania skryptów mogą pomóc w efektywnym rozpowszechnianiu zaktualizowanych plików licencji w obrębie całej infrastruktury.
 
-5. **Jak uzyskać tymczasową licencję do celów ewaluacyjnych?**
-   Odwiedź witrynę Aspose i złóż wniosek o tymczasową licencję bezpośrednio na stronie poświęconej licencjonowaniu.
+**Jak uzyskać tymczasową licencję do celów ewaluacyjnych?**  
+Odwiedź witrynę Aspose i złóż wniosek o tymczasową licencję bezpośrednio na stronie poświęconej licencjonowaniu.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

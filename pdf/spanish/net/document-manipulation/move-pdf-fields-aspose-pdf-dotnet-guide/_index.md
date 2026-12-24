@@ -156,20 +156,20 @@ Como próximo paso, implemente esta solución en un proyecto del mundo real para
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores crear, manipular y convertir documentos PDF dentro de aplicaciones .NET.
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca que permite a los desarrolladores crear, manipular y convertir documentos PDF dentro de aplicaciones .NET.
 
-2. **¿Cómo puedo mover varios campos a la vez?**
-   - Utilice el `MoveField` método iterativamente para cada campo que desee reubicar.
+**¿Cómo puedo mover varios campos a la vez?**  
+Utilice el `MoveField` método iterativamente para cada campo que desee reubicar.
 
-3. **¿Puede Aspose.PDF manejar archivos PDF encriptados?**
-   - Sí, pero necesitarás proporcionar una contraseña para acceder y modificar dichos documentos.
+**¿Puede Aspose.PDF manejar archivos PDF encriptados?**  
+Sí, pero necesitarás proporcionar una contraseña para acceder y modificar dichos documentos.
 
-4. **¿Existe algún costo asociado con el uso de Aspose.PDF?**
-   - Hay disponible una prueba gratuita, tras la cual podrá optar por una licencia temporal o comprada según sus necesidades.
+**¿Existe algún costo asociado con el uso de Aspose.PDF?**  
+Hay disponible una prueba gratuita, tras la cual podrá optar por una licencia temporal o comprada según sus necesidades.
 
-5. **¿Qué plataformas admite Aspose.PDF?**
-   - Es compatible con varios entornos .NET, incluidos .NET Framework y .NET Core/5+.
+**¿Qué plataformas admite Aspose.PDF?**  
+Es compatible con varios entornos .NET, incluidos .NET Framework y .NET Core/5+.
 
 ## Recursos
 

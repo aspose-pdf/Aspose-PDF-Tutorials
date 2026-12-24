@@ -160,20 +160,20 @@ Erwägen Sie die Erkundung weiterer Integrationsmöglichkeiten mit anderen Syste
 
 ## FAQ-Bereich
 
-1. **Wie lassen sich große PDF-Dateien in .NET am besten verarbeiten?**
-   - Verwenden Sie beim Umgang mit großen PDFs speichereffiziente Techniken wie Streaming und teilweises Laden.
+**Wie lassen sich große PDF-Dateien in .NET am besten verarbeiten?**  
+Verwenden Sie beim Umgang mit großen PDFs speichereffiziente Techniken wie Streaming und teilweises Laden.
 
-2. **Kann ich mit Aspose.PDF mehrere Seiten auf einem einzigen Blatt drucken?**
-   - Ja, konfigurieren Sie die `PrintDocument` Einstellungen zur Unterstützung mehrseitiger Layouts.
+**Kann ich mit Aspose.PDF mehrere Seiten auf einem einzigen Blatt drucken?**  
+Ja, konfigurieren Sie die `PrintDocument` Einstellungen zur Unterstützung mehrseitiger Layouts.
 
-3. **Wie gehe ich mit unterschiedlichen Papierformaten in Druckanwendungen um?**
-   - Verwenden Sie die PageSettings-Klasse, um bei Bedarf benutzerdefinierte Abmessungen anzugeben.
+**Wie gehe ich mit unterschiedlichen Papierformaten in Druckanwendungen um?**  
+Verwenden Sie die PageSettings-Klasse, um bei Bedarf benutzerdefinierte Abmessungen anzugeben.
 
-4. **Welche häufigen Probleme treten beim PDF-Druck auf und wie können sie behoben werden?**
-   - Zu den häufigsten Problemen zählen falsche Druckerkonfigurationen, die durch die Validierung der Einstellungen vor dem Drucken behoben werden können.
+**Welche häufigen Probleme treten beim PDF-Druck auf und wie können sie behoben werden?**  
+Zu den häufigsten Problemen zählen falsche Druckerkonfigurationen, die durch die Validierung der Einstellungen vor dem Drucken behoben werden können.
 
-5. **Gibt es eine Möglichkeit, PDFs vor dem Drucken in .NET-Anwendungen in der Vorschau anzuzeigen?**
-   - Ja, implementieren Sie Anzeigefunktionen mit Aspose.PDF Viewer-Komponenten für eine Komplettlösung.
+**Gibt es eine Möglichkeit, PDFs vor dem Drucken in .NET-Anwendungen in der Vorschau anzuzeigen?**  
+Ja, implementieren Sie Anzeigefunktionen mit Aspose.PDF Viewer-Komponenten für eine Komplettlösung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF für .NET-Dokumentation](https://reference.aspose.com/pdf/net/)

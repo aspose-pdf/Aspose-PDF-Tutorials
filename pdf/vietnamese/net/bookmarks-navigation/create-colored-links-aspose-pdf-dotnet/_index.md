@@ -153,16 +153,20 @@ Khám phá thêm nhiều tính năng của Aspose.PDF hoặc thử nghiệm các
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF là gì?**
-   - Một thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
-2. **Làm thế nào để thay đổi màu của liên kết trong PDF?**
-   - Sử dụng `Color` tham số trong `CreateApplicationLink` phương pháp để xác định màu sắc mong muốn của bạn.
-3. **Tôi có thể thêm liên kết vào tài liệu hiện có không?**
-   - Có, sử dụng `PdfContentEditor` để mở và sửa đổi tệp PDF hiện có.
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.PDF là gì?**
-   - Đảm bảo tất cả các phụ thuộc được cài đặt đúng và kiểm tra lỗi cú pháp trong mã của bạn.
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất của ứng dụng xử lý PDF?**
-   - Quản lý tài nguyên hiệu quả, sử dụng các hoạt động hàng loạt khi có thể và viết mã sạch, hiệu quả.
+**Aspose.PDF là gì?**  
+Một thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
+
+**Làm thế nào để thay đổi màu của liên kết trong PDF?**  
+Sử dụng `Color` tham số trong `CreateApplicationLink` phương pháp để xác định màu sắc mong muốn của bạn.
+
+**Tôi có thể thêm liên kết vào tài liệu hiện có không?**  
+Có, sử dụng `PdfContentEditor` để mở và sửa đổi tệp PDF hiện có.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.PDF là gì?**  
+Đảm bảo tất cả các phụ thuộc được cài đặt đúng và kiểm tra lỗi cú pháp trong mã của bạn.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất của ứng dụng xử lý PDF?**  
+Quản lý tài nguyên hiệu quả, sử dụng các hoạt động hàng loạt khi có thể và viết mã sạch, hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu:** [Tham khảo Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

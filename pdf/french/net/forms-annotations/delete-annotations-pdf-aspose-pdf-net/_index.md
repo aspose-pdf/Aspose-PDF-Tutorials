@@ -121,20 +121,20 @@ Prêt à approfondir vos connaissances ? Mettez en œuvre ces techniques dès a
 
 ## Section FAQ
 
-1. **Comment supprimer toutes les annotations d’une page ?**
-   - Utiliser `Annotations.Delete()` sans index pour supprimer toutes les annotations sur cette page.
+**Comment supprimer toutes les annotations d’une page ?**  
+Utiliser `Annotations.Delete()` sans index pour supprimer toutes les annotations sur cette page.
 
-2. **Puis-je utiliser Aspose.PDF pour .NET avec d'autres langages de programmation ?**
-   - Aspose.PDF est principalement conçu pour .NET, mais des bibliothèques similaires existent pour Java et C++.
+**Puis-je utiliser Aspose.PDF pour .NET avec d'autres langages de programmation ?**  
+Aspose.PDF est principalement conçu pour .NET, mais des bibliothèques similaires existent pour Java et C++.
 
-3. **Est-il possible de supprimer des types spécifiques d’annotations ?**
-   - Oui, vous pouvez filtrer les annotations par type à l’aide de propriétés telles que `AnnotationType`.
+**Est-il possible de supprimer des types spécifiques d’annotations ?**  
+Oui, vous pouvez filtrer les annotations par type à l’aide de propriétés telles que `AnnotationType`.
 
-4. **Que faire si je rencontre un problème de licence avec Aspose.PDF ?**
-   - Assurez-vous que votre licence est correctement configurée dans votre projet ; consultez [Assistance Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
+**Que faire si je rencontre un problème de licence avec Aspose.PDF ?**  
+Assurez-vous que votre licence est correctement configurée dans votre projet ; consultez [Assistance Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
 
-5. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Envisagez d’optimiser la gestion des fichiers et l’utilisation de la mémoire comme indiqué précédemment.
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Envisagez d’optimiser la gestion des fichiers et l’utilisation de la mémoire comme indiqué précédemment.
 
 ## Ressources
 - **Documentation**: Explorez-en plus sur [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

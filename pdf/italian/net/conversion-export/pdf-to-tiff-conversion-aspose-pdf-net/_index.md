@@ -181,20 +181,20 @@ Esplora ulteriori funzionalità in Aspose.PDF esaminando la [documentazione uffi
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - Utilizzare NuGet Package Manager o .NET CLI come descritto nella sezione dei prerequisiti.
-   
-2. **Posso convertire i PDF a colori in TIFF in scala di grigi?**
-   - Sì, regolando `TiffSettings` e utilizzando convertitori appropriati.
+**Come faccio a installare Aspose.PDF per .NET?**  
+Utilizzare NuGet Package Manager o .NET CLI come descritto nella sezione dei prerequisiti.
 
-3. **Quali sono i problemi più comuni nella conversione da PDF a TIFF?**
-   - Assicurare la corretta concessione delle licenze e lo smaltimento delle risorse per evitare errori di runtime.
+**Posso convertire i PDF a colori in TIFF in scala di grigi?**  
+Sì, regolando `TiffSettings` e utilizzando convertitori appropriati.
 
-4. **Come posso gestire file di grandi dimensioni durante la conversione?**
-   - Si consiglia di suddividere il file in blocchi o di ottimizzare l'utilizzo della memoria tramite le impostazioni di Aspose.PDF.
+**Quali sono i problemi più comuni nella conversione da PDF a TIFF?**  
+Assicurare la corretta concessione delle licenze e lo smaltimento delle risorse per evitare errori di runtime.
 
-5. **Dove posso trovare altre risorse sull'utilizzo di Aspose.PDF per .NET?**
-   - Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/pdf/net/) e forum di supporto per ulteriore assistenza.
+**Come posso gestire file di grandi dimensioni durante la conversione?**  
+Si consiglia di suddividere il file in blocchi o di ottimizzare l'utilizzo della memoria tramite le impostazioni di Aspose.PDF.
+
+**Dove posso trovare altre risorse sull'utilizzo di Aspose.PDF per .NET?**  
+Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/pdf/net/) e forum di supporto per ulteriore assistenza.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/net/).

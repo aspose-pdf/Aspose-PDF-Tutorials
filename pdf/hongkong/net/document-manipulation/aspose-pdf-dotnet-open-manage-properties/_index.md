@@ -141,16 +141,21 @@ license.SetLicense("Aspose.PDF.lic");
 為了進一步探索，請考慮將這些功能與其他系統整合或試驗其他 Aspose.PDF 功能。
 
 ## 常見問題部分
-1. **使用 Aspose.PDF for .NET 的主要目的是什麼？**
-   - 它簡化了 .NET 應用程式中的 PDF 建立、操作和管理。
-2. **如何為我的專案安裝 Aspose.PDF？**
-   - 使用 NuGet 套件管理器或 .NET CLI，如設定部分所示。
-3. **我可以將 Aspose.PDF 與 ASP.NET 應用程式一起使用嗎？**
-   - 是的，它可以與 .NET Framework 和 .NET Core/5+ 專案無縫協作。
-4. **如果我在使用試用版時遇到限制怎麼辦？**
-   - 在評估期間申請臨時許可證以獲得完整功能。
-5. **在哪裡可以找到更多有關 Aspose.PDF 的資源？**
-   - 訪問 [官方文檔](https://reference.aspose.com/pdf/net/) 並探索進一步的學習資源。
+
+**使用 Aspose.PDF for .NET 的主要目的是什麼？**  
+它簡化了 .NET 應用程式中的 PDF 建立、操作和管理。
+
+**如何為我的專案安裝 Aspose.PDF？**  
+使用 NuGet 套件管理器或 .NET CLI，如設定部分所示。
+
+**我可以將 Aspose.PDF 與 ASP.NET 應用程式一起使用嗎？**  
+是的，它可以與 .NET Framework 和 .NET Core/5+ 專案無縫協作。
+
+**如果我在使用試用版時遇到限制怎麼辦？**  
+在評估期間申請臨時許可證以獲得完整功能。
+
+**在哪裡可以找到更多有關 Aspose.PDF 的資源？**  
+訪問 [官方文檔](https://reference.aspose.com/pdf/net/) 並探索進一步的學習資源。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose 文檔](https://reference。aspose.com/pdf/net/).

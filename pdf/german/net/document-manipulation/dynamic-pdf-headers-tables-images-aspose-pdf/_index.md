@@ -134,16 +134,21 @@ Sie haben nun gelernt, wie Sie Ihre PDF-Dokumente mit Aspose.PDF für .NET mit d
 Für weitere Informationen können Sie mit verschiedenen Header-Elementen experimentieren oder diese Techniken in größere Anwendungen integrieren. Bei Fragen oder Unterstützung wenden Sie sich bitte an [Asposes Support-Forum](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ-Bereich
-1. **Wie füge ich der Tabelle in der Kopfzeile weitere Zeilen hinzu?**
-   - Verwenden Sie einfach `tab1.Rows.Add()` und konfigurieren Sie jede Zeile nach Bedarf.
-2. **Kann ich die Schriftgröße des Textes in der Kopfzeile ändern?**
-   - Ja, ändern Sie die `Font` Eigentum unter `DefaultCellTextState`.
-3. **Was ist, wenn mein Bild nicht richtig angezeigt wird?**
-   - Stellen Sie sicher, dass der Pfad korrekt ist, und überprüfen Sie, ob das Dateiformat von Aspose.PDF unterstützt wird.
-4. **Wie gehe ich mit mehreren Spalten in einer Kopftabelle um?**
-   - Definieren Sie geeignete Spaltenbreiten mit `tab1.ColumnWidths` und verwalten Sie Zellbereiche mit `ColSpan`.
-5. **Kann diese Methode auf vorhandene PDF-Dokumente angewendet werden?**
-   - Ja, Sie können ein vorhandenes Dokument laden mit `Aspose.Pdf.Document()` und ändern Sie die Kopfzeilen.
+
+**Wie füge ich der Tabelle in der Kopfzeile weitere Zeilen hinzu?**  
+Verwenden Sie einfach `tab1.Rows.Add()` und konfigurieren Sie jede Zeile nach Bedarf.
+
+**Kann ich die Schriftgröße des Textes in der Kopfzeile ändern?**  
+Ja, ändern Sie die `Font` Eigentum unter `DefaultCellTextState`.
+
+**Was ist, wenn mein Bild nicht richtig angezeigt wird?**  
+Stellen Sie sicher, dass der Pfad korrekt ist, und überprüfen Sie, ob das Dateiformat von Aspose.PDF unterstützt wird.
+
+**Wie gehe ich mit mehreren Spalten in einer Kopftabelle um?**  
+Definieren Sie geeignete Spaltenbreiten mit `tab1.ColumnWidths` und verwalten Sie Zellbereiche mit `ColSpan`.
+
+**Kann diese Methode auf vorhandene PDF-Dokumente angewendet werden?**  
+Ja, Sie können ein vorhandenes Dokument laden mit `Aspose.Pdf.Document()` und ändern Sie die Kopfzeilen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

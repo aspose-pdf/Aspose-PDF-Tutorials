@@ -144,16 +144,20 @@ Anda kini telah menguasai cara memuat dan mencari dokumen PDF menggunakan Aspose
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani berkas PDF besar tanpa kehabisan memori?**
-   - Memproses dokumen dalam potongan-potongan yang lebih kecil dan membuang objek ketika tidak diperlukan.
-2. **Bisakah saya mencari teks di beberapa halaman sekaligus?**
-   - Ya, terapkan TextFragmentAbsorber ke seluruh dokumen, bukan satu halaman.
-3. **Bagaimana jika pola regex saya tidak cocok dengan teks apa pun?**
-   - Pastikan pola Anda benar dan coba sederhanakan untuk tujuan debugging.
-4. **Bagaimana cara menangani masalah lisensi dengan Aspose.PDF?**
-   - Gunakan lisensi sementara untuk pengujian, lalu beli lisensi penuh untuk penggunaan produksi.
-5. **Apakah Aspose.PDF kompatibel dengan semua versi .NET?**
-   - Ya, tetapi selalu verifikasi kompatibilitas dengan pengaturan proyek spesifik Anda.
+**Bagaimana cara menangani berkas PDF besar tanpa kehabisan memori?**  
+Memproses dokumen dalam potongan-potongan yang lebih kecil dan membuang objek ketika tidak diperlukan.
+
+**Bisakah saya mencari teks di beberapa halaman sekaligus?**  
+Ya, terapkan TextFragmentAbsorber ke seluruh dokumen, bukan satu halaman.
+
+**Bagaimana jika pola regex saya tidak cocok dengan teks apa pun?**  
+Pastikan pola Anda benar dan coba sederhanakan untuk tujuan debugging.
+
+**Bagaimana cara menangani masalah lisensi dengan Aspose.PDF?**  
+Gunakan lisensi sementara untuk pengujian, lalu beli lisensi penuh untuk penggunaan produksi.
+
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET?**  
+Ya, tetapi selalu verifikasi kompatibilitas dengan pengaturan proyek spesifik Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

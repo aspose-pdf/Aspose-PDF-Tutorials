@@ -146,16 +146,20 @@ Incentivamos você a tentar implementar essas soluções e explorar todo o poten
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com PDFs grandes de forma eficiente?**
-   - Considere processar uma página por vez e gerencie o uso de memória descartando objetos após o uso.
-2. **Posso extrair imagens de PDFs protegidos por senha?**
-   - Sim, o Aspose.PDF suporta a abertura de documentos criptografados com as permissões apropriadas.
-3. **Quais são alguns problemas comuns durante a extração de imagens?**
-   - Caminhos de arquivo incorretos ou dependências ausentes podem causar erros; certifique-se de que todos os pré-requisitos sejam atendidos.
-4. **Como faço para salvar as imagens extraídas no disco?**
-   - Use o `image.Save()` método após a extração, especificando um caminho e formato válidos.
-5. **O Aspose.PDF é gratuito para uso em aplicações comerciais?**
-   - Uma versão de teste está disponível, mas você precisará de uma licença para uso comercial ou de longo prazo.
+**Como lidar com PDFs grandes de forma eficiente?**  
+Considere processar uma página por vez e gerencie o uso de memória descartando objetos após o uso.
+
+**Posso extrair imagens de PDFs protegidos por senha?**  
+Sim, o Aspose.PDF suporta a abertura de documentos criptografados com as permissões apropriadas.
+
+**Quais são alguns problemas comuns durante a extração de imagens?**  
+Caminhos de arquivo incorretos ou dependências ausentes podem causar erros; certifique-se de que todos os pré-requisitos sejam atendidos.
+
+**Como faço para salvar as imagens extraídas no disco?**  
+Use o `image.Save()` método após a extração, especificando um caminho e formato válidos.
+
+**O Aspose.PDF é gratuito para uso em aplicações comerciais?**  
+Uma versão de teste está disponível, mas você precisará de uma licença para uso comercial ou de longo prazo.
 
 ## Recursos
 - [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

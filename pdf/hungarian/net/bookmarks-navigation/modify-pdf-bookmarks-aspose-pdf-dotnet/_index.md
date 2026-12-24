@@ -156,20 +156,20 @@ Készen állsz a következő lépésre? Alkalmazd ezeket a megoldásokat a proje
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF fájlt, ha a projektem .NET Core-t használ?**  
-   Használja a .NET parancssori felületet a következőkkel: `dotnet add package Aspose.PDF`.
+**Hogyan telepíthetem az Aspose.PDF fájlt, ha a projektem .NET Core-t használ?**  
+Használja a .NET parancssori felületet a következőkkel: `dotnet add package Aspose.PDF`.
 
-2. **Módosíthatok egyszerre több könyvjelzőt?**  
-   Igen, használjon ciklust az egyes könyvjelzők szükség szerinti iterálásához és módosításához.
+**Módosíthatok egyszerre több könyvjelzőt?**  
+Igen, használjon ciklust az egyes könyvjelzők szükség szerinti iterálásához és módosításához.
 
-3. **Mit tegyek, ha a könyvjelző címe nem létezik?**  
-   Győződjön meg arról, hogy a bemenet megegyezik a meglévő címekkel, vagy a kivételeket megfelelően kezeli a kódban.
+**Mit tegyek, ha a könyvjelző címe nem létezik?**  
+Győződjön meg arról, hogy a bemenet megegyezik a meglévő címekkel, vagy a kivételeket megfelelően kezeli a kódban.
 
-4. **Az Aspose.PDF for .NET kompatibilis a .NET Framework összes verziójával?**  
-   Különböző .NET keretrendszereket támogat; a kompatibilitási részleteket itt ellenőrizheti: [Az Aspose hivatalos weboldala](https://reference.aspose.com/pdf/net/).
+**Az Aspose.PDF for .NET kompatibilis a .NET Framework összes verziójával?**  
+Különböző .NET keretrendszereket támogat; a kompatibilitási részleteket itt ellenőrizheti: [Az Aspose hivatalos weboldala](https://reference.aspose.com/pdf/net/).
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy PDF fájlok feldolgozásakor?**  
-   Vegye figyelembe a kötegelt műveleteket és a megfelelő memóriakezelési gyakorlatokat a fent vázoltak szerint.
+**Hogyan optimalizálhatom a teljesítményt nagy PDF fájlok feldolgozásakor?**  
+Vegye figyelembe a kötegelt műveleteket és a megfelelő memóriakezelési gyakorlatokat a fent vázoltak szerint.
 
 ## Erőforrás
 

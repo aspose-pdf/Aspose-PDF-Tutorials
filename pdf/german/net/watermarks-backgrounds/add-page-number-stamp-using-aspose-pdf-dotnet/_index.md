@@ -134,16 +134,21 @@ Sie haben gelernt, wie Sie Ihren PDFs mit Aspose.PDF für .NET einen Seitenzahle
 Um die Fähigkeiten von Aspose.PDF weiter zu erkunden, ziehen Sie die umfangreiche Dokumentation oder zusätzliche Funktionen wie Wasserzeichen oder Verschlüsselung in Betracht.
 
 ## FAQ-Bereich
-1. **Was ist ein Seitenzahlenstempel?**
-   - Eine visuelle Markierung auf jeder Seite, die ihre Reihenfolge innerhalb des Dokuments angibt.
-2. **Kann ich die Position des Stempels anpassen?**
-   - Ja, passen Sie die horizontalen und vertikalen Ausrichtungseigenschaften an, um den Stempel wie gewünscht zu platzieren.
-3. **Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**
-   - Es unterstützt eine breite Palette von .NET Frameworks; überprüfen Sie die Kompatibilität auf [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/).
-4. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Optimieren Sie die Speichernutzung und erwägen Sie die Verarbeitung von Dokumenten in kleineren Stapeln.
-5. **Kann ich andere Arten von Stempeln oder Wasserzeichen hinzufügen?**
-   - Ja, Aspose.PDF bietet umfangreiche Optionen zum Anpassen des Erscheinungsbilds Ihres Dokuments über die Seitenzahlen hinaus.
+
+**Was ist ein Seitenzahlenstempel?**  
+Eine visuelle Markierung auf jeder Seite, die ihre Reihenfolge innerhalb des Dokuments angibt.
+
+**Kann ich die Position des Stempels anpassen?**  
+Ja, passen Sie die horizontalen und vertikalen Ausrichtungseigenschaften an, um den Stempel wie gewünscht zu platzieren.
+
+**Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**  
+Es unterstützt eine breite Palette von .NET Frameworks; überprüfen Sie die Kompatibilität auf [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/).
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Optimieren Sie die Speichernutzung und erwägen Sie die Verarbeitung von Dokumenten in kleineren Stapeln.
+
+**Kann ich andere Arten von Stempeln oder Wasserzeichen hinzufügen?**  
+Ja, Aspose.PDF bietet umfangreiche Optionen zum Anpassen des Erscheinungsbilds Ihres Dokuments über die Seitenzahlen hinaus.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

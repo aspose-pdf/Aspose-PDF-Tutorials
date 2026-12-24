@@ -136,16 +136,21 @@ Siguiendo esta guía, ha aprendido a recuperar y manipular anotaciones en archiv
 **Próximos pasos**:Experimente con diferentes tipos de anotaciones o explore otras funciones de Aspose.PDF, como la conversión de PDF a otros formatos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF?**
-   - Aspose.PDF para Java es una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos PDF en aplicaciones Java sin necesidad de Adobe Acrobat.
-2. **¿Puedo recuperar anotaciones de todo tipo de archivos PDF?**
-   - Sí, siempre que el PDF contenga anotaciones compatibles con Aspose.PDF, puedes recuperarlas mediante programación.
-3. **¿Cómo manejo los diferentes tipos de anotaciones?**
-   - Utilice clases específicas como `TextAnnotation` para anotaciones relacionadas con el texto o explorar otros tipos proporcionados en la biblioteca.
-4. **¿Existe un límite en la cantidad de anotaciones que puedo procesar?**
-   - La limitación principal es la capacidad de memoria de su sistema, especialmente cuando se trabaja con archivos PDF muy grandes.
-5. **¿Puedo utilizar Aspose.PDF sin comprar una licencia?**
-   - Sí, pero encontrarás limitaciones como marcas de agua en los archivos de salida y restricciones en la cantidad de páginas procesadas.
+
+**¿Qué es Aspose.PDF?**  
+Aspose.PDF para Java es una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos PDF en aplicaciones Java sin necesidad de Adobe Acrobat.
+
+**¿Puedo recuperar anotaciones de todo tipo de archivos PDF?**  
+Sí, siempre que el PDF contenga anotaciones compatibles con Aspose.PDF, puedes recuperarlas mediante programación.
+
+**¿Cómo manejo los diferentes tipos de anotaciones?**  
+Utilice clases específicas como `TextAnnotation` para anotaciones relacionadas con el texto o explorar otros tipos proporcionados en la biblioteca.
+
+**¿Existe un límite en la cantidad de anotaciones que puedo procesar?**  
+La limitación principal es la capacidad de memoria de su sistema, especialmente cuando se trabaja con archivos PDF muy grandes.
+
+**¿Puedo utilizar Aspose.PDF sin comprar una licencia?**  
+Sí, pero encontrarás limitaciones como marcas de agua en los archivos de salida y restricciones en la cantidad de páginas procesadas.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.PDF](https://reference.aspose.com/pdf/java/)

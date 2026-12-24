@@ -158,20 +158,20 @@ Jelajahi fitur Aspose.PDF yang lebih canggih, seperti menambahkan gambar atau pe
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan PDF saya dapat diakses sepenuhnya?**
-   - Gunakan penandaan secara ekstensif dan tentukan bahasa dan judul untuk aksesibilitas yang lebih baik.
+**Bagaimana cara memastikan PDF saya dapat diakses sepenuhnya?**  
+Gunakan penandaan secara ekstensif dan tentukan bahasa dan judul untuk aksesibilitas yang lebih baik.
 
-2. **Dapatkah saya menggunakan Aspose.PDF dalam aplikasi komersial?**
-   - Ya, setelah membeli lisensi atau memperoleh lisensi sementara untuk evaluasi.
+**Dapatkah saya menggunakan Aspose.PDF dalam aplikasi komersial?**  
+Ya, setelah membeli lisensi atau memperoleh lisensi sementara untuk evaluasi.
 
-3. **Bagaimana jika dokumen saya tidak terbuka dengan benar?**
-   - Periksa jalur berkas dan pastikan lingkungan Anda telah diatur dengan benar.
+**Bagaimana jika dokumen saya tidak terbuka dengan benar?**  
+Periksa jalur berkas dan pastikan lingkungan Anda telah diatur dengan benar.
 
-4. **Bagaimana cara menambahkan gambar ke PDF saya?**
-   - Menggunakan `Page` objek dari Aspose.PDF untuk menyisipkan gambar.
+**Bagaimana cara menambahkan gambar ke PDF saya?**  
+Menggunakan `Page` objek dari Aspose.PDF untuk menyisipkan gambar.
 
-5. **Apakah ada komunitas atau dukungan untuk Aspose.PDF?**
-   - Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dan diskusi.
+**Apakah ada komunitas atau dukungan untuk Aspose.PDF?**  
+Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dan diskusi.
 
 ## Sumber daya
 

@@ -150,16 +150,21 @@ Khi xử lý số lượng lớn tệp PDF hoặc siêu dữ liệu mở rộng,
 **Các bước tiếp theo**:Hãy thử áp dụng các kỹ thuật này vào dự án của bạn và khám phá các chức năng nâng cao hơn thông qua tài liệu của Aspose.
 
 ## Phần Câu hỏi thường gặp
-1. **Siêu dữ liệu XMP là gì?**
-   - Nền tảng siêu dữ liệu mở rộng (XMP) cho phép nhúng thông tin chuẩn hóa vào các tệp như PDF để quản lý tốt hơn.
-2. **Tôi có thể sử dụng Aspose.PDF với .NET Core không?**
-   - Có, Aspose.PDF hỗ trợ cả ứng dụng .NET Framework và .NET Core.
-3. **Tôi phải xử lý lỗi như thế nào khi sửa đổi siêu dữ liệu?**
-   - Triển khai các khối try-catch để quản lý các ngoại lệ trong quá trình xử lý tệp.
-4. **Có giới hạn nào cho không gian tên tùy chỉnh trong XMP không?**
-   - Mặc dù không có giới hạn nghiêm ngặt nào, hãy đảm bảo URI không gian tên là duy nhất và có ý nghĩa đối với nhu cầu ứng dụng của bạn.
-5. **Việc quản lý siêu dữ liệu PDF mang lại những lợi ích gì?**
-   - Cải thiện khả năng quản lý tài liệu, tăng cường khả năng tích hợp và hợp lý hóa quy trình làm việc trong môi trường doanh nghiệp.
+
+**Siêu dữ liệu XMP là gì?**  
+Nền tảng siêu dữ liệu mở rộng (XMP) cho phép nhúng thông tin chuẩn hóa vào các tệp như PDF để quản lý tốt hơn.
+
+**Tôi có thể sử dụng Aspose.PDF với .NET Core không?**  
+Có, Aspose.PDF hỗ trợ cả ứng dụng .NET Framework và .NET Core.
+
+**Tôi phải xử lý lỗi như thế nào khi sửa đổi siêu dữ liệu?**  
+Triển khai các khối try-catch để quản lý các ngoại lệ trong quá trình xử lý tệp.
+
+**Có giới hạn nào cho không gian tên tùy chỉnh trong XMP không?**  
+Mặc dù không có giới hạn nghiêm ngặt nào, hãy đảm bảo URI không gian tên là duy nhất và có ý nghĩa đối với nhu cầu ứng dụng của bạn.
+
+**Việc quản lý siêu dữ liệu PDF mang lại những lợi ích gì?**  
+Cải thiện khả năng quản lý tài liệu, tăng cường khả năng tích hợp và hợp lý hóa quy trình làm việc trong môi trường doanh nghiệp.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

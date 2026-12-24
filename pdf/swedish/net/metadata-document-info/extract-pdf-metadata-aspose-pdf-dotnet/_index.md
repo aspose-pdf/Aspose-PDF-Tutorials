@@ -128,16 +128,21 @@ I den här handledningen har du lärt dig hur du extraherar värdefull informati
 Redo att omsätta denna kunskap i praktiken? Försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett omfattande bibliotek för att manipulera PDF-filer i .NET-applikationer, vilket möjliggör skapande, modifiering och informationsutvinning från PDF-filer.
-2. **Hur hanterar jag krypterade PDF-filer med Aspose.PDF?**
-   - Ange lösenordet med hjälp av `PdfFileInfo` konstruktor eller öppna dokument med `Document` klassmetoder som stöder lösenordsparametrar.
-3. **Kan jag använda Aspose.PDF gratis?**
-   - Börja med en gratis provperiod som ger fullständig tillgång till funktioner, men utvärderingsvattenstämplar visas på utdatafiler.
-4. **Vilken typ av PDF-metadata kan extraheras?**
-   - Hämta enkelt metadata som ämne, titel, nyckelord, skapare, skapandedatum och ändringsdatum.
-5. **Hur säkerställer jag optimal prestanda vid bearbetning av stora PDF-filer?**
-   - Använd effektiva minneshanteringstekniker, som att snabbt kassera objekt, och överväg parallell dokumentbehandling där det är möjligt.
+
+**Vad är Aspose.PDF för .NET?**  
+Ett omfattande bibliotek för att manipulera PDF-filer i .NET-applikationer, vilket möjliggör skapande, modifiering och informationsutvinning från PDF-filer.
+
+**Hur hanterar jag krypterade PDF-filer med Aspose.PDF?**  
+Ange lösenordet med hjälp av `PdfFileInfo` konstruktor eller öppna dokument med `Document` klassmetoder som stöder lösenordsparametrar.
+
+**Kan jag använda Aspose.PDF gratis?**  
+Börja med en gratis provperiod som ger fullständig tillgång till funktioner, men utvärderingsvattenstämplar visas på utdatafiler.
+
+**Vilken typ av PDF-metadata kan extraheras?**  
+Hämta enkelt metadata som ämne, titel, nyckelord, skapare, skapandedatum och ändringsdatum.
+
+**Hur säkerställer jag optimal prestanda vid bearbetning av stora PDF-filer?**  
+Använd effektiva minneshanteringstekniker, som att snabbt kassera objekt, och överväg parallell dokumentbehandling där det är möjligt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

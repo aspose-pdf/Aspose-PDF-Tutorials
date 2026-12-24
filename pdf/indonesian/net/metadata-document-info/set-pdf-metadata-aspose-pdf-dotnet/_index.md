@@ -117,20 +117,21 @@ Anda telah mempelajari cara mengatur informasi dokumen PDF menggunakan Aspose.PD
 **Panggilan untuk bertindak**Terapkan solusi ini dalam proyek Anda berikutnya untuk penanganan dokumen PDF yang lebih baik!
 
 ## Bagian FAQ
-1. **Dapatkah saya mengatur metadata tanpa menginstal Aspose.PDF di server saya?**
-   - Ya, gunakan versi cloud Aspose.PDF jika instalasi lokal menjadi masalah.
 
-2. **Apakah mungkin untuk mengedit beberapa PDF sekaligus menggunakan metode ini?**
-   - Ketika `PdfFileInfo` memproses satu berkas dalam satu waktu, Anda dapat mengulang beberapa berkas dalam kode aplikasi Anda.
+**Dapatkah saya mengatur metadata tanpa menginstal Aspose.PDF di server saya?**  
+Ya, gunakan versi cloud Aspose.PDF jika instalasi lokal menjadi masalah.
 
-3. **Bidang metadata apa lagi yang dapat saya atur dengan Aspose.PDF?**
-   - Selain penulis dan judul, Anda dapat menetapkan subjek, pembuat, produser, dll., menggunakan metode yang serupa.
+**Apakah mungkin untuk mengedit beberapa PDF sekaligus menggunakan metode ini?**  
+Ketika `PdfFileInfo` memproses satu berkas dalam satu waktu, Anda dapat mengulang beberapa berkas dalam kode aplikasi Anda.
 
-4. **Bagaimana cara menangani PDF yang terenkripsi?**
-   - Jika diperlukan, dekripsikan dokumen terlebih dahulu, lalu lanjutkan dengan pengaturan metadata.
+**Bidang metadata apa lagi yang dapat saya atur dengan Aspose.PDF?**  
+Selain penulis dan judul, Anda dapat menetapkan subjek, pembuat, produser, dll., menggunakan metode yang serupa.
 
-5. **Apakah pengaturan metadata memengaruhi konten asli PDF?**
-   - Tidak, ini hanya memperbarui properti informasi berkas tanpa mengubah isinya.
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Jika diperlukan, dekripsikan dokumen terlebih dahulu, lalu lanjutkan dengan pengaturan metadata.
+
+**Apakah pengaturan metadata memengaruhi konten asli PDF?**  
+Tidak, ini hanya memperbarui properti informasi berkas tanpa mengubah isinya.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -130,20 +130,20 @@ Aspose.PDF'in yeteneklerini daha iyi anlamak için PDF birleştirme, bölme ve a
 
 ## SSS Bölümü
 
-1. **N-up düzeni nedir?**
-   - N-up düzeni, belge uzunluğunu ve baskı maliyetlerini azaltmak için birden fazla sayfayı birkaç sütun ve satırdan oluşan tek bir sayfaya düzenler.
-   
-2. **Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+**N-up düzeni nedir?**  
+N-up düzeni, belge uzunluğunu ve baskı maliyetlerini azaltmak için birden fazla sayfayı birkaç sütun ve satırdan oluşan tek bir sayfaya düzenler.
 
-3. **N-up düzeni için sütun ve satır sayısını özelleştirmek mümkün mü?**
-   - Kesinlikle! Bu parametreleri gerektiği gibi kullanarak özelleştirin `nUpRows` Ve `nUpColumns`.
+**Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
 
-4. **N-up düzeni oluştururken büyük PDF dosyalarını nasıl işlerim?**
-   - Nesneleri elden çıkarma gibi bellek yönetimi tekniklerini kullanın `using` Performansı optimize etmeye yönelik ifadeler.
+**N-up düzeni için sütun ve satır sayısını özelleştirmek mümkün mü?**  
+Kesinlikle! Bu parametreleri gerektiği gibi kullanarak özelleştirin `nUpRows` Ve `nUpColumns`.
 
-5. **Aspose.PDF özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı ayrıntılar ve örnekler için.
+**N-up düzeni oluştururken büyük PDF dosyalarını nasıl işlerim?**  
+Nesneleri elden çıkarma gibi bellek yönetimi tekniklerini kullanın `using` Performansı optimize etmeye yönelik ifadeler.
+
+**Aspose.PDF özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı ayrıntılar ve örnekler için.
 
 ## Kaynaklar
 

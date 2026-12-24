@@ -178,5 +178,6 @@ Je hebt geleerd hoe je PDF's naar afbeeldingen kunt converteren en tekst kunt ma
 Volgende stappen kunnen bestaan uit het verkennen van de aanvullende functionaliteiten die Aspose.PDF biedt, zoals het bewerken van PDF-inhoud of het samenvoegen van meerdere documenten.
 
 ## FAQ-sectie
-1. **Kan ik alle pagina's van een PDF naar afbeeldingen converteren?**
-   Ja, u kunt elke pagina doorlopen en het conversieproces toepassen om afbeeldingen van elke pagina te extraheren.
+
+**Kan ik alle pagina's van een PDF naar afbeeldingen converteren?**  
+Ja, u kunt elke pagina doorlopen en het conversieproces toepassen om afbeeldingen van elke pagina te extraheren.

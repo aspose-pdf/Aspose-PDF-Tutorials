@@ -144,16 +144,21 @@ By following this tutorial, you've learned how to embed custom fonts in PDFs usi
 To continue exploring the capabilities of Aspose.PDF, consider diving into other features such as form handling or digital signatures. Start implementing these techniques today to enhance your document processing workflows!
 
 ## FAQ Section
-1. **Can I embed multiple custom fonts in one PDF?**
-   - Yes, you can embed several custom fonts by configuring multiple `TextState` objects with different fonts.
-2. **What if my embedded font isn't displaying correctly on another machine?**
-   - Ensure the font is properly licensed for embedding and that all necessary characters are included.
-3. **How do I handle licensing for commercial use of Aspose.PDF?**
-   - Purchase a license from [Aspose's website](https://purchase.aspose.com/buy) to remove trial limitations.
-4. **Is it possible to automate this process in a batch operation?**
-   - Yes, you can write scripts to generate multiple PDFs with embedded fonts programmatically.
-5. **What are some alternatives to Aspose.PDF for embedding custom fonts?**
-   - Other libraries like iText or Apache PDFBox also offer font embedding capabilities.
+
+**Can I embed multiple custom fonts in one PDF?**  
+Yes, you can embed several custom fonts by configuring multiple `TextState` objects with different fonts.
+
+**What if my embedded font isn't displaying correctly on another machine?**  
+Ensure the font is properly licensed for embedding and that all necessary characters are included.
+
+**How do I handle licensing for commercial use of Aspose.PDF?**  
+Purchase a license from [Aspose's website](https://purchase.aspose.com/buy) to remove trial limitations.
+
+**Is it possible to automate this process in a batch operation?**  
+Yes, you can write scripts to generate multiple PDFs with embedded fonts programmatically.
+
+**What are some alternatives to Aspose.PDF for embedding custom fonts?**  
+Other libraries like iText or Apache PDFBox also offer font embedding capabilities.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

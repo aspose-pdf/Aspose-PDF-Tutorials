@@ -152,16 +152,20 @@ Redo att implementera den här lösningen i ett projekt? Testa det!
 
 ## FAQ-sektion
 
-1. **Kan jag extrahera bilder från lösenordsskyddade PDF-filer med Aspose.PDF för .NET?** 
-   Ja, genom att ange rätt lösenord när dokumentet binds.
-2. **Vilka bildformat kan jag spara extraherade bilder i?** 
-   Du kan ange format som JPEG, PNG, etc., baserat på dina behov.
-3. **Hur hanterar jag fel under extraktion?** 
-   Implementera try-catch-block runt extraktionslogik för att hantera undantag på ett smidigt sätt.
-4. **Är det möjligt att bara extrahera specifika sidor?**
-   Ja, ange sidintervallet med `pdfExtractor.StartPage` och `pdfExtractor.EndPage`.
-5. **Vad händer om jag behöver extrahera andra medietyper från en PDF?** 
-   Aspose.PDF stöder extrahering av text, bilagor med mera; se deras dokumentation för mer information.
+**Kan jag extrahera bilder från lösenordsskyddade PDF-filer med Aspose.PDF för .NET?**  
+Ja, genom att ange rätt lösenord när dokumentet binds.
+
+**Vilka bildformat kan jag spara extraherade bilder i?**  
+Du kan ange format som JPEG, PNG, etc., baserat på dina behov.
+
+**Hur hanterar jag fel under extraktion?**  
+Implementera try-catch-block runt extraktionslogik för att hantera undantag på ett smidigt sätt.
+
+**Är det möjligt att bara extrahera specifika sidor?**  
+Ja, ange sidintervallet med `pdfExtractor.StartPage` och `pdfExtractor.EndPage`.
+
+**Vad händer om jag behöver extrahera andra medietyper från en PDF?**  
+Aspose.PDF stöder extrahering av text, bilagor med mera; se deras dokumentation för mer information.
 
 ## Resurser
 - [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

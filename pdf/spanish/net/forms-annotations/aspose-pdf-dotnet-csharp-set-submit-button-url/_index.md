@@ -145,16 +145,21 @@ Siguiendo esta guía, aprendió a configurar la URL del botón de envío en un P
 Para explorar más a fondo, considere profundizar en otras funcionalidades que ofrece Aspose.PDF, como el llenado de formularios o la gestión de anotaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito de configurar una URL de botón de envío en un PDF?**
-   - Automatiza el proceso de envío de formularios incrustados en archivos PDF.
-2. **¿Puedo utilizar esta función con cualquier editor de PDF?**
-   - Esta implementación específica requiere Aspose.PDF para .NET.
-3. **¿Cómo puedo solucionar el problema si mi botón de envío no funciona?**
-   - Verifique el nombre del campo y el formato de la URL; verifique la conectividad de la red.
-4. **¿Existe un límite en el número de presentaciones por documento?**
-   - No existen limitaciones inherentes, pero pueden aplicarse restricciones del lado del servidor.
-5. **¿Se puede integrar esta función con otros sistemas como el software CRM?**
-   - Sí, configurando la URL de envío al punto final de la API de su CRM.
+
+**¿Cuál es el propósito de configurar una URL de botón de envío en un PDF?**  
+Automatiza el proceso de envío de formularios incrustados en archivos PDF.
+
+**¿Puedo utilizar esta función con cualquier editor de PDF?**  
+Esta implementación específica requiere Aspose.PDF para .NET.
+
+**¿Cómo puedo solucionar el problema si mi botón de envío no funciona?**  
+Verifique el nombre del campo y el formato de la URL; verifique la conectividad de la red.
+
+**¿Existe un límite en el número de presentaciones por documento?**  
+No existen limitaciones inherentes, pero pueden aplicarse restricciones del lado del servidor.
+
+**¿Se puede integrar esta función con otros sistemas como el software CRM?**  
+Sí, configurando la URL de envío al punto final de la API de su CRM.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -161,20 +161,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.PDF lainnya atau me
 
 ## Bagian FAQ
 
-1. **Apa itu tab stop?**
-   - Penghenti tab menentukan tempat perubahan perataan teks, yang memungkinkan tata letak terorganisasi dalam dokumen.
+**Apa itu tab stop?**  
+Penghenti tab menentukan tempat perubahan perataan teks, yang memungkinkan tata letak terorganisasi dalam dokumen.
 
-2. **Bagaimana cara mengubah tipe pemimpin pada tab stop?**
-   - Ubah `LeaderType` milik anda `TabStop` objek untuk memilih antara pemimpin padat, garis putus-putus, atau titik.
+**Bagaimana cara mengubah tipe pemimpin pada tab stop?**  
+Ubah `LeaderType` milik anda `TabStop` objek untuk memilih antara pemimpin padat, garis putus-putus, atau titik.
 
-3. **Bisakah saya menggunakan penghentian tab khusus dalam PDF yang ada?**
-   - Ya, Anda dapat memodifikasi PDF yang ada dengan membukanya dengan Aspose.PDF dan menerapkan penghentian tab sesuai kebutuhan.
+**Bisakah saya menggunakan penghentian tab khusus dalam PDF yang ada?**  
+Ya, Anda dapat memodifikasi PDF yang ada dengan membukanya dengan Aspose.PDF dan menerapkan penghentian tab sesuai kebutuhan.
 
-4. **Apa keuntungan menggunakan Aspose.PDF untuk .NET?**
-   - Aspose.PDF menawarkan fungsionalitas yang kuat untuk membuat, memanipulasi, dan mengelola dokumen PDF secara terprogram.
+**Apa keuntungan menggunakan Aspose.PDF untuk .NET?**  
+Aspose.PDF menawarkan fungsionalitas yang kuat untuk membuat, memanipulasi, dan mengelola dokumen PDF secara terprogram.
 
-5. **Bagaimana cara memecahkan masalah dengan penghentian tab khusus?**
-   - Periksa kode Anda untuk jenis penyelarasan dan pengaturan pemimpin yang benar; pastikan Anda menambahkan segmen dengan tepat jika menggunakan tab bersyarat.
+**Bagaimana cara memecahkan masalah dengan penghentian tab khusus?**  
+Periksa kode Anda untuk jenis penyelarasan dan pengaturan pemimpin yang benar; pastikan Anda menambahkan segmen dengan tepat jika menggunakan tab bersyarat.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

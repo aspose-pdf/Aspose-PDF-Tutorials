@@ -149,20 +149,21 @@ Hai imparato a creare e aggiungere un'intestazione a un documento PDF utilizzand
 Pronti a provarlo? Iniziate implementando i frammenti di codice forniti e scoprite come si integrano nei vostri progetti!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - Utilizzare NuGet Package Manager, .NET CLI o Package Manager Console come mostrato in questa guida.
 
-2. **Posso utilizzare Aspose.PDF senza acquistare subito una licenza?**
-   - Sì, inizia con una prova gratuita o una licenza temporanea per valutarne le funzionalità.
+**Come faccio a installare Aspose.PDF per .NET?**  
+Utilizzare NuGet Package Manager, .NET CLI o Package Manager Console come mostrato in questa guida.
 
-3. **Cosa succede se gli elementi dell'intestazione si sovrappongono nel PDF?**
-   - Regola le dimensioni e il posizionamento utilizzando proprietà come `FixWidth` E `FixHeight`.
+**Posso utilizzare Aspose.PDF senza acquistare subito una licenza?**  
+Sì, inizia con una prova gratuita o una licenza temporanea per valutarne le funzionalità.
 
-4. **Come posso aggiungere dati dinamici alle intestazioni?**
-   - Utilizza variabili all'interno del codice per inserire contenuti dinamici in frammenti di testo o immagini.
+**Cosa succede se gli elementi dell'intestazione si sovrappongono nel PDF?**  
+Regola le dimensioni e il posizionamento utilizzando proprietà come `FixWidth` E `FixHeight`.
 
-5. **È possibile rimuovere un'intestazione dopo averla aggiunta?**
-   - Sì, imposta la proprietà Header della pagina su null se in seguito dovrai rimuoverla.
+**Come posso aggiungere dati dinamici alle intestazioni?**  
+Utilizza variabili all'interno del codice per inserire contenuti dinamici in frammenti di testo o immagini.
+
+**È possibile rimuovere un'intestazione dopo averla aggiunta?**  
+Sì, imposta la proprietà Header della pagina su null se in seguito dovrai rimuoverla.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

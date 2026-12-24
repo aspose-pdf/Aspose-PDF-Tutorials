@@ -160,16 +160,21 @@ Anda kini telah mempelajari cara menyunting bagian PDF menggunakan Aspose.PDF un
 Siap untuk memulai? Pelajari lebih banyak sumber daya dan cobalah terapkan apa yang telah Anda pelajari!
 
 ## Bagian FAQ
-1. **Apa perbedaan antara Redaction Annotation dan PdfAnnotationEditor?**
-   - Redaction Annotation menawarkan penyesuaian terperinci, sementara PdfAnnotationEditor menyediakan pendekatan redaksi yang mudah dipahami.
-2. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, ada lisensi uji coba gratis yang tersedia untuk tujuan evaluasi.
-3. **Bagaimana cara menangani PDF besar dengan Aspose.PDF?**
-   - Gunakan aliran dan pemrosesan batch untuk mengelola penggunaan memori secara efektif.
-4. **Apakah penyuntingan permanen dalam PDF?**
-   - Ya, setelah diterapkan, informasi tersebut dihapus secara permanen dari konten dokumen.
-5. **Bisakah saya menerapkan beberapa penyuntingan pada satu halaman?**
-   - Tentu saja! Anda dapat menentukan dan menambahkan anotasi redaksi sebanyak yang diperlukan.
+
+**Apa perbedaan antara Redaction Annotation dan PdfAnnotationEditor?**  
+Redaction Annotation menawarkan penyesuaian terperinci, sementara PdfAnnotationEditor menyediakan pendekatan redaksi yang mudah dipahami.
+
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, ada lisensi uji coba gratis yang tersedia untuk tujuan evaluasi.
+
+**Bagaimana cara menangani PDF besar dengan Aspose.PDF?**  
+Gunakan aliran dan pemrosesan batch untuk mengelola penggunaan memori secara efektif.
+
+**Apakah penyuntingan permanen dalam PDF?**  
+Ya, setelah diterapkan, informasi tersebut dihapus secara permanen dari konten dokumen.
+
+**Bisakah saya menerapkan beberapa penyuntingan pada satu halaman?**  
+Tentu saja! Anda dapat menentukan dan menambahkan anotasi redaksi sebanyak yang diperlukan.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

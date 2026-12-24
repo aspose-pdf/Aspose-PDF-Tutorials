@@ -152,20 +152,20 @@ Sırada ne var? Bu çözümü gerçek dünya senaryosunda uygulamaya çalışın
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Paketi eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzünü kullanın.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Paketi eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzünü kullanın.
 
-2. **PDF belgemdeki yazı tiplerini özelleştirebilir miyim?**
-   - Evet, kullanarak belirli yazı tiplerini ayarlayabilirsiniz `TextState.Font`.
+**PDF belgemdeki yazı tiplerini özelleştirebilir miyim?**  
+Evet, kullanarak belirli yazı tiplerini ayarlayabilirsiniz `TextState.Font`.
 
-3. **Dönüştürme sırasında hatalarla karşılaşırsam ne olur?**
-   - Metin dosyanızın yolunu kontrol edin ve uygun istisna işlemenin uygulandığından emin olun.
+**Dönüştürme sırasında hatalarla karşılaşırsam ne olur?**  
+Metin dosyanızın yolunu kontrol edin ve uygun istisna işlemenin uygulandığından emin olun.
 
-4. **Aspose.PDF .NET büyük dosyalar için uygun mudur?**
-   - Kesinlikle! Büyük belgeleri sorunsuz bir şekilde işlemek için verimli bellek yönetimi uygulamalarını kullanın.
+**Aspose.PDF .NET büyük dosyalar için uygun mudur?**  
+Kesinlikle! Büyük belgeleri sorunsuz bir şekilde işlemek için verimli bellek yönetimi uygulamalarını kullanın.
 
-5. **Aspose.PDF'in ücretsiz deneme sürümünü nasıl edinebilirim?**
-   - Ziyaret edin [Aspose Ücretsiz Deneme](https://releases.aspose.com/pdf/net/) Sınırlama olmaksızın özellikleri indirip test edebileceğiniz sayfa.
+**Aspose.PDF'in ücretsiz deneme sürümünü nasıl edinebilirim?**  
+Ziyaret edin [Aspose Ücretsiz Deneme](https://releases.aspose.com/pdf/net/) Sınırlama olmaksızın özellikleri indirip test edebileceğiniz sayfa.
 
 ## Kaynaklar
 

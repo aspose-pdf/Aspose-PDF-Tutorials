@@ -128,16 +128,21 @@ U beheerst nu het toevoegen van subbladwijzers aan uw PDF's met Aspose.PDF voor 
 Klaar om je PDF's te verbeteren? Probeer deze wijzigingen eens in je volgende project!
 
 ## FAQ-sectie
-1. **Hoe zorg ik ervoor dat bladwijzers op alle apparaten zichtbaar zijn?**
-   - Controleer de compatibiliteit door testen uit te voeren met verschillende PDF-lezers. Sommige lezers verwerken bladwijzers namelijk anders.
-2. **Kan ik programmatisch bladwijzers genereren uit documentkoppen?**
-   - Ja, u kunt de tekstextractiefuncties van Aspose.PDF gebruiken om bladwijzers te identificeren en te maken op basis van koppen.
-3. **Wat zijn de voordelen van het gebruik van kinderbladwijzers?**
-   - Ze bieden een gestructureerd navigatiesysteem dat de gebruikerservaring verbetert door gerelateerde inhoud te groeperen.
-4. **Is het mogelijk om afbeeldingen of pictogrammen toe te voegen aan bladwijzers in Aspose.PDF voor .NET?**
-   - Hoewel het direct invoegen van afbeeldingen in bladwijzertekst niet wordt ondersteund, kunnen visuele aanwijzingen worden geïmplementeerd via styling en documentontwerp.
-5. **Hoe kan ik updates in grote PDF-bestanden verwerken zonder bestaande bladwijzers te verliezen?**
-   - Laad het document, pas de wijzigingen toe en sla het opnieuw op om de bladwijzers te behouden, tenzij u expliciet wijzigingen hebt aangebracht.
+
+**Hoe zorg ik ervoor dat bladwijzers op alle apparaten zichtbaar zijn?**  
+Controleer de compatibiliteit door testen uit te voeren met verschillende PDF-lezers. Sommige lezers verwerken bladwijzers namelijk anders.
+
+**Kan ik programmatisch bladwijzers genereren uit documentkoppen?**  
+Ja, u kunt de tekstextractiefuncties van Aspose.PDF gebruiken om bladwijzers te identificeren en te maken op basis van koppen.
+
+**Wat zijn de voordelen van het gebruik van kinderbladwijzers?**  
+Ze bieden een gestructureerd navigatiesysteem dat de gebruikerservaring verbetert door gerelateerde inhoud te groeperen.
+
+**Is het mogelijk om afbeeldingen of pictogrammen toe te voegen aan bladwijzers in Aspose.PDF voor .NET?**  
+Hoewel het direct invoegen van afbeeldingen in bladwijzertekst niet wordt ondersteund, kunnen visuele aanwijzingen worden geïmplementeerd via styling en documentontwerp.
+
+**Hoe kan ik updates in grote PDF-bestanden verwerken zonder bestaande bladwijzers te verliezen?**  
+Laad het document, pas de wijzigingen toe en sla het opnieuw op om de bladwijzers te behouden, tenzij u expliciet wijzigingen hebt aangebracht.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

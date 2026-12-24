@@ -122,16 +122,21 @@ Félicitations ! Vous maîtrisez désormais l'art de définir les niveaux de zo
 - Découvrez d’autres options de personnalisation disponibles dans la bibliothèque Aspose.PDF.
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.PDF pour .NET ?**
-   - Installez via NuGet et importez les espaces de noms nécessaires dans votre projet.
-2. **Puis-je définir différents niveaux de zoom pour plusieurs signets ?**
-   - Oui, créer des fichiers séparés `OutlineItemCollection` objets avec des `XYZExplicitDestination` paramètres.
-3. **Que signifie le paramètre « 0 » dans XYZExplicitDestination ?**
-   - Il représente la vue pleine page (niveau de zoom 0).
-4. **Est-il possible d'appliquer cette fonctionnalité aux PDF nouvellement créés ?**
-   - Absolument ! Vous pouvez ajouter des signets et définir des niveaux de zoom pendant la création.
-5. **Où puis-je trouver des fonctionnalités plus avancées d'Aspose.PDF ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour un guide complet.
+
+**Comment démarrer avec Aspose.PDF pour .NET ?**  
+Installez via NuGet et importez les espaces de noms nécessaires dans votre projet.
+
+**Puis-je définir différents niveaux de zoom pour plusieurs signets ?**  
+Oui, créer des fichiers séparés `OutlineItemCollection` objets avec des `XYZExplicitDestination` paramètres.
+
+**Que signifie le paramètre « 0 » dans XYZExplicitDestination ?**  
+Il représente la vue pleine page (niveau de zoom 0).
+
+**Est-il possible d'appliquer cette fonctionnalité aux PDF nouvellement créés ?**  
+Absolument ! Vous pouvez ajouter des signets et définir des niveaux de zoom pendant la création.
+
+**Où puis-je trouver des fonctionnalités plus avancées d'Aspose.PDF ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour un guide complet.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

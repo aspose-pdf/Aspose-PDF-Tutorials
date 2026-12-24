@@ -142,16 +142,21 @@ Hai imparato a esportare i dati dei moduli PDF in XFDF utilizzando Aspose.PDF pe
 - Esplora le funzionalità aggiuntive offerte da Aspose.PDF, come la manipolazione o la conversione dei documenti.
 
 ## Sezione FAQ
-1. **Posso usare Aspose.PDF gratuitamente?**
-   - Sì, inizia con una prova gratuita e richiedi una licenza temporanea se necessario.
-2. **Come gestire i PDF non compilabili?**
-   - I PDF non compilabili non possono essere esportati in XFDF perché non dispongono di campi modulo. Assicurati che il PDF sia compilabile prima di tentare l'esportazione.
-3. **Da quali formati di file può convertire Aspose.PDF?**
-   - Oltre al PDF, Aspose.PDF supporta vari formati di documento, tra cui Word ed Excel.
-4. **L'esportazione dei dati influisce sul PDF originale?**
-   - No, l'esportazione non modifica il PDF originale; estrae informazioni senza alterare il file sorgente.
-5. **Cosa succede se il mio output XFDF è vuoto?**
-   - Assicurati che il PDF di input contenga campi modulo con i dati inseriti. Moduli vuoti o non compilabili generano un file XFDF vuoto.
+
+**Posso usare Aspose.PDF gratuitamente?**  
+Sì, inizia con una prova gratuita e richiedi una licenza temporanea se necessario.
+
+**Come gestire i PDF non compilabili?**  
+I PDF non compilabili non possono essere esportati in XFDF perché non dispongono di campi modulo. Assicurati che il PDF sia compilabile prima di tentare l'esportazione.
+
+**Da quali formati di file può convertire Aspose.PDF?**  
+Oltre al PDF, Aspose.PDF supporta vari formati di documento, tra cui Word ed Excel.
+
+**L'esportazione dei dati influisce sul PDF originale?**  
+No, l'esportazione non modifica il PDF originale; estrae informazioni senza alterare il file sorgente.
+
+**Cosa succede se il mio output XFDF è vuoto?**  
+Assicurati che il PDF di input contenga campi modulo con i dati inseriti. Moduli vuoti o non compilabili generano un file XFDF vuoto.
 
 ## Risorse
 Per ulteriori letture e risorse, esplora:

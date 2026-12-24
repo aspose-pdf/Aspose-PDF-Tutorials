@@ -127,20 +127,21 @@ En définissant les métadonnées PDF avec Aspose.PDF pour Java, vous avez appri
 Ensuite, envisagez d'explorer les fonctionnalités avancées d'Aspose.PDF ou de les intégrer à des systèmes plus vastes. Essayez d'implémenter la solution dans vos projets et constatez la différence !
 
 ## Section FAQ
-1. **Que sont les métadonnées dans un PDF ?**
-   - Les métadonnées incluent des informations telles que l'auteur, le titre, les mots-clés et les détails du créateur dans un fichier PDF.
 
-2. **Puis-je utiliser Aspose.PDF sans acheter de licence ?**
-   - Oui, vous pouvez essayer avec un essai gratuit, mais il y aura des limitations d'utilisation.
+**Que sont les métadonnées dans un PDF ?**  
+Les métadonnées incluent des informations telles que l'auteur, le titre, les mots-clés et les détails du créateur dans un fichier PDF.
 
-3. **Comment mettre à jour les métadonnées d’un fichier PDF existant ?**
-   - Utiliser `PdfFileInfo` pour ouvrir le document et définir de nouvelles valeurs pour les champs de métadonnées avant de l'enregistrer.
+**Puis-je utiliser Aspose.PDF sans acheter de licence ?**  
+Oui, vous pouvez essayer avec un essai gratuit, mais il y aura des limitations d'utilisation.
 
-4. **Que dois-je faire si mes modifications ne se reflètent pas dans le PDF de sortie ?**
-   - Vérifiez que votre chemin de sortie est correct et assurez-vous que vous utilisez la dernière version d'Aspose.PDF.
+**Comment mettre à jour les métadonnées d’un fichier PDF existant ?**  
+Utiliser `PdfFileInfo` pour ouvrir le document et définir de nouvelles valeurs pour les champs de métadonnées avant de l'enregistrer.
 
-5. **Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**
-   - Oui, vous pouvez parcourir une collection de fichiers PDF et appliquer ces méthodes par programmation.
+**Que dois-je faire si mes modifications ne se reflètent pas dans le PDF de sortie ?**  
+Vérifiez que votre chemin de sortie est correct et assurez-vous que vous utilisez la dernière version d'Aspose.PDF.
+
+**Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**  
+Oui, vous pouvez parcourir une collection de fichiers PDF et appliquer ces méthodes par programmation.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

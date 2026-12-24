@@ -122,16 +122,21 @@ Console.WriteLine("\nBookmarks updated successfully.\nFile saved at " + dataDir)
 - 探索 Aspose.PDF 库中可用的其他自定义选项。
 
 ## 常见问题解答部分
-1. **如何开始使用 Aspose.PDF for .NET？**
-   - 通过 NuGet 安装并在项目中导入必要的命名空间。
-2. **我可以为多个书签设置不同的缩放级别吗？**
-   - 是的，创建单独的 `OutlineItemCollection` 具有不同 `XYZExplicitDestination` 设置。
-3. **XYZExplicitDestination 中的“0”参数表示什么？**
-   - 它代表完整页面视图（缩放级别 0）。
-4. **是否可以将此功能应用于新创建的 PDF？**
-   - 当然！您可以在创建过程中添加书签并设置缩放级别。
-5. **在哪里可以找到 Aspose.PDF 的更多高级功能？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南。
+
+**如何开始使用 Aspose.PDF for .NET？**  
+通过 NuGet 安装并在项目中导入必要的命名空间。
+
+**我可以为多个书签设置不同的缩放级别吗？**  
+是的，创建单独的 `OutlineItemCollection` 具有不同 `XYZExplicitDestination` 设置。
+
+**XYZExplicitDestination 中的“0”参数表示什么？**  
+它代表完整页面视图（缩放级别 0）。
+
+**是否可以将此功能应用于新创建的 PDF？**  
+当然！您可以在创建过程中添加书签并设置缩放级别。
+
+**在哪里可以找到 Aspose.PDF 的更多高级功能？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南。
 
 ## 资源
 - **文档**： [Aspose PDF .NET 文档](https://reference.aspose.com/pdf/net/)

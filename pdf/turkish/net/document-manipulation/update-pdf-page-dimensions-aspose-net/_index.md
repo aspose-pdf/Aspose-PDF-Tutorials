@@ -116,16 +116,21 @@ Artık Aspose.PDF for .NET kullanarak PDF sayfa boyutlarını nasıl güncelleye
 **Sonraki Adımlar:** Uygulamalarınızı geliştirmek için Aspose.PDF'nin belgeleri birleştirme veya filigran ekleme gibi daha gelişmiş özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **A4 sayfa boyutu kaç puntodur?**
-   - A4 boyutları 842,4 x 597,6 puntodur (genişlik x yükseklik).
-2. **Aspose.PDF ile birden fazla sayfayı aynı anda güncelleyebilir miyim?**
-   - Evet, tekrarla `PageCollection` birkaç sayfayı değiştirmek için.
-3. **.NET'te büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Hafızayı verimli kullanan teknikler ve toplu işlem kullanın.
-4. **Ehliyetimin süresi yakında doluyorsa ne yapmalıyım?**
-   - Aspose.PDF'in tüm özelliklerini sınırlama olmaksızın kullanmaya devam etmek için lisansınızı yenileyin.
-5. **Bu yöntem A4 dışındaki boyutlar için de kullanılabilir mi?**
-   - Kesinlikle, ayarlayın `SetPageSize` Farklı boyutlar için ihtiyaç duyulan parametreler.
+
+**A4 sayfa boyutu kaç puntodur?**  
+A4 boyutları 842,4 x 597,6 puntodur (genişlik x yükseklik).
+
+**Aspose.PDF ile birden fazla sayfayı aynı anda güncelleyebilir miyim?**  
+Evet, tekrarla `PageCollection` birkaç sayfayı değiştirmek için.
+
+**.NET'te büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Hafızayı verimli kullanan teknikler ve toplu işlem kullanın.
+
+**Ehliyetimin süresi yakında doluyorsa ne yapmalıyım?**  
+Aspose.PDF'in tüm özelliklerini sınırlama olmaksızın kullanmaya devam etmek için lisansınızı yenileyin.
+
+**Bu yöntem A4 dışındaki boyutlar için de kullanılabilir mi?**  
+Kesinlikle, ayarlayın `SetPageSize` Farklı boyutlar için ihtiyaç duyulan parametreler.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

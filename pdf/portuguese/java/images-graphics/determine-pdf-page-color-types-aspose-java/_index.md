@@ -135,16 +135,21 @@ Este tutorial explorou como usar o Aspose.PDF para Java para determinar os tipos
 Pronto para implementar a solução? Comece hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para Java?**
-   - Uma biblioteca poderosa que permite que desenvolvedores Java criem, manipulem e convertam documentos PDF programaticamente.
-2. **Como faço para obter uma avaliação gratuita do Aspose.PDF?**
-   - Visita [Teste gratuito do Aspose](https://releases.aspose.com/pdf/java/) para baixar a versão de teste.
-3. **Posso usar o Aspose.PDF para processar documentos grandes?**
-   - Sim, mas considere otimizar seu código e gerenciar recursos de forma eficaz.
-4. **Quais são alguns problemas comuns ao usar o Aspose.PDF?**
-   - Caminhos de arquivo ou versões incorretos podem levar a erros. Sempre verifique-os primeiro.
-5. **Como lidar com tipos de cores indefinidos em páginas PDF?**
-   - Use o caso `3` na instrução switch para identificar e gerenciar essas páginas adequadamente.
+
+**O que é Aspose.PDF para Java?**  
+Uma biblioteca poderosa que permite que desenvolvedores Java criem, manipulem e convertam documentos PDF programaticamente.
+
+**Como faço para obter uma avaliação gratuita do Aspose.PDF?**  
+Visita [Teste gratuito do Aspose](https://releases.aspose.com/pdf/java/) para baixar a versão de teste.
+
+**Posso usar o Aspose.PDF para processar documentos grandes?**  
+Sim, mas considere otimizar seu código e gerenciar recursos de forma eficaz.
+
+**Quais são alguns problemas comuns ao usar o Aspose.PDF?**  
+Caminhos de arquivo ou versões incorretos podem levar a erros. Sempre verifique-os primeiro.
+
+**Como lidar com tipos de cores indefinidos em páginas PDF?**  
+Use o caso `3` na instrução switch para identificar e gerenciar essas páginas adequadamente.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

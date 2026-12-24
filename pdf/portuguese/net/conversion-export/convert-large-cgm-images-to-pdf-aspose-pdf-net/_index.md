@@ -117,16 +117,21 @@ Neste guia, abordamos como converter imagens CGM grandes em documentos PDF usand
 Em seguida, considere explorar recursos adicionais do Aspose.PDF ou integrá-lo a outros sistemas para obter soluções aprimoradas de gerenciamento de documentos.
 
 ## Seção de perguntas frequentes (H2)
-1. **Como lidar com arquivos grandes durante a conversão?**
-   - Otimize o tamanho da página e processe arquivos em lote para gerenciar recursos com eficiência.
-2. **Posso converter outros formatos de imagem usando o Aspose.PDF?**
-   - Sim, o Aspose.PDF suporta vários formatos de imagem além do CGM.
-3. **Qual é a melhor maneira de solucionar erros de conversão?**
-   - Verifique os caminhos dos arquivos de entrada e certifique-se de que todas as dependências estejam instaladas corretamente.
-4. **É possível automatizar esse processo para vários arquivos?**
-   - Com certeza! Implemente processamento em lote no seu script para maior eficiência.
-5. **Como obtenho uma licença temporária para o Aspose.PDF?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença de teste gratuita.
+
+**Como lidar com arquivos grandes durante a conversão?**  
+Otimize o tamanho da página e processe arquivos em lote para gerenciar recursos com eficiência.
+
+**Posso converter outros formatos de imagem usando o Aspose.PDF?**  
+Sim, o Aspose.PDF suporta vários formatos de imagem além do CGM.
+
+**Qual é a melhor maneira de solucionar erros de conversão?**  
+Verifique os caminhos dos arquivos de entrada e certifique-se de que todas as dependências estejam instaladas corretamente.
+
+**É possível automatizar esse processo para vários arquivos?**  
+Com certeza! Implemente processamento em lote no seu script para maior eficiência.
+
+**Como obtenho uma licença temporária para o Aspose.PDF?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença de teste gratuita.
 
 ## Recursos
 - **Documentação**Explore guias detalhados e referências de API em [Documentação do Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

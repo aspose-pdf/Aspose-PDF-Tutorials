@@ -156,20 +156,20 @@ Siap untuk mencobanya sendiri? Terapkan teknik ini dalam proyek PDF .NET Anda be
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan teks tetap dapat dicari saat disembunyikan?**
-   - Mengatur `Invisible` milik suatu `TextFragment`, tapi tetaplah dalam batas `Paragraph`.
+**Bagaimana cara memastikan teks tetap dapat dicari saat disembunyikan?**  
+Mengatur `Invisible` milik suatu `TextFragment`, tapi tetaplah dalam batas `Paragraph`.
 
-2. **Bisakah saya menyembunyikan seluruh halaman, bukan fragmen teks tertentu?**
-   - Gunakan pengaturan visibilitas pada objek halaman, tetapi berhati-hatilah karena ini memengaruhi semua konten.
+**Bisakah saya menyembunyikan seluruh halaman, bukan fragmen teks tertentu?**  
+Gunakan pengaturan visibilitas pada objek halaman, tetapi berhati-hatilah karena ini memengaruhi semua konten.
 
-3. **Apa saja kesalahan umum saat menggunakan TextFragmentAbsorber?**
-   - Pastikan dokumen dimuat dengan benar dan jalur ditentukan dengan benar.
+**Apa saja kesalahan umum saat menggunakan TextFragmentAbsorber?**  
+Pastikan dokumen dimuat dengan benar dan jalur ditentukan dengan benar.
 
-4. **Mungkinkah untuk mengaktifkan tembus pandang secara dinamis?**
-   - Ya, Anda dapat mengubahnya `Invisible` properti saat runtime berdasarkan logika aplikasi Anda.
+**Mungkinkah untuk mengaktifkan tembus pandang secara dinamis?**  
+Ya, Anda dapat mengubahnya `Invisible` properti saat runtime berdasarkan logika aplikasi Anda.
 
-5. **Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**
-   - Gunakan aliran untuk operasi file dan optimalkan memori dengan membuang objek segera.
+**Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**  
+Gunakan aliran untuk operasi file dan optimalkan memori dengan membuang objek segera.
 
 ## Sumber daya
 Untuk informasi dan dukungan lebih lanjut:

@@ -157,20 +157,21 @@ Most már megtanultad, hogyan hozhatsz létre címkézett PDF-et a következő h
 Készen állsz mélyebbre merülni? Tekintsd meg az alábbi forrásainkat!
 
 ## GYIK szekció
-1. **Mi az a címkézett PDF?**
-   címkézett PDF a címkék logikus struktúráját használja a jobb hozzáférhetőség és navigáció érdekében.
-   
-2. **Hogyan biztosíthatom, hogy a dokumentumom hozzáférhető legyen?**
-   Használj hatékonyan címkéket, állíts be nyelvi attribútumokat, és adj meg alternatív szöveget a képekhez.
 
-3. **Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**
-   Igen, megfelelő memóriakezeléssel és erőforrás-optimalizálási technikákkal.
+**Mi az a címkézett PDF?**  
+címkézett PDF a címkék logikus struktúráját használja a jobb hozzáférhetőség és navigáció érdekében.
 
-4. **A Java mely verziói kompatibilisek az Aspose.PDF fájllal?**
-   JDK 8 vagy újabb verzió ajánlott.
+**Hogyan biztosíthatom, hogy a dokumentumom hozzáférhető legyen?**  
+Használj hatékonyan címkéket, állíts be nyelvi attribútumokat, és adj meg alternatív szöveget a képekhez.
 
-5. **Hol találok további példákat és dokumentációt?**
-   Látogassa meg a [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/).
+**Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**  
+Igen, megfelelő memóriakezeléssel és erőforrás-optimalizálási technikákkal.
+
+**A Java mely verziói kompatibilisek az Aspose.PDF fájllal?**  
+JDK 8 vagy újabb verzió ajánlott.
+
+**Hol találok további példákat és dokumentációt?**  
+Látogassa meg a [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF Java dokumentumokhoz](https://reference.aspose.com/pdf/java/)

@@ -152,16 +152,20 @@ Dyk gärna djupare in i dokumentationen och utforska fler funktioner som Aspose.
 
 ## FAQ-sektion
 
-1. **Vad är en PostScript-fil?**
-   - En PS-fil används för att skriva ut dokument av hög kvalitet på skrivare som stöder detta format.
-2. **Kan jag konvertera flera sidor samtidigt?**
-   - Ja, ställ in `printerSettings.Copies` till det antal sidor du vill bearbeta.
-3. **Hur säkerställer jag kompatibilitet med min skrivare?**
-   - Se till att den angivna skrivardrivrutinen är installerad och stöds av ditt operativsystem.
-4. **Vad händer om jag får ett felmeddelande under konverteringen?**
-   - Kontrollera filsökvägar, behörigheter och se till att alla beroenden är korrekt konfigurerade.
-5. **Är Aspose.PDF gratis att använda?**
-   - Du kan ladda ner en gratis testversion för teständamål från [Aspose webbplats](https://releases.aspose.com/pdf/net/).
+**Vad är en PostScript-fil?**  
+En PS-fil används för att skriva ut dokument av hög kvalitet på skrivare som stöder detta format.
+
+**Kan jag konvertera flera sidor samtidigt?**  
+Ja, ställ in `printerSettings.Copies` till det antal sidor du vill bearbeta.
+
+**Hur säkerställer jag kompatibilitet med min skrivare?**  
+Se till att den angivna skrivardrivrutinen är installerad och stöds av ditt operativsystem.
+
+**Vad händer om jag får ett felmeddelande under konverteringen?**  
+Kontrollera filsökvägar, behörigheter och se till att alla beroenden är korrekt konfigurerade.
+
+**Är Aspose.PDF gratis att använda?**  
+Du kan ladda ner en gratis testversion för teständamål från [Aspose webbplats](https://releases.aspose.com/pdf/net/).
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

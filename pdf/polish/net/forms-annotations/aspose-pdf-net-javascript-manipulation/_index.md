@@ -145,16 +145,21 @@ Ten przewodnik przeprowadzi Cię przez potężne możliwości Aspose.PDF dla .NE
 **Następne kroki**:Eksperymentuj z różnymi akcjami JavaScript lub zapoznaj się z dodatkowymi funkcjami oferowanymi przez Aspose.PDF, aby jeszcze bardziej dostosować swoje pliki PDF.
 
 ## Sekcja FAQ
-1. **Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**
-   - Pobierz najnowszą wersję z NuGet, skonfiguruj licencję i zainicjuj ją w swoim projekcie.
-2. **Czy JavaScript można dodać do wszystkich stron?**
-   - Tak, możesz przypisywać akcje indywidualnie lub przechodzić między stronami, aby globalnie stosować skrypty.
-3. **Jakie są najczęstsze problemy przy zapisywaniu plików PDF?**
-   - Sprawdź, czy ścieżki są poprawnie określone i czy dokument nie jest zablokowany przez inny proces.
-4. **Czy Aspose.PDF jest darmowy do użytku komercyjnego?**
-   - Dostępna jest wersja próbna, ale do długoterminowego użytku komercyjnego wymagana jest licencja.
-5. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Stosuj techniki oszczędzające pamięć i jeśli to konieczne, rozważ przetwarzanie w blokach.
+
+**Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**  
+Pobierz najnowszą wersję z NuGet, skonfiguruj licencję i zainicjuj ją w swoim projekcie.
+
+**Czy JavaScript można dodać do wszystkich stron?**  
+Tak, możesz przypisywać akcje indywidualnie lub przechodzić między stronami, aby globalnie stosować skrypty.
+
+**Jakie są najczęstsze problemy przy zapisywaniu plików PDF?**  
+Sprawdź, czy ścieżki są poprawnie określone i czy dokument nie jest zablokowany przez inny proces.
+
+**Czy Aspose.PDF jest darmowy do użytku komercyjnego?**  
+Dostępna jest wersja próbna, ale do długoterminowego użytku komercyjnego wymagana jest licencja.
+
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Stosuj techniki oszczędzające pamięć i jeśli to konieczne, rozważ przetwarzanie w blokach.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

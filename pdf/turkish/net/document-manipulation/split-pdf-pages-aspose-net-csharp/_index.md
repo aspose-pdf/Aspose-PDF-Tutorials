@@ -168,20 +168,20 @@ Bu çözümü projelerinize uygulamayı deneyin ve yarattığı farkı görün!
 
 ## SSS Bölümü
 
-1. **PDF'yi tek sayfalar yerine birden fazla sayfaya bölebilir miyim?**
-   - Evet, değiştirin `SplitToPages` Çok sayfalı ihtiyaçlara uygun bir yöntem.
+**PDF'yi tek sayfalar yerine birden fazla sayfaya bölebilir miyim?**  
+Evet, değiştirin `SplitToPages` Çok sayfalı ihtiyaçlara uygun bir yöntem.
 
-2. **Ya PDF dosyam şifreyle korunuyorsa?**
-   - Bölmeden önce Aspose.PDF'in şifre çözme yöntemlerini kullanın.
+**Ya PDF dosyam şifreyle korunuyorsa?**  
+Bölmeden önce Aspose.PDF'in şifre çözme yöntemlerini kullanın.
 
-3. **Büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**
-   - Performansı optimize etmek için akışları ve bellek yönetiminin en iyi uygulamalarını kullanın.
+**Büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**  
+Performansı optimize etmek için akışları ve bellek yönetiminin en iyi uygulamalarını kullanın.
 
-4. **Bu yöntem tüm .NET sürümleriyle uyumlu mudur?**
-   - Belirli .NET framework'ünüz için Aspose.PDF'nin en son sürümünü kontrol ederek uyumluluğu sağlayın.
+**Bu yöntem tüm .NET sürümleriyle uyumlu mudur?**  
+Belirli .NET framework'ünüz için Aspose.PDF'nin en son sürümünü kontrol ederek uyumluluğu sağlayın.
 
-5. **Aspose.PDF başka hangi özellikleri sunuyor?**
-   - PDF içeriklerini birleştirme, formatları dönüştürme ve düzenleme gibi daha fazla özelliği keşfedin.
+**Aspose.PDF başka hangi özellikleri sunuyor?**  
+PDF içeriklerini birleştirme, formatları dönüştürme ve düzenleme gibi daha fazla özelliği keşfedin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

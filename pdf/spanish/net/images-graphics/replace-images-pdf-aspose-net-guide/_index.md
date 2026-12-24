@@ -120,16 +120,21 @@ Ya aprendió a reemplazar imágenes en un PDF con Aspose.PDF para .NET. Esta pot
 ¿Listo para llevar tu proyecto al siguiente nivel? ¡Prueba a implementar estas técnicas en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.PDF para .NET?**
-   - Es una biblioteca completa para crear y manipular archivos PDF mediante programación.
-2. **¿Puedo reemplazar imágenes en cualquier página de mi PDF?**
-   - Sí, puedes reemplazar imágenes en cualquier página específica utilizando el índice correcto.
-3. **¿Cómo puedo gestionar el reemplazo de varias imágenes en un documento?**
-   - Itere a través de los recursos de cada página y aplique reemplazos según sea necesario.
-4. **¿Qué sucede si la imagen de reemplazo es más grande que la original?**
-   - La biblioteca maneja el escalado, pero es posible que necesites ajustar la configuración de diseño para obtener resultados óptimos.
-5. **¿Existe alguna limitación en los formatos de imagen que puedo utilizar con Aspose.PDF?**
-   - Los formatos admitidos incluyen JPEG, PNG, BMP y GIF, entre otros.
+
+**¿Para qué se utiliza Aspose.PDF para .NET?**  
+Es una biblioteca completa para crear y manipular archivos PDF mediante programación.
+
+**¿Puedo reemplazar imágenes en cualquier página de mi PDF?**  
+Sí, puedes reemplazar imágenes en cualquier página específica utilizando el índice correcto.
+
+**¿Cómo puedo gestionar el reemplazo de varias imágenes en un documento?**  
+Itere a través de los recursos de cada página y aplique reemplazos según sea necesario.
+
+**¿Qué sucede si la imagen de reemplazo es más grande que la original?**  
+La biblioteca maneja el escalado, pero es posible que necesites ajustar la configuración de diseño para obtener resultados óptimos.
+
+**¿Existe alguna limitación en los formatos de imagen que puedo utilizar con Aspose.PDF?**  
+Los formatos admitidos incluyen JPEG, PNG, BMP y GIF, entre otros.
 
 ## Recursos
 - **Documentación:** [Documentos .NET de Aspose.PDF](https://reference.aspose.com/pdf/net/)

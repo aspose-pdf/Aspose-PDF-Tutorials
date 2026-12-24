@@ -147,20 +147,20 @@ Teraz wiesz, jak tworzyć pliki PDF z wciętymi liniami tekstu za pomocą Aspose
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF?**
-   - Biblioteka umożliwiająca programistom .NET tworzenie, edytowanie i konwertowanie dokumentów PDF w ich aplikacjach.
-   
-2. **Jak efektywnie obsługiwać duże ilości danych tekstowych za pomocą Aspose.PDF?**
-   - Warto podzielić treść na fragmenty łatwiejsze do opanowania lub wykorzystać metody przesyłania strumieniowego do przetwarzania.
+**Czym jest Aspose.PDF?**  
+Biblioteka umożliwiająca programistom .NET tworzenie, edytowanie i konwertowanie dokumentów PDF w ich aplikacjach.
 
-3. **Czy mogę użyć tej metody do automatycznego generowania faktur?**
-   - Tak, doskonale nadaje się do tworzenia ustrukturyzowanych i czytelnych faktur.
+**Jak efektywnie obsługiwać duże ilości danych tekstowych za pomocą Aspose.PDF?**  
+Warto podzielić treść na fragmenty łatwiejsze do opanowania lub wykorzystać metody przesyłania strumieniowego do przetwarzania.
 
-4. **Jakie są najlepsze praktyki zarządzania pamięcią w środowisku .NET za pomocą Aspose.PDF?**
-   - Zapewnij właściwą utylizację przedmiotów, korzystając z `using` oświadczeń lub ręcznych metod utylizacji.
+**Czy mogę użyć tej metody do automatycznego generowania faktur?**  
+Tak, doskonale nadaje się do tworzenia ustrukturyzowanych i czytelnych faktur.
 
-5. **Gdzie mogę znaleźć dalszą dokumentację dotyczącą funkcji pliku Aspose.PDF?**
-   - Odwiedzać [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Jakie są najlepsze praktyki zarządzania pamięcią w środowisku .NET za pomocą Aspose.PDF?**  
+Zapewnij właściwą utylizację przedmiotów, korzystając z `using` oświadczeń lub ręcznych metod utylizacji.
+
+**Gdzie mogę znaleźć dalszą dokumentację dotyczącą funkcji pliku Aspose.PDF?**  
+Odwiedzać [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

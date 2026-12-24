@@ -128,16 +128,21 @@ public class Feature2_MakeBookletFromPDF
 **다음 단계**: PDF 병합이나 텍스트 추출 등 문서 처리 기능을 향상하는 다른 Aspose.PDF 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.PDF란 무엇인가요?**
-   - .NET 애플리케이션에서 PDF 파일을 만들고 조작하기 위한 강력한 라이브러리입니다.
-2. **Aspose.PDF로 큰 PDF 파일을 어떻게 처리할 수 있나요?**
-   - 청크 처리와 비동기 방식을 사용하여 메모리 사용을 효과적으로 관리합니다.
-3. **Aspose.PDF는 모든 버전의 .NET과 호환됩니까?**
-   - 네, .NET Framework와 .NET Core를 포함한 다양한 버전을 지원합니다.
-4. **Aspose.PDF를 상업용 프로젝트에 사용할 수 있나요?**
-   - 물론입니다. 하지만 상업적 사용에 적합한 라이선스가 있는지 확인하세요.
-5. **Aspose.PDF 사용에 대한 추가 자료는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/pdf/net/) 그리고 그들의 탐험 [지원 포럼](https://forum.aspose.com/c/pdf/10).
+
+**Aspose.PDF란 무엇인가요?**  
+.NET 애플리케이션에서 PDF 파일을 만들고 조작하기 위한 강력한 라이브러리입니다.
+
+**Aspose.PDF로 큰 PDF 파일을 어떻게 처리할 수 있나요?**  
+청크 처리와 비동기 방식을 사용하여 메모리 사용을 효과적으로 관리합니다.
+
+**Aspose.PDF는 모든 버전의 .NET과 호환됩니까?**  
+네, .NET Framework와 .NET Core를 포함한 다양한 버전을 지원합니다.
+
+**Aspose.PDF를 상업용 프로젝트에 사용할 수 있나요?**  
+물론입니다. 하지만 상업적 사용에 적합한 라이선스가 있는지 확인하세요.
+
+**Aspose.PDF 사용에 대한 추가 자료는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/pdf/net/) 그리고 그들의 탐험 [지원 포럼](https://forum.aspose.com/c/pdf/10).
 
 ## 자원
 - **선적 서류 비치**: [Aspose PDF .NET 참조](https://reference.aspose.com/pdf/net/)

@@ -147,20 +147,20 @@ Nu har du lärt dig hur du skapar PDF-filer med indragna textrader med Aspose.PD
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF?**
-   - Ett bibliotek som gör det möjligt för .NET-utvecklare att skapa, manipulera och konvertera PDF-dokument i sina applikationer.
-   
-2. **Hur hanterar jag stora textdata effektivt med Aspose.PDF?**
-   - Överväg att dela upp innehåll i hanterbara fragment eller använda strömmande metoder för bearbetning.
+**Vad är Aspose.PDF?**  
+Ett bibliotek som gör det möjligt för .NET-utvecklare att skapa, manipulera och konvertera PDF-dokument i sina applikationer.
 
-3. **Kan jag använda den här metoden för att generera fakturor automatiskt?**
-   - Ja, det är perfekt för att skapa strukturerade och läsbara fakturor.
+**Hur hanterar jag stora textdata effektivt med Aspose.PDF?**  
+Överväg att dela upp innehåll i hanterbara fragment eller använda strömmande metoder för bearbetning.
 
-4. **Vilka är de bästa metoderna för minneshantering i .NET med Aspose.PDF?**
-   - Säkerställ korrekt kassering av föremål med hjälp av `using` uttalanden eller manuella kasseringsmetoder.
+**Kan jag använda den här metoden för att generera fakturor automatiskt?**  
+Ja, det är perfekt för att skapa strukturerade och läsbara fakturor.
 
-5. **Var kan jag hitta ytterligare dokumentation om Aspose.PDF-funktioner?**
-   - Besök [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
+**Vilka är de bästa metoderna för minneshantering i .NET med Aspose.PDF?**  
+Säkerställ korrekt kassering av föremål med hjälp av `using` uttalanden eller manuella kasseringsmetoder.
+
+**Var kan jag hitta ytterligare dokumentation om Aspose.PDF-funktioner?**  
+Besök [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
 
 ## Resurser
 

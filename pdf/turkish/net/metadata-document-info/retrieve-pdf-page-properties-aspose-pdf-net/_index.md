@@ -179,16 +179,20 @@ Bu kılavuzu takip ederek, PDF belgelerinizden temel sayfa özelliklerini almak 
 
 ## SSS Bölümü
 
-1. **Aspose.PDF şifreli PDF'leri işleyebilir mi?**
-   - Evet, ancak bunları çözmek için öncelikle ek adımların atılması gerekiyor.
-2. **Sanat kutusu ile ürün kutusu boyutları arasındaki fark nedir?**
-   - Sanat kutusu, kenar boşlukları da dahil olmak üzere tüm sayfa içeriğinin sınırlarını tanımlarken, kırpma kutusu görüntülenecek veya yazdırılacak bölgeyi belirtir.
-3. **Büyük PDF dosyalarını performans sorunları yaşamadan nasıl işleyebilirim?**
-   - Gerekirse belleği verimli kullanan işlemleri kullanın ve sayfaları gruplar halinde işleyin.
-4. **Aspose.PDF .NET Core ile uyumlu mu?**
-   - Evet, .NET Core ortamlarında tam olarak desteklenmektedir.
-5. **Aspose.PDF for .NET kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose GitHub Deposu](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) Örnek projeler ve kod parçacıkları için.
+**Aspose.PDF şifreli PDF'leri işleyebilir mi?**  
+Evet, ancak bunları çözmek için öncelikle ek adımların atılması gerekiyor.
+
+**Sanat kutusu ile ürün kutusu boyutları arasındaki fark nedir?**  
+Sanat kutusu, kenar boşlukları da dahil olmak üzere tüm sayfa içeriğinin sınırlarını tanımlarken, kırpma kutusu görüntülenecek veya yazdırılacak bölgeyi belirtir.
+
+**Büyük PDF dosyalarını performans sorunları yaşamadan nasıl işleyebilirim?**  
+Gerekirse belleği verimli kullanan işlemleri kullanın ve sayfaları gruplar halinde işleyin.
+
+**Aspose.PDF .NET Core ile uyumlu mu?**  
+Evet, .NET Core ortamlarında tam olarak desteklenmektedir.
+
+**Aspose.PDF for .NET kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose GitHub Deposu](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) Örnek projeler ve kod parçacıkları için.
 
 ## Kaynaklar
 

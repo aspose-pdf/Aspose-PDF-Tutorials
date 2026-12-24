@@ -105,16 +105,21 @@ Je hebt geleerd hoe je CGM-afbeeldingen naar PDF kunt converteren met Aspose.PDF
 Klaar om te beginnen met converteren? Implementeer deze stappen vandaag nog in uw project!
 
 ## FAQ-sectie
-1. **Wat is een CGM-bestand?**
-   - Een computergraphicsmetabestand dat wordt gebruikt voor het opslaan van vectorgrafische gegevens.
-2. **Kan ik andere afbeeldingformaten converteren met Aspose.PDF?**
-   - Ja, Aspose.PDF ondersteunt talloze formaten, zoals TIFF, PNG en meer.
-3. **Hoe kan ik grote bestanden efficiënt verwerken?**
-   - Maak waar mogelijk gebruik van geheugenbesparende methoden en batchverwerking.
-4. **Wat als mijn licentie tijdens het gebruik verloopt?**
-   - Zorg ervoor dat u uw licentie verlengt of vernieuwt om serviceonderbrekingen te voorkomen.
-5. **Is Aspose.PDF gratis voor commercieel gebruik?**
-   - Er is een proefversie beschikbaar, maar voor volledig commercieel gebruik is een betaalde licentie vereist.
+
+**Wat is een CGM-bestand?**  
+Een computergraphicsmetabestand dat wordt gebruikt voor het opslaan van vectorgrafische gegevens.
+
+**Kan ik andere afbeeldingformaten converteren met Aspose.PDF?**  
+Ja, Aspose.PDF ondersteunt talloze formaten, zoals TIFF, PNG en meer.
+
+**Hoe kan ik grote bestanden efficiënt verwerken?**  
+Maak waar mogelijk gebruik van geheugenbesparende methoden en batchverwerking.
+
+**Wat als mijn licentie tijdens het gebruik verloopt?**  
+Zorg ervoor dat u uw licentie verlengt of vernieuwt om serviceonderbrekingen te voorkomen.
+
+**Is Aspose.PDF gratis voor commercieel gebruik?**  
+Er is een proefversie beschikbaar, maar voor volledig commercieel gebruik is een betaalde licentie vereist.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

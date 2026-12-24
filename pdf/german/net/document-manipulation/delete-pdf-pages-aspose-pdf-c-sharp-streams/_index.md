@@ -129,16 +129,21 @@ So erkunden Sie die Funktionen von Aspose.PDF weiter oder suchen weitere Unterst
 **Nächste Schritte:** Versuchen Sie, diese Lösung in Ihre Projekte zu integrieren, und experimentieren Sie mit anderen PDF-Bearbeitungstechniken!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von PDF-Dokumenten in einer .NET-Umgebung.
-2. **Wie gehe ich mit Fehlern beim Löschen von Seiten um?**
-   - Stellen Sie sicher, dass die Dateiströme vor den Vorgängen geöffnet sind, und validieren Sie die Seitenzahlen.
-3. **Kann ich mehrere Seitenbereiche gleichzeitig löschen?**
-   - Geben Sie derzeit jede Seitenzahl in einem Array zum Löschen an.
-4. **Ist die Nutzung von Aspose.PDF kostenlos?**
-   - Eine Testversion ist verfügbar; für die volle Funktionalität ist eine Lizenz erforderlich.
-5. **Was soll ich tun, wenn die Größe der geänderten PDF-Datei unerwartet zunimmt?**
-   - Überprüfen Sie, ob bei der Verarbeitung zusätzliche eingebettete Elemente oder Metadaten enthalten sein könnten.
+
+**Was ist Aspose.PDF für .NET?**  
+Eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von PDF-Dokumenten in einer .NET-Umgebung.
+
+**Wie gehe ich mit Fehlern beim Löschen von Seiten um?**  
+Stellen Sie sicher, dass die Dateiströme vor den Vorgängen geöffnet sind, und validieren Sie die Seitenzahlen.
+
+**Kann ich mehrere Seitenbereiche gleichzeitig löschen?**  
+Geben Sie derzeit jede Seitenzahl in einem Array zum Löschen an.
+
+**Ist die Nutzung von Aspose.PDF kostenlos?**  
+Eine Testversion ist verfügbar; für die volle Funktionalität ist eine Lizenz erforderlich.
+
+**Was soll ich tun, wenn die Größe der geänderten PDF-Datei unerwartet zunimmt?**  
+Überprüfen Sie, ob bei der Verarbeitung zusätzliche eingebettete Elemente oder Metadaten enthalten sein könnten.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

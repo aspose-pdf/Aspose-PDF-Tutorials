@@ -162,20 +162,20 @@ Sẵn sàng thử thách tiếp theo chưa? Hãy thử tối ưu hóa PDF ngay h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng NuGet Package Manager, .NET CLI hoặc tải xuống trực tiếp từ [Trang web Aspose](https://releases.aspose.com/pdf/net/).
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng NuGet Package Manager, .NET CLI hoặc tải xuống trực tiếp từ [Trang web Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **Tính năng nội dung trang có thể tái sử dụng là gì?**
-   - Nó cho phép tệp PDF lưu trữ các thành phần lặp lại trên nhiều trang ở cùng một vị trí, giúp giảm kích thước tệp.
+**Tính năng nội dung trang có thể tái sử dụng là gì?**  
+Nó cho phép tệp PDF lưu trữ các thành phần lặp lại trên nhiều trang ở cùng một vị trí, giúp giảm kích thước tệp.
 
-3. **Tôi có thể sử dụng Aspose.PDF cho .NET mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để truy cập đầy đủ tính năng tạm thời.
+**Tôi có thể sử dụng Aspose.PDF cho .NET mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để truy cập đầy đủ tính năng tạm thời.
 
-4. **Lợi ích của việc tối ưu hóa tệp PDF là gì?**
-   - Giảm yêu cầu lưu trữ, thời gian tải nhanh hơn và khả năng chia sẻ được cải thiện.
+**Lợi ích của việc tối ưu hóa tệp PDF là gì?**  
+Giảm yêu cầu lưu trữ, thời gian tải nhanh hơn và khả năng chia sẻ được cải thiện.
 
-5. **Làm thế nào để áp dụng giấy phép trong Aspose.PDF?**
-   - Sử dụng `SetLicense` phương pháp với đường dẫn tệp giấy phép của bạn để mở khóa tất cả các tính năng.
+**Làm thế nào để áp dụng giấy phép trong Aspose.PDF?**  
+Sử dụng `SetLicense` phương pháp với đường dẫn tệp giấy phép của bạn để mở khóa tất cả các tính năng.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

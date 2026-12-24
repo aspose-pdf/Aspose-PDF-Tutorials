@@ -123,16 +123,21 @@ Pertimbangkan untuk mengeksplorasi fitur tambahan seperti konversi dan manipulas
 Kami mendorong Anda untuk menerapkan konsep ini dalam proyek Anda dan mengeksplorasi dokumentasi lebih lanjut untuk membuka lebih banyak potensi.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani PDF terenkripsi dengan Aspose.PDF?**
-   - Gunakan `Document` fitur dekripsi kelas sebelum mengekstraksi teks.
-2. **Bisakah saya mengekstrak gambar beserta teks dari PDF?**
-   - Ya, gunakan `ImagePlacementAbsorber` untuk ekstraksi gambar bersama teks.
-3. **Bagaimana jika saya mengalami masalah pemformatan selama ekstraksi teks?**
-   - Sesuaikan pengaturan ekstraktor atau praproses PDF untuk menstandardisasi pemformatan.
-4. **Apakah Aspose.PDF kompatibel dengan semua versi .NET?**
-   - Mendukung berbagai macam kerangka kerja .NET, tetapi selalu periksa detail kompatibilitas terkini.
-5. **Bagaimana cara memecahkan masalah kesalahan umum dalam ekstraksi teks?**
-   - Tinjau pesan kesalahan dengan saksama dan konsultasikan forum dukungan Aspose untuk mendapatkan solusinya.
+
+**Bagaimana cara menangani PDF terenkripsi dengan Aspose.PDF?**  
+Gunakan `Document` fitur dekripsi kelas sebelum mengekstraksi teks.
+
+**Bisakah saya mengekstrak gambar beserta teks dari PDF?**  
+Ya, gunakan `ImagePlacementAbsorber` untuk ekstraksi gambar bersama teks.
+
+**Bagaimana jika saya mengalami masalah pemformatan selama ekstraksi teks?**  
+Sesuaikan pengaturan ekstraktor atau praproses PDF untuk menstandardisasi pemformatan.
+
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET?**  
+Mendukung berbagai macam kerangka kerja .NET, tetapi selalu periksa detail kompatibilitas terkini.
+
+**Bagaimana cara memecahkan masalah kesalahan umum dalam ekstraksi teks?**  
+Tinjau pesan kesalahan dengan saksama dan konsultasikan forum dukungan Aspose untuk mendapatkan solusinya.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

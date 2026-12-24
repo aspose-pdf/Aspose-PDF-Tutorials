@@ -157,16 +157,21 @@ Agora, você já deve ter um bom domínio da criação de PDFs marcados usando o
 Pronto para criar seus próprios PDFs com tags? Experimente implementar a solução hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é um PDF marcado?**
-   - Um PDF marcado inclui estrutura semântica, melhorando a acessibilidade para leitores de tela.
-2. **Posso adicionar imagens ao meu PDF marcado usando o Aspose.PDF?**
-   - Sim, você pode incluir imagens e marcá-las de forma semelhante aos elementos de texto.
-3. **Como lidar com documentos grandes de forma eficiente?**
-   - Divida o documento em seções e otimize o uso de recursos conforme discutido acima.
-4. **Quais idiomas são suportados para marcação?**
-   - Qualquer código de idioma ISO 639-1 é suportado; consulte a documentação do Aspose para obter detalhes.
-5. **Existe um limite para o número de cabeçalhos ou blocos de texto em um PDF?**
-   - Não, mas o desempenho pode variar de acordo com o tamanho e a complexidade do documento.
+
+**O que é um PDF marcado?**  
+Um PDF marcado inclui estrutura semântica, melhorando a acessibilidade para leitores de tela.
+
+**Posso adicionar imagens ao meu PDF marcado usando o Aspose.PDF?**  
+Sim, você pode incluir imagens e marcá-las de forma semelhante aos elementos de texto.
+
+**Como lidar com documentos grandes de forma eficiente?**  
+Divida o documento em seções e otimize o uso de recursos conforme discutido acima.
+
+**Quais idiomas são suportados para marcação?**  
+Qualquer código de idioma ISO 639-1 é suportado; consulte a documentação do Aspose para obter detalhes.
+
+**Existe um limite para o número de cabeçalhos ou blocos de texto em um PDF?**  
+Não, mas o desempenho pode variar de acordo com o tamanho e a complexidade do documento.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

@@ -141,20 +141,21 @@ Vous devriez désormais pouvoir créer facilement des PDF multicouches avec Aspo
 Prêt à approfondir vos connaissances ? Commencez à expérimenter dès aujourd'hui !
 
 ## Section FAQ (H2)
-1. **Comment puis-je modifier le style de police dans mon PDF ?**
-   - Utiliser `TextState.FontStyle` dans un `TextFragment`.
 
-2. **Que faire si mes images ne s’affichent pas correctement ?**
-   - Assurez-vous que les chemins d’accès aux images sont corrects et accessibles.
+**Comment puis-je modifier le style de police dans mon PDF ?**  
+Utiliser `TextState.FontStyle` dans un `TextFragment`.
 
-3. **Aspose.PDF peut-il être utilisé pour le traitement par lots de documents ?**
-   - Oui, il prend en charge la gestion efficace de plusieurs fichiers.
+**Que faire si mes images ne s’affichent pas correctement ?**  
+Assurez-vous que les chemins d’accès aux images sont corrects et accessibles.
 
-4. **Comment gérer les problèmes de licence avec Aspose.PDF ?**
-   - Se référer à la [Achat Aspose](https://purchase.aspose.com/buy) page pour les détails de la licence.
+**Aspose.PDF peut-il être utilisé pour le traitement par lots de documents ?**  
+Oui, il prend en charge la gestion efficace de plusieurs fichiers.
 
-5. **Quelles sont les étapes de dépannage courantes si mon PDF ne s’enregistre pas ?**
-   - Vérifiez les chemins d’accès aux fichiers, les autorisations et assurez-vous de l’initialisation correcte de l’objet Document.
+**Comment gérer les problèmes de licence avec Aspose.PDF ?**  
+Se référer à la [Achat Aspose](https://purchase.aspose.com/buy) page pour les détails de la licence.
+
+**Quelles sont les étapes de dépannage courantes si mon PDF ne s’enregistre pas ?**  
+Vérifiez les chemins d’accès aux fichiers, les autorisations et assurez-vous de l’initialisation correcte de l’objet Document.
 
 ## Ressources
 - **Documentation**:Guides complets à [Documentation Aspose](https://reference.aspose.com/pdf/net/)

@@ -163,16 +163,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xuất dữ l
 - Thử nghiệm tích hợp chức năng này vào các ứng dụng hoặc quy trình làm việc lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể tùy chỉnh đường viền và màu sắc của ô không?**
-   - Có, bạn có thể sử dụng `BorderInfo` để thiết lập thuộc tính đường viền và sử dụng cài đặt màu cho mỗi ô.
-2. **Nếu tệp Excel của tôi có nhiều trang tính thì sao?**
-   - Bạn cần chỉ định bảng tính nào sẽ xuất bằng cách thay đổi chỉ mục trong `workbook.Worksheets`.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý dữ liệu theo từng đợt và sử dụng phương pháp không đồng bộ để xử lý các tệp lớn.
-4. **Phương pháp này có thể tích hợp với các ứng dụng web không?**
-   - Có, Aspose.PDF có thể được sử dụng trong cả ứng dụng máy tính để bàn và web, bao gồm cả các dự án ASP.NET.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Tôi có thể tùy chỉnh đường viền và màu sắc của ô không?**  
+Có, bạn có thể sử dụng `BorderInfo` để thiết lập thuộc tính đường viền và sử dụng cài đặt màu cho mỗi ô.
+
+**Nếu tệp Excel của tôi có nhiều trang tính thì sao?**  
+Bạn cần chỉ định bảng tính nào sẽ xuất bằng cách thay đổi chỉ mục trong `workbook.Worksheets`.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý dữ liệu theo từng đợt và sử dụng phương pháp không đồng bộ để xử lý các tệp lớn.
+
+**Phương pháp này có thể tích hợp với các ứng dụng web không?**  
+Có, Aspose.PDF có thể được sử dụng trong cả ứng dụng máy tính để bàn và web, bao gồm cả các dự án ASP.NET.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu PDF .NET của Aspose](https://reference.aspose.com/pdf/net/)

@@ -129,16 +129,21 @@ Seguindo este guia, você aprendeu a definir privilégios em documentos PDF usan
 **Próximos passos:** Experimente diferentes configurações de privilégios e integre essas práticas aos seus projetos para garantir o compartilhamento seguro de documentos.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.PDF para Java?**
-   - Use Maven ou Gradle como mostrado acima ou baixe diretamente do [Site Aspose](https://releases.aspose.com/pdf/java/).
-2. **Quais algoritmos de criptografia são suportados pelo Aspose.PDF?**
-   - Aspose.PDF suporta AESx128 e outros algoritmos robustos para segurança de documentos.
-3. **Posso definir privilégios em um novo documento PDF?**
-   - Sim, você pode definir privilégios antes de salvar qualquer conteúdo no PDF.
-4. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Otimize o uso da memória descartando `Document` objetos prontamente e ajustando o tamanho do heap do Java, se necessário.
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.PDF?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para guias abrangentes e referências de API.
+
+**Como instalo o Aspose.PDF para Java?**  
+Use Maven ou Gradle como mostrado acima ou baixe diretamente do [Site Aspose](https://releases.aspose.com/pdf/java/).
+
+**Quais algoritmos de criptografia são suportados pelo Aspose.PDF?**  
+Aspose.PDF suporta AESx128 e outros algoritmos robustos para segurança de documentos.
+
+**Posso definir privilégios em um novo documento PDF?**  
+Sim, você pode definir privilégios antes de salvar qualquer conteúdo no PDF.
+
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Otimize o uso da memória descartando `Document` objetos prontamente e ajustando o tamanho do heap do Java, se necessário.
+
+**Onde posso encontrar mais informações sobre os recursos do Aspose.PDF?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose PDF para Java](https://reference.aspose.com/pdf/java/)

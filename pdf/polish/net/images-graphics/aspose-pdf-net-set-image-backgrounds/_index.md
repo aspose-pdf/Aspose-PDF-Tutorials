@@ -147,20 +147,20 @@ Poznaj inne funkcje Aspose.PDF, takie jak manipulacja tekstem lub dodawanie znak
 
 ## Sekcja FAQ (H2)
 
-1. **Czy mogę używać tej funkcji w aplikacji internetowej?**
-   Tak, Aspose.PDF można bezproblemowo zintegrować z aplikacjami ASP.NET.
+**Czy mogę używać tej funkcji w aplikacji internetowej?**  
+Tak, Aspose.PDF można bezproblemowo zintegrować z aplikacjami ASP.NET.
 
-2. **Czy można ustawić różne tła dla każdej strony?**
-   Oczywiście! Skonfiguruj `BackgroundArtifact` indywidualnie dla każdej strony.
+**Czy można ustawić różne tła dla każdej strony?**  
+Oczywiście! Skonfiguruj `BackgroundArtifact` indywidualnie dla każdej strony.
 
-3. **Jakie formaty obrazów są obsługiwane jako tła?**
-   Obsługiwane są formaty takie jak JPEG, PNG i BMP. Upewnij się, że Twoje obrazy są zgodne z Aspose.PDF.
+**Jakie formaty obrazów są obsługiwane jako tła?**  
+Obsługiwane są formaty takie jak JPEG, PNG i BMP. Upewnij się, że Twoje obrazy są zgodne z Aspose.PDF.
 
-4. **Jak mam sobie poradzić z licencjonowaniem, jeśli mój projekt wejdzie w fazę produkcji?**
-   Kup licencję, aby uzyskać pełny dostęp do wszystkich funkcji bez ograniczeń i znaków wodnych.
+**Jak mam sobie poradzić z licencjonowaniem, jeśli mój projekt wejdzie w fazę produkcji?**  
+Kup licencję, aby uzyskać pełny dostęp do wszystkich funkcji bez ograniczeń i znaków wodnych.
 
-5. **Czy można to zautomatyzować w przetwarzaniu wsadowym?**
-   Tak, możesz zautomatyzować proces, pisząc skrypt i korzystając z kompleksowego interfejsu API Aspose.PDF.
+**Czy można to zautomatyzować w przetwarzaniu wsadowym?**  
+Tak, możesz zautomatyzować proces, pisząc skrypt i korzystając z kompleksowego interfejsu API Aspose.PDF.
 
 ## Zasoby
 

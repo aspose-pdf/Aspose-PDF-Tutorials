@@ -129,20 +129,20 @@ Khám phá tài liệu mở rộng hoặc thử nghiệm các tính năng khác 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Siêu dữ liệu XMP là gì?**
-   - XMP (Nền tảng siêu dữ liệu mở rộng) là một tiêu chuẩn để quản lý siêu thông tin về tài liệu và phương tiện kỹ thuật số.
+**Siêu dữ liệu XMP là gì?**  
+XMP (Nền tảng siêu dữ liệu mở rộng) là một tiêu chuẩn để quản lý siêu thông tin về tài liệu và phương tiện kỹ thuật số.
 
-2. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng các biện pháp xử lý tệp hiệu quả, chỉ tải các phần cần thiết của tài liệu khi có thể và đảm bảo xử lý các đối tượng đúng cách.
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng các biện pháp xử lý tệp hiệu quả, chỉ tải các phần cần thiết của tài liệu khi có thể và đảm bảo xử lý các đối tượng đúng cách.
 
-3. **Tôi có thể sửa đổi siêu dữ liệu hiện có trong PDF bằng Aspose.PDF không?**
-   - Có, bạn có thể đọc và ghi đè lên các trường siêu dữ liệu hiện có trong tài liệu PDF.
+**Tôi có thể sửa đổi siêu dữ liệu hiện có trong PDF bằng Aspose.PDF không?**  
+Có, bạn có thể đọc và ghi đè lên các trường siêu dữ liệu hiện có trong tài liệu PDF.
 
-4. **Một số lỗi thường gặp khi thiết lập siêu dữ liệu XMP là gì?**
-   - Các vấn đề thường gặp bao gồm đăng ký không gian tên không chính xác hoặc cố gắng truy cập vào các thuộc tính siêu dữ liệu không tồn tại.
+**Một số lỗi thường gặp khi thiết lập siêu dữ liệu XMP là gì?**  
+Các vấn đề thường gặp bao gồm đăng ký không gian tên không chính xác hoặc cố gắng truy cập vào các thuộc tính siêu dữ liệu không tồn tại.
 
-5. **Có hỗ trợ xử lý hàng loạt nhiều tệp PDF không?**
-   - Aspose.PDF hỗ trợ lặp lại các thư mục tệp PDF và áp dụng các thao tác trong một vòng lặp, cho phép xử lý hàng loạt.
+**Có hỗ trợ xử lý hàng loạt nhiều tệp PDF không?**  
+Aspose.PDF hỗ trợ lặp lại các thư mục tệp PDF và áp dụng các thao tác trong một vòng lặp, cho phép xử lý hàng loạt.
 
 ## Tài nguyên
 

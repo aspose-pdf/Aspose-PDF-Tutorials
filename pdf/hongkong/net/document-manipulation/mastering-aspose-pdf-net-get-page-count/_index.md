@@ -152,16 +152,21 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.Pages
 - 透過修改程式碼進行實驗來處理文件中不同類型的內容。
 
 ## 常見問題部分
-1. **Aspose.PDF for .NET 用於什麼？**
-   - 它是一個綜合性的庫，允許開發人員以程式設計方式建立、編輯和操作 PDF 文件。
-2. **如何在我的電腦上安裝 Aspose.PDF？**
-   - 您可以使用命令透過 NuGet 套件管理器安裝它 `Install-Package Aspose。PDF`.
-3. **我需要 Aspose.PDF 的授權嗎？**
-   - 可以免費試用，但要無限制地進行生產使用，您需要購買或申請臨時許可證。
-4. **我可以計算現有 PDF 文件的頁數嗎？**
-   - 是的，只需使用 `Document doc = new Document("yourfile.pdf");` 然後獲取頁數 `doc。Pages.Count`.
-5. **使用 Aspose.PDF for .NET 時有哪些常見問題？**
-   - 常見問題包括許可證設定不正確、版本不符或檔案路徑錯誤。
+
+**Aspose.PDF for .NET 用於什麼？**  
+它是一個綜合性的庫，允許開發人員以程式設計方式建立、編輯和操作 PDF 文件。
+
+**如何在我的電腦上安裝 Aspose.PDF？**  
+您可以使用命令透過 NuGet 套件管理器安裝它 `Install-Package Aspose。PDF`.
+
+**我需要 Aspose.PDF 的授權嗎？**  
+可以免費試用，但要無限制地進行生產使用，您需要購買或申請臨時許可證。
+
+**我可以計算現有 PDF 文件的頁數嗎？**  
+是的，只需使用 `Document doc = new Document("yourfile.pdf");` 然後獲取頁數 `doc。Pages.Count`.
+
+**使用 Aspose.PDF for .NET 時有哪些常見問題？**  
+常見問題包括許可證設定不正確、版本不符或檔案路徑錯誤。
 
 ## 資源
 - **文件**： [Aspose PDF文檔](https://reference.aspose.com/pdf/net/)

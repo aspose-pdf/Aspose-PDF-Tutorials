@@ -132,16 +132,20 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans d'autres f
 
 ## Section FAQ
 
-1. **Quel est le but de vérifier les champs obligatoires dans les PDF ?**
-   - S'assure que toutes les informations nécessaires sont fournies avant la soumission du formulaire.
-2. **Puis-je utiliser Aspose.PDF avec n'importe quelle version de .NET ?**
-   - Oui, il prend en charge plusieurs versions, notamment .NET Framework et .NET Core/5+.
-3. **Comment gérer les erreurs lors du chargement d'un document PDF ?**
-   - Utilisez des blocs try-catch pour gérer avec élégance les exceptions pendant les opérations sur les fichiers.
-4. **Existe-t-il une limite au nombre de champs pouvant être vérifiés ?**
-   - Non, vous pouvez cocher autant de champs que présents dans votre formulaire PDF.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.PDF pour .NET ?**
-   - Explorez le [documentation officielle](https://reference.aspose.com/pdf/net/) pour des guides et des exemples complets.
+**Quel est le but de vérifier les champs obligatoires dans les PDF ?**  
+S'assure que toutes les informations nécessaires sont fournies avant la soumission du formulaire.
+
+**Puis-je utiliser Aspose.PDF avec n'importe quelle version de .NET ?**  
+Oui, il prend en charge plusieurs versions, notamment .NET Framework et .NET Core/5+.
+
+**Comment gérer les erreurs lors du chargement d'un document PDF ?**  
+Utilisez des blocs try-catch pour gérer avec élégance les exceptions pendant les opérations sur les fichiers.
+
+**Existe-t-il une limite au nombre de champs pouvant être vérifiés ?**  
+Non, vous pouvez cocher autant de champs que présents dans votre formulaire PDF.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.PDF pour .NET ?**  
+Explorez le [documentation officielle](https://reference.aspose.com/pdf/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation**: https://reference.aspose.com/pdf/net/

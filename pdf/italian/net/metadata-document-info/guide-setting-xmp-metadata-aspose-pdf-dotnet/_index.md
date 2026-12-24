@@ -129,20 +129,20 @@ Esplora l'ampia documentazione o sperimenta altre funzionalità come l'estrazion
 
 ## Sezione FAQ
 
-1. **Cosa sono i metadati XMP?**
-   - XMP (Extensible Metadata Platform) è uno standard per la gestione delle metainformazioni sui documenti e sui media digitali.
+**Cosa sono i metadati XMP?**  
+XMP (Extensible Metadata Platform) è uno standard per la gestione delle metainformazioni sui documenti e sui media digitali.
 
-2. **Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**
-   - Utilizzare pratiche efficienti di gestione dei file, caricare solo le parti necessarie del documento quando possibile e garantire il corretto smaltimento degli oggetti.
+**Come posso gestire file PDF di grandi dimensioni con Aspose.PDF?**  
+Utilizzare pratiche efficienti di gestione dei file, caricare solo le parti necessarie del documento quando possibile e garantire il corretto smaltimento degli oggetti.
 
-3. **Posso modificare i metadati esistenti in un PDF utilizzando Aspose.PDF?**
-   - Sì, puoi leggere e sovrascrivere i campi metadati esistenti in un documento PDF.
+**Posso modificare i metadati esistenti in un PDF utilizzando Aspose.PDF?**  
+Sì, puoi leggere e sovrascrivere i campi metadati esistenti in un documento PDF.
 
-4. **Quali sono alcuni errori comuni durante l'impostazione dei metadati XMP?**
-   - Tra i problemi più comuni rientrano la registrazione errata dello spazio dei nomi o il tentativo di accedere a proprietà di metadati inesistenti.
+**Quali sono alcuni errori comuni durante l'impostazione dei metadati XMP?**  
+Tra i problemi più comuni rientrano la registrazione errata dello spazio dei nomi o il tentativo di accedere a proprietà di metadati inesistenti.
 
-5. **È supportato l'elaborazione batch di più PDF?**
-   - Aspose.PDF supporta l'iterazione sulle directory dei file PDF e l'applicazione di operazioni in un ciclo, consentendo l'elaborazione in batch.
+**È supportato l'elaborazione batch di più PDF?**  
+Aspose.PDF supporta l'iterazione sulle directory dei file PDF e l'applicazione di operazioni in un ciclo, consentendo l'elaborazione in batch.
 
 ## Risorse
 

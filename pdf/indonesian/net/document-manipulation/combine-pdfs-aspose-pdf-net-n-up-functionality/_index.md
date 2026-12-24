@@ -148,16 +148,21 @@ Kami telah menjajaki cara menggabungkan beberapa dokumen PDF secara efektif meng
 Siap untuk mencobanya? Pelajari sumber daya kami dan mulailah menerapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Apa fungsi N-Up di Aspose.PDF?**
-   N-Up memungkinkan Anda menggabungkan beberapa halaman dari berbagai PDF menjadi satu dokumen, mengaturnya dalam format kisi untuk penggunaan ruang yang efisien.
-2. **Bisakah saya langsung menggunakan Aspose.PDF tanpa membeli lisensi?**
-   Ya, mulailah dengan versi uji coba gratis untuk menjelajahi fitur dan memutuskan kebutuhan Anda sebelum membeli.
-3. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   Gunakan FileStreams untuk mengelola data dalam potongan-potongan, meminimalkan penggunaan memori selama pemrosesan.
-4. **Masalah umum apa yang mungkin muncul saat menggabungkan PDF?**
-   Pastikan jalur berkas sudah benar, aliran ditutup dengan benar setelah digunakan, dan periksa kompatibilitas dengan format PDF yang sedang Anda gunakan.
-5. **Apakah Aspose.PDF kompatibel dengan semua platform .NET?**
-   Ya, aplikasi ini mendukung berbagai versi .NET Framework dan .NET Core, yang membuatnya serbaguna di berbagai lingkungan pengembangan.
+
+**Apa fungsi N-Up di Aspose.PDF?**  
+N-Up memungkinkan Anda menggabungkan beberapa halaman dari berbagai PDF menjadi satu dokumen, mengaturnya dalam format kisi untuk penggunaan ruang yang efisien.
+
+**Bisakah saya langsung menggunakan Aspose.PDF tanpa membeli lisensi?**  
+Ya, mulailah dengan versi uji coba gratis untuk menjelajahi fitur dan memutuskan kebutuhan Anda sebelum membeli.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan FileStreams untuk mengelola data dalam potongan-potongan, meminimalkan penggunaan memori selama pemrosesan.
+
+**Masalah umum apa yang mungkin muncul saat menggabungkan PDF?**  
+Pastikan jalur berkas sudah benar, aliran ditutup dengan benar setelah digunakan, dan periksa kompatibilitas dengan format PDF yang sedang Anda gunakan.
+
+**Apakah Aspose.PDF kompatibel dengan semua platform .NET?**  
+Ya, aplikasi ini mendukung berbagai versi .NET Framework dan .NET Core, yang membuatnya serbaguna di berbagai lingkungan pengembangan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

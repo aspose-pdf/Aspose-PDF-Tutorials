@@ -170,20 +170,20 @@ fileSecurity.Save("output.pdf"); // 儲存更新後的文檔
 
 ## 常見問題部分
 
-1. **設定 PDF 權限的主要目的是什麼？**
-   設定 PDF 權限有助於控制使用者操作，保護文件的完整性和機密性。
+**設定 PDF 權限的主要目的是什麼？**  
+設定 PDF 權限有助於控制使用者操作，保護文件的完整性和機密性。
 
-2. **我可以一次設定多個權限嗎？**
-   是的，您可以同時配置各種權限，例如列印、複製和修改 `DocumentPrivilege`。
+**我可以一次設定多個權限嗎？**  
+是的，您可以同時配置各種權限，例如列印、複製和修改 `DocumentPrivilege`。
 
-3. **如何處理權限設定中的錯誤？**
-   確保遵循正確的方法順序：先綁定 PDF，然後設定權限。
+**如何處理權限設定中的錯誤？**  
+確保遵循正確的方法順序：先綁定 PDF，然後設定權限。
 
-4. **Aspose.PDF for .NET 適合大規模文件處理嗎？**
-   是的，透過適當的效能最佳化技術，如批次和高效的記憶體管理。
+**Aspose.PDF for .NET 適合大規模文件處理嗎？**  
+是的，透過適當的效能最佳化技術，如批次和高效的記憶體管理。
 
-5. **在哪裡可以找到 Aspose.PDF 中的更多進階功能？**
-   查看 [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/) 有關加密、表單處理和其他高級功能的詳細指南。
+**在哪裡可以找到 Aspose.PDF 中的更多進階功能？**  
+查看 [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/) 有關加密、表單處理和其他高級功能的詳細指南。
 
 ## 資源
 - **文件**： [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)

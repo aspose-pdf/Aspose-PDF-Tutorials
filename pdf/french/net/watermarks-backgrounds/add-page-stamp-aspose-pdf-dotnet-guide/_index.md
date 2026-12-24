@@ -128,16 +128,21 @@ Pour garantir des performances fluides lors de l'utilisation d'Aspose.PDF :
 Dans ce guide, nous avons découvert comment ajouter des tampons de page avec Aspose.PDF pour .NET. En suivant ces étapes, vous pouvez enrichir vos documents PDF avec des tampons ou des filigranes personnalisés, adaptés à des pages spécifiques. N'hésitez pas à expérimenter davantage en explorant d'autres fonctionnalités d'Aspose.PDF, comme l'ajout d'en-têtes et de pieds de page ou la modification des paramètres de sécurité des documents.
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.PDF pour .NET ?**
-   - Il est utilisé pour créer, éditer et convertir des documents PDF dans un environnement .NET.
-2. **Comment puis-je m'assurer que mon tampon apparaît correctement sur la page ?**
-   - Ajuster le `SetOrigin` coordonnées pour positionner votre tampon avec précision.
-3. **Puis-je appliquer des tampons sur toutes les pages d’un document ?**
-   - Oui, en définissant `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Que dois-je faire si mon application s'exécute lentement lors du traitement des PDF ?**
-   - Vérifiez la gestion des ressources et envisagez le traitement asynchrone pour les opérations par lots volumineuses.
-5. **Comment puis-je obtenir de l'aide concernant les problèmes liés à Aspose.PDF ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
+
+**Quelle est l’utilisation principale d’Aspose.PDF pour .NET ?**  
+Il est utilisé pour créer, éditer et convertir des documents PDF dans un environnement .NET.
+
+**Comment puis-je m'assurer que mon tampon apparaît correctement sur la page ?**  
+Ajuster le `SetOrigin` coordonnées pour positionner votre tampon avec précision.
+
+**Puis-je appliquer des tampons sur toutes les pages d’un document ?**  
+Oui, en définissant `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Que dois-je faire si mon application s'exécute lentement lors du traitement des PDF ?**  
+Vérifiez la gestion des ressources et envisagez le traitement asynchrone pour les opérations par lots volumineuses.
+
+**Comment puis-je obtenir de l'aide concernant les problèmes liés à Aspose.PDF ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation**: Plongez plus profondément dans les fonctionnalités sur [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/)

@@ -130,20 +130,20 @@ Pour approfondir votre compréhension des capacités d'Aspose.PDF, envisagez d'e
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une disposition N-up ?**
-   - Une mise en page N-up organise plusieurs pages en une seule page avec plusieurs colonnes et lignes pour réduire la longueur du document et les coûts d'impression.
-   
-2. **Puis-je utiliser Aspose.PDF sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour évaluer ses fonctionnalités.
+**Qu'est-ce qu'une disposition N-up ?**  
+Une mise en page N-up organise plusieurs pages en une seule page avec plusieurs colonnes et lignes pour réduire la longueur du document et les coûts d'impression.
 
-3. **Est-il possible de personnaliser le nombre de colonnes et de lignes pour ma mise en page N-up ?**
-   - Absolument ! Personnalisez ces paramètres selon vos besoins en utilisant `nUpRows` et `nUpColumns`.
+**Puis-je utiliser Aspose.PDF sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour évaluer ses fonctionnalités.
 
-4. **Comment gérer les fichiers PDF volumineux lors de la création d'une mise en page N-up ?**
-   - Utiliser des techniques de gestion de la mémoire telles que l'élimination des objets avec `using` déclarations visant à optimiser les performances.
+**Est-il possible de personnaliser le nombre de colonnes et de lignes pour ma mise en page N-up ?**  
+Absolument ! Personnalisez ces paramètres selon vos besoins en utilisant `nUpRows` et `nUpColumns`.
 
-5. **Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.PDF ?**
-   - Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des détails complets et des exemples.
+**Comment gérer les fichiers PDF volumineux lors de la création d'une mise en page N-up ?**  
+Utiliser des techniques de gestion de la mémoire telles que l'élimination des objets avec `using` déclarations visant à optimiser les performances.
+
+**Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.PDF ?**  
+Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des détails complets et des exemples.
 
 ## Ressources
 

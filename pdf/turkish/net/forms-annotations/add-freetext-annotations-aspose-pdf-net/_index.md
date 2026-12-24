@@ -176,11 +176,21 @@ Bu kılavuzu takip ederek, Aspose.PDF for .NET'i kullanarak FreeText ek açıkla
 Denemeye hazır mısınız? Bu adımları bugün projenize uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET ne için kullanılır?** PDF dosyalarını programlı olarak oluşturmak, düzenlemek ve işlemek için güçlü bir kütüphanedir.
-2. **Bir PDF belgesinin tüm sayfalarına aynı anda açıklama ekleyebilir miyim?** Evet, yineleme yapabilirsiniz `pdfDocument.Pages` birden fazla sayfaya açıklama eklemek için.
-3. **PDF'den bir açıklamayı nasıl kaldırabilirim?** Belirli açıklamalara dizini aracılığıyla erişin ve şunu kullanın: `Annotations.Delete(index)` yöntem.
-4. **FreeTextAnnotations'da metin stilleri konusunda herhangi bir sınırlama var mı?** Yazı tipini, boyutunu ve rengini özelleştirebilirsiniz ancak Aspose.PDF tarafından desteklenen formatlara uymalısınız.
-5. **Belgeyi kaydederken hatalarla karşılaşırsam ne olur?** Tüm yolların doğru olduğundan ve çıktı dizininiz için yazma izinlerine sahip olduğunuzdan emin olun.
+
+**Aspose.PDF for .NET ne için kullanılır?**  
+PDF dosyalarını programlı olarak oluşturmak, düzenlemek ve işlemek için güçlü bir kütüphanedir.
+
+**Bir PDF belgesinin tüm sayfalarına aynı anda açıklama ekleyebilir miyim?**  
+Evet, yineleme yapabilirsiniz `pdfDocument.Pages` birden fazla sayfaya açıklama eklemek için.
+
+**PDF'den bir açıklamayı nasıl kaldırabilirim?**  
+Belirli açıklamalara dizini aracılığıyla erişin ve şunu kullanın: `Annotations.Delete(index)` yöntem.
+
+**FreeTextAnnotations'da metin stilleri konusunda herhangi bir sınırlama var mı?**  
+Yazı tipini, boyutunu ve rengini özelleştirebilirsiniz ancak Aspose.PDF tarafından desteklenen formatlara uymalısınız.
+
+**Belgeyi kaydederken hatalarla karşılaşırsam ne olur?**  
+Tüm yolların doğru olduğundan ve çıktı dizininiz için yazma izinlerine sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

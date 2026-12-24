@@ -129,20 +129,21 @@ W tym samouczku przyjrzeliśmy się sposobowi dodawania załączników do plikó
 Kolejne kroki obejmują eksperymentowanie z innymi możliwościami edycji dokumentów i eksplorację zaawansowanych możliwości oferowanych przez Aspose.PDF.
 
 ## Sekcja FAQ
-1. **Jak dodać wiele załączników do jednego pliku PDF?**
-   - Użyj `AddDocumentAttachment` Metodę tę powtarzamy iteracyjnie dla każdego pliku, który chcemy dołączyć.
 
-2. **Czy mogę dołączać pliki bezpośrednio z adresów URL?**
-   - Najpierw pobierz zawartość do strumienia lub pliku lokalnego, zanim ją załączysz.
+**Jak dodać wiele załączników do jednego pliku PDF?**  
+Użyj `AddDocumentAttachment` Metodę tę powtarzamy iteracyjnie dla każdego pliku, który chcemy dołączyć.
 
-3. **Jakie typy plików można dołączać do pliku PDF za pomocą Aspose.PDF?**
-   - Można załączyć pliki dowolnego typu, pod warunkiem że są one obsługiwane przez system operacyjny i środowisko .NET.
+**Czy mogę dołączać pliki bezpośrednio z adresów URL?**  
+Najpierw pobierz zawartość do strumienia lub pliku lokalnego, zanim ją załączysz.
 
-4. **Czy istnieje limit rozmiaru załączników w pliku Aspose.PDF?**
-   - Chociaż nie ma konkretnego limitu, przy wyborze rozmiaru załączników należy wziąć pod uwagę ograniczenia praktyczne, takie jak ilość miejsca na dysku i pamięć.
+**Jakie typy plików można dołączać do pliku PDF za pomocą Aspose.PDF?**  
+Można załączyć pliki dowolnego typu, pod warunkiem że są one obsługiwane przez system operacyjny i środowisko .NET.
 
-5. **Jak usunąć załącznik z pliku PDF za pomocą Aspose.PDF?**
-   - Użyj `PdfContentEditor` klasa, aby otworzyć dokument i zadzwonić `RemoveAttachments()` aby wyczyścić wszystkie załączniki lub określić konkretny według nazwy.
+**Czy istnieje limit rozmiaru załączników w pliku Aspose.PDF?**  
+Chociaż nie ma konkretnego limitu, przy wyborze rozmiaru załączników należy wziąć pod uwagę ograniczenia praktyczne, takie jak ilość miejsca na dysku i pamięć.
+
+**Jak usunąć załącznik z pliku PDF za pomocą Aspose.PDF?**  
+Użyj `PdfContentEditor` klasa, aby otworzyć dokument i zadzwonić `RemoveAttachments()` aby wyczyścić wszystkie załączniki lub określić konkretny według nazwy.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

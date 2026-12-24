@@ -151,13 +151,18 @@ PDF'leri birleştirme veya açıklamalar ekleme gibi gelişmiş özellikleri ke�
 Bu teknikleri gerçek dünya projenizde uygulamak için bugün Aspose.PDF for .NET'i indirin ve belge işlemede gelişmiş verimliliği deneyimleyin.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamaları içerisinde PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için bir kütüphane.
-2. **Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Hafızayı verimli kullanan yöntemler kullanın: `Dispose()` işlendikten sonra kaynakları serbest bırakmak.
-3. **PDF'lerdeki karmaşık metin desenleri için regex kullanılabilir mi?**
-   - Evet, Aspose.PDF karmaşık metin yapıları için regex tabanlı metin değiştirmeyi destekler.
-4. **Aspose.PDF için lisanslama seçenekleri nelerdir?**
-   - Ücretsiz denemeyle başlayın ve daha sonra ihtiyaçlarınıza göre geçici veya kalıcı lisansları tercih edin.
-5. **Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/) Kapsamlı rehberler ve eğitimler için.
+
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamaları içerisinde PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için bir kütüphane.
+
+**Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Hafızayı verimli kullanan yöntemler kullanın: `Dispose()` işlendikten sonra kaynakları serbest bırakmak.
+
+**PDF'lerdeki karmaşık metin desenleri için regex kullanılabilir mi?**  
+Evet, Aspose.PDF karmaşık metin yapıları için regex tabanlı metin değiştirmeyi destekler.
+
+**Aspose.PDF için lisanslama seçenekleri nelerdir?**  
+Ücretsiz denemeyle başlayın ve daha sonra ihtiyaçlarınıza göre geçici veya kalıcı lisansları tercih edin.
+
+**Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/) Kapsamlı rehberler ve eğitimler için.

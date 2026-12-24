@@ -152,16 +152,21 @@ Most már megtanultad, hogyan használhatod az Aspose.PDF for .NET fájlt PDF-ek
 Fedezze fel az Aspose.PDF egyéb funkcióit, például a dokumentumok szerkesztését vagy egyesítését az alkalmazások további fejlesztése érdekében.
 
 ## GYIK szekció
-1. **Több oldaltartományt is kinyomtathatok egyszerre?**
-   Igen, több készlet konfigurálása `PageSettings` és `PrinterSettings`.
-2. **Mi van, ha a nyomtatóm nincs a listán?**
-   Ellenőrizze a rendszeren elérhető nyomtatók listáját, és frissítse a `PrinterName` ennek megfelelően.
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   Fontold meg kisebb dokumentumokra bontásukat, vagy az Aspose.PDF memóriahatékony módszereinek használatát.
-4. **Van-e költsége az Aspose.PDF használatának?**
-   Bár ingyenes próbaverzió áll rendelkezésre, a hosszú távú használathoz licencvásárlás szükséges.
-5. **Testreszabhatom a nyomtatási elrendezést tovább?**
-   Igen, további beállításokat keresek itt: `PageSettings` margókhoz, tájoláshoz és egyebekhez.
+
+**Több oldaltartományt is kinyomtathatok egyszerre?**  
+Igen, több készlet konfigurálása `PageSettings` és `PrinterSettings`.
+
+**Mi van, ha a nyomtatóm nincs a listán?**  
+Ellenőrizze a rendszeren elérhető nyomtatók listáját, és frissítse a `PrinterName` ennek megfelelően.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Fontold meg kisebb dokumentumokra bontásukat, vagy az Aspose.PDF memóriahatékony módszereinek használatát.
+
+**Van-e költsége az Aspose.PDF használatának?**  
+Bár ingyenes próbaverzió áll rendelkezésre, a hosszú távú használathoz licencvásárlás szükséges.
+
+**Testreszabhatom a nyomtatási elrendezést tovább?**  
+Igen, további beállításokat keresek itt: `PageSettings` margókhoz, tájoláshoz és egyebekhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

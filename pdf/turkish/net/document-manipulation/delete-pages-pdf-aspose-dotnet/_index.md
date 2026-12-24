@@ -143,16 +143,21 @@ Aspose.PDF for .NET ile bir PDF'den belirli sayfaları silmek kolaydır. Bu kıl
 Bu çözümü bir sonraki .NET uygulamanızda denemekten çekinmeyin!
 
 ## SSS Bölümü
-1. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Mümkün olduğunda belgeleri sayfa sayfa işlemek gibi hafızayı verimli kullanan uygulamaları kullanın.
-2. **Birden fazla PDF'den aynı anda sayfa silebilir miyim?**
-   - Evet, bir PDF koleksiyonu üzerinde yineleme yapın ve silme işlemini her birine uygulayın.
-3. **Geliştirme sırasında lisansım sona ererse ne olur?**
-   - Deneme sürenizi uzatın veya kesintisiz erişim için geçici lisans satın alın.
-4. **Dosya yolu hatalarını nasıl giderebilirim?**
-   - Yolların doğru ve erişilebilir olduğundan emin olun ve belirsizliği önlemek için mutlak yollar kullanın.
-5. **Aspose.PDF'yi bulut hizmetleriyle entegre edebilir miyim?**
-   - Evet, Aspose çeşitli bulut platformlarıyla entegrasyona olanak tanıyan bulut API'leri sunuyor.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Mümkün olduğunda belgeleri sayfa sayfa işlemek gibi hafızayı verimli kullanan uygulamaları kullanın.
+
+**Birden fazla PDF'den aynı anda sayfa silebilir miyim?**  
+Evet, bir PDF koleksiyonu üzerinde yineleme yapın ve silme işlemini her birine uygulayın.
+
+**Geliştirme sırasında lisansım sona ererse ne olur?**  
+Deneme sürenizi uzatın veya kesintisiz erişim için geçici lisans satın alın.
+
+**Dosya yolu hatalarını nasıl giderebilirim?**  
+Yolların doğru ve erişilebilir olduğundan emin olun ve belirsizliği önlemek için mutlak yollar kullanın.
+
+**Aspose.PDF'yi bulut hizmetleriyle entegre edebilir miyim?**  
+Evet, Aspose çeşitli bulut platformlarıyla entegrasyona olanak tanıyan bulut API'leri sunuyor.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

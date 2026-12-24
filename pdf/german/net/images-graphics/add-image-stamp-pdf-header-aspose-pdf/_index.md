@@ -151,16 +151,21 @@ Optimieren Sie bei großen PDF-Dateien die Leistung wie folgt:
 Sie haben gelernt, wie Sie mit Aspose.PDF für .NET benutzerdefinierte Bildstempel zu Ihren PDF-Headern hinzufügen. Von der Einrichtung der Bibliothek bis hin zur Implementierung und Verwaltung von Dateipfaden sind Sie bereit, Ihre PDFs professionell zu gestalten. Entdecken Sie als Nächstes weitere Funktionen wie das Zusammenführen oder Verschlüsseln von PDFs.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine Bibliothek zum Bearbeiten von PDF-Dokumenten in .NET-Anwendungen.
-2. **Wie füge ich einer bestimmten Seite statt allen Seiten einen Bildstempel hinzu?**
-   - Greifen Sie auf die gewünschten `Page` Objekt von `pdfDocument.Pages` und bewerben `AddStamp`.
-3. **Kann ich Aspose.PDF für kommerzielle Zwecke verwenden?**
-   - Ja, mit einer gekauften oder einer temporären Lizenz.
-4. **Welche Bildformate werden von ImageStamp unterstützt?**
-   - Formate wie JPEG, PNG, BMP usw. werden unterstützt.
-5. **Wie behebe ich Dateipfadfehler beim Speichern von Dokumenten?**
-   - Stellen Sie sicher, dass das Ausgabeverzeichnis vorhanden ist und die Pfade richtig eingerichtet sind.
+
+**Was ist Aspose.PDF für .NET?**  
+Eine Bibliothek zum Bearbeiten von PDF-Dokumenten in .NET-Anwendungen.
+
+**Wie füge ich einer bestimmten Seite statt allen Seiten einen Bildstempel hinzu?**  
+Greifen Sie auf die gewünschten `Page` Objekt von `pdfDocument.Pages` und bewerben `AddStamp`.
+
+**Kann ich Aspose.PDF für kommerzielle Zwecke verwenden?**  
+Ja, mit einer gekauften oder einer temporären Lizenz.
+
+**Welche Bildformate werden von ImageStamp unterstützt?**  
+Formate wie JPEG, PNG, BMP usw. werden unterstützt.
+
+**Wie behebe ich Dateipfadfehler beim Speichern von Dokumenten?**  
+Stellen Sie sicher, dass das Ausgabeverzeichnis vorhanden ist und die Pfade richtig eingerichtet sind.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

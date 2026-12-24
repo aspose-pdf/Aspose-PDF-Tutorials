@@ -116,16 +116,21 @@ Teraz wiesz, jak aktualizować wymiary stron PDF za pomocą Aspose.PDF dla .NET.
 **Następne kroki:** Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami programu Aspose.PDF, takimi jak scalanie dokumentów lub dodawanie znaków wodnych, aby udoskonalić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Jaki jest rozmiar strony A4 w punktach?**
-   - Wymiary formatu A4 wynoszą 842,4 x 597,6 punktów (szerokość x wysokość).
-2. **Czy za pomocą Aspose.PDF mogę aktualizować wiele stron jednocześnie?**
-   - Tak, powtórz `PageCollection` aby zmodyfikować kilka stron.
-3. **Jak wydajnie obsługiwać duże pliki PDF w środowisku .NET?**
-   - Stosuj techniki oszczędzania pamięci i przetwarzania wsadowego.
-4. **Co powinienem zrobić, jeśli moja licencja wkrótce wygaśnie?**
-   - Odnów licencję Aspose.PDF, aby nadal korzystać ze wszystkich funkcji bez ograniczeń.
-5. **Czy tę metodę można stosować w przypadku formatów innych niż A4?**
-   - Oczywiście, dostosuj `SetPageSize` parametry potrzebne dla różnych wymiarów.
+
+**Jaki jest rozmiar strony A4 w punktach?**  
+Wymiary formatu A4 wynoszą 842,4 x 597,6 punktów (szerokość x wysokość).
+
+**Czy za pomocą Aspose.PDF mogę aktualizować wiele stron jednocześnie?**  
+Tak, powtórz `PageCollection` aby zmodyfikować kilka stron.
+
+**Jak wydajnie obsługiwać duże pliki PDF w środowisku .NET?**  
+Stosuj techniki oszczędzania pamięci i przetwarzania wsadowego.
+
+**Co powinienem zrobić, jeśli moja licencja wkrótce wygaśnie?**  
+Odnów licencję Aspose.PDF, aby nadal korzystać ze wszystkich funkcji bez ograniczeń.
+
+**Czy tę metodę można stosować w przypadku formatów innych niż A4?**  
+Oczywiście, dostosuj `SetPageSize` parametry potrzebne dla różnych wymiarów.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

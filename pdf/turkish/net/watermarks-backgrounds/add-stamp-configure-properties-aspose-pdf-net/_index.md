@@ -157,16 +157,21 @@ Bu eğitimde, Aspose.PDF for .NET kullanarak damga eklemeyi ve belge özellikler
 Sonraki adımlar arasında PDF'leri birleştirme, bölme veya güvenceye alma gibi diğer belge düzenleme yeteneklerinin araştırılması yer alabilir.
 
 ## SSS Bölümü
-1. **Aspose.PDF ile büyük PDF dosyalarını işlemenin en iyi yolu nedir?**
-   - Mümkünse verimli bellek yönetimi uygulamalarını kullanın ve belgeleri gruplar halinde işleyin.
-2. **Aspose.PDF'yi ticari projelerde kullanabilir miyim?**
-   - Evet, Aspose'dan uygun lisansı aldıktan sonra.
-3. **Bir pulu farklı açılara nasıl döndürebilirim?**
-   - Kullanın `Rotation` seçeneklerle enum `on90`, `on180`, veya `on270`.
-4. **Birden fazla sayfaya damga eklemek mümkün müdür?**
-   - Kesinlikle, ek oluştur ve yapılandır `PdfPageStamp` her sayfa için nesneler.
-5. **Kurulum sırasında hatalarla karşılaşırsam ne olur?**
-   - Geliştirme ortamınızın Aspose.PDF ile uyumlu olduğundan emin olun ve belirli sürüm gereksinimleri için NuGet paket yöneticisini kontrol edin.
+
+**Aspose.PDF ile büyük PDF dosyalarını işlemenin en iyi yolu nedir?**  
+Mümkünse verimli bellek yönetimi uygulamalarını kullanın ve belgeleri gruplar halinde işleyin.
+
+**Aspose.PDF'yi ticari projelerde kullanabilir miyim?**  
+Evet, Aspose'dan uygun lisansı aldıktan sonra.
+
+**Bir pulu farklı açılara nasıl döndürebilirim?**  
+Kullanın `Rotation` seçeneklerle enum `on90`, `on180`, veya `on270`.
+
+**Birden fazla sayfaya damga eklemek mümkün müdür?**  
+Kesinlikle, ek oluştur ve yapılandır `PdfPageStamp` her sayfa için nesneler.
+
+**Kurulum sırasında hatalarla karşılaşırsam ne olur?**  
+Geliştirme ortamınızın Aspose.PDF ile uyumlu olduğundan emin olun ve belirli sürüm gereksinimleri için NuGet paket yöneticisini kontrol edin.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/).

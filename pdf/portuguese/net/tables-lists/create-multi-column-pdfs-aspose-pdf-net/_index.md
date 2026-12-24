@@ -158,20 +158,21 @@ Criar PDFs com várias colunas com o Aspose.PDF para .NET é simples depois que 
 Para explorar melhor o que o Aspose.PDF pode oferecer, considere explorar recursos mais avançados, como criptografia de PDF ou assinaturas digitais. Experimente implementar esses conceitos em seu próximo projeto e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.PDF gratuitamente?**
-   - Sim, você pode começar com uma licença temporária para fins de avaliação.
 
-2. **Como adiciono imagens ao meu PDF com várias colunas?**
-   - Use o `Image` classe dentro de sua `FloatingBox` ou outras seções do documento.
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, você pode começar com uma licença temporária para fins de avaliação.
 
-3. **É possível mesclar vários PDFs em um?**
-   - Com certeza! O Aspose.PDF permite combinar vários documentos com facilidade.
+**Como adiciono imagens ao meu PDF com várias colunas?**  
+Use o `Image` classe dentro de sua `FloatingBox` ou outras seções do documento.
 
-4. **Posso personalizar estilos de fonte nos blocos de texto?**
-   - Sim, use `TextState` propriedades para ajustar fontes, tamanhos e estilos.
+**É possível mesclar vários PDFs em um?**  
+Com certeza! O Aspose.PDF permite combinar vários documentos com facilidade.
 
-5. **O que devo fazer se meu documento for muito grande?**
-   - Otimize seu PDF compactando imagens e minimizando recursos incorporados.
+**Posso personalizar estilos de fonte nos blocos de texto?**  
+Sim, use `TextState` propriedades para ajustar fontes, tamanhos e estilos.
+
+**O que devo fazer se meu documento for muito grande?**  
+Otimize seu PDF compactando imagens e minimizando recursos incorporados.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

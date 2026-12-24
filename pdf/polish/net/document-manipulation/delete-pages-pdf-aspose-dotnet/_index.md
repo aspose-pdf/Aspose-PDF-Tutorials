@@ -143,16 +143,21 @@ Usuwanie określonych stron z pliku PDF jest proste dzięki Aspose.PDF dla .NET.
 Zachęcamy do wypróbowania tego rozwiązania w Twojej kolejnej aplikacji .NET!
 
 ## Sekcja FAQ
-1. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - W miarę możliwości stosuj praktyki oszczędzające pamięć, np. przetwarzaj dokumenty strona po stronie.
-2. **Czy mogę usuwać strony z wielu plików PDF jednocześnie?**
-   - Tak, przejrzyj kolekcję plików PDF i zastosuj proces usuwania do każdego z nich.
-3. **Co zrobić, jeśli moja licencja wygaśnie w trakcie tworzenia?**
-   - Przedłuż okres próbny lub kup tymczasową licencję, aby uzyskać nieprzerwany dostęp.
-4. **Jak rozwiązywać problemy ze ścieżką pliku?**
-   - Sprawdź, czy ścieżki są poprawne i dostępne. Aby uniknąć niejasności, użyj ścieżek bezwzględnych.
-5. **Czy mogę zintegrować Aspose.PDF z usługami w chmurze?**
-   - Tak, Aspose oferuje interfejsy API w chmurze, które umożliwiają integrację z różnymi platformami chmurowymi.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+W miarę możliwości stosuj praktyki oszczędzające pamięć, np. przetwarzaj dokumenty strona po stronie.
+
+**Czy mogę usuwać strony z wielu plików PDF jednocześnie?**  
+Tak, przejrzyj kolekcję plików PDF i zastosuj proces usuwania do każdego z nich.
+
+**Co zrobić, jeśli moja licencja wygaśnie w trakcie tworzenia?**  
+Przedłuż okres próbny lub kup tymczasową licencję, aby uzyskać nieprzerwany dostęp.
+
+**Jak rozwiązywać problemy ze ścieżką pliku?**  
+Sprawdź, czy ścieżki są poprawne i dostępne. Aby uniknąć niejasności, użyj ścieżek bezwzględnych.
+
+**Czy mogę zintegrować Aspose.PDF z usługami w chmurze?**  
+Tak, Aspose oferuje interfejsy API w chmurze, które umożliwiają integrację z różnymi platformami chmurowymi.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

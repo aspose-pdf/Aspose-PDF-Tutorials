@@ -128,16 +128,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a saját projektjeid
 
 ## GYIK szekció
 
-1. **Mi van, ha elfelejtem a tulajdonos jelszavát?**
-   - Az elfelejtett tulajdonosjelszó visszaállításához általában hozzá kell férni az eredeti dokumentumhoz, vagy harmadik féltől származó helyreállítási eszközöket kell használni.
-2. **Az Aspose.PDF képes kezelni a titkosított PDF-eket?**
-   - Igen, meg tudja nyitni és módosítani a titkosított PDF-eket, feltéve, hogy rendelkezik a szükséges jelszavakkal.
-3. **Alkalmas ez a módszer dokumentumok tömeges feldolgozására?**
-   - Feltétlenül! Fontold meg ennek a kódnak az integrálását egy több fájlhoz használható kötegelt feldolgozásba.
-4. **Hogyan viszonyul az Aspose.PDF más .NET PDF könyvtárakhoz?**
-   - Az Aspose.PDF kiterjedt funkciókat és robusztus támogatást kínál, így a vállalati szintű alkalmazások számára előnyös választás.
-5. **Használhatom az Aspose.PDF fájlt nem .NET platformokon?**
-   - Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose SDK-kat is biztosít Java, C++ és más nyelvekhez.
+**Mi van, ha elfelejtem a tulajdonos jelszavát?**  
+Az elfelejtett tulajdonosjelszó visszaállításához általában hozzá kell férni az eredeti dokumentumhoz, vagy harmadik féltől származó helyreállítási eszközöket kell használni.
+
+**Az Aspose.PDF képes kezelni a titkosított PDF-eket?**  
+Igen, meg tudja nyitni és módosítani a titkosított PDF-eket, feltéve, hogy rendelkezik a szükséges jelszavakkal.
+
+**Alkalmas ez a módszer dokumentumok tömeges feldolgozására?**  
+Feltétlenül! Fontold meg ennek a kódnak az integrálását egy több fájlhoz használható kötegelt feldolgozásba.
+
+**Hogyan viszonyul az Aspose.PDF más .NET PDF könyvtárakhoz?**  
+Az Aspose.PDF kiterjedt funkciókat és robusztus támogatást kínál, így a vállalati szintű alkalmazások számára előnyös választás.
+
+**Használhatom az Aspose.PDF fájlt nem .NET platformokon?**  
+Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose SDK-kat is biztosít Java, C++ és más nyelvekhez.
 
 ## Erőforrás
 

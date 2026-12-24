@@ -167,16 +167,21 @@ switch (colorType) {
 如需进一步探索，请尝试 Aspose.PDF 提供的其他功能，例如文本提取或 PDF 转换。尝试在您的下一个项目中运用这些技术，看看它们如何简化您的工作流程！
 
 ## 常见问题解答部分
-1. **Aspose.PDF 所需的最低 Java 版本是多少？**
-   - 建议使用 JDK 8 或更高版本。
-2. **如何使用 Aspose.PDF 高效处理大型 PDF 文件？**
-   - 逐步处理页面并有效管理资源以优化性能。
-3. **我可以在商业项目中使用 Aspose.PDF 吗？**
-   - 是的，但您必须购买许可证才能长期使用。
-4. **在哪里可以找到更多使用 Aspose.PDF Java 的示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和代码示例。
-5. **如何解决 Aspose.PDF 的问题？**
-   - 检查常见问题 [支持论坛](https://forum.aspose.com/c/pdf/10) 或者查阅官方文档。
+
+**Aspose.PDF 所需的最低 Java 版本是多少？**  
+建议使用 JDK 8 或更高版本。
+
+**如何使用 Aspose.PDF 高效处理大型 PDF 文件？**  
+逐步处理页面并有效管理资源以优化性能。
+
+**我可以在商业项目中使用 Aspose.PDF 吗？**  
+是的，但您必须购买许可证才能长期使用。
+
+**在哪里可以找到更多使用 Aspose.PDF Java 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和代码示例。
+
+**如何解决 Aspose.PDF 的问题？**  
+检查常见问题 [支持论坛](https://forum.aspose.com/c/pdf/10) 或者查阅官方文档。
 
 ## 资源
 - **文档**：https://reference.aspose.com/pdf/java/

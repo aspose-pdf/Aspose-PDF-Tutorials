@@ -150,16 +150,21 @@ En suivant ce guide, vous avez appris à intégrer des polices dans des PDF avec
 Prêt à l'essayer ? Mettez en œuvre ces étapes dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce que l'incorporation de polices et pourquoi est-elle importante pour les PDF ?**
-   - L'intégration des polices garantit que le texte s'affiche de manière cohérente sur différents appareils en incluant les données de police dans le fichier PDF.
-2. **Puis-je intégrer uniquement des polices spécifiques plutôt que toutes ?**
-   - Oui, vous pouvez choisir de manière sélective les polices à intégrer en fonction de vos besoins.
-3. **Comment Aspose.PDF gère-t-il les licences pour l'intégration des polices ?**
-   - Aspose propose diverses options de licence, notamment des essais gratuits et des licences temporaires à des fins d'évaluation.
-4. **Quels sont les problèmes courants rencontrés lors de l’intégration de polices ?**
-   - Les problèmes courants incluent des chemins d'accès aux polices incorrects ou des formats de polices non pris en charge. Assurez-vous que vos chemins d'accès et fichiers de polices PDF sont accessibles et pris en charge par Aspose.PDF.
-5. **Puis-je automatiser le processus d’intégration de polices dans plusieurs documents ?**
-   - Oui, vous pouvez créer un script pour ce processus à l'aide de l'API d'Aspose.PDF pour gérer efficacement le traitement par lots.
+
+**Qu'est-ce que l'incorporation de polices et pourquoi est-elle importante pour les PDF ?**  
+L'intégration des polices garantit que le texte s'affiche de manière cohérente sur différents appareils en incluant les données de police dans le fichier PDF.
+
+**Puis-je intégrer uniquement des polices spécifiques plutôt que toutes ?**  
+Oui, vous pouvez choisir de manière sélective les polices à intégrer en fonction de vos besoins.
+
+**Comment Aspose.PDF gère-t-il les licences pour l'intégration des polices ?**  
+Aspose propose diverses options de licence, notamment des essais gratuits et des licences temporaires à des fins d'évaluation.
+
+**Quels sont les problèmes courants rencontrés lors de l’intégration de polices ?**  
+Les problèmes courants incluent des chemins d'accès aux polices incorrects ou des formats de polices non pris en charge. Assurez-vous que vos chemins d'accès et fichiers de polices PDF sont accessibles et pris en charge par Aspose.PDF.
+
+**Puis-je automatiser le processus d’intégration de polices dans plusieurs documents ?**  
+Oui, vous pouvez créer un script pour ce processus à l'aide de l'API d'Aspose.PDF pour gérer efficacement le traitement par lots.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

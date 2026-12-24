@@ -145,20 +145,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Seitenfarbe von PDFs mit Aspos
 
 ## FAQ-Bereich
 
-1. **Kann ich diesen Code verwenden, um den Farbtyp gescannter Bilder zu bestimmen?**
-   - Ja, Aspose.PDF kann in PDFs eingebettete gescannte Bilder analysieren.
+**Kann ich diesen Code verwenden, um den Farbtyp gescannter Bilder zu bestimmen?**  
+Ja, Aspose.PDF kann in PDFs eingebettete gescannte Bilder analysieren.
 
-2. **Welche Einschränkungen gibt es bei den kostenlosen Testversionen von Aspose.PDF?**
-   - Kostenlose Testversionen ermöglichen den vollständigen Zugriff auf Funktionen für eine begrenzte Zeit oder mit Wasserzeichen.
+**Welche Einschränkungen gibt es bei den kostenlosen Testversionen von Aspose.PDF?**  
+Kostenlose Testversionen ermöglichen den vollständigen Zugriff auf Funktionen für eine begrenzte Zeit oder mit Wasserzeichen.
 
-3. **Wie verarbeitet Aspose.PDF verschlüsselte PDF-Dateien?**
-   - Sie müssen Entschlüsselungsinformationen angeben, sofern Sie diese haben. Andernfalls ist der Zugriff eingeschränkt.
+**Wie verarbeitet Aspose.PDF verschlüsselte PDF-Dateien?**  
+Sie müssen Entschlüsselungsinformationen angeben, sofern Sie diese haben. Andernfalls ist der Zugriff eingeschränkt.
 
-4. **Ist Aspose.PDF mit allen Versionen von .NET kompatibel?**
-   - Ja, Aspose.PDF unterstützt sowohl .NET Framework als auch .NET Core.
+**Ist Aspose.PDF mit allen Versionen von .NET kompatibel?**  
+Ja, Aspose.PDF unterstützt sowohl .NET Framework als auch .NET Core.
 
-5. **Kann ich diesen Vorgang für mehrere PDF-Dateien automatisieren?**
-   - Absolut! Sie können den Code erweitern, um über Verzeichnisse zu iterieren oder ihn in größere Workflows zu integrieren.
+**Kann ich diesen Vorgang für mehrere PDF-Dateien automatisieren?**  
+Absolut! Sie können den Code erweitern, um über Verzeichnisse zu iterieren oder ihn in größere Workflows zu integrieren.
 
 ## Ressourcen
 

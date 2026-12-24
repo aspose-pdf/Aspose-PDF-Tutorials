@@ -160,20 +160,20 @@ Anda kini telah mempelajari cara mengonversi halaman PDF menjadi gambar mengguna
 
 ## Bagian FAQ (H2)
 
-1. **Bisakah saya mengonversi halaman PDF ke format gambar lain menggunakan Aspose.PDF?**
-   - Ya, Anda juga dapat mengonversi halaman PDF ke PNG atau TIFF dengan mengubah `JpegDevice` kelas ke kelas perangkat masing-masing.
+**Bisakah saya mengonversi halaman PDF ke format gambar lain menggunakan Aspose.PDF?**  
+Ya, Anda juga dapat mengonversi halaman PDF ke PNG atau TIFF dengan mengubah `JpegDevice` kelas ke kelas perangkat masing-masing.
 
-2. **Bagaimana cara menangani kesalahan selama konversi?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk menangkap dan menangani pengecualian secara efektif.
+**Bagaimana cara menangani kesalahan selama konversi?**  
+Terapkan blok try-catch di sekitar kode Anda untuk menangkap dan menangani pengecualian secara efektif.
 
-3. **Apakah Aspose.PDF gratis untuk penggunaan komersial?**
-   - Versi uji coba tersedia, tetapi untuk penggunaan komersial, Anda perlu membeli lisensi.
+**Apakah Aspose.PDF gratis untuk penggunaan komersial?**  
+Versi uji coba tersedia, tetapi untuk penggunaan komersial, Anda perlu membeli lisensi.
 
-4. **Dapatkah saya menyesuaikan kualitas dan resolusi gambar secara dinamis?**
-   - Ya, parameternya dapat disesuaikan berdasarkan kebutuhan spesifik Anda dalam hal kualitas dan resolusi.
+**Dapatkah saya menyesuaikan kualitas dan resolusi gambar secara dinamis?**  
+Ya, parameternya dapat disesuaikan berdasarkan kebutuhan spesifik Anda dalam hal kualitas dan resolusi.
 
-5. **Apa sajakah praktik terbaik untuk manajemen memori dengan PDF berukuran besar?**
-   - Gunakan aliran secara efisien dan pertimbangkan untuk memproses dokumen dalam beberapa bagian jika ukurannya sangat besar untuk mengelola penggunaan memori.
+**Apa sajakah praktik terbaik untuk manajemen memori dengan PDF berukuran besar?**  
+Gunakan aliran secara efisien dan pertimbangkan untuk memproses dokumen dalam beberapa bagian jika ukurannya sangat besar untuk mengelola penggunaan memori.
 
 ## Sumber daya
 

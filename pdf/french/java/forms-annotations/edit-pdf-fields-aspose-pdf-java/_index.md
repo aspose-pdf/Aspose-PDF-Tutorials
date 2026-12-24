@@ -127,16 +127,21 @@ Lorsque vous travaillez avec des fichiers PDF, en particulier des fichiers volum
 Vous disposez désormais de bases solides pour utiliser Aspose.PDF pour Java et modifier les champs PDF. Cette puissante bibliothèque simplifie les tâches complexes, ce qui en fait un excellent choix pour la gestion programmatique des documents PDF. Explorez d'autres fonctionnalités, comme la conversion de documents ou l'intégration de signatures numériques, en poursuivant votre apprentissage d'Aspose.PDF pour Java.
 
 ## Section FAQ
-1. **Comment gérer plusieurs champs de zone de texte à la fois ?**
-   - Boucle à travers le `getFields()` liste, en convertissant chacun en `TextBoxField` selon les besoins.
-2. **Que faire si mon PDF ne contient pas de champ avec le nom spécifié ?**
-   - Assurez-vous que le nom du champ correspond exactement ; sinon, vous recevrez un `null`. Implémentez la gestion des erreurs pour gérer ces cas avec élégance.
-3. **Puis-je utiliser Aspose.PDF pour Java dans des applications commerciales ?**
-   - Oui, après l'achat d'une licence Aspose, une version d'essai temporaire peut être utilisée pendant le développement.
-4. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Envisagez d’utiliser les API de streaming fournies par Aspose pour traiter les documents sans les charger entièrement en mémoire.
-5. **Existe-t-il un support pour d’autres types de champs de formulaire comme les cases à cocher ou les boutons radio ?**
-   - Oui, des classes similaires existent pour différents types de champs (`CheckBoxField`, `RadioButtonField`), vous permettant également de les manipuler.
+
+**Comment gérer plusieurs champs de zone de texte à la fois ?**  
+Boucle à travers le `getFields()` liste, en convertissant chacun en `TextBoxField` selon les besoins.
+
+**Que faire si mon PDF ne contient pas de champ avec le nom spécifié ?**  
+Assurez-vous que le nom du champ correspond exactement ; sinon, vous recevrez un `null`. Implémentez la gestion des erreurs pour gérer ces cas avec élégance.
+
+**Puis-je utiliser Aspose.PDF pour Java dans des applications commerciales ?**  
+Oui, après l'achat d'une licence Aspose, une version d'essai temporaire peut être utilisée pendant le développement.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Envisagez d’utiliser les API de streaming fournies par Aspose pour traiter les documents sans les charger entièrement en mémoire.
+
+**Existe-t-il un support pour d’autres types de champs de formulaire comme les cases à cocher ou les boutons radio ?**  
+Oui, des classes similaires existent pour différents types de champs (`CheckBoxField`, `RadioButtonField`), vous permettant également de les manipuler.
 
 ## Ressources
 Pour des informations plus détaillées et une assistance supplémentaire :

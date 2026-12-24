@@ -179,20 +179,21 @@ Aspose.PDF for .NET 提供多種應用程式：
 - 考慮將 Aspose.PDF 整合到更大的工作流程或應用程式中，以實現自動化文件處理。
 
 ## 常見問題部分
-1. **如何為 Aspose.PDF 設定試用許可證？**
-   - 訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時許可證，該許可證允許您在評估期間完全存取所有功能。
 
-2. **我可以在我的應用程式中動態更改頁面大小嗎？**
-   - 是的，您可以使用為每個頁面設定不同的尺寸 `PageInfo.Width` 和 `PageInfo。Height`.
+**如何為 Aspose.PDF 設定試用許可證？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時許可證，該許可證允許您在評估期間完全存取所有功能。
 
-3. **設定邊距時有哪些常見問題？**
-   - 確保邊距值不超過頁面寬度或高度的一半，以避免內容被剪下。
+**我可以在我的應用程式中動態更改頁面大小嗎？**  
+是的，您可以使用為每個頁面設定不同的尺寸 `PageInfo.Width` 和 `PageInfo。Height`.
 
-4. **如何有效率地處理大型 PDF 檔案？**
-   - 使用串流進行讀寫，並在使用後及時處理物件以釋放記憶體。
+**設定邊距時有哪些常見問題？**  
+確保邊距值不超過頁面寬度或高度的一半，以避免內容被剪下。
 
-5. **在哪裡可以找到更多使用 Aspose.PDF 的範例？**
-   - 這 [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/) 提供大量程式碼範例和指南。
+**如何有效率地處理大型 PDF 檔案？**  
+使用串流進行讀寫，並在使用後及時處理物件以釋放記憶體。
+
+**在哪裡可以找到更多使用 Aspose.PDF 的範例？**  
+這 [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/) 提供大量程式碼範例和指南。
 
 ## 資源
 - **文件**： [Aspose.PDF for .NET 文檔](https://reference.aspose.com/pdf/net/)

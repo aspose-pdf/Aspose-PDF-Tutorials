@@ -173,20 +173,20 @@ Cosa c'è dopo? Esplora altre funzionalità in [Documentazione di Aspose](https:
 
 ## Sezione FAQ
 
-1. **Come posso gestire PDF di grandi dimensioni con Aspose.PDF?**
-   - Utilizzare tecniche efficienti in termini di memoria come `MemoryStream` e ottimizzare i fattori di scala per le prestazioni.
-   
-2. **Posso estrarre il testo dai PDF protetti da password?**
-   - Sì, usa il `Document` costruttore che accetta un parametro password.
+**Come posso gestire PDF di grandi dimensioni con Aspose.PDF?**  
+Utilizzare tecniche efficienti in termini di memoria come `MemoryStream` e ottimizzare i fattori di scala per le prestazioni.
 
-3. **Qual è il modo migliore per gestire gli errori durante l'estrazione?**
-   - Implementa blocchi try-catch attorno alla logica di estrazione e registra messaggi di errore dettagliati per la risoluzione dei problemi.
+**Posso estrarre il testo dai PDF protetti da password?**  
+Sì, usa il `Document` costruttore che accetta un parametro password.
 
-4. **Come posso migliorare la precisione nell'estrazione del testo?**
-   - Ottimizza i fattori di scala e le regolazioni delle dimensioni del carattere in base alle caratteristiche del documento.
+**Qual è il modo migliore per gestire gli errori durante l'estrazione?**  
+Implementa blocchi try-catch attorno alla logica di estrazione e registra messaggi di errore dettagliati per la risoluzione dei problemi.
 
-5. **Aspose.PDF è adatto alle applicazioni in tempo reale?**
-   - Sì, grazie alle ottimizzazioni delle prestazioni, è adatto agli ambienti ad alta richiesta.
+**Come posso migliorare la precisione nell'estrazione del testo?**  
+Ottimizza i fattori di scala e le regolazioni delle dimensioni del carattere in base alle caratteristiche del documento.
+
+**Aspose.PDF è adatto alle applicazioni in tempo reale?**  
+Sì, grazie alle ottimizzazioni delle prestazioni, è adatto agli ambienti ad alta richiesta.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -175,20 +175,20 @@ Pronti a mettere in pratica le vostre nuove conoscenze? Approfondite la document
 
 ## Sezione FAQ
 
-1. **Cosa sono i metadati XMP e perché sono importanti?**
-   - XMP (eXtensible Metadata Platform) fornisce metadati standardizzati per i documenti digitali. È fondamentale per la gestione delle proprietà dei documenti, come la paternità e la data di creazione.
+**Cosa sono i metadati XMP e perché sono importanti?**  
+XMP (eXtensible Metadata Platform) fornisce metadati standardizzati per i documenti digitali. È fondamentale per la gestione delle proprietà dei documenti, come la paternità e la data di creazione.
 
-2. **Posso modificare i metadati XMP esistenti utilizzando Aspose.PDF?**
-   - Sì, Aspose.PDF consente non solo l'estrazione ma anche la modifica dei metadati XMP nei file PDF.
+**Posso modificare i metadati XMP esistenti utilizzando Aspose.PDF?**  
+Sì, Aspose.PDF consente non solo l'estrazione ma anche la modifica dei metadati XMP nei file PDF.
 
-3. **Esiste un limite alla dimensione o al tipo di file PDF che posso elaborare con Aspose.PDF?**
-   - Sebbene Aspose.PDF supporti un'ampia gamma di file PDF, le prestazioni possono variare in base alla complessità del file e alle risorse del sistema.
+**Esiste un limite alla dimensione o al tipo di file PDF che posso elaborare con Aspose.PDF?**  
+Sebbene Aspose.PDF supporti un'ampia gamma di file PDF, le prestazioni possono variare in base alla complessità del file e alle risorse del sistema.
 
-4. **Come posso risolvere i problemi quando l'estrazione dei metadati non riesce?**
-   - Assicurati che il PDF contenga dati XMP. Verifica che la libreria sia installata correttamente e che i percorsi dei file siano corretti.
+**Come posso risolvere i problemi quando l'estrazione dei metadati non riesce?**  
+Assicurati che il PDF contenga dati XMP. Verifica che la libreria sia installata correttamente e che i percorsi dei file siano corretti.
 
-5. **Aspose.PDF può gestire file PDF crittografati per l'estrazione di metadati?**
-   - Sì, a patto di disporre delle necessarie chiavi di decrittazione o password.
+**Aspose.PDF può gestire file PDF crittografati per l'estrazione di metadati?**  
+Sì, a patto di disporre delle necessarie chiavi di decrittazione o password.
 
 ## Risorse
 

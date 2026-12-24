@@ -157,16 +157,20 @@ Anda kini telah menguasai dasar-dasar penggunaan Aspose.PDF untuk Java, mulai da
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan aliran dan teknik manajemen memori untuk mencegah penggunaan sumber daya yang berlebihan.
-2. **Bisakah Aspose.PDF digunakan dalam aplikasi web?**
-   - Ya, ini dapat diintegrasikan secara mulus ke dalam aplikasi web berbasis Java untuk pemrosesan sisi server.
-3. **Apa yang harus saya lakukan jika suatu kolom tidak terhapus seperti yang diharapkan?**
-   - Pastikan nama bidang sudah benar dan periksa apakah ada kesalahan selama memuat atau menyimpan dokumen.
-4. **Apakah Aspose.PDF aman untuk thread Java?**
-   - Ya, mendukung operasi serentak di beberapa thread.
-5. **Bagaimana cara mengonversi PDF ke format lain?**
-   - Gunakan metode seperti `save` dengan parameter format yang sesuai yang ditemukan dalam dokumentasi.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan aliran dan teknik manajemen memori untuk mencegah penggunaan sumber daya yang berlebihan.
+
+**Bisakah Aspose.PDF digunakan dalam aplikasi web?**  
+Ya, ini dapat diintegrasikan secara mulus ke dalam aplikasi web berbasis Java untuk pemrosesan sisi server.
+
+**Apa yang harus saya lakukan jika suatu kolom tidak terhapus seperti yang diharapkan?**  
+Pastikan nama bidang sudah benar dan periksa apakah ada kesalahan selama memuat atau menyimpan dokumen.
+
+**Apakah Aspose.PDF aman untuk thread Java?**  
+Ya, mendukung operasi serentak di beberapa thread.
+
+**Bagaimana cara mengonversi PDF ke format lain?**  
+Gunakan metode seperti `save` dengan parameter format yang sesuai yang ditemukan dalam dokumentasi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)

@@ -118,16 +118,21 @@ Artık Aspose.PDF for .NET kullanarak XPS dosyalarını PDF'ye nasıl dönüşt�
 Başlamaya hazır mısınız? Farklı türdeki belgeleri dönüştürmeyi deneyin ve Aspose.PDF'nin projelerinizi nasıl geliştirebileceğini görün!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET kullanmanın temel faydası nedir?**
-   - XPS'ten PDF'e kadar çeşitli dosya dönüşümleri için sağlam, kullanımı kolay bir kütüphane sağlar.
-2. **Aspose.PDF ile büyük XPS dosyalarını dönüştürebilir miyim?**
-   - Evet, Aspose.PDF büyük belge dönüşümlerini önemli bir performans kaybı olmadan verimli bir şekilde gerçekleştirir.
-3. **Ücretsiz denemede gerçekleştirebileceğim dönüşüm sayısında herhangi bir sınırlama var mı?**
-   - Ücretsiz deneme sürümünün bazı sınırlamaları vardır; kapsamlı kullanım için geçici veya tam lisans satın almayı düşünebilirsiniz.
-4. **Dönüşüm sırasında karşılaşılan yaygın sorunlar nelerdir ve bunları nasıl çözebilirsiniz?**
-   - Yol hataları, yetersiz izinler veya yanlış dosya biçimleri. Yolların doğru ve erişilebilir olduğundan emin olun.
-5. **Aspose.PDF'yi mevcut .NET uygulamalarına nasıl entegre edebilirim?**
-   - Yukarıda belirtilen kurulum adımlarını izleyin ve API'yi bu kılavuzda gösterildiği şekilde kullanın.
+
+**Aspose.PDF for .NET kullanmanın temel faydası nedir?**  
+XPS'ten PDF'e kadar çeşitli dosya dönüşümleri için sağlam, kullanımı kolay bir kütüphane sağlar.
+
+**Aspose.PDF ile büyük XPS dosyalarını dönüştürebilir miyim?**  
+Evet, Aspose.PDF büyük belge dönüşümlerini önemli bir performans kaybı olmadan verimli bir şekilde gerçekleştirir.
+
+**Ücretsiz denemede gerçekleştirebileceğim dönüşüm sayısında herhangi bir sınırlama var mı?**  
+Ücretsiz deneme sürümünün bazı sınırlamaları vardır; kapsamlı kullanım için geçici veya tam lisans satın almayı düşünebilirsiniz.
+
+**Dönüşüm sırasında karşılaşılan yaygın sorunlar nelerdir ve bunları nasıl çözebilirsiniz?**  
+Yol hataları, yetersiz izinler veya yanlış dosya biçimleri. Yolların doğru ve erişilebilir olduğundan emin olun.
+
+**Aspose.PDF'yi mevcut .NET uygulamalarına nasıl entegre edebilirim?**  
+Yukarıda belirtilen kurulum adımlarını izleyin ve API'yi bu kılavuzda gösterildiği şekilde kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

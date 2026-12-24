@@ -179,9 +179,12 @@ Ebben az oktatóanyagban bemutattuk, hogyan használhatod az Aspose.PDF for .NET
 Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet áttanulmányozni a dokumentációt, vagy további funkciókkal kísérletezni, például PDF-fájlok egyesítésével vagy szöveges tartalom manipulálásával.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre és szerkesszenek PDF dokumentumokat .NET környezetekben.
-2. **Testreszabhatom a táblázat szegélyeit?**
-   - Igen, a szegélystílusokat, szélességeket és színeket a `BorderInfo` osztály a további testreszabáshoz.
-3. **Lehetséges táblázatokat több oldalra is beilleszteni?**
-   - Abszolút! Több oldalon keresztül is haladhatsz, és szükség szerint táblázatokat is hozzáadhatsz.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre és szerkesszenek PDF dokumentumokat .NET környezetekben.
+
+**Testreszabhatom a táblázat szegélyeit?**  
+Igen, a szegélystílusokat, szélességeket és színeket a `BorderInfo` osztály a további testreszabáshoz.
+
+**Lehetséges táblázatokat több oldalra is beilleszteni?**  
+Abszolút! Több oldalon keresztül is haladhatsz, és szükség szerint táblázatokat is hozzáadhatsz.

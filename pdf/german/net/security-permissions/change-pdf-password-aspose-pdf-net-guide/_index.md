@@ -155,20 +155,20 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren. Weite
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck des Änderns von PDF-Passwörtern?**
-   - Verbesserung der Dokumentensicherheit und Zugriffskontrolle.
+**Was ist der Hauptzweck des Änderns von PDF-Passwörtern?**  
+Verbesserung der Dokumentensicherheit und Zugriffskontrolle.
 
-2. **Kann ich sowohl das Benutzer- als auch das Eigentümerkennwort gleichzeitig ändern?**
-   - Ja, Sie können beides aktualisieren, indem Sie `ChangePasswords` Verfahren.
+**Kann ich sowohl das Benutzer- als auch das Eigentümerkennwort gleichzeitig ändern?**  
+Ja, Sie können beides aktualisieren, indem Sie `ChangePasswords` Verfahren.
 
-3. **Wie gehe ich mit falschen Passwortfehlern um?**
-   - Überprüfen Sie das aktuelle Besitzerkennwort, das zum Öffnen der PDF-Datei verwendet wurde.
+**Wie gehe ich mit falschen Passwortfehlern um?**  
+Überprüfen Sie das aktuelle Besitzerkennwort, das zum Öffnen der PDF-Datei verwendet wurde.
 
-4. **Was ist, wenn meine Anwendung viele PDFs gleichzeitig verarbeiten muss?**
-   - Erwägen Sie die Implementierung der Stapelverarbeitung und optimieren Sie die Ressourcenverwaltung.
+**Was ist, wenn meine Anwendung viele PDFs gleichzeitig verarbeiten muss?**  
+Erwägen Sie die Implementierung der Stapelverarbeitung und optimieren Sie die Ressourcenverwaltung.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.PDF für .NET?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) oder ihr Support-Forum für detaillierte Anleitungen und Community-Support.
+**Wo finde ich weitere Ressourcen zu Aspose.PDF für .NET?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) oder ihr Support-Forum für detaillierte Anleitungen und Community-Support.
 
 ## Ressourcen
 

@@ -157,16 +157,20 @@ Explore recursos adicionais da biblioteca Aspose.PDF ou considere integrar esta 
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com senhas incorretas no meu código?**
-   - Implementar tratamento de exceções em torno de `Document` construtor para gerenciar `IncorrectPasswordException`.
-2. **Posso descriptografar PDFs sem senha usando o Aspose.PDF?**
-   - Sim, se o PDF não estiver criptografado ou já estiver acessível.
-3. **O que devo fazer se a descriptografia falhar devido à corrupção do arquivo?**
-   - Verifique a integridade dos seus arquivos PDF e certifique-se de que eles não estejam danificados antes de tentar descriptografá-los novamente.
-4. **Há suporte para descriptografar vários PDFs em um processo em lote?**
-   - Sim, você pode percorrer uma coleção de arquivos PDF e aplicar a mesma lógica de descriptografia sequencialmente.
-5. **Como lidar com o processamento de documentos em larga escala de forma eficiente?**
-   - Considere técnicas de processamento paralelo e otimize as configurações do seu ambiente Java para melhorar o desempenho.
+**Como lidar com senhas incorretas no meu código?**  
+Implementar tratamento de exceções em torno de `Document` construtor para gerenciar `IncorrectPasswordException`.
+
+**Posso descriptografar PDFs sem senha usando o Aspose.PDF?**  
+Sim, se o PDF não estiver criptografado ou já estiver acessível.
+
+**O que devo fazer se a descriptografia falhar devido à corrupção do arquivo?**  
+Verifique a integridade dos seus arquivos PDF e certifique-se de que eles não estejam danificados antes de tentar descriptografá-los novamente.
+
+**Há suporte para descriptografar vários PDFs em um processo em lote?**  
+Sim, você pode percorrer uma coleção de arquivos PDF e aplicar a mesma lógica de descriptografia sequencialmente.
+
+**Como lidar com o processamento de documentos em larga escala de forma eficiente?**  
+Considere técnicas de processamento paralelo e otimize as configurações do seu ambiente Java para melhorar o desempenho.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/java/)

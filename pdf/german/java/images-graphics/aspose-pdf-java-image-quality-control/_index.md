@@ -145,20 +145,20 @@ Experimentieren Sie mit verschiedenen Bildqualitäten oder integrieren Sie diese
 
 ## FAQ-Bereich
 
-1. **Wie ändere ich die Bildqualität in Aspose.PDF?**
-   - Verwenden `setQuality(int)` auf Ihrem `ImageStamp` oder `Stamp` Objekt mit einem Wert von 0 (niedrigster Wert) bis 100 (höchster Wert).
+**Wie ändere ich die Bildqualität in Aspose.PDF?**  
+Verwenden `setQuality(int)` auf Ihrem `ImageStamp` oder `Stamp` Objekt mit einem Wert von 0 (niedrigster Wert) bis 100 (höchster Wert).
 
-2. **Kann ich einer einzelnen PDF-Seite mehrere Stempel hinzufügen?**
-   - Ja, Sie können mit den gleichen gezeigten Methoden mehrere Stempel hinzufügen.
+**Kann ich einer einzelnen PDF-Seite mehrere Stempel hinzufügen?**  
+Ja, Sie können mit den gleichen gezeigten Methoden mehrere Stempel hinzufügen.
 
-3. **Was ist, wenn sich die Bildqualität nach dem Aufbringen des Stempels nicht ändert?**
-   - Stellen Sie sicher, dass `setQuality()` Die Methode wird aufgerufen, bevor Ihrem Dokument der Stempel hinzugefügt wird.
+**Was ist, wenn sich die Bildqualität nach dem Aufbringen des Stempels nicht ändert?**  
+Stellen Sie sicher, dass `setQuality()` Die Methode wird aufgerufen, bevor Ihrem Dokument der Stempel hinzugefügt wird.
 
-4. **Gibt es hinsichtlich der Leistung einen Unterschied zwischen den Ansätzen DOM und Facades?**
-   - Beide sind effizient, aber die Wahl hängt von den spezifischen Projektanforderungen und der Vertrautheit mit der API von Aspose.PDF ab.
+**Gibt es hinsichtlich der Leistung einen Unterschied zwischen den Ansätzen DOM und Facades?**  
+Beide sind effizient, aber die Wahl hängt von den spezifischen Projektanforderungen und der Vertrautheit mit der API von Aspose.PDF ab.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.PDF Java?**
-   - Besuchen Sie die [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/) für umfassende Anleitungen und Beispiele.
+**Wo finde ich weitere Ressourcen zu Aspose.PDF Java?**  
+Besuchen Sie die [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF für Java-Dokumente](https://reference.aspose.com/pdf/java/)

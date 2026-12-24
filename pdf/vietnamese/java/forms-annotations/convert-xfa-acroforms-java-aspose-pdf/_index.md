@@ -90,16 +90,22 @@ Hiểu được cách thức và lý do chuyển đổi biểu mẫu XFA có th�
 Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đổi biểu mẫu XFA thành AcroForms bằng Aspose.PDF cho Java. Kỹ năng này nâng cao khả năng tương thích của PDF và hợp lý hóa quy trình làm việc dựa trên thao tác PDF.
 **Các bước tiếp theo**:Khám phá thêm các tính năng của Aspose.PDF và cân nhắc tích hợp chúng vào các ứng dụng rộng hơn như hệ thống quản lý tài liệu tự động hoặc các giải pháp xử lý dữ liệu tùy chỉnh.
 ## Phần Câu hỏi thường gặp (H2)
-1. **XFA là gì?**
-   - Kiến trúc biểu mẫu XML, một công nghệ được sử dụng trong một số biểu mẫu PDF để quản lý các trường biểu mẫu một cách linh hoạt.
-2. **Tại sao nên chuyển đổi XFA sang AcroForm?**
-   - AcroForms được hỗ trợ rộng rãi trên nhiều nền tảng và ứng dụng khác nhau.
-3. **Tôi có thể chuyển đổi AcroForm về dạng XFA không?**
-   - Sự chuyển đổi này không thể đảo ngược trực tiếp; nó thường là một quá trình một chiều vì lý do tương thích.
-4. **Tôi phải xử lý vấn đề cấp phép với Aspose.PDF như thế nào?**
-   - Sử dụng bản dùng thử miễn phí để kiểm tra ban đầu, yêu cầu cấp giấy phép tạm thời để có đầy đủ tính năng hoặc mua nếu cần sử dụng lâu dài.
-5. **Những sai lầm thường gặp khi sử dụng Aspose.PDF trong Java là gì?**
-   - Đảm bảo cài đặt phiên bản chính xác và quản lý đường dẫn tệp cẩn thận để tránh lỗi thời gian chạy.
+
+**XFA là gì?**  
+Kiến trúc biểu mẫu XML, một công nghệ được sử dụng trong một số biểu mẫu PDF để quản lý các trường biểu mẫu một cách linh hoạt.
+
+**Tại sao nên chuyển đổi XFA sang AcroForm?**  
+AcroForms được hỗ trợ rộng rãi trên nhiều nền tảng và ứng dụng khác nhau.
+
+**Tôi có thể chuyển đổi AcroForm về dạng XFA không?**  
+Sự chuyển đổi này không thể đảo ngược trực tiếp; nó thường là một quá trình một chiều vì lý do tương thích.
+
+**Tôi phải xử lý vấn đề cấp phép với Aspose.PDF như thế nào?**  
+Sử dụng bản dùng thử miễn phí để kiểm tra ban đầu, yêu cầu cấp giấy phép tạm thời để có đầy đủ tính năng hoặc mua nếu cần sử dụng lâu dài.
+
+**Những sai lầm thường gặp khi sử dụng Aspose.PDF trong Java là gì?**  
+Đảm bảo cài đặt phiên bản chính xác và quản lý đường dẫn tệp cẩn thận để tránh lỗi thời gian chạy.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java PDF Aspose](https://reference.aspose.com/pdf/java/)
 - **Tải về**: [Aspose PDF phát hành cho Java](https://releases.aspose.com/pdf/java/)

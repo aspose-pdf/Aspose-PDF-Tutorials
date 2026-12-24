@@ -145,20 +145,20 @@ W tym samouczku nauczyłeś się, jak określić kolor strony plików PDF za pom
 
 ## Sekcja FAQ
 
-1. **Czy mogę użyć tego kodu, aby określić typ koloru skanowanych obrazów?**
-   - Tak, Aspose.PDF może analizować zeskanowane obrazy osadzone w plikach PDF.
+**Czy mogę użyć tego kodu, aby określić typ koloru skanowanych obrazów?**  
+Tak, Aspose.PDF może analizować zeskanowane obrazy osadzone w plikach PDF.
 
-2. **Jakie są ograniczenia bezpłatnych wersji próbnych Aspose.PDF?**
-   - Bezpłatne wersje próbne umożliwiają pełny dostęp do funkcji przez ograniczony czas lub ze znakami wodnymi.
+**Jakie są ograniczenia bezpłatnych wersji próbnych Aspose.PDF?**  
+Bezpłatne wersje próbne umożliwiają pełny dostęp do funkcji przez ograniczony czas lub ze znakami wodnymi.
 
-3. **W jaki sposób Aspose.PDF obsługuje zaszyfrowane pliki PDF?**
-   - Jeśli posiadasz dane umożliwiające odszyfrowanie, musisz je podać; w przeciwnym razie dostęp zostanie ograniczony.
+**W jaki sposób Aspose.PDF obsługuje zaszyfrowane pliki PDF?**  
+Jeśli posiadasz dane umożliwiające odszyfrowanie, musisz je podać; w przeciwnym razie dostęp zostanie ograniczony.
 
-4. **Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, Aspose.PDF obsługuje zarówno .NET Framework, jak i .NET Core.
+**Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, Aspose.PDF obsługuje zarówno .NET Framework, jak i .NET Core.
 
-5. **Czy mogę zautomatyzować ten proces dla wielu plików PDF?**
-   - Oczywiście! Możesz rozszerzyć kod, aby iterować po katalogach lub zintegrować go z większymi przepływami pracy.
+**Czy mogę zautomatyzować ten proces dla wielu plików PDF?**  
+Oczywiście! Możesz rozszerzyć kod, aby iterować po katalogach lub zintegrować go z większymi przepływami pracy.
 
 ## Zasoby
 

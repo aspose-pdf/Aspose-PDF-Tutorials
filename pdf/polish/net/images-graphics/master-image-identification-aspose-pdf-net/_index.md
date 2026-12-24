@@ -137,16 +137,20 @@ Ten samouczek poprowadził Cię przez efektywne identyfikowanie typów obrazów 
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Zoptymalizuj wykorzystanie pamięci, przetwarzając dokumenty w częściach i usuwając obiekty, gdy nie są już potrzebne.
-2. **Czy pliku Aspose.PDF można używać zarówno w aplikacjach .NET Framework, jak i .NET Core?**
-   - Tak, Aspose.PDF obsługuje obie platformy, zapewniając elastyczność w różnych środowiskach.
-3. **Jakie są najczęstsze typy obrazów identyfikowane przez Aspose.PDF?**
-   - Standardowo obsługiwane są skala szarości i RGB, ale można sprawdzić inne przestrzenie kolorów, stosując dodatkowe konfiguracje.
-4. **Jak rozwiązywać problemy związane z wyodrębnianiem obrazów?**
-   - Sprawdź, czy plik PDF nie jest uszkodzony i czy masz wszystkie niezbędne uprawnienia do odczytu pliku.
-5. **Czy istnieje sposób na przetworzenie obrazów po identyfikacji?**
-   - Tak, zidentyfikowane obrazy można modyfikować, korzystając z funkcji przetwarzania obrazów Aspose.PDF lub integrować z innymi bibliotekami do obsługi obrazów.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzając dokumenty w częściach i usuwając obiekty, gdy nie są już potrzebne.
+
+**Czy pliku Aspose.PDF można używać zarówno w aplikacjach .NET Framework, jak i .NET Core?**  
+Tak, Aspose.PDF obsługuje obie platformy, zapewniając elastyczność w różnych środowiskach.
+
+**Jakie są najczęstsze typy obrazów identyfikowane przez Aspose.PDF?**  
+Standardowo obsługiwane są skala szarości i RGB, ale można sprawdzić inne przestrzenie kolorów, stosując dodatkowe konfiguracje.
+
+**Jak rozwiązywać problemy związane z wyodrębnianiem obrazów?**  
+Sprawdź, czy plik PDF nie jest uszkodzony i czy masz wszystkie niezbędne uprawnienia do odczytu pliku.
+
+**Czy istnieje sposób na przetworzenie obrazów po identyfikacji?**  
+Tak, zidentyfikowane obrazy można modyfikować, korzystając z funkcji przetwarzania obrazów Aspose.PDF lub integrować z innymi bibliotekami do obsługi obrazów.
 
 ## Zasoby
 - [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

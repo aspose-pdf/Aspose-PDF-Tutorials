@@ -151,16 +151,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Aspose.PDF für .NET nutzen, um I
 - Versuchen Sie, diese Techniken in Ihren eigenen Projekten zu implementieren, um zu sehen, wie sie die Dokumentenverwaltungsprozesse verbessern können.
 
 ## FAQ-Bereich
-1. **Was ist ein Bildstempel?**
-   - Ein Bildstempel ist ein grafisches Element, das PDFs hinzugefügt wird und häufig für Logos oder Wasserzeichen verwendet wird.
-2. **Kann ich auf derselben Seite mehrere Stempel hinzufügen?**
-   - Ja, Sie können den Vorgang des Hinzufügens wiederholen `ImageStamp` Objekte auf beliebig viele Seiten.
-3. **Wie drehe ich einen Bildstempel?**
-   - Verwenden Sie die `Rotate` Eigenschaft, um verschiedene Winkel wie 90, 180 oder 270 Grad einzustellen.
-4. **Ist es möglich, die Deckkraft des Stempels anzupassen?**
-   - Absolut. Die `Opacity` Die Eigenschaft reicht von 0 (vollständig transparent) bis 1 (vollständig undurchsichtig).
-5. **Wo kann ich die Aspose.PDF-Bibliothek erhalten?**
-   - Laden Sie es wie zuvor beschrieben über NuGet herunter oder besuchen Sie [Asposes Download-Seite](https://releases.aspose.com/pdf/net/).
+
+**Was ist ein Bildstempel?**  
+Ein Bildstempel ist ein grafisches Element, das PDFs hinzugefügt wird und häufig für Logos oder Wasserzeichen verwendet wird.
+
+**Kann ich auf derselben Seite mehrere Stempel hinzufügen?**  
+Ja, Sie können den Vorgang des Hinzufügens wiederholen `ImageStamp` Objekte auf beliebig viele Seiten.
+
+**Wie drehe ich einen Bildstempel?**  
+Verwenden Sie die `Rotate` Eigenschaft, um verschiedene Winkel wie 90, 180 oder 270 Grad einzustellen.
+
+**Ist es möglich, die Deckkraft des Stempels anzupassen?**  
+Absolut. Die `Opacity` Die Eigenschaft reicht von 0 (vollständig transparent) bis 1 (vollständig undurchsichtig).
+
+**Wo kann ich die Aspose.PDF-Bibliothek erhalten?**  
+Laden Sie es wie zuvor beschrieben über NuGet herunter oder besuchen Sie [Asposes Download-Seite](https://releases.aspose.com/pdf/net/).
 
 ## Ressourcen
 - **Dokumentation:** [Aspose PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

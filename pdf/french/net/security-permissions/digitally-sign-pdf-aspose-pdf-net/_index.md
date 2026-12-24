@@ -175,9 +175,12 @@ En suivant ce guide, vous avez appris à signer numériquement des PDF avec Aspo
 Prêt à améliorer vos capacités de traitement PDF ? Essayez ces solutions dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier .pfx et pourquoi en ai-je besoin pour les signatures numériques ?**
-   - Un fichier .pfx contient une clé privée nécessaire à la création de certificats numériques utilisés pour la signature de documents.
-2. **Puis-je utiliser Aspose.PDF pour signer plusieurs PDF à la fois ?**
-   - Oui, vous pouvez parcourir plusieurs fichiers PDF en appliquant le processus de signature de manière itérative à l'aide de techniques de traitement par lots.
-3. **Comment gérer les différents types d’autorisations d’accès lors de la vérification de la signature ?**
-   - Utiliser `DocMDPAccessPermissions` pour spécifier et vérifier différents niveaux d'autorisation lors de la vérification des documents signés.
+
+**Qu'est-ce qu'un fichier .pfx et pourquoi en ai-je besoin pour les signatures numériques ?**  
+Un fichier .pfx contient une clé privée nécessaire à la création de certificats numériques utilisés pour la signature de documents.
+
+**Puis-je utiliser Aspose.PDF pour signer plusieurs PDF à la fois ?**  
+Oui, vous pouvez parcourir plusieurs fichiers PDF en appliquant le processus de signature de manière itérative à l'aide de techniques de traitement par lots.
+
+**Comment gérer les différents types d’autorisations d’accès lors de la vérification de la signature ?**  
+Utiliser `DocMDPAccessPermissions` pour spécifier et vérifier différents niveaux d'autorisation lors de la vérification des documents signés.

@@ -144,20 +144,21 @@ Ebben az oktatóanyagban végigvezettük azokat a lépéseket, amelyek szükség
 - Fedezze fel az Aspose.PDF további funkcióit, mint például a szövegkinyerés és a dokumentumok egyesítése.
 
 ## GYIK szekció
-1. **Hogyan konvertálhatok több képet egyetlen PDF-be?**
-   - Menj végig minden képfájlon, add hozzá őket külön oldalakként a dokumentumobjektumhoz, majd mentsd el, miután mind hozzáadtad.
 
-2. **Használhatom ezt a könyvtárat nagy felbontású képekhez?**
-   - Igen, az Aspose.PDF hatékonyan kezeli a nagy és nagy felbontású képeket minőségromlás nélkül.
+**Hogyan konvertálhatok több képet egyetlen PDF-be?**  
+Menj végig minden képfájlon, add hozzá őket külön oldalakként a dokumentumobjektumhoz, majd mentsd el, miután mind hozzáadtad.
 
-3. **Van korlátozás a képek számára PDF-enként?**
-   - Nincs szigorú korlát, de nagyon nagy számú kép kezelésekor ügyeljen a memóriahasználatra.
+**Használhatom ezt a könyvtárat nagy felbontású képekhez?**  
+Igen, az Aspose.PDF hatékonyan kezeli a nagy és nagy felbontású képeket minőségromlás nélkül.
 
-4. **Hogyan kezeljem a különböző képformátumokat?**
-   - Az Aspose.PDF több képformátumot is támogat, például JPEG, PNG és BMP formátumot közvetlenül, konvertálás nélkül.
+**Van korlátozás a képek számára PDF-enként?**  
+Nincs szigorú korlát, de nagyon nagy számú kép kezelésekor ügyeljen a memóriahasználatra.
 
-5. **Mit tegyek, ha a konvertált PDF túl nagy?**
-   - Fontolja meg a képméretek optimalizálását a konvertálás előtt, vagy a PDF tömörítését a mentés után.
+**Hogyan kezeljem a különböző képformátumokat?**  
+Az Aspose.PDF több képformátumot is támogat, például JPEG, PNG és BMP formátumot közvetlenül, konvertálás nélkül.
+
+**Mit tegyek, ha a konvertált PDF túl nagy?**  
+Fontolja meg a képméretek optimalizálását a konvertálás előtt, vagy a PDF tömörítését a mentés után.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -148,20 +148,20 @@ image.Save(dataDir + "image_out.jpg");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.PDF for .NET？**
-   - 一个强大的库，支持在 .NET 应用程序中进行高级 PDF 操作。
+**什么是 Aspose.PDF for .NET？**  
+一个强大的库，支持在 .NET 应用程序中进行高级 PDF 操作。
 
-2. **我可以在 Linux 上使用 Aspose.PDF 吗？**
-   - 是的，Aspose.PDF 支持 .NET Core，使其与 Linux 环境兼容。
+**我可以在 Linux 上使用 Aspose.PDF 吗？**  
+是的，Aspose.PDF 支持 .NET Core，使其与 Linux 环境兼容。
 
-3. **如何高效地处理大型 PDF 文件？**
-   - 使用内存高效的方法和批处理来有效地管理资源使用情况。
+**如何高效地处理大型 PDF 文件？**  
+使用内存高效的方法和批处理来有效地管理资源使用情况。
 
-4. **是否支持多页印章提取？**
-   - 是的，使用以下方法遍历每个页面 `GetStamps` 从多页中提取印章。
+**是否支持多页印章提取？**  
+是的，使用以下方法遍历每个页面 `GetStamps` 从多页中提取印章。
 
-5. **提取的图像可以保存为哪些格式？**
-   - Aspose.PDF 支持各种图像格式，如 JPEG、PNG 和 BMP。
+**提取的图像可以保存为哪些格式？**  
+Aspose.PDF 支持各种图像格式，如 JPEG、PNG 和 BMP。
 
 ## 资源
 

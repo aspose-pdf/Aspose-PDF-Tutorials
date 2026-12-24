@@ -175,20 +175,20 @@ Siap untuk mencobanya? Pelajari kodenya dan mulailah mengonversi file MHT Anda h
 
 ## Bagian FAQ
 
-1. **Apa itu berkas MHT?**
-   - File MHT adalah format arsip web yang menyimpan konten HTML beserta semua sumber daya terkait (seperti gambar, skrip) dalam satu file.
+**Apa itu berkas MHT?**  
+File MHT adalah format arsip web yang menyimpan konten HTML beserta semua sumber daya terkait (seperti gambar, skrip) dalam satu file.
 
-2. **Bagaimana cara memecahkan masalah kesalahan konversi?**
-   - Periksa jalur yang benar dan pastikan pustaka Aspose.PDF terinstal dengan benar. Tinjau semua pesan kesalahan untuk mencari petunjuk tentang apa yang mungkin salah.
+**Bagaimana cara memecahkan masalah kesalahan konversi?**  
+Periksa jalur yang benar dan pastikan pustaka Aspose.PDF terinstal dengan benar. Tinjau semua pesan kesalahan untuk mencari petunjuk tentang apa yang mungkin salah.
 
-3. **Bisakah saya mengonversi beberapa file MHT sekaligus?**
-   - Ya, Anda dapat mengulang direktori file MHT dan menerapkan proses konversi ke masing-masing file.
+**Bisakah saya mengonversi beberapa file MHT sekaligus?**  
+Ya, Anda dapat mengulang direktori file MHT dan menerapkan proses konversi ke masing-masing file.
 
-4. **Apakah ada batasan ukuran berkas atau jumlah halaman?**
-   - Aspose.PDF kuat tetapi selalu uji dengan kasus penggunaan spesifik Anda untuk memastikan kinerja tetap optimal.
+**Apakah ada batasan ukuran berkas atau jumlah halaman?**  
+Aspose.PDF kuat tetapi selalu uji dengan kasus penggunaan spesifik Anda untuk memastikan kinerja tetap optimal.
 
-5. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.PDF?**
-   - Kunjungi [Halaman unduhan Aspose](https://releases.aspose.com/pdf/net/) dan ikuti petunjuk untuk mendapatkan versi uji coba atau lisensi sementara.
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.PDF?**  
+Kunjungi [Halaman unduhan Aspose](https://releases.aspose.com/pdf/net/) dan ikuti petunjuk untuk mendapatkan versi uji coba atau lisensi sementara.
 
 ## Sumber daya
 

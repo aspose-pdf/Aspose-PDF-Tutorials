@@ -139,16 +139,21 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan lehet különféle tulajdonság
 Készen állsz a kísérletezésre? Próbáld ki ezt a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi a különbség az ArtBox és a MediaBox között?**
-   - *ArtBox* meghatározza a tartalom megjelenítésére szánt területet, miközben *Médiadoboz* az oldal teljes fizikai méretét jelöli, beleértve a nem nyomtatható területeket is.
-2. **Ki tudom nyerni a tulajdonságokat egy PDF dokumentum összes oldaláról?**
-   - Igen, ismételje meg újra `pdfDocument.Pages` hogy az egyes oldalak tulajdonságait egyenként elérhesse és lekérhesse.
-3. **Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF for .NET segítségével?**
-   - Használd a `Decrypt()` metódust, ha rendelkezik a tartalom elérésére vonatkozó engedéllyel, vagy ha a dokumentum tulajdonosa által megadott hitelesítő adatokat használja.
-4. **Milyen gyakori problémák merülnek fel a PDF-tulajdonságok lekérésekor?**
-   - A helytelen fájlelérési utak, a nem támogatott PDF-formátumok és a hiányzó függőségek hibákhoz vezethetnek. A kód futtatása előtt győződjön meg arról, hogy minden előfeltétel teljesül.
-5. **Van-e korlátozás az Aspose.PDF for .NET segítségével feldolgozható oldalak számára?**
-   - Nincs előre meghatározott oldalszámkorlát, de a teljesítmény a rendszer erőforrásaitól és a dokumentum összetettségétől függően változhat.
+
+**Mi a különbség az ArtBox és a MediaBox között?**  
+*ArtBox* meghatározza a tartalom megjelenítésére szánt területet, miközben *Médiadoboz* az oldal teljes fizikai méretét jelöli, beleértve a nem nyomtatható területeket is.
+
+**Ki tudom nyerni a tulajdonságokat egy PDF dokumentum összes oldaláról?**  
+Igen, ismételje meg újra `pdfDocument.Pages` hogy az egyes oldalak tulajdonságait egyenként elérhesse és lekérhesse.
+
+**Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF for .NET segítségével?**  
+Használd a `Decrypt()` metódust, ha rendelkezik a tartalom elérésére vonatkozó engedéllyel, vagy ha a dokumentum tulajdonosa által megadott hitelesítő adatokat használja.
+
+**Milyen gyakori problémák merülnek fel a PDF-tulajdonságok lekérésekor?**  
+A helytelen fájlelérési utak, a nem támogatott PDF-formátumok és a hiányzó függőségek hibákhoz vezethetnek. A kód futtatása előtt győződjön meg arról, hogy minden előfeltétel teljesül.
+
+**Van-e korlátozás az Aspose.PDF for .NET segítségével feldolgozható oldalak számára?**  
+Nincs előre meghatározott oldalszámkorlát, de a teljesítmény a rendszer erőforrásaitól és a dokumentum összetettségétől függően változhat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -151,20 +151,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?** 
-   Biblioteka umożliwiająca programowe tworzenie i modyfikowanie plików PDF za pomocą języka C#.
+**Czym jest Aspose.PDF dla .NET?**  
+Biblioteka umożliwiająca programowe tworzenie i modyfikowanie plików PDF za pomocą języka C#.
 
-2. **Jak dodać wiele obrazów do pliku PDF?**
-   Przejrzyj pliki obrazów i dodaj każdy z nich do kolekcji XImage, jak pokazano w tym przewodniku.
+**Jak dodać wiele obrazów do pliku PDF?**  
+Przejrzyj pliki obrazów i dodaj każdy z nich do kolekcji XImage, jak pokazano w tym przewodniku.
 
-3. **Czy mogę używać pliku Aspose.PDF z aplikacjami ASP.NET?**
-   Tak, można go zintegrować z projektami internetowymi w celu generowania plików PDF po stronie serwera.
+**Czy mogę używać pliku Aspose.PDF z aplikacjami ASP.NET?**  
+Tak, można go zintegrować z projektami internetowymi w celu generowania plików PDF po stronie serwera.
 
-4. **Do czego służą przekształcenia macierzowe?**
-   Dostosowują rozmieszczenie obrazów na stronie PDF, umożliwiając precyzyjną kontrolę nad ich pozycjonowaniem i skalowaniem.
+**Do czego służą przekształcenia macierzowe?**  
+Dostosowują rozmieszczenie obrazów na stronie PDF, umożliwiając precyzyjną kontrolę nad ich pozycjonowaniem i skalowaniem.
 
-5. **Jak wydajnie obsługiwać duże pliki PDF?**
-   Zoptymalizuj obrazy przed ich dołączeniem, użyj technik zarządzania pamięcią, takich jak usuwanie strumieni po użyciu, i wykorzystaj funkcje wydajnościowe Aspose.PDF.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Zoptymalizuj obrazy przed ich dołączeniem, użyj technik zarządzania pamięcią, takich jak usuwanie strumieni po użyciu, i wykorzystaj funkcje wydajnościowe Aspose.PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

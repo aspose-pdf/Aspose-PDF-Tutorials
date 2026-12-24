@@ -183,20 +183,20 @@ Cobalah menerapkan hak istimewa dokumen pada proyek Anda berikutnya menggunakan 
 
 ### Pertanyaan yang Sering Diajukan
 
-1. **Apa itu DocumentPrivilege?**
-   - Ini adalah kelas di Aspose.PDF yang memungkinkan Anda menentukan tindakan apa yang diizinkan pada dokumen PDF.
+**Apa itu DocumentPrivilege?**  
+Ini adalah kelas di Aspose.PDF yang memungkinkan Anda menentukan tindakan apa yang diizinkan pada dokumen PDF.
 
-2. **Dapatkah saya mengizinkan pengguna tertentu mengakses bagian tertentu dari PDF?**
-   - Ya, dengan menetapkan hak istimewa yang sesuai dan menggunakan fitur perlindungan kata sandi.
+**Dapatkah saya mengizinkan pengguna tertentu mengakses bagian tertentu dari PDF?**  
+Ya, dengan menetapkan hak istimewa yang sesuai dan menggunakan fitur perlindungan kata sandi.
 
-3. **Bagaimana cara menangani kesalahan saat menerapkan hak istimewa?**
-   - Periksa pengecualian selama `bindPdf` atau `setPrivilege` operasi dan pastikan jalur berkas Anda benar.
+**Bagaimana cara menangani kesalahan saat menerapkan hak istimewa?**  
+Periksa pengecualian selama `bindPdf` atau `setPrivilege` operasi dan pastikan jalur berkas Anda benar.
 
-4. **Apakah mungkin untuk mengubah izin setelah dokumen dibagikan?**
-   - Ya, tetapi Anda perlu menetapkan izin yang sesuai pada awalnya atau mengubahnya menggunakan fitur Aspose.PDF.
+**Apakah mungkin untuk mengubah izin setelah dokumen dibagikan?**  
+Ya, tetapi Anda perlu menetapkan izin yang sesuai pada awalnya atau mengubahnya menggunakan fitur Aspose.PDF.
 
-5. **Bagaimana pengaturan hak istimewa memengaruhi ukuran PDF?**
-   - Pengaturan hak istimewa tidak memengaruhi ukuran file secara signifikan; pengaturan tersebut terutama mengubah metadata.
+**Bagaimana pengaturan hak istimewa memengaruhi ukuran PDF?**  
+Pengaturan hak istimewa tidak memengaruhi ukuran file secara signifikan; pengaturan tersebut terutama mengubah metadata.
 
 ## Sumber daya
 

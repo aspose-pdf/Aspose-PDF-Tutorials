@@ -148,20 +148,20 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Hãy 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể nhập các loại chú thích khác nhau bằng Aspose.PDF không?**
-   - Có, bạn có thể chỉ định nhiều loại chú thích khác nhau như chú thích văn bản, liên kết hoặc chú thích tùy chỉnh.
+**Tôi có thể nhập các loại chú thích khác nhau bằng Aspose.PDF không?**  
+Có, bạn có thể chỉ định nhiều loại chú thích khác nhau như chú thích văn bản, liên kết hoặc chú thích tùy chỉnh.
 
-2. **Một số vấn đề thường gặp khi nhập tệp XFDF là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và định dạng XFDF không tương thích.
+**Một số vấn đề thường gặp khi nhập tệp XFDF là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và định dạng XFDF không tương thích.
 
-3. **Làm thế nào để đảm bảo hiệu suất tối ưu khi xử lý các tài liệu lớn?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc các hoạt động không đồng bộ để có hiệu suất tốt hơn.
+**Làm thế nào để đảm bảo hiệu suất tối ưu khi xử lý các tài liệu lớn?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc các hoạt động không đồng bộ để có hiệu suất tốt hơn.
 
-4. **Aspose.PDF có phù hợp để xử lý hàng loạt tài liệu không?**
-   - Hoàn toàn đúng, nó được thiết kế để xử lý nhiều tệp một cách hiệu quả trong các hoạt động hàng loạt.
+**Aspose.PDF có phù hợp để xử lý hàng loạt tài liệu không?**  
+Hoàn toàn đúng, nó được thiết kế để xử lý nhiều tệp một cách hiệu quả trong các hoạt động hàng loạt.
 
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.PDF ở đâu?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) và khám phá các chức năng bổ sung như chuyển đổi PDF, chỉnh sửa, v.v.
+**Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.PDF ở đâu?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) và khám phá các chức năng bổ sung như chuyển đổi PDF, chỉnh sửa, v.v.
 
 ## Tài nguyên
 

@@ -152,20 +152,20 @@ Tiếp theo là gì? Hãy thử triển khai giải pháp này trong một tình
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI để thêm gói.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI để thêm gói.
 
-2. **Tôi có thể tùy chỉnh phông chữ trong tài liệu PDF của mình không?**
-   - Có, bạn có thể thiết lập phông chữ cụ thể bằng cách sử dụng `TextState.Font`.
+**Tôi có thể tùy chỉnh phông chữ trong tài liệu PDF của mình không?**  
+Có, bạn có thể thiết lập phông chữ cụ thể bằng cách sử dụng `TextState.Font`.
 
-3. **Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**
-   - Kiểm tra đường dẫn tệp văn bản của bạn và đảm bảo xử lý ngoại lệ phù hợp được thực hiện.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**  
+Kiểm tra đường dẫn tệp văn bản của bạn và đảm bảo xử lý ngoại lệ phù hợp được thực hiện.
 
-4. **Aspose.PDF .NET có phù hợp với các tệp lớn không?**
-   - Chắc chắn rồi! Sử dụng các biện pháp quản lý bộ nhớ hiệu quả để xử lý các tài liệu lớn một cách trơn tru.
+**Aspose.PDF .NET có phù hợp với các tệp lớn không?**  
+Chắc chắn rồi! Sử dụng các biện pháp quản lý bộ nhớ hiệu quả để xử lý các tài liệu lớn một cách trơn tru.
 
-5. **Làm thế nào tôi có thể dùng thử Aspose.PDF miễn phí?**
-   - Ghé thăm [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/net/) trang tải xuống và kiểm tra các tính năng không giới hạn.
+**Làm thế nào tôi có thể dùng thử Aspose.PDF miễn phí?**  
+Ghé thăm [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/net/) trang tải xuống và kiểm tra các tính năng không giới hạn.
 
 ## Tài nguyên
 

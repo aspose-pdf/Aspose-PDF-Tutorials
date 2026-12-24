@@ -130,20 +130,21 @@ Az oktatóanyag követésével megtanultad, hogyan használhatod ki az Aspose.PD
 Próbáld meg megvalósítani a megoldást a következő projektedben, hogy első kézből tapasztald meg, milyen hatékony is lehet az Aspose.PDF!
 
 ## GYIK szekció
-1. **Mi a PDF-ből származó mellékletadatok kinyerésének elsődleges célja?**
-   - Dokumentumkezelésre, adatellenőrzésre és tartalom-ellenőrzésre használják.
 
-2. **Letölthetek egyszerre több mellékletet az Aspose.PDF segítségével?**
-   - Igen, végigmehetsz rajta `document.EmbeddedFiles` az összes beágyazott fájl eléréséhez.
+**Mi a PDF-ből származó mellékletadatok kinyerésének elsődleges célja?**  
+Dokumentumkezelésre, adatellenőrzésre és tartalom-ellenőrzésre használják.
 
-3. **Szükségem van külön licencre az Aspose.PDF kereskedelmi célú felhasználásához?**
-   - Éles használathoz kereskedelmi licenc szükséges; teszteléshez próbalicencek állnak rendelkezésre.
+**Letölthetek egyszerre több mellékletet az Aspose.PDF segítségével?**  
+Igen, végigmehetsz rajta `document.EmbeddedFiles` az összes beágyazott fájl eléréséhez.
 
-4. **Mit tegyek, ha a melléklet tulajdonságai null értéket adnak vissza?**
-   - Győződjön meg arról, hogy a PDF valóban tartalmaz mellékleteket, és ellenőrizze az indexelési logikát.
+**Szükségem van külön licencre az Aspose.PDF kereskedelmi célú felhasználásához?**  
+Éles használathoz kereskedelmi licenc szükséges; teszteléshez próbalicencek állnak rendelkezésre.
 
-5. **Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Optimalizálja a teljesítményt hatékony adatkezeléssel, gyorsítótárazási stratégiákkal és gondos erőforrás-gazdálkodással.
+**Mit tegyek, ha a melléklet tulajdonságai null értéket adnak vissza?**  
+Győződjön meg arról, hogy a PDF valóban tartalmaz mellékleteket, és ellenőrizze az indexelési logikát.
+
+**Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Optimalizálja a teljesítményt hatékony adatkezeléssel, gyorsítótárazási stratégiákkal és gondos erőforrás-gazdálkodással.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

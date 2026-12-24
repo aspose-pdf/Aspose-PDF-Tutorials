@@ -144,20 +144,21 @@ tym samouczku przeprowadziliśmy przez kroki niezbędne do konwersji obrazów do
 - Poznaj dodatkowe funkcje Aspose.PDF, takie jak wyodrębnianie tekstu i scalanie dokumentów.
 
 ## Sekcja FAQ
-1. **Jak przekonwertować wiele obrazów do jednego pliku PDF?**
-   - Przejrzyj każdy plik obrazu, dodaj je jako oddzielne strony do obiektu dokumentu, a następnie zapisz go po dodaniu wszystkich.
 
-2. **Czy mogę używać tej biblioteki do obrazów o wysokiej rozdzielczości?**
-   - Tak, Aspose.PDF sprawnie obsługuje duże obrazy o wysokiej rozdzielczości bez utraty jakości.
+**Jak przekonwertować wiele obrazów do jednego pliku PDF?**  
+Przejrzyj każdy plik obrazu, dodaj je jako oddzielne strony do obiektu dokumentu, a następnie zapisz go po dodaniu wszystkich.
 
-3. **Czy istnieje limit liczby obrazów w pliku PDF?**
-   - Nie ma sztywnego limitu, ale należy pamiętać o wykorzystaniu pamięci podczas pracy z dużą liczbą obrazów.
+**Czy mogę używać tej biblioteki do obrazów o wysokiej rozdzielczości?**  
+Tak, Aspose.PDF sprawnie obsługuje duże obrazy o wysokiej rozdzielczości bez utraty jakości.
 
-4. **Jak obsługiwać różne formaty obrazów?**
-   - Aspose.PDF obsługuje bezpośrednio wiele formatów obrazów, takich jak JPEG, PNG i BMP, bez konieczności konwersji.
+**Czy istnieje limit liczby obrazów w pliku PDF?**  
+Nie ma sztywnego limitu, ale należy pamiętać o wykorzystaniu pamięci podczas pracy z dużą liczbą obrazów.
 
-5. **Co zrobić, jeśli przekonwertowany plik PDF jest za duży?**
-   - Rozważ zoptymalizowanie rozmiarów obrazów przed konwersją lub skompresowanie pliku PDF po zapisaniu.
+**Jak obsługiwać różne formaty obrazów?**  
+Aspose.PDF obsługuje bezpośrednio wiele formatów obrazów, takich jak JPEG, PNG i BMP, bez konieczności konwersji.
+
+**Co zrobić, jeśli przekonwertowany plik PDF jest za duży?**  
+Rozważ zoptymalizowanie rozmiarów obrazów przed konwersją lub skompresowanie pliku PDF po zapisaniu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

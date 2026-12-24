@@ -97,16 +97,22 @@ Lors de l'optimisation des PDF, tenez compte des éléments suivants pour garant
 Dans ce guide, vous avez appris à réduire efficacement la taille des images dans les PDF avec Aspose.PDF pour .NET. En suivant ces étapes, vous pouvez réduire considérablement la taille des fichiers sans compromettre la qualité, accélérant ainsi l'accès et le partage de vos documents.
 Ensuite, explorez des fonctionnalités plus avancées de la bibliothèque Aspose.PDF pour améliorer encore vos capacités de traitement de documents.
 ## Section FAQ
-1. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, une licence temporaire est disponible à des fins d'essai [ici](https://purchase.aspose.com/temporary-license/).
-2. **La compression de l’image affecte-t-elle la qualité ?**
-   - Réglage du `ImageQuality` Le paramètre permet de trouver un équilibre entre taille et clarté.
-3. **Aspose.PDF est-il compatible avec .NET Core ?**
-   - Oui, il prend en charge les versions .NET Framework et .NET Core 2.0 ou supérieures.
-4. **Puis-je optimiser les PDF en mode batch ?**
-   - Absolument ! Utilisez des boucles pour traiter plusieurs fichiers dans la logique de votre application.
-5. **Où puis-je trouver plus de ressources sur Aspose.PDF ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
+
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, une licence temporaire est disponible à des fins d'essai [ici](https://purchase.aspose.com/temporary-license/).
+
+**La compression de l’image affecte-t-elle la qualité ?**  
+Réglage du `ImageQuality` Le paramètre permet de trouver un équilibre entre taille et clarté.
+
+**Aspose.PDF est-il compatible avec .NET Core ?**  
+Oui, il prend en charge les versions .NET Framework et .NET Core 2.0 ou supérieures.
+
+**Puis-je optimiser les PDF en mode batch ?**  
+Absolument ! Utilisez des boucles pour traiter plusieurs fichiers dans la logique de votre application.
+
+**Où puis-je trouver plus de ressources sur Aspose.PDF ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/pdf/net/) pour des guides complets et des références API.
+
 ## Ressources
 - **Documentation**: Explorez les détails en profondeur sur [Documentation Aspose](https://reference.aspose.com/pdf/net/).
 - **Télécharger**: Obtenez la dernière version à partir de [Communiqués](https://releases.aspose.com/pdf/net/).

@@ -126,16 +126,20 @@ Az Aspose.PDF for Java használatához ismerd meg a további funkciókat, mint p
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF elsődleges felhasználása Java rendszerben?**
-   - PDF fájlok Java alkalmazásokban történő létrehozására, kezelésére és konvertálására szolgál.
-2. **Testreszabhatom a PDF-ben alkalmazott CSS-t?**
-   - Igen, egyéni CSS-stílusokat definiálhat a HTML-tartalom megjelenésének szabályozására a létrehozott PDF-ben.
-3. **Hogyan kezelhetek nagyméretű dokumentumokat az Aspose.PDF segítségével?**
-   - Használjon hatékony memóriakezelési technikákat, és csak a szükséges részeket dolgozza fel a nagyméretű dokumentumok hatékony kezeléséhez.
-4. **Lehetséges digitális aláírásokat hozzáadni egy PDF-hez az Aspose.PDF for Java használatával?**
-   - Igen, az Aspose.PDF támogatja a digitális aláírások hozzáadását a dokumentumok integritásának és hitelességének biztosítása érdekében.
-5. **Hol találok további forrásokat az Aspose.PDF Java-ban való használatáról?**
-   - Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) és böngészd át az elérhető oktatóanyagokat és útmutatókat.
+**Mi az Aspose.PDF elsődleges felhasználása Java rendszerben?**  
+PDF fájlok Java alkalmazásokban történő létrehozására, kezelésére és konvertálására szolgál.
+
+**Testreszabhatom a PDF-ben alkalmazott CSS-t?**  
+Igen, egyéni CSS-stílusokat definiálhat a HTML-tartalom megjelenésének szabályozására a létrehozott PDF-ben.
+
+**Hogyan kezelhetek nagyméretű dokumentumokat az Aspose.PDF segítségével?**  
+Használjon hatékony memóriakezelési technikákat, és csak a szükséges részeket dolgozza fel a nagyméretű dokumentumok hatékony kezeléséhez.
+
+**Lehetséges digitális aláírásokat hozzáadni egy PDF-hez az Aspose.PDF for Java használatával?**  
+Igen, az Aspose.PDF támogatja a digitális aláírások hozzáadását a dokumentumok integritásának és hitelességének biztosítása érdekében.
+
+**Hol találok további forrásokat az Aspose.PDF Java-ban való használatáról?**  
+Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) és böngészd át az elérhető oktatóanyagokat és útmutatókat.
 
 ## Erőforrás
 

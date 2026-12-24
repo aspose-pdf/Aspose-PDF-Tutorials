@@ -130,16 +130,20 @@ Filigran ekleme veya değiştirme gibi diğer özellikleri deneyerek ve bu işle
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i kullanmaya nasıl başlarım?**
-   - Paketi NuGet aracılığıyla kurun ve yukarıda gösterildiği gibi projenizde başlatın.
-2. **Aspose.PDF büyük PDF dosyalarını verimli bir şekilde işleyebilir mi?**
-   - Evet, uygun bellek yönetimi ve toplu işlem teknikleriyle büyük belgeleri etkili bir şekilde yönetebilir.
-3. **Özellikle resim filigranlarını çıkarma desteği var mı?**
-   - Evet, çıkarma işlemi sırasında görüntü eserlerini alt türlerine göre tanımlayabilirsiniz.
-4. **Aspose.PDF kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve eksik lisans kurulumları yer alır; ortamınızın doğru şekilde yapılandırıldığından emin olun.
-5. **Birden fazla PDF'den aynı anda filigran çıkarabilir miyim?**
-   - Kesinlikle, birden fazla dosyayı aynı anda işlemek için Aspose.PDF tarafından sağlanan toplu işleme yöntemlerini kullanın.
+**Aspose.PDF for .NET'i kullanmaya nasıl başlarım?**  
+Paketi NuGet aracılığıyla kurun ve yukarıda gösterildiği gibi projenizde başlatın.
+
+**Aspose.PDF büyük PDF dosyalarını verimli bir şekilde işleyebilir mi?**  
+Evet, uygun bellek yönetimi ve toplu işlem teknikleriyle büyük belgeleri etkili bir şekilde yönetebilir.
+
+**Özellikle resim filigranlarını çıkarma desteği var mı?**  
+Evet, çıkarma işlemi sırasında görüntü eserlerini alt türlerine göre tanımlayabilirsiniz.
+
+**Aspose.PDF kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve eksik lisans kurulumları yer alır; ortamınızın doğru şekilde yapılandırıldığından emin olun.
+
+**Birden fazla PDF'den aynı anda filigran çıkarabilir miyim?**  
+Kesinlikle, birden fazla dosyayı aynı anda işlemek için Aspose.PDF tarafından sağlanan toplu işleme yöntemlerini kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

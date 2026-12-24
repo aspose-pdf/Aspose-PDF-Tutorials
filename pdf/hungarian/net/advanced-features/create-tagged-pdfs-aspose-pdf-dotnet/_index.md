@@ -153,16 +153,21 @@ Fedezze fel az Aspose.PDF további funkcióit más tartalomtípusokkal, példáu
 Készen állsz kipróbálni? Alkalmazd a ma tanultakat, és kezdj el akadálymentesebb PDF-eket készíteni!
 
 ## GYIK szekció
-1. **Mi az a címkézett PDF?**
-   - A címkézett PDF strukturált elemeket tartalmaz, amelyek szemantikai információkat nyújtanak a tartalomról, javítva a képernyőolvasók számára az akadálymentességet.
-2. **Hogyan szerezhetek ingyenes próbaverziót az Aspose.PDF-ből?**
-   - Töltsd le a próbaverziót innen [Az Aspose kiadási oldala](https://releases.aspose.com/pdf/net/).
-3. **Használhatom az Aspose.PDF fájlt .NET Core-ral?**
-   - Igen, az Aspose.PDF támogatja a .NET Core alkalmazásokat.
-4. **Mire valók az alternatív szövegek a PDF-ekben?**
-   - Az alternatív szövegek leírásokat biztosítanak a képekhez és illusztrációkhoz, segítve a képernyőolvasókra támaszkodó látássérült felhasználókat.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.PDF fájllal?**
-   - Látogassa meg a [Aspose Fórumok](https://forum.aspose.com/c/pdf/10) közösségi támogatásért és útmutatásért.
+
+**Mi az a címkézett PDF?**  
+A címkézett PDF strukturált elemeket tartalmaz, amelyek szemantikai információkat nyújtanak a tartalomról, javítva a képernyőolvasók számára az akadálymentességet.
+
+**Hogyan szerezhetek ingyenes próbaverziót az Aspose.PDF-ből?**  
+Töltsd le a próbaverziót innen [Az Aspose kiadási oldala](https://releases.aspose.com/pdf/net/).
+
+**Használhatom az Aspose.PDF fájlt .NET Core-ral?**  
+Igen, az Aspose.PDF támogatja a .NET Core alkalmazásokat.
+
+**Mire valók az alternatív szövegek a PDF-ekben?**  
+Az alternatív szövegek leírásokat biztosítanak a képekhez és illusztrációkhoz, segítve a képernyőolvasókra támaszkodó látássérült felhasználókat.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.PDF fájllal?**  
+Látogassa meg a [Aspose Fórumok](https://forum.aspose.com/c/pdf/10) közösségi támogatásért és útmutatásért.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók elérése a következő címen: [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

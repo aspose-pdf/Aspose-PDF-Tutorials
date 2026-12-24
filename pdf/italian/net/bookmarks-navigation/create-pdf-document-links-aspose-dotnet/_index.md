@@ -130,16 +130,20 @@ Come passo successivo, potresti valutare di approfondire altre funzionalità off
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo principale della creazione di collegamenti a documenti PDF?**
-   - Per migliorare la navigazione dell'utente all'interno di documenti di grandi dimensioni.
-2. **Posso creare collegamenti a URL esterni utilizzando Aspose.PDF?**
-   - Sì, puoi creare collegamenti ipertestuali sia a pagine web che ad altri PDF.
-3. **Come gestisco le eccezioni quando lavoro con file PDF in Aspose.PDF?**
-   - Utilizzare blocchi try-catch per gestire gli errori relativi all'accesso ai file o ai parametri non validi.
-4. **È possibile personalizzare l'aspetto dei link all'interno di un PDF?**
-   - Sì, puoi modificare i colori e gli stili dei link utilizzando opzioni di configurazione aggiuntive.
-5. **Quali sono alcuni problemi comuni durante la creazione di collegamenti a documenti in Aspose.PDF?**
-   - Tra le sfide più comuni rientrano dimensioni errate del rettangolo ed errori di percorso.
+**Qual è lo scopo principale della creazione di collegamenti a documenti PDF?**  
+Per migliorare la navigazione dell'utente all'interno di documenti di grandi dimensioni.
+
+**Posso creare collegamenti a URL esterni utilizzando Aspose.PDF?**  
+Sì, puoi creare collegamenti ipertestuali sia a pagine web che ad altri PDF.
+
+**Come gestisco le eccezioni quando lavoro con file PDF in Aspose.PDF?**  
+Utilizzare blocchi try-catch per gestire gli errori relativi all'accesso ai file o ai parametri non validi.
+
+**È possibile personalizzare l'aspetto dei link all'interno di un PDF?**  
+Sì, puoi modificare i colori e gli stili dei link utilizzando opzioni di configurazione aggiuntive.
+
+**Quali sono alcuni problemi comuni durante la creazione di collegamenti a documenti in Aspose.PDF?**  
+Tra le sfide più comuni rientrano dimensioni errate del rettangolo ed errori di percorso.
 
 ## Risorse
 Per ulteriori approfondimenti e documentazione dettagliata:

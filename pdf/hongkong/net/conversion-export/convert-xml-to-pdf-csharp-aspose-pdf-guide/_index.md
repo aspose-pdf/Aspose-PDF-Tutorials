@@ -149,20 +149,20 @@ doc.Save(dataDir + "XMLToPDF_out.pdf");
 
 ## 常見問題部分
 
-1. **除了 XML 之外，Aspose.PDF 還支援轉換哪些文件格式？**
-   - Aspose.PDF 支援各種格式，包括 HTML、XPS 和圖片類型。
+**除了 XML 之外，Aspose.PDF 還支援轉換哪些文件格式？**  
+Aspose.PDF 支援各種格式，包括 HTML、XPS 和圖片類型。
 
-2. **從 XML 轉換時我可以自訂 PDF 佈局嗎？**
-   - 是的，在 XML 中定義樣式和結構來影響最終的 PDF 外觀。
+**從 XML 轉換時我可以自訂 PDF 佈局嗎？**  
+是的，在 XML 中定義樣式和結構來影響最終的 PDF 外觀。
 
-3. **是否可以為產生的 PDF 新增數位簽章？**
-   - 絕對地！ Aspose.PDF 提供新增數位簽章的選項以確保文件的完整性。
+**是否可以為產生的 PDF 新增數位簽章？**  
+絕對地！ Aspose.PDF 提供新增數位簽章的選項以確保文件的完整性。
 
-4. **如何使用 Aspose.PDF 高效處理大型 XML 檔案？**
-   - 分塊處理大檔案或使用平行處理技術。
+**如何使用 Aspose.PDF 高效處理大型 XML 檔案？**  
+分塊處理大檔案或使用平行處理技術。
 
-5. **如果需要的話，我可以在哪裡找到更多資源和支援？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 了解詳細指南，或加入他們的 [支援論壇](https://forum.aspose.com/c/pdf/10) 為社區提供援助。
+**如果需要的話，我可以在哪裡找到更多資源和支援？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 了解詳細指南，或加入他們的 [支援論壇](https://forum.aspose.com/c/pdf/10) 為社區提供援助。
 
 ## 資源
 - **文件**：探索指南 [Aspose.PDF .NET參考](https://reference.aspose.com/pdf/net/)

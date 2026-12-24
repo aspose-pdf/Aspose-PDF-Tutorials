@@ -163,16 +163,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak eksportować dan
 - Poeksperymentuj z integracją tej funkcjonalności w większych aplikacjach lub przepływach pracy.
 
 ## Sekcja FAQ
-1. **Czy mogę dostosować obramowania i kolory komórek?**
-   - Tak, możesz użyć `BorderInfo` aby ustawić właściwości obramowania i użyć ustawień kolorów dla każdej komórki.
-2. **Co zrobić, gdy mój plik Excel zawiera wiele arkuszy kalkulacyjnych?**
-   - Należy określić, który arkusz kalkulacyjny wyeksportować, zmieniając indeks w `workbook.Worksheets`.
-3. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Warto rozważyć przetwarzanie danych w partiach i wykorzystanie asynchronicznych metod obsługi dużych plików.
-4. **Czy tę metodę można zintegrować z aplikacjami internetowymi?**
-   - Tak, Aspose.PDF można używać zarówno w aplikacjach komputerowych, jak i internetowych, w tym w projektach ASP.NET.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czy mogę dostosować obramowania i kolory komórek?**  
+Tak, możesz użyć `BorderInfo` aby ustawić właściwości obramowania i użyć ustawień kolorów dla każdej komórki.
+
+**Co zrobić, gdy mój plik Excel zawiera wiele arkuszy kalkulacyjnych?**  
+Należy określić, który arkusz kalkulacyjny wyeksportować, zmieniając indeks w `workbook.Worksheets`.
+
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Warto rozważyć przetwarzanie danych w partiach i wykorzystanie asynchronicznych metod obsługi dużych plików.
+
+**Czy tę metodę można zintegrować z aplikacjami internetowymi?**  
+Tak, Aspose.PDF można używać zarówno w aplikacjach komputerowych, jak i internetowych, w tym w projektach ASP.NET.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

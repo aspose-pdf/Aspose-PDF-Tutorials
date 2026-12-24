@@ -123,16 +123,21 @@ Overweeg om aanvullende functies te verkennen, zoals PDF-conversie en -manipulat
 Wij moedigen u aan om deze concepten in uw eigen projecten toe te passen en verdere documentatie te bestuderen om nog meer mogelijkheden te ontsluiten.
 
 ## FAQ-sectie
-1. **Hoe verwerk ik versleutelde PDF's met Aspose.PDF?**
-   - Gebruik de `Document` de decoderingsfuncties van de klasse voordat de tekst wordt geëxtraheerd.
-2. **Kan ik afbeeldingen samen met tekst uit een PDF halen?**
-   - Ja, gebruik de `ImagePlacementAbsorber` voor het extraheren van afbeeldingen naast tekst.
-3. **Wat moet ik doen als ik opmaakproblemen tegenkom tijdens het extraheren van tekst?**
-   - Pas de extractorinstellingen aan of verwerk PDF's voor om de opmaak te standaardiseren.
-4. **Is Aspose.PDF compatibel met alle .NET-versies?**
-   - Er wordt ondersteuning geboden voor een breed scala aan .NET-frameworks, maar controleer altijd de meest recente compatibiliteitsgegevens.
-5. **Hoe los ik veelvoorkomende fouten bij het extraheren van tekst op?**
-   - Bekijk de foutmeldingen zorgvuldig en raadpleeg de ondersteuningsforums van Aspose voor oplossingen.
+
+**Hoe verwerk ik versleutelde PDF's met Aspose.PDF?**  
+Gebruik de `Document` de decoderingsfuncties van de klasse voordat de tekst wordt geëxtraheerd.
+
+**Kan ik afbeeldingen samen met tekst uit een PDF halen?**  
+Ja, gebruik de `ImagePlacementAbsorber` voor het extraheren van afbeeldingen naast tekst.
+
+**Wat moet ik doen als ik opmaakproblemen tegenkom tijdens het extraheren van tekst?**  
+Pas de extractorinstellingen aan of verwerk PDF's voor om de opmaak te standaardiseren.
+
+**Is Aspose.PDF compatibel met alle .NET-versies?**  
+Er wordt ondersteuning geboden voor een breed scala aan .NET-frameworks, maar controleer altijd de meest recente compatibiliteitsgegevens.
+
+**Hoe los ik veelvoorkomende fouten bij het extraheren van tekst op?**  
+Bekijk de foutmeldingen zorgvuldig en raadpleeg de ondersteuningsforums van Aspose voor oplossingen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

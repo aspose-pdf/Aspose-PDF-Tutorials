@@ -153,11 +153,21 @@ Artık Aspose.PDF for Java'yı mevcut PDF'lerdeki yazı tiplerini yüklemek ve d
 Bu çözümü projelerinizde uygulamaya çalışın ve Aspose.PDF tarafından sağlanan ek işlevleri keşfedin. Herhangi bir sorunuz varsa veya desteğe ihtiyacınız varsa, şu adresten bize ulaşmaktan çekinmeyin: [Aspose forumları](https://forum.aspose.com/c/pdf/10).
 
 ## SSS Bölümü
-1. **Aspose.PDF for Java'yı eski JDK sürümleriyle kullanabilir miyim?** Daha yeni özellikler güncel JDK'lar gerektirebilirken, Aspose.PDF çeşitli sürümleri destekler. Her zaman uyumluluğu kontrol edin.
-2. **Geliştirme sırasında lisanslama sorunlarını nasıl çözerim?** Ücretsiz deneme lisansını kullanarak tüm işlevleri geçici olarak sınırlama olmaksızın test edin.
-3. **Peki ya yazı tipi değiştirme tüm metin parçaları için işe yaramazsa?** Arama kriterlerinizi sağlayın `TextFragmentAbsorber` doğru olduğundan ve yazı tiplerinin sisteminizin deposunda mevcut olduğundan emin olun.
-4. **Aspose.PDF büyük ölçekli belge işleme için uygun mudur?** Evet, uygun yapılandırma ve bellek yönetimi ile kapsamlı belge işlemlerini etkili bir şekilde gerçekleştirebilir.
-5. **Java için Aspose.PDF kullanımına ilişkin daha fazla örneği nerede bulabilirim?** Ziyaret edin [resmi belgeler](https://reference.aspose.com/pdf/java/) ve ek bilgiler için kod örneklerini inceleyin.
+
+**Aspose.PDF for Java'yı eski JDK sürümleriyle kullanabilir miyim?**  
+Daha yeni özellikler güncel JDK'lar gerektirebilirken, Aspose.PDF çeşitli sürümleri destekler. Her zaman uyumluluğu kontrol edin.
+
+**Geliştirme sırasında lisanslama sorunlarını nasıl çözerim?**  
+Ücretsiz deneme lisansını kullanarak tüm işlevleri geçici olarak sınırlama olmaksızın test edin.
+
+**Peki ya yazı tipi değiştirme tüm metin parçaları için işe yaramazsa?**  
+Arama kriterlerinizi sağlayın `TextFragmentAbsorber` doğru olduğundan ve yazı tiplerinin sisteminizin deposunda mevcut olduğundan emin olun.
+
+**Aspose.PDF büyük ölçekli belge işleme için uygun mudur?**  
+Evet, uygun yapılandırma ve bellek yönetimi ile kapsamlı belge işlemlerini etkili bir şekilde gerçekleştirebilir.
+
+**Java için Aspose.PDF kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/pdf/java/) ve ek bilgiler için kod örneklerini inceleyin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/java/)

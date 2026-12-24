@@ -149,16 +149,20 @@ Hãy thoải mái khám phá thêm các tính năng được cung cấp bởi As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm gì nếu gặp lỗi trong quá trình mã hóa?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và bạn có quyền đọc/ghi tệp.
-2. **Tôi có thể thay đổi quyền sau khi mã hóa tệp PDF không?**
-   - Có, hãy mã hóa lại tài liệu bằng các thiết lập quyền hạn mới.
-3. **Làm thế nào để chọn đúng thuật toán mã hóa?**
-   - AES 128-bit thường đủ cho hầu hết các nhu cầu nhưng hãy cân nhắc các thuật toán mạnh hơn nếu xử lý dữ liệu có độ nhạy cao.
-4. **Có hỗ trợ cho các ngôn ngữ lập trình khác không?**
-   - Aspose.PDF hỗ trợ nhiều ngôn ngữ, bao gồm Java và C++.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) hoặc diễn đàn cộng đồng.
+**Tôi phải làm gì nếu gặp lỗi trong quá trình mã hóa?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và bạn có quyền đọc/ghi tệp.
+
+**Tôi có thể thay đổi quyền sau khi mã hóa tệp PDF không?**  
+Có, hãy mã hóa lại tài liệu bằng các thiết lập quyền hạn mới.
+
+**Làm thế nào để chọn đúng thuật toán mã hóa?**  
+AES 128-bit thường đủ cho hầu hết các nhu cầu nhưng hãy cân nhắc các thuật toán mạnh hơn nếu xử lý dữ liệu có độ nhạy cao.
+
+**Có hỗ trợ cho các ngôn ngữ lập trình khác không?**  
+Aspose.PDF hỗ trợ nhiều ngôn ngữ, bao gồm Java và C++.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) hoặc diễn đàn cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/)

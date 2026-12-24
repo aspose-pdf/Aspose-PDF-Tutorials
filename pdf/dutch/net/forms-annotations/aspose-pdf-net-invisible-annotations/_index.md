@@ -146,20 +146,20 @@ Probeer deze concepten in uw projecten te implementeren en zie hoe ze uw workflo
 
 ## FAQ-sectie
 
-1. **Wat is een onzichtbare annotatie?**
-   - Met een onzichtbare annotatie kunt u informatie in een PDF-bestand insluiten die niet zichtbaar is wanneer u het document bekijkt, maar die wel programmatisch of tijdens specifieke handelingen, zoals afdrukken, kan worden gebruikt.
+**Wat is een onzichtbare annotatie?**  
+Met een onzichtbare annotatie kunt u informatie in een PDF-bestand insluiten die niet zichtbaar is wanneer u het document bekijkt, maar die wel programmatisch of tijdens specifieke handelingen, zoals afdrukken, kan worden gebruikt.
 
-2. **Kan ik de lettergrootte van een onzichtbare aantekening wijzigen?**
-   - Ja, pas het aan via de `DefaultAppearance` parameter tijdens het maken van het annotatieobject.
+**Kan ik de lettergrootte van een onzichtbare aantekening wijzigen?**  
+Ja, pas het aan via de `DefaultAppearance` parameter tijdens het maken van het annotatieobject.
 
-3. **Hoe zorg ik ervoor dat mijn aantekeningen alleen worden afgedrukt en niet op het scherm worden bekeken?**
-   - Gebruik de `AnnotationFlags.NoView | AnnotationFlags.Print` combinatie in uw annotatievlaginstellingen.
+**Hoe zorg ik ervoor dat mijn aantekeningen alleen worden afgedrukt en niet op het scherm worden bekeken?**  
+Gebruik de `AnnotationFlags.NoView | AnnotationFlags.Print` combinatie in uw annotatievlaginstellingen.
 
-4. **Is Aspose.PDF gratis te gebruiken voor commerciële projecten?**
-   - Er is een gratis proefversie beschikbaar, maar voor volledig commercieel gebruik zonder beperkingen is een licentie vereist.
+**Is Aspose.PDF gratis te gebruiken voor commerciële projecten?**  
+Er is een gratis proefversie beschikbaar, maar voor volledig commercieel gebruik zonder beperkingen is een licentie vereist.
 
-5. **Wat moet ik doen als mijn aantekeningen niet correct worden opgeslagen?**
-   - Zorg ervoor dat u de nieuwste versie van Aspose.PDF gebruikt en controleer of de paden van uw documenten correct zijn ingesteld voordat u het bestand opslaat.
+**Wat moet ik doen als mijn aantekeningen niet correct worden opgeslagen?**  
+Zorg ervoor dat u de nieuwste versie van Aspose.PDF gebruikt en controleer of de paden van uw documenten correct zijn ingesteld voordat u het bestand opslaat.
 
 ## Bronnen
 

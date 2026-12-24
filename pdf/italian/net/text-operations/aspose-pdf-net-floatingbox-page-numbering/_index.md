@@ -144,16 +144,20 @@ Seguendo questa guida, hai imparato come integrare perfettamente la numerazione 
 
 ## Sezione FAQ
 
-1. **Come faccio ad aggiungere i numeri di pagina a tutte le pagine?**
-   - Eseguire un ciclo su ogni pagina e applicare FloatingBox con la logica di numerazione delle pagine.
-2. **Posso personalizzare il carattere del testo del numero di pagina?**
-   - Sì, usa `TextFragment` proprietà per impostare caratteri e stili.
-3. **Cosa succede se il mio documento contiene più sezioni con intestazioni diverse?**
-   - Utilizza la logica condizionale nel tuo codice per applicare una formattazione distinta a ogni sezione.
-4. **C'è un limite al numero di pagine a cui posso aggiungere i numeri di pagina?**
-   - No, Aspose.PDF gestisce in modo efficiente i documenti di grandi dimensioni. Assicurati di disporre di risorse di sistema sufficienti.
-5. **Come posso gestire il contenuto dinamico dei documenti in cui il numero di pagine potrebbe cambiare?**
-   - Ricalcola il totale delle pagine utilizzando `$P` segnaposto dopo aver aggiunto tutto il contenuto.
+**Come faccio ad aggiungere i numeri di pagina a tutte le pagine?**  
+Eseguire un ciclo su ogni pagina e applicare FloatingBox con la logica di numerazione delle pagine.
+
+**Posso personalizzare il carattere del testo del numero di pagina?**  
+Sì, usa `TextFragment` proprietà per impostare caratteri e stili.
+
+**Cosa succede se il mio documento contiene più sezioni con intestazioni diverse?**  
+Utilizza la logica condizionale nel tuo codice per applicare una formattazione distinta a ogni sezione.
+
+**C'è un limite al numero di pagine a cui posso aggiungere i numeri di pagina?**  
+No, Aspose.PDF gestisce in modo efficiente i documenti di grandi dimensioni. Assicurati di disporre di risorse di sistema sufficienti.
+
+**Come posso gestire il contenuto dinamico dei documenti in cui il numero di pagine potrebbe cambiare?**  
+Ricalcola il totale delle pagine utilizzando `$P` segnaposto dopo aver aggiunto tutto il contenuto.
 
 ## Risorse
 

@@ -142,16 +142,21 @@ Opanowałeś eksportowanie danych formularza PDF do XFDF przy użyciu Aspose.PDF
 - Poznaj dodatkowe funkcje oferowane przez Aspose.PDF, takie jak manipulacja dokumentami lub konwersja.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, zacznij od bezpłatnego okresu próbnego, a jeśli to konieczne, poproś o tymczasową licencję.
-2. **Jak postępować z plikami PDF, których nie można wypełnić?**
-   - Niewypełnialnych plików PDF nie można eksportować do XFDF, ponieważ brakuje im pól formularza. Przed próbą eksportu upewnij się, że plik PDF jest wypełnialny.
-3. **jakich formatów plików i do jakich formatów plików można konwertować Aspose.PDF?**
-   - Oprócz formatu PDF, Aspose.PDF obsługuje także inne formaty dokumentów, w tym Word i Excel.
-4. **Czy eksportowanie danych ma wpływ na oryginalny plik PDF?**
-   - Nie, eksportowanie nie modyfikuje oryginalnego pliku PDF, lecz wyodrębnia informacje bez zmiany pliku źródłowego.
-5. **Co zrobić, jeśli mój plik wyjściowy XFDF jest pusty?**
-   - Upewnij się, że Twój wejściowy plik PDF zawiera pola formularza z wprowadzonymi danymi. Puste lub nieuzupełnialne formularze powodują pusty plik XFDF.
+
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, zacznij od bezpłatnego okresu próbnego, a jeśli to konieczne, poproś o tymczasową licencję.
+
+**Jak postępować z plikami PDF, których nie można wypełnić?**  
+Niewypełnialnych plików PDF nie można eksportować do XFDF, ponieważ brakuje im pól formularza. Przed próbą eksportu upewnij się, że plik PDF jest wypełnialny.
+
+**jakich formatów plików i do jakich formatów plików można konwertować Aspose.PDF?**  
+Oprócz formatu PDF, Aspose.PDF obsługuje także inne formaty dokumentów, w tym Word i Excel.
+
+**Czy eksportowanie danych ma wpływ na oryginalny plik PDF?**  
+Nie, eksportowanie nie modyfikuje oryginalnego pliku PDF, lecz wyodrębnia informacje bez zmiany pliku źródłowego.
+
+**Co zrobić, jeśli mój plik wyjściowy XFDF jest pusty?**  
+Upewnij się, że Twój wejściowy plik PDF zawiera pola formularza z wprowadzonymi danymi. Puste lub nieuzupełnialne formularze powodują pusty plik XFDF.
 
 ## Zasoby
 Aby uzyskać dalsze informacje i zasoby, zapoznaj się z poniższymi informacjami:

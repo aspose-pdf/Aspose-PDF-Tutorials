@@ -151,20 +151,20 @@ Bây giờ, bạn đã hiểu rõ cách mở và lặp qua các chú thích PDF 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF là gì?**
-   - Aspose.PDF for Java là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng Java.
+**Aspose.PDF là gì?**  
+Aspose.PDF for Java là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng Java.
 
-2. **Tôi xử lý giấy phép trong Aspose.PDF như thế nào?**
-   - Bạn có thể nộp đơn xin giấy phép tạm thời hoặc mua một giấy phép thông qua [cổng thông tin mua hàng](https://purchase.aspose.com/buy).
+**Tôi xử lý giấy phép trong Aspose.PDF như thế nào?**  
+Bạn có thể nộp đơn xin giấy phép tạm thời hoặc mua một giấy phép thông qua [cổng thông tin mua hàng](https://purchase.aspose.com/buy).
 
-3. **Tôi có thể xử lý nhiều trang cùng lúc không?**
-   - Có, bạn có thể lặp lại từng trang và truy cập chú thích tương tự như cách chúng tôi xử lý trang đầu tiên.
+**Tôi có thể xử lý nhiều trang cùng lúc không?**  
+Có, bạn có thể lặp lại từng trang và truy cập chú thích tương tự như cách chúng tôi xử lý trang đầu tiên.
 
-4. **Aspose.PDF Java có phải là mã nguồn mở không?**
-   - Không, đây là thư viện thương mại cung cấp bản dùng thử miễn phí để đánh giá.
+**Aspose.PDF Java có phải là mã nguồn mở không?**  
+Không, đây là thư viện thương mại cung cấp bản dùng thử miễn phí để đánh giá.
 
-5. **Làm thế nào để tôi đóng góp hoặc báo cáo sự cố trong Aspose.PDF?**
-   - Để được hỗ trợ và phản hồi, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
+**Làm thế nào để tôi đóng góp hoặc báo cáo sự cố trong Aspose.PDF?**  
+Để được hỗ trợ và phản hồi, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Tài nguyên
 

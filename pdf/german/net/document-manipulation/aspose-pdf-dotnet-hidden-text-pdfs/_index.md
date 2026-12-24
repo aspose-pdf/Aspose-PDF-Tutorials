@@ -156,20 +156,20 @@ Bereit, es selbst auszuprobieren? Implementieren Sie diese Techniken in Ihrem n�
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass Text durchsuchbar bleibt, wenn er ausgeblendet ist?**
-   - Legen Sie die `Invisible` Eigentum eines `TextFragment`aber halten Sie es innerhalb eines `Paragraph`.
+**Wie stelle ich sicher, dass Text durchsuchbar bleibt, wenn er ausgeblendet ist?**  
+Legen Sie die `Invisible` Eigentum eines `TextFragment`aber halten Sie es innerhalb eines `Paragraph`.
 
-2. **Kann ich ganze Seiten statt bestimmter Textfragmente ausblenden?**
-   - Verwenden Sie Sichtbarkeitseinstellungen für Seitenobjekte, aber seien Sie vorsichtig, da dies alle Inhalte betrifft.
+**Kann ich ganze Seiten statt bestimmter Textfragmente ausblenden?**  
+Verwenden Sie Sichtbarkeitseinstellungen für Seitenobjekte, aber seien Sie vorsichtig, da dies alle Inhalte betrifft.
 
-3. **Welche häufigen Fehler treten bei der Verwendung von TextFragmentAbsorber auf?**
-   - Stellen Sie sicher, dass das Dokument ordnungsgemäß geladen und die Pfade richtig angegeben sind.
+**Welche häufigen Fehler treten bei der Verwendung von TextFragmentAbsorber auf?**  
+Stellen Sie sicher, dass das Dokument ordnungsgemäß geladen und die Pfade richtig angegeben sind.
 
-4. **Ist es möglich, die Unsichtbarkeit dynamisch umzuschalten?**
-   - Ja, Sie können die `Invisible` Eigenschaft zur Laufzeit basierend auf Ihrer Anwendungslogik.
+**Ist es möglich, die Unsichtbarkeit dynamisch umzuschalten?**  
+Ja, Sie können die `Invisible` Eigenschaft zur Laufzeit basierend auf Ihrer Anwendungslogik.
 
-5. **Wie verarbeite ich große PDF-Dateien effizient mit Aspose.PDF?**
-   - Verwenden Sie Streams für Dateivorgänge und optimieren Sie den Speicher, indem Sie Objekte umgehend entsorgen.
+**Wie verarbeite ich große PDF-Dateien effizient mit Aspose.PDF?**  
+Verwenden Sie Streams für Dateivorgänge und optimieren Sie den Speicher, indem Sie Objekte umgehend entsorgen.
 
 ## Ressourcen
 Für weitere Informationen und Unterstützung:

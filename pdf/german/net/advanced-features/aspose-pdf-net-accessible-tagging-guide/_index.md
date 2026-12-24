@@ -150,16 +150,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF .NET die Barrieref
 **Nächste Schritte**Experimentieren Sie mit zusätzlichen Funktionen von Aspose.PDF, wie z. B. Formularerstellung oder digitale Signaturen, um Ihre Möglichkeiten zur Dokumentverarbeitung weiter zu erweitern.
 
 ## FAQ-Bereich
-1. **Wie stelle ich mit Aspose.PDF eine Sprache für mein PDF ein?**
-   - Verwenden `SetLanguage("en-US")` auf der `ITaggedContent` Objekt.
-2. **Kann ich einem PDF-Dokument mehrere Abschnitte hinzufügen?**
-   - Ja, mehrere erstellen und anhängen `SectElement` Objekte zum Stammelement.
-3. **Wofür werden benutzerdefinierte Tags in Aspose.PDF verwendet?**
-   - Sie definieren semantische Rollen innerhalb Ihres Inhalts und unterstützen Barrierefreiheitstools.
-4. **Ist es möglich, mit Aspose.PDF PDFs mit bestimmten Metadaten zu speichern?**
-   - Ja, Sie können vor dem Speichern des Dokuments verschiedene Metadateneigenschaften festlegen.
-5. **Kann ich Aspose.PDF in einem kommerziellen Projekt verwenden?**
-   - Auf jeden Fall, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz für die kommerzielle Nutzung verfügen.
+
+**Wie stelle ich mit Aspose.PDF eine Sprache für mein PDF ein?**  
+Verwenden `SetLanguage("en-US")` auf der `ITaggedContent` Objekt.
+
+**Kann ich einem PDF-Dokument mehrere Abschnitte hinzufügen?**  
+Ja, mehrere erstellen und anhängen `SectElement` Objekte zum Stammelement.
+
+**Wofür werden benutzerdefinierte Tags in Aspose.PDF verwendet?**  
+Sie definieren semantische Rollen innerhalb Ihres Inhalts und unterstützen Barrierefreiheitstools.
+
+**Ist es möglich, mit Aspose.PDF PDFs mit bestimmten Metadaten zu speichern?**  
+Ja, Sie können vor dem Speichern des Dokuments verschiedene Metadateneigenschaften festlegen.
+
+**Kann ich Aspose.PDF in einem kommerziellen Projekt verwenden?**  
+Auf jeden Fall, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz für die kommerzielle Nutzung verfügen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

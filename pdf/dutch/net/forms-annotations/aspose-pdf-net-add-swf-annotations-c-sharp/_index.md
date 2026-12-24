@@ -203,20 +203,20 @@ Klaar om je PDF-vaardigheden naar een hoger niveau te tillen? Begin vandaag nog 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**  
-   Een krachtige bibliotheek waarmee ontwikkelaars PDF-documenten in .NET-toepassingen kunnen maken, wijzigen en manipuleren.
+**Wat is Aspose.PDF voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars PDF-documenten in .NET-toepassingen kunnen maken, wijzigen en manipuleren.
 
-2. **Kan ik Aspose.PDF op een Windows-server gebruiken?**  
-   Ja, het is volledig compatibel met elke .NET-ondersteunde omgeving.
+**Kan ik Aspose.PDF op een Windows-server gebruiken?**  
+Ja, het is volledig compatibel met elke .NET-ondersteunde omgeving.
 
-3. **Hoe voeg ik andere typen annotaties toe naast SWF?**  
-   Ontdek de `Annotations` naamruimte voor verschillende annotatieklassen zoals `TextAnnotation`, `LinkAnnotation`, enz.
+**Hoe voeg ik andere typen annotaties toe naast SWF?**  
+Ontdek de `Annotations` naamruimte voor verschillende annotatieklassen zoals `TextAnnotation`, `LinkAnnotation`, enz.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het toevoegen van aantekeningen?**  
-   Zorg ervoor dat bestandspaden en documentstatussen (geladen, gewijzigd) juist zijn om runtime-fouten te voorkomen.
+**Wat zijn enkele veelvoorkomende problemen bij het toevoegen van aantekeningen?**  
+Zorg ervoor dat bestandspaden en documentstatussen (geladen, gewijzigd) juist zijn om runtime-fouten te voorkomen.
 
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**  
-   Ja, er is gedetailleerde documentatie en een ondersteunend communityforum beschikbaar voor ondersteuning.
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, er is gedetailleerde documentatie en een ondersteunend communityforum beschikbaar voor ondersteuning.
 
 ## Bronnen
 

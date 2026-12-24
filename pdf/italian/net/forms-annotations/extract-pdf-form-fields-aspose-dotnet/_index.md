@@ -149,20 +149,20 @@ Come passo successivo, valuta l'opportunità di esplorare funzionalità più ava
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF su Linux?**
-   È possibile utilizzare .NET Core, che è multipiattaforma, per eseguire le applicazioni che includono Aspose.PDF.
+**Come faccio a installare Aspose.PDF su Linux?**  
+È possibile utilizzare .NET Core, che è multipiattaforma, per eseguire le applicazioni che includono Aspose.PDF.
 
-2. **Posso recuperare i valori da tutti i campi del modulo contemporaneamente?**
-   Sì, itera sui campi usando `pdfForm.FieldNames` e applicare tecniche simili per ogni campo.
+**Posso recuperare i valori da tutti i campi del modulo contemporaneamente?**  
+Sì, itera sui campi usando `pdfForm.FieldNames` e applicare tecniche simili per ogni campo.
 
-3. **Cosa succede se il mio modulo PDF presenta strutture nidificate o complesse?**
-   Per districarsi tra queste complessità, utilizzate i metodi di query avanzati forniti da Aspose.PDF.
+**Cosa succede se il mio modulo PDF presenta strutture nidificate o complesse?**  
+Per districarsi tra queste complessità, utilizzate i metodi di query avanzati forniti da Aspose.PDF.
 
-4. **Come gestire i PDF crittografati?**
-   Dovrai prima decifrare il documento utilizzando `pdfForm.Decrypt("password")`.
+**Come gestire i PDF crittografati?**  
+Dovrai prima decifrare il documento utilizzando `pdfForm.Decrypt("password")`.
 
-5. **Esiste un modo per aggiornare i valori dei campi del modulo con Aspose.PDF?**
-   Assolutamente, usa metodi come `pdfForm.SetField("field_name", "new_value")` per modificare i campi esistenti.
+**Esiste un modo per aggiornare i valori dei campi del modulo con Aspose.PDF?**  
+Assolutamente, usa metodi come `pdfForm.SetField("field_name", "new_value")` per modificare i campi esistenti.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

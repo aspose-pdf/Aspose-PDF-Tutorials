@@ -164,20 +164,20 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihren Projekten und s
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Fehlern bei der Bearbeitung von PDF-Metadaten um?**
-   - Um Ausnahmen ordnungsgemäß zu verwalten, schließen Sie Ihre Vorgänge immer in Try-Catch-Blöcke ein.
+**Wie gehe ich mit Fehlern bei der Bearbeitung von PDF-Metadaten um?**  
+Um Ausnahmen ordnungsgemäß zu verwalten, schließen Sie Ihre Vorgänge immer in Try-Catch-Blöcke ein.
 
-2. **Kann ich Metadaten für mehrere PDFs gleichzeitig ändern?**
-   - Ja, iterieren Sie über eine Sammlung von Dateien und wenden Sie auf jede die gleiche Metadatenlogik an.
+**Kann ich Metadaten für mehrere PDFs gleichzeitig ändern?**  
+Ja, iterieren Sie über eine Sammlung von Dateien und wenden Sie auf jede die gleiche Metadatenlogik an.
 
-3. **Ist es möglich, bildbasierte Metadaten (z. B. EXIF) hinzuzufügen?**
-   - Aspose.PDF konzentriert sich auf textbasierte Metadaten. Erwägen Sie die Verwendung von Aspose.Imaging für EXIF-Daten.
+**Ist es möglich, bildbasierte Metadaten (z. B. EXIF) hinzuzufügen?**  
+Aspose.PDF konzentriert sich auf textbasierte Metadaten. Erwägen Sie die Verwendung von Aspose.Imaging für EXIF-Daten.
 
-4. **Welche Namespaces sind standardmäßig verfügbar?**
-   - Zu den gängigen Namespaces gehören Dublin Core, XMP Basic und andere, die in PDF-Standards definiert sind.
+**Welche Namespaces sind standardmäßig verfügbar?**  
+Zu den gängigen Namespaces gehören Dublin Core, XMP Basic und andere, die in PDF-Standards definiert sind.
 
-5. **Wie kann ich sicherstellen, dass meine Metadatenänderungen den Industriestandards entsprechen?**
-   - Weitere Informationen zu unterstützten Namespaces und Eigenschaften finden Sie in der offiziellen Dokumentation.
+**Wie kann ich sicherstellen, dass meine Metadatenänderungen den Industriestandards entsprechen?**  
+Weitere Informationen zu unterstützten Namespaces und Eigenschaften finden Sie in der offiziellen Dokumentation.
 
 ## Ressourcen
 

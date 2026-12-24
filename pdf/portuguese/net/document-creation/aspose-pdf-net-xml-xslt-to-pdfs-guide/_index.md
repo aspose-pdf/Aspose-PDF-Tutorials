@@ -114,16 +114,21 @@ Seguindo este guia, você aprendeu a transformar dados XML usando XSLT em format
 Experimente implementar esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é XSLT e por que usá-lo?**
-   - XSLT (Extensible Stylesheet Language Transformations) transforma dados XML em outros formatos, como HTML ou PDF, permitindo apresentação flexível de conteúdo.
-2. **Posso converter arquivos XML grandes?**
-   - Sim, mas o desempenho pode variar dependendo do tamanho e da complexidade do arquivo. Otimize sua estrutura XML para maior eficiência.
-3. **Como lidar com erros durante a conversão?**
-   - Verifique os detalhes da exceção no seu código para diagnosticar problemas com a sintaxe XML/XSLT ou caminhos de arquivo.
-4. **O Aspose.PDF é gratuito para usar?**
-   - Uma versão de teste está disponível, mas é necessária uma licença para uso comercial sem limitações.
-5. **Este método pode ser usado para processamento em lote?**
-   - Com certeza! Automatize a conversão de vários arquivos XML/XSLT em PDFs usando loops na lógica do seu aplicativo.
+
+**O que é XSLT e por que usá-lo?**  
+XSLT (Extensible Stylesheet Language Transformations) transforma dados XML em outros formatos, como HTML ou PDF, permitindo apresentação flexível de conteúdo.
+
+**Posso converter arquivos XML grandes?**  
+Sim, mas o desempenho pode variar dependendo do tamanho e da complexidade do arquivo. Otimize sua estrutura XML para maior eficiência.
+
+**Como lidar com erros durante a conversão?**  
+Verifique os detalhes da exceção no seu código para diagnosticar problemas com a sintaxe XML/XSLT ou caminhos de arquivo.
+
+**O Aspose.PDF é gratuito para usar?**  
+Uma versão de teste está disponível, mas é necessária uma licença para uso comercial sem limitações.
+
+**Este método pode ser usado para processamento em lote?**  
+Com certeza! Automatize a conversão de vários arquivos XML/XSLT em PDFs usando loops na lógica do seu aplicativo.
 
 ## Recursos
 Para mais informações e recursos:

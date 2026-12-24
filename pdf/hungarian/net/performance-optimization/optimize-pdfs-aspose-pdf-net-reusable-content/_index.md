@@ -162,20 +162,20 @@ Készen állsz a következő kihívásra? Próbáld ki a PDF optimalizálását 
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a NuGet csomagkezelőt, a .NET parancssori felületet, vagy töltse le közvetlenül a webhelyről. [Aspose weboldal](https://releases.aspose.com/pdf/net/).
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a NuGet csomagkezelőt, a .NET parancssori felületet, vagy töltse le közvetlenül a webhelyről. [Aspose weboldal](https://releases.aspose.com/pdf/net/).
 
-2. **Mi az az újrafelhasználható oldaltartalom-funkció?**
-   - Lehetővé teszi a PDF-ek számára, hogy az oldalakon ismétlődő elemeket egy helyen tárolják, csökkentve a fájlméretet.
+**Mi az az újrafelhasználható oldaltartalom-funkció?**  
+Lehetővé teszi a PDF-ek számára, hogy az oldalakon ismétlődő elemeket egy helyen tárolják, csökkentve a fájlméretet.
 
-3. **Használhatom az Aspose.PDF for .NET fájlt licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval vagy ideiglenes licenccel is kezdheti a teljes funkcióhozzáférést.
+**Használhatom az Aspose.PDF for .NET fájlt licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval vagy ideiglenes licenccel is kezdheti a teljes funkcióhozzáférést.
 
-4. **Milyen előnyei vannak a PDF fájlok optimalizálásának?**
-   - Csökkentett tárhelyigény, gyorsabb betöltési idők és jobb megosztási lehetőségek.
+**Milyen előnyei vannak a PDF fájlok optimalizálásának?**  
+Csökkentett tárhelyigény, gyorsabb betöltési idők és jobb megosztási lehetőségek.
 
-5. **Hogyan alkalmazhatok licencet az Aspose.PDF fájlban?**
-   - Használat `SetLicense` metódust a licencfájl elérési útjával az összes funkció feloldásához.
+**Hogyan alkalmazhatok licencet az Aspose.PDF fájlban?**  
+Használat `SetLicense` metódust a licencfájl elérési útjával az összes funkció feloldásához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

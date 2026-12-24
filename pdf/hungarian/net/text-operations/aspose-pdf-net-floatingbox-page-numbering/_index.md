@@ -144,16 +144,20 @@ Az útmutató követésével megtanultad, hogyan integrálhatod zökkenőmentese
 
 ## GYIK szekció
 
-1. **Hogyan adhatok hozzá oldalszámot az összes oldalhoz?**
-   - Végigmész az egyes oldalakon, és alkalmazod a FloatingBox-ot oldalszámozási logikával.
-2. **Testreszabhatom az oldalszám szövegének betűtípusát?**
-   - Igen, használom `TextFragment` tulajdonságok a betűtípusok és stílusok beállításához.
-3. **Mi van, ha a dokumentumom több, eltérő fejléccel rendelkező szakaszból áll?**
-   - Használj feltételes logikát a kódodban, hogy minden egyes szakaszra külön formázást alkalmazz.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány oldalhoz adhatok hozzá oldalszámot?**
-   - Nem, az Aspose.PDF hatékonyan kezeli a nagy dokumentumokat. Győződjön meg arról, hogy elegendő rendszererőforrással rendelkezik.
-5. **Hogyan kezelhetem a dinamikus dokumentumtartalmakat, ahol az oldalak száma változhat?**
-   - Az oldalak számának újraszámítása a következővel: `$P` helyőrző az összes tartalom hozzáadása után.
+**Hogyan adhatok hozzá oldalszámot az összes oldalhoz?**  
+Végigmész az egyes oldalakon, és alkalmazod a FloatingBox-ot oldalszámozási logikával.
+
+**Testreszabhatom az oldalszám szövegének betűtípusát?**  
+Igen, használom `TextFragment` tulajdonságok a betűtípusok és stílusok beállításához.
+
+**Mi van, ha a dokumentumom több, eltérő fejléccel rendelkező szakaszból áll?**  
+Használj feltételes logikát a kódodban, hogy minden egyes szakaszra külön formázást alkalmazz.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány oldalhoz adhatok hozzá oldalszámot?**  
+Nem, az Aspose.PDF hatékonyan kezeli a nagy dokumentumokat. Győződjön meg arról, hogy elegendő rendszererőforrással rendelkezik.
+
+**Hogyan kezelhetem a dinamikus dokumentumtartalmakat, ahol az oldalak száma változhat?**  
+Az oldalak számának újraszámítása a következővel: `$P` helyőrző az összes tartalom hozzáadása után.
 
 ## Erőforrás
 

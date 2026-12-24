@@ -143,16 +143,21 @@ Bạn đã học cách thiết lập môi trường của mình với Aspose.PDF
 - Thử nghiệm với nhiều tệp PDF khác nhau để xem cách trích xuất hình ảnh phù hợp với nhiều định dạng khác nhau như thế nào.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép các nhà phát triển quản lý và thao tác các tài liệu PDF theo chương trình trong Java.
-2. **Tôi có thể trích xuất thuộc tính từ hình ảnh trên tất cả các trang không?**
-   - Có, lặp lại qua từng tài nguyên của trang để truy cập hình ảnh ở mọi nơi.
-3. **Sử dụng Aspose.PDF cho Java có miễn phí không?**
-   - Có bản dùng thử miễn phí nhưng cần có giấy phép để sử dụng đầy đủ chức năng.
-4. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý luồng và chỉ xử lý các phần cần thiết của tài liệu.
-5. **Aspose.PDF có thể tích hợp với các hệ thống khác không?**
-   - Hoàn toàn đúng! Nó hỗ trợ nhiều định dạng khác nhau và có thể phù hợp với hệ sinh thái phần mềm rộng hơn một cách liền mạch.
+
+**Aspose.PDF là gì?**  
+Đây là một thư viện mạnh mẽ cho phép các nhà phát triển quản lý và thao tác các tài liệu PDF theo chương trình trong Java.
+
+**Tôi có thể trích xuất thuộc tính từ hình ảnh trên tất cả các trang không?**  
+Có, lặp lại qua từng tài nguyên của trang để truy cập hình ảnh ở mọi nơi.
+
+**Sử dụng Aspose.PDF cho Java có miễn phí không?**  
+Có bản dùng thử miễn phí nhưng cần có giấy phép để sử dụng đầy đủ chức năng.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý luồng và chỉ xử lý các phần cần thiết của tài liệu.
+
+**Aspose.PDF có thể tích hợp với các hệ thống khác không?**  
+Hoàn toàn đúng! Nó hỗ trợ nhiều định dạng khác nhau và có thể phù hợp với hệ sinh thái phần mềm rộng hơn một cách liền mạch.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/java/)

@@ -139,20 +139,20 @@ Redo att börja skapa dina egna PDF-häften? Dyk ner i resurserna nedan och bör
 
 ## FAQ-sektion
 
-1. **Vad är ett PDF-häfte?**
-   Ett häfte omorganiserar sidorna i ett dokument så att de enkelt kan skrivas ut dubbelsidigt, vikas och bindas in.
+**Vad är ett PDF-häfte?**  
+Ett häfte omorganiserar sidorna i ett dokument så att de enkelt kan skrivas ut dubbelsidigt, vikas och bindas in.
 
-2. **Kan jag använda Aspose.PDF gratis?**
-   Ja, du kan prova det med en gratis testlicens.
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, du kan prova det med en gratis testlicens.
 
-3. **Hur hanterar jag stora filer effektivt i .NET med hjälp av Aspose.PDF?**
-   Använd strömmar för att läsa och skriva PDF-filer utan att ladda hela filen i minnet.
+**Hur hanterar jag stora filer effektivt i .NET med hjälp av Aspose.PDF?**  
+Använd strömmar för att läsa och skriva PDF-filer utan att ladda hela filen i minnet.
 
-4. **Vilka är några begränsningar med en gratis provperiod för Aspose.PDF?**
-   Kostnadsfria testversioner kan ha begränsningar för funktioner eller dokumentstorlek.
+**Vilka är några begränsningar med en gratis provperiod för Aspose.PDF?**  
+Kostnadsfria testversioner kan ha begränsningar för funktioner eller dokumentstorlek.
 
-5. **Hur kan jag optimera prestandan när jag skapar PDF-häften?**
-   Minimera onödiga operationer, använd effektiva datastrukturer och hantera resurser noggrant.
+**Hur kan jag optimera prestandan när jag skapar PDF-häften?**  
+Minimera onödiga operationer, använd effektiva datastrukturer och hantera resurser noggrant.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

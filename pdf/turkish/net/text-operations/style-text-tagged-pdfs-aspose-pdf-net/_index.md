@@ -139,16 +139,21 @@ Aspose.PDF'nin sunduklarını daha fazla keşfetmek için form doldurma, şifrel
 Bugün tartışılan çözümü projelerinizde denemenizi ve belge oluşturma süreçlerinizi nasıl geliştirebileceğini görmenizi öneririz. İyi kodlamalar!
 
 ## SSS Bölümü
-1. **Etiketli PDF'imin erişilebilir olduğundan nasıl emin olabilirim?**
-   - Erişilebilirliği artırmak için anlamlı başlıklar, dil ayarları ve yapılandırılmış etiketler kullanın.
-2. **Tek bir paragrafta birden fazla metin öğesini biçimlendirebilir miyim?**
-   - Evet, metin aralıklarına farklı stiller uygulayabilirsiniz. `SpanElement`.
-3. **PDF'lerde metin biçimlendirme sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış renk kodları veya yazı tipi boyutu birimleri bulunur; bu parametrelerin doğru biçimi izlediğinden emin olun.
-4. **Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, geniş yelpazede .NET framework'lerini ve .NET Core'u destekler.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret etmek [Aspose'nin PDF forumu](https://forum.aspose.com/c/pdf/10) Topluluk desteği için veya resmi belgelere başvurun.
+
+**Etiketli PDF'imin erişilebilir olduğundan nasıl emin olabilirim?**  
+Erişilebilirliği artırmak için anlamlı başlıklar, dil ayarları ve yapılandırılmış etiketler kullanın.
+
+**Tek bir paragrafta birden fazla metin öğesini biçimlendirebilir miyim?**  
+Evet, metin aralıklarına farklı stiller uygulayabilirsiniz. `SpanElement`.
+
+**PDF'lerde metin biçimlendirme sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış renk kodları veya yazı tipi boyutu birimleri bulunur; bu parametrelerin doğru biçimi izlediğinden emin olun.
+
+**Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, geniş yelpazede .NET framework'lerini ve .NET Core'u destekler.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret etmek [Aspose'nin PDF forumu](https://forum.aspose.com/c/pdf/10) Topluluk desteği için veya resmi belgelere başvurun.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose'un PDF Belgeleri](https://reference.aspose.com/pdf/net/)

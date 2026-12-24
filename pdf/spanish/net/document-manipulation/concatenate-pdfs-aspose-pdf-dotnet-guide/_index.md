@@ -144,16 +144,20 @@ Siguiendo esta guía, ha aprendido a concatenar archivos PDF con Aspose.PDF para
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca versátil para manejar operaciones PDF dentro de aplicaciones .NET, que ofrece una amplia gama de funcionalidades que incluyen creación, manipulación y conversión de PDF.
-2. **¿Cómo manejo archivos PDF grandes con Aspose.PDF?**
-   - Utilice el procesamiento por lotes y administre los recursos de manera eficiente para optimizar el rendimiento al trabajar con archivos grandes.
-3. **¿Puedo concatenar sólo páginas específicas?**
-   - Sí, puede especificar páginas específicas de los documentos de origen utilizando el `Document.Pages` recopilación.
-4. **¿Existe un límite en la cantidad de archivos PDF que puedo fusionar a la vez?**
-   - No existe un límite estricto, pero el rendimiento puede variar según los recursos del sistema y el tamaño de los documentos.
-5. **¿Qué debo hacer si encuentro errores durante la concatenación?**
-   - Verifique las rutas de archivos, los permisos y asegúrese de estar utilizando versiones .NET compatibles para resolver problemas comunes.
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca versátil para manejar operaciones PDF dentro de aplicaciones .NET, que ofrece una amplia gama de funcionalidades que incluyen creación, manipulación y conversión de PDF.
+
+**¿Cómo manejo archivos PDF grandes con Aspose.PDF?**  
+Utilice el procesamiento por lotes y administre los recursos de manera eficiente para optimizar el rendimiento al trabajar con archivos grandes.
+
+**¿Puedo concatenar sólo páginas específicas?**  
+Sí, puede especificar páginas específicas de los documentos de origen utilizando el `Document.Pages` recopilación.
+
+**¿Existe un límite en la cantidad de archivos PDF que puedo fusionar a la vez?**  
+No existe un límite estricto, pero el rendimiento puede variar según los recursos del sistema y el tamaño de los documentos.
+
+**¿Qué debo hacer si encuentro errores durante la concatenación?**  
+Verifique las rutas de archivos, los permisos y asegúrese de estar utilizando versiones .NET compatibles para resolver problemas comunes.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

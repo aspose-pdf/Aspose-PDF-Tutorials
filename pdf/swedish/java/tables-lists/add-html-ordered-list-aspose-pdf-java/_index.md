@@ -90,16 +90,22 @@ Genom att följa den här guiden har du lärt dig hur du integrerar en ordnad HT
 ### Uppmaning till handling
 Försök att implementera den här lösningen i ditt nästa projekt! Utforska olika HTML-format och lås upp nya möjligheter med Aspose.PDF.
 ## FAQ-sektion
-1. **Kan jag använda den här metoden med andra typer av innehåll förutom listor?**
-   - Ja, `HtmlFragment` kan hantera olika HTML-element.
-2. **Vad händer om min lista inte visas korrekt i PDF-filen?**
-   - Se till att din HTML-kod är korrekt utformad och att CSS-stilar stöds av Aspose.PDF.
-3. **Hur felsöker jag problem med Aspose.PDF?**
-   - Konsultera [Aspose-forum](https://forum.aspose.com/c/pdf/10) för stöd och vägledning från samhället.
-4. **Finns det en gräns för hur mycket innehåll jag kan lägga till med HtmlFragment?**
-   - Även om det inte finns någon strikt gräns kan prestandan försämras med extremt stort HTML-innehåll.
-5. **Kan jag integrera den här funktionen i en befintlig Java-applikation?**
-   - Absolut! Aspose.PDF integreras smidigt med befintliga Java-projekt.
+
+**Kan jag använda den här metoden med andra typer av innehåll förutom listor?**  
+Ja, `HtmlFragment` kan hantera olika HTML-element.
+
+**Vad händer om min lista inte visas korrekt i PDF-filen?**  
+Se till att din HTML-kod är korrekt utformad och att CSS-stilar stöds av Aspose.PDF.
+
+**Hur felsöker jag problem med Aspose.PDF?**  
+Konsultera [Aspose-forum](https://forum.aspose.com/c/pdf/10) för stöd och vägledning från samhället.
+
+**Finns det en gräns för hur mycket innehåll jag kan lägga till med HtmlFragment?**  
+Även om det inte finns någon strikt gräns kan prestandan försämras med extremt stort HTML-innehåll.
+
+**Kan jag integrera den här funktionen i en befintlig Java-applikation?**  
+Absolut! Aspose.PDF integreras smidigt med befintliga Java-projekt.
+
 ## Resurser
 - **Dokumentation**: [Aspose PDF Java-dokumentation](https://reference.aspose.com/pdf/java/)
 - **Ladda ner**: [Aspose PDF Java-utgåvor](https://releases.aspose.com/pdf/java/)

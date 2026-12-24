@@ -150,20 +150,20 @@ Trong hướng dẫn này, bạn đã học cách thêm JavaScript vào các tr�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tích hợp Aspose.PDF vào các dự án .NET hiện tại của tôi?**
-   - Cài đặt qua NuGet và khởi tạo bằng `FormEditor`.
+**Làm thế nào để tích hợp Aspose.PDF vào các dự án .NET hiện tại của tôi?**  
+Cài đặt qua NuGet và khởi tạo bằng `FormEditor`.
 
-2. **Có thể thêm JavaScript vào các trường biểu mẫu khác ngoài nút nhấn không?**
-   - Có, bạn có thể áp dụng tập lệnh cho nhiều thành phần tương tác khác nhau trong PDF.
+**Có thể thêm JavaScript vào các trường biểu mẫu khác ngoài nút nhấn không?**  
+Có, bạn có thể áp dụng tập lệnh cho nhiều thành phần tương tác khác nhau trong PDF.
 
-3. **Những hạn chế của JavaScript trong tệp PDF với Aspose.PDF là gì?**
-   - Bị giới hạn bởi khả năng xem PDF và cài đặt bảo mật.
+**Những hạn chế của JavaScript trong tệp PDF với Aspose.PDF là gì?**  
+Bị giới hạn bởi khả năng xem PDF và cài đặt bảo mật.
 
-4. **Làm thế nào để khắc phục sự cố JavaScript không thực thi trong PDF?**
-   - Đảm bảo tập lệnh của bạn được gán đúng và xác minh tính tương thích với trình đọc PDF của bạn.
+**Làm thế nào để khắc phục sự cố JavaScript không thực thi trong PDF?**  
+Đảm bảo tập lệnh của bạn được gán đúng và xác minh tính tương thích với trình đọc PDF của bạn.
 
-5. **Tôi có thể kiểm tra tập lệnh của mình mà không cần mua giấy phép không?**
-   - Có, hãy sử dụng bản dùng thử miễn phí hoặc giấy phép tạm thời cho mục đích thử nghiệm.
+**Tôi có thể kiểm tra tập lệnh của mình mà không cần mua giấy phép không?**  
+Có, hãy sử dụng bản dùng thử miễn phí hoặc giấy phép tạm thời cho mục đích thử nghiệm.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

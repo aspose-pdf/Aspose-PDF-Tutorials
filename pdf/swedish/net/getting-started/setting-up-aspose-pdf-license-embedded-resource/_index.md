@@ -158,16 +158,20 @@ Du har nu bemästrat hur du konfigurerar en inbäddad resurslicens för Aspose.P
 
 ## FAQ-sektion
 
-1. **Vad händer om min licensfil inte känns igen?**
-   - Se till att den är korrekt inbäddad och att sökvägarna är korrekta.
-2. **Kan jag använda en testlicens för produktion?**
-   - Nej, köp en kommersiell licens för produktionsbruk.
-3. **Hur felsöker jag licensproblem?**
-   - Kontrollera projektets namnrymdskonsekvens och se till att resursen är inställd på "Embedded Resource".
-4. **Finns det support om jag stöter på problem?**
-   - Ja, besök Asposes supportforum eller kontakta deras kundtjänst.
-5. **Kan jag bädda in flera licenser i ett program?**
-   - Du kan hantera olika licensfiler för olika komponenter, men vanligtvis räcker det med en per komponent.
+**Vad händer om min licensfil inte känns igen?**  
+Se till att den är korrekt inbäddad och att sökvägarna är korrekta.
+
+**Kan jag använda en testlicens för produktion?**  
+Nej, köp en kommersiell licens för produktionsbruk.
+
+**Hur felsöker jag licensproblem?**  
+Kontrollera projektets namnrymdskonsekvens och se till att resursen är inställd på "Embedded Resource".
+
+**Finns det support om jag stöter på problem?**  
+Ja, besök Asposes supportforum eller kontakta deras kundtjänst.
+
+**Kan jag bädda in flera licenser i ett program?**  
+Du kan hantera olika licensfiler för olika komponenter, men vanligtvis räcker det med en per komponent.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

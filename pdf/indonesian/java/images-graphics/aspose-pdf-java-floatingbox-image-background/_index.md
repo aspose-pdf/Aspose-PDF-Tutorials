@@ -127,20 +127,21 @@ Anda telah menguasai cara menambahkan gambar sebagai latar belakang dalam Floati
 Siap menerapkan keterampilan ini? Cobalah menerapkan solusinya di proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF untuk Java digunakan?**
-   - Ini adalah pustaka untuk membuat, memodifikasi, dan merender berkas PDF secara terprogram dengan Java.
 
-2. **Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**
-   - Ya, tetapi versi uji coba memiliki keterbatasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh agar dapat berfungsi secara lengkap.
+**Untuk apa Aspose.PDF untuk Java digunakan?**  
+Ini adalah pustaka untuk membuat, memodifikasi, dan merender berkas PDF secara terprogram dengan Java.
 
-3. **Bagaimana cara menyesuaikan tampilan FloatingBox lebih lanjut?**
-   - Jelajahi properti tambahan seperti `setPadding` Dan `setWidth` untuk menyempurnakan desain Anda.
+**Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**  
+Ya, tetapi versi uji coba memiliki keterbatasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh agar dapat berfungsi secara lengkap.
 
-4. **Apa saja masalah umum saat mengatur latar belakang gambar dalam PDF?**
-   - Jalur file yang salah atau format yang tidak didukung dapat menyebabkan kesalahan; pastikan kompatibilitas dengan Aspose.PDF.
+**Bagaimana cara menyesuaikan tampilan FloatingBox lebih lanjut?**  
+Jelajahi properti tambahan seperti `setPadding` Dan `setWidth` untuk menyempurnakan desain Anda.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) Dan [Halaman Unduhan](https://releases.aspose.com/pdf/java/).
+**Apa saja masalah umum saat mengatur latar belakang gambar dalam PDF?**  
+Jalur file yang salah atau format yang tidak didukung dapat menyebabkan kesalahan; pastikan kompatibilitas dengan Aspose.PDF.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) Dan [Halaman Unduhan](https://releases.aspose.com/pdf/java/).
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose PDF](https://reference.aspose.com/pdf/java/)

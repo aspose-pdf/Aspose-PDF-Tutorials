@@ -180,16 +180,21 @@ Al configurar títulos, texto alternativo y atributos de diseño, ha mejorado si
 Intente implementar estas mejoras en varios tipos de documentos y explore capacidades adicionales como el llenado de formularios o el cifrado con Aspose.PDF para .NET.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.PDF?**  
-   Instálelo mediante NuGet, CLI o el Administrador de paquetes como se describe arriba.
-2. **¿Qué es el texto alternativo en archivos PDF?**  
-   Es un texto descriptivo para imágenes para ayudar a los lectores de pantalla.
-3. **¿Puedo utilizar Aspose.PDF para el procesamiento por lotes de documentos?**  
-   Sí, puedes procesar varios archivos iterando a través de directorios.
-4. **¿Cómo afectan los cuadros delimitadores al diseño del documento?**  
-   Definen las propiedades espaciales y la posición de los elementos en una página.
-5. **¿Qué pasa si mi PDF no admite el etiquetado?**  
-   Aspose.PDF permite agregar etiquetas a documentos existentes para una mejor accesibilidad.
+
+**¿Cómo instalo Aspose.PDF?**  
+Instálelo mediante NuGet, CLI o el Administrador de paquetes como se describe arriba.
+
+**¿Qué es el texto alternativo en archivos PDF?**  
+Es un texto descriptivo para imágenes para ayudar a los lectores de pantalla.
+
+**¿Puedo utilizar Aspose.PDF para el procesamiento por lotes de documentos?**  
+Sí, puedes procesar varios archivos iterando a través de directorios.
+
+**¿Cómo afectan los cuadros delimitadores al diseño del documento?**  
+Definen las propiedades espaciales y la posición de los elementos en una página.
+
+**¿Qué pasa si mi PDF no admite el etiquetado?**  
+Aspose.PDF permite agregar etiquetas a documentos existentes para una mejor accesibilidad.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

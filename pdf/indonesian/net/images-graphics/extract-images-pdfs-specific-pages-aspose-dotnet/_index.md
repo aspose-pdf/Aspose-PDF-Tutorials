@@ -136,16 +136,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengekstrak gambar dari halaman 
 Jangan ragu untuk menghubungi forum komunitas jika Anda menemui tantangan atau memiliki pertanyaan. Selamat membuat kode!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani berkas PDF berukuran besar?**
-   - Gunakan teknik manajemen memori dan pertimbangkan untuk membagi tugas ke beberapa thread.
-2. **Bisakah saya mengekstrak gambar dari semua halaman sekaligus?**
-   - Ya, dengan menyesuaikan `StartPage` Dan `EndPage` properti untuk mencakup jangkauan yang Anda inginkan.
-3. **Dalam format apa gambar yang diekstrak dapat disimpan?**
-   - Sementara contoh disimpan sebagai JPEG, Aspose.PDF mendukung berbagai format gambar seperti PNG dan BMP.
-4. **Apakah ada versi gratis Aspose.PDF untuk .NET?**
-   - Ya, dengan batasan. Anda mungkin perlu membeli lisensi untuk fungsionalitas penuh.
-5. **Bagaimana cara memecahkan masalah ekstraksi?**
-   - Periksa pesan kesalahan di konsol atau log Anda; pastikan PDF tidak rusak dan jalur telah ditetapkan dengan benar.
+
+**Bagaimana cara menangani berkas PDF berukuran besar?**  
+Gunakan teknik manajemen memori dan pertimbangkan untuk membagi tugas ke beberapa thread.
+
+**Bisakah saya mengekstrak gambar dari semua halaman sekaligus?**  
+Ya, dengan menyesuaikan `StartPage` Dan `EndPage` properti untuk mencakup jangkauan yang Anda inginkan.
+
+**Dalam format apa gambar yang diekstrak dapat disimpan?**  
+Sementara contoh disimpan sebagai JPEG, Aspose.PDF mendukung berbagai format gambar seperti PNG dan BMP.
+
+**Apakah ada versi gratis Aspose.PDF untuk .NET?**  
+Ya, dengan batasan. Anda mungkin perlu membeli lisensi untuk fungsionalitas penuh.
+
+**Bagaimana cara memecahkan masalah ekstraksi?**  
+Periksa pesan kesalahan di konsol atau log Anda; pastikan PDF tidak rusak dan jalur telah ditetapkan dengan benar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

@@ -152,16 +152,21 @@ Trong hướng dẫn này, bạn đã học cách đếm số trang trong tài l
 - Thử nghiệm bằng cách sửa đổi mã để xử lý các loại nội dung khác nhau trong tài liệu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for .NET được sử dụng để làm gì?**
-   - Đây là một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp PDF theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.PDF trên máy của tôi?**
-   - Bạn có thể cài đặt nó thông qua NuGet Package Manager bằng lệnh `Install-Package Aspose.PDF`.
-3. **Tôi có cần giấy phép sử dụng Aspose.PDF không?**
-   - Có bản dùng thử miễn phí, nhưng để sử dụng cho mục đích sản xuất mà không bị giới hạn, bạn sẽ cần mua hoặc đăng ký giấy phép tạm thời.
-4. **Tôi có thể đếm số trang trong một tài liệu PDF hiện có không?**
-   - Có, chỉ cần tải tài liệu bằng cách sử dụng `Document doc = new Document("yourfile.pdf");` và sau đó lấy số trang với `doc.Pages.Count`.
-5. **Một số vấn đề thường gặp khi sử dụng Aspose.PDF cho .NET là gì?**
-   - Các vấn đề thường gặp bao gồm thiết lập giấy phép không đúng, phiên bản không khớp hoặc lỗi đường dẫn tệp.
+
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp PDF theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.PDF trên máy của tôi?**  
+Bạn có thể cài đặt nó thông qua NuGet Package Manager bằng lệnh `Install-Package Aspose.PDF`.
+
+**Tôi có cần giấy phép sử dụng Aspose.PDF không?**  
+Có bản dùng thử miễn phí, nhưng để sử dụng cho mục đích sản xuất mà không bị giới hạn, bạn sẽ cần mua hoặc đăng ký giấy phép tạm thời.
+
+**Tôi có thể đếm số trang trong một tài liệu PDF hiện có không?**  
+Có, chỉ cần tải tài liệu bằng cách sử dụng `Document doc = new Document("yourfile.pdf");` và sau đó lấy số trang với `doc.Pages.Count`.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.PDF cho .NET là gì?**  
+Các vấn đề thường gặp bao gồm thiết lập giấy phép không đúng, phiên bản không khớp hoặc lỗi đường dẫn tệp.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/)

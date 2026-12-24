@@ -154,16 +154,20 @@ Vous pouvez ensuite envisager d'ajouter des filigranes ou d'autres types de tamp
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque permettant de créer, de modifier et de restituer des fichiers PDF dans des applications .NET.
-2. **Puis-je ajouter des en-têtes uniquement à des pages spécifiques ?**
-   - Oui, ajustez la boucle dans le guide d'implémentation pour cibler des numéros de page spécifiques au lieu de toutes les pages.
-3. **Comment modifier le texte de l'en-tête de manière dynamique ?**
-   - Modifier le `TextStamp` initialisation avec une variable ou une fonction renvoyant la chaîne souhaitée.
-4. **Que faire si mon document PDF est protégé par mot de passe ?**
-   - Utilisez les fonctionnalités de décryptage d'Aspose.PDF avant d'ajouter des en-têtes, comme indiqué dans leur documentation.
-5. **Puis-je ajouter des images aux en-têtes au lieu du texte ?**
-   - Absolument ! Utilisez `ImageStamp` pour superposer des images sur vos pages PDF.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque permettant de créer, de modifier et de restituer des fichiers PDF dans des applications .NET.
+
+**Puis-je ajouter des en-têtes uniquement à des pages spécifiques ?**  
+Oui, ajustez la boucle dans le guide d'implémentation pour cibler des numéros de page spécifiques au lieu de toutes les pages.
+
+**Comment modifier le texte de l'en-tête de manière dynamique ?**  
+Modifier le `TextStamp` initialisation avec une variable ou une fonction renvoyant la chaîne souhaitée.
+
+**Que faire si mon document PDF est protégé par mot de passe ?**  
+Utilisez les fonctionnalités de décryptage d'Aspose.PDF avant d'ajouter des en-têtes, comme indiqué dans leur documentation.
+
+**Puis-je ajouter des images aux en-têtes au lieu du texte ?**  
+Absolument ! Utilisez `ImageStamp` pour superposer des images sur vos pages PDF.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

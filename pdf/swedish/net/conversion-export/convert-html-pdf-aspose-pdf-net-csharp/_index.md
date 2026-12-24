@@ -141,13 +141,18 @@ Grattis! Du har nu bemästrat hur du skapar autentiserade HTTP-förfrågningar o
 - Integrera den här lösningen i större projekt eller arbetsflöden.
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt. Dela dina erfarenheter och eventuella anpassningar du gör!
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Aspose.PDF för .NET är ett kraftfullt bibliotek för att skapa, manipulera och konvertera PDF-dokument programmatiskt.
-2. **Kan jag konvertera HTML-sidor med JavaScript till PDF-filer med den här metoden?**
-   - Ja, men se till att alla skript körs före konvertering för att fånga det slutgiltiga renderade tillståndet för ditt HTML-innehåll.
-3. **Hur hanterar jag stora HTTP-svar effektivt?**
-   - Strömma data stegvis och bearbeta den i bitar istället för att ladda allt i minnet på en gång.
-4. **Vad händer om mina PDF-filer behöver specifik formatering eller stil?**
-   - Anpassa med Aspose.PDFs omfattande API för att justera stilar, teckensnitt, layouter etc.
-5. **Kan jag använda den här metoden med andra programmeringsspråk?**
-   - Ja, Aspose.PDF är tillgängligt för Java, C++ med flera. Koncepten är likartade på olika plattformar.
+
+**Vad är Aspose.PDF för .NET?**  
+Aspose.PDF för .NET är ett kraftfullt bibliotek för att skapa, manipulera och konvertera PDF-dokument programmatiskt.
+
+**Kan jag konvertera HTML-sidor med JavaScript till PDF-filer med den här metoden?**  
+Ja, men se till att alla skript körs före konvertering för att fånga det slutgiltiga renderade tillståndet för ditt HTML-innehåll.
+
+**Hur hanterar jag stora HTTP-svar effektivt?**  
+Strömma data stegvis och bearbeta den i bitar istället för att ladda allt i minnet på en gång.
+
+**Vad händer om mina PDF-filer behöver specifik formatering eller stil?**  
+Anpassa med Aspose.PDFs omfattande API för att justera stilar, teckensnitt, layouter etc.
+
+**Kan jag använda den här metoden med andra programmeringsspråk?**  
+Ja, Aspose.PDF är tillgängligt för Java, C++ med flera. Koncepten är likartade på olika plattformar.

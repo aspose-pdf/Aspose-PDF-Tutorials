@@ -152,16 +152,20 @@ Per migliorare ulteriormente le tue competenze:
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.PDF gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita. Per funzionalità estese, valuta la possibilità di acquistare una licenza temporanea o completa.
-2. **Come gestire i PDF crittografati?**
-   - Assicurarsi che il PDF non sia protetto da password oppure fornire le credenziali di decrittazione, se disponibili.
-3. **Quali sono alcuni problemi comuni durante l'estrazione del testo?**
-   - Tra i problemi più comuni rientrano percorsi di file errati e tentativi di estrazione da elementi non testuali come le immagini.
-4. **Aspose.PDF può funzionare con altre librerie Java?**
-   - Sì, si integra bene con vari framework e librerie Java per funzionalità avanzate.
-5. **Dove posso trovare altre risorse sull'utilizzo di Aspose.PDF?**
-   - Visita il [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/java/) per guide complete e riferimenti API.
+**Posso usare Aspose.PDF gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita. Per funzionalità estese, valuta la possibilità di acquistare una licenza temporanea o completa.
+
+**Come gestire i PDF crittografati?**  
+Assicurarsi che il PDF non sia protetto da password oppure fornire le credenziali di decrittazione, se disponibili.
+
+**Quali sono alcuni problemi comuni durante l'estrazione del testo?**  
+Tra i problemi più comuni rientrano percorsi di file errati e tentativi di estrazione da elementi non testuali come le immagini.
+
+**Aspose.PDF può funzionare con altre librerie Java?**  
+Sì, si integra bene con vari framework e librerie Java per funzionalità avanzate.
+
+**Dove posso trovare altre risorse sull'utilizzo di Aspose.PDF?**  
+Visita il [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/java/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose PDF](https://reference.aspose.com/pdf/java/)

@@ -131,20 +131,20 @@ Gotowy, aby pójść dalej? Eksperymentuj z innymi funkcjonalnościami i integru
 
 ## Sekcja FAQ
 
-1. **Czym są prawa użytkowania plików PDF?**
-   - Prawa użytkowania kontrolują sposób dostępu do dokumentu i jego wykorzystania. Ograniczają działania takie jak drukowanie lub edycja.
+**Czym są prawa użytkowania plików PDF?**  
+Prawa użytkowania kontrolują sposób dostępu do dokumentu i jego wykorzystania. Ograniczają działania takie jak drukowanie lub edycja.
 
-2. **Czy mogę usunąć wszystkie rodzaje ograniczeń z pliku PDF za pomocą Aspose.PDF?**
-   - Tak, Aspose.PDF pozwala na modyfikację różnych ograniczeń, w tym praw użytkowania.
+**Czy mogę usunąć wszystkie rodzaje ograniczeń z pliku PDF za pomocą Aspose.PDF?**  
+Tak, Aspose.PDF pozwala na modyfikację różnych ograniczeń, w tym praw użytkowania.
 
-3. **Czy po usunięciu można ponownie ubiegać się o prawa użytkowania?**
-   - Mimo że w tym przypadku nacisk położony jest na usuwanie uprawnień, Aspose.PDF obsługuje również stosowanie nowych ograniczeń, jeśli zajdzie taka potrzeba.
+**Czy po usunięciu można ponownie ubiegać się o prawa użytkowania?**  
+Mimo że w tym przypadku nacisk położony jest na usuwanie uprawnień, Aspose.PDF obsługuje również stosowanie nowych ograniczeń, jeśli zajdzie taka potrzeba.
 
-4. **W jaki sposób Aspose.PDF obsługuje zaszyfrowane pliki PDF?**
-   - Aspose.PDF potrafi odszyfrować i zmodyfikować zaszyfrowane dokumenty, pod warunkiem posiadania niezbędnych uprawnień i haseł.
+**W jaki sposób Aspose.PDF obsługuje zaszyfrowane pliki PDF?**  
+Aspose.PDF potrafi odszyfrować i zmodyfikować zaszyfrowane dokumenty, pod warunkiem posiadania niezbędnych uprawnień i haseł.
 
-5. **Czy mogę używać Aspose.PDF z aplikacjami w chmurze?**
-   - Tak, Aspose oferuje rozwiązania w chmurze, które integrują się z bibliotekami .NET, zapewniając szersze wsparcie aplikacji.
+**Czy mogę używać Aspose.PDF z aplikacjami w chmurze?**  
+Tak, Aspose oferuje rozwiązania w chmurze, które integrują się z bibliotekami .NET, zapewniając szersze wsparcie aplikacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

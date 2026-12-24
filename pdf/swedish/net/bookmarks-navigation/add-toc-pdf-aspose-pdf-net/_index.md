@@ -142,16 +142,21 @@ Du har bemästrat hur man lägger till en innehållsförteckning till PDF-filer 
 Redo att prova det? Gå till resurserna nedan för mer information.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF .NET?**
-   - Ett omfattande bibliotek för PDF-hantering i .NET-applikationer.
-2. **Kan jag lägga till en innehållsförteckning i ett dokument med flera sidor?**
-   - Ja, genom att följa den här guiden kan du infoga en innehållsförteckningssida i början av en PDF-fil med flera sidor.
-3. **Hur hanterar jag behörigheter när jag sparar filer?**
-   - Se till att din applikation har skrivåtkomst till utdatakatalogen som anges i koden.
-4. **Finns det en gräns för hur många rubriker jag kan lägga till i innehållsförteckningen?**
-   - Nej, du kan lägga till så många rubriker som behövs, men prestandan kan variera med mycket stora dokument.
-5. **Vad händer om min PDF är lösenordsskyddad?**
-   - Lås upp den först med hjälp av Aspose.PDFs dekrypteringsfunktioner innan du gör ändringar.
+
+**Vad är Aspose.PDF .NET?**  
+Ett omfattande bibliotek för PDF-hantering i .NET-applikationer.
+
+**Kan jag lägga till en innehållsförteckning i ett dokument med flera sidor?**  
+Ja, genom att följa den här guiden kan du infoga en innehållsförteckningssida i början av en PDF-fil med flera sidor.
+
+**Hur hanterar jag behörigheter när jag sparar filer?**  
+Se till att din applikation har skrivåtkomst till utdatakatalogen som anges i koden.
+
+**Finns det en gräns för hur många rubriker jag kan lägga till i innehållsförteckningen?**  
+Nej, du kan lägga till så många rubriker som behövs, men prestandan kan variera med mycket stora dokument.
+
+**Vad händer om min PDF är lösenordsskyddad?**  
+Lås upp den först med hjälp av Aspose.PDFs dekrypteringsfunktioner innan du gör ändringar.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -152,20 +152,20 @@ Wat nu? Probeer deze oplossing eens in een praktijksituatie en ontdek de andere 
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI om het pakket toe te voegen.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager UI om het pakket toe te voegen.
 
-2. **Kan ik lettertypen in mijn PDF-document aanpassen?**
-   - Ja, u kunt specifieke lettertypen instellen met `TextState.Font`.
+**Kan ik lettertypen in mijn PDF-document aanpassen?**  
+Ja, u kunt specifieke lettertypen instellen met `TextState.Font`.
 
-3. **Wat als ik fouten tegenkom tijdens de conversie?**
-   - Controleer het pad van uw tekstbestand en zorg ervoor dat de juiste uitzonderingsafhandeling is geïmplementeerd.
+**Wat als ik fouten tegenkom tijdens de conversie?**  
+Controleer het pad van uw tekstbestand en zorg ervoor dat de juiste uitzonderingsafhandeling is geïmplementeerd.
 
-4. **Is Aspose.PDF .NET geschikt voor grote bestanden?**
-   - Absoluut! Gebruik efficiënt geheugenbeheer om grote documenten soepel te verwerken.
+**Is Aspose.PDF .NET geschikt voor grote bestanden?**  
+Absoluut! Gebruik efficiënt geheugenbeheer om grote documenten soepel te verwerken.
 
-5. **Hoe kan ik een gratis proefversie van Aspose.PDF krijgen?**
-   - Bezoek de [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/) pagina om functies zonder beperkingen te downloaden en te testen.
+**Hoe kan ik een gratis proefversie van Aspose.PDF krijgen?**  
+Bezoek de [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/) pagina om functies zonder beperkingen te downloaden en te testen.
 
 ## Bronnen
 

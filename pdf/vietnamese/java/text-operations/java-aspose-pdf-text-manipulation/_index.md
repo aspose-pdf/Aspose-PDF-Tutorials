@@ -169,20 +169,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thao tác hi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản JDK tối thiểu cần có cho Aspose.PDF là bao nhiêu?**
-   - Nên sử dụng JDK 8 trở lên để đảm bảo khả năng tương thích.
+**Phiên bản JDK tối thiểu cần có cho Aspose.PDF là bao nhiêu?**  
+Nên sử dụng JDK 8 trở lên để đảm bảo khả năng tương thích.
 
-2. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**
-   - Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/java/) để bắt đầu.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**  
+Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/java/) để bắt đầu.
 
-3. **Tôi có thể xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF không?**
-   - Có, việc tối ưu hóa việc sử dụng bộ nhớ và chỉ xử lý những phần cần thiết có thể nâng cao hiệu suất.
+**Tôi có thể xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF không?**  
+Có, việc tối ưu hóa việc sử dụng bộ nhớ và chỉ xử lý những phần cần thiết có thể nâng cao hiệu suất.
 
-4. **Một số vấn đề thường gặp trong quá trình thay thế văn bản trong tệp PDF là gì?**
-   - Đảm bảo nhắm đúng trang; xác minh tính khả dụng của phông chữ để tránh trường hợp ngoại lệ.
+**Một số vấn đề thường gặp trong quá trình thay thế văn bản trong tệp PDF là gì?**  
+Đảm bảo nhắm đúng trang; xác minh tính khả dụng của phông chữ để tránh trường hợp ngoại lệ.
 
-5. **Làm thế nào để cập nhật dự án Maven hoặc Gradle của tôi bằng phiên bản mới của Aspose.PDF?**
-   - Cập nhật thẻ phiên bản phụ thuộc trong tệp cấu hình của bạn cho phù hợp.
+**Làm thế nào để cập nhật dự án Maven hoặc Gradle của tôi bằng phiên bản mới của Aspose.PDF?**  
+Cập nhật thẻ phiên bản phụ thuộc trong tệp cấu hình của bạn cho phù hợp.
 
 ## Tài nguyên
 

@@ -131,16 +131,21 @@ Kini Anda memiliki alat dan pengetahuan untuk mengimpor anotasi ke dalam PDF men
 Siap untuk memulai? Terapkan teknik-teknik ini dalam proyek Anda dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Jenis anotasi apa yang dapat saya impor menggunakan Aspose.PDF untuk .NET?**
-   - Anda dapat mengimpor berbagai jenis anotasi seperti Teks Bebas, Baris, Sorotan, dll., tergantung pada dukungan dalam pustaka.
-2. **Dapatkah saya menggunakan Aspose.PDF untuk .NET dalam aplikasi komersial?**
-   - Ya, tetapi Anda perlu membeli lisensi atau mendapatkan lisensi sementara untuk penggunaan komersial.
-3. **Bagaimana cara menangani PDF berukuran besar saat mengimpor anotasi?**
-   - Optimalkan kode Anda dengan mengelola sumber daya secara hati-hati dan pertimbangkan pemrosesan dalam potongan jika perlu.
-4. **Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.PDF?**
-   - Ya, Aspose menawarkan forum komprehensif tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas.
-5. **Dapatkah saya mengintegrasikan Aspose.PDF dengan pustaka .NET lainnya?**
-   - Tentu saja! Aspose.PDF bekerja dengan baik dengan komponen .NET lainnya, sehingga memungkinkan integrasi yang lancar ke dalam proyek yang lebih besar.
+
+**Jenis anotasi apa yang dapat saya impor menggunakan Aspose.PDF untuk .NET?**  
+Anda dapat mengimpor berbagai jenis anotasi seperti Teks Bebas, Baris, Sorotan, dll., tergantung pada dukungan dalam pustaka.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk .NET dalam aplikasi komersial?**  
+Ya, tetapi Anda perlu membeli lisensi atau mendapatkan lisensi sementara untuk penggunaan komersial.
+
+**Bagaimana cara menangani PDF berukuran besar saat mengimpor anotasi?**  
+Optimalkan kode Anda dengan mengelola sumber daya secara hati-hati dan pertimbangkan pemrosesan dalam potongan jika perlu.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.PDF?**  
+Ya, Aspose menawarkan forum komprehensif tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas.
+
+**Dapatkah saya mengintegrasikan Aspose.PDF dengan pustaka .NET lainnya?**  
+Tentu saja! Aspose.PDF bekerja dengan baik dengan komponen .NET lainnya, sehingga memungkinkan integrasi yang lancar ke dalam proyek yang lebih besar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

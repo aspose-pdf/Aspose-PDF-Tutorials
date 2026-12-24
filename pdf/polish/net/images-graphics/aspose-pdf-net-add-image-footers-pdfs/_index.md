@@ -139,20 +139,20 @@ Gotowy, aby zacząć ulepszać swoje pliki PDF? Spróbuj już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   Aspose.PDF dla platformy .NET to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie dokumentów PDF programowo w języku C#.
+**Czym jest Aspose.PDF dla .NET?**  
+Aspose.PDF dla platformy .NET to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie dokumentów PDF programowo w języku C#.
 
-2. **Czy mogę stosować to rozwiązanie również w przypadku innych formatów obrazów?**
-   Tak, Aspose.PDF obsługuje różne formaty obrazów, w tym JPEG, PNG, BMP i GIF.
+**Czy mogę stosować to rozwiązanie również w przypadku innych formatów obrazów?**  
+Tak, Aspose.PDF obsługuje różne formaty obrazów, w tym JPEG, PNG, BMP i GIF.
 
-3. **Jak radzić sobie z dużymi plikami PDF?**
-   Przetwarzaj dokument w częściach lub wykorzystuj metody oszczędzające pamięć, aby zarządzać dużymi plikami bez obciążania zasobów systemowych.
+**Jak radzić sobie z dużymi plikami PDF?**  
+Przetwarzaj dokument w częściach lub wykorzystuj metody oszczędzające pamięć, aby zarządzać dużymi plikami bez obciążania zasobów systemowych.
 
-4. **Czy można dodać stopki tylko do wybranych stron?**
-   Tak, możesz określić konkretne numery stron podczas dodawania stopki, korzystając z dodatkowych parametrów.
+**Czy można dodać stopki tylko do wybranych stron?**  
+Tak, możesz określić konkretne numery stron podczas dodawania stopki, korzystając z dodatkowych parametrów.
 
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat pliku Aspose.PDF dla platformy .NET?**
-   Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć więcej dokumentacji na temat pliku Aspose.PDF dla platformy .NET?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

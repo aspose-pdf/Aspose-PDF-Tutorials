@@ -170,20 +170,20 @@ Pronti a mettere in pratica le vostre nuove competenze? Implementate questa solu
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo principale dell'impostazione delle autorizzazioni PDF?**
-   L'impostazione delle autorizzazioni PDF aiuta a controllare le azioni dell'utente, proteggendo l'integrità e la riservatezza dei documenti.
+**Qual è lo scopo principale dell'impostazione delle autorizzazioni PDF?**  
+L'impostazione delle autorizzazioni PDF aiuta a controllare le azioni dell'utente, proteggendo l'integrità e la riservatezza dei documenti.
 
-2. **Posso impostare più autorizzazioni contemporaneamente?**
-   Sì, puoi configurare varie autorizzazioni come la stampa, la copia e la modifica contemporaneamente utilizzando `DocumentPrivilege`.
+**Posso impostare più autorizzazioni contemporaneamente?**  
+Sì, puoi configurare varie autorizzazioni come la stampa, la copia e la modifica contemporaneamente utilizzando `DocumentPrivilege`.
 
-3. **Come gestisco gli errori nelle impostazioni delle autorizzazioni?**
-   Assicurarsi che venga seguita la sequenza corretta dei metodi: associare prima il PDF, quindi impostare le autorizzazioni.
+**Come gestisco gli errori nelle impostazioni delle autorizzazioni?**  
+Assicurarsi che venga seguita la sequenza corretta dei metodi: associare prima il PDF, quindi impostare le autorizzazioni.
 
-4. **Aspose.PDF per .NET è adatto all'elaborazione di documenti su larga scala?**
-   Sì, con opportune tecniche di ottimizzazione delle prestazioni, come l'elaborazione in batch e una gestione efficiente della memoria.
+**Aspose.PDF per .NET è adatto all'elaborazione di documenti su larga scala?**  
+Sì, con opportune tecniche di ottimizzazione delle prestazioni, come l'elaborazione in batch e una gestione efficiente della memoria.
 
-5. **Dove posso trovare funzionalità più avanzate in Aspose.PDF?**
-   Dai un'occhiata al [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) per guide dettagliate sulla crittografia, la gestione dei moduli e altre funzionalità avanzate.
+**Dove posso trovare funzionalità più avanzate in Aspose.PDF?**  
+Dai un'occhiata al [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) per guide dettagliate sulla crittografia, la gestione dei moduli e altre funzionalità avanzate.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

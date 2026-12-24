@@ -141,16 +141,21 @@ Làm chủ Aspose.PDF cho .NET để mở PDF và quản lý các thuộc tính 
 Để khám phá sâu hơn, hãy cân nhắc tích hợp các tính năng này với các hệ thống khác hoặc thử nghiệm các chức năng bổ sung của Aspose.PDF.
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích chính của việc sử dụng Aspose.PDF cho .NET là gì?**
-   - Nó đơn giản hóa việc tạo, chỉnh sửa và quản lý PDF trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.PDF cho dự án của tôi?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như được hiển thị trong phần thiết lập.
-3. **Tôi có thể sử dụng Aspose.PDF với các ứng dụng ASP.NET không?**
-   - Có, nó hoạt động liền mạch với cả các dự án .NET Framework và .NET Core/5+.
-4. **Tôi phải làm sao nếu gặp phải hạn chế khi sử dụng phiên bản dùng thử?**
-   - Yêu cầu cấp giấy phép tạm thời để sử dụng đầy đủ chức năng trong thời gian dùng thử.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/pdf/net/) và khám phá thêm các nguồn tài nguyên học tập.
+
+**Mục đích chính của việc sử dụng Aspose.PDF cho .NET là gì?**  
+Nó đơn giản hóa việc tạo, chỉnh sửa và quản lý PDF trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.PDF cho dự án của tôi?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như được hiển thị trong phần thiết lập.
+
+**Tôi có thể sử dụng Aspose.PDF với các ứng dụng ASP.NET không?**  
+Có, nó hoạt động liền mạch với cả các dự án .NET Framework và .NET Core/5+.
+
+**Tôi phải làm sao nếu gặp phải hạn chế khi sử dụng phiên bản dùng thử?**  
+Yêu cầu cấp giấy phép tạm thời để sử dụng đầy đủ chức năng trong thời gian dùng thử.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/pdf/net/) và khám phá thêm các nguồn tài nguyên học tập.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).

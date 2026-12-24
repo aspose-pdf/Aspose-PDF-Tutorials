@@ -150,16 +150,21 @@ Seguendo questa guida, hai imparato come incorporare i font nei PDF utilizzando 
 Pronti a provarlo? Implementate questi passaggi nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Che cosa è l'incorporamento dei font e perché è importante per i PDF?**
-   - L'incorporamento dei font garantisce che il testo venga visualizzato in modo coerente su diversi dispositivi, includendo i dati dei font nel file PDF.
-2. **Posso incorporare solo font specifici anziché tutti?**
-   - Sì, puoi scegliere selettivamente quali font incorporare in base alle tue esigenze.
-3. **In che modo Aspose.PDF gestisce le licenze per l'incorporamento dei font?**
-   - Aspose offre diverse opzioni di licenza, tra cui prove gratuite e licenze temporanee a scopo di valutazione.
-4. **Quali sono i problemi più comuni che si riscontrano quando si incorporano i font?**
-   - Problemi comuni includono percorsi di font errati o formati di font non supportati. Assicurati che i percorsi PDF e i file di font siano accessibili e supportati da Aspose.PDF.
-5. **Posso automatizzare il processo di incorporamento dei font in più documenti?**
-   - Sì, è possibile scrivere questo processo utilizzando l'API di Aspose.PDF per gestire in modo efficiente l'elaborazione in batch.
+
+**Che cosa è l'incorporamento dei font e perché è importante per i PDF?**  
+L'incorporamento dei font garantisce che il testo venga visualizzato in modo coerente su diversi dispositivi, includendo i dati dei font nel file PDF.
+
+**Posso incorporare solo font specifici anziché tutti?**  
+Sì, puoi scegliere selettivamente quali font incorporare in base alle tue esigenze.
+
+**In che modo Aspose.PDF gestisce le licenze per l'incorporamento dei font?**  
+Aspose offre diverse opzioni di licenza, tra cui prove gratuite e licenze temporanee a scopo di valutazione.
+
+**Quali sono i problemi più comuni che si riscontrano quando si incorporano i font?**  
+Problemi comuni includono percorsi di font errati o formati di font non supportati. Assicurati che i percorsi PDF e i file di font siano accessibili e supportati da Aspose.PDF.
+
+**Posso automatizzare il processo di incorporamento dei font in più documenti?**  
+Sì, è possibile scrivere questo processo utilizzando l'API di Aspose.PDF per gestire in modo efficiente l'elaborazione in batch.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

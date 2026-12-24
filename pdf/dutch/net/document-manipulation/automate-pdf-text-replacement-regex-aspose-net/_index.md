@@ -148,16 +148,21 @@ Gefeliciteerd! Je hebt geleerd hoe je tekstvervanging in PDF-documenten kunt aut
 Klaar om je vaardigheden in PDF-manipulatie naar een hoger niveau te tillen? Probeer wat je vandaag hebt geleerd in de praktijk te brengen!
 
 ## FAQ-sectie
-1. **Wat is een reguliere expressie en waarom wordt deze gebruikt in PDF-tekstvervanging?**
-   - Reguliere expressies (regex) zijn patronen die gebruikt worden om tekencombinaties in strings te matchen. Ze maken flexibele en krachtige tekstzoekopdrachten binnen documenten mogelijk.
-2. **Kan ik tekst op alle pagina's van het document vervangen?**
-   - Ja, door te itereren door `pdfDocument.Pages` en breng je absorber aan op elke pagina.
-3. **Hoe ga ik om met PDF's met meerdere lettertypen of stijlen?**
-   - Pas indien nodig de tekstinstellingen voor elk fragment aan met behulp van `TextState`.
-4. **Wat moet ik doen als mijn regex-patroon niet overeenkomt met iets in het document?**
-   - Zorg ervoor dat uw patroon correct is gedefinieerd en overeenkomt met de beoogde tekst. Debugtools kunnen helpen visualiseren waar overeenkomsten voorkomen.
-5. **Zijn er beperkingen aan het vervangen van tekst met Aspose.PDF voor .NET?**
-   - Hoewel deze functie krachtig is, vereisen bepaalde scenario's (zoals complexe lay-outs) mogelijk extra handelingen of aanpassingen.
+
+**Wat is een reguliere expressie en waarom wordt deze gebruikt in PDF-tekstvervanging?**  
+Reguliere expressies (regex) zijn patronen die gebruikt worden om tekencombinaties in strings te matchen. Ze maken flexibele en krachtige tekstzoekopdrachten binnen documenten mogelijk.
+
+**Kan ik tekst op alle pagina's van het document vervangen?**  
+Ja, door te itereren door `pdfDocument.Pages` en breng je absorber aan op elke pagina.
+
+**Hoe ga ik om met PDF's met meerdere lettertypen of stijlen?**  
+Pas indien nodig de tekstinstellingen voor elk fragment aan met behulp van `TextState`.
+
+**Wat moet ik doen als mijn regex-patroon niet overeenkomt met iets in het document?**  
+Zorg ervoor dat uw patroon correct is gedefinieerd en overeenkomt met de beoogde tekst. Debugtools kunnen helpen visualiseren waar overeenkomsten voorkomen.
+
+**Zijn er beperkingen aan het vervangen van tekst met Aspose.PDF voor .NET?**  
+Hoewel deze functie krachtig is, vereisen bepaalde scenario's (zoals complexe lay-outs) mogelijk extra handelingen of aanpassingen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -188,16 +188,20 @@ Fedezzen fel olyan fejlett funkciókat, mint az űrlapkitöltés, a szövegkinye
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Átfogó könyvtár PDF fájlok létrehozásához, módosításához és optimalizálásához .NET alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt?**
-   - Használd a korábban megadott csomagkezelői lehetőségek bármelyikét a projektedbe való integráláshoz.
-3. **Használhatom az Aspose.PDF-et más programozási nyelvekkel?**
-   - Igen, az Aspose hasonló könyvtárakat kínál Java, C++ és más nyelvekhez.
-4. **Mire használják a GSave/GRestore operátorokat?**
-   - Kezelik a PDF dokumentumok grafikus állapotát, hogy az átalakítások ne zavarják a meglévő tartalmat.
-5. **Hogyan optimalizálhatom tovább a PDF teljesítményét?**
-   - Fontold meg a képfelbontás csökkentését, a tartalom tömörítését, vagy az Aspose.PDF beépített optimalizálási funkcióinak használatát.
+**Mi az Aspose.PDF .NET-hez?**  
+Átfogó könyvtár PDF fájlok létrehozásához, módosításához és optimalizálásához .NET alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt?**  
+Használd a korábban megadott csomagkezelői lehetőségek bármelyikét a projektedbe való integráláshoz.
+
+**Használhatom az Aspose.PDF-et más programozási nyelvekkel?**  
+Igen, az Aspose hasonló könyvtárakat kínál Java, C++ és más nyelvekhez.
+
+**Mire használják a GSave/GRestore operátorokat?**  
+Kezelik a PDF dokumentumok grafikus állapotát, hogy az átalakítások ne zavarják a meglévő tartalmat.
+
+**Hogyan optimalizálhatom tovább a PDF teljesítményét?**  
+Fontold meg a képfelbontás csökkentését, a tartalom tömörítését, vagy az Aspose.PDF beépített optimalizálási funkcióinak használatát.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

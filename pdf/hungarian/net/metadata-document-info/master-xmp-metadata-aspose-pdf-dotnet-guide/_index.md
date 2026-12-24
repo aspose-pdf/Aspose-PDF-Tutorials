@@ -150,16 +150,21 @@ Mostanra már alaposan ismernie kell az XMP metaadatok kezelését PDF-ekben az 
 **Következő lépések**Próbáld meg megvalósítani ezeket a technikákat a projektjeidben, és fedezd fel a fejlettebb funkciókat az Aspose dokumentációjában.
 
 ## GYIK szekció
-1. **Mik azok az XMP metaadatok?**
-   - Az eXtensible Metadata Platform (XMP) lehetővé teszi a szabványosított információk beágyazását olyan fájlokba, mint a PDF-ek, a jobb kezelés érdekében.
-2. **Használhatom az Aspose.PDF fájlt .NET Core-ral?**
-   - Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
-3. **Hogyan kezeljem a metaadatok módosításakor fellépő hibákat?**
-   - Implementáljon try-catch blokkokat a fájlműveletek során előforduló kivételek kezelésére.
-4. **Van-e korlátozás az egyéni névterekre az XMP-ben?**
-   - Bár nincsenek szigorú korlátok, ügyeljen arra, hogy a névtér URI-k egyediek és értelmesek legyenek az alkalmazás igényei szempontjából.
-5. **Milyen előnyöket kínál a PDF metaadatok kezelése?**
-   - Továbbfejlesztett dokumentumkezelés, továbbfejlesztett integrációs lehetőségek és egyszerűsített munkafolyamatok vállalati környezetekben.
+
+**Mik azok az XMP metaadatok?**  
+Az eXtensible Metadata Platform (XMP) lehetővé teszi a szabványosított információk beágyazását olyan fájlokba, mint a PDF-ek, a jobb kezelés érdekében.
+
+**Használhatom az Aspose.PDF fájlt .NET Core-ral?**  
+Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
+
+**Hogyan kezeljem a metaadatok módosításakor fellépő hibákat?**  
+Implementáljon try-catch blokkokat a fájlműveletek során előforduló kivételek kezelésére.
+
+**Van-e korlátozás az egyéni névterekre az XMP-ben?**  
+Bár nincsenek szigorú korlátok, ügyeljen arra, hogy a névtér URI-k egyediek és értelmesek legyenek az alkalmazás igényei szempontjából.
+
+**Milyen előnyöket kínál a PDF metaadatok kezelése?**  
+Továbbfejlesztett dokumentumkezelés, továbbfejlesztett integrációs lehetőségek és egyszerűsített munkafolyamatok vállalati környezetekben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

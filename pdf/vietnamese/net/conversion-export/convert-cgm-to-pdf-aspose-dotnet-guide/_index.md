@@ -105,16 +105,21 @@ Bạn đã thành thạo cách chuyển đổi hình ảnh CGM sang PDF bằng A
 Sẵn sàng bắt đầu chuyển đổi? Hãy triển khai các bước này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp CGM là gì?**
-   - Một tệp siêu dữ liệu đồ họa máy tính được sử dụng để lưu trữ dữ liệu đồ họa vector.
-2. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.PDF không?**
-   - Có, Aspose.PDF hỗ trợ nhiều định dạng như TIFF, PNG, v.v.
-3. **Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**
-   - Sử dụng các biện pháp tiết kiệm bộ nhớ và xử lý hàng loạt khi có thể.
-4. **Nếu giấy phép của tôi hết hạn trong khi đang sử dụng thì sao?**
-   - Hãy đảm bảo gia hạn hoặc gia hạn giấy phép để tránh gián đoạn dịch vụ.
-5. **Aspose.PDF có miễn phí cho mục đích thương mại không?**
-   - Có phiên bản dùng thử, nhưng cần phải trả phí để sử dụng thương mại đầy đủ.
+
+**Tệp CGM là gì?**  
+Một tệp siêu dữ liệu đồ họa máy tính được sử dụng để lưu trữ dữ liệu đồ họa vector.
+
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.PDF không?**  
+Có, Aspose.PDF hỗ trợ nhiều định dạng như TIFF, PNG, v.v.
+
+**Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**  
+Sử dụng các biện pháp tiết kiệm bộ nhớ và xử lý hàng loạt khi có thể.
+
+**Nếu giấy phép của tôi hết hạn trong khi đang sử dụng thì sao?**  
+Hãy đảm bảo gia hạn hoặc gia hạn giấy phép để tránh gián đoạn dịch vụ.
+
+**Aspose.PDF có miễn phí cho mục đích thương mại không?**  
+Có phiên bản dùng thử, nhưng cần phải trả phí để sử dụng thương mại đầy đủ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

@@ -143,16 +143,20 @@ class PdfContentEditor contentEditor.Save("YOUR_OUTPUT_DIRECTORY\\CreateJSLink_o
 
 ## 常见问题解答部分
 
-1. **我可以在所有 PDF 查看器中使用 JavaScript 吗？**
-   - 大多数现代 PDF 查看器都支持基本的 JavaScript，但功能可能有所不同。
-2. **可以使用的 JavaScript 的复杂性是否有限制？**
-   - 简单的脚本更有可能在不同的平台上运行；复杂的脚本可能会面临兼容性问题。
-3. **如何在 PDF 中调试 JavaScript？**
-   - 使用 PDF 查看器中提供的开发人员工具，或首先在隔离环境中测试脚本。
-4. **PDF 中的 JavaScript 还能触发哪些其他操作？**
-   - 除了警报之外，您还可以打开 URL、导航到不同的文档部分等等。
-5. **我可以将 Aspose.PDF for .NET 与云存储解决方案一起使用吗？**
-   - 是的，可以将 Aspose.PDF 与云存储 API 集成以增强文档管理。
+**我可以在所有 PDF 查看器中使用 JavaScript 吗？**  
+大多数现代 PDF 查看器都支持基本的 JavaScript，但功能可能有所不同。
+
+**可以使用的 JavaScript 的复杂性是否有限制？**  
+简单的脚本更有可能在不同的平台上运行；复杂的脚本可能会面临兼容性问题。
+
+**如何在 PDF 中调试 JavaScript？**  
+使用 PDF 查看器中提供的开发人员工具，或首先在隔离环境中测试脚本。
+
+**PDF 中的 JavaScript 还能触发哪些其他操作？**  
+除了警报之外，您还可以打开 URL、导航到不同的文档部分等等。
+
+**我可以将 Aspose.PDF for .NET 与云存储解决方案一起使用吗？**  
+是的，可以将 Aspose.PDF 与云存储 API 集成以增强文档管理。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

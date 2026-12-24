@@ -146,16 +146,20 @@ Los próximos pasos podrían incluir la integración de estas funcionalidades en
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF?**
-   - Aspose.PDF es una biblioteca integral para procesar archivos PDF en Java, que ofrece funciones sólidas para crear y manipular documentos.
-2. **¿Cómo instalo Aspose.PDF para mi proyecto?**
-   - Agregue la dependencia a su archivo de compilación de Maven o Gradle como se muestra en esta guía.
-3. **¿Puedo extraer imágenes de campos que no sean de firma?**
-   - Este tutorial se centra en los campos de firma, pero puede adaptar métodos similares para otros tipos de campos con lógica adicional.
-4. **¿Existen limitaciones al utilizar una prueba gratuita de Aspose.PDF?**
-   - La prueba gratuita proporciona acceso completo a las funciones de la biblioteca, limitada únicamente por los mensajes de evaluación en sus documentos.
-5. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Considere procesarlos en fragmentos y asegúrese de que se sigan prácticas adecuadas de gestión de recursos.
+**¿Qué es Aspose.PDF?**  
+Aspose.PDF es una biblioteca integral para procesar archivos PDF en Java, que ofrece funciones sólidas para crear y manipular documentos.
+
+**¿Cómo instalo Aspose.PDF para mi proyecto?**  
+Agregue la dependencia a su archivo de compilación de Maven o Gradle como se muestra en esta guía.
+
+**¿Puedo extraer imágenes de campos que no sean de firma?**  
+Este tutorial se centra en los campos de firma, pero puede adaptar métodos similares para otros tipos de campos con lógica adicional.
+
+**¿Existen limitaciones al utilizar una prueba gratuita de Aspose.PDF?**  
+La prueba gratuita proporciona acceso completo a las funciones de la biblioteca, limitada únicamente por los mensajes de evaluación en sus documentos.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Considere procesarlos en fragmentos y asegúrese de que se sigan prácticas adecuadas de gestión de recursos.
 
 ## Recursos
 - [Documentación de Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

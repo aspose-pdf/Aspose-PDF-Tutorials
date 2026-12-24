@@ -118,20 +118,21 @@ Anda telah mempelajari cara menghapus lampiran dari PDF secara efektif menggunak
 Cobalah menerapkan solusi ini hari ini dan rasakan manfaatnya secara langsung!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF .NET?**
-   Aspose.PDF untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file PDF secara terprogram.
 
-2. **Bagaimana cara menangani PDF besar dengan lampiran menggunakan Aspose.PDF?**
-   Untuk dokumen besar, pertimbangkan untuk memproses dalam potongan-potongan atau mengoptimalkan penggunaan memori melalui pembuangan objek yang tepat.
+**Apa itu Aspose.PDF .NET?**  
+Aspose.PDF untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file PDF secara terprogram.
 
-3. **Bisakah saya menghapus lampiran tertentu dari PDF?**
-   Ya, gunakan `DeleteAttachment` dengan menentukan nama lampiran untuk menargetkan file individual.
+**Bagaimana cara menangani PDF besar dengan lampiran menggunakan Aspose.PDF?**  
+Untuk dokumen besar, pertimbangkan untuk memproses dalam potongan-potongan atau mengoptimalkan penggunaan memori melalui pembuangan objek yang tepat.
 
-4. **Apa saja masalah umum saat menggunakan Aspose.PDF untuk .NET?**
-   Tantangan umum meliputi jalur file yang salah dan masalah kompatibilitas versi.
+**Bisakah saya menghapus lampiran tertentu dari PDF?**  
+Ya, gunakan `DeleteAttachment` dengan menentukan nama lampiran untuk menargetkan file individual.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**
-   Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
+**Apa saja masalah umum saat menggunakan Aspose.PDF untuk .NET?**  
+Tantangan umum meliputi jalur file yang salah dan masalah kompatibilitas versi.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi dokumentasi terperinci di [Referensi Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

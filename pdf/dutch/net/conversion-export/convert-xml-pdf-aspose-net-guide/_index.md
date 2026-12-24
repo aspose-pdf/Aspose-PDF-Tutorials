@@ -120,20 +120,21 @@ In deze tutorial heb je geleerd hoe je XML-gegevens naar PDF-documenten kunt con
 Experimenteer met verschillende XML-schema's en ontdek meer functies van Aspose.PDF, zoals de verwerking van annotaties of geavanceerde opmaakopties.
 
 ## FAQ-sectie (H2)
-1. **Hoe vraag ik een tijdelijke licentie aan voor Aspose.PDF?**  
-   Vraag het aan bij de [Aspose-website](https://purchase.aspose.com/temporary-license/) en gebruik de `SetLicense` methode in uw code.
-   
-2. **Kan ik XML met aangepaste naamruimten naar PDF converteren?**  
-   Ja, zorg ervoor dat uw XML voldoet aan het verwachte schema van Aspose.PDF voor een succesvolle conversie.
 
-3. **Wat is de maximale bestandsgrootte van een XML-bestand dat ik kan converteren?**  
-   Hoewel er geen strikte limiet is, kunnen grote bestanden invloed hebben op de prestaties en het geheugengebruik.
+**Hoe vraag ik een tijdelijke licentie aan voor Aspose.PDF?**  
+Vraag het aan bij de [Aspose-website](https://purchase.aspose.com/temporary-license/) en gebruik de `SetLicense` methode in uw code.
 
-4. **Hoe ga ik om met fouten tijdens het conversieproces?**  
-   Implementeer try-catch-blokken rondom uw conversielogica om uitzonderingen effectief te beheren.
+**Kan ik XML met aangepaste naamruimten naar PDF converteren?**  
+Ja, zorg ervoor dat uw XML voldoet aan het verwachte schema van Aspose.PDF voor een succesvolle conversie.
 
-5. **Kan Aspose.PDF gebruikt worden in cloudapplicaties?**  
-   Absoluut! Het kan worden geïntegreerd in verschillende omgevingen, waaronder Azure Functions of AWS Lambda.
+**Wat is de maximale bestandsgrootte van een XML-bestand dat ik kan converteren?**  
+Hoewel er geen strikte limiet is, kunnen grote bestanden invloed hebben op de prestaties en het geheugengebruik.
+
+**Hoe ga ik om met fouten tijdens het conversieproces?**  
+Implementeer try-catch-blokken rondom uw conversielogica om uitzonderingen effectief te beheren.
+
+**Kan Aspose.PDF gebruikt worden in cloudapplicaties?**  
+Absoluut! Het kan worden geïntegreerd in verschillende omgevingen, waaronder Azure Functions of AWS Lambda.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -173,16 +173,21 @@ Most már megtanultad, hogyan adhatsz hozzá oldaltöréseket PDF-fájlokban az 
 További felfedezéshez érdemes lehet mélyebben is megismerkedni az Aspose.PDF által kínált funkciókkal, mint például a szövegkinyerés, az űrlapkitöltés és a dokumentumkonvertálás.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Telepítheted a NuGet csomagkezelőn keresztül, vagy a fent megadott CLI-parancsok használatával.
-2. **Több oldaltörést is be lehet állítani egyszerre?**
-   - Igen, megadhat egy tömböt `PdfFileEditor.PageBreak` objektumok több oldaltörés egyidejű beszúrásához.
-3. **Mi van, ha az oldaltörés megadott pozíciója érvénytelen?**
-   - Ha a pozíció meghaladja a dokumentum hosszát, az Aspose.PDF szabályosan kezeli azt hibák nélkül; azonban a legjobb gyakorlat a pozíciók programozott validálása.
-4. **Szükséges valamilyen licenc az Aspose.PDF .NET használatához?**
-   - Bár ingyenes próbaverzióval is használható, bizonyos funkciókhoz a teljes funkcionalitás eléréséhez ideiglenes licenc vásárlása vagy beszerzése szükséges.
-5. **Hogyan kezeljem a nagy PDF fájlokat oldaltörések hozzáadásakor?**
-   - Nagy dokumentumok esetén biztosítsa a hatékony memóriakezelést adatfolyamok használatával és szükség esetén darabokban történő feldolgozással.
+
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Telepítheted a NuGet csomagkezelőn keresztül, vagy a fent megadott CLI-parancsok használatával.
+
+**Több oldaltörést is be lehet állítani egyszerre?**  
+Igen, megadhat egy tömböt `PdfFileEditor.PageBreak` objektumok több oldaltörés egyidejű beszúrásához.
+
+**Mi van, ha az oldaltörés megadott pozíciója érvénytelen?**  
+Ha a pozíció meghaladja a dokumentum hosszát, az Aspose.PDF szabályosan kezeli azt hibák nélkül; azonban a legjobb gyakorlat a pozíciók programozott validálása.
+
+**Szükséges valamilyen licenc az Aspose.PDF .NET használatához?**  
+Bár ingyenes próbaverzióval is használható, bizonyos funkciókhoz a teljes funkcionalitás eléréséhez ideiglenes licenc vásárlása vagy beszerzése szükséges.
+
+**Hogyan kezeljem a nagy PDF fájlokat oldaltörések hozzáadásakor?**  
+Nagy dokumentumok esetén biztosítsa a hatékony memóriakezelést adatfolyamok használatával és szükség esetén darabokban történő feldolgozással.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

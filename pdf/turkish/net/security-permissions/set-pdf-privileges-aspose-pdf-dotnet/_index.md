@@ -170,20 +170,20 @@ Yeni becerilerinizi uygulamaya koymaya hazır mısınız? Bu çözümü bir sonr
 
 ## SSS Bölümü
 
-1. **PDF izinlerini ayarlamanın temel amacı nedir?**
-   PDF izinlerini ayarlamak, kullanıcı eylemlerini kontrol etmeye, belge bütünlüğünü ve gizliliğini korumaya yardımcı olur.
+**PDF izinlerini ayarlamanın temel amacı nedir?**  
+PDF izinlerini ayarlamak, kullanıcı eylemlerini kontrol etmeye, belge bütünlüğünü ve gizliliğini korumaya yardımcı olur.
 
-2. **Birden fazla izni aynı anda ayarlayabilir miyim?**
-   Evet, yazdırma, kopyalama ve değiştirme gibi çeşitli izinleri aynı anda kullanarak yapılandırabilirsiniz. `DocumentPrivilege`.
+**Birden fazla izni aynı anda ayarlayabilir miyim?**  
+Evet, yazdırma, kopyalama ve değiştirme gibi çeşitli izinleri aynı anda kullanarak yapılandırabilirsiniz. `DocumentPrivilege`.
 
-3. **İzin ayarlarındaki hataları nasıl düzeltebilirim?**
-   Yöntemlerin doğru sırasının izlendiğinden emin olun: önce PDF'yi bağlayın, ardından izinleri ayarlayın.
+**İzin ayarlarındaki hataları nasıl düzeltebilirim?**  
+Yöntemlerin doğru sırasının izlendiğinden emin olun: önce PDF'yi bağlayın, ardından izinleri ayarlayın.
 
-4. **Aspose.PDF for .NET büyük ölçekli belge işleme için uygun mudur?**
-   Evet, toplu işlem ve verimli bellek yönetimi gibi uygun performans iyileştirme teknikleriyle.
+**Aspose.PDF for .NET büyük ölçekli belge işleme için uygun mudur?**  
+Evet, toplu işlem ve verimli bellek yönetimi gibi uygun performans iyileştirme teknikleriyle.
 
-5. **Aspose.PDF'de daha gelişmiş özellikleri nerede bulabilirim?**
-   Şuna bir göz atın: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/) Şifreleme, form işleme ve diğer gelişmiş işlevler hakkında ayrıntılı kılavuzlar için.
+**Aspose.PDF'de daha gelişmiş özellikleri nerede bulabilirim?**  
+Şuna bir göz atın: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/) Şifreleme, form işleme ve diğer gelişmiş işlevler hakkında ayrıntılı kılavuzlar için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

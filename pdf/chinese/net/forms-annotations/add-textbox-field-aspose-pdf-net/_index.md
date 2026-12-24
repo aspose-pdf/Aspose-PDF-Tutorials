@@ -139,20 +139,21 @@ Console.WriteLine("\nTextbox field added successfully.\nFile saved at " + dataDi
 准备好尝试了吗？深入了解 Aspose.PDF 文档，了解高级功能！
 
 ## 常见问题解答部分
-1. **PDF 中的 TextBox 字段是什么？**
-   TextBox 字段允许用户直接输入文本，增强交互性和功能性。
 
-2. **我可以自定义 TextBox 字段吗？**
-   是的，您可以设置边框样式、颜色和默认值进行自定义。
+**PDF 中的 TextBox 字段是什么？**  
+TextBox 字段允许用户直接输入文本，增强交互性和功能性。
 
-3. **如何在一个文档中添加多个 TextBox 字段？**
-   根据需要重复创建和添加每个字段的过程。
+**我可以自定义 TextBox 字段吗？**  
+是的，您可以设置边框样式、颜色和默认值进行自定义。
 
-4. **使用 Aspose.PDF for .NET 有哪些限制？**
-   许可限制适用；请与 Aspose 联系以了解商业使用指南。
+**如何在一个文档中添加多个 TextBox 字段？**  
+根据需要重复创建和添加每个字段的过程。
 
-5. **如果出现问题，我可以在哪里找到支持？**
-   访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区和专业支持。
+**使用 Aspose.PDF for .NET 有哪些限制？**  
+许可限制适用；请与 Aspose 联系以了解商业使用指南。
+
+**如果出现问题，我可以在哪里找到支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区和专业支持。
 
 ## 资源
 - **文档：** 详细指南请访问 [Aspose PDF文档](https://reference.aspose.com/pdf/net/)

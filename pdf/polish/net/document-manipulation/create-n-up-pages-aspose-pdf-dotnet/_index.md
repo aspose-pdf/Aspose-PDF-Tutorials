@@ -153,20 +153,20 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Zanurz się głębiej, eksploru
 
 ## Sekcja FAQ
 
-1. **Czym jest układ strony N-Up?**
-   - Metoda układania wielu stron dokumentu PDF w formie siatki na jednej stronie, często stosowana w celu zaoszczędzenia miejsca lub tworzenia dokumentów podsumowujących.
-   
-2. **Czy mogę używać Aspose.PDF z innymi językami programowania?**
-   - Tak, Aspose.PDF obsługuje różne języki, w tym Java i Python.
+**Czym jest układ strony N-Up?**  
+Metoda układania wielu stron dokumentu PDF w formie siatki na jednej stronie, często stosowana w celu zaoszczędzenia miejsca lub tworzenia dokumentów podsumowujących.
 
-3. **Jak rozwiązywać problemy z transmisją strumieniową?**
-   - Upewnij się, że strumienie są otwierane poprawnie, a ścieżki plików są dokładne. Sprawdź uprawnienia plików, jeśli problemy nadal występują.
+**Czy mogę używać Aspose.PDF z innymi językami programowania?**  
+Tak, Aspose.PDF obsługuje różne języki, w tym Java i Python.
 
-4. **Czy istnieje ograniczenie liczby stron w transformacji N-Up?**
-   - Limit ten zależy od ograniczeń pamięci; należy zapewnić efektywną obsługę dużych dokumentów.
+**Jak rozwiązywać problemy z transmisją strumieniową?**  
+Upewnij się, że strumienie są otwierane poprawnie, a ścieżki plików są dokładne. Sprawdź uprawnienia plików, jeśli problemy nadal występują.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**
-   - Odwiedź [Repozytorium Aspose GitHub](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) aby uzyskać przykłady kodu i samouczki.
+**Czy istnieje ograniczenie liczby stron w transformacji N-Up?**  
+Limit ten zależy od ograniczeń pamięci; należy zapewnić efektywną obsługę dużych dokumentów.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**  
+Odwiedź [Repozytorium Aspose GitHub](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) aby uzyskać przykłady kodu i samouczki.
 
 ## Zasoby
 

@@ -171,20 +171,21 @@ PDF에서 텍스트를 추출할 준비가 되셨나요? 이 솔루션을 구현
 ## FAQ 섹션
 
 ### 자주 묻는 질문
-1. **.NET Core 프로젝트에 Aspose.PDF를 어떻게 설치합니까?**
-   - 사용하세요 `.NET CLI` 명령: `dotnet add package Aspose.PDF`.
 
-2. **비밀번호로 보호된 PDF에서 텍스트를 추출할 수 있나요?**
-   - 네, 문서를 로드할 때 비밀번호를 지정하세요. `Document doc = new Document(dataDir, "password");`.
+**.NET Core 프로젝트에 Aspose.PDF를 어떻게 설치합니까?**  
+사용하세요 `.NET CLI` 명령: `dotnet add package Aspose.PDF`.
 
-3. **대용량 문서를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 위에 설명된 모범 사례를 사용하여 문서를 여러 부분으로 처리하고 메모리 사용량을 관리하세요.
+**비밀번호로 보호된 PDF에서 텍스트를 추출할 수 있나요?**  
+네, 문서를 로드할 때 비밀번호를 지정하세요. `Document doc = new Document(dataDir, "password");`.
 
-4. **Aspose.PDF는 .NET Framework와 .NET Core 모두와 호환됩니까?**
-   - 네, .NET Core를 포함한 여러 버전의 .NET Framework를 지원합니다.
+**대용량 문서를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+위에 설명된 모범 사례를 사용하여 문서를 여러 부분으로 처리하고 메모리 사용량을 관리하세요.
 
-5. **PDF에서 텍스트를 추출할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 문제에는 잘못된 레이아웃 인식 및 메모리 과다 사용 등이 있습니다. 이러한 문제는 다중 열 처리를 활성화하고 성능 설정을 최적화하면 완화할 수 있습니다.
+**Aspose.PDF는 .NET Framework와 .NET Core 모두와 호환됩니까?**  
+네, .NET Core를 포함한 여러 버전의 .NET Framework를 지원합니다.
+
+**PDF에서 텍스트를 추출할 때 흔히 발생하는 문제는 무엇입니까?**  
+문제에는 잘못된 레이아웃 인식 및 메모리 과다 사용 등이 있습니다. 이러한 문제는 다중 열 처리를 활성화하고 성능 설정을 최적화하면 완화할 수 있습니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/pdf/net/)

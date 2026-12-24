@@ -150,16 +150,21 @@ A estas alturas, ya debería tener un conocimiento sólido de cómo manipular me
 **Próximos pasos**Intente implementar estas técnicas en sus proyectos y explore funcionalidades más avanzadas a través de la documentación de Aspose.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué son los metadatos XMP?**
-   - La plataforma de metadatos extensible (XMP) permite incorporar información estandarizada en archivos como PDF para una mejor gestión.
-2. **¿Puedo usar Aspose.PDF con .NET Core?**
-   - Sí, Aspose.PDF es compatible con aplicaciones .NET Framework y .NET Core.
-3. **¿Cómo manejo los errores al modificar metadatos?**
-   - Implemente bloques try-catch para administrar excepciones durante las operaciones de archivos.
-4. **¿Existe un límite para los espacios de nombres personalizados en XMP?**
-   - Si bien no existen límites estrictos, asegúrese de que los URI de espacios de nombres sean únicos y significativos para las necesidades de su aplicación.
-5. **¿Qué beneficios ofrece la gestión de metadatos PDF?**
-   - Gestión de documentos mejorada, capacidades de integración mejoradas y flujos de trabajo optimizados dentro de entornos empresariales.
+
+**¿Qué son los metadatos XMP?**  
+La plataforma de metadatos extensible (XMP) permite incorporar información estandarizada en archivos como PDF para una mejor gestión.
+
+**¿Puedo usar Aspose.PDF con .NET Core?**  
+Sí, Aspose.PDF es compatible con aplicaciones .NET Framework y .NET Core.
+
+**¿Cómo manejo los errores al modificar metadatos?**  
+Implemente bloques try-catch para administrar excepciones durante las operaciones de archivos.
+
+**¿Existe un límite para los espacios de nombres personalizados en XMP?**  
+Si bien no existen límites estrictos, asegúrese de que los URI de espacios de nombres sean únicos y significativos para las necesidades de su aplicación.
+
+**¿Qué beneficios ofrece la gestión de metadatos PDF?**  
+Gestión de documentos mejorada, capacidades de integración mejoradas y flujos de trabajo optimizados dentro de entornos empresariales.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

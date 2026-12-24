@@ -116,16 +116,21 @@ Du har nu lärt dig hur du uppdaterar PDF-siddimensioner med Aspose.PDF för .NE
 **Nästa steg:** Överväg att utforska mer avancerade funktioner i Aspose.PDF, som att sammanfoga dokument eller lägga till vattenstämplar, för att förbättra dina applikationer.
 
 ## FAQ-sektion
-1. **Vad är A4-sidans storlek i punkter?**
-   - A4-måtten är 842,4 x 597,6 punkter (bredd x höjd).
-2. **Kan jag uppdatera flera sidor samtidigt med Aspose.PDF?**
-   - Ja, upprepa `PageCollection` att ändra flera sidor.
-3. **Hur hanterar jag stora PDF-filer effektivt i .NET?**
-   - Använd minneseffektiva tekniker och batchbearbetning.
-4. **Vad ska jag göra om mitt körkort snart går ut?**
-   - Förnya din Aspose.PDF-licens för att fortsätta använda alla funktioner utan begränsningar.
-5. **Kan den här metoden användas för andra storlekar än A4?**
-   - Absolut, justera `SetPageSize` parametrar efter behov för olika dimensioner.
+
+**Vad är A4-sidans storlek i punkter?**  
+A4-måtten är 842,4 x 597,6 punkter (bredd x höjd).
+
+**Kan jag uppdatera flera sidor samtidigt med Aspose.PDF?**  
+Ja, upprepa `PageCollection` att ändra flera sidor.
+
+**Hur hanterar jag stora PDF-filer effektivt i .NET?**  
+Använd minneseffektiva tekniker och batchbearbetning.
+
+**Vad ska jag göra om mitt körkort snart går ut?**  
+Förnya din Aspose.PDF-licens för att fortsätta använda alla funktioner utan begränsningar.
+
+**Kan den här metoden användas för andra storlekar än A4?**  
+Absolut, justera `SetPageSize` parametrar efter behov för olika dimensioner.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

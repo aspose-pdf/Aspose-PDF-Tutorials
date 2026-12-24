@@ -146,16 +146,21 @@ Je hebt geleerd hoe je PDF-documenten naar HTML kunt converteren met behulp van 
 - Ontdek de extra functies van Aspose.PDF om de mogelijkheden van uw applicatie uit te breiden.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF?**
-   - Een .NET-bibliotheek voor het maken, verwerken en converteren van PDF-bestanden.
-2. **Kan ik grote PDF-bestanden efficiënt converteren?**
-   - Ja, met streamuitvoer kunt u het geheugengebruik effectiever beheren.
-3. **Hoe ga ik om met lettertypen tijdens de conversie?**
-   - Gebruik `HtmlSaveOptions.FontSavingModes` om het insluiten van lettertypen te beheren.
-4. **Wat moet ik doen als mijn HTML-uitvoer niet correct wordt weergegeven?**
-   - Controleer uw `HtmlSaveOptions` instellingen en zorg dat de paden correct zijn.
-5. **Is Aspose.PDF gratis te gebruiken voor commerciële doeleinden?**
-   - Er is een proefversie beschikbaar. Voor alle functies is een licentie vereist.
+
+**Wat is Aspose.PDF?**  
+Een .NET-bibliotheek voor het maken, verwerken en converteren van PDF-bestanden.
+
+**Kan ik grote PDF-bestanden efficiënt converteren?**  
+Ja, met streamuitvoer kunt u het geheugengebruik effectiever beheren.
+
+**Hoe ga ik om met lettertypen tijdens de conversie?**  
+Gebruik `HtmlSaveOptions.FontSavingModes` om het insluiten van lettertypen te beheren.
+
+**Wat moet ik doen als mijn HTML-uitvoer niet correct wordt weergegeven?**  
+Controleer uw `HtmlSaveOptions` instellingen en zorg dat de paden correct zijn.
+
+**Is Aspose.PDF gratis te gebruiken voor commerciële doeleinden?**  
+Er is een proefversie beschikbaar. Voor alle functies is een licentie vereist.
 
 ## Bronnen
 - [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

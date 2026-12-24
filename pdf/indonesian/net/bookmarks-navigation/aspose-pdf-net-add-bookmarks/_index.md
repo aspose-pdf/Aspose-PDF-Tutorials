@@ -155,20 +155,20 @@ Siap mencoba menambahkan penanda ke PDF Anda sendiri? Cobalah dan lihat hasilnya
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF .NET?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi file PDF secara terprogram menggunakan bahasa .NET seperti C#.
-   
-2. **Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**
-   - Instal paket melalui NuGet atau Package Manager seperti yang dijelaskan di bagian pengaturan.
+**Apa itu Aspose.PDF .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi file PDF secara terprogram menggunakan bahasa .NET seperti C#.
 
-3. **Bisakah saya menambahkan beberapa penanda halaman ke satu dokumen PDF?**
-   - Ya, Anda dapat membuat dan menambahkan beberapa `OutlineItemCollection` objek ke dalam koleksi kerangka dokumen yang sama.
+**Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**  
+Instal paket melalui NuGet atau Package Manager seperti yang dijelaskan di bagian pengaturan.
 
-4. **Apa saja masalah umum saat menambahkan penanda buku?**
-   - Masalah umum mencakup jalur file yang salah dan masalah kompatibilitas versi dengan pustaka Aspose.PDF.
+**Bisakah saya menambahkan beberapa penanda halaman ke satu dokumen PDF?**  
+Ya, Anda dapat membuat dan menambahkan beberapa `OutlineItemCollection` objek ke dalam koleksi kerangka dokumen yang sama.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) atau jelajahi mereka [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan dan panduan tambahan.
+**Apa saja masalah umum saat menambahkan penanda buku?**  
+Masalah umum mencakup jalur file yang salah dan masalah kompatibilitas versi dengan pustaka Aspose.PDF.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) atau jelajahi mereka [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan dan panduan tambahan.
 
 ## Sumber daya
 

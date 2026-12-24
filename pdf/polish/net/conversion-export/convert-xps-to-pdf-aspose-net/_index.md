@@ -118,16 +118,21 @@ Teraz wiesz, jak konwertować pliki XPS do PDF za pomocą Aspose.PDF dla .NET. T
 Gotowy do rozpoczęcia? Eksperymentuj z konwersją różnych typów dokumentów i zobacz, jak Aspose.PDF może ulepszyć Twoje projekty!
 
 ## Sekcja FAQ
-1. **Jaka jest główna korzyść ze stosowania Aspose.PDF dla .NET?**
-   - Zawiera solidną i łatwą w użyciu bibliotekę do konwersji różnych plików, w tym XPS do PDF.
-2. **Czy mogę konwertować duże pliki XPS przy użyciu Aspose.PDF?**
-   - Tak, Aspose.PDF sprawnie obsługuje konwersje dużych dokumentów bez znacznej utraty wydajności.
-3. **Czy istnieje jakiś limit na liczbę konwersji, które mogę wykonać korzystając z bezpłatnego okresu próbnego?**
-   - Bezpłatny okres próbny ma pewne ograniczenia. Warto rozważyć nabycie tymczasowej lub pełnej licencji w celu umożliwienia szerszego korzystania z usługi.
-4. **Jakie są najczęstsze problemy występujące podczas konwersji i jak je rozwiązać?**
-   - Błędy ścieżki, niewystarczające uprawnienia lub nieprawidłowe formaty plików. Upewnij się, że ścieżki są poprawne i dostępne.
-5. **Jak zintegrować Aspose.PDF z istniejącymi aplikacjami .NET?**
-   - Wykonaj kroki instalacji opisane powyżej i użyj interfejsu API, jak pokazano w tym przewodniku.
+
+**Jaka jest główna korzyść ze stosowania Aspose.PDF dla .NET?**  
+Zawiera solidną i łatwą w użyciu bibliotekę do konwersji różnych plików, w tym XPS do PDF.
+
+**Czy mogę konwertować duże pliki XPS przy użyciu Aspose.PDF?**  
+Tak, Aspose.PDF sprawnie obsługuje konwersje dużych dokumentów bez znacznej utraty wydajności.
+
+**Czy istnieje jakiś limit na liczbę konwersji, które mogę wykonać korzystając z bezpłatnego okresu próbnego?**  
+Bezpłatny okres próbny ma pewne ograniczenia. Warto rozważyć nabycie tymczasowej lub pełnej licencji w celu umożliwienia szerszego korzystania z usługi.
+
+**Jakie są najczęstsze problemy występujące podczas konwersji i jak je rozwiązać?**  
+Błędy ścieżki, niewystarczające uprawnienia lub nieprawidłowe formaty plików. Upewnij się, że ścieżki są poprawne i dostępne.
+
+**Jak zintegrować Aspose.PDF z istniejącymi aplikacjami .NET?**  
+Wykonaj kroki instalacji opisane powyżej i użyj interfejsu API, jak pokazano w tym przewodniku.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

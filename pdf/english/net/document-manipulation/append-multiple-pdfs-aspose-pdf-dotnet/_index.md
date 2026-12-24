@@ -146,20 +146,20 @@ Ready to take control of your PDF merging tasks? Try implementing this solution 
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   - A powerful library for creating, editing, and manipulating PDF files within .NET applications.
+**What is Aspose.PDF for .NET?**  
+A powerful library for creating, editing, and manipulating PDF files within .NET applications.
 
-2. **How do I merge PDFs with specific page ranges using Aspose.PDF?**
-   - Use the `Append` method and specify the start and end pages you want to include.
+**How do I merge PDFs with specific page ranges using Aspose.PDF?**  
+Use the `Append` method and specify the start and end pages you want to include.
 
-3. **Can I merge more than two PDF files at once?**
-   - Yes, define additional paths in the `sourceFiles` array as needed.
+**Can I merge more than two PDF files at once?**  
+Yes, define additional paths in the `sourceFiles` array as needed.
 
-4. **What should I do if the merging process fails?**
-   - Check file paths, permissions, and ensure Aspose.PDF is correctly installed and licensed.
+**What should I do if the merging process fails?**  
+Check file paths, permissions, and ensure Aspose.PDF is correctly installed and licensed.
 
-5. **Are there any limitations to the number of PDFs that can be merged?**
-   - The primary limitation is system memory; otherwise, you can merge as many files as needed within practical limits.
+**Are there any limitations to the number of PDFs that can be merged?**  
+The primary limitation is system memory; otherwise, you can merge as many files as needed within practical limits.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

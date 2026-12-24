@@ -150,20 +150,20 @@ Jelajahi lebih jauh dengan mengintegrasikan teknik-teknik ini ke dalam proyek ya
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.PDF untuk .NET di aplikasi web?**
-   - Ya, sepenuhnya kompatibel dengan proyek ASP.NET.
-   
-2. **Bagaimana saya dapat menyesuaikan gaya HTML lebih lanjut?**
-   - Gunakan CSS dalam fragmen HTML Anda untuk opsi gaya tingkat lanjut.
-   
-3. **Apakah ada batasan ukuran berkas PDF yang dapat saya buat?**
-   - Aspose.PDF menangani file besar secara efisien, tetapi selalu menguji dengan volume data yang diharapkan.
+**Dapatkah saya menggunakan Aspose.PDF untuk .NET di aplikasi web?**  
+Ya, sepenuhnya kompatibel dengan proyek ASP.NET.
 
-4. **Bagaimana jika konten HTML saya tidak ditampilkan seperti yang diharapkan?**
-   - Pastikan HTML Anda terbentuk dengan baik dan kompatibel dengan mesin rendering Aspose.PDF.
-   
-5. **Bagaimana cara menangani gambar dalam fragmen HTML saya?**
-   - Sertakan tag gambar dalam HTML, pastikan semua sumber daya dapat diakses saat runtime.
+**Bagaimana saya dapat menyesuaikan gaya HTML lebih lanjut?**  
+Gunakan CSS dalam fragmen HTML Anda untuk opsi gaya tingkat lanjut.
+
+**Apakah ada batasan ukuran berkas PDF yang dapat saya buat?**  
+Aspose.PDF menangani file besar secara efisien, tetapi selalu menguji dengan volume data yang diharapkan.
+
+**Bagaimana jika konten HTML saya tidak ditampilkan seperti yang diharapkan?**  
+Pastikan HTML Anda terbentuk dengan baik dan kompatibel dengan mesin rendering Aspose.PDF.
+
+**Bagaimana cara menangani gambar dalam fragmen HTML saya?**  
+Sertakan tag gambar dalam HTML, pastikan semua sumber daya dapat diakses saat runtime.
 
 ## Sumber daya
 

@@ -173,20 +173,20 @@ Wat is het volgende? Ontdek meer functies in de [Aspose-documentatie](https://re
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Gebruik geheugenefficiënte technieken zoals `MemoryStream` en schaalfactoren voor prestaties optimaliseren.
-   
-2. **Kan ik tekst uit wachtwoordbeveiligde PDF's halen?**
-   - Ja, gebruik de `Document` constructor die een wachtwoordparameter accepteert.
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Gebruik geheugenefficiënte technieken zoals `MemoryStream` en schaalfactoren voor prestaties optimaliseren.
 
-3. **Wat is de beste manier om fouten tijdens het extraheren af te handelen?**
-   - Implementeer try-catch-blokken rond uw extractielogica en registreer gedetailleerde foutmeldingen voor probleemoplossing.
+**Kan ik tekst uit wachtwoordbeveiligde PDF's halen?**  
+Ja, gebruik de `Document` constructor die een wachtwoordparameter accepteert.
 
-4. **Hoe kan ik de nauwkeurigheid van tekstextractie verbeteren?**
-   - Pas schaalfactoren en lettergrootte nauwkeurig aan op basis van de kenmerken van het document.
+**Wat is de beste manier om fouten tijdens het extraheren af te handelen?**  
+Implementeer try-catch-blokken rond uw extractielogica en registreer gedetailleerde foutmeldingen voor probleemoplossing.
 
-5. **Is Aspose.PDF geschikt voor real-time toepassingen?**
-   - Ja, dankzij de geoptimaliseerde prestaties is het uitermate geschikt voor omgevingen met een hoge vraag.
+**Hoe kan ik de nauwkeurigheid van tekstextractie verbeteren?**  
+Pas schaalfactoren en lettergrootte nauwkeurig aan op basis van de kenmerken van het document.
+
+**Is Aspose.PDF geschikt voor real-time toepassingen?**  
+Ja, dankzij de geoptimaliseerde prestaties is het uitermate geschikt voor omgevingen met een hoge vraag.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

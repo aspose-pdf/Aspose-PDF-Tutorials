@@ -113,20 +113,21 @@ Explore más a fondo integrando esta funcionalidad en aplicaciones más grandes 
 **Llamada a la acción**¡Pruebe implementar esta solución en su próximo proyecto y descubra todo el potencial de administrar documentos PDF sin esfuerzo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo dividir un PDF protegido con contraseña?**
-   - Necesitará proporcionar la contraseña correcta al abrir el documento utilizando Aspose.PDF. `Document` clase.
 
-2. **¿Cómo maneja Aspose.PDF archivos grandes de manera eficiente?**
-   - Utiliza técnicas de gestión de memoria eficientes y permite el procesamiento por lotes para un rendimiento óptimo.
+**¿Puedo dividir un PDF protegido con contraseña?**  
+Necesitará proporcionar la contraseña correcta al abrir el documento utilizando Aspose.PDF. `Document` clase.
 
-3. **¿También es posible dividir archivos PDF en .NET Core?**
-   - Sí, Aspose.PDF es compatible con entornos .NET Framework y .NET Core.
+**¿Cómo maneja Aspose.PDF archivos grandes de manera eficiente?**  
+Utiliza técnicas de gestión de memoria eficientes y permite el procesamiento por lotes para un rendimiento óptimo.
 
-4. **¿Puedo personalizar los nombres de los archivos de salida al guardar páginas divididas?**
-   - ¡Por supuesto! Modificar el `newDocument.Save` ruta para incluir cualquier convención de nomenclatura deseada.
+**¿También es posible dividir archivos PDF en .NET Core?**  
+Sí, Aspose.PDF es compatible con entornos .NET Framework y .NET Core.
 
-5. **¿Qué pasa si encuentro un error de "archivo no encontrado" durante el procesamiento?**
-   - Verifique nuevamente las rutas de su directorio y asegúrese de que todos los permisos necesarios estén configurados para leer y escribir archivos.
+**¿Puedo personalizar los nombres de los archivos de salida al guardar páginas divididas?**  
+¡Por supuesto! Modificar el `newDocument.Save` ruta para incluir cualquier convención de nomenclatura deseada.
+
+**¿Qué pasa si encuentro un error de "archivo no encontrado" durante el procesamiento?**  
+Verifique nuevamente las rutas de su directorio y asegúrese de que todos los permisos necesarios estén configurados para leer y escribir archivos.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -144,16 +144,21 @@ To further explore what Aspose.PDF has to offer, consider experimenting with oth
 We encourage you to try out the solution discussed today in your projects and see how it can enhance your document creation processes. Happy coding!
 
 ## FAQ Section
-1. **How do I ensure my tagged PDF is accessible?**
-   - Use meaningful titles, language settings, and structured tags to improve accessibility.
-2. **Can I style multiple text elements within a single paragraph?**
-   - Yes, you can apply different styles to spans of text using `SpanElement`.
-3. **What are common issues when styling text in PDFs?**
-   - Common issues include incorrect color codes or font size units; ensure these parameters follow the correct format.
-4. **Is Aspose.PDF compatible with all .NET versions?**
-   - Yes, it supports a wide range of .NET frameworks and .NET Core.
-5. **Where can I get support if I encounter problems?**
-   - Visit [Aspose’s PDF forum](https://forum.aspose.com/c/pdf/10) for community support or consult the official documentation.
+
+**How do I ensure my tagged PDF is accessible?**  
+Use meaningful titles, language settings, and structured tags to improve accessibility.
+
+**Can I style multiple text elements within a single paragraph?**  
+Yes, you can apply different styles to spans of text using `SpanElement`.
+
+**What are common issues when styling text in PDFs?**  
+Common issues include incorrect color codes or font size units; ensure these parameters follow the correct format.
+
+**Is Aspose.PDF compatible with all .NET versions?**  
+Yes, it supports a wide range of .NET frameworks and .NET Core.
+
+**Where can I get support if I encounter problems?**  
+Visit [Aspose’s PDF forum](https://forum.aspose.com/c/pdf/10) for community support or consult the official documentation.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose's PDF Documentation](https://reference.aspose.com/pdf/net/)

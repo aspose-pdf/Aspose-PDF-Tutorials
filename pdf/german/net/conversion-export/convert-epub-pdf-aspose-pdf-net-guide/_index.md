@@ -142,16 +142,21 @@ Bereit, es auszuprobieren? Implementieren Sie diese Schritte noch heute in Ihrem
 ## FAQ-Bereich
 
 ### Häufige Fragen:
-1. **Was ist der Hauptzweck der Konvertierung von EPUB in PDF?**
-   - Um den Zugriff auf E-Books auf verschiedenen Plattformen zu verbessern, auf denen PDFs weitgehend unterstützt werden.
-2. **Kann ich mit Aspose.PDF mehrere Dateien gleichzeitig konvertieren?**
-   - Ja, Sie können mehrere EPUB-Dateien durchlaufen und dieselbe Konvertierungslogik für die Stapelverarbeitung anwenden.
-3. **Was soll ich tun, wenn bei der Konvertierung ein Fehler auftritt?**
-   - Überprüfen Sie Ihren Ausnahmebehandlungscode, um das spezifische Problem zu verstehen und es entsprechend zu lösen.
-4. **Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.PDF?**
-   - Die kostenlose Testversion kann einige Nutzungseinschränkungen beinhalten. Erwägen Sie daher eine temporäre oder Volllizenz für erweiterte Funktionen.
-5. **Wie kann ich die Konvertierungsleistung in einer .NET-Anwendung optimieren?**
-   - Verwenden Sie effiziente Codierungspraktiken und verwalten Sie die Ressourcen gut, um eine reibungslose Verarbeitung zu gewährleisten.
+
+**Was ist der Hauptzweck der Konvertierung von EPUB in PDF?**  
+Um den Zugriff auf E-Books auf verschiedenen Plattformen zu verbessern, auf denen PDFs weitgehend unterstützt werden.
+
+**Kann ich mit Aspose.PDF mehrere Dateien gleichzeitig konvertieren?**  
+Ja, Sie können mehrere EPUB-Dateien durchlaufen und dieselbe Konvertierungslogik für die Stapelverarbeitung anwenden.
+
+**Was soll ich tun, wenn bei der Konvertierung ein Fehler auftritt?**  
+Überprüfen Sie Ihren Ausnahmebehandlungscode, um das spezifische Problem zu verstehen und es entsprechend zu lösen.
+
+**Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.PDF?**  
+Die kostenlose Testversion kann einige Nutzungseinschränkungen beinhalten. Erwägen Sie daher eine temporäre oder Volllizenz für erweiterte Funktionen.
+
+**Wie kann ich die Konvertierungsleistung in einer .NET-Anwendung optimieren?**  
+Verwenden Sie effiziente Codierungspraktiken und verwalten Sie die Ressourcen gut, um eine reibungslose Verarbeitung zu gewährleisten.
 
 ## Ressourcen
 - **Dokumentation**: Mehr erfahren unter [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/).

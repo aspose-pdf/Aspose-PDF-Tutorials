@@ -139,20 +139,21 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat garis putus-putus dalam 
 - Pertimbangkan untuk mengintegrasikan pembuatan PDF ke dalam aplikasi web atau desktop untuk kasus penggunaan yang lebih luas.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengubah warna garis putus-putus?**
-   - Mengatur `GraphInfo.Color` properti untuk setiap yang valid `Aspose.Pdf.Color`.
 
-2. **Bisakah saya membuat garis putus-putus dengan pola yang lebih rumit?**
-   - Ya, sesuaikan `DashArray` array untuk menentukan pola khusus.
+**Bagaimana cara mengubah warna garis putus-putus?**  
+Mengatur `GraphInfo.Color` properti untuk setiap yang valid `Aspose.Pdf.Color`.
 
-3. **Bagaimana jika dokumen saya tidak tersimpan dengan benar?**
-   - Pastikan jalur berkas Anda benar dan dapat ditulis, dan periksa pengecualian apa pun selama penyimpanan.
+**Bisakah saya membuat garis putus-putus dengan pola yang lebih rumit?**  
+Ya, sesuaikan `DashArray` array untuk menentukan pola khusus.
 
-4. **Apakah Aspose.PDF cocok untuk pembuatan PDF bervolume tinggi?**
-   - Tentu saja! Dirancang untuk performa dan skalabilitas dalam aplikasi perusahaan.
+**Bagaimana jika dokumen saya tidak tersimpan dengan benar?**  
+Pastikan jalur berkas Anda benar dan dapat ditulis, dan periksa pengecualian apa pun selama penyimpanan.
 
-5. **Bagaimana cara menangani masalah perizinan selama pengembangan?**
-   - Gunakan lisensi sementara untuk menguji fitur sepenuhnya tanpa batasan.
+**Apakah Aspose.PDF cocok untuk pembuatan PDF bervolume tinggi?**  
+Tentu saja! Dirancang untuk performa dan skalabilitas dalam aplikasi perusahaan.
+
+**Bagaimana cara menangani masalah perizinan selama pengembangan?**  
+Gunakan lisensi sementara untuk menguji fitur sepenuhnya tanpa batasan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

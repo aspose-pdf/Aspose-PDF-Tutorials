@@ -123,16 +123,21 @@ Gelişmiş işlevsellik için PDF dönüştürme ve düzenleme veya çıkarılan
 Bu kavramları projelerinizde uygulamanızı ve daha fazla potansiyeli ortaya çıkarmak için daha fazla belgeyi incelemenizi öneririz.
 
 ## SSS Bölümü
-1. **Aspose.PDF ile şifrelenmiş PDF'leri nasıl işlerim?**
-   - Kullanın `Document` Metin çıkarılmadan önce sınıfın şifre çözme özellikleri.
-2. **PDF'den metinle birlikte görselleri de çıkarabilir miyim?**
-   - Evet, kullanın `ImagePlacementAbsorber` metin yanında görüntü çıkarmak için.
-3. **Metin çıkarma sırasında biçimlendirme sorunlarıyla karşılaşırsam ne olur?**
-   - Biçimlendirmeyi standartlaştırmak için çıkarıcı ayarlarını düzenleyin veya PDF'leri ön işleyin.
-4. **Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**
-   - Geniş yelpazede .NET framework'lerini destekler, ancak her zaman en son uyumluluk ayrıntılarını kontrol edin.
-5. **Metin çıkarmada yaygın hataları nasıl giderebilirim?**
-   - Hata mesajlarını dikkatlice inceleyin ve çözümler için Aspose'un destek forumlarına başvurun.
+
+**Aspose.PDF ile şifrelenmiş PDF'leri nasıl işlerim?**  
+Kullanın `Document` Metin çıkarılmadan önce sınıfın şifre çözme özellikleri.
+
+**PDF'den metinle birlikte görselleri de çıkarabilir miyim?**  
+Evet, kullanın `ImagePlacementAbsorber` metin yanında görüntü çıkarmak için.
+
+**Metin çıkarma sırasında biçimlendirme sorunlarıyla karşılaşırsam ne olur?**  
+Biçimlendirmeyi standartlaştırmak için çıkarıcı ayarlarını düzenleyin veya PDF'leri ön işleyin.
+
+**Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**  
+Geniş yelpazede .NET framework'lerini destekler, ancak her zaman en son uyumluluk ayrıntılarını kontrol edin.
+
+**Metin çıkarmada yaygın hataları nasıl giderebilirim?**  
+Hata mesajlarını dikkatlice inceleyin ve çözümler için Aspose'un destek forumlarına başvurun.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

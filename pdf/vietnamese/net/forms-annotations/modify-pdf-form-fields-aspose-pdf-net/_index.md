@@ -132,16 +132,22 @@ Bằng cách làm chủ Aspose.PDF .NET để sửa đổi các trường biểu
 
 **Các bước tiếp theo**:Hãy thử tích hợp giải pháp này vào một ứng dụng lớn hơn hoặc khám phá các tính năng bổ sung như hợp nhất tệp PDF hoặc tăng cường bảo mật.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện toàn diện để quản lý các tệp PDF theo chương trình trong môi trường .NET.
-2. **Tôi có thể sử dụng Aspose.PDF trên Linux hoặc macOS không?**
-   - Có, thông qua khả năng tương thích với .NET Core, cho phép phát triển đa nền tảng.
-3. **Tôi phải xử lý lỗi như thế nào khi sửa đổi các trường biểu mẫu?**
-   - Triển khai các khối try-catch để quản lý ngoại lệ và ghi nhật ký lỗi một cách khéo léo để gỡ lỗi.
-4. **Có giới hạn số trường biểu mẫu mà tôi có thể sửa đổi không?**
-   - Không có giới hạn cứng nào; hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
-5. **Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**
-   - Có, miễn là bạn có quyền truy cập vào khóa giải mã hoặc mật khẩu.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện toàn diện để quản lý các tệp PDF theo chương trình trong môi trường .NET.
+
+**Tôi có thể sử dụng Aspose.PDF trên Linux hoặc macOS không?**  
+Có, thông qua khả năng tương thích với .NET Core, cho phép phát triển đa nền tảng.
+
+**Tôi phải xử lý lỗi như thế nào khi sửa đổi các trường biểu mẫu?**  
+Triển khai các khối try-catch để quản lý ngoại lệ và ghi nhật ký lỗi một cách khéo léo để gỡ lỗi.
+
+**Có giới hạn số trường biểu mẫu mà tôi có thể sửa đổi không?**  
+Không có giới hạn cứng nào; hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+
+**Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**  
+Có, miễn là bạn có quyền truy cập vào khóa giải mã hoặc mật khẩu.
+
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Tải xuống Aspose.PDF cho .NET](https://releases.aspose.com/pdf/net/)

@@ -128,16 +128,21 @@ Tutorial ini membekali Anda dengan keterampilan untuk membuat dan mengonfigurasi
 **Langkah Berikutnya**: Jelajahi fitur Aspose.PDF lainnya seperti menggabungkan PDF atau mengekstrak teks untuk meningkatkan kemampuan penanganan dokumen.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF?**
-   - Pustaka yang tangguh untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
-2. **Bagaimana saya dapat menangani berkas PDF besar dengan Aspose.PDF?**
-   - Gunakan pemrosesan potongan dan metode asinkron untuk mengelola penggunaan memori secara efektif.
-3. **Apakah Aspose.PDF kompatibel dengan semua versi .NET?**
-   - Ya, ini mendukung berbagai versi termasuk .NET Framework dan .NET Core.
-4. **Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**
-   - Tentu saja, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan komersial.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) dan jelajahi mereka [forum dukungan](https://forum.aspose.com/c/pdf/10).
+
+**Apa itu Aspose.PDF?**  
+Pustaka yang tangguh untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
+
+**Bagaimana saya dapat menangani berkas PDF besar dengan Aspose.PDF?**  
+Gunakan pemrosesan potongan dan metode asinkron untuk mengelola penggunaan memori secara efektif.
+
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET?**  
+Ya, ini mendukung berbagai versi termasuk .NET Framework dan .NET Core.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**  
+Tentu saja, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan komersial.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) dan jelajahi mereka [forum dukungan](https://forum.aspose.com/c/pdf/10).
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

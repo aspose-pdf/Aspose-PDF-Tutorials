@@ -163,20 +163,20 @@ void ShowProgressOnConsole(PptxSaveOptions.ProgressEventHandlerInfo eventInfo)
 
 ## 常见问题解答部分
 
-1. **如何在 macOS 上安装 Aspose.PDF？**
-   - 使用 .NET Core 并使用兼容的包管理器按照上面概述的安装步骤进行操作。
+**如何在 macOS 上安装 Aspose.PDF？**  
+使用 .NET Core 并使用兼容的包管理器按照上面概述的安装步骤进行操作。
 
-2. **我可以转换受密码保护的 PDF 吗？**
-   - 是的，您可以在文档加载期间提供必要的密码来加载受保护的 PDF。
+**我可以转换受密码保护的 PDF 吗？**  
+是的，您可以在文档加载期间提供必要的密码来加载受保护的 PDF。
 
-3. **是否可以在幻灯片图像模式下调整图像质量？**
-   - 虽然 Aspose.PDF 允许将幻灯片作为图像，但进一步的图像质量调整可能需要使用另一个库或工具进行后期处理。
+**是否可以在幻灯片图像模式下调整图像质量？**  
+虽然 Aspose.PDF 允许将幻灯片作为图像，但进一步的图像质量调整可能需要使用另一个库或工具进行后期处理。
 
-4. **运行 Aspose.PDF 的系统要求是什么？**
-   - 确保您拥有兼容的.NET 环境和足够的内存来处理文档处理任务。
+**运行 Aspose.PDF 的系统要求是什么？**  
+确保您拥有兼容的.NET 环境和足够的内存来处理文档处理任务。
 
-5. **如果遇到问题，如何获得支持？**
-   - 访问 [Aspose 的支持论坛](https://forum.aspose.com/c/pdf/10) 为您面临的任何挑战提供帮助。
+**如果遇到问题，如何获得支持？**  
+访问 [Aspose 的支持论坛](https://forum.aspose.com/c/pdf/10) 为您面临的任何挑战提供帮助。
 
 ## 资源
 - **文档**了解更多详情 [Aspose.PDF .NET文档](https://reference.aspose.com/pdf/net/)

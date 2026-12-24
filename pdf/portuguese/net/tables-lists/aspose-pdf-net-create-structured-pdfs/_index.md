@@ -159,20 +159,20 @@ Pronto para colocar seu conhecimento em prática? Implemente a solução em seus
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal benefício de usar conteúdo marcado em PDFs?**
-   O conteúdo marcado melhora a acessibilidade e o SEO, tornando os documentos mais fáceis de navegar para leitores de tela e mecanismos de busca.
+**Qual é o principal benefício de usar conteúdo marcado em PDFs?**  
+O conteúdo marcado melhora a acessibilidade e o SEO, tornando os documentos mais fáceis de navegar para leitores de tela e mecanismos de busca.
 
-2. **Posso usar o Aspose.PDF para .NET com projetos existentes?**
-   Sim, o Aspose.PDF pode ser facilmente integrado aos seus aplicativos .NET existentes por meio do NuGet ou da instalação direta do pacote.
+**Posso usar o Aspose.PDF para .NET com projetos existentes?**  
+Sim, o Aspose.PDF pode ser facilmente integrado aos seus aplicativos .NET existentes por meio do NuGet ou da instalação direta do pacote.
 
-3. **Existe algum custo associado ao uso do Aspose.PDF?**
-   Um teste gratuito está disponível, mas talvez seja necessário comprar uma licença para uso estendido ou recursos adicionais.
+**Existe algum custo associado ao uso do Aspose.PDF?**  
+Um teste gratuito está disponível, mas talvez seja necessário comprar uma licença para uso estendido ou recursos adicionais.
 
-4. **Como posso garantir que meus PDFs sejam acessíveis?**
-   Use elementos marcados, como seções e cabeçalhos, para criar uma estrutura lógica e definir metadados de acessibilidade, como idioma.
+**Como posso garantir que meus PDFs sejam acessíveis?**  
+Use elementos marcados, como seções e cabeçalhos, para criar uma estrutura lógica e definir metadados de acessibilidade, como idioma.
 
-5. **O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**
-   Sim, com práticas adequadas de gerenciamento de memória, o Aspose.PDF pode processar arquivos grandes com eficiência.
+**O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**  
+Sim, com práticas adequadas de gerenciamento de memória, o Aspose.PDF pode processar arquivos grandes com eficiência.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

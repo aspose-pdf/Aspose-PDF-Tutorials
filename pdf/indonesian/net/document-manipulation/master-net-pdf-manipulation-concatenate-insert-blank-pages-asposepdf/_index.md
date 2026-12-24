@@ -145,20 +145,20 @@ Kami menganjurkan Anda untuk menerapkan solusi ini dalam proyek Anda dan melihat
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF .NET?**
-   - Pustaka lengkap yang memungkinkan pengembang untuk membuat, memodifikasi, mengonversi, dan mencetak dokumen PDF menggunakan C# atau VB.NET.
+**Apa itu Aspose.PDF .NET?**  
+Pustaka lengkap yang memungkinkan pengembang untuk membuat, memodifikasi, mengonversi, dan mencetak dokumen PDF menggunakan C# atau VB.NET.
 
-2. **Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**
-   - Gunakan teknik yang menghemat memori, seperti memproses dalam potongan-potongan dan memanfaatkan metode asinkron.
+**Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**  
+Gunakan teknik yang menghemat memori, seperti memproses dalam potongan-potongan dan memanfaatkan metode asinkron.
 
-3. **Dapatkah saya menggunakan Aspose.PDF tanpa lisensi untuk tujuan komersial?**
-   - Uji coba gratis tersedia, tetapi untuk penggunaan komersial, Anda harus membeli atau mendapatkan lisensi sementara.
+**Dapatkah saya menggunakan Aspose.PDF tanpa lisensi untuk tujuan komersial?**  
+Uji coba gratis tersedia, tetapi untuk penggunaan komersial, Anda harus membeli atau mendapatkan lisensi sementara.
 
-4. **Apakah mungkin untuk menyisipkan beberapa halaman kosong saat menggabungkan PDF?**
-   - Ya, tentukan jalur ke dokumen kosong multi-halaman atau hubungi `Concatenate` metode berurutan dengan file kosong yang berbeda.
+**Apakah mungkin untuk menyisipkan beberapa halaman kosong saat menggabungkan PDF?**  
+Ya, tentukan jalur ke dokumen kosong multi-halaman atau hubungi `Concatenate` metode berurutan dengan file kosong yang berbeda.
 
-5. **Apa sajakah alternatif Aspose.PDF untuk .NET?**
-   - Pustaka seperti iTextSharp dan PdfSharp menawarkan fungsionalitas serupa tetapi mungkin berbeda dalam fitur dan ketentuan lisensi.
+**Apa sajakah alternatif Aspose.PDF untuk .NET?**  
+Pustaka seperti iTextSharp dan PdfSharp menawarkan fungsionalitas serupa tetapi mungkin berbeda dalam fitur dan ketentuan lisensi.
 
 ## Sumber daya
 

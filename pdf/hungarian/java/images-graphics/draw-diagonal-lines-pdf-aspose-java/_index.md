@@ -151,20 +151,21 @@ A PDF-ek létrehozásakor a zökkenőmentes alkalmazásteljesítmény biztosít�
 Megtanultad, hogyan használhatod az Aspose.PDF for Java programot PDF dokumentumok létrehozásához, amelyek átlós vonalakkal húzódnak az egész oldalon. Ez a funkció fokozza a dokumentum vizuális megjelenését és funkcionalitását. Ezután fedezd fel az Aspose.PDF haladóbb funkcióit, vagy integráld ezt a képességet egy nagyobb projektbe, hogy kiaknázd a benne rejlő összes lehetőséget.
 
 ## GYIK szekció
-1. **Használhatom ezt a kódot más alakzatokhoz is?**
-   Igen, az Aspose.PDF különféle rajzobjektumokat támogat, például téglalapokat, ellipsziseket és sokszögeket.
 
-2. **Mi van, ha a soraim nem ölelik át az egész oldalt?**
-   Ellenőrizze a margóbeállításokat, és győződjön meg róla, hogy `Graph` méretek megegyeznek a teljes oldal méretével.
+**Használhatom ezt a kódot más alakzatokhoz is?**  
+Igen, az Aspose.PDF különféle rajzobjektumokat támogat, például téglalapokat, ellipsziseket és sokszögeket.
 
-3. **Hogyan kezeljem a kivételeket ebben a folyamatban?**
-   A kódodat vedd körül try-catch blokkokkal, hogy a lehetséges hibákat szabályosan kezelhesd.
+**Mi van, ha a soraim nem ölelik át az egész oldalt?**  
+Ellenőrizze a margóbeállításokat, és győződjön meg róla, hogy `Graph` méretek megegyeznek a teljes oldal méretével.
 
-4. **Az Aspose.PDF tud görbéket vagy íveket rajzolni?**
-   Igen, órákat biztosít az egyenes vonalakon túlmutató összetett alakzatok rajzolásához.
+**Hogyan kezeljem a kivételeket ebben a folyamatban?**  
+A kódodat vedd körül try-catch blokkokkal, hogy a lehetséges hibákat szabályosan kezelhesd.
 
-5. **Hol találok további példákat az Aspose.PDF használatára?**
-   A [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/) kiterjedt útmutatókat és kódmintákat kínál.
+**Az Aspose.PDF tud görbéket vagy íveket rajzolni?**  
+Igen, órákat biztosít az egyenes vonalakon túlmutató összetett alakzatok rajzolásához.
+
+**Hol találok további példákat az Aspose.PDF használatára?**  
+A [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/) kiterjedt útmutatókat és kódmintákat kínál.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/).

@@ -152,20 +152,20 @@ Et ensuite ? Essayez d'implémenter cette solution dans un scénario réel et e
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet pour ajouter le package.
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet pour ajouter le package.
 
-2. **Puis-je personnaliser les polices dans mon document PDF ?**
-   - Oui, vous pouvez définir des polices spécifiques en utilisant `TextState.Font`.
+**Puis-je personnaliser les polices dans mon document PDF ?**  
+Oui, vous pouvez définir des polices spécifiques en utilisant `TextState.Font`.
 
-3. **Que faire si je rencontre des erreurs lors de la conversion ?**
-   - Vérifiez le chemin de votre fichier texte et assurez-vous que la gestion des exceptions appropriée est implémentée.
+**Que faire si je rencontre des erreurs lors de la conversion ?**  
+Vérifiez le chemin de votre fichier texte et assurez-vous que la gestion des exceptions appropriée est implémentée.
 
-4. **Aspose.PDF .NET est-il adapté aux fichiers volumineux ?**
-   - Absolument ! Utilisez des pratiques efficaces de gestion de la mémoire pour gérer efficacement les documents volumineux.
+**Aspose.PDF .NET est-il adapté aux fichiers volumineux ?**  
+Absolument ! Utilisez des pratiques efficaces de gestion de la mémoire pour gérer efficacement les documents volumineux.
 
-5. **Comment puis-je obtenir un essai gratuit d'Aspose.PDF ?**
-   - Visitez le [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/net/) page pour télécharger et tester des fonctionnalités sans limitations.
+**Comment puis-je obtenir un essai gratuit d'Aspose.PDF ?**  
+Visitez le [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/net/) page pour télécharger et tester des fonctionnalités sans limitations.
 
 ## Ressources
 

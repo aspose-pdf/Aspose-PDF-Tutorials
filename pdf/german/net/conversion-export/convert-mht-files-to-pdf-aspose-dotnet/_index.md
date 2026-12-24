@@ -175,20 +175,20 @@ Bereit zum Ausprobieren? Tauchen Sie ein in den Code und beginnen Sie noch heute
 
 ## FAQ-Bereich
 
-1. **Was ist eine MHT-Datei?**
-   - Eine MHT-Datei ist ein Webarchivformat, das HTML-Inhalte zusammen mit allen zugehörigen Ressourcen (wie Bildern, Skripten) in einer einzigen Datei speichert.
+**Was ist eine MHT-Datei?**  
+Eine MHT-Datei ist ein Webarchivformat, das HTML-Inhalte zusammen mit allen zugehörigen Ressourcen (wie Bildern, Skripten) in einer einzigen Datei speichert.
 
-2. **Wie behebe ich Konvertierungsfehler?**
-   - Überprüfen Sie die korrekten Pfade und stellen Sie sicher, dass die Aspose.PDF-Bibliothek ordnungsgemäß installiert ist. Überprüfen Sie alle Fehlermeldungen auf Hinweise auf mögliche Fehler.
+**Wie behebe ich Konvertierungsfehler?**  
+Überprüfen Sie die korrekten Pfade und stellen Sie sicher, dass die Aspose.PDF-Bibliothek ordnungsgemäß installiert ist. Überprüfen Sie alle Fehlermeldungen auf Hinweise auf mögliche Fehler.
 
-3. **Kann ich mehrere MHT-Dateien gleichzeitig konvertieren?**
-   - Ja, Sie können ein Verzeichnis mit MHT-Dateien durchlaufen und den Konvertierungsprozess auf jede einzelne Datei anwenden.
+**Kann ich mehrere MHT-Dateien gleichzeitig konvertieren?**  
+Ja, Sie können ein Verzeichnis mit MHT-Dateien durchlaufen und den Konvertierungsprozess auf jede einzelne Datei anwenden.
 
-4. **Gibt es eine Begrenzung hinsichtlich der Dateigröße oder Seitenanzahl?**
-   - Aspose.PDF ist robust, aber testen Sie es immer mit Ihrem spezifischen Anwendungsfall, um sicherzustellen, dass die Leistung optimal bleibt.
+**Gibt es eine Begrenzung hinsichtlich der Dateigröße oder Seitenanzahl?**  
+Aspose.PDF ist robust, aber testen Sie es immer mit Ihrem spezifischen Anwendungsfall, um sicherzustellen, dass die Leistung optimal bleibt.
 
-5. **Wie erhalte ich eine kostenlose Testlizenz für Aspose.PDF?**
-   - Besuchen Sie die [Aspose-Downloadseite](https://releases.aspose.com/pdf/net/) und befolgen Sie die Anweisungen zum Erhalt einer Testversion oder einer temporären Lizenz.
+**Wie erhalte ich eine kostenlose Testlizenz für Aspose.PDF?**  
+Besuchen Sie die [Aspose-Downloadseite](https://releases.aspose.com/pdf/net/) und befolgen Sie die Anweisungen zum Erhalt einer Testversion oder einer temporären Lizenz.
 
 ## Ressourcen
 

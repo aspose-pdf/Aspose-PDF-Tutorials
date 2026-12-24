@@ -195,20 +195,20 @@ Trong hướng dẫn này, bạn đã học cách tạo và thao tác văn bản
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có thể thay đổi kiểu phông chữ?**
-   - Sử dụng `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` để thiết lập kiểu phông chữ mới.
+**Làm thế nào để tôi có thể thay đổi kiểu phông chữ?**  
+Sử dụng `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` để thiết lập kiểu phông chữ mới.
 
-2. **Nếu văn bản của tôi không hiển thị chính xác thì sao?**
-   - Đảm bảo rằng tất cả phông chữ cần thiết đều được cài đặt và ứng dụng của bạn có thể truy cập được.
+**Nếu văn bản của tôi không hiển thị chính xác thì sao?**  
+Đảm bảo rằng tất cả phông chữ cần thiết đều được cài đặt và ứng dụng của bạn có thể truy cập được.
 
-3. **Tôi có thể sử dụng Aspose.PDF để xử lý hàng loạt không?**
-   - Có, hãy thiết kế giải pháp của bạn để xử lý nhiều tài liệu một cách hiệu quả bằng cách sử dụng vòng lặp hoặc xử lý song song.
+**Tôi có thể sử dụng Aspose.PDF để xử lý hàng loạt không?**  
+Có, hãy thiết kế giải pháp của bạn để xử lý nhiều tài liệu một cách hiệu quả bằng cách sử dụng vòng lặp hoặc xử lý song song.
 
-4. **Có hỗ trợ nhiều phiên bản PDF khác nhau không?**
-   - Aspose.PDF hỗ trợ nhiều chuẩn PDF khác nhau; đảm bảo khả năng tương thích bằng cách chỉ định phiên bản mong muốn trong quá trình tạo tài liệu nếu cần.
+**Có hỗ trợ nhiều phiên bản PDF khác nhau không?**  
+Aspose.PDF hỗ trợ nhiều chuẩn PDF khác nhau; đảm bảo khả năng tương thích bằng cách chỉ định phiên bản mong muốn trong quá trình tạo tài liệu nếu cần.
 
-5. **Làm thế nào để tôi có thể xin được giấy phép tạm thời?**
-   - Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để nộp đơn xin và xóa bỏ những hạn chế về thử nghiệm.
+**Làm thế nào để tôi có thể xin được giấy phép tạm thời?**  
+Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để nộp đơn xin và xóa bỏ những hạn chế về thử nghiệm.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá tài liệu API toàn diện tại [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).

@@ -145,20 +145,20 @@ Explore mais a fundo experimentando diferentes qualidades de imagem ou integrand
 
 ## Seção de perguntas frequentes
 
-1. **Como altero a qualidade da imagem no Aspose.PDF?**
-   - Usar `setQuality(int)` no seu `ImageStamp` ou `Stamp` objeto com um valor de 0 (mais baixo) a 100 (mais alto).
+**Como altero a qualidade da imagem no Aspose.PDF?**  
+Usar `setQuality(int)` no seu `ImageStamp` ou `Stamp` objeto com um valor de 0 (mais baixo) a 100 (mais alto).
 
-2. **Posso aplicar vários carimbos em uma única página do PDF?**
-   - Sim, você pode adicionar vários carimbos usando os mesmos métodos demonstrados.
+**Posso aplicar vários carimbos em uma única página do PDF?**  
+Sim, você pode adicionar vários carimbos usando os mesmos métodos demonstrados.
 
-3. **E se a qualidade da imagem não mudar após a aplicação do carimbo?**
-   - Garantir a `setQuality()` método é chamado antes de adicionar o carimbo ao seu documento.
+**E se a qualidade da imagem não mudar após a aplicação do carimbo?**  
+Garantir a `setQuality()` método é chamado antes de adicionar o carimbo ao seu documento.
 
-4. **Existe alguma diferença entre as abordagens DOM e Facades em termos de desempenho?**
-   - Ambos são eficientes, mas a escolha depende dos requisitos específicos do projeto e da familiaridade com a API do Aspose.PDF.
+**Existe alguma diferença entre as abordagens DOM e Facades em termos de desempenho?**  
+Ambos são eficientes, mas a escolha depende dos requisitos específicos do projeto e da familiaridade com a API do Aspose.PDF.
 
-5. **Onde posso encontrar mais recursos sobre o Aspose.PDF Java?**
-   - Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/) para guias e exemplos abrangentes.
+**Onde posso encontrar mais recursos sobre o Aspose.PDF Java?**  
+Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação**: [Aspose.PDF para documentos Java](https://reference.aspose.com/pdf/java/)

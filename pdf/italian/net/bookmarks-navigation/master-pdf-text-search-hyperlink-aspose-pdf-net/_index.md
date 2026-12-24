@@ -154,16 +154,21 @@ editor.Close();
 Hai imparato le basi della ricerca di testo e dell'aggiunta di collegamenti ipertestuali nei PDF utilizzando Aspose.PDF per .NET. Queste tecniche migliorano il tuo flusso di lavoro rendendo i documenti più interattivi e le informazioni più accessibili. Per esplorare ulteriormente le funzionalità di Aspose.PDF, approfondisci la sua... [documentazione](https://reference.aspose.com/pdf/net/) oppure sperimenta funzionalità aggiuntive.
 
 ## Sezione FAQ
-1. **Quali sono i requisiti di sistema per utilizzare Aspose.PDF?**
-   - Richiede .NET Core 3.1+ e può essere utilizzato su ambienti Windows, Linux o macOS.
-2. **Posso cercare più modelli contemporaneamente?**
-   - Sì, modifica l'espressione regolare per includere più modelli separati da operatori logici OR (`|`).
-3. **Come posso gestire in modo efficiente i PDF di grandi dimensioni con Aspose.PDF?**
-   - Si consiglia di elaborare i documenti in blocchi più piccoli e di utilizzare pratiche efficienti di gestione della memoria.
-4. **È possibile aggiungere diversi tipi di annotazioni oltre ai collegamenti ipertestuali?**
-   - Certamente, Aspose.PDF supporta vari tipi di annotazione, come note di testo, evidenziazioni e altro ancora.
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/pdf/10) per il supporto della comunità o consultare il loro [documentazione](https://reference.aspose.com/pdf/net/) per una guida dettagliata.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.PDF?**  
+Richiede .NET Core 3.1+ e può essere utilizzato su ambienti Windows, Linux o macOS.
+
+**Posso cercare più modelli contemporaneamente?**  
+Sì, modifica l'espressione regolare per includere più modelli separati da operatori logici OR (`|`).
+
+**Come posso gestire in modo efficiente i PDF di grandi dimensioni con Aspose.PDF?**  
+Si consiglia di elaborare i documenti in blocchi più piccoli e di utilizzare pratiche efficienti di gestione della memoria.
+
+**È possibile aggiungere diversi tipi di annotazioni oltre ai collegamenti ipertestuali?**  
+Certamente, Aspose.PDF supporta vari tipi di annotazione, come note di testo, evidenziazioni e altro ancora.
+
+**Dove posso trovare supporto se riscontro problemi?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/pdf/10) per il supporto della comunità o consultare il loro [documentazione](https://reference.aspose.com/pdf/net/) per una guida dettagliata.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

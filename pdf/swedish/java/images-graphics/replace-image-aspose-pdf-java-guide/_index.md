@@ -135,16 +135,21 @@ När du hanterar stora PDF-filer, överväg dessa tips för att optimera prestan
 Du har lärt dig hur du effektivt ersätter en bild i en PDF med Aspose.PDF för Java. Den här funktionen sparar tid och ansträngning när du uppdaterar dokument. För att utöka dina kunskaper kan du utforska ytterligare funktioner som erbjuds av Aspose.PDF och överväga att integrera den här funktionen i större projekt eller system. Redo att implementera dessa ändringar i ditt arbetsflöde? Testa det!
 
 ## FAQ-sektion
-1. **Kan jag ersätta flera bilder samtidigt med Aspose.PDF för Java?**
-   - Även om biblioteket tillåter att man ersätter en bild per anrop, kan man loopa igenom sidor och platser programmatiskt.
-2. **Vilka filformat stöds för ersättningsbilder?**
-   - Vanliga format som JPEG, PNG, BMP och GIF stöds; kontrollera kompatibiliteten med din PDF-version.
-3. **Är Aspose.PDF gratis att använda?**
-   - Börja med en gratis provperiod, men fullständig åtkomst kräver att du köper en licens eller begär en tillfällig.
-4. **Hur hanterar jag undantag vid avbildningsersättning?**
-   - Använd try-catch-block runt din kod för att hantera potentiella fel som att filen inte hittades eller ogiltiga sidnummer.
-5. **Kan den här funktionen integreras i befintliga Java-applikationer?**
-   - Ja, Aspose.PDF är utformat för enkel integration och kan förbättra alla Java-applikationer som kräver PDF-manipulationer.
+
+**Kan jag ersätta flera bilder samtidigt med Aspose.PDF för Java?**  
+Även om biblioteket tillåter att man ersätter en bild per anrop, kan man loopa igenom sidor och platser programmatiskt.
+
+**Vilka filformat stöds för ersättningsbilder?**  
+Vanliga format som JPEG, PNG, BMP och GIF stöds; kontrollera kompatibiliteten med din PDF-version.
+
+**Är Aspose.PDF gratis att använda?**  
+Börja med en gratis provperiod, men fullständig åtkomst kräver att du köper en licens eller begär en tillfällig.
+
+**Hur hanterar jag undantag vid avbildningsersättning?**  
+Använd try-catch-block runt din kod för att hantera potentiella fel som att filen inte hittades eller ogiltiga sidnummer.
+
+**Kan den här funktionen integreras i befintliga Java-applikationer?**  
+Ja, Aspose.PDF är utformat för enkel integration och kan förbättra alla Java-applikationer som kräver PDF-manipulationer.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF Java-dokumentation](https://reference.aspose.com/pdf/java/)

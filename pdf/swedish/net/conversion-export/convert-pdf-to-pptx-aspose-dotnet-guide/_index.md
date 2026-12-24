@@ -163,20 +163,20 @@ Redo att prova det? Dyk ner i [Aspose.PDF-dokumentation](https://reference.aspos
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF på macOS?**
-   - Använd .NET Core och följ installationsstegen som beskrivs ovan med en kompatibel pakethanterare.
+**Hur installerar jag Aspose.PDF på macOS?**  
+Använd .NET Core och följ installationsstegen som beskrivs ovan med en kompatibel pakethanterare.
 
-2. **Kan jag konvertera lösenordsskyddade PDF-filer?**
-   - Ja, du kan ladda skyddade PDF-filer genom att ange nödvändiga lösenord när dokumentet laddas.
+**Kan jag konvertera lösenordsskyddade PDF-filer?**  
+Ja, du kan ladda skyddade PDF-filer genom att ange nödvändiga lösenord när dokumentet laddas.
 
-3. **Är det möjligt att justera bildkvaliteten i läget "diabilder som bilder"?**
-   - Även om Aspose.PDF tillåter diabilder som bilder, kan ytterligare justeringar av bildkvaliteten kräva efterbehandling med ett annat bibliotek eller verktyg.
+**Är det möjligt att justera bildkvaliteten i läget "diabilder som bilder"?**  
+Även om Aspose.PDF tillåter diabilder som bilder, kan ytterligare justeringar av bildkvaliteten kräva efterbehandling med ett annat bibliotek eller verktyg.
 
-4. **Vilka systemkrav finns det för att köra Aspose.PDF?**
-   - Se till att du har en kompatibel .NET-miljö och tillräckligt med minne för att hantera dokumentbehandlingsuppgifter.
+**Vilka systemkrav finns det för att köra Aspose.PDF?**  
+Se till att du har en kompatibel .NET-miljö och tillräckligt med minne för att hantera dokumentbehandlingsuppgifter.
 
-5. **Hur får jag support om jag stöter på problem?**
-   - Besök [Asposes supportforum](https://forum.aspose.com/c/pdf/10) för hjälp med eventuella utmaningar du möter.
+**Hur får jag support om jag stöter på problem?**  
+Besök [Asposes supportforum](https://forum.aspose.com/c/pdf/10) för hjälp med eventuella utmaningar du möter.
 
 ## Resurser
 - **Dokumentation**Utforska mer information på [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

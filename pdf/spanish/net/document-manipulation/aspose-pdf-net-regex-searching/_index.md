@@ -144,16 +144,20 @@ Ya domina la carga y búsqueda de documentos PDF con Aspose.PDF para .NET. Al in
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos PDF grandes sin quedarme sin memoria?**
-   - Procese los documentos en fragmentos más pequeños y deseche los objetos cuando no sean necesarios.
-2. **¿Puedo buscar texto en varias páginas a la vez?**
-   - Sí, aplique TextFragmentAbsorber a todo el documento en lugar de a una sola página.
-3. **¿Qué pasa si mi patrón de expresión regular no coincide con ningún texto?**
-   - Asegúrese de que su patrón sea correcto e intente simplificarlo para fines de depuración.
-4. **¿Cómo manejo los problemas de licencia con Aspose.PDF?**
-   - Utilice una licencia temporal para pruebas y luego compre una licencia completa para uso en producción.
-5. **¿Aspose.PDF es compatible con todas las versiones .NET?**
-   - Sí, pero verifique siempre la compatibilidad con la configuración de su proyecto específico.
+**¿Cómo puedo manejar archivos PDF grandes sin quedarme sin memoria?**  
+Procese los documentos en fragmentos más pequeños y deseche los objetos cuando no sean necesarios.
+
+**¿Puedo buscar texto en varias páginas a la vez?**  
+Sí, aplique TextFragmentAbsorber a todo el documento en lugar de a una sola página.
+
+**¿Qué pasa si mi patrón de expresión regular no coincide con ningún texto?**  
+Asegúrese de que su patrón sea correcto e intente simplificarlo para fines de depuración.
+
+**¿Cómo manejo los problemas de licencia con Aspose.PDF?**  
+Utilice una licencia temporal para pruebas y luego compre una licencia completa para uso en producción.
+
+**¿Aspose.PDF es compatible con todas las versiones .NET?**  
+Sí, pero verifique siempre la compatibilidad con la configuración de su proyecto específico.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

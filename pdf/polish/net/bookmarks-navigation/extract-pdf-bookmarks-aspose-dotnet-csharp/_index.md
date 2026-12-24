@@ -134,16 +134,21 @@ Teraz wiesz, jak wyodrębnić zakładki z plików PDF za pomocą Aspose.PDF dla 
 Poznaj inne funkcje pakietu Aspose.PDF, takie jak edycja lub dodawanie zakładek, i rozważ integrację swojego rozwiązania z większymi systemami w celu usprawnienia automatyzacji przepływu pracy.
 
 ## Sekcja FAQ
-1. **Czym jest zakładka w pliku PDF?**
-   - Zakładka pełni funkcję interaktywnego łącza do określonych sekcji dokumentu PDF.
-2. **Czy mogę wyodrębnić zakładki z zaszyfrowanych plików PDF?**
-   - Tak, ale będziesz potrzebować odpowiednich uprawnień lub klucza deszyfrującego.
-3. **Jak poradzić sobie z błędami podczas ekstrakcji?**
-   - Zaimplementuj bloki try-catch i sprawdź dokumentację Aspose.PDF pod kątem kodów błędów i technik ich obsługi.
-4. **Czy można modyfikować istniejące zakładki?**
-   - Oczywiście! Użyj `EditBookmark` metody dostępne w klasie PdfBookmarkEditor.
-5. **Czy Aspose.PDF obsługuje przetwarzanie wsadowe wielu plików PDF?**
-   - Tak, można przeglądać katalog plików i stosować logikę wyodrębniania do każdego dokumentu.
+
+**Czym jest zakładka w pliku PDF?**  
+Zakładka pełni funkcję interaktywnego łącza do określonych sekcji dokumentu PDF.
+
+**Czy mogę wyodrębnić zakładki z zaszyfrowanych plików PDF?**  
+Tak, ale będziesz potrzebować odpowiednich uprawnień lub klucza deszyfrującego.
+
+**Jak poradzić sobie z błędami podczas ekstrakcji?**  
+Zaimplementuj bloki try-catch i sprawdź dokumentację Aspose.PDF pod kątem kodów błędów i technik ich obsługi.
+
+**Czy można modyfikować istniejące zakładki?**  
+Oczywiście! Użyj `EditBookmark` metody dostępne w klasie PdfBookmarkEditor.
+
+**Czy Aspose.PDF obsługuje przetwarzanie wsadowe wielu plików PDF?**  
+Tak, można przeglądać katalog plików i stosować logikę wyodrębniania do każdego dokumentu.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

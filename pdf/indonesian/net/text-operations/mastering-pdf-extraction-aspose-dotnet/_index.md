@@ -206,20 +206,20 @@ Anda kini telah menguasai cara mengekstrak teks dan gambar dari PDF menggunakan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani PDF yang dilindungi kata sandi?**
-   - Mengatur `Password` milik `PdfExtractor` objek sebelum ekstraksi.
+**Bagaimana cara menangani PDF yang dilindungi kata sandi?**  
+Mengatur `Password` milik `PdfExtractor` objek sebelum ekstraksi.
 
-2. **Bisakah saya mengekstrak teks dari PDF yang dienkripsi?**
-   - Ya, berikan kata sandi yang benar untuk mengakses konten.
+**Bisakah saya mengekstrak teks dari PDF yang dienkripsi?**  
+Ya, berikan kata sandi yang benar untuk mengakses konten.
 
-3. **Format apa saja yang dapat digunakan untuk menyimpan gambar?**
-   - Gunakan format gambar yang berbeda seperti PNG atau BMP dengan mengubah parameter di `GetNextImage`.
+**Format apa saja yang dapat digunakan untuk menyimpan gambar?**  
+Gunakan format gambar yang berbeda seperti PNG atau BMP dengan mengubah parameter di `GetNextImage`.
 
-4. **Bagaimana cara mengelola berkas besar secara efisien?**
-   - Memanfaatkan aliran dan mengoptimalkan PDF sebelum diproses.
+**Bagaimana cara mengelola berkas besar secara efisien?**  
+Memanfaatkan aliran dan mengoptimalkan PDF sebelum diproses.
 
-5. **Apakah Aspose.PDF kompatibel dengan semua versi .NET?**
-   - Ya, ini mendukung berbagai macam kerangka kerja .NET.
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET?**  
+Ya, ini mendukung berbagai macam kerangka kerja .NET.
 
 ## Sumber daya
 

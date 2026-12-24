@@ -123,20 +123,20 @@ Sonraki adımlar? Farklı yapılandırmaları deneyin ve bu özelliği projeleri
 
 ## SSS Bölümü
 
-1. **Lisansımı bir dosyadan yükledikten sonra aktif olduğunu nasıl doğrularım?** 
-   Lisansın başarıyla ayarlandığını doğrulamak için uygulama günlüklerini kontrol edin veya kodunuzda hata ayıklama ifadeleri kullanın.
+**Lisansımı bir dosyadan yükledikten sonra aktif olduğunu nasıl doğrularım?**  
+Lisansın başarıyla ayarlandığını doğrulamak için uygulama günlüklerini kontrol edin veya kodunuzda hata ayıklama ifadeleri kullanın.
 
-2. **Kullanıcı girdisine göre birden fazla lisansı dinamik olarak yükleyebilir miyim?**
-   Evet, ayarlayın `LICENSE_PATH` Çalışma zamanında ihtiyaç halinde farklı lisanslar arasında geçiş yapmak için değişken.
+**Kullanıcı girdisine göre birden fazla lisansı dinamik olarak yükleyebilir miyim?**  
+Evet, ayarlayın `LICENSE_PATH` Çalışma zamanında ihtiyaç halinde farklı lisanslar arasında geçiş yapmak için değişken.
 
-3. **Lisans dosyam bozulursa veya erişilemezse ne olur?**
-   Sorun çözülene kadar uygulama sınırlı işlevselliğe sahip deneme moduna geri dönecektir.
+**Lisans dosyam bozulursa veya erişilemezse ne olur?**  
+Sorun çözülene kadar uygulama sınırlı işlevselliğe sahip deneme moduna geri dönecektir.
 
-4. **Birden fazla sunucuda lisans güncellemelerini otomatikleştirmek mümkün müdür?**
-   Evet, betik dağıtım araçları güncellenmiş lisans dosyalarının altyapınız genelinde etkili bir şekilde dağıtılmasına yardımcı olabilir.
+**Birden fazla sunucuda lisans güncellemelerini otomatikleştirmek mümkün müdür?**  
+Evet, betik dağıtım araçları güncellenmiş lisans dosyalarının altyapınız genelinde etkili bir şekilde dağıtılmasına yardımcı olabilir.
 
-5. **Değerlendirme amaçlı geçici lisansı nasıl alabilirim?**
-   Aspose'un web sitesini ziyaret edin ve doğrudan lisanslama sayfasından geçici lisans başvurusunda bulunun.
+**Değerlendirme amaçlı geçici lisansı nasıl alabilirim?**  
+Aspose'un web sitesini ziyaret edin ve doğrudan lisanslama sayfasından geçici lisans başvurusunda bulunun.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -157,16 +157,20 @@ Dieses Tutorial führte Sie durch die Konvertierung von PDF-Seiten in BMP-Bilder
 
 ## FAQ-Bereich
 
-1. **Kann ich Farb-PDFs in Graustufen-BMP-Bilder konvertieren?**
-   - Ja, passen Sie die Bildeinstellungen innerhalb `BmpDevice` um die Graustufenausgabe einzustellen.
-2. **Gibt es eine Begrenzung für die Anzahl der Seiten, die ich gleichzeitig konvertieren kann?**
-   - Es gibt keine inhärente Begrenzung. Bedenken Sie jedoch die Auswirkungen auf die Leistung bei großen Dokumenten.
-3. **Kann Aspose.PDF verschlüsselte PDFs verarbeiten?**
-   - Ja, aber entsperren Sie das Dokument zuerst mit dem entsprechenden Passwort.
-4. **Wie gehe ich mit mehrseitigen PDFs in der Stapelverarbeitung um?**
-   - Verwenden Sie Schleifen oder iterieren Sie über eine Sammlung von Dateien für Stapelkonvertierungen.
-5. **Welche häufigen Probleme treten bei der BMP-Konvertierung auf und wie können sie gelöst werden?**
-   - Häufige Probleme sind falsche Dateipfade, unzureichende Berechtigungen und falsche Auflösungseinstellungen. Überprüfen Sie die Konfigurationen, um diese Fehler zu beheben.
+**Kann ich Farb-PDFs in Graustufen-BMP-Bilder konvertieren?**  
+Ja, passen Sie die Bildeinstellungen innerhalb `BmpDevice` um die Graustufenausgabe einzustellen.
+
+**Gibt es eine Begrenzung für die Anzahl der Seiten, die ich gleichzeitig konvertieren kann?**  
+Es gibt keine inhärente Begrenzung. Bedenken Sie jedoch die Auswirkungen auf die Leistung bei großen Dokumenten.
+
+**Kann Aspose.PDF verschlüsselte PDFs verarbeiten?**  
+Ja, aber entsperren Sie das Dokument zuerst mit dem entsprechenden Passwort.
+
+**Wie gehe ich mit mehrseitigen PDFs in der Stapelverarbeitung um?**  
+Verwenden Sie Schleifen oder iterieren Sie über eine Sammlung von Dateien für Stapelkonvertierungen.
+
+**Welche häufigen Probleme treten bei der BMP-Konvertierung auf und wie können sie gelöst werden?**  
+Häufige Probleme sind falsche Dateipfade, unzureichende Berechtigungen und falsche Auflösungseinstellungen. Überprüfen Sie die Konfigurationen, um diese Fehler zu beheben.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

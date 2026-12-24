@@ -159,16 +159,20 @@ We moedigen u aan om deze technieken in uw projecten te implementeren en de uitg
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.PDF zonder licentie gebruiken?**
-   - Ja, maar er zijn beperkingen aan de functionaliteit.
-2. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Overweeg om de verwerking in delen uit te voeren of asynchrone methoden te gebruiken om het geheugen en de prestaties te beheren.
-3. **Wat als de tekst niet op de opgegeven pagina wordt gevonden?**
-   - Controleer de zoekterm en zorg ervoor dat deze op de pagina voorkomt. Pas uw logica indien nodig aan.
-4. **Is Aspose.PDF compatibel met alle versies van .NET?**
-   - Ja, het ondersteunt een breed scala aan .NET-versies, waaronder Framework 4.6.1+ en .NET Core/5+/6+.
-5. **Hoe kan ik problemen met tekstzoeken oplossen?**
-   - Controleer of uw zoekterm correct is en zorg dat speciale tekens en coderingen correct worden verwerkt.
+**Kan ik Aspose.PDF zonder licentie gebruiken?**  
+Ja, maar er zijn beperkingen aan de functionaliteit.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Overweeg om de verwerking in delen uit te voeren of asynchrone methoden te gebruiken om het geheugen en de prestaties te beheren.
+
+**Wat als de tekst niet op de opgegeven pagina wordt gevonden?**  
+Controleer de zoekterm en zorg ervoor dat deze op de pagina voorkomt. Pas uw logica indien nodig aan.
+
+**Is Aspose.PDF compatibel met alle versies van .NET?**  
+Ja, het ondersteunt een breed scala aan .NET-versies, waaronder Framework 4.6.1+ en .NET Core/5+/6+.
+
+**Hoe kan ik problemen met tekstzoeken oplossen?**  
+Controleer of uw zoekterm correct is en zorg dat speciale tekens en coderingen correct worden verwerkt.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

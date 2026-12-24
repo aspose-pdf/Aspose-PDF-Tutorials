@@ -123,16 +123,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie PDF-Tabellen mit Aspose.PDF für 
 Sind Sie bereit, Ihre PDF-Kenntnisse zu verbessern? Setzen Sie diese Techniken noch heute in Ihren Projekten ein!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen Datensätzen in einer PDF-Tabelle um?**
-   - Erwägen Sie, die Daten in Blöcke aufzuteilen und diese iterativ zu verarbeiten, um die Leistung aufrechtzuerhalten.
-2. **Kann Aspose.PDF die Textgröße innerhalb von Zellen dynamisch anpassen?**
-   - Ja, durch die Einstellung `AutoFitRows = true` auf Ihrem `Table` Objekt.
-3. **Ist es möglich, Zellen in einer PDF-Tabelle zusammenzuführen?**
-   - Absolut! Nutzen Sie die `Row.Cells.Merge()` Methode, um benachbarte Zellen nach Bedarf zu kombinieren.
-4. **Was soll ich tun, wenn meine Tabelle nicht auf eine Seite passt?**
-   - Passen Sie die Spaltenbreiten an oder teilen Sie die Tabelle auf mehrere Seiten auf, indem Sie auf den nachfolgenden Seiten neue Tabellen hinzufügen.
-5. **Wo finde ich zusätzliche Dokumentation und Support zu Aspose.PDF?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und nutzen Sie deren [Support-Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
+
+**Wie gehe ich mit großen Datensätzen in einer PDF-Tabelle um?**  
+Erwägen Sie, die Daten in Blöcke aufzuteilen und diese iterativ zu verarbeiten, um die Leistung aufrechtzuerhalten.
+
+**Kann Aspose.PDF die Textgröße innerhalb von Zellen dynamisch anpassen?**  
+Ja, durch die Einstellung `AutoFitRows = true` auf Ihrem `Table` Objekt.
+
+**Ist es möglich, Zellen in einer PDF-Tabelle zusammenzuführen?**  
+Absolut! Nutzen Sie die `Row.Cells.Merge()` Methode, um benachbarte Zellen nach Bedarf zu kombinieren.
+
+**Was soll ich tun, wenn meine Tabelle nicht auf eine Seite passt?**  
+Passen Sie die Spaltenbreiten an oder teilen Sie die Tabelle auf mehrere Seiten auf, indem Sie auf den nachfolgenden Seiten neue Tabellen hinzufügen.
+
+**Wo finde ich zusätzliche Dokumentation und Support zu Aspose.PDF?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und nutzen Sie deren [Support-Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
 
 ## Ressourcen
 - **Dokumentation**: https://reference.aspose.com/pdf/net/

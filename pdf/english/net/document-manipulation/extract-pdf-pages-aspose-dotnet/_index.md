@@ -159,20 +159,20 @@ In this tutorial, you've learned how to extract specific pages from a PDF using 
 
 ## FAQ Section
 
-1. **Can I extract non-sequential pages using Aspose.PDF?**
-   - Yes, you can specify multiple page ranges using a single call by modifying the `Extract` method parameters accordingly.
-   
-2. **How do I handle large PDF files with Aspose.PDF?**
-   - Monitor memory usage and consider splitting processing into smaller tasks to optimize performance.
+**Can I extract non-sequential pages using Aspose.PDF?**  
+Yes, you can specify multiple page ranges using a single call by modifying the `Extract` method parameters accordingly.
 
-3. **Is there any free support available for Aspose.PDF users?**
-   - Yes, you can access community forums and the [official support page](https://forum.aspose.com/c/pdf/10) for assistance.
+**How do I handle large PDF files with Aspose.PDF?**  
+Monitor memory usage and consider splitting processing into smaller tasks to optimize performance.
 
-4. **What are some alternatives to Aspose.PDF for .NET?**
-   - Consider libraries like iTextSharp or PDFsharp if you're looking for free or open-source options, although they might not offer all the features of Aspose.PDF.
+**Is there any free support available for Aspose.PDF users?**  
+Yes, you can access community forums and the [official support page](https://forum.aspose.com/c/pdf/10) for assistance.
 
-5. **Can I extract pages from password-protected PDFs?**
-   - Yes, Aspose.PDF supports extracting pages from encrypted documents; just ensure you have the correct decryption key or password available.
+**What are some alternatives to Aspose.PDF for .NET?**  
+Consider libraries like iTextSharp or PDFsharp if you're looking for free or open-source options, although they might not offer all the features of Aspose.PDF.
+
+**Can I extract pages from password-protected PDFs?**  
+Yes, Aspose.PDF supports extracting pages from encrypted documents; just ensure you have the correct decryption key or password available.
 
 ## Resources
 

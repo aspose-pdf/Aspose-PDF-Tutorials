@@ -169,16 +169,21 @@ Aspose.PDF for Java를 사용하여 태그가 지정된 PDF를 만들고 구성�
 다음 단계로는 Aspose.PDF의 고급 기능을 시험해 보거나 더 큰 프로젝트에 통합하는 것이 포함됩니다. 더 깊이 이해하려면 추가 자료와 포럼을 살펴보세요.
 
 ## FAQ 섹션
-1. **태그가 지정된 PDF란 무엇입니까?**
-   - 태그가 지정된 PDF에는 화면 판독기의 접근성을 높이는 데 도움이 되는 구조화된 정보가 포함되어 있습니다.
-2. **임시 Aspose.PDF 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/) 임시 면허를 신청합니다.
-3. **Aspose.PDF를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose.PDF는 .NET 및 C++에서 사용할 수 있습니다. 자세한 내용은 해당 문서를 참조하세요.
-4. **Aspose.PDF를 사용하면 어떤 이점이 있나요?**
-   - 접근성과 사용 편의성에 초점을 맞춰 강력한 PDF 조작 기능을 제공합니다.
-5. **Java에서 Aspose.PDF 관련 문제를 해결하려면 어떻게 해야 하나요?**
-   - 활용하다 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 지원 및 문제 해결 팁을 받으세요.
+
+**태그가 지정된 PDF란 무엇입니까?**  
+태그가 지정된 PDF에는 화면 판독기의 접근성을 높이는 데 도움이 되는 구조화된 정보가 포함되어 있습니다.
+
+**임시 Aspose.PDF 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/) 임시 면허를 신청합니다.
+
+**Aspose.PDF를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose.PDF는 .NET 및 C++에서 사용할 수 있습니다. 자세한 내용은 해당 문서를 참조하세요.
+
+**Aspose.PDF를 사용하면 어떤 이점이 있나요?**  
+접근성과 사용 편의성에 초점을 맞춰 강력한 PDF 조작 기능을 제공합니다.
+
+**Java에서 Aspose.PDF 관련 문제를 해결하려면 어떻게 해야 하나요?**  
+활용하다 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 지원 및 문제 해결 팁을 받으세요.
 
 ## 자원
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose PDF 문서](https://reference.aspose.com/pdf/java/)

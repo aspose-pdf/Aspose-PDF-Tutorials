@@ -131,16 +131,21 @@ Convertir des PDF en XML avec Aspose.PDF pour .NET est un moyen efficace d'explo
 **Appel à l'action**:Implémentez cette solution dès aujourd’hui et améliorez vos capacités de traitement de documents !
 
 ## Section FAQ
-1. **Puis-je convertir des PDF sans acheter de licence ?**
-   - Oui, vous pouvez utiliser la version d'essai gratuite à des fins de test.
-2. **Quelles sont les limites de l’essai gratuit ?**
-   - L'essai gratuit peut comporter des filigranes sur les fichiers de sortie et des restrictions d'utilisation après 30 jours.
-3. **Est-il possible de convertir par lots plusieurs fichiers PDF à la fois ?**
-   - Bien que ce guide se concentre sur la conversion de fichiers uniques, vous pouvez parcourir un répertoire de fichiers PDF pour un traitement par lots.
-4. **Puis-je personnaliser la structure XML pendant la conversion ?**
-   - Le `MobiXml` le format est prédéfini ; cependant, vous pouvez manipuler le XML résultant après la conversion pour l'adapter à vos besoins.
-5. **Que dois-je faire si mon fichier XML converti semble corrompu ?**
-   - Assurez-vous que vos fichiers PDF d'entrée ne sont pas cryptés ou corrompus et vérifiez les éventuelles exceptions générées lors de la conversion.
+
+**Puis-je convertir des PDF sans acheter de licence ?**  
+Oui, vous pouvez utiliser la version d'essai gratuite à des fins de test.
+
+**Quelles sont les limites de l’essai gratuit ?**  
+L'essai gratuit peut comporter des filigranes sur les fichiers de sortie et des restrictions d'utilisation après 30 jours.
+
+**Est-il possible de convertir par lots plusieurs fichiers PDF à la fois ?**  
+Bien que ce guide se concentre sur la conversion de fichiers uniques, vous pouvez parcourir un répertoire de fichiers PDF pour un traitement par lots.
+
+**Puis-je personnaliser la structure XML pendant la conversion ?**  
+Le `MobiXml` le format est prédéfini ; cependant, vous pouvez manipuler le XML résultant après la conversion pour l'adapter à vos besoins.
+
+**Que dois-je faire si mon fichier XML converti semble corrompu ?**  
+Assurez-vous que vos fichiers PDF d'entrée ne sont pas cryptés ou corrompus et vérifiez les éventuelles exceptions générées lors de la conversion.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

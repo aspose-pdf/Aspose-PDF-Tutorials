@@ -128,16 +128,21 @@ By following this guide, you've learned how to create and configure PDF tables w
 Ready to take your PDF handling skills to the next level? Try implementing these techniques in your projects today!
 
 ## FAQ Section
-1. **How do I handle large datasets in a PDF table?**
-   - Consider breaking the data into chunks and processing them iteratively to maintain performance.
-2. **Can Aspose.PDF dynamically adjust text size within cells?**
-   - Yes, by setting `AutoFitRows = true` on your `Table` object.
-3. **Is it possible to merge cells in a PDF table?**
-   - Absolutely! Use the `Row.Cells.Merge()` method to combine adjacent cells as needed.
-4. **What should I do if my table isn't fitting on one page?**
-   - Adjust column widths or split the table across multiple pages by adding new tables on subsequent pages.
-5. **Where can I find additional Aspose.PDF documentation and support?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides, and use their [Support Forum](https://forum.aspose.com/c/pdf/10) for assistance.
+
+**How do I handle large datasets in a PDF table?**  
+Consider breaking the data into chunks and processing them iteratively to maintain performance.
+
+**Can Aspose.PDF dynamically adjust text size within cells?**  
+Yes, by setting `AutoFitRows = true` on your `Table` object.
+
+**Is it possible to merge cells in a PDF table?**  
+Absolutely! Use the `Row.Cells.Merge()` method to combine adjacent cells as needed.
+
+**What should I do if my table isn't fitting on one page?**  
+Adjust column widths or split the table across multiple pages by adding new tables on subsequent pages.
+
+**Where can I find additional Aspose.PDF documentation and support?**  
+Visit [Aspose Documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides, and use their [Support Forum](https://forum.aspose.com/c/pdf/10) for assistance.
 
 ## Resources
 - **Documentation**: https://reference.aspose.com/pdf/net/

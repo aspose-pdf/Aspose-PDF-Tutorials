@@ -186,20 +186,20 @@ Explore further functionalities in Aspose.PDF by reviewing the [official documen
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF for .NET?**
-   - Use NuGet Package Manager or .NET CLI as described in the prerequisites section.
-   
-2. **Can I convert color PDFs to grayscale TIFFs?**
-   - Yes, by adjusting `TiffSettings` and using appropriate converters.
+**How do I install Aspose.PDF for .NET?**  
+Use NuGet Package Manager or .NET CLI as described in the prerequisites section.
 
-3. **What are common issues with PDF to TIFF conversion?**
-   - Ensure proper licensing and resource disposal to avoid runtime errors.
+**Can I convert color PDFs to grayscale TIFFs?**  
+Yes, by adjusting `TiffSettings` and using appropriate converters.
 
-4. **How do I handle large files during conversion?**
-   - Consider chunking the file or optimizing memory usage via Aspose.PDF settings.
+**What are common issues with PDF to TIFF conversion?**  
+Ensure proper licensing and resource disposal to avoid runtime errors.
 
-5. **Where can I find more resources on using Aspose.PDF for .NET?**
-   - Visit [Aspose's official documentation](https://reference.aspose.com/pdf/net/) and support forums for additional help.
+**How do I handle large files during conversion?**  
+Consider chunking the file or optimizing memory usage via Aspose.PDF settings.
+
+**Where can I find more resources on using Aspose.PDF for .NET?**  
+Visit [Aspose's official documentation](https://reference.aspose.com/pdf/net/) and support forums for additional help.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/).

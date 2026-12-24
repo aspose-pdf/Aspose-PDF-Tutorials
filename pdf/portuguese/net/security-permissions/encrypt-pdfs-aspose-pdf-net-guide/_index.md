@@ -158,16 +158,21 @@ Neste tutorial, você aprendeu a criptografar arquivos PDF usando o Aspose.PDF p
 Pronto para dar o próximo passo? Experimente implementar esses recursos em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como defino um nível de permissão personalizado em um PDF criptografado?**
-   - Usar `DocumentPrivilege` para especificar diferentes níveis de acesso, como imprimir ou modificar conteúdo.
-2. **Posso criptografar vários PDFs de uma vez?**
-   - Sim, você pode percorrer os diretórios e aplicar o processo de criptografia a cada arquivo.
-3. **E se meu aplicativo travar durante a criptografia?**
-   - Implemente o tratamento de erros para gerenciar exceções com elegância e garantir a integridade dos dados.
-4. **O Aspose.PDF suporta outros algoritmos de criptografia?**
-   - Atualmente, ele suporta criptografia AES de 256 bits para PDFs em aplicativos .NET.
-5. **Como posso testar o PDF criptografado sem usar uma senha?**
-   - Use uma senha temporária de usuário ou proprietário para verificar se as permissões e o acesso ao conteúdo funcionam conforme o esperado.
+
+**Como defino um nível de permissão personalizado em um PDF criptografado?**  
+Usar `DocumentPrivilege` para especificar diferentes níveis de acesso, como imprimir ou modificar conteúdo.
+
+**Posso criptografar vários PDFs de uma vez?**  
+Sim, você pode percorrer os diretórios e aplicar o processo de criptografia a cada arquivo.
+
+**E se meu aplicativo travar durante a criptografia?**  
+Implemente o tratamento de erros para gerenciar exceções com elegância e garantir a integridade dos dados.
+
+**O Aspose.PDF suporta outros algoritmos de criptografia?**  
+Atualmente, ele suporta criptografia AES de 256 bits para PDFs em aplicativos .NET.
+
+**Como posso testar o PDF criptografado sem usar uma senha?**  
+Use uma senha temporária de usuário ou proprietário para verificar se as permissões e o acesso ao conteúdo funcionam conforme o esperado.
 
 ## Recursos
 - **Documentação**: Explorar [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -156,20 +156,20 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những kỹ thuật này v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo văn bản vẫn có thể tìm kiếm được khi bị ẩn?**
-   - Đặt `Invisible` tài sản của một `TextFragment`, nhưng giữ nó trong một `Paragraph`.
+**Làm thế nào để đảm bảo văn bản vẫn có thể tìm kiếm được khi bị ẩn?**  
+Đặt `Invisible` tài sản của một `TextFragment`, nhưng giữ nó trong một `Paragraph`.
 
-2. **Tôi có thể ẩn toàn bộ trang thay vì ẩn từng đoạn văn bản cụ thể không?**
-   - Sử dụng cài đặt hiển thị trên các đối tượng trang, nhưng hãy thận trọng vì điều này ảnh hưởng đến toàn bộ nội dung.
+**Tôi có thể ẩn toàn bộ trang thay vì ẩn từng đoạn văn bản cụ thể không?**  
+Sử dụng cài đặt hiển thị trên các đối tượng trang, nhưng hãy thận trọng vì điều này ảnh hưởng đến toàn bộ nội dung.
 
-3. **Một số lỗi thường gặp khi sử dụng TextFragmentAbsorber là gì?**
-   - Đảm bảo tài liệu được tải đúng cách và đường dẫn được chỉ định chính xác.
+**Một số lỗi thường gặp khi sử dụng TextFragmentAbsorber là gì?**  
+Đảm bảo tài liệu được tải đúng cách và đường dẫn được chỉ định chính xác.
 
-4. **Có thể chuyển đổi trạng thái tàng hình một cách linh hoạt không?**
-   - Vâng, bạn có thể thay đổi `Invisible` thuộc tính khi chạy dựa trên logic ứng dụng của bạn.
+**Có thể chuyển đổi trạng thái tàng hình một cách linh hoạt không?**  
+Vâng, bạn có thể thay đổi `Invisible` thuộc tính khi chạy dựa trên logic ứng dụng của bạn.
 
-5. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Sử dụng luồng cho các hoạt động của tệp và tối ưu hóa bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Sử dụng luồng cho các hoạt động của tệp và tối ưu hóa bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
 
 ## Tài nguyên
 Để biết thêm thông tin và hỗ trợ:

@@ -190,20 +190,20 @@ Redo att ta dina kunskaper vidare? Experimentera med olika konfigurationer eller
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.PDF för .NET?**
-   - Det låter utvecklare skapa, modifiera och konvertera PDF-filer programmatiskt i .NET-applikationer.
-   
-2. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, en gratis provperiod med begränsade funktioner är tillgänglig. Du kan också begära en tillfällig licens.
+**Vad är den primära användningen av Aspose.PDF för .NET?**  
+Det låter utvecklare skapa, modifiera och konvertera PDF-filer programmatiskt i .NET-applikationer.
 
-3. **Hur tar jag bort flera fält samtidigt?**
-   - Samtal `RemoveField` metoden iterativt för varje fält du vill ta bort.
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, en gratis provperiod med begränsade funktioner är tillgänglig. Du kan också begära en tillfällig licens.
 
-4. **Vad händer om jag stöter på fel när jag binder eller sparar PDF-filer?**
-   - Se till att filsökvägarna är korrekta och kontrollera systemets behörigheter. Se Asposes dokumentation för felsökningstips.
+**Hur tar jag bort flera fält samtidigt?**  
+Samtal `RemoveField` metoden iterativt för varje fält du vill ta bort.
 
-5. **Kan Aspose.PDF hantera stora filer effektivt?**
-   - Ja, den är optimerad för att hantera stora dokument, men övervaka alltid prestanda och resursanvändning.
+**Vad händer om jag stöter på fel när jag binder eller sparar PDF-filer?**  
+Se till att filsökvägarna är korrekta och kontrollera systemets behörigheter. Se Asposes dokumentation för felsökningstips.
+
+**Kan Aspose.PDF hantera stora filer effektivt?**  
+Ja, den är optimerad för att hantera stora dokument, men övervaka alltid prestanda och resursanvändning.
 
 ## Resurser
 

@@ -163,16 +163,21 @@ pdfDocument.Save("Exceldata_toPdf_table.pdf");
 - 嘗試將此功能整合到更大的應用程式或工作流程中。
 
 ## 常見問題部分
-1. **我可以自訂單元格邊框和顏色嗎？**
-   - 是的，你可以使用 `BorderInfo` 設定邊框屬性並為每個儲存格使用顏色設定。
-2. **如果我的 Excel 檔案有多個工作表怎麼辦？**
-   - 您需要透過更改索引來指定要匯出的工作表 `workbook。Worksheets`.
-3. **如何有效處理大型資料集？**
-   - 考慮批量處理資料並使用非同步方法處理大文件。
-4. **這種方法可以與Web應用程式整合嗎？**
-   - 是的，Aspose.PDF 可用於桌面和 Web 應用程序，包括 ASP.NET 專案。
-5. **在哪裡可以找到更多 Aspose.PDF 使用範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 以獲得全面的指南和範例。
+
+**我可以自訂單元格邊框和顏色嗎？**  
+是的，你可以使用 `BorderInfo` 設定邊框屬性並為每個儲存格使用顏色設定。
+
+**如果我的 Excel 檔案有多個工作表怎麼辦？**  
+您需要透過更改索引來指定要匯出的工作表 `workbook。Worksheets`.
+
+**如何有效處理大型資料集？**  
+考慮批量處理資料並使用非同步方法處理大文件。
+
+**這種方法可以與Web應用程式整合嗎？**  
+是的，Aspose.PDF 可用於桌面和 Web 應用程序，包括 ASP.NET 專案。
+
+**在哪裡可以找到更多 Aspose.PDF 使用範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件**： [Aspose PDF .NET 文檔](https://reference.aspose.com/pdf/net/)

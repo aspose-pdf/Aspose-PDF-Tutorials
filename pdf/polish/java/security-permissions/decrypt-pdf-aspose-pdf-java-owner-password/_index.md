@@ -157,16 +157,20 @@ Poznaj dodatkowe funkcje biblioteki Aspose.PDF lub rozważ integrację tego rozw
 
 ## Sekcja FAQ
 
-1. **Jak poradzić sobie z nieprawidłowymi hasłami w kodzie?**
-   - Wdrożenie obsługi wyjątków wokół `Document` konstruktor do zarządzania `IncorrectPasswordException`.
-2. **Czy mogę odszyfrować pliki PDF bez podawania hasła za pomocą Aspose.PDF?**
-   - Tak, jeśli plik PDF nie jest zaszyfrowany lub nie jest już dostępny.
-3. **Co zrobić, jeśli odszyfrowanie nie powiedzie się z powodu uszkodzenia pliku?**
-   - Przed ponowną próbą odszyfrowania sprawdź integralność plików PDF i upewnij się, że nie są uszkodzone.
-4. **Czy istnieje możliwość odszyfrowywania wielu plików PDF w procesie wsadowym?**
-   - Tak, można przejrzeć zbiór plików PDF i zastosować sekwencyjnie tę samą logikę deszyfrowania.
-5. **Jak mogę wydajnie przetwarzać obszerną dokumentację?**
-   - Rozważ zastosowanie technik przetwarzania równoległego i zoptymalizuj ustawienia środowiska Java, aby zwiększyć wydajność.
+**Jak poradzić sobie z nieprawidłowymi hasłami w kodzie?**  
+Wdrożenie obsługi wyjątków wokół `Document` konstruktor do zarządzania `IncorrectPasswordException`.
+
+**Czy mogę odszyfrować pliki PDF bez podawania hasła za pomocą Aspose.PDF?**  
+Tak, jeśli plik PDF nie jest zaszyfrowany lub nie jest już dostępny.
+
+**Co zrobić, jeśli odszyfrowanie nie powiedzie się z powodu uszkodzenia pliku?**  
+Przed ponowną próbą odszyfrowania sprawdź integralność plików PDF i upewnij się, że nie są uszkodzone.
+
+**Czy istnieje możliwość odszyfrowywania wielu plików PDF w procesie wsadowym?**  
+Tak, można przejrzeć zbiór plików PDF i zastosować sekwencyjnie tę samą logikę deszyfrowania.
+
+**Jak mogę wydajnie przetwarzać obszerną dokumentację?**  
+Rozważ zastosowanie technik przetwarzania równoległego i zoptymalizuj ustawienia środowiska Java, aby zwiększyć wydajność.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)

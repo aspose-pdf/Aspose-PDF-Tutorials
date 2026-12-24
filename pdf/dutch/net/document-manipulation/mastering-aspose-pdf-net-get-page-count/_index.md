@@ -152,16 +152,21 @@ In deze tutorial heb je geleerd hoe je pagina's in een PDF-document kunt tellen 
 - Experimenteer door de code aan te passen, zodat u verschillende soorten inhoud in uw documenten kunt verwerken.
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor .NET gebruikt?**
-   - Het is een uitgebreide bibliotheek waarmee ontwikkelaars programmatisch PDF-bestanden kunnen maken, bewerken en manipuleren.
-2. **Hoe installeer ik Aspose.PDF op mijn computer?**
-   - U kunt het installeren via NuGet Package Manager met behulp van de opdracht `Install-Package Aspose.PDF`.
-3. **Heb ik een licentie nodig voor Aspose.PDF?**
-   - Er is een gratis proefversie beschikbaar, maar voor productiegebruik zonder beperkingen moet u een tijdelijke licentie aanschaffen of aanvragen.
-4. **Kan ik pagina's tellen in een bestaand PDF-document?**
-   - Ja, laad het document eenvoudig met `Document doc = new Document("yourfile.pdf");` en krijg dan het aantal pagina's met `doc.Pages.Count`.
-5. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.PDF voor .NET?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste licentie-instellingen, versieverschillen en fouten in het bestandspad.
+
+**Waarvoor wordt Aspose.PDF voor .NET gebruikt?**  
+Het is een uitgebreide bibliotheek waarmee ontwikkelaars programmatisch PDF-bestanden kunnen maken, bewerken en manipuleren.
+
+**Hoe installeer ik Aspose.PDF op mijn computer?**  
+U kunt het installeren via NuGet Package Manager met behulp van de opdracht `Install-Package Aspose.PDF`.
+
+**Heb ik een licentie nodig voor Aspose.PDF?**  
+Er is een gratis proefversie beschikbaar, maar voor productiegebruik zonder beperkingen moet u een tijdelijke licentie aanschaffen of aanvragen.
+
+**Kan ik pagina's tellen in een bestaand PDF-document?**  
+Ja, laad het document eenvoudig met `Document doc = new Document("yourfile.pdf");` en krijg dan het aantal pagina's met `doc.Pages.Count`.
+
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.PDF voor .NET?**  
+Veelvoorkomende problemen zijn onder andere onjuiste licentie-instellingen, versieverschillen en fouten in het bestandspad.
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/)

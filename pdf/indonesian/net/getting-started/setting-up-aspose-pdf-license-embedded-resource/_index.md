@@ -158,16 +158,20 @@ Anda kini telah menguasai pengaturan lisensi sumber daya tertanam untuk Aspose.P
 
 ## Bagian FAQ
 
-1. **Bagaimana jika berkas lisensi saya tidak dikenali?**
-   - Pastikan tertanam dengan benar dan jalurnya akurat.
-2. **Dapatkah saya menggunakan lisensi uji coba untuk produksi?**
-   - Tidak, beli lisensi komersial untuk penggunaan produksi.
-3. **Bagaimana cara memecahkan masalah perizinan?**
-   - Periksa konsistensi namespace proyek Anda dan pastikan sumber dayanya diatur ke "Sumber Daya Tertanam".
-4. **Apakah ada dukungan jika saya mengalami masalah?**
-   - Ya, kunjungi forum dukungan Aspose atau hubungi layanan pelanggan mereka.
-5. **Bisakah saya menanamkan beberapa lisensi dalam satu aplikasi?**
-   - Anda dapat mengelola berkas lisensi yang berbeda untuk berbagai komponen, namun biasanya satu berkas lisensi per komponen sudah cukup.
+**Bagaimana jika berkas lisensi saya tidak dikenali?**  
+Pastikan tertanam dengan benar dan jalurnya akurat.
+
+**Dapatkah saya menggunakan lisensi uji coba untuk produksi?**  
+Tidak, beli lisensi komersial untuk penggunaan produksi.
+
+**Bagaimana cara memecahkan masalah perizinan?**  
+Periksa konsistensi namespace proyek Anda dan pastikan sumber dayanya diatur ke "Sumber Daya Tertanam".
+
+**Apakah ada dukungan jika saya mengalami masalah?**  
+Ya, kunjungi forum dukungan Aspose atau hubungi layanan pelanggan mereka.
+
+**Bisakah saya menanamkan beberapa lisensi dalam satu aplikasi?**  
+Anda dapat mengelola berkas lisensi yang berbeda untuk berbagai komponen, namun biasanya satu berkas lisensi per komponen sudah cukup.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

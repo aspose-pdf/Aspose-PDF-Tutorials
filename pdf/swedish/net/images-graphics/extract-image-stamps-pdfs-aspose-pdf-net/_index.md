@@ -148,20 +148,20 @@ För att utforska Aspose.PDFs möjligheter ytterligare, överväg att dyka ner i
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett kraftfullt bibliotek som möjliggör avancerad PDF-hantering i .NET-applikationer.
+**Vad är Aspose.PDF för .NET?**  
+Ett kraftfullt bibliotek som möjliggör avancerad PDF-hantering i .NET-applikationer.
 
-2. **Kan jag använda Aspose.PDF på Linux?**
-   - Ja, Aspose.PDF stöder .NET Core, vilket gör det kompatibelt med Linux-miljöer.
+**Kan jag använda Aspose.PDF på Linux?**  
+Ja, Aspose.PDF stöder .NET Core, vilket gör det kompatibelt med Linux-miljöer.
 
-3. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Använd minneseffektiva metoder och batchbearbetning för att hantera resursanvändningen effektivt.
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd minneseffektiva metoder och batchbearbetning för att hantera resursanvändningen effektivt.
 
-4. **Finns det stöd för extrahering av stämplar från flera sidor?**
-   - Ja, iterera över varje sida med hjälp av `GetStamps` för att extrahera stämplar från flera sidor.
+**Finns det stöd för extrahering av stämplar från flera sidor?**  
+Ja, iterera över varje sida med hjälp av `GetStamps` för att extrahera stämplar från flera sidor.
 
-5. **vilka format kan de extraherade bilderna sparas?**
-   - Aspose.PDF stöder olika bildformat som JPEG, PNG och BMP.
+**vilka format kan de extraherade bilderna sparas?**  
+Aspose.PDF stöder olika bildformat som JPEG, PNG och BMP.
 
 ## Resurser
 

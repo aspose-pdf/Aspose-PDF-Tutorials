@@ -176,11 +176,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u effectief FreeText-annotat
 Klaar om het uit te proberen? Implementeer deze stappen vandaag nog in uw project!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor .NET gebruikt?** Het is een krachtige bibliotheek waarmee u programmatisch PDF-bestanden kunt maken, bewerken en manipuleren.
-2. **Kan ik alle pagina's van een PDF-document in één keer annoteren?** Ja, je kunt itereren door `pdfDocument.Pages` om aantekeningen aan meerdere pagina's toe te voegen.
-3. **Hoe verwijder ik een aantekening uit een PDF?** Krijg toegang tot de specifieke annotatie via de index en gebruik de `Annotations.Delete(index)` methode.
-4. **Zijn er beperkingen voor tekststijlen bij FreeTextAnnotations?** U kunt het lettertype, de grootte en de kleur aanpassen, maar u moet zich houden aan de door Aspose.PDF ondersteunde formaten.
-5. **Wat moet ik doen als er fouten optreden bij het opslaan van het document?** Zorg ervoor dat alle paden juist zijn en dat u schrijfrechten hebt voor de uitvoermap.
+
+**Waarvoor wordt Aspose.PDF voor .NET gebruikt?**  
+Het is een krachtige bibliotheek waarmee u programmatisch PDF-bestanden kunt maken, bewerken en manipuleren.
+
+**Kan ik alle pagina's van een PDF-document in één keer annoteren?**  
+Ja, je kunt itereren door `pdfDocument.Pages` om aantekeningen aan meerdere pagina's toe te voegen.
+
+**Hoe verwijder ik een aantekening uit een PDF?**  
+Krijg toegang tot de specifieke annotatie via de index en gebruik de `Annotations.Delete(index)` methode.
+
+**Zijn er beperkingen voor tekststijlen bij FreeTextAnnotations?**  
+U kunt het lettertype, de grootte en de kleur aanpassen, maar u moet zich houden aan de door Aspose.PDF ondersteunde formaten.
+
+**Wat moet ik doen als er fouten optreden bij het opslaan van het document?**  
+Zorg ervoor dat alle paden juist zijn en dat u schrijfrechten hebt voor de uitvoermap.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

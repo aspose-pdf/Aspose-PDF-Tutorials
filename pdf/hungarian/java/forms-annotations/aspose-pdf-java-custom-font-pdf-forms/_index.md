@@ -138,16 +138,21 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be és állíthatsz 
 Készen állsz a továbblépésre? Merülj el az alábbi forrásokban, vagy csatlakozz közösségi beszélgetéseinkhez!
 
 ## GYIK szekció
-1. **Mi van, ha a betűtípusom nem szerepel a tárházban?**
-   - Győződjön meg arról, hogy a betűtípus telepítve van a rendszerén, vagy használjon egy másik elérhető betűtípust.
-2. **Módosíthatom a betűtípusokat több mezőben egyszerre?**
-   - Igen, menj végig az űrlapmezőkön, és alkalmazz mindegyikre hasonló beállításokat.
-3. **Ingyenesen használható az Aspose.PDF Java-ban?**
-   - Próbaverzió érhető el; azonban a vízjelek nélküli teljes funkcionalitáshoz licenc szükséges.
-4. **Hogyan kezeljem a PDF-szerkesztés során fellépő hibákat?**
-   - Implementáljon try-catch blokkokat a kivételek és a naplóhibák szabályos kezeléséhez.
-5. **Működhet ez a módszer más, az Aspose.PDF által támogatott programozási nyelvekkel?**
-   - Igen, hasonló funkciók érhetők el az Aspose.PDF .NET, C++ és más nyelvi verzióiban.
+
+**Mi van, ha a betűtípusom nem szerepel a tárházban?**  
+Győződjön meg arról, hogy a betűtípus telepítve van a rendszerén, vagy használjon egy másik elérhető betűtípust.
+
+**Módosíthatom a betűtípusokat több mezőben egyszerre?**  
+Igen, menj végig az űrlapmezőkön, és alkalmazz mindegyikre hasonló beállításokat.
+
+**Ingyenesen használható az Aspose.PDF Java-ban?**  
+Próbaverzió érhető el; azonban a vízjelek nélküli teljes funkcionalitáshoz licenc szükséges.
+
+**Hogyan kezeljem a PDF-szerkesztés során fellépő hibákat?**  
+Implementáljon try-catch blokkokat a kivételek és a naplóhibák szabályos kezeléséhez.
+
+**Működhet ez a módszer más, az Aspose.PDF által támogatott programozási nyelvekkel?**  
+Igen, hasonló funkciók érhetők el az Aspose.PDF .NET, C++ és más nyelvi verzióiban.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

@@ -138,16 +138,21 @@ Teraz masz jasne zrozumienie, jak konwertować strony PDF do EMF za pomocą Aspo
 Eksperymentuj z różnymi konfiguracjami i poznaj dodatkowe funkcjonalności oferowane przez Aspose.PDF, aby w pełni wykorzystać jego możliwości w swoich aplikacjach.
 
 ## Sekcja FAQ
-1. **Czy mogę konwertować strony PDF do formatów innych niż EMF?**
-   - Tak, Aspose.PDF obsługuje wiele formatów obrazów, takich jak PNG, JPEG, BMP itp.
-2. **Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**
-   - Jest kompatybilny z różnymi wersjami .NET; upewnij się, że Twoje środowisko spełnia te specyfikacje.
-3. **Jak mogę wydajnie obsługiwać duże pliki PDF?**
-   - Przetwarzaj strony w blokach i efektywnie zarządzaj pamięcią, aby zapobiegać przeciążeniom.
-4. **Czy można dostosować rozdzielczość obrazów wyjściowych?**
-   - Oczywiście, możesz dostosować ustawienia DPI w `Resolution` obiekt w razie potrzeby.
-5. **Gdzie mogę znaleźć więcej materiałów na temat funkcjonalności Aspose.PDF?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
+**Czy mogę konwertować strony PDF do formatów innych niż EMF?**  
+Tak, Aspose.PDF obsługuje wiele formatów obrazów, takich jak PNG, JPEG, BMP itp.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**  
+Jest kompatybilny z różnymi wersjami .NET; upewnij się, że Twoje środowisko spełnia te specyfikacje.
+
+**Jak mogę wydajnie obsługiwać duże pliki PDF?**  
+Przetwarzaj strony w blokach i efektywnie zarządzaj pamięcią, aby zapobiegać przeciążeniom.
+
+**Czy można dostosować rozdzielczość obrazów wyjściowych?**  
+Oczywiście, możesz dostosować ustawienia DPI w `Resolution` obiekt w razie potrzeby.
+
+**Gdzie mogę znaleźć więcej materiałów na temat funkcjonalności Aspose.PDF?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose PDF .NET Referencja](https://reference.aspose.com/pdf/net/)

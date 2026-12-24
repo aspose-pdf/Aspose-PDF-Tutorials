@@ -134,16 +134,21 @@ Vous savez maintenant comment enrichir vos documents PDF avec des en-têtes dyna
 Pour une exploration plus approfondie, vous pouvez expérimenter différents éléments d'en-tête ou intégrer ces techniques à des applications plus vastes. Pour toute question ou besoin d'aide, n'hésitez pas à nous contacter via [Forum d'assistance d'Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Section FAQ
-1. **Comment ajouter plus de lignes au tableau dans l'en-tête ?**
-   - Utilisez simplement `tab1.Rows.Add()` et configurez chaque ligne selon vos besoins.
-2. **Puis-je modifier la taille de la police du texte dans l'en-tête ?**
-   - Oui, modifiez le `Font` propriété sous `DefaultCellTextState`.
-3. **Que faire si mon image ne s'affiche pas correctement ?**
-   - Assurez-vous que le chemin est correct et vérifiez que le format de fichier est pris en charge par Aspose.PDF.
-4. **Comment gérer plusieurs colonnes dans un tableau d'en-tête ?**
-   - Définissez des largeurs de colonnes appropriées à l'aide de `tab1.ColumnWidths` et gérer les étendues de cellules avec `ColSpan`.
-5. **Cette méthode peut-elle être appliquée à des documents PDF existants ?**
-   - Oui, vous pouvez charger un document existant en utilisant `Aspose.Pdf.Document()` et modifier ses en-têtes.
+
+**Comment ajouter plus de lignes au tableau dans l'en-tête ?**  
+Utilisez simplement `tab1.Rows.Add()` et configurez chaque ligne selon vos besoins.
+
+**Puis-je modifier la taille de la police du texte dans l'en-tête ?**  
+Oui, modifiez le `Font` propriété sous `DefaultCellTextState`.
+
+**Que faire si mon image ne s'affiche pas correctement ?**  
+Assurez-vous que le chemin est correct et vérifiez que le format de fichier est pris en charge par Aspose.PDF.
+
+**Comment gérer plusieurs colonnes dans un tableau d'en-tête ?**  
+Définissez des largeurs de colonnes appropriées à l'aide de `tab1.ColumnWidths` et gérer les étendues de cellules avec `ColSpan`.
+
+**Cette méthode peut-elle être appliquée à des documents PDF existants ?**  
+Oui, vous pouvez charger un document existant en utilisant `Aspose.Pdf.Document()` et modifier ses en-têtes.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

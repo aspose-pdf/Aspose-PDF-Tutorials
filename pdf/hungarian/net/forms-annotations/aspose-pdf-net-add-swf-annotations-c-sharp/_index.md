@@ -203,20 +203,20 @@ Készen állsz, hogy PDF-készségeidet a következő szintre emeld? Kezdd el al
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**  
-   Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását és kezelését .NET alkalmazásokban.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását és kezelését .NET alkalmazásokban.
 
-2. **Használhatom az Aspose.PDF-et Windows szerveren?**  
-   Igen, teljesen kompatibilis bármely .NET által támogatott környezettel.
+**Használhatom az Aspose.PDF-et Windows szerveren?**  
+Igen, teljesen kompatibilis bármely .NET által támogatott környezettel.
 
-3. **Hogyan adhatok hozzá különböző típusú megjegyzéseket az SWF-en kívül?**  
-   Fedezze fel a `Annotations` névtér különféle annotációs osztályokhoz, mint például `TextAnnotation`, `LinkAnnotation`, stb.
+**Hogyan adhatok hozzá különböző típusú megjegyzéseket az SWF-en kívül?**  
+Fedezze fel a `Annotations` névtér különféle annotációs osztályokhoz, mint például `TextAnnotation`, `LinkAnnotation`, stb.
 
-4. **Milyen gyakori problémák merülnek fel a megjegyzések hozzáadásakor?**  
-   A futásidejű hibák elkerülése érdekében győződjön meg arról, hogy a fájlelérési utak és a dokumentumok állapota (betöltött, módosított) helyes.
+**Milyen gyakori problémák merülnek fel a megjegyzések hozzáadásakor?**  
+A futásidejű hibák elkerülése érdekében győződjön meg arról, hogy a fájlelérési utak és a dokumentumok állapota (betöltött, módosított) helyes.
 
-5. **Van-e elérhető támogatás, ha problémákba ütközöm?**  
-   Igen, részletes dokumentáció és támogató közösségi fórum áll rendelkezésre segítségnyújtás céljából.
+**Van-e elérhető támogatás, ha problémákba ütközöm?**  
+Igen, részletes dokumentáció és támogató közösségi fórum áll rendelkezésre segítségnyújtás céljából.
 
 ## Erőforrás
 

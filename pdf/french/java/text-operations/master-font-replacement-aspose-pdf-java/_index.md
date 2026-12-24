@@ -153,11 +153,21 @@ Vous savez désormais utiliser Aspose.PDF pour Java pour charger et remplacer le
 Essayez d'implémenter cette solution dans vos projets et découvrez les fonctionnalités supplémentaires offertes par Aspose.PDF. Pour toute question ou besoin d'assistance, n'hésitez pas à nous contacter via le [Forums Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.PDF pour Java avec des versions plus anciennes du JDK ?** Bien que les nouvelles fonctionnalités puissent nécessiter des JDK récents, Aspose.PDF prend en charge plusieurs versions. Vérifiez toujours la compatibilité.
-2. **Comment gérer les problèmes de licence pendant le développement ?** Utilisez la licence d'essai gratuite pour tester temporairement toutes les fonctionnalités sans limitations.
-3. **Que faire si le remplacement de police ne fonctionne pas pour tous les fragments de texte ?** Assurez-vous que vos critères de recherche sont dans `TextFragmentAbsorber` sont corrects et que les polices existent dans le référentiel de votre système.
-4. **Aspose.PDF est-il adapté au traitement de documents à grande échelle ?** Oui, avec une configuration et une gestion de la mémoire appropriées, il peut gérer efficacement des opérations de documents étendues.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.PDF pour Java ?** Visitez le [documentation officielle](https://reference.aspose.com/pdf/java/) et explorez des exemples de code pour des informations supplémentaires.
+
+**Puis-je utiliser Aspose.PDF pour Java avec des versions plus anciennes du JDK ?**  
+Bien que les nouvelles fonctionnalités puissent nécessiter des JDK récents, Aspose.PDF prend en charge plusieurs versions. Vérifiez toujours la compatibilité.
+
+**Comment gérer les problèmes de licence pendant le développement ?**  
+Utilisez la licence d'essai gratuite pour tester temporairement toutes les fonctionnalités sans limitations.
+
+**Que faire si le remplacement de police ne fonctionne pas pour tous les fragments de texte ?**  
+Assurez-vous que vos critères de recherche sont dans `TextFragmentAbsorber` sont corrects et que les polices existent dans le référentiel de votre système.
+
+**Aspose.PDF est-il adapté au traitement de documents à grande échelle ?**  
+Oui, avec une configuration et une gestion de la mémoire appropriées, il peut gérer efficacement des opérations de documents étendues.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.PDF pour Java ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/pdf/java/) et explorez des exemples de code pour des informations supplémentaires.
 
 ## Ressources
 - **Documentation:** [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java/)

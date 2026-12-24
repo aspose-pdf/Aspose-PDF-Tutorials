@@ -180,16 +180,21 @@ Başlıkları, alternatif metni ve düzen niteliklerini ayarlayarak PDF belgeler
 Bu geliştirmeleri çeşitli belge türlerinde uygulamayı deneyin ve Aspose.PDF for .NET ile form doldurma veya şifreleme gibi ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF'yi nasıl yüklerim?**  
-   Yukarıda açıklandığı gibi NuGet, CLI veya Paket Yöneticisi aracılığıyla kurulum yapın.
-2. **PDF'lerde alternatif metin nedir?**  
-   Ekran okuyucuların kullanımına yardımcı olmak amacıyla hazırlanmış, görselleri açıklayan bir metindir.
-3. **Aspose.PDF'yi belgelerin toplu işlenmesinde kullanabilir miyim?**  
-   Evet, dizinler arasında dolaşarak birden fazla dosyayı işleyebilirsiniz.
-4. **Sınırlayıcı kutular belge düzenini nasıl etkiler?**  
-   Bir sayfadaki öğelerin mekansal özelliklerini ve konumlarını tanımlarlar.
-5. **Ya PDF'im etiketlemeyi desteklemiyorsa?**  
-   Aspose.PDF, daha iyi erişilebilirlik için mevcut belgelere etiket eklenmesine olanak tanır.
+
+**Aspose.PDF'yi nasıl yüklerim?**  
+Yukarıda açıklandığı gibi NuGet, CLI veya Paket Yöneticisi aracılığıyla kurulum yapın.
+
+**PDF'lerde alternatif metin nedir?**  
+Ekran okuyucuların kullanımına yardımcı olmak amacıyla hazırlanmış, görselleri açıklayan bir metindir.
+
+**Aspose.PDF'yi belgelerin toplu işlenmesinde kullanabilir miyim?**  
+Evet, dizinler arasında dolaşarak birden fazla dosyayı işleyebilirsiniz.
+
+**Sınırlayıcı kutular belge düzenini nasıl etkiler?**  
+Bir sayfadaki öğelerin mekansal özelliklerini ve konumlarını tanımlarlar.
+
+**Ya PDF'im etiketlemeyi desteklemiyorsa?**  
+Aspose.PDF, daha iyi erişilebilirlik için mevcut belgelere etiket eklenmesine olanak tanır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

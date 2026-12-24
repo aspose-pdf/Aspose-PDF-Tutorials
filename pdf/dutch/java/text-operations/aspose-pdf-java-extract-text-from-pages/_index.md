@@ -152,16 +152,20 @@ Om uw vaardigheden verder te verbeteren:
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode. Voor uitgebreidere functies kunt u een tijdelijke of volledige licentie overwegen.
-2. **Hoe ga ik om met versleutelde PDF's?**
-   - Zorg ervoor dat het PDF-bestand niet met een wachtwoord is beveiligd of verstrek indien mogelijk decoderingsgegevens.
-3. **Wat zijn enkele veelvoorkomende problemen bij het extraheren van tekst?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden en pogingen om gegevens te extraheren uit niet-tekstuele elementen, zoals afbeeldingen.
-4. **Kan Aspose.PDF met andere Java-bibliotheken werken?**
-   - Ja, het integreert goed met verschillende Java-frameworks en -bibliotheken voor verbeterde functionaliteit.
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF?**
-   - Bezoek de [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en API-referenties.
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode. Voor uitgebreidere functies kunt u een tijdelijke of volledige licentie overwegen.
+
+**Hoe ga ik om met versleutelde PDF's?**  
+Zorg ervoor dat het PDF-bestand niet met een wachtwoord is beveiligd of verstrek indien mogelijk decoderingsgegevens.
+
+**Wat zijn enkele veelvoorkomende problemen bij het extraheren van tekst?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden en pogingen om gegevens te extraheren uit niet-tekstuele elementen, zoals afbeeldingen.
+
+**Kan Aspose.PDF met andere Java-bibliotheken werken?**  
+Ja, het integreert goed met verschillende Java-frameworks en -bibliotheken voor verbeterde functionaliteit.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.PDF?**  
+Bezoek de [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF Java-referentie](https://reference.aspose.com/pdf/java/)

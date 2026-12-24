@@ -120,16 +120,21 @@ Agora você aprendeu a substituir imagens em um PDF usando o Aspose.PDF para .NE
 Pronto para avançar para o próximo nível? Experimente implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.PDF para .NET?**
-   - É uma biblioteca abrangente para criar e manipular arquivos PDF programaticamente.
-2. **Posso substituir imagens em qualquer página do meu PDF?**
-   - Sim, você pode substituir imagens em qualquer página especificada usando o índice correto.
-3. **Como lidar com várias substituições de imagens em um documento?**
-   - Percorra os recursos de cada página e aplique substituições conforme necessário.
-4. **que acontece se a imagem de substituição for maior que a original?**
-   - A biblioteca controla o dimensionamento, mas talvez seja necessário ajustar as configurações de layout para obter resultados ideais.
-5. **Há alguma limitação de formatos de imagem que posso usar com o Aspose.PDF?**
-   - Os formatos suportados incluem JPEG, PNG, BMP e GIF, entre outros.
+
+**Para que é usado o Aspose.PDF para .NET?**  
+É uma biblioteca abrangente para criar e manipular arquivos PDF programaticamente.
+
+**Posso substituir imagens em qualquer página do meu PDF?**  
+Sim, você pode substituir imagens em qualquer página especificada usando o índice correto.
+
+**Como lidar com várias substituições de imagens em um documento?**  
+Percorra os recursos de cada página e aplique substituições conforme necessário.
+
+**que acontece se a imagem de substituição for maior que a original?**  
+A biblioteca controla o dimensionamento, mas talvez seja necessário ajustar as configurações de layout para obter resultados ideais.
+
+**Há alguma limitação de formatos de imagem que posso usar com o Aspose.PDF?**  
+Os formatos suportados incluem JPEG, PNG, BMP e GIF, entre outros.
 
 ## Recursos
 - **Documentação:** [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

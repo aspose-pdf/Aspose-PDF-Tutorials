@@ -166,20 +166,20 @@ You've now mastered how to create a PDF document with an auto-fitted table using
 
 ## FAQ Section
 
-1. **What if my columns don't auto-fit as expected?**
-   - Ensure you've set `ColumnAdjustment` to `AutoFitToWindow`.
+**What if my columns don't auto-fit as expected?**  
+Ensure you've set `ColumnAdjustment` to `AutoFitToWindow`.
 
-2. **Can I customize the font style within cells?**
-   - Yes, use `TextFragment` or `TextState` objects for more styling options.
+**Can I customize the font style within cells?**  
+Yes, use `TextFragment` or `TextState` objects for more styling options.
 
-3. **Is there a limit on table size with Aspose.PDF?**
-   - The library supports large tables but performance may vary based on system resources.
+**Is there a limit on table size with Aspose.PDF?**  
+The library supports large tables but performance may vary based on system resources.
 
-4. **How do I handle PDF security features like encryption?**
-   - Refer to [Aspose's Documentation](https://reference.aspose.com/pdf/net/) for guidance on implementing security features.
+**How do I handle PDF security features like encryption?**  
+Refer to [Aspose's Documentation](https://reference.aspose.com/pdf/net/) for guidance on implementing security features.
 
-5. **Where can I get support if I encounter issues?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) for community and official assistance.
+**Where can I get support if I encounter issues?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) for community and official assistance.
 
 ## Resources
 

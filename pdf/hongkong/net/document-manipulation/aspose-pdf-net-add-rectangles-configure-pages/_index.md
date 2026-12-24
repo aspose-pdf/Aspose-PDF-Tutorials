@@ -182,20 +182,20 @@ doc.Save(outputFilePath);
 
 ## 常見問題部分
 
-1. **如何改變矩形的顏色？**
-   - 修改 `FillColor` 的財產 `Rectangle` 使用以下方法將物件變為任何所需的顏色 `Color.Red`， `Color.Blue`， ETC。
+**如何改變矩形的顏色？**  
+修改 `FillColor` 的財產 `Rectangle` 使用以下方法將物件變為任何所需的顏色 `Color.Red`， `Color.Blue`， ETC。
 
-2. **Z-Index 在 Aspose.PDF 中控制什麼？**
-   - z-index 決定了 PDF 頁面上形狀的分層順序，數值越高，其排列順序越低。
+**Z-Index 在 Aspose.PDF 中控制什麼？**  
+z-index 決定了 PDF 頁面上形狀的分層順序，數值越高，其排列順序越低。
 
-3. **我可以將文字和矩形添加到我的 PDF 中嗎？**
-   - 是的，使用 `TextFragment` 或者 `TextBuilder` 用於在文件中放置和自訂文字的類別。
+**我可以將文字和矩形添加到我的 PDF 中嗎？**  
+是的，使用 `TextFragment` 或者 `TextBuilder` 用於在文件中放置和自訂文字的類別。
 
-4. **是否可以使用 Aspose.PDF 將 PDF 儲存為不同的格式？**
-   - 當然，Aspose.PDF 支援轉換為 HTML、圖片（JPEG/PNG）等格式。
+**是否可以使用 Aspose.PDF 將 PDF 儲存為不同的格式？**  
+當然，Aspose.PDF 支援轉換為 HTML、圖片（JPEG/PNG）等格式。
 
-5. **如何使用 Aspose.PDF 處理大規模 PDF？**
-   - 利用批次技術並謹慎管理資源以避免記憶體溢位問題。
+**如何使用 Aspose.PDF 處理大規模 PDF？**  
+利用批次技術並謹慎管理資源以避免記憶體溢位問題。
 
 ## 資源
 - [Aspose.PDF文檔](https://docs.aspose.com/pdf/net/)

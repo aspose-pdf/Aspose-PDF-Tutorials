@@ -153,16 +153,21 @@ Opanowałeś już, jak dodawać nowe obrazy do plików PDF i modyfikować istnie
 Gotowy na kolejny krok? Wdróż te rozwiązania w swoich projektach już dziś i zobacz, jak mogą one przekształcić Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Jak rozpocząć pracę z Aspose.PDF dla Java, jeśli dopiero zaczynam zajmować się przetwarzaniem plików PDF?**
-   - Zacznij od skonfigurowania biblioteki zgodnie z opisem i przejrzyj przykładowe fragmenty kodu, aby zapoznać się z podstawowymi operacjami.
-2. **Czy mogę używać Aspose.PDF dla Java zarówno w środowisku Windows, jak i Linux?**
-   - Tak, jest wieloplatformowy i kompatybilny z różnymi systemami operacyjnymi, pod warunkiem, że obsługuje Javę.
-3. **Jakie typowe problemy występują podczas dodawania obrazów do plików PDF za pomocą Aspose.PDF?**
-   - Sprawdź, czy ścieżki do plików obrazów są poprawne i czy właściwie obsługujesz wyjątki dla operacji wejścia/wyjścia plików.
-4. **Czy istnieje ograniczenie liczby obrazów lub stron, którymi mogę manipulować w pliku PDF za pomocą Aspose.PDF?**
-   - Mimo ograniczeń technicznych wynikających z zasobów systemowych, Aspose.PDF został zaprojektowany do wydajnej obsługi dużych dokumentów.
-5. **Jak zmiana rozdzielczości obrazu wpływa na jakość i rozmiar dokumentu?**
-   - Niższe rozdzielczości zmniejszają rozmiar plików, ale mogą powodować pogorszenie jakości obrazu; równowagę należy ustalić w oparciu o wymagania konkretnego zastosowania.
+
+**Jak rozpocząć pracę z Aspose.PDF dla Java, jeśli dopiero zaczynam zajmować się przetwarzaniem plików PDF?**  
+Zacznij od skonfigurowania biblioteki zgodnie z opisem i przejrzyj przykładowe fragmenty kodu, aby zapoznać się z podstawowymi operacjami.
+
+**Czy mogę używać Aspose.PDF dla Java zarówno w środowisku Windows, jak i Linux?**  
+Tak, jest wieloplatformowy i kompatybilny z różnymi systemami operacyjnymi, pod warunkiem, że obsługuje Javę.
+
+**Jakie typowe problemy występują podczas dodawania obrazów do plików PDF za pomocą Aspose.PDF?**  
+Sprawdź, czy ścieżki do plików obrazów są poprawne i czy właściwie obsługujesz wyjątki dla operacji wejścia/wyjścia plików.
+
+**Czy istnieje ograniczenie liczby obrazów lub stron, którymi mogę manipulować w pliku PDF za pomocą Aspose.PDF?**  
+Mimo ograniczeń technicznych wynikających z zasobów systemowych, Aspose.PDF został zaprojektowany do wydajnej obsługi dużych dokumentów.
+
+**Jak zmiana rozdzielczości obrazu wpływa na jakość i rozmiar dokumentu?**  
+Niższe rozdzielczości zmniejszają rozmiar plików, ale mogą powodować pogorszenie jakości obrazu; równowagę należy ustalić w oparciu o wymagania konkretnego zastosowania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)

@@ -153,16 +153,21 @@ Artık Aspose.PDF for Java kullanarak PDF belgelerinize sayfa damgaları ekleme 
 - Metin açıklamaları veya form doldurma gibi diğer işlevleri keşfedin.
 
 ## SSS
-1. **Pulum bulanık görünüyorsa ne yapmalıyım?**
-   - Netlik açısından kaynak PDF'in yüksek çözünürlükte olduğundan emin olun.
-2. **Bu özelliği bir web uygulamasında kullanabilir miyim?**
-   - Evet, Aspose.PDF sunucu taraflı Java uygulamalarını destekler.
-3. **Birden fazla sayfayı nasıl idare edebilirim?**
-   - Gerektiğinde pulları birkaç sayfaya uygulamak için halkaları kullanın.
-4. **İngilizce dışındaki karakterler için destek var mı?**
-   - Aspose.PDF, Unicode'u tam olarak destekler ve çeşitli karakter setleriyle uyumluluğu garanti eder.
-5. **Lisanslama maliyetleri nelerdir?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Fiyatlandırma detayları için.
+
+**Pulum bulanık görünüyorsa ne yapmalıyım?**  
+Netlik açısından kaynak PDF'in yüksek çözünürlükte olduğundan emin olun.
+
+**Bu özelliği bir web uygulamasında kullanabilir miyim?**  
+Evet, Aspose.PDF sunucu taraflı Java uygulamalarını destekler.
+
+**Birden fazla sayfayı nasıl idare edebilirim?**  
+Gerektiğinde pulları birkaç sayfaya uygulamak için halkaları kullanın.
+
+**İngilizce dışındaki karakterler için destek var mı?**  
+Aspose.PDF, Unicode'u tam olarak destekler ve çeşitli karakter setleriyle uyumluluğu garanti eder.
+
+**Lisanslama maliyetleri nelerdir?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Fiyatlandırma detayları için.
 
 ## Kaynaklar
 Daha fazla bilgi ve araçlar için şuraya bakın:

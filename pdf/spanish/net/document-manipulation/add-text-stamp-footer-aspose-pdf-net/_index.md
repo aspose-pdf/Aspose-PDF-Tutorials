@@ -154,16 +154,20 @@ Los próximos pasos incluyen explorar funciones más avanzadas de Aspose.PDF o i
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca para crear, modificar y administrar archivos PDF mediante programación en aplicaciones .NET.
-2. **¿Cómo manejo archivos PDF grandes con Aspose.PDF?**
-   - Procese documentos en lotes más pequeños y supervise el uso de la memoria para optimizar el rendimiento.
-3. **¿Puedo personalizar la apariencia de mi sello de texto?**
-   - Sí, puede configurar el tamaño de fuente, el estilo, el color y la transparencia para sus sellos de texto.
-4. **¿Hay soporte para diferentes idiomas en los pies de página?**
-   - Aspose.PDF admite una amplia gama de conjuntos de caracteres, lo que le permite utilizar varios idiomas.
-5. **¿Qué pasa si mi pie de página no se alinea correctamente en todas las páginas?**
-   - Verifique nuevamente la configuración de alineación y los márgenes de página; asegúrese de que el diseño de su documento sea consistente.
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca para crear, modificar y administrar archivos PDF mediante programación en aplicaciones .NET.
+
+**¿Cómo manejo archivos PDF grandes con Aspose.PDF?**  
+Procese documentos en lotes más pequeños y supervise el uso de la memoria para optimizar el rendimiento.
+
+**¿Puedo personalizar la apariencia de mi sello de texto?**  
+Sí, puede configurar el tamaño de fuente, el estilo, el color y la transparencia para sus sellos de texto.
+
+**¿Hay soporte para diferentes idiomas en los pies de página?**  
+Aspose.PDF admite una amplia gama de conjuntos de caracteres, lo que le permite utilizar varios idiomas.
+
+**¿Qué pasa si mi pie de página no se alinea correctamente en todas las páginas?**  
+Verifique nuevamente la configuración de alineación y los márgenes de página; asegúrese de que el diseño de su documento sea consistente.
 
 ## Recursos
 

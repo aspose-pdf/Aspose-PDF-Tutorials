@@ -163,20 +163,20 @@ Klaar om het uit te proberen? Duik in de [Aspose.PDF-documentatie](https://refer
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF op macOS?**
-   - Gebruik .NET Core en volg de hierboven beschreven installatiestappen met behulp van een compatibele pakketbeheerder.
+**Hoe installeer ik Aspose.PDF op macOS?**  
+Gebruik .NET Core en volg de hierboven beschreven installatiestappen met behulp van een compatibele pakketbeheerder.
 
-2. **Kan ik wachtwoordbeveiligde PDF's converteren?**
-   - Ja, u kunt beveiligde PDF's laden door de benodigde wachtwoorden op te geven tijdens het laden van het document.
+**Kan ik wachtwoordbeveiligde PDF's converteren?**  
+Ja, u kunt beveiligde PDF's laden door de benodigde wachtwoorden op te geven tijdens het laden van het document.
 
-3. **Is het mogelijk om de beeldkwaliteit aan te passen in de modus 'Dia's als afbeeldingen'?**
-   - Hoewel Aspose.PDF dia's als afbeeldingen ondersteunt, is voor verdere aanpassingen van de beeldkwaliteit mogelijk nabewerking met een andere bibliotheek of tool nodig.
+**Is het mogelijk om de beeldkwaliteit aan te passen in de modus 'Dia's als afbeeldingen'?**  
+Hoewel Aspose.PDF dia's als afbeeldingen ondersteunt, is voor verdere aanpassingen van de beeldkwaliteit mogelijk nabewerking met een andere bibliotheek of tool nodig.
 
-4. **Wat zijn de systeemvereisten voor het uitvoeren van Aspose.PDF?**
-   - Zorg ervoor dat u over een compatibele .NET-omgeving en voldoende geheugen beschikt om documentverwerkingstaken uit te voeren.
+**Wat zijn de systeemvereisten voor het uitvoeren van Aspose.PDF?**  
+Zorg ervoor dat u over een compatibele .NET-omgeving en voldoende geheugen beschikt om documentverwerkingstaken uit te voeren.
 
-5. **Hoe krijg ik ondersteuning als ik problemen ondervind?**
-   - Bezoek [Aspose's Support Forum](https://forum.aspose.com/c/pdf/10) voor hulp bij de uitdagingen waar u tegenaan loopt.
+**Hoe krijg ik ondersteuning als ik problemen ondervind?**  
+Bezoek [Aspose's Support Forum](https://forum.aspose.com/c/pdf/10) voor hulp bij de uitdagingen waar u tegenaan loopt.
 
 ## Bronnen
 - **Documentatie**: Ontdek meer details op [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

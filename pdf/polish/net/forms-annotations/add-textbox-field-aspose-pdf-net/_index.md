@@ -139,20 +139,21 @@ Nauczyłeś się, jak dodać pole TextBox do pliku PDF za pomocą Aspose.PDF dla
 Gotowy, aby to wypróbować? Zanurz się w dokumentacji Aspose.PDF, aby poznać zaawansowane funkcje!
 
 ## Sekcja FAQ
-1. **Czym jest pole TextBox w plikach PDF?**
-   Pole TextBox umożliwia użytkownikom bezpośrednie wprowadzanie tekstu, co zwiększa interaktywność i funkcjonalność.
 
-2. **Czy mogę dostosować pola TextBox?**
-   Tak, możesz ustawić style obramowań, kolory i wartości domyślne w celu ich dostosowania.
+**Czym jest pole TextBox w plikach PDF?**  
+Pole TextBox umożliwia użytkownikom bezpośrednie wprowadzanie tekstu, co zwiększa interaktywność i funkcjonalność.
 
-3. **Jak dodać wiele pól TextBox w jednym dokumencie?**
-   W razie potrzeby powtórz proces tworzenia i dodawania każdego pola.
+**Czy mogę dostosować pola TextBox?**  
+Tak, możesz ustawić style obramowań, kolory i wartości domyślne w celu ich dostosowania.
 
-4. **Jakie są ograniczenia korzystania z Aspose.PDF dla platformy .NET?**
-   Obowiązują ograniczenia licencyjne; zapoznaj się z wytycznymi Aspose dotyczącymi użytku komercyjnego.
+**Jak dodać wiele pól TextBox w jednym dokumencie?**  
+W razie potrzeby powtórz proces tworzenia i dodawania każdego pola.
 
-5. **Gdzie mogę znaleźć pomoc w razie problemów?**
-   Odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) o wsparcie społeczności i profesjonalistów.
+**Jakie są ograniczenia korzystania z Aspose.PDF dla platformy .NET?**  
+Obowiązują ograniczenia licencyjne; zapoznaj się z wytycznymi Aspose dotyczącymi użytku komercyjnego.
+
+**Gdzie mogę znaleźć pomoc w razie problemów?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) o wsparcie społeczności i profesjonalistów.
 
 ## Zasoby
 - **Dokumentacja:** Szczegółowe przewodniki na stronie [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/)

@@ -105,16 +105,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách giảm kích
 Khám phá thêm các tính năng của Aspose.PDF bằng cách tìm hiểu tài liệu toàn diện và thử nghiệm các thiết lập tối ưu hóa khác nhau.
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích của việc giảm kích thước tệp PDF là gì?**
-   - Giảm kích thước tệp, tăng cường hiệu quả lưu trữ và khả năng chia sẻ.
-2. **Tôi vẫn có thể xem hình ảnh chất lượng cao sau khi nén không?**
-   - Có, Aspose.PDF tối ưu hóa mà không làm giảm đáng kể chất lượng hình ảnh.
-3. **Có cần phải có giấy phép cho tất cả các tính năng không?**
-   - Cần có giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng sau thời gian dùng thử.
-4. **Điều này ảnh hưởng thế nào đến chú thích PDF hiện có?**
-   - Chú thích sẽ được giữ nguyên trừ khi bị xóa rõ ràng trong quá trình tối ưu hóa.
-5. **Tôi có thể tự động hóa quy trình này ở chế độ hàng loạt không?**
-   - Có, hãy viết kịch bản cho những hoạt động này để xử lý nhiều tệp một cách hiệu quả.
+
+**Lợi ích của việc giảm kích thước tệp PDF là gì?**  
+Giảm kích thước tệp, tăng cường hiệu quả lưu trữ và khả năng chia sẻ.
+
+**Tôi vẫn có thể xem hình ảnh chất lượng cao sau khi nén không?**  
+Có, Aspose.PDF tối ưu hóa mà không làm giảm đáng kể chất lượng hình ảnh.
+
+**Có cần phải có giấy phép cho tất cả các tính năng không?**  
+Cần có giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng sau thời gian dùng thử.
+
+**Điều này ảnh hưởng thế nào đến chú thích PDF hiện có?**  
+Chú thích sẽ được giữ nguyên trừ khi bị xóa rõ ràng trong quá trình tối ưu hóa.
+
+**Tôi có thể tự động hóa quy trình này ở chế độ hàng loạt không?**  
+Có, hãy viết kịch bản cho những hoạt động này để xử lý nhiều tệp một cách hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

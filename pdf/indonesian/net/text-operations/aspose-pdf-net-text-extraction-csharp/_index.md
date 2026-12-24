@@ -154,20 +154,20 @@ Dalam tutorial ini, kami menjajaki cara menggunakan Aspose.PDF untuk .NET guna m
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengekstrak data dari file PDF menggunakan .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengekstrak data dari file PDF menggunakan .NET.
 
-2. **Bagaimana cara menangani PDF berukuran besar secara efisien?**
-   - Pertimbangkan untuk mengekstrak teks dalam potongan atau halaman yang lebih kecil untuk mengelola penggunaan memori.
+**Bagaimana cara menangani PDF berukuran besar secara efisien?**  
+Pertimbangkan untuk mengekstrak teks dalam potongan atau halaman yang lebih kecil untuk mengelola penggunaan memori.
 
-3. **Bisakah Aspose.PDF bekerja dengan PDF yang terenkripsi?**
-   - Ya, tetapi Anda memerlukan kata sandi dekripsi untuk membuka dan memprosesnya.
+**Bisakah Aspose.PDF bekerja dengan PDF yang terenkripsi?**  
+Ya, tetapi Anda memerlukan kata sandi dekripsi untuk membuka dan memprosesnya.
 
-4. **Apa masalah umum saat menggunakan Aspose.PDF untuk .NET?**
-   - Pastikan Anda memiliki pengaturan lisensi yang benar jika Anda menemui batasan dalam versi uji coba.
+**Apa masalah umum saat menggunakan Aspose.PDF untuk .NET?**  
+Pastikan Anda memiliki pengaturan lisensi yang benar jika Anda menemui batasan dalam versi uji coba.
 
-5. **Bagaimana cara meningkatkan akurasi ekstraksi?**
-   - Menggunakan `TextExtractionOptions.TextFormattingMode.Pure` untuk mempertahankan format asli, yang sering kali meningkatkan akurasi.
+**Bagaimana cara meningkatkan akurasi ekstraksi?**  
+Menggunakan `TextExtractionOptions.TextFormattingMode.Pure` untuk mempertahankan format asli, yang sering kali meningkatkan akurasi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

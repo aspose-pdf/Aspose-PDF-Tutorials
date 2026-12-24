@@ -168,16 +168,21 @@ dest.Close();
 Ya ha explorado cómo manipular formularios PDF con Aspose.PDF para .NET, abarcando desde abrir archivos hasta guardar documentos modificados. Con estas habilidades, está bien preparado para gestionar cualquier tarea relacionada con PDF en sus aplicaciones. Los próximos pasos podrían incluir explorar funciones más avanzadas de Aspose.PDF o integrar estas técnicas en un proyecto más amplio.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca diseñada para crear y manipular documentos PDF dentro de aplicaciones .NET.
-2. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Utilice MemoryStreams para procesar datos en la memoria, reduciendo las operaciones de lectura/escritura del disco.
-3. **¿Puedo manipular formularios PDF cifrados con Aspose.PDF?**
-   - Sí, pero primero deberás descifrar el archivo utilizando los métodos de biblioteca adecuados.
-4. **¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar un PDF modificado?**
-   - Utilice MemoryStreams para almacenar y revisar las modificaciones en la memoria antes de enviarlas al disco.
-5. **¿Cuáles son algunos problemas comunes al trabajar con Aspose.PDF?**
-   - Los desafíos comunes incluyen el manejo de permisos de archivos, la administración del uso de memoria y la garantía de la compatibilidad entre diferentes versiones de PDF.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca diseñada para crear y manipular documentos PDF dentro de aplicaciones .NET.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Utilice MemoryStreams para procesar datos en la memoria, reduciendo las operaciones de lectura/escritura del disco.
+
+**¿Puedo manipular formularios PDF cifrados con Aspose.PDF?**  
+Sí, pero primero deberás descifrar el archivo utilizando los métodos de biblioteca adecuados.
+
+**¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar un PDF modificado?**  
+Utilice MemoryStreams para almacenar y revisar las modificaciones en la memoria antes de enviarlas al disco.
+
+**¿Cuáles son algunos problemas comunes al trabajar con Aspose.PDF?**  
+Los desafíos comunes incluyen el manejo de permisos de archivos, la administración del uso de memoria y la garantía de la compatibilidad entre diferentes versiones de PDF.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

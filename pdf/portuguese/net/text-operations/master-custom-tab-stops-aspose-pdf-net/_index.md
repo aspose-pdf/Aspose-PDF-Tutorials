@@ -161,20 +161,20 @@ Os próximos passos podem incluir explorar outros recursos do Aspose.PDF ou inte
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma parada de tabulação?**
-   - Uma parada de tabulação define onde o alinhamento do texto muda, permitindo layouts organizados dentro dos documentos.
+**O que é uma parada de tabulação?**  
+Uma parada de tabulação define onde o alinhamento do texto muda, permitindo layouts organizados dentro dos documentos.
 
-2. **Como posso alterar o tipo de líder de uma parada de tabulação?**
-   - Modificar o `LeaderType` propriedade de sua `TabStop` objeto para escolher entre linhas de chamada sólidas, tracejadas ou pontuadas.
+**Como posso alterar o tipo de líder de uma parada de tabulação?**  
+Modificar o `LeaderType` propriedade de sua `TabStop` objeto para escolher entre linhas de chamada sólidas, tracejadas ou pontuadas.
 
-3. **Posso usar tabulações personalizadas em PDFs existentes?**
-   - Sim, você pode modificar PDFs existentes abrindo-os com o Aspose.PDF e aplicando paradas de tabulação conforme necessário.
+**Posso usar tabulações personalizadas em PDFs existentes?**  
+Sim, você pode modificar PDFs existentes abrindo-os com o Aspose.PDF e aplicando paradas de tabulação conforme necessário.
 
-4. **Quais são os benefícios de usar o Aspose.PDF para .NET?**
-   - O Aspose.PDF oferece funcionalidade robusta para criar, manipular e gerenciar documentos PDF programaticamente.
+**Quais são os benefícios de usar o Aspose.PDF para .NET?**  
+O Aspose.PDF oferece funcionalidade robusta para criar, manipular e gerenciar documentos PDF programaticamente.
 
-5. **Como posso solucionar problemas com paradas de tabulação personalizadas?**
-   - Verifique seu código para saber os tipos de alinhamento e configurações de líder corretos; certifique-se de adicionar segmentos adequadamente se estiver usando tabulações condicionais.
+**Como posso solucionar problemas com paradas de tabulação personalizadas?**  
+Verifique seu código para saber os tipos de alinhamento e configurações de líder corretos; certifique-se de adicionar segmentos adequadamente se estiver usando tabulações condicionais.
 
 ## Recursos
 - **Documentação:** [Referência Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

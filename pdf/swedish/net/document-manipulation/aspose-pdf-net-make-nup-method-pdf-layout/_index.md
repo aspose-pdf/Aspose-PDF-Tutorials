@@ -127,16 +127,21 @@ I den här handledningen har vi gått igenom hur man konfigurerar och använder 
 Ta med dig denna kunskap och börja omvandla dina PDF-arbetsflöden idag!
 
 ## FAQ-sektion
-1. **Vad är N-upp-sidlayout?**
-   - N-upp-sidlayout avser att kombinera flera sidor i ett dokument till en genom att ange rader och kolumner, vilket optimerar utrymmesanvändningen.
-2. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Använd minneseffektiva metoder som bearbetning i batcher och säkerställ korrekt kassering av objekt.
-3. **Kan MakeNUp justera sidstorleken automatiskt?**
-   - Ja, det tillåter ytterligare parametrar för att anpassa utskriftssidans storlek utöver standardinställningarna.
-4. **Vad är en gratis testversion av Aspose.PDF?**
-   - En tillfällig licens kan erhållas för utvärderingsändamål från [Asposes nedladdningssektion](https://releases.aspose.com/pdf/net/).
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Aspose communityforum erbjuder omfattande resurser och supportalternativ på deras webbplats. [supportsida](https://forum.aspose.com/c/pdf/10).
+
+**Vad är N-upp-sidlayout?**  
+N-upp-sidlayout avser att kombinera flera sidor i ett dokument till en genom att ange rader och kolumner, vilket optimerar utrymmesanvändningen.
+
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Använd minneseffektiva metoder som bearbetning i batcher och säkerställ korrekt kassering av objekt.
+
+**Kan MakeNUp justera sidstorleken automatiskt?**  
+Ja, det tillåter ytterligare parametrar för att anpassa utskriftssidans storlek utöver standardinställningarna.
+
+**Vad är en gratis testversion av Aspose.PDF?**  
+En tillfällig licens kan erhållas för utvärderingsändamål från [Asposes nedladdningssektion](https://releases.aspose.com/pdf/net/).
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Aspose communityforum erbjuder omfattande resurser och supportalternativ på deras webbplats. [supportsida](https://forum.aspose.com/c/pdf/10).
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider och API-referenser på [Aspose.PDF-dokumentationssida](https://reference.aspose.com/pdf/net/).

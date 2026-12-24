@@ -142,16 +142,21 @@ Prêt à essayer ? Mettez en œuvre ces étapes dans votre projet dès aujourd'
 ## Section FAQ
 
 ### Questions courantes :
-1. **Quelle est l’utilité principale de la conversion d’EPUB en PDF ?**
-   - Rendre les livres électroniques plus accessibles sur différentes plateformes où les PDF sont largement pris en charge.
-2. **Puis-je convertir plusieurs fichiers à la fois en utilisant Aspose.PDF ?**
-   - Oui, vous pouvez parcourir plusieurs fichiers EPUB et appliquer la même logique de conversion pour le traitement par lots.
-3. **Que dois-je faire si une erreur se produit lors de la conversion ?**
-   - Vérifiez votre code de gestion des exceptions pour comprendre le problème spécifique et le résoudre en conséquence.
-4. **Existe-t-il des limitations avec la version d'essai gratuite d'Aspose.PDF ?**
-   - L'essai gratuit peut inclure certaines restrictions d'utilisation, alors envisagez une licence temporaire ou complète pour les fonctionnalités étendues.
-5. **Comment puis-je optimiser les performances de conversion dans une application .NET ?**
-   - Utilisez des pratiques de codage efficaces et gérez bien les ressources pour garantir un traitement fluide.
+
+**Quelle est l’utilité principale de la conversion d’EPUB en PDF ?**  
+Rendre les livres électroniques plus accessibles sur différentes plateformes où les PDF sont largement pris en charge.
+
+**Puis-je convertir plusieurs fichiers à la fois en utilisant Aspose.PDF ?**  
+Oui, vous pouvez parcourir plusieurs fichiers EPUB et appliquer la même logique de conversion pour le traitement par lots.
+
+**Que dois-je faire si une erreur se produit lors de la conversion ?**  
+Vérifiez votre code de gestion des exceptions pour comprendre le problème spécifique et le résoudre en conséquence.
+
+**Existe-t-il des limitations avec la version d'essai gratuite d'Aspose.PDF ?**  
+L'essai gratuit peut inclure certaines restrictions d'utilisation, alors envisagez une licence temporaire ou complète pour les fonctionnalités étendues.
+
+**Comment puis-je optimiser les performances de conversion dans une application .NET ?**  
+Utilisez des pratiques de codage efficaces et gérez bien les ressources pour garantir un traitement fluide.
 
 ## Ressources
 - **Documentation**: Explorez-en plus sur [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/).

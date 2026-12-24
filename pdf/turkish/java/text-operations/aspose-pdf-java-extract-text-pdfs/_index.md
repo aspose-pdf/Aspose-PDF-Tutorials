@@ -175,16 +175,20 @@ Sonraki adımlar olarak, PDF formatlarını düzenleme veya dönüştürme gibi 
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'yi ücretsiz kullanabilir miyim?** 
-   Evet, ücretsiz deneme sürümü mevcut olup, lisans satın almadan önce özelliklerini test edebilirsiniz.
-2. **Farklı formatlardaki metni nasıl çıkarabilirim?**
-   Kütüphane çeşitli metin çıkarma modlarını destekler; ayrıntılar için belgelere bakın.
-3. **Aspose.PDF Java için sistem gereksinimleri nelerdir?**
-   JDK 1.8 veya üzeri gerekir. Ortamınızın buna göre yapılandırıldığından emin olun.
-4. **Şifrelenmiş PDF'leri işleyebilir miyim?**
-   Evet, ancak belgede isteniyorsa başlatma sırasında parolayı sağlamanız gerekecektir.
-5. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   Bellek kullanımını ve işlemeyi daha küçük parçalarda veya paralel iş parçacıklarında optimize etmeyi düşünün.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü mevcut olup, lisans satın almadan önce özelliklerini test edebilirsiniz.
+
+**Farklı formatlardaki metni nasıl çıkarabilirim?**  
+Kütüphane çeşitli metin çıkarma modlarını destekler; ayrıntılar için belgelere bakın.
+
+**Aspose.PDF Java için sistem gereksinimleri nelerdir?**  
+JDK 1.8 veya üzeri gerekir. Ortamınızın buna göre yapılandırıldığından emin olun.
+
+**Şifrelenmiş PDF'leri işleyebilir miyim?**  
+Evet, ancak belgede isteniyorsa başlatma sırasında parolayı sağlamanız gerekecektir.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Bellek kullanımını ve işlemeyi daha küçük parçalarda veya paralel iş parçacıklarında optimize etmeyi düşünün.
 
 ## Kaynaklar
 

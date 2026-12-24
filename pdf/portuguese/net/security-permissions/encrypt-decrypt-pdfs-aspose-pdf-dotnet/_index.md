@@ -140,20 +140,20 @@ Seguindo este guia, você aprendeu a criptografar e descriptografar documentos P
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre senhas de usuário e proprietário?**
-   - senha do usuário restringe o acesso ao documento, enquanto a senha do proprietário controla permissões como edição ou impressão.
+**Qual é a diferença entre senhas de usuário e proprietário?**  
+senha do usuário restringe o acesso ao documento, enquanto a senha do proprietário controla permissões como edição ou impressão.
 
-2. **Posso criptografar PDFs com outros algoritmos além do RC4x128?**
-   - Sim, o Aspose.PDF suporta vários algoritmos de criptografia, incluindo AESx256.
+**Posso criptografar PDFs com outros algoritmos além do RC4x128?**  
+Sim, o Aspose.PDF suporta vários algoritmos de criptografia, incluindo AESx256.
 
-3. **Como gerencio o licenciamento do Aspose.PDF em uma grande organização?**
-   - Compre licenças em massa e distribua-as para suas equipes de desenvolvimento conforme necessário.
+**Como gerencio o licenciamento do Aspose.PDF em uma grande organização?**  
+Compre licenças em massa e distribua-as para suas equipes de desenvolvimento conforme necessário.
 
-4. **É possível criptografar apenas páginas específicas de um PDF?**
-   - Atualmente, o Aspose.PDF suporta criptografia de documentos inteiros; no entanto, você pode dividir documentos em arquivos separados antes de aplicar a criptografia, se necessário.
+**É possível criptografar apenas páginas específicas de um PDF?**  
+Atualmente, o Aspose.PDF suporta criptografia de documentos inteiros; no entanto, você pode dividir documentos em arquivos separados antes de aplicar a criptografia, se necessário.
 
-5. **O que devo fazer se o documento não puder ser descriptografado com a senha correta do proprietário?**
-   - Certifique-se de que não haja erros de digitação na sua senha e verifique se há algum problema potencial de corrupção no arquivo PDF.
+**O que devo fazer se o documento não puder ser descriptografado com a senha correta do proprietário?**  
+Certifique-se de que não haja erros de digitação na sua senha e verifique se há algum problema potencial de corrupção no arquivo PDF.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

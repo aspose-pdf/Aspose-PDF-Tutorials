@@ -161,20 +161,20 @@ Pronto para aprimorar seus PDFs? Comece a implementar essas técnicas hoje mesmo
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os benefícios de usar um carimbo de texto centralizado em documentos?**
-   - Ele proporciona clareza e profissionalismo ao garantir que informações importantes sejam exibidas com destaque.
+**Quais são os benefícios de usar um carimbo de texto centralizado em documentos?**  
+Ele proporciona clareza e profissionalismo ao garantir que informações importantes sejam exibidas com destaque.
 
-2. **Posso usar o Aspose.PDF gratuitamente?**
-   - Sim, você pode começar com um teste gratuito para avaliar os recursos.
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, você pode começar com um teste gratuito para avaliar os recursos.
 
-3. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Processe-os em lotes e monitore de perto o uso dos recursos.
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Processe-os em lotes e monitore de perto o uso dos recursos.
 
-4. **Onde posso encontrar tutoriais mais avançados sobre o Aspose.PDF?**
-   - Visita [Documentação do Aspose](https://reference.aspose.com/pdf/java/) para guias completos.
+**Onde posso encontrar tutoriais mais avançados sobre o Aspose.PDF?**  
+Visita [Documentação do Aspose](https://reference.aspose.com/pdf/java/) para guias completos.
 
-5. **O que devo fazer se o alinhamento do texto não estiver correto?**
-   - Verifique novamente suas configurações de alinhamento e certifique-se de que elas sejam aplicadas corretamente dentro do `TextStamp` objeto.
+**O que devo fazer se o alinhamento do texto não estiver correto?**  
+Verifique novamente suas configurações de alinhamento e certifique-se de que elas sejam aplicadas corretamente dentro do `TextStamp` objeto.
 
 ## Recursos
 

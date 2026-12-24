@@ -153,16 +153,20 @@ Fedezze fel az Aspose.PDF további funkcióit, vagy kísérletezzen különböz�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF?**
-   - Egy hatékony könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
-2. **Hogyan tudom megváltoztatni egy hivatkozás színét egy PDF-ben?**
-   - Használd a `Color` paraméter a `CreateApplicationLink` módszer a kívánt szín megadására.
-3. **Hozzáadhatok hivatkozásokat meglévő dokumentumokhoz?**
-   - Igen, használom `PdfContentEditor` egy meglévő PDF fájl megnyitásához és módosításához.
-4. **Milyen gyakori problémák merülhetnek fel az Aspose.PDF használatakor?**
-   - Győződjön meg arról, hogy minden függőség megfelelően van telepítve, és ellenőrizze a kódban a szintaktikai hibákat.
-5. **Hogyan optimalizálhatom a PDF-feldolgozó alkalmazásom teljesítményét?**
-   - Hatékonyan kezelje az erőforrásokat, lehetőség szerint használjon kötegelt műveleteket, és írjon tiszta, hatékony kódot.
+**Mi az Aspose.PDF?**  
+Egy hatékony könyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
+
+**Hogyan tudom megváltoztatni egy hivatkozás színét egy PDF-ben?**  
+Használd a `Color` paraméter a `CreateApplicationLink` módszer a kívánt szín megadására.
+
+**Hozzáadhatok hivatkozásokat meglévő dokumentumokhoz?**  
+Igen, használom `PdfContentEditor` egy meglévő PDF fájl megnyitásához és módosításához.
+
+**Milyen gyakori problémák merülhetnek fel az Aspose.PDF használatakor?**  
+Győződjön meg arról, hogy minden függőség megfelelően van telepítve, és ellenőrizze a kódban a szintaktikai hibákat.
+
+**Hogyan optimalizálhatom a PDF-feldolgozó alkalmazásom teljesítményét?**  
+Hatékonyan kezelje az erőforrásokat, lehetőség szerint használjon kötegelt műveleteket, és írjon tiszta, hatékony kódot.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)

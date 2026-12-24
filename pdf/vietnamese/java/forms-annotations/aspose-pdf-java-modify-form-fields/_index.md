@@ -103,16 +103,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 - Khám phá các tính năng bổ sung như thêm chú thích hoặc chữ ký số.
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án Java tiếp theo của bạn và trải nghiệm sức mạnh của tự động hóa với Aspose.PDF cho Java!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho Java là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng Java.
-2. **Làm thế nào để tôi có được giấy phép sử dụng đầy đủ chức năng?**
-   - Mua hoặc yêu cầu giấy phép tạm thời thông qua trang web Aspose.
-3. **Tôi có thể sửa đổi các loại trường biểu mẫu khác ngoài hộp văn bản không?**
-   - Có, bạn cũng có thể điều chỉnh hộp kiểm, nút radio và danh sách thả xuống bằng các phương pháp tương tự.
-4. **Một số vấn đề thường gặp khi chỉnh sửa PDF bằng Aspose.PDF là gì?**
-   - Đảm bảo tệp PDF của bạn không được mã hóa hoặc bảo mật trước các sửa đổi; kiểm tra tính tương thích của phiên bản.
-5. **Tôi có thể tìm thêm tài nguyên về cách làm việc với Aspose.PDF trong Java ở đâu?**
-   - Truy cập tài liệu chính thức và diễn đàn hỗ trợ để biết hướng dẫn toàn diện và thảo luận của cộng đồng.
+
+**Aspose.PDF dành cho Java là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng Java.
+
+**Làm thế nào để tôi có được giấy phép sử dụng đầy đủ chức năng?**  
+Mua hoặc yêu cầu giấy phép tạm thời thông qua trang web Aspose.
+
+**Tôi có thể sửa đổi các loại trường biểu mẫu khác ngoài hộp văn bản không?**  
+Có, bạn cũng có thể điều chỉnh hộp kiểm, nút radio và danh sách thả xuống bằng các phương pháp tương tự.
+
+**Một số vấn đề thường gặp khi chỉnh sửa PDF bằng Aspose.PDF là gì?**  
+Đảm bảo tệp PDF của bạn không được mã hóa hoặc bảo mật trước các sửa đổi; kiểm tra tính tương thích của phiên bản.
+
+**Tôi có thể tìm thêm tài nguyên về cách làm việc với Aspose.PDF trong Java ở đâu?**  
+Truy cập tài liệu chính thức và diễn đàn hỗ trợ để biết hướng dẫn toàn diện và thảo luận của cộng đồng.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/java/)
 - [Tải về](https://releases.aspose.com/pdf/java/)

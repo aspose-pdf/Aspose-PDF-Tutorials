@@ -160,16 +160,21 @@ Je hebt nu geleerd hoe je PDF-regio's kunt redigeren met Aspose.PDF voor Java. O
 Klaar om te beginnen? Duik in meer bronnen en probeer wat je hebt geleerd in de praktijk te brengen!
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen Redaction Annotation en PdfAnnotationEditor?**
-   - Met Redactie-annotatie kunt u gedetailleerde aanpassingen doorvoeren, terwijl PdfAnnotationEditor een eenvoudige redactieaanpak biedt.
-2. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, er is een gratis proeflicentie beschikbaar voor evaluatiedoeleinden.
-3. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Gebruik streams en batchverwerking om het geheugengebruik effectief te beheren.
-4. **Is de redactie permanent in de PDF?**
-   - Ja, nadat u de informatie hebt toegepast, worden deze permanent uit de inhoud van het document verwijderd.
-5. **Kan ik meerdere redacties op één pagina toepassen?**
-   - Absoluut! Je kunt zoveel redactieannotaties definiëren en toevoegen als je nodig hebt.
+
+**Wat is het verschil tussen Redaction Annotation en PdfAnnotationEditor?**  
+Met Redactie-annotatie kunt u gedetailleerde aanpassingen doorvoeren, terwijl PdfAnnotationEditor een eenvoudige redactieaanpak biedt.
+
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, er is een gratis proeflicentie beschikbaar voor evaluatiedoeleinden.
+
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Gebruik streams en batchverwerking om het geheugengebruik effectief te beheren.
+
+**Is de redactie permanent in de PDF?**  
+Ja, nadat u de informatie hebt toegepast, worden deze permanent uit de inhoud van het document verwijderd.
+
+**Kan ik meerdere redacties op één pagina toepassen?**  
+Absoluut! Je kunt zoveel redactieannotaties definiëren en toevoegen als je nodig hebt.
 
 ## Bronnen
 - [Aspose.PDF Java-documentatie](https://reference.aspose.com/pdf/java/)

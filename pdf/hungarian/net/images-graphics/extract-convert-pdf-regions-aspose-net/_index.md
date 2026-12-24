@@ -172,20 +172,20 @@ Készen állsz arra, hogy PDF-feldolgozási készségeidet a következő szintre
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.PDF .NET-et?**
-   - Az Aspose.PDF for .NET lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszszenek és konvertáljanak PDF fájlokat.
+**Mire használják az Aspose.PDF .NET-et?**  
+Az Aspose.PDF for .NET lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszszenek és konvertáljanak PDF fájlokat.
 
-2. **Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Optimalizálja a memóriahasználatot a streamek azonnali lezárásával és az erőforrás-igényes műveletek gondos kezelésével.
+**Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Optimalizálja a memóriahasználatot a streamek azonnali lezárásával és az erőforrás-igényes műveletek gondos kezelésével.
 
-3. **Ki tudok nyerni szöveget egy PDF oldal egy adott területéről?**
-   - Igen, a `PdfExtractor` osztály a benne meghatározott koordinátákkal együtt `MovePosition`.
+**Ki tudok nyerni szöveget egy PDF oldal egy adott területéről?**  
+Igen, a `PdfExtractor` osztály a benne meghatározott koordinátákkal együtt `MovePosition`.
 
-4. **Lehetséges egyszerre több régiót képpé konvertálni?**
-   - Míg a jelenlegi példa egyszerre egy régiót kezel, több régión is végighaladhat a pozíciók megfelelő módosításával.
+**Lehetséges egyszerre több régiót képpé konvertálni?**  
+Míg a jelenlegi példa egyszerre egy régiót kezel, több régión is végighaladhat a pozíciók megfelelő módosításával.
 
-5. **Milyen képformátumokat támogat az Aspose.PDF a konvertáláshoz?**
-   - Különböző formátumokat támogat, például JPEG, PNG, BMP és TIFF.
+**Milyen képformátumokat támogat az Aspose.PDF a konvertáláshoz?**  
+Különböző formátumokat támogat, például JPEG, PNG, BMP és TIFF.
 
 ## Erőforrás
 

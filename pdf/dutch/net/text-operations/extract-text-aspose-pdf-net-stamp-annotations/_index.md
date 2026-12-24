@@ -126,16 +126,21 @@ Je hebt nu geleerd hoe je tekst uit stempelannotaties in PDF's kunt halen met As
 Ontdek meer functies van Aspose.PDF, zoals watermerken of formulieren invullen, om uw mogelijkheden voor PDF-bewerking te verbeteren. Klaar om dit in de praktijk te brengen? Probeer de oplossing vandaag nog in een praktijksituatie!
 
 ## FAQ-sectie
-1. **Kan ik tekst uit elk type annotatie halen met Aspose.PDF?**
-   - Ja, u kunt tekst uit verschillende annotatietypen halen door hun specifieke eigenschappen en uiterlijken te bekijken.
-2. **Wat zijn enkele veelvoorkomende problemen bij het extraheren van tekst?**
-   - Veelvoorkomende problemen zijn onder meer een onjuiste indexering van annotaties of een onjuiste initialisatie van de `TextAbsorber`.
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Gebruik geheugen-efficiënte technieken, zoals het snel weggooien van objecten en het in delen verwerken van documenten.
-4. **Is Aspose.PDF geschikt voor zakelijke toepassingen?**
-   - Absoluut! Het is ontworpen om robuuste, schaalbare oplossingen voor documentbeheer te ondersteunen.
-5. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar, maar overweeg om een licentie aan te schaffen voor volledige functionaliteit zonder beperkingen.
+
+**Kan ik tekst uit elk type annotatie halen met Aspose.PDF?**  
+Ja, u kunt tekst uit verschillende annotatietypen halen door hun specifieke eigenschappen en uiterlijken te bekijken.
+
+**Wat zijn enkele veelvoorkomende problemen bij het extraheren van tekst?**  
+Veelvoorkomende problemen zijn onder meer een onjuiste indexering van annotaties of een onjuiste initialisatie van de `TextAbsorber`.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Gebruik geheugen-efficiënte technieken, zoals het snel weggooien van objecten en het in delen verwerken van documenten.
+
+**Is Aspose.PDF geschikt voor zakelijke toepassingen?**  
+Absoluut! Het is ontworpen om robuuste, schaalbare oplossingen voor documentbeheer te ondersteunen.
+
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar, maar overweeg om een licentie aan te schaffen voor volledige functionaliteit zonder beperkingen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

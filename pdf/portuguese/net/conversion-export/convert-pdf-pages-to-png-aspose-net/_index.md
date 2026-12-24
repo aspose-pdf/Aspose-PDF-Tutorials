@@ -139,20 +139,20 @@ Pronto para experimentar? Implemente esta solução hoje mesmo e veja como ela t
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.PDF para .NET?** 
-   É uma biblioteca para criar, processar e converter arquivos PDF em aplicativos .NET.
+**Para que é usado o Aspose.PDF para .NET?**  
+É uma biblioteca para criar, processar e converter arquivos PDF em aplicativos .NET.
 
-2. **Como instalo o Aspose.PDF?**
-   Use o Gerenciador de Pacotes NuGet ou o .NET CLI para adicioná-lo como uma dependência.
+**Como instalo o Aspose.PDF?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI para adicioná-lo como uma dependência.
 
-3. **Posso converter todas as páginas de um PDF de uma só vez?**
-   Sim, itere em cada página usando `pdfDocument.Pages.Count`.
+**Posso converter todas as páginas de um PDF de uma só vez?**  
+Sim, itere em cada página usando `pdfDocument.Pages.Count`.
 
-4. **Quais são os benefícios de converter PDFs para PNG?**
-   Ele melhora a acessibilidade e a compatibilidade entre diferentes plataformas.
+**Quais são os benefícios de converter PDFs para PNG?**  
+Ele melhora a acessibilidade e a compatibilidade entre diferentes plataformas.
 
-5. **O Aspose.PDF é adequado para aplicações de larga escala?**
-   Com certeza, mas considere otimizações de desempenho, como processamento em lote.
+**O Aspose.PDF é adequado para aplicações de larga escala?**  
+Com certeza, mas considere otimizações de desempenho, como processamento em lote.
 
 ## Recursos
 

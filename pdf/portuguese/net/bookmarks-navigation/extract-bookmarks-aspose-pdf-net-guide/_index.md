@@ -147,16 +147,21 @@ Agora você aprendeu a extrair marcadores de arquivos PDF usando o Aspose.PDF pa
 Pronto para se aprofundar? Implemente esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca que fornece funcionalidade abrangente para manipulação de PDF em aplicativos .NET.
-2. **Como lidar com exceções ao extrair marcadores?**
-   - Envolva seu código em blocos try-catch para gerenciar quaisquer erros de tempo de execução de forma eficaz.
-3. **Posso extrair favoritos de PDFs criptografados?**
-   - Sim, mas você precisará descriptografar o documento primeiro usando os métodos de descriptografia do Aspose.PDF.
-4. **Quais são alguns problemas comuns ao extrair favoritos?**
-   - Podem ocorrer erros de arquivo não encontrado ou acesso negado devido a caminhos ou permissões incorretos.
-5. **Como adiciono um novo marcador a um PDF?**
-   - Usar `PdfBookmarkEditor.CreateBookmarks()` método para adicionar marcadores programaticamente.
+
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca que fornece funcionalidade abrangente para manipulação de PDF em aplicativos .NET.
+
+**Como lidar com exceções ao extrair marcadores?**  
+Envolva seu código em blocos try-catch para gerenciar quaisquer erros de tempo de execução de forma eficaz.
+
+**Posso extrair favoritos de PDFs criptografados?**  
+Sim, mas você precisará descriptografar o documento primeiro usando os métodos de descriptografia do Aspose.PDF.
+
+**Quais são alguns problemas comuns ao extrair favoritos?**  
+Podem ocorrer erros de arquivo não encontrado ou acesso negado devido a caminhos ou permissões incorretos.
+
+**Como adiciono um novo marcador a um PDF?**  
+Usar `PdfBookmarkEditor.CreateBookmarks()` método para adicionar marcadores programaticamente.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

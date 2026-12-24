@@ -132,16 +132,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF'ye sayfa eklemeyi öğrendini
 Denemeye hazır mısınız? Çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Birden fazla PDF'den sayfaları tek bir belgeye ekleyebilir miyim?**  
-   Evet, her kaynak dosyasını sırayla işleyerek ve endeksleri buna göre ayarlayarak.
-2. **Sayfa numaralarında hatayla karşılaşırsam ne olur?**  
-   Dizin aralıklarını iki kez kontrol edin ve bunların belgenizin toplam sayfa sayısı sınırları içinde olduğundan emin olun.
-3. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
-   Bellek alanını en aza indirmek için akışları kullanın ve gerekirse parçalar halinde işlemeyi düşünün.
-4. **Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?**  
-   Şu anda Aspose.PDF canlı önizlemeleri desteklemiyor, ancak inceleme için ara çıktılar üretebilirsiniz.
-5. **Ticari kullanım için lisanslama maliyetleri nelerdir?**  
-   Ziyaret etmek [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy) Detaylı fiyatlandırma planları ve seçenekleri için.
+
+**Birden fazla PDF'den sayfaları tek bir belgeye ekleyebilir miyim?**  
+Evet, her kaynak dosyasını sırayla işleyerek ve endeksleri buna göre ayarlayarak.
+
+**Sayfa numaralarında hatayla karşılaşırsam ne olur?**  
+Dizin aralıklarını iki kez kontrol edin ve bunların belgenizin toplam sayfa sayısı sınırları içinde olduğundan emin olun.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Bellek alanını en aza indirmek için akışları kullanın ve gerekirse parçalar halinde işlemeyi düşünün.
+
+**Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?**  
+Şu anda Aspose.PDF canlı önizlemeleri desteklemiyor, ancak inceleme için ara çıktılar üretebilirsiniz.
+
+**Ticari kullanım için lisanslama maliyetleri nelerdir?**  
+Ziyaret etmek [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy) Detaylı fiyatlandırma planları ve seçenekleri için.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

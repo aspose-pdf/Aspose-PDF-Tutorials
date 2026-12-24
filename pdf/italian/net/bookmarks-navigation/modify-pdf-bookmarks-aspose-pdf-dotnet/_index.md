@@ -156,20 +156,20 @@ Pronti a fare il passo successivo? Implementate queste soluzioni nei vostri prog
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF se il mio progetto utilizza .NET Core?**  
-   Utilizzare la CLI .NET con `dotnet add package Aspose.PDF`.
+**Come faccio a installare Aspose.PDF se il mio progetto utilizza .NET Core?**  
+Utilizzare la CLI .NET con `dotnet add package Aspose.PDF`.
 
-2. **Posso modificare più segnalibri contemporaneamente?**  
-   Sì, usa un ciclo per iterare e modificare ogni segnalibro secondo necessità.
+**Posso modificare più segnalibri contemporaneamente?**  
+Sì, usa un ciclo per iterare e modificare ogni segnalibro secondo necessità.
 
-3. **Cosa devo fare se il titolo del segnalibro non esiste?**  
-   Assicurati che i tuoi input corrispondano ai titoli esistenti o gestisci le eccezioni in modo appropriato nel tuo codice.
+**Cosa devo fare se il titolo del segnalibro non esiste?**  
+Assicurati che i tuoi input corrispondano ai titoli esistenti o gestisci le eccezioni in modo appropriato nel tuo codice.
 
-4. **Aspose.PDF per .NET è compatibile con tutte le versioni di .NET Framework?**  
-   Supporta vari framework .NET; controlla i dettagli di compatibilità su [Sito ufficiale di Aspose](https://reference.aspose.com/pdf/net/).
+**Aspose.PDF per .NET è compatibile con tutte le versioni di .NET Framework?**  
+Supporta vari framework .NET; controlla i dettagli di compatibilità su [Sito ufficiale di Aspose](https://reference.aspose.com/pdf/net/).
 
-5. **Come posso ottimizzare le prestazioni durante l'elaborazione di file PDF di grandi dimensioni?**  
-   Si prendano in considerazione le operazioni batch e le pratiche appropriate di gestione della memoria come descritto sopra.
+**Come posso ottimizzare le prestazioni durante l'elaborazione di file PDF di grandi dimensioni?**  
+Si prendano in considerazione le operazioni batch e le pratiche appropriate di gestione della memoria come descritto sopra.
 
 ## Risorse
 

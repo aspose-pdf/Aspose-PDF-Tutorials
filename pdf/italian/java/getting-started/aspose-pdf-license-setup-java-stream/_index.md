@@ -155,20 +155,20 @@ In questo tutorial, hai imparato come impostare una licenza Aspose.PDF utilizzan
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo di impostare una licenza tramite un flusso?**
-   - Permette di caricare le licenze direttamente dalla memoria, utile in ambienti con restrizioni.
+**Qual è lo scopo di impostare una licenza tramite un flusso?**  
+Permette di caricare le licenze direttamente dalla memoria, utile in ambienti con restrizioni.
 
-2. **Come gestire le eccezioni di file non trovato con Aspose.PDF?**
-   - Utilizzo `FileNotFoundException` per catturare e registrare gli errori relativi a percorsi errati.
+**Come gestire le eccezioni di file non trovato con Aspose.PDF?**  
+Utilizzo `FileNotFoundException` per catturare e registrare gli errori relativi a percorsi errati.
 
-3. **Posso usare Aspose.PDF per Java senza licenza?**
-   - Sì, ma funzionerà in modalità di valutazione con limitazioni di funzionalità.
+**Posso usare Aspose.PDF per Java senza licenza?**  
+Sì, ma funzionerà in modalità di valutazione con limitazioni di funzionalità.
 
-4. **Quali sono i vantaggi dell'utilizzo dei flussi per le licenze?**
-   - I flussi garantiscono flessibilità negli ambienti in cui l'accesso diretto ai file non è fattibile.
+**Quali sono i vantaggi dell'utilizzo dei flussi per le licenze?**  
+I flussi garantiscono flessibilità negli ambienti in cui l'accesso diretto ai file non è fattibile.
 
-5. **Come posso ottimizzare le prestazioni quando lavoro con PDF di grandi dimensioni?**
-   - Utilizzare tecniche efficienti di gestione della memoria e garantire una corretta pulizia delle risorse.
+**Come posso ottimizzare le prestazioni quando lavoro con PDF di grandi dimensioni?**  
+Utilizzare tecniche efficienti di gestione della memoria e garantire una corretta pulizia delle risorse.
 
 ## Risorse
 

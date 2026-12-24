@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Az útmutató követésével automatizálhatja a mezőmásolást a PDF dokumentumokban az Aspose.PDF és a C# használatával. Ez időt takarít meg, miközben biztosítja a pontosságot és az egységességet a dokumentumfeldolgozási feladatok között. Fedezze fel az Aspose.PDF további funkcióit, például a szövegkinyerést vagy a digitális aláírást, hogy tovább bővítse képességeit!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Használja a NuGet csomagkezelőt: Keressen rá az „Aspose.PDF” fájlra, és kattintson a Telepítés gombra.
-2. **Használhatom az Aspose.PDF fájlt licenc nélkül?**
-   - Igen, de korlátozásokkal. A teljes funkcionalitás érdekében érdemes lehet ideiglenes vagy teljes licencet beszerezni.
-3. **Mi történik, ha a másolandó mező nem létezik?**
-   - A művelet sikertelen lesz; másolás előtt győződjön meg a mezőnevek helyességéről.
-4. **Lehetséges mezőket másolni különböző PDF-ek között?**
-   - Igen, mind a forrás-, mind a céldokumentumok megnyitásával `FormEditor`.
-5. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Dolgozd fel az oldalakat fokozatosan, és használj memóriakezelési technikákat, például a streamek használat utáni eltávolítását.
+
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Használja a NuGet csomagkezelőt: Keressen rá az „Aspose.PDF” fájlra, és kattintson a Telepítés gombra.
+
+**Használhatom az Aspose.PDF fájlt licenc nélkül?**  
+Igen, de korlátozásokkal. A teljes funkcionalitás érdekében érdemes lehet ideiglenes vagy teljes licencet beszerezni.
+
+**Mi történik, ha a másolandó mező nem létezik?**  
+A művelet sikertelen lesz; másolás előtt győződjön meg a mezőnevek helyességéről.
+
+**Lehetséges mezőket másolni különböző PDF-ek között?**  
+Igen, mind a forrás-, mind a céldokumentumok megnyitásával `FormEditor`.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Dolgozd fel az oldalakat fokozatosan, és használj memóriakezelési technikákat, például a streamek használat utáni eltávolítását.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

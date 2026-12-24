@@ -181,20 +181,20 @@ Explorez d'autres fonctionnalités d'Aspose.PDF en consultant le [documentation 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme décrit dans la section des prérequis.
-   
-2. **Puis-je convertir des PDF couleur en TIFF en niveaux de gris ?**
-   - Oui, en ajustant `TiffSettings` et en utilisant des convertisseurs appropriés.
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme décrit dans la section des prérequis.
 
-3. **Quels sont les problèmes courants liés à la conversion PDF en TIFF ?**
-   - Assurez-vous d’une gestion appropriée des licences et des ressources pour éviter les erreurs d’exécution.
+**Puis-je convertir des PDF couleur en TIFF en niveaux de gris ?**  
+Oui, en ajustant `TiffSettings` et en utilisant des convertisseurs appropriés.
 
-4. **Comment gérer les fichiers volumineux lors de la conversion ?**
-   - Envisagez de segmenter le fichier ou d'optimiser l'utilisation de la mémoire via les paramètres Aspose.PDF.
+**Quels sont les problèmes courants liés à la conversion PDF en TIFF ?**  
+Assurez-vous d’une gestion appropriée des licences et des ressources pour éviter les erreurs d’exécution.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF pour .NET ?**
-   - Visite [Documentation officielle d'Aspose](https://reference.aspose.com/pdf/net/) et des forums d'assistance pour une aide supplémentaire.
+**Comment gérer les fichiers volumineux lors de la conversion ?**  
+Envisagez de segmenter le fichier ou d'optimiser l'utilisation de la mémoire via les paramètres Aspose.PDF.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF pour .NET ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/pdf/net/) et des forums d'assistance pour une aide supplémentaire.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/).

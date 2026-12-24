@@ -160,20 +160,20 @@ In this tutorial, you've learned how to set an Aspose.PDF license using a stream
 
 ## FAQ Section
 
-1. **What is the purpose of setting a license using a stream?**
-   - It allows loading licenses directly from memory, useful in restricted environments.
+**What is the purpose of setting a license using a stream?**  
+It allows loading licenses directly from memory, useful in restricted environments.
 
-2. **How do I handle file not found exceptions with Aspose.PDF?**
-   - Use `FileNotFoundException` to capture and log errors related to incorrect paths.
+**How do I handle file not found exceptions with Aspose.PDF?**  
+Use `FileNotFoundException` to capture and log errors related to incorrect paths.
 
-3. **Can I use Aspose.PDF for Java without a license?**
-   - Yes, but it will operate in evaluation mode with limitations on functionality.
+**Can I use Aspose.PDF for Java without a license?**  
+Yes, but it will operate in evaluation mode with limitations on functionality.
 
-4. **What are the benefits of using streams for licensing?**
-   - Streams provide flexibility in environments where direct file access isn't feasible.
+**What are the benefits of using streams for licensing?**  
+Streams provide flexibility in environments where direct file access isn't feasible.
 
-5. **How do I optimize performance when working with large PDFs?**
-   - Use efficient memory management techniques and ensure proper resource cleanup.
+**How do I optimize performance when working with large PDFs?**  
+Use efficient memory management techniques and ensure proper resource cleanup.
 
 ## Resources
 

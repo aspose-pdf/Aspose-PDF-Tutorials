@@ -132,16 +132,21 @@ En este tutorial, aprendiste a insertar páginas en un PDF con Aspose.PDF para .
 ¿Listo para probarlo? ¡Implementa la solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo insertar páginas de varios archivos PDF en un solo documento?**  
-   Sí, procesando secuencialmente cada archivo fuente y ajustando los índices en consecuencia.
-2. **¿Qué pasa si encuentro un error con los números de página?**  
-   Verifique nuevamente los rangos de índice y asegúrese de que estén dentro de los límites de la cantidad total de páginas de su documento.
-3. **¿Cómo puedo gestionar archivos PDF grandes de manera eficiente?**  
-   Utilice transmisiones para minimizar el uso de memoria y considere procesar en fragmentos si es necesario.
-4. **¿Hay alguna forma de obtener una vista previa de los cambios antes de guardarlos?**  
-   Actualmente, Aspose.PDF no admite vistas previas en vivo, pero puede generar salidas intermedias para revisión.
-5. **¿Cuáles son los costos de licencia para uso comercial?**  
-   Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para planes de precios y opciones detallados.
+
+**¿Puedo insertar páginas de varios archivos PDF en un solo documento?**  
+Sí, procesando secuencialmente cada archivo fuente y ajustando los índices en consecuencia.
+
+**¿Qué pasa si encuentro un error con los números de página?**  
+Verifique nuevamente los rangos de índice y asegúrese de que estén dentro de los límites de la cantidad total de páginas de su documento.
+
+**¿Cómo puedo gestionar archivos PDF grandes de manera eficiente?**  
+Utilice transmisiones para minimizar el uso de memoria y considere procesar en fragmentos si es necesario.
+
+**¿Hay alguna forma de obtener una vista previa de los cambios antes de guardarlos?**  
+Actualmente, Aspose.PDF no admite vistas previas en vivo, pero puede generar salidas intermedias para revisión.
+
+**¿Cuáles son los costos de licencia para uso comercial?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para planes de precios y opciones detallados.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

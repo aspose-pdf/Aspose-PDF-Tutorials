@@ -128,16 +128,20 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng các bước này vào dự 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao nếu quên mật khẩu chủ sở hữu?**
-   - Việc khôi phục mật khẩu chủ sở hữu bị quên thường yêu cầu phải truy cập vào tài liệu gốc hoặc sử dụng công cụ khôi phục của bên thứ ba.
-2. **Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**
-   - Có, phần mềm này có thể mở và chỉnh sửa các tệp PDF được mã hóa miễn là bạn có mật khẩu cần thiết.
-3. **Phương pháp này có phù hợp để xử lý hàng loạt tài liệu không?**
-   - Chắc chắn rồi! Hãy cân nhắc tích hợp mã này vào quy trình xử lý hàng loạt cho nhiều tệp.
-4. **Aspose.PDF so với các thư viện PDF khác trong .NET như thế nào?**
-   - Aspose.PDF cung cấp nhiều tính năng mở rộng và hỗ trợ mạnh mẽ, khiến nó trở thành lựa chọn ưu tiên cho các ứng dụng cấp doanh nghiệp.
-5. **Tôi có thể sử dụng Aspose.PDF trên nền tảng không phải .NET không?**
-   - Mặc dù hướng dẫn này tập trung vào .NET, Aspose cũng cung cấp SDK cho Java, C++ và các ngôn ngữ khác.
+**Tôi phải làm sao nếu quên mật khẩu chủ sở hữu?**  
+Việc khôi phục mật khẩu chủ sở hữu bị quên thường yêu cầu phải truy cập vào tài liệu gốc hoặc sử dụng công cụ khôi phục của bên thứ ba.
+
+**Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**  
+Có, phần mềm này có thể mở và chỉnh sửa các tệp PDF được mã hóa miễn là bạn có mật khẩu cần thiết.
+
+**Phương pháp này có phù hợp để xử lý hàng loạt tài liệu không?**  
+Chắc chắn rồi! Hãy cân nhắc tích hợp mã này vào quy trình xử lý hàng loạt cho nhiều tệp.
+
+**Aspose.PDF so với các thư viện PDF khác trong .NET như thế nào?**  
+Aspose.PDF cung cấp nhiều tính năng mở rộng và hỗ trợ mạnh mẽ, khiến nó trở thành lựa chọn ưu tiên cho các ứng dụng cấp doanh nghiệp.
+
+**Tôi có thể sử dụng Aspose.PDF trên nền tảng không phải .NET không?**  
+Mặc dù hướng dẫn này tập trung vào .NET, Aspose cũng cung cấp SDK cho Java, C++ và các ngôn ngữ khác.
 
 ## Tài nguyên
 

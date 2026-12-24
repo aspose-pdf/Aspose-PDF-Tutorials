@@ -118,16 +118,21 @@ By following this guide, you've learned how to disable file compression for embe
 Explore more features of Aspose.PDF by experimenting with different configurations or integrating it into larger projects.
 
 ## FAQ Section
-1. **Can I use this method to compress resources again?**
-   - Yes, enable compression by setting the encoding property back to its default value.
-2. **Is there a limit to the size of embedded files?**
-   - Manage PDF file sizes carefully; large sizes may impact performance.
-3. **What if I encounter an IOException?**
-   - Ensure all paths are correct, and handle exceptions gracefully in your code.
-4. **Do I need a license for every feature?**
-   - Some features might require a license; refer to Aspose documentation for specifics.
-5. **Can I use this method with non-text files?**
-   - Yes, any file type can be embedded without compression using the same approach.
+
+**Can I use this method to compress resources again?**  
+Yes, enable compression by setting the encoding property back to its default value.
+
+**Is there a limit to the size of embedded files?**  
+Manage PDF file sizes carefully; large sizes may impact performance.
+
+**What if I encounter an IOException?**  
+Ensure all paths are correct, and handle exceptions gracefully in your code.
+
+**Do I need a license for every feature?**  
+Some features might require a license; refer to Aspose documentation for specifics.
+
+**Can I use this method with non-text files?**  
+Yes, any file type can be embedded without compression using the same approach.
 
 ## Resources
 - **Documentation:** [Aspose.PDF Java API Reference](https://reference.aspose.com/pdf/java/)

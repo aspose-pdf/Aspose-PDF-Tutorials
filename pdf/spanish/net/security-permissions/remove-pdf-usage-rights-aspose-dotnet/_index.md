@@ -131,20 +131,20 @@ Ya ha aprendido a eliminar permisos de uso de archivos PDF con Aspose.PDF para .
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué son los derechos de uso en un PDF?**
-   - Los derechos de uso controlan cómo se puede acceder y usar un documento. Restringen acciones como imprimir o editar.
+**¿Qué son los derechos de uso en un PDF?**  
+Los derechos de uso controlan cómo se puede acceder y usar un documento. Restringen acciones como imprimir o editar.
 
-2. **¿Puedo eliminar todo tipo de restricciones de un PDF usando Aspose.PDF?**
-   - Sí, Aspose.PDF le permite modificar varias restricciones, incluidos los derechos de uso.
+**¿Puedo eliminar todo tipo de restricciones de un PDF usando Aspose.PDF?**  
+Sí, Aspose.PDF le permite modificar varias restricciones, incluidos los derechos de uso.
 
-3. **¿Es posible volver a solicitar los derechos de uso después de la eliminación?**
-   - Si bien aquí el enfoque está en eliminar derechos, Aspose.PDF también admite la aplicación de nuevas restricciones si es necesario.
+**¿Es posible volver a solicitar los derechos de uso después de la eliminación?**  
+Si bien aquí el enfoque está en eliminar derechos, Aspose.PDF también admite la aplicación de nuevas restricciones si es necesario.
 
-4. **¿Cómo maneja Aspose.PDF los PDF cifrados?**
-   - Aspose.PDF puede descifrar y modificar documentos cifrados, siempre que tenga los permisos o contraseñas necesarios.
+**¿Cómo maneja Aspose.PDF los PDF cifrados?**  
+Aspose.PDF puede descifrar y modificar documentos cifrados, siempre que tenga los permisos o contraseñas necesarios.
 
-5. **¿Puedo utilizar Aspose.PDF con aplicaciones en la nube?**
-   - Sí, Aspose ofrece soluciones en la nube que se integran con sus bibliotecas .NET para un soporte de aplicaciones más amplio.
+**¿Puedo utilizar Aspose.PDF con aplicaciones en la nube?**  
+Sí, Aspose ofrece soluciones en la nube que se integran con sus bibliotecas .NET para un soporte de aplicaciones más amplio.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -140,16 +140,21 @@ Anda telah mempelajari cara membuat dan mengonfigurasi anotasi tinta menggunakan
 Integrasikan fungsi ini ke dalam proyek Anda atau bereksperimenlah dengan berbagai gaya anotasi untuk menemukan yang paling sesuai dengan kebutuhan Anda.
 
 ## Bagian FAQ
-1. **Apa itu anotasi tinta?**
-   - Fitur interaktif yang memungkinkan pengguna menggambar dengan tangan pada halaman PDF.
-2. **Bisakah saya menyesuaikan tampilan anotasi tinta?**
-   - Ya, properti seperti warna, opasitas, dan lebar batas dapat disesuaikan.
-3. **Bagaimana cara menangani beberapa jalur tinta dalam satu anotasi?**
-   - Gunakan daftar untuk mengelola berbagai larik Titik yang mewakili berbagai jalur.
-4. **Apa saja masalah umum saat menambahkan anotasi tinta?**
-   - Pastikan dimensi halaman diatur dengan benar; jika tidak, anotasi mungkin tidak ditampilkan seperti yang diharapkan.
-5. **Apakah Aspose.PDF untuk .NET cocok untuk aplikasi komersial?**
-   - Tentu saja, ini memenuhi persyaratan tingkat perusahaan dengan opsi dukungan dan lisensi yang tersedia.
+
+**Apa itu anotasi tinta?**  
+Fitur interaktif yang memungkinkan pengguna menggambar dengan tangan pada halaman PDF.
+
+**Bisakah saya menyesuaikan tampilan anotasi tinta?**  
+Ya, properti seperti warna, opasitas, dan lebar batas dapat disesuaikan.
+
+**Bagaimana cara menangani beberapa jalur tinta dalam satu anotasi?**  
+Gunakan daftar untuk mengelola berbagai larik Titik yang mewakili berbagai jalur.
+
+**Apa saja masalah umum saat menambahkan anotasi tinta?**  
+Pastikan dimensi halaman diatur dengan benar; jika tidak, anotasi mungkin tidak ditampilkan seperti yang diharapkan.
+
+**Apakah Aspose.PDF untuk .NET cocok untuk aplikasi komersial?**  
+Tentu saja, ini memenuhi persyaratan tingkat perusahaan dengan opsi dukungan dan lisensi yang tersedia.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

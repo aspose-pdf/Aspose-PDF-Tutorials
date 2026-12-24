@@ -146,16 +146,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, dostępna jest bezpłatna wersja próbna, która zapewnia tymczasowy, pełny dostęp.
-2. **Jakie są wymagania systemowe?**
-   - .NET Framework 4.0 lub nowszy i zgodne z nim środowiska IDE, np. Visual Studio.
-3. **Jak obsługiwać wyjątki podczas łączenia?**
-   - Zaimplementuj bloki try-catch w celu efektywnego zarządzania potencjalnymi wyjątkami IOException.
-4. **Czy można dodawać puste strony pomiędzy plikami PDF?**
-   - Tak, możesz wstawić dowolną liczbę pustych stron pomiędzy dokumentami.
-5. **Czy istnieje limit liczby plików PDF, które mogę połączyć?**
-   - Aspose.PDF nie narzuca żadnego konkretnego limitu, jednak wydajność może się różnić w zależności od rozmiaru i liczby plików.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, dostępna jest bezpłatna wersja próbna, która zapewnia tymczasowy, pełny dostęp.
+
+**Jakie są wymagania systemowe?**  
+.NET Framework 4.0 lub nowszy i zgodne z nim środowiska IDE, np. Visual Studio.
+
+**Jak obsługiwać wyjątki podczas łączenia?**  
+Zaimplementuj bloki try-catch w celu efektywnego zarządzania potencjalnymi wyjątkami IOException.
+
+**Czy można dodawać puste strony pomiędzy plikami PDF?**  
+Tak, możesz wstawić dowolną liczbę pustych stron pomiędzy dokumentami.
+
+**Czy istnieje limit liczby plików PDF, które mogę połączyć?**  
+Aspose.PDF nie narzuca żadnego konkretnego limitu, jednak wydajność może się różnić w zależności od rozmiaru i liczby plików.
 
 ## Zasoby
 

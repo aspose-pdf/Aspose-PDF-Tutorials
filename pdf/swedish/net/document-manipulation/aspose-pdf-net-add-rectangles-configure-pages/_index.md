@@ -182,20 +182,20 @@ Redo att dyka djupare? Implementera dessa tekniker i ditt nästa projekt eller u
 
 ## FAQ-sektion
 
-1. **Hur ändrar jag färgen på en rektangel?**
-   - Ändra `FillColor` egendomen tillhörande `Rectangle` objekt till valfri färg med hjälp av `Color.Red`, `Color.Blue`, etc.
+**Hur ändrar jag färgen på en rektangel?**  
+Ändra `FillColor` egendomen tillhörande `Rectangle` objekt till valfri färg med hjälp av `Color.Red`, `Color.Blue`, etc.
 
-2. **Vad styr Z-Index i Aspose.PDF?**
-   - Z-indexet avgör lagerordningen för former på en PDF-sida, där högre värden visas ovanför lägre.
+**Vad styr Z-Index i Aspose.PDF?**  
+Z-indexet avgör lagerordningen för former på en PDF-sida, där högre värden visas ovanför lägre.
 
-3. **Kan jag lägga till text tillsammans med rektanglar i min PDF?**
-   - Ja, använd `TextFragment` eller `TextBuilder` klasser för att placera och anpassa text i ditt dokument.
+**Kan jag lägga till text tillsammans med rektanglar i min PDF?**  
+Ja, använd `TextFragment` eller `TextBuilder` klasser för att placera och anpassa text i ditt dokument.
 
-4. **Är det möjligt att spara PDF-filen i olika format med Aspose.PDF?**
-   - Absolut, Aspose.PDF stöder konvertering till format som HTML, bilder (JPEG/PNG) och mer.
+**Är det möjligt att spara PDF-filen i olika format med Aspose.PDF?**  
+Absolut, Aspose.PDF stöder konvertering till format som HTML, bilder (JPEG/PNG) och mer.
 
-5. **Hur hanterar jag storskalig PDF-bearbetning med Aspose.PDF?**
-   - Använd batchbehandlingstekniker och hantera resurser noggrant för att undvika problem med minnesöversvämning.
+**Hur hanterar jag storskalig PDF-bearbetning med Aspose.PDF?**  
+Använd batchbehandlingstekniker och hantera resurser noggrant för att undvika problem med minnesöversvämning.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://docs.aspose.com/pdf/net/)

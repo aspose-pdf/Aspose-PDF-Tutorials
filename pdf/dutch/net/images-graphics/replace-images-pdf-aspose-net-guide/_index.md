@@ -120,16 +120,21 @@ Je hebt nu geleerd hoe je afbeeldingen in een PDF kunt vervangen met Aspose.PDF 
 Klaar om naar een hoger niveau te gaan? Probeer deze technieken vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor .NET gebruikt?**
-   - Het is een uitgebreide bibliotheek waarmee u programmatisch PDF-bestanden kunt maken en bewerken.
-2. **Kan ik afbeeldingen op elke pagina van mijn PDF vervangen?**
-   - Ja, u kunt afbeeldingen op een bepaalde pagina vervangen met behulp van de juiste index.
-3. **Hoe vervang ik meerdere afbeeldingen in één document?**
-   - Loop door de bronnen op elke pagina en pas indien nodig vervangingen toe.
-4. **Wat gebeurt er als de vervangende afbeelding groter is dan het origineel?**
-   - De bibliotheek kan de schaal aanpassen, maar voor optimale resultaten moet u mogelijk de lay-outinstellingen aanpassen.
-5. **Zijn er beperkingen voor de afbeeldingsformaten die ik kan gebruiken met Aspose.PDF?**
-   - Ondersteunde formaten zijn onder andere JPEG, PNG, BMP en GIF.
+
+**Waarvoor wordt Aspose.PDF voor .NET gebruikt?**  
+Het is een uitgebreide bibliotheek waarmee u programmatisch PDF-bestanden kunt maken en bewerken.
+
+**Kan ik afbeeldingen op elke pagina van mijn PDF vervangen?**  
+Ja, u kunt afbeeldingen op een bepaalde pagina vervangen met behulp van de juiste index.
+
+**Hoe vervang ik meerdere afbeeldingen in één document?**  
+Loop door de bronnen op elke pagina en pas indien nodig vervangingen toe.
+
+**Wat gebeurt er als de vervangende afbeelding groter is dan het origineel?**  
+De bibliotheek kan de schaal aanpassen, maar voor optimale resultaten moet u mogelijk de lay-outinstellingen aanpassen.
+
+**Zijn er beperkingen voor de afbeeldingsformaten die ik kan gebruiken met Aspose.PDF?**  
+Ondersteunde formaten zijn onder andere JPEG, PNG, BMP en GIF.
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

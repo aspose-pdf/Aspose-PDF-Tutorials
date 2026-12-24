@@ -144,16 +144,21 @@ Artık Aspose.PDF for Java'yı kullanarak PDF belgelerindeki damga açıklamalar
 Başlamaya hazır mısınız? Dalın [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/java/) Daha detaylı bilgi için!
 
 ## SSS Bölümü
-1. **PDF'de damga açıklaması nedir?**
-   - Onay, inceleme durumu veya belge sertifikasyonunu belirtmek için kullanılan görsel bir işaretleyici.
-2. **Bir sayfada birden fazla damga ek açıklamasını nasıl halledebilirim?**
-   - Üzerinde yineleme yapın `Annotations` toplama yapın ve işlemeniz gereken her bir öğe için benzer mantığı uygulayın.
-3. **Aspose.PDF kullanarak diğer açıklama türlerinden metin çıkarabilir miyim?**
-   - Evet, Aspose.PDF çeşitli açıklama türlerini destekler; belirli yöntemler için belgelere bakın.
-4. **Ehliyetimin süresi dolduysa veya henüz başvuruda bulunmadıysam ne yapmalıyım?**
-   - Tüm işlevlerin kilidini açmak ve sınırlamaları kaldırmak için geçici veya satın alınmış bir lisans uygulayın.
-5. **Bu işlevselliği mevcut bir Java uygulamasına entegre etmek mümkün müdür?**
-   - Kesinlikle! Aspose.PDF'in API'si mevcut iş akışlarına sorunsuz entegrasyon için tasarlanmıştır.
+
+**PDF'de damga açıklaması nedir?**  
+Onay, inceleme durumu veya belge sertifikasyonunu belirtmek için kullanılan görsel bir işaretleyici.
+
+**Bir sayfada birden fazla damga ek açıklamasını nasıl halledebilirim?**  
+Üzerinde yineleme yapın `Annotations` toplama yapın ve işlemeniz gereken her bir öğe için benzer mantığı uygulayın.
+
+**Aspose.PDF kullanarak diğer açıklama türlerinden metin çıkarabilir miyim?**  
+Evet, Aspose.PDF çeşitli açıklama türlerini destekler; belirli yöntemler için belgelere bakın.
+
+**Ehliyetimin süresi dolduysa veya henüz başvuruda bulunmadıysam ne yapmalıyım?**  
+Tüm işlevlerin kilidini açmak ve sınırlamaları kaldırmak için geçici veya satın alınmış bir lisans uygulayın.
+
+**Bu işlevselliği mevcut bir Java uygulamasına entegre etmek mümkün müdür?**  
+Kesinlikle! Aspose.PDF'in API'si mevcut iş akışlarına sorunsuz entegrasyon için tasarlanmıştır.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

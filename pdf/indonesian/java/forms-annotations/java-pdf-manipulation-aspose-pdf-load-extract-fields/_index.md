@@ -108,16 +108,22 @@ Kasus penggunaan ini menunjukkan fleksibilitas Aspose.PDF dalam menangani tugas 
 Sekarang, Anda telah memperoleh wawasan berharga tentang penggunaan Aspose.PDF untuk Java guna memuat dan memanipulasi dokumen PDF. Anda telah mempelajari cara mengekstrak kolom tertentu dalam dokumen secara efisien, yang membuka jalan bagi operasi yang lebih canggih seperti validasi data atau pemrosesan formulir otomatis.
 Untuk lebih meningkatkan keterampilan Anda, jelajahi fungsionalitas tambahan yang disediakan oleh Aspose.PDF seperti mengedit, menggabungkan, atau mengonversi PDF ke format lain.
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk Java?**
-   - Pustaka yang dirancang untuk menangani berbagai aspek manipulasi PDF dalam aplikasi Java.
-2. **Bagaimana cara mengelola berkas PDF besar dengan Aspose.PDF?**
-   - Gunakan streaming dan muat hanya bagian yang diperlukan jika memungkinkan.
-3. **Bisakah saya mengekstrak gambar dari PDF menggunakan Aspose.PDF?**
-   - Ya, perpustakaan mendukung pengambilan sumber daya yang tertanam termasuk gambar.
-4. **Apakah ada dukungan untuk mengonversi PDF ke format lain?**
-   - Tentu saja! Aspose.PDF memungkinkan konversi ke berbagai format dokumen dan gambar.
-5. **Bagaimana jika aplikasi saya perlu menangani data sensitif dalam PDF?**
-   - Pastikan Anda mematuhi peraturan perlindungan data, menggunakan fitur seperti enkripsi yang disediakan oleh Aspose.PDF.
+
+**Apa itu Aspose.PDF untuk Java?**  
+Pustaka yang dirancang untuk menangani berbagai aspek manipulasi PDF dalam aplikasi Java.
+
+**Bagaimana cara mengelola berkas PDF besar dengan Aspose.PDF?**  
+Gunakan streaming dan muat hanya bagian yang diperlukan jika memungkinkan.
+
+**Bisakah saya mengekstrak gambar dari PDF menggunakan Aspose.PDF?**  
+Ya, perpustakaan mendukung pengambilan sumber daya yang tertanam termasuk gambar.
+
+**Apakah ada dukungan untuk mengonversi PDF ke format lain?**  
+Tentu saja! Aspose.PDF memungkinkan konversi ke berbagai format dokumen dan gambar.
+
+**Bagaimana jika aplikasi saya perlu menangani data sensitif dalam PDF?**  
+Pastikan Anda mematuhi peraturan perlindungan data, menggunakan fitur seperti enkripsi yang disediakan oleh Aspose.PDF.
+
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - [Unduh Aspose.PDF untuk Java](https://releases.aspose.com/pdf/java/)

@@ -156,20 +156,20 @@ Selamat! Anda baru saja membuat dokumen PDF pertama Anda dengan teks "Hello Worl
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF?**
-   - Pustaka yang canggih untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
+**Apa itu Aspose.PDF?**  
+Pustaka yang canggih untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
 
-2. **Bagaimana cara memasang Aspose.PDF di proyek saya?**
-   - Gunakan NuGet Package Manager, .NET CLI, atau Konsol Package Manager seperti yang dijelaskan sebelumnya.
+**Bagaimana cara memasang Aspose.PDF di proyek saya?**  
+Gunakan NuGet Package Manager, .NET CLI, atau Konsol Package Manager seperti yang dijelaskan sebelumnya.
 
-3. **Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**
-   - Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya, tetapi lisensi yang valid diperlukan untuk penggunaan komersial.
+**Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**  
+Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya, tetapi lisensi yang valid diperlukan untuk penggunaan komersial.
 
-4. **Di mana saya dapat menemukan contoh penggunaan Aspose.PDF yang lebih canggih?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/pdf/net/) atau jelajahi forum komunitas untuk potongan kode dan solusi bersama.
+**Di mana saya dapat menemukan contoh penggunaan Aspose.PDF yang lebih canggih?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/pdf/net/) atau jelajahi forum komunitas untuk potongan kode dan solusi bersama.
 
-5. **Jenis operasi PDF apa yang dapat saya lakukan dengan Aspose.PDF?**
-   - Selain membuat dokumen teks sederhana, Anda dapat memanipulasi PDF yang ada, menambahkan gambar dan grafik, mengelola halaman, dan banyak lagi.
+**Jenis operasi PDF apa yang dapat saya lakukan dengan Aspose.PDF?**  
+Selain membuat dokumen teks sederhana, Anda dapat memanipulasi PDF yang ada, menambahkan gambar dan grafik, mengelola halaman, dan banyak lagi.
 
 ## Sumber daya
 

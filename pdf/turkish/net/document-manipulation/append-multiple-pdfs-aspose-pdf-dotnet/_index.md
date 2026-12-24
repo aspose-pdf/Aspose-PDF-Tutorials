@@ -141,20 +141,20 @@ PDF birleştirme görevlerinizin kontrolünü ele almaya hazır mısınız? Bu �
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamaları içerisinde PDF dosyaları oluşturmak, düzenlemek ve düzenlemek için güçlü bir kütüphane.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamaları içerisinde PDF dosyaları oluşturmak, düzenlemek ve düzenlemek için güçlü bir kütüphane.
 
-2. **Aspose.PDF kullanarak belirli sayfa aralıklarına sahip PDF'leri nasıl birleştiririm?**
-   - Kullanın `Append` yöntemini seçin ve eklemek istediğiniz başlangıç ve bitiş sayfalarını belirtin.
+**Aspose.PDF kullanarak belirli sayfa aralıklarına sahip PDF'leri nasıl birleştiririm?**  
+Kullanın `Append` yöntemini seçin ve eklemek istediğiniz başlangıç ve bitiş sayfalarını belirtin.
 
-3. **Aynı anda ikiden fazla PDF dosyasını birleştirebilir miyim?**
-   - Evet, ek yolları tanımlayın `sourceFiles` ihtiyaç duyulduğu takdirde dizilim.
+**Aynı anda ikiden fazla PDF dosyasını birleştirebilir miyim?**  
+Evet, ek yolları tanımlayın `sourceFiles` ihtiyaç duyulduğu takdirde dizilim.
 
-4. **Birleştirme işlemi başarısız olursa ne yapmalıyım?**
-   - Dosya yollarını, izinleri kontrol edin ve Aspose.PDF'nin doğru şekilde yüklendiğinden ve lisanslandığından emin olun.
+**Birleştirme işlemi başarısız olursa ne yapmalıyım?**  
+Dosya yollarını, izinleri kontrol edin ve Aspose.PDF'nin doğru şekilde yüklendiğinden ve lisanslandığından emin olun.
 
-5. **Birleştirilebilecek PDF sayısında herhangi bir sınırlama var mı?**
-   - Birincil sınırlama sistem belleğidir; bunun dışında, pratik sınırlar içerisinde ihtiyacınız olan kadar çok dosyayı birleştirebilirsiniz.
+**Birleştirilebilecek PDF sayısında herhangi bir sınırlama var mı?**  
+Birincil sınırlama sistem belleğidir; bunun dışında, pratik sınırlar içerisinde ihtiyacınız olan kadar çok dosyayı birleştirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

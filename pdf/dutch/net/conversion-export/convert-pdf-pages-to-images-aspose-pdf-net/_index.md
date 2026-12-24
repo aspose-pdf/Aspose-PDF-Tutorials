@@ -133,16 +133,21 @@ Ontdek andere functies van Aspose.PDF, zoals tekst extractie of formulier invull
 Probeer deze oplossing in uw project uit en zie hoe het uw documentverwerkingstaken stroomlijnt!
 
 ## FAQ-sectie
-1. **Hoe kan ik PDF-pagina's naar PNG in plaats van JPEG converteren?**
-   - Gebruik `ImageFormat.Png` bij het bellen `GetNextImage()` voor PNG-uitvoer.
-2. **Is Aspose.PDF gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor extra functies is een licentie vereist.
-3. **Kan ik wachtwoordbeveiligde PDF's converteren?**
-   - Ja, geef het wachtwoord op met behulp van `BindPdf` met een overbelasting die dit accepteert.
-4. **Wat moet ik doen als mijn afbeeldingen wazig zijn?**
-   - Pas de resolutie van de afbeelding aan vóór de conversie voor een betere kwaliteit.
-5. **Hoe kan ik Aspose.PDF integreren met andere systemen?**
-   - Ontdek REST API's of gebruik Aspose Cloud-services voor integratiemogelijkheden.
+
+**Hoe kan ik PDF-pagina's naar PNG in plaats van JPEG converteren?**  
+Gebruik `ImageFormat.Png` bij het bellen `GetNextImage()` voor PNG-uitvoer.
+
+**Is Aspose.PDF gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor extra functies is een licentie vereist.
+
+**Kan ik wachtwoordbeveiligde PDF's converteren?**  
+Ja, geef het wachtwoord op met behulp van `BindPdf` met een overbelasting die dit accepteert.
+
+**Wat moet ik doen als mijn afbeeldingen wazig zijn?**  
+Pas de resolutie van de afbeelding aan vóór de conversie voor een betere kwaliteit.
+
+**Hoe kan ik Aspose.PDF integreren met andere systemen?**  
+Ontdek REST API's of gebruik Aspose Cloud-services voor integratiemogelijkheden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

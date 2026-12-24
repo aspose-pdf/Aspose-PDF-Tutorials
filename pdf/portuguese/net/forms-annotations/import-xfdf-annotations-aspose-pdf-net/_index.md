@@ -148,20 +148,20 @@ Pronto para colocar suas novas habilidades em prática? Experimente implementar 
 
 ## Seção de perguntas frequentes
 
-1. **Posso importar diferentes tipos de anotações usando o Aspose.PDF?**
-   - Sim, você pode especificar vários tipos de anotação, como texto, link ou anotações personalizadas.
+**Posso importar diferentes tipos de anotações usando o Aspose.PDF?**  
+Sim, você pode especificar vários tipos de anotação, como texto, link ou anotações personalizadas.
 
-2. **Quais são alguns problemas comuns ao importar arquivos XFDF?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e formatos XFDF incompatíveis.
+**Quais são alguns problemas comuns ao importar arquivos XFDF?**  
+Problemas comuns incluem caminhos de arquivo incorretos e formatos XFDF incompatíveis.
 
-3. **Como posso garantir o desempenho ideal ao processar documentos grandes?**
-   - Utilize técnicas eficientes de gerenciamento de memória e considere operações assíncronas para melhor desempenho.
+**Como posso garantir o desempenho ideal ao processar documentos grandes?**  
+Utilize técnicas eficientes de gerenciamento de memória e considere operações assíncronas para melhor desempenho.
 
-4. **O Aspose.PDF é adequado para processamento em lote de documentos?**
-   - Com certeza, ele foi projetado para manipular múltiplos arquivos de forma eficiente em operações em lote.
+**O Aspose.PDF é adequado para processamento em lote de documentos?**  
+Com certeza, ele foi projetado para manipular múltiplos arquivos de forma eficiente em operações em lote.
 
-5. **Onde posso encontrar recursos mais avançados do Aspose.PDF?**
-   - Verifique o [Documentação Aspose](https://reference.aspose.com/pdf/net/) e explore funcionalidades adicionais, como conversão de PDF, edição e muito mais.
+**Onde posso encontrar recursos mais avançados do Aspose.PDF?**  
+Verifique o [Documentação Aspose](https://reference.aspose.com/pdf/net/) e explore funcionalidades adicionais, como conversão de PDF, edição e muito mais.
 
 ## Recursos
 

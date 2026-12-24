@@ -142,16 +142,21 @@ Az útmutató követésével megtanultad, hogyan valósíthatsz meg dupla szegé
 Készen állsz arra, hogy PDF-testreszabási készségeidet a következő szintre emeld? Alkalmazd ezeket a technikákat projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for .NET fájlt?**
-   - Ez egy átfogó könyvtár PDF dokumentumok létrehozásához, módosításához és rendereléséhez .NET alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt a projektemhez?**
-   - A NuGet vagy a .NET CLI segítségével hozzáadhatod csomagfüggőségként.
-3. **Testreszabhatom a cellaszegélyeket a dupla vonalakon túl?**
-   - Igen, az Aspose.PDF kiterjedt formázási lehetőségeivel beállíthatsz egyetlen vonalat, szaggatott mintákat és különféle színeket.
-4. **Mit tegyek, ha a PDF dokumentumom túl nagy?**
-   - Fontold meg a kódod optimalizálását a memóriahatékonyság érdekében, vagy használj streamfeldolgozást a nagy fájlok kezeléséhez.
-5. **Hol találok további információt az Aspose.PDF funkcióiról?**
-   - Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) és további támogatásért keressen közösségi fórumokat.
+
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy átfogó könyvtár PDF dokumentumok létrehozásához, módosításához és rendereléséhez .NET alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt a projektemhez?**  
+A NuGet vagy a .NET CLI segítségével hozzáadhatod csomagfüggőségként.
+
+**Testreszabhatom a cellaszegélyeket a dupla vonalakon túl?**  
+Igen, az Aspose.PDF kiterjedt formázási lehetőségeivel beállíthatsz egyetlen vonalat, szaggatott mintákat és különféle színeket.
+
+**Mit tegyek, ha a PDF dokumentumom túl nagy?**  
+Fontold meg a kódod optimalizálását a memóriahatékonyság érdekében, vagy használj streamfeldolgozást a nagy fájlok kezeléséhez.
+
+**Hol találok további információt az Aspose.PDF funkcióiról?**  
+Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) és további támogatásért keressen közösségi fórumokat.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -177,9 +177,12 @@ Szakértelmed további fejlesztése érdekében:
 **Cselekvésre ösztönzés:** Próbálja ki ezt a megoldást a következő projektjében, és tapasztalja meg az automatizált dokumentumgenerálás erejét az Aspose.PDF for .NET segítségével!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy XML fájlokat az Aspose.PDF segítségével?**
-   - Bontsd le az XML fájlt kezelhető részekre, vagy használj streamelési technikákat a teljesítmény javítása érdekében.
-2. **Módosíthatom a meglévő PDF fájlokat újak létrehozása helyett?**
-   - Igen, betölthet egy meglévő PDF-et, és alkalmazhatja a módosításokat az itt bemutatott hasonló módszerekkel.
-3. **Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**
-   - Ingyenes próbaverziót igényelhet a funkciók teszteléséhez, vagy licencet vásárolhat éles használatra.
+
+**Hogyan kezelhetek nagy XML fájlokat az Aspose.PDF segítségével?**  
+Bontsd le az XML fájlt kezelhető részekre, vagy használj streamelési technikákat a teljesítmény javítása érdekében.
+
+**Módosíthatom a meglévő PDF fájlokat újak létrehozása helyett?**  
+Igen, betölthet egy meglévő PDF-et, és alkalmazhatja a módosításokat az itt bemutatott hasonló módszerekkel.
+
+**Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**  
+Ingyenes próbaverziót igényelhet a funkciók teszteléséhez, vagy licencet vásárolhat éles használatra.

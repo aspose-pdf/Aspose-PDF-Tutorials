@@ -128,16 +128,21 @@ Tận dụng Aspose.PDF cho .NET để nâng cao quy trình in tài liệu của
 Sẵn sàng kiểm soát quy trình in ấn của bạn? Hãy tìm hiểu sâu hơn bằng cách thử nghiệm các ví dụ mã được cung cấp và khám phá các tính năng bổ sung của Aspose.PDF!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet Package Manager UI để thêm thư viện.
-2. **Tôi có thể in trực tiếp vào một tập tin mà không cần sử dụng hộp thoại máy in không?**
-   - Có, cấu hình `PrintToFile` trong PrinterSettings và chỉ định tên tệp đầu ra.
-3. **Hiển thị phông chữ gốc là gì?**
-   - Tính năng này cho phép hiển thị phông chữ bằng các cài đặt mặc định của hệ thống để có khả năng tương thích và giao diện tốt hơn.
-4. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý bộ nhớ cẩn thận và loại bỏ các đối tượng khi không còn cần thiết.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet Package Manager UI để thêm thư viện.
+
+**Tôi có thể in trực tiếp vào một tập tin mà không cần sử dụng hộp thoại máy in không?**  
+Có, cấu hình `PrintToFile` trong PrinterSettings và chỉ định tên tệp đầu ra.
+
+**Hiển thị phông chữ gốc là gì?**  
+Tính năng này cho phép hiển thị phông chữ bằng các cài đặt mặc định của hệ thống để có khả năng tương thích và giao diện tốt hơn.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng tài nguyên bằng cách quản lý bộ nhớ cẩn thận và loại bỏ các đối tượng khi không còn cần thiết.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

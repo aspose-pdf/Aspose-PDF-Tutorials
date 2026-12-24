@@ -124,16 +124,21 @@ Java için Aspose.PDF kullanarak bir PDF'den belirli bir sayfayı nasıl silece�
 Belge işleme yeteneklerinizi daha da geliştirmek için Aspose.PDF for Java ile PDF dosyalarını birleştirme, bölme veya şifreleme gibi ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Birden fazla sayfayı aynı anda silebilir miyim?**
-   - Evet, kullanın `delete(int pageNumber)` birden fazla sayfa için bir döngüdeki yöntem.
-2. **Sayfa dizini aralık dışındaysa ne olur?**
-   - Sayfa sayısını doğrulayın `pdfDocument1.getPages().size()` silinmeden önce.
-3. **İngilizce dışındaki PDF'ler için destek var mı?**
-   - Evet, Aspose.PDF birçok dil ve kodlamayı sorunsuz bir şekilde işler.
-4. **Teknik destek nasıl alabilirim?**
-   - Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) Topluluk ve profesyonel destek için.
-5. **Ücretsiz denemelerde herhangi bir sınırlama var mı?**
-   - Ücretsiz denemelerde filigran uygulanabilir veya özellik kısıtlamaları olabilir; tam erişim için geçici bir lisans almayı düşünün.
+
+**Birden fazla sayfayı aynı anda silebilir miyim?**  
+Evet, kullanın `delete(int pageNumber)` birden fazla sayfa için bir döngüdeki yöntem.
+
+**Sayfa dizini aralık dışındaysa ne olur?**  
+Sayfa sayısını doğrulayın `pdfDocument1.getPages().size()` silinmeden önce.
+
+**İngilizce dışındaki PDF'ler için destek var mı?**  
+Evet, Aspose.PDF birçok dil ve kodlamayı sorunsuz bir şekilde işler.
+
+**Teknik destek nasıl alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10) Topluluk ve profesyonel destek için.
+
+**Ücretsiz denemelerde herhangi bir sınırlama var mı?**  
+Ücretsiz denemelerde filigran uygulanabilir veya özellik kısıtlamaları olabilir; tam erişim için geçici bir lisans almayı düşünün.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF Java Referansı](https://reference.aspose.com/pdf/java/)

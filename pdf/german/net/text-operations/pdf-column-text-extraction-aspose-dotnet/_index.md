@@ -173,20 +173,20 @@ Was kommt als Nächstes? Entdecken Sie weitere Funktionen im [Aspose-Dokumentati
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große PDFs mit Aspose.PDF?**
-   - Verwenden Sie speichereffiziente Techniken wie `MemoryStream` und optimieren Sie Skalierungsfaktoren für die Leistung.
-   
-2. **Kann ich Text aus passwortgeschützten PDFs extrahieren?**
-   - Ja, verwenden Sie die `Document` Konstruktor, der einen Kennwortparameter akzeptiert.
+**Wie verarbeite ich große PDFs mit Aspose.PDF?**  
+Verwenden Sie speichereffiziente Techniken wie `MemoryStream` und optimieren Sie Skalierungsfaktoren für die Leistung.
 
-3. **Wie gehe ich am besten mit Fehlern während der Extraktion um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihre Extraktionslogik und protokollieren Sie detaillierte Fehlermeldungen zur Fehlerbehebung.
+**Kann ich Text aus passwortgeschützten PDFs extrahieren?**  
+Ja, verwenden Sie die `Document` Konstruktor, der einen Kennwortparameter akzeptiert.
 
-4. **Wie kann ich die Genauigkeit bei der Textextraktion verbessern?**
-   - Optimieren Sie Skalierungsfaktoren und Schriftgrößenanpassungen basierend auf den Dokumenteigenschaften.
+**Wie gehe ich am besten mit Fehlern während der Extraktion um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihre Extraktionslogik und protokollieren Sie detaillierte Fehlermeldungen zur Fehlerbehebung.
 
-5. **Ist Aspose.PDF für Echtzeitanwendungen geeignet?**
-   - Ja, dank der Leistungsoptimierungen ist es gut für Umgebungen mit hohen Anforderungen geeignet.
+**Wie kann ich die Genauigkeit bei der Textextraktion verbessern?**  
+Optimieren Sie Skalierungsfaktoren und Schriftgrößenanpassungen basierend auf den Dokumenteigenschaften.
+
+**Ist Aspose.PDF für Echtzeitanwendungen geeignet?**  
+Ja, dank der Leistungsoptimierungen ist es gut für Umgebungen mit hohen Anforderungen geeignet.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

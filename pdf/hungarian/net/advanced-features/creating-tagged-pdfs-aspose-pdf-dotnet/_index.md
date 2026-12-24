@@ -144,20 +144,20 @@ Készen állsz a technikák alkalmazására? Kezdj el kísérletezni a projektje
 
 ## GYIK szekció
 
-1. **Mi az a címkézett PDF, és miért fontos?**
-   - A címkézett PDF-ek olyan strukturális információkat nyújtanak, amelyek javítják az akadálymentességet, és a tartalom könnyebben navigálhatóvá válik a képernyőolvasók számára.
+**Mi az a címkézett PDF, és miért fontos?**  
+A címkézett PDF-ek olyan strukturális információkat nyújtanak, amelyek javítják az akadálymentességet, és a tartalom könnyebben navigálhatóvá válik a képernyőolvasók számára.
 
-2. **Hogyan biztosíthatom, hogy a címkézett PDF-em akadálymentes legyen?**
-   - Kövesd a WCAG irányelveit, és használd az Aspose.PDF címkézési funkcióit a dokumentumod logikus strukturálásához.
+**Hogyan biztosíthatom, hogy a címkézett PDF-em akadálymentes legyen?**  
+Kövesd a WCAG irányelveit, és használd az Aspose.PDF címkézési funkcióit a dokumentumod logikus strukturálásához.
 
-3. **Testreszabhatom a nyelvi attribútumot egy PDF-ben?**
-   - Igen, állítsa be a `Language` a pontosság érdekében BCP 47 nyelvi kódokat használó tulajdonság.
+**Testreszabhatom a nyelvi attribútumot egy PDF-ben?**  
+Igen, állítsa be a `Language` a pontosság érdekében BCP 47 nyelvi kódokat használó tulajdonság.
 
-4. **Mit tegyek, ha a címkézett tartalmam nem jelenik meg megfelelően?**
-   - Ellenőrizze, hogy minden elem megfelelően van-e beágyazva és strukturálva a dokumentumhierarchián belül.
+**Mit tegyek, ha a címkézett tartalmam nem jelenik meg megfelelően?**  
+Ellenőrizze, hogy minden elem megfelelően van-e beágyazva és strukturálva a dokumentumhierarchián belül.
 
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, az Aspose kiterjedt dokumentációt és támogató fórumközösséget biztosít, hogy segítséget nyújtson bármilyen kérdés esetén.
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, az Aspose kiterjedt dokumentációt és támogató fórumközösséget biztosít, hogy segítséget nyújtson bármilyen kérdés esetén.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

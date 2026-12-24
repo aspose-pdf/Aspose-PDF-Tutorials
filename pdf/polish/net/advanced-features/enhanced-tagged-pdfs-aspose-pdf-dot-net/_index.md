@@ -180,16 +180,21 @@ Ustawiając tytuły, tekst alternatywny i atrybuty układu, znacznie zwiększył
 Spróbuj wdrożyć te udoskonalenia w różnych typach dokumentów i poznaj dodatkowe możliwości, takie jak wypełnianie formularzy lub szyfrowanie za pomocą Aspose.PDF dla platformy .NET.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.PDF?**  
-   Zainstaluj za pomocą NuGet, CLI lub Menedżera pakietów, jak opisano powyżej.
-2. **Czym jest tekst alternatywny w plikach PDF?**  
-   To opisowy tekst do obrazów, ułatwiający czytanie przez czytniki ekranu.
-3. **Czy mogę używać Aspose.PDF do przetwarzania wsadowego dokumentów?**  
-   Tak, możesz przetwarzać wiele plików poprzez iterowanie po katalogach.
-4. **Jak pola ograniczające wpływają na układ dokumentu?**  
-   Definiują właściwości przestrzenne i położenie elementów na stronie.
-5. **Co zrobić, jeśli mój plik PDF nie obsługuje tagowania?**  
-   Aspose.PDF umożliwia dodawanie tagów do istniejących dokumentów w celu zwiększenia ich dostępności.
+
+**Jak zainstalować Aspose.PDF?**  
+Zainstaluj za pomocą NuGet, CLI lub Menedżera pakietów, jak opisano powyżej.
+
+**Czym jest tekst alternatywny w plikach PDF?**  
+To opisowy tekst do obrazów, ułatwiający czytanie przez czytniki ekranu.
+
+**Czy mogę używać Aspose.PDF do przetwarzania wsadowego dokumentów?**  
+Tak, możesz przetwarzać wiele plików poprzez iterowanie po katalogach.
+
+**Jak pola ograniczające wpływają na układ dokumentu?**  
+Definiują właściwości przestrzenne i położenie elementów na stronie.
+
+**Co zrobić, jeśli mój plik PDF nie obsługuje tagowania?**  
+Aspose.PDF umożliwia dodawanie tagów do istniejących dokumentów w celu zwiększenia ich dostępności.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

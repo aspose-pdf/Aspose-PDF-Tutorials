@@ -196,14 +196,14 @@ page.getResources().getImages().add(originalImage);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF for Java？**
-   - 一個用於在 Java 應用程式中建立、操作和轉換 PDF 檔案的強大庫。
+**什麼是 Aspose.PDF for Java？**  
+一個用於在 Java 應用程式中建立、操作和轉換 PDF 檔案的強大庫。
 
-2. **我可以將多張圖片新增至單一 PDF 頁面嗎？**
-   - 是的，透過在文件中不同的座標或不同的頁面上重複圖像插入過程。
+**我可以將多張圖片新增至單一 PDF 頁面嗎？**  
+是的，透過在文件中不同的座標或不同的頁面上重複圖像插入過程。
 
-3. **使用 Aspose.PDF 可以將哪些文件格式新增為 PDF 中的影像？**
-   - 支援將 JPEG、PNG 和 BMP 等常見格式嵌入 PDF 文件。
+**使用 Aspose.PDF 可以將哪些文件格式新增為 PDF 中的影像？**  
+支援將 JPEG、PNG 和 BMP 等常見格式嵌入 PDF 文件。
 
-4. **使用 Aspose.PDF 時如何處理異常？**
-   - 使用 try-catch 區塊來管理檔案操作期間可能出現的 IOException 或其他異常。
+**使用 Aspose.PDF 時如何處理異常？**  
+使用 try-catch 區塊來管理檔案操作期間可能出現的 IOException 或其他異常。

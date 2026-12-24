@@ -153,16 +153,20 @@ Dalam tutorial ini, kami menjajaki cara menghapus tindakan membuka dokumen secar
 
 ## Bagian FAQ
 
-1. **Apa itu tindakan dokumen terbuka dalam PDF?**
-   - Tindakan membuka dokumen secara otomatis dipicu saat berkas PDF dibuka, seperti membuka dokumen lain atau menavigasi ke URL.
-2. **Bisakah saya menghapus tindakan lain selain tindakan membuka dokumen dengan Aspose.PDF?**
-   - Ya, Aspose.PDF memungkinkan Anda memanipulasi berbagai jenis tindakan dalam berkas PDF.
-3. **Apakah ada biaya yang terkait dengan penggunaan Aspose.PDF untuk .NET?**
-   - Tersedia uji coba gratis. Untuk fitur yang lebih lengkap, Anda perlu membeli atau memperoleh lisensi sementara.
-4. **Bagaimana saya dapat memastikan keamanan berkas PDF saya saat menghapus tindakan?**
-   - Perbarui perangkat lunak Anda secara berkala dan ikuti praktik terbaik dalam menangani dokumen sensitif untuk menjaga integritas keamanan.
-5. **Apa yang harus saya lakukan jika saya menemukan kesalahan saat menggunakan Aspose.PDF untuk .NET?**
-   - Periksa resminya [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10) atau lihat dokumentasi terperinci untuk kiat pemecahan masalah.
+**Apa itu tindakan dokumen terbuka dalam PDF?**  
+Tindakan membuka dokumen secara otomatis dipicu saat berkas PDF dibuka, seperti membuka dokumen lain atau menavigasi ke URL.
+
+**Bisakah saya menghapus tindakan lain selain tindakan membuka dokumen dengan Aspose.PDF?**  
+Ya, Aspose.PDF memungkinkan Anda memanipulasi berbagai jenis tindakan dalam berkas PDF.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.PDF untuk .NET?**  
+Tersedia uji coba gratis. Untuk fitur yang lebih lengkap, Anda perlu membeli atau memperoleh lisensi sementara.
+
+**Bagaimana saya dapat memastikan keamanan berkas PDF saya saat menghapus tindakan?**  
+Perbarui perangkat lunak Anda secara berkala dan ikuti praktik terbaik dalam menangani dokumen sensitif untuk menjaga integritas keamanan.
+
+**Apa yang harus saya lakukan jika saya menemukan kesalahan saat menggunakan Aspose.PDF untuk .NET?**  
+Periksa resminya [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10) atau lihat dokumentasi terperinci untuk kiat pemecahan masalah.
 
 ## Sumber daya
 - **Dokumentasi**:Untuk informasi lebih mendalam, kunjungi [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/).

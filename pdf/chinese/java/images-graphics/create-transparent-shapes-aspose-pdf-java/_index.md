@@ -189,20 +189,20 @@ document.save("TransparentColor.pdf");
 
 ## 常见问题解答部分（H2）
 
-1. **如何安装 Aspose.PDF for Java？**
-   - 按照设置部分所示使用 Maven 或 Gradle。
+**如何安装 Aspose.PDF for Java？**  
+按照设置部分所示使用 Maven 或 Gradle。
 
-2. **我可以将透明度用于其他形状吗？**
-   - 是的，类似的方法适用于圆圈、线条等等。
+**我可以将透明度用于其他形状吗？**  
+是的，类似的方法适用于圆圈、线条等等。
 
-3. **如果我的 PDF 无法正确显示怎么办？**
-   - 检查您的颜色值并确保所有对象都已正确添加。
+**如果我的 PDF 无法正确显示怎么办？**  
+检查您的颜色值并确保所有对象都已正确添加。
 
-4. **如何有效地处理大型文档？**
-   - 考虑使用流并优化资源管理。
+**如何有效地处理大型文档？**  
+考虑使用流并优化资源管理。
 
-5. **我可以在哪里找到额外的资源或支持？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/pdf/java/) 或加入他们的 [支持论坛](https://forum。aspose.com/c/pdf/10).
+**我可以在哪里找到额外的资源或支持？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/java/) 或加入他们的 [支持论坛](https://forum。aspose.com/c/pdf/10).
 
 ## 资源
 

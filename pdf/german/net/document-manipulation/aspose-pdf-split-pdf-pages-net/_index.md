@@ -113,20 +113,21 @@ Gehen Sie noch weiter, indem Sie diese Funktionalität in größere Anwendungen 
 **Handlungsaufforderung**Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, und schöpfen Sie das volle Potenzial der mühelosen Verwaltung von PDF-Dokumenten aus!
 
 ## FAQ-Bereich
-1. **Kann ich eine passwortgeschützte PDF-Datei teilen?**
-   - Sie müssen das richtige Passwort eingeben, wenn Sie das Dokument mit Aspose.PDF öffnen. `Document` Klasse.
 
-2. **Wie verarbeitet Aspose.PDF große Dateien effizient?**
-   - Es verwendet effiziente Speicherverwaltungstechniken und ermöglicht Stapelverarbeitung für optimale Leistung.
+**Kann ich eine passwortgeschützte PDF-Datei teilen?**  
+Sie müssen das richtige Passwort eingeben, wenn Sie das Dokument mit Aspose.PDF öffnen. `Document` Klasse.
 
-3. **Ist das Aufteilen von PDFs auch in .NET Core möglich?**
-   - Ja, Aspose.PDF unterstützt sowohl .NET Framework- als auch .NET Core-Umgebungen.
+**Wie verarbeitet Aspose.PDF große Dateien effizient?**  
+Es verwendet effiziente Speicherverwaltungstechniken und ermöglicht Stapelverarbeitung für optimale Leistung.
 
-4. **Kann ich die Ausgabedateinamen beim Speichern geteilter Seiten anpassen?**
-   - Absolut! Ändern Sie die `newDocument.Save` Pfad, um alle gewünschten Namenskonventionen einzuschließen.
+**Ist das Aufteilen von PDFs auch in .NET Core möglich?**  
+Ja, Aspose.PDF unterstützt sowohl .NET Framework- als auch .NET Core-Umgebungen.
 
-5. **Was passiert, wenn während der Verarbeitung die Fehlermeldung „Datei nicht gefunden“ auftritt?**
-   - Überprüfen Sie Ihre Verzeichnispfade noch einmal und stellen Sie sicher, dass alle erforderlichen Berechtigungen zum Lesen und Schreiben von Dateien festgelegt sind.
+**Kann ich die Ausgabedateinamen beim Speichern geteilter Seiten anpassen?**  
+Absolut! Ändern Sie die `newDocument.Save` Pfad, um alle gewünschten Namenskonventionen einzuschließen.
+
+**Was passiert, wenn während der Verarbeitung die Fehlermeldung „Datei nicht gefunden“ auftritt?**  
+Überprüfen Sie Ihre Verzeichnispfade noch einmal und stellen Sie sicher, dass alle erforderlichen Berechtigungen zum Lesen und Schreiben von Dateien festgelegt sind.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

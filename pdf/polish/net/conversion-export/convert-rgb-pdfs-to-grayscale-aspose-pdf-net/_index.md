@@ -122,16 +122,21 @@ W tym samouczku sprawdziliśmy, jak konwertować pliki PDF RGB na skalę szaroś
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim następnym projekcie i zobacz różnicę!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Jest to biblioteka umożliwiająca zaawansowane przetwarzanie plików PDF, w tym konwersję i edycję.
-2. **Jak rozpocząć pracę z Aspose.PDF?**
-   - Zainstaluj za pomocą Menedżera pakietów NuGet lub korzystając z interfejsu wiersza poleceń .NET, jak pokazano powyżej.
-3. **Czy mogę używać tej funkcji podczas przetwarzania wsadowego?**
-   - Tak, możesz przeglądać wiele plików i stosować tę samą strategię konwersji.
-4. **Czy korzystanie z Aspose.PDF wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu korzystania z usługi dłużej niż przez okres próbny konieczne jest zakupienie licencji.
-5. **Jakie są wymagania systemowe?**
-   - Aspose.PDF może być używany w dowolnym środowisku obsługującym .NET Framework lub .NET Core.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Jest to biblioteka umożliwiająca zaawansowane przetwarzanie plików PDF, w tym konwersję i edycję.
+
+**Jak rozpocząć pracę z Aspose.PDF?**  
+Zainstaluj za pomocą Menedżera pakietów NuGet lub korzystając z interfejsu wiersza poleceń .NET, jak pokazano powyżej.
+
+**Czy mogę używać tej funkcji podczas przetwarzania wsadowego?**  
+Tak, możesz przeglądać wiele plików i stosować tę samą strategię konwersji.
+
+**Czy korzystanie z Aspose.PDF wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu korzystania z usługi dłużej niż przez okres próbny konieczne jest zakupienie licencji.
+
+**Jakie są wymagania systemowe?**  
+Aspose.PDF może być używany w dowolnym środowisku obsługującym .NET Framework lub .NET Core.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

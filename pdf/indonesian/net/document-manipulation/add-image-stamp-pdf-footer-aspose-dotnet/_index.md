@@ -144,16 +144,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menambahkan stempel g
 Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan menjelajahi lebih banyak apa yang ditawarkan Aspose.PDF!
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**
-   Mulailah dengan menginstal pustaka melalui NuGet, lalu siapkan lisensi uji coba jika diperlukan.
-2. **Bisakah saya menggunakan berkas gambar apa pun sebagai prangko?**
-   Ya, tetapi pastikan dapat diakses di jalur yang ditentukan dalam kode Anda.
-3. **Apa saja masalah umum saat menambahkan prangko gambar?**
-   Jalur berkas yang salah atau format gambar yang tidak didukung dapat menyebabkan kesalahan.
-4. **Apakah fitur ini tersedia untuk bahasa pemrograman lain?**
-   Aspose.PDF menawarkan fitur serupa di berbagai platform, termasuk Java dan C++.
-5. **Bagaimana cara memperbarui lisensi saya?**
-   Mengunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) untuk mengelola atau meningkatkan langganan Anda.
+
+**Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**  
+Mulailah dengan menginstal pustaka melalui NuGet, lalu siapkan lisensi uji coba jika diperlukan.
+
+**Bisakah saya menggunakan berkas gambar apa pun sebagai prangko?**  
+Ya, tetapi pastikan dapat diakses di jalur yang ditentukan dalam kode Anda.
+
+**Apa saja masalah umum saat menambahkan prangko gambar?**  
+Jalur berkas yang salah atau format gambar yang tidak didukung dapat menyebabkan kesalahan.
+
+**Apakah fitur ini tersedia untuk bahasa pemrograman lain?**  
+Aspose.PDF menawarkan fitur serupa di berbagai platform, termasuk Java dan C++.
+
+**Bagaimana cara memperbarui lisensi saya?**  
+Mengunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) untuk mengelola atau meningkatkan langganan Anda.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

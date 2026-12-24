@@ -155,20 +155,20 @@ Prêt à l'essayer ? Téléchargez une version d'essai gratuite d'Aspose.PDF et
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou les commandes .NET CLI comme indiqué dans la section de configuration.
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou les commandes .NET CLI comme indiqué dans la section de configuration.
 
-2. **A quoi sert la méthode MakeNUp ?**
-   - Il réorganise les pages PDF dans une nouvelle mise en page basée sur des colonnes et des lignes spécifiées.
+**A quoi sert la méthode MakeNUp ?**  
+Il réorganise les pages PDF dans une nouvelle mise en page basée sur des colonnes et des lignes spécifiées.
 
-3. **Puis-je modifier les tailles de page de manière dynamique à l'aide d'Aspose.PDF ?**
-   - Oui, en définissant `PageSize` paramètres en conséquence dans votre code.
+**Puis-je modifier les tailles de page de manière dynamique à l'aide d'Aspose.PDF ?**  
+Oui, en définissant `PageSize` paramètres en conséquence dans votre code.
 
-4. **a-t-il une limite au nombre de pages que je peux traiter à la fois ?**
-   - Bien qu'il n'y ait pas de limite stricte, les performances peuvent varier en fonction des ressources système et de la taille du document.
+**a-t-il une limite au nombre de pages que je peux traiter à la fois ?**  
+Bien qu'il n'y ait pas de limite stricte, les performances peuvent varier en fonction des ressources système et de la taille du document.
 
-5. **Comment gérer les erreurs lors de la manipulation de PDF ?**
-   - Implémentez des blocs try-catch autour des opérations de fichiers pour une gestion robuste des erreurs.
+**Comment gérer les erreurs lors de la manipulation de PDF ?**  
+Implémentez des blocs try-catch autour des opérations de fichiers pour une gestion robuste des erreurs.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

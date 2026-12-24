@@ -166,20 +166,20 @@ Bước tiếp theo? Hãy thử áp dụng các kỹ thuật này vào dự án 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm thế nào để xin giấy phép tạm thời?**
-   - Tải xuống từ [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) và bao gồm nó trong mã của bạn bằng cách sử dụng `License.setLicense("path-to-license");`.
+**Tôi phải làm thế nào để xin giấy phép tạm thời?**  
+Tải xuống từ [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) và bao gồm nó trong mã của bạn bằng cách sử dụng `License.setLicense("path-to-license");`.
 
-2. **Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**
-   - Có, với khóa giải mã hoặc mật khẩu phù hợp.
+**Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**  
+Có, với khóa giải mã hoặc mật khẩu phù hợp.
 
-3. **Tôi phải làm sao nếu gặp phải vấn đề về hiệu suất?**
-   - Tối ưu hóa kích thước hình chữ nhật và xử lý tài liệu theo từng trang để giảm tải bộ nhớ.
+**Tôi phải làm sao nếu gặp phải vấn đề về hiệu suất?**  
+Tối ưu hóa kích thước hình chữ nhật và xử lý tài liệu theo từng trang để giảm tải bộ nhớ.
 
-4. **Có thể thay thế văn bản trên nhiều trang không?**
-   - Bạn có thể lặp qua từng trang bằng cách sử dụng `doc.getPages().size()` và áp dụng cùng một logic.
+**Có thể thay thế văn bản trên nhiều trang không?**  
+Bạn có thể lặp qua từng trang bằng cách sử dụng `doc.getPages().size()` và áp dụng cùng một logic.
 
-5. **Làm thế nào để đảm bảo tọa độ hình chữ nhật chính xác?**
-   - Sử dụng trình xem PDF hiển thị lưới tọa độ hoặc công cụ Aspose.PDF để có phép đo chính xác.
+**Làm thế nào để đảm bảo tọa độ hình chữ nhật chính xác?**  
+Sử dụng trình xem PDF hiển thị lưới tọa độ hoặc công cụ Aspose.PDF để có phép đo chính xác.
 
 ## Tài nguyên
 

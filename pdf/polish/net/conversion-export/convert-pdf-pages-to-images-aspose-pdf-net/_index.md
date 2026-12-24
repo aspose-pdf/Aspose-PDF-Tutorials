@@ -133,16 +133,21 @@ Poznaj inne funkcje Aspose.PDF, takie jak wyodrębnianie tekstu lub wypełnianie
 Spróbuj wdrożyć to rozwiązanie w swoim projekcie i zobacz, jak usprawni ono zadania związane z przetwarzaniem dokumentów!
 
 ## Sekcja FAQ
-1. **Jak mogę przekonwertować strony PDF do formatu PNG zamiast JPEG?**
-   - Używać `ImageFormat.Png` podczas dzwonienia `GetNextImage()` do wyjścia PNG.
-2. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, ale dodatkowe funkcje wymagają licencji.
-3. **Czy mogę konwertować pliki PDF chronione hasłem?**
-   - Tak, podaj hasło za pomocą `BindPdf` z przeciążeniem, które je akceptuje.
-4. **Co zrobić, jeśli moje zdjęcia są rozmazane?**
-   - Przed konwersją dostosuj ustawienia rozdzielczości obrazu, aby uzyskać lepszą jakość.
-5. **Jak mogę zintegrować Aspose.PDF z innymi systemami?**
-   - Zapoznaj się z możliwościami integracji interfejsów API REST lub użyj usług Aspose Cloud.
+
+**Jak mogę przekonwertować strony PDF do formatu PNG zamiast JPEG?**  
+Używać `ImageFormat.Png` podczas dzwonienia `GetNextImage()` do wyjścia PNG.
+
+**Czy korzystanie z Aspose.PDF jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, ale dodatkowe funkcje wymagają licencji.
+
+**Czy mogę konwertować pliki PDF chronione hasłem?**  
+Tak, podaj hasło za pomocą `BindPdf` z przeciążeniem, które je akceptuje.
+
+**Co zrobić, jeśli moje zdjęcia są rozmazane?**  
+Przed konwersją dostosuj ustawienia rozdzielczości obrazu, aby uzyskać lepszą jakość.
+
+**Jak mogę zintegrować Aspose.PDF z innymi systemami?**  
+Zapoznaj się z możliwościami integracji interfejsów API REST lub użyj usług Aspose Cloud.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

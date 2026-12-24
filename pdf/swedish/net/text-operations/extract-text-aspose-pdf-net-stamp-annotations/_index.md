@@ -126,16 +126,21 @@ Du har nu lärt dig hur man extraherar text från stämpelanteckningar i PDF-fil
 Utforska fler funktioner i Aspose.PDF, som vattenmärkning eller formulärfyllning, för att förbättra dina PDF-hanteringsmöjligheter. Redo att omsätta detta i praktiken? Försök att implementera lösningen i ett verkligt scenario idag!
 
 ## FAQ-sektion
-1. **Kan jag extrahera text från vilken annoteringstyp som helst med Aspose.PDF?**
-   - Ja, du kan extrahera text från olika anteckningstyper genom att komma åt deras specifika egenskaper och utseenden.
-2. **Vilka är några vanliga problem vid extrahering av text?**
-   - Vanliga problem inkluderar felaktig annoteringsindexering eller felaktig initialisering av `TextAbsorber`.
-3. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Använd minneseffektiva tekniker, som att kassera föremål snabbt och bearbeta dokument i bitar.
-4. **Är Aspose.PDF lämplig för företagsapplikationer?**
-   - Absolut! Den är utformad för att stödja robusta, skalbara dokumenthanteringslösningar.
-5. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, det finns en gratis provperiod tillgänglig, men överväg att skaffa en licens för full funktionalitet utan begränsningar.
+
+**Kan jag extrahera text från vilken annoteringstyp som helst med Aspose.PDF?**  
+Ja, du kan extrahera text från olika anteckningstyper genom att komma åt deras specifika egenskaper och utseenden.
+
+**Vilka är några vanliga problem vid extrahering av text?**  
+Vanliga problem inkluderar felaktig annoteringsindexering eller felaktig initialisering av `TextAbsorber`.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd minneseffektiva tekniker, som att kassera föremål snabbt och bearbeta dokument i bitar.
+
+**Är Aspose.PDF lämplig för företagsapplikationer?**  
+Absolut! Den är utformad för att stödja robusta, skalbara dokumenthanteringslösningar.
+
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, det finns en gratis provperiod tillgänglig, men överväg att skaffa en licens för full funktionalitet utan begränsningar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

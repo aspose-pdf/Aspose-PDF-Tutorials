@@ -139,20 +139,20 @@ Denemeye hazır mısınız? Bu çözümü bugün uygulayın ve belge işleme sü
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET ne için kullanılır?** 
-   .NET uygulamalarında PDF dosyaları oluşturmak, işlemek ve dönüştürmek için bir kütüphanedir.
+**Aspose.PDF for .NET ne için kullanılır?**  
+.NET uygulamalarında PDF dosyaları oluşturmak, işlemek ve dönüştürmek için bir kütüphanedir.
 
-2. **Aspose.PDF'yi nasıl yüklerim?**
-   Bağımlılık olarak eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
+**Aspose.PDF'yi nasıl yüklerim?**  
+Bağımlılık olarak eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
 
-3. **Bir PDF'in tüm sayfalarını aynı anda dönüştürebilir miyim?**
-   Evet, her sayfada şunu kullanarak yineleyin: `pdfDocument.Pages.Count`.
+**Bir PDF'in tüm sayfalarını aynı anda dönüştürebilir miyim?**  
+Evet, her sayfada şunu kullanarak yineleyin: `pdfDocument.Pages.Count`.
 
-4. **PDF'leri PNG'ye dönüştürmenin faydaları nelerdir?**
-   Farklı platformlar arasında erişilebilirliği ve uyumluluğu artırır.
+**PDF'leri PNG'ye dönüştürmenin faydaları nelerdir?**  
+Farklı platformlar arasında erişilebilirliği ve uyumluluğu artırır.
 
-5. **Aspose.PDF büyük ölçekli uygulamalar için uygun mudur?**
-   Kesinlikle, ancak toplu işlem gibi performans iyileştirmelerini de göz önünde bulundurun.
+**Aspose.PDF büyük ölçekli uygulamalar için uygun mudur?**  
+Kesinlikle, ancak toplu işlem gibi performans iyileştirmelerini de göz önünde bulundurun.
 
 ## Kaynaklar
 

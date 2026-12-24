@@ -121,16 +121,21 @@ Bây giờ bạn đã thành thạo nghệ thuật chia tách PDF bằng Aspose.
 Sẵn sàng nâng cao kỹ năng quản lý tài liệu của bạn lên một tầm cao mới? Triển khai giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể tách tệp PDF mà không cần giấy phép đầy đủ không?**
-   - Có, sử dụng phiên bản dùng thử miễn phí, mặc dù có một số hạn chế.
-2. **Tôi phải xử lý lỗi trong quá trình xử lý luồng tập tin như thế nào?**
-   - Sử dụng khối try-catch để quản lý ngoại lệ một cách khéo léo.
-3. **Phải làm sao nếu ứng dụng của tôi bị sập khi xử lý các tệp lớn?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý theo từng phần hoặc tăng kích thước bộ đệm.
-4. **Có thể chia tệp PDF thành nhiều trang không liên tiếp được không?**
-   - Có, sử dụng các phương pháp như `Extract` có số trang cụ thể.
-5. **Làm thế nào để tích hợp Aspose.PDF với các hệ thống khác?**
-   - Sử dụng khả năng tương thích API để kết nối với cơ sở dữ liệu và dịch vụ web.
+
+**Tôi có thể tách tệp PDF mà không cần giấy phép đầy đủ không?**  
+Có, sử dụng phiên bản dùng thử miễn phí, mặc dù có một số hạn chế.
+
+**Tôi phải xử lý lỗi trong quá trình xử lý luồng tập tin như thế nào?**  
+Sử dụng khối try-catch để quản lý ngoại lệ một cách khéo léo.
+
+**Phải làm sao nếu ứng dụng của tôi bị sập khi xử lý các tệp lớn?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý theo từng phần hoặc tăng kích thước bộ đệm.
+
+**Có thể chia tệp PDF thành nhiều trang không liên tiếp được không?**  
+Có, sử dụng các phương pháp như `Extract` có số trang cụ thể.
+
+**Làm thế nào để tích hợp Aspose.PDF với các hệ thống khác?**  
+Sử dụng khả năng tương thích API để kết nối với cơ sở dữ liệu và dịch vụ web.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

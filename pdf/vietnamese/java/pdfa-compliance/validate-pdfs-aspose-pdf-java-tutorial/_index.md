@@ -126,20 +126,20 @@ Khi làm việc với khối lượng lớn tài liệu, hãy cân nhắc nhữn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chuẩn PDF/A-1b là gì?**  
-   *PDF/A-1b là phiên bản PDF chuẩn ISO chuyên dùng để lưu trữ kỹ thuật số.*
+**Chuẩn PDF/A-1b là gì?**  
+*PDF/A-1b là phiên bản PDF chuẩn ISO chuyên dùng để lưu trữ kỹ thuật số.*
 
-2. **Tôi có thể xác thực các tiêu chuẩn PDF khác bằng Aspose.PDF không?**  
-   *Có, bạn có thể xác thực với nhiều định dạng khác nhau như PDF/A-1a và các định dạng khác bằng cách điều chỉnh các tham số trong `validate` phương pháp.*
+**Tôi có thể xác thực các tiêu chuẩn PDF khác bằng Aspose.PDF không?**  
+*Có, bạn có thể xác thực với nhiều định dạng khác nhau như PDF/A-1a và các định dạng khác bằng cách điều chỉnh các tham số trong `validate` phương pháp.*
 
-3. **Làm thế nào để khắc phục lỗi xác thực?**  
-   *Xem lại tệp đầu ra XML để biết thông báo lỗi chi tiết và giải quyết từng vấn đề cho phù hợp.*
+**Làm thế nào để khắc phục lỗi xác thực?**  
+*Xem lại tệp đầu ra XML để biết thông báo lỗi chi tiết và giải quyết từng vấn đề cho phù hợp.*
 
-4. **Aspose.PDF có miễn phí sử dụng cho môi trường sản xuất không?**  
-   *Có phiên bản dùng thử nhưng cần phải mua giấy phép để sử dụng chính thức.*
+**Aspose.PDF có miễn phí sử dụng cho môi trường sản xuất không?**  
+*Có phiên bản dùng thử nhưng cần phải mua giấy phép để sử dụng chính thức.*
 
-5. **Tôi có thể tích hợp xác thực PDF với các ứng dụng Java khác không?**  
-   *Có, bạn có thể tích hợp chức năng này một cách liền mạch vào các dự án Java hiện có bằng API của Aspose.PDF.*
+**Tôi có thể tích hợp xác thực PDF với các ứng dụng Java khác không?**  
+*Có, bạn có thể tích hợp chức năng này một cách liền mạch vào các dự án Java hiện có bằng API của Aspose.PDF.*
 
 ## Tài nguyên
 

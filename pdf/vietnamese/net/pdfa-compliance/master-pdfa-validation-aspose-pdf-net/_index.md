@@ -134,20 +134,20 @@ Sẵn sàng để nâng cao kỹ năng của bạn hơn nữa? Hãy tham gia [T�
 
 ## Phần Câu hỏi thường gặp
 
-1. **PDF/A là gì?**
-   - Định dạng tài liệu di động để lưu trữ đảm bảo bảo quản tài liệu điện tử lâu dài.
+**PDF/A là gì?**  
+Định dạng tài liệu di động để lưu trữ đảm bảo bảo quản tài liệu điện tử lâu dài.
 
-2. **Tôi có thể xác thực các tệp không phải PDF/A bằng Aspose.PDF không?**
-   - Aspose.PDF tập trung vào việc xác thực theo các tiêu chuẩn PDF/A; các định dạng tệp khác yêu cầu các công cụ hoặc thư viện khác nhau.
+**Tôi có thể xác thực các tệp không phải PDF/A bằng Aspose.PDF không?**  
+Aspose.PDF tập trung vào việc xác thực theo các tiêu chuẩn PDF/A; các định dạng tệp khác yêu cầu các công cụ hoặc thư viện khác nhau.
 
-3. **Tôi phải xử lý lỗi xác thực như thế nào?**
-   - Kiểm tra báo cáo XML đã tạo để tìm ra các vấn đề cụ thể và điều chỉnh tài liệu của bạn cho phù hợp để giải quyết chúng.
+**Tôi phải xử lý lỗi xác thực như thế nào?**  
+Kiểm tra báo cáo XML đã tạo để tìm ra các vấn đề cụ thể và điều chỉnh tài liệu của bạn cho phù hợp để giải quyết chúng.
 
-4. **Có cách nào để tự động xác thực PDF/A ở chế độ hàng loạt không?**
-   - Có, tạo các tập lệnh lặp lại nhiều tài liệu, tự động hóa quy trình xác thực một cách hiệu quả.
+**Có cách nào để tự động xác thực PDF/A ở chế độ hàng loạt không?**  
+Có, tạo các tập lệnh lặp lại nhiều tài liệu, tự động hóa quy trình xác thực một cách hiệu quả.
 
-5. **Sự khác biệt giữa PDF/A-1a và PDF/A-1b là gì?**
-   - PDF/A-1a yêu cầu phải nhúng tất cả phông chữ được sử dụng, trong khi PDF/A-1b không có yêu cầu này nhưng hỗ trợ các tính năng quản lý màu.
+**Sự khác biệt giữa PDF/A-1a và PDF/A-1b là gì?**  
+PDF/A-1a yêu cầu phải nhúng tất cả phông chữ được sử dụng, trong khi PDF/A-1b không có yêu cầu này nhưng hỗ trợ các tính năng quản lý màu.
 
 ## Tài nguyên
 

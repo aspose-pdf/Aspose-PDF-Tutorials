@@ -155,20 +155,20 @@ In deze tutorial heb je geleerd hoe je een Aspose.PDF-licentie instelt met behul
 
 ## FAQ-sectie
 
-1. **Wat is het doel van het instellen van een licentie met behulp van een stream?**
-   - Hiermee kunnen licenties rechtstreeks uit het geheugen worden geladen, wat handig is in beperkte omgevingen.
+**Wat is het doel van het instellen van een licentie met behulp van een stream?**  
+Hiermee kunnen licenties rechtstreeks uit het geheugen worden geladen, wat handig is in beperkte omgevingen.
 
-2. **Hoe ga ik om met uitzonderingen 'bestand niet gevonden' in Aspose.PDF?**
-   - Gebruik `FileNotFoundException` om fouten die verband houden met onjuiste paden vast te leggen en te registreren.
+**Hoe ga ik om met uitzonderingen 'bestand niet gevonden' in Aspose.PDF?**  
+Gebruik `FileNotFoundException` om fouten die verband houden met onjuiste paden vast te leggen en te registreren.
 
-3. **Kan ik Aspose.PDF voor Java gebruiken zonder licentie?**
-   - Ja, maar dit gebeurt in de evaluatiemodus, met beperkingen qua functionaliteit.
+**Kan ik Aspose.PDF voor Java gebruiken zonder licentie?**  
+Ja, maar dit gebeurt in de evaluatiemodus, met beperkingen qua functionaliteit.
 
-4. **Wat zijn de voordelen van het gebruik van streams voor licenties?**
-   - Streams bieden flexibiliteit in omgevingen waarin directe toegang tot bestanden niet haalbaar is.
+**Wat zijn de voordelen van het gebruik van streams voor licenties?**  
+Streams bieden flexibiliteit in omgevingen waarin directe toegang tot bestanden niet haalbaar is.
 
-5. **Hoe optimaliseer ik de prestaties bij het werken met grote PDF's?**
-   - Gebruik efficiënte geheugenbeheertechnieken en zorg voor een correcte opschoning van bronnen.
+**Hoe optimaliseer ik de prestaties bij het werken met grote PDF's?**  
+Gebruik efficiënte geheugenbeheertechnieken en zorg voor een correcte opschoning van bronnen.
 
 ## Bronnen
 

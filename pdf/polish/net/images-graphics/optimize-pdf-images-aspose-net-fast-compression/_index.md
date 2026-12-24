@@ -97,16 +97,22 @@ Podczas optymalizacji plików PDF należy wziąć pod uwagę następujące kwest
 W tym przewodniku dowiedziałeś się, jak skutecznie zmniejszać obrazy w plikach PDF za pomocą Aspose.PDF dla .NET. Postępując zgodnie z tymi krokami, możesz znacznie zmniejszyć rozmiary plików bez utraty jakości, dzięki czemu dostęp do dokumentów i ich udostępnianie będzie szybsze.
 Następnie zapoznaj się z bardziej zaawansowanymi funkcjami biblioteki Aspose.PDF, aby jeszcze bardziej zwiększyć możliwości przetwarzania dokumentów.
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, tymczasowa licencja jest dostępna w celach próbnych [Tutaj](https://purchase.aspose.com/temporary-license/).
-2. **Czy kompresja obrazu wpływa na jakość?**
-   - Regulacja `ImageQuality` Parametr pozwala znaleźć równowagę pomiędzy rozmiarem i przejrzystością.
-3. **Czy Aspose.PDF jest zgodny z platformą .NET Core?**
-   - Tak, obsługuje zarówno .NET Framework, jak i .NET Core w wersji 2.0 i nowszych.
-4. **Czy mogę optymalizować pliki PDF w trybie wsadowym?**
-   - Oczywiście! Użyj pętli do przetwarzania wielu plików w logice swojej aplikacji.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, tymczasowa licencja jest dostępna w celach próbnych [Tutaj](https://purchase.aspose.com/temporary-license/).
+
+**Czy kompresja obrazu wpływa na jakość?**  
+Regulacja `ImageQuality` Parametr pozwala znaleźć równowagę pomiędzy rozmiarem i przejrzystością.
+
+**Czy Aspose.PDF jest zgodny z platformą .NET Core?**  
+Tak, obsługuje zarówno .NET Framework, jak i .NET Core w wersji 2.0 i nowszych.
+
+**Czy mogę optymalizować pliki PDF w trybie wsadowym?**  
+Oczywiście! Użyj pętli do przetwarzania wielu plików w logice swojej aplikacji.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na temat szczegółów na [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/).
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania](https://releases.aspose.com/pdf/net/).

@@ -120,16 +120,21 @@ betűtípusok PDF-ekből való kinyerése az Aspose.PDF for .NET segítségével
 **Cselekvésre ösztönzés**Próbáld ki a betűtípus-kivonás alkalmazását a következő projektedben, és tapasztald meg az általa nyújtott egyszerűséget és hatékonyságot!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF?**
-   - Sokoldalú könyvtár PDF-manipulációhoz .NET alkalmazásokban, széleskörű funkciókkal, beleértve a betűtípus-kinyerést is.
-2. **Hogyan kezeljem a betűtípus-kivonás során fellépő hibákat?**
-   - Győződjön meg arról, hogy a dokumentum elérési útja helyes, és ellenőrizze, hogy vannak-e kivételek, amelyeket a `Document` konstruktor vagy metódusok.
-3. **Ki tudom nyerni a betűtípusokat titkosított PDF-ekből?**
-   - Igen, de először vissza kell fejtened a dokumentumot az Aspose.PDF visszafejtési funkcióival.
-4. **Lehetséges csak beágyazott betűtípusokkal dolgozni?**
-   - Míg ez az oktatóanyag az összes betűtípus kinyerésére összpontosít, az Aspose.PDF lehetővé teszi a konkrét betűtípusok szűrését további konfigurációkon keresztül.
-5. **Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**
-   - Fedezd fel az Aspose.PDF API-jait, és fontold meg a csatlakozók vagy a REST API használatát a felhőszolgáltatásokkal való integrációhoz.
+
+**Mi az Aspose.PDF?**  
+Sokoldalú könyvtár PDF-manipulációhoz .NET alkalmazásokban, széleskörű funkciókkal, beleértve a betűtípus-kinyerést is.
+
+**Hogyan kezeljem a betűtípus-kivonás során fellépő hibákat?**  
+Győződjön meg arról, hogy a dokumentum elérési útja helyes, és ellenőrizze, hogy vannak-e kivételek, amelyeket a `Document` konstruktor vagy metódusok.
+
+**Ki tudom nyerni a betűtípusokat titkosított PDF-ekből?**  
+Igen, de először vissza kell fejtened a dokumentumot az Aspose.PDF visszafejtési funkcióival.
+
+**Lehetséges csak beágyazott betűtípusokkal dolgozni?**  
+Míg ez az oktatóanyag az összes betűtípus kinyerésére összpontosít, az Aspose.PDF lehetővé teszi a konkrét betűtípusok szűrését további konfigurációkon keresztül.
+
+**Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**  
+Fedezd fel az Aspose.PDF API-jait, és fontold meg a csatlakozók vagy a REST API használatát a felhőszolgáltatásokkal való integrációhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -148,20 +148,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld meg megvalósítani a megol
 
 ## GYIK szekció
 
-1. **Hogyan szabhatom testre a szöveg igazítását egy PDF-ben az Aspose.PDF segítségével?**
-   - Használat `TextState.HorizontalAlignment` tulajdonság a szöveg balra, középre vagy jobbra igazításához.
+**Hogyan szabhatom testre a szöveg igazítását egy PDF-ben az Aspose.PDF segítségével?**  
+Használat `TextState.HorizontalAlignment` tulajdonság a szöveg balra, középre vagy jobbra igazításához.
 
-2. **Hozzáadhatok több, különböző tartalomtípusú (pl. képekkel és táblázatokkal rendelkező) oldalt ugyanahhoz a dokumentumhoz?**
-   - Igen, használjon olyan módszereket, mint `Page.Paragraphs.Add()` különféle tartalomtípusok hozzáadásához az egyes oldalakhoz egyenként.
+**Hozzáadhatok több, különböző tartalomtípusú (pl. képekkel és táblázatokkal rendelkező) oldalt ugyanahhoz a dokumentumhoz?**  
+Igen, használjon olyan módszereket, mint `Page.Paragraphs.Add()` különféle tartalomtípusok hozzáadásához az egyes oldalakhoz egyenként.
 
-3. **Lehetséges PDF-et menteni PDF-től eltérő formátumban az Aspose.PDF használatával?**
-   - Bár elsősorban PDF-szerkesztésre tervezték, néhány konvertálási funkció is elérhető; a részletekért lásd a dokumentációt.
+**Lehetséges PDF-et menteni PDF-től eltérő formátumban az Aspose.PDF használatával?**  
+Bár elsősorban PDF-szerkesztésre tervezték, néhány konvertálási funkció is elérhető; a részletekért lásd a dokumentációt.
 
-4. **Hogyan kezeljem a nagy adathalmazokat PDF-ek létrehozásakor?**
-   - Használja a lapozást és optimalizálja az adatbetöltési stratégiákat a memória hatékony kezelése érdekében.
+**Hogyan kezeljem a nagy adathalmazokat PDF-ek létrehozásakor?**  
+Használja a lapozást és optimalizálja az adatbetöltési stratégiákat a memória hatékony kezelése érdekében.
 
-5. **Mi van, ha a szövegem nem fér el az oldalkereten belül?**
-   - Módosítsa a szöveg elhelyezését, vagy használja az Aspose.PDF által biztosított automatikus oldaltördelési funkciókat.
+**Mi van, ha a szövegem nem fér el az oldalkereten belül?**  
+Módosítsa a szöveg elhelyezését, vagy használja az Aspose.PDF által biztosított automatikus oldaltördelési funkciókat.
 
 ## Erőforrás
 

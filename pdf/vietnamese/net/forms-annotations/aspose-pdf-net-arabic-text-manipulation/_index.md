@@ -148,20 +148,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách tả
 Sẵn sàng áp dụng những kỹ năng này vào thực tế? Hãy triển khai giải pháp này ngay hôm nay và trải nghiệm sức mạnh của thao tác PDF tự động!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
 
-2. **Tôi phải xử lý các ký tự đặc biệt như văn bản tiếng Ả Rập trong tệp PDF như thế nào?**
-   - Đảm bảo ứng dụng của bạn sử dụng Unicode để hỗ trợ nhiều loại chữ viết, bao gồm cả tiếng Ả Rập.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
 
-3. **Aspose.PDF có thể chỉnh sửa hình ảnh trong tài liệu PDF không?**
-   - Có, nó cung cấp các phương pháp chỉnh sửa hình ảnh bên cạnh các trường biểu mẫu.
+**Tôi phải xử lý các ký tự đặc biệt như văn bản tiếng Ả Rập trong tệp PDF như thế nào?**  
+Đảm bảo ứng dụng của bạn sử dụng Unicode để hỗ trợ nhiều loại chữ viết, bao gồm cả tiếng Ả Rập.
 
-4. **Có thể ghép nhiều tệp PDF bằng Aspose.PDF không?**
-   - Hoàn toàn đúng, Aspose.PDF cung cấp các công cụ hiệu quả để ghép tài liệu một cách liền mạch.
+**Aspose.PDF có thể chỉnh sửa hình ảnh trong tài liệu PDF không?**  
+Có, nó cung cấp các phương pháp chỉnh sửa hình ảnh bên cạnh các trường biểu mẫu.
 
-5. **Aspose.PDF hỗ trợ những nền tảng nào?**
-   - Nó hỗ trợ các ứng dụng .NET Framework và .NET Core trên môi trường Windows, Linux và macOS.
+**Có thể ghép nhiều tệp PDF bằng Aspose.PDF không?**  
+Hoàn toàn đúng, Aspose.PDF cung cấp các công cụ hiệu quả để ghép tài liệu một cách liền mạch.
+
+**Aspose.PDF hỗ trợ những nền tảng nào?**  
+Nó hỗ trợ các ứng dụng .NET Framework và .NET Core trên môi trường Windows, Linux và macOS.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

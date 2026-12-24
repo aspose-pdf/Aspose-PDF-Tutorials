@@ -128,16 +128,21 @@ Posiadasz teraz wiedzę, jak wyodrębnić obrazy z dokumentów PDF za pomocą As
 Zachęcamy do eksperymentowania z kodem i dostosowywania go do swoich konkretnych potrzeb. Zachęcamy do eksplorowania innych funkcjonalności oferowanych przez Aspose.PDF w celu kompleksowego zarządzania PDF.
 
 ## Sekcja FAQ
-1. **Czy mogę wyodrębnić obrazy z plików PDF chronionych hasłem?**
-   - Tak, ale będziesz musiał podać hasło podczas łączenia dokumentu za pomocą `PdfExtractor`.
-2. **Jakie formaty obrazów można wyodrębnić?**
-   - Aspose.PDF obsługuje ekstrakcję w różnych formatach, takich jak JPEG, PNG i BMP.
-3. **Jak wydajnie obsługiwać duże dokumenty?**
-   - Aby zapewnić płynną pracę, korzystaj z przetwarzania wsadowego i uważnie monitoruj wykorzystanie pamięci.
-4. **Czy można wyodrębnić obrazy tylko z określonych stron?**
-   - Tak, użyj `setStartPage` I `setEndPage` metody przed wywołaniem `extractImage()`.
-5. **Czy tę metodę można stosować w środowisku chmurowym?**
-   - Oczywiście! Aspose.PDF dla Javy jest kompatybilny z aplikacjami w chmurze.
+
+**Czy mogę wyodrębnić obrazy z plików PDF chronionych hasłem?**  
+Tak, ale będziesz musiał podać hasło podczas łączenia dokumentu za pomocą `PdfExtractor`.
+
+**Jakie formaty obrazów można wyodrębnić?**  
+Aspose.PDF obsługuje ekstrakcję w różnych formatach, takich jak JPEG, PNG i BMP.
+
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Aby zapewnić płynną pracę, korzystaj z przetwarzania wsadowego i uważnie monitoruj wykorzystanie pamięci.
+
+**Czy można wyodrębnić obrazy tylko z określonych stron?**  
+Tak, użyj `setStartPage` I `setEndPage` metody przed wywołaniem `extractImage()`.
+
+**Czy tę metodę można stosować w środowisku chmurowym?**  
+Oczywiście! Aspose.PDF dla Javy jest kompatybilny z aplikacjami w chmurze.
 
 ## Zasoby
 - [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/)

@@ -138,16 +138,21 @@ Bây giờ bạn đã hiểu rõ cách chuyển đổi các trang PDF sang EMF b
 Hãy thử nghiệm các cấu hình khác nhau và khám phá các chức năng bổ sung do Aspose.PDF cung cấp để tận dụng tối đa khả năng của nó trong ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi các trang PDF sang định dạng khác ngoài EMF không?**
-   - Có, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh như PNG, JPEG, BMP, v.v.
-2. **Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**
-   - Nó tương thích với nhiều phiên bản .NET khác nhau; hãy đảm bảo môi trường của bạn đáp ứng các thông số kỹ thuật này.
-3. **Làm thế nào tôi có thể xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Xử lý các trang theo từng phần và quản lý bộ nhớ hiệu quả để tránh quá tải.
-4. **Có thể tùy chỉnh độ phân giải của hình ảnh đầu ra không?**
-   - Hoàn toàn có thể điều chỉnh cài đặt DPI trong `Resolution` đối tượng khi cần thiết.
-5. **Tôi có thể tìm thêm tài nguyên về chức năng của Aspose.PDF ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+
+**Tôi có thể chuyển đổi các trang PDF sang định dạng khác ngoài EMF không?**  
+Có, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh như PNG, JPEG, BMP, v.v.
+
+**Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**  
+Nó tương thích với nhiều phiên bản .NET khác nhau; hãy đảm bảo môi trường của bạn đáp ứng các thông số kỹ thuật này.
+
+**Làm thế nào tôi có thể xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Xử lý các trang theo từng phần và quản lý bộ nhớ hiệu quả để tránh quá tải.
+
+**Có thể tùy chỉnh độ phân giải của hình ảnh đầu ra không?**  
+Hoàn toàn có thể điều chỉnh cài đặt DPI trong `Resolution` đối tượng khi cần thiết.
+
+**Tôi có thể tìm thêm tài nguyên về chức năng của Aspose.PDF ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

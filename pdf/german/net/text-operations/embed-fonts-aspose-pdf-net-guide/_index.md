@@ -150,16 +150,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für .NET Schrifta
 Bereit zum Ausprobieren? Implementieren Sie diese Schritte noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Was ist das Einbetten von Schriftarten und warum ist es für PDFs wichtig?**
-   - Durch die Einbettung von Schriftarten wird sichergestellt, dass der Text auf verschiedenen Geräten einheitlich angezeigt wird, indem die Schriftartdaten in die PDF-Datei aufgenommen werden.
-2. **Kann ich nur bestimmte Schriftarten statt allen einbetten?**
-   - Ja, Sie können je nach Bedarf gezielt auswählen, welche Schriftarten eingebettet werden sollen.
-3. **Wie handhabt Aspose.PDF die Lizenzierung für das Einbetten von Schriftarten?**
-   - Aspose bietet verschiedene Lizenzierungsoptionen, darunter kostenlose Testversionen und temporäre Lizenzen zu Evaluierungszwecken.
-4. **Welche Probleme treten häufig beim Einbetten von Schriftarten auf?**
-   - Häufige Probleme sind falsche Schriftpfade oder nicht unterstützte Schriftformate. Stellen Sie sicher, dass Ihre PDF-Pfade und Schriftdateien von Aspose.PDF zugänglich sind und unterstützt werden.
-5. **Kann ich das Einbetten von Schriftarten in mehrere Dokumente automatisieren?**
-   - Ja, Sie können diesen Prozess mithilfe der API von Aspose.PDF skripten, um die Stapelverarbeitung effizient durchzuführen.
+
+**Was ist das Einbetten von Schriftarten und warum ist es für PDFs wichtig?**  
+Durch die Einbettung von Schriftarten wird sichergestellt, dass der Text auf verschiedenen Geräten einheitlich angezeigt wird, indem die Schriftartdaten in die PDF-Datei aufgenommen werden.
+
+**Kann ich nur bestimmte Schriftarten statt allen einbetten?**  
+Ja, Sie können je nach Bedarf gezielt auswählen, welche Schriftarten eingebettet werden sollen.
+
+**Wie handhabt Aspose.PDF die Lizenzierung für das Einbetten von Schriftarten?**  
+Aspose bietet verschiedene Lizenzierungsoptionen, darunter kostenlose Testversionen und temporäre Lizenzen zu Evaluierungszwecken.
+
+**Welche Probleme treten häufig beim Einbetten von Schriftarten auf?**  
+Häufige Probleme sind falsche Schriftpfade oder nicht unterstützte Schriftformate. Stellen Sie sicher, dass Ihre PDF-Pfade und Schriftdateien von Aspose.PDF zugänglich sind und unterstützt werden.
+
+**Kann ich das Einbetten von Schriftarten in mehrere Dokumente automatisieren?**  
+Ja, Sie können diesen Prozess mithilfe der API von Aspose.PDF skripten, um die Stapelverarbeitung effizient durchzuführen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

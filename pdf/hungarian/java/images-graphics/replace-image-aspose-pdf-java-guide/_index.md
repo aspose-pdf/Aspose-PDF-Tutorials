@@ -135,16 +135,21 @@ Nagy PDF fájlok kezelésekor a teljesítmény optimalizálása érdekében vegy
 Megtanultad, hogyan cserélhetsz hatékonyan egy képet egy PDF-ben az Aspose.PDF for Java segítségével. Ez a képesség időt és energiát takarít meg a dokumentumok frissítésekor. Készségeid fejlesztéséhez fedezd fel az Aspose.PDF által kínált további funkciókat, és fontold meg ennek a funkciónak az integrálását nagyobb projektekbe vagy rendszerekbe. Készen állsz a változtatások bevezetésére a munkafolyamatodban? Próbáld ki!
 
 ## GYIK szekció
-1. **Lecserélhetek több képet egyszerre az Aspose.PDF for Java használatával?**
-   - Bár a könyvtár hívásonként egy kép cseréjét teszi lehetővé, programozottan is végigmehet az oldalakon és a tárolóhelyeken.
-2. **Milyen fájlformátumok támogatottak a csere képek esetében?**
-   - Az olyan elterjedt formátumok, mint a JPEG, PNG, BMP és GIF támogatottak; ellenőrizze a kompatibilitást a PDF-verziójával.
-3. **Ingyenesen használható az Aspose.PDF?**
-   - Kezdje ingyenes próbaverzióval, de a teljes hozzáféréshez licenc vásárlása vagy ideiglenes igénylése szükséges.
-4. **Hogyan kezeljem a kivételeket a képcsere során?**
-   - Használj try-catch blokkokat a kódod körül a lehetséges hibák, például a fájl nem található vagy az érvénytelen oldalszámok kezelésére.
-5. **Integrálható ez a funkció a meglévő Java alkalmazásokba?**
-   - Igen, az Aspose.PDF-et úgy tervezték, hogy könnyen integrálható legyen, és javítsa bármely olyan Java alkalmazás teljesítményét, amely PDF-manipulációt igényel.
+
+**Lecserélhetek több képet egyszerre az Aspose.PDF for Java használatával?**  
+Bár a könyvtár hívásonként egy kép cseréjét teszi lehetővé, programozottan is végigmehet az oldalakon és a tárolóhelyeken.
+
+**Milyen fájlformátumok támogatottak a csere képek esetében?**  
+Az olyan elterjedt formátumok, mint a JPEG, PNG, BMP és GIF támogatottak; ellenőrizze a kompatibilitást a PDF-verziójával.
+
+**Ingyenesen használható az Aspose.PDF?**  
+Kezdje ingyenes próbaverzióval, de a teljes hozzáféréshez licenc vásárlása vagy ideiglenes igénylése szükséges.
+
+**Hogyan kezeljem a kivételeket a képcsere során?**  
+Használj try-catch blokkokat a kódod körül a lehetséges hibák, például a fájl nem található vagy az érvénytelen oldalszámok kezelésére.
+
+**Integrálható ez a funkció a meglévő Java alkalmazásokba?**  
+Igen, az Aspose.PDF-et úgy tervezték, hogy könnyen integrálható legyen, és javítsa bármely olyan Java alkalmazás teljesítményét, amely PDF-manipulációt igényel.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/)

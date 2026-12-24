@@ -145,16 +145,21 @@ W tym samouczku zbadaliśmy, jak wyodrębnić obrazy z pól podpisu PDF przy uż
 **Następne kroki:** Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.PDF dla platformy .NET, takimi jak wypełnianie formularzy lub podpisywanie cyfrowe, aby jeszcze bardziej zwiększyć możliwości obsługi plików PDF.
 
 ## Sekcja FAQ
-1. **Czy mogę wyodrębnić obrazy z pól niebędących podpisami?**
-   - Tak, ale będziesz musiał dostosować kod, aby obsługiwał różne typy pól.
-2. **jakich formatach mogę zapisać wyodrębnione obrazy?**
-   - Możesz wybrać dowolny obsługiwany format obrazu (JPEG, PNG itp.) za pomocą `System.Drawing.Imaging.ImageFormat`.
-3. **Jak obsługiwać wiele pól podpisu zawierających obrazy?**
-   - Przejrzyj każde pole i zastosuj logikę ekstrakcji do każdego odpowiedniego pola. `SignatureField`.
-4. **Czy korzystanie z Aspose.PDF dla platformy .NET jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w przypadku użytkowania rozszerzonego lub komercyjnego może być wymagana licencja.
-5. **Co zrobić, jeśli wystąpią problemy z wydajnością w przypadku dużych plików PDF?**
-   - Rozważ optymalizację wykorzystania zasobów i przetwarzanie dokumentów w partiach.
+
+**Czy mogę wyodrębnić obrazy z pól niebędących podpisami?**  
+Tak, ale będziesz musiał dostosować kod, aby obsługiwał różne typy pól.
+
+**jakich formatach mogę zapisać wyodrębnione obrazy?**  
+Możesz wybrać dowolny obsługiwany format obrazu (JPEG, PNG itp.) za pomocą `System.Drawing.Imaging.ImageFormat`.
+
+**Jak obsługiwać wiele pól podpisu zawierających obrazy?**  
+Przejrzyj każde pole i zastosuj logikę ekstrakcji do każdego odpowiedniego pola. `SignatureField`.
+
+**Czy korzystanie z Aspose.PDF dla platformy .NET jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak w przypadku użytkowania rozszerzonego lub komercyjnego może być wymagana licencja.
+
+**Co zrobić, jeśli wystąpią problemy z wydajnością w przypadku dużych plików PDF?**  
+Rozważ optymalizację wykorzystania zasobów i przetwarzanie dokumentów w partiach.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

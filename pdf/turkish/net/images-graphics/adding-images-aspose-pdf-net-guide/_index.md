@@ -151,20 +151,20 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve P
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?** 
-   C# kullanarak PDF dosyalarını programlı olarak oluşturmaya ve düzenlemeye yarayan bir kütüphane.
+**Aspose.PDF for .NET nedir?**  
+C# kullanarak PDF dosyalarını programlı olarak oluşturmaya ve düzenlemeye yarayan bir kütüphane.
 
-2. **Bir PDF'e birden fazla resim nasıl eklerim?**
-   Bu kılavuzda gösterildiği gibi görüntü dosyaları arasında dolaşın ve her birini XImage koleksiyonuna ekleyin.
+**Bir PDF'e birden fazla resim nasıl eklerim?**  
+Bu kılavuzda gösterildiği gibi görüntü dosyaları arasında dolaşın ve her birini XImage koleksiyonuna ekleyin.
 
-3. **Aspose.PDF'yi ASP.NET uygulamalarıyla kullanabilir miyim?**
-   Evet, sunucu taraflı PDF üretimi için web tabanlı projelere entegre edilebilir.
+**Aspose.PDF'yi ASP.NET uygulamalarıyla kullanabilir miyim?**  
+Evet, sunucu taraflı PDF üretimi için web tabanlı projelere entegre edilebilir.
 
-4. **Matris dönüşümleri ne için kullanılır?**
-   PDF sayfasındaki görüntü yerleşimini ayarlayarak konumlandırma ve ölçekleme üzerinde hassas kontrol sağlarlar.
+**Matris dönüşümleri ne için kullanılır?**  
+PDF sayfasındaki görüntü yerleşimini ayarlayarak konumlandırma ve ölçekleme üzerinde hassas kontrol sağlarlar.
 
-5. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   Eklemeden önce görüntüleri optimize edin, akışları kullandıktan sonra atma gibi bellek yönetimi tekniklerini kullanın ve Aspose.PDF'nin performans özelliklerinden yararlanın.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Eklemeden önce görüntüleri optimize edin, akışları kullandıktan sonra atma gibi bellek yönetimi tekniklerini kullanın ve Aspose.PDF'nin performans özelliklerinden yararlanın.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

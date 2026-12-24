@@ -103,16 +103,22 @@ Dzięki temu przewodnikowi nauczyłeś się korzystać z Aspose.PDF for Java, ab
 - Poznaj dodatkowe funkcje, takie jak dodawanie adnotacji i podpisów cyfrowych.
 **Wezwanie do działania**:Wypróbuj to rozwiązanie w swoim kolejnym projekcie Java i poznaj potencjał automatyzacji dzięki Aspose.PDF dla Java!
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla Java?**
-   - Solidna biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie dokumentów PDF w aplikacjach Java.
-2. **Jak uzyskać licencję na pełną funkcjonalność?**
-   - Zakup lub poproś o tymczasową licencję na stronie internetowej Aspose.
-3. **Czy mogę modyfikować inne typy pól formularzy oprócz pól tekstowych?**
-   - Tak, pola wyboru, przyciski radiowe i listy rozwijane można również modyfikować przy użyciu podobnych metod.
-4. **Jakie typowe problemy występują podczas modyfikowania plików PDF za pomocą Aspose.PDF?**
-   - Upewnij się, że Twój plik PDF nie jest zaszyfrowany ani zabezpieczony przed modyfikacjami; sprawdź zgodność wersji.
-5. **Gdzie mogę znaleźć więcej materiałów na temat pracy z Aspose.PDF w Javie?**
-   - Odwiedź oficjalne forum dokumentacji i pomocy technicznej, aby uzyskać szczegółowe przewodniki i wziąć udział w dyskusjach społeczności.
+
+**Czym jest Aspose.PDF dla Java?**  
+Solidna biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie dokumentów PDF w aplikacjach Java.
+
+**Jak uzyskać licencję na pełną funkcjonalność?**  
+Zakup lub poproś o tymczasową licencję na stronie internetowej Aspose.
+
+**Czy mogę modyfikować inne typy pól formularzy oprócz pól tekstowych?**  
+Tak, pola wyboru, przyciski radiowe i listy rozwijane można również modyfikować przy użyciu podobnych metod.
+
+**Jakie typowe problemy występują podczas modyfikowania plików PDF za pomocą Aspose.PDF?**  
+Upewnij się, że Twój plik PDF nie jest zaszyfrowany ani zabezpieczony przed modyfikacjami; sprawdź zgodność wersji.
+
+**Gdzie mogę znaleźć więcej materiałów na temat pracy z Aspose.PDF w Javie?**  
+Odwiedź oficjalne forum dokumentacji i pomocy technicznej, aby uzyskać szczegółowe przewodniki i wziąć udział w dyskusjach społeczności.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)
 - [Pobierać](https://releases.aspose.com/pdf/java/)

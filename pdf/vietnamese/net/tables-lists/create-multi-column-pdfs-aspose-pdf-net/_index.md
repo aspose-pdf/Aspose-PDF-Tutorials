@@ -158,20 +158,21 @@ Tạo PDF nhiều cột bằng Aspose.PDF cho .NET rất đơn giản khi bạn 
 Để khám phá thêm những gì Aspose.PDF có thể cung cấp, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao hơn như mã hóa PDF hoặc chữ ký số. Hãy thử triển khai các khái niệm này trong dự án tiếp theo của bạn và xem sự khác biệt mà chúng tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng giấy phép tạm thời để đánh giá.
 
-2. **Làm thế nào để thêm hình ảnh vào tệp PDF nhiều cột của tôi?**
-   - Sử dụng `Image` lớp học trong bạn `FloatingBox` hoặc các phần tài liệu khác.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể bắt đầu bằng giấy phép tạm thời để đánh giá.
 
-3. **Có thể ghép nhiều tệp PDF thành một tệp không?**
-   - Chắc chắn rồi! Aspose.PDF hỗ trợ kết hợp nhiều tài liệu một cách dễ dàng.
+**Làm thế nào để thêm hình ảnh vào tệp PDF nhiều cột của tôi?**  
+Sử dụng `Image` lớp học trong bạn `FloatingBox` hoặc các phần tài liệu khác.
 
-4. **Tôi có thể tùy chỉnh kiểu phông chữ trong khối văn bản không?**
-   - Có, sử dụng `TextState` thuộc tính để điều chỉnh phông chữ, kích thước và kiểu dáng.
+**Có thể ghép nhiều tệp PDF thành một tệp không?**  
+Chắc chắn rồi! Aspose.PDF hỗ trợ kết hợp nhiều tài liệu một cách dễ dàng.
 
-5. **Tôi phải làm gì nếu tài liệu của tôi quá lớn?**
-   - Tối ưu hóa PDF của bạn bằng cách nén hình ảnh và giảm thiểu tài nguyên nhúng.
+**Tôi có thể tùy chỉnh kiểu phông chữ trong khối văn bản không?**  
+Có, sử dụng `TextState` thuộc tính để điều chỉnh phông chữ, kích thước và kiểu dáng.
+
+**Tôi phải làm gì nếu tài liệu của tôi quá lớn?**  
+Tối ưu hóa PDF của bạn bằng cách nén hình ảnh và giảm thiểu tài nguyên nhúng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

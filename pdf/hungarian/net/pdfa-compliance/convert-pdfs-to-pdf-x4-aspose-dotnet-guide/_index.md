@@ -150,20 +150,20 @@ A következő lépések magukban foglalhatják az Aspose.PDF egyéb funkcióinak
 
 ## GYIK szekció
 
-1. **Mi az a PDF/X-4?**
-   - Ez egy szabványosított formátum a kiváló minőségű nyomtatáshoz, amely támogatja az átlátszóságot és a színkezelést.
+**Mi az a PDF/X-4?**  
+Ez egy szabványosított formátum a kiváló minőségű nyomtatáshoz, amely támogatja az átlátszóságot és a színkezelést.
 
-2. **Használhatom az Aspose.PDF-et anélkül, hogy azonnal megvásárolnám?**
-   - Igen, kezdje egy ingyenes próbaverzióval vagy ideiglenes licenccel a funkcióinak felfedezését.
+**Használhatom az Aspose.PDF-et anélkül, hogy azonnal megvásárolnám?**  
+Igen, kezdje egy ingyenes próbaverzióval vagy ideiglenes licenccel a funkcióinak felfedezését.
 
-3. **A PDF/X-4 formátumra konvertálás befolyásolja az eredeti dokumentum tartalmát?**
-   - Az átalakítási folyamat biztosítja a megfelelőséget, de a kompatibilitás érdekében módosíthatja a nem támogatott elemeket.
+**A PDF/X-4 formátumra konvertálás befolyásolja az eredeti dokumentum tartalmát?**  
+Az átalakítási folyamat biztosítja a megfelelőséget, de a kompatibilitás érdekében módosíthatja a nem támogatott elemeket.
 
-4. **Mi van, ha hibákba ütközöm a konvertálás során?**
-   - Ellenőrizd az ICC profiljaidat, és győződj meg arról, hogy minden függőség megfelelően van beállítva.
+**Mi van, ha hibákba ütközöm a konvertálás során?**  
+Ellenőrizd az ICC profiljaidat, és győződj meg arról, hogy minden függőség megfelelően van beállítva.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű dokumentumok konvertálásakor?**
-   - Használjon hatékony memóriakezelési technikákat, és fontolja meg a feladatok kisebb, kezelhetőbb részekre bontását.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű dokumentumok konvertálásakor?**  
+Használjon hatékony memóriakezelési technikákat, és fontolja meg a feladatok kisebb, kezelhetőbb részekre bontását.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

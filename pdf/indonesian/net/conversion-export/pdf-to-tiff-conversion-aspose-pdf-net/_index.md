@@ -181,20 +181,20 @@ Jelajahi lebih lanjut fungsi-fungsi di Aspose.PDF dengan meninjau [dokumentasi r
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan NuGet Package Manager atau .NET CLI seperti yang dijelaskan di bagian prasyarat.
-   
-2. **Bisakah saya mengonversi PDF berwarna ke TIFF skala abu-abu?**
-   - Ya, dengan menyesuaikan `TiffSettings` dan menggunakan konverter yang tepat.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang dijelaskan di bagian prasyarat.
 
-3. **Apa masalah umum dengan konversi PDF ke TIFF?**
-   - Pastikan pemberian lisensi dan pembuangan sumber daya yang tepat untuk menghindari kesalahan runtime.
+**Bisakah saya mengonversi PDF berwarna ke TIFF skala abu-abu?**  
+Ya, dengan menyesuaikan `TiffSettings` dan menggunakan konverter yang tepat.
 
-4. **Bagaimana cara menangani file besar selama konversi?**
-   - Pertimbangkan untuk membagi file atau mengoptimalkan penggunaan memori melalui pengaturan Aspose.PDF.
+**Apa masalah umum dengan konversi PDF ke TIFF?**  
+Pastikan pemberian lisensi dan pembuangan sumber daya yang tepat untuk menghindari kesalahan runtime.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF untuk .NET?**
-   - Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/pdf/net/) dan forum dukungan untuk bantuan tambahan.
+**Bagaimana cara menangani file besar selama konversi?**  
+Pertimbangkan untuk membagi file atau mengoptimalkan penggunaan memori melalui pengaturan Aspose.PDF.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF untuk .NET?**  
+Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/pdf/net/) dan forum dukungan untuk bantuan tambahan.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/).

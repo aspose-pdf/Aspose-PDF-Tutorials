@@ -130,16 +130,20 @@ Explorez d'autres fonctionnalités d'Aspose.PDF en expérimentant d'autres fonct
 
 ## Section FAQ
 
-1. **Comment démarrer avec Aspose.PDF pour .NET ?**
-   - Installez le package via NuGet et initialisez-le dans votre projet comme indiqué ci-dessus.
-2. **Aspose.PDF peut-il gérer efficacement les fichiers PDF volumineux ?**
-   - Oui, avec une gestion appropriée de la mémoire et des techniques de traitement par lots, il peut gérer efficacement des documents volumineux.
-3. **Existe-t-il un support pour l'extraction spécifique des filigranes d'image ?**
-   - Oui, vous pouvez identifier les artefacts d’image par leur sous-type pendant le processus d’extraction.
-4. **Quels sont les problèmes courants lors de la configuration d’Aspose.PDF ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des configurations de licence manquantes ; assurez-vous que votre environnement est correctement configuré.
-5. **Puis-je extraire des filigranes de plusieurs PDF à la fois ?**
-   - Absolument, utilisez les méthodes de traitement par lots fournies par Aspose.PDF pour gérer plusieurs fichiers simultanément.
+**Comment démarrer avec Aspose.PDF pour .NET ?**  
+Installez le package via NuGet et initialisez-le dans votre projet comme indiqué ci-dessus.
+
+**Aspose.PDF peut-il gérer efficacement les fichiers PDF volumineux ?**  
+Oui, avec une gestion appropriée de la mémoire et des techniques de traitement par lots, il peut gérer efficacement des documents volumineux.
+
+**Existe-t-il un support pour l'extraction spécifique des filigranes d'image ?**  
+Oui, vous pouvez identifier les artefacts d’image par leur sous-type pendant le processus d’extraction.
+
+**Quels sont les problèmes courants lors de la configuration d’Aspose.PDF ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des configurations de licence manquantes ; assurez-vous que votre environnement est correctement configuré.
+
+**Puis-je extraire des filigranes de plusieurs PDF à la fois ?**  
+Absolument, utilisez les méthodes de traitement par lots fournies par Aspose.PDF pour gérer plusieurs fichiers simultanément.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

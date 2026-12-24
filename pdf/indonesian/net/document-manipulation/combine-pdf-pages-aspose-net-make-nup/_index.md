@@ -155,20 +155,20 @@ Siap untuk mencobanya? Mulailah dengan mengunduh uji coba gratis Aspose.PDF dan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan perintah NuGet Package Manager atau .NET CLI seperti yang diuraikan di bagian pengaturan.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan perintah NuGet Package Manager atau .NET CLI seperti yang diuraikan di bagian pengaturan.
 
-2. **Untuk apa metode MakeNUp digunakan?**
-   - Ini mengatur ulang halaman PDF ke dalam tata letak baru berdasarkan kolom dan baris yang ditentukan.
+**Untuk apa metode MakeNUp digunakan?**  
+Ini mengatur ulang halaman PDF ke dalam tata letak baru berdasarkan kolom dan baris yang ditentukan.
 
-3. **Bisakah saya mengubah ukuran halaman secara dinamis menggunakan Aspose.PDF?**
-   - Ya, dengan pengaturan `PageSize` parameter yang sesuai dalam kode Anda.
+**Bisakah saya mengubah ukuran halaman secara dinamis menggunakan Aspose.PDF?**  
+Ya, dengan pengaturan `PageSize` parameter yang sesuai dalam kode Anda.
 
-4. **Apakah ada batasan jumlah halaman yang dapat saya proses sekaligus?**
-   - Meskipun tidak ada batasan yang ketat, kinerja dapat bervariasi berdasarkan sumber daya sistem dan ukuran dokumen.
+**Apakah ada batasan jumlah halaman yang dapat saya proses sekaligus?**  
+Meskipun tidak ada batasan yang ketat, kinerja dapat bervariasi berdasarkan sumber daya sistem dan ukuran dokumen.
 
-5. **Bagaimana cara menangani kesalahan selama manipulasi PDF?**
-   - Terapkan blok try-catch di sekitar operasi file untuk penanganan kesalahan yang kuat.
+**Bagaimana cara menangani kesalahan selama manipulasi PDF?**  
+Terapkan blok try-catch di sekitar operasi file untuk penanganan kesalahan yang kuat.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

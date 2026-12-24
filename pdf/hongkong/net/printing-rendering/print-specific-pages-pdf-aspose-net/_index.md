@@ -152,16 +152,21 @@ namespace PdfPrintingExample
 探索 Aspose.PDF 的其他功能，例如編輯或合併文檔，以進一步增強您的應用程式。
 
 ## 常見問題部分
-1. **我可以一次列印多個頁面範圍嗎？**
-   是，配置多組 `PageSettings` 和 `PrinterSettings`。
-2. **如果我的印表機未列出怎麼辦？**
-   檢查系統的可用印表機清單並更新 `PrinterName` 因此。
-3. **如何有效率地處理大型 PDF 檔案？**
-   考慮將它們拆分成更小的文件或使用 Aspose.PDF 的記憶體高效方法。
-4. **使用 Aspose.PDF 需要付費嗎？**
-   雖然可以免費試用，但長期使用則需要購買授權。
-5. **我可以進一步自訂列印佈局嗎？**
-   是的，探索其他設置 `PageSettings` 用於邊距、方向等。
+
+**我可以一次列印多個頁面範圍嗎？**  
+是，配置多組 `PageSettings` 和 `PrinterSettings`。
+
+**如果我的印表機未列出怎麼辦？**  
+檢查系統的可用印表機清單並更新 `PrinterName` 因此。
+
+**如何有效率地處理大型 PDF 檔案？**  
+考慮將它們拆分成更小的文件或使用 Aspose.PDF 的記憶體高效方法。
+
+**使用 Aspose.PDF 需要付費嗎？**  
+雖然可以免費試用，但長期使用則需要購買授權。
+
+**我可以進一步自訂列印佈局嗎？**  
+是的，探索其他設置 `PageSettings` 用於邊距、方向等。
 
 ## 資源
 - **文件**： [Aspose PDF .NET 文檔](https://reference.aspose.com/pdf/net/)

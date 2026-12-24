@@ -131,16 +131,21 @@ Je hebt geleerd hoe je PDF-pagina's kunt laden, erdoorheen kunt itereren en de o
 Ontdek de extra functionaliteiten van Aspose.PDF, zoals het samenvoegen, splitsen of versleutelen van PDF's om uw toepassingen verder te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik alleen de oriëntatie van specifieke pagina's wijzigen?**
-   - Ja, door over een subset van pagina's te itereren met behulp van paginanummers.
-2. **Wat als mijn document in eerste instantie gemengde oriëntaties heeft?**
-   - U kunt de afmetingen voorwaardelijk aanpassen op basis van de huidige afmetingen van elke pagina.
-3. **Hoe verwerkt Aspose.PDF grote documenten?**
-   - Het geheugen wordt efficiënt beheerd, maar bij zeer grote bestanden moet u rekening houden met de verwerking in delen.
-4. **Is er een manier om de wijzigingen te bekijken voordat ik het document opslaat?**
-   - Hoewel directe voorvertoning niet wordt ondersteund, kunt u tussentijdse versies opslaan en handmatig bekijken.
-5. **Kan ik dit proces automatiseren voor meerdere PDF's?**
-   - Absoluut! Implementeer batchverwerking door een map met PDF-bestanden te doorlopen.
+
+**Kan ik alleen de oriëntatie van specifieke pagina's wijzigen?**  
+Ja, door over een subset van pagina's te itereren met behulp van paginanummers.
+
+**Wat als mijn document in eerste instantie gemengde oriëntaties heeft?**  
+U kunt de afmetingen voorwaardelijk aanpassen op basis van de huidige afmetingen van elke pagina.
+
+**Hoe verwerkt Aspose.PDF grote documenten?**  
+Het geheugen wordt efficiënt beheerd, maar bij zeer grote bestanden moet u rekening houden met de verwerking in delen.
+
+**Is er een manier om de wijzigingen te bekijken voordat ik het document opslaat?**  
+Hoewel directe voorvertoning niet wordt ondersteund, kunt u tussentijdse versies opslaan en handmatig bekijken.
+
+**Kan ik dit proces automatiseren voor meerdere PDF's?**  
+Absoluut! Implementeer batchverwerking door een map met PDF-bestanden te doorlopen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -137,16 +137,20 @@ Questo tutorial ti ha guidato nell'identificazione efficiente dei tipi di immagi
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Ottimizza l'utilizzo della memoria elaborando i documenti in blocchi ed eliminando gli oggetti quando non sono più necessari.
-2. **Aspose.PDF può essere utilizzato sia per le applicazioni .NET Framework che .NET Core?**
-   - Sì, Aspose.PDF supporta entrambe le piattaforme, garantendo flessibilità in diversi ambienti.
-3. **Quali sono i tipi di immagine più comuni identificati da Aspose.PDF?**
-   - Di solito vengono gestiti i colori RGB e scala di grigi, ma è possibile controllare altri spazi colore con configurazioni aggiuntive.
-4. **Come posso risolvere i problemi durante l'estrazione delle immagini?**
-   - Assicurati che il file PDF non sia danneggiato e che siano presenti tutte le autorizzazioni necessarie per leggerlo.
-5. **Esiste un modo per elaborare le immagini dopo l'identificazione?**
-   - Sì, le immagini identificate possono essere manipolate utilizzando le funzionalità di elaborazione delle immagini di Aspose.PDF o integrate con altre librerie di gestione delle immagini.
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Ottimizza l'utilizzo della memoria elaborando i documenti in blocchi ed eliminando gli oggetti quando non sono più necessari.
+
+**Aspose.PDF può essere utilizzato sia per le applicazioni .NET Framework che .NET Core?**  
+Sì, Aspose.PDF supporta entrambe le piattaforme, garantendo flessibilità in diversi ambienti.
+
+**Quali sono i tipi di immagine più comuni identificati da Aspose.PDF?**  
+Di solito vengono gestiti i colori RGB e scala di grigi, ma è possibile controllare altri spazi colore con configurazioni aggiuntive.
+
+**Come posso risolvere i problemi durante l'estrazione delle immagini?**  
+Assicurati che il file PDF non sia danneggiato e che siano presenti tutte le autorizzazioni necessarie per leggerlo.
+
+**Esiste un modo per elaborare le immagini dopo l'identificazione?**  
+Sì, le immagini identificate possono essere manipolate utilizzando le funzionalità di elaborazione delle immagini di Aspose.PDF o integrate con altre librerie di gestione delle immagini.
 
 ## Risorse
 - [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

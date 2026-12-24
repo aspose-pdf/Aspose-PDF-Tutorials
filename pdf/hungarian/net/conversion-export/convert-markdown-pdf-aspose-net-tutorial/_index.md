@@ -106,16 +106,21 @@ Most már megtanultad, hogyan konvertálhatsz könnyedén Markdown fájlokat PDF
 **Következő lépések:** Fedezze fel az Aspose.PDF további funkcióit, és fontolja meg a projektjeiben szereplő más rendszerekkel való integrálását.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF?**
-   - Egy hatékony PDF-szerkesztő könyvtár, amely különféle formátumokat támogat, beleértve a Markdown konverziót is.
-2. **Használhatom az Aspose.PDF fájlt licenc nélkül?**
-   - A funkciókat ingyenes próbaverzióval próbálhatja ki, vagy ideiglenes licencet kérhet.
-3. **Hogyan kezelhetem a nagy Markdown fájlokat?**
-   - Győződjön meg arról, hogy a rendszere megfelelő erőforrásokkal rendelkezik, és optimalizálja a kódját a jobb teljesítmény érdekében.
-4. **Hol találok további dokumentációt az Aspose.PDF-ről?**
-   - Látogatás [Aspose PDF .NET referenciája](https://reference.aspose.com/pdf/net/).
-5. **Mi van, ha hibákba ütközöm a konvertálás során?**
-   - Ellenőrizze a hibaelhárítási részt, vagy forduljon a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) segítségért.
+
+**Mi az Aspose.PDF?**  
+Egy hatékony PDF-szerkesztő könyvtár, amely különféle formátumokat támogat, beleértve a Markdown konverziót is.
+
+**Használhatom az Aspose.PDF fájlt licenc nélkül?**  
+A funkciókat ingyenes próbaverzióval próbálhatja ki, vagy ideiglenes licencet kérhet.
+
+**Hogyan kezelhetem a nagy Markdown fájlokat?**  
+Győződjön meg arról, hogy a rendszere megfelelő erőforrásokkal rendelkezik, és optimalizálja a kódját a jobb teljesítmény érdekében.
+
+**Hol találok további dokumentációt az Aspose.PDF-ről?**  
+Látogatás [Aspose PDF .NET referenciája](https://reference.aspose.com/pdf/net/).
+
+**Mi van, ha hibákba ütközöm a konvertálás során?**  
+Ellenőrizze a hibaelhárítási részt, vagy forduljon a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF .NET referencia](https://reference.aspose.com/pdf/net/)

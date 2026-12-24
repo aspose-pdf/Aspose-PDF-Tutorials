@@ -128,16 +128,21 @@ W tym samouczku nauczyłeś się **jak konwertować mobixml** poprzez konwersję
 
 ## Sekcja FAQ
 ### Częste pytania dotyczące konwersji PDF przy użyciu Aspose.PDF Java
-1. **Jakie formaty mogę konwertować z PDF przy użyciu Aspose.PDF?**  
-   - Możesz konwertować PDF do różnych formatów, w tym MobiXML, HTML i innych.  
-2. **Jak radzić sobie z dużymi plikami przy konwersji do MobiXML?**  
-   - Rozważ przetwarzanie w partiach i uważnie monitoruj zasoby systemowe.  
-3. **Czy możliwe jest konwertowanie bez licencji?**  
-   - Tak, ale z ograniczeniami, takimi jak znaki wodne wersji próbnej w wyniku.  
-4. **Czy ten proces można zautomatyzować dla wielu plików?**  
-   - Oczywiście! Użyj skryptów lub zintegrować z procesami wsadowymi w celu automatyzacji.  
-5. **Co zrobić, gdy napotkam problemy z pamięcią podczas konwersji?**  
-   - Niezwłocznie zwalniaj obiekty Document i optymalizuj środowisko Javy.
+
+**Jakie formaty mogę konwertować z PDF przy użyciu Aspose.PDF?**  
+Możesz konwertować PDF do różnych formatów, w tym MobiXML, HTML i innych.  
+
+**Jak radzić sobie z dużymi plikami przy konwersji do MobiXML?**  
+Rozważ przetwarzanie w partiach i uważnie monitoruj zasoby systemowe.  
+
+**Czy możliwe jest konwertowanie bez licencji?**  
+Tak, ale z ograniczeniami, takimi jak znaki wodne wersji próbnej w wyniku.  
+
+**Czy ten proces można zautomatyzować dla wielu plików?**  
+Oczywiście! Użyj skryptów lub zintegrować z procesami wsadowymi w celu automatyzacji.  
+
+**Co zrobić, gdy napotkam problemy z pamięcią podczas konwersji?**  
+Niezwłocznie zwalniaj obiekty Document i optymalizuj środowisko Javy.
 
 ## Dodatkowe często zadawane pytania
 **Q: Czym różni się tymczasowa licencja aspose pdf od pełnej licencji?**  

@@ -135,20 +135,20 @@ Siap untuk menerapkannya? Cobalah terapkan solusinya dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Anda dapat menginstalnya melalui NuGet menggunakan `dotnet add package Aspose.PDF` atau melalui Manajer Paket dengan `Install-Package Aspose.PDF`.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Anda dapat menginstalnya melalui NuGet menggunakan `dotnet add package Aspose.PDF` atau melalui Manajer Paket dengan `Install-Package Aspose.PDF`.
 
-2. **Bagaimana jika PDF saya tidak dilindungi kata sandi?**
-   - Kode tersebut hanya akan menunjukkan bahwa tidak ada perlindungan kata sandi, dan Anda dapat melanjutkan tanpa perlu memverifikasi kata sandi.
+**Bagaimana jika PDF saya tidak dilindungi kata sandi?**  
+Kode tersebut hanya akan menunjukkan bahwa tidak ada perlindungan kata sandi, dan Anda dapat melanjutkan tanpa perlu memverifikasi kata sandi.
 
-3. **Bisakah saya menggunakan ini untuk memproses banyak file secara batch?**
-   - Ya, modifikasi skrip untuk mengulangi direktori file dan menerapkan logika verifikasi yang sama.
+**Bisakah saya menggunakan ini untuk memproses banyak file secara batch?**  
+Ya, modifikasi skrip untuk mengulangi direktori file dan menerapkan logika verifikasi yang sama.
 
-4. **Apa yang terjadi jika kata sandi yang dimasukkan salah?**
-   - Sebuah `InvalidPasswordException` akan tertangkap, sehingga Anda dapat menanganinya dengan baik dalam aplikasi Anda.
+**Apa yang terjadi jika kata sandi yang dimasukkan salah?**  
+Sebuah `InvalidPasswordException` akan tertangkap, sehingga Anda dapat menanganinya dengan baik dalam aplikasi Anda.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**
-   - Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) dan jelajahi fitur tambahan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**  
+Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) dan jelajahi fitur tambahan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

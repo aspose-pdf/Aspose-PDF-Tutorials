@@ -195,20 +195,20 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan memanipulasi teks da
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah gaya font?**
-   - Menggunakan `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` untuk mengatur gaya font baru.
+**Bagaimana cara mengubah gaya font?**  
+Menggunakan `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` untuk mengatur gaya font baru.
 
-2. **Bagaimana jika teks saya tidak ditampilkan dengan benar?**
-   - Pastikan semua font yang diperlukan telah terinstal dan dapat diakses oleh aplikasi Anda.
+**Bagaimana jika teks saya tidak ditampilkan dengan benar?**  
+Pastikan semua font yang diperlukan telah terinstal dan dapat diakses oleh aplikasi Anda.
 
-3. **Dapatkah saya menggunakan Aspose.PDF untuk pemrosesan batch?**
-   - Ya, rancang solusi Anda untuk menangani banyak dokumen secara efisien menggunakan loop atau pemrosesan paralel.
+**Dapatkah saya menggunakan Aspose.PDF untuk pemrosesan batch?**  
+Ya, rancang solusi Anda untuk menangani banyak dokumen secara efisien menggunakan loop atau pemrosesan paralel.
 
-4. **Apakah ada dukungan untuk versi PDF yang berbeda?**
-   - Aspose.PDF mendukung berbagai standar PDF; pastikan kompatibilitas dengan menentukan versi yang diinginkan selama pembuatan dokumen jika diperlukan.
+**Apakah ada dukungan untuk versi PDF yang berbeda?**  
+Aspose.PDF mendukung berbagai standar PDF; pastikan kompatibilitas dengan menentukan versi yang diinginkan selama pembuatan dokumen jika diperlukan.
 
-5. **Bagaimana cara memperoleh lisensi sementara?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan dan menghapus batasan uji coba.
+**Bagaimana cara memperoleh lisensi sementara?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan dan menghapus batasan uji coba.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi dokumentasi API yang komprehensif di [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).

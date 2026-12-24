@@ -128,16 +128,21 @@ Artık Aspose.PDF for .NET kullanarak PDF'lerinize alt yer imleri ekleme konusun
 PDF'lerinizi geliştirmeye hazır mısınız? Bu değişiklikleri bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Yer imlerinin tüm cihazlarda görünür olmasını nasıl sağlarım?**
-   - Farklı PDF okuyucularında test yaparak uyumluluğu sağlayın; çünkü bazıları yer imlerini farklı şekilde işleyebilir.
-2. **Belge başlıklarından programlı olarak yer imleri oluşturabilir miyim?**
-   - Evet, Aspose.PDF'in metin çıkarma özelliklerini kullanarak başlıklara göre yer imlerini tanımlayın ve oluşturun.
-3. **Çocuk yer imlerini kullanmanın faydaları nelerdir?**
-   - İlgili içerikleri gruplayarak kullanıcı deneyimini geliştiren yapılandırılmış bir gezinme sistemi sağlarlar.
-4. **Aspose.PDF for .NET'te yer imlerine resim veya simge eklemek mümkün müdür?**
-   - Yer imi metnine doğrudan resim ekleme desteklenmese de, görsel ipuçları stil ve belge tasarımı yoluyla uygulanabilir.
-5. **Mevcut yer imlerini kaybetmeden büyük PDF'lerdeki güncellemeleri nasıl hallederim?**
-   - Belgeyi yükleyin, değişiklikleri uygulayın, ardından yer imlerini açıkça değiştirilmediği sürece korumak için yeniden kaydedin.
+
+**Yer imlerinin tüm cihazlarda görünür olmasını nasıl sağlarım?**  
+Farklı PDF okuyucularında test yaparak uyumluluğu sağlayın; çünkü bazıları yer imlerini farklı şekilde işleyebilir.
+
+**Belge başlıklarından programlı olarak yer imleri oluşturabilir miyim?**  
+Evet, Aspose.PDF'in metin çıkarma özelliklerini kullanarak başlıklara göre yer imlerini tanımlayın ve oluşturun.
+
+**Çocuk yer imlerini kullanmanın faydaları nelerdir?**  
+İlgili içerikleri gruplayarak kullanıcı deneyimini geliştiren yapılandırılmış bir gezinme sistemi sağlarlar.
+
+**Aspose.PDF for .NET'te yer imlerine resim veya simge eklemek mümkün müdür?**  
+Yer imi metnine doğrudan resim ekleme desteklenmese de, görsel ipuçları stil ve belge tasarımı yoluyla uygulanabilir.
+
+**Mevcut yer imlerini kaybetmeden büyük PDF'lerdeki güncellemeleri nasıl hallederim?**  
+Belgeyi yükleyin, değişiklikleri uygulayın, ardından yer imlerini açıkça değiştirilmediği sürece korumak için yeniden kaydedin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

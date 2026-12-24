@@ -118,16 +118,21 @@ Sebagai langkah selanjutnya, jelajahi fitur Aspose.PDF yang lebih canggih atau p
 **Ajakan Bertindak:** Terapkan strategi ini dalam proyek Anda dan rasakan langsung kekuatan Aspose.PDF .NET!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani PDF berukuran besar?**
-   - Gunakan praktik manajemen memori yang efisien dan proses dokumen dalam potongan-potongan jika memungkinkan.
-2. **Bisakah Aspose.PDF membaca semua jenis bidang tombol?**
-   - Ya, mendukung berbagai jenis bidang tombol dalam formulir PDF.
-3. **Apakah ada cara untuk mengubah opsi tombol dalam PDF?**
-   - Tentu saja! Jelajahi dokumentasi Aspose.PDF untuk metode yang terkait dengan pengeditan dan pembuatan kolom formulir.
-4. **Bagaimana jika nama bidang saya tidak sama persis?**
-   - Periksa kembali nama bidang dalam PDF; bahkan perbedaan kecil dapat menyebabkan kesalahan.
-5. **Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**
-   - Meskipun panduan ini berfokus pada .NET, Aspose.PDF juga tersedia untuk Java dan platform lainnya.
+
+**Bagaimana cara menangani PDF berukuran besar?**  
+Gunakan praktik manajemen memori yang efisien dan proses dokumen dalam potongan-potongan jika memungkinkan.
+
+**Bisakah Aspose.PDF membaca semua jenis bidang tombol?**  
+Ya, mendukung berbagai jenis bidang tombol dalam formulir PDF.
+
+**Apakah ada cara untuk mengubah opsi tombol dalam PDF?**  
+Tentu saja! Jelajahi dokumentasi Aspose.PDF untuk metode yang terkait dengan pengeditan dan pembuatan kolom formulir.
+
+**Bagaimana jika nama bidang saya tidak sama persis?**  
+Periksa kembali nama bidang dalam PDF; bahkan perbedaan kecil dapat menyebabkan kesalahan.
+
+**Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**  
+Meskipun panduan ini berfokus pada .NET, Aspose.PDF juga tersedia untuk Java dan platform lainnya.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -129,16 +129,21 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan távolíthat el grafikákat P
 **Cselekvésre ösztönzés:** Próbálja ki ezt a megoldást a projektjeiben még ma, és nézze meg, hogyan javítja a dokumentumkezelést!
 
 ## GYIK szekció
-1. **Eltávolíthatok grafikákat bármelyik PDF-ből?**
-   - Igen, amennyiben a dokumentum hozzáférhető és nincs titkosítva.
-2. **Mi van, ha a dokumentum mérete nem csökken a grafikák eltávolítása után?**
-   - Ellenőrizze, hogy vannak-e további tényezők, amelyek továbbra is hozzájárulhatnak a fájlmérethez.
-3. **Hogyan kezelhetem hatékonyan a sok oldalas dokumentumokat?**
-   - Fontolja meg a kötegelt feldolgozást vagy a többszálú feldolgozást, ahol lehetséges.
-4. **Lehetséges ez a folyamat automatizálni több fájl esetében?**
-   - Igen, hozz létre egy szkriptet, amely végigmegy a PDF-fájlok könyvtárain, és alkalmazza az eltávolítási logikát.
-5. **Hol találok bonyolultabb példákat?**
-   - Látogatás [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) haladó forgatókönyvekhez és kódmintákhoz.
+
+**Eltávolíthatok grafikákat bármelyik PDF-ből?**  
+Igen, amennyiben a dokumentum hozzáférhető és nincs titkosítva.
+
+**Mi van, ha a dokumentum mérete nem csökken a grafikák eltávolítása után?**  
+Ellenőrizze, hogy vannak-e további tényezők, amelyek továbbra is hozzájárulhatnak a fájlmérethez.
+
+**Hogyan kezelhetem hatékonyan a sok oldalas dokumentumokat?**  
+Fontolja meg a kötegelt feldolgozást vagy a többszálú feldolgozást, ahol lehetséges.
+
+**Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+Igen, hozz létre egy szkriptet, amely végigmegy a PDF-fájlok könyvtárain, és alkalmazza az eltávolítási logikát.
+
+**Hol találok bonyolultabb példákat?**  
+Látogatás [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) haladó forgatókönyvekhez és kódmintákhoz.
 
 ## Erőforrás
 - **Dokumentáció:** [Tudjon meg többet az Aspose.PDF-ről](https://reference.aspose.com/pdf/net/)

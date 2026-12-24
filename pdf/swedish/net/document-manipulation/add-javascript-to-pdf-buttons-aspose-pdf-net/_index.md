@@ -150,20 +150,20 @@ den här handledningen har du lärt dig hur du lägger till JavaScript i tryckkn
 
 ## FAQ-sektion
 
-1. **Hur integrerar jag Aspose.PDF i mina befintliga .NET-projekt?**
-   - Installera via NuGet och initiera med `FormEditor`.
+**Hur integrerar jag Aspose.PDF i mina befintliga .NET-projekt?**  
+Installera via NuGet och initiera med `FormEditor`.
 
-2. **Kan JavaScript läggas till i andra formulärfält förutom tryckknappar?**
-   - Ja, du kan tillämpa skript på olika interaktiva element i en PDF-fil.
+**Kan JavaScript läggas till i andra formulärfält förutom tryckknappar?**  
+Ja, du kan tillämpa skript på olika interaktiva element i en PDF-fil.
 
-3. **Vilka är begränsningarna med JavaScript i PDF-filer med Aspose.PDF?**
-   - Begränsad av PDF-visningsfunktioner och säkerhetsinställningar.
+**Vilka är begränsningarna med JavaScript i PDF-filer med Aspose.PDF?**  
+Begränsad av PDF-visningsfunktioner och säkerhetsinställningar.
 
-4. **Hur felsöker jag problem med att JavaScript inte körs i PDF?**
-   - Se till att ditt skript är korrekt tilldelat och verifiera kompatibiliteten med din PDF-läsare.
+**Hur felsöker jag problem med att JavaScript inte körs i PDF?**  
+Se till att ditt skript är korrekt tilldelat och verifiera kompatibiliteten med din PDF-läsare.
 
-5. **Är det möjligt att testa mina skript utan att köpa en licens?**
-   - Ja, använd den kostnadsfria provperioden eller den tillfälliga licensen för teständamål.
+**Är det möjligt att testa mina skript utan att köpa en licens?**  
+Ja, använd den kostnadsfria provperioden eller den tillfälliga licensen för teständamål.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

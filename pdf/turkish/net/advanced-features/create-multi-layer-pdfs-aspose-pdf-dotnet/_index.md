@@ -141,20 +141,21 @@ Artık, Aspose.PDF for .NET kullanarak çok katmanlı PDF'leri kolaylıkla oluş
 Daha derinlere dalmaya hazır mısınız? Bugünden itibaren denemeye başlayın!
 
 ## SSS Bölümü (H2)
-1. **PDF dosyamın yazı tipini nasıl değiştirebilirim?**
-   - Kullanmak `TextState.FontStyle` bir içinde `TextFragment`.
 
-2. **Görsellerim düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Resim yollarının doğru ve erişilebilir olduğundan emin olun.
+**PDF dosyamın yazı tipini nasıl değiştirebilirim?**  
+Kullanmak `TextState.FontStyle` bir içinde `TextFragment`.
 
-3. **Aspose.PDF belgelerin toplu işlenmesinde kullanılabilir mi?**
-   - Evet, birden fazla dosyanın verimli bir şekilde işlenmesini destekler.
+**Görsellerim düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Resim yollarının doğru ve erişilebilir olduğundan emin olun.
 
-4. **Aspose.PDF ile ilgili lisanslama sorunlarını nasıl çözebilirim?**
-   - Şuna bakın: [Aspose Satın Alma](https://purchase.aspose.com/buy) Lisans detayları için sayfaya gidin.
+**Aspose.PDF belgelerin toplu işlenmesinde kullanılabilir mi?**  
+Evet, birden fazla dosyanın verimli bir şekilde işlenmesini destekler.
 
-5. **PDF'im kaydedilmiyorsa bazı genel sorun giderme adımları nelerdir?**
-   - Dosya yollarını, izinleri kontrol edin ve Belge nesnesinin düzgün başlatıldığından emin olun.
+**Aspose.PDF ile ilgili lisanslama sorunlarını nasıl çözebilirim?**  
+Şuna bakın: [Aspose Satın Alma](https://purchase.aspose.com/buy) Lisans detayları için sayfaya gidin.
+
+**PDF'im kaydedilmiyorsa bazı genel sorun giderme adımları nelerdir?**  
+Dosya yollarını, izinleri kontrol edin ve Belge nesnesinin düzgün başlatıldığından emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı rehberler [Aspose Belgeleri](https://reference.aspose.com/pdf/net/)

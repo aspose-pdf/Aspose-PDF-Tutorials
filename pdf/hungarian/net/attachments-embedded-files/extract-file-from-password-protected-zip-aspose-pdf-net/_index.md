@@ -159,20 +159,20 @@ Fedezze fel az Aspose.PDF további funkcióit a részletes dokumentációjában 
 
 ## GYIK szekció
 
-1. **Mi az az Ionic.Zip?**
-   - Ez egy .NET könyvtár, amelyet ZIP archívumműveletek kezelésére használnak, beleértve a jelszóvédelmet is.
+**Mi az az Ionic.Zip?**  
+Ez egy .NET könyvtár, amelyet ZIP archívumműveletek kezelésére használnak, beleértve a jelszóvédelmet is.
 
-2. **Ki lehet csomagolni több fájlt egyszerre?**
-   - Igen, ismételje meg `zf.Entries` és hasonló kinyerési logikát alkalmazzon minden fájlhoz.
+**Ki lehet csomagolni több fájlt egyszerre?**  
+Igen, ismételje meg `zf.Entries` és hasonló kinyerési logikát alkalmazzon minden fájlhoz.
 
-3. **Hogyan kezeljem a helytelen jelszavakat az alkalmazásomban?**
-   - Hibakeresés megvalósítása a következő területen: `ExtractWithPassword` módszer a kivételek szabályos kezelésére.
+**Hogyan kezeljem a helytelen jelszavakat az alkalmazásomban?**  
+Hibakeresés megvalósítása a következő területen: `ExtractWithPassword` módszer a kivételek szabályos kezelésére.
 
-4. **Van mód a teljesítmény javítására nagy ZIP fájlok esetén?**
-   - A jobb teljesítmény érdekében érdemes lehet az archívumokat kisebb darabokban feldolgozni, vagy aszinkron metódusokat használni.
+**Van mód a teljesítmény javítására nagy ZIP fájlok esetén?**  
+A jobb teljesítmény érdekében érdemes lehet az archívumokat kisebb darabokban feldolgozni, vagy aszinkron metódusokat használni.
 
-5. **Melyek a memóriakezelés legjobb gyakorlatai .NET alkalmazásokban?**
-   - Használat `using` kimutatások, a nem kezelt erőforrások azonnali megsemmisítése és hatékony adatstruktúrák kihasználása.
+**Melyek a memóriakezelés legjobb gyakorlatai .NET alkalmazásokban?**  
+Használat `using` kimutatások, a nem kezelt erőforrások azonnali megsemmisítése és hatékony adatstruktúrák kihasználása.
 
 ## Erőforrás
 

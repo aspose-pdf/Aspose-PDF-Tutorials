@@ -157,16 +157,21 @@ Sekarang, Anda seharusnya sudah memahami cara membuat PDF yang diberi tag menggu
 Siap membuat PDF bertag Anda sendiri? Coba terapkan solusinya hari ini!
 
 ## Bagian FAQ
-1. **Apa itu PDF yang diberi tag?**
-   - PDF yang diberi tag menyertakan struktur semantik, meningkatkan aksesibilitas bagi pembaca layar.
-2. **Dapatkah saya menambahkan gambar ke PDF yang diberi tag menggunakan Aspose.PDF?**
-   - Ya, Anda dapat menyertakan gambar dan menandainya mirip dengan elemen teks.
-3. **Bagaimana cara menangani dokumen besar secara efisien?**
-   - Pisahkan dokumen menjadi beberapa bagian dan optimalkan penggunaan sumber daya seperti dibahas di atas.
-4. **Bahasa apa saja yang didukung untuk penandaan?**
-   - Kode bahasa ISO 639-1 apa pun didukung; rujuk dokumentasi Aspose untuk spesifikasinya.
-5. **Apakah ada batasan jumlah tajuk atau blok teks dalam PDF?**
-   - Tidak, tetapi kinerjanya dapat bervariasi bergantung pada ukuran dan kompleksitas dokumen.
+
+**Apa itu PDF yang diberi tag?**  
+PDF yang diberi tag menyertakan struktur semantik, meningkatkan aksesibilitas bagi pembaca layar.
+
+**Dapatkah saya menambahkan gambar ke PDF yang diberi tag menggunakan Aspose.PDF?**  
+Ya, Anda dapat menyertakan gambar dan menandainya mirip dengan elemen teks.
+
+**Bagaimana cara menangani dokumen besar secara efisien?**  
+Pisahkan dokumen menjadi beberapa bagian dan optimalkan penggunaan sumber daya seperti dibahas di atas.
+
+**Bahasa apa saja yang didukung untuk penandaan?**  
+Kode bahasa ISO 639-1 apa pun didukung; rujuk dokumentasi Aspose untuk spesifikasinya.
+
+**Apakah ada batasan jumlah tajuk atau blok teks dalam PDF?**  
+Tidak, tetapi kinerjanya dapat bervariasi bergantung pada ukuran dan kompleksitas dokumen.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

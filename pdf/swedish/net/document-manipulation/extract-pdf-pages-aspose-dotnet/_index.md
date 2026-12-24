@@ -152,20 +152,20 @@ I den här handledningen har du lärt dig hur du extraherar specifika sidor frå
 
 ## FAQ-sektion
 
-1. **Kan jag extrahera icke-sekventiella sidor med Aspose.PDF?**
-   - Ja, du kan ange flera sidintervall med ett enda anrop genom att ändra `Extract` metodparametrar i enlighet därmed.
-   
-2. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Övervaka minnesanvändningen och överväg att dela upp bearbetningen i mindre uppgifter för att optimera prestandan.
+**Kan jag extrahera icke-sekventiella sidor med Aspose.PDF?**  
+Ja, du kan ange flera sidintervall med ett enda anrop genom att ändra `Extract` metodparametrar i enlighet därmed.
 
-3. **Finns det någon gratis support tillgänglig för Aspose.PDF-användare?**
-   - Ja, du kan komma åt communityforum och [officiell supportsida](https://forum.aspose.com/c/pdf/10) för hjälp.
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Övervaka minnesanvändningen och överväg att dela upp bearbetningen i mindre uppgifter för att optimera prestandan.
 
-4. **Vilka alternativ finns det till Aspose.PDF för .NET?**
-   - Överväg bibliotek som iTextSharp eller PDFsharp om du letar efter gratis eller öppen källkod, även om de kanske inte erbjuder alla funktioner i Aspose.PDF.
+**Finns det någon gratis support tillgänglig för Aspose.PDF-användare?**  
+Ja, du kan komma åt communityforum och [officiell supportsida](https://forum.aspose.com/c/pdf/10) för hjälp.
 
-5. **Kan jag extrahera sidor från lösenordsskyddade PDF-filer?**
-   - Ja, Aspose.PDF stöder extrahering av sidor från krypterade dokument; se bara till att du har rätt dekrypteringsnyckel eller lösenord tillgängligt.
+**Vilka alternativ finns det till Aspose.PDF för .NET?**  
+Överväg bibliotek som iTextSharp eller PDFsharp om du letar efter gratis eller öppen källkod, även om de kanske inte erbjuder alla funktioner i Aspose.PDF.
+
+**Kan jag extrahera sidor från lösenordsskyddade PDF-filer?**  
+Ja, Aspose.PDF stöder extrahering av sidor från krypterade dokument; se bara till att du har rätt dekrypteringsnyckel eller lösenord tillgängligt.
 
 ## Resurser
 

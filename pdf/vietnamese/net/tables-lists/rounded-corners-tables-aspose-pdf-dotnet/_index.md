@@ -137,20 +137,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo bảng có g�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF là gì?**
-   - Một thư viện mạnh mẽ để quản lý tài liệu PDF theo chương trình trong môi trường .NET.
-   
-2. **Làm thế nào để cài đặt Aspose.PDF?**
-   - Sử dụng trình quản lý gói hoặc NuGet UI như đã nêu chi tiết ở trên để thêm vào dự án của bạn.
+**Aspose.PDF là gì?**  
+Một thư viện mạnh mẽ để quản lý tài liệu PDF theo chương trình trong môi trường .NET.
 
-3. **Tôi có thể sử dụng góc bo tròn với các kiểu bàn khác không?**
-   - Có, bạn có thể kết hợp các góc bo tròn với nhiều kiểu đường viền và màu sắc khác nhau để có những thiết kế tùy chỉnh hơn.
+**Làm thế nào để cài đặt Aspose.PDF?**  
+Sử dụng trình quản lý gói hoặc NuGet UI như đã nêu chi tiết ở trên để thêm vào dự án của bạn.
 
-4. **Một số biện pháp thực hành tốt nhất về hiệu suất khi sử dụng Aspose.PDF là gì?**
-   - Loại bỏ các vật thể kịp thời và tận dụng các chức năng tích hợp để xử lý các hoạt động phức tạp một cách hiệu quả.
+**Tôi có thể sử dụng góc bo tròn với các kiểu bàn khác không?**  
+Có, bạn có thể kết hợp các góc bo tròn với nhiều kiểu đường viền và màu sắc khác nhau để có những thiết kế tùy chỉnh hơn.
 
-5. **Có cần phải có giấy phép cho mọi mục đích sử dụng Aspose.PDF không?**
-   - Bản dùng thử miễn phí đủ để khám phá ban đầu, nhưng cần phải có giấy phép trả phí để sử dụng cho mục đích sản xuất.
+**Một số biện pháp thực hành tốt nhất về hiệu suất khi sử dụng Aspose.PDF là gì?**  
+Loại bỏ các vật thể kịp thời và tận dụng các chức năng tích hợp để xử lý các hoạt động phức tạp một cách hiệu quả.
+
+**Có cần phải có giấy phép cho mọi mục đích sử dụng Aspose.PDF không?**  
+Bản dùng thử miễn phí đủ để khám phá ban đầu, nhưng cần phải có giấy phép trả phí để sử dụng cho mục đích sản xuất.
 
 ## Tài nguyên
 

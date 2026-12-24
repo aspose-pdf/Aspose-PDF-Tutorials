@@ -159,16 +159,20 @@ Javasoljuk, hogy próbáld ki ezeket a megoldásokat, és fedezd fel az Aspose.P
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek egyszerre több PDF fájlt?**
-   - Minden fájlt ciklusban dolgozzon fel, alkalmazva a `DeleteAnnotations` módszert egyénileg.
-2. **Törölhetek szelektíven annotációkat típus vagy tulajdonságok alapján?**
-   - Igen, feltételes logikával szűrje a megjegyzéseket a törlés előtt.
-3. **Mi van, ha az Aspose.PDF licencem lejár a feldolgozás során?**
-   - Gondoskodjon a licence időben történő megújításáról, és fontolja meg a hibakezelés bevezetését az ilyen helyzetekre.
-4. **Vannak-e korlátozások a kód nem Windows rendszereken történő futtatásakor?**
-   - Az Aspose.PDF támogatja a platformfüggetlen fejlesztést, de tesztelje a megvalósítást a célkörnyezetében.
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - A hibaelhárításhoz használja az Aspose hivatalos támogatási fóruma vagy dokumentációja által biztosított forrásokat.
+**Hogyan kezelhetek egyszerre több PDF fájlt?**  
+Minden fájlt ciklusban dolgozzon fel, alkalmazva a `DeleteAnnotations` módszert egyénileg.
+
+**Törölhetek szelektíven annotációkat típus vagy tulajdonságok alapján?**  
+Igen, feltételes logikával szűrje a megjegyzéseket a törlés előtt.
+
+**Mi van, ha az Aspose.PDF licencem lejár a feldolgozás során?**  
+Gondoskodjon a licence időben történő megújításáról, és fontolja meg a hibakezelés bevezetését az ilyen helyzetekre.
+
+**Vannak-e korlátozások a kód nem Windows rendszereken történő futtatásakor?**  
+Az Aspose.PDF támogatja a platformfüggetlen fejlesztést, de tesztelje a megvalósítást a célkörnyezetében.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+A hibaelhárításhoz használja az Aspose hivatalos támogatási fóruma vagy dokumentációja által biztosított forrásokat.
 
 ## Erőforrás
 

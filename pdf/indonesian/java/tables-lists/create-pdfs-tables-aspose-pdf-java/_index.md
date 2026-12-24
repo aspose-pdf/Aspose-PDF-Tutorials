@@ -163,20 +163,20 @@ Dalam panduan ini, kami mengeksplorasi cara menggunakan Aspose.PDF untuk Java gu
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk Java?**
-   - Tambahkan dependensi Maven atau Gradle seperti yang ditunjukkan di atas, lalu unduh lisensi uji coba dari situs web mereka.
+**Bagaimana cara menginstal Aspose.PDF untuk Java?**  
+Tambahkan dependensi Maven atau Gradle seperti yang ditunjukkan di atas, lalu unduh lisensi uji coba dari situs web mereka.
 
-2. **Bisakah saya membuat PDF tanpa membeli lisensi?**
-   - Ya, Anda dapat menggunakan versi uji coba gratis untuk mengevaluasi fitur dan batasannya.
+**Bisakah saya membuat PDF tanpa membeli lisensi?**  
+Ya, Anda dapat menggunakan versi uji coba gratis untuk mengevaluasi fitur dan batasannya.
 
-3. **Apa saja kesalahan umum saat menggunakan Aspose.PDF?**
-   - Pastikan versi pustaka Anda sesuai dengan versi yang ditentukan dalam dependensi. Periksa juga pengecualian apa pun yang terkait dengan jalur file atau masalah lisensi.
+**Apa saja kesalahan umum saat menggunakan Aspose.PDF?**  
+Pastikan versi pustaka Anda sesuai dengan versi yang ditentukan dalam dependensi. Periksa juga pengecualian apa pun yang terkait dengan jalur file atau masalah lisensi.
 
-4. **Bagaimana cara menangani kumpulan data besar dalam tabel?**
-   - Pertimbangkan untuk memecah data menjadi beberapa halaman atau mengoptimalkan struktur tabel untuk kinerja yang lebih baik.
+**Bagaimana cara menangani kumpulan data besar dalam tabel?**  
+Pertimbangkan untuk memecah data menjadi beberapa halaman atau mengoptimalkan struktur tabel untuk kinerja yang lebih baik.
 
-5. **Apakah mungkin untuk menggabungkan beberapa PDF yang dibuat dengan Aspose.PDF?**
-   - Ya, Aspose.PDF menyediakan metode untuk menggabungkan beberapa dokumen menjadi satu.
+**Apakah mungkin untuk menggabungkan beberapa PDF yang dibuat dengan Aspose.PDF?**  
+Ya, Aspose.PDF menyediakan metode untuk menggabungkan beberapa dokumen menjadi satu.
 
 ## Sumber daya
 

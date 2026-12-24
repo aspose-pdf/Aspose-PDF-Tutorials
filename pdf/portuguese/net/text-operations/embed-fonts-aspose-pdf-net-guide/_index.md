@@ -150,16 +150,21 @@ Seguindo este guia, você aprendeu a incorporar fontes em PDFs usando o Aspose.P
 Pronto para experimentar? Implemente estes passos nos seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é incorporação de fontes e por que ela é importante para PDFs?**
-   - A incorporação de fontes garante que o texto apareça de forma consistente em diferentes dispositivos ao incluir os dados da fonte no arquivo PDF.
-2. **Posso incorporar apenas fontes específicas em vez de todas?**
-   - Sim, você pode escolher seletivamente quais fontes incorporar com base em suas necessidades.
-3. **Como o Aspose.PDF lida com o licenciamento para incorporação de fontes?**
-   - Aspose oferece várias opções de licenciamento, incluindo testes gratuitos e licenças temporárias para fins de avaliação.
-4. **Quais são alguns problemas comuns encontrados ao incorporar fontes?**
-   - Problemas comuns incluem caminhos de fonte incorretos ou formatos de fonte não suportados. Certifique-se de que os caminhos e arquivos de fonte do seu PDF sejam acessíveis e suportados pelo Aspose.PDF.
-5. **Posso automatizar o processo de incorporação de fontes em vários documentos?**
-   - Sim, você pode criar um script para esse processo usando a API do Aspose.PDF para lidar com o processamento em lote de forma eficiente.
+
+**O que é incorporação de fontes e por que ela é importante para PDFs?**  
+A incorporação de fontes garante que o texto apareça de forma consistente em diferentes dispositivos ao incluir os dados da fonte no arquivo PDF.
+
+**Posso incorporar apenas fontes específicas em vez de todas?**  
+Sim, você pode escolher seletivamente quais fontes incorporar com base em suas necessidades.
+
+**Como o Aspose.PDF lida com o licenciamento para incorporação de fontes?**  
+Aspose oferece várias opções de licenciamento, incluindo testes gratuitos e licenças temporárias para fins de avaliação.
+
+**Quais são alguns problemas comuns encontrados ao incorporar fontes?**  
+Problemas comuns incluem caminhos de fonte incorretos ou formatos de fonte não suportados. Certifique-se de que os caminhos e arquivos de fonte do seu PDF sejam acessíveis e suportados pelo Aspose.PDF.
+
+**Posso automatizar o processo de incorporação de fontes em vários documentos?**  
+Sim, você pode criar um script para esse processo usando a API do Aspose.PDF para lidar com o processamento em lote de forma eficiente.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

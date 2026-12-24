@@ -132,20 +132,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải ph
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF nếu hệ thống của tôi bị hạn chế quyền truy cập internet?**  
-   Bạn có thể tải xuống gói và các phụ thuộc của nó theo cách thủ công từ [Tải xuống Aspose](https://releases.aspose.com/pdf/net/) và sau đó thêm chúng vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.PDF nếu hệ thống của tôi bị hạn chế quyền truy cập internet?**  
+Bạn có thể tải xuống gói và các phụ thuộc của nó theo cách thủ công từ [Tải xuống Aspose](https://releases.aspose.com/pdf/net/) và sau đó thêm chúng vào dự án của bạn.
 
-2. **Một số vấn đề phổ biến khi truy xuất phiên bản trong các dự án .NET là gì?**  
-   Đảm bảo rằng tất cả các gói NuGet đều được cập nhật, vì các thư viện lỗi thời có thể dẫn đến sự không nhất quán trong việc truy xuất dữ liệu phiên bản.
+**Một số vấn đề phổ biến khi truy xuất phiên bản trong các dự án .NET là gì?**  
+Đảm bảo rằng tất cả các gói NuGet đều được cập nhật, vì các thư viện lỗi thời có thể dẫn đến sự không nhất quán trong việc truy xuất dữ liệu phiên bản.
 
-3. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
-   Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/pdf/net/) để đánh giá các tính năng trước khi mua giấy phép.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/pdf/net/) để đánh giá các tính năng trước khi mua giấy phép.
 
-4. **Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.PDF?**  
-   Truy cập diễn đàn cộng đồng Aspose tại [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ từ cả nhà phát triển và nhân viên hỗ trợ của Aspose.
+**Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.PDF?**  
+Truy cập diễn đàn cộng đồng Aspose tại [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ từ cả nhà phát triển và nhân viên hỗ trợ của Aspose.
 
-5. **Có thể lấy thông tin phiên bản mà không cần sử dụng Aspose.PDF không?**  
-   Trong khi bạn có thể truy cập siêu dữ liệu lắp ráp trực tiếp trong .NET, việc tận dụng Aspose.PDF sẽ đơn giản hóa quy trình với các chức năng bổ sung liên quan đến PDF.
+**Có thể lấy thông tin phiên bản mà không cần sử dụng Aspose.PDF không?**  
+Trong khi bạn có thể truy cập siêu dữ liệu lắp ráp trực tiếp trong .NET, việc tận dụng Aspose.PDF sẽ đơn giản hóa quy trình với các chức năng bổ sung liên quan đến PDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

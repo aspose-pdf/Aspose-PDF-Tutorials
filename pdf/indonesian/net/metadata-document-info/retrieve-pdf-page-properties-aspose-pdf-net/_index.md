@@ -179,16 +179,20 @@ Siap menerapkan apa yang telah Anda pelajari? Pelajari lebih dalam dengan menjel
 
 ## Bagian FAQ
 
-1. **Bisakah Aspose.PDF menangani PDF yang terenkripsi?**
-   - Ya, tetapi langkah tambahan diperlukan untuk mendekripsinya terlebih dahulu.
-2. **Apa perbedaan antara ukuran kotak seni dan kotak potong?**
-   - Kotak seni menentukan batas semua konten halaman termasuk margin, sementara kotak potong menentukan wilayah yang akan ditampilkan atau dicetak.
-3. **Bagaimana cara menangani berkas PDF besar tanpa masalah kinerja?**
-   - Gunakan operasi yang hemat memori dan proses halaman secara bertahap jika perlu.
-4. **Apakah Aspose.PDF kompatibel dengan .NET Core?**
-   - Ya, ini didukung sepenuhnya pada lingkungan .NET Core.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF untuk .NET?**
-   - Kunjungi [Repositori GitHub Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) untuk contoh proyek dan cuplikan kode.
+**Bisakah Aspose.PDF menangani PDF yang terenkripsi?**  
+Ya, tetapi langkah tambahan diperlukan untuk mendekripsinya terlebih dahulu.
+
+**Apa perbedaan antara ukuran kotak seni dan kotak potong?**  
+Kotak seni menentukan batas semua konten halaman termasuk margin, sementara kotak potong menentukan wilayah yang akan ditampilkan atau dicetak.
+
+**Bagaimana cara menangani berkas PDF besar tanpa masalah kinerja?**  
+Gunakan operasi yang hemat memori dan proses halaman secara bertahap jika perlu.
+
+**Apakah Aspose.PDF kompatibel dengan .NET Core?**  
+Ya, ini didukung sepenuhnya pada lingkungan .NET Core.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF untuk .NET?**  
+Kunjungi [Repositori GitHub Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) untuk contoh proyek dan cuplikan kode.
 
 ## Sumber daya
 

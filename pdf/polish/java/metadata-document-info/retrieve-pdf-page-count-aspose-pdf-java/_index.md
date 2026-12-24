@@ -132,16 +132,21 @@ W tym przewodniku dowiedziałeś się, jak pobierać liczbę stron z dokumentów
 **Następne kroki:** Odkryj więcej funkcji Aspose.PDF, zagłębiając się w ich [dokumentacja](https://reference.aspose.com/pdf/java/). Spróbuj zintegrować inne funkcjonalności do obsługi plików PDF, aby zwiększyć możliwości swojej aplikacji.
 ## Sekcja FAQ
 
-1. **Jaki jest główny cel pobierania liczby stron w plikach PDF?**
-   - Efektywne zarządzanie dokumentami i ich organizacja na podstawie długości lub objętości treści.
-2. **Czy mogę używać Aspose.PDF dla Java bez licencji?**
-   - Tak, możesz wypróbować aplikację za darmo, ale funkcje ewaluacyjne są ograniczone.
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Korzystaj z przetwarzania wsadowego i optymalizuj wykorzystanie pamięci, zamykając dokumenty po użyciu.
-4. **Czy istnieje jakieś ograniczenie liczby stron, które mogę przetworzyć?**
-   - Aspose.PDF jest programem zaprojektowanym do obsługi obszernych dokumentów, ale zawsze monitoruje wydajność operacji na dużą skalę.
-5. **Czy tę bibliotekę można wykorzystać w projekcie komercyjnym?**
-   - Tak, ale upewnij się, że masz odpowiednią licencję, jeśli Twój przypadek użycia wymaga pełnego dostępu do funkcji.
+**Jaki jest główny cel pobierania liczby stron w plikach PDF?**  
+Efektywne zarządzanie dokumentami i ich organizacja na podstawie długości lub objętości treści.
+
+**Czy mogę używać Aspose.PDF dla Java bez licencji?**  
+Tak, możesz wypróbować aplikację za darmo, ale funkcje ewaluacyjne są ograniczone.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Korzystaj z przetwarzania wsadowego i optymalizuj wykorzystanie pamięci, zamykając dokumenty po użyciu.
+
+**Czy istnieje jakieś ograniczenie liczby stron, które mogę przetworzyć?**  
+Aspose.PDF jest programem zaprojektowanym do obsługi obszernych dokumentów, ale zawsze monitoruje wydajność operacji na dużą skalę.
+
+**Czy tę bibliotekę można wykorzystać w projekcie komercyjnym?**  
+Tak, ale upewnij się, że masz odpowiednią licencję, jeśli Twój przypadek użycia wymaga pełnego dostępu do funkcji.
+
 ## Zasoby
 
 - **Dokumentacja:** [Dokumentacja Aspose PDF Java](https://reference.aspose.com/pdf/java/)

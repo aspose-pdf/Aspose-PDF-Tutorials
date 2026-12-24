@@ -141,20 +141,21 @@ Mostanra már könnyedén tud többrétegű PDF-eket létrehozni az Aspose.PDF f
 Készen állsz mélyebbre merülni? Kezdj el kísérletezni még ma!
 
 ## GYIK szekció (H2)
-1. **Hogyan tudom megváltoztatni a betűtípust a PDF-ben?**
-   - Használat `TextState.FontStyle` egy belül `TextFragment`.
 
-2. **Mi van, ha a képeim nem jelennek meg megfelelően?**
-   - Győződjön meg arról, hogy a képútvonalak helyesek és hozzáférhetőek.
+**Hogyan tudom megváltoztatni a betűtípust a PDF-ben?**  
+Használat `TextState.FontStyle` egy belül `TextFragment`.
 
-3. **Használható az Aspose.PDF dokumentumok kötegelt feldolgozására?**
-   - Igen, támogatja több fájl hatékony kezelését.
+**Mi van, ha a képeim nem jelennek meg megfelelően?**  
+Győződjön meg arról, hogy a képútvonalak helyesek és hozzáférhetőek.
 
-4. **Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**
-   - Lásd a [Aspose vásárlás](https://purchase.aspose.com/buy) oldal a licenc részleteiért.
+**Használható az Aspose.PDF dokumentumok kötegelt feldolgozására?**  
+Igen, támogatja több fájl hatékony kezelését.
 
-5. **Milyen gyakori hibaelhárítási lépések vannak, ha a PDF-fájlom nem mentődik?**
-   - Ellenőrizze a fájlelérési utakat, az engedélyeket, és gondoskodjon a Document objektum megfelelő inicializálásáról.
+**Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**  
+Lásd a [Aspose vásárlás](https://purchase.aspose.com/buy) oldal a licenc részleteiért.
+
+**Milyen gyakori hibaelhárítási lépések vannak, ha a PDF-fájlom nem mentődik?**  
+Ellenőrizze a fájlelérési utakat, az engedélyeket, és gondoskodjon a Document objektum megfelelő inicializálásáról.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók a következő címen: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/)

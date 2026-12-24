@@ -118,20 +118,21 @@ Megtanultad, hogyan távolíthatsz el hatékonyan mellékleteket egy PDF-ből az
 Próbálja ki ezt a megoldást még ma, és tapasztalja meg az előnyeit első kézből!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET?**
-   Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok programozott létrehozását, kezelését és konvertálását.
 
-2. **Hogyan kezelhetek nagyméretű, mellékleteket tartalmazó PDF fájlokat az Aspose.PDF használatával?**
-   Nagy dokumentumok esetén érdemes lehet darabokban feldolgozni, vagy az objektumok megfelelő eltávolításával optimalizálni a memóriahasználatot.
+**Mi az Aspose.PDF .NET?**  
+Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok programozott létrehozását, kezelését és konvertálását.
 
-3. **Eltávolíthatok bizonyos mellékleteket egy PDF-ből?**
-   Igen, használom `DeleteAttachment` a melléklet nevének megadásával az egyes fájlok célzásához.
+**Hogyan kezelhetek nagyméretű, mellékleteket tartalmazó PDF fájlokat az Aspose.PDF használatával?**  
+Nagy dokumentumok esetén érdemes lehet darabokban feldolgozni, vagy az objektumok megfelelő eltávolításával optimalizálni a memóriahasználatot.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.PDF for .NET használatakor?**
-   Gyakori kihívások közé tartoznak a helytelen fájlelérési utak és a verziókompatibilitási problémák.
+**Eltávolíthatok bizonyos mellékleteket egy PDF-ből?**  
+Igen, használom `DeleteAttachment` a melléklet nevének megadásával az egyes fájlok célzásához.
 
-5. **Hol találok további forrásokat az Aspose.PDF-en?**
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
+**Milyen gyakori problémák merülnek fel az Aspose.PDF for .NET használatakor?**  
+Gyakori kihívások közé tartoznak a helytelen fájlelérési utak és a verziókompatibilitási problémák.
+
+**Hol találok további forrásokat az Aspose.PDF-en?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes dokumentáció itt: [Aspose PDF .NET referencia](https://reference.aspose.com/pdf/net/).

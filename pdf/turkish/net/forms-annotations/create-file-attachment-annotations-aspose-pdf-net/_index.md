@@ -133,16 +133,21 @@ Artık Aspose.PDF for .NET kullanarak PDF'lere dosya ek açıklamaları ekleme b
 Keşfetmeye devam etmek için bu çözümü diğer sistemlerle entegre etmeyi veya Aspose.PDF tarafından sağlanan ek açıklama türlerini denemeyi düşünün. [Aspose belgeleri](https://reference.aspose.com/pdf/net/) Daha fazla bilgi için.
 
 ## SSS Bölümü
-1. **PDF'lerdeki dosya eki açıklamalarının amacı nedir?**
-   - Ek dosyaların doğrudan bir belgenin içine yerleştirilmesine izin vererek kullanılabilirliği ve bağlamı artırırlar.
-2. **Dosya ekleri için kullanılan simgeyi nasıl özelleştirebilirim?**
-   - Çağrı sırasında bir simge türü belirtin `CreateFileAttachment`Seçenekler arasında "Ataş" da var.
-3. **Tek bir PDF sayfasına birden fazla dosya ekleyebilir miyim?**
-   - Evet, farklı parametrelerle anotasyon oluşturma işlemini tekrarlayarak.
-4. **Aspose.PDF for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış dosya yolları ve uyumsuz kitaplık sürümleri hatalara yol açabilir.
-5. **Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işlerim?**
-   - Bellek yönetimi uygulamalarını göz önünde bulundurun ve kodunuzu büyük dosyaları sorunsuz bir şekilde işleyecek şekilde optimize edin.
+
+**PDF'lerdeki dosya eki açıklamalarının amacı nedir?**  
+Ek dosyaların doğrudan bir belgenin içine yerleştirilmesine izin vererek kullanılabilirliği ve bağlamı artırırlar.
+
+**Dosya ekleri için kullanılan simgeyi nasıl özelleştirebilirim?**  
+Çağrı sırasında bir simge türü belirtin `CreateFileAttachment`Seçenekler arasında "Ataş" da var.
+
+**Tek bir PDF sayfasına birden fazla dosya ekleyebilir miyim?**  
+Evet, farklı parametrelerle anotasyon oluşturma işlemini tekrarlayarak.
+
+**Aspose.PDF for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış dosya yolları ve uyumsuz kitaplık sürümleri hatalara yol açabilir.
+
+**Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işlerim?**  
+Bellek yönetimi uygulamalarını göz önünde bulundurun ve kodunuzu büyük dosyaları sorunsuz bir şekilde işleyecek şekilde optimize edin.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/pdf/net/)

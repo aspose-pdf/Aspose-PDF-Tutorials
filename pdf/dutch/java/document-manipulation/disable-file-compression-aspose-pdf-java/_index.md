@@ -113,16 +113,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u bestandscompressie voor in
 Ontdek meer functies van Aspose.PDF door te experimenteren met verschillende configuraties of door het te integreren in grotere projecten.
 
 ## FAQ-sectie
-1. **Kan ik deze methode gebruiken om bronnen opnieuw te comprimeren?**
-   - Ja, u kunt compressie inschakelen door de eigenschap encoding terug te zetten naar de standaardwaarde.
-2. **Is er een limiet aan de grootte van ingesloten bestanden?**
-   - Ga zorgvuldig om met de grootte van PDF-bestanden; grote bestandsgroottes kunnen de prestaties beïnvloeden.
-3. **Wat moet ik doen als ik een IOException tegenkom?**
-   - Zorg ervoor dat alle paden correct zijn en dat uitzonderingen in uw code correct worden verwerkt.
-4. **Heb ik voor elke functie een licentie nodig?**
-   - Voor sommige functies is mogelijk een licentie vereist. Raadpleeg de Aspose-documentatie voor meer informatie.
-5. **Kan ik deze methode gebruiken met niet-tekstbestanden?**
-   - Ja, elk bestandstype kan zonder compressie worden ingesloten met dezelfde aanpak.
+
+**Kan ik deze methode gebruiken om bronnen opnieuw te comprimeren?**  
+Ja, u kunt compressie inschakelen door de eigenschap encoding terug te zetten naar de standaardwaarde.
+
+**Is er een limiet aan de grootte van ingesloten bestanden?**  
+Ga zorgvuldig om met de grootte van PDF-bestanden; grote bestandsgroottes kunnen de prestaties beïnvloeden.
+
+**Wat moet ik doen als ik een IOException tegenkom?**  
+Zorg ervoor dat alle paden correct zijn en dat uitzonderingen in uw code correct worden verwerkt.
+
+**Heb ik voor elke functie een licentie nodig?**  
+Voor sommige functies is mogelijk een licentie vereist. Raadpleeg de Aspose-documentatie voor meer informatie.
+
+**Kan ik deze methode gebruiken met niet-tekstbestanden?**  
+Ja, elk bestandstype kan zonder compressie worden ingesloten met dezelfde aanpak.
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF Java API-referentie](https://reference.aspose.com/pdf/java/)

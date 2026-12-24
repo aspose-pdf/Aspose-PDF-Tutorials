@@ -139,20 +139,21 @@ den här handledningen har du lärt dig hur du skapar streckade linjer i PDF-fil
 - Överväg att integrera PDF-generering i webb- eller skrivbordsapplikationer för bredare användningsområden.
 
 ## FAQ-sektion
-1. **Hur ändrar jag färgen på en streckad linje?**
-   - Ställ in `GraphInfo.Color` egendom till någon giltig `Aspose.Pdf.Color`.
 
-2. **Kan jag skapa streckade linjer med mer komplexa mönster?**
-   - Ja, justera `DashArray` array för att definiera anpassade mönster.
+**Hur ändrar jag färgen på en streckad linje?**  
+Ställ in `GraphInfo.Color` egendom till någon giltig `Aspose.Pdf.Color`.
 
-3. **Vad händer om mitt dokument inte sparas korrekt?**
-   - Se till att din filsökväg är korrekt och skrivbar, och kontrollera om det finns några undantag när du sparar.
+**Kan jag skapa streckade linjer med mer komplexa mönster?**  
+Ja, justera `DashArray` array för att definiera anpassade mönster.
 
-4. **Är Aspose.PDF lämplig för generering av PDF-filer i stora volymer?**
-   - Absolut! Den är utformad för prestanda och skalbarhet i företagsapplikationer.
+**Vad händer om mitt dokument inte sparas korrekt?**  
+Se till att din filsökväg är korrekt och skrivbar, och kontrollera om det finns några undantag när du sparar.
 
-5. **Hur hanterar jag licensproblem under utveckling?**
-   - Använd en tillfällig licens för att testa funktionerna helt utan begränsningar.
+**Är Aspose.PDF lämplig för generering av PDF-filer i stora volymer?**  
+Absolut! Den är utformad för prestanda och skalbarhet i företagsapplikationer.
+
+**Hur hanterar jag licensproblem under utveckling?**  
+Använd en tillfällig licens för att testa funktionerna helt utan begränsningar.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF för .NET-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -142,16 +142,20 @@ using (var formEditor = new FormEditor())
 
 ## 常见问题解答部分
 
-1. **Aspose.PDF 中的 FormEditor 是什么？**
-   - 它是一个允许操作 PDF 文档中的表单字段的对象。
-2. **我可以使用 Aspose.PDF 一次复制多个文本字段吗？**
-   - 是的，通过致电 `CopyOuterField` 对于不同的字段名称和索引，请多次执行。
-3. **复制字段时如何处理错误？**
-   - 实现 try-catch 块来管理文件操作期间的异常。
-4. **可处理的 PDF 大小有限制吗？**
-   - 通常，Aspose.PDF 可以有效地处理大文件；然而，对于超大文档来说，内存管理是关键。
-5. **我可以在其他编程语言中使用 Aspose.PDF 吗？**
-   - 是的，Aspose 提供 Java、C++ 等库。查看他们的 [文档](https://reference.aspose.com/pdf/net/) 了解详情。
+**Aspose.PDF 中的 FormEditor 是什么？**  
+它是一个允许操作 PDF 文档中的表单字段的对象。
+
+**我可以使用 Aspose.PDF 一次复制多个文本字段吗？**  
+是的，通过致电 `CopyOuterField` 对于不同的字段名称和索引，请多次执行。
+
+**复制字段时如何处理错误？**  
+实现 try-catch 块来管理文件操作期间的异常。
+
+**可处理的 PDF 大小有限制吗？**  
+通常，Aspose.PDF 可以有效地处理大文件；然而，对于超大文档来说，内存管理是关键。
+
+**我可以在其他编程语言中使用 Aspose.PDF 吗？**  
+是的，Aspose 提供 Java、C++ 等库。查看他们的 [文档](https://reference.aspose.com/pdf/net/) 了解详情。
 
 ## 资源
 - **文档**：综合指南和 API 参考 [Aspose.PDF文档](https://reference。aspose.com/pdf/net/).

@@ -130,20 +130,21 @@ Teraz wiesz, jak aktualizować kolory tekstu linków w plikach PDF za pomocą As
 W kolejnym kroku rozważ zapoznanie się z innymi funkcjami Aspose.PDF, takimi jak manipulowanie formularzami lub podpisy cyfrowe, aby jeszcze bardziej rozszerzyć możliwości swojej aplikacji.
 
 ## Sekcja FAQ
-1. **Jaka jest główna funkcja pliku Aspose.PDF dla platformy .NET?**
-   - Umożliwia programistom tworzenie, modyfikowanie i manipulowanie plikami PDF w obrębie ich aplikacji.
 
-2. **Czy mogę zmienić kolor tekstu w innych częściach pliku PDF?**
-   - Tak, podobne metody można zastosować do aktualizacji koloru dowolnego tekstu poprzez identyfikację jego lokalizacji.
+**Jaka jest główna funkcja pliku Aspose.PDF dla platformy .NET?**  
+Umożliwia programistom tworzenie, modyfikowanie i manipulowanie plikami PDF w obrębie ich aplikacji.
 
-3. **Co zrobić, jeśli mój dokument zawiera wiele stron z linkami?**
-   - Będziesz musiał przejść przez każdą stronę i zastosować tę samą logikę, która została pokazana.
+**Czy mogę zmienić kolor tekstu w innych częściach pliku PDF?**  
+Tak, podobne metody można zastosować do aktualizacji koloru dowolnego tekstu poprzez identyfikację jego lokalizacji.
 
-4. **Jak zarządzać licencjami do użytku komercyjnego?**
-   - Odwiedzać [Portal zakupowy Aspose](https://purchase.aspose.com/buy) w celu uzyskania informacji o opcjach licencjonowania.
+**Co zrobić, jeśli mój dokument zawiera wiele stron z linkami?**  
+Będziesz musiał przejść przez każdą stronę i zastosować tę samą logikę, która została pokazana.
 
-5. **Jakie są najczęstsze problemy przy aktualizacji kolorów linków?**
-   - Upewnij się, że obszar wyszukiwania jest poprawnie ustawiony, a adnotacje są dokładnie zidentyfikowane, aby uniknąć pominięcia fragmentów tekstu.
+**Jak zarządzać licencjami do użytku komercyjnego?**  
+Odwiedzać [Portal zakupowy Aspose](https://purchase.aspose.com/buy) w celu uzyskania informacji o opcjach licencjonowania.
+
+**Jakie są najczęstsze problemy przy aktualizacji kolorów linków?**  
+Upewnij się, że obszar wyszukiwania jest poprawnie ustawiony, a adnotacje są dokładnie zidentyfikowane, aby uniknąć pominięcia fragmentów tekstu.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

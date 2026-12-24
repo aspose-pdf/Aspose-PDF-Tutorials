@@ -165,20 +165,20 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren, um di
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Verwenden Sie die oben angegebenen Installationsmethoden über .NET CLI, Package Manager oder NuGet UI.
+**Wie installiere ich Aspose.PDF für .NET?**  
+Verwenden Sie die oben angegebenen Installationsmethoden über .NET CLI, Package Manager oder NuGet UI.
 
-2. **Kann ich mehrere Seiten gleichzeitig bearbeiten?**
-   - Ja, geben Sie ein Array von Seitenzahlen an in `pEditor.ProcessPages`.
+**Kann ich mehrere Seiten gleichzeitig bearbeiten?**  
+Ja, geben Sie ein Array von Seitenzahlen an in `pEditor.ProcessPages`.
 
-3. **Was ist die Standardzoomstufe beim Bearbeiten einer PDF-Datei?**
-   - Der Standard-Zoomfaktor beträgt 100%, Sie können ihn jedoch anpassen mit `pEditor.Zoom`.
+**Was ist die Standardzoomstufe beim Bearbeiten einer PDF-Datei?**  
+Der Standard-Zoomfaktor beträgt 100%, Sie können ihn jedoch anpassen mit `pEditor.Zoom`.
 
-4. **Wie drehe ich Seiten in verschiedene Winkel?**
-   - Verwenden `pEditor.Rotation` und legen Sie Gradzahlen fest (z. B. 90, 180).
+**Wie drehe ich Seiten in verschiedene Winkel?**  
+Verwenden `pEditor.Rotation` und legen Sie Gradzahlen fest (z. B. 90, 180).
 
-5. **Welche Arten von Übergängen sind in Aspose.PDF verfügbar?**
-   - Es können verschiedene Übergangseffekte angewendet werden. Weitere Einzelheiten finden Sie in der Dokumentation.
+**Welche Arten von Übergängen sind in Aspose.PDF verfügbar?**  
+Es können verschiedene Übergangseffekte angewendet werden. Weitere Einzelheiten finden Sie in der Dokumentation.
 
 ## Ressourcen
 

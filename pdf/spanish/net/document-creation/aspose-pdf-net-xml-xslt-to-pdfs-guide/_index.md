@@ -114,16 +114,21 @@ Siguiendo esta guía, ha aprendido a transformar datos XML mediante XSLT a forma
 ¡Pruebe implementar esta solución en sus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es XSLT y por qué usarlo?**
-   - XSLT (Extensible Stylesheet Language Transformations) transforma datos XML en otros formatos como HTML o PDF, lo que permite una presentación flexible del contenido.
-2. **¿Puedo convertir archivos XML grandes?**
-   - Sí, pero el rendimiento puede variar según el tamaño y la complejidad del archivo. Optimice su estructura XML para una mayor eficiencia.
-3. **¿Cómo manejo los errores durante la conversión?**
-   - Verifique los detalles de la excepción en su código para diagnosticar problemas con la sintaxis XML/XSLT o las rutas de archivos.
-4. **¿Aspose.PDF es de uso gratuito?**
-   - Hay una versión de prueba disponible, pero se requiere una licencia para uso comercial sin limitaciones.
-5. **¿Se puede utilizar este método para el procesamiento por lotes?**
-   - ¡Por supuesto! Automatiza la conversión de múltiples archivos XML/XSLT a PDF mediante bucles en la lógica de tu aplicación.
+
+**¿Qué es XSLT y por qué usarlo?**  
+XSLT (Extensible Stylesheet Language Transformations) transforma datos XML en otros formatos como HTML o PDF, lo que permite una presentación flexible del contenido.
+
+**¿Puedo convertir archivos XML grandes?**  
+Sí, pero el rendimiento puede variar según el tamaño y la complejidad del archivo. Optimice su estructura XML para una mayor eficiencia.
+
+**¿Cómo manejo los errores durante la conversión?**  
+Verifique los detalles de la excepción en su código para diagnosticar problemas con la sintaxis XML/XSLT o las rutas de archivos.
+
+**¿Aspose.PDF es de uso gratuito?**  
+Hay una versión de prueba disponible, pero se requiere una licencia para uso comercial sin limitaciones.
+
+**¿Se puede utilizar este método para el procesamiento por lotes?**  
+¡Por supuesto! Automatiza la conversión de múltiples archivos XML/XSLT a PDF mediante bucles en la lógica de tu aplicación.
 
 ## Recursos
 Para más información y recursos:

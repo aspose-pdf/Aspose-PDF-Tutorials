@@ -156,20 +156,20 @@ formEditor.Save(outputDir + "/MoveFormField_out.pdf");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.PDF for .NET？**
-   - 一个强大的库，使开发人员能够在 .NET 应用程序内创建、操作和转换 PDF 文档。
+**什么是 Aspose.PDF for .NET？**  
+一个强大的库，使开发人员能够在 .NET 应用程序内创建、操作和转换 PDF 文档。
 
-2. **如何一次移动多个字段？**
-   - 使用 `MoveField` 对每个想要重新定位的字段迭代该方法。
+**如何一次移动多个字段？**  
+使用 `MoveField` 对每个想要重新定位的字段迭代该方法。
 
-3. **Aspose.PDF 可以处理加密的 PDF 吗？**
-   - 是的，但您需要提供密码才能访问和修改此类文档。
+**Aspose.PDF 可以处理加密的 PDF 吗？**  
+是的，但您需要提供密码才能访问和修改此类文档。
 
-4. **使用 Aspose.PDF 是否需要付费？**
-   - 提供免费试用；之后，您可以根据需要选择临时或购买许可证。
+**使用 Aspose.PDF 是否需要付费？**  
+提供免费试用；之后，您可以根据需要选择临时或购买许可证。
 
-5. **Aspose.PDF 支持哪些平台？**
-   - 它支持各种.NET 环境，包括.NET Framework 和.NET Core/5+。
+**Aspose.PDF 支持哪些平台？**  
+它支持各种.NET 环境，包括.NET Framework 和.NET Core/5+。
 
 ## 资源
 

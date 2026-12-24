@@ -151,16 +151,21 @@ Anda kini telah mempelajari cara mengimplementasikan Aspose.PDF .NET untuk memer
 Lanjutkan langkah ini lebih jauh dengan menjelajahi fitur-fitur tambahan di pustaka Aspose.PDF, seperti kemampuan konversi dan pengeditan PDF, untuk memanfaatkan potensinya sepenuhnya.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF .NET?**
-   - Ini adalah pustaka komprehensif untuk mengelola dan memanipulasi berkas PDF dalam aplikasi .NET.
-2. **Bagaimana cara menangani pengecualian pekerjaan cetak?**
-   - Gunakan `PrintStatus` milik `PdfViewer` untuk memeriksa dan mengelola kesalahan selama pencetakan.
-3. **Dapatkah saya menggunakan Aspose.PDF dengan bahasa pemrograman yang berbeda?**
-   - Ya, ini mendukung banyak platform termasuk Java, C++, dan Python.
-4. **Apa manfaat penggunaan peniruan identitas dalam percetakan?**
-   - Peniruan identitas memungkinkan tugas berjalan di bawah izin pengguna tertentu, sehingga meningkatkan keamanan.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan Aspose.PDF?**
-   - Kelola penggunaan memori secara efektif dengan membuang objek setelah digunakan dan pertimbangkan operasi asinkron untuk file besar.
+
+**Apa itu Aspose.PDF .NET?**  
+Ini adalah pustaka komprehensif untuk mengelola dan memanipulasi berkas PDF dalam aplikasi .NET.
+
+**Bagaimana cara menangani pengecualian pekerjaan cetak?**  
+Gunakan `PrintStatus` milik `PdfViewer` untuk memeriksa dan mengelola kesalahan selama pencetakan.
+
+**Dapatkah saya menggunakan Aspose.PDF dengan bahasa pemrograman yang berbeda?**  
+Ya, ini mendukung banyak platform termasuk Java, C++, dan Python.
+
+**Apa manfaat penggunaan peniruan identitas dalam percetakan?**  
+Peniruan identitas memungkinkan tugas berjalan di bawah izin pengguna tertentu, sehingga meningkatkan keamanan.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan Aspose.PDF?**  
+Kelola penggunaan memori secara efektif dengan membuang objek setelah digunakan dan pertimbangkan operasi asinkron untuk file besar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

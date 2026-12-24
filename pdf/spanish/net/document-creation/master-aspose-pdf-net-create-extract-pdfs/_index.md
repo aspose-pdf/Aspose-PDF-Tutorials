@@ -140,20 +140,20 @@ Al dominar la inserción de fragmentos de texto y la extracción de contenido co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Instálelo a través del Administrador de paquetes NuGet o la CLI de .NET como se describe arriba.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Instálelo a través del Administrador de paquetes NuGet o la CLI de .NET como se describe arriba.
 
-2. **¿Puedo modificar el tamaño de fuente de los fragmentos de texto de forma dinámica?**
-   - Sí, usar `TextFragment.TextState.FontSize` para establecer diferentes tamaños mediante programación.
+**¿Puedo modificar el tamaño de fuente de los fragmentos de texto de forma dinámica?**  
+Sí, usar `TextFragment.TextState.FontSize` para establecer diferentes tamaños mediante programación.
 
-3. **¿Es posible extraer contenido de varias páginas a la vez?**
-   - Iterar sobre `doc.Pages` y aplicar `GetNotifications()` para cada página individualmente.
+**¿Es posible extraer contenido de varias páginas a la vez?**  
+Iterar sobre `doc.Pages` y aplicar `GetNotifications()` para cada página individualmente.
 
-4. **¿Qué debo hacer si mi documento no se guarda correctamente?**
-   - Verifique las rutas de archivos, los permisos y asegúrese de que la biblioteca Aspose.PDF esté actualizada.
+**¿Qué debo hacer si mi documento no se guarda correctamente?**  
+Verifique las rutas de archivos, los permisos y asegúrese de que la biblioteca Aspose.PDF esté actualizada.
 
-5. **¿Puede Aspose.PDF manejar archivos PDF encriptados?**
-   - Sí, pero es posible que deba proporcionar una clave de descifrado o una contraseña según el nivel de cifrado.
+**¿Puede Aspose.PDF manejar archivos PDF encriptados?**  
+Sí, pero es posible que deba proporcionar una clave de descifrado o una contraseña según el nivel de cifrado.
 
 ## Recursos
 

@@ -124,16 +124,21 @@ I den här handledningen har vi gått igenom hur man konverterar ett PDF-dokumen
 Redo att testa det? Implementera lösningen idag!
 
 ## FAQ-sektion
-1. **Vad är den primära funktionen för Aspose.PDF för .NET?**
-   - Det låter utvecklare skapa, manipulera och konvertera PDF-dokument i .NET-applikationer.
-2. **Kan jag använda Aspose.PDF utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för teständamål.
-3. **Vilka är de vanliga felen när man konverterar PDF-filer till EPUB?**
-   - Vanliga problem inkluderar felaktiga filsökvägar och saknade licensfiler om det behövs.
-4. **Är det möjligt att anpassa konverteringsprocessen?**
-   - Ja, använder `EpubSaveOptions`, kan du anpassa hur dina dokument konverteras.
-5. **Hur hanterar Aspose.PDF stora PDF-filer effektivt?**
-   - Genom att följa bästa praxis för minneshantering och optimera resursanvändningen säkerställer Aspose.PDF effektiv hantering av stora filer.
+
+**Vad är den primära funktionen för Aspose.PDF för .NET?**  
+Det låter utvecklare skapa, manipulera och konvertera PDF-dokument i .NET-applikationer.
+
+**Kan jag använda Aspose.PDF utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller skaffa en tillfällig licens för teständamål.
+
+**Vilka är de vanliga felen när man konverterar PDF-filer till EPUB?**  
+Vanliga problem inkluderar felaktiga filsökvägar och saknade licensfiler om det behövs.
+
+**Är det möjligt att anpassa konverteringsprocessen?**  
+Ja, använder `EpubSaveOptions`, kan du anpassa hur dina dokument konverteras.
+
+**Hur hanterar Aspose.PDF stora PDF-filer effektivt?**  
+Genom att följa bästa praxis för minneshantering och optimera resursanvändningen säkerställer Aspose.PDF effektiv hantering av stora filer.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

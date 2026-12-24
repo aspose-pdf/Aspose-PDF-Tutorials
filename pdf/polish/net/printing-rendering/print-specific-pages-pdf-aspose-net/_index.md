@@ -152,16 +152,21 @@ Teraz wiesz, jak używać Aspose.PDF dla .NET do drukowania określonych zakres�
 Poznaj inne funkcje programu Aspose.PDF, takie jak edycja i scalanie dokumentów, aby jeszcze bardziej udoskonalić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Czy mogę wydrukować wiele zakresów stron jednocześnie?**
-   Tak, skonfiguruj wiele zestawów `PageSettings` I `PrinterSettings`.
-2. **Co zrobić, jeśli mojej drukarki nie ma na liście?**
-   Sprawdź listę dostępnych drukarek w swoim systemie i zaktualizuj ją `PrinterName` odpowiednio.
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   Rozważ podzielenie ich na mniejsze dokumenty lub skorzystanie z metod oszczędzania pamięci programu Aspose.PDF.
-4. **Czy korzystanie z Aspose.PDF jest płatne?**
-   Dostępna jest bezpłatna wersja próbna, jednak w celu długoterminowego użytkowania konieczny jest zakup licencji.
-5. **Czy mogę dodatkowo dostosować układ wydruku?**
-   Tak, sprawdź dodatkowe ustawienia w `PageSettings` do ustawiania marginesów, orientacji itp.
+
+**Czy mogę wydrukować wiele zakresów stron jednocześnie?**  
+Tak, skonfiguruj wiele zestawów `PageSettings` I `PrinterSettings`.
+
+**Co zrobić, jeśli mojej drukarki nie ma na liście?**  
+Sprawdź listę dostępnych drukarek w swoim systemie i zaktualizuj ją `PrinterName` odpowiednio.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Rozważ podzielenie ich na mniejsze dokumenty lub skorzystanie z metod oszczędzania pamięci programu Aspose.PDF.
+
+**Czy korzystanie z Aspose.PDF jest płatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu długoterminowego użytkowania konieczny jest zakup licencji.
+
+**Czy mogę dodatkowo dostosować układ wydruku?**  
+Tak, sprawdź dodatkowe ustawienia w `PageSettings` do ustawiania marginesów, orientacji itp.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja PDF .NET Aspose](https://reference.aspose.com/pdf/net/)

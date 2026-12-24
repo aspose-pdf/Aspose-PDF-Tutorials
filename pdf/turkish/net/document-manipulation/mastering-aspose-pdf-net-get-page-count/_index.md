@@ -152,16 +152,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak bir PDF belgesindeki sayfaların 
 - Belgelerinizdeki farklı içerik türlerini işleyebilmek için kodu değiştirerek denemeler yapın.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET ne için kullanılır?**
-   - Geliştiricilerin PDF dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve değiştirmelerine olanak tanıyan kapsamlı bir kütüphanedir.
-2. **Aspose.PDF'yi bilgisayarıma nasıl yüklerim?**
-   - NuGet Paket Yöneticisi aracılığıyla şu komutu kullanarak yükleyebilirsiniz: `Install-Package Aspose.PDF`.
-3. **Aspose.PDF için lisansa ihtiyacım var mı?**
-   - Ücretsiz deneme sürümü mevcuttur, ancak üretimde sınırlama olmaksızın kullanmak için geçici bir lisans satın almanız veya başvuruda bulunmanız gerekir.
-4. **Mevcut bir PDF belgesinde sayfaları sayabilir miyim?**
-   - Evet, belgeyi kullanarak yükleyin `Document doc = new Document("yourfile.pdf");` ve sonra sayfa sayısını al `doc.Pages.Count`.
-5. **Aspose.PDF for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış lisans kurulumu, sürüm uyuşmazlıkları veya dosya yolu hataları yer alır.
+
+**Aspose.PDF for .NET ne için kullanılır?**  
+Geliştiricilerin PDF dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve değiştirmelerine olanak tanıyan kapsamlı bir kütüphanedir.
+
+**Aspose.PDF'yi bilgisayarıma nasıl yüklerim?**  
+NuGet Paket Yöneticisi aracılığıyla şu komutu kullanarak yükleyebilirsiniz: `Install-Package Aspose.PDF`.
+
+**Aspose.PDF için lisansa ihtiyacım var mı?**  
+Ücretsiz deneme sürümü mevcuttur, ancak üretimde sınırlama olmaksızın kullanmak için geçici bir lisans satın almanız veya başvuruda bulunmanız gerekir.
+
+**Mevcut bir PDF belgesinde sayfaları sayabilir miyim?**  
+Evet, belgeyi kullanarak yükleyin `Document doc = new Document("yourfile.pdf");` ve sonra sayfa sayısını al `doc.Pages.Count`.
+
+**Aspose.PDF for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış lisans kurulumu, sürüm uyuşmazlıkları veya dosya yolu hataları yer alır.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/net/)

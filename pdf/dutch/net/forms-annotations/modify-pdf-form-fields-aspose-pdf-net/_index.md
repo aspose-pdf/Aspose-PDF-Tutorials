@@ -132,16 +132,22 @@ Door Aspose.PDF .NET te beheersen voor het wijzigen van PDF-formuliervelden, kun
 
 **Volgende stappen**Probeer deze oplossing te integreren in een grotere toepassing of verken extra functies, zoals het samenvoegen van PDF's of het toevoegen van beveiliging.
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een uitgebreide bibliotheek voor het programmatisch beheren van PDF-bestanden in .NET-omgevingen.
-2. **Kan ik Aspose.PDF gebruiken op Linux of macOS?**
-   - Ja, dankzij .NET Core-compatibiliteit, waardoor ontwikkeling op meerdere platforms mogelijk is.
-3. **Hoe ga ik om met fouten bij het wijzigen van formuliervelden?**
-   - Implementeer try-catch-blokken om uitzonderingen en logfouten bij foutopsporing op een elegante manier te beheren.
-4. **Zit er een limiet aan het aantal formuliervelden dat ik kan wijzigen?**
-   - Er bestaat geen vaste limiet. De prestaties kunnen variëren afhankelijk van de systeembronnen.
-5. **Kan Aspose.PDF versleutelde PDF's verwerken?**
-   - Ja, mits u beschikt over de decoderingssleutel of het wachtwoord.
+
+**Wat is Aspose.PDF voor .NET?**  
+Een uitgebreide bibliotheek voor het programmatisch beheren van PDF-bestanden in .NET-omgevingen.
+
+**Kan ik Aspose.PDF gebruiken op Linux of macOS?**  
+Ja, dankzij .NET Core-compatibiliteit, waardoor ontwikkeling op meerdere platforms mogelijk is.
+
+**Hoe ga ik om met fouten bij het wijzigen van formuliervelden?**  
+Implementeer try-catch-blokken om uitzonderingen en logfouten bij foutopsporing op een elegante manier te beheren.
+
+**Zit er een limiet aan het aantal formuliervelden dat ik kan wijzigen?**  
+Er bestaat geen vaste limiet. De prestaties kunnen variëren afhankelijk van de systeembronnen.
+
+**Kan Aspose.PDF versleutelde PDF's verwerken?**  
+Ja, mits u beschikt over de decoderingssleutel of het wachtwoord.
+
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)
 - [Download Aspose.PDF voor .NET](https://releases.aspose.com/pdf/net/)

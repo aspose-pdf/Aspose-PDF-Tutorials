@@ -128,16 +128,21 @@ En este tutorial, aprendiste a extraer información valiosa de archivos PDF con 
 ¿Listo para poner en práctica estos conocimientos? ¡Intenta implementar estas técnicas en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca completa para manipular archivos PDF en aplicaciones .NET, que permite la creación, modificación y extracción de información de archivos PDF.
-2. **¿Cómo manejo archivos PDF cifrados con Aspose.PDF?**
-   - Proporcione la contraseña utilizando `PdfFileInfo` constructor o abrir documentos con `Document` Métodos de clase que admiten parámetros de contraseña.
-3. **¿Puedo utilizar Aspose.PDF gratis?**
-   - Comience con una prueba gratuita que proporciona acceso completo a las funciones, pero aparecen marcas de agua de evaluación en los archivos de salida.
-4. **¿Qué tipos de metadatos PDF se pueden extraer?**
-   - Recupere fácilmente metadatos como asunto, título, palabras clave, creador, fecha de creación y fecha de modificación.
-5. **¿Cómo puedo garantizar un rendimiento óptimo al procesar archivos PDF de gran tamaño?**
-   - Utilice técnicas de gestión de memoria eficientes, como desechar objetos rápidamente y considerar el procesamiento de documentos en paralelo cuando sea posible.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca completa para manipular archivos PDF en aplicaciones .NET, que permite la creación, modificación y extracción de información de archivos PDF.
+
+**¿Cómo manejo archivos PDF cifrados con Aspose.PDF?**  
+Proporcione la contraseña utilizando `PdfFileInfo` constructor o abrir documentos con `Document` Métodos de clase que admiten parámetros de contraseña.
+
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Comience con una prueba gratuita que proporciona acceso completo a las funciones, pero aparecen marcas de agua de evaluación en los archivos de salida.
+
+**¿Qué tipos de metadatos PDF se pueden extraer?**  
+Recupere fácilmente metadatos como asunto, título, palabras clave, creador, fecha de creación y fecha de modificación.
+
+**¿Cómo puedo garantizar un rendimiento óptimo al procesar archivos PDF de gran tamaño?**  
+Utilice técnicas de gestión de memoria eficientes, como desechar objetos rápidamente y considerar el procesamiento de documentos en paralelo cuando sea posible.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

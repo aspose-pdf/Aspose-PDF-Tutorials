@@ -149,16 +149,20 @@ Ontdek gerust de verdere functies die Aspose.PDF biedt in de [officiële documen
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als er een fout optreedt tijdens de encryptie?**
-   - Zorg ervoor dat de bestandspaden correct zijn en dat u toestemming hebt om bestanden te lezen/schrijven.
-2. **Kan ik mijn rechten wijzigen nadat ik een PDF heb versleuteld?**
-   - Ja, versleutel het document opnieuw met nieuwe privilege-instellingen.
-3. **Hoe kies ik het juiste encryptie-algoritme?**
-   - AES 128-bit is over het algemeen voldoende voor de meeste behoeften, maar overweeg sterkere algoritmen als u zeer gevoelige gegevens verwerkt.
-4. **Is er ondersteuning voor andere programmeertalen?**
-   - Aspose.PDF ondersteunt meerdere talen, waaronder Java en C++.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**
-   - Controleer de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) of communityforums.
+**Wat moet ik doen als er een fout optreedt tijdens de encryptie?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat u toestemming hebt om bestanden te lezen/schrijven.
+
+**Kan ik mijn rechten wijzigen nadat ik een PDF heb versleuteld?**  
+Ja, versleutel het document opnieuw met nieuwe privilege-instellingen.
+
+**Hoe kies ik het juiste encryptie-algoritme?**  
+AES 128-bit is over het algemeen voldoende voor de meeste behoeften, maar overweeg sterkere algoritmen als u zeer gevoelige gegevens verwerkt.
+
+**Is er ondersteuning voor andere programmeertalen?**  
+Aspose.PDF ondersteunt meerdere talen, waaronder Java en C++.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**  
+Controleer de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) of communityforums.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide gidsen op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/)

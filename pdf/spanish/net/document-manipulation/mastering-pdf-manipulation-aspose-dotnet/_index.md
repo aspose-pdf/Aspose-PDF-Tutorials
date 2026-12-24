@@ -144,16 +144,20 @@ Ya dominas los conceptos básicos de la carga y manipulación de archivos PDF co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Siga las instrucciones de configuración en la sección "Configuración de Aspose.PDF para .NET" utilizando su administrador de paquetes preferido.
-2. **¿Puedo manipular varias páginas simultáneamente con Aspose.PDF?**
-   - Sí, iterar sobre `doc.Pages` para aplicar cambios en varias páginas dentro de un solo documento.
-3. **¿Qué es un XYZExplicitDestination?**
-   - Es un tipo de destino que permite una navegación precisa especificando coordenadas y niveles de zoom en una página PDF.
-4. **¿Existen limitaciones con la versión de prueba gratuita?**
-   - La prueba gratuita puede tener restricciones de uso, como marcas de agua o acceso limitado por tiempo a las funciones.
-5. **¿Cómo manejo los errores al manipular archivos PDF?**
-   - Implemente bloques try-catch alrededor de su código y consulte la documentación de Aspose.PDF para manejar excepciones específicas.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Siga las instrucciones de configuración en la sección "Configuración de Aspose.PDF para .NET" utilizando su administrador de paquetes preferido.
+
+**¿Puedo manipular varias páginas simultáneamente con Aspose.PDF?**  
+Sí, iterar sobre `doc.Pages` para aplicar cambios en varias páginas dentro de un solo documento.
+
+**¿Qué es un XYZExplicitDestination?**  
+Es un tipo de destino que permite una navegación precisa especificando coordenadas y niveles de zoom en una página PDF.
+
+**¿Existen limitaciones con la versión de prueba gratuita?**  
+La prueba gratuita puede tener restricciones de uso, como marcas de agua o acceso limitado por tiempo a las funciones.
+
+**¿Cómo manejo los errores al manipular archivos PDF?**  
+Implemente bloques try-catch alrededor de su código y consulte la documentación de Aspose.PDF para manejar excepciones específicas.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

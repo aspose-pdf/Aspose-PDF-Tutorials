@@ -161,16 +161,21 @@ In this tutorial, you’ve learned how to utilize Aspose.PDF for Java to create 
 We encourage you to try implementing these solutions in your projects and see how they can transform your document handling capabilities!
 
 ## FAQ Section
-1. **What is Aspose.PDF for Java?**
-   - It's a library that enables developers to create, manipulate, and convert PDF files programmatically using Java.
-2. **How do I add text to the graph in Aspose.PDF?**
-   - Use the `TextFragment` class to add textual annotations or labels within your graphs.
-3. **Can I customize colors beyond basic options like red?**
-   - Yes, you can define custom color values using RGB parameters with `Color.fromRgb()` method.
-4. **What are common pitfalls when adding shapes?**
-   - Ensure dimensions don't exceed page bounds and verify all elements are correctly referenced in the document structure.
-5. **How do I handle licensing for Aspose.PDF?**
-   - Follow the guidelines on their website to acquire a free trial, temporary license, or purchase options.
+
+**What is Aspose.PDF for Java?**  
+It's a library that enables developers to create, manipulate, and convert PDF files programmatically using Java.
+
+**How do I add text to the graph in Aspose.PDF?**  
+Use the `TextFragment` class to add textual annotations or labels within your graphs.
+
+**Can I customize colors beyond basic options like red?**  
+Yes, you can define custom color values using RGB parameters with `Color.fromRgb()` method.
+
+**What are common pitfalls when adding shapes?**  
+Ensure dimensions don't exceed page bounds and verify all elements are correctly referenced in the document structure.
+
+**How do I handle licensing for Aspose.PDF?**  
+Follow the guidelines on their website to acquire a free trial, temporary license, or purchase options.
 
 ## Resources
 - [Aspose.PDF Java Documentation](https://reference.aspose.com/pdf/java/)

@@ -165,20 +165,20 @@ Genom att följa den här guiden har du lärt dig hur du konverterar PDF-dokumen
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PDF-dokument i .NET-applikationer.
+**Vad är Aspose.PDF för .NET?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och konvertera PDF-dokument i .NET-applikationer.
 
-2. **Kan jag konvertera flera PDF-filer samtidigt?**
-   - Ja, genom att hantera asynkrona uppgifter eller bearbeta filer i batchar.
+**Kan jag konvertera flera PDF-filer samtidigt?**  
+Ja, genom att hantera asynkrona uppgifter eller bearbeta filer i batchar.
 
-3. **Hur hanterar jag fel under konvertering?**
-   - Implementera try-catch-block runt din kod för att hantera undantag effektivt.
+**Hur hanterar jag fel under konvertering?**  
+Implementera try-catch-block runt din kod för att hantera undantag effektivt.
 
-4. **Krävs en licens för Aspose.PDF?**
-   - En tillfällig eller fullständig licens krävs för utökade funktioner utöver testversionen.
+**Krävs en licens för Aspose.PDF?**  
+En tillfällig eller fullständig licens krävs för utökade funktioner utöver testversionen.
 
-5. **Vilka filformat kan konverteras till HTML med Aspose.PDF?**
-   - Främst PDF, men den stöder även andra dokumenttyper med ytterligare konfiguration.
+**Vilka filformat kan konverteras till HTML med Aspose.PDF?**  
+Främst PDF, men den stöder även andra dokumenttyper med ytterligare konfiguration.
 
 ## Resurser
 

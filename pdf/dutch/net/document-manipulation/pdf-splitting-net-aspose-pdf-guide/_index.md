@@ -121,16 +121,21 @@ Je beheerst nu de kunst van het splitsen van PDF's met Aspose.PDF in .NET! Door 
 Klaar om je documentbeheervaardigheden naar een hoger niveau te tillen? Implementeer deze oplossing vandaag nog!
 
 ## FAQ-sectie
-1. **Kan ik PDF's splitsen zonder volledige licentie?**
-   - Ja, u kunt een gratis proefversie gebruiken, maar er zijn wel enkele beperkingen.
-2. **Hoe ga ik om met fouten tijdens bestandsstreambewerkingen?**
-   - Gebruik try-catch-blokken om uitzonderingen op een elegante manier te beheren.
-3. **Wat moet ik doen als mijn applicatie crasht bij het verwerken van grote bestanden?**
-   - Optimaliseer het geheugengebruik door in delen te verwerken of de buffergroottes te vergroten.
-4. **Is het mogelijk om PDF's te splitsen in niet-aaneengesloten pagina's?**
-   - Ja, met behulp van methoden zoals `Extract` met specifieke paginanummers.
-5. **Hoe integreer ik Aspose.PDF met andere systemen?**
-   - Maak gebruik van de API-compatibiliteit om verbinding te maken met databases en webservices.
+
+**Kan ik PDF's splitsen zonder volledige licentie?**  
+Ja, u kunt een gratis proefversie gebruiken, maar er zijn wel enkele beperkingen.
+
+**Hoe ga ik om met fouten tijdens bestandsstreambewerkingen?**  
+Gebruik try-catch-blokken om uitzonderingen op een elegante manier te beheren.
+
+**Wat moet ik doen als mijn applicatie crasht bij het verwerken van grote bestanden?**  
+Optimaliseer het geheugengebruik door in delen te verwerken of de buffergroottes te vergroten.
+
+**Is het mogelijk om PDF's te splitsen in niet-aaneengesloten pagina's?**  
+Ja, met behulp van methoden zoals `Extract` met specifieke paginanummers.
+
+**Hoe integreer ik Aspose.PDF met andere systemen?**  
+Maak gebruik van de API-compatibiliteit om verbinding te maken met databases en webservices.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

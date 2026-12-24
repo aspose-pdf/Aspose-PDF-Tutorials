@@ -122,16 +122,21 @@ Neste tutorial, exploramos como converter PDFs RGB para tons de cinza usando o A
 Pronto para experimentar? Implemente esta solução no seu próximo projeto e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - É uma biblioteca que facilita manipulações avançadas de PDF, incluindo conversões e edição.
-2. **Como começar a usar o Aspose.PDF?**
-   - Instale via Gerenciador de Pacotes NuGet ou usando o .NET CLI, conforme mostrado acima.
-3. **Posso usar esse recurso no processamento em lote?**
-   - Sim, você pode percorrer vários arquivos e aplicar a mesma estratégia de conversão.
-4. **Existe algum custo associado ao Aspose.PDF?**
-   - Um teste gratuito está disponível; no entanto, é necessário comprar uma licença para uso prolongado além do período de teste.
-5. **Quais são os requisitos do sistema?**
-   - Qualquer ambiente que suporte .NET Framework ou .NET Core pode usar Aspose.PDF.
+
+**O que é Aspose.PDF para .NET?**  
+É uma biblioteca que facilita manipulações avançadas de PDF, incluindo conversões e edição.
+
+**Como começar a usar o Aspose.PDF?**  
+Instale via Gerenciador de Pacotes NuGet ou usando o .NET CLI, conforme mostrado acima.
+
+**Posso usar esse recurso no processamento em lote?**  
+Sim, você pode percorrer vários arquivos e aplicar a mesma estratégia de conversão.
+
+**Existe algum custo associado ao Aspose.PDF?**  
+Um teste gratuito está disponível; no entanto, é necessário comprar uma licença para uso prolongado além do período de teste.
+
+**Quais são os requisitos do sistema?**  
+Qualquer ambiente que suporte .NET Framework ou .NET Core pode usar Aspose.PDF.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

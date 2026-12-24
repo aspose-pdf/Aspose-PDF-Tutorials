@@ -138,20 +138,20 @@ Install-Package Aspose.PDF
 
 ## 常見問題部分
 
-1. **如何處理 PDF 表單中的重複欄位名稱？**
-   - 使用 `PdfFileEditor` 和 `KeepFieldsUnique = true`。
+**如何處理 PDF 表單中的重複欄位名稱？**  
+使用 `PdfFileEditor` 和 `KeepFieldsUnique = true`。
 
-2. **Aspose.PDF for .NET 可以一次連接兩個以上的 PDF 檔案嗎？**
-   - 是的，透過將檔案路徑數組傳遞給 `Concatenate` 方法。
+**Aspose.PDF for .NET 可以一次連接兩個以上的 PDF 檔案嗎？**  
+是的，透過將檔案路徑數組傳遞給 `Concatenate` 方法。
 
-3. **如果在處理大型 PDF 時遇到記憶體問題怎麼辦？**
-   - 優化資源使用並考慮將任務分解為較小的批次。
+**如果在處理大型 PDF 時遇到記憶體問題怎麼辦？**  
+優化資源使用並考慮將任務分解為較小的批次。
 
-4. **使用 Aspose.PDF 時是否支援欄位名稱中的非拉丁字元？**
-   - 是的，Aspose.PDF 支援 Unicode 字元。
+**使用 Aspose.PDF 時是否支援欄位名稱中的非拉丁字元？**  
+是的，Aspose.PDF 支援 Unicode 字元。
 
-5. **如何在 CI/CD 管道中自動執行 PDF 表單連線？**
-   - 將 Aspose.PDF for .NET 與您的建置腳本整合以簡化流程。
+**如何在 CI/CD 管道中自動執行 PDF 表單連線？**  
+將 Aspose.PDF for .NET 與您的建置腳本整合以簡化流程。
 
 ## 資源
 

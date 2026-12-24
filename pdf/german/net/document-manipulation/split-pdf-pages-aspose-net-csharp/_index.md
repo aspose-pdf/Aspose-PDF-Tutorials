@@ -168,20 +168,20 @@ Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren und sehen Sie,
 
 ## FAQ-Bereich
 
-1. **Kann ich eine PDF-Datei in mehrseitige Dateien statt in einzelne Seiten aufteilen?**
-   - Ja, ändern Sie die `SplitToPages` Methode, um den Anforderungen mehrerer Seiten gerecht zu werden.
+**Kann ich eine PDF-Datei in mehrseitige Dateien statt in einzelne Seiten aufteilen?**  
+Ja, ändern Sie die `SplitToPages` Methode, um den Anforderungen mehrerer Seiten gerecht zu werden.
 
-2. **Was ist, wenn meine PDF-Datei passwortgeschützt ist?**
-   - Verwenden Sie vor dem Aufteilen die Entschlüsselungsmethoden von Aspose.PDF.
+**Was ist, wenn meine PDF-Datei passwortgeschützt ist?**  
+Verwenden Sie vor dem Aufteilen die Entschlüsselungsmethoden von Aspose.PDF.
 
-3. **Wie gehe ich effizient mit großen PDFs um?**
-   - Nutzen Sie bewährte Methoden zur Stream- und Speicherverwaltung, um die Leistung zu optimieren.
+**Wie gehe ich effizient mit großen PDFs um?**  
+Nutzen Sie bewährte Methoden zur Stream- und Speicherverwaltung, um die Leistung zu optimieren.
 
-4. **Ist diese Methode mit allen .NET-Versionen kompatibel?**
-   - Stellen Sie die Kompatibilität sicher, indem Sie die neueste Version von Aspose.PDF für Ihr spezifisches .NET-Framework überprüfen.
+**Ist diese Methode mit allen .NET-Versionen kompatibel?**  
+Stellen Sie die Kompatibilität sicher, indem Sie die neueste Version von Aspose.PDF für Ihr spezifisches .NET-Framework überprüfen.
 
-5. **Welche weiteren Funktionen bietet Aspose.PDF?**
-   - Entdecken Sie weitere Funktionen wie das Zusammenführen, Konvertieren von Formaten und Bearbeiten von PDF-Inhalten.
+**Welche weiteren Funktionen bietet Aspose.PDF?**  
+Entdecken Sie weitere Funktionen wie das Zusammenführen, Konvertieren von Formaten und Bearbeiten von PDF-Inhalten.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

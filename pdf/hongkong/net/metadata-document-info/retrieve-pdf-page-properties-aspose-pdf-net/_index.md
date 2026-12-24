@@ -179,16 +179,20 @@ pageEditor.BindPdf(dataDir + "/input.pdf");
 
 ## 常見問題部分
 
-1. **Aspose.PDF 可以處理加密的 PDF 嗎？**
-   - 是的，但首先需要採取額外的步驟來解密它們。
-2. **藝術框和裁切框尺寸有什麼差別？**
-   - 藝術框定義了所有頁面內容（包括邊距）的邊界，而裁切框指定了要顯示或列印的區域。
-3. **如何處理大型 PDF 檔案而不會出現效能問題？**
-   - 如果有必要，請使用記憶體高效的操作並批次處理頁面。
-4. **Aspose.PDF 與 .NET Core 相容嗎？**
-   - 是的，它完全支援 .NET Core 環境。
-5. **在哪裡可以找到更多使用 Aspose.PDF for .NET 的範例？**
-   - 訪問 [Aspose GitHub 儲存庫](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) 用於範例專案和程式碼片段。
+**Aspose.PDF 可以處理加密的 PDF 嗎？**  
+是的，但首先需要採取額外的步驟來解密它們。
+
+**藝術框和裁切框尺寸有什麼差別？**  
+藝術框定義了所有頁面內容（包括邊距）的邊界，而裁切框指定了要顯示或列印的區域。
+
+**如何處理大型 PDF 檔案而不會出現效能問題？**  
+如果有必要，請使用記憶體高效的操作並批次處理頁面。
+
+**Aspose.PDF 與 .NET Core 相容嗎？**  
+是的，它完全支援 .NET Core 環境。
+
+**在哪裡可以找到更多使用 Aspose.PDF for .NET 的範例？**  
+訪問 [Aspose GitHub 儲存庫](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) 用於範例專案和程式碼片段。
 
 ## 資源
 

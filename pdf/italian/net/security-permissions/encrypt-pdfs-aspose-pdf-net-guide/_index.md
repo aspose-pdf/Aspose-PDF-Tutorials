@@ -158,16 +158,21 @@ In questo tutorial, hai imparato come crittografare i file PDF utilizzando Aspos
 Pronti a fare il passo successivo? Provate a implementare queste funzionalità nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso impostare un livello di autorizzazione personalizzato su un PDF crittografato?**
-   - Utilizzo `DocumentPrivilege` per specificare diversi livelli di accesso, ad esempio la stampa o la modifica dei contenuti.
-2. **Posso crittografare più PDF contemporaneamente?**
-   - Sì, è possibile scorrere le directory e applicare il processo di crittografia a ciascun file.
-3. **Cosa succede se la mia applicazione si blocca durante la crittografia?**
-   - Implementare la gestione degli errori per gestire le eccezioni in modo efficiente e garantire l'integrità dei dati.
-4. **Aspose.PDF supporta altri algoritmi di crittografia?**
-   - Attualmente supporta la crittografia AES a 256 bit per i PDF nelle applicazioni .NET.
-5. **Come posso testare il PDF crittografato senza usare una password?**
-   - Utilizzare una password temporanea utente o proprietario per verificare che le autorizzazioni e l'accesso ai contenuti funzionino come previsto.
+
+**Come posso impostare un livello di autorizzazione personalizzato su un PDF crittografato?**  
+Utilizzo `DocumentPrivilege` per specificare diversi livelli di accesso, ad esempio la stampa o la modifica dei contenuti.
+
+**Posso crittografare più PDF contemporaneamente?**  
+Sì, è possibile scorrere le directory e applicare il processo di crittografia a ciascun file.
+
+**Cosa succede se la mia applicazione si blocca durante la crittografia?**  
+Implementare la gestione degli errori per gestire le eccezioni in modo efficiente e garantire l'integrità dei dati.
+
+**Aspose.PDF supporta altri algoritmi di crittografia?**  
+Attualmente supporta la crittografia AES a 256 bit per i PDF nelle applicazioni .NET.
+
+**Come posso testare il PDF crittografato senza usare una password?**  
+Utilizzare una password temporanea utente o proprietario per verificare che le autorizzazioni e l'accesso ai contenuti funzionino come previsto.
 
 ## Risorse
 - **Documentazione**: Esplora [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

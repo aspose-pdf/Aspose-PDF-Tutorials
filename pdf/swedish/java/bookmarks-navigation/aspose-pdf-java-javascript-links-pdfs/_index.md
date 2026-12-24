@@ -194,20 +194,20 @@ Redo att ta ett steg längre? Integrera dessa interaktiva PDF‑filer i webbport
 
 ## Vanliga frågor
 
-1. **Vad är Aspose.PDF för Java?**  
-   - Aspose.PDF för Java är ett omfattande bibliotek som möjliggör skapande, modifiering och interaktion med PDF‑dokument med Java‑kod.
+**Vad är Aspose.PDF för Java?**  
+Aspose.PDF för Java är ett omfattande bibliotek som möjliggör skapande, modifiering och interaktion med PDF‑dokument med Java‑kod.
 
-2. **Kan jag använda Aspose.PDF utan att köpa en licens?**  
-   - Ja, en gratis provversion fungerar i utvärderingsläge men lägger till ett vattenmärke och begränsar vissa funktioner.
+**Kan jag använda Aspose.PDF utan att köpa en licens?**  
+Ja, en gratis provversion fungerar i utvärderingsläge men lägger till ett vattenmärke och begränsar vissa funktioner.
 
-3. **Hur lägger jag till flera JavaScript‑åtgärder på en enda PDF‑sida?**  
-   - Skapa separata `Rectangle`‑objekt för varje område och anropa `createJavaScriptLink` för varje rektangel.
+**Hur lägger jag till flera JavaScript‑åtgärder på en enda PDF‑sida?**  
+Skapa separata `Rectangle`‑objekt för varje område och anropa `createJavaScriptLink` för varje rektangel.
 
-4. **Vilka är vanliga problem vid användning av Aspose.PDF?**  
-   - Stora PDF‑filer kan förbruka minne; använd `optimizeResources()` och håll JavaScript kort för att undvika filstorleksökning.
+**Vilka är vanliga problem vid användning av Aspose.PDF?**  
+Stora PDF‑filer kan förbruka minne; använd `optimizeResources()` och håll JavaScript kort för att undvika filstorleksökning.
 
-5. **Var kan jag hitta mer avancerade Aspose.PDF‑exempel?**  
-   - Den officiella dokumentationen och kodexemplen ger djupare insikter i formulärhantering, digitala signaturer och PDF/A‑konvertering.
+**Var kan jag hitta mer avancerade Aspose.PDF‑exempel?**  
+Den officiella dokumentationen och kodexemplen ger djupare insikter i formulärhantering, digitala signaturer och PDF/A‑konvertering.
 
 ## Resurser
 

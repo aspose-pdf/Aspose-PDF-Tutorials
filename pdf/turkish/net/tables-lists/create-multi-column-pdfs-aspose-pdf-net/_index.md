@@ -158,20 +158,21 @@ Aspose.PDF for .NET ile çok sütunlu PDF'ler oluşturmak, temel bileşenleri an
 Aspose.PDF'nin neler sunabileceğini daha fazla keşfetmek için PDF şifreleme veya dijital imzalar gibi daha gelişmiş özellikleri incelemeyi düşünün. Bu kavramları bir sonraki projenizde uygulamaya çalışın ve yarattıkları farkı görün!
 
 ## SSS Bölümü
-1. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, değerlendirme amaçlı geçici lisansla başlayabilirsiniz.
 
-2. **Çok sütunlu PDF'ime nasıl resim eklerim?**
-   - Kullanın `Image` sınıfınız içinde `FloatingBox` veya diğer belge bölümleri.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, değerlendirme amaçlı geçici lisansla başlayabilirsiniz.
 
-3. **Birden fazla PDF'i birleştirmek mümkün müdür?**
-   - Kesinlikle! Aspose.PDF birden fazla belgeyi kolaylıkla birleştirmeyi destekler.
+**Çok sütunlu PDF'ime nasıl resim eklerim?**  
+Kullanın `Image` sınıfınız içinde `FloatingBox` veya diğer belge bölümleri.
 
-4. **Metin bloklarındaki yazı tiplerini özelleştirebilir miyim?**
-   - Evet, kullan `TextState` yazı tiplerini, boyutlarını ve stillerini ayarlamak için özellikler.
+**Birden fazla PDF'i birleştirmek mümkün müdür?**  
+Kesinlikle! Aspose.PDF birden fazla belgeyi kolaylıkla birleştirmeyi destekler.
 
-5. **Belgem çok büyükse ne yapmalıyım?**
-   - Görüntüleri sıkıştırarak ve gömülü kaynakları en aza indirerek PDF'nizi optimize edin.
+**Metin bloklarındaki yazı tiplerini özelleştirebilir miyim?**  
+Evet, kullan `TextState` yazı tiplerini, boyutlarını ve stillerini ayarlamak için özellikler.
+
+**Belgem çok büyükse ne yapmalıyım?**  
+Görüntüleri sıkıştırarak ve gömülü kaynakları en aza indirerek PDF'nizi optimize edin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -204,20 +204,20 @@ Explora más a fondo por:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.PDF para .NET?**
-   - Es una biblioteca diseñada para manipular documentos PDF, incluida la extracción y verificación de firmas digitales.
-   
-2. **¿Puedo utilizar Aspose.PDF sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
+**¿Para qué se utiliza Aspose.PDF para .NET?**  
+Es una biblioteca diseñada para manipular documentos PDF, incluida la extracción y verificación de firmas digitales.
 
-3. **¿Cómo manejo los errores al extraer certificados?**
-   - Utilice bloques try-catch para administrar excepciones, especialmente para problemas de acceso a archivos.
+**¿Puedo utilizar Aspose.PDF sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
 
-4. **¿Es posible extraer múltiples firmas de una sola vez?**
-   - ¡Por supuesto! Itera sobre la lista de nombres de firmas recuperadas por `GetSignNames()`.
+**¿Cómo manejo los errores al extraer certificados?**  
+Utilice bloques try-catch para administrar excepciones, especialmente para problemas de acceso a archivos.
 
-5. **¿Qué tipos de firmas digitales se pueden procesar?**
-   - Aspose.PDF maneja varios tipos, incluidos PKCS#1 y PKCS#7.
+**¿Es posible extraer múltiples firmas de una sola vez?**  
+¡Por supuesto! Itera sobre la lista de nombres de firmas recuperadas por `GetSignNames()`.
+
+**¿Qué tipos de firmas digitales se pueden procesar?**  
+Aspose.PDF maneja varios tipos, incluidos PKCS#1 y PKCS#7.
 
 ## Recursos
 

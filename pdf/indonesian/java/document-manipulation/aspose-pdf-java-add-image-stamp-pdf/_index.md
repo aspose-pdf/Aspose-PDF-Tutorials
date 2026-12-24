@@ -167,20 +167,20 @@ Siap untuk mencobanya? Terapkan teknik-teknik ini ke proyek Anda dan tingkatkan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menyesuaikan tampilan stempel gambar lebih lanjut?**
-   - Jelajahi lebih banyak opsi konfigurasi seperti gaya batas, penyesuaian warna, dan pengaturan perataan.
+**Bagaimana cara menyesuaikan tampilan stempel gambar lebih lanjut?**  
+Jelajahi lebih banyak opsi konfigurasi seperti gaya batas, penyesuaian warna, dan pengaturan perataan.
 
-2. **Bisakah saya mengaplikasikan beberapa prangko sekaligus?**
-   - Ya, ulangi melalui halaman dan tambahkan berbagai prangko ke setiap halaman sesuai kebutuhan.
+**Bisakah saya mengaplikasikan beberapa prangko sekaligus?**  
+Ya, ulangi melalui halaman dan tambahkan berbagai prangko ke setiap halaman sesuai kebutuhan.
 
-3. **Bagaimana jika file PDF saya sangat besar?**
-   - Pertimbangkan untuk memprosesnya dalam potongan atau menggunakan metode Aspose yang hemat memori.
+**Bagaimana jika file PDF saya sangat besar?**  
+Pertimbangkan untuk memprosesnya dalam potongan atau menggunakan metode Aspose yang hemat memori.
 
-4. **Apakah ada batasan jumlah perangko gambar yang dapat saya gunakan?**
-   - Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi tergantung pada ukuran dan kompleksitas dokumen.
+**Apakah ada batasan jumlah perangko gambar yang dapat saya gunakan?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi tergantung pada ukuran dan kompleksitas dokumen.
 
-5. **Bagaimana cara menangani pengecualian selama pemberian cap?**
-   - Terapkan penanganan pengecualian yang tepat untuk menangkap dan mengatasi masalah seperti kesalahan akses file atau jalur yang tidak valid.
+**Bagaimana cara menangani pengecualian selama pemberian cap?**  
+Terapkan penanganan pengecualian yang tepat untuk menangkap dan mengatasi masalah seperti kesalahan akses file atau jalur yang tidak valid.
 
 ## Sumber daya
 

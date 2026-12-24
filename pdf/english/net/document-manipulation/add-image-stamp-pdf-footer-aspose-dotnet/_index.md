@@ -149,16 +149,21 @@ By following this tutorial, you've learned how to add an image stamp to the foot
 We encourage you to try implementing this solution in your projects and explore more of what Aspose.PDF can offer!
 
 ## FAQ Section
-1. **How do I get started with Aspose.PDF for .NET?**
-   Start by installing the library via NuGet, and then set up a trial license if needed.
-2. **Can I use any image file as a stamp?**
-   Yes, but ensure it's accessible at the specified path in your code.
-3. **What are some common issues when adding an image stamp?**
-   Incorrect file paths or unsupported image formats can cause errors.
-4. **Is this feature available for other programming languages?**
-   Aspose.PDF offers similar features across multiple platforms, including Java and C++.
-5. **How do I update my license?**
-   Visit [Aspose Purchase](https://purchase.aspose.com/buy) to manage or upgrade your subscription.
+
+**How do I get started with Aspose.PDF for .NET?**  
+Start by installing the library via NuGet, and then set up a trial license if needed.
+
+**Can I use any image file as a stamp?**  
+Yes, but ensure it's accessible at the specified path in your code.
+
+**What are some common issues when adding an image stamp?**  
+Incorrect file paths or unsupported image formats can cause errors.
+
+**Is this feature available for other programming languages?**  
+Aspose.PDF offers similar features across multiple platforms, including Java and C++.
+
+**How do I update my license?**  
+Visit [Aspose Purchase](https://purchase.aspose.com/buy) to manage or upgrade your subscription.
 
 ## Resources
 - **Documentation:** [Aspose PDF .NET Reference](https://reference.aspose.com/pdf/net/)

@@ -183,20 +183,20 @@ Ebben az oktatóanyagban bemutattuk, hogyan hozhat létre és konfigurálhat dok
 
 ## GYIK szekció
 
-1. **Mi az a linkannotáció PDF-ben?**  
-   A hivatkozáshoz fűzött megjegyzések lehetővé teszik a felhasználók számára a PDF-fájlok szakaszai közötti vagy külső dokumentumokhoz való navigálást, növelve a navigáció hatékonyságát.
+**Mi az a linkannotáció PDF-ben?**  
+A hivatkozáshoz fűzött megjegyzések lehetővé teszik a felhasználók számára a PDF-fájlok szakaszai közötti vagy külső dokumentumokhoz való navigálást, növelve a navigáció hatékonyságát.
 
-2. **Dinamikusan megváltoztathatom a megjegyzések színét?**  
-   Igen, bármilyen RGB színt beállíthatsz a `Color.FromRgb()` metódus a megjegyzéseidhez.
+**Dinamikusan megváltoztathatom a megjegyzések színét?**  
+Igen, bármilyen RGB színt beállíthatsz a `Color.FromRgb()` metódus a megjegyzéseidhez.
 
-3. **Hogyan kezelhetek több oldalt jegyzetekkel?**  
-   Ismételd végig az egyes oldalakat a `Document.Pages` gyűjteményt, és szükség szerint annotációkat alkalmazzon.
+**Hogyan kezelhetek több oldalt jegyzetekkel?**  
+Ismételd végig az egyes oldalakat a `Document.Pages` gyűjteményt, és szükség szerint annotációkat alkalmazzon.
 
-4. **Mit tegyek, ha hibákat tapasztalok a jegyzetek létrehozása során?**  
-   Győződjön meg arról, hogy az elérési utak helyesek, ellenőrizze a null hivatkozásokat, és ellenőrizze, hogy a dokumentum szerkezete támogatja-e a kívánt módosításokat.
+**Mit tegyek, ha hibákat tapasztalok a jegyzetek létrehozása során?**  
+Győződjön meg arról, hogy az elérési utak helyesek, ellenőrizze a null hivatkozásokat, és ellenőrizze, hogy a dokumentum szerkezete támogatja-e a kívánt módosításokat.
 
-5. **Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**  
-   Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/pdf/net/) vagy a támogatói fórumukon részletes útmutatókért és közösségi segítségért.
+**Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/pdf/net/) vagy a támogatói fórumukon részletes útmutatókért és közösségi segítségért.
 
 ## Erőforrás
 

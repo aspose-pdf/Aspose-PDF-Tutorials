@@ -142,20 +142,20 @@ Volgende stappen kunnen bestaan uit het verkennen van aanvullende functies van A
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Het is een bibliotheek waarmee ontwikkelaars PDF-documenten in .NET-toepassingen kunnen maken en bewerken.
+**Wat is Aspose.PDF voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars PDF-documenten in .NET-toepassingen kunnen maken en bewerken.
 
-2. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik de NuGet-pakketbeheerder of CLI-opdrachten zoals hierboven weergegeven.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik de NuGet-pakketbeheerder of CLI-opdrachten zoals hierboven weergegeven.
 
-3. **Kan ik bestaande PDF's aanpassen zonder de structuur ervan te veranderen?**
-   - Ja, met Aspose.PDF kunt u velden toevoegen en bewerken terwijl de oorspronkelijke lay-out behouden blijft.
+**Kan ik bestaande PDF's aanpassen zonder de structuur ervan te veranderen?**  
+Ja, met Aspose.PDF kunt u velden toevoegen en bewerken terwijl de oorspronkelijke lay-out behouden blijft.
 
-4. **Welke soorten velden kan ik toevoegen aan een PDF-formulier?**
-   - U kunt verschillende veldtypen toevoegen, waaronder tekstvakken, selectievakjes en keuzerondjes.
+**Welke soorten velden kan ik toevoegen aan een PDF-formulier?**  
+U kunt verschillende veldtypen toevoegen, waaronder tekstvakken, selectievakjes en keuzerondjes.
 
-5. **Is er een gratis proefversie beschikbaar voor Aspose.PDF?**
-   - Ja, u kunt een gratis proefversie downloaden om de functies te ontdekken.
+**Is er een gratis proefversie beschikbaar voor Aspose.PDF?**  
+Ja, u kunt een gratis proefversie downloaden om de functies te ontdekken.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

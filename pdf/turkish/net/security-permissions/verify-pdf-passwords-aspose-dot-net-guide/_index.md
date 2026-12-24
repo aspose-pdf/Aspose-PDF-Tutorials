@@ -135,20 +135,20 @@ Bunu uygulamaya koymaya hazır mısınız? Çözümü bugün projelerinizde uygu
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - NuGet kullanarak bunu kurabilirsiniz `dotnet add package Aspose.PDF` veya Paket Yöneticisi aracılığıyla `Install-Package Aspose.PDF`.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+NuGet kullanarak bunu kurabilirsiniz `dotnet add package Aspose.PDF` veya Paket Yöneticisi aracılığıyla `Install-Package Aspose.PDF`.
 
-2. **Ya PDF'im şifre korumalı değilse?**
-   - Kod, herhangi bir parola korumasının bulunmadığını gösterecek ve parolaları doğrulamanıza gerek kalmadan ilerleyebilirsiniz.
+**Ya PDF'im şifre korumalı değilse?**  
+Kod, herhangi bir parola korumasının bulunmadığını gösterecek ve parolaları doğrulamanıza gerek kalmadan ilerleyebilirsiniz.
 
-3. **Bunu birden fazla dosyayı toplu olarak işlemek için kullanabilir miyim?**
-   - Evet, betiği bir dosya dizini üzerinde yineleyecek ve aynı doğrulama mantığını uygulayacak şekilde değiştirin.
+**Bunu birden fazla dosyayı toplu olarak işlemek için kullanabilir miyim?**  
+Evet, betiği bir dosya dizini üzerinde yineleyecek ve aynı doğrulama mantığını uygulayacak şekilde değiştirin.
 
-4. **Yanlış şifre girildiğinde ne olur?**
-   - Bir `InvalidPasswordException` yakalanacak ve uygulamanızda bunu zarif bir şekilde ele almanıza olanak tanıyacaktır.
+**Yanlış şifre girildiğinde ne olur?**  
+Bir `InvalidPasswordException` yakalanacak ve uygulamanızda bunu zarif bir şekilde ele almanıza olanak tanıyacaktır.
 
-5. **Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) ve ek özellikleri keşfedin.
+**Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) ve ek özellikleri keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -153,20 +153,20 @@ Ya ha explorado cómo crear páginas N-Up en .NET con Aspose.PDF. Esta función 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es el diseño de página N-Up?**
-   - Un método para organizar varias páginas PDF en formato de cuadrícula en una sola página, a menudo utilizado para ahorrar espacio o crear documentos de resumen.
-   
-2. **¿Puedo utilizar Aspose.PDF con otros lenguajes de programación?**
-   - Sí, Aspose.PDF admite varios lenguajes, incluidos Java y Python.
+**¿Qué es el diseño de página N-Up?**  
+Un método para organizar varias páginas PDF en formato de cuadrícula en una sola página, a menudo utilizado para ahorrar espacio o crear documentos de resumen.
 
-3. **¿Cómo puedo solucionar errores de transmisión?**
-   - Asegúrese de que los flujos de trabajo se abran correctamente y que las rutas de los archivos sean correctas. Si el problema persiste, verifique los permisos de los archivos.
+**¿Puedo utilizar Aspose.PDF con otros lenguajes de programación?**  
+Sí, Aspose.PDF admite varios lenguajes, incluidos Java y Python.
 
-4. **¿Existe un límite en la cantidad de páginas en la transformación N-Up?**
-   - El límite depende de las restricciones de memoria; asegúrese de manejar de manera eficiente documentos grandes.
+**¿Cómo puedo solucionar errores de transmisión?**  
+Asegúrese de que los flujos de trabajo se abran correctamente y que las rutas de los archivos sean correctas. Si el problema persiste, verifique los permisos de los archivos.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF?**
-   - Visita el [Repositorio de GitHub de Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) Para ejemplos de código y tutoriales.
+**¿Existe un límite en la cantidad de páginas en la transformación N-Up?**  
+El límite depende de las restricciones de memoria; asegúrese de manejar de manera eficiente documentos grandes.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF?**  
+Visita el [Repositorio de GitHub de Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) Para ejemplos de código y tutoriales.
 
 ## Recursos
 

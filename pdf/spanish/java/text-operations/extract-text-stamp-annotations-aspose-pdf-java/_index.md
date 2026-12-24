@@ -144,16 +144,21 @@ Ahora tiene el conocimiento para extraer texto de las anotaciones de sellos en d
 ¿Listo para empezar? Sumérgete en el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/) ¡Para obtener información más detallada!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una anotación de sello en un PDF?**
-   - Un marcador visual utilizado para indicar aprobación, estado de revisión o certificación de documento.
-2. **¿Cómo puedo gestionar múltiples anotaciones de sellos en una página?**
-   - Iterar sobre el `Annotations` recopilación y aplicar una lógica similar para cada elemento que necesite procesar.
-3. **¿Puedo extraer texto de otros tipos de anotaciones usando Aspose.PDF?**
-   - Sí, Aspose.PDF admite varios tipos de anotaciones; consulte la documentación para conocer los métodos específicos.
-4. **¿Qué debo hacer si mi licencia está vencida o aún no está solicitada?**
-   - Aplique una licencia temporal o comprada para desbloquear la funcionalidad completa y eliminar limitaciones.
-5. **¿Es posible integrar esta funcionalidad en una aplicación Java existente?**
-   - ¡Por supuesto! La API de Aspose.PDF está diseñada para integrarse perfectamente con los flujos de trabajo existentes.
+
+**¿Qué es una anotación de sello en un PDF?**  
+Un marcador visual utilizado para indicar aprobación, estado de revisión o certificación de documento.
+
+**¿Cómo puedo gestionar múltiples anotaciones de sellos en una página?**  
+Iterar sobre el `Annotations` recopilación y aplicar una lógica similar para cada elemento que necesite procesar.
+
+**¿Puedo extraer texto de otros tipos de anotaciones usando Aspose.PDF?**  
+Sí, Aspose.PDF admite varios tipos de anotaciones; consulte la documentación para conocer los métodos específicos.
+
+**¿Qué debo hacer si mi licencia está vencida o aún no está solicitada?**  
+Aplique una licencia temporal o comprada para desbloquear la funcionalidad completa y eliminar limitaciones.
+
+**¿Es posible integrar esta funcionalidad en una aplicación Java existente?**  
+¡Por supuesto! La API de Aspose.PDF está diseñada para integrarse perfectamente con los flujos de trabajo existentes.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

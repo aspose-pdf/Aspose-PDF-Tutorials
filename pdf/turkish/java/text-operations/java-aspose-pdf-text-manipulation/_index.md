@@ -169,20 +169,20 @@ Bu kılavuzu takip ederek, Java için Aspose.PDF kullanarak PDF metnini etkili b
 
 ## SSS Bölümü
 
-1. **Aspose.PDF için gereken minimum JDK sürümü nedir?**
-   - Uyumluluk için JDK 8 veya üzeri önerilir.
+**Aspose.PDF için gereken minimum JDK sürümü nedir?**  
+Uyumluluk için JDK 8 veya üzeri önerilir.
 
-2. **Ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un Ücretsiz Deneme Sayfası](https://releases.aspose.com/pdf/java/) Başlamak için.
+**Ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un Ücretsiz Deneme Sayfası](https://releases.aspose.com/pdf/java/) Başlamak için.
 
-3. **Aspose.PDF ile büyük PDF dosyalarını verimli bir şekilde işleyebilir miyim?**
-   - Evet, bellek kullanımını optimize etmek ve yalnızca gerekli bölümleri işlemek performansı artırabilir.
+**Aspose.PDF ile büyük PDF dosyalarını verimli bir şekilde işleyebilir miyim?**  
+Evet, bellek kullanımını optimize etmek ve yalnızca gerekli bölümleri işlemek performansı artırabilir.
 
-4. **PDF'lerde metin değiştirme sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru sayfanın hedeflendiğinden emin olun; istisnaları önlemek için yazı tipi kullanılabilirliğini doğrulayın.
+**PDF'lerde metin değiştirme sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru sayfanın hedeflendiğinden emin olun; istisnaları önlemek için yazı tipi kullanılabilirliğini doğrulayın.
 
-5. **Maven veya Gradle projemi Aspose.PDF'in yeni sürümüyle nasıl güncellerim?**
-   - Yapılandırma dosyanızdaki bağımlılık sürümü etiketini buna göre güncelleyin.
+**Maven veya Gradle projemi Aspose.PDF'in yeni sürümüyle nasıl güncellerim?**  
+Yapılandırma dosyanızdaki bağımlılık sürümü etiketini buna göre güncelleyin.
 
 ## Kaynaklar
 

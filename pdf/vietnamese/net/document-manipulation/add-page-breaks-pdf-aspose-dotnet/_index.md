@@ -173,16 +173,21 @@ Bây giờ bạn đã biết cách thêm ngắt trang trong PDF bằng Aspose.PD
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu sâu hơn về đầy đủ các tính năng do Aspose.PDF cung cấp, chẳng hạn như trích xuất văn bản, điền biểu mẫu và chuyển đổi tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Bạn có thể cài đặt nó thông qua NuGet Package Manager hoặc sử dụng lệnh CLI được cung cấp ở trên.
-2. **Tôi có thể thêm nhiều ngắt trang cùng một lúc không?**
-   - Có, bạn có thể chỉ định một mảng `PdfFileEditor.PageBreak` các đối tượng để chèn nhiều ngắt trang cùng một lúc.
-3. **Nếu vị trí được chỉ định để ngắt trang không hợp lệ thì sao?**
-   - Nếu vị trí vượt quá độ dài của tài liệu, Aspose.PDF sẽ xử lý mà không báo lỗi; tuy nhiên, cách tốt nhất là xác thực vị trí theo chương trình.
-4. **Có cần giấy phép nào để sử dụng Aspose.PDF .NET không?**
-   - Mặc dù bạn có thể sử dụng bản dùng thử miễn phí, một số tính năng nhất định có thể yêu cầu phải mua hoặc xin giấy phép tạm thời để có đầy đủ chức năng.
-5. **Làm thế nào để xử lý các tệp PDF lớn khi thêm ngắt trang?**
-   - Đối với các tài liệu lớn, hãy đảm bảo quản lý bộ nhớ hiệu quả bằng cách sử dụng các luồng và xử lý theo từng phần nếu cần.
+
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Bạn có thể cài đặt nó thông qua NuGet Package Manager hoặc sử dụng lệnh CLI được cung cấp ở trên.
+
+**Tôi có thể thêm nhiều ngắt trang cùng một lúc không?**  
+Có, bạn có thể chỉ định một mảng `PdfFileEditor.PageBreak` các đối tượng để chèn nhiều ngắt trang cùng một lúc.
+
+**Nếu vị trí được chỉ định để ngắt trang không hợp lệ thì sao?**  
+Nếu vị trí vượt quá độ dài của tài liệu, Aspose.PDF sẽ xử lý mà không báo lỗi; tuy nhiên, cách tốt nhất là xác thực vị trí theo chương trình.
+
+**Có cần giấy phép nào để sử dụng Aspose.PDF .NET không?**  
+Mặc dù bạn có thể sử dụng bản dùng thử miễn phí, một số tính năng nhất định có thể yêu cầu phải mua hoặc xin giấy phép tạm thời để có đầy đủ chức năng.
+
+**Làm thế nào để xử lý các tệp PDF lớn khi thêm ngắt trang?**  
+Đối với các tài liệu lớn, hãy đảm bảo quản lý bộ nhớ hiệu quả bằng cách sử dụng các luồng và xử lý theo từng phần nếu cần.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

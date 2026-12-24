@@ -156,16 +156,21 @@ For large PDFs, optimize performance by:
 You've learned how to add custom image stamps to your PDF headers using Aspose.PDF for .NET. From setting up the library to implementing and managing file paths, you're ready to start enhancing your PDFs with professional touches. Consider exploring more features like merging or encrypting PDFs next.
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET?**
-   - A library for manipulating PDF documents in .NET applications.
-2. **How do I add an image stamp to a specific page instead of all pages?**
-   - Access the desired `Page` object from `pdfDocument.Pages` and apply `AddStamp`.
-3. **Can I use Aspose.PDF for commercial purposes?**
-   - Yes, with a purchased license or temporary one.
-4. **What image formats are supported by ImageStamp?**
-   - Formats like JPEG, PNG, BMP, etc., are supported.
-5. **How do I resolve file path errors when saving documents?**
-   - Ensure the output directory exists and paths are correctly set up.
+
+**What is Aspose.PDF for .NET?**  
+A library for manipulating PDF documents in .NET applications.
+
+**How do I add an image stamp to a specific page instead of all pages?**  
+Access the desired `Page` object from `pdfDocument.Pages` and apply `AddStamp`.
+
+**Can I use Aspose.PDF for commercial purposes?**  
+Yes, with a purchased license or temporary one.
+
+**What image formats are supported by ImageStamp?**  
+Formats like JPEG, PNG, BMP, etc., are supported.
+
+**How do I resolve file path errors when saving documents?**  
+Ensure the output directory exists and paths are correctly set up.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

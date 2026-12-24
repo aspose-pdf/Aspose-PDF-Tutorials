@@ -124,16 +124,21 @@ Megtanultad, hogyan törölhetsz egy adott oldalt egy PDF-ből az Aspose.PDF for
 Fedezze fel a további funkciókat, mint például a PDF-fájlok egyesítését, felosztását vagy titkosítását az Aspose.PDF for Java segítségével, hogy tovább javítsa dokumentumfeldolgozási képességeit.
 
 ## GYIK szekció
-1. **Törölhetek egyszerre több oldalt?**
-   - Igen, használd a `delete(int pageNumber)` metódus egy ciklusban több oldalhoz.
-2. **Mi van, ha az oldalindex kívül esik a tartományon?**
-   - Ellenőrizze az oldalak számát a következővel: `pdfDocument1.getPages().size()` törlés előtt.
-3. **Van támogatás a nem angol nyelvű PDF fájlokhoz?**
-   - Igen, az Aspose.PDF zökkenőmentesen kezeli a különféle nyelveket és kódolásokat.
-4. **Hogyan kaphatok technikai támogatást?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) közösségi és szakmai támogatásért.
-5. **Vannak-e korlátozások az ingyenes próbaverzióknak?**
-   - Az ingyenes próbaverziók vízjeleket vagy funkciókorlátozásokat tartalmazhatnak; a teljes hozzáférés érdekében érdemes lehet ideiglenes licencet vásárolni.
+
+**Törölhetek egyszerre több oldalt?**  
+Igen, használd a `delete(int pageNumber)` metódus egy ciklusban több oldalhoz.
+
+**Mi van, ha az oldalindex kívül esik a tartományon?**  
+Ellenőrizze az oldalak számát a következővel: `pdfDocument1.getPages().size()` törlés előtt.
+
+**Van támogatás a nem angol nyelvű PDF fájlokhoz?**  
+Igen, az Aspose.PDF zökkenőmentesen kezeli a különféle nyelveket és kódolásokat.
+
+**Hogyan kaphatok technikai támogatást?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) közösségi és szakmai támogatásért.
+
+**Vannak-e korlátozások az ingyenes próbaverzióknak?**  
+Az ingyenes próbaverziók vízjeleket vagy funkciókorlátozásokat tartalmazhatnak; a teljes hozzáférés érdekében érdemes lehet ideiglenes licencet vásárolni.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF Java referencia](https://reference.aspose.com/pdf/java/)

@@ -150,16 +150,21 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.PDF .NE
 **Következő lépések**Kísérletezzen az Aspose.PDF által kínált további funkciókkal, például űrlapkészítéssel vagy digitális aláírásokkal, hogy tovább bővítse dokumentumfeldolgozási képességeit.
 
 ## GYIK szekció
-1. **Hogyan állíthatok be nyelvet a PDF-hez az Aspose.PDF használatával?**
-   - Használat `SetLanguage("en-US")` a `ITaggedContent` objektum.
-2. **Hozzáadhatok több szakaszt egy PDF dokumentumhoz?**
-   - Igen, hozzon létre és fűzzön hozzá több `SectElement` objektumok a gyökérelemhez.
-3. **Mire használják az egyéni címkéket az Aspose.PDF-ben?**
-   - Szemantikai szerepeket határoznak meg a tartalmadon belül, segítve az akadálymentesítési eszközöket.
-4. **Lehetséges PDF fájlokat menteni meghatározott metaadatokkal az Aspose.PDF segítségével?**
-   - Igen, a dokumentum mentése előtt beállíthat különféle metaadat-tulajdonságokat.
-5. **Használhatom az Aspose.PDF-et egy kereskedelmi projektben?**
-   - Természetesen, de győződjön meg róla, hogy rendelkezik a kereskedelmi célú felhasználáshoz szükséges megfelelő engedéllyel.
+
+**Hogyan állíthatok be nyelvet a PDF-hez az Aspose.PDF használatával?**  
+Használat `SetLanguage("en-US")` a `ITaggedContent` objektum.
+
+**Hozzáadhatok több szakaszt egy PDF dokumentumhoz?**  
+Igen, hozzon létre és fűzzön hozzá több `SectElement` objektumok a gyökérelemhez.
+
+**Mire használják az egyéni címkéket az Aspose.PDF-ben?**  
+Szemantikai szerepeket határoznak meg a tartalmadon belül, segítve az akadálymentesítési eszközöket.
+
+**Lehetséges PDF fájlokat menteni meghatározott metaadatokkal az Aspose.PDF segítségével?**  
+Igen, a dokumentum mentése előtt beállíthat különféle metaadat-tulajdonságokat.
+
+**Használhatom az Aspose.PDF-et egy kereskedelmi projektben?**  
+Természetesen, de győződjön meg róla, hogy rendelkezik a kereskedelmi célú felhasználáshoz szükséges megfelelő engedéllyel.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -138,20 +138,20 @@ A következő lépések közé tartozik a különböző konfigurációkkal való
 
 ## GYIK szekció
 
-1. **Konvertálhatok egyszerre több PDF fájlt?**
-   - Igen, úgy, hogy végigmegyünk egy fájllistán, és mindegyikre ugyanazt a konverziós logikát alkalmazzuk.
-   
-2. **Mi van, ha a képeim nem töltődnek be megfelelően HTML-ben?**
-   - Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a külső PNG-fájlok elérhetők a HTML kimeneti könyvtárából.
+**Konvertálhatok egyszerre több PDF fájlt?**  
+Igen, úgy, hogy végigmegyünk egy fájllistán, és mindegyikre ugyanazt a konverziós logikát alkalmazzuk.
 
-3. **Hogyan tudom megőrizni a szöveg formázását a konvertálás során?**
-   - Használat `FixedLayout` hogy a szöveg formázása az eredeti PDF-hez hasonlóan maradjon.
+**Mi van, ha a képeim nem töltődnek be megfelelően HTML-ben?**  
+Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a külső PNG-fájlok elérhetők a HTML kimeneti könyvtárából.
 
-4. **Ez a módszer minden típusú PDF-hez alkalmas?**
-   - Bár a legtöbb dokumentumnál jól működik, a nagyon összetett elrendezések további módosításokat igényelhetnek.
+**Hogyan tudom megőrizni a szöveg formázását a konvertálás során?**  
+Használat `FixedLayout` hogy a szöveg formázása az eredeti PDF-hez hasonlóan maradjon.
 
-5. **Használhatom az Aspose.PDF fájlt licenc nélkül?**
-   - Igen, de korlátozásokkal fogsz találkozni, például vízjelekkel és próbaverziós korlátozásokkal.
+**Ez a módszer minden típusú PDF-hez alkalmas?**  
+Bár a legtöbb dokumentumnál jól működik, a nagyon összetett elrendezések további módosításokat igényelhetnek.
+
+**Használhatom az Aspose.PDF fájlt licenc nélkül?**  
+Igen, de korlátozásokkal fogsz találkozni, például vízjelekkel és próbaverziós korlátozásokkal.
 
 ## Erőforrás
 

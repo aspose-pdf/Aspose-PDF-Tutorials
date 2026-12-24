@@ -149,20 +149,21 @@ Bạn đã học cách tạo và thêm tiêu đề vào tài liệu PDF bằng A
 Sẵn sàng thử chưa? Hãy bắt đầu bằng cách triển khai các đoạn mã được cung cấp và xem chúng phù hợp như thế nào với các dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng NuGet Package Manager, .NET CLI hoặc Package Manager Console như được trình bày trong hướng dẫn này.
 
-2. **Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép ngay lập tức không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá các tính năng của nó.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng NuGet Package Manager, .NET CLI hoặc Package Manager Console như được trình bày trong hướng dẫn này.
 
-3. **Nếu các phần tử tiêu đề của tôi chồng lên nhau trong tệp PDF thì sao?**
-   - Điều chỉnh kích thước và vị trí bằng cách sử dụng các thuộc tính như `FixWidth` Và `FixHeight`.
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép ngay lập tức không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá các tính năng của nó.
 
-4. **Làm thế nào để thêm dữ liệu động vào tiêu đề?**
-   - Sử dụng các biến trong mã của bạn để chèn nội dung động vào các đoạn văn bản hoặc hình ảnh.
+**Nếu các phần tử tiêu đề của tôi chồng lên nhau trong tệp PDF thì sao?**  
+Điều chỉnh kích thước và vị trí bằng cách sử dụng các thuộc tính như `FixWidth` Và `FixHeight`.
 
-5. **Có thể xóa tiêu đề sau khi thêm không?**
-   - Có, hãy đặt thuộc tính Header của trang thành null nếu sau này bạn cần xóa nó.
+**Làm thế nào để thêm dữ liệu động vào tiêu đề?**  
+Sử dụng các biến trong mã của bạn để chèn nội dung động vào các đoạn văn bản hoặc hình ảnh.
+
+**Có thể xóa tiêu đề sau khi thêm không?**  
+Có, hãy đặt thuộc tính Header của trang thành null nếu sau này bạn cần xóa nó.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

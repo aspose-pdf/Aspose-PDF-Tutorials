@@ -156,16 +156,21 @@ Neste tutorial, você aprendeu a utilizar o Aspose.PDF para Java para criar pág
 Incentivamos você a tentar implementar essas soluções em seus projetos e ver como elas podem transformar suas capacidades de manuseio de documentos!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para Java?**
-   - É uma biblioteca que permite aos desenvolvedores criar, manipular e converter arquivos PDF programaticamente usando Java.
-2. **Como adiciono texto ao gráfico no Aspose.PDF?**
-   - Use o `TextFragment` classe para adicionar anotações textuais ou rótulos dentro de seus gráficos.
-3. **Posso personalizar cores além das opções básicas, como vermelho?**
-   - Sim, você pode definir valores de cores personalizados usando parâmetros RGB com `Color.fromRgb()` método.
-4. **Quais são as armadilhas comuns ao adicionar formas?**
-   - Certifique-se de que as dimensões não excedam os limites da página e verifique se todos os elementos estão referenciados corretamente na estrutura do documento.
-5. **Como faço para gerenciar o licenciamento do Aspose.PDF?**
-   - Siga as diretrizes no site para adquirir uma avaliação gratuita, uma licença temporária ou opções de compra.
+
+**O que é Aspose.PDF para Java?**  
+É uma biblioteca que permite aos desenvolvedores criar, manipular e converter arquivos PDF programaticamente usando Java.
+
+**Como adiciono texto ao gráfico no Aspose.PDF?**  
+Use o `TextFragment` classe para adicionar anotações textuais ou rótulos dentro de seus gráficos.
+
+**Posso personalizar cores além das opções básicas, como vermelho?**  
+Sim, você pode definir valores de cores personalizados usando parâmetros RGB com `Color.fromRgb()` método.
+
+**Quais são as armadilhas comuns ao adicionar formas?**  
+Certifique-se de que as dimensões não excedam os limites da página e verifique se todos os elementos estão referenciados corretamente na estrutura do documento.
+
+**Como faço para gerenciar o licenciamento do Aspose.PDF?**  
+Siga as diretrizes no site para adquirir uma avaliação gratuita, uma licença temporária ou opções de compra.
 
 ## Recursos
 - [Documentação Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

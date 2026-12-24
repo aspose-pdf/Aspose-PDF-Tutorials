@@ -127,16 +127,21 @@ När du arbetar med PDF-filer, särskilt stora sådana, tänk på dessa tips:
 Du har nu en solid grund i att använda Aspose.PDF för Java för att redigera PDF-fält. Detta kraftfulla bibliotek förenklar komplexa uppgifter, vilket gör det till ett utmärkt val för att hantera PDF-dokument programmatiskt. Utforska ytterligare funktioner som dokumentkonvertering eller integration med digitala signaturer när du fortsätter med Aspose.PDF för Java.
 
 ## FAQ-sektion
-1. **Hur hanterar jag flera textrutefält samtidigt?**
-   - Loopa genom `getFields()` lista, kasta varje till `TextBoxField` efter behov.
-2. **Vad händer om min PDF inte har ett fält med det angivna namnet?**
-   - Se till att fältnamnet matchar exakt, annars får du en `null`Implementera felhantering för att hantera sådana fall på ett smidigt sätt.
-3. **Kan jag använda Aspose.PDF för Java i kommersiella applikationer?**
-   - Ja, efter att ha köpt en licens från Aspose. En tillfällig testversion kan användas under utvecklingen.
-4. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Överväg att använda streaming-API:er från Aspose för att bearbeta dokument utan att ladda dem helt i minnet.
-5. **Finns det stöd för andra typer av formulärfält som kryssrutor eller radioknappar?**
-   - Ja, liknande klasser finns för olika fälttyper (`CheckBoxField`, `RadioButtonField`), vilket gör att du även kan manipulera dessa.
+
+**Hur hanterar jag flera textrutefält samtidigt?**  
+Loopa genom `getFields()` lista, kasta varje till `TextBoxField` efter behov.
+
+**Vad händer om min PDF inte har ett fält med det angivna namnet?**  
+Se till att fältnamnet matchar exakt, annars får du en `null`Implementera felhantering för att hantera sådana fall på ett smidigt sätt.
+
+**Kan jag använda Aspose.PDF för Java i kommersiella applikationer?**  
+Ja, efter att ha köpt en licens från Aspose. En tillfällig testversion kan användas under utvecklingen.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Överväg att använda streaming-API:er från Aspose för att bearbeta dokument utan att ladda dem helt i minnet.
+
+**Finns det stöd för andra typer av formulärfält som kryssrutor eller radioknappar?**  
+Ja, liknande klasser finns för olika fälttyper (`CheckBoxField`, `RadioButtonField`), vilket gör att du även kan manipulera dessa.
 
 ## Resurser
 För mer detaljerad information och ytterligare hjälp:

@@ -126,16 +126,21 @@ Ya aprendiste a extraer texto de las anotaciones de sellos en archivos PDF con A
 Explora más funciones de Aspose.PDF, como la marca de agua o el rellenado de formularios, para mejorar tus capacidades de manipulación de PDF. ¿Listo para ponerlo en práctica? ¡Prueba a implementar la solución en un escenario real hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo extraer texto de cualquier tipo de anotación usando Aspose.PDF?**
-   - Sí, puedes extraer texto de varios tipos de anotaciones accediendo a sus propiedades y apariencias específicas.
-2. **¿Cuáles son algunos problemas comunes al extraer texto?**
-   - Los problemas comunes incluyen la indexación incorrecta de anotaciones o la inicialización incorrecta de la `TextAbsorber`.
-3. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Utilice técnicas que hagan un uso eficiente de la memoria, como desechar objetos rápidamente y procesar documentos en fragmentos.
-4. **¿Es Aspose.PDF adecuado para aplicaciones empresariales?**
-   - ¡Por supuesto! Está diseñado para soportar soluciones de gestión documental robustas y escalables.
-5. **¿Puedo utilizar Aspose.PDF gratis?**
-   - Sí, hay una prueba gratuita disponible, pero considere obtener una licencia para tener una funcionalidad completa sin limitaciones.
+
+**¿Puedo extraer texto de cualquier tipo de anotación usando Aspose.PDF?**  
+Sí, puedes extraer texto de varios tipos de anotaciones accediendo a sus propiedades y apariencias específicas.
+
+**¿Cuáles son algunos problemas comunes al extraer texto?**  
+Los problemas comunes incluyen la indexación incorrecta de anotaciones o la inicialización incorrecta de la `TextAbsorber`.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Utilice técnicas que hagan un uso eficiente de la memoria, como desechar objetos rápidamente y procesar documentos en fragmentos.
+
+**¿Es Aspose.PDF adecuado para aplicaciones empresariales?**  
+¡Por supuesto! Está diseñado para soportar soluciones de gestión documental robustas y escalables.
+
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Sí, hay una prueba gratuita disponible, pero considere obtener una licencia para tener una funcionalidad completa sin limitaciones.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

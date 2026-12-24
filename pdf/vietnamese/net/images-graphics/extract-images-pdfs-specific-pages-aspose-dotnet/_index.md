@@ -136,16 +136,21 @@ Trong hướng dẫn này, bạn đã học cách trích xuất hình ảnh từ
 Hãy thoải mái liên hệ trên diễn đàn cộng đồng nếu bạn gặp bất kỳ thách thức hoặc thắc mắc nào. Chúc bạn viết mã vui vẻ!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tập tin PDF lớn như thế nào?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ và cân nhắc việc chia nhỏ các tác vụ trên nhiều luồng.
-2. **Tôi có thể trích xuất hình ảnh từ tất cả các trang cùng một lúc không?**
-   - Có, bằng cách điều chỉnh `StartPage` Và `EndPage` thuộc tính để bao phủ phạm vi mong muốn của bạn.
-3. **Hình ảnh đã trích xuất có thể được lưu ở những định dạng nào?**
-   - Trong khi ví dụ lưu dưới dạng JPEG, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh khác nhau như PNG và BMP.
-4. **Có phiên bản miễn phí của Aspose.PDF dành cho .NET không?**
-   - Có, nhưng có giới hạn. Bạn có thể cần mua giấy phép để có đầy đủ chức năng.
-5. **Làm thế nào để khắc phục sự cố trích xuất?**
-   - Kiểm tra thông báo lỗi trong bảng điều khiển hoặc nhật ký của bạn; đảm bảo tệp PDF không bị hỏng và đường dẫn được thiết lập chính xác.
+
+**Tôi phải xử lý các tập tin PDF lớn như thế nào?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ và cân nhắc việc chia nhỏ các tác vụ trên nhiều luồng.
+
+**Tôi có thể trích xuất hình ảnh từ tất cả các trang cùng một lúc không?**  
+Có, bằng cách điều chỉnh `StartPage` Và `EndPage` thuộc tính để bao phủ phạm vi mong muốn của bạn.
+
+**Hình ảnh đã trích xuất có thể được lưu ở những định dạng nào?**  
+Trong khi ví dụ lưu dưới dạng JPEG, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh khác nhau như PNG và BMP.
+
+**Có phiên bản miễn phí của Aspose.PDF dành cho .NET không?**  
+Có, nhưng có giới hạn. Bạn có thể cần mua giấy phép để có đầy đủ chức năng.
+
+**Làm thế nào để khắc phục sự cố trích xuất?**  
+Kiểm tra thông báo lỗi trong bảng điều khiển hoặc nhật ký của bạn; đảm bảo tệp PDF không bị hỏng và đường dẫn được thiết lập chính xác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

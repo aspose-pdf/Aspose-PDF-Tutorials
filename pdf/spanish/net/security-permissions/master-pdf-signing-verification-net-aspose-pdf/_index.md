@@ -198,20 +198,20 @@ Próximos pasos:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice el Administrador de paquetes NuGet, la CLI de .NET o la Consola del administrador de paquetes como se describe anteriormente.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice el Administrador de paquetes NuGet, la CLI de .NET o la Consola del administrador de paquetes como se describe anteriormente.
 
-2. **¿Qué pasa si la contraseña de mi certificado es incorrecta?**
-   - Verifique su contraseña y asegúrese de que coincida con la utilizada para proteger su archivo PKCS#12.
+**¿Qué pasa si la contraseña de mi certificado es incorrecta?**  
+Verifique su contraseña y asegúrese de que coincida con la utilizada para proteger su archivo PKCS#12.
 
-3. **¿Puedo firmar varias páginas en un PDF?**
-   - Sí, itere sobre las páginas y aplique firmas según sea necesario.
+**¿Puedo firmar varias páginas en un PDF?**  
+Sí, itere sobre las páginas y aplique firmas según sea necesario.
 
-4. **¿Cómo puedo verificar todas las firmas de un documento a la vez?**
-   - Utilice bucles o métodos de verificación por lotes proporcionados por Aspose.PDF.
+**¿Cómo puedo verificar todas las firmas de un documento a la vez?**  
+Utilice bucles o métodos de verificación por lotes proporcionados por Aspose.PDF.
 
-5. **¿Existe soporte para apariencias de firma personalizadas?**
-   - ¡Por supuesto! Personaliza tu apariencia con imágenes o texto.
+**¿Existe soporte para apariencias de firma personalizadas?**  
+¡Por supuesto! Personaliza tu apariencia con imágenes o texto.
 
 ## Recursos
 

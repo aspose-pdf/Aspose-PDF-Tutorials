@@ -161,20 +161,20 @@ PDF'lerinizi geliştirmeye hazır mısınız? Bu teknikleri bugün uygulamaya ba
 
 ## SSS Bölümü
 
-1. **Belgelerde ortalanmış metin damgası kullanmanın faydaları nelerdir?**
-   - Önemli bilgilerin belirgin bir şekilde görüntülenmesini sağlayarak açıklık ve profesyonellik sağlar.
+**Belgelerde ortalanmış metin damgası kullanmanın faydaları nelerdir?**  
+Önemli bilgilerin belirgin bir şekilde görüntülenmesini sağlayarak açıklık ve profesyonellik sağlar.
 
-2. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, özellikleri değerlendirmek için ücretsiz denemeyle başlayabilirsiniz.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, özellikleri değerlendirmek için ücretsiz denemeyle başlayabilirsiniz.
 
-3. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Bunları gruplar halinde işleyin ve kaynak kullanımını yakından izleyin.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Bunları gruplar halinde işleyin ve kaynak kullanımını yakından izleyin.
 
-4. **Aspose.PDF hakkında daha gelişmiş eğitimleri nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/pdf/java/) Kapsamlı rehberler için.
+**Aspose.PDF hakkında daha gelişmiş eğitimleri nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/pdf/java/) Kapsamlı rehberler için.
 
-5. **Metin hizalaması doğru değilse ne yapmalıyım?**
-   - Hizalama ayarlarınızı iki kez kontrol edin ve bunların doğru şekilde uygulandığından emin olun. `TextStamp` nesne.
+**Metin hizalaması doğru değilse ne yapmalıyım?**  
+Hizalama ayarlarınızı iki kez kontrol edin ve bunların doğru şekilde uygulandığından emin olun. `TextStamp` nesne.
 
 ## Kaynaklar
 

@@ -134,16 +134,20 @@ As próximas etapas incluem explorar recursos adicionais fornecidos pelo Aspose.
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o número máximo de páginas que posso inserir?**
-   - O Aspose.PDF suporta a inserção de um grande número de páginas; no entanto, o desempenho pode variar dependendo dos recursos do sistema.
-2. **Posso usar esse recurso em um projeto comercial?**
-   - Sim, mas certifique-se de ter uma licença apropriada da Aspose.
-3. **Como lidar com erros durante a inserção?**
-   - Implemente blocos try-catch para gerenciar exceções e registrar erros para solução de problemas.
-4. **É possível inserir páginas no início ou no final de um documento?**
-   - Com certeza! Ajuste os índices de página de acordo com o seu código.
-5. **Posso usar esse recurso com outras linguagens de programação?**
-   - O Aspose.PDF oferece APIs para vários idiomas; consulte a documentação para obter detalhes específicos.
+**Qual é o número máximo de páginas que posso inserir?**  
+O Aspose.PDF suporta a inserção de um grande número de páginas; no entanto, o desempenho pode variar dependendo dos recursos do sistema.
+
+**Posso usar esse recurso em um projeto comercial?**  
+Sim, mas certifique-se de ter uma licença apropriada da Aspose.
+
+**Como lidar com erros durante a inserção?**  
+Implemente blocos try-catch para gerenciar exceções e registrar erros para solução de problemas.
+
+**É possível inserir páginas no início ou no final de um documento?**  
+Com certeza! Ajuste os índices de página de acordo com o seu código.
+
+**Posso usar esse recurso com outras linguagens de programação?**  
+O Aspose.PDF oferece APIs para vários idiomas; consulte a documentação para obter detalhes específicos.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

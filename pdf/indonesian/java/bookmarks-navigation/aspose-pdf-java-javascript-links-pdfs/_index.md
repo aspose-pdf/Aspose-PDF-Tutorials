@@ -197,20 +197,20 @@ Siap melangkah lebih jauh? Integrasikan PDF interaktif ini ke portal web, otomat
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk Java?**  
-   - Aspose.PDF untuk Java adalah pustaka komprehensif yang memungkinkan pembuatan, modifikasi, dan interaksi dengan dokumen PDF menggunakan kode Java.
+**Apa itu Aspose.PDF untuk Java?**  
+Aspose.PDF untuk Java adalah pustaka komprehensif yang memungkinkan pembuatan, modifikasi, dan interaksi dengan dokumen PDF menggunakan kode Java.
 
-2. **Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**  
-   - Ya, uji coba gratis berfungsi dalam mode evaluasi tetapi menambahkan watermark dan membatasi beberapa fitur.
+**Bisakah saya menggunakan Aspose.PDF tanpa membeli lisensi?**  
+Ya, uji coba gratis berfungsi dalam mode evaluasi tetapi menambahkan watermark dan membatasi beberapa fitur.
 
-3. **Bagaimana cara menambahkan beberapa aksi JavaScript ke satu halaman PDF?**  
-   - Buat objek `Rectangle` terpisah untuk setiap area dan panggil `createJavaScriptLink` untuk setiap persegi panjang.
+**Bagaimana cara menambahkan beberapa aksi JavaScript ke satu halaman PDF?**  
+Buat objek `Rectangle` terpisah untuk setiap area dan panggil `createJavaScriptLink` untuk setiap persegi panjang.
 
-4. **Apa masalah umum saat menggunakan Aspose.PDF?**  
-   - PDF besar dapat mengonsumsi memori; gunakan `optimizeResources()` dan jaga JavaScript tetap pendek untuk menghindari pembengkakan ukuran file.
+**Apa masalah umum saat menggunakan Aspose.PDF?**  
+PDF besar dapat mengonsumsi memori; gunakan `optimizeResources()` dan jaga JavaScript tetap pendek untuk menghindari pembengkakan ukuran file.
 
-5. **Di mana saya dapat menemukan contoh Aspose.PDF yang lebih maju?**  
-   - Dokumentasi resmi dan contoh kode menyediakan wawasan mendalam tentang penanganan formulir, tanda tangan digital, dan konversi PDF/A.
+**Di mana saya dapat menemukan contoh Aspose.PDF yang lebih maju?**  
+Dokumentasi resmi dan contoh kode menyediakan wawasan mendalam tentang penanganan formulir, tanda tangan digital, dan konversi PDF/A.
 
 ## Sumber Daya
 

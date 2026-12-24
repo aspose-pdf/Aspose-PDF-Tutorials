@@ -146,16 +146,20 @@ Gotowy, aby zacząć wdrażać to rozwiązanie? Zanurz się w [Dokumentacja Aspo
 
 ## Sekcja FAQ
 
-1. **Czy mogę dodawać obrazy do wielu stron jednocześnie?**
-   - Tak, powtórz każdą stronę i zadzwoń `AddImage` w razie potrzeby.
-2. **Jakie formaty obrazów są obsługiwane przez Aspose.PDF?**
-   - Obsługuje wiele formatów, m.in. JPEG, PNG, BMP itp.
-3. **Jak radzić sobie z błędami w trakcie procesu?**
-   - Wdrożenie bloków try-catch w celu efektywnego zarządzania wyjątkami.
-4. **Czy istnieje ograniczenie rozmiaru obrazu lub długości dokumentu?**
-   - Wydajność może się różnić w zależności od zasobów systemowych. Aby uzyskać najlepsze rezultaty, zawsze optymalizuj obrazy.
-5. **Czy Aspose.PDF można używać w aplikacjach internetowych?**
-   - Oczywiście, jest kompatybilny z ASP.NET i można go integrować z projektami internetowymi.
+**Czy mogę dodawać obrazy do wielu stron jednocześnie?**  
+Tak, powtórz każdą stronę i zadzwoń `AddImage` w razie potrzeby.
+
+**Jakie formaty obrazów są obsługiwane przez Aspose.PDF?**  
+Obsługuje wiele formatów, m.in. JPEG, PNG, BMP itp.
+
+**Jak radzić sobie z błędami w trakcie procesu?**  
+Wdrożenie bloków try-catch w celu efektywnego zarządzania wyjątkami.
+
+**Czy istnieje ograniczenie rozmiaru obrazu lub długości dokumentu?**  
+Wydajność może się różnić w zależności od zasobów systemowych. Aby uzyskać najlepsze rezultaty, zawsze optymalizuj obrazy.
+
+**Czy Aspose.PDF można używać w aplikacjach internetowych?**  
+Oczywiście, jest kompatybilny z ASP.NET i można go integrować z projektami internetowymi.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

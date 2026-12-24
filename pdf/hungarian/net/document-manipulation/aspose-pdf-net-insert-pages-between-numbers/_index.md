@@ -134,16 +134,20 @@ A következő lépések közé tartozik az Aspose.PDF által biztosított továb
 
 ## GYIK szekció
 
-1. **Maximum hány oldalt tudok beszúrni?**
-   - Az Aspose.PDF nagyszámú oldal beszúrását támogatja; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
-2. **Használhatom ezt a funkciót egy kereskedelmi projektben?**
-   - Igen, de győződjön meg róla, hogy rendelkezik a megfelelő Aspose engedéllyel.
-3. **Hogyan kezeljem a hibákat a beillesztés során?**
-   - Implementáljon try-catch blokkokat a kivételek kezelésére és a hibák naplózására a hibaelhárítás érdekében.
-4. **Lehetséges oldalakat beszúrni a dokumentum elejére vagy végére?**
-   - Feltétlenül! Igazítsd az oldalindexeket ennek megfelelően a kódodban.
-5. **Használhatom ezt a funkciót más programozási nyelvekkel?**
-   - Az Aspose.PDF különféle nyelvekhez kínál API-kat; a részletekért tekintse meg a dokumentációjukat.
+**Maximum hány oldalt tudok beszúrni?**  
+Az Aspose.PDF nagyszámú oldal beszúrását támogatja; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
+
+**Használhatom ezt a funkciót egy kereskedelmi projektben?**  
+Igen, de győződjön meg róla, hogy rendelkezik a megfelelő Aspose engedéllyel.
+
+**Hogyan kezeljem a hibákat a beillesztés során?**  
+Implementáljon try-catch blokkokat a kivételek kezelésére és a hibák naplózására a hibaelhárítás érdekében.
+
+**Lehetséges oldalakat beszúrni a dokumentum elejére vagy végére?**  
+Feltétlenül! Igazítsd az oldalindexeket ennek megfelelően a kódodban.
+
+**Használhatom ezt a funkciót más programozási nyelvekkel?**  
+Az Aspose.PDF különféle nyelvekhez kínál API-kat; a részletekért tekintse meg a dokumentációjukat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

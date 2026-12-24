@@ -147,16 +147,21 @@ Anda kini telah mempelajari cara mengekstrak bookmark dari file PDF menggunakan 
 Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang menyediakan fungsionalitas komprehensif untuk manipulasi PDF dalam aplikasi .NET.
-2. **Bagaimana cara menangani pengecualian saat mengekstrak penanda buku?**
-   - Bungkus kode Anda dalam blok try-catch untuk mengelola kesalahan runtime secara efektif.
-3. **Bisakah saya mengekstrak penanda buku dari PDF yang terenkripsi?**
-   - Ya, tetapi Anda harus mendekripsi dokumen terlebih dahulu menggunakan metode dekripsi Aspose.PDF.
-4. **Apa saja masalah umum saat mengekstrak penanda buku?**
-   - Kesalahan file tidak ditemukan atau akses ditolak dapat terjadi karena jalur atau izin yang salah.
-5. **Bagaimana cara menambahkan penanda halaman baru ke PDF?**
-   - Menggunakan `PdfBookmarkEditor.CreateBookmarks()` metode untuk menambahkan penanda secara terprogram.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang menyediakan fungsionalitas komprehensif untuk manipulasi PDF dalam aplikasi .NET.
+
+**Bagaimana cara menangani pengecualian saat mengekstrak penanda buku?**  
+Bungkus kode Anda dalam blok try-catch untuk mengelola kesalahan runtime secara efektif.
+
+**Bisakah saya mengekstrak penanda buku dari PDF yang terenkripsi?**  
+Ya, tetapi Anda harus mendekripsi dokumen terlebih dahulu menggunakan metode dekripsi Aspose.PDF.
+
+**Apa saja masalah umum saat mengekstrak penanda buku?**  
+Kesalahan file tidak ditemukan atau akses ditolak dapat terjadi karena jalur atau izin yang salah.
+
+**Bagaimana cara menambahkan penanda halaman baru ke PDF?**  
+Menggunakan `PdfBookmarkEditor.CreateBookmarks()` metode untuk menambahkan penanda secara terprogram.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

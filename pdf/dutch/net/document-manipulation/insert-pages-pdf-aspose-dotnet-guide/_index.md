@@ -132,16 +132,21 @@ In deze tutorial heb je geleerd hoe je pagina's in een PDF kunt invoegen met Asp
 Klaar om het uit te proberen? Implementeer de oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Kan ik pagina's uit meerdere PDF's in één document invoegen?**  
-   Ja, door elk bronbestand sequentieel te verwerken en de indices dienovereenkomstig aan te passen.
-2. **Wat moet ik doen als er een fout optreedt met de paginanummers?**  
-   Controleer de indexbereiken nogmaals en zorg ervoor dat ze binnen de grenzen van het totale aantal pagina's van uw document vallen.
-3. **Hoe kan ik grote PDF-bestanden efficiënt verwerken?**  
-   Gebruik streams om de geheugenvoetafdruk te minimaliseren en overweeg indien nodig om de verwerking in delen uit te voeren.
-4. **Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?**  
-   Momenteel ondersteunt Aspose.PDF geen live previews, maar u kunt tussentijdse outputs genereren ter beoordeling.
-5. **Wat zijn de licentiekosten voor commercieel gebruik?**  
-   Bezoek [Aspose's aankooppagina](https://purchase.aspose.com/buy) voor gedetailleerde prijsplannen en opties.
+
+**Kan ik pagina's uit meerdere PDF's in één document invoegen?**  
+Ja, door elk bronbestand sequentieel te verwerken en de indices dienovereenkomstig aan te passen.
+
+**Wat moet ik doen als er een fout optreedt met de paginanummers?**  
+Controleer de indexbereiken nogmaals en zorg ervoor dat ze binnen de grenzen van het totale aantal pagina's van uw document vallen.
+
+**Hoe kan ik grote PDF-bestanden efficiënt verwerken?**  
+Gebruik streams om de geheugenvoetafdruk te minimaliseren en overweeg indien nodig om de verwerking in delen uit te voeren.
+
+**Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?**  
+Momenteel ondersteunt Aspose.PDF geen live previews, maar u kunt tussentijdse outputs genereren ter beoordeling.
+
+**Wat zijn de licentiekosten voor commercieel gebruik?**  
+Bezoek [Aspose's aankooppagina](https://purchase.aspose.com/buy) voor gedetailleerde prijsplannen en opties.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

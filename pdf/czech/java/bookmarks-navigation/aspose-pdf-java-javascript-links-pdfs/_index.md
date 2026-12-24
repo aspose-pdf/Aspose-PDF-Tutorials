@@ -197,20 +197,20 @@ Připraveni posunout to dál? Integrovejte tyto interaktivní PDF do webových p
 
 ## Sekce FAQ
 
-1. **Co je Aspose.PDF pro Java?**  
-   - Aspose.PDF pro Java je komplexní knihovna, která umožňuje vytváření, úpravy a interakci s PDF dokumenty pomocí Java kódu.
+**Co je Aspose.PDF pro Java?**  
+Aspose.PDF pro Java je komplexní knihovna, která umožňuje vytváření, úpravy a interakci s PDF dokumenty pomocí Java kódu.
 
-2. **Mohu používat Aspose.PDF bez zakoupení licence?**  
-   - Ano, bezplatná zkušební verze funguje v evaluačním režimu, ale přidává vodoznak a omezuje některé funkce.
+**Mohu používat Aspose.PDF bez zakoupení licence?**  
+Ano, bezplatná zkušební verze funguje v evaluačním režimu, ale přidává vodoznak a omezuje některé funkce.
 
-3. **Jak přidám více JavaScript akcí na jednu stránku PDF?**  
-   - Vytvořte samostatné objekty `Rectangle` pro každou oblast a zavolejte `createJavaScriptLink` pro každý obdélník.
+**Jak přidám více JavaScript akcí na jednu stránku PDF?**  
+Vytvořte samostatné objekty `Rectangle` pro každou oblast a zavolejte `createJavaScriptLink` pro každý obdélník.
 
-4. **Jaké jsou běžné problémy při používání Aspose.PDF?**  
-   - Velká PDF mohou spotřebovávat paměť; použijte `optimizeResources()` a udržujte JavaScript krátký, aby nedošlo k nafouknutí velikosti souboru.
+**Jaké jsou běžné problémy při používání Aspose.PDF?**  
+Velká PDF mohou spotřebovávat paměť; použijte `optimizeResources()` a udržujte JavaScript krátký, aby nedošlo k nafouknutí velikosti souboru.
 
-5. **Kde najdu pokročilejší příklady Aspose.PDF?**  
-   - Oficiální dokumentace a ukázkové kódy poskytují podrobnější informace o práci s formuláři, digitálních podpisů a konverzi PDF/A.
+**Kde najdu pokročilejší příklady Aspose.PDF?**  
+Oficiální dokumentace a ukázkové kódy poskytují podrobnější informace o práci s formuláři, digitálních podpisů a konverzi PDF/A.
 
 ## Zdroje
 

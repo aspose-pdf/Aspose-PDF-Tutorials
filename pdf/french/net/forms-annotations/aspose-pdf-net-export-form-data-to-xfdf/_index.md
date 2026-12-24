@@ -142,16 +142,21 @@ Vous maîtrisez l'exportation de données de formulaires PDF vers XFDF avec Aspo
 - Découvrez des fonctionnalités supplémentaires offertes par Aspose.PDF comme la manipulation ou la conversion de documents.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, commencez par un essai gratuit et demandez une licence temporaire si nécessaire.
-2. **Comment gérer les PDF non remplissables ?**
-   - Les PDF non remplissables ne peuvent pas être exportés vers XFDF, car ils ne contiennent pas de champs de formulaire. Assurez-vous que votre PDF est remplissable avant de tenter l'exportation.
-3. **De quels formats de fichiers Aspose.PDF peut-il effectuer une conversion ?**
-   - Au-delà du PDF, Aspose.PDF prend en charge divers formats de documents, notamment Word et Excel.
-4. **L’exportation de données affecte-t-elle le PDF d’origine ?**
-   - Non, l'exportation ne modifie pas le PDF d'origine ; elle extrait les informations sans altérer le fichier source.
-5. **Que faire si ma sortie XFDF est vide ?**
-   - Assurez-vous que votre PDF d'entrée contient des champs de formulaire avec des données saisies. Les formulaires vides ou non remplissables génèrent un fichier XFDF vide.
+
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, commencez par un essai gratuit et demandez une licence temporaire si nécessaire.
+
+**Comment gérer les PDF non remplissables ?**  
+Les PDF non remplissables ne peuvent pas être exportés vers XFDF, car ils ne contiennent pas de champs de formulaire. Assurez-vous que votre PDF est remplissable avant de tenter l'exportation.
+
+**De quels formats de fichiers Aspose.PDF peut-il effectuer une conversion ?**  
+Au-delà du PDF, Aspose.PDF prend en charge divers formats de documents, notamment Word et Excel.
+
+**L’exportation de données affecte-t-elle le PDF d’origine ?**  
+Non, l'exportation ne modifie pas le PDF d'origine ; elle extrait les informations sans altérer le fichier source.
+
+**Que faire si ma sortie XFDF est vide ?**  
+Assurez-vous que votre PDF d'entrée contient des champs de formulaire avec des données saisies. Les formulaires vides ou non remplissables génèrent un fichier XFDF vide.
 
 ## Ressources
 Pour plus de lectures et de ressources, explorez :

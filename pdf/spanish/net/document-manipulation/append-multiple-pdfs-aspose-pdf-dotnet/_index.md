@@ -141,20 +141,20 @@ En este tutorial, aprendió a combinar varios archivos PDF con Aspose.PDF para .
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca para crear, editar y manipular archivos PDF dentro de aplicaciones .NET.
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca para crear, editar y manipular archivos PDF dentro de aplicaciones .NET.
 
-2. **¿Cómo fusiono archivos PDF con rangos de páginas específicos usando Aspose.PDF?**
-   - Utilice el `Append` método y especifique las páginas de inicio y final que desea incluir.
+**¿Cómo fusiono archivos PDF con rangos de páginas específicos usando Aspose.PDF?**  
+Utilice el `Append` método y especifique las páginas de inicio y final que desea incluir.
 
-3. **¿Puedo fusionar más de dos archivos PDF a la vez?**
-   - Sí, definir rutas adicionales en el `sourceFiles` matriz según sea necesario.
+**¿Puedo fusionar más de dos archivos PDF a la vez?**  
+Sí, definir rutas adicionales en el `sourceFiles` matriz según sea necesario.
 
-4. **¿Qué debo hacer si falla el proceso de fusión?**
-   - Verifique las rutas de archivos, los permisos y asegúrese de que Aspose.PDF esté correctamente instalado y tenga licencia.
+**¿Qué debo hacer si falla el proceso de fusión?**  
+Verifique las rutas de archivos, los permisos y asegúrese de que Aspose.PDF esté correctamente instalado y tenga licencia.
 
-5. **¿Existe algún límite en la cantidad de archivos PDF que se pueden fusionar?**
-   - La limitación principal es la memoria del sistema; de lo contrario, puede fusionar tantos archivos como sea necesario dentro de límites prácticos.
+**¿Existe algún límite en la cantidad de archivos PDF que se pueden fusionar?**  
+La limitación principal es la memoria del sistema; de lo contrario, puede fusionar tantos archivos como sea necesario dentro de límites prácticos.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

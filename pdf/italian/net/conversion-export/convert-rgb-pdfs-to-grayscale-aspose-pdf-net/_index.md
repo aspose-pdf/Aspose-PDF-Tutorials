@@ -122,16 +122,21 @@ In questo tutorial, abbiamo spiegato come convertire i PDF RGB in scala di grigi
 Pronti a provarlo? Implementate questa soluzione nel vostro prossimo progetto e vedrete la differenza!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Si tratta di una libreria che facilita le manipolazioni avanzate dei PDF, tra cui conversioni e modifiche.
-2. **Come posso iniziare a usare Aspose.PDF?**
-   - Installare tramite NuGet Package Manager o utilizzando la CLI .NET come mostrato sopra.
-3. **Posso utilizzare questa funzionalità nell'elaborazione batch?**
-   - Sì, puoi scorrere più file e applicare la stessa strategia di conversione.
-4. **Aspose.PDF ha un costo?**
-   - È disponibile una prova gratuita; tuttavia, per un utilizzo prolungato oltre il periodo di prova è necessario acquistare una licenza.
-5. **Quali sono i requisiti di sistema?**
-   - Aspose.PDF può essere utilizzato da qualsiasi ambiente che supporti .NET Framework o .NET Core.
+
+**Che cos'è Aspose.PDF per .NET?**  
+Si tratta di una libreria che facilita le manipolazioni avanzate dei PDF, tra cui conversioni e modifiche.
+
+**Come posso iniziare a usare Aspose.PDF?**  
+Installare tramite NuGet Package Manager o utilizzando la CLI .NET come mostrato sopra.
+
+**Posso utilizzare questa funzionalità nell'elaborazione batch?**  
+Sì, puoi scorrere più file e applicare la stessa strategia di conversione.
+
+**Aspose.PDF ha un costo?**  
+È disponibile una prova gratuita; tuttavia, per un utilizzo prolungato oltre il periodo di prova è necessario acquistare una licenza.
+
+**Quali sono i requisiti di sistema?**  
+Aspose.PDF può essere utilizzato da qualsiasi ambiente che supporti .NET Framework o .NET Core.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

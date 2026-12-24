@@ -152,16 +152,20 @@ Tauchen Sie tiefer in die Dokumentation ein und erkunden Sie weitere Funktionen,
 
 ## FAQ-Bereich
 
-1. **Was ist eine PostScript-Datei?**
-   - Eine PS-Datei wird zum Drucken hochwertiger Dokumente auf Druckern verwendet, die dieses Format unterstützen.
-2. **Kann ich mehrere Seiten gleichzeitig konvertieren?**
-   - Ja, eingestellt `printerSettings.Copies` auf die Anzahl der Seiten, die Sie verarbeiten möchten.
-3. **Wie stelle ich die Kompatibilität mit meinem Drucker sicher?**
-   - Stellen Sie sicher, dass der angegebene Druckertreiber installiert ist und von Ihrem Betriebssystem unterstützt wird.
-4. **Was passiert, wenn während der Konvertierung eine Fehlermeldung auftritt?**
-   - Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass alle Abhängigkeiten richtig eingerichtet sind.
-5. **Ist die Nutzung von Aspose.PDF kostenlos?**
-   - Eine kostenlose Testversion zum Testen finden Sie im [Aspose-Website](https://releases.aspose.com/pdf/net/).
+**Was ist eine PostScript-Datei?**  
+Eine PS-Datei wird zum Drucken hochwertiger Dokumente auf Druckern verwendet, die dieses Format unterstützen.
+
+**Kann ich mehrere Seiten gleichzeitig konvertieren?**  
+Ja, eingestellt `printerSettings.Copies` auf die Anzahl der Seiten, die Sie verarbeiten möchten.
+
+**Wie stelle ich die Kompatibilität mit meinem Drucker sicher?**  
+Stellen Sie sicher, dass der angegebene Druckertreiber installiert ist und von Ihrem Betriebssystem unterstützt wird.
+
+**Was passiert, wenn während der Konvertierung eine Fehlermeldung auftritt?**  
+Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass alle Abhängigkeiten richtig eingerichtet sind.
+
+**Ist die Nutzung von Aspose.PDF kostenlos?**  
+Eine kostenlose Testversion zum Testen finden Sie im [Aspose-Website](https://releases.aspose.com/pdf/net/).
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

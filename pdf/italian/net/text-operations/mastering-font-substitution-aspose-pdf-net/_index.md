@@ -132,20 +132,20 @@ Sperimenta altre funzionalità offerte da Aspose.PDF per migliorare le tue capac
 
 ## Sezione FAQ
 
-1. **Come gestire le sostituzioni dei font nell'elaborazione batch?**
-   - Utilizzare un ciclo per elaborare più documenti, applicando la stessa logica di gestione degli eventi per ciascun file.
+**Come gestire le sostituzioni dei font nell'elaborazione batch?**  
+Utilizzare un ciclo per elaborare più documenti, applicando la stessa logica di gestione degli eventi per ciascun file.
 
-2. **Posso personalizzare i font da sostituire?**
-   - Sì, implementa controlli aggiuntivi nel gestore degli eventi per specificare i criteri di sostituzione.
+**Posso personalizzare i font da sostituire?**  
+Sì, implementa controlli aggiuntivi nel gestore degli eventi per specificare i criteri di sostituzione.
 
-3. **Cosa devo fare se la sostituzione del font non funziona come previsto?**
-   - Assicurati che Aspose.PDF sia installato correttamente e che vi sia un riferimento nel tuo progetto.
+**Cosa devo fare se la sostituzione del font non funziona come previsto?**  
+Assicurati che Aspose.PDF sia installato correttamente e che vi sia un riferimento nel tuo progetto.
 
-4. **In che modo la sostituzione dei font influisce sull'aspetto del documento?**
-   - I font sostituiti potrebbero alterare leggermente il layout visivo, quindi sceglieteli con attenzione.
+**In che modo la sostituzione dei font influisce sull'aspetto del documento?**  
+I font sostituiti potrebbero alterare leggermente il layout visivo, quindi sceglieteli con attenzione.
 
-5. **Esiste un modo per annullare le sostituzioni una volta applicate?**
-   - Le sostituzioni dei font sono irreversibili in Aspose.PDF; pianificare di conseguenza e registrare le modifiche per riferimento.
+**Esiste un modo per annullare le sostituzioni una volta applicate?**  
+Le sostituzioni dei font sono irreversibili in Aspose.PDF; pianificare di conseguenza e registrare le modifiche per riferimento.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

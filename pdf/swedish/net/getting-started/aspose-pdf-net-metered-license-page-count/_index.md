@@ -147,20 +147,20 @@ Redo att implementera dessa lösningar? Börja experimentera och se hur du kan e
 
 ## FAQ-sektion
 
-1. **Vad är en uppmätt licens i Aspose.PDF?**
-   - En uppmätt licens begränsar användningen baserat på angivna parametrar, vilket möjliggör testversioner med begränsningar.
-   
-2. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd NuGet-pakethanteraren eller .NET CLI enligt beskrivningen ovan.
+**Vad är en uppmätt licens i Aspose.PDF?**  
+En uppmätt licens begränsar användningen baserat på angivna parametrar, vilket möjliggör testversioner med begränsningar.
 
-3. **Kan jag använda Aspose.PDF utan licens?**
-   - Ja, men du kommer att stöta på utvärderingsbegränsningar som vattenstämplar och begränsningar för sidbearbetning.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd NuGet-pakethanteraren eller .NET CLI enligt beskrivningen ovan.
 
-4. **Hur hämtar jag metadata från en PDF med hjälp av Aspose.PDF?**
-   - Använd `Document.Info` egenskap för att komma åt olika dokumentdetaljer som författare eller skapandedatum.
+**Kan jag använda Aspose.PDF utan licens?**  
+Ja, men du kommer att stöta på utvärderingsbegränsningar som vattenstämplar och begränsningar för sidbearbetning.
 
-5. **Finns det stöd för .NET Core med Aspose.PDF?**
-   - Ja, Aspose.PDF är kompatibel med .NET Standard och fungerar därmed med .NET Core-projekt.
+**Hur hämtar jag metadata från en PDF med hjälp av Aspose.PDF?**  
+Använd `Document.Info` egenskap för att komma åt olika dokumentdetaljer som författare eller skapandedatum.
+
+**Finns det stöd för .NET Core med Aspose.PDF?**  
+Ja, Aspose.PDF är kompatibel med .NET Standard och fungerar därmed med .NET Core-projekt.
 
 ## Resurser
 

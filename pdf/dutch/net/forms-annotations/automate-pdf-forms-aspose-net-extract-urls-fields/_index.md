@@ -126,20 +126,20 @@ In deze tutorial hebt u geleerd hoe u Aspose.PDF voor .NET kunt gebruiken om geg
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met versleutelde PDF's?**
-   - Ontcijferen met behulp van `Document.Decrypt("password")` vóór het verwerken van velden.
+**Hoe ga ik om met versleutelde PDF's?**  
+Ontcijferen met behulp van `Document.Decrypt("password")` vóór het verwerken van velden.
 
-2. **Kan ik afbeeldingen uit een PDF-formulier halen?**
-   - Ja, gebruik `XImageCollection` binnen het documentobjectmodel om toegang te krijgen tot afbeeldingen.
+**Kan ik afbeeldingen uit een PDF-formulier halen?**  
+Ja, gebruik `XImageCollection` binnen het documentobjectmodel om toegang te krijgen tot afbeeldingen.
 
-3. **Wat als de veldnaam onjuist is?**
-   - Zorg ervoor dat u de juiste hoofdlettergebruik en spelling gebruikt zoals gedefinieerd in uw PDF.
+**Wat als de veldnaam onjuist is?**  
+Zorg ervoor dat u de juiste hoofdlettergebruik en spelling gebruikt zoals gedefinieerd in uw PDF.
 
-4. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Verwerk pagina's afzonderlijk of extraheer indien mogelijk alleen de benodigde secties.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Verwerk pagina's afzonderlijk of extraheer indien mogelijk alleen de benodigde secties.
 
-5. **Kan ik Aspose.PDF gebruiken voor andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor Java, C++ en meer!
+**Kan ik Aspose.PDF gebruiken voor andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor Java, C++ en meer!
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

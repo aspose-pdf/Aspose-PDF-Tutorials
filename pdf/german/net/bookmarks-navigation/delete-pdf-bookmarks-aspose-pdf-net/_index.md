@@ -156,20 +156,20 @@ Sind Sie bereit, dieses Wissen in die Tat umzusetzen? Versuchen Sie es noch heut
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien programmgesteuert in C# zu erstellen, zu ändern und zu konvertieren.
+**Was ist Aspose.PDF für .NET?**  
+Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien programmgesteuert in C# zu erstellen, zu ändern und zu konvertieren.
 
-2. **Kann ich mehrere Lesezeichen gleichzeitig löschen?**
-   - Die API unterstützt das Löschen einzelner Lesezeichen nach Titel. Wenn Sie mehrere Titel entfernen müssen, durchlaufen Sie die Titel.
+**Kann ich mehrere Lesezeichen gleichzeitig löschen?**  
+Die API unterstützt das Löschen einzelner Lesezeichen nach Titel. Wenn Sie mehrere Titel entfernen müssen, durchlaufen Sie die Titel.
 
-3. **Ist die Nutzung von Aspose.PDF kostenlos?**
-   - Sie können mit einer kostenlosen Testversion beginnen und sich später je nach Bedarf für eine temporäre oder Volllizenz entscheiden.
+**Ist die Nutzung von Aspose.PDF kostenlos?**  
+Sie können mit einer kostenlosen Testversion beginnen und sich später je nach Bedarf für eine temporäre oder Volllizenz entscheiden.
 
-4. **Wie gehe ich mit Ausnahmen beim Löschen von Lesezeichen um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihre PDF-Vorgänge, um Fehler wie Dateizugriffsprobleme oder beschädigte Dokumente ordnungsgemäß zu beheben.
+**Wie gehe ich mit Ausnahmen beim Löschen von Lesezeichen um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihre PDF-Vorgänge, um Fehler wie Dateizugriffsprobleme oder beschädigte Dokumente ordnungsgemäß zu beheben.
 
-5. **Kann diese Methode in kommerziellen Anwendungen eingesetzt werden?**
-   - Ja, für die uneingeschränkte kommerzielle Nutzung ohne Evaluierungsbeschränkungen ist jedoch eine erworbene Lizenz erforderlich.
+**Kann diese Methode in kommerziellen Anwendungen eingesetzt werden?**  
+Ja, für die uneingeschränkte kommerzielle Nutzung ohne Evaluierungsbeschränkungen ist jedoch eine erworbene Lizenz erforderlich.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

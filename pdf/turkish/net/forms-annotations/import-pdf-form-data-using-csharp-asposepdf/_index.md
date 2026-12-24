@@ -129,16 +129,21 @@ Olasılıkları daha fazla keşfetmek için farklı form alanları ve veri yapı
 - Ek işlevler için Aspose.PDF'nin kapsamlı belgelerini inceleyin.
 
 ## SSS Bölümü
-1. **FDF dosyası nedir?**
-   - Bir FDF (Form Veri Biçimi) dosyası, bir PDF belgesine aktarılabilen form alanı verilerini depolar. Genellikle uygulamalar arasında form bilgilerini değiştirmek için kullanılır.
-2. **Verileri doğrudan Excel veya CSV dosyalarından içe aktarabilir miyim?**
-   - Doğrudan değil, ancak bu formatları PDF'nize aktarmadan önce scriptler veya aracı yazılımlar kullanarak FDF'ye dönüştürebilirsiniz.
-3. **Aspose.PDF .NET Core ve .NET 5+ ile uyumlu mudur?**
-   - Evet, Aspose.PDF .NET Core'un yanı sıra .NET 5 ve sonrası gibi en son sürümleri de destekler.
-4. **Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Ortamınızın .NET Framework veya .NET Core/5+/6+ özelliklerini karşıladığından emin olun.
-5. **Aspose.PDF ile içe aktarma hatalarını nasıl giderebilirim?**
-   - Dosya yollarını kontrol edin, uygun lisans kurulumunu sağlayın ve PDF form alanları ile FDF içeriği arasındaki veri formatı uyumluluğunu doğrulayın.
+
+**FDF dosyası nedir?**  
+Bir FDF (Form Veri Biçimi) dosyası, bir PDF belgesine aktarılabilen form alanı verilerini depolar. Genellikle uygulamalar arasında form bilgilerini değiştirmek için kullanılır.
+
+**Verileri doğrudan Excel veya CSV dosyalarından içe aktarabilir miyim?**  
+Doğrudan değil, ancak bu formatları PDF'nize aktarmadan önce scriptler veya aracı yazılımlar kullanarak FDF'ye dönüştürebilirsiniz.
+
+**Aspose.PDF .NET Core ve .NET 5+ ile uyumlu mudur?**  
+Evet, Aspose.PDF .NET Core'un yanı sıra .NET 5 ve sonrası gibi en son sürümleri de destekler.
+
+**Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**  
+Ortamınızın .NET Framework veya .NET Core/5+/6+ özelliklerini karşıladığından emin olun.
+
+**Aspose.PDF ile içe aktarma hatalarını nasıl giderebilirim?**  
+Dosya yollarını kontrol edin, uygun lisans kurulumunu sağlayın ve PDF form alanları ile FDF içeriği arasındaki veri formatı uyumluluğunu doğrulayın.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

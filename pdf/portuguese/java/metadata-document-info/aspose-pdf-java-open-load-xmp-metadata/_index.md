@@ -114,16 +114,22 @@ Ao trabalhar com PDFs em Java usando Aspose.PDF, considere estas dicas de otimiz
 Neste tutorial, abordamos como abrir e carregar PDFs usando o Aspose.PDF para Java, além de acessar metadados XMP cruciais. Este guia deve capacitá-lo a gerenciar suas tarefas com PDF com mais eficiência. Como próximo passo, explore a extensa [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/) para se aprofundar em outros recursos.
 **Próximos passos**: Experimente editar e salvar documentos PDF usando o Aspose.PDF ou automatize fluxos de trabalho complexos integrando-o aos seus aplicativos Java existentes.
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.PDF para Java?**
-   - Inclua-o como uma dependência no Maven ou Gradle, conforme mostrado anteriormente.
-2. **Posso usar o Aspose.PDF sem comprar uma licença?**
-   - Sim, você pode começar com a versão de teste gratuita, mas alguns recursos serão restritos até que você adquira uma licença completa.
-3. **E se meu PDF não tiver metadados XMP?**
-   - Você pode adicionar ou modificar metadados usando os métodos do Aspose.PDF antes de acessá-los.
-4. **O Aspose.PDF é compatível com todas as versões do Java?**
-   - Sim, mas certifique-se de que sua versão do JDK seja compatível com a versão específica da biblioteca que você está usando.
-5. **Posso automatizar fluxos de trabalho de PDF inteiramente em Java?**
-   - Com certeza! O Aspose.PDF oferece ferramentas robustas para automatizar tarefas como mesclar, dividir e converter PDFs.
+
+**Como instalo o Aspose.PDF para Java?**  
+Inclua-o como uma dependência no Maven ou Gradle, conforme mostrado anteriormente.
+
+**Posso usar o Aspose.PDF sem comprar uma licença?**  
+Sim, você pode começar com a versão de teste gratuita, mas alguns recursos serão restritos até que você adquira uma licença completa.
+
+**E se meu PDF não tiver metadados XMP?**  
+Você pode adicionar ou modificar metadados usando os métodos do Aspose.PDF antes de acessá-los.
+
+**O Aspose.PDF é compatível com todas as versões do Java?**  
+Sim, mas certifique-se de que sua versão do JDK seja compatível com a versão específica da biblioteca que você está usando.
+
+**Posso automatizar fluxos de trabalho de PDF inteiramente em Java?**  
+Com certeza! O Aspose.PDF oferece ferramentas robustas para automatizar tarefas como mesclar, dividir e converter PDFs.
+
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - [Baixe Aspose.PDF para Java](https://releases.aspose.com/pdf/java/)

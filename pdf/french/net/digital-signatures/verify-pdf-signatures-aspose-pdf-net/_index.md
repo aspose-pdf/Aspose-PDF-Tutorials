@@ -113,16 +113,21 @@ Dans ce guide, vous avez appris à vérifier les signatures numériques des fich
 Maintenant que vous maîtrisez la vérification des signatures PDF, essayez d'implémenter ces solutions dans votre prochain projet. Pour une exploration plus approfondie et une documentation détaillée, consultez le site [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Section FAQ
-1. **Qu'est-ce qu'une signature numérique ?**
-   - Une signature numérique garantit l’authenticité des documents électroniques.
-2. **Puis-je vérifier plusieurs signatures dans un même document ?**
-   - Oui, utilisez `ContainsSignature` pour vérifier les signatures avant de vérifier celles spécifiques.
-3. **Comment gérer les exceptions lors de la vérification ?**
-   - Utilisez les blocs try-catch pour gérer et enregistrer les erreurs potentielles avec élégance.
-4. **Quels sont les avantages d’utiliser Aspose.PDF ?**
-   - Il offre des capacités complètes de manipulation de PDF, y compris la vérification des signatures.
-5. **Y a-t-il une limite au nombre de documents que je peux traiter ?**
-   - Bien qu'il n'y ait pas de limite inhérente, les performances peuvent varier en fonction des ressources système et de la taille du document.
+
+**Qu'est-ce qu'une signature numérique ?**  
+Une signature numérique garantit l’authenticité des documents électroniques.
+
+**Puis-je vérifier plusieurs signatures dans un même document ?**  
+Oui, utilisez `ContainsSignature` pour vérifier les signatures avant de vérifier celles spécifiques.
+
+**Comment gérer les exceptions lors de la vérification ?**  
+Utilisez les blocs try-catch pour gérer et enregistrer les erreurs potentielles avec élégance.
+
+**Quels sont les avantages d’utiliser Aspose.PDF ?**  
+Il offre des capacités complètes de manipulation de PDF, y compris la vérification des signatures.
+
+**Y a-t-il une limite au nombre de documents que je peux traiter ?**  
+Bien qu'il n'y ait pas de limite inhérente, les performances peuvent varier en fonction des ressources système et de la taille du document.
 
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

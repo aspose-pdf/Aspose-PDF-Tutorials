@@ -153,16 +153,21 @@ W tym samouczku zbadaliśmy, w jaki sposób Aspose.PDF dla .NET może przekszta�
 Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF for .NET?**
-   - Jest to biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie dokumentów PDF w aplikacjach .NET.
-2. **Jak usunąć konkretne pliki z portfolio PDF, a nie wszystkie?**
-   - Wykorzystaj `Delete(String name)` metodę na obiekcie kolekcji, podając nazwę pliku jako argument.
-3. **Czy Aspose.PDF dla .NET sprawnie obsługuje duże portfolio PDF?**
-   - Tak, jest zoptymalizowany tak, aby skutecznie zarządzać nawet obszernymi zbiorami.
-4. **Jakie są alternatywy dla Aspose.PDF do zarządzania plikami PDF w aplikacjach .NET?**
-   - Biblioteki takie jak iTextSharp i PdfSharp oferują podobne funkcjonalności, ale różnią się zestawem funkcji.
-5. **Jak rozwiązywać problemy podczas korzystania z pliku Aspose.PDF w mojej aplikacji?**
-   - Sprawdź [Forum Aspose](https://forum.aspose.com/c/pdf/10) Aby uzyskać pomoc, lub zapoznać się ze szczegółową dokumentacją dostępną na ich stronie internetowej.
+
+**Do czego służy Aspose.PDF for .NET?**  
+Jest to biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie dokumentów PDF w aplikacjach .NET.
+
+**Jak usunąć konkretne pliki z portfolio PDF, a nie wszystkie?**  
+Wykorzystaj `Delete(String name)` metodę na obiekcie kolekcji, podając nazwę pliku jako argument.
+
+**Czy Aspose.PDF dla .NET sprawnie obsługuje duże portfolio PDF?**  
+Tak, jest zoptymalizowany tak, aby skutecznie zarządzać nawet obszernymi zbiorami.
+
+**Jakie są alternatywy dla Aspose.PDF do zarządzania plikami PDF w aplikacjach .NET?**  
+Biblioteki takie jak iTextSharp i PdfSharp oferują podobne funkcjonalności, ale różnią się zestawem funkcji.
+
+**Jak rozwiązywać problemy podczas korzystania z pliku Aspose.PDF w mojej aplikacji?**  
+Sprawdź [Forum Aspose](https://forum.aspose.com/c/pdf/10) Aby uzyskać pomoc, lub zapoznać się ze szczegółową dokumentacją dostępną na ich stronie internetowej.
 
 ## Zasoby
 - **Dokumentacja:** Kompleksowe przewodniki i odniesienia do API można znaleźć pod adresem [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/).

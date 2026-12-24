@@ -175,20 +175,20 @@ Bir sonraki adım olarak Aspose.PDF'nin sunduğu ek özellikleri keşfedin veya 
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - Aspose.PDF for .NET, geliştiricilerin .NET uygulamalarında PDF dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan bir kütüphanedir.
-   
-2. **PDF'leri HTML'e dönüştürürken sayfa kenarlık stilini özelleştirebilir miyim?**
-   - Evet, kullanarak farklı kenarlık stilleri yapılandırabilirsiniz. `HtmlSaveOptions`.
+**Aspose.PDF for .NET nedir?**  
+Aspose.PDF for .NET, geliştiricilerin .NET uygulamalarında PDF dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan bir kütüphanedir.
 
-3. **Dönüştürme sırasında büyük PDF belgelerini nasıl işlerim?**
-   - Hafızayı verimli kullanan teknikler kullanın: `MemoryStream` ve toplu işleme.
+**PDF'leri HTML'e dönüştürürken sayfa kenarlık stilini özelleştirebilir miyim?**  
+Evet, kullanarak farklı kenarlık stilleri yapılandırabilirsiniz. `HtmlSaveOptions`.
 
-4. **Aspose.PDF for .NET tüm .NET sürümleriyle uyumlu mudur?**
-   - Hem .NET Framework'ü hem de .NET Core'u destekler, ancak uyumlulukla ilgili en son ayrıntıları her zaman dokümantasyon sitesinden kontrol edin.
+**Dönüştürme sırasında büyük PDF belgelerini nasıl işlerim?**  
+Hafızayı verimli kullanan teknikler kullanın: `MemoryStream` ve toplu işleme.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
+**Aspose.PDF for .NET tüm .NET sürümleriyle uyumlu mudur?**  
+Hem .NET Framework'ü hem de .NET Core'u destekler, ancak uyumlulukla ilgili en son ayrıntıları her zaman dokümantasyon sitesinden kontrol edin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
 
 ## Kaynaklar
 

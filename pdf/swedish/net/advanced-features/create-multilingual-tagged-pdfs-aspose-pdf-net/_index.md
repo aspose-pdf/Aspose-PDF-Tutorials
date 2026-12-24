@@ -181,20 +181,21 @@ Att skapa flerspråkiga taggade PDF-filer med Aspose.PDF för .NET säkerställe
 För att ytterligare förbättra dina färdigheter kan du utforska andra funktioner som digitala signaturer eller kryptering för att förbättra säkerhet och funktionalitet.
 
 ## FAQ-sektion
-1. **Hur kan jag få en gratis provversion av Aspose.PDF för .NET?**
-   Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/pdf/net/) för att ladda ner din tillfälliga licens.
 
-2. **Kan jag skapa taggade PDF-filer med andra språk än de som demonstrerats?**
-   Ja, du kan ange vilket språk som helst med hjälp av lämplig BCP 47-språktagg.
+**Hur kan jag få en gratis provversion av Aspose.PDF för .NET?**  
+Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/pdf/net/) för att ladda ner din tillfälliga licens.
 
-3. **Vilka är några vanliga problem när man arbetar med flerspråkiga PDF-filer?**
-   Se till att alla textelement har ett specificerat språkattribut för att undvika feltolkningar av skärmläsare.
+**Kan jag skapa taggade PDF-filer med andra språk än de som demonstrerats?**  
+Ja, du kan ange vilket språk som helst med hjälp av lämplig BCP 47-språktagg.
 
-4. **Finns det något sätt att automatisera taggning i stora dokument?**
-   Överväg att använda Aspose.PDFs automatiseringsfunktioner eller integrera anpassade skript för att batchbearbeta dokument.
+**Vilka är några vanliga problem när man arbetar med flerspråkiga PDF-filer?**  
+Se till att alla textelement har ett specificerat språkattribut för att undvika feltolkningar av skärmläsare.
 
-5. **Kan jag använda det här biblioteket för PDF-konverteringsuppgifter även?**
-   Absolut! Aspose.PDF stöder konvertering mellan olika filformat, vilket förbättrar dess användbarhet i olika projekt.
+**Finns det något sätt att automatisera taggning i stora dokument?**  
+Överväg att använda Aspose.PDFs automatiseringsfunktioner eller integrera anpassade skript för att batchbearbeta dokument.
+
+**Kan jag använda det här biblioteket för PDF-konverteringsuppgifter även?**  
+Absolut! Aspose.PDF stöder konvertering mellan olika filformat, vilket förbättrar dess användbarhet i olika projekt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

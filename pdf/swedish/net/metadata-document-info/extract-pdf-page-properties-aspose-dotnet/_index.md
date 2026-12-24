@@ -139,16 +139,21 @@ I den här handledningen har vi gått igenom hur man hämtar olika egenskaper fr
 Redo att börja experimentera? Försök att implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan ArtBox och MediaBox?**
-   - *ArtBox* definierar det område som är avsett för att visa innehåll, medan *MediaBox* representerar sidans fullständiga fysiska storlek inklusive områden som inte kan skrivas ut.
-2. **Kan jag extrahera egenskaper från alla sidor i ett PDF-dokument?**
-   - Ja, upprepa `pdfDocument.Pages` för att komma åt och hämta egenskaper från varje sida individuellt.
-3. **Hur hanterar jag krypterade PDF-filer med Aspose.PDF för .NET?**
-   - Använd `Decrypt()` metod om du har behörighet att komma åt innehållet eller använda inloggningsuppgifter som tillhandahållits av dokumentets ägare.
-4. **Vilka är vanliga problem när man hämtar PDF-egenskaper?**
-   - Felaktiga sökvägar, PDF-format som inte stöds och saknade beroenden kan leda till fel. Se till att alla förutsättningar är uppfyllda innan du kör din kod.
-5. **Finns det en gräns för antalet sidor jag kan bearbeta med Aspose.PDF för .NET?**
-   - Det finns ingen inneboende sidgräns, men prestandan kan variera beroende på systemresurser och dokumentets komplexitet.
+
+**Vad är skillnaden mellan ArtBox och MediaBox?**  
+*ArtBox* definierar det område som är avsett för att visa innehåll, medan *MediaBox* representerar sidans fullständiga fysiska storlek inklusive områden som inte kan skrivas ut.
+
+**Kan jag extrahera egenskaper från alla sidor i ett PDF-dokument?**  
+Ja, upprepa `pdfDocument.Pages` för att komma åt och hämta egenskaper från varje sida individuellt.
+
+**Hur hanterar jag krypterade PDF-filer med Aspose.PDF för .NET?**  
+Använd `Decrypt()` metod om du har behörighet att komma åt innehållet eller använda inloggningsuppgifter som tillhandahållits av dokumentets ägare.
+
+**Vilka är vanliga problem när man hämtar PDF-egenskaper?**  
+Felaktiga sökvägar, PDF-format som inte stöds och saknade beroenden kan leda till fel. Se till att alla förutsättningar är uppfyllda innan du kör din kod.
+
+**Finns det en gräns för antalet sidor jag kan bearbeta med Aspose.PDF för .NET?**  
+Det finns ingen inneboende sidgräns, men prestandan kan variera beroende på systemresurser och dokumentets komplexitet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -155,16 +155,25 @@ Pronti a provarlo? Implementate questi passaggi nei vostri progetti e osservate 
 
 ## Sezione FAQ
 
-1. **Q:** Come posso assicurarmi che gli aggiornamenti della pagina vengano salvati correttamente?
-   - **UN:** Chiama sempre `save()` dopo aver apportato modifiche, specificando un percorso di output valido.
-2. **Q:** Posso ridimensionare tutte le pagine contemporaneamente?
-   - **UN:** Sì, puoi scorrere le pagine del documento e applicare le modifiche alle dimensioni a ciascuna di esse.
-3. **Q:** Cosa succede se il ridimensionamento della pagina non viene visualizzato nel file salvato?
-   - **UN:** Verifica che il documento sia caricato correttamente e che i percorsi salvati siano accessibili.
-4. **Q:** Come posso convertire con precisione i pollici in punti?
-   - **UN:** Utilizzare il fattore di conversione: 1 pollice = 72 punti.
-5. **Q:** Esiste un limite al numero di pagine che possono essere ridimensionate in una sola tiratura?
-   - **UN:** Nessun limite specifico, ma le prestazioni possono variare in base alle risorse del sistema e alle dimensioni del documento.
+****  
+Come posso assicurarmi che gli aggiornamenti della pagina vengano salvati correttamente?
+- **UN:** Chiama sempre `save()` dopo aver apportato modifiche, specificando un percorso di output valido.
+
+****  
+Posso ridimensionare tutte le pagine contemporaneamente?
+- **UN:** Sì, puoi scorrere le pagine del documento e applicare le modifiche alle dimensioni a ciascuna di esse.
+
+****  
+Cosa succede se il ridimensionamento della pagina non viene visualizzato nel file salvato?
+- **UN:** Verifica che il documento sia caricato correttamente e che i percorsi salvati siano accessibili.
+
+****  
+Come posso convertire con precisione i pollici in punti?
+- **UN:** Utilizzare il fattore di conversione: 1 pollice = 72 punti.
+
+****  
+Esiste un limite al numero di pagine che possono essere ridimensionate in una sola tiratura?
+- **UN:** Nessun limite specifico, ma le prestazioni possono variare in base alle risorse del sistema e alle dimensioni del documento.
 
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose PDF](https://reference.aspose.com/pdf/java/)

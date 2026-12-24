@@ -148,20 +148,20 @@ Per esplorare ulteriormente le capacità di Aspose.PDF, ti consigliamo di consul
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una potente libreria che consente la manipolazione avanzata dei PDF nelle applicazioni .NET.
+**Che cos'è Aspose.PDF per .NET?**  
+Una potente libreria che consente la manipolazione avanzata dei PDF nelle applicazioni .NET.
 
-2. **Posso usare Aspose.PDF su Linux?**
-   - Sì, Aspose.PDF supporta .NET Core, rendendolo compatibile con gli ambienti Linux.
+**Posso usare Aspose.PDF su Linux?**  
+Sì, Aspose.PDF supporta .NET Core, rendendolo compatibile con gli ambienti Linux.
 
-3. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Utilizzare metodi che utilizzano molta memoria ed elaborazione batch per gestire efficacemente l'utilizzo delle risorse.
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Utilizzare metodi che utilizzano molta memoria ed elaborazione batch per gestire efficacemente l'utilizzo delle risorse.
 
-4. **È supportato l'estrazione di timbri multipagina?**
-   - Sì, itera su ogni pagina utilizzando `GetStamps` per estrarre timbri da più pagine.
+**È supportato l'estrazione di timbri multipagina?**  
+Sì, itera su ogni pagina utilizzando `GetStamps` per estrarre timbri da più pagine.
 
-5. **In quali formati possono essere salvate le immagini estratte?**
-   - Aspose.PDF supporta vari formati immagine quali JPEG, PNG e BMP.
+**In quali formati possono essere salvate le immagini estratte?**  
+Aspose.PDF supporta vari formati immagine quali JPEG, PNG e BMP.
 
 ## Risorse
 

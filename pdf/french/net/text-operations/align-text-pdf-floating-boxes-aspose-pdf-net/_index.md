@@ -168,20 +168,20 @@ Pour explorer davantage ce que propose Aspose.PDF, pensez à vous plonger dans s
 
 ## Section FAQ
 
-1. **Puis-je changer la couleur de la bordure de la boîte flottante ?**
-   - Oui, modifiez le `Color` propriété dans `BorderInfo`.
+**Puis-je changer la couleur de la bordure de la boîte flottante ?**  
+Oui, modifiez le `Color` propriété dans `BorderInfo`.
 
-2. **Comment aligner du texte à gauche et à droite dans une seule boîte flottante ?**
-   - Cela nécessite une gestion de la mise en page du texte plus avancée au-delà des propriétés d'alignement de base.
+**Comment aligner du texte à gauche et à droite dans une seule boîte flottante ?**  
+Cela nécessite une gestion de la mise en page du texte plus avancée au-delà des propriétés d'alignement de base.
 
-3. **Que faire si mon PDF comporte plusieurs pages ?**
-   - Vous pouvez appliquer une logique similaire à n’importe quelle page en référençant son index dans `doc.Pages`.
+**Que faire si mon PDF comporte plusieurs pages ?**  
+Vous pouvez appliquer une logique similaire à n’importe quelle page en référençant son index dans `doc.Pages`.
 
-4. **Est-il possible d'ajouter des images à une boîte flottante ?**
-   - Absolument ! Utilisez le `Image` classe au sein de la `Paragraphs` collection d'un `FloatingBox`.
+**Est-il possible d'ajouter des images à une boîte flottante ?**  
+Absolument ! Utilisez le `Image` classe au sein de la `Paragraphs` collection d'un `FloatingBox`.
 
-5. **Comment gérer les licences pour une utilisation en production ?**
-   - Achetez ou demandez une licence temporaire auprès de [Aspose](https://purchase.aspose.com/temporary-license/).
+**Comment gérer les licences pour une utilisation en production ?**  
+Achetez ou demandez une licence temporaire auprès de [Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Ressources
 

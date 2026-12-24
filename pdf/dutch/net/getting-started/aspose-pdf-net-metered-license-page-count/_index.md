@@ -147,20 +147,20 @@ Klaar om deze oplossingen te implementeren? Experimenteer en ontdek hoe u uw doc
 
 ## FAQ-sectie
 
-1. **Wat is een gemeten licentie in Aspose.PDF?**
-   - Met een gemeten licentie beperkt u het gebruik op basis van opgegeven parameters, waardoor u het kunt uitproberen met beperkingen.
-   
-2. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik de NuGet-pakketbeheerder of de .NET CLI zoals hierboven beschreven.
+**Wat is een gemeten licentie in Aspose.PDF?**  
+Met een gemeten licentie beperkt u het gebruik op basis van opgegeven parameters, waardoor u het kunt uitproberen met beperkingen.
 
-3. **Kan ik Aspose.PDF zonder licentie gebruiken?**
-   - Ja, maar u krijgt te maken met evaluatiebeperkingen, zoals watermerken en beperkingen bij de paginaverwerking.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik de NuGet-pakketbeheerder of de .NET CLI zoals hierboven beschreven.
 
-4. **Hoe haal ik metagegevens uit een PDF met Aspose.PDF?**
-   - Gebruik de `Document.Info` eigenschap om toegang te krijgen tot verschillende documentdetails, zoals auteur of aanmaakdatum.
+**Kan ik Aspose.PDF zonder licentie gebruiken?**  
+Ja, maar u krijgt te maken met evaluatiebeperkingen, zoals watermerken en beperkingen bij de paginaverwerking.
 
-5. **Is er ondersteuning voor .NET Core met Aspose.PDF?**
-   - Ja, Aspose.PDF is compatibel met .NET Standard en werkt dus op .NET Core-projecten.
+**Hoe haal ik metagegevens uit een PDF met Aspose.PDF?**  
+Gebruik de `Document.Info` eigenschap om toegang te krijgen tot verschillende documentdetails, zoals auteur of aanmaakdatum.
+
+**Is er ondersteuning voor .NET Core met Aspose.PDF?**  
+Ja, Aspose.PDF is compatibel met .NET Standard en werkt dus op .NET Core-projecten.
 
 ## Bronnen
 

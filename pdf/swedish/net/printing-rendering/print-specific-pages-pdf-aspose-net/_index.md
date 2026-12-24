@@ -152,16 +152,21 @@ Du har nu lärt dig hur du använder Aspose.PDF för .NET för att skriva ut spe
 Utforska andra funktioner i Aspose.PDF, som att redigera eller sammanfoga dokument, för att ytterligare förbättra dina applikationer.
 
 ## FAQ-sektion
-1. **Kan jag skriva ut flera sidintervall samtidigt?**
-   Ja, konfigurera flera uppsättningar av `PageSettings` och `PrinterSettings`.
-2. **Vad händer om min skrivare inte finns med i listan?**
-   Kontrollera systemets lista över tillgängliga skrivare och uppdatera `PrinterName` följaktligen.
-3. **Hur hanterar jag stora PDF-filer effektivt?**
-   Överväg att dela upp dem i mindre dokument eller använda Aspose.PDFs minneseffektiva metoder.
-4. **Kostar det något att använda Aspose.PDF?**
-   Även om en gratis provperiod är tillgänglig krävs ett licensköp för långvarig användning.
-5. **Kan jag anpassa utskriftslayouten ytterligare?**
-   Ja, utforska ytterligare inställningar i `PageSettings` för marginaler, orientering med mera.
+
+**Kan jag skriva ut flera sidintervall samtidigt?**  
+Ja, konfigurera flera uppsättningar av `PageSettings` och `PrinterSettings`.
+
+**Vad händer om min skrivare inte finns med i listan?**  
+Kontrollera systemets lista över tillgängliga skrivare och uppdatera `PrinterName` följaktligen.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Överväg att dela upp dem i mindre dokument eller använda Aspose.PDFs minneseffektiva metoder.
+
+**Kostar det något att använda Aspose.PDF?**  
+Även om en gratis provperiod är tillgänglig krävs ett licensköp för långvarig användning.
+
+**Kan jag anpassa utskriftslayouten ytterligare?**  
+Ja, utforska ytterligare inställningar i `PageSettings` för marginaler, orientering med mera.
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF .NET-dokument](https://reference.aspose.com/pdf/net/)

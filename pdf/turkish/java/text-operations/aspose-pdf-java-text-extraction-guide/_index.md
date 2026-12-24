@@ -188,20 +188,20 @@ Becerilerinizi daha da geliştirmek için Aspose.PDF'nin ek özelliklerini keşf
 
 ## SSS Bölümü
 
-1. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Sorunsuz bir performans sağlamak için toplu işlemeyi kullanın ve bellek yönetimi tekniklerini optimize edin.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Sorunsuz bir performans sağlamak için toplu işlemeyi kullanın ve bellek yönetimi tekniklerini optimize edin.
 
-2. **Aspose.PDF for Java kullanarak PDF'den metinlerin yanı sıra resim de çıkarabilir miyim?**
-   - Evet, Aspose.PDF görüntü çıkarmayı destekler; rehberlik için resmi belgelere bakın.
+**Aspose.PDF for Java kullanarak PDF'den metinlerin yanı sıra resim de çıkarabilir miyim?**  
+Evet, Aspose.PDF görüntü çıkarmayı destekler; rehberlik için resmi belgelere bakın.
 
-3. **Çıkardığım metin doğru biçimde biçimlendirilmemişse ne yapmalıyım?**
-   - Biçimlendirmeyi etkileyebilecek eksik parametreler için kodunuzu inceleyin ve doğru şekilde kullanıldığından emin olun. `TextAbsorber` sınıf.
+**Çıkardığım metin doğru biçimde biçimlendirilmemişse ne yapmalıyım?**  
+Biçimlendirmeyi etkileyebilecek eksik parametreler için kodunuzu inceleyin ve doğru şekilde kullanıldığından emin olun. `TextAbsorber` sınıf.
 
-4. **Geçici ehliyet ne kadar süre geçerlidir ve yenilenebilir mi?**
-   - Geçici lisans genellikle 30 gün sürer ancak talep üzerine Aspose web sitesi üzerinden yenilenebilir.
+**Geçici ehliyet ne kadar süre geçerlidir ve yenilenebilir mi?**  
+Geçici lisans genellikle 30 gün sürer ancak talep üzerine Aspose web sitesi üzerinden yenilenebilir.
 
-5. **Java için Aspose.PDF'de sorun yaşarsam destek alabileceğim bir yer var mı?**
-   - Evet, topluluk forumlarına erişebilir veya yardım için Aspose'un profesyonel desteğine başvurabilirsiniz.
+**Java için Aspose.PDF'de sorun yaşarsam destek alabileceğim bir yer var mı?**  
+Evet, topluluk forumlarına erişebilir veya yardım için Aspose'un profesyonel desteğine başvurabilirsiniz.
 
 ## Kaynaklar
 

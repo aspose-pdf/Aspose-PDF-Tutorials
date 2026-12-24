@@ -151,16 +151,21 @@ Bây giờ bạn đã khám phá cách triển khai Aspose.PDF .NET để kiểm
 Hãy thực hiện các bước này xa hơn bằng cách khám phá các tính năng bổ sung trong thư viện Aspose.PDF, chẳng hạn như khả năng chuyển đổi và chỉnh sửa PDF, để tận dụng tối đa tiềm năng của thư viện.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF .NET là gì?**
-   - Đây là thư viện toàn diện để quản lý và thao tác các tệp PDF trong các ứng dụng .NET.
-2. **Tôi phải xử lý các trường hợp ngoại lệ khi in như thế nào?**
-   - Sử dụng `PrintStatus` tài sản của `PdfViewer` để kiểm tra và quản lý mọi lỗi trong quá trình in.
-3. **Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác nhau không?**
-   - Có, nó hỗ trợ nhiều nền tảng bao gồm Java, C++ và Python.
-4. **Lợi ích của việc sử dụng kỹ thuật mạo danh trong in ấn là gì?**
-   - Việc mạo danh cho phép các tác vụ chạy theo quyền hạn cụ thể của người dùng, giúp tăng cường bảo mật.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với Aspose.PDF?**
-   - Quản lý việc sử dụng bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng sau khi sử dụng và cân nhắc các hoạt động không đồng bộ cho các tệp lớn.
+
+**Aspose.PDF .NET là gì?**  
+Đây là thư viện toàn diện để quản lý và thao tác các tệp PDF trong các ứng dụng .NET.
+
+**Tôi phải xử lý các trường hợp ngoại lệ khi in như thế nào?**  
+Sử dụng `PrintStatus` tài sản của `PdfViewer` để kiểm tra và quản lý mọi lỗi trong quá trình in.
+
+**Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác nhau không?**  
+Có, nó hỗ trợ nhiều nền tảng bao gồm Java, C++ và Python.
+
+**Lợi ích của việc sử dụng kỹ thuật mạo danh trong in ấn là gì?**  
+Việc mạo danh cho phép các tác vụ chạy theo quyền hạn cụ thể của người dùng, giúp tăng cường bảo mật.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với Aspose.PDF?**  
+Quản lý việc sử dụng bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng sau khi sử dụng và cân nhắc các hoạt động không đồng bộ cho các tệp lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

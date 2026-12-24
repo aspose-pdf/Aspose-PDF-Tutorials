@@ -159,16 +159,20 @@ Zachęcamy do wypróbowania tych rozwiązań i eksploracji dalszych możliwości
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać wiele plików PDF jednocześnie?**
-   - Przetwarzaj każdy plik w pętli, stosując `DeleteAnnotations` Metodę tę należy stosować indywidualnie.
-2. **Czy mogę selektywnie usuwać adnotacje w oparciu o typ lub właściwości?**
-   - Tak, użyj logiki warunkowej do filtrowania adnotacji przed ich usunięciem.
-3. **Co się stanie, jeśli moja licencja Aspose.PDF wygaśnie w trakcie przetwarzania?**
-   - Upewnij się, że Twoja licencja jest odnawiana terminowo i rozważ wdrożenie obsługi błędów na wypadek takich scenariuszy.
-4. **Czy istnieją jakieś ograniczenia przy uruchamianiu tego kodu na systemach innych niż Windows?**
-   - Aspose.PDF obsługuje tworzenie aplikacji na wielu platformach, ale należy przetestować implementację w środowisku docelowym.
-5. **Jak mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Skorzystaj z zasobów udostępnionych na oficjalnym forum wsparcia Aspose lub dokumentacji, aby uzyskać pomoc w rozwiązywaniu problemów.
+**Jak obsługiwać wiele plików PDF jednocześnie?**  
+Przetwarzaj każdy plik w pętli, stosując `DeleteAnnotations` Metodę tę należy stosować indywidualnie.
+
+**Czy mogę selektywnie usuwać adnotacje w oparciu o typ lub właściwości?**  
+Tak, użyj logiki warunkowej do filtrowania adnotacji przed ich usunięciem.
+
+**Co się stanie, jeśli moja licencja Aspose.PDF wygaśnie w trakcie przetwarzania?**  
+Upewnij się, że Twoja licencja jest odnawiana terminowo i rozważ wdrożenie obsługi błędów na wypadek takich scenariuszy.
+
+**Czy istnieją jakieś ograniczenia przy uruchamianiu tego kodu na systemach innych niż Windows?**  
+Aspose.PDF obsługuje tworzenie aplikacji na wielu platformach, ale należy przetestować implementację w środowisku docelowym.
+
+**Jak mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Skorzystaj z zasobów udostępnionych na oficjalnym forum wsparcia Aspose lub dokumentacji, aby uzyskać pomoc w rozwiązywaniu problemów.
 
 ## Zasoby
 

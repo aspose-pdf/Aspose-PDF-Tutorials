@@ -155,20 +155,20 @@ den här handledningen har du lärt dig hur du ställer in en Aspose.PDF-licens 
 
 ## FAQ-sektion
 
-1. **Vad är syftet med att ställa in en licens med hjälp av en ström?**
-   - Det tillåter laddning av licenser direkt från minnet, vilket är användbart i begränsade miljöer.
+**Vad är syftet med att ställa in en licens med hjälp av en ström?**  
+Det tillåter laddning av licenser direkt från minnet, vilket är användbart i begränsade miljöer.
 
-2. **Hur hanterar jag undantag för filen som inte hittades med Aspose.PDF?**
-   - Använda `FileNotFoundException` för att fånga och logga fel relaterade till felaktiga sökvägar.
+**Hur hanterar jag undantag för filen som inte hittades med Aspose.PDF?**  
+Använda `FileNotFoundException` för att fånga och logga fel relaterade till felaktiga sökvägar.
 
-3. **Kan jag använda Aspose.PDF för Java utan licens?**
-   - Ja, men den kommer att fungera i utvärderingsläge med begränsningar i funktionaliteten.
+**Kan jag använda Aspose.PDF för Java utan licens?**  
+Ja, men den kommer att fungera i utvärderingsläge med begränsningar i funktionaliteten.
 
-4. **Vilka är fördelarna med att använda streams för licensiering?**
-   - Strömmar ger flexibilitet i miljöer där direkt filåtkomst inte är möjlig.
+**Vilka är fördelarna med att använda streams för licensiering?**  
+Strömmar ger flexibilitet i miljöer där direkt filåtkomst inte är möjlig.
 
-5. **Hur optimerar jag prestandan när jag arbetar med stora PDF-filer?**
-   - Använd effektiva minneshanteringstekniker och säkerställ korrekt resursrensning.
+**Hur optimerar jag prestandan när jag arbetar med stora PDF-filer?**  
+Använd effektiva minneshanteringstekniker och säkerställ korrekt resursrensning.
 
 ## Resurser
 

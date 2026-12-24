@@ -118,16 +118,21 @@ Como próximos pasos, explore funciones más avanzadas de Aspose.PDF o considere
 **Llamada a la acción:** ¡Implemente estas estrategias en sus proyectos y experimente de primera mano el poder de Aspose.PDF .NET!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos PDF grandes?**
-   - Utilice prácticas de gestión de memoria eficientes y procese los documentos en fragmentos si es posible.
-2. **¿Puede Aspose.PDF leer todo tipo de campos de botón?**
-   - Sí, admite varios tipos de campos de botón dentro de formularios PDF.
-3. **¿Hay alguna forma de modificar las opciones de los botones en un PDF?**
-   - ¡Por supuesto! Explora la documentación de Aspose.PDF para conocer los métodos relacionados con la edición y creación de campos de formulario.
-4. **¿Qué pasa si el nombre de mi campo no coincide exactamente?**
-   - Verifique nuevamente los nombres de los campos en el PDF; incluso pequeñas discrepancias pueden causar errores.
-5. **¿Puedo utilizar Aspose.PDF con otros lenguajes de programación?**
-   - Si bien esta guía se centra en .NET, Aspose.PDF también está disponible para Java y otras plataformas.
+
+**¿Cómo manejo archivos PDF grandes?**  
+Utilice prácticas de gestión de memoria eficientes y procese los documentos en fragmentos si es posible.
+
+**¿Puede Aspose.PDF leer todo tipo de campos de botón?**  
+Sí, admite varios tipos de campos de botón dentro de formularios PDF.
+
+**¿Hay alguna forma de modificar las opciones de los botones en un PDF?**  
+¡Por supuesto! Explora la documentación de Aspose.PDF para conocer los métodos relacionados con la edición y creación de campos de formulario.
+
+**¿Qué pasa si el nombre de mi campo no coincide exactamente?**  
+Verifique nuevamente los nombres de los campos en el PDF; incluso pequeñas discrepancias pueden causar errores.
+
+**¿Puedo utilizar Aspose.PDF con otros lenguajes de programación?**  
+Si bien esta guía se centra en .NET, Aspose.PDF también está disponible para Java y otras plataformas.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

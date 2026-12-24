@@ -129,16 +129,21 @@ finally {
 **后续步骤：** 尝试不同的权限设置并将这些实践整合到您的项目中，以确保安全的文档共享。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.PDF for Java？**
-   - 使用 Maven 或 Gradle（如上所示），或者直接从 [Aspose 网站](https://releases。aspose.com/pdf/java/).
-2. **Aspose.PDF 支持哪些加密算法？**
-   - Aspose.PDF 支持 AESx128 和其他强大的文档安全算法。
-3. **我可以对新的 PDF 文档设置权限吗？**
-   - 是的，您可以在将任何内容保存到 PDF 之前定义权限。
-4. **如何高效地处理大型 PDF 文件？**
-   - 通过处理以下操作来优化内存使用 `Document` 对象，并在必要时调整 Java 的堆大小。
-5. **在哪里可以找到有关 Aspose.PDF 功能的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和 API 参考。
+
+**如何安装 Aspose.PDF for Java？**  
+使用 Maven 或 Gradle（如上所示），或者直接从 [Aspose 网站](https://releases。aspose.com/pdf/java/).
+
+**Aspose.PDF 支持哪些加密算法？**  
+Aspose.PDF 支持 AESx128 和其他强大的文档安全算法。
+
+**我可以对新的 PDF 文档设置权限吗？**  
+是的，您可以在将任何内容保存到 PDF 之前定义权限。
+
+**如何高效地处理大型 PDF 文件？**  
+通过处理以下操作来优化内存使用 `Document` 对象，并在必要时调整 Java 的堆大小。
+
+**在哪里可以找到有关 Aspose.PDF 功能的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/pdf/java/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档：** [Aspose PDF for Java 文档](https://reference.aspose.com/pdf/java/)

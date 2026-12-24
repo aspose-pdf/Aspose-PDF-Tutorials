@@ -126,20 +126,20 @@ using Aspose.Pdf.Forms;
 
 ## 常见问题解答部分
 
-1. **如何处理加密的 PDF？**
-   - 使用解密 `Document.Decrypt("password")` 在处理字段之前。
+**如何处理加密的 PDF？**  
+使用解密 `Document.Decrypt("password")` 在处理字段之前。
 
-2. **我可以从 PDF 表单中提取图像吗？**
-   - 是的，使用 `XImageCollection` 在文档对象模型中访问图像。
+**我可以从 PDF 表单中提取图像吗？**  
+是的，使用 `XImageCollection` 在文档对象模型中访问图像。
 
-3. **如果字段名称不正确怎么办？**
-   - 确保您使用的是正确的大小写和拼写，如 PDF 中所定义。
+**如果字段名称不正确怎么办？**  
+确保您使用的是正确的大小写和拼写，如 PDF 中所定义。
 
-4. **如何高效地处理大型 PDF 文件？**
-   - 单独处理页面或尽可能仅提取所需的部分。
+**如何高效地处理大型 PDF 文件？**  
+单独处理页面或尽可能仅提取所需的部分。
 
-5. **我可以将 Aspose.PDF 用于其他编程语言吗？**
-   - 是的，Aspose 提供 Java、C++ 等库！
+**我可以将 Aspose.PDF 用于其他编程语言吗？**  
+是的，Aspose 提供 Java、C++ 等库！
 
 ## 资源
 - **文档：** [Aspose.PDF .NET文档](https://reference.aspose.com/pdf/net/)

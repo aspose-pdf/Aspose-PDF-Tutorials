@@ -161,20 +161,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET ein PDF-Dokument mit aut
 
 ## FAQ-Bereich
 
-1. **Was passiert, wenn meine Spalten nicht wie erwartet automatisch angepasst werden?**
-   - Stellen Sie sicher, dass Sie `ColumnAdjustment` Zu `AutoFitToWindow`.
+**Was passiert, wenn meine Spalten nicht wie erwartet automatisch angepasst werden?**  
+Stellen Sie sicher, dass Sie `ColumnAdjustment` Zu `AutoFitToWindow`.
 
-2. **Kann ich den Schriftstil in Zellen anpassen?**
-   - Ja, verwenden `TextFragment` oder `TextState` Objekte für mehr Gestaltungsmöglichkeiten.
+**Kann ich den Schriftstil in Zellen anpassen?**  
+Ja, verwenden `TextFragment` oder `TextState` Objekte für mehr Gestaltungsmöglichkeiten.
 
-3. **Gibt es bei Aspose.PDF eine Begrenzung der Tabellengröße?**
-   - Die Bibliothek unterstützt große Tabellen, aber die Leistung kann je nach Systemressourcen variieren.
+**Gibt es bei Aspose.PDF eine Begrenzung der Tabellengröße?**  
+Die Bibliothek unterstützt große Tabellen, aber die Leistung kann je nach Systemressourcen variieren.
 
-4. **Wie gehe ich mit PDF-Sicherheitsfunktionen wie Verschlüsselung um?**
-   - Siehe [Asposes Dokumentation](https://reference.aspose.com/pdf/net/) Anleitungen zur Implementierung von Sicherheitsfunktionen.
+**Wie gehe ich mit PDF-Sicherheitsfunktionen wie Verschlüsselung um?**  
+Siehe [Asposes Dokumentation](https://reference.aspose.com/pdf/net/) Anleitungen zur Implementierung von Sicherheitsfunktionen.
 
-5. **Wo erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) für gemeinschaftliche und offizielle Unterstützung.
+**Wo erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) für gemeinschaftliche und offizielle Unterstützung.
 
 ## Ressourcen
 

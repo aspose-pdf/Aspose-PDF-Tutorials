@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Genom att följa den här guiden kan du automatisera fältkopiering i PDF-dokument med Aspose.PDF och C#. Detta sparar tid samtidigt som det säkerställer noggrannhet och konsekvens i dokumentbehandlingsuppgifter. Utforska fler funktioner i Aspose.PDF, som textutvinning eller digital signering, för att ytterligare förbättra dina möjligheter!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd NuGet-pakethanteraren: Sök efter "Aspose.PDF" och klicka på Installera.
-2. **Kan jag använda Aspose.PDF utan licens?**
-   - Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig funktionalitet.
-3. **Vad händer om fältet som ska kopieras inte finns?**
-   - Operationen kommer att misslyckas; se till att fältnamnen är korrekta innan du kopierar.
-4. **Är det möjligt att kopiera fält mellan olika PDF-filer?**
-   - Ja, genom att öppna både käll- och måldokument med `FormEditor`.
-5. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Bearbeta sidor stegvis och använd minneshanteringstekniker som att kassera strömmar efter användning.
+
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd NuGet-pakethanteraren: Sök efter "Aspose.PDF" och klicka på Installera.
+
+**Kan jag använda Aspose.PDF utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig funktionalitet.
+
+**Vad händer om fältet som ska kopieras inte finns?**  
+Operationen kommer att misslyckas; se till att fältnamnen är korrekta innan du kopierar.
+
+**Är det möjligt att kopiera fält mellan olika PDF-filer?**  
+Ja, genom att öppna både käll- och måldokument med `FormEditor`.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Bearbeta sidor stegvis och använd minneshanteringstekniker som att kassera strömmar efter användning.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

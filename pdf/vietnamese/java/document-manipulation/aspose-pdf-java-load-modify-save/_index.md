@@ -162,11 +162,21 @@ Bây giờ, bạn đã có thể thoải mái tải, chỉnh sửa và lưu tài
 Sẵn sàng để lặn chưa? Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/) để tìm hiểu thêm và bắt đầu triển khai giải pháp của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for Java được sử dụng để làm gì?** Đây là thư viện cho phép bạn tạo, chỉnh sửa và thao tác các tệp PDF trong các ứng dụng Java.
-2. **Làm thế nào để cài đặt Aspose.PDF cho Java?** Bạn có thể thêm nó dưới dạng phụ thuộc bằng Maven hoặc Gradle với các cấu hình được cung cấp ở trên.
-3. **Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?** Có, bạn có thể dùng thử miễn phí nhưng một số tính năng có thể bị hạn chế.
-4. **Tôi có thể thực hiện những loại sửa đổi nào đối với tệp PDF?** Bạn có thể thêm văn bản, hình ảnh, chú thích và nhiều nội dung khác.
-5. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?** Sử dụng các luồng để xử lý và quản lý bộ nhớ bằng cách xóa các đối tượng không sử dụng.
+
+**Aspose.PDF for Java được sử dụng để làm gì?**  
+Đây là thư viện cho phép bạn tạo, chỉnh sửa và thao tác các tệp PDF trong các ứng dụng Java.
+
+**Làm thế nào để cài đặt Aspose.PDF cho Java?**  
+Bạn có thể thêm nó dưới dạng phụ thuộc bằng Maven hoặc Gradle với các cấu hình được cung cấp ở trên.
+
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**  
+Có, bạn có thể dùng thử miễn phí nhưng một số tính năng có thể bị hạn chế.
+
+**Tôi có thể thực hiện những loại sửa đổi nào đối với tệp PDF?**  
+Bạn có thể thêm văn bản, hình ảnh, chú thích và nhiều nội dung khác.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng các luồng để xử lý và quản lý bộ nhớ bằng cách xóa các đối tượng không sử dụng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

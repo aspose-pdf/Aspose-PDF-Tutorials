@@ -130,20 +130,21 @@ Bu öğreticiyi takip ederek, PDF'lerden ek bilgilerini almak için Aspose.PDF f
 Çözümü bir sonraki projenizde uygulamaya çalışın ve Aspose.PDF'nin ne kadar güçlü olabileceğini bizzat görün!
 
 ## SSS Bölümü
-1. **Bir PDF'den ek bilgilerini almanın temel amacı nedir?**
-   - Belge yönetimi, veri denetimi ve içerik doğrulaması için kullanılır.
 
-2. **Aspose.PDF kullanarak birden fazla eki aynı anda alabilir miyim?**
-   - Evet, yineleme yapabilirsiniz `document.EmbeddedFiles` Tüm gömülü dosyalara erişmek için.
+**Bir PDF'den ek bilgilerini almanın temel amacı nedir?**  
+Belge yönetimi, veri denetimi ve içerik doğrulaması için kullanılır.
 
-3. **Aspose.PDF'yi ticari amaçlarla kullanmak için özel bir lisansa ihtiyacım var mı?**
-   - Üretim amaçlı kullanım için ticari lisans gereklidir; test amaçlı kullanım için deneme lisansları mevcuttur.
+**Aspose.PDF kullanarak birden fazla eki aynı anda alabilir miyim?**  
+Evet, yineleme yapabilirsiniz `document.EmbeddedFiles` Tüm gömülü dosyalara erişmek için.
 
-4. **Ek özellikleri null döndürürse ne yapmalıyım?**
-   - PDF'in gerçekten ekler içerdiğinden emin olun ve indeksleme mantığınızı kontrol edin.
+**Aspose.PDF'yi ticari amaçlarla kullanmak için özel bir lisansa ihtiyacım var mı?**  
+Üretim amaçlı kullanım için ticari lisans gereklidir; test amaçlı kullanım için deneme lisansları mevcuttur.
 
-5. **Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**
-   - Verimli veri işleme, önbelleğe alma stratejileri ve dikkatli kaynak yönetimiyle performansı optimize edin.
+**Ek özellikleri null döndürürse ne yapmalıyım?**  
+PDF'in gerçekten ekler içerdiğinden emin olun ve indeksleme mantığınızı kontrol edin.
+
+**Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**  
+Verimli veri işleme, önbelleğe alma stratejileri ve dikkatli kaynak yönetimiyle performansı optimize edin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

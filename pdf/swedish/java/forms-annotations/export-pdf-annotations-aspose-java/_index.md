@@ -146,16 +146,20 @@ Den här handledningen har behandlat hur man exporterar PDF-anteckningar med hj�
 
 ## FAQ-sektion
 
-1. **Vilka filformat stöder Aspose.PDF för export av annoteringar?**
-   - Den stöder bland annat XFDF- och FDF-format.
-2. **Kan jag exportera anteckningar från alla sidor i ett PDF-dokument?**
-   - Ja, du kan ange sidintervallet eller exportera från hela dokumentet genom att justera parametrar i `exportAnnotationsXfdf`.
-3. **Vilka typer av anteckningar kan exporteras med Aspose.PDF?**
-   - Olika typer som text, markering och mer stöds.
-4. **Hur hanterar jag stora PDF-filer med många anteckningar?**
-   - Bearbeta i mindre delar och optimera resursanvändningen för att bibehålla prestandan.
-5. **Finns det något sätt att automatisera den här processen för batchbearbetning av flera dokument?**
-   - Ja, du kan skapa ett skript för processen med hjälp av Javas filhanteringsfunktioner för att iterera över kataloger med PDF-filer.
+**Vilka filformat stöder Aspose.PDF för export av annoteringar?**  
+Den stöder bland annat XFDF- och FDF-format.
+
+**Kan jag exportera anteckningar från alla sidor i ett PDF-dokument?**  
+Ja, du kan ange sidintervallet eller exportera från hela dokumentet genom att justera parametrar i `exportAnnotationsXfdf`.
+
+**Vilka typer av anteckningar kan exporteras med Aspose.PDF?**  
+Olika typer som text, markering och mer stöds.
+
+**Hur hanterar jag stora PDF-filer med många anteckningar?**  
+Bearbeta i mindre delar och optimera resursanvändningen för att bibehålla prestandan.
+
+**Finns det något sätt att automatisera den här processen för batchbearbetning av flera dokument?**  
+Ja, du kan skapa ett skript för processen med hjälp av Javas filhanteringsfunktioner för att iterera över kataloger med PDF-filer.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

@@ -132,16 +132,20 @@ Um Ihre Fähigkeiten weiter zu erweitern, erkunden Sie die gesamte Bandbreite de
   
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Felder gleichzeitig verschieben?**
-   - Ja, Sie können über eine Sammlung von Feldern iterieren, um deren Positionen in einem Durchgang anzupassen.
-2. **Was passiert, wenn die neue Position außerhalb der Seitengrenzen liegt?**
-   - Stellen Sie sicher, dass Ihre Koordinaten innerhalb der Abmessungen der PDF-Seite liegen, um Layoutprobleme zu vermeiden.
-3. **Wie gehe ich mit verschlüsselten PDFs um?**
-   - Verwenden `Document.Decrypt()` bevor Sie Änderungen vornehmen, sofern Sie über die entsprechenden Zugriffsrechte verfügen.
-4. **Kann dies mit PDFs gemacht werden, die in anderer Software erstellt wurden?**
-   - Ja, Aspose.PDF unterstützt eine Vielzahl von PDF-Formaten aus verschiedenen Anwendungen.
-5. **Ist es möglich, die Feldpositionen wiederherzustellen?**
-   - Behalten Sie die ursprünglichen Koordinaten im Auge oder speichern Sie Versionen, um Änderungen bei Bedarf rückgängig zu machen.
+**Kann ich mehrere Felder gleichzeitig verschieben?**  
+Ja, Sie können über eine Sammlung von Feldern iterieren, um deren Positionen in einem Durchgang anzupassen.
+
+**Was passiert, wenn die neue Position außerhalb der Seitengrenzen liegt?**  
+Stellen Sie sicher, dass Ihre Koordinaten innerhalb der Abmessungen der PDF-Seite liegen, um Layoutprobleme zu vermeiden.
+
+**Wie gehe ich mit verschlüsselten PDFs um?**  
+Verwenden `Document.Decrypt()` bevor Sie Änderungen vornehmen, sofern Sie über die entsprechenden Zugriffsrechte verfügen.
+
+**Kann dies mit PDFs gemacht werden, die in anderer Software erstellt wurden?**  
+Ja, Aspose.PDF unterstützt eine Vielzahl von PDF-Formaten aus verschiedenen Anwendungen.
+
+**Ist es möglich, die Feldpositionen wiederherzustellen?**  
+Behalten Sie die ursprünglichen Koordinaten im Auge oder speichern Sie Versionen, um Änderungen bei Bedarf rückgängig zu machen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF für .NET-Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -128,16 +128,21 @@ Kini Anda memiliki pengetahuan untuk mengekstrak gambar dari dokumen PDF menggun
 Kami mendorong Anda untuk bereksperimen dengan kode tersebut dan mengadaptasinya sesuai kebutuhan spesifik Anda. Jangan ragu untuk menjelajahi fungsi lain yang ditawarkan oleh Aspose.PDF untuk solusi pengelolaan PDF yang komprehensif.
 
 ## Bagian FAQ
-1. **Bisakah saya mengekstrak gambar dari PDF yang dilindungi kata sandi?**
-   - Ya, tetapi Anda harus memberikan kata sandi saat mengikat dokumen menggunakan `PdfExtractor`.
-2. **Format gambar apa yang dapat diekstraksi?**
-   - Aspose.PDF mendukung ekstraksi dalam berbagai format seperti JPEG, PNG, BMP.
-3. **Bagaimana cara menangani dokumen besar secara efisien?**
-   - Gunakan pemrosesan batch dan pantau penggunaan memori secara ketat untuk memastikan kinerja yang lancar.
-4. **Apakah mungkin untuk mengekstrak gambar dari halaman tertentu saja?**
-   - Ya, gunakan `setStartPage` Dan `setEndPage` metode sebelum memanggil `extractImage()`.
-5. **Bisakah metode ini digunakan di lingkungan cloud?**
-   - Tentu saja! Aspose.PDF untuk Java kompatibel dengan aplikasi berbasis cloud.
+
+**Bisakah saya mengekstrak gambar dari PDF yang dilindungi kata sandi?**  
+Ya, tetapi Anda harus memberikan kata sandi saat mengikat dokumen menggunakan `PdfExtractor`.
+
+**Format gambar apa yang dapat diekstraksi?**  
+Aspose.PDF mendukung ekstraksi dalam berbagai format seperti JPEG, PNG, BMP.
+
+**Bagaimana cara menangani dokumen besar secara efisien?**  
+Gunakan pemrosesan batch dan pantau penggunaan memori secara ketat untuk memastikan kinerja yang lancar.
+
+**Apakah mungkin untuk mengekstrak gambar dari halaman tertentu saja?**  
+Ya, gunakan `setStartPage` Dan `setEndPage` metode sebelum memanggil `extractImage()`.
+
+**Bisakah metode ini digunakan di lingkungan cloud?**  
+Tentu saja! Aspose.PDF untuk Java kompatibel dengan aplikasi berbasis cloud.
 
 ## Sumber daya
 - [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java/)

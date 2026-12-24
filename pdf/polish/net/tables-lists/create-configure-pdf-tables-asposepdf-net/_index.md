@@ -123,16 +123,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć i konfigurować tabele
 Gotowy, aby przenieść swoje umiejętności obsługi PDF na wyższy poziom? Spróbuj wdrożyć te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże zbiory danych w tabeli PDF?**
-   - Warto podzielić dane na fragmenty i przetwarzać je iteracyjnie, aby utrzymać wydajność.
-2. **Czy Aspose.PDF może dynamicznie dostosowywać rozmiar tekstu w komórkach?**
-   - Tak, poprzez ustawienie `AutoFitRows = true` na twoim `Table` obiekt.
-3. **Czy można scalić komórki w tabeli PDF?**
-   - Oczywiście! Użyj `Row.Cells.Merge()` metoda łączenia sąsiadujących komórek w razie potrzeby.
-4. **Co zrobić, jeśli tabela nie mieści się na jednej stronie?**
-   - Dostosuj szerokość kolumn lub podziel tabelę na wiele stron, dodając nowe tabele na kolejnych stronach.
-5. **Gdzie mogę znaleźć dodatkową dokumentację i pomoc dotyczącą Aspose.PDF?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i skorzystać z ich [Forum wsparcia](https://forum.aspose.com/c/pdf/10) po pomoc.
+
+**Jak obsługiwać duże zbiory danych w tabeli PDF?**  
+Warto podzielić dane na fragmenty i przetwarzać je iteracyjnie, aby utrzymać wydajność.
+
+**Czy Aspose.PDF może dynamicznie dostosowywać rozmiar tekstu w komórkach?**  
+Tak, poprzez ustawienie `AutoFitRows = true` na twoim `Table` obiekt.
+
+**Czy można scalić komórki w tabeli PDF?**  
+Oczywiście! Użyj `Row.Cells.Merge()` metoda łączenia sąsiadujących komórek w razie potrzeby.
+
+**Co zrobić, jeśli tabela nie mieści się na jednej stronie?**  
+Dostosuj szerokość kolumn lub podziel tabelę na wiele stron, dodając nowe tabele na kolejnych stronach.
+
+**Gdzie mogę znaleźć dodatkową dokumentację i pomoc dotyczącą Aspose.PDF?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i skorzystać z ich [Forum wsparcia](https://forum.aspose.com/c/pdf/10) po pomoc.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/pdf/net/

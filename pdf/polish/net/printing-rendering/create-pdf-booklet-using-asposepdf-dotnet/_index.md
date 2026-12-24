@@ -125,16 +125,21 @@ Tworzenie broszur PDF za pomocą Aspose.PDF .NET to potężny sposób na zwięks
 Zachęcamy do wypróbowania zdobytej wiedzy w ramach projektu lub podzielenia się z nami swoimi doświadczeniami!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF .NET?**
-   - Biblioteka umożliwiająca programistom tworzenie i modyfikowanie plików PDF w aplikacjach .NET.
-2. **Czy mogę używać Aspose.PDF w projektach komercyjnych?**
-   - Tak, ale będziesz musiał kupić licencję, aby korzystać z usługi długoterminowo, po zakończeniu okresu próbnego.
-3. **Jakie formaty można przekonwertować na broszury?**
-   - Każdy standardowy format pliku PDF nadaje się do konwersji do postaci broszury za pomocą Aspose.PDF.
-4. **Jak radzić sobie z dużymi plikami PDF?**
-   - Zoptymalizuj swój kod poprzez efektywne zarządzanie pamięcią i rozważ przetwarzanie plików w partiach.
-5. **Czy mogę zintegrować tę funkcję z aplikacją internetową?**
-   - Tak, możesz używać Aspose.PDF w aplikacjach .NET po stronie serwera w celu dynamicznego generowania broszur.
+
+**Czym jest Aspose.PDF .NET?**  
+Biblioteka umożliwiająca programistom tworzenie i modyfikowanie plików PDF w aplikacjach .NET.
+
+**Czy mogę używać Aspose.PDF w projektach komercyjnych?**  
+Tak, ale będziesz musiał kupić licencję, aby korzystać z usługi długoterminowo, po zakończeniu okresu próbnego.
+
+**Jakie formaty można przekonwertować na broszury?**  
+Każdy standardowy format pliku PDF nadaje się do konwersji do postaci broszury za pomocą Aspose.PDF.
+
+**Jak radzić sobie z dużymi plikami PDF?**  
+Zoptymalizuj swój kod poprzez efektywne zarządzanie pamięcią i rozważ przetwarzanie plików w partiach.
+
+**Czy mogę zintegrować tę funkcję z aplikacją internetową?**  
+Tak, możesz używać Aspose.PDF w aplikacjach .NET po stronie serwera w celu dynamicznego generowania broszur.
 
 ## Zasoby
 - **Dokumentacja**:Aby uzyskać bardziej szczegółowe informacje na temat możliwości Aspose.PDF, odwiedź stronę [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/).

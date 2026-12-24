@@ -153,16 +153,20 @@ Jelajahi lebih banyak fitur Aspose.PDF atau bereksperimen dengan konfigurasi yan
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF?**
-   - Pustaka yang canggih untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
-2. **Bagaimana cara mengubah warna tautan dalam PDF?**
-   - Gunakan `Color` parameternya di dalam `CreateApplicationLink` metode untuk menentukan warna yang Anda inginkan.
-3. **Bisakah saya menambahkan tautan ke dokumen yang ada?**
-   - Ya, gunakan `PdfContentEditor` untuk membuka dan memodifikasi berkas PDF yang ada.
-4. **Apa saja masalah umum saat menggunakan Aspose.PDF?**
-   - Pastikan semua dependensi terpasang dengan benar dan periksa kesalahan sintaksis dalam kode Anda.
-5. **Bagaimana saya dapat mengoptimalkan kinerja aplikasi pemrosesan PDF saya?**
-   - Kelola sumber daya secara efisien, gunakan operasi batch jika memungkinkan, dan tulis kode yang bersih dan efisien.
+**Apa itu Aspose.PDF?**  
+Pustaka yang canggih untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
+
+**Bagaimana cara mengubah warna tautan dalam PDF?**  
+Gunakan `Color` parameternya di dalam `CreateApplicationLink` metode untuk menentukan warna yang Anda inginkan.
+
+**Bisakah saya menambahkan tautan ke dokumen yang ada?**  
+Ya, gunakan `PdfContentEditor` untuk membuka dan memodifikasi berkas PDF yang ada.
+
+**Apa saja masalah umum saat menggunakan Aspose.PDF?**  
+Pastikan semua dependensi terpasang dengan benar dan periksa kesalahan sintaksis dalam kode Anda.
+
+**Bagaimana saya dapat mengoptimalkan kinerja aplikasi pemrosesan PDF saya?**  
+Kelola sumber daya secara efisien, gunakan operasi batch jika memungkinkan, dan tulis kode yang bersih dan efisien.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

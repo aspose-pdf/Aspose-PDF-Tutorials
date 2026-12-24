@@ -144,16 +144,20 @@ Genom att följa den här guiden har du lärt dig hur du sömlöst integrerar si
 
 ## FAQ-sektion
 
-1. **Hur lägger jag till sidnummer på alla sidor?**
-   - Loopa igenom varje sida och använd FloatingBox med sidnumreringslogik.
-2. **Kan jag anpassa teckensnittet på sidnumrets text?**
-   - Ja, använd `TextFragment` egenskaper för att ange teckensnitt och stilar.
-3. **Vad händer om mitt dokument har flera avsnitt med olika rubriker?**
-   - Använd villkorlig logik i din kod för att tillämpa distinkt formatering för varje avsnitt.
-4. **Finns det en gräns för hur många sidor jag kan lägga till sidnummer på?**
-   - Nej, Aspose.PDF hanterar stora dokument effektivt. Se till att du har tillräckligt med systemresurser.
-5. **Hur hanterar jag dynamiskt dokumentinnehåll där antalet sidor kan ändras?**
-   - Beräkna om det totala antalet sidor med hjälp av `$P` platshållare efter att allt innehåll har lagts till.
+**Hur lägger jag till sidnummer på alla sidor?**  
+Loopa igenom varje sida och använd FloatingBox med sidnumreringslogik.
+
+**Kan jag anpassa teckensnittet på sidnumrets text?**  
+Ja, använd `TextFragment` egenskaper för att ange teckensnitt och stilar.
+
+**Vad händer om mitt dokument har flera avsnitt med olika rubriker?**  
+Använd villkorlig logik i din kod för att tillämpa distinkt formatering för varje avsnitt.
+
+**Finns det en gräns för hur många sidor jag kan lägga till sidnummer på?**  
+Nej, Aspose.PDF hanterar stora dokument effektivt. Se till att du har tillräckligt med systemresurser.
+
+**Hur hanterar jag dynamiskt dokumentinnehåll där antalet sidor kan ändras?**  
+Beräkna om det totala antalet sidor med hjälp av `$P` platshållare efter att allt innehåll har lagts till.
 
 ## Resurser
 

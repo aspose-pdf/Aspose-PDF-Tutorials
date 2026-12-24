@@ -130,20 +130,21 @@ Anda kini telah mempelajari cara memperbarui warna teks tautan dalam file PDF me
 Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.PDF lainnya, seperti manipulasi formulir atau tanda tangan digital, untuk lebih meningkatkan kemampuan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Apa fungsi utama Aspose.PDF untuk .NET?**
-   - Memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi berkas PDF dalam aplikasi mereka.
 
-2. **Bisakah saya mengubah warna teks di bagian lain PDF?**
-   - Ya, metode serupa dapat digunakan untuk memperbarui warna teks apa pun dengan mengidentifikasi lokasinya.
+**Apa fungsi utama Aspose.PDF untuk .NET?**  
+Memungkinkan pengembang untuk membuat, memodifikasi, dan memanipulasi berkas PDF dalam aplikasi mereka.
 
-3. **Bagaimana jika dokumen saya berisi beberapa halaman dengan tautan?**
-   - Anda perlu mengulangi setiap halaman dan menerapkan logika yang sama seperti yang ditunjukkan.
+**Bisakah saya mengubah warna teks di bagian lain PDF?**  
+Ya, metode serupa dapat digunakan untuk memperbarui warna teks apa pun dengan mengidentifikasi lokasinya.
 
-4. **Bagaimana cara mengelola lisensi untuk penggunaan komersial?**
-   - Mengunjungi [Portal pembelian Aspose](https://purchase.aspose.com/buy) untuk pilihan lisensi.
+**Bagaimana jika dokumen saya berisi beberapa halaman dengan tautan?**  
+Anda perlu mengulangi setiap halaman dan menerapkan logika yang sama seperti yang ditunjukkan.
 
-5. **Apa saja masalah umum saat memperbarui warna tautan?**
-   - Pastikan area pencarian Anda diatur dengan benar, dan anotasi diidentifikasi secara akurat untuk menghindari hilangnya fragmen teks.
+**Bagaimana cara mengelola lisensi untuk penggunaan komersial?**  
+Mengunjungi [Portal pembelian Aspose](https://purchase.aspose.com/buy) untuk pilihan lisensi.
+
+**Apa saja masalah umum saat memperbarui warna tautan?**  
+Pastikan area pencarian Anda diatur dengan benar, dan anotasi diidentifikasi secara akurat untuk menghindari hilangnya fragmen teks.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

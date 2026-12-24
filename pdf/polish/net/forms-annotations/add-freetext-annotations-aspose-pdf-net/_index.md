@@ -176,11 +176,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie dodawać adnotacje F
 Gotowy, aby to wypróbować? Wdróż te kroki w swoim projekcie już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF for .NET?** To potężna biblioteka umożliwiająca programowe tworzenie, edycję i manipulowanie plikami PDF.
-2. **Czy mogę dodać adnotacje do wszystkich stron dokumentu PDF jednocześnie?** Tak, możesz to powtórzyć `pdfDocument.Pages` aby dodawać adnotacje do wielu stron.
-3. **Jak usunąć adnotację z pliku PDF?** Uzyskaj dostęp do konkretnej adnotacji za pośrednictwem jej indeksu i użyj `Annotations.Delete(index)` metoda.
-4. **Czy istnieją jakieś ograniczenia co do stylów tekstu w FreeTextAnnotations?** Możesz dostosować czcionkę, rozmiar i kolor, ale musisz przestrzegać formatów obsługiwanych przez Aspose.PDF.
-5. **Co zrobić, jeśli podczas zapisywania dokumentu wystąpią błędy?** Sprawdź, czy wszystkie ścieżki są poprawne i czy masz uprawnienia do zapisu w katalogu wyjściowym.
+
+**Do czego służy Aspose.PDF for .NET?**  
+To potężna biblioteka umożliwiająca programowe tworzenie, edycję i manipulowanie plikami PDF.
+
+**Czy mogę dodać adnotacje do wszystkich stron dokumentu PDF jednocześnie?**  
+Tak, możesz to powtórzyć `pdfDocument.Pages` aby dodawać adnotacje do wielu stron.
+
+**Jak usunąć adnotację z pliku PDF?**  
+Uzyskaj dostęp do konkretnej adnotacji za pośrednictwem jej indeksu i użyj `Annotations.Delete(index)` metoda.
+
+**Czy istnieją jakieś ograniczenia co do stylów tekstu w FreeTextAnnotations?**  
+Możesz dostosować czcionkę, rozmiar i kolor, ale musisz przestrzegać formatów obsługiwanych przez Aspose.PDF.
+
+**Co zrobić, jeśli podczas zapisywania dokumentu wystąpią błędy?**  
+Sprawdź, czy wszystkie ścieżki są poprawne i czy masz uprawnienia do zapisu w katalogu wyjściowym.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

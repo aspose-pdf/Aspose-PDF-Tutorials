@@ -163,20 +163,20 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan használható az Aspose.PDF J
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?**
-   - Add hozzá a Maven vagy Gradle függőséget a fent látható módon, majd töltsd le a próbaverziót a weboldalukról.
+**Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?**  
+Add hozzá a Maven vagy Gradle függőséget a fent látható módon, majd töltsd le a próbaverziót a weboldalukról.
 
-2. **PDF fájlokat generálhatok licenc vásárlása nélkül?**
-   - Igen, az ingyenes próbaverzióval ki lehet próbálni a funkciókat és a korlátozásokat.
+**PDF fájlokat generálhatok licenc vásárlása nélkül?**  
+Igen, az ingyenes próbaverzióval ki lehet próbálni a funkciókat és a korlátozásokat.
 
-3. **Milyen gyakori hibák fordulhatnak elő az Aspose.PDF használatakor?**
-   - Győződjön meg arról, hogy a függvénykönyvtár verziója megegyezik a függőségekben megadottal. Ellenőrizze továbbá a fájlelérési útvonalakkal vagy licencelési problémákkal kapcsolatos kivételeket.
+**Milyen gyakori hibák fordulhatnak elő az Aspose.PDF használatakor?**  
+Győződjön meg arról, hogy a függvénykönyvtár verziója megegyezik a függőségekben megadottal. Ellenőrizze továbbá a fájlelérési útvonalakkal vagy licencelési problémákkal kapcsolatos kivételeket.
 
-4. **Hogyan kezelhetek nagy adathalmazokat táblázatokban?**
-   - Fontolja meg az adatok több oldalra bontását vagy a táblázatok szerkezetének optimalizálását a jobb teljesítmény érdekében.
+**Hogyan kezelhetek nagy adathalmazokat táblázatokban?**  
+Fontolja meg az adatok több oldalra bontását vagy a táblázatok szerkezetének optimalizálását a jobb teljesítmény érdekében.
 
-5. **Lehetséges több, az Aspose.PDF segítségével létrehozott PDF fájlt egyesíteni?**
-   - Igen, az Aspose.PDF metódusokat kínál több dokumentum egyetlen dokumentummá egyesítésére.
+**Lehetséges több, az Aspose.PDF segítségével létrehozott PDF fájlt egyesíteni?**  
+Igen, az Aspose.PDF metódusokat kínál több dokumentum egyetlen dokumentummá egyesítésére.
 
 ## Erőforrás
 

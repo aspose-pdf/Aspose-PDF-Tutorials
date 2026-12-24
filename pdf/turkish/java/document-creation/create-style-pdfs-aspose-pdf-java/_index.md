@@ -138,16 +138,21 @@ Aspose.PDF for Java ile PDF oluşturma ve biçimlendirme, belge oluşturmayı ot
 Bu teknikleri projelerinizde uygulamaktan çekinmeyin!
 
 ## SSS Bölümü
-1. **Geçici lisans ile satın alınan lisans arasındaki fark nedir?**
-   - Geçici lisans, değerlendirme için kısıtlama olmaksızın tam işlevsellik sağlarken, satın alınan lisans üretim kullanımına izin verir.
-2. **Aspose.PDF for Java kullanarak PDF'ime resim ekleyebilir miyim?**
-   - Evet, Aspose.PDF, kendi aracılığıyla resim eklemeyi destekler `Image` sınıf.
-3. **Aspose.PDF ile büyük belgeleri nasıl verimli bir şekilde işleyebilirim?**
-   - Yalnızca gerekli parçaları yükleyerek ve verimli veri işleme uygulamalarından yararlanarak bellek kullanımını optimize edin.
-4. **Aspose.PDF kullanarak birden fazla PDF'yi birleştirmek mümkün müdür?**
-   - Kesinlikle kullanabilirsiniz `PdfFileEditor` Belgeleri birleştirme sınıfı.
-5. **PDF belgemdeki metin stillerini özelleştirebilir miyim?**
-   - Evet, çeşitli metin biçimlendirme seçeneklerini uygulayın `TextFragment` Ve `TextState` sınıflar.
+
+**Geçici lisans ile satın alınan lisans arasındaki fark nedir?**  
+Geçici lisans, değerlendirme için kısıtlama olmaksızın tam işlevsellik sağlarken, satın alınan lisans üretim kullanımına izin verir.
+
+**Aspose.PDF for Java kullanarak PDF'ime resim ekleyebilir miyim?**  
+Evet, Aspose.PDF, kendi aracılığıyla resim eklemeyi destekler `Image` sınıf.
+
+**Aspose.PDF ile büyük belgeleri nasıl verimli bir şekilde işleyebilirim?**  
+Yalnızca gerekli parçaları yükleyerek ve verimli veri işleme uygulamalarından yararlanarak bellek kullanımını optimize edin.
+
+**Aspose.PDF kullanarak birden fazla PDF'yi birleştirmek mümkün müdür?**  
+Kesinlikle kullanabilirsiniz `PdfFileEditor` Belgeleri birleştirme sınıfı.
+
+**PDF belgemdeki metin stillerini özelleştirebilir miyim?**  
+Evet, çeşitli metin biçimlendirme seçeneklerini uygulayın `TextFragment` Ve `TextState` sınıflar.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

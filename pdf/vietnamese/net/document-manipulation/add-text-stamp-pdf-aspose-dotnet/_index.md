@@ -144,20 +144,21 @@ Bây giờ bạn đã biết cách thêm tem văn bản vào PDF bằng Aspose.P
 - Khám phá thêm các tính năng nâng cao được cung cấp bởi Aspose.PDF.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để thêm nhiều tem vào PDF?** 
-   Bạn có thể tạo thêm `TextStamp` các đối tượng và sử dụng `AddStamp()` phương pháp trên các trang hoặc phần khác nhau của tài liệu của bạn.
 
-2. **Tôi có thể thay đổi góc quay của con dấu không?**
-   Vâng, sử dụng `Rotate` thuộc tính để thiết lập bất kỳ góc mong muốn nào bằng cách sử dụng các hằng số được xác định trước như `Rotation.on90`.
+**Làm thế nào để thêm nhiều tem vào PDF?**  
+Bạn có thể tạo thêm `TextStamp` các đối tượng và sử dụng `AddStamp()` phương pháp trên các trang hoặc phần khác nhau của tài liệu của bạn.
 
-3. **Có thể thêm dấu văn bản bằng ngôn ngữ khác ngoài tiếng Anh không?**
-   Hoàn toàn đúng! Aspose.PDF hỗ trợ nhiều loại phông chữ cho nhiều loại tập lệnh và ngôn ngữ khác nhau.
+**Tôi có thể thay đổi góc quay của con dấu không?**  
+Vâng, sử dụng `Rotate` thuộc tính để thiết lập bất kỳ góc mong muốn nào bằng cách sử dụng các hằng số được xác định trước như `Rotation.on90`.
 
-4. **Nếu tôi muốn thêm tem hình ảnh thì sao?**
-   Bạn có thể sử dụng `ImageStamp` lớp để thêm hình ảnh dưới dạng tem, cung cấp các tùy chọn tùy chỉnh tương tự.
+**Có thể thêm dấu văn bản bằng ngôn ngữ khác ngoài tiếng Anh không?**  
+Hoàn toàn đúng! Aspose.PDF hỗ trợ nhiều loại phông chữ cho nhiều loại tập lệnh và ngôn ngữ khác nhau.
 
-5. **Tôi phải xử lý lỗi như thế nào khi lưu tệp PDF?**
-   Sử dụng các khối try-catch xung quanh hoạt động lưu của bạn và kiểm tra chi tiết ngoại lệ để khắc phục sự cố.
+**Nếu tôi muốn thêm tem hình ảnh thì sao?**  
+Bạn có thể sử dụng `ImageStamp` lớp để thêm hình ảnh dưới dạng tem, cung cấp các tùy chọn tùy chỉnh tương tự.
+
+**Tôi phải xử lý lỗi như thế nào khi lưu tệp PDF?**  
+Sử dụng các khối try-catch xung quanh hoạt động lưu của bạn và kiểm tra chi tiết ngoại lệ để khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

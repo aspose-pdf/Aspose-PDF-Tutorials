@@ -161,20 +161,20 @@ Anda kini telah menguasai cara membuat dokumen PDF dengan tabel yang disesuaikan
 
 ## Bagian FAQ
 
-1. **Bagaimana jika kolom saya tidak otomatis pas seperti yang diharapkan?**
-   - Pastikan Anda telah mengaturnya `ColumnAdjustment` ke `AutoFitToWindow`.
+**Bagaimana jika kolom saya tidak otomatis pas seperti yang diharapkan?**  
+Pastikan Anda telah mengaturnya `ColumnAdjustment` ke `AutoFitToWindow`.
 
-2. **Bisakah saya menyesuaikan gaya font dalam sel?**
-   - Ya, gunakan `TextFragment` atau `TextState` objek untuk opsi gaya yang lebih banyak.
+**Bisakah saya menyesuaikan gaya font dalam sel?**  
+Ya, gunakan `TextFragment` atau `TextState` objek untuk opsi gaya yang lebih banyak.
 
-3. **Apakah ada batasan ukuran tabel dengan Aspose.PDF?**
-   - Pustaka mendukung tabel besar tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+**Apakah ada batasan ukuran tabel dengan Aspose.PDF?**  
+Pustaka mendukung tabel besar tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
 
-4. **Bagaimana cara menangani fitur keamanan PDF seperti enkripsi?**
-   - Mengacu pada [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan dalam menerapkan fitur keamanan.
+**Bagaimana cara menangani fitur keamanan PDF seperti enkripsi?**  
+Mengacu pada [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan dalam menerapkan fitur keamanan.
 
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan masyarakat dan resmi.
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan masyarakat dan resmi.
 
 ## Sumber daya
 

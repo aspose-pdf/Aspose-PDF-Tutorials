@@ -163,16 +163,21 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/ConvertToDOCX_out.docx", saveOptions);
 為了進一步探索，請考慮深入了解 Aspose.PDF 的功能，並將這些功能與您可能使用的其他應用程式或服務整合。
 
 ## 常見問題部分
-1. **使用 Aspose.PDF for .NET 的主要好處是什麼？**
-   - 它提供了廣泛的 PDF 操作選項，包括轉換為多種格式。
-2. **我可以使用 Aspose.PDF 轉換受密碼保護的 PDF 嗎？**
-   - 是的，只要您擁有必要的權限和密碼。
-3. **轉換過程中如何處理大檔案？**
-   - 使用批次或記憶體管理技術來優化效能。
-4. **是否支援將 PDF 中的影像轉換為 DOCX？**
-   - 是的，Aspose.PDF 在轉換過程中保持影像完整性。
-5. **如果我轉換後的 DOC/DOCX 檔案沒有保留格式怎麼辦？**
-   - 調整 `DocSaveOptions` 參數以更好地匹配來源文檔的佈局。
+
+**使用 Aspose.PDF for .NET 的主要好處是什麼？**  
+它提供了廣泛的 PDF 操作選項，包括轉換為多種格式。
+
+**我可以使用 Aspose.PDF 轉換受密碼保護的 PDF 嗎？**  
+是的，只要您擁有必要的權限和密碼。
+
+**轉換過程中如何處理大檔案？**  
+使用批次或記憶體管理技術來優化效能。
+
+**是否支援將 PDF 中的影像轉換為 DOCX？**  
+是的，Aspose.PDF 在轉換過程中保持影像完整性。
+
+**如果我轉換後的 DOC/DOCX 檔案沒有保留格式怎麼辦？**  
+調整 `DocSaveOptions` 參數以更好地匹配來源文檔的佈局。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

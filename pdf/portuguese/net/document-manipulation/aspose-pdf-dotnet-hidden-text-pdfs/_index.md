@@ -156,20 +156,20 @@ Pronto para experimentar? Implemente essas técnicas no seu próximo projeto .NE
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que o texto permaneça pesquisável quando oculto?**
-   - Defina o `Invisible` propriedade de um `TextFragment`, mas mantenha-o dentro de um `Paragraph`.
+**Como posso garantir que o texto permaneça pesquisável quando oculto?**  
+Defina o `Invisible` propriedade de um `TextFragment`, mas mantenha-o dentro de um `Paragraph`.
 
-2. **Posso ocultar páginas inteiras em vez de fragmentos de texto específicos?**
-   - Use as configurações de visibilidade nos objetos da página, mas tenha cuidado, pois isso afeta todo o conteúdo.
+**Posso ocultar páginas inteiras em vez de fragmentos de texto específicos?**  
+Use as configurações de visibilidade nos objetos da página, mas tenha cuidado, pois isso afeta todo o conteúdo.
 
-3. **Quais são alguns erros comuns ao usar TextFragmentAbsorber?**
-   - Certifique-se de que o documento esteja carregado corretamente e que os caminhos estejam especificados corretamente.
+**Quais são alguns erros comuns ao usar TextFragmentAbsorber?**  
+Certifique-se de que o documento esteja carregado corretamente e que os caminhos estejam especificados corretamente.
 
-4. **É possível alternar a invisibilidade dinamicamente?**
-   - Sim, você pode alterar o `Invisible` propriedade em tempo de execução com base na lógica do seu aplicativo.
+**É possível alternar a invisibilidade dinamicamente?**  
+Sim, você pode alterar o `Invisible` propriedade em tempo de execução com base na lógica do seu aplicativo.
 
-5. **Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**
-   - Use fluxos para operações de arquivo e otimize a memória descartando objetos imediatamente.
+**Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**  
+Use fluxos para operações de arquivo e otimize a memória descartando objetos imediatamente.
 
 ## Recursos
 Para mais informações e suporte:

@@ -148,19 +148,19 @@ Gotowy do wdrożenia tego rozwiązania? Zacznij od skonfigurowania środowiska i
 
 ## Sekcja FAQ
 
-1. **Czym jest PDF/UA?**
+**Czym jest PDF/UA?**  
 Norma PDF/UA definiuje wymagania dotyczące powszechnej dostępności dokumentów PDF, zwłaszcza dla osób niepełnosprawnych.
 
-2. **Czy mogę zweryfikować inne wersje standardu PDF/UA?**
+**Czy mogę zweryfikować inne wersje standardu PDF/UA?**  
 Tak, Aspose.PDF obsługuje różne wersje. Więcej szczegółów znajdziesz w dokumentacji.
 
-3. **Jak postępować z dużymi plikami PDF podczas walidacji?**
+**Jak postępować z dużymi plikami PDF podczas walidacji?**  
 Upewnij się, że masz wystarczające zasoby systemowe i rozważ podzielenie zadań, jeśli to konieczne.
 
-4. **Czy jest dostępne wsparcie dla Aspose.PDF?**
+**Czy jest dostępne wsparcie dla Aspose.PDF?**  
 Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) po pomoc.
 
-5. **Czy mogę zintegrować ten proces walidacji z moim obecnym oprogramowaniem?**
+**Czy mogę zintegrować ten proces walidacji z moim obecnym oprogramowaniem?**  
 Oczywiście, bibliotekę można bezproblemowo zintegrować z aplikacjami i usługami .NET.
 
 ## Zasoby

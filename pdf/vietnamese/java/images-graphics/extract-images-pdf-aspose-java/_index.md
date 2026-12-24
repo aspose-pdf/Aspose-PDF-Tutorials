@@ -128,16 +128,21 @@ Bây giờ bạn đã có kiến thức để trích xuất hình ảnh từ tà
 Chúng tôi khuyến khích bạn thử nghiệm mã và điều chỉnh theo nhu cầu cụ thể của bạn. Hãy thoải mái khám phá các chức năng khác do Aspose.PDF cung cấp để có các giải pháp quản lý PDF toàn diện.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể trích xuất hình ảnh từ các tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Có, nhưng bạn sẽ cần cung cấp mật khẩu khi liên kết tài liệu bằng `PdfExtractor`.
-2. **Có thể trích xuất những định dạng hình ảnh nào?**
-   - Aspose.PDF hỗ trợ trích xuất ở nhiều định dạng khác nhau như JPEG, PNG, BMP.
-3. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và theo dõi chặt chẽ việc sử dụng bộ nhớ để đảm bảo hiệu suất mượt mà.
-4. **Có thể trích xuất hình ảnh chỉ từ những trang cụ thể không?**
-   - Vâng, sử dụng `setStartPage` Và `setEndPage` phương pháp trước khi gọi `extractImage()`.
-5. **Phương pháp này có thể sử dụng trong môi trường đám mây không?**
-   - Hoàn toàn có thể! Aspose.PDF cho Java tương thích với các ứng dụng dựa trên đám mây.
+
+**Tôi có thể trích xuất hình ảnh từ các tệp PDF được bảo vệ bằng mật khẩu không?**  
+Có, nhưng bạn sẽ cần cung cấp mật khẩu khi liên kết tài liệu bằng `PdfExtractor`.
+
+**Có thể trích xuất những định dạng hình ảnh nào?**  
+Aspose.PDF hỗ trợ trích xuất ở nhiều định dạng khác nhau như JPEG, PNG, BMP.
+
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và theo dõi chặt chẽ việc sử dụng bộ nhớ để đảm bảo hiệu suất mượt mà.
+
+**Có thể trích xuất hình ảnh chỉ từ những trang cụ thể không?**  
+Vâng, sử dụng `setStartPage` Và `setEndPage` phương pháp trước khi gọi `extractImage()`.
+
+**Phương pháp này có thể sử dụng trong môi trường đám mây không?**  
+Hoàn toàn có thể! Aspose.PDF cho Java tương thích với các ứng dụng dựa trên đám mây.
 
 ## Tài nguyên
 - [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/)

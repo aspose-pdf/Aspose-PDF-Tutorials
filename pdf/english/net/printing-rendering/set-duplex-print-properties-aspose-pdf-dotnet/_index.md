@@ -154,16 +154,21 @@ By following this tutorial, you’ve learned how to effectively set duplex print
 For more detailed examples and advanced functionalities, visit the [Aspose.PDF documentation](https://reference.aspose.com/pdf/net/).
 
 ## FAQ Section (H2)
-1. **How do I handle large documents with Aspose.PDF?**
-   - Break down processing into smaller tasks to manage memory usage effectively.
-2. **Can I set duplex properties without creating a new document?**
-   - Yes, use `PdfContentEditor` to modify existing PDFs' print settings.
-3. **What are the limitations of using Aspose.PDF for .NET?**
-   - While powerful, it requires a license for full features beyond trial usage.
-4. **How do I troubleshoot issues with duplex settings?**
-   - Ensure your document’s properties align correctly and check for any conflicting viewer preferences.
-5. **Where can I find more examples of Aspose.PDF implementations?**
-   - Explore the [official examples](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) on GitHub or consult the [documentation](https://reference.aspose.com/pdf/net/).
+
+**How do I handle large documents with Aspose.PDF?**  
+Break down processing into smaller tasks to manage memory usage effectively.
+
+**Can I set duplex properties without creating a new document?**  
+Yes, use `PdfContentEditor` to modify existing PDFs' print settings.
+
+**What are the limitations of using Aspose.PDF for .NET?**  
+While powerful, it requires a license for full features beyond trial usage.
+
+**How do I troubleshoot issues with duplex settings?**  
+Ensure your document’s properties align correctly and check for any conflicting viewer preferences.
+
+**Where can I find more examples of Aspose.PDF implementations?**  
+Explore the [official examples](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) on GitHub or consult the [documentation](https://reference.aspose.com/pdf/net/).
 
 ## Resources
 - **Documentation:** [Aspose.PDF for .NET Reference](https://reference.aspose.com/pdf/net/)

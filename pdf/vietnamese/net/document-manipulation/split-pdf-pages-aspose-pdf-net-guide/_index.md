@@ -95,16 +95,21 @@ Việc tách PDF có thể hữu ích trong nhiều trường hợp:
 Hướng dẫn này cung cấp cho bạn các công cụ để phân chia các trang PDF hiệu quả bằng Aspose.PDF cho .NET. Chức năng này nâng cao khả năng quản lý tài liệu và cung cấp tính linh hoạt trong việc phân phối nội dung. Hãy cân nhắc khám phá các tính năng nâng cao hơn của Aspose.PDF hoặc tích hợp nó với các hệ thống khác như cơ sở dữ liệu hoặc ứng dụng web như bước tiếp theo của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu tối thiểu để sử dụng Aspose.PDF cho .NET là gì?**
-   - Bạn cần có môi trường .NET tương thích và thư viện Aspose.PDF được cài đặt trong dự án của mình.
-2. **Làm thế nào để tôi có được giấy phép sử dụng sản xuất?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để mua giấy phép.
-3. **Aspose.PDF có thể tách PDF từ bất kỳ điểm bắt đầu nào không?**
-   - Vâng, `SplitToEnd` Phương pháp này cho phép bạn chỉ định bất kỳ trang bắt đầu nào.
-4. **Tôi phải làm gì nếu tệp đầu ra của tôi trống sau khi tách?**
-   - Đảm bảo đường dẫn đầu vào chính xác và có đủ dung lượng đĩa.
-5. **Có giới hạn về kích thước PDF với Aspose.PDF cho .NET không?**
-   - Các tài liệu lớn hơn có thể yêu cầu nhiều bộ nhớ và sức mạnh xử lý hơn, mặc dù không có giới hạn kích thước rõ ràng nào.
+
+**Yêu cầu tối thiểu để sử dụng Aspose.PDF cho .NET là gì?**  
+Bạn cần có môi trường .NET tương thích và thư viện Aspose.PDF được cài đặt trong dự án của mình.
+
+**Làm thế nào để tôi có được giấy phép sử dụng sản xuất?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để mua giấy phép.
+
+**Aspose.PDF có thể tách PDF từ bất kỳ điểm bắt đầu nào không?**  
+Vâng, `SplitToEnd` Phương pháp này cho phép bạn chỉ định bất kỳ trang bắt đầu nào.
+
+**Tôi phải làm gì nếu tệp đầu ra của tôi trống sau khi tách?**  
+Đảm bảo đường dẫn đầu vào chính xác và có đủ dung lượng đĩa.
+
+**Có giới hạn về kích thước PDF với Aspose.PDF cho .NET không?**  
+Các tài liệu lớn hơn có thể yêu cầu nhiều bộ nhớ và sức mạnh xử lý hơn, mặc dù không có giới hạn kích thước rõ ràng nào.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

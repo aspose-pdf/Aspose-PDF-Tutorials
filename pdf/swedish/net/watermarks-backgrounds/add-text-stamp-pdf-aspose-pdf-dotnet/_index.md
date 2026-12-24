@@ -142,16 +142,20 @@ I den här handledningen har du lärt dig hur du lägger till en textstämpel i 
 
 ## FAQ-sektion
 
-1. **Vilka systemkrav finns för att använda Aspose.PDF?**
-   - .NET Framework 4.0+ eller .NET Core/.NET 5+ krävs.
-2. **Kan jag lägga till bilder istället för text som stämpel?**
-   - Ja, du kan använda `stamp.BindImage` för att ställa in en bildstämpel.
-3. **Hur tar jag bort en stämpel från en PDF?**
-   - Aspose.PDF har inte direkt stöd för att ta bort stämplar; överväg att bearbeta dokumentet igen utan att lägga till den oönskade stämpeln.
-4. **Finns det någon begränsning på filstorleken när man använder Aspose.PDF för .NET?**
-   - Även om den generellt sett är robust kan prestandan variera med mycket stora filer.
-5. **Var kan jag hitta mer detaljerad dokumentation?**
-   - Besök [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/).
+**Vilka systemkrav finns för att använda Aspose.PDF?**  
+.NET Framework 4.0+ eller .NET Core/.NET 5+ krävs.
+
+**Kan jag lägga till bilder istället för text som stämpel?**  
+Ja, du kan använda `stamp.BindImage` för att ställa in en bildstämpel.
+
+**Hur tar jag bort en stämpel från en PDF?**  
+Aspose.PDF har inte direkt stöd för att ta bort stämplar; överväg att bearbeta dokumentet igen utan att lägga till den oönskade stämpeln.
+
+**Finns det någon begränsning på filstorleken när man använder Aspose.PDF för .NET?**  
+Även om den generellt sett är robust kan prestandan variera med mycket stora filer.
+
+**Var kan jag hitta mer detaljerad dokumentation?**  
+Besök [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/).
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF för .NET-dokument](https://reference.aspose.com/pdf/net/)

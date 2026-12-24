@@ -146,16 +146,20 @@ Questo tutorial ha spiegato come esportare annotazioni PDF utilizzando **Aspose.
 
 ## Sezione FAQ
 
-1. **Quali formati di file supporta Aspose.PDF per le esportazioni di annotazioni?**
-   - Supporta tra gli altri i formati XFDF e FDF.
-2. **Posso esportare annotazioni da tutte le pagine di un documento PDF?**
-   - Sì, puoi specificare l'intervallo di pagine o esportare l'intero documento modificando i parametri in `exportAnnotationsXfdf`.
-3. **Quali tipi di annotazioni possono essere esportate utilizzando Aspose.PDF?**
-   - Sono supportati vari tipi, come Testo, Evidenziazione e altro ancora.
-4. **Come posso gestire file PDF di grandi dimensioni con numerose annotazioni?**
-   - Elaborare in blocchi più piccoli e ottimizzare l'utilizzo delle risorse per mantenere le prestazioni.
-5. **Esiste un modo per automatizzare questo processo per l'elaborazione in batch di più documenti?**
-   - Sì, è possibile scrivere uno script del processo utilizzando le funzionalità di gestione dei file di Java per scorrere le directory dei PDF.
+**Quali formati di file supporta Aspose.PDF per le esportazioni di annotazioni?**  
+Supporta tra gli altri i formati XFDF e FDF.
+
+**Posso esportare annotazioni da tutte le pagine di un documento PDF?**  
+Sì, puoi specificare l'intervallo di pagine o esportare l'intero documento modificando i parametri in `exportAnnotationsXfdf`.
+
+**Quali tipi di annotazioni possono essere esportate utilizzando Aspose.PDF?**  
+Sono supportati vari tipi, come Testo, Evidenziazione e altro ancora.
+
+**Come posso gestire file PDF di grandi dimensioni con numerose annotazioni?**  
+Elaborare in blocchi più piccoli e ottimizzare l'utilizzo delle risorse per mantenere le prestazioni.
+
+**Esiste un modo per automatizzare questo processo per l'elaborazione in batch di più documenti?**  
+Sì, è possibile scrivere uno script del processo utilizzando le funzionalità di gestione dei file di Java per scorrere le directory dei PDF.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

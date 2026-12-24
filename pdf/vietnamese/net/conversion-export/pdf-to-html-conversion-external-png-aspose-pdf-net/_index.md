@@ -138,20 +138,20 @@ Các bước tiếp theo bao gồm thử nghiệm các cấu hình khác nhau ho
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi nhiều tệp PDF cùng lúc không?**
-   - Có, bằng cách lặp qua danh sách các tệp và áp dụng cùng một logic chuyển đổi cho từng tệp.
-   
-2. **Nếu hình ảnh của tôi không tải đúng cách trong HTML thì sao?**
-   - Xác minh đường dẫn tệp và đảm bảo rằng các tệp PNG bên ngoài có thể truy cập được từ thư mục đầu ra HTML của bạn.
+**Tôi có thể chuyển đổi nhiều tệp PDF cùng lúc không?**  
+Có, bằng cách lặp qua danh sách các tệp và áp dụng cùng một logic chuyển đổi cho từng tệp.
 
-3. **Làm thế nào để tôi có thể duy trì định dạng văn bản trong khi chuyển đổi?**
-   - Sử dụng `FixedLayout` để giữ định dạng văn bản nhất quán với PDF gốc.
+**Nếu hình ảnh của tôi không tải đúng cách trong HTML thì sao?**  
+Xác minh đường dẫn tệp và đảm bảo rằng các tệp PNG bên ngoài có thể truy cập được từ thư mục đầu ra HTML của bạn.
 
-4. **Phương pháp này có phù hợp với mọi loại PDF không?**
-   - Mặc dù tính năng này hoạt động tốt với hầu hết các tài liệu, nhưng các bố cục cực kỳ phức tạp có thể cần phải điều chỉnh thêm.
+**Làm thế nào để tôi có thể duy trì định dạng văn bản trong khi chuyển đổi?**  
+Sử dụng `FixedLayout` để giữ định dạng văn bản nhất quán với PDF gốc.
 
-5. **Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**
-   - Có, nhưng bạn sẽ gặp phải một số hạn chế như hình mờ và hạn chế dùng thử.
+**Phương pháp này có phù hợp với mọi loại PDF không?**  
+Mặc dù tính năng này hoạt động tốt với hầu hết các tài liệu, nhưng các bố cục cực kỳ phức tạp có thể cần phải điều chỉnh thêm.
+
+**Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**  
+Có, nhưng bạn sẽ gặp phải một số hạn chế như hình mờ và hạn chế dùng thử.
 
 ## Tài nguyên
 

@@ -131,16 +131,21 @@ Neste tutorial, você aprendeu a recuperar e definir propriedades personalizadas
 Explore mais integrando essas técnicas aos seus projetos existentes ou experimentando recursos adicionais oferecidos pelo Aspose.PDF.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.PDF para editar conteúdo PDF?**
-   - Sim, ele fornece ferramentas abrangentes para edição de texto e outros elementos em um documento PDF.
-2. **Há suporte para processamento em lote de PDFs?**
-   - Com certeza! Você pode automatizar o gerenciamento de propriedades personalizadas em vários documentos com eficiência.
-3. **Como o Aspose.PDF lida com arquivos PDF criptografados?**
-   - Ele suporta operações em arquivos criptografados, desde que você tenha as permissões ou senhas necessárias.
-4. **Quais são alguns problemas comuns com a definição de meta informações?**
-   - Certifique-se de que suas chaves de propriedade não entrem em conflito com atributos existentes para evitar perda de dados.
-5. **Posso usar o Aspose.PDF em um ambiente de nuvem?**
-   - Sim, ele é compatível com diversas plataformas de nuvem, o que o torna versátil para necessidades de desenvolvimento moderno.
+
+**Posso usar o Aspose.PDF para editar conteúdo PDF?**  
+Sim, ele fornece ferramentas abrangentes para edição de texto e outros elementos em um documento PDF.
+
+**Há suporte para processamento em lote de PDFs?**  
+Com certeza! Você pode automatizar o gerenciamento de propriedades personalizadas em vários documentos com eficiência.
+
+**Como o Aspose.PDF lida com arquivos PDF criptografados?**  
+Ele suporta operações em arquivos criptografados, desde que você tenha as permissões ou senhas necessárias.
+
+**Quais são alguns problemas comuns com a definição de meta informações?**  
+Certifique-se de que suas chaves de propriedade não entrem em conflito com atributos existentes para evitar perda de dados.
+
+**Posso usar o Aspose.PDF em um ambiente de nuvem?**  
+Sim, ele é compatível com diversas plataformas de nuvem, o que o torna versátil para necessidades de desenvolvimento moderno.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

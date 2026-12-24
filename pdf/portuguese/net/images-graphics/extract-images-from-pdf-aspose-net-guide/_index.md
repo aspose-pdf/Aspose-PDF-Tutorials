@@ -152,16 +152,20 @@ Pronto para implementar esta solução em um projeto? Experimente!
 
 ## Seção de perguntas frequentes
 
-1. **Posso extrair imagens de PDFs protegidos por senha usando o Aspose.PDF para .NET?** 
-   Sim, fornecendo a senha correta ao encadernar o documento.
-2. **Em quais formatos de imagem posso salvar as imagens extraídas?** 
-   Você pode especificar formatos como JPEG, PNG, etc., com base em suas necessidades.
-3. **Como lidar com erros durante a extração?** 
-   Implemente blocos try-catch em torno da lógica de extração para gerenciar exceções com elegância.
-4. **É possível extrair apenas páginas específicas?**
-   Sim, defina o intervalo de páginas usando `pdfExtractor.StartPage` e `pdfExtractor.EndPage`.
-5. **E se eu precisar extrair outros tipos de mídia de um PDF?** 
-   O Aspose.PDF suporta extração de texto, anexos e muito mais; consulte a documentação para obter detalhes.
+**Posso extrair imagens de PDFs protegidos por senha usando o Aspose.PDF para .NET?**  
+Sim, fornecendo a senha correta ao encadernar o documento.
+
+**Em quais formatos de imagem posso salvar as imagens extraídas?**  
+Você pode especificar formatos como JPEG, PNG, etc., com base em suas necessidades.
+
+**Como lidar com erros durante a extração?**  
+Implemente blocos try-catch em torno da lógica de extração para gerenciar exceções com elegância.
+
+**É possível extrair apenas páginas específicas?**  
+Sim, defina o intervalo de páginas usando `pdfExtractor.StartPage` e `pdfExtractor.EndPage`.
+
+**E se eu precisar extrair outros tipos de mídia de um PDF?**  
+O Aspose.PDF suporta extração de texto, anexos e muito mais; consulte a documentação para obter detalhes.
 
 ## Recursos
 - [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

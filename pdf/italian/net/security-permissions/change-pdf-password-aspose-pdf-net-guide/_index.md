@@ -155,20 +155,20 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti. Scopri
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo principale della modifica delle password dei PDF?**
-   - Migliorare la sicurezza dei documenti e controllare gli accessi.
+**Qual è lo scopo principale della modifica delle password dei PDF?**  
+Migliorare la sicurezza dei documenti e controllare gli accessi.
 
-2. **Posso modificare contemporaneamente la password utente e quella proprietario?**
-   - Sì, puoi aggiornare entrambi utilizzando `ChangePasswords` metodo.
+**Posso modificare contemporaneamente la password utente e quella proprietario?**  
+Sì, puoi aggiornare entrambi utilizzando `ChangePasswords` metodo.
 
-3. **Come faccio a gestire gli errori di password errata?**
-   - Controllare attentamente la password del proprietario corrente utilizzata per aprire il file PDF.
+**Come faccio a gestire gli errori di password errata?**  
+Controllare attentamente la password del proprietario corrente utilizzata per aprire il file PDF.
 
-4. **Cosa succede se la mia applicazione deve elaborare molti PDF contemporaneamente?**
-   - Valutare l'implementazione dell'elaborazione batch e ottimizzare la gestione delle risorse.
+**Cosa succede se la mia applicazione deve elaborare molti PDF contemporaneamente?**  
+Valutare l'implementazione dell'elaborazione batch e ottimizzare la gestione delle risorse.
 
-5. **Dove posso trovare altre risorse su Aspose.PDF per .NET?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) o il loro forum di supporto per guide dettagliate e supporto della comunità.
+**Dove posso trovare altre risorse su Aspose.PDF per .NET?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) o il loro forum di supporto per guide dettagliate e supporto della comunità.
 
 ## Risorse
 

@@ -141,20 +141,20 @@ Eksperymentuj z bardziej zaawansowanymi funkcjami, takimi jak tworzenie nowych z
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika NuGet, jak opisano powyżej.
 
-2. **Czy mogę aktualizować zakładki bez licencji?**
-   - Tak, użycie licencji tymczasowej zapewnia pełny dostęp do funkcji w celu testowania.
+**Czy mogę aktualizować zakładki bez licencji?**  
+Tak, użycie licencji tymczasowej zapewnia pełny dostęp do funkcji w celu testowania.
 
-3. **Jakie są najczęstsze błędy występujące podczas aktualizacji zakładek?**
-   - Zapewnij prawidłowe indeksowanie i sprawdź uprawnienia plików podczas operacji zapisywania.
+**Jakie są najczęstsze błędy występujące podczas aktualizacji zakładek?**  
+Zapewnij prawidłowe indeksowanie i sprawdź uprawnienia plików podczas operacji zapisywania.
 
-4. **Czy Aspose.PDF .NET jest zgodny ze wszystkimi wersjami .NET Core?**
-   - Jest on zasadniczo zgodny z .NET 4.6.1 i nowszymi wersjami, w tym .NET Core/5+.
+**Czy Aspose.PDF .NET jest zgodny ze wszystkimi wersjami .NET Core?**  
+Jest on zasadniczo zgodny z .NET 4.6.1 i nowszymi wersjami, w tym .NET Core/5+.
 
-5. **Jak mogę wydajnie obsługiwać duże pliki PDF?**
-   - Stosuj praktyki zarządzania pamięcią i techniki przetwarzania wsadowego.
+**Jak mogę wydajnie obsługiwać duże pliki PDF?**  
+Stosuj praktyki zarządzania pamięcią i techniki przetwarzania wsadowego.
 
 ## Zasoby
 

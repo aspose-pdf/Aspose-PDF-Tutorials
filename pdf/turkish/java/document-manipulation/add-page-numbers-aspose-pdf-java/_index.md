@@ -129,16 +129,21 @@ Java için Aspose.PDF'yi kullanarak PDF belgelerine sayfa numaraları eklemeyi �
 **Sonraki Adımlar**: Belge işleme yeteneklerinizi genişletmek için Aspose.PDF'nin metin çıkarma veya PDF dönüştürme gibi diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Ön plan ve arka plan damgaları arasındaki fark nedir?**
-   - Ön plan damgaları içeriğin üstünde, arka plan damgaları ise arkasında görünür.
-2. **Sayfa numaralarının yazı tipini değiştirebilir miyim?**
-   - Evet, kullan `FontRepository` farklı yazı tipleri ve stiller seçmek için.
-3. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Aspose.PDF'in bellek yönetimi özelliklerini kullanın ve kodunuzu daha iyi performans için optimize edin.
-4. **Belge dizin yolum yanlışsa ne olur?**
-   - Belirtilen yolları iki kez kontrol edin `dataDir` Ve `outputDir`.
-5. **Sayfa numarası biçimini daha fazla özelleştirebilir miyim?**
-   - Evet, dize biçimini değiştirin `setFormat()` Tercihlerinize uygun.
+
+**Ön plan ve arka plan damgaları arasındaki fark nedir?**  
+Ön plan damgaları içeriğin üstünde, arka plan damgaları ise arkasında görünür.
+
+**Sayfa numaralarının yazı tipini değiştirebilir miyim?**  
+Evet, kullan `FontRepository` farklı yazı tipleri ve stiller seçmek için.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Aspose.PDF'in bellek yönetimi özelliklerini kullanın ve kodunuzu daha iyi performans için optimize edin.
+
+**Belge dizin yolum yanlışsa ne olur?**  
+Belirtilen yolları iki kez kontrol edin `dataDir` Ve `outputDir`.
+
+**Sayfa numarası biçimini daha fazla özelleştirebilir miyim?**  
+Evet, dize biçimini değiştirin `setFormat()` Tercihlerinize uygun.
 
 ## Kaynaklar
 - [Aspose.PDF Java Belgeleri](https://reference.aspose.com/pdf/java/)

@@ -155,20 +155,20 @@ Pronti a provare ad aggiungere segnalibri ai vostri PDF? Provate e guardate i ri
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF .NET?**
-   - Si tratta di una libreria che consente agli sviluppatori di creare, modificare e manipolare file PDF a livello di programmazione utilizzando linguaggi .NET come C#.
-   
-2. **Come posso iniziare a usare Aspose.PDF per .NET?**
-   - Installare il pacchetto tramite NuGet o Package Manager come descritto nella sezione di installazione.
+**Che cos'è Aspose.PDF .NET?**  
+Si tratta di una libreria che consente agli sviluppatori di creare, modificare e manipolare file PDF a livello di programmazione utilizzando linguaggi .NET come C#.
 
-3. **Posso aggiungere più segnalibri a un singolo documento PDF?**
-   - Sì, puoi creare e aggiungere più `OutlineItemCollection` oggetti alla raccolta di strutture dello stesso documento.
+**Come posso iniziare a usare Aspose.PDF per .NET?**  
+Installare il pacchetto tramite NuGet o Package Manager come descritto nella sezione di installazione.
 
-4. **Quali sono alcuni problemi comuni quando si aggiungono segnalibri?**
-   - Tra i problemi più comuni rientrano percorsi di file errati e problemi di compatibilità della versione con la libreria Aspose.PDF.
+**Posso aggiungere più segnalibri a un singolo documento PDF?**  
+Sì, puoi creare e aggiungere più `OutlineItemCollection` oggetti alla raccolta di strutture dello stesso documento.
 
-5. **Dove posso trovare altre risorse su Aspose.PDF per .NET?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) o esplorarli [forum di supporto](https://forum.aspose.com/c/pdf/10) per ulteriore assistenza e guida.
+**Quali sono alcuni problemi comuni quando si aggiungono segnalibri?**  
+Tra i problemi più comuni rientrano percorsi di file errati e problemi di compatibilità della versione con la libreria Aspose.PDF.
+
+**Dove posso trovare altre risorse su Aspose.PDF per .NET?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) o esplorarli [forum di supporto](https://forum.aspose.com/c/pdf/10) per ulteriore assistenza e guida.
 
 ## Risorse
 

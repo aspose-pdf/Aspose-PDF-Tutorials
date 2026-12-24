@@ -139,20 +139,20 @@ Készen áll a kipróbálásra? Vezesse be ezt a megoldást még ma, és nézze 
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.PDF for .NET fájlt?** 
-   Ez egy könyvtár PDF fájlok létrehozásához, feldolgozásához és konvertálásához .NET alkalmazásokban.
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy könyvtár PDF fájlok létrehozásához, feldolgozásához és konvertálásához .NET alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.PDF fájlt?**
-   A NuGet csomagkezelő vagy a .NET parancssori felület segítségével függőségként adhatja hozzá.
+**Hogyan telepíthetem az Aspose.PDF fájlt?**  
+A NuGet csomagkezelő vagy a .NET parancssori felület segítségével függőségként adhatja hozzá.
 
-3. **Konvertálhatom egyszerre egy PDF összes oldalát?**
-   Igen, menj végig minden oldalon a következővel: `pdfDocument.Pages.Count`.
+**Konvertálhatom egyszerre egy PDF összes oldalát?**  
+Igen, menj végig minden oldalon a következővel: `pdfDocument.Pages.Count`.
 
-4. **Milyen előnyei vannak a PDF fájlok PNG formátumba konvertálásának?**
-   Javítja az elérhetőséget és a kompatibilitást a különböző platformok között.
+**Milyen előnyei vannak a PDF fájlok PNG formátumba konvertálásának?**  
+Javítja az elérhetőséget és a kompatibilitást a különböző platformok között.
 
-5. **Alkalmas az Aspose.PDF nagyméretű alkalmazásokhoz?**
-   Teljesen, de érdemes megfontolni a teljesítményoptimalizálást, például a kötegelt feldolgozást.
+**Alkalmas az Aspose.PDF nagyméretű alkalmazásokhoz?**  
+Teljesen, de érdemes megfontolni a teljesítményoptimalizálást, például a kötegelt feldolgozást.
 
 ## Erőforrás
 

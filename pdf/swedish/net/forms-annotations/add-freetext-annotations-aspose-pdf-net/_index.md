@@ -176,11 +176,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt lägger till 
 Redo att testa det? Implementera dessa steg i ditt projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.PDF för .NET till?** Det är ett kraftfullt bibliotek för att skapa, redigera och manipulera PDF-filer programmatiskt.
-2. **Kan jag kommentera alla sidor i ett PDF-dokument samtidigt?** Ja, du kan iterera igenom `pdfDocument.Pages` för att lägga till anteckningar på flera sidor.
-3. **Hur tar jag bort en anteckning från en PDF?** Få åtkomst till den specifika annoteringen via dess index och använd `Annotations.Delete(index)` metod.
-4. **Finns det några begränsningar för textstilar med FreeTextAnnotations?** Du kan anpassa teckensnitt, storlek och färg men måste följa de format som stöds av Aspose.PDF.
-5. **Vad händer om jag stöter på fel när jag sparar dokumentet?** Se till att alla sökvägar är korrekta och att du har skrivbehörighet för din utdatakatalog.
+
+**Vad används Aspose.PDF för .NET till?**  
+Det är ett kraftfullt bibliotek för att skapa, redigera och manipulera PDF-filer programmatiskt.
+
+**Kan jag kommentera alla sidor i ett PDF-dokument samtidigt?**  
+Ja, du kan iterera igenom `pdfDocument.Pages` för att lägga till anteckningar på flera sidor.
+
+**Hur tar jag bort en anteckning från en PDF?**  
+Få åtkomst till den specifika annoteringen via dess index och använd `Annotations.Delete(index)` metod.
+
+**Finns det några begränsningar för textstilar med FreeTextAnnotations?**  
+Du kan anpassa teckensnitt, storlek och färg men måste följa de format som stöds av Aspose.PDF.
+
+**Vad händer om jag stöter på fel när jag sparar dokumentet?**  
+Se till att alla sökvägar är korrekta och att du har skrivbehörighet för din utdatakatalog.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

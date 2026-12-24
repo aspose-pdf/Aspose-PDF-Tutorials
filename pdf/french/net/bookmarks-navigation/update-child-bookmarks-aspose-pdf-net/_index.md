@@ -141,20 +141,20 @@ Expérimentez des fonctionnalités plus avancées comme la création de nouveaux
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme décrit ci-dessus.
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme décrit ci-dessus.
 
-2. **Puis-je mettre à jour les signets sans licence ?**
-   - Oui, l’utilisation d’une licence temporaire offre un accès complet aux fonctionnalités de test.
+**Puis-je mettre à jour les signets sans licence ?**  
+Oui, l’utilisation d’une licence temporaire offre un accès complet aux fonctionnalités de test.
 
-3. **Quelles sont les erreurs courantes lors de la mise à jour des signets ?**
-   - Assurez une indexation correcte et vérifiez les autorisations des fichiers pendant les opérations de sauvegarde.
+**Quelles sont les erreurs courantes lors de la mise à jour des signets ?**  
+Assurez une indexation correcte et vérifiez les autorisations des fichiers pendant les opérations de sauvegarde.
 
-4. **Aspose.PDF .NET est-il compatible avec toutes les versions de .NET Core ?**
-   - Il est généralement compatible avec .NET 4.6.1 ou version ultérieure, y compris .NET Core/5+.
+**Aspose.PDF .NET est-il compatible avec toutes les versions de .NET Core ?**  
+Il est généralement compatible avec .NET 4.6.1 ou version ultérieure, y compris .NET Core/5+.
 
-5. **Comment puis-je gérer efficacement des PDF volumineux ?**
-   - Utiliser des pratiques de gestion de la mémoire et des techniques de traitement par lots.
+**Comment puis-je gérer efficacement des PDF volumineux ?**  
+Utiliser des pratiques de gestion de la mémoire et des techniques de traitement par lots.
 
 ## Ressources
 

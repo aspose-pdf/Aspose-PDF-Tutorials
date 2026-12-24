@@ -135,16 +135,20 @@ Việc nhúng liên kết ứng dụng giúp tăng cường tương tác và kh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể nhúng liên kết ứng dụng vào tệp PDF mà không cần sử dụng C# không?**
-   - Có, Aspose.PDF cũng có sẵn cho Java và Python.
-2. **Những hạn chế của việc nhúng liên kết ứng dụng với Aspose.PDF là gì?**
-   - Đảm bảo các tệp hoặc ứng dụng đích có thể truy cập được khi sử dụng PDF.
-3. **Làm thế nào để khắc phục sự cố liên kết không hoạt động?**
-   - Kiểm tra đường dẫn tệp, khả năng truy cập và đảm bảo tọa độ hình chữ nhật được ánh xạ tới các vùng trang có thể nhìn thấy.
-4. **Có thể tạo liên kết mở URL thay vì tệp cục bộ không?**
-   - Có, sử dụng các phương pháp như `CreateWebLink` cho các trang web.
-5. **Tôi có thể tùy chỉnh giao diện của liên kết ứng dụng trong tệp PDF không?**
-   - Tùy chỉnh bằng cách sửa đổi thuộc tính hình chữ nhật hoặc sử dụng chú thích.
+**Tôi có thể nhúng liên kết ứng dụng vào tệp PDF mà không cần sử dụng C# không?**  
+Có, Aspose.PDF cũng có sẵn cho Java và Python.
+
+**Những hạn chế của việc nhúng liên kết ứng dụng với Aspose.PDF là gì?**  
+Đảm bảo các tệp hoặc ứng dụng đích có thể truy cập được khi sử dụng PDF.
+
+**Làm thế nào để khắc phục sự cố liên kết không hoạt động?**  
+Kiểm tra đường dẫn tệp, khả năng truy cập và đảm bảo tọa độ hình chữ nhật được ánh xạ tới các vùng trang có thể nhìn thấy.
+
+**Có thể tạo liên kết mở URL thay vì tệp cục bộ không?**  
+Có, sử dụng các phương pháp như `CreateWebLink` cho các trang web.
+
+**Tôi có thể tùy chỉnh giao diện của liên kết ứng dụng trong tệp PDF không?**  
+Tùy chỉnh bằng cách sửa đổi thuộc tính hình chữ nhật hoặc sử dụng chú thích.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn và tài liệu tham khảo API tại [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).

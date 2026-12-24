@@ -145,20 +145,20 @@ Chúng tôi khuyến khích bạn triển khai giải pháp này vào các dự 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF .NET là gì?**
-   - Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và in tài liệu PDF bằng C# hoặc VB.NET.
+**Aspose.PDF .NET là gì?**  
+Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và in tài liệu PDF bằng C# hoặc VB.NET.
 
-2. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ như xử lý theo từng phần và tận dụng các phương pháp không đồng bộ.
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ như xử lý theo từng phần và tận dụng các phương pháp không đồng bộ.
 
-3. **Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép cho mục đích thương mại không?**
-   - Có bản dùng thử miễn phí, nhưng nếu muốn sử dụng cho mục đích thương mại, bạn sẽ cần mua hoặc xin giấy phép tạm thời.
+**Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép cho mục đích thương mại không?**  
+Có bản dùng thử miễn phí, nhưng nếu muốn sử dụng cho mục đích thương mại, bạn sẽ cần mua hoặc xin giấy phép tạm thời.
 
-4. **Có thể chèn nhiều trang trắng khi nối các tệp PDF không?**
-   - Có, hãy chỉ định đường dẫn đến một tài liệu trống nhiều trang hoặc gọi `Concatenate` phương pháp tuần tự với các tập tin trống khác nhau.
+**Có thể chèn nhiều trang trắng khi nối các tệp PDF không?**  
+Có, hãy chỉ định đường dẫn đến một tài liệu trống nhiều trang hoặc gọi `Concatenate` phương pháp tuần tự với các tập tin trống khác nhau.
 
-5. **Có một số giải pháp thay thế nào cho Aspose.PDF dành cho .NET không?**
-   - Các thư viện như iTextSharp và PdfSharp cung cấp các chức năng tương tự nhưng có thể khác nhau về tính năng và điều khoản cấp phép.
+**Có một số giải pháp thay thế nào cho Aspose.PDF dành cho .NET không?**  
+Các thư viện như iTextSharp và PdfSharp cung cấp các chức năng tương tự nhưng có thể khác nhau về tính năng và điều khoản cấp phép.
 
 ## Tài nguyên
 

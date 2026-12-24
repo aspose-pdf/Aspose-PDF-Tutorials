@@ -134,16 +134,21 @@ Gefeliciteerd! Je hebt geleerd hoe je afbeeldingen uit PDF's kunt halen met Aspo
 Klaar om je vaardigheden verder te ontwikkelen? Duik in de Aspose.PDF-documentatie voor meer geavanceerde functionaliteiten!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor .NET gebruikt?**
-   - Het is een robuuste bibliotheek waarmee u programmatisch PDF-documenten kunt maken, wijzigen en inhoud eruit kunt halen.
-2. **Kan ik afbeeldingen van alle pagina's in één keer extraheren?**
-   - Ja, u kunt elke pagina en de bijbehorende bronnen doorlopen om alle afbeeldingen op te halen.
-3. **Zit er een limiet aan het aantal afbeeldingen dat tegelijk kan worden geëxtraheerd?**
-   - Er bestaat geen specifieke limiet, maar houd rekening met prestatievermindering bij grote bestanden of veel extracties.
-4. **Hoe ga ik om met versleutelde PDF's?**
-   - Gebruik de ontsleutelingsfuncties van Aspose.PDF voordat u probeert inhoud uit beveiligde documenten te extraheren.
-5. **Kan dit geïntegreerd worden in bestaande applicaties?**
-   - Absoluut! Aspose.PDF is ontworpen voor naadloze integratie in diverse .NET-omgevingen.
+
+**Waarvoor wordt Aspose.PDF voor .NET gebruikt?**  
+Het is een robuuste bibliotheek waarmee u programmatisch PDF-documenten kunt maken, wijzigen en inhoud eruit kunt halen.
+
+**Kan ik afbeeldingen van alle pagina's in één keer extraheren?**  
+Ja, u kunt elke pagina en de bijbehorende bronnen doorlopen om alle afbeeldingen op te halen.
+
+**Zit er een limiet aan het aantal afbeeldingen dat tegelijk kan worden geëxtraheerd?**  
+Er bestaat geen specifieke limiet, maar houd rekening met prestatievermindering bij grote bestanden of veel extracties.
+
+**Hoe ga ik om met versleutelde PDF's?**  
+Gebruik de ontsleutelingsfuncties van Aspose.PDF voordat u probeert inhoud uit beveiligde documenten te extraheren.
+
+**Kan dit geïntegreerd worden in bestaande applicaties?**  
+Absoluut! Aspose.PDF is ontworpen voor naadloze integratie in diverse .NET-omgevingen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -163,20 +163,20 @@ Pronto para experimentar? Mergulhe no [Documentação Aspose.PDF](https://refere
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF no macOS?**
-   - Use o .NET Core e siga as etapas de instalação descritas acima usando um gerenciador de pacotes compatível.
+**Como instalo o Aspose.PDF no macOS?**  
+Use o .NET Core e siga as etapas de instalação descritas acima usando um gerenciador de pacotes compatível.
 
-2. **Posso converter PDFs protegidos por senha?**
-   - Sim, você pode carregar PDFs protegidos fornecendo as senhas necessárias durante o carregamento do documento.
+**Posso converter PDFs protegidos por senha?**  
+Sim, você pode carregar PDFs protegidos fornecendo as senhas necessárias durante o carregamento do documento.
 
-3. **É possível ajustar a qualidade da imagem no modo slides como imagens?**
-   - Embora o Aspose.PDF permita slides como imagens, ajustes adicionais na qualidade da imagem podem exigir pós-processamento com outra biblioteca ou ferramenta.
+**É possível ajustar a qualidade da imagem no modo slides como imagens?**  
+Embora o Aspose.PDF permita slides como imagens, ajustes adicionais na qualidade da imagem podem exigir pós-processamento com outra biblioteca ou ferramenta.
 
-4. **Quais são os requisitos de sistema para executar o Aspose.PDF?**
-   - Certifique-se de ter um ambiente .NET compatível e memória suficiente para lidar com tarefas de processamento de documentos.
+**Quais são os requisitos de sistema para executar o Aspose.PDF?**  
+Certifique-se de ter um ambiente .NET compatível e memória suficiente para lidar com tarefas de processamento de documentos.
 
-5. **Como obtenho suporte se tiver problemas?**
-   - Visita [Fórum de Suporte da Aspose](https://forum.aspose.com/c/pdf/10) para obter ajuda com quaisquer desafios que você enfrente.
+**Como obtenho suporte se tiver problemas?**  
+Visita [Fórum de Suporte da Aspose](https://forum.aspose.com/c/pdf/10) para obter ajuda com quaisquer desafios que você enfrente.
 
 ## Recursos
 - **Documentação**: Explore mais detalhes em [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

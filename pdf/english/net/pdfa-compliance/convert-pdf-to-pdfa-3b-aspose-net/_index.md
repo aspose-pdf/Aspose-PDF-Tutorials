@@ -137,14 +137,14 @@ In this tutorial, we explored how to convert PDF files to PDF/A-3B format using 
 
 ## FAQ Section
 
-1. **What is PDF/A-3B?**
-   - PDF/A-3B is an ISO-standardized version of PDF specialized for long-term digital preservation.
-   
-4. **Where can I find more resources on Aspose.PDF for .NET?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/pdf/net/).
-   
-5. **What are some common issues with PDF conversion?**
-   - Inaccessible input files or unsupported content types might lead to errors.
+**What is PDF/A-3B?**  
+PDF/A-3B is an ISO-standardized version of PDF specialized for long-term digital preservation.
+
+**Where can I find more resources on Aspose.PDF for .NET?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/pdf/net/).
+
+**What are some common issues with PDF conversion?**  
+Inaccessible input files or unsupported content types might lead to errors.
 
 ## Resources
 

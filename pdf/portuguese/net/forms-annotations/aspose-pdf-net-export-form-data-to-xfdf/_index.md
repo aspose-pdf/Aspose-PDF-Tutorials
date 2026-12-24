@@ -142,16 +142,21 @@ Você domina a exportação de dados de formulários PDF para XFDF usando o Aspo
 - Explore recursos adicionais oferecidos pelo Aspose.PDF, como manipulação ou conversão de documentos.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.PDF gratuitamente?**
-   - Sim, comece com um teste gratuito e solicite uma licença temporária, se necessário.
-2. **Como lidar com PDFs não preenchíveis?**
-   - PDFs não preenchíveis não podem ser exportados para XFDF, pois não possuem campos de formulário. Certifique-se de que seu PDF seja preenchível antes de tentar exportar.
-3. **De quais formatos de arquivo o Aspose.PDF pode ou não converter?**
-   - Além do PDF, o Aspose.PDF suporta vários formatos de documento, incluindo Word e Excel.
-4. **A exportação de dados afeta o PDF original?**
-   - Não, a exportação não modifica o PDF original; ela extrai informações sem alterar o arquivo de origem.
-5. **E se meu XFDF de saída estiver vazio?**
-   - Certifique-se de que o PDF de entrada contenha campos de formulário com os dados inseridos. Formulários vazios ou não preenchíveis resultam em um XFDF vazio.
+
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, comece com um teste gratuito e solicite uma licença temporária, se necessário.
+
+**Como lidar com PDFs não preenchíveis?**  
+PDFs não preenchíveis não podem ser exportados para XFDF, pois não possuem campos de formulário. Certifique-se de que seu PDF seja preenchível antes de tentar exportar.
+
+**De quais formatos de arquivo o Aspose.PDF pode ou não converter?**  
+Além do PDF, o Aspose.PDF suporta vários formatos de documento, incluindo Word e Excel.
+
+**A exportação de dados afeta o PDF original?**  
+Não, a exportação não modifica o PDF original; ela extrai informações sem alterar o arquivo de origem.
+
+**E se meu XFDF de saída estiver vazio?**  
+Certifique-se de que o PDF de entrada contenha campos de formulário com os dados inseridos. Formulários vazios ou não preenchíveis resultam em um XFDF vazio.
 
 ## Recursos
 Para leitura adicional e recursos, explore:

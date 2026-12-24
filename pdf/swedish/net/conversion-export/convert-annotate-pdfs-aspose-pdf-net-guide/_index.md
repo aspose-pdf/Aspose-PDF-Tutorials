@@ -178,5 +178,6 @@ Du har lärt dig hur du konverterar PDF-filer till bilder och markerar text med 
 Nästa steg kan innebära att utforska ytterligare funktioner som Aspose.PDF erbjuder, till exempel att redigera PDF-innehåll eller sammanfoga flera dokument.
 
 ## FAQ-sektion
-1. **Kan jag konvertera alla sidor i en PDF till bilder?**
-   Ja, loopa igenom varje sida och använd konverteringsprocessen för att extrahera bilder från varje sida.
+
+**Kan jag konvertera alla sidor i en PDF till bilder?**  
+Ja, loopa igenom varje sida och använd konverteringsprocessen för att extrahera bilder från varje sida.

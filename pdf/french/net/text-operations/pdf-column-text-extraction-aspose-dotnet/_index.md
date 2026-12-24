@@ -173,20 +173,20 @@ Et ensuite ? Découvrez d'autres fonctionnalités dans [Documentation Aspose](h
 
 ## Section FAQ
 
-1. **Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des techniques efficaces en termes de mémoire, comme `MemoryStream` et optimiser les facteurs d’échelle pour les performances.
-   
-2. **Puis-je extraire du texte à partir de fichiers PDF protégés par mot de passe ?**
-   - Oui, utilisez le `Document` constructeur qui accepte un paramètre de mot de passe.
+**Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des techniques efficaces en termes de mémoire, comme `MemoryStream` et optimiser les facteurs d’échelle pour les performances.
 
-3. **Quelle est la meilleure façon de gérer les erreurs lors de l’extraction ?**
-   - Implémentez des blocs try-catch autour de votre logique d’extraction et enregistrez des messages d’erreur détaillés pour le dépannage.
+**Puis-je extraire du texte à partir de fichiers PDF protégés par mot de passe ?**  
+Oui, utilisez le `Document` constructeur qui accepte un paramètre de mot de passe.
 
-4. **Comment puis-je améliorer la précision de l’extraction de texte ?**
-   - Ajustez les facteurs d'échelle et les ajustements de taille de police en fonction des caractéristiques du document.
+**Quelle est la meilleure façon de gérer les erreurs lors de l’extraction ?**  
+Implémentez des blocs try-catch autour de votre logique d’extraction et enregistrez des messages d’erreur détaillés pour le dépannage.
 
-5. **Aspose.PDF est-il adapté aux applications en temps réel ?**
-   - Oui, avec des optimisations de performances, il est bien adapté aux environnements à forte demande.
+**Comment puis-je améliorer la précision de l’extraction de texte ?**  
+Ajustez les facteurs d'échelle et les ajustements de taille de police en fonction des caractéristiques du document.
+
+**Aspose.PDF est-il adapté aux applications en temps réel ?**  
+Oui, avec des optimisations de performances, il est bien adapté aux environnements à forte demande.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

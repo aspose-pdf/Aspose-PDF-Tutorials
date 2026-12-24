@@ -139,20 +139,20 @@ Bạn đã sẵn sàng để bắt đầu cải thiện tệp PDF của mình ch
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   Aspose.PDF for .NET là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF theo chương trình trong C#.
+**Aspose.PDF dành cho .NET là gì?**  
+Aspose.PDF for .NET là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF theo chương trình trong C#.
 
-2. **Tôi có thể sử dụng giải pháp này với các định dạng hình ảnh khác không?**
-   Có, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, BMP và GIF.
+**Tôi có thể sử dụng giải pháp này với các định dạng hình ảnh khác không?**  
+Có, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG, BMP và GIF.
 
-3. **Tôi phải xử lý các tập tin PDF lớn như thế nào?**
-   Xử lý tài liệu theo từng phần hoặc sử dụng các phương pháp tiết kiệm bộ nhớ để quản lý các tệp lớn mà không làm quá tải tài nguyên hệ thống.
+**Tôi phải xử lý các tập tin PDF lớn như thế nào?**  
+Xử lý tài liệu theo từng phần hoặc sử dụng các phương pháp tiết kiệm bộ nhớ để quản lý các tệp lớn mà không làm quá tải tài nguyên hệ thống.
 
-4. **Có thể thêm chân trang chỉ vào những trang cụ thể không?**
-   Có, bạn có thể chỉ định số trang cụ thể khi thêm chân trang bằng các tham số bổ sung.
+**Có thể thêm chân trang chỉ vào những trang cụ thể không?**  
+Có, bạn có thể chỉ định số trang cụ thể khi thêm chân trang bằng các tham số bổ sung.
 
-5. **Tôi có thể tìm thêm tài liệu về Aspose.PDF cho .NET ở đâu?**
-   Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi có thể tìm thêm tài liệu về Aspose.PDF cho .NET ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 

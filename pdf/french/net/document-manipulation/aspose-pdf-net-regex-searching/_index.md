@@ -144,16 +144,20 @@ Vous maîtrisez désormais le chargement et la recherche de documents PDF avec A
 
 ## Section FAQ
 
-1. **Comment gérer des fichiers PDF volumineux sans manquer de mémoire ?**
-   - Traitez les documents en petits morceaux et éliminez les objets lorsqu'ils ne sont pas nécessaires.
-2. **Puis-je rechercher du texte sur plusieurs pages à la fois ?**
-   - Oui, appliquez TextFragmentAbsorber à l'ensemble du document au lieu d'une seule page.
-3. **Que faire si mon modèle regex ne correspond à aucun texte ?**
-   - Assurez-vous que votre modèle est correct et essayez de le simplifier à des fins de débogage.
-4. **Comment gérer les problèmes de licence avec Aspose.PDF ?**
-   - Utilisez une licence temporaire pour les tests, puis achetez une licence complète pour une utilisation en production.
-5. **Aspose.PDF est-il compatible avec toutes les versions de .NET ?**
-   - Oui, mais vérifiez toujours la compatibilité avec la configuration spécifique de votre projet.
+**Comment gérer des fichiers PDF volumineux sans manquer de mémoire ?**  
+Traitez les documents en petits morceaux et éliminez les objets lorsqu'ils ne sont pas nécessaires.
+
+**Puis-je rechercher du texte sur plusieurs pages à la fois ?**  
+Oui, appliquez TextFragmentAbsorber à l'ensemble du document au lieu d'une seule page.
+
+**Que faire si mon modèle regex ne correspond à aucun texte ?**  
+Assurez-vous que votre modèle est correct et essayez de le simplifier à des fins de débogage.
+
+**Comment gérer les problèmes de licence avec Aspose.PDF ?**  
+Utilisez une licence temporaire pour les tests, puis achetez une licence complète pour une utilisation en production.
+
+**Aspose.PDF est-il compatible avec toutes les versions de .NET ?**  
+Oui, mais vérifiez toujours la compatibilité avec la configuration spécifique de votre projet.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

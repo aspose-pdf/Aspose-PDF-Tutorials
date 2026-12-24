@@ -127,20 +127,21 @@ Java için Aspose.PDF kullanarak bir PDF FloatingBox'a arka plan olarak bir resi
 Bu becerileri uygulamaya hazır mısınız? Çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Java için Aspose.PDF ne için kullanılır?**
-   - Java ile PDF dosyalarını programlı olarak oluşturmak, değiştirmek ve işlemek için bir kütüphanedir.
 
-2. **Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, ancak deneme sürümünün sınırlamaları vardır. Tam işlevsellik için geçici veya tam lisans edinmeyi düşünün.
+**Java için Aspose.PDF ne için kullanılır?**  
+Java ile PDF dosyalarını programlı olarak oluşturmak, değiştirmek ve işlemek için bir kütüphanedir.
 
-3. **FloatingBox'ın görünümünü nasıl daha fazla özelleştirebilirim?**
-   - Şunlar gibi ek özellikleri keşfedin: `setPadding` Ve `setWidth` Tasarımınızı geliştirmek için.
+**Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ancak deneme sürümünün sınırlamaları vardır. Tam işlevsellik için geçici veya tam lisans edinmeyi düşünün.
 
-4. **PDF'lerde resim arka planı ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış dosya yolları veya desteklenmeyen formatlar hatalara yol açabilir; Aspose.PDF ile uyumluluğu sağlayın.
+**FloatingBox'ın görünümünü nasıl daha fazla özelleştirebilirim?**  
+Şunlar gibi ek özellikleri keşfedin: `setPadding` Ve `setWidth` Tasarımınızı geliştirmek için.
 
-5. **Java için Aspose.PDF kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/java/) Ve [İndirme Sayfası](https://releases.aspose.com/pdf/java/).
+**PDF'lerde resim arka planı ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış dosya yolları veya desteklenmeyen formatlar hatalara yol açabilir; Aspose.PDF ile uyumluluğu sağlayın.
+
+**Java için Aspose.PDF kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/java/) Ve [İndirme Sayfası](https://releases.aspose.com/pdf/java/).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose PDF Java Referansı](https://reference.aspose.com/pdf/java/)

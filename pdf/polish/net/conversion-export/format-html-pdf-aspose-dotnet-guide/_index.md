@@ -97,16 +97,22 @@ Nauczyłeś się, jak formatować ciągi HTML w dokumentach PDF za pomocą Aspos
 - Zintegruj tę funkcję ze swoimi istniejącymi aplikacjami i przetestuj jej potencjał.
 **Wezwanie do działania:** Wykonaj te kroki już dziś i zobacz, jak Aspose.PDF może usprawnić obsługę plików PDF!
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Solidna biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF w aplikacjach .NET.
-2. **Jak zainstalować Aspose.PDF w moim projekcie?**
-   - Aby dodać go do swojego rozwiązania, użyj Menedżera pakietów NuGet lub poleceń .NET CLI podanych powyżej.
-3. **Czy mogę używać niestandardowych czcionek w HtmlFragment?**
-   - Tak, pod warunkiem, że są dostępne w Twoim systemie i prawidłowo odwoływane za pomocą `FontRepository.FindFont()`.
-4. **Jakie są najczęstsze błędy przy formatowaniu HTML w plikach PDF?**
-   - Nieobsługiwane znaczniki HTML lub właściwości CSS mogą nie być renderowane poprawnie. Sprawdź dokumentację Aspose.PDF pod kątem obsługiwanych funkcji.
-5. **Czy korzystanie z Aspose.PDF jest płatne?**
-   - Dostępna jest bezpłatna wersja próbna, ale do użytku produkcyjnego wymagana jest licencja. Rozważ nabycie tymczasowej lub pełnej licencji od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+
+**Czym jest Aspose.PDF dla .NET?**  
+Solidna biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF w aplikacjach .NET.
+
+**Jak zainstalować Aspose.PDF w moim projekcie?**  
+Aby dodać go do swojego rozwiązania, użyj Menedżera pakietów NuGet lub poleceń .NET CLI podanych powyżej.
+
+**Czy mogę używać niestandardowych czcionek w HtmlFragment?**  
+Tak, pod warunkiem, że są dostępne w Twoim systemie i prawidłowo odwoływane za pomocą `FontRepository.FindFont()`.
+
+**Jakie są najczęstsze błędy przy formatowaniu HTML w plikach PDF?**  
+Nieobsługiwane znaczniki HTML lub właściwości CSS mogą nie być renderowane poprawnie. Sprawdź dokumentację Aspose.PDF pod kątem obsługiwanych funkcji.
+
+**Czy korzystanie z Aspose.PDF jest płatne?**  
+Dostępna jest bezpłatna wersja próbna, ale do użytku produkcyjnego wymagana jest licencja. Rozważ nabycie tymczasowej lub pełnej licencji od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Pobierać:** [Najnowsze wydania](https://releases.aspose.com/pdf/net/)

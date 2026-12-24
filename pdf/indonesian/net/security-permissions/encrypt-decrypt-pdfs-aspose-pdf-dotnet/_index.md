@@ -140,20 +140,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengenkripsi dan mende
 
 ## Bagian FAQ
 
-1. **Apa perbedaan antara kata sandi pengguna dan pemilik?**
-   - Kata sandi pengguna membatasi akses ke dokumen, sementara kata sandi pemilik mengontrol izin seperti mengedit atau mencetak.
+**Apa perbedaan antara kata sandi pengguna dan pemilik?**  
+Kata sandi pengguna membatasi akses ke dokumen, sementara kata sandi pemilik mengontrol izin seperti mengedit atau mencetak.
 
-2. **Bisakah saya mengenkripsi PDF dengan algoritma lain selain RC4x128?**
-   - Ya, Aspose.PDF mendukung beberapa algoritma enkripsi, termasuk AESx256.
+**Bisakah saya mengenkripsi PDF dengan algoritma lain selain RC4x128?**  
+Ya, Aspose.PDF mendukung beberapa algoritma enkripsi, termasuk AESx256.
 
-3. **Bagaimana cara mengelola lisensi untuk Aspose.PDF di organisasi besar?**
-   - Beli lisensi massal dan distribusikan ke tim pengembangan Anda sesuai kebutuhan.
+**Bagaimana cara mengelola lisensi untuk Aspose.PDF di organisasi besar?**  
+Beli lisensi massal dan distribusikan ke tim pengembangan Anda sesuai kebutuhan.
 
-4. **Apakah mungkin untuk mengenkripsi hanya halaman tertentu dari PDF?**
-   - Aspose.PDF saat ini mendukung enkripsi seluruh dokumen; namun, Anda dapat membagi dokumen menjadi file terpisah sebelum menerapkan enkripsi jika perlu.
+**Apakah mungkin untuk mengenkripsi hanya halaman tertentu dari PDF?**  
+Aspose.PDF saat ini mendukung enkripsi seluruh dokumen; namun, Anda dapat membagi dokumen menjadi file terpisah sebelum menerapkan enkripsi jika perlu.
 
-5. **Apa yang harus saya lakukan jika dokumen gagal didekripsi dengan kata sandi pemilik yang benar?**
-   - Pastikan tidak ada kesalahan ketik pada kata sandi Anda dan periksa potensi masalah kerusakan dalam berkas PDF.
+**Apa yang harus saya lakukan jika dokumen gagal didekripsi dengan kata sandi pemilik yang benar?**  
+Pastikan tidak ada kesalahan ketik pada kata sandi Anda dan periksa potensi masalah kerusakan dalam berkas PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

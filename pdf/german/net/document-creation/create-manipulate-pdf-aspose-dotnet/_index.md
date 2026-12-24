@@ -168,16 +168,21 @@ Sie haben nun erfahren, wie Sie mit Aspose.PDF für .NET PDF-Dokumente mit erwei
 **Nächste Schritte**: Experimentieren Sie, indem Sie verschiedene Elemente in einem einzigen Dokument kombinieren oder diese Funktionalität in Ihre bestehenden Anwendungen integrieren. Zögern Sie nicht, die [Aspose.PDF-Dokumentation](https://reference.aspose.com/pdf/net/) für erweiterte Funktionen und Fähigkeiten.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine umfassende Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
-2. **Wie installiere ich Aspose.PDF?**
-   - Sie können es über die .NET-CLI, die Package Manager-Konsole oder die NuGet Package Manager-Benutzeroberfläche installieren, indem Sie nach „Aspose.PDF“ suchen.
-3. **Kann ich Aspose.PDF ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Um die Grundfunktionen kennenzulernen, steht eine kostenlose Testversion zur Verfügung.
-4. **Ist es möglich, neben Rechtecken auch andere Formen hinzuzufügen?**
-   - Absolut! Aspose.PDF unterstützt verschiedene Formen wie Ellipsen und Linien, die auf ähnliche Weise hinzugefügt werden können.
-5. **Wie verwalte ich die Dokumentgröße, wenn ich viele Elemente hinzufüge?**
-   - Erwägen Sie die Optimierung Ihrer grafischen Objekte und eine effiziente Speicherverwaltung, indem Sie ungenutzte Ressourcen umgehend entsorgen.
+
+**Was ist Aspose.PDF für .NET?**  
+Eine umfassende Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
+
+**Wie installiere ich Aspose.PDF?**  
+Sie können es über die .NET-CLI, die Package Manager-Konsole oder die NuGet Package Manager-Benutzeroberfläche installieren, indem Sie nach „Aspose.PDF“ suchen.
+
+**Kann ich Aspose.PDF ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Um die Grundfunktionen kennenzulernen, steht eine kostenlose Testversion zur Verfügung.
+
+**Ist es möglich, neben Rechtecken auch andere Formen hinzuzufügen?**  
+Absolut! Aspose.PDF unterstützt verschiedene Formen wie Ellipsen und Linien, die auf ähnliche Weise hinzugefügt werden können.
+
+**Wie verwalte ich die Dokumentgröße, wenn ich viele Elemente hinzufüge?**  
+Erwägen Sie die Optimierung Ihrer grafischen Objekte und eine effiziente Speicherverwaltung, indem Sie ungenutzte Ressourcen umgehend entsorgen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

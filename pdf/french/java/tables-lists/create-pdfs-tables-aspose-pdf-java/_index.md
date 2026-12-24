@@ -163,20 +163,20 @@ Dans ce guide, nous avons exploré l'utilisation d'Aspose.PDF pour Java pour cr�
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour Java ?**
-   - Ajoutez la dépendance Maven ou Gradle comme indiqué ci-dessus, puis téléchargez une licence d'essai depuis leur site Web.
+**Comment installer Aspose.PDF pour Java ?**  
+Ajoutez la dépendance Maven ou Gradle comme indiqué ci-dessus, puis téléchargez une licence d'essai depuis leur site Web.
 
-2. **Puis-je générer des PDF sans acheter de licence ?**
-   - Oui, vous pouvez utiliser la version d’essai gratuite pour évaluer les fonctionnalités et les limitations.
+**Puis-je générer des PDF sans acheter de licence ?**  
+Oui, vous pouvez utiliser la version d’essai gratuite pour évaluer les fonctionnalités et les limitations.
 
-3. **Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.PDF ?**
-   - Assurez-vous que la version de votre bibliothèque correspond à celle spécifiée dans les dépendances. Vérifiez également les exceptions liées aux chemins de fichiers ou aux problèmes de licence.
+**Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.PDF ?**  
+Assurez-vous que la version de votre bibliothèque correspond à celle spécifiée dans les dépendances. Vérifiez également les exceptions liées aux chemins de fichiers ou aux problèmes de licence.
 
-4. **Comment gérer de grands ensembles de données dans des tableaux ?**
-   - Envisagez de décomposer les données en plusieurs pages ou d’optimiser les structures de tableau pour de meilleures performances.
+**Comment gérer de grands ensembles de données dans des tableaux ?**  
+Envisagez de décomposer les données en plusieurs pages ou d’optimiser les structures de tableau pour de meilleures performances.
 
-5. **Est-il possible de fusionner plusieurs PDF créés avec Aspose.PDF ?**
-   - Oui, Aspose.PDF fournit des méthodes pour combiner plusieurs documents en un seul.
+**Est-il possible de fusionner plusieurs PDF créés avec Aspose.PDF ?**  
+Oui, Aspose.PDF fournit des méthodes pour combiner plusieurs documents en un seul.
 
 ## Ressources
 

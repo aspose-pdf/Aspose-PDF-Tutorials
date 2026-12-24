@@ -126,20 +126,20 @@ Poznaj inne funkcje Aspose.PDF, takie jak scalanie plików PDF lub dodawanie zna
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób radzenia sobie z dużymi plikami PDF?**
-   Użyj strumieni do ich przetworzenia bez konieczności ładowania całego pliku do pamięci.
+**Jaki jest najlepszy sposób radzenia sobie z dużymi plikami PDF?**  
+Użyj strumieni do ich przetworzenia bez konieczności ładowania całego pliku do pamięci.
 
-2. **Czy mogę wyodrębnić strony nieułożone w kolejności?**
-   Tak, podaj dowolne numery stron w tablicy, aby je wyodrębnić.
+**Czy mogę wyodrębnić strony nieułożone w kolejności?**  
+Tak, podaj dowolne numery stron w tablicy, aby je wyodrębnić.
 
-3. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
-   Dostępna jest bezpłatna wersja próbna, ale można też zakupić licencję, aby uzyskać pełny dostęp.
+**Czy korzystanie z Aspose.PDF jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, ale można też zakupić licencję, aby uzyskać pełny dostęp.
 
-4. **Jak obsługiwać wyjątki podczas operacji na plikach?**
-   Użyj bloków try-catch do zarządzania wyjątkami IOException lub innymi potencjalnymi błędami.
+**Jak obsługiwać wyjątki podczas operacji na plikach?**  
+Użyj bloków try-catch do zarządzania wyjątkami IOException lub innymi potencjalnymi błędami.
 
-5. **Jaka jest różnica między licencją tymczasową i stałą?**
-   Tymczasowa licencja umożliwia ocenę funkcji, natomiast zakupiona licencja umożliwia długoterminowe użytkowanie.
+**Jaka jest różnica między licencją tymczasową i stałą?**  
+Tymczasowa licencja umożliwia ocenę funkcji, natomiast zakupiona licencja umożliwia długoterminowe użytkowanie.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

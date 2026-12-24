@@ -128,16 +128,21 @@ Per garantire prestazioni fluide durante l'utilizzo di Aspose.PDF:
 In questa guida abbiamo spiegato come aggiungere timbri di pagina utilizzando Aspose.PDF per .NET. Seguendo questi passaggi, puoi migliorare i tuoi documenti PDF con timbri o filigrane personalizzati, specifici per pagine specifiche. Puoi anche sperimentare ulteriormente esplorando altre funzionalità di Aspose.PDF, come l'aggiunta di intestazioni e piè di pagina o la modifica delle impostazioni di sicurezza dei documenti.
 
 ## Sezione FAQ
-1. **Qual è l'utilizzo principale di Aspose.PDF per .NET?**
-   - Viene utilizzato per creare, modificare e convertire documenti PDF in un ambiente .NET.
-2. **Come posso assicurarmi che il mio timbro venga visualizzato correttamente sulla pagina?**
-   - Regolare il `SetOrigin` coordinate per posizionare con precisione il tuo timbro.
-3. **Posso applicare timbri a tutte le pagine di un documento?**
-   - Sì, impostando `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Cosa devo fare se la mia applicazione è lenta durante l'elaborazione dei PDF?**
-   - Controllare la gestione delle risorse e prendere in considerazione l'elaborazione asincrona per le operazioni in batch di grandi dimensioni.
-5. **Come posso ottenere assistenza per i problemi relativi ad Aspose.PDF?**
-   - Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10) per assistenza.
+
+**Qual è l'utilizzo principale di Aspose.PDF per .NET?**  
+Viene utilizzato per creare, modificare e convertire documenti PDF in un ambiente .NET.
+
+**Come posso assicurarmi che il mio timbro venga visualizzato correttamente sulla pagina?**  
+Regolare il `SetOrigin` coordinate per posizionare con precisione il tuo timbro.
+
+**Posso applicare timbri a tutte le pagine di un documento?**  
+Sì, impostando `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Cosa devo fare se la mia applicazione è lenta durante l'elaborazione dei PDF?**  
+Controllare la gestione delle risorse e prendere in considerazione l'elaborazione asincrona per le operazioni in batch di grandi dimensioni.
+
+**Come posso ottenere assistenza per i problemi relativi ad Aspose.PDF?**  
+Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10) per assistenza.
 
 ## Risorse
 - **Documentazione**: Approfondisci le funzionalità su [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/net/)

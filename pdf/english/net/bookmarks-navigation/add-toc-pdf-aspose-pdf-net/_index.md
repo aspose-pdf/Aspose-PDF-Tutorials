@@ -149,14 +149,18 @@ You've mastered adding a TOC to PDFs using Aspose.PDF for .NET. This feature enh
 Ready to try it out? Head over to the resources below for more information.
 
 ## FAQ Section
-1. **What is Aspose.PDF .NET?**
-   - A comprehensive library for PDF manipulation in .NET applications.
-2. **Can I add a TOC to a multi-page document?**
-   - Yes, by following this guide you can insert a TOC page at the beginning of any multi-page PDF.
-3. **How do I handle permissions when saving files?**
-   - Ensure your application has write access to the output directory specified in the code.
-5. **What if my PDF is password-protected?**
-   - Unlock it first using Aspose.PDF's decryption features before making modifications.
+
+**What is Aspose.PDF .NET?**  
+A comprehensive library for PDF manipulation in .NET applications.
+
+**Can I add a TOC to a multi-page document?**  
+Yes, by following this guide you can insert a TOC page at the beginning of any multi-page PDF.
+
+**How do I handle permissions when saving files?**  
+Ensure your application has write access to the output directory specified in the code.
+
+**What if my PDF is password-protected?**  
+Unlock it first using Aspose.PDF's decryption features before making modifications.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

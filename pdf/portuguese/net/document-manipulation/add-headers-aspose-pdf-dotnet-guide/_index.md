@@ -154,16 +154,20 @@ Em seguida, você pode explorar a adição de marcas d'água ou outros tipos de 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - É uma biblioteca para criar, modificar e renderizar arquivos PDF em aplicativos .NET.
-2. **Posso adicionar cabeçalhos apenas a páginas específicas?**
-   - Sim, ajuste o loop no guia de implementação para direcionar números de páginas específicos em vez de todas as páginas.
-3. **Como posso alterar o texto do cabeçalho dinamicamente?**
-   - Modificar o `TextStamp` inicialização com uma variável ou função retornando a string desejada.
-4. **E se meu documento PDF estiver protegido por senha?**
-   - Use os recursos de descriptografia do Aspose.PDF antes de adicionar cabeçalhos, conforme mostrado na documentação.
-5. **Posso adicionar imagens aos cabeçalhos em vez de texto?**
-   - Com certeza! Use `ImageStamp` para sobrepor imagens em suas páginas PDF.
+**O que é Aspose.PDF para .NET?**  
+É uma biblioteca para criar, modificar e renderizar arquivos PDF em aplicativos .NET.
+
+**Posso adicionar cabeçalhos apenas a páginas específicas?**  
+Sim, ajuste o loop no guia de implementação para direcionar números de páginas específicos em vez de todas as páginas.
+
+**Como posso alterar o texto do cabeçalho dinamicamente?**  
+Modificar o `TextStamp` inicialização com uma variável ou função retornando a string desejada.
+
+**E se meu documento PDF estiver protegido por senha?**  
+Use os recursos de descriptografia do Aspose.PDF antes de adicionar cabeçalhos, conforme mostrado na documentação.
+
+**Posso adicionar imagens aos cabeçalhos em vez de texto?**  
+Com certeza! Use `ImageStamp` para sobrepor imagens em suas páginas PDF.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -157,16 +157,20 @@ Entdecken Sie zusätzliche Funktionen der Aspose.PDF-Bibliothek oder erwägen Si
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit falschen Passwörtern in meinem Code um?**
-   - Implementieren Sie eine Ausnahmebehandlung rund um die `Document` Konstruktor zu verwalten `IncorrectPasswordException`.
-2. **Kann ich mit Aspose.PDF PDFs ohne Passwort entschlüsseln?**
-   - Ja, sofern das PDF nicht verschlüsselt oder bereits zugänglich ist.
-3. **Was soll ich tun, wenn die Entschlüsselung aufgrund einer Dateibeschädigung fehlschlägt?**
-   - Überprüfen Sie die Integrität Ihrer PDF-Dateien und stellen Sie sicher, dass sie nicht beschädigt sind, bevor Sie einen erneuten Entschlüsselungsversuch unternehmen.
-4. **Gibt es Unterstützung für die Entschlüsselung mehrerer PDFs in einem Stapelprozess?**
-   - Ja, Sie können eine Sammlung von PDF-Dateien durchlaufen und dieselbe Entschlüsselungslogik nacheinander anwenden.
-5. **Wie bewältige ich die Verarbeitung umfangreicher Dokumente effizient?**
-   - Erwägen Sie Parallelverarbeitungstechniken und optimieren Sie die Einstellungen Ihrer Java-Umgebung, um die Leistung zu verbessern.
+**Wie gehe ich mit falschen Passwörtern in meinem Code um?**  
+Implementieren Sie eine Ausnahmebehandlung rund um die `Document` Konstruktor zu verwalten `IncorrectPasswordException`.
+
+**Kann ich mit Aspose.PDF PDFs ohne Passwort entschlüsseln?**  
+Ja, sofern das PDF nicht verschlüsselt oder bereits zugänglich ist.
+
+**Was soll ich tun, wenn die Entschlüsselung aufgrund einer Dateibeschädigung fehlschlägt?**  
+Überprüfen Sie die Integrität Ihrer PDF-Dateien und stellen Sie sicher, dass sie nicht beschädigt sind, bevor Sie einen erneuten Entschlüsselungsversuch unternehmen.
+
+**Gibt es Unterstützung für die Entschlüsselung mehrerer PDFs in einem Stapelprozess?**  
+Ja, Sie können eine Sammlung von PDF-Dateien durchlaufen und dieselbe Entschlüsselungslogik nacheinander anwenden.
+
+**Wie bewältige ich die Verarbeitung umfangreicher Dokumente effizient?**  
+Erwägen Sie Parallelverarbeitungstechniken und optimieren Sie die Einstellungen Ihrer Java-Umgebung, um die Leistung zu verbessern.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

@@ -126,20 +126,20 @@ den här handledningen har du lärt dig hur du använder Aspose.PDF för .NET f�
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag krypterade PDF-filer?**
-   - Dekryptera med hjälp av `Document.Decrypt("password")` innan fälten bearbetas.
+**Hur hanterar jag krypterade PDF-filer?**  
+Dekryptera med hjälp av `Document.Decrypt("password")` innan fälten bearbetas.
 
-2. **Kan jag extrahera bilder från ett PDF-formulär?**
-   - Ja, använd `XImageCollection` inom dokumentobjektmodellen för att komma åt bilder.
+**Kan jag extrahera bilder från ett PDF-formulär?**  
+Ja, använd `XImageCollection` inom dokumentobjektmodellen för att komma åt bilder.
 
-3. **Vad händer om fältnamnet är felaktigt?**
-   - Se till att du använder rätt gemener och stavning enligt definitionen i din PDF.
+**Vad händer om fältnamnet är felaktigt?**  
+Se till att du använder rätt gemener och stavning enligt definitionen i din PDF.
 
-4. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Bearbeta sidor individuellt eller extrahera endast nödvändiga avsnitt när det är möjligt.
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Bearbeta sidor individuellt eller extrahera endast nödvändiga avsnitt när det är möjligt.
 
-5. **Kan jag använda Aspose.PDF för andra programmeringsspråk?**
-   - Ja, Aspose erbjuder bibliotek för Java, C++ och mer!
+**Kan jag använda Aspose.PDF för andra programmeringsspråk?**  
+Ja, Aspose erbjuder bibliotek för Java, C++ och mer!
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

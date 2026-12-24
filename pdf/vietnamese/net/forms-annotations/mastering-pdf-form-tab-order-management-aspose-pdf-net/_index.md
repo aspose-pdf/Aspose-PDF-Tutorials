@@ -178,14 +178,15 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách quản lý hiệu q
 Sẵn sàng đưa kỹ năng quản lý PDF của bạn lên một tầm cao mới? Hãy thử triển khai giải pháp này vào các dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Thứ tự tab trong biểu mẫu PDF là gì?**
-   Thứ tự tab đề cập đến trình tự truy cập các trường biểu mẫu khi người dùng điều hướng qua các trường đó bằng phím Tab.
 
-2. **Tôi có thể sử dụng Aspose.PDF cho .NET với các ngôn ngữ lập trình khác không?**
-   Aspose.PDF cung cấp chức năng tương tự trên nhiều nền tảng khác nhau, nhưng hướng dẫn này tập trung cụ thể vào môi trường C# và .NET.
+**Thứ tự tab trong biểu mẫu PDF là gì?**  
+Thứ tự tab đề cập đến trình tự truy cập các trường biểu mẫu khi người dùng điều hướng qua các trường đó bằng phím Tab.
 
-3. **Làm thế nào để khắc phục sự cố cài đặt thứ tự tab không lưu?**
-   Đảm bảo rằng tài liệu được lưu sau khi thiết lập thứ tự tab. Kiểm tra bất kỳ lỗi nào trong quá trình lưu hoặc xác nhận rằng bạn có quyền ghi vào thư mục đầu ra.
+**Tôi có thể sử dụng Aspose.PDF cho .NET với các ngôn ngữ lập trình khác không?**  
+Aspose.PDF cung cấp chức năng tương tự trên nhiều nền tảng khác nhau, nhưng hướng dẫn này tập trung cụ thể vào môi trường C# và .NET.
 
-4. **Aspose.PDF có miễn phí sử dụng không?**
-   Trong khi có phiên bản dùng thử miễn phí, chức năng đầy đủ yêu cầu phải mua giấy phép hoặc xin giấy phép tạm thời từ [Trang web của Aspose](https://purchase.aspose.com/).
+**Làm thế nào để khắc phục sự cố cài đặt thứ tự tab không lưu?**  
+Đảm bảo rằng tài liệu được lưu sau khi thiết lập thứ tự tab. Kiểm tra bất kỳ lỗi nào trong quá trình lưu hoặc xác nhận rằng bạn có quyền ghi vào thư mục đầu ra.
+
+**Aspose.PDF có miễn phí sử dụng không?**  
+Trong khi có phiên bản dùng thử miễn phí, chức năng đầy đủ yêu cầu phải mua giấy phép hoặc xin giấy phép tạm thời từ [Trang web của Aspose](https://purchase.aspose.com/).

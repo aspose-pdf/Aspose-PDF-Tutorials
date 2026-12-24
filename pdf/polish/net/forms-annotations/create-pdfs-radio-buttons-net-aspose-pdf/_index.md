@@ -195,20 +195,20 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj stworzyć własne inte
 
 ## Sekcja FAQ
 
-1. **Jak dodać więcej niż trzy opcje do pola przycisku radiowego?**
-   - Możesz dodać tyle opcji, ile potrzebujesz, tworząc dodatkowe `RadioButtonOptionField` wystąpienia i dodawanie ich do rodzica `RadioButtonField`.
+**Jak dodać więcej niż trzy opcje do pola przycisku radiowego?**  
+Możesz dodać tyle opcji, ile potrzebujesz, tworząc dodatkowe `RadioButtonOptionField` wystąpienia i dodawanie ich do rodzica `RadioButtonField`.
 
-2. **Czy mogę zmienić wygląd przycisków radiowych?**
-   - Tak, możesz dostosować kolory i szerokości obramowania, korzystając z właściwości takich jak `Characteristics.Border`.
+**Czy mogę zmienić wygląd przycisków radiowych?**  
+Tak, możesz dostosować kolory i szerokości obramowania, korzystając z właściwości takich jak `Characteristics.Border`.
 
-3. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
-   - Dostępna jest wersja próbna do celów ewaluacyjnych, jednak w celu uzyskania pełnej funkcjonalności należy zakupić licencję.
+**Czy korzystanie z Aspose.PDF jest bezpłatne?**  
+Dostępna jest wersja próbna do celów ewaluacyjnych, jednak w celu uzyskania pełnej funkcjonalności należy zakupić licencję.
 
-4. **Czy mogę zintegrować Aspose.PDF z innymi bibliotekami .NET?**
-   - Oczywiście! Aspose.PDF działa bezproblemowo z wieloma popularnymi bibliotekami .NET.
+**Czy mogę zintegrować Aspose.PDF z innymi bibliotekami .NET?**  
+Oczywiście! Aspose.PDF działa bezproblemowo z wieloma popularnymi bibliotekami .NET.
 
-5. **Co zrobić, jeśli pola formularza PDF nie wyświetlają się prawidłowo?**
-   - Sprawdź współrzędne i wymiary pól przycisków radiowych, aby upewnić się, że mieszczą się w granicach strony.
+**Co zrobić, jeśli pola formularza PDF nie wyświetlają się prawidłowo?**  
+Sprawdź współrzędne i wymiary pól przycisków radiowych, aby upewnić się, że mieszczą się w granicach strony.
 
 ## Zasoby
 

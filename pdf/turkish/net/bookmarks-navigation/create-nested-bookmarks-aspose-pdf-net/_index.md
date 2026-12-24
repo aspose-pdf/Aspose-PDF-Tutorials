@@ -164,20 +164,20 @@ Aspose.PDF'nin yeteneklerini daha fazla keşfetmek için, bunlara göz atmayı d
 
 ## SSS Bölümü
 
-1. **Kod kullanmadan PDF'te yer imleri oluşturabilir miyim?**
-   - Evet, birçok PDF düzenleyici GUI tabanlı yer imi oluşturma seçenekleri sunar, ancak kodlama otomasyon için daha fazla esneklik sunar.
+**Kod kullanmadan PDF'te yer imleri oluşturabilir miyim?**  
+Evet, birçok PDF düzenleyici GUI tabanlı yer imi oluşturma seçenekleri sunar, ancak kodlama otomasyon için daha fazla esneklik sunar.
 
-2. **Aspose.PDF ile büyük belgeleri nasıl verimli bir şekilde işleyebilirim?**
-   - Hafızayı korumak için belgeleri parçalar halinde işleyin ve nesneleri hemen elden çıkarın.
+**Aspose.PDF ile büyük belgeleri nasıl verimli bir şekilde işleyebilirim?**  
+Hafızayı korumak için belgeleri parçalar halinde işleyin ve nesneleri hemen elden çıkarın.
 
-3. **İç içe yer imleri kullanmanın faydaları nelerdir?**
-   - Özellikle karmaşık belgelerde gezinmeyi kolaylaştıran hiyerarşik bir yapı sunarlar.
+**İç içe yer imleri kullanmanın faydaları nelerdir?**  
+Özellikle karmaşık belgelerde gezinmeyi kolaylaştıran hiyerarşik bir yapı sunarlar.
 
-4. **Mevcut yer imlerini güncellemek mümkün mü?**
-   - Evet, yer imi özelliklerini (başlıklar ve hedefler gibi) programatik olarak değiştirebilirsiniz.
+**Mevcut yer imlerini güncellemek mümkün mü?**  
+Evet, yer imi özelliklerini (başlıklar ve hedefler gibi) programatik olarak değiştirebilirsiniz.
 
-5. **Yer imlerini başka bir formatta dışa aktarabilir miyim?**
-   - Aspose.PDF, PDF'leri yönetmeye odaklansa da, verilerin dışa aktarılması ek işleme veya araçlar gerektirebilir.
+**Yer imlerini başka bir formatta dışa aktarabilir miyim?**  
+Aspose.PDF, PDF'leri yönetmeye odaklansa da, verilerin dışa aktarılması ek işleme veya araçlar gerektirebilir.
 
 ## Kaynaklar
 

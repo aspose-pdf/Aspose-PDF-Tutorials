@@ -152,16 +152,20 @@ Aspose.PDF'in projeleriniz için sunduğu daha fazla işlevselliği keşfetmek v
 
 ## SSS Bölümü
 
-1. **PostScript dosyası nedir?**
-   - PS dosyası, bu formatı destekleyen yazıcılarda yüksek kaliteli belgelerin basımı için kullanılır.
-2. **Birden fazla sayfayı aynı anda dönüştürebilir miyim?**
-   - Evet, ayarla `printerSettings.Copies` işlemek istediğiniz sayfa sayısına kadar.
-3. **Yazıcımla uyumluluğu nasıl sağlayabilirim?**
-   - Belirtilen yazıcı sürücünüzün yüklü olduğundan ve işletim sisteminiz tarafından desteklendiğinden emin olun.
-4. **Dönüştürme sırasında hata alırsam ne olur?**
-   - Dosya yollarını, izinleri kontrol edin ve tüm bağımlılıkların doğru şekilde ayarlandığından emin olun.
-5. **Aspose.PDF'i kullanmak ücretsiz mi?**
-   - Test amaçlı ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Aspose web sitesi](https://releases.aspose.com/pdf/net/).
+**PostScript dosyası nedir?**  
+PS dosyası, bu formatı destekleyen yazıcılarda yüksek kaliteli belgelerin basımı için kullanılır.
+
+**Birden fazla sayfayı aynı anda dönüştürebilir miyim?**  
+Evet, ayarla `printerSettings.Copies` işlemek istediğiniz sayfa sayısına kadar.
+
+**Yazıcımla uyumluluğu nasıl sağlayabilirim?**  
+Belirtilen yazıcı sürücünüzün yüklü olduğundan ve işletim sisteminiz tarafından desteklendiğinden emin olun.
+
+**Dönüştürme sırasında hata alırsam ne olur?**  
+Dosya yollarını, izinleri kontrol edin ve tüm bağımlılıkların doğru şekilde ayarlandığından emin olun.
+
+**Aspose.PDF'i kullanmak ücretsiz mi?**  
+Test amaçlı ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Aspose web sitesi](https://releases.aspose.com/pdf/net/).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

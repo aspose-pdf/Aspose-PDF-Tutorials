@@ -145,16 +145,21 @@ Anda telah menguasai cara mengekstrak teks dari PDF per halaman menggunakan Aspo
 Siap untuk melangkah lebih jauh? Terapkan teknik ini pada proyek Anda berikutnya dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Bisakah saya mengekstrak teks dari PDF yang dilindungi kata sandi menggunakan Aspose.PDF?**
-   - Ya, Aspose.PDF mendukung pembukaan file yang dilindungi dengan memberikan kata sandi selama inisialisasi.
-2. **Apa yang harus saya lakukan jika suatu halaman tidak menghasilkan teks saat diekstraksi?**
-   - Verifikasi bahwa halaman tersebut berisi teks sesungguhnya dan bukan sekadar gambar atau konten yang dipindai.
-3. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses PDF berukuran besar?**
-   - Pertimbangkan untuk memecah dokumen menjadi bagian-bagian yang lebih kecil, mengoptimalkan penggunaan memori, dan memanfaatkan metode asinkron jika memungkinkan.
-4. **Apakah Aspose.PDF .NET cocok untuk tugas ekstraksi data bervolume tinggi?**
-   - Tentu saja! Dirancang untuk menangani operasi ekstensif dengan efisiensi dan skalabilitas.
-5. **Di mana saya dapat menemukan sumber daya atau dukungan tambahan jika diperlukan?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) dan [Forum Dukungan](https://forum.aspose.com/c/pdf/10) untuk panduan dan bantuan masyarakat.
+
+**Bisakah saya mengekstrak teks dari PDF yang dilindungi kata sandi menggunakan Aspose.PDF?**  
+Ya, Aspose.PDF mendukung pembukaan file yang dilindungi dengan memberikan kata sandi selama inisialisasi.
+
+**Apa yang harus saya lakukan jika suatu halaman tidak menghasilkan teks saat diekstraksi?**  
+Verifikasi bahwa halaman tersebut berisi teks sesungguhnya dan bukan sekadar gambar atau konten yang dipindai.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses PDF berukuran besar?**  
+Pertimbangkan untuk memecah dokumen menjadi bagian-bagian yang lebih kecil, mengoptimalkan penggunaan memori, dan memanfaatkan metode asinkron jika memungkinkan.
+
+**Apakah Aspose.PDF .NET cocok untuk tugas ekstraksi data bervolume tinggi?**  
+Tentu saja! Dirancang untuk menangani operasi ekstensif dengan efisiensi dan skalabilitas.
+
+**Di mana saya dapat menemukan sumber daya atau dukungan tambahan jika diperlukan?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) dan [Forum Dukungan](https://forum.aspose.com/c/pdf/10) untuk panduan dan bantuan masyarakat.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/)

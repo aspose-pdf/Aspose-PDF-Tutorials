@@ -140,20 +140,20 @@ Bu güçlü özellikleri uygulamaya başlamaya hazır mısınız? Hemen dalın v
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi NuGet Paket Yöneticisi veya .NET CLI aracılığıyla yükleyin.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Yukarıda açıklandığı gibi NuGet Paket Yöneticisi veya .NET CLI aracılığıyla yükleyin.
 
-2. **Metin parçalarının yazı tipi boyutunu dinamik olarak değiştirebilir miyim?**
-   - Evet, kullan `TextFragment.TextState.FontSize` farklı boyutları programlı olarak ayarlamak için.
+**Metin parçalarının yazı tipi boyutunu dinamik olarak değiştirebilir miyim?**  
+Evet, kullan `TextFragment.TextState.FontSize` farklı boyutları programlı olarak ayarlamak için.
 
-3. **Birden fazla sayfadan aynı anda içerik çıkarmak mümkün müdür?**
-   - Tekrarla `doc.Pages` ve uygula `GetNotifications()` her sayfa için ayrı ayrı.
+**Birden fazla sayfadan aynı anda içerik çıkarmak mümkün müdür?**  
+Tekrarla `doc.Pages` ve uygula `GetNotifications()` her sayfa için ayrı ayrı.
 
-4. **Belgem doğru şekilde kaydedilemezse ne yapmalıyım?**
-   - Dosya yollarını, izinleri kontrol edin ve Aspose.PDF kitaplığının güncel olduğundan emin olun.
+**Belgem doğru şekilde kaydedilemezse ne yapmalıyım?**  
+Dosya yollarını, izinleri kontrol edin ve Aspose.PDF kitaplığının güncel olduğundan emin olun.
 
-5. **Aspose.PDF şifreli PDF'leri işleyebilir mi?**
-   - Evet, ancak şifreleme seviyesine bağlı olarak bir şifre çözme anahtarı veya parola sağlamanız gerekebilir.
+**Aspose.PDF şifreli PDF'leri işleyebilir mi?**  
+Evet, ancak şifreleme seviyesine bağlı olarak bir şifre çözme anahtarı veya parola sağlamanız gerekebilir.
 
 ## Kaynaklar
 

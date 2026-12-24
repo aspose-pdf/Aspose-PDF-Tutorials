@@ -152,16 +152,21 @@ Bây giờ bạn đã biết cách sử dụng Aspose.PDF cho .NET để in các
 Khám phá các tính năng khác của Aspose.PDF, chẳng hạn như chỉnh sửa hoặc hợp nhất tài liệu, để nâng cao hơn nữa ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể in nhiều trang cùng một lúc không?**
-   Có, cấu hình nhiều bộ `PageSettings` Và `PrinterSettings`.
-2. **Nếu máy in của tôi không có trong danh sách thì sao?**
-   Kiểm tra danh sách máy in khả dụng của hệ thống và cập nhật `PrinterName` theo đó.
-3. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   Hãy cân nhắc việc chia chúng thành các tài liệu nhỏ hơn hoặc sử dụng các phương pháp tiết kiệm bộ nhớ của Aspose.PDF.
-4. **Sử dụng Aspose.PDF có mất phí không?**
-   Mặc dù có bản dùng thử miễn phí nhưng bạn cần phải mua giấy phép để sử dụng lâu dài.
-5. **Tôi có thể tùy chỉnh thêm bố cục bản in không?**
-   Có, hãy khám phá các cài đặt bổ sung trong `PageSettings` để căn lề, định hướng và nhiều thông tin khác.
+
+**Tôi có thể in nhiều trang cùng một lúc không?**  
+Có, cấu hình nhiều bộ `PageSettings` Và `PrinterSettings`.
+
+**Nếu máy in của tôi không có trong danh sách thì sao?**  
+Kiểm tra danh sách máy in khả dụng của hệ thống và cập nhật `PrinterName` theo đó.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Hãy cân nhắc việc chia chúng thành các tài liệu nhỏ hơn hoặc sử dụng các phương pháp tiết kiệm bộ nhớ của Aspose.PDF.
+
+**Sử dụng Aspose.PDF có mất phí không?**  
+Mặc dù có bản dùng thử miễn phí nhưng bạn cần phải mua giấy phép để sử dụng lâu dài.
+
+**Tôi có thể tùy chỉnh thêm bố cục bản in không?**  
+Có, hãy khám phá các cài đặt bổ sung trong `PageSettings` để căn lề, định hướng và nhiều thông tin khác.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

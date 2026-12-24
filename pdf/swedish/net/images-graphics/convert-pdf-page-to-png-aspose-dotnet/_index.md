@@ -143,16 +143,20 @@ Redo att komma igång? Implementera den här lösningen i din applikation idag!
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer under konvertering?**
-   - Bearbeta sidor individuellt och optimera minnesanvändningen genom att kassera objekt snabbt.
-2. **Kan jag konvertera flera PDF-filer samtidigt med Aspose.PDF?**
-   - Ja, iterera genom filsamlingar för att batchbearbeta konverteringar.
-3. **Vad händer om de utgående PNG-bilderna är för stora?**
-   - Minska DPI-inställningarna eller komprimera bildfiler efter konvertering för mindre storlekar.
-4. **Är det möjligt att välja sidor dynamiskt istället för ett fast index?**
-   - Absolut, gå igenom `document.Pages` och tillämpa villkor för att välja specifika sidor.
-5. **Hur felsöker jag filåtkomstfel?**
-   - Kontrollera filbehörigheterna och se till att sökvägarna är korrekt angivna i din kod.
+**Hur hanterar jag stora PDF-filer under konvertering?**  
+Bearbeta sidor individuellt och optimera minnesanvändningen genom att kassera objekt snabbt.
+
+**Kan jag konvertera flera PDF-filer samtidigt med Aspose.PDF?**  
+Ja, iterera genom filsamlingar för att batchbearbeta konverteringar.
+
+**Vad händer om de utgående PNG-bilderna är för stora?**  
+Minska DPI-inställningarna eller komprimera bildfiler efter konvertering för mindre storlekar.
+
+**Är det möjligt att välja sidor dynamiskt istället för ett fast index?**  
+Absolut, gå igenom `document.Pages` och tillämpa villkor för att välja specifika sidor.
+
+**Hur felsöker jag filåtkomstfel?**  
+Kontrollera filbehörigheterna och se till att sökvägarna är korrekt angivna i din kod.
 
 ## Resurser
 

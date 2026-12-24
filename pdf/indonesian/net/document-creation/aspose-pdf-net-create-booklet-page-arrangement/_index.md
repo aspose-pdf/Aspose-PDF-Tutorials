@@ -153,20 +153,20 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.PDF, pertimbangkan untuk mempel
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya.
 
-2. **Apakah mungkin untuk mengatur ulang halaman secara massal?**
-   - Tentu saja! `MakeBooklet` metode menangani beberapa set halaman secara efisien.
+**Apakah mungkin untuk mengatur ulang halaman secara massal?**  
+Tentu saja! `MakeBooklet` metode menangani beberapa set halaman secara efisien.
 
-3. **Format file apa yang didukung Aspose.PDF?**
-   - Selain PDF, ia mendukung format seperti DOCX dan XLSX untuk tujuan konversi.
+**Format file apa yang didukung Aspose.PDF?**  
+Selain PDF, ia mendukung format seperti DOCX dan XLSX untuk tujuan konversi.
 
-4. **Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**
-   - Optimalkan penggunaan memori dengan memproses dalam potongan yang lebih kecil jika perlu.
+**Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**  
+Optimalkan penggunaan memori dengan memproses dalam potongan yang lebih kecil jika perlu.
 
-5. **Bisakah saya menyesuaikan tampilan halaman?**
-   - Ya, Anda dapat menerapkan berbagai opsi pemformatan menggunakan API Aspose.PDF yang luas.
+**Bisakah saya menyesuaikan tampilan halaman?**  
+Ya, Anda dapat menerapkan berbagai opsi pemformatan menggunakan API Aspose.PDF yang luas.
 
 ## Sumber daya
 

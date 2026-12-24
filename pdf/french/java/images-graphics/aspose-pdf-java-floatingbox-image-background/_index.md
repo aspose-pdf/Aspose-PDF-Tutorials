@@ -127,20 +127,21 @@ Vous maîtrisez l'ajout d'une image en arrière-plan dans une FloatingBox PDF av
 Prêt à mettre ces compétences en pratique ? Essayez d'intégrer la solution à votre prochain projet !
 
 ## Section FAQ
-1. **À quoi sert Aspose.PDF pour Java ?**
-   - Il s'agit d'une bibliothèque permettant de créer, de modifier et de restituer des fichiers PDF par programmation avec Java.
 
-2. **Puis-je utiliser Aspose.PDF sans licence ?**
-   - Oui, mais la version d'essai présente des limites. Envisagez d'obtenir une licence temporaire ou complète pour bénéficier de toutes les fonctionnalités.
+**À quoi sert Aspose.PDF pour Java ?**  
+Il s'agit d'une bibliothèque permettant de créer, de modifier et de restituer des fichiers PDF par programmation avec Java.
 
-3. **Comment personnaliser davantage l'apparence de la FloatingBox ?**
-   - Explorez des propriétés supplémentaires comme `setPadding` et `setWidth` pour affiner votre design.
+**Puis-je utiliser Aspose.PDF sans licence ?**  
+Oui, mais la version d'essai présente des limites. Envisagez d'obtenir une licence temporaire ou complète pour bénéficier de toutes les fonctionnalités.
 
-4. **Quels sont les problèmes courants lors de la définition d’arrière-plans d’image dans les fichiers PDF ?**
-   - Des chemins de fichiers incorrects ou des formats non pris en charge peuvent entraîner des erreurs ; assurez-vous de la compatibilité avec Aspose.PDF.
+**Comment personnaliser davantage l'apparence de la FloatingBox ?**  
+Explorez des propriétés supplémentaires comme `setPadding` et `setWidth` pour affiner votre design.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF pour Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/java/) et [Page de téléchargements](https://releases.aspose.com/pdf/java/).
+**Quels sont les problèmes courants lors de la définition d’arrière-plans d’image dans les fichiers PDF ?**  
+Des chemins de fichiers incorrects ou des formats non pris en charge peuvent entraîner des erreurs ; assurez-vous de la compatibilité avec Aspose.PDF.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF pour Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/java/) et [Page de téléchargements](https://releases.aspose.com/pdf/java/).
 
 ## Ressources
 - **Documentation**: [Référence PDF Java Aspose](https://reference.aspose.com/pdf/java/)

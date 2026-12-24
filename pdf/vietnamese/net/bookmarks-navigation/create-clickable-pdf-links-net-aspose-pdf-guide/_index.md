@@ -160,20 +160,20 @@ Trong hướng dẫn này, bạn đã học cách cải thiện tài liệu PDF 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng NuGet Package Manager, CLI hoặc tải xuống trực tiếp từ [Trang tải xuống của Aspose](https://releases.aspose.com/pdf/net/).
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng NuGet Package Manager, CLI hoặc tải xuống trực tiếp từ [Trang tải xuống của Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **Tôi có thể thêm liên kết tới URL bên ngoài bằng Aspose.PDF không?**
-   - Có, cấu hình `LaunchAction` bằng URL thay vì đường dẫn tài liệu.
+**Tôi có thể thêm liên kết tới URL bên ngoài bằng Aspose.PDF không?**  
+Có, cấu hình `LaunchAction` bằng URL thay vì đường dẫn tài liệu.
 
-3. **Phải làm sao nếu liên kết của tôi không thể nhấp vào trong trình xem PDF?**
-   - Đảm bảo trình xem của bạn hỗ trợ các tính năng tương tác và chú thích được cấu hình chính xác.
+**Phải làm sao nếu liên kết của tôi không thể nhấp vào trong trình xem PDF?**  
+Đảm bảo trình xem của bạn hỗ trợ các tính năng tương tác và chú thích được cấu hình chính xác.
 
-4. **Có giới hạn số lượng liên kết tôi có thể thêm vào PDF không?**
-   - Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy thử nghiệm với số lượng liên kết lớn nếu cần.
+**Có giới hạn số lượng liên kết tôi có thể thêm vào PDF không?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy thử nghiệm với số lượng liên kết lớn nếu cần.
 
-5. **Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**
-   - Thực hiện theo các bước trong phần "Xin giấy phép" để xin giấy phép tạm thời hoặc giấy phép đầy đủ.
+**Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**  
+Thực hiện theo các bước trong phần "Xin giấy phép" để xin giấy phép tạm thời hoặc giấy phép đầy đủ.
 
 ## Tài nguyên
 

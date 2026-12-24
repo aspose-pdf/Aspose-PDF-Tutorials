@@ -134,16 +134,21 @@ Al trabajar con archivos PDF grandes o procesar muchos documentos, tenga en cuen
 ¿Listo para mejorar tus habilidades? ¡Consulta la documentación de Aspose.PDF para descubrir funcionalidades más avanzadas!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.PDF para .NET?**
-   - Es una biblioteca robusta para crear, modificar y extraer contenido de documentos PDF mediante programación.
-2. **¿Puedo extraer imágenes de todas las páginas a la vez?**
-   - Sí, itere sobre cada página y sus recursos para recuperar todas las imágenes.
-3. **¿Existe un límite en la cantidad de imágenes extraídas a la vez?**
-   - No existe un límite específico, pero considere el impacto en el rendimiento con archivos grandes o muchas extracciones.
-4. **¿Cómo manejo los archivos PDF cifrados?**
-   - Utilice las funciones de descifrado de Aspose.PDF antes de intentar extraer contenido de documentos protegidos.
-5. **¿Puede esto integrarse en aplicaciones existentes?**
-   - ¡Por supuesto! Aspose.PDF está diseñado para una integración perfecta en diversos entornos .NET.
+
+**¿Para qué se utiliza Aspose.PDF para .NET?**  
+Es una biblioteca robusta para crear, modificar y extraer contenido de documentos PDF mediante programación.
+
+**¿Puedo extraer imágenes de todas las páginas a la vez?**  
+Sí, itere sobre cada página y sus recursos para recuperar todas las imágenes.
+
+**¿Existe un límite en la cantidad de imágenes extraídas a la vez?**  
+No existe un límite específico, pero considere el impacto en el rendimiento con archivos grandes o muchas extracciones.
+
+**¿Cómo manejo los archivos PDF cifrados?**  
+Utilice las funciones de descifrado de Aspose.PDF antes de intentar extraer contenido de documentos protegidos.
+
+**¿Puede esto integrarse en aplicaciones existentes?**  
+¡Por supuesto! Aspose.PDF está diseñado para una integración perfecta en diversos entornos .NET.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

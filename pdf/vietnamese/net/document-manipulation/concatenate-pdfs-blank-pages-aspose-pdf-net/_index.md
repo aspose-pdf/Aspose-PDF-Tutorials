@@ -146,16 +146,20 @@ Việc ghép nối các tệp PDF với các trang trống bằng Aspose.PDF cho
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể dùng bản dùng thử miễn phí để có quyền truy cập đầy đủ tạm thời.
-2. **Yêu cầu hệ thống là gì?**
-   - .NET Framework 4.0 trở lên và các IDE tương thích như Visual Studio.
-3. **Tôi xử lý các ngoại lệ trong quá trình nối chuỗi như thế nào?**
-   - Triển khai các khối try-catch để quản lý hiệu quả các lỗi IOException tiềm ẩn.
-4. **Có thể thêm trang trống vào giữa bất kỳ tệp PDF nào không?**
-   - Có, bạn có thể chèn bao nhiêu trang trắng tùy ý vào giữa các tài liệu của mình.
-5. **Có giới hạn số lượng tệp PDF tôi có thể nối không?**
-   - Aspose.PDF không áp đặt giới hạn rõ ràng; tuy nhiên, hiệu suất có thể thay đổi tùy theo kích thước và số lượng tệp.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể dùng bản dùng thử miễn phí để có quyền truy cập đầy đủ tạm thời.
+
+**Yêu cầu hệ thống là gì?**  
+.NET Framework 4.0 trở lên và các IDE tương thích như Visual Studio.
+
+**Tôi xử lý các ngoại lệ trong quá trình nối chuỗi như thế nào?**  
+Triển khai các khối try-catch để quản lý hiệu quả các lỗi IOException tiềm ẩn.
+
+**Có thể thêm trang trống vào giữa bất kỳ tệp PDF nào không?**  
+Có, bạn có thể chèn bao nhiêu trang trắng tùy ý vào giữa các tài liệu của mình.
+
+**Có giới hạn số lượng tệp PDF tôi có thể nối không?**  
+Aspose.PDF không áp đặt giới hạn rõ ràng; tuy nhiên, hiệu suất có thể thay đổi tùy theo kích thước và số lượng tệp.
 
 ## Tài nguyên
 

@@ -155,20 +155,20 @@ Has aprendido a reorganizar páginas PDF con la función MakeNUp de Aspose.Pdf.N
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice el Administrador de paquetes NuGet o los comandos CLI de .NET como se describe en la sección de configuración.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice el Administrador de paquetes NuGet o los comandos CLI de .NET como se describe en la sección de configuración.
 
-2. **¿Para qué se utiliza el método MakeNUp?**
-   - Reorganiza las páginas PDF en un nuevo diseño basado en columnas y filas específicas.
+**¿Para qué se utiliza el método MakeNUp?**  
+Reorganiza las páginas PDF en un nuevo diseño basado en columnas y filas específicas.
 
-3. **¿Puedo cambiar el tamaño de las páginas dinámicamente usando Aspose.PDF?**
-   - Sí, mediante la configuración `PageSize` parámetros correspondientes en su código.
+**¿Puedo cambiar el tamaño de las páginas dinámicamente usando Aspose.PDF?**  
+Sí, mediante la configuración `PageSize` parámetros correspondientes en su código.
 
-4. **¿Existe un límite en la cantidad de páginas que puedo procesar a la vez?**
-   - Si bien no existe un límite estricto, el rendimiento puede variar según los recursos del sistema y el tamaño del documento.
+**¿Existe un límite en la cantidad de páginas que puedo procesar a la vez?**  
+Si bien no existe un límite estricto, el rendimiento puede variar según los recursos del sistema y el tamaño del documento.
 
-5. **¿Cómo manejo los errores durante la manipulación de PDF?**
-   - Implemente bloques try-catch alrededor de operaciones de archivos para un manejo robusto de errores.
+**¿Cómo manejo los errores durante la manipulación de PDF?**  
+Implemente bloques try-catch alrededor de operaciones de archivos para un manejo robusto de errores.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

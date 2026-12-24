@@ -135,20 +135,20 @@ Bereit, dies in die Tat umzusetzen? Versuchen Sie noch heute, die Lösung in Ihr
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Sie können es über NuGet installieren mit `dotnet add package Aspose.PDF` oder über den Paketmanager mit `Install-Package Aspose.PDF`.
+**Wie installiere ich Aspose.PDF für .NET?**  
+Sie können es über NuGet installieren mit `dotnet add package Aspose.PDF` oder über den Paketmanager mit `Install-Package Aspose.PDF`.
 
-2. **Was ist, wenn mein PDF nicht passwortgeschützt ist?**
-   - Der Code zeigt lediglich an, dass kein Kennwortschutz vorhanden ist und Sie fortfahren können, ohne die Kennwörter bestätigen zu müssen.
+**Was ist, wenn mein PDF nicht passwortgeschützt ist?**  
+Der Code zeigt lediglich an, dass kein Kennwortschutz vorhanden ist und Sie fortfahren können, ohne die Kennwörter bestätigen zu müssen.
 
-3. **Kann ich dies zur Stapelverarbeitung mehrerer Dateien verwenden?**
-   - Ja, ändern Sie das Skript, um ein Dateiverzeichnis zu durchlaufen und dieselbe Überprüfungslogik anzuwenden.
+**Kann ich dies zur Stapelverarbeitung mehrerer Dateien verwenden?**  
+Ja, ändern Sie das Skript, um ein Dateiverzeichnis zu durchlaufen und dieselbe Überprüfungslogik anzuwenden.
 
-4. **Was passiert, wenn ein falsches Passwort eingegeben wird?**
-   - Ein `InvalidPasswordException` wird abgefangen, sodass Sie es in Ihrer Anwendung elegant verarbeiten können.
+**Was passiert, wenn ein falsches Passwort eingegeben wird?**  
+Ein `InvalidPasswordException` wird abgefangen, sodass Sie es in Ihrer Anwendung elegant verarbeiten können.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.PDF für .NET?**
-   - Besuchen Sie die [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/) und entdecken Sie zusätzliche Funktionen.
+**Wo finde ich weitere Ressourcen zu Aspose.PDF für .NET?**  
+Besuchen Sie die [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/) und entdecken Sie zusätzliche Funktionen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

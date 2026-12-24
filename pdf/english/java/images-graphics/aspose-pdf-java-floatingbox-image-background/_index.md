@@ -132,20 +132,21 @@ You've mastered adding an image as a background in a PDF FloatingBox using Aspos
 Ready to apply these skills? Try implementing the solution in your next project!
 
 ## FAQ Section
-1. **What is Aspose.PDF for Java used for?**
-   - It's a library for creating, modifying, and rendering PDF files programmatically with Java.
 
-2. **Can I use Aspose.PDF without a license?**
-   - Yes, but the trial version has limitations. Consider obtaining a temporary or full license for complete functionality.
+**What is Aspose.PDF for Java used for?**  
+It's a library for creating, modifying, and rendering PDF files programmatically with Java.
 
-3. **How do I customize the FloatingBox's appearance further?**
-   - Explore additional properties like `setPadding` and `setWidth` to refine your design.
+**Can I use Aspose.PDF without a license?**  
+Yes, but the trial version has limitations. Consider obtaining a temporary or full license for complete functionality.
 
-4. **What are some common issues when setting image backgrounds in PDFs?**
-   - Incorrect file paths or unsupported formats can lead to errors; ensure compatibility with Aspose.PDF.
+**How do I customize the FloatingBox's appearance further?**  
+Explore additional properties like `setPadding` and `setWidth` to refine your design.
 
-5. **Where can I find more resources on using Aspose.PDF for Java?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/pdf/java/) and [Downloads Page](https://releases.aspose.com/pdf/java/).
+**What are some common issues when setting image backgrounds in PDFs?**  
+Incorrect file paths or unsupported formats can lead to errors; ensure compatibility with Aspose.PDF.
+
+**Where can I find more resources on using Aspose.PDF for Java?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/pdf/java/) and [Downloads Page](https://releases.aspose.com/pdf/java/).
 
 ## Resources
 - **Documentation**: [Aspose PDF Java Reference](https://reference.aspose.com/pdf/java/)

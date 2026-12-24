@@ -146,16 +146,20 @@ W tym samouczku opisano sposób eksportowania adnotacji PDF za pomocą **Aspose.
 
 ## Sekcja FAQ
 
-1. **Jakie formaty plików obsługuje Aspose.PDF w przypadku eksportu adnotacji?**
-   - Obsługuje między innymi formaty XFDF i FDF.
-2. **Czy mogę eksportować adnotacje ze wszystkich stron dokumentu PDF?**
-   - Tak, możesz określić zakres stron lub eksportować cały dokument, dostosowując parametry w `exportAnnotationsXfdf`.
-3. **Jakie typy adnotacji można eksportować za pomocą Aspose.PDF?**
-   - Obsługiwane są różne typy tekstu, podświetlanie i inne.
-4. **Jak radzić sobie z dużymi plikami PDF zawierającymi liczne adnotacje?**
-   - Przetwarzaj w mniejszych fragmentach i optymalizuj wykorzystanie zasobów, aby utrzymać wydajność.
-5. **Czy istnieje sposób na zautomatyzowanie procesu przetwarzania wsadowego wielu dokumentów?**
-   - Tak, można napisać skrypt procesu wykorzystujący możliwości obsługi plików Java do iterowania po katalogach plików PDF.
+**Jakie formaty plików obsługuje Aspose.PDF w przypadku eksportu adnotacji?**  
+Obsługuje między innymi formaty XFDF i FDF.
+
+**Czy mogę eksportować adnotacje ze wszystkich stron dokumentu PDF?**  
+Tak, możesz określić zakres stron lub eksportować cały dokument, dostosowując parametry w `exportAnnotationsXfdf`.
+
+**Jakie typy adnotacji można eksportować za pomocą Aspose.PDF?**  
+Obsługiwane są różne typy tekstu, podświetlanie i inne.
+
+**Jak radzić sobie z dużymi plikami PDF zawierającymi liczne adnotacje?**  
+Przetwarzaj w mniejszych fragmentach i optymalizuj wykorzystanie zasobów, aby utrzymać wydajność.
+
+**Czy istnieje sposób na zautomatyzowanie procesu przetwarzania wsadowego wielu dokumentów?**  
+Tak, można napisać skrypt procesu wykorzystujący możliwości obsługi plików Java do iterowania po katalogach plików PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

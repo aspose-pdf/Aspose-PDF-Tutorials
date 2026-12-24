@@ -142,16 +142,21 @@ Opanowałeś dodawanie spisu treści do plików PDF za pomocą Aspose.PDF dla .N
 Gotowy, aby to wypróbować? Przejdź do zasobów poniżej, aby uzyskać więcej informacji.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF .NET?**
-   - Kompleksowa biblioteka do manipulowania plikami PDF w aplikacjach .NET.
-2. **Czy mogę dodać spis treści do dokumentu wielostronicowego?**
-   - Tak, korzystając z tej instrukcji, możesz wstawić stronę spisu treści na początku dowolnego wielostronicowego dokumentu PDF.
-3. **Jak zarządzać uprawnieniami podczas zapisywania plików?**
-   - Upewnij się, że Twoja aplikacja ma dostęp do zapisu w katalogu wyjściowym określonym w kodzie.
-4. **Czy istnieje limit liczby nagłówków, które mogę dodać do spisu treści?**
-   - Nie, możesz dodać tyle nagłówków, ile potrzebujesz, choć w przypadku bardzo dużych dokumentów wydajność może się różnić.
-5. **Co zrobić, jeśli mój plik PDF jest chroniony hasłem?**
-   - Przed wprowadzeniem modyfikacji należy go najpierw odblokować, korzystając z funkcji deszyfrowania Aspose.PDF.
+
+**Czym jest Aspose.PDF .NET?**  
+Kompleksowa biblioteka do manipulowania plikami PDF w aplikacjach .NET.
+
+**Czy mogę dodać spis treści do dokumentu wielostronicowego?**  
+Tak, korzystając z tej instrukcji, możesz wstawić stronę spisu treści na początku dowolnego wielostronicowego dokumentu PDF.
+
+**Jak zarządzać uprawnieniami podczas zapisywania plików?**  
+Upewnij się, że Twoja aplikacja ma dostęp do zapisu w katalogu wyjściowym określonym w kodzie.
+
+**Czy istnieje limit liczby nagłówków, które mogę dodać do spisu treści?**  
+Nie, możesz dodać tyle nagłówków, ile potrzebujesz, choć w przypadku bardzo dużych dokumentów wydajność może się różnić.
+
+**Co zrobić, jeśli mój plik PDF jest chroniony hasłem?**  
+Przed wprowadzeniem modyfikacji należy go najpierw odblokować, korzystając z funkcji deszyfrowania Aspose.PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

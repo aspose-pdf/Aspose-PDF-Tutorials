@@ -135,16 +135,21 @@ PDF'de yer imleri oluşturmak belge gezinmesini ve kullanıcı deneyimini öneml
 Sonraki adımlar arasında ek PDF düzenleme yeteneklerinin araştırılması veya büyük belge kümeleri için yer imi oluşturmanın otomatikleştirilmesi yer alabilir.
 
 ## SSS Bölümü
-1. **Aspose.PDF'i kullanmaya nasıl başlayabilirim?**
-   - Öncelikle kütüphaneyi NuGet üzerinden yükleyip ücretsiz deneme lisansına kaydolun.
-2. **Yer imleri toplu olarak oluşturulabilir mi?**
-   - Evet, döngüleri kullanarak birden fazla belge üzerinde yineleme yapın veya girişleri programlı olarak yer imlerine ekleyin.
-3. **Ya PDF'im şifrelenmişse?**
-   - Şifrelenmiş dosyaları düzenlemeden önce işlemek için Aspose.PDF'nin şifre çözme yöntemlerini kullanın.
-4. **Büyük PDF'lerdeki performans sorunlarını nasıl çözebilirim?**
-   - Belleği etkili bir şekilde yöneterek ve çok büyük belgelerdeki yer imlerini sınırlayarak optimize edin.
-5. **Daha fazla destek veya dokümanı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
+
+**Aspose.PDF'i kullanmaya nasıl başlayabilirim?**  
+Öncelikle kütüphaneyi NuGet üzerinden yükleyip ücretsiz deneme lisansına kaydolun.
+
+**Yer imleri toplu olarak oluşturulabilir mi?**  
+Evet, döngüleri kullanarak birden fazla belge üzerinde yineleme yapın veya girişleri programlı olarak yer imlerine ekleyin.
+
+**Ya PDF'im şifrelenmişse?**  
+Şifrelenmiş dosyaları düzenlemeden önce işlemek için Aspose.PDF'nin şifre çözme yöntemlerini kullanın.
+
+**Büyük PDF'lerdeki performans sorunlarını nasıl çözebilirim?**  
+Belleği etkili bir şekilde yöneterek ve çok büyük belgelerdeki yer imlerini sınırlayarak optimize edin.
+
+**Daha fazla destek veya dokümanı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

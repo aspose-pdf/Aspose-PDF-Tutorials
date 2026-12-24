@@ -145,20 +145,20 @@ Esplora ulteriormente sperimentando diverse qualità d'immagine o integrando que
 
 ## Sezione FAQ
 
-1. **Come posso modificare la qualità dell'immagine in Aspose.PDF?**
-   - Utilizzo `setQuality(int)` sul tuo `ImageStamp` O `Stamp` oggetto con un valore compreso tra 0 (minimo) e 100 (massimo).
+**Come posso modificare la qualità dell'immagine in Aspose.PDF?**  
+Utilizzo `setQuality(int)` sul tuo `ImageStamp` O `Stamp` oggetto con un valore compreso tra 0 (minimo) e 100 (massimo).
 
-2. **Posso applicare più timbri a una singola pagina PDF?**
-   - Sì, puoi aggiungere più francobolli utilizzando gli stessi metodi illustrati.
+**Posso applicare più timbri a una singola pagina PDF?**  
+Sì, puoi aggiungere più francobolli utilizzando gli stessi metodi illustrati.
 
-3. **Cosa succede se la qualità dell'immagine non cambia dopo aver applicato il timbro?**
-   - Assicurare il `setQuality()` viene chiamato prima di aggiungere il timbro al documento.
+**Cosa succede se la qualità dell'immagine non cambia dopo aver applicato il timbro?**  
+Assicurare il `setQuality()` viene chiamato prima di aggiungere il timbro al documento.
 
-4. **C'è differenza tra gli approcci DOM e Facades in termini di prestazioni?**
-   - Entrambi sono efficienti, ma la scelta dipende dai requisiti specifici del progetto e dalla familiarità con l'API di Aspose.PDF.
+**C'è differenza tra gli approcci DOM e Facades in termini di prestazioni?**  
+Entrambi sono efficienti, ma la scelta dipende dai requisiti specifici del progetto e dalla familiarità con l'API di Aspose.PDF.
 
-5. **Dove posso trovare altre risorse su Aspose.PDF Java?**
-   - Visita il [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/) per guide ed esempi completi.
+**Dove posso trovare altre risorse su Aspose.PDF Java?**  
+Visita il [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione**: [Aspose.PDF per la documentazione Java](https://reference.aspose.com/pdf/java/)

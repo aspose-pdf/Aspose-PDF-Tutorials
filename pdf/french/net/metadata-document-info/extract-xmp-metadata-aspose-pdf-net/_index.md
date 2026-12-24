@@ -175,20 +175,20 @@ Prêt à mettre vos nouvelles connaissances en pratique ? Explorez la documenta
 
 ## Section FAQ
 
-1. **Que sont les métadonnées XMP et pourquoi sont-elles importantes ?**
-   - XMP (eXtensible Metadata Platform) fournit des métadonnées standardisées pour les documents numériques. Elle est essentielle à la gestion des propriétés des documents, comme la paternité et les dates de création.
+**Que sont les métadonnées XMP et pourquoi sont-elles importantes ?**  
+XMP (eXtensible Metadata Platform) fournit des métadonnées standardisées pour les documents numériques. Elle est essentielle à la gestion des propriétés des documents, comme la paternité et les dates de création.
 
-2. **Puis-je modifier les métadonnées XMP existantes à l'aide d'Aspose.PDF ?**
-   - Oui, Aspose.PDF permet non seulement l'extraction mais également la modification des métadonnées XMP dans les fichiers PDF.
+**Puis-je modifier les métadonnées XMP existantes à l'aide d'Aspose.PDF ?**  
+Oui, Aspose.PDF permet non seulement l'extraction mais également la modification des métadonnées XMP dans les fichiers PDF.
 
-3. **Existe-t-il une limite à la taille ou au type de fichiers PDF que je peux traiter avec Aspose.PDF ?**
-   - Bien qu'Aspose.PDF prenne en charge une large gamme de fichiers PDF, les performances peuvent varier en fonction de la complexité du fichier et des ressources système.
+**Existe-t-il une limite à la taille ou au type de fichiers PDF que je peux traiter avec Aspose.PDF ?**  
+Bien qu'Aspose.PDF prenne en charge une large gamme de fichiers PDF, les performances peuvent varier en fonction de la complexité du fichier et des ressources système.
 
-4. **Comment résoudre les problèmes lorsque l’extraction des métadonnées échoue ?**
-   - Assurez-vous que votre PDF contient des données XMP. Vérifiez que la bibliothèque est correctement installée et que les chemins d'accès aux fichiers sont corrects.
+**Comment résoudre les problèmes lorsque l’extraction des métadonnées échoue ?**  
+Assurez-vous que votre PDF contient des données XMP. Vérifiez que la bibliothèque est correctement installée et que les chemins d'accès aux fichiers sont corrects.
 
-5. **Aspose.PDF peut-il gérer des fichiers PDF cryptés pour l'extraction de métadonnées ?**
-   - Oui, à condition que vous disposiez des clés de décryptage ou des mots de passe nécessaires.
+**Aspose.PDF peut-il gérer des fichiers PDF cryptés pour l'extraction de métadonnées ?**  
+Oui, à condition que vous disposiez des clés de décryptage ou des mots de passe nécessaires.
 
 ## Ressources
 

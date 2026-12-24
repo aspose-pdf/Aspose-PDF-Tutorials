@@ -150,20 +150,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp
 
-1. **PDF/X-4 là gì?**
-   - Đây là định dạng chuẩn cho việc in ấn chất lượng cao, hỗ trợ quản lý độ trong suốt và màu sắc.
+**PDF/X-4 là gì?**  
+Đây là định dạng chuẩn cho việc in ấn chất lượng cao, hỗ trợ quản lý độ trong suốt và màu sắc.
 
-2. **Tôi có thể sử dụng Aspose.PDF mà không cần mua ngay không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua ngay không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá các tính năng của nó.
 
-3. **Việc chuyển đổi sang PDF/X-4 có ảnh hưởng đến nội dung tài liệu gốc không?**
-   - Quá trình chuyển đổi đảm bảo tính tuân thủ nhưng có thể thay đổi các yếu tố không được hỗ trợ để tương thích.
+**Việc chuyển đổi sang PDF/X-4 có ảnh hưởng đến nội dung tài liệu gốc không?**  
+Quá trình chuyển đổi đảm bảo tính tuân thủ nhưng có thể thay đổi các yếu tố không được hỗ trợ để tương thích.
 
-4. **Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**
-   - Kiểm tra hồ sơ ICC của bạn và đảm bảo rằng mọi phụ thuộc đều được thiết lập chính xác.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi?**  
+Kiểm tra hồ sơ ICC của bạn và đảm bảo rằng mọi phụ thuộc đều được thiết lập chính xác.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi chuyển đổi các tài liệu lớn?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc chia nhỏ các nhiệm vụ thành các phần nhỏ hơn, dễ quản lý hơn.
+**Làm thế nào để tối ưu hóa hiệu suất khi chuyển đổi các tài liệu lớn?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc chia nhỏ các nhiệm vụ thành các phần nhỏ hơn, dễ quản lý hơn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -144,20 +144,20 @@ Membuat PDF dengan margin halaman khusus dan menggambar garis merupakan fitur he
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka lengkap yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka lengkap yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
 
-2. **Dapatkah saya mengatur margin yang berbeda untuk setiap halaman?**
-   - Ya, Anda dapat menyesuaikan `Margin` properti secara individual untuk setiap halaman dalam dokumen Anda.
+**Dapatkah saya mengatur margin yang berbeda untuk setiap halaman?**  
+Ya, Anda dapat menyesuaikan `Margin` properti secara individual untuk setiap halaman dalam dokumen Anda.
 
-3. **Bagaimana cara memastikan garis saya terlihat pada latar belakang?**
-   - Atur warna garis ke warna kontras menggunakan `Color` milik `Line` obyek.
+**Bagaimana cara memastikan garis saya terlihat pada latar belakang?**  
+Atur warna garis ke warna kontras menggunakan `Color` milik `Line` obyek.
 
-4. **Apakah Aspose.PDF gratis untuk digunakan?**
-   - Anda dapat menggunakannya dengan lisensi sementara atau membeli versi lengkap untuk fitur dan dukungan yang diperluas.
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Anda dapat menggunakannya dengan lisensi sementara atau membeli versi lengkap untuk fitur dan dukungan yang diperluas.
 
-5. **Bisakah saya menggambar bentuk lain selain garis?**
-   - Tentu saja, Aspose.PDF mendukung berbagai bentuk seperti persegi panjang, elips, dan poligon.
+**Bisakah saya menggambar bentuk lain selain garis?**  
+Tentu saja, Aspose.PDF mendukung berbagai bentuk seperti persegi panjang, elips, dan poligon.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

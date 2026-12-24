@@ -127,16 +127,21 @@ Wanneer u met PDF's werkt, vooral de grote, dient u rekening te houden met de vo
 beschikt nu over een solide basis voor het gebruik van Aspose.PDF voor Java om PDF-velden te bewerken. Deze krachtige bibliotheek vereenvoudigt complexe taken en is daarmee een uitstekende keuze voor programmatisch PDF-documentbeheer. Ontdek verdere functionaliteiten zoals documentconversie of integratie van digitale handtekeningen terwijl u verdergaat met Aspose.PDF voor Java.
 
 ## FAQ-sectie
-1. **Hoe kan ik meerdere tekstvakvelden tegelijk verwerken?**
-   - Loop door de `getFields()` lijst, elk naar `TextBoxField` indien nodig.
-2. **Wat als mijn PDF geen veld heeft met de opgegeven naam?**
-   - Zorg ervoor dat de veldnaam exact overeenkomt, anders ontvangt u een `null`Implementeer foutverwerking om dergelijke gevallen op een elegante manier te beheren.
-3. **Kan ik Aspose.PDF voor Java gebruiken in commerciële toepassingen?**
-   - Ja, na aanschaf van een licentie van Aspose. Een tijdelijke proefversie kan tijdens de ontwikkeling worden gebruikt.
-4. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Overweeg het gebruik van de streaming-API's van Aspose om documenten te verwerken zonder ze volledig in het geheugen te laden.
-5. **Wordt er ondersteuning geboden voor andere typen formuliervelden, zoals selectievakjes of keuzerondjes?**
-   - Ja, er bestaan vergelijkbare klassen voor verschillende veldtypen (`CheckBoxField`, `RadioButtonField`), waardoor u deze ook kunt bewerken.
+
+**Hoe kan ik meerdere tekstvakvelden tegelijk verwerken?**  
+Loop door de `getFields()` lijst, elk naar `TextBoxField` indien nodig.
+
+**Wat als mijn PDF geen veld heeft met de opgegeven naam?**  
+Zorg ervoor dat de veldnaam exact overeenkomt, anders ontvangt u een `null`Implementeer foutverwerking om dergelijke gevallen op een elegante manier te beheren.
+
+**Kan ik Aspose.PDF voor Java gebruiken in commerciële toepassingen?**  
+Ja, na aanschaf van een licentie van Aspose. Een tijdelijke proefversie kan tijdens de ontwikkeling worden gebruikt.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Overweeg het gebruik van de streaming-API's van Aspose om documenten te verwerken zonder ze volledig in het geheugen te laden.
+
+**Wordt er ondersteuning geboden voor andere typen formuliervelden, zoals selectievakjes of keuzerondjes?**  
+Ja, er bestaan vergelijkbare klassen voor verschillende veldtypen (`CheckBoxField`, `RadioButtonField`), waardoor u deze ook kunt bewerken.
 
 ## Bronnen
 Voor meer gedetailleerde informatie en verdere assistentie:

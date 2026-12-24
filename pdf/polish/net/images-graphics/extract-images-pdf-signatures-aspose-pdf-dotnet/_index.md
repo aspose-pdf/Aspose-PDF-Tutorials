@@ -144,20 +144,20 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Zacznij eksperymento
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Biblioteka przeznaczona do tworzenia, przetwarzania i wyodrębniania danych z plików PDF.
+**Czym jest Aspose.PDF dla .NET?**  
+Biblioteka przeznaczona do tworzenia, przetwarzania i wyodrębniania danych z plików PDF.
 
-2. **Czy mogę wyodrębnić obrazy ze wszystkich typów podpisów PDF?**
-   - Metoda ta działa w przypadku podpisów cyfrowych zawierających osadzone obrazy.
+**Czy mogę wyodrębnić obrazy ze wszystkich typów podpisów PDF?**  
+Metoda ta działa w przypadku podpisów cyfrowych zawierających osadzone obrazy.
 
-3. **Czy do korzystania z Aspose.PDF na platformie .NET wymagana jest licencja?**
-   - Tak, ale możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej.
+**Czy do korzystania z Aspose.PDF na platformie .NET wymagana jest licencja?**  
+Tak, ale możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej.
 
-4. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Wdrażaj odpowiednie zarządzanie zasobami i przetwarzaj tylko niezbędne części dokumentu.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Wdrażaj odpowiednie zarządzanie zasobami i przetwarzaj tylko niezbędne części dokumentu.
 
-5. **Czy tę metodę można zintegrować z istniejącymi systemami?**
-   - Oczywiście! Jest zaprojektowany tak, aby bezproblemowo pasował do większości aplikacji .NET.
+**Czy tę metodę można zintegrować z istniejącymi systemami?**  
+Oczywiście! Jest zaprojektowany tak, aby bezproblemowo pasował do większości aplikacji .NET.
 
 ## Zasoby
 

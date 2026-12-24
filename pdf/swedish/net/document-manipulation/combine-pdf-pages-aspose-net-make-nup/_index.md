@@ -155,20 +155,20 @@ Redo att prova det? Börja med att ladda ner en gratis testversion av Aspose.PDF
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd NuGet Package Manager- eller .NET CLI-kommandona enligt beskrivningen i installationsavsnittet.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd NuGet Package Manager- eller .NET CLI-kommandona enligt beskrivningen i installationsavsnittet.
 
-2. **Vad används MakeNUp-metoden till?**
-   - Den omorganiserar PDF-sidor till en ny layout baserat på angivna kolumner och rader.
+**Vad används MakeNUp-metoden till?**  
+Den omorganiserar PDF-sidor till en ny layout baserat på angivna kolumner och rader.
 
-3. **Kan jag ändra sidstorlekar dynamiskt med Aspose.PDF?**
-   - Ja, genom att ställa in `PageSize` parametrar i enlighet därmed i din kod.
+**Kan jag ändra sidstorlekar dynamiskt med Aspose.PDF?**  
+Ja, genom att ställa in `PageSize` parametrar i enlighet därmed i din kod.
 
-4. **Finns det en gräns för hur många sidor jag kan bearbeta samtidigt?**
-   - Även om det inte finns någon strikt gräns kan prestandan variera beroende på systemresurser och dokumentstorlek.
+**Finns det en gräns för hur många sidor jag kan bearbeta samtidigt?**  
+Även om det inte finns någon strikt gräns kan prestandan variera beroende på systemresurser och dokumentstorlek.
 
-5. **Hur hanterar jag fel vid PDF-behandling?**
-   - Implementera try-catch-block runt filoperationer för robust felhantering.
+**Hur hanterar jag fel vid PDF-behandling?**  
+Implementera try-catch-block runt filoperationer för robust felhantering.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

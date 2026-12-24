@@ -160,16 +160,21 @@ I den här guiden har du lärt dig hur du effektivt redigerar PDF-sidor med Aspo
 Nästa steg kan innefatta att automatisera bortredigeringsprocesser i större system eller integrera PDF-hanteringsfunktioner i webbapplikationer.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF .NET?**
-   - Ett kraftfullt bibliotek för att manipulera PDF-dokument i .NET-applikationer, med omfattande funktioner inklusive borttagning.
-2. **Hur får jag en tillfällig licens för Aspose.PDF?**
-   - Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att begära en kostnadsfri tillfällig licens för utvärderingsändamål.
-3. **Kan jag använda Aspose.PDF med andra programmeringsspråk?**
-   - Ja, Aspose erbjuder PDF-bibliotek för olika språk, inklusive Java, C++ och mer.
-4. **Vilka är några vanliga problem vid redigering av PDF-filer?**
-   - Vanliga problem inkluderar felaktig placering av annoteringar eller färgavvikelser – kontrollera alltid koordinater och visuella inställningar.
-5. **Hur optimerar jag prestandan vid bearbetning av stora PDF-filer?**
-   - Implementera effektiva minneshanteringsmetoder och överväg att dela upp dokument i mindre avsnitt för parallell bearbetning.
+
+**Vad är Aspose.PDF .NET?**  
+Ett kraftfullt bibliotek för att manipulera PDF-dokument i .NET-applikationer, med omfattande funktioner inklusive borttagning.
+
+**Hur får jag en tillfällig licens för Aspose.PDF?**  
+Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att begära en kostnadsfri tillfällig licens för utvärderingsändamål.
+
+**Kan jag använda Aspose.PDF med andra programmeringsspråk?**  
+Ja, Aspose erbjuder PDF-bibliotek för olika språk, inklusive Java, C++ och mer.
+
+**Vilka är några vanliga problem vid redigering av PDF-filer?**  
+Vanliga problem inkluderar felaktig placering av annoteringar eller färgavvikelser – kontrollera alltid koordinater och visuella inställningar.
+
+**Hur optimerar jag prestandan vid bearbetning av stora PDF-filer?**  
+Implementera effektiva minneshanteringsmetoder och överväg att dela upp dokument i mindre avsnitt för parallell bearbetning.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

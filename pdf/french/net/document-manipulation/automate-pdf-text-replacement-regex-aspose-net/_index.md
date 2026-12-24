@@ -148,16 +148,21 @@ Félicitations ! Vous avez appris à automatiser le remplacement de texte dans 
 Prêt à améliorer vos compétences en manipulation de PDF ? Mettez en pratique ce que vous avez appris aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une expression régulière et pourquoi l'utiliser dans le remplacement de texte PDF ?**
-   - Les expressions régulières (regex) sont des modèles utilisés pour rechercher des combinaisons de caractères dans des chaînes de caractères. Elles permettent des recherches de texte flexibles et puissantes dans les documents.
-2. **Puis-je remplacer du texte sur toutes les pages du document ?**
-   - Oui, en itérant à travers `pdfDocument.Pages` et en appliquant votre absorbeur sur chaque page.
-3. **Comment gérer les PDF avec plusieurs polices ou styles ?**
-   - Personnalisez les paramètres de texte pour chaque fragment selon vos besoins à l'aide de `TextState`.
-4. **Que faire si mon modèle regex ne correspond à rien dans le document ?**
-   - Assurez-vous que votre modèle est correctement défini et correspond au texte souhaité. Les outils de débogage peuvent vous aider à visualiser les correspondances.
-5. **Existe-t-il des limites au remplacement de texte par Aspose.PDF pour .NET ?**
-   - Bien que puissants, certains scénarios (comme les mises en page complexes) peuvent nécessiter une manipulation ou des ajustements supplémentaires.
+
+**Qu'est-ce qu'une expression régulière et pourquoi l'utiliser dans le remplacement de texte PDF ?**  
+Les expressions régulières (regex) sont des modèles utilisés pour rechercher des combinaisons de caractères dans des chaînes de caractères. Elles permettent des recherches de texte flexibles et puissantes dans les documents.
+
+**Puis-je remplacer du texte sur toutes les pages du document ?**  
+Oui, en itérant à travers `pdfDocument.Pages` et en appliquant votre absorbeur sur chaque page.
+
+**Comment gérer les PDF avec plusieurs polices ou styles ?**  
+Personnalisez les paramètres de texte pour chaque fragment selon vos besoins à l'aide de `TextState`.
+
+**Que faire si mon modèle regex ne correspond à rien dans le document ?**  
+Assurez-vous que votre modèle est correctement défini et correspond au texte souhaité. Les outils de débogage peuvent vous aider à visualiser les correspondances.
+
+**Existe-t-il des limites au remplacement de texte par Aspose.PDF pour .NET ?**  
+Bien que puissants, certains scénarios (comme les mises en page complexes) peuvent nécessiter une manipulation ou des ajustements supplémentaires.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -162,20 +162,20 @@ Redo att anta nästa utmaning? Försök att optimera en PDF idag och se skillnad
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Använd NuGet Package Manager, .NET CLI eller ladda ner direkt från [Aspose webbplats](https://releases.aspose.com/pdf/net/).
+**Hur installerar jag Aspose.PDF för .NET?**  
+Använd NuGet Package Manager, .NET CLI eller ladda ner direkt från [Aspose webbplats](https://releases.aspose.com/pdf/net/).
 
-2. **Vad är en funktion för återanvändbart sidinnehåll?**
-   - Det gör att PDF-filer kan lagra upprepade element över flera sidor på en plats, vilket minskar filstorleken.
+**Vad är en funktion för återanvändbart sidinnehåll?**  
+Det gör att PDF-filer kan lagra upprepade element över flera sidor på en plats, vilket minskar filstorleken.
 
-3. **Kan jag använda Aspose.PDF för .NET utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod eller en tillfällig licens för tillfällig åtkomst till alla funktioner.
+**Kan jag använda Aspose.PDF för .NET utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller en tillfällig licens för tillfällig åtkomst till alla funktioner.
 
-4. **Vilka är fördelarna med att optimera PDF-filer?**
-   - Minskade lagringskrav, snabbare laddningstider och förbättrade delningsmöjligheter.
+**Vilka är fördelarna med att optimera PDF-filer?**  
+Minskade lagringskrav, snabbare laddningstider och förbättrade delningsmöjligheter.
 
-5. **Hur ansöker jag om en licens i Aspose.PDF?**
-   - Använda `SetLicense` metod med din licensfils sökväg för att låsa upp alla funktioner.
+**Hur ansöker jag om en licens i Aspose.PDF?**  
+Använda `SetLicense` metod med din licensfils sökväg för att låsa upp alla funktioner.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF för .NET-dokumentation](https://reference.aspose.com/pdf/net/)

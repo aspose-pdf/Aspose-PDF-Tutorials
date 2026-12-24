@@ -126,20 +126,20 @@ Utforska andra funktioner i Aspose.PDF, som att sammanfoga PDF-filer eller lägg
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att hantera stora PDF-filer?**
-   Använd strömmar för att bearbeta dem utan att ladda hela filen i minnet.
+**Vilket är det bästa sättet att hantera stora PDF-filer?**  
+Använd strömmar för att bearbeta dem utan att ladda hela filen i minnet.
 
-2. **Kan jag extrahera sidor som inte är i följd?**
-   Ja, ange alla sidnummer i arrayen för extrahering.
+**Kan jag extrahera sidor som inte är i följd?**  
+Ja, ange alla sidnummer i arrayen för extrahering.
 
-3. **Är Aspose.PDF gratis att använda?**
-   Det finns en gratis provperiod tillgänglig; du kan köpa en licens för fullständig åtkomst.
+**Är Aspose.PDF gratis att använda?**  
+Det finns en gratis provperiod tillgänglig; du kan köpa en licens för fullständig åtkomst.
 
-4. **Hur hanterar jag undantag under filoperationer?**
-   Använd try-catch-block för att hantera IOExceptions eller andra potentiella fel.
+**Hur hanterar jag undantag under filoperationer?**  
+Använd try-catch-block för att hantera IOExceptions eller andra potentiella fel.
 
-5. **Vad är skillnaden mellan tillfälliga och permanenta licenser?**
-   En tillfällig licens låter dig utvärdera funktioner, medan en köpt licens ger långsiktig användning.
+**Vad är skillnaden mellan tillfälliga och permanenta licenser?**  
+En tillfällig licens låter dig utvärdera funktioner, medan en köpt licens ger långsiktig användning.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF för .NET-dokumentation](https://reference.aspose.com/pdf/net/)

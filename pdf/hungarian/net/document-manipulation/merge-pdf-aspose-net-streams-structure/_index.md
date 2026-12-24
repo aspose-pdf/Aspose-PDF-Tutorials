@@ -175,11 +175,11 @@ Ebben az oktatóanyagban megtanultad, hogyan egyesíthetsz PDF fájlokat bemenet
 
 ## GYIK szekció
 
-1. **Mi a PDF-ek logikai szerkezetének megőrzésének elsődleges célja?**
-   - Biztosítja az akadálymentességet és karbantartja a metaadatokat, ami kulcsfontosságú a képernyőolvasók által használt címkézett dokumentumok esetében.
+**Mi a PDF-ek logikai szerkezetének megőrzésének elsődleges célja?**  
+Biztosítja az akadálymentességet és karbantartja a metaadatokat, ami kulcsfontosságú a képernyőolvasók által használt címkézett dokumentumok esetében.
 
-2. **Összefűzhetek egyszerre kettőnél több PDF fájlt az Aspose.PDF segítségével?**
-   - Igen, átadhatsz egy streamekből álló tömböt a `Concatenate` módszer több PDF fájl egyidejű egyesítésére.
+**Összefűzhetek egyszerre kettőnél több PDF fájlt az Aspose.PDF segítségével?**  
+Igen, átadhatsz egy streamekből álló tömböt a `Concatenate` módszer több PDF fájl egyidejű egyesítésére.
 
-3. **Mit tegyek, ha hibákat tapasztalok az összefűzés során?**
-   - Győződjön meg arról, hogy a bemeneti fájlok nem sérültek, és hogy minden fájlútvonal helyesen van megadva.
+**Mit tegyek, ha hibákat tapasztalok az összefűzés során?**  
+Győződjön meg arról, hogy a bemeneti fájlok nem sérültek, és hogy minden fájlútvonal helyesen van megadva.

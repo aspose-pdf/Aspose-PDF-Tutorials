@@ -151,16 +151,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak wykorzystać Asp
 - Spróbuj zastosować te techniki we własnych projektach i zobacz, jak mogą usprawnić procesy zarządzania dokumentacją.
 
 ## Sekcja FAQ
-1. **Czym jest stempel obrazkowy?**
-   - Pieczątka obrazkowa to element graficzny dodawany do plików PDF, często stosowany w postaci logo lub znaków wodnych.
-2. **Czy mogę dodać wiele znaczków na tej samej stronie?**
-   - Tak, możesz powtórzyć proces dodawania `ImageStamp` obiekty do dowolnej liczby stron.
-3. **Jak obrócić stempel graficzny?**
-   - Użyj `Rotate` właściwość umożliwiająca ustawienie różnych kątów, np. 90, 180 lub 270 stopni.
-4. **Czy można dostosować krycie znaczka?**
-   - Zdecydowanie. `Opacity` Właściwość ta może przyjmować wartości od 0 (całkowicie przezroczysty) do 1 (całkowicie nieprzezroczysty).
-5. **Gdzie mogę pobrać bibliotekę Aspose.PDF?**
-   - Pobierz go za pomocą NuGet, jak opisano wcześniej, lub odwiedź [Strona pobierania Aspose](https://releases.aspose.com/pdf/net/).
+
+**Czym jest stempel obrazkowy?**  
+Pieczątka obrazkowa to element graficzny dodawany do plików PDF, często stosowany w postaci logo lub znaków wodnych.
+
+**Czy mogę dodać wiele znaczków na tej samej stronie?**  
+Tak, możesz powtórzyć proces dodawania `ImageStamp` obiekty do dowolnej liczby stron.
+
+**Jak obrócić stempel graficzny?**  
+Użyj `Rotate` właściwość umożliwiająca ustawienie różnych kątów, np. 90, 180 lub 270 stopni.
+
+**Czy można dostosować krycie znaczka?**  
+Zdecydowanie. `Opacity` Właściwość ta może przyjmować wartości od 0 (całkowicie przezroczysty) do 1 (całkowicie nieprzezroczysty).
+
+**Gdzie mogę pobrać bibliotekę Aspose.PDF?**  
+Pobierz go za pomocą NuGet, jak opisano wcześniej, lub odwiedź [Strona pobierania Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

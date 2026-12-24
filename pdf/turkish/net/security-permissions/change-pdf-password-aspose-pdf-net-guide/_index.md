@@ -155,20 +155,20 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı öneririz. Daha fazla
 
 ## SSS Bölümü
 
-1. **PDF şifrelerini değiştirmenin temel amacı nedir?**
-   - Belge güvenliğinin artırılması ve erişimin kontrol altına alınması.
+**PDF şifrelerini değiştirmenin temel amacı nedir?**  
+Belge güvenliğinin artırılması ve erişimin kontrol altına alınması.
 
-2. **Hem kullanıcı hem de sahip şifrelerini aynı anda değiştirebilir miyim?**
-   - Evet, her ikisini de kullanarak güncelleyebilirsiniz `ChangePasswords` yöntem.
+**Hem kullanıcı hem de sahip şifrelerini aynı anda değiştirebilir miyim?**  
+Evet, her ikisini de kullanarak güncelleyebilirsiniz `ChangePasswords` yöntem.
 
-3. **Yanlış şifre hatalarıyla nasıl başa çıkabilirim?**
-   - PDF dosyasını açmak için kullanılan mevcut sahip şifresini iki kez kontrol edin.
+**Yanlış şifre hatalarıyla nasıl başa çıkabilirim?**  
+PDF dosyasını açmak için kullanılan mevcut sahip şifresini iki kez kontrol edin.
 
-4. **Uygulamamın aynı anda birçok PDF'yi işlemesi gerekirse ne olur?**
-   - Toplu işlemeyi uygulamayı ve kaynak yönetimini optimize etmeyi düşünün.
+**Uygulamamın aynı anda birçok PDF'yi işlemesi gerekirse ne olur?**  
+Toplu işlemeyi uygulamayı ve kaynak yönetimini optimize etmeyi düşünün.
 
-5. **Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) veya detaylı kılavuzlar ve topluluk desteği için destek forumlarına göz atın.
+**Aspose.PDF for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) veya detaylı kılavuzlar ve topluluk desteği için destek forumlarına göz atın.
 
 ## Kaynaklar
 

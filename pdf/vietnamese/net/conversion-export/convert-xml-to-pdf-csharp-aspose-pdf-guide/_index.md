@@ -149,20 +149,20 @@ Sẵn sàng triển khai? Hãy thử áp dụng vào dự án tiếp theo của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF hỗ trợ chuyển đổi những định dạng tệp nào ngoài XML?**
-   - Aspose.PDF hỗ trợ nhiều định dạng khác nhau, bao gồm HTML, XPS và các loại hình ảnh.
+**Aspose.PDF hỗ trợ chuyển đổi những định dạng tệp nào ngoài XML?**  
+Aspose.PDF hỗ trợ nhiều định dạng khác nhau, bao gồm HTML, XPS và các loại hình ảnh.
 
-2. **Tôi có thể tùy chỉnh bố cục PDF khi chuyển đổi từ XML không?**
-   - Có, hãy xác định kiểu và cấu trúc trong XML để tác động đến giao diện PDF cuối cùng.
+**Tôi có thể tùy chỉnh bố cục PDF khi chuyển đổi từ XML không?**  
+Có, hãy xác định kiểu và cấu trúc trong XML để tác động đến giao diện PDF cuối cùng.
 
-3. **Có thể thêm chữ ký số vào tệp PDF đã tạo không?**
-   - Chắc chắn rồi! Aspose.PDF cung cấp các tùy chọn để thêm chữ ký số nhằm đảm bảo tính toàn vẹn của tài liệu.
+**Có thể thêm chữ ký số vào tệp PDF đã tạo không?**  
+Chắc chắn rồi! Aspose.PDF cung cấp các tùy chọn để thêm chữ ký số nhằm đảm bảo tính toàn vẹn của tài liệu.
 
-4. **Làm thế nào để xử lý các tệp XML lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Xử lý các tệp lớn thành từng phần hoặc sử dụng các kỹ thuật xử lý song song.
+**Làm thế nào để xử lý các tệp XML lớn một cách hiệu quả bằng Aspose.PDF?**  
+Xử lý các tệp lớn thành từng phần hoặc sử dụng các kỹ thuật xử lý song song.
 
-5. **Tôi có thể tìm thêm tài nguyên và hỗ trợ ở đâu nếu cần?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn chi tiết hoặc tham gia [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để hỗ trợ cộng đồng.
+**Tôi có thể tìm thêm tài nguyên và hỗ trợ ở đâu nếu cần?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn chi tiết hoặc tham gia [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để hỗ trợ cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn tại [Tham khảo Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

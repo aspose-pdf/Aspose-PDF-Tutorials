@@ -163,20 +163,21 @@ Creating multi-column PDFs with Aspose.PDF for .NET is straightforward once you 
 To further explore what Aspose.PDF can offer, consider delving into more advanced features such as PDF encryption or digital signatures. Try implementing these concepts in your next project and see the difference they make!
 
 ## FAQ Section
-1. **Can I use Aspose.PDF for free?**
-   - Yes, you can start with a temporary license for evaluation purposes.
 
-2. **How do I add images to my multi-column PDF?**
-   - Use the `Image` class within your `FloatingBox` or other document sections.
+**Can I use Aspose.PDF for free?**  
+Yes, you can start with a temporary license for evaluation purposes.
 
-3. **Is it possible to merge multiple PDFs into one?**
-   - Absolutely! Aspose.PDF supports combining several documents with ease.
+**How do I add images to my multi-column PDF?**  
+Use the `Image` class within your `FloatingBox` or other document sections.
 
-4. **Can I customize font styles in the text blocks?**
-   - Yes, use `TextState` properties to adjust fonts, sizes, and styles.
+**Is it possible to merge multiple PDFs into one?**  
+Absolutely! Aspose.PDF supports combining several documents with ease.
 
-5. **What should I do if my document is too large?**
-   - Optimize your PDF by compressing images and minimizing embedded resources.
+**Can I customize font styles in the text blocks?**  
+Yes, use `TextState` properties to adjust fonts, sizes, and styles.
+
+**What should I do if my document is too large?**  
+Optimize your PDF by compressing images and minimizing embedded resources.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

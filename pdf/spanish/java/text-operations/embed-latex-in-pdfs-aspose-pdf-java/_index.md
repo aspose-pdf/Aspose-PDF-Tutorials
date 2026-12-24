@@ -168,20 +168,20 @@ doc.save("output/Script_out.pdf");
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para Java?**
-   - Es una biblioteca que permite a los desarrolladores crear y manipular archivos PDF en aplicaciones Java.
+**¿Qué es Aspose.PDF para Java?**  
+Es una biblioteca que permite a los desarrolladores crear y manipular archivos PDF en aplicaciones Java.
 
-2. **¿Cómo puedo solucionar problemas de renderizado en mi script LaTeX?**
-   - Verifique la sintaxis de su código LaTeX y asegúrese de que todos los paquetes necesarios estén incluidos.
+**¿Cómo puedo solucionar problemas de renderizado en mi script LaTeX?**  
+Verifique la sintaxis de su código LaTeX y asegúrese de que todos los paquetes necesarios estén incluidos.
 
-3. **¿Puedo utilizar Aspose.PDF para proyectos comerciales?**
-   - Sí, puedes comprar una licencia para uso comercial a largo plazo.
+**¿Puedo utilizar Aspose.PDF para proyectos comerciales?**  
+Sí, puedes comprar una licencia para uso comercial a largo plazo.
 
-4. **¿Qué debo hacer si mi documento es demasiado grande?**
-   - Optimice reduciendo el tamaño de las imágenes y eliminando las fuentes no utilizadas para disminuir el tamaño del PDF.
+**¿Qué debo hacer si mi documento es demasiado grande?**  
+Optimice reduciendo el tamaño de las imágenes y eliminando las fuentes no utilizadas para disminuir el tamaño del PDF.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF con Java?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para guías completas y ejemplos.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF con Java?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para guías completas y ejemplos.
 
 ## Recursos
 

@@ -152,16 +152,20 @@ Sẵn sàng để thử thách nhiều hơn nữa? Hãy triển khai giải phá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
-2. **Tôi có thể chỉnh sửa văn bản trong PDF bằng Aspose.PDF không?**
-   - Có, bạn có thể chỉnh sửa văn bản và nội dung khác bằng bộ tính năng phong phú của Aspose.PDF.
-3. **Có bất kỳ chi phí nào liên quan đến Aspose.PDF cho .NET không?**
-   - Có bản dùng thử miễn phí, nhưng để có quyền truy cập đầy đủ, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
-4. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả trong Aspose.PDF?**
-   - Áp dụng các biện pháp tiết kiệm bộ nhớ như loại bỏ đồ vật nhanh chóng và xử lý tài liệu theo từng phân đoạn nếu có thể.
-5. **Tôi có thể chuyển đổi các trang PDF thành hình ảnh bằng Aspose.PDF cho .NET không?**
-   - Có, thư viện hỗ trợ chuyển đổi nội dung PDF sang nhiều định dạng hình ảnh khác nhau.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
+
+**Tôi có thể chỉnh sửa văn bản trong PDF bằng Aspose.PDF không?**  
+Có, bạn có thể chỉnh sửa văn bản và nội dung khác bằng bộ tính năng phong phú của Aspose.PDF.
+
+**Có bất kỳ chi phí nào liên quan đến Aspose.PDF cho .NET không?**  
+Có bản dùng thử miễn phí, nhưng để có quyền truy cập đầy đủ, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
+
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả trong Aspose.PDF?**  
+Áp dụng các biện pháp tiết kiệm bộ nhớ như loại bỏ đồ vật nhanh chóng và xử lý tài liệu theo từng phân đoạn nếu có thể.
+
+**Tôi có thể chuyển đổi các trang PDF thành hình ảnh bằng Aspose.PDF cho .NET không?**  
+Có, thư viện hỗ trợ chuyển đổi nội dung PDF sang nhiều định dạng hình ảnh khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

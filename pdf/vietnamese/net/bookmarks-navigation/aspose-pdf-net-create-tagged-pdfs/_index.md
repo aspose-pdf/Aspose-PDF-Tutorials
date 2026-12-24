@@ -157,16 +157,21 @@ document.Save(outputPath);
 Bạn đã sẵn sàng tạo PDF có gắn thẻ của riêng mình chưa? Hãy thử triển khai giải pháp ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **PDF có gắn thẻ là gì?**
-   - Tệp PDF được gắn thẻ bao gồm cấu trúc ngữ nghĩa, cải thiện khả năng truy cập cho trình đọc màn hình.
-2. **Tôi có thể thêm hình ảnh vào tệp PDF được gắn thẻ của mình bằng Aspose.PDF không?**
-   - Có, bạn có thể chèn hình ảnh và gắn thẻ cho chúng tương tự như các thành phần văn bản.
-3. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   - Chia tài liệu thành nhiều phần và tối ưu hóa việc sử dụng tài nguyên như đã thảo luận ở trên.
-4. **Những ngôn ngữ nào được hỗ trợ để gắn thẻ?**
-   - Bất kỳ mã ngôn ngữ ISO 639-1 nào cũng được hỗ trợ; tham khảo tài liệu Aspose để biết thông tin chi tiết.
-5. **Có giới hạn số lượng tiêu đề hoặc khối văn bản trong một tệp PDF không?**
-   - Không, nhưng hiệu suất có thể thay đổi tùy theo kích thước và độ phức tạp của tài liệu.
+
+**PDF có gắn thẻ là gì?**  
+Tệp PDF được gắn thẻ bao gồm cấu trúc ngữ nghĩa, cải thiện khả năng truy cập cho trình đọc màn hình.
+
+**Tôi có thể thêm hình ảnh vào tệp PDF được gắn thẻ của mình bằng Aspose.PDF không?**  
+Có, bạn có thể chèn hình ảnh và gắn thẻ cho chúng tương tự như các thành phần văn bản.
+
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Chia tài liệu thành nhiều phần và tối ưu hóa việc sử dụng tài nguyên như đã thảo luận ở trên.
+
+**Những ngôn ngữ nào được hỗ trợ để gắn thẻ?**  
+Bất kỳ mã ngôn ngữ ISO 639-1 nào cũng được hỗ trợ; tham khảo tài liệu Aspose để biết thông tin chi tiết.
+
+**Có giới hạn số lượng tiêu đề hoặc khối văn bản trong một tệp PDF không?**  
+Không, nhưng hiệu suất có thể thay đổi tùy theo kích thước và độ phức tạp của tài liệu.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

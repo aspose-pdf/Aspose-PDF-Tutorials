@@ -157,16 +157,20 @@ Den här handledningen vägleder dig genom att konvertera PDF-sidor till BMP-bil
 
 ## FAQ-sektion
 
-1. **Kan jag konvertera färg-PDF:er till gråskaliga BMP-bilder?**
-   - Ja, justera bildinställningarna inom `BmpDevice` för att ställa in gråskaleutskrift.
-2. **Finns det en gräns för hur många sidor jag kan konvertera samtidigt?**
-   - Det finns ingen inneboende begränsning; tänk på prestandakonsekvenser med stora dokument.
-3. **Kan Aspose.PDF hantera krypterade PDF-filer?**
-   - Ja, men lås upp dokumentet först med hjälp av rätt lösenord.
-4. **Hur hanterar jag flersidiga PDF-filer i batchbearbetning?**
-   - Använd loopar eller iterera över en samling filer för batchkonverteringar.
-5. **Vilka är några vanliga problem med BMP-konvertering och hur kan de lösas?**
-   - Vanliga problem inkluderar felaktiga sökvägar, otillräckliga behörigheter och felaktiga upplösningsinställningar. Dubbelkolla konfigurationerna för att åtgärda dessa fel.
+**Kan jag konvertera färg-PDF:er till gråskaliga BMP-bilder?**  
+Ja, justera bildinställningarna inom `BmpDevice` för att ställa in gråskaleutskrift.
+
+**Finns det en gräns för hur många sidor jag kan konvertera samtidigt?**  
+Det finns ingen inneboende begränsning; tänk på prestandakonsekvenser med stora dokument.
+
+**Kan Aspose.PDF hantera krypterade PDF-filer?**  
+Ja, men lås upp dokumentet först med hjälp av rätt lösenord.
+
+**Hur hanterar jag flersidiga PDF-filer i batchbearbetning?**  
+Använd loopar eller iterera över en samling filer för batchkonverteringar.
+
+**Vilka är några vanliga problem med BMP-konvertering och hur kan de lösas?**  
+Vanliga problem inkluderar felaktiga sökvägar, otillräckliga behörigheter och felaktiga upplösningsinställningar. Dubbelkolla konfigurationerna för att åtgärda dessa fel.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -173,20 +173,20 @@ Sırada ne var? Daha fazla özelliği keşfedin [Aspose belgeleri](https://refer
 
 ## SSS Bölümü
 
-1. **Aspose.PDF ile büyük PDF'leri nasıl işlerim?**
-   - Hafızayı verimli kullanan teknikler kullanın: `MemoryStream` ve performans için ölçek faktörlerini optimize edin.
-   
-2. **Şifreyle korunan PDF'lerden metin çıkarabilir miyim?**
-   - Evet, kullanın `Document` şifre parametresini kabul eden oluşturucu.
+**Aspose.PDF ile büyük PDF'leri nasıl işlerim?**  
+Hafızayı verimli kullanan teknikler kullanın: `MemoryStream` ve performans için ölçek faktörlerini optimize edin.
 
-3. **Çıkarım sırasında oluşan hatalarla başa çıkmanın en iyi yolu nedir?**
-   - Çıkarım mantığınız etrafında try-catch blokları uygulayın ve sorun giderme için ayrıntılı hata mesajlarını günlüğe kaydedin.
+**Şifreyle korunan PDF'lerden metin çıkarabilir miyim?**  
+Evet, kullanın `Document` şifre parametresini kabul eden oluşturucu.
 
-4. **Metin çıkarmada doğruluğu nasıl artırabilirim?**
-   - Belge özelliklerine göre ölçek faktörlerini ve yazı tipi boyutu ayarlamalarını ince ayarlayın.
+**Çıkarım sırasında oluşan hatalarla başa çıkmanın en iyi yolu nedir?**  
+Çıkarım mantığınız etrafında try-catch blokları uygulayın ve sorun giderme için ayrıntılı hata mesajlarını günlüğe kaydedin.
 
-5. **Aspose.PDF gerçek zamanlı uygulamalar için uygun mudur?**
-   - Evet, performans iyileştirmeleriyle yüksek talep gören ortamlar için oldukça uygundur.
+**Metin çıkarmada doğruluğu nasıl artırabilirim?**  
+Belge özelliklerine göre ölçek faktörlerini ve yazı tipi boyutu ayarlamalarını ince ayarlayın.
+
+**Aspose.PDF gerçek zamanlı uygulamalar için uygun mudur?**  
+Evet, performans iyileştirmeleriyle yüksek talep gören ortamlar için oldukça uygundur.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

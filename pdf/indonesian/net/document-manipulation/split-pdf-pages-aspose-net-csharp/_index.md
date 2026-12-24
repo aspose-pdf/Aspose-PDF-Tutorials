@@ -168,20 +168,20 @@ Cobalah menerapkan solusi ini pada proyek Anda dan lihat perbedaannya!
 
 ## Bagian FAQ
 
-1. **Bisakah saya membagi PDF menjadi beberapa file halaman, bukan menjadi satu halaman?**
-   - Ya, ubah `SplitToPages` metode yang sesuai dengan kebutuhan multi-halaman.
+**Bisakah saya membagi PDF menjadi beberapa file halaman, bukan menjadi satu halaman?**  
+Ya, ubah `SplitToPages` metode yang sesuai dengan kebutuhan multi-halaman.
 
-2. **Bagaimana jika berkas PDF saya dilindungi kata sandi?**
-   - Gunakan metode dekripsi Aspose.PDF sebelum membagi.
+**Bagaimana jika berkas PDF saya dilindungi kata sandi?**  
+Gunakan metode dekripsi Aspose.PDF sebelum membagi.
 
-3. **Bagaimana cara menangani PDF berukuran besar secara efisien?**
-   - Memanfaatkan aliran dan praktik terbaik manajemen memori untuk mengoptimalkan kinerja.
+**Bagaimana cara menangani PDF berukuran besar secara efisien?**  
+Memanfaatkan aliran dan praktik terbaik manajemen memori untuk mengoptimalkan kinerja.
 
-4. **Apakah metode ini kompatibel dengan semua versi .NET?**
-   - Pastikan kompatibilitas dengan memeriksa versi terbaru Aspose.PDF untuk kerangka kerja .NET spesifik Anda.
+**Apakah metode ini kompatibel dengan semua versi .NET?**  
+Pastikan kompatibilitas dengan memeriksa versi terbaru Aspose.PDF untuk kerangka kerja .NET spesifik Anda.
 
-5. **Fitur apa lagi yang ditawarkan Aspose.PDF?**
-   - Jelajahi lebih banyak kemampuan seperti menggabungkan, mengonversi format, dan mengedit konten PDF.
+**Fitur apa lagi yang ditawarkan Aspose.PDF?**  
+Jelajahi lebih banyak kemampuan seperti menggabungkan, mengonversi format, dan mengedit konten PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

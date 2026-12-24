@@ -135,16 +135,21 @@ Saat menangani file PDF berukuran besar, pertimbangkan kiat berikut untuk mengop
 Anda telah mempelajari cara mengganti gambar dalam PDF secara efisien menggunakan Aspose.PDF untuk Java. Kemampuan ini menghemat waktu dan tenaga saat memperbarui dokumen. Untuk meningkatkan keterampilan Anda, jelajahi fitur tambahan yang ditawarkan oleh Aspose.PDF dan pertimbangkan untuk mengintegrasikan fungsionalitas ini ke dalam proyek atau sistem yang lebih besar. Siap menerapkan perubahan ini dalam alur kerja Anda? Cobalah!
 
 ## Bagian FAQ
-1. **Bisakah saya mengganti beberapa gambar sekaligus menggunakan Aspose.PDF untuk Java?**
-   - Meskipun pustaka memungkinkan penggantian satu gambar per panggilan, Anda dapat mengulang halaman dan slot secara terprogram.
-2. **Format file apa yang didukung untuk gambar pengganti?**
-   - Format umum seperti JPEG, PNG, BMP, dan GIF didukung; verifikasi kompatibilitas dengan versi PDF Anda.
-3. **Apakah Aspose.PDF gratis untuk digunakan?**
-   - Mulailah dengan uji coba gratis, tetapi akses penuh memerlukan pembelian lisensi atau permintaan lisensi sementara.
-4. **Bagaimana cara menangani pengecualian selama penggantian gambar?**
-   - Gunakan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan seperti file tidak ditemukan atau nomor halaman tidak valid.
-5. **Bisakah fitur ini diintegrasikan ke aplikasi Java yang ada?**
-   - Ya, Aspose.PDF dirancang untuk integrasi yang mudah dan dapat meningkatkan aplikasi Java apa pun yang memerlukan manipulasi PDF.
+
+**Bisakah saya mengganti beberapa gambar sekaligus menggunakan Aspose.PDF untuk Java?**  
+Meskipun pustaka memungkinkan penggantian satu gambar per panggilan, Anda dapat mengulang halaman dan slot secara terprogram.
+
+**Format file apa yang didukung untuk gambar pengganti?**  
+Format umum seperti JPEG, PNG, BMP, dan GIF didukung; verifikasi kompatibilitas dengan versi PDF Anda.
+
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Mulailah dengan uji coba gratis, tetapi akses penuh memerlukan pembelian lisensi atau permintaan lisensi sementara.
+
+**Bagaimana cara menangani pengecualian selama penggantian gambar?**  
+Gunakan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan seperti file tidak ditemukan atau nomor halaman tidak valid.
+
+**Bisakah fitur ini diintegrasikan ke aplikasi Java yang ada?**  
+Ya, Aspose.PDF dirancang untuk integrasi yang mudah dan dapat meningkatkan aplikasi Java apa pun yang memerlukan manipulasi PDF.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

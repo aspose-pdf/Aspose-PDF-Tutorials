@@ -135,16 +135,21 @@ Crear marcadores en un PDF mejora significativamente la navegación del document
 Los próximos pasos podrían incluir la exploración de capacidades adicionales de manipulación de PDF o la automatización de la creación de marcadores para conjuntos de documentos grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.PDF?**
-   - Comience instalando la biblioteca a través de NuGet y registrándose para obtener una licencia de prueba gratuita.
-2. **¿Es posible crear marcadores en lotes?**
-   - Sí, itere sobre múltiples documentos o marque entradas de forma programada usando bucles.
-3. **¿Qué pasa si mi PDF está encriptado?**
-   - Utilice los métodos de descifrado de Aspose.PDF para manejar archivos cifrados antes de editarlos.
-4. **¿Cómo resuelvo problemas de rendimiento con archivos PDF grandes?**
-   - Optimice administrando la memoria de manera efectiva y limitando los marcadores en documentos muy grandes.
-5. **¿Dónde puedo encontrar más ayuda o documentación?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para guías completas y referencias API.
+
+**¿Cómo puedo empezar a utilizar Aspose.PDF?**  
+Comience instalando la biblioteca a través de NuGet y registrándose para obtener una licencia de prueba gratuita.
+
+**¿Es posible crear marcadores en lotes?**  
+Sí, itere sobre múltiples documentos o marque entradas de forma programada usando bucles.
+
+**¿Qué pasa si mi PDF está encriptado?**  
+Utilice los métodos de descifrado de Aspose.PDF para manejar archivos cifrados antes de editarlos.
+
+**¿Cómo resuelvo problemas de rendimiento con archivos PDF grandes?**  
+Optimice administrando la memoria de manera efectiva y limitando los marcadores en documentos muy grandes.
+
+**¿Dónde puedo encontrar más ayuda o documentación?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación**: [Documentos PDF .NET de Aspose](https://reference.aspose.com/pdf/net/)

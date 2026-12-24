@@ -113,16 +113,21 @@ Bây giờ bạn đã biết cách tối ưu hóa PDF bằng cách liên kết c
 - Hãy cân nhắc việc tự động hóa quy trình tối ưu hóa trong các ứng dụng hàng loạt.
 
 ## Phần Câu hỏi thường gặp
-1. **Liên kết luồng trùng lặp là gì?**
-   - Đây là phương pháp giảm kích thước tệp PDF bằng cách hợp nhất các luồng dữ liệu giống hệt nhau trong một tài liệu.
-2. **Tôi có thể tối ưu hóa hình ảnh trong tệp PDF của mình bằng Aspose.PDF không?**
-   - Vâng, hãy khám phá thêm `OptimizationOptions` để nén hình ảnh và giảm độ phân giải.
-3. **Việc liên kết các luồng trùng lặp có ảnh hưởng đến chất lượng hình ảnh của PDF không?**
-   - Không, nó chỉ ảnh hưởng đến dữ liệu dư thừa mà không làm thay đổi nội dung hiển thị.
-4. **Tôi có thể sử dụng Aspose.PDF trong bất kỳ dự án .NET nào không?**
-   - Có, Aspose.PDF tương thích với nhiều môi trường và khuôn khổ .NET khác nhau.
-5. **Tôi xử lý lỗi trong quá trình tối ưu hóa như thế nào?**
-   - Đảm bảo đường dẫn tệp và cài đặt đúng; tham khảo tài liệu Aspose để biết mẹo khắc phục sự cố.
+
+**Liên kết luồng trùng lặp là gì?**  
+Đây là phương pháp giảm kích thước tệp PDF bằng cách hợp nhất các luồng dữ liệu giống hệt nhau trong một tài liệu.
+
+**Tôi có thể tối ưu hóa hình ảnh trong tệp PDF của mình bằng Aspose.PDF không?**  
+Vâng, hãy khám phá thêm `OptimizationOptions` để nén hình ảnh và giảm độ phân giải.
+
+**Việc liên kết các luồng trùng lặp có ảnh hưởng đến chất lượng hình ảnh của PDF không?**  
+Không, nó chỉ ảnh hưởng đến dữ liệu dư thừa mà không làm thay đổi nội dung hiển thị.
+
+**Tôi có thể sử dụng Aspose.PDF trong bất kỳ dự án .NET nào không?**  
+Có, Aspose.PDF tương thích với nhiều môi trường và khuôn khổ .NET khác nhau.
+
+**Tôi xử lý lỗi trong quá trình tối ưu hóa như thế nào?**  
+Đảm bảo đường dẫn tệp và cài đặt đúng; tham khảo tài liệu Aspose để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

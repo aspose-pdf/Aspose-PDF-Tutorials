@@ -125,20 +125,20 @@ Készségeid további fejlesztéséhez érdemes lehet az Aspose.PDF további fun
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásokban?**
-   - Igen, miután megvásároltam a licencet [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
+**Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásokban?**  
+Igen, miután megvásároltam a licencet [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 
-2. **Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF for .NET használatára?**
-   - .NET-keretrendszer 4.0 vagy újabb; Visual Studio 2015 vagy újabb.
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF for .NET használatára?**  
+.NET-keretrendszer 4.0 vagy újabb; Visual Studio 2015 vagy újabb.
 
-3. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használja a streamelést a fájl egyes részeinek feldolgozásához, csökkentve a memóriahasználatot.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használja a streamelést a fájl egyes részeinek feldolgozásához, csökkentve a memóriahasználatot.
 
-4. **Van támogatás más nyelvekhez is a C#-on kívül?**
-   - Igen, az Aspose.PDF több nyelvet is támogat, beleértve a Javát és a Pythont is, a megfelelő API-kon keresztül.
+**Van támogatás más nyelvekhez is a C#-on kívül?**  
+Igen, az Aspose.PDF több nyelvet is támogat, beleértve a Javát és a Pythont is, a megfelelő API-kon keresztül.
 
-5. **Mi van, ha hibát tapasztalok a dekódolás során?**
-   - Ellenőrizd a jelszavad érvényességét, és gondoskodj a fájljaid megfelelő jogosultságairól.
+**Mi van, ha hibát tapasztalok a dekódolás során?**  
+Ellenőrizd a jelszavad érvényességét, és gondoskodj a fájljaid megfelelő jogosultságairól.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

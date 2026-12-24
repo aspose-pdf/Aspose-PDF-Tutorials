@@ -142,16 +142,21 @@ Sie beherrschen den Export von PDF-Formulardaten nach XFDF mit Aspose.PDF für .
 - Entdecken Sie zusätzliche Funktionen von Aspose.PDF wie Dokumentbearbeitung oder -konvertierung.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.PDF kostenlos nutzen?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion und fordern Sie bei Bedarf eine temporäre Lizenz an.
-2. **Wie gehe ich mit nicht ausfüllbaren PDFs um?**
-   - Nicht ausfüllbare PDF-Dateien können nicht nach XFDF exportiert werden, da ihnen Formularfelder fehlen. Stellen Sie vor dem Export sicher, dass Ihre PDF-Datei ausfüllbar ist.
-3. **Von oder in welche Dateiformate kann Aspose.PDF konvertieren?**
-   - Neben PDF unterstützt Aspose.PDF verschiedene Dokumentformate, darunter Word und Excel.
-4. **Hat der Datenexport Auswirkungen auf das Original-PDF?**
-   - Nein, beim Exportieren wird die ursprüngliche PDF-Datei nicht geändert. Es werden Informationen extrahiert, ohne die Quelldatei zu verändern.
-5. **Was passiert, wenn mein Ausgabe-XFDF leer ist?**
-   - Stellen Sie sicher, dass Ihre Eingabe-PDF Formularfelder mit eingegebenen Daten enthält. Leere oder nicht ausfüllbare Formulare führen zu einem leeren XFDF.
+
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion und fordern Sie bei Bedarf eine temporäre Lizenz an.
+
+**Wie gehe ich mit nicht ausfüllbaren PDFs um?**  
+Nicht ausfüllbare PDF-Dateien können nicht nach XFDF exportiert werden, da ihnen Formularfelder fehlen. Stellen Sie vor dem Export sicher, dass Ihre PDF-Datei ausfüllbar ist.
+
+**Von oder in welche Dateiformate kann Aspose.PDF konvertieren?**  
+Neben PDF unterstützt Aspose.PDF verschiedene Dokumentformate, darunter Word und Excel.
+
+**Hat der Datenexport Auswirkungen auf das Original-PDF?**  
+Nein, beim Exportieren wird die ursprüngliche PDF-Datei nicht geändert. Es werden Informationen extrahiert, ohne die Quelldatei zu verändern.
+
+**Was passiert, wenn mein Ausgabe-XFDF leer ist?**  
+Stellen Sie sicher, dass Ihre Eingabe-PDF Formularfelder mit eingegebenen Daten enthält. Leere oder nicht ausfüllbare Formulare führen zu einem leeren XFDF.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen finden Sie unter:

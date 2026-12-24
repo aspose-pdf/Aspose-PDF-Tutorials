@@ -181,16 +181,21 @@ Dalam tutorial ini, kami membahas cara menambahkan tautan dan anotasi teks bebas
 Jika Anda siap mencoba menerapkan solusi ini sendiri, pastikan untuk memeriksa sumber daya di bawah ini untuk bantuan lebih lanjut.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF untuk Java?**
-   - Tambahkan sebagai dependensi Maven atau Gradle dalam berkas konfigurasi proyek Anda.
-2. **Bisakah saya menambahkan beberapa anotasi ke satu halaman?**
-   - Ya, gunakan `page.getAnnotations().add(annotation)` berulang kali untuk setiap anotasi.
-3. **Apa saja masalah umum dengan Aspose.PDF untuk Java?**
-   - Kesalahan lisensi jika lisensi tidak ditetapkan dengan benar. Pastikan jalur berkas lisensi sudah benar.
-4. **Bisakah saya menyesuaikan tampilan anotasi lebih lanjut?**
-   - Tentu saja, jelajahi properti seperti ukuran font, warna, dan batas untuk menyempurnakan anotasi Anda.
-5. **Apa yang harus saya lakukan jika PDF saya tidak diperbarui setelah disimpan?**
-   - Verifikasi bahwa Anda menyimpan perubahan pada jalur file yang benar dan pastikan tidak ada masalah izin menulis.
+
+**Bagaimana cara menginstal Aspose.PDF untuk Java?**  
+Tambahkan sebagai dependensi Maven atau Gradle dalam berkas konfigurasi proyek Anda.
+
+**Bisakah saya menambahkan beberapa anotasi ke satu halaman?**  
+Ya, gunakan `page.getAnnotations().add(annotation)` berulang kali untuk setiap anotasi.
+
+**Apa saja masalah umum dengan Aspose.PDF untuk Java?**  
+Kesalahan lisensi jika lisensi tidak ditetapkan dengan benar. Pastikan jalur berkas lisensi sudah benar.
+
+**Bisakah saya menyesuaikan tampilan anotasi lebih lanjut?**  
+Tentu saja, jelajahi properti seperti ukuran font, warna, dan batas untuk menyempurnakan anotasi Anda.
+
+**Apa yang harus saya lakukan jika PDF saya tidak diperbarui setelah disimpan?**  
+Verifikasi bahwa Anda menyimpan perubahan pada jalur file yang benar dan pastikan tidak ada masalah izin menulis.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/)

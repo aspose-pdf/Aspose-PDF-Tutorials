@@ -131,20 +131,20 @@ Prêt à aller plus loin ? Expérimentez d'autres fonctionnalités et intégrez
 
 ## Section FAQ
 
-1. **Quels sont les droits d’utilisation d’un PDF ?**
-   - Les droits d'utilisation contrôlent l'accès et l'utilisation d'un document. Ils restreignent des actions telles que l'impression ou la modification.
+**Quels sont les droits d’utilisation d’un PDF ?**  
+Les droits d'utilisation contrôlent l'accès et l'utilisation d'un document. Ils restreignent des actions telles que l'impression ou la modification.
 
-2. **Puis-je supprimer tous les types de restrictions d’un PDF à l’aide d’Aspose.PDF ?**
-   - Oui, Aspose.PDF vous permet de modifier diverses restrictions, y compris les droits d'utilisation.
+**Puis-je supprimer tous les types de restrictions d’un PDF à l’aide d’Aspose.PDF ?**  
+Oui, Aspose.PDF vous permet de modifier diverses restrictions, y compris les droits d'utilisation.
 
-3. **Est-il possible de réappliquer les droits d'utilisation après la suppression ?**
-   - Bien que l’accent soit mis ici sur la suppression des droits, Aspose.PDF prend également en charge l’application de nouvelles restrictions si nécessaire.
+**Est-il possible de réappliquer les droits d'utilisation après la suppression ?**  
+Bien que l’accent soit mis ici sur la suppression des droits, Aspose.PDF prend également en charge l’application de nouvelles restrictions si nécessaire.
 
-4. **Comment Aspose.PDF gère-t-il les PDF cryptés ?**
-   - Aspose.PDF peut décrypter et modifier des documents cryptés, à condition que vous disposiez des autorisations ou des mots de passe nécessaires.
+**Comment Aspose.PDF gère-t-il les PDF cryptés ?**  
+Aspose.PDF peut décrypter et modifier des documents cryptés, à condition que vous disposiez des autorisations ou des mots de passe nécessaires.
 
-5. **Puis-je utiliser Aspose.PDF avec des applications cloud ?**
-   - Oui, Aspose propose des solutions cloud qui s'intègrent à leurs bibliothèques .NET pour une prise en charge plus large des applications.
+**Puis-je utiliser Aspose.PDF avec des applications cloud ?**  
+Oui, Aspose propose des solutions cloud qui s'intègrent à leurs bibliothèques .NET pour une prise en charge plus large des applications.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -144,20 +144,20 @@ Explore funciones de etiquetado avanzadas, como agregar texto alternativo para i
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un PDF etiquetado y por qué es importante?**
-   - Los PDF etiquetados proporcionan información estructural que mejora la accesibilidad, haciendo que el contenido sea más navegable para los lectores de pantalla.
+**¿Qué es un PDF etiquetado y por qué es importante?**  
+Los PDF etiquetados proporcionan información estructural que mejora la accesibilidad, haciendo que el contenido sea más navegable para los lectores de pantalla.
 
-2. **¿Cómo puedo asegurarme de que mi PDF etiquetado sea accesible?**
-   - Siga las pautas WCAG y utilice las funciones de etiquetado de Aspose.PDF para estructurar su documento de forma lógica.
+**¿Cómo puedo asegurarme de que mi PDF etiquetado sea accesible?**  
+Siga las pautas WCAG y utilice las funciones de etiquetado de Aspose.PDF para estructurar su documento de forma lógica.
 
-3. **¿Puedo personalizar el atributo de idioma en un PDF?**
-   - Sí, configure el `Language` Propiedad utilizando códigos de idioma BCP 47 para mayor precisión.
+**¿Puedo personalizar el atributo de idioma en un PDF?**  
+Sí, configure el `Language` Propiedad utilizando códigos de idioma BCP 47 para mayor precisión.
 
-4. **¿Qué debo hacer si mi contenido etiquetado no se muestra correctamente?**
-   - Verifique que todos los elementos estén correctamente anidados y estructurados dentro de la jerarquía del documento.
+**¿Qué debo hacer si mi contenido etiquetado no se muestra correctamente?**  
+Verifique que todos los elementos estén correctamente anidados y estructurados dentro de la jerarquía del documento.
 
-5. **¿Hay soporte disponible si encuentro problemas?**
-   - Sí, Aspose proporciona una amplia documentación y una comunidad de foro de apoyo para ayudar con cualquier pregunta.
+**¿Hay soporte disponible si encuentro problemas?**  
+Sí, Aspose proporciona una amplia documentación y una comunidad de foro de apoyo para ayudar con cualquier pregunta.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

@@ -144,16 +144,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm tem hì
 Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào các dự án của mình và khám phá thêm những gì Aspose.PDF có thể cung cấp!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**
-   Bắt đầu bằng cách cài đặt thư viện thông qua NuGet, sau đó thiết lập giấy phép dùng thử nếu cần.
-2. **Tôi có thể sử dụng bất kỳ tệp hình ảnh nào làm tem không?**
-   Có, nhưng hãy đảm bảo rằng nó có thể truy cập được tại đường dẫn đã chỉ định trong mã của bạn.
-3. **Một số vấn đề thường gặp khi thêm tem hình ảnh là gì?**
-   Đường dẫn tệp không đúng hoặc định dạng hình ảnh không được hỗ trợ có thể gây ra lỗi.
-4. **Tính năng này có khả dụng với các ngôn ngữ lập trình khác không?**
-   Aspose.PDF cung cấp các tính năng tương tự trên nhiều nền tảng, bao gồm Java và C++.
-5. **Làm thế nào để cập nhật giấy phép của tôi?**
-   Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để quản lý hoặc nâng cấp đăng ký của bạn.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**  
+Bắt đầu bằng cách cài đặt thư viện thông qua NuGet, sau đó thiết lập giấy phép dùng thử nếu cần.
+
+**Tôi có thể sử dụng bất kỳ tệp hình ảnh nào làm tem không?**  
+Có, nhưng hãy đảm bảo rằng nó có thể truy cập được tại đường dẫn đã chỉ định trong mã của bạn.
+
+**Một số vấn đề thường gặp khi thêm tem hình ảnh là gì?**  
+Đường dẫn tệp không đúng hoặc định dạng hình ảnh không được hỗ trợ có thể gây ra lỗi.
+
+**Tính năng này có khả dụng với các ngôn ngữ lập trình khác không?**  
+Aspose.PDF cung cấp các tính năng tương tự trên nhiều nền tảng, bao gồm Java và C++.
+
+**Làm thế nào để cập nhật giấy phép của tôi?**  
+Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để quản lý hoặc nâng cấp đăng ký của bạn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

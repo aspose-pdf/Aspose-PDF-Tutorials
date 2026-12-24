@@ -129,16 +129,21 @@ Aspose.PDF를 사용할 때 성능을 최적화하려면:
 **다음 단계:** 다양한 권한 설정을 실험하고 이러한 방법을 프로젝트에 통합하여 안전한 문서 공유를 보장하세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.PDF를 어떻게 설치하나요?**
-   - 위에 표시된 대로 Maven 또는 Gradle을 사용하거나 다음에서 직접 다운로드하세요. [Aspose 웹사이트](https://releases.aspose.com/pdf/java/).
-2. **Aspose.PDF는 어떤 암호화 알고리즘을 지원합니까?**
-   - Aspose.PDF는 문서 보안을 위해 AESx128 및 기타 강력한 알고리즘을 지원합니다.
-3. **새로운 PDF 문서에 권한을 설정할 수 있나요?**
-   - 네, PDF에 콘텐츠를 저장하기 전에 권한을 정의할 수 있습니다.
-4. **대용량 PDF 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 메모리 사용을 최적화하려면 다음을 수행하세요. `Document` 필요한 경우 객체를 즉시 처리하고 Java의 힙 크기를 조정합니다.
-5. **Aspose.PDF 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/pdf/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**Java용 Aspose.PDF를 어떻게 설치하나요?**  
+위에 표시된 대로 Maven 또는 Gradle을 사용하거나 다음에서 직접 다운로드하세요. [Aspose 웹사이트](https://releases.aspose.com/pdf/java/).
+
+**Aspose.PDF는 어떤 암호화 알고리즘을 지원합니까?**  
+Aspose.PDF는 문서 보안을 위해 AESx128 및 기타 강력한 알고리즘을 지원합니다.
+
+**새로운 PDF 문서에 권한을 설정할 수 있나요?**  
+네, PDF에 콘텐츠를 저장하기 전에 권한을 정의할 수 있습니다.
+
+**대용량 PDF 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+메모리 사용을 최적화하려면 다음을 수행하세요. `Document` 필요한 경우 객체를 즉시 처리하고 Java의 힙 크기를 조정합니다.
+
+**Aspose.PDF 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/pdf/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Java 문서용 Aspose PDF](https://reference.aspose.com/pdf/java/)

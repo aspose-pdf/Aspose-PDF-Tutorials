@@ -144,16 +144,21 @@ Vous disposez désormais des connaissances nécessaires pour extraire du texte �
 Prêt à commencer ? Plongez dans le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/) pour des informations plus détaillées !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une annotation de tampon dans un PDF ?**
-   - Un marqueur visuel utilisé pour signifier l’approbation, l’état d’examen ou la certification d’un document.
-2. **Comment gérer plusieurs annotations de tampon sur une page ?**
-   - Itérer sur le `Annotations` collectez et appliquez une logique similaire pour chaque élément que vous devez traiter.
-3. **Puis-je extraire du texte d’autres types d’annotations à l’aide d’Aspose.PDF ?**
-   - Oui, Aspose.PDF prend en charge différents types d'annotations ; consultez la documentation pour les méthodes spécifiques.
-4. **Que dois-je faire si mon permis est expiré ou n’a pas encore été appliqué ?**
-   - Appliquez une licence temporaire ou achetée pour déverrouiller toutes les fonctionnalités et supprimer les limitations.
-5. **Est-il possible d’intégrer cette fonctionnalité dans une application Java existante ?**
-   - Absolument ! L'API d'Aspose.PDF est conçue pour une intégration transparente aux flux de travail existants.
+
+**Qu'est-ce qu'une annotation de tampon dans un PDF ?**  
+Un marqueur visuel utilisé pour signifier l’approbation, l’état d’examen ou la certification d’un document.
+
+**Comment gérer plusieurs annotations de tampon sur une page ?**  
+Itérer sur le `Annotations` collectez et appliquez une logique similaire pour chaque élément que vous devez traiter.
+
+**Puis-je extraire du texte d’autres types d’annotations à l’aide d’Aspose.PDF ?**  
+Oui, Aspose.PDF prend en charge différents types d'annotations ; consultez la documentation pour les méthodes spécifiques.
+
+**Que dois-je faire si mon permis est expiré ou n’a pas encore été appliqué ?**  
+Appliquez une licence temporaire ou achetée pour déverrouiller toutes les fonctionnalités et supprimer les limitations.
+
+**Est-il possible d’intégrer cette fonctionnalité dans une application Java existante ?**  
+Absolument ! L'API d'Aspose.PDF est conçue pour une intégration transparente aux flux de travail existants.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

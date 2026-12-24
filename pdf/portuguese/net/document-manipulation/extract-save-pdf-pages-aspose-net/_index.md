@@ -124,20 +124,20 @@ Pronto para realizar manipulações mais avançadas em PDF? Considere se aprofun
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que minhas páginas extraídas sejam de alta qualidade?**
-   - Use as configurações integradas do Aspose.PDF para manter a qualidade da imagem e do texto durante a extração.
+**Como posso garantir que minhas páginas extraídas sejam de alta qualidade?**  
+Use as configurações integradas do Aspose.PDF para manter a qualidade da imagem e do texto durante a extração.
 
-2. **Posso extrair várias páginas de uma vez?**
-   - Sim, ajustando a lógica do loop dentro do seu trecho de código.
+**Posso extrair várias páginas de uma vez?**  
+Sim, ajustando a lógica do loop dentro do seu trecho de código.
 
-3. **Existe um limite no tamanho do arquivo PDF para extração?**
-   - Embora não existam limites rígidos, o desempenho pode variar com arquivos muito grandes.
+**Existe um limite no tamanho do arquivo PDF para extração?**  
+Embora não existam limites rígidos, o desempenho pode variar com arquivos muito grandes.
 
-4. **Como lidar com PDFs criptografados?**
-   - Use os métodos de descriptografia do Aspose.PDF para acessar páginas protegidas antes da extração.
+**Como lidar com PDFs criptografados?**  
+Use os métodos de descriptografia do Aspose.PDF para acessar páginas protegidas antes da extração.
 
-5. **E se o número de páginas exceder o comprimento do documento?**
-   - Implemente o tratamento de erros para capturar e gerenciar exceções de índice fora do intervalo com elegância.
+**E se o número de páginas exceder o comprimento do documento?**  
+Implemente o tratamento de erros para capturar e gerenciar exceções de índice fora do intervalo com elegância.
 
 Ao entender esses aspectos, você pode aprimorar ainda mais suas capacidades de manipulação de PDF com confiança.
 

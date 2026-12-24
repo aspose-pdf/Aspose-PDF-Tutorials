@@ -160,20 +160,20 @@ Hãy cân nhắc khám phá thêm các cơ hội tích hợp với các hệ th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để xử lý các tệp PDF lớn trong .NET là gì?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ như phát trực tuyến và tải một phần khi xử lý các tệp PDF lớn.
+**Cách tốt nhất để xử lý các tệp PDF lớn trong .NET là gì?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ như phát trực tuyến và tải một phần khi xử lý các tệp PDF lớn.
 
-2. **Tôi có thể in nhiều trang trên một tờ giấy bằng Aspose.PDF không?**
-   - Có, cấu hình `PrintDocument` cài đặt để hỗ trợ bố cục nhiều trang.
+**Tôi có thể in nhiều trang trên một tờ giấy bằng Aspose.PDF không?**  
+Có, cấu hình `PrintDocument` cài đặt để hỗ trợ bố cục nhiều trang.
 
-3. **Tôi phải xử lý các kích thước giấy khác nhau trong ứng dụng in như thế nào?**
-   - Sử dụng lớp PageSettings để chỉ định kích thước tùy chỉnh khi cần.
+**Tôi phải xử lý các kích thước giấy khác nhau trong ứng dụng in như thế nào?**  
+Sử dụng lớp PageSettings để chỉ định kích thước tùy chỉnh khi cần.
 
-4. **Một số vấn đề thường gặp khi in PDF là gì và làm thế nào để giải quyết chúng?**
-   - Các sự cố thường gặp bao gồm cấu hình máy in không chính xác, có thể giải quyết bằng cách xác thực cài đặt trước khi in.
+**Một số vấn đề thường gặp khi in PDF là gì và làm thế nào để giải quyết chúng?**  
+Các sự cố thường gặp bao gồm cấu hình máy in không chính xác, có thể giải quyết bằng cách xác thực cài đặt trước khi in.
 
-5. **Có cách nào để xem trước tệp PDF trước khi in trong các ứng dụng .NET không?**
-   - Có, hãy triển khai chức năng xem bằng các thành phần Aspose.PDF Viewer để có giải pháp hoàn chỉnh.
+**Có cách nào để xem trước tệp PDF trước khi in trong các ứng dụng .NET không?**  
+Có, hãy triển khai chức năng xem bằng các thành phần Aspose.PDF Viewer để có giải pháp hoàn chỉnh.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

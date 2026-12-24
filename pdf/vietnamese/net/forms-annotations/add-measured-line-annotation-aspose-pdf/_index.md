@@ -163,20 +163,20 @@ Khám phá các tính năng khác do Aspose.PDF .NET cung cấp, chẳng hạn n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Bạn có thể sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI để thêm Aspose.PDF vào dự án của mình.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Bạn có thể sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI để thêm Aspose.PDF vào dự án của mình.
 
-2. **Tôi có thể thay đổi đơn vị đo lường trong chú thích không?**
-   - Có, sửa đổi `UnitLabel` tài sản của `Measure.NumberFormat` đối tượng để thiết lập các đơn vị khác nhau như inch (`"in"`), cm (`"cm"`), vân vân.
+**Tôi có thể thay đổi đơn vị đo lường trong chú thích không?**  
+Có, sửa đổi `UnitLabel` tài sản của `Measure.NumberFormat` đối tượng để thiết lập các đơn vị khác nhau như inch (`"in"`), cm (`"cm"`), vân vân.
 
-3. **Nếu tài liệu của tôi không tải đúng cách thì sao?**
-   - Xác minh đường dẫn tệp của bạn và đảm bảo Aspose.PDF được cài đặt đúng cách trong dự án của bạn.
+**Nếu tài liệu của tôi không tải đúng cách thì sao?**  
+Xác minh đường dẫn tệp của bạn và đảm bảo Aspose.PDF được cài đặt đúng cách trong dự án của bạn.
 
-4. **Làm thế nào để tùy chỉnh kiểu dòng chú thích?**
-   - Sử dụng các thuộc tính như `StartingStyle` Và `EndingStyle` để điều chỉnh cách các đường xuất hiện tại điểm cuối của chúng.
+**Làm thế nào để tùy chỉnh kiểu dòng chú thích?**  
+Sử dụng các thuộc tính như `StartingStyle` Và `EndingStyle` để điều chỉnh cách các đường xuất hiện tại điểm cuối của chúng.
 
-5. **Có cách nào để xem trước những thay đổi trước khi lưu PDF không?**
-   - Aspose.PDF không có tính năng xem trước tích hợp, nhưng bạn có thể lưu các phiên bản trung gian để thử nghiệm.
+**Có cách nào để xem trước những thay đổi trước khi lưu PDF không?**  
+Aspose.PDF không có tính năng xem trước tích hợp, nhưng bạn có thể lưu các phiên bản trung gian để thử nghiệm.
 
 ## Tài nguyên
 

@@ -144,16 +144,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này ngay hô
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện đa năng để xử lý các hoạt động PDF trong các ứng dụng .NET, cung cấp nhiều chức năng bao gồm tạo, chỉnh sửa và chuyển đổi PDF.
-2. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng xử lý hàng loạt và quản lý tài nguyên hiệu quả để tối ưu hóa hiệu suất khi xử lý các tệp lớn.
-3. **Tôi chỉ có thể nối các trang cụ thể được không?**
-   - Có, bạn có thể chỉ định các trang cụ thể từ tài liệu nguồn bằng cách sử dụng `Document.Pages` bộ sưu tập.
-4. **Có giới hạn số lượng tệp PDF tôi có thể ghép cùng một lúc không?**
-   - Không có giới hạn cứng, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước tài liệu.
-5. **Tôi phải làm gì nếu gặp lỗi trong quá trình nối?**
-   - Kiểm tra đường dẫn tệp, quyền và đảm bảo bạn đang sử dụng phiên bản .NET tương thích để giải quyết các sự cố thường gặp.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện đa năng để xử lý các hoạt động PDF trong các ứng dụng .NET, cung cấp nhiều chức năng bao gồm tạo, chỉnh sửa và chuyển đổi PDF.
+
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng xử lý hàng loạt và quản lý tài nguyên hiệu quả để tối ưu hóa hiệu suất khi xử lý các tệp lớn.
+
+**Tôi chỉ có thể nối các trang cụ thể được không?**  
+Có, bạn có thể chỉ định các trang cụ thể từ tài liệu nguồn bằng cách sử dụng `Document.Pages` bộ sưu tập.
+
+**Có giới hạn số lượng tệp PDF tôi có thể ghép cùng một lúc không?**  
+Không có giới hạn cứng, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước tài liệu.
+
+**Tôi phải làm gì nếu gặp lỗi trong quá trình nối?**  
+Kiểm tra đường dẫn tệp, quyền và đảm bảo bạn đang sử dụng phiên bản .NET tương thích để giải quyết các sự cố thường gặp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

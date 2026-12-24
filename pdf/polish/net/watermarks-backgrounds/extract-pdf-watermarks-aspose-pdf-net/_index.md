@@ -130,16 +130,20 @@ Poznaj więcej możliwości Aspose.PDF, eksperymentując z innymi funkcjami, tak
 
 ## Sekcja FAQ
 
-1. **Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**
-   - Zainstaluj pakiet za pomocą NuGet i zainicjuj go w swoim projekcie, jak pokazano powyżej.
-2. **Czy Aspose.PDF sprawnie obsługuje duże pliki PDF?**
-   - Tak, przy odpowiednim zarządzaniu pamięcią i wykorzystaniu technik przetwarzania wsadowego możliwe jest efektywne zarządzanie dużymi dokumentami.
-3. **Czy istnieje wsparcie dla wyodrębniania znaków wodnych ze zdjęć?**
-   - Tak, artefakty obrazu można zidentyfikować na podstawie ich podtypu podczas procesu ekstrakcji.
-4. **Jakie są najczęstsze problemy podczas konfigurowania Aspose.PDF?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i brakujące konfiguracje licencji; upewnij się, że Twoje środowisko jest skonfigurowane prawidłowo.
-5. **Czy mogę wyodrębnić znaki wodne z wielu plików PDF jednocześnie?**
-   - Zdecydowanie zaleca się korzystanie z metod przetwarzania wsadowego udostępnianych przez Aspose.PDF w celu jednoczesnej obsługi wielu plików.
+**Jak rozpocząć pracę z Aspose.PDF dla platformy .NET?**  
+Zainstaluj pakiet za pomocą NuGet i zainicjuj go w swoim projekcie, jak pokazano powyżej.
+
+**Czy Aspose.PDF sprawnie obsługuje duże pliki PDF?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i wykorzystaniu technik przetwarzania wsadowego możliwe jest efektywne zarządzanie dużymi dokumentami.
+
+**Czy istnieje wsparcie dla wyodrębniania znaków wodnych ze zdjęć?**  
+Tak, artefakty obrazu można zidentyfikować na podstawie ich podtypu podczas procesu ekstrakcji.
+
+**Jakie są najczęstsze problemy podczas konfigurowania Aspose.PDF?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i brakujące konfiguracje licencji; upewnij się, że Twoje środowisko jest skonfigurowane prawidłowo.
+
+**Czy mogę wyodrębnić znaki wodne z wielu plików PDF jednocześnie?**  
+Zdecydowanie zaleca się korzystanie z metod przetwarzania wsadowego udostępnianych przez Aspose.PDF w celu jednoczesnej obsługi wielu plików.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

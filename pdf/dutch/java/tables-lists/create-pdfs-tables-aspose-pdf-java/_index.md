@@ -163,20 +163,20 @@ In deze handleiding hebben we uitgelegd hoe je Aspose.PDF voor Java kunt gebruik
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor Java?**
-   - Voeg de Maven- of Gradle-afhankelijkheid toe zoals hierboven weergegeven en download vervolgens een proeflicentie van hun website.
+**Hoe installeer ik Aspose.PDF voor Java?**  
+Voeg de Maven- of Gradle-afhankelijkheid toe zoals hierboven weergegeven en download vervolgens een proeflicentie van hun website.
 
-2. **Kan ik PDF's genereren zonder een licentie te kopen?**
-   - Ja, u kunt de gratis proefversie gebruiken om functies en beperkingen te evalueren.
+**Kan ik PDF's genereren zonder een licentie te kopen?**  
+Ja, u kunt de gratis proefversie gebruiken om functies en beperkingen te evalueren.
 
-3. **Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.PDF?**
-   - Zorg ervoor dat uw bibliotheekversie overeenkomt met de versie die is opgegeven in de afhankelijkheden. Controleer ook op uitzonderingen met betrekking tot bestandspaden of licentieproblemen.
+**Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.PDF?**  
+Zorg ervoor dat uw bibliotheekversie overeenkomt met de versie die is opgegeven in de afhankelijkheden. Controleer ook op uitzonderingen met betrekking tot bestandspaden of licentieproblemen.
 
-4. **Hoe verwerk ik grote datasets in tabellen?**
-   - Overweeg om gegevens over meerdere pagina's te verdelen of tabelstructuren te optimaliseren voor betere prestaties.
+**Hoe verwerk ik grote datasets in tabellen?**  
+Overweeg om gegevens over meerdere pagina's te verdelen of tabelstructuren te optimaliseren voor betere prestaties.
 
-5. **Is het mogelijk om meerdere PDF's samen te voegen die met Aspose.PDF zijn gemaakt?**
-   - Ja, Aspose.PDF biedt methoden om meerdere documenten tot één document te combineren.
+**Is het mogelijk om meerdere PDF's samen te voegen die met Aspose.PDF zijn gemaakt?**  
+Ja, Aspose.PDF biedt methoden om meerdere documenten tot één document te combineren.
 
 ## Bronnen
 

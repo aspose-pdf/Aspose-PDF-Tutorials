@@ -153,20 +153,20 @@ Prêt à mettre ces connaissances en pratique ? Approfondissez vos connaissance
 
 ## Section FAQ
 
-1. **Qu'est-ce que la mise en page N-Up ?**
-   - Une méthode permettant d'organiser plusieurs pages PDF dans un format de grille sur une seule page, souvent utilisée pour économiser de l'espace ou créer des documents récapitulatifs.
-   
-2. **Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**
-   - Oui, Aspose.PDF prend en charge divers langages, notamment Java et Python.
+**Qu'est-ce que la mise en page N-Up ?**  
+Une méthode permettant d'organiser plusieurs pages PDF dans un format de grille sur une seule page, souvent utilisée pour économiser de l'espace ou créer des documents récapitulatifs.
 
-3. **Comment résoudre les erreurs de flux ?**
-   - Assurez-vous que les flux sont ouverts correctement et que les chemins d'accès aux fichiers sont corrects. Vérifiez les autorisations des fichiers si les problèmes persistent.
+**Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**  
+Oui, Aspose.PDF prend en charge divers langages, notamment Java et Python.
 
-4. **Existe-t-il une limite au nombre de pages dans la transformation N-Up ?**
-   - La limite dépend des contraintes de mémoire ; assurez une gestion efficace des documents volumineux.
+**Comment résoudre les erreurs de flux ?**  
+Assurez-vous que les flux sont ouverts correctement et que les chemins d'accès aux fichiers sont corrects. Vérifiez les autorisations des fichiers si les problèmes persistent.
 
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.PDF ?**
-   - Visitez le [Dépôt GitHub Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) pour des exemples de code et des tutoriels.
+**Existe-t-il une limite au nombre de pages dans la transformation N-Up ?**  
+La limite dépend des contraintes de mémoire ; assurez une gestion efficace des documents volumineux.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.PDF ?**  
+Visitez le [Dépôt GitHub Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) pour des exemples de code et des tutoriels.
 
 ## Ressources
 

@@ -153,16 +153,21 @@ Poznaj więcej funkcji Aspose.PDF, eksperymentując z innymi typami treści, tak
 Gotowy, aby to wypróbować? Wdróż to, czego nauczyłeś się dzisiaj i zacznij tworzyć bardziej dostępne pliki PDF!
 
 ## Sekcja FAQ
-1. **Czym jest plik PDF z tagami?**
-   - Oznaczony plik PDF zawiera ustrukturyzowane elementy, które zapewniają semantyczne informacje o zawartości, ułatwiając dostęp do niej czytnikom ekranu.
-2. **Jak mogę otrzymać bezpłatną wersję próbną Aspose.PDF?**
-   - Pobierz wersję próbną z [Strona wydania Aspose](https://releases.aspose.com/pdf/net/).
-3. **Czy mogę używać Aspose.PDF z .NET Core?**
-   - Tak, Aspose.PDF obsługuje aplikacje .NET Core.
-4. **Do czego służą teksty alternatywne w plikach PDF?**
-   - Teksty alternatywne zawierają opisy obrazów i ilustracji, ułatwiając korzystanie z nich osobom z dysfunkcją wzroku, które korzystają z czytników ekranu.
-5. **Gdzie mogę uzyskać pomoc, jeśli mam problemy z plikiem Aspose.PDF?**
-   - Odwiedź [Fora Aspose](https://forum.aspose.com/c/pdf/10) w celu uzyskania wsparcia i wskazówek ze strony społeczności.
+
+**Czym jest plik PDF z tagami?**  
+Oznaczony plik PDF zawiera ustrukturyzowane elementy, które zapewniają semantyczne informacje o zawartości, ułatwiając dostęp do niej czytnikom ekranu.
+
+**Jak mogę otrzymać bezpłatną wersję próbną Aspose.PDF?**  
+Pobierz wersję próbną z [Strona wydania Aspose](https://releases.aspose.com/pdf/net/).
+
+**Czy mogę używać Aspose.PDF z .NET Core?**  
+Tak, Aspose.PDF obsługuje aplikacje .NET Core.
+
+**Do czego służą teksty alternatywne w plikach PDF?**  
+Teksty alternatywne zawierają opisy obrazów i ilustracji, ułatwiając korzystanie z nich osobom z dysfunkcją wzroku, które korzystają z czytników ekranu.
+
+**Gdzie mogę uzyskać pomoc, jeśli mam problemy z plikiem Aspose.PDF?**  
+Odwiedź [Fora Aspose](https://forum.aspose.com/c/pdf/10) w celu uzyskania wsparcia i wskazówek ze strony społeczności.
 
 ## Zasoby
 - **Dokumentacja**:Uzyskaj dostęp do kompleksowych przewodników na stronie [Dokumentacja Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

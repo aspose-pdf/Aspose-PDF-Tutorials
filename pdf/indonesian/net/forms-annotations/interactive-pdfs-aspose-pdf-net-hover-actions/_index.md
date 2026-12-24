@@ -184,11 +184,11 @@ Siap untuk menyelami lebih dalam? Terapkan ide-ide ini dalam proyek Anda dan lih
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi .NET.
 
-2. **Dapatkah saya menggunakan fitur ini di aplikasi .NET mana pun?**
-   - Ya, selama aplikasi Anda dapat menjalankan kode C# dan telah menyiapkan lingkungan yang diperlukan, Anda dapat mengimplementasikan fitur-fitur ini.
+**Dapatkah saya menggunakan fitur ini di aplikasi .NET mana pun?**  
+Ya, selama aplikasi Anda dapat menjalankan kode C# dan telah menyiapkan lingkungan yang diperlukan, Anda dapat mengimplementasikan fitur-fitur ini.
 
-3. **Apa saja masalah umum saat menambahkan interaktivitas ke PDF?**
-   - Masalah umum meliputi penempatan elemen yang salah atau tindakan yang tidak terpicu karena properti yang dikonfigurasikan salah. Pastikan semua koordinat dan pengaturan diverifikasi terhadap tata letak dokumen Anda.
+**Apa saja masalah umum saat menambahkan interaktivitas ke PDF?**  
+Masalah umum meliputi penempatan elemen yang salah atau tindakan yang tidak terpicu karena properti yang dikonfigurasikan salah. Pastikan semua koordinat dan pengaturan diverifikasi terhadap tata letak dokumen Anda.

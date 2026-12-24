@@ -139,20 +139,20 @@ Bạn đã sẵn sàng để bắt đầu tạo tập sách PDF của riêng mì
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sách PDF là gì?**
-   Sách nhỏ sắp xếp lại các trang của tài liệu để có thể in hai mặt, gấp lại và đóng lại dễ dàng.
+**Sách PDF là gì?**  
+Sách nhỏ sắp xếp lại các trang của tài liệu để có thể in hai mặt, gấp lại và đóng lại dễ dàng.
 
-2. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   Có, bạn có thể dùng thử với giấy phép dùng thử miễn phí.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể dùng thử với giấy phép dùng thử miễn phí.
 
-3. **Làm thế nào để xử lý các tệp lớn một cách hiệu quả trong .NET bằng Aspose.PDF?**
-   Sử dụng luồng để đọc và ghi tệp PDF mà không cần tải toàn bộ tệp vào bộ nhớ.
+**Làm thế nào để xử lý các tệp lớn một cách hiệu quả trong .NET bằng Aspose.PDF?**  
+Sử dụng luồng để đọc và ghi tệp PDF mà không cần tải toàn bộ tệp vào bộ nhớ.
 
-4. **Một số hạn chế của bản dùng thử miễn phí Aspose.PDF là gì?**
-   Bản dùng thử miễn phí có thể có hạn chế về tính năng hoặc kích thước tài liệu.
+**Một số hạn chế của bản dùng thử miễn phí Aspose.PDF là gì?**  
+Bản dùng thử miễn phí có thể có hạn chế về tính năng hoặc kích thước tài liệu.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi tạo tập sách PDF?**
-   Giảm thiểu các hoạt động không cần thiết, sử dụng cấu trúc dữ liệu hiệu quả và quản lý tài nguyên một cách cẩn thận.
+**Làm thế nào để tối ưu hóa hiệu suất khi tạo tập sách PDF?**  
+Giảm thiểu các hoạt động không cần thiết, sử dụng cấu trúc dữ liệu hiệu quả và quản lý tài nguyên một cách cẩn thận.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

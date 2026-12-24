@@ -182,17 +182,17 @@ Probeer deze oplossing eens te implementeren in een van uw projecten! Als u vrag
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor Java?**  
-   Aspose.PDF voor Java is een bibliotheek waarmee ontwikkelaars programmatisch informatie uit PDF-documenten kunnen maken, wijzigen en extraheren.
+**Wat is Aspose.PDF voor Java?**  
+Aspose.PDF voor Java is een bibliotheek waarmee ontwikkelaars programmatisch informatie uit PDF-documenten kunnen maken, wijzigen en extraheren.
 
-2. **Hoe installeer ik Aspose.PDF in mijn project?**  
-   Voeg het toe als een Maven- of Gradle-afhankelijkheid en zorg ervoor dat u indien nodig de juiste licentie hebt.
+**Hoe installeer ik Aspose.PDF in mijn project?**  
+Voeg het toe als een Maven- of Gradle-afhankelijkheid en zorg ervoor dat u indien nodig de juiste licentie hebt.
 
-3. **Kan ik Aspose.PDF gebruiken voor commerciële projecten?**  
-   Ja, maar zorg ervoor dat u een juiste licentie verkrijgt van [Aspose](https://purchase.aspose.com/buy).
+**Kan ik Aspose.PDF gebruiken voor commerciële projecten?**  
+Ja, maar zorg ervoor dat u een juiste licentie verkrijgt van [Aspose](https://purchase.aspose.com/buy).
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het extraheren van tekst uit PDF's?**  
-   Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en ontbrekende afhankelijkheden.
+**Wat zijn enkele veelvoorkomende problemen bij het extraheren van tekst uit PDF's?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en ontbrekende afhankelijkheden.
 
-5. **Hoe kan ik de prestaties van mijn PDF-verwerkingsapplicatie verbeteren?**  
-   Optimaliseer het geheugengebruik, verwerk in batches en overweeg indien van toepassing asynchrone bewerkingen.
+**Hoe kan ik de prestaties van mijn PDF-verwerkingsapplicatie verbeteren?**  
+Optimaliseer het geheugengebruik, verwerk in batches en overweeg indien van toepassing asynchrone bewerkingen.

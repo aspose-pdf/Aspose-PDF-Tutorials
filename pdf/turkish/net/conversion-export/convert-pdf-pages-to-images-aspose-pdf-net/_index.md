@@ -133,16 +133,21 @@ Uygulamalarınızı daha da zenginleştirmek için Aspose.PDF'nin metin çıkarm
 Bu çözümü projenizde uygulamaya çalışın ve belge işleme görevlerinizi ne kadar kolaylaştırdığını görün!
 
 ## SSS Bölümü
-1. **PDF sayfalarını JPEG yerine PNG'ye nasıl dönüştürebilirim?**
-   - Kullanmak `ImageFormat.Png` aradığında `GetNextImage()` PNG çıktısı için.
-2. **Aspose.PDF'i kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut, ancak ek özellikler için lisans gerekiyor.
-3. **Şifreli PDF'leri dönüştürebilir miyim?**
-   - Evet, şifreyi kullanarak sağlayın `BindPdf` bunu kabul eden bir aşırı yük ile.
-4. **Görüntülerim bulanıksa ne yapmalıyım?**
-   - Daha iyi kalite için dönüştürmeden önce görüntü çözünürlük ayarlarını düzenleyin.
-5. **Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**
-   - Entegrasyon olanakları için REST API'lerini keşfedin veya Aspose Cloud hizmetlerini kullanın.
+
+**PDF sayfalarını JPEG yerine PNG'ye nasıl dönüştürebilirim?**  
+Kullanmak `ImageFormat.Png` aradığında `GetNextImage()` PNG çıktısı için.
+
+**Aspose.PDF'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut, ancak ek özellikler için lisans gerekiyor.
+
+**Şifreli PDF'leri dönüştürebilir miyim?**  
+Evet, şifreyi kullanarak sağlayın `BindPdf` bunu kabul eden bir aşırı yük ile.
+
+**Görüntülerim bulanıksa ne yapmalıyım?**  
+Daha iyi kalite için dönüştürmeden önce görüntü çözünürlük ayarlarını düzenleyin.
+
+**Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**  
+Entegrasyon olanakları için REST API'lerini keşfedin veya Aspose Cloud hizmetlerini kullanın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

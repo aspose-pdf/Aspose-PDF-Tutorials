@@ -128,20 +128,20 @@ Siap untuk membuka potensi penuh pengelolaan PDF Anda? Terapkan solusi ini pada 
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.PDF for .NET digunakan?**
-   - Ini adalah pustaka komprehensif untuk membuat, memodifikasi, dan mengelola file PDF dalam aplikasi .NET.
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah pustaka komprehensif untuk membuat, memodifikasi, dan mengelola file PDF dalam aplikasi .NET.
 
-2. **Bisakah saya mendekripsi berkas PDF apa pun menggunakan Aspose.PDF?**
-   - Ya, selama Anda memiliki kata sandi pemilik atau pengguna yang benar.
+**Bisakah saya mendekripsi berkas PDF apa pun menggunakan Aspose.PDF?**  
+Ya, selama Anda memiliki kata sandi pemilik atau pengguna yang benar.
 
-3. **Apa sajakah penggunaan alternatif Aspose.PDF selain dekripsi?**
-   - Anda dapat menggunakannya untuk menambahkan tanda air, mengonversi ke format lain, dan banyak lagi.
+**Apa sajakah penggunaan alternatif Aspose.PDF selain dekripsi?**  
+Anda dapat menggunakannya untuk menambahkan tanda air, mengonversi ke format lain, dan banyak lagi.
 
-4. **Bagaimana cara menangani kesalahan selama dekripsi?**
-   - Pastikan kata sandi Anda benar dan periksa masalah integritas berkas.
+**Bagaimana cara menangani kesalahan selama dekripsi?**  
+Pastikan kata sandi Anda benar dan periksa masalah integritas berkas.
 
-5. **Apakah ada batasan ukuran PDF yang dapat saya dekripsi?**
-   - Aspose.PDF mendukung berkas besar, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem yang tersedia.
+**Apakah ada batasan ukuran PDF yang dapat saya dekripsi?**  
+Aspose.PDF mendukung berkas besar, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem yang tersedia.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

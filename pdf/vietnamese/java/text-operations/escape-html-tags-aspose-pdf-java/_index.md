@@ -126,16 +126,20 @@ Hướng dẫn này đề cập đến việc thoát khỏi các thẻ HTML và 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.PDF cho Java là gì?**
-   - Nó được sử dụng để tạo, thao tác và chuyển đổi các tệp PDF trong các ứng dụng Java.
-2. **Tôi có thể tùy chỉnh CSS được áp dụng trong PDF không?**
-   - Có, bạn có thể xác định kiểu CSS tùy chỉnh để kiểm soát giao diện của nội dung HTML trong tệp PDF được tạo.
-3. **Làm thế nào để xử lý các tài liệu lớn bằng Aspose.PDF?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và chỉ xử lý các phần cần thiết để xử lý các tài liệu lớn một cách hiệu quả.
-4. **Có thể thêm chữ ký số vào PDF bằng Aspose.PDF cho Java không?**
-   - Có, Aspose.PDF hỗ trợ thêm chữ ký số để đảm bảo tính toàn vẹn và xác thực của tài liệu.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho Java ở đâu?**
-   - Kiểm tra các [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) và khám phá các hướng dẫn và hướng dẫn có sẵn.
+**Công dụng chính của Aspose.PDF cho Java là gì?**  
+Nó được sử dụng để tạo, thao tác và chuyển đổi các tệp PDF trong các ứng dụng Java.
+
+**Tôi có thể tùy chỉnh CSS được áp dụng trong PDF không?**  
+Có, bạn có thể xác định kiểu CSS tùy chỉnh để kiểm soát giao diện của nội dung HTML trong tệp PDF được tạo.
+
+**Làm thế nào để xử lý các tài liệu lớn bằng Aspose.PDF?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và chỉ xử lý các phần cần thiết để xử lý các tài liệu lớn một cách hiệu quả.
+
+**Có thể thêm chữ ký số vào PDF bằng Aspose.PDF cho Java không?**  
+Có, Aspose.PDF hỗ trợ thêm chữ ký số để đảm bảo tính toàn vẹn và xác thực của tài liệu.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho Java ở đâu?**  
+Kiểm tra các [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) và khám phá các hướng dẫn và hướng dẫn có sẵn.
 
 ## Tài nguyên
 

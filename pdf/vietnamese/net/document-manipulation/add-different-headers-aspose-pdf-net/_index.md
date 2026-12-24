@@ -141,16 +141,21 @@ Bây giờ bạn đã học cách thêm các tiêu đề khác nhau vào PDF b�
 - Khám phá khả năng tích hợp với các hệ thống khác để xử lý PDF tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF được sử dụng để làm gì?**
-   - Aspose.PDF cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tài liệu PDF theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.PDF?**
-   - Sử dụng NuGet Package Manager hoặc các công cụ dòng lệnh như .NET CLI như mô tả ở trên.
-3. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
-4. **Những lợi ích chính của việc sử dụng dấu văn bản trong tệp PDF là gì?**
-   - Chúng cho phép tùy chỉnh và xây dựng thương hiệu thống nhất trên các trang hoặc phần khác nhau trong tài liệu.
-5. **Làm thế nào để xử lý lỗi trong quá trình xử lý PDF bằng Aspose.PDF?**
-   - Sử dụng các kỹ thuật xử lý ngoại lệ để nắm bắt và giải quyết mọi vấn đề phát sinh trong quá trình thực hiện.
+
+**Aspose.PDF được sử dụng để làm gì?**  
+Aspose.PDF cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tài liệu PDF theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.PDF?**  
+Sử dụng NuGet Package Manager hoặc các công cụ dòng lệnh như .NET CLI như mô tả ở trên.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
+
+**Những lợi ích chính của việc sử dụng dấu văn bản trong tệp PDF là gì?**  
+Chúng cho phép tùy chỉnh và xây dựng thương hiệu thống nhất trên các trang hoặc phần khác nhau trong tài liệu.
+
+**Làm thế nào để xử lý lỗi trong quá trình xử lý PDF bằng Aspose.PDF?**  
+Sử dụng các kỹ thuật xử lý ngoại lệ để nắm bắt và giải quyết mọi vấn đề phát sinh trong quá trình thực hiện.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

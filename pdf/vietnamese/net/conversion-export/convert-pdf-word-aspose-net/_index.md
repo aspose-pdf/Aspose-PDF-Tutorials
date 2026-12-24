@@ -163,16 +163,21 @@ Hướng dẫn này cung cấp hướng dẫn từng bước để chuyển đ�
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu sâu hơn về các khả năng của Aspose.PDF và tích hợp các tính năng này với các ứng dụng hoặc dịch vụ khác mà bạn có thể sử dụng.
 
 ## Phần Câu hỏi thường gặp
-1. **Những lợi ích chính của việc sử dụng Aspose.PDF cho .NET là gì?**
-   - Nó cung cấp nhiều tùy chọn xử lý PDF, bao gồm chuyển đổi sang nhiều định dạng.
-2. **Tôi có thể chuyển đổi các tệp PDF được bảo vệ bằng mật khẩu bằng Aspose.PDF không?**
-   - Có, miễn là bạn có đủ quyền và mật khẩu cần thiết.
-3. **Tôi phải xử lý các tập tin lớn như thế nào trong quá trình chuyển đổi?**
-   - Sử dụng kỹ thuật xử lý hàng loạt hoặc quản lý bộ nhớ để tối ưu hóa hiệu suất.
-4. **Có hỗ trợ chuyển đổi hình ảnh trong PDF sang DOCX không?**
-   - Có, Aspose.PDF vẫn duy trì tính toàn vẹn của hình ảnh khi chuyển đổi.
-5. **Phải làm sao nếu tệp DOC/DOCX đã chuyển đổi của tôi không giữ nguyên định dạng?**
-   - Điều chỉnh `DocSaveOptions` các tham số để phù hợp hơn với bố cục tài liệu nguồn của bạn.
+
+**Những lợi ích chính của việc sử dụng Aspose.PDF cho .NET là gì?**  
+Nó cung cấp nhiều tùy chọn xử lý PDF, bao gồm chuyển đổi sang nhiều định dạng.
+
+**Tôi có thể chuyển đổi các tệp PDF được bảo vệ bằng mật khẩu bằng Aspose.PDF không?**  
+Có, miễn là bạn có đủ quyền và mật khẩu cần thiết.
+
+**Tôi phải xử lý các tập tin lớn như thế nào trong quá trình chuyển đổi?**  
+Sử dụng kỹ thuật xử lý hàng loạt hoặc quản lý bộ nhớ để tối ưu hóa hiệu suất.
+
+**Có hỗ trợ chuyển đổi hình ảnh trong PDF sang DOCX không?**  
+Có, Aspose.PDF vẫn duy trì tính toàn vẹn của hình ảnh khi chuyển đổi.
+
+**Phải làm sao nếu tệp DOC/DOCX đã chuyển đổi của tôi không giữ nguyên định dạng?**  
+Điều chỉnh `DocSaveOptions` các tham số để phù hợp hơn với bố cục tài liệu nguồn của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

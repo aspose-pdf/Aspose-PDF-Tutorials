@@ -127,16 +127,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách thiết l�
 Hãy nắm bắt kiến thức này và bắt đầu chuyển đổi quy trình làm việc PDF của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Bố cục trang N-up là gì?**
-   - Bố cục trang N-up là cách kết hợp nhiều trang của một tài liệu thành một bằng cách chỉ định các hàng và cột, tối ưu hóa việc sử dụng không gian.
-2. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ như xử lý theo lô và đảm bảo xử lý các đối tượng đúng cách.
-3. **MakeNUp có thể tự động điều chỉnh kích thước trang không?**
-   - Có, nó cho phép thêm các tham số để tùy chỉnh kích thước trang đầu ra ngoài các cài đặt mặc định.
-4. **Phiên bản dùng thử miễn phí của Aspose.PDF là gì?**
-   - Có thể xin giấy phép tạm thời cho mục đích đánh giá từ [Phần tải xuống của Aspose](https://releases.aspose.com/pdf/net/).
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Diễn đàn cộng đồng Aspose cung cấp nhiều nguồn tài nguyên và tùy chọn hỗ trợ tại [trang hỗ trợ](https://forum.aspose.com/c/pdf/10).
+
+**Bố cục trang N-up là gì?**  
+Bố cục trang N-up là cách kết hợp nhiều trang của một tài liệu thành một bằng cách chỉ định các hàng và cột, tối ưu hóa việc sử dụng không gian.
+
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ như xử lý theo lô và đảm bảo xử lý các đối tượng đúng cách.
+
+**MakeNUp có thể tự động điều chỉnh kích thước trang không?**  
+Có, nó cho phép thêm các tham số để tùy chỉnh kích thước trang đầu ra ngoài các cài đặt mặc định.
+
+**Phiên bản dùng thử miễn phí của Aspose.PDF là gì?**  
+Có thể xin giấy phép tạm thời cho mục đích đánh giá từ [Phần tải xuống của Aspose](https://releases.aspose.com/pdf/net/).
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Diễn đàn cộng đồng Aspose cung cấp nhiều nguồn tài nguyên và tùy chọn hỗ trợ tại [trang hỗ trợ](https://forum.aspose.com/c/pdf/10).
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết và tài liệu tham khảo API trên [Trang tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).

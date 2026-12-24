@@ -129,16 +129,21 @@ Megtanultad, hogyan adhatsz oldalszámokat PDF dokumentumokhoz az Aspose.PDF for
 **Következő lépések**Fedezze fel az Aspose.PDF további funkcióit, például a szövegkinyerést vagy a PDF-konvertálást, hogy szélesítse dokumentumkezelési lehetőségeit.
 
 ## GYIK szekció
-1. **Mi a különbség az előtér- és a háttérbélyegzők között?**
-   - Az előtérbeli pecsétek a tartalom tetején, míg a háttérbeli pecsétek mögötte jelennek meg.
-2. **Meg tudom változtatni az oldalszámok betűstílusát?**
-   - Igen, használom `FontRepository` különböző betűtípusok és stílusok kiválasztásához.
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használd ki az Aspose.PDF memóriakezelési funkcióit, és optimalizáld a kódodat a jobb teljesítmény érdekében.
-4. **Mi van, ha a dokumentum könyvtárának elérési útja helytelen?**
-   - Ellenőrizze a megadott elérési utakat `dataDir` és `outputDir`.
-5. **Testreszabhatom az oldalszámozás formátumát?**
-   - Igen, módosítsa a karakterlánc formátumát a következőn belül: `setFormat()` hogy megfeleljen az Ön preferenciáinak.
+
+**Mi a különbség az előtér- és a háttérbélyegzők között?**  
+Az előtérbeli pecsétek a tartalom tetején, míg a háttérbeli pecsétek mögötte jelennek meg.
+
+**Meg tudom változtatni az oldalszámok betűstílusát?**  
+Igen, használom `FontRepository` különböző betűtípusok és stílusok kiválasztásához.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használd ki az Aspose.PDF memóriakezelési funkcióit, és optimalizáld a kódodat a jobb teljesítmény érdekében.
+
+**Mi van, ha a dokumentum könyvtárának elérési útja helytelen?**  
+Ellenőrizze a megadott elérési utakat `dataDir` és `outputDir`.
+
+**Testreszabhatom az oldalszámozás formátumát?**  
+Igen, módosítsa a karakterlánc formátumát a következőn belül: `setFormat()` hogy megfeleljen az Ön preferenciáinak.
 
 ## Erőforrás
 - [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/)

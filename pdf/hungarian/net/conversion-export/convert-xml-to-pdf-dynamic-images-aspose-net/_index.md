@@ -145,16 +145,21 @@ Most már elsajátítottad az XML adatok dinamikus képeket tartalmazó PDF fáj
 Készen állsz mélyebbre merülni? Próbáld ki ezeket a technikákat a projektjeidben, és tárj fel új lehetőségeket a PDF-ekben!
 
 ## GYIK szekció
-1. **Mi az XML PDF-be konvertálásának elsődleges felhasználási esete az Aspose.PDF segítségével?**
-   - Dokumentumgenerálás automatizálása olyan esetekben, amikor a strukturált adatokat professzionálisan kell megjeleníteni.
-2. **Hogyan kezeljem a nagy adathalmazokat PDF-be konvertáláskor?**
-   - Dolgozd fel kötegekben, és győződj meg róla, hogy a rendszered rendelkezik elegendő memória-erőforrással.
-3. **Beágyazhatok több képet dinamikusan egyetlen PDF fájlba?**
-   - Igen, az XML struktúrán belüli különböző képelemekhez elérési utak hozzárendelésével.
-4. **Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**
-   - Ingyenes próbaverzió, ideiglenes licenc vagy teljes vásárlás kereskedelmi használatra.
-5. **Hol találok további forrásokat és dokumentációt az Aspose.PDF-ről?**
-   - Látogassa meg a hivatalos [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/) és letöltési részleg.
+
+**Mi az XML PDF-be konvertálásának elsődleges felhasználási esete az Aspose.PDF segítségével?**  
+Dokumentumgenerálás automatizálása olyan esetekben, amikor a strukturált adatokat professzionálisan kell megjeleníteni.
+
+**Hogyan kezeljem a nagy adathalmazokat PDF-be konvertáláskor?**  
+Dolgozd fel kötegekben, és győződj meg róla, hogy a rendszered rendelkezik elegendő memória-erőforrással.
+
+**Beágyazhatok több képet dinamikusan egyetlen PDF fájlba?**  
+Igen, az XML struktúrán belüli különböző képelemekhez elérési utak hozzárendelésével.
+
+**Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**  
+Ingyenes próbaverzió, ideiglenes licenc vagy teljes vásárlás kereskedelmi használatra.
+
+**Hol találok további forrásokat és dokumentációt az Aspose.PDF-ről?**  
+Látogassa meg a hivatalos [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/) és letöltési részleg.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

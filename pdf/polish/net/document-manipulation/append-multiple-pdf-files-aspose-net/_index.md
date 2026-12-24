@@ -149,16 +149,21 @@ Udało Ci się nauczyć, jak dołączać wiele plików PDF za pomocą biblioteki
 **Następne kroki**Poznaj więcej funkcji pakietu Aspose.PDF dla platformy .NET i rozważ integrację tej funkcjonalności z większymi projektami lub systemami.
 
 ## Sekcja FAQ
-1. **Jakiej wersji .NET potrzebuję, aby używać Aspose.PDF?**
-   - Wymagany jest .NET Framework 4.5 lub nowszy.
-2. **Czy mogę dodać więcej niż trzy pliki PDF jednocześnie?**
-   - Tak, dostosuj rozmiar `portStreams` ułóż odpowiednio.
-3. **Czy istnieje możliwość podglądu połączonego pliku PDF przed jego trwałym zapisaniem?**
-   - Chociaż Aspose.PDF nie oferuje możliwości bezpośredniego podglądu, można zapisać go w pliku tymczasowym i otworzyć do przeglądu.
-4. **Jak postępować z plikami PDF chronionymi hasłem?**
-   - Używać `PdfFileSecurity` klasa w połączeniu z `PdfFileEditor` aby odblokować pliki przed dołączeniem.
-5. **Jakie są alternatywy dla Aspose.PDF do scalania plików PDF?**
-   - Alternatywami są iTextSharp i PdfSharp, choć mogą im brakować kompleksowych funkcji oferowanych przez Aspose.PDF.
+
+**Jakiej wersji .NET potrzebuję, aby używać Aspose.PDF?**  
+Wymagany jest .NET Framework 4.5 lub nowszy.
+
+**Czy mogę dodać więcej niż trzy pliki PDF jednocześnie?**  
+Tak, dostosuj rozmiar `portStreams` ułóż odpowiednio.
+
+**Czy istnieje możliwość podglądu połączonego pliku PDF przed jego trwałym zapisaniem?**  
+Chociaż Aspose.PDF nie oferuje możliwości bezpośredniego podglądu, można zapisać go w pliku tymczasowym i otworzyć do przeglądu.
+
+**Jak postępować z plikami PDF chronionymi hasłem?**  
+Używać `PdfFileSecurity` klasa w połączeniu z `PdfFileEditor` aby odblokować pliki przed dołączeniem.
+
+**Jakie są alternatywy dla Aspose.PDF do scalania plików PDF?**  
+Alternatywami są iTextSharp i PdfSharp, choć mogą im brakować kompleksowych funkcji oferowanych przez Aspose.PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -141,16 +141,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF's digitaal kunt ondert
 
 ## FAQ-sectie
 
-1. **Wat is PKCS#1?**
-   - Een cryptografische standaard voor het veilig aanmaken van handtekeningen.
-2. **Hoe krijg ik een gratis proefversie van Aspose.PDF?**
-   - Bezoek de [Gratis proefperiode](https://releases.aspose.com/pdf/net/) pagina op hun website.
-3. **Kan ik meerdere pagina's in één keer ondertekenen?**
-   - Ja, u kunt voor elke pagina andere handtekeninggegevens opgeven.
-4. **Wat moet ik doen als mijn digitale handtekening niet correct wordt weergegeven?**
-   - Controleer de rechthoekinstellingen en de afbeeldingspaden.
-5. **Hoe veilig is het ondertekeningsproces van Aspose.PDF?**
-   - Er worden industriestandaard encryptiemethoden gebruikt, wat een robuuste beveiliging garandeert.
+**Wat is PKCS#1?**  
+Een cryptografische standaard voor het veilig aanmaken van handtekeningen.
+
+**Hoe krijg ik een gratis proefversie van Aspose.PDF?**  
+Bezoek de [Gratis proefperiode](https://releases.aspose.com/pdf/net/) pagina op hun website.
+
+**Kan ik meerdere pagina's in één keer ondertekenen?**  
+Ja, u kunt voor elke pagina andere handtekeninggegevens opgeven.
+
+**Wat moet ik doen als mijn digitale handtekening niet correct wordt weergegeven?**  
+Controleer de rechthoekinstellingen en de afbeeldingspaden.
+
+**Hoe veilig is het ondertekeningsproces van Aspose.PDF?**  
+Er worden industriestandaard encryptiemethoden gebruikt, wat een robuuste beveiliging garandeert.
 
 ## Bronnen
 

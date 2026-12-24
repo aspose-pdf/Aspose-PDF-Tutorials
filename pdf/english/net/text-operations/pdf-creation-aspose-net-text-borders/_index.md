@@ -153,20 +153,20 @@ Ready to dive deeper? Try implementing your solutions and explore the extensive 
 
 ## FAQ Section
 
-1. **How do I customize text alignment in a PDF using Aspose.PDF?**
-   - Use `TextState.HorizontalAlignment` property to align text left, center, or right.
+**How do I customize text alignment in a PDF using Aspose.PDF?**  
+Use `TextState.HorizontalAlignment` property to align text left, center, or right.
 
-2. **Can I add multiple pages with different content types (e.g., images and tables) to the same document?**
-   - Yes, use methods like `Page.Paragraphs.Add()` for adding various content types to each page individually.
+**Can I add multiple pages with different content types (e.g., images and tables) to the same document?**  
+Yes, use methods like `Page.Paragraphs.Add()` for adding various content types to each page individually.
 
-3. **Is it possible to save a PDF in formats other than PDF using Aspose.PDF?**
-   - While primarily designed for PDF manipulation, some conversion features are available; refer to the documentation for specifics.
+**Is it possible to save a PDF in formats other than PDF using Aspose.PDF?**  
+While primarily designed for PDF manipulation, some conversion features are available; refer to the documentation for specifics.
 
-4. **How do I handle large datasets when generating PDFs?**
-   - Utilize paging and optimize data loading strategies to manage memory effectively.
+**How do I handle large datasets when generating PDFs?**  
+Utilize paging and optimize data loading strategies to manage memory effectively.
 
-5. **What if my text does not fit within a page boundary?**
-   - Adjust your text positioning or use automatic pagination features provided by Aspose.PDF.
+**What if my text does not fit within a page boundary?**  
+Adjust your text positioning or use automatic pagination features provided by Aspose.PDF.
 
 ## Resources
 

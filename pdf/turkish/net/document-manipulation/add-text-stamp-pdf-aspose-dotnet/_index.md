@@ -144,20 +144,21 @@ Artık Aspose.PDF for .NET kullanarak bir PDF'e metin damgası eklemeyi, görün
 - Aspose.PDF'in sunduğu daha gelişmiş özellikleri keşfedin.
 
 ## SSS Bölümü (H2)
-1. **Bir PDF'e birden fazla pul nasıl eklerim?** 
-   Ek oluşturabilirsiniz `TextStamp` nesneleri kullanın ve kullanın `AddStamp()` Yöntemi belgenizin farklı sayfalarında veya bölümlerinde uygulayın.
 
-2. **Pulun dönüş açısını değiştirebilir miyim?**
-   Evet, kullanın `Rotate` önceden tanımlanmış sabitleri kullanarak istenilen açıyı ayarlama özelliği `Rotation.on90`.
+**Bir PDF'e birden fazla pul nasıl eklerim?**  
+Ek oluşturabilirsiniz `TextStamp` nesneleri kullanın ve kullanın `AddStamp()` Yöntemi belgenizin farklı sayfalarında veya bölümlerinde uygulayın.
 
-3. **İngilizce dışındaki dillerde metin damgaları eklemek mümkün müdür?**
-   Kesinlikle! Aspose.PDF farklı betikler ve diller için geniş bir yazı tipi yelpazesini destekler.
+**Pulun dönüş açısını değiştirebilir miyim?**  
+Evet, kullanın `Rotate` önceden tanımlanmış sabitleri kullanarak istenilen açıyı ayarlama özelliği `Rotation.on90`.
 
-4. **Peki ya bunun yerine bir resim damgası eklemek istersem?**
-   Kullanabilirsiniz `ImageStamp` Benzer özelleştirme seçenekleri sunan, resimleri damga olarak ekleme sınıfı.
+**İngilizce dışındaki dillerde metin damgaları eklemek mümkün müdür?**  
+Kesinlikle! Aspose.PDF farklı betikler ve diller için geniş bir yazı tipi yelpazesini destekler.
 
-5. **PDF kaydederken oluşan hataları nasıl düzeltebilirim?**
-   Kaydetme işlemlerinizde try-catch bloklarını kullanın ve sorun giderme için istisna ayrıntılarını kontrol edin.
+**Peki ya bunun yerine bir resim damgası eklemek istersem?**  
+Kullanabilirsiniz `ImageStamp` Benzer özelleştirme seçenekleri sunan, resimleri damga olarak ekleme sınıfı.
+
+**PDF kaydederken oluşan hataları nasıl düzeltebilirim?**  
+Kaydetme işlemlerinizde try-catch bloklarını kullanın ve sorun giderme için istisna ayrıntılarını kontrol edin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -127,20 +127,21 @@ Bằng cách thiết lập siêu dữ liệu PDF bằng Aspose.PDF cho Java, b�
 Tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao của Aspose.PDF hoặc tích hợp chức năng này vào các hệ thống lớn hơn. Hãy thử triển khai giải pháp trong các dự án của bạn và xem sự khác biệt mà nó tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Siêu dữ liệu trong PDF là gì?**
-   - Siêu dữ liệu bao gồm thông tin như tác giả, tiêu đề, từ khóa và thông tin chi tiết về người tạo trong tệp PDF.
 
-2. **Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**
-   - Có, bạn có thể dùng thử miễn phí nhưng sẽ có giới hạn về cách sử dụng.
+**Siêu dữ liệu trong PDF là gì?**  
+Siêu dữ liệu bao gồm thông tin như tác giả, tiêu đề, từ khóa và thông tin chi tiết về người tạo trong tệp PDF.
 
-3. **Làm thế nào để cập nhật siêu dữ liệu của tệp PDF hiện có?**
-   - Sử dụng `PdfFileInfo` để mở tài liệu và đặt giá trị mới cho các trường siêu dữ liệu trước khi lưu.
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép không?**  
+Có, bạn có thể dùng thử miễn phí nhưng sẽ có giới hạn về cách sử dụng.
 
-4. **Tôi phải làm gì nếu những thay đổi của tôi không được phản ánh trong tệp PDF đầu ra?**
-   - Xác minh đường dẫn đầu ra của bạn là chính xác và đảm bảo bạn đang sử dụng phiên bản Aspose.PDF mới nhất.
+**Làm thế nào để cập nhật siêu dữ liệu của tệp PDF hiện có?**  
+Sử dụng `PdfFileInfo` để mở tài liệu và đặt giá trị mới cho các trường siêu dữ liệu trước khi lưu.
 
-5. **Có thể tự động hóa quy trình này cho nhiều tệp không?**
-   - Có, bạn có thể lặp lại một tập hợp các tệp PDF và áp dụng các phương pháp này theo cách lập trình.
+**Tôi phải làm gì nếu những thay đổi của tôi không được phản ánh trong tệp PDF đầu ra?**  
+Xác minh đường dẫn đầu ra của bạn là chính xác và đảm bảo bạn đang sử dụng phiên bản Aspose.PDF mới nhất.
+
+**Có thể tự động hóa quy trình này cho nhiều tệp không?**  
+Có, bạn có thể lặp lại một tập hợp các tệp PDF và áp dụng các phương pháp này theo cách lập trình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

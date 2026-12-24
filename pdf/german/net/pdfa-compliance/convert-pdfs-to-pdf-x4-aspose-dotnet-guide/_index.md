@@ -150,20 +150,20 @@ Nächste Schritte könnten die Erkundung weiterer Funktionen von Aspose.PDF oder
 
 ## FAQ-Bereich
 
-1. **Was ist PDF/X-4?**
-   - Es handelt sich um ein standardisiertes Format für hochwertigen Druck, das Transparenz und Farbmanagement unterstützt.
+**Was ist PDF/X-4?**  
+Es handelt sich um ein standardisiertes Format für hochwertigen Druck, das Transparenz und Farbmanagement unterstützt.
 
-2. **Kann ich Aspose.PDF verwenden, ohne es sofort zu kaufen?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz, um die Funktionen zu erkunden.
+**Kann ich Aspose.PDF verwenden, ohne es sofort zu kaufen?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz, um die Funktionen zu erkunden.
 
-3. **Hat die Konvertierung in PDF/X-4 Auswirkungen auf den Inhalt des Originaldokuments?**
-   - Der Konvertierungsprozess stellt die Konformität sicher, kann jedoch aus Kompatibilitätsgründen nicht unterstützte Elemente ändern.
+**Hat die Konvertierung in PDF/X-4 Auswirkungen auf den Inhalt des Originaldokuments?**  
+Der Konvertierungsprozess stellt die Konformität sicher, kann jedoch aus Kompatibilitätsgründen nicht unterstützte Elemente ändern.
 
-4. **Was passiert, wenn bei der Konvertierung Fehler auftreten?**
-   - Überprüfen Sie Ihre ICC-Profile und stellen Sie sicher, dass alle Abhängigkeiten richtig eingerichtet sind.
+**Was passiert, wenn bei der Konvertierung Fehler auftreten?**  
+Überprüfen Sie Ihre ICC-Profile und stellen Sie sicher, dass alle Abhängigkeiten richtig eingerichtet sind.
 
-5. **Wie kann ich die Leistung beim Konvertieren großer Dokumente optimieren?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und erwägen Sie, Aufgaben in kleinere, überschaubare Teile aufzuteilen.
+**Wie kann ich die Leistung beim Konvertieren großer Dokumente optimieren?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken und erwägen Sie, Aufgaben in kleinere, überschaubare Teile aufzuteilen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

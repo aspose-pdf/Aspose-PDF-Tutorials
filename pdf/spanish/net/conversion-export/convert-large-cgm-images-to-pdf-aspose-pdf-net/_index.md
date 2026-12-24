@@ -117,16 +117,21 @@ En esta guía, explicamos cómo convertir imágenes CGM grandes a documentos PDF
 A continuación, considere explorar características adicionales de Aspose.PDF o integrarlo con otros sistemas para obtener soluciones mejoradas de gestión de documentos.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo manejo archivos de gran tamaño durante la conversión?**
-   - Optimice el tamaño de la página y procese archivos por lotes para administrar los recursos de manera eficiente.
-2. **¿Puedo convertir otros formatos de imagen usando Aspose.PDF?**
-   - Sí, Aspose.PDF admite varios formatos de imagen más allá de CGM.
-3. **¿Cuál es la mejor manera de solucionar errores de conversión?**
-   - Verifique las rutas de los archivos de entrada y asegúrese de que todas las dependencias estén instaladas correctamente.
-4. **¿Es posible automatizar este proceso para múltiples archivos?**
-   - ¡Por supuesto! Implementa el procesamiento por lotes en tu script para mayor eficiencia.
-5. **¿Cómo obtengo una licencia temporal para Aspose.PDF?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia de prueba gratuita.
+
+**¿Cómo manejo archivos de gran tamaño durante la conversión?**  
+Optimice el tamaño de la página y procese archivos por lotes para administrar los recursos de manera eficiente.
+
+**¿Puedo convertir otros formatos de imagen usando Aspose.PDF?**  
+Sí, Aspose.PDF admite varios formatos de imagen más allá de CGM.
+
+**¿Cuál es la mejor manera de solucionar errores de conversión?**  
+Verifique las rutas de los archivos de entrada y asegúrese de que todas las dependencias estén instaladas correctamente.
+
+**¿Es posible automatizar este proceso para múltiples archivos?**  
+¡Por supuesto! Implementa el procesamiento por lotes en tu script para mayor eficiencia.
+
+**¿Cómo obtengo una licencia temporal para Aspose.PDF?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia de prueba gratuita.
 
 ## Recursos
 - **Documentación**:Explore guías detalladas y referencias API en [Documentación de Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

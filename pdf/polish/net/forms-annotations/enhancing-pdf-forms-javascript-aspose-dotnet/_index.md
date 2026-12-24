@@ -124,20 +124,21 @@ Poznaj dodatkowe funkcje oferowane przez Aspose.PDF, które umożliwiają jeszcz
 Spróbuj zastosować te techniki w swoich projektach i zobacz, jak mogą usprawnić Twój obieg pracy z plikami PDF!
 
 ## Sekcja FAQ
-1. **Czy mogę stosować akcje JavaScript do wszystkich pól formularza?**
-   - Tak, możesz stosować akcje JavaScript w przypadku dowolnego pola formularza, pobierając je za pomocą nazwy i ustawiając odpowiednią akcję.
 
-2. **Jakie są typowe przypadki użycia języka JavaScript w plikach PDF?**
-   - Typowe przypadki użycia obejmują walidację danych wejściowych, obliczenia dynamiczne i formatowanie warunkowe.
+**Czy mogę stosować akcje JavaScript do wszystkich pól formularza?**  
+Tak, możesz stosować akcje JavaScript w przypadku dowolnego pola formularza, pobierając je za pomocą nazwy i ustawiając odpowiednią akcję.
 
-3. **Jak radzić sobie z błędami podczas konfigurowania akcji JavaScript?**
-   - Sprawdź, czy w skryptach nie ma błędów składniowych i upewnij się, że nazwy pól dokładnie odpowiadają tym w dokumencie.
+**Jakie są typowe przypadki użycia języka JavaScript w plikach PDF?**  
+Typowe przypadki użycia obejmują walidację danych wejściowych, obliczenia dynamiczne i formatowanie warunkowe.
 
-4. **Czy można zintegrować Aspose.PDF z innymi systemami?**
-   - Tak, Aspose.PDF można zintegrować z różnymi systemami, np. bazami danych lub narzędziami CRM, w celu usprawnienia przetwarzania danych.
+**Jak radzić sobie z błędami podczas konfigurowania akcji JavaScript?**  
+Sprawdź, czy w skryptach nie ma błędów składniowych i upewnij się, że nazwy pól dokładnie odpowiadają tym w dokumencie.
 
-5. **Jaki jest najlepszy sposób zarządzania wydajnością podczas pracy z dużymi plikami PDF?**
-   - Efektywne zarządzanie pamięcią i optymalizacja wykonywania skryptów są kluczowe dla utrzymania wydajności w przypadku dużych dokumentów.
+**Czy można zintegrować Aspose.PDF z innymi systemami?**  
+Tak, Aspose.PDF można zintegrować z różnymi systemami, np. bazami danych lub narzędziami CRM, w celu usprawnienia przetwarzania danych.
+
+**Jaki jest najlepszy sposób zarządzania wydajnością podczas pracy z dużymi plikami PDF?**  
+Efektywne zarządzanie pamięcią i optymalizacja wykonywania skryptów są kluczowe dla utrzymania wydajności w przypadku dużych dokumentów.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

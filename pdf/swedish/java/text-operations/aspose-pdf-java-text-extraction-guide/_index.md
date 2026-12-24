@@ -188,20 +188,20 @@ För att ytterligare förbättra dina färdigheter, utforska ytterligare funktio
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Använd batchbehandling och optimera minneshanteringstekniker för att säkerställa smidig prestanda.
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd batchbehandling och optimera minneshanteringstekniker för att säkerställa smidig prestanda.
 
-2. **Kan jag extrahera bilder såväl som text från en PDF med Aspose.PDF för Java?**
-   - Ja, Aspose.PDF stöder bildextrahering; se den officiella dokumentationen för vägledning.
+**Kan jag extrahera bilder såväl som text från en PDF med Aspose.PDF för Java?**  
+Ja, Aspose.PDF stöder bildextrahering; se den officiella dokumentationen för vägledning.
 
-3. **Vad ska jag göra om min extraherade text inte är korrekt formaterad?**
-   - Granska din kod för att se om det finns några saknade parametrar som kan påverka formateringen och se till att de används korrekt. `TextAbsorber` klass.
+**Vad ska jag göra om min extraherade text inte är korrekt formaterad?**  
+Granska din kod för att se om det finns några saknade parametrar som kan påverka formateringen och se till att de används korrekt. `TextAbsorber` klass.
 
-4. **Hur länge gäller ett tillfälligt körkort, och kan det förnyas?**
-   - En tillfällig licens varar vanligtvis i 30 dagar men kan förnyas på begäran via Asposes webbplats.
+**Hur länge gäller ett tillfälligt körkort, och kan det förnyas?**  
+En tillfällig licens varar vanligtvis i 30 dagar men kan förnyas på begäran via Asposes webbplats.
 
-5. **Finns det support tillgänglig om jag stöter på problem med Aspose.PDF för Java?**
-   - Ja, du kan få tillgång till communityforum eller kontakta Asposes professionella support för hjälp.
+**Finns det support tillgänglig om jag stöter på problem med Aspose.PDF för Java?**  
+Ja, du kan få tillgång till communityforum eller kontakta Asposes professionella support för hjälp.
 
 ## Resurser
 

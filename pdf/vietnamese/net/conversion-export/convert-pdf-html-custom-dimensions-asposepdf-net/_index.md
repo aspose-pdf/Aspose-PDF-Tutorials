@@ -175,20 +175,20 @@ Bước tiếp theo, hãy khám phá các tính năng bổ sung do Aspose.PDF cu
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Aspose.PDF for .NET là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
-   
-2. **Tôi có thể tùy chỉnh kiểu viền trang khi chuyển đổi PDF sang HTML không?**
-   - Có, bạn có thể cấu hình các kiểu đường viền khác nhau bằng cách sử dụng `HtmlSaveOptions`.
+**Aspose.PDF dành cho .NET là gì?**  
+Aspose.PDF for .NET là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
 
-3. **Tôi phải xử lý các tài liệu PDF lớn như thế nào trong quá trình chuyển đổi?**
-   - Sử dụng các kỹ thuật hiệu quả về trí nhớ như `MemoryStream` và xử lý hàng loạt.
+**Tôi có thể tùy chỉnh kiểu viền trang khi chuyển đổi PDF sang HTML không?**  
+Có, bạn có thể cấu hình các kiểu đường viền khác nhau bằng cách sử dụng `HtmlSaveOptions`.
 
-4. **Aspose.PDF cho .NET có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ cả .NET Framework và .NET Core, nhưng hãy luôn kiểm tra thông tin chi tiết về khả năng tương thích mới nhất trên trang tài liệu của họ.
+**Tôi phải xử lý các tài liệu PDF lớn như thế nào trong quá trình chuyển đổi?**  
+Sử dụng các kỹ thuật hiệu quả về trí nhớ như `MemoryStream` và xử lý hàng loạt.
 
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
+**Aspose.PDF cho .NET có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ cả .NET Framework và .NET Core, nhưng hãy luôn kiểm tra thông tin chi tiết về khả năng tương thích mới nhất trên trang tài liệu của họ.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
 
 ## Tài nguyên
 

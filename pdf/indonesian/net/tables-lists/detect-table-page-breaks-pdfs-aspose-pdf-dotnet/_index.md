@@ -196,20 +196,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mendeteksi pemisah ha
 
 ## Bagian FAQ (H2)
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Ini adalah pustaka komprehensif yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi dokumen PDF menggunakan C#.
-   
-2. **Bagaimana cara menangani kumpulan data besar tanpa merusak tabel?**
-   - Pertimbangkan untuk membagi data ke beberapa halaman atau menyesuaikan tata letak tabel.
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka komprehensif yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi dokumen PDF menggunakan C#.
 
-3. **Bisakah Aspose.PDF mengelola versi PDF yang berbeda?**
-   - Ya, ini mendukung berbagai spesifikasi PDF.
+**Bagaimana cara menangani kumpulan data besar tanpa merusak tabel?**  
+Pertimbangkan untuk membagi data ke beberapa halaman atau menyesuaikan tata letak tabel.
 
-4. **Bagaimana jika meja saya masih rusak meskipun sudah disesuaikan?**
-   - Periksa masalah pemformatan tersembunyi dan tinjau pengaturan struktur dokumen.
+**Bisakah Aspose.PDF mengelola versi PDF yang berbeda?**  
+Ya, ini mendukung berbagai spesifikasi PDF.
 
-5. **Apakah Aspose.PDF kompatibel dengan .NET Core?**
-   - Tentu saja, ini dibuat untuk mendukung aplikasi .NET modern termasuk .NET Core.
+**Bagaimana jika meja saya masih rusak meskipun sudah disesuaikan?**  
+Periksa masalah pemformatan tersembunyi dan tinjau pengaturan struktur dokumen.
+
+**Apakah Aspose.PDF kompatibel dengan .NET Core?**  
+Tentu saja, ini dibuat untuk mendukung aplikasi .NET modern termasuk .NET Core.
 
 ## Sumber daya
 

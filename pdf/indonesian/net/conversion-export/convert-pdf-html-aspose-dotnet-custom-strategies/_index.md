@@ -212,13 +212,18 @@ Anda kini telah mempelajari cara mengonversi PDF ke HTML menggunakan Aspose.PDF 
 Siap untuk melangkah lebih jauh? Cobalah menerapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF for .NET digunakan?**
-   - Ini adalah perpustakaan untuk manipulasi PDF, termasuk konversi dan pengeditan.
-2. **Bisakah saya mengonversi PDF berukuran besar secara efisien?**
-   - Ya, dengan mengoptimalkan manajemen memori dan strategi pemrosesan.
-3. **Apakah ada batasan saat menggunakan strategi penghematan khusus?**
-   - Strategi khusus menawarkan fleksibilitas yang hebat tetapi memerlukan penerapan yang cermat untuk memastikan hasil yang diinginkan.
-4. **Bagaimana saya dapat memecahkan masalah umum selama konversi?**
-   - Periksa dokumentasi Aspose.PDF untuk tips pemecahan masalah dan forum komunitas untuk dukungan.
-5. **Apakah ada cara untuk melihat pratinjau HTML yang dikonversi sebelum menyimpannya?**
-   - Meskipun pratinjau langsung tidak tersedia, Anda dapat menyimpan hasil sementara dan melihatnya di peramban web untuk validasi.
+
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah perpustakaan untuk manipulasi PDF, termasuk konversi dan pengeditan.
+
+**Bisakah saya mengonversi PDF berukuran besar secara efisien?**  
+Ya, dengan mengoptimalkan manajemen memori dan strategi pemrosesan.
+
+**Apakah ada batasan saat menggunakan strategi penghematan khusus?**  
+Strategi khusus menawarkan fleksibilitas yang hebat tetapi memerlukan penerapan yang cermat untuk memastikan hasil yang diinginkan.
+
+**Bagaimana saya dapat memecahkan masalah umum selama konversi?**  
+Periksa dokumentasi Aspose.PDF untuk tips pemecahan masalah dan forum komunitas untuk dukungan.
+
+**Apakah ada cara untuk melihat pratinjau HTML yang dikonversi sebelum menyimpannya?**  
+Meskipun pratinjau langsung tidak tersedia, Anda dapat menyimpan hasil sementara dan melihatnya di peramban web untuk validasi.

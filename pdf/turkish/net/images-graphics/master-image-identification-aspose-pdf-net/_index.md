@@ -137,16 +137,20 @@ Bu eğitim, .NET için Aspose.PDF kullanarak bir PDF içindeki görüntü türle
 
 ## SSS Bölümü
 
-1. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Belgeleri parçalar halinde işleyerek ve artık ihtiyaç duyulmadığında nesneleri elden çıkararak bellek kullanımını optimize edin.
-2. **Aspose.PDF hem .NET Framework hem de .NET Core uygulamaları için kullanılabilir mi?**
-   - Evet, Aspose.PDF her iki platformu da destekleyerek farklı ortamlarda esneklik sağlar.
-3. **Aspose.PDF tarafından tanımlanan yaygın görüntü türleri nelerdir?**
-   - Gri tonlama ve RGB genellikle kullanılır, ancak diğer renk uzayları ek yapılandırmalarla kontrol edilebilir.
-4. **Görüntüleri çıkarırken sorunları nasıl giderebilirim?**
-   - PDF dosyanızın bozulmadığından ve dosyayı okumak için gerekli tüm izinlerin mevcut olduğundan emin olun.
-5. **Tanımlamadan sonra görüntüleri işlemenin bir yolu var mı?**
-   - Evet, tanımlanan görüntüler Aspose.PDF'in görüntü işleme yetenekleri kullanılarak işlenebilir veya diğer görüntü işleme kütüphaneleriyle entegre edilebilir.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Belgeleri parçalar halinde işleyerek ve artık ihtiyaç duyulmadığında nesneleri elden çıkararak bellek kullanımını optimize edin.
+
+**Aspose.PDF hem .NET Framework hem de .NET Core uygulamaları için kullanılabilir mi?**  
+Evet, Aspose.PDF her iki platformu da destekleyerek farklı ortamlarda esneklik sağlar.
+
+**Aspose.PDF tarafından tanımlanan yaygın görüntü türleri nelerdir?**  
+Gri tonlama ve RGB genellikle kullanılır, ancak diğer renk uzayları ek yapılandırmalarla kontrol edilebilir.
+
+**Görüntüleri çıkarırken sorunları nasıl giderebilirim?**  
+PDF dosyanızın bozulmadığından ve dosyayı okumak için gerekli tüm izinlerin mevcut olduğundan emin olun.
+
+**Tanımlamadan sonra görüntüleri işlemenin bir yolu var mı?**  
+Evet, tanımlanan görüntüler Aspose.PDF'in görüntü işleme yetenekleri kullanılarak işlenebilir veya diğer görüntü işleme kütüphaneleriyle entegre edilebilir.
 
 ## Kaynaklar
 - [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

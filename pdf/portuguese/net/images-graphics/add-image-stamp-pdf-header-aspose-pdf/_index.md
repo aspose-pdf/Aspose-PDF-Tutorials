@@ -151,16 +151,21 @@ Para PDFs grandes, otimize o desempenho:
 Você aprendeu a adicionar carimbos de imagem personalizados aos cabeçalhos dos seus PDFs usando o Aspose.PDF para .NET. Da configuração da biblioteca à implementação e gerenciamento de caminhos de arquivo, você está pronto para começar a aprimorar seus PDFs com toques profissionais. Considere explorar mais recursos, como mesclar ou criptografar PDFs.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca para manipular documentos PDF em aplicativos .NET.
-2. **Como adiciono um carimbo de imagem a uma página específica em vez de a todas as páginas?**
-   - Acesse o desejado `Page` objeto de `pdfDocument.Pages` e aplicar `AddStamp`.
-3. **Posso usar o Aspose.PDF para fins comerciais?**
-   - Sim, com uma licença adquirida ou temporária.
-4. **Quais formatos de imagem são suportados pelo ImageStamp?**
-   - Formatos como JPEG, PNG, BMP, etc. são suportados.
-5. **Como resolvo erros de caminho de arquivo ao salvar documentos?**
-   - Verifique se o diretório de saída existe e se os caminhos estão configurados corretamente.
+
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca para manipular documentos PDF em aplicativos .NET.
+
+**Como adiciono um carimbo de imagem a uma página específica em vez de a todas as páginas?**  
+Acesse o desejado `Page` objeto de `pdfDocument.Pages` e aplicar `AddStamp`.
+
+**Posso usar o Aspose.PDF para fins comerciais?**  
+Sim, com uma licença adquirida ou temporária.
+
+**Quais formatos de imagem são suportados pelo ImageStamp?**  
+Formatos como JPEG, PNG, BMP, etc. são suportados.
+
+**Como resolvo erros de caminho de arquivo ao salvar documentos?**  
+Verifique se o diretório de saída existe e se os caminhos estão configurados corretamente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

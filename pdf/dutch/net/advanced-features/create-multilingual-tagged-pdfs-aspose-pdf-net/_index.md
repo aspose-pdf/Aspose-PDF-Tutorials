@@ -181,20 +181,21 @@ Door meertalige PDF's met tags te maken met Aspose.PDF voor .NET, zorgt u ervoor
 Om uw vaardigheden verder te verbeteren, kunt u ook andere functies uitproberen, zoals digitale handtekeningen of encryptie om de beveiliging en functionaliteit te verbeteren.
 
 ## FAQ-sectie
-1. **Hoe kan ik een gratis proefversie van Aspose.PDF voor .NET krijgen?**
-   Bezoek [De gratis proefpagina van Aspose](https://releases.aspose.com/pdf/net/) om uw tijdelijke licentie te downloaden.
 
-2. **Kan ik getagde PDF's maken met andere talen dan de gedemonstreerde talen?**
-   Ja, u kunt elke taal opgeven met behulp van de juiste BCP 47-taaltag.
+**Hoe kan ik een gratis proefversie van Aspose.PDF voor .NET krijgen?**  
+Bezoek [De gratis proefpagina van Aspose](https://releases.aspose.com/pdf/net/) om uw tijdelijke licentie te downloaden.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het werken met meertalige PDF's?**
-   Zorg ervoor dat alle tekstelementen een specifiek taalkenmerk hebben om verkeerde interpretaties door schermlezers te voorkomen.
+**Kan ik getagde PDF's maken met andere talen dan de gedemonstreerde talen?**  
+Ja, u kunt elke taal opgeven met behulp van de juiste BCP 47-taaltag.
 
-4. **Is er een manier om tagging in grote documenten te automatiseren?**
-   Overweeg het gebruik van de automatiseringsfuncties van Aspose.PDF of integreer aangepaste scripts om documenten batchgewijs te verwerken.
+**Wat zijn enkele veelvoorkomende problemen bij het werken met meertalige PDF's?**  
+Zorg ervoor dat alle tekstelementen een specifiek taalkenmerk hebben om verkeerde interpretaties door schermlezers te voorkomen.
 
-5. **Kan ik deze bibliotheek ook gebruiken voor PDF-conversietaken?**
-   Absoluut! Aspose.PDF ondersteunt conversie tussen verschillende bestandsformaten, waardoor de bruikbaarheid bij meerdere projecten wordt vergroot.
+**Is er een manier om tagging in grote documenten te automatiseren?**  
+Overweeg het gebruik van de automatiseringsfuncties van Aspose.PDF of integreer aangepaste scripts om documenten batchgewijs te verwerken.
+
+**Kan ik deze bibliotheek ook gebruiken voor PDF-conversietaken?**  
+Absoluut! Aspose.PDF ondersteunt conversie tussen verschillende bestandsformaten, waardoor de bruikbaarheid bij meerdere projecten wordt vergroot.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

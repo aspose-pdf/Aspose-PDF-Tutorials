@@ -135,20 +135,21 @@ Xin chúc mừng vì đã triển khai nối PDF bằng Aspose.PDF cho .NET! Hư
 Bạn đã sẵn sàng áp dụng những kỹ năng này vào thực tế chưa? Hãy bắt đầu thử nghiệm ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Tôi phải xử lý số lượng lớn tệp PDF để nối như thế nào?**
-   - Xử lý chúng theo từng đợt hoặc tối ưu hóa quyền truy cập tệp.
 
-2. **Aspose.PDF có thể nối các tệp không phải PDF không?**
-   - Không, nó xử lý cụ thể các tệp PDF. Hãy chuyển đổi các định dạng khác sang PDF trước khi xử lý.
+**Tôi phải xử lý số lượng lớn tệp PDF để nối như thế nào?**  
+Xử lý chúng theo từng đợt hoặc tối ưu hóa quyền truy cập tệp.
 
-3. **Nếu tệp nối của tôi quá lớn thì sao?**
-   - Hãy cân nhắc việc nén hoặc chia đầu ra thành nhiều tài liệu nhỏ hơn.
+**Aspose.PDF có thể nối các tệp không phải PDF không?**  
+Không, nó xử lý cụ thể các tệp PDF. Hãy chuyển đổi các định dạng khác sang PDF trước khi xử lý.
 
-4. **Làm thế nào để khắc phục lỗi đường dẫn tệp trong .NET?**
-   - Kiểm tra lại đường dẫn thư mục và đảm bảo chúng có thể truy cập được bằng các quyền thích hợp.
+**Nếu tệp nối của tôi quá lớn thì sao?**  
+Hãy cân nhắc việc nén hoặc chia đầu ra thành nhiều tài liệu nhỏ hơn.
 
-5. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều phiên bản .NET Framework và Core khác nhau.
+**Làm thế nào để khắc phục lỗi đường dẫn tệp trong .NET?**  
+Kiểm tra lại đường dẫn thư mục và đảm bảo chúng có thể truy cập được bằng các quyền thích hợp.
+
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET Framework và Core khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

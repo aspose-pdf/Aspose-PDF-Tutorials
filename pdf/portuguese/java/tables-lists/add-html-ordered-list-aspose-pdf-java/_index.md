@@ -90,16 +90,22 @@ Seguindo este guia, você aprendeu a integrar uma lista ordenada em HTML a um PD
 ### Chamada para ação
 Experimente implementar esta solução no seu próximo projeto! Explore diversos formatos HTML e descubra novas possibilidades com o Aspose.PDF.
 ## Seção de perguntas frequentes
-1. **Posso usar esse método com outros tipos de conteúdo além de listas?**
-   - Sim, `HtmlFragment` pode manipular vários elementos HTML.
-2. **E se minha lista não aparecer corretamente no PDF?**
-   - Certifique-se de que seu HTML esteja bem formado e que os estilos CSS sejam suportados pelo Aspose.PDF.
-3. **Como posso solucionar problemas com o Aspose.PDF?**
-   - Consulte o [Fóruns Aspose](https://forum.aspose.com/c/pdf/10) para apoio e orientação da comunidade.
-4. **Existe um limite para a quantidade de conteúdo que posso adicionar usando HtmlFragment?**
-   - Embora não haja um limite estrito, o desempenho pode diminuir com conteúdo HTML extremamente grande.
-5. **Posso integrar essa funcionalidade em um aplicativo Java existente?**
-   - Com certeza! O Aspose.PDF integra-se perfeitamente com projetos Java existentes.
+
+**Posso usar esse método com outros tipos de conteúdo além de listas?**  
+Sim, `HtmlFragment` pode manipular vários elementos HTML.
+
+**E se minha lista não aparecer corretamente no PDF?**  
+Certifique-se de que seu HTML esteja bem formado e que os estilos CSS sejam suportados pelo Aspose.PDF.
+
+**Como posso solucionar problemas com o Aspose.PDF?**  
+Consulte o [Fóruns Aspose](https://forum.aspose.com/c/pdf/10) para apoio e orientação da comunidade.
+
+**Existe um limite para a quantidade de conteúdo que posso adicionar usando HtmlFragment?**  
+Embora não haja um limite estrito, o desempenho pode diminuir com conteúdo HTML extremamente grande.
+
+**Posso integrar essa funcionalidade em um aplicativo Java existente?**  
+Com certeza! O Aspose.PDF integra-se perfeitamente com projetos Java existentes.
+
 ## Recursos
 - **Documentação**: [Documentação Java do Aspose PDF](https://reference.aspose.com/pdf/java/)
 - **Download**: [Versões Java do Aspose PDF](https://releases.aspose.com/pdf/java/)

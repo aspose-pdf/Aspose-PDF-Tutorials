@@ -142,20 +142,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng bổ su
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Đây là thư viện cho phép các nhà phát triển tạo và thao tác các tài liệu PDF trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo và thao tác các tài liệu PDF trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng trình quản lý gói NuGet hoặc lệnh CLI như minh họa ở trên.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng trình quản lý gói NuGet hoặc lệnh CLI như minh họa ở trên.
 
-3. **Tôi có thể sửa đổi các tệp PDF hiện có mà không làm thay đổi cấu trúc của chúng không?**
-   - Có, Aspose.PDF cho phép bạn thêm và thao tác các trường trong khi vẫn duy trì bố cục ban đầu.
+**Tôi có thể sửa đổi các tệp PDF hiện có mà không làm thay đổi cấu trúc của chúng không?**  
+Có, Aspose.PDF cho phép bạn thêm và thao tác các trường trong khi vẫn duy trì bố cục ban đầu.
 
-4. **Tôi có thể thêm những loại trường nào vào biểu mẫu PDF?**
-   - Bạn có thể thêm nhiều loại trường khác nhau bao gồm hộp văn bản, hộp kiểm và nút radio.
+**Tôi có thể thêm những loại trường nào vào biểu mẫu PDF?**  
+Bạn có thể thêm nhiều loại trường khác nhau bao gồm hộp văn bản, hộp kiểm và nút radio.
 
-5. **Có bản dùng thử miễn phí Aspose.PDF không?**
-   - Có, bạn có thể tải xuống bản dùng thử miễn phí để khám phá các tính năng của nó.
+**Có bản dùng thử miễn phí Aspose.PDF không?**  
+Có, bạn có thể tải xuống bản dùng thử miễn phí để khám phá các tính năng của nó.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

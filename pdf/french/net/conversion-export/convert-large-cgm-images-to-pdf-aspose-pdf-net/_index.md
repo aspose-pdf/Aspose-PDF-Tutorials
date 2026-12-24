@@ -117,16 +117,21 @@ Dans ce guide, nous avons expliqué comment convertir de grandes images CGM en d
 Ensuite, envisagez d’explorer des fonctionnalités supplémentaires d’Aspose.PDF ou de l’intégrer à d’autres systèmes pour des solutions de gestion de documents améliorées.
 
 ## Section FAQ (H2)
-1. **Comment gérer les fichiers volumineux lors de la conversion ?**
-   - Optimisez la taille des pages et traitez les fichiers par lots pour gérer efficacement les ressources.
-2. **Puis-je convertir d’autres formats d’image à l’aide d’Aspose.PDF ?**
-   - Oui, Aspose.PDF prend en charge divers formats d'image au-delà de CGM.
-3. **Quelle est la meilleure façon de résoudre les erreurs de conversion ?**
-   - Vérifiez les chemins d’accès aux fichiers d’entrée et assurez-vous que toutes les dépendances sont correctement installées.
-4. **Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**
-   - Absolument ! Implémentez le traitement par lots dans votre script pour plus d'efficacité.
-5. **Comment obtenir une licence temporaire pour Aspose.PDF ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence d'essai gratuite.
+
+**Comment gérer les fichiers volumineux lors de la conversion ?**  
+Optimisez la taille des pages et traitez les fichiers par lots pour gérer efficacement les ressources.
+
+**Puis-je convertir d’autres formats d’image à l’aide d’Aspose.PDF ?**  
+Oui, Aspose.PDF prend en charge divers formats d'image au-delà de CGM.
+
+**Quelle est la meilleure façon de résoudre les erreurs de conversion ?**  
+Vérifiez les chemins d’accès aux fichiers d’entrée et assurez-vous que toutes les dépendances sont correctement installées.
+
+**Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**  
+Absolument ! Implémentez le traitement par lots dans votre script pour plus d'efficacité.
+
+**Comment obtenir une licence temporaire pour Aspose.PDF ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence d'essai gratuite.
 
 ## Ressources
 - **Documentation**Explorez des guides détaillés et des références API sur [Documentation PDF .NET d'Aspose](https://reference.aspose.com/pdf/net/).

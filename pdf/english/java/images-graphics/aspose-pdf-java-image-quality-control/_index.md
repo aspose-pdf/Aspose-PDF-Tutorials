@@ -150,20 +150,20 @@ Explore further by experimenting with different image qualities or integrating t
 
 ## FAQ Section
 
-1. **How do I change the image quality in Aspose.PDF?**
-   - Use `setQuality(int)` on your `ImageStamp` or `Stamp` object with a value from 0 (lowest) to 100 (highest).
+**How do I change the image quality in Aspose.PDF?**  
+Use `setQuality(int)` on your `ImageStamp` or `Stamp` object with a value from 0 (lowest) to 100 (highest).
 
-2. **Can I apply multiple stamps to a single PDF page?**
-   - Yes, you can add multiple stamps using the same methods demonstrated.
+**Can I apply multiple stamps to a single PDF page?**  
+Yes, you can add multiple stamps using the same methods demonstrated.
 
-3. **What if the image quality doesn't change after applying the stamp?**
-   - Ensure the `setQuality()` method is called before adding the stamp to your document.
+**What if the image quality doesn't change after applying the stamp?**  
+Ensure the `setQuality()` method is called before adding the stamp to your document.
 
-4. **Is there a difference between DOM and Facades approaches in terms of performance?**
-   - Both are efficient, but choice depends on specific project requirements and familiarity with Aspose.PDF's API.
+**Is there a difference between DOM and Facades approaches in terms of performance?**  
+Both are efficient, but choice depends on specific project requirements and familiarity with Aspose.PDF's API.
 
-5. **Where can I find more resources about Aspose.PDF Java?**
-   - Visit the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and examples.
+**Where can I find more resources about Aspose.PDF Java?**  
+Visit the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation**: [Aspose.PDF for Java Docs](https://reference.aspose.com/pdf/java/)

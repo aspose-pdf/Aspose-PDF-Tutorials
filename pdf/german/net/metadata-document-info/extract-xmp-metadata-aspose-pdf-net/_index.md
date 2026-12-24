@@ -175,20 +175,20 @@ Sind Sie bereit, Ihr neu erworbenes Wissen in die Tat umzusetzen? Tauchen Sie ti
 
 ## FAQ-Bereich
 
-1. **Was sind XMP-Metadaten und warum sind sie wichtig?**
-   - XMP (eXtensible Metadata Platform) bietet standardisierte Metadaten für digitale Dokumente. Es ist entscheidend für die Verwaltung von Dokumenteigenschaften wie Autorschaft und Erstellungsdatum.
+**Was sind XMP-Metadaten und warum sind sie wichtig?**  
+XMP (eXtensible Metadata Platform) bietet standardisierte Metadaten für digitale Dokumente. Es ist entscheidend für die Verwaltung von Dokumenteigenschaften wie Autorschaft und Erstellungsdatum.
 
-2. **Kann ich vorhandene XMP-Metadaten mit Aspose.PDF ändern?**
-   - Ja, Aspose.PDF ermöglicht nicht nur das Extrahieren, sondern auch die Änderung von XMP-Metadaten in PDF-Dateien.
+**Kann ich vorhandene XMP-Metadaten mit Aspose.PDF ändern?**  
+Ja, Aspose.PDF ermöglicht nicht nur das Extrahieren, sondern auch die Änderung von XMP-Metadaten in PDF-Dateien.
 
-3. **Gibt es eine Beschränkung hinsichtlich der Größe oder des Typs der PDF-Dateien, die ich mit Aspose.PDF verarbeiten kann?**
-   - Obwohl Aspose.PDF eine große Bandbreite an PDF-Dateien unterstützt, kann die Leistung je nach Dateikomplexität und Systemressourcen variieren.
+**Gibt es eine Beschränkung hinsichtlich der Größe oder des Typs der PDF-Dateien, die ich mit Aspose.PDF verarbeiten kann?**  
+Obwohl Aspose.PDF eine große Bandbreite an PDF-Dateien unterstützt, kann die Leistung je nach Dateikomplexität und Systemressourcen variieren.
 
-4. **Wie behebe ich Probleme, wenn das Extrahieren von Metadaten fehlschlägt?**
-   - Stellen Sie sicher, dass Ihre PDF-Datei XMP-Daten enthält. Überprüfen Sie, ob die Bibliothek korrekt installiert ist und die Dateipfade korrekt sind.
+**Wie behebe ich Probleme, wenn das Extrahieren von Metadaten fehlschlägt?**  
+Stellen Sie sicher, dass Ihre PDF-Datei XMP-Daten enthält. Überprüfen Sie, ob die Bibliothek korrekt installiert ist und die Dateipfade korrekt sind.
 
-5. **Kann Aspose.PDF verschlüsselte PDF-Dateien zur Metadatenextraktion verarbeiten?**
-   - Ja, vorausgesetzt, Sie verfügen über die erforderlichen Entschlüsselungsschlüssel oder Passwörter.
+**Kann Aspose.PDF verschlüsselte PDF-Dateien zur Metadatenextraktion verarbeiten?**  
+Ja, vorausgesetzt, Sie verfügen über die erforderlichen Entschlüsselungsschlüssel oder Passwörter.
 
 ## Ressourcen
 

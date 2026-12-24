@@ -159,20 +159,20 @@ Jelajahi lebih jauh fungsi Aspose.PDF dengan mempelajari dokumentasinya yang lua
 
 ## Bagian FAQ
 
-1. **Apa itu Ionic.Zip?**
-   - Ini adalah pustaka .NET yang digunakan untuk menangani operasi arsip ZIP, termasuk proteksi kata sandi.
+**Apa itu Ionic.Zip?**  
+Ini adalah pustaka .NET yang digunakan untuk menangani operasi arsip ZIP, termasuk proteksi kata sandi.
 
-2. **Bisakah saya mengekstrak beberapa file secara bersamaan?**
-   - Ya, ulangi terus `zf.Entries` dan menerapkan logika ekstraksi yang serupa untuk setiap file.
+**Bisakah saya mengekstrak beberapa file secara bersamaan?**  
+Ya, ulangi terus `zf.Entries` dan menerapkan logika ekstraksi yang serupa untuk setiap file.
 
-3. **Bagaimana cara menangani kata sandi yang salah di aplikasi saya?**
-   - Terapkan penangkapan kesalahan di sekitar `ExtractWithPassword` metode untuk mengelola pengecualian dengan baik.
+**Bagaimana cara menangani kata sandi yang salah di aplikasi saya?**  
+Terapkan penangkapan kesalahan di sekitar `ExtractWithPassword` metode untuk mengelola pengecualian dengan baik.
 
-4. **Apakah ada cara untuk meningkatkan kinerja dengan file ZIP besar?**
-   - Pertimbangkan untuk memproses arsip dalam potongan yang lebih kecil atau menggunakan metode asinkron untuk kinerja yang lebih baik.
+**Apakah ada cara untuk meningkatkan kinerja dengan file ZIP besar?**  
+Pertimbangkan untuk memproses arsip dalam potongan yang lebih kecil atau menggunakan metode asinkron untuk kinerja yang lebih baik.
 
-5. **Apa praktik terbaik untuk manajemen memori dalam aplikasi .NET?**
-   - Menggunakan `using` pernyataan, membuang sumber daya yang tidak terkelola dengan segera, dan memanfaatkan struktur data yang efisien.
+**Apa praktik terbaik untuk manajemen memori dalam aplikasi .NET?**  
+Menggunakan `using` pernyataan, membuang sumber daya yang tidak terkelola dengan segera, dan memanfaatkan struktur data yang efisien.
 
 ## Sumber daya
 

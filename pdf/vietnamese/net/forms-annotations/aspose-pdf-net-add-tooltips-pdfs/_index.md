@@ -159,16 +159,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo tài li
 Hãy thử áp dụng những kỹ thuật này vào dự án của bạn và xem chúng biến đổi sự tương tác của người dùng như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và hiển thị tài liệu PDF theo chương trình sử dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager Console như mô tả trong phần thiết lập.
-3. **Có thể tùy chỉnh thêm chú giải công cụ không?**
-   - Có, bạn có thể tùy chỉnh giao diện và cách hoạt động của chú giải công cụ bằng cách điều chỉnh thuộc tính ButtonField.
-4. **Có giới hạn số lượng chú giải công cụ mà tôi có thể thêm không?**
-   - Mặc dù không có giới hạn rõ ràng, hiệu suất có thể giảm sút khi sử dụng quá mức; hãy tối ưu hóa nếu cần thiết.
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn trong Aspose.PDF ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa, chuyển đổi và hiển thị tài liệu PDF theo chương trình sử dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager Console như mô tả trong phần thiết lập.
+
+**Có thể tùy chỉnh thêm chú giải công cụ không?**  
+Có, bạn có thể tùy chỉnh giao diện và cách hoạt động của chú giải công cụ bằng cách điều chỉnh thuộc tính ButtonField.
+
+**Có giới hạn số lượng chú giải công cụ mà tôi có thể thêm không?**  
+Mặc dù không có giới hạn rõ ràng, hiệu suất có thể giảm sút khi sử dụng quá mức; hãy tối ưu hóa nếu cần thiết.
+
+**Tôi có thể tìm thấy các tính năng nâng cao hơn trong Aspose.PDF ở đâu?**  
+Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

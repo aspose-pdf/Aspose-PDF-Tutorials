@@ -148,16 +148,21 @@ We hebben onderzocht hoe je meerdere PDF-documenten effectief kunt combineren me
 Klaar om het uit te proberen? Duik in onze bronnen en begin vandaag nog met de implementatie van deze oplossingen!
 
 ## FAQ-sectie
-1. **Wat is de N-Up-functionaliteit in Aspose.PDF?**
-   Met N-Up kunt u meerdere pagina's uit verschillende PDF's combineren tot één document. U kunt de pagina's in rasterindelingen rangschikken, zodat u de ruimte efficiënt benut.
-2. **Kan ik Aspose.PDF gebruiken zonder meteen een licentie aan te schaffen?**
-   Ja, u kunt beginnen met de gratis proefversie om de functies te bekijken en te bepalen wat u nodig hebt voordat u tot aankoop overgaat.
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   Met FileStreams kunt u gegevens in delen beheren en zo het geheugengebruik tijdens de verwerking minimaliseren.
-4. **Welke veelvoorkomende problemen kunnen zich voordoen bij het samenvoegen van PDF's?**
-   Zorg ervoor dat de bestandspaden correct zijn, dat streams na gebruik goed worden afgesloten en dat ze compatibel zijn met de PDF-indelingen waarmee u werkt.
-5. **Is Aspose.PDF compatibel met alle .NET-platforms?**
-   Ja, het ondersteunt verschillende versies van .NET Framework en .NET Core, waardoor het veelzijdig is in verschillende ontwikkelomgevingen.
+
+**Wat is de N-Up-functionaliteit in Aspose.PDF?**  
+Met N-Up kunt u meerdere pagina's uit verschillende PDF's combineren tot één document. U kunt de pagina's in rasterindelingen rangschikken, zodat u de ruimte efficiënt benut.
+
+**Kan ik Aspose.PDF gebruiken zonder meteen een licentie aan te schaffen?**  
+Ja, u kunt beginnen met de gratis proefversie om de functies te bekijken en te bepalen wat u nodig hebt voordat u tot aankoop overgaat.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Met FileStreams kunt u gegevens in delen beheren en zo het geheugengebruik tijdens de verwerking minimaliseren.
+
+**Welke veelvoorkomende problemen kunnen zich voordoen bij het samenvoegen van PDF's?**  
+Zorg ervoor dat de bestandspaden correct zijn, dat streams na gebruik goed worden afgesloten en dat ze compatibel zijn met de PDF-indelingen waarmee u werkt.
+
+**Is Aspose.PDF compatibel met alle .NET-platforms?**  
+Ja, het ondersteunt verschillende versies van .NET Framework en .NET Core, waardoor het veelzijdig is in verschillende ontwikkelomgevingen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

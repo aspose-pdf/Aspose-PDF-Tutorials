@@ -152,16 +152,21 @@ Ora hai imparato come utilizzare Aspose.PDF per .NET per stampare intervalli di 
 Esplora altre funzionalità di Aspose.PDF, come la modifica o l'unione di documenti, per migliorare ulteriormente le tue applicazioni.
 
 ## Sezione FAQ
-1. **Posso stampare più intervalli di pagine contemporaneamente?**
-   Sì, configura più set di `PageSettings` E `PrinterSettings`.
-2. **Cosa succede se la mia stampante non è nell'elenco?**
-   Controlla l'elenco delle stampanti disponibili sul tuo sistema e aggiornalo `PrinterName` di conseguenza.
-3. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   Si consiglia di suddividerli in documenti più piccoli o di utilizzare i metodi di Aspose.PDF che consentono di risparmiare memoria.
-4. **L'utilizzo di Aspose.PDF ha un costo?**
-   Sebbene sia disponibile una prova gratuita, per un utilizzo a lungo termine è necessario acquistare una licenza.
-5. **Posso personalizzare ulteriormente il layout di stampa?**
-   Sì, esplora impostazioni aggiuntive in `PageSettings` per margini, orientamento e altro ancora.
+
+**Posso stampare più intervalli di pagine contemporaneamente?**  
+Sì, configura più set di `PageSettings` E `PrinterSettings`.
+
+**Cosa succede se la mia stampante non è nell'elenco?**  
+Controlla l'elenco delle stampanti disponibili sul tuo sistema e aggiornalo `PrinterName` di conseguenza.
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Si consiglia di suddividerli in documenti più piccoli o di utilizzare i metodi di Aspose.PDF che consentono di risparmiare memoria.
+
+**L'utilizzo di Aspose.PDF ha un costo?**  
+Sebbene sia disponibile una prova gratuita, per un utilizzo a lungo termine è necessario acquistare una licenza.
+
+**Posso personalizzare ulteriormente il layout di stampa?**  
+Sì, esplora impostazioni aggiuntive in `PageSettings` per margini, orientamento e altro ancora.
 
 ## Risorse
 - **Documentazione**: [Documenti Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

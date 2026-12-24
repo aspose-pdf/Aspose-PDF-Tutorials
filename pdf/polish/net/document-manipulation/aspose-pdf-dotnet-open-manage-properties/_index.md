@@ -141,16 +141,21 @@ Opanowanie Aspose.PDF dla .NET do otwierania plików PDF i zarządzania ich wła
 W celu dalszej eksploracji, rozważ integrację tych funkcji z innymi systemami lub poeksperymentuj z dodatkowymi funkcjonalnościami Aspose.PDF.
 
 ## Sekcja FAQ
-1. **Jaki jest główny cel korzystania z Aspose.PDF dla .NET?**
-   - Ułatwia tworzenie, przetwarzanie i zarządzanie plikami PDF w aplikacjach .NET.
-2. **Jak zainstalować Aspose.PDF w moim projekcie?**
-   - Użyj Menedżera pakietów NuGet lub .NET CLI, jak pokazano w sekcji konfiguracji.
-3. **Czy mogę używać pliku Aspose.PDF z aplikacjami ASP.NET?**
-   - Tak, działa bezproblemowo zarówno z projektami .NET Framework, jak i .NET Core/5+.
-4. **Co zrobić, jeśli podczas korzystania z wersji próbnej wystąpią jakieś ograniczenia?**
-   - Poproś o tymczasową licencję zapewniającą pełną funkcjonalność na czas trwania okresu próbnego.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/pdf/net/) i poznaj dalsze materiały edukacyjne.
+
+**Jaki jest główny cel korzystania z Aspose.PDF dla .NET?**  
+Ułatwia tworzenie, przetwarzanie i zarządzanie plikami PDF w aplikacjach .NET.
+
+**Jak zainstalować Aspose.PDF w moim projekcie?**  
+Użyj Menedżera pakietów NuGet lub .NET CLI, jak pokazano w sekcji konfiguracji.
+
+**Czy mogę używać pliku Aspose.PDF z aplikacjami ASP.NET?**  
+Tak, działa bezproblemowo zarówno z projektami .NET Framework, jak i .NET Core/5+.
+
+**Co zrobić, jeśli podczas korzystania z wersji próbnej wystąpią jakieś ograniczenia?**  
+Poproś o tymczasową licencję zapewniającą pełną funkcjonalność na czas trwania okresu próbnego.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/pdf/net/) i poznaj dalsze materiały edukacyjne.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/).

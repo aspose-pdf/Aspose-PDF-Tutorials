@@ -157,16 +157,21 @@ Vous devriez maintenant maîtriser la création de PDF balisés avec Aspose.PDF 
 Prêt à créer vos propres PDF balisés ? Essayez la solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un PDF balisé ?**
-   - Un PDF balisé inclut une structure sémantique, améliorant l'accessibilité pour les lecteurs d'écran.
-2. **Puis-je ajouter des images à mon PDF balisé à l'aide d'Aspose.PDF ?**
-   - Oui, vous pouvez inclure des images et les étiqueter de la même manière que des éléments de texte.
-3. **Comment gérer efficacement des documents volumineux ?**
-   - Divisez le document en sections et optimisez l’utilisation des ressources comme indiqué ci-dessus.
-4. **Quelles langues sont prises en charge pour le balisage ?**
-   - Tout code de langue ISO 639-1 est pris en charge ; reportez-vous à la documentation Aspose pour plus de détails.
-5. **Existe-t-il une limite au nombre d’en-têtes ou de blocs de texte dans un PDF ?**
-   - Non, mais les performances peuvent varier en fonction de la taille et de la complexité du document.
+
+**Qu'est-ce qu'un PDF balisé ?**  
+Un PDF balisé inclut une structure sémantique, améliorant l'accessibilité pour les lecteurs d'écran.
+
+**Puis-je ajouter des images à mon PDF balisé à l'aide d'Aspose.PDF ?**  
+Oui, vous pouvez inclure des images et les étiqueter de la même manière que des éléments de texte.
+
+**Comment gérer efficacement des documents volumineux ?**  
+Divisez le document en sections et optimisez l’utilisation des ressources comme indiqué ci-dessus.
+
+**Quelles langues sont prises en charge pour le balisage ?**  
+Tout code de langue ISO 639-1 est pris en charge ; reportez-vous à la documentation Aspose pour plus de détails.
+
+**Existe-t-il une limite au nombre d’en-têtes ou de blocs de texte dans un PDF ?**  
+Non, mais les performances peuvent varier en fonction de la taille et de la complexité du document.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

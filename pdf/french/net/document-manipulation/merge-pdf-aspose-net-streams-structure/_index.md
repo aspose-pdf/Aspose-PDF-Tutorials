@@ -175,11 +175,11 @@ Dans ce tutoriel, vous avez appris à fusionner des fichiers PDF à l'aide de fl
 
 ## Section FAQ
 
-1. **Quel est l’objectif principal de la préservation de la structure logique dans les PDF ?**
-   - Il garantit l'accessibilité et conserve les métadonnées, essentielles pour les documents balisés utilisés par les lecteurs d'écran.
+**Quel est l’objectif principal de la préservation de la structure logique dans les PDF ?**  
+Il garantit l'accessibilité et conserve les métadonnées, essentielles pour les documents balisés utilisés par les lecteurs d'écran.
 
-2. **Puis-je concaténer plus de deux fichiers PDF à la fois avec Aspose.PDF ?**
-   - Oui, vous pouvez transmettre un tableau de flux au `Concatenate` méthode pour fusionner plusieurs PDF en une seule fois.
+**Puis-je concaténer plus de deux fichiers PDF à la fois avec Aspose.PDF ?**  
+Oui, vous pouvez transmettre un tableau de flux au `Concatenate` méthode pour fusionner plusieurs PDF en une seule fois.
 
-3. **Que dois-je faire si je rencontre des erreurs lors de la concaténation ?**
-   - Assurez-vous que vos fichiers d’entrée ne sont pas corrompus et que tous les chemins de fichiers sont correctement spécifiés.
+**Que dois-je faire si je rencontre des erreurs lors de la concaténation ?**  
+Assurez-vous que vos fichiers d’entrée ne sont pas corrompus et que tous les chemins de fichiers sont correctement spécifiés.

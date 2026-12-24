@@ -151,13 +151,18 @@ Explora funciones avanzadas como fusionar archivos PDF o añadir anotaciones. Ex
 Implemente estas técnicas en un proyecto del mundo real descargando Aspose.PDF para .NET hoy y experimente una mayor eficiencia en el manejo de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca para crear, manipular y convertir archivos PDF dentro de aplicaciones .NET.
-2. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**
-   - Utilice métodos que hagan un uso eficiente de la memoria como `Dispose()` para liberar recursos después del procesamiento.
-3. **¿Se pueden utilizar expresiones regulares para patrones de texto complejos en archivos PDF?**
-   - Sí, Aspose.PDF admite el reemplazo de texto basado en expresiones regulares para estructuras de texto complejas.
-4. **¿Cuáles son las opciones de licencia para Aspose.PDF?**
-   - Comience con una prueba gratuita y luego opte por licencias temporales o permanentes según sus necesidades.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.PDF?**
-   - Visita el [Documentación de Aspose.PDF](https://docs.aspose.com/pdf/net/) para guías y tutoriales completos.
+
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca para crear, manipular y convertir archivos PDF dentro de aplicaciones .NET.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**  
+Utilice métodos que hagan un uso eficiente de la memoria como `Dispose()` para liberar recursos después del procesamiento.
+
+**¿Se pueden utilizar expresiones regulares para patrones de texto complejos en archivos PDF?**  
+Sí, Aspose.PDF admite el reemplazo de texto basado en expresiones regulares para estructuras de texto complejas.
+
+**¿Cuáles son las opciones de licencia para Aspose.PDF?**  
+Comience con una prueba gratuita y luego opte por licencias temporales o permanentes según sus necesidades.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.PDF?**  
+Visita el [Documentación de Aspose.PDF](https://docs.aspose.com/pdf/net/) para guías y tutoriales completos.

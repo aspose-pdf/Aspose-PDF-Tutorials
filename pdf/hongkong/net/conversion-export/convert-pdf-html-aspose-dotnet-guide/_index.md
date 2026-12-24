@@ -146,16 +146,21 @@ doc.Save(dataDir + "OutPutToStream_out.html", newOptions);
 - 探索 Aspose.PDF 的附加功能以增強應用程式的功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF？**
-   - 用於建立、處理和轉換 PDF 檔案的 .NET 程式庫。
-2. **我可以有效地轉換大型 PDF 嗎？**
-   - 是的，使用流輸出有助於有效地管理記憶體使用情況。
-3. **轉換過程中如何處理字體？**
-   - 使用 `HtmlSaveOptions.FontSavingModes` 控製字體嵌入。
-4. **如果我的 HTML 輸出無法正確呈現怎麼辦？**
-   - 檢查你的 `HtmlSaveOptions` 設定並確保路徑正確。
-5. **Aspose.PDF 可以免費使用商業用途嗎？**
-   - 有試用版可用；要使用全部功能，需要許可證。
+
+**什麼是 Aspose.PDF？**  
+用於建立、處理和轉換 PDF 檔案的 .NET 程式庫。
+
+**我可以有效地轉換大型 PDF 嗎？**  
+是的，使用流輸出有助於有效地管理記憶體使用情況。
+
+**轉換過程中如何處理字體？**  
+使用 `HtmlSaveOptions.FontSavingModes` 控製字體嵌入。
+
+**如果我的 HTML 輸出無法正確呈現怎麼辦？**  
+檢查你的 `HtmlSaveOptions` 設定並確保路徑正確。
+
+**Aspose.PDF 可以免費使用商業用途嗎？**  
+有試用版可用；要使用全部功能，需要許可證。
 
 ## 資源
 - [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)

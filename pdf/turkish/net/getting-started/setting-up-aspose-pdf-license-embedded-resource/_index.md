@@ -158,16 +158,20 @@ Artık Aspose.PDF .NET için gömülü bir kaynak lisansı kurma konusunda ustal
 
 ## SSS Bölümü
 
-1. **Lisans dosyam tanınmazsa ne olur?**
-   - Doğru şekilde yerleştirildiğinden ve yolların doğru olduğundan emin olun.
-2. **Deneme lisansını üretim için kullanabilir miyim?**
-   - Hayır, üretim amaçlı ticari lisans satın alın.
-3. **Lisanslama sorunlarını nasıl giderebilirim?**
-   - Projenizin ad alanının tutarlılığını kontrol edin ve kaynağın "Gömülü Kaynak" olarak ayarlandığından emin olun.
-4. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, Aspose'un destek forumlarını ziyaret edin veya müşteri hizmetleriyle iletişime geçin.
-5. **Bir uygulamaya birden fazla lisans yerleştirebilir miyim?**
-   - Çeşitli bileşenler için farklı lisans dosyalarını yönetebilirsiniz ancak genellikle bileşen başına bir lisans dosyası yeterlidir.
+**Lisans dosyam tanınmazsa ne olur?**  
+Doğru şekilde yerleştirildiğinden ve yolların doğru olduğundan emin olun.
+
+**Deneme lisansını üretim için kullanabilir miyim?**  
+Hayır, üretim amaçlı ticari lisans satın alın.
+
+**Lisanslama sorunlarını nasıl giderebilirim?**  
+Projenizin ad alanının tutarlılığını kontrol edin ve kaynağın "Gömülü Kaynak" olarak ayarlandığından emin olun.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, Aspose'un destek forumlarını ziyaret edin veya müşteri hizmetleriyle iletişime geçin.
+
+**Bir uygulamaya birden fazla lisans yerleştirebilir miyim?**  
+Çeşitli bileşenler için farklı lisans dosyalarını yönetebilirsiniz ancak genellikle bileşen başına bir lisans dosyası yeterlidir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

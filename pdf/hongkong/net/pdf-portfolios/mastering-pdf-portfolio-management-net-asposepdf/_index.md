@@ -153,16 +153,21 @@ Aspose.PDF for .NET 功能多樣，提供眾多實際應用：
 準備好將這些知識付諸實踐了嗎？今天就來試試吧！
 
 ## 常見問題部分
-1. **Aspose.PDF for .NET 用於什麼？**
-   - 它是一個庫，使開發人員能夠在 .NET 應用程式內建立、操作和轉換 PDF 文件。
-2. **如何從 PDF 套件中刪除特定文件而不是全部文件？**
-   - 利用 `Delete(String name)` 方法在集合物件上使用檔案的名稱作為參數。
-3. **Aspose.PDF for .NET 能否有效處理大型 PDF 組合？**
-   - 是的，它經過最佳化，可以有效地管理大量的收藏。
-4. **在 .NET 應用程式中管理 PDF 時，有哪些 Aspose.PDF 的替代方案？**
-   - iTextSharp 和 PdfSharp 等函式庫提供類似的功能，但具有不同的功能集。
-5. **如何解決在我的應用程式中使用 Aspose.PDF 時出現的問題？**
-   - 檢查 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求支援或參閱其網站上提供的詳細文件。
+
+**Aspose.PDF for .NET 用於什麼？**  
+它是一個庫，使開發人員能夠在 .NET 應用程式內建立、操作和轉換 PDF 文件。
+
+**如何從 PDF 套件中刪除特定文件而不是全部文件？**  
+利用 `Delete(String name)` 方法在集合物件上使用檔案的名稱作為參數。
+
+**Aspose.PDF for .NET 能否有效處理大型 PDF 組合？**  
+是的，它經過最佳化，可以有效地管理大量的收藏。
+
+**在 .NET 應用程式中管理 PDF 時，有哪些 Aspose.PDF 的替代方案？**  
+iTextSharp 和 PdfSharp 等函式庫提供類似的功能，但具有不同的功能集。
+
+**如何解決在我的應用程式中使用 Aspose.PDF 時出現的問題？**  
+檢查 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求支援或參閱其網站上提供的詳細文件。
 
 ## 資源
 - **文件:** 完整的指南和 API 參考可以在以下位置找到 [Aspose 文檔](https://reference。aspose.com/pdf/net/).

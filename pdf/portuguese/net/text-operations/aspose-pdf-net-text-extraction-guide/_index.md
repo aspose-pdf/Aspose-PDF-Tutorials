@@ -123,16 +123,21 @@ Considere explorar recursos adicionais, como conversão e manipulação de PDF o
 Incentivamos você a aplicar esses conceitos em seus projetos e explorar mais documentação para liberar mais potencial.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com PDFs criptografados com o Aspose.PDF?**
-   - Use o `Document` recursos de descriptografia da classe antes de extrair o texto.
-2. **Posso extrair imagens junto com texto de um PDF?**
-   - Sim, use o `ImagePlacementAbsorber` para extração de imagens junto com texto.
-3. **E se eu encontrar problemas de formatação durante a extração do texto?**
-   - Ajuste as configurações do extrator ou pré-processe PDFs para padronizar a formatação.
-4. **O Aspose.PDF é compatível com todas as versões do .NET?**
-   - Ele suporta uma ampla variedade de frameworks .NET, mas sempre verifique os detalhes de compatibilidade mais recentes.
-5. **Como soluciono erros comuns na extração de texto?**
-   - Revise as mensagens de erro cuidadosamente e consulte os fóruns de suporte da Aspose para obter soluções.
+
+**Como lidar com PDFs criptografados com o Aspose.PDF?**  
+Use o `Document` recursos de descriptografia da classe antes de extrair o texto.
+
+**Posso extrair imagens junto com texto de um PDF?**  
+Sim, use o `ImagePlacementAbsorber` para extração de imagens junto com texto.
+
+**E se eu encontrar problemas de formatação durante a extração do texto?**  
+Ajuste as configurações do extrator ou pré-processe PDFs para padronizar a formatação.
+
+**O Aspose.PDF é compatível com todas as versões do .NET?**  
+Ele suporta uma ampla variedade de frameworks .NET, mas sempre verifique os detalhes de compatibilidade mais recentes.
+
+**Como soluciono erros comuns na extração de texto?**  
+Revise as mensagens de erro cuidadosamente e consulte os fóruns de suporte da Aspose para obter soluções.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

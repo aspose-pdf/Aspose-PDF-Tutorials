@@ -162,16 +162,21 @@ Vous maîtrisez désormais l'extraction de métadonnées et la validation du chi
 **Prochaines étapes :** Envisagez d'approfondir les capacités d'Aspose.PDF en explorant le site officiel [documentation](https://reference.aspose.com/pdf/java/).
 
 ## Section FAQ
-1. **Comment gérer les PDF cryptés ?**
-   - Si `isEncrypted()` renvoie vrai, utilisez les méthodes de décryptage fournies par Aspose.PDF pour accéder au contenu.
-2. **Puis-je extraire des métadonnées d’un lot de fichiers PDF ?**
-   - Oui, parcourez plusieurs chemins de fichiers et appliquez la même logique pour chaque document.
-3. **Que faire si mon PDF n’est pas reconnu comme valide ?**
-   - Assurez-vous que le chemin du fichier est correct et qu'il s'agit d'un format de fichier PDF authentique.
-4. **Comment puis-je intégrer Aspose.PDF avec d’autres systèmes ?**
-   - Utilisez l'API Java d'Aspose.PDF pour extraire des données, puis exploitez ces informations dans vos frameworks ou bases de données existants.
-5. **Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.PDF ?**
-   - Vérifiez la configuration correcte de la bibliothèque et la validité des chemins d'accès aux fichiers. Consultez la section [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour des conseils de dépannage.
+
+**Comment gérer les PDF cryptés ?**  
+Si `isEncrypted()` renvoie vrai, utilisez les méthodes de décryptage fournies par Aspose.PDF pour accéder au contenu.
+
+**Puis-je extraire des métadonnées d’un lot de fichiers PDF ?**  
+Oui, parcourez plusieurs chemins de fichiers et appliquez la même logique pour chaque document.
+
+**Que faire si mon PDF n’est pas reconnu comme valide ?**  
+Assurez-vous que le chemin du fichier est correct et qu'il s'agit d'un format de fichier PDF authentique.
+
+**Comment puis-je intégrer Aspose.PDF avec d’autres systèmes ?**  
+Utilisez l'API Java d'Aspose.PDF pour extraire des données, puis exploitez ces informations dans vos frameworks ou bases de données existants.
+
+**Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.PDF ?**  
+Vérifiez la configuration correcte de la bibliothèque et la validité des chemins d'accès aux fichiers. Consultez la section [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour des conseils de dépannage.
 
 ## Ressources
 - **Documentation:** Guides complets sur [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java)

@@ -186,16 +186,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie Tabellen in PDFs mit Aspose.PDF f�
 Probieren Sie es doch einfach mal aus! Verbessern Sie Ihre PDFs noch heute mit benutzerdefinierten Tabellen mit Aspose.PDF für Java!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.PDF für Java verwendet?**
-   - Es handelt sich um eine Bibliothek zum Erstellen, Ändern und Bearbeiten von PDF-Dateien in Java-Anwendungen.
-2. **Wie füge ich meiner Tabelle im PDF mehrere Spalten hinzu?**
-   - Definieren Sie die gewünschten Breiten als String-Array und verwenden Sie `setColumnWidths()` Methode für Ihr Tabellenobjekt.
-3. **Kann ich die Rahmenstärke einer Tabelle in Aspose.PDF für Java anpassen?**
-   - Ja, Sie können die Rahmenstärke anpassen, indem Sie `BorderInfo` Klasse beim Festlegen von Grenzen.
-4. **Was ist, wenn mein Dokument viele Tabellen enthält? Wird die Leistung beeinträchtigt?**
-   - Die Leistung kann durch Befolgen bewährter Methoden wie effizientes Speichermanagement und Stream-Nutzung optimiert werden.
-5. **Wie erhalte ich Support, wenn ich Probleme mit Aspose.PDF für Java habe?**
-   - Nutzen Sie das Community-Forum oder kontaktieren Sie den Aspose-Support über die offiziellen Kanäle.
+
+**Wofür wird Aspose.PDF für Java verwendet?**  
+Es handelt sich um eine Bibliothek zum Erstellen, Ändern und Bearbeiten von PDF-Dateien in Java-Anwendungen.
+
+**Wie füge ich meiner Tabelle im PDF mehrere Spalten hinzu?**  
+Definieren Sie die gewünschten Breiten als String-Array und verwenden Sie `setColumnWidths()` Methode für Ihr Tabellenobjekt.
+
+**Kann ich die Rahmenstärke einer Tabelle in Aspose.PDF für Java anpassen?**  
+Ja, Sie können die Rahmenstärke anpassen, indem Sie `BorderInfo` Klasse beim Festlegen von Grenzen.
+
+**Was ist, wenn mein Dokument viele Tabellen enthält? Wird die Leistung beeinträchtigt?**  
+Die Leistung kann durch Befolgen bewährter Methoden wie effizientes Speichermanagement und Stream-Nutzung optimiert werden.
+
+**Wie erhalte ich Support, wenn ich Probleme mit Aspose.PDF für Java habe?**  
+Nutzen Sie das Community-Forum oder kontaktieren Sie den Aspose-Support über die offiziellen Kanäle.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

@@ -132,20 +132,20 @@ Experimente con más funciones que ofrece Aspose.PDF para mejorar sus capacidade
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo las sustituciones de fuentes en el procesamiento por lotes?**
-   - Utilice un bucle para procesar varios documentos, aplicando la misma lógica de controlador de eventos para cada archivo.
+**¿Cómo manejo las sustituciones de fuentes en el procesamiento por lotes?**  
+Utilice un bucle para procesar varios documentos, aplicando la misma lógica de controlador de eventos para cada archivo.
 
-2. **¿Puedo personalizar qué fuentes se sustituyen?**
-   - Sí, implemente controles adicionales dentro de su controlador de eventos para especificar criterios de sustitución.
+**¿Puedo personalizar qué fuentes se sustituyen?**  
+Sí, implemente controles adicionales dentro de su controlador de eventos para especificar criterios de sustitución.
 
-3. **¿Qué debo hacer si la sustitución de fuentes no funciona como se espera?**
-   - Asegúrese de que Aspose.PDF esté correctamente instalado y referenciado en su proyecto.
+**¿Qué debo hacer si la sustitución de fuentes no funciona como se espera?**  
+Asegúrese de que Aspose.PDF esté correctamente instalado y referenciado en su proyecto.
 
-4. **¿Cómo afecta la sustitución de fuentes a la apariencia del documento?**
-   - Las fuentes sustituidas pueden alterar levemente el diseño visual, así que elija las fuentes sustitutas con cuidado.
+**¿Cómo afecta la sustitución de fuentes a la apariencia del documento?**  
+Las fuentes sustituidas pueden alterar levemente el diseño visual, así que elija las fuentes sustitutas con cuidado.
 
-5. **¿Hay alguna manera de revertir las sustituciones una vez aplicadas?**
-   - Las sustituciones de fuentes son irreversibles dentro de Aspose.PDF; planifique en consecuencia y registre los cambios para referencia.
+**¿Hay alguna manera de revertir las sustituciones una vez aplicadas?**  
+Las sustituciones de fuentes son irreversibles dentro de Aspose.PDF; planifique en consecuencia y registre los cambios para referencia.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

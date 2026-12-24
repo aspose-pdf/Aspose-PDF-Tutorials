@@ -135,16 +135,21 @@ In diesem Tutorial erfahren Sie, wie Sie mit Aspose.PDF für Java die Farbtypen 
 Bereit zur Implementierung der Lösung? Starten Sie noch heute!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für Java?**
-   - Eine leistungsstarke Bibliothek, die es Java-Entwicklern ermöglicht, PDF-Dokumente programmgesteuert zu erstellen, zu bearbeiten und zu konvertieren.
-2. **Wie erhalte ich eine kostenlose Testversion von Aspose.PDF?**
-   - Besuchen [Kostenlose Aspose-Testversion](https://releases.aspose.com/pdf/java/) um die Testversion herunterzuladen.
-3. **Kann ich Aspose.PDF für die Verarbeitung großer Dokumente verwenden?**
-   - Ja, aber denken Sie daran, Ihren Code zu optimieren und die Ressourcen effektiv zu verwalten.
-4. **Welche häufigen Probleme treten bei der Verwendung von Aspose.PDF auf?**
-   - Falsche Dateipfade oder Versionen können zu Fehlern führen. Überprüfen Sie diese immer zuerst.
-5. **Wie gehe ich mit undefinierten Farbtypen in PDF-Seiten um?**
-   - Verwenden Sie den Fall `3` in der Switch-Anweisung, um solche Seiten entsprechend zu identifizieren und zu verwalten.
+
+**Was ist Aspose.PDF für Java?**  
+Eine leistungsstarke Bibliothek, die es Java-Entwicklern ermöglicht, PDF-Dokumente programmgesteuert zu erstellen, zu bearbeiten und zu konvertieren.
+
+**Wie erhalte ich eine kostenlose Testversion von Aspose.PDF?**  
+Besuchen [Kostenlose Aspose-Testversion](https://releases.aspose.com/pdf/java/) um die Testversion herunterzuladen.
+
+**Kann ich Aspose.PDF für die Verarbeitung großer Dokumente verwenden?**  
+Ja, aber denken Sie daran, Ihren Code zu optimieren und die Ressourcen effektiv zu verwalten.
+
+**Welche häufigen Probleme treten bei der Verwendung von Aspose.PDF auf?**  
+Falsche Dateipfade oder Versionen können zu Fehlern führen. Überprüfen Sie diese immer zuerst.
+
+**Wie gehe ich mit undefinierten Farbtypen in PDF-Seiten um?**  
+Verwenden Sie den Fall `3` in der Switch-Anweisung, um solche Seiten entsprechend zu identifizieren und zu verwalten.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

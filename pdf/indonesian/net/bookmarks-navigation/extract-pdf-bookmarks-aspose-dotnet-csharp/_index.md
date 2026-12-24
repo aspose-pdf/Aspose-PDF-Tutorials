@@ -134,16 +134,21 @@ Anda kini telah mempelajari cara mengekstrak bookmark dari file PDF menggunakan 
 Jelajahi fitur Aspose.PDF lainnya seperti mengedit atau menambahkan bookmark dan pertimbangkan untuk mengintegrasikan solusi Anda ke dalam sistem yang lebih besar untuk meningkatkan otomatisasi alur kerja.
 
 ## Bagian FAQ
-1. **Apa itu penanda buku dalam PDF?**
-   - Penanda buku berfungsi sebagai tautan interaktif ke bagian tertentu dalam dokumen PDF.
-2. **Bisakah saya mengekstrak penanda buku dari PDF yang terenkripsi?**
-   - Ya, tetapi Anda memerlukan izin atau kunci dekripsi yang sesuai.
-3. **Bagaimana cara menangani kesalahan selama ekstraksi?**
-   - Terapkan blok try-catch dan periksa dokumentasi Aspose.PDF untuk kode kesalahan dan teknik penanganan.
-4. **Apakah mungkin untuk mengubah penanda yang ada?**
-   - Tentu saja! Gunakan `EditBookmark` metode yang tersedia di kelas PdfBookmarkEditor.
-5. **Bisakah Aspose.PDF menangani pemrosesan batch beberapa PDF?**
-   - Ya, Anda dapat melakukan pengulangan melalui direktori file dan menerapkan logika ekstraksi ke setiap dokumen.
+
+**Apa itu penanda buku dalam PDF?**  
+Penanda buku berfungsi sebagai tautan interaktif ke bagian tertentu dalam dokumen PDF.
+
+**Bisakah saya mengekstrak penanda buku dari PDF yang terenkripsi?**  
+Ya, tetapi Anda memerlukan izin atau kunci dekripsi yang sesuai.
+
+**Bagaimana cara menangani kesalahan selama ekstraksi?**  
+Terapkan blok try-catch dan periksa dokumentasi Aspose.PDF untuk kode kesalahan dan teknik penanganan.
+
+**Apakah mungkin untuk mengubah penanda yang ada?**  
+Tentu saja! Gunakan `EditBookmark` metode yang tersedia di kelas PdfBookmarkEditor.
+
+**Bisakah Aspose.PDF menangani pemrosesan batch beberapa PDF?**  
+Ya, Anda dapat melakukan pengulangan melalui direktori file dan menerapkan logika ekstraksi ke setiap dokumen.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

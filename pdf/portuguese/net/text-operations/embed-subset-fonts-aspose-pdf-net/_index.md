@@ -151,16 +151,21 @@ Para garantir o desempenho ideal ao trabalhar com Aspose.PDF:
 Seguindo este guia, você aprendeu a gerenciar fontes de forma eficaz em seus PDFs usando o Aspose.PDF para .NET. Agora você está preparado para garantir uma apresentação consistente e tamanhos de arquivo otimizados em todas as plataformas. Para explorar mais a fundo, considere explorar o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Seção de perguntas frequentes
-1. **O que é subconjunto de fontes?**
-   A subdivisão de fontes envolve incorporar apenas partes de uma fonte necessárias no seu documento para reduzir o tamanho.
-2. **Posso subconjuntos de fontes em PDFs não incorporados?**
-   Sim, usando o `SubsetAllFonts` a estratégia incluirá fontes não incorporadas como subconjuntos.
-3. **Como o Aspose.PDF lida com diferentes tipos de fonte?**
-   Ele suporta fontes TrueType, OpenType e Type1, entre outras.
-4. **O que devo fazer se uma fonte não estiver sendo incorporada corretamente?**
-   Verifique a disponibilidade da fonte e certifique-se de que você tenha as permissões corretas.
-5. **Há suporte para diretórios de fontes personalizados?**
-   Sim, o Aspose.PDF pode acessar diretórios de fontes personalizados especificados durante a configuração.
+
+**O que é subconjunto de fontes?**  
+A subdivisão de fontes envolve incorporar apenas partes de uma fonte necessárias no seu documento para reduzir o tamanho.
+
+**Posso subconjuntos de fontes em PDFs não incorporados?**  
+Sim, usando o `SubsetAllFonts` a estratégia incluirá fontes não incorporadas como subconjuntos.
+
+**Como o Aspose.PDF lida com diferentes tipos de fonte?**  
+Ele suporta fontes TrueType, OpenType e Type1, entre outras.
+
+**O que devo fazer se uma fonte não estiver sendo incorporada corretamente?**  
+Verifique a disponibilidade da fonte e certifique-se de que você tenha as permissões corretas.
+
+**Há suporte para diretórios de fontes personalizados?**  
+Sim, o Aspose.PDF pode acessar diretórios de fontes personalizados especificados durante a configuração.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

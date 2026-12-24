@@ -157,16 +157,20 @@ Du har nu bemästrat grunderna i att använda Aspose.PDF för Java, från att l�
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Använd strömmar och minneshanteringstekniker för att förhindra överdriven resursanvändning.
-2. **Kan Aspose.PDF användas i en webbapplikation?**
-   - Ja, det kan integreras sömlöst i Java-baserade webbapplikationer för serversidesbearbetning.
-3. **Vad ska jag göra om ett fält inte raderas som förväntat?**
-   - Kontrollera att fältnamnet är korrekt och kontrollera om det finns några fel när dokumentet laddas eller sparas.
-4. **Är Aspose.PDF Java trådsäker?**
-   - Ja, det stöder samtidiga operationer över flera trådar.
-5. **Hur kan jag konvertera PDF-filer till andra format?**
-   - Använd metoder som `save` med lämpliga formatparametrar som finns i dokumentationen.
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd strömmar och minneshanteringstekniker för att förhindra överdriven resursanvändning.
+
+**Kan Aspose.PDF användas i en webbapplikation?**  
+Ja, det kan integreras sömlöst i Java-baserade webbapplikationer för serversidesbearbetning.
+
+**Vad ska jag göra om ett fält inte raderas som förväntat?**  
+Kontrollera att fältnamnet är korrekt och kontrollera om det finns några fel när dokumentet laddas eller sparas.
+
+**Är Aspose.PDF Java trådsäker?**  
+Ja, det stöder samtidiga operationer över flera trådar.
+
+**Hur kan jag konvertera PDF-filer till andra format?**  
+Använd metoder som `save` med lämpliga formatparametrar som finns i dokumentationen.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

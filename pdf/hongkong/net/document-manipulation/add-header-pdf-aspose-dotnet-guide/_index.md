@@ -149,20 +149,21 @@ document.Save("YOUR_OUTPUT_DIRECTORY/ImageAndPageNumberInHeaderFooter_UsingInlin
 準備好嘗試了嗎？首先實現提供的程式碼片段，看看它們如何適合您的專案！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.PDF for .NET？**
-   - 使用 NuGet 套件管理器、.NET CLI 或套件管理器控制台，如本指南所示。
 
-2. **我可以立即使用 Aspose.PDF 而不購買許可證嗎？**
-   - 是的，先從免費試用或臨時許可證開始評估其功能。
+**如何安裝 Aspose.PDF for .NET？**  
+使用 NuGet 套件管理器、.NET CLI 或套件管理器控制台，如本指南所示。
 
-3. **如果我的頁首元素在 PDF 中重疊怎麼辦？**
-   - 使用以下屬性調整尺寸和定位 `FixWidth` 和 `FixHeight`。
+**我可以立即使用 Aspose.PDF 而不購買許可證嗎？**  
+是的，先從免費試用或臨時許可證開始評估其功能。
 
-4. **如何為標題新增動態資料？**
-   - 使用程式碼中的變數將動態內容插入文字片段或圖像。
+**如果我的頁首元素在 PDF 中重疊怎麼辦？**  
+使用以下屬性調整尺寸和定位 `FixWidth` 和 `FixHeight`。
 
-5. **添加標題後可以刪除嗎？**
-   - 是的，如果您以後需要刪除它，請將頁面的 Header 屬性設為 null。
+**如何為標題新增動態資料？**  
+使用程式碼中的變數將動態內容插入文字片段或圖像。
+
+**添加標題後可以刪除嗎？**  
+是的，如果您以後需要刪除它，請將頁面的 Header 屬性設為 null。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

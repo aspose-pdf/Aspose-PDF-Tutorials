@@ -131,16 +131,21 @@ Die Konvertierung von PDFs in XML mit Aspose.PDF für .NET ist eine leistungssta
 **Handlungsaufforderung**: Implementieren Sie diese Lösung noch heute und verbessern Sie Ihre Dokumentenverarbeitungsfunktionen!
 
 ## FAQ-Bereich
-1. **Kann ich PDFs konvertieren, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können die kostenlose Testversion zu Testzwecken nutzen.
-2. **Welche Einschränkungen gibt es bei der kostenlosen Testversion?**
-   - Die Ausgabedateien der kostenlosen Testversion können Wasserzeichen enthalten und nach 30 Tagen kann es zu Nutzungseinschränkungen kommen.
-3. **Ist es möglich, mehrere PDFs gleichzeitig im Stapel zu konvertieren?**
-   - Während sich dieses Handbuch auf die Konvertierung einzelner Dateien konzentriert, können Sie zur Stapelverarbeitung ein ganzes Verzeichnis von PDFs durchlaufen.
-4. **Kann ich die XML-Struktur während der Konvertierung anpassen?**
-   - Der `MobiXml` Das Format ist vordefiniert. Sie können das resultierende XML nach der Konvertierung jedoch Ihren Anforderungen entsprechend bearbeiten.
-5. **Was soll ich tun, wenn meine konvertierte XML-Datei beschädigt erscheint?**
-   - Stellen Sie sicher, dass Ihre Eingabe-PDFs nicht verschlüsselt oder beschädigt sind, und prüfen Sie, ob während der Konvertierung Ausnahmen auftreten.
+
+**Kann ich PDFs konvertieren, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können die kostenlose Testversion zu Testzwecken nutzen.
+
+**Welche Einschränkungen gibt es bei der kostenlosen Testversion?**  
+Die Ausgabedateien der kostenlosen Testversion können Wasserzeichen enthalten und nach 30 Tagen kann es zu Nutzungseinschränkungen kommen.
+
+**Ist es möglich, mehrere PDFs gleichzeitig im Stapel zu konvertieren?**  
+Während sich dieses Handbuch auf die Konvertierung einzelner Dateien konzentriert, können Sie zur Stapelverarbeitung ein ganzes Verzeichnis von PDFs durchlaufen.
+
+**Kann ich die XML-Struktur während der Konvertierung anpassen?**  
+Der `MobiXml` Das Format ist vordefiniert. Sie können das resultierende XML nach der Konvertierung jedoch Ihren Anforderungen entsprechend bearbeiten.
+
+**Was soll ich tun, wenn meine konvertierte XML-Datei beschädigt erscheint?**  
+Stellen Sie sicher, dass Ihre Eingabe-PDFs nicht verschlüsselt oder beschädigt sind, und prüfen Sie, ob während der Konvertierung Ausnahmen auftreten.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

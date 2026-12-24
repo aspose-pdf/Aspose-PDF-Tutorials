@@ -173,16 +173,21 @@ Anda kini telah mempelajari cara menambahkan lapisan garis merah, hijau, dan bir
 **Langkah Berikutnya**Bereksperimenlah dengan berbagai warna dan konfigurasi lapisan untuk memenuhi kebutuhan spesifik Anda. Bagikan kreasi Anda atau hubungi forum untuk mendapatkan masukan!
 
 ## Bagian FAQ
-1. **Bagaimana cara menambahkan beberapa lapisan sekaligus?**
-   - Tambahkan setiap lapisan secara individual dalam yang sama `page.Layers` daftar seperti yang ditunjukkan di atas.
-2. **Bisakah saya mengubah ketebalan garis?**
-   - Ya, gunakan `SetLineCap`Bahasa Indonesia: `SetLineJoin`, Dan `SetLineWidth` untuk kontrol lebih pada tampilan garis.
-3. **Bagaimana jika dokumen saya tidak tersimpan dengan benar?**
-   - Pastikan jalur berkas Anda benar dan Anda memiliki izin menulis. Periksa dokumentasi Aspose.PDF untuk kiat pemecahan masalah.
-4. **Apakah ada batasan dalam penggunaan garis berwarna dalam PDF?**
-   - Pertimbangkan kompatibilitas penampil PDF dan konsistensi reproduksi warna di seluruh perangkat.
-5. **Bisakah saya menggunakan warna lain selain merah, hijau, dan biru?**
-   - Ya, sesuaikan nilai RGB di `SetRGBColorStroke` untuk warna yang diinginkan.
+
+**Bagaimana cara menambahkan beberapa lapisan sekaligus?**  
+Tambahkan setiap lapisan secara individual dalam yang sama `page.Layers` daftar seperti yang ditunjukkan di atas.
+
+**Bisakah saya mengubah ketebalan garis?**  
+Ya, gunakan `SetLineCap`Bahasa Indonesia: `SetLineJoin`, Dan `SetLineWidth` untuk kontrol lebih pada tampilan garis.
+
+**Bagaimana jika dokumen saya tidak tersimpan dengan benar?**  
+Pastikan jalur berkas Anda benar dan Anda memiliki izin menulis. Periksa dokumentasi Aspose.PDF untuk kiat pemecahan masalah.
+
+**Apakah ada batasan dalam penggunaan garis berwarna dalam PDF?**  
+Pertimbangkan kompatibilitas penampil PDF dan konsistensi reproduksi warna di seluruh perangkat.
+
+**Bisakah saya menggunakan warna lain selain merah, hijau, dan biru?**  
+Ya, sesuaikan nilai RGB di `SetRGBColorStroke` untuk warna yang diinginkan.
 
 ## Rekomendasi Kata Kunci
 - "Aspose.PDF untuk .NET"

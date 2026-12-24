@@ -149,20 +149,20 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan ágyazhat be betűtípusokat PD
 
 ## GYIK szekció
 
-1. **Mi a betűtípus-beágyazási probléma?**
-   - Betűtípus-beágyazási problémák akkor fordulnak elő, ha a betűtípusok nincsenek benne magában a PDF-fájlban, ami a különböző megjelenítőkben inkonzisztens megjelenítést eredményez.
+**Mi a betűtípus-beágyazási probléma?**  
+Betűtípus-beágyazási problémák akkor fordulnak elő, ha a betűtípusok nincsenek benne magában a PDF-fájlban, ami a különböző megjelenítőkben inkonzisztens megjelenítést eredményez.
 
-2. **Hogyan kezeli az Aspose.PDF a betűtípusok beágyazását?**
-   - Az Aspose.PDF automatikusan beágyazza azokat a betűtípusokat, amelyek a dokumentumfeldolgozás során még nem kerültek beágyazásra.
+**Hogyan kezeli az Aspose.PDF a betűtípusok beágyazását?**  
+Az Aspose.PDF automatikusan beágyazza azokat a betűtípusokat, amelyek a dokumentumfeldolgozás során még nem kerültek beágyazásra.
 
-3. **Használhatom ezt a funkciót ingyenes próbalicencekkel?**
-   - Igen, az Aspose.PDF teljes funkcionalitását tesztelheti egy ideiglenes licenccel értékelési célokra.
+**Használhatom ezt a funkciót ingyenes próbalicencekkel?**  
+Igen, az Aspose.PDF teljes funkcionalitását tesztelheti egy ideiglenes licenccel értékelési célokra.
 
-4. **Mi van, ha a PDF-em nagyon nagy?**
-   - Fontolja meg Java környezetének optimalizálását és az erőforrások hatékony kezelését a nagyobb fájlok zökkenőmentes kezelése érdekében.
+**Mi van, ha a PDF-em nagyon nagy?**  
+Fontolja meg Java környezetének optimalizálását és az erőforrások hatékony kezelését a nagyobb fájlok zökkenőmentes kezelése érdekében.
 
-5. **Vannak-e korlátozások a beágyazható betűtípusokra vonatkozóan?**
-   - Az Aspose.PDF támogatja a leggyakrabban használt betűtípusok beágyazását, de mindig ellenőrizze a kompatibilitást az adott betűtípuslicencekkel vagy formátumokkal.
+**Vannak-e korlátozások a beágyazható betűtípusokra vonatkozóan?**  
+Az Aspose.PDF támogatja a leggyakrabban használt betűtípusok beágyazását, de mindig ellenőrizze a kompatibilitást az adott betűtípuslicencekkel vagy formátumokkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/)

@@ -159,16 +159,20 @@ Chúng tôi khuyến khích bạn thử áp dụng các kỹ thuật này vào d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**
-   - Có, nhưng sẽ có hạn chế về chức năng.
-2. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý theo từng phần hoặc sử dụng phương pháp không đồng bộ để quản lý bộ nhớ và hiệu suất.
-3. **Nếu không tìm thấy văn bản trên trang đã chỉ định thì sao?**
-   - Xác minh cụm từ tìm kiếm và đảm bảo nó tồn tại trên trang đó; điều chỉnh logic của bạn cho phù hợp.
-4. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều phiên bản .NET bao gồm Framework 4.6.1+ và .NET Core/5+/6+.
-5. **Tôi có thể khắc phục sự cố liên quan đến tìm kiếm văn bản như thế nào?**
-   - Kiểm tra tính chính xác của cụm từ tìm kiếm và đảm bảo xử lý đúng các ký tự đặc biệt hoặc mã hóa.
+**Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**  
+Có, nhưng sẽ có hạn chế về chức năng.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý theo từng phần hoặc sử dụng phương pháp không đồng bộ để quản lý bộ nhớ và hiệu suất.
+
+**Nếu không tìm thấy văn bản trên trang đã chỉ định thì sao?**  
+Xác minh cụm từ tìm kiếm và đảm bảo nó tồn tại trên trang đó; điều chỉnh logic của bạn cho phù hợp.
+
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET bao gồm Framework 4.6.1+ và .NET Core/5+/6+.
+
+**Tôi có thể khắc phục sự cố liên quan đến tìm kiếm văn bản như thế nào?**  
+Kiểm tra tính chính xác của cụm từ tìm kiếm và đảm bảo xử lý đúng các ký tự đặc biệt hoặc mã hóa.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

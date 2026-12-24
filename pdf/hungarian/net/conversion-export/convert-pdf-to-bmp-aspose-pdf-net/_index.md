@@ -157,16 +157,20 @@ Ez az oktatóanyag végigvezetett azon, hogyan konvertálhat PDF oldalakat BMP k
 
 ## GYIK szekció
 
-1. **Átalakíthatok színes PDF-eket szürkeárnyalatos BMP képekké?**
-   - Igen, módosítsa a képbeállításokat a `BmpDevice` a szürkeárnyalatos kimenet beállításához.
-2. **Van-e korlátozás arra vonatkozóan, hogy egyszerre hány oldalt konvertálhatok?**
-   - Nincsenek inherens korlátok; nagy dokumentumok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
-3. **Az Aspose.PDF képes kezelni a titkosított PDF-eket?**
-   - Igen, de először oldja fel a dokumentumot a megfelelő jelszóval.
-4. **Hogyan kezelhetem a többoldalas PDF fájlokat kötegelt feldolgozás során?**
-   - Kötegelt konverziókhoz használjon ciklusokat, vagy ismételje meg a fájlok egy gyűjteményét.
-5. **Milyen gyakori problémák merülhetnek fel a BMP konvertálással kapcsolatban, és hogyan lehet ezeket megoldani?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési útvonalak, a nem megfelelő jogosultságok és a helytelen felbontási beállítások. Ellenőrizze a konfigurációkat a hibák megoldása érdekében.
+**Átalakíthatok színes PDF-eket szürkeárnyalatos BMP képekké?**  
+Igen, módosítsa a képbeállításokat a `BmpDevice` a szürkeárnyalatos kimenet beállításához.
+
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány oldalt konvertálhatok?**  
+Nincsenek inherens korlátok; nagy dokumentumok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
+
+**Az Aspose.PDF képes kezelni a titkosított PDF-eket?**  
+Igen, de először oldja fel a dokumentumot a megfelelő jelszóval.
+
+**Hogyan kezelhetem a többoldalas PDF fájlokat kötegelt feldolgozás során?**  
+Kötegelt konverziókhoz használjon ciklusokat, vagy ismételje meg a fájlok egy gyűjteményét.
+
+**Milyen gyakori problémák merülhetnek fel a BMP konvertálással kapcsolatban, és hogyan lehet ezeket megoldani?**  
+Gyakori problémák lehetnek a helytelen fájlelérési útvonalak, a nem megfelelő jogosultságok és a helytelen felbontási beállítások. Ellenőrizze a konfigurációkat a hibák megoldása érdekében.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

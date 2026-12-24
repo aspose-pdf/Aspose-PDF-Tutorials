@@ -128,16 +128,21 @@ Bu eğitim size Aspose.PDF for .NET kullanarak bir PdfFileEditor nesnesi oluştu
 **Sonraki Adımlar**: Belge işleme yeteneklerini geliştirmek için PDF'leri birleştirme veya metin çıkarma gibi diğer Aspose.PDF özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF nedir?**
-   - .NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için sağlam bir kütüphane.
-2. **Aspose.PDF ile büyük PDF dosyalarını nasıl işleyebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için parça işleme ve eşzamansız yöntemleri kullanın.
-3. **Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, .NET Framework ve .NET Core dahil olmak üzere çeşitli sürümleri destekler.
-4. **Aspose.PDF'yi ticari projelerde kullanabilir miyim?**
-   - Kesinlikle, ancak ticari kullanım için uygun lisansa sahip olduğunuzdan emin olun.
-5. **Aspose.PDF kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) ve keşfetmek [destek forumu](https://forum.aspose.com/c/pdf/10).
+
+**Aspose.PDF nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için sağlam bir kütüphane.
+
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işleyebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için parça işleme ve eşzamansız yöntemleri kullanın.
+
+**Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, .NET Framework ve .NET Core dahil olmak üzere çeşitli sürümleri destekler.
+
+**Aspose.PDF'yi ticari projelerde kullanabilir miyim?**  
+Kesinlikle, ancak ticari kullanım için uygun lisansa sahip olduğunuzdan emin olun.
+
+**Aspose.PDF kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) ve keşfetmek [destek forumu](https://forum.aspose.com/c/pdf/10).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose PDF .NET Referansı](https://reference.aspose.com/pdf/net/)

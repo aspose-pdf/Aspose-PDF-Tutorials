@@ -145,16 +145,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách trích xuất hình
 **Các bước tiếp theo:** Hãy cân nhắc khám phá thêm các tính năng nâng cao của Aspose.PDF cho .NET, chẳng hạn như điền biểu mẫu hoặc ký số, để nâng cao hơn nữa khả năng xử lý PDF của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể trích xuất hình ảnh từ các trường không có chữ ký không?**
-   - Có, nhưng bạn sẽ cần phải điều chỉnh mã để nhắm mục tiêu vào các loại trường khác nhau.
-2. **Tôi có thể lưu hình ảnh đã trích xuất ở định dạng nào?**
-   - Bạn có thể chọn bất kỳ định dạng hình ảnh được hỗ trợ nào (JPEG, PNG, v.v.) bằng cách sử dụng `System.Drawing.Imaging.ImageFormat`.
-3. **Tôi phải xử lý nhiều trường chữ ký có hình ảnh như thế nào?**
-   - Lặp lại qua từng trường và áp dụng logic trích xuất cho mọi trường hợp áp dụng `SignatureField`.
-4. **Aspose.PDF cho .NET có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí, nhưng bạn có thể cần giấy phép để sử dụng lâu dài hoặc cho mục đích thương mại.
-5. **Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi xử lý các tệp PDF lớn?**
-   - Hãy cân nhắc việc tối ưu hóa việc sử dụng tài nguyên và xử lý tài liệu theo từng đợt.
+
+**Tôi có thể trích xuất hình ảnh từ các trường không có chữ ký không?**  
+Có, nhưng bạn sẽ cần phải điều chỉnh mã để nhắm mục tiêu vào các loại trường khác nhau.
+
+**Tôi có thể lưu hình ảnh đã trích xuất ở định dạng nào?**  
+Bạn có thể chọn bất kỳ định dạng hình ảnh được hỗ trợ nào (JPEG, PNG, v.v.) bằng cách sử dụng `System.Drawing.Imaging.ImageFormat`.
+
+**Tôi phải xử lý nhiều trường chữ ký có hình ảnh như thế nào?**  
+Lặp lại qua từng trường và áp dụng logic trích xuất cho mọi trường hợp áp dụng `SignatureField`.
+
+**Aspose.PDF cho .NET có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí, nhưng bạn có thể cần giấy phép để sử dụng lâu dài hoặc cho mục đích thương mại.
+
+**Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi xử lý các tệp PDF lớn?**  
+Hãy cân nhắc việc tối ưu hóa việc sử dụng tài nguyên và xử lý tài liệu theo từng đợt.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -175,16 +175,20 @@ Entdecken Sie als Nächstes die zusätzlichen Funktionen von Aspose.PDF, wie z. 
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.PDF kostenlos nutzen?** 
-   Ja, es ist eine kostenlose Testversion verfügbar, mit der Sie die Funktionen testen können, bevor Sie eine Lizenz erwerben.
-2. **Wie extrahiere ich Text in verschiedenen Formaten?**
-   Die Bibliothek unterstützt verschiedene Textextraktionsmodi. Einzelheiten finden Sie in der Dokumentation.
-3. **Was sind die Systemanforderungen für Aspose.PDF Java?**
-   Es erfordert JDK 1.8 oder höher. Stellen Sie sicher, dass Ihre Umgebung entsprechend konfiguriert ist.
-4. **Kann ich verschlüsselte PDFs verarbeiten?**
-   Ja, aber Sie müssen das Kennwort während der Initialisierung angeben, wenn dies im Dokument erforderlich ist.
-5. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   Erwägen Sie die Optimierung der Speichernutzung und die Verarbeitung in kleineren Blöcken oder parallelen Threads.
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, es ist eine kostenlose Testversion verfügbar, mit der Sie die Funktionen testen können, bevor Sie eine Lizenz erwerben.
+
+**Wie extrahiere ich Text in verschiedenen Formaten?**  
+Die Bibliothek unterstützt verschiedene Textextraktionsmodi. Einzelheiten finden Sie in der Dokumentation.
+
+**Was sind die Systemanforderungen für Aspose.PDF Java?**  
+Es erfordert JDK 1.8 oder höher. Stellen Sie sicher, dass Ihre Umgebung entsprechend konfiguriert ist.
+
+**Kann ich verschlüsselte PDFs verarbeiten?**  
+Ja, aber Sie müssen das Kennwort während der Initialisierung angeben, wenn dies im Dokument erforderlich ist.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Erwägen Sie die Optimierung der Speichernutzung und die Verarbeitung in kleineren Blöcken oder parallelen Threads.
 
 ## Ressourcen
 

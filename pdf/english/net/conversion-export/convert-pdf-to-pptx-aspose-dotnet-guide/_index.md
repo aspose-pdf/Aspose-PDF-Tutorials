@@ -168,20 +168,20 @@ Ready to try it out? Dive into the [Aspose.PDF documentation](https://reference.
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF on macOS?**
-   - Use .NET Core and follow the installation steps outlined above using a compatible package manager.
+**How do I install Aspose.PDF on macOS?**  
+Use .NET Core and follow the installation steps outlined above using a compatible package manager.
 
-2. **Can I convert password-protected PDFs?**
-   - Yes, you can load protected PDFs by providing the necessary passwords during document loading.
+**Can I convert password-protected PDFs?**  
+Yes, you can load protected PDFs by providing the necessary passwords during document loading.
 
-3. **Is it possible to adjust image quality in slides-as-images mode?**
-   - While Aspose.PDF allows slides as images, further image quality adjustments might require post-processing with another library or tool.
+**Is it possible to adjust image quality in slides-as-images mode?**  
+While Aspose.PDF allows slides as images, further image quality adjustments might require post-processing with another library or tool.
 
-4. **What are the system requirements for running Aspose.PDF?**
-   - Ensure you have a compatible .NET environment and sufficient memory to handle document processing tasks.
+**What are the system requirements for running Aspose.PDF?**  
+Ensure you have a compatible .NET environment and sufficient memory to handle document processing tasks.
 
-5. **How do I get support if I encounter issues?**
-   - Visit [Aspose’s Support Forum](https://forum.aspose.com/c/pdf/10) for assistance with any challenges you face.
+**How do I get support if I encounter issues?**  
+Visit [Aspose’s Support Forum](https://forum.aspose.com/c/pdf/10) for assistance with any challenges you face.
 
 ## Resources
 - **Documentation**: Explore further details at [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

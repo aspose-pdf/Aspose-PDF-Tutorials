@@ -132,20 +132,20 @@ Thử nghiệm thêm nhiều tính năng do Aspose.PDF cung cấp để nâng ca
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý việc thay thế phông chữ trong quá trình xử lý hàng loạt như thế nào?**
-   - Sử dụng vòng lặp để xử lý nhiều tài liệu, áp dụng cùng một logic xử lý sự kiện cho mỗi tệp.
+**Tôi phải xử lý việc thay thế phông chữ trong quá trình xử lý hàng loạt như thế nào?**  
+Sử dụng vòng lặp để xử lý nhiều tài liệu, áp dụng cùng một logic xử lý sự kiện cho mỗi tệp.
 
-2. **Tôi có thể tùy chỉnh phông chữ nào được thay thế không?**
-   - Có, hãy triển khai các kiểm tra bổ sung trong trình xử lý sự kiện của bạn để chỉ định tiêu chí thay thế.
+**Tôi có thể tùy chỉnh phông chữ nào được thay thế không?**  
+Có, hãy triển khai các kiểm tra bổ sung trong trình xử lý sự kiện của bạn để chỉ định tiêu chí thay thế.
 
-3. **Tôi phải làm gì nếu chức năng thay thế phông chữ không hoạt động như mong đợi?**
-   - Đảm bảo Aspose.PDF được cài đặt và tham chiếu đúng trong dự án của bạn.
+**Tôi phải làm gì nếu chức năng thay thế phông chữ không hoạt động như mong đợi?**  
+Đảm bảo Aspose.PDF được cài đặt và tham chiếu đúng trong dự án của bạn.
 
-4. **Việc thay thế phông chữ ảnh hưởng đến giao diện tài liệu như thế nào?**
-   - Phông chữ thay thế có thể làm thay đổi đôi chút bố cục trực quan, vì vậy hãy lựa chọn phông chữ thay thế một cách cẩn thận.
+**Việc thay thế phông chữ ảnh hưởng đến giao diện tài liệu như thế nào?**  
+Phông chữ thay thế có thể làm thay đổi đôi chút bố cục trực quan, vì vậy hãy lựa chọn phông chữ thay thế một cách cẩn thận.
 
-5. **Có cách nào để khôi phục lại các thay thế sau khi đã áp dụng không?**
-   - Việc thay thế phông chữ không thể đảo ngược trong Aspose.PDF; hãy lập kế hoạch phù hợp và ghi lại những thay đổi để tham khảo.
+**Có cách nào để khôi phục lại các thay thế sau khi đã áp dụng không?**  
+Việc thay thế phông chữ không thể đảo ngược trong Aspose.PDF; hãy lập kế hoạch phù hợp và ghi lại những thay đổi để tham khảo.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu PDF .NET của Aspose](https://reference.aspose.com/pdf/net/)

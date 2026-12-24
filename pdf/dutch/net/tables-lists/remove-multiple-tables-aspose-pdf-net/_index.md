@@ -148,20 +148,21 @@ In deze tutorial heb je geleerd hoe je efficiënt meerdere tabellen uit PDF's ve
 Klaar voor de volgende stap? Ontdek andere functies van Aspose.PDF, zoals het toevoegen of wijzigen van inhoud, om uw applicaties verder te verbeteren.
 
 ## FAQ-sectie
-1. **Hoe kan ik een gratis proeflicentie voor Aspose.PDF verkrijgen?**
-   - Bezoek [Aspose's Releasepagina](https://releases.aspose.com/pdf/net/) om de gratis proefversie te downloaden en te activeren.
 
-2. **Kan ik tabellen in één keer van alle pagina's verwijderen?**
-   - Ja, herhaal over elke pagina met behulp van `pdfDocument.Pages` en dezelfde logica toepassen voor het verwijderen van tabellen.
+**Hoe kan ik een gratis proeflicentie voor Aspose.PDF verkrijgen?**  
+Bezoek [Aspose's Releasepagina](https://releases.aspose.com/pdf/net/) om de gratis proefversie te downloaden en te activeren.
 
-3. **Wat moet ik doen als mijn PDF-bestanden te groot zijn?**
-   - Overweeg om uw workflow te optimaliseren door kleinere delen van het document tegelijk te verwerken om zo middelen te besparen.
+**Kan ik tabellen in één keer van alle pagina's verwijderen?**  
+Ja, herhaal over elke pagina met behulp van `pdfDocument.Pages` en dezelfde logica toepassen voor het verwijderen van tabellen.
 
-4. **Is Aspose.PDF compatibel met .NET Core?**
-   - Ja, Aspose.PDF ondersteunt zowel .NET Framework- als .NET Core-toepassingen.
+**Wat moet ik doen als mijn PDF-bestanden te groot zijn?**  
+Overweeg om uw workflow te optimaliseren door kleinere delen van het document tegelijk te verwerken om zo middelen te besparen.
 
-5. **Waar kan ik meer geavanceerde voorbeelden vinden?**
-   - Ontdekken [Aspose's documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde handleidingen en codevoorbeelden.
+**Is Aspose.PDF compatibel met .NET Core?**  
+Ja, Aspose.PDF ondersteunt zowel .NET Framework- als .NET Core-toepassingen.
+
+**Waar kan ik meer geavanceerde voorbeelden vinden?**  
+Ontdekken [Aspose's documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde handleidingen en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie**: Meer informatie over de functies van Aspose.PDF vindt u op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/).

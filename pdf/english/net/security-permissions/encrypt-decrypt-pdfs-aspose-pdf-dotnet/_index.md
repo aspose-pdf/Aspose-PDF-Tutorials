@@ -145,20 +145,20 @@ By following this guide, you have learned how to securely encrypt and decrypt PD
 
 ## FAQ Section
 
-1. **What is the difference between user and owner passwords?**
-   - The user password restricts access to the document, while the owner password controls permissions like editing or printing.
+**What is the difference between user and owner passwords?**  
+The user password restricts access to the document, while the owner password controls permissions like editing or printing.
 
-2. **Can I encrypt PDFs with other algorithms besides RC4x128?**
-   - Yes, Aspose.PDF supports several encryption algorithms, including AESx256.
+**Can I encrypt PDFs with other algorithms besides RC4x128?**  
+Yes, Aspose.PDF supports several encryption algorithms, including AESx256.
 
-3. **How do I manage licensing for Aspose.PDF in a large organization?**
-   - Purchase bulk licenses and distribute them to your development teams as needed.
+**How do I manage licensing for Aspose.PDF in a large organization?**  
+Purchase bulk licenses and distribute them to your development teams as needed.
 
-4. **Is it possible to encrypt only specific pages of a PDF?**
-   - Aspose.PDF currently supports whole-document encryption; however, you can split documents into separate files before applying encryption if necessary.
+**Is it possible to encrypt only specific pages of a PDF?**  
+Aspose.PDF currently supports whole-document encryption; however, you can split documents into separate files before applying encryption if necessary.
 
-5. **What should I do if the document fails to decrypt with the correct owner password?**
-   - Ensure that there are no typos in your password and check for any potential corruption issues within the PDF file.
+**What should I do if the document fails to decrypt with the correct owner password?**  
+Ensure that there are no typos in your password and check for any potential corruption issues within the PDF file.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

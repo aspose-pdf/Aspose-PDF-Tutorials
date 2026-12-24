@@ -135,20 +135,20 @@ Klaar om dit in de praktijk te brengen? Probeer de oplossing vandaag nog in uw p
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - U kunt het via NuGet installeren met behulp van `dotnet add package Aspose.PDF` of via de Pakketbeheerder met `Install-Package Aspose.PDF`.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+U kunt het via NuGet installeren met behulp van `dotnet add package Aspose.PDF` of via de Pakketbeheerder met `Install-Package Aspose.PDF`.
 
-2. **Wat als mijn PDF niet met een wachtwoord is beveiligd?**
-   - De code geeft alleen aan dat er geen wachtwoordbeveiliging is en dat u verder kunt gaan zonder dat u uw wachtwoorden hoeft te verifiëren.
+**Wat als mijn PDF niet met een wachtwoord is beveiligd?**  
+De code geeft alleen aan dat er geen wachtwoordbeveiliging is en dat u verder kunt gaan zonder dat u uw wachtwoorden hoeft te verifiëren.
 
-3. **Kan ik dit gebruiken voor batchverwerking van meerdere bestanden?**
-   - Ja, u kunt het script aanpassen zodat het over een map met bestanden itereert en dezelfde verificatielogica toepast.
+**Kan ik dit gebruiken voor batchverwerking van meerdere bestanden?**  
+Ja, u kunt het script aanpassen zodat het over een map met bestanden itereert en dezelfde verificatielogica toepast.
 
-4. **Wat gebeurt er als u een onjuist wachtwoord invoert?**
-   - Een `InvalidPasswordException` worden opgevangen, zodat u er in uw applicatie op een elegante manier mee om kunt gaan.
+**Wat gebeurt er als u een onjuist wachtwoord invoert?**  
+Een `InvalidPasswordException` worden opgevangen, zodat u er in uw applicatie op een elegante manier mee om kunt gaan.
 
-5. **Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**
-   - Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) en ontdek extra functies.
+**Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**  
+Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) en ontdek extra functies.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

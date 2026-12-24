@@ -153,20 +153,20 @@ Redo att omsätta denna kunskap i praktiken? Fördjupa dig genom att utforska [A
 
 ## FAQ-sektion
 
-1. **Vad är N-upp sidlayout?**
-   - En metod för att ordna flera PDF-sidor i ett rutnätsformat på en enda sida, ofta används för att spara utrymme eller skapa sammanfattningsdokument.
-   
-2. **Kan jag använda Aspose.PDF med andra programmeringsspråk?**
-   - Ja, Aspose.PDF stöder olika språk, inklusive Java och Python.
+**Vad är N-upp sidlayout?**  
+En metod för att ordna flera PDF-sidor i ett rutnätsformat på en enda sida, ofta används för att spara utrymme eller skapa sammanfattningsdokument.
 
-3. **Hur felsöker jag strömningsfel?**
-   - Se till att strömmar öppnas korrekt och att filsökvägarna är korrekta. Kontrollera filbehörigheterna om problemen kvarstår.
+**Kan jag använda Aspose.PDF med andra programmeringsspråk?**  
+Ja, Aspose.PDF stöder olika språk, inklusive Java och Python.
 
-4. **Finns det en gräns för antalet sidor i N-Up-omvandlingen?**
-   - Gränsen beror på minnesbegränsningar; säkerställ effektiv hantering av stora dokument.
+**Hur felsöker jag strömningsfel?**  
+Se till att strömmar öppnas korrekt och att filsökvägarna är korrekta. Kontrollera filbehörigheterna om problemen kvarstår.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.PDF?**
-   - Besök [Aspose GitHub-arkiv](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) för kodexempel och handledningar.
+**Finns det en gräns för antalet sidor i N-Up-omvandlingen?**  
+Gränsen beror på minnesbegränsningar; säkerställ effektiv hantering av stora dokument.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.PDF?**  
+Besök [Aspose GitHub-arkiv](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) för kodexempel och handledningar.
 
 ## Resurser
 

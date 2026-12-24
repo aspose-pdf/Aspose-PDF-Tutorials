@@ -152,20 +152,20 @@ Utforska ytterligare funktioner som erbjuds av Aspose.PDF, som att lägga till o
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett kraftfullt bibliotek för att skapa och manipulera PDF-filer i .NET-applikationer.
-   
-2. **Hur hanterar jag licensiering med Aspose.PDF?**
-   - Börja med en gratis provperiod eller begär en tillfällig licens för att testa alla funktioner innan du köper.
+**Vad är Aspose.PDF för .NET?**  
+Ett kraftfullt bibliotek för att skapa och manipulera PDF-filer i .NET-applikationer.
 
-3. **Kan jag lägga till andra typer av anteckningar förutom fritext?**
-   - Ja, Aspose.PDF stöder olika anteckningstyper som stämplar, markeringar och understrykningar.
+**Hur hanterar jag licensiering med Aspose.PDF?**  
+Börja med en gratis provperiod eller begär en tillfällig licens för att testa alla funktioner innan du köper.
 
-4. **Finns det stöd för flersidiga PDF-filer?**
-   - Absolut! Du kan anteckna vilken sida som helst i ett flersidigt dokument med samma metoder.
+**Kan jag lägga till andra typer av anteckningar förutom fritext?**  
+Ja, Aspose.PDF stöder olika anteckningstyper som stämplar, markeringar och understrykningar.
 
-5. **Vilka är några vanliga problem när man lägger till annoteringar?**
-   - Se till att sökvägarna är korrekt angivna och verifiera att din PDF-indatafil inte är skrivskyddad eller skadad.
+**Finns det stöd för flersidiga PDF-filer?**  
+Absolut! Du kan anteckna vilken sida som helst i ett flersidigt dokument med samma metoder.
+
+**Vilka är några vanliga problem när man lägger till annoteringar?**  
+Se till att sökvägarna är korrekt angivna och verifiera att din PDF-indatafil inte är skrivskyddad eller skadad.
 
 ## Resurser
 

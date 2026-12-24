@@ -144,16 +144,20 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.PDF für .NET die Seitennum
 
 ## FAQ-Bereich
 
-1. **Wie füge ich allen Seiten Seitenzahlen hinzu?**
-   - Durchlaufen Sie jede Seite und wenden Sie die FloatingBox mit Seitennummerierungslogik an.
-2. **Kann ich die Schriftart des Seitenzahlentextes anpassen?**
-   - Ja, verwenden `TextFragment` Eigenschaften zum Festlegen von Schriftarten und Stilen.
-3. **Was ist, wenn mein Dokument mehrere Abschnitte mit unterschiedlichen Überschriften hat?**
-   - Verwenden Sie in Ihrem Code bedingte Logik, um für jeden Abschnitt eine unterschiedliche Formatierung anzuwenden.
-4. **Gibt es eine Begrenzung für die Anzahl der Seiten, denen ich Seitenzahlen hinzufügen kann?**
-   - Nein, Aspose.PDF verarbeitet große Dokumente effizient. Stellen Sie sicher, dass Ihre Systemressourcen ausreichend sind.
-5. **Wie gehe ich mit dynamischen Dokumentinhalten um, bei denen sich die Seitenanzahl ändern kann?**
-   - Gesamtseitenzahl neu berechnen mit `$P` Platzhalter, nachdem der gesamte Inhalt hinzugefügt wurde.
+**Wie füge ich allen Seiten Seitenzahlen hinzu?**  
+Durchlaufen Sie jede Seite und wenden Sie die FloatingBox mit Seitennummerierungslogik an.
+
+**Kann ich die Schriftart des Seitenzahlentextes anpassen?**  
+Ja, verwenden `TextFragment` Eigenschaften zum Festlegen von Schriftarten und Stilen.
+
+**Was ist, wenn mein Dokument mehrere Abschnitte mit unterschiedlichen Überschriften hat?**  
+Verwenden Sie in Ihrem Code bedingte Logik, um für jeden Abschnitt eine unterschiedliche Formatierung anzuwenden.
+
+**Gibt es eine Begrenzung für die Anzahl der Seiten, denen ich Seitenzahlen hinzufügen kann?**  
+Nein, Aspose.PDF verarbeitet große Dokumente effizient. Stellen Sie sicher, dass Ihre Systemressourcen ausreichend sind.
+
+**Wie gehe ich mit dynamischen Dokumentinhalten um, bei denen sich die Seitenanzahl ändern kann?**  
+Gesamtseitenzahl neu berechnen mit `$P` Platzhalter, nachdem der gesamte Inhalt hinzugefügt wurde.
 
 ## Ressourcen
 

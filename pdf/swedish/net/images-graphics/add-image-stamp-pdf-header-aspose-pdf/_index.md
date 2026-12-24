@@ -151,16 +151,21 @@ För stora PDF-filer, optimera prestandan genom att:
 Du har lärt dig hur du lägger till anpassade bildstämplar i dina PDF-rubriker med Aspose.PDF för .NET. Från att konfigurera biblioteket till att implementera och hantera filsökvägar är du redo att börja förbättra dina PDF-filer med professionella detaljer. Överväg att utforska fler funktioner som att slå samman eller kryptera PDF-filer härnäst.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett bibliotek för att manipulera PDF-dokument i .NET-applikationer.
-2. **Hur lägger jag till en bildstämpel på en specifik sida istället för alla sidor?**
-   - Få åtkomst till önskad `Page` objekt från `pdfDocument.Pages` och tillämpa `AddStamp`.
-3. **Kan jag använda Aspose.PDF för kommersiella ändamål?**
-   - Ja, med en köpt licens eller en tillfällig.
-4. **Vilka bildformat stöds av ImageStamp?**
-   - Format som JPEG, PNG, BMP etc. stöds.
-5. **Hur åtgärdar jag sökvägsfel när jag sparar dokument?**
-   - Se till att utdatakatalogen finns och att sökvägarna är korrekt konfigurerade.
+
+**Vad är Aspose.PDF för .NET?**  
+Ett bibliotek för att manipulera PDF-dokument i .NET-applikationer.
+
+**Hur lägger jag till en bildstämpel på en specifik sida istället för alla sidor?**  
+Få åtkomst till önskad `Page` objekt från `pdfDocument.Pages` och tillämpa `AddStamp`.
+
+**Kan jag använda Aspose.PDF för kommersiella ändamål?**  
+Ja, med en köpt licens eller en tillfällig.
+
+**Vilka bildformat stöds av ImageStamp?**  
+Format som JPEG, PNG, BMP etc. stöds.
+
+**Hur åtgärdar jag sökvägsfel när jag sparar dokument?**  
+Se till att utdatakatalogen finns och att sökvägarna är korrekt konfigurerade.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

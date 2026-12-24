@@ -158,16 +158,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie PDF-Dateien mit Aspose.PDF für .N
 Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Funktionen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie lege ich eine benutzerdefinierte Berechtigungsstufe für eine verschlüsselte PDF-Datei fest?**
-   - Verwenden `DocumentPrivilege` um verschiedene Zugriffsebenen festzulegen, beispielsweise zum Drucken oder Ändern von Inhalten.
-2. **Kann ich mehrere PDFs gleichzeitig verschlüsseln?**
-   - Ja, Sie können Verzeichnisse durchlaufen und den Verschlüsselungsprozess auf jede Datei anwenden.
-3. **Was passiert, wenn meine Anwendung während der Verschlüsselung abstürzt?**
-   - Implementieren Sie eine Fehlerbehandlung, um Ausnahmen ordnungsgemäß zu verwalten und die Datenintegrität sicherzustellen.
-4. **Unterstützt Aspose.PDF andere Verschlüsselungsalgorithmen?**
-   - Derzeit unterstützt es die AES-256-Bit-Verschlüsselung für PDFs in .NET-Anwendungen.
-5. **Wie kann ich das verschlüsselte PDF ohne Verwendung eines Passworts testen?**
-   - Verwenden Sie ein temporäres Benutzer- oder Besitzerkennwort, um zu überprüfen, ob Berechtigungen und Inhaltszugriff wie erwartet funktionieren.
+
+**Wie lege ich eine benutzerdefinierte Berechtigungsstufe für eine verschlüsselte PDF-Datei fest?**  
+Verwenden `DocumentPrivilege` um verschiedene Zugriffsebenen festzulegen, beispielsweise zum Drucken oder Ändern von Inhalten.
+
+**Kann ich mehrere PDFs gleichzeitig verschlüsseln?**  
+Ja, Sie können Verzeichnisse durchlaufen und den Verschlüsselungsprozess auf jede Datei anwenden.
+
+**Was passiert, wenn meine Anwendung während der Verschlüsselung abstürzt?**  
+Implementieren Sie eine Fehlerbehandlung, um Ausnahmen ordnungsgemäß zu verwalten und die Datenintegrität sicherzustellen.
+
+**Unterstützt Aspose.PDF andere Verschlüsselungsalgorithmen?**  
+Derzeit unterstützt es die AES-256-Bit-Verschlüsselung für PDFs in .NET-Anwendungen.
+
+**Wie kann ich das verschlüsselte PDF ohne Verwendung eines Passworts testen?**  
+Verwenden Sie ein temporäres Benutzer- oder Besitzerkennwort, um zu überprüfen, ob Berechtigungen und Inhaltszugriff wie erwartet funktionieren.
 
 ## Ressourcen
 - **Dokumentation**: Erkunden [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

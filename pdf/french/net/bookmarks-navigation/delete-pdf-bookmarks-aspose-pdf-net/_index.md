@@ -156,20 +156,20 @@ Prêt à mettre ces connaissances en pratique ? Essayez de les mettre en pratiq
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de créer, modifier et convertir des fichiers PDF par programmation en C#.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de créer, modifier et convertir des fichiers PDF par programmation en C#.
 
-2. **Puis-je supprimer plusieurs signets à la fois ?**
-   - L'API permet de supprimer les signets individuellement par titre. Si vous devez en supprimer plusieurs, pensez à parcourir les titres.
+**Puis-je supprimer plusieurs signets à la fois ?**  
+L'API permet de supprimer les signets individuellement par titre. Si vous devez en supprimer plusieurs, pensez à parcourir les titres.
 
-3. **L'utilisation d'Aspose.PDF est-elle gratuite ?**
-   - Vous pouvez commencer par un essai gratuit et opter ultérieurement pour une licence temporaire ou complète en fonction de vos besoins.
+**L'utilisation d'Aspose.PDF est-elle gratuite ?**  
+Vous pouvez commencer par un essai gratuit et opter ultérieurement pour une licence temporaire ou complète en fonction de vos besoins.
 
-4. **Comment gérer les exceptions lors de la suppression des signets ?**
-   - Implémentez des blocs try-catch autour de vos opérations PDF pour gérer les erreurs telles que les problèmes d'accès aux fichiers ou les documents corrompus de manière élégante.
+**Comment gérer les exceptions lors de la suppression des signets ?**  
+Implémentez des blocs try-catch autour de vos opérations PDF pour gérer les erreurs telles que les problèmes d'accès aux fichiers ou les documents corrompus de manière élégante.
 
-5. **Cette méthode peut-elle être utilisée dans des applications commerciales ?**
-   - Oui, mais une licence achetée est nécessaire pour une utilisation commerciale complète sans limitations d'évaluation.
+**Cette méthode peut-elle être utilisée dans des applications commerciales ?**  
+Oui, mais une licence achetée est nécessaire pour une utilisation commerciale complète sans limitations d'évaluation.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

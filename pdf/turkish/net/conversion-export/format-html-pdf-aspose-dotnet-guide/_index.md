@@ -97,16 +97,22 @@ Aspose.PDF for .NET kullanarak PDF belgelerinizdeki HTML dizelerini nasıl biçi
 - Bu özelliği mevcut uygulamalarınıza entegre edin ve potansiyelini test edin.
 **Harekete Geçme Çağrısı:** Aspose.PDF'nin PDF işleme yeteneklerinizi nasıl geliştirebileceğini görmek için bugün bu adımları uygulayın!
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - Geliştiricilerin .NET uygulamaları içerisinde PDF dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan sağlam bir kütüphane.
-2. **Aspose.PDF'yi projeme nasıl yüklerim?**
-   - Çözümünüze eklemek için NuGet Paket Yöneticisi'ni veya yukarıda verilen .NET CLI komutlarını kullanın.
-3. **HtmlFragment ile özel yazı tipleri kullanabilir miyim?**
-   - Evet, sisteminizde erişilebilir oldukları ve doğru şekilde referans gösterildikleri sürece `FontRepository.FindFont()`.
-4. **PDF'lerde HTML biçimlendirme sırasında yaygın olarak yapılan hatalar nelerdir?**
-   - Desteklenmeyen HTML etiketleri veya CSS özellikleri doğru şekilde işlenmeyebilir. Desteklenen özellikler için Aspose.PDF belgelerine bakın.
-5. **Aspose.PDF'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz bir deneme mevcuttur ancak üretim kullanımı için bir lisans gereklidir. Geçici veya tam bir lisans edinmeyi düşünün [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
+
+**Aspose.PDF for .NET nedir?**  
+Geliştiricilerin .NET uygulamaları içerisinde PDF dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan sağlam bir kütüphane.
+
+**Aspose.PDF'yi projeme nasıl yüklerim?**  
+Çözümünüze eklemek için NuGet Paket Yöneticisi'ni veya yukarıda verilen .NET CLI komutlarını kullanın.
+
+**HtmlFragment ile özel yazı tipleri kullanabilir miyim?**  
+Evet, sisteminizde erişilebilir oldukları ve doğru şekilde referans gösterildikleri sürece `FontRepository.FindFont()`.
+
+**PDF'lerde HTML biçimlendirme sırasında yaygın olarak yapılan hatalar nelerdir?**  
+Desteklenmeyen HTML etiketleri veya CSS özellikleri doğru şekilde işlenmeyebilir. Desteklenen özellikler için Aspose.PDF belgelerine bakın.
+
+**Aspose.PDF'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz bir deneme mevcuttur ancak üretim kullanımı için bir lisans gereklidir. Geçici veya tam bir lisans edinmeyi düşünün [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)
 - **İndirmek:** [Son Sürümler](https://releases.aspose.com/pdf/net/)

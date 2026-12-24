@@ -181,16 +181,21 @@ You've now learned how to add red, green, and blue line layers to a PDF using As
 **Next Steps**: Experiment with different colors and layer configurations to suit your specific needs. Share your creations or reach out in forums for feedback!
 
 ## FAQ Section
-1. **How do I add multiple layers at once?**
-   - Add each layer individually within the same `page.Layers` list as shown above.
-2. **Can I change the thickness of lines?**
-   - Yes, use `SetLineCap`, `SetLineJoin`, and `SetLineWidth` for more control over line appearance.
-3. **What if my document doesn't save correctly?**
-   - Ensure your file path is correct and that you have write permissions. Check the Aspose.PDF documentation for troubleshooting tips.
-4. **Are there any limitations to using colored lines in PDFs?**
-   - Consider PDF viewer compatibility and color reproduction consistency across devices.
-5. **Can I use other colors besides red, green, and blue?**
-   - Yes, customize the RGB values in `SetRGBColorStroke` for any desired color.
+
+**How do I add multiple layers at once?**  
+Add each layer individually within the same `page.Layers` list as shown above.
+
+**Can I change the thickness of lines?**  
+Yes, use `SetLineCap`, `SetLineJoin`, and `SetLineWidth` for more control over line appearance.
+
+**What if my document doesn't save correctly?**  
+Ensure your file path is correct and that you have write permissions. Check the Aspose.PDF documentation for troubleshooting tips.
+
+**Are there any limitations to using colored lines in PDFs?**  
+Consider PDF viewer compatibility and color reproduction consistency across devices.
+
+**Can I use other colors besides red, green, and blue?**  
+Yes, customize the RGB values in `SetRGBColorStroke` for any desired color.
 
 ## Keyword Recommendations
 - "Aspose.PDF for .NET"

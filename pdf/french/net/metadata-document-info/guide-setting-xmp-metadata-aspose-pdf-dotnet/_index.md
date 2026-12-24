@@ -129,20 +129,20 @@ Explorez la documentation complète ou expérimentez d'autres fonctionnalités t
 
 ## Section FAQ
 
-1. **Que sont les métadonnées XMP ?**
-   - XMP (Extensible Metadata Platform) est une norme de gestion des méta-informations sur les documents et médias numériques.
+**Que sont les métadonnées XMP ?**  
+XMP (Extensible Metadata Platform) est une norme de gestion des méta-informations sur les documents et médias numériques.
 
-2. **Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des pratiques efficaces de gestion des fichiers, chargez uniquement les parties nécessaires du document lorsque cela est possible et assurez-vous de l’élimination appropriée des objets.
+**Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des pratiques efficaces de gestion des fichiers, chargez uniquement les parties nécessaires du document lorsque cela est possible et assurez-vous de l’élimination appropriée des objets.
 
-3. **Puis-je modifier les métadonnées existantes dans un PDF à l’aide d’Aspose.PDF ?**
-   - Oui, vous pouvez lire et écraser les champs de métadonnées existants dans un document PDF.
+**Puis-je modifier les métadonnées existantes dans un PDF à l’aide d’Aspose.PDF ?**  
+Oui, vous pouvez lire et écraser les champs de métadonnées existants dans un document PDF.
 
-4. **Quelles sont les erreurs courantes lors de la définition des métadonnées XMP ?**
-   - Les problèmes courants incluent un enregistrement d'espace de noms incorrect ou une tentative d'accès à des propriétés de métadonnées inexistantes.
+**Quelles sont les erreurs courantes lors de la définition des métadonnées XMP ?**  
+Les problèmes courants incluent un enregistrement d'espace de noms incorrect ou une tentative d'accès à des propriétés de métadonnées inexistantes.
 
-5. **Existe-t-il un support pour le traitement par lots de plusieurs PDF ?**
-   - Aspose.PDF prend en charge l'itération sur les répertoires de fichiers PDF et l'application d'opérations en boucle, permettant ainsi le traitement par lots.
+**Existe-t-il un support pour le traitement par lots de plusieurs PDF ?**  
+Aspose.PDF prend en charge l'itération sur les répertoires de fichiers PDF et l'application d'opérations en boucle, permettant ainsi le traitement par lots.
 
 ## Ressources
 

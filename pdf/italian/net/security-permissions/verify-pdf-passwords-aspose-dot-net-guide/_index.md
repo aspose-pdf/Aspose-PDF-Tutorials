@@ -135,20 +135,20 @@ Pronti a metterlo in pratica? Provate a implementare la soluzione nei vostri pro
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.PDF per .NET?**
-   - Puoi installarlo tramite NuGet utilizzando `dotnet add package Aspose.PDF` o tramite il Gestore Pacchetti con `Install-Package Aspose.PDF`.
+**Come faccio a installare Aspose.PDF per .NET?**  
+Puoi installarlo tramite NuGet utilizzando `dotnet add package Aspose.PDF` o tramite il Gestore Pacchetti con `Install-Package Aspose.PDF`.
 
-2. **Cosa succede se il mio PDF non è protetto da password?**
-   - Il codice indicherà semplicemente che non esiste alcuna protezione tramite password e potrai procedere senza dover verificare le password.
+**Cosa succede se il mio PDF non è protetto da password?**  
+Il codice indicherà semplicemente che non esiste alcuna protezione tramite password e potrai procedere senza dover verificare le password.
 
-3. **Posso usarlo per elaborare in batch più file?**
-   - Sì, modifica lo script per scorrere una directory di file e applica la stessa logica di verifica.
+**Posso usarlo per elaborare in batch più file?**  
+Sì, modifica lo script per scorrere una directory di file e applica la stessa logica di verifica.
 
-4. **Cosa succede se viene inserita una password errata?**
-   - UN `InvalidPasswordException` verrà intercettato, consentendoti di gestirlo in modo appropriato nella tua applicazione.
+**Cosa succede se viene inserita una password errata?**  
+UN `InvalidPasswordException` verrà intercettato, consentendoti di gestirlo in modo appropriato nella tua applicazione.
 
-5. **Dove posso trovare altre risorse su Aspose.PDF per .NET?**
-   - Visita il [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) ed esplora funzionalità aggiuntive.
+**Dove posso trovare altre risorse su Aspose.PDF per .NET?**  
+Visita il [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) ed esplora funzionalità aggiuntive.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

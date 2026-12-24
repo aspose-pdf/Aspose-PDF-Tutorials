@@ -161,20 +161,20 @@ Has aprendido a crear un sello de texto centrado con Aspose.PDF para Java. Esta 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los beneficios de utilizar un sello de texto centrado en los documentos?**
-   - Proporciona claridad y profesionalismo al garantizar que la información importante se muestre de forma destacada.
+**¿Cuáles son los beneficios de utilizar un sello de texto centrado en los documentos?**  
+Proporciona claridad y profesionalismo al garantizar que la información importante se muestre de forma destacada.
 
-2. **¿Puedo utilizar Aspose.PDF gratis?**
-   - Sí, puedes comenzar con una prueba gratuita para evaluar las funciones.
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Sí, puedes comenzar con una prueba gratuita para evaluar las funciones.
 
-3. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Procesarlos en lotes y monitorear de cerca el uso de los recursos.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Procesarlos en lotes y monitorear de cerca el uso de los recursos.
 
-4. **¿Dónde puedo encontrar tutoriales más avanzados sobre Aspose.PDF?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para guías completas.
+**¿Dónde puedo encontrar tutoriales más avanzados sobre Aspose.PDF?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para guías completas.
 
-5. **¿Qué debo hacer si la alineación del texto no es correcta?**
-   - Verifique nuevamente sus configuraciones de alineación y asegúrese de que se apliquen correctamente dentro del `TextStamp` objeto.
+**¿Qué debo hacer si la alineación del texto no es correcta?**  
+Verifique nuevamente sus configuraciones de alineación y asegúrese de que se apliquen correctamente dentro del `TextStamp` objeto.
 
 ## Recursos
 

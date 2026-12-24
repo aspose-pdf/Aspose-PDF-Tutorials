@@ -92,16 +92,22 @@ Az Aspose.PDF használatakor tartsa szem előtt a teljesítményt:
 ## Következtetés
 Az Aspose.PDF for Java használatával PDF dokumentumokban az oldalak körüli üres területek levágása javítja a dokumentumok megjelenítését. Ez az útmutató segít a funkció zökkenőmentes beállításában és megvalósításában. További felfedezéshez érdemes lehet kipróbálni az Aspose.PDF könyvtár más funkcióit, vagy integrálni azokat nagyobb, dokumentumfeldolgozást magában foglaló munkafolyamatokba.
 ## GYIK szekció
-1. **Mi az Aspose.PDF Java-hoz?**
-   - Átfogó könyvtár PDF fájlok Java alkalmazásokban történő kezeléséhez, olyan funkciókat kínálva, mint a létrehozás, a szerkesztés és a konvertálás.
-2. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon memóriahatékony technikákat, és szükség esetén fontolja meg a dokumentumok darabokban történő feldolgozását.
-3. **Levághatom egyszerre az összes oldalról a szóközöket?**
-   - Igen, ismételje meg a `document.getPages()` gyűjtemény a vágási logika több oldalon történő alkalmazásához.
-4. **Vannak-e korlátozások az Aspose.PDF ingyenes próbaverzióinak?**
-   - Az ingyenes próbaverziók általában időkorlátosak, és vízjelet tartalmazhatnak a dokumentumokon.
-5. **Hogyan vásárolhatok licencet hosszú távú használatra?**
-   - Látogassa meg a [Aspose vásárlás](https://purchase.aspose.com/buy) oldalt, ahol az igényeidre szabott licencelési lehetőségeket fedezheted fel.
+
+**Mi az Aspose.PDF Java-hoz?**  
+Átfogó könyvtár PDF fájlok Java alkalmazásokban történő kezeléséhez, olyan funkciókat kínálva, mint a létrehozás, a szerkesztés és a konvertálás.
+
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon memóriahatékony technikákat, és szükség esetén fontolja meg a dokumentumok darabokban történő feldolgozását.
+
+**Levághatom egyszerre az összes oldalról a szóközöket?**  
+Igen, ismételje meg a `document.getPages()` gyűjtemény a vágási logika több oldalon történő alkalmazásához.
+
+**Vannak-e korlátozások az Aspose.PDF ingyenes próbaverzióinak?**  
+Az ingyenes próbaverziók általában időkorlátosak, és vízjelet tartalmazhatnak a dokumentumokon.
+
+**Hogyan vásárolhatok licencet hosszú távú használatra?**  
+Látogassa meg a [Aspose vásárlás](https://purchase.aspose.com/buy) oldalt, ahol az igényeidre szabott licencelési lehetőségeket fedezheted fel.
+
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók elérhetők a következő címen: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)
 - **Letöltés**: A legújabb kiadások elérése itt: [Aspose letöltések](https://releases.aspose.com/pdf/java/)

@@ -134,16 +134,21 @@ Megtanultad, hogyan kinyerhetsz és menthetsz képeket PDF fájlokból az Aspose
 Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz Maven használatával?**  
-   Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
-2. **Ki tudom nyerni a képeket egy PDF összes oldaláról?**  
-   Igen, ciklussal végig kell haladni az egyes oldalak képgyűjteményén.
-3. **Mi van, ha a PDF-em jelszóval védett?**  
-   Az Aspose.PDF támogatja a titkosított dokumentumok megnyitását a megfelelő visszafejtési módszerrel.
-4. **Hogyan optimalizálhatom a memóriahasználatot nagy PDF-ek feldolgozásakor?**  
-   Használja a kötegelt feldolgozást és kezelje hatékonyan az erőforrás-folyamokat.
-5. **Alkalmas-e az Aspose.PDF Java-ban vállalati alkalmazásokhoz?**  
-   Robusztus tulajdonságai abszolút ideálissá teszik a nagy igénybevételt jelentő környezetekhez.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz Maven használatával?**  
+Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
+
+**Ki tudom nyerni a képeket egy PDF összes oldaláról?**  
+Igen, ciklussal végig kell haladni az egyes oldalak képgyűjteményén.
+
+**Mi van, ha a PDF-em jelszóval védett?**  
+Az Aspose.PDF támogatja a titkosított dokumentumok megnyitását a megfelelő visszafejtési módszerrel.
+
+**Hogyan optimalizálhatom a memóriahasználatot nagy PDF-ek feldolgozásakor?**  
+Használja a kötegelt feldolgozást és kezelje hatékonyan az erőforrás-folyamokat.
+
+**Alkalmas-e az Aspose.PDF Java-ban vállalati alkalmazásokhoz?**  
+Robusztus tulajdonságai abszolút ideálissá teszik a nagy igénybevételt jelentő környezetekhez.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

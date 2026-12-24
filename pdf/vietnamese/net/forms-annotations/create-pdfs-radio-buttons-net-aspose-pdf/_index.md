@@ -195,20 +195,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử tạo PDF
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thêm nhiều hơn ba tùy chọn vào trường nút radio?**
-   - Bạn có thể thêm nhiều tùy chọn tùy theo nhu cầu bằng cách tạo thêm `RadioButtonOptionField` các trường hợp và thêm chúng vào phần cha `RadioButtonField`.
+**Làm thế nào để thêm nhiều hơn ba tùy chọn vào trường nút radio?**  
+Bạn có thể thêm nhiều tùy chọn tùy theo nhu cầu bằng cách tạo thêm `RadioButtonOptionField` các trường hợp và thêm chúng vào phần cha `RadioButtonField`.
 
-2. **Tôi có thể thay đổi giao diện của nút radio không?**
-   - Có, bạn có thể tùy chỉnh màu sắc và độ rộng của đường viền bằng các thuộc tính như `Characteristics.Border`.
+**Tôi có thể thay đổi giao diện của nút radio không?**  
+Có, bạn có thể tùy chỉnh màu sắc và độ rộng của đường viền bằng các thuộc tính như `Characteristics.Border`.
 
-3. **Aspose.PDF có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử để đánh giá, nhưng phải mua giấy phép để có đầy đủ chức năng.
+**Aspose.PDF có miễn phí sử dụng không?**  
+Có phiên bản dùng thử để đánh giá, nhưng phải mua giấy phép để có đầy đủ chức năng.
 
-4. **Tôi có thể tích hợp Aspose.PDF với các thư viện .NET khác không?**
-   - Chắc chắn rồi! Aspose.PDF hoạt động liền mạch cùng với nhiều thư viện .NET phổ biến.
+**Tôi có thể tích hợp Aspose.PDF với các thư viện .NET khác không?**  
+Chắc chắn rồi! Aspose.PDF hoạt động liền mạch cùng với nhiều thư viện .NET phổ biến.
 
-5. **Tôi phải làm sao nếu các trường trong biểu mẫu PDF của tôi không hiển thị đúng?**
-   - Kiểm tra tọa độ và kích thước của các trường nút radio để đảm bảo chúng nằm trong ranh giới trang.
+**Tôi phải làm sao nếu các trường trong biểu mẫu PDF của tôi không hiển thị đúng?**  
+Kiểm tra tọa độ và kích thước của các trường nút radio để đảm bảo chúng nằm trong ranh giới trang.
 
 ## Tài nguyên
 

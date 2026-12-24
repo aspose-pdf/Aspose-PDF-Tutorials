@@ -149,16 +149,20 @@ Nous vous encourageons à essayer d’implémenter ces solutions dans vos projet
 
 ## Section FAQ
 
-1. **Comment gérer les PDF cryptés ?**
-   - Utiliser `Document`'s `setPassword(String password)` méthode avant de charger le document.
-2. **Puis-je extraire des pages non contiguës ?**
-   - Oui, créez un nouveau document et ajoutez les pages sélectionnées une par une.
-3. **Est-il possible de sauvegarder les pages extraites dans différents formats ?**
-   - Aspose.PDF prend en charge l'enregistrement de documents dans divers formats tels que XPS ou des images.
-4. **Que dois-je faire si je rencontre des problèmes de performances ?**
-   - Optimisez votre code pour gérer uniquement les pages nécessaires et gérer efficacement la mémoire.
-5. **Cette fonctionnalité peut-elle être intégrée dans une application Web ?**
-   - Absolument ! Vous pouvez déployer Aspose.PDF dans le cadre de services back-end d'applications web Java.
+**Comment gérer les PDF cryptés ?**  
+Utiliser `Document`'s `setPassword(String password)` méthode avant de charger le document.
+
+**Puis-je extraire des pages non contiguës ?**  
+Oui, créez un nouveau document et ajoutez les pages sélectionnées une par une.
+
+**Est-il possible de sauvegarder les pages extraites dans différents formats ?**  
+Aspose.PDF prend en charge l'enregistrement de documents dans divers formats tels que XPS ou des images.
+
+**Que dois-je faire si je rencontre des problèmes de performances ?**  
+Optimisez votre code pour gérer uniquement les pages nécessaires et gérer efficacement la mémoire.
+
+**Cette fonctionnalité peut-elle être intégrée dans une application Web ?**  
+Absolument ! Vous pouvez déployer Aspose.PDF dans le cadre de services back-end d'applications web Java.
 
 ## Ressources
 

@@ -159,20 +159,20 @@ Most már elsajátítottad a PDF-ek Aspose.PDF for .NET használatával történ
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásokban?**
-   - Igen, felhasználhatja kereskedelmi célokra megvásárolt licenc alapján.
+**Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásokban?**  
+Igen, felhasználhatja kereskedelmi célokra megvásárolt licenc alapján.
 
-2. **Van-e korlátja annak, hogy egyszerre hány oldalt tudok kezelni?**
-   - Magán a könyvtáron belül nincsenek inherens korlátok; a megkötések a rendszer memóriájától és feldolgozási teljesítményétől függenek.
+**Van-e korlátja annak, hogy egyszerre hány oldalt tudok kezelni?**  
+Magán a könyvtáron belül nincsenek inherens korlátok; a megkötések a rendszer memóriájától és feldolgozási teljesítményétől függenek.
 
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használd az Aspose.PDF stream támogatását nagyobb dokumentumok kezeléséhez anélkül, hogy teljesen betöltenéd őket a memóriába.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használd az Aspose.PDF stream támogatását nagyobb dokumentumok kezeléséhez anélkül, hogy teljesen betöltenéd őket a memóriába.
 
-4. **Mit tegyek, ha az alkalmazásom összeomlik PDF szerkesztése közben?**
-   - Győződjön meg róla, hogy a könyvtár legújabb verzióját használja, és ellenőrizze a rendszer erőforrásait. Tekintse meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) konkrét kérdésekre.
+**Mit tegyek, ha az alkalmazásom összeomlik PDF szerkesztése közben?**  
+Győződjön meg róla, hogy a könyvtár legújabb verzióját használja, és ellenőrizze a rendszer erőforrásait. Tekintse meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) konkrét kérdésekre.
 
-5. **Integrálható az Aspose.PDF más .NET keretrendszerekkel vagy nyelvekkel, például a VB.NET-tel?**
-   - Igen, kompatibilis a különböző .NET verziókkal, és hasonló szintaxis-adaptációk révén használható a VB.NET-tel.
+**Integrálható az Aspose.PDF más .NET keretrendszerekkel vagy nyelvekkel, például a VB.NET-tel?**  
+Igen, kompatibilis a különböző .NET verziókkal, és hasonló szintaxis-adaptációk révén használható a VB.NET-tel.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

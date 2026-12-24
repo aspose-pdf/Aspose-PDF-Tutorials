@@ -157,16 +157,21 @@ Mostanra már jó ismeretekkel kell rendelkezned a címkézett PDF-ek létrehoz�
 Készen áll saját címkézett PDF-ek létrehozására? Próbálja ki a megoldás bevezetését még ma!
 
 ## GYIK szekció
-1. **Mi az a címkézett PDF?**
-   - A címkézett PDF szemantikai struktúrát tartalmaz, ami javítja a képernyőolvasók számára az akadálymentességet.
-2. **Hozzáadhatok képeket a címkézett PDF-emhez az Aspose.PDF segítségével?**
-   - Igen, képeket is beilleszthetsz, és a szöveges elemekhez hasonlóan címkézheted őket.
-3. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   - Bontsd a dokumentumot részekre, és optimalizáld az erőforrás-felhasználást a fent leírtak szerint.
-4. **Milyen nyelvek támogatottak a címkézéshez?**
-   - Bármely ISO 639-1 nyelvi kód támogatott; a részletekért lásd az Aspose dokumentációját.
-5. **Van-e korlátozás a fejlécek vagy szövegblokkok számára egy PDF-ben?**
-   - Nem, de a teljesítmény a dokumentum méretétől és összetettségétől függően változhat.
+
+**Mi az a címkézett PDF?**  
+A címkézett PDF szemantikai struktúrát tartalmaz, ami javítja a képernyőolvasók számára az akadálymentességet.
+
+**Hozzáadhatok képeket a címkézett PDF-emhez az Aspose.PDF segítségével?**  
+Igen, képeket is beilleszthetsz, és a szöveges elemekhez hasonlóan címkézheted őket.
+
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Bontsd a dokumentumot részekre, és optimalizáld az erőforrás-felhasználást a fent leírtak szerint.
+
+**Milyen nyelvek támogatottak a címkézéshez?**  
+Bármely ISO 639-1 nyelvi kód támogatott; a részletekért lásd az Aspose dokumentációját.
+
+**Van-e korlátozás a fejlécek vagy szövegblokkok számára egy PDF-ben?**  
+Nem, de a teljesítmény a dokumentum méretétől és összetettségétől függően változhat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

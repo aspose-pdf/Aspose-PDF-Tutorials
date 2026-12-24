@@ -179,9 +179,12 @@ Bằng cách làm theo các bước được nêu trong hướng dẫn này, b�
 Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào các dự án của mình và khám phá khả năng mở rộng của Aspose.PDF dành cho .NET!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Aspose.PDF for .NET là thư viện cho phép các nhà phát triển lập trình để tạo, chỉnh sửa, chuyển đổi, kết xuất, bảo mật, in và phân tích tài liệu PDF mà không cần đến Adobe Acrobat.
-2. **Tôi có thể tùy chỉnh cách lưu hình ảnh trong quá trình chuyển đổi PDF sang HTML không?**
-   - Có, sử dụng `CustomResourceSavingStrategy`bạn có thể xác định logic tùy chỉnh để lưu và tham chiếu hình ảnh trong các tệp HTML đã chuyển đổi của mình.
-3. **Có thể sử dụng Aspose.PDF cho .NET với các ngôn ngữ hoặc nền tảng khác không?**
-   - Trong khi hướng dẫn này tập trung vào C# và .NET, Aspose.PDF có sẵn cho nhiều ngôn ngữ lập trình và nền tảng khác nhau như Java, Python, PHP, v.v., cung cấp các khả năng tương tự.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Aspose.PDF for .NET là thư viện cho phép các nhà phát triển lập trình để tạo, chỉnh sửa, chuyển đổi, kết xuất, bảo mật, in và phân tích tài liệu PDF mà không cần đến Adobe Acrobat.
+
+**Tôi có thể tùy chỉnh cách lưu hình ảnh trong quá trình chuyển đổi PDF sang HTML không?**  
+Có, sử dụng `CustomResourceSavingStrategy`bạn có thể xác định logic tùy chỉnh để lưu và tham chiếu hình ảnh trong các tệp HTML đã chuyển đổi của mình.
+
+**Có thể sử dụng Aspose.PDF cho .NET với các ngôn ngữ hoặc nền tảng khác không?**  
+Trong khi hướng dẫn này tập trung vào C# và .NET, Aspose.PDF có sẵn cho nhiều ngôn ngữ lập trình và nền tảng khác nhau như Java, Python, PHP, v.v., cung cấp các khả năng tương tự.

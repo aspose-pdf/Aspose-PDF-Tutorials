@@ -122,16 +122,21 @@ Grattis! Du har nu bemästrat konsten att ställa in zoomnivåer för bokmärken
 - Utforska andra anpassningsalternativ som finns i Aspose.PDF-biblioteket.
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.PDF för .NET?**
-   - Installera via NuGet och importera nödvändiga namnrymder i ditt projekt.
-2. **Kan jag ställa in olika zoomnivåer för flera bokmärken?**
-   - Ja, skapa separat `OutlineItemCollection` objekt med distinkta `XYZExplicitDestination` inställningar.
-3. **Vad betyder parametern '0' i XYZExplicitDestination?**
-   - Den representerar helsidesvy (zoomnivå 0).
-4. **Är det möjligt att tillämpa den här funktionen på nyskapade PDF-filer?**
-   - Absolut! Du kan lägga till bokmärken och ställa in zoomnivåer under skapandeprocessen.
-5. **Var kan jag hitta mer avancerade funktioner i Aspose.PDF?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för en omfattande guide.
+
+**Hur kommer jag igång med Aspose.PDF för .NET?**  
+Installera via NuGet och importera nödvändiga namnrymder i ditt projekt.
+
+**Kan jag ställa in olika zoomnivåer för flera bokmärken?**  
+Ja, skapa separat `OutlineItemCollection` objekt med distinkta `XYZExplicitDestination` inställningar.
+
+**Vad betyder parametern '0' i XYZExplicitDestination?**  
+Den representerar helsidesvy (zoomnivå 0).
+
+**Är det möjligt att tillämpa den här funktionen på nyskapade PDF-filer?**  
+Absolut! Du kan lägga till bokmärken och ställa in zoomnivåer under skapandeprocessen.
+
+**Var kan jag hitta mer avancerade funktioner i Aspose.PDF?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för en omfattande guide.
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF .NET-dokument](https://reference.aspose.com/pdf/net/)

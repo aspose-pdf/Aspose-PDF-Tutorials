@@ -132,16 +132,20 @@ foreach (Field field in pdf.Form.Fields)
 
 ## 常见问题解答部分
 
-1. **检查 PDF 中必填字段的目的是什么？**
-   - 确保在提交表格之前提供所有必要的信息。
-2. **我可以将 Aspose.PDF 与任何 .NET 版本一起使用吗？**
-   - 是的，它支持多个版本，包括 .NET Framework 和 .NET Core/5+。
-3. **如何处理加载 PDF 文档时的错误？**
-   - 使用 try-catch 块来优雅地管理文件操作期间的异常。
-4. **可检查的字段数量有限制吗？**
-   - 不，您可以检查 PDF 表单中存在的尽可能多的字段。
-5. **在哪里可以找到更多使用 Aspose.PDF for .NET 的示例？**
-   - 探索 [官方文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
+**检查 PDF 中必填字段的目的是什么？**  
+确保在提交表格之前提供所有必要的信息。
+
+**我可以将 Aspose.PDF 与任何 .NET 版本一起使用吗？**  
+是的，它支持多个版本，包括 .NET Framework 和 .NET Core/5+。
+
+**如何处理加载 PDF 文档时的错误？**  
+使用 try-catch 块来优雅地管理文件操作期间的异常。
+
+**可检查的字段数量有限制吗？**  
+不，您可以检查 PDF 表单中存在的尽可能多的字段。
+
+**在哪里可以找到更多使用 Aspose.PDF for .NET 的示例？**  
+探索 [官方文档](https://reference.aspose.com/pdf/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**：https://reference.aspose.com/pdf/net/

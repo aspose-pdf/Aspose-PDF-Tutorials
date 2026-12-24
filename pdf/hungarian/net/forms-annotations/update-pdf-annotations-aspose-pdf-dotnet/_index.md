@@ -162,16 +162,21 @@ Most már megtanultad, hogyan használhatod az Aspose.PDF for .NET fájlt a PDF-
 **Készen állsz a kihívásra? Próbáld ki ezeket a technikákat, és nézd meg, hogyan egyszerűsíthetik PDF-kezelési folyamataidat!**
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy könyvtár, amely átfogó funkciókat biztosít PDF fájlok létrehozásához, szerkesztéséhez és konvertálásához .NET alkalmazásokban.
-2. **Frissíthetem a jegyzeteket az eredeti dokumentum megjelenésének módosítása nélkül?**
-   - Igen, szelektíven módosíthatja a jegyzetek tulajdonságait a dokumentum általános megjelenésének megváltoztatása nélkül.
-3. **Milyen típusú annotációk frissíthetők az Aspose.PDF segítségével?**
-   - Különböző annotációtípusok, mint például a FreeTextAnnotation és a HighlightAnnotation, programozottan módosíthatók.
-4. **Lehetséges az Aspose.PDF használata egy többplatformos .NET alkalmazásban?**
-   - Abszolút! Az Aspose.PDF támogatja a .NET Core-t, így különböző operációs rendszereken, például Windowson, macOS-en és Linuxon is használható.
-5. **Hogyan kezeljem a hibákat az Aspose.PDF fájllal történő jegyzetek frissítésekor?**
-   - Hibakezelés implementálása kivételek észlelésével az annotációfrissítések során az alkalmazás robusztus viselkedésének biztosítása érdekében.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy könyvtár, amely átfogó funkciókat biztosít PDF fájlok létrehozásához, szerkesztéséhez és konvertálásához .NET alkalmazásokban.
+
+**Frissíthetem a jegyzeteket az eredeti dokumentum megjelenésének módosítása nélkül?**  
+Igen, szelektíven módosíthatja a jegyzetek tulajdonságait a dokumentum általános megjelenésének megváltoztatása nélkül.
+
+**Milyen típusú annotációk frissíthetők az Aspose.PDF segítségével?**  
+Különböző annotációtípusok, mint például a FreeTextAnnotation és a HighlightAnnotation, programozottan módosíthatók.
+
+**Lehetséges az Aspose.PDF használata egy többplatformos .NET alkalmazásban?**  
+Abszolút! Az Aspose.PDF támogatja a .NET Core-t, így különböző operációs rendszereken, például Windowson, macOS-en és Linuxon is használható.
+
+**Hogyan kezeljem a hibákat az Aspose.PDF fájllal történő jegyzetek frissítésekor?**  
+Hibakezelés implementálása kivételek észlelésével az annotációfrissítések során az alkalmazás robusztus viselkedésének biztosítása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

@@ -139,20 +139,20 @@ Kendi PDF kitapçıklarınızı oluşturmaya hazır mısınız? Aşağıdaki kay
 
 ## SSS Bölümü
 
-1. **PDF kitapçık nedir?**
-   Kitapçık, bir belgenin sayfalarını yeniden düzenleyerek çift taraflı yazdırılmasını, katlanmasını ve ciltlenmesini kolaylaştırır.
+**PDF kitapçık nedir?**  
+Kitapçık, bir belgenin sayfalarını yeniden düzenleyerek çift taraflı yazdırılmasını, katlanmasını ve ciltlenmesini kolaylaştırır.
 
-2. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   Evet, ücretsiz deneme lisansıyla deneyebilirsiniz.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme lisansıyla deneyebilirsiniz.
 
-3. **Aspose.PDF kullanarak .NET'te büyük dosyaları nasıl verimli bir şekilde işleyebilirim?**
-   PDF'leri tüm dosyayı belleğe yüklemeden okumak ve yazmak için akışları kullanın.
+**Aspose.PDF kullanarak .NET'te büyük dosyaları nasıl verimli bir şekilde işleyebilirim?**  
+PDF'leri tüm dosyayı belleğe yüklemeden okumak ve yazmak için akışları kullanın.
 
-4. **Aspose.PDF için ücretsiz deneme sürümünün bazı sınırlamaları nelerdir?**
-   Ücretsiz denemelerde özellikler veya belge boyutu konusunda kısıtlamalar olabilir.
+**Aspose.PDF için ücretsiz deneme sürümünün bazı sınırlamaları nelerdir?**  
+Ücretsiz denemelerde özellikler veya belge boyutu konusunda kısıtlamalar olabilir.
 
-5. **PDF kitapçık oluştururken performansı nasıl optimize edebilirim?**
-   Gereksiz işlemleri en aza indirin, verimli veri yapıları kullanın ve kaynakları dikkatli yönetin.
+**PDF kitapçık oluştururken performansı nasıl optimize edebilirim?**  
+Gereksiz işlemleri en aza indirin, verimli veri yapıları kullanın ve kaynakları dikkatli yönetin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

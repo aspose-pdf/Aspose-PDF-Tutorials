@@ -163,16 +163,20 @@ You've now mastered setting up an embedded resource license for Aspose.PDF .NET,
 
 ## FAQ Section
 
-1. **What if my license file isn't recognized?**
-   - Ensure it's correctly embedded and paths are accurate.
-2. **Can I use a trial license for production?**
-   - No, purchase a commercial license for production use.
-3. **How do I troubleshoot licensing issues?**
-   - Check your project’s namespace consistency and ensure the resource is set to "Embedded Resource."
-4. **Is there support if I encounter issues?**
-   - Yes, visit Aspose's support forums or contact their customer service.
-5. **Can I embed multiple licenses in one application?**
-   - You can manage different license files for various components but typically one per component suffices.
+**What if my license file isn't recognized?**  
+Ensure it's correctly embedded and paths are accurate.
+
+**Can I use a trial license for production?**  
+No, purchase a commercial license for production use.
+
+**How do I troubleshoot licensing issues?**  
+Check your project’s namespace consistency and ensure the resource is set to "Embedded Resource."
+
+**Is there support if I encounter issues?**  
+Yes, visit Aspose's support forums or contact their customer service.
+
+**Can I embed multiple licenses in one application?**  
+You can manage different license files for various components but typically one per component suffices.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

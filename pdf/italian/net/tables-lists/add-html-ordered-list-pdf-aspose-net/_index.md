@@ -187,20 +187,20 @@ Pronti a provarlo? Implementate la soluzione e scoprite come migliora i vostri p
 
 ## Sezione FAQ
 
-1. **Come posso risolvere i problemi se il mio contenuto HTML non viene visualizzato correttamente?**  
-   Assicurati che la sintassi HTML sia corretta e supportata da Aspose.PDF. Controlla la presenza di tag o attributi non supportati.
+**Come posso risolvere i problemi se il mio contenuto HTML non viene visualizzato correttamente?**  
+Assicurati che la sintassi HTML sia corretta e supportata da Aspose.PDF. Controlla la presenza di tag o attributi non supportati.
 
-2. **Posso aggiungere più frammenti HTML a una singola pagina PDF?**  
-   Sì, puoi aggiungere più `HtmlFragment` oggetti alla raccolta di paragrafi della stessa pagina.
+**Posso aggiungere più frammenti HTML a una singola pagina PDF?**  
+Sì, puoi aggiungere più `HtmlFragment` oggetti alla raccolta di paragrafi della stessa pagina.
 
-3. **È possibile formattare i miei elenchi con CSS quando utilizzo HtmlFragment?**  
-   Sebbene il supporto CSS diretto sia limitato, gli stili in linea all'interno del contenuto HTML verranno applicati nel PDF.
+**È possibile formattare i miei elenchi con CSS quando utilizzo HtmlFragment?**  
+Sebbene il supporto CSS diretto sia limitato, gli stili in linea all'interno del contenuto HTML verranno applicati nel PDF.
 
-4. **Come gestire le licenze per applicazioni su larga scala?**  
-   Se hai bisogno di un utilizzo prolungato oltre i limiti di prova, valuta la possibilità di acquistare una licenza commerciale.
+**Come gestire le licenze per applicazioni su larga scala?**  
+Se hai bisogno di un utilizzo prolungato oltre i limiti di prova, valuta la possibilità di acquistare una licenza commerciale.
 
-5. **Quali sono alcuni problemi comuni durante la conversione da HTML a PDF?**  
-   I problemi più comuni includono tag non supportati, stili non corretti e colli di bottiglia nelle prestazioni con layout complessi.
+**Quali sono alcuni problemi comuni durante la conversione da HTML a PDF?**  
+I problemi più comuni includono tag non supportati, stili non corretti e colli di bottiglia nelle prestazioni con layout complessi.
 
 ## Risorse
 

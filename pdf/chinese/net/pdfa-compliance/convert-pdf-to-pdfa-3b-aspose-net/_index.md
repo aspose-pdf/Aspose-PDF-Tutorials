@@ -132,20 +132,20 @@ pdfDocument.Save(dataDir);
 
 ## 常见问题解答部分
 
-1. **什么是 PDF/A-3B？**
-   - PDF/A-3B 是 PDF 的 ISO 标准化版本，专门用于长期数字保存。
-   
-2. **我可以将 Aspose.PDF 与其他 .NET 版本一起使用吗？**
-   - 是的，它支持.NET Framework 和 .NET Core (3.0+)。
-   
-3. **我如何处理转换错误？**
-   - 使用 `ConvertErrorAction.Delete` 管理不可转换的元素。
-   
-4. **在哪里可以找到有关 Aspose.PDF for .NET 的更多资源？**
-   - 访问 [Aspose 文档](https://reference。aspose.com/pdf/net/).
-   
-5. **PDF 转换中常见问题有哪些？**
-   - 无法访问的输入文件或不受支持的内容类型可能会导致错误。
+**什么是 PDF/A-3B？**  
+PDF/A-3B 是 PDF 的 ISO 标准化版本，专门用于长期数字保存。
+
+**我可以将 Aspose.PDF 与其他 .NET 版本一起使用吗？**  
+是的，它支持.NET Framework 和 .NET Core (3.0+)。
+
+**我如何处理转换错误？**  
+使用 `ConvertErrorAction.Delete` 管理不可转换的元素。
+
+**在哪里可以找到有关 Aspose.PDF for .NET 的更多资源？**  
+访问 [Aspose 文档](https://reference。aspose.com/pdf/net/).
+
+**PDF 转换中常见问题有哪些？**  
+无法访问的输入文件或不受支持的内容类型可能会导致错误。
 
 ## 资源
 

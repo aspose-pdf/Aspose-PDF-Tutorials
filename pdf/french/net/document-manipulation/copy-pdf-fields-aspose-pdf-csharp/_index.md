@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 En suivant ce guide, vous pouvez automatiser la copie de champs dans vos documents PDF avec Aspose.PDF et C#. Vous gagnerez du temps tout en garantissant précision et cohérence dans le traitement de vos documents. Explorez d'autres fonctionnalités d'Aspose.PDF, telles que l'extraction de texte ou la signature numérique, pour optimiser vos performances !
 
 ## Section FAQ
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet : recherchez « Aspose.PDF » et cliquez sur Installer.
-2. **Puis-je utiliser Aspose.PDF sans licence ?**
-   - Oui, mais avec certaines limitations. Envisagez d'acquérir une licence temporaire ou complète pour bénéficier de toutes les fonctionnalités.
-3. **Que se passe-t-il si le champ à copier n'existe pas ?**
-   - L'opération échouera ; assurez-vous que les noms de champs sont corrects avant de copier.
-4. **Est-il possible de copier des champs entre différents PDF ?**
-   - Oui, en ouvrant les documents source et cible avec `FormEditor`.
-5. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Traitez les pages de manière incrémentielle et utilisez des techniques de gestion de la mémoire telles que la suppression des flux après utilisation.
+
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet : recherchez « Aspose.PDF » et cliquez sur Installer.
+
+**Puis-je utiliser Aspose.PDF sans licence ?**  
+Oui, mais avec certaines limitations. Envisagez d'acquérir une licence temporaire ou complète pour bénéficier de toutes les fonctionnalités.
+
+**Que se passe-t-il si le champ à copier n'existe pas ?**  
+L'opération échouera ; assurez-vous que les noms de champs sont corrects avant de copier.
+
+**Est-il possible de copier des champs entre différents PDF ?**  
+Oui, en ouvrant les documents source et cible avec `FormEditor`.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Traitez les pages de manière incrémentielle et utilisez des techniques de gestion de la mémoire telles que la suppression des flux après utilisation.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

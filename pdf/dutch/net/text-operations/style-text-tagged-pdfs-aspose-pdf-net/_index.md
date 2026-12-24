@@ -139,16 +139,21 @@ Om de mogelijkheden van Aspose.PDF verder te ontdekken, kunt u experimenteren me
 We moedigen u aan om de vandaag besproken oplossing in uw projecten uit te proberen en te zien hoe deze uw documentcreatieprocessen kan verbeteren. Veel plezier met coderen!
 
 ## FAQ-sectie
-1. **Hoe zorg ik ervoor dat mijn getagde PDF toegankelijk is?**
-   - Gebruik zinvolle titels, taalinstellingen en gestructureerde tags om de toegankelijkheid te verbeteren.
-2. **Kan ik meerdere tekstelementen in één alinea stylen?**
-   - Ja, u kunt verschillende stijlen toepassen op tekstgedeelten met behulp van `SpanElement`.
-3. **Wat zijn veelvoorkomende problemen bij het opmaken van tekst in PDF's?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste kleurcodes of lettergrootte-eenheden. Zorg ervoor dat deze parameters de juiste indeling hebben.
-4. **Is Aspose.PDF compatibel met alle .NET-versies?**
-   - Ja, het ondersteunt een breed scala aan .NET frameworks en .NET Core.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek [Aspose's PDF-forum](https://forum.aspose.com/c/pdf/10) voor communityondersteuning of raadpleeg de officiële documentatie.
+
+**Hoe zorg ik ervoor dat mijn getagde PDF toegankelijk is?**  
+Gebruik zinvolle titels, taalinstellingen en gestructureerde tags om de toegankelijkheid te verbeteren.
+
+**Kan ik meerdere tekstelementen in één alinea stylen?**  
+Ja, u kunt verschillende stijlen toepassen op tekstgedeelten met behulp van `SpanElement`.
+
+**Wat zijn veelvoorkomende problemen bij het opmaken van tekst in PDF's?**  
+Veelvoorkomende problemen zijn onder meer onjuiste kleurcodes of lettergrootte-eenheden. Zorg ervoor dat deze parameters de juiste indeling hebben.
+
+**Is Aspose.PDF compatibel met alle .NET-versies?**  
+Ja, het ondersteunt een breed scala aan .NET frameworks en .NET Core.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek [Aspose's PDF-forum](https://forum.aspose.com/c/pdf/10) voor communityondersteuning of raadpleeg de officiële documentatie.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose's PDF-documentatie](https://reference.aspose.com/pdf/net/)

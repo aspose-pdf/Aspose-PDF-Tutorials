@@ -128,16 +128,21 @@ Memanfaatkan Aspose.PDF untuk .NET meningkatkan alur kerja pencetakan dokumen An
 Siap untuk mengendalikan proses pencetakan Anda? Pelajari lebih dalam dengan bereksperimen menggunakan contoh kode yang disediakan, dan jelajahi fitur Aspose.PDF tambahan!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan .NET CLI, Manajer Paket, atau UI Manajer Paket NuGet untuk menambahkan pustaka.
-2. **Bisakah saya mencetak langsung ke berkas tanpa menggunakan dialog printer?**
-   - Ya, konfigurasikan `PrintToFile` di PrinterSettings dan tentukan nama berkas keluaran.
-3. **Apa itu rendering font asli?**
-   - Fitur ini memungkinkan font ditampilkan menggunakan pengaturan default sistem untuk kompatibilitas dan tampilan yang lebih baik.
-4. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Optimalkan penggunaan sumber daya dengan mengelola memori secara hati-hati dan membuang objek saat tidak lagi diperlukan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**
-   - Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
+
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan .NET CLI, Manajer Paket, atau UI Manajer Paket NuGet untuk menambahkan pustaka.
+
+**Bisakah saya mencetak langsung ke berkas tanpa menggunakan dialog printer?**  
+Ya, konfigurasikan `PrintToFile` di PrinterSettings dan tentukan nama berkas keluaran.
+
+**Apa itu rendering font asli?**  
+Fitur ini memungkinkan font ditampilkan menggunakan pengaturan default sistem untuk kompatibilitas dan tampilan yang lebih baik.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Optimalkan penggunaan sumber daya dengan mengelola memori secara hati-hati dan membuang objek saat tidak lagi diperlukan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**  
+Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - Dokumentasi: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

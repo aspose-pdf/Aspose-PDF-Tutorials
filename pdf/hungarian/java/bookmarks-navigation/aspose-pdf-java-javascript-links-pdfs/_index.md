@@ -197,20 +197,20 @@ Készen áll egy lépéssel tovább menni? Integrálja ezeket az interaktív PDF
 
 ## Gyakran ismételt kérdések
 
-1. **Mi az Aspose.PDF for Java?**  
-   - Az Aspose.PDF for Java egy átfogó könyvtár, amely lehetővé teszi PDF dokumentumok létrehozását, módosítását és interakcióját Java kóddal.
+**Mi az Aspose.PDF for Java?**  
+Az Aspose.PDF for Java egy átfogó könyvtár, amely lehetővé teszi PDF dokumentumok létrehozását, módosítását és interakcióját Java kóddal.
 
-2. **Használhatom az Aspose.PDF-et licenc vásárlása nélkül?**  
-   - Igen, egy ingyenes próba elérhető kiértékelési módban, de vízjelet helyez el, és korlátozza egyes funkciókat.
+**Használhatom az Aspose.PDF-et licenc vásárlása nélkül?**  
+Igen, egy ingyenes próba elérhető kiértékelési módban, de vízjelet helyez el, és korlátozza egyes funkciókat.
 
-3. **Hogyan adhatok több JavaScript műveletet egyetlen PDF oldalhoz?**  
-   - Hozzon létre külön `Rectangle` objektumokat minden területhez, és hívja meg a `createJavaScriptLink` metódust minden téglalapra.
+**Hogyan adhatok több JavaScript műveletet egyetlen PDF oldalhoz?**  
+Hozzon létre külön `Rectangle` objektumokat minden területhez, és hívja meg a `createJavaScriptLink` metódust minden téglalapra.
 
-4. **Mik a gyakori problémák az Aspose.PDF használatakor?**  
-   - A nagy PDF-ek memóriát fogyaszthatnak; használja az `optimizeResources()` metódust, és tartsa a JavaScript-et röviden a fájlméret növekedésének elkerülése érdekében.
+**Mik a gyakori problémák az Aspose.PDF használatakor?**  
+A nagy PDF-ek memóriát fogyaszthatnak; használja az `optimizeResources()` metódust, és tartsa a JavaScript-et röviden a fájlméret növekedésének elkerülése érdekében.
 
-5. **Hol találok további fejlett Aspose.PDF példákat?**  
-   - A hivatalos dokumentáció és a kódminták mélyebb betekintést nyújtanak az űrlapkezelésbe, digitális aláírásokba és PDF/A konverzióba.
+**Hol találok további fejlett Aspose.PDF példákat?**  
+A hivatalos dokumentáció és a kódminták mélyebb betekintést nyújtanak az űrlapkezelésbe, digitális aláírásokba és PDF/A konverzióba.
 
 ## Források
 

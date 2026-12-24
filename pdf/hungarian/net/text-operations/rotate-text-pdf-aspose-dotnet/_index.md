@@ -177,16 +177,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és manipulálh
 - A hatékonyságnövelés érdekében fontolja meg a PDF-generálási folyamatok automatizálását az alkalmazásaiban.
 
 ## GYIK szekció
-1. **Elforgathatom a szöveget bármilyen szögben?**
-   - Igen, a `Rotation` Az ingatlan széles látószöget támogat, hogy megfeleljen az Ön igényeinek.
-2. **Hogyan tudom dinamikusan megváltoztatni a betűméretet?**
-   - Állítsa be a `FontSize` attribútum a `TextState` objektum minden szövegrészlethez.
-3. **Mi van, ha az elforgatott szövegem átfedésben van más elemekkel?**
-   - Kísérletezzen különböző kezdőpozíciókkal, vagy módosítsa az oldal elrendezését az átfedés elkerülése érdekében.
-4. **Van mód PDF fájlok kötegelt módban történő mentésére?**
-   - Bár az Aspose.PDF nem támogatja natívan a kötegelt mentést, programozottan is végigmehetsz több dokumentumon, és alkalmazhatod ugyanazt a folyamatot.
-5. **Hogyan kezeljem a kereskedelmi célú felhasználás licencelését?**
-   - Kereskedelmi projektek esetén vásároljon licencet, vagy vegye fel a kapcsolatot az Aspose-szal a vállalati megoldásokkal kapcsolatos további részletekért.
+
+**Elforgathatom a szöveget bármilyen szögben?**  
+Igen, a `Rotation` Az ingatlan széles látószöget támogat, hogy megfeleljen az Ön igényeinek.
+
+**Hogyan tudom dinamikusan megváltoztatni a betűméretet?**  
+Állítsa be a `FontSize` attribútum a `TextState` objektum minden szövegrészlethez.
+
+**Mi van, ha az elforgatott szövegem átfedésben van más elemekkel?**  
+Kísérletezzen különböző kezdőpozíciókkal, vagy módosítsa az oldal elrendezését az átfedés elkerülése érdekében.
+
+**Van mód PDF fájlok kötegelt módban történő mentésére?**  
+Bár az Aspose.PDF nem támogatja natívan a kötegelt mentést, programozottan is végigmehetsz több dokumentumon, és alkalmazhatod ugyanazt a folyamatot.
+
+**Hogyan kezeljem a kereskedelmi célú felhasználás licencelését?**  
+Kereskedelmi projektek esetén vásároljon licencet, vagy vegye fel a kapcsolatot az Aspose-szal a vállalati megoldásokkal kapcsolatos további részletekért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -118,20 +118,21 @@ Du har lärt dig hur du effektivt tar bort bilagor från en PDF med hjälp av As
 Testa att implementera den här lösningen idag och upplev fördelarna på nära håll!
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF .NET?**
-   Aspose.PDF för .NET är ett bibliotek som gör det möjligt för utvecklare att skapa, manipulera och konvertera PDF-filer programmatiskt.
 
-2. **Hur hanterar jag stora PDF-filer med bilagor med Aspose.PDF?**
-   För stora dokument, överväg att bearbeta dem i bitar eller optimera minnesanvändningen genom korrekt kassering av objekt.
+**Vad är Aspose.PDF .NET?**  
+Aspose.PDF för .NET är ett bibliotek som gör det möjligt för utvecklare att skapa, manipulera och konvertera PDF-filer programmatiskt.
 
-3. **Kan jag ta bort specifika bilagor från en PDF?**
-   Ja, använd `DeleteAttachment` genom att ange namnet på den bilagda filen för att rikta in sig på enskilda filer.
+**Hur hanterar jag stora PDF-filer med bilagor med Aspose.PDF?**  
+För stora dokument, överväg att bearbeta dem i bitar eller optimera minnesanvändningen genom korrekt kassering av objekt.
 
-4. **Vilka är några vanliga problem när man använder Aspose.PDF för .NET?**
-   Vanliga problem inkluderar felaktiga filsökvägar och problem med versionskompatibilitet.
+**Kan jag ta bort specifika bilagor från en PDF?**  
+Ja, använd `DeleteAttachment` genom att ange namnet på den bilagda filen för att rikta in sig på enskilda filer.
 
-5. **Var kan jag hitta fler resurser om Aspose.PDF?**
-   Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och exempel.
+**Vilka är några vanliga problem när man använder Aspose.PDF för .NET?**  
+Vanliga problem inkluderar felaktiga filsökvägar och problem med versionskompatibilitet.
+
+**Var kan jag hitta fler resurser om Aspose.PDF?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerad dokumentation på [Aspose PDF .NET-referens](https://reference.aspose.com/pdf/net/).

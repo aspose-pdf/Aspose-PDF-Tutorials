@@ -155,20 +155,20 @@ Bạn đã sẵn sàng thử thêm dấu trang vào PDF của mình chưa? Hãy 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF .NET là gì?**
-   - Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp PDF theo chương trình bằng ngôn ngữ .NET như C#.
-   
-2. **Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**
-   - Cài đặt gói thông qua NuGet hoặc Package Manager như mô tả trong phần thiết lập.
+**Aspose.PDF .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp PDF theo chương trình bằng ngôn ngữ .NET như C#.
 
-3. **Tôi có thể thêm nhiều dấu trang vào một tài liệu PDF không?**
-   - Có, bạn có thể tạo và thêm nhiều `OutlineItemCollection` các đối tượng vào bộ sưu tập phác thảo của cùng một tài liệu.
+**Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**  
+Cài đặt gói thông qua NuGet hoặc Package Manager như mô tả trong phần thiết lập.
 
-4. **Một số vấn đề thường gặp khi thêm dấu trang là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và sự cố tương thích phiên bản với thư viện Aspose.PDF.
+**Tôi có thể thêm nhiều dấu trang vào một tài liệu PDF không?**  
+Có, bạn có thể tạo và thêm nhiều `OutlineItemCollection` các đối tượng vào bộ sưu tập phác thảo của cùng một tài liệu.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) hoặc khám phá của họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được trợ giúp và hướng dẫn thêm.
+**Một số vấn đề thường gặp khi thêm dấu trang là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và sự cố tương thích phiên bản với thư viện Aspose.PDF.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) hoặc khám phá của họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được trợ giúp và hướng dẫn thêm.
 
 ## Tài nguyên
 

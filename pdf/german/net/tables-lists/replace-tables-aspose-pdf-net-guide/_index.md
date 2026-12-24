@@ -189,14 +189,15 @@ In diesem Handbuch haben Sie gelernt, wie Sie Tabellen in PDF-Dateien laden, bea
 Im nächsten Schritt können Sie erweiterte Funktionen von Aspose.PDF wie Textextraktion und die Bearbeitung von Anmerkungen erkunden. Implementieren Sie diese Lösung in Ihren Projekten, um ihr volles Potenzial auszuschöpfen!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.PDF?**
-   - Verwenden Sie den NuGet-Paket-Manager in Visual Studio oder die .NET-CLI wie oben gezeigt.
 
-2. **Kann ich Tabellen auf mehreren Seiten gleichzeitig ersetzen?**
-   - Ja, Seiten durchlaufen mit `pdfDocument.Pages` und wenden Sie für jede Seite eine ähnliche Logik an.
+**Wie installiere ich Aspose.PDF?**  
+Verwenden Sie den NuGet-Paket-Manager in Visual Studio oder die .NET-CLI wie oben gezeigt.
 
-3. **Ist es möglich, zwei PDFs nach der Änderung zusammenzuführen?**
-   - Absolut! Aspose.PDF bietet Methoden zum nahtlosen Verketten von Dokumenten.
+**Kann ich Tabellen auf mehreren Seiten gleichzeitig ersetzen?**  
+Ja, Seiten durchlaufen mit `pdfDocument.Pages` und wenden Sie für jede Seite eine ähnliche Logik an.
 
-4. **Was soll ich tun, wenn mein Dokument zu groß für eine effiziente Verarbeitung ist?**
-   - Erwägen Sie, das Dokument aufzuteilen oder Ihren Code zu optimieren, indem Sie nur die erforderlichen Seiten verarbeiten.
+**Ist es möglich, zwei PDFs nach der Änderung zusammenzuführen?**  
+Absolut! Aspose.PDF bietet Methoden zum nahtlosen Verketten von Dokumenten.
+
+**Was soll ich tun, wenn mein Dokument zu groß für eine effiziente Verarbeitung ist?**  
+Erwägen Sie, das Dokument aufzuteilen oder Ihren Code zu optimieren, indem Sie nur die erforderlichen Seiten verarbeiten.

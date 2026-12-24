@@ -145,16 +145,21 @@ Hai imparato a estrarre testo dai PDF per pagina utilizzando Aspose.PDF per .NET
 Pronti a spingervi oltre? Implementate queste tecniche nel vostro prossimo progetto e vedrete la differenza!
 
 ## Sezione FAQ
-1. **Posso estrarre testo da PDF protetti da password utilizzando Aspose.PDF?**
-   - Sì, Aspose.PDF supporta l'apertura di file protetti fornendo la password durante l'inizializzazione.
-2. **Cosa devo fare se una pagina non restituisce alcun testo dopo l'estrazione?**
-   - Verificare che la pagina contenga effettivamente testo e non solo immagini o contenuti scansionati.
-3. **Come posso ottimizzare le prestazioni durante l'elaborazione di PDF di grandi dimensioni?**
-   - Si consiglia di suddividere il documento in parti più piccole, ottimizzando l'utilizzo della memoria e ricorrendo, ove applicabile, a metodi asincroni.
-4. **Aspose.PDF .NET è adatto per attività di estrazione di dati di grandi volumi?**
-   - Assolutamente! È progettato per gestire operazioni estese con efficienza e scalabilità.
-5. **Dove posso trovare risorse o supporto aggiuntivi se necessario?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) e il [Forum di supporto](https://forum.aspose.com/c/pdf/10) per orientamento e assistenza alla comunità.
+
+**Posso estrarre testo da PDF protetti da password utilizzando Aspose.PDF?**  
+Sì, Aspose.PDF supporta l'apertura di file protetti fornendo la password durante l'inizializzazione.
+
+**Cosa devo fare se una pagina non restituisce alcun testo dopo l'estrazione?**  
+Verificare che la pagina contenga effettivamente testo e non solo immagini o contenuti scansionati.
+
+**Come posso ottimizzare le prestazioni durante l'elaborazione di PDF di grandi dimensioni?**  
+Si consiglia di suddividere il documento in parti più piccole, ottimizzando l'utilizzo della memoria e ricorrendo, ove applicabile, a metodi asincroni.
+
+**Aspose.PDF .NET è adatto per attività di estrazione di dati di grandi volumi?**  
+Assolutamente! È progettato per gestire operazioni estese con efficienza e scalabilità.
+
+**Dove posso trovare risorse o supporto aggiuntivi se necessario?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) e il [Forum di supporto](https://forum.aspose.com/c/pdf/10) per orientamento e assistenza alla comunità.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/net/)

@@ -154,16 +154,21 @@ editor.Close();
 您已經掌握了使用 Aspose.PDF for .NET 在 PDF 中搜尋文字和新增超連結的基本知識。這些技術使文件更具互動性、資訊更易於訪問，從而增強了您的工作流程。為了進一步探索 Aspose.PDF 的功能，深入研究其 [文件](https://reference.aspose.com/pdf/net/) 或嘗試其他功能。
 
 ## 常見問題部分
-1. **使用 Aspose.PDF 的系統需求是什麼？**
-   - 需要 .NET Core 3.1+，可以在 Windows、Linux 或 macOS 環境中使用。
-2. **我可以一次搜尋多個模式嗎？**
-   - 是的，修改正規表示式以包含由邏輯或運算子分隔的多個模式（`|`）。
-3. **如何使用 Aspose.PDF 高效處理大型 PDF？**
-   - 考慮以較小的區塊處理文件並利用高效的記憶體管理方法。
-4. **除了超連結之外，還可以添加不同類型的註解嗎？**
-   - 當然，Aspose.PDF 支援各種註解類型，如文字註解、反白等。
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求社區支持或諮詢他們的 [文件](https://reference.aspose.com/pdf/net/) 以獲得詳細指導。
+
+**使用 Aspose.PDF 的系統需求是什麼？**  
+需要 .NET Core 3.1+，可以在 Windows、Linux 或 macOS 環境中使用。
+
+**我可以一次搜尋多個模式嗎？**  
+是的，修改正規表示式以包含由邏輯或運算子分隔的多個模式（`|`）。
+
+**如何使用 Aspose.PDF 高效處理大型 PDF？**  
+考慮以較小的區塊處理文件並利用高效的記憶體管理方法。
+
+**除了超連結之外，還可以添加不同類型的註解嗎？**  
+當然，Aspose.PDF 支援各種註解類型，如文字註解、反白等。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求社區支持或諮詢他們的 [文件](https://reference.aspose.com/pdf/net/) 以獲得詳細指導。
 
 ## 資源
 - **文件**： [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)

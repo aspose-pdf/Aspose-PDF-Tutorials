@@ -134,16 +134,21 @@ Tebrikler! Aspose.PDF for .NET kullanarak PDF'lerden resim çıkarmayı öğrend
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Daha gelişmiş işlevler için Aspose.PDF belgelerine göz atın!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET ne için kullanılır?**
-   - PDF belgelerinden programlı olarak içerik oluşturmak, değiştirmek ve çıkarmak için sağlam bir kütüphanedir.
-2. **Tüm sayfalardaki görselleri aynı anda çıkarabilir miyim?**
-   - Evet, tüm görselleri almak için her sayfayı ve kaynaklarını yineleyin.
-3. **Aynı anda çıkarılacak görüntü sayısında bir sınırlama var mı?**
-   - Belirli bir sınır yoktur, ancak büyük dosyalar veya çok sayıda çıkarma işleminde performans etkilerini göz önünde bulundurun.
-4. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   - Korunan belgelerden içerik çıkarmaya çalışmadan önce Aspose.PDF'nin şifre çözme özelliklerini kullanın.
-5. **Bu mevcut uygulamalara entegre edilebilir mi?**
-   - Kesinlikle! Aspose.PDF çeşitli .NET ortamlarına kusursuz entegrasyon için tasarlanmıştır.
+
+**Aspose.PDF for .NET ne için kullanılır?**  
+PDF belgelerinden programlı olarak içerik oluşturmak, değiştirmek ve çıkarmak için sağlam bir kütüphanedir.
+
+**Tüm sayfalardaki görselleri aynı anda çıkarabilir miyim?**  
+Evet, tüm görselleri almak için her sayfayı ve kaynaklarını yineleyin.
+
+**Aynı anda çıkarılacak görüntü sayısında bir sınırlama var mı?**  
+Belirli bir sınır yoktur, ancak büyük dosyalar veya çok sayıda çıkarma işleminde performans etkilerini göz önünde bulundurun.
+
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+Korunan belgelerden içerik çıkarmaya çalışmadan önce Aspose.PDF'nin şifre çözme özelliklerini kullanın.
+
+**Bu mevcut uygulamalara entegre edilebilir mi?**  
+Kesinlikle! Aspose.PDF çeşitli .NET ortamlarına kusursuz entegrasyon için tasarlanmıştır.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

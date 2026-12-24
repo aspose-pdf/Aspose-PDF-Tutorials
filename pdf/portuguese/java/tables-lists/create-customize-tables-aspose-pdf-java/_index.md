@@ -186,16 +186,21 @@ Ao longo deste tutorial, exploramos como criar e personalizar tabelas em PDFs us
 Que tal experimentar? Aprimore seus PDFs hoje mesmo com tabelas personalizadas usando o Aspose.PDF para Java!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.PDF para Java?**
-   - É uma biblioteca usada para criar, modificar e manipular arquivos PDF em aplicativos Java.
-2. **Como adiciono várias colunas à minha tabela em PDF?**
-   - Defina as larguras desejadas como uma matriz de strings e use `setColumnWidths()` método no seu objeto Table.
-3. **Posso ajustar a espessura da borda de uma tabela no Aspose.PDF para Java?**
-   - Sim, você pode personalizar a espessura da borda usando o `BorderInfo` classe ao definir fronteiras.
-4. **E se meu documento tiver muitas tabelas? O desempenho será um problema?**
-   - O desempenho pode ser otimizado seguindo práticas recomendadas, como gerenciamento eficiente de memória e uso de fluxo.
-5. **Como obtenho suporte se tiver problemas com o Aspose.PDF para Java?**
-   - Utilize o fórum da comunidade ou entre em contato com o suporte da Aspose por meio dos canais oficiais.
+
+**Para que é usado o Aspose.PDF para Java?**  
+É uma biblioteca usada para criar, modificar e manipular arquivos PDF em aplicativos Java.
+
+**Como adiciono várias colunas à minha tabela em PDF?**  
+Defina as larguras desejadas como uma matriz de strings e use `setColumnWidths()` método no seu objeto Table.
+
+**Posso ajustar a espessura da borda de uma tabela no Aspose.PDF para Java?**  
+Sim, você pode personalizar a espessura da borda usando o `BorderInfo` classe ao definir fronteiras.
+
+**E se meu documento tiver muitas tabelas? O desempenho será um problema?**  
+O desempenho pode ser otimizado seguindo práticas recomendadas, como gerenciamento eficiente de memória e uso de fluxo.
+
+**Como obtenho suporte se tiver problemas com o Aspose.PDF para Java?**  
+Utilize o fórum da comunidade ou entre em contato com o suporte da Aspose por meio dos canais oficiais.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/java/)

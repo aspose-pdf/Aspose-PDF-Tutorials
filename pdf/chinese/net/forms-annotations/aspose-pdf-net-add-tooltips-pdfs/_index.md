@@ -159,16 +159,21 @@ document.Save(outputFile);
 尝试在您的项目中实施这些技术，看看它们如何改变用户参与度！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for .NET？**
-   - 一个综合库，允许开发人员使用 .NET 以编程方式创建、编辑、转换和呈现 PDF 文档。
-2. **如何安装 Aspose.PDF for .NET？**
-   - 按照设置部分中的说明使用 .NET CLI 或包管理器控制台。
-3. **工具提示可以进一步定制吗？**
-   - 是的，您可以通过调整 ButtonField 属性来自定义工具提示的外观和行为。
-4. **我可以添加的工具提示数量有限制吗？**
-   - 虽然没有明确的限制，但过度使用可能会降低性能；请根据需要进行优化。
-5. **在哪里可以找到 Aspose.PDF 中的更多高级功能？**
-   - 访问 [Aspose.PDF文档](https://reference.aspose.com/pdf/net/) 以获取详细指南和 API 参考。
+
+**什么是 Aspose.PDF for .NET？**  
+一个综合库，允许开发人员使用 .NET 以编程方式创建、编辑、转换和呈现 PDF 文档。
+
+**如何安装 Aspose.PDF for .NET？**  
+按照设置部分中的说明使用 .NET CLI 或包管理器控制台。
+
+**工具提示可以进一步定制吗？**  
+是的，您可以通过调整 ButtonField 属性来自定义工具提示的外观和行为。
+
+**我可以添加的工具提示数量有限制吗？**  
+虽然没有明确的限制，但过度使用可能会降低性能；请根据需要进行优化。
+
+**在哪里可以找到 Aspose.PDF 中的更多高级功能？**  
+访问 [Aspose.PDF文档](https://reference.aspose.com/pdf/net/) 以获取详细指南和 API 参考。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

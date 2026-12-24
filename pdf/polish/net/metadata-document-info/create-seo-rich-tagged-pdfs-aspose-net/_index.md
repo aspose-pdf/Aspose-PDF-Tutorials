@@ -167,20 +167,20 @@ Gotowy, aby to wypróbować? Wdróż to, czego się nauczyłeś i zobacz, jak to
 
 ## Sekcja FAQ
 
-1. **Czym jest plik PDF z tagami?**
-   Oznaczony plik PDF zawiera logiczne elementy struktury, takie jak nagłówki, akapity itd., dzięki czemu dokument jest dostępny dla czytników ekranu.
+**Czym jest plik PDF z tagami?**  
+Oznaczony plik PDF zawiera logiczne elementy struktury, takie jak nagłówki, akapity itd., dzięki czemu dokument jest dostępny dla czytników ekranu.
 
-2. **W jaki sposób Aspose.PDF poprawia SEO moich dokumentów?**
-   Dzięki logicznemu uporządkowaniu treści za pomocą tagów wyszukiwarki mogą lepiej zrozumieć i indeksować Twoje pliki PDF.
+**W jaki sposób Aspose.PDF poprawia SEO moich dokumentów?**  
+Dzięki logicznemu uporządkowaniu treści za pomocą tagów wyszukiwarki mogą lepiej zrozumieć i indeksować Twoje pliki PDF.
 
-3. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   Możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję, aby zapoznać się ze wszystkimi funkcjami.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję, aby zapoznać się ze wszystkimi funkcjami.
 
-4. **Czy konieczne jest ustawienie języka w tagowanych plikach PDF?**
-   Tak, ustawienie języka dokumentu pomaga technologiom wspomagającym zapewnić lepszą obsługę.
+**Czy konieczne jest ustawienie języka w tagowanych plikach PDF?**  
+Tak, ustawienie języka dokumentu pomaga technologiom wspomagającym zapewnić lepszą obsługę.
 
-5. **Jak wydajnie obsługiwać duże dokumenty?**
-   Zoptymalizuj wykorzystanie zasobów i zapewnij właściwe zarządzanie pamięcią w swojej aplikacji.
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Zoptymalizuj wykorzystanie zasobów i zapewnij właściwe zarządzanie pamięcią w swojej aplikacji.
 
 ## Zasoby
 

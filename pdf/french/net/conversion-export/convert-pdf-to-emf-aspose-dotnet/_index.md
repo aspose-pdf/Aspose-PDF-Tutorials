@@ -140,20 +140,20 @@ Dans ce tutoriel, nous avons expliqué comment convertir une page PDF en image E
 
 ## Section FAQ
 
-1. **Quel est le meilleur paramètre DPI pour convertir des pages PDF ?**
-   - Un DPI de 300 est généralement un bon équilibre entre la qualité et la taille du fichier.
-   
-2. **Puis-je convertir plusieurs pages à la fois ?**
-   - Oui, itérer sur `pdfDocument.Pages` pour traiter des pages supplémentaires.
+**Quel est le meilleur paramètre DPI pour convertir des pages PDF ?**  
+Un DPI de 300 est généralement un bon équilibre entre la qualité et la taille du fichier.
 
-3. **Comment gérer efficacement des documents volumineux ?**
-   - Envisagez de traiter les pages par lots et de gérer soigneusement l’utilisation de la mémoire.
+**Puis-je convertir plusieurs pages à la fois ?**  
+Oui, itérer sur `pdfDocument.Pages` pour traiter des pages supplémentaires.
 
-4. **Aspose.PDF pour .NET est-il gratuit ?**
-   - Un essai gratuit est disponible, mais une licence est requise pour une utilisation à long terme.
+**Comment gérer efficacement des documents volumineux ?**  
+Envisagez de traiter les pages par lots et de gérer soigneusement l’utilisation de la mémoire.
 
-5. **Quels formats de fichiers peuvent être convertis en EMF à l'aide d'Aspose.PDF ?**
-   - Principalement des documents PDF, mais Aspose.PDF prend en charge plusieurs formats d'entrée et de sortie.
+**Aspose.PDF pour .NET est-il gratuit ?**  
+Un essai gratuit est disponible, mais une licence est requise pour une utilisation à long terme.
+
+**Quels formats de fichiers peuvent être convertis en EMF à l'aide d'Aspose.PDF ?**  
+Principalement des documents PDF, mais Aspose.PDF prend en charge plusieurs formats d'entrée et de sortie.
 
 ## Ressources
 

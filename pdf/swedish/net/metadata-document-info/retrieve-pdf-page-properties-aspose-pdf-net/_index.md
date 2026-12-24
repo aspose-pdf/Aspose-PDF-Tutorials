@@ -179,16 +179,20 @@ Redo att implementera det du har lärt dig? Fördjupa dig genom att utforska [As
 
 ## FAQ-sektion
 
-1. **Kan Aspose.PDF hantera krypterade PDF-filer?**
-   - Ja, men ytterligare steg krävs för att dekryptera dem först.
-2. **Vad är skillnaden mellan storlekarna på art box och crop box?**
-   - Konstrutan definierar gränserna för allt sidinnehåll inklusive marginaler, medan beskärningsrutan anger det område som ska visas eller skrivas ut.
-3. **Hur hanterar jag stora PDF-filer utan prestandaproblem?**
-   - Använd minneseffektiva operationer och bearbeta sidor i omgångar om det behövs.
-4. **Är Aspose.PDF kompatibel med .NET Core?**
-   - Ja, det stöds fullt ut i .NET Core-miljöer.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.PDF för .NET?**
-   - Besök [Aspose GitHub-arkivet](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) för exempelprojekt och kodavsnitt.
+**Kan Aspose.PDF hantera krypterade PDF-filer?**  
+Ja, men ytterligare steg krävs för att dekryptera dem först.
+
+**Vad är skillnaden mellan storlekarna på art box och crop box?**  
+Konstrutan definierar gränserna för allt sidinnehåll inklusive marginaler, medan beskärningsrutan anger det område som ska visas eller skrivas ut.
+
+**Hur hanterar jag stora PDF-filer utan prestandaproblem?**  
+Använd minneseffektiva operationer och bearbeta sidor i omgångar om det behövs.
+
+**Är Aspose.PDF kompatibel med .NET Core?**  
+Ja, det stöds fullt ut i .NET Core-miljöer.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.PDF för .NET?**  
+Besök [Aspose GitHub-arkivet](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) för exempelprojekt och kodavsnitt.
 
 ## Resurser
 

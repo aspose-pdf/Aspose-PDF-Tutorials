@@ -144,20 +144,20 @@ Pronti a mettere in pratica queste tecniche? Iniziate a sperimentare con i vostr
 
 ## Sezione FAQ
 
-1. **Che cosa è un PDF taggato e perché è importante?**
-   - I PDF taggati forniscono informazioni strutturali che migliorano l'accessibilità, rendendo il contenuto più navigabile per gli screen reader.
+**Che cosa è un PDF taggato e perché è importante?**  
+I PDF taggati forniscono informazioni strutturali che migliorano l'accessibilità, rendendo il contenuto più navigabile per gli screen reader.
 
-2. **Come posso assicurarmi che il mio PDF taggato sia accessibile?**
-   - Segui le linee guida WCAG e usa le funzionalità di tagging di Aspose.PDF per strutturare il tuo documento in modo logico.
+**Come posso assicurarmi che il mio PDF taggato sia accessibile?**  
+Segui le linee guida WCAG e usa le funzionalità di tagging di Aspose.PDF per strutturare il tuo documento in modo logico.
 
-3. **Posso personalizzare l'attributo lingua in un PDF?**
-   - Sì, imposta il `Language` proprietà utilizzando i codici di lingua BCP 47 per la precisione.
+**Posso personalizzare l'attributo lingua in un PDF?**  
+Sì, imposta il `Language` proprietà utilizzando i codici di lingua BCP 47 per la precisione.
 
-4. **Cosa devo fare se il contenuto taggato non viene visualizzato correttamente?**
-   - Verificare che tutti gli elementi siano correttamente annidati e strutturati all'interno della gerarchia del documento.
+**Cosa devo fare se il contenuto taggato non viene visualizzato correttamente?**  
+Verificare che tutti gli elementi siano correttamente annidati e strutturati all'interno della gerarchia del documento.
 
-5. **C'è supporto disponibile se riscontro problemi?**
-   - Sì, Aspose fornisce un'ampia documentazione e una community di forum di supporto per rispondere a qualsiasi domanda.
+**C'è supporto disponibile se riscontro problemi?**  
+Sì, Aspose fornisce un'ampia documentazione e una community di forum di supporto per rispondere a qualsiasi domanda.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

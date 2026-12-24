@@ -95,16 +95,21 @@ Så här optimerar du prestandan när du arbetar med PDF-filer:
 Den här guiden utrustar dig med verktygen för att effektivt dela PDF-sidor med Aspose.PDF för .NET. Funktionen förbättrar dokumenthanteringen och erbjuder flexibilitet i innehållsleverans. Överväg att utforska mer avancerade funktioner i Aspose.PDF eller integrera det med andra system som databaser eller webbapplikationer som nästa steg.
 
 ## FAQ-sektion
-1. **Vad är minimikravet för att använda Aspose.PDF för .NET?**
-   - En kompatibel .NET-miljö och Aspose.PDF-biblioteket installerat i ditt projekt behövs.
-2. **Hur får jag en licens för produktionsanvändning?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) att köpa en licens.
-3. **Kan Aspose.PDF dela PDF-filer från vilken startpunkt som helst?**
-   - Ja, den `SplitToEnd` Metoden låter dig ange valfri startsida.
-4. **Vad ska jag göra om min utdatafil är tom efter delning?**
-   - Se till att inmatningsvägarna är korrekta och att det finns tillräckligt med diskutrymme.
-5. **Finns det begränsningar för PDF-storleken med Aspose.PDF för .NET?**
-   - Större dokument kan kräva mer minne och processorkraft, men det finns inga explicita storleksgränser.
+
+**Vad är minimikravet för att använda Aspose.PDF för .NET?**  
+En kompatibel .NET-miljö och Aspose.PDF-biblioteket installerat i ditt projekt behövs.
+
+**Hur får jag en licens för produktionsanvändning?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) att köpa en licens.
+
+**Kan Aspose.PDF dela PDF-filer från vilken startpunkt som helst?**  
+Ja, den `SplitToEnd` Metoden låter dig ange valfri startsida.
+
+**Vad ska jag göra om min utdatafil är tom efter delning?**  
+Se till att inmatningsvägarna är korrekta och att det finns tillräckligt med diskutrymme.
+
+**Finns det begränsningar för PDF-storleken med Aspose.PDF för .NET?**  
+Större dokument kan kräva mer minne och processorkraft, men det finns inga explicita storleksgränser.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF för .NET-dokumentation](https://reference.aspose.com/pdf/net/)

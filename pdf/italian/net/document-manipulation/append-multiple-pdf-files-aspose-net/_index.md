@@ -149,16 +149,21 @@ Hai imparato con successo come aggiungere più file PDF utilizzando la libreria 
 **Prossimi passi**Esplora altre funzionalità di Aspose.PDF per .NET e valuta la possibilità di integrare questa funzionalità in progetti o sistemi più ampi.
 
 ## Sezione FAQ
-1. **Quale versione di .NET mi serve per usare Aspose.PDF?**
-   - È richiesto .NET Framework 4.5 o versione successiva.
-2. **Posso allegare più di tre file PDF contemporaneamente?**
-   - Sì, regola la dimensione di `portStreams` schiera di conseguenza.
-3. **Esiste un modo per visualizzare in anteprima il PDF combinato prima di salvarlo in modo permanente?**
-   - Sebbene Aspose.PDF non fornisca un metodo di anteprima diretto, è possibile esportare in un file temporaneo e aprirlo per la revisione.
-4. **Come gestire i PDF protetti da password?**
-   - Utilizzo `PdfFileSecurity` classe in collaborazione con `PdfFileEditor` per sbloccare i file prima di aggiungerli.
-5. **Quali sono alcune alternative ad Aspose.PDF per unire i PDF?**
-   - Le alternative includono iTextSharp e PdfSharp, anche se potrebbero non avere le funzionalità complete offerte da Aspose.PDF.
+
+**Quale versione di .NET mi serve per usare Aspose.PDF?**  
+È richiesto .NET Framework 4.5 o versione successiva.
+
+**Posso allegare più di tre file PDF contemporaneamente?**  
+Sì, regola la dimensione di `portStreams` schiera di conseguenza.
+
+**Esiste un modo per visualizzare in anteprima il PDF combinato prima di salvarlo in modo permanente?**  
+Sebbene Aspose.PDF non fornisca un metodo di anteprima diretto, è possibile esportare in un file temporaneo e aprirlo per la revisione.
+
+**Come gestire i PDF protetti da password?**  
+Utilizzo `PdfFileSecurity` classe in collaborazione con `PdfFileEditor` per sbloccare i file prima di aggiungerli.
+
+**Quali sono alcune alternative ad Aspose.PDF per unire i PDF?**  
+Le alternative includono iTextSharp e PdfSharp, anche se potrebbero non avere le funzionalità complete offerte da Aspose.PDF.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

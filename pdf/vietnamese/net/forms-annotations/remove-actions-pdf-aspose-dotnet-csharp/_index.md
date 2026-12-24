@@ -153,16 +153,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách xóa hiệu quả c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Hành động mở tài liệu trong PDF là gì?**
-   - Hành động mở tài liệu sẽ tự động kích hoạt khi tệp PDF được mở, chẳng hạn như mở tài liệu khác hoặc điều hướng đến URL.
-2. **Tôi có thể xóa các hành động khác ngoài hành động mở tài liệu bằng Aspose.PDF không?**
-   - Có, Aspose.PDF cho phép bạn thao tác nhiều loại hành động khác nhau trong các tệp PDF.
-3. **Có bất kỳ chi phí nào liên quan đến việc sử dụng Aspose.PDF cho .NET không?**
-   - Có bản dùng thử miễn phí. Đối với các tính năng mở rộng, cần phải mua hoặc xin giấy phép tạm thời.
-4. **Làm thế nào để đảm bảo tính bảo mật cho các tệp PDF của tôi khi xóa hành động?**
-   - Cập nhật phần mềm thường xuyên và thực hiện các biện pháp tốt nhất khi xử lý các tài liệu nhạy cảm để duy trì tính toàn vẹn của bảo mật.
-5. **Tôi phải làm gì nếu gặp lỗi khi sử dụng Aspose.PDF cho .NET?**
-   - Kiểm tra chính thức [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) hoặc tham khảo tài liệu chi tiết để biết mẹo khắc phục sự cố.
+**Hành động mở tài liệu trong PDF là gì?**  
+Hành động mở tài liệu sẽ tự động kích hoạt khi tệp PDF được mở, chẳng hạn như mở tài liệu khác hoặc điều hướng đến URL.
+
+**Tôi có thể xóa các hành động khác ngoài hành động mở tài liệu bằng Aspose.PDF không?**  
+Có, Aspose.PDF cho phép bạn thao tác nhiều loại hành động khác nhau trong các tệp PDF.
+
+**Có bất kỳ chi phí nào liên quan đến việc sử dụng Aspose.PDF cho .NET không?**  
+Có bản dùng thử miễn phí. Đối với các tính năng mở rộng, cần phải mua hoặc xin giấy phép tạm thời.
+
+**Làm thế nào để đảm bảo tính bảo mật cho các tệp PDF của tôi khi xóa hành động?**  
+Cập nhật phần mềm thường xuyên và thực hiện các biện pháp tốt nhất khi xử lý các tài liệu nhạy cảm để duy trì tính toàn vẹn của bảo mật.
+
+**Tôi phải làm gì nếu gặp lỗi khi sử dụng Aspose.PDF cho .NET?**  
+Kiểm tra chính thức [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) hoặc tham khảo tài liệu chi tiết để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 - **Tài liệu**: Để biết thêm thông tin chi tiết, hãy truy cập [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/).

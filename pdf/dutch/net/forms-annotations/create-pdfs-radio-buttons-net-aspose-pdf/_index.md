@@ -195,20 +195,20 @@ Klaar om deze kennis in de praktijk te brengen? Probeer vandaag nog je eigen int
 
 ## FAQ-sectie
 
-1. **Hoe voeg ik meer dan drie opties toe aan een keuzerondje?**
-   - U kunt zoveel opties toevoegen als nodig is door extra opties te maken `RadioButtonOptionField` instanties en deze toevoegen aan de bovenliggende `RadioButtonField`.
+**Hoe voeg ik meer dan drie opties toe aan een keuzerondje?**  
+U kunt zoveel opties toevoegen als nodig is door extra opties te maken `RadioButtonOptionField` instanties en deze toevoegen aan de bovenliggende `RadioButtonField`.
 
-2. **Kan ik het uiterlijk van keuzerondjes wijzigen?**
-   - Ja, u kunt de kleuren en breedtes van de randen aanpassen met behulp van eigenschappen zoals `Characteristics.Border`.
+**Kan ik het uiterlijk van keuzerondjes wijzigen?**  
+Ja, u kunt de kleuren en breedtes van de randen aanpassen met behulp van eigenschappen zoals `Characteristics.Border`.
 
-3. **Is Aspose.PDF gratis te gebruiken?**
-   - Er is een proefversie beschikbaar voor evaluatiedoeleinden, maar om de volledige functionaliteit te kunnen gebruiken, moet u een licentie aanschaffen.
+**Is Aspose.PDF gratis te gebruiken?**  
+Er is een proefversie beschikbaar voor evaluatiedoeleinden, maar om de volledige functionaliteit te kunnen gebruiken, moet u een licentie aanschaffen.
 
-4. **Kan ik Aspose.PDF integreren met andere .NET-bibliotheken?**
-   - Absoluut! Aspose.PDF werkt naadloos samen met veel populaire .NET-bibliotheken.
+**Kan ik Aspose.PDF integreren met andere .NET-bibliotheken?**  
+Absoluut! Aspose.PDF werkt naadloos samen met veel populaire .NET-bibliotheken.
 
-5. **Wat moet ik doen als de velden van mijn PDF-formulier niet correct worden weergegeven?**
-   - Controleer de coördinaten en afmetingen van uw keuzerondjevelden om er zeker van te zijn dat ze binnen de paginagrenzen passen.
+**Wat moet ik doen als de velden van mijn PDF-formulier niet correct worden weergegeven?**  
+Controleer de coördinaten en afmetingen van uw keuzerondjevelden om er zeker van te zijn dat ze binnen de paginagrenzen passen.
 
 ## Bronnen
 

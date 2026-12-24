@@ -159,20 +159,20 @@ Poznaj więcej funkcji Aspose.PDF, zagłębiając się w jego obszerną dokument
 
 ## Sekcja FAQ
 
-1. **Czym jest Ionic.Zip?**
-   - Jest to biblioteka .NET służąca do obsługi operacji archiwizacji ZIP, w tym ochrony hasłem.
+**Czym jest Ionic.Zip?**  
+Jest to biblioteka .NET służąca do obsługi operacji archiwizacji ZIP, w tym ochrony hasłem.
 
-2. **Czy mogę wyodrębnić kilka plików jednocześnie?**
-   - Tak, powtórz `zf.Entries` zastosować podobną logikę wyodrębniania dla każdego pliku.
+**Czy mogę wyodrębnić kilka plików jednocześnie?**  
+Tak, powtórz `zf.Entries` zastosować podobną logikę wyodrębniania dla każdego pliku.
 
-3. **Jak postępować w przypadku podania nieprawidłowego hasła w aplikacji?**
-   - Wdrożenie funkcji wychwytywania błędów `ExtractWithPassword` metoda umożliwiająca eleganckie zarządzanie wyjątkami.
+**Jak postępować w przypadku podania nieprawidłowego hasła w aplikacji?**  
+Wdrożenie funkcji wychwytywania błędów `ExtractWithPassword` metoda umożliwiająca eleganckie zarządzanie wyjątkami.
 
-4. **Czy istnieje sposób na poprawę wydajności w przypadku dużych plików ZIP?**
-   - Aby uzyskać lepszą wydajność, warto podzielić przetwarzanie archiwów na mniejsze fragmenty lub zastosować metody asynchroniczne.
+**Czy istnieje sposób na poprawę wydajności w przypadku dużych plików ZIP?**  
+Aby uzyskać lepszą wydajność, warto podzielić przetwarzanie archiwów na mniejsze fragmenty lub zastosować metody asynchroniczne.
 
-5. **Jakie są najlepsze praktyki zarządzania pamięcią w aplikacjach .NET?**
-   - Używać `using` oświadczeń, szybko pozbywać się niezarządzanych zasobów i wykorzystywać wydajne struktury danych.
+**Jakie są najlepsze praktyki zarządzania pamięcią w aplikacjach .NET?**  
+Używać `using` oświadczeń, szybko pozbywać się niezarządzanych zasobów i wykorzystywać wydajne struktury danych.
 
 ## Zasoby
 

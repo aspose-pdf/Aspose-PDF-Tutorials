@@ -150,20 +150,20 @@ Sonraki adımlar Aspose.PDF'nin diğer özelliklerini keşfetmeyi veya bu işlev
 
 ## SSS Bölümü
 
-1. **PDF/X-4 nedir?**
-   - Şeffaflık ve renk yönetimini destekleyen, yüksek kaliteli baskı için standartlaştırılmış bir formattır.
+**PDF/X-4 nedir?**  
+Şeffaflık ve renk yönetimini destekleyen, yüksek kaliteli baskı için standartlaştırılmış bir formattır.
 
-2. **Aspose.PDF'yi hemen satın almadan kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz deneme veya geçici lisansla başlayın.
+**Aspose.PDF'yi hemen satın almadan kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz deneme veya geçici lisansla başlayın.
 
-3. **PDF/X-4'e dönüştürme orijinal belge içeriğini etkiler mi?**
-   - Dönüştürme işlemi uyumluluğu garanti eder ancak uyumluluk için desteklenmeyen öğeleri değiştirebilir.
+**PDF/X-4'e dönüştürme orijinal belge içeriğini etkiler mi?**  
+Dönüştürme işlemi uyumluluğu garanti eder ancak uyumluluk için desteklenmeyen öğeleri değiştirebilir.
 
-4. **Dönüştürme sırasında hatalarla karşılaşırsam ne olur?**
-   - ICC profillerinizi kontrol edin ve tüm bağımlılıkların doğru şekilde ayarlandığından emin olun.
+**Dönüştürme sırasında hatalarla karşılaşırsam ne olur?**  
+ICC profillerinizi kontrol edin ve tüm bağımlılıkların doğru şekilde ayarlandığından emin olun.
 
-5. **Büyük belgeleri dönüştürürken performansı nasıl optimize edebilirim?**
-   - Verimli bellek yönetimi tekniklerini kullanın ve görevleri daha küçük, yönetilebilir parçalara bölmeyi düşünün.
+**Büyük belgeleri dönüştürürken performansı nasıl optimize edebilirim?**  
+Verimli bellek yönetimi tekniklerini kullanın ve görevleri daha küçük, yönetilebilir parçalara bölmeyi düşünün.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

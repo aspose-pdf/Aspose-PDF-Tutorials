@@ -151,16 +151,20 @@ Sẵn sàng để bắt đầu? Hãy đến [Tài liệu Aspose](https://referen
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF for .NET được sử dụng để làm gì?**
-   - Aspose.PDF for .NET là một thư viện mạnh mẽ để tạo, sửa đổi và trích xuất dữ liệu từ các tài liệu PDF trong các ứng dụng C#.
-2. **Tôi có thể trích xuất giá trị từ các tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Có, nhưng trước tiên bạn cần phải mở khóa tài liệu bằng tính năng giải mã của Aspose.PDF.
-3. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và đảm bảo quản lý bộ nhớ phù hợp với `Dispose()` cuộc gọi.
-4. **Có thể trích xuất những loại trường biểu mẫu nào?**
-   - Tất cả các kiểu trường biểu mẫu chuẩn, bao gồm hộp văn bản, nút radio, hộp kiểm và nhiều loại khác.
-5. **Aspose.PDF cho .NET có phù hợp để sử dụng cho mục đích thương mại không?**
-   - Hoàn toàn có thể, nhưng hãy đảm bảo bạn có giấy phép phù hợp với nhu cầu sử dụng của mình.
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Aspose.PDF for .NET là một thư viện mạnh mẽ để tạo, sửa đổi và trích xuất dữ liệu từ các tài liệu PDF trong các ứng dụng C#.
+
+**Tôi có thể trích xuất giá trị từ các tệp PDF được bảo vệ bằng mật khẩu không?**  
+Có, nhưng trước tiên bạn cần phải mở khóa tài liệu bằng tính năng giải mã của Aspose.PDF.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và đảm bảo quản lý bộ nhớ phù hợp với `Dispose()` cuộc gọi.
+
+**Có thể trích xuất những loại trường biểu mẫu nào?**  
+Tất cả các kiểu trường biểu mẫu chuẩn, bao gồm hộp văn bản, nút radio, hộp kiểm và nhiều loại khác.
+
+**Aspose.PDF cho .NET có phù hợp để sử dụng cho mục đích thương mại không?**  
+Hoàn toàn có thể, nhưng hãy đảm bảo bạn có giấy phép phù hợp với nhu cầu sử dụng của mình.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/pdf/net/)

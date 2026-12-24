@@ -151,20 +151,20 @@ Mostanra már alaposan ismernie kell a PDF-jegyzetek megnyitásának és cikluso
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF?**
-   - Az Aspose.PDF for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, kezelését és konvertálását Java alkalmazásokon belül.
+**Mi az Aspose.PDF?**  
+Az Aspose.PDF for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, kezelését és konvertálását Java alkalmazásokon belül.
 
-2. **Hogyan kezelhetem a licenceket az Aspose.PDF fájlban?**
-   - Ideiglenes engedélyt igényelhet, vagy megvásárolhatja azt a következő címen: [vásárlási portál](https://purchase.aspose.com/buy).
+**Hogyan kezelhetem a licenceket az Aspose.PDF fájlban?**  
+Ideiglenes engedélyt igényelhet, vagy megvásárolhatja azt a következő címen: [vásárlási portál](https://purchase.aspose.com/buy).
 
-3. **Feldolgozhatok egyszerre több oldalt?**
-   - Igen, végigmehetsz az egyes oldalakon, és hozzáférhetsz a megjegyzésekhez, hasonlóan ahhoz, ahogyan az első oldalt feldolgoztuk.
+**Feldolgozhatok egyszerre több oldalt?**  
+Igen, végigmehetsz az egyes oldalakon, és hozzáférhetsz a megjegyzésekhez, hasonlóan ahhoz, ahogyan az első oldalt feldolgoztuk.
 
-4. **Nyílt forráskódú az Aspose.PDF Java?**
-   - Nem, ez egy kereskedelmi könyvtár, ahol ingyenes próbaverziók érhetők el értékelési célokra.
+**Nyílt forráskódú az Aspose.PDF Java?**  
+Nem, ez egy kereskedelmi könyvtár, ahol ingyenes próbaverziók érhetők el értékelési célokra.
 
-5. **Hogyan tudok hozzájárulni vagy jelenteni az Aspose.PDF fájlban található problémákat?**
-   - Támogatásért és visszajelzésért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
+**Hogyan tudok hozzájárulni vagy jelenteni az Aspose.PDF fájlban található problémákat?**  
+Támogatásért és visszajelzésért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
 
 ## Erőforrás
 

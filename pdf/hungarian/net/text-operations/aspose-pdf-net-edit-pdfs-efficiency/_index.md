@@ -140,20 +140,21 @@ Mostanra már alaposan ismernie kell a PDF dokumentumok megnyitásának, keresé
 A készségeid fejlesztéséhez tekintsd meg a weboldalon elérhető kiterjedt dokumentációt. [Aspose weboldala](https://reference.aspose.com/pdf/net/) vagy próbáljon ki különböző szövegmódosítási technikákat az Ön igényeinek megfelelően.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - Telepítheted a .NET CLI-n, a Package Manager Console-on vagy a NuGet Package Manager UI-n keresztül az „Aspose.PDF” keresésével.
 
-2. **Módosíthatok egyszerre több oldalt?**
-   - Igen, ismételje meg a `pdfDocument.Pages` gyűjteményt, és szükség szerint alkalmazza a módosításokat az egyes oldalakon.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Telepítheted a .NET CLI-n, a Package Manager Console-on vagy a NuGet Package Manager UI-n keresztül az „Aspose.PDF” keresésével.
 
-3. **Mi van, ha a szövegszerkesztésem nem működik?**
-   - Győződjön meg arról, hogy a keresési kifejezés pontosan egyezik, beleértve a kis- és nagybetűk megkülönböztetését is, és ellenőrizze a kódot, hogy nincsenek-e elgépelések.
+**Módosíthatok egyszerre több oldalt?**  
+Igen, ismételje meg a `pdfDocument.Pages` gyűjteményt, és szükség szerint alkalmazza a módosításokat az egyes oldalakon.
 
-4. **Hogyan tudom megváltoztatni a szöveg színét az Aspose.PDF segítségével?**
-   - Használat `TextState.ForegroundColor` a kívánt szín beállításához a `Aspose.Pdf.Color.FromRgb()`.
+**Mi van, ha a szövegszerkesztésem nem működik?**  
+Győződjön meg arról, hogy a keresési kifejezés pontosan egyezik, beleértve a kis- és nagybetűk megkülönböztetését is, és ellenőrizze a kódot, hogy nincsenek-e elgépelések.
 
-5. **Van-e korlátozás arra vonatkozóan, hogy hány PDF-et tudok feldolgozni az Aspose.PDF-fel?**
-   - Nincsenek inherens korlátok, de nagyszámú fájl feldolgozása hatékony erőforrás-gazdálkodást és esetleg kötegelt feldolgozási technikákat igényelhet.
+**Hogyan tudom megváltoztatni a szöveg színét az Aspose.PDF segítségével?**  
+Használat `TextState.ForegroundColor` a kívánt szín beállításához a `Aspose.Pdf.Color.FromRgb()`.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány PDF-et tudok feldolgozni az Aspose.PDF-fel?**  
+Nincsenek inherens korlátok, de nagyszámú fájl feldolgozása hatékony erőforrás-gazdálkodást és esetleg kötegelt feldolgozási technikákat igényelhet.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

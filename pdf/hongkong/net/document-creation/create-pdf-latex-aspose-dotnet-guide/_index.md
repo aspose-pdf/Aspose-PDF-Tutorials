@@ -144,20 +144,21 @@ document.Save(Path.Combine(outputDir, "LatextScriptInPdf_out.pdf"));
 準備好將您的技能付諸實踐了嗎？立即實施此解決方案，看看它如何簡化您的文件建立流程！
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF for .NET？**  
-   它是一個允許開發人員在 .NET 應用程式中有效地建立和操作 PDF 文件的庫。
 
-2. **我可以將 LaTeX 腳本與其他庫一起使用嗎？**  
-   在可能的情況下，使用 Aspose.PDF 可確保無縫整合和為複雜文件創建量身定制的強大功能。
+**什麼是 Aspose.PDF for .NET？**  
+它是一個允許開發人員在 .NET 應用程式中有效地建立和操作 PDF 文件的庫。
 
-3. **如何處理大型數學表達式？**  
-   將表達式分解為較小的部分或在 Aspose.PDF 中最佳化渲染設定。
+**我可以將 LaTeX 腳本與其他庫一起使用嗎？**  
+在可能的情況下，使用 Aspose.PDF 可確保無縫整合和為複雜文件創建量身定制的強大功能。
 
-4. **我的 PDF 頁數有限制嗎？**  
-   實際記憶體限制內沒有硬性限制，但始終考慮效能優化技術。
+**如何處理大型數學表達式？**  
+將表達式分解為較小的部分或在 Aspose.PDF 中最佳化渲染設定。
 
-5. **Aspose.PDF for .NET 支援哪些平台？**  
-   它支援各種 .NET 環境，包括支援 .NET 的 Windows、Linux 和 macOS。
+**我的 PDF 頁數有限制嗎？**  
+實際記憶體限制內沒有硬性限制，但始終考慮效能優化技術。
+
+**Aspose.PDF for .NET 支援哪些平台？**  
+它支援各種 .NET 環境，包括支援 .NET 的 Windows、Linux 和 macOS。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

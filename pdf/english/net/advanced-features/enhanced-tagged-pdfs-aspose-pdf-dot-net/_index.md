@@ -185,16 +185,21 @@ By setting titles, alternative text, and layout attributes, you’ve significant
 Try implementing these enhancements on various document types and explore additional capabilities like form filling or encryption with Aspose.PDF for .NET.
 
 ## FAQ Section
-1. **How do I install Aspose.PDF?**  
-   Install via NuGet, CLI, or Package Manager as described above.
-2. **What is alternative text in PDFs?**  
-   It's a descriptive text for images to aid screen readers.
-3. **Can I use Aspose.PDF for batch processing of documents?**  
-   Yes, you can process multiple files by iterating through directories.
-4. **How do bounding boxes affect document layout?**  
-   They define the spatial properties and position of elements on a page.
-5. **What if my PDF doesn't support tagging?**  
-   Aspose.PDF allows adding tags to existing documents for better accessibility.
+
+**How do I install Aspose.PDF?**  
+Install via NuGet, CLI, or Package Manager as described above.
+
+**What is alternative text in PDFs?**  
+It's a descriptive text for images to aid screen readers.
+
+**Can I use Aspose.PDF for batch processing of documents?**  
+Yes, you can process multiple files by iterating through directories.
+
+**How do bounding boxes affect document layout?**  
+They define the spatial properties and position of elements on a page.
+
+**What if my PDF doesn't support tagging?**  
+Aspose.PDF allows adding tags to existing documents for better accessibility.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

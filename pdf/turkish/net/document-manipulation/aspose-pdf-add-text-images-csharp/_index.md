@@ -158,16 +158,21 @@ Artık Aspose.PDF for .NET kullanarak metin parçaları ve satır içi resimler 
 PDF düzenleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Birden fazla görseli satır içi ekleyebilir miyim?**
-   - Evet, birden fazla resim nesnesini satır içi paragraflar halinde sırayla ekleyebilirsiniz.
-2. **Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
-   - Bellek yönetimi konusunda en iyi uygulamaları kullanın ve performans için belge yapısını optimize etmeyi düşünün.
-3. **Belirli koordinatlarda metin yerleşimini otomatikleştirmek mümkün müdür?**
-   - Kesinlikle. Şunu kullanın: `TextFragment.Position` Bir sayfadaki kesin konumları belirtmek için kullanılan özellik.
-4. **Bu kütüphaneyi bulut tabanlı uygulamalarla kullanabilir miyim?**
-   - Evet, Aspose.PDF çeşitli bulut hizmetleriyle iyi bir şekilde entegre olur ve uzaktan işlemleri destekler.
-5. **Üretim ortamları için lisanslama seçenekleri nelerdir?**
-   - Ticari bir lisans satın alabilir veya abonelik modellerini şu şekilde inceleyebilirsiniz: [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
+
+**Birden fazla görseli satır içi ekleyebilir miyim?**  
+Evet, birden fazla resim nesnesini satır içi paragraflar halinde sırayla ekleyebilirsiniz.
+
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
+Bellek yönetimi konusunda en iyi uygulamaları kullanın ve performans için belge yapısını optimize etmeyi düşünün.
+
+**Belirli koordinatlarda metin yerleşimini otomatikleştirmek mümkün müdür?**  
+Kesinlikle. Şunu kullanın: `TextFragment.Position` Bir sayfadaki kesin konumları belirtmek için kullanılan özellik.
+
+**Bu kütüphaneyi bulut tabanlı uygulamalarla kullanabilir miyim?**  
+Evet, Aspose.PDF çeşitli bulut hizmetleriyle iyi bir şekilde entegre olur ve uzaktan işlemleri destekler.
+
+**Üretim ortamları için lisanslama seçenekleri nelerdir?**  
+Ticari bir lisans satın alabilir veya abonelik modellerini şu şekilde inceleyebilirsiniz: [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

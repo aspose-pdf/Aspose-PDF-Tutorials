@@ -140,16 +140,20 @@ For more detailed guidance or assistance, visit [Aspose's Support Forum](https:/
 
 ## FAQ Section
 
-1. **Can I embed application links in PDFs without using C#?**
-   - Yes, Aspose.PDF is also available for Java and Python.
-2. **What are the limitations of embedding application links with Aspose.PDF?**
-   - Ensure target files or applications are accessible where the PDF will be used.
-3. **How do I troubleshoot non-functional links?**
-   - Check file paths, accessibility, and ensure rectangle coordinates map to visible page areas.
-4. **Is it possible to create links that open URLs instead of local files?**
-   - Yes, use methods like `CreateWebLink` for web pages.
-5. **Can I customize the appearance of application links in PDFs?**
-   - Customize by modifying rectangle properties or using annotations.
+**Can I embed application links in PDFs without using C#?**  
+Yes, Aspose.PDF is also available for Java and Python.
+
+**What are the limitations of embedding application links with Aspose.PDF?**  
+Ensure target files or applications are accessible where the PDF will be used.
+
+**How do I troubleshoot non-functional links?**  
+Check file paths, accessibility, and ensure rectangle coordinates map to visible page areas.
+
+**Is it possible to create links that open URLs instead of local files?**  
+Yes, use methods like `CreateWebLink` for web pages.
+
+**Can I customize the appearance of application links in PDFs?**  
+Customize by modifying rectangle properties or using annotations.
 
 ## Resources
 - **Documentation**: Explore guides and API references at [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/).

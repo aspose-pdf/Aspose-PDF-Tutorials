@@ -122,16 +122,21 @@ using (Document document = new Document("YOUR_DOCUMENT_DIRECTORY/input.pdf"))
 准备好尝试了吗？在下一个项目中实施此解决方案，看看效果如何！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for .NET？**
-   - 它是一个促进高级 PDF 操作（包括转换和编辑）的库。
-2. **如何开始使用 Aspose.PDF？**
-   - 通过 NuGet 包管理器或使用 .NET CLI 安装，如上所示。
-3. **我可以在批处理中使用此功能吗？**
-   - 是的，您可以循环遍历多个文件并应用相同的转换策略。
-4. **Aspose.PDF 需要付费吗？**
-   - 可以免费试用；但是，若要在试用期之后继续使用，则需要购买许可证。
-5. **系统要求是什么？**
-   - 任何支持.NET Framework 或 .NET Core 的环境都可以使用 Aspose.PDF。
+
+**什么是 Aspose.PDF for .NET？**  
+它是一个促进高级 PDF 操作（包括转换和编辑）的库。
+
+**如何开始使用 Aspose.PDF？**  
+通过 NuGet 包管理器或使用 .NET CLI 安装，如上所示。
+
+**我可以在批处理中使用此功能吗？**  
+是的，您可以循环遍历多个文件并应用相同的转换策略。
+
+**Aspose.PDF 需要付费吗？**  
+可以免费试用；但是，若要在试用期之后继续使用，则需要购买许可证。
+
+**系统要求是什么？**  
+任何支持.NET Framework 或 .NET Core 的环境都可以使用 Aspose.PDF。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

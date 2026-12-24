@@ -142,16 +142,21 @@ Anda telah menguasai pengeksporan data formulir PDF ke XFDF menggunakan Aspose.P
 - Jelajahi fitur tambahan yang ditawarkan oleh Aspose.PDF seperti manipulasi atau konversi dokumen.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, mulailah dengan uji coba gratis dan minta lisensi sementara jika diperlukan.
-2. **Bagaimana cara menangani PDF yang tidak dapat diisi?**
-   - PDF yang tidak dapat diisi tidak dapat diekspor ke XFDF karena tidak memiliki kolom formulir. Pastikan PDF Anda dapat diisi sebelum mencoba mengekspor.
-3. **Format file apa yang dapat dikonversi dari atau ke Aspose.PDF?**
-   - Selain PDF, Aspose.PDF mendukung berbagai format dokumen termasuk Word dan Excel.
-4. **Apakah mengekspor data memengaruhi PDF asli?**
-   - Tidak, mengekspor tidak mengubah PDF asli; ia mengekstrak informasi tanpa mengubah berkas sumber.
-5. **Bagaimana jika keluaran XFDF saya kosong?**
-   - Pastikan PDF masukan Anda berisi kolom formulir dengan data yang dimasukkan. Formulir yang kosong atau tidak dapat diisi akan menghasilkan XFDF yang kosong.
+
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, mulailah dengan uji coba gratis dan minta lisensi sementara jika diperlukan.
+
+**Bagaimana cara menangani PDF yang tidak dapat diisi?**  
+PDF yang tidak dapat diisi tidak dapat diekspor ke XFDF karena tidak memiliki kolom formulir. Pastikan PDF Anda dapat diisi sebelum mencoba mengekspor.
+
+**Format file apa yang dapat dikonversi dari atau ke Aspose.PDF?**  
+Selain PDF, Aspose.PDF mendukung berbagai format dokumen termasuk Word dan Excel.
+
+**Apakah mengekspor data memengaruhi PDF asli?**  
+Tidak, mengekspor tidak mengubah PDF asli; ia mengekstrak informasi tanpa mengubah berkas sumber.
+
+**Bagaimana jika keluaran XFDF saya kosong?**  
+Pastikan PDF masukan Anda berisi kolom formulir dengan data yang dimasukkan. Formulir yang kosong atau tidak dapat diisi akan menghasilkan XFDF yang kosong.
 
 ## Sumber daya
 Untuk bacaan dan sumber daya lebih lanjut, jelajahi:

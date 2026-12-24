@@ -145,20 +145,20 @@ classInstance.save(outputDir + "/34959-1.pdf");
 
 ## 常見問題部分
 
-1. **如何更改 Aspose.PDF 中的影像品質？**
-   - 使用 `setQuality(int)` 在你的 `ImageStamp` 或者 `Stamp` 值從 0（最低）到 100（最高）的物件。
+**如何更改 Aspose.PDF 中的影像品質？**  
+使用 `setQuality(int)` 在你的 `ImageStamp` 或者 `Stamp` 值從 0（最低）到 100（最高）的物件。
 
-2. **我可以在單一 PDF 頁面上套用多個圖章嗎？**
-   - 是的，您可以使用演示的相同方法添加多個印章。
+**我可以在單一 PDF 頁面上套用多個圖章嗎？**  
+是的，您可以使用演示的相同方法添加多個印章。
 
-3. **如果蓋章後影像品質沒有改變怎麼辦？**
-   - 確保 `setQuality()` 在將印章新增至文件之前，會呼叫該方法。
+**如果蓋章後影像品質沒有改變怎麼辦？**  
+確保 `setQuality()` 在將印章新增至文件之前，會呼叫該方法。
 
-4. **就效能而言，DOM 和 Facades 方法之間有區別嗎？**
-   - 兩者都很高效，但選擇取決於特定的專案要求和對 Aspose.PDF 的 API 的熟悉程度。
+**就效能而言，DOM 和 Facades 方法之間有區別嗎？**  
+兩者都很高效，但選擇取決於特定的專案要求和對 Aspose.PDF 的 API 的熟悉程度。
 
-5. **在哪裡可以找到更多有關 Aspose.PDF Java 的資源？**
-   - 訪問 [Aspose.PDF文檔](https://reference.aspose.com/pdf/java/) 以獲得全面的指南和範例。
+**在哪裡可以找到更多有關 Aspose.PDF Java 的資源？**  
+訪問 [Aspose.PDF文檔](https://reference.aspose.com/pdf/java/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件**： [Aspose.PDF for Java 文檔](https://reference.aspose.com/pdf/java/)

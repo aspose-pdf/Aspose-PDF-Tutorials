@@ -97,16 +97,22 @@ PDF를 최적화할 때 원활한 성능을 보장하려면 다음 사항을 고
 이 가이드에서는 Aspose.PDF for .NET을 사용하여 PDF 내 이미지를 효율적으로 축소하는 방법을 알아보았습니다. 이 단계를 따르면 품질 저하 없이 파일 크기를 크게 줄일 수 있어 문서에 더 빠르게 접근하고 공유할 수 있습니다.
 다음으로, Aspose.PDF 라이브러리의 고급 기능을 살펴보고 문서 처리 기능을 더욱 향상시켜 보세요.
 ## FAQ 섹션
-1. **Aspose.PDF를 무료로 사용할 수 있나요?**
-   - 네, 체험 목적으로 임시 라이센스를 사용할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-2. **이미지 압축은 품질에 영향을 미칩니까?**
-   - 조정 `ImageQuality` 매개변수를 사용하면 크기와 선명도 사이의 균형을 찾을 수 있습니다.
-3. **Aspose.PDF는 .NET Core와 호환됩니까?**
-   - 네, .NET Framework와 .NET Core 버전 2.0 이상을 모두 지원합니다.
-4. **일괄 모드에서 PDF를 최적화할 수 있나요?**
-   - 물론입니다! 애플리케이션 로직 내에서 여러 파일을 처리하려면 루프를 사용하세요.
-5. **Aspose.PDF에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [공식 문서](https://reference.aspose.com/pdf/net/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**Aspose.PDF를 무료로 사용할 수 있나요?**  
+네, 체험 목적으로 임시 라이센스를 사용할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
+
+**이미지 압축은 품질에 영향을 미칩니까?**  
+조정 `ImageQuality` 매개변수를 사용하면 크기와 선명도 사이의 균형을 찾을 수 있습니다.
+
+**Aspose.PDF는 .NET Core와 호환됩니까?**  
+네, .NET Framework와 .NET Core 버전 2.0 이상을 모두 지원합니다.
+
+**일괄 모드에서 PDF를 최적화할 수 있나요?**  
+물론입니다! 애플리케이션 로직 내에서 여러 파일을 처리하려면 루프를 사용하세요.
+
+**Aspose.PDF에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/pdf/net/) 포괄적인 가이드와 API 참조를 확인하세요.
+
 ## 자원
 - **선적 서류 비치**: 자세한 내용은 여기에서 확인하세요. [Aspose 문서](https://reference.aspose.com/pdf/net/).
 - **다운로드**: 최신 버전을 받으세요 [출시](https://releases.aspose.com/pdf/net/).

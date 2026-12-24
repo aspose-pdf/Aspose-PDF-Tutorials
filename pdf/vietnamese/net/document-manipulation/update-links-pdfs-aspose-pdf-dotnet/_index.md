@@ -104,20 +104,21 @@ Cập nhật liên kết PDF bằng Aspose.PDF cho .NET giúp đơn giản hóa 
 Để khám phá sâu hơn, hãy thử nghiệm các tính năng khác do Aspose.PDF cung cấp, chẳng hạn như thêm chú thích hoặc thao tác nội dung PDF theo chương trình.
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý nhiều liên kết trong một tài liệu là gì?**
-   - Lặp lại tất cả chú thích trên mỗi trang bằng cách sử dụng vòng lặp để truy cập và sửa đổi nhiều liên kết một cách hiệu quả.
 
-2. **Tôi có thể cập nhật cả siêu liên kết bên ngoài không?**
-   - Có, Aspose.PDF hỗ trợ cập nhật cả siêu liên kết bên trong và bên ngoài trong tài liệu của bạn.
+**Cách tốt nhất để xử lý nhiều liên kết trong một tài liệu là gì?**  
+Lặp lại tất cả chú thích trên mỗi trang bằng cách sử dụng vòng lặp để truy cập và sửa đổi nhiều liên kết một cách hiệu quả.
 
-3. **Làm thế nào để khắc phục sự cố cập nhật liên kết không hoạt động?**
-   - Đảm bảo cấu trúc tài liệu được truy cập đúng cách và số trang chính xác trong logic mã của bạn.
+**Tôi có thể cập nhật cả siêu liên kết bên ngoài không?**  
+Có, Aspose.PDF hỗ trợ cập nhật cả siêu liên kết bên trong và bên ngoài trong tài liệu của bạn.
 
-4. **Nếu tệp PDF của tôi chứa chú thích lồng nhau thì sao?**
-   - Điều hướng cẩn thận qua các lớp chú thích bằng các phương pháp của Aspose.PDF để đến được đối tượng liên kết mong muốn.
+**Làm thế nào để khắc phục sự cố cập nhật liên kết không hoạt động?**  
+Đảm bảo cấu trúc tài liệu được truy cập đúng cách và số trang chính xác trong logic mã của bạn.
 
-5. **Tôi có thể sử dụng thư viện này với các ứng dụng ASP.NET không?**
-   - Hoàn toàn đúng! Aspose.PDF cho .NET tương thích với nhiều môi trường .NET khác nhau, bao gồm cả các dự án ASP.NET.
+**Nếu tệp PDF của tôi chứa chú thích lồng nhau thì sao?**  
+Điều hướng cẩn thận qua các lớp chú thích bằng các phương pháp của Aspose.PDF để đến được đối tượng liên kết mong muốn.
+
+**Tôi có thể sử dụng thư viện này với các ứng dụng ASP.NET không?**  
+Hoàn toàn đúng! Aspose.PDF cho .NET tương thích với nhiều môi trường .NET khác nhau, bao gồm cả các dự án ASP.NET.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

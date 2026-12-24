@@ -158,16 +158,20 @@ Ora hai imparato a configurare una licenza per risorse incorporate per Aspose.PD
 
 ## Sezione FAQ
 
-1. **Cosa succede se il mio file di licenza non viene riconosciuto?**
-   - Assicurati che sia incorporato correttamente e che i percorsi siano accurati.
-2. **Posso utilizzare una licenza di prova per la produzione?**
-   - No, acquista una licenza commerciale per l'uso in produzione.
-3. **Come posso risolvere i problemi relativi alle licenze?**
-   - Controlla la coerenza dello spazio dei nomi del tuo progetto e assicurati che la risorsa sia impostata su "Risorsa incorporata".
-4. **C'è supporto in caso di problemi?**
-   - Sì, visita i forum di supporto di Aspose o contatta il servizio clienti.
-5. **Posso incorporare più licenze in un'unica applicazione?**
-   - È possibile gestire diversi file di licenza per vari componenti, ma in genere è sufficiente uno per componente.
+**Cosa succede se il mio file di licenza non viene riconosciuto?**  
+Assicurati che sia incorporato correttamente e che i percorsi siano accurati.
+
+**Posso utilizzare una licenza di prova per la produzione?**  
+No, acquista una licenza commerciale per l'uso in produzione.
+
+**Come posso risolvere i problemi relativi alle licenze?**  
+Controlla la coerenza dello spazio dei nomi del tuo progetto e assicurati che la risorsa sia impostata su "Risorsa incorporata".
+
+**C'è supporto in caso di problemi?**  
+Sì, visita i forum di supporto di Aspose o contatta il servizio clienti.
+
+**Posso incorporare più licenze in un'unica applicazione?**  
+È possibile gestire diversi file di licenza per vari componenti, ma in genere è sufficiente uno per componente.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

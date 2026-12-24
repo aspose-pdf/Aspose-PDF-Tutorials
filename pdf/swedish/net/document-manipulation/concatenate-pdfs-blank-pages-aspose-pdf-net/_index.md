@@ -146,16 +146,20 @@ För vidare utforskning, överväg att dyka djupare in i andra funktioner som er
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, en gratis provperiod är tillgänglig som ger tillfällig full åtkomst.
-2. **Vilka är systemkraven?**
-   - .NET Framework 4.0 eller senare och kompatibla IDE:er som Visual Studio.
-3. **Hur hanterar jag undantag vid sammankoppling?**
-   - Implementera try-catch-block för att hantera potentiella IOExceptions effektivt.
-4. **Kan man lägga till tomma sidor mellan PDF-filer?**
-   - Ja, du kan infoga så många tomma sidor som behövs mellan dina dokument.
-5. **Finns det en gräns för hur många PDF-filer jag kan sammanfoga?**
-   - Aspose.PDF har ingen explicit gräns; prestandan kan dock variera beroende på filstorlek och antal.
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, en gratis provperiod är tillgänglig som ger tillfällig full åtkomst.
+
+**Vilka är systemkraven?**  
+.NET Framework 4.0 eller senare och kompatibla IDE:er som Visual Studio.
+
+**Hur hanterar jag undantag vid sammankoppling?**  
+Implementera try-catch-block för att hantera potentiella IOExceptions effektivt.
+
+**Kan man lägga till tomma sidor mellan PDF-filer?**  
+Ja, du kan infoga så många tomma sidor som behövs mellan dina dokument.
+
+**Finns det en gräns för hur många PDF-filer jag kan sammanfoga?**  
+Aspose.PDF har ingen explicit gräns; prestandan kan dock variera beroende på filstorlek och antal.
 
 ## Resurser
 

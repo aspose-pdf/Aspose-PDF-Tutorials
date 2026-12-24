@@ -128,16 +128,21 @@ Artık Java için Aspose.PDF kullanarak PDF belgelerinden resim çıkarma bilgis
 Kodu denemenizi ve özel ihtiyaçlarınıza göre uyarlamanızı öneririz. Kapsamlı PDF yönetim çözümleri için Aspose.PDF tarafından sunulan diğer işlevleri keşfetmekten çekinmeyin.
 
 ## SSS Bölümü
-1. **Şifreyle korunan PDF'lerden resim çıkarabilir miyim?**
-   - Evet, ancak belgeyi kullanarak bağlarken parolayı sağlamanız gerekecektir. `PdfExtractor`.
-2. **Hangi görüntü formatları çıkarılabilir?**
-   - Aspose.PDF, JPEG, PNG, BMP gibi çeşitli formatlarda çıkarmayı destekler.
-3. **Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   - Sorunsuz bir performans sağlamak için toplu işlemeyi kullanın ve bellek kullanımını yakından izleyin.
-4. **Sadece belirli sayfalardan resim çıkarmak mümkün mü?**
-   - Evet, kullanın `setStartPage` Ve `setEndPage` çağırmadan önceki yöntemler `extractImage()`.
-5. **Bu yöntem bulut ortamında kullanılabilir mi?**
-   - Kesinlikle! Aspose.PDF for Java bulut tabanlı uygulamalarla uyumludur.
+
+**Şifreyle korunan PDF'lerden resim çıkarabilir miyim?**  
+Evet, ancak belgeyi kullanarak bağlarken parolayı sağlamanız gerekecektir. `PdfExtractor`.
+
+**Hangi görüntü formatları çıkarılabilir?**  
+Aspose.PDF, JPEG, PNG, BMP gibi çeşitli formatlarda çıkarmayı destekler.
+
+**Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Sorunsuz bir performans sağlamak için toplu işlemeyi kullanın ve bellek kullanımını yakından izleyin.
+
+**Sadece belirli sayfalardan resim çıkarmak mümkün mü?**  
+Evet, kullanın `setStartPage` Ve `setEndPage` çağırmadan önceki yöntemler `extractImage()`.
+
+**Bu yöntem bulut ortamında kullanılabilir mi?**  
+Kesinlikle! Aspose.PDF for Java bulut tabanlı uygulamalarla uyumludur.
 
 ## Kaynaklar
 - [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/java/)

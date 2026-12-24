@@ -156,20 +156,20 @@ Pronto para dar o próximo passo? Implemente essas soluções em seus projetos e
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF se meu projeto usa o .NET Core?**  
-   Use o .NET CLI com `dotnet add package Aspose.PDF`.
+**Como instalo o Aspose.PDF se meu projeto usa o .NET Core?**  
+Use o .NET CLI com `dotnet add package Aspose.PDF`.
 
-2. **Posso modificar vários favoritos de uma só vez?**  
-   Sim, use um loop para iterar e modificar cada marcador conforme necessário.
+**Posso modificar vários favoritos de uma só vez?**  
+Sim, use um loop para iterar e modificar cada marcador conforme necessário.
 
-3. **O que devo fazer se o título do marcador não existir?**  
-   Certifique-se de que sua entrada corresponda aos títulos existentes ou trate as exceções adequadamente em seu código.
+**O que devo fazer se o título do marcador não existir?**  
+Certifique-se de que sua entrada corresponda aos títulos existentes ou trate as exceções adequadamente em seu código.
 
-4. **O Aspose.PDF para .NET é compatível com todas as versões do .NET Framework?**  
-   Ele suporta vários frameworks .NET; verifique os detalhes de compatibilidade em [Site oficial da Aspose](https://reference.aspose.com/pdf/net/).
+**O Aspose.PDF para .NET é compatível com todas as versões do .NET Framework?**  
+Ele suporta vários frameworks .NET; verifique os detalhes de compatibilidade em [Site oficial da Aspose](https://reference.aspose.com/pdf/net/).
 
-5. **Como posso otimizar o desempenho ao processar arquivos PDF grandes?**  
-   Considere operações em lote e práticas adequadas de gerenciamento de memória, conforme descrito acima.
+**Como posso otimizar o desempenho ao processar arquivos PDF grandes?**  
+Considere operações em lote e práticas adequadas de gerenciamento de memória, conforme descrito acima.
 
 ## Recursos
 

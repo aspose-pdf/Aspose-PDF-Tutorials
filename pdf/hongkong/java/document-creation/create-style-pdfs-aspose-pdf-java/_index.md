@@ -138,16 +138,21 @@ Aspose.PDF for Java 功能多樣，可用於多種實際場景：
 請隨意在您的專案中實施這些技術！
 
 ## 常見問題部分
-1. **臨時許可證和購買的許可證有什麼區別？**
-   - 臨時許可證提供完整的功能，不受評估限制，而購買的許可證允許生產使用。
-2. **我可以使用 Aspose.PDF for Java 為我的 PDF 新增圖像嗎？**
-   - 是的，Aspose.PDF 支援透過其新增圖像 `Image` 班級。
-3. **如何使用 Aspose.PDF 高效處理大型文件？**
-   - 透過僅載入必要的部分並利用高效的資料處理實踐來優化記憶體使用情況。
-4. **是否可以使用 Aspose.PDF 將多個 PDF 合併為一個？**
-   - 當然，你可以使用 `PdfFileEditor` 用於合併文檔的類別。
-5. **我可以自訂 PDF 文件中的文字樣式嗎？**
-   - 是的，透過 `TextFragment` 和 `TextState` 課程。
+
+**臨時許可證和購買的許可證有什麼區別？**  
+臨時許可證提供完整的功能，不受評估限制，而購買的許可證允許生產使用。
+
+**我可以使用 Aspose.PDF for Java 為我的 PDF 新增圖像嗎？**  
+是的，Aspose.PDF 支援透過其新增圖像 `Image` 班級。
+
+**如何使用 Aspose.PDF 高效處理大型文件？**  
+透過僅載入必要的部分並利用高效的資料處理實踐來優化記憶體使用情況。
+
+**是否可以使用 Aspose.PDF 將多個 PDF 合併為一個？**  
+當然，你可以使用 `PdfFileEditor` 用於合併文檔的類別。
+
+**我可以自訂 PDF 文件中的文字樣式嗎？**  
+是的，透過 `TextFragment` 和 `TextState` 課程。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/java/)

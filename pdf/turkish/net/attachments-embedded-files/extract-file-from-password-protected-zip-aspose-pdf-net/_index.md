@@ -159,20 +159,20 @@ Aspose.PDF'nin daha fazla işlevselliğini keşfetmek için kapsamlı belgelerin
 
 ## SSS Bölümü
 
-1. **Ionic.Zip nedir?**
-   - Şifre koruması da dahil olmak üzere ZIP arşivleme işlemlerini gerçekleştirmek için kullanılan bir .NET kütüphanesidir.
+**Ionic.Zip nedir?**  
+Şifre koruması da dahil olmak üzere ZIP arşivleme işlemlerini gerçekleştirmek için kullanılan bir .NET kütüphanesidir.
 
-2. **Birden fazla dosyayı aynı anda çıkarabilir miyim?**
-   - Evet, yineleyin `zf.Entries` ve her dosya için benzer çıkarma mantığını uygulayın.
+**Birden fazla dosyayı aynı anda çıkarabilir miyim?**  
+Evet, yineleyin `zf.Entries` ve her dosya için benzer çıkarma mantığını uygulayın.
 
-3. **Uygulamamda hatalı şifrelerle nasıl başa çıkabilirim?**
-   - Hata yakalamayı uygulayın `ExtractWithPassword` istisnaları zarif bir şekilde yönetme yöntemi.
+**Uygulamamda hatalı şifrelerle nasıl başa çıkabilirim?**  
+Hata yakalamayı uygulayın `ExtractWithPassword` istisnaları zarif bir şekilde yönetme yöntemi.
 
-4. **Büyük ZIP dosyalarında performansı artırmanın bir yolu var mı?**
-   - Daha iyi performans için arşivleri daha küçük parçalar halinde işlemeyi veya asenkron yöntemleri kullanmayı düşünün.
+**Büyük ZIP dosyalarında performansı artırmanın bir yolu var mı?**  
+Daha iyi performans için arşivleri daha küçük parçalar halinde işlemeyi veya asenkron yöntemleri kullanmayı düşünün.
 
-5. **.NET uygulamalarında bellek yönetimi için en iyi uygulamalar nelerdir?**
-   - Kullanmak `using` ifadelerini kullanın, yönetilmeyen kaynakları derhal ortadan kaldırın ve verimli veri yapılarından yararlanın.
+**.NET uygulamalarında bellek yönetimi için en iyi uygulamalar nelerdir?**  
+Kullanmak `using` ifadelerini kullanın, yönetilmeyen kaynakları derhal ortadan kaldırın ve verimli veri yapılarından yararlanın.
 
 ## Kaynaklar
 

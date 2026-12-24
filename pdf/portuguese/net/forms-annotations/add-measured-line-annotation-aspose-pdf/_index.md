@@ -163,20 +163,20 @@ Explore outros recursos oferecidos pelo Aspose.PDF .NET, como anotações de tex
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF para .NET?**
-   - Você pode usar o .NET CLI, o Console do Gerenciador de Pacotes ou a interface do usuário do Gerenciador de Pacotes NuGet para adicionar Aspose.PDF ao seu projeto.
+**Como instalo o Aspose.PDF para .NET?**  
+Você pode usar o .NET CLI, o Console do Gerenciador de Pacotes ou a interface do usuário do Gerenciador de Pacotes NuGet para adicionar Aspose.PDF ao seu projeto.
 
-2. **Posso alterar a unidade de medida na anotação?**
-   - Sim, modifique o `UnitLabel` propriedade do `Measure.NumberFormat` objeto para definir unidades diferentes como polegadas (`"in"`), centímetros (`"cm"`), etc.
+**Posso alterar a unidade de medida na anotação?**  
+Sim, modifique o `UnitLabel` propriedade do `Measure.NumberFormat` objeto para definir unidades diferentes como polegadas (`"in"`), centímetros (`"cm"`), etc.
 
-3. **E se meu documento não carregar corretamente?**
-   - Verifique o caminho do arquivo e certifique-se de que o Aspose.PDF esteja instalado corretamente no seu projeto.
+**E se meu documento não carregar corretamente?**  
+Verifique o caminho do arquivo e certifique-se de que o Aspose.PDF esteja instalado corretamente no seu projeto.
 
-4. **Como posso personalizar o estilo de linha das anotações?**
-   - Use propriedades como `StartingStyle` e `EndingStyle` para ajustar como as linhas aparecem em seus pontos finais.
+**Como posso personalizar o estilo de linha das anotações?**  
+Use propriedades como `StartingStyle` e `EndingStyle` para ajustar como as linhas aparecem em seus pontos finais.
 
-5. **Existe uma maneira de visualizar as alterações antes de salvar o PDF?**
-   - O Aspose.PDF não tem um recurso de visualização integrado, mas você pode salvar versões intermediárias para fins de teste.
+**Existe uma maneira de visualizar as alterações antes de salvar o PDF?**  
+O Aspose.PDF não tem um recurso de visualização integrado, mas você pode salvar versões intermediárias para fins de teste.
 
 ## Recursos
 

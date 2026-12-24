@@ -152,20 +152,20 @@ Mi a következő lépés? Próbáld ki ezt a megoldást egy valós helyzetben, �
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-   - A csomag hozzáadásához használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Manager felhasználói felületét.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+A csomag hozzáadásához használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Manager felhasználói felületét.
 
-2. **Testreszabhatom a betűtípusokat a PDF dokumentumomban?**
-   - Igen, beállíthat konkrét betűtípusokat a következővel: `TextState.Font`.
+**Testreszabhatom a betűtípusokat a PDF dokumentumomban?**  
+Igen, beállíthat konkrét betűtípusokat a következővel: `TextState.Font`.
 
-3. **Mi van, ha hibákba ütközöm a konvertálás során?**
-   - Ellenőrizd a szövegfájl elérési útját, és gondoskodj a megfelelő kivételkezelésről.
+**Mi van, ha hibákba ütközöm a konvertálás során?**  
+Ellenőrizd a szövegfájl elérési útját, és gondoskodj a megfelelő kivételkezelésről.
 
-4. **Alkalmas az Aspose.PDF .NET nagy fájlokhoz?**
-   - Feltétlenül! Használjon hatékony memóriakezelési gyakorlatokat a nagy dokumentumok zökkenőmentes kezeléséhez.
+**Alkalmas az Aspose.PDF .NET nagy fájlokhoz?**  
+Feltétlenül! Használjon hatékony memóriakezelési gyakorlatokat a nagy dokumentumok zökkenőmentes kezeléséhez.
 
-5. **Hogyan szerezhetek ingyenes próbaverziót az Aspose.PDF-ből?**
-   - Látogassa meg a [Aspose ingyenes próbaverzió](https://releases.aspose.com/pdf/net/) oldal a funkciók korlátozás nélküli letöltéséhez és teszteléséhez.
+**Hogyan szerezhetek ingyenes próbaverziót az Aspose.PDF-ből?**  
+Látogassa meg a [Aspose ingyenes próbaverzió](https://releases.aspose.com/pdf/net/) oldal a funkciók korlátozás nélküli letöltéséhez és teszteléséhez.
 
 ## Erőforrás
 

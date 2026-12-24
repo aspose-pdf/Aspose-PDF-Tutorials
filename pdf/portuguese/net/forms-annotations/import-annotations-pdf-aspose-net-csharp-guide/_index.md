@@ -131,16 +131,21 @@ Agora você tem as ferramentas e o conhecimento para importar anotações para P
 Pronto para começar? Implemente essas técnicas em seus projetos e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **Que tipos de anotações posso importar usando o Aspose.PDF para .NET?**
-   - Você pode importar vários tipos de anotações, como Texto Livre, Linha, Destaque, etc., dependendo do suporte da biblioteca.
-2. **Posso usar o Aspose.PDF para .NET em um aplicativo comercial?**
-   - Sim, mas você precisará comprar uma licença ou obter uma temporária para uso comercial.
-3. **Como lidar com PDFs grandes ao importar anotações?**
-   - Otimize seu código gerenciando os recursos cuidadosamente e considere processá-lo em partes, se necessário.
-4. **Há suporte disponível caso eu tenha problemas com o Aspose.PDF?**
-   - Sim, o Aspose oferece um fórum abrangente onde você pode fazer perguntas e obter ajuda da comunidade.
-5. **Posso integrar o Aspose.PDF com outras bibliotecas .NET?**
-   - Com certeza! O Aspose.PDF funciona bem com outros componentes .NET, permitindo integração perfeita em projetos maiores.
+
+**Que tipos de anotações posso importar usando o Aspose.PDF para .NET?**  
+Você pode importar vários tipos de anotações, como Texto Livre, Linha, Destaque, etc., dependendo do suporte da biblioteca.
+
+**Posso usar o Aspose.PDF para .NET em um aplicativo comercial?**  
+Sim, mas você precisará comprar uma licença ou obter uma temporária para uso comercial.
+
+**Como lidar com PDFs grandes ao importar anotações?**  
+Otimize seu código gerenciando os recursos cuidadosamente e considere processá-lo em partes, se necessário.
+
+**Há suporte disponível caso eu tenha problemas com o Aspose.PDF?**  
+Sim, o Aspose oferece um fórum abrangente onde você pode fazer perguntas e obter ajuda da comunidade.
+
+**Posso integrar o Aspose.PDF com outras bibliotecas .NET?**  
+Com certeza! O Aspose.PDF funciona bem com outros componentes .NET, permitindo integração perfeita em projetos maiores.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

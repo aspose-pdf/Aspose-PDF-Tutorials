@@ -128,16 +128,20 @@ Prêt à l'essayer ? Mettez en œuvre ces étapes dans vos propres projets dès
 
 ## Section FAQ
 
-1. **Que faire si j'oublie le mot de passe du propriétaire ?**
-   - La récupération d'un mot de passe propriétaire oublié nécessite généralement l'accès au document d'origine ou l'utilisation d'outils de récupération tiers.
-2. **Aspose.PDF peut-il gérer les PDF cryptés ?**
-   - Oui, il peut ouvrir et modifier des PDF cryptés à condition que vous disposiez des mots de passe nécessaires.
-3. **Cette méthode est-elle adaptée au traitement en masse de documents ?**
-   - Absolument ! Envisagez d'intégrer ce code dans un traitement par lots pour plusieurs fichiers.
-4. **Comment Aspose.PDF se compare-t-il aux autres bibliothèques PDF dans .NET ?**
-   - Aspose.PDF offre des fonctionnalités étendues et un support robuste, ce qui en fait un choix privilégié pour les applications de niveau entreprise.
-5. **Puis-je utiliser Aspose.PDF sur des plateformes non .NET ?**
-   - Bien que ce didacticiel se concentre sur .NET, Aspose fournit également des SDK pour Java, C++ et d’autres langages.
+**Que faire si j'oublie le mot de passe du propriétaire ?**  
+La récupération d'un mot de passe propriétaire oublié nécessite généralement l'accès au document d'origine ou l'utilisation d'outils de récupération tiers.
+
+**Aspose.PDF peut-il gérer les PDF cryptés ?**  
+Oui, il peut ouvrir et modifier des PDF cryptés à condition que vous disposiez des mots de passe nécessaires.
+
+**Cette méthode est-elle adaptée au traitement en masse de documents ?**  
+Absolument ! Envisagez d'intégrer ce code dans un traitement par lots pour plusieurs fichiers.
+
+**Comment Aspose.PDF se compare-t-il aux autres bibliothèques PDF dans .NET ?**  
+Aspose.PDF offre des fonctionnalités étendues et un support robuste, ce qui en fait un choix privilégié pour les applications de niveau entreprise.
+
+**Puis-je utiliser Aspose.PDF sur des plateformes non .NET ?**  
+Bien que ce didacticiel se concentre sur .NET, Aspose fournit également des SDK pour Java, C++ et d’autres langages.
 
 ## Ressources
 

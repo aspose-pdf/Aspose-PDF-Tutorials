@@ -179,20 +179,21 @@ Bu eğitimde, bir belgenin düzenini ayarlamak, yapılandırılmış başlıklar
 - Aspose.PDF'yi otomatik belge işleme için daha büyük iş akışlarına veya uygulamalara entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.PDF için deneme lisansı nasıl kurarım?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Değerlendirme süreniz boyunca tüm özelliklere tam erişim sağlayan geçici bir lisans talebinde bulunabilirsiniz.
 
-2. **Uygulamamda sayfa boyutunu dinamik olarak değiştirebilir miyim?**
-   - Evet, her sayfa için farklı boyutlar ayarlayabilirsiniz `PageInfo.Width` Ve `PageInfo.Height`.
+**Aspose.PDF için deneme lisansı nasıl kurarım?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Değerlendirme süreniz boyunca tüm özelliklere tam erişim sağlayan geçici bir lisans talebinde bulunabilirsiniz.
 
-3. **Marjları ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - İçeriğin kesilmesini önlemek için kenar boşluğu değerlerinin sayfanızın genişliğinin veya yüksekliğinin yarısını geçmediğinden emin olun.
+**Uygulamamda sayfa boyutunu dinamik olarak değiştirebilir miyim?**  
+Evet, her sayfa için farklı boyutlar ayarlayabilirsiniz `PageInfo.Width` Ve `PageInfo.Height`.
 
-4. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Okuma ve yazma için akışları kullanın ve hafızayı boşaltmak için nesneleri kullandıktan hemen sonra atın.
+**Marjları ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+İçeriğin kesilmesini önlemek için kenar boşluğu değerlerinin sayfanızın genişliğinin veya yüksekliğinin yarısını geçmediğinden emin olun.
 
-5. **Aspose.PDF kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - The [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kod örnekleri ve kılavuzlar sağlar.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Okuma ve yazma için akışları kullanın ve hafızayı boşaltmak için nesneleri kullandıktan hemen sonra atın.
+
+**Aspose.PDF kullanımına dair daha fazla örneği nerede bulabilirim?**  
+The [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kod örnekleri ve kılavuzlar sağlar.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

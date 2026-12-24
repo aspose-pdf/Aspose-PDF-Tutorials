@@ -133,16 +133,21 @@ Fedezze fel az Aspose.PDF további funkcióit, például a szövegkinyerést vag
 Próbálja ki ezt a megoldást a projektjében, és nézze meg, hogyan egyszerűsíti a dokumentumfeldolgozási feladatait!
 
 ## GYIK szekció
-1. **Hogyan konvertálhatok PDF oldalakat PNG formátumba JPEG helyett?**
-   - Használat `ImageFormat.Png` híváskor `GetNextImage()` PNG kimenethez.
-2. **Ingyenesen használható az Aspose.PDF?**
-   - Ingyenes próbaverzió érhető el, de a további funkciókhoz licenc szükséges.
-3. **Konvertálhatok jelszóval védett PDF fájlokat?**
-   - Igen, adja meg a jelszót a következővel: `BindPdf` egy túlterheléssel, ami elfogadja azt.
-4. **Mit tegyek, ha a képeim homályosak?**
-   - A jobb minőség érdekében a konvertálás előtt állítsa be a képfelbontást.
-5. **Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**
-   - Fedezze fel a REST API-kat, vagy használja az Aspose Cloud szolgáltatásokat az integrációs lehetőségek kiaknázásához.
+
+**Hogyan konvertálhatok PDF oldalakat PNG formátumba JPEG helyett?**  
+Használat `ImageFormat.Png` híváskor `GetNextImage()` PNG kimenethez.
+
+**Ingyenesen használható az Aspose.PDF?**  
+Ingyenes próbaverzió érhető el, de a további funkciókhoz licenc szükséges.
+
+**Konvertálhatok jelszóval védett PDF fájlokat?**  
+Igen, adja meg a jelszót a következővel: `BindPdf` egy túlterheléssel, ami elfogadja azt.
+
+**Mit tegyek, ha a képeim homályosak?**  
+A jobb minőség érdekében a konvertálás előtt állítsa be a képfelbontást.
+
+**Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**  
+Fedezze fel a REST API-kat, vagy használja az Aspose Cloud szolgáltatásokat az integrációs lehetőségek kiaknázásához.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

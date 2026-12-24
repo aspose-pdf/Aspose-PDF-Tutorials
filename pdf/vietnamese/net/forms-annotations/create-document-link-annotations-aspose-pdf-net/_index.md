@@ -183,20 +183,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách tạo và c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chú thích liên kết trong PDF là gì?**  
-   Chú thích liên kết cho phép người dùng điều hướng giữa các phần trong tệp PDF hoặc đến các tài liệu bên ngoài, giúp tăng hiệu quả điều hướng.
+**Chú thích liên kết trong PDF là gì?**  
+Chú thích liên kết cho phép người dùng điều hướng giữa các phần trong tệp PDF hoặc đến các tài liệu bên ngoài, giúp tăng hiệu quả điều hướng.
 
-2. **Tôi có thể thay đổi màu chú thích một cách linh hoạt không?**  
-   Có, bạn có thể thiết lập bất kỳ màu RGB nào bằng cách sử dụng `Color.FromRgb()` phương pháp chú thích của bạn.
+**Tôi có thể thay đổi màu chú thích một cách linh hoạt không?**  
+Có, bạn có thể thiết lập bất kỳ màu RGB nào bằng cách sử dụng `Color.FromRgb()` phương pháp chú thích của bạn.
 
-3. **Tôi phải xử lý nhiều trang có chú thích như thế nào?**  
-   Lặp lại trên mỗi trang trong `Document.Pages` thu thập và áp dụng chú thích khi cần thiết.
+**Tôi phải xử lý nhiều trang có chú thích như thế nào?**  
+Lặp lại trên mỗi trang trong `Document.Pages` thu thập và áp dụng chú thích khi cần thiết.
 
-4. **Tôi phải làm gì nếu gặp lỗi trong quá trình tạo chú thích?**  
-   Đảm bảo đường dẫn chính xác, kiểm tra tham chiếu null và xác minh rằng cấu trúc tài liệu của bạn hỗ trợ những thay đổi dự định.
+**Tôi phải làm gì nếu gặp lỗi trong quá trình tạo chú thích?**  
+Đảm bảo đường dẫn chính xác, kiểm tra tham chiếu null và xác minh rằng cấu trúc tài liệu của bạn hỗ trợ những thay đổi dự định.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**  
-   Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/pdf/net/) hoặc diễn đàn hỗ trợ của họ để biết hướng dẫn chi tiết và trợ giúp từ cộng đồng.
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/pdf/net/) hoặc diễn đàn hỗ trợ của họ để biết hướng dẫn chi tiết và trợ giúp từ cộng đồng.
 
 ## Tài nguyên
 

@@ -139,20 +139,20 @@ fileStamp.Close();
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF for .NET？**
-   Aspose.PDF for .NET 是一個函式庫，可讓開發人員使用 C# 以程式設計方式建立、操作和轉換 PDF 文件。
+**什麼是 Aspose.PDF for .NET？**  
+Aspose.PDF for .NET 是一個函式庫，可讓開發人員使用 C# 以程式設計方式建立、操作和轉換 PDF 文件。
 
-2. **我可以將此解決方案與其他圖像格式一起使用嗎？**
-   是的，Aspose.PDF 支援各種圖片格式，包括 JPEG、PNG、BMP 和 GIF。
+**我可以將此解決方案與其他圖像格式一起使用嗎？**  
+是的，Aspose.PDF 支援各種圖片格式，包括 JPEG、PNG、BMP 和 GIF。
 
-3. **如何處理大型 PDF 檔案？**
-   分塊處理文件或利用記憶體高效的方法來管理大文件，而不會佔用過多的系統資源。
+**如何處理大型 PDF 檔案？**  
+分塊處理文件或利用記憶體高效的方法來管理大文件，而不會佔用過多的系統資源。
 
-4. **是否可以僅向特定頁面新增頁尾？**
-   是的，您可以在使用附加參數新增頁尾時指定特定的頁碼。
+**是否可以僅向特定頁面新增頁尾？**  
+是的，您可以在使用附加參數新增頁尾時指定特定的頁碼。
 
-5. **在哪裡可以找到更多有關 Aspose.PDF for .NET 的文件？**
-   訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 以獲得全面的指南和 API 參考。
+**在哪裡可以找到更多有關 Aspose.PDF for .NET 的文件？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 

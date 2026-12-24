@@ -206,20 +206,20 @@ Du har nu bemästrat hur man extraherar text och bilder från PDF-filer med Aspo
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag lösenordsskyddade PDF-filer?**
-   - Ställ in `Password` egendomen tillhörande `PdfExtractor` objektet före utvinning.
+**Hur hanterar jag lösenordsskyddade PDF-filer?**  
+Ställ in `Password` egendomen tillhörande `PdfExtractor` objektet före utvinning.
 
-2. **Kan jag extrahera text från krypterade PDF-filer?**
-   - Ja, ange rätt lösenord för att komma åt innehållet.
+**Kan jag extrahera text från krypterade PDF-filer?**  
+Ja, ange rätt lösenord för att komma åt innehållet.
 
-3. **vilka format kan bilder sparas?**
-   - Använd olika bildformat som PNG eller BMP genom att ändra parametern i `GetNextImage`.
+**vilka format kan bilder sparas?**  
+Använd olika bildformat som PNG eller BMP genom att ändra parametern i `GetNextImage`.
 
-4. **Hur hanterar jag stora filer effektivt?**
-   - Använd strömmar och optimera PDF-filer före bearbetning.
+**Hur hanterar jag stora filer effektivt?**  
+Använd strömmar och optimera PDF-filer före bearbetning.
 
-5. **Är Aspose.PDF kompatibel med alla .NET-versioner?**
-   - Ja, det stöder ett brett utbud av .NET-ramverk.
+**Är Aspose.PDF kompatibel med alla .NET-versioner?**  
+Ja, det stöder ett brett utbud av .NET-ramverk.
 
 ## Resurser
 

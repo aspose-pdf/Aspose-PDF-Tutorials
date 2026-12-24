@@ -134,16 +134,21 @@ Bạn đã thành thạo cách thêm dấu số trang vào PDF bằng Aspose.PDF
 Để khám phá thêm các khả năng của Aspose.PDF, hãy xem xét tài liệu hướng dẫn mở rộng hoặc các tính năng bổ sung như thêm hình mờ hoặc mã hóa.
 
 ## Phần Câu hỏi thường gặp
-1. **Con dấu số trang là gì?**
-   - Một dấu hiệu trực quan trên mỗi trang cho biết trình tự của trang đó trong tài liệu.
-2. **Tôi có thể tùy chỉnh vị trí của con dấu không?**
-   - Có, hãy điều chỉnh các thuộc tính căn chỉnh theo chiều ngang và chiều dọc để đặt con dấu theo ý muốn.
-3. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều loại .NET Framework; hãy kiểm tra khả năng tương thích trên [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).
-4. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc xử lý tài liệu theo từng đợt nhỏ hơn.
-5. **Tôi có thể thêm các loại tem hoặc hình mờ khác không?**
-   - Có, Aspose.PDF cung cấp nhiều tùy chọn để tùy chỉnh giao diện tài liệu của bạn ngoài số trang.
+
+**Con dấu số trang là gì?**  
+Một dấu hiệu trực quan trên mỗi trang cho biết trình tự của trang đó trong tài liệu.
+
+**Tôi có thể tùy chỉnh vị trí của con dấu không?**  
+Có, hãy điều chỉnh các thuộc tính căn chỉnh theo chiều ngang và chiều dọc để đặt con dấu theo ý muốn.
+
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều loại .NET Framework; hãy kiểm tra khả năng tương thích trên [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ và cân nhắc xử lý tài liệu theo từng đợt nhỏ hơn.
+
+**Tôi có thể thêm các loại tem hoặc hình mờ khác không?**  
+Có, Aspose.PDF cung cấp nhiều tùy chọn để tùy chỉnh giao diện tài liệu của bạn ngoài số trang.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

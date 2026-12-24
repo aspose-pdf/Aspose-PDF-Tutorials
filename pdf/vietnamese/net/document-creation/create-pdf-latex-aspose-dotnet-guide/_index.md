@@ -144,20 +144,21 @@ Khám phá thêm các tùy chọn tùy chỉnh có sẵn trong Aspose.PDF, chẳ
 Sẵn sàng áp dụng các kỹ năng của bạn vào thực tế? Hãy triển khai giải pháp này ngay bây giờ và xem nó có thể hợp lý hóa quy trình tạo tài liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**  
-   Đây là thư viện cho phép các nhà phát triển tạo và xử lý các tệp PDF trong các ứng dụng .NET một cách hiệu quả.
 
-2. **Tôi có thể sử dụng tập lệnh LaTeX với các thư viện khác không?**  
-   Mặc dù có thể, việc sử dụng Aspose.PDF đảm bảo tích hợp liền mạch và các tính năng mạnh mẽ phù hợp cho việc tạo tài liệu phức tạp.
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo và xử lý các tệp PDF trong các ứng dụng .NET một cách hiệu quả.
 
-3. **Tôi phải xử lý các biểu thức toán học lớn như thế nào?**  
-   Chia nhỏ biểu thức thành các phần nhỏ hơn hoặc tối ưu hóa cài đặt hiển thị trong Aspose.PDF.
+**Tôi có thể sử dụng tập lệnh LaTeX với các thư viện khác không?**  
+Mặc dù có thể, việc sử dụng Aspose.PDF đảm bảo tích hợp liền mạch và các tính năng mạnh mẽ phù hợp cho việc tạo tài liệu phức tạp.
 
-4. **Có giới hạn số trang trong tệp PDF của tôi không?**  
-   Không có giới hạn cứng nào trong những ràng buộc về bộ nhớ thực tế, nhưng hãy luôn cân nhắc các kỹ thuật tối ưu hóa hiệu suất.
+**Tôi phải xử lý các biểu thức toán học lớn như thế nào?**  
+Chia nhỏ biểu thức thành các phần nhỏ hơn hoặc tối ưu hóa cài đặt hiển thị trong Aspose.PDF.
 
-5. **Aspose.PDF for .NET hỗ trợ những nền tảng nào?**  
-   Nó hỗ trợ nhiều môi trường .NET khác nhau bao gồm Windows, Linux và macOS nơi .NET được hỗ trợ.
+**Có giới hạn số trang trong tệp PDF của tôi không?**  
+Không có giới hạn cứng nào trong những ràng buộc về bộ nhớ thực tế, nhưng hãy luôn cân nhắc các kỹ thuật tối ưu hóa hiệu suất.
+
+**Aspose.PDF for .NET hỗ trợ những nền tảng nào?**  
+Nó hỗ trợ nhiều môi trường .NET khác nhau bao gồm Windows, Linux và macOS nơi .NET được hỗ trợ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

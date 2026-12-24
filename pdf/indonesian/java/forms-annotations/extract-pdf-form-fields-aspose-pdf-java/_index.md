@@ -124,16 +124,20 @@ Siap menghadapi tantangan lebih banyak dengan Aspose.PDF? Silakan bereksperimen 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani PDF terenkripsi dengan Aspose.PDF?**
-   - Anda dapat menggunakan `Document` metode bawaan kelas untuk mendekripsi dan mengakses PDF yang diamankan.
-2. **Bisakah saya mengekstrak kolom formulir dari PDF multi-halaman?**
-   - Ya, Aspose.PDF menangani semua halaman secara seragam, sehingga Anda dapat mengulangi setiap bidang terlepas dari lokasi halamannya.
-3. **Bagaimana jika suatu bidang tidak memiliki nilai?**
-   - Itu `getValue()` metode akan mengembalikan string kosong atau null, jadi tangani kasus ini dalam logika kode Anda.
-4. **Bagaimana cara menginstal Aspose.PDF pada sistem Linux?**
-   - Pastikan Anda telah menginstal Java dan mengikuti pengaturan dependensi yang sama seperti pada platform lain yang menggunakan Maven atau Gradle.
-5. **Apa saja alternatif Aspose.PDF untuk mengekstrak data PDF?**
-   - Pustaka lain seperti Apache PDFBox dan iText juga dapat melakukan tugas serupa, meskipun Aspose.PDF menawarkan serangkaian fitur yang tangguh.
+**Bagaimana cara menangani PDF terenkripsi dengan Aspose.PDF?**  
+Anda dapat menggunakan `Document` metode bawaan kelas untuk mendekripsi dan mengakses PDF yang diamankan.
+
+**Bisakah saya mengekstrak kolom formulir dari PDF multi-halaman?**  
+Ya, Aspose.PDF menangani semua halaman secara seragam, sehingga Anda dapat mengulangi setiap bidang terlepas dari lokasi halamannya.
+
+**Bagaimana jika suatu bidang tidak memiliki nilai?**  
+Itu `getValue()` metode akan mengembalikan string kosong atau null, jadi tangani kasus ini dalam logika kode Anda.
+
+**Bagaimana cara menginstal Aspose.PDF pada sistem Linux?**  
+Pastikan Anda telah menginstal Java dan mengikuti pengaturan dependensi yang sama seperti pada platform lain yang menggunakan Maven atau Gradle.
+
+**Apa saja alternatif Aspose.PDF untuk mengekstrak data PDF?**  
+Pustaka lain seperti Apache PDFBox dan iText juga dapat melakukan tugas serupa, meskipun Aspose.PDF menawarkan serangkaian fitur yang tangguh.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

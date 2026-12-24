@@ -138,16 +138,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak ładować i ustawiać niestanda
 Gotowy, aby pójść dalej? Zanurz się w poniższych zasobach lub dołącz do dyskusji naszej społeczności!
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli mojej czcionki nie ma w repozytorium?**
-   - Sprawdź, czy czcionka jest zainstalowana w systemie lub użyj innej dostępnej czcionki.
-2. **Czy mogę zmienić czcionkę dla wielu pól jednocześnie?**
-   - Tak, przejrzyj pola formularza i zastosuj podobne ustawienia do każdego z nich.
-3. **Czy Aspose.PDF Java jest darmowy?**
-   - Dostępna jest wersja próbna, jednak do uzyskania pełnej funkcjonalności bez znaków wodnych wymagana jest licencja.
-4. **Jak radzić sobie z błędami podczas edycji plików PDF?**
-   - Wdrożenie bloków try-catch w celu płynnego zarządzania wyjątkami i rejestrowania błędów.
-5. **Czy ta metoda działa z innymi językami programowania obsługiwanymi przez Aspose.PDF?**
-   - Tak, podobne funkcjonalności są dostępne w wersjach .NET, C++ i innych językach pakietu Aspose.PDF.
+
+**Co zrobić, jeśli mojej czcionki nie ma w repozytorium?**  
+Sprawdź, czy czcionka jest zainstalowana w systemie lub użyj innej dostępnej czcionki.
+
+**Czy mogę zmienić czcionkę dla wielu pól jednocześnie?**  
+Tak, przejrzyj pola formularza i zastosuj podobne ustawienia do każdego z nich.
+
+**Czy Aspose.PDF Java jest darmowy?**  
+Dostępna jest wersja próbna, jednak do uzyskania pełnej funkcjonalności bez znaków wodnych wymagana jest licencja.
+
+**Jak radzić sobie z błędami podczas edycji plików PDF?**  
+Wdrożenie bloków try-catch w celu płynnego zarządzania wyjątkami i rejestrowania błędów.
+
+**Czy ta metoda działa z innymi językami programowania obsługiwanymi przez Aspose.PDF?**  
+Tak, podobne funkcjonalności są dostępne w wersjach .NET, C++ i innych językach pakietu Aspose.PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

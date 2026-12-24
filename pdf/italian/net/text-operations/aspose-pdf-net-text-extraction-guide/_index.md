@@ -123,16 +123,21 @@ Prendi in considerazione l'esplorazione di funzionalità aggiuntive come la conv
 Vi invitiamo ad applicare questi concetti nei vostri progetti e ad esplorare ulteriore documentazione per sfruttare al meglio il vostro potenziale.
 
 ## Sezione FAQ
-1. **Come posso gestire i PDF crittografati con Aspose.PDF?**
-   - Utilizzare il `Document` funzionalità di decrittazione della classe prima di estrarre il testo.
-2. **Posso estrarre immagini insieme al testo da un PDF?**
-   - Sì, usa il `ImagePlacementAbsorber` per l'estrazione di immagini insieme al testo.
-3. **Cosa succede se riscontro problemi di formattazione durante l'estrazione del testo?**
-   - Regola le impostazioni dell'estrattore o preelabora i PDF per standardizzare la formattazione.
-4. **Aspose.PDF è compatibile con tutte le versioni .NET?**
-   - Supporta un'ampia gamma di framework .NET, ma è sempre consigliabile controllare i dettagli di compatibilità più recenti.
-5. **Come posso risolvere gli errori più comuni nell'estrazione del testo?**
-   - Esaminare attentamente i messaggi di errore e consultare i forum di supporto di Aspose per trovare soluzioni.
+
+**Come posso gestire i PDF crittografati con Aspose.PDF?**  
+Utilizzare il `Document` funzionalità di decrittazione della classe prima di estrarre il testo.
+
+**Posso estrarre immagini insieme al testo da un PDF?**  
+Sì, usa il `ImagePlacementAbsorber` per l'estrazione di immagini insieme al testo.
+
+**Cosa succede se riscontro problemi di formattazione durante l'estrazione del testo?**  
+Regola le impostazioni dell'estrattore o preelabora i PDF per standardizzare la formattazione.
+
+**Aspose.PDF è compatibile con tutte le versioni .NET?**  
+Supporta un'ampia gamma di framework .NET, ma è sempre consigliabile controllare i dettagli di compatibilità più recenti.
+
+**Come posso risolvere gli errori più comuni nell'estrazione del testo?**  
+Esaminare attentamente i messaggi di errore e consultare i forum di supporto di Aspose per trovare soluzioni.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

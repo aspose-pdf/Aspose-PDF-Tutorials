@@ -122,16 +122,21 @@ In this guide, we've covered how to convert large CGM images into PDF documents 
 Next, consider exploring additional features of Aspose.PDF or integrating it with other systems for enhanced document management solutions.
 
 ## FAQ Section (H2)
-1. **How do I handle large file sizes during conversion?**
-   - Optimize page size and batch process files to manage resources efficiently.
-2. **Can I convert other image formats using Aspose.PDF?**
-   - Yes, Aspose.PDF supports various image formats beyond CGM.
-3. **What is the best way to troubleshoot conversion errors?**
-   - Check input file paths and ensure all dependencies are correctly installed.
-4. **Is it possible to automate this process for multiple files?**
-   - Absolutely! Implement batch processing in your script for efficiency.
-5. **How do I obtain a temporary license for Aspose.PDF?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to apply for a free trial license.
+
+**How do I handle large file sizes during conversion?**  
+Optimize page size and batch process files to manage resources efficiently.
+
+**Can I convert other image formats using Aspose.PDF?**  
+Yes, Aspose.PDF supports various image formats beyond CGM.
+
+**What is the best way to troubleshoot conversion errors?**  
+Check input file paths and ensure all dependencies are correctly installed.
+
+**Is it possible to automate this process for multiple files?**  
+Absolutely! Implement batch processing in your script for efficiency.
+
+**How do I obtain a temporary license for Aspose.PDF?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to apply for a free trial license.
 
 ## Resources
 - **Documentation**: Explore detailed guides and API references at [Aspose PDF .NET Documentation](https://reference.aspose.com/pdf/net/).

@@ -153,11 +153,21 @@ Most már tudja, hogyan használható az Aspose.PDF Java-ban betűtípusok betö
 Próbálja meg megvalósítani ezt a megoldást a projektjeiben, és fedezze fel az Aspose.PDF által biztosított további funkciókat. Ha bármilyen kérdése van, vagy segítségre van szüksége, ne habozzon kapcsolatba lépni velünk a következő elérhetőségeken keresztül: [Aspose fórumok](https://forum.aspose.com/c/pdf/10).
 
 ## GYIK szekció
-1. **Használhatom az Aspose.PDF fájlt Java-ban régebbi JDK verziókkal?** Míg az újabb funkciókhoz újabb JDK-k szükségesek, az Aspose.PDF számos verziót támogat. Mindig ellenőrizd a kompatibilitást.
-2. **Hogyan kezeljem a licencelési problémákat a fejlesztés során?** Használja az ingyenes próbalicencet az összes funkció korlátozás nélküli ideiglenes kipróbálásához.
-3. **Mi van, ha a betűtípus-csere nem működik minden szövegrészletnél?** Győződjön meg arról, hogy a keresési feltételek benne vannak `TextFragmentAbsorber` helyesek, és hogy a betűtípusok léteznek a rendszer adattárában.
-4. **Alkalmas az Aspose.PDF nagyméretű dokumentumfeldolgozásra?** Igen, megfelelő konfigurációval és memóriakezeléssel hatékonyan képes kezelni a kiterjedt dokumentumműveleteket.
-5. **Hol találok további példákat az Aspose.PDF Java-ban való használatára?** Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/java/) és további információkért tekintse meg a kódmintákat.
+
+**Használhatom az Aspose.PDF fájlt Java-ban régebbi JDK verziókkal?**  
+Míg az újabb funkciókhoz újabb JDK-k szükségesek, az Aspose.PDF számos verziót támogat. Mindig ellenőrizd a kompatibilitást.
+
+**Hogyan kezeljem a licencelési problémákat a fejlesztés során?**  
+Használja az ingyenes próbalicencet az összes funkció korlátozás nélküli ideiglenes kipróbálásához.
+
+**Mi van, ha a betűtípus-csere nem működik minden szövegrészletnél?**  
+Győződjön meg arról, hogy a keresési feltételek benne vannak `TextFragmentAbsorber` helyesek, és hogy a betűtípusok léteznek a rendszer adattárában.
+
+**Alkalmas az Aspose.PDF nagyméretű dokumentumfeldolgozásra?**  
+Igen, megfelelő konfigurációval és memóriakezeléssel hatékonyan képes kezelni a kiterjedt dokumentumműveleteket.
+
+**Hol találok további példákat az Aspose.PDF Java-ban való használatára?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/java/) és további információkért tekintse meg a kódmintákat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/)

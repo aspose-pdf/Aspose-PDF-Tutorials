@@ -133,16 +133,21 @@ objConverter.Close();
 尝试在您的项目中实施此解决方案，看看它如何简化您的文档处理任务！
 
 ## 常见问题解答部分
-1. **如何将 PDF 页面转换为 PNG 而不是 JPEG？**
-   - 使用 `ImageFormat.Png` 调用时 `GetNextImage()` 用于 PNG 输出。
-2. **Aspose.PDF 可以免费使用吗？**
-   - 可以免费试用，但附加功能需要许可证。
-3. **我可以转换受密码保护的 PDF 吗？**
-   - 是的，使用以下方式提供密码 `BindPdf` 通过一个接受它的重载。
-4. **如果我的图像模糊，该怎么办？**
-   - 转换前调整图像分辨率设置以获得更好的质量。
-5. **如何将 Aspose.PDF 与其他系统集成？**
-   - 探索 REST API 或使用 Aspose Cloud 服务实现集成可能性。
+
+**如何将 PDF 页面转换为 PNG 而不是 JPEG？**  
+使用 `ImageFormat.Png` 调用时 `GetNextImage()` 用于 PNG 输出。
+
+**Aspose.PDF 可以免费使用吗？**  
+可以免费试用，但附加功能需要许可证。
+
+**我可以转换受密码保护的 PDF 吗？**  
+是的，使用以下方式提供密码 `BindPdf` 通过一个接受它的重载。
+
+**如果我的图像模糊，该怎么办？**  
+转换前调整图像分辨率设置以获得更好的质量。
+
+**如何将 Aspose.PDF 与其他系统集成？**  
+探索 REST API 或使用 Aspose Cloud 服务实现集成可能性。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

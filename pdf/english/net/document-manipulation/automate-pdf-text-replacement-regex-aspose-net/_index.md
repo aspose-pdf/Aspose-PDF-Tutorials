@@ -153,16 +153,21 @@ Congratulations! You've learned how to automate text replacement in PDF document
 Ready to take your PDF manipulation skills to the next level? Try implementing what you've learned today!
 
 ## FAQ Section
-1. **What is a regular expression, and why use it in PDF text replacement?**
-   - Regular expressions (regex) are patterns used to match character combinations in strings. They allow for flexible and powerful text searches within documents.
-2. **Can I replace text across all pages of the document?**
-   - Yes, by iterating through `pdfDocument.Pages` and applying your absorber to each page.
-3. **How do I handle PDFs with multiple fonts or styles?**
-   - Customize text settings for each fragment as needed using `TextState`.
-4. **What if my regex pattern doesn’t match anything in the document?**
-   - Ensure your pattern is correctly defined and matches the intended text. Debugging tools can help visualize where matches occur.
-5. **Are there limitations to replacing text with Aspose.PDF for .NET?**
-   - While powerful, certain scenarios (like complex layouts) may require additional handling or adjustments.
+
+**What is a regular expression, and why use it in PDF text replacement?**  
+Regular expressions (regex) are patterns used to match character combinations in strings. They allow for flexible and powerful text searches within documents.
+
+**Can I replace text across all pages of the document?**  
+Yes, by iterating through `pdfDocument.Pages` and applying your absorber to each page.
+
+**How do I handle PDFs with multiple fonts or styles?**  
+Customize text settings for each fragment as needed using `TextState`.
+
+**What if my regex pattern doesn’t match anything in the document?**  
+Ensure your pattern is correctly defined and matches the intended text. Debugging tools can help visualize where matches occur.
+
+**Are there limitations to replacing text with Aspose.PDF for .NET?**  
+While powerful, certain scenarios (like complex layouts) may require additional handling or adjustments.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

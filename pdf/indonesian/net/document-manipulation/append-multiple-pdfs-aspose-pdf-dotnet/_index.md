@@ -141,20 +141,20 @@ Siap untuk mengendalikan tugas penggabungan PDF Anda? Cobalah menerapkan solusi 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang canggih untuk membuat, mengedit, dan memanipulasi berkas PDF dalam aplikasi .NET.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang canggih untuk membuat, mengedit, dan memanipulasi berkas PDF dalam aplikasi .NET.
 
-2. **Bagaimana cara menggabungkan PDF dengan rentang halaman tertentu menggunakan Aspose.PDF?**
-   - Gunakan `Append` metode dan tentukan halaman awal dan akhir yang ingin Anda sertakan.
+**Bagaimana cara menggabungkan PDF dengan rentang halaman tertentu menggunakan Aspose.PDF?**  
+Gunakan `Append` metode dan tentukan halaman awal dan akhir yang ingin Anda sertakan.
 
-3. **Bisakah saya menggabungkan lebih dari dua file PDF sekaligus?**
-   - Ya, tentukan jalur tambahan di `sourceFiles` susunan sesuai kebutuhan.
+**Bisakah saya menggabungkan lebih dari dua file PDF sekaligus?**  
+Ya, tentukan jalur tambahan di `sourceFiles` susunan sesuai kebutuhan.
 
-4. **Apa yang harus saya lakukan jika proses penggabungan gagal?**
-   - Periksa jalur berkas, izin, dan pastikan Aspose.PDF terinstal dan berlisensi dengan benar.
+**Apa yang harus saya lakukan jika proses penggabungan gagal?**  
+Periksa jalur berkas, izin, dan pastikan Aspose.PDF terinstal dan berlisensi dengan benar.
 
-5. **Apakah ada batasan jumlah PDF yang dapat digabungkan?**
-   - Keterbatasan utamanya adalah memori sistem; jika tidak, Anda dapat menggabungkan file sebanyak yang diperlukan dalam batasan praktis.
+**Apakah ada batasan jumlah PDF yang dapat digabungkan?**  
+Keterbatasan utamanya adalah memori sistem; jika tidak, Anda dapat menggabungkan file sebanyak yang diperlukan dalam batasan praktis.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

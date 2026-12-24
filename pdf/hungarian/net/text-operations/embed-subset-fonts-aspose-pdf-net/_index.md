@@ -151,16 +151,21 @@ Az Aspose.PDF optimális teljesítményének biztosítása érdekében:
 Az útmutató követésével megtanultad, hogyan kezelheted hatékonyan a betűtípusokat a PDF-fájljaidban az Aspose.PDF for .NET használatával. Most már felkészült vagy arra, hogy biztosítsd az egységes megjelenítést és az optimalizált fájlméreteket a platformokon átívelően. További információkért érdemes lehet elmélyülni a következőben: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/).
 
 ## GYIK szekció
-1. **Mi a betűtípus-albeállítás?**
-   A betűtípus-alkészletezés azt jelenti, hogy a dokumentumba csak a szükséges betűtípus-részeket ágyazzuk be a méret csökkentése érdekében.
-2. **Részcsoportosíthatok betűtípusokat a nem beágyazott PDF-ekben?**
-   Igen, a `SubsetAllFonts` A stratégia a nem beágyazott betűtípusokat részhalmazként fogja tartalmazni.
-3. **Hogyan kezeli az Aspose.PDF a különböző betűtípustípusokat?**
-   Többek között a TrueType, az OpenType és a Type1 betűtípusokat is támogatja.
-4. **Mit tegyek, ha egy betűtípus nem ágyazódik be megfelelően?**
-   Ellenőrizd a betűtípus elérhetőségét, és győződj meg róla, hogy rendelkezel a megfelelő engedélyekkel.
-5. **Van támogatás az egyéni betűtípus-könyvtárakhoz?**
-   Igen, az Aspose.PDF hozzáférhet a telepítés során megadott egyéni betűtípus-könyvtárakhoz.
+
+**Mi a betűtípus-albeállítás?**  
+A betűtípus-alkészletezés azt jelenti, hogy a dokumentumba csak a szükséges betűtípus-részeket ágyazzuk be a méret csökkentése érdekében.
+
+**Részcsoportosíthatok betűtípusokat a nem beágyazott PDF-ekben?**  
+Igen, a `SubsetAllFonts` A stratégia a nem beágyazott betűtípusokat részhalmazként fogja tartalmazni.
+
+**Hogyan kezeli az Aspose.PDF a különböző betűtípustípusokat?**  
+Többek között a TrueType, az OpenType és a Type1 betűtípusokat is támogatja.
+
+**Mit tegyek, ha egy betűtípus nem ágyazódik be megfelelően?**  
+Ellenőrizd a betűtípus elérhetőségét, és győződj meg róla, hogy rendelkezel a megfelelő engedélyekkel.
+
+**Van támogatás az egyéni betűtípus-könyvtárakhoz?**  
+Igen, az Aspose.PDF hozzáférhet a telepítés során megadott egyéni betűtípus-könyvtárakhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

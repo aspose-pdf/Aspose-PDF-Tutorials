@@ -175,9 +175,12 @@ In dieser Anleitung haben Sie gelernt, wie Sie PDFs mit Aspose.PDF für .NET dig
 Sind Sie bereit, Ihre PDF-Verarbeitung auf die nächste Stufe zu heben? Probieren Sie diese Lösungen noch heute aus!
 
 ## FAQ-Bereich
-1. **Was ist eine PFX-Datei und warum brauche ich sie für digitale Signaturen?**
-   - Eine PFX-Datei enthält einen privaten Schlüssel, der zum Erstellen digitaler Zertifikate zum Signieren von Dokumenten erforderlich ist.
-2. **Kann ich Aspose.PDF verwenden, um mehrere PDFs gleichzeitig zu signieren?**
-   - Ja, Sie können mehrere PDF-Dateien durchlaufen und den Signaturvorgang iterativ mithilfe von Stapelverarbeitungstechniken anwenden.
-3. **Wie gehe ich mit unterschiedlichen Zugriffsberechtigungen bei der Signaturprüfung um?**
-   - Verwenden `DocMDPAccessPermissions` um bei der Überprüfung signierter Dokumente verschiedene Berechtigungsstufen festzulegen und zu prüfen.
+
+**Was ist eine PFX-Datei und warum brauche ich sie für digitale Signaturen?**  
+Eine PFX-Datei enthält einen privaten Schlüssel, der zum Erstellen digitaler Zertifikate zum Signieren von Dokumenten erforderlich ist.
+
+**Kann ich Aspose.PDF verwenden, um mehrere PDFs gleichzeitig zu signieren?**  
+Ja, Sie können mehrere PDF-Dateien durchlaufen und den Signaturvorgang iterativ mithilfe von Stapelverarbeitungstechniken anwenden.
+
+**Wie gehe ich mit unterschiedlichen Zugriffsberechtigungen bei der Signaturprüfung um?**  
+Verwenden `DocMDPAccessPermissions` um bei der Überprüfung signierter Dokumente verschiedene Berechtigungsstufen festzulegen und zu prüfen.

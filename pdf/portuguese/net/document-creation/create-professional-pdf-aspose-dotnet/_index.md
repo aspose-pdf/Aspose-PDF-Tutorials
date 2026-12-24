@@ -179,20 +179,21 @@ Neste tutorial, exploramos como usar o Aspose.PDF para .NET para configurar o la
 - Considere integrar o Aspose.PDF em fluxos de trabalho ou aplicativos maiores para processamento automatizado de documentos.
 
 ## Seção de perguntas frequentes
-1. **Como configuro uma licença de teste para o Aspose.PDF?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária, que permite acesso total a todos os recursos durante o período de avaliação.
 
-2. **Posso alterar o tamanho da página dinamicamente no meu aplicativo?**
-   - Sim, você pode definir dimensões diferentes para cada página usando `PageInfo.Width` e `PageInfo.Height`.
+**Como configuro uma licença de teste para o Aspose.PDF?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária, que permite acesso total a todos os recursos durante o período de avaliação.
 
-3. **Quais são alguns problemas comuns ao definir margens?**
-   - Certifique-se de que os valores de margem não excedam metade da largura ou altura da sua página para evitar recortes de conteúdo.
+**Posso alterar o tamanho da página dinamicamente no meu aplicativo?**  
+Sim, você pode definir dimensões diferentes para cada página usando `PageInfo.Width` e `PageInfo.Height`.
 
-4. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Use fluxos para leitura e escrita e descarte objetos imediatamente após o uso para liberar memória.
+**Quais são alguns problemas comuns ao definir margens?**  
+Certifique-se de que os valores de margem não excedam metade da largura ou altura da sua página para evitar recortes de conteúdo.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.PDF?**
-   - O [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) fornece exemplos de código e guias abrangentes.
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Use fluxos para leitura e escrita e descarte objetos imediatamente após o uso para liberar memória.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.PDF?**  
+O [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) fornece exemplos de código e guias abrangentes.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

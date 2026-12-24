@@ -130,20 +130,21 @@ Bây giờ bạn đã biết cách cập nhật màu văn bản liên kết tron
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của Aspose.PDF, chẳng hạn như thao tác biểu mẫu hoặc chữ ký số, để nâng cao hơn nữa khả năng của ứng dụng.
 
 ## Phần Câu hỏi thường gặp
-1. **Chức năng chính của Aspose.PDF cho .NET là gì?**
-   - Nó cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp PDF trong ứng dụng của họ.
 
-2. **Tôi có thể thay đổi màu chữ ở những phần khác của tệp PDF không?**
-   - Có, có thể sử dụng các phương pháp tương tự để cập nhật màu của bất kỳ văn bản nào bằng cách xác định vị trí của nó.
+**Chức năng chính của Aspose.PDF cho .NET là gì?**  
+Nó cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp PDF trong ứng dụng của họ.
 
-3. **Nếu tài liệu của tôi chứa nhiều trang có liên kết thì sao?**
-   - Bạn sẽ cần lặp lại từng trang và áp dụng logic tương tự như được hiển thị.
+**Tôi có thể thay đổi màu chữ ở những phần khác của tệp PDF không?**  
+Có, có thể sử dụng các phương pháp tương tự để cập nhật màu của bất kỳ văn bản nào bằng cách xác định vị trí của nó.
 
-4. **Tôi quản lý giấy phép sử dụng cho mục đích thương mại như thế nào?**
-   - Thăm nom [Cổng mua hàng của Aspose](https://purchase.aspose.com/buy) để có các lựa chọn cấp phép.
+**Nếu tài liệu của tôi chứa nhiều trang có liên kết thì sao?**  
+Bạn sẽ cần lặp lại từng trang và áp dụng logic tương tự như được hiển thị.
 
-5. **Một số vấn đề thường gặp khi cập nhật màu liên kết là gì?**
-   - Đảm bảo vùng tìm kiếm được thiết lập chính xác và chú thích được xác định chính xác để tránh bỏ sót các đoạn văn bản.
+**Tôi quản lý giấy phép sử dụng cho mục đích thương mại như thế nào?**  
+Thăm nom [Cổng mua hàng của Aspose](https://purchase.aspose.com/buy) để có các lựa chọn cấp phép.
+
+**Một số vấn đề thường gặp khi cập nhật màu liên kết là gì?**  
+Đảm bảo vùng tìm kiếm được thiết lập chính xác và chú thích được xác định chính xác để tránh bỏ sót các đoạn văn bản.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

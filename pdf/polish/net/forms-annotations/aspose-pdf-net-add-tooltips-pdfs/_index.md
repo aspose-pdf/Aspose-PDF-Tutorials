@@ -159,16 +159,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak utworzyć dokument PDF i ulepsz
 Spróbuj zastosować te techniki w swoich projektach i zobacz, jak zmienią zaangażowanie użytkowników!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programistom tworzenie, edycję, konwersję i renderowanie dokumentów PDF programowo przy użyciu platformy .NET.
-2. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
-3. **Czy podpowiedzi można dodatkowo dostosować?**
-   - Tak, możesz dostosować wygląd i zachowanie podpowiedzi, zmieniając właściwości ButtonField.
-4. **Czy liczba podpowiedzi, które mogę dodać, jest ograniczona?**
-   - Mimo że nie ma wyraźnego limitu, wydajność może się pogorszyć przy intensywnym użytkowaniu. Należy przeprowadzać optymalizację w razie potrzeby.
-5. **Gdzie mogę znaleźć bardziej zaawansowane funkcje w Aspose.PDF?**
-   - Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programistom tworzenie, edycję, konwersję i renderowanie dokumentów PDF programowo przy użyciu platformy .NET.
+
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
+
+**Czy podpowiedzi można dodatkowo dostosować?**  
+Tak, możesz dostosować wygląd i zachowanie podpowiedzi, zmieniając właściwości ButtonField.
+
+**Czy liczba podpowiedzi, które mogę dodać, jest ograniczona?**  
+Mimo że nie ma wyraźnego limitu, wydajność może się pogorszyć przy intensywnym użytkowaniu. Należy przeprowadzać optymalizację w razie potrzeby.
+
+**Gdzie mogę znaleźć bardziej zaawansowane funkcje w Aspose.PDF?**  
+Odwiedź [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

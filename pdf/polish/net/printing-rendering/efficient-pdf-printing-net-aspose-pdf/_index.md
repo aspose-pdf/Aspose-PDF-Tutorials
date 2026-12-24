@@ -160,20 +160,20 @@ Rozważ możliwość dalszej integracji z innymi systemami lub rozszerzenia funk
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób obsługi dużych plików PDF w środowisku .NET?**
-   - Pracując z dużymi plikami PDF, stosuj techniki oszczędzające pamięć, takie jak przesyłanie strumieniowe i częściowe ładowanie.
+**Jaki jest najlepszy sposób obsługi dużych plików PDF w środowisku .NET?**  
+Pracując z dużymi plikami PDF, stosuj techniki oszczędzające pamięć, takie jak przesyłanie strumieniowe i częściowe ładowanie.
 
-2. **Czy mogę wydrukować wiele stron na jednym arkuszu używając Aspose.PDF?**
-   - Tak, skonfiguruj `PrintDocument` ustawienia umożliwiające obsługę układów wielostronicowych.
+**Czy mogę wydrukować wiele stron na jednym arkuszu używając Aspose.PDF?**  
+Tak, skonfiguruj `PrintDocument` ustawienia umożliwiające obsługę układów wielostronicowych.
 
-3. **Jak radzić sobie z różnymi rozmiarami papieru w aplikacjach do drukowania?**
-   - Użyj klasy PageSettings, aby w razie potrzeby określić niestandardowe wymiary.
+**Jak radzić sobie z różnymi rozmiarami papieru w aplikacjach do drukowania?**  
+Użyj klasy PageSettings, aby w razie potrzeby określić niestandardowe wymiary.
 
-4. **Jakie są najczęstsze problemy z drukowaniem plików PDF i jak można je rozwiązać?**
-   - Do typowych problemów zaliczają się nieprawidłowa konfiguracja drukarki. Można temu zaradzić, sprawdzając ustawienia przed drukowaniem.
+**Jakie są najczęstsze problemy z drukowaniem plików PDF i jak można je rozwiązać?**  
+Do typowych problemów zaliczają się nieprawidłowa konfiguracja drukarki. Można temu zaradzić, sprawdzając ustawienia przed drukowaniem.
 
-5. **Czy istnieje możliwość podglądu plików PDF przed drukowaniem w aplikacjach .NET?**
-   - Tak, zaimplementuj funkcje przeglądania przy użyciu komponentów Aspose.PDF Viewer, aby uzyskać kompleksowe rozwiązanie.
+**Czy istnieje możliwość podglądu plików PDF przed drukowaniem w aplikacjach .NET?**  
+Tak, zaimplementuj funkcje przeglądania przy użyciu komponentów Aspose.PDF Viewer, aby uzyskać kompleksowe rozwiązanie.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

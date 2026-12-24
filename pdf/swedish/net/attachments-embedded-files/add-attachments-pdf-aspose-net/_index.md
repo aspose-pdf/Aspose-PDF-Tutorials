@@ -129,20 +129,21 @@ I den här handledningen utforskade vi hur man lägger till bilagor till PDF-fil
 Nästa steg inkluderar att experimentera med andra dokumentmanipulationer och utforska avancerade funktioner som erbjuds av Aspose.PDF.
 
 ## FAQ-sektion
-1. **Hur lägger jag till flera bilagor till en enda PDF?**
-   - Använd `AddDocumentAttachment` metoden iterativt för varje fil du vill bifoga.
 
-2. **Kan jag bifoga filer direkt från URL:er?**
-   - Ladda först ner innehållet till en ström eller fil lokalt innan du bifogar det.
+**Hur lägger jag till flera bilagor till en enda PDF?**  
+Använd `AddDocumentAttachment` metoden iterativt för varje fil du vill bifoga.
 
-3. **Vilka typer av filer kan bifogas till en PDF med Aspose.PDF?**
-   - Alla filtyper kan bifogas så länge de stöds av ditt operativsystem och din .NET-miljö.
+**Kan jag bifoga filer direkt från URL:er?**  
+Ladda först ner innehållet till en ström eller fil lokalt innan du bifogar det.
 
-4. **Finns det en storleksgräns för bilagor i Aspose.PDF?**
-   - Även om det inte finns någon specifik gräns, bör praktiska begränsningar som diskutrymme och minne styra storleken på de bilagor du använder.
+**Vilka typer av filer kan bifogas till en PDF med Aspose.PDF?**  
+Alla filtyper kan bifogas så länge de stöds av ditt operativsystem och din .NET-miljö.
 
-5. **Hur tar jag bort en bilaga från en PDF med hjälp av Aspose.PDF?**
-   - Använd `PdfContentEditor` klassen för att öppna dokumentet och anropa `RemoveAttachments()` för att rensa alla bilagor eller ange en viss bilaga med namn.
+**Finns det en storleksgräns för bilagor i Aspose.PDF?**  
+Även om det inte finns någon specifik gräns, bör praktiska begränsningar som diskutrymme och minne styra storleken på de bilagor du använder.
+
+**Hur tar jag bort en bilaga från en PDF med hjälp av Aspose.PDF?**  
+Använd `PdfContentEditor` klassen för att öppna dokumentet och anropa `RemoveAttachments()` för att rensa alla bilagor eller ange en viss bilaga med namn.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

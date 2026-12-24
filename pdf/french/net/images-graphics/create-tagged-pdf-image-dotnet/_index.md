@@ -127,16 +127,21 @@ Vous savez maintenant comment créer un PDF balisé avec des images intégrées 
 Découvrez des fonctionnalités supplémentaires d'Aspose.PDF, telles que la manipulation de documents existants ou la conversion entre formats.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un PDF balisé ?**
-   - Un PDF balisé fournit des informations structurelles qui aident les lecteurs d’écran à interpréter avec précision le contenu du document.
-2. **Pourquoi utiliser des images haute résolution dans les PDF ?**
-   - Les images haute résolution garantissent la clarté et les détails, ce qui est essentiel pour l’accessibilité et la qualité.
-3. **Puis-je personnaliser les balises dans mon PDF ?**
-   - Oui, vous pouvez attribuer des balises personnalisées à divers éléments de votre PDF pour fournir plus de contexte.
-4. **Quels sont les avantages d’utiliser Aspose.PDF ?**
-   - Aspose.PDF simplifie la création, la manipulation et la conversion de PDF en mettant l'accent sur l'accessibilité et les performances.
-5. **Comment gérer les licences pour Aspose.PDF ?**
-   - Vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour explorer toutes les fonctionnalités d'Aspose.PDF.
+
+**Qu'est-ce qu'un PDF balisé ?**  
+Un PDF balisé fournit des informations structurelles qui aident les lecteurs d’écran à interpréter avec précision le contenu du document.
+
+**Pourquoi utiliser des images haute résolution dans les PDF ?**  
+Les images haute résolution garantissent la clarté et les détails, ce qui est essentiel pour l’accessibilité et la qualité.
+
+**Puis-je personnaliser les balises dans mon PDF ?**  
+Oui, vous pouvez attribuer des balises personnalisées à divers éléments de votre PDF pour fournir plus de contexte.
+
+**Quels sont les avantages d’utiliser Aspose.PDF ?**  
+Aspose.PDF simplifie la création, la manipulation et la conversion de PDF en mettant l'accent sur l'accessibilité et les performances.
+
+**Comment gérer les licences pour Aspose.PDF ?**  
+Vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour explorer toutes les fonctionnalités d'Aspose.PDF.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

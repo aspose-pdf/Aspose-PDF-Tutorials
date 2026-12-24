@@ -152,16 +152,21 @@ Neste tutorial, você aprendeu a contar páginas em um documento PDF usando o As
 - Experimente modificar o código para lidar com diferentes tipos de conteúdo em seus documentos.
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.PDF para .NET?**
-   - É uma biblioteca abrangente que permite aos desenvolvedores criar, editar e manipular arquivos PDF programaticamente.
-2. **Como instalo o Aspose.PDF na minha máquina?**
-   - Você pode instalá-lo através do Gerenciador de Pacotes NuGet usando o comando `Install-Package Aspose.PDF`.
-3. **Preciso de uma licença para o Aspose.PDF?**
-   - Uma avaliação gratuita está disponível, mas para uso em produção sem limitações, você precisará comprar ou solicitar uma licença temporária.
-4. **Posso contar páginas em um documento PDF existente?**
-   - Sim, basta carregar o documento usando `Document doc = new Document("yourfile.pdf");` e então obtenha a contagem de páginas com `doc.Pages.Count`.
-5. **Quais são alguns problemas comuns ao usar o Aspose.PDF para .NET?**
-   - Problemas comuns incluem configuração incorreta de licença, incompatibilidades de versão ou erros de caminho de arquivo.
+
+**Para que é usado o Aspose.PDF para .NET?**  
+É uma biblioteca abrangente que permite aos desenvolvedores criar, editar e manipular arquivos PDF programaticamente.
+
+**Como instalo o Aspose.PDF na minha máquina?**  
+Você pode instalá-lo através do Gerenciador de Pacotes NuGet usando o comando `Install-Package Aspose.PDF`.
+
+**Preciso de uma licença para o Aspose.PDF?**  
+Uma avaliação gratuita está disponível, mas para uso em produção sem limitações, você precisará comprar ou solicitar uma licença temporária.
+
+**Posso contar páginas em um documento PDF existente?**  
+Sim, basta carregar o documento usando `Document doc = new Document("yourfile.pdf");` e então obtenha a contagem de páginas com `doc.Pages.Count`.
+
+**Quais são alguns problemas comuns ao usar o Aspose.PDF para .NET?**  
+Problemas comuns incluem configuração incorreta de licença, incompatibilidades de versão ou erros de caminho de arquivo.
 
 ## Recursos
 - **Documentação**: [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/net/)

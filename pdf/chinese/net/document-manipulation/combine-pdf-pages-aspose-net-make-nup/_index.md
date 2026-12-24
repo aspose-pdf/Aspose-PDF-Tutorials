@@ -155,20 +155,20 @@ pdfEditor.MakeNUp(inputStream, outputStream, numberOfColumns, numberOfRows, page
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.PDF for .NET？**
-   - 使用 NuGet 包管理器或 .NET CLI 命令，如设置部分所述。
+**如何安装 Aspose.PDF for .NET？**  
+使用 NuGet 包管理器或 .NET CLI 命令，如设置部分所述。
 
-2. **MakeNUp 方法有何用途？**
-   - 它根据指定的列和行将 PDF 页面重新组织为新的布局。
+**MakeNUp 方法有何用途？**  
+它根据指定的列和行将 PDF 页面重新组织为新的布局。
 
-3. **我可以使用 Aspose.PDF 动态更改页面大小吗？**
-   - 是的，通过设置 `PageSize` 代码中相应地设置参数。
+**我可以使用 Aspose.PDF 动态更改页面大小吗？**  
+是的，通过设置 `PageSize` 代码中相应地设置参数。
 
-4. **我一次可以处理的页面数量有限制吗？**
-   - 虽然没有严格的限制，但性能可能会根据系统资源和文档大小而有所不同。
+**我一次可以处理的页面数量有限制吗？**  
+虽然没有严格的限制，但性能可能会根据系统资源和文档大小而有所不同。
 
-5. **如何处理 PDF 操作过程中的错误？**
-   - 围绕文件操作实现 try-catch 块以实现强大的错误处理。
+**如何处理 PDF 操作过程中的错误？**  
+围绕文件操作实现 try-catch 块以实现强大的错误处理。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

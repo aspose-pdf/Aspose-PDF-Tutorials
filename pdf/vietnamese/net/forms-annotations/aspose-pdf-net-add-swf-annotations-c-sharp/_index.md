@@ -203,20 +203,20 @@ Bạn đã sẵn sàng nâng cao kỹ năng PDF của mình chưa? Hãy bắt đ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**  
-   Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tài liệu PDF trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tài liệu PDF trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng Aspose.PDF trên máy chủ Windows không?**  
-   Có, nó hoàn toàn tương thích với bất kỳ môi trường nào hỗ trợ .NET.
+**Tôi có thể sử dụng Aspose.PDF trên máy chủ Windows không?**  
+Có, nó hoàn toàn tương thích với bất kỳ môi trường nào hỗ trợ .NET.
 
-3. **Làm thế nào để thêm các loại chú thích khác ngoài SWF?**  
-   Khám phá `Annotations` không gian tên cho nhiều lớp chú thích như `TextAnnotation`, `LinkAnnotation`, vân vân.
+**Làm thế nào để thêm các loại chú thích khác ngoài SWF?**  
+Khám phá `Annotations` không gian tên cho nhiều lớp chú thích như `TextAnnotation`, `LinkAnnotation`, vân vân.
 
-4. **Một số vấn đề thường gặp khi thêm chú thích là gì?**  
-   Đảm bảo đường dẫn tệp và trạng thái tài liệu (đã tải, đã sửa đổi) là chính xác để tránh lỗi thời gian chạy.
+**Một số vấn đề thường gặp khi thêm chú thích là gì?**  
+Đảm bảo đường dẫn tệp và trạng thái tài liệu (đã tải, đã sửa đổi) là chính xác để tránh lỗi thời gian chạy.
 
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**  
-   Có, chúng tôi cung cấp tài liệu chi tiết và diễn đàn cộng đồng hỗ trợ để giúp bạn.
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Có, chúng tôi cung cấp tài liệu chi tiết và diễn đàn cộng đồng hỗ trợ để giúp bạn.
 
 ## Tài nguyên
 

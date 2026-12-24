@@ -172,20 +172,20 @@ Klaar om je PDF-verwerkingsvaardigheden naar een hoger niveau te tillen? Duik di
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.PDF .NET gebruikt?**
-   - Met Aspose.PDF voor .NET kunnen ontwikkelaars programmatisch PDF-bestanden maken, bewerken en converteren.
+**Waarvoor wordt Aspose.PDF .NET gebruikt?**  
+Met Aspose.PDF voor .NET kunnen ontwikkelaars programmatisch PDF-bestanden maken, bewerken en converteren.
 
-2. **Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**
-   - Optimaliseer het geheugengebruik door streams direct te sluiten en resource-intensieve bewerkingen zorgvuldig te beheren.
+**Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**  
+Optimaliseer het geheugengebruik door streams direct te sluiten en resource-intensieve bewerkingen zorgvuldig te beheren.
 
-3. **Kan ik tekst uit een specifiek gedeelte van een PDF-pagina halen?**
-   - Ja, met behulp van de `PdfExtractor` klasse samen met coördinaten gedefinieerd in `MovePosition`.
+**Kan ik tekst uit een specifiek gedeelte van een PDF-pagina halen?**  
+Ja, met behulp van de `PdfExtractor` klasse samen met coördinaten gedefinieerd in `MovePosition`.
 
-4. **Is het mogelijk om meerdere regio's tegelijk naar afbeeldingen te converteren?**
-   - Hoewel het huidige voorbeeld één regio tegelijk behandelt, kunt u door meerdere regio's heen lussen door de posities dienovereenkomstig aan te passen.
+**Is het mogelijk om meerdere regio's tegelijk naar afbeeldingen te converteren?**  
+Hoewel het huidige voorbeeld één regio tegelijk behandelt, kunt u door meerdere regio's heen lussen door de posities dienovereenkomstig aan te passen.
 
-5. **Welke afbeeldingformaten ondersteunt Aspose.PDF voor conversie?**
-   - Het ondersteunt verschillende formaten, zoals JPEG, PNG, BMP en TIFF.
+**Welke afbeeldingformaten ondersteunt Aspose.PDF voor conversie?**  
+Het ondersteunt verschillende formaten, zoals JPEG, PNG, BMP en TIFF.
 
 ## Bronnen
 

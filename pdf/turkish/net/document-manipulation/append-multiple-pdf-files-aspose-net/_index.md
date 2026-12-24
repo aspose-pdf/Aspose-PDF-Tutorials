@@ -149,16 +149,21 @@ Aspose.PDF'nin .NET kütüphanesini kullanarak birden fazla PDF dosyasını nas�
 **Sonraki Adımlar**Aspose.PDF for .NET'in diğer özelliklerini keşfedin ve bu işlevselliği daha büyük projelere veya sistemlere entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.PDF'i kullanmak için hangi .NET sürümüne ihtiyacım var?**
-   - .NET Framework 4.5 veya üzeri sürüme ihtiyacınız var.
-2. **Aynı anda üçten fazla PDF dosyası ekleyebilir miyim?**
-   - Evet, boyutunu ayarlayın `portStreams` dizilimi buna göre yapın.
-3. **Birleştirilmiş PDF'i kalıcı olarak kaydetmeden önce önizlemenin bir yolu var mı?**
-   - Aspose.PDF doğrudan bir önizleme yöntemi sağlamazken, geçici bir dosyaya çıktı alabilir ve incelemek üzere açabilirsiniz.
-4. **Şifre korumalı PDF'leri nasıl işlerim?**
-   - Kullanmak `PdfFileSecurity` sınıf ile birlikte `PdfFileEditor` Eklemeden önce dosyaların kilidini açmak için.
-5. **PDF'leri birleştirmek için Aspose.PDF'e alternatifler nelerdir?**
-   - Alternatifler arasında iTextSharp ve PdfSharp bulunur, ancak bunlar Aspose.PDF'nin sunduğu kapsamlı özelliklerden yoksun olabilir.
+
+**Aspose.PDF'i kullanmak için hangi .NET sürümüne ihtiyacım var?**  
+.NET Framework 4.5 veya üzeri sürüme ihtiyacınız var.
+
+**Aynı anda üçten fazla PDF dosyası ekleyebilir miyim?**  
+Evet, boyutunu ayarlayın `portStreams` dizilimi buna göre yapın.
+
+**Birleştirilmiş PDF'i kalıcı olarak kaydetmeden önce önizlemenin bir yolu var mı?**  
+Aspose.PDF doğrudan bir önizleme yöntemi sağlamazken, geçici bir dosyaya çıktı alabilir ve incelemek üzere açabilirsiniz.
+
+**Şifre korumalı PDF'leri nasıl işlerim?**  
+Kullanmak `PdfFileSecurity` sınıf ile birlikte `PdfFileEditor` Eklemeden önce dosyaların kilidini açmak için.
+
+**PDF'leri birleştirmek için Aspose.PDF'e alternatifler nelerdir?**  
+Alternatifler arasında iTextSharp ve PdfSharp bulunur, ancak bunlar Aspose.PDF'nin sunduğu kapsamlı özelliklerden yoksun olabilir.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

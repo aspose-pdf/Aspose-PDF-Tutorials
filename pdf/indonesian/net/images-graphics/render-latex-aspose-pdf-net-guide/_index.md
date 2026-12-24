@@ -156,20 +156,21 @@ Anda kini telah menguasai dasar-dasar merender skrip LaTeX ke dalam PDF mengguna
 **Ajakan bertindak:** Cobalah menerapkan solusi ini di proyek Anda berikutnya! Pelajari lebih lanjut dokumentasi Aspose.PDF untuk teknik yang lebih canggih: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Bagian FAQ (H2)
-1. **Bagaimana saya dapat menyesuaikan rendering LaTeX dalam PDF?**
-   - Gunakan opsi konfigurasi berbeda yang disediakan oleh `TeXFragment` untuk menyesuaikan tampilan dan perilaku skrip yang Anda render.
 
-2. **Apakah ada batasan ukuran skrip LaTeX yang dapat dirender?**
-   - Meskipun Aspose.PDF dirancang untuk efisiensi, dokumen yang terlalu besar mungkin memerlukan pengoptimalan dalam hal penggunaan memori.
+**Bagaimana saya dapat menyesuaikan rendering LaTeX dalam PDF?**  
+Gunakan opsi konfigurasi berbeda yang disediakan oleh `TeXFragment` untuk menyesuaikan tampilan dan perilaku skrip yang Anda render.
 
-3. **Bisakah saya merender beberapa skrip LaTeX dalam satu dokumen PDF?**
-   - Ya, tambahkan beberapa `TeXFragment` contoh ke halaman yang berbeda atau sama sesuai kebutuhan.
+**Apakah ada batasan ukuran skrip LaTeX yang dapat dirender?**  
+Meskipun Aspose.PDF dirancang untuk efisiensi, dokumen yang terlalu besar mungkin memerlukan pengoptimalan dalam hal penggunaan memori.
 
-4. **Apa yang harus saya lakukan jika skrip LaTeX saya tidak ditampilkan dengan benar?**
-   - Periksa perintah atau paket LaTeX yang tidak didukung dan lihat dokumentasi Aspose.PDF untuk catatan kompatibilitas.
+**Bisakah saya merender beberapa skrip LaTeX dalam satu dokumen PDF?**  
+Ya, tambahkan beberapa `TeXFragment` contoh ke halaman yang berbeda atau sama sesuai kebutuhan.
 
-5. **Dapatkah saya mengintegrasikan solusi ini dengan bahasa pemrograman atau kerangka kerja lain?**
-   - Meskipun tutorial ini berfokus pada .NET, Aspose.PDF menawarkan fungsionalitas serupa di Java, C++, dan lingkungan lainnya.
+**Apa yang harus saya lakukan jika skrip LaTeX saya tidak ditampilkan dengan benar?**  
+Periksa perintah atau paket LaTeX yang tidak didukung dan lihat dokumentasi Aspose.PDF untuk catatan kompatibilitas.
+
+**Dapatkah saya mengintegrasikan solusi ini dengan bahasa pemrograman atau kerangka kerja lain?**  
+Meskipun tutorial ini berfokus pada .NET, Aspose.PDF menawarkan fungsionalitas serupa di Java, C++, dan lingkungan lainnya.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

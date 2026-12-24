@@ -175,20 +175,20 @@ Bu öğreticiyi takip ederek, Aspose.PDF for .NET kullanarak bir PDF'yi ikili bi
 
 ## SSS Bölümü
 
-1. **Bradley algoritması nedir?**
-   - Bradley algoritması, görüntü işlemede kullanılan bir eşikleme yöntemidir ve gri tonlamalı görüntüleri ikili forma dönüştürerek, hesaplanan bir eşik değerine göre pikselleri siyah veya beyaza dönüştürerek kontrastı artırır.
+**Bradley algoritması nedir?**  
+Bradley algoritması, görüntü işlemede kullanılan bir eşikleme yöntemidir ve gri tonlamalı görüntüleri ikili forma dönüştürerek, hesaplanan bir eşik değerine göre pikselleri siyah veya beyaza dönüştürerek kontrastı artırır.
 
-2. **Birden fazla PDF sayfasını aynı anda işleyebilir miyim?**
-   - Evet, ayarlayabilirsiniz `TiffDevice.Process` Sayfa aralıklarını belirterek veya tüm belge sayfaları üzerinde yineleme yaparak birden fazla sayfayı işleme yöntemi.
+**Birden fazla PDF sayfasını aynı anda işleyebilir miyim?**  
+Evet, ayarlayabilirsiniz `TiffDevice.Process` Sayfa aralıklarını belirterek veya tüm belge sayfaları üzerinde yineleme yaparak birden fazla sayfayı işleme yöntemi.
 
-3. **TIFF görüntüleri için alternatif sıkıştırma türleri nelerdir?**
-   - LZW'nin yanı sıra JPEG ve ZIP gibi diğer popüler seçenekler de dosya boyutu ve görüntü kalitesi arasında farklı dengeler sunuyor.
+**TIFF görüntüleri için alternatif sıkıştırma türleri nelerdir?**  
+LZW'nin yanı sıra JPEG ve ZIP gibi diğer popüler seçenekler de dosya boyutu ve görüntü kalitesi arasında farklı dengeler sunuyor.
 
-4. **Aspose.PDF kurulumuyla ilgili sorunları nasıl giderebilirim?**
-   - .NET ortamınızın doğru şekilde ayarlandığından ve Aspose.PDF'nin en son sürümünün yüklü olduğundan emin olun. Herhangi bir uyumluluk sorunu veya eksik bağımlılık olup olmadığını kontrol edin.
+**Aspose.PDF kurulumuyla ilgili sorunları nasıl giderebilirim?**  
+.NET ortamınızın doğru şekilde ayarlandığından ve Aspose.PDF'nin en son sürümünün yüklü olduğundan emin olun. Herhangi bir uyumluluk sorunu veya eksik bağımlılık olup olmadığını kontrol edin.
 
-5. **İkilileştirilmiş görsellerin yaygın kullanım durumları nelerdir?**
-   - İkilileştirilmiş görüntüler, basitlikleri ve düşük veri boyutları nedeniyle OCR, görüntü analizi, makine öğrenimi ön işleme ve dijital arşivlemede kullanılır.
+**İkilileştirilmiş görsellerin yaygın kullanım durumları nelerdir?**  
+İkilileştirilmiş görüntüler, basitlikleri ve düşük veri boyutları nedeniyle OCR, görüntü analizi, makine öğrenimi ön işleme ve dijital arşivlemede kullanılır.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

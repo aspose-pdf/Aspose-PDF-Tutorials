@@ -178,5 +178,6 @@ Sie haben gelernt, wie Sie PDFs mit Aspose.PDF in .NET in Bilder konvertieren un
 Die nächsten Schritte könnten das Erkunden zusätzlicher Funktionen von Aspose.PDF umfassen, wie etwa das Bearbeiten von PDF-Inhalten oder das Zusammenführen mehrerer Dokumente.
 
 ## FAQ-Bereich
-1. **Kann ich alle Seiten einer PDF-Datei in Bilder umwandeln?**
-   Ja, durchlaufen Sie jede Seite und wenden Sie den Konvertierungsprozess an, um Bilder von jeder Seite zu extrahieren.
+
+**Kann ich alle Seiten einer PDF-Datei in Bilder umwandeln?**  
+Ja, durchlaufen Sie jede Seite und wenden Sie den Konvertierungsprozess an, um Bilder von jeder Seite zu extrahieren.

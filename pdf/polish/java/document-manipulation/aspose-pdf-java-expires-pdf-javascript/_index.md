@@ -108,16 +108,22 @@ Stosowanie najlepszych praktyk zarządzania pamięcią Java pomoże utrzymać op
 W tym samouczku przyjrzeliśmy się sposobowi dodawania daty wygaśnięcia do plików PDF za pomocą Aspose.PDF dla Java. Ta funkcja jest niezbędna do zarządzania ważnością dokumentu w różnych kontekstach zawodowych. 
 Aby jeszcze bardziej rozwinąć swoje umiejętności, rozważ eksplorację dodatkowych funkcji Aspose.PDF, takich jak podpisy cyfrowe lub możliwości wypełniania formularzy. Zachęcamy do eksperymentowania z tymi funkcjami i integrowania ich ze swoimi projektami.
 ## Sekcja FAQ
-1. **Jaki jest cel ustawiania daty wygaśnięcia w pliku PDF?**
-   - Aby kontrolować ważność dokumentu i zapewnić, że będzie on wykorzystywany wyłącznie w określonych ramach czasowych.
-2. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje.
-3. **Jak radzić sobie z błędami JavaScript w pliku PDF?**
-   - Sprawdź składnię skryptu i przetestuj go dokładnie przed osadzeniem w pliku PDF.
-4. **Czy można ustawić różne daty wygaśnięcia dla wielu dokumentów?**
-   - Oczywiście. Dostosuj logikę JavaScript dla każdego dokumentu według potrzeb.
-5. **Co zrobić, jeśli moja organizacja wymaga licencji długoterminowej?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby zbadać opcje licencjonowania odpowiednie do potrzeb biznesowych.
+
+**Jaki jest cel ustawiania daty wygaśnięcia w pliku PDF?**  
+Aby kontrolować ważność dokumentu i zapewnić, że będzie on wykorzystywany wyłącznie w określonych ramach czasowych.
+
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje.
+
+**Jak radzić sobie z błędami JavaScript w pliku PDF?**  
+Sprawdź składnię skryptu i przetestuj go dokładnie przed osadzeniem w pliku PDF.
+
+**Czy można ustawić różne daty wygaśnięcia dla wielu dokumentów?**  
+Oczywiście. Dostosuj logikę JavaScript dla każdego dokumentu według potrzeb.
+
+**Co zrobić, jeśli moja organizacja wymaga licencji długoterminowej?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby zbadać opcje licencjonowania odpowiednie do potrzeb biznesowych.
+
 ## Zasoby
 - **Dokumentacja**:Zanurz się głębiej w możliwościach Aspose.PDF na [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/).
 - **Pobierać**:Pobierz najnowszą wersję Aspose.PDF z [Tutaj](https://releases.aspose.com/pdf/java/).

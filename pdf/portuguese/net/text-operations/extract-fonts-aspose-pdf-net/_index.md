@@ -120,16 +120,21 @@ Extrair fontes de PDFs usando o Aspose.PDF para .NET é um recurso poderoso que 
 **Chamada para ação**: Experimente implementar a extração de fontes em seu próximo projeto e veja a facilidade e eficiência que isso traz!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF?**
-   - Uma biblioteca versátil para manipulação de PDF em aplicativos .NET, oferecendo uma ampla gama de recursos, incluindo extração de fontes.
-2. **Como lidar com erros durante a extração de fontes?**
-   - Certifique-se de que o caminho do documento esteja correto e verifique se há exceções geradas pelo `Document` construtor ou métodos.
-3. **Posso extrair fontes de PDFs criptografados?**
-   - Sim, mas primeiro você precisará descriptografar o documento usando os recursos de descriptografia do Aspose.PDF.
-4. **É possível trabalhar somente com fontes incorporadas?**
-   - Embora este tutorial se concentre na extração de todas as fontes, o Aspose.PDF permite a filtragem de tipos de fontes específicos por meio de configurações adicionais.
-5. **Como integro o Aspose.PDF com outros sistemas?**
-   - Explore as APIs do Aspose.PDF e considere usar seus conectores ou API REST para integração com serviços de nuvem.
+
+**O que é Aspose.PDF?**  
+Uma biblioteca versátil para manipulação de PDF em aplicativos .NET, oferecendo uma ampla gama de recursos, incluindo extração de fontes.
+
+**Como lidar com erros durante a extração de fontes?**  
+Certifique-se de que o caminho do documento esteja correto e verifique se há exceções geradas pelo `Document` construtor ou métodos.
+
+**Posso extrair fontes de PDFs criptografados?**  
+Sim, mas primeiro você precisará descriptografar o documento usando os recursos de descriptografia do Aspose.PDF.
+
+**É possível trabalhar somente com fontes incorporadas?**  
+Embora este tutorial se concentre na extração de todas as fontes, o Aspose.PDF permite a filtragem de tipos de fontes específicos por meio de configurações adicionais.
+
+**Como integro o Aspose.PDF com outros sistemas?**  
+Explore as APIs do Aspose.PDF e considere usar seus conectores ou API REST para integração com serviços de nuvem.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

@@ -151,16 +151,21 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.PDF para .NET para añadi
 - Intente implementar estas técnicas en sus propios proyectos para ver cómo pueden mejorar los procesos de gestión de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un sello de imagen?**
-   - Un sello de imagen es un elemento gráfico que se agrega a los archivos PDF y que a menudo se utiliza para logotipos o marcas de agua.
-2. **¿Puedo agregar varios sellos en la misma página?**
-   - Sí, puedes repetir el proceso de agregar `ImageStamp` objetos a cualquier número de páginas.
-3. **¿Cómo giro un sello de imagen?**
-   - Utilice el `Rotate` propiedad para establecer diferentes ángulos, como 90, 180 o 270 grados.
-4. **¿Es posible ajustar la opacidad del sello?**
-   - Por supuesto. El `Opacity` La propiedad varía de 0 (completamente transparente) a 1 (completamente opaco).
-5. **¿Dónde puedo obtener la biblioteca Aspose.PDF?**
-   - Descárguelo a través de NuGet como se describió anteriormente o visite [Página de descarga de Aspose](https://releases.aspose.com/pdf/net/).
+
+**¿Qué es un sello de imagen?**  
+Un sello de imagen es un elemento gráfico que se agrega a los archivos PDF y que a menudo se utiliza para logotipos o marcas de agua.
+
+**¿Puedo agregar varios sellos en la misma página?**  
+Sí, puedes repetir el proceso de agregar `ImageStamp` objetos a cualquier número de páginas.
+
+**¿Cómo giro un sello de imagen?**  
+Utilice el `Rotate` propiedad para establecer diferentes ángulos, como 90, 180 o 270 grados.
+
+**¿Es posible ajustar la opacidad del sello?**  
+Por supuesto. El `Opacity` La propiedad varía de 0 (completamente transparente) a 1 (completamente opaco).
+
+**¿Dónde puedo obtener la biblioteca Aspose.PDF?**  
+Descárguelo a través de NuGet como se describió anteriormente o visite [Página de descarga de Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

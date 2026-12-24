@@ -186,16 +186,21 @@ Tout au long de ce tutoriel, nous avons exploré comment créer et personnaliser
 Pourquoi ne pas essayer ? Améliorez vos PDF dès aujourd'hui avec des tableaux personnalisés grâce à Aspose.PDF pour Java !
 
 ## Section FAQ
-1. **À quoi sert Aspose.PDF pour Java ?**
-   - C'est une bibliothèque utilisée pour créer, modifier et manipuler des fichiers PDF dans des applications Java.
-2. **Comment ajouter plusieurs colonnes à mon tableau en PDF ?**
-   - Définissez les largeurs souhaitées sous forme de tableau de chaînes et utilisez `setColumnWidths()` méthode sur votre objet Table.
-3. **Puis-je ajuster l'épaisseur de la bordure d'un tableau dans Aspose.PDF pour Java ?**
-   - Oui, vous pouvez personnaliser l'épaisseur de la bordure à l'aide du `BorderInfo` classe lors de la définition des frontières.
-4. **Que se passe-t-il si mon document contient de nombreux tableaux ? Les performances seront-elles un problème ?**
-   - Les performances peuvent être optimisées en suivant les meilleures pratiques telles qu’une gestion efficace de la mémoire et une utilisation des flux.
-5. **Comment obtenir de l'aide si je rencontre des problèmes avec Aspose.PDF pour Java ?**
-   - Utilisez le forum communautaire ou contactez le support Aspose via leurs canaux officiels.
+
+**À quoi sert Aspose.PDF pour Java ?**  
+C'est une bibliothèque utilisée pour créer, modifier et manipuler des fichiers PDF dans des applications Java.
+
+**Comment ajouter plusieurs colonnes à mon tableau en PDF ?**  
+Définissez les largeurs souhaitées sous forme de tableau de chaînes et utilisez `setColumnWidths()` méthode sur votre objet Table.
+
+**Puis-je ajuster l'épaisseur de la bordure d'un tableau dans Aspose.PDF pour Java ?**  
+Oui, vous pouvez personnaliser l'épaisseur de la bordure à l'aide du `BorderInfo` classe lors de la définition des frontières.
+
+**Que se passe-t-il si mon document contient de nombreux tableaux ? Les performances seront-elles un problème ?**  
+Les performances peuvent être optimisées en suivant les meilleures pratiques telles qu’une gestion efficace de la mémoire et une utilisation des flux.
+
+**Comment obtenir de l'aide si je rencontre des problèmes avec Aspose.PDF pour Java ?**  
+Utilisez le forum communautaire ou contactez le support Aspose via leurs canaux officiels.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/java/)

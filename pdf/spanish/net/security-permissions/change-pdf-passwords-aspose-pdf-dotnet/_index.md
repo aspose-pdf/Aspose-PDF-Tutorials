@@ -128,16 +128,20 @@ fileSecurity.Save("YOUR_OUTPUT_DIRECTORY/ChangeFilePassword_out.pdf");
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si olvido la contraseña del propietario?**
-   - Para recuperar una contraseña de propietario olvidada generalmente es necesario acceder al documento original o utilizar herramientas de recuperación de terceros.
-2. **¿Puede Aspose.PDF manejar archivos PDF encriptados?**
-   - Sí, puede abrir y modificar archivos PDF cifrados siempre que tenga las contraseñas necesarias.
-3. **¿Es este método adecuado para el procesamiento masivo de documentos?**
-   - ¡Por supuesto! Considere integrar este código en un proceso por lotes para varios archivos.
-4. **¿Cómo se compara Aspose.PDF con otras bibliotecas PDF en .NET?**
-   - Aspose.PDF ofrece amplias funciones y un soporte sólido, lo que lo convierte en la opción preferida para aplicaciones de nivel empresarial.
-5. **¿Puedo utilizar Aspose.PDF en plataformas que no sean .NET?**
-   - Si bien este tutorial se centra en .NET, Aspose también proporciona SDK para Java, C++ y otros lenguajes.
+**¿Qué pasa si olvido la contraseña del propietario?**  
+Para recuperar una contraseña de propietario olvidada generalmente es necesario acceder al documento original o utilizar herramientas de recuperación de terceros.
+
+**¿Puede Aspose.PDF manejar archivos PDF encriptados?**  
+Sí, puede abrir y modificar archivos PDF cifrados siempre que tenga las contraseñas necesarias.
+
+**¿Es este método adecuado para el procesamiento masivo de documentos?**  
+¡Por supuesto! Considere integrar este código en un proceso por lotes para varios archivos.
+
+**¿Cómo se compara Aspose.PDF con otras bibliotecas PDF en .NET?**  
+Aspose.PDF ofrece amplias funciones y un soporte sólido, lo que lo convierte en la opción preferida para aplicaciones de nivel empresarial.
+
+**¿Puedo utilizar Aspose.PDF en plataformas que no sean .NET?**  
+Si bien este tutorial se centra en .NET, Aspose también proporciona SDK para Java, C++ y otros lenguajes.
 
 ## Recursos
 

@@ -162,16 +162,21 @@ class Program
 **准备好迎接挑战了吗？试试这些技巧，看看它们如何简化你的 PDF 管理流程！**
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for .NET？**
-   - 一个提供在 .NET 应用程序中创建、编辑和转换 PDF 文件的全面功能的库。
-2. **我可以在不修改原始文档外观的情况下更新注释吗？**
-   - 是的，您可以有选择地修改注释属性，而无需改变文档的整体外观。
-3. **可以使用 Aspose.PDF 更新哪些类型的注释？**
-   - 可以通过编程方式操作各种注释类型，例如 FreeTextAnnotation 和 HighlightAnnotation。
-4. **是否可以在跨平台 .NET 应用程序中使用 Aspose.PDF？**
-   - 当然！Aspose.PDF 支持 .NET Core，允许在 Windows、macOS 和 Linux 等不同操作系统上使用。
-5. **使用 Aspose.PDF 更新注释时如何处理错误？**
-   - 通过在注释更新期间捕获异常来实现错误处理，以确保应用程序行为的稳健。
+
+**什么是 Aspose.PDF for .NET？**  
+一个提供在 .NET 应用程序中创建、编辑和转换 PDF 文件的全面功能的库。
+
+**我可以在不修改原始文档外观的情况下更新注释吗？**  
+是的，您可以有选择地修改注释属性，而无需改变文档的整体外观。
+
+**可以使用 Aspose.PDF 更新哪些类型的注释？**  
+可以通过编程方式操作各种注释类型，例如 FreeTextAnnotation 和 HighlightAnnotation。
+
+**是否可以在跨平台 .NET 应用程序中使用 Aspose.PDF？**  
+当然！Aspose.PDF 支持 .NET Core，允许在 Windows、macOS 和 Linux 等不同操作系统上使用。
+
+**使用 Aspose.PDF 更新注释时如何处理错误？**  
+通过在注释更新期间捕获异常来实现错误处理，以确保应用程序行为的稳健。
 
 ## 资源
 - **文档**： [Aspose.PDF for .NET 文档](https://reference.aspose.com/pdf/net/)

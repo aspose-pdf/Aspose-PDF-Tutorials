@@ -132,16 +132,20 @@ foreach (Field field in pdf.Form.Fields)
 
 ## 常見問題部分
 
-1. **檢查 PDF 中必填欄位的目的是什麼？**
-   - 確保在提交表格之前提供所有必要的資訊。
-2. **我可以將 Aspose.PDF 與任何 .NET 版本一起使用嗎？**
-   - 是的，它支援多個版本，包括 .NET Framework 和 .NET Core/5+。
-3. **如何處理載入 PDF 文件時的錯誤？**
-   - 使用 try-catch 區塊來優雅地管理檔案操作期間的異常。
-4. **可檢查的欄位數量有限制嗎？**
-   - 不，您可以檢查 PDF 表單中存在的盡可能多的欄位。
-5. **在哪裡可以找到更多使用 Aspose.PDF for .NET 的範例？**
-   - 探索 [官方文檔](https://reference.aspose.com/pdf/net/) 以獲得全面的指南和範例。
+**檢查 PDF 中必填欄位的目的是什麼？**  
+確保在提交表格之前提供所有必要的資訊。
+
+**我可以將 Aspose.PDF 與任何 .NET 版本一起使用嗎？**  
+是的，它支援多個版本，包括 .NET Framework 和 .NET Core/5+。
+
+**如何處理載入 PDF 文件時的錯誤？**  
+使用 try-catch 區塊來優雅地管理檔案操作期間的異常。
+
+**可檢查的欄位數量有限制嗎？**  
+不，您可以檢查 PDF 表單中存在的盡可能多的欄位。
+
+**在哪裡可以找到更多使用 Aspose.PDF for .NET 的範例？**  
+探索 [官方文檔](https://reference.aspose.com/pdf/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件**：https://reference.aspose.com/pdf/net/

@@ -143,20 +143,21 @@ Você aprendeu com sucesso a recortar uma região de uma página PDF e convertê
 **Chamada para ação:** Experimente implementar essas técnicas em seus projetos para otimizar seus processos de gerenciamento de documentos!
 
 ## Seção de perguntas frequentes
-1. **Quais são os benefícios de usar o Aspose.PDF para .NET?**
-   - Ele fornece recursos robustos de manipulação de PDF, incluindo conversão, edição e renderização.
 
-2. **Como posso lidar com documentos maiores de forma eficiente com o Aspose.PDF?**
-   - Considere processar em blocos ou lotes para gerenciar o uso de memória de forma eficaz.
+**Quais são os benefícios de usar o Aspose.PDF para .NET?**  
+Ele fornece recursos robustos de manipulação de PDF, incluindo conversão, edição e renderização.
 
-3. **Posso ajustar a resolução das imagens geradas a partir de um PDF?**
-   - Sim, use o `Resolution` classe para especificar as configurações de qualidade de imagem desejadas.
+**Como posso lidar com documentos maiores de forma eficiente com o Aspose.PDF?**  
+Considere processar em blocos ou lotes para gerenciar o uso de memória de forma eficaz.
 
-4. **Qual é a melhor prática para gerenciar licenças com o Aspose.PDF?**
-   - Configure e valide sua licença no início do caminho de execução do seu aplicativo.
+**Posso ajustar a resolução das imagens geradas a partir de um PDF?**  
+Sim, use o `Resolution` classe para especificar as configurações de qualidade de imagem desejadas.
 
-5. **Como posso solucionar problemas ao converter PDFs em imagens?**
-   - Verifique os logs de erros, garanta os caminhos de arquivo corretos e verifique se todos os recursos estão sendo gerenciados adequadamente (por exemplo, fluxos fechados).
+**Qual é a melhor prática para gerenciar licenças com o Aspose.PDF?**  
+Configure e valide sua licença no início do caminho de execução do seu aplicativo.
+
+**Como posso solucionar problemas ao converter PDFs em imagens?**  
+Verifique os logs de erros, garanta os caminhos de arquivo corretos e verifique se todos os recursos estão sendo gerenciados adequadamente (por exemplo, fluxos fechados).
 
 ## Recursos
 Para mais exploração e suporte:

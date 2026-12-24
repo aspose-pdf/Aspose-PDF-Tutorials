@@ -170,20 +170,20 @@ Siap untuk menerapkan keterampilan baru Anda? Terapkan solusi ini pada proyek An
 
 ## Bagian FAQ
 
-1. **Apa tujuan utama pengaturan izin PDF?**
-   Menetapkan izin PDF membantu mengontrol tindakan pengguna, melindungi integritas dan kerahasiaan dokumen.
+**Apa tujuan utama pengaturan izin PDF?**  
+Menetapkan izin PDF membantu mengontrol tindakan pengguna, melindungi integritas dan kerahasiaan dokumen.
 
-2. **Bisakah saya mengatur beberapa izin sekaligus?**
-   Ya, Anda dapat mengonfigurasi berbagai izin seperti mencetak, menyalin, dan memodifikasi secara bersamaan menggunakan `DocumentPrivilege`.
+**Bisakah saya mengatur beberapa izin sekaligus?**  
+Ya, Anda dapat mengonfigurasi berbagai izin seperti mencetak, menyalin, dan memodifikasi secara bersamaan menggunakan `DocumentPrivilege`.
 
-3. **Bagaimana cara menangani kesalahan dalam pengaturan izin?**
-   Pastikan urutan metode yang benar diikuti: ikat PDF terlebih dahulu, lalu atur izin.
+**Bagaimana cara menangani kesalahan dalam pengaturan izin?**  
+Pastikan urutan metode yang benar diikuti: ikat PDF terlebih dahulu, lalu atur izin.
 
-4. **Apakah Aspose.PDF untuk .NET cocok untuk pemrosesan dokumen berskala besar?**
-   Ya, dengan teknik pengoptimalan kinerja yang tepat seperti pemrosesan batch dan manajemen memori yang efisien.
+**Apakah Aspose.PDF untuk .NET cocok untuk pemrosesan dokumen berskala besar?**  
+Ya, dengan teknik pengoptimalan kinerja yang tepat seperti pemrosesan batch dan manajemen memori yang efisien.
 
-5. **Di mana saya dapat menemukan fitur yang lebih canggih di Aspose.PDF?**
-   Lihat di sini [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) untuk panduan terperinci tentang enkripsi, penanganan formulir, dan fungsi lanjutan lainnya.
+**Di mana saya dapat menemukan fitur yang lebih canggih di Aspose.PDF?**  
+Lihat di sini [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) untuk panduan terperinci tentang enkripsi, penanganan formulir, dan fungsi lanjutan lainnya.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

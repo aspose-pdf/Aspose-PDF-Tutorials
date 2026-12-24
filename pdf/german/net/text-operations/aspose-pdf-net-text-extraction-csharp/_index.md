@@ -154,20 +154,20 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.PDF für .NET effizi
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, mithilfe von .NET Daten aus PDF-Dateien zu erstellen, zu ändern und zu extrahieren.
+**Was ist Aspose.PDF für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, mithilfe von .NET Daten aus PDF-Dateien zu erstellen, zu ändern und zu extrahieren.
 
-2. **Wie gehe ich effizient mit großen PDFs um?**
-   - Erwägen Sie, Text in kleineren Blöcken oder Seiten zu extrahieren, um die Speichernutzung zu verwalten.
+**Wie gehe ich effizient mit großen PDFs um?**  
+Erwägen Sie, Text in kleineren Blöcken oder Seiten zu extrahieren, um die Speichernutzung zu verwalten.
 
-3. **Kann Aspose.PDF mit verschlüsselten PDFs arbeiten?**
-   - Ja, aber zum Öffnen und Verarbeiten benötigen Sie das Entschlüsselungskennwort.
+**Kann Aspose.PDF mit verschlüsselten PDFs arbeiten?**  
+Ja, aber zum Öffnen und Verarbeiten benötigen Sie das Entschlüsselungskennwort.
 
-4. **Welche Probleme treten häufig bei der Verwendung von Aspose.PDF für .NET auf?**
-   - Stellen Sie sicher, dass Sie über die richtige Lizenzkonfiguration verfügen, wenn Sie bei einer Testversion auf Einschränkungen stoßen.
+**Welche Probleme treten häufig bei der Verwendung von Aspose.PDF für .NET auf?**  
+Stellen Sie sicher, dass Sie über die richtige Lizenzkonfiguration verfügen, wenn Sie bei einer Testversion auf Einschränkungen stoßen.
 
-5. **Wie verbessere ich die Extraktionsgenauigkeit?**
-   - Verwenden `TextExtractionOptions.TextFormattingMode.Pure` um die ursprüngliche Formatierung beizubehalten, was oft die Genauigkeit verbessert.
+**Wie verbessere ich die Extraktionsgenauigkeit?**  
+Verwenden `TextExtractionOptions.TextFormattingMode.Pure` um die ursprüngliche Formatierung beizubehalten, was oft die Genauigkeit verbessert.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

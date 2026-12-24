@@ -195,20 +195,20 @@ Siap untuk menerapkan pengetahuan ini? Cobalah membuat PDF interaktif Anda sendi
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menambahkan lebih dari tiga opsi di bidang tombol radio?**
-   - Anda dapat menambahkan opsi sebanyak yang diperlukan dengan membuat tambahan `RadioButtonOptionField` instance dan menambahkannya ke induk `RadioButtonField`.
+**Bagaimana cara menambahkan lebih dari tiga opsi di bidang tombol radio?**  
+Anda dapat menambahkan opsi sebanyak yang diperlukan dengan membuat tambahan `RadioButtonOptionField` instance dan menambahkannya ke induk `RadioButtonField`.
 
-2. **Bisakah saya mengubah tampilan tombol radio?**
-   - Ya, Anda dapat menyesuaikan warna dan lebar batas menggunakan properti seperti `Characteristics.Border`.
+**Bisakah saya mengubah tampilan tombol radio?**  
+Ya, Anda dapat menyesuaikan warna dan lebar batas menggunakan properti seperti `Characteristics.Border`.
 
-3. **Apakah Aspose.PDF gratis untuk digunakan?**
-   - Versi uji coba tersedia untuk tujuan evaluasi, tetapi lisensi harus dibeli untuk fungsionalitas penuh.
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Versi uji coba tersedia untuk tujuan evaluasi, tetapi lisensi harus dibeli untuk fungsionalitas penuh.
 
-4. **Dapatkah saya mengintegrasikan Aspose.PDF dengan pustaka .NET lainnya?**
-   - Tentu saja! Aspose.PDF bekerja dengan lancar dengan banyak pustaka .NET yang populer.
+**Dapatkah saya mengintegrasikan Aspose.PDF dengan pustaka .NET lainnya?**  
+Tentu saja! Aspose.PDF bekerja dengan lancar dengan banyak pustaka .NET yang populer.
 
-5. **Bagaimana jika kolom formulir PDF saya tidak ditampilkan dengan benar?**
-   - Periksa koordinat dan dimensi bidang tombol radio Anda untuk memastikannya sesuai dengan batas halaman.
+**Bagaimana jika kolom formulir PDF saya tidak ditampilkan dengan benar?**  
+Periksa koordinat dan dimensi bidang tombol radio Anda untuk memastikannya sesuai dengan batas halaman.
 
 ## Sumber daya
 

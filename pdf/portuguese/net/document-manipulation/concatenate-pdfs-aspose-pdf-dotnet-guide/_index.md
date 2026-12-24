@@ -144,16 +144,20 @@ Pronto para experimentar? Implemente esta solução hoje mesmo e sinta a facilid
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca versátil para manipular operações de PDF em aplicativos .NET, oferecendo uma ampla gama de funcionalidades, incluindo criação, manipulação e conversão de PDF.
-2. **Como lidar com arquivos PDF grandes com o Aspose.PDF?**
-   - Use o processamento em lote e gerencie recursos com eficiência para otimizar o desempenho ao lidar com arquivos grandes.
-3. **Posso concatenar apenas páginas específicas?**
-   - Sim, você pode especificar páginas específicas de documentos de origem usando o `Document.Pages` coleção.
-4. **Existe um limite para o número de PDFs que posso mesclar de uma vez?**
-   - Não há um limite rígido, mas o desempenho pode variar com base nos recursos do sistema e no tamanho dos documentos.
-5. **O que devo fazer se encontrar erros durante a concatenação?**
-   - Verifique os caminhos dos arquivos, as permissões e certifique-se de que está usando versões compatíveis do .NET para resolver problemas comuns.
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca versátil para manipular operações de PDF em aplicativos .NET, oferecendo uma ampla gama de funcionalidades, incluindo criação, manipulação e conversão de PDF.
+
+**Como lidar com arquivos PDF grandes com o Aspose.PDF?**  
+Use o processamento em lote e gerencie recursos com eficiência para otimizar o desempenho ao lidar com arquivos grandes.
+
+**Posso concatenar apenas páginas específicas?**  
+Sim, você pode especificar páginas específicas de documentos de origem usando o `Document.Pages` coleção.
+
+**Existe um limite para o número de PDFs que posso mesclar de uma vez?**  
+Não há um limite rígido, mas o desempenho pode variar com base nos recursos do sistema e no tamanho dos documentos.
+
+**O que devo fazer se encontrar erros durante a concatenação?**  
+Verifique os caminhos dos arquivos, as permissões e certifique-se de que está usando versões compatíveis do .NET para resolver problemas comuns.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

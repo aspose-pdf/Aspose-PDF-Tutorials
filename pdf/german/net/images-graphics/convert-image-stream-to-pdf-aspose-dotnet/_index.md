@@ -142,16 +142,21 @@ Erkunden Sie die Möglichkeiten noch weiter, indem Sie mit erweiterten Funktione
 **Handlungsaufforderung**: Versuchen Sie noch heute, diese Lösung zu implementieren und erschließen Sie neue Möglichkeiten für Ihre Projekte!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.PDF kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
-2. **Welche Bildformate werden unterstützt?**
-   - Gängige Formate wie JPEG, PNG und BMP werden standardmäßig unterstützt.
-3. **Wie gehe ich mit großen Bildern um?**
-   - Erwägen Sie eine Größenänderung oder den Einsatz speichereffizienter Techniken zur Verbesserung der Leistung.
-4. **Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**
-   - Es unterstützt eine große Bandbreite an .NET Framework- und Core-Versionen. Weitere Einzelheiten finden Sie in der neuesten Dokumentation.
-5. **Wo finde ich bei Bedarf Unterstützung?**
-   - Besuchen Sie die offizielle [Aspose Forum](https://forum.aspose.com/c/pdf/10) für gemeinschaftliche und professionelle Unterstützung.
+
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
+
+**Welche Bildformate werden unterstützt?**  
+Gängige Formate wie JPEG, PNG und BMP werden standardmäßig unterstützt.
+
+**Wie gehe ich mit großen Bildern um?**  
+Erwägen Sie eine Größenänderung oder den Einsatz speichereffizienter Techniken zur Verbesserung der Leistung.
+
+**Ist Aspose.PDF mit allen .NET-Versionen kompatibel?**  
+Es unterstützt eine große Bandbreite an .NET Framework- und Core-Versionen. Weitere Einzelheiten finden Sie in der neuesten Dokumentation.
+
+**Wo finde ich bei Bedarf Unterstützung?**  
+Besuchen Sie die offizielle [Aspose Forum](https://forum.aspose.com/c/pdf/10) für gemeinschaftliche und professionelle Unterstützung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

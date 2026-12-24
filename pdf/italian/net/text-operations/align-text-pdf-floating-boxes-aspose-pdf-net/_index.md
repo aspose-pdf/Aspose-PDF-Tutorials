@@ -168,20 +168,20 @@ Per esplorare ulteriormente ciò che offre Aspose.PDF, prendi in considerazione 
 
 ## Sezione FAQ
 
-1. **Posso cambiare il colore del bordo della casella mobile?**
-   - Sì, modifica il `Color` proprietà in `BorderInfo`.
+**Posso cambiare il colore del bordo della casella mobile?**  
+Sì, modifica il `Color` proprietà in `BorderInfo`.
 
-2. **Come posso allineare il testo sia a sinistra che a destra all'interno di una singola casella mobile?**
-   - Ciò richiede una gestione più avanzata del layout del testo, che va oltre le proprietà di allineamento di base.
+**Come posso allineare il testo sia a sinistra che a destra all'interno di una singola casella mobile?**  
+Ciò richiede una gestione più avanzata del layout del testo, che va oltre le proprietà di allineamento di base.
 
-3. **Cosa succede se il mio PDF è composto da più pagine?**
-   - È possibile applicare una logica simile a qualsiasi pagina facendo riferimento al suo indice in `doc.Pages`.
+**Cosa succede se il mio PDF è composto da più pagine?**  
+È possibile applicare una logica simile a qualsiasi pagina facendo riferimento al suo indice in `doc.Pages`.
 
-4. **È possibile aggiungere immagini a una casella mobile?**
-   - Assolutamente! Usa il `Image` classe all'interno della `Paragraphs` raccolta di un `FloatingBox`.
+**È possibile aggiungere immagini a una casella mobile?**  
+Assolutamente! Usa il `Image` classe all'interno della `Paragraphs` raccolta di un `FloatingBox`.
 
-5. **Come posso gestire le licenze per l'uso in produzione?**
-   - Acquista o richiedi una licenza temporanea da [Posare](https://purchase.aspose.com/temporary-license/).
+**Come posso gestire le licenze per l'uso in produzione?**  
+Acquista o richiedi una licenza temporanea da [Posare](https://purchase.aspose.com/temporary-license/).
 
 ## Risorse
 

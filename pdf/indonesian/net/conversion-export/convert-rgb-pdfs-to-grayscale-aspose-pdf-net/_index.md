@@ -122,16 +122,21 @@ Dalam tutorial ini, kami telah mempelajari cara mengonversi PDF RGB ke skala abu
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat perbedaannya!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Ini adalah pustaka yang memfasilitasi manipulasi PDF tingkat lanjut, termasuk konversi dan pengeditan.
-2. **Bagaimana cara memulai dengan Aspose.PDF?**
-   - Instal melalui NuGet Package Manager atau menggunakan .NET CLI seperti yang ditunjukkan di atas.
-3. **Dapatkah saya menggunakan fitur ini dalam pemrosesan batch?**
-   - Ya, Anda dapat mengulang beberapa berkas dan menerapkan strategi konversi yang sama.
-4. **Apakah ada biaya yang terkait dengan Aspose.PDF?**
-   - Uji coba gratis tersedia; namun, pembelian lisensi diperlukan untuk penggunaan lebih lama di luar masa uji coba.
-5. **Apa saja persyaratan sistemnya?**
-   - Lingkungan apa pun yang mendukung .NET Framework atau .NET Core dapat menggunakan Aspose.PDF.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka yang memfasilitasi manipulasi PDF tingkat lanjut, termasuk konversi dan pengeditan.
+
+**Bagaimana cara memulai dengan Aspose.PDF?**  
+Instal melalui NuGet Package Manager atau menggunakan .NET CLI seperti yang ditunjukkan di atas.
+
+**Dapatkah saya menggunakan fitur ini dalam pemrosesan batch?**  
+Ya, Anda dapat mengulang beberapa berkas dan menerapkan strategi konversi yang sama.
+
+**Apakah ada biaya yang terkait dengan Aspose.PDF?**  
+Uji coba gratis tersedia; namun, pembelian lisensi diperlukan untuk penggunaan lebih lama di luar masa uji coba.
+
+**Apa saja persyaratan sistemnya?**  
+Lingkungan apa pun yang mendukung .NET Framework atau .NET Core dapat menggunakan Aspose.PDF.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

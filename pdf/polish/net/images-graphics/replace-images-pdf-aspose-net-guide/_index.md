@@ -120,16 +120,21 @@ Teraz wiesz, jak zastępować obrazy w pliku PDF za pomocą Aspose.PDF dla .NET.
 Gotowy, aby przenieść to na wyższy poziom? Spróbuj wdrożyć te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF for .NET?**
-   - Jest to kompleksowa biblioteka umożliwiająca programowe tworzenie i modyfikowanie plików PDF.
-2. **Czy mogę zastąpić obrazy na dowolnej stronie pliku PDF?**
-   - Tak, możesz zastąpić obrazy na dowolnej wskazanej stronie, używając prawidłowego indeksu.
-3. **Jak poradzić sobie z wieloma zamianami obrazów w jednym dokumencie?**
-   - Przejrzyj zasoby każdej strony i w razie potrzeby zastosuj zamienniki.
-4. **Co się stanie, jeśli obraz zastępczy będzie większy od oryginału?**
-   - Biblioteka obsługuje skalowanie, ale w celu uzyskania optymalnych rezultatów może być konieczna zmiana ustawień układu.
-5. **Czy istnieją jakieś ograniczenia co do formatów obrazów, których mogę używać w Aspose.PDF?**
-   - Obsługiwane formaty obejmują między innymi JPEG, PNG, BMP i GIF.
+
+**Do czego służy Aspose.PDF for .NET?**  
+Jest to kompleksowa biblioteka umożliwiająca programowe tworzenie i modyfikowanie plików PDF.
+
+**Czy mogę zastąpić obrazy na dowolnej stronie pliku PDF?**  
+Tak, możesz zastąpić obrazy na dowolnej wskazanej stronie, używając prawidłowego indeksu.
+
+**Jak poradzić sobie z wieloma zamianami obrazów w jednym dokumencie?**  
+Przejrzyj zasoby każdej strony i w razie potrzeby zastosuj zamienniki.
+
+**Co się stanie, jeśli obraz zastępczy będzie większy od oryginału?**  
+Biblioteka obsługuje skalowanie, ale w celu uzyskania optymalnych rezultatów może być konieczna zmiana ustawień układu.
+
+**Czy istnieją jakieś ograniczenia co do formatów obrazów, których mogę używać w Aspose.PDF?**  
+Obsługiwane formaty obejmują między innymi JPEG, PNG, BMP i GIF.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF .NET Dokumentacja](https://reference.aspose.com/pdf/net/)

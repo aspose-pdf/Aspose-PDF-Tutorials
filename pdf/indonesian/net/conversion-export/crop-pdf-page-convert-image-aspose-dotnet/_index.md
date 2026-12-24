@@ -143,20 +143,21 @@ Anda telah berhasil mempelajari cara memotong bagian halaman PDF dan mengubahnya
 **Ajakan Bertindak:** Cobalah menerapkan teknik ini dalam proyek Anda untuk menyederhanakan proses manajemen dokumen Anda!
 
 ## Bagian FAQ
-1. **Apa keuntungan menggunakan Aspose.PDF untuk .NET?**
-   - Aplikasi ini menyediakan kemampuan manipulasi PDF yang kuat, termasuk konversi, pengeditan, dan rendering.
 
-2. **Bagaimana saya dapat menangani dokumen yang lebih besar secara efisien dengan Aspose.PDF?**
-   - Pertimbangkan pemrosesan dalam potongan atau batch untuk mengelola penggunaan memori secara efektif.
+**Apa keuntungan menggunakan Aspose.PDF untuk .NET?**  
+Aplikasi ini menyediakan kemampuan manipulasi PDF yang kuat, termasuk konversi, pengeditan, dan rendering.
 
-3. **Bisakah saya menyesuaikan resolusi gambar yang dihasilkan dari PDF?**
-   - Ya, gunakan `Resolution` kelas untuk menentukan pengaturan kualitas gambar yang Anda inginkan.
+**Bagaimana saya dapat menangani dokumen yang lebih besar secara efisien dengan Aspose.PDF?**  
+Pertimbangkan pemrosesan dalam potongan atau batch untuk mengelola penggunaan memori secara efektif.
 
-4. **Apa praktik terbaik untuk mengelola lisensi dengan Aspose.PDF?**
-   - Siapkan dan validasi lisensi Anda di awal jalur eksekusi aplikasi Anda.
+**Bisakah saya menyesuaikan resolusi gambar yang dihasilkan dari PDF?**  
+Ya, gunakan `Resolution` kelas untuk menentukan pengaturan kualitas gambar yang Anda inginkan.
 
-5. **Bagaimana cara memecahkan masalah saat mengonversi PDF ke gambar?**
-   - Periksa log kesalahan, pastikan jalur berkas yang benar, dan verifikasi bahwa semua sumber daya dikelola dengan tepat (misalnya, aliran ditutup).
+**Apa praktik terbaik untuk mengelola lisensi dengan Aspose.PDF?**  
+Siapkan dan validasi lisensi Anda di awal jalur eksekusi aplikasi Anda.
+
+**Bagaimana cara memecahkan masalah saat mengonversi PDF ke gambar?**  
+Periksa log kesalahan, pastikan jalur berkas yang benar, dan verifikasi bahwa semua sumber daya dikelola dengan tepat (misalnya, aliran ditutup).
 
 ## Sumber daya
 Untuk eksplorasi dan dukungan lebih lanjut:

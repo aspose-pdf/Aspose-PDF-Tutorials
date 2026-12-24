@@ -151,13 +151,18 @@ Explorez des fonctionnalités avancées comme la fusion de PDF ou l'ajout d'anno
 Mettez en œuvre ces techniques dans un projet réel en téléchargeant Aspose.PDF pour .NET dès aujourd’hui et bénéficiez d’une efficacité accrue dans la gestion des documents.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque pour créer, manipuler et convertir des fichiers PDF dans des applications .NET.
-2. **Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des méthodes économes en mémoire comme `Dispose()` pour libérer des ressources après le traitement.
-3. **Les expressions régulières peuvent-elles être utilisées pour des modèles de texte complexes dans les fichiers PDF ?**
-   - Oui, Aspose.PDF prend en charge le remplacement de texte basé sur des expressions régulières pour les structures de texte complexes.
-4. **Quelles sont les options de licence pour Aspose.PDF ?**
-   - Commencez par un essai gratuit et optez plus tard pour des licences temporaires ou permanentes en fonction de vos besoins.
-5. **Où puis-je trouver plus de ressources sur Aspose.PDF ?**
-   - Visitez le [Documentation Aspose.PDF](https://docs.aspose.com/pdf/net/) pour des guides et des tutoriels complets.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque pour créer, manipuler et convertir des fichiers PDF dans des applications .NET.
+
+**Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des méthodes économes en mémoire comme `Dispose()` pour libérer des ressources après le traitement.
+
+**Les expressions régulières peuvent-elles être utilisées pour des modèles de texte complexes dans les fichiers PDF ?**  
+Oui, Aspose.PDF prend en charge le remplacement de texte basé sur des expressions régulières pour les structures de texte complexes.
+
+**Quelles sont les options de licence pour Aspose.PDF ?**  
+Commencez par un essai gratuit et optez plus tard pour des licences temporaires ou permanentes en fonction de vos besoins.
+
+**Où puis-je trouver plus de ressources sur Aspose.PDF ?**  
+Visitez le [Documentation Aspose.PDF](https://docs.aspose.com/pdf/net/) pour des guides et des tutoriels complets.

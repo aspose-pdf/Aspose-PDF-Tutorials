@@ -125,16 +125,21 @@ Tạo tập sách PDF bằng Aspose.PDF .NET là một cách mạnh mẽ để n
 Hãy thoải mái thử áp dụng những gì bạn đã học vào một dự án hoặc chia sẻ kinh nghiệm của bạn với chúng tôi!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo và thao tác các tệp PDF trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng lâu dài sau thời gian dùng thử.
-3. **Những định dạng nào có thể chuyển đổi thành tập sách?**
-   - Bất kỳ định dạng tệp PDF chuẩn nào cũng có thể chuyển đổi thành sách nhỏ bằng Aspose.PDF.
-4. **Tôi phải xử lý các tập tin PDF lớn như thế nào?**
-   - Tối ưu hóa mã của bạn bằng cách quản lý bộ nhớ hiệu quả và cân nhắc xử lý tệp theo từng đợt.
-5. **Tôi có thể tích hợp tính năng này vào ứng dụng web không?**
-   - Có, bạn có thể sử dụng Aspose.PDF trong các ứng dụng .NET phía máy chủ để tạo các tập sách động.
+
+**Aspose.PDF .NET là gì?**  
+Một thư viện cho phép các nhà phát triển tạo và thao tác các tệp PDF trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng lâu dài sau thời gian dùng thử.
+
+**Những định dạng nào có thể chuyển đổi thành tập sách?**  
+Bất kỳ định dạng tệp PDF chuẩn nào cũng có thể chuyển đổi thành sách nhỏ bằng Aspose.PDF.
+
+**Tôi phải xử lý các tập tin PDF lớn như thế nào?**  
+Tối ưu hóa mã của bạn bằng cách quản lý bộ nhớ hiệu quả và cân nhắc xử lý tệp theo từng đợt.
+
+**Tôi có thể tích hợp tính năng này vào ứng dụng web không?**  
+Có, bạn có thể sử dụng Aspose.PDF trong các ứng dụng .NET phía máy chủ để tạo các tập sách động.
 
 ## Tài nguyên
 - **Tài liệu**: Để biết thêm thông tin chi tiết về khả năng của Aspose.PDF, hãy truy cập [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).

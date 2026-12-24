@@ -139,20 +139,21 @@ Aspose.PDF for .NET kullanarak PDF meta verilerini yönetmeyi başarıyla öğre
 - Otomatikleştirilmiş iş akışları için bulut hizmetleriyle entegrasyon olanaklarını keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF'yi projeme nasıl yüklerim?**
-   - Çözümünüze Aspose.PDF'yi eklemek için NuGet paket yöneticisini, .NET CLI'yi veya Paket Yöneticisini kullanın.
 
-2. **PDF dosyasını açmadan meta verileri güncelleyebilir miyim?**
-   - Hayır, belgeyi Aspose.PDF'yi kullanarak açmalısınız `Document` özelliklerine erişmeden önce sınıf.
+**Aspose.PDF'yi projeme nasıl yüklerim?**  
+Çözümünüze Aspose.PDF'yi eklemek için NuGet paket yöneticisini, .NET CLI'yi veya Paket Yöneticisini kullanın.
 
-3. **PDF bilgilerini ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Giriş PDF'sinin bozulmadığından ve dosya yollarının doğru şekilde belirtildiğinden emin olun.
+**PDF dosyasını açmadan meta verileri güncelleyebilir miyim?**  
+Hayır, belgeyi Aspose.PDF'yi kullanarak açmalısınız `Document` özelliklerine erişmeden önce sınıf.
 
-4. **Tek seferde işleyebileceğim belge sayısında bir sınırlama var mı?**
-   - Doğal bir sınır yoktur, ancak çok büyük gruplar veya dosya boyutlarında performans düşebilir.
+**PDF bilgilerini ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Giriş PDF'sinin bozulmadığından ve dosya yollarının doğru şekilde belirtildiğinden emin olun.
 
-5. **Aspose.PDF için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Aspose web sitesine giderek talepte bulunabilirsiniz.
+**Tek seferde işleyebileceğim belge sayısında bir sınırlama var mı?**  
+Doğal bir sınır yoktur, ancak çok büyük gruplar veya dosya boyutlarında performans düşebilir.
+
+**Aspose.PDF için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Aspose web sitesine giderek talepte bulunabilirsiniz.
 
 ## Kaynaklar
 - **Belgeleme**Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/).

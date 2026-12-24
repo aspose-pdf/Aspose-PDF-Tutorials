@@ -175,20 +175,20 @@ Pronto para experimentar? Mergulhe no código e comece a converter seus arquivos
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo MHT?**
-   - Um arquivo MHT é um formato de arquivo da web que armazena conteúdo HTML junto com todos os seus recursos associados (como imagens, scripts) em um único arquivo.
+**O que é um arquivo MHT?**  
+Um arquivo MHT é um formato de arquivo da web que armazena conteúdo HTML junto com todos os seus recursos associados (como imagens, scripts) em um único arquivo.
 
-2. **Como soluciono erros de conversão?**
-   - Verifique os caminhos corretos e certifique-se de que a biblioteca Aspose.PDF esteja instalada corretamente. Revise as mensagens de erro para obter pistas sobre o que pode estar errado.
+**Como soluciono erros de conversão?**  
+Verifique os caminhos corretos e certifique-se de que a biblioteca Aspose.PDF esteja instalada corretamente. Revise as mensagens de erro para obter pistas sobre o que pode estar errado.
 
-3. **Posso converter vários arquivos MHT de uma só vez?**
-   - Sim, você pode percorrer um diretório de arquivos MHT e aplicar o processo de conversão a cada um deles.
+**Posso converter vários arquivos MHT de uma só vez?**  
+Sim, você pode percorrer um diretório de arquivos MHT e aplicar o processo de conversão a cada um deles.
 
-4. **Existe um limite para o tamanho do arquivo ou número de páginas?**
-   - O Aspose.PDF é robusto, mas sempre teste com seu caso de uso específico para garantir que o desempenho permaneça ótimo.
+**Existe um limite para o tamanho do arquivo ou número de páginas?**  
+O Aspose.PDF é robusto, mas sempre teste com seu caso de uso específico para garantir que o desempenho permaneça ótimo.
 
-5. **Como obtenho uma licença de teste gratuita para o Aspose.PDF?**
-   - Visite o [Página de download do Aspose](https://releases.aspose.com/pdf/net/) e siga as instruções para obter uma versão de teste ou licença temporária.
+**Como obtenho uma licença de teste gratuita para o Aspose.PDF?**  
+Visite o [Página de download do Aspose](https://releases.aspose.com/pdf/net/) e siga as instruções para obter uma versão de teste ou licença temporária.
 
 ## Recursos
 

@@ -169,16 +169,21 @@ Creare e configurare PDF con tag utilizzando Aspose.PDF per Java migliora l'acce
 prossimi passi includono la sperimentazione di funzionalità più avanzate di Aspose.PDF o la sua integrazione in progetti più ampi. Esplora risorse e forum aggiuntivi per approfondire la tua conoscenza.
 
 ## Sezione FAQ
-1. **Che cosa è un PDF taggato?**
-   - Un PDF taggato include informazioni strutturate che facilitano l'accessibilità per gli screen reader.
-2. **Come posso ottenere una licenza temporanea di Aspose.PDF?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
-3. **Posso usare Aspose.PDF con altri linguaggi di programmazione?**
-   - Sì, Aspose.PDF è disponibile per .NET e C++. Consulta la documentazione per maggiori dettagli.
-4. **Quali sono i vantaggi dell'utilizzo di Aspose.PDF?**
-   - Offre solide funzionalità di manipolazione dei PDF, con particolare attenzione all'accessibilità e alla semplicità d'uso.
-5. **Come posso risolvere i problemi con Aspose.PDF in Java?**
-   - Utilizzare il [Forum Aspose](https://forum.aspose.com/c/pdf/10) per supporto e suggerimenti per la risoluzione dei problemi.
+
+**Che cosa è un PDF taggato?**  
+Un PDF taggato include informazioni strutturate che facilitano l'accessibilità per gli screen reader.
+
+**Come posso ottenere una licenza temporanea di Aspose.PDF?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
+
+**Posso usare Aspose.PDF con altri linguaggi di programmazione?**  
+Sì, Aspose.PDF è disponibile per .NET e C++. Consulta la documentazione per maggiori dettagli.
+
+**Quali sono i vantaggi dell'utilizzo di Aspose.PDF?**  
+Offre solide funzionalità di manipolazione dei PDF, con particolare attenzione all'accessibilità e alla semplicità d'uso.
+
+**Come posso risolvere i problemi con Aspose.PDF in Java?**  
+Utilizzare il [Forum Aspose](https://forum.aspose.com/c/pdf/10) per supporto e suggerimenti per la risoluzione dei problemi.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/java/)

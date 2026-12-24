@@ -140,20 +140,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man öppnar, sök
 För att utveckla dina kunskaper ytterligare, utforska den omfattande dokumentationen som finns tillgänglig på [Asposes webbplats](https://reference.aspose.com/pdf/net/) eller prova att experimentera med olika textmodifieringstekniker som passar dina specifika behov.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Du kan installera det via .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet genom att söka efter "Aspose.PDF".
 
-2. **Kan jag ändra flera sidor samtidigt?**
-   - Ja, iterera över `pdfDocument.Pages` samling och tillämpa ändringar på varje sida efter behov.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Du kan installera det via .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet genom att söka efter "Aspose.PDF".
 
-3. **Vad händer om min textändring inte fungerar?**
-   - Se till att sökfrasen matchar exakt, inklusive gemener/versaler-känslighet, och kontrollera om det finns några stavfel i din kod.
+**Kan jag ändra flera sidor samtidigt?**  
+Ja, iterera över `pdfDocument.Pages` samling och tillämpa ändringar på varje sida efter behov.
 
-4. **Hur kan jag ändra textfärg med Aspose.PDF?**
-   - Använda `TextState.ForegroundColor` för att ställa in önskad färg med hjälp av `Aspose.Pdf.Color.FromRgb()`.
+**Vad händer om min textändring inte fungerar?**  
+Se till att sökfrasen matchar exakt, inklusive gemener/versaler-känslighet, och kontrollera om det finns några stavfel i din kod.
 
-5. **Finns det en gräns för hur många PDF-filer jag kan bearbeta med Aspose.PDF?**
-   - Inga inneboende begränsningar, men bearbetning av ett stort antal filer kan kräva effektiv resurshantering och eventuellt batchbehandlingstekniker.
+**Hur kan jag ändra textfärg med Aspose.PDF?**  
+Använda `TextState.ForegroundColor` för att ställa in önskad färg med hjälp av `Aspose.Pdf.Color.FromRgb()`.
+
+**Finns det en gräns för hur många PDF-filer jag kan bearbeta med Aspose.PDF?**  
+Inga inneboende begränsningar, men bearbetning av ett stort antal filer kan kräva effektiv resurshantering och eventuellt batchbehandlingstekniker.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF för .NET-dokumentation](https://reference.aspose.com/pdf/net/)

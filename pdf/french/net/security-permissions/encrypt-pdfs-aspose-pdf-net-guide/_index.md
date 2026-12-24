@@ -158,16 +158,21 @@ Dans ce tutoriel, vous avez appris à chiffrer des fichiers PDF avec Aspose.PDF 
 Prêt à passer à l'étape suivante ? Essayez d'intégrer ces fonctionnalités à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment définir un niveau d’autorisation personnalisé sur un PDF crypté ?**
-   - Utiliser `DocumentPrivilege` pour spécifier différents niveaux d'accès, tels que l'impression ou la modification de contenu.
-2. **Puis-je crypter plusieurs PDF à la fois ?**
-   - Oui, vous pouvez parcourir les répertoires et appliquer le processus de cryptage à chaque fichier.
-3. **Que se passe-t-il si mon application plante pendant le cryptage ?**
-   - Implémentez la gestion des erreurs pour gérer les exceptions avec élégance et garantir l’intégrité des données.
-4. **Aspose.PDF prend-il en charge d’autres algorithmes de cryptage ?**
-   - Actuellement, il prend en charge le cryptage AES 256 bits pour les fichiers PDF dans les applications .NET.
-5. **Comment puis-je tester le PDF crypté sans utiliser de mot de passe ?**
-   - Utilisez un mot de passe utilisateur ou propriétaire temporaire pour vérifier que les autorisations et l’accès au contenu fonctionnent comme prévu.
+
+**Comment définir un niveau d’autorisation personnalisé sur un PDF crypté ?**  
+Utiliser `DocumentPrivilege` pour spécifier différents niveaux d'accès, tels que l'impression ou la modification de contenu.
+
+**Puis-je crypter plusieurs PDF à la fois ?**  
+Oui, vous pouvez parcourir les répertoires et appliquer le processus de cryptage à chaque fichier.
+
+**Que se passe-t-il si mon application plante pendant le cryptage ?**  
+Implémentez la gestion des erreurs pour gérer les exceptions avec élégance et garantir l’intégrité des données.
+
+**Aspose.PDF prend-il en charge d’autres algorithmes de cryptage ?**  
+Actuellement, il prend en charge le cryptage AES 256 bits pour les fichiers PDF dans les applications .NET.
+
+**Comment puis-je tester le PDF crypté sans utiliser de mot de passe ?**  
+Utilisez un mot de passe utilisateur ou propriétaire temporaire pour vérifier que les autorisations et l’accès au contenu fonctionnent comme prévu.
 
 ## Ressources
 - **Documentation**: Explorer [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

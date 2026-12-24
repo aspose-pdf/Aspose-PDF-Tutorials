@@ -131,16 +131,21 @@ In deze tutorial heb je geleerd hoe je aangepaste eigenschappen in PDF's kunt op
 Ontdek de mogelijkheden verder door deze technieken te integreren in uw bestaande projecten of te experimenteren met extra functies die Aspose.PDF biedt.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.PDF gebruiken om PDF-inhoud te bewerken?**
-   - Ja, het biedt uitgebreide hulpmiddelen voor het bewerken van tekst en andere elementen in een PDF-document.
-2. **Is er ondersteuning voor batchverwerking van PDF's?**
-   - Absoluut! U kunt het beheer van aangepaste eigenschappen in meerdere documenten efficiënt automatiseren.
-3. **Hoe verwerkt Aspose.PDF versleutelde PDF-bestanden?**
-   - Het ondersteunt bewerkingen op gecodeerde bestanden, mits u over de benodigde machtigingen of wachtwoorden beschikt.
-4. **Wat zijn enkele veelvoorkomende problemen bij het instellen van metagegevens?**
-   - Zorg ervoor dat uw eigenschapssleutels geen conflict veroorzaken met bestaande kenmerken om gegevensverlies te voorkomen.
-5. **Kan ik Aspose.PDF in een cloudomgeving gebruiken?**
-   - Ja, het is compatibel met verschillende cloudplatforms, waardoor het veelzijdig is voor moderne ontwikkelingsbehoeften.
+
+**Kan ik Aspose.PDF gebruiken om PDF-inhoud te bewerken?**  
+Ja, het biedt uitgebreide hulpmiddelen voor het bewerken van tekst en andere elementen in een PDF-document.
+
+**Is er ondersteuning voor batchverwerking van PDF's?**  
+Absoluut! U kunt het beheer van aangepaste eigenschappen in meerdere documenten efficiënt automatiseren.
+
+**Hoe verwerkt Aspose.PDF versleutelde PDF-bestanden?**  
+Het ondersteunt bewerkingen op gecodeerde bestanden, mits u over de benodigde machtigingen of wachtwoorden beschikt.
+
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van metagegevens?**  
+Zorg ervoor dat uw eigenschapssleutels geen conflict veroorzaken met bestaande kenmerken om gegevensverlies te voorkomen.
+
+**Kan ik Aspose.PDF in een cloudomgeving gebruiken?**  
+Ja, het is compatibel met verschillende cloudplatforms, waardoor het veelzijdig is voor moderne ontwikkelingsbehoeften.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

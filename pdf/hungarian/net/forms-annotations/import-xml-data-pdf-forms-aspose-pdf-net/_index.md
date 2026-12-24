@@ -132,16 +132,20 @@ Készen áll alkalmazásai fejlesztésére? Vezesse be ezt a megoldást, és né
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hibákat az XML importálás során?**
-   - Győződjön meg arról, hogy az XML-fájl szerkezete illeszkedik a PDF mezőihez, és ellenőrizze a könyvtár által generált kivételeket.
-2. **Használhatom az Aspose.PDF-et más adatformátumokhoz is?**
-   - Igen, az XML mellett különféle formátumokat is támogat, például JSON, CSV stb.
-3. **Mi van, ha az XML fájlom túl nagy?**
-   - Fontolja meg a fájl felosztását vagy a szerkezetének optimalizálását a teljesítmény javítása érdekében.
-4. **Van támogatás a különböző PDF verziókhoz?**
-   - Az Aspose.PDF számos PDF specifikációt és verziót támogat.
-5. **Módosíthatom a meglévő űrlapokat ezzel a módszerrel?**
-   - Igen, ugyanazzal a megközelítéssel kitöltheti és módosíthatja a meglévő űrlapokat.
+**Hogyan kezeljem a hibákat az XML importálás során?**  
+Győződjön meg arról, hogy az XML-fájl szerkezete illeszkedik a PDF mezőihez, és ellenőrizze a könyvtár által generált kivételeket.
+
+**Használhatom az Aspose.PDF-et más adatformátumokhoz is?**  
+Igen, az XML mellett különféle formátumokat is támogat, például JSON, CSV stb.
+
+**Mi van, ha az XML fájlom túl nagy?**  
+Fontolja meg a fájl felosztását vagy a szerkezetének optimalizálását a teljesítmény javítása érdekében.
+
+**Van támogatás a különböző PDF verziókhoz?**  
+Az Aspose.PDF számos PDF specifikációt és verziót támogat.
+
+**Módosíthatom a meglévő űrlapokat ezzel a módszerrel?**  
+Igen, ugyanazzal a megközelítéssel kitöltheti és módosíthatja a meglévő űrlapokat.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

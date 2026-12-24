@@ -92,16 +92,22 @@ Lorsque vous travaillez avec Aspose.PDF, gardez à l'esprit les performances :
 ## Conclusion
 La suppression des espaces blancs autour des pages des documents PDF à l'aide d'Aspose.PDF pour Java améliore la présentation des documents. Ce guide devrait vous aider à configurer et à implémenter cette fonctionnalité de manière fluide. Pour approfondir vos recherches, vous pouvez expérimenter d'autres fonctionnalités de la bibliothèque Aspose.PDF ou l'intégrer à des flux de travail plus importants impliquant le traitement de documents.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour Java ?**
-   - Une bibliothèque complète pour la gestion des fichiers PDF dans les applications Java, offrant des fonctionnalités telles que la création, la manipulation et la conversion.
-2. **Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des techniques efficaces en termes de mémoire et envisagez de traiter les documents par morceaux si nécessaire.
-3. **Puis-je supprimer l’espace blanc de toutes les pages à la fois ?**
-   - Oui, parcourez le `document.getPages()` collection pour appliquer une logique de découpage sur plusieurs pages.
-4. **Existe-t-il des limitations avec les essais gratuits d'Aspose.PDF ?**
-   - Les essais gratuits sont généralement limités dans le temps et peuvent inclure un filigrane sur les documents.
-5. **Comment acheter une licence pour une utilisation à long terme ?**
-   - Visitez le [Achat Aspose](https://purchase.aspose.com/buy) page pour explorer les options de licence adaptées à vos besoins.
+
+**Qu'est-ce qu'Aspose.PDF pour Java ?**  
+Une bibliothèque complète pour la gestion des fichiers PDF dans les applications Java, offrant des fonctionnalités telles que la création, la manipulation et la conversion.
+
+**Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des techniques efficaces en termes de mémoire et envisagez de traiter les documents par morceaux si nécessaire.
+
+**Puis-je supprimer l’espace blanc de toutes les pages à la fois ?**  
+Oui, parcourez le `document.getPages()` collection pour appliquer une logique de découpage sur plusieurs pages.
+
+**Existe-t-il des limitations avec les essais gratuits d'Aspose.PDF ?**  
+Les essais gratuits sont généralement limités dans le temps et peuvent inclure un filigrane sur les documents.
+
+**Comment acheter une licence pour une utilisation à long terme ?**  
+Visitez le [Achat Aspose](https://purchase.aspose.com/buy) page pour explorer les options de licence adaptées à vos besoins.
+
 ## Ressources
 - **Documentation**:Guides complets disponibles sur [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **Télécharger**:Accédez aux dernières sorties via [Téléchargements d'Aspose](https://releases.aspose.com/pdf/java/)

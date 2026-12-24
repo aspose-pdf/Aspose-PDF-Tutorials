@@ -154,20 +154,20 @@ You've now learned how to create PDFs with indented text lines using Aspose.PDF 
 
 ## FAQ Section
 
-1. **What is Aspose.PDF?**
-   - A library enabling .NET developers to create, manipulate, and convert PDF documents in their applications.
-   
-2. **How do I handle large text data efficiently with Aspose.PDF?**
-   - Consider breaking down content into manageable fragments or utilizing streaming methods for processing.
+**What is Aspose.PDF?**  
+A library enabling .NET developers to create, manipulate, and convert PDF documents in their applications.
 
-3. **Can I use this method to generate invoices automatically?**
-   - Yes, it's perfect for creating structured and readable invoices.
+**How do I handle large text data efficiently with Aspose.PDF?**  
+Consider breaking down content into manageable fragments or utilizing streaming methods for processing.
 
-4. **What are the best practices for memory management in .NET with Aspose.PDF?**
-   - Ensure proper disposal of objects using `using` statements or manual disposal methods.
+**Can I use this method to generate invoices automatically?**  
+Yes, it's perfect for creating structured and readable invoices.
 
-5. **Where can I find further documentation on Aspose.PDF features?**
-   - Visit [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
+**What are the best practices for memory management in .NET with Aspose.PDF?**  
+Ensure proper disposal of objects using `using` statements or manual disposal methods.
+
+**Where can I find further documentation on Aspose.PDF features?**  
+Visit [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
 
 ## Resources
 

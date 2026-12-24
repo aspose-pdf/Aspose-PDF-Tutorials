@@ -156,20 +156,20 @@ Parabéns! Você acabou de criar seu primeiro documento PDF com o texto "Olá, M
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF?**
-   - Uma biblioteca poderosa para criar e manipular arquivos PDF em aplicativos .NET.
+**O que é Aspose.PDF?**  
+Uma biblioteca poderosa para criar e manipular arquivos PDF em aplicativos .NET.
 
-2. **Como instalo o Aspose.PDF no meu projeto?**
-   - Use o Gerenciador de Pacotes NuGet, o .NET CLI ou o Console do Gerenciador de Pacotes, conforme descrito anteriormente.
+**Como instalo o Aspose.PDF no meu projeto?**  
+Use o Gerenciador de Pacotes NuGet, o .NET CLI ou o Console do Gerenciador de Pacotes, conforme descrito anteriormente.
 
-3. **Posso usar o Aspose.PDF sem uma licença?**
-   - Você pode começar com um teste gratuito para testar seus recursos, mas uma licença válida é necessária para uso comercial.
+**Posso usar o Aspose.PDF sem uma licença?**  
+Você pode começar com um teste gratuito para testar seus recursos, mas uma licença válida é necessária para uso comercial.
 
-4. **Onde posso encontrar exemplos mais avançados de uso do Aspose.PDF?**
-   - Visite o [documentação oficial](https://reference.aspose.com/pdf/net/) ou explore fóruns da comunidade para obter trechos de código e soluções compartilhados.
+**Onde posso encontrar exemplos mais avançados de uso do Aspose.PDF?**  
+Visite o [documentação oficial](https://reference.aspose.com/pdf/net/) ou explore fóruns da comunidade para obter trechos de código e soluções compartilhados.
 
-5. **Que tipos de operações em PDF posso realizar com o Aspose.PDF?**
-   - Além de criar documentos de texto simples, você pode manipular PDFs existentes, adicionar imagens e gráficos, gerenciar páginas e muito mais.
+**Que tipos de operações em PDF posso realizar com o Aspose.PDF?**  
+Além de criar documentos de texto simples, você pode manipular PDFs existentes, adicionar imagens e gráficos, gerenciar páginas e muito mais.
 
 ## Recursos
 

@@ -148,16 +148,21 @@ Chúng tôi đã khám phá cách kết hợp hiệu quả nhiều tài liệu P
 Bạn đã sẵn sàng thử chưa? Hãy tìm hiểu các nguồn tài nguyên của chúng tôi và bắt đầu triển khai các giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Chức năng N-Up trong Aspose.PDF là gì?**
-   N-Up cho phép bạn kết hợp nhiều trang từ nhiều tệp PDF khác nhau thành một tài liệu duy nhất, sắp xếp chúng theo định dạng lưới để sử dụng không gian hiệu quả.
-2. **Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép ngay lập tức không?**
-   Có, hãy bắt đầu với phiên bản dùng thử miễn phí để khám phá các tính năng và quyết định nhu cầu của bạn trước khi mua.
-3. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   Sử dụng FileStreams để quản lý dữ liệu theo từng phần, giảm thiểu việc sử dụng bộ nhớ trong quá trình xử lý.
-4. **Những vấn đề phổ biến nào có thể phát sinh khi ghép các tệp PDF?**
-   Đảm bảo đường dẫn tệp chính xác, các luồng được đóng đúng cách sau khi sử dụng và kiểm tra tính tương thích với các định dạng PDF mà bạn đang làm việc.
-5. **Aspose.PDF có tương thích với tất cả các nền tảng .NET không?**
-   Có, nó hỗ trợ nhiều phiên bản .NET Framework và .NET Core, giúp nó trở nên linh hoạt trên nhiều môi trường phát triển khác nhau.
+
+**Chức năng N-Up trong Aspose.PDF là gì?**  
+N-Up cho phép bạn kết hợp nhiều trang từ nhiều tệp PDF khác nhau thành một tài liệu duy nhất, sắp xếp chúng theo định dạng lưới để sử dụng không gian hiệu quả.
+
+**Tôi có thể sử dụng Aspose.PDF mà không cần mua giấy phép ngay lập tức không?**  
+Có, hãy bắt đầu với phiên bản dùng thử miễn phí để khám phá các tính năng và quyết định nhu cầu của bạn trước khi mua.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng FileStreams để quản lý dữ liệu theo từng phần, giảm thiểu việc sử dụng bộ nhớ trong quá trình xử lý.
+
+**Những vấn đề phổ biến nào có thể phát sinh khi ghép các tệp PDF?**  
+Đảm bảo đường dẫn tệp chính xác, các luồng được đóng đúng cách sau khi sử dụng và kiểm tra tính tương thích với các định dạng PDF mà bạn đang làm việc.
+
+**Aspose.PDF có tương thích với tất cả các nền tảng .NET không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET Framework và .NET Core, giúp nó trở nên linh hoạt trên nhiều môi trường phát triển khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

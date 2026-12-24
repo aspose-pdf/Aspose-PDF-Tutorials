@@ -137,16 +137,20 @@ Dieses Tutorial führt Sie durch die effiziente Identifizierung von Bildtypen in
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Optimieren Sie die Speichernutzung, indem Sie Dokumente in Blöcken verarbeiten und Objekte entsorgen, wenn sie nicht mehr benötigt werden.
-2. **Kann Aspose.PDF sowohl für .NET Framework- als auch für .NET Core-Anwendungen verwendet werden?**
-   - Ja, Aspose.PDF unterstützt beide Plattformen und bietet Flexibilität in verschiedenen Umgebungen.
-3. **Welche gängigen Bildtypen werden von Aspose.PDF erkannt?**
-   - Graustufen und RGB werden üblicherweise verarbeitet, andere Farbräume können jedoch mit zusätzlichen Konfigurationen überprüft werden.
-4. **Wie behebe ich Probleme beim Extrahieren von Bildern?**
-   - Stellen Sie sicher, dass Ihre PDF-Datei nicht beschädigt ist und dass alle erforderlichen Berechtigungen zum Lesen der Datei vorhanden sind.
-5. **Gibt es eine Möglichkeit, Bilder nach der Identifizierung zu verarbeiten?**
-   - Ja, identifizierte Bilder können mit den Bildverarbeitungsfunktionen von Aspose.PDF bearbeitet oder in andere Bildverarbeitungsbibliotheken integriert werden.
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Optimieren Sie die Speichernutzung, indem Sie Dokumente in Blöcken verarbeiten und Objekte entsorgen, wenn sie nicht mehr benötigt werden.
+
+**Kann Aspose.PDF sowohl für .NET Framework- als auch für .NET Core-Anwendungen verwendet werden?**  
+Ja, Aspose.PDF unterstützt beide Plattformen und bietet Flexibilität in verschiedenen Umgebungen.
+
+**Welche gängigen Bildtypen werden von Aspose.PDF erkannt?**  
+Graustufen und RGB werden üblicherweise verarbeitet, andere Farbräume können jedoch mit zusätzlichen Konfigurationen überprüft werden.
+
+**Wie behebe ich Probleme beim Extrahieren von Bildern?**  
+Stellen Sie sicher, dass Ihre PDF-Datei nicht beschädigt ist und dass alle erforderlichen Berechtigungen zum Lesen der Datei vorhanden sind.
+
+**Gibt es eine Möglichkeit, Bilder nach der Identifizierung zu verarbeiten?**  
+Ja, identifizierte Bilder können mit den Bildverarbeitungsfunktionen von Aspose.PDF bearbeitet oder in andere Bildverarbeitungsbibliotheken integriert werden.
 
 ## Ressourcen
 - [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

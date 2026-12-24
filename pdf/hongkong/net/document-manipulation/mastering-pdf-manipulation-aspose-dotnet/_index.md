@@ -144,16 +144,20 @@ Aspose.PDF for .NET可以整合到各種實際場景中：
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.PDF for .NET？**
-   - 使用您喜歡的套件管理器依照「設定 Aspose.PDF for .NET」部分中的設定說明進行操作。
-2. **我可以使用 Aspose.PDF 同時處理多個頁面嗎？**
-   - 是的，迭代 `doc.Pages` 將變更套用至單一文件中的多個頁面。
-3. **什麼是 XYZExplicitDestination？**
-   - 它是一種目的地，透過在 PDF 頁面上指定座標和縮放等級來實現精確導航。
-4. **免費試用版有什麼限制嗎？**
-   - 免費試用可能有使用限制，例如浮水印或功能存取時間受限。
-5. **如何處理操作 PDF 時出現的錯誤？**
-   - 在您的程式碼周圍實作 try-catch 區塊並參考 Aspose.PDF 文件來處理特定的異常。
+**如何安裝 Aspose.PDF for .NET？**  
+使用您喜歡的套件管理器依照「設定 Aspose.PDF for .NET」部分中的設定說明進行操作。
+
+**我可以使用 Aspose.PDF 同時處理多個頁面嗎？**  
+是的，迭代 `doc.Pages` 將變更套用至單一文件中的多個頁面。
+
+**什麼是 XYZExplicitDestination？**  
+它是一種目的地，透過在 PDF 頁面上指定座標和縮放等級來實現精確導航。
+
+**免費試用版有什麼限制嗎？**  
+免費試用可能有使用限制，例如浮水印或功能存取時間受限。
+
+**如何處理操作 PDF 時出現的錯誤？**  
+在您的程式碼周圍實作 try-catch 區塊並參考 Aspose.PDF 文件來處理特定的異常。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

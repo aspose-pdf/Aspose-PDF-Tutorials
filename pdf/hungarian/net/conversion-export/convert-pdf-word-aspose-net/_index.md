@@ -163,16 +163,21 @@ Ez az oktatóanyag lépésről lépésre bemutatta, hogyan konvertálhat PDF fá
 További információkért érdemes lehet mélyebben is megismerkedni az Aspose.PDF képességeivel, és integrálni ezeket a funkciókat más alkalmazásokkal vagy szolgáltatásokkal, amelyeket esetleg használ.
 
 ## GYIK szekció
-1. **Melyek az Aspose.PDF .NET-hez való használatának fő előnyei?**
-   - Széleskörű PDF-manipulációs lehetőségeket kínál, beleértve a több formátumra való konvertálást is.
-2. **Konvertálhatok jelszóval védett PDF fájlokat az Aspose.PDF segítségével?**
-   - Igen, feltéve, hogy rendelkezik a szükséges jogosultságokkal és jelszavakkal.
-3. **Hogyan kezeljem a nagy fájlokat konvertálás közben?**
-   - Használjon kötegelt vagy memóriakezelési technikákat a teljesítmény optimalizálásához.
-4. **Van támogatás a PDF fájlokon belüli képek DOCX formátumba konvertálásához?**
-   - Igen, az Aspose.PDF megőrzi a képek integritását a konverziók során.
-5. **Mi van, ha a konvertált DOC/DOCX fájlom nem őrzi meg a formázást?**
-   - Állítsa be a `DocSaveOptions` paramétereket, hogy jobban illeszkedjenek a forrásdokumentum elrendezéséhez.
+
+**Melyek az Aspose.PDF .NET-hez való használatának fő előnyei?**  
+Széleskörű PDF-manipulációs lehetőségeket kínál, beleértve a több formátumra való konvertálást is.
+
+**Konvertálhatok jelszóval védett PDF fájlokat az Aspose.PDF segítségével?**  
+Igen, feltéve, hogy rendelkezik a szükséges jogosultságokkal és jelszavakkal.
+
+**Hogyan kezeljem a nagy fájlokat konvertálás közben?**  
+Használjon kötegelt vagy memóriakezelési technikákat a teljesítmény optimalizálásához.
+
+**Van támogatás a PDF fájlokon belüli képek DOCX formátumba konvertálásához?**  
+Igen, az Aspose.PDF megőrzi a képek integritását a konverziók során.
+
+**Mi van, ha a konvertált DOC/DOCX fájlom nem őrzi meg a formázást?**  
+Állítsa be a `DocSaveOptions` paramétereket, hogy jobban illeszkedjenek a forrásdokumentum elrendezéséhez.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

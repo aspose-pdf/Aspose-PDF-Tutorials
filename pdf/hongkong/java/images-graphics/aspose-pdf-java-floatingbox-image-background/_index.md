@@ -127,20 +127,21 @@ doc.save("YOUR_OUTPUT_DIRECTORY/AddImageStampAsBackgroundInFloatingBox_out.pdf")
 準備好運用這些技能了嗎？嘗試在您的下一個專案中實施該解決方案！
 
 ## 常見問題部分
-1. **Aspose.PDF for Java 用於什麼？**
-   - 它是一個使用 Java 以程式設計方式建立、修改和呈現 PDF 檔案的函式庫。
 
-2. **我可以在沒有許可證的情況下使用 Aspose.PDF 嗎？**
-   - 是的，但是試用版有限制。考慮獲取臨時或完整許可證以獲得完整的功能。
+**Aspose.PDF for Java 用於什麼？**  
+它是一個使用 Java 以程式設計方式建立、修改和呈現 PDF 檔案的函式庫。
 
-3. **如何進一步客製化 FloatingBox 的外觀？**
-   - 探索其他屬性，例如 `setPadding` 和 `setWidth` 完善您的設計。
+**我可以在沒有許可證的情況下使用 Aspose.PDF 嗎？**  
+是的，但是試用版有限制。考慮獲取臨時或完整許可證以獲得完整的功能。
 
-4. **在 PDF 中設定影像背景時有哪些常見問題？**
-   - 不正確的檔案路徑或不支援的格式可能會導致錯誤；確保與 Aspose.PDF 相容。
+**如何進一步客製化 FloatingBox 的外觀？**  
+探索其他屬性，例如 `setPadding` 和 `setWidth` 完善您的設計。
 
-5. **在哪裡可以找到更多有關使用 Aspose.PDF for Java 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/pdf/java/) 和 [下載頁面](https://releases。aspose.com/pdf/java/).
+**在 PDF 中設定影像背景時有哪些常見問題？**  
+不正確的檔案路徑或不支援的格式可能會導致錯誤；確保與 Aspose.PDF 相容。
+
+**在哪裡可以找到更多有關使用 Aspose.PDF for Java 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/pdf/java/) 和 [下載頁面](https://releases。aspose.com/pdf/java/).
 
 ## 資源
 - **文件**： [Aspose PDF Java 參考](https://reference.aspose.com/pdf/java/)

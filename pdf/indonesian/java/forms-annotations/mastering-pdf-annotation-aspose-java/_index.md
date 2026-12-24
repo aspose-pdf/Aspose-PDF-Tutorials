@@ -151,20 +151,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membuk
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF?**
-   - Aspose.PDF untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file PDF dalam aplikasi Java.
+**Apa itu Aspose.PDF?**  
+Aspose.PDF untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file PDF dalam aplikasi Java.
 
-2. **Bagaimana cara menangani lisensi di Aspose.PDF?**
-   - Anda dapat mengajukan lisensi sementara atau membelinya melalui [portal pembelian](https://purchase.aspose.com/buy).
+**Bagaimana cara menangani lisensi di Aspose.PDF?**  
+Anda dapat mengajukan lisensi sementara atau membelinya melalui [portal pembelian](https://purchase.aspose.com/buy).
 
-3. **Bisakah saya memproses beberapa halaman sekaligus?**
-   - Ya, Anda dapat mengulangi setiap halaman dan mengakses anotasi dengan cara yang sama seperti cara kami memproses halaman pertama.
+**Bisakah saya memproses beberapa halaman sekaligus?**  
+Ya, Anda dapat mengulangi setiap halaman dan mengakses anotasi dengan cara yang sama seperti cara kami memproses halaman pertama.
 
-4. **Apakah Aspose.PDF Java sumber terbuka?**
-   - Tidak, ini adalah perpustakaan komersial dengan uji coba gratis yang tersedia untuk tujuan evaluasi.
+**Apakah Aspose.PDF Java sumber terbuka?**  
+Tidak, ini adalah perpustakaan komersial dengan uji coba gratis yang tersedia untuk tujuan evaluasi.
 
-5. **Bagaimana cara berkontribusi atau melaporkan masalah di Aspose.PDF?**
-   - Untuk dukungan dan umpan balik, kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10).
+**Bagaimana cara berkontribusi atau melaporkan masalah di Aspose.PDF?**  
+Untuk dukungan dan umpan balik, kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Sumber daya
 

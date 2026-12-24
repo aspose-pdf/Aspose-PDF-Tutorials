@@ -155,20 +155,20 @@ En este tutorial, aprendiste a configurar una licencia de Aspose.PDF mediante un
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de establecer una licencia usando una transmisión?**
-   - Permite cargar licencias directamente desde la memoria, útil en entornos restringidos.
+**¿Cuál es el propósito de establecer una licencia usando una transmisión?**  
+Permite cargar licencias directamente desde la memoria, útil en entornos restringidos.
 
-2. **¿Cómo manejo las excepciones de archivos no encontrados con Aspose.PDF?**
-   - Usar `FileNotFoundException` para capturar y registrar errores relacionados con rutas incorrectas.
+**¿Cómo manejo las excepciones de archivos no encontrados con Aspose.PDF?**  
+Usar `FileNotFoundException` para capturar y registrar errores relacionados con rutas incorrectas.
 
-3. **¿Puedo usar Aspose.PDF para Java sin una licencia?**
-   - Sí, pero funcionará en modo de evaluación con limitaciones en la funcionalidad.
+**¿Puedo usar Aspose.PDF para Java sin una licencia?**  
+Sí, pero funcionará en modo de evaluación con limitaciones en la funcionalidad.
 
-4. **¿Cuáles son los beneficios de utilizar streams para obtener licencias?**
-   - Los flujos de trabajo proporcionan flexibilidad en entornos donde el acceso directo a los archivos no es posible.
+**¿Cuáles son los beneficios de utilizar streams para obtener licencias?**  
+Los flujos de trabajo proporcionan flexibilidad en entornos donde el acceso directo a los archivos no es posible.
 
-5. **¿Cómo optimizo el rendimiento al trabajar con archivos PDF grandes?**
-   - Utilice técnicas de gestión de memoria eficientes y garantice una limpieza adecuada de los recursos.
+**¿Cómo optimizo el rendimiento al trabajar con archivos PDF grandes?**  
+Utilice técnicas de gestión de memoria eficientes y garantice una limpieza adecuada de los recursos.
 
 ## Recursos
 

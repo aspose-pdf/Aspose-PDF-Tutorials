@@ -161,20 +161,20 @@ Ya domina la creación de un documento PDF con una tabla autoajustable con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si mis columnas no se ajustan automáticamente como se espera?**
-   - Asegúrese de haber configurado `ColumnAdjustment` a `AutoFitToWindow`.
+**¿Qué pasa si mis columnas no se ajustan automáticamente como se espera?**  
+Asegúrese de haber configurado `ColumnAdjustment` a `AutoFitToWindow`.
 
-2. **¿Puedo personalizar el estilo de fuente dentro de las celdas?**
-   - Sí, usar `TextFragment` o `TextState` objetos para más opciones de estilo.
+**¿Puedo personalizar el estilo de fuente dentro de las celdas?**  
+Sí, usar `TextFragment` o `TextState` objetos para más opciones de estilo.
 
-3. **¿Existe un límite en el tamaño de la tabla con Aspose.PDF?**
-   - La biblioteca admite tablas grandes, pero el rendimiento puede variar según los recursos del sistema.
+**¿Existe un límite en el tamaño de la tabla con Aspose.PDF?**  
+La biblioteca admite tablas grandes, pero el rendimiento puede variar según los recursos del sistema.
 
-4. **¿Cómo manejo las funciones de seguridad de PDF como el cifrado?**
-   - Referirse a [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para obtener orientación sobre la implementación de funciones de seguridad.
+**¿Cómo manejo las funciones de seguridad de PDF como el cifrado?**  
+Referirse a [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para obtener orientación sobre la implementación de funciones de seguridad.
 
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para asistencia comunitaria y oficial.
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para asistencia comunitaria y oficial.
 
 ## Recursos
 

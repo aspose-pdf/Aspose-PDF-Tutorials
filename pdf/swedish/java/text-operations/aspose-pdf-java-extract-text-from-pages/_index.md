@@ -152,16 +152,20 @@ För att ytterligare förbättra dina färdigheter:
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, du kan börja med en gratis provperiod. För utökade funktioner kan du överväga att skaffa en tillfällig eller fullständig licens.
-2. **Hur hanterar jag krypterade PDF-filer?**
-   - Se till att PDF-filen inte är lösenordsskyddad, eller ange dekrypteringsuppgifter om sådana finns.
-3. **Vilka är några vanliga problem vid extrahering av text?**
-   - Vanliga problem inkluderar felaktiga sökvägar till filer och försök att extrahera från icke-textelement som bilder.
-4. **Kan Aspose.PDF fungera med andra Java-bibliotek?**
-   - Ja, det integreras bra med olika Java-ramverk och bibliotek för förbättrad funktionalitet.
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.PDF?**
-   - Besök [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java/) för omfattande guider och API-referenser.
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, du kan börja med en gratis provperiod. För utökade funktioner kan du överväga att skaffa en tillfällig eller fullständig licens.
+
+**Hur hanterar jag krypterade PDF-filer?**  
+Se till att PDF-filen inte är lösenordsskyddad, eller ange dekrypteringsuppgifter om sådana finns.
+
+**Vilka är några vanliga problem vid extrahering av text?**  
+Vanliga problem inkluderar felaktiga sökvägar till filer och försök att extrahera från icke-textelement som bilder.
+
+**Kan Aspose.PDF fungera med andra Java-bibliotek?**  
+Ja, det integreras bra med olika Java-ramverk och bibliotek för förbättrad funktionalitet.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.PDF?**  
+Besök [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF Java-referens](https://reference.aspose.com/pdf/java/)

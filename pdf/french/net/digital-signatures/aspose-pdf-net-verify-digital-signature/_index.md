@@ -126,16 +126,21 @@ Vous devriez maintenant maîtriser parfaitement la vérification des signatures 
 Dans les prochaines étapes, envisagez d’explorer davantage de fonctionnalités offertes par Aspose.PDF ou de l’intégrer à d’autres systèmes tels que des bases de données ou des solutions de stockage cloud.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Une bibliothèque complète pour le traitement des fichiers PDF dans les applications .NET.
-2. **Puis-je utiliser Aspose.PDF dans des projets commerciaux ?**
-   - Oui, vous pouvez acheter une licence pour l’utiliser à des fins commerciales.
-3. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, visitez [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien et l'aide communautaire.
-4. **Aspose.PDF peut-il gérer efficacement les fichiers PDF volumineux ?**
-   - Il est optimisé pour les performances, mais tenez compte des meilleures pratiques pour la gestion de documents très volumineux.
-5. **Comment mettre à jour Aspose.PDF dans mon projet ?**
-   - Utilisez le gestionnaire de paquets pour le mettre à jour vers la dernière version.
+
+**Qu'est-ce qu'Aspose.PDF ?**  
+Une bibliothèque complète pour le traitement des fichiers PDF dans les applications .NET.
+
+**Puis-je utiliser Aspose.PDF dans des projets commerciaux ?**  
+Oui, vous pouvez acheter une licence pour l’utiliser à des fins commerciales.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, visitez [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien et l'aide communautaire.
+
+**Aspose.PDF peut-il gérer efficacement les fichiers PDF volumineux ?**  
+Il est optimisé pour les performances, mais tenez compte des meilleures pratiques pour la gestion de documents très volumineux.
+
+**Comment mettre à jour Aspose.PDF dans mon projet ?**  
+Utilisez le gestionnaire de paquets pour le mettre à jour vers la dernière version.
 
 ## Ressources
 - [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

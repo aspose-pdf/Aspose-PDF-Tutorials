@@ -144,20 +144,21 @@ Trong hướng dẫn này, chúng tôi đã hướng dẫn các bước cần th
 - Khám phá các chức năng bổ sung của Aspose.PDF như trích xuất văn bản và hợp nhất tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để chuyển đổi nhiều hình ảnh thành một tệp PDF?**
-   - Lặp lại từng tệp hình ảnh, thêm chúng dưới dạng các trang riêng biệt vào đối tượng tài liệu, sau đó lưu lại sau khi đã thêm tất cả.
 
-2. **Tôi có thể sử dụng thư viện này cho hình ảnh có độ phân giải cao không?**
-   - Có, Aspose.PDF xử lý hiệu quả các hình ảnh có độ phân giải cao và kích thước lớn mà không làm giảm chất lượng.
+**Làm thế nào để chuyển đổi nhiều hình ảnh thành một tệp PDF?**  
+Lặp lại từng tệp hình ảnh, thêm chúng dưới dạng các trang riêng biệt vào đối tượng tài liệu, sau đó lưu lại sau khi đã thêm tất cả.
 
-3. **Có giới hạn số lượng hình ảnh trên mỗi tệp PDF không?**
-   - Không có giới hạn cứng, nhưng hãy lưu ý đến việc sử dụng bộ nhớ khi xử lý số lượng hình ảnh rất lớn.
+**Tôi có thể sử dụng thư viện này cho hình ảnh có độ phân giải cao không?**  
+Có, Aspose.PDF xử lý hiệu quả các hình ảnh có độ phân giải cao và kích thước lớn mà không làm giảm chất lượng.
 
-4. **Tôi phải xử lý các định dạng hình ảnh khác nhau như thế nào?**
-   - Aspose.PDF hỗ trợ nhiều định dạng hình ảnh như JPEG, PNG và BMP trực tiếp mà không cần chuyển đổi.
+**Có giới hạn số lượng hình ảnh trên mỗi tệp PDF không?**  
+Không có giới hạn cứng, nhưng hãy lưu ý đến việc sử dụng bộ nhớ khi xử lý số lượng hình ảnh rất lớn.
 
-5. **Tôi phải làm gì nếu tệp PDF đã chuyển đổi quá lớn?**
-   - Hãy cân nhắc việc tối ưu hóa kích thước hình ảnh trước khi chuyển đổi hoặc nén PDF sau khi lưu.
+**Tôi phải xử lý các định dạng hình ảnh khác nhau như thế nào?**  
+Aspose.PDF hỗ trợ nhiều định dạng hình ảnh như JPEG, PNG và BMP trực tiếp mà không cần chuyển đổi.
+
+**Tôi phải làm gì nếu tệp PDF đã chuyển đổi quá lớn?**  
+Hãy cân nhắc việc tối ưu hóa kích thước hình ảnh trước khi chuyển đổi hoặc nén PDF sau khi lưu.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

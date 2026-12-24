@@ -160,20 +160,20 @@ Bu kılavuzda, .NET'te Aspose.PDF kullanarak PDF belgelerinizi tıklanabilir ba�
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - NuGet Paket Yöneticisini, CLI'yi kullanın veya doğrudan şuradan indirin: [Aspose'un İndirme Sayfası](https://releases.aspose.com/pdf/net/).
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+NuGet Paket Yöneticisini, CLI'yi kullanın veya doğrudan şuradan indirin: [Aspose'un İndirme Sayfası](https://releases.aspose.com/pdf/net/).
 
-2. **Aspose.PDF kullanarak harici URL'lere bağlantı ekleyebilir miyim?**
-   - Evet, yapılandırın `LaunchAction` belge yolu yerine bir URL ile.
+**Aspose.PDF kullanarak harici URL'lere bağlantı ekleyebilir miyim?**  
+Evet, yapılandırın `LaunchAction` belge yolu yerine bir URL ile.
 
-3. **PDF görüntüleyicisinde bağlantıma tıklanamıyorsa ne yapmalıyım?**
-   - Görüntüleyicinizin etkileşimli özellikleri desteklediğinden ve açıklamanın doğru şekilde yapılandırıldığından emin olun.
+**PDF görüntüleyicisinde bağlantıma tıklanamıyorsa ne yapmalıyım?**  
+Görüntüleyicinizin etkileşimli özellikleri desteklediğinden ve açıklamanın doğru şekilde yapılandırıldığından emin olun.
 
-4. **Bir PDF'e ekleyebileceğim bağlantı sayısında bir sınır var mı?**
-   - Performans sistem kaynaklarına bağlı olarak değişebilir; gerektiğinde çok sayıda bağlantıyla test edin.
+**Bir PDF'e ekleyebileceğim bağlantı sayısında bir sınır var mı?**  
+Performans sistem kaynaklarına bağlı olarak değişebilir; gerektiğinde çok sayıda bağlantıyla test edin.
 
-5. **Aspose.PDF için lisanslama işlemini nasıl yaparım?**
-   - Geçici veya tam lisanslar için "Lisans Edinme" bölümündeki adımları izleyin.
+**Aspose.PDF için lisanslama işlemini nasıl yaparım?**  
+Geçici veya tam lisanslar için "Lisans Edinme" bölümündeki adımları izleyin.
 
 ## Kaynaklar
 

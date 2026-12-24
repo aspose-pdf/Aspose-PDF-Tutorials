@@ -160,20 +160,20 @@ U hebt nu geleerd hoe u PDF-pagina's naar afbeeldingen kunt converteren met Aspo
 
 ## FAQ-sectie (H2)
 
-1. **Kan ik PDF-pagina's met Aspose.PDF naar andere afbeeldingsformaten converteren?**
-   - Ja, u kunt ook PDF-pagina's naar PNG of TIFF converteren door de `JpegDevice` klasse aan de betreffende apparaatklasse toe.
+**Kan ik PDF-pagina's met Aspose.PDF naar andere afbeeldingsformaten converteren?**  
+Ja, u kunt ook PDF-pagina's naar PNG of TIFF converteren door de `JpegDevice` klasse aan de betreffende apparaatklasse toe.
 
-2. **Hoe ga ik om met fouten tijdens de conversie?**
-   - Implementeer try-catch-blokken in uw code om uitzonderingen effectief te vangen en af te handelen.
+**Hoe ga ik om met fouten tijdens de conversie?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen effectief te vangen en af te handelen.
 
-3. **Is Aspose.PDF gratis voor commercieel gebruik?**
-   - Er is een proefversie beschikbaar, maar voor commercieel gebruik moet u een licentie aanschaffen.
+**Is Aspose.PDF gratis voor commercieel gebruik?**  
+Er is een proefversie beschikbaar, maar voor commercieel gebruik moet u een licentie aanschaffen.
 
-4. **Kan ik de beeldkwaliteit en resolutie dynamisch aanpassen?**
-   - Ja, de parameters zijn aanpasbaar op basis van uw specifieke behoeften wat betreft kwaliteit en resolutie.
+**Kan ik de beeldkwaliteit en resolutie dynamisch aanpassen?**  
+Ja, de parameters zijn aanpasbaar op basis van uw specifieke behoeften wat betreft kwaliteit en resolutie.
 
-5. **Wat zijn enkele best practices voor geheugenbeheer bij grote PDF-bestanden?**
-   - Maak efficiënt gebruik van streams en overweeg om documenten in delen te verwerken als ze uitzonderlijk groot zijn, om het geheugengebruik te beheren.
+**Wat zijn enkele best practices voor geheugenbeheer bij grote PDF-bestanden?**  
+Maak efficiënt gebruik van streams en overweeg om documenten in delen te verwerken als ze uitzonderlijk groot zijn, om het geheugengebruik te beheren.
 
 ## Bronnen
 

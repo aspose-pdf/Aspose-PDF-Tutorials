@@ -118,20 +118,21 @@ Bạn đã học cách xóa tệp đính kèm khỏi PDF hiệu quả bằng Asp
 Hãy thử triển khai giải pháp này ngay hôm nay và tận mắt trải nghiệm những lợi ích!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF .NET là gì?**
-   Aspose.PDF for .NET là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo cách lập trình.
 
-2. **Làm thế nào để xử lý các tệp PDF lớn có tệp đính kèm bằng Aspose.PDF?**
-   Đối với các tài liệu lớn, hãy cân nhắc xử lý theo từng phần hoặc tối ưu hóa việc sử dụng bộ nhớ thông qua việc xử lý các đối tượng hợp lý.
+**Aspose.PDF .NET là gì?**  
+Aspose.PDF for .NET là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các tệp PDF theo cách lập trình.
 
-3. **Tôi có thể xóa các tệp đính kèm cụ thể khỏi tệp PDF không?**
-   Có, sử dụng `DeleteAttachment` bằng cách chỉ định tên tệp đính kèm để nhắm tới từng tệp riêng lẻ.
+**Làm thế nào để xử lý các tệp PDF lớn có tệp đính kèm bằng Aspose.PDF?**  
+Đối với các tài liệu lớn, hãy cân nhắc xử lý theo từng phần hoặc tối ưu hóa việc sử dụng bộ nhớ thông qua việc xử lý các đối tượng hợp lý.
 
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.PDF cho .NET là gì?**
-   Những thách thức phổ biến bao gồm đường dẫn tệp không chính xác và vấn đề tương thích phiên bản.
+**Tôi có thể xóa các tệp đính kèm cụ thể khỏi tệp PDF không?**  
+Có, sử dụng `DeleteAttachment` bằng cách chỉ định tên tệp đính kèm để nhắm tới từng tệp riêng lẻ.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
+**Một số vấn đề thường gặp khi sử dụng Aspose.PDF cho .NET là gì?**  
+Những thách thức phổ biến bao gồm đường dẫn tệp không chính xác và vấn đề tương thích phiên bản.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá tài liệu chi tiết tại [Tài liệu tham khảo Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

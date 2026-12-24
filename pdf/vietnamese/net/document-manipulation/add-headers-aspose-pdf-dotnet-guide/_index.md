@@ -154,16 +154,20 @@ Tiếp theo, bạn có thể khám phá thêm hình mờ hoặc các loại tem 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Đây là thư viện dùng để tạo, chỉnh sửa và hiển thị các tệp PDF trong các ứng dụng .NET.
-2. **Tôi có thể thêm tiêu đề vào những trang cụ thể không?**
-   - Có, hãy điều chỉnh vòng lặp trong hướng dẫn triển khai để nhắm mục tiêu vào các số trang cụ thể thay vì tất cả các trang.
-3. **Làm thế nào để thay đổi văn bản tiêu đề một cách linh hoạt?**
-   - Sửa đổi `TextStamp` khởi tạo bằng một biến hoặc hàm trả về chuỗi mong muốn của bạn.
-4. **Nếu tài liệu PDF của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - Sử dụng tính năng giải mã của Aspose.PDF trước khi thêm tiêu đề, như được trình bày trong tài liệu hướng dẫn của họ.
-5. **Tôi có thể thêm hình ảnh vào tiêu đề thay vì văn bản không?**
-   - Chắc chắn rồi! Sử dụng `ImageStamp` để chồng hình ảnh lên các trang PDF của bạn.
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện dùng để tạo, chỉnh sửa và hiển thị các tệp PDF trong các ứng dụng .NET.
+
+**Tôi có thể thêm tiêu đề vào những trang cụ thể không?**  
+Có, hãy điều chỉnh vòng lặp trong hướng dẫn triển khai để nhắm mục tiêu vào các số trang cụ thể thay vì tất cả các trang.
+
+**Làm thế nào để thay đổi văn bản tiêu đề một cách linh hoạt?**  
+Sửa đổi `TextStamp` khởi tạo bằng một biến hoặc hàm trả về chuỗi mong muốn của bạn.
+
+**Nếu tài liệu PDF của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Sử dụng tính năng giải mã của Aspose.PDF trước khi thêm tiêu đề, như được trình bày trong tài liệu hướng dẫn của họ.
+
+**Tôi có thể thêm hình ảnh vào tiêu đề thay vì văn bản không?**  
+Chắc chắn rồi! Sử dụng `ImageStamp` để chồng hình ảnh lên các trang PDF của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

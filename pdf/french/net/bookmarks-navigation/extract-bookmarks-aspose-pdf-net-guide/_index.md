@@ -147,16 +147,21 @@ Vous savez maintenant comment extraire les signets de fichiers PDF avec Aspose.P
 Prêt à aller plus loin ? Implémentez cette solution dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque qui fournit des fonctionnalités complètes pour la manipulation de PDF dans les applications .NET.
-2. **Comment gérer les exceptions lors de l'extraction des signets ?**
-   - Enveloppez votre code dans des blocs try-catch pour gérer efficacement les erreurs d'exécution.
-3. **Puis-je extraire des signets à partir de PDF cryptés ?**
-   - Oui, mais vous devrez d'abord décrypter le document à l'aide des méthodes de décryptage d'Aspose.PDF.
-4. **Quels sont les problèmes courants lors de l’extraction de signets ?**
-   - Des erreurs de fichier introuvable ou d'accès refusé en raison de chemins ou d'autorisations incorrects peuvent se produire.
-5. **Comment ajouter un nouveau signet à un PDF ?**
-   - Utiliser `PdfBookmarkEditor.CreateBookmarks()` méthode pour ajouter des signets par programmation.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque qui fournit des fonctionnalités complètes pour la manipulation de PDF dans les applications .NET.
+
+**Comment gérer les exceptions lors de l'extraction des signets ?**  
+Enveloppez votre code dans des blocs try-catch pour gérer efficacement les erreurs d'exécution.
+
+**Puis-je extraire des signets à partir de PDF cryptés ?**  
+Oui, mais vous devrez d'abord décrypter le document à l'aide des méthodes de décryptage d'Aspose.PDF.
+
+**Quels sont les problèmes courants lors de l’extraction de signets ?**  
+Des erreurs de fichier introuvable ou d'accès refusé en raison de chemins ou d'autorisations incorrects peuvent se produire.
+
+**Comment ajouter un nouveau signet à un PDF ?**  
+Utiliser `PdfBookmarkEditor.CreateBookmarks()` méthode pour ajouter des signets par programmation.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -162,16 +162,21 @@ class Program
 **準備好接受挑戰了嗎？嘗試實施這些技術，看看它們如何簡化您的 PDF 管理流程！**
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF for .NET？**
-   - 一個提供在 .NET 應用程式中建立、編輯和轉換 PDF 文件的全面功能的程式庫。
-2. **我可以在不修改原始文件外觀的情況下更新註解嗎？**
-   - 是的，您可以選擇性地修改註解屬性，而無需改變文件的整體外觀。
-3. **可以使用 Aspose.PDF 更新哪些類型的註解？**
-   - 可以透過程式設計方式操作各種註解類型，例如 FreeTextAnnotation 和 HighlightAnnotation。
-4. **是否可以在跨平台 .NET 應用程式中使用 Aspose.PDF？**
-   - 絕對地！ Aspose.PDF 支援 .NET Core，允許在 Windows、macOS 和 Linux 等不同作業系統上使用。
-5. **使用 Aspose.PDF 更新註解時如何處理錯誤？**
-   - 透過在註釋更新期間捕獲異常來實現錯誤處理，以確保應用程式行為的穩健。
+
+**什麼是 Aspose.PDF for .NET？**  
+一個提供在 .NET 應用程式中建立、編輯和轉換 PDF 文件的全面功能的程式庫。
+
+**我可以在不修改原始文件外觀的情況下更新註解嗎？**  
+是的，您可以選擇性地修改註解屬性，而無需改變文件的整體外觀。
+
+**可以使用 Aspose.PDF 更新哪些類型的註解？**  
+可以透過程式設計方式操作各種註解類型，例如 FreeTextAnnotation 和 HighlightAnnotation。
+
+**是否可以在跨平台 .NET 應用程式中使用 Aspose.PDF？**  
+絕對地！ Aspose.PDF 支援 .NET Core，允許在 Windows、macOS 和 Linux 等不同作業系統上使用。
+
+**使用 Aspose.PDF 更新註解時如何處理錯誤？**  
+透過在註釋更新期間捕獲異常來實現錯誤處理，以確保應用程式行為的穩健。
 
 ## 資源
 - **文件**： [Aspose.PDF for .NET 文檔](https://reference.aspose.com/pdf/net/)

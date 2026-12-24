@@ -142,16 +142,21 @@ En suivant ce guide, vous avez appris à utiliser efficacement Aspose.PDF pour .
 Essayez d’implémenter ces techniques dans votre prochain projet et voyez comment elles peuvent améliorer la qualité de vos PDF !
 
 ## Section FAQ
-1. **Puis-je appliquer des styles à tous les champs à la fois ?**
-   - Oui, parcourez les champs du formulaire en utilisant `form.FormFields` et appliquer les paramètres individuellement.
-2. **Comment gérer les erreurs avec Aspose.PDF ?**
-   - Utilisez des blocs try-catch autour de votre code pour intercepter les exceptions et les enregistrer pour le débogage.
-3. **Y a-t-il une limite au nombre de personnalisations ?**
-   - Bien que les limites pratiques dépendent de la taille du fichier et des ressources système, Aspose.PDF est suffisamment robuste pour une personnalisation étendue.
-4. **Que faire si j’ai besoin d’assistance ou si j’ai des questions spécifiques ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour poser des questions et partager vos expériences.
-5. **Ces personnalisations peuvent-elles être automatisées dans le cadre d’un traitement par lots ?**
-   - Absolument ! Aspose.PDF prend en charge les opérations par lots, ce qui le rend idéal pour traiter plusieurs fichiers simultanément.
+
+**Puis-je appliquer des styles à tous les champs à la fois ?**  
+Oui, parcourez les champs du formulaire en utilisant `form.FormFields` et appliquer les paramètres individuellement.
+
+**Comment gérer les erreurs avec Aspose.PDF ?**  
+Utilisez des blocs try-catch autour de votre code pour intercepter les exceptions et les enregistrer pour le débogage.
+
+**Y a-t-il une limite au nombre de personnalisations ?**  
+Bien que les limites pratiques dépendent de la taille du fichier et des ressources système, Aspose.PDF est suffisamment robuste pour une personnalisation étendue.
+
+**Que faire si j’ai besoin d’assistance ou si j’ai des questions spécifiques ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour poser des questions et partager vos expériences.
+
+**Ces personnalisations peuvent-elles être automatisées dans le cadre d’un traitement par lots ?**  
+Absolument ! Aspose.PDF prend en charge les opérations par lots, ce qui le rend idéal pour traiter plusieurs fichiers simultanément.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

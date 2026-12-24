@@ -140,16 +140,21 @@ Du har lärt dig hur du skapar och konfigurerar bläckanteckningar med Aspose.PD
 Integrera den här funktionen i dina projekt eller experimentera med olika anteckningsstilar för att hitta det som passar dina behov bäst.
 
 ## FAQ-sektion
-1. **Vad är en bläckannotering?**
-   - En interaktiv funktion som låter användare rita frihand på en PDF-sida.
-2. **Kan jag anpassa utseendet på bläckanteckningar?**
-   - Ja, egenskaper som färg, opacitet och kantbredd kan justeras.
-3. **Hur hanterar jag flera bläckbanor i en anteckning?**
-   - Använd en lista för att hantera olika punktmatriser som representerar olika banor.
-4. **Vilka är några vanliga problem när man lägger till bläckanteckningar?**
-   - Se till att siddimensionerna är korrekt inställda, annars kanske anteckningarna inte visas som förväntat.
-5. **Är Aspose.PDF för .NET lämplig för kommersiella tillämpningar?**
-   - Absolut, det uppfyller krav på företagsnivå med tillgängliga support- och licensalternativ.
+
+**Vad är en bläckannotering?**  
+En interaktiv funktion som låter användare rita frihand på en PDF-sida.
+
+**Kan jag anpassa utseendet på bläckanteckningar?**  
+Ja, egenskaper som färg, opacitet och kantbredd kan justeras.
+
+**Hur hanterar jag flera bläckbanor i en anteckning?**  
+Använd en lista för att hantera olika punktmatriser som representerar olika banor.
+
+**Vilka är några vanliga problem när man lägger till bläckanteckningar?**  
+Se till att siddimensionerna är korrekt inställda, annars kanske anteckningarna inte visas som förväntat.
+
+**Är Aspose.PDF för .NET lämplig för kommersiella tillämpningar?**  
+Absolut, det uppfyller krav på företagsnivå med tillgängliga support- och licensalternativ.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -171,20 +171,21 @@ Siap untuk mulai mengekstrak teks dari PDF Anda? Terapkan solusi ini dan buka ke
 ## Bagian FAQ
 
 ### Pertanyaan Umum
-1. **Bagaimana cara menginstal Aspose.PDF dalam proyek .NET Core?**
-   - Gunakan `.NET CLI` memerintah: `dotnet add package Aspose.PDF`.
 
-2. **Bisakah saya mengekstrak teks dari PDF yang dilindungi kata sandi?**
-   - Ya, tentukan kata sandi saat memuat dokumen menggunakan `Document doc = new Document(dataDir, "password");`.
+**Bagaimana cara menginstal Aspose.PDF dalam proyek .NET Core?**  
+Gunakan `.NET CLI` memerintah: `dotnet add package Aspose.PDF`.
 
-3. **Bagaimana cara menangani dokumen besar secara efisien?**
-   - Memproses dokumen dalam beberapa bagian dan mengelola penggunaan memori dengan praktik terbaik yang diuraikan di atas.
+**Bisakah saya mengekstrak teks dari PDF yang dilindungi kata sandi?**  
+Ya, tentukan kata sandi saat memuat dokumen menggunakan `Document doc = new Document(dataDir, "password");`.
 
-4. **Apakah Aspose.PDF kompatibel dengan .NET Framework dan .NET Core?**
-   - Ya, ini mendukung beberapa versi .NET framework termasuk .NET Core.
+**Bagaimana cara menangani dokumen besar secara efisien?**  
+Memproses dokumen dalam beberapa bagian dan mengelola penggunaan memori dengan praktik terbaik yang diuraikan di atas.
 
-5. **Apa saja masalah umum saat mengekstrak teks dari PDF?**
-   - Masalahnya termasuk pengenalan tata letak yang salah dan penggunaan memori yang berlebihan; ini dapat diatasi dengan mengaktifkan pemrosesan multikolom dan mengoptimalkan pengaturan kinerja.
+**Apakah Aspose.PDF kompatibel dengan .NET Framework dan .NET Core?**  
+Ya, ini mendukung beberapa versi .NET framework termasuk .NET Core.
+
+**Apa saja masalah umum saat mengekstrak teks dari PDF?**  
+Masalahnya termasuk pengenalan tata letak yang salah dan penggunaan memori yang berlebihan; ini dapat diatasi dengan mengaktifkan pemrosesan multikolom dan mengoptimalkan pengaturan kinerja.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

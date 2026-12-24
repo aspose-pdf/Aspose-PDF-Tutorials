@@ -116,16 +116,21 @@ Crear marcadores en archivos PDF con Aspose.PDF .NET es sencillo y potente. Sigu
 ¿Listo para probarlo? Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) para más recursos y opciones de soporte.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito principal de utilizar Aspose.PDF .NET para marcadores?**
-   - Para agregar, editar o administrar marcadores PDF de manera eficiente y programática en un entorno .NET.
-2. **¿Puedo personalizar los colores y estilos de los marcadores?**
-   - Sí, puedes especificar colores y otras propiedades al crear marcadores.
-3. **¿Es posible crear marcadores anidados con Aspose.PDF?**
-   - ¡Claro! Puedes estructurar tus marcadores jerárquicamente para una mejor navegación.
-4. **¿Cómo manejo los errores durante el procesamiento de PDF?**
-   - Implemente bloques try-catch alrededor de las operaciones para gestionar las excepciones con elegancia.
-5. **¿Se puede utilizar Aspose.PDF en un entorno de nube?**
-   - Sí, Aspose ofrece API en la nube que permiten la manipulación de PDF en aplicaciones en la nube.
+
+**¿Cuál es el propósito principal de utilizar Aspose.PDF .NET para marcadores?**  
+Para agregar, editar o administrar marcadores PDF de manera eficiente y programática en un entorno .NET.
+
+**¿Puedo personalizar los colores y estilos de los marcadores?**  
+Sí, puedes especificar colores y otras propiedades al crear marcadores.
+
+**¿Es posible crear marcadores anidados con Aspose.PDF?**  
+¡Claro! Puedes estructurar tus marcadores jerárquicamente para una mejor navegación.
+
+**¿Cómo manejo los errores durante el procesamiento de PDF?**  
+Implemente bloques try-catch alrededor de las operaciones para gestionar las excepciones con elegancia.
+
+**¿Se puede utilizar Aspose.PDF en un entorno de nube?**  
+Sí, Aspose ofrece API en la nube que permiten la manipulación de PDF en aplicaciones en la nube.
 
 ## Recursos
 - [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

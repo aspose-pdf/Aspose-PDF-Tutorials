@@ -146,16 +146,20 @@ Denemeye hazır mısınız? Projelerinize dalın ve bu çözümün belge işleme
 
 ## SSS Bölümü
 
-1. **HTML dönüşümünde CSS sınıf adlarına önek eklemenin amacı nedir?**
-   - Birden fazla dönüştürülmüş belgede benzersiz bir stil sağlamak ve çakışmaları önlemek.
-2. **İki segmentten öte CSS sınıfları için öneki özelleştirebilir miyim?**
-   - Evet, ihtiyaçlarınıza göre herhangi bir dizeyi önek olarak belirtebilirsiniz.
-3. **PDF'den HTML'e dönüştürme sırasında istisnaları nasıl ele alırım?**
-   - Sorun giderme için istisnaları yakalamak ve günlüğe kaydetmek amacıyla try-catch bloklarını kullanın.
-4. **Aspose.PDF kullanarak birden fazla PDF'yi aynı anda dönüştürmek mümkün müdür?**
-   - Kesinlikle! Toplu işlem, bir belge koleksiyonunda yineleme yapılarak uygulanabilir.
-5. **Aspose.PDF'i çalıştırmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework veya .NET Core'un yüklü olduğundan ve büyük dosyaları işlemek için yeterli belleğe sahip olduğunuzdan emin olun.
+**HTML dönüşümünde CSS sınıf adlarına önek eklemenin amacı nedir?**  
+Birden fazla dönüştürülmüş belgede benzersiz bir stil sağlamak ve çakışmaları önlemek.
+
+**İki segmentten öte CSS sınıfları için öneki özelleştirebilir miyim?**  
+Evet, ihtiyaçlarınıza göre herhangi bir dizeyi önek olarak belirtebilirsiniz.
+
+**PDF'den HTML'e dönüştürme sırasında istisnaları nasıl ele alırım?**  
+Sorun giderme için istisnaları yakalamak ve günlüğe kaydetmek amacıyla try-catch bloklarını kullanın.
+
+**Aspose.PDF kullanarak birden fazla PDF'yi aynı anda dönüştürmek mümkün müdür?**  
+Kesinlikle! Toplu işlem, bir belge koleksiyonunda yineleme yapılarak uygulanabilir.
+
+**Aspose.PDF'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+.NET Framework veya .NET Core'un yüklü olduğundan ve büyük dosyaları işlemek için yeterli belleğe sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

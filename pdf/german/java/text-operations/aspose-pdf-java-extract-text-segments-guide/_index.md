@@ -182,17 +182,17 @@ Versuchen Sie, diese Lösung in einem Ihrer Projekte zu implementieren! Wenn Sie
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für Java?**  
-   Aspose.PDF für Java ist eine Bibliothek, die es Entwicklern ermöglicht, Informationen aus PDF-Dokumenten programmgesteuert zu erstellen, zu ändern und zu extrahieren.
+**Was ist Aspose.PDF für Java?**  
+Aspose.PDF für Java ist eine Bibliothek, die es Entwicklern ermöglicht, Informationen aus PDF-Dokumenten programmgesteuert zu erstellen, zu ändern und zu extrahieren.
 
-2. **Wie richte ich Aspose.PDF in meinem Projekt ein?**  
-   Fügen Sie es als Maven- oder Gradle-Abhängigkeit ein und stellen Sie sicher, dass Sie bei Bedarf über die entsprechende Lizenz verfügen.
+**Wie richte ich Aspose.PDF in meinem Projekt ein?**  
+Fügen Sie es als Maven- oder Gradle-Abhängigkeit ein und stellen Sie sicher, dass Sie bei Bedarf über die entsprechende Lizenz verfügen.
 
-3. **Kann ich Aspose.PDF für kommerzielle Projekte verwenden?**  
-   Ja, aber stellen Sie sicher, dass Sie eine entsprechende Lizenz erwerben von [Aspose](https://purchase.aspose.com/buy).
+**Kann ich Aspose.PDF für kommerzielle Projekte verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie eine entsprechende Lizenz erwerben von [Aspose](https://purchase.aspose.com/buy).
 
-4. **Welche Probleme treten häufig beim Extrahieren von Text aus PDF-Dateien auf?**  
-   Zu den häufigsten Problemen zählen falsche Dateipfade und fehlende Abhängigkeiten.
+**Welche Probleme treten häufig beim Extrahieren von Text aus PDF-Dateien auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade und fehlende Abhängigkeiten.
 
-5. **Wie kann ich die Leistung meiner PDF-Verarbeitungsanwendung verbessern?**  
-   Optimieren Sie die Speichernutzung, führen Sie Stapelverarbeitungen durch und berücksichtigen Sie gegebenenfalls asynchrone Vorgänge.
+**Wie kann ich die Leistung meiner PDF-Verarbeitungsanwendung verbessern?**  
+Optimieren Sie die Speichernutzung, führen Sie Stapelverarbeitungen durch und berücksichtigen Sie gegebenenfalls asynchrone Vorgänge.

@@ -113,16 +113,21 @@ Neste guia, você aprendeu a verificar assinaturas digitais em arquivos PDF usan
 Agora que você já conhece a verificação de assinaturas de PDF, tente implementar essas soluções em seu próximo projeto. Para mais informações e documentação detalhada, visite o [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 
 ## Seção de perguntas frequentes
-1. **O que é uma assinatura digital?**
-   - Uma assinatura digital garante a autenticidade de documentos eletrônicos.
-2. **Posso verificar várias assinaturas em um documento?**
-   - Sim, use `ContainsSignature` para verificar quaisquer assinaturas antes de verificar assinaturas específicas.
-3. **Como lidar com exceções durante a verificação?**
-   - Use blocos try-catch para gerenciar e registrar possíveis erros com elegância.
-4. **Quais são os benefícios de usar o Aspose.PDF?**
-   - Ele oferece recursos abrangentes de manipulação de PDF, incluindo verificação de assinatura.
-5. **Existe um limite para o número de documentos que posso processar?**
-   - Embora não haja limite inerente, o desempenho pode variar com base nos recursos do sistema e no tamanho do documento.
+
+**O que é uma assinatura digital?**  
+Uma assinatura digital garante a autenticidade de documentos eletrônicos.
+
+**Posso verificar várias assinaturas em um documento?**  
+Sim, use `ContainsSignature` para verificar quaisquer assinaturas antes de verificar assinaturas específicas.
+
+**Como lidar com exceções durante a verificação?**  
+Use blocos try-catch para gerenciar e registrar possíveis erros com elegância.
+
+**Quais são os benefícios de usar o Aspose.PDF?**  
+Ele oferece recursos abrangentes de manipulação de PDF, incluindo verificação de assinatura.
+
+**Existe um limite para o número de documentos que posso processar?**  
+Embora não haja limite inerente, o desempenho pode variar com base nos recursos do sistema e no tamanho do documento.
 
 ## Recursos
 - **Documentação:** [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

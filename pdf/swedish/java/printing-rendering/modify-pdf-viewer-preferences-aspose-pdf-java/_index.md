@@ -151,16 +151,20 @@ I den här guiden har vi utforskat hur man ändrar inställningar för PDF-visni
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för Java?**
-   - Ett bibliotek som låter utvecklare skapa, modifiera och manipulera PDF-dokument i Java-applikationer.
-2. **Hur börjar jag med att ändra visningsinställningar?**
-   - Följ installationsstegen för att inkludera Aspose.PDF i ditt projekt och använd sedan `PdfContentEditor` som visas ovan.
-3. **Kan jag ändra flera tittarinställningar samtidigt?**
-   - Ja, du kan ringa flera `changeViewerPreference` metoder sekventiellt i ett enda PDF-dokument.
-4. **Vilka är några vanliga problem när man redigerar PDF-filer med Aspose.PDF?**
-   - Vanliga utmaningar inkluderar felaktiga filsökvägar och hantering av undantag under filoperationer.
-5. **Finns det stöd för stora PDF-filer?**
-   - Ja, Aspose.PDF är utformat för att hantera stora filer effektivt, men se till att dina systemresurser är tillräckliga.
+**Vad är Aspose.PDF för Java?**  
+Ett bibliotek som låter utvecklare skapa, modifiera och manipulera PDF-dokument i Java-applikationer.
+
+**Hur börjar jag med att ändra visningsinställningar?**  
+Följ installationsstegen för att inkludera Aspose.PDF i ditt projekt och använd sedan `PdfContentEditor` som visas ovan.
+
+**Kan jag ändra flera tittarinställningar samtidigt?**  
+Ja, du kan ringa flera `changeViewerPreference` metoder sekventiellt i ett enda PDF-dokument.
+
+**Vilka är några vanliga problem när man redigerar PDF-filer med Aspose.PDF?**  
+Vanliga utmaningar inkluderar felaktiga filsökvägar och hantering av undantag under filoperationer.
+
+**Finns det stöd för stora PDF-filer?**  
+Ja, Aspose.PDF är utformat för att hantera stora filer effektivt, men se till att dina systemresurser är tillräckliga.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

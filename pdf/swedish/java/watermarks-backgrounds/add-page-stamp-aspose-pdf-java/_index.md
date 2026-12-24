@@ -153,16 +153,21 @@ Du har nu bemästrat konsten att lägga till sidstämplar i dina PDF-dokument me
 - Utforska andra funktioner som textanteckningar eller formulärifyllning.
 
 ## Vanliga frågor
-1. **Vad händer om min stämpel ser suddig ut?**
-   - Se till att käll-PDF-filen har hög upplösning för tydlighetens skull.
-2. **Kan jag använda den här funktionen i en webbapplikation?**
-   - Ja, Aspose.PDF stöder Java-applikationer på serversidan.
-3. **Hur hanterar jag flera sidor?**
-   - Använd öglor för att applicera stämplar över flera sidor efter behov.
-4. **Finns det stöd för tecken som inte är på engelska?**
-   - Aspose.PDF stöder Unicode fullt ut, vilket säkerställer kompatibilitet med olika teckenuppsättningar.
-5. **Vad är licenskostnaderna?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) för prisuppgifter.
+
+**Vad händer om min stämpel ser suddig ut?**  
+Se till att käll-PDF-filen har hög upplösning för tydlighetens skull.
+
+**Kan jag använda den här funktionen i en webbapplikation?**  
+Ja, Aspose.PDF stöder Java-applikationer på serversidan.
+
+**Hur hanterar jag flera sidor?**  
+Använd öglor för att applicera stämplar över flera sidor efter behov.
+
+**Finns det stöd för tecken som inte är på engelska?**  
+Aspose.PDF stöder Unicode fullt ut, vilket säkerställer kompatibilitet med olika teckenuppsättningar.
+
+**Vad är licenskostnaderna?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för prisuppgifter.
 
 ## Resurser
 För ytterligare läsning och verktyg, se:

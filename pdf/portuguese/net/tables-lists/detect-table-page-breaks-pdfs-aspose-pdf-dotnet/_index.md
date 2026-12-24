@@ -196,20 +196,20 @@ Seguindo este tutorial, você aprendeu a detectar quebras de página em tabelas 
 
 ## Seção de perguntas frequentes (H2)
 
-1. **O que é Aspose.PDF para .NET?**
-   - É uma biblioteca abrangente que permite aos desenvolvedores criar, modificar e converter documentos PDF usando C#.
-   
-2. **Como lidar com grandes conjuntos de dados sem quebrar tabelas?**
-   - Considere dividir os dados em várias páginas ou ajustar o layout da tabela.
+**O que é Aspose.PDF para .NET?**  
+É uma biblioteca abrangente que permite aos desenvolvedores criar, modificar e converter documentos PDF usando C#.
 
-3. **O Aspose.PDF pode gerenciar diferentes versões de PDF?**
-   - Sim, ele suporta uma ampla gama de especificações de PDF.
+**Como lidar com grandes conjuntos de dados sem quebrar tabelas?**  
+Considere dividir os dados em várias páginas ou ajustar o layout da tabela.
 
-4. **E se minhas mesas continuarem quebrando apesar dos ajustes?**
-   - Verifique se há problemas ocultos de formatação e revise as configurações da estrutura do documento.
+**O Aspose.PDF pode gerenciar diferentes versões de PDF?**  
+Sim, ele suporta uma ampla gama de especificações de PDF.
 
-5. **O Aspose.PDF é compatível com o .NET Core?**
-   - Com certeza, ele foi criado para dar suporte a aplicativos .NET modernos, incluindo o .NET Core.
+**E se minhas mesas continuarem quebrando apesar dos ajustes?**  
+Verifique se há problemas ocultos de formatação e revise as configurações da estrutura do documento.
+
+**O Aspose.PDF é compatível com o .NET Core?**  
+Com certeza, ele foi criado para dar suporte a aplicativos .NET modernos, incluindo o .NET Core.
 
 ## Recursos
 

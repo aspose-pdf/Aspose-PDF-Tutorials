@@ -145,16 +145,21 @@ Anda kini telah menguasai cara mengonversi data XML ke PDF dengan gambar dinamis
 Siap untuk menyelami lebih dalam? Cobalah menerapkan teknik-teknik ini dalam proyek Anda dan temukan potensi baru dengan PDF!
 
 ## Bagian FAQ
-1. **Apa penggunaan utama untuk mengonversi XML ke PDF menggunakan Aspose.PDF?**
-   - Mengotomatiskan pembuatan dokumen di mana data terstruktur perlu disajikan secara profesional.
-2. **Bagaimana cara menangani kumpulan data besar saat mengonversi ke PDF?**
-   - Proses secara bertahap dan pastikan sistem Anda memiliki sumber daya memori yang memadai.
-3. **Bisakah saya menyematkan beberapa gambar secara dinamis ke dalam satu PDF?**
-   - Ya, dengan menetapkan jalur ke elemen gambar yang berbeda dalam struktur XML Anda.
-4. **Apa saja pilihan lisensi untuk Aspose.PDF?**
-   - Uji coba gratis, lisensi sementara, atau pembelian penuh untuk penggunaan komersial.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi tentang Aspose.PDF?**
-   - Kunjungi situs resminya [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) dan bagian unduh.
+
+**Apa penggunaan utama untuk mengonversi XML ke PDF menggunakan Aspose.PDF?**  
+Mengotomatiskan pembuatan dokumen di mana data terstruktur perlu disajikan secara profesional.
+
+**Bagaimana cara menangani kumpulan data besar saat mengonversi ke PDF?**  
+Proses secara bertahap dan pastikan sistem Anda memiliki sumber daya memori yang memadai.
+
+**Bisakah saya menyematkan beberapa gambar secara dinamis ke dalam satu PDF?**  
+Ya, dengan menetapkan jalur ke elemen gambar yang berbeda dalam struktur XML Anda.
+
+**Apa saja pilihan lisensi untuk Aspose.PDF?**  
+Uji coba gratis, lisensi sementara, atau pembelian penuh untuk penggunaan komersial.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi tentang Aspose.PDF?**  
+Kunjungi situs resminya [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) dan bagian unduh.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.PDF .NET Dokumen](https://reference.aspose.com/pdf/net/)

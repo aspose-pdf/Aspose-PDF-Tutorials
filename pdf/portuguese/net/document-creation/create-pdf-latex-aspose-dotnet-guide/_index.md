@@ -144,20 +144,21 @@ Explore outras opções de personalização disponíveis no Aspose.PDF, como est
 Pronto para colocar suas habilidades em prática? Implemente esta solução agora mesmo e veja como ela pode agilizar seu processo de criação de documentos!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**  
-   É uma biblioteca que permite aos desenvolvedores criar e manipular arquivos PDF em aplicativos .NET de forma eficiente.
 
-2. **Posso usar scripts LaTeX com outras bibliotecas?**  
-   Embora possível, usar o Aspose.PDF garante integração perfeita e recursos robustos adaptados para a criação de documentos complexos.
+**O que é Aspose.PDF para .NET?**  
+É uma biblioteca que permite aos desenvolvedores criar e manipular arquivos PDF em aplicativos .NET de forma eficiente.
 
-3. **Como lidar com grandes expressões matemáticas?**  
-   Divida a expressão em partes menores ou otimize as configurações de renderização no Aspose.PDF.
+**Posso usar scripts LaTeX com outras bibliotecas?**  
+Embora possível, usar o Aspose.PDF garante integração perfeita e recursos robustos adaptados para a criação de documentos complexos.
 
-4. **Existe um limite para o número de páginas no meu PDF?**  
-   Não há limites rígidos dentro das restrições práticas de memória, mas sempre considere técnicas de otimização de desempenho.
+**Como lidar com grandes expressões matemáticas?**  
+Divida a expressão em partes menores ou otimize as configurações de renderização no Aspose.PDF.
 
-5. **Quais plataformas o Aspose.PDF para .NET suporta?**  
-   Ele suporta vários ambientes .NET, incluindo Windows, Linux e macOS, onde o .NET é suportado.
+**Existe um limite para o número de páginas no meu PDF?**  
+Não há limites rígidos dentro das restrições práticas de memória, mas sempre considere técnicas de otimização de desempenho.
+
+**Quais plataformas o Aspose.PDF para .NET suporta?**  
+Ele suporta vários ambientes .NET, incluindo Windows, Linux e macOS, onde o .NET é suportado.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

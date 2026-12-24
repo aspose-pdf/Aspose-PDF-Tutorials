@@ -138,20 +138,20 @@ Nästa steg inkluderar att experimentera med olika konfigurationer eller integre
 
 ## FAQ-sektion
 
-1. **Kan jag konvertera flera PDF-filer samtidigt?**
-   - Ja, genom att iterera igenom en lista med filer och tillämpa samma konverteringslogik för var och en.
-   
-2. **Vad händer om mina bilder inte laddas korrekt i HTML?**
-   - Verifiera sökvägarna till filerna och se till att externa PNG-filer är tillgängliga från din HTML-utdatakatalog.
+**Kan jag konvertera flera PDF-filer samtidigt?**  
+Ja, genom att iterera igenom en lista med filer och tillämpa samma konverteringslogik för var och en.
 
-3. **Hur kan jag behålla textformateringen under konvertering?**
-   - Använda `FixedLayout` för att hålla textformateringen konsekvent med den ursprungliga PDF-filen.
+**Vad händer om mina bilder inte laddas korrekt i HTML?**  
+Verifiera sökvägarna till filerna och se till att externa PNG-filer är tillgängliga från din HTML-utdatakatalog.
 
-4. **Är den här metoden lämplig för alla typer av PDF-filer?**
-   - Även om det fungerar bra för de flesta dokument, kan mycket komplexa layouter kräva ytterligare justeringar.
+**Hur kan jag behålla textformateringen under konvertering?**  
+Använda `FixedLayout` för att hålla textformateringen konsekvent med den ursprungliga PDF-filen.
 
-5. **Kan jag använda Aspose.PDF utan licens?**
-   - Ja, men du kommer att stöta på begränsningar som vattenstämplar och begränsningar i provperioden.
+**Är den här metoden lämplig för alla typer av PDF-filer?**  
+Även om det fungerar bra för de flesta dokument, kan mycket komplexa layouter kräva ytterligare justeringar.
+
+**Kan jag använda Aspose.PDF utan licens?**  
+Ja, men du kommer att stöta på begränsningar som vattenstämplar och begränsningar i provperioden.
 
 ## Resurser
 

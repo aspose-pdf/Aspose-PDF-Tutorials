@@ -151,16 +151,21 @@ Hiểu cách nhúng và phân nhóm phông chữ là rất quan trọng trong nh
 Bằng cách làm theo hướng dẫn này, bạn đã học được cách quản lý phông chữ hiệu quả trong tệp PDF của mình bằng Aspose.PDF cho .NET. Bây giờ bạn đã được trang bị để đảm bảo trình bày nhất quán và kích thước tệp được tối ưu hóa trên nhiều nền tảng. Để khám phá thêm, hãy xem xét tìm hiểu sâu hơn [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Font subsetting là gì?**
-   Việc thu nhỏ phông chữ chỉ bao gồm việc nhúng những phần phông chữ cần thiết vào tài liệu của bạn để giảm kích thước.
-2. **Tôi có thể chia nhỏ phông chữ trong các tệp PDF không được nhúng không?**
-   Có, sử dụng `SubsetAllFonts` chiến lược sẽ bao gồm các phông chữ không nhúng dưới dạng tập hợp con.
-3. **Aspose.PDF xử lý các loại phông chữ khác nhau như thế nào?**
-   Nó hỗ trợ nhiều phông chữ như TrueType, OpenType và Type1.
-4. **Tôi phải làm gì nếu phông chữ không được nhúng đúng cách?**
-   Kiểm tra tính khả dụng của phông chữ và đảm bảo bạn có quyền phù hợp.
-5. **Có hỗ trợ thư mục phông chữ tùy chỉnh không?**
-   Có, Aspose.PDF có thể truy cập các thư mục phông chữ tùy chỉnh được chỉ định trong quá trình thiết lập.
+
+**Font subsetting là gì?**  
+Việc thu nhỏ phông chữ chỉ bao gồm việc nhúng những phần phông chữ cần thiết vào tài liệu của bạn để giảm kích thước.
+
+**Tôi có thể chia nhỏ phông chữ trong các tệp PDF không được nhúng không?**  
+Có, sử dụng `SubsetAllFonts` chiến lược sẽ bao gồm các phông chữ không nhúng dưới dạng tập hợp con.
+
+**Aspose.PDF xử lý các loại phông chữ khác nhau như thế nào?**  
+Nó hỗ trợ nhiều phông chữ như TrueType, OpenType và Type1.
+
+**Tôi phải làm gì nếu phông chữ không được nhúng đúng cách?**  
+Kiểm tra tính khả dụng của phông chữ và đảm bảo bạn có quyền phù hợp.
+
+**Có hỗ trợ thư mục phông chữ tùy chỉnh không?**  
+Có, Aspose.PDF có thể truy cập các thư mục phông chữ tùy chỉnh được chỉ định trong quá trình thiết lập.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

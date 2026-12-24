@@ -176,11 +176,21 @@ Siguiendo esta guía, ha aprendido a agregar anotaciones de texto libre con Aspo
 ¿Listo para probarlo? ¡Implementa estos pasos en tu proyecto hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.PDF para .NET?** Es una potente biblioteca para crear, editar y manipular archivos PDF mediante programación.
-2. **¿Puedo anotar todas las páginas de un documento PDF a la vez?** Sí, puedes iterar a través de `pdfDocument.Pages` para agregar anotaciones a varias páginas.
-3. **¿Cómo elimino una anotación de un PDF?** Acceda a la anotación específica a través de su índice y utilice el `Annotations.Delete(index)` método.
-4. **¿Existen limitaciones en los estilos de texto con FreeTextAnnotations?** Puede personalizar la fuente, el tamaño y el color, pero debe cumplir con los formatos compatibles con Aspose.PDF.
-5. **¿Qué pasa si encuentro errores al guardar el documento?** Asegúrese de que todas las rutas sean correctas y de que tenga permisos de escritura para el directorio de salida.
+
+**¿Para qué se utiliza Aspose.PDF para .NET?**  
+Es una potente biblioteca para crear, editar y manipular archivos PDF mediante programación.
+
+**¿Puedo anotar todas las páginas de un documento PDF a la vez?**  
+Sí, puedes iterar a través de `pdfDocument.Pages` para agregar anotaciones a varias páginas.
+
+**¿Cómo elimino una anotación de un PDF?**  
+Acceda a la anotación específica a través de su índice y utilice el `Annotations.Delete(index)` método.
+
+**¿Existen limitaciones en los estilos de texto con FreeTextAnnotations?**  
+Puede personalizar la fuente, el tamaño y el color, pero debe cumplir con los formatos compatibles con Aspose.PDF.
+
+**¿Qué pasa si encuentro errores al guardar el documento?**  
+Asegúrese de que todas las rutas sean correctas y de que tenga permisos de escritura para el directorio de salida.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

@@ -179,16 +179,21 @@ Agora você domina os conceitos básicos do Aspose.PDF para .NET. Da configuraç
 **Chamada para ação:** Mergulhe na documentação do Aspose.PDF [aqui](https://reference.aspose.com/pdf/net/) e comece a implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Use métodos de eficiência de memória como `TextAbsorber` para extração de texto.
-2. **O Aspose.PDF oferece suporte a operações multithread?**
-   - Sim, mas garanta a segurança do thread ao manipular recursos compartilhados.
-3. **Quais são as opções de licenciamento para o Aspose.PDF?**
-   - Explore testes gratuitos, licenças temporárias ou compre uma licença completa com base em suas necessidades.
-4. **Como faço para converter PDFs para outros formatos?**
-   - Usar `SaveFormat` para especificar tipos de saída como Word ou Excel durante a conversão.
-5. **Existe suporte da comunidade para problemas do Aspose.PDF?**
-   - Sim, visite [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para assistência.
+
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Use métodos de eficiência de memória como `TextAbsorber` para extração de texto.
+
+**O Aspose.PDF oferece suporte a operações multithread?**  
+Sim, mas garanta a segurança do thread ao manipular recursos compartilhados.
+
+**Quais são as opções de licenciamento para o Aspose.PDF?**  
+Explore testes gratuitos, licenças temporárias ou compre uma licença completa com base em suas necessidades.
+
+**Como faço para converter PDFs para outros formatos?**  
+Usar `SaveFormat` para especificar tipos de saída como Word ou Excel durante a conversão.
+
+**Existe suporte da comunidade para problemas do Aspose.PDF?**  
+Sim, visite [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para assistência.
 
 ## Recursos
 - **Documentação:** Guias abrangentes e referências de API estão disponíveis em [Documentação Aspose](https://reference.aspose.com/pdf/net/).

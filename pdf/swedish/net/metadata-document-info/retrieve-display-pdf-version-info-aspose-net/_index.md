@@ -132,20 +132,20 @@ Redo att ta nästa steg? Försök att implementera den här lösningen i ditt pr
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF om mitt system har begränsad internetåtkomst?**  
-   Du kan ladda ner paketet och dess beroenden manuellt från [Aspose-nedladdningar](https://releases.aspose.com/pdf/net/) och lägg sedan till dem i ditt projekt.
+**Hur installerar jag Aspose.PDF om mitt system har begränsad internetåtkomst?**  
+Du kan ladda ner paketet och dess beroenden manuellt från [Aspose-nedladdningar](https://releases.aspose.com/pdf/net/) och lägg sedan till dem i ditt projekt.
 
-2. **Vilka är några vanliga problem med versionshämtning i .NET-projekt?**  
-   Se till att alla NuGet-paket är uppdaterade, eftersom föråldrade bibliotek kan leda till inkonsekvenser i hämtning av versionsdata.
+**Vilka är några vanliga problem med versionshämtning i .NET-projekt?**  
+Se till att alla NuGet-paket är uppdaterade, eftersom föråldrade bibliotek kan leda till inkonsekvenser i hämtning av versionsdata.
 
-3. **Kan jag använda Aspose.PDF gratis?**  
-   Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/pdf/net/) att utvärdera funktionerna innan man köper en licens.
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/pdf/net/) att utvärdera funktionerna innan man köper en licens.
 
-4. **Var kan jag få support om jag stöter på problem med Aspose.PDF?**  
-   Besök Aspose communityforum på [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10) för hjälp från både utvecklare och Aspose supportpersonal.
+**Var kan jag få support om jag stöter på problem med Aspose.PDF?**  
+Besök Aspose communityforum på [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10) för hjälp från både utvecklare och Aspose supportpersonal.
 
-5. **Är det möjligt att hämta versionsinformation utan att använda Aspose.PDF?**  
-   Även om du kan komma åt assembly-metadata direkt i .NET, förenklar Aspose.PDF processen med ytterligare PDF-relaterade funktioner.
+**Är det möjligt att hämta versionsinformation utan att använda Aspose.PDF?**  
+Även om du kan komma åt assembly-metadata direkt i .NET, förenklar Aspose.PDF processen med ytterligare PDF-relaterade funktioner.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

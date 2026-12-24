@@ -132,16 +132,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memasukkan halaman ke dalam PDF 
 Siap untuk mencobanya? Terapkan solusinya dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya menyisipkan halaman dari beberapa PDF ke dalam satu dokumen?**  
-   Ya, dengan memproses setiap berkas sumber secara berurutan dan menyesuaikan indeks sebagaimana mestinya.
-2. **Bagaimana jika saya menemukan kesalahan dengan nomor halaman?**  
-   Periksa ulang rentang indeks dan pastikan rentang tersebut berada dalam batas total halaman dokumen Anda.
-3. **Bagaimana saya dapat menangani berkas PDF besar secara efisien?**  
-   Gunakan aliran untuk meminimalkan jejak memori, dan pertimbangkan pemrosesan dalam potongan jika perlu.
-4. **Apakah ada cara untuk melihat dulu perubahan sebelum menyimpan?**  
-   Saat ini, Aspose.PDF tidak mendukung pratinjau langsung, tetapi Anda dapat membuat keluaran antara untuk ditinjau.
-5. **Berapa biaya lisensi untuk penggunaan komersial?**  
-   Mengunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) untuk mengetahui rincian rencana harga dan pilihan.
+
+**Bisakah saya menyisipkan halaman dari beberapa PDF ke dalam satu dokumen?**  
+Ya, dengan memproses setiap berkas sumber secara berurutan dan menyesuaikan indeks sebagaimana mestinya.
+
+**Bagaimana jika saya menemukan kesalahan dengan nomor halaman?**  
+Periksa ulang rentang indeks dan pastikan rentang tersebut berada dalam batas total halaman dokumen Anda.
+
+**Bagaimana saya dapat menangani berkas PDF besar secara efisien?**  
+Gunakan aliran untuk meminimalkan jejak memori, dan pertimbangkan pemrosesan dalam potongan jika perlu.
+
+**Apakah ada cara untuk melihat dulu perubahan sebelum menyimpan?**  
+Saat ini, Aspose.PDF tidak mendukung pratinjau langsung, tetapi Anda dapat membuat keluaran antara untuk ditinjau.
+
+**Berapa biaya lisensi untuk penggunaan komersial?**  
+Mengunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) untuk mengetahui rincian rencana harga dan pilihan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

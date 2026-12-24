@@ -154,16 +154,21 @@ editor.Close();
 Ya domina los fundamentos de la búsqueda de texto y la adición de hipervínculos en archivos PDF con Aspose.PDF para .NET. Estas técnicas optimizan su flujo de trabajo al hacer que los documentos sean más interactivos y la información más accesible. Para explorar más a fondo las capacidades de Aspose.PDF, profundice en sus... [documentación](https://reference.aspose.com/pdf/net/) o experimentar con funciones adicionales.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.PDF?**
-   - Requiere .NET Core 3.1+ y se puede utilizar en entornos Windows, Linux o macOS.
-2. **¿Puedo buscar varios patrones a la vez?**
-   - Sí, modifique la expresión regular para incluir múltiples patrones separados por operadores OR lógicos (`|`).
-3. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**
-   - Considere procesar documentos en fragmentos más pequeños y utilice prácticas de gestión de memoria eficientes.
-4. **¿Es posible agregar diferentes tipos de anotaciones además de hipervínculos?**
-   - Por supuesto, Aspose.PDF admite varios tipos de anotaciones, como notas de texto, resaltados y más.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foros de Aspose](https://forum.aspose.com/c/pdf/10) Para obtener apoyo comunitario o consultar a su [documentación](https://reference.aspose.com/pdf/net/) para obtener orientación detallada.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.PDF?**  
+Requiere .NET Core 3.1+ y se puede utilizar en entornos Windows, Linux o macOS.
+
+**¿Puedo buscar varios patrones a la vez?**  
+Sí, modifique la expresión regular para incluir múltiples patrones separados por operadores OR lógicos (`|`).
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**  
+Considere procesar documentos en fragmentos más pequeños y utilice prácticas de gestión de memoria eficientes.
+
+**¿Es posible agregar diferentes tipos de anotaciones además de hipervínculos?**  
+Por supuesto, Aspose.PDF admite varios tipos de anotaciones, como notas de texto, resaltados y más.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foros de Aspose](https://forum.aspose.com/c/pdf/10) Para obtener apoyo comunitario o consultar a su [documentación](https://reference.aspose.com/pdf/net/) para obtener orientación detallada.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

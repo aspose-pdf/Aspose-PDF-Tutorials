@@ -159,20 +159,20 @@ Dengan Aspose.PDF untuk .NET, pengisian dan penjilidan formulir PDF menjadi muda
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET di proyek Visual Studio saya?**
-   - Gunakan NuGet Package Manager atau alat baris perintah seperti `dotnet add package`.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET di proyek Visual Studio saya?**  
+Gunakan NuGet Package Manager atau alat baris perintah seperti `dotnet add package`.
 
-2. **Apa proses untuk mengikat formulir PDF menggunakan Aspose.PDF?**
-   - Buat contoh Form dan gunakan metode BindPdf.
+**Apa proses untuk mengikat formulir PDF menggunakan Aspose.PDF?**  
+Buat contoh Form dan gunakan metode BindPdf.
 
-3. **Bisakah saya mengisi beberapa kolom sekaligus dengan Aspose.PDF?**
-   - Ya, Anda dapat memanggil FillField berulang kali untuk setiap bidang yang ingin Anda perbarui.
+**Bisakah saya mengisi beberapa kolom sekaligus dengan Aspose.PDF?**  
+Ya, Anda dapat memanggil FillField berulang kali untuk setiap bidang yang ingin Anda perbarui.
 
-4. **Apakah ada batasan ukuran file saat menggunakan Aspose.PDF?**
-   - Secara umum, ia menangani sebagian besar ukuran PDF secara efektif; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem.
+**Apakah ada batasan ukuran file saat menggunakan Aspose.PDF?**  
+Secara umum, ia menangani sebagian besar ukuran PDF secara efektif; namun, kinerja dapat bervariasi berdasarkan sumber daya sistem.
 
-5. **Apa yang harus saya lakukan jika nama bidang tidak cocok selama pengikatan?**
-   - Periksa kembali nama yang tepat dan kepekaan huruf besar/kecil pada bidang di PDF Anda.
+**Apa yang harus saya lakukan jika nama bidang tidak cocok selama pengikatan?**  
+Periksa kembali nama yang tepat dan kepekaan huruf besar/kecil pada bidang di PDF Anda.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

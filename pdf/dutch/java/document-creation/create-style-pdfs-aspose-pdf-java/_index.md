@@ -138,16 +138,21 @@ PDF's maken en stylen met Aspose.PDF voor Java is een krachtige manier om docume
 U mag deze technieken gerust in uw projecten implementeren!
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen een tijdelijke licentie en een gekochte licentie?**
-   - Met een tijdelijke licentie beschikt u over volledige functionaliteit zonder beperkingen voor evaluatie, terwijl u met een gekochte licentie gebruik in productie kunt maken.
-2. **Kan ik afbeeldingen aan mijn PDF toevoegen met Aspose.PDF voor Java?**
-   - Ja, Aspose.PDF ondersteunt het toevoegen van afbeeldingen via zijn `Image` klas.
-3. **Hoe verwerk ik grote documenten efficiënt met Aspose.PDF?**
-   - Optimaliseer het geheugengebruik door alleen de noodzakelijke onderdelen te laden en gebruik te maken van efficiënte gegevensverwerkingspraktijken.
-4. **Is het mogelijk om meerdere PDF's samen te voegen tot één bestand met behulp van Aspose.PDF?**
-   - Absoluut, je kunt de `PdfFileEditor` klasse voor het samenvoegen van documenten.
-5. **Kan ik de tekststijl in mijn PDF-document aanpassen?**
-   - Ja, u kunt verschillende tekststijlopties toepassen via de `TextFragment` En `TextState` klassen.
+
+**Wat is het verschil tussen een tijdelijke licentie en een gekochte licentie?**  
+Met een tijdelijke licentie beschikt u over volledige functionaliteit zonder beperkingen voor evaluatie, terwijl u met een gekochte licentie gebruik in productie kunt maken.
+
+**Kan ik afbeeldingen aan mijn PDF toevoegen met Aspose.PDF voor Java?**  
+Ja, Aspose.PDF ondersteunt het toevoegen van afbeeldingen via zijn `Image` klas.
+
+**Hoe verwerk ik grote documenten efficiënt met Aspose.PDF?**  
+Optimaliseer het geheugengebruik door alleen de noodzakelijke onderdelen te laden en gebruik te maken van efficiënte gegevensverwerkingspraktijken.
+
+**Is het mogelijk om meerdere PDF's samen te voegen tot één bestand met behulp van Aspose.PDF?**  
+Absoluut, je kunt de `PdfFileEditor` klasse voor het samenvoegen van documenten.
+
+**Kan ik de tekststijl in mijn PDF-document aanpassen?**  
+Ja, u kunt verschillende tekststijlopties toepassen via de `TextFragment` En `TextState` klassen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

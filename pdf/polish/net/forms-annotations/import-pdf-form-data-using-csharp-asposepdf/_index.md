@@ -129,16 +129,21 @@ Aby dalej eksplorować możliwości, rozważ eksperymentowanie z różnymi typam
 - Zapoznaj się z kompleksową dokumentacją Aspose.PDF, aby poznać dodatkowe funkcjonalności.
 
 ## Sekcja FAQ
-1. **Czym jest plik FDF?**
-   - Plik FDF (Form Data Format) przechowuje dane pól formularza, które można zaimportować do dokumentu PDF. Często jest używany do wymiany informacji formularza między aplikacjami.
-2. **Czy mogę importować dane bezpośrednio z plików Excel lub CSV?**
-   - Nie bezpośrednio, ale możesz przekonwertować te formaty do FDF za pomocą skryptów lub oprogramowania pośredniczącego przed zaimportowaniem ich do pliku PDF.
-3. **Czy Aspose.PDF jest zgodny z platformami .NET Core i .NET 5+?**
-   - Tak, Aspose.PDF obsługuje platformę .NET Core, a także najnowsze wersje, takie jak .NET 5 i nowsze.
-4. **Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**
-   - Upewnij się, że Twoje środowisko spełnia specyfikacje .NET Framework lub .NET Core/5+/6+.
-5. **Jak rozwiązywać problemy z importowaniem pliku Aspose.PDF?**
-   - Sprawdź ścieżki plików, upewnij się, że licencja jest poprawnie skonfigurowana i zweryfikuj zgodność formatu danych między polami formularza PDF i zawartością FDF.
+
+**Czym jest plik FDF?**  
+Plik FDF (Form Data Format) przechowuje dane pól formularza, które można zaimportować do dokumentu PDF. Często jest używany do wymiany informacji formularza między aplikacjami.
+
+**Czy mogę importować dane bezpośrednio z plików Excel lub CSV?**  
+Nie bezpośrednio, ale możesz przekonwertować te formaty do FDF za pomocą skryptów lub oprogramowania pośredniczącego przed zaimportowaniem ich do pliku PDF.
+
+**Czy Aspose.PDF jest zgodny z platformami .NET Core i .NET 5+?**  
+Tak, Aspose.PDF obsługuje platformę .NET Core, a także najnowsze wersje, takie jak .NET 5 i nowsze.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**  
+Upewnij się, że Twoje środowisko spełnia specyfikacje .NET Framework lub .NET Core/5+/6+.
+
+**Jak rozwiązywać problemy z importowaniem pliku Aspose.PDF?**  
+Sprawdź ścieżki plików, upewnij się, że licencja jest poprawnie skonfigurowana i zweryfikuj zgodność formatu danych między polami formularza PDF i zawartością FDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

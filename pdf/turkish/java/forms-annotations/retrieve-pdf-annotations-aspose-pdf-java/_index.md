@@ -136,16 +136,21 @@ Bu kılavuzu takip ederek, Java için Aspose.PDF kullanarak PDF dosyalarındaki 
 **Sonraki Adımlar**: Farklı türde açıklamalar deneyin veya PDF'leri diğer biçimlere dönüştürme gibi Aspose.PDF'nin diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF nedir?**
-   - Aspose.PDF for Java, geliştiricilerin Adobe Acrobat'a ihtiyaç duymadan Java uygulamalarında PDF dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan bir kütüphanedir.
-2. **Her türlü PDF'den ek açıklama alabilir miyim?**
-   - Evet, PDF'iniz Aspose.PDF tarafından desteklenen ek açıklamalar içerdiği sürece bunları program aracılığıyla alabilirsiniz.
-3. **Farklı açıklama türlerini nasıl işlerim?**
-   - Şu gibi belirli sınıfları kullanın: `TextAnnotation` Metinle ilgili açıklamalar için veya kütüphanede sunulan diğer türleri keşfedin.
-4. **İşleyebileceğim açıklama sayısında bir sınır var mı?**
-   - Özellikle çok büyük PDF'lerle uğraşırken, birincil sınırlama sisteminizin bellek kapasitesidir.
-5. **Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, ancak çıktı dosyalarında filigranlama ve işlenen sayfa sayısı gibi sınırlamalarla karşılaşacaksınız.
+
+**Aspose.PDF nedir?**  
+Aspose.PDF for Java, geliştiricilerin Adobe Acrobat'a ihtiyaç duymadan Java uygulamalarında PDF dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan bir kütüphanedir.
+
+**Her türlü PDF'den ek açıklama alabilir miyim?**  
+Evet, PDF'iniz Aspose.PDF tarafından desteklenen ek açıklamalar içerdiği sürece bunları program aracılığıyla alabilirsiniz.
+
+**Farklı açıklama türlerini nasıl işlerim?**  
+Şu gibi belirli sınıfları kullanın: `TextAnnotation` Metinle ilgili açıklamalar için veya kütüphanede sunulan diğer türleri keşfedin.
+
+**İşleyebileceğim açıklama sayısında bir sınır var mı?**  
+Özellikle çok büyük PDF'lerle uğraşırken, birincil sınırlama sisteminizin bellek kapasitesidir.
+
+**Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ancak çıktı dosyalarında filigranlama ve işlenen sayfa sayısı gibi sınırlamalarla karşılaşacaksınız.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF Java Referansı](https://reference.aspose.com/pdf/java/)

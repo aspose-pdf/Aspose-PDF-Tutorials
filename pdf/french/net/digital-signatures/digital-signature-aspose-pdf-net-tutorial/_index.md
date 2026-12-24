@@ -141,16 +141,20 @@ En suivant ce guide, vous avez appris à signer numériquement des PDF avec Aspo
 
 ## Section FAQ
 
-1. **Qu'est-ce que PKCS#1 ?**
-   - Une norme cryptographique pour la création de signatures sécurisées.
-2. **Comment obtenir un essai gratuit d'Aspose.PDF ?**
-   - Visitez le [Essai gratuit](https://releases.aspose.com/pdf/net/) page sur leur site Web.
-3. **Puis-je signer plusieurs pages en une seule fois ?**
-   - Oui, vous pouvez spécifier des détails de signature différents pour chaque page.
-4. **Que faire si ma signature numérique n’apparaît pas correctement ?**
-   - Vérifiez vos paramètres de rectangle et les chemins d’image.
-5. **Dans quelle mesure le processus de signature d'Aspose.PDF est-il sécurisé ?**
-   - Il utilise des méthodes de cryptage standard de l’industrie garantissant une sécurité robuste.
+**Qu'est-ce que PKCS#1 ?**  
+Une norme cryptographique pour la création de signatures sécurisées.
+
+**Comment obtenir un essai gratuit d'Aspose.PDF ?**  
+Visitez le [Essai gratuit](https://releases.aspose.com/pdf/net/) page sur leur site Web.
+
+**Puis-je signer plusieurs pages en une seule fois ?**  
+Oui, vous pouvez spécifier des détails de signature différents pour chaque page.
+
+**Que faire si ma signature numérique n’apparaît pas correctement ?**  
+Vérifiez vos paramètres de rectangle et les chemins d’image.
+
+**Dans quelle mesure le processus de signature d'Aspose.PDF est-il sécurisé ?**  
+Il utilise des méthodes de cryptage standard de l’industrie garantissant une sécurité robuste.
 
 ## Ressources
 

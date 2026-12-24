@@ -166,20 +166,20 @@ Nächste Schritte? Versuchen Sie, diese Techniken auf Ihre Projekte anzuwenden, 
 
 ## FAQ-Bereich
 
-1. **Wie beantrage ich eine vorläufige Lizenz?**
-   - Laden Sie es herunter von [Asposes Website](https://purchase.aspose.com/temporary-license/) und fügen Sie es in Ihren Code ein, indem Sie `License.setLicense("path-to-license");`.
+**Wie beantrage ich eine vorläufige Lizenz?**  
+Laden Sie es herunter von [Asposes Website](https://purchase.aspose.com/temporary-license/) und fügen Sie es in Ihren Code ein, indem Sie `License.setLicense("path-to-license");`.
 
-2. **Kann Aspose.PDF verschlüsselte PDFs verarbeiten?**
-   - Ja, mit dem entsprechenden Entschlüsselungsschlüssel oder Passwort.
+**Kann Aspose.PDF verschlüsselte PDFs verarbeiten?**  
+Ja, mit dem entsprechenden Entschlüsselungsschlüssel oder Passwort.
 
-3. **Was passiert, wenn ich auf Leistungsprobleme stoße?**
-   - Optimieren Sie die Rechteckgrößen und verarbeiten Sie Dokumente seitenweise, um die Speicherbelastung zu reduzieren.
+**Was passiert, wenn ich auf Leistungsprobleme stoße?**  
+Optimieren Sie die Rechteckgrößen und verarbeiten Sie Dokumente seitenweise, um die Speicherbelastung zu reduzieren.
 
-4. **Ist es möglich, Text über mehrere Seiten hinweg zu ersetzen?**
-   - Sie können jede Seite in einer Schleife durchlaufen, indem Sie `doc.getPages().size()` und wenden Sie dieselbe Logik an.
+**Ist es möglich, Text über mehrere Seiten hinweg zu ersetzen?**  
+Sie können jede Seite in einer Schleife durchlaufen, indem Sie `doc.getPages().size()` und wenden Sie dieselbe Logik an.
 
-5. **Wie stelle ich präzise Rechteckkoordinaten sicher?**
-   - Verwenden Sie PDF-Viewer, die Koordinatenraster anzeigen, oder Aspose.PDF-Tools für genaue Messungen.
+**Wie stelle ich präzise Rechteckkoordinaten sicher?**  
+Verwenden Sie PDF-Viewer, die Koordinatenraster anzeigen, oder Aspose.PDF-Tools für genaue Messungen.
 
 ## Ressourcen
 

@@ -146,16 +146,20 @@ Sẵn sàng để bắt đầu triển khai giải pháp này? Hãy khám phá [
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thêm hình ảnh vào nhiều trang cùng lúc không?**
-   - Có, lặp lại trên mỗi trang và gọi `AddImage` khi cần thiết.
-2. **Aspose.PDF hỗ trợ những định dạng hình ảnh nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, v.v.
-3. **Tôi phải xử lý lỗi trong quá trình này như thế nào?**
-   - Triển khai các khối try-catch để quản lý ngoại lệ một cách hiệu quả.
-4. **Có giới hạn về kích thước hình ảnh hoặc độ dài tài liệu không?**
-   - Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy luôn tối ưu hóa hình ảnh để có kết quả tốt nhất.
-5. **Aspose.PDF có thể được sử dụng trong các ứng dụng web không?**
-   - Hoàn toàn tương thích với ASP.NET và có thể tích hợp vào các dự án web.
+**Tôi có thể thêm hình ảnh vào nhiều trang cùng lúc không?**  
+Có, lặp lại trên mỗi trang và gọi `AddImage` khi cần thiết.
+
+**Aspose.PDF hỗ trợ những định dạng hình ảnh nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, v.v.
+
+**Tôi phải xử lý lỗi trong quá trình này như thế nào?**  
+Triển khai các khối try-catch để quản lý ngoại lệ một cách hiệu quả.
+
+**Có giới hạn về kích thước hình ảnh hoặc độ dài tài liệu không?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy luôn tối ưu hóa hình ảnh để có kết quả tốt nhất.
+
+**Aspose.PDF có thể được sử dụng trong các ứng dụng web không?**  
+Hoàn toàn tương thích với ASP.NET và có thể tích hợp vào các dự án web.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

@@ -147,16 +147,21 @@ namespace AsposePdfBookmarkExtractor
 準備好深入了解嗎？今天就在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF for .NET？**
-   - 一個為 .NET 應用程式內的 PDF 操作提供全面功能的函式庫。
-2. **提取書籤時如何處理異常？**
-   - 將您的程式碼包裝在 try-catch 區塊中以有效地管理任何執行時間錯誤。
-3. **我可以從加密的 PDF 中提取書籤嗎？**
-   - 是的，但您需要先使用 Aspose.PDF 的解密方法解密文件。
-4. **提取書籤時有哪些常見問題？**
-   - 由於路徑或權限不正確，可能會出現檔案未找到或存取被拒絕的錯誤。
-5. **如何為 PDF 新增書籤？**
-   - 使用 `PdfBookmarkEditor.CreateBookmarks()` 以程式設計方式加入書籤的方法。
+
+**什麼是 Aspose.PDF for .NET？**  
+一個為 .NET 應用程式內的 PDF 操作提供全面功能的函式庫。
+
+**提取書籤時如何處理異常？**  
+將您的程式碼包裝在 try-catch 區塊中以有效地管理任何執行時間錯誤。
+
+**我可以從加密的 PDF 中提取書籤嗎？**  
+是的，但您需要先使用 Aspose.PDF 的解密方法解密文件。
+
+**提取書籤時有哪些常見問題？**  
+由於路徑或權限不正確，可能會出現檔案未找到或存取被拒絕的錯誤。
+
+**如何為 PDF 新增書籤？**  
+使用 `PdfBookmarkEditor.CreateBookmarks()` 以程式設計方式加入書籤的方法。
 
 ## 資源
 - **文件**： [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)

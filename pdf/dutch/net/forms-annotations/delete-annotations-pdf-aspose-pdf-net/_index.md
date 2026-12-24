@@ -121,20 +121,20 @@ Klaar om er dieper in te duiken? Implementeer deze technieken vandaag nog in uw 
 
 ## FAQ-sectie
 
-1. **Hoe verwijder ik alle aantekeningen van een pagina?**
-   - Gebruik `Annotations.Delete()` zonder index om alle annotaties op die pagina te verwijderen.
+**Hoe verwijder ik alle aantekeningen van een pagina?**  
+Gebruik `Annotations.Delete()` zonder index om alle annotaties op die pagina te verwijderen.
 
-2. **Kan ik Aspose.PDF voor .NET gebruiken met andere programmeertalen?**
-   - Aspose.PDF is primair ontworpen voor .NET, maar er bestaan vergelijkbare bibliotheken voor Java en C++.
+**Kan ik Aspose.PDF voor .NET gebruiken met andere programmeertalen?**  
+Aspose.PDF is primair ontworpen voor .NET, maar er bestaan vergelijkbare bibliotheken voor Java en C++.
 
-3. **Is het mogelijk om specifieke typen annotaties te verwijderen?**
-   - Ja, u kunt annotaties filteren op type met behulp van eigenschappen zoals `AnnotationType`.
+**Is het mogelijk om specifieke typen annotaties te verwijderen?**  
+Ja, u kunt annotaties filteren op type met behulp van eigenschappen zoals `AnnotationType`.
 
-4. **Wat moet ik doen als ik een licentieprobleem met Aspose.PDF tegenkom?**
-   - Zorg ervoor dat uw licentie correct is geconfigureerd in uw project; raadpleeg [Aspose-ondersteuning](https://forum.aspose.com/c/pdf/10) voor hulp.
+**Wat moet ik doen als ik een licentieprobleem met Aspose.PDF tegenkom?**  
+Zorg ervoor dat uw licentie correct is geconfigureerd in uw project; raadpleeg [Aspose-ondersteuning](https://forum.aspose.com/c/pdf/10) voor hulp.
 
-5. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Overweeg om de bestandsverwerking en het geheugengebruik te optimaliseren zoals eerder besproken.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Overweeg om de bestandsverwerking en het geheugengebruik te optimaliseren zoals eerder besproken.
 
 ## Bronnen
 - **Documentatie**: Ontdek meer op [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

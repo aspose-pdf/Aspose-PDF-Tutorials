@@ -128,16 +128,21 @@ Ya domina la adición de marcadores secundarios a sus PDF con Aspose.PDF para .N
 ¿Listo para mejorar tus PDF? ¡Prueba estos cambios en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo asegurarme de que mis marcadores sean visibles en todos los dispositivos?**
-   - Asegúrese de la compatibilidad realizando pruebas en distintos lectores de PDF, ya que algunos pueden manejar los marcadores de manera diferente.
-2. **¿Puedo generar marcadores programáticamente a partir de encabezados de documentos?**
-   - Sí, utilice las funciones de extracción de texto de Aspose.PDF para identificar y crear marcadores basados en encabezados.
-3. **¿Cuáles son los beneficios de utilizar marcadores infantiles?**
-   - Proporcionan un sistema de navegación estructurado que mejora la experiencia del usuario al agrupar contenido relacionado.
-4. **¿Es posible agregar imágenes o íconos a los marcadores en Aspose.PDF para .NET?**
-   - Si bien no se admite la inserción directa de imágenes en el texto del marcador, se pueden implementar señales visuales a través del estilo y el diseño del documento.
-5. **¿Cómo puedo gestionar las actualizaciones en archivos PDF grandes sin perder los marcadores existentes?**
-   - Cargue el documento, aplique los cambios y vuelva a guardarlo para conservar los marcadores a menos que se modifiquen explícitamente.
+
+**¿Cómo puedo asegurarme de que mis marcadores sean visibles en todos los dispositivos?**  
+Asegúrese de la compatibilidad realizando pruebas en distintos lectores de PDF, ya que algunos pueden manejar los marcadores de manera diferente.
+
+**¿Puedo generar marcadores programáticamente a partir de encabezados de documentos?**  
+Sí, utilice las funciones de extracción de texto de Aspose.PDF para identificar y crear marcadores basados en encabezados.
+
+**¿Cuáles son los beneficios de utilizar marcadores infantiles?**  
+Proporcionan un sistema de navegación estructurado que mejora la experiencia del usuario al agrupar contenido relacionado.
+
+**¿Es posible agregar imágenes o íconos a los marcadores en Aspose.PDF para .NET?**  
+Si bien no se admite la inserción directa de imágenes en el texto del marcador, se pueden implementar señales visuales a través del estilo y el diseño del documento.
+
+**¿Cómo puedo gestionar las actualizaciones en archivos PDF grandes sin perder los marcadores existentes?**  
+Cargue el documento, aplique los cambios y vuelva a guardarlo para conservar los marcadores a menos que se modifiquen explícitamente.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

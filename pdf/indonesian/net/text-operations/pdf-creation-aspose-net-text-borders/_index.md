@@ -148,20 +148,20 @@ Siap untuk menyelami lebih dalam? Cobalah terapkan solusi Anda dan jelajahi doku
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menyesuaikan perataan teks dalam PDF menggunakan Aspose.PDF?**
-   - Menggunakan `TextState.HorizontalAlignment` properti untuk menyelaraskan teks ke kiri, tengah, atau kanan.
+**Bagaimana cara menyesuaikan perataan teks dalam PDF menggunakan Aspose.PDF?**  
+Menggunakan `TextState.HorizontalAlignment` properti untuk menyelaraskan teks ke kiri, tengah, atau kanan.
 
-2. **Dapatkah saya menambahkan beberapa halaman dengan tipe konten berbeda (misalnya, gambar dan tabel) ke dokumen yang sama?**
-   - Ya, gunakan metode seperti `Page.Paragraphs.Add()` untuk menambahkan berbagai jenis konten ke setiap halaman satu per satu.
+**Dapatkah saya menambahkan beberapa halaman dengan tipe konten berbeda (misalnya, gambar dan tabel) ke dokumen yang sama?**  
+Ya, gunakan metode seperti `Page.Paragraphs.Add()` untuk menambahkan berbagai jenis konten ke setiap halaman satu per satu.
 
-3. **Apakah mungkin untuk menyimpan PDF dalam format selain PDF menggunakan Aspose.PDF?**
-   - Meskipun dirancang terutama untuk manipulasi PDF, beberapa fitur konversi tersedia; lihat dokumentasi untuk spesifikasinya.
+**Apakah mungkin untuk menyimpan PDF dalam format selain PDF menggunakan Aspose.PDF?**  
+Meskipun dirancang terutama untuk manipulasi PDF, beberapa fitur konversi tersedia; lihat dokumentasi untuk spesifikasinya.
 
-4. **Bagaimana cara menangani kumpulan data besar saat membuat PDF?**
-   - Memanfaatkan paging dan mengoptimalkan strategi pemuatan data untuk mengelola memori secara efektif.
+**Bagaimana cara menangani kumpulan data besar saat membuat PDF?**  
+Memanfaatkan paging dan mengoptimalkan strategi pemuatan data untuk mengelola memori secara efektif.
 
-5. **Bagaimana jika teks saya tidak muat dalam batas halaman?**
-   - Sesuaikan posisi teks Anda atau gunakan fitur pagination otomatis yang disediakan oleh Aspose.PDF.
+**Bagaimana jika teks saya tidak muat dalam batas halaman?**  
+Sesuaikan posisi teks Anda atau gunakan fitur pagination otomatis yang disediakan oleh Aspose.PDF.
 
 ## Sumber daya
 

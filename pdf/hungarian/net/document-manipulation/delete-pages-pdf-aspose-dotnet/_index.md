@@ -143,16 +143,21 @@ Az Aspose.PDF for .NET segítségével egyszerűen törölhet bizonyos oldalakat
 Nyugodtan próbáld ki ezt a megoldást a következő .NET alkalmazásodban!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használjon memóriahatékony gyakorlatokat, például a dokumentumokat lehetőség szerint oldalanként dolgozza fel.
-2. **Törölhetek oldalakat egyszerre több PDF-ből?**
-   - Igen, haladjon végig egy PDF-gyűjteményen, és alkalmazza a törlési folyamatot mindegyikre.
-3. **Mi van, ha a licencem a fejlesztés során lejár?**
-   - Hosszabbítsa meg a próbaidőszakot, vagy vásároljon ideiglenes licencet a zavartalan hozzáférés érdekében.
-4. **Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos hibákat?**
-   - Ellenőrizze, hogy az elérési utak helyesek és elérhetőek-e, és abszolút elérési utakat használjon a kétértelműség elkerülése érdekében.
-5. **Integrálhatom az Aspose.PDF-et felhőszolgáltatásokkal?**
-   - Igen, az Aspose felhőalapú API-kat kínál, amelyek lehetővé teszik az integrációt a különböző felhőplatformokkal.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon memóriahatékony gyakorlatokat, például a dokumentumokat lehetőség szerint oldalanként dolgozza fel.
+
+**Törölhetek oldalakat egyszerre több PDF-ből?**  
+Igen, haladjon végig egy PDF-gyűjteményen, és alkalmazza a törlési folyamatot mindegyikre.
+
+**Mi van, ha a licencem a fejlesztés során lejár?**  
+Hosszabbítsa meg a próbaidőszakot, vagy vásároljon ideiglenes licencet a zavartalan hozzáférés érdekében.
+
+**Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos hibákat?**  
+Ellenőrizze, hogy az elérési utak helyesek és elérhetőek-e, és abszolút elérési utakat használjon a kétértelműség elkerülése érdekében.
+
+**Integrálhatom az Aspose.PDF-et felhőszolgáltatásokkal?**  
+Igen, az Aspose felhőalapú API-kat kínál, amelyek lehetővé teszik az integrációt a különböző felhőplatformokkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

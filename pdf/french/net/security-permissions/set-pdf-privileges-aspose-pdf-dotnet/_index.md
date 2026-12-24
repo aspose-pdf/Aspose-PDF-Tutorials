@@ -170,20 +170,20 @@ Prêt à mettre vos nouvelles compétences en pratique ? Mettez cette solution 
 
 ## Section FAQ
 
-1. **Quel est l’objectif principal de la définition des autorisations PDF ?**
-   La définition des autorisations PDF permet de contrôler les actions des utilisateurs, protégeant ainsi l’intégrité et la confidentialité des documents.
+**Quel est l’objectif principal de la définition des autorisations PDF ?**  
+La définition des autorisations PDF permet de contrôler les actions des utilisateurs, protégeant ainsi l’intégrité et la confidentialité des documents.
 
-2. **Puis-je définir plusieurs autorisations à la fois ?**
-   Oui, vous pouvez configurer diverses autorisations telles que l'impression, la copie et la modification simultanément à l'aide de `DocumentPrivilege`.
+**Puis-je définir plusieurs autorisations à la fois ?**  
+Oui, vous pouvez configurer diverses autorisations telles que l'impression, la copie et la modification simultanément à l'aide de `DocumentPrivilege`.
 
-3. **Comment gérer les erreurs dans les paramètres d’autorisation ?**
-   Assurez-vous que la séquence correcte des méthodes est suivie : liez d’abord le PDF, puis définissez les autorisations.
+**Comment gérer les erreurs dans les paramètres d’autorisation ?**  
+Assurez-vous que la séquence correcte des méthodes est suivie : liez d’abord le PDF, puis définissez les autorisations.
 
-4. **Aspose.PDF pour .NET est-il adapté au traitement de documents à grande échelle ?**
-   Oui, avec des techniques d’optimisation des performances appropriées comme le traitement par lots et une gestion efficace de la mémoire.
+**Aspose.PDF pour .NET est-il adapté au traitement de documents à grande échelle ?**  
+Oui, avec des techniques d’optimisation des performances appropriées comme le traitement par lots et une gestion efficace de la mémoire.
 
-5. **Où puis-je trouver des fonctionnalités plus avancées dans Aspose.PDF ?**
-   Découvrez le [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides détaillés sur le cryptage, la gestion des formulaires et d'autres fonctionnalités avancées.
+**Où puis-je trouver des fonctionnalités plus avancées dans Aspose.PDF ?**  
+Découvrez le [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des guides détaillés sur le cryptage, la gestion des formulaires et d'autres fonctionnalités avancées.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -146,16 +146,20 @@ Siap untuk mencobanya? Terjunlah ke dalam proyek Anda dan lihat bagaimana solusi
 
 ## Bagian FAQ
 
-1. **Apa tujuan pemberian awalan nama kelas CSS dalam konversi HTML?**
-   - Untuk memastikan gaya yang unik di beberapa dokumen yang dikonversi, menghindari konflik.
-2. **Bisakah saya menyesuaikan awalan untuk kelas CSS melebihi dua segmen?**
-   - Ya, Anda dapat menentukan string apa pun sebagai awalan untuk memenuhi kebutuhan Anda.
-3. **Bagaimana cara menangani pengecualian selama konversi PDF ke HTML?**
-   - Gunakan blok try-catch untuk menangkap dan mencatat pengecualian untuk pemecahan masalah.
-4. **Apakah mungkin untuk mengonversi beberapa PDF sekaligus menggunakan Aspose.PDF?**
-   - Tentu saja! Pemrosesan batch dapat diimplementasikan dengan melakukan iterasi melalui kumpulan dokumen.
-5. **Apa persyaratan sistem untuk menjalankan Aspose.PDF?**
-   - Pastikan Anda telah menginstal .NET Framework atau .NET Core, dan memori yang cukup untuk menangani file besar.
+**Apa tujuan pemberian awalan nama kelas CSS dalam konversi HTML?**  
+Untuk memastikan gaya yang unik di beberapa dokumen yang dikonversi, menghindari konflik.
+
+**Bisakah saya menyesuaikan awalan untuk kelas CSS melebihi dua segmen?**  
+Ya, Anda dapat menentukan string apa pun sebagai awalan untuk memenuhi kebutuhan Anda.
+
+**Bagaimana cara menangani pengecualian selama konversi PDF ke HTML?**  
+Gunakan blok try-catch untuk menangkap dan mencatat pengecualian untuk pemecahan masalah.
+
+**Apakah mungkin untuk mengonversi beberapa PDF sekaligus menggunakan Aspose.PDF?**  
+Tentu saja! Pemrosesan batch dapat diimplementasikan dengan melakukan iterasi melalui kumpulan dokumen.
+
+**Apa persyaratan sistem untuk menjalankan Aspose.PDF?**  
+Pastikan Anda telah menginstal .NET Framework atau .NET Core, dan memori yang cukup untuk menangani file besar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

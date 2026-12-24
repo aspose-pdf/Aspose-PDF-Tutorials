@@ -154,16 +154,20 @@ A következő lépések közé tartozik az Aspose.PDF fejlettebb funkcióinak fe
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Hatékony függvénykönyvtár PDF-fájlok programozott létrehozásához, módosításához és kezeléséhez .NET alkalmazásokban.
-2. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - A dokumentumokat kisebb kötegekben dolgozza fel, és figyelje a memóriahasználatot a teljesítmény optimalizálása érdekében.
-3. **Testreszabhatom a szövegbélyegzőm megjelenését?**
-   - Igen, beállíthatja a szövegbélyegzők betűméretét, stílusát, színét és átlátszóságát.
-4. **Vannak támogatások a láblécekben különböző nyelvekhez?**
-   - Az Aspose.PDF számos karakterkészletet támogat, így különféle nyelveket használhat.
-5. **Mi van, ha a lábléc nem illeszkedik megfelelően az összes oldalon?**
-   - Ellenőrizze az igazítási beállításokat és az oldalmargókat; győződjön meg arról, hogy a dokumentum elrendezése egységes.
+**Mi az Aspose.PDF .NET-hez?**  
+Hatékony függvénykönyvtár PDF-fájlok programozott létrehozásához, módosításához és kezeléséhez .NET alkalmazásokban.
+
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+A dokumentumokat kisebb kötegekben dolgozza fel, és figyelje a memóriahasználatot a teljesítmény optimalizálása érdekében.
+
+**Testreszabhatom a szövegbélyegzőm megjelenését?**  
+Igen, beállíthatja a szövegbélyegzők betűméretét, stílusát, színét és átlátszóságát.
+
+**Vannak támogatások a láblécekben különböző nyelvekhez?**  
+Az Aspose.PDF számos karakterkészletet támogat, így különféle nyelveket használhat.
+
+**Mi van, ha a lábléc nem illeszkedik megfelelően az összes oldalon?**  
+Ellenőrizze az igazítási beállításokat és az oldalmargókat; győződjön meg arról, hogy a dokumentum elrendezése egységes.
 
 ## Erőforrás
 

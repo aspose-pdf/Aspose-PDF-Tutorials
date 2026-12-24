@@ -159,20 +159,20 @@ Dzięki Aspose.PDF dla .NET wypełnianie i łączenie formularzy PDF jest dzieci
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET w projekcie Visual Studio?**
-   - Użyj Menedżera pakietów NuGet lub narzędzi wiersza poleceń, takich jak `dotnet add package`.
+**Jak zainstalować Aspose.PDF dla platformy .NET w projekcie Visual Studio?**  
+Użyj Menedżera pakietów NuGet lub narzędzi wiersza poleceń, takich jak `dotnet add package`.
 
-2. **Jaki jest proces łączenia formularza PDF za pomocą Aspose.PDF?**
-   - Utwórz instancję formularza i użyj metody BindPdf.
+**Jaki jest proces łączenia formularza PDF za pomocą Aspose.PDF?**  
+Utwórz instancję formularza i użyj metody BindPdf.
 
-3. **Czy mogę wypełnić wiele pól jednocześnie za pomocą Aspose.PDF?**
-   - Tak, możesz wywołać FillField wielokrotnie dla każdego pola, które chcesz zaktualizować.
+**Czy mogę wypełnić wiele pól jednocześnie za pomocą Aspose.PDF?**  
+Tak, możesz wywołać FillField wielokrotnie dla każdego pola, które chcesz zaktualizować.
 
-4. **Czy istnieją jakieś ograniczenia rozmiaru pliku przy korzystaniu z Aspose.PDF?**
-   - Generalnie program efektywnie obsługuje większość rozmiarów plików PDF, jednak jego wydajność może się różnić w zależności od zasobów systemowych.
+**Czy istnieją jakieś ograniczenia rozmiaru pliku przy korzystaniu z Aspose.PDF?**  
+Generalnie program efektywnie obsługuje większość rozmiarów plików PDF, jednak jego wydajność może się różnić w zależności od zasobów systemowych.
 
-5. **Co powinienem zrobić, jeśli podczas wiązania nazwa pola nie pasuje?**
-   - Sprawdź dokładnie dokładną nazwę pola w pliku PDF i uwzględnij wielkość liter.
+**Co powinienem zrobić, jeśli podczas wiązania nazwa pola nie pasuje?**  
+Sprawdź dokładnie dokładną nazwę pola w pliku PDF i uwzględnij wielkość liter.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

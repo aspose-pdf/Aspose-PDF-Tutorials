@@ -142,16 +142,21 @@ Fedezze fel a lehetőségeket az Aspose.PDF fejlettebb funkcióival, például v
 **Cselekvésre ösztönzés**Próbálja ki ezt a megoldást még ma, és tárjon fel új lehetőségeket projektjei számára!
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
-2. **Milyen képformátumok támogatottak?**
-   - Az olyan elterjedt formátumok, mint a JPEG, PNG és BMP, alapból támogatottak.
-3. **Hogyan kezeljem a nagyméretű képeket?**
-   - A jobb teljesítmény érdekében érdemes átméretezni vagy memóriahatékony technikákat alkalmazni.
-4. **Az Aspose.PDF kompatibilis az összes .NET verzióval?**
-   - A .NET Framework és a Core számos verzióját támogatja; a részletekért tekintse meg a legfrissebb dokumentációt.
-5. **Hol találok támogatást, ha szükségem van rá?**
-   - Látogassa meg a hivatalos [Aspose Fórum](https://forum.aspose.com/c/pdf/10) közösségi és szakmai támogatásért.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
+
+**Milyen képformátumok támogatottak?**  
+Az olyan elterjedt formátumok, mint a JPEG, PNG és BMP, alapból támogatottak.
+
+**Hogyan kezeljem a nagyméretű képeket?**  
+A jobb teljesítmény érdekében érdemes átméretezni vagy memóriahatékony technikákat alkalmazni.
+
+**Az Aspose.PDF kompatibilis az összes .NET verzióval?**  
+A .NET Framework és a Core számos verzióját támogatja; a részletekért tekintse meg a legfrissebb dokumentációt.
+
+**Hol találok támogatást, ha szükségem van rá?**  
+Látogassa meg a hivatalos [Aspose Fórum](https://forum.aspose.com/c/pdf/10) közösségi és szakmai támogatásért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

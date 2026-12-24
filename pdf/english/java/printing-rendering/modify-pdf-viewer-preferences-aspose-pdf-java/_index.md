@@ -156,16 +156,20 @@ In this guide, we've explored how to modify PDF viewer preferences using Aspose.
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for Java?**
-   - A library that allows developers to create, modify, and manipulate PDF documents in Java applications.
-2. **How do I get started with modifying viewer preferences?**
-   - Follow the setup steps to include Aspose.PDF in your project, then use `PdfContentEditor` as shown above.
-3. **Can I change multiple viewer preferences at once?**
-   - Yes, you can call multiple `changeViewerPreference` methods sequentially on a single PDF document.
-4. **What are some common issues when modifying PDFs with Aspose.PDF?**
-   - Common challenges include incorrect file paths and handling exceptions during file operations.
-5. **Is there support for large PDF files?**
-   - Yes, Aspose.PDF is designed to handle large files efficiently, but ensure your system resources are adequate.
+**What is Aspose.PDF for Java?**  
+A library that allows developers to create, modify, and manipulate PDF documents in Java applications.
+
+**How do I get started with modifying viewer preferences?**  
+Follow the setup steps to include Aspose.PDF in your project, then use `PdfContentEditor` as shown above.
+
+**Can I change multiple viewer preferences at once?**  
+Yes, you can call multiple `changeViewerPreference` methods sequentially on a single PDF document.
+
+**What are some common issues when modifying PDFs with Aspose.PDF?**  
+Common challenges include incorrect file paths and handling exceptions during file operations.
+
+**Is there support for large PDF files?**  
+Yes, Aspose.PDF is designed to handle large files efficiently, but ensure your system resources are adequate.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)

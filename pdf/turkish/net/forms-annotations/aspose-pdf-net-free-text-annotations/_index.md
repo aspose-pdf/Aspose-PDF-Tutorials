@@ -152,20 +152,20 @@ Aspose.PDF tarafından sunulan farklı türde açıklamalar ekleme veya PDF içe
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için güçlü bir kütüphane.
-   
-2. **Aspose.PDF ile lisanslama işlemini nasıl yaparım?**
-   - Ücretsiz denemeyle başlayın veya satın almadan önce tüm özellikleri test etmek için geçici bir lisans talep edin.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için güçlü bir kütüphane.
 
-3. **Serbest metin dışında başka türde açıklamalar ekleyebilir miyim?**
-   - Evet, Aspose.PDF damga, vurgulama ve alt çizgi gibi çeşitli açıklama türlerini destekler.
+**Aspose.PDF ile lisanslama işlemini nasıl yaparım?**  
+Ücretsiz denemeyle başlayın veya satın almadan önce tüm özellikleri test etmek için geçici bir lisans talep edin.
 
-4. **Çok sayfalı PDF'ler için destek var mı?**
-   - Kesinlikle! Aynı yöntemleri kullanarak çok sayfalı bir belgedeki herhangi bir sayfaya açıklama ekleyebilirsiniz.
+**Serbest metin dışında başka türde açıklamalar ekleyebilir miyim?**  
+Evet, Aspose.PDF damga, vurgulama ve alt çizgi gibi çeşitli açıklama türlerini destekler.
 
-5. **Açıklama eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yolların doğru şekilde belirtildiğinden emin olun ve giriş PDF'nizin salt okunur veya bozuk olmadığını doğrulayın.
+**Çok sayfalı PDF'ler için destek var mı?**  
+Kesinlikle! Aynı yöntemleri kullanarak çok sayfalı bir belgedeki herhangi bir sayfaya açıklama ekleyebilirsiniz.
+
+**Açıklama eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yolların doğru şekilde belirtildiğinden emin olun ve giriş PDF'nizin salt okunur veya bozuk olmadığını doğrulayın.
 
 ## Kaynaklar
 

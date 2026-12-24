@@ -145,20 +145,20 @@ In this tutorial, you've learned how to transform PDF files into booklets using 
 
 ## FAQ Section
 
-1. **What is the primary use of Aspose.PDF for .NET?**
-   - It's used for creating, editing, and converting PDF files in .NET applications.
+**What is the primary use of Aspose.PDF for .NET?**  
+It's used for creating, editing, and converting PDF files in .NET applications.
 
-2. **Can I create booklets with custom page sizes?**
-   - Yes, you can specify any `PageSize` enumeration value when calling `MakeBooklet`.
+**Can I create booklets with custom page sizes?**  
+Yes, you can specify any `PageSize` enumeration value when calling `MakeBooklet`.
 
-3. **How do I handle licensing issues with Aspose.PDF?**
-   - Start with a free trial or request a temporary license for evaluation purposes.
+**How do I handle licensing issues with Aspose.PDF?**  
+Start with a free trial or request a temporary license for evaluation purposes.
 
-4. **What are some common errors in booklet creation?**
-   - Common issues include incorrect file paths and insufficient permissions, which can be resolved by verifying your setup.
+**What are some common errors in booklet creation?**  
+Common issues include incorrect file paths and insufficient permissions, which can be resolved by verifying your setup.
 
-5. **Can I integrate Aspose.PDF into existing .NET applications?**
-   - Absolutely! It’s designed to be easily integrated with various .NET projects.
+**Can I integrate Aspose.PDF into existing .NET applications?**  
+Absolutely! It’s designed to be easily integrated with various .NET projects.
 
 ## Resources
 

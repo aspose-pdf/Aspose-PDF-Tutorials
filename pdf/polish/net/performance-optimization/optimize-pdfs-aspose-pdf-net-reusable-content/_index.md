@@ -162,20 +162,20 @@ Gotowy na kolejne wyzwanie? Spróbuj zoptymalizować PDF już dziś i zobacz ró
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj NuGet Package Manager, .NET CLI lub pobierz bezpośrednio z [Strona internetowa Aspose](https://releases.aspose.com/pdf/net/).
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj NuGet Package Manager, .NET CLI lub pobierz bezpośrednio z [Strona internetowa Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **Czym jest funkcja ponownego wykorzystywania zawartości strony?**
-   - Umożliwia przechowywanie w plikach PDF powtarzających się elementów na różnych stronach w jednym miejscu, co zmniejsza rozmiar pliku.
+**Czym jest funkcja ponownego wykorzystywania zawartości strony?**  
+Umożliwia przechowywanie w plikach PDF powtarzających się elementów na różnych stronach w jednym miejscu, co zmniejsza rozmiar pliku.
 
-3. **Czy mogę używać Aspose.PDF dla platformy .NET bez konieczności zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub tymczasowej licencji zapewniającej tymczasowy dostęp do pełnego zakresu funkcji.
+**Czy mogę używać Aspose.PDF dla platformy .NET bez konieczności zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub tymczasowej licencji zapewniającej tymczasowy dostęp do pełnego zakresu funkcji.
 
-4. **Jakie są korzyści z optymalizacji plików PDF?**
-   - Mniejsze wymagania dotyczące przestrzeni dyskowej, szybszy czas ładowania i ulepszone możliwości udostępniania.
+**Jakie są korzyści z optymalizacji plików PDF?**  
+Mniejsze wymagania dotyczące przestrzeni dyskowej, szybszy czas ładowania i ulepszone możliwości udostępniania.
 
-5. **Jak zastosować licencję w Aspose.PDF?**
-   - Używać `SetLicense` metodę ze ścieżką pliku licencji, aby odblokować wszystkie funkcje.
+**Jak zastosować licencję w Aspose.PDF?**  
+Używać `SetLicense` metodę ze ścieżką pliku licencji, aby odblokować wszystkie funkcje.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

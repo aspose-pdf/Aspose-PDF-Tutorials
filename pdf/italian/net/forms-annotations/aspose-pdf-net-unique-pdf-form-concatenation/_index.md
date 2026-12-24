@@ -138,20 +138,20 @@ Come passo successivo, esplora le funzionalità più avanzate di Aspose.PDF per 
 
 ## Sezione FAQ
 
-1. **Come faccio a gestire i nomi di campo duplicati nei moduli PDF?**
-   - Utilizzo `PdfFileEditor` con `KeepFieldsUnique = true`.
+**Come faccio a gestire i nomi di campo duplicati nei moduli PDF?**  
+Utilizzo `PdfFileEditor` con `KeepFieldsUnique = true`.
 
-2. **Aspose.PDF per .NET può concatenare più di due file PDF contemporaneamente?**
-   - Sì, passando un array di percorsi di file al `Concatenate` metodo.
+**Aspose.PDF per .NET può concatenare più di due file PDF contemporaneamente?**  
+Sì, passando un array di percorsi di file al `Concatenate` metodo.
 
-3. **Cosa succede se riscontro un problema di memoria durante l'elaborazione di PDF di grandi dimensioni?**
-   - Ottimizza l'utilizzo delle risorse e valuta la possibilità di suddividere le attività in lotti più piccoli.
+**Cosa succede se riscontro un problema di memoria durante l'elaborazione di PDF di grandi dimensioni?**  
+Ottimizza l'utilizzo delle risorse e valuta la possibilità di suddividere le attività in lotti più piccoli.
 
-4. **Quando si utilizza Aspose.PDF, nei nomi dei campi sono supportati caratteri non latini?**
-   - Sì, Aspose.PDF supporta i caratteri Unicode.
+**Quando si utilizza Aspose.PDF, nei nomi dei campi sono supportati caratteri non latini?**  
+Sì, Aspose.PDF supporta i caratteri Unicode.
 
-5. **Come posso automatizzare la concatenazione dei moduli PDF in una pipeline CI/CD?**
-   - Integra Aspose.PDF per .NET con i tuoi script di build per semplificare il processo.
+**Come posso automatizzare la concatenazione dei moduli PDF in una pipeline CI/CD?**  
+Integra Aspose.PDF per .NET con i tuoi script di build per semplificare il processo.
 
 ## Risorse
 

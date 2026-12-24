@@ -146,20 +146,20 @@ Versuchen Sie, diese Konzepte in Ihren Projekten zu implementieren, um zu sehen,
 
 ## FAQ-Bereich
 
-1. **Was ist eine unsichtbare Anmerkung?**
-   - Mit einer unsichtbaren Anmerkung können Sie Informationen in eine PDF-Datei einbetten, die beim Anzeigen des Dokuments nicht sichtbar sind, aber programmgesteuert oder bei bestimmten Vorgängen wie dem Drucken verwendet werden können.
+**Was ist eine unsichtbare Anmerkung?**  
+Mit einer unsichtbaren Anmerkung können Sie Informationen in eine PDF-Datei einbetten, die beim Anzeigen des Dokuments nicht sichtbar sind, aber programmgesteuert oder bei bestimmten Vorgängen wie dem Drucken verwendet werden können.
 
-2. **Kann ich die Schriftgröße einer unsichtbaren Anmerkung ändern?**
-   - Ja, passen Sie es über die `DefaultAppearance` Parameter beim Erstellen des Annotationsobjekts.
+**Kann ich die Schriftgröße einer unsichtbaren Anmerkung ändern?**  
+Ja, passen Sie es über die `DefaultAppearance` Parameter beim Erstellen des Annotationsobjekts.
 
-3. **Wie stelle ich sicher, dass meine Anmerkungen nur gedruckt und nicht auf dem Bildschirm angezeigt werden?**
-   - Verwenden Sie die `AnnotationFlags.NoView | AnnotationFlags.Print` Kombination in Ihren Annotation-Flags-Einstellungen.
+**Wie stelle ich sicher, dass meine Anmerkungen nur gedruckt und nicht auf dem Bildschirm angezeigt werden?**  
+Verwenden Sie die `AnnotationFlags.NoView | AnnotationFlags.Print` Kombination in Ihren Annotation-Flags-Einstellungen.
 
-4. **Ist die Verwendung von Aspose.PDF für kommerzielle Projekte kostenlos?**
-   - Eine kostenlose Testversion ist verfügbar, für die uneingeschränkte kommerzielle Nutzung ist jedoch der Erwerb einer Lizenz erforderlich.
+**Ist die Verwendung von Aspose.PDF für kommerzielle Projekte kostenlos?**  
+Eine kostenlose Testversion ist verfügbar, für die uneingeschränkte kommerzielle Nutzung ist jedoch der Erwerb einer Lizenz erforderlich.
 
-5. **Was soll ich tun, wenn meine Anmerkungen nicht richtig gespeichert werden?**
-   - Stellen Sie sicher, dass Sie die neueste Version von Aspose.PDF verwenden, und überprüfen Sie vor dem Speichern, ob Ihre Dokumentpfade richtig eingestellt sind.
+**Was soll ich tun, wenn meine Anmerkungen nicht richtig gespeichert werden?**  
+Stellen Sie sicher, dass Sie die neueste Version von Aspose.PDF verwenden, und überprüfen Sie vor dem Speichern, ob Ihre Dokumentpfade richtig eingestellt sind.
 
 ## Ressourcen
 

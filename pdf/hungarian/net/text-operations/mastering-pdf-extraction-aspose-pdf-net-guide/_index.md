@@ -171,20 +171,21 @@ Készen áll a szöveg kinyerésére PDF-jeiből? Használja ezt a megoldást, �
 ## GYIK szekció
 
 ### Gyakori kérdések
-1. **Hogyan telepíthetem az Aspose.PDF fájlt egy .NET Core projektbe?**
-   - Használd a `.NET CLI` parancs: `dotnet add package Aspose.PDF`.
 
-2. **Ki tudok nyerni szöveget jelszóval védett PDF fájlokból?**
-   - Igen, adja meg a jelszót a dokumentum betöltésekor a következővel: `Document doc = new Document(dataDir, "password");`.
+**Hogyan telepíthetem az Aspose.PDF fájlt egy .NET Core projektbe?**  
+Használd a `.NET CLI` parancs: `dotnet add package Aspose.PDF`.
 
-3. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   - Dokumentumok részeiben történő feldolgozása és a memóriahasználat kezelése a fent vázolt ajánlott gyakorlatok segítségével.
+**Ki tudok nyerni szöveget jelszóval védett PDF fájlokból?**  
+Igen, adja meg a jelszót a dokumentum betöltésekor a következővel: `Document doc = new Document(dataDir, "password");`.
 
-4. **Az Aspose.PDF kompatibilis mind a .NET Frameworkkel, mind a .NET Core-ral?**
-   - Igen, a .NET keretrendszer több verzióját is támogatja, beleértve a .NET Core-t is.
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Dokumentumok részeiben történő feldolgozása és a memóriahasználat kezelése a fent vázolt ajánlott gyakorlatok segítségével.
 
-5. **Milyen gyakori problémák merülhetnek fel PDF-ekből szöveg kinyerésekor?**
-   - A problémák közé tartozik a helytelen elrendezésfelismerés és a memória túlterhelés; ezek enyhíthetők a többoszlopos feldolgozás engedélyezésével és a teljesítménybeállítások optimalizálásával.
+**Az Aspose.PDF kompatibilis mind a .NET Frameworkkel, mind a .NET Core-ral?**  
+Igen, a .NET keretrendszer több verzióját is támogatja, beleértve a .NET Core-t is.
+
+**Milyen gyakori problémák merülhetnek fel PDF-ekből szöveg kinyerésekor?**  
+A problémák közé tartozik a helytelen elrendezésfelismerés és a memória túlterhelés; ezek enyhíthetők a többoszlopos feldolgozás engedélyezésével és a teljesítménybeállítások optimalizálásával.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

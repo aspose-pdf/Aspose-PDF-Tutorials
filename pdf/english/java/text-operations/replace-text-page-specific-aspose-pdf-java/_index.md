@@ -179,20 +179,20 @@ Why not give it a try and see how you can streamline your document editing tasks
 
 ## FAQ Section
 
-1. **Can I replace multiple instances of a word on one page?**
-   Yes, `TextFragmentAbsorber` replaces all occurrences within the specified parameters.
+**Can I replace multiple instances of a word on one page?**  
+Yes, `TextFragmentAbsorber` replaces all occurrences within the specified parameters.
 
-2. **What if my PDF is password protected?**
-   You'll need to unlock the PDF before making edits using Aspose.PDF's decryption methods.
+**What if my PDF is password protected?**  
+You'll need to unlock the PDF before making edits using Aspose.PDF's decryption methods.
 
-3. **How can I handle text replacement across multiple documents simultaneously?**
-   Implement a loop to iterate over files and apply `TextFragmentAbsorber` for batch processing.
+**How can I handle text replacement across multiple documents simultaneously?**  
+Implement a loop to iterate over files and apply `TextFragmentAbsorber` for batch processing.
 
-4. **Does this method preserve formatting?**
-   Yes, it maintains existing formatting around the replaced text unless specifically altered.
+**Does this method preserve formatting?**  
+Yes, it maintains existing formatting around the replaced text unless specifically altered.
 
-5. **Where can I find more examples of using Aspose.PDF with Java?**
-   Visit the [Aspose PDF documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and samples.
+**Where can I find more examples of using Aspose.PDF with Java?**  
+Visit the [Aspose PDF documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and samples.
 
 ## Resources
 

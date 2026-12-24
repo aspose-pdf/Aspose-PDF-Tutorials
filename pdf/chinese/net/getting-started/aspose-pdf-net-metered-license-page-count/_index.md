@@ -147,20 +147,20 @@ Aspose.PDF 的功能不仅限于应用许可证和计算页数：
 
 ## 常见问题解答部分
 
-1. **Aspose.PDF 中的计量许可证是什么？**
-   - 计量许可证根据指定的参数限制使用，允许有限制地试用。
-   
-2. **如何安装 Aspose.PDF for .NET？**
-   - 按照上面所述使用 NuGet 包管理器或 .NET CLI。
+**Aspose.PDF 中的计量许可证是什么？**  
+计量许可证根据指定的参数限制使用，允许有限制地试用。
 
-3. **我可以在没有许可证的情况下使用 Aspose.PDF 吗？**
-   - 是的，但您会遇到评估限制，例如水印和页面处理限制。
+**如何安装 Aspose.PDF for .NET？**  
+按照上面所述使用 NuGet 包管理器或 .NET CLI。
 
-4. **如何使用 Aspose.PDF 从 PDF 中检索元数据？**
-   - 使用 `Document.Info` 属性来访问各种文档详细信息，如作者或创建日期。
+**我可以在没有许可证的情况下使用 Aspose.PDF 吗？**  
+是的，但您会遇到评估限制，例如水印和页面处理限制。
 
-5. **Aspose.PDF 是否支持 .NET Core？**
-   - 是的，Aspose.PDF 与 .NET Standard 兼容，因此可以在 .NET Core 项目上运行。
+**如何使用 Aspose.PDF 从 PDF 中检索元数据？**  
+使用 `Document.Info` 属性来访问各种文档详细信息，如作者或创建日期。
+
+**Aspose.PDF 是否支持 .NET Core？**  
+是的，Aspose.PDF 与 .NET Standard 兼容，因此可以在 .NET Core 项目上运行。
 
 ## 资源
 

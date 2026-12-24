@@ -146,16 +146,20 @@ Vous maîtrisez désormais le chargement, la modification et l'enregistrement de
 
 ## Section FAQ
 
-1. **Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des méthodes économes en mémoire, comme le streaming, lorsque cela est possible, et assurez-vous de fermer les documents rapidement.
-2. **Puis-je modifier les champs de formulaire non textuels à l'aide d'Aspose.PDF ?**
-   - Oui, il prend en charge différents types de champs, notamment les cases à cocher et les boutons radio.
-3. **Existe-t-il un moyen d’ajouter de nouveaux champs de formulaire à un PDF existant ?**
-   - Absolument ! Vous pouvez créer et ajouter de nouveaux champs selon vos besoins.
-4. **Que se passe-t-il si ma licence expire pendant le développement ?**
-   - Contactez le support Aspose pour obtenir de l'aide ou mettre à niveau votre licence avant son expiration.
-5. **Comment résoudre les erreurs lors du chargement des documents ?**
-   - Assurez-vous que le chemin du fichier est correct et vérifiez si le format PDF est pris en charge par Aspose.PDF.
+**Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des méthodes économes en mémoire, comme le streaming, lorsque cela est possible, et assurez-vous de fermer les documents rapidement.
+
+**Puis-je modifier les champs de formulaire non textuels à l'aide d'Aspose.PDF ?**  
+Oui, il prend en charge différents types de champs, notamment les cases à cocher et les boutons radio.
+
+**Existe-t-il un moyen d’ajouter de nouveaux champs de formulaire à un PDF existant ?**  
+Absolument ! Vous pouvez créer et ajouter de nouveaux champs selon vos besoins.
+
+**Que se passe-t-il si ma licence expire pendant le développement ?**  
+Contactez le support Aspose pour obtenir de l'aide ou mettre à niveau votre licence avant son expiration.
+
+**Comment résoudre les erreurs lors du chargement des documents ?**  
+Assurez-vous que le chemin du fichier est correct et vérifiez si le format PDF est pris en charge par Aspose.PDF.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/java/)

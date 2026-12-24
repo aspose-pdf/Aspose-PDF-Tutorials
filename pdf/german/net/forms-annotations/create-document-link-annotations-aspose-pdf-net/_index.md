@@ -183,20 +183,20 @@ In diesem Tutorial haben wir das Erstellen und Konfigurieren von Dokumentlink-An
 
 ## FAQ-Bereich
 
-1. **Was ist eine Linkanmerkung in PDF?**  
-   Mithilfe einer Linkanmerkung können Benutzer zwischen Abschnitten innerhalb einer PDF-Datei oder zu externen Dokumenten navigieren und so die Navigationseffizienz verbessern.
+**Was ist eine Linkanmerkung in PDF?**  
+Mithilfe einer Linkanmerkung können Benutzer zwischen Abschnitten innerhalb einer PDF-Datei oder zu externen Dokumenten navigieren und so die Navigationseffizienz verbessern.
 
-2. **Kann ich die Farbe von Anmerkungen dynamisch ändern?**  
-   Ja, Sie können jede RGB-Farbe einstellen mit `Color.FromRgb()` Methode für Ihre Anmerkungen.
+**Kann ich die Farbe von Anmerkungen dynamisch ändern?**  
+Ja, Sie können jede RGB-Farbe einstellen mit `Color.FromRgb()` Methode für Ihre Anmerkungen.
 
-3. **Wie gehe ich mit mehreren Seiten mit Anmerkungen um?**  
-   Iterieren Sie über jede Seite im `Document.Pages` Sammlung und wenden Sie nach Bedarf Anmerkungen an.
+**Wie gehe ich mit mehreren Seiten mit Anmerkungen um?**  
+Iterieren Sie über jede Seite im `Document.Pages` Sammlung und wenden Sie nach Bedarf Anmerkungen an.
 
-4. **Was soll ich tun, wenn beim Erstellen der Anmerkungen Fehler auftreten?**  
-   Stellen Sie sicher, dass die Pfade korrekt sind, suchen Sie nach Nullreferenzen und überprüfen Sie, ob Ihre Dokumentstruktur die beabsichtigten Änderungen unterstützt.
+**Was soll ich tun, wenn beim Erstellen der Anmerkungen Fehler auftreten?**  
+Stellen Sie sicher, dass die Pfade korrekt sind, suchen Sie nach Nullreferenzen und überprüfen Sie, ob Ihre Dokumentstruktur die beabsichtigten Änderungen unterstützt.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.PDF für .NET?**  
-   Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/pdf/net/) oder ihr Support-Forum für detaillierte Anleitungen und Community-Hilfe.
+**Wo finde ich weitere Ressourcen zu Aspose.PDF für .NET?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/pdf/net/) oder ihr Support-Forum für detaillierte Anleitungen und Community-Hilfe.
 
 ## Ressourcen
 

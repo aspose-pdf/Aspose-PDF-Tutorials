@@ -155,16 +155,25 @@ Pronto para experimentar? Implemente estas etapas em seus projetos e veja as mel
 
 ## Seção de perguntas frequentes
 
-1. **P:** Como posso garantir que as atualizações de página sejam salvas corretamente?
-   - **UM:** Ligue sempre `save()` após fazer alterações, especificando um caminho de saída válido.
-2. **P:** Posso redimensionar todas as páginas de uma vez?
-   - **UM:** Sim, percorra as páginas do documento e aplique alterações de tamanho a cada uma delas.
-3. **P:** se o redimensionamento da minha página não aparecer no arquivo salvo?
-   - **UM:** Verifique se o documento foi carregado corretamente e se os caminhos salvos estão acessíveis.
-4. **P:** Como faço para converter polegadas para pontos com precisão?
-   - **UM:** Use o fator de conversão: 1 polegada = 72 pontos.
-5. **P:** Existe um limite de quantas páginas podem ser redimensionadas de uma só vez?
-   - **UM:** Não há limite específico, mas o desempenho pode variar com base nos recursos do sistema e no tamanho do documento.
+****  
+Como posso garantir que as atualizações de página sejam salvas corretamente?
+- **UM:** Ligue sempre `save()` após fazer alterações, especificando um caminho de saída válido.
+
+****  
+Posso redimensionar todas as páginas de uma vez?
+- **UM:** Sim, percorra as páginas do documento e aplique alterações de tamanho a cada uma delas.
+
+****  
+se o redimensionamento da minha página não aparecer no arquivo salvo?
+- **UM:** Verifique se o documento foi carregado corretamente e se os caminhos salvos estão acessíveis.
+
+****  
+Como faço para converter polegadas para pontos com precisão?
+- **UM:** Use o fator de conversão: 1 polegada = 72 pontos.
+
+****  
+Existe um limite de quantas páginas podem ser redimensionadas de uma só vez?
+- **UM:** Não há limite específico, mas o desempenho pode variar com base nos recursos do sistema e no tamanho do documento.
 
 ## Recursos
 - **Documentação:** [Referência Java do Aspose PDF](https://reference.aspose.com/pdf/java/)

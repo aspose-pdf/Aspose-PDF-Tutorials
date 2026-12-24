@@ -167,20 +167,20 @@ Prêt à essayer ? Appliquez ces techniques à vos projets et améliorez votre 
 
 ## Section FAQ
 
-1. **Comment personnaliser davantage l'apparence du tampon d'image ?**
-   - Explorez davantage d’options de configuration telles que les styles de bordure, les réglages de couleur et les paramètres d’alignement.
+**Comment personnaliser davantage l'apparence du tampon d'image ?**  
+Explorez davantage d’options de configuration telles que les styles de bordure, les réglages de couleur et les paramètres d’alignement.
 
-2. **Puis-je appliquer plusieurs tampons en une seule fois ?**
-   - Oui, parcourez les pages et ajoutez différents tampons à chacune selon vos besoins.
+**Puis-je appliquer plusieurs tampons en une seule fois ?**  
+Oui, parcourez les pages et ajoutez différents tampons à chacune selon vos besoins.
 
-3. **Que faire si mes fichiers PDF sont très volumineux ?**
-   - Envisagez de les traiter par morceaux ou d'utiliser les méthodes efficaces en termes de mémoire d'Aspose.
+**Que faire si mes fichiers PDF sont très volumineux ?**  
+Envisagez de les traiter par morceaux ou d'utiliser les méthodes efficaces en termes de mémoire d'Aspose.
 
-4. **Y a-t-il une limite au nombre de tampons d'image que je peux utiliser ?**
-   - Aucune limite inhérente, mais les performances peuvent varier en fonction de la taille et de la complexité du document.
+**Y a-t-il une limite au nombre de tampons d'image que je peux utiliser ?**  
+Aucune limite inhérente, mais les performances peuvent varier en fonction de la taille et de la complexité du document.
 
-5. **Comment gérer les exceptions lors de l'estampillage ?**
-   - Implémentez une gestion appropriée des exceptions pour capturer et résoudre des problèmes tels que des erreurs d’accès aux fichiers ou des chemins non valides.
+**Comment gérer les exceptions lors de l'estampillage ?**  
+Implémentez une gestion appropriée des exceptions pour capturer et résoudre des problèmes tels que des erreurs d’accès aux fichiers ou des chemins non valides.
 
 ## Ressources
 

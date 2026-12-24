@@ -146,20 +146,20 @@ Cobalah menerapkan konsep ini dalam proyek Anda untuk melihat bagaimana konsep i
 
 ## Bagian FAQ
 
-1. **Apa itu anotasi tak terlihat?**
-   - Anotasi tak terlihat memungkinkan Anda menyematkan informasi dalam PDF yang tidak terlihat saat melihat dokumen tetapi dapat digunakan secara terprogram atau selama operasi tertentu seperti pencetakan.
+**Apa itu anotasi tak terlihat?**  
+Anotasi tak terlihat memungkinkan Anda menyematkan informasi dalam PDF yang tidak terlihat saat melihat dokumen tetapi dapat digunakan secara terprogram atau selama operasi tertentu seperti pencetakan.
 
-2. **Bisakah saya mengubah ukuran font pada anotasi yang tidak terlihat?**
-   - Ya, sesuaikan melalui `DefaultAppearance` parameter saat membuat objek anotasi.
+**Bisakah saya mengubah ukuran font pada anotasi yang tidak terlihat?**  
+Ya, sesuaikan melalui `DefaultAppearance` parameter saat membuat objek anotasi.
 
-3. **Bagaimana cara memastikan anotasi saya hanya dicetak dan tidak dilihat di layar?**
-   - Gunakan `AnnotationFlags.NoView | AnnotationFlags.Print` kombinasi dalam pengaturan bendera anotasi Anda.
+**Bagaimana cara memastikan anotasi saya hanya dicetak dan tidak dilihat di layar?**  
+Gunakan `AnnotationFlags.NoView | AnnotationFlags.Print` kombinasi dalam pengaturan bendera anotasi Anda.
 
-4. **Apakah Aspose.PDF gratis untuk digunakan untuk proyek komersial?**
-   - Uji coba gratis tersedia, tetapi pembelian lisensi diperlukan untuk penggunaan komersial penuh tanpa batasan.
+**Apakah Aspose.PDF gratis untuk digunakan untuk proyek komersial?**  
+Uji coba gratis tersedia, tetapi pembelian lisensi diperlukan untuk penggunaan komersial penuh tanpa batasan.
 
-5. **Apa yang harus saya lakukan jika anotasi saya tidak tersimpan dengan benar?**
-   - Pastikan Anda menggunakan Aspose.PDF versi terbaru dan periksa apakah jalur dokumen Anda telah diatur dengan benar sebelum menyimpan.
+**Apa yang harus saya lakukan jika anotasi saya tidak tersimpan dengan benar?**  
+Pastikan Anda menggunakan Aspose.PDF versi terbaru dan periksa apakah jalur dokumen Anda telah diatur dengan benar sebelum menyimpan.
 
 ## Sumber daya
 

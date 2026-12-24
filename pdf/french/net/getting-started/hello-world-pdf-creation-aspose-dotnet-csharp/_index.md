@@ -156,20 +156,20 @@ Félicitations ! Vous venez de créer votre premier document PDF avec le texte 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Une bibliothèque puissante pour créer et manipuler des fichiers PDF dans les applications .NET.
+**Qu'est-ce qu'Aspose.PDF ?**  
+Une bibliothèque puissante pour créer et manipuler des fichiers PDF dans les applications .NET.
 
-2. **Comment installer Aspose.PDF dans mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet, l’interface de ligne de commande .NET ou la console du gestionnaire de packages comme décrit précédemment.
+**Comment installer Aspose.PDF dans mon projet ?**  
+Utilisez le gestionnaire de packages NuGet, l’interface de ligne de commande .NET ou la console du gestionnaire de packages comme décrit précédemment.
 
-3. **Puis-je utiliser Aspose.PDF sans licence ?**
-   - Vous pouvez commencer par un essai gratuit pour tester ses fonctionnalités, mais une licence valide est requise pour une utilisation commerciale.
+**Puis-je utiliser Aspose.PDF sans licence ?**  
+Vous pouvez commencer par un essai gratuit pour tester ses fonctionnalités, mais une licence valide est requise pour une utilisation commerciale.
 
-4. **Où puis-je trouver des exemples plus avancés d’utilisation d’Aspose.PDF ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/pdf/net/) ou explorez les forums communautaires pour des extraits de code et des solutions partagés.
+**Où puis-je trouver des exemples plus avancés d’utilisation d’Aspose.PDF ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/pdf/net/) ou explorez les forums communautaires pour des extraits de code et des solutions partagés.
 
-5. **Quels types d’opérations PDF puis-je effectuer avec Aspose.PDF ?**
-   - Au-delà de la création de simples documents texte, vous pouvez manipuler des PDF existants, ajouter des images et des graphiques, gérer des pages et bien plus encore.
+**Quels types d’opérations PDF puis-je effectuer avec Aspose.PDF ?**  
+Au-delà de la création de simples documents texte, vous pouvez manipuler des PDF existants, ajouter des images et des graphiques, gérer des pages et bien plus encore.
 
 ## Ressources
 

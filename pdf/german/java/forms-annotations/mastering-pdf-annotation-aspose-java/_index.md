@@ -151,20 +151,20 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie PDF-Anmerkungen m
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF?**
-   - Aspose.PDF für Java ist eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien in Java-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
+**Was ist Aspose.PDF?**  
+Aspose.PDF für Java ist eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien in Java-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
 
-2. **Wie gehe ich mit Lizenzen in Aspose.PDF um?**
-   - Sie können eine vorläufige Lizenz beantragen oder über das [Einkaufsportal](https://purchase.aspose.com/buy).
+**Wie gehe ich mit Lizenzen in Aspose.PDF um?**  
+Sie können eine vorläufige Lizenz beantragen oder über das [Einkaufsportal](https://purchase.aspose.com/buy).
 
-3. **Kann ich mehrere Seiten gleichzeitig verarbeiten?**
-   - Ja, Sie können jede Seite durchlaufen und auf Anmerkungen zugreifen, ähnlich wie wir die erste Seite verarbeitet haben.
+**Kann ich mehrere Seiten gleichzeitig verarbeiten?**  
+Ja, Sie können jede Seite durchlaufen und auf Anmerkungen zugreifen, ähnlich wie wir die erste Seite verarbeitet haben.
 
-4. **Ist Aspose.PDF Java Open Source?**
-   - Nein, es handelt sich um eine kommerzielle Bibliothek mit kostenlosen Testversionen zu Evaluierungszwecken.
+**Ist Aspose.PDF Java Open Source?**  
+Nein, es handelt sich um eine kommerzielle Bibliothek mit kostenlosen Testversionen zu Evaluierungszwecken.
 
-5. **Wie kann ich zu Aspose.PDF beitragen oder Probleme melden?**
-   - Für Support und Feedback besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10).
+**Wie kann ich zu Aspose.PDF beitragen oder Probleme melden?**  
+Für Support und Feedback besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 ## Ressourcen
 

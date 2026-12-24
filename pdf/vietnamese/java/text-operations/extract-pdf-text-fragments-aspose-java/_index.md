@@ -204,13 +204,17 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có kỹ năn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho Java là gì?**
-   - Aspose.PDF for Java là một thư viện toàn diện để tạo, xử lý và chuyển đổi tài liệu PDF trong các ứng dụng Java.
-2. **Tôi có thể trích xuất văn bản từ các tệp PDF đã quét không?**
-   - Có, khi sử dụng chức năng OCR do Aspose.PDF cung cấp, bạn có thể xử lý tài liệu đã quét để trích xuất nội dung văn bản.
-3. **Tôi phải xử lý văn bản xoay trong tệp PDF của mình như thế nào?**
-   - Các `TextFragmentState` Lớp này cung cấp thông tin về việc xoay các đoạn văn bản, cho phép bạn quản lý và điều chỉnh cho phù hợp.
-4. **Có mất phí khi sử dụng Aspose.PDF cho Java không?**
-   - Có bản dùng thử miễn phí, nhưng để có đầy đủ chức năng, hãy cân nhắc mua giấy phép hoặc xin giấy phép tạm thời.
-5. **Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.PDF ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose](https://docs.aspose.com/pdf/java/) và diễn đàn cộng đồng để biết thêm thông tin và trợ giúp.
+**Aspose.PDF dành cho Java là gì?**  
+Aspose.PDF for Java là một thư viện toàn diện để tạo, xử lý và chuyển đổi tài liệu PDF trong các ứng dụng Java.
+
+**Tôi có thể trích xuất văn bản từ các tệp PDF đã quét không?**  
+Có, khi sử dụng chức năng OCR do Aspose.PDF cung cấp, bạn có thể xử lý tài liệu đã quét để trích xuất nội dung văn bản.
+
+**Tôi phải xử lý văn bản xoay trong tệp PDF của mình như thế nào?**  
+Các `TextFragmentState` Lớp này cung cấp thông tin về việc xoay các đoạn văn bản, cho phép bạn quản lý và điều chỉnh cho phù hợp.
+
+**Có mất phí khi sử dụng Aspose.PDF cho Java không?**  
+Có bản dùng thử miễn phí, nhưng để có đầy đủ chức năng, hãy cân nhắc mua giấy phép hoặc xin giấy phép tạm thời.
+
+**Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.PDF ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose](https://docs.aspose.com/pdf/java/) và diễn đàn cộng đồng để biết thêm thông tin và trợ giúp.

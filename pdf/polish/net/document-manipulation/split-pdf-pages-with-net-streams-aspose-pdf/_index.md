@@ -125,20 +125,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak dzielić pliki PDF od określon
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami podczas dzielenia pliku PDF?**
-   - Upewnij się, że wszystkie strumienie są prawidłowo zarządzane i używaj bloków try-catch w przypadku operacji o znaczeniu krytycznym.
+**Jak radzić sobie z błędami podczas dzielenia pliku PDF?**  
+Upewnij się, że wszystkie strumienie są prawidłowo zarządzane i używaj bloków try-catch w przypadku operacji o znaczeniu krytycznym.
 
-2. **Czy mogę podzielić plik PDF na kilka plików, zaczynając od różnych stron?**
-   - Tak, za pomocą PdfFileEditor `SplitToPages` metoda z określonymi zakresami stron.
+**Czy mogę podzielić plik PDF na kilka plików, zaczynając od różnych stron?**  
+Tak, za pomocą PdfFileEditor `SplitToPages` metoda z określonymi zakresami stron.
 
-3. **Jaka jest maksymalna liczba stron, które mogę obsłużyć w jednej operacji?**
-   - Aspose.PDF dla platformy .NET pozwala wydajnie zarządzać dużymi dokumentami. Należy jednak monitorować użycie pamięci w przypadku wyjątkowo dużych plików.
+**Jaka jest maksymalna liczba stron, które mogę obsłużyć w jednej operacji?**  
+Aspose.PDF dla platformy .NET pozwala wydajnie zarządzać dużymi dokumentami. Należy jednak monitorować użycie pamięci w przypadku wyjątkowo dużych plików.
 
-4. **Jak uzyskać tymczasową licencję na rozszerzone testy?**
-   - Wejdź na stronę Aspose i za pośrednictwem portalu zakupowego poproś o tymczasową licencję.
+**Jak uzyskać tymczasową licencję na rozszerzone testy?**  
+Wejdź na stronę Aspose i za pośrednictwem portalu zakupowego poproś o tymczasową licencję.
 
-5. **Gdzie mogę znaleźć więcej przykładów i dokumentacji dotyczącej manipulowania plikami PDF?**
-   - Oficjalna dokumentacja Aspose.PDF zawiera obszerne przewodniki i przykłady kodu: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)
+**Gdzie mogę znaleźć więcej przykładów i dokumentacji dotyczącej manipulowania plikami PDF?**  
+Oficjalna dokumentacja Aspose.PDF zawiera obszerne przewodniki i przykłady kodu: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)
 
 ## Zasoby
 

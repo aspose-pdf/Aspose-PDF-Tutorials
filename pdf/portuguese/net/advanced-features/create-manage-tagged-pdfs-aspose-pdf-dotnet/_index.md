@@ -158,20 +158,20 @@ Explore recursos mais avançados do Aspose.PDF, como adicionar imagens ou format
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que meus PDFs sejam totalmente acessíveis?**
-   - Use marcação extensivamente e defina idioma e títulos para melhor acessibilidade.
+**Como posso garantir que meus PDFs sejam totalmente acessíveis?**  
+Use marcação extensivamente e defina idioma e títulos para melhor acessibilidade.
 
-2. **Posso usar o Aspose.PDF em um aplicativo comercial?**
-   - Sim, após comprar uma licença ou obter uma temporária para avaliação.
+**Posso usar o Aspose.PDF em um aplicativo comercial?**  
+Sim, após comprar uma licença ou obter uma temporária para avaliação.
 
-3. **E se meu documento não abrir corretamente?**
-   - Verifique o caminho do arquivo e certifique-se de que seu ambiente esteja configurado corretamente.
+**E se meu documento não abrir corretamente?**  
+Verifique o caminho do arquivo e certifique-se de que seu ambiente esteja configurado corretamente.
 
-4. **Como posso adicionar imagens aos meus PDFs?**
-   - Usar `Page` objetos do Aspose.PDF para inserir imagens.
+**Como posso adicionar imagens aos meus PDFs?**  
+Usar `Page` objetos do Aspose.PDF para inserir imagens.
 
-5. **Existe uma comunidade ou suporte para Aspose.PDF?**
-   - Sim, visite [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para assistência e discussões.
+**Existe uma comunidade ou suporte para Aspose.PDF?**  
+Sim, visite [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para assistência e discussões.
 
 ## Recursos
 

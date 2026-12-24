@@ -154,16 +154,21 @@ You've successfully learned how to append multiple PDF files using Aspose.PDF's 
 **Next Steps**: Explore more features of Aspose.PDF for .NET and consider integrating this functionality into larger projects or systems.
 
 ## FAQ Section
-1. **What version of .NET do I need to use Aspose.PDF?**
-   - You require .NET Framework 4.5 or later.
-2. **Can I append more than three PDF files at once?**
-   - Yes, adjust the size of `portStreams` array accordingly.
-3. **Is there a way to preview the combined PDF before saving it permanently?**
-   - While Aspose.PDF does not provide a direct preview method, you can output to a temporary file and open it for review.
-4. **How do I handle password-protected PDFs?**
-   - Use `PdfFileSecurity` class in conjunction with `PdfFileEditor` to unlock files before appending.
-5. **What are some alternatives to Aspose.PDF for merging PDFs?**
-   - Alternatives include iTextSharp and PdfSharp, though they may lack the comprehensive features offered by Aspose.PDF.
+
+**What version of .NET do I need to use Aspose.PDF?**  
+You require .NET Framework 4.5 or later.
+
+**Can I append more than three PDF files at once?**  
+Yes, adjust the size of `portStreams` array accordingly.
+
+**Is there a way to preview the combined PDF before saving it permanently?**  
+While Aspose.PDF does not provide a direct preview method, you can output to a temporary file and open it for review.
+
+**How do I handle password-protected PDFs?**  
+Use `PdfFileSecurity` class in conjunction with `PdfFileEditor` to unlock files before appending.
+
+**What are some alternatives to Aspose.PDF for merging PDFs?**  
+Alternatives include iTextSharp and PdfSharp, though they may lack the comprehensive features offered by Aspose.PDF.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

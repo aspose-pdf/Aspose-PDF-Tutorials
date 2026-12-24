@@ -117,16 +117,21 @@ Ebben az útmutatóban bemutattuk, hogyan konvertálhat nagyméretű CGM-képeke
 Ezután érdemes lehet megfontolni az Aspose.PDF további funkcióinak felfedezését, vagy más rendszerekkel való integrálását a továbbfejlesztett dokumentumkezelési megoldások érdekében.
 
 ## GYIK szekció (H2)
-1. **Hogyan kezeljem a nagy fájlméreteket konvertálás közben?**
-   - Optimalizálja az oldalméretet és kötegelt feldolgozással kezelje a fájlokat az erőforrások hatékony kezelése érdekében.
-2. **Konvertálhatok más képformátumokat az Aspose.PDF segítségével?**
-   - Igen, az Aspose.PDF a CGM-en kívül számos más képformátumot is támogat.
-3. **Mi a legjobb módja a konverziós hibák elhárításának?**
-   - Ellenőrizd a bemeneti fájlok elérési útját, és győződj meg arról, hogy minden függőség megfelelően telepítve van.
-4. **Lehetséges ez a folyamat automatizálni több fájl esetében?**
-   - Feltétlenül! A hatékonyság érdekében implementálj kötegelt feldolgozást a szkriptedbe.
-5. **Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ingyenes próbalicenc igényléséhez.
+
+**Hogyan kezeljem a nagy fájlméreteket konvertálás közben?**  
+Optimalizálja az oldalméretet és kötegelt feldolgozással kezelje a fájlokat az erőforrások hatékony kezelése érdekében.
+
+**Konvertálhatok más képformátumokat az Aspose.PDF segítségével?**  
+Igen, az Aspose.PDF a CGM-en kívül számos más képformátumot is támogat.
+
+**Mi a legjobb módja a konverziós hibák elhárításának?**  
+Ellenőrizd a bemeneti fájlok elérési útját, és győződj meg arról, hogy minden függőség megfelelően telepítve van.
+
+**Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+Feltétlenül! A hatékonyság érdekében implementálj kötegelt feldolgozást a szkriptedbe.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ingyenes próbalicenc igényléséhez.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/).

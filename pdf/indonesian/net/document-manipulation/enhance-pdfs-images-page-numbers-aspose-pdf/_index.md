@@ -147,16 +147,20 @@ Dengan mengikuti tutorial ini, Anda sekarang tahu cara menambahkan gambar dan no
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**
-   - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuknya.
-2. **Bisakah saya menambahkan beberapa gambar ke header PDF?**
-   - Ya, cukup buat tambahan `Image` objek dan menambahkannya ke `header.Paragraphs`.
-3. **Bagaimana jika jalur berkas gambar saya salah?**
-   - Pastikan jalur yang Anda tentukan benar dan dapat diakses dari lingkungan runtime aplikasi Anda.
-4. **Bagaimana cara memastikan nomor halaman diperbarui secara dinamis di semua halaman?**
-   - Itu `$p of $P` sintaksis dalam bahasa Inggris `TextFragment` memastikan pembaruan dinamis untuk setiap halaman.
-5. **Apakah mungkin untuk mengubah font dan ukuran teks nomor halaman?**
-   - Ya, sesuaikan Anda `TextFragment` dengan font dan ukuran berbeda menggunakan properti seperti `txt.TextState.FontSize`.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuknya.
+
+**Bisakah saya menambahkan beberapa gambar ke header PDF?**  
+Ya, cukup buat tambahan `Image` objek dan menambahkannya ke `header.Paragraphs`.
+
+**Bagaimana jika jalur berkas gambar saya salah?**  
+Pastikan jalur yang Anda tentukan benar dan dapat diakses dari lingkungan runtime aplikasi Anda.
+
+**Bagaimana cara memastikan nomor halaman diperbarui secara dinamis di semua halaman?**  
+Itu `$p of $P` sintaksis dalam bahasa Inggris `TextFragment` memastikan pembaruan dinamis untuk setiap halaman.
+
+**Apakah mungkin untuk mengubah font dan ukuran teks nomor halaman?**  
+Ya, sesuaikan Anda `TextFragment` dengan font dan ukuran berbeda menggunakan properti seperti `txt.TextState.FontSize`.
 
 ## Sumber daya
 

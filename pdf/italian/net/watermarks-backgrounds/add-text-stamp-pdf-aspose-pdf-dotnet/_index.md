@@ -142,16 +142,20 @@ In questo tutorial, hai imparato come aggiungere un timbro di testo ai file PDF 
 
 ## Sezione FAQ
 
-1. **Quali sono i requisiti di sistema per utilizzare Aspose.PDF?**
-   - È richiesto .NET Framework 4.0+ o .NET Core/.NET 5+.
-2. **Posso aggiungere immagini al posto del testo come timbro?**
-   - Sì, puoi usare `stamp.BindImage` per impostare un timbro immagine.
-3. **Come faccio a rimuovere un timbro da un PDF?**
-   - Aspose.PDF non supporta direttamente la rimozione dei timbri; si consiglia di rielaborare il documento senza aggiungere il timbro indesiderato.
-4. **Esiste qualche limitazione per le dimensioni dei file quando si utilizza Aspose.PDF per .NET?**
-   - Sebbene generalmente affidabili, le prestazioni possono variare con file di grandi dimensioni.
-5. **Dove posso trovare una documentazione più dettagliata?**
-   - Visita [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/net/).
+**Quali sono i requisiti di sistema per utilizzare Aspose.PDF?**  
+È richiesto .NET Framework 4.0+ o .NET Core/.NET 5+.
+
+**Posso aggiungere immagini al posto del testo come timbro?**  
+Sì, puoi usare `stamp.BindImage` per impostare un timbro immagine.
+
+**Come faccio a rimuovere un timbro da un PDF?**  
+Aspose.PDF non supporta direttamente la rimozione dei timbri; si consiglia di rielaborare il documento senza aggiungere il timbro indesiderato.
+
+**Esiste qualche limitazione per le dimensioni dei file quando si utilizza Aspose.PDF per .NET?**  
+Sebbene generalmente affidabili, le prestazioni possono variare con file di grandi dimensioni.
+
+**Dove posso trovare una documentazione più dettagliata?**  
+Visita [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/net/).
 
 ## Risorse
 - **Documentazione**: [Aspose PDF per documenti .NET](https://reference.aspose.com/pdf/net/)

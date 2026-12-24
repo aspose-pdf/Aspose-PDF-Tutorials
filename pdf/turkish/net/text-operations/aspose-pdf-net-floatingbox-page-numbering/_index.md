@@ -144,16 +144,20 @@ Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak sayfa numaralandırmas
 
 ## SSS Bölümü
 
-1. **Tüm sayfalara sayfa numarası nasıl eklerim?**
-   - Her sayfada döngü yapın ve sayfa numaralandırma mantığıyla FloatingBox'ı uygulayın.
-2. **Sayfa numarası metninin yazı tipini özelleştirebilir miyim?**
-   - Evet, kullan `TextFragment` yazı tiplerini ve stilleri ayarlamak için özellikler.
-3. **Belgemin farklı başlıklara sahip birden fazla bölümü varsa ne yapmalıyım?**
-   - Her bölüm için ayrı biçimlendirme uygulamak amacıyla kodunuzda koşullu mantık kullanın.
-4. **Sayfa numarası ekleyebileceğim sayfa sayısında bir sınırlama var mı?**
-   - Hayır, Aspose.PDF büyük belgeleri verimli bir şekilde işler. Yeterli sistem kaynağınız olduğundan emin olun.
-5. **Sayfa sayısının değişebileceği dinamik belge içeriğini nasıl işlerim?**
-   - Toplam sayfa sayısını yeniden hesapla `$P` tüm içerik eklendikten sonra yer tutucu.
+**Tüm sayfalara sayfa numarası nasıl eklerim?**  
+Her sayfada döngü yapın ve sayfa numaralandırma mantığıyla FloatingBox'ı uygulayın.
+
+**Sayfa numarası metninin yazı tipini özelleştirebilir miyim?**  
+Evet, kullan `TextFragment` yazı tiplerini ve stilleri ayarlamak için özellikler.
+
+**Belgemin farklı başlıklara sahip birden fazla bölümü varsa ne yapmalıyım?**  
+Her bölüm için ayrı biçimlendirme uygulamak amacıyla kodunuzda koşullu mantık kullanın.
+
+**Sayfa numarası ekleyebileceğim sayfa sayısında bir sınırlama var mı?**  
+Hayır, Aspose.PDF büyük belgeleri verimli bir şekilde işler. Yeterli sistem kaynağınız olduğundan emin olun.
+
+**Sayfa sayısının değişebileceği dinamik belge içeriğini nasıl işlerim?**  
+Toplam sayfa sayısını yeniden hesapla `$P` tüm içerik eklendikten sonra yer tutucu.
 
 ## Kaynaklar
 

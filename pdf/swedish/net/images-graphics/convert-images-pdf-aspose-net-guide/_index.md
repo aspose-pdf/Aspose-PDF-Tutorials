@@ -144,20 +144,21 @@ den här handledningen gick vi igenom stegen som krävs för att konvertera bild
 - Utforska ytterligare Aspose.PDF-funktioner som textutvinning och sammanfogning av dokument.
 
 ## FAQ-sektion
-1. **Hur konverterar jag flera bilder till en PDF?**
-   - Iterera över varje bildfil, lägg till dem som separata sidor i dokumentobjektet och spara det sedan när alla har lagts till.
 
-2. **Kan jag använda det här biblioteket för högupplösta bilder?**
-   - Ja, Aspose.PDF hanterar effektivt stora och högupplösta bilder utan kvalitetsförlust.
+**Hur konverterar jag flera bilder till en PDF?**  
+Iterera över varje bildfil, lägg till dem som separata sidor i dokumentobjektet och spara det sedan när alla har lagts till.
 
-3. **Finns det en gräns för antalet bilder per PDF?**
-   - Det finns ingen hård gräns, men var uppmärksam på minnesanvändningen när du hanterar ett mycket stort antal bilder.
+**Kan jag använda det här biblioteket för högupplösta bilder?**  
+Ja, Aspose.PDF hanterar effektivt stora och högupplösta bilder utan kvalitetsförlust.
 
-4. **Hur hanterar jag olika bildformat?**
-   - Aspose.PDF stöder flera bildformat som JPEG, PNG och BMP direkt utan att behöva konverteras.
+**Finns det en gräns för antalet bilder per PDF?**  
+Det finns ingen hård gräns, men var uppmärksam på minnesanvändningen när du hanterar ett mycket stort antal bilder.
 
-5. **Vad ska jag göra om den konverterade PDF-filen är för stor?**
-   - Överväg att optimera bildstorlekarna före konvertering eller komprimera PDF-filen efter att du har sparat.
+**Hur hanterar jag olika bildformat?**  
+Aspose.PDF stöder flera bildformat som JPEG, PNG och BMP direkt utan att behöva konverteras.
+
+**Vad ska jag göra om den konverterade PDF-filen är för stor?**  
+Överväg att optimera bildstorlekarna före konvertering eller komprimera PDF-filen efter att du har sparat.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

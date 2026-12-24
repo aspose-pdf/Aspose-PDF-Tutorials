@@ -145,20 +145,20 @@ Um die Funktionen von Aspose.PDF noch weiter zu erkunden, können Sie tiefer in 
 
 ## FAQ-Bereich (H2)
 
-1. **Kann ich mehrere Seiten gleichzeitig konvertieren?**
-   - Ja, Schleife durch die `pdfDocument.Pages` Sammlung zum Verarbeiten mehrerer Seiten.
-   
-2. **Wie ändere ich das Ausgabeformat?**
-   - Verwenden Sie verschiedene Geräteklassen wie `JpegDevice`, `TiffDevice`, usw. für andere Formate.
+**Kann ich mehrere Seiten gleichzeitig konvertieren?**  
+Ja, Schleife durch die `pdfDocument.Pages` Sammlung zum Verarbeiten mehrerer Seiten.
 
-3. **Was ist, wenn die Standardschriftart auf meinem System nicht verfügbar ist?**
-   - Stellen Sie sicher, dass die angegebene Schriftart in Ihrer Anwendung installiert oder eingebettet ist.
+**Wie ändere ich das Ausgabeformat?**  
+Verwenden Sie verschiedene Geräteklassen wie `JpegDevice`, `TiffDevice`, usw. für andere Formate.
 
-4. **Wie kann ich die Konvertierungsgeschwindigkeit verbessern?**
-   - Erhöhen Sie die Auflösungseinstellungen mit Bedacht und verarbeiten Sie Dokumente, wenn möglich, stapelweise.
+**Was ist, wenn die Standardschriftart auf meinem System nicht verfügbar ist?**  
+Stellen Sie sicher, dass die angegebene Schriftart in Ihrer Anwendung installiert oder eingebettet ist.
 
-5. **Ist die Nutzung von Aspose.PDF .NET kostenlos?**
-   - Eine kostenlose Testversion ist verfügbar, für die volle Funktionalität ohne Einschränkungen ist jedoch eine Lizenz erforderlich.
+**Wie kann ich die Konvertierungsgeschwindigkeit verbessern?**  
+Erhöhen Sie die Auflösungseinstellungen mit Bedacht und verarbeiten Sie Dokumente, wenn möglich, stapelweise.
+
+**Ist die Nutzung von Aspose.PDF .NET kostenlos?**  
+Eine kostenlose Testversion ist verfügbar, für die volle Funktionalität ohne Einschränkungen ist jedoch eine Lizenz erforderlich.
 
 ## Ressourcen
 

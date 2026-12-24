@@ -153,16 +153,21 @@ Bây giờ bạn đã thành thạo nghệ thuật thêm tem trang vào tài li�
 - Khám phá các chức năng khác như chú thích văn bản hoặc điền biểu mẫu.
 
 ## Câu hỏi thường gặp
-1. **Nếu tem của tôi bị mờ thì sao?**
-   - Đảm bảo tệp PDF gốc có độ phân giải cao để rõ ràng.
-2. **Tôi có thể sử dụng tính năng này trong ứng dụng web không?**
-   - Có, Aspose.PDF hỗ trợ các ứng dụng Java phía máy chủ.
-3. **Tôi phải xử lý nhiều trang như thế nào?**
-   - Sử dụng vòng lặp để dán tem lên nhiều trang nếu cần.
-4. **Có hỗ trợ các ký tự không phải tiếng Anh không?**
-   - Aspose.PDF hỗ trợ đầy đủ Unicode, đảm bảo khả năng tương thích với nhiều bộ ký tự khác nhau.
-5. **Chi phí cấp phép là bao nhiêu?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thông tin chi tiết về giá.
+
+**Nếu tem của tôi bị mờ thì sao?**  
+Đảm bảo tệp PDF gốc có độ phân giải cao để rõ ràng.
+
+**Tôi có thể sử dụng tính năng này trong ứng dụng web không?**  
+Có, Aspose.PDF hỗ trợ các ứng dụng Java phía máy chủ.
+
+**Tôi phải xử lý nhiều trang như thế nào?**  
+Sử dụng vòng lặp để dán tem lên nhiều trang nếu cần.
+
+**Có hỗ trợ các ký tự không phải tiếng Anh không?**  
+Aspose.PDF hỗ trợ đầy đủ Unicode, đảm bảo khả năng tương thích với nhiều bộ ký tự khác nhau.
+
+**Chi phí cấp phép là bao nhiêu?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thông tin chi tiết về giá.
 
 ## Tài nguyên
 Để biết thêm thông tin và công cụ, hãy tham khảo:

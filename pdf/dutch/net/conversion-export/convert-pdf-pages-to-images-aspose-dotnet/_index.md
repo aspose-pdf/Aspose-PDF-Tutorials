@@ -145,20 +145,20 @@ Voor meer informatie kunt u zich verdiepen in de uitgebreide functies van Aspose
 
 ## FAQ-sectie (H2)
 
-1. **Kan ik meerdere pagina's tegelijk converteren?**
-   - Ja, loop door de `pdfDocument.Pages` verzameling om meerdere pagina's te verwerken.
-   
-2. **Hoe verander ik het uitvoerformaat?**
-   - Gebruik verschillende apparaatklassen zoals `JpegDevice`, `TiffDevice`, enz., voor andere formaten.
+**Kan ik meerdere pagina's tegelijk converteren?**  
+Ja, loop door de `pdfDocument.Pages` verzameling om meerdere pagina's te verwerken.
 
-3. **Wat als het standaardlettertype niet beschikbaar is op mijn systeem?**
-   - Zorg ervoor dat het opgegeven lettertype is geïnstalleerd of ingesloten in uw toepassing.
+**Hoe verander ik het uitvoerformaat?**  
+Gebruik verschillende apparaatklassen zoals `JpegDevice`, `TiffDevice`, enz., voor andere formaten.
 
-4. **Hoe kan ik de conversiesnelheid verbeteren?**
-   - Verhoog de resolutie-instellingen verstandig en verwerk documenten in batches, indien mogelijk.
+**Wat als het standaardlettertype niet beschikbaar is op mijn systeem?**  
+Zorg ervoor dat het opgegeven lettertype is geïnstalleerd of ingesloten in uw toepassing.
 
-5. **Is Aspose.PDF .NET gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor volledige functionaliteit zonder beperkingen is een licentie vereist.
+**Hoe kan ik de conversiesnelheid verbeteren?**  
+Verhoog de resolutie-instellingen verstandig en verwerk documenten in batches, indien mogelijk.
+
+**Is Aspose.PDF .NET gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor volledige functionaliteit zonder beperkingen is een licentie vereist.
 
 ## Bronnen
 

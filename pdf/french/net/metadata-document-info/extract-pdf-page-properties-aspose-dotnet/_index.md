@@ -139,16 +139,21 @@ Dans ce tutoriel, nous avons expliqué comment récupérer diverses propriétés
 Prêt à expérimenter ? Essayez cette solution dès aujourd'hui dans vos projets !
 
 ## Section FAQ
-1. **Quelle est la différence entre ArtBox et MediaBox ?**
-   - *ArtBox* définit la zone destinée à l'affichage du contenu, tandis que *MediaBox* représente la taille physique complète de la page, y compris les zones non imprimables.
-2. **Puis-je extraire les propriétés de toutes les pages d’un document PDF ?**
-   - Oui, itérer sur `pdfDocument.Pages` pour accéder et récupérer les propriétés de chaque page individuellement.
-3. **Comment gérer les PDF cryptés avec Aspose.PDF pour .NET ?**
-   - Utilisez le `Decrypt()` méthode si vous avez l'autorisation d'accéder au contenu ou d'utiliser les informations d'identification fournies par le propriétaire du document.
-4. **Quels sont les problèmes courants lors de la récupération des propriétés PDF ?**
-   - Des chemins de fichiers incorrects, des formats PDF non pris en charge et des dépendances manquantes peuvent entraîner des erreurs. Assurez-vous que toutes les conditions préalables sont remplies avant d'exécuter votre code.
-5. **Existe-t-il une limite au nombre de pages que je peux traiter avec Aspose.PDF pour .NET ?**
-   - Il n'y a pas de limite de pages inhérente, mais les performances peuvent varier en fonction des ressources système et de la complexité du document.
+
+**Quelle est la différence entre ArtBox et MediaBox ?**  
+*ArtBox* définit la zone destinée à l'affichage du contenu, tandis que *MediaBox* représente la taille physique complète de la page, y compris les zones non imprimables.
+
+**Puis-je extraire les propriétés de toutes les pages d’un document PDF ?**  
+Oui, itérer sur `pdfDocument.Pages` pour accéder et récupérer les propriétés de chaque page individuellement.
+
+**Comment gérer les PDF cryptés avec Aspose.PDF pour .NET ?**  
+Utilisez le `Decrypt()` méthode si vous avez l'autorisation d'accéder au contenu ou d'utiliser les informations d'identification fournies par le propriétaire du document.
+
+**Quels sont les problèmes courants lors de la récupération des propriétés PDF ?**  
+Des chemins de fichiers incorrects, des formats PDF non pris en charge et des dépendances manquantes peuvent entraîner des erreurs. Assurez-vous que toutes les conditions préalables sont remplies avant d'exécuter votre code.
+
+**Existe-t-il une limite au nombre de pages que je peux traiter avec Aspose.PDF pour .NET ?**  
+Il n'y a pas de limite de pages inhérente, mais les performances peuvent varier en fonction des ressources système et de la complexité du document.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

@@ -113,16 +113,21 @@ Vous savez maintenant comment optimiser les PDF en liant les flux dupliqués ave
 - Envisagez d’automatiser le processus d’optimisation dans les applications par lots.
 
 ## Section FAQ
-1. **Qu'est-ce que la liaison de flux en double ?**
-   - Il s'agit d'une méthode permettant de réduire la taille d'un fichier PDF en fusionnant des flux de données identiques au sein d'un document.
-2. **Puis-je optimiser les images de mon PDF à l’aide d’Aspose.PDF ?**
-   - Oui, explorez davantage `OptimizationOptions` pour la compression d'image et la réduction de résolution.
-3. **La liaison de flux en double affecte-t-elle la qualité visuelle d’un PDF ?**
-   - Non, cela affecte uniquement les données redondantes sans altérer le contenu visible.
-4. **Puis-je utiliser Aspose.PDF dans n’importe quel projet .NET ?**
-   - Oui, Aspose.PDF est compatible avec divers environnements et frameworks .NET.
-5. **Comment gérer les erreurs lors de l'optimisation ?**
-   - Assurez-vous que les chemins de fichiers et les paramètres sont corrects ; consultez la documentation Aspose pour obtenir des conseils de dépannage.
+
+**Qu'est-ce que la liaison de flux en double ?**  
+Il s'agit d'une méthode permettant de réduire la taille d'un fichier PDF en fusionnant des flux de données identiques au sein d'un document.
+
+**Puis-je optimiser les images de mon PDF à l’aide d’Aspose.PDF ?**  
+Oui, explorez davantage `OptimizationOptions` pour la compression d'image et la réduction de résolution.
+
+**La liaison de flux en double affecte-t-elle la qualité visuelle d’un PDF ?**  
+Non, cela affecte uniquement les données redondantes sans altérer le contenu visible.
+
+**Puis-je utiliser Aspose.PDF dans n’importe quel projet .NET ?**  
+Oui, Aspose.PDF est compatible avec divers environnements et frameworks .NET.
+
+**Comment gérer les erreurs lors de l'optimisation ?**  
+Assurez-vous que les chemins de fichiers et les paramètres sont corrects ; consultez la documentation Aspose pour obtenir des conseils de dépannage.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

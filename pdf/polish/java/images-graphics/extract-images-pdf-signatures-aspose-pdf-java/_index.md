@@ -146,16 +146,20 @@ Kolejne kroki mogą obejmować integrację tych funkcjonalności z większymi sy
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF?**
-   - Aspose.PDF to kompleksowa biblioteka do przetwarzania plików PDF w języku Java, oferująca rozbudowane funkcje do tworzenia i modyfikowania dokumentów.
-2. **Jak zainstalować Aspose.PDF w moim projekcie?**
-   - Dodaj zależność do pliku kompilacji Maven lub Gradle, jak pokazano w tym przewodniku.
-3. **Czy mogę wyodrębnić obrazy z pól niebędących podpisami?**
-   - W tym samouczku skupiono się na polach podpisu, ale podobne metody można zastosować do innych typów pól, stosując dodatkową logikę.
-4. **Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnej wersji próbnej Aspose.PDF?**
-   - Bezpłatna wersja próbna zapewnia pełny dostęp do funkcji biblioteki, ograniczony jedynie komunikatami ewaluacyjnymi w dokumentach.
-5. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Warto rozważyć przetwarzanie ich w częściach i upewnić się, że przestrzegane są odpowiednie praktyki zarządzania zasobami.
+**Czym jest Aspose.PDF?**  
+Aspose.PDF to kompleksowa biblioteka do przetwarzania plików PDF w języku Java, oferująca rozbudowane funkcje do tworzenia i modyfikowania dokumentów.
+
+**Jak zainstalować Aspose.PDF w moim projekcie?**  
+Dodaj zależność do pliku kompilacji Maven lub Gradle, jak pokazano w tym przewodniku.
+
+**Czy mogę wyodrębnić obrazy z pól niebędących podpisami?**  
+W tym samouczku skupiono się na polach podpisu, ale podobne metody można zastosować do innych typów pól, stosując dodatkową logikę.
+
+**Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnej wersji próbnej Aspose.PDF?**  
+Bezpłatna wersja próbna zapewnia pełny dostęp do funkcji biblioteki, ograniczony jedynie komunikatami ewaluacyjnymi w dokumentach.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Warto rozważyć przetwarzanie ich w częściach i upewnić się, że przestrzegane są odpowiednie praktyki zarządzania zasobami.
 
 ## Zasoby
 - [Aspose.PDF Dokumentacja Java](https://reference.aspose.com/pdf/java/)

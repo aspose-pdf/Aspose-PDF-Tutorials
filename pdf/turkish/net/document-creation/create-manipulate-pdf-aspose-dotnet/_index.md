@@ -168,16 +168,21 @@ Artık Aspose.PDF for .NET kullanarak gelişmiş özelliklerle PDF belgelerinin 
 **Sonraki Adımlar**: Farklı öğeleri tek bir belgede birleştirerek veya bu işlevselliği mevcut uygulamalarınıza entegre ederek denemeler yapın. [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) Daha gelişmiş özellikler ve yetenekler için.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında PDF dosyaları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan kapsamlı bir kütüphane.
-2. **Aspose.PDF'yi nasıl yüklerim?**
-   - "Aspose.PDF" ifadesini arayarak .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla kurulumunu yapabilirsiniz.
-3. **Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Temel özellikleri keşfetmek için ücretsiz bir deneme mevcuttur.
-4. **Dikdörtgen dışında başka şekiller eklemek mümkün mü?**
-   - Kesinlikle! Aspose.PDF, benzer şekilde eklenebilen elipsler ve çizgiler gibi çeşitli şekilleri destekler.
-5. **Çok sayıda öğe eklerken belge boyutunu nasıl yönetebilirim?**
-   - Kullanılmayan kaynakları derhal bertaraf ederek grafiksel nesnelerinizi optimize etmeyi ve belleği verimli bir şekilde yönetmeyi düşünün.
+
+**Aspose.PDF for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında PDF dosyaları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan kapsamlı bir kütüphane.
+
+**Aspose.PDF'yi nasıl yüklerim?**  
+"Aspose.PDF" ifadesini arayarak .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla kurulumunu yapabilirsiniz.
+
+**Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Temel özellikleri keşfetmek için ücretsiz bir deneme mevcuttur.
+
+**Dikdörtgen dışında başka şekiller eklemek mümkün mü?**  
+Kesinlikle! Aspose.PDF, benzer şekilde eklenebilen elipsler ve çizgiler gibi çeşitli şekilleri destekler.
+
+**Çok sayıda öğe eklerken belge boyutunu nasıl yönetebilirim?**  
+Kullanılmayan kaynakları derhal bertaraf ederek grafiksel nesnelerinizi optimize etmeyi ve belleği verimli bir şekilde yönetmeyi düşünün.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -143,16 +143,20 @@ Siap untuk mencobanya? Kunjungi [Dokumentasi Aspose](https://reference.aspose.co
 
 ## Bagian FAQ
 
-1. **Bisakah saya menyisipkan beberapa halaman kosong sekaligus?**
-   - Ya, gunakan loop untuk memanggil `Insert()` untuk setiap halaman yang ingin Anda tambahkan.
-2. **Bagaimana jika indeks berada di luar rentang saat memasukkan halaman?**
-   - Pastikan indeks Anda tidak melebihi jumlah halaman saat ini ditambah satu.
-3. **Bagaimana cara menangani pengecualian selama manipulasi PDF?**
-   - Terapkan blok try-catch di sekitar operasi Aspose untuk mengelola kesalahan runtime dengan baik.
-4. **Apakah ada batasan jumlah halaman yang dapat saya sisipkan dalam PDF?**
-   - Tidak ada batasan yang ditetapkan sebelumnya, tetapi kinerja dapat menurun jika dokumen sangat besar.
-5. **Bisakah saya menghapus halaman menggunakan Aspose.PDF?**
-   - Ya, gunakan `pdfDocument1.Pages.Delete(int pageNumber)` untuk menghapus halaman yang tidak diinginkan.
+**Bisakah saya menyisipkan beberapa halaman kosong sekaligus?**  
+Ya, gunakan loop untuk memanggil `Insert()` untuk setiap halaman yang ingin Anda tambahkan.
+
+**Bagaimana jika indeks berada di luar rentang saat memasukkan halaman?**  
+Pastikan indeks Anda tidak melebihi jumlah halaman saat ini ditambah satu.
+
+**Bagaimana cara menangani pengecualian selama manipulasi PDF?**  
+Terapkan blok try-catch di sekitar operasi Aspose untuk mengelola kesalahan runtime dengan baik.
+
+**Apakah ada batasan jumlah halaman yang dapat saya sisipkan dalam PDF?**  
+Tidak ada batasan yang ditetapkan sebelumnya, tetapi kinerja dapat menurun jika dokumen sangat besar.
+
+**Bisakah saya menghapus halaman menggunakan Aspose.PDF?**  
+Ya, gunakan `pdfDocument1.Pages.Delete(int pageNumber)` untuk menghapus halaman yang tidak diinginkan.
 
 ## Sumber daya
 

@@ -169,20 +169,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF-tekst effectief kunt b
 
 ## FAQ-sectie
 
-1. **Wat is de minimale JDK-versie die vereist is voor Aspose.PDF?**
-   - Voor compatibiliteit wordt JDK 8 of hoger aanbevolen.
+**Wat is de minimale JDK-versie die vereist is voor Aspose.PDF?**  
+Voor compatibiliteit wordt JDK 8 of hoger aanbevolen.
 
-2. **Hoe kan ik een gratis proeflicentie verkrijgen?**
-   - Bezoek [Aspose's gratis proefpagina](https://releases.aspose.com/pdf/java/) om te beginnen.
+**Hoe kan ik een gratis proeflicentie verkrijgen?**  
+Bezoek [Aspose's gratis proefpagina](https://releases.aspose.com/pdf/java/) om te beginnen.
 
-3. **Kan ik grote PDF-bestanden efficiënt verwerken met Aspose.PDF?**
-   - Ja, door het geheugengebruik te optimaliseren en alleen de benodigde secties te verwerken, kunt u de prestaties verbeteren.
+**Kan ik grote PDF-bestanden efficiënt verwerken met Aspose.PDF?**  
+Ja, door het geheugengebruik te optimaliseren en alleen de benodigde secties te verwerken, kunt u de prestaties verbeteren.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het vervangen van tekst in PDF's?**
-   - Zorg ervoor dat de juiste pagina wordt geselecteerd en controleer de beschikbaarheid van het lettertype om uitzonderingen te voorkomen.
+**Wat zijn enkele veelvoorkomende problemen bij het vervangen van tekst in PDF's?**  
+Zorg ervoor dat de juiste pagina wordt geselecteerd en controleer de beschikbaarheid van het lettertype om uitzonderingen te voorkomen.
 
-5. **Hoe werk ik mijn Maven- of Gradle-project bij met een nieuwe versie van Aspose.PDF?**
-   - Werk de tag voor de afhankelijkheidsversie in uw configuratiebestand dienovereenkomstig bij.
+**Hoe werk ik mijn Maven- of Gradle-project bij met een nieuwe versie van Aspose.PDF?**  
+Werk de tag voor de afhankelijkheidsversie in uw configuratiebestand dienovereenkomstig bij.
 
 ## Bronnen
 

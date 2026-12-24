@@ -179,16 +179,20 @@ Experimente implementar essas técnicas em seus projetos hoje mesmo e veja a dif
 
 ## Seção de perguntas frequentes
 
-1. **Como adiciono várias imagens a uma caixa flutuante?**
-   - Você pode adicionar vários `Image` opõe-se à coleção de parágrafos de um `FloatingBox`.
-2. **Posso personalizar estilos de fonte em fragmentos de texto?**
-   - Sim, utilize métodos como `setFont()` e `setFontStyle()` no `TextState` objeto.
-3. **Quais são as melhores práticas para o desempenho do Aspose.PDF .NET?**
-   - Gerencie os recursos com cuidado e considere o processamento assíncrono quando aplicável.
-4. **É possível gerar PDFs em massa com o Aspose.PDF?**
-   - Sim, você pode automatizar o processo de criação usando loops ou processos em lote.
-5. **Como posso solucionar problemas comuns com o Aspose.PDF?**
-   - Consulte o [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10) e documentação para orientação.
+**Como adiciono várias imagens a uma caixa flutuante?**  
+Você pode adicionar vários `Image` opõe-se à coleção de parágrafos de um `FloatingBox`.
+
+**Posso personalizar estilos de fonte em fragmentos de texto?**  
+Sim, utilize métodos como `setFont()` e `setFontStyle()` no `TextState` objeto.
+
+**Quais são as melhores práticas para o desempenho do Aspose.PDF .NET?**  
+Gerencie os recursos com cuidado e considere o processamento assíncrono quando aplicável.
+
+**É possível gerar PDFs em massa com o Aspose.PDF?**  
+Sim, você pode automatizar o processo de criação usando loops ou processos em lote.
+
+**Como posso solucionar problemas comuns com o Aspose.PDF?**  
+Consulte o [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10) e documentação para orientação.
 
 ## Recomendações de palavras-chave
 - "Criar PDFs .NET"

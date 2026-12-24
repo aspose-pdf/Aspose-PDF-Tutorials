@@ -144,20 +144,21 @@ Ya aprendió a agregar un sello de texto a un PDF con Aspose.PDF para .NET, pers
 - Explore las funciones más avanzadas que ofrece Aspose.PDF.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo agrego varios sellos a un PDF?** 
-   Puedes crear adicionales `TextStamp` objetos y utilizar el `AddStamp()` método en diferentes páginas o secciones de su documento.
 
-2. **¿Puedo cambiar el ángulo de rotación del sello?**
-   Sí, usa el `Rotate` propiedad para establecer cualquier ángulo deseado utilizando constantes predefinidas como `Rotation.on90`.
+**¿Cómo agrego varios sellos a un PDF?**  
+Puedes crear adicionales `TextStamp` objetos y utilizar el `AddStamp()` método en diferentes páginas o secciones de su documento.
 
-3. **¿Es posible agregar sellos de texto en otros idiomas además del inglés?**
-   ¡Por supuesto! Aspose.PDF admite una amplia gama de fuentes para diferentes escrituras e idiomas.
+**¿Puedo cambiar el ángulo de rotación del sello?**  
+Sí, usa el `Rotate` propiedad para establecer cualquier ángulo deseado utilizando constantes predefinidas como `Rotation.on90`.
 
-4. **¿Qué pasa si quiero agregar un sello de imagen en su lugar?**
-   Puedes utilizar el `ImageStamp` clase para agregar imágenes como sellos, que ofrece opciones de personalización similares.
+**¿Es posible agregar sellos de texto en otros idiomas además del inglés?**  
+¡Por supuesto! Aspose.PDF admite una amplia gama de fuentes para diferentes escrituras e idiomas.
 
-5. **¿Cómo manejo los errores al guardar un PDF?**
-   Utilice bloques try-catch en sus operaciones de guardado y verifique los detalles de la excepción para solucionar problemas.
+**¿Qué pasa si quiero agregar un sello de imagen en su lugar?**  
+Puedes utilizar el `ImageStamp` clase para agregar imágenes como sellos, que ofrece opciones de personalización similares.
+
+**¿Cómo manejo los errores al guardar un PDF?**  
+Utilice bloques try-catch en sus operaciones de guardado y verifique los detalles de la excepción para solucionar problemas.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -127,20 +127,21 @@ Impostando i metadati PDF con Aspose.PDF per Java, hai imparato a migliorare in 
 Successivamente, valuta la possibilità di esplorare le funzionalità avanzate di Aspose.PDF o di integrarle in sistemi più ampi. Prova a implementare la soluzione nei tuoi progetti e scopri la differenza!
 
 ## Sezione FAQ
-1. **Cosa sono i metadati in un PDF?**
-   - I metadati includono informazioni quali autore, titolo, parole chiave e dettagli sul creatore all'interno di un file PDF.
 
-2. **Posso utilizzare Aspose.PDF senza acquistare una licenza?**
-   - Sì, puoi provare la versione gratuita, ma ci saranno delle limitazioni nell'utilizzo.
+**Cosa sono i metadati in un PDF?**  
+I metadati includono informazioni quali autore, titolo, parole chiave e dettagli sul creatore all'interno di un file PDF.
 
-3. **Come posso aggiornare i metadati di un file PDF esistente?**
-   - Utilizzo `PdfFileInfo` per aprire il documento e impostare nuovi valori per i campi dei metadati prima di salvarlo.
+**Posso utilizzare Aspose.PDF senza acquistare una licenza?**  
+Sì, puoi provare la versione gratuita, ma ci saranno delle limitazioni nell'utilizzo.
 
-4. **Cosa devo fare se le mie modifiche non vengono riportate nel PDF di output?**
-   - Verifica che il percorso di output sia corretto e assicurati di utilizzare la versione più recente di Aspose.PDF.
+**Come posso aggiornare i metadati di un file PDF esistente?**  
+Utilizzo `PdfFileInfo` per aprire il documento e impostare nuovi valori per i campi dei metadati prima di salvarlo.
 
-5. **È possibile automatizzare questo processo per più file?**
-   - Sì, è possibile scorrere una raccolta di file PDF e applicare questi metodi a livello di programmazione.
+**Cosa devo fare se le mie modifiche non vengono riportate nel PDF di output?**  
+Verifica che il percorso di output sia corretto e assicurati di utilizzare la versione più recente di Aspose.PDF.
+
+**È possibile automatizzare questo processo per più file?**  
+Sì, è possibile scorrere una raccolta di file PDF e applicare questi metodi a livello di programmazione.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

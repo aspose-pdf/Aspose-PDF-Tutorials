@@ -177,9 +177,12 @@ Bu eğitimde, Java için Aspose.PDF kullanarak PDF tablolarının nasıl oluştu
 Sonraki adımlar, ek belge öğeleriyle denemeler yapmayı veya bu çözümü daha büyük sistemlere entegre etmeyi içerebilir. Uygulamaya başlayın ve belge oluşturma sürecinizi nasıl dönüştürdüğünü görün!
 
 ## SSS Bölümü
-1. **Aspose.PDF for Java'yı ticari bir projede kullanabilir miyim?**
-   - Evet, ancak ticari kullanım için lisans satın almanız gerekecektir.
-2. **Büyük tabloları nasıl verimli bir şekilde yönetebilirim?**
-   - Veri yapılarınızı optimize etmeyi ve döngüler içindeki işlemleri en aza indirmeyi düşünün.
-3. **Çok dilli PDF'ler için destek var mı?**
-   - Evet, Aspose.PDF birden fazla dili destekler; metin kodlamasının doğru ayarlandığından emin olun.
+
+**Aspose.PDF for Java'yı ticari bir projede kullanabilir miyim?**  
+Evet, ancak ticari kullanım için lisans satın almanız gerekecektir.
+
+**Büyük tabloları nasıl verimli bir şekilde yönetebilirim?**  
+Veri yapılarınızı optimize etmeyi ve döngüler içindeki işlemleri en aza indirmeyi düşünün.
+
+**Çok dilli PDF'ler için destek var mı?**  
+Evet, Aspose.PDF birden fazla dili destekler; metin kodlamasının doğru ayarlandığından emin olun.

@@ -128,16 +128,21 @@ In questo tutorial, hai imparato come estrarre informazioni preziose dai file PD
 Pronti a mettere in pratica queste conoscenze? Provate a implementare queste tecniche nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una libreria completa per la manipolazione di file PDF nelle applicazioni .NET, che consente la creazione, la modifica e l'estrazione di informazioni dai PDF.
-2. **Come posso gestire i PDF crittografati con Aspose.PDF?**
-   - Fornire la password utilizzando `PdfFileInfo` costruttore o documenti aperti con `Document` metodi di classe che supportano parametri password.
-3. **Posso usare Aspose.PDF gratuitamente?**
-   - Inizia con una prova gratuita che fornisce accesso completo alle funzionalità, ma sui file di output vengono visualizzate le filigrane di valutazione.
-4. **Quali tipi di metadati PDF possono essere estratti?**
-   - Recupera facilmente metadati come oggetto, titolo, parole chiave, creatore, data di creazione e data di modifica.
-5. **Come posso garantire prestazioni ottimali durante l'elaborazione di PDF di grandi dimensioni?**
-   - Utilizzare tecniche di gestione efficiente della memoria, come l'eliminazione tempestiva degli oggetti e, ove possibile, prendere in considerazione l'elaborazione parallela dei documenti.
+
+**Che cos'è Aspose.PDF per .NET?**  
+Una libreria completa per la manipolazione di file PDF nelle applicazioni .NET, che consente la creazione, la modifica e l'estrazione di informazioni dai PDF.
+
+**Come posso gestire i PDF crittografati con Aspose.PDF?**  
+Fornire la password utilizzando `PdfFileInfo` costruttore o documenti aperti con `Document` metodi di classe che supportano parametri password.
+
+**Posso usare Aspose.PDF gratuitamente?**  
+Inizia con una prova gratuita che fornisce accesso completo alle funzionalità, ma sui file di output vengono visualizzate le filigrane di valutazione.
+
+**Quali tipi di metadati PDF possono essere estratti?**  
+Recupera facilmente metadati come oggetto, titolo, parole chiave, creatore, data di creazione e data di modifica.
+
+**Come posso garantire prestazioni ottimali durante l'elaborazione di PDF di grandi dimensioni?**  
+Utilizzare tecniche di gestione efficiente della memoria, come l'eliminazione tempestiva degli oggetti e, ove possibile, prendere in considerazione l'elaborazione parallela dei documenti.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

@@ -181,20 +181,20 @@ Entdecken Sie weitere Funktionen in Aspose.PDF, indem Sie die [offizielle Dokume
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Abschnitt „Voraussetzungen“ beschrieben.
-   
-2. **Kann ich Farb-PDFs in Graustufen-TIFFs konvertieren?**
-   - Ja, durch Anpassung `TiffSettings` und unter Verwendung entsprechender Konverter.
+**Wie installiere ich Aspose.PDF für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Abschnitt „Voraussetzungen“ beschrieben.
 
-3. **Welche Probleme treten häufig bei der Konvertierung von PDF in TIFF auf?**
-   - Sorgen Sie für eine ordnungsgemäße Lizenzierung und Ressourcenverfügung, um Laufzeitfehler zu vermeiden.
+**Kann ich Farb-PDFs in Graustufen-TIFFs konvertieren?**  
+Ja, durch Anpassung `TiffSettings` und unter Verwendung entsprechender Konverter.
 
-4. **Wie gehe ich bei der Konvertierung mit großen Dateien um?**
-   - Erwägen Sie, die Datei in Blöcke aufzuteilen oder die Speichernutzung über die Aspose.PDF-Einstellungen zu optimieren.
+**Welche Probleme treten häufig bei der Konvertierung von PDF in TIFF auf?**  
+Sorgen Sie für eine ordnungsgemäße Lizenzierung und Ressourcenverfügung, um Laufzeitfehler zu vermeiden.
 
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.PDF für .NET?**
-   - Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/pdf/net/) und Support-Foren für zusätzliche Hilfe.
+**Wie gehe ich bei der Konvertierung mit großen Dateien um?**  
+Erwägen Sie, die Datei in Blöcke aufzuteilen oder die Speichernutzung über die Aspose.PDF-Einstellungen zu optimieren.
+
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.PDF für .NET?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/pdf/net/) und Support-Foren für zusätzliche Hilfe.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/net/).

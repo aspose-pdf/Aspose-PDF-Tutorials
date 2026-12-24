@@ -159,16 +159,20 @@ Vi invitiamo a provare a implementare queste soluzioni ed esplorare ulteriori fu
 
 ## Sezione FAQ
 
-1. **Come posso gestire più file PDF contemporaneamente?**
-   - Elaborare ogni file in un ciclo, applicando il `DeleteAnnotations` metodo individualmente.
-2. **Posso eliminare selettivamente le annotazioni in base al tipo o alle proprietà?**
-   - Sì, utilizza la logica condizionale per filtrare le annotazioni prima di eliminarle.
-3. **Cosa succede se la mia licenza Aspose.PDF scade durante l'elaborazione?**
-   - Assicuratevi che la vostra licenza venga rinnovata tempestivamente e valutate l'implementazione della gestione degli errori per tali scenari.
-4. **Ci sono delle limitazioni quando si esegue questo codice su sistemi non Windows?**
-   - Aspose.PDF supporta lo sviluppo multipiattaforma, ma è consigliabile testare l'implementazione nell'ambiente di destinazione.
-5. **Come posso ottenere supporto se riscontro problemi?**
-   - Per assistenza nella risoluzione dei problemi, utilizzare le risorse fornite dal forum di supporto ufficiale o dalla documentazione di Aspose.
+**Come posso gestire più file PDF contemporaneamente?**  
+Elaborare ogni file in un ciclo, applicando il `DeleteAnnotations` metodo individualmente.
+
+**Posso eliminare selettivamente le annotazioni in base al tipo o alle proprietà?**  
+Sì, utilizza la logica condizionale per filtrare le annotazioni prima di eliminarle.
+
+**Cosa succede se la mia licenza Aspose.PDF scade durante l'elaborazione?**  
+Assicuratevi che la vostra licenza venga rinnovata tempestivamente e valutate l'implementazione della gestione degli errori per tali scenari.
+
+**Ci sono delle limitazioni quando si esegue questo codice su sistemi non Windows?**  
+Aspose.PDF supporta lo sviluppo multipiattaforma, ma è consigliabile testare l'implementazione nell'ambiente di destinazione.
+
+**Come posso ottenere supporto se riscontro problemi?**  
+Per assistenza nella risoluzione dei problemi, utilizzare le risorse fornite dal forum di supporto ufficiale o dalla documentazione di Aspose.
 
 ## Risorse
 

@@ -124,16 +124,21 @@ In diesem Tutorial haben wir die Konvertierung eines PDF-Dokuments in das EPUB-F
 Bereit, es auszuprobieren? Implementieren Sie die Lösung noch heute!
 
 ## FAQ-Bereich
-1. **Was ist die Hauptfunktion von Aspose.PDF für .NET?**
-   - Es ermöglicht Entwicklern, PDF-Dokumente in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
-2. **Kann ich Aspose.PDF verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Testzwecken erwerben.
-3. **Welche Fehler treten häufig bei der Konvertierung von PDFs in EPUB auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade und fehlende Lizenzdateien, falls erforderlich.
-4. **Ist es möglich, den Konvertierungsprozess anzupassen?**
-   - Ja, mit `EpubSaveOptions`können Sie die Konvertierung Ihrer Dokumente individuell anpassen.
-5. **Wie verarbeitet Aspose.PDF große PDFs effizient?**
-   - Durch die Befolgung bewährter Methoden zur Speicherverwaltung und die Optimierung der Ressourcennutzung gewährleistet Aspose.PDF eine effiziente Handhabung großer Dateien.
+
+**Was ist die Hauptfunktion von Aspose.PDF für .NET?**  
+Es ermöglicht Entwicklern, PDF-Dokumente in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
+
+**Kann ich Aspose.PDF verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Testzwecken erwerben.
+
+**Welche Fehler treten häufig bei der Konvertierung von PDFs in EPUB auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade und fehlende Lizenzdateien, falls erforderlich.
+
+**Ist es möglich, den Konvertierungsprozess anzupassen?**  
+Ja, mit `EpubSaveOptions`können Sie die Konvertierung Ihrer Dokumente individuell anpassen.
+
+**Wie verarbeitet Aspose.PDF große PDFs effizient?**  
+Durch die Befolgung bewährter Methoden zur Speicherverwaltung und die Optimierung der Ressourcennutzung gewährleistet Aspose.PDF eine effiziente Handhabung großer Dateien.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -143,20 +143,20 @@ Im nächsten Schritt experimentieren Sie mit verschiedenen Methoden von Aspose.P
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich beim Exportieren von Lesezeichen mit großen PDF-Dateien um?**
-   - Verwenden Sie die Stapelverarbeitung und sorgen Sie durch die entsprechende Entsorgung von Objekten für eine effiziente Speicherverwaltung.
+**Wie gehe ich beim Exportieren von Lesezeichen mit großen PDF-Dateien um?**  
+Verwenden Sie die Stapelverarbeitung und sorgen Sie durch die entsprechende Entsorgung von Objekten für eine effiziente Speicherverwaltung.
 
-2. **Kann ich Lesezeichen vor dem Exportieren ändern?**
-   - Ja, Sie können Lesezeichen mit Aspose.PDF-Methoden bearbeiten, bevor Sie aufrufen `ExportBookmarksToXML`.
+**Kann ich Lesezeichen vor dem Exportieren ändern?**  
+Ja, Sie können Lesezeichen mit Aspose.PDF-Methoden bearbeiten, bevor Sie aufrufen `ExportBookmarksToXML`.
 
-3. **Was passiert, wenn mein XML-Export aufgrund von Berechtigungen fehlschlägt?**
-   - Überprüfen Sie die Dateipfadberechtigungen und stellen Sie sicher, dass die Anwendung Schreibzugriff auf das angegebene Verzeichnis hat.
+**Was passiert, wenn mein XML-Export aufgrund von Berechtigungen fehlschlägt?**  
+Überprüfen Sie die Dateipfadberechtigungen und stellen Sie sicher, dass die Anwendung Schreibzugriff auf das angegebene Verzeichnis hat.
 
-4. **Ist es möglich, das exportierte XML-Format anzupassen?**
-   - Während die Struktur von Aspose.PDF verwaltet wird, können Sie die Ausgabe nach dem Export mit XSLT oder ähnlichen Tools transformieren.
+**Ist es möglich, das exportierte XML-Format anzupassen?**  
+Während die Struktur von Aspose.PDF verwaltet wird, können Sie die Ausgabe nach dem Export mit XSLT oder ähnlichen Tools transformieren.
 
-5. **Kann ich diese Methode in einer plattformübergreifenden .NET Core-Anwendung verwenden?**
-   - Ja, Aspose.PDF für .NET unterstützt .NET Core und andere plattformübergreifende Frameworks.
+**Kann ich diese Methode in einer plattformübergreifenden .NET Core-Anwendung verwenden?**  
+Ja, Aspose.PDF für .NET unterstützt .NET Core und andere plattformübergreifende Frameworks.
 
 ## Ressourcen
 

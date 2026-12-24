@@ -165,16 +165,21 @@ You've now learned how to redact PDF regions using Aspose.PDF for Java. Whether 
 Ready to get started? Dive into more resources and try implementing what you've learned!
 
 ## FAQ Section
-1. **What is the difference between Redaction Annotation and PdfAnnotationEditor?**
-   - Redaction Annotation offers detailed customization, while PdfAnnotationEditor provides a straightforward redaction approach.
-2. **Can I use Aspose.PDF for free?**
-   - Yes, there's a free trial license available for evaluation purposes.
-3. **How do I handle large PDFs with Aspose.PDF?**
-   - Use streams and batch processing to manage memory usage effectively.
-4. **Is redaction permanent in the PDF?**
-   - Yes, once applied, the information is permanently removed from the document content.
-5. **Can I apply multiple redactions on a single page?**
-   - Absolutely! You can define and add as many redaction annotations as needed.
+
+**What is the difference between Redaction Annotation and PdfAnnotationEditor?**  
+Redaction Annotation offers detailed customization, while PdfAnnotationEditor provides a straightforward redaction approach.
+
+**Can I use Aspose.PDF for free?**  
+Yes, there's a free trial license available for evaluation purposes.
+
+**How do I handle large PDFs with Aspose.PDF?**  
+Use streams and batch processing to manage memory usage effectively.
+
+**Is redaction permanent in the PDF?**  
+Yes, once applied, the information is permanently removed from the document content.
+
+**Can I apply multiple redactions on a single page?**  
+Absolutely! You can define and add as many redaction annotations as needed.
 
 ## Resources
 - [Aspose.PDF Java Documentation](https://reference.aspose.com/pdf/java/)

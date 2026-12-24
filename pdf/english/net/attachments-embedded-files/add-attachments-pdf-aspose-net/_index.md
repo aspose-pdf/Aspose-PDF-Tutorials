@@ -134,20 +134,21 @@ In this tutorial, we explored how to add attachments to PDFs using Aspose.PDF fo
 Next steps include experimenting with other document manipulations and exploring advanced capabilities offered by Aspose.PDF.
 
 ## FAQ Section
-1. **How do I add multiple attachments to a single PDF?**
-   - Use the `AddDocumentAttachment` method iteratively for each file you want to attach.
 
-2. **Can I attach files from URLs directly?**
-   - First, download the content into a stream or file locally before attaching it.
+**How do I add multiple attachments to a single PDF?**  
+Use the `AddDocumentAttachment` method iteratively for each file you want to attach.
 
-3. **What types of files can be attached to a PDF with Aspose.PDF?**
-   - Any file type can be attached as long as it is supported by your operating system and .NET environment.
+**Can I attach files from URLs directly?**  
+First, download the content into a stream or file locally before attaching it.
 
-4. **Is there a size limit for attachments in Aspose.PDF?**
-   - While there's no specific limit, practical constraints like disk space and memory should guide the attachment sizes you use.
+**What types of files can be attached to a PDF with Aspose.PDF?**  
+Any file type can be attached as long as it is supported by your operating system and .NET environment.
 
-5. **How do I remove an attachment from a PDF using Aspose.PDF?**
-   - Use the `PdfContentEditor` class to open the document and call `RemoveAttachments()` to clear all attachments or specify a particular one by name.
+**Is there a size limit for attachments in Aspose.PDF?**  
+While there's no specific limit, practical constraints like disk space and memory should guide the attachment sizes you use.
+
+**How do I remove an attachment from a PDF using Aspose.PDF?**  
+Use the `PdfContentEditor` class to open the document and call `RemoveAttachments()` to clear all attachments or specify a particular one by name.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

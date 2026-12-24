@@ -168,16 +168,21 @@ dest.Close();
 Bây giờ bạn đã khám phá cách thao tác các biểu mẫu PDF bằng Aspose.PDF cho .NET, bao gồm mọi thứ từ mở tệp đến lưu tài liệu đã sửa đổi. Với những kỹ năng này, bạn được trang bị tốt để xử lý mọi tác vụ liên quan đến PDF trong ứng dụng của mình. Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng cao hơn của Aspose.PDF hoặc tích hợp các kỹ thuật này vào một dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện được thiết kế để tạo và xử lý tài liệu PDF trong các ứng dụng .NET.
-2. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng MemoryStreams để xử lý dữ liệu trong bộ nhớ, giảm hoạt động đọc/ghi đĩa.
-3. **Tôi có thể thao tác các biểu mẫu PDF được mã hóa bằng Aspose.PDF không?**
-   - Có, nhưng trước tiên bạn cần giải mã tệp bằng các phương pháp thư viện phù hợp.
-4. **Có cách nào để xem trước những thay đổi trước khi lưu tệp PDF đã sửa đổi không?**
-   - Sử dụng MemoryStreams để lưu trữ và xem lại các sửa đổi trong bộ nhớ trước khi ghi chúng vào đĩa.
-5. **Một số vấn đề thường gặp khi làm việc với Aspose.PDF là gì?**
-   - Những thách thức phổ biến bao gồm xử lý quyền tệp, quản lý việc sử dụng bộ nhớ và đảm bảo khả năng tương thích giữa các phiên bản PDF khác nhau.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện được thiết kế để tạo và xử lý tài liệu PDF trong các ứng dụng .NET.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng MemoryStreams để xử lý dữ liệu trong bộ nhớ, giảm hoạt động đọc/ghi đĩa.
+
+**Tôi có thể thao tác các biểu mẫu PDF được mã hóa bằng Aspose.PDF không?**  
+Có, nhưng trước tiên bạn cần giải mã tệp bằng các phương pháp thư viện phù hợp.
+
+**Có cách nào để xem trước những thay đổi trước khi lưu tệp PDF đã sửa đổi không?**  
+Sử dụng MemoryStreams để lưu trữ và xem lại các sửa đổi trong bộ nhớ trước khi ghi chúng vào đĩa.
+
+**Một số vấn đề thường gặp khi làm việc với Aspose.PDF là gì?**  
+Những thách thức phổ biến bao gồm xử lý quyền tệp, quản lý việc sử dụng bộ nhớ và đảm bảo khả năng tương thích giữa các phiên bản PDF khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

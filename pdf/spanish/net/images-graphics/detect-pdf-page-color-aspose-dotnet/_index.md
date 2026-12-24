@@ -145,20 +145,20 @@ En este tutorial, aprendiste a determinar el color de página de archivos PDF co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar este código para determinar el tipo de color de las imágenes escaneadas?**
-   - Sí, Aspose.PDF puede analizar imágenes escaneadas incrustadas en archivos PDF.
+**¿Puedo usar este código para determinar el tipo de color de las imágenes escaneadas?**  
+Sí, Aspose.PDF puede analizar imágenes escaneadas incrustadas en archivos PDF.
 
-2. **¿Cuáles son las limitaciones de las versiones de prueba gratuitas de Aspose.PDF?**
-   - Las pruebas gratuitas permiten acceso completo a las funciones por un tiempo limitado o con marcas de agua.
+**¿Cuáles son las limitaciones de las versiones de prueba gratuitas de Aspose.PDF?**  
+Las pruebas gratuitas permiten acceso completo a las funciones por un tiempo limitado o con marcas de agua.
 
-3. **¿Cómo maneja Aspose.PDF los archivos PDF cifrados?**
-   - Debe proporcionar información de descifrado si la tiene; de lo contrario, el acceso estará restringido.
+**¿Cómo maneja Aspose.PDF los archivos PDF cifrados?**  
+Debe proporcionar información de descifrado si la tiene; de lo contrario, el acceso estará restringido.
 
-4. **¿Aspose.PDF es compatible con todas las versiones .NET?**
-   - Sí, Aspose.PDF es compatible con .NET Framework y .NET Core.
+**¿Aspose.PDF es compatible con todas las versiones .NET?**  
+Sí, Aspose.PDF es compatible con .NET Framework y .NET Core.
 
-5. **¿Puedo automatizar este proceso para varios archivos PDF?**
-   - ¡Por supuesto! Puedes extender el código para iterar sobre directorios o integrarlo en flujos de trabajo más amplios.
+**¿Puedo automatizar este proceso para varios archivos PDF?**  
+¡Por supuesto! Puedes extender el código para iterar sobre directorios o integrarlo en flujos de trabajo más amplios.
 
 ## Recursos
 

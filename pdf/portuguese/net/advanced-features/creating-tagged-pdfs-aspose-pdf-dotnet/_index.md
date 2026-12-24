@@ -144,20 +144,20 @@ Pronto para implementar essas técnicas? Comece a experimentar seus projetos hoj
 
 ## Seção de perguntas frequentes
 
-1. **O que é um PDF marcado e por que ele é importante?**
-   - PDFs marcados fornecem informações estruturais que melhoram a acessibilidade, tornando o conteúdo mais navegável para leitores de tela.
+**O que é um PDF marcado e por que ele é importante?**  
+PDFs marcados fornecem informações estruturais que melhoram a acessibilidade, tornando o conteúdo mais navegável para leitores de tela.
 
-2. **Como posso garantir que meu PDF marcado seja acessível?**
-   - Siga as diretrizes do WCAG e use os recursos de marcação do Aspose.PDF para estruturar seu documento logicamente.
+**Como posso garantir que meu PDF marcado seja acessível?**  
+Siga as diretrizes do WCAG e use os recursos de marcação do Aspose.PDF para estruturar seu documento logicamente.
 
-3. **Posso personalizar o atributo de idioma em um PDF?**
-   - Sim, defina o `Language` propriedade usando códigos de linguagem BCP 47 para precisão.
+**Posso personalizar o atributo de idioma em um PDF?**  
+Sim, defina o `Language` propriedade usando códigos de linguagem BCP 47 para precisão.
 
-4. **O que devo fazer se meu conteúdo marcado não estiver sendo exibido corretamente?**
-   - Verifique se todos os elementos estão devidamente aninhados e estruturados dentro da hierarquia do documento.
+**O que devo fazer se meu conteúdo marcado não estiver sendo exibido corretamente?**  
+Verifique se todos os elementos estão devidamente aninhados e estruturados dentro da hierarquia do documento.
 
-5. **Há suporte disponível caso eu encontre problemas?**
-   - Sim, a Aspose fornece ampla documentação e uma comunidade de fórum de suporte para ajudar com qualquer dúvida.
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, a Aspose fornece ampla documentação e uma comunidade de fórum de suporte para ajudar com qualquer dúvida.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

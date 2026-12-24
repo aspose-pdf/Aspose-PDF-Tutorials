@@ -153,16 +153,21 @@ Anda kini telah menguasai cara menambahkan gambar baru ke PDF dan memodifikasi g
 Siap untuk melangkah ke tahap berikutnya? Terapkan solusi ini dalam proyek Anda hari ini dan lihat bagaimana solusi ini dapat mengubah alur kerja Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai Aspose.PDF untuk Java jika saya baru dalam pemrosesan PDF?**
-   - Mulailah dengan menyiapkan pustaka seperti yang diuraikan, dan jelajahi contoh cuplikan kode untuk membiasakan diri Anda dengan operasi dasar.
-2. **Dapatkah saya menggunakan Aspose.PDF untuk Java pada lingkungan Windows dan Linux?**
-   - Ya, ini lintas platform dan kompatibel dengan berbagai sistem operasi selama Java didukung.
-3. **Apa saja masalah umum saat menambahkan gambar ke PDF menggunakan Aspose.PDF?**
-   - Pastikan jalur berkas gambar sudah benar dan Anda menangani pengecualian untuk operasi I/O berkas dengan benar.
-4. **Apakah ada batasan jumlah gambar atau halaman yang dapat saya manipulasi dalam PDF dengan Aspose.PDF?**
-   - Meskipun secara teknis dibatasi oleh sumber daya sistem, Aspose.PDF dirancang untuk menangani dokumen besar secara efisien.
-5. **Bagaimana perubahan resolusi gambar memengaruhi kualitas dan ukuran dokumen?**
-   - Resolusi yang lebih rendah mengurangi ukuran file tetapi dapat menurunkan kualitas visual; keseimbangan berdasarkan persyaratan kasus penggunaan.
+
+**Bagaimana cara memulai Aspose.PDF untuk Java jika saya baru dalam pemrosesan PDF?**  
+Mulailah dengan menyiapkan pustaka seperti yang diuraikan, dan jelajahi contoh cuplikan kode untuk membiasakan diri Anda dengan operasi dasar.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk Java pada lingkungan Windows dan Linux?**  
+Ya, ini lintas platform dan kompatibel dengan berbagai sistem operasi selama Java didukung.
+
+**Apa saja masalah umum saat menambahkan gambar ke PDF menggunakan Aspose.PDF?**  
+Pastikan jalur berkas gambar sudah benar dan Anda menangani pengecualian untuk operasi I/O berkas dengan benar.
+
+**Apakah ada batasan jumlah gambar atau halaman yang dapat saya manipulasi dalam PDF dengan Aspose.PDF?**  
+Meskipun secara teknis dibatasi oleh sumber daya sistem, Aspose.PDF dirancang untuk menangani dokumen besar secara efisien.
+
+**Bagaimana perubahan resolusi gambar memengaruhi kualitas dan ukuran dokumen?**  
+Resolusi yang lebih rendah mengurangi ukuran file tetapi dapat menurunkan kualitas visual; keseimbangan berdasarkan persyaratan kasus penggunaan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)

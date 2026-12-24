@@ -109,16 +109,21 @@ Bu eğitimde, Java için Aspose.PDF kullanarak PDF dosyalarından belirli meta v
 **Sonraki Adımlar:** Anlayışınızı derinleştirmek için bu çözümü bir örnek projede uygulamaya çalışın. Diğer meta veri alanlarıyla deneyler yapın ve bunların belgenizin yapısını ve boyutunu nasıl etkilediğini gözlemleyin.
 
 ## SSS Bölümü
-1. **PDF'den tüm meta verileri kaldırabilir miyim?**
-   - Evet, tüm girişler arasında döngü oluşturabilirsiniz `doc.getMetadata().itemNames()` ve her birini çağırarak kaldırın `removeItemByKey`.
-2. **Aspose.PDF for Java'yı kullanmak ücretsiz mi?**
-   - Değerlendirme amaçlı ücretsiz denemeyi indirebilirsiniz. Üretim ortamlarında tam işlevsellik için satın alma gereklidir.
-3. **Meta veri kaldırma işlemini nasıl doğrularım?**
-   - Belgenin özelliklerini incelemek ve belirtilen girdilerin artık mevcut olmadığından emin olmak için Adobe Acrobat gibi PDF okuyucularını veya çevrimiçi araçları kullanın.
-4. **Kütüphane sürümü değişirse ne olur?**
-   - Her zaman şuna bakın: [Aspose belgeleri](https://reference.aspose.com/pdf/java/) Sürüm uyumluluğu ve yeni özellikler hakkındaki en son güncellemeler için.
-5. **Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose .NET, C++, Android ve daha fazlası dahil olmak üzere çeşitli platformlar için kütüphaneler sağlar. Kontrol edin [resmi site](https://products.aspose.com/pdf) Ayrıntılar için.
+
+**PDF'den tüm meta verileri kaldırabilir miyim?**  
+Evet, tüm girişler arasında döngü oluşturabilirsiniz `doc.getMetadata().itemNames()` ve her birini çağırarak kaldırın `removeItemByKey`.
+
+**Aspose.PDF for Java'yı kullanmak ücretsiz mi?**  
+Değerlendirme amaçlı ücretsiz denemeyi indirebilirsiniz. Üretim ortamlarında tam işlevsellik için satın alma gereklidir.
+
+**Meta veri kaldırma işlemini nasıl doğrularım?**  
+Belgenin özelliklerini incelemek ve belirtilen girdilerin artık mevcut olmadığından emin olmak için Adobe Acrobat gibi PDF okuyucularını veya çevrimiçi araçları kullanın.
+
+**Kütüphane sürümü değişirse ne olur?**  
+Her zaman şuna bakın: [Aspose belgeleri](https://reference.aspose.com/pdf/java/) Sürüm uyumluluğu ve yeni özellikler hakkındaki en son güncellemeler için.
+
+**Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, C++, Android ve daha fazlası dahil olmak üzere çeşitli platformlar için kütüphaneler sağlar. Kontrol edin [resmi site](https://products.aspose.com/pdf) Ayrıntılar için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı API referanslarına şu adresten ulaşılabilir: [Aspose PDF Java dokümantasyon sayfası](https://reference.aspose.com/pdf/java/).

@@ -163,20 +163,20 @@ Sẵn sàng để thử nó? Hãy lặn vào [Tài liệu Aspose.PDF](https://re
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF trên macOS?**
-   - Sử dụng .NET Core và làm theo các bước cài đặt được nêu ở trên bằng trình quản lý gói tương thích.
+**Làm thế nào để cài đặt Aspose.PDF trên macOS?**  
+Sử dụng .NET Core và làm theo các bước cài đặt được nêu ở trên bằng trình quản lý gói tương thích.
 
-2. **Tôi có thể chuyển đổi các tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Có, bạn có thể tải các tệp PDF được bảo vệ bằng cách cung cấp mật khẩu cần thiết trong quá trình tải tài liệu.
+**Tôi có thể chuyển đổi các tệp PDF được bảo vệ bằng mật khẩu không?**  
+Có, bạn có thể tải các tệp PDF được bảo vệ bằng cách cung cấp mật khẩu cần thiết trong quá trình tải tài liệu.
 
-3. **Có thể điều chỉnh chất lượng hình ảnh ở chế độ slide dưới dạng hình ảnh không?**
-   - Mặc dù Aspose.PDF cho phép hiển thị slide dưới dạng hình ảnh, nhưng việc điều chỉnh chất lượng hình ảnh sâu hơn có thể yêu cầu xử lý hậu kỳ bằng thư viện hoặc công cụ khác.
+**Có thể điều chỉnh chất lượng hình ảnh ở chế độ slide dưới dạng hình ảnh không?**  
+Mặc dù Aspose.PDF cho phép hiển thị slide dưới dạng hình ảnh, nhưng việc điều chỉnh chất lượng hình ảnh sâu hơn có thể yêu cầu xử lý hậu kỳ bằng thư viện hoặc công cụ khác.
 
-4. **Yêu cầu hệ thống để chạy Aspose.PDF là gì?**
-   - Đảm bảo bạn có môi trường .NET tương thích và đủ bộ nhớ để xử lý các tác vụ xử lý tài liệu.
+**Yêu cầu hệ thống để chạy Aspose.PDF là gì?**  
+Đảm bảo bạn có môi trường .NET tương thích và đủ bộ nhớ để xử lý các tác vụ xử lý tài liệu.
 
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ giải quyết mọi thách thức bạn gặp phải.
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ giải quyết mọi thách thức bạn gặp phải.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá thêm chi tiết tại [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

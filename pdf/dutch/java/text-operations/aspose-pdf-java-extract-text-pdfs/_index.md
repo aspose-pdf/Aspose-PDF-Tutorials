@@ -175,16 +175,20 @@ Verken vervolgens de aanvullende functies van Aspose.PDF, zoals het bewerken of 
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.PDF gratis gebruiken?** 
-   Ja, er is een gratis proefversie beschikbaar, zodat u de functies kunt testen voordat u een licentie koopt.
-2. **Hoe extraheer ik tekst in verschillende formaten?**
-   De bibliotheek ondersteunt verschillende tekstextractiemodi; raadpleeg de documentatie voor meer informatie.
-3. **Wat zijn de systeemvereisten voor Aspose.PDF Java?**
-   Hiervoor is JDK 1.8 of hoger vereist. Zorg ervoor dat uw omgeving hierop is geconfigureerd.
-4. **Kan ik versleutelde PDF's verwerken?**
-   Ja, maar u moet het wachtwoord opgeven tijdens de initialisatie als het document daarom vraagt.
-5. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   Overweeg om het geheugengebruik en de verwerking in kleinere blokken of parallelle threads te optimaliseren.
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar, zodat u de functies kunt testen voordat u een licentie koopt.
+
+**Hoe extraheer ik tekst in verschillende formaten?**  
+De bibliotheek ondersteunt verschillende tekstextractiemodi; raadpleeg de documentatie voor meer informatie.
+
+**Wat zijn de systeemvereisten voor Aspose.PDF Java?**  
+Hiervoor is JDK 1.8 of hoger vereist. Zorg ervoor dat uw omgeving hierop is geconfigureerd.
+
+**Kan ik versleutelde PDF's verwerken?**  
+Ja, maar u moet het wachtwoord opgeven tijdens de initialisatie als het document daarom vraagt.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Overweeg om het geheugengebruik en de verwerking in kleinere blokken of parallelle threads te optimaliseren.
 
 ## Bronnen
 

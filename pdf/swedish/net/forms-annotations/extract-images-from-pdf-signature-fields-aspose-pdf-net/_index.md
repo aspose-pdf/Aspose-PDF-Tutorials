@@ -145,16 +145,21 @@ I den här handledningen har vi utforskat hur man extraherar bilder från PDF-si
 **Nästa steg:** Överväg att utforska mer avancerade funktioner i Aspose.PDF för .NET, som formulärfyllning eller digital signering, för att ytterligare förbättra dina PDF-hanteringsmöjligheter.
 
 ## FAQ-sektion
-1. **Kan jag extrahera bilder från fält som inte är signaturfält?**
-   - Ja, men du måste justera koden för att rikta in dig på olika fälttyper.
-2. **vilka format kan jag spara extraherade bilder?**
-   - Du kan välja vilket bildformat som helst som stöds (JPEG, PNG, etc.) med hjälp av `System.Drawing.Imaging.ImageFormat`.
-3. **Hur hanterar jag flera signaturfält med bilder?**
-   - Iterera genom varje fält och tillämpa extraktionslogiken på alla tillämpliga `SignatureField`.
-4. **Är Aspose.PDF för .NET gratis att använda?**
-   - Det finns en gratis provperiod, men du kan behöva en licens för utökad eller kommersiell användning.
-5. **Vad händer om jag stöter på prestandaproblem med stora PDF-filer?**
-   - Överväg att optimera resursanvändningen och bearbeta dokument i omgångar.
+
+**Kan jag extrahera bilder från fält som inte är signaturfält?**  
+Ja, men du måste justera koden för att rikta in dig på olika fälttyper.
+
+**vilka format kan jag spara extraherade bilder?**  
+Du kan välja vilket bildformat som helst som stöds (JPEG, PNG, etc.) med hjälp av `System.Drawing.Imaging.ImageFormat`.
+
+**Hur hanterar jag flera signaturfält med bilder?**  
+Iterera genom varje fält och tillämpa extraktionslogiken på alla tillämpliga `SignatureField`.
+
+**Är Aspose.PDF för .NET gratis att använda?**  
+Det finns en gratis provperiod, men du kan behöva en licens för utökad eller kommersiell användning.
+
+**Vad händer om jag stöter på prestandaproblem med stora PDF-filer?**  
+Överväg att optimera resursanvändningen och bearbeta dokument i omgångar.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

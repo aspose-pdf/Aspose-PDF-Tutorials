@@ -167,20 +167,20 @@ Bu eğitim boyunca, .NET için Aspose.PDF kullanarak PDF açıklamalarını nas�
 
 ## SSS Bölümü
 
-1. **C# kullanarak PDF'deki açıklamaları nasıl değiştirebilirim?**
-   - Kullanmak `PdfAnnotationEditor` ve PDF dosyanızı güncellenmiş açıklamalarla yükleme, değiştirme ve kaydetme yöntemleri.
+**C# kullanarak PDF'deki açıklamaları nasıl değiştirebilirim?**  
+Kullanmak `PdfAnnotationEditor` ve PDF dosyanızı güncellenmiş açıklamalarla yükleme, değiştirme ve kaydetme yöntemleri.
 
-2. **Belirli türdeki açıklamaları silebilir miyim?**
-   - Evet, kullanın `DeleteAnnotation` kaldırmak istediğiniz türü belirten yöntem.
+**Belirli türdeki açıklamaları silebilir miyim?**  
+Evet, kullanın `DeleteAnnotation` kaldırmak istediğiniz türü belirten yöntem.
 
-3. **Aspose.PDF'in açıklama özelliklerinin bazı pratik kullanımları nelerdir?**
-   - Uygulamalar arasında belge inceleme, eğitim materyali geliştirme, yasal belge yönetimi, proje takibi ve pazarlama yer almaktadır.
+**Aspose.PDF'in açıklama özelliklerinin bazı pratik kullanımları nelerdir?**  
+Uygulamalar arasında belge inceleme, eğitim materyali geliştirme, yasal belge yönetimi, proje takibi ve pazarlama yer almaktadır.
 
-4. **Başka bir PDF'den açıklamaları nasıl içe aktarabilirim?**
-   - Kullanın `ImportAnnotations` Mevcut belgenize ek açıklamalar getirme yöntemi.
+**Başka bir PDF'den açıklamaları nasıl içe aktarabilirim?**  
+Kullanın `ImportAnnotations` Mevcut belgenize ek açıklamalar getirme yöntemi.
 
-5. **Büyük PDF'lerle çalışırken performans açısından dikkat edilmesi gereken hususlar var mı?**
-   - Evet, nesneleri uygun şekilde elden çıkararak kaynakların verimli kullanılmasını sağlayın ve daha iyi performans için toplu işlemeyi göz önünde bulundurun.
+**Büyük PDF'lerle çalışırken performans açısından dikkat edilmesi gereken hususlar var mı?**  
+Evet, nesneleri uygun şekilde elden çıkararak kaynakların verimli kullanılmasını sağlayın ve daha iyi performans için toplu işlemeyi göz önünde bulundurun.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

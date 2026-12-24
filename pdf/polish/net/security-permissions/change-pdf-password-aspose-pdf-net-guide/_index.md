@@ -155,20 +155,20 @@ Zachęcamy do wypróbowania tych rozwiązań w swoich projektach. Dowiedz się w
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny cel zmiany haseł w plikach PDF?**
-   - Zwiększanie bezpieczeństwa dokumentów i kontrola dostępu.
+**Jaki jest główny cel zmiany haseł w plikach PDF?**  
+Zwiększanie bezpieczeństwa dokumentów i kontrola dostępu.
 
-2. **Czy mogę jednocześnie zmienić hasło użytkownika i hasło właściciela?**
-   - Tak, możesz aktualizować oba za pomocą `ChangePasswords` metoda.
+**Czy mogę jednocześnie zmienić hasło użytkownika i hasło właściciela?**  
+Tak, możesz aktualizować oba za pomocą `ChangePasswords` metoda.
 
-3. **Jak sobie poradzić z błędami dotyczącymi nieprawidłowego hasła?**
-   - Sprawdź ponownie aktualne hasło właściciela użyte do otwarcia pliku PDF.
+**Jak sobie poradzić z błędami dotyczącymi nieprawidłowego hasła?**  
+Sprawdź ponownie aktualne hasło właściciela użyte do otwarcia pliku PDF.
 
-4. **Co zrobić, jeśli moja aplikacja musi przetwarzać wiele plików PDF jednocześnie?**
-   - Rozważ wdrożenie przetwarzania wsadowego i optymalizację zarządzania zasobami.
+**Co zrobić, jeśli moja aplikacja musi przetwarzać wiele plików PDF jednocześnie?**  
+Rozważ wdrożenie przetwarzania wsadowego i optymalizację zarządzania zasobami.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) lub na forum wsparcia, gdzie znajdziesz szczegółowe przewodniki i wsparcie społeczności.
+**Gdzie mogę znaleźć więcej materiałów na temat pliku Aspose.PDF dla platformy .NET?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) lub na forum wsparcia, gdzie znajdziesz szczegółowe przewodniki i wsparcie społeczności.
 
 ## Zasoby
 

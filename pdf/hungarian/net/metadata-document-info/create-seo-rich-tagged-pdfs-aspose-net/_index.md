@@ -167,20 +167,20 @@ Készen állsz kipróbálni? Alkalmazd a tanultakat, és nézd meg, hogyan gazda
 
 ## GYIK szekció
 
-1. **Mi az a címkézett PDF?**
-   A címkézett PDF logikus szerkezeti elemeket, például címsorokat, bekezdéseket stb. tartalmaz, így a dokumentum könnyen hozzáférhető a képernyőolvasók számára.
+**Mi az a címkézett PDF?**  
+A címkézett PDF logikus szerkezeti elemeket, például címsorokat, bekezdéseket stb. tartalmaz, így a dokumentum könnyen hozzáférhető a képernyőolvasók számára.
 
-2. **Hogyan javítja az Aspose.PDF a dokumentumaim SEO-ját?**
-   A tartalom címkékkel történő logikus strukturálásával a keresőmotorok jobban megérthetik és indexelhetik a PDF-fájlokat.
+**Hogyan javítja az Aspose.PDF a dokumentumaim SEO-ját?**  
+A tartalom címkékkel történő logikus strukturálásával a keresőmotorok jobban megérthetik és indexelhetik a PDF-fájlokat.
 
-3. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   Ingyenes próbaverzióval kezdheted, vagy kérhetsz ideiglenes licencet a teljes funkciókészlet megismeréséhez.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Ingyenes próbaverzióval kezdheted, vagy kérhetsz ideiglenes licencet a teljes funkciókészlet megismeréséhez.
 
-4. **Szükséges beállítani a nyelvet a címkézett PDF-ekben?**
-   Igen, a dokumentum nyelvének beállítása segít a segítő technológiáknak jobb támogatást nyújtani.
+**Szükséges beállítani a nyelvet a címkézett PDF-ekben?**  
+Igen, a dokumentum nyelvének beállítása segít a segítő technológiáknak jobb támogatást nyújtani.
 
-5. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   Optimalizálja az erőforrás-felhasználást és biztosítsa a megfelelő memóriakezelést az alkalmazáson belül.
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Optimalizálja az erőforrás-felhasználást és biztosítsa a megfelelő memóriakezelést az alkalmazáson belül.
 
 ## Erőforrás
 

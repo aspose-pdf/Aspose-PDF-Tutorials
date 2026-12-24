@@ -154,16 +154,21 @@ editor.Close();
 Bạn đã nắm vững những điều cơ bản về tìm kiếm văn bản và thêm siêu liên kết trong PDF bằng Aspose.PDF cho .NET. Các kỹ thuật này nâng cao quy trình làm việc của bạn bằng cách làm cho tài liệu tương tác hơn và thông tin dễ truy cập hơn. Để khám phá thêm về khả năng của Aspose.PDF, hãy tìm hiểu sâu hơn [tài liệu](https://reference.aspose.com/pdf/net/) hoặc thử nghiệm các tính năng bổ sung.
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**
-   - Yêu cầu .NET Core 3.1 trở lên và có thể sử dụng trên môi trường Windows, Linux hoặc macOS.
-2. **Tôi có thể tìm kiếm nhiều mẫu cùng một lúc không?**
-   - Có, hãy sửa đổi biểu thức chính quy để bao gồm nhiều mẫu được phân tách bằng toán tử logic OR (`|`).
-3. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Hãy cân nhắc việc xử lý tài liệu thành những phần nhỏ hơn và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
-4. **Có thể thêm các loại chú thích khác ngoài siêu liên kết không?**
-   - Hoàn toàn có thể, Aspose.PDF hỗ trợ nhiều loại chú thích khác nhau như ghi chú văn bản, đánh dấu và nhiều loại khác.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng hỗ trợ hoặc tham khảo ý kiến của họ [tài liệu](https://reference.aspose.com/pdf/net/) để được hướng dẫn chi tiết.
+
+**Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**  
+Yêu cầu .NET Core 3.1 trở lên và có thể sử dụng trên môi trường Windows, Linux hoặc macOS.
+
+**Tôi có thể tìm kiếm nhiều mẫu cùng một lúc không?**  
+Có, hãy sửa đổi biểu thức chính quy để bao gồm nhiều mẫu được phân tách bằng toán tử logic OR (`|`).
+
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Hãy cân nhắc việc xử lý tài liệu thành những phần nhỏ hơn và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
+
+**Có thể thêm các loại chú thích khác ngoài siêu liên kết không?**  
+Hoàn toàn có thể, Aspose.PDF hỗ trợ nhiều loại chú thích khác nhau như ghi chú văn bản, đánh dấu và nhiều loại khác.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng hỗ trợ hoặc tham khảo ý kiến của họ [tài liệu](https://reference.aspose.com/pdf/net/) để được hướng dẫn chi tiết.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

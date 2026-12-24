@@ -139,20 +139,21 @@ En este tutorial, aprendiste a crear líneas discontinuas en archivos PDF con As
 - Considere integrar la generación de PDF en aplicaciones web o de escritorio para casos de uso más amplios.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo cambio el color de una línea discontinua?**
-   - Establezca el `GraphInfo.Color` propiedad a cualquier válida `Aspose.Pdf.Color`.
 
-2. **¿Puedo crear líneas discontinuas con patrones más complejos?**
-   - Sí, ajusta el `DashArray` Matriz para definir patrones personalizados.
+**¿Cómo cambio el color de una línea discontinua?**  
+Establezca el `GraphInfo.Color` propiedad a cualquier válida `Aspose.Pdf.Color`.
 
-3. **¿Qué pasa si mi documento no se guarda correctamente?**
-   - Asegúrese de que la ruta del archivo sea correcta y escribible, y verifique si hay excepciones durante el guardado.
+**¿Puedo crear líneas discontinuas con patrones más complejos?**  
+Sí, ajusta el `DashArray` Matriz para definir patrones personalizados.
 
-4. **¿Es Aspose.PDF adecuado para la generación de PDF de gran volumen?**
-   - ¡Por supuesto! Está diseñado para ofrecer rendimiento y escalabilidad en aplicaciones empresariales.
+**¿Qué pasa si mi documento no se guarda correctamente?**  
+Asegúrese de que la ruta del archivo sea correcta y escribible, y verifique si hay excepciones durante el guardado.
 
-5. **¿Cómo manejo los problemas de licencia durante el desarrollo?**
-   - Utilice una licencia temporal para probar funciones completas sin limitaciones.
+**¿Es Aspose.PDF adecuado para la generación de PDF de gran volumen?**  
+¡Por supuesto! Está diseñado para ofrecer rendimiento y escalabilidad en aplicaciones empresariales.
+
+**¿Cómo manejo los problemas de licencia durante el desarrollo?**  
+Utilice una licencia temporal para probar funciones completas sin limitaciones.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

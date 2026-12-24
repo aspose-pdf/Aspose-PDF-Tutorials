@@ -171,20 +171,21 @@ PDF'lerinizden metin çıkarmaya başlamaya hazır mısınız? Bu çözümü uyg
 ## SSS Bölümü
 
 ### Sık Sorulan Sorular
-1. **.NET Core projesine Aspose.PDF'yi nasıl yüklerim?**
-   - Kullanın `.NET CLI` emretmek: `dotnet add package Aspose.PDF`.
 
-2. **Şifreyle korunan PDF'lerden metin çıkarabilir miyim?**
-   - Evet, belgeyi yüklerken parolayı belirtin `Document doc = new Document(dataDir, "password");`.
+**.NET Core projesine Aspose.PDF'yi nasıl yüklerim?**  
+Kullanın `.NET CLI` emretmek: `dotnet add package Aspose.PDF`.
 
-3. **Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   - Yukarıda belirtilen en iyi uygulamaları kullanarak belgeleri parçalara ayırın ve bellek kullanımını yönetin.
+**Şifreyle korunan PDF'lerden metin çıkarabilir miyim?**  
+Evet, belgeyi yüklerken parolayı belirtin `Document doc = new Document(dataDir, "password");`.
 
-4. **Aspose.PDF hem .NET Framework hem de .NET Core ile uyumlu mudur?**
-   - Evet, .NET Core dahil olmak üzere .NET framework'ün birden fazla sürümünü destekler.
+**Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Yukarıda belirtilen en iyi uygulamaları kullanarak belgeleri parçalara ayırın ve bellek kullanımını yönetin.
 
-5. **PDF'lerden metin çıkarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sorunlar arasında yanlış düzen tanıma ve aşırı bellek kullanımı yer alıyor; bunlar, çok sütunlu işlemeyi etkinleştirerek ve performans ayarlarını optimize ederek azaltılabilir.
+**Aspose.PDF hem .NET Framework hem de .NET Core ile uyumlu mudur?**  
+Evet, .NET Core dahil olmak üzere .NET framework'ün birden fazla sürümünü destekler.
+
+**PDF'lerden metin çıkarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Sorunlar arasında yanlış düzen tanıma ve aşırı bellek kullanımı yer alıyor; bunlar, çok sütunlu işlemeyi etkinleştirerek ve performans ayarlarını optimize ederek azaltılabilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

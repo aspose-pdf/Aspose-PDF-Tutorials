@@ -163,20 +163,20 @@ Bu kılavuzda, tablolarla PDF'ler oluşturmak için Java için Aspose.PDF'nin na
 
 ## SSS Bölümü
 
-1. **Java için Aspose.PDF'yi nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle bağımlılığını ekleyin, ardından web sitelerinden deneme lisansını indirin.
+**Java için Aspose.PDF'yi nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle bağımlılığını ekleyin, ardından web sitelerinden deneme lisansını indirin.
 
-2. **Lisans satın almadan PDF oluşturabilir miyim?**
-   - Evet, özellikleri ve kısıtlamaları değerlendirmek için ücretsiz deneme sürümünü kullanabilirsiniz.
+**Lisans satın almadan PDF oluşturabilir miyim?**  
+Evet, özellikleri ve kısıtlamaları değerlendirmek için ücretsiz deneme sürümünü kullanabilirsiniz.
 
-3. **Aspose.PDF kullanırken yapılan yaygın hatalar nelerdir?**
-   - Kütüphane sürümünüzün bağımlılıklarda belirtilen sürümle eşleştiğinden emin olun. Ayrıca, dosya yolları veya lisanslama sorunlarıyla ilgili herhangi bir istisna olup olmadığını kontrol edin.
+**Aspose.PDF kullanırken yapılan yaygın hatalar nelerdir?**  
+Kütüphane sürümünüzün bağımlılıklarda belirtilen sürümle eşleştiğinden emin olun. Ayrıca, dosya yolları veya lisanslama sorunlarıyla ilgili herhangi bir istisna olup olmadığını kontrol edin.
 
-4. **Tablolardaki büyük veri kümelerini nasıl işlerim?**
-   - Daha iyi performans için verileri birden fazla sayfaya bölmeyi veya tablo yapılarını optimize etmeyi düşünün.
+**Tablolardaki büyük veri kümelerini nasıl işlerim?**  
+Daha iyi performans için verileri birden fazla sayfaya bölmeyi veya tablo yapılarını optimize etmeyi düşünün.
 
-5. **Aspose.PDF ile oluşturulmuş birden fazla PDF'yi birleştirmek mümkün müdür?**
-   - Evet, Aspose.PDF birden fazla belgeyi tek bir belgede birleştirme yöntemleri sunar.
+**Aspose.PDF ile oluşturulmuş birden fazla PDF'yi birleştirmek mümkün müdür?**  
+Evet, Aspose.PDF birden fazla belgeyi tek bir belgede birleştirme yöntemleri sunar.
 
 ## Kaynaklar
 

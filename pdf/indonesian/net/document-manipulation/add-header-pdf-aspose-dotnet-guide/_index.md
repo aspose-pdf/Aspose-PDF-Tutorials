@@ -149,20 +149,21 @@ Anda telah mempelajari cara membuat dan menambahkan header ke dokumen PDF menggu
 Siap untuk mencobanya? Mulailah dengan menerapkan potongan kode yang disediakan dan lihat bagaimana potongan kode tersebut sesuai dengan proyek Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan NuGet Package Manager, .NET CLI, atau Konsol Package Manager seperti yang ditunjukkan dalam panduan ini.
 
-2. **Bisakah saya langsung menggunakan Aspose.PDF tanpa membeli lisensi?**
-   - Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk mengevaluasi fitur-fiturnya.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan NuGet Package Manager, .NET CLI, atau Konsol Package Manager seperti yang ditunjukkan dalam panduan ini.
 
-3. **Bagaimana jika elemen header saya tumpang tindih dalam PDF?**
-   - Sesuaikan dimensi dan posisi menggunakan properti seperti `FixWidth` Dan `FixHeight`.
+**Bisakah saya langsung menggunakan Aspose.PDF tanpa membeli lisensi?**  
+Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk mengevaluasi fitur-fiturnya.
 
-4. **Bagaimana cara menambahkan data dinamis ke header?**
-   - Gunakan variabel dalam kode Anda untuk menyisipkan konten dinamis ke dalam fragmen teks atau gambar.
+**Bagaimana jika elemen header saya tumpang tindih dalam PDF?**  
+Sesuaikan dimensi dan posisi menggunakan properti seperti `FixWidth` Dan `FixHeight`.
 
-5. **Apakah mungkin untuk menghapus header setelah menambahkannya?**
-   - Ya, atur properti Header halaman ke null jika Anda perlu menghapusnya nanti.
+**Bagaimana cara menambahkan data dinamis ke header?**  
+Gunakan variabel dalam kode Anda untuk menyisipkan konten dinamis ke dalam fragmen teks atau gambar.
+
+**Apakah mungkin untuk menghapus header setelah menambahkannya?**  
+Ya, atur properti Header halaman ke null jika Anda perlu menghapusnya nanti.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

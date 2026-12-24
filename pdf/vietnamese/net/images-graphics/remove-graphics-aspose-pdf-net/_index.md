@@ -129,16 +129,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách xóa đồ họa kh
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay để xem nó cải thiện việc xử lý tài liệu như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xóa đồ họa khỏi bất kỳ tệp PDF nào không?**
-   - Có, miễn là tài liệu có thể truy cập được và không bị mã hóa.
-2. **Nếu kích thước tài liệu của tôi không giảm sau khi xóa đồ họa thì sao?**
-   - Kiểm tra các yếu tố khác có thể vẫn làm tăng kích thước tệp.
-3. **Làm thế nào để xử lý tài liệu nhiều trang một cách hiệu quả?**
-   - Hãy cân nhắc xử lý theo từng đợt hoặc sử dụng đa luồng khi có thể.
-4. **Có thể tự động hóa quy trình này cho nhiều tệp không?**
-   - Có, hãy tạo một tập lệnh để lặp qua các thư mục PDF và áp dụng logic xóa.
-5. **Tôi có thể tìm những ví dụ phức tạp hơn ở đâu?**
-   - Thăm nom [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để có các tình huống nâng cao và mẫu mã.
+
+**Tôi có thể xóa đồ họa khỏi bất kỳ tệp PDF nào không?**  
+Có, miễn là tài liệu có thể truy cập được và không bị mã hóa.
+
+**Nếu kích thước tài liệu của tôi không giảm sau khi xóa đồ họa thì sao?**  
+Kiểm tra các yếu tố khác có thể vẫn làm tăng kích thước tệp.
+
+**Làm thế nào để xử lý tài liệu nhiều trang một cách hiệu quả?**  
+Hãy cân nhắc xử lý theo từng đợt hoặc sử dụng đa luồng khi có thể.
+
+**Có thể tự động hóa quy trình này cho nhiều tệp không?**  
+Có, hãy tạo một tập lệnh để lặp qua các thư mục PDF và áp dụng logic xóa.
+
+**Tôi có thể tìm những ví dụ phức tạp hơn ở đâu?**  
+Thăm nom [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để có các tình huống nâng cao và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu:** [Tìm hiểu thêm về Aspose.PDF](https://reference.aspose.com/pdf/net/)

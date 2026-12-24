@@ -132,16 +132,22 @@ En maîtrisant Aspose.PDF .NET pour la modification des champs de formulaire PDF
 
 **Prochaines étapes**: Essayez d'intégrer cette solution dans une application plus grande ou explorez des fonctionnalités supplémentaires telles que la fusion de PDF ou l'ajout de sécurité.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque complète pour la gestion programmatique des fichiers PDF dans les environnements .NET.
-2. **Puis-je utiliser Aspose.PDF sur Linux ou macOS ?**
-   - Oui, grâce à la compatibilité .NET Core, permettant le développement multiplateforme.
-3. **Comment gérer les erreurs lors de la modification des champs de formulaire ?**
-   - Implémentez des blocs try-catch pour gérer avec élégance les exceptions et consigner les erreurs pour le débogage.
-4. **Existe-t-il une limite au nombre de champs de formulaire que je peux modifier ?**
-   - Il n’existe aucune limite stricte ; les performances peuvent varier en fonction des ressources système.
-5. **Aspose.PDF peut-il gérer les PDF cryptés ?**
-   - Oui, à condition que vous ayez accès à la clé de déchiffrement ou au mot de passe.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque complète pour la gestion programmatique des fichiers PDF dans les environnements .NET.
+
+**Puis-je utiliser Aspose.PDF sur Linux ou macOS ?**  
+Oui, grâce à la compatibilité .NET Core, permettant le développement multiplateforme.
+
+**Comment gérer les erreurs lors de la modification des champs de formulaire ?**  
+Implémentez des blocs try-catch pour gérer avec élégance les exceptions et consigner les erreurs pour le débogage.
+
+**Existe-t-il une limite au nombre de champs de formulaire que je peux modifier ?**  
+Il n’existe aucune limite stricte ; les performances peuvent varier en fonction des ressources système.
+
+**Aspose.PDF peut-il gérer les PDF cryptés ?**  
+Oui, à condition que vous ayez accès à la clé de déchiffrement ou au mot de passe.
+
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Télécharger Aspose.PDF pour .NET](https://releases.aspose.com/pdf/net/)

@@ -135,16 +135,21 @@ Das Erstellen von Lesezeichen in PDF-Dateien verbessert die Dokumentennavigation
 Zu den nächsten Schritten könnte die Erkundung zusätzlicher PDF-Bearbeitungsfunktionen oder die Automatisierung der Lesezeichenerstellung für große Dokumentsätze gehören.
 
 ## FAQ-Bereich
-1. **Wie beginne ich mit Aspose.PDF?**
-   - Beginnen Sie mit der Installation der Bibliothek über NuGet und melden Sie sich für eine kostenlose Testlizenz an.
-2. **Können Lesezeichen stapelweise erstellt werden?**
-   - Ja, iterieren Sie über mehrere Dokumente oder setzen Sie Lesezeichen für Einträge, indem Sie Schleifen programmgesteuert verwenden.
-3. **Was ist, wenn mein PDF verschlüsselt ist?**
-   - Verwenden Sie die Entschlüsselungsmethoden von Aspose.PDF, um verschlüsselte Dateien vor der Bearbeitung zu verarbeiten.
-4. **Wie löse ich Leistungsprobleme bei großen PDFs?**
-   - Optimieren Sie, indem Sie den Speicher effektiv verwalten und Lesezeichen bei sehr großen Dokumenten begrenzen.
-5. **Wo finde ich weitere Unterstützung oder Dokumentation?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und API-Referenzen.
+
+**Wie beginne ich mit Aspose.PDF?**  
+Beginnen Sie mit der Installation der Bibliothek über NuGet und melden Sie sich für eine kostenlose Testlizenz an.
+
+**Können Lesezeichen stapelweise erstellt werden?**  
+Ja, iterieren Sie über mehrere Dokumente oder setzen Sie Lesezeichen für Einträge, indem Sie Schleifen programmgesteuert verwenden.
+
+**Was ist, wenn mein PDF verschlüsselt ist?**  
+Verwenden Sie die Entschlüsselungsmethoden von Aspose.PDF, um verschlüsselte Dateien vor der Bearbeitung zu verarbeiten.
+
+**Wie löse ich Leistungsprobleme bei großen PDFs?**  
+Optimieren Sie, indem Sie den Speicher effektiv verwalten und Lesezeichen bei sehr großen Dokumenten begrenzen.
+
+**Wo finde ich weitere Unterstützung oder Dokumentation?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose PDF .NET-Dokumente](https://reference.aspose.com/pdf/net/)

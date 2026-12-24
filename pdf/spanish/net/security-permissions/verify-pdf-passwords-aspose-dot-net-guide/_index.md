@@ -135,20 +135,20 @@ Aprendió a verificar contraseñas de PDF con Aspose.PDF para .NET usando C#. Es
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Puedes instalarlo a través de NuGet usando `dotnet add package Aspose.PDF` o a través del Administrador de paquetes con `Install-Package Aspose.PDF`.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Puedes instalarlo a través de NuGet usando `dotnet add package Aspose.PDF` o a través del Administrador de paquetes con `Install-Package Aspose.PDF`.
 
-2. **¿Qué pasa si mi PDF no está protegido con contraseña?**
-   - El código simplemente indicará que no existe protección con contraseña y puede continuar sin necesidad de verificar las contraseñas.
+**¿Qué pasa si mi PDF no está protegido con contraseña?**  
+El código simplemente indicará que no existe protección con contraseña y puede continuar sin necesidad de verificar las contraseñas.
 
-3. **¿Puedo usar esto para procesar por lotes varios archivos?**
-   - Sí, modifique el script para iterar sobre un directorio de archivos y aplicar la misma lógica de verificación.
+**¿Puedo usar esto para procesar por lotes varios archivos?**  
+Sí, modifique el script para iterar sobre un directorio de archivos y aplicar la misma lógica de verificación.
 
-4. **¿Qué sucede si se ingresa una contraseña incorrecta?**
-   - Un `InvalidPasswordException` Se capturará, lo que le permitirá manejarlo con elegancia en su aplicación.
+**¿Qué sucede si se ingresa una contraseña incorrecta?**  
+Un `InvalidPasswordException` Se capturará, lo que le permitirá manejarlo con elegancia en su aplicación.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.PDF para .NET?**
-   - Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) y explorar funciones adicionales.
+**¿Dónde puedo encontrar más recursos sobre Aspose.PDF para .NET?**  
+Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) y explorar funciones adicionales.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

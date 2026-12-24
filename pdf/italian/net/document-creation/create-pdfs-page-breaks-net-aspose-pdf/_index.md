@@ -166,20 +166,20 @@ Pronti a implementare questa soluzione? Approfondite la questione consultandoci.
 
 ## Sezione FAQ
 
-1. **Come posso gestire le licenze per Aspose.PDF?**
-   - Inizia con una prova gratuita o ottieni una licenza temporanea per l'accesso completo. Per progetti a lungo termine, valuta l'acquisto.
+**Come posso gestire le licenze per Aspose.PDF?**  
+Inizia con una prova gratuita o ottieni una licenza temporanea per l'accesso completo. Per progetti a lungo termine, valuta l'acquisto.
 
-2. **Posso personalizzare ulteriormente gli stili delle tabelle?**
-   - Sì! Esplora altre opzioni di stile, come margini e spaziatura delle celle, nella documentazione.
+**Posso personalizzare ulteriormente gli stili delle tabelle?**  
+Sì! Esplora altre opzioni di stile, come margini e spaziatura delle celle, nella documentazione.
 
-3. **Cosa succede se il mio PDF necessita di più di una tabella?**
-   - Crea semplicemente più `Table` oggetti e aggiungerli a pagine diverse in base alle necessità.
+**Cosa succede se il mio PDF necessita di più di una tabella?**  
+Crea semplicemente più `Table` oggetti e aggiungerli a pagine diverse in base alle necessità.
 
-4. **Come posso risolvere gli errori più comuni con Aspose.PDF?**
-   - Consultare il [forum di supporto](https://forum.aspose.com/c/pdf/10) per soluzioni fornite sia dagli sviluppatori che dal supporto Aspose.
+**Come posso risolvere gli errori più comuni con Aspose.PDF?**  
+Consultare il [forum di supporto](https://forum.aspose.com/c/pdf/10) per soluzioni fornite sia dagli sviluppatori che dal supporto Aspose.
 
-5. **È possibile integrare questa generazione di PDF in un'applicazione web?**
-   - Assolutamente sì! Aspose.PDF è compatibile con le applicazioni ASP.NET, il che lo rende versatile per soluzioni basate sul web.
+**È possibile integrare questa generazione di PDF in un'applicazione web?**  
+Assolutamente sì! Aspose.PDF è compatibile con le applicazioni ASP.NET, il che lo rende versatile per soluzioni basate sul web.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

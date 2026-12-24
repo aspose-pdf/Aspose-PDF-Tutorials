@@ -152,20 +152,20 @@ W tym samouczku nauczyłeś się, jak wyodrębnić określone strony z pliku PDF
 
 ## Sekcja FAQ
 
-1. **Czy mogę wyodrębnić strony nieułożone w kolejności za pomocą Aspose.PDF?**
-   - Tak, możesz określić wiele zakresów stron za pomocą jednego wywołania, modyfikując `Extract` odpowiednio parametry metody.
-   
-2. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Monitoruj wykorzystanie pamięci i rozważ podzielenie przetwarzania na mniejsze zadania, aby zoptymalizować wydajność.
+**Czy mogę wyodrębnić strony nieułożone w kolejności za pomocą Aspose.PDF?**  
+Tak, możesz określić wiele zakresów stron za pomocą jednego wywołania, modyfikując `Extract` odpowiednio parametry metody.
 
-3. **Czy użytkownicy Aspose.PDF mogą liczyć na bezpłatne wsparcie?**
-   - Tak, możesz uzyskać dostęp do forów społecznościowych i [oficjalna strona wsparcia](https://forum.aspose.com/c/pdf/10) po pomoc.
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Monitoruj wykorzystanie pamięci i rozważ podzielenie przetwarzania na mniejsze zadania, aby zoptymalizować wydajność.
 
-4. **Jakie są alternatywy dla Aspose.PDF dla platformy .NET?**
-   - Jeśli szukasz bezpłatnych lub open-source'owych opcji, weź pod uwagę biblioteki takie jak iTextSharp lub PDFsharp, choć mogą one nie oferować wszystkich funkcji Aspose.PDF.
+**Czy użytkownicy Aspose.PDF mogą liczyć na bezpłatne wsparcie?**  
+Tak, możesz uzyskać dostęp do forów społecznościowych i [oficjalna strona wsparcia](https://forum.aspose.com/c/pdf/10) po pomoc.
 
-5. **Czy mogę wyodrębnić strony z plików PDF chronionych hasłem?**
-   - Tak, Aspose.PDF umożliwia wyodrębnianie stron z zaszyfrowanych dokumentów; upewnij się tylko, że dysponujesz prawidłowym kluczem deszyfrującym lub hasłem.
+**Jakie są alternatywy dla Aspose.PDF dla platformy .NET?**  
+Jeśli szukasz bezpłatnych lub open-source'owych opcji, weź pod uwagę biblioteki takie jak iTextSharp lub PDFsharp, choć mogą one nie oferować wszystkich funkcji Aspose.PDF.
+
+**Czy mogę wyodrębnić strony z plików PDF chronionych hasłem?**  
+Tak, Aspose.PDF umożliwia wyodrębnianie stron z zaszyfrowanych dokumentów; upewnij się tylko, że dysponujesz prawidłowym kluczem deszyfrującym lub hasłem.
 
 ## Zasoby
 

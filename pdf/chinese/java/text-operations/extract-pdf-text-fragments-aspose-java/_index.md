@@ -204,13 +204,17 @@ public class AsposePdfSetup {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.PDF for Java？**
-   - Aspose.PDF for Java 是一个综合库，用于在 Java 应用程序内创建、操作和转换 PDF 文档。
-2. **我可以从扫描的 PDF 中提取文本吗？**
-   - 是的，使用 Aspose.PDF 提供的 OCR 功能，您可以处理扫描的文档以提取文本内容。
-3. **如何处理 PDF 中的旋转文本？**
-   - 这 `TextFragmentState` 类提供有关文本片段旋转的信息，允许您进行相应的管理和调整。
-4. **使用 Aspose.PDF for Java 是否需要付费？**
-   - 可以免费试用，但要获得完整功能，请考虑购买许可证或获取临时许可证。
-5. **在哪里可以找到 Aspose.PDF 的额外资源和支持？**
-   - 访问官方 [Aspose 文档](https://docs.aspose.com/pdf/java/) 和社区论坛以获取更多信息和帮助。
+**什么是 Aspose.PDF for Java？**  
+Aspose.PDF for Java 是一个综合库，用于在 Java 应用程序内创建、操作和转换 PDF 文档。
+
+**我可以从扫描的 PDF 中提取文本吗？**  
+是的，使用 Aspose.PDF 提供的 OCR 功能，您可以处理扫描的文档以提取文本内容。
+
+**如何处理 PDF 中的旋转文本？**  
+这 `TextFragmentState` 类提供有关文本片段旋转的信息，允许您进行相应的管理和调整。
+
+**使用 Aspose.PDF for Java 是否需要付费？**  
+可以免费试用，但要获得完整功能，请考虑购买许可证或获取临时许可证。
+
+**在哪里可以找到 Aspose.PDF 的额外资源和支持？**  
+访问官方 [Aspose 文档](https://docs.aspose.com/pdf/java/) 和社区论坛以获取更多信息和帮助。

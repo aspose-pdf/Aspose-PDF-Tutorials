@@ -159,20 +159,20 @@ Explorez d'autres fonctionnalités d'Aspose.PDF en vous plongeant dans sa docume
 
 ## Section FAQ
 
-1. **Qu'est-ce que Ionic.Zip ?**
-   - Il s'agit d'une bibliothèque .NET utilisée pour gérer les opérations d'archivage ZIP, y compris la protection par mot de passe.
+**Qu'est-ce que Ionic.Zip ?**  
+Il s'agit d'une bibliothèque .NET utilisée pour gérer les opérations d'archivage ZIP, y compris la protection par mot de passe.
 
-2. **Puis-je extraire plusieurs fichiers simultanément ?**
-   - Oui, itérer à travers `zf.Entries` et appliquer une logique d'extraction similaire pour chaque fichier.
+**Puis-je extraire plusieurs fichiers simultanément ?**  
+Oui, itérer à travers `zf.Entries` et appliquer une logique d'extraction similaire pour chaque fichier.
 
-3. **Comment gérer les mots de passe incorrects dans mon application ?**
-   - Implémenter la détection d'erreurs autour du `ExtractWithPassword` méthode pour gérer les exceptions avec élégance.
+**Comment gérer les mots de passe incorrects dans mon application ?**  
+Implémenter la détection d'erreurs autour du `ExtractWithPassword` méthode pour gérer les exceptions avec élégance.
 
-4. **Existe-t-il un moyen d’améliorer les performances avec des fichiers ZIP volumineux ?**
-   - Envisagez de traiter les archives en morceaux plus petits ou d’utiliser des méthodes asynchrones pour de meilleures performances.
+**Existe-t-il un moyen d’améliorer les performances avec des fichiers ZIP volumineux ?**  
+Envisagez de traiter les archives en morceaux plus petits ou d’utiliser des méthodes asynchrones pour de meilleures performances.
 
-5. **Quelles sont les meilleures pratiques de gestion de la mémoire dans les applications .NET ?**
-   - Utiliser `using` déclarations, éliminez rapidement les ressources non gérées et exploitez des structures de données efficaces.
+**Quelles sont les meilleures pratiques de gestion de la mémoire dans les applications .NET ?**  
+Utiliser `using` déclarations, éliminez rapidement les ressources non gérées et exploitez des structures de données efficaces.
 
 ## Ressources
 

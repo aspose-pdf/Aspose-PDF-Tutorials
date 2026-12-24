@@ -134,16 +134,21 @@ Tebrikler! Aspose.PDF for Java kullanarak PDF dosyalarını birleştirmeyi öğr
 Daha derinlere dalmaya hazır mısınız? Bu çözümü projelerinize uygulayın ve PDF işleme süreçlerinizi bugün kolaylaştırın!
 
 ## SSS Bölümü
-1. **Java için Aspose.PDF ne için kullanılır?**
-   - Java kullanarak PDF dosyalarını programlı bir şekilde oluşturmak, düzenlemek ve düzenlemek için güçlü bir kütüphanedir.
-2. **Java için Aspose.PDF'yi nasıl kullanmaya başlayabilirim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle kullanarak kütüphaneyi projenize entegre ederek başlayın.
-3. **Aspose.PDF'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın alınması gerekiyor.
-4. **Aynı anda ikiden fazla PDF dosyasını birleştirebilir miyim?**
-   - Evet, hedef belgeye ardışık olarak birden fazla belge ekleyebilirsiniz.
-5. **Aspose.PDF Java'yı kullanmak için sistem gereksinimleri nelerdir?**
-   - Bir JDK ve Java geliştirme için kurulmuş bir ortam gereklidir.
+
+**Java için Aspose.PDF ne için kullanılır?**  
+Java kullanarak PDF dosyalarını programlı bir şekilde oluşturmak, düzenlemek ve düzenlemek için güçlü bir kütüphanedir.
+
+**Java için Aspose.PDF'yi nasıl kullanmaya başlayabilirim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle kullanarak kütüphaneyi projenize entegre ederek başlayın.
+
+**Aspose.PDF'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın alınması gerekiyor.
+
+**Aynı anda ikiden fazla PDF dosyasını birleştirebilir miyim?**  
+Evet, hedef belgeye ardışık olarak birden fazla belge ekleyebilirsiniz.
+
+**Aspose.PDF Java'yı kullanmak için sistem gereksinimleri nelerdir?**  
+Bir JDK ve Java geliştirme için kurulmuş bir ortam gereklidir.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

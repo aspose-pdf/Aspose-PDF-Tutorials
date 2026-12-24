@@ -143,16 +143,20 @@ Gotowy do rozpoczęcia? Wdróż to rozwiązanie w swojej aplikacji już dziś!
 
 ## Sekcja FAQ
 
-1. **Jak postępować z dużymi plikami PDF podczas konwersji?**
-   - Przetwarzaj strony indywidualnie i optymalizuj wykorzystanie pamięci, szybko usuwając obiekty.
-2. **Czy mogę konwertować wiele plików PDF jednocześnie za pomocą Aspose.PDF?**
-   - Tak, przechodź przez zbiory plików, aby przetwarzać konwersje wsadowo.
-3. **Co zrobić, jeśli obrazy wyjściowe PNG są za duże?**
-   - Zmniejsz ustawienia DPI lub skompresuj pliki graficzne po konwersji, aby uzyskać mniejsze rozmiary.
-4. **Czy możliwe jest dynamiczne wybieranie stron zamiast stosowania stałego indeksu?**
-   - Oczywiście, przejdź przez `document.Pages` i zastosuj warunki, aby wybrać konkretne strony.
-5. **Jak rozwiązywać problemy z dostępem do plików?**
-   - Sprawdź uprawnienia plików i upewnij się, że ścieżki są poprawnie określone w kodzie.
+**Jak postępować z dużymi plikami PDF podczas konwersji?**  
+Przetwarzaj strony indywidualnie i optymalizuj wykorzystanie pamięci, szybko usuwając obiekty.
+
+**Czy mogę konwertować wiele plików PDF jednocześnie za pomocą Aspose.PDF?**  
+Tak, przechodź przez zbiory plików, aby przetwarzać konwersje wsadowo.
+
+**Co zrobić, jeśli obrazy wyjściowe PNG są za duże?**  
+Zmniejsz ustawienia DPI lub skompresuj pliki graficzne po konwersji, aby uzyskać mniejsze rozmiary.
+
+**Czy możliwe jest dynamiczne wybieranie stron zamiast stosowania stałego indeksu?**  
+Oczywiście, przejdź przez `document.Pages` i zastosuj warunki, aby wybrać konkretne strony.
+
+**Jak rozwiązywać problemy z dostępem do plików?**  
+Sprawdź uprawnienia plików i upewnij się, że ścieżki są poprawnie określone w kodzie.
 
 ## Zasoby
 

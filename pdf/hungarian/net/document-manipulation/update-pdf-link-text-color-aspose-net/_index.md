@@ -130,20 +130,21 @@ Most már megtanultad, hogyan frissítheted a hivatkozások szövegszíneit PDF 
 Következő lépésként érdemes lehet az Aspose.PDF egyéb funkcióit is megvizsgálni, például az űrlapkezelést vagy a digitális aláírásokat, hogy tovább bővíthesd az alkalmazásod képességeit.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF for .NET elsődleges funkciója?**
-   - Lehetővé teszi a fejlesztők számára, hogy PDF fájlokat hozzanak létre, módosítsanak és manipuláljanak az alkalmazásaikon belül.
 
-2. **Módosíthatom a szöveg színét egy PDF más részein?**
-   - Igen, hasonló módszerek használhatók bármely szöveg színének frissítésére a helyének azonosításával.
+**Mi az Aspose.PDF for .NET elsődleges funkciója?**  
+Lehetővé teszi a fejlesztők számára, hogy PDF fájlokat hozzanak létre, módosítsanak és manipuláljanak az alkalmazásaikon belül.
 
-3. **Mi van, ha a dokumentumom több, hivatkozásokkal ellátott oldalt tartalmaz?**
-   - Végig kell menned minden oldalon, és ugyanazt a logikát kell alkalmaznod, mint a képen látható.
+**Módosíthatom a szöveg színét egy PDF más részein?**  
+Igen, hasonló módszerek használhatók bármely szöveg színének frissítésére a helyének azonosításával.
 
-4. **Hogyan kezelhetem a kereskedelmi célú licenceket?**
-   - Látogatás [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy) licencelési lehetőségekért.
+**Mi van, ha a dokumentumom több, hivatkozásokkal ellátott oldalt tartalmaz?**  
+Végig kell menned minden oldalon, és ugyanazt a logikát kell alkalmaznod, mint a képen látható.
 
-5. **Milyen gyakori problémák merülnek fel a linkek színeinek frissítésekor?**
-   - Győződjön meg arról, hogy a keresési terület helyesen van beállítva, és a megjegyzések pontosan vannak azonosítva, hogy elkerülje a szövegrészek hiányát.
+**Hogyan kezelhetem a kereskedelmi célú licenceket?**  
+Látogatás [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy) licencelési lehetőségekért.
+
+**Milyen gyakori problémák merülnek fel a linkek színeinek frissítésekor?**  
+Győződjön meg arról, hogy a keresési terület helyesen van beállítva, és a megjegyzések pontosan vannak azonosítva, hogy elkerülje a szövegrészek hiányát.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

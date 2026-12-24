@@ -128,16 +128,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET wertvolle
 Sind Sie bereit, dieses Wissen in die Tat umzusetzen? Versuchen Sie noch heute, diese Techniken in Ihren Projekten umzusetzen!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine umfassende Bibliothek zur Bearbeitung von PDF-Dateien in .NET-Anwendungen, die das Erstellen, Ändern und Extrahieren von Informationen aus PDFs ermöglicht.
-2. **Wie gehe ich mit verschlüsselten PDFs mit Aspose.PDF um?**
-   - Geben Sie das Passwort ein mit `PdfFileInfo` Konstruktor oder öffnen Sie Dokumente mit `Document` Klassenmethoden, die Kennwortparameter unterstützen.
-3. **Kann ich Aspose.PDF kostenlos nutzen?**
-   - Beginnen Sie mit einer kostenlosen Testversion, die Ihnen vollen Zugriff auf die Funktionen bietet. Auf den Ausgabedateien werden jedoch Evaluierungswasserzeichen angezeigt.
-4. **Welche Art von PDF-Metadaten können extrahiert werden?**
-   - Rufen Sie Metadaten wie Betreff, Titel, Schlüsselwörter, Ersteller, Erstellungsdatum und Änderungsdatum einfach ab.
-5. **Wie stelle ich eine optimale Leistung bei der Verarbeitung großer PDFs sicher?**
-   - Nutzen Sie effiziente Speicherverwaltungstechniken, wie das sofortige Entsorgen von Objekten, und ziehen Sie, wenn möglich, die parallele Dokumentverarbeitung in Betracht.
+
+**Was ist Aspose.PDF für .NET?**  
+Eine umfassende Bibliothek zur Bearbeitung von PDF-Dateien in .NET-Anwendungen, die das Erstellen, Ändern und Extrahieren von Informationen aus PDFs ermöglicht.
+
+**Wie gehe ich mit verschlüsselten PDFs mit Aspose.PDF um?**  
+Geben Sie das Passwort ein mit `PdfFileInfo` Konstruktor oder öffnen Sie Dokumente mit `Document` Klassenmethoden, die Kennwortparameter unterstützen.
+
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Beginnen Sie mit einer kostenlosen Testversion, die Ihnen vollen Zugriff auf die Funktionen bietet. Auf den Ausgabedateien werden jedoch Evaluierungswasserzeichen angezeigt.
+
+**Welche Art von PDF-Metadaten können extrahiert werden?**  
+Rufen Sie Metadaten wie Betreff, Titel, Schlüsselwörter, Ersteller, Erstellungsdatum und Änderungsdatum einfach ab.
+
+**Wie stelle ich eine optimale Leistung bei der Verarbeitung großer PDFs sicher?**  
+Nutzen Sie effiziente Speicherverwaltungstechniken, wie das sofortige Entsorgen von Objekten, und ziehen Sie, wenn möglich, die parallele Dokumentverarbeitung in Betracht.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

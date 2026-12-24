@@ -122,16 +122,21 @@ Tebrikler! Artık Aspose.PDF for .NET kullanarak yer imi yakınlaştırma seviye
 - Aspose.PDF kitaplığında bulunan diğer özelleştirme seçeneklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'i kullanmaya nasıl başlarım?**
-   - NuGet üzerinden kurulum yapın ve projenize gerekli ad alanlarını aktarın.
-2. **Birden fazla yer imi için farklı yakınlaştırma seviyeleri ayarlayabilir miyim?**
-   - Evet, ayrı oluştur `OutlineItemCollection` farklı nesneler `XYZExplicitDestination` Ayarlar.
-3. **XYZExplicitDestination'daki '0' parametresi ne anlama geliyor?**
-   - Tam sayfa görünümünü temsil eder (yakınlaştırma düzeyi 0).
-4. **Bu özelliği yeni oluşturulan PDF'lere uygulamak mümkün mü?**
-   - Kesinlikle! Oluşturma işlemi sırasında yer imleri ekleyebilir ve yakınlaştırma seviyelerini ayarlayabilirsiniz.
-5. **Aspose.PDF'in daha gelişmiş özelliklerini nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Kapsamlı bir rehber için.
+
+**Aspose.PDF for .NET'i kullanmaya nasıl başlarım?**  
+NuGet üzerinden kurulum yapın ve projenize gerekli ad alanlarını aktarın.
+
+**Birden fazla yer imi için farklı yakınlaştırma seviyeleri ayarlayabilir miyim?**  
+Evet, ayrı oluştur `OutlineItemCollection` farklı nesneler `XYZExplicitDestination` Ayarlar.
+
+**XYZExplicitDestination'daki '0' parametresi ne anlama geliyor?**  
+Tam sayfa görünümünü temsil eder (yakınlaştırma düzeyi 0).
+
+**Bu özelliği yeni oluşturulan PDF'lere uygulamak mümkün mü?**  
+Kesinlikle! Oluşturma işlemi sırasında yer imleri ekleyebilir ve yakınlaştırma seviyelerini ayarlayabilirsiniz.
+
+**Aspose.PDF'in daha gelişmiş özelliklerini nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Kapsamlı bir rehber için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

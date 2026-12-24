@@ -145,20 +145,20 @@ Experimenteer verder met verschillende beeldkwaliteiten of integreer deze techni
 
 ## FAQ-sectie
 
-1. **Hoe verander ik de beeldkwaliteit in Aspose.PDF?**
-   - Gebruik `setQuality(int)` op jouw `ImageStamp` of `Stamp` object met een waarde van 0 (laagste) tot en met 100 (hoogste).
+**Hoe verander ik de beeldkwaliteit in Aspose.PDF?**  
+Gebruik `setQuality(int)` op jouw `ImageStamp` of `Stamp` object met een waarde van 0 (laagste) tot en met 100 (hoogste).
 
-2. **Kan ik meerdere stempels op één PDF-pagina toepassen?**
-   - Ja, u kunt meerdere postzegels toevoegen met behulp van dezelfde methoden als hier getoond.
+**Kan ik meerdere stempels op één PDF-pagina toepassen?**  
+Ja, u kunt meerdere postzegels toevoegen met behulp van dezelfde methoden als hier getoond.
 
-3. **Wat als de beeldkwaliteit niet verandert nadat de stempel is aangebracht?**
-   - Zorg ervoor dat de `setQuality()` wordt aangeroepen voordat de stempel aan uw document wordt toegevoegd.
+**Wat als de beeldkwaliteit niet verandert nadat de stempel is aangebracht?**  
+Zorg ervoor dat de `setQuality()` wordt aangeroepen voordat de stempel aan uw document wordt toegevoegd.
 
-4. **Is er een verschil tussen de DOM- en Facades-benadering qua prestaties?**
-   - Beide zijn efficiënt, maar de keuze hangt af van de specifieke projectvereisten en de vertrouwdheid met de API van Aspose.PDF.
+**Is er een verschil tussen de DOM- en Facades-benadering qua prestaties?**  
+Beide zijn efficiënt, maar de keuze hangt af van de specifieke projectvereisten en de vertrouwdheid met de API van Aspose.PDF.
 
-5. **Waar kan ik meer informatie vinden over Aspose.PDF Java?**
-   - Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en voorbeelden.
+**Waar kan ik meer informatie vinden over Aspose.PDF Java?**  
+Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/)

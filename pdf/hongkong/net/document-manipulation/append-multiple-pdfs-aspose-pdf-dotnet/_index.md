@@ -141,20 +141,20 @@ pdfEditor.Append(dataDir + "/input3.pdf", sourceFiles, 1, 1, outputPath);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF for .NET？**
-   - 一個用於在 .NET 應用程式中建立、編輯和操作 PDF 文件的強大庫。
+**什麼是 Aspose.PDF for .NET？**  
+一個用於在 .NET 應用程式中建立、編輯和操作 PDF 文件的強大庫。
 
-2. **如何使用 Aspose.PDF 合併具有特定頁面範圍的 PDF？**
-   - 使用 `Append` 方法並指定要包含的開始頁面和結束頁面。
+**如何使用 Aspose.PDF 合併具有特定頁面範圍的 PDF？**  
+使用 `Append` 方法並指定要包含的開始頁面和結束頁面。
 
-3. **我可以一次合併兩個以上的 PDF 檔案嗎？**
-   - 是的，在 `sourceFiles` 根據需要排列。
+**我可以一次合併兩個以上的 PDF 檔案嗎？**  
+是的，在 `sourceFiles` 根據需要排列。
 
-4. **如果合併失敗，我該怎麼辦？**
-   - 檢查檔案路徑、權限，並確保 Aspose.PDF 已正確安裝並取得許可。
+**如果合併失敗，我該怎麼辦？**  
+檢查檔案路徑、權限，並確保 Aspose.PDF 已正確安裝並取得許可。
 
-5. **可合併的 PDF 數量有限制嗎？**
-   - 主要的限制是系統記憶體；否則，您可以在實際限制內合併所需數量的檔案。
+**可合併的 PDF 數量有限制嗎？**  
+主要的限制是系統記憶體；否則，您可以在實際限制內合併所需數量的檔案。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

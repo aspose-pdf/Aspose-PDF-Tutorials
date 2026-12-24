@@ -136,16 +136,21 @@ Genom att följa den här guiden har du lärt dig hur du hämtar och manipulerar
 **Nästa steg**Experimentera med olika typer av anteckningar eller utforska andra funktioner i Aspose.PDF, till exempel att konvertera PDF-filer till andra format.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF?**
-   - Aspose.PDF för Java är ett bibliotek som låter utvecklare skapa, modifiera och konvertera PDF-filer i Java-program utan att behöva Adobe Acrobat.
-2. **Kan jag hämta anteckningar från alla typer av PDF-filer?**
-   - Ja, så länge PDF-filen innehåller anteckningar som stöds av Aspose.PDF kan du hämta dem programmatiskt.
-3. **Hur hanterar jag olika annoteringstyper?**
-   - Använd specifika klasser som `TextAnnotation` för textrelaterade anteckningar eller utforska andra typer som finns i biblioteket.
-4. **Finns det en gräns för hur många anteckningar jag kan bearbeta?**
-   - Den primära begränsningen är systemets minneskapacitet, särskilt när man hanterar mycket stora PDF-filer.
-5. **Kan jag använda Aspose.PDF utan att köpa en licens?**
-   - Ja, men du kommer att stöta på begränsningar som vattenstämpel i utdatafiler och begränsningar för antalet bearbetade sidor.
+
+**Vad är Aspose.PDF?**  
+Aspose.PDF för Java är ett bibliotek som låter utvecklare skapa, modifiera och konvertera PDF-filer i Java-program utan att behöva Adobe Acrobat.
+
+**Kan jag hämta anteckningar från alla typer av PDF-filer?**  
+Ja, så länge PDF-filen innehåller anteckningar som stöds av Aspose.PDF kan du hämta dem programmatiskt.
+
+**Hur hanterar jag olika annoteringstyper?**  
+Använd specifika klasser som `TextAnnotation` för textrelaterade anteckningar eller utforska andra typer som finns i biblioteket.
+
+**Finns det en gräns för hur många anteckningar jag kan bearbeta?**  
+Den primära begränsningen är systemets minneskapacitet, särskilt när man hanterar mycket stora PDF-filer.
+
+**Kan jag använda Aspose.PDF utan att köpa en licens?**  
+Ja, men du kommer att stöta på begränsningar som vattenstämpel i utdatafiler och begränsningar för antalet bearbetade sidor.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF Java-referens](https://reference.aspose.com/pdf/java/)

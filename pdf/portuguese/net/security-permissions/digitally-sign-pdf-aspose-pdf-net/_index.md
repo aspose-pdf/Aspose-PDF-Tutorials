@@ -175,9 +175,12 @@ Seguindo este guia, você aprendeu a assinar digitalmente PDFs usando o Aspose.P
 Pronto para levar seus recursos de processamento de PDF para o próximo nível? Experimente implementar essas soluções hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é um arquivo .pfx e por que preciso dele para assinaturas digitais?**
-   - Um arquivo .pfx contém uma chave privada necessária para criar certificados digitais usados na assinatura de documentos.
-2. **Posso usar o Aspose.PDF para assinar vários PDFs de uma só vez?**
-   - Sim, você pode percorrer vários arquivos PDF, aplicando o processo de assinatura iterativamente usando técnicas de processamento em lote.
-3. **Como lidar com diferentes tipos de permissões de acesso durante a verificação de assinatura?**
-   - Usar `DocMDPAccessPermissions` para especificar e verificar vários níveis de permissão ao verificar documentos assinados.
+
+**O que é um arquivo .pfx e por que preciso dele para assinaturas digitais?**  
+Um arquivo .pfx contém uma chave privada necessária para criar certificados digitais usados na assinatura de documentos.
+
+**Posso usar o Aspose.PDF para assinar vários PDFs de uma só vez?**  
+Sim, você pode percorrer vários arquivos PDF, aplicando o processo de assinatura iterativamente usando técnicas de processamento em lote.
+
+**Como lidar com diferentes tipos de permissões de acesso durante a verificação de assinatura?**  
+Usar `DocMDPAccessPermissions` para especificar e verificar vários níveis de permissão ao verificar documentos assinados.

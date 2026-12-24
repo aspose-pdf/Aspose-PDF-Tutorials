@@ -155,20 +155,20 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt. Ut
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av att ändra PDF-lösenord?**
-   - Förbättra dokumentsäkerheten och kontrollera åtkomst.
+**Vad är den primära användningen av att ändra PDF-lösenord?**  
+Förbättra dokumentsäkerheten och kontrollera åtkomst.
 
-2. **Kan jag ändra både användar- och ägarlösenord samtidigt?**
-   - Ja, du kan uppdatera båda med hjälp av `ChangePasswords` metod.
+**Kan jag ändra både användar- och ägarlösenord samtidigt?**  
+Ja, du kan uppdatera båda med hjälp av `ChangePasswords` metod.
 
-3. **Hur hanterar jag felaktiga lösenord?**
-   - Dubbelkolla det nuvarande ägarlösenordet som användes för att öppna PDF-filen.
+**Hur hanterar jag felaktiga lösenord?**  
+Dubbelkolla det nuvarande ägarlösenordet som användes för att öppna PDF-filen.
 
-4. **Vad händer om mitt program behöver bearbeta många PDF-filer samtidigt?**
-   - Överväg att implementera batchbearbetning och optimera resurshanteringen.
+**Vad händer om mitt program behöver bearbeta många PDF-filer samtidigt?**  
+Överväg att implementera batchbearbetning och optimera resurshanteringen.
 
-5. **Var kan jag hitta fler resurser om Aspose.PDF för .NET?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) eller deras supportforum för detaljerade guider och communitysupport.
+**Var kan jag hitta fler resurser om Aspose.PDF för .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) eller deras supportforum för detaljerade guider och communitysupport.
 
 ## Resurser
 

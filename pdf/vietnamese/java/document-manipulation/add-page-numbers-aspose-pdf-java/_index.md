@@ -129,16 +129,21 @@ Bạn đã học cách thêm số trang vào tài liệu PDF bằng Aspose.PDF f
 **Các bước tiếp theo**:Khám phá thêm các tính năng của Aspose.PDF, chẳng hạn như trích xuất văn bản hoặc chuyển đổi PDF, để mở rộng khả năng xử lý tài liệu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa tem nền trước và tem nền sau là gì?**
-   - Con dấu tiền cảnh xuất hiện ở trên cùng của nội dung, trong khi con dấu nền nằm ở phía sau.
-2. **Tôi có thể thay đổi kiểu phông chữ của số trang không?**
-   - Có, sử dụng `FontRepository` để chọn các phông chữ và kiểu chữ khác nhau.
-3. **Làm thế nào tôi có thể xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng các tính năng quản lý bộ nhớ của Aspose.PDF và tối ưu hóa mã của bạn để có hiệu suất tốt hơn.
-4. **Nếu đường dẫn thư mục tài liệu của tôi không đúng thì sao?**
-   - Kiểm tra lại các đường dẫn được chỉ định trong `dataDir` Và `outputDir`.
-5. **Tôi có thể tùy chỉnh định dạng số trang hơn nữa không?**
-   - Có, sửa đổi định dạng chuỗi trong `setFormat()` để phù hợp với sở thích của bạn.
+
+**Sự khác biệt giữa tem nền trước và tem nền sau là gì?**  
+Con dấu tiền cảnh xuất hiện ở trên cùng của nội dung, trong khi con dấu nền nằm ở phía sau.
+
+**Tôi có thể thay đổi kiểu phông chữ của số trang không?**  
+Có, sử dụng `FontRepository` để chọn các phông chữ và kiểu chữ khác nhau.
+
+**Làm thế nào tôi có thể xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng các tính năng quản lý bộ nhớ của Aspose.PDF và tối ưu hóa mã của bạn để có hiệu suất tốt hơn.
+
+**Nếu đường dẫn thư mục tài liệu của tôi không đúng thì sao?**  
+Kiểm tra lại các đường dẫn được chỉ định trong `dataDir` Và `outputDir`.
+
+**Tôi có thể tùy chỉnh định dạng số trang hơn nữa không?**  
+Có, sửa đổi định dạng chuỗi trong `setFormat()` để phù hợp với sở thích của bạn.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -160,16 +160,21 @@ Bây giờ bạn đã biết cách biên tập vùng PDF bằng Aspose.PDF cho J
 Sẵn sàng bắt đầu chưa? Hãy tìm hiểu thêm nhiều tài nguyên hơn và thử áp dụng những gì bạn đã học!
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa Redaction Annotation và PdfAnnotationEditor là gì?**
-   - Redaction Annotation cung cấp khả năng tùy chỉnh chi tiết, trong khi PdfAnnotationEditor cung cấp phương pháp biên tập trực tiếp.
-2. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, có bản dùng thử miễn phí để đánh giá.
-3. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng luồng và xử lý hàng loạt để quản lý việc sử dụng bộ nhớ hiệu quả.
-4. **Có phải việc biên tập lại trong PDF là vĩnh viễn không?**
-   - Có, sau khi áp dụng, thông tin sẽ bị xóa vĩnh viễn khỏi nội dung tài liệu.
-5. **Tôi có thể áp dụng nhiều nội dung biên tập trên cùng một trang không?**
-   - Hoàn toàn được! Bạn có thể xác định và thêm nhiều chú thích biên tập tùy theo nhu cầu.
+
+**Sự khác biệt giữa Redaction Annotation và PdfAnnotationEditor là gì?**  
+Redaction Annotation cung cấp khả năng tùy chỉnh chi tiết, trong khi PdfAnnotationEditor cung cấp phương pháp biên tập trực tiếp.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, có bản dùng thử miễn phí để đánh giá.
+
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng luồng và xử lý hàng loạt để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Có phải việc biên tập lại trong PDF là vĩnh viễn không?**  
+Có, sau khi áp dụng, thông tin sẽ bị xóa vĩnh viễn khỏi nội dung tài liệu.
+
+**Tôi có thể áp dụng nhiều nội dung biên tập trên cùng một trang không?**  
+Hoàn toàn được! Bạn có thể xác định và thêm nhiều chú thích biên tập tùy theo nhu cầu.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

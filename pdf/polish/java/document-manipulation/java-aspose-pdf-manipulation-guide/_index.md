@@ -157,16 +157,20 @@ Opanowałeś już podstawy korzystania z Aspose.PDF dla Javy, od ładowania doku
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Stosuj strumienie i techniki zarządzania pamięcią, aby zapobiegać nadmiernemu wykorzystaniu zasobów.
-2. **Czy Aspose.PDF można używać w aplikacji internetowej?**
-   - Tak, można go bezproblemowo zintegrować z aplikacjami internetowymi opartymi na Javie w celu przetwarzania po stronie serwera.
-3. **Co zrobić, jeśli pole nie zostanie usunięte zgodnie z oczekiwaniami?**
-   - Sprawdź, czy nazwa pola jest prawidłowa i czy podczas ładowania lub zapisywania dokumentu nie wystąpiły żadne błędy.
-4. **Czy Aspose.PDF jest bezpieczny dla wątków Java?**
-   - Tak, obsługuje równoczesne operacje w wielu wątkach.
-5. **Jak mogę przekonwertować pliki PDF do innych formatów?**
-   - Użyj metod takich jak `save` z odpowiednimi parametrami formatu znalezionymi w dokumentacji.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Stosuj strumienie i techniki zarządzania pamięcią, aby zapobiegać nadmiernemu wykorzystaniu zasobów.
+
+**Czy Aspose.PDF można używać w aplikacji internetowej?**  
+Tak, można go bezproblemowo zintegrować z aplikacjami internetowymi opartymi na Javie w celu przetwarzania po stronie serwera.
+
+**Co zrobić, jeśli pole nie zostanie usunięte zgodnie z oczekiwaniami?**  
+Sprawdź, czy nazwa pola jest prawidłowa i czy podczas ładowania lub zapisywania dokumentu nie wystąpiły żadne błędy.
+
+**Czy Aspose.PDF jest bezpieczny dla wątków Java?**  
+Tak, obsługuje równoczesne operacje w wielu wątkach.
+
+**Jak mogę przekonwertować pliki PDF do innych formatów?**  
+Użyj metod takich jak `save` z odpowiednimi parametrami formatu znalezionymi w dokumentacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)

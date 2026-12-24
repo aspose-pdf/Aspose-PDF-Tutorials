@@ -140,20 +140,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membuk
 Untuk meningkatkan keterampilan Anda lebih jauh, jelajahi dokumentasi lengkap yang tersedia di [Situs web Aspose](https://reference.aspose.com/pdf/net/) atau coba bereksperimen dengan berbagai teknik modifikasi teks agar sesuai dengan kebutuhan spesifik Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Anda dapat menginstalnya melalui .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet dengan mencari "Aspose.PDF".
 
-2. **Bisakah saya mengubah beberapa halaman sekaligus?**
-   - Ya, ulangi lagi `pdfDocument.Pages` kumpulkan dan terapkan perubahan pada setiap halaman sesuai kebutuhan.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Anda dapat menginstalnya melalui .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet dengan mencari "Aspose.PDF".
 
-3. **Bagaimana jika modifikasi teks saya tidak berhasil?**
-   - Pastikan frasa pencarian sama persis, termasuk kepekaan huruf besar/kecil, dan periksa apakah ada kesalahan ketik dalam kode Anda.
+**Bisakah saya mengubah beberapa halaman sekaligus?**  
+Ya, ulangi lagi `pdfDocument.Pages` kumpulkan dan terapkan perubahan pada setiap halaman sesuai kebutuhan.
 
-4. **Bagaimana cara mengubah warna teks menggunakan Aspose.PDF?**
-   - Menggunakan `TextState.ForegroundColor` untuk mengatur warna yang diinginkan menggunakan `Aspose.Pdf.Color.FromRgb()`.
+**Bagaimana jika modifikasi teks saya tidak berhasil?**  
+Pastikan frasa pencarian sama persis, termasuk kepekaan huruf besar/kecil, dan periksa apakah ada kesalahan ketik dalam kode Anda.
 
-5. **Apakah ada batasan berapa banyak PDF yang dapat saya proses dengan Aspose.PDF?**
-   - Tidak ada batasan yang melekat, tetapi memproses sejumlah besar file mungkin memerlukan manajemen sumber daya yang efisien dan mungkin teknik pemrosesan batch.
+**Bagaimana cara mengubah warna teks menggunakan Aspose.PDF?**  
+Menggunakan `TextState.ForegroundColor` untuk mengatur warna yang diinginkan menggunakan `Aspose.Pdf.Color.FromRgb()`.
+
+**Apakah ada batasan berapa banyak PDF yang dapat saya proses dengan Aspose.PDF?**  
+Tidak ada batasan yang melekat, tetapi memproses sejumlah besar file mungkin memerlukan manajemen sumber daya yang efisien dan mungkin teknik pemrosesan batch.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

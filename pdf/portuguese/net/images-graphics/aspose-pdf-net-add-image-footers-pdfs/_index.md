@@ -139,20 +139,20 @@ Pronto para começar a aprimorar seus PDFs? Experimente hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   Aspose.PDF para .NET é uma biblioteca que permite aos desenvolvedores criar, manipular e converter documentos PDF programaticamente em C#.
+**O que é Aspose.PDF para .NET?**  
+Aspose.PDF para .NET é uma biblioteca que permite aos desenvolvedores criar, manipular e converter documentos PDF programaticamente em C#.
 
-2. **Posso usar esta solução com outros formatos de imagem?**
-   Sim, o Aspose.PDF suporta vários formatos de imagem, incluindo JPEG, PNG, BMP e GIF.
+**Posso usar esta solução com outros formatos de imagem?**  
+Sim, o Aspose.PDF suporta vários formatos de imagem, incluindo JPEG, PNG, BMP e GIF.
 
-3. **Como lidar com arquivos PDF grandes?**
-   Processe o documento em partes ou utilize métodos que economizam memória para gerenciar arquivos grandes sem sobrecarregar os recursos do sistema.
+**Como lidar com arquivos PDF grandes?**  
+Processe o documento em partes ou utilize métodos que economizam memória para gerenciar arquivos grandes sem sobrecarregar os recursos do sistema.
 
-4. **É possível adicionar rodapés apenas em páginas específicas?**
-   Sim, você pode especificar números de páginas específicos ao adicionar o rodapé usando parâmetros adicionais.
+**É possível adicionar rodapés apenas em páginas específicas?**  
+Sim, você pode especificar números de páginas específicos ao adicionar o rodapé usando parâmetros adicionais.
 
-5. **Onde posso encontrar mais documentação sobre Aspose.PDF para .NET?**
-   Visita [Documentação Aspose](https://reference.aspose.com/pdf/net/) para guias abrangentes e referências de API.
+**Onde posso encontrar mais documentação sobre Aspose.PDF para .NET?**  
+Visita [Documentação Aspose](https://reference.aspose.com/pdf/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 

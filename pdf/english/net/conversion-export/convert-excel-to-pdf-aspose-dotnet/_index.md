@@ -171,16 +171,21 @@ By following this guide, you've learned how to export Excel worksheet data into 
 - Experiment with integrating this functionality into larger applications or workflows.
 
 ## FAQ Section
-1. **Can I customize cell borders and colors?**
-   - Yes, you can use `BorderInfo` to set border properties and use color settings for each cell.
-2. **What if my Excel file has multiple worksheets?**
-   - You need to specify which worksheet to export by changing the index in `workbook.Worksheets`.
-3. **How do I handle large datasets efficiently?**
-   - Consider processing data in batches and using asynchronous methods for handling large files.
-4. **Can this method be integrated with web applications?**
-   - Yes, Aspose.PDF can be used in both desktop and web applications, including ASP.NET projects.
-5. **Where can I find more examples of Aspose.PDF usage?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and examples.
+
+**Can I customize cell borders and colors?**  
+Yes, you can use `BorderInfo` to set border properties and use color settings for each cell.
+
+**What if my Excel file has multiple worksheets?**  
+You need to specify which worksheet to export by changing the index in `workbook.Worksheets`.
+
+**How do I handle large datasets efficiently?**  
+Consider processing data in batches and using asynchronous methods for handling large files.
+
+**Can this method be integrated with web applications?**  
+Yes, Aspose.PDF can be used in both desktop and web applications, including ASP.NET projects.
+
+**Where can I find more examples of Aspose.PDF usage?**  
+Visit the [Aspose documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation**: [Aspose PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

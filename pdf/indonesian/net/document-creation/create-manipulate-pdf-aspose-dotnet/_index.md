@@ -168,16 +168,21 @@ Anda kini telah mempelajari cara membuat dokumen PDF dengan fitur-fitur canggih 
 **Langkah Berikutnya**: Bereksperimenlah dengan menggabungkan berbagai elemen dalam satu dokumen atau mengintegrasikan fungsi ini ke dalam aplikasi Anda yang sudah ada. Jangan ragu untuk menjelajahi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk fitur dan kemampuan yang lebih canggih.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka lengkap yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file PDF dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.PDF?**
-   - Anda dapat menginstalnya melalui .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet dengan mencari "Aspose.PDF".
-3. **Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Tersedia uji coba gratis untuk mencoba fitur-fitur dasar.
-4. **Apakah mungkin untuk menambahkan bentuk lain selain persegi panjang?**
-   - Tentu saja! Aspose.PDF mendukung berbagai bentuk seperti elips dan garis yang dapat ditambahkan dengan cara yang sama.
-5. **Bagaimana cara mengatur ukuran dokumen saat menambahkan banyak elemen?**
-   - Pertimbangkan untuk mengoptimalkan objek grafis Anda dan mengelola memori secara efisien dengan segera membuang sumber daya yang tidak terpakai.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka lengkap yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file PDF dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.PDF?**  
+Anda dapat menginstalnya melalui .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet dengan mencari "Aspose.PDF".
+
+**Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**  
+Ya, tetapi ada batasannya. Tersedia uji coba gratis untuk mencoba fitur-fitur dasar.
+
+**Apakah mungkin untuk menambahkan bentuk lain selain persegi panjang?**  
+Tentu saja! Aspose.PDF mendukung berbagai bentuk seperti elips dan garis yang dapat ditambahkan dengan cara yang sama.
+
+**Bagaimana cara mengatur ukuran dokumen saat menambahkan banyak elemen?**  
+Pertimbangkan untuk mengoptimalkan objek grafis Anda dan mengelola memori secara efisien dengan segera membuang sumber daya yang tidak terpakai.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

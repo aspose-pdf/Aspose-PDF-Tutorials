@@ -132,20 +132,20 @@ cvar assemblyVersion = BuildVersionInfo.AssemblyVersion;
 
 ## 常見問題部分
 
-1. **如果我的系統限制網路訪問，我該如何安裝 Aspose.PDF？**  
-   您可以從以下位置手動下載軟體包及其相依性 [Aspose 下載](https://releases.aspose.com/pdf/net/) 然後將它們添加到您的項目中。
+**如果我的系統限制網路訪問，我該如何安裝 Aspose.PDF？**  
+您可以從以下位置手動下載軟體包及其相依性 [Aspose 下載](https://releases.aspose.com/pdf/net/) 然後將它們添加到您的項目中。
 
-2. **.NET 專案中版本檢索的一些常見問題是什麼？**  
-   確保所有 NuGet 套件都是最新的，因為過時的程式庫可能會導致版本資料檢索不一致。
+**.NET 專案中版本檢索的一些常見問題是什麼？**  
+確保所有 NuGet 套件都是最新的，因為過時的程式庫可能會導致版本資料檢索不一致。
 
-3. **我可以免費使用 Aspose.PDF 嗎？**  
-   是的，你可以從 [免費試用](https://releases.aspose.com/pdf/net/) 在購買許可證之前評估其功能。
+**我可以免費使用 Aspose.PDF 嗎？**  
+是的，你可以從 [免費試用](https://releases.aspose.com/pdf/net/) 在購買許可證之前評估其功能。
 
-4. **如果我遇到 Aspose.PDF 問題，我可以在哪裡獲得支援？**  
-   造訪 Aspose 社群論壇 [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10) 尋求開發人員和 Aspose 支援人員的協助。
+**如果我遇到 Aspose.PDF 問題，我可以在哪裡獲得支援？**  
+造訪 Aspose 社群論壇 [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10) 尋求開發人員和 Aspose 支援人員的協助。
 
-5. **不使用 Aspose.PDF 是否可以檢索版本資訊？**  
-   雖然您可以在 .NET 中直接存取程式集元數據，但利用 Aspose.PDF 可以透過附加的 PDF 相關功能簡化流程。
+**不使用 Aspose.PDF 是否可以檢索版本資訊？**  
+雖然您可以在 .NET 中直接存取程式集元數據，但利用 Aspose.PDF 可以透過附加的 PDF 相關功能簡化流程。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

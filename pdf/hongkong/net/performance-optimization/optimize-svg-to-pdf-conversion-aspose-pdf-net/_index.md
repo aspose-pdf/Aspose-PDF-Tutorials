@@ -144,16 +144,21 @@ svgDoc.Save(dataDir + "GetSVGDimensions_out.pdf");
 準備好嘗試了嗎？在您的下一個專案中實施此解決方案，並親身體驗簡化文件轉換的好處！
 
 ## 常見問題部分
-1. **轉換過程中處理大型 SVG 檔案的最佳方法是什麼？**
-   - 透過在使用後處置物件來確保正確的記憶體管理，並在可行的情況下考慮分塊處理。
-2. **我可以進一步自訂頁邊距嗎？**
-   - 是的，您可以根據需要為 PDF 輸出設定特定的邊距值。
-3. **如何解決 SVG 內容的縮放問題？**
-   - 仔細檢查 `AdjustPageSize` 設定並確保 SVG 本身內沒有衝突的樣式。
-4. **Aspose.PDF 適合批次處理文件嗎？**
-   - 當然，它針對高效處理多個文件進行了最佳化。
-5. **在哪裡可以找到更多使用 Aspose.PDF for .NET 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 以獲得全面的指南和 API 參考。
+
+**轉換過程中處理大型 SVG 檔案的最佳方法是什麼？**  
+透過在使用後處置物件來確保正確的記憶體管理，並在可行的情況下考慮分塊處理。
+
+**我可以進一步自訂頁邊距嗎？**  
+是的，您可以根據需要為 PDF 輸出設定特定的邊距值。
+
+**如何解決 SVG 內容的縮放問題？**  
+仔細檢查 `AdjustPageSize` 設定並確保 SVG 本身內沒有衝突的樣式。
+
+**Aspose.PDF 適合批次處理文件嗎？**  
+當然，它針對高效處理多個文件進行了最佳化。
+
+**在哪裡可以找到更多使用 Aspose.PDF for .NET 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件**： [Aspose PDF文檔](https://reference.aspose.com/pdf/net/)

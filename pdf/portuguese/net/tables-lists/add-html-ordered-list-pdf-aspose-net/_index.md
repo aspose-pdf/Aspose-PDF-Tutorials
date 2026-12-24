@@ -187,20 +187,20 @@ Pronto para experimentar? Implemente a solução e veja como ela aprimora seus p
 
 ## Seção de perguntas frequentes
 
-1. **Como posso solucionar problemas se meu conteúdo HTML não estiver sendo renderizado corretamente?**  
-   Certifique-se de que a sintaxe HTML esteja correta e seja compatível com o Aspose.PDF. Verifique se há tags ou atributos não compatíveis.
+**Como posso solucionar problemas se meu conteúdo HTML não estiver sendo renderizado corretamente?**  
+Certifique-se de que a sintaxe HTML esteja correta e seja compatível com o Aspose.PDF. Verifique se há tags ou atributos não compatíveis.
 
-2. **Posso adicionar vários fragmentos HTML a uma única página PDF?**  
-   Sim, você pode anexar vários `HtmlFragment` objetos para a coleção de parágrafos da mesma página.
+**Posso adicionar vários fragmentos HTML a uma única página PDF?**  
+Sim, você pode anexar vários `HtmlFragment` objetos para a coleção de parágrafos da mesma página.
 
-3. **É possível estilizar minhas listas com CSS ao usar HtmlFragment?**  
-   Embora o suporte direto a CSS seja limitado, os estilos embutidos no seu conteúdo HTML serão aplicados no PDF.
+**É possível estilizar minhas listas com CSS ao usar HtmlFragment?**  
+Embora o suporte direto a CSS seja limitado, os estilos embutidos no seu conteúdo HTML serão aplicados no PDF.
 
-4. **Como lidar com o licenciamento para aplicações de larga escala?**  
-   Considere comprar uma licença comercial se precisar de uso extensivo além dos limites de teste.
+**Como lidar com o licenciamento para aplicações de larga escala?**  
+Considere comprar uma licença comercial se precisar de uso extensivo além dos limites de teste.
 
-5. **Quais são alguns problemas comuns ao converter HTML para PDF?**  
-   Problemas comuns incluem tags sem suporte, estilo incorreto e gargalos de desempenho com layouts complexos.
+**Quais são alguns problemas comuns ao converter HTML para PDF?**  
+Problemas comuns incluem tags sem suporte, estilo incorreto e gargalos de desempenho com layouts complexos.
 
 ## Recursos
 

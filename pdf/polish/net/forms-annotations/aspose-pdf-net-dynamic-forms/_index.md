@@ -148,16 +148,21 @@ Gotowy na transformację obsługi plików PDF? Spróbuj wdrożyć te rozwiązani
 
 ## Sekcja FAQ
 ### Często zadawane pytania
-1. **Jak ustawić pole tekstowe jako opcjonalne, a nie wymagane?**
-   - Używać `PropertyFlag.Optional` podczas ustawiania atrybutu pola.
-2. **Czy mogę zastosować te techniki w aplikacjach ASP.NET?**
-   - Oczywiście! Aspose.PDF jest kompatybilny z aplikacjami internetowymi.
-3. **Co zrobić, jeśli w moim pliku PDF istnieją pola, które wymagają modyfikacji?**
-   - Załaduj dokument i użyj `FormEditor` aby zmodyfikować istniejące pola, jak pokazano powyżej.
-4. **Jak poradzić sobie z błędami podczas ustawiania atrybutów pola?**
-   - Zaimplementuj w kodzie bloki try-catch, aby zapewnić niezawodną obsługę błędów.
-5. **Czy liczba pól, które mogę dodać do pliku PDF, jest ograniczona?**
-   - Mimo że nie ma wyraźnego limitu, wydajność może się pogorszyć w przypadku nadmiernej manipulacji polem.
+
+**Jak ustawić pole tekstowe jako opcjonalne, a nie wymagane?**  
+Używać `PropertyFlag.Optional` podczas ustawiania atrybutu pola.
+
+**Czy mogę zastosować te techniki w aplikacjach ASP.NET?**  
+Oczywiście! Aspose.PDF jest kompatybilny z aplikacjami internetowymi.
+
+**Co zrobić, jeśli w moim pliku PDF istnieją pola, które wymagają modyfikacji?**  
+Załaduj dokument i użyj `FormEditor` aby zmodyfikować istniejące pola, jak pokazano powyżej.
+
+**Jak poradzić sobie z błędami podczas ustawiania atrybutów pola?**  
+Zaimplementuj w kodzie bloki try-catch, aby zapewnić niezawodną obsługę błędów.
+
+**Czy liczba pól, które mogę dodać do pliku PDF, jest ograniczona?**  
+Mimo że nie ma wyraźnego limitu, wydajność może się pogorszyć w przypadku nadmiernej manipulacji polem.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF .NET Referencja](https://reference.aspose.com/pdf/net/)

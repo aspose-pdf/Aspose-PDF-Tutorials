@@ -92,16 +92,22 @@ Ao trabalhar com Aspose.PDF, tenha em mente o desempenho:
 ## Conclusão
 Reduzir espaços em branco ao redor das páginas de documentos PDF usando o Aspose.PDF para Java aprimora a apresentação do documento. Este guia ajudará você a configurar e implementar esse recurso perfeitamente. Para explorar mais a fundo, considere experimentar outros recursos da biblioteca Aspose.PDF ou integrá-la a fluxos de trabalho maiores que envolvam processamento de documentos.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para Java?**
-   - Uma biblioteca abrangente para gerenciar arquivos PDF em aplicativos Java, oferecendo funcionalidades como criação, manipulação e conversão.
-2. **Como lidar com PDFs grandes com o Aspose.PDF?**
-   - Use técnicas de eficiência de memória e considere processar documentos em partes, se necessário.
-3. **Posso cortar espaços em branco de todas as páginas de uma só vez?**
-   - Sim, itere através do `document.getPages()` coleção para aplicar lógica de corte em várias páginas.
-4. **Existem limitações nos testes gratuitos do Aspose.PDF?**
-   - Os testes gratuitos geralmente são limitados no tempo e podem incluir uma marca d'água nos documentos.
-5. **Como posso comprar uma licença para uso de longo prazo?**
-   - Visite o [Aspose Compra](https://purchase.aspose.com/buy) página para explorar opções de licenciamento adaptadas às suas necessidades.
+
+**O que é Aspose.PDF para Java?**  
+Uma biblioteca abrangente para gerenciar arquivos PDF em aplicativos Java, oferecendo funcionalidades como criação, manipulação e conversão.
+
+**Como lidar com PDFs grandes com o Aspose.PDF?**  
+Use técnicas de eficiência de memória e considere processar documentos em partes, se necessário.
+
+**Posso cortar espaços em branco de todas as páginas de uma só vez?**  
+Sim, itere através do `document.getPages()` coleção para aplicar lógica de corte em várias páginas.
+
+**Existem limitações nos testes gratuitos do Aspose.PDF?**  
+Os testes gratuitos geralmente são limitados no tempo e podem incluir uma marca d'água nos documentos.
+
+**Como posso comprar uma licença para uso de longo prazo?**  
+Visite o [Aspose Compra](https://purchase.aspose.com/buy) página para explorar opções de licenciamento adaptadas às suas necessidades.
+
 ## Recursos
 - **Documentação**: Guias completos disponíveis em [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **Download**: Acesse os últimos lançamentos via [Downloads do Aspose](https://releases.aspose.com/pdf/java/)

@@ -127,16 +127,21 @@ Ebben az oktatóanyagban az Aspose.PDF fájlok beállítását és használatát
 Használja ezt a tudást, és kezdje el átalakítani PDF-munkafolyamatait még ma!
 
 ## GYIK szekció
-1. **Mi az N-up oldalelrendezés?**
-   - Az n-up oldalelrendezés azt jelenti, hogy egy dokumentum több oldalát egyetlen oldallá egyesítjük sorok és oszlopok megadásával, optimalizálva a helykihasználást.
-2. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon memóriahatékony módszereket, például kötegelt feldolgozást, és gondoskodjon az objektumok megfelelő selejtezéséről.
-3. **A MakeNUp automatikusan tudja beállítani az oldalméretet?**
-   - Igen, lehetővé teszi a kimeneti oldalméret testreszabását az alapértelmezett beállításokon túl további paraméterek megadásával.
-4. **Mi az Aspose.PDF ingyenes próbaverziója?**
-   - Ideiglenes engedélyt lehet beszerezni értékelési célokra a következő címen: [Az Aspose letöltési része](https://releases.aspose.com/pdf/net/).
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Az Aspose közösségi fórum kiterjedt forrásokat és támogatási lehetőségeket kínál a saját weboldalán. [támogatási oldal](https://forum.aspose.com/c/pdf/10).
+
+**Mi az N-up oldalelrendezés?**  
+Az n-up oldalelrendezés azt jelenti, hogy egy dokumentum több oldalát egyetlen oldallá egyesítjük sorok és oszlopok megadásával, optimalizálva a helykihasználást.
+
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon memóriahatékony módszereket, például kötegelt feldolgozást, és gondoskodjon az objektumok megfelelő selejtezéséről.
+
+**A MakeNUp automatikusan tudja beállítani az oldalméretet?**  
+Igen, lehetővé teszi a kimeneti oldalméret testreszabását az alapértelmezett beállításokon túl további paraméterek megadásával.
+
+**Mi az Aspose.PDF ingyenes próbaverziója?**  
+Ideiglenes engedélyt lehet beszerezni értékelési célokra a következő címen: [Az Aspose letöltési része](https://releases.aspose.com/pdf/net/).
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Az Aspose közösségi fórum kiterjedt forrásokat és támogatási lehetőségeket kínál a saját weboldalán. [támogatási oldal](https://forum.aspose.com/c/pdf/10).
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatókat és API-referenciákat találhat a következő oldalon: [Aspose.PDF dokumentációs oldal](https://reference.aspose.com/pdf/net/).

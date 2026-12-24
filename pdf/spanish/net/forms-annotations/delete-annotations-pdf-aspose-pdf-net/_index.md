@@ -121,20 +121,20 @@ Has aprendido a eliminar anotaciones específicas de un PDF con Aspose.PDF para 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo eliminar todas las anotaciones de una página?**
-   - Usar `Annotations.Delete()` sin un índice para eliminar todas las anotaciones en esa página.
+**¿Cómo puedo eliminar todas las anotaciones de una página?**  
+Usar `Annotations.Delete()` sin un índice para eliminar todas las anotaciones en esa página.
 
-2. **¿Puedo utilizar Aspose.PDF para .NET con otros lenguajes de programación?**
-   - Aspose.PDF está diseñado principalmente para .NET, pero existen bibliotecas similares para Java y C++.
+**¿Puedo utilizar Aspose.PDF para .NET con otros lenguajes de programación?**  
+Aspose.PDF está diseñado principalmente para .NET, pero existen bibliotecas similares para Java y C++.
 
-3. **¿Es posible eliminar tipos específicos de anotaciones?**
-   - Sí, puedes filtrar anotaciones por tipo usando propiedades como `AnnotationType`.
+**¿Es posible eliminar tipos específicos de anotaciones?**  
+Sí, puedes filtrar anotaciones por tipo usando propiedades como `AnnotationType`.
 
-4. **¿Qué pasa si encuentro un problema de licencia con Aspose.PDF?**
-   - Asegúrese de que su licencia esté configurada correctamente en su proyecto; consulte [Soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda.
+**¿Qué pasa si encuentro un problema de licencia con Aspose.PDF?**  
+Asegúrese de que su licencia esté configurada correctamente en su proyecto; consulte [Soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda.
 
-5. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Considere optimizar el manejo de archivos y el uso de la memoria como se discutió anteriormente.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Considere optimizar el manejo de archivos y el uso de la memoria como se discutió anteriormente.
 
 ## Recursos
 - **Documentación**:Explora más en [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -208,13 +208,17 @@ Explore recursos mais avançados do Aspose.PDF aprofundando-se em sua abrangente
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e renderizar documentos PDF programaticamente em aplicativos .NET.
-2. **Como lidar com documentos grandes com o Aspose.PDF para .NET?**
-   - Use técnicas eficientes de gerenciamento de memória como `using` instruções e atualizações em lote para otimizar o desempenho.
-3. **O Aspose.PDF para .NET pode gerar PDFs interativos?**
-   - Sim, ele suporta recursos como campos de formulário, hiperlinks e elementos multimídia para criar documentos interativos.
-4. **O Aspose.PDF é compatível com todas as versões do .NET Framework?**
-   - É compatível com o .NET Framework 2.0 e posteriores, bem como com projetos .NET Core e .NET Standard.
-5. **Quais são alguns casos de uso comuns do Aspose.PDF em ambientes corporativos?**
-   - Automatizando a geração de documentos, integrando o processamento de PDF em aplicativos de negócios e aprimorando os recursos de relatórios.
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e renderizar documentos PDF programaticamente em aplicativos .NET.
+
+**Como lidar com documentos grandes com o Aspose.PDF para .NET?**  
+Use técnicas eficientes de gerenciamento de memória como `using` instruções e atualizações em lote para otimizar o desempenho.
+
+**O Aspose.PDF para .NET pode gerar PDFs interativos?**  
+Sim, ele suporta recursos como campos de formulário, hiperlinks e elementos multimídia para criar documentos interativos.
+
+**O Aspose.PDF é compatível com todas as versões do .NET Framework?**  
+É compatível com o .NET Framework 2.0 e posteriores, bem como com projetos .NET Core e .NET Standard.
+
+**Quais são alguns casos de uso comuns do Aspose.PDF em ambientes corporativos?**  
+Automatizando a geração de documentos, integrando o processamento de PDF em aplicativos de negócios e aprimorando os recursos de relatórios.

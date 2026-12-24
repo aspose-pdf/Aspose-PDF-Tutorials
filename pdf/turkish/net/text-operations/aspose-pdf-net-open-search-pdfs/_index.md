@@ -159,16 +159,20 @@ Bu teknikleri projelerinizde uygulamaya çalışmanızı ve Aspose.PDF'in geniş
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, ancak işlevsellikte kısıtlamalar olacak.
-2. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Belleği ve performansı yönetmek için parçalar halinde işlemeyi veya asenkron yöntemleri kullanmayı düşünün.
-3. **Belirtilen sayfada metin bulunamazsa ne olur?**
-   - Arama ifadesini doğrulayın ve söz konusu sayfada mevcut olduğundan emin olun; mantığınızı buna göre ayarlayın.
-4. **Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, Framework 4.6.1+ ve .NET Core/5+/6+ dahil olmak üzere geniş bir .NET sürümü yelpazesini destekler.
-5. **Metin aramasındaki sorunları nasıl giderebilirim?**
-   - Arama ifadenizin doğruluğunu kontrol edin ve özel karakterlerin veya kodlamaların düzgün kullanıldığından emin olun.
+**Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ancak işlevsellikte kısıtlamalar olacak.
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Belleği ve performansı yönetmek için parçalar halinde işlemeyi veya asenkron yöntemleri kullanmayı düşünün.
+
+**Belirtilen sayfada metin bulunamazsa ne olur?**  
+Arama ifadesini doğrulayın ve söz konusu sayfada mevcut olduğundan emin olun; mantığınızı buna göre ayarlayın.
+
+**Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, Framework 4.6.1+ ve .NET Core/5+/6+ dahil olmak üzere geniş bir .NET sürümü yelpazesini destekler.
+
+**Metin aramasındaki sorunları nasıl giderebilirim?**  
+Arama ifadenizin doğruluğunu kontrol edin ve özel karakterlerin veya kodlamaların düzgün kullanıldığından emin olun.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

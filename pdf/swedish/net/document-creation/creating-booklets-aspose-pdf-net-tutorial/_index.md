@@ -140,20 +140,20 @@ I den här handledningen har du lärt dig hur du omvandlar PDF-filer till häfte
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.PDF för .NET?**
-   - Den används för att skapa, redigera och konvertera PDF-filer i .NET-applikationer.
+**Vad är den primära användningen av Aspose.PDF för .NET?**  
+Den används för att skapa, redigera och konvertera PDF-filer i .NET-applikationer.
 
-2. **Kan jag skapa häften med anpassade sidstorlekar?**
-   - Ja, du kan ange vilken som helst `PageSize` uppräkningsvärde vid anrop `MakeBooklet`.
+**Kan jag skapa häften med anpassade sidstorlekar?**  
+Ja, du kan ange vilken som helst `PageSize` uppräkningsvärde vid anrop `MakeBooklet`.
 
-3. **Hur hanterar jag licensproblem med Aspose.PDF?**
-   - Börja med en gratis provperiod eller begär en tillfällig licens för utvärderingsändamål.
+**Hur hanterar jag licensproblem med Aspose.PDF?**  
+Börja med en gratis provperiod eller begär en tillfällig licens för utvärderingsändamål.
 
-4. **Vilka är några vanliga fel vid häftesskapande?**
-   - Vanliga problem inkluderar felaktiga sökvägar och otillräckliga behörigheter, vilket kan lösas genom att verifiera din installation.
+**Vilka är några vanliga fel vid häftesskapande?**  
+Vanliga problem inkluderar felaktiga sökvägar och otillräckliga behörigheter, vilket kan lösas genom att verifiera din installation.
 
-5. **Kan jag integrera Aspose.PDF i befintliga .NET-applikationer?**
-   - Absolut! Den är utformad för att enkelt kunna integreras med olika .NET-projekt.
+**Kan jag integrera Aspose.PDF i befintliga .NET-applikationer?**  
+Absolut! Den är utformad för att enkelt kunna integreras med olika .NET-projekt.
 
 ## Resurser
 

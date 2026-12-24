@@ -124,20 +124,21 @@ Explore recursos adicionais oferecidos pelo Aspose.PDF para maior personalizaç�
 Experimente implementar essas técnicas em seus projetos para ver como elas podem melhorar seus fluxos de trabalho em PDF!
 
 ## Seção de perguntas frequentes
-1. **Posso aplicar ações JavaScript a todos os campos do formulário?**
-   - Sim, você pode aplicar ações JavaScript a qualquer campo de formulário recuperando-o usando seu nome e definindo a ação apropriada.
 
-2. **Quais são alguns casos de uso comuns de JavaScript em PDFs?**
-   - Casos de uso comuns incluem validação de entrada, cálculos dinâmicos e formatação condicional.
+**Posso aplicar ações JavaScript a todos os campos do formulário?**  
+Sim, você pode aplicar ações JavaScript a qualquer campo de formulário recuperando-o usando seu nome e definindo a ação apropriada.
 
-3. **Como lidar com erros ao configurar ações JavaScript?**
-   - Verifique se há erros de sintaxe nos seus scripts e certifique-se de que os nomes dos campos correspondam exatamente aos do documento.
+**Quais são alguns casos de uso comuns de JavaScript em PDFs?**  
+Casos de uso comuns incluem validação de entrada, cálculos dinâmicos e formatação condicional.
 
-4. **É possível integrar o Aspose.PDF com outros sistemas?**
-   - Sim, o Aspose.PDF pode ser integrado a vários sistemas, como bancos de dados ou ferramentas de CRM, para otimizar o processamento de dados.
+**Como lidar com erros ao configurar ações JavaScript?**  
+Verifique se há erros de sintaxe nos seus scripts e certifique-se de que os nomes dos campos correspondam exatamente aos do documento.
 
-5. **Qual é a melhor maneira de gerenciar o desempenho ao trabalhar com PDFs grandes?**
-   - O gerenciamento eficiente de memória e a otimização da execução de scripts são essenciais para manter o desempenho com documentos grandes.
+**É possível integrar o Aspose.PDF com outros sistemas?**  
+Sim, o Aspose.PDF pode ser integrado a vários sistemas, como bancos de dados ou ferramentas de CRM, para otimizar o processamento de dados.
+
+**Qual é a melhor maneira de gerenciar o desempenho ao trabalhar com PDFs grandes?**  
+O gerenciamento eficiente de memória e a otimização da execução de scripts são essenciais para manter o desempenho com documentos grandes.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

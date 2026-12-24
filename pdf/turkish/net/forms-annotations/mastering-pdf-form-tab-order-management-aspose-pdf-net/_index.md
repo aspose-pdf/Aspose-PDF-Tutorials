@@ -178,14 +178,15 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak bir PDF belgesindeki form alanlar
 PDF yönetim becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümü bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **PDF formlarında sekme sırası nedir?**
-   Sekme sırası, kullanıcıların Sekme tuşunu kullanarak form alanları arasında gezinirken eriştikleri sırayı ifade eder.
 
-2. **Aspose.PDF for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   Aspose.PDF farklı platformlarda benzer işlevsellik sağlar, ancak bu eğitim özellikle C# ve .NET ortamlarını ele almaktadır.
+**PDF formlarında sekme sırası nedir?**  
+Sekme sırası, kullanıcıların Sekme tuşunu kullanarak form alanları arasında gezinirken eriştikleri sırayı ifade eder.
 
-3. **Sekme sırası ayarlarının kaydedilmemesiyle ilgili sorunları nasıl giderebilirim?**
-   Sekme sıralarını ayarladıktan sonra belgenin kaydedildiğinden emin olun. Kaydetme işlemi sırasında herhangi bir hata olup olmadığını kontrol edin veya çıktı dizinine yazma izinleriniz olduğunu doğrulayın.
+**Aspose.PDF for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Aspose.PDF farklı platformlarda benzer işlevsellik sağlar, ancak bu eğitim özellikle C# ve .NET ortamlarını ele almaktadır.
 
-4. **Aspose.PDF'i kullanmak ücretsiz mi?**
-   Ücretsiz deneme sürümü mevcut olsa da, tam işlevsellik için bir lisans satın alınması veya geçici bir lisans edinilmesi gerekir. [Aspose'un sitesi](https://purchase.aspose.com/).
+**Sekme sırası ayarlarının kaydedilmemesiyle ilgili sorunları nasıl giderebilirim?**  
+Sekme sıralarını ayarladıktan sonra belgenin kaydedildiğinden emin olun. Kaydetme işlemi sırasında herhangi bir hata olup olmadığını kontrol edin veya çıktı dizinine yazma izinleriniz olduğunu doğrulayın.
+
+**Aspose.PDF'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut olsa da, tam işlevsellik için bir lisans satın alınması veya geçici bir lisans edinilmesi gerekir. [Aspose'un sitesi](https://purchase.aspose.com/).

@@ -124,16 +124,21 @@ document.Save("YOUR_OUTPUT_DIRECTORY/PDFToEPUB_out.epub", options);
 准备好尝试一下了吗？立即实施解决方案！
 
 ## 常见问题解答部分
-1. **Aspose.PDF for .NET 的主要功能是什么？**
-   - 它允许开发人员在 .NET 应用程序中创建、操作和转换 PDF 文档。
-2. **我可以在不购买许可证的情况下使用 Aspose.PDF 吗？**
-   - 是的，您可以开始免费试用或获取临时许可证以进行测试。
-3. **将 PDF 转换为 EPUB 时常见的错误有哪些？**
-   - 常见问题包括文件路径不正确以及缺少必要的许可证文件。
-4. **是否可以自定义转换过程？**
-   - 是的，使用 `EpubSaveOptions`，您可以定制文档的转换方式。
-5. **Aspose.PDF 如何有效地处理大型 PDF？**
-   - 通过遵循内存管理最佳实践并优化资源使用，Aspose.PDF 确保高效处理大文件。
+
+**Aspose.PDF for .NET 的主要功能是什么？**  
+它允许开发人员在 .NET 应用程序中创建、操作和转换 PDF 文档。
+
+**我可以在不购买许可证的情况下使用 Aspose.PDF 吗？**  
+是的，您可以开始免费试用或获取临时许可证以进行测试。
+
+**将 PDF 转换为 EPUB 时常见的错误有哪些？**  
+常见问题包括文件路径不正确以及缺少必要的许可证文件。
+
+**是否可以自定义转换过程？**  
+是的，使用 `EpubSaveOptions`，您可以定制文档的转换方式。
+
+**Aspose.PDF 如何有效地处理大型 PDF？**  
+通过遵循内存管理最佳实践并优化资源使用，Aspose.PDF 确保高效处理大文件。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

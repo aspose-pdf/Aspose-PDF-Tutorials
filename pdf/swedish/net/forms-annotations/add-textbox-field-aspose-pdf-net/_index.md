@@ -139,20 +139,21 @@ Du har lärt dig hur du lägger till ett textrutefält i en PDF med hjälp av As
 Redo att testa det? Fördjupa dig i Aspose.PDF-dokumentationen för avancerade funktioner!
 
 ## FAQ-sektion
-1. **Vad är ett textboxfält i PDF-filer?**
-   Ett textboxfält låter användare skriva in text direkt, vilket förbättrar interaktiviteten och funktionaliteten.
 
-2. **Kan jag anpassa textboxfält?**
-   Ja, du kan ange kantstilar, färger och standardvärden för anpassning.
+**Vad är ett textboxfält i PDF-filer?**  
+Ett textboxfält låter användare skriva in text direkt, vilket förbättrar interaktiviteten och funktionaliteten.
 
-3. **Hur lägger jag till flera textboxfält i ett dokument?**
-   Upprepa processen för att skapa och lägga till varje fält efter behov.
+**Kan jag anpassa textboxfält?**  
+Ja, du kan ange kantstilar, färger och standardvärden för anpassning.
 
-4. **Vilka är begränsningarna med att använda Aspose.PDF för .NET?**
-   Licensrestriktioner gäller; kontrollera med Aspose för riktlinjer för kommersiell användning.
+**Hur lägger jag till flera textboxfält i ett dokument?**  
+Upprepa processen för att skapa och lägga till varje fält efter behov.
 
-5. **Var kan jag hitta stöd om problem uppstår?**
-   Besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för stöd från samhället och professionellt.
+**Vilka är begränsningarna med att använda Aspose.PDF för .NET?**  
+Licensrestriktioner gäller; kontrollera med Aspose för riktlinjer för kommersiell användning.
+
+**Var kan jag hitta stöd om problem uppstår?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för stöd från samhället och professionellt.
 
 ## Resurser
 - **Dokumentation:** Detaljerade guider på [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -142,16 +142,21 @@ Elsajátítottad a tartalomjegyzék PDF-ekhez való hozzáadását az Aspose.PDF
 Készen állsz kipróbálni? További információkért tekintsd meg az alábbi forrásokat.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET?**
-   - Átfogó könyvtár PDF-manipulációhoz .NET alkalmazásokban.
-2. **Hozzáadhatok tartalomjegyzéket egy többoldalas dokumentumhoz?**
-   - Igen, ezt az útmutatót követve tartalomjegyzék oldalt szúrhat be bármely többoldalas PDF elejére.
-3. **Hogyan kezeljem az engedélyeket fájlok mentésekor?**
-   - Győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a kódban megadott kimeneti könyvtárhoz.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány címsort adhatok hozzá a tartalomjegyzékhez?**
-   - Nem, annyi címsort adhat hozzá, amennyire szüksége van, bár a teljesítmény nagyon nagy dokumentumok esetén változhat.
-5. **Mi van, ha a PDF-em jelszóval védett?**
-   - A módosítások elvégzése előtt először oldd fel az Aspose.PDF visszafejtési funkcióival.
+
+**Mi az Aspose.PDF .NET?**  
+Átfogó könyvtár PDF-manipulációhoz .NET alkalmazásokban.
+
+**Hozzáadhatok tartalomjegyzéket egy többoldalas dokumentumhoz?**  
+Igen, ezt az útmutatót követve tartalomjegyzék oldalt szúrhat be bármely többoldalas PDF elejére.
+
+**Hogyan kezeljem az engedélyeket fájlok mentésekor?**  
+Győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a kódban megadott kimeneti könyvtárhoz.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány címsort adhatok hozzá a tartalomjegyzékhez?**  
+Nem, annyi címsort adhat hozzá, amennyire szüksége van, bár a teljesítmény nagyon nagy dokumentumok esetén változhat.
+
+**Mi van, ha a PDF-em jelszóval védett?**  
+A módosítások elvégzése előtt először oldd fel az Aspose.PDF visszafejtési funkcióival.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -140,20 +140,20 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi tệp PDF thà
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.PDF cho .NET là gì?**
-   - Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
+**Công dụng chính của Aspose.PDF cho .NET là gì?**  
+Nó được sử dụng để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
 
-2. **Tôi có thể tạo tập sách có kích thước trang tùy chỉnh không?**
-   - Có, bạn có thể chỉ định bất kỳ `PageSize` giá trị liệt kê khi gọi `MakeBooklet`.
+**Tôi có thể tạo tập sách có kích thước trang tùy chỉnh không?**  
+Có, bạn có thể chỉ định bất kỳ `PageSize` giá trị liệt kê khi gọi `MakeBooklet`.
 
-3. **Tôi phải xử lý vấn đề cấp phép với Aspose.PDF như thế nào?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá.
+**Tôi phải xử lý vấn đề cấp phép với Aspose.PDF như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá.
 
-4. **Một số lỗi thường gặp khi biên soạn sách nhỏ là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và quyền không đủ, có thể giải quyết bằng cách xác minh thiết lập của bạn.
+**Một số lỗi thường gặp khi biên soạn sách nhỏ là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và quyền không đủ, có thể giải quyết bằng cách xác minh thiết lập của bạn.
 
-5. **Tôi có thể tích hợp Aspose.PDF vào các ứng dụng .NET hiện có không?**
-   - Hoàn toàn có thể! Nó được thiết kế để dễ dàng tích hợp với nhiều dự án .NET khác nhau.
+**Tôi có thể tích hợp Aspose.PDF vào các ứng dụng .NET hiện có không?**  
+Hoàn toàn có thể! Nó được thiết kế để dễ dàng tích hợp với nhiều dự án .NET khác nhau.
 
 ## Tài nguyên
 

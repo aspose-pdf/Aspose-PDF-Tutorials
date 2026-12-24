@@ -144,16 +144,20 @@ Opanowałeś już ładowanie i wyszukiwanie dokumentów PDF za pomocą Aspose.PD
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi plikami PDF, nie tracąc przy tym pamięci?**
-   - Przetwarzaj dokumenty w mniejszych fragmentach i pozbywaj się przedmiotów, gdy nie są potrzebne.
-2. **Czy mogę przeszukiwać tekst na wielu stronach jednocześnie?**
-   - Tak, zastosuj TextFragmentAbsorber do całego dokumentu, a nie do pojedynczej strony.
-3. **Co zrobić, jeśli mój wzorzec wyrażenia regularnego nie pasuje do żadnego tekstu?**
-   - Sprawdź, czy wzorzec jest poprawny i spróbuj go uprościć w celu debugowania.
-4. **Jak rozwiązać problemy z licencją Aspose.PDF?**
-   - Użyj tymczasowej licencji do celów testowych, a następnie kup pełną licencję do użytku produkcyjnego.
-5. **Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, ale zawsze sprawdź kompatybilność z konfiguracją konkretnego projektu.
+**Jak radzić sobie z dużymi plikami PDF, nie tracąc przy tym pamięci?**  
+Przetwarzaj dokumenty w mniejszych fragmentach i pozbywaj się przedmiotów, gdy nie są potrzebne.
+
+**Czy mogę przeszukiwać tekst na wielu stronach jednocześnie?**  
+Tak, zastosuj TextFragmentAbsorber do całego dokumentu, a nie do pojedynczej strony.
+
+**Co zrobić, jeśli mój wzorzec wyrażenia regularnego nie pasuje do żadnego tekstu?**  
+Sprawdź, czy wzorzec jest poprawny i spróbuj go uprościć w celu debugowania.
+
+**Jak rozwiązać problemy z licencją Aspose.PDF?**  
+Użyj tymczasowej licencji do celów testowych, a następnie kup pełną licencję do użytku produkcyjnego.
+
+**Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, ale zawsze sprawdź kompatybilność z konfiguracją konkretnego projektu.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

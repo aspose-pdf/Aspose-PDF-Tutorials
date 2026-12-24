@@ -157,16 +157,20 @@ Hướng dẫn này hướng dẫn bạn cách chuyển đổi các trang PDF th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi tệp PDF màu sang hình ảnh BMP thang độ xám không?**
-   - Có, điều chỉnh cài đặt hình ảnh trong `BmpDevice` để thiết lập đầu ra thang độ xám.
-2. **Có giới hạn số trang tôi có thể chuyển đổi cùng một lúc không?**
-   - Không có giới hạn cố hữu nào tồn tại; hãy cân nhắc đến tác động về hiệu suất với các tài liệu lớn.
-3. **Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**
-   - Có, nhưng trước tiên hãy mở khóa tài liệu bằng mật khẩu phù hợp.
-4. **Làm thế nào để xử lý các tệp PDF nhiều trang trong quá trình xử lý hàng loạt?**
-   - Sử dụng vòng lặp hoặc lặp lại qua một tập hợp các tệp để chuyển đổi hàng loạt.
-5. **Một số vấn đề thường gặp khi chuyển đổi BMP là gì và làm thế nào để giải quyết chúng?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng, quyền không đủ và cài đặt độ phân giải không đúng. Kiểm tra lại cấu hình để giải quyết các lỗi này.
+**Tôi có thể chuyển đổi tệp PDF màu sang hình ảnh BMP thang độ xám không?**  
+Có, điều chỉnh cài đặt hình ảnh trong `BmpDevice` để thiết lập đầu ra thang độ xám.
+
+**Có giới hạn số trang tôi có thể chuyển đổi cùng một lúc không?**  
+Không có giới hạn cố hữu nào tồn tại; hãy cân nhắc đến tác động về hiệu suất với các tài liệu lớn.
+
+**Aspose.PDF có thể xử lý được các tệp PDF được mã hóa không?**  
+Có, nhưng trước tiên hãy mở khóa tài liệu bằng mật khẩu phù hợp.
+
+**Làm thế nào để xử lý các tệp PDF nhiều trang trong quá trình xử lý hàng loạt?**  
+Sử dụng vòng lặp hoặc lặp lại qua một tập hợp các tệp để chuyển đổi hàng loạt.
+
+**Một số vấn đề thường gặp khi chuyển đổi BMP là gì và làm thế nào để giải quyết chúng?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng, quyền không đủ và cài đặt độ phân giải không đúng. Kiểm tra lại cấu hình để giải quyết các lỗi này.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

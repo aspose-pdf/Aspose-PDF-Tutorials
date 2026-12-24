@@ -132,20 +132,20 @@ Készen áll a következő lépésre? Próbálja ki ezt a megoldást a projektj�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF fájlt, ha a rendszerem korlátozott internet-hozzáféréssel rendelkezik?**  
-   A csomagot és annak függőségeit manuálisan is letöltheti innen: [Aspose letöltések](https://releases.aspose.com/pdf/net/) majd add hozzá őket a projektedhez.
+**Hogyan telepíthetem az Aspose.PDF fájlt, ha a rendszerem korlátozott internet-hozzáféréssel rendelkezik?**  
+A csomagot és annak függőségeit manuálisan is letöltheti innen: [Aspose letöltések](https://releases.aspose.com/pdf/net/) majd add hozzá őket a projektedhez.
 
-2. **Milyen gyakori problémák merülnek fel a .NET projektek verzió-lekérésével kapcsolatban?**  
-   Győződjön meg arról, hogy minden NuGet-csomag naprakész, mivel az elavult kódtárak következetlenségekhez vezethetnek a verzióadatok lekérésében.
+**Milyen gyakori problémák merülnek fel a .NET projektek verzió-lekérésével kapcsolatban?**  
+Győződjön meg arról, hogy minden NuGet-csomag naprakész, mivel az elavult kódtárak következetlenségekhez vezethetnek a verzióadatok lekérésében.
 
-3. **Ingyenesen használhatom az Aspose.PDF fájlt?**  
-   Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/pdf/net/) hogy licencvásárlás előtt felmérje a funkciókat.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/pdf/net/) hogy licencvásárlás előtt felmérje a funkciókat.
 
-4. **Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.PDF fájllal?**  
-   Látogassa meg az Aspose közösségi fórumot a következő címen: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10) segítségért mind a fejlesztőktől, mind az Aspose támogató személyzetétől.
+**Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.PDF fájllal?**  
+Látogassa meg az Aspose közösségi fórumot a következő címen: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10) segítségért mind a fejlesztőktől, mind az Aspose támogató személyzetétől.
 
-5. **Lehetséges verzióinformációkat lekérni az Aspose.PDF használata nélkül?**  
-   Míg az assembly metaadatai közvetlenül elérhetők a .NET-ben, az Aspose.PDF kihasználása további PDF-hez kapcsolódó funkciókkal egyszerűsíti a folyamatot.
+**Lehetséges verzióinformációkat lekérni az Aspose.PDF használata nélkül?**  
+Míg az assembly metaadatai közvetlenül elérhetők a .NET-ben, az Aspose.PDF kihasználása további PDF-hez kapcsolódó funkciókkal egyszerűsíti a folyamatot.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

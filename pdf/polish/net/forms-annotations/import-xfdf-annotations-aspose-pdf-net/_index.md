@@ -148,20 +148,20 @@ Gotowy, aby wykorzystać swoje nowe umiejętności w działaniu? Spróbuj wdroż
 
 ## Sekcja FAQ
 
-1. **Czy mogę importować różne typy adnotacji za pomocą Aspose.PDF?**
-   - Tak, możesz określić różne typy adnotacji, takie jak tekst, łącze lub adnotacje niestandardowe.
+**Czy mogę importować różne typy adnotacji za pomocą Aspose.PDF?**  
+Tak, możesz określić różne typy adnotacji, takie jak tekst, łącze lub adnotacje niestandardowe.
 
-2. **Jakie są najczęstsze problemy występujące podczas importowania plików XFDF?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niezgodne formaty XFDF.
+**Jakie są najczęstsze problemy występujące podczas importowania plików XFDF?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niezgodne formaty XFDF.
 
-3. **Jak zapewnić optymalną wydajność przetwarzania dużych dokumentów?**
-   - Wykorzystaj efektywne techniki zarządzania pamięcią i rozważ operacje asynchroniczne w celu uzyskania lepszej wydajności.
+**Jak zapewnić optymalną wydajność przetwarzania dużych dokumentów?**  
+Wykorzystaj efektywne techniki zarządzania pamięcią i rozważ operacje asynchroniczne w celu uzyskania lepszej wydajności.
 
-4. **Czy Aspose.PDF nadaje się do przetwarzania wsadowego dokumentów?**
-   - Oczywiście, jest on przeznaczony do wydajnej obsługi wielu plików w operacjach wsadowych.
+**Czy Aspose.PDF nadaje się do przetwarzania wsadowego dokumentów?**  
+Oczywiście, jest on przeznaczony do wydajnej obsługi wielu plików w operacjach wsadowych.
 
-5. **Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.PDF?**
-   - Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) i poznaj dodatkowe funkcje, takie jak konwersja i edycja plików PDF oraz wiele innych.
+**Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.PDF?**  
+Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) i poznaj dodatkowe funkcje, takie jak konwersja i edycja plików PDF oraz wiele innych.
 
 ## Zasoby
 

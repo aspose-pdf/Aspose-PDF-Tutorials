@@ -128,20 +128,20 @@ PDF yönetiminizin tüm potansiyelini ortaya çıkarmaya hazır mısınız? Bu �
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET ne için kullanılır?**
-   - .NET uygulamaları içerisinde PDF dosyaları oluşturmak, değiştirmek ve yönetmek için kapsamlı bir kütüphanedir.
+**Aspose.PDF for .NET ne için kullanılır?**  
+.NET uygulamaları içerisinde PDF dosyaları oluşturmak, değiştirmek ve yönetmek için kapsamlı bir kütüphanedir.
 
-2. **Aspose.PDF kullanarak herhangi bir PDF dosyasını şifresini çözebilir miyim?**
-   - Evet, doğru sahip veya kullanıcı şifresine sahip olduğunuz sürece.
+**Aspose.PDF kullanarak herhangi bir PDF dosyasını şifresini çözebilir miyim?**  
+Evet, doğru sahip veya kullanıcı şifresine sahip olduğunuz sürece.
 
-3. **Aspose.PDF'in şifre çözmenin yanı sıra alternatif kullanımları nelerdir?**
-   - Filigran eklemek, diğer formatlara dönüştürmek ve daha birçok amaçla kullanabilirsiniz.
+**Aspose.PDF'in şifre çözmenin yanı sıra alternatif kullanımları nelerdir?**  
+Filigran eklemek, diğer formatlara dönüştürmek ve daha birçok amaçla kullanabilirsiniz.
 
-4. **Şifre çözme sırasında oluşan hataları nasıl çözerim?**
-   - Parolalarınızın doğru olduğundan emin olun ve dosya bütünlüğü sorunlarını kontrol edin.
+**Şifre çözme sırasında oluşan hataları nasıl çözerim?**  
+Parolalarınızın doğru olduğundan emin olun ve dosya bütünlüğü sorunlarını kontrol edin.
 
-5. **Şifresini çözebileceğim PDF'lerin boyutunda bir sınır var mı?**
-   - Aspose.PDF büyük dosyaları destekler, ancak performans mevcut sistem kaynaklarına bağlı olarak değişebilir.
+**Şifresini çözebileceğim PDF'lerin boyutunda bir sınır var mı?**  
+Aspose.PDF büyük dosyaları destekler, ancak performans mevcut sistem kaynaklarına bağlı olarak değişebilir.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

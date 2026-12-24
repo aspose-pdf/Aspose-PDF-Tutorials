@@ -113,20 +113,21 @@ Utforska vidare genom att integrera den här funktionen i större applikationer 
 **Uppmaning till handling**Försök att implementera den här lösningen i ditt nästa projekt och frigör den fulla potentialen av att hantera PDF-dokument utan ansträngning!
 
 ## FAQ-sektion
-1. **Kan jag dela en lösenordsskyddad PDF?**
-   - Du måste ange rätt lösenord när du öppnar dokumentet med Aspose.PDF. `Document` klass.
 
-2. **Hur hanterar Aspose.PDF stora filer effektivt?**
-   - Den använder effektiva minneshanteringstekniker och möjliggör batchbehandling för optimal prestanda.
+**Kan jag dela en lösenordsskyddad PDF?**  
+Du måste ange rätt lösenord när du öppnar dokumentet med Aspose.PDF. `Document` klass.
 
-3. **Är det möjligt att dela PDF-filer i .NET Core också?**
-   - Ja, Aspose.PDF stöder både .NET Framework- och .NET Core-miljöer.
+**Hur hanterar Aspose.PDF stora filer effektivt?**  
+Den använder effektiva minneshanteringstekniker och möjliggör batchbehandling för optimal prestanda.
 
-4. **Kan jag anpassa namnen på utdatafilerna när jag sparar delade sidor?**
-   - Absolut! Ändra `newDocument.Save` sökvägen för att inkludera önskade namngivningskonventioner.
+**Är det möjligt att dela PDF-filer i .NET Core också?**  
+Ja, Aspose.PDF stöder både .NET Framework- och .NET Core-miljöer.
 
-5. **Vad händer om jag stöter på felet "filen hittades inte" under bearbetningen?**
-   - Dubbelkolla dina katalogsökvägar och se till att alla nödvändiga behörigheter är inställda för att läsa och skriva filer.
+**Kan jag anpassa namnen på utdatafilerna när jag sparar delade sidor?**  
+Absolut! Ändra `newDocument.Save` sökvägen för att inkludera önskade namngivningskonventioner.
+
+**Vad händer om jag stöter på felet "filen hittades inte" under bearbetningen?**  
+Dubbelkolla dina katalogsökvägar och se till att alla nödvändiga behörigheter är inställda för att läsa och skriva filer.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

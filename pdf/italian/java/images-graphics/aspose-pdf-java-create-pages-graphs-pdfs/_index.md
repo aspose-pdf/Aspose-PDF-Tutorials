@@ -156,16 +156,21 @@ In questo tutorial, hai imparato come utilizzare Aspose.PDF per Java per creare 
 Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti e a scoprire come possono trasformare le tue capacità di gestione dei documenti!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per Java?**
-   - È una libreria che consente agli sviluppatori di creare, manipolare e convertire file PDF a livello di programmazione utilizzando Java.
-2. **Come posso aggiungere del testo al grafico in Aspose.PDF?**
-   - Utilizzare il `TextFragment` classe per aggiungere annotazioni testuali o etichette nei grafici.
-3. **Posso personalizzare i colori oltre alle opzioni di base, come il rosso?**
-   - Sì, puoi definire valori di colore personalizzati utilizzando parametri RGB con `Color.fromRgb()` metodo.
-4. **Quali sono gli errori più comuni quando si aggiungono forme?**
-   - Assicurarsi che le dimensioni non superino i limiti di pagina e verificare che tutti gli elementi siano correttamente referenziati nella struttura del documento.
-5. **Come posso gestire le licenze per Aspose.PDF?**
-   - Seguire le linee guida presenti sul loro sito web per ottenere una prova gratuita, una licenza temporanea o opzioni di acquisto.
+
+**Che cos'è Aspose.PDF per Java?**  
+È una libreria che consente agli sviluppatori di creare, manipolare e convertire file PDF a livello di programmazione utilizzando Java.
+
+**Come posso aggiungere del testo al grafico in Aspose.PDF?**  
+Utilizzare il `TextFragment` classe per aggiungere annotazioni testuali o etichette nei grafici.
+
+**Posso personalizzare i colori oltre alle opzioni di base, come il rosso?**  
+Sì, puoi definire valori di colore personalizzati utilizzando parametri RGB con `Color.fromRgb()` metodo.
+
+**Quali sono gli errori più comuni quando si aggiungono forme?**  
+Assicurarsi che le dimensioni non superino i limiti di pagina e verificare che tutti gli elementi siano correttamente referenziati nella struttura del documento.
+
+**Come posso gestire le licenze per Aspose.PDF?**  
+Seguire le linee guida presenti sul loro sito web per ottenere una prova gratuita, una licenza temporanea o opzioni di acquisto.
 
 ## Risorse
 - [Documentazione Java di Aspose.PDF](https://reference.aspose.com/pdf/java/)

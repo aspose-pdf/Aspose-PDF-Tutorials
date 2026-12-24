@@ -128,16 +128,21 @@ public class Feature2_MakeBookletFromPDF
 **後續步驟**：探索其他 Aspose.PDF 功能，如合併 PDF 或擷取文字以增強文件處理能力。
 
 ## 常見問題部分
-1. **什麼是 Aspose.PDF？**
-   - 用於在 .NET 應用程式中建立和操作 PDF 文件的強大庫。
-2. **如何使用 Aspose.PDF 處理大型 PDF 檔案？**
-   - 使用區塊處理和非同步方法有效地管理記憶體使用情況。
-3. **Aspose.PDF 是否與所有版本的 .NET 相容？**
-   - 是的，它支援包括.NET Framework和.NET Core在內的各種版本。
-4. **我可以將 Aspose.PDF 用於商業項目嗎？**
-   - 當然可以，但請確保您擁有適當的商業使用許可證。
-5. **在哪裡可以找到更多有關使用 Aspose.PDF 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 並探索他們的 [支援論壇](https://forum。aspose.com/c/pdf/10).
+
+**什麼是 Aspose.PDF？**  
+用於在 .NET 應用程式中建立和操作 PDF 文件的強大庫。
+
+**如何使用 Aspose.PDF 處理大型 PDF 檔案？**  
+使用區塊處理和非同步方法有效地管理記憶體使用情況。
+
+**Aspose.PDF 是否與所有版本的 .NET 相容？**  
+是的，它支援包括.NET Framework和.NET Core在內的各種版本。
+
+**我可以將 Aspose.PDF 用於商業項目嗎？**  
+當然可以，但請確保您擁有適當的商業使用許可證。
+
+**在哪裡可以找到更多有關使用 Aspose.PDF 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 並探索他們的 [支援論壇](https://forum。aspose.com/c/pdf/10).
 
 ## 資源
 - **文件**： [Aspose PDF .NET 參考](https://reference.aspose.com/pdf/net/)

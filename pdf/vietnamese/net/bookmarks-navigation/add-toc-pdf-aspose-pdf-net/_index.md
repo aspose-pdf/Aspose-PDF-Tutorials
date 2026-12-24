@@ -142,16 +142,21 @@ Bạn đã thành thạo việc thêm mục lục vào PDF bằng Aspose.PDF cho
 Bạn đã sẵn sàng thử chưa? Hãy truy cập các nguồn bên dưới để biết thêm thông tin.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF .NET là gì?**
-   - Một thư viện toàn diện để xử lý PDF trong các ứng dụng .NET.
-2. **Tôi có thể thêm mục lục vào tài liệu nhiều trang không?**
-   - Có, bằng cách làm theo hướng dẫn này, bạn có thể chèn trang mục lục vào đầu bất kỳ tệp PDF nhiều trang nào.
-3. **Tôi phải xử lý quyền như thế nào khi lưu tệp?**
-   - Đảm bảo ứng dụng của bạn có quyền ghi vào thư mục đầu ra được chỉ định trong mã.
-4. **Có giới hạn về số lượng tiêu đề tôi có thể thêm vào Mục lục không?**
-   - Không, bạn có thể thêm bao nhiêu tiêu đề tùy ý, mặc dù hiệu suất có thể thay đổi đối với các tài liệu rất lớn.
-5. **Nếu tệp PDF của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - Trước tiên hãy mở khóa bằng tính năng giải mã của Aspose.PDF trước khi thực hiện chỉnh sửa.
+
+**Aspose.PDF .NET là gì?**  
+Một thư viện toàn diện để xử lý PDF trong các ứng dụng .NET.
+
+**Tôi có thể thêm mục lục vào tài liệu nhiều trang không?**  
+Có, bằng cách làm theo hướng dẫn này, bạn có thể chèn trang mục lục vào đầu bất kỳ tệp PDF nhiều trang nào.
+
+**Tôi phải xử lý quyền như thế nào khi lưu tệp?**  
+Đảm bảo ứng dụng của bạn có quyền ghi vào thư mục đầu ra được chỉ định trong mã.
+
+**Có giới hạn về số lượng tiêu đề tôi có thể thêm vào Mục lục không?**  
+Không, bạn có thể thêm bao nhiêu tiêu đề tùy ý, mặc dù hiệu suất có thể thay đổi đối với các tài liệu rất lớn.
+
+**Nếu tệp PDF của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Trước tiên hãy mở khóa bằng tính năng giải mã của Aspose.PDF trước khi thực hiện chỉnh sửa.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

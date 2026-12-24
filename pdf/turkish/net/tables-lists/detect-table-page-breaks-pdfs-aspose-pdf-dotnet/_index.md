@@ -196,20 +196,20 @@ Bu öğreticiyi takip ederek, .NET için Aspose.PDF kullanarak tablo sayfa sonla
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.PDF for .NET nedir?**
-   - Geliştiricilerin C# kullanarak PDF belgeleri oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan kapsamlı bir kütüphanedir.
-   
-2. **Tabloları bozmadan büyük veri kümelerini nasıl yönetebilirim?**
-   - Verileri birden fazla sayfaya bölmeyi veya tablo düzenini ayarlamayı düşünün.
+**Aspose.PDF for .NET nedir?**  
+Geliştiricilerin C# kullanarak PDF belgeleri oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan kapsamlı bir kütüphanedir.
 
-3. **Aspose.PDF farklı PDF versiyonlarını yönetebilir mi?**
-   - Evet, geniş yelpazede PDF özelliklerini destekler.
+**Tabloları bozmadan büyük veri kümelerini nasıl yönetebilirim?**  
+Verileri birden fazla sayfaya bölmeyi veya tablo düzenini ayarlamayı düşünün.
 
-4. **Ayarlamalara rağmen masalarım yine de kırılırsa ne olur?**
-   - Gizli biçimlendirme sorunlarını kontrol edin ve belge yapı ayarlarını inceleyin.
+**Aspose.PDF farklı PDF versiyonlarını yönetebilir mi?**  
+Evet, geniş yelpazede PDF özelliklerini destekler.
 
-5. **Aspose.PDF .NET Core ile uyumlu mu?**
-   - Kesinlikle, .NET Core da dahil olmak üzere modern .NET uygulamalarını desteklemek için oluşturulmuştur.
+**Ayarlamalara rağmen masalarım yine de kırılırsa ne olur?**  
+Gizli biçimlendirme sorunlarını kontrol edin ve belge yapı ayarlarını inceleyin.
+
+**Aspose.PDF .NET Core ile uyumlu mu?**  
+Kesinlikle, .NET Core da dahil olmak üzere modern .NET uygulamalarını desteklemek için oluşturulmuştur.
 
 ## Kaynaklar
 

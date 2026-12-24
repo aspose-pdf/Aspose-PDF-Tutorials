@@ -134,16 +134,21 @@ Gratulálunk! Megtanultad, hogyan kinyerhetsz képeket PDF-ekből az Aspose.PDF 
 Készen állsz, hogy továbbfejlesszd a tudásodat? Merülj el az Aspose.PDF dokumentációban a haladóbb funkciókért!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for .NET fájlt?**
-   - Ez egy robusztus könyvtár PDF dokumentumok programozott létrehozásához, módosításához és tartalmának kinyeréséhez.
-2. **Ki tudom kinyerni a képeket az összes oldalról egyszerre?**
-   - Igen, minden egyes oldalon és a hozzá tartozó erőforrásokon végig kell haladni az összes kép lekéréséhez.
-3. **Van-e korlátozás az egyszerre kinyerhető képek számára?**
-   - Nincs konkrét korlát, de vegye figyelembe a teljesítményre gyakorolt hatásokat nagy fájlok vagy sok kinyerés esetén.
-4. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Használja az Aspose.PDF visszafejtési funkcióit, mielőtt megpróbálna tartalmat kinyerni a védett dokumentumokból.
-5. **Ez integrálható a meglévő alkalmazásokba?**
-   - Abszolút! Az Aspose.PDF-et úgy tervezték, hogy zökkenőmentesen integrálható legyen különféle .NET környezetekbe.
+
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy robusztus könyvtár PDF dokumentumok programozott létrehozásához, módosításához és tartalmának kinyeréséhez.
+
+**Ki tudom kinyerni a képeket az összes oldalról egyszerre?**  
+Igen, minden egyes oldalon és a hozzá tartozó erőforrásokon végig kell haladni az összes kép lekéréséhez.
+
+**Van-e korlátozás az egyszerre kinyerhető képek számára?**  
+Nincs konkrét korlát, de vegye figyelembe a teljesítményre gyakorolt hatásokat nagy fájlok vagy sok kinyerés esetén.
+
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Használja az Aspose.PDF visszafejtési funkcióit, mielőtt megpróbálna tartalmat kinyerni a védett dokumentumokból.
+
+**Ez integrálható a meglévő alkalmazásokba?**  
+Abszolút! Az Aspose.PDF-et úgy tervezték, hogy zökkenőmentesen integrálható legyen különféle .NET környezetekbe.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

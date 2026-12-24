@@ -142,16 +142,21 @@ Aspose.PDF for .NET kullanarak PDF'lere TOC ekleme konusunda ustalaştınız. Bu
 Denemeye hazır mısınız? Daha fazla bilgi için aşağıdaki kaynaklara gidin.
 
 ## SSS Bölümü
-1. **Aspose.PDF .NET nedir?**
-   - .NET uygulamalarında PDF düzenleme için kapsamlı bir kütüphane.
-2. **Çok sayfalı bir belgeye İçindekiler ekleyebilir miyim?**
-   - Evet, bu kılavuzu izleyerek herhangi bir çok sayfalı PDF'in başına bir İçindekiler sayfası ekleyebilirsiniz.
-3. **Dosyaları kaydederken izinleri nasıl yönetirim?**
-   - Uygulamanızın kodda belirtilen çıktı dizinine yazma erişimi olduğundan emin olun.
-4. **İçindekiler tablosuna ekleyebileceğim başlık sayısında bir sınırlama var mı?**
-   - Hayır, ihtiyacınız olduğu kadar başlık ekleyebilirsiniz; ancak çok büyük belgelerde performans değişiklik gösterebilir.
-5. **Ya PDF'im şifreyle korunuyorsa?**
-   - Değişiklik yapmadan önce Aspose.PDF'in şifre çözme özelliğini kullanarak kilidi açın.
+
+**Aspose.PDF .NET nedir?**  
+.NET uygulamalarında PDF düzenleme için kapsamlı bir kütüphane.
+
+**Çok sayfalı bir belgeye İçindekiler ekleyebilir miyim?**  
+Evet, bu kılavuzu izleyerek herhangi bir çok sayfalı PDF'in başına bir İçindekiler sayfası ekleyebilirsiniz.
+
+**Dosyaları kaydederken izinleri nasıl yönetirim?**  
+Uygulamanızın kodda belirtilen çıktı dizinine yazma erişimi olduğundan emin olun.
+
+**İçindekiler tablosuna ekleyebileceğim başlık sayısında bir sınırlama var mı?**  
+Hayır, ihtiyacınız olduğu kadar başlık ekleyebilirsiniz; ancak çok büyük belgelerde performans değişiklik gösterebilir.
+
+**Ya PDF'im şifreyle korunuyorsa?**  
+Değişiklik yapmadan önce Aspose.PDF'in şifre çözme özelliğini kullanarak kilidi açın.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

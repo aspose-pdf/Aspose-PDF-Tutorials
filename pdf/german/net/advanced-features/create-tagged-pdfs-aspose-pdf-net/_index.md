@@ -163,20 +163,21 @@ Das Erstellen getaggter PDFs mit Aspose.PDF für .NET verbessert die Zugänglich
 Bereit, barrierefreie PDFs zu erstellen? Implementieren Sie die Lösung noch heute!
 
 ## FAQ-Bereich
-1. **Was ist ein getaggtes PDF?**
-   Ein getaggtes PDF enthält semantische Tags, die Struktur und Bedeutung verleihen und so die Zugänglichkeit verbessern.
 
-2. **Wie behandle ich Ausnahmen in Aspose.PDF?**
-   Verwenden Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen effektiv zu verwalten.
+**Was ist ein getaggtes PDF?**  
+Ein getaggtes PDF enthält semantische Tags, die Struktur und Bedeutung verleihen und so die Zugänglichkeit verbessern.
 
-3. **Kann ich Aspose.PDF für kommerzielle Projekte verwenden?**
-   Ja, mit einer gekauften Lizenz oder durch den Erwerb einer temporären Lizenz zu Testzwecken.
+**Wie behandle ich Ausnahmen in Aspose.PDF?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen effektiv zu verwalten.
 
-4. **Ist es möglich, ein vorhandenes PDF zu bearbeiten, um Tags hinzuzufügen?**
-   Ja, Sie können eine vorhandene PDF-Datei laden und ihren getaggten Inhalt mit Aspose.PDF ändern.
+**Kann ich Aspose.PDF für kommerzielle Projekte verwenden?**  
+Ja, mit einer gekauften Lizenz oder durch den Erwerb einer temporären Lizenz zu Testzwecken.
 
-5. **Was sind einige Anwendungsfälle für getaggte PDFs?**
-   Sie werden häufig im Verlagswesen, in der juristischen Dokumentation und in allen Bereichen verwendet, in denen zugängliche Dokumentformate erforderlich sind.
+**Ist es möglich, ein vorhandenes PDF zu bearbeiten, um Tags hinzuzufügen?**  
+Ja, Sie können eine vorhandene PDF-Datei laden und ihren getaggten Inhalt mit Aspose.PDF ändern.
+
+**Was sind einige Anwendungsfälle für getaggte PDFs?**  
+Sie werden häufig im Verlagswesen, in der juristischen Dokumentation und in allen Bereichen verwendet, in denen zugängliche Dokumentformate erforderlich sind.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

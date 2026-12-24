@@ -183,20 +183,20 @@ Försök att implementera dokumentprivilegier i ditt nästa projekt med Aspose.P
 
 ### Vanliga frågor
 
-1. **Vad är Dokumentprivilegium?**
-   - Det är en klass i Aspose.PDF som låter dig definiera vilka åtgärder som är tillåtna i ett PDF-dokument.
+**Vad är Dokumentprivilegium?**  
+Det är en klass i Aspose.PDF som låter dig definiera vilka åtgärder som är tillåtna i ett PDF-dokument.
 
-2. **Kan jag ge specifika användare åtkomst till vissa delar av en PDF?**
-   - Ja, genom att ange lämpliga behörigheter och använda lösenordsskyddsfunktioner.
+**Kan jag ge specifika användare åtkomst till vissa delar av en PDF?**  
+Ja, genom att ange lämpliga behörigheter och använda lösenordsskyddsfunktioner.
 
-3. **Hur hanterar jag fel när jag tillämpar behörigheter?**
-   - Kontrollera om det finns undantag under `bindPdf` eller `setPrivilege` operationer och se till att dina filsökvägar är korrekta.
+**Hur hanterar jag fel när jag tillämpar behörigheter?**  
+Kontrollera om det finns undantag under `bindPdf` eller `setPrivilege` operationer och se till att dina filsökvägar är korrekta.
 
-4. **Är det möjligt att ändra behörigheter efter att ett dokument har delats?**
-   - Ja, men du behöver antingen ställa in lämpliga behörigheter från början eller ändra dem med hjälp av funktionerna i Aspose.PDF.
+**Är det möjligt att ändra behörigheter efter att ett dokument har delats?**  
+Ja, men du behöver antingen ställa in lämpliga behörigheter från början eller ändra dem med hjälp av funktionerna i Aspose.PDF.
 
-5. **Hur påverkar behörighetsinställningar PDF-storleken?**
-   - Privilegieinställningar påverkar inte filstorleken nämnvärt; de ändrar främst metadata.
+**Hur påverkar behörighetsinställningar PDF-storleken?**  
+Privilegieinställningar påverkar inte filstorleken nämnvärt; de ändrar främst metadata.
 
 ## Resurser
 

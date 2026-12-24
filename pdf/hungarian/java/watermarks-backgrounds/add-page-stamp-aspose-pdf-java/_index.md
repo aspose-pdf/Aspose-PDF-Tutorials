@@ -153,16 +153,21 @@ Most már elsajátítottad az oldalbélyegzők PDF-dokumentumaidhoz való hozzá
 - Fedezzen fel további funkciókat, például szöveges megjegyzéseket vagy űrlapkitöltést.
 
 ## GYIK
-1. **Mi van, ha a bélyegzőm elmosódottnak tűnik?**
-   - A jobb olvashatóság érdekében győződjön meg arról, hogy a forrás PDF nagy felbontású.
-2. **Használhatom ezt a funkciót egy webes alkalmazásban?**
-   - Igen, az Aspose.PDF támogatja a szerveroldali Java alkalmazásokat.
-3. **Hogyan kezeljek több oldalt?**
-   - Szükség szerint hurkokkal bélyegzőket helyezhet el több oldalon.
-4. **Van támogatás a nem angol karakterekhez?**
-   - Az Aspose.PDF teljes mértékben támogatja az Unicode-ot, így biztosítva a kompatibilitást a különféle karakterkészletekkel.
-5. **Milyen költségekkel jár a licencelés?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) az árképzési részletekért.
+
+**Mi van, ha a bélyegzőm elmosódottnak tűnik?**  
+A jobb olvashatóság érdekében győződjön meg arról, hogy a forrás PDF nagy felbontású.
+
+**Használhatom ezt a funkciót egy webes alkalmazásban?**  
+Igen, az Aspose.PDF támogatja a szerveroldali Java alkalmazásokat.
+
+**Hogyan kezeljek több oldalt?**  
+Szükség szerint hurkokkal bélyegzőket helyezhet el több oldalon.
+
+**Van támogatás a nem angol karakterekhez?**  
+Az Aspose.PDF teljes mértékben támogatja az Unicode-ot, így biztosítva a kompatibilitást a különféle karakterkészletekkel.
+
+**Milyen költségekkel jár a licencelés?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) az árképzési részletekért.
 
 ## Erőforrás
 További olvasmányokért és eszközökért lásd:

@@ -159,16 +159,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan teknik-teknik ini dalam proyek A
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**
-   - Ya, tetapi akan ada batasan pada fungsionalitas.
-2. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Pertimbangkan pemrosesan dalam potongan atau gunakan metode asinkron untuk mengelola memori dan kinerja.
-3. **Bagaimana jika teks tidak ditemukan pada halaman yang ditentukan?**
-   - Verifikasi frasa pencarian dan pastikan frasa tersebut ada pada halaman tersebut; sesuaikan logika Anda sebagaimana mestinya.
-4. **Apakah Aspose.PDF kompatibel dengan semua versi .NET?**
-   - Ya, ini mendukung berbagai versi .NET termasuk Framework 4.6.1+ dan .NET Core/5+/6+.
-5. **Bagaimana saya dapat memecahkan masalah dengan pencarian teks?**
-   - Periksa kebenaran frasa pencarian Anda dan pastikan penanganan karakter khusus atau penyandian dilakukan dengan benar.
+**Bisakah saya menggunakan Aspose.PDF tanpa lisensi?**  
+Ya, tetapi akan ada batasan pada fungsionalitas.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Pertimbangkan pemrosesan dalam potongan atau gunakan metode asinkron untuk mengelola memori dan kinerja.
+
+**Bagaimana jika teks tidak ditemukan pada halaman yang ditentukan?**  
+Verifikasi frasa pencarian dan pastikan frasa tersebut ada pada halaman tersebut; sesuaikan logika Anda sebagaimana mestinya.
+
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET?**  
+Ya, ini mendukung berbagai versi .NET termasuk Framework 4.6.1+ dan .NET Core/5+/6+.
+
+**Bagaimana saya dapat memecahkan masalah dengan pencarian teks?**  
+Periksa kebenaran frasa pencarian Anda dan pastikan penanganan karakter khusus atau penyandian dilakukan dengan benar.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

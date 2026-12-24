@@ -139,20 +139,20 @@ Pronto para começar a criar seus próprios livretos em PDF? Explore os recursos
 
 ## Seção de perguntas frequentes
 
-1. **O que é um livreto em PDF?**
-   Um livreto reorganiza as páginas de um documento para que elas possam ser impressas frente e verso, dobradas e encadernadas facilmente.
+**O que é um livreto em PDF?**  
+Um livreto reorganiza as páginas de um documento para que elas possam ser impressas frente e verso, dobradas e encadernadas facilmente.
 
-2. **Posso usar o Aspose.PDF gratuitamente?**
-   Sim, você pode experimentar com uma licença de teste gratuita.
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, você pode experimentar com uma licença de teste gratuita.
 
-3. **Como lidar com arquivos grandes de forma eficiente no .NET usando Aspose.PDF?**
-   Utilize fluxos para ler e gravar PDFs sem carregar o arquivo inteiro na memória.
+**Como lidar com arquivos grandes de forma eficiente no .NET usando Aspose.PDF?**  
+Utilize fluxos para ler e gravar PDFs sem carregar o arquivo inteiro na memória.
 
-4. **Quais são algumas limitações de um teste gratuito do Aspose.PDF?**
-   Os testes gratuitos podem ter restrições de recursos ou tamanho de documento.
+**Quais são algumas limitações de um teste gratuito do Aspose.PDF?**  
+Os testes gratuitos podem ter restrições de recursos ou tamanho de documento.
 
-5. **Como posso otimizar o desempenho ao criar livretos em PDF?**
-   Minimize operações desnecessárias, use estruturas de dados eficientes e gerencie os recursos com cuidado.
+**Como posso otimizar o desempenho ao criar livretos em PDF?**  
+Minimize operações desnecessárias, use estruturas de dados eficientes e gerencie os recursos com cuidado.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

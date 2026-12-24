@@ -116,16 +116,21 @@ Sie haben nun gelernt, wie Sie PDF-Seitenabmessungen mit Aspose.PDF für .NET ak
 **Nächste Schritte:** Erwägen Sie, erweiterte Funktionen von Aspose.PDF zu erkunden, z. B. das Zusammenführen von Dokumenten oder das Hinzufügen von Wasserzeichen, um Ihre Anwendungen zu verbessern.
 
 ## FAQ-Bereich
-1. **Wie groß ist die A4-Seitengröße in Punkten?**
-   - Die A4-Abmessungen betragen 842,4 x 597,6 Punkte (Breite x Höhe).
-2. **Kann ich mit Aspose.PDF mehrere Seiten gleichzeitig aktualisieren?**
-   - Ja, iterieren über `PageCollection` um mehrere Seiten zu ändern.
-3. **Wie verarbeite ich große PDF-Dateien effizient in .NET?**
-   - Verwenden Sie speichereffiziente Techniken und Stapelverarbeitung.
-4. **Was soll ich tun, wenn meine Lizenz bald abläuft?**
-   - Erneuern Sie Ihre Aspose.PDF-Lizenz, um weiterhin alle Funktionen ohne Einschränkungen nutzen zu können.
-5. **Kann diese Methode für andere Größen als A4 verwendet werden?**
-   - Stellen Sie unbedingt die `SetPageSize` Parameter nach Bedarf für unterschiedliche Dimensionen.
+
+**Wie groß ist die A4-Seitengröße in Punkten?**  
+Die A4-Abmessungen betragen 842,4 x 597,6 Punkte (Breite x Höhe).
+
+**Kann ich mit Aspose.PDF mehrere Seiten gleichzeitig aktualisieren?**  
+Ja, iterieren über `PageCollection` um mehrere Seiten zu ändern.
+
+**Wie verarbeite ich große PDF-Dateien effizient in .NET?**  
+Verwenden Sie speichereffiziente Techniken und Stapelverarbeitung.
+
+**Was soll ich tun, wenn meine Lizenz bald abläuft?**  
+Erneuern Sie Ihre Aspose.PDF-Lizenz, um weiterhin alle Funktionen ohne Einschränkungen nutzen zu können.
+
+**Kann diese Methode für andere Größen als A4 verwendet werden?**  
+Stellen Sie unbedingt die `SetPageSize` Parameter nach Bedarf für unterschiedliche Dimensionen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

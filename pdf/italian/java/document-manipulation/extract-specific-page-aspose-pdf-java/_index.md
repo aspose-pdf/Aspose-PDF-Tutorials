@@ -149,16 +149,20 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti e a sco
 
 ## Sezione FAQ
 
-1. **Come gestire i PDF crittografati?**
-   - Utilizzo `Document`'S `setPassword(String password)` metodo prima di caricare il documento.
-2. **Posso estrarre pagine non contigue?**
-   - Sì, crea un nuovo documento e aggiungi le pagine selezionate una alla volta.
-3. **È possibile salvare le pagine estratte in formati diversi?**
-   - Aspose.PDF supporta il salvataggio di documenti in vari formati come XPS o immagini.
-4. **Cosa devo fare se riscontro problemi di prestazioni?**
-   - Ottimizza il tuo codice per gestire solo le pagine necessarie e gestire efficacemente la memoria.
-5. **Questa funzionalità può essere integrata in un'applicazione web?**
-   - Assolutamente! Puoi implementare Aspose.PDF come parte dei servizi backend nelle applicazioni web basate su Java.
+**Come gestire i PDF crittografati?**  
+Utilizzo `Document`'S `setPassword(String password)` metodo prima di caricare il documento.
+
+**Posso estrarre pagine non contigue?**  
+Sì, crea un nuovo documento e aggiungi le pagine selezionate una alla volta.
+
+**È possibile salvare le pagine estratte in formati diversi?**  
+Aspose.PDF supporta il salvataggio di documenti in vari formati come XPS o immagini.
+
+**Cosa devo fare se riscontro problemi di prestazioni?**  
+Ottimizza il tuo codice per gestire solo le pagine necessarie e gestire efficacemente la memoria.
+
+**Questa funzionalità può essere integrata in un'applicazione web?**  
+Assolutamente! Puoi implementare Aspose.PDF come parte dei servizi backend nelle applicazioni web basate su Java.
 
 ## Risorse
 

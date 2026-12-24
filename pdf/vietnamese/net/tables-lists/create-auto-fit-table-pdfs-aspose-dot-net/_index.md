@@ -161,20 +161,20 @@ Bây giờ bạn đã thành thạo cách tạo tài liệu PDF với bảng t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu các cột của tôi không tự động điều chỉnh như mong đợi thì sao?**
-   - Đảm bảo bạn đã thiết lập `ColumnAdjustment` ĐẾN `AutoFitToWindow`.
+**Nếu các cột của tôi không tự động điều chỉnh như mong đợi thì sao?**  
+Đảm bảo bạn đã thiết lập `ColumnAdjustment` ĐẾN `AutoFitToWindow`.
 
-2. **Tôi có thể tùy chỉnh kiểu phông chữ trong ô không?**
-   - Có, sử dụng `TextFragment` hoặc `TextState` đối tượng để có thêm nhiều tùy chọn kiểu dáng.
+**Tôi có thể tùy chỉnh kiểu phông chữ trong ô không?**  
+Có, sử dụng `TextFragment` hoặc `TextState` đối tượng để có thêm nhiều tùy chọn kiểu dáng.
 
-3. **Có giới hạn về kích thước bảng với Aspose.PDF không?**
-   - Thư viện hỗ trợ các bảng lớn nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Có giới hạn về kích thước bảng với Aspose.PDF không?**  
+Thư viện hỗ trợ các bảng lớn nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-4. **Tôi phải xử lý các tính năng bảo mật PDF như mã hóa như thế nào?**
-   - Tham khảo [Tài liệu của Aspose](https://reference.aspose.com/pdf/net/) để được hướng dẫn triển khai các tính năng bảo mật.
+**Tôi phải xử lý các tính năng bảo mật PDF như mã hóa như thế nào?**  
+Tham khảo [Tài liệu của Aspose](https://reference.aspose.com/pdf/net/) để được hướng dẫn triển khai các tính năng bảo mật.
 
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng và chính quyền hỗ trợ.
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 

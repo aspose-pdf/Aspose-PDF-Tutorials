@@ -166,20 +166,20 @@ Gotowy do wdrożenia tego rozwiązania? Zanurz się głębiej, konsultując [Dok
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać licencję na Aspose.PDF?**
-   - Zacznij od bezpłatnego okresu próbnego lub uzyskaj tymczasową licencję na pełny dostęp. W przypadku długoterminowych projektów rozważ zakup.
+**Jak uzyskać licencję na Aspose.PDF?**  
+Zacznij od bezpłatnego okresu próbnego lub uzyskaj tymczasową licencję na pełny dostęp. W przypadku długoterminowych projektów rozważ zakup.
 
-2. **Czy mogę dodatkowo dostosować style tabeli?**
-   - Tak! Odkryj więcej opcji stylizacji, takich jak marginesy komórek i wypełnienia w dokumentacji.
+**Czy mogę dodatkowo dostosować style tabeli?**  
+Tak! Odkryj więcej opcji stylizacji, takich jak marginesy komórek i wypełnienia w dokumentacji.
 
-3. **Co zrobić, jeśli mój plik PDF wymaga więcej niż jednej tabeli?**
-   - Po prostu utwórz wiele `Table` obiekty i dodawać je do różnych stron w razie potrzeby.
+**Co zrobić, jeśli mój plik PDF wymaga więcej niż jednej tabeli?**  
+Po prostu utwórz wiele `Table` obiekty i dodawać je do różnych stron w razie potrzeby.
 
-4. **Jak rozwiązywać typowe błędy w pliku Aspose.PDF?**
-   - Skonsultuj się z [forum wsparcia](https://forum.aspose.com/c/pdf/10) rozwiązań zarówno od deweloperów, jak i wsparcia Aspose.
+**Jak rozwiązywać typowe błędy w pliku Aspose.PDF?**  
+Skonsultuj się z [forum wsparcia](https://forum.aspose.com/c/pdf/10) rozwiązań zarówno od deweloperów, jak i wsparcia Aspose.
 
-5. **Czy możliwe jest zintegrowanie generowania plików PDF z aplikacją internetową?**
-   - Oczywiście! Aspose.PDF jest kompatybilny z aplikacjami ASP.NET, co czyni go wszechstronnym dla rozwiązań internetowych.
+**Czy możliwe jest zintegrowanie generowania plików PDF z aplikacją internetową?**  
+Oczywiście! Aspose.PDF jest kompatybilny z aplikacjami ASP.NET, co czyni go wszechstronnym dla rozwiązań internetowych.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

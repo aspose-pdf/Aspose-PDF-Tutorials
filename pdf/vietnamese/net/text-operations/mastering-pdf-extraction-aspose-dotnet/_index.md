@@ -206,20 +206,20 @@ Bây giờ bạn đã thành thạo việc trích xuất văn bản và hình �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tệp PDF được bảo vệ bằng mật khẩu như thế nào?**
-   - Đặt `Password` tài sản của `PdfExtractor` vật thể trước khi trích xuất.
+**Tôi phải xử lý các tệp PDF được bảo vệ bằng mật khẩu như thế nào?**  
+Đặt `Password` tài sản của `PdfExtractor` vật thể trước khi trích xuất.
 
-2. **Tôi có thể trích xuất văn bản từ các tệp PDF được mã hóa không?**
-   - Có, hãy cung cấp mật khẩu chính xác để truy cập nội dung.
+**Tôi có thể trích xuất văn bản từ các tệp PDF được mã hóa không?**  
+Có, hãy cung cấp mật khẩu chính xác để truy cập nội dung.
 
-3. **Hình ảnh có thể được lưu ở những định dạng nào?**
-   - Sử dụng các định dạng hình ảnh khác nhau như PNG hoặc BMP bằng cách thay đổi tham số trong `GetNextImage`.
+**Hình ảnh có thể được lưu ở những định dạng nào?**  
+Sử dụng các định dạng hình ảnh khác nhau như PNG hoặc BMP bằng cách thay đổi tham số trong `GetNextImage`.
 
-4. **Làm thế nào để quản lý các tập tin lớn một cách hiệu quả?**
-   - Sử dụng luồng và tối ưu hóa PDF trước khi xử lý.
+**Làm thế nào để quản lý các tập tin lớn một cách hiệu quả?**  
+Sử dụng luồng và tối ưu hóa PDF trước khi xử lý.
 
-5. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều loại .NET framework.
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều loại .NET framework.
 
 ## Tài nguyên
 

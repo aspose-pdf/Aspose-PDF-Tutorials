@@ -147,16 +147,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET Lesezeichen aus PDF-Date
 Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine Bibliothek, die umfassende Funktionen zur PDF-Bearbeitung in .NET-Anwendungen bietet.
-2. **Wie gehe ich mit Ausnahmen beim Extrahieren von Lesezeichen um?**
-   - Umfassen Sie Ihren Code in Try-Catch-Blöcke, um Laufzeitfehler effektiv zu verwalten.
-3. **Kann ich Lesezeichen aus verschlüsselten PDFs extrahieren?**
-   - Ja, aber Sie müssen das Dokument zuerst mit den Entschlüsselungsmethoden von Aspose.PDF entschlüsseln.
-4. **Welche Probleme treten häufig beim Extrahieren von Lesezeichen auf?**
-   - Aufgrund falscher Pfade oder Berechtigungen können Fehler wie „Datei nicht gefunden“ oder „Zugriff verweigert“ auftreten.
-5. **Wie füge ich einem PDF ein neues Lesezeichen hinzu?**
-   - Verwenden `PdfBookmarkEditor.CreateBookmarks()` Methode zum programmgesteuerten Hinzufügen von Lesezeichen.
+
+**Was ist Aspose.PDF für .NET?**  
+Eine Bibliothek, die umfassende Funktionen zur PDF-Bearbeitung in .NET-Anwendungen bietet.
+
+**Wie gehe ich mit Ausnahmen beim Extrahieren von Lesezeichen um?**  
+Umfassen Sie Ihren Code in Try-Catch-Blöcke, um Laufzeitfehler effektiv zu verwalten.
+
+**Kann ich Lesezeichen aus verschlüsselten PDFs extrahieren?**  
+Ja, aber Sie müssen das Dokument zuerst mit den Entschlüsselungsmethoden von Aspose.PDF entschlüsseln.
+
+**Welche Probleme treten häufig beim Extrahieren von Lesezeichen auf?**  
+Aufgrund falscher Pfade oder Berechtigungen können Fehler wie „Datei nicht gefunden“ oder „Zugriff verweigert“ auftreten.
+
+**Wie füge ich einem PDF ein neues Lesezeichen hinzu?**  
+Verwenden `PdfBookmarkEditor.CreateBookmarks()` Methode zum programmgesteuerten Hinzufügen von Lesezeichen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

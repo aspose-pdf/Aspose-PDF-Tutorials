@@ -188,16 +188,20 @@ Jelajahi fitur yang lebih canggih seperti pengisian formulir, ekstraksi teks, at
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka lengkap untuk membuat, memodifikasi, dan mengoptimalkan file PDF dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.PDF?**
-   - Gunakan salah satu opsi pengelola paket yang disediakan sebelumnya untuk mengintegrasikannya ke dalam proyek Anda.
-3. **Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**
-   - Ya, Aspose menawarkan pustaka serupa untuk Java, C++, dan banyak lagi.
-4. **Untuk apa operator GSave/GRestore digunakan?**
-   - Mereka mengelola status grafis dokumen PDF untuk memastikan transformasi tidak mengganggu konten yang ada.
-5. **Bagaimana saya dapat mengoptimalkan kinerja PDF lebih lanjut?**
-   - Pertimbangkan untuk mengurangi resolusi gambar, mengompresi konten, atau menggunakan fitur pengoptimalan bawaan Aspose.PDF.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka lengkap untuk membuat, memodifikasi, dan mengoptimalkan file PDF dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.PDF?**  
+Gunakan salah satu opsi pengelola paket yang disediakan sebelumnya untuk mengintegrasikannya ke dalam proyek Anda.
+
+**Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka serupa untuk Java, C++, dan banyak lagi.
+
+**Untuk apa operator GSave/GRestore digunakan?**  
+Mereka mengelola status grafis dokumen PDF untuk memastikan transformasi tidak mengganggu konten yang ada.
+
+**Bagaimana saya dapat mengoptimalkan kinerja PDF lebih lanjut?**  
+Pertimbangkan untuk mengurangi resolusi gambar, mengompresi konten, atau menggunakan fitur pengoptimalan bawaan Aspose.PDF.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

@@ -116,16 +116,21 @@ Creare segnalibri nei PDF utilizzando Aspose.PDF .NET è semplice e potente. Seg
 Pronti a provarlo? Andate su [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per maggiori risorse e opzioni di supporto.
 
 ## Sezione FAQ
-1. **Qual è lo scopo principale dell'utilizzo di Aspose.PDF .NET per i segnalibri?**
-   - Per aggiungere, modificare o gestire in modo efficiente i segnalibri PDF in un ambiente .NET.
-2. **Posso personalizzare i colori e gli stili dei segnalibri?**
-   - Sì, puoi specificare colori e altre proprietà quando crei segnalibri.
-3. **È possibile creare segnalibri annidati con Aspose.PDF?**
-   - Assolutamente! Puoi strutturare i tuoi segnalibri in modo gerarchico per una migliore navigazione.
-4. **Come gestisco gli errori durante l'elaborazione del PDF?**
-   - Implementare blocchi try-catch attorno alle operazioni per gestire le eccezioni in modo efficiente.
-5. **Aspose.PDF può essere utilizzato in un ambiente cloud?**
-   - Sì, Aspose offre API cloud che consentono la manipolazione dei PDF nelle applicazioni cloud.
+
+**Qual è lo scopo principale dell'utilizzo di Aspose.PDF .NET per i segnalibri?**  
+Per aggiungere, modificare o gestire in modo efficiente i segnalibri PDF in un ambiente .NET.
+
+**Posso personalizzare i colori e gli stili dei segnalibri?**  
+Sì, puoi specificare colori e altre proprietà quando crei segnalibri.
+
+**È possibile creare segnalibri annidati con Aspose.PDF?**  
+Assolutamente! Puoi strutturare i tuoi segnalibri in modo gerarchico per una migliore navigazione.
+
+**Come gestisco gli errori durante l'elaborazione del PDF?**  
+Implementare blocchi try-catch attorno alle operazioni per gestire le eccezioni in modo efficiente.
+
+**Aspose.PDF può essere utilizzato in un ambiente cloud?**  
+Sì, Aspose offre API cloud che consentono la manipolazione dei PDF nelle applicazioni cloud.
 
 ## Risorse
 - [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

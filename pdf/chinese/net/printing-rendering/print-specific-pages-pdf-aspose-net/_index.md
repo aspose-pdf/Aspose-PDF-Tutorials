@@ -152,16 +152,21 @@ namespace PdfPrintingExample
 探索 Aspose.PDF 的其他功能，例如编辑或合并文档，以进一步增强您的应用程序。
 
 ## 常见问题解答部分
-1. **我可以一次打印多个页面范围吗？**
-   是，配置多组 `PageSettings` 和 `PrinterSettings`。
-2. **如果我的打印机未列出怎么办？**
-   检查系统的可用打印机列表并更新 `PrinterName` 因此。
-3. **如何高效地处理大型 PDF 文件？**
-   考虑将它们拆分成更小的文档或使用 Aspose.PDF 的内存高效方法。
-4. **使用 Aspose.PDF 需要付费吗？**
-   虽然可以免费试用，但长期使用则需要购买许可证。
-5. **我可以进一步自定义打印布局吗？**
-   是的，探索其他设置 `PageSettings` 用于边距、方向等。
+
+**我可以一次打印多个页面范围吗？**  
+是，配置多组 `PageSettings` 和 `PrinterSettings`。
+
+**如果我的打印机未列出怎么办？**  
+检查系统的可用打印机列表并更新 `PrinterName` 因此。
+
+**如何高效地处理大型 PDF 文件？**  
+考虑将它们拆分成更小的文档或使用 Aspose.PDF 的内存高效方法。
+
+**使用 Aspose.PDF 需要付费吗？**  
+虽然可以免费试用，但长期使用则需要购买许可证。
+
+**我可以进一步自定义打印布局吗？**  
+是的，探索其他设置 `PageSettings` 用于边距、方向等。
 
 ## 资源
 - **文档**： [Aspose PDF .NET 文档](https://reference.aspose.com/pdf/net/)

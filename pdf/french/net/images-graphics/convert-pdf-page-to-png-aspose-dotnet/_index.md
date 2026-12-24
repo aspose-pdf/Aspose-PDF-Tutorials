@@ -143,16 +143,20 @@ Prêt à vous lancer ? Implémentez cette solution dans votre application dès 
 
 ## Section FAQ
 
-1. **Comment gérer les fichiers PDF volumineux lors de la conversion ?**
-   - Traitez les pages individuellement et optimisez l'utilisation de la mémoire en supprimant rapidement les objets.
-2. **Puis-je convertir plusieurs PDF à la fois avec Aspose.PDF ?**
-   - Oui, parcourez les collections de fichiers pour traiter les conversions par lots.
-3. **Que faire si les images PNG de sortie sont trop grandes ?**
-   - Réduisez les paramètres DPI ou compressez les fichiers image après la conversion pour des tailles plus petites.
-4. **Est-il possible de sélectionner des pages de manière dynamique plutôt qu'un index fixe ?**
-   - Absolument, boucle à travers `document.Pages` et appliquer des conditions pour choisir des pages spécifiques.
-5. **Comment résoudre les erreurs d’accès aux fichiers ?**
-   - Vérifiez les autorisations des fichiers et assurez-vous que les chemins sont correctement spécifiés dans votre code.
+**Comment gérer les fichiers PDF volumineux lors de la conversion ?**  
+Traitez les pages individuellement et optimisez l'utilisation de la mémoire en supprimant rapidement les objets.
+
+**Puis-je convertir plusieurs PDF à la fois avec Aspose.PDF ?**  
+Oui, parcourez les collections de fichiers pour traiter les conversions par lots.
+
+**Que faire si les images PNG de sortie sont trop grandes ?**  
+Réduisez les paramètres DPI ou compressez les fichiers image après la conversion pour des tailles plus petites.
+
+**Est-il possible de sélectionner des pages de manière dynamique plutôt qu'un index fixe ?**  
+Absolument, boucle à travers `document.Pages` et appliquer des conditions pour choisir des pages spécifiques.
+
+**Comment résoudre les erreurs d’accès aux fichiers ?**  
+Vérifiez les autorisations des fichiers et assurez-vous que les chemins sont correctement spécifiés dans votre code.
 
 ## Ressources
 

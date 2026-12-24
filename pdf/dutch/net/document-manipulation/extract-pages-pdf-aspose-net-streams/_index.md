@@ -126,20 +126,20 @@ Ontdek andere functies van Aspose.PDF, zoals het samenvoegen van PDF's of het to
 
 ## FAQ-sectie
 
-1. **Wat is de beste manier om grote PDF-bestanden te verwerken?**
-   Gebruik streams om ze te verwerken zonder het hele bestand in het geheugen te laden.
+**Wat is de beste manier om grote PDF-bestanden te verwerken?**  
+Gebruik streams om ze te verwerken zonder het hele bestand in het geheugen te laden.
 
-2. **Kan ik niet-opeenvolgende pagina's extraheren?**
-   Ja, geef eventuele paginanummers op in de matrix die u wilt extraheren.
+**Kan ik niet-opeenvolgende pagina's extraheren?**  
+Ja, geef eventuele paginanummers op in de matrix die u wilt extraheren.
 
-3. **Is Aspose.PDF gratis te gebruiken?**
-   Er is een gratis proefversie beschikbaar. U kunt een licentie kopen voor volledige toegang.
+**Is Aspose.PDF gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar. U kunt een licentie kopen voor volledige toegang.
 
-4. **Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**
-   Gebruik try-catch-blokken om IOExceptions of andere potentiële fouten te beheren.
+**Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**  
+Gebruik try-catch-blokken om IOExceptions of andere potentiële fouten te beheren.
 
-5. **Wat is het verschil tussen tijdelijke en permanente vergunningen?**
-   Met een tijdelijke licentie kunt u de functies uitproberen, terwijl u met een gekochte licentie de software langdurig kunt gebruiken.
+**Wat is het verschil tussen tijdelijke en permanente vergunningen?**  
+Met een tijdelijke licentie kunt u de functies uitproberen, terwijl u met een gekochte licentie de software langdurig kunt gebruiken.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF voor .NET-documentatie](https://reference.aspose.com/pdf/net/)

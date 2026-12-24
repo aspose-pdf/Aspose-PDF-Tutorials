@@ -141,20 +141,20 @@ Experimentieren Sie mit erweiterten Funktionen wie dem Erstellen neuer Lesezeich
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche wie oben beschrieben.
+**Wie installiere ich Aspose.PDF für .NET?**  
+Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Benutzeroberfläche wie oben beschrieben.
 
-2. **Kann ich Lesezeichen ohne Lizenz aktualisieren?**
-   - Ja, die Verwendung einer temporären Lizenz bietet vollen Funktionszugriff zum Testen.
+**Kann ich Lesezeichen ohne Lizenz aktualisieren?**  
+Ja, die Verwendung einer temporären Lizenz bietet vollen Funktionszugriff zum Testen.
 
-3. **Welche Fehler treten häufig beim Aktualisieren von Lesezeichen auf?**
-   - Stellen Sie die korrekte Indizierung sicher und überprüfen Sie die Dateiberechtigungen während des Speichervorgangs.
+**Welche Fehler treten häufig beim Aktualisieren von Lesezeichen auf?**  
+Stellen Sie die korrekte Indizierung sicher und überprüfen Sie die Dateiberechtigungen während des Speichervorgangs.
 
-4. **Ist Aspose.PDF .NET mit allen Versionen von .NET Core kompatibel?**
-   - Es ist im Allgemeinen mit .NET 4.6.1 oder höher kompatibel, einschließlich .NET Core/5+.
+**Ist Aspose.PDF .NET mit allen Versionen von .NET Core kompatibel?**  
+Es ist im Allgemeinen mit .NET 4.6.1 oder höher kompatibel, einschließlich .NET Core/5+.
 
-5. **Wie kann ich große PDFs effizient verarbeiten?**
-   - Setzen Sie Speicherverwaltungspraktiken und Stapelverarbeitungstechniken ein.
+**Wie kann ich große PDFs effizient verarbeiten?**  
+Setzen Sie Speicherverwaltungspraktiken und Stapelverarbeitungstechniken ein.
 
 ## Ressourcen
 

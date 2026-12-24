@@ -162,16 +162,21 @@ Bây giờ bạn đã học cách sử dụng Aspose.PDF cho .NET để cập nh
 **Sẵn sàng đón nhận thử thách? Hãy thử áp dụng các kỹ thuật này và xem chúng có thể hợp lý hóa quy trình quản lý PDF của bạn như thế nào!**
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện cung cấp các chức năng toàn diện để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
-2. **Tôi có thể cập nhật chú thích mà không làm thay đổi giao diện của tài liệu gốc không?**
-   - Có, bạn có thể sửa đổi các thuộc tính chú thích một cách có chọn lọc mà không làm thay đổi giao diện chung của tài liệu.
-3. **Những loại chú thích nào có thể được cập nhật bằng Aspose.PDF?**
-   - Nhiều loại chú thích khác nhau như FreeTextAnnotation và HighlightAnnotation có thể được điều khiển theo chương trình.
-4. **Có thể sử dụng Aspose.PDF trong ứng dụng .NET đa nền tảng không?**
-   - Chắc chắn rồi! Aspose.PDF hỗ trợ .NET Core, cho phép sử dụng trên nhiều hệ điều hành khác nhau bao gồm Windows, macOS và Linux.
-5. **Tôi phải xử lý lỗi như thế nào khi cập nhật chú thích bằng Aspose.PDF?**
-   - Triển khai xử lý lỗi bằng cách phát hiện các ngoại lệ trong quá trình cập nhật chú thích để đảm bảo ứng dụng hoạt động mạnh mẽ.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện cung cấp các chức năng toàn diện để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
+
+**Tôi có thể cập nhật chú thích mà không làm thay đổi giao diện của tài liệu gốc không?**  
+Có, bạn có thể sửa đổi các thuộc tính chú thích một cách có chọn lọc mà không làm thay đổi giao diện chung của tài liệu.
+
+**Những loại chú thích nào có thể được cập nhật bằng Aspose.PDF?**  
+Nhiều loại chú thích khác nhau như FreeTextAnnotation và HighlightAnnotation có thể được điều khiển theo chương trình.
+
+**Có thể sử dụng Aspose.PDF trong ứng dụng .NET đa nền tảng không?**  
+Chắc chắn rồi! Aspose.PDF hỗ trợ .NET Core, cho phép sử dụng trên nhiều hệ điều hành khác nhau bao gồm Windows, macOS và Linux.
+
+**Tôi phải xử lý lỗi như thế nào khi cập nhật chú thích bằng Aspose.PDF?**  
+Triển khai xử lý lỗi bằng cách phát hiện các ngoại lệ trong quá trình cập nhật chú thích để đảm bảo ứng dụng hoạt động mạnh mẽ.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

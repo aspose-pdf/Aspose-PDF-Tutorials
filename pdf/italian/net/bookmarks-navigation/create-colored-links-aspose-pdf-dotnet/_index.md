@@ -153,16 +153,20 @@ Esplora altre funzionalità di Aspose.PDF o sperimenta diverse configurazioni pe
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF?**
-   - Una potente libreria per creare e manipolare file PDF nelle applicazioni .NET.
-2. **Come faccio a cambiare il colore di un link in un PDF?**
-   - Utilizzare il `Color` parametro nel `CreateApplicationLink` metodo per specificare il colore desiderato.
-3. **Posso aggiungere link a documenti esistenti?**
-   - Sì, usa `PdfContentEditor` per aprire e modificare un file PDF esistente.
-4. **Quali sono alcuni problemi comuni quando si utilizza Aspose.PDF?**
-   - Assicurati che tutte le dipendenze siano installate correttamente e controlla la presenza di errori di sintassi nel codice.
-5. **Come posso ottimizzare le prestazioni della mia applicazione di elaborazione PDF?**
-   - Gestire le risorse in modo efficiente, utilizzare operazioni batch ove possibile e scrivere codice pulito ed efficiente.
+**Che cos'è Aspose.PDF?**  
+Una potente libreria per creare e manipolare file PDF nelle applicazioni .NET.
+
+**Come faccio a cambiare il colore di un link in un PDF?**  
+Utilizzare il `Color` parametro nel `CreateApplicationLink` metodo per specificare il colore desiderato.
+
+**Posso aggiungere link a documenti esistenti?**  
+Sì, usa `PdfContentEditor` per aprire e modificare un file PDF esistente.
+
+**Quali sono alcuni problemi comuni quando si utilizza Aspose.PDF?**  
+Assicurati che tutte le dipendenze siano installate correttamente e controlla la presenza di errori di sintassi nel codice.
+
+**Come posso ottimizzare le prestazioni della mia applicazione di elaborazione PDF?**  
+Gestire le risorse in modo efficiente, utilizzare operazioni batch ove possibile e scrivere codice pulito ed efficiente.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -154,16 +154,21 @@ editor.Close();
 Du har bemästrat grunderna i att söka text och lägga till hyperlänkar i PDF-filer med Aspose.PDF för .NET. Dessa tekniker förbättrar ditt arbetsflöde genom att göra dokument mer interaktiva och information mer tillgänglig. För att utforska Aspose.PDFs funktioner ytterligare, fördjupa dig i dess [dokumentation](https://reference.aspose.com/pdf/net/) eller experimentera med ytterligare funktioner.
 
 ## FAQ-sektion
-1. **Vilka systemkrav finns för att använda Aspose.PDF?**
-   - Kräver .NET Core 3.1+ och kan användas i Windows-, Linux- eller macOS-miljöer.
-2. **Kan jag söka efter flera mönster samtidigt?**
-   - Ja, modifiera det reguljära uttrycket för att inkludera flera mönster separerade med logiska ELLER-operatorer (`|`).
-3. **Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**
-   - Överväg att bearbeta dokument i mindre delar och använd effektiva metoder för minneshantering.
-4. **Är det möjligt att lägga till andra typer av anteckningar förutom hyperlänkar?**
-   - Absolut, Aspose.PDF stöder olika anteckningstyper som textanteckningar, markeringar och mer.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose-forum](https://forum.aspose.com/c/pdf/10) för stöd i samhället eller kontakta deras [dokumentation](https://reference.aspose.com/pdf/net/) för detaljerad vägledning.
+
+**Vilka systemkrav finns för att använda Aspose.PDF?**  
+Kräver .NET Core 3.1+ och kan användas i Windows-, Linux- eller macOS-miljöer.
+
+**Kan jag söka efter flera mönster samtidigt?**  
+Ja, modifiera det reguljära uttrycket för att inkludera flera mönster separerade med logiska ELLER-operatorer (`|`).
+
+**Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**  
+Överväg att bearbeta dokument i mindre delar och använd effektiva metoder för minneshantering.
+
+**Är det möjligt att lägga till andra typer av anteckningar förutom hyperlänkar?**  
+Absolut, Aspose.PDF stöder olika anteckningstyper som textanteckningar, markeringar och mer.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose-forum](https://forum.aspose.com/c/pdf/10) för stöd i samhället eller kontakta deras [dokumentation](https://reference.aspose.com/pdf/net/) för detaljerad vägledning.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

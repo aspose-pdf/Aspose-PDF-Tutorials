@@ -160,20 +160,20 @@ In diesem Leitfaden haben Sie gelernt, wie Sie Ihre PDF-Dokumente mit Aspose.PDF
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Verwenden Sie NuGet Package Manager, CLI oder laden Sie direkt von [Asposes Download-Seite](https://releases.aspose.com/pdf/net/).
+**Wie installiere ich Aspose.PDF für .NET?**  
+Verwenden Sie NuGet Package Manager, CLI oder laden Sie direkt von [Asposes Download-Seite](https://releases.aspose.com/pdf/net/).
 
-2. **Kann ich mit Aspose.PDF Links zu externen URLs hinzufügen?**
-   - Ja, konfigurieren Sie die `LaunchAction` mit einer URL anstelle eines Dokumentpfads.
+**Kann ich mit Aspose.PDF Links zu externen URLs hinzufügen?**  
+Ja, konfigurieren Sie die `LaunchAction` mit einer URL anstelle eines Dokumentpfads.
 
-3. **Was ist, wenn mein Link im PDF-Viewer nicht anklickbar ist?**
-   - Stellen Sie sicher, dass Ihr Viewer interaktive Funktionen unterstützt und dass die Anmerkung richtig konfiguriert ist.
+**Was ist, wenn mein Link im PDF-Viewer nicht anklickbar ist?**  
+Stellen Sie sicher, dass Ihr Viewer interaktive Funktionen unterstützt und dass die Anmerkung richtig konfiguriert ist.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Links, die ich zu einer PDF-Datei hinzufügen kann?**
-   - Die Leistung kann je nach Systemressourcen variieren. Testen Sie bei Bedarf mit einer großen Anzahl von Links.
+**Gibt es eine Begrenzung für die Anzahl der Links, die ich zu einer PDF-Datei hinzufügen kann?**  
+Die Leistung kann je nach Systemressourcen variieren. Testen Sie bei Bedarf mit einer großen Anzahl von Links.
 
-5. **Wie handhabe ich die Lizenzierung für Aspose.PDF?**
-   - Befolgen Sie die Schritte im Abschnitt „Lizenzerwerb“ für temporäre oder Volllizenzen.
+**Wie handhabe ich die Lizenzierung für Aspose.PDF?**  
+Befolgen Sie die Schritte im Abschnitt „Lizenzerwerb“ für temporäre oder Volllizenzen.
 
 ## Ressourcen
 

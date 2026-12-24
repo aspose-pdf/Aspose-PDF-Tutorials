@@ -190,20 +190,20 @@ Készen állsz arra, hogy továbbfejlesszd a képességeidet? Kísérletezz kül
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF elsődleges felhasználási módja .NET-en?**
-   - Lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak PDF fájlokat .NET alkalmazásokon belül.
-   
-2. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, elérhető egy ingyenes próbaverzió korlátozott funkciókkal. Ideiglenes licencet is kérhet.
+**Mi az Aspose.PDF elsődleges felhasználási módja .NET-en?**  
+Lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak PDF fájlokat .NET alkalmazásokon belül.
 
-3. **Hogyan tudok egyszerre több mezőt eltávolítani?**
-   - Hívás `RemoveField` metódust iteratívan alkalmazza minden egyes törölni kívánt mezőre.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, elérhető egy ingyenes próbaverzió korlátozott funkciókkal. Ideiglenes licencet is kérhet.
 
-4. **Mi van, ha hibákba ütközöm PDF-ek kötése vagy mentése közben?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és ellenőrizze a rendszer jogosultságait. Hibaelhárítási tippekért tekintse meg az Aspose dokumentációját.
+**Hogyan tudok egyszerre több mezőt eltávolítani?**  
+Hívás `RemoveField` metódust iteratívan alkalmazza minden egyes törölni kívánt mezőre.
 
-5. **Az Aspose.PDF hatékonyan tudja kezelni a nagy fájlokat?**
-   - Igen, nagyméretű dokumentumok kezelésére van optimalizálva, de mindig figyelje a teljesítményt és az erőforrás-felhasználást.
+**Mi van, ha hibákba ütközöm PDF-ek kötése vagy mentése közben?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és ellenőrizze a rendszer jogosultságait. Hibaelhárítási tippekért tekintse meg az Aspose dokumentációját.
+
+**Az Aspose.PDF hatékonyan tudja kezelni a nagy fájlokat?**  
+Igen, nagyméretű dokumentumok kezelésére van optimalizálva, de mindig figyelje a teljesítményt és az erőforrás-felhasználást.
 
 ## Erőforrás
 

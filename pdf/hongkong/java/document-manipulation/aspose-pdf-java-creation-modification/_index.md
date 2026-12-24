@@ -162,16 +162,21 @@ Aspose.PDF 允許您使用最少的程式碼建立新的 PDF。方法如下：
 準備好深入了解嗎？訪問 [Aspose 文檔](https://reference.aspose.com/pdf/java/) 獲得更多高級功能並立即開始轉變您的 PDF 處理能力！
 
 ## 常見問題部分
-1. **如何有效地處理大型文件？** 
-   將任務分解為更小、更易於管理的操作並分塊處理。
-2. **我可以自訂頁面佈局嗎？**
-   是的，Aspose.PDF 提供了廣泛的佈局自訂選項。
-3. **如果我的 PDF 包含敏感資訊怎麼辦？**
-   考慮使用 Aspose.PDF 提供的加密功能來保護您的文件。
-4. **有沒有辦法使用 Aspose.PDF 自動執行重複性任務？**
-   使用批次和腳本功能自動化工作流程。
-5. **如何解決許可問題？**
-   確保您已正確設定許可證；參考 [Aspose 臨時許可證指南](https://purchase。aspose.com/temporary-license/).
+
+**如何有效地處理大型文件？**  
+將任務分解為更小、更易於管理的操作並分塊處理。
+
+**我可以自訂頁面佈局嗎？**  
+是的，Aspose.PDF 提供了廣泛的佈局自訂選項。
+
+**如果我的 PDF 包含敏感資訊怎麼辦？**  
+考慮使用 Aspose.PDF 提供的加密功能來保護您的文件。
+
+**有沒有辦法使用 Aspose.PDF 自動執行重複性任務？**  
+使用批次和腳本功能自動化工作流程。
+
+**如何解決許可問題？**  
+確保您已正確設定許可證；參考 [Aspose 臨時許可證指南](https://purchase。aspose.com/temporary-license/).
 
 ## 資源
 - **文件**：了解更多信息 [Aspose.PDF文檔](https://reference.aspose.com/pdf/java/)

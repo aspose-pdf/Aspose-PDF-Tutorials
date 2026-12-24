@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 Aspose.PDF for .NET을 사용하여 PDF를 최적화하는 것은 웹 성능을 크게 향상시키는 간단한 과정입니다. 이 가이드를 따르면 모든 플랫폼에서 PDF 파일을 간결하고 빠르게 로드할 수 있습니다. Aspose.PDF의 기능을 더 자세히 알아보려면 방대한 문서를 살펴보거나 다른 기능을 시험해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.PDF란 무엇인가요?**
-   Aspose.PDF는 .NET 애플리케이션에서 PDF 파일을 만들고, 편집하고, 조작하기 위한 강력한 라이브러리입니다.
-2. **Aspose.PDF를 Windows와 Linux 환경 모두에서 사용할 수 있나요?**
-   네, Aspose.PDF는 .NET Core를 사용한 크로스 플랫폼 개발을 지원합니다.
-3. **라이센스 비용은 얼마인가요?**
-   가격은 사용 요구 사항에 따라 다릅니다. 확인하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 자세한 내용은.
-4. **구매하기 전에 Aspose.PDF를 테스트해 볼 수 있는 방법이 있나요?**
-   30일 무료 체험판을 이용하면 평가 기간 동안 모든 기능을 사용할 수 있습니다.
-5. **Aspose.PDF를 클라우드 서비스와 통합할 수 있나요?**
-   네, Aspose는 다양한 클라우드 플랫폼과 원활하게 연동되어 향상된 문서 관리를 제공하는 API를 제공합니다.
+
+**Aspose.PDF란 무엇인가요?**  
+Aspose.PDF는 .NET 애플리케이션에서 PDF 파일을 만들고, 편집하고, 조작하기 위한 강력한 라이브러리입니다.
+
+**Aspose.PDF를 Windows와 Linux 환경 모두에서 사용할 수 있나요?**  
+네, Aspose.PDF는 .NET Core를 사용한 크로스 플랫폼 개발을 지원합니다.
+
+**라이센스 비용은 얼마인가요?**  
+가격은 사용 요구 사항에 따라 다릅니다. 확인하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 자세한 내용은.
+
+**구매하기 전에 Aspose.PDF를 테스트해 볼 수 있는 방법이 있나요?**  
+30일 무료 체험판을 이용하면 평가 기간 동안 모든 기능을 사용할 수 있습니다.
+
+**Aspose.PDF를 클라우드 서비스와 통합할 수 있나요?**  
+네, Aspose는 다양한 클라우드 플랫폼과 원활하게 연동되어 향상된 문서 관리를 제공하는 API를 제공합니다.
 
 ## 자원
 - [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/)

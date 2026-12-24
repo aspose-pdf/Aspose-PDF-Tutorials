@@ -156,20 +156,21 @@ Agora você domina os conceitos básicos de renderização de scripts LaTeX em P
 **Chamada para ação:** Experimente implementar esta solução no seu próximo projeto! Explore a documentação do Aspose.PDF para técnicas mais avançadas: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Seção de perguntas frequentes (H2)
-1. **Como posso personalizar a renderização do LaTeX em PDFs?**
-   - Use diferentes opções de configuração fornecidas por `TeXFragment` para ajustar a aparência e o comportamento dos seus scripts renderizados.
 
-2. **Existe um limite no tamanho do script LaTeX que pode ser renderizado?**
-   - Embora o Aspose.PDF tenha sido projetado para eficiência, documentos excessivamente grandes podem exigir otimização em termos de uso de memória.
+**Como posso personalizar a renderização do LaTeX em PDFs?**  
+Use diferentes opções de configuração fornecidas por `TeXFragment` para ajustar a aparência e o comportamento dos seus scripts renderizados.
 
-3. **Posso renderizar vários scripts LaTeX em um único documento PDF?**
-   - Sim, adicione vários `TeXFragment` instâncias para páginas diferentes ou iguais, conforme necessário.
+**Existe um limite no tamanho do script LaTeX que pode ser renderizado?**  
+Embora o Aspose.PDF tenha sido projetado para eficiência, documentos excessivamente grandes podem exigir otimização em termos de uso de memória.
 
-4. **O que devo fazer se meu script LaTeX não estiver sendo renderizado corretamente?**
-   - Verifique se há comandos ou pacotes LaTeX não suportados e consulte a documentação do Aspose.PDF para obter notas de compatibilidade.
+**Posso renderizar vários scripts LaTeX em um único documento PDF?**  
+Sim, adicione vários `TeXFragment` instâncias para páginas diferentes ou iguais, conforme necessário.
 
-5. **Posso integrar esta solução com outras linguagens de programação ou frameworks?**
-   - Embora este tutorial se concentre no .NET, o Aspose.PDF oferece funcionalidade semelhante em Java, C++ e outros ambientes.
+**O que devo fazer se meu script LaTeX não estiver sendo renderizado corretamente?**  
+Verifique se há comandos ou pacotes LaTeX não suportados e consulte a documentação do Aspose.PDF para obter notas de compatibilidade.
+
+**Posso integrar esta solução com outras linguagens de programação ou frameworks?**  
+Embora este tutorial se concentre no .NET, o Aspose.PDF oferece funcionalidade semelhante em Java, C++ e outros ambientes.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

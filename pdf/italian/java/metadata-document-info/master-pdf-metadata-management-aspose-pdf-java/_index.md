@@ -164,20 +164,20 @@ Pronti a provarlo? Implementate la soluzione nei vostri progetti e scoprite come
 
 ## Sezione FAQ
 
-1. **Come gestisco gli errori durante la manipolazione dei metadati PDF?**
-   - Per gestire le eccezioni in modo efficiente, inserisci sempre le tue operazioni in blocchi try-catch.
+**Come gestisco gli errori durante la manipolazione dei metadati PDF?**  
+Per gestire le eccezioni in modo efficiente, inserisci sempre le tue operazioni in blocchi try-catch.
 
-2. **Posso modificare i metadati di più PDF contemporaneamente?**
-   - Sì, esegui un'iterazione su una raccolta di file e applica la stessa logica di metadati a ciascuno di essi.
+**Posso modificare i metadati di più PDF contemporaneamente?**  
+Sì, esegui un'iterazione su una raccolta di file e applica la stessa logica di metadati a ciascuno di essi.
 
-3. **È possibile aggiungere metadati basati sulle immagini (ad esempio EXIF)?**
-   - Aspose.PDF si concentra sui metadati basati su testo; si consiglia di utilizzare Aspose.Imaging per i dati EXIF.
+**È possibile aggiungere metadati basati sulle immagini (ad esempio EXIF)?**  
+Aspose.PDF si concentra sui metadati basati su testo; si consiglia di utilizzare Aspose.Imaging per i dati EXIF.
 
-4. **Quali namespace sono disponibili per impostazione predefinita?**
-   - Gli spazi dei nomi comuni includono Dublin Core, XMP Basic e altri definiti negli standard PDF.
+**Quali namespace sono disponibili per impostazione predefinita?**  
+Gli spazi dei nomi comuni includono Dublin Core, XMP Basic e altri definiti negli standard PDF.
 
-5. **Come posso garantire che le modifiche ai miei metadati siano conformi agli standard del settore?**
-   - Fare riferimento alla documentazione ufficiale sugli spazi dei nomi e sulle proprietà supportati.
+**Come posso garantire che le modifiche ai miei metadati siano conformi agli standard del settore?**  
+Fare riferimento alla documentazione ufficiale sugli spazi dei nomi e sulle proprietà supportati.
 
 ## Risorse
 

@@ -105,16 +105,21 @@ Anda telah menguasai cara mengonversi gambar CGM ke PDF menggunakan Aspose.PDF u
 Siap untuk mulai mengonversi? Terapkan langkah-langkah ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu berkas CGM?**
-   - Metafile Grafik Komputer yang digunakan untuk menyimpan data grafik vektor.
-2. **Bisakah saya mengonversi format gambar lain menggunakan Aspose.PDF?**
-   - Ya, Aspose.PDF mendukung banyak format seperti TIFF, PNG, dan banyak lagi.
-3. **Bagaimana cara menangani berkas besar secara efisien?**
-   - Gunakan praktik hemat memori dan pemrosesan batch jika memungkinkan.
-4. **Bagaimana jika lisensi saya kedaluwarsa saat digunakan?**
-   - Pastikan Anda memperbarui atau memperpanjang lisensi Anda untuk menghindari gangguan layanan.
-5. **Apakah Aspose.PDF gratis untuk penggunaan komersial?**
-   - Versi uji coba tersedia, tetapi lisensi berbayar diperlukan untuk penggunaan komersial penuh.
+
+**Apa itu berkas CGM?**  
+Metafile Grafik Komputer yang digunakan untuk menyimpan data grafik vektor.
+
+**Bisakah saya mengonversi format gambar lain menggunakan Aspose.PDF?**  
+Ya, Aspose.PDF mendukung banyak format seperti TIFF, PNG, dan banyak lagi.
+
+**Bagaimana cara menangani berkas besar secara efisien?**  
+Gunakan praktik hemat memori dan pemrosesan batch jika memungkinkan.
+
+**Bagaimana jika lisensi saya kedaluwarsa saat digunakan?**  
+Pastikan Anda memperbarui atau memperpanjang lisensi Anda untuk menghindari gangguan layanan.
+
+**Apakah Aspose.PDF gratis untuk penggunaan komersial?**  
+Versi uji coba tersedia, tetapi lisensi berbayar diperlukan untuk penggunaan komersial penuh.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

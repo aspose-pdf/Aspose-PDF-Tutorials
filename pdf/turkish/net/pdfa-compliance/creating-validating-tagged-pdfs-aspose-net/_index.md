@@ -153,16 +153,21 @@ Aspose.PDF for .NET kullanarak etiketli PDF belgelerinin nasıl oluşturulacağ�
 Aspose.PDF'in gelişmiş özelliklerini keşfedin veya bu işlevleri daha büyük uygulamalara entegre edin.
 
 ## SSS Bölümü
-1. **Etiketli PDF nedir?**
-   - Etiketli bir PDF, ekran okuyucular gibi erişilebilirlik araçlarına yardımcı olmak için yapıyı ve öğeleri tanımlayan meta verileri içerir.
-2. **PDF'lerimin erişilebilir olduğundan nasıl emin olabilirim?**
-   - Etiketlerle yapılandırılmış belgeler oluşturmak ve PDF/UA standartlarını kullanarak uyumluluklarını doğrulamak için Aspose.PDF'yi kullanın.
-3. **Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**
-   - Evet, ancak büyük dosyaları işlerken her zaman bellek yönetimi uygulamalarını göz önünde bulundurun.
-4. **Belgem doğrulama sonrasında uyumlu değilse ne olur?**
-   - Doğrulama sırasında oluşturulan günlük dosyasını inceleyerek uyumsuz öğeleri belirleyin ve belgenizi buna göre ayarlayın.
-5. **Aspose.PDF'de İngilizce dışındaki diller için destek var mı?**
-   - Evet, çeşitli dil niteliklerini kullanarak ayarlayın `SetLanguage` Uluslararası erişilebilirlik standartlarını destekleyen bir yöntem.
+
+**Etiketli PDF nedir?**  
+Etiketli bir PDF, ekran okuyucular gibi erişilebilirlik araçlarına yardımcı olmak için yapıyı ve öğeleri tanımlayan meta verileri içerir.
+
+**PDF'lerimin erişilebilir olduğundan nasıl emin olabilirim?**  
+Etiketlerle yapılandırılmış belgeler oluşturmak ve PDF/UA standartlarını kullanarak uyumluluklarını doğrulamak için Aspose.PDF'yi kullanın.
+
+**Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**  
+Evet, ancak büyük dosyaları işlerken her zaman bellek yönetimi uygulamalarını göz önünde bulundurun.
+
+**Belgem doğrulama sonrasında uyumlu değilse ne olur?**  
+Doğrulama sırasında oluşturulan günlük dosyasını inceleyerek uyumsuz öğeleri belirleyin ve belgenizi buna göre ayarlayın.
+
+**Aspose.PDF'de İngilizce dışındaki diller için destek var mı?**  
+Evet, çeşitli dil niteliklerini kullanarak ayarlayın `SetLanguage` Uluslararası erişilebilirlik standartlarını destekleyen bir yöntem.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

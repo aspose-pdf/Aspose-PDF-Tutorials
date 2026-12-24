@@ -151,16 +151,21 @@ Du har nu utforskat hur du implementerar Aspose.PDF .NET för att kontrollera st
 Ta dessa steg vidare genom att utforska ytterligare funktioner i Aspose.PDF-biblioteket, såsom PDF-konvertering och redigeringsmöjligheter, för att fullt utnyttja dess potential.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF .NET?**
-   - Det är ett omfattande bibliotek för att hantera och manipulera PDF-filer i .NET-applikationer.
-2. **Hur hanterar jag undantag för utskriftsjobb?**
-   - Använd `PrintStatus` egendom av `PdfViewer` för att kontrollera och hantera eventuella fel under utskrift.
-3. **Kan jag använda Aspose.PDF med olika programmeringsspråk?**
-   - Ja, den stöder flera plattformar inklusive Java, C++ och Python.
-4. **Vilka är fördelarna med att använda personifiering i tryck?**
-   - Personifiering gör att uppgifter kan köras under specifika användarbehörigheter, vilket förbättrar säkerheten.
-5. **Hur kan jag optimera prestandan när jag arbetar med Aspose.PDF?**
-   - Hantera minnesanvändningen effektivt genom att kassera objekt efter användning och överväg asynkrona operationer för stora filer.
+
+**Vad är Aspose.PDF .NET?**  
+Det är ett omfattande bibliotek för att hantera och manipulera PDF-filer i .NET-applikationer.
+
+**Hur hanterar jag undantag för utskriftsjobb?**  
+Använd `PrintStatus` egendom av `PdfViewer` för att kontrollera och hantera eventuella fel under utskrift.
+
+**Kan jag använda Aspose.PDF med olika programmeringsspråk?**  
+Ja, den stöder flera plattformar inklusive Java, C++ och Python.
+
+**Vilka är fördelarna med att använda personifiering i tryck?**  
+Personifiering gör att uppgifter kan köras under specifika användarbehörigheter, vilket förbättrar säkerheten.
+
+**Hur kan jag optimera prestandan när jag arbetar med Aspose.PDF?**  
+Hantera minnesanvändningen effektivt genom att kassera objekt efter användning och överväg asynkrona operationer för stora filer.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

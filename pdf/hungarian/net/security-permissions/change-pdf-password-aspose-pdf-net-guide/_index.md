@@ -155,20 +155,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Mi a PDF-jelszavak megváltoztatásának fő célja?**
-   - A dokumentumok biztonságának fokozása és a hozzáférés szabályozása.
+**Mi a PDF-jelszavak megváltoztatásának fő célja?**  
+A dokumentumok biztonságának fokozása és a hozzáférés szabályozása.
 
-2. **Meg lehet változtatni egyszerre a felhasználói és a tulajdonos jelszavát?**
-   - Igen, mindkettőt frissítheted a következővel: `ChangePasswords` módszer.
+**Meg lehet változtatni egyszerre a felhasználói és a tulajdonos jelszavát?**  
+Igen, mindkettőt frissítheted a következővel: `ChangePasswords` módszer.
 
-3. **Hogyan kezeljem a helytelen jelszóval kapcsolatos hibákat?**
-   - Ellenőrizze duplán a PDF fájl megnyitásához használt jelenlegi tulajdonosjelszót.
+**Hogyan kezeljem a helytelen jelszóval kapcsolatos hibákat?**  
+Ellenőrizze duplán a PDF fájl megnyitásához használt jelenlegi tulajdonosjelszót.
 
-4. **Mi van, ha az alkalmazásomnak egyszerre sok PDF-et kell feldolgoznia?**
-   - Fontolja meg a kötegelt feldolgozás bevezetését és az erőforrás-gazdálkodás optimalizálását.
+**Mi van, ha az alkalmazásomnak egyszerre sok PDF-et kell feldolgoznia?**  
+Fontolja meg a kötegelt feldolgozás bevezetését és az erőforrás-gazdálkodás optimalizálását.
 
-5. **Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) vagy a támogatói fórumukon részletes útmutatókért és közösségi támogatásért.
+**Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) vagy a támogatói fórumukon részletes útmutatókért és közösségi támogatásért.
 
 ## Erőforrás
 

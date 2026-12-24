@@ -160,16 +160,21 @@ PDF 编辑有许多应用：
 准备好开始了吗？探索更多资源，尝试运用你所学到的知识！
 
 ## 常见问题解答部分
-1. **Redaction Annotation 和 PdfAnnotationEditor 有什么区别？**
-   - Redaction Annotation 提供详细的定制，而 PdfAnnotationEditor 提供直接的编辑方法。
-2. **我可以免费使用 Aspose.PDF 吗？**
-   - 是的，有免费试用许可证可供评估。
-3. **如何使用 Aspose.PDF 处理大型 PDF？**
-   - 使用流和批处理来有效地管理内存使用情况。
-4. **PDF 中的编辑是永久的吗？**
-   - 是的，一旦应用，该信息将从文档内容中永久删除。
-5. **我可以在一页上应用多个修订吗？**
-   - 当然！您可以根据需要定义和添加任意数量的屏蔽注释。
+
+**Redaction Annotation 和 PdfAnnotationEditor 有什么区别？**  
+Redaction Annotation 提供详细的定制，而 PdfAnnotationEditor 提供直接的编辑方法。
+
+**我可以免费使用 Aspose.PDF 吗？**  
+是的，有免费试用许可证可供评估。
+
+**如何使用 Aspose.PDF 处理大型 PDF？**  
+使用流和批处理来有效地管理内存使用情况。
+
+**PDF 中的编辑是永久的吗？**  
+是的，一旦应用，该信息将从文档内容中永久删除。
+
+**我可以在一页上应用多个修订吗？**  
+当然！您可以根据需要定义和添加任意数量的屏蔽注释。
 
 ## 资源
 - [Aspose.PDF Java 文档](https://reference.aspose.com/pdf/java/)

@@ -132,20 +132,20 @@ Eksperymentuj z innymi funkcjami oferowanymi przez Aspose.PDF, aby zwiększyć m
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać zamiany czcionek w przetwarzaniu wsadowym?**
-   - Użyj pętli do przetworzenia wielu dokumentów, stosując tę samą logikę obsługi zdarzeń dla każdego pliku.
+**Jak obsługiwać zamiany czcionek w przetwarzaniu wsadowym?**  
+Użyj pętli do przetworzenia wielu dokumentów, stosując tę samą logikę obsługi zdarzeń dla każdego pliku.
 
-2. **Czy mogę dostosować, które czcionki mają zostać zastąpione?**
-   - Tak, zaimplementuj dodatkowe sprawdzenia w ramach obsługi zdarzeń, aby określić kryteria substytucji.
+**Czy mogę dostosować, które czcionki mają zostać zastąpione?**  
+Tak, zaimplementuj dodatkowe sprawdzenia w ramach obsługi zdarzeń, aby określić kryteria substytucji.
 
-3. **Co zrobić, jeśli zamiana czcionek nie działa zgodnie z oczekiwaniami?**
-   - Upewnij się, że Aspose.PDF jest prawidłowo zainstalowany i odwołuje się do niego Twój projekt.
+**Co zrobić, jeśli zamiana czcionek nie działa zgodnie z oczekiwaniami?**  
+Upewnij się, że Aspose.PDF jest prawidłowo zainstalowany i odwołuje się do niego Twój projekt.
 
-4. **Jak podmiana czcionek wpływa na wygląd dokumentu?**
-   - Zamienne czcionki mogą nieznacznie zmienić układ wizualny, dlatego wybieraj zamienniki ostrożnie.
+**Jak podmiana czcionek wpływa na wygląd dokumentu?**  
+Zamienne czcionki mogą nieznacznie zmienić układ wizualny, dlatego wybieraj zamienniki ostrożnie.
 
-5. **Czy istnieje możliwość cofnięcia dokonanych zamian?**
-   - W programie Aspose.PDF zamiany czcionek są nieodwracalne; planuj zmiany odpowiednio wcześniej i rejestruj je, aby móc się do nich odwołać.
+**Czy istnieje możliwość cofnięcia dokonanych zamian?**  
+W programie Aspose.PDF zamiany czcionek są nieodwracalne; planuj zmiany odpowiednio wcześniej i rejestruj je, aby móc się do nich odwołać.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

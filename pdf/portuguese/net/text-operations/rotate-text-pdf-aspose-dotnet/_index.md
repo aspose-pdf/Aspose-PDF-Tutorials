@@ -177,16 +177,21 @@ Seguindo este guia, você aprendeu a criar e manipular texto rotacionado em um d
 - Considere automatizar os processos de geração de PDF em seus aplicativos para ganhos de eficiência.
 
 ## Seção de perguntas frequentes
-1. **Posso girar o texto em qualquer ângulo?**
-   - Sim, o `Rotation` propriedade suporta uma ampla variedade de ângulos para atender às suas necessidades.
-2. **Como altero o tamanho da fonte dinamicamente?**
-   - Ajuste o `FontSize` atributo dentro do `TextState` objeto para cada fragmento de texto.
-3. **E se meu texto girado se sobrepuser a outros elementos?**
-   - Experimente diferentes posições iniciais ou ajuste o layout da página para evitar sobreposições.
-4. **Existe uma maneira de salvar PDFs em lote?**
-   - Embora o Aspose.PDF não ofereça suporte nativo para salvar em lote, você pode percorrer vários documentos e aplicar o mesmo processo programaticamente.
-5. **Como lidar com o licenciamento para uso comercial?**
-   - Para projetos comerciais, adquira uma licença ou entre em contato com a Aspose para obter mais detalhes sobre soluções empresariais.
+
+**Posso girar o texto em qualquer ângulo?**  
+Sim, o `Rotation` propriedade suporta uma ampla variedade de ângulos para atender às suas necessidades.
+
+**Como altero o tamanho da fonte dinamicamente?**  
+Ajuste o `FontSize` atributo dentro do `TextState` objeto para cada fragmento de texto.
+
+**E se meu texto girado se sobrepuser a outros elementos?**  
+Experimente diferentes posições iniciais ou ajuste o layout da página para evitar sobreposições.
+
+**Existe uma maneira de salvar PDFs em lote?**  
+Embora o Aspose.PDF não ofereça suporte nativo para salvar em lote, você pode percorrer vários documentos e aplicar o mesmo processo programaticamente.
+
+**Como lidar com o licenciamento para uso comercial?**  
+Para projetos comerciais, adquira uma licença ou entre em contato com a Aspose para obter mais detalhes sobre soluções empresariais.
 
 ## Recursos
 - **Documentação:** [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

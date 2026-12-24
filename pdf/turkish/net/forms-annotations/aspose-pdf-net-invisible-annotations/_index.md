@@ -146,20 +146,20 @@ Bu kavramları projelerinize uygulayarak iş akışınızı nasıl iyileştirebi
 
 ## SSS Bölümü
 
-1. **Görünmez açıklama nedir?**
-   - Görünmez açıklama, belgeyi görüntülerken görünmeyen ancak programlama yoluyla veya yazdırma gibi belirli işlemler sırasında kullanılabilen bilgileri PDF'e yerleştirmenize olanak tanır.
+**Görünmez açıklama nedir?**  
+Görünmez açıklama, belgeyi görüntülerken görünmeyen ancak programlama yoluyla veya yazdırma gibi belirli işlemler sırasında kullanılabilen bilgileri PDF'e yerleştirmenize olanak tanır.
 
-2. **Görünmeyen bir açıklamanın yazı tipi boyutunu değiştirebilir miyim?**
-   - Evet, bunu şu şekilde ayarlayın: `DefaultAppearance` Açıklama nesnesi oluşturulurken parametre.
+**Görünmeyen bir açıklamanın yazı tipi boyutunu değiştirebilir miyim?**  
+Evet, bunu şu şekilde ayarlayın: `DefaultAppearance` Açıklama nesnesi oluşturulurken parametre.
 
-3. **Açıklamalarımın yalnızca yazdırılmasını ve ekranda görüntülenmemesini nasıl sağlarım?**
-   - Kullanın `AnnotationFlags.NoView | AnnotationFlags.Print` Açıklama bayrakları ayarlarınızdaki kombinasyonu kullanın.
+**Açıklamalarımın yalnızca yazdırılmasını ve ekranda görüntülenmemesini nasıl sağlarım?**  
+Kullanın `AnnotationFlags.NoView | AnnotationFlags.Print` Açıklama bayrakları ayarlarınızdaki kombinasyonu kullanın.
 
-4. **Aspose.PDF ticari projelerde ücretsiz olarak kullanılabilir mi?**
-   - Ücretsiz deneme sürümü mevcut ancak sınırlama olmaksızın tam ticari kullanım için lisans satın alınması gerekiyor.
+**Aspose.PDF ticari projelerde ücretsiz olarak kullanılabilir mi?**  
+Ücretsiz deneme sürümü mevcut ancak sınırlama olmaksızın tam ticari kullanım için lisans satın alınması gerekiyor.
 
-5. **Açıklamalarım düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**
-   - Aspose.PDF'nin en son sürümünü kullandığınızdan emin olun ve kaydetmeden önce belge yollarınızın doğru şekilde ayarlandığından emin olun.
+**Açıklamalarım düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**  
+Aspose.PDF'nin en son sürümünü kullandığınızdan emin olun ve kaydetmeden önce belge yollarınızın doğru şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 

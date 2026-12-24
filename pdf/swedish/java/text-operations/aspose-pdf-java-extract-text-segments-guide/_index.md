@@ -182,17 +182,17 @@ Försök att implementera den här lösningen i ett av dina projekt! Om du har f
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för Java?**  
-   Aspose.PDF för Java är ett bibliotek som låter utvecklare skapa, modifiera och extrahera information från PDF-dokument programmatiskt.
+**Vad är Aspose.PDF för Java?**  
+Aspose.PDF för Java är ett bibliotek som låter utvecklare skapa, modifiera och extrahera information från PDF-dokument programmatiskt.
 
-2. **Hur konfigurerar jag Aspose.PDF i mitt projekt?**  
-   Inkludera det som ett Maven- eller Gradle-beroende och se till att du har rätt licens om det behövs.
+**Hur konfigurerar jag Aspose.PDF i mitt projekt?**  
+Inkludera det som ett Maven- eller Gradle-beroende och se till att du har rätt licens om det behövs.
 
-3. **Kan jag använda Aspose.PDF för kommersiella projekt?**  
-   Ja, men se till att skaffa en korrekt licens från [Aspose](https://purchase.aspose.com/buy).
+**Kan jag använda Aspose.PDF för kommersiella projekt?**  
+Ja, men se till att skaffa en korrekt licens från [Aspose](https://purchase.aspose.com/buy).
 
-4. **Vilka är några vanliga problem när man extraherar text från PDF-filer?**  
-   Vanliga problem inkluderar felaktiga filsökvägar och saknade beroenden.
+**Vilka är några vanliga problem när man extraherar text från PDF-filer?**  
+Vanliga problem inkluderar felaktiga filsökvägar och saknade beroenden.
 
-5. **Hur kan jag förbättra prestandan för mitt PDF-bearbetningsprogram?**  
-   Optimera minnesanvändningen, bearbeta i batchar och överväg asynkrona operationer om tillämpligt.
+**Hur kan jag förbättra prestandan för mitt PDF-bearbetningsprogram?**  
+Optimera minnesanvändningen, bearbeta i batchar och överväg asynkrona operationer om tillämpligt.

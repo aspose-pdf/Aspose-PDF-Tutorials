@@ -116,16 +116,21 @@ Anda kini telah mempelajari cara memperbarui dimensi halaman PDF menggunakan Asp
 **Langkah Berikutnya:** Pertimbangkan untuk menjelajahi fitur Aspose.PDF yang lebih canggih, seperti menggabungkan dokumen atau menambahkan tanda air, untuk menyempurnakan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Berapa ukuran halaman A4 dalam poin?**
-   - Dimensi A4 adalah 842,4 x 597,6 poin (lebar x tinggi).
-2. **Bisakah saya memperbarui beberapa halaman sekaligus dengan Aspose.PDF?**
-   - Ya, ulangi lagi `PageCollection` untuk mengubah beberapa halaman.
-3. **Bagaimana cara menangani berkas PDF besar secara efisien di .NET?**
-   - Gunakan teknik hemat memori dan pemrosesan batch.
-4. **Apa yang harus saya lakukan jika lisensi saya akan segera kedaluwarsa?**
-   - Perbarui lisensi Aspose.PDF Anda untuk terus menggunakan fitur lengkap tanpa batasan.
-5. **Bisakah metode ini digunakan untuk ukuran non-A4?**
-   - Tentu saja, sesuaikan `SetPageSize` parameter yang diperlukan untuk dimensi yang berbeda.
+
+**Berapa ukuran halaman A4 dalam poin?**  
+Dimensi A4 adalah 842,4 x 597,6 poin (lebar x tinggi).
+
+**Bisakah saya memperbarui beberapa halaman sekaligus dengan Aspose.PDF?**  
+Ya, ulangi lagi `PageCollection` untuk mengubah beberapa halaman.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien di .NET?**  
+Gunakan teknik hemat memori dan pemrosesan batch.
+
+**Apa yang harus saya lakukan jika lisensi saya akan segera kedaluwarsa?**  
+Perbarui lisensi Aspose.PDF Anda untuk terus menggunakan fitur lengkap tanpa batasan.
+
+**Bisakah metode ini digunakan untuk ukuran non-A4?**  
+Tentu saja, sesuaikan `SetPageSize` parameter yang diperlukan untuk dimensi yang berbeda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

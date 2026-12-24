@@ -148,16 +148,21 @@ Przyjrzeliśmy się, jak skutecznie łączyć wiele dokumentów PDF przy użyciu
 Gotowy, aby to wypróbować? Zanurz się w naszych zasobach i zacznij wdrażać te rozwiązania już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest funkcjonalność N-Up w pliku Aspose.PDF?**
-   Funkcja N-Up umożliwia łączenie wielu stron z różnych plików PDF w jeden dokument, układając je w formie siatki, co pozwala na efektywne wykorzystanie przestrzeni.
-2. **Czy mogę używać Aspose.PDF bez natychmiastowego zakupu licencji?**
-   Tak, zacznij od bezpłatnej wersji próbnej, aby poznać funkcje i określić swoje potrzeby przed zakupem.
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   Użyj FileStreams do zarządzania danymi w blokach, minimalizując wykorzystanie pamięci podczas przetwarzania.
-4. **Jakie typowe problemy mogą wystąpić podczas scalania plików PDF?**
-   Sprawdź, czy ścieżki plików są poprawne, strumienie są poprawnie zamykane po użyciu i czy są zgodne z formatami PDF, z którymi pracujesz.
-5. **Czy Aspose.PDF jest kompatybilny ze wszystkimi platformami .NET?**
-   Tak, obsługuje różne wersje .NET Framework i .NET Core, co czyni go wszechstronnym w różnych środowiskach programistycznych.
+
+**Czym jest funkcjonalność N-Up w pliku Aspose.PDF?**  
+Funkcja N-Up umożliwia łączenie wielu stron z różnych plików PDF w jeden dokument, układając je w formie siatki, co pozwala na efektywne wykorzystanie przestrzeni.
+
+**Czy mogę używać Aspose.PDF bez natychmiastowego zakupu licencji?**  
+Tak, zacznij od bezpłatnej wersji próbnej, aby poznać funkcje i określić swoje potrzeby przed zakupem.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Użyj FileStreams do zarządzania danymi w blokach, minimalizując wykorzystanie pamięci podczas przetwarzania.
+
+**Jakie typowe problemy mogą wystąpić podczas scalania plików PDF?**  
+Sprawdź, czy ścieżki plików są poprawne, strumienie są poprawnie zamykane po użyciu i czy są zgodne z formatami PDF, z którymi pracujesz.
+
+**Czy Aspose.PDF jest kompatybilny ze wszystkimi platformami .NET?**  
+Tak, obsługuje różne wersje .NET Framework i .NET Core, co czyni go wszechstronnym w różnych środowiskach programistycznych.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

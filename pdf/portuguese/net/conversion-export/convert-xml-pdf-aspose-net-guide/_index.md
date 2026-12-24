@@ -120,20 +120,21 @@ Neste tutorial, você aprendeu a converter dados XML em documentos PDF usando o 
 Experimente diferentes esquemas XML e explore mais recursos do Aspose.PDF, como tratamento de anotações ou opções avançadas de formatação.
 
 ## Seção de perguntas frequentes (H2)
-1. **Como posso solicitar uma licença temporária para o Aspose.PDF?**  
-   Solicite-o ao [Site Aspose](https://purchase.aspose.com/temporary-license/) e usar o `SetLicense` método no seu código.
-   
-2. **Posso converter XML com namespaces personalizados para PDF?**  
-   Sim, certifique-se de que seu XML esteja de acordo com o esquema esperado do Aspose.PDF para uma conversão bem-sucedida.
 
-3. **Qual é o tamanho máximo de um arquivo XML que posso converter?**  
-   Embora não haja um limite rígido, arquivos grandes podem afetar o desempenho e o uso de memória.
+**Como posso solicitar uma licença temporária para o Aspose.PDF?**  
+Solicite-o ao [Site Aspose](https://purchase.aspose.com/temporary-license/) e usar o `SetLicense` método no seu código.
 
-4. **Como lidar com erros durante o processo de conversão?**  
-   Implemente blocos try-catch em torno de sua lógica de conversão para gerenciar exceções de forma eficaz.
+**Posso converter XML com namespaces personalizados para PDF?**  
+Sim, certifique-se de que seu XML esteja de acordo com o esquema esperado do Aspose.PDF para uma conversão bem-sucedida.
 
-5. **O Aspose.PDF pode ser usado em aplicativos de nuvem?**  
-   Com certeza! Pode ser integrado a vários ambientes, incluindo Azure Functions ou AWS Lambda.
+**Qual é o tamanho máximo de um arquivo XML que posso converter?**  
+Embora não haja um limite rígido, arquivos grandes podem afetar o desempenho e o uso de memória.
+
+**Como lidar com erros durante o processo de conversão?**  
+Implemente blocos try-catch em torno de sua lógica de conversão para gerenciar exceções de forma eficaz.
+
+**O Aspose.PDF pode ser usado em aplicativos de nuvem?**  
+Com certeza! Pode ser integrado a vários ambientes, incluindo Azure Functions ou AWS Lambda.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

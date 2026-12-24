@@ -128,16 +128,21 @@ license.SetLicense("path_to_your_license_file.lic");
 在本指南中，我們探討如何使用 Aspose.PDF for .NET 新增頁面戳記。透過遵循這些步驟，您可以使用針對特定頁面客製化的自訂印章或浮水印來增強您的 PDF 文件。考慮透過探索 Aspose.PDF 的其他功能進行進一步的實驗，例如新增頁首和頁尾或操作文件安全設定。
 
 ## 常見問題部分
-1. **Aspose.PDF for .NET 的主要用途是什麼？**
-   - 它用於在 .NET 環境中建立、編輯和轉換 PDF 文件。
-2. **如何確保我的印章正確顯示在頁面上？**
-   - 調整 `SetOrigin` 座標來精確定位您的郵票。
-3. **我可以在文件的所有頁面上蓋章嗎？**
-   - 是的，透過設定 `stamp。Pages = new int[] { 1, 2, 3, ... };`.
-4. **如果我的應用程式在處理 PDF 時運作緩慢，我該怎麼辦？**
-   - 檢查資源管理並考慮對大批量操作進行非同步處理。
-5. **我如何獲得有關 Aspose.PDF 問題的協助？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 尋求幫助。
+
+**Aspose.PDF for .NET 的主要用途是什麼？**  
+它用於在 .NET 環境中建立、編輯和轉換 PDF 文件。
+
+**如何確保我的印章正確顯示在頁面上？**  
+調整 `SetOrigin` 座標來精確定位您的郵票。
+
+**我可以在文件的所有頁面上蓋章嗎？**  
+是的，透過設定 `stamp。Pages = new int[] { 1, 2, 3, ... };`.
+
+**如果我的應用程式在處理 PDF 時運作緩慢，我該怎麼辦？**  
+檢查資源管理並考慮對大批量操作進行非同步處理。
+
+**我如何獲得有關 Aspose.PDF 問題的協助？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 尋求幫助。
 
 ## 資源
 - **文件**：深入了解 [Aspose PDF文檔](https://reference.aspose.com/pdf/net/)

@@ -124,16 +124,21 @@ Je hebt geleerd hoe je een specifieke pagina uit een PDF verwijdert met Aspose.P
 Ontdek extra functies zoals het samenvoegen, splitsen of versleutelen van PDF-bestanden met Aspose.PDF voor Java om uw documentverwerkingsmogelijkheden verder te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik meerdere pagina's tegelijk verwijderen?**
-   - Ja, gebruik de `delete(int pageNumber)` methode in een lus voor meerdere pagina's.
-2. **Wat moet ik doen als de pagina-index buiten bereik is?**
-   - Controleer het aantal pagina's met behulp van `pdfDocument1.getPages().size()` vóór verwijdering.
-3. **Is er ondersteuning voor niet-Engelstalige PDF's?**
-   - Ja, Aspose.PDF ondersteunt naadloos verschillende talen en coderingen.
-4. **Hoe kan ik technische ondersteuning krijgen?**
-   - Bezoek de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor gemeenschaps- en professionele ondersteuning.
-5. **Zijn er beperkingen bij gratis proefversies?**
-   - Bij gratis proefversies kunnen er watermerken of functiebeperkingen optreden. Overweeg een tijdelijke licentie voor volledige toegang.
+
+**Kan ik meerdere pagina's tegelijk verwijderen?**  
+Ja, gebruik de `delete(int pageNumber)` methode in een lus voor meerdere pagina's.
+
+**Wat moet ik doen als de pagina-index buiten bereik is?**  
+Controleer het aantal pagina's met behulp van `pdfDocument1.getPages().size()` vóór verwijdering.
+
+**Is er ondersteuning voor niet-Engelstalige PDF's?**  
+Ja, Aspose.PDF ondersteunt naadloos verschillende talen en coderingen.
+
+**Hoe kan ik technische ondersteuning krijgen?**  
+Bezoek de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor gemeenschaps- en professionele ondersteuning.
+
+**Zijn er beperkingen bij gratis proefversies?**  
+Bij gratis proefversies kunnen er watermerken of functiebeperkingen optreden. Overweeg een tijdelijke licentie voor volledige toegang.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF Java-referentie](https://reference.aspose.com/pdf/java/)

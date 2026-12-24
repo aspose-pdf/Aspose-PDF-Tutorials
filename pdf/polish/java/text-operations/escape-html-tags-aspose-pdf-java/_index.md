@@ -126,16 +126,20 @@ Aby rozwinąć swoje umiejętności korzystania z Aspose.PDF dla Java, zapoznaj 
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.PDF w Javie?**
-   - Służy do tworzenia, edytowania i konwertowania plików PDF w aplikacjach Java.
-2. **Czy mogę dostosować styl CSS zastosowany w pliku PDF?**
-   - Tak, możesz zdefiniować niestandardowe style CSS, aby kontrolować wygląd zawartości HTML w generowanym pliku PDF.
-3. **Jak obsługiwać duże dokumenty za pomocą Aspose.PDF?**
-   - Stosuj efektywne techniki zarządzania pamięcią i przetwarzaj tylko niezbędne sekcje, aby efektywnie obsługiwać duże dokumenty.
-4. **Czy można dodawać podpisy cyfrowe do pliku PDF za pomocą Aspose.PDF dla Java?**
-   - Tak, Aspose.PDF obsługuje dodawanie podpisów cyfrowych w celu zapewnienia integralności i autentyczności dokumentu.
-5. **Gdzie mogę znaleźć dodatkowe materiały dotyczące korzystania z Aspose.PDF w Javie?**
-   - Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) i zapoznaj się z dostępnymi samouczkami i przewodnikami.
+**Jakie jest główne zastosowanie Aspose.PDF w Javie?**  
+Służy do tworzenia, edytowania i konwertowania plików PDF w aplikacjach Java.
+
+**Czy mogę dostosować styl CSS zastosowany w pliku PDF?**  
+Tak, możesz zdefiniować niestandardowe style CSS, aby kontrolować wygląd zawartości HTML w generowanym pliku PDF.
+
+**Jak obsługiwać duże dokumenty za pomocą Aspose.PDF?**  
+Stosuj efektywne techniki zarządzania pamięcią i przetwarzaj tylko niezbędne sekcje, aby efektywnie obsługiwać duże dokumenty.
+
+**Czy można dodawać podpisy cyfrowe do pliku PDF za pomocą Aspose.PDF dla Java?**  
+Tak, Aspose.PDF obsługuje dodawanie podpisów cyfrowych w celu zapewnienia integralności i autentyczności dokumentu.
+
+**Gdzie mogę znaleźć dodatkowe materiały dotyczące korzystania z Aspose.PDF w Javie?**  
+Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) i zapoznaj się z dostępnymi samouczkami i przewodnikami.
 
 ## Zasoby
 

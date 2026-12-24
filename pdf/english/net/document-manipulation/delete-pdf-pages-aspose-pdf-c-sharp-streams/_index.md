@@ -134,16 +134,21 @@ To continue exploring Aspose.PDF features or seek further assistance:
 **Next Steps:** Try integrating this solution into your projects, and experiment with other PDF manipulation techniques!
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET?**
-   - A powerful library to create, modify, and convert PDF documents within a .NET environment.
-2. **How do I handle errors when deleting pages?**
-   - Ensure file streams are open before operations and validate page numbers.
-3. **Can I delete multiple ranges of pages at once?**
-   - Currently, specify each page number in an array for deletion.
-4. **Is Aspose.PDF free to use?**
-   - A trial version is available; a license is required for full functionality.
-5. **What should I do if the modified PDF size increases unexpectedly?**
-   - Check for any additional embedded elements or metadata that may be included during processing.
+
+**What is Aspose.PDF for .NET?**  
+A powerful library to create, modify, and convert PDF documents within a .NET environment.
+
+**How do I handle errors when deleting pages?**  
+Ensure file streams are open before operations and validate page numbers.
+
+**Can I delete multiple ranges of pages at once?**  
+Currently, specify each page number in an array for deletion.
+
+**Is Aspose.PDF free to use?**  
+A trial version is available; a license is required for full functionality.
+
+**What should I do if the modified PDF size increases unexpectedly?**  
+Check for any additional embedded elements or metadata that may be included during processing.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

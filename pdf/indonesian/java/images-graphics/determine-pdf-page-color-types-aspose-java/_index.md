@@ -135,16 +135,21 @@ Tutorial ini membahas cara menggunakan Aspose.PDF untuk Java guna menentukan jen
 Siap menerapkan solusinya? Mulailah hari ini!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk Java?**
-   - Pustaka canggih yang memungkinkan pengembang Java untuk membuat, memanipulasi, dan mengonversi dokumen PDF secara terprogram.
-2. **Bagaimana cara mendapatkan uji coba gratis Aspose.PDF?**
-   - Mengunjungi [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/java/) untuk mengunduh versi uji coba.
-3. **Dapatkah saya menggunakan Aspose.PDF untuk pemrosesan dokumen besar?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan kode Anda dan mengelola sumber daya secara efektif.
-4. **Apa saja masalah umum saat menggunakan Aspose.PDF?**
-   - Jalur atau versi file yang salah dapat menyebabkan kesalahan. Selalu periksa hal ini terlebih dahulu.
-5. **Bagaimana cara menangani jenis warna yang tidak ditentukan di halaman PDF?**
-   - Gunakan kasusnya `3` dalam pernyataan switch untuk mengidentifikasi dan mengelola halaman tersebut dengan tepat.
+
+**Apa itu Aspose.PDF untuk Java?**  
+Pustaka canggih yang memungkinkan pengembang Java untuk membuat, memanipulasi, dan mengonversi dokumen PDF secara terprogram.
+
+**Bagaimana cara mendapatkan uji coba gratis Aspose.PDF?**  
+Mengunjungi [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/java/) untuk mengunduh versi uji coba.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk pemrosesan dokumen besar?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan kode Anda dan mengelola sumber daya secara efektif.
+
+**Apa saja masalah umum saat menggunakan Aspose.PDF?**  
+Jalur atau versi file yang salah dapat menyebabkan kesalahan. Selalu periksa hal ini terlebih dahulu.
+
+**Bagaimana cara menangani jenis warna yang tidak ditentukan di halaman PDF?**  
+Gunakan kasusnya `3` dalam pernyataan switch untuk mengidentifikasi dan mengelola halaman tersebut dengan tepat.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

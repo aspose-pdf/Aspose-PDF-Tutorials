@@ -181,16 +181,21 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan adhatsz hozzá linkeket és sza
 Ha készen áll arra, hogy saját maga próbálja meg megvalósítani ezeket a megoldásokat, további segítségért tekintse meg az alábbi forrásokat.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?**
-   - Maven vagy Gradle függőségként add hozzá a projekt konfigurációs fájlodhoz.
-2. **Hozzáadhatok több megjegyzést egy oldalhoz?**
-   - Igen, használom `page.getAnnotations().add(annotation)` ismételten minden egyes megjegyzéshez.
-3. **Milyen gyakori problémák vannak az Aspose.PDF for Java fájllal?**
-   - Licencelési hibák, ha a licenc nincs megfelelően beállítva. Győződjön meg arról, hogy a licencfájl elérési útja helyes.
-4. **Testreszabhatom tovább a megjegyzések megjelenését?**
-   - Feltétlenül vizsgáld meg a betűméret, a szín és a szegélyek tulajdonságait a jegyzetek minőségének javítása érdekében.
-5. **Mit tegyek, ha a PDF fájlom nem frissül mentés után?**
-   - Ellenőrizze, hogy a módosításokat a megfelelő fájlelérési útra menti-e, és hogy nincsenek-e írási jogosultsági problémák.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?**  
+Maven vagy Gradle függőségként add hozzá a projekt konfigurációs fájlodhoz.
+
+**Hozzáadhatok több megjegyzést egy oldalhoz?**  
+Igen, használom `page.getAnnotations().add(annotation)` ismételten minden egyes megjegyzéshez.
+
+**Milyen gyakori problémák vannak az Aspose.PDF for Java fájllal?**  
+Licencelési hibák, ha a licenc nincs megfelelően beállítva. Győződjön meg arról, hogy a licencfájl elérési útja helyes.
+
+**Testreszabhatom tovább a megjegyzések megjelenését?**  
+Feltétlenül vizsgáld meg a betűméret, a szín és a szegélyek tulajdonságait a jegyzetek minőségének javítása érdekében.
+
+**Mit tegyek, ha a PDF fájlom nem frissül mentés után?**  
+Ellenőrizze, hogy a módosításokat a megfelelő fájlelérési útra menti-e, és hogy nincsenek-e írási jogosultsági problémák.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF Java referenciaként](https://reference.aspose.com/pdf/java/)

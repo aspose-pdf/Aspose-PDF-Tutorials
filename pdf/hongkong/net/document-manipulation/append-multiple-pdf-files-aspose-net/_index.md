@@ -149,16 +149,21 @@ pdfEditor.Append(inputStream, portStreams, 1, 1, outputStream);
 **後續步驟**：探索 Aspose.PDF for .NET 的更多功能，並考慮將此功能整合到更大的專案或系統中。
 
 ## 常見問題部分
-1. **我需要哪個版本的 .NET 才能使用 Aspose.PDF？**
-   - 您需要 .NET Framework 4.5 或更高版本。
-2. **我可以一次附加三個以上的 PDF 檔案嗎？**
-   - 是的，調整大小 `portStreams` 相應地排列。
-3. **有沒有辦法在永久保存合併的 PDF 之前預覽它？**
-   - 雖然 Aspose.PDF 不提供直接預覽方法，但您可以輸出到臨時檔案並開啟進行審核。
-4. **如何處理受密碼保護的 PDF？**
-   - 使用 `PdfFileSecurity` 課程結合 `PdfFileEditor` 在附加之前解鎖文件。
-5. **有哪些可以取代 Aspose.PDF 合併 PDF 的工具？**
-   - 替代方案包括 iTextSharp 和 PdfSharp，但它們可能缺乏 Aspose.PDF 提供的全面功能。
+
+**我需要哪個版本的 .NET 才能使用 Aspose.PDF？**  
+您需要 .NET Framework 4.5 或更高版本。
+
+**我可以一次附加三個以上的 PDF 檔案嗎？**  
+是的，調整大小 `portStreams` 相應地排列。
+
+**有沒有辦法在永久保存合併的 PDF 之前預覽它？**  
+雖然 Aspose.PDF 不提供直接預覽方法，但您可以輸出到臨時檔案並開啟進行審核。
+
+**如何處理受密碼保護的 PDF？**  
+使用 `PdfFileSecurity` 課程結合 `PdfFileEditor` 在附加之前解鎖文件。
+
+**有哪些可以取代 Aspose.PDF 合併 PDF 的工具？**  
+替代方案包括 iTextSharp 和 PdfSharp，但它們可能缺乏 Aspose.PDF 提供的全面功能。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

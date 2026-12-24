@@ -116,16 +116,21 @@ Bây giờ bạn đã biết cách cập nhật kích thước trang PDF bằng 
 **Các bước tiếp theo:** Hãy khám phá thêm các tính năng nâng cao hơn của Aspose.PDF, chẳng hạn như ghép tài liệu hoặc thêm hình mờ, để cải thiện ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Kích thước trang A4 tính theo point là bao nhiêu?**
-   - Kích thước khổ A4 là 842,4 x 597,6 điểm (chiều rộng x chiều cao).
-2. **Tôi có thể cập nhật nhiều trang cùng lúc bằng Aspose.PDF không?**
-   - Vâng, lặp lại `PageCollection` để sửa đổi nhiều trang.
-3. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả trong .NET?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ và xử lý hàng loạt.
-4. **Tôi phải làm gì nếu giấy phép của tôi sắp hết hạn?**
-   - Gia hạn giấy phép Aspose.PDF của bạn để tiếp tục sử dụng đầy đủ tính năng mà không bị giới hạn.
-5. **Phương pháp này có thể áp dụng cho khổ giấy không phải A4 không?**
-   - Chắc chắn rồi, hãy điều chỉnh `SetPageSize` các thông số cần thiết cho các kích thước khác nhau.
+
+**Kích thước trang A4 tính theo point là bao nhiêu?**  
+Kích thước khổ A4 là 842,4 x 597,6 điểm (chiều rộng x chiều cao).
+
+**Tôi có thể cập nhật nhiều trang cùng lúc bằng Aspose.PDF không?**  
+Vâng, lặp lại `PageCollection` để sửa đổi nhiều trang.
+
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả trong .NET?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ và xử lý hàng loạt.
+
+**Tôi phải làm gì nếu giấy phép của tôi sắp hết hạn?**  
+Gia hạn giấy phép Aspose.PDF của bạn để tiếp tục sử dụng đầy đủ tính năng mà không bị giới hạn.
+
+**Phương pháp này có thể áp dụng cho khổ giấy không phải A4 không?**  
+Chắc chắn rồi, hãy điều chỉnh `SetPageSize` các thông số cần thiết cho các kích thước khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

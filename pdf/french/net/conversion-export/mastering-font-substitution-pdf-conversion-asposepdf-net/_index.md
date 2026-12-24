@@ -169,20 +169,20 @@ Prêt à améliorer vos compétences en gestion PDF ? Adoptez ces solutions dè
 
 ## Section FAQ
 
-1. **Qu'est-ce que la substitution de police ?**
-   - La substitution de police remplace une police indisponible par une alternative spécifiée, tout en conservant l'apparence du document.
+**Qu'est-ce que la substitution de police ?**  
+La substitution de police remplace une police indisponible par une alternative spécifiée, tout en conservant l'apparence du document.
 
-2. **Comment convertir un PDF en utilisant Aspose.PDF .NET ?**
-   - Utilisez le `Convert` méthode pour transformer votre document en formats tels que PDF/A-1b.
+**Comment convertir un PDF en utilisant Aspose.PDF .NET ?**  
+Utilisez le `Convert` méthode pour transformer votre document en formats tels que PDF/A-1b.
 
-3. **Aspose.PDF peut-il gérer efficacement des documents volumineux ?**
-   - Oui, avec des stratégies appropriées de gestion des ressources et de gestion des erreurs en place.
+**Aspose.PDF peut-il gérer efficacement des documents volumineux ?**  
+Oui, avec des stratégies appropriées de gestion des ressources et de gestion des erreurs en place.
 
-4. **Qu'est-ce qu'une licence temporaire pour Aspose.PDF .NET ?**
-   - Une licence temporaire offre un accès étendu au-delà de la période d'essai gratuite, utile pendant les phases de développement.
+**Qu'est-ce qu'une licence temporaire pour Aspose.PDF .NET ?**  
+Une licence temporaire offre un accès étendu au-delà de la période d'essai gratuite, utile pendant les phases de développement.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/pdf/net/) et explorez leurs forums pour obtenir de l'aide.
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.PDF ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/pdf/net/) et explorez leurs forums pour obtenir de l'aide.
 
 ## Ressources
 

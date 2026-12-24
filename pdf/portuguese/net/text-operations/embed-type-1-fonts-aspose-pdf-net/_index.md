@@ -143,20 +143,20 @@ Pronto para levar suas habilidades de processamento de PDF para o próximo níve
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma fonte Tipo 1?**
-   - Uma fonte Tipo 1 é um formato de fonte escalável desenvolvido pela Adobe, amplamente utilizado para composição tipográfica profissional e preparação de documentos.
+**O que é uma fonte Tipo 1?**  
+Uma fonte Tipo 1 é um formato de fonte escalável desenvolvido pela Adobe, amplamente utilizado para composição tipográfica profissional e preparação de documentos.
 
-2. **Por que devo incorporar fontes em meus PDFs?**
-   - A incorporação de fontes garante que seus documentos sejam exibidos de forma consistente em todos os dispositivos, mantendo a aparência desejada.
+**Por que devo incorporar fontes em meus PDFs?**  
+A incorporação de fontes garante que seus documentos sejam exibidos de forma consistente em todos os dispositivos, mantendo a aparência desejada.
 
-3. **Posso usar o Aspose.PDF sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito para explorar seus recursos antes de decidir comprar uma licença temporária.
+**Posso usar o Aspose.PDF sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito para explorar seus recursos antes de decidir comprar uma licença temporária.
 
-4. **O que devo fazer se minhas fontes não estiverem sendo incorporadas corretamente?**
-   - Verifique se há arquivos de fonte ausentes e certifique-se de que os caminhos dos documentos estejam corretos.
+**O que devo fazer se minhas fontes não estiverem sendo incorporadas corretamente?**  
+Verifique se há arquivos de fonte ausentes e certifique-se de que os caminhos dos documentos estejam corretos.
 
-5. **Como a incorporação de fontes afeta o tamanho do PDF?**
-   - Embora a incorporação de fontes possa aumentar o tamanho do arquivo, ela garante consistência e confiabilidade na forma como o documento é visualizado.
+**Como a incorporação de fontes afeta o tamanho do PDF?**  
+Embora a incorporação de fontes possa aumentar o tamanho do arquivo, ela garante consistência e confiabilidade na forma como o documento é visualizado.
 
 ## Recursos
 

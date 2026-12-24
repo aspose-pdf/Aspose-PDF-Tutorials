@@ -187,20 +187,20 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung und sehen Sie, wie sie I
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich das Problem, wenn mein HTML-Inhalt nicht richtig gerendert wird?**  
-   Stellen Sie sicher, dass Ihre HTML-Syntax korrekt ist und von Aspose.PDF unterstützt wird. Überprüfen Sie, ob nicht unterstützte Tags oder Attribute vorhanden sind.
+**Wie behebe ich das Problem, wenn mein HTML-Inhalt nicht richtig gerendert wird?**  
+Stellen Sie sicher, dass Ihre HTML-Syntax korrekt ist und von Aspose.PDF unterstützt wird. Überprüfen Sie, ob nicht unterstützte Tags oder Attribute vorhanden sind.
 
-2. **Kann ich einer einzelnen PDF-Seite mehrere HTML-Fragmente hinzufügen?**  
-   Ja, Sie können mehrere anhängen `HtmlFragment` Objekte zur Absatzsammlung derselben Seite.
+**Kann ich einer einzelnen PDF-Seite mehrere HTML-Fragmente hinzufügen?**  
+Ja, Sie können mehrere anhängen `HtmlFragment` Objekte zur Absatzsammlung derselben Seite.
 
-3. **Ist es möglich, meine Listen mit CSS zu formatieren, wenn ich HtmlFragment verwende?**  
-   Während die direkte CSS-Unterstützung eingeschränkt ist, werden Inline-Stile innerhalb Ihres HTML-Inhalts im PDF angewendet.
+**Ist es möglich, meine Listen mit CSS zu formatieren, wenn ich HtmlFragment verwende?**  
+Während die direkte CSS-Unterstützung eingeschränkt ist, werden Inline-Stile innerhalb Ihres HTML-Inhalts im PDF angewendet.
 
-4. **Wie gehe ich mit der Lizenzierung umfangreicher Anwendungen um?**  
-   Erwägen Sie den Erwerb einer kommerziellen Lizenz, wenn Sie eine umfangreiche Nutzung über die Testzeitgrenzen hinaus benötigen.
+**Wie gehe ich mit der Lizenzierung umfangreicher Anwendungen um?**  
+Erwägen Sie den Erwerb einer kommerziellen Lizenz, wenn Sie eine umfangreiche Nutzung über die Testzeitgrenzen hinaus benötigen.
 
-5. **Welche Probleme treten häufig bei der Konvertierung von HTML in PDF auf?**  
-   Zu den häufigsten Problemen zählen nicht unterstützte Tags, falsches Styling und Leistungsengpässe bei komplexen Layouts.
+**Welche Probleme treten häufig bei der Konvertierung von HTML in PDF auf?**  
+Zu den häufigsten Problemen zählen nicht unterstützte Tags, falsches Styling und Leistungsengpässe bei komplexen Layouts.
 
 ## Ressourcen
 

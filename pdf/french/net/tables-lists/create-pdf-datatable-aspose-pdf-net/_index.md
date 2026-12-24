@@ -171,16 +171,21 @@ Vous savez maintenant comment exploiter la puissance d'Aspose.PDF pour .NET pour
 - Automatisez le processus de génération à l’aide de tâches ou de services planifiés.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque qui facilite la création, la modification et la gestion de documents PDF dans les applications .NET.
-2. **Comment gérer efficacement les grandes tables de données ?**
-   - Envisagez de traiter les données par blocs ou d’utiliser des techniques économes en mémoire fournies par .NET.
-3. **Puis-je personnaliser l’apparence du tableau PDF ?**
-   - Oui, Aspose.PDF permet une personnalisation détaillée, y compris les bordures, les couleurs et les polices.
-4. **Est-il possible d'ajouter des images à un PDF créé avec Aspose.PDF ?**
-   - Absolument ! Aspose.PDF permet d'intégrer facilement des images dans vos documents.
-5. **Quelles sont les options de licence pour Aspose.PDF ?**
-   - Vous pouvez commencer par un essai gratuit, obtenir une licence temporaire ou acheter un abonnement pour une utilisation à long terme.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque qui facilite la création, la modification et la gestion de documents PDF dans les applications .NET.
+
+**Comment gérer efficacement les grandes tables de données ?**  
+Envisagez de traiter les données par blocs ou d’utiliser des techniques économes en mémoire fournies par .NET.
+
+**Puis-je personnaliser l’apparence du tableau PDF ?**  
+Oui, Aspose.PDF permet une personnalisation détaillée, y compris les bordures, les couleurs et les polices.
+
+**Est-il possible d'ajouter des images à un PDF créé avec Aspose.PDF ?**  
+Absolument ! Aspose.PDF permet d'intégrer facilement des images dans vos documents.
+
+**Quelles sont les options de licence pour Aspose.PDF ?**  
+Vous pouvez commencer par un essai gratuit, obtenir une licence temporaire ou acheter un abonnement pour une utilisation à long terme.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

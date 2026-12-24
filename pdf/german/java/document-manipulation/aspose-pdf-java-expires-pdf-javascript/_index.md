@@ -108,16 +108,22 @@ Durch Befolgen der Best Practices für die Java-Speicherverwaltung können Sie e
 In diesem Tutorial haben wir untersucht, wie man PDFs mit Aspose.PDF für Java ein Ablaufdatum hinzufügt. Diese Funktion ist für die Verwaltung der Dokumentgültigkeit in verschiedenen beruflichen Kontexten unerlässlich. 
 Um Ihre Fähigkeiten weiter zu verbessern, können Sie zusätzliche Aspose.PDF-Funktionen wie digitale Signaturen oder das Ausfüllen von Formularen ausprobieren. Wir empfehlen Ihnen, mit diesen Funktionen zu experimentieren und sie in Ihre Projekte zu integrieren.
 ## FAQ-Bereich
-1. **Welchen Zweck hat das Festlegen eines Ablaufdatums für eine PDF-Datei?**
-   - Um die Gültigkeit von Dokumenten zu kontrollieren und sicherzustellen, dass sie nur innerhalb eines bestimmten Zeitraums verwendet werden.
-2. **Kann ich Aspose.PDF kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
-3. **Wie gehe ich mit JavaScript-Fehlern im PDF um?**
-   - Überprüfen Sie Ihre Skriptsyntax und testen Sie sie gründlich, bevor Sie sie in das PDF einbetten.
-4. **Ist es möglich, für mehrere Dokumente unterschiedliche Ablaufdaten festzulegen?**
-   - Absolut. Passen Sie die JavaScript-Logik für jedes Dokument nach Bedarf an.
-5. **Was ist, wenn meine Organisation eine Langzeitlizenz benötigt?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um Lizenzierungsoptionen zu erkunden, die für Geschäftsanforderungen geeignet sind.
+
+**Welchen Zweck hat das Festlegen eines Ablaufdatums für eine PDF-Datei?**  
+Um die Gültigkeit von Dokumenten zu kontrollieren und sicherzustellen, dass sie nur innerhalb eines bestimmten Zeitraums verwendet werden.
+
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
+
+**Wie gehe ich mit JavaScript-Fehlern im PDF um?**  
+Überprüfen Sie Ihre Skriptsyntax und testen Sie sie gründlich, bevor Sie sie in das PDF einbetten.
+
+**Ist es möglich, für mehrere Dokumente unterschiedliche Ablaufdaten festzulegen?**  
+Absolut. Passen Sie die JavaScript-Logik für jedes Dokument nach Bedarf an.
+
+**Was ist, wenn meine Organisation eine Langzeitlizenz benötigt?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um Lizenzierungsoptionen zu erkunden, die für Geschäftsanforderungen geeignet sind.
+
 ## Ressourcen
 - **Dokumentation**: Tauchen Sie tiefer in die Funktionen von Aspose.PDF ein unter [Aspose-Dokumentation](https://reference.aspose.com/pdf/java/).
 - **Herunterladen**: Holen Sie sich die neueste Version von Aspose.PDF von [Hier](https://releases.aspose.com/pdf/java/).

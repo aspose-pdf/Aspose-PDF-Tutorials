@@ -153,16 +153,21 @@ Podczas pracy z Aspose.PDF dla platformy .NET należy wziąć pod uwagę następ
 Tworzenie i konfigurowanie dokumentów PDF z przyciskami radiowymi w .NET przy użyciu Aspose.PDF to prosty proces. Dzięki temu samouczkowi zdobyłeś umiejętności potrzebne do generowania interaktywnych plików PDF, które mogą zwiększyć zaangażowanie użytkowników i usprawnić procesy gromadzenia danych. Kontynuuj eksplorację dodatkowych funkcji Aspose.PDF, aby uzyskać bardziej zaawansowane możliwości manipulacji dokumentami.
 
 ## Sekcja FAQ
-1. **Jakie są alternatywy dla Aspose.PDF dla platformy .NET?**
-   - Alternatywy obejmują iTextSharp, PDFsharp i Docotic.Pdf. Każdy z nich ma unikalne funkcje i modele licencjonowania.
-2. **Jak dodać więcej opcji radiowych?**
-   - Po prostu utwórz dodatkowe `RadioButtonOptionField` wystąpienia i dodaj je do `RadioButtonField`.
-3. **Czy mogę dodatkowo dostosować wygląd przycisków radiowych?**
-   - Tak, poznaj właściwości `RadioButtonOptionField` do zaawansowanej stylizacji.
-4. **Czy Aspose.PDF nadaje się do przetwarzania dokumentów na dużą skalę?**
-   - Oczywiście, jest on przeznaczony do wydajnej obsługi rozbudowanych operacji na plikach PDF.
-5. **Jak rozwiązywać problemy z zapisywaniem dokumentów?**
-   - Sprawdź ścieżki plików i upewnij się, że masz niezbędne uprawnienia.
+
+**Jakie są alternatywy dla Aspose.PDF dla platformy .NET?**  
+Alternatywy obejmują iTextSharp, PDFsharp i Docotic.Pdf. Każdy z nich ma unikalne funkcje i modele licencjonowania.
+
+**Jak dodać więcej opcji radiowych?**  
+Po prostu utwórz dodatkowe `RadioButtonOptionField` wystąpienia i dodaj je do `RadioButtonField`.
+
+**Czy mogę dodatkowo dostosować wygląd przycisków radiowych?**  
+Tak, poznaj właściwości `RadioButtonOptionField` do zaawansowanej stylizacji.
+
+**Czy Aspose.PDF nadaje się do przetwarzania dokumentów na dużą skalę?**  
+Oczywiście, jest on przeznaczony do wydajnej obsługi rozbudowanych operacji na plikach PDF.
+
+**Jak rozwiązywać problemy z zapisywaniem dokumentów?**  
+Sprawdź ścieżki plików i upewnij się, że masz niezbędne uprawnienia.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

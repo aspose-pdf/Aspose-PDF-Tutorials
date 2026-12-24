@@ -135,20 +135,20 @@ Sẵn sàng áp dụng giải pháp này vào dự án của bạn ngay hôm nay
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Bạn có thể cài đặt nó thông qua NuGet bằng cách sử dụng `dotnet add package Aspose.PDF` hoặc thông qua Trình quản lý gói với `Install-Package Aspose.PDF`.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Bạn có thể cài đặt nó thông qua NuGet bằng cách sử dụng `dotnet add package Aspose.PDF` hoặc thông qua Trình quản lý gói với `Install-Package Aspose.PDF`.
 
-2. **Nếu tệp PDF của tôi không được bảo vệ bằng mật khẩu thì sao?**
-   - Mã này chỉ cho biết rằng không có mật khẩu bảo vệ nào tồn tại và bạn có thể tiếp tục mà không cần phải xác minh mật khẩu.
+**Nếu tệp PDF của tôi không được bảo vệ bằng mật khẩu thì sao?**  
+Mã này chỉ cho biết rằng không có mật khẩu bảo vệ nào tồn tại và bạn có thể tiếp tục mà không cần phải xác minh mật khẩu.
 
-3. **Tôi có thể sử dụng tính năng này để xử lý hàng loạt nhiều tệp không?**
-   - Có, hãy sửa đổi tập lệnh để lặp lại một thư mục tệp và áp dụng cùng một logic xác minh.
+**Tôi có thể sử dụng tính năng này để xử lý hàng loạt nhiều tệp không?**  
+Có, hãy sửa đổi tập lệnh để lặp lại một thư mục tệp và áp dụng cùng một logic xác minh.
 
-4. **Điều gì xảy ra nếu nhập sai mật khẩu?**
-   - MỘT `InvalidPasswordException` sẽ được phát hiện, cho phép bạn xử lý nó một cách khéo léo trong ứng dụng của mình.
+**Điều gì xảy ra nếu nhập sai mật khẩu?**  
+MỘT `InvalidPasswordException` sẽ được phát hiện, cho phép bạn xử lý nó một cách khéo léo trong ứng dụng của mình.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) và khám phá các tính năng bổ sung.
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) và khám phá các tính năng bổ sung.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

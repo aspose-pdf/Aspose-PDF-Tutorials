@@ -146,16 +146,20 @@ Gotowy, aby to wypróbować? Zanurz się w swoich projektach i zobacz, jak to ro
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel dodawania prefiksów do nazw klas CSS podczas konwersji HTML?**
-   - Aby zapewnić unikalny styl w wielu konwertowanych dokumentach, unikając konfliktów.
-2. **Czy mogę dostosować prefiks dla klas CSS wykraczających poza dwa segmenty?**
-   - Tak, możesz określić dowolny ciąg znaków jako prefiks spełniający Twoje potrzeby.
-3. **Jak radzić sobie z wyjątkami podczas konwersji pliku PDF do HTML?**
-   - Użyj bloków try-catch do przechwytywania i rejestrowania wyjątków w celu rozwiązywania problemów.
-4. **Czy można konwertować wiele plików PDF jednocześnie za pomocą Aspose.PDF?**
-   - Oczywiście! Przetwarzanie wsadowe można wdrożyć, iterując przez zbiór dokumentów.
-5. **Jakie są wymagania systemowe dla uruchomienia Aspose.PDF?**
-   - Upewnij się, że masz zainstalowany .NET Framework lub .NET Core i wystarczającą ilość pamięci do obsługi dużych plików.
+**Jaki jest cel dodawania prefiksów do nazw klas CSS podczas konwersji HTML?**  
+Aby zapewnić unikalny styl w wielu konwertowanych dokumentach, unikając konfliktów.
+
+**Czy mogę dostosować prefiks dla klas CSS wykraczających poza dwa segmenty?**  
+Tak, możesz określić dowolny ciąg znaków jako prefiks spełniający Twoje potrzeby.
+
+**Jak radzić sobie z wyjątkami podczas konwersji pliku PDF do HTML?**  
+Użyj bloków try-catch do przechwytywania i rejestrowania wyjątków w celu rozwiązywania problemów.
+
+**Czy można konwertować wiele plików PDF jednocześnie za pomocą Aspose.PDF?**  
+Oczywiście! Przetwarzanie wsadowe można wdrożyć, iterując przez zbiór dokumentów.
+
+**Jakie są wymagania systemowe dla uruchomienia Aspose.PDF?**  
+Upewnij się, że masz zainstalowany .NET Framework lub .NET Core i wystarczającą ilość pamięci do obsługi dużych plików.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

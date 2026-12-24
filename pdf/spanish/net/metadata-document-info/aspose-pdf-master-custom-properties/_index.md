@@ -131,16 +131,21 @@ En este tutorial, aprendiste a recuperar y configurar propiedades personalizadas
 Explore más a fondo integrando estas técnicas en sus proyectos existentes o experimentando con funciones adicionales que ofrece Aspose.PDF.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar Aspose.PDF para editar contenido PDF?**
-   - Sí, proporciona herramientas integrales para editar texto y otros elementos dentro de un documento PDF.
-2. **¿Existe soporte para el procesamiento por lotes de archivos PDF?**
-   - ¡Por supuesto! Puedes automatizar la gestión de propiedades personalizadas en varios documentos de forma eficiente.
-3. **¿Cómo maneja Aspose.PDF los archivos PDF cifrados?**
-   - Admite operaciones sobre archivos cifrados, siempre que disponga de los permisos o contraseñas necesarios.
-4. **¿Cuáles son algunos problemas comunes con la configuración de metainformación?**
-   - Asegúrese de que sus claves de propiedad no entren en conflicto con los atributos existentes para evitar la pérdida de datos.
-5. **¿Puedo utilizar Aspose.PDF en un entorno de nube?**
-   - Sí, es compatible con varias plataformas en la nube, lo que lo hace versátil para las necesidades de desarrollo modernas.
+
+**¿Puedo usar Aspose.PDF para editar contenido PDF?**  
+Sí, proporciona herramientas integrales para editar texto y otros elementos dentro de un documento PDF.
+
+**¿Existe soporte para el procesamiento por lotes de archivos PDF?**  
+¡Por supuesto! Puedes automatizar la gestión de propiedades personalizadas en varios documentos de forma eficiente.
+
+**¿Cómo maneja Aspose.PDF los archivos PDF cifrados?**  
+Admite operaciones sobre archivos cifrados, siempre que disponga de los permisos o contraseñas necesarios.
+
+**¿Cuáles son algunos problemas comunes con la configuración de metainformación?**  
+Asegúrese de que sus claves de propiedad no entren en conflicto con los atributos existentes para evitar la pérdida de datos.
+
+**¿Puedo utilizar Aspose.PDF en un entorno de nube?**  
+Sí, es compatible con varias plataformas en la nube, lo que lo hace versátil para las necesidades de desarrollo modernas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

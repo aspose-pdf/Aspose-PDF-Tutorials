@@ -126,20 +126,20 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, wie das Zusammenführen von PDF
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich am besten mit großen PDF-Dateien um?**
-   Verwenden Sie Streams, um sie zu verarbeiten, ohne die gesamte Datei in den Speicher zu laden.
+**Wie gehe ich am besten mit großen PDF-Dateien um?**  
+Verwenden Sie Streams, um sie zu verarbeiten, ohne die gesamte Datei in den Speicher zu laden.
 
-2. **Kann ich nicht-sequenzielle Seiten extrahieren?**
-   Ja, geben Sie zur Extraktion beliebige Seitenzahlen im Array an.
+**Kann ich nicht-sequenzielle Seiten extrahieren?**  
+Ja, geben Sie zur Extraktion beliebige Seitenzahlen im Array an.
 
-3. **Ist die Nutzung von Aspose.PDF kostenlos?**
-   Es ist eine kostenlose Testversion verfügbar. Sie können eine Lizenz für den vollständigen Zugriff erwerben.
+**Ist die Nutzung von Aspose.PDF kostenlos?**  
+Es ist eine kostenlose Testversion verfügbar. Sie können eine Lizenz für den vollständigen Zugriff erwerben.
 
-4. **Wie gehe ich mit Ausnahmen während Dateivorgängen um?**
-   Verwenden Sie Try-Catch-Blöcke, um IOExceptions oder andere potenzielle Fehler zu verwalten.
+**Wie gehe ich mit Ausnahmen während Dateivorgängen um?**  
+Verwenden Sie Try-Catch-Blöcke, um IOExceptions oder andere potenzielle Fehler zu verwalten.
 
-5. **Was ist der Unterschied zwischen befristeten und unbefristeten Lizenzen?**
-   Mit einer temporären Lizenz können Sie die Funktionen testen, während eine gekaufte Lizenz eine langfristige Nutzung ermöglicht.
+**Was ist der Unterschied zwischen befristeten und unbefristeten Lizenzen?**  
+Mit einer temporären Lizenz können Sie die Funktionen testen, während eine gekaufte Lizenz eine langfristige Nutzung ermöglicht.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF für .NET-Dokumentation](https://reference.aspose.com/pdf/net/)

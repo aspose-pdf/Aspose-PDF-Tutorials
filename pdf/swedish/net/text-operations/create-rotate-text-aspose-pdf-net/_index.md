@@ -195,20 +195,20 @@ den här handledningen har du lärt dig hur du skapar och manipulerar text i PDF
 
 ## FAQ-sektion
 
-1. **Hur kan jag ändra typsnittet?**
-   - Använda `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` för att ange ett nytt teckensnitt.
+**Hur kan jag ändra typsnittet?**  
+Använda `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` för att ange ett nytt teckensnitt.
 
-2. **Vad händer om min text inte återges korrekt?**
-   - Se till att alla nödvändiga teckensnitt är installerade och tillgängliga för ditt program.
+**Vad händer om min text inte återges korrekt?**  
+Se till att alla nödvändiga teckensnitt är installerade och tillgängliga för ditt program.
 
-3. **Kan jag använda Aspose.PDF för batchbehandling?**
-   - Ja, utforma din lösning för att hantera flera dokument effektivt med hjälp av loopar eller parallell bearbetning.
+**Kan jag använda Aspose.PDF för batchbehandling?**  
+Ja, utforma din lösning för att hantera flera dokument effektivt med hjälp av loopar eller parallell bearbetning.
 
-4. **Finns det stöd för olika PDF-versioner?**
-   - Aspose.PDF stöder olika PDF-standarder; säkerställ kompatibilitet genom att ange önskad version när dokumentet skapas om det behövs.
+**Finns det stöd för olika PDF-versioner?**  
+Aspose.PDF stöder olika PDF-standarder; säkerställ kompatibilitet genom att ange önskad version när dokumentet skapas om det behövs.
 
-5. **Hur får jag en tillfällig licens?**
-   - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka om en och ta bort begränsningar för provperioden.
+**Hur får jag en tillfällig licens?**  
+Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka om en och ta bort begränsningar för provperioden.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande API-dokumentation på [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/).

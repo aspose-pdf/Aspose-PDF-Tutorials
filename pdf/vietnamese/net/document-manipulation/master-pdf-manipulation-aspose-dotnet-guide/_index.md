@@ -183,20 +183,20 @@ Các bước tiếp theo bao gồm khám phá các chức năng nâng cao hơn d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện được thiết kế để tạo, chỉnh sửa và xử lý các tệp PDF theo chương trình sử dụng C#.
-   
-2. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, có phiên bản dùng thử để bạn kiểm tra khả năng trước khi mua.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện được thiết kế để tạo, chỉnh sửa và xử lý các tệp PDF theo chương trình sử dụng C#.
 
-3. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Sử dụng các phương pháp không đồng bộ và quản lý bộ nhớ bằng cách loại bỏ các đối tượng sau khi sử dụng.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, có phiên bản dùng thử để bạn kiểm tra khả năng trước khi mua.
 
-4. **Aspose.PDF .NET có tương thích với tất cả các phiên bản .NET Framework không?**
-   - Có, nó hỗ trợ nhiều phiên bản .NET Framework và .NET Core.
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Sử dụng các phương pháp không đồng bộ và quản lý bộ nhớ bằng cách loại bỏ các đối tượng sau khi sử dụng.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho .NET ở đâu?**
-   - Kiểm tra [tài liệu chính thức](https://reference.aspose.com/pdf/net/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
+**Aspose.PDF .NET có tương thích với tất cả các phiên bản .NET Framework không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET Framework và .NET Core.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho .NET ở đâu?**  
+Kiểm tra [tài liệu chính thức](https://reference.aspose.com/pdf/net/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

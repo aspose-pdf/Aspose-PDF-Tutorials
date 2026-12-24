@@ -160,20 +160,20 @@ Pertimbangkan untuk mengeksplorasi peluang integrasi lebih lanjut dengan sistem 
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk menangani file PDF besar di .NET?**
-   - Gunakan teknik hemat memori seperti streaming dan pemuatan parsial saat menangani PDF berukuran besar.
+**Apa cara terbaik untuk menangani file PDF besar di .NET?**  
+Gunakan teknik hemat memori seperti streaming dan pemuatan parsial saat menangani PDF berukuran besar.
 
-2. **Bisakah saya mencetak beberapa halaman pada satu lembar menggunakan Aspose.PDF?**
-   - Ya, konfigurasikan `PrintDocument` pengaturan untuk mendukung tata letak multi-halaman.
+**Bisakah saya mencetak beberapa halaman pada satu lembar menggunakan Aspose.PDF?**  
+Ya, konfigurasikan `PrintDocument` pengaturan untuk mendukung tata letak multi-halaman.
 
-3. **Bagaimana cara menangani ukuran kertas yang berbeda dalam aplikasi pencetakan?**
-   - Gunakan kelas PageSettings untuk menentukan dimensi khusus sesuai kebutuhan.
+**Bagaimana cara menangani ukuran kertas yang berbeda dalam aplikasi pencetakan?**  
+Gunakan kelas PageSettings untuk menentukan dimensi khusus sesuai kebutuhan.
 
-4. **Apa saja masalah umum saat mencetak PDF dan bagaimana cara mengatasinya?**
-   - Masalah umum mencakup konfigurasi printer yang salah, yang dapat diatasi dengan memvalidasi pengaturan sebelum mencetak.
+**Apa saja masalah umum saat mencetak PDF dan bagaimana cara mengatasinya?**  
+Masalah umum mencakup konfigurasi printer yang salah, yang dapat diatasi dengan memvalidasi pengaturan sebelum mencetak.
 
-5. **Apakah ada cara untuk melihat pratinjau PDF sebelum mencetak di aplikasi .NET?**
-   - Ya, terapkan fungsi tampilan menggunakan komponen Aspose.PDF Viewer untuk solusi lengkap.
+**Apakah ada cara untuk melihat pratinjau PDF sebelum mencetak di aplikasi .NET?**  
+Ya, terapkan fungsi tampilan menggunakan komponen Aspose.PDF Viewer untuk solusi lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

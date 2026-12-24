@@ -115,16 +115,22 @@ Mentse el a dokumentumot egy új helyre, vagy a módosításokkal együtt.
 Az útmutató követésével megtanultad, hogyan optimalizálhatod a PDF fájlokat az Aspose.PDF for .NET segítségével, biztosítva azok letisztult megjelenését és professzionális esztétikáját. Folytasd a könyvtár további funkcióinak felfedezését a dokumentumkezelési képességek javítása érdekében.
 **Következő lépések:** Kísérletezzen különböző szövegátalakításokkal, és fedezze fel az Aspose.PDF által kínált fejlettebb PDF-manipulációs technikákat.
 ## GYIK szekció
-1. **Mi a fő előnye a nem használt betűtípusok eltávolításának egy PDF-ben?**
-   - Csökkenti a fájlméretet, ami gyorsabb betöltési időket és kevesebb tárhelyhasználatot eredményez.
-2. **Lecserélhetek bármilyen betűtípust Arial Bold-ra az Aspose.PDF fájlban?**
-   - Igen, amennyiben a betűtípus létezik a rendszeredben vagy a hivatkozott tárházban.
-3. **Hogyan kezeli az Aspose.PDF a kereskedelmi felhasználású licencelést?**
-   - Kereskedelmi alkalmazásokhoz vásárlási licenc szükséges; tesztelési célokra ideiglenes vagy próbalicenc szerezhető be.
-4. **Mi történik, ha az Arial Bold nem érhető el a rendszeremen?**
-   - Az alkalmazás megpróbálja megtalálni a betűtípust az Aspose.PDF által megadott alapértelmezett betűtípus-tárházban.
-5. **Szükséges-e menteni a dokumentumot a módosítások elvégzése után?**
-   - Igen, a mentés elengedhetetlen a feldolgozás során végrehajtott összes módosítás alkalmazásához és megőrzéséhez.
+
+**Mi a fő előnye a nem használt betűtípusok eltávolításának egy PDF-ben?**  
+Csökkenti a fájlméretet, ami gyorsabb betöltési időket és kevesebb tárhelyhasználatot eredményez.
+
+**Lecserélhetek bármilyen betűtípust Arial Bold-ra az Aspose.PDF fájlban?**  
+Igen, amennyiben a betűtípus létezik a rendszeredben vagy a hivatkozott tárházban.
+
+**Hogyan kezeli az Aspose.PDF a kereskedelmi felhasználású licencelést?**  
+Kereskedelmi alkalmazásokhoz vásárlási licenc szükséges; tesztelési célokra ideiglenes vagy próbalicenc szerezhető be.
+
+**Mi történik, ha az Arial Bold nem érhető el a rendszeremen?**  
+Az alkalmazás megpróbálja megtalálni a betűtípust az Aspose.PDF által megadott alapértelmezett betűtípus-tárházban.
+
+**Szükséges-e menteni a dokumentumot a módosítások elvégzése után?**  
+Igen, a mentés elengedhetetlen a feldolgozás során végrehajtott összes módosítás alkalmazásához és megőrzéséhez.
+
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)
 - [Legújabb verzió letöltése](https://releases.aspose.com/pdf/net/)

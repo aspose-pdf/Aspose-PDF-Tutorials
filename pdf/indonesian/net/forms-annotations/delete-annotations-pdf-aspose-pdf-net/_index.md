@@ -121,20 +121,20 @@ Siap untuk menyelami lebih dalam? Terapkan teknik-teknik ini dalam proyek Anda b
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menghapus semua anotasi dari halaman?**
-   - Menggunakan `Annotations.Delete()` tanpa indeks untuk menghapus semua anotasi pada halaman itu.
+**Bagaimana cara menghapus semua anotasi dari halaman?**  
+Menggunakan `Annotations.Delete()` tanpa indeks untuk menghapus semua anotasi pada halaman itu.
 
-2. **Dapatkah saya menggunakan Aspose.PDF untuk .NET dengan bahasa pemrograman lain?**
-   - Aspose.PDF terutama dirancang untuk .NET, tetapi ada pustaka serupa untuk Java dan C++.
+**Dapatkah saya menggunakan Aspose.PDF untuk .NET dengan bahasa pemrograman lain?**  
+Aspose.PDF terutama dirancang untuk .NET, tetapi ada pustaka serupa untuk Java dan C++.
 
-3. **Apakah mungkin untuk menghapus jenis anotasi tertentu?**
-   - Ya, Anda dapat memfilter anotasi berdasarkan jenis menggunakan properti seperti `AnnotationType`.
+**Apakah mungkin untuk menghapus jenis anotasi tertentu?**  
+Ya, Anda dapat memfilter anotasi berdasarkan jenis menggunakan properti seperti `AnnotationType`.
 
-4. **Bagaimana jika saya mengalami masalah lisensi dengan Aspose.PDF?**
-   - Pastikan lisensi Anda dikonfigurasi dengan benar di proyek Anda; konsultasikan [Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan.
+**Bagaimana jika saya mengalami masalah lisensi dengan Aspose.PDF?**  
+Pastikan lisensi Anda dikonfigurasi dengan benar di proyek Anda; konsultasikan [Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan.
 
-5. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Pertimbangkan untuk mengoptimalkan penanganan berkas dan penggunaan memori seperti yang dibahas sebelumnya.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Pertimbangkan untuk mengoptimalkan penanganan berkas dan penggunaan memori seperti yang dibahas sebelumnya.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi lebih lanjut di [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

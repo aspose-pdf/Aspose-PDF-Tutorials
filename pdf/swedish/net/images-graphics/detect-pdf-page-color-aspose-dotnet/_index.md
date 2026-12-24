@@ -145,20 +145,20 @@ I den här handledningen har du lärt dig hur du bestämmer sidfärgen på PDF-f
 
 ## FAQ-sektion
 
-1. **Kan jag använda den här koden för att bestämma färgtypen på skannade bilder?**
-   - Ja, Aspose.PDF kan analysera skannade bilder inbäddade i PDF-filer.
+**Kan jag använda den här koden för att bestämma färgtypen på skannade bilder?**  
+Ja, Aspose.PDF kan analysera skannade bilder inbäddade i PDF-filer.
 
-2. **Vilka är begränsningarna med gratis testversioner av Aspose.PDF?**
-   - Kostnadsfria provperioder ger full åtkomst till funktioner under en begränsad tid eller med vattenstämplar.
+**Vilka är begränsningarna med gratis testversioner av Aspose.PDF?**  
+Kostnadsfria provperioder ger full åtkomst till funktioner under en begränsad tid eller med vattenstämplar.
 
-3. **Hur hanterar Aspose.PDF krypterade PDF-filer?**
-   - Du måste ange dekrypteringsinformation om du har den; annars är åtkomsten begränsad.
+**Hur hanterar Aspose.PDF krypterade PDF-filer?**  
+Du måste ange dekrypteringsinformation om du har den; annars är åtkomsten begränsad.
 
-4. **Är Aspose.PDF kompatibel med alla versioner av .NET?**
-   - Ja, Aspose.PDF stöder både .NET Framework och .NET Core.
+**Är Aspose.PDF kompatibel med alla versioner av .NET?**  
+Ja, Aspose.PDF stöder både .NET Framework och .NET Core.
 
-5. **Kan jag automatisera den här processen för flera PDF-filer?**
-   - Absolut! Du kan utöka koden för att iterera över kataloger eller integrera den i större arbetsflöden.
+**Kan jag automatisera den här processen för flera PDF-filer?**  
+Absolut! Du kan utöka koden för att iterera över kataloger eller integrera den i större arbetsflöden.
 
 ## Resurser
 

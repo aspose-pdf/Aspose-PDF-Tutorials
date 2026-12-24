@@ -132,16 +132,20 @@ Untuk lebih mengembangkan keterampilan Anda, jelajahi berbagai fitur yang ditawa
   
 ## Bagian FAQ
 
-1. **Bisakah saya memindahkan beberapa bidang sekaligus?**
-   - Ya, Anda dapat mengulangi kumpulan bidang untuk menyesuaikan posisinya sekaligus.
-2. **Bagaimana jika posisi baru berada di luar batas halaman?**
-   - Pastikan koordinat Anda berada dalam dimensi halaman PDF untuk menghindari masalah tata letak.
-3. **Bagaimana cara menangani PDF yang terenkripsi?**
-   - Menggunakan `Document.Decrypt()` sebelum membuat perubahan, asalkan Anda memiliki hak akses.
-4. **Bisakah ini dilakukan dengan PDF yang dibuat di perangkat lunak lain?**
-   - Ya, Aspose.PDF mendukung berbagai format PDF dari berbagai aplikasi.
-5. **Apakah mungkin untuk mengembalikan posisi lapangan?**
-   - Lacak koordinat asli atau simpan versi untuk mengembalikan perubahan jika perlu.
+**Bisakah saya memindahkan beberapa bidang sekaligus?**  
+Ya, Anda dapat mengulangi kumpulan bidang untuk menyesuaikan posisinya sekaligus.
+
+**Bagaimana jika posisi baru berada di luar batas halaman?**  
+Pastikan koordinat Anda berada dalam dimensi halaman PDF untuk menghindari masalah tata letak.
+
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Menggunakan `Document.Decrypt()` sebelum membuat perubahan, asalkan Anda memiliki hak akses.
+
+**Bisakah ini dilakukan dengan PDF yang dibuat di perangkat lunak lain?**  
+Ya, Aspose.PDF mendukung berbagai format PDF dari berbagai aplikasi.
+
+**Apakah mungkin untuk mengembalikan posisi lapangan?**  
+Lacak koordinat asli atau simpan versi untuk mengembalikan perubahan jika perlu.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

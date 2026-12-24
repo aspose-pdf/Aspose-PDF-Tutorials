@@ -128,16 +128,20 @@ Gotowy, aby to wypróbować? Wdróż te kroki w swoich projektach już dziś!
 
 ## Sekcja FAQ
 
-1. **Co się stanie, jeśli zapomnę hasła właściciela?**
-   - Odzyskanie zapomnianego hasła właściciela zazwyczaj wymaga dostępu do oryginalnego dokumentu lub skorzystania z narzędzi do odzyskiwania danych innych firm.
-2. **Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**
-   - Tak, można otwierać i modyfikować zaszyfrowane pliki PDF, pod warunkiem że posiadasz niezbędne hasła.
-3. **Czy ta metoda nadaje się do przetwarzania dużej ilości dokumentów?**
-   - Oczywiście! Rozważ zintegrowanie tego kodu z procesem wsadowym dla wielu plików.
-4. **Jak Aspose.PDF wypada na tle innych bibliotek PDF w środowisku .NET?**
-   - Aspose.PDF oferuje rozbudowane funkcje i solidne wsparcie, co czyni go preferowanym wyborem dla aplikacji klasy korporacyjnej.
-5. **Czy mogę używać Aspose.PDF na platformach innych niż .NET?**
-   - Choć ten samouczek skupia się na platformie .NET, Aspose udostępnia również zestawy SDK dla języków Java, C++ i innych.
+**Co się stanie, jeśli zapomnę hasła właściciela?**  
+Odzyskanie zapomnianego hasła właściciela zazwyczaj wymaga dostępu do oryginalnego dokumentu lub skorzystania z narzędzi do odzyskiwania danych innych firm.
+
+**Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**  
+Tak, można otwierać i modyfikować zaszyfrowane pliki PDF, pod warunkiem że posiadasz niezbędne hasła.
+
+**Czy ta metoda nadaje się do przetwarzania dużej ilości dokumentów?**  
+Oczywiście! Rozważ zintegrowanie tego kodu z procesem wsadowym dla wielu plików.
+
+**Jak Aspose.PDF wypada na tle innych bibliotek PDF w środowisku .NET?**  
+Aspose.PDF oferuje rozbudowane funkcje i solidne wsparcie, co czyni go preferowanym wyborem dla aplikacji klasy korporacyjnej.
+
+**Czy mogę używać Aspose.PDF na platformach innych niż .NET?**  
+Choć ten samouczek skupia się na platformie .NET, Aspose udostępnia również zestawy SDK dla języków Java, C++ i innych.
 
 ## Zasoby
 

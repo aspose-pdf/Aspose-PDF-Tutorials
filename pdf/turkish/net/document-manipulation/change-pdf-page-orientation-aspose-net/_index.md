@@ -131,16 +131,21 @@ Aspose.PDF kullanarak .NET'te PDF düzenleme ile çalışırken:
 Uygulamalarınızı daha da geliştirmek için PDF'leri birleştirme, bölme veya şifreleme gibi Aspose.PDF'nin ek işlevlerini keşfedin.
 
 ## SSS Bölümü
-1. **Sadece belirli sayfaların yönünü değiştirebilir miyim?**
-   - Evet, sayfa numaralarını kullanarak sayfaların bir alt kümesi üzerinde yineleme yaparak.
-2. **Belgemin başlangıçta karışık yönleri varsa ne olur?**
-   - Her sayfanın mevcut boyutlarına göre koşullu ayarlama yapabilirsiniz.
-3. **Aspose.PDF büyük belgeleri nasıl işler?**
-   - Belleği verimli bir şekilde yönetir ancak çok büyük dosyalar için parçalar halinde işlemeyi göz önünde bulundurur.
-4. **Belgeyi kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**
-   - Doğrudan önizleme desteklenmese de, ara sürümleri kaydedebilir ve bunları manuel olarak inceleyebilirsiniz.
-5. **Bu işlemi birden fazla PDF için otomatikleştirebilir miyim?**
-   - Kesinlikle! PDF dosyalarının bulunduğu bir dizinde döngü oluşturarak toplu işlemeyi uygulayın.
+
+**Sadece belirli sayfaların yönünü değiştirebilir miyim?**  
+Evet, sayfa numaralarını kullanarak sayfaların bir alt kümesi üzerinde yineleme yaparak.
+
+**Belgemin başlangıçta karışık yönleri varsa ne olur?**  
+Her sayfanın mevcut boyutlarına göre koşullu ayarlama yapabilirsiniz.
+
+**Aspose.PDF büyük belgeleri nasıl işler?**  
+Belleği verimli bir şekilde yönetir ancak çok büyük dosyalar için parçalar halinde işlemeyi göz önünde bulundurur.
+
+**Belgeyi kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**  
+Doğrudan önizleme desteklenmese de, ara sürümleri kaydedebilir ve bunları manuel olarak inceleyebilirsiniz.
+
+**Bu işlemi birden fazla PDF için otomatikleştirebilir miyim?**  
+Kesinlikle! PDF dosyalarının bulunduğu bir dizinde döngü oluşturarak toplu işlemeyi uygulayın.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

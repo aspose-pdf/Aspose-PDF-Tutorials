@@ -159,20 +159,21 @@ Genom att följa den här guiden har du nu en solid, produktionsklar metod för 
 **Nästa steg:** Utforska ytterligare Aspose.PDF‑funktioner såsom sammanslagning av PDF‑filer, lägga till vattenstämplar eller extrahera text.
 
 ## Vanliga frågor
-1. **Vad händer om jag får ett 'file not found'-fel?**  
-   Se till att variablerna `dataDir` och `outputDir` pekar på rätt platser relativt ditt projektrot.
 
-2. **Kan jag bara konvertera specifika sidor?**  
-   Ja – modifiera konverteringsloopen för att kontrollera sidindexet och hoppa över sidor du inte behöver.
+**Vad händer om jag får ett 'file not found'-fel?**  
+Se till att variablerna `dataDir` och `outputDir` pekar på rätt platser relativt ditt projektrot.
 
-3. **Är Aspose.PDF Java gratis att använda?**  
-   Det erbjuder en **gratis provversion** med begränsad sidkonvertering; en full licens tar bort alla begränsningar.
+**Kan jag bara konvertera specifika sidor?**  
+Ja – modifiera konverteringsloopen för att kontrollera sidindexet och hoppa över sidor du inte behöver.
 
-4. **Hur optimerar jag prestanda för stora filer?**  
-   Bearbeta dokument i batcher, öka heap‑storleken och överväg asynkron konvertering som beskrivits ovan.
+**Är Aspose.PDF Java gratis att använda?**  
+Det erbjuder en **gratis provversion** med begränsad sidkonvertering; en full licens tar bort alla begränsningar.
 
-5. **Var kan jag hitta fler resurser om Aspose.PDF?**  
-   Besök den officiella dokumentationen och community‑forum som länkas i avsnittet Resurser.
+**Hur optimerar jag prestanda för stora filer?**  
+Bearbeta dokument i batcher, öka heap‑storleken och överväg asynkron konvertering som beskrivits ovan.
+
+**Var kan jag hitta fler resurser om Aspose.PDF?**  
+Besök den officiella dokumentationen och community‑forum som länkas i avsnittet Resurser.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

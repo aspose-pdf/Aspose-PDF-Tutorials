@@ -151,16 +151,21 @@ En suivant ce guide, vous avez appris à exploiter Aspose.PDF pour .NET afin d'a
 - Essayez de mettre en œuvre ces techniques dans vos propres projets pour voir comment elles peuvent améliorer les processus de gestion des documents.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un tampon d'image ?**
-   - Un tampon d'image est un élément graphique ajouté aux fichiers PDF, souvent utilisé pour les logos ou les filigranes.
-2. **Puis-je ajouter plusieurs tampons sur la même page ?**
-   - Oui, vous pouvez répéter le processus d’ajout `ImageStamp` objets sur n'importe quel nombre de pages.
-3. **Comment faire pivoter un tampon d'image ?**
-   - Utilisez le `Rotate` propriété permettant de définir différents angles tels que 90, 180 ou 270 degrés.
-4. **Est-il possible de régler l'opacité du tampon ?**
-   - Absolument. Le `Opacity` les propriétés varient de 0 (entièrement transparent) à 1 (entièrement opaque).
-5. **Où puis-je obtenir la bibliothèque Aspose.PDF ?**
-   - Téléchargez-le via NuGet comme décrit précédemment ou visitez [Page de téléchargement d'Aspose](https://releases.aspose.com/pdf/net/).
+
+**Qu'est-ce qu'un tampon d'image ?**  
+Un tampon d'image est un élément graphique ajouté aux fichiers PDF, souvent utilisé pour les logos ou les filigranes.
+
+**Puis-je ajouter plusieurs tampons sur la même page ?**  
+Oui, vous pouvez répéter le processus d’ajout `ImageStamp` objets sur n'importe quel nombre de pages.
+
+**Comment faire pivoter un tampon d'image ?**  
+Utilisez le `Rotate` propriété permettant de définir différents angles tels que 90, 180 ou 270 degrés.
+
+**Est-il possible de régler l'opacité du tampon ?**  
+Absolument. Le `Opacity` les propriétés varient de 0 (entièrement transparent) à 1 (entièrement opaque).
+
+**Où puis-je obtenir la bibliothèque Aspose.PDF ?**  
+Téléchargez-le via NuGet comme décrit précédemment ou visitez [Page de téléchargement d'Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Ressources
 - **Documentation:** [Documentation PDF .NET d'Aspose](https://reference.aspose.com/pdf/net/)

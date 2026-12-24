@@ -145,16 +145,21 @@ Ce guide vous présente les puissantes fonctionnalités d'Aspose.PDF pour .NET, 
 **Prochaines étapes**Expérimentez différentes actions JavaScript ou explorez les fonctionnalités supplémentaires offertes par Aspose.PDF pour personnaliser davantage vos PDF.
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.PDF pour .NET ?**
-   - Téléchargez la dernière version de NuGet, configurez une licence et initialisez-la dans votre projet.
-2. **JavaScript peut-il être ajouté à toutes les pages ?**
-   - Oui, vous pouvez attribuer des actions individuellement ou parcourir les pages pour appliquer des scripts globalement.
-3. **Quels sont les problèmes courants lors de l’enregistrement de fichiers PDF ?**
-   - Assurez-vous que les chemins sont correctement spécifiés et que le document n'est pas verrouillé par un autre processus.
-4. **Aspose.PDF est-il gratuit pour une utilisation commerciale ?**
-   - Une version d'essai est disponible, mais une licence est requise pour une utilisation commerciale à long terme.
-5. **Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des techniques économes en mémoire et envisagez un traitement par blocs si nécessaire.
+
+**Comment démarrer avec Aspose.PDF pour .NET ?**  
+Téléchargez la dernière version de NuGet, configurez une licence et initialisez-la dans votre projet.
+
+**JavaScript peut-il être ajouté à toutes les pages ?**  
+Oui, vous pouvez attribuer des actions individuellement ou parcourir les pages pour appliquer des scripts globalement.
+
+**Quels sont les problèmes courants lors de l’enregistrement de fichiers PDF ?**  
+Assurez-vous que les chemins sont correctement spécifiés et que le document n'est pas verrouillé par un autre processus.
+
+**Aspose.PDF est-il gratuit pour une utilisation commerciale ?**  
+Une version d'essai est disponible, mais une licence est requise pour une utilisation commerciale à long terme.
+
+**Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des techniques économes en mémoire et envisagez un traitement par blocs si nécessaire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

@@ -175,20 +175,20 @@ Come passo successivo, esplora le funzionalità aggiuntive offerte da Aspose.PDF
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Aspose.PDF per .NET è una libreria che consente agli sviluppatori di creare, modificare e convertire file PDF nelle applicazioni .NET.
-   
-2. **Posso personalizzare lo stile del bordo della pagina quando converto i PDF in HTML?**
-   - Sì, puoi configurare diversi stili di bordo utilizzando `HtmlSaveOptions`.
+**Che cos'è Aspose.PDF per .NET?**  
+Aspose.PDF per .NET è una libreria che consente agli sviluppatori di creare, modificare e convertire file PDF nelle applicazioni .NET.
 
-3. **Come posso gestire documenti PDF di grandi dimensioni durante la conversione?**
-   - Utilizzare tecniche efficienti in termini di memoria come `MemoryStream` e l'elaborazione in batch.
+**Posso personalizzare lo stile del bordo della pagina quando converto i PDF in HTML?**  
+Sì, puoi configurare diversi stili di bordo utilizzando `HtmlSaveOptions`.
 
-4. **Aspose.PDF per .NET è compatibile con tutte le versioni di .NET?**
-   - Supporta sia .NET Framework che .NET Core, ma è sempre consigliabile controllare i dettagli di compatibilità più recenti sul sito della documentazione.
+**Come posso gestire documenti PDF di grandi dimensioni durante la conversione?**  
+Utilizzare tecniche efficienti in termini di memoria come `MemoryStream` e l'elaborazione in batch.
 
-5. **Dove posso ottenere supporto se riscontro problemi?**
-   - Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10) per ricevere assistenza dagli esperti della comunità e dallo staff di Aspose.
+**Aspose.PDF per .NET è compatibile con tutte le versioni di .NET?**  
+Supporta sia .NET Framework che .NET Core, ma è sempre consigliabile controllare i dettagli di compatibilità più recenti sul sito della documentazione.
+
+**Dove posso ottenere supporto se riscontro problemi?**  
+Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10) per ricevere assistenza dagli esperti della comunità e dallo staff di Aspose.
 
 ## Risorse
 

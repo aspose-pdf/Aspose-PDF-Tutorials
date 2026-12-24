@@ -148,16 +148,21 @@ Bạn đã sẵn sàng để chuyển đổi cách xử lý PDF của mình chư
 
 ## Phần Câu hỏi thường gặp
 ### Những câu hỏi thường gặp
-1. **Làm thế nào để đặt trường văn bản thành tùy chọn thay vì bắt buộc?**
-   - Sử dụng `PropertyFlag.Optional` khi thiết lập thuộc tính trường.
-2. **Tôi có thể áp dụng những kỹ thuật này vào ứng dụng ASP.NET không?**
-   - Hoàn toàn có thể! Aspose.PDF tương thích với các ứng dụng web.
-3. **Nếu tệp PDF của tôi có những trường hiện có cần sửa đổi thì sao?**
-   - Tải tài liệu và sử dụng `FormEditor` để sửa đổi các trường hiện có như đã trình bày ở trên.
-4. **Tôi có thể xử lý lỗi khi thiết lập thuộc tính trường như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để xử lý lỗi hiệu quả.
-5. **Có giới hạn số trường tôi có thể thêm vào PDF không?**
-   - Mặc dù không có giới hạn rõ ràng nào được áp dụng, hiệu suất có thể giảm sút nếu thao tác trường quá mức.
+
+**Làm thế nào để đặt trường văn bản thành tùy chọn thay vì bắt buộc?**  
+Sử dụng `PropertyFlag.Optional` khi thiết lập thuộc tính trường.
+
+**Tôi có thể áp dụng những kỹ thuật này vào ứng dụng ASP.NET không?**  
+Hoàn toàn có thể! Aspose.PDF tương thích với các ứng dụng web.
+
+**Nếu tệp PDF của tôi có những trường hiện có cần sửa đổi thì sao?**  
+Tải tài liệu và sử dụng `FormEditor` để sửa đổi các trường hiện có như đã trình bày ở trên.
+
+**Tôi có thể xử lý lỗi khi thiết lập thuộc tính trường như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để xử lý lỗi hiệu quả.
+
+**Có giới hạn số trường tôi có thể thêm vào PDF không?**  
+Mặc dù không có giới hạn rõ ràng nào được áp dụng, hiệu suất có thể giảm sút nếu thao tác trường quá mức.
 
 ## Tài nguyên
 - **Tài liệu**: [Tham khảo Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

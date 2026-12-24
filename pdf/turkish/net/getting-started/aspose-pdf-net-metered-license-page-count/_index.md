@@ -147,20 +147,20 @@ Bu çözümleri uygulamaya hazır mısınız? Denemeye başlayın ve belge yöne
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'de ölçülü lisans nedir?**
-   - Ölçülü lisans, belirli parametrelere dayalı kullanımı kısıtlayarak, sınırlı deneme olanağı sağlar.
-   
-2. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
+**Aspose.PDF'de ölçülü lisans nedir?**  
+Ölçülü lisans, belirli parametrelere dayalı kullanımı kısıtlayarak, sınırlı deneme olanağı sağlar.
 
-3. **Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, ancak filigran ve sayfa işleme limitleri gibi değerlendirme kısıtlamalarıyla karşılaşacaksınız.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Yukarıda açıklandığı gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
 
-4. **Aspose.PDF kullanarak bir PDF'den meta verileri nasıl alabilirim?**
-   - Kullanın `Document.Info` Yazar veya oluşturulma tarihi gibi çeşitli belge ayrıntılarına erişmek için özellik.
+**Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ancak filigran ve sayfa işleme limitleri gibi değerlendirme kısıtlamalarıyla karşılaşacaksınız.
 
-5. **Aspose.PDF ile .NET Core desteği var mı?**
-   - Evet, Aspose.PDF .NET Standard ile uyumludur ve dolayısıyla .NET Core projelerinde çalışır.
+**Aspose.PDF kullanarak bir PDF'den meta verileri nasıl alabilirim?**  
+Kullanın `Document.Info` Yazar veya oluşturulma tarihi gibi çeşitli belge ayrıntılarına erişmek için özellik.
+
+**Aspose.PDF ile .NET Core desteği var mı?**  
+Evet, Aspose.PDF .NET Standard ile uyumludur ve dolayısıyla .NET Core projelerinde çalışır.
 
 ## Kaynaklar
 

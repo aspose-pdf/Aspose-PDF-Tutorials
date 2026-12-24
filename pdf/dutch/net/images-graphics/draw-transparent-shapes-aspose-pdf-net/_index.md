@@ -194,20 +194,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u transparante vormen op PDF-pa
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een krachtige bibliotheek om PDF-documenten programmatisch te maken, te bewerken en weer te geven in .NET-omgevingen.
+**Wat is Aspose.PDF voor .NET?**  
+Een krachtige bibliotheek om PDF-documenten programmatisch te maken, te bewerken en weer te geven in .NET-omgevingen.
 
-2. **Hoe stel ik transparantieniveaus in voor vormen?**
-   - Gebruik de `Color.FromArgb` methode met een alfawaarde tussen 0 (volledig transparant) en 255 (ondoorzichtig).
+**Hoe stel ik transparantieniveaus in voor vormen?**  
+Gebruik de `Color.FromArgb` methode met een alfawaarde tussen 0 (volledig transparant) en 255 (ondoorzichtig).
 
-3. **Kan Aspose.PDF andere vormen dan rechthoeken tekenen?**
-   - Ja, het ondersteunt verschillende vormen, zoals cirkels, ellipsen, lijnen en meer.
+**Kan Aspose.PDF andere vormen dan rechthoeken tekenen?**  
+Ja, het ondersteunt verschillende vormen, zoals cirkels, ellipsen, lijnen en meer.
 
-4. **Wat zijn enkele veelvoorkomende prestatieproblemen bij het gebruik van Aspose.PDF?**
-   - Hoog geheugengebruik bij grote documenten kan worden beperkt door de objectverwerking te optimaliseren en ingebouwde functies te benutten.
+**Wat zijn enkele veelvoorkomende prestatieproblemen bij het gebruik van Aspose.PDF?**  
+Hoog geheugengebruik bij grote documenten kan worden beperkt door de objectverwerking te optimaliseren en ingebouwde functies te benutten.
 
-5. **Waar kan ik hulp krijgen als ik problemen ondervind?**
-   - Bezoek de Aspose-forums voor ondersteuning of raadpleeg de uitgebreide documentatie op hun website.
+**Waar kan ik hulp krijgen als ik problemen ondervind?**  
+Bezoek de Aspose-forums voor ondersteuning of raadpleeg de uitgebreide documentatie op hun website.
 
 ## Bronnen
 

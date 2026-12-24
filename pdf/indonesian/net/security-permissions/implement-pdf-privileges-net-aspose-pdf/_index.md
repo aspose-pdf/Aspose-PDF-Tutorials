@@ -149,16 +149,20 @@ Jangan ragu untuk menjelajahi fitur lebih lanjut yang ditawarkan oleh Aspose.PDF
 
 ## Bagian FAQ
 
-1. **Bagaimana jika saya menemui kesalahan selama enkripsi?**
-   - Pastikan jalur berkas Anda benar dan Anda memiliki izin untuk membaca/menulis berkas.
-2. **Bisakah saya mengubah hak istimewa setelah mengenkripsi PDF?**
-   - Ya, enkripsi ulang dokumen dengan pengaturan hak istimewa baru.
-3. **Bagaimana cara memilih algoritma enkripsi yang tepat?**
-   - AES 128-bit umumnya mencukupi untuk sebagian besar kebutuhan tetapi pertimbangkan algoritma yang lebih kuat jika menangani data yang sangat sensitif.
-4. **Apakah ada dukungan untuk bahasa pemrograman lain?**
-   - Aspose.PDF mendukung banyak bahasa, termasuk Java dan C++.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**
-   - Periksa [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) atau forum komunitas.
+**Bagaimana jika saya menemui kesalahan selama enkripsi?**  
+Pastikan jalur berkas Anda benar dan Anda memiliki izin untuk membaca/menulis berkas.
+
+**Bisakah saya mengubah hak istimewa setelah mengenkripsi PDF?**  
+Ya, enkripsi ulang dokumen dengan pengaturan hak istimewa baru.
+
+**Bagaimana cara memilih algoritma enkripsi yang tepat?**  
+AES 128-bit umumnya mencukupi untuk sebagian besar kebutuhan tetapi pertimbangkan algoritma yang lebih kuat jika menangani data yang sangat sensitif.
+
+**Apakah ada dukungan untuk bahasa pemrograman lain?**  
+Aspose.PDF mendukung banyak bahasa, termasuk Java dan C++.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**  
+Periksa [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) atau forum komunitas.
 
 ## Sumber daya
 - **Dokumentasi**: Panduan lengkap di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/)

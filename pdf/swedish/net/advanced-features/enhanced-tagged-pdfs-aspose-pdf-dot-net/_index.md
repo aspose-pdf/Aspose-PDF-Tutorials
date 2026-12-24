@@ -180,16 +180,21 @@ Genom att ange titlar, alternativ text och layoutattribut har du avsevärt förb
 Försök att implementera dessa förbättringar på olika dokumenttyper och utforska ytterligare funktioner som formulärfyllning eller kryptering med Aspose.PDF för .NET.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.PDF?**  
-   Installera via NuGet, CLI eller pakethanteraren enligt beskrivningen ovan.
-2. **Vad är alternativ text i PDF-filer?**  
-   Det är en beskrivande text för bilder för att hjälpa skärmläsare.
-3. **Kan jag använda Aspose.PDF för batchbearbetning av dokument?**  
-   Ja, du kan bearbeta flera filer genom att iterera genom kataloger.
-4. **Hur påverkar avgränsningsramar dokumentlayout?**  
-   De definierar de rumsliga egenskaperna och positionen för element på en sida.
-5. **Vad händer om min PDF inte stöder taggning?**  
-   Aspose.PDF gör det möjligt att lägga till taggar i befintliga dokument för bättre tillgänglighet.
+
+**Hur installerar jag Aspose.PDF?**  
+Installera via NuGet, CLI eller pakethanteraren enligt beskrivningen ovan.
+
+**Vad är alternativ text i PDF-filer?**  
+Det är en beskrivande text för bilder för att hjälpa skärmläsare.
+
+**Kan jag använda Aspose.PDF för batchbearbetning av dokument?**  
+Ja, du kan bearbeta flera filer genom att iterera genom kataloger.
+
+**Hur påverkar avgränsningsramar dokumentlayout?**  
+De definierar de rumsliga egenskaperna och positionen för element på en sida.
+
+**Vad händer om min PDF inte stöder taggning?**  
+Aspose.PDF gör det möjligt att lägga till taggar i befintliga dokument för bättre tillgänglighet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

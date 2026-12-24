@@ -131,16 +131,21 @@ Ahora cuenta con las herramientas y los conocimientos necesarios para importar a
 ¿Listo para empezar? ¡Implementa estas técnicas en tus proyectos y nota la diferencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué tipos de anotaciones puedo importar usando Aspose.PDF para .NET?**
-   - Puede importar varios tipos de anotaciones, como Texto libre, Línea, Resaltado, etc., según el soporte dentro de la biblioteca.
-2. **¿Puedo utilizar Aspose.PDF para .NET en una aplicación comercial?**
-   - Sí, pero necesitarás comprar una licencia u obtener una temporal para uso comercial.
-3. **¿Cómo manejo archivos PDF grandes al importar anotaciones?**
-   - Optimice su código administrando los recursos con cuidado y considere procesarlo en fragmentos si es necesario.
-4. **¿Hay soporte disponible si encuentro problemas con Aspose.PDF?**
-   - Sí, Aspose ofrece un foro completo donde puedes hacer preguntas y obtener ayuda de la comunidad.
-5. **¿Puedo integrar Aspose.PDF con otras bibliotecas .NET?**
-   - ¡Por supuesto! Aspose.PDF funciona bien con otros componentes .NET, lo que permite una integración perfecta en proyectos más grandes.
+
+**¿Qué tipos de anotaciones puedo importar usando Aspose.PDF para .NET?**  
+Puede importar varios tipos de anotaciones, como Texto libre, Línea, Resaltado, etc., según el soporte dentro de la biblioteca.
+
+**¿Puedo utilizar Aspose.PDF para .NET en una aplicación comercial?**  
+Sí, pero necesitarás comprar una licencia u obtener una temporal para uso comercial.
+
+**¿Cómo manejo archivos PDF grandes al importar anotaciones?**  
+Optimice su código administrando los recursos con cuidado y considere procesarlo en fragmentos si es necesario.
+
+**¿Hay soporte disponible si encuentro problemas con Aspose.PDF?**  
+Sí, Aspose ofrece un foro completo donde puedes hacer preguntas y obtener ayuda de la comunidad.
+
+**¿Puedo integrar Aspose.PDF con otras bibliotecas .NET?**  
+¡Por supuesto! Aspose.PDF funciona bien con otros componentes .NET, lo que permite una integración perfecta en proyectos más grandes.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

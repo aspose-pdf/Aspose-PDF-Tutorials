@@ -134,16 +134,21 @@ Você aprendeu a adicionar um carimbo de numeração de página aos seus PDFs us
 Para explorar mais os recursos do Aspose.PDF, considere sua extensa documentação ou recursos adicionais, como marca d'água ou criptografia.
 
 ## Seção de perguntas frequentes
-1. **O que é um carimbo de número de página?**
-   - Um marcador visual em cada página indicando sua sequência dentro do documento.
-2. **Posso personalizar a posição do carimbo?**
-   - Sim, ajuste as propriedades de alinhamento horizontal e vertical para posicionar o carimbo conforme desejado.
-3. **O Aspose.PDF é compatível com todas as versões do .NET?**
-   - Ele suporta uma ampla gama de .NET Frameworks; verifique a compatibilidade em [Documentação Aspose](https://reference.aspose.com/pdf/net/).
-4. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Otimize o uso de memória e considere processar documentos em lotes menores.
-5. **Posso adicionar outros tipos de carimbos ou marcas d'água?**
-   - Sim, o Aspose.PDF oferece amplas opções para personalizar a aparência do seu documento além da numeração das páginas.
+
+**O que é um carimbo de número de página?**  
+Um marcador visual em cada página indicando sua sequência dentro do documento.
+
+**Posso personalizar a posição do carimbo?**  
+Sim, ajuste as propriedades de alinhamento horizontal e vertical para posicionar o carimbo conforme desejado.
+
+**O Aspose.PDF é compatível com todas as versões do .NET?**  
+Ele suporta uma ampla gama de .NET Frameworks; verifique a compatibilidade em [Documentação Aspose](https://reference.aspose.com/pdf/net/).
+
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Otimize o uso de memória e considere processar documentos em lotes menores.
+
+**Posso adicionar outros tipos de carimbos ou marcas d'água?**  
+Sim, o Aspose.PDF oferece amplas opções para personalizar a aparência do seu documento além da numeração das páginas.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

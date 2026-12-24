@@ -151,16 +151,21 @@ Per garantire prestazioni ottimali quando si lavora con Aspose.PDF:
 Seguendo questa guida, hai imparato a gestire efficacemente i font nei tuoi PDF utilizzando Aspose.PDF per .NET. Ora sei pronto a garantire una presentazione coerente e dimensioni dei file ottimizzate su tutte le piattaforme. Per ulteriori approfondimenti, ti consigliamo di approfondire [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Sezione FAQ
-1. **Che cosa sono i sottoinsiemi di font?**
-   Il sottoinsieme dei font consiste nell'incorporare solo le parti di un font necessarie nel documento per ridurne le dimensioni.
-2. **Posso creare sottoinsiemi di font in PDF non incorporati?**
-   Sì, utilizzando il `SubsetAllFonts` la strategia includerà i font non incorporati come sottoinsiemi.
-3. **In che modo Aspose.PDF gestisce diversi tipi di font?**
-   Supporta, tra gli altri, i font TrueType, OpenType e Type1.
-4. **Cosa devo fare se un font non viene incorporato correttamente?**
-   Controlla la disponibilità del font e assicurati di avere le autorizzazioni corrette.
-5. **Esiste supporto per directory di font personalizzati?**
-   Sì, Aspose.PDF può accedere alle directory dei font personalizzati specificate durante la configurazione.
+
+**Che cosa sono i sottoinsiemi di font?**  
+Il sottoinsieme dei font consiste nell'incorporare solo le parti di un font necessarie nel documento per ridurne le dimensioni.
+
+**Posso creare sottoinsiemi di font in PDF non incorporati?**  
+Sì, utilizzando il `SubsetAllFonts` la strategia includerà i font non incorporati come sottoinsiemi.
+
+**In che modo Aspose.PDF gestisce diversi tipi di font?**  
+Supporta, tra gli altri, i font TrueType, OpenType e Type1.
+
+**Cosa devo fare se un font non viene incorporato correttamente?**  
+Controlla la disponibilità del font e assicurati di avere le autorizzazioni corrette.
+
+**Esiste supporto per directory di font personalizzati?**  
+Sì, Aspose.PDF può accedere alle directory dei font personalizzati specificate durante la configurazione.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

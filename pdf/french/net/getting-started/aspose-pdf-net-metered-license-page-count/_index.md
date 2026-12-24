@@ -147,20 +147,20 @@ Prêt à mettre en œuvre ces solutions ? Commencez à expérimenter et découv
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une licence mesurée dans Aspose.PDF ?**
-   - Une licence mesurée restreint l'utilisation en fonction de paramètres spécifiés, permettant un essai avec des limitations.
-   
-2. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme décrit ci-dessus.
+**Qu'est-ce qu'une licence mesurée dans Aspose.PDF ?**  
+Une licence mesurée restreint l'utilisation en fonction de paramètres spécifiés, permettant un essai avec des limitations.
 
-3. **Puis-je utiliser Aspose.PDF sans licence ?**
-   - Oui, mais vous rencontrerez des restrictions d’évaluation telles que des filigranes et des limites de traitement des pages.
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme décrit ci-dessus.
 
-4. **Comment récupérer les métadonnées d'un PDF à l'aide d'Aspose.PDF ?**
-   - Utilisez le `Document.Info` propriété permettant d'accéder à divers détails du document comme l'auteur ou la date de création.
+**Puis-je utiliser Aspose.PDF sans licence ?**  
+Oui, mais vous rencontrerez des restrictions d’évaluation telles que des filigranes et des limites de traitement des pages.
 
-5. **Existe-t-il un support pour .NET Core avec Aspose.PDF ?**
-   - Oui, Aspose.PDF est compatible avec .NET Standard et fonctionne donc sur les projets .NET Core.
+**Comment récupérer les métadonnées d'un PDF à l'aide d'Aspose.PDF ?**  
+Utilisez le `Document.Info` propriété permettant d'accéder à divers détails du document comme l'auteur ou la date de création.
+
+**Existe-t-il un support pour .NET Core avec Aspose.PDF ?**  
+Oui, Aspose.PDF est compatible avec .NET Standard et fonctionne donc sur les projets .NET Core.
 
 ## Ressources
 

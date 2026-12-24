@@ -191,16 +191,21 @@ Throughout this tutorial, we've explored how to create and customize tables in P
 Why not give it a try? Enhance your PDFs today with customized tables using Aspose.PDF for Java!
 
 ## FAQ Section
-1. **What is Aspose.PDF for Java used for?**
-   - It's a library used for creating, modifying, and manipulating PDF files in Java applications.
-2. **How do I add multiple columns to my table in PDF?**
-   - Define the desired widths as a string array and use `setColumnWidths()` method on your Table object.
-3. **Can I adjust the border thickness of a table in Aspose.PDF for Java?**
-   - Yes, you can customize the border thickness using the `BorderInfo` class when setting borders.
-4. **What if my document has many tables; will performance be an issue?**
-   - Performance can be optimized by following best practices such as efficient memory management and stream usage.
-5. **How do I get support if I encounter issues with Aspose.PDF for Java?**
-   - Utilize the community forum or contact Aspose support through their official channels.
+
+**What is Aspose.PDF for Java used for?**  
+It's a library used for creating, modifying, and manipulating PDF files in Java applications.
+
+**How do I add multiple columns to my table in PDF?**  
+Define the desired widths as a string array and use `setColumnWidths()` method on your Table object.
+
+**Can I adjust the border thickness of a table in Aspose.PDF for Java?**  
+Yes, you can customize the border thickness using the `BorderInfo` class when setting borders.
+
+**What if my document has many tables; will performance be an issue?**  
+Performance can be optimized by following best practices such as efficient memory management and stream usage.
+
+**How do I get support if I encounter issues with Aspose.PDF for Java?**  
+Utilize the community forum or contact Aspose support through their official channels.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)

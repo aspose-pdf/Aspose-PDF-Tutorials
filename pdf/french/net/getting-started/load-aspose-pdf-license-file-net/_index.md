@@ -123,20 +123,20 @@ Prochaines étapes ? Expérimentez différentes configurations et intégrez cet
 
 ## Section FAQ
 
-1. **Comment vérifier que ma licence est active après l'avoir chargée à partir d'un fichier ?** 
-   Vérifiez les messages de confirmation dans les journaux d’application ou utilisez des instructions de débogage dans votre code pour valider que la licence a été définie avec succès.
+**Comment vérifier que ma licence est active après l'avoir chargée à partir d'un fichier ?**  
+Vérifiez les messages de confirmation dans les journaux d’application ou utilisez des instructions de débogage dans votre code pour valider que la licence a été définie avec succès.
 
-2. **Puis-je charger plusieurs licences de manière dynamique en fonction des entrées de l'utilisateur ?**
-   Oui, ajustez le `LICENSE_PATH` variable lors de l'exécution pour basculer entre différentes licences selon les besoins.
+**Puis-je charger plusieurs licences de manière dynamique en fonction des entrées de l'utilisateur ?**  
+Oui, ajustez le `LICENSE_PATH` variable lors de l'exécution pour basculer entre différentes licences selon les besoins.
 
-3. **Que se passe-t-il si mon fichier de licence est corrompu ou inaccessible ?**
-   L'application reviendra en mode d'essai avec des fonctionnalités limitées jusqu'à ce que le problème soit résolu.
+**Que se passe-t-il si mon fichier de licence est corrompu ou inaccessible ?**  
+L'application reviendra en mode d'essai avec des fonctionnalités limitées jusqu'à ce que le problème soit résolu.
 
-4. **Est-il possible d’automatiser les mises à jour de licences sur plusieurs serveurs ?**
-   Oui, les outils de déploiement de scripts peuvent aider à distribuer efficacement les fichiers de licence mis à jour sur votre infrastructure.
+**Est-il possible d’automatiser les mises à jour de licences sur plusieurs serveurs ?**  
+Oui, les outils de déploiement de scripts peuvent aider à distribuer efficacement les fichiers de licence mis à jour sur votre infrastructure.
 
-5. **Comment obtenir une licence temporaire à des fins d’évaluation ?**
-   Visitez le site Web d'Aspose et demandez une licence temporaire directement depuis leur page de licence.
+**Comment obtenir une licence temporaire à des fins d’évaluation ?**  
+Visitez le site Web d'Aspose et demandez une licence temporaire directement depuis leur page de licence.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

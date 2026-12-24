@@ -146,16 +146,20 @@ Zachęcamy do wypróbowania tych rozwiązań i odkrycia pełnego potencjału Asp
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Rozważ przetwarzanie jednej strony na raz i zarządzaj wykorzystaniem pamięci, usuwając obiekty po użyciu.
-2. **Czy mogę wyodrębnić obrazy z plików PDF chronionych hasłem?**
-   - Tak, Aspose.PDF obsługuje otwieranie zaszyfrowanych dokumentów z odpowiednimi uprawnieniami.
-3. **Jakie są najczęstsze problemy występujące podczas wyodrębniania obrazu?**
-   - Nieprawidłowe ścieżki plików lub brakujące zależności mogą być przyczyną błędów. Upewnij się, że spełnione są wszystkie wymagania wstępne.
-4. **Jak zapisać wyodrębnione obrazy na dysku?**
-   - Użyj `image.Save()` metoda po wyodrębnieniu, określając prawidłową ścieżkę i format.
-5. **Czy Aspose.PDF jest darmowy w zastosowaniach komercyjnych?**
-   - Dostępna jest wersja próbna, ale do długoterminowego lub komercyjnego użytkowania potrzebna jest licencja.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Rozważ przetwarzanie jednej strony na raz i zarządzaj wykorzystaniem pamięci, usuwając obiekty po użyciu.
+
+**Czy mogę wyodrębnić obrazy z plików PDF chronionych hasłem?**  
+Tak, Aspose.PDF obsługuje otwieranie zaszyfrowanych dokumentów z odpowiednimi uprawnieniami.
+
+**Jakie są najczęstsze problemy występujące podczas wyodrębniania obrazu?**  
+Nieprawidłowe ścieżki plików lub brakujące zależności mogą być przyczyną błędów. Upewnij się, że spełnione są wszystkie wymagania wstępne.
+
+**Jak zapisać wyodrębnione obrazy na dysku?**  
+Użyj `image.Save()` metoda po wyodrębnieniu, określając prawidłową ścieżkę i format.
+
+**Czy Aspose.PDF jest darmowy w zastosowaniach komercyjnych?**  
+Dostępna jest wersja próbna, ale do długoterminowego lub komercyjnego użytkowania potrzebna jest licencja.
 
 ## Zasoby
 - [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

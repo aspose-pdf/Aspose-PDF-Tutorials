@@ -188,20 +188,20 @@ Para mejorar aún más sus habilidades, explore las características adicionales
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Utilice el procesamiento por lotes y optimice las técnicas de gestión de memoria para garantizar un rendimiento fluido.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Utilice el procesamiento por lotes y optimice las técnicas de gestión de memoria para garantizar un rendimiento fluido.
 
-2. **¿Puedo extraer imágenes y texto de un PDF usando Aspose.PDF para Java?**
-   - Sí, Aspose.PDF admite la extracción de imágenes; consulte la documentación oficial para obtener orientación.
+**¿Puedo extraer imágenes y texto de un PDF usando Aspose.PDF para Java?**  
+Sí, Aspose.PDF admite la extracción de imágenes; consulte la documentación oficial para obtener orientación.
 
-3. **¿Qué debo hacer si el texto extraído no tiene el formato correcto?**
-   - Revise su código para detectar cualquier parámetro faltante que pueda afectar el formato y asegúrese de utilizarlo correctamente. `TextAbsorber` clase.
+**¿Qué debo hacer si el texto extraído no tiene el formato correcto?**  
+Revise su código para detectar cualquier parámetro faltante que pueda afectar el formato y asegúrese de utilizarlo correctamente. `TextAbsorber` clase.
 
-4. **¿Cuánto tiempo dura una licencia temporal y se puede renovar?**
-   - Una licencia temporal normalmente dura 30 días, pero puede renovarse mediante solicitud a través del sitio web de Aspose.
+**¿Cuánto tiempo dura una licencia temporal y se puede renovar?**  
+Una licencia temporal normalmente dura 30 días, pero puede renovarse mediante solicitud a través del sitio web de Aspose.
 
-5. **¿Hay soporte disponible si encuentro problemas con Aspose.PDF para Java?**
-   - Sí, puede acceder a los foros de la comunidad o ponerse en contacto con el soporte profesional de Aspose para obtener ayuda.
+**¿Hay soporte disponible si encuentro problemas con Aspose.PDF para Java?**  
+Sí, puede acceder a los foros de la comunidad o ponerse en contacto con el soporte profesional de Aspose para obtener ayuda.
 
 ## Recursos
 

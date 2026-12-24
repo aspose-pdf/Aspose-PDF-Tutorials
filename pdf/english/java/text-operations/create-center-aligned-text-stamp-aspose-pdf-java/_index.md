@@ -166,20 +166,20 @@ Ready to enhance your PDFs? Start implementing these techniques today!
 
 ## FAQ Section
 
-1. **What are the benefits of using a centered text stamp in documents?**
-   - It provides clarity and professionalism by ensuring important information is prominently displayed.
+**What are the benefits of using a centered text stamp in documents?**  
+It provides clarity and professionalism by ensuring important information is prominently displayed.
 
-2. **Can I use Aspose.PDF for free?**
-   - Yes, you can start with a free trial to evaluate features.
+**Can I use Aspose.PDF for free?**  
+Yes, you can start with a free trial to evaluate features.
 
-3. **How do I handle large PDF files efficiently?**
-   - Process them in batches and monitor resource usage closely.
+**How do I handle large PDF files efficiently?**  
+Process them in batches and monitor resource usage closely.
 
-4. **Where can I find more advanced tutorials on Aspose.PDF?**
-   - Visit [Aspose's documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides.
+**Where can I find more advanced tutorials on Aspose.PDF?**  
+Visit [Aspose's documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides.
 
-5. **What should I do if the text alignment isn’t correct?**
-   - Double-check your alignment settings and ensure they're applied correctly within the `TextStamp` object.
+**What should I do if the text alignment isn’t correct?**  
+Double-check your alignment settings and ensure they're applied correctly within the `TextStamp` object.
 
 ## Resources
 

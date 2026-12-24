@@ -144,16 +144,21 @@ Posiadasz teraz wiedzę umożliwiającą wyodrębnianie tekstu z adnotacji w pos
 Gotowy, aby zacząć? Zanurz się w [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/) po więcej szczegółów!
 
 ## Sekcja FAQ
-1. **Czym jest adnotacja w formie znaczka w pliku PDF?**
-   - Znacznik wizualny używany do oznaczenia zatwierdzenia, statusu przeglądu lub certyfikacji dokumentu.
-2. **Jak poradzić sobie z wieloma adnotacjami na stronie?**
-   - Iteruj po `Annotations` kolekcję i zastosuj podobną logikę do każdego elementu, który chcesz przetworzyć.
-3. **Czy mogę wyodrębnić tekst z innych typów adnotacji za pomocą Aspose.PDF?**
-   - Tak, Aspose.PDF obsługuje różne typy adnotacji. Zapoznaj się z dokumentacją, aby poznać konkretne metody.
-4. **Co powinienem zrobić, jeśli moja licencja wygasła lub nie została jeszcze zastosowana?**
-   - Zastosuj tymczasową lub zakupioną licencję, aby odblokować pełną funkcjonalność i usunąć ograniczenia.
-5. **Czy możliwe jest zintegrowanie tej funkcjonalności z istniejącą aplikacją Java?**
-   - Oczywiście! API Aspose.PDF jest zaprojektowane do bezproblemowej integracji z istniejącymi przepływami pracy.
+
+**Czym jest adnotacja w formie znaczka w pliku PDF?**  
+Znacznik wizualny używany do oznaczenia zatwierdzenia, statusu przeglądu lub certyfikacji dokumentu.
+
+**Jak poradzić sobie z wieloma adnotacjami na stronie?**  
+Iteruj po `Annotations` kolekcję i zastosuj podobną logikę do każdego elementu, który chcesz przetworzyć.
+
+**Czy mogę wyodrębnić tekst z innych typów adnotacji za pomocą Aspose.PDF?**  
+Tak, Aspose.PDF obsługuje różne typy adnotacji. Zapoznaj się z dokumentacją, aby poznać konkretne metody.
+
+**Co powinienem zrobić, jeśli moja licencja wygasła lub nie została jeszcze zastosowana?**  
+Zastosuj tymczasową lub zakupioną licencję, aby odblokować pełną funkcjonalność i usunąć ograniczenia.
+
+**Czy możliwe jest zintegrowanie tej funkcjonalności z istniejącą aplikacją Java?**  
+Oczywiście! API Aspose.PDF jest zaprojektowane do bezproblemowej integracji z istniejącymi przepływami pracy.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

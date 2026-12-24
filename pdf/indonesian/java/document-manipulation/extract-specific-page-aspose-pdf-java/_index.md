@@ -149,16 +149,20 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan me
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani PDF yang terenkripsi?**
-   - Menggunakan `Document`'S `setPassword(String password)` metode sebelum memuat dokumen.
-2. **Bisakah saya mengekstrak halaman yang tidak bersebelahan?**
-   - Ya, buat dokumen baru dan tambahkan halaman yang dipilih satu per satu.
-3. **Apakah mungkin untuk menyimpan halaman yang diekstrak dalam format yang berbeda?**
-   - Aspose.PDF mendukung penyimpanan dokumen dalam berbagai format seperti XPS atau gambar.
-4. **Apa yang harus saya lakukan jika saya mengalami masalah kinerja?**
-   - Optimalkan kode Anda untuk menangani hanya halaman yang diperlukan dan mengelola memori secara efektif.
-5. **Bisakah fitur ini diintegrasikan ke aplikasi web?**
-   - Tentu saja! Anda dapat menggunakan Aspose.PDF sebagai bagian dari layanan backend dalam aplikasi web berbasis Java.
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Menggunakan `Document`'S `setPassword(String password)` metode sebelum memuat dokumen.
+
+**Bisakah saya mengekstrak halaman yang tidak bersebelahan?**  
+Ya, buat dokumen baru dan tambahkan halaman yang dipilih satu per satu.
+
+**Apakah mungkin untuk menyimpan halaman yang diekstrak dalam format yang berbeda?**  
+Aspose.PDF mendukung penyimpanan dokumen dalam berbagai format seperti XPS atau gambar.
+
+**Apa yang harus saya lakukan jika saya mengalami masalah kinerja?**  
+Optimalkan kode Anda untuk menangani hanya halaman yang diperlukan dan mengelola memori secara efektif.
+
+**Bisakah fitur ini diintegrasikan ke aplikasi web?**  
+Tentu saja! Anda dapat menggunakan Aspose.PDF sebagai bagian dari layanan backend dalam aplikasi web berbasis Java.
 
 ## Sumber daya
 

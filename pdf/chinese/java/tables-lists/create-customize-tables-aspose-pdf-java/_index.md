@@ -186,16 +186,21 @@ row2.getCells().add("item3");
 不妨试试吧！立即使用 Aspose.PDF for Java 自定义表格，增强您的 PDF 功能！
 
 ## 常见问题解答部分
-1. **Aspose.PDF for Java 用于什么？**
-   - 它是一个用于在 Java 应用程序中创建、修改和操作 PDF 文件的库。
-2. **如何在 PDF 中向表格添加多列？**
-   - 将所需的宽度定义为字符串数组并使用 `setColumnWidths()` Table 对象上的方法。
-3. **我可以调整 Aspose.PDF for Java 中表格的边框粗细吗？**
-   - 是的，您可以使用 `BorderInfo` 设置边框时的类。
-4. **如果我的文档有很多表格怎么办？性能会是个问题吗？**
-   - 通过遵循高效内存管理和流使用等最佳实践可以优化性能。
-5. **如果我遇到 Aspose.PDF for Java 的问题，如何获得支持？**
-   - 利用社区论坛或通过官方渠道联系 Aspose 支持。
+
+**Aspose.PDF for Java 用于什么？**  
+它是一个用于在 Java 应用程序中创建、修改和操作 PDF 文件的库。
+
+**如何在 PDF 中向表格添加多列？**  
+将所需的宽度定义为字符串数组并使用 `setColumnWidths()` Table 对象上的方法。
+
+**我可以调整 Aspose.PDF for Java 中表格的边框粗细吗？**  
+是的，您可以使用 `BorderInfo` 设置边框时的类。
+
+**如果我的文档有很多表格怎么办？性能会是个问题吗？**  
+通过遵循高效内存管理和流使用等最佳实践可以优化性能。
+
+**如果我遇到 Aspose.PDF for Java 的问题，如何获得支持？**  
+利用社区论坛或通过官方渠道联系 Aspose 支持。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/java/)

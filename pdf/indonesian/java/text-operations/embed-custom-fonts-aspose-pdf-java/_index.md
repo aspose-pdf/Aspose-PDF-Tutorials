@@ -139,16 +139,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyematkan font khus
 Untuk terus mengeksplorasi kemampuan Aspose.PDF, pertimbangkan untuk mendalami fitur lain seperti penanganan formulir atau tanda tangan digital. Mulailah menerapkan teknik ini hari ini untuk meningkatkan alur kerja pemrosesan dokumen Anda!
 
 ## Bagian FAQ
-1. **Bisakah saya menyematkan beberapa font khusus dalam satu PDF?**
-   - Ya, Anda dapat menyematkan beberapa font kustom dengan mengonfigurasi beberapa `TextState` objek dengan font yang berbeda.
-2. **Bagaimana jika font tertanam saya tidak ditampilkan dengan benar di komputer lain?**
-   - Pastikan font tersebut memiliki lisensi yang sesuai untuk disematkan dan semua karakter yang diperlukan telah disertakan.
-3. **Bagaimana cara menangani perizinan untuk penggunaan komersial Aspose.PDF?**
-   - Beli lisensi dari [Situs web Aspose](https://purchase.aspose.com/buy) untuk menghapus batasan-batasan uji coba.
-4. **Apakah mungkin untuk mengotomatiskan proses ini dalam operasi batch?**
-   - Ya, Anda dapat menulis skrip untuk menghasilkan beberapa PDF dengan font tertanam secara terprogram.
-5. **Apa sajakah alternatif Aspose.PDF untuk menanamkan font khusus?**
-   - Pustaka lain seperti iText atau Apache PDFBox juga menawarkan kemampuan penyisipan font.
+
+**Bisakah saya menyematkan beberapa font khusus dalam satu PDF?**  
+Ya, Anda dapat menyematkan beberapa font kustom dengan mengonfigurasi beberapa `TextState` objek dengan font yang berbeda.
+
+**Bagaimana jika font tertanam saya tidak ditampilkan dengan benar di komputer lain?**  
+Pastikan font tersebut memiliki lisensi yang sesuai untuk disematkan dan semua karakter yang diperlukan telah disertakan.
+
+**Bagaimana cara menangani perizinan untuk penggunaan komersial Aspose.PDF?**  
+Beli lisensi dari [Situs web Aspose](https://purchase.aspose.com/buy) untuk menghapus batasan-batasan uji coba.
+
+**Apakah mungkin untuk mengotomatiskan proses ini dalam operasi batch?**  
+Ya, Anda dapat menulis skrip untuk menghasilkan beberapa PDF dengan font tertanam secara terprogram.
+
+**Apa sajakah alternatif Aspose.PDF untuk menanamkan font khusus?**  
+Pustaka lain seperti iText atau Apache PDFBox juga menawarkan kemampuan penyisipan font.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -152,16 +152,21 @@ W tym samouczku nauczyłeś się liczyć strony w dokumencie PDF za pomocą Aspo
 - Eksperymentuj, modyfikując kod, aby obsługiwać różne typy treści w dokumentach.
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF for .NET?**
-   - Jest to kompleksowa biblioteka umożliwiająca programistom programowe tworzenie, edycję i manipulowanie plikami PDF.
-2. **Jak zainstalować Aspose.PDF na moim komputerze?**
-   - Można go zainstalować za pomocą Menedżera pakietów NuGet, używając polecenia `Install-Package Aspose.PDF`.
-3. **Czy potrzebuję licencji na Aspose.PDF?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu użytkowania produkcyjnego bez ograniczeń należy zakupić lub ubiegać się o tymczasową licencję.
-4. **Czy mogę liczyć strony w istniejącym dokumencie PDF?**
-   - Tak, wystarczy załadować dokument za pomocą `Document doc = new Document("yourfile.pdf");` a następnie pobierz liczbę stron `doc.Pages.Count`.
-5. **Jakie typowe problemy występują podczas korzystania z Aspose.PDF dla .NET?**
-   - Do typowych problemów zalicza się nieprawidłową konfigurację licencji, niezgodność wersji lub błędy ścieżki pliku.
+
+**Do czego służy Aspose.PDF for .NET?**  
+Jest to kompleksowa biblioteka umożliwiająca programistom programowe tworzenie, edycję i manipulowanie plikami PDF.
+
+**Jak zainstalować Aspose.PDF na moim komputerze?**  
+Można go zainstalować za pomocą Menedżera pakietów NuGet, używając polecenia `Install-Package Aspose.PDF`.
+
+**Czy potrzebuję licencji na Aspose.PDF?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu użytkowania produkcyjnego bez ograniczeń należy zakupić lub ubiegać się o tymczasową licencję.
+
+**Czy mogę liczyć strony w istniejącym dokumencie PDF?**  
+Tak, wystarczy załadować dokument za pomocą `Document doc = new Document("yourfile.pdf");` a następnie pobierz liczbę stron `doc.Pages.Count`.
+
+**Jakie typowe problemy występują podczas korzystania z Aspose.PDF dla .NET?**  
+Do typowych problemów zalicza się nieprawidłową konfigurację licencji, niezgodność wersji lub błędy ścieżki pliku.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/)

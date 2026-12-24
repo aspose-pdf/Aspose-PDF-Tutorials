@@ -124,16 +124,21 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan konvertálhatsz egy PDF dokumen
 Készen állsz kipróbálni? Vezesd be a megoldást még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF for .NET elsődleges funkciója?**
-   - Lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását .NET alkalmazásokban.
-2. **Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet tesztelési célokra.
-3. **Milyen gyakori hibákat követek el PDF-ek EPUB-ba konvertálásakor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a hiányzó licencfájlok, ha szükségesek.
-4. **Lehetséges testreszabni a konverziós folyamatot?**
-   - Igen, használom `EpubSaveOptions`, testreszabhatja a dokumentumok konvertálásának módját.
-5. **Hogyan kezeli hatékonyan az Aspose.PDF a nagy PDF-eket?**
-   - A memóriakezelési legjobb gyakorlatok követésével és az erőforrás-felhasználás optimalizálásával az Aspose.PDF biztosítja a nagy fájlok hatékony kezelését.
+
+**Mi az Aspose.PDF for .NET elsődleges funkciója?**  
+Lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását .NET alkalmazásokban.
+
+**Használhatom az Aspose.PDF fájlt licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet tesztelési célokra.
+
+**Milyen gyakori hibákat követek el PDF-ek EPUB-ba konvertálásakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a hiányzó licencfájlok, ha szükségesek.
+
+**Lehetséges testreszabni a konverziós folyamatot?**  
+Igen, használom `EpubSaveOptions`, testreszabhatja a dokumentumok konvertálásának módját.
+
+**Hogyan kezeli hatékonyan az Aspose.PDF a nagy PDF-eket?**  
+A memóriakezelési legjobb gyakorlatok követésével és az erőforrás-felhasználás optimalizálásával az Aspose.PDF biztosítja a nagy fájlok hatékony kezelését.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

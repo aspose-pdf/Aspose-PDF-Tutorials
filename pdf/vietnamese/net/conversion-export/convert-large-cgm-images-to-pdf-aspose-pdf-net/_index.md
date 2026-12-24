@@ -117,16 +117,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách chuyển đ
 Tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung của Aspose.PDF hoặc tích hợp nó với các hệ thống khác để có giải pháp quản lý tài liệu nâng cao.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Tôi phải xử lý các tệp có kích thước lớn trong quá trình chuyển đổi như thế nào?**
-   - Tối ưu hóa kích thước trang và tệp xử lý hàng loạt để quản lý tài nguyên hiệu quả.
-2. **Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.PDF không?**
-   - Có, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài CGM.
-3. **Cách tốt nhất để khắc phục lỗi chuyển đổi là gì?**
-   - Kiểm tra đường dẫn tệp đầu vào và đảm bảo mọi phụ thuộc đều được cài đặt đúng.
-4. **Có thể tự động hóa quy trình này cho nhiều tệp không?**
-   - Chắc chắn rồi! Triển khai xử lý hàng loạt trong tập lệnh của bạn để đạt hiệu quả.
-5. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký giấy phép dùng thử miễn phí.
+
+**Tôi phải xử lý các tệp có kích thước lớn trong quá trình chuyển đổi như thế nào?**  
+Tối ưu hóa kích thước trang và tệp xử lý hàng loạt để quản lý tài nguyên hiệu quả.
+
+**Tôi có thể chuyển đổi các định dạng hình ảnh khác bằng Aspose.PDF không?**  
+Có, Aspose.PDF hỗ trợ nhiều định dạng hình ảnh khác nhau ngoài CGM.
+
+**Cách tốt nhất để khắc phục lỗi chuyển đổi là gì?**  
+Kiểm tra đường dẫn tệp đầu vào và đảm bảo mọi phụ thuộc đều được cài đặt đúng.
+
+**Có thể tự động hóa quy trình này cho nhiều tệp không?**  
+Chắc chắn rồi! Triển khai xử lý hàng loạt trong tập lệnh của bạn để đạt hiệu quả.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký giấy phép dùng thử miễn phí.
 
 ## Tài nguyên
 - **Tài liệu**Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu PDF .NET của Aspose](https://reference.aspose.com/pdf/net/).

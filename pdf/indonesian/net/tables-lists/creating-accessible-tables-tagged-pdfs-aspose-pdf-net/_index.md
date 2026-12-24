@@ -199,20 +199,20 @@ Anda kini telah mempelajari cara membuat tabel bergaya dalam PDF yang diberi tag
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Ini adalah pustaka lengkap yang dirancang untuk memanipulasi dokumen PDF dalam berbagai cara, termasuk membuat, mengedit, dan mengonversinya.
+**Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka lengkap yang dirancang untuk memanipulasi dokumen PDF dalam berbagai cara, termasuk membuat, mengedit, dan mengonversinya.
 
-2. **Bagaimana cara memastikan meja saya dapat diakses?**
-   - Gunakan teks alternatif untuk tajuk tabel dan sel, dan pertahankan struktur logis dalam dokumen Anda.
+**Bagaimana cara memastikan meja saya dapat diakses?**  
+Gunakan teks alternatif untuk tajuk tabel dan sel, dan pertahankan struktur logis dalam dokumen Anda.
 
-3. **Bisakah Aspose.PDF menangani dokumen besar secara efisien?**
-   - Ya, dengan teknik manajemen memori yang tepat di .NET, Anda dapat mengelola dokumen besar secara efektif.
+**Bisakah Aspose.PDF menangani dokumen besar secara efisien?**  
+Ya, dengan teknik manajemen memori yang tepat di .NET, Anda dapat mengelola dokumen besar secara efektif.
 
-4. **Apa itu kepatuhan PDF/UA?**
-   - Ini mengacu pada kepatuhan terhadap standar Aksesibilitas Universal PDF, yang memastikan dokumen dapat diakses oleh semua pengguna.
+**Apa itu kepatuhan PDF/UA?**  
+Ini mengacu pada kepatuhan terhadap standar Aksesibilitas Universal PDF, yang memastikan dokumen dapat diakses oleh semua pengguna.
 
-5. **Apakah ada batasan saat menggunakan Aspose.PDF secara gratis?**
-   - Versi uji coba gratis mungkin memiliki beberapa batasan pada ukuran dokumen dan fitur dibandingkan dengan versi berlisensi.
+**Apakah ada batasan saat menggunakan Aspose.PDF secara gratis?**  
+Versi uji coba gratis mungkin memiliki beberapa batasan pada ukuran dokumen dan fitur dibandingkan dengan versi berlisensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://docs.aspose.com/pdf/net/)

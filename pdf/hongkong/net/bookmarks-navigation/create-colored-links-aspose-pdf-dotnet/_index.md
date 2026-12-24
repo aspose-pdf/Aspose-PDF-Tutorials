@@ -153,16 +153,20 @@ contentEditor.Save(outputFilePath);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF？**
-   - 用於在 .NET 應用程式中建立和操作 PDF 文件的強大庫。
-2. **如何更改 PDF 中連結的顏色？**
-   - 使用 `Color` 參數 `CreateApplicationLink` 方法來指定您想要的顏色。
-3. **我可以新增現有文件的連結嗎？**
-   - 是的，使用 `PdfContentEditor` 開啟並修改現有的 PDF 檔案。
-4. **使用 Aspose.PDF 時有哪些常見問題？**
-   - 確保所有依賴項都正確安裝並檢查程式碼中的語法錯誤。
-5. **如何優化我的 PDF 處理應用程式的效能？**
-   - 有效管理資源，盡可能使用批次操作，並編寫乾淨、有效率的程式碼。
+**什麼是 Aspose.PDF？**  
+用於在 .NET 應用程式中建立和操作 PDF 文件的強大庫。
+
+**如何更改 PDF 中連結的顏色？**  
+使用 `Color` 參數 `CreateApplicationLink` 方法來指定您想要的顏色。
+
+**我可以新增現有文件的連結嗎？**  
+是的，使用 `PdfContentEditor` 開啟並修改現有的 PDF 檔案。
+
+**使用 Aspose.PDF 時有哪些常見問題？**  
+確保所有依賴項都正確安裝並檢查程式碼中的語法錯誤。
+
+**如何優化我的 PDF 處理應用程式的效能？**  
+有效管理資源，盡可能使用批次操作，並編寫乾淨、有效率的程式碼。
 
 ## 資源
 - **文件:** [Aspose.PDF .NET參考](https://reference.aspose.com/pdf/net/)

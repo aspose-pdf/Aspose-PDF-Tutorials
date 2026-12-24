@@ -113,16 +113,21 @@ Az útmutató követésével megtanultad, hogyan tilthatod le a PDF dokumentumok
 Fedezze fel az Aspose.PDF további funkcióit különböző konfigurációkkal kísérletezve, vagy nagyobb projektekbe integrálva.
 
 ## GYIK szekció
-1. **Használhatom ezt a módszert az erőforrások újbóli tömörítésére?**
-   - Igen, engedélyezze a tömörítést az encoding tulajdonság alapértelmezett értékre való visszaállításával.
-2. **Van-e korlátozás a beágyazott fájlok méretére?**
-   - A PDF fájlok méretét gondosan kezelje; a nagy méretek befolyásolhatják a teljesítményt.
-3. **Mi van, ha IOException hibába ütközöm?**
-   - Győződj meg róla, hogy minden elérési út helyes, és a kivételeket szabályosan kezeled a kódodban.
-4. **Szükségem van licencre minden funkcióhoz?**
-   - Bizonyos funkciókhoz licenc szükséges lehet; a részletekért lásd az Aspose dokumentációját.
-5. **Használhatom ezt a módszert nem szöveges fájlokkal?**
-   - Igen, bármilyen fájltípus beágyazható tömörítés nélkül, ugyanazzal a megközelítéssel.
+
+**Használhatom ezt a módszert az erőforrások újbóli tömörítésére?**  
+Igen, engedélyezze a tömörítést az encoding tulajdonság alapértelmezett értékre való visszaállításával.
+
+**Van-e korlátozás a beágyazott fájlok méretére?**  
+A PDF fájlok méretét gondosan kezelje; a nagy méretek befolyásolhatják a teljesítményt.
+
+**Mi van, ha IOException hibába ütközöm?**  
+Győződj meg róla, hogy minden elérési út helyes, és a kivételeket szabályosan kezeled a kódodban.
+
+**Szükségem van licencre minden funkcióhoz?**  
+Bizonyos funkciókhoz licenc szükséges lehet; a részletekért lásd az Aspose dokumentációját.
+
+**Használhatom ezt a módszert nem szöveges fájlokkal?**  
+Igen, bármilyen fájltípus beágyazható tömörítés nélkül, ugyanazzal a megközelítéssel.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF Java API referencia](https://reference.aspose.com/pdf/java/)

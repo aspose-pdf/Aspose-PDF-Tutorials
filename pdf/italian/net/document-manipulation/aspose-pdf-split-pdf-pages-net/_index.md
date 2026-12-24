@@ -113,20 +113,21 @@ A questo punto, dovresti essere in grado di suddividere le pagine PDF utilizzand
 **invito all'azione**Prova a implementare questa soluzione nel tuo prossimo progetto e scopri tutte le potenzialità della gestione dei documenti PDF senza sforzo!
 
 ## Sezione FAQ
-1. **Posso dividere un PDF protetto da password?**
-   - Sarà necessario fornire la password corretta quando si apre il documento utilizzando Aspose.PDF `Document` classe.
 
-2. **In che modo Aspose.PDF gestisce in modo efficiente i file di grandi dimensioni?**
-   - Utilizza tecniche efficienti di gestione della memoria e consente l'elaborazione in batch per prestazioni ottimali.
+**Posso dividere un PDF protetto da password?**  
+Sarà necessario fornire la password corretta quando si apre il documento utilizzando Aspose.PDF `Document` classe.
 
-3. **È possibile dividere i PDF anche in .NET Core?**
-   - Sì, Aspose.PDF supporta sia gli ambienti .NET Framework che .NET Core.
+**In che modo Aspose.PDF gestisce in modo efficiente i file di grandi dimensioni?**  
+Utilizza tecniche efficienti di gestione della memoria e consente l'elaborazione in batch per prestazioni ottimali.
 
-4. **Posso personalizzare i nomi dei file di output quando salvo pagine divise?**
-   - Assolutamente! Modifica il `newDocument.Save` percorso per includere tutte le convenzioni di denominazione desiderate.
+**È possibile dividere i PDF anche in .NET Core?**  
+Sì, Aspose.PDF supporta sia gli ambienti .NET Framework che .NET Core.
 
-5. **Cosa succede se durante l'elaborazione riscontro un errore "file non trovato"?**
-   - Controlla attentamente i percorsi delle directory e assicurati che siano impostati tutti i permessi necessari per la lettura e la scrittura dei file.
+**Posso personalizzare i nomi dei file di output quando salvo pagine divise?**  
+Assolutamente! Modifica il `newDocument.Save` percorso per includere tutte le convenzioni di denominazione desiderate.
+
+**Cosa succede se durante l'elaborazione riscontro un errore "file non trovato"?**  
+Controlla attentamente i percorsi delle directory e assicurati che siano impostati tutti i permessi necessari per la lettura e la scrittura dei file.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

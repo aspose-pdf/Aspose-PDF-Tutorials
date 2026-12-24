@@ -139,16 +139,21 @@ En este tutorial, explicamos cómo recuperar diversas propiedades de páginas PD
 ¿Listo para empezar a experimentar? ¡Intenta implementar esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la diferencia entre ArtBox y MediaBox?**
-   - *Caja de arte* define el área destinada a mostrar el contenido, mientras que *MediaBox* Representa el tamaño físico completo de la página, incluidas las áreas no imprimibles.
-2. **¿Puedo extraer propiedades de todas las páginas de un documento PDF?**
-   - Sí, iterar sobre `pdfDocument.Pages` para acceder y recuperar propiedades de cada página individualmente.
-3. **¿Cómo manejo archivos PDF cifrados con Aspose.PDF para .NET?**
-   - Utilice el `Decrypt()` método si tiene permiso para acceder al contenido o utilizar las credenciales proporcionadas por el propietario del documento.
-4. **¿Cuáles son los problemas comunes al recuperar propiedades de PDF?**
-   - Las rutas de archivo incorrectas, los formatos PDF no compatibles y la falta de dependencias pueden provocar errores. Asegúrese de que se cumplan todos los requisitos previos antes de ejecutar el código.
-5. **¿Existe un límite en la cantidad de páginas que puedo procesar con Aspose.PDF para .NET?**
-   - No hay un límite de páginas inherente, pero el rendimiento puede variar según los recursos del sistema y la complejidad del documento.
+
+**¿Cuál es la diferencia entre ArtBox y MediaBox?**  
+*Caja de arte* define el área destinada a mostrar el contenido, mientras que *MediaBox* Representa el tamaño físico completo de la página, incluidas las áreas no imprimibles.
+
+**¿Puedo extraer propiedades de todas las páginas de un documento PDF?**  
+Sí, iterar sobre `pdfDocument.Pages` para acceder y recuperar propiedades de cada página individualmente.
+
+**¿Cómo manejo archivos PDF cifrados con Aspose.PDF para .NET?**  
+Utilice el `Decrypt()` método si tiene permiso para acceder al contenido o utilizar las credenciales proporcionadas por el propietario del documento.
+
+**¿Cuáles son los problemas comunes al recuperar propiedades de PDF?**  
+Las rutas de archivo incorrectas, los formatos PDF no compatibles y la falta de dependencias pueden provocar errores. Asegúrese de que se cumplan todos los requisitos previos antes de ejecutar el código.
+
+**¿Existe un límite en la cantidad de páginas que puedo procesar con Aspose.PDF para .NET?**  
+No hay un límite de páginas inherente, pero el rendimiento puede variar según los recursos del sistema y la complejidad del documento.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

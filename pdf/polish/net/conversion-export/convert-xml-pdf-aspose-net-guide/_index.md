@@ -120,20 +120,21 @@ W tym samouczku nauczyłeś się, jak konwertować dane XML na dokumenty PDF za 
 Eksperymentuj z różnymi schematami XML i poznaj więcej funkcji Aspose.PDF, takich jak obsługa adnotacji i zaawansowane opcje formatowania.
 
 ## Sekcja FAQ (H2)
-1. **Jak ubiegać się o tymczasową licencję na Aspose.PDF?**  
-   Poproś o to [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i użyj `SetLicense` metodę w kodzie.
-   
-2. **Czy mogę przekonwertować plik XML z niestandardowymi przestrzeniami nazw do pliku PDF?**  
-   Tak, upewnij się, że Twój plik XML jest zgodny ze schematem Aspose.PDF, aby konwersja się powiodła.
 
-3. **Jaki jest maksymalny rozmiar pliku XML, który mogę przekonwertować?**  
-   Choć nie ma ścisłych ograniczeń, duże pliki mogą mieć wpływ na wydajność i wykorzystanie pamięci.
+**Jak ubiegać się o tymczasową licencję na Aspose.PDF?**  
+Poproś o to [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i użyj `SetLicense` metodę w kodzie.
 
-4. **Jak radzić sobie z błędami w procesie konwersji?**  
-   Zaimplementuj bloki try-catch wokół logiki konwersji, aby skutecznie zarządzać wyjątkami.
+**Czy mogę przekonwertować plik XML z niestandardowymi przestrzeniami nazw do pliku PDF?**  
+Tak, upewnij się, że Twój plik XML jest zgodny ze schematem Aspose.PDF, aby konwersja się powiodła.
 
-5. **Czy Aspose.PDF można używać w aplikacjach w chmurze?**  
-   Oczywiście! Można go zintegrować z różnymi środowiskami, w tym Azure Functions lub AWS Lambda.
+**Jaki jest maksymalny rozmiar pliku XML, który mogę przekonwertować?**  
+Choć nie ma ścisłych ograniczeń, duże pliki mogą mieć wpływ na wydajność i wykorzystanie pamięci.
+
+**Jak radzić sobie z błędami w procesie konwersji?**  
+Zaimplementuj bloki try-catch wokół logiki konwersji, aby skutecznie zarządzać wyjątkami.
+
+**Czy Aspose.PDF można używać w aplikacjach w chmurze?**  
+Oczywiście! Można go zintegrować z różnymi środowiskami, w tym Azure Functions lub AWS Lambda.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -163,16 +163,21 @@ Az útmutató követésével megtanultad, hogyan exportálhatsz Excel munkalapad
 - Kísérletezz a funkció nagyobb alkalmazásokba vagy munkafolyamatokba való integrálásával.
 
 ## GYIK szekció
-1. **Testreszabhatom a cellaszegélyeket és -színeket?**
-   - Igen, használhatod `BorderInfo` a szegély tulajdonságainak beállításához és a színbeállítások használatához minden cellához.
-2. **Mi van, ha az Excel fájlom több munkalapot tartalmaz?**
-   - Meg kell adnia, hogy melyik munkalapot exportálja az index módosításával. `workbook.Worksheets`.
-3. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Fontolja meg az adatok kötegelt feldolgozását és aszinkron módszerek használatát nagy fájlok kezeléséhez.
-4. **Integrálható ez a módszer webes alkalmazásokkal?**
-   - Igen, az Aspose.PDF használható mind asztali, mind webes alkalmazásokban, beleértve az ASP.NET projekteket is.
-5. **Hol találok további példákat az Aspose.PDF használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
+
+**Testreszabhatom a cellaszegélyeket és -színeket?**  
+Igen, használhatod `BorderInfo` a szegély tulajdonságainak beállításához és a színbeállítások használatához minden cellához.
+
+**Mi van, ha az Excel fájlom több munkalapot tartalmaz?**  
+Meg kell adnia, hogy melyik munkalapot exportálja az index módosításával. `workbook.Worksheets`.
+
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Fontolja meg az adatok kötegelt feldolgozását és aszinkron módszerek használatát nagy fájlok kezeléséhez.
+
+**Integrálható ez a módszer webes alkalmazásokkal?**  
+Igen, az Aspose.PDF használható mind asztali, mind webes alkalmazásokban, beleértve az ASP.NET projekteket is.
+
+**Hol találok további példákat az Aspose.PDF használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

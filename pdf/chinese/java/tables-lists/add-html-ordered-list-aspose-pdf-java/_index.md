@@ -90,16 +90,22 @@ doc.save(outputDir + "/AddHTMLOrderedListIntoDocuments_out.pdf");
 ### 号召性用语
 在您的下一个项目中尝试实施此解决方案！探索各种 HTML 格式，并使用 Aspose.PDF 解锁新的可能性。
 ## 常见问题解答部分
-1. **除了列表之外，我可以将此方法用于其他类型的内容吗？**
-   - 是的， `HtmlFragment` 可以处理各种 HTML 元素。
-2. **如果我的列表在 PDF 中显示不正确怎么办？**
-   - 确保您的 HTML 格式正确并且 CSS 样式受 Aspose.PDF 支持。
-3. **如何解决 Aspose.PDF 的问题？**
-   - 咨询 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区支持和指导。
-4. **使用 HtmlFragment 添加的内容量有限制吗？**
-   - 虽然没有严格的限制，但如果 HTML 内容非常大，性能可能会下降。
-5. **我可以将此功能集成到现有的 Java 应用程序中吗？**
-   - 当然！Aspose.PDF 可以与现有的 Java 项目顺利集成。
+
+**除了列表之外，我可以将此方法用于其他类型的内容吗？**  
+是的， `HtmlFragment` 可以处理各种 HTML 元素。
+
+**如果我的列表在 PDF 中显示不正确怎么办？**  
+确保您的 HTML 格式正确并且 CSS 样式受 Aspose.PDF 支持。
+
+**如何解决 Aspose.PDF 的问题？**  
+咨询 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区支持和指导。
+
+**使用 HtmlFragment 添加的内容量有限制吗？**  
+虽然没有严格的限制，但如果 HTML 内容非常大，性能可能会下降。
+
+**我可以将此功能集成到现有的 Java 应用程序中吗？**  
+当然！Aspose.PDF 可以与现有的 Java 项目顺利集成。
+
 ## 资源
 - **文档**： [Aspose PDF Java 文档](https://reference.aspose.com/pdf/java/)
 - **下载**： [Aspose PDF Java 版本](https://releases.aspose.com/pdf/java/)

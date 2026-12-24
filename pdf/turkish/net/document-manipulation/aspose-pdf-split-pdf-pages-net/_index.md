@@ -113,20 +113,21 @@ Bu işlevselliği daha büyük uygulamalara entegre ederek veya düzenli PDF iş
 **Harekete Geçirici Mesaj**Bu çözümü bir sonraki projenizde uygulamayı deneyin ve PDF belgelerini zahmetsizce yönetmenin tüm potansiyelini ortaya çıkarın!
 
 ## SSS Bölümü
-1. **Şifreyle korunan bir PDF'yi bölebilir miyim?**
-   - Aspose.PDF'yi kullanarak belgeyi açarken doğru parolayı girmeniz gerekecektir. `Document` sınıf.
 
-2. **Aspose.PDF büyük dosyaları nasıl verimli bir şekilde işler?**
-   - Verimli bellek yönetim tekniklerini kullanır ve optimum performans için toplu işleme olanak tanır.
+**Şifreyle korunan bir PDF'yi bölebilir miyim?**  
+Aspose.PDF'yi kullanarak belgeyi açarken doğru parolayı girmeniz gerekecektir. `Document` sınıf.
 
-3. **PDF'leri bölmek .NET Core'da da mümkün mü?**
-   - Evet, Aspose.PDF hem .NET Framework hem de .NET Core ortamlarını destekler.
+**Aspose.PDF büyük dosyaları nasıl verimli bir şekilde işler?**  
+Verimli bellek yönetim tekniklerini kullanır ve optimum performans için toplu işleme olanak tanır.
 
-4. **Bölünmüş sayfaları kaydederken çıktı dosyası adlarını özelleştirebilir miyim?**
-   - Kesinlikle! Değiştir `newDocument.Save` İstenilen adlandırma kurallarının dahil edileceği yol.
+**PDF'leri bölmek .NET Core'da da mümkün mü?**  
+Evet, Aspose.PDF hem .NET Framework hem de .NET Core ortamlarını destekler.
 
-5. **İşlem sırasında "dosya bulunamadı" hatasıyla karşılaşırsam ne olur?**
-   - Dizin yollarınızı iki kez kontrol edin ve dosyaları okumak ve yazmak için gerekli tüm izinlerin ayarlandığından emin olun.
+**Bölünmüş sayfaları kaydederken çıktı dosyası adlarını özelleştirebilir miyim?**  
+Kesinlikle! Değiştir `newDocument.Save` İstenilen adlandırma kurallarının dahil edileceği yol.
+
+**İşlem sırasında "dosya bulunamadı" hatasıyla karşılaşırsam ne olur?**  
+Dizin yollarınızı iki kez kontrol edin ve dosyaları okumak ve yazmak için gerekli tüm izinlerin ayarlandığından emin olun.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -178,20 +178,20 @@ Je hebt geleerd hoe je een PDF met transparante elementen maakt met Aspose.PDF v
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.PDF voor Java gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt de gratis proefversie uitproberen met beperkte functionaliteit.
+**Kan ik Aspose.PDF voor Java gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt de gratis proefversie uitproberen met beperkte functionaliteit.
 
-2. **Hoe verwerk ik grote PDF-bestanden in Java met Aspose.PDF?**
-   - Optimaliseer het gebruik van bronnen en beheer het geheugen efficiënt om grotere documenten te kunnen verwerken.
+**Hoe verwerk ik grote PDF-bestanden in Java met Aspose.PDF?**  
+Optimaliseer het gebruik van bronnen en beheer het geheugen efficiënt om grotere documenten te kunnen verwerken.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het instellen van Aspose.PDF?**
-   - Zorg ervoor dat alle afhankelijkheden correct zijn toegevoegd en dat de omgeving correct is geconfigureerd.
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van Aspose.PDF?**  
+Zorg ervoor dat alle afhankelijkheden correct zijn toegevoegd en dat de omgeving correct is geconfigureerd.
 
-4. **Kan ik ook transparantie toevoegen aan afbeeldingen?**
-   - Hoewel deze tutorial zich richt op vormen en tekst, kunt u soortgelijke concepten toepassen op afbeeldingen met behulp van `ImageStamp`.
+**Kan ik ook transparantie toevoegen aan afbeeldingen?**  
+Hoewel deze tutorial zich richt op vormen en tekst, kunt u soortgelijke concepten toepassen op afbeeldingen met behulp van `ImageStamp`.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF voor Java?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en voorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF voor Java?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/).

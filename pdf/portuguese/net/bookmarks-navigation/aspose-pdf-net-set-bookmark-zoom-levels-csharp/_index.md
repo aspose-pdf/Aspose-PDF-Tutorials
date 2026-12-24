@@ -122,16 +122,21 @@ Parabéns! Você agora domina a arte de definir níveis de zoom em favoritos usa
 - Explore outras opções de personalização disponíveis na biblioteca Aspose.PDF.
 
 ## Seção de perguntas frequentes
-1. **Como começar a usar o Aspose.PDF para .NET?**
-   - Instale via NuGet e importe os namespaces necessários no seu projeto.
-2. **Posso definir diferentes níveis de zoom para vários favoritos?**
-   - Sim, crie separadamente `OutlineItemCollection` objetos com distintos `XYZExplicitDestination` configurações.
-3. **O que significa o parâmetro '0' em XYZExplicitDestination?**
-   - Representa a visualização de página inteira (nível de zoom 0).
-4. **É possível aplicar esse recurso a PDFs recém-criados?**
-   - Com certeza! Você pode adicionar marcadores e definir níveis de zoom durante o processo de criação.
-5. **Onde posso encontrar recursos mais avançados do Aspose.PDF?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/pdf/net/) para um guia completo.
+
+**Como começar a usar o Aspose.PDF para .NET?**  
+Instale via NuGet e importe os namespaces necessários no seu projeto.
+
+**Posso definir diferentes níveis de zoom para vários favoritos?**  
+Sim, crie separadamente `OutlineItemCollection` objetos com distintos `XYZExplicitDestination` configurações.
+
+**O que significa o parâmetro '0' em XYZExplicitDestination?**  
+Representa a visualização de página inteira (nível de zoom 0).
+
+**É possível aplicar esse recurso a PDFs recém-criados?**  
+Com certeza! Você pode adicionar marcadores e definir níveis de zoom durante o processo de criação.
+
+**Onde posso encontrar recursos mais avançados do Aspose.PDF?**  
+Visita [Documentação Aspose](https://reference.aspose.com/pdf/net/) para um guia completo.
 
 ## Recursos
 - **Documentação**: [Aspose PDF .NET Docs](https://reference.aspose.com/pdf/net/)

@@ -153,16 +153,21 @@ Ao trabalhar com Aspose.PDF para .NET, considere as seguintes dicas de desempenh
 Criar e configurar documentos PDF com botões de opção no .NET usando o Aspose.PDF é um processo simples. Ao seguir este tutorial, você adquiriu as habilidades necessárias para gerar PDFs interativos que podem aprimorar o engajamento do usuário e otimizar os processos de coleta de dados. Continue explorando os recursos adicionais do Aspose.PDF para obter recursos mais avançados de manipulação de documentos.
 
 ## Seção de perguntas frequentes
-1. **Quais são algumas alternativas ao Aspose.PDF para .NET?**
-   - Alternativas incluem iTextSharp, PDFsharp e Docotic.Pdf. Cada um possui recursos e modelos de licenciamento exclusivos.
-2. **Como adiciono mais opções de botões de opção?**
-   - Basta criar adicionais `RadioButtonOptionField` instâncias e adicioná-las ao `RadioButtonField`.
-3. **Posso personalizar ainda mais a aparência dos botões de opção?**
-   - Sim, explore as propriedades de `RadioButtonOptionField` para estilo avançado.
-4. **Aspose.PDF é adequado para processamento de documentos em larga escala?**
-   - Com certeza, ele foi projetado para lidar com operações extensas de PDF de forma eficiente.
-5. **Como soluciono problemas ao salvar documentos?**
-   - Verifique os caminhos dos arquivos e certifique-se de que você tenha as permissões necessárias.
+
+**Quais são algumas alternativas ao Aspose.PDF para .NET?**  
+Alternativas incluem iTextSharp, PDFsharp e Docotic.Pdf. Cada um possui recursos e modelos de licenciamento exclusivos.
+
+**Como adiciono mais opções de botões de opção?**  
+Basta criar adicionais `RadioButtonOptionField` instâncias e adicioná-las ao `RadioButtonField`.
+
+**Posso personalizar ainda mais a aparência dos botões de opção?**  
+Sim, explore as propriedades de `RadioButtonOptionField` para estilo avançado.
+
+**Aspose.PDF é adequado para processamento de documentos em larga escala?**  
+Com certeza, ele foi projetado para lidar com operações extensas de PDF de forma eficiente.
+
+**Como soluciono problemas ao salvar documentos?**  
+Verifique os caminhos dos arquivos e certifique-se de que você tenha as permissões necessárias.
 
 ## Recursos
 - **Documentação:** [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

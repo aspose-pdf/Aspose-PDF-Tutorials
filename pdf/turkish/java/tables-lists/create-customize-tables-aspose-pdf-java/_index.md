@@ -186,16 +186,21 @@ Bu eğitim boyunca, Java için Aspose.PDF kullanarak PDF'lerde tabloların nası
 Neden denemiyorsunuz? Aspose.PDF for Java'yı kullanarak PDF'lerinizi bugün özelleştirilmiş tablolarla geliştirin!
 
 ## SSS Bölümü
-1. **Java için Aspose.PDF ne için kullanılır?**
-   - Java uygulamalarında PDF dosyaları oluşturmak, değiştirmek ve düzenlemek için kullanılan bir kütüphanedir.
-2. **PDF'deki tabloma birden fazla sütun nasıl eklerim?**
-   - İstenilen genişlikleri bir dize dizisi olarak tanımlayın ve kullanın `setColumnWidths()` Table nesnenizdeki yöntem.
-3. **Aspose.PDF for Java'da bir tablonun kenarlık kalınlığını ayarlayabilir miyim?**
-   - Evet, kenarlık kalınlığını kullanarak özelleştirebilirsiniz. `BorderInfo` Sınırları belirlerken sınıf.
-4. **Belgemde çok sayıda tablo varsa performans sorunu yaşar mıyım?**
-   - Verimli bellek yönetimi ve akış kullanımı gibi en iyi uygulamaları izleyerek performans optimize edilebilir.
-5. **Java için Aspose.PDF ile ilgili sorunlarla karşılaşırsam nasıl destek alabilirim?**
-   - Topluluk forumunu kullanın veya resmi kanallar aracılığıyla Aspose destek ekibiyle iletişime geçin.
+
+**Java için Aspose.PDF ne için kullanılır?**  
+Java uygulamalarında PDF dosyaları oluşturmak, değiştirmek ve düzenlemek için kullanılan bir kütüphanedir.
+
+**PDF'deki tabloma birden fazla sütun nasıl eklerim?**  
+İstenilen genişlikleri bir dize dizisi olarak tanımlayın ve kullanın `setColumnWidths()` Table nesnenizdeki yöntem.
+
+**Aspose.PDF for Java'da bir tablonun kenarlık kalınlığını ayarlayabilir miyim?**  
+Evet, kenarlık kalınlığını kullanarak özelleştirebilirsiniz. `BorderInfo` Sınırları belirlerken sınıf.
+
+**Belgemde çok sayıda tablo varsa performans sorunu yaşar mıyım?**  
+Verimli bellek yönetimi ve akış kullanımı gibi en iyi uygulamaları izleyerek performans optimize edilebilir.
+
+**Java için Aspose.PDF ile ilgili sorunlarla karşılaşırsam nasıl destek alabilirim?**  
+Topluluk forumunu kullanın veya resmi kanallar aracılığıyla Aspose destek ekibiyle iletişime geçin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/java/)

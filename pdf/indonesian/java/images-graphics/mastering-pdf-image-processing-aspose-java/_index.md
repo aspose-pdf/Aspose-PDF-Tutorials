@@ -167,16 +167,21 @@ Anda kini telah menguasai cara memuat PDF, menelusuri halaman-halamannya, mengid
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur-fitur lain yang ditawarkan oleh Aspose.PDF seperti ekstraksi teks atau konversi PDF. Cobalah menerapkan teknik-teknik ini dalam proyek Anda berikutnya untuk melihat bagaimana teknik-teknik ini dapat memperlancar alur kerja Anda!
 
 ## Bagian FAQ
-1. **Berapa versi Java minimum yang diperlukan untuk Aspose.PDF?**
-   - JDK 8 atau lebih tinggi direkomendasikan.
-2. **Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**
-   - Proses halaman secara bertahap dan kelola sumber daya secara efektif untuk mengoptimalkan kinerja.
-3. **Dapatkah saya menggunakan Aspose.PDF dalam proyek komersial?**
-   - Ya, tetapi Anda harus membeli lisensi untuk penggunaan jangka panjang.
-4. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan lengkap dan contoh kode.
-5. **Bagaimana cara memecahkan masalah dengan Aspose.PDF?**
-   - Periksa masalah umum di [forum dukungan](https://forum.aspose.com/c/pdf/10) atau lihat dokumentasi resmi.
+
+**Berapa versi Java minimum yang diperlukan untuk Aspose.PDF?**  
+JDK 8 atau lebih tinggi direkomendasikan.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**  
+Proses halaman secara bertahap dan kelola sumber daya secara efektif untuk mengoptimalkan kinerja.
+
+**Dapatkah saya menggunakan Aspose.PDF dalam proyek komersial?**  
+Ya, tetapi Anda harus membeli lisensi untuk penggunaan jangka panjang.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan lengkap dan contoh kode.
+
+**Bagaimana cara memecahkan masalah dengan Aspose.PDF?**  
+Periksa masalah umum di [forum dukungan](https://forum.aspose.com/c/pdf/10) atau lihat dokumentasi resmi.
 
 ## Sumber daya
 - **Dokumentasi**: https://reference.aspose.com/pdf/java/

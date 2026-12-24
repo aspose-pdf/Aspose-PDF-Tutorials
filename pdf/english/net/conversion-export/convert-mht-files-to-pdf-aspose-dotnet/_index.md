@@ -180,20 +180,20 @@ Ready to try it out? Dive into the code and start converting your MHT files toda
 
 ## FAQ Section
 
-1. **What is an MHT file?**
-   - An MHT file is a web archive format that stores HTML content along with all its associated resources (like images, scripts) in a single file.
+**What is an MHT file?**  
+An MHT file is a web archive format that stores HTML content along with all its associated resources (like images, scripts) in a single file.
 
-2. **How do I troubleshoot conversion errors?**
-   - Check for correct paths and ensure the Aspose.PDF library is properly installed. Review any error messages for clues on what might be wrong.
+**How do I troubleshoot conversion errors?**  
+Check for correct paths and ensure the Aspose.PDF library is properly installed. Review any error messages for clues on what might be wrong.
 
-3. **Can I convert multiple MHT files at once?**
-   - Yes, you can loop through a directory of MHT files and apply the conversion process to each one.
+**Can I convert multiple MHT files at once?**  
+Yes, you can loop through a directory of MHT files and apply the conversion process to each one.
 
-4. **Is there a limit to file size or number of pages?**
-   - Aspose.PDF is robust but always test with your specific use case to ensure performance remains optimal.
+**Is there a limit to file size or number of pages?**  
+Aspose.PDF is robust but always test with your specific use case to ensure performance remains optimal.
 
-5. **How do I obtain a free trial license for Aspose.PDF?**
-   - Visit the [Aspose download page](https://releases.aspose.com/pdf/net/) and follow instructions for obtaining a trial version or temporary license.
+**How do I obtain a free trial license for Aspose.PDF?**  
+Visit the [Aspose download page](https://releases.aspose.com/pdf/net/) and follow instructions for obtaining a trial version or temporary license.
 
 ## Resources
 

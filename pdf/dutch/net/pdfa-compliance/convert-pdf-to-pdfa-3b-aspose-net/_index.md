@@ -132,20 +132,20 @@ In deze tutorial hebben we uitgelegd hoe je PDF-bestanden kunt converteren naar 
 
 ## FAQ-sectie
 
-1. **Wat is PDF/A-3B?**
-   - PDF/A-3B is een ISO-gestandaardiseerde versie van PDF, speciaal voor digitale bewaring op de lange termijn.
-   
-2. **Kan ik Aspose.PDF gebruiken met andere .NET-versies?**
-   - Ja, het ondersteunt .NET Framework en .NET Core (3.0+).
-   
-3. **Hoe ga ik om met conversiefouten?**
-   - Gebruik `ConvertErrorAction.Delete` om niet-converteerbare elementen te beheren.
-   
-4. **Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/).
-   
-5. **Wat zijn enkele veelvoorkomende problemen bij PDF-conversie?**
-   - Ontoegankelijke invoerbestanden of niet-ondersteunde inhoudstypen kunnen tot fouten leiden.
+**Wat is PDF/A-3B?**  
+PDF/A-3B is een ISO-gestandaardiseerde versie van PDF, speciaal voor digitale bewaring op de lange termijn.
+
+**Kan ik Aspose.PDF gebruiken met andere .NET-versies?**  
+Ja, het ondersteunt .NET Framework en .NET Core (3.0+).
+
+**Hoe ga ik om met conversiefouten?**  
+Gebruik `ConvertErrorAction.Delete` om niet-converteerbare elementen te beheren.
+
+**Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/).
+
+**Wat zijn enkele veelvoorkomende problemen bij PDF-conversie?**  
+Ontoegankelijke invoerbestanden of niet-ondersteunde inhoudstypen kunnen tot fouten leiden.
 
 ## Bronnen
 

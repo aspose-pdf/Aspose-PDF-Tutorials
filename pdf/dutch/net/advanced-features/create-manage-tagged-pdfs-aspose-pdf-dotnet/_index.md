@@ -158,20 +158,20 @@ Ontdek de geavanceerdere functies van Aspose.PDF, zoals het toevoegen van afbeel
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat mijn PDF's volledig toegankelijk zijn?**
-   - Maak uitgebreid gebruik van tags en definieer taal en titels voor betere toegankelijkheid.
+**Hoe zorg ik ervoor dat mijn PDF's volledig toegankelijk zijn?**  
+Maak uitgebreid gebruik van tags en definieer taal en titels voor betere toegankelijkheid.
 
-2. **Kan ik Aspose.PDF gebruiken in een commerciële toepassing?**
-   - Ja, nadat u een licentie hebt gekocht of een tijdelijke licentie hebt gekregen ter evaluatie.
+**Kan ik Aspose.PDF gebruiken in een commerciële toepassing?**  
+Ja, nadat u een licentie hebt gekocht of een tijdelijke licentie hebt gekregen ter evaluatie.
 
-3. **Wat moet ik doen als mijn document niet goed wordt geopend?**
-   - Controleer het bestandspad en zorg dat uw omgeving correct is ingesteld.
+**Wat moet ik doen als mijn document niet goed wordt geopend?**  
+Controleer het bestandspad en zorg dat uw omgeving correct is ingesteld.
 
-4. **Hoe kan ik afbeeldingen aan mijn PDF's toevoegen?**
-   - Gebruik `Page` objecten uit Aspose.PDF om afbeeldingen in te voegen.
+**Hoe kan ik afbeeldingen aan mijn PDF's toevoegen?**  
+Gebruik `Page` objecten uit Aspose.PDF om afbeeldingen in te voegen.
 
-5. **Is er een community of ondersteuning voor Aspose.PDF?**
-   - Ja, bezoek [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor hulp en discussies.
+**Is er een community of ondersteuning voor Aspose.PDF?**  
+Ja, bezoek [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor hulp en discussies.
 
 ## Bronnen
 

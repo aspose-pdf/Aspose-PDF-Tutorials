@@ -131,16 +131,21 @@ Nauczyłeś się, jak ładować, iterować strony PDF i dostosowywać ich orient
 Poznaj dodatkowe funkcjonalności programu Aspose.PDF, takie jak scalanie, dzielenie lub szyfrowanie plików PDF, aby jeszcze bardziej udoskonalić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Czy mogę zmienić orientację tylko wybranych stron?**
-   - Tak, poprzez iterację po podzbiorze stron przy użyciu numerów stron.
-2. **Co zrobić, jeśli mój dokument początkowo ma pomieszane orientacje?**
-   - Można dokonać warunkowej regulacji na podstawie bieżących wymiarów każdej strony.
-3. **W jaki sposób Aspose.PDF obsługuje duże dokumenty?**
-   - Efektywnie zarządza pamięcią, ale w przypadku bardzo dużych plików należy rozważyć przetwarzanie w blokach.
-4. **Czy istnieje możliwość podglądu zmian przed zapisaniem dokumentu?**
-   - Choć bezpośredni podgląd nie jest obsługiwany, możesz zapisać wersje tymczasowe i przeglądać je ręcznie.
-5. **Czy mogę zautomatyzować ten proces dla wielu plików PDF?**
-   - Oczywiście! Wdrażaj przetwarzanie wsadowe, pętląc po katalogu plików PDF.
+
+**Czy mogę zmienić orientację tylko wybranych stron?**  
+Tak, poprzez iterację po podzbiorze stron przy użyciu numerów stron.
+
+**Co zrobić, jeśli mój dokument początkowo ma pomieszane orientacje?**  
+Można dokonać warunkowej regulacji na podstawie bieżących wymiarów każdej strony.
+
+**W jaki sposób Aspose.PDF obsługuje duże dokumenty?**  
+Efektywnie zarządza pamięcią, ale w przypadku bardzo dużych plików należy rozważyć przetwarzanie w blokach.
+
+**Czy istnieje możliwość podglądu zmian przed zapisaniem dokumentu?**  
+Choć bezpośredni podgląd nie jest obsługiwany, możesz zapisać wersje tymczasowe i przeglądać je ręcznie.
+
+**Czy mogę zautomatyzować ten proces dla wielu plików PDF?**  
+Oczywiście! Wdrażaj przetwarzanie wsadowe, pętląc po katalogu plików PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

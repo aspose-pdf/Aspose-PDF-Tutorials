@@ -130,16 +130,20 @@ Utforska ytterligare funktioner i Aspose.PDF genom att experimentera med andra f
 
 ## FAQ-sektion
 
-1. **Hur kommer jag igång med Aspose.PDF för .NET?**
-   - Installera paketet via NuGet och initiera det i ditt projekt som visas ovan.
-2. **Kan Aspose.PDF hantera stora PDF-filer effektivt?**
-   - Ja, med korrekt minneshantering och batchbehandlingstekniker kan den hantera stora dokument effektivt.
-3. **Finns det stöd för att extrahera vattenstämplar specifikt från bilder?**
-   - Ja, du kan identifiera bildartefakter efter deras undertyp under extraheringsprocessen.
-4. **Vilka är några vanliga problem när man konfigurerar Aspose.PDF?**
-   - Vanliga problem inkluderar felaktiga sökvägar och saknade licensinställningar; se till att din miljö är korrekt konfigurerad.
-5. **Kan jag extrahera vattenstämplar från flera PDF-filer samtidigt?**
-   - Använd absolut batchbehandlingsmetoderna som tillhandahålls av Aspose.PDF för att hantera flera filer samtidigt.
+**Hur kommer jag igång med Aspose.PDF för .NET?**  
+Installera paketet via NuGet och initiera det i ditt projekt som visas ovan.
+
+**Kan Aspose.PDF hantera stora PDF-filer effektivt?**  
+Ja, med korrekt minneshantering och batchbehandlingstekniker kan den hantera stora dokument effektivt.
+
+**Finns det stöd för att extrahera vattenstämplar specifikt från bilder?**  
+Ja, du kan identifiera bildartefakter efter deras undertyp under extraheringsprocessen.
+
+**Vilka är några vanliga problem när man konfigurerar Aspose.PDF?**  
+Vanliga problem inkluderar felaktiga sökvägar och saknade licensinställningar; se till att din miljö är korrekt konfigurerad.
+
+**Kan jag extrahera vattenstämplar från flera PDF-filer samtidigt?**  
+Använd absolut batchbehandlingsmetoderna som tillhandahålls av Aspose.PDF för att hantera flera filer samtidigt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

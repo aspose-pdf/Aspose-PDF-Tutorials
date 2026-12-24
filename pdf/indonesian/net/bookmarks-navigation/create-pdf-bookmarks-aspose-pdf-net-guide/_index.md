@@ -116,16 +116,21 @@ Membuat bookmark dalam PDF menggunakan Aspose.PDF .NET mudah dan canggih. Dengan
 Siap untuk mencobanya? Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk mendapatkan lebih banyak sumber daya dan pilihan dukungan.
 
 ## Bagian FAQ
-1. **Apa tujuan utama penggunaan Aspose.PDF .NET untuk bookmark?**
-   - Untuk menambahkan, mengedit, atau mengelola penanda PDF secara terprogram secara efisien dalam lingkungan .NET.
-2. **Bisakah saya menyesuaikan warna dan gaya penanda buku?**
-   - Ya, Anda dapat menentukan warna dan properti lainnya saat membuat penanda buku.
-3. **Dapatkah saya membuat penanda halaman bertingkat dengan Aspose.PDF?**
-   - Tentu saja! Anda dapat menyusun bookmark secara hierarkis untuk navigasi yang lebih baik.
-4. **Bagaimana cara menangani kesalahan selama pemrosesan PDF?**
-   - Terapkan blok try-catch di sekitar operasi untuk mengelola pengecualian dengan baik.
-5. **Bisakah Aspose.PDF digunakan di lingkungan cloud?**
-   - Ya, Aspose menawarkan API cloud yang memungkinkan manipulasi PDF dalam aplikasi cloud.
+
+**Apa tujuan utama penggunaan Aspose.PDF .NET untuk bookmark?**  
+Untuk menambahkan, mengedit, atau mengelola penanda PDF secara terprogram secara efisien dalam lingkungan .NET.
+
+**Bisakah saya menyesuaikan warna dan gaya penanda buku?**  
+Ya, Anda dapat menentukan warna dan properti lainnya saat membuat penanda buku.
+
+**Dapatkah saya membuat penanda halaman bertingkat dengan Aspose.PDF?**  
+Tentu saja! Anda dapat menyusun bookmark secara hierarkis untuk navigasi yang lebih baik.
+
+**Bagaimana cara menangani kesalahan selama pemrosesan PDF?**  
+Terapkan blok try-catch di sekitar operasi untuk mengelola pengecualian dengan baik.
+
+**Bisakah Aspose.PDF digunakan di lingkungan cloud?**  
+Ya, Aspose menawarkan API cloud yang memungkinkan manipulasi PDF dalam aplikasi cloud.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -169,16 +169,21 @@ document.save("YOUR_OUTPUT_DIRECTORY/StructureElementsPdfDocument.pdf");
 下一步包括尝试 Aspose.PDF 的更多高级功能，或将其集成到更大的项目中。探索更多资源和论坛，加深您的理解。
 
 ## 常见问题解答部分
-1. **什么是带标签的 PDF？**
-   - 带标签的 PDF 包含有助于屏幕阅读器访问的结构化信息。
-2. **如何获得临时 Aspose.PDF 许可证？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/temporary-license/) 申请临时执照。
-3. **我可以将 Aspose.PDF 与其他编程语言一起使用吗？**
-   - 是的，Aspose.PDF 支持 .NET 和 C++。查看其文档了解更多详情。
-4. **使用 Aspose.PDF 有什么好处？**
-   - 它提供了强大的 PDF 操作功能，注重可访问性和易用性。
-5. **如何解决 Java 中 Aspose.PDF 的问题？**
-   - 利用 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 以获得支持和故障排除提示。
+
+**什么是带标签的 PDF？**  
+带标签的 PDF 包含有助于屏幕阅读器访问的结构化信息。
+
+**如何获得临时 Aspose.PDF 许可证？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/temporary-license/) 申请临时执照。
+
+**我可以将 Aspose.PDF 与其他编程语言一起使用吗？**  
+是的，Aspose.PDF 支持 .NET 和 C++。查看其文档了解更多详情。
+
+**使用 Aspose.PDF 有什么好处？**  
+它提供了强大的 PDF 操作功能，注重可访问性和易用性。
+
+**如何解决 Java 中 Aspose.PDF 的问题？**  
+利用 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 以获得支持和故障排除提示。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose PDF文档](https://reference.aspose.com/pdf/java/)

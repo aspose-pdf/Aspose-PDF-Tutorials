@@ -150,20 +150,20 @@ Langkah selanjutnya mungkin mencakup penjelajahan fitur-fitur lain dari Aspose.P
 
 ## Bagian FAQ
 
-1. **Apa itu PDF/X-4?**
-   - Ini adalah format standar untuk pencetakan berkualitas tinggi yang mendukung transparansi dan manajemen warna.
+**Apa itu PDF/X-4?**  
+Ini adalah format standar untuk pencetakan berkualitas tinggi yang mendukung transparansi dan manajemen warna.
 
-2. **Bisakah saya menggunakan Aspose.PDF tanpa harus langsung membelinya?**
-   - Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk menjelajahi fitur-fiturnya.
+**Bisakah saya menggunakan Aspose.PDF tanpa harus langsung membelinya?**  
+Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk menjelajahi fitur-fiturnya.
 
-3. **Apakah konversi ke PDF/X-4 memengaruhi konten dokumen asli?**
-   - Proses konversi memastikan kepatuhan tetapi dapat mengubah elemen yang tidak didukung untuk kompatibilitas.
+**Apakah konversi ke PDF/X-4 memengaruhi konten dokumen asli?**  
+Proses konversi memastikan kepatuhan tetapi dapat mengubah elemen yang tidak didukung untuk kompatibilitas.
 
-4. **Bagaimana jika saya menemukan kesalahan selama konversi?**
-   - Periksa profil ICC Anda dan pastikan semua dependensi telah disiapkan dengan benar.
+**Bagaimana jika saya menemukan kesalahan selama konversi?**  
+Periksa profil ICC Anda dan pastikan semua dependensi telah disiapkan dengan benar.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat mengonversi dokumen besar?**
-   - Gunakan teknik manajemen memori yang efisien dan pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil dan mudah dikelola.
+**Bagaimana saya dapat mengoptimalkan kinerja saat mengonversi dokumen besar?**  
+Gunakan teknik manajemen memori yang efisien dan pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil dan mudah dikelola.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

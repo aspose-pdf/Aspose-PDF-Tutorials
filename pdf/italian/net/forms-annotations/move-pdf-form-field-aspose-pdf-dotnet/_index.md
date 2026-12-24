@@ -132,16 +132,20 @@ Per ampliare ulteriormente le tue competenze, esplora l'intera gamma di funziona
   
 ## Sezione FAQ
 
-1. **Posso spostare più campi contemporaneamente?**
-   - Sì, è possibile scorrere una raccolta di campi per modificarne le posizioni in una sola volta.
-2. **Cosa succede se la nuova posizione è al di fuori dei limiti della pagina?**
-   - Per evitare problemi di layout, assicurati che le tue coordinate rientrino nelle dimensioni della pagina PDF.
-3. **Come gestire i PDF crittografati?**
-   - Utilizzo `Document.Decrypt()` prima di apportare modifiche, a condizione che si disponga dei diritti di accesso.
-4. **È possibile farlo anche con i PDF creati con altri software?**
-   - Sì, Aspose.PDF supporta un'ampia gamma di formati PDF provenienti da varie applicazioni.
-5. **È possibile ripristinare le posizioni dei campi?**
-   - Tieni traccia delle coordinate originali o salva le versioni per annullare le modifiche, se necessario.
+**Posso spostare più campi contemporaneamente?**  
+Sì, è possibile scorrere una raccolta di campi per modificarne le posizioni in una sola volta.
+
+**Cosa succede se la nuova posizione è al di fuori dei limiti della pagina?**  
+Per evitare problemi di layout, assicurati che le tue coordinate rientrino nelle dimensioni della pagina PDF.
+
+**Come gestire i PDF crittografati?**  
+Utilizzo `Document.Decrypt()` prima di apportare modifiche, a condizione che si disponga dei diritti di accesso.
+
+**È possibile farlo anche con i PDF creati con altri software?**  
+Sì, Aspose.PDF supporta un'ampia gamma di formati PDF provenienti da varie applicazioni.
+
+**È possibile ripristinare le posizioni dei campi?**  
+Tieni traccia delle coordinate originali o salva le versioni per annullare le modifiche, se necessario.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.PDF per .NET](https://reference.aspose.com/pdf/net/)

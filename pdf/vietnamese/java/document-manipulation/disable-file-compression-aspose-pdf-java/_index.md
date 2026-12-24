@@ -113,16 +113,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách vô hiệu h
 Khám phá thêm nhiều tính năng của Aspose.PDF bằng cách thử nghiệm các cấu hình khác nhau hoặc tích hợp vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng phương pháp này để nén tài nguyên lần nữa không?**
-   - Có, hãy bật tính năng nén bằng cách đặt lại thuộc tính mã hóa về giá trị mặc định.
-2. **Có giới hạn về kích thước của tệp nhúng không?**
-   - Quản lý kích thước tệp PDF cẩn thận; kích thước lớn có thể ảnh hưởng đến hiệu suất.
-3. **Tôi phải làm sao nếu gặp lỗi IOException?**
-   - Đảm bảo tất cả đường dẫn đều chính xác và xử lý các ngoại lệ một cách khéo léo trong mã của bạn.
-4. **Tôi có cần giấy phép cho mọi tính năng không?**
-   - Một số tính năng có thể yêu cầu giấy phép; hãy tham khảo tài liệu Aspose để biết thông tin chi tiết.
-5. **Tôi có thể sử dụng phương pháp này với các tập tin không phải văn bản không?**
-   - Có, bất kỳ loại tệp nào cũng có thể được nhúng mà không cần nén bằng cách sử dụng phương pháp tương tự.
+
+**Tôi có thể sử dụng phương pháp này để nén tài nguyên lần nữa không?**  
+Có, hãy bật tính năng nén bằng cách đặt lại thuộc tính mã hóa về giá trị mặc định.
+
+**Có giới hạn về kích thước của tệp nhúng không?**  
+Quản lý kích thước tệp PDF cẩn thận; kích thước lớn có thể ảnh hưởng đến hiệu suất.
+
+**Tôi phải làm sao nếu gặp lỗi IOException?**  
+Đảm bảo tất cả đường dẫn đều chính xác và xử lý các ngoại lệ một cách khéo léo trong mã của bạn.
+
+**Tôi có cần giấy phép cho mọi tính năng không?**  
+Một số tính năng có thể yêu cầu giấy phép; hãy tham khảo tài liệu Aspose để biết thông tin chi tiết.
+
+**Tôi có thể sử dụng phương pháp này với các tập tin không phải văn bản không?**  
+Có, bất kỳ loại tệp nào cũng có thể được nhúng mà không cần nén bằng cách sử dụng phương pháp tương tự.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo API Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -179,9 +179,12 @@ Az ebben az oktatóanyagban ismertetett lépéseket követve megtanultad, hogyan
 Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben, és fedezze fel az Aspose.PDF for .NET széleskörű lehetőségeit!
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, manipuláljanak, konvertáljanak, rendereljenek, védjenek, nyomtassanak és elemezzenek PDF dokumentumokat az Adobe Acrobat használata nélkül.
-2. **Testreszabhatom a képek mentésének módját a PDF HTML-be konvertálása során?**
-   - Igen, a `CustomResourceSavingStrategy`egyéni logikát definiálhat a képek mentéséhez és hivatkozásához a konvertált HTML-fájlokban.
-3. **Használható az Aspose.PDF for .NET más nyelvekkel vagy platformokkal?**
-   - Bár ez az oktatóanyag a C#-ra és a .NET-re összpontosít, az Aspose.PDF több programozási nyelven és platformon is elérhető, például Java, Python, PHP stb., hasonló képességeket kínálva.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, manipuláljanak, konvertáljanak, rendereljenek, védjenek, nyomtassanak és elemezzenek PDF dokumentumokat az Adobe Acrobat használata nélkül.
+
+**Testreszabhatom a képek mentésének módját a PDF HTML-be konvertálása során?**  
+Igen, a `CustomResourceSavingStrategy`egyéni logikát definiálhat a képek mentéséhez és hivatkozásához a konvertált HTML-fájlokban.
+
+**Használható az Aspose.PDF for .NET más nyelvekkel vagy platformokkal?**  
+Bár ez az oktatóanyag a C#-ra és a .NET-re összpontosít, az Aspose.PDF több programozási nyelven és platformon is elérhető, például Java, Python, PHP stb., hasonló képességeket kínálva.

@@ -120,20 +120,21 @@ src.Close();
 尝试使用不同的 XML 模式并探索 Aspose.PDF 的更多功能，例如注释处理或高级格式选项。
 
 ## 常见问题解答部分（H2）
-1. **如何申请 Aspose.PDF 的临时许可证？**  
-   请求 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并使用 `SetLicense` 代码中的方法。
-   
-2. **我可以将具有自定义命名空间的 XML 转换为 PDF 吗？**  
-   是的，请确保您的 XML 符合 Aspose.PDF 的预期模式，以便成功转换。
 
-3. **我可以转换的 XML 文件的最大尺寸是多少？**  
-   虽然没有严格的限制，但大文件可能会影响性能和内存使用。
+**如何申请 Aspose.PDF 的临时许可证？**  
+请求 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并使用 `SetLicense` 代码中的方法。
 
-4. **如何处理转换过程中的错误？**  
-   围绕转换逻辑实现 try-catch 块以有效地管理异常。
+**我可以将具有自定义命名空间的 XML 转换为 PDF 吗？**  
+是的，请确保您的 XML 符合 Aspose.PDF 的预期模式，以便成功转换。
 
-5. **Aspose.PDF 可以在云应用程序中使用吗？**  
-   当然！它可以集成到各种环境中，包括 Azure Functions 或 AWS Lambda。
+**我可以转换的 XML 文件的最大尺寸是多少？**  
+虽然没有严格的限制，但大文件可能会影响性能和内存使用。
+
+**如何处理转换过程中的错误？**  
+围绕转换逻辑实现 try-catch 块以有效地管理异常。
+
+**Aspose.PDF 可以在云应用程序中使用吗？**  
+当然！它可以集成到各种环境中，包括 Azure Functions 或 AWS Lambda。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

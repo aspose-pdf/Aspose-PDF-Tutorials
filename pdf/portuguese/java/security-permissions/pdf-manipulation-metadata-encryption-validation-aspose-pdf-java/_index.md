@@ -162,16 +162,21 @@ Agora você domina a extração de metadados e a validação de criptografia usa
 **Próximos passos:** Considere aprofundar-se nas capacidades do Aspose.PDF explorando o site oficial [documentação](https://reference.aspose.com/pdf/java/).
 
 ## Seção de perguntas frequentes
-1. **Como lidar com PDFs criptografados?**
-   - Se `isEncrypted()` retorna verdadeiro, use métodos de descriptografia fornecidos pelo Aspose.PDF para acessar o conteúdo.
-2. **Posso extrair metadados de um lote de arquivos PDF?**
-   - Sim, faça um loop por vários caminhos de arquivo e aplique a mesma lógica para cada documento.
-3. **E se meu PDF não for reconhecido como válido?**
-   - Certifique-se de que o caminho do arquivo esteja correto e que seja um formato de arquivo PDF genuíno.
-4. **Como posso integrar o Aspose.PDF com outros sistemas?**
-   - Use a API Java do Aspose.PDF para extrair dados e, em seguida, aproveite essas informações em suas estruturas ou bancos de dados existentes.
-5. **Quais são alguns erros comuns ao usar o Aspose.PDF?**
-   - Verifique a configuração correta da biblioteca e os caminhos de arquivo válidos. Consulte o [fórum de suporte](https://forum.aspose.com/c/pdf/10) para dicas de solução de problemas.
+
+**Como lidar com PDFs criptografados?**  
+Se `isEncrypted()` retorna verdadeiro, use métodos de descriptografia fornecidos pelo Aspose.PDF para acessar o conteúdo.
+
+**Posso extrair metadados de um lote de arquivos PDF?**  
+Sim, faça um loop por vários caminhos de arquivo e aplique a mesma lógica para cada documento.
+
+**E se meu PDF não for reconhecido como válido?**  
+Certifique-se de que o caminho do arquivo esteja correto e que seja um formato de arquivo PDF genuíno.
+
+**Como posso integrar o Aspose.PDF com outros sistemas?**  
+Use a API Java do Aspose.PDF para extrair dados e, em seguida, aproveite essas informações em suas estruturas ou bancos de dados existentes.
+
+**Quais são alguns erros comuns ao usar o Aspose.PDF?**  
+Verifique a configuração correta da biblioteca e os caminhos de arquivo válidos. Consulte o [fórum de suporte](https://forum.aspose.com/c/pdf/10) para dicas de solução de problemas.
 
 ## Recursos
 - **Documentação:** Guias completos em [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/java)

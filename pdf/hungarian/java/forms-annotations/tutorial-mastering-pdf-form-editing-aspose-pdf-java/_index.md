@@ -146,16 +146,20 @@ Most már elsajátítottad a PDF űrlapok betöltését, módosítását és men
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon memóriahatékony módszereket, például streamelést, amikor csak lehetséges, és gondoskodjon a dokumentumok azonnali bezárásáról.
-2. **Módosíthatom a nem szöveges űrlapmezőket az Aspose.PDF segítségével?**
-   - Igen, különféle mezőtípusokat támogat, beleértve a jelölőnégyzeteket és a választógombokat.
-3. **Van mód új űrlapmezők hozzáadására egy meglévő PDF-hez?**
-   - Természetesen! Szükség szerint létrehozhatsz és hozzáfűzhetsz új mezőket.
-4. **Mi van, ha a licencem lejár fejlesztés közben?**
-   - Segítségért vagy a licenc lejárata előtti frissítéshez forduljon az Aspose ügyfélszolgálatához.
-5. **Hogyan oldhatom meg a dokumentumbetöltéssel kapcsolatos hibákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy az Aspose.PDF támogatja-e a PDF formátumot.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon memóriahatékony módszereket, például streamelést, amikor csak lehetséges, és gondoskodjon a dokumentumok azonnali bezárásáról.
+
+**Módosíthatom a nem szöveges űrlapmezőket az Aspose.PDF segítségével?**  
+Igen, különféle mezőtípusokat támogat, beleértve a jelölőnégyzeteket és a választógombokat.
+
+**Van mód új űrlapmezők hozzáadására egy meglévő PDF-hez?**  
+Természetesen! Szükség szerint létrehozhatsz és hozzáfűzhetsz új mezőket.
+
+**Mi van, ha a licencem lejár fejlesztés közben?**  
+Segítségért vagy a licenc lejárata előtti frissítéshez forduljon az Aspose ügyfélszolgálatához.
+
+**Hogyan oldhatom meg a dokumentumbetöltéssel kapcsolatos hibákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy az Aspose.PDF támogatja-e a PDF formátumot.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)

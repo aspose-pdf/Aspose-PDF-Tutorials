@@ -133,16 +133,21 @@ Khám phá các tính năng khác của Aspose.PDF, như trích xuất văn bả
 Hãy thử triển khai giải pháp này vào dự án của bạn và xem nó giúp hợp lý hóa các tác vụ xử lý tài liệu như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào tôi có thể chuyển đổi các trang PDF sang PNG thay vì JPEG?**
-   - Sử dụng `ImageFormat.Png` khi gọi `GetNextImage()` để xuất ra PNG.
-2. **Aspose.PDF có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí, nhưng các tính năng bổ sung yêu cầu phải có giấy phép.
-3. **Tôi có thể chuyển đổi các tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Có, cung cấp mật khẩu bằng cách sử dụng `BindPdf` với sự quá tải chấp nhận nó.
-4. **Tôi phải làm gì nếu hình ảnh của tôi bị mờ?**
-   - Điều chỉnh độ phân giải hình ảnh trước khi chuyển đổi để có chất lượng tốt hơn.
-5. **Làm thế nào tôi có thể tích hợp Aspose.PDF với các hệ thống khác?**
-   - Khám phá REST API hoặc sử dụng dịch vụ Aspose Cloud để có khả năng tích hợp.
+
+**Làm thế nào tôi có thể chuyển đổi các trang PDF sang PNG thay vì JPEG?**  
+Sử dụng `ImageFormat.Png` khi gọi `GetNextImage()` để xuất ra PNG.
+
+**Aspose.PDF có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí, nhưng các tính năng bổ sung yêu cầu phải có giấy phép.
+
+**Tôi có thể chuyển đổi các tệp PDF được bảo vệ bằng mật khẩu không?**  
+Có, cung cấp mật khẩu bằng cách sử dụng `BindPdf` với sự quá tải chấp nhận nó.
+
+**Tôi phải làm gì nếu hình ảnh của tôi bị mờ?**  
+Điều chỉnh độ phân giải hình ảnh trước khi chuyển đổi để có chất lượng tốt hơn.
+
+**Làm thế nào tôi có thể tích hợp Aspose.PDF với các hệ thống khác?**  
+Khám phá REST API hoặc sử dụng dịch vụ Aspose Cloud để có khả năng tích hợp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

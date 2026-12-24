@@ -132,16 +132,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für Java Seitenza
 **Nächste Schritte:** Entdecken Sie weitere Funktionen von Aspose.PDF, indem Sie in ihre [Dokumentation](https://reference.aspose.com/pdf/java/)Versuchen Sie, andere PDF-Bearbeitungsfunktionen zu integrieren, um die Fähigkeiten Ihrer Anwendung zu erweitern.
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck des Abrufens der Seitenanzahl in PDFs?**
-   - Um Dokumente effektiv nach Länge oder Inhaltsumfang zu verwalten und zu organisieren.
-2. **Kann ich Aspose.PDF für Java ohne Lizenz verwenden?**
-   - Ja, Sie können es mit einer kostenlosen Testversion ausprobieren, sind dann aber auf die Evaluierungsfunktionen beschränkt.
-3. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Verwenden Sie die Stapelverarbeitung und optimieren Sie die Speichernutzung, indem Sie Dokumente nach der Verwendung schließen.
-4. **Gibt es eine Begrenzung hinsichtlich der Anzahl der Seiten, die ich verarbeiten kann?**
-   - Aspose.PDF ist für die Verarbeitung umfangreicher Dokumente konzipiert, überwacht bei umfangreichen Vorgängen jedoch stets die Leistung.
-5. **Kann diese Bibliothek in einem kommerziellen Projekt verwendet werden?**
-   - Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz verfügen, wenn Ihr Anwendungsfall vollen Funktionszugriff erfordert.
+**Was ist der Hauptzweck des Abrufens der Seitenanzahl in PDFs?**  
+Um Dokumente effektiv nach Länge oder Inhaltsumfang zu verwalten und zu organisieren.
+
+**Kann ich Aspose.PDF für Java ohne Lizenz verwenden?**  
+Ja, Sie können es mit einer kostenlosen Testversion ausprobieren, sind dann aber auf die Evaluierungsfunktionen beschränkt.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verwenden Sie die Stapelverarbeitung und optimieren Sie die Speichernutzung, indem Sie Dokumente nach der Verwendung schließen.
+
+**Gibt es eine Begrenzung hinsichtlich der Anzahl der Seiten, die ich verarbeiten kann?**  
+Aspose.PDF ist für die Verarbeitung umfangreicher Dokumente konzipiert, überwacht bei umfangreichen Vorgängen jedoch stets die Leistung.
+
+**Kann diese Bibliothek in einem kommerziellen Projekt verwendet werden?**  
+Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz verfügen, wenn Ihr Anwendungsfall vollen Funktionszugriff erfordert.
+
 ## Ressourcen
 
 - **Dokumentation:** [Aspose PDF Java-Dokumentation](https://reference.aspose.com/pdf/java/)

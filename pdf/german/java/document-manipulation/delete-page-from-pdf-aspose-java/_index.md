@@ -124,16 +124,21 @@ Sie haben gelernt, wie Sie mit Aspose.PDF für Java eine bestimmte Seite aus ein
 Entdecken Sie zusätzliche Funktionen wie das Zusammenführen, Aufteilen oder Verschlüsseln von PDF-Dateien mit Aspose.PDF für Java, um Ihre Dokumentverarbeitungsfunktionen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Kann ich mehrere Seiten gleichzeitig löschen?**
-   - Ja, verwenden Sie die `delete(int pageNumber)` Methode in einer Schleife für mehrere Seiten.
-2. **Was passiert, wenn der Seitenindex außerhalb des gültigen Bereichs liegt?**
-   - Überprüfen Sie die Anzahl der Seiten mit `pdfDocument1.getPages().size()` vor dem Löschen.
-3. **Gibt es Unterstützung für nicht-englische PDFs?**
-   - Ja, Aspose.PDF verarbeitet verschiedene Sprachen und Kodierungen nahtlos.
-4. **Wie erhalte ich technischen Support?**
-   - Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) für gemeinschaftliche und professionelle Unterstützung.
-5. **Gibt es bei kostenlosen Testversionen Einschränkungen?**
-   - Kostenlose Testversionen können Wasserzeichen enthalten oder Funktionseinschränkungen aufweisen. Erwägen Sie eine temporäre Lizenz für den vollständigen Zugriff.
+
+**Kann ich mehrere Seiten gleichzeitig löschen?**  
+Ja, verwenden Sie die `delete(int pageNumber)` Methode in einer Schleife für mehrere Seiten.
+
+**Was passiert, wenn der Seitenindex außerhalb des gültigen Bereichs liegt?**  
+Überprüfen Sie die Anzahl der Seiten mit `pdfDocument1.getPages().size()` vor dem Löschen.
+
+**Gibt es Unterstützung für nicht-englische PDFs?**  
+Ja, Aspose.PDF verarbeitet verschiedene Sprachen und Kodierungen nahtlos.
+
+**Wie erhalte ich technischen Support?**  
+Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) für gemeinschaftliche und professionelle Unterstützung.
+
+**Gibt es bei kostenlosen Testversionen Einschränkungen?**  
+Kostenlose Testversionen können Wasserzeichen enthalten oder Funktionseinschränkungen aufweisen. Erwägen Sie eine temporäre Lizenz für den vollständigen Zugriff.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF Java-Referenz](https://reference.aspose.com/pdf/java/)

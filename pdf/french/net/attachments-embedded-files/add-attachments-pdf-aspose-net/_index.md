@@ -129,20 +129,21 @@ Dans ce tutoriel, nous avons découvert comment ajouter des pièces jointes à d
 Les prochaines étapes incluent l’expérimentation d’autres manipulations de documents et l’exploration des fonctionnalités avancées offertes par Aspose.PDF.
 
 ## Section FAQ
-1. **Comment ajouter plusieurs pièces jointes à un seul PDF ?**
-   - Utilisez le `AddDocumentAttachment` méthode itérative pour chaque fichier que vous souhaitez joindre.
 
-2. **Puis-je joindre des fichiers directement à partir d'URL ?**
-   - Tout d’abord, téléchargez le contenu dans un flux ou un fichier local avant de le joindre.
+**Comment ajouter plusieurs pièces jointes à un seul PDF ?**  
+Utilisez le `AddDocumentAttachment` méthode itérative pour chaque fichier que vous souhaitez joindre.
 
-3. **Quels types de fichiers peuvent être joints à un PDF avec Aspose.PDF ?**
-   - Tout type de fichier peut être joint à condition qu'il soit pris en charge par votre système d'exploitation et votre environnement .NET.
+**Puis-je joindre des fichiers directement à partir d'URL ?**  
+Tout d’abord, téléchargez le contenu dans un flux ou un fichier local avant de le joindre.
 
-4. **Existe-t-il une limite de taille pour les pièces jointes dans Aspose.PDF ?**
-   - Bien qu'il n'y ait pas de limite spécifique, des contraintes pratiques telles que l'espace disque et la mémoire doivent guider les tailles de pièces jointes que vous utilisez.
+**Quels types de fichiers peuvent être joints à un PDF avec Aspose.PDF ?**  
+Tout type de fichier peut être joint à condition qu'il soit pris en charge par votre système d'exploitation et votre environnement .NET.
 
-5. **Comment supprimer une pièce jointe d'un PDF à l'aide d'Aspose.PDF ?**
-   - Utilisez le `PdfContentEditor` classe pour ouvrir le document et appeler `RemoveAttachments()` pour effacer toutes les pièces jointes ou en spécifier une en particulier par son nom.
+**Existe-t-il une limite de taille pour les pièces jointes dans Aspose.PDF ?**  
+Bien qu'il n'y ait pas de limite spécifique, des contraintes pratiques telles que l'espace disque et la mémoire doivent guider les tailles de pièces jointes que vous utilisez.
+
+**Comment supprimer une pièce jointe d'un PDF à l'aide d'Aspose.PDF ?**  
+Utilisez le `PdfContentEditor` classe pour ouvrir le document et appeler `RemoveAttachments()` pour effacer toutes les pièces jointes ou en spécifier une en particulier par son nom.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

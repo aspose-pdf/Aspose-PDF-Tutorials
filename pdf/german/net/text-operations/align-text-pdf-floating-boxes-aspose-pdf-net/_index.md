@@ -168,20 +168,20 @@ Um die Angebote von Aspose.PDF genauer zu erkunden, sollten Sie in die [Dokument
 
 ## FAQ-Bereich
 
-1. **Kann ich die Farbe des schwebenden Boxrahmens ändern?**
-   - Ja, ändern Sie die `Color` Eigentum in `BorderInfo`.
+**Kann ich die Farbe des schwebenden Boxrahmens ändern?**  
+Ja, ändern Sie die `Color` Eigentum in `BorderInfo`.
 
-2. **Wie richte ich Text innerhalb einer einzelnen schwebenden Box links und rechts aus?**
-   - Dies erfordert eine erweiterte Textlayoutverwaltung, die über die grundlegenden Ausrichtungseigenschaften hinausgeht.
+**Wie richte ich Text innerhalb einer einzelnen schwebenden Box links und rechts aus?**  
+Dies erfordert eine erweiterte Textlayoutverwaltung, die über die grundlegenden Ausrichtungseigenschaften hinausgeht.
 
-3. **Was ist, wenn mein PDF mehrere Seiten hat?**
-   - Sie können eine ähnliche Logik auf jede Seite anwenden, indem Sie auf den Index in `doc.Pages`.
+**Was ist, wenn mein PDF mehrere Seiten hat?**  
+Sie können eine ähnliche Logik auf jede Seite anwenden, indem Sie auf den Index in `doc.Pages`.
 
-4. **Ist es möglich, einer schwebenden Box Bilder hinzuzufügen?**
-   - Absolut! Nutzen Sie die `Image` Klasse innerhalb der `Paragraphs` Sammlung eines `FloatingBox`.
+**Ist es möglich, einer schwebenden Box Bilder hinzuzufügen?**  
+Absolut! Nutzen Sie die `Image` Klasse innerhalb der `Paragraphs` Sammlung eines `FloatingBox`.
 
-5. **Wie handhabe ich die Lizenzierung für den Produktionseinsatz?**
-   - Kaufen oder fordern Sie eine temporäre Lizenz an von [Aspose](https://purchase.aspose.com/temporary-license/).
+**Wie handhabe ich die Lizenzierung für den Produktionseinsatz?**  
+Kaufen oder fordern Sie eine temporäre Lizenz an von [Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Ressourcen
 

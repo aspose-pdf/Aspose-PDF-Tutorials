@@ -139,16 +139,21 @@ Neste tutorial, abordamos como recuperar diversas propriedades de páginas PDF u
 Pronto para começar a experimentar? Experimente implementar esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre ArtBox e MediaBox?**
-   - *Caixa de Arte* define a área destinada à exibição do conteúdo, enquanto *Caixa de mídia* representa o tamanho físico total da página, incluindo áreas não imprimíveis.
-2. **Posso extrair propriedades de todas as páginas de um documento PDF?**
-   - Sim, itere sobre `pdfDocument.Pages` para acessar e recuperar propriedades de cada página individualmente.
-3. **Como lidar com PDFs criptografados com o Aspose.PDF para .NET?**
-   - Use o `Decrypt()` método se você tiver permissão para acessar o conteúdo ou usar credenciais fornecidas pelo proprietário do documento.
-4. **Quais são os problemas comuns ao recuperar propriedades de PDF?**
-   - Caminhos de arquivo incorretos, formatos PDF não suportados e dependências ausentes podem levar a erros. Certifique-se de que todos os pré-requisitos sejam atendidos antes de executar seu código.
-5. **Existe um limite para o número de páginas que posso processar com o Aspose.PDF para .NET?**
-   - Não há limite de páginas inerente, mas o desempenho pode variar com base nos recursos do sistema e na complexidade do documento.
+
+**Qual é a diferença entre ArtBox e MediaBox?**  
+*Caixa de Arte* define a área destinada à exibição do conteúdo, enquanto *Caixa de mídia* representa o tamanho físico total da página, incluindo áreas não imprimíveis.
+
+**Posso extrair propriedades de todas as páginas de um documento PDF?**  
+Sim, itere sobre `pdfDocument.Pages` para acessar e recuperar propriedades de cada página individualmente.
+
+**Como lidar com PDFs criptografados com o Aspose.PDF para .NET?**  
+Use o `Decrypt()` método se você tiver permissão para acessar o conteúdo ou usar credenciais fornecidas pelo proprietário do documento.
+
+**Quais são os problemas comuns ao recuperar propriedades de PDF?**  
+Caminhos de arquivo incorretos, formatos PDF não suportados e dependências ausentes podem levar a erros. Certifique-se de que todos os pré-requisitos sejam atendidos antes de executar seu código.
+
+**Existe um limite para o número de páginas que posso processar com o Aspose.PDF para .NET?**  
+Não há limite de páginas inerente, mas o desempenho pode variar com base nos recursos do sistema e na complexidade do documento.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

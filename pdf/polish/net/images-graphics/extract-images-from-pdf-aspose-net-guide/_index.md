@@ -152,16 +152,20 @@ Gotowy do wdrożenia tego rozwiązania w projekcie? Wypróbuj!
 
 ## Sekcja FAQ
 
-1. **Czy mogę wyodrębnić obrazy z plików PDF chronionych hasłem przy użyciu Aspose.PDF dla platformy .NET?** 
-   Tak, podając prawidłowe hasło podczas oprawiania dokumentu.
-2. **W jakich formatach obrazów mogę zapisać wyodrębnione obrazy?** 
-   Możesz określić formaty takie jak JPEG, PNG itp., zależnie od swoich potrzeb.
-3. **Jak poradzić sobie z błędami podczas ekstrakcji?** 
-   Zaimplementuj bloki try-catch wokół logiki ekstrakcji, aby sprawnie zarządzać wyjątkami.
-4. **Czy można wyodrębnić tylko określone strony?**
-   Tak, ustaw zakres stron za pomocą `pdfExtractor.StartPage` I `pdfExtractor.EndPage`.
-5. **Co zrobić, jeśli muszę wyodrębnić inne typy multimediów z pliku PDF?** 
-   Aspose.PDF obsługuje wyodrębnianie tekstu, załączników i innych elementów; szczegółowe informacje można znaleźć w dokumentacji.
+**Czy mogę wyodrębnić obrazy z plików PDF chronionych hasłem przy użyciu Aspose.PDF dla platformy .NET?**  
+Tak, podając prawidłowe hasło podczas oprawiania dokumentu.
+
+**W jakich formatach obrazów mogę zapisać wyodrębnione obrazy?**  
+Możesz określić formaty takie jak JPEG, PNG itp., zależnie od swoich potrzeb.
+
+**Jak poradzić sobie z błędami podczas ekstrakcji?**  
+Zaimplementuj bloki try-catch wokół logiki ekstrakcji, aby sprawnie zarządzać wyjątkami.
+
+**Czy można wyodrębnić tylko określone strony?**  
+Tak, ustaw zakres stron za pomocą `pdfExtractor.StartPage` I `pdfExtractor.EndPage`.
+
+**Co zrobić, jeśli muszę wyodrębnić inne typy multimediów z pliku PDF?**  
+Aspose.PDF obsługuje wyodrębnianie tekstu, załączników i innych elementów; szczegółowe informacje można znaleźć w dokumentacji.
 
 ## Zasoby
 - [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

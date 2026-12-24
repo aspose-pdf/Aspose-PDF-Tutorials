@@ -156,16 +156,21 @@ To ensure optimal performance when working with Aspose.PDF:
 By following this guide, you've learned how to effectively manage fonts within your PDFs using Aspose.PDF for .NET. You’re now equipped to ensure consistent presentation and optimized file sizes across platforms. For further exploration, consider diving into the [Aspose.PDF documentation](https://reference.aspose.com/pdf/net/).
 
 ## FAQ Section
-1. **What is font subsetting?**
-   Font subsetting involves embedding only parts of a font needed in your document to reduce size.
-2. **Can I subset fonts in non-embedded PDFs?**
-   Yes, using the `SubsetAllFonts` strategy will include non-embedded fonts as subsets.
-3. **How does Aspose.PDF handle different font types?**
-   It supports TrueType, OpenType, and Type1 fonts among others.
-4. **What should I do if a font isn't embedding correctly?**
-   Check the font's availability and ensure you have the right permissions.
-5. **Is there support for custom font directories?**
-   Yes, Aspose.PDF can access custom font directories specified during setup.
+
+**What is font subsetting?**  
+Font subsetting involves embedding only parts of a font needed in your document to reduce size.
+
+**Can I subset fonts in non-embedded PDFs?**  
+Yes, using the `SubsetAllFonts` strategy will include non-embedded fonts as subsets.
+
+**How does Aspose.PDF handle different font types?**  
+It supports TrueType, OpenType, and Type1 fonts among others.
+
+**What should I do if a font isn't embedding correctly?**  
+Check the font's availability and ensure you have the right permissions.
+
+**Is there support for custom font directories?**  
+Yes, Aspose.PDF can access custom font directories specified during setup.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

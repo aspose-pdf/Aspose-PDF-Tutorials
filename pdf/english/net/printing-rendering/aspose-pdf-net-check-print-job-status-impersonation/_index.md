@@ -158,14 +158,18 @@ You've now explored how to implement Aspose.PDF .NET for checking the status of 
 Take these steps further by exploring additional features in the Aspose.PDF library, such as PDF conversion and editing capabilities, to fully leverage its potential.
 
 ## FAQ Section
-1. **What is Aspose.PDF .NET?**
-   - It’s a comprehensive library for managing and manipulating PDF files within .NET applications.
-2. **How do I handle print job exceptions?**
-   - Use the `PrintStatus` property of `PdfViewer` to check and manage any errors during printing.
-4. **What are the benefits of using impersonation in printing?**
-   - Impersonation allows tasks to run under specific user permissions, enhancing security.
-5. **How can I optimize performance when working with Aspose.PDF?**
-   - Manage memory usage effectively by disposing objects post-use and consider asynchronous operations for large files.
+
+**What is Aspose.PDF .NET?**  
+It’s a comprehensive library for managing and manipulating PDF files within .NET applications.
+
+**How do I handle print job exceptions?**  
+Use the `PrintStatus` property of `PdfViewer` to check and manage any errors during printing.
+
+**What are the benefits of using impersonation in printing?**  
+Impersonation allows tasks to run under specific user permissions, enhancing security.
+
+**How can I optimize performance when working with Aspose.PDF?**  
+Manage memory usage effectively by disposing objects post-use and consider asynchronous operations for large files.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

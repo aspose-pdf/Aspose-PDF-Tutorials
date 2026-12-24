@@ -152,16 +152,20 @@ Daha fazla zorluğun üstesinden gelmeye hazır mısınız? Bu çözümü bugün
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamaları içerisinde PDF belgeleri oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
-2. **Aspose.PDF kullanarak PDF'deki metni değiştirebilir miyim?**
-   - Evet, Aspose.PDF'in zengin özellikleriyle metin ve diğer içerikleri düzenleyebilirsiniz.
-3. **Aspose.PDF for .NET'in herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut, ancak tam erişim için lisans satın almak veya geçici bir lisans edinmek gerekiyor.
-4. **Aspose.PDF'de büyük PDF'leri nasıl verimli bir şekilde işlerim?**
-   - Mümkünse nesneleri derhal elden çıkarmak ve belgeleri bölümler halinde işlemek gibi hafızayı verimli kullanan uygulamaları kullanın.
-5. **Aspose.PDF for .NET kullanarak PDF sayfalarını resimlere dönüştürebilir miyim?**
-   - Evet, kütüphane PDF içeriklerinin çeşitli resim formatlarına dönüştürülmesini destekliyor.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamaları içerisinde PDF belgeleri oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
+
+**Aspose.PDF kullanarak PDF'deki metni değiştirebilir miyim?**  
+Evet, Aspose.PDF'in zengin özellikleriyle metin ve diğer içerikleri düzenleyebilirsiniz.
+
+**Aspose.PDF for .NET'in herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut, ancak tam erişim için lisans satın almak veya geçici bir lisans edinmek gerekiyor.
+
+**Aspose.PDF'de büyük PDF'leri nasıl verimli bir şekilde işlerim?**  
+Mümkünse nesneleri derhal elden çıkarmak ve belgeleri bölümler halinde işlemek gibi hafızayı verimli kullanan uygulamaları kullanın.
+
+**Aspose.PDF for .NET kullanarak PDF sayfalarını resimlere dönüştürebilir miyim?**  
+Evet, kütüphane PDF içeriklerinin çeşitli resim formatlarına dönüştürülmesini destekliyor.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

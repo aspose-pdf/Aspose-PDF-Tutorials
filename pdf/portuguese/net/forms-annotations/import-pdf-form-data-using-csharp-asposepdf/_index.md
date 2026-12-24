@@ -129,16 +129,21 @@ Para explorar ainda mais as possibilidades, considere experimentar diferentes ti
 - Explore a documentação abrangente do Aspose.PDF para funcionalidades adicionais.
 
 ## Seção de perguntas frequentes
-1. **O que é um arquivo FDF?**
-   - Um arquivo FDF (Form Data Format) armazena dados de campos de formulário que podem ser importados para um documento PDF. É frequentemente usado para trocar informações de formulário entre aplicativos.
-2. **Posso importar dados de arquivos Excel ou CSV diretamente?**
-   - Não diretamente, mas você pode converter esses formatos em FDF usando scripts ou software intermediário antes de importá-los para seu PDF.
-3. **O Aspose.PDF é compatível com .NET Core e .NET 5+?**
-   - Sim, o Aspose.PDF suporta o .NET Core, bem como as versões mais recentes, como o .NET 5 e posteriores.
-4. **Quais são os requisitos de sistema para usar o Aspose.PDF?**
-   - Certifique-se de que seu ambiente atenda às especificações .NET Framework ou .NET Core/5+/6+.
-5. **Como posso solucionar erros de importação com o Aspose.PDF?**
-   - Verifique os caminhos dos arquivos, garanta a configuração correta da licença e valide a compatibilidade do formato de dados entre os campos do formulário PDF e o conteúdo FDF.
+
+**O que é um arquivo FDF?**  
+Um arquivo FDF (Form Data Format) armazena dados de campos de formulário que podem ser importados para um documento PDF. É frequentemente usado para trocar informações de formulário entre aplicativos.
+
+**Posso importar dados de arquivos Excel ou CSV diretamente?**  
+Não diretamente, mas você pode converter esses formatos em FDF usando scripts ou software intermediário antes de importá-los para seu PDF.
+
+**O Aspose.PDF é compatível com .NET Core e .NET 5+?**  
+Sim, o Aspose.PDF suporta o .NET Core, bem como as versões mais recentes, como o .NET 5 e posteriores.
+
+**Quais são os requisitos de sistema para usar o Aspose.PDF?**  
+Certifique-se de que seu ambiente atenda às especificações .NET Framework ou .NET Core/5+/6+.
+
+**Como posso solucionar erros de importação com o Aspose.PDF?**  
+Verifique os caminhos dos arquivos, garanta a configuração correta da licença e valide a compatibilidade do formato de dados entre os campos do formulário PDF e o conteúdo FDF.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

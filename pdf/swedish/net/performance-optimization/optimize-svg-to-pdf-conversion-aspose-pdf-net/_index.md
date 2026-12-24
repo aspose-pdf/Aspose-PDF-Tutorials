@@ -144,16 +144,21 @@ Utforska vidare genom att integrera ytterligare Aspose.PDF-funktioner i dina pro
 Redo att testa det? Implementera den här lösningen i ditt nästa projekt och se fördelarna med strömlinjeformad dokumentkonvertering på nära håll!
 
 ## FAQ-sektion
-1. **Vilket är det bästa sättet att hantera stora SVG-filer under konvertering?**
-   - Säkerställ korrekt minneshantering genom att kassera objekt efter användning och överväg bearbetning i bitar om möjligt.
-2. **Kan jag anpassa sidmarginalerna ytterligare?**
-   - Ja, du kan ange specifika marginalvärden efter behov för din PDF-utdata.
-3. **Hur felsöker jag skalningsproblem med SVG-innehåll?**
-   - Dubbelkolla `AdjustPageSize` inställningar och se till att inga motstridiga stilar finns i själva SVG-filen.
-4. **Är Aspose.PDF lämplig för batchbehandling av dokument?**
-   - Absolut, den är optimerad för att hantera flera filer effektivt.
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.PDF för .NET?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
+
+**Vilket är det bästa sättet att hantera stora SVG-filer under konvertering?**  
+Säkerställ korrekt minneshantering genom att kassera objekt efter användning och överväg bearbetning i bitar om möjligt.
+
+**Kan jag anpassa sidmarginalerna ytterligare?**  
+Ja, du kan ange specifika marginalvärden efter behov för din PDF-utdata.
+
+**Hur felsöker jag skalningsproblem med SVG-innehåll?**  
+Dubbelkolla `AdjustPageSize` inställningar och se till att inga motstridiga stilar finns i själva SVG-filen.
+
+**Är Aspose.PDF lämplig för batchbehandling av dokument?**  
+Absolut, den är optimerad för att hantera flera filer effektivt.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.PDF för .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/)

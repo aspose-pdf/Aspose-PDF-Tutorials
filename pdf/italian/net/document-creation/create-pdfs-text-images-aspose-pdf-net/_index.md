@@ -179,16 +179,20 @@ Prova oggi stesso a mettere in pratica queste tecniche nei tuoi progetti e scopr
 
 ## Sezione FAQ
 
-1. **Come faccio ad aggiungere più immagini a una casella mobile?**
-   - Puoi aggiungerne diversi `Image` oggetti alla raccolta di paragrafi di un `FloatingBox`.
-2. **Posso personalizzare gli stili dei caratteri nei frammenti di testo?**
-   - Sì, utilizza metodi come `setFont()` E `setFontStyle()` sul `TextState` oggetto.
-3. **Quali sono le best practice per migliorare le prestazioni di Aspose.PDF .NET?**
-   - Gestire le risorse con attenzione e prendere in considerazione l'elaborazione asincrona ove applicabile.
-4. **È possibile generare PDF in blocco con Aspose.PDF?**
-   - Sì, è possibile automatizzare il processo di creazione utilizzando cicli o processi batch.
-5. **Come posso risolvere i problemi più comuni con Aspose.PDF?**
-   - Fare riferimento al [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10) e documentazione a scopo orientativo.
+**Come faccio ad aggiungere più immagini a una casella mobile?**  
+Puoi aggiungerne diversi `Image` oggetti alla raccolta di paragrafi di un `FloatingBox`.
+
+**Posso personalizzare gli stili dei caratteri nei frammenti di testo?**  
+Sì, utilizza metodi come `setFont()` E `setFontStyle()` sul `TextState` oggetto.
+
+**Quali sono le best practice per migliorare le prestazioni di Aspose.PDF .NET?**  
+Gestire le risorse con attenzione e prendere in considerazione l'elaborazione asincrona ove applicabile.
+
+**È possibile generare PDF in blocco con Aspose.PDF?**  
+Sì, è possibile automatizzare il processo di creazione utilizzando cicli o processi batch.
+
+**Come posso risolvere i problemi più comuni con Aspose.PDF?**  
+Fare riferimento al [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10) e documentazione a scopo orientativo.
 
 ## Consigli per le parole chiave
 - "Crea PDF .NET"

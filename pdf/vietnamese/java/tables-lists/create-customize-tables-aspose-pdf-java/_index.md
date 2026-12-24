@@ -186,16 +186,21 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách tạo và t�
 Tại sao không thử? Cải thiện PDF của bạn ngay hôm nay với các bảng tùy chỉnh bằng Aspose.PDF cho Java!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for Java được sử dụng để làm gì?**
-   - Đây là thư viện được sử dụng để tạo, chỉnh sửa và thao tác các tệp PDF trong các ứng dụng Java.
-2. **Làm thế nào để thêm nhiều cột vào bảng trong PDF?**
-   - Xác định độ rộng mong muốn dưới dạng một mảng chuỗi và sử dụng `setColumnWidths()` phương thức trên đối tượng Table của bạn.
-3. **Tôi có thể điều chỉnh độ dày đường viền của bảng trong Aspose.PDF cho Java không?**
-   - Có, bạn có thể tùy chỉnh độ dày của đường viền bằng cách sử dụng `BorderInfo` lớp khi thiết lập đường viền.
-4. **Nếu tài liệu của tôi có nhiều bảng thì sao; hiệu suất có phải là vấn đề không?**
-   - Hiệu suất có thể được tối ưu hóa bằng cách thực hiện các biện pháp tốt nhất như quản lý bộ nhớ hiệu quả và sử dụng luồng.
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp sự cố với Aspose.PDF cho Java?**
-   - Sử dụng diễn đàn cộng đồng hoặc liên hệ với bộ phận hỗ trợ của Aspose thông qua kênh chính thức của họ.
+
+**Aspose.PDF for Java được sử dụng để làm gì?**  
+Đây là thư viện được sử dụng để tạo, chỉnh sửa và thao tác các tệp PDF trong các ứng dụng Java.
+
+**Làm thế nào để thêm nhiều cột vào bảng trong PDF?**  
+Xác định độ rộng mong muốn dưới dạng một mảng chuỗi và sử dụng `setColumnWidths()` phương thức trên đối tượng Table của bạn.
+
+**Tôi có thể điều chỉnh độ dày đường viền của bảng trong Aspose.PDF cho Java không?**  
+Có, bạn có thể tùy chỉnh độ dày của đường viền bằng cách sử dụng `BorderInfo` lớp khi thiết lập đường viền.
+
+**Nếu tài liệu của tôi có nhiều bảng thì sao; hiệu suất có phải là vấn đề không?**  
+Hiệu suất có thể được tối ưu hóa bằng cách thực hiện các biện pháp tốt nhất như quản lý bộ nhớ hiệu quả và sử dụng luồng.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp sự cố với Aspose.PDF cho Java?**  
+Sử dụng diễn đàn cộng đồng hoặc liên hệ với bộ phận hỗ trợ của Aspose thông qua kênh chính thức của họ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/java/)

@@ -159,16 +159,21 @@ editor.Close();
 You've mastered the essentials of searching text and adding hyperlinks within PDFs using Aspose.PDF for .NET. These techniques enhance your workflow by making documents more interactive and information more accessible. To further explore Aspose.PDF's capabilities, delve into its [documentation](https://reference.aspose.com/pdf/net/) or experiment with additional features.
 
 ## FAQ Section
-1. **What are the system requirements for using Aspose.PDF?**
-   - Requires .NET Core 3.1+ and can be used on Windows, Linux, or macOS environments.
-2. **Can I search for multiple patterns at once?**
-   - Yes, modify the regular expression to include multiple patterns separated by logical OR operators (`|`).
-3. **How do I handle large PDFs efficiently with Aspose.PDF?**
-   - Consider processing documents in smaller chunks and utilize efficient memory management practices.
-4. **Is it possible to add different types of annotations besides hyperlinks?**
-   - Absolutely, Aspose.PDF supports various annotation types like text notes, highlights, and more.
-5. **Where can I find support if I encounter issues?**
-   - Visit the [Aspose Forums](https://forum.aspose.com/c/pdf/10) for community support or consult their [documentation](https://reference.aspose.com/pdf/net/) for detailed guidance.
+
+**What are the system requirements for using Aspose.PDF?**  
+Requires .NET Core 3.1+ and can be used on Windows, Linux, or macOS environments.
+
+**Can I search for multiple patterns at once?**  
+Yes, modify the regular expression to include multiple patterns separated by logical OR operators (`|`).
+
+**How do I handle large PDFs efficiently with Aspose.PDF?**  
+Consider processing documents in smaller chunks and utilize efficient memory management practices.
+
+**Is it possible to add different types of annotations besides hyperlinks?**  
+Absolutely, Aspose.PDF supports various annotation types like text notes, highlights, and more.
+
+**Where can I find support if I encounter issues?**  
+Visit the [Aspose Forums](https://forum.aspose.com/c/pdf/10) for community support or consult their [documentation](https://reference.aspose.com/pdf/net/) for detailed guidance.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

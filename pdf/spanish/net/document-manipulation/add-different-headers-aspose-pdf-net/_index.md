@@ -141,16 +141,21 @@ Ya has aprendido a agregar diferentes encabezados en archivos PDF con Aspose.PDF
 - Explore las posibilidades de integración con otros sistemas para el procesamiento automatizado de PDF.
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.PDF?**
-   - Aspose.PDF permite a los desarrolladores crear, modificar y manipular documentos PDF mediante programación.
-2. **¿Cómo instalo Aspose.PDF?**
-   - Utilice el Administrador de paquetes NuGet o herramientas de línea de comandos como .NET CLI como se describe anteriormente.
-3. **¿Puedo utilizar Aspose.PDF gratis?**
-   - Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
-4. **¿Cuáles son los principales beneficios de utilizar sellos de texto en archivos PDF?**
-   - Permiten la personalización y la coherencia de la marca en diferentes páginas o secciones dentro de los documentos.
-5. **¿Cómo manejo los errores durante el procesamiento de PDF con Aspose.PDF?**
-   - Utilice técnicas de manejo de excepciones para capturar y abordar cualquier problema que surja durante la ejecución.
+
+**¿Para qué se utiliza Aspose.PDF?**  
+Aspose.PDF permite a los desarrolladores crear, modificar y manipular documentos PDF mediante programación.
+
+**¿Cómo instalo Aspose.PDF?**  
+Utilice el Administrador de paquetes NuGet o herramientas de línea de comandos como .NET CLI como se describe anteriormente.
+
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones.
+
+**¿Cuáles son los principales beneficios de utilizar sellos de texto en archivos PDF?**  
+Permiten la personalización y la coherencia de la marca en diferentes páginas o secciones dentro de los documentos.
+
+**¿Cómo manejo los errores durante el procesamiento de PDF con Aspose.PDF?**  
+Utilice técnicas de manejo de excepciones para capturar y abordar cualquier problema que surja durante la ejecución.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

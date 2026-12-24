@@ -123,20 +123,20 @@ Prossimi passi? Sperimenta diverse configurazioni e integra questa funzionalità
 
 ## Sezione FAQ
 
-1. **Come posso verificare che la mia licenza sia attiva dopo averla caricata da un file?** 
-   Controllare i registri dell'applicazione per messaggi di conferma o utilizzare istruzioni di debug nel codice per convalidare che la licenza sia stata impostata correttamente.
+**Come posso verificare che la mia licenza sia attiva dopo averla caricata da un file?**  
+Controllare i registri dell'applicazione per messaggi di conferma o utilizzare istruzioni di debug nel codice per convalidare che la licenza sia stata impostata correttamente.
 
-2. **Posso caricare più licenze in modo dinamico in base all'input dell'utente?**
-   Sì, regola il `LICENSE_PATH` variabile in fase di esecuzione per passare da una licenza all'altra in base alle esigenze.
+**Posso caricare più licenze in modo dinamico in base all'input dell'utente?**  
+Sì, regola il `LICENSE_PATH` variabile in fase di esecuzione per passare da una licenza all'altra in base alle esigenze.
 
-3. **Cosa succede se il mio file di licenza è danneggiato o inaccessibile?**
-   L'applicazione tornerà alla modalità di prova con funzionalità limitate finché il problema non sarà risolto.
+**Cosa succede se il mio file di licenza è danneggiato o inaccessibile?**  
+L'applicazione tornerà alla modalità di prova con funzionalità limitate finché il problema non sarà risolto.
 
-4. **È possibile automatizzare gli aggiornamenti delle licenze su più server?**
-   Sì, gli strumenti di distribuzione degli script possono aiutarti a distribuire in modo efficiente i file di licenza aggiornati nell'intera infrastruttura.
+**È possibile automatizzare gli aggiornamenti delle licenze su più server?**  
+Sì, gli strumenti di distribuzione degli script possono aiutarti a distribuire in modo efficiente i file di licenza aggiornati nell'intera infrastruttura.
 
-5. **Come posso ottenere una licenza temporanea a scopo di valutazione?**
-   Visita il sito web di Aspose e richiedi una licenza temporanea direttamente dalla pagina delle licenze.
+**Come posso ottenere una licenza temporanea a scopo di valutazione?**  
+Visita il sito web di Aspose e richiedi una licenza temporanea direttamente dalla pagina delle licenze.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -124,20 +124,20 @@ Siap untuk melakukan manipulasi PDF yang lebih canggih? Pertimbangkan untuk memp
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memastikan halaman yang saya ekstrak memiliki kualitas tinggi?**
-   - Gunakan pengaturan bawaan Aspose.PDF untuk mempertahankan kualitas gambar dan teks selama ekstraksi.
+**Bagaimana cara memastikan halaman yang saya ekstrak memiliki kualitas tinggi?**  
+Gunakan pengaturan bawaan Aspose.PDF untuk mempertahankan kualitas gambar dan teks selama ekstraksi.
 
-2. **Bisakah saya mengekstrak beberapa halaman sekaligus?**
-   - Ya, dengan menyesuaikan logika perulangan dalam potongan kode Anda.
+**Bisakah saya mengekstrak beberapa halaman sekaligus?**  
+Ya, dengan menyesuaikan logika perulangan dalam potongan kode Anda.
 
-3. **Apakah ada batasan ukuran berkas PDF untuk ekstraksi?**
-   - Meskipun tidak ada batasan yang ketat, kinerja dapat bervariasi pada file yang sangat besar.
+**Apakah ada batasan ukuran berkas PDF untuk ekstraksi?**  
+Meskipun tidak ada batasan yang ketat, kinerja dapat bervariasi pada file yang sangat besar.
 
-4. **Bagaimana cara menangani PDF yang terenkripsi?**
-   - Gunakan metode dekripsi Aspose.PDF untuk mengakses halaman aman sebelum ekstraksi.
+**Bagaimana cara menangani PDF yang terenkripsi?**  
+Gunakan metode dekripsi Aspose.PDF untuk mengakses halaman aman sebelum ekstraksi.
 
-5. **Bagaimana jika nomor halaman melebihi panjang dokumen?**
-   - Terapkan penanganan kesalahan untuk menangkap dan mengelola pengecualian indeks di luar rentang dengan baik.
+**Bagaimana jika nomor halaman melebihi panjang dokumen?**  
+Terapkan penanganan kesalahan untuk menangkap dan mengelola pengecualian indeks di luar rentang dengan baik.
 
 Dengan memahami aspek-aspek ini, Anda dapat lebih meningkatkan kemampuan manipulasi PDF Anda dengan percaya diri.
 

@@ -178,14 +178,15 @@ In questo tutorial, abbiamo esplorato come gestire efficacemente l'ordine di tab
 Pronti a portare le vostre competenze di gestione PDF a un livello superiore? Provate a implementare questa soluzione nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Cos'è l'ordine di tabulazione nei moduli PDF?**
-   L'ordine di tabulazione si riferisce alla sequenza in cui si accede ai campi del modulo quando gli utenti li navigano utilizzando il tasto Tab.
 
-2. **Posso utilizzare Aspose.PDF per .NET con altri linguaggi di programmazione?**
-   Aspose.PDF offre funzionalità simili su diverse piattaforme, ma questo tutorial è specificamente rivolto agli ambienti C# e .NET.
+**Cos'è l'ordine di tabulazione nei moduli PDF?**  
+L'ordine di tabulazione si riferisce alla sequenza in cui si accede ai campi del modulo quando gli utenti li navigano utilizzando il tasto Tab.
 
-3. **Come posso risolvere i problemi relativi al mancato salvataggio delle impostazioni dell'ordine di tabulazione?**
-   Assicurarsi che il documento venga salvato dopo aver impostato l'ordine di tabulazione. Verificare eventuali errori durante l'operazione di salvataggio o confermare di disporre dei permessi di scrittura per la directory di output.
+**Posso utilizzare Aspose.PDF per .NET con altri linguaggi di programmazione?**  
+Aspose.PDF offre funzionalità simili su diverse piattaforme, ma questo tutorial è specificamente rivolto agli ambienti C# e .NET.
 
-4. **Aspose.PDF è gratuito?**
-   Sebbene sia disponibile una versione di prova gratuita, la funzionalità completa richiede l'acquisto di una licenza o l'ottenimento di una licenza temporanea da [Il sito di Aspose](https://purchase.aspose.com/).
+**Come posso risolvere i problemi relativi al mancato salvataggio delle impostazioni dell'ordine di tabulazione?**  
+Assicurarsi che il documento venga salvato dopo aver impostato l'ordine di tabulazione. Verificare eventuali errori durante l'operazione di salvataggio o confermare di disporre dei permessi di scrittura per la directory di output.
+
+**Aspose.PDF è gratuito?**  
+Sebbene sia disponibile una versione di prova gratuita, la funzionalità completa richiede l'acquisto di una licenza o l'ottenimento di una licenza temporanea da [Il sito di Aspose](https://purchase.aspose.com/).

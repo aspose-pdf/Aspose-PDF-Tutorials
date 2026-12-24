@@ -134,16 +134,21 @@ Java için Aspose.PDF kullanarak PDF dosyalarından resim çıkarmayı ve kaydet
 Denemeye hazır mısınız? Bu teknikleri bir sonraki projenizde uygulayın ve farkı görün!
 
 ## SSS Bölümü
-1. **Maven kullanarak Java için Aspose.PDF'yi nasıl yüklerim?**  
-   Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
-2. **PDF'in tüm sayfalarından görselleri çıkarabilir miyim?**  
-   Evet, her sayfanın resim koleksiyonunu bir döngüyle yineleyin.
-3. **Ya PDF'im şifreyle korunuyorsa?**  
-   Aspose.PDF, uygun şifre çözme yöntemini kullanarak şifrelenmiş belgelerin açılmasını destekler.
-4. **Büyük PDF'leri işlerken bellek kullanımını nasıl optimize edebilirim?**  
-   Toplu işlemeyi kullanın ve kaynak akışlarını etkili bir şekilde yönetin.
-5. **Aspose.PDF Java kurumsal uygulamalar için uygun mudur?**  
-   Kesinlikle, sağlam özellikleri onu yüksek talepli ortamlar için ideal kılıyor.
+
+**Maven kullanarak Java için Aspose.PDF'yi nasıl yüklerim?**  
+Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
+
+**PDF'in tüm sayfalarından görselleri çıkarabilir miyim?**  
+Evet, her sayfanın resim koleksiyonunu bir döngüyle yineleyin.
+
+**Ya PDF'im şifreyle korunuyorsa?**  
+Aspose.PDF, uygun şifre çözme yöntemini kullanarak şifrelenmiş belgelerin açılmasını destekler.
+
+**Büyük PDF'leri işlerken bellek kullanımını nasıl optimize edebilirim?**  
+Toplu işlemeyi kullanın ve kaynak akışlarını etkili bir şekilde yönetin.
+
+**Aspose.PDF Java kurumsal uygulamalar için uygun mudur?**  
+Kesinlikle, sağlam özellikleri onu yüksek talepli ortamlar için ideal kılıyor.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

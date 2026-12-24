@@ -190,20 +190,20 @@ En este tutorial, hemos explorado cómo abrir, modificar y guardar documentos PD
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de Aspose.PDF para .NET?**
-   - Permite a los desarrolladores crear, modificar y convertir archivos PDF mediante programación dentro de aplicaciones .NET.
-   
-2. **¿Puedo utilizar Aspose.PDF gratis?**
-   - Sí, hay una prueba gratuita disponible con funciones limitadas. También puedes solicitar una licencia temporal.
+**¿Cuál es el uso principal de Aspose.PDF para .NET?**  
+Permite a los desarrolladores crear, modificar y convertir archivos PDF mediante programación dentro de aplicaciones .NET.
 
-3. **¿Cómo puedo eliminar varios campos a la vez?**
-   - Llamar `RemoveField` método iterativamente para cada campo que desee eliminar.
+**¿Puedo utilizar Aspose.PDF gratis?**  
+Sí, hay una prueba gratuita disponible con funciones limitadas. También puedes solicitar una licencia temporal.
 
-4. **¿Qué pasa si encuentro errores al encuadernar o guardar archivos PDF?**
-   - Asegúrese de que las rutas de archivo sean correctas y verifique los permisos del sistema. Consulte la documentación de Aspose para obtener consejos sobre la solución de problemas.
+**¿Cómo puedo eliminar varios campos a la vez?**  
+Llamar `RemoveField` método iterativamente para cada campo que desee eliminar.
 
-5. **¿Puede Aspose.PDF manejar archivos grandes de manera eficiente?**
-   - Sí, está optimizado para manejar documentos grandes, pero siempre monitorea el rendimiento y el uso de recursos.
+**¿Qué pasa si encuentro errores al encuadernar o guardar archivos PDF?**  
+Asegúrese de que las rutas de archivo sean correctas y verifique los permisos del sistema. Consulte la documentación de Aspose para obtener consejos sobre la solución de problemas.
+
+**¿Puede Aspose.PDF manejar archivos grandes de manera eficiente?**  
+Sí, está optimizado para manejar documentos grandes, pero siempre monitorea el rendimiento y el uso de recursos.
 
 ## Recursos
 

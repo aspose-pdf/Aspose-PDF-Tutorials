@@ -147,20 +147,20 @@ Explore outros recursos do Aspose.PDF, como manipulação de texto ou adição d
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Posso usar esse recurso em um aplicativo web?**
-   Sim, o Aspose.PDF pode ser integrado perfeitamente em aplicativos ASP.NET.
+**Posso usar esse recurso em um aplicativo web?**  
+Sim, o Aspose.PDF pode ser integrado perfeitamente em aplicativos ASP.NET.
 
-2. **É possível definir fundos diferentes para cada página?**
-   Com certeza! Configure o `BackgroundArtifact` individualmente para cada página.
+**É possível definir fundos diferentes para cada página?**  
+Com certeza! Configure o `BackgroundArtifact` individualmente para cada página.
 
-3. **Quais formatos de imagem são suportados como planos de fundo?**
-   Formatos como JPEG, PNG e BMP são suportados. Certifique-se de que suas imagens sejam compatíveis com o Aspose.PDF.
+**Quais formatos de imagem são suportados como planos de fundo?**  
+Formatos como JPEG, PNG e BMP são suportados. Certifique-se de que suas imagens sejam compatíveis com o Aspose.PDF.
 
-4. **Como lidar com o licenciamento se meu projeto entrar em produção?**
-   Adquira uma licença para acesso total a todos os recursos, sem limitações ou marcas d'água.
+**Como lidar com o licenciamento se meu projeto entrar em produção?**  
+Adquira uma licença para acesso total a todos os recursos, sem limitações ou marcas d'água.
 
-5. **Isso pode ser automatizado no processamento em lote?**
-   Sim, automatize o processo criando scripts e usando a API abrangente do Aspose.PDF.
+**Isso pode ser automatizado no processamento em lote?**  
+Sim, automatize o processo criando scripts e usando a API abrangente do Aspose.PDF.
 
 ## Recursos
 

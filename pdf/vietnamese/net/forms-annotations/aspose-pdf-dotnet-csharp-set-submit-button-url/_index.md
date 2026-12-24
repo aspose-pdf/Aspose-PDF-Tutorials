@@ -145,16 +145,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thiết lậ
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu sâu hơn về các chức năng khác do Aspose.PDF cung cấp, chẳng hạn như điền biểu mẫu hoặc quản lý chú thích.
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích của việc thiết lập URL nút gửi trong PDF là gì?**
-   - Nó tự động hóa quá trình gửi biểu mẫu được nhúng trong tệp PDF.
-2. **Tôi có thể sử dụng tính năng này với bất kỳ trình chỉnh sửa PDF nào không?**
-   - Việc triển khai cụ thể này yêu cầu Aspose.PDF cho .NET.
-3. **Tôi phải làm sao để khắc phục sự cố nếu nút gửi của tôi không hoạt động?**
-   - Xác minh tên trường và định dạng URL; kiểm tra kết nối mạng.
-4. **Có giới hạn số lượng bài nộp cho mỗi tài liệu không?**
-   - Không có hạn chế cố hữu nào, nhưng có thể áp dụng các hạn chế về phía máy chủ.
-5. **Tính năng này có thể tích hợp với các hệ thống khác như phần mềm CRM không?**
-   - Có, bằng cách cấu hình URL gửi đến điểm cuối API của CRM.
+
+**Mục đích của việc thiết lập URL nút gửi trong PDF là gì?**  
+Nó tự động hóa quá trình gửi biểu mẫu được nhúng trong tệp PDF.
+
+**Tôi có thể sử dụng tính năng này với bất kỳ trình chỉnh sửa PDF nào không?**  
+Việc triển khai cụ thể này yêu cầu Aspose.PDF cho .NET.
+
+**Tôi phải làm sao để khắc phục sự cố nếu nút gửi của tôi không hoạt động?**  
+Xác minh tên trường và định dạng URL; kiểm tra kết nối mạng.
+
+**Có giới hạn số lượng bài nộp cho mỗi tài liệu không?**  
+Không có hạn chế cố hữu nào, nhưng có thể áp dụng các hạn chế về phía máy chủ.
+
+**Tính năng này có thể tích hợp với các hệ thống khác như phần mềm CRM không?**  
+Có, bằng cách cấu hình URL gửi đến điểm cuối API của CRM.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

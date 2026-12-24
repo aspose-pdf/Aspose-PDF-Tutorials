@@ -163,20 +163,20 @@ Készen állsz kipróbálni? Merülj el a [Aspose.PDF dokumentáció](https://re
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF fájlt macOS rendszerre?**
-   - Használja a .NET Core-t, és kövesse a fent leírt telepítési lépéseket egy kompatibilis csomagkezelővel.
+**Hogyan telepíthetem az Aspose.PDF fájlt macOS rendszerre?**  
+Használja a .NET Core-t, és kövesse a fent leírt telepítési lépéseket egy kompatibilis csomagkezelővel.
 
-2. **Konvertálhatok jelszóval védett PDF fájlokat?**
-   - Igen, betölthet védett PDF fájlokat a szükséges jelszavak megadásával a dokumentum betöltése során.
+**Konvertálhatok jelszóval védett PDF fájlokat?**  
+Igen, betölthet védett PDF fájlokat a szükséges jelszavak megadásával a dokumentum betöltése során.
 
-3. **Lehetséges a képminőség beállítása diák képként módban?**
-   - Bár az Aspose.PDF lehetővé teszi a diák képként való használatát, a további képminőség-beállításokhoz utófeldolgozásra lehet szükség egy másik könyvtárral vagy eszközzel.
+**Lehetséges a képminőség beállítása diák képként módban?**  
+Bár az Aspose.PDF lehetővé teszi a diák képként való használatát, a további képminőség-beállításokhoz utófeldolgozásra lehet szükség egy másik könyvtárral vagy eszközzel.
 
-4. **Milyen rendszerkövetelmények vannak az Aspose.PDF futtatásához?**
-   - Győződjön meg arról, hogy kompatibilis .NET környezettel és elegendő memóriával rendelkezik a dokumentumfeldolgozási feladatok kezeléséhez.
+**Milyen rendszerkövetelmények vannak az Aspose.PDF futtatásához?**  
+Győződjön meg arról, hogy kompatibilis .NET környezettel és elegendő memóriával rendelkezik a dokumentumfeldolgozási feladatok kezeléséhez.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/pdf/10) segítségért bármilyen kihívással kapcsolatban.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/pdf/10) segítségért bármilyen kihívással kapcsolatban.
 
 ## Erőforrás
 - **Dokumentáció**További részletekért látogasson el a következő oldalra: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

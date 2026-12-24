@@ -175,20 +175,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET ein PDF i
 
 ## FAQ-Bereich
 
-1. **Was ist der Bradley-Algorithmus?**
-   - Der Bradley-Algorithmus ist eine Schwellenwertmethode, die in der Bildverarbeitung verwendet wird, um Graustufenbilder in Binärbilder umzuwandeln und den Kontrast zu verbessern, indem Pixel basierend auf einem berechneten Schwellenwert schwarz oder weiß gemacht werden.
+**Was ist der Bradley-Algorithmus?**  
+Der Bradley-Algorithmus ist eine Schwellenwertmethode, die in der Bildverarbeitung verwendet wird, um Graustufenbilder in Binärbilder umzuwandeln und den Kontrast zu verbessern, indem Pixel basierend auf einem berechneten Schwellenwert schwarz oder weiß gemacht werden.
 
-2. **Kann ich mehrere PDF-Seiten gleichzeitig verarbeiten?**
-   - Ja, Sie können die `TiffDevice.Process` Methode zum Verarbeiten mehrerer Seiten durch Angabe von Seitenbereichen oder Iteration über alle Dokumentseiten.
+**Kann ich mehrere PDF-Seiten gleichzeitig verarbeiten?**  
+Ja, Sie können die `TiffDevice.Process` Methode zum Verarbeiten mehrerer Seiten durch Angabe von Seitenbereichen oder Iteration über alle Dokumentseiten.
 
-3. **Welche alternativen Komprimierungsarten gibt es für TIFF-Bilder?**
-   - Neben LZW sind JPEG und ZIP weitere beliebte Optionen, die jeweils ein unterschiedliches Gleichgewicht zwischen Dateigröße und Bildqualität bieten.
+**Welche alternativen Komprimierungsarten gibt es für TIFF-Bilder?**  
+Neben LZW sind JPEG und ZIP weitere beliebte Optionen, die jeweils ein unterschiedliches Gleichgewicht zwischen Dateigröße und Bildqualität bieten.
 
-4. **Wie kann ich Probleme bei der Installation von Aspose.PDF beheben?**
-   - Stellen Sie sicher, dass Ihre .NET-Umgebung korrekt eingerichtet ist und die neueste Version von Aspose.PDF installiert ist. Überprüfen Sie, ob Kompatibilitätsprobleme oder fehlende Abhängigkeiten vorliegen.
+**Wie kann ich Probleme bei der Installation von Aspose.PDF beheben?**  
+Stellen Sie sicher, dass Ihre .NET-Umgebung korrekt eingerichtet ist und die neueste Version von Aspose.PDF installiert ist. Überprüfen Sie, ob Kompatibilitätsprobleme oder fehlende Abhängigkeiten vorliegen.
 
-5. **Was sind einige gängige Anwendungsfälle für binärisierte Bilder?**
-   - Binärisierte Bilder werden aufgrund ihrer Einfachheit und der reduzierten Datengröße in der OCR, Bildanalyse, Vorverarbeitung durch maschinelles Lernen und der digitalen Archivierung verwendet.
+**Was sind einige gängige Anwendungsfälle für binärisierte Bilder?**  
+Binärisierte Bilder werden aufgrund ihrer Einfachheit und der reduzierten Datengröße in der OCR, Bildanalyse, Vorverarbeitung durch maschinelles Lernen und der digitalen Archivierung verwendet.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

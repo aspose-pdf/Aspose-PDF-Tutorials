@@ -144,16 +144,20 @@ Seguindo este guia, você aprendeu a integrar perfeitamente a numeração de pá
 
 ## Seção de perguntas frequentes
 
-1. **Como adiciono números de página a todas as páginas?**
-   - Percorra cada página e aplique o FloatingBox com lógica de numeração de páginas.
-2. **Posso personalizar a fonte do texto do número da página?**
-   - Sim, use `TextFragment` propriedades para definir fontes e estilos.
-3. **E se meu documento tiver várias seções com cabeçalhos diferentes?**
-   - Use lógica condicional no seu código para aplicar formatação distinta para cada seção.
-4. **Existe um limite para quantas páginas posso adicionar números de página?**
-   - Não, o Aspose.PDF lida com documentos grandes com eficiência. Certifique-se de ter recursos de sistema suficientes.
-5. **Como lidar com conteúdo de documento dinâmico em que o número de páginas pode mudar?**
-   - Recalcular o total de páginas usando `$P` espaço reservado depois que todo o conteúdo for adicionado.
+**Como adiciono números de página a todas as páginas?**  
+Percorra cada página e aplique o FloatingBox com lógica de numeração de páginas.
+
+**Posso personalizar a fonte do texto do número da página?**  
+Sim, use `TextFragment` propriedades para definir fontes e estilos.
+
+**E se meu documento tiver várias seções com cabeçalhos diferentes?**  
+Use lógica condicional no seu código para aplicar formatação distinta para cada seção.
+
+**Existe um limite para quantas páginas posso adicionar números de página?**  
+Não, o Aspose.PDF lida com documentos grandes com eficiência. Certifique-se de ter recursos de sistema suficientes.
+
+**Como lidar com conteúdo de documento dinâmico em que o número de páginas pode mudar?**  
+Recalcular o total de páginas usando `$P` espaço reservado depois que todo o conteúdo for adicionado.
 
 ## Recursos
 

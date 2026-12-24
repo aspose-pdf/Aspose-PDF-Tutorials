@@ -138,16 +138,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een aangepast lettertype v
 Klaar om verder te gaan? Duik in de onderstaande bronnen of neem deel aan onze communitydiscussies!
 
 ## FAQ-sectie
-1. **Wat als mijn lettertype niet in de repository staat?**
-   - Zorg ervoor dat het lettertype op uw systeem is geïnstalleerd of gebruik een alternatief beschikbaar lettertype.
-2. **Kan ik het lettertype van meerdere velden tegelijk wijzigen?**
-   - Ja, u kunt over formuliervelden itereren en op elk veld dezelfde instellingen toepassen.
-3. **Is Aspose.PDF Java gratis te gebruiken?**
-   - Er is een proefversie beschikbaar. Voor volledige functionaliteit zonder watermerken is echter een licentie vereist.
-4. **Hoe ga ik om met fouten tijdens het bewerken van PDF's?**
-   - Implementeer try-catch-blokken om uitzonderingen en logfouten op een elegante manier te beheren.
-5. **Kan deze methode werken met andere programmeertalen die door Aspose.PDF worden ondersteund?**
-   - Ja, vergelijkbare functionaliteiten zijn beschikbaar in .NET, C++ en andere taalversies van Aspose.PDF.
+
+**Wat als mijn lettertype niet in de repository staat?**  
+Zorg ervoor dat het lettertype op uw systeem is geïnstalleerd of gebruik een alternatief beschikbaar lettertype.
+
+**Kan ik het lettertype van meerdere velden tegelijk wijzigen?**  
+Ja, u kunt over formuliervelden itereren en op elk veld dezelfde instellingen toepassen.
+
+**Is Aspose.PDF Java gratis te gebruiken?**  
+Er is een proefversie beschikbaar. Voor volledige functionaliteit zonder watermerken is echter een licentie vereist.
+
+**Hoe ga ik om met fouten tijdens het bewerken van PDF's?**  
+Implementeer try-catch-blokken om uitzonderingen en logfouten op een elegante manier te beheren.
+
+**Kan deze methode werken met andere programmeertalen die door Aspose.PDF worden ondersteund?**  
+Ja, vergelijkbare functionaliteiten zijn beschikbaar in .NET, C++ en andere taalversies van Aspose.PDF.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

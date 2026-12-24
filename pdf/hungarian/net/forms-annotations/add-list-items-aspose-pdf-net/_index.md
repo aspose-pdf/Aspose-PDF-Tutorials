@@ -113,16 +113,22 @@ Megtanultad, hogyan javíthatod a PDF űrlapokat listaelemek hozzáadásával az
 - Fontolja meg PDF-manipulációs feladatainak integrálását nagyobb projektekbe vagy rendszerekbe.
 Készen állsz kipróbálni? Alkalmazd ezeket a megoldásokat a következő projektedben, és nézd meg, hogyan tudják egyszerűsíteni a folyamataidat!
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy hatékony könyvtár PDF dokumentumok programozott létrehozásához, szerkesztéséhez és kezeléséhez .NET technológiák használatával.
-2. **Hozzáadhatok listaelemeket egy meglévő űrlapmezőhöz?**
-   - Igen, a PDF formátumban található űrlapmezőket frissítheti a következő módszerekkel: `FormEditor`.
-3. **Van-e korlátja annak, hogy hány elemet adhatok hozzá egy listához?**
-   - Az Aspose.PDF nem szab meg semmilyen inherens korlátot a .NET számára, de a gyakorlati korlátok a teljesítménytől és a használhatóságtól függhetnek.
-4. **Hogyan kezeljem a hibákat PDF űrlapok használatakor?**
-   - Implementálj try-catch blokkokat a kódodba a kivételek szabályos kezeléséhez és a hibák naplózásához.
-5. **Hozzáadhatok más típusú mezőket az Aspose.PDF segítségével?**
-   - Abszolút! Az Aspose.PDF különféle mezőtípusokat támogat, beleértve a szövegmezőket, jelölőnégyzeteket, választógombokat és egyebeket.
+
+**Mi az Aspose.PDF .NET-hez?**  
+Egy hatékony könyvtár PDF dokumentumok programozott létrehozásához, szerkesztéséhez és kezeléséhez .NET technológiák használatával.
+
+**Hozzáadhatok listaelemeket egy meglévő űrlapmezőhöz?**  
+Igen, a PDF formátumban található űrlapmezőket frissítheti a következő módszerekkel: `FormEditor`.
+
+**Van-e korlátja annak, hogy hány elemet adhatok hozzá egy listához?**  
+Az Aspose.PDF nem szab meg semmilyen inherens korlátot a .NET számára, de a gyakorlati korlátok a teljesítménytől és a használhatóságtól függhetnek.
+
+**Hogyan kezeljem a hibákat PDF űrlapok használatakor?**  
+Implementálj try-catch blokkokat a kódodba a kivételek szabályos kezeléséhez és a hibák naplózásához.
+
+**Hozzáadhatok más típusú mezőket az Aspose.PDF segítségével?**  
+Abszolút! Az Aspose.PDF különféle mezőtípusokat támogat, beleértve a szövegmezőket, jelölőnégyzeteket, választógombokat és egyebeket.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)
 - [Letöltés](https://releases.aspose.com/pdf/net/)

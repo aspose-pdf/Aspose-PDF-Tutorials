@@ -156,20 +156,20 @@ Klaar om het zelf te proberen? Implementeer deze technieken in uw volgende .NET 
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat tekst doorzoekbaar blijft als deze verborgen is?**
-   - Stel de `Invisible` eigendom van een `TextFragment`, maar houd het binnen een `Paragraph`.
+**Hoe zorg ik ervoor dat tekst doorzoekbaar blijft als deze verborgen is?**  
+Stel de `Invisible` eigendom van een `TextFragment`, maar houd het binnen een `Paragraph`.
 
-2. **Kan ik hele pagina's verbergen in plaats van specifieke tekstfragmenten?**
-   - Gebruik zichtbaarheidsinstellingen voor paginaobjecten, maar wees voorzichtig, want dit heeft invloed op alle inhoud.
+**Kan ik hele pagina's verbergen in plaats van specifieke tekstfragmenten?**  
+Gebruik zichtbaarheidsinstellingen voor paginaobjecten, maar wees voorzichtig, want dit heeft invloed op alle inhoud.
 
-3. **Wat zijn enkele veelvoorkomende fouten bij het gebruik van TextFragmentAbsorber?**
-   - Zorg ervoor dat het document correct is geladen en dat de paden correct zijn opgegeven.
+**Wat zijn enkele veelvoorkomende fouten bij het gebruik van TextFragmentAbsorber?**  
+Zorg ervoor dat het document correct is geladen en dat de paden correct zijn opgegeven.
 
-4. **Is het mogelijk om onzichtbaarheid dynamisch in of uit te schakelen?**
-   - Ja, u kunt de `Invisible` Eigenschap tijdens runtime op basis van de logica van uw toepassing.
+**Is het mogelijk om onzichtbaarheid dynamisch in of uit te schakelen?**  
+Ja, u kunt de `Invisible` Eigenschap tijdens runtime op basis van de logica van uw toepassing.
 
-5. **Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**
-   - Gebruik streams voor bestandsbewerkingen en optimaliseer het geheugen door objecten snel te verwijderen.
+**Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**  
+Gebruik streams voor bestandsbewerkingen en optimaliseer het geheugen door objecten snel te verwijderen.
 
 ## Bronnen
 Voor meer informatie en ondersteuning:

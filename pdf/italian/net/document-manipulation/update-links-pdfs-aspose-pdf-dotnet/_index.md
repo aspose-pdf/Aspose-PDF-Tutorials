@@ -104,20 +104,21 @@ Aggiornare i link PDF con Aspose.PDF per .NET semplifica la gestione dei documen
 Per approfondire ulteriormente, si consiglia di sperimentare altre funzionalità offerte da Aspose.PDF, come l'aggiunta di annotazioni o la manipolazione programmatica del contenuto PDF.
 
 ## Sezione FAQ
-1. **Qual è il modo migliore per gestire più collegamenti in un singolo documento?**
-   - Scorrere tutte le annotazioni su ogni pagina utilizzando i cicli per accedere e modificare più collegamenti in modo efficiente.
 
-2. **Posso aggiornare anche i collegamenti ipertestuali esterni?**
-   - Sì, Aspose.PDF supporta l'aggiornamento dei collegamenti ipertestuali sia interni che esterni nei documenti.
+**Qual è il modo migliore per gestire più collegamenti in un singolo documento?**  
+Scorrere tutte le annotazioni su ogni pagina utilizzando i cicli per accedere e modificare più collegamenti in modo efficiente.
 
-3. **Come posso risolvere i problemi degli aggiornamenti dei link che non funzionano?**
-   - Assicuratevi che la struttura del documento sia accessibile correttamente e che i numeri di pagina siano accurati nella logica del codice.
+**Posso aggiornare anche i collegamenti ipertestuali esterni?**  
+Sì, Aspose.PDF supporta l'aggiornamento dei collegamenti ipertestuali sia interni che esterni nei documenti.
 
-4. **Cosa succede se il mio PDF contiene annotazioni nidificate?**
-   - Spostarsi con attenzione tra i livelli di annotazione utilizzando i metodi di Aspose.PDF per raggiungere l'oggetto collegamento desiderato.
+**Come posso risolvere i problemi degli aggiornamenti dei link che non funzionano?**  
+Assicuratevi che la struttura del documento sia accessibile correttamente e che i numeri di pagina siano accurati nella logica del codice.
 
-5. **Posso usare questa libreria con le applicazioni ASP.NET?**
-   - Assolutamente sì! Aspose.PDF per .NET è compatibile con vari ambienti .NET, inclusi i progetti ASP.NET.
+**Cosa succede se il mio PDF contiene annotazioni nidificate?**  
+Spostarsi con attenzione tra i livelli di annotazione utilizzando i metodi di Aspose.PDF per raggiungere l'oggetto collegamento desiderato.
+
+**Posso usare questa libreria con le applicazioni ASP.NET?**  
+Assolutamente sì! Aspose.PDF per .NET è compatibile con vari ambienti .NET, inclusi i progetti ASP.NET.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

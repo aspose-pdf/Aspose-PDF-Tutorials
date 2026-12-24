@@ -148,20 +148,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memuat, memodifikasi,
 Siap untuk mempraktikkan keterampilan ini? Terapkan solusi ini hari ini dan rasakan kekuatan manipulasi PDF otomatis!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang tangguh untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
 
-2. **Bagaimana cara menangani karakter khusus seperti teks Arab dalam PDF?**
-   - Pastikan aplikasi Anda menggunakan Unicode untuk mendukung berbagai skrip, termasuk bahasa Arab.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang tangguh untuk membuat, mengedit, dan mengonversi berkas PDF dalam aplikasi .NET.
 
-3. **Bisakah Aspose.PDF memodifikasi gambar dalam dokumen PDF?**
-   - Ya, ia menawarkan metode untuk manipulasi gambar di samping bidang formulir.
+**Bagaimana cara menangani karakter khusus seperti teks Arab dalam PDF?**  
+Pastikan aplikasi Anda menggunakan Unicode untuk mendukung berbagai skrip, termasuk bahasa Arab.
 
-4. **Apakah mungkin untuk menggabungkan beberapa PDF menggunakan Aspose.PDF?**
-   - Tentu saja, Aspose.PDF menyediakan alat yang efisien untuk menggabungkan dokumen dengan mulus.
+**Bisakah Aspose.PDF memodifikasi gambar dalam dokumen PDF?**  
+Ya, ia menawarkan metode untuk manipulasi gambar di samping bidang formulir.
 
-5. **Platform apa yang didukung Aspose.PDF?**
-   - Mendukung aplikasi .NET Framework dan .NET Core pada lingkungan Windows, Linux, dan macOS.
+**Apakah mungkin untuk menggabungkan beberapa PDF menggunakan Aspose.PDF?**  
+Tentu saja, Aspose.PDF menyediakan alat yang efisien untuk menggabungkan dokumen dengan mulus.
+
+**Platform apa yang didukung Aspose.PDF?**  
+Mendukung aplikasi .NET Framework dan .NET Core pada lingkungan Windows, Linux, dan macOS.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

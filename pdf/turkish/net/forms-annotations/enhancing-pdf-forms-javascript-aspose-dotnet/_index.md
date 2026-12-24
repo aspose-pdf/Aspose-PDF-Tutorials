@@ -124,20 +124,21 @@ PDF'lerinizde daha fazla özelleştirme ve otomasyon için Aspose.PDF'nin sundu�
 Bu teknikleri projelerinize uygulayarak PDF iş akışlarınızı nasıl iyileştirebileceğinizi görün!
 
 ## SSS Bölümü
-1. **JavaScript eylemlerini tüm form alanlarına uygulayabilir miyim?**
-   - Evet, herhangi bir form alanına, adını kullanarak ve uygun eylemi ayarlayarak JavaScript eylemleri uygulayabilirsiniz.
 
-2. **PDF'lerde JavaScript'in yaygın kullanım durumları nelerdir?**
-   - Yaygın kullanım örnekleri arasında giriş doğrulama, dinamik hesaplamalar ve koşullu biçimlendirme yer alır.
+**JavaScript eylemlerini tüm form alanlarına uygulayabilir miyim?**  
+Evet, herhangi bir form alanına, adını kullanarak ve uygun eylemi ayarlayarak JavaScript eylemleri uygulayabilirsiniz.
 
-3. **JavaScript eylemlerini ayarlarken hataları nasıl ele alırım?**
-   - Komut dosyalarınızdaki sözdizimi hatalarını kontrol edin ve alan adlarının belgedekilerle tam olarak eşleştiğinden emin olun.
+**PDF'lerde JavaScript'in yaygın kullanım durumları nelerdir?**  
+Yaygın kullanım örnekleri arasında giriş doğrulama, dinamik hesaplamalar ve koşullu biçimlendirme yer alır.
 
-4. **Aspose.PDF'i diğer sistemlerle entegre etmek mümkün müdür?**
-   - Evet, Aspose.PDF veri işlemeyi kolaylaştırmak için veritabanları veya CRM araçları gibi çeşitli sistemlerle entegre edilebilir.
+**JavaScript eylemlerini ayarlarken hataları nasıl ele alırım?**  
+Komut dosyalarınızdaki sözdizimi hatalarını kontrol edin ve alan adlarının belgedekilerle tam olarak eşleştiğinden emin olun.
 
-5. **Büyük PDF'lerle çalışırken performansı yönetmenin en iyi yolu nedir?**
-   - Büyük belgelerde performansı korumak için verimli bellek yönetimi ve betik yürütmeyi optimize etmek önemlidir.
+**Aspose.PDF'i diğer sistemlerle entegre etmek mümkün müdür?**  
+Evet, Aspose.PDF veri işlemeyi kolaylaştırmak için veritabanları veya CRM araçları gibi çeşitli sistemlerle entegre edilebilir.
+
+**Büyük PDF'lerle çalışırken performansı yönetmenin en iyi yolu nedir?**  
+Büyük belgelerde performansı korumak için verimli bellek yönetimi ve betik yürütmeyi optimize etmek önemlidir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

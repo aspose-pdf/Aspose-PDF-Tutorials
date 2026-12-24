@@ -171,20 +171,21 @@ Pronti a iniziare a estrarre testo dai vostri PDF? Implementate questa soluzione
 ## Sezione FAQ
 
 ### Domande frequenti
-1. **Come faccio a installare Aspose.PDF in un progetto .NET Core?**
-   - Utilizzare il `.NET CLI` comando: `dotnet add package Aspose.PDF`.
 
-2. **Posso estrarre il testo dai PDF protetti da password?**
-   - Sì, specificare la password quando si carica il documento utilizzando `Document doc = new Document(dataDir, "password");`.
+**Come faccio a installare Aspose.PDF in un progetto .NET Core?**  
+Utilizzare il `.NET CLI` comando: `dotnet add package Aspose.PDF`.
 
-3. **Come posso gestire in modo efficiente documenti di grandi dimensioni?**
-   - Elaborare i documenti in più parti e gestire l'utilizzo della memoria con le best practice descritte sopra.
+**Posso estrarre il testo dai PDF protetti da password?**  
+Sì, specificare la password quando si carica il documento utilizzando `Document doc = new Document(dataDir, "password");`.
 
-4. **Aspose.PDF è compatibile sia con .NET Framework che con .NET Core?**
-   - Sì, supporta più versioni del framework .NET, incluso .NET Core.
+**Come posso gestire in modo efficiente documenti di grandi dimensioni?**  
+Elaborare i documenti in più parti e gestire l'utilizzo della memoria con le best practice descritte sopra.
 
-5. **Quali sono alcuni problemi comuni durante l'estrazione di testo dai PDF?**
-   - Tra i problemi rientrano il riconoscimento errato del layout e l'uso eccessivo della memoria; questi possono essere attenuati abilitando l'elaborazione multicolonna e ottimizzando le impostazioni delle prestazioni.
+**Aspose.PDF è compatibile sia con .NET Framework che con .NET Core?**  
+Sì, supporta più versioni del framework .NET, incluso .NET Core.
+
+**Quali sono alcuni problemi comuni durante l'estrazione di testo dai PDF?**  
+Tra i problemi rientrano il riconoscimento errato del layout e l'uso eccessivo della memoria; questi possono essere attenuati abilitando l'elaborazione multicolonna e ottimizzando le impostazioni delle prestazioni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

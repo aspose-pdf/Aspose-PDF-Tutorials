@@ -145,16 +145,21 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur lanjutan Aspose.PDF seperti
 **Ajakan Bertindak**Terapkan solusi di atas dalam proyek Anda dan lihat bagaimana solusi tersebut mengubah kemampuan pemrosesan PDF Anda. 
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan saat membaca kolom?**
-   - Pastikan nama kolom sama persis dengan yang ditetapkan dalam PDF Anda. Gunakan blok try-catch untuk penanganan pengecualian.
-2. **Bisakah saya mengubah beberapa bidang sekaligus?**
-   - Ya, telepon `SetField` beberapa kali sebelum menyimpan untuk memperbarui beberapa bidang secara bersamaan.
-3. **Bagaimana jika suatu bidang tidak ada saat mencoba menghapusnya?**
-   - Tangani hal ini dengan baik menggunakan pemeriksaan bersyarat atau blok coba-tangkap untuk mengelola pengecualian.
-4. **Bagaimana cara memastikan kompatibilitas dengan versi PDF yang berbeda?**
-   - Aspose.PDF mendukung berbagai standar PDF, tetapi selalu uji dengan jenis dokumen spesifik Anda untuk kompatibilitas.
-5. **Di mana saya dapat menemukan fitur Aspose.PDF yang lebih canggih?**
-   - Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan referensi API.
+
+**Bagaimana cara menangani kesalahan saat membaca kolom?**  
+Pastikan nama kolom sama persis dengan yang ditetapkan dalam PDF Anda. Gunakan blok try-catch untuk penanganan pengecualian.
+
+**Bisakah saya mengubah beberapa bidang sekaligus?**  
+Ya, telepon `SetField` beberapa kali sebelum menyimpan untuk memperbarui beberapa bidang secara bersamaan.
+
+**Bagaimana jika suatu bidang tidak ada saat mencoba menghapusnya?**  
+Tangani hal ini dengan baik menggunakan pemeriksaan bersyarat atau blok coba-tangkap untuk mengelola pengecualian.
+
+**Bagaimana cara memastikan kompatibilitas dengan versi PDF yang berbeda?**  
+Aspose.PDF mendukung berbagai standar PDF, tetapi selalu uji dengan jenis dokumen spesifik Anda untuk kompatibilitas.
+
+**Di mana saya dapat menemukan fitur Aspose.PDF yang lebih canggih?**  
+Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

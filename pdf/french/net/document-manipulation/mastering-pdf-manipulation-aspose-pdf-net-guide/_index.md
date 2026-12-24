@@ -179,16 +179,21 @@ Vous maîtrisez désormais les bases d'Aspose.PDF pour .NET. De la configuration
 **Appel à l'action :** Plongez dans la documentation Aspose.PDF [ici](https://reference.aspose.com/pdf/net/) et commencez à mettre en œuvre ces techniques dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Utilisez des méthodes économes en mémoire comme `TextAbsorber` pour l'extraction de texte.
-2. **Aspose.PDF peut-il prendre en charge les opérations multithread ?**
-   - Oui, mais assurez la sécurité des threads lors de la manipulation des ressources partagées.
-3. **Quelles sont les options de licence pour Aspose.PDF ?**
-   - Explorez les essais gratuits, les licences temporaires ou achetez une licence complète en fonction de vos besoins.
-4. **Comment convertir des PDF vers d’autres formats ?**
-   - Utiliser `SaveFormat` pour spécifier les types de sortie comme Word ou Excel lors de la conversion.
-5. **Existe-t-il un support communautaire pour les problèmes liés à Aspose.PDF ?**
-   - Oui, visitez [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Utilisez des méthodes économes en mémoire comme `TextAbsorber` pour l'extraction de texte.
+
+**Aspose.PDF peut-il prendre en charge les opérations multithread ?**  
+Oui, mais assurez la sécurité des threads lors de la manipulation des ressources partagées.
+
+**Quelles sont les options de licence pour Aspose.PDF ?**  
+Explorez les essais gratuits, les licences temporaires ou achetez une licence complète en fonction de vos besoins.
+
+**Comment convertir des PDF vers d’autres formats ?**  
+Utiliser `SaveFormat` pour spécifier les types de sortie comme Word ou Excel lors de la conversion.
+
+**Existe-t-il un support communautaire pour les problèmes liés à Aspose.PDF ?**  
+Oui, visitez [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation:** Des guides complets et des références API sont disponibles sur [Documentation Aspose](https://reference.aspose.com/pdf/net/).

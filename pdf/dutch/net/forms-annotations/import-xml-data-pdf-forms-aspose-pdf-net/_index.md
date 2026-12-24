@@ -132,16 +132,20 @@ Klaar om uw applicaties te verbeteren? Implementeer deze oplossing en zie het ve
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met fouten tijdens het importeren van XML?**
-   - Zorg ervoor dat de structuur van uw XML-bestand overeenkomt met de PDF-velden en controleer op uitzonderingen die door de bibliotheek worden gegenereerd.
-2. **Kan ik Aspose.PDF gebruiken voor andere gegevensformaten?**
-   - Ja, naast XML ondersteunt het verschillende formaten zoals JSON, CSV, etc.
-3. **Wat moet ik doen als mijn XML-bestand te groot is?**
-   - Overweeg het bestand te splitsen of de structuur te optimaliseren om de prestaties te verbeteren.
-4. **Wordt er ondersteuning geboden voor verschillende PDF-versies?**
-   - Aspose.PDF ondersteunt een breed scala aan PDF-specificaties en -versies.
-5. **Kan ik bestaande formulieren met deze methode wijzigen?**
-   - Ja, u kunt bestaande formulieren op dezelfde manier invullen en wijzigen.
+**Hoe ga ik om met fouten tijdens het importeren van XML?**  
+Zorg ervoor dat de structuur van uw XML-bestand overeenkomt met de PDF-velden en controleer op uitzonderingen die door de bibliotheek worden gegenereerd.
+
+**Kan ik Aspose.PDF gebruiken voor andere gegevensformaten?**  
+Ja, naast XML ondersteunt het verschillende formaten zoals JSON, CSV, etc.
+
+**Wat moet ik doen als mijn XML-bestand te groot is?**  
+Overweeg het bestand te splitsen of de structuur te optimaliseren om de prestaties te verbeteren.
+
+**Wordt er ondersteuning geboden voor verschillende PDF-versies?**  
+Aspose.PDF ondersteunt een breed scala aan PDF-specificaties en -versies.
+
+**Kan ik bestaande formulieren met deze methode wijzigen?**  
+Ja, u kunt bestaande formulieren op dezelfde manier invullen en wijzigen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

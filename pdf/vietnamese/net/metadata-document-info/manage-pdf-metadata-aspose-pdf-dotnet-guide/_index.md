@@ -139,20 +139,21 @@ Bạn đã học thành công cách quản lý siêu dữ liệu PDF bằng Aspo
 - Khám phá khả năng tích hợp với các dịch vụ đám mây để tạo quy trình làm việc tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF vào dự án của tôi?**
-   - Sử dụng trình quản lý gói NuGet, .NET CLI hoặc Trình quản lý gói để thêm Aspose.PDF vào giải pháp của bạn.
 
-2. **Tôi có thể cập nhật siêu dữ liệu mà không cần mở tệp PDF không?**
-   - Không, bạn phải mở tài liệu bằng Aspose.PDF `Document` lớp trước khi truy cập các thuộc tính của nó.
+**Làm thế nào để cài đặt Aspose.PDF vào dự án của tôi?**  
+Sử dụng trình quản lý gói NuGet, .NET CLI hoặc Trình quản lý gói để thêm Aspose.PDF vào giải pháp của bạn.
 
-3. **Một số vấn đề thường gặp khi thiết lập thông tin PDF là gì?**
-   - Đảm bảo rằng tệp PDF đầu vào không bị hỏng và đường dẫn đến tệp được chỉ định chính xác.
+**Tôi có thể cập nhật siêu dữ liệu mà không cần mở tệp PDF không?**  
+Không, bạn phải mở tài liệu bằng Aspose.PDF `Document` lớp trước khi truy cập các thuộc tính của nó.
 
-4. **Có giới hạn số lượng tài liệu tôi có thể xử lý cùng một lúc không?**
-   - Không có giới hạn cố định, nhưng hiệu suất có thể giảm khi xử lý các lô hoặc tệp có kích thước rất lớn.
+**Một số vấn đề thường gặp khi thiết lập thông tin PDF là gì?**  
+Đảm bảo rằng tệp PDF đầu vào không bị hỏng và đường dẫn đến tệp được chỉ định chính xác.
 
-5. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**
-   - Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web Aspose để yêu cầu một cái.
+**Có giới hạn số lượng tài liệu tôi có thể xử lý cùng một lúc không?**  
+Không có giới hạn cố định, nhưng hiệu suất có thể giảm khi xử lý các lô hoặc tệp có kích thước rất lớn.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**  
+Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web Aspose để yêu cầu một cái.
 
 ## Tài nguyên
 - **Tài liệu**Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu PDF .NET của Aspose](https://reference.aspose.com/pdf/net/).

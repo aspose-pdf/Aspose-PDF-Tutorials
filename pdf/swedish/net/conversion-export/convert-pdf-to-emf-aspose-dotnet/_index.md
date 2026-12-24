@@ -140,20 +140,20 @@ I den här handledningen har vi gått igenom hur man konverterar en PDF-sida til
 
 ## FAQ-sektion
 
-1. **Vilken är den bästa DPI-inställningen för att konvertera PDF-sidor?**
-   - En DPI på 300 är vanligtvis en bra balans mellan kvalitet och filstorlek.
-   
-2. **Kan jag konvertera flera sidor samtidigt?**
-   - Ja, upprepa `pdfDocument.Pages` för att bearbeta ytterligare sidor.
+**Vilken är den bästa DPI-inställningen för att konvertera PDF-sidor?**  
+En DPI på 300 är vanligtvis en bra balans mellan kvalitet och filstorlek.
 
-3. **Hur hanterar jag stora dokument effektivt?**
-   - Överväg att bearbeta sidor i omgångar och hantera minnesanvändningen noggrant.
+**Kan jag konvertera flera sidor samtidigt?**  
+Ja, upprepa `pdfDocument.Pages` för att bearbeta ytterligare sidor.
 
-4. **Är Aspose.PDF för .NET gratis?**
-   - En gratis provperiod är tillgänglig, men en licens krävs för långvarig användning.
+**Hur hanterar jag stora dokument effektivt?**  
+Överväg att bearbeta sidor i omgångar och hantera minnesanvändningen noggrant.
 
-5. **Vilka filformat kan konverteras till EMF med Aspose.PDF?**
-   - Främst PDF-dokument, men Aspose.PDF stöder flera in- och utdataformat.
+**Är Aspose.PDF för .NET gratis?**  
+En gratis provperiod är tillgänglig, men en licens krävs för långvarig användning.
+
+**Vilka filformat kan konverteras till EMF med Aspose.PDF?**  
+Främst PDF-dokument, men Aspose.PDF stöder flera in- och utdataformat.
 
 ## Resurser
 

@@ -138,20 +138,20 @@ Entdecken Sie im nächsten Schritt die erweiterten Funktionen von Aspose.PDF fü
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit doppelten Feldnamen in PDF-Formularen um?**
-   - Verwenden `PdfFileEditor` mit `KeepFieldsUnique = true`.
+**Wie gehe ich mit doppelten Feldnamen in PDF-Formularen um?**  
+Verwenden `PdfFileEditor` mit `KeepFieldsUnique = true`.
 
-2. **Kann Aspose.PDF für .NET mehr als zwei PDF-Dateien gleichzeitig verketten?**
-   - Ja, indem Sie ein Array von Dateipfaden an den `Concatenate` Verfahren.
+**Kann Aspose.PDF für .NET mehr als zwei PDF-Dateien gleichzeitig verketten?**  
+Ja, indem Sie ein Array von Dateipfaden an den `Concatenate` Verfahren.
 
-3. **Was passiert, wenn beim Verarbeiten großer PDF-Dateien ein Speicherproblem auftritt?**
-   - Optimieren Sie die Ressourcennutzung und erwägen Sie, Aufgaben in kleinere Pakete aufzuteilen.
+**Was passiert, wenn beim Verarbeiten großer PDF-Dateien ein Speicherproblem auftritt?**  
+Optimieren Sie die Ressourcennutzung und erwägen Sie, Aufgaben in kleinere Pakete aufzuteilen.
 
-4. **Gibt es bei der Verwendung von Aspose.PDF Unterstützung für nicht-lateinische Zeichen in Feldnamen?**
-   - Ja, Aspose.PDF unterstützt Unicode-Zeichen.
+**Gibt es bei der Verwendung von Aspose.PDF Unterstützung für nicht-lateinische Zeichen in Feldnamen?**  
+Ja, Aspose.PDF unterstützt Unicode-Zeichen.
 
-5. **Wie kann ich die PDF-Formularverkettung in einer CI/CD-Pipeline automatisieren?**
-   - Integrieren Sie Aspose.PDF für .NET in Ihre Build-Skripte, um den Prozess zu optimieren.
+**Wie kann ich die PDF-Formularverkettung in einer CI/CD-Pipeline automatisieren?**  
+Integrieren Sie Aspose.PDF für .NET in Ihre Build-Skripte, um den Prozess zu optimieren.
 
 ## Ressourcen
 

@@ -161,20 +161,20 @@ Denemeye hazır mısınız? Bu çözümü bugün uygulayın ve belge işleme iş
 
 ## SSS Bölümü
 
-1. **Aspose.PDF ile çoklu iş parçacıklı çıkarmayı nasıl yaparım?**
-   - Her PDF dosyası için örnek tabanlı işlemleri kullanarak iş parçacığı güvenliğini sağlayın.
+**Aspose.PDF ile çoklu iş parçacıklı çıkarmayı nasıl yaparım?**  
+Her PDF dosyası için örnek tabanlı işlemleri kullanarak iş parçacığı güvenliğini sağlayın.
 
-2. **Aspose.PDF parola korumalı PDF'lerden metin çıkarabilir mi?**
-   - Evet, önce belgeyi şifresini çözebilir veya bağlama sırasında bir parola sağlayabilirsiniz.
+**Aspose.PDF parola korumalı PDF'lerden metin çıkarabilir mi?**  
+Evet, önce belgeyi şifresini çözebilir veya bağlama sırasında bir parola sağlayabilirsiniz.
 
-3. **Aspose.PDF ile büyük PDF dosyalarını yönetmenin en iyi yolu nedir?**
-   - İşleme için akış ve bellek açısından verimli yöntemler kullanın.
+**Aspose.PDF ile büyük PDF dosyalarını yönetmenin en iyi yolu nedir?**  
+İşleme için akış ve bellek açısından verimli yöntemler kullanın.
 
-4. **Aspose.PDF'yi veritabanları gibi diğer sistemlerle nasıl entegre edebilirim?**
-   - Veritabanı alanlarını doğrudan PDF'lerden doldurmak için veri çıkarma özelliklerini kullanın.
+**Aspose.PDF'yi veritabanları gibi diğer sistemlerle nasıl entegre edebilirim?**  
+Veritabanı alanlarını doğrudan PDF'lerden doldurmak için veri çıkarma özelliklerini kullanın.
 
-5. **Metin çıkarabileceğim sayfa sayısında bir sınırlama var mı?**
-   - Belirli bir sınır bulunmamakla birlikte, çok büyük belgeler için performans etkilerini göz önünde bulundurun.
+**Metin çıkarabileceğim sayfa sayısında bir sınırlama var mı?**  
+Belirli bir sınır bulunmamakla birlikte, çok büyük belgeler için performans etkilerini göz önünde bulundurun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Referansı](https://reference.aspose.com/pdf/net/)

@@ -128,16 +128,21 @@ Dans ce tutoriel, vous avez appris à extraire des informations précieuses de f
 Prêt à mettre ces connaissances en pratique ? Essayez d'appliquer ces techniques dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque complète pour la manipulation de fichiers PDF dans les applications .NET, permettant la création, la modification et l'extraction d'informations à partir de fichiers PDF.
-2. **Comment gérer les PDF cryptés avec Aspose.PDF ?**
-   - Fournissez le mot de passe en utilisant `PdfFileInfo` constructeur ou ouvrir des documents avec `Document` méthodes de classe prenant en charge les paramètres de mot de passe.
-3. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Commencez par un essai gratuit offrant un accès complet aux fonctionnalités, mais des filigranes d'évaluation apparaissent sur les fichiers de sortie.
-4. **Quel type de métadonnées PDF peuvent être extraites ?**
-   - Récupérez facilement des métadonnées telles que le sujet, le titre, les mots-clés, le créateur, la date de création et la date de modification.
-5. **Comment garantir des performances optimales lors du traitement de fichiers PDF volumineux ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire, comme l’élimination rapide des objets, et envisagez le traitement parallèle des documents lorsque cela est possible.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque complète pour la manipulation de fichiers PDF dans les applications .NET, permettant la création, la modification et l'extraction d'informations à partir de fichiers PDF.
+
+**Comment gérer les PDF cryptés avec Aspose.PDF ?**  
+Fournissez le mot de passe en utilisant `PdfFileInfo` constructeur ou ouvrir des documents avec `Document` méthodes de classe prenant en charge les paramètres de mot de passe.
+
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Commencez par un essai gratuit offrant un accès complet aux fonctionnalités, mais des filigranes d'évaluation apparaissent sur les fichiers de sortie.
+
+**Quel type de métadonnées PDF peuvent être extraites ?**  
+Récupérez facilement des métadonnées telles que le sujet, le titre, les mots-clés, le créateur, la date de création et la date de modification.
+
+**Comment garantir des performances optimales lors du traitement de fichiers PDF volumineux ?**  
+Utilisez des techniques efficaces de gestion de la mémoire, comme l’élimination rapide des objets, et envisagez le traitement parallèle des documents lorsque cela est possible.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

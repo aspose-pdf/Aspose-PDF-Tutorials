@@ -140,16 +140,21 @@ Je hebt geleerd hoe je inktannotaties maakt en configureert met Aspose.PDF voor 
 Integreer deze functionaliteit in uw projecten of experimenteer met verschillende annotatiestijlen om te ontdekken wat het beste bij uw behoeften past.
 
 ## FAQ-sectie
-1. **Wat is een inktannotatie?**
-   - Een interactieve functie waarmee gebruikers handmatig op een PDF-pagina kunnen tekenen.
-2. **Kan ik het uiterlijk van inkttekeningen aanpassen?**
-   - Ja, eigenschappen zoals kleur, dekking en randbreedte kunnen worden aangepast.
-3. **Hoe kan ik meerdere inktpaden in één annotatie verwerken?**
-   - Gebruik een lijst om verschillende puntmatrices te beheren die verschillende paden vertegenwoordigen.
-4. **Wat zijn enkele veelvoorkomende problemen bij het toevoegen van inkt-annotaties?**
-   - Zorg ervoor dat de pagina-afmetingen correct zijn ingesteld, anders worden de annotaties mogelijk niet zoals verwacht weergegeven.
-5. **Is Aspose.PDF voor .NET geschikt voor commerciële toepassingen?**
-   - Absoluut, het voldoet aan de vereisten op ondernemingsniveau en beschikt over beschikbare ondersteunings- en licentieopties.
+
+**Wat is een inktannotatie?**  
+Een interactieve functie waarmee gebruikers handmatig op een PDF-pagina kunnen tekenen.
+
+**Kan ik het uiterlijk van inkttekeningen aanpassen?**  
+Ja, eigenschappen zoals kleur, dekking en randbreedte kunnen worden aangepast.
+
+**Hoe kan ik meerdere inktpaden in één annotatie verwerken?**  
+Gebruik een lijst om verschillende puntmatrices te beheren die verschillende paden vertegenwoordigen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het toevoegen van inkt-annotaties?**  
+Zorg ervoor dat de pagina-afmetingen correct zijn ingesteld, anders worden de annotaties mogelijk niet zoals verwacht weergegeven.
+
+**Is Aspose.PDF voor .NET geschikt voor commerciële toepassingen?**  
+Absoluut, het voldoet aan de vereisten op ondernemingsniveau en beschikt over beschikbare ondersteunings- en licentieopties.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

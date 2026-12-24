@@ -167,16 +167,21 @@ Opanowałeś już, jak ładować plik PDF, przeglądać jego strony, identyfikow
 celu dalszej eksploracji rozważ eksperymentowanie z innymi funkcjami oferowanymi przez Aspose.PDF, takimi jak ekstrakcja tekstu lub konwersja PDF. Spróbuj wdrożyć te techniki w swoim kolejnym projekcie, aby zobaczyć, jak mogą usprawnić Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Jaka jest minimalna wersja Java wymagana dla Aspose.PDF?**
-   - Zalecany jest JDK 8 lub nowszy.
-2. **Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Przetwarzaj strony stopniowo i efektywnie zarządzaj zasobami, aby zoptymalizować wydajność.
-3. **Czy mogę używać Aspose.PDF w projekcie komercyjnym?**
-   - Tak, ale musisz zakupić licencję, aby móc korzystać z usługi długoterminowo.
-4. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
-5. **Jak rozwiązywać problemy z plikiem Aspose.PDF?**
-   - Sprawdź typowe problemy w [forum wsparcia](https://forum.aspose.com/c/pdf/10) lub zapoznaj się z oficjalną dokumentacją.
+
+**Jaka jest minimalna wersja Java wymagana dla Aspose.PDF?**  
+Zalecany jest JDK 8 lub nowszy.
+
+**Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Przetwarzaj strony stopniowo i efektywnie zarządzaj zasobami, aby zoptymalizować wydajność.
+
+**Czy mogę używać Aspose.PDF w projekcie komercyjnym?**  
+Tak, ale musisz zakupić licencję, aby móc korzystać z usługi długoterminowo.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+
+**Jak rozwiązywać problemy z plikiem Aspose.PDF?**  
+Sprawdź typowe problemy w [forum wsparcia](https://forum.aspose.com/c/pdf/10) lub zapoznaj się z oficjalną dokumentacją.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/pdf/java/

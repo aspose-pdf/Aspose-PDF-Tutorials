@@ -122,16 +122,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách chuyển đổi PDF
 Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án tiếp theo của bạn và xem sự khác biệt nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Đây là thư viện hỗ trợ các thao tác nâng cao trên PDF, bao gồm chuyển đổi và chỉnh sửa.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.PDF?**
-   - Cài đặt thông qua NuGet Package Manager hoặc sử dụng .NET CLI như minh họa ở trên.
-3. **Tôi có thể sử dụng tính năng này trong xử lý hàng loạt không?**
-   - Có, bạn có thể lặp qua nhiều tệp và áp dụng cùng một chiến lược chuyển đổi.
-4. **Có mất phí khi sử dụng Aspose.PDF không?**
-   - Có bản dùng thử miễn phí; tuy nhiên, bạn cần phải mua giấy phép để sử dụng lâu dài sau thời gian dùng thử.
-5. **Yêu cầu hệ thống là gì?**
-   - Bất kỳ môi trường nào hỗ trợ .NET Framework hoặc .NET Core đều có thể sử dụng Aspose.PDF.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện hỗ trợ các thao tác nâng cao trên PDF, bao gồm chuyển đổi và chỉnh sửa.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.PDF?**  
+Cài đặt thông qua NuGet Package Manager hoặc sử dụng .NET CLI như minh họa ở trên.
+
+**Tôi có thể sử dụng tính năng này trong xử lý hàng loạt không?**  
+Có, bạn có thể lặp qua nhiều tệp và áp dụng cùng một chiến lược chuyển đổi.
+
+**Có mất phí khi sử dụng Aspose.PDF không?**  
+Có bản dùng thử miễn phí; tuy nhiên, bạn cần phải mua giấy phép để sử dụng lâu dài sau thời gian dùng thử.
+
+**Yêu cầu hệ thống là gì?**  
+Bất kỳ môi trường nào hỗ trợ .NET Framework hoặc .NET Core đều có thể sử dụng Aspose.PDF.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

@@ -150,20 +150,20 @@ tym samouczku dowiedziałeś się, jak dodać JavaScript do pól przycisków w d
 
 ## Sekcja FAQ
 
-1. **Jak zintegrować Aspose.PDF z moimi istniejącymi projektami .NET?**
-   - Zainstaluj za pomocą NuGet i zainicjuj za pomocą `FormEditor`.
+**Jak zintegrować Aspose.PDF z moimi istniejącymi projektami .NET?**  
+Zainstaluj za pomocą NuGet i zainicjuj za pomocą `FormEditor`.
 
-2. **Czy JavaScript można dodać do innych pól formularza oprócz przycisków?**
-   - Tak, możesz stosować skrypty do różnych elementów interaktywnych w pliku PDF.
+**Czy JavaScript można dodać do innych pól formularza oprócz przycisków?**  
+Tak, możesz stosować skrypty do różnych elementów interaktywnych w pliku PDF.
 
-3. **Jakie są ograniczenia języka JavaScript w plikach PDF z Aspose.PDF?**
-   - Ograniczone przez możliwości przeglądarki PDF i ustawienia zabezpieczeń.
+**Jakie są ograniczenia języka JavaScript w plikach PDF z Aspose.PDF?**  
+Ograniczone przez możliwości przeglądarki PDF i ustawienia zabezpieczeń.
 
-4. **Jak rozwiązywać problemy z uruchamianiem JavaScript w pliku PDF?**
-   - Upewnij się, że skrypt jest prawidłowo przypisany i zweryfikuj jego kompatybilność z czytnikiem plików PDF.
+**Jak rozwiązywać problemy z uruchamianiem JavaScript w pliku PDF?**  
+Upewnij się, że skrypt jest prawidłowo przypisany i zweryfikuj jego kompatybilność z czytnikiem plików PDF.
 
-5. **Czy mogę testować swoje skrypty bez konieczności zakupu licencji?**
-   - Tak, możesz skorzystać z bezpłatnej wersji próbnej lub licencji tymczasowej w celach testowych.
+**Czy mogę testować swoje skrypty bez konieczności zakupu licencji?**  
+Tak, możesz skorzystać z bezpłatnej wersji próbnej lub licencji tymczasowej w celach testowych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

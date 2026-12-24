@@ -128,16 +128,21 @@ Om een soepele werking te garanderen bij het gebruik van Aspose.PDF:
 In deze handleiding hebben we besproken hoe u paginastempels kunt toevoegen met Aspose.PDF voor .NET. Door deze stappen te volgen, kunt u uw PDF-documenten verbeteren met aangepaste stempels of watermerken die specifiek zijn voor specifieke pagina's. Experimenteer verder door andere functies van Aspose.PDF te verkennen, zoals het toevoegen van kop- en voetteksten of het aanpassen van de beveiligingsinstellingen van uw document.
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor .NET voornamelijk gebruikt?**
-   - Het wordt gebruikt voor het maken, bewerken en converteren van PDF-documenten in een .NET-omgeving.
-2. **Hoe zorg ik ervoor dat mijn postzegel correct op de pagina wordt weergegeven?**
-   - Pas de `SetOrigin` coördinaten om uw postzegel nauwkeurig te positioneren.
-3. **Kan ik stempels op alle pagina's van een document plakken?**
-   - Ja, door in te stellen `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Wat moet ik doen als mijn applicatie traag is bij het verwerken van PDF's?**
-   - Controleer het resourcebeheer en overweeg asynchrone verwerking voor grote batchbewerkingen.
-5. **Hoe kan ik hulp krijgen met Aspose.PDF-problemen?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp.
+
+**Waarvoor wordt Aspose.PDF voor .NET voornamelijk gebruikt?**  
+Het wordt gebruikt voor het maken, bewerken en converteren van PDF-documenten in een .NET-omgeving.
+
+**Hoe zorg ik ervoor dat mijn postzegel correct op de pagina wordt weergegeven?**  
+Pas de `SetOrigin` coördinaten om uw postzegel nauwkeurig te positioneren.
+
+**Kan ik stempels op alle pagina's van een document plakken?**  
+Ja, door in te stellen `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Wat moet ik doen als mijn applicatie traag is bij het verwerken van PDF's?**  
+Controleer het resourcebeheer en overweeg asynchrone verwerking voor grote batchbewerkingen.
+
+**Hoe kan ik hulp krijgen met Aspose.PDF-problemen?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp.
 
 ## Bronnen
 - **Documentatie**: Duik dieper in de functies op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/)

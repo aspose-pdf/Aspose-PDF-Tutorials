@@ -152,16 +152,20 @@ N'hésitez pas à approfondir la documentation et à explorer davantage de fonct
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier PostScript ?**
-   - Un fichier PS est utilisé pour imprimer des documents de haute qualité sur des imprimantes prenant en charge ce format.
-2. **Puis-je convertir plusieurs pages à la fois ?**
-   - Oui, ensemble `printerSettings.Copies` au nombre de pages que vous souhaitez traiter.
-3. **Comment assurer la compatibilité avec mon imprimante ?**
-   - Assurez-vous que le pilote d’imprimante spécifié est installé et pris en charge par votre système d’exploitation.
-4. **Que faire si j'obtiens une erreur lors de la conversion ?**
-   - Vérifiez les chemins d’accès aux fichiers, les autorisations et assurez-vous que toutes les dépendances sont correctement configurées.
-5. **L'utilisation d'Aspose.PDF est-elle gratuite ?**
-   - Vous pouvez télécharger une version d'essai gratuite à des fins de test à partir du [Site Web d'Aspose](https://releases.aspose.com/pdf/net/).
+**Qu'est-ce qu'un fichier PostScript ?**  
+Un fichier PS est utilisé pour imprimer des documents de haute qualité sur des imprimantes prenant en charge ce format.
+
+**Puis-je convertir plusieurs pages à la fois ?**  
+Oui, ensemble `printerSettings.Copies` au nombre de pages que vous souhaitez traiter.
+
+**Comment assurer la compatibilité avec mon imprimante ?**  
+Assurez-vous que le pilote d’imprimante spécifié est installé et pris en charge par votre système d’exploitation.
+
+**Que faire si j'obtiens une erreur lors de la conversion ?**  
+Vérifiez les chemins d’accès aux fichiers, les autorisations et assurez-vous que toutes les dépendances sont correctement configurées.
+
+**L'utilisation d'Aspose.PDF est-elle gratuite ?**  
+Vous pouvez télécharger une version d'essai gratuite à des fins de test à partir du [Site Web d'Aspose](https://releases.aspose.com/pdf/net/).
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

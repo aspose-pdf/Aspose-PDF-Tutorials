@@ -146,16 +146,20 @@ Ez az oktatóanyag bemutatta, hogyan exportálhat PDF-jegyzeteket a következő 
 
 ## GYIK szekció
 
-1. **Milyen fájlformátumokat támogat az Aspose.PDF a jegyzetek exportálásához?**
-   - Többek között az XFDF és FDF formátumokat is támogatja.
-2. **Exportálhatok jegyzeteket egy PDF dokumentum összes oldaláról?**
-   - Igen, megadhatja az oldaltartományt, vagy exportálhat a teljes dokumentumból a paraméterek módosításával. `exportAnnotationsXfdf`.
-3. **Milyen típusú annotációk exportálhatók az Aspose.PDF segítségével?**
-   - Különböző típusok, például szöveg, kiemelés és egyebek támogatottak.
-4. **Hogyan kezelhetek nagyméretű, számos megjegyzést tartalmazó PDF fájlokat?**
-   - Kisebb darabokban dolgozza fel, és optimalizálja az erőforrás-felhasználást a teljesítmény fenntartása érdekében.
-5. **Van mód arra, hogy automatizáljam ezt a folyamatot több dokumentum kötegelt feldolgozása esetén?**
-   - Igen, szkriptelheted a folyamatot a Java fájlkezelési képességeivel, hogy PDF-könyvtárak között haladj végig.
+**Milyen fájlformátumokat támogat az Aspose.PDF a jegyzetek exportálásához?**  
+Többek között az XFDF és FDF formátumokat is támogatja.
+
+**Exportálhatok jegyzeteket egy PDF dokumentum összes oldaláról?**  
+Igen, megadhatja az oldaltartományt, vagy exportálhat a teljes dokumentumból a paraméterek módosításával. `exportAnnotationsXfdf`.
+
+**Milyen típusú annotációk exportálhatók az Aspose.PDF segítségével?**  
+Különböző típusok, például szöveg, kiemelés és egyebek támogatottak.
+
+**Hogyan kezelhetek nagyméretű, számos megjegyzést tartalmazó PDF fájlokat?**  
+Kisebb darabokban dolgozza fel, és optimalizálja az erőforrás-felhasználást a teljesítmény fenntartása érdekében.
+
+**Van mód arra, hogy automatizáljam ezt a folyamatot több dokumentum kötegelt feldolgozása esetén?**  
+Igen, szkriptelheted a folyamatot a Java fájlkezelési képességeivel, hogy PDF-könyvtárak között haladj végig.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

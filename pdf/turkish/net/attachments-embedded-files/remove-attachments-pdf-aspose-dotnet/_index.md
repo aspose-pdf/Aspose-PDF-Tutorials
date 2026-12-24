@@ -118,20 +118,21 @@ Aspose.PDF for .NET kullanarak bir PDF'den ekleri etkili bir şekilde nasıl kal
 Bu çözümü bugün uygulamaya çalışın ve faydalarını ilk elden deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.PDF .NET nedir?**
-   Aspose.PDF for .NET, geliştiricilerin PDF dosyalarını programlı bir şekilde oluşturmasını, düzenlemesini ve dönüştürmesini sağlayan bir kütüphanedir.
 
-2. **Aspose.PDF kullanarak ekli büyük PDF'leri nasıl işlerim?**
-   Büyük belgeler için, bunları parçalar halinde işlemeyi veya nesnelerin uygun şekilde atılması yoluyla bellek kullanımını optimize etmeyi düşünün.
+**Aspose.PDF .NET nedir?**  
+Aspose.PDF for .NET, geliştiricilerin PDF dosyalarını programlı bir şekilde oluşturmasını, düzenlemesini ve dönüştürmesini sağlayan bir kütüphanedir.
 
-3. **PDF'den belirli ekleri kaldırabilir miyim?**
-   Evet, kullan `DeleteAttachment` Tek tek dosyaları hedeflemek için ek adını belirterek.
+**Aspose.PDF kullanarak ekli büyük PDF'leri nasıl işlerim?**  
+Büyük belgeler için, bunları parçalar halinde işlemeyi veya nesnelerin uygun şekilde atılması yoluyla bellek kullanımını optimize etmeyi düşünün.
 
-4. **Aspose.PDF for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   Yaygın zorluklar arasında yanlış dosya yolları ve sürüm uyumluluk sorunları yer almaktadır.
+**PDF'den belirli ekleri kaldırabilir miyim?**  
+Evet, kullan `DeleteAttachment` Tek tek dosyaları hedeflemek için ek adını belirterek.
 
-5. **Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**
-   Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.PDF for .NET kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında yanlış dosya yolları ve sürüm uyumluluk sorunları yer almaktadır.
+
+**Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı belgeleri şu adreste inceleyin: [Aspose PDF .NET Referansı](https://reference.aspose.com/pdf/net/).

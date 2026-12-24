@@ -157,16 +157,20 @@ To further enhance your skills:
 
 ## FAQ Section
 
-1. **Can I use Aspose.PDF for free?**
-   - Yes, you can start with a free trial. For extended features, consider obtaining a temporary or full license.
-2. **How do I handle encrypted PDFs?**
-   - Ensure the PDF is not protected by a password, or provide decryption credentials if available.
-3. **What are some common issues when extracting text?**
-   - Common issues include incorrect file paths and trying to extract from non-text elements like images.
-4. **Can Aspose.PDF work with other Java libraries?**
-   - Yes, it integrates well with various Java frameworks and libraries for enhanced functionality.
-5. **Where can I find more resources on using Aspose.PDF?**
-   - Visit the [Aspose PDF Documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and API references.
+**Can I use Aspose.PDF for free?**  
+Yes, you can start with a free trial. For extended features, consider obtaining a temporary or full license.
+
+**How do I handle encrypted PDFs?**  
+Ensure the PDF is not protected by a password, or provide decryption credentials if available.
+
+**What are some common issues when extracting text?**  
+Common issues include incorrect file paths and trying to extract from non-text elements like images.
+
+**Can Aspose.PDF work with other Java libraries?**  
+Yes, it integrates well with various Java frameworks and libraries for enhanced functionality.
+
+**Where can I find more resources on using Aspose.PDF?**  
+Visit the [Aspose PDF Documentation](https://reference.aspose.com/pdf/java/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: [Aspose PDF Java Reference](https://reference.aspose.com/pdf/java/)

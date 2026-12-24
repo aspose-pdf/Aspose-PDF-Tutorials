@@ -127,20 +127,21 @@ Du har bemästrat hur man lägger till en bild som bakgrund i en PDF FloatingBox
 Redo att tillämpa dessa färdigheter? Försök att implementera lösningen i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Vad används Aspose.PDF för Java till?**
-   - Det är ett bibliotek för att skapa, modifiera och rendera PDF-filer programmatiskt med Java.
 
-2. **Kan jag använda Aspose.PDF utan licens?**
-   - Ja, men testversionen har begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig funktionalitet.
+**Vad används Aspose.PDF för Java till?**  
+Det är ett bibliotek för att skapa, modifiera och rendera PDF-filer programmatiskt med Java.
 
-3. **Hur kan jag anpassa FloatingBox utseende ytterligare?**
-   - Utforska ytterligare fastigheter som `setPadding` och `setWidth` för att förfina din design.
+**Kan jag använda Aspose.PDF utan licens?**  
+Ja, men testversionen har begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig funktionalitet.
 
-4. **Vilka är några vanliga problem när man ställer in bildbakgrunder i PDF-filer?**
-   - Felaktiga sökvägar eller format som inte stöds kan leda till fel; säkerställ kompatibilitet med Aspose.PDF.
+**Hur kan jag anpassa FloatingBox utseende ytterligare?**  
+Utforska ytterligare fastigheter som `setPadding` och `setWidth` för att förfina din design.
 
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.PDF för Java?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/java/) och [Nedladdningssida](https://releases.aspose.com/pdf/java/).
+**Vilka är några vanliga problem när man ställer in bildbakgrunder i PDF-filer?**  
+Felaktiga sökvägar eller format som inte stöds kan leda till fel; säkerställ kompatibilitet med Aspose.PDF.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.PDF för Java?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/java/) och [Nedladdningssida](https://releases.aspose.com/pdf/java/).
 
 ## Resurser
 - **Dokumentation**: [Aspose PDF Java-referens](https://reference.aspose.com/pdf/java/)

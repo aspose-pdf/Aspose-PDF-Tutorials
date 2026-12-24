@@ -190,20 +190,20 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Farklı yapılandır
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'in birincil kullanımı nedir?**
-   - Geliştiricilerin .NET uygulamaları içerisinde PDF dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanır.
-   
-2. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, sınırlı özelliklere sahip ücretsiz bir deneme mevcuttur. Ayrıca geçici bir lisans da talep edebilirsiniz.
+**Aspose.PDF for .NET'in birincil kullanımı nedir?**  
+Geliştiricilerin .NET uygulamaları içerisinde PDF dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanır.
 
-3. **Birden fazla alanı aynı anda nasıl kaldırabilirim?**
-   - Arama `RemoveField` Silmek istediğiniz her alan için yöntemi yinelemeli olarak uygulayın.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, sınırlı özelliklere sahip ücretsiz bir deneme mevcuttur. Ayrıca geçici bir lisans da talep edebilirsiniz.
 
-4. **PDF'leri bağlarken veya kaydederken hatalarla karşılaşırsam ne olur?**
-   - Dosya yollarının doğru olduğundan emin olun ve sisteminizin izinlerini kontrol edin. Sorun giderme ipuçları için Aspose belgelerine bakın.
+**Birden fazla alanı aynı anda nasıl kaldırabilirim?**  
+Arama `RemoveField` Silmek istediğiniz her alan için yöntemi yinelemeli olarak uygulayın.
 
-5. **Aspose.PDF büyük dosyaları etkin bir şekilde işleyebilir mi?**
-   - Evet, büyük belgeleri işlemek için optimize edilmiştir, ancak her zaman performansı ve kaynak kullanımını izleyin.
+**PDF'leri bağlarken veya kaydederken hatalarla karşılaşırsam ne olur?**  
+Dosya yollarının doğru olduğundan emin olun ve sisteminizin izinlerini kontrol edin. Sorun giderme ipuçları için Aspose belgelerine bakın.
+
+**Aspose.PDF büyük dosyaları etkin bir şekilde işleyebilir mi?**  
+Evet, büyük belgeleri işlemek için optimize edilmiştir, ancak her zaman performansı ve kaynak kullanımını izleyin.
 
 ## Kaynaklar
 

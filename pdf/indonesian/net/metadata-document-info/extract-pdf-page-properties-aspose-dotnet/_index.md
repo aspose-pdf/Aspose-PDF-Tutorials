@@ -139,16 +139,21 @@ Dalam tutorial ini, kami telah membahas cara mengambil berbagai properti dari ha
 Siap untuk mulai bereksperimen? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa perbedaan antara ArtBox dan MediaBox?**
-   - *Kotak Seni* mendefinisikan area yang dimaksudkan untuk menampilkan konten, sementara *Kotak Media* mewakili ukuran fisik penuh halaman termasuk area yang tidak dapat dicetak.
-2. **Bisakah saya mengekstrak properti dari semua halaman dalam dokumen PDF?**
-   - Ya, ulangi lagi `pdfDocument.Pages` untuk mengakses dan mengambil properti dari setiap halaman satu per satu.
-3. **Bagaimana cara menangani PDF terenkripsi dengan Aspose.PDF untuk .NET?**
-   - Gunakan `Decrypt()` metode jika Anda memiliki izin untuk mengakses konten atau menggunakan kredensial yang diberikan oleh pemilik dokumen.
-4. **Apa saja masalah umum saat mengambil properti PDF?**
-   - Jalur file yang salah, format PDF yang tidak didukung, dan dependensi yang hilang dapat menyebabkan kesalahan. Pastikan semua prasyarat terpenuhi sebelum menjalankan kode Anda.
-5. **Apakah ada batasan jumlah halaman yang dapat saya proses dengan Aspose.PDF untuk .NET?**
-   - Tidak ada batasan halaman yang melekat, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas dokumen.
+
+**Apa perbedaan antara ArtBox dan MediaBox?**  
+*Kotak Seni* mendefinisikan area yang dimaksudkan untuk menampilkan konten, sementara *Kotak Media* mewakili ukuran fisik penuh halaman termasuk area yang tidak dapat dicetak.
+
+**Bisakah saya mengekstrak properti dari semua halaman dalam dokumen PDF?**  
+Ya, ulangi lagi `pdfDocument.Pages` untuk mengakses dan mengambil properti dari setiap halaman satu per satu.
+
+**Bagaimana cara menangani PDF terenkripsi dengan Aspose.PDF untuk .NET?**  
+Gunakan `Decrypt()` metode jika Anda memiliki izin untuk mengakses konten atau menggunakan kredensial yang diberikan oleh pemilik dokumen.
+
+**Apa saja masalah umum saat mengambil properti PDF?**  
+Jalur file yang salah, format PDF yang tidak didukung, dan dependensi yang hilang dapat menyebabkan kesalahan. Pastikan semua prasyarat terpenuhi sebelum menjalankan kode Anda.
+
+**Apakah ada batasan jumlah halaman yang dapat saya proses dengan Aspose.PDF untuk .NET?**  
+Tidak ada batasan halaman yang melekat, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas dokumen.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

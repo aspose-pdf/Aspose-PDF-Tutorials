@@ -162,16 +162,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET PDF-Anmerkungen effizien
 **Bereit für die Herausforderung? Probieren Sie diese Techniken aus und überzeugen Sie sich selbst, wie sie Ihre PDF-Verwaltungsprozesse optimieren können!**
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine Bibliothek mit umfassenden Funktionen zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in .NET-Anwendungen.
-2. **Kann ich Anmerkungen aktualisieren, ohne das Erscheinungsbild des Originaldokuments zu ändern?**
-   - Ja, Sie können Anmerkungseigenschaften selektiv ändern, ohne das Gesamtbild Ihres Dokuments zu verändern.
-3. **Welche Arten von Anmerkungen können mit Aspose.PDF aktualisiert werden?**
-   - Verschiedene Annotationstypen wie FreeTextAnnotation und HighlightAnnotation können programmgesteuert bearbeitet werden.
-4. **Ist es möglich, Aspose.PDF in einer plattformübergreifenden .NET-Anwendung zu verwenden?**
-   - Absolut! Aspose.PDF unterstützt .NET Core und ermöglicht die Nutzung auf verschiedenen Betriebssystemen, darunter Windows, macOS und Linux.
-5. **Wie gehe ich mit Fehlern beim Aktualisieren von Anmerkungen mit Aspose.PDF um?**
-   - Implementieren Sie die Fehlerbehandlung, indem Sie Ausnahmen während der Aktualisierung von Anmerkungen abfangen, um ein robustes Anwendungsverhalten sicherzustellen.
+
+**Was ist Aspose.PDF für .NET?**  
+Eine Bibliothek mit umfassenden Funktionen zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in .NET-Anwendungen.
+
+**Kann ich Anmerkungen aktualisieren, ohne das Erscheinungsbild des Originaldokuments zu ändern?**  
+Ja, Sie können Anmerkungseigenschaften selektiv ändern, ohne das Gesamtbild Ihres Dokuments zu verändern.
+
+**Welche Arten von Anmerkungen können mit Aspose.PDF aktualisiert werden?**  
+Verschiedene Annotationstypen wie FreeTextAnnotation und HighlightAnnotation können programmgesteuert bearbeitet werden.
+
+**Ist es möglich, Aspose.PDF in einer plattformübergreifenden .NET-Anwendung zu verwenden?**  
+Absolut! Aspose.PDF unterstützt .NET Core und ermöglicht die Nutzung auf verschiedenen Betriebssystemen, darunter Windows, macOS und Linux.
+
+**Wie gehe ich mit Fehlern beim Aktualisieren von Anmerkungen mit Aspose.PDF um?**  
+Implementieren Sie die Fehlerbehandlung, indem Sie Ausnahmen während der Aktualisierung von Anmerkungen abfangen, um ein robustes Anwendungsverhalten sicherzustellen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF für .NET-Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -120,20 +120,21 @@ En este tutorial, aprendiste a convertir datos XML a documentos PDF con Aspose.P
 Intente experimentar con diferentes esquemas XML y explore más características de Aspose.PDF, como el manejo de anotaciones o las opciones de formato avanzadas.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo solicito una licencia temporal para Aspose.PDF?**  
-   Solicítelo al [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y utilizar el `SetLicense` método en su código.
-   
-2. **¿Puedo convertir XML con espacios de nombres personalizados a PDF?**  
-   Sí, asegúrese de que su XML se adhiera al esquema esperado de Aspose.PDF para una conversión exitosa.
 
-3. **¿Cuál es el tamaño máximo de un archivo XML que puedo convertir?**  
-   Si bien no existe un límite estricto, los archivos grandes pueden afectar el rendimiento y el uso de la memoria.
+**¿Cómo solicito una licencia temporal para Aspose.PDF?**  
+Solicítelo al [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y utilizar el `SetLicense` método en su código.
 
-4. **¿Cómo manejo los errores durante el proceso de conversión?**  
-   Implemente bloques try-catch alrededor de su lógica de conversión para administrar excepciones de manera efectiva.
+**¿Puedo convertir XML con espacios de nombres personalizados a PDF?**  
+Sí, asegúrese de que su XML se adhiera al esquema esperado de Aspose.PDF para una conversión exitosa.
 
-5. **¿Se puede utilizar Aspose.PDF en aplicaciones en la nube?**  
-   ¡Por supuesto! Se puede integrar en diversos entornos, como Azure Functions o AWS Lambda.
+**¿Cuál es el tamaño máximo de un archivo XML que puedo convertir?**  
+Si bien no existe un límite estricto, los archivos grandes pueden afectar el rendimiento y el uso de la memoria.
+
+**¿Cómo manejo los errores durante el proceso de conversión?**  
+Implemente bloques try-catch alrededor de su lógica de conversión para administrar excepciones de manera efectiva.
+
+**¿Se puede utilizar Aspose.PDF en aplicaciones en la nube?**  
+¡Por supuesto! Se puede integrar en diversos entornos, como Azure Functions o AWS Lambda.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

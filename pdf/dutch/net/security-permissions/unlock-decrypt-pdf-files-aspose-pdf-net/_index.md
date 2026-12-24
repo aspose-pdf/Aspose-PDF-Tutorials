@@ -128,20 +128,20 @@ Klaar om het volledige potentieel van uw PDF-beheer te benutten? Implementeer de
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.PDF voor .NET gebruikt?**
-   - Het is een uitgebreide bibliotheek voor het maken, wijzigen en beheren van PDF-bestanden in .NET-toepassingen.
+**Waarvoor wordt Aspose.PDF voor .NET gebruikt?**  
+Het is een uitgebreide bibliotheek voor het maken, wijzigen en beheren van PDF-bestanden in .NET-toepassingen.
 
-2. **Kan ik elk PDF-bestand decoderen met Aspose.PDF?**
-   - Ja, zolang u het juiste eigenaars- of gebruikerswachtwoord hebt.
+**Kan ik elk PDF-bestand decoderen met Aspose.PDF?**  
+Ja, zolang u het juiste eigenaars- of gebruikerswachtwoord hebt.
 
-3. **Wat zijn enkele andere toepassingen van Aspose.PDF naast decodering?**
-   - U kunt het gebruiken om watermerken toe te voegen, naar andere formaten te converteren en nog veel meer.
+**Wat zijn enkele andere toepassingen van Aspose.PDF naast decodering?**  
+U kunt het gebruiken om watermerken toe te voegen, naar andere formaten te converteren en nog veel meer.
 
-4. **Hoe ga ik om met fouten tijdens het decoderen?**
-   - Zorg ervoor dat uw wachtwoorden juist zijn en controleer op problemen met de bestandsintegriteit.
+**Hoe ga ik om met fouten tijdens het decoderen?**  
+Zorg ervoor dat uw wachtwoorden juist zijn en controleer op problemen met de bestandsintegriteit.
 
-5. **Zit er een limiet aan de grootte van de PDF-bestanden die ik kan ontsleutelen?**
-   - Aspose.PDF ondersteunt grote bestanden, maar de prestaties kunnen variëren afhankelijk van de beschikbare systeembronnen.
+**Zit er een limiet aan de grootte van de PDF-bestanden die ik kan ontsleutelen?**  
+Aspose.PDF ondersteunt grote bestanden, maar de prestaties kunnen variëren afhankelijk van de beschikbare systeembronnen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

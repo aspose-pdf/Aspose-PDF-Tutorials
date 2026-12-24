@@ -130,20 +130,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memanfaatkan kekuatan
 Cobalah menerapkan solusi ini di proyek Anda berikutnya untuk melihat langsung betapa hebatnya Aspose.PDF!
 
 ## Bagian FAQ
-1. **Apa kegunaan utama mengambil info lampiran dari PDF?**
-   - Digunakan untuk manajemen dokumen, audit data, dan verifikasi konten.
 
-2. **Bisakah saya mengambil beberapa lampiran sekaligus menggunakan Aspose.PDF?**
-   - Ya, Anda dapat mengulanginya `document.EmbeddedFiles` untuk mengakses semua berkas yang tertanam.
+**Apa kegunaan utama mengambil info lampiran dari PDF?**  
+Digunakan untuk manajemen dokumen, audit data, dan verifikasi konten.
 
-3. **Apakah saya memerlukan lisensi khusus untuk menggunakan Aspose.PDF untuk tujuan komersial?**
-   - Lisensi komersial diperlukan untuk penggunaan produksi; lisensi uji coba tersedia untuk pengujian.
+**Bisakah saya mengambil beberapa lampiran sekaligus menggunakan Aspose.PDF?**  
+Ya, Anda dapat mengulanginya `document.EmbeddedFiles` untuk mengakses semua berkas yang tertanam.
 
-4. **Apa yang harus saya lakukan jika properti lampiran mengembalikan null?**
-   - Pastikan PDF memang berisi lampiran dan periksa logika pengindeksan Anda.
+**Apakah saya memerlukan lisensi khusus untuk menggunakan Aspose.PDF untuk tujuan komersial?**  
+Lisensi komersial diperlukan untuk penggunaan produksi; lisensi uji coba tersedia untuk pengujian.
 
-5. **Bagaimana saya dapat menangani PDF besar secara efisien dengan Aspose.PDF?**
-   - Optimalkan kinerja melalui penanganan data yang efisien, strategi caching, dan manajemen sumber daya yang cermat.
+**Apa yang harus saya lakukan jika properti lampiran mengembalikan null?**  
+Pastikan PDF memang berisi lampiran dan periksa logika pengindeksan Anda.
+
+**Bagaimana saya dapat menangani PDF besar secara efisien dengan Aspose.PDF?**  
+Optimalkan kinerja melalui penanganan data yang efisien, strategi caching, dan manajemen sumber daya yang cermat.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

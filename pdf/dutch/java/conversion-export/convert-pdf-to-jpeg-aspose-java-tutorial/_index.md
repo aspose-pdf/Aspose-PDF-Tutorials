@@ -159,20 +159,21 @@ Door deze gids te volgen, beschik je nu over een solide, productie‑klare metho
 **Volgende stappen:** Verken extra Aspose.PDF‑functies zoals het samenvoegen van PDF's, watermerken toevoegen of tekst extraheren.
 
 ## FAQ‑sectie
-1. **Wat als ik een ‘file not found’-fout krijg?**  
-   Zorg ervoor dat de variabelen `dataDir` en `outputDir` naar de juiste locaties ten opzichte van de project‑root wijzen.
 
-2. **Kan ik alleen specifieke pagina's converteren?**  
-   Ja – wijzig de conversielus om de paginavolgorde te controleren en pagina's die je niet nodig hebt over te slaan.
+**Wat als ik een ‘file not found’-fout krijg?**  
+Zorg ervoor dat de variabelen `dataDir` en `outputDir` naar de juiste locaties ten opzichte van de project‑root wijzen.
 
-3. **Is Aspose.PDF Java gratis te gebruiken?**  
-   Het biedt een **gratis proefversie** met een beperkt aantal te converteren pagina's; een volledige licentie verwijdert alle beperkingen.
+**Kan ik alleen specifieke pagina's converteren?**  
+Ja – wijzig de conversielus om de paginavolgorde te controleren en pagina's die je niet nodig hebt over te slaan.
 
-4. **Hoe optimaliseer ik de prestaties voor grote bestanden?**  
-   Verwerk documenten in batches, vergroot de heap‑grootte en overweeg asynchrone conversie zoals hierboven beschreven.
+**Is Aspose.PDF Java gratis te gebruiken?**  
+Het biedt een **gratis proefversie** met een beperkt aantal te converteren pagina's; een volledige licentie verwijdert alle beperkingen.
 
-5. **Waar vind ik meer bronnen over Aspose.PDF?**  
-   Bezoek de officiële documentatie en community‑forums die in de sectie Resources worden vermeld.
+**Hoe optimaliseer ik de prestaties voor grote bestanden?**  
+Verwerk documenten in batches, vergroot de heap‑grootte en overweeg asynchrone conversie zoals hierboven beschreven.
+
+**Waar vind ik meer bronnen over Aspose.PDF?**  
+Bezoek de officiële documentatie en community‑forums die in de sectie Resources worden vermeld.
 
 ## Resources
 - **Documentatie:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

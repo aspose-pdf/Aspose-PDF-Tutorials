@@ -147,16 +147,20 @@ doc.Save(outputFilePath);
 
 ## 常见问题解答部分
 
-1. **如何获得 Aspose.PDF 的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照说明进行操作。
-2. **我可以向 PDF 页眉添加多个图像吗？**
-   - 是的，只需创建额外的 `Image` 对象并将它们添加到 `header。Paragraphs`.
-3. **如果我的图像文件路径不正确怎么办？**
-   - 确保您指定的路径正确并且可以从应用程序的运行时环境访问。
-4. **如何确保页码在所有页面上动态更新？**
-   - 这 `$p of $P` 语法 `TextFragment` 确保每个页面的动态更新。
-5. **可以更改页码文本的字体和大小吗？**
-   - 是的，定制您的 `TextFragment` 使用不同的字体和大小，例如 `txt。TextState.FontSize`.
+**如何获得 Aspose.PDF 的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照说明进行操作。
+
+**我可以向 PDF 页眉添加多个图像吗？**  
+是的，只需创建额外的 `Image` 对象并将它们添加到 `header。Paragraphs`.
+
+**如果我的图像文件路径不正确怎么办？**  
+确保您指定的路径正确并且可以从应用程序的运行时环境访问。
+
+**如何确保页码在所有页面上动态更新？**  
+这 `$p of $P` 语法 `TextFragment` 确保每个页面的动态更新。
+
+**可以更改页码文本的字体和大小吗？**  
+是的，定制您的 `TextFragment` 使用不同的字体和大小，例如 `txt。TextState.FontSize`.
 
 ## 资源
 

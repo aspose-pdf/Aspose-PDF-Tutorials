@@ -124,16 +124,21 @@ Neste tutorial, abordamos como converter um documento PDF para o formato EPUB us
 Pronto para experimentar? Implemente a solução hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Qual é a função principal do Aspose.PDF para .NET?**
-   - Ele permite que desenvolvedores criem, manipulem e convertam documentos PDF em aplicativos .NET.
-2. **Posso usar o Aspose.PDF sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito ou obter uma licença temporária para fins de teste.
-3. **Quais são os erros comuns ao converter PDFs para EPUB?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e arquivos de licença ausentes, se necessário.
-4. **É possível personalizar o processo de conversão?**
-   - Sim, usando `EpubSaveOptions`, você pode personalizar como seus documentos são convertidos.
-5. **Como o Aspose.PDF lida com PDFs grandes de forma eficiente?**
-   - Seguindo as melhores práticas de gerenciamento de memória e otimizando o uso de recursos, o Aspose.PDF garante o manuseio eficiente de arquivos grandes.
+
+**Qual é a função principal do Aspose.PDF para .NET?**  
+Ele permite que desenvolvedores criem, manipulem e convertam documentos PDF em aplicativos .NET.
+
+**Posso usar o Aspose.PDF sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito ou obter uma licença temporária para fins de teste.
+
+**Quais são os erros comuns ao converter PDFs para EPUB?**  
+Problemas comuns incluem caminhos de arquivo incorretos e arquivos de licença ausentes, se necessário.
+
+**É possível personalizar o processo de conversão?**  
+Sim, usando `EpubSaveOptions`, você pode personalizar como seus documentos são convertidos.
+
+**Como o Aspose.PDF lida com PDFs grandes de forma eficiente?**  
+Seguindo as melhores práticas de gerenciamento de memória e otimizando o uso de recursos, o Aspose.PDF garante o manuseio eficiente de arquivos grandes.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

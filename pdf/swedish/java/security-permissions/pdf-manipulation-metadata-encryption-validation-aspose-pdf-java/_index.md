@@ -162,16 +162,21 @@ Du har nu bemästrat hur man extraherar metadata och validerar kryptering med As
 **Nästa steg:** Överväg att fördjupa dig i Aspose.PDFs möjligheter genom att utforska den officiella [dokumentation](https://reference.aspose.com/pdf/java/).
 
 ## FAQ-sektion
-1. **Hur hanterar jag krypterade PDF-filer?**
-   - Om `isEncrypted()` returnerar sant, använd dekrypteringsmetoder som tillhandahålls av Aspose.PDF för att komma åt innehåll.
-2. **Kan jag extrahera metadata från en batch med PDF-filer?**
-   - Ja, loopa igenom flera filsökvägar och använd samma logik för varje dokument.
-3. **Vad händer om min PDF inte känns igen som giltig?**
-   - Se till att filsökvägen är korrekt och att det är ett äkta PDF-filformat.
-4. **Hur kan jag integrera Aspose.PDF med andra system?**
-   - Använd Aspose.PDFs Java API för att extrahera data och utnyttja sedan informationen inom dina befintliga ramverk eller databaser.
-5. **Vilka är några vanliga fel när man använder Aspose.PDF?**
-   - Kontrollera att biblioteket är korrekt konfigurerat och att filsökvägarna är giltiga. Se [supportforum](https://forum.aspose.com/c/pdf/10) för felsökningstips.
+
+**Hur hanterar jag krypterade PDF-filer?**  
+Om `isEncrypted()` returnerar sant, använd dekrypteringsmetoder som tillhandahålls av Aspose.PDF för att komma åt innehåll.
+
+**Kan jag extrahera metadata från en batch med PDF-filer?**  
+Ja, loopa igenom flera filsökvägar och använd samma logik för varje dokument.
+
+**Vad händer om min PDF inte känns igen som giltig?**  
+Se till att filsökvägen är korrekt och att det är ett äkta PDF-filformat.
+
+**Hur kan jag integrera Aspose.PDF med andra system?**  
+Använd Aspose.PDFs Java API för att extrahera data och utnyttja sedan informationen inom dina befintliga ramverk eller databaser.
+
+**Vilka är några vanliga fel när man använder Aspose.PDF?**  
+Kontrollera att biblioteket är korrekt konfigurerat och att filsökvägarna är giltiga. Se [supportforum](https://forum.aspose.com/c/pdf/10) för felsökningstips.
 
 ## Resurser
 - **Dokumentation:** Omfattande guider på [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java)

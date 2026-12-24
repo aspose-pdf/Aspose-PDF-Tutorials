@@ -197,20 +197,20 @@ Pronto a fare un passo avanti? Integra questi PDF interattivi nei portali web, a
 
 ## Sezione FAQ
 
-1. **Cos'è Aspose.PDF per Java?**  
-   - Aspose.PDF per Java è una libreria completa che consente la creazione, modifica e interazione con documenti PDF usando codice Java.
+**Cos'è Aspose.PDF per Java?**  
+Aspose.PDF per Java è una libreria completa che consente la creazione, modifica e interazione con documenti PDF usando codice Java.
 
-2. **Posso usare Aspose.PDF senza acquistare una licenza?**  
-   - Sì, una prova gratuita funziona in modalità valutazione ma aggiunge una filigrana e limita alcune funzionalità.
+**Posso usare Aspose.PDF senza acquistare una licenza?**  
+Sì, una prova gratuita funziona in modalità valutazione ma aggiunge una filigrana e limita alcune funzionalità.
 
-3. **Come aggiungo più azioni JavaScript a una singola pagina PDF?**  
-   - Crea oggetti `Rectangle` separati per ogni area e chiama `createJavaScriptLink` per ciascun rettangolo.
+**Come aggiungo più azioni JavaScript a una singola pagina PDF?**  
+Crea oggetti `Rectangle` separati per ogni area e chiama `createJavaScriptLink` per ciascun rettangolo.
 
-4. **Quali sono i problemi comuni quando si usa Aspose.PDF?**  
-   - I PDF di grandi dimensioni possono consumare molta memoria; usa `optimizeResources()` e mantieni il JavaScript breve per evitare l'aumento delle dimensioni del file.
+**Quali sono i problemi comuni quando si usa Aspose.PDF?**  
+I PDF di grandi dimensioni possono consumare molta memoria; usa `optimizeResources()` e mantieni il JavaScript breve per evitare l'aumento delle dimensioni del file.
 
-5. **Dove posso trovare esempi più avanzati di Aspose.PDF?**  
-   - La documentazione ufficiale e i campioni di codice forniscono approfondimenti su gestione dei moduli, firme digitali e conversione PDF/A.
+**Dove posso trovare esempi più avanzati di Aspose.PDF?**  
+La documentazione ufficiale e i campioni di codice forniscono approfondimenti su gestione dei moduli, firme digitali e conversione PDF/A.
 
 ## Risorse
 

@@ -127,16 +127,21 @@ W tym samouczku omówiliśmy, jak konwertować pliki PCL do PDF za pomocą Aspos
 - Zintegruj funkcjonalność konwersji ze swoimi projektami.
 
 ## Sekcja FAQ (H2)
-1. **Jaka jest różnica pomiędzy bezpośrednią a strumieniową konwersją PCL do PDF?**
-   - Konwersja bezpośrednia odczytuje dane z pliku, natomiast konwersja oparta na strumieniach, dla większej elastyczności, wykorzystuje strumienie w pamięci.
-2. **Czy mogę używać pliku Aspose.PDF z innymi środowiskami .NET, np. ASP.NET Core?**
-   - Tak, Aspose.PDF jest kompatybilny z różnymi platformami .NET, w tym ASP.NET Core.
-3. **Jak postępować z dużymi plikami PCL podczas konwersji?**
-   - Rozważ użycie konwersji opartej na strumieniu, aby efektywniej zarządzać pamięcią.
-4. **Jakie są ograniczenia konwersji PCL do PDF?**
-   - Mimo że Aspose.PDF obsługuje wiele funkcji, niektóre złożone polecenia PCL mogą nie konwertować się idealnie.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Jaka jest różnica pomiędzy bezpośrednią a strumieniową konwersją PCL do PDF?**  
+Konwersja bezpośrednia odczytuje dane z pliku, natomiast konwersja oparta na strumieniach, dla większej elastyczności, wykorzystuje strumienie w pamięci.
+
+**Czy mogę używać pliku Aspose.PDF z innymi środowiskami .NET, np. ASP.NET Core?**  
+Tak, Aspose.PDF jest kompatybilny z różnymi platformami .NET, w tym ASP.NET Core.
+
+**Jak postępować z dużymi plikami PCL podczas konwersji?**  
+Rozważ użycie konwersji opartej na strumieniu, aby efektywniej zarządzać pamięcią.
+
+**Jakie są ograniczenia konwersji PCL do PDF?**  
+Mimo że Aspose.PDF obsługuje wiele funkcji, niektóre złożone polecenia PCL mogą nie konwertować się idealnie.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Aspose PDF .NET Referencja](https://reference.aspose.com/pdf/net/).

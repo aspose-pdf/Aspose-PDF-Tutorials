@@ -156,20 +156,20 @@ Siguiendo esta guía, ha aprendido a modificar eficazmente los marcadores PDF co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF si mi proyecto utiliza .NET Core?**  
-   Utilice la CLI de .NET con `dotnet add package Aspose.PDF`.
+**¿Cómo instalo Aspose.PDF si mi proyecto utiliza .NET Core?**  
+Utilice la CLI de .NET con `dotnet add package Aspose.PDF`.
 
-2. **¿Puedo modificar varios marcadores a la vez?**  
-   Sí, use un bucle para iterar y modificar cada marcador según sea necesario.
+**¿Puedo modificar varios marcadores a la vez?**  
+Sí, use un bucle para iterar y modificar cada marcador según sea necesario.
 
-3. **¿Qué debo hacer si el título del marcador no existe?**  
-   Asegúrese de que su entrada coincida con los títulos existentes o maneje las excepciones adecuadamente en su código.
+**¿Qué debo hacer si el título del marcador no existe?**  
+Asegúrese de que su entrada coincida con los títulos existentes o maneje las excepciones adecuadamente en su código.
 
-4. **¿Aspose.PDF para .NET es compatible con todas las versiones de .NET Framework?**  
-   Es compatible con varios marcos .NET; verifique los detalles de compatibilidad en [Sitio oficial de Aspose](https://reference.aspose.com/pdf/net/).
+**¿Aspose.PDF para .NET es compatible con todas las versiones de .NET Framework?**  
+Es compatible con varios marcos .NET; verifique los detalles de compatibilidad en [Sitio oficial de Aspose](https://reference.aspose.com/pdf/net/).
 
-5. **¿Cómo puedo optimizar el rendimiento al procesar archivos PDF grandes?**  
-   Tenga en cuenta las operaciones por lotes y las prácticas adecuadas de gestión de memoria como se describe anteriormente.
+**¿Cómo puedo optimizar el rendimiento al procesar archivos PDF grandes?**  
+Tenga en cuenta las operaciones por lotes y las prácticas adecuadas de gestión de memoria como se describe anteriormente.
 
 ## Recursos
 

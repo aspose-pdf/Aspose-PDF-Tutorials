@@ -177,9 +177,12 @@ In deze tutorial hebben we laten zien hoe je PDF-tabellen kunt maken en opmaken 
 Volgende stappen kunnen zijn: experimenteren met extra documentelementen of deze oplossing integreren in grotere systemen. Begin met de implementatie en zie hoe het uw documentgeneratieproces transformeert!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.PDF voor Java gebruiken in een commercieel project?**
-   - Ja, maar voor commercieel gebruik moet u een licentie aanschaffen.
-2. **Hoe kan ik efficiënt omgaan met grote tabellen?**
-   - Overweeg om uw gegevensstructuren te optimaliseren en bewerkingen binnen lussen te minimaliseren.
-3. **Is er ondersteuning voor meertalige PDF's?**
-   - Ja, Aspose.PDF ondersteunt meerdere talen. Zorg ervoor dat de tekstcodering correct is ingesteld.
+
+**Kan ik Aspose.PDF voor Java gebruiken in een commercieel project?**  
+Ja, maar voor commercieel gebruik moet u een licentie aanschaffen.
+
+**Hoe kan ik efficiënt omgaan met grote tabellen?**  
+Overweeg om uw gegevensstructuren te optimaliseren en bewerkingen binnen lussen te minimaliseren.
+
+**Is er ondersteuning voor meertalige PDF's?**  
+Ja, Aspose.PDF ondersteunt meerdere talen. Zorg ervoor dat de tekstcodering correct is ingesteld.

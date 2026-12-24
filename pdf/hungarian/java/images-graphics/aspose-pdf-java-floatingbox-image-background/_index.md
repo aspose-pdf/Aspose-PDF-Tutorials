@@ -127,20 +127,21 @@ Elsajátítottad, hogyan lehet képet háttérként hozzáadni egy PDF FloatingB
 Készen állsz alkalmazni ezeket a készségeket? Próbáld meg megvalósítani a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for Java fájlt?**
-   - Ez egy könyvtár PDF fájlok programozott létrehozásához, módosításához és rendereléséhez Java segítségével.
 
-2. **Használhatom az Aspose.PDF fájlt licenc nélkül?**
-   - Igen, de a próbaverziónak vannak korlátai. A teljes funkcionalitás érdekében érdemes lehet ideiglenes vagy teljes licencet beszerezni.
+**Mire használják az Aspose.PDF for Java fájlt?**  
+Ez egy könyvtár PDF fájlok programozott létrehozásához, módosításához és rendereléséhez Java segítségével.
 
-3. **Hogyan tudom tovább testreszabni a FloatingBox megjelenését?**
-   - Fedezzen fel további ingatlanokat, például `setPadding` és `setWidth` hogy finomítsd a tervedet.
+**Használhatom az Aspose.PDF fájlt licenc nélkül?**  
+Igen, de a próbaverziónak vannak korlátai. A teljes funkcionalitás érdekében érdemes lehet ideiglenes vagy teljes licencet beszerezni.
 
-4. **Milyen gyakori problémák merülnek fel a PDF-fájlok hátterének beállításakor?**
-   - A helytelen fájlelérési útvonalak vagy a nem támogatott formátumok hibákhoz vezethetnek; győződjön meg az Aspose.PDF kompatibilitásról.
+**Hogyan tudom tovább testreszabni a FloatingBox megjelenését?**  
+Fedezzen fel további ingatlanokat, például `setPadding` és `setWidth` hogy finomítsd a tervedet.
 
-5. **Hol találok további forrásokat az Aspose.PDF Java-ban való használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) és [Letöltések oldal](https://releases.aspose.com/pdf/java/).
+**Milyen gyakori problémák merülnek fel a PDF-fájlok hátterének beállításakor?**  
+A helytelen fájlelérési útvonalak vagy a nem támogatott formátumok hibákhoz vezethetnek; győződjön meg az Aspose.PDF kompatibilitásról.
+
+**Hol találok további forrásokat az Aspose.PDF Java-ban való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) és [Letöltések oldal](https://releases.aspose.com/pdf/java/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF Java referencia](https://reference.aspose.com/pdf/java/)

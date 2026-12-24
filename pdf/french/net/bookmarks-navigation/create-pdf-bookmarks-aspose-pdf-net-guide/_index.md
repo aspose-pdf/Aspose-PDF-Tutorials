@@ -116,16 +116,21 @@ Créer des signets dans des PDF avec Aspose.PDF .NET est simple et performant. E
 Prêt à l'essayer ? Rendez-vous sur [Documentation d'Aspose](https://reference.aspose.com/pdf/net/) pour plus de ressources et d'options de soutien.
 
 ## Section FAQ
-1. **Quel est l’objectif principal de l’utilisation d’Aspose.PDF .NET pour les signets ?**
-   - Pour ajouter, modifier ou gérer efficacement par programmation des signets PDF dans un environnement .NET.
-2. **Puis-je personnaliser les couleurs et les styles des signets ?**
-   - Oui, vous pouvez spécifier des couleurs et d’autres propriétés lors de la création de signets.
-3. **Est-il possible de créer des signets imbriqués avec Aspose.PDF ?**
-   - Absolument ! Vous pouvez structurer vos favoris de manière hiérarchique pour une meilleure navigation.
-4. **Comment gérer les erreurs lors du traitement d'un PDF ?**
-   - Implémentez des blocs try-catch autour des opérations pour gérer les exceptions avec élégance.
-5. **Aspose.PDF peut-il être utilisé dans un environnement cloud ?**
-   - Oui, Aspose propose des API cloud qui permettent la manipulation de PDF dans les applications cloud.
+
+**Quel est l’objectif principal de l’utilisation d’Aspose.PDF .NET pour les signets ?**  
+Pour ajouter, modifier ou gérer efficacement par programmation des signets PDF dans un environnement .NET.
+
+**Puis-je personnaliser les couleurs et les styles des signets ?**  
+Oui, vous pouvez spécifier des couleurs et d’autres propriétés lors de la création de signets.
+
+**Est-il possible de créer des signets imbriqués avec Aspose.PDF ?**  
+Absolument ! Vous pouvez structurer vos favoris de manière hiérarchique pour une meilleure navigation.
+
+**Comment gérer les erreurs lors du traitement d'un PDF ?**  
+Implémentez des blocs try-catch autour des opérations pour gérer les exceptions avec élégance.
+
+**Aspose.PDF peut-il être utilisé dans un environnement cloud ?**  
+Oui, Aspose propose des API cloud qui permettent la manipulation de PDF dans les applications cloud.
 
 ## Ressources
 - [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

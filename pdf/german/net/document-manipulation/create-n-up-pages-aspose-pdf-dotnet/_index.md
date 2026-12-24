@@ -153,20 +153,20 @@ Bereit, dieses Wissen in die Praxis umzusetzen? Tauchen Sie tiefer ein und erkun
 
 ## FAQ-Bereich
 
-1. **Was ist das N-Up-Seitenlayout?**
-   - Eine Methode zum Anordnen mehrerer PDF-Seiten in einem Rasterformat auf einer einzigen Seite. Wird häufig verwendet, um Platz zu sparen oder zusammenfassende Dokumente zu erstellen.
-   
-2. **Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose.PDF unterstützt verschiedene Sprachen, darunter Java und Python.
+**Was ist das N-Up-Seitenlayout?**  
+Eine Methode zum Anordnen mehrerer PDF-Seiten in einem Rasterformat auf einer einzigen Seite. Wird häufig verwendet, um Platz zu sparen oder zusammenfassende Dokumente zu erstellen.
 
-3. **Wie behebe ich Stream-Fehler?**
-   - Stellen Sie sicher, dass Streams korrekt geöffnet und Dateipfade korrekt sind. Überprüfen Sie die Dateiberechtigungen, falls das Problem weiterhin besteht.
+**Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose.PDF unterstützt verschiedene Sprachen, darunter Java und Python.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Seiten bei der N-Up-Transformation?**
-   - Die Begrenzung hängt von Speicherbeschränkungen ab. Sorgen Sie für eine effiziente Handhabung großer Dokumente.
+**Wie behebe ich Stream-Fehler?**  
+Stellen Sie sicher, dass Streams korrekt geöffnet und Dateipfade korrekt sind. Überprüfen Sie die Dateiberechtigungen, falls das Problem weiterhin besteht.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?**
-   - Besuchen Sie die [Aspose GitHub-Repository](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) für Codebeispiele und Tutorials.
+**Gibt es eine Begrenzung für die Anzahl der Seiten bei der N-Up-Transformation?**  
+Die Begrenzung hängt von Speicherbeschränkungen ab. Sorgen Sie für eine effiziente Handhabung großer Dokumente.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?**  
+Besuchen Sie die [Aspose GitHub-Repository](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) für Codebeispiele und Tutorials.
 
 ## Ressourcen
 

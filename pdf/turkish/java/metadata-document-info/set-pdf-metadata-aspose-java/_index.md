@@ -127,20 +127,21 @@ Java için Aspose.PDF kullanarak PDF meta verilerini ayarlayarak, belge yönetim
 Sonra, Aspose.PDF'nin gelişmiş özelliklerini keşfetmeyi veya bu işlevselliği daha büyük sistemlere entegre etmeyi düşünün. Çözümü projelerinizde uygulamaya çalışın ve yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **PDF'de meta veri nedir?**
-   - Meta veriler, bir PDF dosyasındaki yazar, başlık, anahtar kelimeler ve oluşturucu ayrıntıları gibi bilgileri içerir.
 
-2. **Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, ücretsiz deneme ile deneyebilirsiniz ancak kullanımda sınırlamalar olacaktır.
+**PDF'de meta veri nedir?**  
+Meta veriler, bir PDF dosyasındaki yazar, başlık, anahtar kelimeler ve oluşturucu ayrıntıları gibi bilgileri içerir.
 
-3. **Mevcut bir PDF dosyasının meta verilerini nasıl güncellerim?**
-   - Kullanmak `PdfFileInfo` Kaydetmeden önce belgeyi açıp meta veri alanları için yeni değerler ayarlamak.
+**Lisans satın almadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ücretsiz deneme ile deneyebilirsiniz ancak kullanımda sınırlamalar olacaktır.
 
-4. **Değişikliklerim çıktı PDF'e yansımazsa ne yapmalıyım?**
-   - Çıktı yolunuzun doğru olduğundan emin olun ve Aspose.PDF'nin en son sürümünü kullandığınızdan emin olun.
+**Mevcut bir PDF dosyasının meta verilerini nasıl güncellerim?**  
+Kullanmak `PdfFileInfo` Kaydetmeden önce belgeyi açıp meta veri alanları için yeni değerler ayarlamak.
 
-5. **Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**
-   - Evet, bir PDF dosyaları koleksiyonu üzerinde yineleme yapabilir ve bu yöntemleri programlı olarak uygulayabilirsiniz.
+**Değişikliklerim çıktı PDF'e yansımazsa ne yapmalıyım?**  
+Çıktı yolunuzun doğru olduğundan emin olun ve Aspose.PDF'nin en son sürümünü kullandığınızdan emin olun.
+
+**Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**  
+Evet, bir PDF dosyaları koleksiyonu üzerinde yineleme yapabilir ve bu yöntemleri programlı olarak uygulayabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

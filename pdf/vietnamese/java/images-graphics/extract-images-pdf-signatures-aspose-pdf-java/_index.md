@@ -146,16 +146,20 @@ Các bước tiếp theo có thể bao gồm tích hợp các chức năng này 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF là gì?**
-   - Aspose.PDF là một thư viện toàn diện để xử lý các tệp PDF trong Java, cung cấp các tính năng mạnh mẽ để tạo và thao tác tài liệu.
-2. **Làm thế nào để cài đặt Aspose.PDF cho dự án của tôi?**
-   - Thêm phần phụ thuộc vào tệp dựng Maven hoặc Gradle của bạn như được hiển thị trong hướng dẫn này.
-3. **Tôi có thể trích xuất hình ảnh từ các trường không có chữ ký không?**
-   - Hướng dẫn này tập trung vào các trường chữ ký, nhưng bạn có thể áp dụng các phương pháp tương tự cho các loại trường khác bằng logic bổ sung.
-4. **Có hạn chế nào khi sử dụng bản dùng thử miễn phí của Aspose.PDF không?**
-   - Bản dùng thử miễn phí cung cấp quyền truy cập đầy đủ vào các tính năng của thư viện, chỉ giới hạn bởi các thông báo đánh giá trong tài liệu của bạn.
-5. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý chúng thành từng phần và đảm bảo thực hiện đúng các biện pháp quản lý tài nguyên.
+**Aspose.PDF là gì?**  
+Aspose.PDF là một thư viện toàn diện để xử lý các tệp PDF trong Java, cung cấp các tính năng mạnh mẽ để tạo và thao tác tài liệu.
+
+**Làm thế nào để cài đặt Aspose.PDF cho dự án của tôi?**  
+Thêm phần phụ thuộc vào tệp dựng Maven hoặc Gradle của bạn như được hiển thị trong hướng dẫn này.
+
+**Tôi có thể trích xuất hình ảnh từ các trường không có chữ ký không?**  
+Hướng dẫn này tập trung vào các trường chữ ký, nhưng bạn có thể áp dụng các phương pháp tương tự cho các loại trường khác bằng logic bổ sung.
+
+**Có hạn chế nào khi sử dụng bản dùng thử miễn phí của Aspose.PDF không?**  
+Bản dùng thử miễn phí cung cấp quyền truy cập đầy đủ vào các tính năng của thư viện, chỉ giới hạn bởi các thông báo đánh giá trong tài liệu của bạn.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý chúng thành từng phần và đảm bảo thực hiện đúng các biện pháp quản lý tài nguyên.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

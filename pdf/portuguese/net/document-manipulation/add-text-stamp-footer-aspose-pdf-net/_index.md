@@ -154,16 +154,20 @@ Os próximos passos incluem explorar recursos mais avançados do Aspose.PDF ou i
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca poderosa para criar, modificar e gerenciar arquivos PDF programaticamente em aplicativos .NET.
-2. **Como lidar com PDFs grandes com o Aspose.PDF?**
-   - Processe documentos em lotes menores e monitore o uso de memória para otimizar o desempenho.
-3. **Posso personalizar a aparência do meu carimbo de texto?**
-   - Sim, você pode definir o tamanho da fonte, o estilo, a cor e a transparência dos seus carimbos de texto.
-4. **Há suporte para diferentes idiomas nos rodapés?**
-   - O Aspose.PDF suporta uma ampla variedade de conjuntos de caracteres, permitindo que você use vários idiomas.
-5. **se meu rodapé não estiver alinhado corretamente em todas as páginas?**
-   - Verifique novamente as configurações de alinhamento e as margens da página; certifique-se de que o layout do seu documento seja consistente.
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca poderosa para criar, modificar e gerenciar arquivos PDF programaticamente em aplicativos .NET.
+
+**Como lidar com PDFs grandes com o Aspose.PDF?**  
+Processe documentos em lotes menores e monitore o uso de memória para otimizar o desempenho.
+
+**Posso personalizar a aparência do meu carimbo de texto?**  
+Sim, você pode definir o tamanho da fonte, o estilo, a cor e a transparência dos seus carimbos de texto.
+
+**Há suporte para diferentes idiomas nos rodapés?**  
+O Aspose.PDF suporta uma ampla variedade de conjuntos de caracteres, permitindo que você use vários idiomas.
+
+**se meu rodapé não estiver alinhado corretamente em todas as páginas?**  
+Verifique novamente as configurações de alinhamento e as margens da página; certifique-se de que o layout do seu documento seja consistente.
 
 ## Recursos
 

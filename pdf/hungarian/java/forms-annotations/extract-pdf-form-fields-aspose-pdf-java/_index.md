@@ -124,16 +124,20 @@ Készen állsz, hogy további kihívásokkal nézz szembe az Aspose.PDF segíts�
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**
-   - Használhatod a `Document` az osztály beépített metódusai a biztonságos PDF-ek visszafejtésére és elérésére.
-2. **Ki tudom nyerni az űrlapmezőket többoldalas PDF-ekből?**
-   - Igen, az Aspose.PDF egységesen kezeli az összes oldalt, lehetővé téve, hogy minden mezőn végighaladj, függetlenül azok oldalankénti helyétől.
-3. **Mi van, ha egy mezőnek nincs értéke?**
-   - A `getValue()` metódus üres karakterláncot vagy null értéket ad vissza, ezért ezeket az eseteket a kódlogikádban kell kezelni.
-4. **Hogyan telepíthetem az Aspose.PDF fájlt Linux rendszerre?**
-   - Győződjön meg róla, hogy telepítve van a Java, és kövesse ugyanazokat a függőségi beállításokat, mint más, Mavent vagy Gradle-t használó platformokon.
-5. **Milyen alternatívái vannak az Aspose.PDF-nek a PDF-adatok kinyerésére?**
-   - Más könyvtárak, mint például az Apache PDFBox és az iText, szintén képesek hasonló feladatok elvégzésére, bár az Aspose.PDF robusztus funkciókat kínál.
+**Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**  
+Használhatod a `Document` az osztály beépített metódusai a biztonságos PDF-ek visszafejtésére és elérésére.
+
+**Ki tudom nyerni az űrlapmezőket többoldalas PDF-ekből?**  
+Igen, az Aspose.PDF egységesen kezeli az összes oldalt, lehetővé téve, hogy minden mezőn végighaladj, függetlenül azok oldalankénti helyétől.
+
+**Mi van, ha egy mezőnek nincs értéke?**  
+A `getValue()` metódus üres karakterláncot vagy null értéket ad vissza, ezért ezeket az eseteket a kódlogikádban kell kezelni.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt Linux rendszerre?**  
+Győződjön meg róla, hogy telepítve van a Java, és kövesse ugyanazokat a függőségi beállításokat, mint más, Mavent vagy Gradle-t használó platformokon.
+
+**Milyen alternatívái vannak az Aspose.PDF-nek a PDF-adatok kinyerésére?**  
+Más könyvtárak, mint például az Apache PDFBox és az iText, szintén képesek hasonló feladatok elvégzésére, bár az Aspose.PDF robusztus funkciókat kínál.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

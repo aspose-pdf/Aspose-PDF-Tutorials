@@ -144,16 +144,21 @@ Ora hai le conoscenze necessarie per estrarre il testo dalle annotazioni dei tim
 Pronti a iniziare? Immergetevi nel [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/) per approfondimenti più dettagliati!
 
 ## Sezione FAQ
-1. **Cos'è un'annotazione timbro in un PDF?**
-   - Un indicatore visivo utilizzato per indicare l'approvazione, lo stato di revisione o la certificazione del documento.
-2. **Come faccio a gestire più annotazioni di timbri su una pagina?**
-   - Iterare su `Annotations` raccolta e applica una logica simile per ogni elemento che devi elaborare.
-3. **Posso estrarre testo da altri tipi di annotazione utilizzando Aspose.PDF?**
-   - Sì, Aspose.PDF supporta vari tipi di annotazione; consultare la documentazione per i metodi specifici.
-4. **Cosa devo fare se la mia licenza è scaduta o non è stata ancora richiesta?**
-   - Applica una licenza temporanea o acquistata per sbloccare tutte le funzionalità e rimuovere le limitazioni.
-5. **È possibile integrare questa funzionalità in un'applicazione Java esistente?**
-   - Assolutamente sì! L'API di Aspose.PDF è progettata per una perfetta integrazione nei flussi di lavoro esistenti.
+
+**Cos'è un'annotazione timbro in un PDF?**  
+Un indicatore visivo utilizzato per indicare l'approvazione, lo stato di revisione o la certificazione del documento.
+
+**Come faccio a gestire più annotazioni di timbri su una pagina?**  
+Iterare su `Annotations` raccolta e applica una logica simile per ogni elemento che devi elaborare.
+
+**Posso estrarre testo da altri tipi di annotazione utilizzando Aspose.PDF?**  
+Sì, Aspose.PDF supporta vari tipi di annotazione; consultare la documentazione per i metodi specifici.
+
+**Cosa devo fare se la mia licenza è scaduta o non è stata ancora richiesta?**  
+Applica una licenza temporanea o acquistata per sbloccare tutte le funzionalità e rimuovere le limitazioni.
+
+**È possibile integrare questa funzionalità in un'applicazione Java esistente?**  
+Assolutamente sì! L'API di Aspose.PDF è progettata per una perfetta integrazione nei flussi di lavoro esistenti.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

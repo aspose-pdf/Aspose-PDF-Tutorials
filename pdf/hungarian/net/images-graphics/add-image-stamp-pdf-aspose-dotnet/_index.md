@@ -151,16 +151,21 @@ Az útmutató követésével megtanulta, hogyan használhatja az Aspose.PDF for 
 - Próbálja meg alkalmazni ezeket a technikákat a saját projektjeiben, hogy lássa, hogyan javíthatják a dokumentumkezelési folyamatokat.
 
 ## GYIK szekció
-1. **Mi az a képes bélyegző?**
-   - A képbélyegző egy grafikus elem, amelyet PDF-ekhez adnak, gyakran logókhoz vagy vízjelekhez használják.
-2. **Több bélyegzőt is elhelyezhetek ugyanazon az oldalon?**
-   - Igen, megismételheti a hozzáadás folyamatát `ImageStamp` objektumok tetszőleges számú oldalra.
-3. **Hogyan forgathatok el egy képes bélyegzőt?**
-   - Használd a `Rotate` tulajdonság különböző szögek, például 90, 180 vagy 270 fok beállításához.
-4. **Lehetséges a bélyegző átlátszóságának beállítása?**
-   - Abszolút. A `Opacity` tulajdonság értéke 0-tól (teljesen átlátszó) 1-ig (teljesen átlátszatlan) terjed.
-5. **Hol tudom letölteni az Aspose.PDF könyvtárat?**
-   - Töltsd le NuGet-en keresztül a korábban leírtak szerint, vagy látogass el a [Az Aspose letöltési oldala](https://releases.aspose.com/pdf/net/).
+
+**Mi az a képes bélyegző?**  
+A képbélyegző egy grafikus elem, amelyet PDF-ekhez adnak, gyakran logókhoz vagy vízjelekhez használják.
+
+**Több bélyegzőt is elhelyezhetek ugyanazon az oldalon?**  
+Igen, megismételheti a hozzáadás folyamatát `ImageStamp` objektumok tetszőleges számú oldalra.
+
+**Hogyan forgathatok el egy képes bélyegzőt?**  
+Használd a `Rotate` tulajdonság különböző szögek, például 90, 180 vagy 270 fok beállításához.
+
+**Lehetséges a bélyegző átlátszóságának beállítása?**  
+Abszolút. A `Opacity` tulajdonság értéke 0-tól (teljesen átlátszó) 1-ig (teljesen átlátszatlan) terjed.
+
+**Hol tudom letölteni az Aspose.PDF könyvtárat?**  
+Töltsd le NuGet-en keresztül a korábban leírtak szerint, vagy látogass el a [Az Aspose letöltési oldala](https://releases.aspose.com/pdf/net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

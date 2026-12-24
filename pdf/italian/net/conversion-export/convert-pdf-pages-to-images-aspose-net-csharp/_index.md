@@ -160,20 +160,20 @@ Hai imparato a convertire le pagine PDF in immagini utilizzando Aspose.PDF per .
 
 ## Sezione FAQ (H2)
 
-1. **Posso convertire le pagine PDF in altri formati immagine utilizzando Aspose.PDF?**
-   - Sì, puoi anche convertire le pagine PDF in PNG o TIFF modificando il `JpegDevice` classe alla rispettiva classe di dispositivo.
+**Posso convertire le pagine PDF in altri formati immagine utilizzando Aspose.PDF?**  
+Sì, puoi anche convertire le pagine PDF in PNG o TIFF modificando il `JpegDevice` classe alla rispettiva classe di dispositivo.
 
-2. **Come gestisco gli errori durante la conversione?**
-   - Implementa blocchi try-catch nel tuo codice per catturare e gestire efficacemente le eccezioni.
+**Come gestisco gli errori durante la conversione?**  
+Implementa blocchi try-catch nel tuo codice per catturare e gestire efficacemente le eccezioni.
 
-3. **Aspose.PDF è gratuito per uso commerciale?**
-   - È disponibile una versione di prova, ma per uso commerciale è necessario acquistare una licenza.
+**Aspose.PDF è gratuito per uso commerciale?**  
+È disponibile una versione di prova, ma per uso commerciale è necessario acquistare una licenza.
 
-4. **Posso regolare dinamicamente la qualità e la risoluzione dell'immagine?**
-   - Sì, i parametri sono regolabili in base alle tue specifiche esigenze in termini di qualità e risoluzione.
+**Posso regolare dinamicamente la qualità e la risoluzione dell'immagine?**  
+Sì, i parametri sono regolabili in base alle tue specifiche esigenze in termini di qualità e risoluzione.
 
-5. **Quali sono le best practice per la gestione della memoria con PDF di grandi dimensioni?**
-   - Utilizzare i flussi in modo efficiente e, se i documenti sono eccezionalmente grandi, valutare l'elaborazione in più parti per gestire l'utilizzo della memoria.
+**Quali sono le best practice per la gestione della memoria con PDF di grandi dimensioni?**  
+Utilizzare i flussi in modo efficiente e, se i documenti sono eccezionalmente grandi, valutare l'elaborazione in più parti per gestire l'utilizzo della memoria.
 
 ## Risorse
 

@@ -134,20 +134,20 @@ Prêt à approfondir vos compétences ? Plongez dans le [Documentation Aspose.P
 
 ## Section FAQ
 
-1. **Qu'est-ce que PDF/A ?**
-   - Le format de document portable pour l'archivage garantit la conservation à long terme des documents électroniques.
+**Qu'est-ce que PDF/A ?**  
+Le format de document portable pour l'archivage garantit la conservation à long terme des documents électroniques.
 
-2. **Puis-je valider des fichiers non PDF/A avec Aspose.PDF ?**
-   - Aspose.PDF se concentre sur la validation par rapport aux normes PDF/A ; d’autres formats de fichiers nécessitent des outils ou des bibliothèques différents.
+**Puis-je valider des fichiers non PDF/A avec Aspose.PDF ?**  
+Aspose.PDF se concentre sur la validation par rapport aux normes PDF/A ; d’autres formats de fichiers nécessitent des outils ou des bibliothèques différents.
 
-3. **Comment gérer les erreurs de validation ?**
-   - Examinez le rapport XML généré pour détecter des problèmes spécifiques et ajustez votre document en conséquence pour les résoudre.
+**Comment gérer les erreurs de validation ?**  
+Examinez le rapport XML généré pour détecter des problèmes spécifiques et ajustez votre document en conséquence pour les résoudre.
 
-4. **Existe-t-il un moyen d'automatiser la validation PDF/A en mode batch ?**
-   - Oui, créez des scripts qui itèrent sur plusieurs documents, automatisant ainsi efficacement le processus de validation.
+**Existe-t-il un moyen d'automatiser la validation PDF/A en mode batch ?**  
+Oui, créez des scripts qui itèrent sur plusieurs documents, automatisant ainsi efficacement le processus de validation.
 
-5. **Quelles sont les différences entre PDF/A-1a et PDF/A-1b ?**
-   - PDF/A-1a exige que toutes les polices utilisées soient intégrées, tandis que PDF/A-1b n'a pas cette exigence mais prend en charge les fonctionnalités de gestion des couleurs.
+**Quelles sont les différences entre PDF/A-1a et PDF/A-1b ?**  
+PDF/A-1a exige que toutes les polices utilisées soient intégrées, tandis que PDF/A-1b n'a pas cette exigence mais prend en charge les fonctionnalités de gestion des couleurs.
 
 ## Ressources
 

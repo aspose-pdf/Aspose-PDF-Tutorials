@@ -194,16 +194,20 @@ JavaScript 連結可將靜態 PDF 轉變為互動文件，允許在不離開檔�
 
 ## 常見問答
 
-1. **What is Aspose.PDF for Java?**  
-   - 什麼是 Aspose.PDF for Java？ Aspose.PDF for Java 是一個完整的函式庫，可使用 Java 程式碼建立、修改及與 PDF 文件互動。  
-2. **Can I use Aspose.PDF without purchasing a license?**  
-   - 我可以在未購買授權的情況下使用 Aspose.PDF 嗎？ 可以，免費試用在評估模式下可使用，但會加上浮水印且限制某些功能。  
-3. **How do I add multiple JavaScript actions to a single PDF page?**  
-   - 如何在單一 PDF 頁面上加入多個 JavaScript 動作？ 為每個區域建立獨立的 `Rectangle` 物件，並對每個矩形呼叫 `createJavaScriptLink`。  
-4. **What are common issues when using Aspose.PDF?**  
-   - 使用 Aspose.PDF 時常見的問題是什麼？ 大型 PDF 可能佔用大量記憶體；使用 `optimizeResources()` 並保持 JavaScript 簡短，以避免檔案大小膨脹。  
-5. **Where can I find more advanced Aspose.PDF examples?**  
-   - 哪裡可以找到更進階的 Aspose.PDF 範例？ 官方文件與程式碼範例提供關於表單處理、數位簽章與 PDF/A 轉換的深入說明。
+**What is Aspose.PDF for Java?**  
+什麼是 Aspose.PDF for Java？ Aspose.PDF for Java 是一個完整的函式庫，可使用 Java 程式碼建立、修改及與 PDF 文件互動。  
+
+**Can I use Aspose.PDF without purchasing a license?**  
+我可以在未購買授權的情況下使用 Aspose.PDF 嗎？ 可以，免費試用在評估模式下可使用，但會加上浮水印且限制某些功能。  
+
+**How do I add multiple JavaScript actions to a single PDF page?**  
+如何在單一 PDF 頁面上加入多個 JavaScript 動作？ 為每個區域建立獨立的 `Rectangle` 物件，並對每個矩形呼叫 `createJavaScriptLink`。  
+
+**What are common issues when using Aspose.PDF?**  
+使用 Aspose.PDF 時常見的問題是什麼？ 大型 PDF 可能佔用大量記憶體；使用 `optimizeResources()` 並保持 JavaScript 簡短，以避免檔案大小膨脹。  
+
+**Where can I find more advanced Aspose.PDF examples?**  
+哪裡可以找到更進階的 Aspose.PDF 範例？ 官方文件與程式碼範例提供關於表單處理、數位簽章與 PDF/A 轉換的深入說明。
 
 ## 資源
 

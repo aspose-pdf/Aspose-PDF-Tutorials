@@ -149,20 +149,20 @@ Uygulamaya hazır mısınız? Bir sonraki projenizde deneyin ve belge dönüşt�
 
 ## SSS Bölümü
 
-1. **Aspose.PDF, XML dışında hangi dosya formatlarını dönüştürmeyi destekliyor?**
-   - Aspose.PDF, HTML, XPS ve resim türleri de dahil olmak üzere çeşitli formatları destekler.
+**Aspose.PDF, XML dışında hangi dosya formatlarını dönüştürmeyi destekliyor?**  
+Aspose.PDF, HTML, XPS ve resim türleri de dahil olmak üzere çeşitli formatları destekler.
 
-2. **XML'den dönüştürürken PDF düzenini özelleştirebilir miyim?**
-   - Evet, nihai PDF görünümünü etkilemek için XML'inizde stiller ve yapılar tanımlayın.
+**XML'den dönüştürürken PDF düzenini özelleştirebilir miyim?**  
+Evet, nihai PDF görünümünü etkilemek için XML'inizde stiller ve yapılar tanımlayın.
 
-3. **Oluşturulan PDF'lere dijital imza eklemek mümkün müdür?**
-   - Kesinlikle! Aspose.PDF, belge bütünlüğünü garanti altına almak için dijital imza ekleme seçenekleri sunar.
+**Oluşturulan PDF'lere dijital imza eklemek mümkün müdür?**  
+Kesinlikle! Aspose.PDF, belge bütünlüğünü garanti altına almak için dijital imza ekleme seçenekleri sunar.
 
-4. **Aspose.PDF ile büyük XML dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Büyük dosyaları parçalar halinde işleyin veya paralel işleme tekniklerini kullanın.
+**Aspose.PDF ile büyük XML dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Büyük dosyaları parçalar halinde işleyin veya paralel işleme tekniklerini kullanın.
 
-5. **Gerektiğinde daha fazla kaynak ve desteği nereden bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı rehberler için veya onlara katılın [destek forumu](https://forum.aspose.com/c/pdf/10) Toplum yardımı için.
+**Gerektiğinde daha fazla kaynak ve desteği nereden bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı rehberler için veya onlara katılın [destek forumu](https://forum.aspose.com/c/pdf/10) Toplum yardımı için.
 
 ## Kaynaklar
 - **Belgeleme**: Rehberleri keşfedin [Aspose.PDF .NET Referansı](https://reference.aspose.com/pdf/net/)

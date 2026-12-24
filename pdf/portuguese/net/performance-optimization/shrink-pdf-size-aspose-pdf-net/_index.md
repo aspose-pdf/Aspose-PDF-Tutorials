@@ -105,16 +105,21 @@ Seguindo este guia, você aprendeu a reduzir efetivamente o tamanho de documento
 Explore mais recursos do Aspose.PDF analisando sua documentação abrangente e experimentando diferentes configurações de otimização.
 
 ## Seção de perguntas frequentes
-1. **Qual é o benefício de reduzir o tamanho dos arquivos PDF?**
-   - Reduz o tamanho do arquivo, melhorando a eficiência do armazenamento e a capacidade de compartilhamento.
-2. **Ainda posso visualizar imagens de alta qualidade após a compactação?**
-   - Sim, o Aspose.PDF otimiza sem degradar significativamente a qualidade da imagem.
-3. **É necessário ter uma licença para todos os recursos?**
-   - Uma licença temporária ou completa é necessária para funcionalidade completa além do período de avaliação.
-4. **Como isso afeta as anotações em PDF existentes?**
-   - As anotações são preservadas, a menos que sejam explicitamente removidas durante a otimização.
-5. **Posso automatizar esse processo em modo de lote?**
-   - Sim, crie um script para essas operações para manipular vários arquivos de forma eficiente.
+
+**Qual é o benefício de reduzir o tamanho dos arquivos PDF?**  
+Reduz o tamanho do arquivo, melhorando a eficiência do armazenamento e a capacidade de compartilhamento.
+
+**Ainda posso visualizar imagens de alta qualidade após a compactação?**  
+Sim, o Aspose.PDF otimiza sem degradar significativamente a qualidade da imagem.
+
+**É necessário ter uma licença para todos os recursos?**  
+Uma licença temporária ou completa é necessária para funcionalidade completa além do período de avaliação.
+
+**Como isso afeta as anotações em PDF existentes?**  
+As anotações são preservadas, a menos que sejam explicitamente removidas durante a otimização.
+
+**Posso automatizar esse processo em modo de lote?**  
+Sim, crie um script para essas operações para manipular vários arquivos de forma eficiente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

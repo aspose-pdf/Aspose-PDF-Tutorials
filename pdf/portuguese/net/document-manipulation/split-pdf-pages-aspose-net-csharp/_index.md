@@ -168,20 +168,20 @@ Experimente implementar esta solução em seus projetos e veja a diferença que 
 
 ## Seção de perguntas frequentes
 
-1. **Posso dividir um PDF em arquivos de várias páginas em vez de páginas únicas?**
-   - Sim, modifique o `SplitToPages` método para atender às necessidades de várias páginas.
+**Posso dividir um PDF em arquivos de várias páginas em vez de páginas únicas?**  
+Sim, modifique o `SplitToPages` método para atender às necessidades de várias páginas.
 
-2. **E se meu arquivo PDF estiver protegido por senha?**
-   - Use os métodos de descriptografia do Aspose.PDF antes de dividir.
+**E se meu arquivo PDF estiver protegido por senha?**  
+Use os métodos de descriptografia do Aspose.PDF antes de dividir.
 
-3. **Como lidar com PDFs grandes de forma eficiente?**
-   - Utilize fluxos e práticas recomendadas de gerenciamento de memória para otimizar o desempenho.
+**Como lidar com PDFs grandes de forma eficiente?**  
+Utilize fluxos e práticas recomendadas de gerenciamento de memória para otimizar o desempenho.
 
-4. **Este método é compatível com todas as versões do .NET?**
-   - Garanta a compatibilidade verificando a versão mais recente do Aspose.PDF para seu .NET framework específico.
+**Este método é compatível com todas as versões do .NET?**  
+Garanta a compatibilidade verificando a versão mais recente do Aspose.PDF para seu .NET framework específico.
 
-5. **Quais outros recursos o Aspose.PDF oferece?**
-   - Explore mais recursos, como mesclar, converter formatos e editar conteúdo PDF.
+**Quais outros recursos o Aspose.PDF oferece?**  
+Explore mais recursos, como mesclar, converter formatos e editar conteúdo PDF.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

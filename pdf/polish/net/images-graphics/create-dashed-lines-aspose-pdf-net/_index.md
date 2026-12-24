@@ -139,20 +139,21 @@ tym samouczku nauczyłeś się, jak tworzyć linie przerywane w plikach PDF za p
 - Warto rozważyć integrację generowania plików PDF z aplikacjami internetowymi lub komputerowymi w celu szerszego zastosowania.
 
 ## Sekcja FAQ
-1. **Jak zmienić kolor linii przerywanej?**
-   - Ustaw `GraphInfo.Color` nieruchomość do dowolnego ważnego `Aspose.Pdf.Color`.
 
-2. **Czy mogę tworzyć linie przerywane o bardziej złożonych wzorach?**
-   - Tak, dostosuj `DashArray` tablica służąca do definiowania niestandardowych wzorców.
+**Jak zmienić kolor linii przerywanej?**  
+Ustaw `GraphInfo.Color` nieruchomość do dowolnego ważnego `Aspose.Pdf.Color`.
 
-3. **Co zrobić, jeśli mój dokument nie zostanie zapisany prawidłowo?**
-   - Upewnij się, że ścieżka do pliku jest prawidłowa i umożliwia zapis, a także sprawdź, czy podczas zapisywania nie wystąpiły żadne wyjątki.
+**Czy mogę tworzyć linie przerywane o bardziej złożonych wzorach?**  
+Tak, dostosuj `DashArray` tablica służąca do definiowania niestandardowych wzorców.
 
-4. **Czy Aspose.PDF nadaje się do generowania dużych ilości plików PDF?**
-   - Oczywiście! Jest zaprojektowany dla wydajności i skalowalności w aplikacjach korporacyjnych.
+**Co zrobić, jeśli mój dokument nie zostanie zapisany prawidłowo?**  
+Upewnij się, że ścieżka do pliku jest prawidłowa i umożliwia zapis, a także sprawdź, czy podczas zapisywania nie wystąpiły żadne wyjątki.
 
-5. **Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?**
-   - Użyj licencji tymczasowej, aby w pełni przetestować funkcje bez ograniczeń.
+**Czy Aspose.PDF nadaje się do generowania dużych ilości plików PDF?**  
+Oczywiście! Jest zaprojektowany dla wydajności i skalowalności w aplikacjach korporacyjnych.
+
+**Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?**  
+Użyj licencji tymczasowej, aby w pełni przetestować funkcje bez ograniczeń.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

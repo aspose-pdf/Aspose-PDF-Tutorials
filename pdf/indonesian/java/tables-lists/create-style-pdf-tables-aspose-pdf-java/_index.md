@@ -177,9 +177,12 @@ Dalam tutorial ini, kami telah mempelajari cara membuat dan menata tabel PDF men
 Langkah selanjutnya dapat mencakup bereksperimen dengan elemen dokumen tambahan atau mengintegrasikan solusi ini ke dalam sistem yang lebih besar. Mulailah menerapkan dan lihat bagaimana solusi ini mengubah proses pembuatan dokumen Anda!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.PDF untuk Java dalam proyek komersial?**
-   - Ya, tetapi Anda harus membeli lisensi untuk penggunaan komersial.
-2. **Bagaimana cara menangani meja besar secara efisien?**
-   - Pertimbangkan untuk mengoptimalkan struktur data Anda dan meminimalkan operasi dalam loop.
-3. **Apakah ada dukungan untuk PDF multibahasa?**
-   - Ya, Aspose.PDF mendukung banyak bahasa; pastikan pengodean teks diatur dengan benar.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk Java dalam proyek komersial?**  
+Ya, tetapi Anda harus membeli lisensi untuk penggunaan komersial.
+
+**Bagaimana cara menangani meja besar secara efisien?**  
+Pertimbangkan untuk mengoptimalkan struktur data Anda dan meminimalkan operasi dalam loop.
+
+**Apakah ada dukungan untuk PDF multibahasa?**  
+Ya, Aspose.PDF mendukung banyak bahasa; pastikan pengodean teks diatur dengan benar.

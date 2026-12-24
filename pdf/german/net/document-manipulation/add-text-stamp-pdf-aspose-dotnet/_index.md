@@ -144,20 +144,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET einem PDF einen Textstem
 - Entdecken Sie die erweiterten Funktionen von Aspose.PDF.
 
 ## FAQ-Bereich (H2)
-1. **Wie füge ich einem PDF mehrere Stempel hinzu?** 
-   Sie können zusätzliche `TextStamp` Objekte und verwenden Sie die `AddStamp()` Methode auf verschiedenen Seiten oder Abschnitten Ihres Dokuments.
 
-2. **Kann ich den Drehwinkel des Stempels ändern?**
-   Ja, verwenden Sie die `Rotate` Eigenschaft, um jeden gewünschten Winkel mit vordefinierten Konstanten einzustellen, wie `Rotation.on90`.
+**Wie füge ich einem PDF mehrere Stempel hinzu?**  
+Sie können zusätzliche `TextStamp` Objekte und verwenden Sie die `AddStamp()` Methode auf verschiedenen Seiten oder Abschnitten Ihres Dokuments.
 
-3. **Ist es möglich, Textstempel in anderen Sprachen als Englisch hinzuzufügen?**
-   Absolut! Aspose.PDF unterstützt eine Vielzahl von Schriftarten für verschiedene Schriften und Sprachen.
+**Kann ich den Drehwinkel des Stempels ändern?**  
+Ja, verwenden Sie die `Rotate` Eigenschaft, um jeden gewünschten Winkel mit vordefinierten Konstanten einzustellen, wie `Rotation.on90`.
 
-4. **Was ist, wenn ich stattdessen einen Bildstempel hinzufügen möchte?**
-   Sie können die `ImageStamp` Klasse zum Hinzufügen von Bildern als Stempel, die ähnliche Anpassungsoptionen bietet.
+**Ist es möglich, Textstempel in anderen Sprachen als Englisch hinzuzufügen?**  
+Absolut! Aspose.PDF unterstützt eine Vielzahl von Schriftarten für verschiedene Schriften und Sprachen.
 
-5. **Wie gehe ich mit Fehlern beim Speichern einer PDF um?**
-   Verwenden Sie Try-Catch-Blöcke um Ihre Speichervorgänge herum und überprüfen Sie zur Fehlerbehebung die Ausnahmedetails.
+**Was ist, wenn ich stattdessen einen Bildstempel hinzufügen möchte?**  
+Sie können die `ImageStamp` Klasse zum Hinzufügen von Bildern als Stempel, die ähnliche Anpassungsoptionen bietet.
+
+**Wie gehe ich mit Fehlern beim Speichern einer PDF um?**  
+Verwenden Sie Try-Catch-Blöcke um Ihre Speichervorgänge herum und überprüfen Sie zur Fehlerbehebung die Ausnahmedetails.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

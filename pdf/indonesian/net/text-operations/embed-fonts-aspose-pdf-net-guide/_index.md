@@ -150,16 +150,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyematkan font ke da
 Siap untuk mencobanya? Terapkan langkah-langkah ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu penyematan font, dan mengapa itu penting untuk PDF?**
-   - Penanaman font memastikan teks muncul secara konsisten di berbagai perangkat dengan menyertakan data font dalam berkas PDF.
-2. **Bisakah saya menanamkan hanya font tertentu, bukan semuanya?**
-   - Ya, Anda dapat secara selektif memilih font mana yang akan disematkan berdasarkan kebutuhan Anda.
-3. **Bagaimana Aspose.PDF menangani perizinan untuk menyematkan font?**
-   - Aspose menyediakan berbagai pilihan lisensi, termasuk uji coba gratis dan lisensi sementara untuk tujuan evaluasi.
-4. **Apa saja masalah umum yang ditemui saat menyematkan font?**
-   - Masalah umum meliputi jalur font yang salah atau format font yang tidak didukung. Pastikan jalur PDF dan berkas font Anda dapat diakses dan didukung oleh Aspose.PDF.
-5. **Bisakah saya mengotomatiskan proses penyematan font di beberapa dokumen?**
-   - Ya, Anda dapat membuat skrip proses ini menggunakan API Aspose.PDF untuk menangani pemrosesan batch secara efisien.
+
+**Apa itu penyematan font, dan mengapa itu penting untuk PDF?**  
+Penanaman font memastikan teks muncul secara konsisten di berbagai perangkat dengan menyertakan data font dalam berkas PDF.
+
+**Bisakah saya menanamkan hanya font tertentu, bukan semuanya?**  
+Ya, Anda dapat secara selektif memilih font mana yang akan disematkan berdasarkan kebutuhan Anda.
+
+**Bagaimana Aspose.PDF menangani perizinan untuk menyematkan font?**  
+Aspose menyediakan berbagai pilihan lisensi, termasuk uji coba gratis dan lisensi sementara untuk tujuan evaluasi.
+
+**Apa saja masalah umum yang ditemui saat menyematkan font?**  
+Masalah umum meliputi jalur font yang salah atau format font yang tidak didukung. Pastikan jalur PDF dan berkas font Anda dapat diakses dan didukung oleh Aspose.PDF.
+
+**Bisakah saya mengotomatiskan proses penyematan font di beberapa dokumen?**  
+Ya, Anda dapat membuat skrip proses ini menggunakan API Aspose.PDF untuk menangani pemrosesan batch secara efisien.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

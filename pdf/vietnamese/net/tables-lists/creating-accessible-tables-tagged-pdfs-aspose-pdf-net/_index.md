@@ -199,20 +199,20 @@ Bây giờ bạn đã học cách tạo bảng có kiểu trong các tệp PDF �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Đây là một thư viện toàn diện được thiết kế để thao tác các tài liệu PDF theo nhiều cách khác nhau, bao gồm tạo, chỉnh sửa và chuyển đổi chúng.
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là một thư viện toàn diện được thiết kế để thao tác các tài liệu PDF theo nhiều cách khác nhau, bao gồm tạo, chỉnh sửa và chuyển đổi chúng.
 
-2. **Làm sao để đảm bảo bảng của tôi có thể truy cập được?**
-   - Sử dụng văn bản thay thế cho tiêu đề và ô của bảng, đồng thời duy trì cấu trúc logic trong tài liệu của bạn.
+**Làm sao để đảm bảo bảng của tôi có thể truy cập được?**  
+Sử dụng văn bản thay thế cho tiêu đề và ô của bảng, đồng thời duy trì cấu trúc logic trong tài liệu của bạn.
 
-3. **Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**
-   - Có, với các kỹ thuật quản lý bộ nhớ phù hợp trong .NET, bạn có thể quản lý các tài liệu lớn một cách hiệu quả.
+**Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý bộ nhớ phù hợp trong .NET, bạn có thể quản lý các tài liệu lớn một cách hiệu quả.
 
-4. **Tuân thủ PDF/UA là gì?**
-   - Nó đề cập đến việc tuân thủ các tiêu chuẩn Trợ năng PDF Toàn cầu, đảm bảo tài liệu có thể được truy cập bởi tất cả người dùng.
+**Tuân thủ PDF/UA là gì?**  
+Nó đề cập đến việc tuân thủ các tiêu chuẩn Trợ năng PDF Toàn cầu, đảm bảo tài liệu có thể được truy cập bởi tất cả người dùng.
 
-5. **Có hạn chế nào khi sử dụng Aspose.PDF miễn phí không?**
-   - Phiên bản dùng thử miễn phí có thể có một số hạn chế về kích thước tài liệu và tính năng so với phiên bản được cấp phép.
+**Có hạn chế nào khi sử dụng Aspose.PDF miễn phí không?**  
+Phiên bản dùng thử miễn phí có thể có một số hạn chế về kích thước tài liệu và tính năng so với phiên bản được cấp phép.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://docs.aspose.com/pdf/net/)

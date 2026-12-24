@@ -144,20 +144,20 @@ Gotowy na wdrożenie tych technik? Zacznij eksperymentować ze swoimi projektami
 
 ## Sekcja FAQ
 
-1. **Czym jest tagowany plik PDF i dlaczego jest ważny?**
-   - Oznaczone pliki PDF zawierają informacje strukturalne, które zwiększają dostępność, sprawiając, że treść jest łatwiejsza do przeglądania dla czytników ekranu.
+**Czym jest tagowany plik PDF i dlaczego jest ważny?**  
+Oznaczone pliki PDF zawierają informacje strukturalne, które zwiększają dostępność, sprawiając, że treść jest łatwiejsza do przeglądania dla czytników ekranu.
 
-2. **Jak mogę mieć pewność, że mój oznaczony plik PDF będzie dostępny?**
-   - Postępuj zgodnie z wytycznymi WCAG i korzystaj z funkcji tagowania Aspose.PDF, aby nadać dokumentowi logiczną strukturę.
+**Jak mogę mieć pewność, że mój oznaczony plik PDF będzie dostępny?**  
+Postępuj zgodnie z wytycznymi WCAG i korzystaj z funkcji tagowania Aspose.PDF, aby nadać dokumentowi logiczną strukturę.
 
-3. **Czy mogę dostosować atrybut języka w pliku PDF?**
-   - Tak, ustaw `Language` nieruchomość korzystająca z kodów językowych BCP 47 w celu zapewnienia dokładności.
+**Czy mogę dostosować atrybut języka w pliku PDF?**  
+Tak, ustaw `Language` nieruchomość korzystająca z kodów językowych BCP 47 w celu zapewnienia dokładności.
 
-4. **Co zrobić, jeśli moja oznaczona treść nie wyświetla się prawidłowo?**
-   - Sprawdź, czy wszystkie elementy są prawidłowo zagnieżdżone i ustrukturyzowane w hierarchii dokumentu.
+**Co zrobić, jeśli moja oznaczona treść nie wyświetla się prawidłowo?**  
+Sprawdź, czy wszystkie elementy są prawidłowo zagnieżdżone i ustrukturyzowane w hierarchii dokumentu.
 
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Tak, Aspose udostępnia obszerną dokumentację i pomocną społeczność na forum, która chętnie odpowie na wszelkie pytania.
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, Aspose udostępnia obszerną dokumentację i pomocną społeczność na forum, która chętnie odpowie na wszelkie pytania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

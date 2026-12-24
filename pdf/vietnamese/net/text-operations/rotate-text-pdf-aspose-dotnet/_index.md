@@ -177,16 +177,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và tha
 - Hãy cân nhắc việc tự động hóa quy trình tạo PDF trong ứng dụng của bạn để tăng hiệu quả.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xoay văn bản theo bất kỳ góc độ nào không?**
-   - Vâng, `Rotation` bất động sản này hỗ trợ nhiều góc độ khác nhau để phù hợp với nhu cầu của bạn.
-2. **Làm thế nào để thay đổi kích thước phông chữ một cách linh hoạt?**
-   - Điều chỉnh `FontSize` thuộc tính trong `TextState` đối tượng cho từng đoạn văn bản.
-3. **Nếu văn bản xoay của tôi chồng lên các thành phần khác thì sao?**
-   - Thử nghiệm với các vị trí bắt đầu khác nhau hoặc điều chỉnh bố cục trang để tránh chồng chéo.
-4. **Có cách nào để lưu PDF ở chế độ hàng loạt không?**
-   - Mặc dù Aspose.PDF không hỗ trợ lưu hàng loạt, bạn vẫn có thể lặp qua nhiều tài liệu và áp dụng cùng một quy trình theo cách lập trình.
-5. **Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**
-   - Đối với các dự án thương mại, hãy mua giấy phép hoặc liên hệ với Aspose để biết thêm chi tiết về các giải pháp doanh nghiệp.
+
+**Tôi có thể xoay văn bản theo bất kỳ góc độ nào không?**  
+Vâng, `Rotation` bất động sản này hỗ trợ nhiều góc độ khác nhau để phù hợp với nhu cầu của bạn.
+
+**Làm thế nào để thay đổi kích thước phông chữ một cách linh hoạt?**  
+Điều chỉnh `FontSize` thuộc tính trong `TextState` đối tượng cho từng đoạn văn bản.
+
+**Nếu văn bản xoay của tôi chồng lên các thành phần khác thì sao?**  
+Thử nghiệm với các vị trí bắt đầu khác nhau hoặc điều chỉnh bố cục trang để tránh chồng chéo.
+
+**Có cách nào để lưu PDF ở chế độ hàng loạt không?**  
+Mặc dù Aspose.PDF không hỗ trợ lưu hàng loạt, bạn vẫn có thể lặp qua nhiều tài liệu và áp dụng cùng một quy trình theo cách lập trình.
+
+**Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**  
+Đối với các dự án thương mại, hãy mua giấy phép hoặc liên hệ với Aspose để biết thêm chi tiết về các giải pháp doanh nghiệp.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

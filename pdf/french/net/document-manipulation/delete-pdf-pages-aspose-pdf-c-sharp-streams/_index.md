@@ -129,16 +129,21 @@ Pour continuer à explorer les fonctionnalités d'Aspose.PDF ou demander une ass
 **Prochaines étapes :** Essayez d’intégrer cette solution dans vos projets et expérimentez d’autres techniques de manipulation de PDF !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante pour créer, modifier et convertir des documents PDF dans un environnement .NET.
-2. **Comment gérer les erreurs lors de la suppression de pages ?**
-   - Assurez-vous que les flux de fichiers sont ouverts avant les opérations et validez les numéros de page.
-3. **Puis-je supprimer plusieurs plages de pages à la fois ?**
-   - Actuellement, spécifiez chaque numéro de page dans un tableau pour suppression.
-4. **L'utilisation d'Aspose.PDF est-elle gratuite ?**
-   - Une version d'essai est disponible ; une licence est requise pour bénéficier de toutes les fonctionnalités.
-5. **Que dois-je faire si la taille du PDF modifié augmente de manière inattendue ?**
-   - Vérifiez s’il y a des éléments ou des métadonnées intégrés supplémentaires qui peuvent être inclus pendant le traitement.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante pour créer, modifier et convertir des documents PDF dans un environnement .NET.
+
+**Comment gérer les erreurs lors de la suppression de pages ?**  
+Assurez-vous que les flux de fichiers sont ouverts avant les opérations et validez les numéros de page.
+
+**Puis-je supprimer plusieurs plages de pages à la fois ?**  
+Actuellement, spécifiez chaque numéro de page dans un tableau pour suppression.
+
+**L'utilisation d'Aspose.PDF est-elle gratuite ?**  
+Une version d'essai est disponible ; une licence est requise pour bénéficier de toutes les fonctionnalités.
+
+**Que dois-je faire si la taille du PDF modifié augmente de manière inattendue ?**  
+Vérifiez s’il y a des éléments ou des métadonnées intégrés supplémentaires qui peuvent être inclus pendant le traitement.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

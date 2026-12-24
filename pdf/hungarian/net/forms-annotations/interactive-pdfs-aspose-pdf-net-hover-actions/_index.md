@@ -184,11 +184,11 @@ Készen állsz a mélyebb elmélyülésre? Alkalmazd ezeket az ötleteket a proj
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását .NET alkalmazásokon belül.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását .NET alkalmazásokon belül.
 
-2. **Használhatom ezt a funkciót bármilyen .NET alkalmazásban?**
-   - Igen, amennyiben az alkalmazásod képes C# kód futtatására és rendelkezik a szükséges környezettel, akkor implementálhatod ezeket a funkciókat.
+**Használhatom ezt a funkciót bármilyen .NET alkalmazásban?**  
+Igen, amennyiben az alkalmazásod képes C# kód futtatására és rendelkezik a szükséges környezettel, akkor implementálhatod ezeket a funkciókat.
 
-3. **Milyen gyakori problémák merülnek fel az interaktivitás PDF-ekhez való hozzáadásakor?**
-   - Gyakori problémák közé tartozik az elemek helytelen elhelyezése vagy a rosszul konfigurált tulajdonságok miatt nem aktiválódó műveletek. Győződjön meg arról, hogy az összes koordináta és beállítás össze van vetve a dokumentum elrendezésével.
+**Milyen gyakori problémák merülnek fel az interaktivitás PDF-ekhez való hozzáadásakor?**  
+Gyakori problémák közé tartozik az elemek helytelen elhelyezése vagy a rosszul konfigurált tulajdonságok miatt nem aktiválódó műveletek. Győződjön meg arról, hogy az összes koordináta és beállítás össze van vetve a dokumentum elrendezésével.

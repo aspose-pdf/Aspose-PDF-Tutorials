@@ -178,20 +178,20 @@ Nauczyłeś się, jak tworzyć pliki PDF z przezroczystymi elementami za pomocą
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.PDF dla Java bez zakupu licencji?**
-   - Tak, możesz wypróbować bezpłatną wersję próbną z ograniczoną funkcjonalnością.
+**Czy mogę używać Aspose.PDF dla Java bez zakupu licencji?**  
+Tak, możesz wypróbować bezpłatną wersję próbną z ograniczoną funkcjonalnością.
 
-2. **Jak obsługiwać duże pliki PDF w Javie za pomocą Aspose.PDF?**
-   - Optymalizuj wykorzystanie zasobów i efektywnie zarządzaj pamięcią, aby obsługiwać większe dokumenty.
+**Jak obsługiwać duże pliki PDF w Javie za pomocą Aspose.PDF?**  
+Optymalizuj wykorzystanie zasobów i efektywnie zarządzaj pamięcią, aby obsługiwać większe dokumenty.
 
-3. **Jakie są najczęstsze problemy podczas konfigurowania Aspose.PDF?**
-   - Sprawdź, czy wszystkie zależności zostały poprawnie dodane, a środowisko zostało poprawnie skonfigurowane.
+**Jakie są najczęstsze problemy podczas konfigurowania Aspose.PDF?**  
+Sprawdź, czy wszystkie zależności zostały poprawnie dodane, a środowisko zostało poprawnie skonfigurowane.
 
-4. **Czy mogę dodać przezroczystość również do obrazów?**
-   - Chociaż ten samouczek koncentruje się na kształtach i tekście, możesz zastosować podobne koncepcje do obrazów, używając `ImageStamp`.
+**Czy mogę dodać przezroczystość również do obrazów?**  
+Chociaż ten samouczek koncentruje się na kształtach i tekście, możesz zastosować podobne koncepcje do obrazów, używając `ImageStamp`.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF w Javie?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF w Javie?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/).

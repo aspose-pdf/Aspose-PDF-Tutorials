@@ -153,16 +153,21 @@ document.Save(dataDir + "IllustrationStructureElements.pdf");
 准备好尝试了吗？运用今天学到的知识，开始创建更易于访问的 PDF！
 
 ## 常见问题解答部分
-1. **什么是带标签的 PDF？**
-   - 带标签的 PDF 包含结构化元素，提供有关内容的语义信息，增强屏幕阅读器的可访问性。
-2. **如何获得 Aspose.PDF 的免费试用版？**
-   - 下载试用版 [Aspose 的发布页面](https://releases。aspose.com/pdf/net/).
-3. **我可以将 Aspose.PDF 与 .NET Core 一起使用吗？**
-   - 是的，Aspose.PDF 支持 .NET Core 应用程序。
-4. **PDF 中的替代文本有什么用途？**
-   - 替代文本为图像和插图提供描述，帮助依赖屏幕阅读器的视障用户。
-5. **如果我遇到 Aspose.PDF 问题，我可以在哪里获得支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区支持和指导。
+
+**什么是带标签的 PDF？**  
+带标签的 PDF 包含结构化元素，提供有关内容的语义信息，增强屏幕阅读器的可访问性。
+
+**如何获得 Aspose.PDF 的免费试用版？**  
+下载试用版 [Aspose 的发布页面](https://releases。aspose.com/pdf/net/).
+
+**我可以将 Aspose.PDF 与 .NET Core 一起使用吗？**  
+是的，Aspose.PDF 支持 .NET Core 应用程序。
+
+**PDF 中的替代文本有什么用途？**  
+替代文本为图像和插图提供描述，帮助依赖屏幕阅读器的视障用户。
+
+**如果我遇到 Aspose.PDF 问题，我可以在哪里获得支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区支持和指导。
 
 ## 资源
 - **文档**：访问综合指南 [Aspose PDF .NET 文档](https://reference.aspose.com/pdf/net/)

@@ -113,16 +113,21 @@ Bu kılavuzu takip ederek, Java için Aspose.PDF kullanarak bir PDF belgesindeki
 Farklı yapılandırmaları deneyerek veya daha büyük projelere entegre ederek Aspose.PDF'nin daha fazla özelliğini keşfedin.
 
 ## SSS Bölümü
-1. **Bu yöntemi kaynakları tekrar sıkıştırmak için kullanabilir miyim?**
-   - Evet, kodlama özelliğini varsayılan değerine geri ayarlayarak sıkıştırmayı etkinleştirin.
-2. **Gömülü dosyaların boyutunda bir sınır var mı?**
-   - PDF dosya boyutlarını dikkatli yönetin; büyük boyutlar performansı etkileyebilir.
-3. **IOException ile karşılaşırsam ne olur?**
-   - Tüm yolların doğru olduğundan emin olun ve kodunuzda istisnaları zarif bir şekilde işleyin.
-4. **Her özellik için lisansa ihtiyacım var mı?**
-   - Bazı özellikler lisans gerektirebilir; ayrıntılar için Aspose belgelerine bakın.
-5. **Bu yöntemi metin olmayan dosyalarda da kullanabilir miyim?**
-   - Evet, aynı yaklaşım kullanılarak herhangi bir dosya türü sıkıştırma yapılmadan gömülebilir.
+
+**Bu yöntemi kaynakları tekrar sıkıştırmak için kullanabilir miyim?**  
+Evet, kodlama özelliğini varsayılan değerine geri ayarlayarak sıkıştırmayı etkinleştirin.
+
+**Gömülü dosyaların boyutunda bir sınır var mı?**  
+PDF dosya boyutlarını dikkatli yönetin; büyük boyutlar performansı etkileyebilir.
+
+**IOException ile karşılaşırsam ne olur?**  
+Tüm yolların doğru olduğundan emin olun ve kodunuzda istisnaları zarif bir şekilde işleyin.
+
+**Her özellik için lisansa ihtiyacım var mı?**  
+Bazı özellikler lisans gerektirebilir; ayrıntılar için Aspose belgelerine bakın.
+
+**Bu yöntemi metin olmayan dosyalarda da kullanabilir miyim?**  
+Evet, aynı yaklaşım kullanılarak herhangi bir dosya türü sıkıştırma yapılmadan gömülebilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF Java API Referansı](https://reference.aspose.com/pdf/java/)

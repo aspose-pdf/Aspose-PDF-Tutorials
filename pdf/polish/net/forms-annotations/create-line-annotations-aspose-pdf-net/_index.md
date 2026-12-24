@@ -172,20 +172,20 @@ Teraz wiesz, jak tworzyć adnotacje wierszy za pomocą Aspose.PDF dla .NET. Post
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj dowolnego menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj dowolnego menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
 
-2. **Czy mogę dostosować kolory i style linii?**
-   - Tak, takie nieruchomości jak `LineColor` I `Dash` umożliwiają pełną personalizację.
+**Czy mogę dostosować kolory i style linii?**  
+Tak, takie nieruchomości jak `LineColor` I `Dash` umożliwiają pełną personalizację.
 
-3. **Jakie są przypadki użycia adnotacji?**
-   - Adnotacje mogą służyć do wyróżniania tekstu, rysowania linii lub dodawania komentarzy do plików PDF.
+**Jakie są przypadki użycia adnotacji?**  
+Adnotacje mogą służyć do wyróżniania tekstu, rysowania linii lub dodawania komentarzy do plików PDF.
 
-4. **Jak uzyskać licencję na Aspose.PDF?**
-   - Uzyskaj tymczasową lub pełną licencję od [Strona internetowa Aspose](https://purchase.aspose.com/buy).
+**Jak uzyskać licencję na Aspose.PDF?**  
+Uzyskaj tymczasową lub pełną licencję od [Strona internetowa Aspose](https://purchase.aspose.com/buy).
 
-5. **Co zrobić, jeśli moje adnotacje nie wyświetlają się prawidłowo?**
-   - Upewnij się, że współrzędne i właściwości są ustawione poprawnie. Sprawdź, czy w konsoli nie ma wyjątków.
+**Co zrobić, jeśli moje adnotacje nie wyświetlają się prawidłowo?**  
+Upewnij się, że współrzędne i właściwości są ustawione poprawnie. Sprawdź, czy w konsoli nie ma wyjątków.
 
 ## Zasoby
 

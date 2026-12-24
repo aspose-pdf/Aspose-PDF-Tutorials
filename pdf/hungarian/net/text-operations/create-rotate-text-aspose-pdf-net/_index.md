@@ -195,20 +195,20 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és manipulálhatsz
 
 ## GYIK szekció
 
-1. **Hogyan tudom megváltoztatni a betűtípust?**
-   - Használat `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` új betűstílus beállításához.
+**Hogyan tudom megváltoztatni a betűtípust?**  
+Használat `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` új betűstílus beállításához.
 
-2. **Mi van, ha a szövegem nem jelenik meg megfelelően?**
-   - Győződjön meg arról, hogy az összes szükséges betűtípus telepítve van, és az alkalmazás elérhető.
+**Mi van, ha a szövegem nem jelenik meg megfelelően?**  
+Győződjön meg arról, hogy az összes szükséges betűtípus telepítve van, és az alkalmazás elérhető.
 
-3. **Használhatom az Aspose.PDF-et kötegelt feldolgozáshoz?**
-   - Igen, tervezze meg a megoldását úgy, hogy hatékonyan kezeljen több dokumentumot ciklusok vagy párhuzamos feldolgozás segítségével.
+**Használhatom az Aspose.PDF-et kötegelt feldolgozáshoz?**  
+Igen, tervezze meg a megoldását úgy, hogy hatékonyan kezeljen több dokumentumot ciklusok vagy párhuzamos feldolgozás segítségével.
 
-4. **Van támogatás a különböző PDF verziókhoz?**
-   - Az Aspose.PDF számos PDF szabványt támogat; a kompatibilitást szükség esetén a kívánt verzió megadásával biztosíthatja a dokumentum létrehozásakor.
+**Van támogatás a különböző PDF verziókhoz?**  
+Az Aspose.PDF számos PDF szabványt támogat; a kompatibilitást szükség esetén a kívánt verzió megadásával biztosíthatja a dokumentum létrehozásakor.
 
-5. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy igényeljen egyre, és feloldja a próbaidőszak korlátozásait.
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy igényeljen egyre, és feloldja a próbaidőszak korlátozásait.
 
 ## Erőforrás
 - **Dokumentáció**Tekintse meg az átfogó API dokumentációt a következő címen: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/).

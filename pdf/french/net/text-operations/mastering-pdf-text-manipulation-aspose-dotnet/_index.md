@@ -133,16 +133,22 @@ Vous avez appris à ajouter et à mettre en forme du texte dans des PDF avec Asp
 ### Prochaines étapes
 Expérimentez différentes options de style et essayez d'intégrer Aspose.PDF dans vos projets existants pour voir les avantages de première main.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante pour créer, éditer et convertir des fichiers PDF dans des applications .NET.
-2. **Comment ajouter du texte à une position spécifique dans un PDF ?**
-   - Utilisez le `Position` propriété d'un `TextFragment`.
-3. **Puis-je modifier la taille de la police de mon texte ?**
-   - Oui, définissez le `FontSize` propriété à l'intérieur `TextState`.
-4. **Quels sont les cas d’utilisation courants d’Aspose.PDF ?**
-   - Génération de rapports, de factures, de formulaires et de supports marketing.
-5. **Est-il possible d'ajouter des éléments interactifs comme des hyperliens ?**
-   - Absolument ! Utilisez le `LinkAnnotation` classe pour ajouter des liens cliquables.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante pour créer, éditer et convertir des fichiers PDF dans des applications .NET.
+
+**Comment ajouter du texte à une position spécifique dans un PDF ?**  
+Utilisez le `Position` propriété d'un `TextFragment`.
+
+**Puis-je modifier la taille de la police de mon texte ?**  
+Oui, définissez le `FontSize` propriété à l'intérieur `TextState`.
+
+**Quels sont les cas d’utilisation courants d’Aspose.PDF ?**  
+Génération de rapports, de factures, de formulaires et de supports marketing.
+
+**Est-il possible d'ajouter des éléments interactifs comme des hyperliens ?**  
+Absolument ! Utilisez le `LinkAnnotation` classe pour ajouter des liens cliquables.
+
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Télécharger Aspose.PDF pour .NET](https://releases.aspose.com/pdf/net/)

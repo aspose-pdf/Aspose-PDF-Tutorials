@@ -151,16 +151,21 @@ Vous avez maintenant découvert comment implémenter Aspose.PDF .NET pour vérif
 Poursuivez ces étapes en explorant des fonctionnalités supplémentaires de la bibliothèque Aspose.PDF, telles que les capacités de conversion et d’édition PDF, pour exploiter pleinement son potentiel.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF .NET ?**
-   - Il s'agit d'une bibliothèque complète pour la gestion et la manipulation de fichiers PDF dans les applications .NET.
-2. **Comment gérer les exceptions de tâches d’impression ?**
-   - Utilisez le `PrintStatus` propriété de `PdfViewer` pour vérifier et gérer les éventuelles erreurs lors de l'impression.
-3. **Puis-je utiliser Aspose.PDF avec différents langages de programmation ?**
-   - Oui, il prend en charge plusieurs plates-formes, notamment Java, C++ et Python.
-4. **Quels sont les avantages de l’utilisation de l’usurpation d’identité dans l’impression ?**
-   - L'emprunt d'identité permet aux tâches de s'exécuter sous des autorisations utilisateur spécifiques, améliorant ainsi la sécurité.
-5. **Comment puis-je optimiser les performances lorsque je travaille avec Aspose.PDF ?**
-   - Gérez efficacement l'utilisation de la mémoire en supprimant les objets après utilisation et en envisageant des opérations asynchrones pour les fichiers volumineux.
+
+**Qu'est-ce qu'Aspose.PDF .NET ?**  
+Il s'agit d'une bibliothèque complète pour la gestion et la manipulation de fichiers PDF dans les applications .NET.
+
+**Comment gérer les exceptions de tâches d’impression ?**  
+Utilisez le `PrintStatus` propriété de `PdfViewer` pour vérifier et gérer les éventuelles erreurs lors de l'impression.
+
+**Puis-je utiliser Aspose.PDF avec différents langages de programmation ?**  
+Oui, il prend en charge plusieurs plates-formes, notamment Java, C++ et Python.
+
+**Quels sont les avantages de l’utilisation de l’usurpation d’identité dans l’impression ?**  
+L'emprunt d'identité permet aux tâches de s'exécuter sous des autorisations utilisateur spécifiques, améliorant ainsi la sécurité.
+
+**Comment puis-je optimiser les performances lorsque je travaille avec Aspose.PDF ?**  
+Gérez efficacement l'utilisation de la mémoire en supprimant les objets après utilisation et en envisageant des opérations asynchrones pour les fichiers volumineux.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

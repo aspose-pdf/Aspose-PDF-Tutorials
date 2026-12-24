@@ -151,16 +151,20 @@ Neste guia, exploramos como modificar as preferências do visualizador de PDF us
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para Java?**
-   - Uma biblioteca que permite aos desenvolvedores criar, modificar e manipular documentos PDF em aplicativos Java.
-2. **Como faço para começar a modificar as preferências do visualizador?**
-   - Siga as etapas de configuração para incluir Aspose.PDF em seu projeto e, em seguida, use `PdfContentEditor` como mostrado acima.
-3. **Posso alterar várias preferências do visualizador de uma só vez?**
-   - Sim, você pode ligar para vários `changeViewerPreference` métodos sequencialmente em um único documento PDF.
-4. **Quais são alguns problemas comuns ao modificar PDFs com o Aspose.PDF?**
-   - Desafios comuns incluem caminhos de arquivo incorretos e tratamento de exceções durante operações de arquivo.
-5. **Há suporte para arquivos PDF grandes?**
-   - Sim, o Aspose.PDF foi projetado para lidar com arquivos grandes de forma eficiente, mas certifique-se de que os recursos do seu sistema sejam adequados.
+**O que é Aspose.PDF para Java?**  
+Uma biblioteca que permite aos desenvolvedores criar, modificar e manipular documentos PDF em aplicativos Java.
+
+**Como faço para começar a modificar as preferências do visualizador?**  
+Siga as etapas de configuração para incluir Aspose.PDF em seu projeto e, em seguida, use `PdfContentEditor` como mostrado acima.
+
+**Posso alterar várias preferências do visualizador de uma só vez?**  
+Sim, você pode ligar para vários `changeViewerPreference` métodos sequencialmente em um único documento PDF.
+
+**Quais são alguns problemas comuns ao modificar PDFs com o Aspose.PDF?**  
+Desafios comuns incluem caminhos de arquivo incorretos e tratamento de exceções durante operações de arquivo.
+
+**Há suporte para arquivos PDF grandes?**  
+Sim, o Aspose.PDF foi projetado para lidar com arquivos grandes de forma eficiente, mas certifique-se de que os recursos do seu sistema sejam adequados.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/java/)

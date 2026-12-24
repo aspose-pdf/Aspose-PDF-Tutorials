@@ -140,16 +140,21 @@ Creating bookmarks in a PDF enhances document navigation and user experience sig
 Next steps might include exploring additional PDF manipulation capabilities or automating bookmark creation for large document sets.
 
 ## FAQ Section
-1. **How do I get started with Aspose.PDF?**
-   - Begin by installing the library via NuGet and signing up for a free trial license.
-2. **Can bookmarks be created in batches?**
-   - Yes, iterate over multiple documents or bookmark entries programmatically using loops.
-3. **What if my PDF is encrypted?**
-   - Use Aspose.PDF's decryption methods to handle encrypted files before editing.
-4. **How do I resolve performance issues with large PDFs?**
-   - Optimize by managing memory effectively and limiting bookmarks on very large documents.
-5. **Where can I find further support or documentation?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
+
+**How do I get started with Aspose.PDF?**  
+Begin by installing the library via NuGet and signing up for a free trial license.
+
+**Can bookmarks be created in batches?**  
+Yes, iterate over multiple documents or bookmark entries programmatically using loops.
+
+**What if my PDF is encrypted?**  
+Use Aspose.PDF's decryption methods to handle encrypted files before editing.
+
+**How do I resolve performance issues with large PDFs?**  
+Optimize by managing memory effectively and limiting bookmarks on very large documents.
+
+**Where can I find further support or documentation?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: [Aspose PDF .NET Docs](https://reference.aspose.com/pdf/net/)

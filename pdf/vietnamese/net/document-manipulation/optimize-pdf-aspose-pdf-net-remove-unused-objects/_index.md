@@ -115,16 +115,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách sắp xếp 
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử nghiệm thêm các tính năng khác của Aspose.PDF hoặc khám phá các khả năng tích hợp để nâng cao giải pháp quản lý tài liệu của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xóa một số đối tượng cụ thể thay vì xóa toàn bộ những đối tượng không sử dụng không?**
-   - Trong khi `RemoveUnusedObjects` xóa tất cả các phần tử không sử dụng, bạn có thể tùy chỉnh việc xóa đối tượng bằng cách chỉnh sửa thủ công các cấu trúc PDF để kiểm soát tốt hơn.
-2. **Aspose.PDF xử lý các tài liệu được mã hóa trong quá trình tối ưu hóa như thế nào?**
-   - Các tài liệu được mã hóa có thể được tối ưu hóa miễn là có khóa giải mã.
-3. **Quy trình này có phù hợp để xử lý hàng loạt nhiều tệp PDF không?**
-   - Có, bạn có thể triển khai vòng lặp để xử lý nhiều tệp theo trình tự.
-4. **Tôi phải làm gì nếu tính toàn vẹn của tài liệu bị xâm phạm sau khi tối ưu hóa?**
-   - Đảm bảo giữ lại mọi nội dung quan trọng bằng cách xem lại đầu ra và điều chỉnh cài đặt nếu cần.
-5. **Aspose.PDF có thể được tích hợp vào các ứng dụng .NET hiện có không?**
-   - Hoàn toàn đúng, nó được thiết kế để tích hợp liền mạch với các dự án .NET nhằm nâng cao chức năng.
+
+**Tôi có thể xóa một số đối tượng cụ thể thay vì xóa toàn bộ những đối tượng không sử dụng không?**  
+Trong khi `RemoveUnusedObjects` xóa tất cả các phần tử không sử dụng, bạn có thể tùy chỉnh việc xóa đối tượng bằng cách chỉnh sửa thủ công các cấu trúc PDF để kiểm soát tốt hơn.
+
+**Aspose.PDF xử lý các tài liệu được mã hóa trong quá trình tối ưu hóa như thế nào?**  
+Các tài liệu được mã hóa có thể được tối ưu hóa miễn là có khóa giải mã.
+
+**Quy trình này có phù hợp để xử lý hàng loạt nhiều tệp PDF không?**  
+Có, bạn có thể triển khai vòng lặp để xử lý nhiều tệp theo trình tự.
+
+**Tôi phải làm gì nếu tính toàn vẹn của tài liệu bị xâm phạm sau khi tối ưu hóa?**  
+Đảm bảo giữ lại mọi nội dung quan trọng bằng cách xem lại đầu ra và điều chỉnh cài đặt nếu cần.
+
+**Aspose.PDF có thể được tích hợp vào các ứng dụng .NET hiện có không?**  
+Hoàn toàn đúng, nó được thiết kế để tích hợp liền mạch với các dự án .NET nhằm nâng cao chức năng.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo PDF Aspose](https://reference.aspose.com/pdf/net/)

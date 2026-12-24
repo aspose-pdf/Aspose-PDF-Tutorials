@@ -164,20 +164,20 @@ Siap untuk mencobanya? Terapkan solusinya dalam proyek Anda dan lihat bagaimana 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan selama manipulasi metadata PDF?**
-   - Selalu bungkus operasi Anda dalam blok try-catch untuk mengelola pengecualian dengan baik.
+**Bagaimana cara menangani kesalahan selama manipulasi metadata PDF?**  
+Selalu bungkus operasi Anda dalam blok try-catch untuk mengelola pengecualian dengan baik.
 
-2. **Bisakah saya mengubah metadata untuk beberapa PDF sekaligus?**
-   - Ya, ulangi kumpulan file dan terapkan logika metadata yang sama pada masing-masing file.
+**Bisakah saya mengubah metadata untuk beberapa PDF sekaligus?**  
+Ya, ulangi kumpulan file dan terapkan logika metadata yang sama pada masing-masing file.
 
-3. **Apakah mungkin untuk menambahkan metadata berbasis gambar (misalnya, EXIF)?**
-   - Aspose.PDF berfokus pada metadata berbasis teks; pertimbangkan untuk menggunakan Aspose.Imaging untuk data EXIF.
+**Apakah mungkin untuk menambahkan metadata berbasis gambar (misalnya, EXIF)?**  
+Aspose.PDF berfokus pada metadata berbasis teks; pertimbangkan untuk menggunakan Aspose.Imaging untuk data EXIF.
 
-4. **Ruang nama apa yang tersedia secara default?**
-   - Ruang nama umum mencakup Dublin Core, XMP Basic, dan lainnya yang ditetapkan dalam standar PDF.
+**Ruang nama apa yang tersedia secara default?**  
+Ruang nama umum mencakup Dublin Core, XMP Basic, dan lainnya yang ditetapkan dalam standar PDF.
 
-5. **Bagaimana saya dapat memastikan perubahan metadata saya mematuhi standar industri?**
-   - Lihat dokumentasi resmi tentang namespace dan properti yang didukung.
+**Bagaimana saya dapat memastikan perubahan metadata saya mematuhi standar industri?**  
+Lihat dokumentasi resmi tentang namespace dan properti yang didukung.
 
 ## Sumber daya
 

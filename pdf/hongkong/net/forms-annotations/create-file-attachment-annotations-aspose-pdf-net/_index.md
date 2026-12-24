@@ -133,16 +133,21 @@ Replace "YOUR_OUTPUT_DIRECTORY\\PdfWith_Transparent_Annotation_out.pdf" with you
 為了繼續探索，請考慮將此解決方案與其他系統整合或嘗試 Aspose.PDF 提供的其他註解類型。訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 以獲得更多見解。
 
 ## 常見問題部分
-1. **PDF 中的文件附件註釋有什麼用途？**
-   - 它們允許將補充文件直接嵌入文件中，從而增強可用性和上下文。
-2. **如何自訂文件附件使用的圖示？**
-   - 呼叫時指定圖示類型 `CreateFileAttachment`。選項包括“回形針”等。
-3. **我可以將多個文件附加到單一 PDF 頁面嗎？**
-   - 是的，透過使用不同的參數重複註釋來建立過程。
-4. **使用 Aspose.PDF for .NET 時有哪些常見問題？**
-   - 不正確的檔案路徑和不相容的庫版本可能會導致錯誤。
-5. **如何使用 Aspose.PDF 高效處理大型 PDF？**
-   - 考慮記憶體管理實踐並優化程式碼以順利處理大檔案。
+
+**PDF 中的文件附件註釋有什麼用途？**  
+它們允許將補充文件直接嵌入文件中，從而增強可用性和上下文。
+
+**如何自訂文件附件使用的圖示？**  
+呼叫時指定圖示類型 `CreateFileAttachment`。選項包括“回形針”等。
+
+**我可以將多個文件附加到單一 PDF 頁面嗎？**  
+是的，透過使用不同的參數重複註釋來建立過程。
+
+**使用 Aspose.PDF for .NET 時有哪些常見問題？**  
+不正確的檔案路徑和不相容的庫版本可能會導致錯誤。
+
+**如何使用 Aspose.PDF 高效處理大型 PDF？**  
+考慮記憶體管理實踐並優化程式碼以順利處理大檔案。
 
 ## 資源
 - [Aspose 文檔](https://reference.aspose.com/pdf/net/)

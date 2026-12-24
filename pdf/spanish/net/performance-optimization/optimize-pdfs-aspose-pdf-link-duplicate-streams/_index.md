@@ -113,16 +113,21 @@ Ya aprendió a optimizar archivos PDF vinculando secuencias duplicadas con Aspos
 - Considere automatizar el proceso de optimización en aplicaciones por lotes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es la vinculación de flujos duplicados?**
-   - Es un método para reducir el tamaño de archivos PDF fusionando flujos de datos idénticos dentro de un documento.
-2. **¿Puedo optimizar imágenes en mi PDF usando Aspose.PDF?**
-   - Sí, explorar más `OptimizationOptions` para la compresión de imágenes y reducción de resolución.
-3. **¿Vincular secuencias duplicadas afecta la calidad visual de un PDF?**
-   - No, solo afecta a los datos redundantes sin alterar el contenido visible.
-4. **¿Puedo utilizar Aspose.PDF en cualquier proyecto .NET?**
-   - Sí, Aspose.PDF es compatible con varios entornos y marcos .NET.
-5. **¿Cómo manejo los errores durante la optimización?**
-   - Asegúrese de que las rutas y configuraciones de archivos sean correctas; consulte la documentación de Aspose para obtener sugerencias para la solución de problemas.
+
+**¿Qué es la vinculación de flujos duplicados?**  
+Es un método para reducir el tamaño de archivos PDF fusionando flujos de datos idénticos dentro de un documento.
+
+**¿Puedo optimizar imágenes en mi PDF usando Aspose.PDF?**  
+Sí, explorar más `OptimizationOptions` para la compresión de imágenes y reducción de resolución.
+
+**¿Vincular secuencias duplicadas afecta la calidad visual de un PDF?**  
+No, solo afecta a los datos redundantes sin alterar el contenido visible.
+
+**¿Puedo utilizar Aspose.PDF en cualquier proyecto .NET?**  
+Sí, Aspose.PDF es compatible con varios entornos y marcos .NET.
+
+**¿Cómo manejo los errores durante la optimización?**  
+Asegúrese de que las rutas y configuraciones de archivos sean correctas; consulte la documentación de Aspose para obtener sugerencias para la solución de problemas.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

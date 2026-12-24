@@ -145,16 +145,21 @@ Dieser Leitfaden führt Sie durch die leistungsstarken Funktionen von Aspose.PDF
 **Nächste Schritte**Experimentieren Sie mit verschiedenen JavaScript-Aktionen oder erkunden Sie die zusätzlichen Funktionen von Aspose.PDF, um Ihre PDFs weiter anzupassen.
 
 ## FAQ-Bereich
-1. **Wie beginne ich mit Aspose.PDF für .NET?**
-   - Laden Sie die neueste Version von NuGet herunter, richten Sie eine Lizenz ein und initialisieren Sie sie in Ihrem Projekt.
-2. **Kann JavaScript zu allen Seiten hinzugefügt werden?**
-   - Ja, Sie können Aktionen einzeln zuweisen oder Seiten durchlaufen, um Skripte global anzuwenden.
-3. **Welche Probleme treten häufig beim Speichern von PDFs auf?**
-   - Stellen Sie sicher, dass die Pfade korrekt angegeben sind und dass das Dokument nicht durch einen anderen Prozess gesperrt ist.
-4. **Ist Aspose.PDF für die kommerzielle Nutzung kostenlos?**
-   - Eine Testversion ist verfügbar, für die langfristige kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
-5. **Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**
-   - Nutzen Sie speichereffiziente Techniken und ziehen Sie bei Bedarf die Verarbeitung in Blöcken in Betracht.
+
+**Wie beginne ich mit Aspose.PDF für .NET?**  
+Laden Sie die neueste Version von NuGet herunter, richten Sie eine Lizenz ein und initialisieren Sie sie in Ihrem Projekt.
+
+**Kann JavaScript zu allen Seiten hinzugefügt werden?**  
+Ja, Sie können Aktionen einzeln zuweisen oder Seiten durchlaufen, um Skripte global anzuwenden.
+
+**Welche Probleme treten häufig beim Speichern von PDFs auf?**  
+Stellen Sie sicher, dass die Pfade korrekt angegeben sind und dass das Dokument nicht durch einen anderen Prozess gesperrt ist.
+
+**Ist Aspose.PDF für die kommerzielle Nutzung kostenlos?**  
+Eine Testversion ist verfügbar, für die langfristige kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
+
+**Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**  
+Nutzen Sie speichereffiziente Techniken und ziehen Sie bei Bedarf die Verarbeitung in Blöcken in Betracht.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

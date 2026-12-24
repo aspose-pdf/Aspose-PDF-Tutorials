@@ -165,20 +165,20 @@ Le recomendamos que intente implementar estas soluciones en sus proyectos para o
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice los métodos de instalación proporcionados anteriormente a través de .NET CLI, el Administrador de paquetes o la interfaz de usuario NuGet.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice los métodos de instalación proporcionados anteriormente a través de .NET CLI, el Administrador de paquetes o la interfaz de usuario NuGet.
 
-2. **¿Puedo editar varias páginas a la vez?**
-   - Sí, especifique una matriz de números de página en `pEditor.ProcessPages`.
+**¿Puedo editar varias páginas a la vez?**  
+Sí, especifique una matriz de números de página en `pEditor.ProcessPages`.
 
-3. **¿Cuál es el nivel de zoom predeterminado al editar un PDF?**
-   - El factor de zoom predeterminado es 100%, pero puedes ajustarlo usando `pEditor.Zoom`.
+**¿Cuál es el nivel de zoom predeterminado al editar un PDF?**  
+El factor de zoom predeterminado es 100%, pero puedes ajustarlo usando `pEditor.Zoom`.
 
-4. **¿Cómo puedo girar las páginas en diferentes ángulos?**
-   - Usar `pEditor.Rotation` y establecer grados (por ejemplo, 90, 180).
+**¿Cómo puedo girar las páginas en diferentes ángulos?**  
+Usar `pEditor.Rotation` y establecer grados (por ejemplo, 90, 180).
 
-5. **¿Qué tipos de transiciones están disponibles en Aspose.PDF?**
-   - Se pueden aplicar varios efectos de transición; consulte la documentación para obtener más detalles.
+**¿Qué tipos de transiciones están disponibles en Aspose.PDF?**  
+Se pueden aplicar varios efectos de transición; consulte la documentación para obtener más detalles.
 
 ## Recursos
 

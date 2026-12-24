@@ -128,16 +128,21 @@ Hướng dẫn này trang bị cho bạn các kỹ năng để tạo và cấu h
 **Các bước tiếp theo**: Khám phá các tính năng khác của Aspose.PDF như ghép PDF hoặc trích xuất văn bản để nâng cao khả năng xử lý tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF là gì?**
-   - Một thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
-2. **Làm thế nào tôi có thể xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng phương pháp xử lý khối và không đồng bộ để quản lý việc sử dụng bộ nhớ hiệu quả.
-3. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều phiên bản khác nhau bao gồm .NET Framework và .NET Core.
-4. **Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**
-   - Hoàn toàn có thể, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng cho mục đích thương mại.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) và khám phá chúng [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
+
+**Aspose.PDF là gì?**  
+Một thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
+
+**Làm thế nào tôi có thể xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng phương pháp xử lý khối và không đồng bộ để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều phiên bản khác nhau bao gồm .NET Framework và .NET Core.
+
+**Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**  
+Hoàn toàn có thể, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng cho mục đích thương mại.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) và khám phá chúng [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

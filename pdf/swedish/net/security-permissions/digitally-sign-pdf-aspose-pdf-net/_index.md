@@ -175,9 +175,12 @@ Genom att följa den här guiden har du lärt dig hur du signerar PDF-filer digi
 Redo att ta dina PDF-hanteringsfunktioner till nästa nivå? Testa att implementera dessa lösningar idag!
 
 ## FAQ-sektion
-1. **Vad är en .pfx-fil, och varför behöver jag den för digitala signaturer?**
-   - En .pfx-fil innehåller en privat nyckel som krävs för att skapa digitala certifikat som används vid signering av dokument.
-2. **Kan jag använda Aspose.PDF för att signera flera PDF-filer samtidigt?**
-   - Ja, du kan loopa igenom flera PDF-filer och tillämpa signeringsprocessen iterativt med hjälp av batchbehandlingstekniker.
-3. **Hur hanterar jag olika typer av åtkomstbehörigheter under signaturverifiering?**
-   - Använda `DocMDPAccessPermissions` för att ange och kontrollera olika behörighetsnivåer vid verifiering av signerade dokument.
+
+**Vad är en .pfx-fil, och varför behöver jag den för digitala signaturer?**  
+En .pfx-fil innehåller en privat nyckel som krävs för att skapa digitala certifikat som används vid signering av dokument.
+
+**Kan jag använda Aspose.PDF för att signera flera PDF-filer samtidigt?**  
+Ja, du kan loopa igenom flera PDF-filer och tillämpa signeringsprocessen iterativt med hjälp av batchbehandlingstekniker.
+
+**Hur hanterar jag olika typer av åtkomstbehörigheter under signaturverifiering?**  
+Använda `DocMDPAccessPermissions` för att ange och kontrollera olika behörighetsnivåer vid verifiering av signerade dokument.

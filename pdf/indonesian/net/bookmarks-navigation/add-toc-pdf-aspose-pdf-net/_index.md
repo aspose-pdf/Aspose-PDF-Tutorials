@@ -142,16 +142,21 @@ Anda telah menguasai cara menambahkan TOC ke PDF menggunakan Aspose.PDF untuk .N
 Siap untuk mencobanya? Kunjungi sumber daya di bawah ini untuk informasi lebih lanjut.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF .NET?**
-   - Pustaka lengkap untuk manipulasi PDF dalam aplikasi .NET.
-2. **Bisakah saya menambahkan TOC ke dokumen multihalaman?**
-   - Ya, dengan mengikuti panduan ini Anda dapat menyisipkan halaman TOC di awal PDF multi-halaman mana pun.
-3. **Bagaimana cara menangani izin saat menyimpan file?**
-   - Pastikan aplikasi Anda memiliki akses tulis ke direktori keluaran yang ditentukan dalam kode.
-4. **Apakah ada batasan berapa banyak judul yang dapat saya tambahkan ke Daftar Isi?**
-   - Tidak, Anda dapat menambahkan judul sebanyak yang dibutuhkan, meskipun kinerjanya dapat bervariasi pada dokumen yang sangat besar.
-5. **Bagaimana jika PDF saya dilindungi kata sandi?**
-   - Buka kuncinya terlebih dahulu menggunakan fitur dekripsi Aspose.PDF sebelum melakukan modifikasi.
+
+**Apa itu Aspose.PDF .NET?**  
+Pustaka lengkap untuk manipulasi PDF dalam aplikasi .NET.
+
+**Bisakah saya menambahkan TOC ke dokumen multihalaman?**  
+Ya, dengan mengikuti panduan ini Anda dapat menyisipkan halaman TOC di awal PDF multi-halaman mana pun.
+
+**Bagaimana cara menangani izin saat menyimpan file?**  
+Pastikan aplikasi Anda memiliki akses tulis ke direktori keluaran yang ditentukan dalam kode.
+
+**Apakah ada batasan berapa banyak judul yang dapat saya tambahkan ke Daftar Isi?**  
+Tidak, Anda dapat menambahkan judul sebanyak yang dibutuhkan, meskipun kinerjanya dapat bervariasi pada dokumen yang sangat besar.
+
+**Bagaimana jika PDF saya dilindungi kata sandi?**  
+Buka kuncinya terlebih dahulu menggunakan fitur dekripsi Aspose.PDF sebelum melakukan modifikasi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

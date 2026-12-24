@@ -123,16 +123,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và c�
 Sẵn sàng nâng cao kỹ năng xử lý PDF của bạn lên một tầm cao mới? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tập dữ liệu lớn trong bảng PDF?**
-   - Hãy cân nhắc việc chia dữ liệu thành các phần và xử lý chúng theo từng phần để duy trì hiệu suất.
-2. **Aspose.PDF có thể tự động điều chỉnh kích thước văn bản trong ô không?**
-   - Có, bằng cách thiết lập `AutoFitRows = true` trên của bạn `Table` sự vật.
-3. **Có thể nhập các ô trong bảng PDF không?**
-   - Chắc chắn rồi! Sử dụng `Row.Cells.Merge()` phương pháp kết hợp các ô liền kề khi cần thiết.
-4. **Tôi phải làm gì nếu bảng của tôi không vừa trên một trang?**
-   - Điều chỉnh độ rộng cột hoặc chia bảng thành nhiều trang bằng cách thêm bảng mới vào các trang tiếp theo.
-5. **Tôi có thể tìm thêm tài liệu và hỗ trợ về Aspose.PDF ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và sử dụng chúng [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong bảng PDF?**  
+Hãy cân nhắc việc chia dữ liệu thành các phần và xử lý chúng theo từng phần để duy trì hiệu suất.
+
+**Aspose.PDF có thể tự động điều chỉnh kích thước văn bản trong ô không?**  
+Có, bằng cách thiết lập `AutoFitRows = true` trên của bạn `Table` sự vật.
+
+**Có thể nhập các ô trong bảng PDF không?**  
+Chắc chắn rồi! Sử dụng `Row.Cells.Merge()` phương pháp kết hợp các ô liền kề khi cần thiết.
+
+**Tôi phải làm gì nếu bảng của tôi không vừa trên một trang?**  
+Điều chỉnh độ rộng cột hoặc chia bảng thành nhiều trang bằng cách thêm bảng mới vào các trang tiếp theo.
+
+**Tôi có thể tìm thêm tài liệu và hỗ trợ về Aspose.PDF ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và sử dụng chúng [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/pdf/net/

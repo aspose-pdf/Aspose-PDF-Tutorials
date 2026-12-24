@@ -145,16 +145,21 @@ In questo tutorial, abbiamo esplorato come estrarre immagini dai campi firma PDF
 **Prossimi passi:** Per migliorare ulteriormente le tue capacità di gestione dei PDF, valuta la possibilità di esplorare funzionalità più avanzate di Aspose.PDF per .NET, come la compilazione di moduli o la firma digitale.
 
 ## Sezione FAQ
-1. **Posso estrarre immagini da campi non firmati?**
-   - Sì, ma sarà necessario adattare il codice per adattarlo a tipi di campo diversi.
-2. **In quali formati posso salvare le immagini estratte?**
-   - Puoi scegliere qualsiasi formato immagine supportato (JPEG, PNG, ecc.) utilizzando `System.Drawing.Imaging.ImageFormat`.
-3. **Come posso gestire più campi firma con immagini?**
-   - Eseguire l'iterazione su ogni campo e applicare la logica di estrazione a ogni applicabile `SignatureField`.
-4. **Aspose.PDF per .NET è gratuito?**
-   - È disponibile una prova gratuita, ma per un uso esteso o commerciale potrebbe essere necessaria una licenza.
-5. **Cosa succede se riscontro problemi di prestazioni con PDF di grandi dimensioni?**
-   - Si consiglia di ottimizzare l'utilizzo delle risorse e di elaborare i documenti in batch.
+
+**Posso estrarre immagini da campi non firmati?**  
+Sì, ma sarà necessario adattare il codice per adattarlo a tipi di campo diversi.
+
+**In quali formati posso salvare le immagini estratte?**  
+Puoi scegliere qualsiasi formato immagine supportato (JPEG, PNG, ecc.) utilizzando `System.Drawing.Imaging.ImageFormat`.
+
+**Come posso gestire più campi firma con immagini?**  
+Eseguire l'iterazione su ogni campo e applicare la logica di estrazione a ogni applicabile `SignatureField`.
+
+**Aspose.PDF per .NET è gratuito?**  
+È disponibile una prova gratuita, ma per un uso esteso o commerciale potrebbe essere necessaria una licenza.
+
+**Cosa succede se riscontro problemi di prestazioni con PDF di grandi dimensioni?**  
+Si consiglia di ottimizzare l'utilizzo delle risorse e di elaborare i documenti in batch.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -140,16 +140,21 @@ Você aprendeu a criar e configurar anotações à tinta usando o Aspose.PDF par
 Integre essa funcionalidade aos seus projetos ou experimente diferentes estilos de anotação para encontrar o que melhor atende às suas necessidades.
 
 ## Seção de perguntas frequentes
-1. **O que é uma anotação de tinta?**
-   - Um recurso interativo que permite aos usuários desenhar à mão livre em uma página PDF.
-2. **Posso personalizar a aparência das anotações de tinta?**
-   - Sim, propriedades como cor, opacidade e largura da borda podem ser ajustadas.
-3. **Como lidar com vários caminhos de tinta em uma anotação?**
-   - Use uma lista para gerenciar diferentes matrizes de pontos que representam vários caminhos.
-4. **Quais são alguns problemas comuns ao adicionar anotações de tinta?**
-   - Certifique-se de que as dimensões da página estejam definidas corretamente; caso contrário, as anotações podem não ser exibidas como esperado.
-5. **Aspose.PDF para .NET é adequado para aplicações comerciais?**
-   - Com certeza, ele atende aos requisitos de nível empresarial com opções de suporte e licenciamento disponíveis.
+
+**O que é uma anotação de tinta?**  
+Um recurso interativo que permite aos usuários desenhar à mão livre em uma página PDF.
+
+**Posso personalizar a aparência das anotações de tinta?**  
+Sim, propriedades como cor, opacidade e largura da borda podem ser ajustadas.
+
+**Como lidar com vários caminhos de tinta em uma anotação?**  
+Use uma lista para gerenciar diferentes matrizes de pontos que representam vários caminhos.
+
+**Quais são alguns problemas comuns ao adicionar anotações de tinta?**  
+Certifique-se de que as dimensões da página estejam definidas corretamente; caso contrário, as anotações podem não ser exibidas como esperado.
+
+**Aspose.PDF para .NET é adequado para aplicações comerciais?**  
+Com certeza, ele atende aos requisitos de nível empresarial com opções de suporte e licenciamento disponíveis.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

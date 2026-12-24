@@ -174,20 +174,20 @@ Probeer het eens uit en ontdek hoe u uw documentbewerkingstaken kunt stroomlijne
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere keren dat een woord op één pagina voorkomt, vervangen?**
-   Ja, `TextFragmentAbsorber` vervangt alle instanties binnen de opgegeven parameters.
+**Kan ik meerdere keren dat een woord op één pagina voorkomt, vervangen?**  
+Ja, `TextFragmentAbsorber` vervangt alle instanties binnen de opgegeven parameters.
 
-2. **Wat als mijn PDF met een wachtwoord is beveiligd?**
-   U moet het PDF-bestand ontgrendelen voordat u bewerkingen kunt uitvoeren met de ontsleutelingsmethoden van Aspose.PDF.
+**Wat als mijn PDF met een wachtwoord is beveiligd?**  
+U moet het PDF-bestand ontgrendelen voordat u bewerkingen kunt uitvoeren met de ontsleutelingsmethoden van Aspose.PDF.
 
-3. **Hoe kan ik tekstvervanging in meerdere documenten tegelijk uitvoeren?**
-   Implementeer een lus om over bestanden te itereren en toe te passen `TextFragmentAbsorber` voor batchverwerking.
+**Hoe kan ik tekstvervanging in meerdere documenten tegelijk uitvoeren?**  
+Implementeer een lus om over bestanden te itereren en toe te passen `TextFragmentAbsorber` voor batchverwerking.
 
-4. **Blijft de opmaak behouden met deze methode?**
-   Ja, de bestaande opmaak rondom de vervangen tekst blijft behouden, tenzij er specifiek wijzigingen worden aangebracht.
+**Blijft de opmaak behouden met deze methode?**  
+Ja, de bestaande opmaak rondom de vervangen tekst blijft behouden, tenzij er specifiek wijzigingen worden aangebracht.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF met Java?**
-   Bezoek de [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en voorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF met Java?**  
+Bezoek de [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 

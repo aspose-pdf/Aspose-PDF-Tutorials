@@ -159,20 +159,20 @@ Az Aspose.PDF for .NET segítségével a PDF űrlapok kitöltése és kötése g
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.PDF for .NET fájlt a Visual Studio projektembe?**
-   - Használj NuGet csomagkezelőt vagy parancssori eszközöket, mint például `dotnet add package`.
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt a Visual Studio projektembe?**  
+Használj NuGet csomagkezelőt vagy parancssori eszközöket, mint például `dotnet add package`.
 
-2. **Hogyan lehet PDF űrlapot kötni az Aspose.PDF segítségével?**
-   - Hozz létre egy Form példányt, és használd a BindPdf metódust.
+**Hogyan lehet PDF űrlapot kötni az Aspose.PDF segítségével?**  
+Hozz létre egy Form példányt, és használd a BindPdf metódust.
 
-3. **Ki tudok tölteni több mezőt egyszerre az Aspose.PDF-fel?**
-   - Igen, a FillField függvényt ismételten meghívhatod minden frissíteni kívánt mezőhöz.
+**Ki tudok tölteni több mezőt egyszerre az Aspose.PDF-fel?**  
+Igen, a FillField függvényt ismételten meghívhatod minden frissíteni kívánt mezőhöz.
 
-4. **Vannak-e fájlméret-korlátozások az Aspose.PDF használatakor?**
-   - Általában a legtöbb PDF-méretet hatékonyan kezeli; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
+**Vannak-e fájlméret-korlátozások az Aspose.PDF használatakor?**  
+Általában a legtöbb PDF-méretet hatékonyan kezeli; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
 
-5. **Mit tegyek, ha egy mező neve nem egyezik a kötés során?**
-   - Ellenőrizd a mező pontos nevét és a kis- és nagybetűk megkülönböztetését a PDF-ben.
+**Mit tegyek, ha egy mező neve nem egyezik a kötés során?**  
+Ellenőrizd a mező pontos nevét és a kis- és nagybetűk megkülönböztetését a PDF-ben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

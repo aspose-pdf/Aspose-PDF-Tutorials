@@ -161,20 +161,20 @@ Siap menyempurnakan PDF Anda? Mulailah menerapkan teknik ini hari ini!
 
 ## Bagian FAQ
 
-1. **Apa manfaat menggunakan stempel teks tengah pada dokumen?**
-   - Memberikan kejelasan dan profesionalisme dengan memastikan informasi penting ditampilkan dengan jelas.
+**Apa manfaat menggunakan stempel teks tengah pada dokumen?**  
+Memberikan kejelasan dan profesionalisme dengan memastikan informasi penting ditampilkan dengan jelas.
 
-2. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur.
 
-3. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Memprosesnya secara berkelompok dan memantau penggunaan sumber daya secara ketat.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Memprosesnya secara berkelompok dan memantau penggunaan sumber daya secara ketat.
 
-4. **Di mana saya dapat menemukan tutorial lanjutan tentang Aspose.PDF?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan lengkap.
+**Di mana saya dapat menemukan tutorial lanjutan tentang Aspose.PDF?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan lengkap.
 
-5. **Apa yang harus saya lakukan jika perataan teks tidak benar?**
-   - Periksa kembali pengaturan penyelarasan Anda dan pastikan pengaturan tersebut diterapkan dengan benar dalam `TextStamp` obyek.
+**Apa yang harus saya lakukan jika perataan teks tidak benar?**  
+Periksa kembali pengaturan penyelarasan Anda dan pastikan pengaturan tersebut diterapkan dengan benar dalam `TextStamp` obyek.
 
 ## Sumber daya
 

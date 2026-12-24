@@ -130,16 +130,21 @@ Anda telah menguasai dasar-dasar mengekstraksi teks dari dokumen PDF menggunakan
 Kami menganjurkan Anda untuk menerapkan solusi ini dalam proyek Anda. Jika Anda memiliki pertanyaan, jangan ragu untuk menghubungi kami melalui forum dukungan.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani ekstraksi teks PDF multi-halaman?**
-   - Menggunakan `ExtractText()` metode ini secara berulang untuk setiap halaman jika diperlukan, atau biarkan Aspose.PDF mengelolanya secara internal seperti yang ditunjukkan dalam contoh.
-2. **Bisakah saya mengekstrak teks dari PDF yang dilindungi kata sandi?**
-   - Ya, tetapkan kata sandi menggunakan metode yang disediakan oleh Aspose.PDF untuk mendekripsi dan mengekstrak teks dari file yang dilindungi.
-3. **Apa sajakah alternatif Aspose.PDF untuk ekstraksi teks?**
-   - Pustaka seperti iTextSharp atau PdfFocus menawarkan kemampuan manipulasi PDF, tetapi Aspose.PDF terkenal karena ketahanan dan dukungannya.
-4. **Bagaimana cara meningkatkan kinerja aplikasi saya menggunakan Aspose.PDF?**
-   - Optimalkan dengan mengelola memori secara efektif dan pertimbangkan pemrosesan asinkron jika berlaku.
-5. **Apakah ada versi gratis Aspose.PDF yang tersedia?**
-   - Tersedia uji coba terbatas selama 30 hari, bersama dengan opsi lisensi sementara untuk evaluasi yang diperpanjang.
+
+**Bagaimana cara menangani ekstraksi teks PDF multi-halaman?**  
+Menggunakan `ExtractText()` metode ini secara berulang untuk setiap halaman jika diperlukan, atau biarkan Aspose.PDF mengelolanya secara internal seperti yang ditunjukkan dalam contoh.
+
+**Bisakah saya mengekstrak teks dari PDF yang dilindungi kata sandi?**  
+Ya, tetapkan kata sandi menggunakan metode yang disediakan oleh Aspose.PDF untuk mendekripsi dan mengekstrak teks dari file yang dilindungi.
+
+**Apa sajakah alternatif Aspose.PDF untuk ekstraksi teks?**  
+Pustaka seperti iTextSharp atau PdfFocus menawarkan kemampuan manipulasi PDF, tetapi Aspose.PDF terkenal karena ketahanan dan dukungannya.
+
+**Bagaimana cara meningkatkan kinerja aplikasi saya menggunakan Aspose.PDF?**  
+Optimalkan dengan mengelola memori secara efektif dan pertimbangkan pemrosesan asinkron jika berlaku.
+
+**Apakah ada versi gratis Aspose.PDF yang tersedia?**  
+Tersedia uji coba terbatas selama 30 hari, bersama dengan opsi lisensi sementara untuk evaluasi yang diperpanjang.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

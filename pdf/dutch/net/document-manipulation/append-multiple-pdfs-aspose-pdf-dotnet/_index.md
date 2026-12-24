@@ -141,20 +141,20 @@ Klaar om de controle te nemen over uw PDF-samenvoegingstaken? Probeer deze oplos
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een krachtige bibliotheek voor het maken, bewerken en manipuleren van PDF-bestanden in .NET-toepassingen.
+**Wat is Aspose.PDF voor .NET?**  
+Een krachtige bibliotheek voor het maken, bewerken en manipuleren van PDF-bestanden in .NET-toepassingen.
 
-2. **Hoe kan ik PDF's met specifieke paginabereiken samenvoegen met behulp van Aspose.PDF?**
-   - Gebruik de `Append` en geef de begin- en eindpagina's op die u wilt opnemen.
+**Hoe kan ik PDF's met specifieke paginabereiken samenvoegen met behulp van Aspose.PDF?**  
+Gebruik de `Append` en geef de begin- en eindpagina's op die u wilt opnemen.
 
-3. **Kan ik meer dan twee PDF-bestanden tegelijk samenvoegen?**
-   - Ja, definieer extra paden in de `sourceFiles` array indien nodig.
+**Kan ik meer dan twee PDF-bestanden tegelijk samenvoegen?**  
+Ja, definieer extra paden in de `sourceFiles` array indien nodig.
 
-4. **Wat moet ik doen als het samenvoegingsproces mislukt?**
-   - Controleer de bestandspaden, machtigingen en zorg dat Aspose.PDF correct is geïnstalleerd en over de juiste licentie beschikt.
+**Wat moet ik doen als het samenvoegingsproces mislukt?**  
+Controleer de bestandspaden, machtigingen en zorg dat Aspose.PDF correct is geïnstalleerd en over de juiste licentie beschikt.
 
-5. **Zijn er beperkingen aan het aantal PDF-bestanden dat kan worden samengevoegd?**
-   - De belangrijkste beperking is het systeemgeheugen. Voor het overige kunt u zoveel bestanden samenvoegen als nodig is, binnen de praktische grenzen.
+**Zijn er beperkingen aan het aantal PDF-bestanden dat kan worden samengevoegd?**  
+De belangrijkste beperking is het systeemgeheugen. Voor het overige kunt u zoveel bestanden samenvoegen als nodig is, binnen de praktische grenzen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

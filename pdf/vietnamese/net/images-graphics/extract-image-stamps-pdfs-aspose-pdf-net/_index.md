@@ -148,20 +148,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách trích xuất tem h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép thao tác PDF nâng cao trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép thao tác PDF nâng cao trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng Aspose.PDF trên Linux không?**
-   - Có, Aspose.PDF hỗ trợ .NET Core, khiến nó tương thích với môi trường Linux.
+**Tôi có thể sử dụng Aspose.PDF trên Linux không?**  
+Có, Aspose.PDF hỗ trợ .NET Core, khiến nó tương thích với môi trường Linux.
 
-3. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ và xử lý hàng loạt để quản lý việc sử dụng tài nguyên hiệu quả.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ và xử lý hàng loạt để quản lý việc sử dụng tài nguyên hiệu quả.
 
-4. **Có hỗ trợ trích xuất tem nhiều trang không?**
-   - Có, lặp lại trên mỗi trang bằng cách sử dụng `GetStamps` để trích xuất tem từ nhiều trang.
+**Có hỗ trợ trích xuất tem nhiều trang không?**  
+Có, lặp lại trên mỗi trang bằng cách sử dụng `GetStamps` để trích xuất tem từ nhiều trang.
 
-5. **Hình ảnh đã trích xuất có thể được lưu ở những định dạng nào?**
-   - Aspose.PDF hỗ trợ nhiều định dạng hình ảnh như JPEG, PNG và BMP.
+**Hình ảnh đã trích xuất có thể được lưu ở những định dạng nào?**  
+Aspose.PDF hỗ trợ nhiều định dạng hình ảnh như JPEG, PNG và BMP.
 
 ## Tài nguyên
 

@@ -119,18 +119,18 @@ Ready to take on more advanced PDF manipulations? Consider diving deeper into th
 
 ## FAQ Section
 
-1. **How do I ensure my extracted pages are high quality?**
+**How do I ensure my extracted pages are high quality?**
 
-2. **Can I extract multiple pages at once?**
-   - Yes, by adjusting the loop logic within your code snippet.
+**Can I extract multiple pages at once?**  
+Yes, by adjusting the loop logic within your code snippet.
 
-3. **Is there a limit on PDF file size for extraction?**
+**Is there a limit on PDF file size for extraction?**
 
-4. **How do I handle encrypted PDFs?**
-   - Use Aspose.PDF's decryption methods to access secured pages before extraction.
+**How do I handle encrypted PDFs?**  
+Use Aspose.PDF's decryption methods to access secured pages before extraction.
 
-5. **What if the page number exceeds document length?**
-   - Implement error handling to catch and manage index out-of-range exceptions gracefully.
+**What if the page number exceeds document length?**  
+Implement error handling to catch and manage index out-of-range exceptions gracefully.
 
 By understanding these aspects, you can further enhance your PDF manipulation capabilities with confidence.
 

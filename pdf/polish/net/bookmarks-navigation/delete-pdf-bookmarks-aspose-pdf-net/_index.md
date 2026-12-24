@@ -156,20 +156,20 @@ Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć ją w prawdziwy
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF programowo w języku C#.
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików PDF programowo w języku C#.
 
-2. **Czy mogę usunąć wiele zakładek jednocześnie?**
-   - API obsługuje usuwanie zakładek indywidualnie według tytułu. Rozważ iterację po tytułach, jeśli musisz usunąć kilka.
+**Czy mogę usunąć wiele zakładek jednocześnie?**  
+API obsługuje usuwanie zakładek indywidualnie według tytułu. Rozważ iterację po tytułach, jeśli musisz usunąć kilka.
 
-3. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, a później zdecydować się na licencję tymczasową lub pełną, zależnie od swoich potrzeb.
+**Czy korzystanie z Aspose.PDF jest bezpłatne?**  
+Możesz zacząć od bezpłatnego okresu próbnego, a później zdecydować się na licencję tymczasową lub pełną, zależnie od swoich potrzeb.
 
-4. **Jak radzić sobie z wyjątkami podczas usuwania zakładek?**
-   - Zaimplementuj bloki try-catch w operacjach PDF, aby sprawnie zarządzać błędami, na przykład problemami z dostępem do plików lub uszkodzonymi dokumentami.
+**Jak radzić sobie z wyjątkami podczas usuwania zakładek?**  
+Zaimplementuj bloki try-catch w operacjach PDF, aby sprawnie zarządzać błędami, na przykład problemami z dostępem do plików lub uszkodzonymi dokumentami.
 
-5. **Czy tę metodę można stosować w zastosowaniach komercyjnych?**
-   - Tak, ale do pełnego wykorzystania komercyjnego bez ograniczeń ewaluacyjnych potrzebna jest zakupiona licencja.
+**Czy tę metodę można stosować w zastosowaniach komercyjnych?**  
+Tak, ale do pełnego wykorzystania komercyjnego bez ograniczeń ewaluacyjnych potrzebna jest zakupiona licencja.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

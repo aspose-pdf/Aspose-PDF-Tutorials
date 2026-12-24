@@ -145,20 +145,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 
 ## Sekcja FAQ (H2)
 
-1. **Czy mogę konwertować wiele stron jednocześnie?**
-   - Tak, przejdź przez pętlę `pdfDocument.Pages` kolekcja umożliwiająca przetwarzanie wielu stron.
-   
-2. **Jak zmienić format wyjściowy?**
-   - Użyj różnych klas urządzeń, takich jak `JpegDevice`, `TiffDevice`itd., dla innych formatów.
+**Czy mogę konwertować wiele stron jednocześnie?**  
+Tak, przejdź przez pętlę `pdfDocument.Pages` kolekcja umożliwiająca przetwarzanie wielu stron.
 
-3. **Co zrobić, jeśli domyślna czcionka nie jest dostępna w moim systemie?**
-   - Upewnij się, że określona czcionka jest zainstalowana lub osadzona w Twojej aplikacji.
+**Jak zmienić format wyjściowy?**  
+Użyj różnych klas urządzeń, takich jak `JpegDevice`, `TiffDevice`itd., dla innych formatów.
 
-4. **Jak mogę zwiększyć szybkość konwersji?**
-   - Rozważnie zwiększaj ustawienia rozdzielczości i w miarę możliwości przetwarzaj dokumenty wsadowo.
+**Co zrobić, jeśli domyślna czcionka nie jest dostępna w moim systemie?**  
+Upewnij się, że określona czcionka jest zainstalowana lub osadzona w Twojej aplikacji.
 
-5. **Czy korzystanie z Aspose.PDF .NET jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do korzystania z pełnej funkcjonalności bez ograniczeń wymagana jest licencja.
+**Jak mogę zwiększyć szybkość konwersji?**  
+Rozważnie zwiększaj ustawienia rozdzielczości i w miarę możliwości przetwarzaj dokumenty wsadowo.
+
+**Czy korzystanie z Aspose.PDF .NET jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak do korzystania z pełnej funkcjonalności bez ograniczeń wymagana jest licencja.
 
 ## Zasoby
 

@@ -181,11 +181,21 @@ By following this guide, you've learned how to add FreeText annotations using As
 Ready to try it out? Implement these steps in your project today!
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET used for?** It's a powerful library for creating, editing, and manipulating PDF files programmatically.
-2. **Can I annotate all pages of a PDF document at once?** Yes, you can iterate through `pdfDocument.Pages` to add annotations to multiple pages.
-3. **How do I remove an annotation from a PDF?** Access the specific annotation via its index and use the `Annotations.Delete(index)` method.
-4. **Are there any limitations on text styles with FreeTextAnnotations?** You can customize font, size, and color but must adhere to supported formats by Aspose.PDF.
-5. **What if I encounter errors when saving the document?** Ensure all paths are correct and that you have write permissions for your output directory.
+
+**What is Aspose.PDF for .NET used for?**  
+It's a powerful library for creating, editing, and manipulating PDF files programmatically.
+
+**Can I annotate all pages of a PDF document at once?**  
+Yes, you can iterate through `pdfDocument.Pages` to add annotations to multiple pages.
+
+**How do I remove an annotation from a PDF?**  
+Access the specific annotation via its index and use the `Annotations.Delete(index)` method.
+
+**Are there any limitations on text styles with FreeTextAnnotations?**  
+You can customize font, size, and color but must adhere to supported formats by Aspose.PDF.
+
+**What if I encounter errors when saving the document?**  
+Ensure all paths are correct and that you have write permissions for your output directory.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

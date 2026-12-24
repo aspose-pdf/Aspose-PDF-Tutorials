@@ -92,16 +92,22 @@ Pracując z Aspose.PDF, pamiętaj o wydajności:
 ## Wniosek
 Przycinanie białej przestrzeni wokół stron w dokumentach PDF przy użyciu Aspose.PDF dla Java poprawia prezentację dokumentu. Ten przewodnik powinien pomóc Ci bezproblemowo skonfigurować i wdrożyć tę funkcję. Aby uzyskać dalsze informacje, rozważ eksperymentowanie z innymi funkcjami biblioteki Aspose.PDF lub zintegrowanie jej z większymi przepływami pracy obejmującymi przetwarzanie dokumentów.
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla Java?**
-   - Kompleksowa biblioteka do zarządzania plikami PDF w aplikacjach Java, oferująca funkcjonalności takie jak tworzenie, manipulowanie i konwersja.
-2. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Stosuj techniki oszczędzające pamięć i jeśli to konieczne, rozważ przetwarzanie dokumentów w częściach.
-3. **Czy mogę usunąć puste miejsca ze wszystkich stron jednocześnie?**
-   - Tak, powtórz `document.getPages()` kolekcja umożliwiająca zastosowanie logiki przycinania na wielu stronach.
-4. **Czy istnieją jakieś ograniczenia bezpłatnych wersji próbnych Aspose.PDF?**
-   - Bezpłatne wersje próbne są zazwyczaj ograniczone czasowo i mogą obejmować znak wodny na dokumentach.
-5. **Jak zakupić licencję na użytkowanie długoterminowe?**
-   - Odwiedź [Zakup Aspose](https://purchase.aspose.com/buy) stronę, na której znajdziesz opcje licencjonowania dostosowane do Twoich potrzeb.
+
+**Czym jest Aspose.PDF dla Java?**  
+Kompleksowa biblioteka do zarządzania plikami PDF w aplikacjach Java, oferująca funkcjonalności takie jak tworzenie, manipulowanie i konwersja.
+
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Stosuj techniki oszczędzające pamięć i jeśli to konieczne, rozważ przetwarzanie dokumentów w częściach.
+
+**Czy mogę usunąć puste miejsca ze wszystkich stron jednocześnie?**  
+Tak, powtórz `document.getPages()` kolekcja umożliwiająca zastosowanie logiki przycinania na wielu stronach.
+
+**Czy istnieją jakieś ograniczenia bezpłatnych wersji próbnych Aspose.PDF?**  
+Bezpłatne wersje próbne są zazwyczaj ograniczone czasowo i mogą obejmować znak wodny na dokumentach.
+
+**Jak zakupić licencję na użytkowanie długoterminowe?**  
+Odwiedź [Zakup Aspose](https://purchase.aspose.com/buy) stronę, na której znajdziesz opcje licencjonowania dostosowane do Twoich potrzeb.
+
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki dostępne są pod adresem [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **Pobierać**:Uzyskaj dostęp do najnowszych wydań za pośrednictwem [Pobieranie Aspose](https://releases.aspose.com/pdf/java/)

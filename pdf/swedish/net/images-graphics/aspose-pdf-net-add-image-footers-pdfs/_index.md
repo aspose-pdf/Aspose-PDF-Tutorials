@@ -139,20 +139,20 @@ Redo att börja förbättra dina PDF-filer? Testa det idag!
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   Aspose.PDF för .NET är ett bibliotek som låter utvecklare skapa, manipulera och konvertera PDF-dokument programmatiskt i C#.
+**Vad är Aspose.PDF för .NET?**  
+Aspose.PDF för .NET är ett bibliotek som låter utvecklare skapa, manipulera och konvertera PDF-dokument programmatiskt i C#.
 
-2. **Kan jag använda den här lösningen med andra bildformat?**
-   Ja, Aspose.PDF stöder olika bildformat, inklusive JPEG, PNG, BMP och GIF.
+**Kan jag använda den här lösningen med andra bildformat?**  
+Ja, Aspose.PDF stöder olika bildformat, inklusive JPEG, PNG, BMP och GIF.
 
-3. **Hur hanterar jag stora PDF-filer?**
-   Bearbeta dokumentet i bitar eller använd minneseffektiva metoder för att hantera stora filer utan att överbelasta systemresurserna.
+**Hur hanterar jag stora PDF-filer?**  
+Bearbeta dokumentet i bitar eller använd minneseffektiva metoder för att hantera stora filer utan att överbelasta systemresurserna.
 
-4. **Är det möjligt att lägga till sidfot bara på specifika sidor?**
-   Ja, du kan ange specifika sidnummer när du lägger till sidfoten med hjälp av ytterligare parametrar.
+**Är det möjligt att lägga till sidfot bara på specifika sidor?**  
+Ja, du kan ange specifika sidnummer när du lägger till sidfoten med hjälp av ytterligare parametrar.
 
-5. **Var kan jag hitta mer dokumentation om Aspose.PDF för .NET?**
-   Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
+**Var kan jag hitta mer dokumentation om Aspose.PDF för .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omfattande guider och API-referenser.
 
 ## Resurser
 

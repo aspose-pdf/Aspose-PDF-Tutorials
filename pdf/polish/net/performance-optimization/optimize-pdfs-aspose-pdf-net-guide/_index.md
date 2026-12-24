@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 Optymalizacja plików PDF za pomocą Aspose.PDF dla .NET to prosty proces, który znacznie zwiększa wydajność sieci. Postępując zgodnie z tym przewodnikiem, możesz mieć pewność, że Twoje pliki PDF będą lekkie i szybko się ładują na wszystkich platformach. Aby lepiej poznać możliwości Aspose.PDF, rozważ zanurzenie się w jego obszernej dokumentacji lub poeksperymentowanie z innymi funkcjami.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF?**
-   Aspose.PDF to zaawansowana biblioteka do tworzenia, edytowania i manipulowania plikami PDF w aplikacjach .NET.
-2. **Czy mogę używać Aspose.PDF w środowisku Windows i Linux?**
-   Tak, Aspose.PDF obsługuje tworzenie aplikacji międzyplatformowych z wykorzystaniem platformy .NET Core.
-3. **Ile kosztuje licencja?**
-   Ceny różnią się w zależności od potrzeb użytkowania; sprawdź [Strona zakupu Aspose](https://purchase.aspose.com/buy) Więcej szczegółów.
-4. **Czy istnieje sposób na przetestowanie Aspose.PDF przed zakupem?**
-   Dostępny jest 30-dniowy bezpłatny okres próbny, umożliwiający dostęp do wszystkich funkcji w okresie ewaluacji.
-5. **Czy mogę zintegrować Aspose.PDF z usługami w chmurze?**
-   Tak, Aspose oferuje interfejsy API, które płynnie współpracują z różnymi platformami chmurowymi, umożliwiając udoskonalone zarządzanie dokumentami.
+
+**Czym jest Aspose.PDF?**  
+Aspose.PDF to zaawansowana biblioteka do tworzenia, edytowania i manipulowania plikami PDF w aplikacjach .NET.
+
+**Czy mogę używać Aspose.PDF w środowisku Windows i Linux?**  
+Tak, Aspose.PDF obsługuje tworzenie aplikacji międzyplatformowych z wykorzystaniem platformy .NET Core.
+
+**Ile kosztuje licencja?**  
+Ceny różnią się w zależności od potrzeb użytkowania; sprawdź [Strona zakupu Aspose](https://purchase.aspose.com/buy) Więcej szczegółów.
+
+**Czy istnieje sposób na przetestowanie Aspose.PDF przed zakupem?**  
+Dostępny jest 30-dniowy bezpłatny okres próbny, umożliwiający dostęp do wszystkich funkcji w okresie ewaluacji.
+
+**Czy mogę zintegrować Aspose.PDF z usługami w chmurze?**  
+Tak, Aspose oferuje interfejsy API, które płynnie współpracują z różnymi platformami chmurowymi, umożliwiając udoskonalone zarządzanie dokumentami.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

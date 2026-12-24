@@ -141,16 +141,20 @@ Genom att följa den här guiden har du lärt dig hur du signerar PDF-filer digi
 
 ## FAQ-sektion
 
-1. **Vad är PKCS#1?**
-   - En kryptografisk standard för säker signaturskapande.
-2. **Hur får jag en gratis provversion av Aspose.PDF?**
-   - Besök [Gratis provperiod](https://releases.aspose.com/pdf/net/) sida på deras webbplats.
-3. **Kan jag signera flera sidor samtidigt?**
-   - Ja, du kan ange olika signaturuppgifter för varje sida.
-4. **Vad händer om min digitala signatur inte visas korrekt?**
-   - Kontrollera dina rektangelinställningar och bildbanor.
-5. **Hur säker är Aspose.PDFs signeringsprocess?**
-   - Den använder branschstandardiserade krypteringsmetoder som garanterar robust säkerhet.
+**Vad är PKCS#1?**  
+En kryptografisk standard för säker signaturskapande.
+
+**Hur får jag en gratis provversion av Aspose.PDF?**  
+Besök [Gratis provperiod](https://releases.aspose.com/pdf/net/) sida på deras webbplats.
+
+**Kan jag signera flera sidor samtidigt?**  
+Ja, du kan ange olika signaturuppgifter för varje sida.
+
+**Vad händer om min digitala signatur inte visas korrekt?**  
+Kontrollera dina rektangelinställningar och bildbanor.
+
+**Hur säker är Aspose.PDFs signeringsprocess?**  
+Den använder branschstandardiserade krypteringsmetoder som garanterar robust säkerhet.
 
 ## Resurser
 

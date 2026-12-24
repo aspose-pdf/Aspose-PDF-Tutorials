@@ -141,16 +141,21 @@ Vous savez maintenant comment ajouter différents en-têtes dans vos PDF avec As
 - Explorez les possibilités d’intégration avec d’autres systèmes pour le traitement automatisé des PDF.
 
 ## Section FAQ
-1. **À quoi sert Aspose.PDF ?**
-   - Aspose.PDF permet aux développeurs de créer, modifier et manipuler des documents PDF par programmation.
-2. **Comment installer Aspose.PDF ?**
-   - Utilisez le gestionnaire de packages NuGet ou des outils de ligne de commande tels que .NET CLI comme décrit ci-dessus.
-3. **Puis-je utiliser Aspose.PDF gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour évaluer ses fonctionnalités.
-4. **Quels sont les principaux avantages de l’utilisation de tampons de texte dans les fichiers PDF ?**
-   - Ils permettent une personnalisation et une image de marque cohérente sur différentes pages ou sections des documents.
-5. **Comment gérer les erreurs lors du traitement PDF avec Aspose.PDF ?**
-   - Utilisez des techniques de gestion des exceptions pour capturer et résoudre tous les problèmes qui surviennent pendant l’exécution.
+
+**À quoi sert Aspose.PDF ?**  
+Aspose.PDF permet aux développeurs de créer, modifier et manipuler des documents PDF par programmation.
+
+**Comment installer Aspose.PDF ?**  
+Utilisez le gestionnaire de packages NuGet ou des outils de ligne de commande tels que .NET CLI comme décrit ci-dessus.
+
+**Puis-je utiliser Aspose.PDF gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit pour évaluer ses fonctionnalités.
+
+**Quels sont les principaux avantages de l’utilisation de tampons de texte dans les fichiers PDF ?**  
+Ils permettent une personnalisation et une image de marque cohérente sur différentes pages ou sections des documents.
+
+**Comment gérer les erreurs lors du traitement PDF avec Aspose.PDF ?**  
+Utilisez des techniques de gestion des exceptions pour capturer et résoudre tous les problèmes qui surviennent pendant l’exécution.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

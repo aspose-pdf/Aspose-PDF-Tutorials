@@ -125,16 +125,21 @@ You've now learned how to replace images in a PDF using Aspose.PDF for .NET. Thi
 Ready to take it to the next level? Try implementing these techniques in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.PDF for .NET used for?**
-   - It’s a comprehensive library for creating and manipulating PDF files programmatically.
-2. **Can I replace images on any page of my PDF?**
-   - Yes, you can replace images on any specified page using the correct index.
-3. **How do I handle multiple image replacements in one document?**
-   - Iterate through each page’s resources and apply replacements as needed.
-4. **What happens if the replacement image is larger than the original?**
-   - The library handles scaling, but you may need to adjust layout settings for optimal results.
-5. **Are there any limitations to image formats I can use with Aspose.PDF?**
-   - Supported formats include JPEG, PNG, BMP, and GIF among others.
+
+**What is Aspose.PDF for .NET used for?**  
+It’s a comprehensive library for creating and manipulating PDF files programmatically.
+
+**Can I replace images on any page of my PDF?**  
+Yes, you can replace images on any specified page using the correct index.
+
+**How do I handle multiple image replacements in one document?**  
+Iterate through each page’s resources and apply replacements as needed.
+
+**What happens if the replacement image is larger than the original?**  
+The library handles scaling, but you may need to adjust layout settings for optimal results.
+
+**Are there any limitations to image formats I can use with Aspose.PDF?**  
+Supported formats include JPEG, PNG, BMP, and GIF among others.
 
 ## Resources
 - **Documentation:** [Aspose.PDF .NET Docs](https://reference.aspose.com/pdf/net/)

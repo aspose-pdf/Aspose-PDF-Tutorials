@@ -137,16 +137,21 @@ Selamat! Anda telah mempelajari cara mengekspor data dari formulir PDF ke XML me
 Siap menerapkan solusi ini? Cobalah di proyek Anda berikutnya dan lihat bagaimana solusi ini mengubah proses penanganan data Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF?**
-   - Pustaka lengkap untuk .NET yang memungkinkan pengembang membuat, memanipulasi, dan mengonversi file PDF secara terprogram.
-2. **Bisakah saya mengekspor data non-formulir dari PDF menggunakan Aspose.PDF?**
-   - Ya, tetapi Anda memerlukan metode seperti `PdfExtractor` atau teknik penguraian khusus untuk konten yang tidak diformat.
-3. **Apakah Aspose.PDF .NET kompatibel dengan semua versi .NET Framework?**
-   - Meskipun mendukung banyak versi, selalu periksa detail kompatibilitas terbaru di [Situs web Aspose](https://reference.aspose.com/pdf/net/).
-4. **Apa saja masalah umum saat mengekspor data PDF ke XML?**
-   - Masalah umum meliputi jalur file yang salah, kurangnya izin menulis, dan PDF yang tidak diformat yang tidak berisi bidang yang dapat diekstraksi.
-5. **Bagaimana saya dapat menangani berkas PDF besar secara efisien dengan Aspose.PDF?**
-   - Pertimbangkan pemrosesan dalam potongan atau gunakan metode asinkron jika tersedia, dan selalu kelola sumber daya dengan membuang objek dengan benar.
+
+**Apa itu Aspose.PDF?**  
+Pustaka lengkap untuk .NET yang memungkinkan pengembang membuat, memanipulasi, dan mengonversi file PDF secara terprogram.
+
+**Bisakah saya mengekspor data non-formulir dari PDF menggunakan Aspose.PDF?**  
+Ya, tetapi Anda memerlukan metode seperti `PdfExtractor` atau teknik penguraian khusus untuk konten yang tidak diformat.
+
+**Apakah Aspose.PDF .NET kompatibel dengan semua versi .NET Framework?**  
+Meskipun mendukung banyak versi, selalu periksa detail kompatibilitas terbaru di [Situs web Aspose](https://reference.aspose.com/pdf/net/).
+
+**Apa saja masalah umum saat mengekspor data PDF ke XML?**  
+Masalah umum meliputi jalur file yang salah, kurangnya izin menulis, dan PDF yang tidak diformat yang tidak berisi bidang yang dapat diekstraksi.
+
+**Bagaimana saya dapat menangani berkas PDF besar secara efisien dengan Aspose.PDF?**  
+Pertimbangkan pemrosesan dalam potongan atau gunakan metode asinkron jika tersedia, dan selalu kelola sumber daya dengan membuang objek dengan benar.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -147,16 +147,20 @@ In this tutorial, you've learned how to add a text stamp to PDF files using Aspo
 
 ## FAQ Section
 
-1. **What are the system requirements for using Aspose.PDF?**
-   - .NET Framework 4.0+ or .NET Core/.NET 5+ is required.
-2. **Can I add images instead of text as a stamp?**
-   - Yes, you can use `stamp.BindImage` to set an image stamp.
-3. **How do I remove a stamp from a PDF?**
-   - Aspose.PDF does not directly support removing stamps; consider reprocessing the document without adding the unwanted stamp.
-4. **Is there any limitation on file size when using Aspose.PDF for .NET?**
-   - While generally robust, performance may vary with very large files.
-5. **Where can I find more detailed documentation?**
-   - Visit [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/).
+**What are the system requirements for using Aspose.PDF?**  
+.NET Framework 4.0+ or .NET Core/.NET 5+ is required.
+
+**Can I add images instead of text as a stamp?**  
+Yes, you can use `stamp.BindImage` to set an image stamp.
+
+**How do I remove a stamp from a PDF?**  
+Aspose.PDF does not directly support removing stamps; consider reprocessing the document without adding the unwanted stamp.
+
+**Is there any limitation on file size when using Aspose.PDF for .NET?**  
+While generally robust, performance may vary with very large files.
+
+**Where can I find more detailed documentation?**  
+Visit [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/).
 
 ## Resources
 - **Documentation**: [Aspose PDF for .NET Docs](https://reference.aspose.com/pdf/net/)

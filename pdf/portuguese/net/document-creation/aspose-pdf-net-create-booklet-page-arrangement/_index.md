@@ -153,20 +153,20 @@ Para explorar mais os recursos do Aspose.PDF, considere explorar recursos mais a
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.PDF gratuitamente?**
-   - Sim, você pode começar com um teste gratuito para testar seus recursos.
+**Posso usar o Aspose.PDF gratuitamente?**  
+Sim, você pode começar com um teste gratuito para testar seus recursos.
 
-2. **É possível reorganizar páginas em massa?**
-   - Com certeza! O `MakeBooklet` O método manipula múltiplos conjuntos de páginas de forma eficiente.
+**É possível reorganizar páginas em massa?**  
+Com certeza! O `MakeBooklet` O método manipula múltiplos conjuntos de páginas de forma eficiente.
 
-3. **Quais formatos de arquivo o Aspose.PDF suporta?**
-   - Além de PDF, ele suporta formatos como DOCX e XLSX para fins de conversão.
+**Quais formatos de arquivo o Aspose.PDF suporta?**  
+Além de PDF, ele suporta formatos como DOCX e XLSX para fins de conversão.
 
-4. **Como lidar com arquivos PDF grandes com o Aspose.PDF?**
-   - Otimize o uso da memória processando em partes menores, se necessário.
+**Como lidar com arquivos PDF grandes com o Aspose.PDF?**  
+Otimize o uso da memória processando em partes menores, se necessário.
 
-5. **Posso personalizar a aparência das páginas?**
-   - Sim, você pode aplicar várias opções de formatação usando a extensa API do Aspose.PDF.
+**Posso personalizar a aparência das páginas?**  
+Sim, você pode aplicar várias opções de formatação usando a extensa API do Aspose.PDF.
 
 ## Recursos
 

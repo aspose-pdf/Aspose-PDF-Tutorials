@@ -118,16 +118,21 @@ Bây giờ bạn đã biết cách chuyển đổi tệp XPS sang PDF bằng Asp
 Sẵn sàng bắt đầu chưa? Hãy thử chuyển đổi các loại tài liệu khác nhau và xem Aspose.PDF có thể cải thiện dự án của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích chính của việc sử dụng Aspose.PDF cho .NET là gì?**
-   - Nó cung cấp một thư viện mạnh mẽ, dễ sử dụng cho nhiều mục đích chuyển đổi tệp khác nhau, bao gồm cả chuyển đổi XPS sang PDF.
-2. **Tôi có thể chuyển đổi các tệp XPS lớn bằng Aspose.PDF không?**
-   - Có, Aspose.PDF xử lý hiệu quả việc chuyển đổi tài liệu lớn mà không làm giảm hiệu suất đáng kể.
-3. **Có giới hạn nào về số lần chuyển đổi mà tôi có thể thực hiện khi dùng thử miễn phí không?**
-   - Bản dùng thử miễn phí có một số hạn chế; hãy cân nhắc mua giấy phép tạm thời hoặc giấy phép đầy đủ để sử dụng rộng rãi.
-4. **Một số vấn đề thường gặp trong quá trình chuyển đổi là gì và cách giải quyết chúng?**
-   - Lỗi đường dẫn, quyền không đủ hoặc định dạng tệp không đúng. Đảm bảo đường dẫn chính xác và có thể truy cập được.
-5. **Làm thế nào để tích hợp Aspose.PDF vào các ứng dụng .NET hiện có?**
-   - Thực hiện theo các bước cài đặt được đề cập ở trên và sử dụng API như được trình bày trong hướng dẫn này.
+
+**Lợi ích chính của việc sử dụng Aspose.PDF cho .NET là gì?**  
+Nó cung cấp một thư viện mạnh mẽ, dễ sử dụng cho nhiều mục đích chuyển đổi tệp khác nhau, bao gồm cả chuyển đổi XPS sang PDF.
+
+**Tôi có thể chuyển đổi các tệp XPS lớn bằng Aspose.PDF không?**  
+Có, Aspose.PDF xử lý hiệu quả việc chuyển đổi tài liệu lớn mà không làm giảm hiệu suất đáng kể.
+
+**Có giới hạn nào về số lần chuyển đổi mà tôi có thể thực hiện khi dùng thử miễn phí không?**  
+Bản dùng thử miễn phí có một số hạn chế; hãy cân nhắc mua giấy phép tạm thời hoặc giấy phép đầy đủ để sử dụng rộng rãi.
+
+**Một số vấn đề thường gặp trong quá trình chuyển đổi là gì và cách giải quyết chúng?**  
+Lỗi đường dẫn, quyền không đủ hoặc định dạng tệp không đúng. Đảm bảo đường dẫn chính xác và có thể truy cập được.
+
+**Làm thế nào để tích hợp Aspose.PDF vào các ứng dụng .NET hiện có?**  
+Thực hiện theo các bước cài đặt được đề cập ở trên và sử dụng API như được trình bày trong hướng dẫn này.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

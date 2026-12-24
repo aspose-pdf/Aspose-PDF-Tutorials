@@ -179,16 +179,20 @@ Försök att implementera dessa tekniker i dina projekt idag och se vilken skill
 
 ## FAQ-sektion
 
-1. **Hur lägger jag till flera bilder i en flytande ruta?**
-   - Du kan lägga till flera `Image` objekt till styckesamlingen i en `FloatingBox`.
-2. **Kan jag anpassa teckensnittsstilar i textfragment?**
-   - Ja, använd metoder som `setFont()` och `setFontStyle()` på `TextState` objekt.
-3. **Vilka är bästa praxis för Aspose.PDF .NET-prestanda?**
-   - Hantera resurser noggrant och överväg asynkron bearbetning där det är tillämpligt.
-4. **Är det möjligt att generera PDF-filer i bulk med Aspose.PDF?**
-   - Ja, du kan automatisera skapandeprocessen med hjälp av loopar eller batchprocesser.
-5. **Hur felsöker jag vanliga problem med Aspose.PDF?**
-   - Se [Aspose supportforum](https://forum.aspose.com/c/pdf/10) och dokumentation för vägledning.
+**Hur lägger jag till flera bilder i en flytande ruta?**  
+Du kan lägga till flera `Image` objekt till styckesamlingen i en `FloatingBox`.
+
+**Kan jag anpassa teckensnittsstilar i textfragment?**  
+Ja, använd metoder som `setFont()` och `setFontStyle()` på `TextState` objekt.
+
+**Vilka är bästa praxis för Aspose.PDF .NET-prestanda?**  
+Hantera resurser noggrant och överväg asynkron bearbetning där det är tillämpligt.
+
+**Är det möjligt att generera PDF-filer i bulk med Aspose.PDF?**  
+Ja, du kan automatisera skapandeprocessen med hjälp av loopar eller batchprocesser.
+
+**Hur felsöker jag vanliga problem med Aspose.PDF?**  
+Se [Aspose supportforum](https://forum.aspose.com/c/pdf/10) och dokumentation för vägledning.
 
 ## Nyckelordsrekommendationer
 - "Skapa PDF-filer i .NET"

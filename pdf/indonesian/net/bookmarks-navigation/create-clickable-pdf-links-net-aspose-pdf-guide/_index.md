@@ -160,20 +160,20 @@ Dalam panduan ini, Anda telah mempelajari cara menyempurnakan dokumen PDF Anda d
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan NuGet Package Manager, CLI, atau unduh langsung dari [Halaman Unduhan Aspose](https://releases.aspose.com/pdf/net/).
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan NuGet Package Manager, CLI, atau unduh langsung dari [Halaman Unduhan Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **Bisakah saya menambahkan tautan ke URL eksternal menggunakan Aspose.PDF?**
-   - Ya, konfigurasikan `LaunchAction` dengan URL, bukan jalur dokumen.
+**Bisakah saya menambahkan tautan ke URL eksternal menggunakan Aspose.PDF?**  
+Ya, konfigurasikan `LaunchAction` dengan URL, bukan jalur dokumen.
 
-3. **Bagaimana jika tautan saya tidak dapat diklik di penampil PDF?**
-   - Pastikan penampil Anda mendukung fitur interaktif dan anotasi dikonfigurasi dengan benar.
+**Bagaimana jika tautan saya tidak dapat diklik di penampil PDF?**  
+Pastikan penampil Anda mendukung fitur interaktif dan anotasi dikonfigurasi dengan benar.
 
-4. **Apakah ada batasan berapa banyak tautan yang dapat saya tambahkan ke PDF?**
-   - Kinerja dapat bervariasi berdasarkan sumber daya sistem; uji dengan sejumlah besar tautan sesuai kebutuhan.
+**Apakah ada batasan berapa banyak tautan yang dapat saya tambahkan ke PDF?**  
+Kinerja dapat bervariasi berdasarkan sumber daya sistem; uji dengan sejumlah besar tautan sesuai kebutuhan.
 
-5. **Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**
-   - Ikuti langkah-langkah di bagian "Perolehan Lisensi" untuk lisensi sementara atau penuh.
+**Bagaimana cara saya menangani perizinan untuk Aspose.PDF?**  
+Ikuti langkah-langkah di bagian "Perolehan Lisensi" untuk lisensi sementara atau penuh.
 
 ## Sumber daya
 

@@ -148,20 +148,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie ładować, modyfikowa�
 Gotowy, aby wykorzystać te umiejętności w praktyce? Wdróż to rozwiązanie już dziś i poznaj moc zautomatyzowanej manipulacji PDF!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Solidna biblioteka do tworzenia, edytowania i konwertowania plików PDF w aplikacjach .NET.
 
-2. **Jak radzić sobie ze znakami specjalnymi, np. tekstem arabskim, w plikach PDF?**
-   - Upewnij się, że Twoja aplikacja korzysta ze standardu Unicode, aby obsługiwać szeroką gamę skryptów, w tym arabski.
+**Czym jest Aspose.PDF dla .NET?**  
+Solidna biblioteka do tworzenia, edytowania i konwertowania plików PDF w aplikacjach .NET.
 
-3. **Czy Aspose.PDF pozwala modyfikować obrazy w dokumencie PDF?**
-   - Tak, oprócz pól formularzy oferuje również metody manipulacji obrazami.
+**Jak radzić sobie ze znakami specjalnymi, np. tekstem arabskim, w plikach PDF?**  
+Upewnij się, że Twoja aplikacja korzysta ze standardu Unicode, aby obsługiwać szeroką gamę skryptów, w tym arabski.
 
-4. **Czy można scalić wiele plików PDF za pomocą Aspose.PDF?**
-   - Zdecydowanie, Aspose.PDF oferuje wydajne narzędzia do płynnego łączenia dokumentów.
+**Czy Aspose.PDF pozwala modyfikować obrazy w dokumencie PDF?**  
+Tak, oprócz pól formularzy oferuje również metody manipulacji obrazami.
 
-5. **Jakie platformy obsługuje Aspose.PDF?**
-   - Obsługuje aplikacje .NET Framework i .NET Core w środowiskach Windows, Linux i macOS.
+**Czy można scalić wiele plików PDF za pomocą Aspose.PDF?**  
+Zdecydowanie, Aspose.PDF oferuje wydajne narzędzia do płynnego łączenia dokumentów.
+
+**Jakie platformy obsługuje Aspose.PDF?**  
+Obsługuje aplikacje .NET Framework i .NET Core w środowiskach Windows, Linux i macOS.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

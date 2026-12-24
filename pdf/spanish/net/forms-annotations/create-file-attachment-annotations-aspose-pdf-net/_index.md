@@ -133,16 +133,21 @@ Ahora puede agregar anotaciones a archivos adjuntos en archivos PDF con Aspose.P
 Para seguir explorando, considere integrar esta solución con otros sistemas o experimentar con tipos de anotaciones adicionales que ofrece Aspose.PDF. Visite el sitio web. [Documentación de Aspose](https://reference.aspose.com/pdf/net/) Para más información.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito de las anotaciones de archivos adjuntos en archivos PDF?**
-   - Permiten incrustar archivos complementarios directamente dentro de un documento, mejorando la usabilidad y el contexto.
-2. **¿Cómo puedo personalizar el icono utilizado para adjuntar archivos?**
-   - Especifique un tipo de icono al llamar `CreateFileAttachment`Las opciones incluyen "Clip" entre otras.
-3. **¿Puedo adjuntar varios archivos a una sola página PDF?**
-   - Sí, repitiendo el proceso de creación de anotaciones con diferentes parámetros.
-4. **¿Cuáles son algunos problemas comunes al utilizar Aspose.PDF para .NET?**
-   - Las rutas de archivos incorrectas y las versiones de biblioteca incompatibles pueden provocar errores.
-5. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**
-   - Tenga en cuenta las prácticas de gestión de memoria y optimice su código para manejar archivos grandes sin problemas.
+
+**¿Cuál es el propósito de las anotaciones de archivos adjuntos en archivos PDF?**  
+Permiten incrustar archivos complementarios directamente dentro de un documento, mejorando la usabilidad y el contexto.
+
+**¿Cómo puedo personalizar el icono utilizado para adjuntar archivos?**  
+Especifique un tipo de icono al llamar `CreateFileAttachment`Las opciones incluyen "Clip" entre otras.
+
+**¿Puedo adjuntar varios archivos a una sola página PDF?**  
+Sí, repitiendo el proceso de creación de anotaciones con diferentes parámetros.
+
+**¿Cuáles son algunos problemas comunes al utilizar Aspose.PDF para .NET?**  
+Las rutas de archivos incorrectas y las versiones de biblioteca incompatibles pueden provocar errores.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**  
+Tenga en cuenta las prácticas de gestión de memoria y optimice su código para manejar archivos grandes sin problemas.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/pdf/net/)

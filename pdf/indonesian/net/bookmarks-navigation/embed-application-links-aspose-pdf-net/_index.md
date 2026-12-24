@@ -135,16 +135,20 @@ Untuk panduan atau bantuan lebih rinci, kunjungi [Forum Dukungan Aspose](https:/
 
 ## Bagian FAQ
 
-1. **Bisakah saya menyematkan tautan aplikasi dalam PDF tanpa menggunakan C#?**
-   - Ya, Aspose.PDF juga tersedia untuk Java dan Python.
-2. **Apa saja batasan penyematan tautan aplikasi dengan Aspose.PDF?**
-   - Pastikan file atau aplikasi target dapat diakses di tempat PDF akan digunakan.
-3. **Bagaimana cara memecahkan masalah tautan yang tidak berfungsi?**
-   - Periksa jalur berkas, aksesibilitas, dan pastikan koordinat persegi panjang dipetakan ke area halaman yang terlihat.
-4. **Mungkinkah membuat tautan yang membuka URL dan bukan berkas lokal?**
-   - Ya, gunakan metode seperti `CreateWebLink` untuk halaman web.
-5. **Bisakah saya menyesuaikan tampilan tautan aplikasi dalam PDF?**
-   - Sesuaikan dengan memodifikasi properti persegi panjang atau menggunakan anotasi.
+**Bisakah saya menyematkan tautan aplikasi dalam PDF tanpa menggunakan C#?**  
+Ya, Aspose.PDF juga tersedia untuk Java dan Python.
+
+**Apa saja batasan penyematan tautan aplikasi dengan Aspose.PDF?**  
+Pastikan file atau aplikasi target dapat diakses di tempat PDF akan digunakan.
+
+**Bagaimana cara memecahkan masalah tautan yang tidak berfungsi?**  
+Periksa jalur berkas, aksesibilitas, dan pastikan koordinat persegi panjang dipetakan ke area halaman yang terlihat.
+
+**Mungkinkah membuat tautan yang membuka URL dan bukan berkas lokal?**  
+Ya, gunakan metode seperti `CreateWebLink` untuk halaman web.
+
+**Bisakah saya menyesuaikan tampilan tautan aplikasi dalam PDF?**  
+Sesuaikan dengan memodifikasi properti persegi panjang atau menggunakan anotasi.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan dan referensi API di [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).

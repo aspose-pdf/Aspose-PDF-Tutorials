@@ -143,20 +143,20 @@ A medida que continúe explorando las capacidades de Aspose.PDF, considere integ
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una fuente Tipo 1?**
-   - Una fuente Tipo 1 es un formato de fuente escalable desarrollado por Adobe y utilizado ampliamente para composición tipográfica y preparación de documentos a nivel profesional.
+**¿Qué es una fuente Tipo 1?**  
+Una fuente Tipo 1 es un formato de fuente escalable desarrollado por Adobe y utilizado ampliamente para composición tipográfica y preparación de documentos a nivel profesional.
 
-2. **¿Por qué debería incrustar fuentes en mis archivos PDF?**
-   - La incorporación de fuentes garantiza que sus documentos se muestren de manera uniforme en todos los dispositivos, manteniendo su apariencia deseada.
+**¿Por qué debería incrustar fuentes en mis archivos PDF?**  
+La incorporación de fuentes garantiza que sus documentos se muestren de manera uniforme en todos los dispositivos, manteniendo su apariencia deseada.
 
-3. **¿Puedo utilizar Aspose.PDF sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar sus características antes de decidirte por una compra o una licencia temporal.
+**¿Puedo utilizar Aspose.PDF sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para explorar sus características antes de decidirte por una compra o una licencia temporal.
 
-4. **¿Qué debo hacer si mis fuentes no se incrustan correctamente?**
-   - Verifique los archivos de fuentes faltantes y asegúrese de que las rutas de sus documentos sean correctas.
+**¿Qué debo hacer si mis fuentes no se incrustan correctamente?**  
+Verifique los archivos de fuentes faltantes y asegúrese de que las rutas de sus documentos sean correctas.
 
-5. **¿Cómo afecta la incrustación de fuentes al tamaño del PDF?**
-   - Si bien la incorporación de fuentes puede aumentar el tamaño del archivo, garantiza la coherencia y la confiabilidad en la forma en que se visualiza el documento.
+**¿Cómo afecta la incrustación de fuentes al tamaño del PDF?**  
+Si bien la incorporación de fuentes puede aumentar el tamaño del archivo, garantiza la coherencia y la confiabilidad en la forma en que se visualiza el documento.
 
 ## Recursos
 

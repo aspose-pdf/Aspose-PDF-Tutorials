@@ -149,20 +149,21 @@ You've now learned how to add a text stamp to a PDF using Aspose.PDF for .NET, c
 - Explore more advanced features offered by Aspose.PDF.
 
 ## FAQ Section (H2)
-1. **How do I add multiple stamps to a PDF?** 
-   You can create additional `TextStamp` objects and use the `AddStamp()` method on different pages or sections of your document.
 
-2. **Can I change the rotation angle of the stamp?**
-   Yes, use the `Rotate` property to set any desired angle using predefined constants like `Rotation.on90`.
+**How do I add multiple stamps to a PDF?**  
+You can create additional `TextStamp` objects and use the `AddStamp()` method on different pages or sections of your document.
 
-3. **Is it possible to add text stamps in languages other than English?**
-   Absolutely! Aspose.PDF supports a wide range of fonts for different scripts and languages.
+**Can I change the rotation angle of the stamp?**  
+Yes, use the `Rotate` property to set any desired angle using predefined constants like `Rotation.on90`.
 
-4. **What if I want to add an image stamp instead?**
-   You can use the `ImageStamp` class for adding images as stamps, which offers similar customization options.
+**Is it possible to add text stamps in languages other than English?**  
+Absolutely! Aspose.PDF supports a wide range of fonts for different scripts and languages.
 
-5. **How do I handle errors when saving a PDF?**
-   Use try-catch blocks around your save operations and check the exception details for troubleshooting.
+**What if I want to add an image stamp instead?**  
+You can use the `ImageStamp` class for adding images as stamps, which offers similar customization options.
+
+**How do I handle errors when saving a PDF?**  
+Use try-catch blocks around your save operations and check the exception details for troubleshooting.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

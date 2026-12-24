@@ -182,17 +182,17 @@ for (TextFragment textFragment : (Iterable<TextFragment>) textFragmentCollection
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.PDF for Java？**  
-   Aspose.PDF for Java 是一个库，允许开发人员以编程方式创建、修改和提取 PDF 文档中的信息。
+**什么是 Aspose.PDF for Java？**  
+Aspose.PDF for Java 是一个库，允许开发人员以编程方式创建、修改和提取 PDF 文档中的信息。
 
-2. **如何在我的项目中设置 Aspose.PDF？**  
-   将其作为 Maven 或 Gradle 依赖项包含在内，并确保在需要时拥有适当的许可证。
+**如何在我的项目中设置 Aspose.PDF？**  
+将其作为 Maven 或 Gradle 依赖项包含在内，并确保在需要时拥有适当的许可证。
 
-3. **我可以将 Aspose.PDF 用于商业项目吗？**  
-   是的，但请确保获得适当的许可 [Aspose](https://purchase。aspose.com/buy).
+**我可以将 Aspose.PDF 用于商业项目吗？**  
+是的，但请确保获得适当的许可 [Aspose](https://purchase。aspose.com/buy).
 
-4. **从 PDF 中提取文本时有哪些常见问题？**  
-   常见问题包括文件路径不正确和缺少依赖项。
+**从 PDF 中提取文本时有哪些常见问题？**  
+常见问题包括文件路径不正确和缺少依赖项。
 
-5. **如何提高我的 PDF 处理应用程序的性能？**  
-   优化内存使用，批量处理，并在适用的情况下考虑异步操作。
+**如何提高我的 PDF 处理应用程序的性能？**  
+优化内存使用，批量处理，并在适用的情况下考虑异步操作。

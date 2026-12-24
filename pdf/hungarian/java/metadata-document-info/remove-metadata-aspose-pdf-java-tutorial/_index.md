@@ -109,16 +109,21 @@ Ebben az oktatóanyagban megtanultad, hogyan távolíthatsz el bizonyos metaadat
 **Következő lépések:** Próbáld ki ezt a megoldást egy mintaprojektben megvalósítani a megértésed elmélyítése érdekében. Kísérletezz más metaadat-mezőkkel, és figyeld meg, hogyan befolyásolják a dokumentumod szerkezetét és méretét.
 
 ## GYIK szekció
-1. **Eltávolíthatom az összes metaadatot egy PDF-ből?**
-   - Igen, végigmehetsz az összes bejegyzésen a következő használatával: `doc.getMetadata().itemNames()` és mindegyiket eltávolíthatja a `removeItemByKey`.
-2. **Ingyenesen használható az Aspose.PDF Java-hoz?**
-   - Ingyenes próbaverziót tölthet le értékelési célból. A teljes funkcionalitáshoz éles környezetben vásárlás szükséges.
-3. **Hogyan ellenőrizhetem a metaadatok eltávolítását?**
-   - Használjon PDF-olvasókat, például az Adobe Acrobatot vagy online eszközöket a dokumentum tulajdonságainak ellenőrzéséhez, és győződjön meg arról, hogy a megadott bejegyzések már nem szerepelnek.
-4. **Mi van, ha a könyvtár verziója megváltozik?**
-   - Mindig tekintse meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) a verziókompatibilitással és az új funkciókkal kapcsolatos legfrissebb frissítésekért.
-5. **Használhatom az Aspose.PDF-et más programozási nyelvekkel?**
-   - Igen, az Aspose különféle platformokhoz biztosít könyvtárakat, beleértve a .NET-et, a C++-t, az Androidot és egyebeket. Ellenőrizze a következőt: [hivatalos oldal](https://products.aspose.com/pdf) a részletekért.
+
+**Eltávolíthatom az összes metaadatot egy PDF-ből?**  
+Igen, végigmehetsz az összes bejegyzésen a következő használatával: `doc.getMetadata().itemNames()` és mindegyiket eltávolíthatja a `removeItemByKey`.
+
+**Ingyenesen használható az Aspose.PDF Java-hoz?**  
+Ingyenes próbaverziót tölthet le értékelési célból. A teljes funkcionalitáshoz éles környezetben vásárlás szükséges.
+
+**Hogyan ellenőrizhetem a metaadatok eltávolítását?**  
+Használjon PDF-olvasókat, például az Adobe Acrobatot vagy online eszközöket a dokumentum tulajdonságainak ellenőrzéséhez, és győződjön meg arról, hogy a megadott bejegyzések már nem szerepelnek.
+
+**Mi van, ha a könyvtár verziója megváltozik?**  
+Mindig tekintse meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) a verziókompatibilitással és az új funkciókkal kapcsolatos legfrissebb frissítésekért.
+
+**Használhatom az Aspose.PDF-et más programozási nyelvekkel?**  
+Igen, az Aspose különféle platformokhoz biztosít könyvtárakat, beleértve a .NET-et, a C++-t, az Androidot és egyebeket. Ellenőrizze a következőt: [hivatalos oldal](https://products.aspose.com/pdf) a részletekért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes API-referenciák találhatók a következő címen: [Aspose PDF Java dokumentációs oldal](https://reference.aspose.com/pdf/java/).

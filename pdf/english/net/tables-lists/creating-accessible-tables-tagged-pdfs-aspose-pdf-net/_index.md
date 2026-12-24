@@ -204,20 +204,20 @@ You've now learned how to create styled tables in tagged PDFs using Aspose.PDF f
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   - It's a comprehensive library designed to manipulate PDF documents in various ways, including creating, editing, and converting them.
+**What is Aspose.PDF for .NET?**  
+It's a comprehensive library designed to manipulate PDF documents in various ways, including creating, editing, and converting them.
 
-2. **How do I ensure my tables are accessible?**
-   - Use alternative text for table headers and cells, and maintain logical structure within your document.
+**How do I ensure my tables are accessible?**  
+Use alternative text for table headers and cells, and maintain logical structure within your document.
 
-3. **Can Aspose.PDF handle large documents efficiently?**
-   - Yes, with proper memory management techniques in .NET, you can manage large documents effectively.
+**Can Aspose.PDF handle large documents efficiently?**  
+Yes, with proper memory management techniques in .NET, you can manage large documents effectively.
 
-4. **What is PDF/UA compliance?**
-   - It refers to adherence to the PDF Universal Accessibility standards, ensuring documents are accessible to all users.
+**What is PDF/UA compliance?**  
+It refers to adherence to the PDF Universal Accessibility standards, ensuring documents are accessible to all users.
 
-5. **Are there any limitations when using Aspose.PDF for free?**
-   - The free trial version may have some restrictions on document size and features compared to the licensed version.
+**Are there any limitations when using Aspose.PDF for free?**  
+The free trial version may have some restrictions on document size and features compared to the licensed version.
 
 ## Resources
 - [Aspose.PDF Documentation](https://docs.aspose.com/pdf/net/)

@@ -134,16 +134,21 @@ Opanowałeś sposób dodawania stempla numeru strony do plików PDF za pomocą A
 Aby lepiej poznać możliwości pliku Aspose.PDF, zapoznaj się z jego obszerną dokumentacją i dodatkowymi funkcjami, takimi jak znak wodny lub szyfrowanie.
 
 ## Sekcja FAQ
-1. **Czym jest stempel z numerem strony?**
-   - Wizualny znacznik na każdej stronie, wskazujący jej kolejność w dokumencie.
-2. **Czy mogę dostosować położenie znaczka?**
-   - Tak, dostosuj właściwości wyrównania poziomego i pionowego, aby umieścić znaczek w pożądanym miejscu.
-3. **Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje szeroką gamę platform .NET Framework; sprawdź zgodność na [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/).
-4. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Zoptymalizuj wykorzystanie pamięci i rozważ przetwarzanie dokumentów w mniejszych partiach.
-5. **Czy mogę dodać inne rodzaje pieczątek lub znaków wodnych?**
-   - Tak, Aspose.PDF oferuje rozbudowane opcje dostosowywania wyglądu dokumentu wykraczające poza numerację stron.
+
+**Czym jest stempel z numerem strony?**  
+Wizualny znacznik na każdej stronie, wskazujący jej kolejność w dokumencie.
+
+**Czy mogę dostosować położenie znaczka?**  
+Tak, dostosuj właściwości wyrównania poziomego i pionowego, aby umieścić znaczek w pożądanym miejscu.
+
+**Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje szeroką gamę platform .NET Framework; sprawdź zgodność na [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/).
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Zoptymalizuj wykorzystanie pamięci i rozważ przetwarzanie dokumentów w mniejszych partiach.
+
+**Czy mogę dodać inne rodzaje pieczątek lub znaków wodnych?**  
+Tak, Aspose.PDF oferuje rozbudowane opcje dostosowywania wyglądu dokumentu wykraczające poza numerację stron.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

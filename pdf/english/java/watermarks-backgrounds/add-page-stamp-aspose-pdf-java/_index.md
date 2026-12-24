@@ -158,16 +158,21 @@ You've now mastered the art of adding page stamps to your PDF documents using As
 - Explore other functionalities such as text annotations or form filling.
 
 ## FAQ
-1. **What if my stamp appears blurry?**
-   - Ensure the source PDF is of high resolution for clarity.
-2. **Can I use this feature in a web application?**
-   - Yes, Aspose.PDF supports server-side Java applications.
-3. **How do I handle multiple pages?**
-   - Use loops to apply stamps across several pages as needed.
-4. **Is there support for non-English characters?**
-   - Aspose.PDF fully supports Unicode, ensuring compatibility with various character sets.
-5. **What are the licensing costs?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) for pricing details.
+
+**What if my stamp appears blurry?**  
+Ensure the source PDF is of high resolution for clarity.
+
+**Can I use this feature in a web application?**  
+Yes, Aspose.PDF supports server-side Java applications.
+
+**How do I handle multiple pages?**  
+Use loops to apply stamps across several pages as needed.
+
+**Is there support for non-English characters?**  
+Aspose.PDF fully supports Unicode, ensuring compatibility with various character sets.
+
+**What are the licensing costs?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) for pricing details.
 
 ## Resources
 For further reading and tools, refer to:

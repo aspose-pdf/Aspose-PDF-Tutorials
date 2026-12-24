@@ -148,20 +148,20 @@ Klaar om je nieuwe vaardigheden in de praktijk te brengen? Probeer de oplossing 
 
 ## FAQ-sectie
 
-1. **Kan ik verschillende soorten annotaties importeren met Aspose.PDF?**
-   - Ja, u kunt verschillende typen annotaties opgeven, zoals tekst, links of aangepaste annotaties.
+**Kan ik verschillende soorten annotaties importeren met Aspose.PDF?**  
+Ja, u kunt verschillende typen annotaties opgeven, zoals tekst, links of aangepaste annotaties.
 
-2. **Wat zijn enkele veelvoorkomende problemen bij het importeren van XFDF-bestanden?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en incompatibele XFDF-indelingen.
+**Wat zijn enkele veelvoorkomende problemen bij het importeren van XFDF-bestanden?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en incompatibele XFDF-indelingen.
 
-3. **Hoe zorg ik voor optimale prestaties bij het verwerken van grote documenten?**
-   - Maak gebruik van efficiënte geheugenbeheertechnieken en overweeg asynchrone bewerkingen voor betere prestaties.
+**Hoe zorg ik voor optimale prestaties bij het verwerken van grote documenten?**  
+Maak gebruik van efficiënte geheugenbeheertechnieken en overweeg asynchrone bewerkingen voor betere prestaties.
 
-4. **Is Aspose.PDF geschikt voor batchverwerking van documenten?**
-   - Absoluut, het is ontworpen om meerdere bestanden efficiënt te verwerken in batchbewerkingen.
+**Is Aspose.PDF geschikt voor batchverwerking van documenten?**  
+Absoluut, het is ontworpen om meerdere bestanden efficiënt te verwerken in batchbewerkingen.
 
-5. **Waar kan ik meer geavanceerde functies van Aspose.PDF vinden?**
-   - Controleer de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) en ontdek extra functionaliteiten zoals PDF-conversie, bewerken en meer.
+**Waar kan ik meer geavanceerde functies van Aspose.PDF vinden?**  
+Controleer de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) en ontdek extra functionaliteiten zoals PDF-conversie, bewerken en meer.
 
 ## Bronnen
 

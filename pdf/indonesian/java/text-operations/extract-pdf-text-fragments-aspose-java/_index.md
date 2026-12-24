@@ -204,13 +204,17 @@ Dengan mengikuti panduan ini, Anda kini memiliki keterampilan untuk mengekstrak 
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk Java?**
-   - Aspose.PDF untuk Java adalah pustaka komprehensif untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi Java.
-2. **Bisakah saya mengekstrak teks dari PDF yang dipindai?**
-   - Ya, dengan menggunakan fungsi OCR yang disediakan oleh Aspose.PDF, Anda dapat memproses dokumen yang dipindai untuk mengekstrak konten tekstual.
-3. **Bagaimana cara menangani teks yang diputar di PDF saya?**
-   - Itu `TextFragmentState` kelas menyediakan informasi tentang rotasi fragmen teks, yang memungkinkan Anda mengelola dan menyesuaikannya.
-4. **Apakah ada biaya yang terkait dengan penggunaan Aspose.PDF untuk Java?**
-   - Uji coba gratis tersedia, tetapi untuk fungsionalitas penuh, pertimbangkan untuk membeli lisensi atau memperoleh lisensi sementara.
-5. **Di mana saya dapat menemukan sumber daya dan dukungan tambahan untuk Aspose.PDF?**
-   - Kunjungi situs resminya [Dokumentasi Aspose](https://docs.aspose.com/pdf/java/) dan forum komunitas untuk informasi dan bantuan lebih lanjut.
+**Apa itu Aspose.PDF untuk Java?**  
+Aspose.PDF untuk Java adalah pustaka komprehensif untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi Java.
+
+**Bisakah saya mengekstrak teks dari PDF yang dipindai?**  
+Ya, dengan menggunakan fungsi OCR yang disediakan oleh Aspose.PDF, Anda dapat memproses dokumen yang dipindai untuk mengekstrak konten tekstual.
+
+**Bagaimana cara menangani teks yang diputar di PDF saya?**  
+Itu `TextFragmentState` kelas menyediakan informasi tentang rotasi fragmen teks, yang memungkinkan Anda mengelola dan menyesuaikannya.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.PDF untuk Java?**  
+Uji coba gratis tersedia, tetapi untuk fungsionalitas penuh, pertimbangkan untuk membeli lisensi atau memperoleh lisensi sementara.
+
+**Di mana saya dapat menemukan sumber daya dan dukungan tambahan untuk Aspose.PDF?**  
+Kunjungi situs resminya [Dokumentasi Aspose](https://docs.aspose.com/pdf/java/) dan forum komunitas untuk informasi dan bantuan lebih lanjut.

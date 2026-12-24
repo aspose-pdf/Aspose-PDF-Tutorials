@@ -126,20 +126,20 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.PDF pour .NET pour automat
 
 ## Section FAQ
 
-1. **Comment gérer les PDF cryptés ?**
-   - Décrypter en utilisant `Document.Decrypt("password")` avant de traiter les champs.
+**Comment gérer les PDF cryptés ?**  
+Décrypter en utilisant `Document.Decrypt("password")` avant de traiter les champs.
 
-2. **Puis-je extraire des images d’un formulaire PDF ?**
-   - Oui, utilisez `XImageCollection` dans le modèle d'objet de document pour accéder aux images.
+**Puis-je extraire des images d’un formulaire PDF ?**  
+Oui, utilisez `XImageCollection` dans le modèle d'objet de document pour accéder aux images.
 
-3. **Que faire si le nom du champ est incorrect ?**
-   - Assurez-vous d'utiliser la casse et l'orthographe correctes telles que définies dans votre PDF.
+**Que faire si le nom du champ est incorrect ?**  
+Assurez-vous d'utiliser la casse et l'orthographe correctes telles que définies dans votre PDF.
 
-4. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Traitez les pages individuellement ou extrayez uniquement les sections nécessaires lorsque cela est possible.
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Traitez les pages individuellement ou extrayez uniquement les sections nécessaires lorsque cela est possible.
 
-5. **Puis-je utiliser Aspose.PDF pour d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour Java, C++ et plus encore !
+**Puis-je utiliser Aspose.PDF pour d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour Java, C++ et plus encore !
 
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

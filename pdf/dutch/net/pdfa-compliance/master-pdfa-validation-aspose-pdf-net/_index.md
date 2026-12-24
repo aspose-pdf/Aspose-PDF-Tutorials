@@ -134,20 +134,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Duik in de [Aspose.PDF-documenta
 
 ## FAQ-sectie
 
-1. **Wat is PDF/A?**
-   - Portable Document Format for Archiving zorgt voor langdurige bewaring van elektronische documenten.
+**Wat is PDF/A?**  
+Portable Document Format for Archiving zorgt voor langdurige bewaring van elektronische documenten.
 
-2. **Kan ik niet-PDF/A-bestanden valideren met Aspose.PDF?**
-   - Aspose.PDF richt zich op validatie volgens PDF/A-standaarden; andere bestandsformaten vereisen andere hulpmiddelen of bibliotheken.
+**Kan ik niet-PDF/A-bestanden valideren met Aspose.PDF?**  
+Aspose.PDF richt zich op validatie volgens PDF/A-standaarden; andere bestandsformaten vereisen andere hulpmiddelen of bibliotheken.
 
-3. **Hoe ga ik om met validatiefouten?**
-   - Controleer het gegenereerde XML-rapport op specifieke problemen en pas uw document indien nodig aan om deze op te lossen.
+**Hoe ga ik om met validatiefouten?**  
+Controleer het gegenereerde XML-rapport op specifieke problemen en pas uw document indien nodig aan om deze op te lossen.
 
-4. **Is er een manier om PDF/A-validatie in batchmodus te automatiseren?**
-   - Ja, u kunt scripts maken die over meerdere documenten itereren en zo het validatieproces efficiënt automatiseren.
+**Is er een manier om PDF/A-validatie in batchmodus te automatiseren?**  
+Ja, u kunt scripts maken die over meerdere documenten itereren en zo het validatieproces efficiënt automatiseren.
 
-5. **Wat zijn de verschillen tussen PDF/A-1a en PDF/A-1b?**
-   - PDF/A-1a vereist dat alle gebruikte lettertypen zijn ingesloten, terwijl PDF/A-1b deze vereiste niet heeft, maar wel kleurbeheerfuncties ondersteunt.
+**Wat zijn de verschillen tussen PDF/A-1a en PDF/A-1b?**  
+PDF/A-1a vereist dat alle gebruikte lettertypen zijn ingesloten, terwijl PDF/A-1b deze vereiste niet heeft, maar wel kleurbeheerfuncties ondersteunt.
 
 ## Bronnen
 

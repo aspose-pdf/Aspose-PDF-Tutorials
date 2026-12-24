@@ -145,20 +145,20 @@ Fedezz fel többet különböző képminőségekkel kísérletezve, vagy integr�
 
 ## GYIK szekció
 
-1. **Hogyan módosíthatom a képminőséget az Aspose.PDF fájlban?**
-   - Használat `setQuality(int)` a te `ImageStamp` vagy `Stamp` 0-tól (legalacsonyabb) 100-ig (legmagasabb) terjedő értékkel rendelkező objektum.
+**Hogyan módosíthatom a képminőséget az Aspose.PDF fájlban?**  
+Használat `setQuality(int)` a te `ImageStamp` vagy `Stamp` 0-tól (legalacsonyabb) 100-ig (legmagasabb) terjedő értékkel rendelkező objektum.
 
-2. **Több bélyegzőt is alkalmazhatok egyetlen PDF-oldalon?**
-   - Igen, több bélyegzőt is hozzáadhat ugyanazokkal a módszerekkel, amelyeket bemutattunk.
+**Több bélyegzőt is alkalmazhatok egyetlen PDF-oldalon?**  
+Igen, több bélyegzőt is hozzáadhat ugyanazokkal a módszerekkel, amelyeket bemutattunk.
 
-3. **Mi van, ha a képminőség nem változik a bélyegző felvitele után?**
-   - Biztosítsa a `setQuality()` metódust a bélyegző dokumentumhoz való hozzáadása előtt hívjuk meg.
+**Mi van, ha a képminőség nem változik a bélyegző felvitele után?**  
+Biztosítsa a `setQuality()` metódust a bélyegző dokumentumhoz való hozzáadása előtt hívjuk meg.
 
-4. **Van-e teljesítménybeli különbség a DOM és a Facades megközelítések között?**
-   - Mindkettő hatékony, de a választás az adott projekt követelményeitől és az Aspose.PDF API-jának ismeretétől függ.
+**Van-e teljesítménybeli különbség a DOM és a Facades megközelítések között?**  
+Mindkettő hatékony, de a választás az adott projekt követelményeitől és az Aspose.PDF API-jának ismeretétől függ.
 
-5. **Hol találok további forrásokat az Aspose.PDF Java-ról?**
-   - Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.PDF Java-ról?**  
+Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF Java dokumentációkhoz](https://reference.aspose.com/pdf/java/)

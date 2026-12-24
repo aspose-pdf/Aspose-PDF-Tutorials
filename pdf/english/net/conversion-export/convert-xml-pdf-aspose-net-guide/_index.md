@@ -125,20 +125,21 @@ In this tutorial, you’ve learned how to convert XML data into PDF documents us
 Try experimenting with different XML schemas and explore more of Aspose.PDF’s features, such as annotations handling or advanced formatting options.
 
 ## FAQ Section (H2)
-1. **How do I apply a temporary license for Aspose.PDF?**  
-   Request it from the [Aspose website](https://purchase.aspose.com/temporary-license/) and use the `SetLicense` method in your code.
-   
-2. **Can I convert XML with custom namespaces to PDF?**  
-   Yes, ensure that your XML adheres to Aspose.PDF's expected schema for successful conversion.
 
-3. **What is the maximum size of an XML file I can convert?**  
-   While there’s no strict limit, large files may impact performance and memory usage.
+**How do I apply a temporary license for Aspose.PDF?**  
+Request it from the [Aspose website](https://purchase.aspose.com/temporary-license/) and use the `SetLicense` method in your code.
 
-4. **How do I handle errors during the conversion process?**  
-   Implement try-catch blocks around your conversion logic to manage exceptions effectively.
+**Can I convert XML with custom namespaces to PDF?**  
+Yes, ensure that your XML adheres to Aspose.PDF's expected schema for successful conversion.
 
-5. **Can Aspose.PDF be used in cloud applications?**  
-   Absolutely! It can be integrated into various environments, including Azure Functions or AWS Lambda.
+**What is the maximum size of an XML file I can convert?**  
+While there’s no strict limit, large files may impact performance and memory usage.
+
+**How do I handle errors during the conversion process?**  
+Implement try-catch blocks around your conversion logic to manage exceptions effectively.
+
+**Can Aspose.PDF be used in cloud applications?**  
+Absolutely! It can be integrated into various environments, including Azure Functions or AWS Lambda.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

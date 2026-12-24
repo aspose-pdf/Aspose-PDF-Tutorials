@@ -128,16 +128,21 @@ Jelajahi fitur tambahan Aspose.PDF dengan mempelajari dokumentasinya atau bereks
 **Ajakan Bertindak**:Coba terapkan solusi ini dalam proyek Anda dan lihat bagaimana mereka menyederhanakan proses penanganan PDF Anda!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, mulailah dengan uji coba gratis untuk menguji kemampuannya.
-2. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Memanfaatkan praktik manajemen memori dan mengoptimalkan logika kode.
-3. **Apakah ada dukungan untuk memodifikasi konten PDF sebenarnya?**
-   - Meskipun panduan ini berfokus pada jumlah halaman, Aspose.PDF mendukung fitur manipulasi konten yang luas.
-4. **Bagaimana jika jalur dokumen saya salah?**
-   - Verifikasi struktur direktori Anda dan pastikan jalur ditetapkan dengan benar dalam kode Anda.
-5. **Bagaimana cara memperoleh lisensi untuk Aspose.PDF?**
-   - Kunjungi situs pembelian resmi untuk mendapatkan lisensi lengkap atau meminta lisensi sementara.
+
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, mulailah dengan uji coba gratis untuk menguji kemampuannya.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Memanfaatkan praktik manajemen memori dan mengoptimalkan logika kode.
+
+**Apakah ada dukungan untuk memodifikasi konten PDF sebenarnya?**  
+Meskipun panduan ini berfokus pada jumlah halaman, Aspose.PDF mendukung fitur manipulasi konten yang luas.
+
+**Bagaimana jika jalur dokumen saya salah?**  
+Verifikasi struktur direktori Anda dan pastikan jalur ditetapkan dengan benar dalam kode Anda.
+
+**Bagaimana cara memperoleh lisensi untuk Aspose.PDF?**  
+Kunjungi situs pembelian resmi untuk mendapatkan lisensi lengkap atau meminta lisensi sementara.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

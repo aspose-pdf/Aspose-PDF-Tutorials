@@ -163,20 +163,21 @@ criação de PDFs marcados com o Aspose.PDF para .NET melhora a acessibilidade e
 Pronto para começar a criar PDFs mais acessíveis? Implemente a solução hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é um PDF marcado?**
-   Um PDF marcado inclui marcas semânticas que fornecem estrutura e significado, melhorando a acessibilidade.
 
-2. **Como lidar com exceções no Aspose.PDF?**
-   Use blocos try-catch em seu código para gerenciar exceções de forma eficaz.
+**O que é um PDF marcado?**  
+Um PDF marcado inclui marcas semânticas que fornecem estrutura e significado, melhorando a acessibilidade.
 
-3. **Posso usar o Aspose.PDF para projetos comerciais?**
-   Sim, com uma licença adquirida ou obtendo uma temporária para fins de teste.
+**Como lidar com exceções no Aspose.PDF?**  
+Use blocos try-catch em seu código para gerenciar exceções de forma eficaz.
 
-4. **É possível editar um PDF existente para adicionar tags?**
-   Sim, você pode carregar um PDF existente e modificar seu conteúdo marcado usando o Aspose.PDF.
+**Posso usar o Aspose.PDF para projetos comerciais?**  
+Sim, com uma licença adquirida ou obtendo uma temporária para fins de teste.
 
-5. **Quais são alguns casos de uso para PDFs marcados?**
-   Eles são amplamente utilizados em publicações, documentação jurídica e qualquer campo que exija formatos de documentos acessíveis.
+**É possível editar um PDF existente para adicionar tags?**  
+Sim, você pode carregar um PDF existente e modificar seu conteúdo marcado usando o Aspose.PDF.
+
+**Quais são alguns casos de uso para PDFs marcados?**  
+Eles são amplamente utilizados em publicações, documentação jurídica e qualquer campo que exija formatos de documentos acessíveis.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

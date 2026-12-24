@@ -175,11 +175,11 @@ I den här handledningen har du lärt dig hur du sammanfogar PDF-filer med hjäl
 
 ## FAQ-sektion
 
-1. **Vad är det primära syftet med att bevara den logiska strukturen i PDF-filer?**
-   - Det säkerställer tillgänglighet och underhåller metadata, vilket är avgörande för taggade dokument som används av skärmläsare.
+**Vad är det primära syftet med att bevara den logiska strukturen i PDF-filer?**  
+Det säkerställer tillgänglighet och underhåller metadata, vilket är avgörande för taggade dokument som används av skärmläsare.
 
-2. **Kan jag sammanfoga fler än två PDF-filer samtidigt med Aspose.PDF?**
-   - Ja, du kan skicka en array av strömmar till `Concatenate` metod för att sammanfoga flera PDF-filer samtidigt.
+**Kan jag sammanfoga fler än två PDF-filer samtidigt med Aspose.PDF?**  
+Ja, du kan skicka en array av strömmar till `Concatenate` metod för att sammanfoga flera PDF-filer samtidigt.
 
-3. **Vad ska jag göra om jag stöter på fel under sammankoppling?**
-   - Se till att dina indatafiler inte är skadade och att alla filsökvägar är korrekt angivna.
+**Vad ska jag göra om jag stöter på fel under sammankoppling?**  
+Se till att dina indatafiler inte är skadade och att alla filsökvägar är korrekt angivna.

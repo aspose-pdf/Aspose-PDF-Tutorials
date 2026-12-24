@@ -159,20 +159,20 @@ Met Aspose.PDF voor .NET is het invullen en inbinden van PDF-formulieren een flu
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET in mijn Visual Studio-project?**
-   - Gebruik NuGet Package Manager of opdrachtregelhulpmiddelen zoals `dotnet add package`.
+**Hoe installeer ik Aspose.PDF voor .NET in mijn Visual Studio-project?**  
+Gebruik NuGet Package Manager of opdrachtregelhulpmiddelen zoals `dotnet add package`.
 
-2. **Wat is het proces om een PDF-formulier te binden met Aspose.PDF?**
-   - Maak een Formulier-exemplaar en gebruik de BindPdf-methode.
+**Wat is het proces om een PDF-formulier te binden met Aspose.PDF?**  
+Maak een Formulier-exemplaar en gebruik de BindPdf-methode.
 
-3. **Kan ik meerdere velden tegelijk invullen met Aspose.PDF?**
-   - Ja, u kunt FillField herhaaldelijk aanroepen voor elk veld dat u wilt bijwerken.
+**Kan ik meerdere velden tegelijk invullen met Aspose.PDF?**  
+Ja, u kunt FillField herhaaldelijk aanroepen voor elk veld dat u wilt bijwerken.
 
-4. **Zijn er beperkingen aan de bestandsgrootte bij gebruik van Aspose.PDF?**
-   - Over het algemeen kan het programma de meeste PDF-formaten effectief verwerken. De prestaties kunnen echter variëren, afhankelijk van de systeembronnen.
+**Zijn er beperkingen aan de bestandsgrootte bij gebruik van Aspose.PDF?**  
+Over het algemeen kan het programma de meeste PDF-formaten effectief verwerken. De prestaties kunnen echter variëren, afhankelijk van de systeembronnen.
 
-5. **Wat moet ik doen als een veldnaam tijdens het binden niet overeenkomt?**
-   - Controleer de exacte naam en hoofdlettergevoeligheid van het veld in uw PDF.
+**Wat moet ik doen als een veldnaam tijdens het binden niet overeenkomt?**  
+Controleer de exacte naam en hoofdlettergevoeligheid van het veld in uw PDF.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

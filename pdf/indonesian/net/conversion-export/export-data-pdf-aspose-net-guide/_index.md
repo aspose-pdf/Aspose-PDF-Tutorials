@@ -127,16 +127,20 @@ Jangan ragu untuk menerapkan solusi ini dalam proyek Anda dan lihatlah bagaimana
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengekspor data dari beberapa PDF sekaligus?**
-   - Ya, Anda dapat mengulang koleksi file PDF dan menerapkannya `ExportFdf` metode secara individual.
-2. **Bagaimana jika kolom formulir saya tidak terekspor dengan benar?**
-   - Pastikan semua nama bidang sama persis di dokumen PDF Anda; kepekaan huruf besar-kecil penting.
-3. **Apakah Aspose.PDF untuk .NET kompatibel dengan bahasa pemrograman lain?**
-   - Ya, tersedia untuk Java dan C++, antara lain.
-4. **Bagaimana saya dapat menangani PDF yang terenkripsi?**
-   - Gunakan `Document` kelas untuk membuka kunci PDF sebelum mengakses kolom formulir.
-5. **Bagaimana jika saya perlu mengekspor data ke format selain FDF?**
-   - Aspose.PDF mendukung berbagai format keluaran; lihat dokumentasi untuk alternatif seperti XFA atau XML.
+**Bisakah saya mengekspor data dari beberapa PDF sekaligus?**  
+Ya, Anda dapat mengulang koleksi file PDF dan menerapkannya `ExportFdf` metode secara individual.
+
+**Bagaimana jika kolom formulir saya tidak terekspor dengan benar?**  
+Pastikan semua nama bidang sama persis di dokumen PDF Anda; kepekaan huruf besar-kecil penting.
+
+**Apakah Aspose.PDF untuk .NET kompatibel dengan bahasa pemrograman lain?**  
+Ya, tersedia untuk Java dan C++, antara lain.
+
+**Bagaimana saya dapat menangani PDF yang terenkripsi?**  
+Gunakan `Document` kelas untuk membuka kunci PDF sebelum mengakses kolom formulir.
+
+**Bagaimana jika saya perlu mengekspor data ke format selain FDF?**  
+Aspose.PDF mendukung berbagai format keluaran; lihat dokumentasi untuk alternatif seperti XFA atau XML.
 
 ## Sumber daya
 

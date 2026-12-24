@@ -134,16 +134,21 @@ Anda telah menguasai cara menambahkan cap nomor halaman ke PDF Anda menggunakan 
 Untuk mengeksplorasi lebih lanjut kemampuan Aspose.PDF, pertimbangkan dokumentasinya yang luas atau fitur tambahan seperti tanda air atau enkripsi.
 
 ## Bagian FAQ
-1. **Apa itu stempel nomor halaman?**
-   - Penanda visual pada setiap halaman yang menunjukkan urutannya dalam dokumen.
-2. **Bisakah saya menyesuaikan posisi prangko?**
-   - Ya, sesuaikan properti penyelarasan horizontal dan vertikal untuk menempatkan prangko sesuai keinginan.
-3. **Apakah Aspose.PDF kompatibel dengan semua versi .NET?**
-   - Mendukung berbagai macam .NET Frameworks; periksa kompatibilitas di [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/).
-4. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Optimalkan penggunaan memori dan pertimbangkan untuk memproses dokumen dalam kelompok yang lebih kecil.
-5. **Bisakah saya menambahkan jenis prangko atau tanda air lainnya?**
-   - Ya, Aspose.PDF menawarkan opsi luas untuk menyesuaikan tampilan dokumen Anda melampaui nomor halaman.
+
+**Apa itu stempel nomor halaman?**  
+Penanda visual pada setiap halaman yang menunjukkan urutannya dalam dokumen.
+
+**Bisakah saya menyesuaikan posisi prangko?**  
+Ya, sesuaikan properti penyelarasan horizontal dan vertikal untuk menempatkan prangko sesuai keinginan.
+
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET?**  
+Mendukung berbagai macam .NET Frameworks; periksa kompatibilitas di [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/).
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Optimalkan penggunaan memori dan pertimbangkan untuk memproses dokumen dalam kelompok yang lebih kecil.
+
+**Bisakah saya menambahkan jenis prangko atau tanda air lainnya?**  
+Ya, Aspose.PDF menawarkan opsi luas untuk menyesuaikan tampilan dokumen Anda melampaui nomor halaman.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

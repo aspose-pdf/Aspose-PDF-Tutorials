@@ -143,16 +143,21 @@ Menghapus halaman tertentu dari PDF mudah dilakukan dengan Aspose.PDF untuk .NET
 Jangan ragu untuk mencoba menerapkan solusi ini di aplikasi .NET Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Gunakan praktik yang menghemat memori, seperti memproses dokumen halaman demi halaman jika memungkinkan.
-2. **Bisakah saya menghapus halaman dari beberapa PDF sekaligus?**
-   - Ya, ulangi kumpulan PDF dan terapkan proses penghapusan pada masing-masing PDF.
-3. **Bagaimana jika lisensi saya akan kedaluwarsa selama pengembangan?**
-   - Perpanjang uji coba Anda atau beli lisensi sementara untuk akses tanpa gangguan.
-4. **Bagaimana cara memecahkan masalah kesalahan jalur berkas?**
-   - Verifikasi bahwa jalur sudah benar, dapat diakses, dan gunakan jalur absolut untuk menghindari ambiguitas.
-5. **Dapatkah saya mengintegrasikan Aspose.PDF dengan layanan cloud?**
-   - Ya, Aspose menawarkan API cloud yang memungkinkan integrasi dengan berbagai platform cloud.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan praktik yang menghemat memori, seperti memproses dokumen halaman demi halaman jika memungkinkan.
+
+**Bisakah saya menghapus halaman dari beberapa PDF sekaligus?**  
+Ya, ulangi kumpulan PDF dan terapkan proses penghapusan pada masing-masing PDF.
+
+**Bagaimana jika lisensi saya akan kedaluwarsa selama pengembangan?**  
+Perpanjang uji coba Anda atau beli lisensi sementara untuk akses tanpa gangguan.
+
+**Bagaimana cara memecahkan masalah kesalahan jalur berkas?**  
+Verifikasi bahwa jalur sudah benar, dapat diakses, dan gunakan jalur absolut untuk menghindari ambiguitas.
+
+**Dapatkah saya mengintegrasikan Aspose.PDF dengan layanan cloud?**  
+Ya, Aspose menawarkan API cloud yang memungkinkan integrasi dengan berbagai platform cloud.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

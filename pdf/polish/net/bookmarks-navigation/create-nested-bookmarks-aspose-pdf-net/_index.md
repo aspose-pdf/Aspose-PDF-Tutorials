@@ -164,20 +164,20 @@ Aby lepiej poznać możliwości Aspose.PDF, rozważ zapoznanie się z ich treśc
 
 ## Sekcja FAQ
 
-1. **Czy mogę tworzyć zakładki w pliku PDF bez używania kodu?**
-   - Tak, wiele edytorów PDF oferuje opcje tworzenia zakładek w oparciu o interfejs graficzny, ale kodowanie zapewnia większą elastyczność w zakresie automatyzacji.
+**Czy mogę tworzyć zakładki w pliku PDF bez używania kodu?**  
+Tak, wiele edytorów PDF oferuje opcje tworzenia zakładek w oparciu o interfejs graficzny, ale kodowanie zapewnia większą elastyczność w zakresie automatyzacji.
 
-2. **Jak wydajnie obsługiwać duże dokumenty za pomocą Aspose.PDF?**
-   - Przetwarzaj dokumenty w częściach i szybko pozbywaj się obiektów, aby oszczędzać pamięć.
+**Jak wydajnie obsługiwać duże dokumenty za pomocą Aspose.PDF?**  
+Przetwarzaj dokumenty w częściach i szybko pozbywaj się obiektów, aby oszczędzać pamięć.
 
-3. **Jakie są korzyści ze stosowania zagnieżdżonych zakładek?**
-   - Oferują hierarchiczną strukturę, która ułatwia nawigację, zwłaszcza w przypadku złożonych dokumentów.
+**Jakie są korzyści ze stosowania zagnieżdżonych zakładek?**  
+Oferują hierarchiczną strukturę, która ułatwia nawigację, zwłaszcza w przypadku złożonych dokumentów.
 
-4. **Czy można aktualizować istniejące zakładki?**
-   - Tak, właściwości zakładek, takie jak tytuły i miejsca docelowe, można modyfikować programowo.
+**Czy można aktualizować istniejące zakładki?**  
+Tak, właściwości zakładek, takie jak tytuły i miejsca docelowe, można modyfikować programowo.
 
-5. **Czy mogę eksportować zakładki do innego formatu?**
-   - Chociaż Aspose.PDF skupia się na zarządzaniu plikami PDF, eksportowanie danych może wymagać dodatkowego przetwarzania lub narzędzi.
+**Czy mogę eksportować zakładki do innego formatu?**  
+Chociaż Aspose.PDF skupia się na zarządzaniu plikami PDF, eksportowanie danych może wymagać dodatkowego przetwarzania lub narzędzi.
 
 ## Zasoby
 

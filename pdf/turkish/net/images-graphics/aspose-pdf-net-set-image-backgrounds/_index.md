@@ -147,20 +147,20 @@ PDF'lerinizi daha da özelleştirmek için metin düzenleme veya filigran ekleme
 
 ## SSS Bölümü (H2)
 
-1. **Bu özelliği bir web uygulamasında kullanabilir miyim?**
-   Evet, Aspose.PDF ASP.NET uygulamalarına sorunsuz bir şekilde entegre edilebilir.
+**Bu özelliği bir web uygulamasında kullanabilir miyim?**  
+Evet, Aspose.PDF ASP.NET uygulamalarına sorunsuz bir şekilde entegre edilebilir.
 
-2. **Her sayfa için farklı arka plan ayarlamak mümkün mü?**
-   Kesinlikle! Şunu yapılandırın: `BackgroundArtifact` her sayfa için ayrı ayrı.
+**Her sayfa için farklı arka plan ayarlamak mümkün mü?**  
+Kesinlikle! Şunu yapılandırın: `BackgroundArtifact` her sayfa için ayrı ayrı.
 
-3. **Arka plan olarak hangi resim formatları destekleniyor?**
-   JPEG, PNG ve BMP gibi formatlar desteklenmektedir. Görüntülerinizin Aspose.PDF ile uyumlu olduğundan emin olun.
+**Arka plan olarak hangi resim formatları destekleniyor?**  
+JPEG, PNG ve BMP gibi formatlar desteklenmektedir. Görüntülerinizin Aspose.PDF ile uyumlu olduğundan emin olun.
 
-4. **Projem üretime geçerse lisanslama işini nasıl hallederim?**
-   Sınırlama veya filigran olmaksızın tüm özelliklere tam erişim için lisans satın alın.
+**Projem üretime geçerse lisanslama işini nasıl hallederim?**  
+Sınırlama veya filigran olmaksızın tüm özelliklere tam erişim için lisans satın alın.
 
-5. **Bu, toplu işlemede otomatikleştirilebilir mi?**
-   Evet, Aspose.PDF'in kapsamlı API'sini kullanarak ve komut dosyası yazarak süreci otomatikleştirin.
+**Bu, toplu işlemede otomatikleştirilebilir mi?**  
+Evet, Aspose.PDF'in kapsamlı API'sini kullanarak ve komut dosyası yazarak süreci otomatikleştirin.
 
 ## Kaynaklar
 

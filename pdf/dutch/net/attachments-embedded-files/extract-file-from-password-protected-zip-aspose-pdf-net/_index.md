@@ -159,20 +159,20 @@ Ontdek verdere functionaliteiten van Aspose.PDF door de uitgebreide documentatie
 
 ## FAQ-sectie
 
-1. **Wat is Ionic.Zip?**
-   - Het is een .NET-bibliotheek die wordt gebruikt voor het verwerken van ZIP-archiefbewerkingen, inclusief wachtwoordbeveiliging.
+**Wat is Ionic.Zip?**  
+Het is een .NET-bibliotheek die wordt gebruikt voor het verwerken van ZIP-archiefbewerkingen, inclusief wachtwoordbeveiliging.
 
-2. **Kan ik meerdere bestanden tegelijk uitpakken?**
-   - Ja, herhaal `zf.Entries` en vergelijkbare extractielogica toepassen op elk bestand.
+**Kan ik meerdere bestanden tegelijk uitpakken?**  
+Ja, herhaal `zf.Entries` en vergelijkbare extractielogica toepassen op elk bestand.
 
-3. **Hoe ga ik om met onjuiste wachtwoorden in mijn applicatie?**
-   - Implementeer foutopvang rondom de `ExtractWithPassword` methode om uitzonderingen op een elegante manier te beheren.
+**Hoe ga ik om met onjuiste wachtwoorden in mijn applicatie?**  
+Implementeer foutopvang rondom de `ExtractWithPassword` methode om uitzonderingen op een elegante manier te beheren.
 
-4. **Is er een manier om de prestaties van grote ZIP-bestanden te verbeteren?**
-   - Overweeg om archieven in kleinere delen te verwerken of asynchrone methoden te gebruiken voor betere prestaties.
+**Is er een manier om de prestaties van grote ZIP-bestanden te verbeteren?**  
+Overweeg om archieven in kleinere delen te verwerken of asynchrone methoden te gebruiken voor betere prestaties.
 
-5. **Wat zijn de beste werkwijzen voor geheugenbeheer in .NET-toepassingen?**
-   - Gebruik `using` statements, verwijder onbeheerde bronnen snel en maak gebruik van efficiënte datastructuren.
+**Wat zijn de beste werkwijzen voor geheugenbeheer in .NET-toepassingen?**  
+Gebruik `using` statements, verwijder onbeheerde bronnen snel en maak gebruik van efficiënte datastructuren.
 
 ## Bronnen
 

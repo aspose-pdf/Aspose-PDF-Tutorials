@@ -169,20 +169,20 @@ Ready to try it out? Implement the solution in your projects and see how Aspose.
 
 ## FAQ Section
 
-1. **How do I handle errors during PDF metadata manipulation?**
-   - Always wrap your operations in try-catch blocks to manage exceptions gracefully.
+**How do I handle errors during PDF metadata manipulation?**  
+Always wrap your operations in try-catch blocks to manage exceptions gracefully.
 
-2. **Can I modify metadata for multiple PDFs at once?**
-   - Yes, iterate over a collection of files and apply the same metadata logic to each.
+**Can I modify metadata for multiple PDFs at once?**  
+Yes, iterate over a collection of files and apply the same metadata logic to each.
 
-3. **Is it possible to add image-based metadata (e.g., EXIF)?**
-   - Aspose.PDF focuses on text-based metadata; consider using Aspose.Imaging for EXIF data.
+**Is it possible to add image-based metadata (e.g., EXIF)?**  
+Aspose.PDF focuses on text-based metadata; consider using Aspose.Imaging for EXIF data.
 
-4. **What namespaces are available by default?**
-   - Common namespaces include Dublin Core, XMP Basic, and others defined in PDF standards.
+**What namespaces are available by default?**  
+Common namespaces include Dublin Core, XMP Basic, and others defined in PDF standards.
 
-5. **How can I ensure my metadata changes are compliant with industry standards?**
-   - Refer to the official documentation on supported namespaces and properties.
+**How can I ensure my metadata changes are compliant with industry standards?**  
+Refer to the official documentation on supported namespaces and properties.
 
 ## Resources
 

@@ -146,16 +146,20 @@ Nous vous encourageons à essayer ces solutions et à explorer tout le potentiel
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les PDF volumineux ?**
-   - Envisagez de traiter une page à la fois et gérez l’utilisation de la mémoire en supprimant les objets après utilisation.
-2. **Puis-je extraire des images à partir de fichiers PDF protégés par mot de passe ?**
-   - Oui, Aspose.PDF prend en charge l'ouverture de documents cryptés avec les autorisations appropriées.
-3. **Quels sont les problèmes courants lors de l’extraction d’images ?**
-   - Des chemins de fichiers incorrects ou des dépendances manquantes peuvent provoquer des erreurs ; assurez-vous que toutes les conditions préalables sont remplies.
-4. **Comment enregistrer les images extraites sur le disque ?**
-   - Utilisez le `image.Save()` méthode après extraction, en spécifiant un chemin et un format valides.
-5. **Aspose.PDF est-il gratuit à utiliser pour des applications commerciales ?**
-   - Une version d'essai est disponible, mais vous aurez besoin d'une licence pour une utilisation à long terme ou commerciale.
+**Comment gérer efficacement les PDF volumineux ?**  
+Envisagez de traiter une page à la fois et gérez l’utilisation de la mémoire en supprimant les objets après utilisation.
+
+**Puis-je extraire des images à partir de fichiers PDF protégés par mot de passe ?**  
+Oui, Aspose.PDF prend en charge l'ouverture de documents cryptés avec les autorisations appropriées.
+
+**Quels sont les problèmes courants lors de l’extraction d’images ?**  
+Des chemins de fichiers incorrects ou des dépendances manquantes peuvent provoquer des erreurs ; assurez-vous que toutes les conditions préalables sont remplies.
+
+**Comment enregistrer les images extraites sur le disque ?**  
+Utilisez le `image.Save()` méthode après extraction, en spécifiant un chemin et un format valides.
+
+**Aspose.PDF est-il gratuit à utiliser pour des applications commerciales ?**  
+Une version d'essai est disponible, mais vous aurez besoin d'une licence pour une utilisation à long terme ou commerciale.
 
 ## Ressources
 - [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

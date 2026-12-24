@@ -124,16 +124,21 @@ Vous avez appris à supprimer une page spécifique d'un PDF avec Aspose.PDF pour
 Explorez des fonctionnalités supplémentaires telles que la fusion, le fractionnement ou le cryptage de fichiers PDF avec Aspose.PDF pour Java pour améliorer encore vos capacités de traitement de documents.
 
 ## Section FAQ
-1. **Puis-je supprimer plusieurs pages à la fois ?**
-   - Oui, utilisez le `delete(int pageNumber)` méthode dans une boucle pour plusieurs pages.
-2. **Que faire si l'index de la page est hors de portée ?**
-   - Vérifiez le nombre de pages en utilisant `pdfDocument1.getPages().size()` avant la suppression.
-3. **Existe-t-il un support pour les PDF non anglais ?**
-   - Oui, Aspose.PDF gère de manière transparente différentes langues et encodages.
-4. **Comment puis-je obtenir une assistance technique ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien communautaire et professionnel.
-5. **Existe-t-il des limitations avec les essais gratuits ?**
-   - Les essais gratuits peuvent appliquer des filigranes ou avoir des restrictions de fonctionnalités ; envisagez une licence temporaire pour un accès complet.
+
+**Puis-je supprimer plusieurs pages à la fois ?**  
+Oui, utilisez le `delete(int pageNumber)` méthode dans une boucle pour plusieurs pages.
+
+**Que faire si l'index de la page est hors de portée ?**  
+Vérifiez le nombre de pages en utilisant `pdfDocument1.getPages().size()` avant la suppression.
+
+**Existe-t-il un support pour les PDF non anglais ?**  
+Oui, Aspose.PDF gère de manière transparente différentes langues et encodages.
+
+**Comment puis-je obtenir une assistance technique ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien communautaire et professionnel.
+
+**Existe-t-il des limitations avec les essais gratuits ?**  
+Les essais gratuits peuvent appliquer des filigranes ou avoir des restrictions de fonctionnalités ; envisagez une licence temporaire pour un accès complet.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

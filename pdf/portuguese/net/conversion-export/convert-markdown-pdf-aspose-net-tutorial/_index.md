@@ -106,16 +106,21 @@ Agora você aprendeu a converter arquivos Markdown em PDFs sem esforço com o As
 **Próximos passos:** Explore outros recursos do Aspose.PDF e considere integrá-lo com outros sistemas em seus projetos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF?**
-   - Uma biblioteca poderosa para manipulação de PDF, com suporte a vários formatos, incluindo conversão para Markdown.
-2. **Posso usar o Aspose.PDF sem uma licença?**
-   - Você pode experimentar os recursos usando uma avaliação gratuita ou solicitar uma licença temporária.
-3. **Como lidar com arquivos Markdown grandes?**
-   - Garanta que seu sistema tenha recursos adequados e otimize seu código para melhor desempenho.
-4. **Onde posso encontrar mais documentação sobre o Aspose.PDF?**
-   - Visita [Referência PDF .NET da Aspose](https://reference.aspose.com/pdf/net/).
-5. **E se eu encontrar erros durante a conversão?**
-   - Verifique a seção de solução de problemas ou consulte o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para assistência.
+
+**O que é Aspose.PDF?**  
+Uma biblioteca poderosa para manipulação de PDF, com suporte a vários formatos, incluindo conversão para Markdown.
+
+**Posso usar o Aspose.PDF sem uma licença?**  
+Você pode experimentar os recursos usando uma avaliação gratuita ou solicitar uma licença temporária.
+
+**Como lidar com arquivos Markdown grandes?**  
+Garanta que seu sistema tenha recursos adequados e otimize seu código para melhor desempenho.
+
+**Onde posso encontrar mais documentação sobre o Aspose.PDF?**  
+Visita [Referência PDF .NET da Aspose](https://reference.aspose.com/pdf/net/).
+
+**E se eu encontrar erros durante a conversão?**  
+Verifique a seção de solução de problemas ou consulte o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para assistência.
 
 ## Recursos
 - **Documentação:** [Referência Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

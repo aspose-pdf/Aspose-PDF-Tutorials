@@ -150,16 +150,21 @@ This guide has walked you through the powerful capabilities of Aspose.PDF for .N
 **Next Steps**: Experiment with different JavaScript actions or explore additional features offered by Aspose.PDF to further customize your PDFs.
 
 ## FAQ Section
-1. **How do I get started with Aspose.PDF for .NET?**
-   - Download the latest version from NuGet, set up a license, and initialize it in your project.
-2. **Can JavaScript be added to all pages?**
-   - Yes, you can assign actions individually or loop through pages to apply scripts globally.
-3. **What are common issues when saving PDFs?**
-   - Ensure paths are correctly specified and that the document is not locked by another process.
-4. **Is Aspose.PDF free for commercial use?**
-   - A trial version is available, but a license is required for long-term commercial usage.
-5. **How do I handle large PDF files with Aspose.PDF?**
-   - Utilize memory-efficient techniques and consider processing in chunks if necessary.
+
+**How do I get started with Aspose.PDF for .NET?**  
+Download the latest version from NuGet, set up a license, and initialize it in your project.
+
+**Can JavaScript be added to all pages?**  
+Yes, you can assign actions individually or loop through pages to apply scripts globally.
+
+**What are common issues when saving PDFs?**  
+Ensure paths are correctly specified and that the document is not locked by another process.
+
+**Is Aspose.PDF free for commercial use?**  
+A trial version is available, but a license is required for long-term commercial usage.
+
+**How do I handle large PDF files with Aspose.PDF?**  
+Utilize memory-efficient techniques and consider processing in chunks if necessary.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

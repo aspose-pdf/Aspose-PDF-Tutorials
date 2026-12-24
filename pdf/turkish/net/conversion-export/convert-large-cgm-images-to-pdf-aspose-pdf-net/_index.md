@@ -117,16 +117,21 @@ Bu kılavuzda, Aspose.PDF .NET kullanarak büyük CGM görüntülerinin PDF belg
 Daha sonra, Aspose.PDF'nin ek özelliklerini keşfetmeyi veya gelişmiş belge yönetimi çözümleri için diğer sistemlerle entegre etmeyi düşünün.
 
 ## SSS Bölümü (H2)
-1. **Dönüştürme sırasında büyük dosya boyutlarını nasıl halledebilirim?**
-   - Kaynakları verimli bir şekilde yönetmek için sayfa boyutunu optimize edin ve dosyaları toplu olarak işleyin.
-2. **Aspose.PDF kullanarak diğer resim formatlarını dönüştürebilir miyim?**
-   - Evet, Aspose.PDF CGM'nin ötesinde çeşitli görüntü formatlarını destekler.
-3. **Dönüştürme hatalarını gidermenin en iyi yolu nedir?**
-   - Giriş dosya yollarını kontrol edin ve tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun.
-4. **Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Verimlilik için betiğinize toplu işlemeyi uygulayın.
-5. **Aspose.PDF için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Ücretsiz deneme lisansı için başvuruda bulunun.
+
+**Dönüştürme sırasında büyük dosya boyutlarını nasıl halledebilirim?**  
+Kaynakları verimli bir şekilde yönetmek için sayfa boyutunu optimize edin ve dosyaları toplu olarak işleyin.
+
+**Aspose.PDF kullanarak diğer resim formatlarını dönüştürebilir miyim?**  
+Evet, Aspose.PDF CGM'nin ötesinde çeşitli görüntü formatlarını destekler.
+
+**Dönüştürme hatalarını gidermenin en iyi yolu nedir?**  
+Giriş dosya yollarını kontrol edin ve tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun.
+
+**Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Verimlilik için betiğinize toplu işlemeyi uygulayın.
+
+**Aspose.PDF için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Ücretsiz deneme lisansı için başvuruda bulunun.
 
 ## Kaynaklar
 - **Belgeleme**Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/).

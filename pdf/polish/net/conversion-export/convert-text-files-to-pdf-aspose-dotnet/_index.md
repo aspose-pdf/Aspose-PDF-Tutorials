@@ -152,20 +152,20 @@ Co dalej? Spróbuj wdrożyć to rozwiązanie w rzeczywistym scenariuszu i poznaj
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Aby dodać pakiet, należy użyć interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet.
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Aby dodać pakiet, należy użyć interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet.
 
-2. **Czy mogę dostosować czcionki w moim dokumencie PDF?**
-   - Tak, możesz ustawić konkretne czcionki za pomocą `TextState.Font`.
+**Czy mogę dostosować czcionki w moim dokumencie PDF?**  
+Tak, możesz ustawić konkretne czcionki za pomocą `TextState.Font`.
 
-3. **Co zrobić, jeśli podczas konwersji wystąpią błędy?**
-   - Sprawdź ścieżkę do pliku tekstowego i upewnij się, że obsługa wyjątków jest prawidłowa.
+**Co zrobić, jeśli podczas konwersji wystąpią błędy?**  
+Sprawdź ścieżkę do pliku tekstowego i upewnij się, że obsługa wyjątków jest prawidłowa.
 
-4. **Czy Aspose.PDF .NET nadaje się do dużych plików?**
-   - Oczywiście! Stosuj efektywne praktyki zarządzania pamięcią, aby płynnie obsługiwać duże dokumenty.
+**Czy Aspose.PDF .NET nadaje się do dużych plików?**  
+Oczywiście! Stosuj efektywne praktyki zarządzania pamięcią, aby płynnie obsługiwać duże dokumenty.
 
-5. **Jak mogę otrzymać bezpłatną wersję próbną Aspose.PDF?**
-   - Odwiedź [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/pdf/net/) strona umożliwiająca pobieranie i testowanie funkcji bez ograniczeń.
+**Jak mogę otrzymać bezpłatną wersję próbną Aspose.PDF?**  
+Odwiedź [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/pdf/net/) strona umożliwiająca pobieranie i testowanie funkcji bez ograniczeń.
 
 ## Zasoby
 

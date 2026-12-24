@@ -184,11 +184,11 @@ Klaar om er dieper in te duiken? Implementeer deze ideeën in je projecten en zi
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor .NET?**
-   - Het is een bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, bewerken en converteren in .NET-toepassingen.
+**Wat is Aspose.PDF voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, bewerken en converteren in .NET-toepassingen.
 
-2. **Kan ik deze functie in elke .NET-toepassing gebruiken?**
-   - Ja, zolang uw applicatie C#-code kan uitvoeren en de benodigde omgeving is ingesteld, kunt u deze functies implementeren.
+**Kan ik deze functie in elke .NET-toepassing gebruiken?**  
+Ja, zolang uw applicatie C#-code kan uitvoeren en de benodigde omgeving is ingesteld, kunt u deze functies implementeren.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het toevoegen van interactiviteit aan PDF's?**
-   - Veelvoorkomende problemen zijn onder andere de onjuiste positionering van elementen of acties die niet worden geactiveerd vanwege verkeerd geconfigureerde eigenschappen. Zorg ervoor dat alle coördinaten en instellingen worden gecontroleerd aan de hand van de lay-out van uw document.
+**Wat zijn enkele veelvoorkomende problemen bij het toevoegen van interactiviteit aan PDF's?**  
+Veelvoorkomende problemen zijn onder andere de onjuiste positionering van elementen of acties die niet worden geactiveerd vanwege verkeerd geconfigureerde eigenschappen. Zorg ervoor dat alle coördinaten en instellingen worden gecontroleerd aan de hand van de lay-out van uw document.

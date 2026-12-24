@@ -178,20 +178,20 @@ Hai imparato a creare un PDF con elementi trasparenti utilizzando Aspose.PDF per
 
 ## Sezione FAQ
 
-1. **Posso utilizzare Aspose.PDF per Java senza acquistare una licenza?**
-   - Sì, puoi provare la versione di prova gratuita con funzionalità limitate.
+**Posso utilizzare Aspose.PDF per Java senza acquistare una licenza?**  
+Sì, puoi provare la versione di prova gratuita con funzionalità limitate.
 
-2. **Come posso gestire file PDF di grandi dimensioni in Java con Aspose.PDF?**
-   - Ottimizza l'utilizzo delle risorse e gestisci la memoria in modo efficiente per gestire documenti di grandi dimensioni.
+**Come posso gestire file PDF di grandi dimensioni in Java con Aspose.PDF?**  
+Ottimizza l'utilizzo delle risorse e gestisci la memoria in modo efficiente per gestire documenti di grandi dimensioni.
 
-3. **Quali sono alcuni problemi comuni durante la configurazione di Aspose.PDF?**
-   - Assicurarsi che tutte le dipendenze siano state aggiunte correttamente e che l'ambiente sia configurato correttamente.
+**Quali sono alcuni problemi comuni durante la configurazione di Aspose.PDF?**  
+Assicurarsi che tutte le dipendenze siano state aggiunte correttamente e che l'ambiente sia configurato correttamente.
 
-4. **Posso aggiungere la trasparenza anche alle immagini?**
-   - Sebbene questo tutorial si concentri su forme e testo, puoi applicare concetti simili alle immagini utilizzando `ImageStamp`.
+**Posso aggiungere la trasparenza anche alle immagini?**  
+Sebbene questo tutorial si concentri su forme e testo, puoi applicare concetti simili alle immagini utilizzando `ImageStamp`.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.PDF per Java?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/java/) per guide ed esempi completi.
+**Dove posso trovare altri esempi di utilizzo di Aspose.PDF per Java?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/java/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/java/).

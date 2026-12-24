@@ -129,16 +129,21 @@ Du har lärt dig hur du lägger till sidnummer i PDF-dokument med Aspose.PDF fö
 **Nästa steg**Utforska ytterligare funktioner i Aspose.PDF, som textutvinning eller PDF-konvertering, för att bredda dina dokumenthanteringsmöjligheter.
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan förgrunds- och bakgrundsstämplar?**
-   - Förgrundsstämplar visas ovanpå innehållet, medan bakgrundsstämplar visas bakom det.
-2. **Kan jag ändra teckensnittet på sidnumren?**
-   - Ja, använd `FontRepository` för att välja olika teckensnitt och stilar.
-3. **Hur kan jag hantera stora PDF-filer effektivt?**
-   - Använd Aspose.PDFs minneshanteringsfunktioner och optimera din kod för bättre prestanda.
-4. **Vad händer om sökvägen till min dokumentkatalog är felaktig?**
-   - Dubbelkolla sökvägarna som anges i `dataDir` och `outputDir`.
-5. **Kan jag anpassa sidnummerformatet ytterligare?**
-   - Ja, ändra strängformatet inom `setFormat()` för att passa dina preferenser.
+
+**Vad är skillnaden mellan förgrunds- och bakgrundsstämplar?**  
+Förgrundsstämplar visas ovanpå innehållet, medan bakgrundsstämplar visas bakom det.
+
+**Kan jag ändra teckensnittet på sidnumren?**  
+Ja, använd `FontRepository` för att välja olika teckensnitt och stilar.
+
+**Hur kan jag hantera stora PDF-filer effektivt?**  
+Använd Aspose.PDFs minneshanteringsfunktioner och optimera din kod för bättre prestanda.
+
+**Vad händer om sökvägen till min dokumentkatalog är felaktig?**  
+Dubbelkolla sökvägarna som anges i `dataDir` och `outputDir`.
+
+**Kan jag anpassa sidnummerformatet ytterligare?**  
+Ja, ändra strängformatet inom `setFormat()` för att passa dina preferenser.
 
 ## Resurser
 - [Aspose.PDF Java-dokumentation](https://reference.aspose.com/pdf/java/)

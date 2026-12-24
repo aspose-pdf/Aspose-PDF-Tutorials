@@ -149,16 +149,20 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren en het v
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met versleutelde PDF's?**
-   - Gebruik `Document`'S `setPassword(String password)` methode voordat u het document laadt.
-2. **Kan ik niet-aaneengesloten pagina's extraheren?**
-   - Ja, u kunt een nieuw document maken en de geselecteerde pagina's één voor één toevoegen.
-3. **Is het mogelijk om geëxtraheerde pagina's in verschillende formaten op te slaan?**
-   - Aspose.PDF ondersteunt het opslaan van documenten in verschillende formaten, zoals XPS of afbeeldingen.
-4. **Wat moet ik doen als ik prestatieproblemen ervaar?**
-   - Optimaliseer uw code zodat alleen de benodigde pagina's worden verwerkt en het geheugen effectief wordt beheerd.
-5. **Kan deze functionaliteit in een webapplicatie worden geïntegreerd?**
-   - Absoluut! Je kunt Aspose.PDF implementeren als onderdeel van backend-services in Java-gebaseerde webapplicaties.
+**Hoe ga ik om met versleutelde PDF's?**  
+Gebruik `Document`'S `setPassword(String password)` methode voordat u het document laadt.
+
+**Kan ik niet-aaneengesloten pagina's extraheren?**  
+Ja, u kunt een nieuw document maken en de geselecteerde pagina's één voor één toevoegen.
+
+**Is het mogelijk om geëxtraheerde pagina's in verschillende formaten op te slaan?**  
+Aspose.PDF ondersteunt het opslaan van documenten in verschillende formaten, zoals XPS of afbeeldingen.
+
+**Wat moet ik doen als ik prestatieproblemen ervaar?**  
+Optimaliseer uw code zodat alleen de benodigde pagina's worden verwerkt en het geheugen effectief wordt beheerd.
+
+**Kan deze functionaliteit in een webapplicatie worden geïntegreerd?**  
+Absoluut! Je kunt Aspose.PDF implementeren als onderdeel van backend-services in Java-gebaseerde webapplicaties.
 
 ## Bronnen
 

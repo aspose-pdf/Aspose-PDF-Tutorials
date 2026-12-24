@@ -128,16 +128,21 @@ Opanowałeś już dodawanie zakładek podrzędnych do plików PDF za pomocą Asp
 Gotowy na ulepszenie swoich plików PDF? Spróbuj wdrożyć te zmiany w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak sprawić, by zakładki były widoczne na wszystkich urządzeniach?**
-   - Aby zapewnić kompatybilność, przeprowadź testy w różnych czytnikach PDF, ponieważ niektóre z nich mogą obsługiwać zakładki inaczej.
-2. **Czy mogę programowo generować zakładki z nagłówków dokumentów?**
-   - Tak, użyj funkcji wyodrębniania tekstu programu Aspose.PDF, aby identyfikować i tworzyć zakładki na podstawie nagłówków.
-3. **Jakie są korzyści z używania zakładek dziecięcych?**
-   - Stanowią uporządkowany system nawigacyjny, który usprawnia korzystanie ze strony poprzez grupowanie powiązanych treści.
-4. **Czy w Aspose.PDF dla platformy .NET można dodawać obrazy i ikony do zakładek?**
-   - Choć bezpośrednie wstawianie obrazów do tekstu zakładki nie jest obsługiwane, wskazówki wizualne można wdrożyć za pomocą stylizacji i projektu dokumentu.
-5. **Jak obsługiwać aktualizacje w dużych plikach PDF, nie tracąc istniejących zakładek?**
-   - Załaduj dokument, zastosuj zmiany, a następnie zapisz ponownie, aby zachować zakładki, o ile nie zostały wyraźnie zmienione.
+
+**Jak sprawić, by zakładki były widoczne na wszystkich urządzeniach?**  
+Aby zapewnić kompatybilność, przeprowadź testy w różnych czytnikach PDF, ponieważ niektóre z nich mogą obsługiwać zakładki inaczej.
+
+**Czy mogę programowo generować zakładki z nagłówków dokumentów?**  
+Tak, użyj funkcji wyodrębniania tekstu programu Aspose.PDF, aby identyfikować i tworzyć zakładki na podstawie nagłówków.
+
+**Jakie są korzyści z używania zakładek dziecięcych?**  
+Stanowią uporządkowany system nawigacyjny, który usprawnia korzystanie ze strony poprzez grupowanie powiązanych treści.
+
+**Czy w Aspose.PDF dla platformy .NET można dodawać obrazy i ikony do zakładek?**  
+Choć bezpośrednie wstawianie obrazów do tekstu zakładki nie jest obsługiwane, wskazówki wizualne można wdrożyć za pomocą stylizacji i projektu dokumentu.
+
+**Jak obsługiwać aktualizacje w dużych plikach PDF, nie tracąc istniejących zakładek?**  
+Załaduj dokument, zastosuj zmiany, a następnie zapisz ponownie, aby zachować zakładki, o ile nie zostały wyraźnie zmienione.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

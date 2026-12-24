@@ -171,20 +171,20 @@ Para uma exploração mais aprofundada, considere se aprofundar em outros recurs
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença temporária para o Aspose.PDF?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções para solicitar uma licença temporária.
+**Como obtenho uma licença temporária para o Aspose.PDF?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções para solicitar uma licença temporária.
 
-2. **Posso modificar metadados de PDFs sem ter acesso ao conteúdo do arquivo?**
-   - Sim, os metadados podem ser modificados independentemente do conteúdo do documento.
+**Posso modificar metadados de PDFs sem ter acesso ao conteúdo do arquivo?**  
+Sim, os metadados podem ser modificados independentemente do conteúdo do documento.
 
-3. **Qual é a melhor prática para definir datas de criação de PDF programaticamente?**
-   - Usar `new Date()` em Java para definir a data e hora atuais como data de criação ou modificação.
+**Qual é a melhor prática para definir datas de criação de PDF programaticamente?**  
+Usar `new Date()` em Java para definir a data e hora atuais como data de criação ou modificação.
 
-4. **Como posso solucionar erros de arquivo não encontrado com o Aspose.PDF?**
-   - Verifique se os caminhos dos arquivos de entrada estão corretos e certifique-se de que os arquivos existam nesses locais antes de tentar carregá-los.
+**Como posso solucionar erros de arquivo não encontrado com o Aspose.PDF?**  
+Verifique se os caminhos dos arquivos de entrada estão corretos e certifique-se de que os arquivos existam nesses locais antes de tentar carregá-los.
 
-5. **Vários campos de metadados podem ser atualizados em uma única operação?**
-   - Sim, você pode encadear atualizações no `DocumentInfo` objeto para eficiência.
+**Vários campos de metadados podem ser atualizados em uma única operação?**  
+Sim, você pode encadear atualizações no `DocumentInfo` objeto para eficiência.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

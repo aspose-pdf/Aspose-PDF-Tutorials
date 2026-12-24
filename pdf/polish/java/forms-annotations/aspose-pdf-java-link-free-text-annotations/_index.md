@@ -181,16 +181,21 @@ W tym samouczku omówiliśmy, jak dodawać linki i adnotacje w swobodnym tekści
 Jeśli chcesz spróbować wdrożyć te rozwiązania samodzielnie, zapoznaj się z poniższymi materiałami, aby uzyskać dalszą pomoc.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.PDF dla Java?**
-   - Dodaj go jako zależność Maven lub Gradle w pliku konfiguracyjnym projektu.
-2. **Czy mogę dodać wiele adnotacji do jednej strony?**
-   - Tak, użyj `page.getAnnotations().add(annotation)` wielokrotnie dla każdej adnotacji.
-3. **Jakie są najczęstsze problemy z Aspose.PDF dla Java?**
-   - Błędy licencjonowania, jeśli licencja nie jest ustawiona prawidłowo. Upewnij się, że ścieżka pliku licencji jest poprawna.
-4. **Czy mogę dodatkowo dostosować wygląd adnotacji?**
-   - Oczywiście, sprawdź właściwości takie jak rozmiar czcionki, kolor i obramowanie, aby ulepszyć swoje adnotacje.
-5. **Co mam zrobić, jeśli mój plik PDF nie został zaktualizowany po zapisaniu?**
-   - Sprawdź, czy zapisujesz zmiany w prawidłowej ścieżce pliku i upewnij się, że nie występują żadne problemy z uprawnieniami zapisu.
+
+**Jak zainstalować Aspose.PDF dla Java?**  
+Dodaj go jako zależność Maven lub Gradle w pliku konfiguracyjnym projektu.
+
+**Czy mogę dodać wiele adnotacji do jednej strony?**  
+Tak, użyj `page.getAnnotations().add(annotation)` wielokrotnie dla każdej adnotacji.
+
+**Jakie są najczęstsze problemy z Aspose.PDF dla Java?**  
+Błędy licencjonowania, jeśli licencja nie jest ustawiona prawidłowo. Upewnij się, że ścieżka pliku licencji jest poprawna.
+
+**Czy mogę dodatkowo dostosować wygląd adnotacji?**  
+Oczywiście, sprawdź właściwości takie jak rozmiar czcionki, kolor i obramowanie, aby ulepszyć swoje adnotacje.
+
+**Co mam zrobić, jeśli mój plik PDF nie został zaktualizowany po zapisaniu?**  
+Sprawdź, czy zapisujesz zmiany w prawidłowej ścieżce pliku i upewnij się, że nie występują żadne problemy z uprawnieniami zapisu.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF dla Java Reference](https://reference.aspose.com/pdf/java/)

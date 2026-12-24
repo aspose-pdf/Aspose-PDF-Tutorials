@@ -140,20 +140,21 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/ReplaceTextPage_out.pdf");
 为了进一步提高你的技能，请浏览 [Aspose的网站](https://reference.aspose.com/pdf/net/) 或者尝试使用不同的文本修改技术来满足您的特定需求。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.PDF for .NET？**
-   - 您可以通过 .NET CLI、包管理器控制台或 NuGet 包管理器 UI 搜索“Aspose.PDF”来安装它。
 
-2. **我可以一次修改多个页面吗？**
-   - 是的，迭代 `pdfDocument.Pages` 收集并根据需要将更改应用到每个页面。
+**如何安装 Aspose.PDF for .NET？**  
+您可以通过 .NET CLI、包管理器控制台或 NuGet 包管理器 UI 搜索“Aspose.PDF”来安装它。
 
-3. **如果我的文本修改不起作用怎么办？**
-   - 确保搜索短语完全匹配，包括区分大小写，并检查代码中是否有任何拼写错误。
+**我可以一次修改多个页面吗？**  
+是的，迭代 `pdfDocument.Pages` 收集并根据需要将更改应用到每个页面。
 
-4. **如何使用 Aspose.PDF 更改文本颜色？**
-   - 使用 `TextState.ForegroundColor` 使用以下方法设置所需的颜色 `Aspose。Pdf.Color.FromRgb()`.
+**如果我的文本修改不起作用怎么办？**  
+确保搜索短语完全匹配，包括区分大小写，并检查代码中是否有任何拼写错误。
 
-5. **使用 Aspose.PDF 处理的 PDF 数量有限制吗？**
-   - 没有固有的限制，但处理大量文件可能需要高效的资源管理以及可能的批处理技术。
+**如何使用 Aspose.PDF 更改文本颜色？**  
+使用 `TextState.ForegroundColor` 使用以下方法设置所需的颜色 `Aspose。Pdf.Color.FromRgb()`.
+
+**使用 Aspose.PDF 处理的 PDF 数量有限制吗？**  
+没有固有的限制，但处理大量文件可能需要高效的资源管理以及可能的批处理技术。
 
 ## 资源
 - **文档**： [Aspose.PDF for .NET 文档](https://reference.aspose.com/pdf/net/)

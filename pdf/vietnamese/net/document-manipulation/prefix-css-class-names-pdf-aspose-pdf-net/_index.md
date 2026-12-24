@@ -146,16 +146,20 @@ Sẵn sàng dùng thử chưa? Hãy thử nghiệm các dự án của bạn và
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc thêm tiền tố vào tên lớp CSS khi chuyển đổi HTML là gì?**
-   - Để đảm bảo kiểu dáng duy nhất trên nhiều tài liệu được chuyển đổi, tránh xung đột.
-2. **Tôi có thể tùy chỉnh tiền tố cho các lớp CSS vượt quá hai phân đoạn không?**
-   - Có, bạn có thể chỉ định bất kỳ chuỗi nào làm tiền tố để đáp ứng nhu cầu của mình.
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi PDF sang HTML như thế nào?**
-   - Sử dụng khối try-catch để nắm bắt và ghi lại các ngoại lệ nhằm khắc phục sự cố.
-4. **Có thể chuyển đổi nhiều tệp PDF cùng lúc bằng Aspose.PDF không?**
-   - Hoàn toàn đúng! Xử lý hàng loạt có thể được thực hiện bằng cách lặp lại qua một tập hợp các tài liệu.
-5. **Yêu cầu hệ thống để chạy Aspose.PDF là gì?**
-   - Đảm bảo bạn đã cài đặt .NET Framework hoặc .NET Core và có đủ bộ nhớ để xử lý các tệp lớn.
+**Mục đích của việc thêm tiền tố vào tên lớp CSS khi chuyển đổi HTML là gì?**  
+Để đảm bảo kiểu dáng duy nhất trên nhiều tài liệu được chuyển đổi, tránh xung đột.
+
+**Tôi có thể tùy chỉnh tiền tố cho các lớp CSS vượt quá hai phân đoạn không?**  
+Có, bạn có thể chỉ định bất kỳ chuỗi nào làm tiền tố để đáp ứng nhu cầu của mình.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi PDF sang HTML như thế nào?**  
+Sử dụng khối try-catch để nắm bắt và ghi lại các ngoại lệ nhằm khắc phục sự cố.
+
+**Có thể chuyển đổi nhiều tệp PDF cùng lúc bằng Aspose.PDF không?**  
+Hoàn toàn đúng! Xử lý hàng loạt có thể được thực hiện bằng cách lặp lại qua một tập hợp các tài liệu.
+
+**Yêu cầu hệ thống để chạy Aspose.PDF là gì?**  
+Đảm bảo bạn đã cài đặt .NET Framework hoặc .NET Core và có đủ bộ nhớ để xử lý các tệp lớn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

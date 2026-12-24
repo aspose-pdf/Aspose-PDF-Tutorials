@@ -129,16 +129,21 @@ Vous avez appris à numéroter les pages de vos documents PDF avec Aspose.PDF po
 **Prochaines étapes**: Explorez d'autres fonctionnalités d'Aspose.PDF, telles que l'extraction de texte ou la conversion PDF, pour élargir vos capacités de gestion de documents.
 
 ## Section FAQ
-1. **Quelle est la différence entre les tampons de premier plan et d’arrière-plan ?**
-   - Les tampons de premier plan apparaissent au-dessus du contenu, tandis que les tampons d'arrière-plan sont derrière.
-2. **Puis-je modifier le style de police des numéros de page ?**
-   - Oui, utilisez `FontRepository` pour sélectionner différentes polices et styles.
-3. **Comment puis-je gérer efficacement des fichiers PDF volumineux ?**
-   - Utilisez les fonctionnalités de gestion de la mémoire d'Aspose.PDF et optimisez votre code pour de meilleures performances.
-4. **Que faire si le chemin d’accès à mon répertoire de documents est incorrect ?**
-   - Vérifiez à nouveau les chemins spécifiés dans `dataDir` et `outputDir`.
-5. **Puis-je personnaliser davantage le format des numéros de page ?**
-   - Oui, modifiez le format de la chaîne dans `setFormat()` pour s'adapter à vos préférences.
+
+**Quelle est la différence entre les tampons de premier plan et d’arrière-plan ?**  
+Les tampons de premier plan apparaissent au-dessus du contenu, tandis que les tampons d'arrière-plan sont derrière.
+
+**Puis-je modifier le style de police des numéros de page ?**  
+Oui, utilisez `FontRepository` pour sélectionner différentes polices et styles.
+
+**Comment puis-je gérer efficacement des fichiers PDF volumineux ?**  
+Utilisez les fonctionnalités de gestion de la mémoire d'Aspose.PDF et optimisez votre code pour de meilleures performances.
+
+**Que faire si le chemin d’accès à mon répertoire de documents est incorrect ?**  
+Vérifiez à nouveau les chemins spécifiés dans `dataDir` et `outputDir`.
+
+**Puis-je personnaliser davantage le format des numéros de page ?**  
+Oui, modifiez le format de la chaîne dans `setFormat()` pour s'adapter à vos préférences.
 
 ## Ressources
 - [Documentation Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -114,16 +114,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **XSLT là gì và tại sao lại sử dụng nó?**
-   - XSLT (Chuyển đổi ngôn ngữ bảng định dạng mở rộng) chuyển đổi dữ liệu XML sang các định dạng khác như HTML hoặc PDF, cho phép trình bày nội dung linh hoạt.
-2. **Tôi có thể chuyển đổi các tập tin XML lớn không?**
-   - Có, nhưng hiệu suất có thể thay đổi tùy theo kích thước và độ phức tạp của tệp. Tối ưu hóa cấu trúc XML của bạn để có hiệu quả tốt hơn.
-3. **Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**
-   - Kiểm tra chi tiết ngoại lệ trong mã của bạn để chẩn đoán sự cố với cú pháp XML/XSLT hoặc đường dẫn tệp.
-4. **Aspose.PDF có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng cho mục đích thương mại mà không có giới hạn.
-5. **Phương pháp này có thể sử dụng để xử lý hàng loạt không?**
-   - Hoàn toàn có thể! Tự động chuyển đổi nhiều tệp XML/XSLT thành PDF bằng cách sử dụng vòng lặp trong logic ứng dụng của bạn.
+
+**XSLT là gì và tại sao lại sử dụng nó?**  
+XSLT (Chuyển đổi ngôn ngữ bảng định dạng mở rộng) chuyển đổi dữ liệu XML sang các định dạng khác như HTML hoặc PDF, cho phép trình bày nội dung linh hoạt.
+
+**Tôi có thể chuyển đổi các tập tin XML lớn không?**  
+Có, nhưng hiệu suất có thể thay đổi tùy theo kích thước và độ phức tạp của tệp. Tối ưu hóa cấu trúc XML của bạn để có hiệu quả tốt hơn.
+
+**Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**  
+Kiểm tra chi tiết ngoại lệ trong mã của bạn để chẩn đoán sự cố với cú pháp XML/XSLT hoặc đường dẫn tệp.
+
+**Aspose.PDF có miễn phí sử dụng không?**  
+Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng cho mục đích thương mại mà không có giới hạn.
+
+**Phương pháp này có thể sử dụng để xử lý hàng loạt không?**  
+Hoàn toàn có thể! Tự động chuyển đổi nhiều tệp XML/XSLT thành PDF bằng cách sử dụng vòng lặp trong logic ứng dụng của bạn.
 
 ## Tài nguyên
 Để biết thêm thông tin và tài nguyên:

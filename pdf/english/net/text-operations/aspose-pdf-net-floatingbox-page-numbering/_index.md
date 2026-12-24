@@ -149,16 +149,20 @@ By following this guide, you've learned how to seamlessly integrate page numberi
 
 ## FAQ Section
 
-1. **How do I add page numbers to all pages?**
-   - Loop through each page and apply the FloatingBox with page numbering logic.
-2. **Can I customize the font of the page number text?**
-   - Yes, use `TextFragment` properties to set fonts and styles.
-3. **What if my document has multiple sections with different headers?**
-   - Use conditional logic in your code to apply distinct formatting for each section.
-4. **Is there a limit to how many pages I can add page numbers to?**
-   - No, Aspose.PDF handles large documents efficiently. Ensure you have enough system resources.
-5. **How do I handle dynamic document content where the number of pages might change?**
-   - Recalculate total pages using `$P` placeholder after all content is added.
+**How do I add page numbers to all pages?**  
+Loop through each page and apply the FloatingBox with page numbering logic.
+
+**Can I customize the font of the page number text?**  
+Yes, use `TextFragment` properties to set fonts and styles.
+
+**What if my document has multiple sections with different headers?**  
+Use conditional logic in your code to apply distinct formatting for each section.
+
+**Is there a limit to how many pages I can add page numbers to?**  
+No, Aspose.PDF handles large documents efficiently. Ensure you have enough system resources.
+
+**How do I handle dynamic document content where the number of pages might change?**  
+Recalculate total pages using `$P` placeholder after all content is added.
 
 ## Resources
 

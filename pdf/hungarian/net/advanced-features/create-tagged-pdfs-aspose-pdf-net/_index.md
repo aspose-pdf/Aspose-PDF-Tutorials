@@ -163,20 +163,21 @@ Az Aspose.PDF for .NET segítségével címkézett PDF-ek létrehozása javítja
 Készen áll arra, hogy akadálymentesebb PDF-eket készítsen? Vezesse be a megoldást még ma!
 
 ## GYIK szekció
-1. **Mi az a címkézett PDF?**
-   A címkézett PDF olyan szemantikai címkéket tartalmaz, amelyek struktúrát és jelentést biztosítanak, javítva az akadálymentesítést.
 
-2. **Hogyan kezeljem a kivételeket az Aspose.PDF fájlban?**
-   Használj try-catch blokkokat a kódod körül a kivételek hatékony kezeléséhez.
+**Mi az a címkézett PDF?**  
+A címkézett PDF olyan szemantikai címkéket tartalmaz, amelyek struktúrát és jelentést biztosítanak, javítva az akadálymentesítést.
 
-3. **Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**
-   Igen, megvásárolt licenccel, vagy ideiglenes licenc beszerzésével tesztelési célokra.
+**Hogyan kezeljem a kivételeket az Aspose.PDF fájlban?**  
+Használj try-catch blokkokat a kódod körül a kivételek hatékony kezeléséhez.
 
-4. **Lehetséges címkéket hozzáadni egy meglévő PDF fájlhoz?**
-   Igen, betölthet egy meglévő PDF-et, és módosíthatja a címkézett tartalmát az Aspose.PDF segítségével.
+**Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**  
+Igen, megvásárolt licenccel, vagy ideiglenes licenc beszerzésével tesztelési célokra.
 
-5. **Milyen felhasználási esetei vannak a címkézett PDF-eknek?**
-   Széles körben használják őket kiadványokban, jogi dokumentációban és minden olyan területen, ahol akadálymentes dokumentumformátumok szükségesek.
+**Lehetséges címkéket hozzáadni egy meglévő PDF fájlhoz?**  
+Igen, betölthet egy meglévő PDF-et, és módosíthatja a címkézett tartalmát az Aspose.PDF segítségével.
+
+**Milyen felhasználási esetei vannak a címkézett PDF-eknek?**  
+Széles körben használják őket kiadványokban, jogi dokumentációban és minden olyan területen, ahol akadálymentes dokumentumformátumok szükségesek.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

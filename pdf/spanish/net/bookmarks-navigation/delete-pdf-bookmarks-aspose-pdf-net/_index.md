@@ -156,20 +156,20 @@ Ya dominas la eliminación de marcadores específicos de un PDF con Aspose.PDF p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores crear, modificar y convertir archivos PDF mediante programación en C#.
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca que permite a los desarrolladores crear, modificar y convertir archivos PDF mediante programación en C#.
 
-2. **¿Puedo eliminar varios marcadores a la vez?**
-   - La API permite eliminar marcadores individualmente por título. Si necesita eliminar varios, considere iterar por títulos.
+**¿Puedo eliminar varios marcadores a la vez?**  
+La API permite eliminar marcadores individualmente por título. Si necesita eliminar varios, considere iterar por títulos.
 
-3. **¿Aspose.PDF es de uso gratuito?**
-   - Puedes comenzar con una prueba gratuita y posteriormente optar por una licencia temporal o completa según tus necesidades.
+**¿Aspose.PDF es de uso gratuito?**  
+Puedes comenzar con una prueba gratuita y posteriormente optar por una licencia temporal o completa según tus necesidades.
 
-4. **¿Cómo manejo las excepciones al eliminar marcadores?**
-   - Implemente bloques try-catch en sus operaciones de PDF para gestionar errores como problemas de acceso a archivos o documentos dañados de manera elegante.
+**¿Cómo manejo las excepciones al eliminar marcadores?**  
+Implemente bloques try-catch en sus operaciones de PDF para gestionar errores como problemas de acceso a archivos o documentos dañados de manera elegante.
 
-5. **¿Puede utilizarse este método en aplicaciones comerciales?**
-   - Sí, pero se necesita una licencia comprada para un uso comercial completo sin limitaciones de evaluación.
+**¿Puede utilizarse este método en aplicaciones comerciales?**  
+Sí, pero se necesita una licencia comprada para un uso comercial completo sin limitaciones de evaluación.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

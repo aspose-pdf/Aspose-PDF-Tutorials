@@ -134,16 +134,21 @@ Gratulacje! Nauczyłeś się, jak wyodrębniać obrazy z plików PDF za pomocą 
 Gotowy, aby rozwinąć swoje umiejętności? Zanurz się w dokumentacji Aspose.PDF, aby poznać bardziej zaawansowane funkcjonalności!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF for .NET?**
-   - To solidna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i wyodrębnianie treści z dokumentów PDF.
-2. **Czy mogę wyodrębnić obrazy ze wszystkich stron jednocześnie?**
-   - Tak, przejrzyj każdą stronę i jej zasoby, aby pobrać wszystkie obrazy.
-3. **Czy istnieje limit na liczbę obrazów, które można wyodrębnić jednocześnie?**
-   - Nie ma konkretnego limitu, ale należy wziąć pod uwagę wpływ na wydajność dużych plików lub wielu rozpakowań.
-4. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Przed próbą wyodrębnienia zawartości z chronionych dokumentów należy skorzystać z funkcji odszyfrowywania Aspose.PDF.
-5. **Czy można to zintegrować z istniejącymi aplikacjami?**
-   - Oczywiście! Aspose.PDF jest zaprojektowany do bezproblemowej integracji z różnymi środowiskami .NET.
+
+**Do czego służy Aspose.PDF for .NET?**  
+To solidna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i wyodrębnianie treści z dokumentów PDF.
+
+**Czy mogę wyodrębnić obrazy ze wszystkich stron jednocześnie?**  
+Tak, przejrzyj każdą stronę i jej zasoby, aby pobrać wszystkie obrazy.
+
+**Czy istnieje limit na liczbę obrazów, które można wyodrębnić jednocześnie?**  
+Nie ma konkretnego limitu, ale należy wziąć pod uwagę wpływ na wydajność dużych plików lub wielu rozpakowań.
+
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Przed próbą wyodrębnienia zawartości z chronionych dokumentów należy skorzystać z funkcji odszyfrowywania Aspose.PDF.
+
+**Czy można to zintegrować z istniejącymi aplikacjami?**  
+Oczywiście! Aspose.PDF jest zaprojektowany do bezproblemowej integracji z różnymi środowiskami .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

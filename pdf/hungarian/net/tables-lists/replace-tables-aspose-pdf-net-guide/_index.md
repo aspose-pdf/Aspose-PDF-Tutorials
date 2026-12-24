@@ -189,14 +189,15 @@ Ebben az útmutatóban megtanultad, hogyan tölthetsz be, manipulálhatsz és cs
 Következő lépésként érdemes lehet az Aspose.PDF fejlettebb funkcióit is felfedezni, mint például a szövegkinyerés vagy a jegyzetek kezelése. Próbálja meg megvalósítani ezt a megoldást a projektjeiben, hogy kiaknázhassa a benne rejlő összes lehetőséget!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF fájlt?**
-   - Használja a NuGet csomagkezelőt a Visual Studioban vagy a .NET parancssori felületén a fent látható módon.
 
-2. **Lecserélhetek táblázatokat több oldalon egyszerre?**
-   - Igen, ismételje meg az oldalakat a következő használatával: `pdfDocument.Pages` és minden oldalra hasonló logikát alkalmazzon.
+**Hogyan telepíthetem az Aspose.PDF fájlt?**  
+Használja a NuGet csomagkezelőt a Visual Studioban vagy a .NET parancssori felületén a fent látható módon.
 
-3. **Lehetséges két PDF fájlt egyesíteni a módosítások után?**
-   - Abszolút! Az Aspose.PDF metódusokat kínál a dokumentumok zökkenőmentes összefűzésére.
+**Lecserélhetek táblázatokat több oldalon egyszerre?**  
+Igen, ismételje meg az oldalakat a következő használatával: `pdfDocument.Pages` és minden oldalra hasonló logikát alkalmazzon.
 
-4. **Mit tegyek, ha a dokumentumom túl nagy ahhoz, hogy hatékonyan feldolgozhassam?**
-   - Fontold meg a dokumentum felosztását, vagy a kód optimalizálását úgy, hogy csak a szükséges oldalakat dolgozod fel.
+**Lehetséges két PDF fájlt egyesíteni a módosítások után?**  
+Abszolút! Az Aspose.PDF metódusokat kínál a dokumentumok zökkenőmentes összefűzésére.
+
+**Mit tegyek, ha a dokumentumom túl nagy ahhoz, hogy hatékonyan feldolgozhassam?**  
+Fontold meg a dokumentum felosztását, vagy a kód optimalizálását úgy, hogy csak a szükséges oldalakat dolgozod fel.

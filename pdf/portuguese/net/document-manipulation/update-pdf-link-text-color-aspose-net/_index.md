@@ -130,20 +130,21 @@ Agora você aprendeu a atualizar as cores do texto dos links em arquivos PDF usa
 Como próximos passos, considere explorar outros recursos do Aspose.PDF, como manipulação de formulários ou assinaturas digitais, para aprimorar ainda mais os recursos do seu aplicativo.
 
 ## Seção de perguntas frequentes
-1. **Qual é a função principal do Aspose.PDF para .NET?**
-   - Ele permite que os desenvolvedores criem, modifiquem e manipulem arquivos PDF em seus aplicativos.
 
-2. **Posso alterar a cor do texto em outras partes de um PDF?**
-   - Sim, métodos semelhantes podem ser usados para atualizar a cor de qualquer texto identificando sua localização.
+**Qual é a função principal do Aspose.PDF para .NET?**  
+Ele permite que os desenvolvedores criem, modifiquem e manipulem arquivos PDF em seus aplicativos.
 
-3. **E se meu documento contiver várias páginas com links?**
-   - Você precisará iterar em cada página e aplicar a mesma lógica mostrada.
+**Posso alterar a cor do texto em outras partes de um PDF?**  
+Sim, métodos semelhantes podem ser usados para atualizar a cor de qualquer texto identificando sua localização.
 
-4. **Como gerencio licenças para uso comercial?**
-   - Visita [Portal de compras da Aspose](https://purchase.aspose.com/buy) para opções de licenciamento.
+**E se meu documento contiver várias páginas com links?**  
+Você precisará iterar em cada página e aplicar a mesma lógica mostrada.
 
-5. **Quais são alguns problemas comuns ao atualizar as cores dos links?**
-   - Certifique-se de que sua área de pesquisa esteja definida corretamente e que as anotações sejam identificadas com precisão para evitar fragmentos de texto ausentes.
+**Como gerencio licenças para uso comercial?**  
+Visita [Portal de compras da Aspose](https://purchase.aspose.com/buy) para opções de licenciamento.
+
+**Quais são alguns problemas comuns ao atualizar as cores dos links?**  
+Certifique-se de que sua área de pesquisa esteja definida corretamente e que as anotações sejam identificadas com precisão para evitar fragmentos de texto ausentes.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

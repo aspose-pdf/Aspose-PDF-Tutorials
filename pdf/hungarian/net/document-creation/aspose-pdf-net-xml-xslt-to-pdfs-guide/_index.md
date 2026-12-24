@@ -114,16 +114,21 @@ Az útmutató követésével megtanultad, hogyan alakíthatsz át XML adatokat X
 Próbálja meg ezt a megoldást megvalósítani a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Mi az XSLT és miért használjuk?**
-   - Az XSLT (Extensible Stylesheet Language Transformations) XML adatokat alakít át más formátumokba, például HTML-be vagy PDF-be, lehetővé téve a rugalmas tartalommegjelenítést.
-2. **Át tudok konvertálni nagy XML fájlokat?**
-   - Igen, de a teljesítmény a fájlmérettől és a bonyolultságtól függően változhat. Optimalizálja XML struktúráját a jobb hatékonyság érdekében.
-3. **Hogyan kezeljem a konvertálás során fellépő hibákat?**
-   - Az XML/XSLT szintaxissal vagy fájlelérési útvonalakkal kapcsolatos problémák diagnosztizálásához ellenőrizze a kódban található kivételek részleteit.
-4. **Ingyenesen használható az Aspose.PDF?**
-   - Létezik próbaverzió, de a korlátozás nélküli kereskedelmi felhasználáshoz licenc szükséges.
-5. **Használható ez a módszer kötegelt feldolgozásra?**
-   - Abszolút! Automatizálja több XML/XSLT fájl PDF formátumba konvertálását az alkalmazáslogikában található ciklusok segítségével.
+
+**Mi az XSLT és miért használjuk?**  
+Az XSLT (Extensible Stylesheet Language Transformations) XML adatokat alakít át más formátumokba, például HTML-be vagy PDF-be, lehetővé téve a rugalmas tartalommegjelenítést.
+
+**Át tudok konvertálni nagy XML fájlokat?**  
+Igen, de a teljesítmény a fájlmérettől és a bonyolultságtól függően változhat. Optimalizálja XML struktúráját a jobb hatékonyság érdekében.
+
+**Hogyan kezeljem a konvertálás során fellépő hibákat?**  
+Az XML/XSLT szintaxissal vagy fájlelérési útvonalakkal kapcsolatos problémák diagnosztizálásához ellenőrizze a kódban található kivételek részleteit.
+
+**Ingyenesen használható az Aspose.PDF?**  
+Létezik próbaverzió, de a korlátozás nélküli kereskedelmi felhasználáshoz licenc szükséges.
+
+**Használható ez a módszer kötegelt feldolgozásra?**  
+Abszolút! Automatizálja több XML/XSLT fájl PDF formátumba konvertálását az alkalmazáslogikában található ciklusok segítségével.
 
 ## Erőforrás
 További információkért és forrásokért:

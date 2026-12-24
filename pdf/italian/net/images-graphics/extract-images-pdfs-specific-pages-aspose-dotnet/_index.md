@@ -136,16 +136,21 @@ In questo tutorial, hai imparato come estrarre immagini da pagine specifiche di 
 Non esitate a contattarci sui forum della community se riscontrate difficoltà o avete domande. Buona programmazione!
 
 ## Sezione FAQ
-1. **Come gestire i file PDF di grandi dimensioni?**
-   - Utilizzare tecniche di gestione della memoria e valutare la possibilità di suddividere le attività su più thread.
-2. **Posso estrarre le immagini da tutte le pagine contemporaneamente?**
-   - Sì, regolando il `StartPage` E `EndPage` proprietà per coprire l'intervallo desiderato.
-3. **In quali formati possono essere salvate le immagini estratte?**
-   - Mentre l'esempio salva come JPEG, Aspose.PDF supporta vari formati di immagine come PNG e BMP.
-4. **Esiste una versione gratuita di Aspose.PDF per .NET?**
-   - Sì, con alcune limitazioni. Potrebbe essere necessario acquistare una licenza per usufruire di tutte le funzionalità.
-5. **Come posso risolvere i problemi di estrazione?**
-   - Controlla i messaggi di errore nella console o nei registri; assicurati che il PDF non sia danneggiato e che i percorsi siano impostati correttamente.
+
+**Come gestire i file PDF di grandi dimensioni?**  
+Utilizzare tecniche di gestione della memoria e valutare la possibilità di suddividere le attività su più thread.
+
+**Posso estrarre le immagini da tutte le pagine contemporaneamente?**  
+Sì, regolando il `StartPage` E `EndPage` proprietà per coprire l'intervallo desiderato.
+
+**In quali formati possono essere salvate le immagini estratte?**  
+Mentre l'esempio salva come JPEG, Aspose.PDF supporta vari formati di immagine come PNG e BMP.
+
+**Esiste una versione gratuita di Aspose.PDF per .NET?**  
+Sì, con alcune limitazioni. Potrebbe essere necessario acquistare una licenza per usufruire di tutte le funzionalità.
+
+**Come posso risolvere i problemi di estrazione?**  
+Controlla i messaggi di errore nella console o nei registri; assicurati che il PDF non sia danneggiato e che i percorsi siano impostati correttamente.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

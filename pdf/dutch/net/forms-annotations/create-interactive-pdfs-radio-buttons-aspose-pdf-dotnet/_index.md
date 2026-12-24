@@ -153,16 +153,21 @@ Wanneer u met Aspose.PDF voor .NET werkt, dient u rekening te houden met de volg
 Het maken en configureren van PDF-documenten met keuzerondjes in .NET met Aspose.PDF is een eenvoudig proces. Door deze tutorial te volgen, hebt u de vaardigheden verworven die nodig zijn om interactieve PDF's te genereren die de gebruikersbetrokkenheid kunnen vergroten en gegevensverzamelingsprocessen kunnen stroomlijnen. Ontdek de aanvullende functies van Aspose.PDF voor meer geavanceerde mogelijkheden voor documentbewerking.
 
 ## FAQ-sectie
-1. **Wat zijn enkele alternatieven voor Aspose.PDF voor .NET?**
-   - Alternatieven zijn onder andere iTextSharp, PDFsharp en Docotic.Pdf. Elk heeft unieke functies en licentiemodellen.
-2. **Hoe voeg ik meer keuzerondjes toe?**
-   - Maak eenvoudig extra `RadioButtonOptionField` instanties en voeg ze toe aan de `RadioButtonField`.
-3. **Kan ik het uiterlijk van keuzerondjes verder aanpassen?**
-   - Ja, verken de eigenschappen van `RadioButtonOptionField` voor geavanceerde styling.
-4. **Is Aspose.PDF geschikt voor grootschalige documentverwerking?**
-   - Absoluut, het is ontworpen om uitgebreide PDF-bewerkingen efficiënt uit te voeren.
-5. **Hoe los ik problemen op met het opslaan van documenten?**
-   - Controleer de bestandspaden en zorg dat u de juiste machtigingen hebt.
+
+**Wat zijn enkele alternatieven voor Aspose.PDF voor .NET?**  
+Alternatieven zijn onder andere iTextSharp, PDFsharp en Docotic.Pdf. Elk heeft unieke functies en licentiemodellen.
+
+**Hoe voeg ik meer keuzerondjes toe?**  
+Maak eenvoudig extra `RadioButtonOptionField` instanties en voeg ze toe aan de `RadioButtonField`.
+
+**Kan ik het uiterlijk van keuzerondjes verder aanpassen?**  
+Ja, verken de eigenschappen van `RadioButtonOptionField` voor geavanceerde styling.
+
+**Is Aspose.PDF geschikt voor grootschalige documentverwerking?**  
+Absoluut, het is ontworpen om uitgebreide PDF-bewerkingen efficiënt uit te voeren.
+
+**Hoe los ik problemen op met het opslaan van documenten?**  
+Controleer de bestandspaden en zorg dat u de juiste machtigingen hebt.
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

@@ -127,16 +127,21 @@ Dans ce tutoriel, nous avons expliqué comment configurer et utiliser Aspose.PDF
 Prenez ces connaissances et commencez à transformer vos flux de travail PDF dès aujourd’hui !
 
 ## Section FAQ
-1. **Qu'est-ce que la mise en page N-up ?**
-   - La mise en page N-up fait référence à la combinaison de plusieurs pages d'un document en une seule en spécifiant des lignes et des colonnes, optimisant ainsi l'utilisation de l'espace.
-2. **Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des méthodes efficaces en termes de mémoire, comme le traitement par lots, et assurez-vous d’éliminer correctement les objets.
-3. **MakeNUp peut-il ajuster automatiquement la taille de la page ?**
-   - Oui, il permet des paramètres supplémentaires pour personnaliser la taille de la page de sortie au-delà des paramètres par défaut.
-4. **Qu'est-ce qu'une version d'essai gratuite d'Aspose.PDF ?**
-   - Une licence temporaire peut être obtenue à des fins d'évaluation auprès de [Section de téléchargement d'Aspose](https://releases.aspose.com/pdf/net/).
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Le forum communautaire Aspose fournit de nombreuses ressources et options d'assistance à leur [page d'assistance](https://forum.aspose.com/c/pdf/10).
+
+**Qu'est-ce que la mise en page N-up ?**  
+La mise en page N-up fait référence à la combinaison de plusieurs pages d'un document en une seule en spécifiant des lignes et des colonnes, optimisant ainsi l'utilisation de l'espace.
+
+**Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des méthodes efficaces en termes de mémoire, comme le traitement par lots, et assurez-vous d’éliminer correctement les objets.
+
+**MakeNUp peut-il ajuster automatiquement la taille de la page ?**  
+Oui, il permet des paramètres supplémentaires pour personnaliser la taille de la page de sortie au-delà des paramètres par défaut.
+
+**Qu'est-ce qu'une version d'essai gratuite d'Aspose.PDF ?**  
+Une licence temporaire peut être obtenue à des fins d'évaluation auprès de [Section de téléchargement d'Aspose](https://releases.aspose.com/pdf/net/).
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Le forum communautaire Aspose fournit de nombreuses ressources et options d'assistance à leur [page d'assistance](https://forum.aspose.com/c/pdf/10).
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés et des références API sur le [Page de documentation Aspose.PDF](https://reference.aspose.com/pdf/net/).

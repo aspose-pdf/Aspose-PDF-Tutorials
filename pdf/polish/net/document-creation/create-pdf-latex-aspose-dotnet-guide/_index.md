@@ -144,20 +144,21 @@ Zapoznaj się z dodatkowymi opcjami dostosowywania dostępnymi w Aspose.PDF, tak
 Gotowy, aby wykorzystać swoje umiejętności w praktyce? Wdróż to rozwiązanie już teraz i zobacz, jak może usprawnić proces tworzenia dokumentów!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**  
-   Jest to biblioteka umożliwiająca programistom wydajne tworzenie i manipulowanie plikami PDF w aplikacjach .NET.
 
-2. **Czy mogę używać skryptów LaTeX z innymi bibliotekami?**  
-   Choć to możliwe, użycie Aspose.PDF zapewnia bezproblemową integrację i solidne funkcje dostosowane do tworzenia złożonych dokumentów.
+**Czym jest Aspose.PDF dla .NET?**  
+Jest to biblioteka umożliwiająca programistom wydajne tworzenie i manipulowanie plikami PDF w aplikacjach .NET.
 
-3. **Jak radzić sobie z dużymi wyrażeniami matematycznymi?**  
-   Podziel wyrażenie na mniejsze części lub zoptymalizuj ustawienia renderowania w Aspose.PDF.
+**Czy mogę używać skryptów LaTeX z innymi bibliotekami?**  
+Choć to możliwe, użycie Aspose.PDF zapewnia bezproblemową integrację i solidne funkcje dostosowane do tworzenia złożonych dokumentów.
 
-4. **Czy liczba stron w pliku PDF jest ograniczona?**  
-   Nie ma sztywnych ograniczeń w zakresie praktycznych ograniczeń pamięci, ale zawsze należy brać pod uwagę techniki optymalizacji wydajności.
+**Jak radzić sobie z dużymi wyrażeniami matematycznymi?**  
+Podziel wyrażenie na mniejsze części lub zoptymalizuj ustawienia renderowania w Aspose.PDF.
 
-5. **Jakie platformy obsługuje Aspose.PDF dla .NET?**  
-   Obsługuje różne środowiska .NET, w tym Windows, Linux i macOS, w których obsługiwana jest platforma .NET.
+**Czy liczba stron w pliku PDF jest ograniczona?**  
+Nie ma sztywnych ograniczeń w zakresie praktycznych ograniczeń pamięci, ale zawsze należy brać pod uwagę techniki optymalizacji wydajności.
+
+**Jakie platformy obsługuje Aspose.PDF dla .NET?**  
+Obsługuje różne środowiska .NET, w tym Windows, Linux i macOS, w których obsługiwana jest platforma .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

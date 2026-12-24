@@ -160,16 +160,21 @@ Ebben az útmutatóban megtanultad, hogyan lehet hatékonyan kitakarni a PDF old
 A következő lépések magukban foglalhatják a szerkesztési folyamatok automatizálását nagyobb rendszerekben, vagy a PDF-kezelési képességek integrálását webes alkalmazásokba.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET?**
-   - Egy hatékony könyvtár PDF dokumentumok .NET alkalmazásokban történő kezeléséhez, amely kiterjedt funkciókat kínál, beleértve a szerkesztést is.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**
-   - Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes licenc igénylése értékelési célokra.
-3. **Használhatom az Aspose.PDF-et más programozási nyelvekkel?**
-   - Igen, az Aspose PDF könyvtárakat kínál különféle nyelvekhez, beleértve a Java, C++ és egyebeket.
-4. **Milyen gyakori problémák merülnek fel PDF-ek szerkesztése során?**
-   - Gyakori problémák közé tartozik a helytelen feliratozás elhelyezés vagy a színeltérések – mindig ellenőrizze a koordinátákat és a vizuális beállításokat.
-5. **Hogyan optimalizálhatom a teljesítményt nagy PDF fájlok feldolgozásakor?**
-   - Alkalmazzon hatékony memóriakezelési gyakorlatokat, és fontolja meg a dokumentumok kisebb részekre bontását a párhuzamos feldolgozás érdekében.
+
+**Mi az Aspose.PDF .NET?**  
+Egy hatékony könyvtár PDF dokumentumok .NET alkalmazásokban történő kezeléséhez, amely kiterjedt funkciókat kínál, beleértve a szerkesztést is.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?**  
+Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes licenc igénylése értékelési célokra.
+
+**Használhatom az Aspose.PDF-et más programozási nyelvekkel?**  
+Igen, az Aspose PDF könyvtárakat kínál különféle nyelvekhez, beleértve a Java, C++ és egyebeket.
+
+**Milyen gyakori problémák merülnek fel PDF-ek szerkesztése során?**  
+Gyakori problémák közé tartozik a helytelen feliratozás elhelyezés vagy a színeltérések – mindig ellenőrizze a koordinátákat és a vizuális beállításokat.
+
+**Hogyan optimalizálhatom a teljesítményt nagy PDF fájlok feldolgozásakor?**  
+Alkalmazzon hatékony memóriakezelési gyakorlatokat, és fontolja meg a dokumentumok kisebb részekre bontását a párhuzamos feldolgozás érdekében.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

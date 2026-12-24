@@ -160,20 +160,20 @@ Bây giờ bạn đã biết cách chuyển đổi các trang PDF thành hình �
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Tôi có thể chuyển đổi các trang PDF sang các định dạng hình ảnh khác bằng Aspose.PDF không?**
-   - Có, bạn cũng có thể chuyển đổi các trang PDF sang PNG hoặc TIFF bằng cách thay đổi `JpegDevice` lớp cho lớp thiết bị tương ứng.
+**Tôi có thể chuyển đổi các trang PDF sang các định dạng hình ảnh khác bằng Aspose.PDF không?**  
+Có, bạn cũng có thể chuyển đổi các trang PDF sang PNG hoặc TIFF bằng cách thay đổi `JpegDevice` lớp cho lớp thiết bị tương ứng.
 
-2. **Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để bắt và xử lý các ngoại lệ một cách hiệu quả.
+**Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để bắt và xử lý các ngoại lệ một cách hiệu quả.
 
-3. **Aspose.PDF có miễn phí cho mục đích thương mại không?**
-   - Có phiên bản dùng thử, nhưng nếu muốn sử dụng cho mục đích thương mại, bạn cần phải mua giấy phép.
+**Aspose.PDF có miễn phí cho mục đích thương mại không?**  
+Có phiên bản dùng thử, nhưng nếu muốn sử dụng cho mục đích thương mại, bạn cần phải mua giấy phép.
 
-4. **Tôi có thể điều chỉnh chất lượng hình ảnh và độ phân giải một cách linh hoạt không?**
-   - Có, các thông số có thể điều chỉnh dựa trên nhu cầu cụ thể của bạn về chất lượng và độ phân giải.
+**Tôi có thể điều chỉnh chất lượng hình ảnh và độ phân giải một cách linh hoạt không?**  
+Có, các thông số có thể điều chỉnh dựa trên nhu cầu cụ thể của bạn về chất lượng và độ phân giải.
 
-5. **Một số biện pháp tốt nhất để quản lý bộ nhớ đối với các tệp PDF lớn là gì?**
-   - Sử dụng luồng hiệu quả và cân nhắc xử lý tài liệu theo từng phần nếu chúng quá lớn để quản lý việc sử dụng bộ nhớ.
+**Một số biện pháp tốt nhất để quản lý bộ nhớ đối với các tệp PDF lớn là gì?**  
+Sử dụng luồng hiệu quả và cân nhắc xử lý tài liệu theo từng phần nếu chúng quá lớn để quản lý việc sử dụng bộ nhớ.
 
 ## Tài nguyên
 

@@ -150,16 +150,21 @@ document.Save(outputDirectory + "CustomTag.pdf");
 **后续步骤**：试验 Aspose.PDF 提供的附加功能，例如表单创建或数字签名，以进一步扩展您的文档处理能力。
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.PDF 为我的 PDF 设置语言？**
-   - 使用 `SetLanguage("en-US")` 在 `ITaggedContent` 目的。
-2. **我可以在一个 PDF 文档中添加多个部分吗？**
-   - 是的，创建并附加多个 `SectElement` 对象到根元素。
-3. **Aspose.PDF 中的自定义标签有什么用途？**
-   - 它们定义内容中的语义角色，辅助辅助工具。
-4. **是否可以使用 Aspose.PDF 保存带有特定元数据的 PDF？**
-   - 是的，您可以在保存文档之前设置各种元数据属性。
-5. **我可以在商业项目中使用 Aspose.PDF 吗？**
-   - 当然可以，但请确保您拥有适当的商业使用许可证。
+
+**如何使用 Aspose.PDF 为我的 PDF 设置语言？**  
+使用 `SetLanguage("en-US")` 在 `ITaggedContent` 目的。
+
+**我可以在一个 PDF 文档中添加多个部分吗？**  
+是的，创建并附加多个 `SectElement` 对象到根元素。
+
+**Aspose.PDF 中的自定义标签有什么用途？**  
+它们定义内容中的语义角色，辅助辅助工具。
+
+**是否可以使用 Aspose.PDF 保存带有特定元数据的 PDF？**  
+是的，您可以在保存文档之前设置各种元数据属性。
+
+**我可以在商业项目中使用 Aspose.PDF 吗？**  
+当然可以，但请确保您拥有适当的商业使用许可证。
 
 ## 资源
 - [文档](https://reference.aspose.com/pdf/net/)

@@ -157,20 +157,21 @@ Sie haben nun gelernt, wie Sie ein getaggtes PDF erstellen mit **Aspose.PDF für
 Bereit, tiefer einzutauchen? Schauen Sie sich unsere Ressourcen unten an!
 
 ## FAQ-Bereich
-1. **Was ist ein getaggtes PDF?**
-   Ein getaggtes PDF verwendet eine logische Struktur von Tags für eine bessere Zugänglichkeit und Navigation.
-   
-2. **Wie stelle ich sicher, dass mein Dokument barrierefrei ist?**
-   Verwenden Sie Tags effektiv, legen Sie Sprachattribute fest und fügen Sie alternativen Text für Bilder ein.
 
-3. **Kann Aspose.PDF große Dokumente effizient verarbeiten?**
-   Ja, mit den richtigen Techniken zur Speicherverwaltung und Ressourcenoptimierung.
+**Was ist ein getaggtes PDF?**  
+Ein getaggtes PDF verwendet eine logische Struktur von Tags für eine bessere Zugänglichkeit und Navigation.
 
-4. **Welche Java-Versionen sind mit Aspose.PDF kompatibel?**
-   JDK 8 oder höher wird empfohlen.
+**Wie stelle ich sicher, dass mein Dokument barrierefrei ist?**  
+Verwenden Sie Tags effektiv, legen Sie Sprachattribute fest und fügen Sie alternativen Text für Bilder ein.
 
-5. **Wo finde ich weitere Beispiele und Dokumentation?**
-   Besuchen Sie die [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/java/).
+**Kann Aspose.PDF große Dokumente effizient verarbeiten?**  
+Ja, mit den richtigen Techniken zur Speicherverwaltung und Ressourcenoptimierung.
+
+**Welche Java-Versionen sind mit Aspose.PDF kompatibel?**  
+JDK 8 oder höher wird empfohlen.
+
+**Wo finde ich weitere Beispiele und Dokumentation?**  
+Besuchen Sie die [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/java/).
 
 ## Ressourcen
 - **Dokumentation**: [Aspose PDF für Java-Dokumente](https://reference.aspose.com/pdf/java/)

@@ -127,16 +127,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách chuyển đ
 - Tích hợp chức năng chuyển đổi vào dự án của bạn.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Sự khác biệt giữa chuyển đổi PCL sang PDF trực tiếp và theo luồng là gì?**
-   - Chuyển đổi trực tiếp đọc từ tệp, trong khi chuyển đổi dựa trên luồng sử dụng luồng trong bộ nhớ để mang lại tính linh hoạt.
-2. **Tôi có thể sử dụng Aspose.PDF với các nền tảng .NET khác như ASP.NET Core không?**
-   - Có, Aspose.PDF tương thích với nhiều nền tảng .NET bao gồm ASP.NET Core.
-3. **Tôi phải xử lý các tệp PCL lớn như thế nào trong quá trình chuyển đổi?**
-   - Hãy cân nhắc sử dụng chuyển đổi dựa trên luồng để quản lý bộ nhớ hiệu quả hơn.
-4. **Những hạn chế của việc chuyển đổi PCL sang PDF là gì?**
-   - Mặc dù Aspose.PDF hỗ trợ nhiều tính năng, một số lệnh PCL phức tạp có thể không chuyển đổi hoàn hảo.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Sự khác biệt giữa chuyển đổi PCL sang PDF trực tiếp và theo luồng là gì?**  
+Chuyển đổi trực tiếp đọc từ tệp, trong khi chuyển đổi dựa trên luồng sử dụng luồng trong bộ nhớ để mang lại tính linh hoạt.
+
+**Tôi có thể sử dụng Aspose.PDF với các nền tảng .NET khác như ASP.NET Core không?**  
+Có, Aspose.PDF tương thích với nhiều nền tảng .NET bao gồm ASP.NET Core.
+
+**Tôi phải xử lý các tệp PCL lớn như thế nào trong quá trình chuyển đổi?**  
+Hãy cân nhắc sử dụng chuyển đổi dựa trên luồng để quản lý bộ nhớ hiệu quả hơn.
+
+**Những hạn chế của việc chuyển đổi PCL sang PDF là gì?**  
+Mặc dù Aspose.PDF hỗ trợ nhiều tính năng, một số lệnh PCL phức tạp có thể không chuyển đổi hoàn hảo.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu tham khảo Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

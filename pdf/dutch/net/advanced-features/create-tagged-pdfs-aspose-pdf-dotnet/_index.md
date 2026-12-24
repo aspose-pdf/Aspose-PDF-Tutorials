@@ -153,16 +153,21 @@ Ontdek de verdere mogelijkheden van Aspose.PDF door te experimenteren met andere
 Klaar om het uit te proberen? Pas vandaag nog toe wat je hebt geleerd en begin met het maken van toegankelijkere pdf's!
 
 ## FAQ-sectie
-1. **Wat is een getagde PDF?**
-   - Een getagde PDF bevat gestructureerde elementen die semantische informatie over de inhoud verschaffen, waardoor de toegankelijkheid voor schermlezers wordt verbeterd.
-2. **Hoe kan ik een gratis proefversie van Aspose.PDF krijgen?**
-   - Download de proefversie van [Aspose's releasepagina](https://releases.aspose.com/pdf/net/).
-3. **Kan ik Aspose.PDF gebruiken met .NET Core?**
-   - Ja, Aspose.PDF ondersteunt .NET Core-toepassingen.
-4. **Waarvoor dienen alternatieve teksten in PDF's?**
-   - Alternatieve teksten bevatten beschrijvingen van afbeeldingen en illustraties, wat handig is voor slechtziende gebruikers die afhankelijk zijn van schermlezers.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.PDF?**
-   - Bezoek de [Aspose Forums](https://forum.aspose.com/c/pdf/10) voor ondersteuning en begeleiding van de gemeenschap.
+
+**Wat is een getagde PDF?**  
+Een getagde PDF bevat gestructureerde elementen die semantische informatie over de inhoud verschaffen, waardoor de toegankelijkheid voor schermlezers wordt verbeterd.
+
+**Hoe kan ik een gratis proefversie van Aspose.PDF krijgen?**  
+Download de proefversie van [Aspose's releasepagina](https://releases.aspose.com/pdf/net/).
+
+**Kan ik Aspose.PDF gebruiken met .NET Core?**  
+Ja, Aspose.PDF ondersteunt .NET Core-toepassingen.
+
+**Waarvoor dienen alternatieve teksten in PDF's?**  
+Alternatieve teksten bevatten beschrijvingen van afbeeldingen en illustraties, wat handig is voor slechtziende gebruikers die afhankelijk zijn van schermlezers.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.PDF?**  
+Bezoek de [Aspose Forums](https://forum.aspose.com/c/pdf/10) voor ondersteuning en begeleiding van de gemeenschap.
 
 ## Bronnen
 - **Documentatie**: Krijg toegang tot uitgebreide handleidingen op [Aspose PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

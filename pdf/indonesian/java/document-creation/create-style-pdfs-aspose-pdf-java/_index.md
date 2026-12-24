@@ -138,16 +138,21 @@ Membuat dan menata PDF dengan Aspose.PDF untuk Java adalah cara yang ampuh untuk
 Jangan ragu untuk menerapkan teknik ini dalam proyek Anda!
 
 ## Bagian FAQ
-1. **Apa perbedaan antara lisensi sementara dan lisensi yang dibeli?**
-   - Lisensi sementara menyediakan fungsionalitas penuh tanpa batasan evaluasi, sementara lisensi yang dibeli memungkinkan penggunaan produksi.
-2. **Dapatkah saya menambahkan gambar ke PDF saya menggunakan Aspose.PDF untuk Java?**
-   - Ya, Aspose.PDF mendukung penambahan gambar melalui `Image` kelas.
-3. **Bagaimana cara menangani dokumen besar secara efisien dengan Aspose.PDF?**
-   - Optimalkan penggunaan memori dengan memuat hanya bagian yang diperlukan dan memanfaatkan praktik penanganan data yang efisien.
-4. **Apakah mungkin untuk menggabungkan beberapa PDF menjadi satu menggunakan Aspose.PDF?**
-   - Tentu saja, Anda dapat menggunakannya `PdfFileEditor` kelas untuk menggabungkan dokumen.
-5. **Bisakah saya menyesuaikan gaya teks dalam dokumen PDF saya?**
-   - Ya, terapkan berbagai opsi gaya teks melalui `TextFragment` Dan `TextState` kelas.
+
+**Apa perbedaan antara lisensi sementara dan lisensi yang dibeli?**  
+Lisensi sementara menyediakan fungsionalitas penuh tanpa batasan evaluasi, sementara lisensi yang dibeli memungkinkan penggunaan produksi.
+
+**Dapatkah saya menambahkan gambar ke PDF saya menggunakan Aspose.PDF untuk Java?**  
+Ya, Aspose.PDF mendukung penambahan gambar melalui `Image` kelas.
+
+**Bagaimana cara menangani dokumen besar secara efisien dengan Aspose.PDF?**  
+Optimalkan penggunaan memori dengan memuat hanya bagian yang diperlukan dan memanfaatkan praktik penanganan data yang efisien.
+
+**Apakah mungkin untuk menggabungkan beberapa PDF menjadi satu menggunakan Aspose.PDF?**  
+Tentu saja, Anda dapat menggunakannya `PdfFileEditor` kelas untuk menggabungkan dokumen.
+
+**Bisakah saya menyesuaikan gaya teks dalam dokumen PDF saya?**  
+Ya, terapkan berbagai opsi gaya teks melalui `TextFragment` Dan `TextState` kelas.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

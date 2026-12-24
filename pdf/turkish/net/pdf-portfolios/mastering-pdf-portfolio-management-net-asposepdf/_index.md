@@ -153,16 +153,21 @@ Bu eğitimde, Aspose.PDF for .NET'in PDF portföy yönetimine yaklaşımınızı
 Bu bilgiyi pratiğe dökmeye hazır mısınız? Hemen bugün deneyin!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET ne için kullanılır?**
-   - Geliştiricilerin .NET uygulamaları içerisinde PDF belgeleri oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
-2. **PDF portföyünden tüm dosyaları kaldırmak yerine belirli dosyaları nasıl kaldırabilirim?**
-   - Kullanın `Delete(String name)` koleksiyon nesnesi üzerinde dosyanın adını argüman olarak kullanan bir yöntem.
-3. **Aspose.PDF for .NET büyük PDF portföylerini verimli bir şekilde yönetebilir mi?**
-   - Evet, geniş kapsamlı tahsilatları bile etkin bir şekilde yönetebilecek şekilde optimize edilmiştir.
-4. **.NET uygulamalarında PDF'leri yönetmek için Aspose.PDF'e alternatifler nelerdir?**
-   - iTextSharp ve PdfSharp gibi kütüphaneler benzer işlevleri sunar ancak farklı özellik setlerine sahiptir.
-5. **Uygulamamda Aspose.PDF kullanırken sorunları nasıl giderebilirim?**
-   - Kontrol et [Aspose Forum](https://forum.aspose.com/c/pdf/10) Destek için veya sitelerinde bulunan detaylı dokümanlara bakın.
+
+**Aspose.PDF for .NET ne için kullanılır?**  
+Geliştiricilerin .NET uygulamaları içerisinde PDF belgeleri oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
+
+**PDF portföyünden tüm dosyaları kaldırmak yerine belirli dosyaları nasıl kaldırabilirim?**  
+Kullanın `Delete(String name)` koleksiyon nesnesi üzerinde dosyanın adını argüman olarak kullanan bir yöntem.
+
+**Aspose.PDF for .NET büyük PDF portföylerini verimli bir şekilde yönetebilir mi?**  
+Evet, geniş kapsamlı tahsilatları bile etkin bir şekilde yönetebilecek şekilde optimize edilmiştir.
+
+**.NET uygulamalarında PDF'leri yönetmek için Aspose.PDF'e alternatifler nelerdir?**  
+iTextSharp ve PdfSharp gibi kütüphaneler benzer işlevleri sunar ancak farklı özellik setlerine sahiptir.
+
+**Uygulamamda Aspose.PDF kullanırken sorunları nasıl giderebilirim?**  
+Kontrol et [Aspose Forum](https://forum.aspose.com/c/pdf/10) Destek için veya sitelerinde bulunan detaylı dokümanlara bakın.
 
 ## Kaynaklar
 - **Belgeler:** Kapsamlı kılavuzlar ve API referansları şu adreste bulunabilir: [Aspose Belgeleri](https://reference.aspose.com/pdf/net/).

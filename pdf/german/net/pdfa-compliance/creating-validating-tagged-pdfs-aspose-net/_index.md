@@ -153,16 +153,21 @@ Sie haben gelernt, wie Sie getaggte PDF-Dokumente mit Aspose.PDF für .NET erste
 Entdecken Sie die erweiterten Funktionen von Aspose.PDF oder integrieren Sie diese Funktionen in größere Anwendungen.
 
 ## FAQ-Bereich
-1. **Was ist ein getaggtes PDF?**
-   - Eine getaggte PDF-Datei enthält Metadaten, die die Struktur und Elemente beschreiben und so Eingabehilfen wie Bildschirmleseprogramme unterstützen.
-2. **Wie stelle ich sicher, dass meine PDFs zugänglich sind?**
-   - Verwenden Sie Aspose.PDF, um strukturierte Dokumente mit Tags zu erstellen und sie auf Konformität mit PDF/UA-Standards zu überprüfen.
-3. **Kann Aspose.PDF große Dokumente effizient verarbeiten?**
-   - Ja, aber berücksichtigen Sie bei der Verarbeitung großer Dateien immer die Speicherverwaltungspraktiken.
-4. **Was passiert, wenn mein Dokument nach der Validierung nicht konform ist?**
-   - Überprüfen Sie die während der Validierung generierte Protokolldatei, um nicht konforme Elemente zu identifizieren und Ihr Dokument entsprechend anzupassen.
-5. **Gibt es in Aspose.PDF Unterstützung für andere Sprachen als Englisch?**
-   - Ja, verschiedene Sprachattribute festlegen mit `SetLanguage` Methode, die internationale Zugänglichkeitsstandards unterstützt.
+
+**Was ist ein getaggtes PDF?**  
+Eine getaggte PDF-Datei enthält Metadaten, die die Struktur und Elemente beschreiben und so Eingabehilfen wie Bildschirmleseprogramme unterstützen.
+
+**Wie stelle ich sicher, dass meine PDFs zugänglich sind?**  
+Verwenden Sie Aspose.PDF, um strukturierte Dokumente mit Tags zu erstellen und sie auf Konformität mit PDF/UA-Standards zu überprüfen.
+
+**Kann Aspose.PDF große Dokumente effizient verarbeiten?**  
+Ja, aber berücksichtigen Sie bei der Verarbeitung großer Dateien immer die Speicherverwaltungspraktiken.
+
+**Was passiert, wenn mein Dokument nach der Validierung nicht konform ist?**  
+Überprüfen Sie die während der Validierung generierte Protokolldatei, um nicht konforme Elemente zu identifizieren und Ihr Dokument entsprechend anzupassen.
+
+**Gibt es in Aspose.PDF Unterstützung für andere Sprachen als Englisch?**  
+Ja, verschiedene Sprachattribute festlegen mit `SetLanguage` Methode, die internationale Zugänglichkeitsstandards unterstützt.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

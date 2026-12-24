@@ -172,20 +172,20 @@ Gotowy, aby przenieść swoje umiejętności przetwarzania PDF na wyższy poziom
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.PDF .NET?**
-   - Aspose.PDF dla platformy .NET umożliwia programistom programowe tworzenie, edytowanie i konwertowanie plików PDF.
+**Do czego służy Aspose.PDF .NET?**  
+Aspose.PDF dla platformy .NET umożliwia programistom programowe tworzenie, edytowanie i konwertowanie plików PDF.
 
-2. **Jak wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Zoptymalizuj wykorzystanie pamięci, szybko zamykając strumienie i ostrożnie zarządzając operacjami intensywnie wykorzystującymi zasoby.
+**Jak wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Zoptymalizuj wykorzystanie pamięci, szybko zamykając strumienie i ostrożnie zarządzając operacjami intensywnie wykorzystującymi zasoby.
 
-3. **Czy mogę wyodrębnić tekst z określonego obszaru strony PDF?**
-   - Tak, używając `PdfExtractor` klasa wraz ze współrzędnymi zdefiniowanymi w `MovePosition`.
+**Czy mogę wyodrębnić tekst z określonego obszaru strony PDF?**  
+Tak, używając `PdfExtractor` klasa wraz ze współrzędnymi zdefiniowanymi w `MovePosition`.
 
-4. **Czy można jednocześnie konwertować wiele regionów na obrazy?**
-   - Chociaż w tym przykładzie zajmujemy się jednym regionem na raz, możesz przejść przez wiele regionów, odpowiednio dostosowując ich pozycje.
+**Czy można jednocześnie konwertować wiele regionów na obrazy?**  
+Chociaż w tym przykładzie zajmujemy się jednym regionem na raz, możesz przejść przez wiele regionów, odpowiednio dostosowując ich pozycje.
 
-5. **Jakie formaty obrazów obsługuje konwersja Aspose.PDF?**
-   - Obsługuje różne formaty, takie jak JPEG, PNG, BMP i TIFF.
+**Jakie formaty obrazów obsługuje konwersja Aspose.PDF?**  
+Obsługuje różne formaty, takie jak JPEG, PNG, BMP i TIFF.
 
 ## Zasoby
 

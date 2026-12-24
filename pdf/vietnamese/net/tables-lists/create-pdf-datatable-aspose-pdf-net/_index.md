@@ -171,16 +171,21 @@ Bây giờ bạn đã thấy cách khai thác sức mạnh của Aspose.PDF cho 
 - Tự động hóa quy trình tạo bằng cách sử dụng các tác vụ hoặc dịch vụ theo lịch trình.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện hỗ trợ việc tạo, chỉnh sửa và quản lý tài liệu PDF trong các ứng dụng .NET.
-2. **Làm thế nào để xử lý DataTables lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý dữ liệu theo từng phần hoặc sử dụng các kỹ thuật tiết kiệm bộ nhớ do .NET cung cấp.
-3. **Tôi có thể tùy chỉnh giao diện của bảng PDF không?**
-   - Có, Aspose.PDF cho phép tùy chỉnh chi tiết bao gồm đường viền, màu sắc và phông chữ.
-4. **Có thể thêm hình ảnh vào tệp PDF được tạo bằng Aspose.PDF không?**
-   - Hoàn toàn có thể! Aspose.PDF hỗ trợ nhúng hình ảnh vào tài liệu của bạn một cách dễ dàng.
-5. **Có những tùy chọn cấp phép nào cho Aspose.PDF?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí, xin giấy phép tạm thời hoặc mua gói đăng ký để sử dụng lâu dài.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện hỗ trợ việc tạo, chỉnh sửa và quản lý tài liệu PDF trong các ứng dụng .NET.
+
+**Làm thế nào để xử lý DataTables lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý dữ liệu theo từng phần hoặc sử dụng các kỹ thuật tiết kiệm bộ nhớ do .NET cung cấp.
+
+**Tôi có thể tùy chỉnh giao diện của bảng PDF không?**  
+Có, Aspose.PDF cho phép tùy chỉnh chi tiết bao gồm đường viền, màu sắc và phông chữ.
+
+**Có thể thêm hình ảnh vào tệp PDF được tạo bằng Aspose.PDF không?**  
+Hoàn toàn có thể! Aspose.PDF hỗ trợ nhúng hình ảnh vào tài liệu của bạn một cách dễ dàng.
+
+**Có những tùy chọn cấp phép nào cho Aspose.PDF?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, xin giấy phép tạm thời hoặc mua gói đăng ký để sử dụng lâu dài.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

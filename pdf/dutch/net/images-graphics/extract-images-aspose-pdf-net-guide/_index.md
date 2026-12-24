@@ -146,16 +146,20 @@ We moedigen u aan om deze oplossingen te implementeren en het volledige potentie
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Probeer de taken één pagina tegelijk te verwerken en beheer het geheugengebruik door objecten na gebruik weg te gooien.
-2. **Kan ik afbeeldingen uit wachtwoordbeveiligde PDF's halen?**
-   - Ja, Aspose.PDF ondersteunt het openen van versleutelde documenten met de juiste machtigingen.
-3. **Wat zijn enkele veelvoorkomende problemen tijdens het extraheren van afbeeldingen?**
-   - Onjuiste bestandspaden of ontbrekende afhankelijkheden kunnen fouten veroorzaken. Zorg ervoor dat aan alle vereisten is voldaan.
-4. **Hoe kan ik uitgepakte afbeeldingen op schijf opslaan?**
-   - Gebruik de `image.Save()` methode na het extraheren, waarbij een geldig pad en formaat worden opgegeven.
-5. **Is Aspose.PDF gratis te gebruiken voor commerciële toepassingen?**
-   - Er is een proefversie beschikbaar, maar voor langdurig of commercieel gebruik hebt u een licentie nodig.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Probeer de taken één pagina tegelijk te verwerken en beheer het geheugengebruik door objecten na gebruik weg te gooien.
+
+**Kan ik afbeeldingen uit wachtwoordbeveiligde PDF's halen?**  
+Ja, Aspose.PDF ondersteunt het openen van versleutelde documenten met de juiste machtigingen.
+
+**Wat zijn enkele veelvoorkomende problemen tijdens het extraheren van afbeeldingen?**  
+Onjuiste bestandspaden of ontbrekende afhankelijkheden kunnen fouten veroorzaken. Zorg ervoor dat aan alle vereisten is voldaan.
+
+**Hoe kan ik uitgepakte afbeeldingen op schijf opslaan?**  
+Gebruik de `image.Save()` methode na het extraheren, waarbij een geldig pad en formaat worden opgegeven.
+
+**Is Aspose.PDF gratis te gebruiken voor commerciële toepassingen?**  
+Er is een proefversie beschikbaar, maar voor langdurig of commercieel gebruik hebt u een licentie nodig.
 
 ## Bronnen
 - [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

@@ -129,16 +129,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 **Các bước tiếp theo:** Thử nghiệm với nhiều thiết lập đặc quyền khác nhau và tích hợp các hoạt động này vào dự án của bạn để đảm bảo chia sẻ tài liệu an toàn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF cho Java?**
-   - Sử dụng Maven hoặc Gradle như được hiển thị ở trên hoặc tải xuống trực tiếp từ [Trang web Aspose](https://releases.aspose.com/pdf/java/).
-2. **Aspose.PDF hỗ trợ những thuật toán mã hóa nào?**
-   - Aspose.PDF hỗ trợ AESx128 và các thuật toán mạnh mẽ khác để bảo mật tài liệu.
-3. **Tôi có thể thiết lập quyền trên một tài liệu PDF mới không?**
-   - Có, bạn có thể xác định quyền trước khi lưu bất kỳ nội dung nào vào PDF.
-4. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ `Document` các đối tượng kịp thời và điều chỉnh kích thước heap của Java nếu cần.
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.PDF ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Làm thế nào để cài đặt Aspose.PDF cho Java?**  
+Sử dụng Maven hoặc Gradle như được hiển thị ở trên hoặc tải xuống trực tiếp từ [Trang web Aspose](https://releases.aspose.com/pdf/java/).
+
+**Aspose.PDF hỗ trợ những thuật toán mã hóa nào?**  
+Aspose.PDF hỗ trợ AESx128 và các thuật toán mạnh mẽ khác để bảo mật tài liệu.
+
+**Tôi có thể thiết lập quyền trên một tài liệu PDF mới không?**  
+Có, bạn có thể xác định quyền trước khi lưu bất kỳ nội dung nào vào PDF.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ `Document` các đối tượng kịp thời và điều chỉnh kích thước heap của Java nếu cần.
+
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.PDF ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose PDF cho Java](https://reference.aspose.com/pdf/java/)

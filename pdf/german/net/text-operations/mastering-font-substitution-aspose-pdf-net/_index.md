@@ -132,20 +132,20 @@ Experimentieren Sie mit weiteren Funktionen von Aspose.PDF, um Ihre PDF-Verarbei
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Schriftartersetzungen bei der Stapelverarbeitung um?**
-   - Verwenden Sie eine Schleife, um mehrere Dokumente zu verarbeiten, und wenden Sie für jede Datei dieselbe Ereignishandlerlogik an.
+**Wie gehe ich mit Schriftartersetzungen bei der Stapelverarbeitung um?**  
+Verwenden Sie eine Schleife, um mehrere Dokumente zu verarbeiten, und wenden Sie für jede Datei dieselbe Ereignishandlerlogik an.
 
-2. **Kann ich anpassen, welche Schriftarten ersetzt werden?**
-   - Ja, implementieren Sie zusätzliche Prüfungen in Ihrem Ereignishandler, um Substitutionskriterien anzugeben.
+**Kann ich anpassen, welche Schriftarten ersetzt werden?**  
+Ja, implementieren Sie zusätzliche Prüfungen in Ihrem Ereignishandler, um Substitutionskriterien anzugeben.
 
-3. **Was soll ich tun, wenn die Schriftartenersetzung nicht wie erwartet funktioniert?**
-   - Stellen Sie sicher, dass Aspose.PDF in Ihrem Projekt korrekt installiert und referenziert ist.
+**Was soll ich tun, wenn die Schriftartenersetzung nicht wie erwartet funktioniert?**  
+Stellen Sie sicher, dass Aspose.PDF in Ihrem Projekt korrekt installiert und referenziert ist.
 
-4. **Wie wirkt sich die Schriftartersetzung auf das Erscheinungsbild des Dokuments aus?**
-   - Ersetzte Schriftarten können das visuelle Layout leicht verändern. Wählen Sie Ersatzschriften daher sorgfältig aus.
+**Wie wirkt sich die Schriftartersetzung auf das Erscheinungsbild des Dokuments aus?**  
+Ersetzte Schriftarten können das visuelle Layout leicht verändern. Wählen Sie Ersatzschriften daher sorgfältig aus.
 
-5. **Gibt es eine Möglichkeit, einmal vorgenommene Ersetzungen rückgängig zu machen?**
-   - Schriftartenersetzungen sind in Aspose.PDF irreversibel. Planen Sie entsprechend und protokollieren Sie Änderungen zur Referenz.
+**Gibt es eine Möglichkeit, einmal vorgenommene Ersetzungen rückgängig zu machen?**  
+Schriftartenersetzungen sind in Aspose.PDF irreversibel. Planen Sie entsprechend und protokollieren Sie Änderungen zur Referenz.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -134,16 +134,21 @@ Bây giờ bạn đã biết cách trích xuất dấu trang từ tệp PDF bằ
 Khám phá các tính năng khác của Aspose.PDF như chỉnh sửa hoặc thêm dấu trang và cân nhắc tích hợp giải pháp của bạn vào các hệ thống lớn hơn để cải thiện khả năng tự động hóa quy trình làm việc.
 
 ## Phần Câu hỏi thường gặp
-1. **Dấu trang trong PDF là gì?**
-   - Dấu trang đóng vai trò như một liên kết tương tác đến các phần cụ thể trong tài liệu PDF.
-2. **Tôi có thể trích xuất dấu trang từ các tệp PDF được mã hóa không?**
-   - Có, nhưng bạn sẽ cần có quyền thích hợp hoặc khóa giải mã.
-3. **Tôi phải xử lý lỗi trong quá trình trích xuất như thế nào?**
-   - Triển khai các khối try-catch và kiểm tra tài liệu của Aspose.PDF để biết mã lỗi và kỹ thuật xử lý.
-4. **Có thể sửa đổi dấu trang hiện có không?**
-   - Chắc chắn rồi! Sử dụng `EditBookmark` các phương thức có sẵn trong lớp PdfBookmarkEditor.
-5. **Aspose.PDF có thể xử lý hàng loạt nhiều tệp PDF không?**
-   - Có, bạn có thể lặp qua một thư mục tệp và áp dụng logic trích xuất cho từng tài liệu.
+
+**Dấu trang trong PDF là gì?**  
+Dấu trang đóng vai trò như một liên kết tương tác đến các phần cụ thể trong tài liệu PDF.
+
+**Tôi có thể trích xuất dấu trang từ các tệp PDF được mã hóa không?**  
+Có, nhưng bạn sẽ cần có quyền thích hợp hoặc khóa giải mã.
+
+**Tôi phải xử lý lỗi trong quá trình trích xuất như thế nào?**  
+Triển khai các khối try-catch và kiểm tra tài liệu của Aspose.PDF để biết mã lỗi và kỹ thuật xử lý.
+
+**Có thể sửa đổi dấu trang hiện có không?**  
+Chắc chắn rồi! Sử dụng `EditBookmark` các phương thức có sẵn trong lớp PdfBookmarkEditor.
+
+**Aspose.PDF có thể xử lý hàng loạt nhiều tệp PDF không?**  
+Có, bạn có thể lặp qua một thư mục tệp và áp dụng logic trích xuất cho từng tài liệu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

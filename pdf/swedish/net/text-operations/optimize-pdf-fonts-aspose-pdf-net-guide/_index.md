@@ -115,16 +115,22 @@ Spara dokumentet på en ny plats eller med eventuella ändringar.
 Genom att följa den här guiden har du lärt dig hur du optimerar PDF-filer med Aspose.PDF för .NET, vilket säkerställer att de är smidiga och bibehåller ett professionellt utseende. Fortsätt utforska ytterligare funktioner i biblioteket för att förbättra dokumenthanteringsmöjligheterna.
 **Nästa steg:** Experimentera med olika texttransformationer och utforska mer avancerade PDF-manipulationstekniker som erbjuds av Aspose.PDF.
 ## FAQ-sektion
-1. **Vilken är den främsta fördelen med att ta bort oanvända teckensnitt i en PDF?**
-   - Minskar filstorleken, vilket leder till snabbare laddningstider och mindre lagringsutrymmesanvändning.
-2. **Kan jag ersätta vilket teckensnitt som helst med Arial Bold med hjälp av Aspose.PDF?**
-   - Ja, så länge teckensnittet finns i ditt system eller det arkiv du refererar till.
-3. **Hur hanterar Aspose.PDF licensiering för kommersiellt bruk?**
-   - En köplicens krävs för kommersiella tillämpningar; en tillfällig licens eller en testlicens kan förvärvas för utvärderingsändamål.
-4. **Vad händer om Arial Bold inte är tillgängligt på mitt system?**
-   - Programmet kommer att försöka hitta teckensnittet i standardteckensnittsarkivet som anges av Aspose.PDF.
-5. **Är det nödvändigt att spara dokumentet efter att man gjort ändringar?**
-   - Ja, att spara är avgörande för att tillämpa och behålla alla ändringar som gjorts under bearbetningen.
+
+**Vilken är den främsta fördelen med att ta bort oanvända teckensnitt i en PDF?**  
+Minskar filstorleken, vilket leder till snabbare laddningstider och mindre lagringsutrymmesanvändning.
+
+**Kan jag ersätta vilket teckensnitt som helst med Arial Bold med hjälp av Aspose.PDF?**  
+Ja, så länge teckensnittet finns i ditt system eller det arkiv du refererar till.
+
+**Hur hanterar Aspose.PDF licensiering för kommersiellt bruk?**  
+En köplicens krävs för kommersiella tillämpningar; en tillfällig licens eller en testlicens kan förvärvas för utvärderingsändamål.
+
+**Vad händer om Arial Bold inte är tillgängligt på mitt system?**  
+Programmet kommer att försöka hitta teckensnittet i standardteckensnittsarkivet som anges av Aspose.PDF.
+
+**Är det nödvändigt att spara dokumentet efter att man gjort ändringar?**  
+Ja, att spara är avgörande för att tillämpa och behålla alla ändringar som gjorts under bearbetningen.
+
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)
 - [Ladda ner senaste versionen](https://releases.aspose.com/pdf/net/)

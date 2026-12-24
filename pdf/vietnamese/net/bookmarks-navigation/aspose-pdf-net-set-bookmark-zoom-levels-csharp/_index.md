@@ -122,16 +122,21 @@ Xin chúc mừng! Bây giờ bạn đã thành thạo nghệ thuật thiết l�
 - Khám phá các tùy chọn tùy chỉnh khác có sẵn trong thư viện Aspose.PDF.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**
-   - Cài đặt thông qua NuGet và nhập các không gian tên cần thiết vào dự án của bạn.
-2. **Tôi có thể thiết lập các mức thu phóng khác nhau cho nhiều dấu trang không?**
-   - Có, tạo riêng biệt `OutlineItemCollection` các đối tượng có sự khác biệt `XYZExplicitDestination` cài đặt.
-3. **Tham số '0' trong XYZExplicitDestination có nghĩa là gì?**
-   - Nó đại diện cho chế độ xem toàn trang (mức thu phóng 0).
-4. **Có thể áp dụng tính năng này cho các tệp PDF mới tạo không?**
-   - Chắc chắn rồi! Bạn có thể thêm dấu trang và cài đặt mức thu phóng trong quá trình tạo.
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.PDF ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**  
+Cài đặt thông qua NuGet và nhập các không gian tên cần thiết vào dự án của bạn.
+
+**Tôi có thể thiết lập các mức thu phóng khác nhau cho nhiều dấu trang không?**  
+Có, tạo riêng biệt `OutlineItemCollection` các đối tượng có sự khác biệt `XYZExplicitDestination` cài đặt.
+
+**Tham số '0' trong XYZExplicitDestination có nghĩa là gì?**  
+Nó đại diện cho chế độ xem toàn trang (mức thu phóng 0).
+
+**Có thể áp dụng tính năng này cho các tệp PDF mới tạo không?**  
+Chắc chắn rồi! Bạn có thể thêm dấu trang và cài đặt mức thu phóng trong quá trình tạo.
+
+**Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.PDF ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

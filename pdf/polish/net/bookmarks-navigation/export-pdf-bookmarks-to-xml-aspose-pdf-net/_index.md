@@ -143,20 +143,20 @@ Następne kroki obejmują eksperymentowanie z różnymi metodami dostępnymi w A
 
 ## Sekcja FAQ
 
-1. **Jak postępować w przypadku dużych plików PDF podczas eksportowania zakładek?**
-   - Użyj przetwarzania wsadowego i zapewnij efektywne zarządzanie pamięcią poprzez odpowiednie usuwanie obiektów.
+**Jak postępować w przypadku dużych plików PDF podczas eksportowania zakładek?**  
+Użyj przetwarzania wsadowego i zapewnij efektywne zarządzanie pamięcią poprzez odpowiednie usuwanie obiektów.
 
-2. **Czy mogę zmodyfikować zakładki przed ich wyeksportowaniem?**
-   - Tak, możesz manipulować zakładkami za pomocą metod Aspose.PDF przed wywołaniem `ExportBookmarksToXML`.
+**Czy mogę zmodyfikować zakładki przed ich wyeksportowaniem?**  
+Tak, możesz manipulować zakładkami za pomocą metod Aspose.PDF przed wywołaniem `ExportBookmarksToXML`.
 
-3. **Co się stanie, jeśli eksport do pliku XML nie powiedzie się z powodu uprawnień?**
-   - Sprawdź uprawnienia ścieżki pliku i upewnij się, że aplikacja ma dostęp do zapisu w określonym katalogu.
+**Co się stanie, jeśli eksport do pliku XML nie powiedzie się z powodu uprawnień?**  
+Sprawdź uprawnienia ścieżki pliku i upewnij się, że aplikacja ma dostęp do zapisu w określonym katalogu.
 
-4. **Czy można dostosować format eksportowanego pliku XML?**
-   - Chociaż strukturą zarządza Aspose.PDF, po eksporcie można przekształcić dane wyjściowe za pomocą XSLT lub podobnych narzędzi.
+**Czy można dostosować format eksportowanego pliku XML?**  
+Chociaż strukturą zarządza Aspose.PDF, po eksporcie można przekształcić dane wyjściowe za pomocą XSLT lub podobnych narzędzi.
 
-5. **Czy mogę użyć tej metody w wieloplatformowej aplikacji .NET Core?**
-   - Tak, Aspose.PDF dla .NET obsługuje .NET Core i inne platformy wieloplatformowe.
+**Czy mogę użyć tej metody w wieloplatformowej aplikacji .NET Core?**  
+Tak, Aspose.PDF dla .NET obsługuje .NET Core i inne platformy wieloplatformowe.
 
 ## Zasoby
 

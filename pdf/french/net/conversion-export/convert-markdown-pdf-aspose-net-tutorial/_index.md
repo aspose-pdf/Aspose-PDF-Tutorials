@@ -106,16 +106,21 @@ Vous savez maintenant comment convertir facilement des fichiers Markdown en PDF 
 **Prochaines étapes :** Explorez d’autres fonctionnalités d’Aspose.PDF et envisagez de l’intégrer à d’autres systèmes dans vos projets.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Une bibliothèque puissante pour la manipulation de PDF, prenant en charge divers formats, y compris la conversion Markdown.
-2. **Puis-je utiliser Aspose.PDF sans licence ?**
-   - Vous pouvez tester les fonctionnalités à l'aide d'un essai gratuit ou demander une licence temporaire.
-3. **Comment gérer les fichiers Markdown volumineux ?**
-   - Assurez-vous que votre système dispose de ressources adéquates et optimisez votre code pour de meilleures performances.
-4. **Où puis-je trouver plus de documentation sur Aspose.PDF ?**
-   - Visite [Référence PDF .NET d'Aspose](https://reference.aspose.com/pdf/net/).
-5. **Que faire si je rencontre des erreurs lors de la conversion ?**
-   - Consultez la section de dépannage ou consultez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
+
+**Qu'est-ce qu'Aspose.PDF ?**  
+Une bibliothèque puissante pour la manipulation de PDF, prenant en charge divers formats, y compris la conversion Markdown.
+
+**Puis-je utiliser Aspose.PDF sans licence ?**  
+Vous pouvez tester les fonctionnalités à l'aide d'un essai gratuit ou demander une licence temporaire.
+
+**Comment gérer les fichiers Markdown volumineux ?**  
+Assurez-vous que votre système dispose de ressources adéquates et optimisez votre code pour de meilleures performances.
+
+**Où puis-je trouver plus de documentation sur Aspose.PDF ?**  
+Visite [Référence PDF .NET d'Aspose](https://reference.aspose.com/pdf/net/).
+
+**Que faire si je rencontre des erreurs lors de la conversion ?**  
+Consultez la section de dépannage ou consultez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation:** [Référence Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

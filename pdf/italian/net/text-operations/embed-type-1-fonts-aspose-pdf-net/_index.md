@@ -143,20 +143,20 @@ Pronti a portare le vostre competenze di elaborazione PDF a un livello superiore
 
 ## Sezione FAQ
 
-1. **Cos'è un font Type 1?**
-   - Il font Type 1 è un formato di font scalabile sviluppato da Adobe, ampiamente utilizzato per la tipografia professionale e la preparazione di documenti.
+**Cos'è un font Type 1?**  
+Il font Type 1 è un formato di font scalabile sviluppato da Adobe, ampiamente utilizzato per la tipografia professionale e la preparazione di documenti.
 
-2. **Perché dovrei incorporare i font nei miei PDF?**
-   - L'incorporamento dei font garantisce che i documenti vengano visualizzati in modo uniforme su tutti i dispositivi, mantenendo l'aspetto desiderato.
+**Perché dovrei incorporare i font nei miei PDF?**  
+L'incorporamento dei font garantisce che i documenti vengano visualizzati in modo uniforme su tutti i dispositivi, mantenendo l'aspetto desiderato.
 
-3. **Posso utilizzare Aspose.PDF senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita per esplorarne le funzionalità prima di decidere se acquistarlo o sottoscrivere una licenza temporanea.
+**Posso utilizzare Aspose.PDF senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita per esplorarne le funzionalità prima di decidere se acquistarlo o sottoscrivere una licenza temporanea.
 
-4. **Cosa devo fare se i miei font non vengono incorporati correttamente?**
-   - Controlla i file dei font mancanti e assicurati che i percorsi dei documenti siano corretti.
+**Cosa devo fare se i miei font non vengono incorporati correttamente?**  
+Controlla i file dei font mancanti e assicurati che i percorsi dei documenti siano corretti.
 
-5. **In che modo l'incorporamento dei font influisce sulle dimensioni del PDF?**
-   - Sebbene l'incorporamento dei font possa aumentare le dimensioni del file, garantisce coerenza e affidabilità nella visualizzazione del documento.
+**In che modo l'incorporamento dei font influisce sulle dimensioni del PDF?**  
+Sebbene l'incorporamento dei font possa aumentare le dimensioni del file, garantisce coerenza e affidabilità nella visualizzazione del documento.
 
 ## Risorse
 

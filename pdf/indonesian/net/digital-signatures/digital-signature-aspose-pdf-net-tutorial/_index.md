@@ -141,16 +141,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menandatangani PDF sec
 
 ## Bagian FAQ
 
-1. **Apa itu PKCS#1?**
-   - Standar kriptografi untuk pembuatan tanda tangan yang aman.
-2. **Bagaimana cara mendapatkan uji coba gratis Aspose.PDF?**
-   - Kunjungi [Uji Coba Gratis](https://releases.aspose.com/pdf/net/) halaman di situs web mereka.
-3. **Bisakah saya menandatangani beberapa halaman sekaligus?**
-   - Ya, Anda dapat menentukan detail tanda tangan yang berbeda untuk setiap halaman.
-4. **Bagaimana jika tanda tangan digital saya tidak muncul dengan benar?**
-   - Periksa pengaturan persegi panjang dan jalur gambar Anda.
-5. **Seberapa amankah proses penandatanganan Aspose.PDF?**
-   - Ia menggunakan metode enkripsi standar industri yang menjamin keamanan yang kuat.
+**Apa itu PKCS#1?**  
+Standar kriptografi untuk pembuatan tanda tangan yang aman.
+
+**Bagaimana cara mendapatkan uji coba gratis Aspose.PDF?**  
+Kunjungi [Uji Coba Gratis](https://releases.aspose.com/pdf/net/) halaman di situs web mereka.
+
+**Bisakah saya menandatangani beberapa halaman sekaligus?**  
+Ya, Anda dapat menentukan detail tanda tangan yang berbeda untuk setiap halaman.
+
+**Bagaimana jika tanda tangan digital saya tidak muncul dengan benar?**  
+Periksa pengaturan persegi panjang dan jalur gambar Anda.
+
+**Seberapa amankah proses penandatanganan Aspose.PDF?**  
+Ia menggunakan metode enkripsi standar industri yang menjamin keamanan yang kuat.
 
 ## Sumber daya
 

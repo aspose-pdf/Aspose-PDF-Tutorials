@@ -149,20 +149,20 @@ Como próximo passo, considere explorar recursos mais avançados, como criar ou 
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF no Linux?**
-   Você pode usar o .NET Core, que é multiplataforma, para executar seus aplicativos que incluem Aspose.PDF.
+**Como instalo o Aspose.PDF no Linux?**  
+Você pode usar o .NET Core, que é multiplataforma, para executar seus aplicativos que incluem Aspose.PDF.
 
-2. **Posso recuperar valores de todos os campos do formulário de uma só vez?**
-   Sim, itere sobre os campos usando `pdfForm.FieldNames` e aplicar técnicas semelhantes para cada campo.
+**Posso recuperar valores de todos os campos do formulário de uma só vez?**  
+Sim, itere sobre os campos usando `pdfForm.FieldNames` e aplicar técnicas semelhantes para cada campo.
 
-3. **E se meu formulário PDF tiver estruturas aninhadas ou complexas?**
-   Use métodos avançados de consulta fornecidos pelo Aspose.PDF para navegar por essas complexidades.
+**E se meu formulário PDF tiver estruturas aninhadas ou complexas?**  
+Use métodos avançados de consulta fornecidos pelo Aspose.PDF para navegar por essas complexidades.
 
-4. **Como lidar com PDFs criptografados?**
-   Você precisará descriptografar o documento primeiro usando `pdfForm.Decrypt("password")`.
+**Como lidar com PDFs criptografados?**  
+Você precisará descriptografar o documento primeiro usando `pdfForm.Decrypt("password")`.
 
-5. **Existe uma maneira de atualizar valores de campos de formulário com Aspose.PDF?**
-   Com certeza, use métodos como `pdfForm.SetField("field_name", "new_value")` para modificar campos existentes.
+**Existe uma maneira de atualizar valores de campos de formulário com Aspose.PDF?**  
+Com certeza, use métodos como `pdfForm.SetField("field_name", "new_value")` para modificar campos existentes.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

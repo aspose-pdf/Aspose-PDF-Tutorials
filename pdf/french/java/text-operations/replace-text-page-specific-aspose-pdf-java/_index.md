@@ -174,20 +174,20 @@ Pourquoi ne pas l’essayer et voir comment vous pouvez rationaliser vos tâches
 
 ## Section FAQ
 
-1. **Puis-je remplacer plusieurs occurrences d’un mot sur une page ?**
-   Oui, `TextFragmentAbsorber` remplace toutes les occurrences dans les paramètres spécifiés.
+**Puis-je remplacer plusieurs occurrences d’un mot sur une page ?**  
+Oui, `TextFragmentAbsorber` remplace toutes les occurrences dans les paramètres spécifiés.
 
-2. **Que faire si mon PDF est protégé par un mot de passe ?**
-   Vous devrez déverrouiller le PDF avant d'effectuer des modifications à l'aide des méthodes de décryptage d'Aspose.PDF.
+**Que faire si mon PDF est protégé par un mot de passe ?**  
+Vous devrez déverrouiller le PDF avant d'effectuer des modifications à l'aide des méthodes de décryptage d'Aspose.PDF.
 
-3. **Comment puis-je gérer le remplacement de texte dans plusieurs documents simultanément ?**
-   Implémenter une boucle pour parcourir les fichiers et appliquer `TextFragmentAbsorber` pour le traitement par lots.
+**Comment puis-je gérer le remplacement de texte dans plusieurs documents simultanément ?**  
+Implémenter une boucle pour parcourir les fichiers et appliquer `TextFragmentAbsorber` pour le traitement par lots.
 
-4. **Cette méthode préserve-t-elle la mise en forme ?**
-   Oui, il conserve la mise en forme existante autour du texte remplacé, sauf modification spécifique.
+**Cette méthode préserve-t-elle la mise en forme ?**  
+Oui, il conserve la mise en forme existante autour du texte remplacé, sauf modification spécifique.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.PDF avec Java ?**
-   Visitez le [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java/) pour des guides et des échantillons complets.
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.PDF avec Java ?**  
+Visitez le [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/java/) pour des guides et des échantillons complets.
 
 ## Ressources
 

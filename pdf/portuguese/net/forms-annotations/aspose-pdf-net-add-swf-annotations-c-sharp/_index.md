@@ -203,20 +203,20 @@ Pronto para levar suas habilidades com PDF para o próximo nível? Comece a impl
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF para .NET?**  
-   Uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e manipular documentos PDF em aplicativos .NET.
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores criar, modificar e manipular documentos PDF em aplicativos .NET.
 
-2. **Posso usar o Aspose.PDF em um servidor Windows?**  
-   Sim, é totalmente compatível com qualquer ambiente suportado pelo .NET.
+**Posso usar o Aspose.PDF em um servidor Windows?**  
+Sim, é totalmente compatível com qualquer ambiente suportado pelo .NET.
 
-3. **Como adiciono diferentes tipos de anotações além de SWF?**  
-   Explorar o `Annotations` namespace para várias classes de anotação como `TextAnnotation`, `LinkAnnotation`, etc.
+**Como adiciono diferentes tipos de anotações além de SWF?**  
+Explorar o `Annotations` namespace para várias classes de anotação como `TextAnnotation`, `LinkAnnotation`, etc.
 
-4. **Quais são alguns problemas comuns ao adicionar anotações?**  
-   Certifique-se de que os caminhos dos arquivos e os estados dos documentos (carregados, modificados) estejam corretos para evitar erros de tempo de execução.
+**Quais são alguns problemas comuns ao adicionar anotações?**  
+Certifique-se de que os caminhos dos arquivos e os estados dos documentos (carregados, modificados) estejam corretos para evitar erros de tempo de execução.
 
-5. **Há suporte disponível caso eu encontre problemas?**  
-   Sim, documentação detalhada e um fórum de suporte da comunidade estão disponíveis para assistência.
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, documentação detalhada e um fórum de suporte da comunidade estão disponíveis para assistência.
 
 ## Recursos
 

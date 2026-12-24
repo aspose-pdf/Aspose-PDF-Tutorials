@@ -156,20 +156,20 @@ Bunu kendiniz denemeye hazır mısınız? Bu teknikleri bir sonraki .NET PDF pro
 
 ## SSS Bölümü
 
-1. **Metnin gizliyken aranabilir kalmasını nasıl sağlarım?**
-   - Ayarla `Invisible` birinin mülkü `TextFragment`, ancak bunu bir sınır içinde tutun `Paragraph`.
+**Metnin gizliyken aranabilir kalmasını nasıl sağlarım?**  
+Ayarla `Invisible` birinin mülkü `TextFragment`, ancak bunu bir sınır içinde tutun `Paragraph`.
 
-2. **Belirli metin parçaları yerine tüm sayfaları gizleyebilir miyim?**
-   - Sayfa nesnelerinde görünürlük ayarlarını kullanın ancak bunun tüm içeriği etkileyeceği için dikkatli olun.
+**Belirli metin parçaları yerine tüm sayfaları gizleyebilir miyim?**  
+Sayfa nesnelerinde görünürlük ayarlarını kullanın ancak bunun tüm içeriği etkileyeceği için dikkatli olun.
 
-3. **TextFragmentAbsorber kullanırken karşılaşılan yaygın hatalar nelerdir?**
-   - Belgenin düzgün bir şekilde yüklendiğinden ve yolların doğru bir şekilde belirtildiğinden emin olun.
+**TextFragmentAbsorber kullanırken karşılaşılan yaygın hatalar nelerdir?**  
+Belgenin düzgün bir şekilde yüklendiğinden ve yolların doğru bir şekilde belirtildiğinden emin olun.
 
-4. **Görünmezliği dinamik olarak açıp kapatmak mümkün mü?**
-   - Evet, değiştirebilirsiniz `Invisible` Uygulama mantığınıza göre çalışma zamanında özellik.
+**Görünmezliği dinamik olarak açıp kapatmak mümkün mü?**  
+Evet, değiştirebilirsiniz `Invisible` Uygulama mantığınıza göre çalışma zamanında özellik.
 
-5. **Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Dosya işlemleri için akışları kullanın ve nesneleri hızlı bir şekilde ortadan kaldırarak belleği optimize edin.
+**Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Dosya işlemleri için akışları kullanın ve nesneleri hızlı bir şekilde ortadan kaldırarak belleği optimize edin.
 
 ## Kaynaklar
 Daha fazla bilgi ve destek için:

@@ -169,20 +169,20 @@ Sẵn sàng nâng cao kỹ năng quản lý PDF của bạn lên một tầm cao
 
 ## Phần Câu hỏi thường gặp
 
-1. **Thay thế phông chữ là gì?**
-   - Tính năng thay thế phông chữ sẽ thay thế phông chữ không khả dụng bằng phông chữ thay thế được chỉ định, đồng thời duy trì giao diện của tài liệu.
+**Thay thế phông chữ là gì?**  
+Tính năng thay thế phông chữ sẽ thay thế phông chữ không khả dụng bằng phông chữ thay thế được chỉ định, đồng thời duy trì giao diện của tài liệu.
 
-2. **Làm thế nào để chuyển đổi PDF bằng Aspose.PDF .NET?**
-   - Sử dụng `Convert` phương pháp chuyển đổi tài liệu của bạn sang các định dạng như PDF/A-1b.
+**Làm thế nào để chuyển đổi PDF bằng Aspose.PDF .NET?**  
+Sử dụng `Convert` phương pháp chuyển đổi tài liệu của bạn sang các định dạng như PDF/A-1b.
 
-3. **Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**
-   - Có, nếu có chiến lược quản lý tài nguyên và xử lý lỗi phù hợp.
+**Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**  
+Có, nếu có chiến lược quản lý tài nguyên và xử lý lỗi phù hợp.
 
-4. **Giấy phép tạm thời cho Aspose.PDF .NET là gì?**
-   - Giấy phép tạm thời cung cấp quyền truy cập mở rộng sau thời gian dùng thử miễn phí, hữu ích trong giai đoạn phát triển.
+**Giấy phép tạm thời cho Aspose.PDF .NET là gì?**  
+Giấy phép tạm thời cung cấp quyền truy cập mở rộng sau thời gian dùng thử miễn phí, hữu ích trong giai đoạn phát triển.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/pdf/net/) và khám phá diễn đàn của họ để được hỗ trợ.
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/pdf/net/) và khám phá diễn đàn của họ để được hỗ trợ.
 
 ## Tài nguyên
 

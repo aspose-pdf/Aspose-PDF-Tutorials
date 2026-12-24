@@ -169,16 +169,21 @@ Crear y configurar archivos PDF etiquetados con Aspose.PDF para Java mejora la a
 Los próximos pasos incluyen experimentar con funciones más avanzadas de Aspose.PDF o integrarlo en proyectos más grandes. Explore recursos y foros adicionales para profundizar su conocimiento.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un PDF etiquetado?**
-   - Un PDF etiquetado incluye información estructurada que facilita la accesibilidad para los lectores de pantalla.
-2. **¿Cómo obtengo una licencia temporal de Aspose.PDF?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
-3. **¿Puedo utilizar Aspose.PDF con otros lenguajes de programación?**
-   - Sí, Aspose.PDF está disponible para .NET y C++. Consulta su documentación para más detalles.
-4. **¿Cuáles son los beneficios de utilizar Aspose.PDF?**
-   - Proporciona sólidas capacidades de manipulación de PDF con especial atención a la accesibilidad y la facilidad de uso.
-5. **¿Cómo puedo solucionar problemas con Aspose.PDF en Java?**
-   - Utilice el [Foro de Aspose](https://forum.aspose.com/c/pdf/10) Para obtener ayuda y sugerencias para la solución de problemas.
+
+**¿Qué es un PDF etiquetado?**  
+Un PDF etiquetado incluye información estructurada que facilita la accesibilidad para los lectores de pantalla.
+
+**¿Cómo obtengo una licencia temporal de Aspose.PDF?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+
+**¿Puedo utilizar Aspose.PDF con otros lenguajes de programación?**  
+Sí, Aspose.PDF está disponible para .NET y C++. Consulta su documentación para más detalles.
+
+**¿Cuáles son los beneficios de utilizar Aspose.PDF?**  
+Proporciona sólidas capacidades de manipulación de PDF con especial atención a la accesibilidad y la facilidad de uso.
+
+**¿Cómo puedo solucionar problemas con Aspose.PDF en Java?**  
+Utilice el [Foro de Aspose](https://forum.aspose.com/c/pdf/10) Para obtener ayuda y sugerencias para la solución de problemas.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/java/)

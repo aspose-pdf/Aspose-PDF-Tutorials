@@ -156,20 +156,20 @@ Készen állsz, hogy .NET PDF-manipulációs készségeidet a következő szintr
 
 ## GYIK szekció
 
-1. **Hogyan oldjam meg a problémát, ha a jogosítványomat nem ismeri fel a rendszer?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető, valamint hogy a licenc nem járt-e le vagy sérült-e.
+**Hogyan oldjam meg a problémát, ha a jogosítványomat nem ismeri fel a rendszer?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető, valamint hogy a licenc nem járt-e le vagy sérült-e.
 
-2. **Használhatok ideiglenes licencet fejlesztési célokra?**
-   - Igen, az Aspose ideiglenes licencelési opciót biztosít kifejezetten a fejlesztési próbaverziókhoz.
+**Használhatok ideiglenes licencet fejlesztési célokra?**  
+Igen, az Aspose ideiglenes licencelési opciót biztosít kifejezetten a fejlesztési próbaverziókhoz.
 
-3. **Milyen előnyei vannak a FileStream használatának licencbeállításhoz?**
-   - Rugalmasságot kínál a licencfájlok közvetlen kezelésében a kódbázison belül, ami hasznos dinamikus fájlelérési utak vagy biztonságos környezetek esetén.
+**Milyen előnyei vannak a FileStream használatának licencbeállításhoz?**  
+Rugalmasságot kínál a licencfájlok közvetlen kezelésében a kódbázison belül, ami hasznos dinamikus fájlelérési utak vagy biztonságos környezetek esetén.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány licencet vásárolhatok az Aspose.PDF .NET-hez?**
-   - Nincsenek inherens korlátozások; több licencet is vásárolhat, szükség szerint különböző projektekhez vagy csapatokhoz.
+**Van-e korlátozás arra vonatkozóan, hogy hány licencet vásárolhatok az Aspose.PDF .NET-hez?**  
+Nincsenek inherens korlátozások; több licencet is vásárolhat, szükség szerint különböző projektekhez vagy csapatokhoz.
 
-5. **Hol találok további információt az Aspose.PDF .NET funkcióiról?**
-   - Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
+**Hol találok további információt az Aspose.PDF .NET funkcióiról?**  
+Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

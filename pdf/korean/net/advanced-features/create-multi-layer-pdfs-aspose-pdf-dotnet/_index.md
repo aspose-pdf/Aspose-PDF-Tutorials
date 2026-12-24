@@ -141,20 +141,21 @@ pdf.Save("path\to\your\CreateMultiLayerPdf_out.pdf");
 더 깊이 파고들 준비가 되셨나요? 오늘부터 실험을 시작하세요!
 
 ## FAQ 섹션(H2)
-1. **PDF의 글꼴 스타일을 어떻게 변경할 수 있나요?**
-   - 사용 `TextState.FontStyle` 내에 `TextFragment`.
 
-2. **이미지가 제대로 표시되지 않으면 어떻게 해야 하나요?**
-   - 이미지 경로가 올바르고 접근 가능한지 확인하세요.
+**PDF의 글꼴 스타일을 어떻게 변경할 수 있나요?**  
+사용 `TextState.FontStyle` 내에 `TextFragment`.
 
-3. **Aspose.PDF를 문서 일괄 처리에 사용할 수 있나요?**
-   - 네, 여러 파일을 효율적으로 처리할 수 있습니다.
+**이미지가 제대로 표시되지 않으면 어떻게 해야 하나요?**  
+이미지 경로가 올바르고 접근 가능한지 확인하세요.
 
-4. **Aspose.PDF의 라이선스 문제는 어떻게 처리하나요?**
-   - 를 참조하세요 [Aspose 구매](https://purchase.aspose.com/buy) 라이센스 세부 정보는 페이지를 참조하세요.
+**Aspose.PDF를 문서 일괄 처리에 사용할 수 있나요?**  
+네, 여러 파일을 효율적으로 처리할 수 있습니다.
 
-5. **PDF가 저장되지 않을 때 일반적인 문제 해결 단계는 무엇입니까?**
-   - 파일 경로와 권한을 확인하고 Document 객체가 올바르게 초기화되었는지 확인하세요.
+**Aspose.PDF의 라이선스 문제는 어떻게 처리하나요?**  
+를 참조하세요 [Aspose 구매](https://purchase.aspose.com/buy) 라이센스 세부 정보는 페이지를 참조하세요.
+
+**PDF가 저장되지 않을 때 일반적인 문제 해결 단계는 무엇입니까?**  
+파일 경로와 권한을 확인하고 Document 객체가 올바르게 초기화되었는지 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 종합 가이드 [Aspose 문서](https://reference.aspose.com/pdf/net/)

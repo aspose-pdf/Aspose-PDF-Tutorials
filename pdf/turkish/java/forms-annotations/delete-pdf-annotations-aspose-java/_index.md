@@ -105,16 +105,21 @@ Bu kılavuzu takip ederek, Java için Aspose.PDF kullanarak bir PDF sayfasından
 **Sonraki Adımlar**: Farklı sayfalarla denemeler yapın ve Aspose.PDF'in sunduğu ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Tüm sayfalardaki açıklamaları kaldırabilir miyim?**
-   - Evet, her sayfa üzerinde döngü kullanarak yineleme yapın ve `delete()` Tüm belge boyunca geçerli bir yöntem.
-2. **Hangi tür açıklamalar kaldırılabilir?**
-   - PDF tarafından desteklenen tüm açıklama türleri (örneğin metin, bağlantılar) kaldırılabilir.
-3. **Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   - İşlemleri daha küçük görevlere bölün ve bellek kullanımını dikkatli bir şekilde yönetin.
-4. **Aspose.PDF toplu işleme uygun mudur?**
-   - Kesinlikle! Sağlam API'si birden fazla dosyanın sırayla veya paralel olarak işlenmesini destekler.
-5. **Açıklamalar koşullu olarak kaldırılabilir mi?**
-   - Evet, açıklamaları silmeden önce belirli kriterlere göre filtreleyebilirsiniz.
+
+**Tüm sayfalardaki açıklamaları kaldırabilir miyim?**  
+Evet, her sayfa üzerinde döngü kullanarak yineleme yapın ve `delete()` Tüm belge boyunca geçerli bir yöntem.
+
+**Hangi tür açıklamalar kaldırılabilir?**  
+PDF tarafından desteklenen tüm açıklama türleri (örneğin metin, bağlantılar) kaldırılabilir.
+
+**Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+İşlemleri daha küçük görevlere bölün ve bellek kullanımını dikkatli bir şekilde yönetin.
+
+**Aspose.PDF toplu işleme uygun mudur?**  
+Kesinlikle! Sağlam API'si birden fazla dosyanın sırayla veya paralel olarak işlenmesini destekler.
+
+**Açıklamalar koşullu olarak kaldırılabilir mi?**  
+Evet, açıklamaları silmeden önce belirli kriterlere göre filtreleyebilirsiniz.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/java/)

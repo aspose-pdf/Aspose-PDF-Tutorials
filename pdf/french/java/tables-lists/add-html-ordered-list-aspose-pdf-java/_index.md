@@ -90,16 +90,22 @@ En suivant ce guide, vous avez appris à intégrer une liste ordonnée HTML dans
 ### Appel à l'action
 Essayez d'implémenter cette solution dans votre prochain projet ! Explorez différents formats HTML et découvrez de nouvelles possibilités avec Aspose.PDF.
 ## Section FAQ
-1. **Puis-je utiliser cette méthode avec d’autres types de contenu en plus des listes ?**
-   - Oui, `HtmlFragment` peut gérer divers éléments HTML.
-2. **Que faire si ma liste n'apparaît pas correctement dans le PDF ?**
-   - Assurez-vous que votre HTML est bien formé et que les styles CSS sont pris en charge par Aspose.PDF.
-3. **Comment résoudre les problèmes avec Aspose.PDF ?**
-   - Consultez le [Forums Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien et l’orientation de la communauté.
-4. **Existe-t-il une limite à la quantité de contenu que je peux ajouter à l'aide de HtmlFragment ?**
-   - Bien qu'il n'y ait pas de limite stricte, les performances peuvent se dégrader avec un contenu HTML extrêmement volumineux.
-5. **Puis-je intégrer cette fonctionnalité dans une application Java existante ?**
-   - Absolument ! Aspose.PDF s'intègre parfaitement aux projets Java existants.
+
+**Puis-je utiliser cette méthode avec d’autres types de contenu en plus des listes ?**  
+Oui, `HtmlFragment` peut gérer divers éléments HTML.
+
+**Que faire si ma liste n'apparaît pas correctement dans le PDF ?**  
+Assurez-vous que votre HTML est bien formé et que les styles CSS sont pris en charge par Aspose.PDF.
+
+**Comment résoudre les problèmes avec Aspose.PDF ?**  
+Consultez le [Forums Aspose](https://forum.aspose.com/c/pdf/10) pour le soutien et l’orientation de la communauté.
+
+**Existe-t-il une limite à la quantité de contenu que je peux ajouter à l'aide de HtmlFragment ?**  
+Bien qu'il n'y ait pas de limite stricte, les performances peuvent se dégrader avec un contenu HTML extrêmement volumineux.
+
+**Puis-je intégrer cette fonctionnalité dans une application Java existante ?**  
+Absolument ! Aspose.PDF s'intègre parfaitement aux projets Java existants.
+
 ## Ressources
 - **Documentation**: [Documentation PDF Java d'Aspose](https://reference.aspose.com/pdf/java/)
 - **Télécharger**: [Versions Java d'Aspose PDF](https://releases.aspose.com/pdf/java/)

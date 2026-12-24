@@ -141,12 +141,14 @@ For further exploration, consider diving deeper into other features offered by A
 
 ## FAQ Section
 
-1. **Can I use Aspose.PDF for free?**
-   - Yes, a free trial is available which provides full access temporarily.
-2. **What are the system requirements?**
-   - A .NET development environment (Visual Studio or the `dotnet` CLI).
-3. **How do I handle exceptions during concatenation?**
-   - Implement try-catch blocks to manage potential IOExceptions effectively.
+**Can I use Aspose.PDF for free?**  
+Yes, a free trial is available which provides full access temporarily.
+
+**What are the system requirements?**  
+A .NET development environment (Visual Studio or the `dotnet` CLI).
+
+**How do I handle exceptions during concatenation?**  
+Implement try-catch blocks to manage potential IOExceptions effectively.
 
 ## Resources
 

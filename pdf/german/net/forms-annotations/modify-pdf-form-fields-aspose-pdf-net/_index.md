@@ -132,16 +132,22 @@ Durch die Beherrschung von Aspose.PDF .NET zur Bearbeitung von PDF-Formularfelde
 
 **Nächste Schritte**: Versuchen Sie, diese Lösung in eine größere Anwendung zu integrieren, oder erkunden Sie zusätzliche Funktionen wie das Zusammenführen von PDFs oder das Hinzufügen von Sicherheit.
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von PDF-Dateien in .NET-Umgebungen.
-2. **Kann ich Aspose.PDF unter Linux oder macOS verwenden?**
-   - Ja, durch .NET Core-Kompatibilität, die plattformübergreifende Entwicklung ermöglicht.
-3. **Wie gehe ich mit Fehlern beim Ändern von Formularfeldern um?**
-   - Implementieren Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten und Fehler zum Debuggen zu protokollieren.
-4. **Gibt es eine Begrenzung für die Anzahl der Formularfelder, die ich ändern kann?**
-   - Es gibt keine feste Grenze; die Leistung kann je nach Systemressourcen variieren.
-5. **Kann Aspose.PDF verschlüsselte PDFs verarbeiten?**
-   - Ja, vorausgesetzt, Sie haben Zugriff auf den Entschlüsselungsschlüssel oder das Kennwort.
+
+**Was ist Aspose.PDF für .NET?**  
+Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von PDF-Dateien in .NET-Umgebungen.
+
+**Kann ich Aspose.PDF unter Linux oder macOS verwenden?**  
+Ja, durch .NET Core-Kompatibilität, die plattformübergreifende Entwicklung ermöglicht.
+
+**Wie gehe ich mit Fehlern beim Ändern von Formularfeldern um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten und Fehler zum Debuggen zu protokollieren.
+
+**Gibt es eine Begrenzung für die Anzahl der Formularfelder, die ich ändern kann?**  
+Es gibt keine feste Grenze; die Leistung kann je nach Systemressourcen variieren.
+
+**Kann Aspose.PDF verschlüsselte PDFs verarbeiten?**  
+Ja, vorausgesetzt, Sie haben Zugriff auf den Entschlüsselungsschlüssel oder das Kennwort.
+
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)
 - [Laden Sie Aspose.PDF für .NET herunter](https://releases.aspose.com/pdf/net/)

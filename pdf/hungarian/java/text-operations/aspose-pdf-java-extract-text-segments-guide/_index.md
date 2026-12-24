@@ -182,17 +182,17 @@ Próbáld meg megvalósítani ezt a megoldást az egyik projektedben! Ha kérdé
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF Java-hoz?**  
-   Az Aspose.PDF for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kinyerjenek információkat PDF dokumentumokból.
+**Mi az Aspose.PDF Java-hoz?**  
+Az Aspose.PDF for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kinyerjenek információkat PDF dokumentumokból.
 
-2. **Hogyan tudom beállítani az Aspose.PDF-et a projektemben?**  
-   Maven vagy Gradle függőségként kell megadni, és szükség esetén gondoskodni kell a megfelelő licencről.
+**Hogyan tudom beállítani az Aspose.PDF-et a projektemben?**  
+Maven vagy Gradle függőségként kell megadni, és szükség esetén gondoskodni kell a megfelelő licencről.
 
-3. **Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**  
-   Igen, de mindenképpen szerezd be a megfelelő engedélyt [Aspose](https://purchase.aspose.com/buy).
+**Használhatom az Aspose.PDF-et kereskedelmi projektekhez?**  
+Igen, de mindenképpen szerezd be a megfelelő engedélyt [Aspose](https://purchase.aspose.com/buy).
 
-4. **Milyen gyakori problémák merülhetnek fel PDF-ekből szöveg kinyerésekor?**  
-   Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a hiányzó függőségek.
+**Milyen gyakori problémák merülhetnek fel PDF-ekből szöveg kinyerésekor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a hiányzó függőségek.
 
-5. **Hogyan javíthatom a PDF-feldolgozó alkalmazásom teljesítményét?**  
-   Optimalizálja a memóriahasználatot, dolgozzon fel kötegekben, és ha alkalmazható, vegye figyelembe az aszinkron műveleteket.
+**Hogyan javíthatom a PDF-feldolgozó alkalmazásom teljesítményét?**  
+Optimalizálja a memóriahasználatot, dolgozzon fel kötegekben, és ha alkalmazható, vegye figyelembe az aszinkron műveleteket.

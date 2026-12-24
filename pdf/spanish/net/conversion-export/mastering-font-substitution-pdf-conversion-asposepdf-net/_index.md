@@ -169,20 +169,20 @@ En este tutorial, aprendió a gestionar fuentes faltantes sustituyéndolas y a c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es la sustitución de fuentes?**
-   - La sustitución de fuentes reemplaza una fuente no disponible con una alternativa específica, manteniendo la apariencia del documento.
+**¿Qué es la sustitución de fuentes?**  
+La sustitución de fuentes reemplaza una fuente no disponible con una alternativa específica, manteniendo la apariencia del documento.
 
-2. **¿Cómo convierto un PDF usando Aspose.PDF .NET?**
-   - Utilice el `Convert` método para transformar su documento en formatos como PDF/A-1b.
+**¿Cómo convierto un PDF usando Aspose.PDF .NET?**  
+Utilice el `Convert` método para transformar su documento en formatos como PDF/A-1b.
 
-3. **¿Puede Aspose.PDF manejar documentos grandes de manera eficiente?**
-   - Sí, con una gestión adecuada de recursos y estrategias de manejo de errores implementadas.
+**¿Puede Aspose.PDF manejar documentos grandes de manera eficiente?**  
+Sí, con una gestión adecuada de recursos y estrategias de manejo de errores implementadas.
 
-4. **¿Qué es una licencia temporal para Aspose.PDF .NET?**
-   - Una licencia temporal proporciona acceso extendido más allá del período de prueba gratuito, lo cual resulta útil durante las fases de desarrollo.
+**¿Qué es una licencia temporal para Aspose.PDF .NET?**  
+Una licencia temporal proporciona acceso extendido más allá del período de prueba gratuito, lo cual resulta útil durante las fases de desarrollo.
 
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.PDF?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) y explorar sus foros para obtener ayuda.
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.PDF?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) y explorar sus foros para obtener ayuda.
 
 ## Recursos
 

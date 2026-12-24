@@ -137,20 +137,20 @@ Um weiter zu erkunden, was Aspose.PDF zu bieten hat, sollten Sie tiefer in die D
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PDF-Dokumenten in .NET-Umgebungen.
-   
-2. **Wie installiere ich Aspose.PDF?**
-   - Verwenden Sie den Paketmanager oder die NuGet-Benutzeroberfläche wie oben beschrieben, um es Ihrem Projekt hinzuzufügen.
+**Was ist Aspose.PDF?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von PDF-Dokumenten in .NET-Umgebungen.
 
-3. **Kann ich abgerundete Ecken mit anderen Tabellenstilen verwenden?**
-   - Ja, Sie können abgerundete Ecken mit verschiedenen Rahmenstilen und -farben kombinieren, um individuellere Designs zu erstellen.
+**Wie installiere ich Aspose.PDF?**  
+Verwenden Sie den Paketmanager oder die NuGet-Benutzeroberfläche wie oben beschrieben, um es Ihrem Projekt hinzuzufügen.
 
-4. **Was sind einige bewährte Methoden zur Leistungsverbesserung bei der Verwendung von Aspose.PDF?**
-   - Entsorgen Sie Objekte umgehend und nutzen Sie integrierte Funktionen, um komplexe Vorgänge effizient abzuwickeln.
+**Kann ich abgerundete Ecken mit anderen Tabellenstilen verwenden?**  
+Ja, Sie können abgerundete Ecken mit verschiedenen Rahmenstilen und -farben kombinieren, um individuellere Designs zu erstellen.
 
-5. **Ist für alle Verwendungen von Aspose.PDF eine Lizenz erforderlich?**
-   - Für die ersten Erkundungen ist eine kostenlose Testversion ausreichend, für den produktiven Einsatz ist jedoch eine kostenpflichtige Lizenz erforderlich.
+**Was sind einige bewährte Methoden zur Leistungsverbesserung bei der Verwendung von Aspose.PDF?**  
+Entsorgen Sie Objekte umgehend und nutzen Sie integrierte Funktionen, um komplexe Vorgänge effizient abzuwickeln.
+
+**Ist für alle Verwendungen von Aspose.PDF eine Lizenz erforderlich?**  
+Für die ersten Erkundungen ist eine kostenlose Testversion ausreichend, für den produktiven Einsatz ist jedoch eine kostenpflichtige Lizenz erforderlich.
 
 ## Ressourcen
 

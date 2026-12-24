@@ -121,20 +121,20 @@ Pronto para se aprofundar? Implemente essas técnicas no seu próximo projeto ho
 
 ## Seção de perguntas frequentes
 
-1. **Como faço para excluir todas as anotações de uma página?**
-   - Usar `Annotations.Delete()` sem um índice para remover todas as anotações naquela página.
+**Como faço para excluir todas as anotações de uma página?**  
+Usar `Annotations.Delete()` sem um índice para remover todas as anotações naquela página.
 
-2. **Posso usar o Aspose.PDF para .NET com outras linguagens de programação?**
-   - O Aspose.PDF foi projetado principalmente para .NET, mas existem bibliotecas semelhantes para Java e C++.
+**Posso usar o Aspose.PDF para .NET com outras linguagens de programação?**  
+O Aspose.PDF foi projetado principalmente para .NET, mas existem bibliotecas semelhantes para Java e C++.
 
-3. **É possível excluir tipos específicos de anotações?**
-   - Sim, você pode filtrar anotações por tipo usando propriedades como `AnnotationType`.
+**É possível excluir tipos específicos de anotações?**  
+Sim, você pode filtrar anotações por tipo usando propriedades como `AnnotationType`.
 
-4. **E se eu tiver um problema de licenciamento com o Aspose.PDF?**
-   - Certifique-se de que sua licença esteja configurada corretamente em seu projeto; consulte [Suporte Aspose](https://forum.aspose.com/c/pdf/10) para assistência.
+**E se eu tiver um problema de licenciamento com o Aspose.PDF?**  
+Certifique-se de que sua licença esteja configurada corretamente em seu projeto; consulte [Suporte Aspose](https://forum.aspose.com/c/pdf/10) para assistência.
 
-5. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Considere otimizar o manuseio de arquivos e o uso de memória, conforme discutido anteriormente.
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Considere otimizar o manuseio de arquivos e o uso de memória, conforme discutido anteriormente.
 
 ## Recursos
 - **Documentação**: Explore mais em [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

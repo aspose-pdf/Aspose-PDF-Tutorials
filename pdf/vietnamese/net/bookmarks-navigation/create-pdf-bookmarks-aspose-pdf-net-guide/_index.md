@@ -116,16 +116,21 @@ Tạo dấu trang trong PDF bằng Aspose.PDF .NET rất đơn giản và mạnh
 Sẵn sàng để thử nó? Hãy đến [Tài liệu của Aspose](https://reference.aspose.com/pdf/net/) để biết thêm tài nguyên và tùy chọn hỗ trợ.
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích chính của việc sử dụng Aspose.PDF .NET để đánh dấu trang là gì?**
-   - Để thêm, chỉnh sửa hoặc quản lý dấu trang PDF một cách hiệu quả theo chương trình trong môi trường .NET.
-2. **Tôi có thể tùy chỉnh màu sắc và kiểu dáng của dấu trang không?**
-   - Có, bạn có thể chỉ định màu sắc và các thuộc tính khác khi tạo dấu trang.
-3. **Có thể tạo dấu trang lồng nhau bằng Aspose.PDF không?**
-   - Chắc chắn rồi! Bạn có thể sắp xếp các dấu trang theo thứ bậc để điều hướng tốt hơn.
-4. **Tôi phải xử lý lỗi như thế nào trong quá trình xử lý PDF?**
-   - Triển khai các khối try-catch xung quanh các hoạt động để quản lý ngoại lệ một cách khéo léo.
-5. **Aspose.PDF có thể sử dụng trong môi trường đám mây không?**
-   - Có, Aspose cung cấp API đám mây cho phép thao tác PDF trong các ứng dụng đám mây.
+
+**Mục đích chính của việc sử dụng Aspose.PDF .NET để đánh dấu trang là gì?**  
+Để thêm, chỉnh sửa hoặc quản lý dấu trang PDF một cách hiệu quả theo chương trình trong môi trường .NET.
+
+**Tôi có thể tùy chỉnh màu sắc và kiểu dáng của dấu trang không?**  
+Có, bạn có thể chỉ định màu sắc và các thuộc tính khác khi tạo dấu trang.
+
+**Có thể tạo dấu trang lồng nhau bằng Aspose.PDF không?**  
+Chắc chắn rồi! Bạn có thể sắp xếp các dấu trang theo thứ bậc để điều hướng tốt hơn.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình xử lý PDF?**  
+Triển khai các khối try-catch xung quanh các hoạt động để quản lý ngoại lệ một cách khéo léo.
+
+**Aspose.PDF có thể sử dụng trong môi trường đám mây không?**  
+Có, Aspose cung cấp API đám mây cho phép thao tác PDF trong các ứng dụng đám mây.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -146,16 +146,20 @@ Je beheerst nu het laden, wijzigen en opslaan van PDF-formulieren met Aspose.PDF
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Gebruik waar mogelijk geheugenefficiënte methoden zoals streaming en zorg ervoor dat u documenten direct sluit.
-2. **Kan ik niet-tekstuele formuliervelden wijzigen met Aspose.PDF?**
-   - Ja, verschillende veldtypen worden ondersteund, waaronder selectievakjes en keuzerondjes.
-3. **Is er een manier om nieuwe formuliervelden toe te voegen aan een bestaand PDF-bestand?**
-   - Absoluut! Je kunt indien nodig nieuwe velden aanmaken en toevoegen.
-4. **Wat als mijn licentie tijdens de ontwikkeling verloopt?**
-   - Neem contact op met de Aspose-ondersteuning voor hulp of om uw licentie te upgraden voordat deze verloopt.
-5. **Hoe los ik fouten op bij het laden van documenten?**
-   - Zorg ervoor dat het bestandspad correct is en controleer of het PDF-formaat wordt ondersteund door Aspose.PDF.
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Gebruik waar mogelijk geheugenefficiënte methoden zoals streaming en zorg ervoor dat u documenten direct sluit.
+
+**Kan ik niet-tekstuele formuliervelden wijzigen met Aspose.PDF?**  
+Ja, verschillende veldtypen worden ondersteund, waaronder selectievakjes en keuzerondjes.
+
+**Is er een manier om nieuwe formuliervelden toe te voegen aan een bestaand PDF-bestand?**  
+Absoluut! Je kunt indien nodig nieuwe velden aanmaken en toevoegen.
+
+**Wat als mijn licentie tijdens de ontwikkeling verloopt?**  
+Neem contact op met de Aspose-ondersteuning voor hulp of om uw licentie te upgraden voordat deze verloopt.
+
+**Hoe los ik fouten op bij het laden van documenten?**  
+Zorg ervoor dat het bestandspad correct is en controleer of het PDF-formaat wordt ondersteund door Aspose.PDF.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/java/)

@@ -195,20 +195,20 @@ Pronti a mettere in pratica queste conoscenze? Provate a creare i vostri PDF int
 
 ## Sezione FAQ
 
-1. **Come faccio ad aggiungere più di tre opzioni in un campo pulsante di scelta?**
-   - Puoi aggiungere tutte le opzioni che desideri creandone altre `RadioButtonOptionField` istanze e aggiungerle al genitore `RadioButtonField`.
+**Come faccio ad aggiungere più di tre opzioni in un campo pulsante di scelta?**  
+Puoi aggiungere tutte le opzioni che desideri creandone altre `RadioButtonOptionField` istanze e aggiungerle al genitore `RadioButtonField`.
 
-2. **Posso modificare l'aspetto dei pulsanti di scelta?**
-   - Sì, puoi personalizzare i colori e le larghezze dei bordi utilizzando proprietà come `Characteristics.Border`.
+**Posso modificare l'aspetto dei pulsanti di scelta?**  
+Sì, puoi personalizzare i colori e le larghezze dei bordi utilizzando proprietà come `Characteristics.Border`.
 
-3. **Aspose.PDF è gratuito?**
-   - È disponibile una versione di prova a scopo di valutazione, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza.
+**Aspose.PDF è gratuito?**  
+È disponibile una versione di prova a scopo di valutazione, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza.
 
-4. **Posso integrare Aspose.PDF con altre librerie .NET?**
-   - Assolutamente sì! Aspose.PDF funziona perfettamente con molte delle librerie .NET più diffuse.
+**Posso integrare Aspose.PDF con altre librerie .NET?**  
+Assolutamente sì! Aspose.PDF funziona perfettamente con molte delle librerie .NET più diffuse.
 
-5. **Cosa succede se i campi del mio modulo PDF non vengono visualizzati correttamente?**
-   - Controlla le coordinate e le dimensioni dei campi dei pulsanti di scelta per assicurarti che rientrino nei limiti della pagina.
+**Cosa succede se i campi del mio modulo PDF non vengono visualizzati correttamente?**  
+Controlla le coordinate e le dimensioni dei campi dei pulsanti di scelta per assicurarti che rientrino nei limiti della pagina.
 
 ## Risorse
 

@@ -137,16 +137,21 @@ form.Dispose();
 准备好实施这个解决方案了吗？不妨在下一个项目中尝试一下，看看它如何改变你的数据处理流程！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF？**
-   - 一个全面的 .NET 库，使开发人员能够以编程方式创建、操作和转换 PDF 文件。
-2. **我可以使用 Aspose.PDF 从 PDF 导出非表格数据吗？**
-   - 是的，但你需要以下方法 `PdfExtractor` 或针对非格式化内容的自定义解析技术。
-3. **Aspose.PDF .NET 是否与所有版本的 .NET Framework 兼容？**
-   - 虽然它支持许多版本，但请始终检查最新的兼容性详细信息 [Aspose的网站](https://reference。aspose.com/pdf/net/).
-4. **将 PDF 数据导出为 XML 时有哪些常见问题？**
-   - 常见问题包括文件路径不正确、缺乏写入权限以及不包含可提取字段的非格式化 PDF。
-5. **如何使用 Aspose.PDF 高效处理大型 PDF 文件？**
-   - 如果可用，请考虑分块处理或使用异步方法，并始终通过正确处置对象来管理资源。
+
+**什么是 Aspose.PDF？**  
+一个全面的 .NET 库，使开发人员能够以编程方式创建、操作和转换 PDF 文件。
+
+**我可以使用 Aspose.PDF 从 PDF 导出非表格数据吗？**  
+是的，但你需要以下方法 `PdfExtractor` 或针对非格式化内容的自定义解析技术。
+
+**Aspose.PDF .NET 是否与所有版本的 .NET Framework 兼容？**  
+虽然它支持许多版本，但请始终检查最新的兼容性详细信息 [Aspose的网站](https://reference。aspose.com/pdf/net/).
+
+**将 PDF 数据导出为 XML 时有哪些常见问题？**  
+常见问题包括文件路径不正确、缺乏写入权限以及不包含可提取字段的非格式化 PDF。
+
+**如何使用 Aspose.PDF 高效处理大型 PDF 文件？**  
+如果可用，请考虑分块处理或使用异步方法，并始终通过正确处置对象来管理资源。
 
 ## 资源
 - **文档**： [Aspose.PDF .NET文档](https://reference.aspose.com/pdf/net/)

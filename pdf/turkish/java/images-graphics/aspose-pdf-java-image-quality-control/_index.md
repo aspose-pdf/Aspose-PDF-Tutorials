@@ -145,20 +145,20 @@ Farklı görüntü kalitelerini deneyerek veya bu teknikleri daha büyük projel
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'deki görüntü kalitesini nasıl değiştirebilirim?**
-   - Kullanmak `setQuality(int)` senin üzerinde `ImageStamp` veya `Stamp` 0 (en düşük) ile 100 (en yüksek) arasında değere sahip nesne.
+**Aspose.PDF'deki görüntü kalitesini nasıl değiştirebilirim?**  
+Kullanmak `setQuality(int)` senin üzerinde `ImageStamp` veya `Stamp` 0 (en düşük) ile 100 (en yüksek) arasında değere sahip nesne.
 
-2. **Tek bir PDF sayfasına birden fazla damga uygulayabilir miyim?**
-   - Evet, aynı yöntemleri kullanarak birden fazla pul ekleyebilirsiniz.
+**Tek bir PDF sayfasına birden fazla damga uygulayabilir miyim?**  
+Evet, aynı yöntemleri kullanarak birden fazla pul ekleyebilirsiniz.
 
-3. **Damga uygulandıktan sonra görüntü kalitesi değişmezse ne olur?**
-   - Sağlamak `setQuality()` Damgayı belgenize eklemeden önce metodu çağrılır.
+**Damga uygulandıktan sonra görüntü kalitesi değişmezse ne olur?**  
+Sağlamak `setQuality()` Damgayı belgenize eklemeden önce metodu çağrılır.
 
-4. **DOM ve Facades yaklaşımları arasında performans açısından bir fark var mıdır?**
-   - Her ikisi de verimlidir, ancak seçim, özel proje gereksinimlerine ve Aspose.PDF'nin API'sine aşinalığa bağlıdır.
+**DOM ve Facades yaklaşımları arasında performans açısından bir fark var mıdır?**  
+Her ikisi de verimlidir, ancak seçim, özel proje gereksinimlerine ve Aspose.PDF'nin API'sine aşinalığa bağlıdır.
 
-5. **Aspose.PDF Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.PDF Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Java Belgeleri için Aspose.PDF](https://reference.aspose.com/pdf/java/)

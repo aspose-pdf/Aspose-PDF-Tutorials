@@ -132,20 +132,20 @@ Klaar voor de volgende stap? Implementeer deze oplossing vandaag nog in uw proje
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF als mijn systeem beperkte internettoegang heeft?**  
-   U kunt het pakket en de afhankelijkheden ervan handmatig downloaden van [Aspose-downloads](https://releases.aspose.com/pdf/net/) en voeg ze vervolgens toe aan uw project.
+**Hoe installeer ik Aspose.PDF als mijn systeem beperkte internettoegang heeft?**  
+U kunt het pakket en de afhankelijkheden ervan handmatig downloaden van [Aspose-downloads](https://releases.aspose.com/pdf/net/) en voeg ze vervolgens toe aan uw project.
 
-2. **Wat zijn enkele veelvoorkomende problemen met versieherstel in .NET-projecten?**  
-   Zorg ervoor dat alle NuGet-pakketten up-to-date zijn, aangezien verouderde bibliotheken tot inconsistenties bij het ophalen van versiegegevens kunnen leiden.
+**Wat zijn enkele veelvoorkomende problemen met versieherstel in .NET-projecten?**  
+Zorg ervoor dat alle NuGet-pakketten up-to-date zijn, aangezien verouderde bibliotheken tot inconsistenties bij het ophalen van versiegegevens kunnen leiden.
 
-3. **Kan ik Aspose.PDF gratis gebruiken?**  
-   Ja, je kunt beginnen met een [gratis proefperiode](https://releases.aspose.com/pdf/net/) om de functies te evalueren voordat u een licentie koopt.
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, je kunt beginnen met een [gratis proefperiode](https://releases.aspose.com/pdf/net/) om de functies te evalueren voordat u een licentie koopt.
 
-4. **Waar kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.PDF?**  
-   Bezoek het Aspose communityforum op [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) voor hulp van zowel ontwikkelaars als ondersteunend personeel van Aspose.
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.PDF?**  
+Bezoek het Aspose communityforum op [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10) voor hulp van zowel ontwikkelaars als ondersteunend personeel van Aspose.
 
-5. **Is het mogelijk om versie-informatie op te halen zonder Aspose.PDF te gebruiken?**  
-   U hebt rechtstreeks toegang tot assembly-metagegevens in .NET, maar met Aspose.PDF wordt het proces eenvoudiger dankzij extra PDF-gerelateerde functionaliteiten.
+**Is het mogelijk om versie-informatie op te halen zonder Aspose.PDF te gebruiken?**  
+U hebt rechtstreeks toegang tot assembly-metagegevens in .NET, maar met Aspose.PDF wordt het proces eenvoudiger dankzij extra PDF-gerelateerde functionaliteiten.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

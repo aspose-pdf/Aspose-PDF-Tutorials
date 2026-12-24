@@ -169,16 +169,21 @@ A címkézett PDF-ek Aspose.PDF for Java használatával történő létrehozás
 következő lépések közé tartozik az Aspose.PDF fejlettebb funkcióinak kipróbálása, vagy nagyobb projektekbe integrálása. További források és fórumok felfedezése a témakör elmélyítése érdekében.
 
 ## GYIK szekció
-1. **Mi az a címkézett PDF?**
-   - A címkézett PDF strukturált információkat tartalmaz, amelyek segítik a képernyőolvasók akadálymentesítését.
-2. **Hogyan szerezhetek ideiglenes Aspose.PDF licencet?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
-3. **Használhatom az Aspose.PDF-et más programozási nyelvekkel?**
-   - Igen, az Aspose.PDF elérhető .NET és C++ nyelveken. További részletekért tekintse meg a dokumentációjukat.
-4. **Milyen előnyei vannak az Aspose.PDF használatának?**
-   - Robusztus PDF-manipulációs képességeket biztosít, a hangsúlyt az akadálymentesítésre és a könnyű használatra helyezve.
-5. **Hogyan tudom elhárítani az Aspose.PDF fájllal kapcsolatos problémákat Java-ban?**
-   - Használd ki a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) támogatásért és hibaelhárítási tippekért.
+
+**Mi az a címkézett PDF?**  
+A címkézett PDF strukturált információkat tartalmaz, amelyek segítik a képernyőolvasók akadálymentesítését.
+
+**Hogyan szerezhetek ideiglenes Aspose.PDF licencet?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérvényezni.
+
+**Használhatom az Aspose.PDF-et más programozási nyelvekkel?**  
+Igen, az Aspose.PDF elérhető .NET és C++ nyelveken. További részletekért tekintse meg a dokumentációjukat.
+
+**Milyen előnyei vannak az Aspose.PDF használatának?**  
+Robusztus PDF-manipulációs képességeket biztosít, a hangsúlyt az akadálymentesítésre és a könnyű használatra helyezve.
+
+**Hogyan tudom elhárítani az Aspose.PDF fájllal kapcsolatos problémákat Java-ban?**  
+Használd ki a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) támogatásért és hibaelhárítási tippekért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/)

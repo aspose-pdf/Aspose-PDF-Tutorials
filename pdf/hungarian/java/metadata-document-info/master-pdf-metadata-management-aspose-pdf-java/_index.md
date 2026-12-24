@@ -164,20 +164,20 @@ Készen állsz kipróbálni? Implementáld a megoldást a projektjeidbe, és né
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a PDF metaadatok kezelése során fellépő hibákat?**
-   - A kivételek szabályos kezelése érdekében mindig csomagold be a műveleteidet try-catch blokkokba.
+**Hogyan kezeljem a PDF metaadatok kezelése során fellépő hibákat?**  
+A kivételek szabályos kezelése érdekében mindig csomagold be a műveleteidet try-catch blokkokba.
 
-2. **Módosíthatom egyszerre több PDF metaadatait?**
-   - Igen, végig kell menni egy fájlgyűjteményen, és mindegyikre ugyanazt a metaadat-logikát kell alkalmazni.
+**Módosíthatom egyszerre több PDF metaadatait?**  
+Igen, végig kell menni egy fájlgyűjteményen, és mindegyikre ugyanazt a metaadat-logikát kell alkalmazni.
 
-3. **Lehetséges képalapú metaadatokat (pl. EXIF) hozzáadni?**
-   - Az Aspose.PDF szövegalapú metaadatokra összpontosít; érdemes lehet az Aspose.Imaging programot használni az EXIF adatokhoz.
+**Lehetséges képalapú metaadatokat (pl. EXIF) hozzáadni?**  
+Az Aspose.PDF szövegalapú metaadatokra összpontosít; érdemes lehet az Aspose.Imaging programot használni az EXIF adatokhoz.
 
-4. **Milyen névterek érhetők el alapértelmezés szerint?**
-   - A gyakori névterek közé tartozik a Dublin Core, az XMP Basic és más, a PDF szabványokban definiált névterek.
+**Milyen névterek érhetők el alapértelmezés szerint?**  
+A gyakori névterek közé tartozik a Dublin Core, az XMP Basic és más, a PDF szabványokban definiált névterek.
 
-5. **Hogyan biztosíthatom, hogy a metaadat-módosításaim megfeleljenek az iparági szabványoknak?**
-   - A támogatott névterekről és tulajdonságokról a hivatalos dokumentációban olvashat.
+**Hogyan biztosíthatom, hogy a metaadat-módosításaim megfeleljenek az iparági szabványoknak?**  
+A támogatott névterekről és tulajdonságokról a hivatalos dokumentációban olvashat.
 
 ## Erőforrás
 

@@ -171,20 +171,20 @@ Para explorar más a fondo, considere profundizar en otras características ofre
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia temporal para Aspose.PDF?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para solicitar una licencia temporal.
+**¿Cómo obtengo una licencia temporal para Aspose.PDF?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para solicitar una licencia temporal.
 
-2. **¿Puedo modificar los metadatos de un archivo PDF sin tener acceso al contenido del archivo?**
-   - Sí, los metadatos se pueden modificar independientemente del contenido del documento.
+**¿Puedo modificar los metadatos de un archivo PDF sin tener acceso al contenido del archivo?**  
+Sí, los metadatos se pueden modificar independientemente del contenido del documento.
 
-3. **¿Cuál es la mejor práctica para establecer fechas de creación de PDF mediante programación?**
-   - Usar `new Date()` en Java para establecer la fecha y hora actuales como fecha de creación o modificación.
+**¿Cuál es la mejor práctica para establecer fechas de creación de PDF mediante programación?**  
+Usar `new Date()` en Java para establecer la fecha y hora actuales como fecha de creación o modificación.
 
-4. **¿Cómo puedo solucionar errores de archivo no encontrado con Aspose.PDF?**
-   - Verifique que las rutas de sus archivos de entrada sean correctas y asegúrese de que los archivos existan en esas ubicaciones antes de intentar cargarlos.
+**¿Cómo puedo solucionar errores de archivo no encontrado con Aspose.PDF?**  
+Verifique que las rutas de sus archivos de entrada sean correctas y asegúrese de que los archivos existan en esas ubicaciones antes de intentar cargarlos.
 
-5. **¿Se pueden actualizar varios campos de metadatos en una sola operación?**
-   - Sí, puedes encadenar actualizaciones en el `DocumentInfo` objeto de eficiencia.
+**¿Se pueden actualizar varios campos de metadatos en una sola operación?**  
+Sí, puedes encadenar actualizaciones en el `DocumentInfo` objeto de eficiencia.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -146,16 +146,20 @@ Vi invitiamo a provare a implementare queste soluzioni ed esplorare appieno il p
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente i PDF di grandi dimensioni?**
-   - Si consiglia di elaborare una pagina alla volta e di gestire l'utilizzo della memoria eliminando gli oggetti dopo l'uso.
-2. **Posso estrarre immagini da PDF protetti da password?**
-   - Sì, Aspose.PDF supporta l'apertura di documenti crittografati con le autorizzazioni appropriate.
-3. **Quali sono alcuni problemi comuni durante l'estrazione delle immagini?**
-   - Percorsi di file errati o dipendenze mancanti possono causare errori; assicurarsi che tutti i prerequisiti siano soddisfatti.
-4. **Come posso salvare le immagini estratte sul disco?**
-   - Utilizzare il `image.Save()` metodo dopo l'estrazione, specificando un percorso e un formato validi.
-5. **Aspose.PDF è gratuito per applicazioni commerciali?**
-   - È disponibile una versione di prova, ma per un utilizzo commerciale o a lungo termine è necessaria una licenza.
+**Come posso gestire in modo efficiente i PDF di grandi dimensioni?**  
+Si consiglia di elaborare una pagina alla volta e di gestire l'utilizzo della memoria eliminando gli oggetti dopo l'uso.
+
+**Posso estrarre immagini da PDF protetti da password?**  
+Sì, Aspose.PDF supporta l'apertura di documenti crittografati con le autorizzazioni appropriate.
+
+**Quali sono alcuni problemi comuni durante l'estrazione delle immagini?**  
+Percorsi di file errati o dipendenze mancanti possono causare errori; assicurarsi che tutti i prerequisiti siano soddisfatti.
+
+**Come posso salvare le immagini estratte sul disco?**  
+Utilizzare il `image.Save()` metodo dopo l'estrazione, specificando un percorso e un formato validi.
+
+**Aspose.PDF è gratuito per applicazioni commerciali?**  
+È disponibile una versione di prova, ma per un utilizzo commerciale o a lungo termine è necessaria una licenza.
 
 ## Risorse
 - [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

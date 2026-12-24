@@ -163,20 +163,20 @@ Utforska andra funktioner som erbjuds av Aspose.PDF .NET, till exempel textantec
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Du kan använda .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet för att lägga till Aspose.PDF i ditt projekt.
+**Hur installerar jag Aspose.PDF för .NET?**  
+Du kan använda .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet för att lägga till Aspose.PDF i ditt projekt.
 
-2. **Kan jag ändra måttenheten i annoteringen?**
-   - Ja, ändra `UnitLabel` egendomen tillhörande `Measure.NumberFormat` objekt för att ställa in olika enheter som tum (`"in"`), centimeter (`"cm"`), etc.
+**Kan jag ändra måttenheten i annoteringen?**  
+Ja, ändra `UnitLabel` egendomen tillhörande `Measure.NumberFormat` objekt för att ställa in olika enheter som tum (`"in"`), centimeter (`"cm"`), etc.
 
-3. **Vad händer om mitt dokument inte laddas korrekt?**
-   - Verifiera din filsökväg och se till att Aspose.PDF är korrekt installerat i ditt projekt.
+**Vad händer om mitt dokument inte laddas korrekt?**  
+Verifiera din filsökväg och se till att Aspose.PDF är korrekt installerat i ditt projekt.
 
-4. **Hur anpassar jag linjestilen för anteckningar?**
-   - Använd egenskaper som `StartingStyle` och `EndingStyle` för att justera hur linjer visas vid sina ändpunkter.
+**Hur anpassar jag linjestilen för anteckningar?**  
+Använd egenskaper som `StartingStyle` och `EndingStyle` för att justera hur linjer visas vid sina ändpunkter.
 
-5. **Finns det något sätt att förhandsgranska ändringarna innan man sparar PDF-filen?**
-   - Aspose.PDF har ingen inbyggd förhandsgranskningsfunktion, men du kan spara mellanversioner för teständamål.
+**Finns det något sätt att förhandsgranska ändringarna innan man sparar PDF-filen?**  
+Aspose.PDF har ingen inbyggd förhandsgranskningsfunktion, men du kan spara mellanversioner för teständamål.
 
 ## Resurser
 

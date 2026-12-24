@@ -165,20 +165,20 @@ pEditor.Save(dataDir + "EditPdfPages_out.pdf");
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.PDF for .NET？**
-   - 透過 .NET CLI、套件管理器或 NuGet UI 使用上面提供的安裝方法。
+**如何安裝 Aspose.PDF for .NET？**  
+透過 .NET CLI、套件管理器或 NuGet UI 使用上面提供的安裝方法。
 
-2. **我可以一次編輯多個頁面嗎？**
-   - 是的，指定頁碼數組 `pEditor。ProcessPages`.
+**我可以一次編輯多個頁面嗎？**  
+是的，指定頁碼數組 `pEditor。ProcessPages`.
 
-3. **編輯 PDF 時的預設縮放等級是多少？**
-   - 預設縮放比例為 100%，但您可以使用 `pEditor。Zoom`.
+**編輯 PDF 時的預設縮放等級是多少？**  
+預設縮放比例為 100%，但您可以使用 `pEditor。Zoom`.
 
-4. **如何將頁面旋轉到不同的角度？**
-   - 使用 `pEditor.Rotation` 並設定度數（例如 90、180）。
+**如何將頁面旋轉到不同的角度？**  
+使用 `pEditor.Rotation` 並設定度數（例如 90、180）。
 
-5. **Aspose.PDF 中有哪些類型的轉換？**
-   - 可應用各種過渡效果；有關詳細信息，請參閱文件。
+**Aspose.PDF 中有哪些類型的轉換？**  
+可應用各種過渡效果；有關詳細信息，請參閱文件。
 
 ## 資源
 

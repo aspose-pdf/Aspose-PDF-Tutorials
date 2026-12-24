@@ -171,20 +171,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh fitur-fi
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**
-   - Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk meminta lisensi sementara.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk meminta lisensi sementara.
 
-2. **Bisakah saya mengubah metadata PDF tanpa memiliki akses ke konten file?**
-   - Ya, metadata dapat dimodifikasi secara independen dari konten dokumen.
+**Bisakah saya mengubah metadata PDF tanpa memiliki akses ke konten file?**  
+Ya, metadata dapat dimodifikasi secara independen dari konten dokumen.
 
-3. **Apa praktik terbaik untuk mengatur tanggal pembuatan PDF secara terprogram?**
-   - Menggunakan `new Date()` di Java untuk menetapkan tanggal dan waktu saat ini sebagai tanggal pembuatan atau modifikasi.
+**Apa praktik terbaik untuk mengatur tanggal pembuatan PDF secara terprogram?**  
+Menggunakan `new Date()` di Java untuk menetapkan tanggal dan waktu saat ini sebagai tanggal pembuatan atau modifikasi.
 
-4. **Bagaimana cara memecahkan masalah kesalahan file tidak ditemukan dengan Aspose.PDF?**
-   - Verifikasi bahwa jalur berkas masukan Anda benar, dan pastikan berkas ada di lokasi tersebut sebelum mencoba memuatnya.
+**Bagaimana cara memecahkan masalah kesalahan file tidak ditemukan dengan Aspose.PDF?**  
+Verifikasi bahwa jalur berkas masukan Anda benar, dan pastikan berkas ada di lokasi tersebut sebelum mencoba memuatnya.
 
-5. **Bisakah beberapa bidang metadata diperbarui dalam satu operasi?**
-   - Ya, Anda dapat merantai pembaruan pada `DocumentInfo` objek untuk efisiensi.
+**Bisakah beberapa bidang metadata diperbarui dalam satu operasi?**  
+Ya, Anda dapat merantai pembaruan pada `DocumentInfo` objek untuk efisiensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

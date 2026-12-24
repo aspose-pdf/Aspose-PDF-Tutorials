@@ -114,16 +114,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie XML-Daten mit XSLT und Aspose.PDF
 Versuchen Sie, diese Lösung noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist XSLT und warum sollte man es verwenden?**
-   - XSLT (Extensible Stylesheet Language Transformations) wandelt XML-Daten in andere Formate wie HTML oder PDF um und ermöglicht so eine flexible Darstellung der Inhalte.
-2. **Kann ich große XML-Dateien konvertieren?**
-   - Ja, die Leistung kann jedoch je nach Dateigröße und Komplexität variieren. Optimieren Sie Ihre XML-Struktur für mehr Effizienz.
-3. **Wie gehe ich mit Fehlern während der Konvertierung um?**
-   - Überprüfen Sie die Ausnahmedetails in Ihrem Code, um Probleme mit der XML/XSLT-Syntax oder den Dateipfaden zu diagnostizieren.
-4. **Ist die Nutzung von Aspose.PDF kostenlos?**
-   - Eine Testversion ist verfügbar, für die uneingeschränkte kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
-5. **Kann diese Methode für die Stapelverarbeitung verwendet werden?**
-   - Absolut! Automatisieren Sie die Konvertierung mehrerer XML/XSLT-Dateien in PDFs mithilfe von Schleifen in Ihrer Anwendungslogik.
+
+**Was ist XSLT und warum sollte man es verwenden?**  
+XSLT (Extensible Stylesheet Language Transformations) wandelt XML-Daten in andere Formate wie HTML oder PDF um und ermöglicht so eine flexible Darstellung der Inhalte.
+
+**Kann ich große XML-Dateien konvertieren?**  
+Ja, die Leistung kann jedoch je nach Dateigröße und Komplexität variieren. Optimieren Sie Ihre XML-Struktur für mehr Effizienz.
+
+**Wie gehe ich mit Fehlern während der Konvertierung um?**  
+Überprüfen Sie die Ausnahmedetails in Ihrem Code, um Probleme mit der XML/XSLT-Syntax oder den Dateipfaden zu diagnostizieren.
+
+**Ist die Nutzung von Aspose.PDF kostenlos?**  
+Eine Testversion ist verfügbar, für die uneingeschränkte kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
+
+**Kann diese Methode für die Stapelverarbeitung verwendet werden?**  
+Absolut! Automatisieren Sie die Konvertierung mehrerer XML/XSLT-Dateien in PDFs mithilfe von Schleifen in Ihrer Anwendungslogik.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen:

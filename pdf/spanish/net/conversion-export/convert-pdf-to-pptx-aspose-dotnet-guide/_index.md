@@ -163,20 +163,20 @@ Hemos cubierto todo, desde la configuración de Aspose.PDF para .NET hasta la im
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF en macOS?**
-   - Utilice .NET Core y siga los pasos de instalación descritos anteriormente utilizando un administrador de paquetes compatible.
+**¿Cómo instalo Aspose.PDF en macOS?**  
+Utilice .NET Core y siga los pasos de instalación descritos anteriormente utilizando un administrador de paquetes compatible.
 
-2. **¿Puedo convertir archivos PDF protegidos con contraseña?**
-   - Sí, puede cargar archivos PDF protegidos proporcionando las contraseñas necesarias durante la carga del documento.
+**¿Puedo convertir archivos PDF protegidos con contraseña?**  
+Sí, puede cargar archivos PDF protegidos proporcionando las contraseñas necesarias durante la carga del documento.
 
-3. **¿Es posible ajustar la calidad de la imagen en el modo de diapositivas como imágenes?**
-   - Si bien Aspose.PDF permite mostrar diapositivas como imágenes, es posible que sea necesario realizar ajustes adicionales en la calidad de la imagen para realizar un posprocesamiento con otra biblioteca o herramienta.
+**¿Es posible ajustar la calidad de la imagen en el modo de diapositivas como imágenes?**  
+Si bien Aspose.PDF permite mostrar diapositivas como imágenes, es posible que sea necesario realizar ajustes adicionales en la calidad de la imagen para realizar un posprocesamiento con otra biblioteca o herramienta.
 
-4. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.PDF?**
-   - Asegúrese de tener un entorno .NET compatible y suficiente memoria para manejar las tareas de procesamiento de documentos.
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.PDF?**  
+Asegúrese de tener un entorno .NET compatible y suficiente memoria para manejar las tareas de procesamiento de documentos.
 
-5. **¿Cómo puedo obtener ayuda si encuentro problemas?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda con cualquier desafío que enfrente.
+**¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda con cualquier desafío que enfrente.
 
 ## Recursos
 - **Documentación**:Explora más detalles en [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

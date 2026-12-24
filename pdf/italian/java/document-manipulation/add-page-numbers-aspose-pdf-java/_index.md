@@ -129,16 +129,21 @@ Hai imparato come aggiungere numeri di pagina ai documenti PDF utilizzando Aspos
 **Prossimi passi**: Esplora ulteriori funzionalità di Aspose.PDF, come l'estrazione di testo o la conversione in PDF, per ampliare le tue capacità di gestione dei documenti.
 
 ## Sezione FAQ
-1. **Qual è la differenza tra timbri in primo piano e timbri sullo sfondo?**
-   - I timbri in primo piano appaiono sopra il contenuto, mentre i timbri di sfondo appaiono dietro.
-2. **Posso cambiare lo stile del carattere dei numeri di pagina?**
-   - Sì, usa `FontRepository` per selezionare diversi tipi di carattere e stili.
-3. **Come posso gestire in modo efficiente file PDF di grandi dimensioni?**
-   - Utilizza le funzionalità di gestione della memoria di Aspose.PDF e ottimizza il tuo codice per ottenere prestazioni migliori.
-4. **Cosa succede se il percorso della directory dei miei documenti non è corretto?**
-   - Ricontrollare i percorsi specificati in `dataDir` E `outputDir`.
-5. **Posso personalizzare ulteriormente il formato del numero di pagina?**
-   - Sì, modifica il formato della stringa all'interno `setFormat()` in base alle tue preferenze.
+
+**Qual è la differenza tra timbri in primo piano e timbri sullo sfondo?**  
+I timbri in primo piano appaiono sopra il contenuto, mentre i timbri di sfondo appaiono dietro.
+
+**Posso cambiare lo stile del carattere dei numeri di pagina?**  
+Sì, usa `FontRepository` per selezionare diversi tipi di carattere e stili.
+
+**Come posso gestire in modo efficiente file PDF di grandi dimensioni?**  
+Utilizza le funzionalità di gestione della memoria di Aspose.PDF e ottimizza il tuo codice per ottenere prestazioni migliori.
+
+**Cosa succede se il percorso della directory dei miei documenti non è corretto?**  
+Ricontrollare i percorsi specificati in `dataDir` E `outputDir`.
+
+**Posso personalizzare ulteriormente il formato del numero di pagina?**  
+Sì, modifica il formato della stringa all'interno `setFormat()` in base alle tue preferenze.
 
 ## Risorse
 - [Documentazione Java di Aspose.PDF](https://reference.aspose.com/pdf/java/)

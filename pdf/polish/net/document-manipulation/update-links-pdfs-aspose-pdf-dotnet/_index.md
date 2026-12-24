@@ -104,20 +104,21 @@ Aktualizowanie łączy PDF za pomocą Aspose.PDF dla .NET upraszcza zarządzanie
 celu dalszego zgłębiania tematu, rozważ eksperymentowanie z innymi funkcjami oferowanymi przez Aspose.PDF, takimi jak dodawanie adnotacji lub programowe modyfikowanie zawartości PDF.
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób obsługi wielu linków w jednym dokumencie?**
-   - Przejrzyj wszystkie adnotacje na każdej stronie, używając pętli, aby uzyskać dostęp do wielu linków i skutecznie je modyfikować.
 
-2. **Czy mogę aktualizować również hiperłącza zewnętrzne?**
-   - Tak, Aspose.PDF obsługuje aktualizację zarówno wewnętrznych, jak i zewnętrznych hiperłączy w dokumentach.
+**Jaki jest najlepszy sposób obsługi wielu linków w jednym dokumencie?**  
+Przejrzyj wszystkie adnotacje na każdej stronie, używając pętli, aby uzyskać dostęp do wielu linków i skutecznie je modyfikować.
 
-3. **Jak rozwiązywać problemy z aktualizacjami łączy, które nie działają?**
-   - Upewnij się, że struktura dokumentu jest poprawnie dostępna, a numery stron w logice kodu są prawidłowe.
+**Czy mogę aktualizować również hiperłącza zewnętrzne?**  
+Tak, Aspose.PDF obsługuje aktualizację zarówno wewnętrznych, jak i zewnętrznych hiperłączy w dokumentach.
 
-4. **Co zrobić, jeśli mój plik PDF zawiera zagnieżdżone adnotacje?**
-   - Ostrożnie poruszaj się po warstwach adnotacji, korzystając z metod Aspose.PDF, aby dotrzeć do pożądanego obiektu łącza.
+**Jak rozwiązywać problemy z aktualizacjami łączy, które nie działają?**  
+Upewnij się, że struktura dokumentu jest poprawnie dostępna, a numery stron w logice kodu są prawidłowe.
 
-5. **Czy mogę używać tej biblioteki w aplikacjach ASP.NET?**
-   - Oczywiście! Aspose.PDF dla .NET jest kompatybilny z różnymi środowiskami .NET, w tym projektami ASP.NET.
+**Co zrobić, jeśli mój plik PDF zawiera zagnieżdżone adnotacje?**  
+Ostrożnie poruszaj się po warstwach adnotacji, korzystając z metod Aspose.PDF, aby dotrzeć do pożądanego obiektu łącza.
+
+**Czy mogę używać tej biblioteki w aplikacjach ASP.NET?**  
+Oczywiście! Aspose.PDF dla .NET jest kompatybilny z różnymi środowiskami .NET, w tym projektami ASP.NET.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

@@ -134,16 +134,21 @@ Ya aprendió a mejorar sus documentos PDF con encabezados dinámicos usando Aspo
 Para una exploración más profunda, considere experimentar con diferentes elementos de encabezado o integrar estas técnicas en aplicaciones más grandes. Si tiene preguntas o necesita ayuda, no dude en contactarnos. [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo agrego más filas a la tabla en el encabezado?**
-   - Simplemente use `tab1.Rows.Add()` configurar cada fila según sea necesario.
-2. **¿Puedo cambiar el tamaño de fuente del texto en el encabezado?**
-   - Sí, modificar el `Font` propiedad bajo `DefaultCellTextState`.
-3. **¿Qué pasa si mi imagen no se muestra correctamente?**
-   - Asegúrese de que la ruta sea correcta y verifique que el formato de archivo sea compatible con Aspose.PDF.
-4. **¿Cómo manejo múltiples columnas en una tabla de encabezado?**
-   - Defina anchos de columna apropiados utilizando `tab1.ColumnWidths` y administrar la extensión de celdas con `ColSpan`.
-5. **¿Se puede aplicar este método a documentos PDF existentes?**
-   - Sí, puedes cargar un documento existente usando `Aspose.Pdf.Document()` y modificar sus encabezados.
+
+**¿Cómo agrego más filas a la tabla en el encabezado?**  
+Simplemente use `tab1.Rows.Add()` configurar cada fila según sea necesario.
+
+**¿Puedo cambiar el tamaño de fuente del texto en el encabezado?**  
+Sí, modificar el `Font` propiedad bajo `DefaultCellTextState`.
+
+**¿Qué pasa si mi imagen no se muestra correctamente?**  
+Asegúrese de que la ruta sea correcta y verifique que el formato de archivo sea compatible con Aspose.PDF.
+
+**¿Cómo manejo múltiples columnas en una tabla de encabezado?**  
+Defina anchos de columna apropiados utilizando `tab1.ColumnWidths` y administrar la extensión de celdas con `ColSpan`.
+
+**¿Se puede aplicar este método a documentos PDF existentes?**  
+Sí, puedes cargar un documento existente usando `Aspose.Pdf.Document()` y modificar sus encabezados.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

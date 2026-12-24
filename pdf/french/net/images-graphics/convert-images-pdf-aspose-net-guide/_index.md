@@ -144,20 +144,21 @@ Dans ce tutoriel, nous avons détaillé les étapes nécessaires à la conversio
 - Découvrez des fonctionnalités supplémentaires d'Aspose.PDF telles que l'extraction de texte et la fusion de documents.
 
 ## Section FAQ
-1. **Comment convertir plusieurs images en un seul PDF ?**
-   - Parcourez chaque fichier image, ajoutez-les en tant que pages distinctes à l'objet document, puis enregistrez-le une fois qu'ils sont tous ajoutés.
 
-2. **Puis-je utiliser cette bibliothèque pour des images haute résolution ?**
-   - Oui, Aspose.PDF gère efficacement les images volumineuses et haute résolution sans perte de qualité.
+**Comment convertir plusieurs images en un seul PDF ?**  
+Parcourez chaque fichier image, ajoutez-les en tant que pages distinctes à l'objet document, puis enregistrez-le une fois qu'ils sont tous ajoutés.
 
-3. **Existe-t-il une limite au nombre d'images par PDF ?**
-   - Il n'y a pas de limite stricte, mais soyez attentif à l'utilisation de la mémoire lorsque vous traitez un très grand nombre d'images.
+**Puis-je utiliser cette bibliothèque pour des images haute résolution ?**  
+Oui, Aspose.PDF gère efficacement les images volumineuses et haute résolution sans perte de qualité.
 
-4. **Comment gérer les différents formats d’image ?**
-   - Aspose.PDF prend en charge plusieurs formats d'image tels que JPEG, PNG et BMP directement sans nécessiter de conversion.
+**Existe-t-il une limite au nombre d'images par PDF ?**  
+Il n'y a pas de limite stricte, mais soyez attentif à l'utilisation de la mémoire lorsque vous traitez un très grand nombre d'images.
 
-5. **Que dois-je faire si le PDF converti est trop volumineux ?**
-   - Pensez à optimiser la taille des images avant la conversion ou à compresser le PDF après l’enregistrement.
+**Comment gérer les différents formats d’image ?**  
+Aspose.PDF prend en charge plusieurs formats d'image tels que JPEG, PNG et BMP directement sans nécessiter de conversion.
+
+**Que dois-je faire si le PDF converti est trop volumineux ?**  
+Pensez à optimiser la taille des images avant la conversion ou à compresser le PDF après l’enregistrement.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

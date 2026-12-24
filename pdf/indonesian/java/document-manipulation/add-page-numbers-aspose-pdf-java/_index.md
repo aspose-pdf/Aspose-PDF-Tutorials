@@ -129,16 +129,21 @@ Anda telah mempelajari cara menambahkan nomor halaman ke dokumen PDF menggunakan
 **Langkah Berikutnya**: Jelajahi fitur Aspose.PDF lebih lanjut, seperti ekstraksi teks atau konversi PDF, untuk memperluas kemampuan penanganan dokumen Anda.
 
 ## Bagian FAQ
-1. **Apa perbedaan antara prangko latar depan dan latar belakang?**
-   - Prangko latar depan muncul di atas konten, sedangkan prangko latar belakang berada di belakangnya.
-2. **Bisakah saya mengubah gaya font nomor halaman?**
-   - Ya, gunakan `FontRepository` untuk memilih font dan gaya yang berbeda.
-3. **Bagaimana saya dapat menangani berkas PDF besar secara efisien?**
-   - Manfaatkan fitur manajemen memori Aspose.PDF dan optimalkan kode Anda untuk kinerja yang lebih baik.
-4. **Bagaimana jika jalur direktori dokumen saya salah?**
-   - Periksa kembali jalur yang ditentukan di `dataDir` Dan `outputDir`.
-5. **Bisakah saya menyesuaikan format nomor halaman lebih lanjut?**
-   - Ya, ubah format string dalam `setFormat()` sesuai dengan preferensi Anda.
+
+**Apa perbedaan antara prangko latar depan dan latar belakang?**  
+Prangko latar depan muncul di atas konten, sedangkan prangko latar belakang berada di belakangnya.
+
+**Bisakah saya mengubah gaya font nomor halaman?**  
+Ya, gunakan `FontRepository` untuk memilih font dan gaya yang berbeda.
+
+**Bagaimana saya dapat menangani berkas PDF besar secara efisien?**  
+Manfaatkan fitur manajemen memori Aspose.PDF dan optimalkan kode Anda untuk kinerja yang lebih baik.
+
+**Bagaimana jika jalur direktori dokumen saya salah?**  
+Periksa kembali jalur yang ditentukan di `dataDir` Dan `outputDir`.
+
+**Bisakah saya menyesuaikan format nomor halaman lebih lanjut?**  
+Ya, ubah format string dalam `setFormat()` sesuai dengan preferensi Anda.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

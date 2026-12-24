@@ -188,16 +188,20 @@ Khám phá các tính năng nâng cao hơn như điền biểu mẫu, trích xu�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện toàn diện để tạo, chỉnh sửa và tối ưu hóa các tệp PDF trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.PDF?**
-   - Sử dụng bất kỳ tùy chọn quản lý gói nào được cung cấp trước đó để tích hợp vào dự án của bạn.
-3. **Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện tương tự cho Java, C++, v.v.
-4. **Toán tử GSave/GRestore được sử dụng để làm gì?**
-   - Họ quản lý trạng thái đồ họa của tài liệu PDF để đảm bảo việc chuyển đổi không ảnh hưởng đến nội dung hiện có.
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất PDF hơn nữa?**
-   - Hãy cân nhắc việc giảm độ phân giải hình ảnh, nén nội dung hoặc sử dụng các tính năng tối ưu hóa tích hợp của Aspose.PDF.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện toàn diện để tạo, chỉnh sửa và tối ưu hóa các tệp PDF trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.PDF?**  
+Sử dụng bất kỳ tùy chọn quản lý gói nào được cung cấp trước đó để tích hợp vào dự án của bạn.
+
+**Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện tương tự cho Java, C++, v.v.
+
+**Toán tử GSave/GRestore được sử dụng để làm gì?**  
+Họ quản lý trạng thái đồ họa của tài liệu PDF để đảm bảo việc chuyển đổi không ảnh hưởng đến nội dung hiện có.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất PDF hơn nữa?**  
+Hãy cân nhắc việc giảm độ phân giải hình ảnh, nén nội dung hoặc sử dụng các tính năng tối ưu hóa tích hợp của Aspose.PDF.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

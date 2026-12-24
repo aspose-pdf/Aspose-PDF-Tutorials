@@ -180,16 +180,20 @@ As next steps, explore additional features offered by Aspose.PDF, such as editin
 
 ## FAQ Section
 
-1. **Can I use Aspose.PDF for free?** 
-   Yes, a free trial is available, allowing you to test its features before purchasing a license.
-2. **How do I extract text in different formats?**
-   The library supports various text extraction modes; refer to the documentation for specifics.
-3. **What are the system requirements for Aspose.PDF Java?**
-   It requires JDK 1.8 or higher. Ensure your environment is configured accordingly.
-4. **Can I process encrypted PDFs?**
-   Yes, but you'll need to provide the password during initialization if required by the document.
-5. **How do I handle large PDF files efficiently?**
-   Consider optimizing memory usage and processing in smaller chunks or parallel threads.
+**Can I use Aspose.PDF for free?**  
+Yes, a free trial is available, allowing you to test its features before purchasing a license.
+
+**How do I extract text in different formats?**  
+The library supports various text extraction modes; refer to the documentation for specifics.
+
+**What are the system requirements for Aspose.PDF Java?**  
+It requires JDK 1.8 or higher. Ensure your environment is configured accordingly.
+
+**Can I process encrypted PDFs?**  
+Yes, but you'll need to provide the password during initialization if required by the document.
+
+**How do I handle large PDF files efficiently?**  
+Consider optimizing memory usage and processing in smaller chunks or parallel threads.
 
 ## Resources
 

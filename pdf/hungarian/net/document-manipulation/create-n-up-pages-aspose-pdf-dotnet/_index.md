@@ -153,20 +153,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Merülj el 
 
 ## GYIK szekció
 
-1. **Mi az N-Up oldalelrendezés?**
-   - Több PDF-oldal rács formátumú elrendezésének módszere egyetlen oldalon, amelyet gyakran helytakarékosság vagy összefoglaló dokumentumok létrehozása céljából használnak.
-   
-2. **Használhatom az Aspose.PDF-et más programozási nyelvekkel?**
-   - Igen, az Aspose.PDF számos nyelvet támogat, beleértve a Javát és a Pythont is.
+**Mi az N-Up oldalelrendezés?**  
+Több PDF-oldal rács formátumú elrendezésének módszere egyetlen oldalon, amelyet gyakran helytakarékosság vagy összefoglaló dokumentumok létrehozása céljából használnak.
 
-3. **Hogyan oldhatom meg a streamelési hibákat?**
-   - Győződjön meg arról, hogy a streamek megfelelően vannak megnyitva, és a fájlelérési utak pontosak. Ellenőrizze a fájlengedélyeket, ha a problémák továbbra is fennállnak.
+**Használhatom az Aspose.PDF-et más programozási nyelvekkel?**  
+Igen, az Aspose.PDF számos nyelvet támogat, beleértve a Javát és a Pythont is.
 
-4. **Van-e korlátozás az oldalak számára az N-Up transzformációban?**
-   - A korlát a memóriakorlátoktól függ; biztosítja a nagy dokumentumok hatékony kezelését.
+**Hogyan oldhatom meg a streamelési hibákat?**  
+Győződjön meg arról, hogy a streamek megfelelően vannak megnyitva, és a fájlelérési utak pontosak. Ellenőrizze a fájlengedélyeket, ha a problémák továbbra is fennállnak.
 
-5. **Hol találok további példákat az Aspose.PDF használatára?**
-   - Látogassa meg a [Aspose GitHub adattár](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) kódmintákért és oktatóanyagokért.
+**Van-e korlátozás az oldalak számára az N-Up transzformációban?**  
+A korlát a memóriakorlátoktól függ; biztosítja a nagy dokumentumok hatékony kezelését.
+
+**Hol találok további példákat az Aspose.PDF használatára?**  
+Látogassa meg a [Aspose GitHub adattár](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) kódmintákért és oktatóanyagokért.
 
 ## Erőforrás
 

@@ -143,20 +143,20 @@ Prêt à améliorer vos compétences en traitement PDF ? Expérimentez ces tech
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une police de type 1 ?**
-   - Une police de type 1 est un format de police évolutif développé par Adobe, largement utilisé pour la composition professionnelle et la préparation de documents.
+**Qu'est-ce qu'une police de type 1 ?**  
+Une police de type 1 est un format de police évolutif développé par Adobe, largement utilisé pour la composition professionnelle et la préparation de documents.
 
-2. **Pourquoi devrais-je intégrer des polices dans mes PDF ?**
-   - L'intégration de polices garantit que vos documents s'affichent de manière cohérente sur tous les appareils, en conservant leur apparence prévue.
+**Pourquoi devrais-je intégrer des polices dans mes PDF ?**  
+L'intégration de polices garantit que vos documents s'affichent de manière cohérente sur tous les appareils, en conservant leur apparence prévue.
 
-3. **Puis-je utiliser Aspose.PDF sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités avant de décider d'un achat ou d'une licence temporaire.
+**Puis-je utiliser Aspose.PDF sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités avant de décider d'un achat ou d'une licence temporaire.
 
-4. **Que dois-je faire si mes polices ne s’intègrent pas correctement ?**
-   - Vérifiez les fichiers de polices manquants et assurez-vous que les chemins de vos documents sont corrects.
+**Que dois-je faire si mes polices ne s’intègrent pas correctement ?**  
+Vérifiez les fichiers de polices manquants et assurez-vous que les chemins de vos documents sont corrects.
 
-5. **Comment l’intégration de polices affecte-t-elle la taille du PDF ?**
-   - Bien que l’intégration de polices puisse augmenter la taille du fichier, elle garantit la cohérence et la fiabilité de la façon dont le document est visualisé.
+**Comment l’intégration de polices affecte-t-elle la taille du PDF ?**  
+Bien que l’intégration de polices puisse augmenter la taille du fichier, elle garantit la cohérence et la fiabilité de la façon dont le document est visualisé.
 
 ## Ressources
 

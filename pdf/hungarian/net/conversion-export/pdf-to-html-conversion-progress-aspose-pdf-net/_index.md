@@ -165,20 +165,20 @@ Az útmutató követésével megtanulta, hogyan konvertálhat PDF dokumentumokat
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Hatékony könyvtár PDF dokumentumok létrehozásához, módosításához és konvertálásához .NET alkalmazásokban.
+**Mi az Aspose.PDF .NET-hez?**  
+Hatékony könyvtár PDF dokumentumok létrehozásához, módosításához és konvertálásához .NET alkalmazásokban.
 
-2. **Konvertálhatok egyszerre több PDF fájlt?**
-   - Igen, aszinkron feladatok kezelésével vagy fájlok kötegelt feldolgozásával.
+**Konvertálhatok egyszerre több PDF fájlt?**  
+Igen, aszinkron feladatok kezelésével vagy fájlok kötegelt feldolgozásával.
 
-3. **Hogyan kezeljem a konvertálás során fellépő hibákat?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek hatékony kezelése érdekében.
+**Hogyan kezeljem a konvertálás során fellépő hibákat?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek hatékony kezelése érdekében.
 
-4. **Szükséges licenc az Aspose.PDF-hez?**
-   - A próbaverzión túlmutató funkciókhoz ideiglenes vagy teljes licenc szükséges.
+**Szükséges licenc az Aspose.PDF-hez?**  
+A próbaverzión túlmutató funkciókhoz ideiglenes vagy teljes licenc szükséges.
 
-5. **Milyen fájlformátumok konvertálhatók HTML-lé az Aspose.PDF segítségével?**
-   - Elsősorban PDF formátumú, de további konfigurációval más dokumentumtípusokat is támogat.
+**Milyen fájlformátumok konvertálhatók HTML-lé az Aspose.PDF segítségével?**  
+Elsősorban PDF formátumú, de további konfigurációval más dokumentumtípusokat is támogat.
 
 ## Erőforrás
 

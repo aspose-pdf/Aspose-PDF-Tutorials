@@ -156,20 +156,20 @@ FileStream kullanarak Aspose.PDF .NET lisansını nasıl ayarlayacağınızı ba
 
 ## SSS Bölümü
 
-1. **Lisansım tanınmazsa sorunu nasıl giderebilirim?**
-   - Dosya yolunun doğru ve erişilebilir olduğundan emin olun ve lisansın süresinin dolmadığını veya bozulmadığını kontrol edin.
+**Lisansım tanınmazsa sorunu nasıl giderebilirim?**  
+Dosya yolunun doğru ve erişilebilir olduğundan emin olun ve lisansın süresinin dolmadığını veya bozulmadığını kontrol edin.
 
-2. **Geçici lisansı geliştirme amaçlı kullanabilir miyim?**
-   - Evet, Aspose özellikle geliştirme denemeleri için geçici bir lisans seçeneği sunuyor.
+**Geçici lisansı geliştirme amaçlı kullanabilir miyim?**  
+Evet, Aspose özellikle geliştirme denemeleri için geçici bir lisans seçeneği sunuyor.
 
-3. **Lisans ayarlamak için FileStream kullanmanın faydaları nelerdir?**
-   - Lisanslama dosyalarını doğrudan kod tabanınız içerisinde yönetmede esneklik sunar, dinamik dosya yolları veya güvenli ortamlar için kullanışlıdır.
+**Lisans ayarlamak için FileStream kullanmanın faydaları nelerdir?**  
+Lisanslama dosyalarını doğrudan kod tabanınız içerisinde yönetmede esneklik sunar, dinamik dosya yolları veya güvenli ortamlar için kullanışlıdır.
 
-4. **Aspose.PDF .NET için satın alabileceğim lisans sayısında bir sınırlama var mı?**
-   - Doğal bir sınır yoktur; farklı projeler veya ekipler için ihtiyaç duyduğunuzda birden fazla lisans satın alabilirsiniz.
+**Aspose.PDF .NET için satın alabileceğim lisans sayısında bir sınırlama var mı?**  
+Doğal bir sınır yoktur; farklı projeler veya ekipler için ihtiyaç duyduğunuzda birden fazla lisans satın alabilirsiniz.
 
-5. **Aspose.PDF .NET özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı kılavuzlar ve API referansları için.
+**Aspose.PDF .NET özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

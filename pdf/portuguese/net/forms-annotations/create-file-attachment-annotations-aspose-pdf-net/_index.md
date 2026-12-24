@@ -133,16 +133,21 @@ Agora você tem o conhecimento necessário para adicionar anotações em anexos 
 Para continuar explorando, considere integrar esta solução com outros sistemas ou experimentar outros tipos de anotação fornecidos pelo Aspose.PDF. Visite o [Documentação Aspose](https://reference.aspose.com/pdf/net/) para mais informações.
 
 ## Seção de perguntas frequentes
-1. **Qual é a finalidade das anotações em anexos de arquivo em PDFs?**
-   - Eles permitem incorporar arquivos suplementares diretamente em um documento, melhorando a usabilidade e o contexto.
-2. **Como posso personalizar o ícone usado para anexos de arquivo?**
-   - Especifique um tipo de ícone ao chamar `CreateFileAttachment`. As opções incluem "Clipe de papel", entre outras.
-3. **Posso anexar vários arquivos a uma única página PDF?**
-   - Sim, repetindo o processo de criação da anotação com parâmetros diferentes.
-4. **Quais são alguns problemas comuns ao usar o Aspose.PDF para .NET?**
-   - Caminhos de arquivo incorretos e versões de biblioteca incompatíveis podem causar erros.
-5. **Como posso lidar com PDFs grandes de forma eficiente com o Aspose.PDF?**
-   - Considere práticas de gerenciamento de memória e otimize seu código para lidar com arquivos grandes sem problemas.
+
+**Qual é a finalidade das anotações em anexos de arquivo em PDFs?**  
+Eles permitem incorporar arquivos suplementares diretamente em um documento, melhorando a usabilidade e o contexto.
+
+**Como posso personalizar o ícone usado para anexos de arquivo?**  
+Especifique um tipo de ícone ao chamar `CreateFileAttachment`. As opções incluem "Clipe de papel", entre outras.
+
+**Posso anexar vários arquivos a uma única página PDF?**  
+Sim, repetindo o processo de criação da anotação com parâmetros diferentes.
+
+**Quais são alguns problemas comuns ao usar o Aspose.PDF para .NET?**  
+Caminhos de arquivo incorretos e versões de biblioteca incompatíveis podem causar erros.
+
+**Como posso lidar com PDFs grandes de forma eficiente com o Aspose.PDF?**  
+Considere práticas de gerenciamento de memória e otimize seu código para lidar com arquivos grandes sem problemas.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/pdf/net/)

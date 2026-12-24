@@ -169,20 +169,20 @@ PDF yönetimi becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu 
 
 ## SSS Bölümü
 
-1. **Font değişimi nedir?**
-   - Yazı tipi değiştirme, belge görünümünü koruyarak, mevcut olmayan bir yazı tipini belirtilen bir alternatifle değiştirir.
+**Font değişimi nedir?**  
+Yazı tipi değiştirme, belge görünümünü koruyarak, mevcut olmayan bir yazı tipini belirtilen bir alternatifle değiştirir.
 
-2. **Aspose.PDF .NET kullanarak bir PDF'yi nasıl dönüştürebilirim?**
-   - Kullanın `Convert` Belgenizi PDF/A-1b gibi formatlara dönüştürme yöntemi.
+**Aspose.PDF .NET kullanarak bir PDF'yi nasıl dönüştürebilirim?**  
+Kullanın `Convert` Belgenizi PDF/A-1b gibi formatlara dönüştürme yöntemi.
 
-3. **Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**
-   - Evet, uygun kaynak yönetimi ve hata işleme stratejilerinin uygulanmasıyla.
+**Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**  
+Evet, uygun kaynak yönetimi ve hata işleme stratejilerinin uygulanmasıyla.
 
-4. **Aspose.PDF .NET için geçici lisans nedir?**
-   - Geçici lisans, ücretsiz deneme süresinin ötesinde genişletilmiş erişim sağlar ve geliştirme aşamalarında kullanışlıdır.
+**Aspose.PDF .NET için geçici lisans nedir?**  
+Geçici lisans, ücretsiz deneme süresinin ötesinde genişletilmiş erişim sağlar ve geliştirme aşamalarında kullanışlıdır.
 
-5. **Aspose.PDF kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/pdf/net/) ve destek için forumlarını keşfedin.
+**Aspose.PDF kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/pdf/net/) ve destek için forumlarını keşfedin.
 
 ## Kaynaklar
 

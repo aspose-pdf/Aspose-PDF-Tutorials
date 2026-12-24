@@ -148,20 +148,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie PDF-Formulare mit arabischem Text 
 Sind Sie bereit, diese Fähigkeiten in die Praxis umzusetzen? Implementieren Sie diese Lösung noch heute und erleben Sie die Leistungsfähigkeit der automatisierten PDF-Bearbeitung!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine robuste Bibliothek zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in .NET-Anwendungen.
 
-2. **Wie gehe ich mit Sonderzeichen wie arabischem Text in PDFs um?**
-   - Stellen Sie sicher, dass Ihre Anwendung Unicode verwendet, um eine breite Palette von Schriften, einschließlich Arabisch, zu unterstützen.
+**Was ist Aspose.PDF für .NET?**  
+Eine robuste Bibliothek zum Erstellen, Bearbeiten und Konvertieren von PDF-Dateien in .NET-Anwendungen.
 
-3. **Kann Aspose.PDF Bilder in einem PDF-Dokument ändern?**
-   - Ja, es bietet neben Formularfeldern auch Methoden zur Bildbearbeitung.
+**Wie gehe ich mit Sonderzeichen wie arabischem Text in PDFs um?**  
+Stellen Sie sicher, dass Ihre Anwendung Unicode verwendet, um eine breite Palette von Schriften, einschließlich Arabisch, zu unterstützen.
 
-4. **Ist es möglich, mehrere PDFs mit Aspose.PDF zusammenzuführen?**
-   - Absolut, Aspose.PDF bietet effiziente Tools zum nahtlosen Zusammenführen von Dokumenten.
+**Kann Aspose.PDF Bilder in einem PDF-Dokument ändern?**  
+Ja, es bietet neben Formularfeldern auch Methoden zur Bildbearbeitung.
 
-5. **Welche Plattformen unterstützt Aspose.PDF?**
-   - Es unterstützt .NET Framework- und .NET Core-Anwendungen in Windows-, Linux- und macOS-Umgebungen.
+**Ist es möglich, mehrere PDFs mit Aspose.PDF zusammenzuführen?**  
+Absolut, Aspose.PDF bietet effiziente Tools zum nahtlosen Zusammenführen von Dokumenten.
+
+**Welche Plattformen unterstützt Aspose.PDF?**  
+Es unterstützt .NET Framework- und .NET Core-Anwendungen in Windows-, Linux- und macOS-Umgebungen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

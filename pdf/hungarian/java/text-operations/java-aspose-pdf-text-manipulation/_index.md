@@ -169,20 +169,20 @@ Az útmutató követésével megtanultad, hogyan manipulálhatod hatékonyan a P
 
 ## GYIK szekció
 
-1. **Mi a minimális JDK verzió, amire szükség van az Aspose.PDF fájlhoz?**
-   - A kompatibilitás érdekében a JDK 8 vagy újabb verzió ajánlott.
+**Mi a minimális JDK verzió, amire szükség van az Aspose.PDF fájlhoz?**  
+A kompatibilitás érdekében a JDK 8 vagy újabb verzió ajánlott.
 
-2. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/pdf/java/) hogy elkezdhessük.
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/pdf/java/) hogy elkezdhessük.
 
-3. **Hatékonyan tudok nagy PDF fájlokat feldolgozni az Aspose.PDF segítségével?**
-   - Igen, a memóriahasználat optimalizálása és csak a szükséges szakaszok feldolgozása növelheti a teljesítményt.
+**Hatékonyan tudok nagy PDF fájlokat feldolgozni az Aspose.PDF segítségével?**  
+Igen, a memóriahasználat optimalizálása és csak a szükséges szakaszok feldolgozása növelheti a teljesítményt.
 
-4. **Milyen gyakori problémák merülhetnek fel a PDF-fájlok szövegcseréje során?**
-   - Győződjön meg arról, hogy a megfelelő oldal van célozva; ellenőrizze a betűtípusok elérhetőségét a kivételek elkerülése érdekében.
+**Milyen gyakori problémák merülhetnek fel a PDF-fájlok szövegcseréje során?**  
+Győződjön meg arról, hogy a megfelelő oldal van célozva; ellenőrizze a betűtípusok elérhetőségét a kivételek elkerülése érdekében.
 
-5. **Hogyan frissíthetem a Maven vagy Gradle projektemet az Aspose.PDF új verziójával?**
-   - Frissítse ennek megfelelően a függőségi verzió címkét a konfigurációs fájlban.
+**Hogyan frissíthetem a Maven vagy Gradle projektemet az Aspose.PDF új verziójával?**  
+Frissítse ennek megfelelően a függőségi verzió címkét a konfigurációs fájlban.
 
 ## Erőforrás
 

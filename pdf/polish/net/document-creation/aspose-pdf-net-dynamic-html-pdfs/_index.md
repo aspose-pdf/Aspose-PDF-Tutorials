@@ -150,20 +150,20 @@ Eksploruj dalej, integrując te techniki w większe projekty lub eksperymentują
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.PDF dla .NET w aplikacjach internetowych?**
-   - Tak, jest w pełni kompatybilny z projektami ASP.NET.
-   
-2. **W jaki sposób mogę jeszcze bardziej dostosować styl HTML?**
-   - Użyj CSS w swoich fragmentach HTML, aby uzyskać zaawansowane opcje stylizacji.
-   
-3. **Czy istnieje ograniczenie rozmiaru pliku PDF, który mogę utworzyć?**
-   - Aspose.PDF sprawnie obsługuje duże pliki, ale zawsze należy przeprowadzać testy przy użyciu oczekiwanych ilości danych.
+**Czy mogę używać Aspose.PDF dla .NET w aplikacjach internetowych?**  
+Tak, jest w pełni kompatybilny z projektami ASP.NET.
 
-4. **Co zrobić, jeśli moja zawartość HTML nie jest renderowana zgodnie z oczekiwaniami?**
-   - Upewnij się, że Twój kod HTML jest poprawny i kompatybilny z silnikiem renderującym Aspose.PDF.
-   
-5. **Jak radzić sobie z obrazami we fragmentach HTML?**
-   - Umieść znaczniki obrazów w kodzie HTML, aby zapewnić dostępność wszystkich zasobów w czasie wykonywania.
+**W jaki sposób mogę jeszcze bardziej dostosować styl HTML?**  
+Użyj CSS w swoich fragmentach HTML, aby uzyskać zaawansowane opcje stylizacji.
+
+**Czy istnieje ograniczenie rozmiaru pliku PDF, który mogę utworzyć?**  
+Aspose.PDF sprawnie obsługuje duże pliki, ale zawsze należy przeprowadzać testy przy użyciu oczekiwanych ilości danych.
+
+**Co zrobić, jeśli moja zawartość HTML nie jest renderowana zgodnie z oczekiwaniami?**  
+Upewnij się, że Twój kod HTML jest poprawny i kompatybilny z silnikiem renderującym Aspose.PDF.
+
+**Jak radzić sobie z obrazami we fragmentach HTML?**  
+Umieść znaczniki obrazów w kodzie HTML, aby zapewnić dostępność wszystkich zasobów w czasie wykonywania.
 
 ## Zasoby
 

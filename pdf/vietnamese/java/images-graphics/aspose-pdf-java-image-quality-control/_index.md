@@ -145,20 +145,20 @@ Khám phá thêm bằng cách thử nghiệm với các chất lượng hình �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thay đổi chất lượng hình ảnh trong Aspose.PDF?**
-   - Sử dụng `setQuality(int)` trên của bạn `ImageStamp` hoặc `Stamp` đối tượng có giá trị từ 0 (thấp nhất) đến 100 (cao nhất).
+**Làm thế nào để thay đổi chất lượng hình ảnh trong Aspose.PDF?**  
+Sử dụng `setQuality(int)` trên của bạn `ImageStamp` hoặc `Stamp` đối tượng có giá trị từ 0 (thấp nhất) đến 100 (cao nhất).
 
-2. **Tôi có thể áp dụng nhiều tem vào một trang PDF không?**
-   - Có, bạn có thể thêm nhiều tem bằng các phương pháp tương tự như đã trình bày.
+**Tôi có thể áp dụng nhiều tem vào một trang PDF không?**  
+Có, bạn có thể thêm nhiều tem bằng các phương pháp tương tự như đã trình bày.
 
-3. **Nếu chất lượng hình ảnh không thay đổi sau khi dán tem thì sao?**
-   - Đảm bảo `setQuality()` phương thức này được gọi trước khi thêm dấu vào tài liệu của bạn.
+**Nếu chất lượng hình ảnh không thay đổi sau khi dán tem thì sao?**  
+Đảm bảo `setQuality()` phương thức này được gọi trước khi thêm dấu vào tài liệu của bạn.
 
-4. **Có sự khác biệt nào giữa phương pháp DOM và Facades về mặt hiệu suất không?**
-   - Cả hai đều hiệu quả, nhưng lựa chọn tùy thuộc vào yêu cầu cụ thể của dự án và mức độ quen thuộc với API của Aspose.PDF.
+**Có sự khác biệt nào giữa phương pháp DOM và Facades về mặt hiệu suất không?**  
+Cả hai đều hiệu quả, nhưng lựa chọn tùy thuộc vào yêu cầu cụ thể của dự án và mức độ quen thuộc với API của Aspose.PDF.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu Java](https://reference.aspose.com/pdf/java/)

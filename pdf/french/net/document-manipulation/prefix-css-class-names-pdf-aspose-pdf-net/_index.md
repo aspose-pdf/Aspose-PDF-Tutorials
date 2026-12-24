@@ -146,16 +146,20 @@ Prêt à l'essayer ? Plongez dans vos projets et découvrez comment cette solut
 
 ## Section FAQ
 
-1. **Quel est le but de préfixer les noms de classe CSS dans la conversion HTML ?**
-   - Pour garantir un style unique sur plusieurs documents convertis, en évitant les conflits.
-2. **Puis-je personnaliser le préfixe des classes CSS au-delà de deux segments ?**
-   - Oui, vous pouvez spécifier n’importe quelle chaîne comme préfixe pour répondre à vos besoins.
-3. **Comment gérer les exceptions lors de la conversion PDF en HTML ?**
-   - Utilisez les blocs try-catch pour capturer et enregistrer les exceptions à des fins de dépannage.
-4. **Est-il possible de convertir plusieurs PDF à la fois en utilisant Aspose.PDF ?**
-   - Absolument ! Le traitement par lots peut être implémenté en parcourant une collection de documents.
-5. **Quelle est la configuration système requise pour exécuter Aspose.PDF ?**
-   - Assurez-vous que .NET Framework ou .NET Core est installé et que vous disposez de suffisamment de mémoire pour gérer les fichiers volumineux.
+**Quel est le but de préfixer les noms de classe CSS dans la conversion HTML ?**  
+Pour garantir un style unique sur plusieurs documents convertis, en évitant les conflits.
+
+**Puis-je personnaliser le préfixe des classes CSS au-delà de deux segments ?**  
+Oui, vous pouvez spécifier n’importe quelle chaîne comme préfixe pour répondre à vos besoins.
+
+**Comment gérer les exceptions lors de la conversion PDF en HTML ?**  
+Utilisez les blocs try-catch pour capturer et enregistrer les exceptions à des fins de dépannage.
+
+**Est-il possible de convertir plusieurs PDF à la fois en utilisant Aspose.PDF ?**  
+Absolument ! Le traitement par lots peut être implémenté en parcourant une collection de documents.
+
+**Quelle est la configuration système requise pour exécuter Aspose.PDF ?**  
+Assurez-vous que .NET Framework ou .NET Core est installé et que vous disposez de suffisamment de mémoire pour gérer les fichiers volumineux.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

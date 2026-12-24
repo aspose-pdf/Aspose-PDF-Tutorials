@@ -161,20 +161,20 @@ Die nächsten Schritte könnten das Erkunden anderer Funktionen von Aspose.PDF o
 
 ## FAQ-Bereich
 
-1. **Was ist ein Tabstopp?**
-   - Ein Tabstopp definiert, wo sich die Textausrichtung ändert, und ermöglicht so ein organisiertes Layout innerhalb von Dokumenten.
+**Was ist ein Tabstopp?**  
+Ein Tabstopp definiert, wo sich die Textausrichtung ändert, und ermöglicht so ein organisiertes Layout innerhalb von Dokumenten.
 
-2. **Wie ändere ich den Füllzeichentyp eines Tabstopps?**
-   - Ändern Sie die `LeaderType` Eigentum Ihrer `TabStop` Objekt, um zwischen durchgezogenen, gestrichelten oder gepunkteten Führungslinien zu wählen.
+**Wie ändere ich den Füllzeichentyp eines Tabstopps?**  
+Ändern Sie die `LeaderType` Eigentum Ihrer `TabStop` Objekt, um zwischen durchgezogenen, gestrichelten oder gepunkteten Führungslinien zu wählen.
 
-3. **Kann ich in vorhandenen PDFs benutzerdefinierte Tabstopps verwenden?**
-   - Ja, Sie können vorhandene PDFs ändern, indem Sie sie mit Aspose.PDF öffnen und nach Bedarf Tabstopps anwenden.
+**Kann ich in vorhandenen PDFs benutzerdefinierte Tabstopps verwenden?**  
+Ja, Sie können vorhandene PDFs ändern, indem Sie sie mit Aspose.PDF öffnen und nach Bedarf Tabstopps anwenden.
 
-4. **Welche Vorteile bietet die Verwendung von Aspose.PDF für .NET?**
-   - Aspose.PDF bietet robuste Funktionen zum programmgesteuerten Erstellen, Bearbeiten und Verwalten von PDF-Dokumenten.
+**Welche Vorteile bietet die Verwendung von Aspose.PDF für .NET?**  
+Aspose.PDF bietet robuste Funktionen zum programmgesteuerten Erstellen, Bearbeiten und Verwalten von PDF-Dokumenten.
 
-5. **Wie behebe ich Probleme mit benutzerdefinierten Tabstopps?**
-   - Überprüfen Sie Ihren Code auf korrekte Ausrichtungstypen und Führungseinstellungen. Stellen Sie sicher, dass Sie bei Verwendung bedingter Tabulatoren die richtigen Segmente hinzufügen.
+**Wie behebe ich Probleme mit benutzerdefinierten Tabstopps?**  
+Überprüfen Sie Ihren Code auf korrekte Ausrichtungstypen und Führungseinstellungen. Stellen Sie sicher, dass Sie bei Verwendung bedingter Tabulatoren die richtigen Segmente hinzufügen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF .NET-Referenz](https://reference.aspose.com/pdf/net/)

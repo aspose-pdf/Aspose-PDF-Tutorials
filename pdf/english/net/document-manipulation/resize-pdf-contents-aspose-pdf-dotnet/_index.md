@@ -157,20 +157,20 @@ Next steps could include exploring other features of Aspose.PDF or integrating t
 
 ## FAQ Section
 
-1. **What is Aspose.PDF?**
-   - A library for creating and manipulating PDF files in .NET applications.
-   
-2. **How do I obtain a license for full functionality?**
-   - Visit the purchase page on Aspose's website to explore licensing options.
+**What is Aspose.PDF?**  
+A library for creating and manipulating PDF files in .NET applications.
 
-3. **Can I resize contents of all pages at once?**
-   - Yes, by adjusting the array of pages passed to `ResizeContents`.
+**How do I obtain a license for full functionality?**  
+Visit the purchase page on Aspose's website to explore licensing options.
 
-4. **What if resizing causes content overlap?**
-   - Ensure your margins do not exceed 100% when combined for both width and height.
+**Can I resize contents of all pages at once?**  
+Yes, by adjusting the array of pages passed to `ResizeContents`.
 
-5. **Is Aspose.PDF compatible with .NET Core?**
-   - Yes, it is fully compatible with .NET Core and later versions.
+**What if resizing causes content overlap?**  
+Ensure your margins do not exceed 100% when combined for both width and height.
+
+**Is Aspose.PDF compatible with .NET Core?**  
+Yes, it is fully compatible with .NET Core and later versions.
 
 ## Resources
 

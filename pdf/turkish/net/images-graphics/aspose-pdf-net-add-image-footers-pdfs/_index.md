@@ -139,20 +139,20 @@ PDF'lerinizi geliştirmeye başlamaya hazır mısınız? Bugün deneyin!
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   Aspose.PDF for .NET, geliştiricilerin PDF belgelerini C# dilinde programlı olarak oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
+**Aspose.PDF for .NET nedir?**  
+Aspose.PDF for .NET, geliştiricilerin PDF belgelerini C# dilinde programlı olarak oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
 
-2. **Bu çözümü diğer resim formatlarıyla da kullanabilir miyim?**
-   Evet, Aspose.PDF JPEG, PNG, BMP ve GIF gibi çeşitli resim formatlarını destekler.
+**Bu çözümü diğer resim formatlarıyla da kullanabilir miyim?**  
+Evet, Aspose.PDF JPEG, PNG, BMP ve GIF gibi çeşitli resim formatlarını destekler.
 
-3. **Büyük PDF dosyalarını nasıl işlerim?**
-   Belgeyi parçalar halinde işleyin veya büyük dosyaları sistem kaynaklarını aşırı yüklemeden yönetmek için bellek açısından verimli yöntemler kullanın.
+**Büyük PDF dosyalarını nasıl işlerim?**  
+Belgeyi parçalar halinde işleyin veya büyük dosyaları sistem kaynaklarını aşırı yüklemeden yönetmek için bellek açısından verimli yöntemler kullanın.
 
-4. **Sadece belirli sayfalara altbilgi eklemek mümkün müdür?**
-   Evet, altbilgi eklerken ek parametreler kullanarak belirli sayfa numaraları belirtebilirsiniz.
+**Sadece belirli sayfalara altbilgi eklemek mümkün müdür?**  
+Evet, altbilgi eklerken ek parametreler kullanarak belirli sayfa numaraları belirtebilirsiniz.
 
-5. **Aspose.PDF for .NET hakkında daha fazla dokümanı nerede bulabilirim?**
-   Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
+**Aspose.PDF for .NET hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

@@ -190,20 +190,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Bereksperimenlah dengan k
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.PDF untuk .NET?**
-   - Ini memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file PDF secara terprogram dalam aplikasi .NET.
-   
-2. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, uji coba gratis dengan fitur terbatas tersedia. Anda juga dapat meminta lisensi sementara.
+**Apa kegunaan utama Aspose.PDF untuk .NET?**  
+Ini memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file PDF secara terprogram dalam aplikasi .NET.
 
-3. **Bagaimana cara menghapus beberapa bidang sekaligus?**
-   - Panggilan `RemoveField` metode berulang kali untuk setiap bidang yang ingin Anda hapus.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, uji coba gratis dengan fitur terbatas tersedia. Anda juga dapat meminta lisensi sementara.
 
-4. **Bagaimana jika saya mengalami kesalahan saat menjilid atau menyimpan PDF?**
-   - Pastikan jalur berkas sudah benar dan periksa izin sistem Anda. Lihat dokumentasi Aspose untuk kiat pemecahan masalah.
+**Bagaimana cara menghapus beberapa bidang sekaligus?**  
+Panggilan `RemoveField` metode berulang kali untuk setiap bidang yang ingin Anda hapus.
 
-5. **Bisakah Aspose.PDF menangani berkas besar secara efisien?**
-   - Ya, ini dioptimalkan untuk menangani dokumen besar, tetapi selalu pantau kinerja dan penggunaan sumber daya.
+**Bagaimana jika saya mengalami kesalahan saat menjilid atau menyimpan PDF?**  
+Pastikan jalur berkas sudah benar dan periksa izin sistem Anda. Lihat dokumentasi Aspose untuk kiat pemecahan masalah.
+
+**Bisakah Aspose.PDF menangani berkas besar secara efisien?**  
+Ya, ini dioptimalkan untuk menangani dokumen besar, tetapi selalu pantau kinerja dan penggunaan sumber daya.
 
 ## Sumber daya
 

@@ -168,16 +168,21 @@ dest.Close();
 Anda kini telah mempelajari cara memanipulasi formulir PDF dengan Aspose.PDF untuk .NET, yang mencakup segala hal mulai dari membuka file hingga menyimpan dokumen yang dimodifikasi. Dengan keterampilan ini, Anda diperlengkapi dengan baik untuk menangani tugas apa pun yang terkait dengan PDF di aplikasi Anda. Langkah selanjutnya dapat mencakup menjelajahi fitur Aspose.PDF yang lebih canggih atau mengintegrasikan teknik ini ke dalam proyek yang lebih besar.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang dirancang untuk membuat dan memanipulasi dokumen PDF dalam aplikasi .NET.
-2. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Memanfaatkan MemoryStreams untuk memproses data dalam memori, mengurangi operasi baca/tulis disk.
-3. **Bisakah saya memanipulasi formulir PDF terenkripsi dengan Aspose.PDF?**
-   - Ya, tetapi Anda harus mendekripsi berkas tersebut terlebih dahulu menggunakan metode pustaka yang sesuai.
-4. **Apakah ada cara untuk melihat pratinjau perubahan sebelum menyimpan PDF yang dimodifikasi?**
-   - Gunakan MemoryStreams untuk menyimpan dan meninjau modifikasi dalam memori sebelum menyimpannya ke disk.
-5. **Apa saja masalah umum saat bekerja dengan Aspose.PDF?**
-   - Tantangan umum meliputi penanganan izin berkas, pengelolaan penggunaan memori, dan memastikan kompatibilitas di berbagai versi PDF.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang dirancang untuk membuat dan memanipulasi dokumen PDF dalam aplikasi .NET.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Memanfaatkan MemoryStreams untuk memproses data dalam memori, mengurangi operasi baca/tulis disk.
+
+**Bisakah saya memanipulasi formulir PDF terenkripsi dengan Aspose.PDF?**  
+Ya, tetapi Anda harus mendekripsi berkas tersebut terlebih dahulu menggunakan metode pustaka yang sesuai.
+
+**Apakah ada cara untuk melihat pratinjau perubahan sebelum menyimpan PDF yang dimodifikasi?**  
+Gunakan MemoryStreams untuk menyimpan dan meninjau modifikasi dalam memori sebelum menyimpannya ke disk.
+
+**Apa saja masalah umum saat bekerja dengan Aspose.PDF?**  
+Tantangan umum meliputi penanganan izin berkas, pengelolaan penggunaan memori, dan memastikan kompatibilitas di berbagai versi PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

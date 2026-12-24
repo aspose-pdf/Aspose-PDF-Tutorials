@@ -117,16 +117,21 @@ In deze handleiding hebben we uitgelegd hoe u grote CGM-afbeeldingen kunt conver
 Overweeg vervolgens om de aanvullende functies van Aspose.PDF te verkennen of Aspose.PDF te integreren met andere systemen voor verbeterde oplossingen voor documentbeheer.
 
 ## FAQ-sectie (H2)
-1. **Hoe ga ik om met grote bestandsgroottes tijdens de conversie?**
-   - Optimaliseer de paginagrootte en verwerk bestanden in batches om bronnen efficiënt te beheren.
-2. **Kan ik andere afbeeldingformaten converteren met Aspose.PDF?**
-   - Ja, Aspose.PDF ondersteunt verschillende afbeeldingformaten naast CGM.
-3. **Wat is de beste manier om conversiefouten op te lossen?**
-   - Controleer de invoerbestandspaden en zorg dat alle afhankelijkheden correct zijn geïnstalleerd.
-4. **Is het mogelijk om dit proces voor meerdere bestanden te automatiseren?**
-   - Absoluut! Implementeer batchverwerking in je script voor meer efficiëntie.
-5. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.PDF?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een gratis proeflicentie aan te vragen.
+
+**Hoe ga ik om met grote bestandsgroottes tijdens de conversie?**  
+Optimaliseer de paginagrootte en verwerk bestanden in batches om bronnen efficiënt te beheren.
+
+**Kan ik andere afbeeldingformaten converteren met Aspose.PDF?**  
+Ja, Aspose.PDF ondersteunt verschillende afbeeldingformaten naast CGM.
+
+**Wat is de beste manier om conversiefouten op te lossen?**  
+Controleer de invoerbestandspaden en zorg dat alle afhankelijkheden correct zijn geïnstalleerd.
+
+**Is het mogelijk om dit proces voor meerdere bestanden te automatiseren?**  
+Absoluut! Implementeer batchverwerking in je script voor meer efficiëntie.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.PDF?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een gratis proeflicentie aan te vragen.
 
 ## Bronnen
 - **Documentatie**Ontdek gedetailleerde handleidingen en API-referenties op [Aspose PDF .NET-documentatie](https://reference.aspose.com/pdf/net/).

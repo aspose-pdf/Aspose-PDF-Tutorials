@@ -151,16 +151,20 @@ You've now mastered loading, modifying, and saving PDF forms with Aspose.PDF for
 
 ## FAQ Section
 
-1. **How do I handle large PDFs with Aspose.PDF?**
-   - Use memory-efficient methods like streaming when possible, and ensure to close documents promptly.
-2. **Can I modify non-text form fields using Aspose.PDF?**
-   - Yes, it supports various field types including checkboxes and radio buttons.
-3. **Is there a way to add new form fields to an existing PDF?**
-   - Absolutely! You can create and append new fields as needed.
-4. **What if my license expires during development?**
-   - Contact Aspose support for assistance or upgrade your license before expiry.
-5. **How do I troubleshoot errors with document loading?**
-   - Ensure the file path is correct, and check if the PDF format is supported by Aspose.PDF.
+**How do I handle large PDFs with Aspose.PDF?**  
+Use memory-efficient methods like streaming when possible, and ensure to close documents promptly.
+
+**Can I modify non-text form fields using Aspose.PDF?**  
+Yes, it supports various field types including checkboxes and radio buttons.
+
+**Is there a way to add new form fields to an existing PDF?**  
+Absolutely! You can create and append new fields as needed.
+
+**What if my license expires during development?**  
+Contact Aspose support for assistance or upgrade your license before expiry.
+
+**How do I troubleshoot errors with document loading?**  
+Ensure the file path is correct, and check if the PDF format is supported by Aspose.PDF.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/java/)

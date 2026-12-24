@@ -146,16 +146,20 @@ Les prochaines étapes pourraient inclure l’intégration de ces fonctionnalit�
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Aspose.PDF est une bibliothèque complète pour le traitement des fichiers PDF en Java, offrant des fonctionnalités robustes pour la création et la manipulation de documents.
-2. **Comment installer Aspose.PDF pour mon projet ?**
-   - Ajoutez la dépendance à votre fichier de build Maven ou Gradle comme indiqué dans ce guide.
-3. **Puis-je extraire des images à partir de champs non signés ?**
-   - Ce didacticiel se concentre sur les champs de signature, mais vous pouvez adapter des méthodes similaires pour d’autres types de champs avec une logique supplémentaire.
-4. **Existe-t-il des limitations lors de l’utilisation d’un essai gratuit d’Aspose.PDF ?**
-   - L'essai gratuit offre un accès complet aux fonctionnalités de la bibliothèque, limité uniquement par les messages d'évaluation dans vos documents.
-5. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Envisagez de les traiter par morceaux et assurez-vous que les bonnes pratiques de gestion des ressources sont suivies.
+**Qu'est-ce qu'Aspose.PDF ?**  
+Aspose.PDF est une bibliothèque complète pour le traitement des fichiers PDF en Java, offrant des fonctionnalités robustes pour la création et la manipulation de documents.
+
+**Comment installer Aspose.PDF pour mon projet ?**  
+Ajoutez la dépendance à votre fichier de build Maven ou Gradle comme indiqué dans ce guide.
+
+**Puis-je extraire des images à partir de champs non signés ?**  
+Ce didacticiel se concentre sur les champs de signature, mais vous pouvez adapter des méthodes similaires pour d’autres types de champs avec une logique supplémentaire.
+
+**Existe-t-il des limitations lors de l’utilisation d’un essai gratuit d’Aspose.PDF ?**  
+L'essai gratuit offre un accès complet aux fonctionnalités de la bibliothèque, limité uniquement par les messages d'évaluation dans vos documents.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Envisagez de les traiter par morceaux et assurez-vous que les bonnes pratiques de gestion des ressources sont suivies.
 
 ## Ressources
 - [Documentation Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

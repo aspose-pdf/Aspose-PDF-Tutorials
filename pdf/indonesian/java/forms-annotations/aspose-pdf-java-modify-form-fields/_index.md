@@ -103,16 +103,22 @@ Dengan mengikuti panduan ini, Anda telah belajar memanfaatkan Aspose.PDF untuk J
 - Jelajahi fitur tambahan seperti menambahkan anotasi atau tanda tangan digital.
 **Panggilan untuk bertindak**:Coba terapkan solusi ini dalam proyek Java Anda berikutnya dan rasakan kekuatan otomatisasi dengan Aspose.PDF untuk Java!
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk Java?**
-   - Pustaka tangguh yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi Java.
-2. **Bagaimana cara memperoleh lisensi untuk fungsionalitas penuh?**
-   - Beli atau minta lisensi sementara melalui situs web Aspose.
-3. **Bisakah saya memodifikasi jenis bidang formulir lainnya selain kotak teks?**
-   - Ya, Anda juga dapat menyesuaikan kotak centang, tombol radio, dan daftar dropdown menggunakan metode serupa.
-4. **Apa saja masalah umum saat memodifikasi PDF dengan Aspose.PDF?**
-   - Pastikan PDF Anda tidak dienkripsi atau diamankan dari modifikasi; periksa kompatibilitas versi.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang bekerja dengan Aspose.PDF di Java?**
-   - Kunjungi dokumentasi resmi dan forum dukungan untuk panduan lengkap dan diskusi komunitas.
+
+**Apa itu Aspose.PDF untuk Java?**  
+Pustaka tangguh yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi Java.
+
+**Bagaimana cara memperoleh lisensi untuk fungsionalitas penuh?**  
+Beli atau minta lisensi sementara melalui situs web Aspose.
+
+**Bisakah saya memodifikasi jenis bidang formulir lainnya selain kotak teks?**  
+Ya, Anda juga dapat menyesuaikan kotak centang, tombol radio, dan daftar dropdown menggunakan metode serupa.
+
+**Apa saja masalah umum saat memodifikasi PDF dengan Aspose.PDF?**  
+Pastikan PDF Anda tidak dienkripsi atau diamankan dari modifikasi; periksa kompatibilitas versi.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang bekerja dengan Aspose.PDF di Java?**  
+Kunjungi dokumentasi resmi dan forum dukungan untuk panduan lengkap dan diskusi komunitas.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)
 - [Unduh](https://releases.aspose.com/pdf/java/)

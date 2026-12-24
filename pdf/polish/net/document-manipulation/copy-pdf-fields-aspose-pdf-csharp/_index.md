@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Postępując zgodnie z tym przewodnikiem, możesz zautomatyzować kopiowanie pól w dokumentach PDF za pomocą Aspose.PDF i C#. Oszczędza to czas, zapewniając jednocześnie dokładność i spójność zadań przetwarzania dokumentów. Odkryj więcej funkcji Aspose.PDF, takich jak ekstrakcja tekstu lub podpisywanie cyfrowe, aby jeszcze bardziej zwiększyć swoje możliwości!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj Menedżera pakietów NuGet: wyszukaj „Aspose.PDF” i kliknij Instaluj.
-2. **Czy mogę używać Aspose.PDF bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji na pełną funkcjonalność.
-3. **Co się stanie, jeśli pole, które ma zostać skopiowane, nie istnieje?**
-   - Operacja nie powiedzie się. Przed skopiowaniem upewnij się, że nazwy pól są poprawne.
-4. **Czy można kopiować pola między różnymi plikami PDF?**
-   - Tak, otwierając zarówno dokumenty źródłowe, jak i docelowe za pomocą `FormEditor`.
-5. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Przetwarzaj strony przyrostowo i korzystaj z technik zarządzania pamięcią, takich jak usuwanie strumieni po wykorzystaniu.
+
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj Menedżera pakietów NuGet: wyszukaj „Aspose.PDF” i kliknij Instaluj.
+
+**Czy mogę używać Aspose.PDF bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji na pełną funkcjonalność.
+
+**Co się stanie, jeśli pole, które ma zostać skopiowane, nie istnieje?**  
+Operacja nie powiedzie się. Przed skopiowaniem upewnij się, że nazwy pól są poprawne.
+
+**Czy można kopiować pola między różnymi plikami PDF?**  
+Tak, otwierając zarówno dokumenty źródłowe, jak i docelowe za pomocą `FormEditor`.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Przetwarzaj strony przyrostowo i korzystaj z technik zarządzania pamięcią, takich jak usuwanie strumieni po wykorzystaniu.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

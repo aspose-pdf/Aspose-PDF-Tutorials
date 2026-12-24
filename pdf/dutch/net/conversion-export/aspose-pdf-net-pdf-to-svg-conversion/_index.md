@@ -128,16 +128,20 @@ Ontdek vervolgens meer functies van Aspose.PDF of probeer verschillende document
 
 ## FAQ-sectie
 
-1. **Wat is SVG?**
-   - Scalable Vector Graphics (SVG) zijn XML-gebaseerde vectorafbeeldingen die interactiviteit en animatie ondersteunen.
-2. **Kan ik PDF's met meerdere pagina's converteren naar één SVG-bestand?**
-   - Aspose.PDF slaat elke pagina op als een afzonderlijk SVG-bestand, maar u kunt ze samenvoegen met behulp van aanvullende hulpmiddelen of scripts.
-3. **Is het mogelijk om de kwaliteit van de SVG-uitvoer aan te passen?**
-   - Ja, pas de instellingen binnen `SvgSaveOptions` voor resolutie en andere parameters die de kwaliteit beïnvloeden.
-4. **Hoe ga ik om met versleutelde PDF's?**
-   - Gebruik de decoderingsfuncties van Aspose.PDF vóór de conversie door indien nodig een wachtwoord op te geven.
-5. **Kan dit gebruikt worden in commerciële toepassingen?**
-   - Absoluut. Zorg ervoor dat u de juiste licentie van Aspose hebt bij implementatie in productieomgevingen.
+**Wat is SVG?**  
+Scalable Vector Graphics (SVG) zijn XML-gebaseerde vectorafbeeldingen die interactiviteit en animatie ondersteunen.
+
+**Kan ik PDF's met meerdere pagina's converteren naar één SVG-bestand?**  
+Aspose.PDF slaat elke pagina op als een afzonderlijk SVG-bestand, maar u kunt ze samenvoegen met behulp van aanvullende hulpmiddelen of scripts.
+
+**Is het mogelijk om de kwaliteit van de SVG-uitvoer aan te passen?**  
+Ja, pas de instellingen binnen `SvgSaveOptions` voor resolutie en andere parameters die de kwaliteit beïnvloeden.
+
+**Hoe ga ik om met versleutelde PDF's?**  
+Gebruik de decoderingsfuncties van Aspose.PDF vóór de conversie door indien nodig een wachtwoord op te geven.
+
+**Kan dit gebruikt worden in commerciële toepassingen?**  
+Absoluut. Zorg ervoor dat u de juiste licentie van Aspose hebt bij implementatie in productieomgevingen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

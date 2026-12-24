@@ -149,20 +149,21 @@ Aspose.PDF for .NET kullanarak bir PDF belgesine başlık oluşturmayı ve eklem
 Denemeye hazır mısınız? Sağlanan kod parçacıklarını uygulayarak başlayın ve bunların projelerinize nasıl uyduğunu görün!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Bu kılavuzda gösterildiği gibi NuGet Paket Yöneticisi'ni, .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanın.
 
-2. **Lisans satın almadan Aspose.PDF'yi hemen kullanabilir miyim?**
-   - Evet, özelliklerini değerlendirmek için ücretsiz deneme veya geçici lisansla başlayın.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Bu kılavuzda gösterildiği gibi NuGet Paket Yöneticisi'ni, .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanın.
 
-3. **PDF'deki başlık öğelerim çakışırsa ne olur?**
-   - Özellikleri kullanarak boyutları ve konumlandırmayı ayarlayın `FixWidth` Ve `FixHeight`.
+**Lisans satın almadan Aspose.PDF'yi hemen kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için ücretsiz deneme veya geçici lisansla başlayın.
 
-4. **Başlıklara dinamik veri nasıl ekleyebilirim?**
-   - Dinamik içeriği metin parçalarına veya resimlere eklemek için kodunuzda değişkenler kullanın.
+**PDF'deki başlık öğelerim çakışırsa ne olur?**  
+Özellikleri kullanarak boyutları ve konumlandırmayı ayarlayın `FixWidth` Ve `FixHeight`.
 
-5. **Bir başlığı ekledikten sonra kaldırmak mümkün müdür?**
-   - Evet, daha sonra kaldırmanız gerekirse sayfanın Header özelliğini null olarak ayarlayın.
+**Başlıklara dinamik veri nasıl ekleyebilirim?**  
+Dinamik içeriği metin parçalarına veya resimlere eklemek için kodunuzda değişkenler kullanın.
+
+**Bir başlığı ekledikten sonra kaldırmak mümkün müdür?**  
+Evet, daha sonra kaldırmanız gerekirse sayfanın Header özelliğini null olarak ayarlayın.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

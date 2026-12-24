@@ -113,16 +113,21 @@ U hebt nu geleerd hoe u PDF's kunt optimaliseren door dubbele streams te koppele
 - Overweeg het automatiseren van het optimalisatieproces in batchtoepassingen.
 
 ## FAQ-sectie
-1. **Wat is duplicaatstreamkoppeling?**
-   - Het is een methode om de PDF-bestandsgrootte te verkleinen door identieke gegevensstromen binnen een document samen te voegen.
-2. **Kan ik afbeeldingen in mijn PDF optimaliseren met Aspose.PDF?**
-   - Ja, ontdek meer `OptimizationOptions` voor beeldcompressie en resolutievermindering.
-3. **Heeft het koppelen van dubbele streams invloed op de visuele kwaliteit van een PDF?**
-   - Nee, het heeft alleen invloed op redundante gegevens, zonder dat de zichtbare inhoud wordt gewijzigd.
-4. **Kan ik Aspose.PDF in elk .NET-project gebruiken?**
-   - Ja, Aspose.PDF is compatibel met diverse .NET-omgevingen en -frameworks.
-5. **Hoe ga ik om met fouten tijdens de optimalisatie?**
-   - Zorg dat de bestandspaden en instellingen correct zijn. Raadpleeg de Aspose-documentatie voor tips om het probleem op te lossen.
+
+**Wat is duplicaatstreamkoppeling?**  
+Het is een methode om de PDF-bestandsgrootte te verkleinen door identieke gegevensstromen binnen een document samen te voegen.
+
+**Kan ik afbeeldingen in mijn PDF optimaliseren met Aspose.PDF?**  
+Ja, ontdek meer `OptimizationOptions` voor beeldcompressie en resolutievermindering.
+
+**Heeft het koppelen van dubbele streams invloed op de visuele kwaliteit van een PDF?**  
+Nee, het heeft alleen invloed op redundante gegevens, zonder dat de zichtbare inhoud wordt gewijzigd.
+
+**Kan ik Aspose.PDF in elk .NET-project gebruiken?**  
+Ja, Aspose.PDF is compatibel met diverse .NET-omgevingen en -frameworks.
+
+**Hoe ga ik om met fouten tijdens de optimalisatie?**  
+Zorg dat de bestandspaden en instellingen correct zijn. Raadpleeg de Aspose-documentatie voor tips om het probleem op te lossen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

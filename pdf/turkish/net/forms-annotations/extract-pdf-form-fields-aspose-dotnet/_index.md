@@ -149,20 +149,20 @@ Bir sonraki adım olarak, PDF formlarını programatik olarak oluşturma veya de
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'yi Linux'a nasıl kurarım?**
-   Aspose.PDF içeren uygulamalarınızı çalıştırmak için çapraz platform olan .NET Core'u kullanabilirsiniz.
+**Aspose.PDF'yi Linux'a nasıl kurarım?**  
+Aspose.PDF içeren uygulamalarınızı çalıştırmak için çapraz platform olan .NET Core'u kullanabilirsiniz.
 
-2. **Tüm form alanlarından aynı anda değer alabilir miyim?**
-   Evet, alanlar üzerinde yineleme yapın `pdfForm.FieldNames` ve her alana benzer teknikler uygulayabiliriz.
+**Tüm form alanlarından aynı anda değer alabilir miyim?**  
+Evet, alanlar üzerinde yineleme yapın `pdfForm.FieldNames` ve her alana benzer teknikler uygulayabiliriz.
 
-3. **Ya PDF formumda iç içe geçmiş veya karmaşık yapılar varsa?**
-   Bu tür karmaşıklıkların üstesinden gelmek için Aspose.PDF tarafından sağlanan gelişmiş sorgulama yöntemlerini kullanın.
+**Ya PDF formumda iç içe geçmiş veya karmaşık yapılar varsa?**  
+Bu tür karmaşıklıkların üstesinden gelmek için Aspose.PDF tarafından sağlanan gelişmiş sorgulama yöntemlerini kullanın.
 
-4. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   Öncelikle belgeyi şifresini çözmeniz gerekecek `pdfForm.Decrypt("password")`.
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+Öncelikle belgeyi şifresini çözmeniz gerekecek `pdfForm.Decrypt("password")`.
 
-5. **Aspose.PDF ile form alan değerlerini güncellemenin bir yolu var mı?**
-   Kesinlikle, şu yöntemleri kullanın: `pdfForm.SetField("field_name", "new_value")` mevcut alanları değiştirmek için.
+**Aspose.PDF ile form alan değerlerini güncellemenin bir yolu var mı?**  
+Kesinlikle, şu yöntemleri kullanın: `pdfForm.SetField("field_name", "new_value")` mevcut alanları değiştirmek için.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

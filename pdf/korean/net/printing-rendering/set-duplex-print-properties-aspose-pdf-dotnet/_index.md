@@ -147,16 +147,21 @@ using (PdfContentEditor editor = new PdfContentEditor())
 더 자세한 예와 고급 기능을 보려면 다음을 방문하세요. [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/).
 
 ## FAQ 섹션(H2)
-1. **Aspose.PDF로 큰 문서를 어떻게 처리하나요?**
-   - 메모리 사용량을 효과적으로 관리하려면 처리를 더 작은 작업으로 나눕니다.
-2. **새 문서를 만들지 않고도 양면 인쇄 속성을 설정할 수 있나요?**
-   - 네, 사용하세요 `PdfContentEditor` 기존 PDF의 인쇄 설정을 수정합니다.
-3. **.NET에서 Aspose.PDF를 사용하는 데에는 어떤 제한이 있습니까?**
-   - 강력하지만 평가판 사용 이후 모든 기능을 사용하려면 라이선스가 필요합니다.
-4. **이중 모드 설정과 관련된 문제는 어떻게 해결하나요?**
-   - 문서 속성이 올바르게 정렬되었는지 확인하고 충돌하는 뷰어 기본 설정이 있는지 확인하세요.
-5. **Aspose.PDF 구현에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 탐색하다 [공식 예시](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) GitHub에서 또는 다음을 참조하세요. [선적 서류 비치](https://reference.aspose.com/pdf/net/).
+
+**Aspose.PDF로 큰 문서를 어떻게 처리하나요?**  
+메모리 사용량을 효과적으로 관리하려면 처리를 더 작은 작업으로 나눕니다.
+
+**새 문서를 만들지 않고도 양면 인쇄 속성을 설정할 수 있나요?**  
+네, 사용하세요 `PdfContentEditor` 기존 PDF의 인쇄 설정을 수정합니다.
+
+**.NET에서 Aspose.PDF를 사용하는 데에는 어떤 제한이 있습니까?**  
+강력하지만 평가판 사용 이후 모든 기능을 사용하려면 라이선스가 필요합니다.
+
+**이중 모드 설정과 관련된 문제는 어떻게 해결하나요?**  
+문서 속성이 올바르게 정렬되었는지 확인하고 충돌하는 뷰어 기본 설정이 있는지 확인하세요.
+
+**Aspose.PDF 구현에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+탐색하다 [공식 예시](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) GitHub에서 또는 다음을 참조하세요. [선적 서류 비치](https://reference.aspose.com/pdf/net/).
 
 ## 자원
 - **선적 서류 비치:** [.NET 참조용 Aspose.PDF](https://reference.aspose.com/pdf/net/)

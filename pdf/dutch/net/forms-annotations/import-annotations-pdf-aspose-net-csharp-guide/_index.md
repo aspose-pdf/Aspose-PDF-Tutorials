@@ -131,16 +131,21 @@ U beschikt nu over de tools en kennis om annotaties in PDF's te importeren met A
 Klaar om aan de slag te gaan? Implementeer deze technieken in uw projecten en zie het verschil!
 
 ## FAQ-sectie
-1. **Welke soorten annotaties kan ik importeren met Aspose.PDF voor .NET?**
-   - U kunt verschillende annotatietypen importeren, zoals Vrije tekst, Lijn, Markering, enz., afhankelijk van de ondersteuning binnen de bibliotheek.
-2. **Kan ik Aspose.PDF voor .NET gebruiken in een commerciële toepassing?**
-   - Ja, maar voor commercieel gebruik moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
-3. **Hoe ga ik om met grote PDF-bestanden bij het importeren van aantekeningen?**
-   - Optimaliseer uw code door de bronnen zorgvuldig te beheren en overweeg indien nodig om de code in delen te verwerken.
-4. **Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.PDF?**
-   - Ja, Aspose biedt een uitgebreid forum waar u vragen kunt stellen en hulp kunt krijgen van de community.
-5. **Kan ik Aspose.PDF integreren met andere .NET-bibliotheken?**
-   - Absoluut! Aspose.PDF werkt goed samen met andere .NET-componenten en zorgt voor naadloze integratie in grotere projecten.
+
+**Welke soorten annotaties kan ik importeren met Aspose.PDF voor .NET?**  
+U kunt verschillende annotatietypen importeren, zoals Vrije tekst, Lijn, Markering, enz., afhankelijk van de ondersteuning binnen de bibliotheek.
+
+**Kan ik Aspose.PDF voor .NET gebruiken in een commerciële toepassing?**  
+Ja, maar voor commercieel gebruik moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
+
+**Hoe ga ik om met grote PDF-bestanden bij het importeren van aantekeningen?**  
+Optimaliseer uw code door de bronnen zorgvuldig te beheren en overweeg indien nodig om de code in delen te verwerken.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.PDF?**  
+Ja, Aspose biedt een uitgebreid forum waar u vragen kunt stellen en hulp kunt krijgen van de community.
+
+**Kan ik Aspose.PDF integreren met andere .NET-bibliotheken?**  
+Absoluut! Aspose.PDF werkt goed samen met andere .NET-componenten en zorgt voor naadloze integratie in grotere projecten.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

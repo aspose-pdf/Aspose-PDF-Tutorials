@@ -118,12 +118,15 @@ You've now learned how to optimize PDFs by linking duplicate streams using Aspos
 - Consider automating the optimization process in batch applications.
 
 ## FAQ Section
-1. **What is duplicate stream linking?**
-   - It's a method to reduce PDF file size by merging identical streams of data within a document.
-2. **Can I optimize images in my PDF using Aspose.PDF?**
-   - Yes, explore additional `OptimizationOptions` for image compression and resolution reduction.
-5. **How do I handle errors during optimization?**
-   - Ensure correct file paths and settings; consult the Aspose documentation for troubleshooting tips.
+
+**What is duplicate stream linking?**  
+It's a method to reduce PDF file size by merging identical streams of data within a document.
+
+**Can I optimize images in my PDF using Aspose.PDF?**  
+Yes, explore additional `OptimizationOptions` for image compression and resolution reduction.
+
+**How do I handle errors during optimization?**  
+Ensure correct file paths and settings; consult the Aspose documentation for troubleshooting tips.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

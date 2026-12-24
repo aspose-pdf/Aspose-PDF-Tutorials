@@ -151,16 +151,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.PDF voor .NET kunt 
 - Probeer deze technieken in uw eigen projecten te implementeren en zie hoe ze uw documentbeheerprocessen kunnen verbeteren.
 
 ## FAQ-sectie
-1. **Wat is een beeldstempel?**
-   - Een beeldstempel is een grafisch element dat aan PDF's wordt toegevoegd. Het wordt vaak gebruikt voor logo's of watermerken.
-2. **Kan ik meerdere postzegels op dezelfde pagina toevoegen?**
-   - Ja, u kunt het proces van het toevoegen herhalen `ImageStamp` objecten naar een willekeurig aantal pagina's.
-3. **Hoe kan ik een afbeeldingstempel roteren?**
-   - Gebruik de `Rotate` Eigenschap om verschillende hoeken in te stellen, bijvoorbeeld 90, 180 of 270 graden.
-4. **Kan ik de dekking van de postzegel aanpassen?**
-   - Absoluut. De `Opacity` De eigenschap varieert van 0 (volledig transparant) tot en met 1 (volledig ondoorzichtig).
-5. **Waar kan ik de Aspose.PDF-bibliotheek krijgen?**
-   - Download het via NuGet zoals eerder beschreven of bezoek [Aspose's downloadpagina](https://releases.aspose.com/pdf/net/).
+
+**Wat is een beeldstempel?**  
+Een beeldstempel is een grafisch element dat aan PDF's wordt toegevoegd. Het wordt vaak gebruikt voor logo's of watermerken.
+
+**Kan ik meerdere postzegels op dezelfde pagina toevoegen?**  
+Ja, u kunt het proces van het toevoegen herhalen `ImageStamp` objecten naar een willekeurig aantal pagina's.
+
+**Hoe kan ik een afbeeldingstempel roteren?**  
+Gebruik de `Rotate` Eigenschap om verschillende hoeken in te stellen, bijvoorbeeld 90, 180 of 270 graden.
+
+**Kan ik de dekking van de postzegel aanpassen?**  
+Absoluut. De `Opacity` De eigenschap varieert van 0 (volledig transparant) tot en met 1 (volledig ondoorzichtig).
+
+**Waar kan ik de Aspose.PDF-bibliotheek krijgen?**  
+Download het via NuGet zoals eerder beschreven of bezoek [Aspose's downloadpagina](https://releases.aspose.com/pdf/net/).
 
 ## Bronnen
 - **Documentatie:** [Aspose PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

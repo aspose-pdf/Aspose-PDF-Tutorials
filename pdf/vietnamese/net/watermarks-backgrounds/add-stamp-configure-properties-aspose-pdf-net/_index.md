@@ -157,16 +157,21 @@ Trong hướng dẫn này, bạn đã học cách thêm tem và cấu hình thu�
 Các bước tiếp theo có thể bao gồm khám phá các khả năng xử lý tài liệu khác như hợp nhất, tách hoặc bảo mật tệp PDF.
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý các tệp PDF lớn bằng Aspose.PDF là gì?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xử lý tài liệu theo từng đợt nếu có thể.
-2. **Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**
-   - Có, sau khi có được giấy phép hợp lệ từ Aspose.
-3. **Làm thế nào để xoay tem theo các góc khác nhau?**
-   - Sử dụng `Rotation` enum với các tùy chọn như `on90`, `on180`, hoặc `on270`.
-4. **Có thể thêm tem vào nhiều trang không?**
-   - Chắc chắn, tạo và cấu hình thêm `PdfPageStamp` đối tượng cho mỗi trang.
-5. **Tôi phải làm sao nếu gặp lỗi trong quá trình cài đặt?**
-   - Đảm bảo môi trường phát triển của bạn tương thích với Aspose.PDF và kiểm tra trình quản lý gói NuGet để biết các yêu cầu phiên bản cụ thể.
+
+**Cách tốt nhất để xử lý các tệp PDF lớn bằng Aspose.PDF là gì?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xử lý tài liệu theo từng đợt nếu có thể.
+
+**Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**  
+Có, sau khi có được giấy phép hợp lệ từ Aspose.
+
+**Làm thế nào để xoay tem theo các góc khác nhau?**  
+Sử dụng `Rotation` enum với các tùy chọn như `on90`, `on180`, hoặc `on270`.
+
+**Có thể thêm tem vào nhiều trang không?**  
+Chắc chắn, tạo và cấu hình thêm `PdfPageStamp` đối tượng cho mỗi trang.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình cài đặt?**  
+Đảm bảo môi trường phát triển của bạn tương thích với Aspose.PDF và kiểm tra trình quản lý gói NuGet để biết các yêu cầu phiên bản cụ thể.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/).

@@ -169,16 +169,21 @@ Java için Aspose.PDF kullanarak etiketli PDF'ler oluşturmak ve yapılandırmak
 Sonraki adımlar arasında Aspose.PDF'nin daha gelişmiş özelliklerini denemek veya daha büyük projelere entegre etmek yer alıyor. Anlayışınızı derinleştirmek için ek kaynakları ve forumları keşfedin.
 
 ## SSS Bölümü
-1. **Etiketli PDF nedir?**
-   - Etiketli PDF, ekran okuyucuların erişilebilirliğini kolaylaştıran yapılandırılmış bilgiler içerir.
-2. **Geçici Aspose.PDF lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/temporary-license/) geçici lisans başvurusunda bulunmak.
-3. **Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.PDF .NET ve C++ için mevcuttur. Daha fazla ayrıntı için belgelerine bakın.
-4. **Aspose.PDF kullanmanın faydaları nelerdir?**
-   - Erişilebilirlik ve kullanım kolaylığına odaklanarak güçlü PDF düzenleme yetenekleri sağlar.
-5. **Java'da Aspose.PDF ile ilgili sorunları nasıl giderebilirim?**
-   - Kullanın [Aspose Forum](https://forum.aspose.com/c/pdf/10) Destek ve sorun giderme ipuçları için.
+
+**Etiketli PDF nedir?**  
+Etiketli PDF, ekran okuyucuların erişilebilirliğini kolaylaştıran yapılandırılmış bilgiler içerir.
+
+**Geçici Aspose.PDF lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/temporary-license/) geçici lisans başvurusunda bulunmak.
+
+**Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.PDF .NET ve C++ için mevcuttur. Daha fazla ayrıntı için belgelerine bakın.
+
+**Aspose.PDF kullanmanın faydaları nelerdir?**  
+Erişilebilirlik ve kullanım kolaylığına odaklanarak güçlü PDF düzenleme yetenekleri sağlar.
+
+**Java'da Aspose.PDF ile ilgili sorunları nasıl giderebilirim?**  
+Kullanın [Aspose Forum](https://forum.aspose.com/c/pdf/10) Destek ve sorun giderme ipuçları için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/java/)

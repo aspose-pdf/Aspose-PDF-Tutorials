@@ -149,20 +149,20 @@ Creating PDFs with custom page margins and drawing lines are powerful features p
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   - A comprehensive library that allows developers to create, modify, and convert PDF documents in .NET applications.
+**What is Aspose.PDF for .NET?**  
+A comprehensive library that allows developers to create, modify, and convert PDF documents in .NET applications.
 
-2. **Can I set different margins for each page?**
-   - Yes, you can customize the `Margin` properties individually for each page in your document.
+**Can I set different margins for each page?**  
+Yes, you can customize the `Margin` properties individually for each page in your document.
 
-3. **How do I ensure my lines are visible against a background?**
-   - Set the line color to a contrasting hue using the `Color` property of the `Line` object.
+**How do I ensure my lines are visible against a background?**  
+Set the line color to a contrasting hue using the `Color` property of the `Line` object.
 
-4. **Is Aspose.PDF free to use?**
-   - You can use it with a temporary license or purchase a full version for extended features and support.
+**Is Aspose.PDF free to use?**  
+You can use it with a temporary license or purchase a full version for extended features and support.
 
-5. **Can I draw other shapes besides lines?**
-   - Absolutely, Aspose.PDF supports various shapes like rectangles, ellipses, and polygons.
+**Can I draw other shapes besides lines?**  
+Absolutely, Aspose.PDF supports various shapes like rectangles, ellipses, and polygons.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

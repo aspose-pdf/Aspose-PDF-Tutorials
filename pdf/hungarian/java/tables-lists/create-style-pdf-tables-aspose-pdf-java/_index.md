@@ -177,9 +177,12 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és formázha
 A következő lépések magukban foglalhatják további dokumentumelemekkel való kísérletezést, vagy a megoldás integrálását nagyobb rendszerekbe. Kezdje el a megvalósítást, és nézze meg, hogyan alakítja át a dokumentumgenerálási folyamatát!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.PDF-et Java-hoz egy kereskedelmi projektben?**
-   - Igen, de kereskedelmi célú felhasználáshoz licencet kell vásárolnia.
-2. **Hogyan kezeljem hatékonyan a nagy asztalokat?**
-   - Fontolja meg az adatszerkezetek optimalizálását és a ciklusokon belüli műveletek minimalizálását.
-3. **Van támogatás a többnyelvű PDF fájlokhoz?**
-   - Igen, az Aspose.PDF több nyelvet támogat; győződjön meg arról, hogy a szövegkódolás helyesen van beállítva.
+
+**Használhatom az Aspose.PDF-et Java-hoz egy kereskedelmi projektben?**  
+Igen, de kereskedelmi célú felhasználáshoz licencet kell vásárolnia.
+
+**Hogyan kezeljem hatékonyan a nagy asztalokat?**  
+Fontolja meg az adatszerkezetek optimalizálását és a ciklusokon belüli műveletek minimalizálását.
+
+**Van támogatás a többnyelvű PDF fájlokhoz?**  
+Igen, az Aspose.PDF több nyelvet támogat; győződjön meg arról, hogy a szövegkódolás helyesen van beállítva.

@@ -143,20 +143,20 @@ Next steps include experimenting with different configurations or integrating th
 
 ## FAQ Section
 
-1. **Can I convert multiple PDFs at once?**
-   - Yes, by iterating through a list of files and applying the same conversion logic for each.
-   
-2. **What if my images are not loading correctly in HTML?**
-   - Verify file paths and ensure that external PNG files are accessible from your HTML output directory.
+**Can I convert multiple PDFs at once?**  
+Yes, by iterating through a list of files and applying the same conversion logic for each.
 
-3. **How can I maintain text formatting during conversion?**
-   - Use `FixedLayout` to keep text formatting consistent with the original PDF.
+**What if my images are not loading correctly in HTML?**  
+Verify file paths and ensure that external PNG files are accessible from your HTML output directory.
 
-4. **Is this method suitable for all types of PDFs?**
-   - While it works well for most documents, highly complex layouts may require additional adjustments.
+**How can I maintain text formatting during conversion?**  
+Use `FixedLayout` to keep text formatting consistent with the original PDF.
 
-5. **Can I use Aspose.PDF without a license?**
-   - Yes, but you'll encounter limitations such as watermarks and trial restrictions.
+**Is this method suitable for all types of PDFs?**  
+While it works well for most documents, highly complex layouts may require additional adjustments.
+
+**Can I use Aspose.PDF without a license?**  
+Yes, but you'll encounter limitations such as watermarks and trial restrictions.
 
 ## Resources
 

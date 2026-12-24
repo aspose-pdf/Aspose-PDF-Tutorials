@@ -130,20 +130,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách tậ
 Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn để tận mắt chứng kiến sức mạnh của Aspose.PDF!
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của việc lấy thông tin đính kèm từ tệp PDF là gì?**
-   - Nó được sử dụng để quản lý tài liệu, kiểm tra dữ liệu và xác minh nội dung.
 
-2. **Tôi có thể tải nhiều tệp đính kèm cùng lúc bằng Aspose.PDF không?**
-   - Có, bạn có thể lặp lại `document.EmbeddedFiles` để truy cập tất cả các tập tin nhúng.
+**Công dụng chính của việc lấy thông tin đính kèm từ tệp PDF là gì?**  
+Nó được sử dụng để quản lý tài liệu, kiểm tra dữ liệu và xác minh nội dung.
 
-3. **Tôi có cần giấy phép đặc biệt để sử dụng Aspose.PDF cho mục đích thương mại không?**
-   - Cần có giấy phép thương mại để sử dụng cho mục đích sản xuất; giấy phép dùng thử có sẵn để thử nghiệm.
+**Tôi có thể tải nhiều tệp đính kèm cùng lúc bằng Aspose.PDF không?**  
+Có, bạn có thể lặp lại `document.EmbeddedFiles` để truy cập tất cả các tập tin nhúng.
 
-4. **Tôi phải làm gì nếu thuộc tính đính kèm trả về giá trị null?**
-   - Đảm bảo rằng tệp PDF thực sự chứa tệp đính kèm và kiểm tra logic lập chỉ mục của bạn.
+**Tôi có cần giấy phép đặc biệt để sử dụng Aspose.PDF cho mục đích thương mại không?**  
+Cần có giấy phép thương mại để sử dụng cho mục đích sản xuất; giấy phép dùng thử có sẵn để thử nghiệm.
 
-5. **Làm thế nào tôi có thể xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Tối ưu hóa hiệu suất thông qua việc xử lý dữ liệu hiệu quả, chiến lược lưu trữ đệm và quản lý tài nguyên cẩn thận.
+**Tôi phải làm gì nếu thuộc tính đính kèm trả về giá trị null?**  
+Đảm bảo rằng tệp PDF thực sự chứa tệp đính kèm và kiểm tra logic lập chỉ mục của bạn.
+
+**Làm thế nào tôi có thể xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Tối ưu hóa hiệu suất thông qua việc xử lý dữ liệu hiệu quả, chiến lược lưu trữ đệm và quản lý tài nguyên cẩn thận.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

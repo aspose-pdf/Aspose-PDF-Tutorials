@@ -136,16 +136,21 @@ Vous devriez maintenant être capable de charger, d'enregistrer et de configurer
 Prêt à passer à l'étape suivante ? Explorez la documentation complète d'Aspose.PDF et commencez à expérimenter toutes ses fonctionnalités.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque conçue pour créer, éditer et traiter des fichiers PDF dans les applications .NET.
-2. **Comment installer Aspose.PDF dans mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus pour l’ajouter de manière transparente.
-3. **Puis-je ajuster les paramètres de zoom de manière dynamique en fonction du contenu ?**
-   - Oui, en utilisant `PdfPageEditor`, vous pouvez configurer les niveaux de zoom en fonction des dimensions de la page.
-4. **Quelles licences sont disponibles pour Aspose.PDF ?**
-   - Les options incluent un essai gratuit, une licence temporaire pour l'évaluation ou un achat complet pour une utilisation commerciale.
-5. **Comment optimiser les performances de traitement PDF dans .NET ?**
-   - Éliminez rapidement les objets et utilisez des algorithmes efficaces pour gérer les fichiers volumineux.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque conçue pour créer, éditer et traiter des fichiers PDF dans les applications .NET.
+
+**Comment installer Aspose.PDF dans mon projet ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus pour l’ajouter de manière transparente.
+
+**Puis-je ajuster les paramètres de zoom de manière dynamique en fonction du contenu ?**  
+Oui, en utilisant `PdfPageEditor`, vous pouvez configurer les niveaux de zoom en fonction des dimensions de la page.
+
+**Quelles licences sont disponibles pour Aspose.PDF ?**  
+Les options incluent un essai gratuit, une licence temporaire pour l'évaluation ou un achat complet pour une utilisation commerciale.
+
+**Comment optimiser les performances de traitement PDF dans .NET ?**  
+Éliminez rapidement les objets et utilisez des algorithmes efficaces pour gérer les fichiers volumineux.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

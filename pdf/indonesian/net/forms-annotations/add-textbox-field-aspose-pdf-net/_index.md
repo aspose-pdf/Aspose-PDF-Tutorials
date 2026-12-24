@@ -139,20 +139,21 @@ Anda telah mempelajari cara menambahkan kolom TextBox dalam PDF menggunakan Aspo
 Siap untuk mencobanya? Pelajari dokumentasi Aspose.PDF untuk fitur-fitur lanjutan!
 
 ## Bagian FAQ
-1. **Apa itu bidang TextBox dalam PDF?**
-   Bidang TextBox memungkinkan pengguna memasukkan teks secara langsung, meningkatkan interaktivitas dan fungsionalitas.
 
-2. **Bisakah saya menyesuaikan kolom TextBox?**
-   Ya, Anda dapat mengatur gaya batas, warna, dan nilai default untuk penyesuaian.
+**Apa itu bidang TextBox dalam PDF?**  
+Bidang TextBox memungkinkan pengguna memasukkan teks secara langsung, meningkatkan interaktivitas dan fungsionalitas.
 
-3. **Bagaimana cara menambahkan beberapa bidang TextBox dalam satu dokumen?**
-   Ulangi proses pembuatan dan penambahan setiap bidang sesuai kebutuhan.
+**Bisakah saya menyesuaikan kolom TextBox?**  
+Ya, Anda dapat mengatur gaya batas, warna, dan nilai default untuk penyesuaian.
 
-4. **Apa batasan penggunaan Aspose.PDF untuk .NET?**
-   Pembatasan lisensi berlaku; periksa Aspose untuk pedoman penggunaan komersial.
+**Bagaimana cara menambahkan beberapa bidang TextBox dalam satu dokumen?**  
+Ulangi proses pembuatan dan penambahan setiap bidang sesuai kebutuhan.
 
-5. **Di mana saya dapat menemukan dukungan jika timbul masalah?**
-   Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan komunitas dan profesional.
+**Apa batasan penggunaan Aspose.PDF untuk .NET?**  
+Pembatasan lisensi berlaku; periksa Aspose untuk pedoman penggunaan komersial.
+
+**Di mana saya dapat menemukan dukungan jika timbul masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk dukungan komunitas dan profesional.
 
 ## Sumber daya
 - **Dokumentasi:** Panduan terperinci di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/)

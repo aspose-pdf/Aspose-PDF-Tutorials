@@ -148,16 +148,21 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie den Textaustausch in PDF-Dok
 Sind Sie bereit, Ihre PDF-Bearbeitungsfähigkeiten auf die nächste Stufe zu heben? Versuchen Sie, das Gelernte umzusetzen!
 
 ## FAQ-Bereich
-1. **Was ist ein regulärer Ausdruck und warum wird er beim Ersetzen von PDF-Text verwendet?**
-   - Reguläre Ausdrücke (Regex) sind Muster, die zum Abgleichen von Zeichenkombinationen in Zeichenfolgen verwendet werden. Sie ermöglichen eine flexible und leistungsstarke Textsuche in Dokumenten.
-2. **Kann ich Text auf allen Seiten des Dokuments ersetzen?**
-   - Ja, durch Iteration durch `pdfDocument.Pages` und wenden Sie Ihren Absorber auf jeder Seite an.
-3. **Wie gehe ich mit PDFs mit mehreren Schriftarten oder Stilen um?**
-   - Passen Sie die Texteinstellungen für jedes Fragment nach Bedarf an, indem Sie `TextState`.
-4. **Was passiert, wenn mein Regex-Muster mit nichts im Dokument übereinstimmt?**
-   - Stellen Sie sicher, dass Ihr Muster korrekt definiert ist und mit dem beabsichtigten Text übereinstimmt. Debugging-Tools können dabei helfen, Übereinstimmungen zu visualisieren.
-5. **Gibt es Einschränkungen beim Ersetzen von Text durch Aspose.PDF für .NET?**
-   - Obwohl leistungsstark, können bestimmte Szenarien (wie komplexe Layouts) zusätzliche Handhabung oder Anpassungen erfordern.
+
+**Was ist ein regulärer Ausdruck und warum wird er beim Ersetzen von PDF-Text verwendet?**  
+Reguläre Ausdrücke (Regex) sind Muster, die zum Abgleichen von Zeichenkombinationen in Zeichenfolgen verwendet werden. Sie ermöglichen eine flexible und leistungsstarke Textsuche in Dokumenten.
+
+**Kann ich Text auf allen Seiten des Dokuments ersetzen?**  
+Ja, durch Iteration durch `pdfDocument.Pages` und wenden Sie Ihren Absorber auf jeder Seite an.
+
+**Wie gehe ich mit PDFs mit mehreren Schriftarten oder Stilen um?**  
+Passen Sie die Texteinstellungen für jedes Fragment nach Bedarf an, indem Sie `TextState`.
+
+**Was passiert, wenn mein Regex-Muster mit nichts im Dokument übereinstimmt?**  
+Stellen Sie sicher, dass Ihr Muster korrekt definiert ist und mit dem beabsichtigten Text übereinstimmt. Debugging-Tools können dabei helfen, Übereinstimmungen zu visualisieren.
+
+**Gibt es Einschränkungen beim Ersetzen von Text durch Aspose.PDF für .NET?**  
+Obwohl leistungsstark, können bestimmte Szenarien (wie komplexe Layouts) zusätzliche Handhabung oder Anpassungen erfordern.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

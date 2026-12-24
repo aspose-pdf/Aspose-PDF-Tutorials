@@ -114,16 +114,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengubah data XML meng
 Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu XSLT dan mengapa menggunakannya?**
-   - XSLT (Extensible Stylesheet Language Transformations) mengubah data XML ke format lain seperti HTML atau PDF, memungkinkan presentasi konten yang fleksibel.
-2. **Bisakah saya mengonversi file XML berukuran besar?**
-   - Ya, tetapi kinerjanya dapat bervariasi berdasarkan ukuran dan kompleksitas berkas. Optimalkan struktur XML Anda untuk efisiensi yang lebih baik.
-3. **Bagaimana cara menangani kesalahan selama konversi?**
-   - Periksa detail pengecualian dalam kode Anda untuk mendiagnosis masalah dengan sintaksis XML/XSLT atau jalur file.
-4. **Apakah Aspose.PDF gratis untuk digunakan?**
-   - Versi uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan komersial tanpa batasan.
-5. **Bisakah metode ini digunakan untuk pemrosesan batch?**
-   - Tentu saja! Otomatiskan konversi beberapa file XML/XSLT ke PDF menggunakan loop dalam logika aplikasi Anda.
+
+**Apa itu XSLT dan mengapa menggunakannya?**  
+XSLT (Extensible Stylesheet Language Transformations) mengubah data XML ke format lain seperti HTML atau PDF, memungkinkan presentasi konten yang fleksibel.
+
+**Bisakah saya mengonversi file XML berukuran besar?**  
+Ya, tetapi kinerjanya dapat bervariasi berdasarkan ukuran dan kompleksitas berkas. Optimalkan struktur XML Anda untuk efisiensi yang lebih baik.
+
+**Bagaimana cara menangani kesalahan selama konversi?**  
+Periksa detail pengecualian dalam kode Anda untuk mendiagnosis masalah dengan sintaksis XML/XSLT atau jalur file.
+
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Versi uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan komersial tanpa batasan.
+
+**Bisakah metode ini digunakan untuk pemrosesan batch?**  
+Tentu saja! Otomatiskan konversi beberapa file XML/XSLT ke PDF menggunakan loop dalam logika aplikasi Anda.
 
 ## Sumber daya
 Untuk informasi dan sumber daya lebih lanjut:

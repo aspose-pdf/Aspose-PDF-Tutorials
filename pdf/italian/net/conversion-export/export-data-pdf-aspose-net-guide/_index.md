@@ -127,16 +127,20 @@ Sentiti libero di implementare questa soluzione nei tuoi progetti e osserva come
 
 ## Sezione FAQ
 
-1. **Posso esportare dati da più PDF contemporaneamente?**
-   - Sì, puoi scorrere una raccolta di file PDF e applicare l' `ExportFdf` metodo individualmente.
-2. **Cosa succede se i campi del mio modulo non vengono esportati correttamente?**
-   - Controlla che tutti i nomi dei campi corrispondano esattamente nel tuo documento PDF; la distinzione tra maiuscole e minuscole è importante.
-3. **Aspose.PDF per .NET è compatibile con altri linguaggi di programmazione?**
-   - Sì, è disponibile, tra gli altri, per Java e C++.
-4. **Come posso gestire i PDF crittografati?**
-   - Utilizzare il `Document` classe per sbloccare il PDF prima di accedere ai campi del modulo.
-5. **Cosa succede se ho bisogno di esportare i dati in formati diversi da FDF?**
-   - Aspose.PDF supporta vari formati di output; consultare la documentazione per alternative come XFA o XML.
+**Posso esportare dati da più PDF contemporaneamente?**  
+Sì, puoi scorrere una raccolta di file PDF e applicare l' `ExportFdf` metodo individualmente.
+
+**Cosa succede se i campi del mio modulo non vengono esportati correttamente?**  
+Controlla che tutti i nomi dei campi corrispondano esattamente nel tuo documento PDF; la distinzione tra maiuscole e minuscole è importante.
+
+**Aspose.PDF per .NET è compatibile con altri linguaggi di programmazione?**  
+Sì, è disponibile, tra gli altri, per Java e C++.
+
+**Come posso gestire i PDF crittografati?**  
+Utilizzare il `Document` classe per sbloccare il PDF prima di accedere ai campi del modulo.
+
+**Cosa succede se ho bisogno di esportare i dati in formati diversi da FDF?**  
+Aspose.PDF supporta vari formati di output; consultare la documentazione per alternative come XFA o XML.
 
 ## Risorse
 

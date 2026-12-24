@@ -186,16 +186,21 @@ W tym samouczku zbadaliśmy, jak tworzyć i dostosowywać tabele w plikach PDF p
 Dlaczego by nie spróbować? Ulepsz swoje pliki PDF już dziś dzięki dostosowanym tabelom przy użyciu Aspose.PDF dla Java!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF for Java?**
-   - Jest to biblioteka służąca do tworzenia, modyfikowania i manipulowania plikami PDF w aplikacjach Java.
-2. **Jak dodać wiele kolumn do tabeli w pliku PDF?**
-   - Zdefiniuj żądane szerokości jako tablicę ciągów i użyj `setColumnWidths()` metodę na obiekcie Table.
-3. **Czy mogę dostosować grubość obramowania tabeli w Aspose.PDF dla Java?**
-   - Tak, możesz dostosować grubość obramowania za pomocą `BorderInfo` klasę przy ustalaniu granic.
-4. **A co jeśli mój dokument zawiera wiele tabel? Czy wydajność będzie stanowiła problem?**
-   - Wydajność można zoptymalizować, stosując najlepsze praktyki, takie jak efektywne zarządzanie pamięcią i wykorzystanie strumienia.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z Aspose.PDF dla Java?**
-   - Skorzystaj z forum społeczności lub skontaktuj się z pomocą techniczną Aspose za pośrednictwem oficjalnych kanałów.
+
+**Do czego służy Aspose.PDF for Java?**  
+Jest to biblioteka służąca do tworzenia, modyfikowania i manipulowania plikami PDF w aplikacjach Java.
+
+**Jak dodać wiele kolumn do tabeli w pliku PDF?**  
+Zdefiniuj żądane szerokości jako tablicę ciągów i użyj `setColumnWidths()` metodę na obiekcie Table.
+
+**Czy mogę dostosować grubość obramowania tabeli w Aspose.PDF dla Java?**  
+Tak, możesz dostosować grubość obramowania za pomocą `BorderInfo` klasę przy ustalaniu granic.
+
+**A co jeśli mój dokument zawiera wiele tabel? Czy wydajność będzie stanowiła problem?**  
+Wydajność można zoptymalizować, stosując najlepsze praktyki, takie jak efektywne zarządzanie pamięcią i wykorzystanie strumienia.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z Aspose.PDF dla Java?**  
+Skorzystaj z forum społeczności lub skontaktuj się z pomocą techniczną Aspose za pośrednictwem oficjalnych kanałów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)

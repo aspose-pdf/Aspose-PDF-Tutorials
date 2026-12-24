@@ -167,20 +167,20 @@ You have now learned how to convert PDF pages into images using Aspose.PDF for .
 
 ## FAQ Section (H2)
 
-1. **Can I convert PDF pages to other image formats using Aspose.PDF?**
-   - Yes, you can also convert PDF pages to PNG or TIFF by changing the `JpegDevice` class to the respective device class.
+**Can I convert PDF pages to other image formats using Aspose.PDF?**  
+Yes, you can also convert PDF pages to PNG or TIFF by changing the `JpegDevice` class to the respective device class.
 
-2. **How do I handle errors during conversion?**
-   - Implement try-catch blocks around your code to catch and handle exceptions effectively.
+**How do I handle errors during conversion?**  
+Implement try-catch blocks around your code to catch and handle exceptions effectively.
 
-3. **Is Aspose.PDF free for commercial use?**
-   - A trial version is available, but for commercial use, you need to purchase a license.
+**Is Aspose.PDF free for commercial use?**  
+A trial version is available, but for commercial use, you need to purchase a license.
 
-4. **Can I adjust the image quality and resolution dynamically?**
-   - Yes, the parameters are adjustable based on your specific needs in terms of quality and resolution.
+**Can I adjust the image quality and resolution dynamically?**  
+Yes, the parameters are adjustable based on your specific needs in terms of quality and resolution.
 
-5. **What are some best practices for memory management with large PDFs?**
-   - Use streams efficiently and consider processing documents in parts if they're exceptionally large to manage memory usage.
+**What are some best practices for memory management with large PDFs?**  
+Use streams efficiently and consider processing documents in parts if they're exceptionally large to manage memory usage.
 
 ## Resources
 

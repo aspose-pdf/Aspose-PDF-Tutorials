@@ -139,16 +139,21 @@ Siguiendo este tutorial, aprendiste a incrustar fuentes personalizadas en archiv
 Para seguir explorando las capacidades de Aspose.PDF, considere explorar otras funciones como la gestión de formularios o las firmas digitales. ¡Empiece a implementar estas técnicas hoy mismo para optimizar sus flujos de trabajo de procesamiento de documentos!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo incrustar varias fuentes personalizadas en un PDF?**
-   - Sí, puedes incorporar varias fuentes personalizadas configurando varias `TextState` objetos con diferentes fuentes.
-2. **¿Qué pasa si mi fuente incrustada no se muestra correctamente en otra máquina?**
-   - Asegúrese de que la fuente tenga la licencia adecuada para su incrustación y que se incluyan todos los caracteres necesarios.
-3. **¿Cómo manejo la licencia para el uso comercial de Aspose.PDF?**
-   - Comprar una licencia de [El sitio web de Aspose](https://purchase.aspose.com/buy) para eliminar las limitaciones de prueba.
-4. **¿Es posible automatizar este proceso en una operación por lotes?**
-   - Sí, puedes escribir scripts para generar múltiples archivos PDF con fuentes integradas mediante programación.
-5. **¿Cuáles son algunas alternativas a Aspose.PDF para incrustar fuentes personalizadas?**
-   - Otras bibliotecas como iText o Apache PDFBox también ofrecen capacidades de incrustación de fuentes.
+
+**¿Puedo incrustar varias fuentes personalizadas en un PDF?**  
+Sí, puedes incorporar varias fuentes personalizadas configurando varias `TextState` objetos con diferentes fuentes.
+
+**¿Qué pasa si mi fuente incrustada no se muestra correctamente en otra máquina?**  
+Asegúrese de que la fuente tenga la licencia adecuada para su incrustación y que se incluyan todos los caracteres necesarios.
+
+**¿Cómo manejo la licencia para el uso comercial de Aspose.PDF?**  
+Comprar una licencia de [El sitio web de Aspose](https://purchase.aspose.com/buy) para eliminar las limitaciones de prueba.
+
+**¿Es posible automatizar este proceso en una operación por lotes?**  
+Sí, puedes escribir scripts para generar múltiples archivos PDF con fuentes integradas mediante programación.
+
+**¿Cuáles son algunas alternativas a Aspose.PDF para incrustar fuentes personalizadas?**  
+Otras bibliotecas como iText o Apache PDFBox también ofrecen capacidades de incrustación de fuentes.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

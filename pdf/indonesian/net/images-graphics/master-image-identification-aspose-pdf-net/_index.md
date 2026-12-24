@@ -137,16 +137,20 @@ Tutorial ini memandu Anda untuk mengidentifikasi jenis gambar dalam PDF secara e
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   - Optimalkan penggunaan memori dengan memproses dokumen dalam potongan-potongan dan membuang objek saat tidak lagi diperlukan.
-2. **Bisakah Aspose.PDF digunakan untuk aplikasi .NET Framework dan .NET Core?**
-   - Ya, Aspose.PDF mendukung kedua platform, memberikan fleksibilitas di berbagai lingkungan.
-3. **Apa saja jenis gambar umum yang diidentifikasi oleh Aspose.PDF?**
-   - Skala abu-abu dan RGB umumnya ditangani, tetapi ruang warna lain dapat diperiksa dengan konfigurasi tambahan.
-4. **Bagaimana cara memecahkan masalah saat mengekstrak gambar?**
-   - Pastikan berkas PDF Anda tidak rusak dan semua izin yang diperlukan untuk membaca berkas telah tersedia.
-5. **Apakah ada cara untuk memproses gambar setelah identifikasi?**
-   - Ya, gambar yang diidentifikasi dapat dimanipulasi menggunakan kemampuan pemrosesan gambar Aspose.PDF atau diintegrasikan dengan pustaka penanganan gambar lainnya.
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Optimalkan penggunaan memori dengan memproses dokumen dalam potongan-potongan dan membuang objek saat tidak lagi diperlukan.
+
+**Bisakah Aspose.PDF digunakan untuk aplikasi .NET Framework dan .NET Core?**  
+Ya, Aspose.PDF mendukung kedua platform, memberikan fleksibilitas di berbagai lingkungan.
+
+**Apa saja jenis gambar umum yang diidentifikasi oleh Aspose.PDF?**  
+Skala abu-abu dan RGB umumnya ditangani, tetapi ruang warna lain dapat diperiksa dengan konfigurasi tambahan.
+
+**Bagaimana cara memecahkan masalah saat mengekstrak gambar?**  
+Pastikan berkas PDF Anda tidak rusak dan semua izin yang diperlukan untuk membaca berkas telah tersedia.
+
+**Apakah ada cara untuk memproses gambar setelah identifikasi?**  
+Ya, gambar yang diidentifikasi dapat dimanipulasi menggunakan kemampuan pemrosesan gambar Aspose.PDF atau diintegrasikan dengan pustaka penanganan gambar lainnya.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

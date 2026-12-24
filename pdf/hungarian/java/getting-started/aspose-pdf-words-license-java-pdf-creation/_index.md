@@ -151,20 +151,25 @@ Használd ki ezeket az eszközöket Java-alkalmazásaid fejlesztéséhez még ma
 
 ## GYIK szekció (H2)
 
-1. **K:** Hogyan oldhatom meg a licencproblémákat?
-   - **V:** Biztosítsa a `.lic` a fájlra helyesen hivatkozik, és az alkalmazás helyesen hozzáfér.
+****  
+Hogyan oldhatom meg a licencproblémákat?
+- **V:** Biztosítsa a `.lic` a fájlra helyesen hivatkozik, és az alkalmazás helyesen hozzáfér.
 
-2. **K:** Használhatom az Aspose.PDF-et kereskedelmi projektekhez?
-   - **V:** Igen, de kereskedelmi célú felhasználáshoz érvényes licencet kell vásárolnia.
+****  
+Használhatom az Aspose.PDF-et kereskedelmi projektekhez?
+- **V:** Igen, de kereskedelmi célú felhasználáshoz érvényes licencet kell vásárolnia.
 
-3. **K:** Milyen rendszerkövetelmények vannak az Aspose könyvtárak futtatásához?
-   - **V:** Kompatibilis JDK verzió és elegendő memóriafoglalás a Java környezetben.
+****  
+Milyen rendszerkövetelmények vannak az Aspose könyvtárak futtatásához?
+- **V:** Kompatibilis JDK verzió és elegendő memóriafoglalás a Java környezetben.
 
-4. **K:** Hogyan optimalizálhatom a teljesítményt nagy PDF-ek létrehozásakor?
-   - **V:** Használja az Aspose.PDF erőforrás-hatékony módszereit és kezelje a Java halombeállításait.
+****  
+Hogyan optimalizálhatom a teljesítményt nagy PDF-ek létrehozásakor?
+- **V:** Használja az Aspose.PDF erőforrás-hatékony módszereit és kezelje a Java halombeállításait.
 
-5. **K:** Hol találok haladóbb oktatóanyagokat az Aspose funkcióiról?
-   - **V:** Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) részletes útmutatókért.
+****  
+Hol találok haladóbb oktatóanyagokat az Aspose funkcióiról?
+- **V:** Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) részletes útmutatókért.
 
 ## Erőforrás
 

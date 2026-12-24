@@ -127,16 +127,21 @@ Bu eğitimde, Aspose.PDF'lerin nasıl kurulacağını ve kullanılacağını ele
 Bu bilgiyi alın ve PDF iş akışlarınızı bugün dönüştürmeye başlayın!
 
 ## SSS Bölümü
-1. **N-up sayfa düzeni nedir?**
-   - N-up sayfa düzeni, bir belgenin birden fazla sayfasının satır ve sütunlar belirtilerek tek bir sayfa halinde birleştirilmesi ve böylece alan kullanımının optimize edilmesi anlamına gelir.
-2. **Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
-   - Toplu işlem gibi hafızayı verimli kullanan yöntemleri kullanın ve nesnelerin uygun şekilde bertaraf edilmesini sağlayın.
-3. **MakeNUp sayfa boyutunu otomatik olarak ayarlayabilir mi?**
-   - Evet, varsayılan ayarların ötesinde çıktı sayfası boyutunu özelleştirmek için ek parametrelere izin verir.
-4. **Aspose.PDF'nin ücretsiz deneme sürümü nedir?**
-   - Değerlendirme amaçlı geçici lisans aşağıdaki adresten alınabilir: [Aspose'un indirme bölümü](https://releases.aspose.com/pdf/net/).
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Aspose topluluk forumu kapsamlı kaynaklar ve destek seçenekleri sunar [destek sayfası](https://forum.aspose.com/c/pdf/10).
+
+**N-up sayfa düzeni nedir?**  
+N-up sayfa düzeni, bir belgenin birden fazla sayfasının satır ve sütunlar belirtilerek tek bir sayfa halinde birleştirilmesi ve böylece alan kullanımının optimize edilmesi anlamına gelir.
+
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
+Toplu işlem gibi hafızayı verimli kullanan yöntemleri kullanın ve nesnelerin uygun şekilde bertaraf edilmesini sağlayın.
+
+**MakeNUp sayfa boyutunu otomatik olarak ayarlayabilir mi?**  
+Evet, varsayılan ayarların ötesinde çıktı sayfası boyutunu özelleştirmek için ek parametrelere izin verir.
+
+**Aspose.PDF'nin ücretsiz deneme sürümü nedir?**  
+Değerlendirme amaçlı geçici lisans aşağıdaki adresten alınabilir: [Aspose'un indirme bölümü](https://releases.aspose.com/pdf/net/).
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Aspose topluluk forumu kapsamlı kaynaklar ve destek seçenekleri sunar [destek sayfası](https://forum.aspose.com/c/pdf/10).
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları ve API referanslarını keşfedin [Aspose.PDF dokümantasyon sayfası](https://reference.aspose.com/pdf/net/).

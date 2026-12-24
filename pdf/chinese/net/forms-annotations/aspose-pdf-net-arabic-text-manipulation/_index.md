@@ -148,20 +148,21 @@ pdfDocument.Save(outputDir);
 准备好将这些技能付诸实践了吗？立即实施此解决方案，体验自动化 PDF 操作的强大功能！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for .NET？**
-   - 用于在 .NET 应用程序中创建、编辑和转换 PDF 文件的强大库。
 
-2. **如何处理 PDF 中的阿拉伯语文本等特殊字符？**
-   - 确保您的应用程序使用 Unicode 来支持各种文字，包括阿拉伯语。
+**什么是 Aspose.PDF for .NET？**  
+用于在 .NET 应用程序中创建、编辑和转换 PDF 文件的强大库。
 
-3. **Aspose.PDF 可以修改 PDF 文档中的图像吗？**
-   - 是的，它提供了与表单字段一起处理图像的方法。
+**如何处理 PDF 中的阿拉伯语文本等特殊字符？**  
+确保您的应用程序使用 Unicode 来支持各种文字，包括阿拉伯语。
 
-4. **是否可以使用 Aspose.PDF 合并多个 PDF？**
-   - 当然，Aspose.PDF 提供了高效的工具来无缝合并文档。
+**Aspose.PDF 可以修改 PDF 文档中的图像吗？**  
+是的，它提供了与表单字段一起处理图像的方法。
 
-5. **Aspose.PDF 支持哪些平台？**
-   - 它支持 Windows、Linux 和 macOS 环境中的 .NET Framework 和 .NET Core 应用程序。
+**是否可以使用 Aspose.PDF 合并多个 PDF？**  
+当然，Aspose.PDF 提供了高效的工具来无缝合并文档。
+
+**Aspose.PDF 支持哪些平台？**  
+它支持 Windows、Linux 和 macOS 环境中的 .NET Framework 和 .NET Core 应用程序。
 
 ## 资源
 - **文档**： [Aspose.PDF .NET文档](https://reference.aspose.com/pdf/net/)

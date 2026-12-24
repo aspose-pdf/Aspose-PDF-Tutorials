@@ -132,20 +132,20 @@ Experimente mais recursos oferecidos pelo Aspose.PDF para melhorar suas capacida
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com substituições de fontes no processamento em lote?**
-   - Use um loop para processar vários documentos, aplicando a mesma lógica de manipulador de eventos para cada arquivo.
+**Como lidar com substituições de fontes no processamento em lote?**  
+Use um loop para processar vários documentos, aplicando a mesma lógica de manipulador de eventos para cada arquivo.
 
-2. **Posso personalizar quais fontes serão substituídas?**
-   - Sim, implemente verificações adicionais no seu manipulador de eventos para especificar critérios de substituição.
+**Posso personalizar quais fontes serão substituídas?**  
+Sim, implemente verificações adicionais no seu manipulador de eventos para especificar critérios de substituição.
 
-3. **O que devo fazer se a substituição de fonte não estiver funcionando como esperado?**
-   - Certifique-se de que o Aspose.PDF esteja instalado e referenciado corretamente no seu projeto.
+**O que devo fazer se a substituição de fonte não estiver funcionando como esperado?**  
+Certifique-se de que o Aspose.PDF esteja instalado e referenciado corretamente no seu projeto.
 
-4. **Como a substituição de fontes afeta a aparência do documento?**
-   - Fontes substituídas podem alterar levemente o layout visual, então escolha-as com cuidado.
+**Como a substituição de fontes afeta a aparência do documento?**  
+Fontes substituídas podem alterar levemente o layout visual, então escolha-as com cuidado.
 
-5. **Existe uma maneira de reverter substituições uma vez aplicadas?**
-   - As substituições de fontes são irreversíveis no Aspose.PDF; planeje adequadamente e registre as alterações para referência.
+**Existe uma maneira de reverter substituições uma vez aplicadas?**  
+As substituições de fontes são irreversíveis no Aspose.PDF; planeje adequadamente e registre as alterações para referência.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -148,20 +148,20 @@ Aby lepiej poznać możliwości programu Aspose.PDF, zapoznaj się z jego obszer
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka umożliwiająca zaawansowaną obróbkę plików PDF w aplikacjach .NET.
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka umożliwiająca zaawansowaną obróbkę plików PDF w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.PDF na Linuksie?**
-   - Tak, Aspose.PDF obsługuje platformę .NET Core, dzięki czemu jest kompatybilny ze środowiskami Linux.
+**Czy mogę używać Aspose.PDF na Linuksie?**  
+Tak, Aspose.PDF obsługuje platformę .NET Core, dzięki czemu jest kompatybilny ze środowiskami Linux.
 
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Wykorzystuj metody oszczędzania pamięci i przetwarzania wsadowego, aby skutecznie zarządzać wykorzystaniem zasobów.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Wykorzystuj metody oszczędzania pamięci i przetwarzania wsadowego, aby skutecznie zarządzać wykorzystaniem zasobów.
 
-4. **Czy istnieje możliwość wyodrębniania znaczków wielostronicowych?**
-   - Tak, powtórz każdą stronę, używając `GetStamps` aby wyodrębnić znaczki z wielu stron.
+**Czy istnieje możliwość wyodrębniania znaczków wielostronicowych?**  
+Tak, powtórz każdą stronę, używając `GetStamps` aby wyodrębnić znaczki z wielu stron.
 
-5. **jakich formatach można zapisać wyodrębnione obrazy?**
-   - Aspose.PDF obsługuje różne formaty obrazów, takie jak JPEG, PNG i BMP.
+**jakich formatach można zapisać wyodrębnione obrazy?**  
+Aspose.PDF obsługuje różne formaty obrazów, takie jak JPEG, PNG i BMP.
 
 ## Zasoby
 

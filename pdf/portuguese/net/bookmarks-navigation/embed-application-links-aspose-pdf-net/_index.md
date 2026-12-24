@@ -135,16 +135,20 @@ Para obter orientação ou assistência mais detalhada, visite [Fórum de Suport
 
 ## Seção de perguntas frequentes
 
-1. **Posso incorporar links de aplicativos em PDFs sem usar C#?**
-   - Sim, o Aspose.PDF também está disponível para Java e Python.
-2. **Quais são as limitações da incorporação de links de aplicativos com o Aspose.PDF?**
-   - Certifique-se de que os arquivos ou aplicativos de destino estejam acessíveis onde o PDF será usado.
-3. **Como solucionar problemas de links não funcionais?**
-   - Verifique os caminhos dos arquivos, a acessibilidade e certifique-se de que as coordenadas do retângulo correspondam às áreas visíveis da página.
-4. **É possível criar links que abram URLs em vez de arquivos locais?**
-   - Sim, use métodos como `CreateWebLink` para páginas da web.
-5. **Posso personalizar a aparência dos links de aplicativos em PDFs?**
-   - Personalize modificando as propriedades do retângulo ou usando anotações.
+**Posso incorporar links de aplicativos em PDFs sem usar C#?**  
+Sim, o Aspose.PDF também está disponível para Java e Python.
+
+**Quais são as limitações da incorporação de links de aplicativos com o Aspose.PDF?**  
+Certifique-se de que os arquivos ou aplicativos de destino estejam acessíveis onde o PDF será usado.
+
+**Como solucionar problemas de links não funcionais?**  
+Verifique os caminhos dos arquivos, a acessibilidade e certifique-se de que as coordenadas do retângulo correspondam às áreas visíveis da página.
+
+**É possível criar links que abram URLs em vez de arquivos locais?**  
+Sim, use métodos como `CreateWebLink` para páginas da web.
+
+**Posso personalizar a aparência dos links de aplicativos em PDFs?**  
+Personalize modificando as propriedades do retângulo ou usando anotações.
 
 ## Recursos
 - **Documentação**: Explore guias e referências de API em [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/).

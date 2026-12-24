@@ -130,16 +130,21 @@ Sie beherrschen die Grundlagen der Textextraktion aus PDF-Dokumenten mit Aspose.
 Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren. Bei Fragen können Sie sich gerne über die Support-Foren an uns wenden.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit der Extraktion mehrseitigen PDF-Textes um?**
-   - Verwenden `ExtractText()` Methode bei Bedarf iterativ für jede Seite oder überlassen Sie die interne Verwaltung Aspose.PDF, wie im Beispiel gezeigt.
-2. **Kann ich Text aus passwortgeschützten PDFs extrahieren?**
-   - Ja, legen Sie Kennwörter mit den von Aspose.PDF bereitgestellten Methoden fest, um Text aus geschützten Dateien zu entschlüsseln und zu extrahieren.
-3. **Welche Alternativen gibt es zu Aspose.PDF für die Textextraktion?**
-   - Bibliotheken wie iTextSharp oder PdfFocus bieten Möglichkeiten zur PDF-Bearbeitung, aber Aspose.PDF ist für seine Robustheit und Unterstützung bekannt.
-4. **Wie verbessere ich die Leistung meiner Anwendung mit Aspose.PDF?**
-   - Optimieren Sie, indem Sie den Speicher effektiv verwalten und gegebenenfalls die asynchrone Verarbeitung berücksichtigen.
-5. **Gibt es eine kostenlose Version von Aspose.PDF?**
-   - Es ist eine begrenzte 30-Tage-Testversion sowie eine temporäre Lizenzoption zur erweiterten Evaluierung verfügbar.
+
+**Wie gehe ich mit der Extraktion mehrseitigen PDF-Textes um?**  
+Verwenden `ExtractText()` Methode bei Bedarf iterativ für jede Seite oder überlassen Sie die interne Verwaltung Aspose.PDF, wie im Beispiel gezeigt.
+
+**Kann ich Text aus passwortgeschützten PDFs extrahieren?**  
+Ja, legen Sie Kennwörter mit den von Aspose.PDF bereitgestellten Methoden fest, um Text aus geschützten Dateien zu entschlüsseln und zu extrahieren.
+
+**Welche Alternativen gibt es zu Aspose.PDF für die Textextraktion?**  
+Bibliotheken wie iTextSharp oder PdfFocus bieten Möglichkeiten zur PDF-Bearbeitung, aber Aspose.PDF ist für seine Robustheit und Unterstützung bekannt.
+
+**Wie verbessere ich die Leistung meiner Anwendung mit Aspose.PDF?**  
+Optimieren Sie, indem Sie den Speicher effektiv verwalten und gegebenenfalls die asynchrone Verarbeitung berücksichtigen.
+
+**Gibt es eine kostenlose Version von Aspose.PDF?**  
+Es ist eine begrenzte 30-Tage-Testversion sowie eine temporäre Lizenzoption zur erweiterten Evaluierung verfügbar.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

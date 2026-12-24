@@ -143,20 +143,21 @@ Udało Ci się nauczyć, jak przyciąć obszar strony PDF i przekonwertować go 
 **Wezwanie do działania:** Spróbuj zastosować te techniki w swoich projektach, aby usprawnić procesy zarządzania dokumentacją!
 
 ## Sekcja FAQ
-1. **Jakie są korzyści ze stosowania Aspose.PDF dla .NET?**
-   - Zapewnia rozbudowane możliwości edycji plików PDF, w tym konwersję, edycję i renderowanie.
 
-2. **Jak mogę wydajnie obsługiwać większe dokumenty za pomocą Aspose.PDF?**
-   - Rozważ przetwarzanie w partiach lub blokach, aby efektywnie zarządzać wykorzystaniem pamięci.
+**Jakie są korzyści ze stosowania Aspose.PDF dla .NET?**  
+Zapewnia rozbudowane możliwości edycji plików PDF, w tym konwersję, edycję i renderowanie.
 
-3. **Czy mogę zmienić rozdzielczość obrazów wygenerowanych z pliku PDF?**
-   - Tak, użyj `Resolution` class, aby określić żądane ustawienia jakości obrazu.
+**Jak mogę wydajnie obsługiwać większe dokumenty za pomocą Aspose.PDF?**  
+Rozważ przetwarzanie w partiach lub blokach, aby efektywnie zarządzać wykorzystaniem pamięci.
 
-4. **Jakie są najlepsze praktyki zarządzania licencjami w Aspose.PDF?**
-   - Skonfiguruj i zweryfikuj swoją licencję na początku ścieżki wykonywania aplikacji.
+**Czy mogę zmienić rozdzielczość obrazów wygenerowanych z pliku PDF?**  
+Tak, użyj `Resolution` class, aby określić żądane ustawienia jakości obrazu.
 
-5. **Jak rozwiązywać problemy występujące podczas konwersji plików PDF na obrazy?**
-   - Sprawdź dzienniki błędów, upewnij się, że ścieżki plików są prawidłowe i zweryfikuj, czy wszystkie zasoby są odpowiednio zarządzane (np. czy strumienie są zamknięte).
+**Jakie są najlepsze praktyki zarządzania licencjami w Aspose.PDF?**  
+Skonfiguruj i zweryfikuj swoją licencję na początku ścieżki wykonywania aplikacji.
+
+**Jak rozwiązywać problemy występujące podczas konwersji plików PDF na obrazy?**  
+Sprawdź dzienniki błędów, upewnij się, że ścieżki plików są prawidłowe i zweryfikuj, czy wszystkie zasoby są odpowiednio zarządzane (np. czy strumienie są zamknięte).
 
 ## Zasoby
 W celu dalszych poszukiwań i uzyskania wsparcia:

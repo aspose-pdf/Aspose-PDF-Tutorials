@@ -166,20 +166,20 @@ Volgende stappen? Probeer deze technieken toe te passen op uw projecten of ontde
 
 ## FAQ-sectie
 
-1. **Hoe vraag ik een tijdelijke vergunning aan?**
-   - Download het van [De website van Aspose](https://purchase.aspose.com/temporary-license/) en neem het op in je code met behulp van `License.setLicense("path-to-license");`.
+**Hoe vraag ik een tijdelijke vergunning aan?**  
+Download het van [De website van Aspose](https://purchase.aspose.com/temporary-license/) en neem het op in je code met behulp van `License.setLicense("path-to-license");`.
 
-2. **Kan Aspose.PDF versleutelde PDF's verwerken?**
-   - Ja, met de juiste decoderingssleutel of het juiste wachtwoord.
+**Kan Aspose.PDF versleutelde PDF's verwerken?**  
+Ja, met de juiste decoderingssleutel of het juiste wachtwoord.
 
-3. **Wat moet ik doen als ik prestatieproblemen ervaar?**
-   - Optimaliseer rechthoekgroottes en verwerk documenten pagina voor pagina om de geheugenbelasting te verminderen.
+**Wat moet ik doen als ik prestatieproblemen ervaar?**  
+Optimaliseer rechthoekgroottes en verwerk documenten pagina voor pagina om de geheugenbelasting te verminderen.
 
-4. **Is het mogelijk om tekst op meerdere pagina's te vervangen?**
-   - U kunt door elke pagina bladeren met behulp van `doc.getPages().size()` en dezelfde logica toepassen.
+**Is het mogelijk om tekst op meerdere pagina's te vervangen?**  
+U kunt door elke pagina bladeren met behulp van `doc.getPages().size()` en dezelfde logica toepassen.
 
-5. **Hoe zorg ik voor nauwkeurige rechthoekige coördinaten?**
-   - Gebruik PDF-viewers die coördinatenrasters weergeven of Aspose.PDF-hulpmiddelen voor nauwkeurige metingen.
+**Hoe zorg ik voor nauwkeurige rechthoekige coördinaten?**  
+Gebruik PDF-viewers die coördinatenrasters weergeven of Aspose.PDF-hulpmiddelen voor nauwkeurige metingen.
 
 ## Bronnen
 

@@ -132,20 +132,20 @@ Experimenteer met meer functies van Aspose.PDF om uw PDF-verwerkingsmogelijkhede
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met lettertypevervangingen bij batchverwerking?**
-   - Gebruik een lus om meerdere documenten te verwerken, waarbij u voor elk bestand dezelfde gebeurtenis-handlerlogica toepast.
+**Hoe ga ik om met lettertypevervangingen bij batchverwerking?**  
+Gebruik een lus om meerdere documenten te verwerken, waarbij u voor elk bestand dezelfde gebeurtenis-handlerlogica toepast.
 
-2. **Kan ik aanpassen welke lettertypen worden vervangen?**
-   - Ja, u kunt extra controles in uw gebeurtenis-handler implementeren om vervangingscriteria te specificeren.
+**Kan ik aanpassen welke lettertypen worden vervangen?**  
+Ja, u kunt extra controles in uw gebeurtenis-handler implementeren om vervangingscriteria te specificeren.
 
-3. **Wat moet ik doen als het vervangen van lettertypen niet werkt zoals verwacht?**
-   - Zorg ervoor dat Aspose.PDF correct is geïnstalleerd en dat er naar wordt verwezen in uw project.
+**Wat moet ik doen als het vervangen van lettertypen niet werkt zoals verwacht?**  
+Zorg ervoor dat Aspose.PDF correct is geïnstalleerd en dat er naar wordt verwezen in uw project.
 
-4. **Hoe beïnvloedt lettertypevervanging het uiterlijk van een document?**
-   - Vervangende lettertypen kunnen de visuele lay-out enigszins veranderen, dus kies vervangende lettertypen zorgvuldig.
+**Hoe beïnvloedt lettertypevervanging het uiterlijk van een document?**  
+Vervangende lettertypen kunnen de visuele lay-out enigszins veranderen, dus kies vervangende lettertypen zorgvuldig.
 
-5. **Is er een manier om toegepaste vervangingen ongedaan te maken?**
-   - Lettertypevervangingen zijn onomkeerbaar in Aspose.PDF. Houd hier rekening mee bij het maken van uw planning en registreer de wijzigingen ter referentie.
+**Is er een manier om toegepaste vervangingen ongedaan te maken?**  
+Lettertypevervangingen zijn onomkeerbaar in Aspose.PDF. Houd hier rekening mee bij het maken van uw planning en registreer de wijzigingen ter referentie.
 
 ## Bronnen
 - **Documentatie:** [Aspose PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

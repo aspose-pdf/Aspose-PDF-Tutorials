@@ -120,16 +120,21 @@ Das Extrahieren von Schriftarten aus PDFs mit Aspose.PDF für .NET ist eine leis
 **Handlungsaufforderung**: Versuchen Sie, die Schriftartextraktion in Ihrem nächsten Projekt zu implementieren und erleben Sie die damit verbundene Leichtigkeit und Effizienz!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF?**
-   - Eine vielseitige Bibliothek zur PDF-Bearbeitung in .NET-Anwendungen, die eine breite Palette an Funktionen bietet, einschließlich der Schriftartextraktion.
-2. **Wie gehe ich mit Fehlern bei der Schriftartextraktion um?**
-   - Stellen Sie sicher, dass Ihr Dokumentpfad korrekt ist, und prüfen Sie, ob Ausnahmen vom `Document` Konstruktor oder Methoden.
-3. **Kann ich Schriftarten aus verschlüsselten PDFs extrahieren?**
-   - Ja, aber Sie müssen das Dokument zuerst mit den Entschlüsselungsfunktionen von Aspose.PDF entschlüsseln.
-4. **Ist es möglich, nur mit eingebetteten Schriftarten zu arbeiten?**
-   - Während sich dieses Tutorial auf das Extrahieren aller Schriftarten konzentriert, ermöglicht Aspose.PDF durch zusätzliche Konfigurationen das Filtern nach bestimmten Schriftarten.
-5. **Wie integriere ich Aspose.PDF mit anderen Systemen?**
-   - Erkunden Sie die APIs von Aspose.PDF und ziehen Sie die Verwendung der Konnektoren oder der REST-API für die Integration mit Cloud-Diensten in Betracht.
+
+**Was ist Aspose.PDF?**  
+Eine vielseitige Bibliothek zur PDF-Bearbeitung in .NET-Anwendungen, die eine breite Palette an Funktionen bietet, einschließlich der Schriftartextraktion.
+
+**Wie gehe ich mit Fehlern bei der Schriftartextraktion um?**  
+Stellen Sie sicher, dass Ihr Dokumentpfad korrekt ist, und prüfen Sie, ob Ausnahmen vom `Document` Konstruktor oder Methoden.
+
+**Kann ich Schriftarten aus verschlüsselten PDFs extrahieren?**  
+Ja, aber Sie müssen das Dokument zuerst mit den Entschlüsselungsfunktionen von Aspose.PDF entschlüsseln.
+
+**Ist es möglich, nur mit eingebetteten Schriftarten zu arbeiten?**  
+Während sich dieses Tutorial auf das Extrahieren aller Schriftarten konzentriert, ermöglicht Aspose.PDF durch zusätzliche Konfigurationen das Filtern nach bestimmten Schriftarten.
+
+**Wie integriere ich Aspose.PDF mit anderen Systemen?**  
+Erkunden Sie die APIs von Aspose.PDF und ziehen Sie die Verwendung der Konnektoren oder der REST-API für die Integration mit Cloud-Diensten in Betracht.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -170,20 +170,20 @@ Explore other features offered by Aspose.PDF .NET, such as text annotations or f
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF for .NET?**
-   - You can use the .NET CLI, Package Manager Console, or NuGet Package Manager UI to add Aspose.PDF to your project.
+**How do I install Aspose.PDF for .NET?**  
+You can use the .NET CLI, Package Manager Console, or NuGet Package Manager UI to add Aspose.PDF to your project.
 
-2. **Can I change the measurement unit in the annotation?**
-   - Yes, modify the `UnitLabel` property of the `Measure.NumberFormat` object to set different units like inches (`"in"`), centimeters (`"cm"`), etc.
+**Can I change the measurement unit in the annotation?**  
+Yes, modify the `UnitLabel` property of the `Measure.NumberFormat` object to set different units like inches (`"in"`), centimeters (`"cm"`), etc.
 
-3. **What if my document doesn't load correctly?**
-   - Verify your file path and ensure that Aspose.PDF is properly installed in your project.
+**What if my document doesn't load correctly?**  
+Verify your file path and ensure that Aspose.PDF is properly installed in your project.
 
-4. **How do I customize the line style of annotations?**
-   - Use properties like `StartingStyle` and `EndingStyle` to adjust how lines appear at their endpoints.
+**How do I customize the line style of annotations?**  
+Use properties like `StartingStyle` and `EndingStyle` to adjust how lines appear at their endpoints.
 
-5. **Is there a way to preview changes before saving the PDF?**
-   - Aspose.PDF doesn't have a built-in preview feature, but you can save intermediate versions for testing purposes.
+**Is there a way to preview changes before saving the PDF?**  
+Aspose.PDF doesn't have a built-in preview feature, but you can save intermediate versions for testing purposes.
 
 ## Resources
 

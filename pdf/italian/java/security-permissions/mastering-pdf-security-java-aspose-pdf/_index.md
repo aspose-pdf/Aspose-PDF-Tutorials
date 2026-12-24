@@ -183,20 +183,20 @@ Prova a implementare i privilegi sui documenti nel tuo prossimo progetto usando 
 
 ### Domande frequenti
 
-1. **Che cos'è DocumentPrivilege?**
-   - È una classe di Aspose.PDF che consente di definire quali azioni sono consentite su un documento PDF.
+**Che cos'è DocumentPrivilege?**  
+È una classe di Aspose.PDF che consente di definire quali azioni sono consentite su un documento PDF.
 
-2. **Posso consentire a specifici utenti di accedere a determinate parti di un PDF?**
-   - Sì, impostando i privilegi appropriati e utilizzando le funzioni di protezione tramite password.
+**Posso consentire a specifici utenti di accedere a determinate parti di un PDF?**  
+Sì, impostando i privilegi appropriati e utilizzando le funzioni di protezione tramite password.
 
-3. **Come gestisco gli errori durante l'applicazione dei privilegi?**
-   - Controllare le eccezioni durante la `bindPdf` O `setPrivilege` operazioni e assicurati che i percorsi dei file siano corretti.
+**Come gestisco gli errori durante l'applicazione dei privilegi?**  
+Controllare le eccezioni durante la `bindPdf` O `setPrivilege` operazioni e assicurati che i percorsi dei file siano corretti.
 
-4. **È possibile modificare le autorizzazioni dopo aver condiviso un documento?**
-   - Sì, ma inizialmente sarà necessario impostare le autorizzazioni appropriate oppure modificarle utilizzando le funzionalità di Aspose.PDF.
+**È possibile modificare le autorizzazioni dopo aver condiviso un documento?**  
+Sì, ma inizialmente sarà necessario impostare le autorizzazioni appropriate oppure modificarle utilizzando le funzionalità di Aspose.PDF.
 
-5. **In che modo l'impostazione dei privilegi influisce sulle dimensioni del PDF?**
-   - Le impostazioni dei privilegi non influiscono in modo significativo sulle dimensioni del file; modificano principalmente i metadati.
+**In che modo l'impostazione dei privilegi influisce sulle dimensioni del PDF?**  
+Le impostazioni dei privilegi non influiscono in modo significativo sulle dimensioni del file; modificano principalmente i metadati.
 
 ## Risorse
 

@@ -128,16 +128,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengekstrak informasi berharga d
 Siap untuk menerapkan pengetahuan ini? Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka lengkap untuk memanipulasi berkas PDF dalam aplikasi .NET, memungkinkan pembuatan, modifikasi, dan ekstraksi informasi dari PDF.
-2. **Bagaimana cara menangani PDF terenkripsi dengan Aspose.PDF?**
-   - Berikan kata sandi menggunakan `PdfFileInfo` konstruktor atau membuka dokumen dengan `Document` metode kelas yang mendukung parameter kata sandi.
-3. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Mulailah dengan uji coba gratis yang menyediakan akses penuh ke berbagai fitur, tetapi tanda air evaluasi akan muncul pada berkas keluaran.
-4. **Metadata PDF jenis apa yang dapat diekstraksi?**
-   - Ambil metadata dengan mudah seperti subjek, judul, kata kunci, pembuat, tanggal pembuatan, dan tanggal modifikasi.
-5. **Bagaimana cara memastikan kinerja optimal saat memproses PDF berukuran besar?**
-   - Manfaatkan teknik manajemen memori yang efisien seperti membuang objek dengan segera dan pertimbangkan pemrosesan dokumen paralel jika memungkinkan.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka lengkap untuk memanipulasi berkas PDF dalam aplikasi .NET, memungkinkan pembuatan, modifikasi, dan ekstraksi informasi dari PDF.
+
+**Bagaimana cara menangani PDF terenkripsi dengan Aspose.PDF?**  
+Berikan kata sandi menggunakan `PdfFileInfo` konstruktor atau membuka dokumen dengan `Document` metode kelas yang mendukung parameter kata sandi.
+
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Mulailah dengan uji coba gratis yang menyediakan akses penuh ke berbagai fitur, tetapi tanda air evaluasi akan muncul pada berkas keluaran.
+
+**Metadata PDF jenis apa yang dapat diekstraksi?**  
+Ambil metadata dengan mudah seperti subjek, judul, kata kunci, pembuat, tanggal pembuatan, dan tanggal modifikasi.
+
+**Bagaimana cara memastikan kinerja optimal saat memproses PDF berukuran besar?**  
+Manfaatkan teknik manajemen memori yang efisien seperti membuang objek dengan segera dan pertimbangkan pemrosesan dokumen paralel jika memungkinkan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

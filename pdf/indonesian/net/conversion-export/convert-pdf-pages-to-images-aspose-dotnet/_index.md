@@ -145,20 +145,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk menyelami lebih dalam fitur-f
 
 ## Bagian FAQ (H2)
 
-1. **Bisakah saya mengonversi beberapa halaman sekaligus?**
-   - Ya, ulangi melalui `pdfDocument.Pages` koleksi untuk memproses beberapa halaman.
-   
-2. **Bagaimana cara mengubah format keluaran?**
-   - Gunakan kelas perangkat yang berbeda seperti `JpegDevice`Bahasa Indonesia: `TiffDevice`, dll., untuk format lainnya.
+**Bisakah saya mengonversi beberapa halaman sekaligus?**  
+Ya, ulangi melalui `pdfDocument.Pages` koleksi untuk memproses beberapa halaman.
 
-3. **Bagaimana jika font default tidak tersedia di sistem saya?**
-   - Pastikan font yang ditentukan telah terpasang atau tertanam dalam aplikasi Anda.
+**Bagaimana cara mengubah format keluaran?**  
+Gunakan kelas perangkat yang berbeda seperti `JpegDevice`Bahasa Indonesia: `TiffDevice`, dll., untuk format lainnya.
 
-4. **Bagaimana cara meningkatkan kecepatan konversi?**
-   - Tingkatkan pengaturan resolusi secara bijaksana dan proses dokumen secara batch jika memungkinkan.
+**Bagaimana jika font default tidak tersedia di sistem saya?**  
+Pastikan font yang ditentukan telah terpasang atau tertanam dalam aplikasi Anda.
 
-5. **Apakah Aspose.PDF .NET gratis untuk digunakan?**
-   - Versi uji coba gratis tersedia, tetapi lisensi diperlukan untuk fungsionalitas penuh tanpa batasan.
+**Bagaimana cara meningkatkan kecepatan konversi?**  
+Tingkatkan pengaturan resolusi secara bijaksana dan proses dokumen secara batch jika memungkinkan.
+
+**Apakah Aspose.PDF .NET gratis untuk digunakan?**  
+Versi uji coba gratis tersedia, tetapi lisensi diperlukan untuk fungsionalitas penuh tanpa batasan.
 
 ## Sumber daya
 

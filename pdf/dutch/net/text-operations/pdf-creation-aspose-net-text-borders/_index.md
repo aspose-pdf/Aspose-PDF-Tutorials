@@ -148,20 +148,20 @@ Klaar om dieper te duiken? Probeer uw oplossingen te implementeren en verken de 
 
 ## FAQ-sectie
 
-1. **Hoe pas ik de tekstuitlijning in een PDF aan met Aspose.PDF?**
-   - Gebruik `TextState.HorizontalAlignment` Eigenschap om tekst links, gecentreerd of rechts uit te lijnen.
+**Hoe pas ik de tekstuitlijning in een PDF aan met Aspose.PDF?**  
+Gebruik `TextState.HorizontalAlignment` Eigenschap om tekst links, gecentreerd of rechts uit te lijnen.
 
-2. **Kan ik meerdere pagina's met verschillende inhoudstypen (bijvoorbeeld afbeeldingen en tabellen) aan hetzelfde document toevoegen?**
-   - Ja, gebruik methoden zoals `Page.Paragraphs.Add()` om verschillende inhoudstypen afzonderlijk aan elke pagina toe te voegen.
+**Kan ik meerdere pagina's met verschillende inhoudstypen (bijvoorbeeld afbeeldingen en tabellen) aan hetzelfde document toevoegen?**  
+Ja, gebruik methoden zoals `Page.Paragraphs.Add()` om verschillende inhoudstypen afzonderlijk aan elke pagina toe te voegen.
 
-3. **Is het mogelijk om met Aspose.PDF een PDF-bestand in een ander formaat dan PDF op te slaan?**
-   - Hoewel ze primair ontworpen zijn voor PDF-manipulatie, zijn er ook enkele conversiefuncties beschikbaar. Raadpleeg de documentatie voor meer informatie.
+**Is het mogelijk om met Aspose.PDF een PDF-bestand in een ander formaat dan PDF op te slaan?**  
+Hoewel ze primair ontworpen zijn voor PDF-manipulatie, zijn er ook enkele conversiefuncties beschikbaar. Raadpleeg de documentatie voor meer informatie.
 
-4. **Hoe ga ik om met grote datasets bij het genereren van PDF's?**
-   - Gebruik paging en optimaliseer gegevenslaadstrategieën om het geheugen effectief te beheren.
+**Hoe ga ik om met grote datasets bij het genereren van PDF's?**  
+Gebruik paging en optimaliseer gegevenslaadstrategieën om het geheugen effectief te beheren.
 
-5. **Wat als mijn tekst niet binnen de pagina-indeling past?**
-   - Pas de positie van uw tekst aan of gebruik de automatische pagineringfuncties van Aspose.PDF.
+**Wat als mijn tekst niet binnen de pagina-indeling past?**  
+Pas de positie van uw tekst aan of gebruik de automatische pagineringfuncties van Aspose.PDF.
 
 ## Bronnen
 

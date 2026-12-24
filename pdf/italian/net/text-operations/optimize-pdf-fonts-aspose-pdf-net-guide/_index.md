@@ -115,16 +115,22 @@ Salvare il documento in una nuova posizione o con le modifiche applicate.
 Seguendo questa guida, hai imparato a ottimizzare i PDF utilizzando Aspose.PDF per .NET, assicurandoti che siano snelli e mantengano un'estetica professionale. Continua a esplorare le funzionalità aggiuntive della libreria per migliorare le capacità di gestione dei documenti.
 **Prossimi passi:** Sperimenta diverse trasformazioni di testo ed esplora le tecniche di manipolazione PDF più avanzate offerte da Aspose.PDF.
 ## Sezione FAQ
-1. **Qual è il vantaggio principale della rimozione dei font inutilizzati da un PDF?**
-   - Riduce le dimensioni dei file, riducendo i tempi di caricamento e l'utilizzo di spazio di archiviazione.
-2. **Posso sostituire qualsiasi font con Arial Bold utilizzando Aspose.PDF?**
-   - Sì, a patto che il font esista nel tuo sistema o nel repository a cui fai riferimento.
-3. **In che modo Aspose.PDF gestisce le licenze per uso commerciale?**
-   - Per le applicazioni commerciali è richiesta una licenza d'acquisto; per scopi di valutazione è possibile acquistare una licenza temporanea o di prova.
-4. **Cosa succede se Arial Bold non è disponibile sul mio sistema?**
-   - L'applicazione tenterà di trovare il font nel repository dei font predefinito specificato da Aspose.PDF.
-5. **È necessario salvare il documento dopo aver apportato modifiche?**
-   - Sì, il salvataggio è fondamentale per applicare e conservare tutte le modifiche apportate durante l'elaborazione.
+
+**Qual è il vantaggio principale della rimozione dei font inutilizzati da un PDF?**  
+Riduce le dimensioni dei file, riducendo i tempi di caricamento e l'utilizzo di spazio di archiviazione.
+
+**Posso sostituire qualsiasi font con Arial Bold utilizzando Aspose.PDF?**  
+Sì, a patto che il font esista nel tuo sistema o nel repository a cui fai riferimento.
+
+**In che modo Aspose.PDF gestisce le licenze per uso commerciale?**  
+Per le applicazioni commerciali è richiesta una licenza d'acquisto; per scopi di valutazione è possibile acquistare una licenza temporanea o di prova.
+
+**Cosa succede se Arial Bold non è disponibile sul mio sistema?**  
+L'applicazione tenterà di trovare il font nel repository dei font predefinito specificato da Aspose.PDF.
+
+**È necessario salvare il documento dopo aver apportato modifiche?**  
+Sì, il salvataggio è fondamentale per applicare e conservare tutte le modifiche apportate durante l'elaborazione.
+
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Scarica l'ultima versione](https://releases.aspose.com/pdf/net/)

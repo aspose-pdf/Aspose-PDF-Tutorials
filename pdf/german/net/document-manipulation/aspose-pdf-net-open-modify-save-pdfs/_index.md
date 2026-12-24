@@ -190,20 +190,20 @@ Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Experimentieren Sie mit verschi
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.PDF für .NET?**
-   - Es ermöglicht Entwicklern, PDF-Dateien programmgesteuert in .NET-Anwendungen zu erstellen, zu ändern und zu konvertieren.
-   
-2. **Kann ich Aspose.PDF kostenlos nutzen?**
-   - Ja, es ist eine kostenlose Testversion mit eingeschränkten Funktionen verfügbar. Sie können auch eine temporäre Lizenz anfordern.
+**Was ist die Hauptverwendung von Aspose.PDF für .NET?**  
+Es ermöglicht Entwicklern, PDF-Dateien programmgesteuert in .NET-Anwendungen zu erstellen, zu ändern und zu konvertieren.
 
-3. **Wie entferne ich mehrere Felder gleichzeitig?**
-   - Anruf `RemoveField` Methode iterativ für jedes Feld, das Sie löschen möchten.
+**Kann ich Aspose.PDF kostenlos nutzen?**  
+Ja, es ist eine kostenlose Testversion mit eingeschränkten Funktionen verfügbar. Sie können auch eine temporäre Lizenz anfordern.
 
-4. **Was passiert, wenn beim Binden oder Speichern von PDFs Fehler auftreten?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind, und überprüfen Sie die Berechtigungen Ihres Systems. Tipps zur Fehlerbehebung finden Sie in der Aspose-Dokumentation.
+**Wie entferne ich mehrere Felder gleichzeitig?**  
+Anruf `RemoveField` Methode iterativ für jedes Feld, das Sie löschen möchten.
 
-5. **Kann Aspose.PDF große Dateien effizient verarbeiten?**
-   - Ja, es ist für die Verarbeitung großer Dokumente optimiert, aber überwachen Sie immer die Leistung und Ressourcennutzung.
+**Was passiert, wenn beim Binden oder Speichern von PDFs Fehler auftreten?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, und überprüfen Sie die Berechtigungen Ihres Systems. Tipps zur Fehlerbehebung finden Sie in der Aspose-Dokumentation.
+
+**Kann Aspose.PDF große Dateien effizient verarbeiten?**  
+Ja, es ist für die Verarbeitung großer Dokumente optimiert, aber überwachen Sie immer die Leistung und Ressourcennutzung.
 
 ## Ressourcen
 

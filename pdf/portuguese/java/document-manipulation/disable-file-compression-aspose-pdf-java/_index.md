@@ -113,16 +113,21 @@ Seguindo este guia, você aprendeu a desabilitar a compactação de arquivos par
 Explore mais recursos do Aspose.PDF experimentando diferentes configurações ou integrando-o a projetos maiores.
 
 ## Seção de perguntas frequentes
-1. **Posso usar esse método para compactar recursos novamente?**
-   - Sim, habilite a compactação definindo a propriedade de codificação de volta ao seu valor padrão.
-2. **Existe um limite para o tamanho dos arquivos incorporados?**
-   - Gerencie os tamanhos dos arquivos PDF com cuidado; tamanhos grandes podem afetar o desempenho.
-3. **E se eu encontrar uma IOException?**
-   - Certifique-se de que todos os caminhos estejam corretos e trate as exceções com elegância no seu código.
-4. **Preciso de uma licença para cada recurso?**
-   - Alguns recursos podem exigir uma licença; consulte a documentação do Aspose para obter detalhes.
-5. **Posso usar esse método com arquivos que não sejam de texto?**
-   - Sim, qualquer tipo de arquivo pode ser incorporado sem compactação usando a mesma abordagem.
+
+**Posso usar esse método para compactar recursos novamente?**  
+Sim, habilite a compactação definindo a propriedade de codificação de volta ao seu valor padrão.
+
+**Existe um limite para o tamanho dos arquivos incorporados?**  
+Gerencie os tamanhos dos arquivos PDF com cuidado; tamanhos grandes podem afetar o desempenho.
+
+**E se eu encontrar uma IOException?**  
+Certifique-se de que todos os caminhos estejam corretos e trate as exceções com elegância no seu código.
+
+**Preciso de uma licença para cada recurso?**  
+Alguns recursos podem exigir uma licença; consulte a documentação do Aspose para obter detalhes.
+
+**Posso usar esse método com arquivos que não sejam de texto?**  
+Sim, qualquer tipo de arquivo pode ser incorporado sem compactação usando a mesma abordagem.
 
 ## Recursos
 - **Documentação:** [Referência da API Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

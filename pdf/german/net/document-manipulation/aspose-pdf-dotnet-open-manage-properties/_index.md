@@ -141,16 +141,21 @@ Die Beherrschung von Aspose.PDF für .NET zum Öffnen von PDFs und Verwalten ihr
 Erwägen Sie zur weiteren Erkundung die Integration dieser Funktionen in andere Systeme oder das Experimentieren mit zusätzlichen Aspose.PDF-Funktionen.
 
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck der Verwendung von Aspose.PDF für .NET?**
-   - Es vereinfacht die Erstellung, Bearbeitung und Verwaltung von PDFs in .NET-Anwendungen.
-2. **Wie installiere ich Aspose.PDF für mein Projekt?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Setup-Abschnitt gezeigt.
-3. **Kann ich Aspose.PDF mit ASP.NET-Anwendungen verwenden?**
-   - Ja, es funktioniert nahtlos mit .NET Framework- und .NET Core/5+-Projekten.
-4. **Was passiert, wenn ich bei der Nutzung einer Testversion auf Einschränkungen stoße?**
-   - Fordern Sie während Ihres Evaluierungszeitraums eine temporäre Lizenz für die volle Funktionalität an.
-5. **Wo finde ich weitere Ressourcen zu Aspose.PDF?**
-   - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/pdf/net/) und erkunden Sie weitere Lernressourcen.
+
+**Was ist der Hauptzweck der Verwendung von Aspose.PDF für .NET?**  
+Es vereinfacht die Erstellung, Bearbeitung und Verwaltung von PDFs in .NET-Anwendungen.
+
+**Wie installiere ich Aspose.PDF für mein Projekt?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Setup-Abschnitt gezeigt.
+
+**Kann ich Aspose.PDF mit ASP.NET-Anwendungen verwenden?**  
+Ja, es funktioniert nahtlos mit .NET Framework- und .NET Core/5+-Projekten.
+
+**Was passiert, wenn ich bei der Nutzung einer Testversion auf Einschränkungen stoße?**  
+Fordern Sie während Ihres Evaluierungszeitraums eine temporäre Lizenz für die volle Funktionalität an.
+
+**Wo finde ich weitere Ressourcen zu Aspose.PDF?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/pdf/net/) und erkunden Sie weitere Lernressourcen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/).

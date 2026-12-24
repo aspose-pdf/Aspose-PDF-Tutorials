@@ -188,20 +188,20 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.PDF további funkci�
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használjon kötegelt feldolgozást és optimalizálja a memóriakezelési technikákat a zökkenőmentes teljesítmény biztosítása érdekében.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon kötegelt feldolgozást és optimalizálja a memóriakezelési technikákat a zökkenőmentes teljesítmény biztosítása érdekében.
 
-2. **Ki tudok nyerni képeket és szöveget is egy PDF-ből az Aspose.PDF for Java használatával?**
-   - Igen, az Aspose.PDF támogatja a képek kinyerését; további információkért lásd a hivatalos dokumentációt.
+**Ki tudok nyerni képeket és szöveget is egy PDF-ből az Aspose.PDF for Java használatával?**  
+Igen, az Aspose.PDF támogatja a képek kinyerését; további információkért lásd a hivatalos dokumentációt.
 
-3. **Mit tegyek, ha a kimásolt szöveg nincs megfelelően formázva?**
-   - Ellenőrizd a kódodat, hogy hiányoznak-e a formázást befolyásoló paraméterek, és gondoskodj a paraméterek helyes használatáról. `TextAbsorber` osztály.
+**Mit tegyek, ha a kimásolt szöveg nincs megfelelően formázva?**  
+Ellenőrizd a kódodat, hogy hiányoznak-e a formázást befolyásoló paraméterek, és gondoskodj a paraméterek helyes használatáról. `TextAbsorber` osztály.
 
-4. **Meddig érvényes egy ideiglenes jogosítvány, és meg lehet-e hosszabbítani?**
-   - Az ideiglenes engedély általában 30 napig érvényes, de kérésre megújítható az Aspose weboldalán keresztül.
+**Meddig érvényes egy ideiglenes jogosítvány, és meg lehet-e hosszabbítani?**  
+Az ideiglenes engedély általában 30 napig érvényes, de kérésre megújítható az Aspose weboldalán keresztül.
 
-5. **Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.PDF for Java használatával?**
-   - Igen, hozzáférhetsz a közösségi fórumokhoz, vagy kapcsolatba léphetsz az Aspose professzionális ügyfélszolgálatával segítségért.
+**Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.PDF for Java használatával?**  
+Igen, hozzáférhetsz a közösségi fórumokhoz, vagy kapcsolatba léphetsz az Aspose professzionális ügyfélszolgálatával segítségért.
 
 ## Erőforrás
 

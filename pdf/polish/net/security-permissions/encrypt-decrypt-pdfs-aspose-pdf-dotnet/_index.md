@@ -140,20 +140,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak bezpiecznie szyf
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica pomiędzy hasłem użytkownika i hasłem właściciela?**
-   - Hasło użytkownika ogranicza dostęp do dokumentu, natomiast hasło właściciela kontroluje uprawnienia, takie jak edycja lub drukowanie.
+**Jaka jest różnica pomiędzy hasłem użytkownika i hasłem właściciela?**  
+Hasło użytkownika ogranicza dostęp do dokumentu, natomiast hasło właściciela kontroluje uprawnienia, takie jak edycja lub drukowanie.
 
-2. **Czy mogę szyfrować pliki PDF za pomocą innych algorytmów niż RC4x128?**
-   - Tak, Aspose.PDF obsługuje kilka algorytmów szyfrowania, w tym AESx256.
+**Czy mogę szyfrować pliki PDF za pomocą innych algorytmów niż RC4x128?**  
+Tak, Aspose.PDF obsługuje kilka algorytmów szyfrowania, w tym AESx256.
 
-3. **Jak zarządzać licencjami na Aspose.PDF w dużej organizacji?**
-   - Kupuj licencje grupowe i rozsyłaj je zespołom programistów według potrzeb.
+**Jak zarządzać licencjami na Aspose.PDF w dużej organizacji?**  
+Kupuj licencje grupowe i rozsyłaj je zespołom programistów według potrzeb.
 
-4. **Czy możliwe jest zaszyfrowanie tylko wybranych stron pliku PDF?**
-   - Aspose.PDF obecnie obsługuje szyfrowanie całego dokumentu. Jeśli jednak zajdzie taka potrzeba, możesz podzielić dokumenty na osobne pliki przed zastosowaniem szyfrowania.
+**Czy możliwe jest zaszyfrowanie tylko wybranych stron pliku PDF?**  
+Aspose.PDF obecnie obsługuje szyfrowanie całego dokumentu. Jeśli jednak zajdzie taka potrzeba, możesz podzielić dokumenty na osobne pliki przed zastosowaniem szyfrowania.
 
-5. **Co zrobić, jeśli nie uda się odszyfrować dokumentu przy użyciu prawidłowego hasła właściciela?**
-   - Upewnij się, że w haśle nie ma literówek i sprawdź, czy plik PDF nie zawiera uszkodzeń.
+**Co zrobić, jeśli nie uda się odszyfrować dokumentu przy użyciu prawidłowego hasła właściciela?**  
+Upewnij się, że w haśle nie ma literówek i sprawdź, czy plik PDF nie zawiera uszkodzeń.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

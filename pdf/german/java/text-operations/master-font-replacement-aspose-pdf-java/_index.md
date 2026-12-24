@@ -153,11 +153,21 @@ Sie wissen nun, wie Sie mit Aspose.PDF für Java Schriftarten in bestehenden PDF
 Implementieren Sie diese Lösung in Ihren Projekten und entdecken Sie die zusätzlichen Funktionen von Aspose.PDF. Bei Fragen oder Unterstützung kontaktieren Sie uns gerne über das [Aspose-Foren](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.PDF für Java mit älteren JDK-Versionen verwenden?** Während neuere Funktionen möglicherweise aktuelle JDKs erfordern, unterstützt Aspose.PDF eine Reihe von Versionen. Überprüfen Sie stets die Kompatibilität.
-2. **Wie gehe ich während der Entwicklung mit Lizenzproblemen um?** Nutzen Sie die kostenlose Testlizenz, um alle Funktionalitäten vorübergehend ohne Einschränkungen zu testen.
-3. **Was ist, wenn die Schriftartersetzung nicht für alle Textfragmente funktioniert?** Stellen Sie sicher, dass Ihre Suchkriterien in `TextFragmentAbsorber` korrekt sind und dass die Schriftarten im Repository Ihres Systems vorhanden sind.
-4. **Ist Aspose.PDF für die Verarbeitung umfangreicher Dokumente geeignet?** Ja, mit der richtigen Konfiguration und Speicherverwaltung kann es umfangreiche Dokumentvorgänge effektiv verarbeiten.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF für Java?** Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/pdf/java/) und erkunden Sie Codebeispiele, um weitere Einblicke zu erhalten.
+
+**Kann ich Aspose.PDF für Java mit älteren JDK-Versionen verwenden?**  
+Während neuere Funktionen möglicherweise aktuelle JDKs erfordern, unterstützt Aspose.PDF eine Reihe von Versionen. Überprüfen Sie stets die Kompatibilität.
+
+**Wie gehe ich während der Entwicklung mit Lizenzproblemen um?**  
+Nutzen Sie die kostenlose Testlizenz, um alle Funktionalitäten vorübergehend ohne Einschränkungen zu testen.
+
+**Was ist, wenn die Schriftartersetzung nicht für alle Textfragmente funktioniert?**  
+Stellen Sie sicher, dass Ihre Suchkriterien in `TextFragmentAbsorber` korrekt sind und dass die Schriftarten im Repository Ihres Systems vorhanden sind.
+
+**Ist Aspose.PDF für die Verarbeitung umfangreicher Dokumente geeignet?**  
+Ja, mit der richtigen Konfiguration und Speicherverwaltung kann es umfangreiche Dokumentvorgänge effektiv verarbeiten.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF für Java?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/pdf/java/) und erkunden Sie Codebeispiele, um weitere Einblicke zu erhalten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/java/)

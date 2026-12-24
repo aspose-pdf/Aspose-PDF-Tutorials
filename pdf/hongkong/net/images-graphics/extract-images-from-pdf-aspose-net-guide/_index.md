@@ -152,16 +152,20 @@ while (pdfExtractor.HasNextImage())
 
 ## 常見問題部分
 
-1. **我可以使用 Aspose.PDF for .NET 從受密碼保護的 PDF 中擷取影像嗎？** 
-   是的，透過在綁定文件時提供正確的密碼。
-2. **我可以將提取的圖像儲存為哪些圖像格式？** 
-   您可以根據需要指定 JPEG、PNG 等格式。
-3. **如何處理提取過程中的錯誤？** 
-   圍繞提取邏輯實作 try-catch 區塊以優雅地管理例外狀況。
-4. **是否可以僅提取特定頁面？**
-   是的，使用設定頁面範圍 `pdfExtractor.StartPage` 和 `pdfExtractor。EndPage`.
-5. **如果我需要從 PDF 中提取其他媒體類型怎麼辦？** 
-   Aspose.PDF支援提取文字、附件等；有關詳細信息，請參閱其文件。
+**我可以使用 Aspose.PDF for .NET 從受密碼保護的 PDF 中擷取影像嗎？**  
+是的，透過在綁定文件時提供正確的密碼。
+
+**我可以將提取的圖像儲存為哪些圖像格式？**  
+您可以根據需要指定 JPEG、PNG 等格式。
+
+**如何處理提取過程中的錯誤？**  
+圍繞提取邏輯實作 try-catch 區塊以優雅地管理例外狀況。
+
+**是否可以僅提取特定頁面？**  
+是的，使用設定頁面範圍 `pdfExtractor.StartPage` 和 `pdfExtractor。EndPage`.
+
+**如果我需要從 PDF 中提取其他媒體類型怎麼辦？**  
+Aspose.PDF支援提取文字、附件等；有關詳細信息，請參閱其文件。
 
 ## 資源
 - [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)

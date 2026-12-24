@@ -129,16 +129,21 @@ Az útmutató követésével megtanulta, hogyan állíthat be PDF dokumentumok j
 **Következő lépések:** Kísérletezzen különböző jogosultsági beállításokkal, és integrálja ezeket a gyakorlatokat projektjeibe a biztonságos dokumentummegosztás biztosítása érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?**
-   - Használd a Mavent vagy a Gradle-t a fentiek szerint, vagy töltsd le közvetlenül a [Aspose weboldal](https://releases.aspose.com/pdf/java/).
-2. **Milyen titkosítási algoritmusokat támogat az Aspose.PDF?**
-   - Az Aspose.PDF támogatja az AESx128-at és más robusztus algoritmusokat a dokumentumok biztonsága érdekében.
-3. **Beállíthatok jogosultságokat egy új PDF dokumentumhoz?**
-   - Igen, a PDF-be mentés előtt definiálhat jogosultságokat.
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Optimalizálja a memóriahasználatot a következők eltávolításával: `Document` objektumokat azonnal, és szükség esetén módosítja a Java heap méretét.
-5. **Hol találok további információt az Aspose.PDF funkcióiról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és API-referenciákért.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?**  
+Használd a Mavent vagy a Gradle-t a fentiek szerint, vagy töltsd le közvetlenül a [Aspose weboldal](https://releases.aspose.com/pdf/java/).
+
+**Milyen titkosítási algoritmusokat támogat az Aspose.PDF?**  
+Az Aspose.PDF támogatja az AESx128-at és más robusztus algoritmusokat a dokumentumok biztonsága érdekében.
+
+**Beállíthatok jogosultságokat egy új PDF dokumentumhoz?**  
+Igen, a PDF-be mentés előtt definiálhat jogosultságokat.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Optimalizálja a memóriahasználatot a következők eltávolításával: `Document` objektumokat azonnal, és szükség esetén módosítja a Java heap méretét.
+
+**Hol találok további információt az Aspose.PDF funkcióiról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/)

@@ -198,20 +198,20 @@ Các bước tiếp theo:
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng NuGet Package Manager, .NET CLI hoặc Package Manager Console như đã nêu ở trên.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng NuGet Package Manager, .NET CLI hoặc Package Manager Console như đã nêu ở trên.
 
-2. **Nếu mật khẩu chứng chỉ của tôi không đúng thì sao?**
-   - Xác minh mật khẩu của bạn và đảm bảo nó trùng khớp với mật khẩu được dùng để bảo mật tệp PKCS#12 của bạn.
+**Nếu mật khẩu chứng chỉ của tôi không đúng thì sao?**  
+Xác minh mật khẩu của bạn và đảm bảo nó trùng khớp với mật khẩu được dùng để bảo mật tệp PKCS#12 của bạn.
 
-3. **Tôi có thể ký nhiều trang trong một tệp PDF không?**
-   - Có, lặp lại qua các trang và áp dụng chữ ký khi cần.
+**Tôi có thể ký nhiều trang trong một tệp PDF không?**  
+Có, lặp lại qua các trang và áp dụng chữ ký khi cần.
 
-4. **Làm thế nào tôi có thể xác minh tất cả chữ ký trong một tài liệu cùng một lúc?**
-   - Sử dụng vòng lặp hoặc phương pháp xác minh hàng loạt do Aspose.PDF cung cấp.
+**Làm thế nào tôi có thể xác minh tất cả chữ ký trong một tài liệu cùng một lúc?**  
+Sử dụng vòng lặp hoặc phương pháp xác minh hàng loạt do Aspose.PDF cung cấp.
 
-5. **Có hỗ trợ tùy chỉnh giao diện chữ ký không?**
-   - Hoàn toàn có thể! Tùy chỉnh giao diện của bạn bằng hình ảnh hoặc văn bản.
+**Có hỗ trợ tùy chỉnh giao diện chữ ký không?**  
+Hoàn toàn có thể! Tùy chỉnh giao diện của bạn bằng hình ảnh hoặc văn bản.
 
 ## Tài nguyên
 

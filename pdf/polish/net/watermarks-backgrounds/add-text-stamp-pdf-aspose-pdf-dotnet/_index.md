@@ -142,16 +142,20 @@ W tym samouczku nauczyłeś się, jak dodawać stempel tekstowy do plików PDF z
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**
-   - Wymagany jest .NET Framework 4.0+ lub .NET Core/.NET 5+.
-2. **Czy mogę dodać obrazki zamiast tekstu jako znaczek?**
-   - Tak, możesz użyć `stamp.BindImage` aby ustawić stempel obrazkowy.
-3. **Jak usunąć stempel z pliku PDF?**
-   - Aspose.PDF nie obsługuje bezpośrednio usuwania stempli; rozważ ponowne przetworzenie dokumentu bez dodawania niechcianego stempla.
-4. **Czy istnieją jakieś ograniczenia rozmiaru pliku przy korzystaniu z Aspose.PDF na platformie .NET?**
-   - Choć ogólnie jest to rozwiązanie solidne, wydajność może się różnić w przypadku bardzo dużych plików.
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację?**
-   - Odwiedzać [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/).
+**Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**  
+Wymagany jest .NET Framework 4.0+ lub .NET Core/.NET 5+.
+
+**Czy mogę dodać obrazki zamiast tekstu jako znaczek?**  
+Tak, możesz użyć `stamp.BindImage` aby ustawić stempel obrazkowy.
+
+**Jak usunąć stempel z pliku PDF?**  
+Aspose.PDF nie obsługuje bezpośrednio usuwania stempli; rozważ ponowne przetworzenie dokumentu bez dodawania niechcianego stempla.
+
+**Czy istnieją jakieś ograniczenia rozmiaru pliku przy korzystaniu z Aspose.PDF na platformie .NET?**  
+Choć ogólnie jest to rozwiązanie solidne, wydajność może się różnić w przypadku bardzo dużych plików.
+
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację?**  
+Odwiedzać [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/).
 
 ## Zasoby
 - **Dokumentacja**: [Dokumenty Aspose PDF dla .NET](https://reference.aspose.com/pdf/net/)

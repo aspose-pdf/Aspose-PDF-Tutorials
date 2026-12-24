@@ -156,16 +156,21 @@ In deze tutorial heb je geleerd hoe je Aspose.PDF voor Java kunt gebruiken om pa
 Wij moedigen u aan om deze oplossingen in uw projecten te implementeren en te zien hoe ze uw documentverwerkingscapaciteiten kunnen transformeren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor Java?**
-   - Het is een bibliotheek waarmee ontwikkelaars programmatisch PDF-bestanden kunnen maken, bewerken en converteren met behulp van Java.
-2. **Hoe voeg ik tekst toe aan de grafiek in Aspose.PDF?**
-   - Gebruik de `TextFragment` klasse om tekstuele aantekeningen of labels aan uw grafieken toe te voegen.
-3. **Kan ik kleuren aanpassen die verder gaan dan de basisopties, zoals rood?**
-   - Ja, u kunt aangepaste kleurwaarden definiëren met behulp van RGB-parameters met `Color.fromRgb()` methode.
-4. **Wat zijn veelvoorkomende valkuilen bij het toevoegen van vormen?**
-   - Zorg ervoor dat de afmetingen de paginagrenzen niet overschrijden en controleer of alle elementen correct zijn verwezen in de documentstructuur.
-5. **Hoe regel ik de licentie voor Aspose.PDF?**
-   - Volg de richtlijnen op hun website om een gratis proefversie, tijdelijke licentie of aankoopopties te verkrijgen.
+
+**Wat is Aspose.PDF voor Java?**  
+Het is een bibliotheek waarmee ontwikkelaars programmatisch PDF-bestanden kunnen maken, bewerken en converteren met behulp van Java.
+
+**Hoe voeg ik tekst toe aan de grafiek in Aspose.PDF?**  
+Gebruik de `TextFragment` klasse om tekstuele aantekeningen of labels aan uw grafieken toe te voegen.
+
+**Kan ik kleuren aanpassen die verder gaan dan de basisopties, zoals rood?**  
+Ja, u kunt aangepaste kleurwaarden definiëren met behulp van RGB-parameters met `Color.fromRgb()` methode.
+
+**Wat zijn veelvoorkomende valkuilen bij het toevoegen van vormen?**  
+Zorg ervoor dat de afmetingen de paginagrenzen niet overschrijden en controleer of alle elementen correct zijn verwezen in de documentstructuur.
+
+**Hoe regel ik de licentie voor Aspose.PDF?**  
+Volg de richtlijnen op hun website om een gratis proefversie, tijdelijke licentie of aankoopopties te verkrijgen.
 
 ## Bronnen
 - [Aspose.PDF Java-documentatie](https://reference.aspose.com/pdf/java/)

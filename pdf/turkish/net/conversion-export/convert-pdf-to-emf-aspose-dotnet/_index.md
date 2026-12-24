@@ -140,20 +140,20 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak bir PDF sayfasının EMF görünt
 
 ## SSS Bölümü
 
-1. **PDF sayfalarını dönüştürmek için en iyi DPI ayarı nedir?**
-   - 300 DPI genellikle kalite ve dosya boyutu arasında iyi bir denge sağlar.
-   
-2. **Birden fazla sayfayı aynı anda dönüştürebilir miyim?**
-   - Evet, tekrarla `pdfDocument.Pages` ek sayfaları işlemek için.
+**PDF sayfalarını dönüştürmek için en iyi DPI ayarı nedir?**  
+300 DPI genellikle kalite ve dosya boyutu arasında iyi bir denge sağlar.
 
-3. **Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**
-   - Sayfaları toplu olarak işlemeyi ve bellek kullanımını dikkatli bir şekilde yönetmeyi düşünün.
+**Birden fazla sayfayı aynı anda dönüştürebilir miyim?**  
+Evet, tekrarla `pdfDocument.Pages` ek sayfaları işlemek için.
 
-4. **Aspose.PDF for .NET ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans gerekiyor.
+**Büyük belgeleri nasıl verimli bir şekilde yönetebilirim?**  
+Sayfaları toplu olarak işlemeyi ve bellek kullanımını dikkatli bir şekilde yönetmeyi düşünün.
 
-5. **Aspose.PDF kullanılarak hangi dosya formatları EMF'ye dönüştürülebilir?**
-   - Öncelikle PDF belgeleri, ancak Aspose.PDF birden fazla giriş ve çıkış formatını destekler.
+**Aspose.PDF for .NET ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans gerekiyor.
+
+**Aspose.PDF kullanılarak hangi dosya formatları EMF'ye dönüştürülebilir?**  
+Öncelikle PDF belgeleri, ancak Aspose.PDF birden fazla giriş ve çıkış formatını destekler.
 
 ## Kaynaklar
 

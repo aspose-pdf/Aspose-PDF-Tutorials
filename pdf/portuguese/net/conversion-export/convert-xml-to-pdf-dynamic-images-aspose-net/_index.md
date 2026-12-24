@@ -145,16 +145,21 @@ Agora você domina a conversão de dados XML em PDFs com imagens dinâmicas usan
 Pronto para se aprofundar? Experimente implementar essas técnicas em seus projetos e descubra novas possibilidades com PDFs!
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal caso de uso para converter XML em PDF usando o Aspose.PDF?**
-   - Automatizando a geração de documentos onde dados estruturados precisam ser apresentados profissionalmente.
-2. **Como lidar com grandes conjuntos de dados ao converter para PDF?**
-   - Processe em lotes e garanta que seu sistema tenha recursos de memória adequados.
-3. **Posso incorporar várias imagens dinamicamente em um único PDF?**
-   - Sim, atribuindo caminhos para diferentes elementos de imagem dentro da sua estrutura XML.
-4. **Quais são as opções de licenciamento para o Aspose.PDF?**
-   - Teste gratuito, licença temporária ou compra integral para uso comercial.
-5. **Onde posso encontrar mais recursos e documentação sobre o Aspose.PDF?**
-   - Visite o site oficial [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) e seção de downloads.
+
+**Qual é o principal caso de uso para converter XML em PDF usando o Aspose.PDF?**  
+Automatizando a geração de documentos onde dados estruturados precisam ser apresentados profissionalmente.
+
+**Como lidar com grandes conjuntos de dados ao converter para PDF?**  
+Processe em lotes e garanta que seu sistema tenha recursos de memória adequados.
+
+**Posso incorporar várias imagens dinamicamente em um único PDF?**  
+Sim, atribuindo caminhos para diferentes elementos de imagem dentro da sua estrutura XML.
+
+**Quais são as opções de licenciamento para o Aspose.PDF?**  
+Teste gratuito, licença temporária ou compra integral para uso comercial.
+
+**Onde posso encontrar mais recursos e documentação sobre o Aspose.PDF?**  
+Visite o site oficial [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/) e seção de downloads.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

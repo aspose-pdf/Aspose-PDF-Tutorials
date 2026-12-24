@@ -135,16 +135,21 @@ A criação de marcadores em um PDF aprimora significativamente a navegação no
 Os próximos passos podem incluir explorar recursos adicionais de manipulação de PDF ou automatizar a criação de marcadores para grandes conjuntos de documentos.
 
 ## Seção de perguntas frequentes
-1. **Como começar a usar o Aspose.PDF?**
-   - Comece instalando a biblioteca via NuGet e inscrevendo-se para uma licença de teste gratuita.
-2. **Os favoritos podem ser criados em lotes?**
-   - Sim, itere sobre vários documentos ou marque entradas programadamente usando loops.
-3. **E se meu PDF estiver criptografado?**
-   - Use os métodos de descriptografia do Aspose.PDF para manipular arquivos criptografados antes da edição.
-4. **Como resolvo problemas de desempenho com PDFs grandes?**
-   - Otimize gerenciando a memória de forma eficaz e limitando marcadores em documentos muito grandes.
-5. **Onde posso encontrar mais suporte ou documentação?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/pdf/net/) para guias abrangentes e referências de API.
+
+**Como começar a usar o Aspose.PDF?**  
+Comece instalando a biblioteca via NuGet e inscrevendo-se para uma licença de teste gratuita.
+
+**Os favoritos podem ser criados em lotes?**  
+Sim, itere sobre vários documentos ou marque entradas programadamente usando loops.
+
+**E se meu PDF estiver criptografado?**  
+Use os métodos de descriptografia do Aspose.PDF para manipular arquivos criptografados antes da edição.
+
+**Como resolvo problemas de desempenho com PDFs grandes?**  
+Otimize gerenciando a memória de forma eficaz e limitando marcadores em documentos muito grandes.
+
+**Onde posso encontrar mais suporte ou documentação?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/pdf/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação**: [Aspose PDF .NET Docs](https://reference.aspose.com/pdf/net/)

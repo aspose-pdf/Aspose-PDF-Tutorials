@@ -146,16 +146,20 @@ Bu çözümleri uygulamaya çalışmanızı ve Aspose.PDF for .NET'in tüm potan
 
 ## SSS Bölümü
 
-1. **Büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**
-   - Sayfaları tek tek işlemeyi ve nesneleri kullandıktan sonra atarak bellek kullanımını yönetmeyi düşünün.
-2. **Şifreyle korunan PDF'lerden resim çıkarabilir miyim?**
-   - Evet, Aspose.PDF uygun izinlerle şifrelenmiş belgelerin açılmasını destekler.
-3. **Görüntü çıkarma sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları veya eksik bağımlılıklar hatalara neden olabilir; tüm ön koşulların karşılandığından emin olun.
-4. **Çıkarılan görüntüleri diske nasıl kaydederim?**
-   - Kullanın `image.Save()` Çıkardıktan sonra geçerli bir yol ve format belirterek yöntemi kullanın.
-5. **Aspose.PDF ticari uygulamalar için ücretsiz mi?**
-   - Deneme sürümü mevcut, ancak uzun süreli veya ticari kullanım için lisansa ihtiyacınız olacak.
+**Büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**  
+Sayfaları tek tek işlemeyi ve nesneleri kullandıktan sonra atarak bellek kullanımını yönetmeyi düşünün.
+
+**Şifreyle korunan PDF'lerden resim çıkarabilir miyim?**  
+Evet, Aspose.PDF uygun izinlerle şifrelenmiş belgelerin açılmasını destekler.
+
+**Görüntü çıkarma sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları veya eksik bağımlılıklar hatalara neden olabilir; tüm ön koşulların karşılandığından emin olun.
+
+**Çıkarılan görüntüleri diske nasıl kaydederim?**  
+Kullanın `image.Save()` Çıkardıktan sonra geçerli bir yol ve format belirterek yöntemi kullanın.
+
+**Aspose.PDF ticari uygulamalar için ücretsiz mi?**  
+Deneme sürümü mevcut, ancak uzun süreli veya ticari kullanım için lisansa ihtiyacınız olacak.
 
 ## Kaynaklar
 - [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

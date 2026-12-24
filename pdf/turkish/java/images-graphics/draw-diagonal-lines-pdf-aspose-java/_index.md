@@ -151,20 +151,21 @@ PDF oluştururken sorunsuz uygulama performansı sağlamak için şunları göz 
 Tüm sayfayı kaplayan çapraz çizgilerle PDF belgeleri oluşturmak için Aspose.PDF for Java'yı nasıl kullanacağınızı öğrendiniz. Bu özellik belgenizin görsel çekiciliğini ve işlevselliğini artırır. Ardından, Aspose.PDF'nin daha gelişmiş özelliklerini keşfedin veya tam potansiyelini görmek için bu yeteneği daha büyük bir projeye entegre edin.
 
 ## SSS Bölümü
-1. **Bu kodu diğer şekiller için kullanabilir miyim?**
-   Evet, Aspose.PDF dikdörtgenler, elipsler ve çokgenler gibi çeşitli çizim nesnelerini destekler.
 
-2. **Peki ya satırlarım sayfanın tamamına yayılmazsa?**
-   Marj ayarlarınızı iki kez kontrol edin ve `Graph` boyutlar tam sayfa boyutuna uygundur.
+**Bu kodu diğer şekiller için kullanabilir miyim?**  
+Evet, Aspose.PDF dikdörtgenler, elipsler ve çokgenler gibi çeşitli çizim nesnelerini destekler.
 
-3. **Bu süreçte istisnaları nasıl ele alırım?**
-   Olası hataları zarif bir şekilde yönetmek için kodunuzu try-catch bloklarıyla çevreleyin.
+**Peki ya satırlarım sayfanın tamamına yayılmazsa?**  
+Marj ayarlarınızı iki kez kontrol edin ve `Graph` boyutlar tam sayfa boyutuna uygundur.
 
-4. **Aspose.PDF eğriler veya yaylar çizebilir mi?**
-   Evet, düz çizgilerin ötesinde karmaşık şekiller çizmek için dersler sağlıyor.
+**Bu süreçte istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek için kodunuzu try-catch bloklarıyla çevreleyin.
 
-5. **Aspose.PDF kullanımına dair daha fazla örneği nerede bulabilirim?**
-   The [Aspose.PDF Java Belgeleri](https://reference.aspose.com/pdf/java/) kapsamlı kılavuzlar ve kod örnekleri sunuyoruz.
+**Aspose.PDF eğriler veya yaylar çizebilir mi?**  
+Evet, düz çizgilerin ötesinde karmaşık şekiller çizmek için dersler sağlıyor.
+
+**Aspose.PDF kullanımına dair daha fazla örneği nerede bulabilirim?**  
+The [Aspose.PDF Java Belgeleri](https://reference.aspose.com/pdf/java/) kapsamlı kılavuzlar ve kod örnekleri sunuyoruz.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose.PDF Java Belgeleri](https://reference.aspose.com/pdf/java/).

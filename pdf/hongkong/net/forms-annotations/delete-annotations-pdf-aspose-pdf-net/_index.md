@@ -121,20 +121,20 @@ Aspose.PDF 可以與文件管理系統集成，實現跨平台的無縫註釋處
 
 ## 常見問題部分
 
-1. **如何刪除頁面上的所有註解？**
-   - 使用 `Annotations.Delete()` 沒有索引來刪除該頁面上的所有註釋。
+**如何刪除頁面上的所有註解？**  
+使用 `Annotations.Delete()` 沒有索引來刪除該頁面上的所有註釋。
 
-2. **我可以將 Aspose.PDF for .NET 與其他程式語言一起使用嗎？**
-   - Aspose.PDF 主要為 .NET 設計，但 Java 和 C++ 也存在類似的函式庫。
+**我可以將 Aspose.PDF for .NET 與其他程式語言一起使用嗎？**  
+Aspose.PDF 主要為 .NET 設計，但 Java 和 C++ 也存在類似的函式庫。
 
-3. **是否可以刪除特定類型的註釋？**
-   - 是的，您可以使用以下屬性按類型過濾註釋 `AnnotationType`。
+**是否可以刪除特定類型的註釋？**  
+是的，您可以使用以下屬性按類型過濾註釋 `AnnotationType`。
 
-4. **如果我遇到 Aspose.PDF 的許可問題怎麼辦？**
-   - 確保您的許可證在您的專案中正確配置；諮詢 [Aspose 支援](https://forum.aspose.com/c/pdf/10) 尋求幫助。
+**如果我遇到 Aspose.PDF 的許可問題怎麼辦？**  
+確保您的許可證在您的專案中正確配置；諮詢 [Aspose 支援](https://forum.aspose.com/c/pdf/10) 尋求幫助。
 
-5. **如何有效率地處理大型 PDF 檔案？**
-   - 考慮優化文件處理和記憶體使用，如前所述。
+**如何有效率地處理大型 PDF 檔案？**  
+考慮優化文件處理和記憶體使用，如前所述。
 
 ## 資源
 - **文件**：了解更多信息 [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

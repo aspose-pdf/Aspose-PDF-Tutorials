@@ -140,16 +140,21 @@ Sie haben gelernt, wie Sie Freihandanmerkungen mit Aspose.PDF für .NET erstelle
 Integrieren Sie diese Funktionalität in Ihre Projekte oder experimentieren Sie mit verschiedenen Anmerkungsstilen, um herauszufinden, was Ihren Anforderungen am besten entspricht.
 
 ## FAQ-Bereich
-1. **Was ist eine Tintenanmerkung?**
-   - Eine interaktive Funktion, die es Benutzern ermöglicht, freihändig auf einer PDF-Seite zu zeichnen.
-2. **Kann ich das Erscheinungsbild von Tintenanmerkungen anpassen?**
-   - Ja, Eigenschaften wie Farbe, Deckkraft und Rahmenbreite können angepasst werden.
-3. **Wie gehe ich mit mehreren Tintenpfaden in einer Anmerkung um?**
-   - Verwenden Sie eine Liste, um verschiedene Punkt-Arrays zu verwalten, die verschiedene Pfade darstellen.
-4. **Welche Probleme treten häufig beim Hinzufügen von Freihandanmerkungen auf?**
-   - Stellen Sie sicher, dass die Seitenabmessungen richtig eingestellt sind. Andernfalls werden Anmerkungen möglicherweise nicht wie erwartet angezeigt.
-5. **Ist Aspose.PDF für .NET für kommerzielle Anwendungen geeignet?**
-   - Es erfüllt auf jeden Fall die Anforderungen auf Unternehmensebene und bietet Support- und Lizenzierungsoptionen.
+
+**Was ist eine Tintenanmerkung?**  
+Eine interaktive Funktion, die es Benutzern ermöglicht, freihändig auf einer PDF-Seite zu zeichnen.
+
+**Kann ich das Erscheinungsbild von Tintenanmerkungen anpassen?**  
+Ja, Eigenschaften wie Farbe, Deckkraft und Rahmenbreite können angepasst werden.
+
+**Wie gehe ich mit mehreren Tintenpfaden in einer Anmerkung um?**  
+Verwenden Sie eine Liste, um verschiedene Punkt-Arrays zu verwalten, die verschiedene Pfade darstellen.
+
+**Welche Probleme treten häufig beim Hinzufügen von Freihandanmerkungen auf?**  
+Stellen Sie sicher, dass die Seitenabmessungen richtig eingestellt sind. Andernfalls werden Anmerkungen möglicherweise nicht wie erwartet angezeigt.
+
+**Ist Aspose.PDF für .NET für kommerzielle Anwendungen geeignet?**  
+Es erfüllt auf jeden Fall die Anforderungen auf Unternehmensebene und bietet Support- und Lizenzierungsoptionen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

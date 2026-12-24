@@ -144,16 +144,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan adhatsz hozzá képbélyegzőt mind
 Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben, és fedezze fel az Aspose.PDF további funkcióit!
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**
-   Kezdje a kódtár NuGet-en keresztüli telepítésével, majd szükség esetén állítson be próbalicencet.
-2. **Bármilyen képfájlt használhatok bélyegzőként?**
-   Igen, de győződjön meg róla, hogy elérhető a kódban megadott elérési úton.
-3. **Milyen gyakori problémák merülhetnek fel képbélyegző hozzáadásakor?**
-   A helytelen fájlelérési útvonalak vagy a nem támogatott képformátumok hibákat okozhatnak.
-4. **Ez a funkció más programozási nyelvekhez is elérhető?**
-   Az Aspose.PDF hasonló funkciókat kínál több platformon is, beleértve a Java és a C++ nyelveket.
-5. **Hogyan frissíthetem a jogosítványomat?**
-   Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) az előfizetésed kezeléséhez vagy frissítéséhez.
+
+**Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**  
+Kezdje a kódtár NuGet-en keresztüli telepítésével, majd szükség esetén állítson be próbalicencet.
+
+**Bármilyen képfájlt használhatok bélyegzőként?**  
+Igen, de győződjön meg róla, hogy elérhető a kódban megadott elérési úton.
+
+**Milyen gyakori problémák merülhetnek fel képbélyegző hozzáadásakor?**  
+A helytelen fájlelérési útvonalak vagy a nem támogatott képformátumok hibákat okozhatnak.
+
+**Ez a funkció más programozási nyelvekhez is elérhető?**  
+Az Aspose.PDF hasonló funkciókat kínál több platformon is, beleértve a Java és a C++ nyelveket.
+
+**Hogyan frissíthetem a jogosítványomat?**  
+Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) az előfizetésed kezeléséhez vagy frissítéséhez.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF .NET referencia](https://reference.aspose.com/pdf/net/)

@@ -132,16 +132,22 @@ Ao dominar o Aspose.PDF .NET para modificar campos de formulários PDF, você po
 
 **Próximos passos**: Tente integrar esta solução a um aplicativo maior ou explore recursos adicionais, como mesclar PDFs ou adicionar segurança.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - Uma biblioteca abrangente para gerenciar arquivos PDF programaticamente em ambientes .NET.
-2. **Posso usar o Aspose.PDF no Linux ou macOS?**
-   - Sim, através da compatibilidade com o .NET Core, permitindo o desenvolvimento multiplataforma.
-3. **Como lidar com erros ao modificar campos de formulário?**
-   - Implemente blocos try-catch para gerenciar exceções e registrar erros para depuração.
-4. **Existe um limite para o número de campos de formulário que posso modificar?**
-   - Não há limite rígido; o desempenho pode variar com base nos recursos do sistema.
-5. **O Aspose.PDF pode manipular PDFs criptografados?**
-   - Sim, desde que você tenha acesso à chave de descriptografia ou senha.
+
+**O que é Aspose.PDF para .NET?**  
+Uma biblioteca abrangente para gerenciar arquivos PDF programaticamente em ambientes .NET.
+
+**Posso usar o Aspose.PDF no Linux ou macOS?**  
+Sim, através da compatibilidade com o .NET Core, permitindo o desenvolvimento multiplataforma.
+
+**Como lidar com erros ao modificar campos de formulário?**  
+Implemente blocos try-catch para gerenciar exceções e registrar erros para depuração.
+
+**Existe um limite para o número de campos de formulário que posso modificar?**  
+Não há limite rígido; o desempenho pode variar com base nos recursos do sistema.
+
+**O Aspose.PDF pode manipular PDFs criptografados?**  
+Sim, desde que você tenha acesso à chave de descriptografia ou senha.
+
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Baixe Aspose.PDF para .NET](https://releases.aspose.com/pdf/net/)

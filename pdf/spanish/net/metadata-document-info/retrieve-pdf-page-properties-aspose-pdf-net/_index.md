@@ -179,16 +179,20 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.PDF para .NET para recupe
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puede Aspose.PDF manejar archivos PDF encriptados?**
-   - Sí, pero se requieren pasos adicionales para descifrarlos primero.
-2. **¿Cuál es la diferencia entre los tamaños del cuadro de arte y del cuadro de recorte?**
-   - El cuadro de arte define los límites de todo el contenido de la página, incluidos los márgenes, mientras que el cuadro de recorte especifica la región que se mostrará o imprimirá.
-3. **¿Cómo puedo manejar archivos PDF grandes sin problemas de rendimiento?**
-   - Utilice operaciones que hagan un uso eficiente de la memoria y procese las páginas en lotes si es necesario.
-4. **¿Es Aspose.PDF compatible con .NET Core?**
-   - Sí, es totalmente compatible con entornos .NET Core.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF para .NET?**
-   - Visita el [Repositorio de GitHub de Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) para proyectos de muestra y fragmentos de código.
+**¿Puede Aspose.PDF manejar archivos PDF encriptados?**  
+Sí, pero se requieren pasos adicionales para descifrarlos primero.
+
+**¿Cuál es la diferencia entre los tamaños del cuadro de arte y del cuadro de recorte?**  
+El cuadro de arte define los límites de todo el contenido de la página, incluidos los márgenes, mientras que el cuadro de recorte especifica la región que se mostrará o imprimirá.
+
+**¿Cómo puedo manejar archivos PDF grandes sin problemas de rendimiento?**  
+Utilice operaciones que hagan un uso eficiente de la memoria y procese las páginas en lotes si es necesario.
+
+**¿Es Aspose.PDF compatible con .NET Core?**  
+Sí, es totalmente compatible con entornos .NET Core.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF para .NET?**  
+Visita el [Repositorio de GitHub de Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) para proyectos de muestra y fragmentos de código.
 
 ## Recursos
 

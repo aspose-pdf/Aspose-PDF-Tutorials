@@ -212,13 +212,18 @@ Most már megtanultad, hogyan konvertálhatsz PDF fájlokat HTML formátumra az 
 Készen állsz a továbblépésre? Próbáld ki ezt a megoldást a projektjeidben!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for .NET fájlt?**
-   - Ez egy könyvtár PDF-manipulációhoz, beleértve a konvertálást és a szerkesztést is.
-2. **Hatékonyan konvertálhatok nagy PDF fájlokat?**
-   - Igen, a memóriakezelési és feldolgozási stratégiák optimalizálásával.
-3. **Vannak-e korlátozások az egyéni megtakarítási stratégiák használatának?**
-   - Az egyéni stratégiák nagy rugalmasságot kínálnak, de a kívánt eredmények elérése érdekében körültekintő megvalósítást igényelnek.
-4. **Hogyan tudom elhárítani a konvertálás során felmerülő gyakori problémákat?**
-   - Hibaelhárítási tippekért tekintse meg az Aspose.PDF dokumentációt, és kérjen támogatást a közösségi fórumokon.
-5. **Van mód a konvertált HTML előnézetére mentés előtt?**
-   - Bár a közvetlen előnézet nem érhető el, mentheti a részleges eredményeket, és megtekintheti azokat egy webböngészőben érvényesítés céljából.
+
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy könyvtár PDF-manipulációhoz, beleértve a konvertálást és a szerkesztést is.
+
+**Hatékonyan konvertálhatok nagy PDF fájlokat?**  
+Igen, a memóriakezelési és feldolgozási stratégiák optimalizálásával.
+
+**Vannak-e korlátozások az egyéni megtakarítási stratégiák használatának?**  
+Az egyéni stratégiák nagy rugalmasságot kínálnak, de a kívánt eredmények elérése érdekében körültekintő megvalósítást igényelnek.
+
+**Hogyan tudom elhárítani a konvertálás során felmerülő gyakori problémákat?**  
+Hibaelhárítási tippekért tekintse meg az Aspose.PDF dokumentációt, és kérjen támogatást a közösségi fórumokon.
+
+**Van mód a konvertált HTML előnézetére mentés előtt?**  
+Bár a közvetlen előnézet nem érhető el, mentheti a részleges eredményeket, és megtekintheti azokat egy webböngészőben érvényesítés céljából.

@@ -149,16 +149,21 @@ Vous avez appris à ajouter plusieurs fichiers PDF à l'aide de la bibliothèque
 **Prochaines étapes**Explorez davantage de fonctionnalités d’Aspose.PDF pour .NET et envisagez d’intégrer cette fonctionnalité dans des projets ou des systèmes plus vastes.
 
 ## Section FAQ
-1. **De quelle version de .NET ai-je besoin pour utiliser Aspose.PDF ?**
-   - Vous avez besoin de .NET Framework 4.5 ou version ultérieure.
-2. **Puis-je ajouter plus de trois fichiers PDF à la fois ?**
-   - Oui, ajustez la taille de `portStreams` tableau en conséquence.
-3. **Existe-t-il un moyen de prévisualiser le PDF combiné avant de l'enregistrer définitivement ?**
-   - Bien qu'Aspose.PDF ne fournisse pas de méthode d'aperçu directe, vous pouvez générer un fichier temporaire et l'ouvrir pour révision.
-4. **Comment gérer les PDF protégés par mot de passe ?**
-   - Utiliser `PdfFileSecurity` cours en conjonction avec `PdfFileEditor` pour déverrouiller les fichiers avant de les ajouter.
-5. **Quelles sont les alternatives à Aspose.PDF pour fusionner des PDF ?**
-   - Les alternatives incluent iTextSharp et PdfSharp, même s'ils peuvent manquer des fonctionnalités complètes offertes par Aspose.PDF.
+
+**De quelle version de .NET ai-je besoin pour utiliser Aspose.PDF ?**  
+Vous avez besoin de .NET Framework 4.5 ou version ultérieure.
+
+**Puis-je ajouter plus de trois fichiers PDF à la fois ?**  
+Oui, ajustez la taille de `portStreams` tableau en conséquence.
+
+**Existe-t-il un moyen de prévisualiser le PDF combiné avant de l'enregistrer définitivement ?**  
+Bien qu'Aspose.PDF ne fournisse pas de méthode d'aperçu directe, vous pouvez générer un fichier temporaire et l'ouvrir pour révision.
+
+**Comment gérer les PDF protégés par mot de passe ?**  
+Utiliser `PdfFileSecurity` cours en conjonction avec `PdfFileEditor` pour déverrouiller les fichiers avant de les ajouter.
+
+**Quelles sont les alternatives à Aspose.PDF pour fusionner des PDF ?**  
+Les alternatives incluent iTextSharp et PdfSharp, même s'ils peuvent manquer des fonctionnalités complètes offertes par Aspose.PDF.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

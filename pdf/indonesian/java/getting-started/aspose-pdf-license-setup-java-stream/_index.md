@@ -155,20 +155,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menetapkan lisensi Aspose.PDF me
 
 ## Bagian FAQ
 
-1. **Apa tujuan pengaturan lisensi menggunakan aliran?**
-   - Memungkinkan pemuatan lisensi langsung dari memori, berguna dalam lingkungan terbatas.
+**Apa tujuan pengaturan lisensi menggunakan aliran?**  
+Memungkinkan pemuatan lisensi langsung dari memori, berguna dalam lingkungan terbatas.
 
-2. **Bagaimana cara menangani pengecualian file tidak ditemukan dengan Aspose.PDF?**
-   - Menggunakan `FileNotFoundException` untuk menangkap dan mencatat kesalahan yang terkait dengan jalur yang salah.
+**Bagaimana cara menangani pengecualian file tidak ditemukan dengan Aspose.PDF?**  
+Menggunakan `FileNotFoundException` untuk menangkap dan mencatat kesalahan yang terkait dengan jalur yang salah.
 
-3. **Dapatkah saya menggunakan Aspose.PDF untuk Java tanpa lisensi?**
-   - Ya, tetapi akan beroperasi dalam mode evaluasi dengan batasan fungsionalitas.
+**Dapatkah saya menggunakan Aspose.PDF untuk Java tanpa lisensi?**  
+Ya, tetapi akan beroperasi dalam mode evaluasi dengan batasan fungsionalitas.
 
-4. **Apa keuntungan menggunakan aliran untuk pemberian lisensi?**
-   - Aliran memberikan fleksibilitas dalam lingkungan di mana akses berkas langsung tidak memungkinkan.
+**Apa keuntungan menggunakan aliran untuk pemberian lisensi?**  
+Aliran memberikan fleksibilitas dalam lingkungan di mana akses berkas langsung tidak memungkinkan.
 
-5. **Bagaimana cara mengoptimalkan kinerja saat bekerja dengan PDF berukuran besar?**
-   - Gunakan teknik manajemen memori yang efisien dan pastikan pembersihan sumber daya yang tepat.
+**Bagaimana cara mengoptimalkan kinerja saat bekerja dengan PDF berukuran besar?**  
+Gunakan teknik manajemen memori yang efisien dan pastikan pembersihan sumber daya yang tepat.
 
 ## Sumber daya
 

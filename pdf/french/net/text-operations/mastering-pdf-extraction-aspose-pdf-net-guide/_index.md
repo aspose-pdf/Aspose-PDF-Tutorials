@@ -171,20 +171,21 @@ Prêt à extraire du texte de vos PDF ? Adoptez cette solution et découvrez de
 ## Section FAQ
 
 ### Questions courantes
-1. **Comment installer Aspose.PDF dans un projet .NET Core ?**
-   - Utilisez le `.NET CLI` commande: `dotnet add package Aspose.PDF`.
 
-2. **Puis-je extraire du texte à partir de fichiers PDF protégés par mot de passe ?**
-   - Oui, spécifiez le mot de passe lors du chargement du document en utilisant `Document doc = new Document(dataDir, "password");`.
+**Comment installer Aspose.PDF dans un projet .NET Core ?**  
+Utilisez le `.NET CLI` commande: `dotnet add package Aspose.PDF`.
 
-3. **Comment gérer efficacement des documents volumineux ?**
-   - Traitez les documents en plusieurs parties et gérez l’utilisation de la mémoire avec les meilleures pratiques décrites ci-dessus.
+**Puis-je extraire du texte à partir de fichiers PDF protégés par mot de passe ?**  
+Oui, spécifiez le mot de passe lors du chargement du document en utilisant `Document doc = new Document(dataDir, "password");`.
 
-4. **Aspose.PDF est-il compatible avec .NET Framework et .NET Core ?**
-   - Oui, il prend en charge plusieurs versions du framework .NET, y compris .NET Core.
+**Comment gérer efficacement des documents volumineux ?**  
+Traitez les documents en plusieurs parties et gérez l’utilisation de la mémoire avec les meilleures pratiques décrites ci-dessus.
 
-5. **Quels sont les problèmes courants lors de l’extraction de texte à partir de fichiers PDF ?**
-   - Les problèmes incluent une reconnaissance de mise en page incorrecte et une surutilisation de la mémoire ; ceux-ci peuvent être atténués en activant le traitement multicolonne et en optimisant les paramètres de performances.
+**Aspose.PDF est-il compatible avec .NET Framework et .NET Core ?**  
+Oui, il prend en charge plusieurs versions du framework .NET, y compris .NET Core.
+
+**Quels sont les problèmes courants lors de l’extraction de texte à partir de fichiers PDF ?**  
+Les problèmes incluent une reconnaissance de mise en page incorrecte et une surutilisation de la mémoire ; ceux-ci peuvent être atténués en activant le traitement multicolonne et en optimisant les paramètres de performances.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

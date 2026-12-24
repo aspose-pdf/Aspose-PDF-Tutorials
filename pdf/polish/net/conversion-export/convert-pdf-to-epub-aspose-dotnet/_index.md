@@ -124,16 +124,21 @@ W tym samouczku omówiliśmy, jak przekonwertować dokument PDF do formatu EPUB 
 Gotowy, aby spróbować? Wdróż rozwiązanie już dziś!
 
 ## Sekcja FAQ
-1. **Jaka jest główna funkcja pliku Aspose.PDF dla platformy .NET?**
-   - Umożliwia programistom tworzenie, edytowanie i konwertowanie dokumentów PDF w aplikacjach .NET.
-2. **Czy mogę używać Aspose.PDF bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję w celach testowych.
-3. **Jakie są najczęstsze błędy przy konwersji plików PDF do formatu EPUB?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i brakujące pliki licencji, jeśli były wymagane.
-4. **Czy można dostosować proces konwersji?**
-   - Tak, używam `EpubSaveOptions`Możesz dostosować sposób konwersji dokumentów.
-5. **W jaki sposób Aspose.PDF efektywnie obsługuje duże pliki PDF?**
-   - Dzięki stosowaniu się do najlepszych praktyk zarządzania pamięcią i optymalizacji wykorzystania zasobów Aspose.PDF zapewnia wydajną obsługę dużych plików.
+
+**Jaka jest główna funkcja pliku Aspose.PDF dla platformy .NET?**  
+Umożliwia programistom tworzenie, edytowanie i konwertowanie dokumentów PDF w aplikacjach .NET.
+
+**Czy mogę używać Aspose.PDF bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub uzyskać tymczasową licencję w celach testowych.
+
+**Jakie są najczęstsze błędy przy konwersji plików PDF do formatu EPUB?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i brakujące pliki licencji, jeśli były wymagane.
+
+**Czy można dostosować proces konwersji?**  
+Tak, używam `EpubSaveOptions`Możesz dostosować sposób konwersji dokumentów.
+
+**W jaki sposób Aspose.PDF efektywnie obsługuje duże pliki PDF?**  
+Dzięki stosowaniu się do najlepszych praktyk zarządzania pamięcią i optymalizacji wykorzystania zasobów Aspose.PDF zapewnia wydajną obsługę dużych plików.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

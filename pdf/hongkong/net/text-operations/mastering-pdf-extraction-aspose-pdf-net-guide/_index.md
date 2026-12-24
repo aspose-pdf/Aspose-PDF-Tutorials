@@ -171,20 +171,21 @@ Aspose.PDF 可以與資料庫、Web 應用程式或其他企業系統集成，�
 ## 常見問題部分
 
 ### 常見問題
-1. **如何在 .NET Core 專案中安裝 Aspose.PDF？**
-   - 使用 `.NET CLI` 命令： `dotnet add package Aspose。PDF`.
 
-2. **我可以從受密碼保護的 PDF 中提取文字嗎？**
-   - 是的，使用載入文件時指定密碼 `Document doc = new Document(dataDir, "password");`。
+**如何在 .NET Core 專案中安裝 Aspose.PDF？**  
+使用 `.NET CLI` 命令： `dotnet add package Aspose。PDF`.
 
-3. **如何有效地處理大型文件？**
-   - 按照上面概述的最佳實踐分部分處理文件並管理記憶體使用情況。
+**我可以從受密碼保護的 PDF 中提取文字嗎？**  
+是的，使用載入文件時指定密碼 `Document doc = new Document(dataDir, "password");`。
 
-4. **Aspose.PDF 是否與 .NET Framework 和 .NET Core 相容？**
-   - 是的，它支援包括 .NET Core 在內的多個版本的 .NET 框架。
+**如何有效地處理大型文件？**  
+按照上面概述的最佳實踐分部分處理文件並管理記憶體使用情況。
 
-5. **從 PDF 提取文字時有哪些常見問題？**
-   - 問題包括錯誤的佈局識別和記憶體過度使用；可以透過啟用多列處理和優化效能設定來緩解這些問題。
+**Aspose.PDF 是否與 .NET Framework 和 .NET Core 相容？**  
+是的，它支援包括 .NET Core 在內的多個版本的 .NET 框架。
+
+**從 PDF 提取文字時有哪些常見問題？**  
+問題包括錯誤的佈局識別和記憶體過度使用；可以透過啟用多列處理和優化效能設定來緩解這些問題。
 
 ## 資源
 - [文件](https://reference.aspose.com/pdf/net/)

@@ -162,16 +162,21 @@ Opanowałeś już wyodrębnianie metadanych i walidację szyfrowania za pomocą 
 **Następne kroki:** Rozważ dokładniejsze zapoznanie się z możliwościami Aspose.PDF, przeglądając oficjalną stronę [dokumentacja](https://reference.aspose.com/pdf/java/).
 
 ## Sekcja FAQ
-1. **Jak postępować z zaszyfrowanymi plikami PDF?**
-   - Jeśli `isEncrypted()` zwraca wartość true, użyj metod deszyfrowania udostępnionych przez Aspose.PDF w celu uzyskania dostępu do zawartości.
-2. **Czy mogę wyodrębnić metadane z partii plików PDF?**
-   - Tak, przejrzyj wiele ścieżek plików i zastosuj tę samą logikę dla każdego dokumentu.
-3. **Co zrobić, jeśli mój plik PDF nie zostanie rozpoznany jako prawidłowy?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy jest to oryginalny format pliku PDF.
-4. **Jak mogę zintegrować Aspose.PDF z innymi systemami?**
-   - Użyj interfejsu API Java programu Aspose.PDF do wyodrębnienia danych, a następnie wykorzystaj te informacje w istniejących strukturach lub bazach danych.
-5. **Jakie są najczęstsze błędy występujące podczas korzystania z Aspose.PDF?**
-   - Sprawdź poprawność konfiguracji biblioteki i prawidłowe ścieżki plików. Zapoznaj się z [forum wsparcia](https://forum.aspose.com/c/pdf/10) aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+
+**Jak postępować z zaszyfrowanymi plikami PDF?**  
+Jeśli `isEncrypted()` zwraca wartość true, użyj metod deszyfrowania udostępnionych przez Aspose.PDF w celu uzyskania dostępu do zawartości.
+
+**Czy mogę wyodrębnić metadane z partii plików PDF?**  
+Tak, przejrzyj wiele ścieżek plików i zastosuj tę samą logikę dla każdego dokumentu.
+
+**Co zrobić, jeśli mój plik PDF nie zostanie rozpoznany jako prawidłowy?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy jest to oryginalny format pliku PDF.
+
+**Jak mogę zintegrować Aspose.PDF z innymi systemami?**  
+Użyj interfejsu API Java programu Aspose.PDF do wyodrębnienia danych, a następnie wykorzystaj te informacje w istniejących strukturach lub bazach danych.
+
+**Jakie są najczęstsze błędy występujące podczas korzystania z Aspose.PDF?**  
+Sprawdź poprawność konfiguracji biblioteki i prawidłowe ścieżki plików. Zapoznaj się z [forum wsparcia](https://forum.aspose.com/c/pdf/10) aby uzyskać wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 - **Dokumentacja:** Kompleksowe przewodniki na [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java)

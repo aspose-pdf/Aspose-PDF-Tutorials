@@ -150,16 +150,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak osadzać czcionki w plikach PDF
 Gotowy, aby to wypróbować? Wdróż te kroki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest osadzanie czcionek i dlaczego jest ważne w przypadku plików PDF?**
-   - Osadzanie czcionek zapewnia spójny wygląd tekstu na różnych urządzeniach dzięki uwzględnieniu danych dotyczących czcionek w pliku PDF.
-2. **Czy mogę osadzić tylko wybrane czcionki, a nie wszystkie?**
-   - Tak, możesz selektywnie wybierać czcionki, które chcesz osadzić, zależnie od swoich potrzeb.
-3. **W jaki sposób Aspose.PDF obsługuje licencjonowanie osadzania czcionek?**
-   - Aspose oferuje różne opcje licencjonowania, w tym bezpłatne wersje próbne i licencje tymczasowe w celach ewaluacyjnych.
-4. **Jakie problemy można często napotkać podczas osadzania czcionek?**
-   - Typowe problemy obejmują nieprawidłowe ścieżki czcionek lub nieobsługiwane formaty czcionek. Upewnij się, że ścieżki PDF i pliki czcionek są dostępne i obsługiwane przez Aspose.PDF.
-5. **Czy mogę zautomatyzować proces osadzania czcionek w wielu dokumentach?**
-   - Tak, możesz utworzyć skrypt tego procesu przy użyciu interfejsu API Aspose.PDF, aby sprawnie obsługiwać przetwarzanie wsadowe.
+
+**Czym jest osadzanie czcionek i dlaczego jest ważne w przypadku plików PDF?**  
+Osadzanie czcionek zapewnia spójny wygląd tekstu na różnych urządzeniach dzięki uwzględnieniu danych dotyczących czcionek w pliku PDF.
+
+**Czy mogę osadzić tylko wybrane czcionki, a nie wszystkie?**  
+Tak, możesz selektywnie wybierać czcionki, które chcesz osadzić, zależnie od swoich potrzeb.
+
+**W jaki sposób Aspose.PDF obsługuje licencjonowanie osadzania czcionek?**  
+Aspose oferuje różne opcje licencjonowania, w tym bezpłatne wersje próbne i licencje tymczasowe w celach ewaluacyjnych.
+
+**Jakie problemy można często napotkać podczas osadzania czcionek?**  
+Typowe problemy obejmują nieprawidłowe ścieżki czcionek lub nieobsługiwane formaty czcionek. Upewnij się, że ścieżki PDF i pliki czcionek są dostępne i obsługiwane przez Aspose.PDF.
+
+**Czy mogę zautomatyzować proces osadzania czcionek w wielu dokumentach?**  
+Tak, możesz utworzyć skrypt tego procesu przy użyciu interfejsu API Aspose.PDF, aby sprawnie obsługiwać przetwarzanie wsadowe.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

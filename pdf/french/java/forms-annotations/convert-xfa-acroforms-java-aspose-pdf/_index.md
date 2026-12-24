@@ -90,16 +90,22 @@ Pour des performances optimales :
 En suivant ce guide, vous avez appris à convertir des formulaires XFA en AcroForms avec Aspose.PDF pour Java. Cette compétence améliore la compatibilité de vos PDF et simplifie les flux de travail reposant sur la manipulation de PDF.
 **Prochaines étapes**: Explorez d'autres fonctionnalités d'Aspose.PDF et envisagez de les intégrer dans des applications plus larges telles que des systèmes automatisés de gestion de documents ou des solutions de traitement de données personnalisées.
 ## Section FAQ (H2)
-1. **Qu'est-ce que XFA ?**
-   - Architecture des formulaires XML, une technologie utilisée dans certains formulaires PDF pour gérer les champs de formulaire de manière dynamique.
-2. **Pourquoi convertir XFA en AcroForm ?**
-   - Les AcroForms sont plus largement pris en charge sur diverses plates-formes et applications.
-3. **Puis-je reconvertir un AcroForm en formulaire XFA ?**
-   - Cette conversion n'est pas directement réversible ; il s'agit généralement d'un processus à sens unique pour des raisons de compatibilité.
-4. **Comment gérer les problèmes de licence avec Aspose.PDF ?**
-   - Utilisez l'essai gratuit pour un test initial, demandez une licence temporaire pour toutes les fonctionnalités ou achetez si nécessaire à long terme.
-5. **Quels sont les pièges courants lors de l’utilisation d’Aspose.PDF en Java ?**
-   - Assurez-vous d'installer la version correcte et gérez les chemins de fichiers avec diligence pour éviter les erreurs d'exécution.
+
+**Qu'est-ce que XFA ?**  
+Architecture des formulaires XML, une technologie utilisée dans certains formulaires PDF pour gérer les champs de formulaire de manière dynamique.
+
+**Pourquoi convertir XFA en AcroForm ?**  
+Les AcroForms sont plus largement pris en charge sur diverses plates-formes et applications.
+
+**Puis-je reconvertir un AcroForm en formulaire XFA ?**  
+Cette conversion n'est pas directement réversible ; il s'agit généralement d'un processus à sens unique pour des raisons de compatibilité.
+
+**Comment gérer les problèmes de licence avec Aspose.PDF ?**  
+Utilisez l'essai gratuit pour un test initial, demandez une licence temporaire pour toutes les fonctionnalités ou achetez si nécessaire à long terme.
+
+**Quels sont les pièges courants lors de l’utilisation d’Aspose.PDF en Java ?**  
+Assurez-vous d'installer la version correcte et gérez les chemins de fichiers avec diligence pour éviter les erreurs d'exécution.
+
 ## Ressources
 - **Documentation**: [Référence PDF Java Aspose](https://reference.aspose.com/pdf/java/)
 - **Télécharger**: [Versions PDF d'Aspose pour Java](https://releases.aspose.com/pdf/java/)

@@ -141,16 +141,21 @@ Az Aspose.PDF for .NET elsajátítása a PDF-ek megnyitásához és ablaktulajdo
 További kutatás céljából érdemes lehet ezeket a funkciókat más rendszerekkel integrálni, vagy további Aspose.PDF funkciókkal kísérletezni.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET-hez való használatának fő célja?**
-   - Leegyszerűsíti a PDF-ek létrehozását, kezelését és kezelését a .NET alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.PDF fájlt a projektemhez?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a beállítási részben látható módon.
-3. **Használhatom az Aspose.PDF-et ASP.NET alkalmazásokkal?**
-   - Igen, zökkenőmentesen működik mind a .NET Framework, mind a .NET Core/5+ projektekkel.
-4. **Mi van, ha korlátozásokba ütközöm a próbaverzió használata során?**
-   - Igényeljen ideiglenes licencet a teljes funkcionalitás eléréséhez a próbaidőszak alatt.
-5. **Hol találok további forrásokat az Aspose.PDF-en?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) és további tanulási forrásokat fedezhet fel.
+
+**Mi az Aspose.PDF .NET-hez való használatának fő célja?**  
+Leegyszerűsíti a PDF-ek létrehozását, kezelését és kezelését a .NET alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.PDF fájlt a projektemhez?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a beállítási részben látható módon.
+
+**Használhatom az Aspose.PDF-et ASP.NET alkalmazásokkal?**  
+Igen, zökkenőmentesen működik mind a .NET Framework, mind a .NET Core/5+ projektekkel.
+
+**Mi van, ha korlátozásokba ütközöm a próbaverzió használata során?**  
+Igényeljen ideiglenes licencet a teljes funkcionalitás eléréséhez a próbaidőszak alatt.
+
+**Hol találok további forrásokat az Aspose.PDF-en?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) és további tanulási forrásokat fedezhet fel.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).

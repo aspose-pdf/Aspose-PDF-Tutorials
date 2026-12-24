@@ -183,20 +183,20 @@ Dalam tutorial ini, kami membahas cara membuat dan mengonfigurasi anotasi tautan
 
 ## Bagian FAQ
 
-1. **Apa itu anotasi tautan dalam PDF?**  
-   Anotasi tautan memungkinkan pengguna menavigasi antarbagian dalam PDF atau ke dokumen eksternal, sehingga meningkatkan efisiensi navigasi.
+**Apa itu anotasi tautan dalam PDF?**  
+Anotasi tautan memungkinkan pengguna menavigasi antarbagian dalam PDF atau ke dokumen eksternal, sehingga meningkatkan efisiensi navigasi.
 
-2. **Bisakah saya mengubah warna anotasi secara dinamis?**  
-   Ya, Anda dapat mengatur warna RGB apa pun menggunakan `Color.FromRgb()` metode untuk anotasi Anda.
+**Bisakah saya mengubah warna anotasi secara dinamis?**  
+Ya, Anda dapat mengatur warna RGB apa pun menggunakan `Color.FromRgb()` metode untuk anotasi Anda.
 
-3. **Bagaimana cara menangani beberapa halaman dengan anotasi?**  
-   Ulangi setiap halaman di `Document.Pages` koleksi dan terapkan anotasi sesuai kebutuhan.
+**Bagaimana cara menangani beberapa halaman dengan anotasi?**  
+Ulangi setiap halaman di `Document.Pages` koleksi dan terapkan anotasi sesuai kebutuhan.
 
-4. **Apa yang harus saya lakukan jika saya menemukan kesalahan selama pembuatan anotasi?**  
-   Pastikan jalurnya benar, periksa referensi nol, dan verifikasi bahwa struktur dokumen Anda mendukung perubahan yang dimaksudkan.
+**Apa yang harus saya lakukan jika saya menemukan kesalahan selama pembuatan anotasi?**  
+Pastikan jalurnya benar, periksa referensi nol, dan verifikasi bahwa struktur dokumen Anda mendukung perubahan yang dimaksudkan.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**  
-   Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/pdf/net/) atau forum dukungan mereka untuk panduan terperinci dan bantuan komunitas.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk .NET?**  
+Mengunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/pdf/net/) atau forum dukungan mereka untuk panduan terperinci dan bantuan komunitas.
 
 ## Sumber daya
 

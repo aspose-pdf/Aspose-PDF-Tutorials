@@ -153,16 +153,21 @@ Explore outros recursos do Aspose.PDF experimentando outros tipos de conteúdo, 
 Pronto para experimentar? Coloque em prática o que você aprendeu hoje e comece a criar PDFs mais acessíveis!
 
 ## Seção de perguntas frequentes
-1. **O que é um PDF marcado?**
-   - Um PDF marcado inclui elementos estruturados que fornecem informações semânticas sobre o conteúdo, melhorando a acessibilidade para leitores de tela.
-2. **Como posso obter uma avaliação gratuita do Aspose.PDF?**
-   - Baixe a versão de teste em [Página de lançamento da Aspose](https://releases.aspose.com/pdf/net/).
-3. **Posso usar o Aspose.PDF com o .NET Core?**
-   - Sim, o Aspose.PDF suporta aplicativos .NET Core.
-4. **Para que servem os textos alternativos em PDFs?**
-   - Textos alternativos fornecem descrições para imagens e ilustrações, auxiliando usuários com deficiência visual que dependem de leitores de tela.
-5. **Onde posso obter suporte se tiver problemas com o Aspose.PDF?**
-   - Visite o [Fóruns Aspose](https://forum.aspose.com/c/pdf/10) para apoio e orientação da comunidade.
+
+**O que é um PDF marcado?**  
+Um PDF marcado inclui elementos estruturados que fornecem informações semânticas sobre o conteúdo, melhorando a acessibilidade para leitores de tela.
+
+**Como posso obter uma avaliação gratuita do Aspose.PDF?**  
+Baixe a versão de teste em [Página de lançamento da Aspose](https://releases.aspose.com/pdf/net/).
+
+**Posso usar o Aspose.PDF com o .NET Core?**  
+Sim, o Aspose.PDF suporta aplicativos .NET Core.
+
+**Para que servem os textos alternativos em PDFs?**  
+Textos alternativos fornecem descrições para imagens e ilustrações, auxiliando usuários com deficiência visual que dependem de leitores de tela.
+
+**Onde posso obter suporte se tiver problemas com o Aspose.PDF?**  
+Visite o [Fóruns Aspose](https://forum.aspose.com/c/pdf/10) para apoio e orientação da comunidade.
 
 ## Recursos
 - **Documentação**: Acesse guias completos em [Documentação do Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -150,16 +150,21 @@ En suivant ce guide, vous avez appris à utiliser Aspose.PDF .NET pour améliore
 **Prochaines étapes**Expérimentez des fonctionnalités supplémentaires offertes par Aspose.PDF, telles que la création de formulaires ou les signatures numériques, pour étendre davantage vos capacités de traitement de documents.
 
 ## Section FAQ
-1. **Comment définir une langue pour mon PDF à l'aide d'Aspose.PDF ?**
-   - Utiliser `SetLanguage("en-US")` sur le `ITaggedContent` objet.
-2. **Puis-je ajouter plusieurs sections dans un document PDF ?**
-   - Oui, créez et ajoutez plusieurs `SectElement` objets à l'élément racine.
-3. **À quoi servent les balises personnalisées dans Aspose.PDF ?**
-   - Ils définissent des rôles sémantiques au sein de votre contenu, aidant ainsi les outils d'accessibilité.
-4. **Est-il possible d'enregistrer des PDF avec des métadonnées spécifiques à l'aide d'Aspose.PDF ?**
-   - Oui, vous pouvez définir diverses propriétés de métadonnées avant d’enregistrer le document.
-5. **Puis-je utiliser Aspose.PDF dans un projet commercial ?**
-   - Absolument, mais assurez-vous de disposer d'une licence appropriée pour une utilisation commerciale.
+
+**Comment définir une langue pour mon PDF à l'aide d'Aspose.PDF ?**  
+Utiliser `SetLanguage("en-US")` sur le `ITaggedContent` objet.
+
+**Puis-je ajouter plusieurs sections dans un document PDF ?**  
+Oui, créez et ajoutez plusieurs `SectElement` objets à l'élément racine.
+
+**À quoi servent les balises personnalisées dans Aspose.PDF ?**  
+Ils définissent des rôles sémantiques au sein de votre contenu, aidant ainsi les outils d'accessibilité.
+
+**Est-il possible d'enregistrer des PDF avec des métadonnées spécifiques à l'aide d'Aspose.PDF ?**  
+Oui, vous pouvez définir diverses propriétés de métadonnées avant d’enregistrer le document.
+
+**Puis-je utiliser Aspose.PDF dans un projet commercial ?**  
+Absolument, mais assurez-vous de disposer d'une licence appropriée pour une utilisation commerciale.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

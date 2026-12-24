@@ -144,16 +144,21 @@ Most már rendelkezik azzal a tudással, hogy szöveget kinyerjen a PDF dokument
 Készen állsz a kezdésre? Merülj el a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/) részletesebb információkért!
 
 ## GYIK szekció
-1. **Mi az a bélyegzőjegyzet egy PDF-ben?**
-   - Vizuális jelölés, amely a jóváhagyást, a felülvizsgálati állapotot vagy a dokumentum hitelesítését jelzi.
-2. **Hogyan kezelhetek több bélyegzőjegyzetet egy oldalon?**
-   - Ismételje át a `Annotations` gyűjteményt, és hasonló logikát alkalmazzon minden feldolgozandó elemre.
-3. **Ki tudok nyerni szöveget más annotációtípusokból az Aspose.PDF segítségével?**
-   - Igen, az Aspose.PDF különféle annotációtípusokat támogat; a konkrét módszereket a dokumentációban találja.
-4. **Mit tegyek, ha lejárt a jogosítványom, vagy még nem igényeltem?**
-   - Alkalmazzon ideiglenes vagy megvásárolt licencet a teljes funkcionalitás feloldásához és a korlátozások eltávolításához.
-5. **Lehetséges ezt a funkciót integrálni egy meglévő Java alkalmazásba?**
-   - Abszolút! Az Aspose.PDF API-ját a meglévő munkafolyamatokba való zökkenőmentes integrációra tervezték.
+
+**Mi az a bélyegzőjegyzet egy PDF-ben?**  
+Vizuális jelölés, amely a jóváhagyást, a felülvizsgálati állapotot vagy a dokumentum hitelesítését jelzi.
+
+**Hogyan kezelhetek több bélyegzőjegyzetet egy oldalon?**  
+Ismételje át a `Annotations` gyűjteményt, és hasonló logikát alkalmazzon minden feldolgozandó elemre.
+
+**Ki tudok nyerni szöveget más annotációtípusokból az Aspose.PDF segítségével?**  
+Igen, az Aspose.PDF különféle annotációtípusokat támogat; a konkrét módszereket a dokumentációban találja.
+
+**Mit tegyek, ha lejárt a jogosítványom, vagy még nem igényeltem?**  
+Alkalmazzon ideiglenes vagy megvásárolt licencet a teljes funkcionalitás feloldásához és a korlátozások eltávolításához.
+
+**Lehetséges ezt a funkciót integrálni egy meglévő Java alkalmazásba?**  
+Abszolút! Az Aspose.PDF API-ját a meglévő munkafolyamatokba való zökkenőmentes integrációra tervezték.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

@@ -149,20 +149,20 @@ Gotowy do wdrożenia? Wypróbuj w swoim kolejnym projekcie i usprawnij proces ko
 
 ## Sekcja FAQ
 
-1. **Jakie formaty plików oprócz XML obsługuje konwersję Aspose.PDF?**
-   - Aspose.PDF obsługuje różne formaty, w tym HTML, XPS i typy obrazów.
+**Jakie formaty plików oprócz XML obsługuje konwersję Aspose.PDF?**  
+Aspose.PDF obsługuje różne formaty, w tym HTML, XPS i typy obrazów.
 
-2. **Czy mogę dostosować układ pliku PDF podczas konwersji z pliku XML?**
-   - Tak, zdefiniuj style i struktury w pliku XML, aby wpłynąć na ostateczny wygląd pliku PDF.
+**Czy mogę dostosować układ pliku PDF podczas konwersji z pliku XML?**  
+Tak, zdefiniuj style i struktury w pliku XML, aby wpłynąć na ostateczny wygląd pliku PDF.
 
-3. **Czy można dodawać podpisy cyfrowe do generowanych plików PDF?**
-   - Oczywiście! Aspose.PDF oferuje opcje dodawania podpisów cyfrowych w celu zapewnienia integralności dokumentu.
+**Czy można dodawać podpisy cyfrowe do generowanych plików PDF?**  
+Oczywiście! Aspose.PDF oferuje opcje dodawania podpisów cyfrowych w celu zapewnienia integralności dokumentu.
 
-4. **Jak efektywnie obsługiwać duże pliki XML za pomocą Aspose.PDF?**
-   - Przetwarzaj duże pliki w częściach lub korzystaj z technik przetwarzania równoległego.
+**Jak efektywnie obsługiwać duże pliki XML za pomocą Aspose.PDF?**  
+Przetwarzaj duże pliki w częściach lub korzystaj z technik przetwarzania równoległego.
 
-5. **Gdzie mogę znaleźć więcej materiałów i wsparcia, jeśli zajdzie taka potrzeba?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe przewodniki lub dołączyć do nich [forum wsparcia](https://forum.aspose.com/c/pdf/10) w celu uzyskania pomocy społecznej.
+**Gdzie mogę znaleźć więcej materiałów i wsparcia, jeśli zajdzie taka potrzeba?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe przewodniki lub dołączyć do nich [forum wsparcia](https://forum.aspose.com/c/pdf/10) w celu uzyskania pomocy społecznej.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj przewodniki na [Aspose.PDF .NET Referencja](https://reference.aspose.com/pdf/net/)

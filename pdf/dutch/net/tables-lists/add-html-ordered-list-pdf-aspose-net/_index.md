@@ -187,20 +187,20 @@ Klaar om het uit te proberen? Implementeer de oplossing en zie hoe het uw projec
 
 ## FAQ-sectie
 
-1. **Hoe los ik het probleem op als mijn HTML-inhoud niet correct wordt weergegeven?**  
-   Zorg ervoor dat uw HTML-syntaxis correct is en wordt ondersteund door Aspose.PDF. Controleer op niet-ondersteunde tags of attributen.
+**Hoe los ik het probleem op als mijn HTML-inhoud niet correct wordt weergegeven?**  
+Zorg ervoor dat uw HTML-syntaxis correct is en wordt ondersteund door Aspose.PDF. Controleer op niet-ondersteunde tags of attributen.
 
-2. **Kan ik meerdere HTML-fragmenten aan één PDF-pagina toevoegen?**  
-   Ja, u kunt meerdere `HtmlFragment` objecten op dezelfde pagina's alineaverzameling.
+**Kan ik meerdere HTML-fragmenten aan één PDF-pagina toevoegen?**  
+Ja, u kunt meerdere `HtmlFragment` objecten op dezelfde pagina's alineaverzameling.
 
-3. **Is het mogelijk om mijn lijsten te stylen met CSS wanneer ik HtmlFragment gebruik?**  
-   Hoewel directe CSS-ondersteuning beperkt is, worden inline-stijlen binnen uw HTML-inhoud toegepast in de PDF.
+**Is het mogelijk om mijn lijsten te stylen met CSS wanneer ik HtmlFragment gebruik?**  
+Hoewel directe CSS-ondersteuning beperkt is, worden inline-stijlen binnen uw HTML-inhoud toegepast in de PDF.
 
-4. **Hoe ga ik om met licenties voor grootschalige applicaties?**  
-   Overweeg de aanschaf van een commerciële licentie als u het programma uitgebreider wilt gebruiken dan de grenzen van de proefperiode.
+**Hoe ga ik om met licenties voor grootschalige applicaties?**  
+Overweeg de aanschaf van een commerciële licentie als u het programma uitgebreider wilt gebruiken dan de grenzen van de proefperiode.
 
-5. **Wat zijn enkele veelvoorkomende problemen bij het converteren van HTML naar PDF?**  
-   Veelvoorkomende problemen zijn onder meer niet-ondersteunde tags, onjuiste styling en prestatieproblemen bij complexe lay-outs.
+**Wat zijn enkele veelvoorkomende problemen bij het converteren van HTML naar PDF?**  
+Veelvoorkomende problemen zijn onder meer niet-ondersteunde tags, onjuiste styling en prestatieproblemen bij complexe lay-outs.
 
 ## Bronnen
 

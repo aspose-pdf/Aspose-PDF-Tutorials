@@ -167,20 +167,20 @@ Sepanjang tutorial ini, kami mengeksplorasi cara memanipulasi anotasi PDF menggu
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah anotasi dalam PDF menggunakan C#?**
-   - Menggunakan `PdfAnnotationEditor` dan metodenya untuk memuat, memodifikasi, dan menyimpan berkas PDF Anda dengan anotasi yang diperbarui.
+**Bagaimana cara mengubah anotasi dalam PDF menggunakan C#?**  
+Menggunakan `PdfAnnotationEditor` dan metodenya untuk memuat, memodifikasi, dan menyimpan berkas PDF Anda dengan anotasi yang diperbarui.
 
-2. **Bisakah saya menghapus jenis anotasi tertentu?**
-   - Ya, gunakan `DeleteAnnotation` metode yang menentukan jenis yang ingin Anda hapus.
+**Bisakah saya menghapus jenis anotasi tertentu?**  
+Ya, gunakan `DeleteAnnotation` metode yang menentukan jenis yang ingin Anda hapus.
 
-3. **Apa sajakah kegunaan praktis untuk fitur anotasi Aspose.PDF?**
-   - Aplikasi meliputi peninjauan dokumen, peningkatan materi pendidikan, pengelolaan dokumen hukum, pelacakan proyek, dan pemasaran.
+**Apa sajakah kegunaan praktis untuk fitur anotasi Aspose.PDF?**  
+Aplikasi meliputi peninjauan dokumen, peningkatan materi pendidikan, pengelolaan dokumen hukum, pelacakan proyek, dan pemasaran.
 
-4. **Bagaimana cara mengimpor anotasi dari PDF lain?**
-   - Memanfaatkan `ImportAnnotations` metode untuk memasukkan anotasi ke dalam dokumen Anda saat ini.
+**Bagaimana cara mengimpor anotasi dari PDF lain?**  
+Memanfaatkan `ImportAnnotations` metode untuk memasukkan anotasi ke dalam dokumen Anda saat ini.
 
-5. **Apakah ada pertimbangan kinerja saat bekerja dengan PDF berukuran besar?**
-   - Ya, pastikan penggunaan sumber daya yang efisien dengan membuang objek secara benar dan pertimbangkan pemrosesan batch untuk kinerja yang lebih baik.
+**Apakah ada pertimbangan kinerja saat bekerja dengan PDF berukuran besar?**  
+Ya, pastikan penggunaan sumber daya yang efisien dengan membuang objek secara benar dan pertimbangkan pemrosesan batch untuk kinerja yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

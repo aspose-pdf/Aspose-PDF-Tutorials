@@ -132,16 +132,21 @@ En esta guía, aprendió a recuperar el número de páginas de documentos PDF co
 **Próximos pasos:** Explore más funciones de Aspose.PDF profundizando en sus [documentación](https://reference.aspose.com/pdf/java/)Intente integrar otras funcionalidades de manipulación de PDF para mejorar las capacidades de su aplicación.
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito principal de recuperar el número de páginas en archivos PDF?**
-   - Gestionar y organizar documentos de forma eficaz en función de su longitud o volumen de contenido.
-2. **¿Puedo usar Aspose.PDF para Java sin una licencia?**
-   - Sí, puedes probarlo con una prueba gratuita, pero estás limitado a funciones de evaluación.
-3. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Utilice el procesamiento por lotes y optimice el uso de la memoria cerrando los documentos después de su uso.
-4. **¿Existe alguna limitación en el número de páginas que puedo procesar?**
-   - Aspose.PDF está diseñado para manejar documentos extensos, pero siempre monitorea el rendimiento para operaciones a gran escala.
-5. **¿Se puede utilizar esta biblioteca en un proyecto comercial?**
-   - Sí, pero asegúrese de tener una licencia adecuada si su caso de uso requiere acceso a todas las funciones.
+**¿Cuál es el propósito principal de recuperar el número de páginas en archivos PDF?**  
+Gestionar y organizar documentos de forma eficaz en función de su longitud o volumen de contenido.
+
+**¿Puedo usar Aspose.PDF para Java sin una licencia?**  
+Sí, puedes probarlo con una prueba gratuita, pero estás limitado a funciones de evaluación.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Utilice el procesamiento por lotes y optimice el uso de la memoria cerrando los documentos después de su uso.
+
+**¿Existe alguna limitación en el número de páginas que puedo procesar?**  
+Aspose.PDF está diseñado para manejar documentos extensos, pero siempre monitorea el rendimiento para operaciones a gran escala.
+
+**¿Se puede utilizar esta biblioteca en un proyecto comercial?**  
+Sí, pero asegúrese de tener una licencia adecuada si su caso de uso requiere acceso a todas las funciones.
+
 ## Recursos
 
 - **Documentación:** [Documentación de Java en PDF de Aspose](https://reference.aspose.com/pdf/java/)

@@ -134,16 +134,21 @@ Most már megtanultad, hogyan kinyerhetsz könyvjelzőket PDF fájlokból az Asp
 Fedezze fel az Aspose.PDF egyéb funkcióit, például a szerkesztést vagy a könyvjelzők hozzáadását, és fontolja meg megoldása integrálását nagyobb rendszerekbe a munkafolyamatok automatizálásának javítása érdekében.
 
 ## GYIK szekció
-1. **Mi az a könyvjelző egy PDF-ben?**
-   - A könyvjelző interaktív hivatkozásként működik a PDF dokumentum adott szakaszaihoz.
-2. **Ki tudom nyerni a könyvjelzőket titkosított PDF-ekből?**
-   - Igen, de szükséged lesz a megfelelő engedélyekre vagy visszafejtési kulcsra.
-3. **Hogyan kezeljem a hibákat a kivonás során?**
-   - Implementálj try-catch blokkokat, és nézd meg az Aspose.PDF dokumentációját a hibakódokért és a hibakezelési technikákért.
-4. **Lehetséges a meglévő könyvjelzők módosítása?**
-   - Feltétlenül! Használd `EditBookmark` A PdfBookmarkEditor osztályban elérhető metódusok.
-5. **Képes az Aspose.PDF több PDF kötegelt feldolgozására?**
-   - Igen, végigmehetsz egy fájlkönyvtáron, és alkalmazhatod a kinyerési logikát minden egyes dokumentumra.
+
+**Mi az a könyvjelző egy PDF-ben?**  
+A könyvjelző interaktív hivatkozásként működik a PDF dokumentum adott szakaszaihoz.
+
+**Ki tudom nyerni a könyvjelzőket titkosított PDF-ekből?**  
+Igen, de szükséged lesz a megfelelő engedélyekre vagy visszafejtési kulcsra.
+
+**Hogyan kezeljem a hibákat a kivonás során?**  
+Implementálj try-catch blokkokat, és nézd meg az Aspose.PDF dokumentációját a hibakódokért és a hibakezelési technikákért.
+
+**Lehetséges a meglévő könyvjelzők módosítása?**  
+Feltétlenül! Használd `EditBookmark` A PdfBookmarkEditor osztályban elérhető metódusok.
+
+**Képes az Aspose.PDF több PDF kötegelt feldolgozására?**  
+Igen, végigmehetsz egy fájlkönyvtáron, és alkalmazhatod a kinyerési logikát minden egyes dokumentumra.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -132,20 +132,20 @@ Dans ce tutoriel, nous avons découvert comment convertir des fichiers PDF au fo
 
 ## Section FAQ
 
-1. **Qu'est-ce que PDF/A-3B ?**
-   - PDF/A-3B est une version normalisée ISO du PDF spécialisée dans la conservation numérique à long terme.
-   
-2. **Puis-je utiliser Aspose.PDF avec d'autres versions de .NET ?**
-   - Oui, il prend en charge .NET Framework et .NET Core (3.0+).
-   
-3. **Comment gérer les erreurs de conversion ?**
-   - Utiliser `ConvertErrorAction.Delete` pour gérer les éléments non convertibles.
-   
-4. **Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/).
-   
-5. **Quels sont les problèmes courants liés à la conversion PDF ?**
-   - Des fichiers d'entrée inaccessibles ou des types de contenu non pris en charge peuvent entraîner des erreurs.
+**Qu'est-ce que PDF/A-3B ?**  
+PDF/A-3B est une version normalisée ISO du PDF spécialisée dans la conservation numérique à long terme.
+
+**Puis-je utiliser Aspose.PDF avec d'autres versions de .NET ?**  
+Oui, il prend en charge .NET Framework et .NET Core (3.0+).
+
+**Comment gérer les erreurs de conversion ?**  
+Utiliser `ConvertErrorAction.Delete` pour gérer les éléments non convertibles.
+
+**Où puis-je trouver plus de ressources sur Aspose.PDF pour .NET ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/).
+
+**Quels sont les problèmes courants liés à la conversion PDF ?**  
+Des fichiers d'entrée inaccessibles ou des types de contenu non pris en charge peuvent entraîner des erreurs.
 
 ## Ressources
 

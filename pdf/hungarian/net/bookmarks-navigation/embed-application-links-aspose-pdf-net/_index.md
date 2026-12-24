@@ -135,16 +135,20 @@ Részletesebb útmutatásért vagy segítségért látogasson el a következő o
 
 ## GYIK szekció
 
-1. **Beágyazhatok alkalmazáslinkeket PDF-ekbe C# használata nélkül?**
-   - Igen, az Aspose.PDF Java és Python nyelven is elérhető.
-2. **Milyen korlátai vannak az alkalmazáslinkek Aspose.PDF-be ágyazásának?**
-   - Győződjön meg arról, hogy a célfájlok vagy alkalmazások elérhetők ott, ahol a PDF-et használni fogja.
-3. **Hogyan oldhatom meg a nem működő linkek hibáit?**
-   - Ellenőrizze a fájlelérési utakat, az akadálymentességet, és győződjön meg arról, hogy a téglalap koordinátái a látható oldalterületekhez illeszkednek.
-4. **Lehetséges olyan linkeket létrehozni, amelyek URL-eket nyitnak meg helyi fájlok helyett?**
-   - Igen, használjon olyan módszereket, mint `CreateWebLink` weboldalak esetében.
-5. **Testreszabhatom az alkalmazáslinkek megjelenését a PDF fájlokban?**
-   - Testreszabás téglalap tulajdonságainak módosításával vagy megjegyzések használatával.
+**Beágyazhatok alkalmazáslinkeket PDF-ekbe C# használata nélkül?**  
+Igen, az Aspose.PDF Java és Python nyelven is elérhető.
+
+**Milyen korlátai vannak az alkalmazáslinkek Aspose.PDF-be ágyazásának?**  
+Győződjön meg arról, hogy a célfájlok vagy alkalmazások elérhetők ott, ahol a PDF-et használni fogja.
+
+**Hogyan oldhatom meg a nem működő linkek hibáit?**  
+Ellenőrizze a fájlelérési utakat, az akadálymentességet, és győződjön meg arról, hogy a téglalap koordinátái a látható oldalterületekhez illeszkednek.
+
+**Lehetséges olyan linkeket létrehozni, amelyek URL-eket nyitnak meg helyi fájlok helyett?**  
+Igen, használjon olyan módszereket, mint `CreateWebLink` weboldalak esetében.
+
+**Testreszabhatom az alkalmazáslinkek megjelenését a PDF fájlokban?**  
+Testreszabás téglalap tulajdonságainak módosításával vagy megjegyzések használatával.
 
 ## Erőforrás
 - **Dokumentáció**Útmutatók és API-referenciák itt: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/).

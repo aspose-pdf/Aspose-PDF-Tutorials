@@ -105,16 +105,21 @@ Siguiendo esta guía, ha aprendido a reducir eficazmente el tamaño de sus docum
 Explore más características de Aspose.PDF profundizando en su documentación completa y experimentando con diferentes configuraciones de optimización.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el beneficio de reducir el tamaño de los archivos PDF?**
-   - Reduce el tamaño de los archivos, mejorando la eficiencia del almacenamiento y la capacidad de compartirlos.
-2. **¿Puedo seguir viendo imágenes de alta calidad después de la compresión?**
-   - Sí, Aspose.PDF optimiza sin degradar significativamente la calidad de la imagen.
-3. **¿Es necesario tener una licencia para todas las funciones?**
-   - Se necesita una licencia temporal o completa para tener una funcionalidad completa más allá del período de prueba.
-4. **¿Cómo afecta esto a las anotaciones PDF existentes?**
-   - Las anotaciones se conservan a menos que se eliminen explícitamente durante la optimización.
-5. **¿Puedo automatizar este proceso en modo batch?**
-   - Sí, cree un script para estas operaciones para manejar múltiples archivos de manera eficiente.
+
+**¿Cuál es el beneficio de reducir el tamaño de los archivos PDF?**  
+Reduce el tamaño de los archivos, mejorando la eficiencia del almacenamiento y la capacidad de compartirlos.
+
+**¿Puedo seguir viendo imágenes de alta calidad después de la compresión?**  
+Sí, Aspose.PDF optimiza sin degradar significativamente la calidad de la imagen.
+
+**¿Es necesario tener una licencia para todas las funciones?**  
+Se necesita una licencia temporal o completa para tener una funcionalidad completa más allá del período de prueba.
+
+**¿Cómo afecta esto a las anotaciones PDF existentes?**  
+Las anotaciones se conservan a menos que se eliminen explícitamente durante la optimización.
+
+**¿Puedo automatizar este proceso en modo batch?**  
+Sí, cree un script para estas operaciones para manejar múltiples archivos de manera eficiente.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

@@ -93,16 +93,21 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 Bằng cách làm theo hướng dẫn này, bạn có thể tự động sao chép trường trong tài liệu PDF bằng Aspose.PDF và C#. Điều này giúp tiết kiệm thời gian đồng thời đảm bảo tính chính xác và nhất quán trong các tác vụ xử lý tài liệu. Khám phá thêm các tính năng của Aspose.PDF như trích xuất văn bản hoặc ký kỹ thuật số để nâng cao khả năng của bạn hơn nữa!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng Trình quản lý gói NuGet: Tìm kiếm "Aspose.PDF" và nhấp vào Cài đặt.
-2. **Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc mua giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng.
-3. **Điều gì xảy ra nếu trường cần sao chép không tồn tại?**
-   - Thao tác này sẽ thất bại; hãy đảm bảo tên trường là chính xác trước khi sao chép.
-4. **Có thể sao chép các trường giữa các tệp PDF khác nhau không?**
-   - Có, bằng cách mở cả tài liệu nguồn và tài liệu đích bằng `FormEditor`.
-5. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Xử lý các trang theo từng bước và sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các luồng sau khi sử dụng.
+
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng Trình quản lý gói NuGet: Tìm kiếm "Aspose.PDF" và nhấp vào Cài đặt.
+
+**Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc mua giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng.
+
+**Điều gì xảy ra nếu trường cần sao chép không tồn tại?**  
+Thao tác này sẽ thất bại; hãy đảm bảo tên trường là chính xác trước khi sao chép.
+
+**Có thể sao chép các trường giữa các tệp PDF khác nhau không?**  
+Có, bằng cách mở cả tài liệu nguồn và tài liệu đích bằng `FormEditor`.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Xử lý các trang theo từng bước và sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các luồng sau khi sử dụng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

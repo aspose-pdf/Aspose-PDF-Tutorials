@@ -117,20 +117,21 @@ Você aprendeu a definir informações de documentos PDF usando o Aspose.PDF par
 **Chamada para ação**: Implemente esta solução em seu próximo projeto para melhorar o manuseio de documentos PDF!
 
 ## Seção de perguntas frequentes
-1. **Posso definir metadados sem instalar o Aspose.PDF no meu servidor?**
-   - Sim, use a versão em nuvem do Aspose.PDF se a instalação local for um problema.
 
-2. **É possível editar vários PDFs de uma vez usando esse método?**
-   - Enquanto `PdfFileInfo` processa um arquivo por vez, você pode percorrer vários arquivos no código do seu aplicativo.
+**Posso definir metadados sem instalar o Aspose.PDF no meu servidor?**  
+Sim, use a versão em nuvem do Aspose.PDF se a instalação local for um problema.
 
-3. **Quais outros campos de metadados posso definir com Aspose.PDF?**
-   - Além do autor e do título, você pode definir assuntos, criadores, produtores, etc., usando métodos semelhantes.
+**É possível editar vários PDFs de uma vez usando esse método?**  
+Enquanto `PdfFileInfo` processa um arquivo por vez, você pode percorrer vários arquivos no código do seu aplicativo.
 
-4. **Como lidar com PDFs criptografados?**
-   - Descriptografe o documento primeiro, se necessário, e depois prossiga com a configuração dos metadados.
+**Quais outros campos de metadados posso definir com Aspose.PDF?**  
+Além do autor e do título, você pode definir assuntos, criadores, produtores, etc., usando métodos semelhantes.
 
-5. **A configuração de metadados afeta o conteúdo original do PDF?**
-   - Não, ele apenas atualiza as propriedades de informações do arquivo sem alterar seu conteúdo.
+**Como lidar com PDFs criptografados?**  
+Descriptografe o documento primeiro, se necessário, e depois prossiga com a configuração dos metadados.
+
+**A configuração de metadados afeta o conteúdo original do PDF?**  
+Não, ele apenas atualiza as propriedades de informações do arquivo sem alterar seu conteúdo.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -128,16 +128,21 @@ Untuk memastikan kinerja lancar saat menggunakan Aspose.PDF:
 Dalam panduan ini, kami telah menjelajahi cara menambahkan stempel halaman menggunakan Aspose.PDF untuk .NET. Dengan mengikuti langkah-langkah ini, Anda dapat menyempurnakan dokumen PDF Anda dengan stempel atau tanda air khusus yang disesuaikan dengan halaman tertentu. Pertimbangkan untuk bereksperimen lebih lanjut dengan menjelajahi fitur-fitur Aspose.PDF lainnya, seperti menambahkan header dan footer atau memanipulasi pengaturan keamanan dokumen.
 
 ## Bagian FAQ
-1. **Apa kegunaan utama Aspose.PDF untuk .NET?**
-   - Digunakan untuk membuat, mengedit, dan mengonversi dokumen PDF dalam lingkungan .NET.
-2. **Bagaimana cara memastikan prangko saya muncul dengan benar pada halaman?**
-   - Sesuaikan `SetOrigin` koordinat untuk memposisikan prangko Anda secara tepat.
-3. **Bisakah saya menempelkan prangko pada semua halaman dokumen?**
-   - Ya, dengan pengaturan `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Apa yang harus saya lakukan jika aplikasi saya berjalan lambat saat memproses PDF?**
-   - Periksa manajemen sumber daya dan pertimbangkan pemrosesan asinkron untuk operasi batch besar.
-5. **Bagaimana saya bisa mendapatkan bantuan dengan masalah Aspose.PDF?**
-   - Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan.
+
+**Apa kegunaan utama Aspose.PDF untuk .NET?**  
+Digunakan untuk membuat, mengedit, dan mengonversi dokumen PDF dalam lingkungan .NET.
+
+**Bagaimana cara memastikan prangko saya muncul dengan benar pada halaman?**  
+Sesuaikan `SetOrigin` koordinat untuk memposisikan prangko Anda secara tepat.
+
+**Bisakah saya menempelkan prangko pada semua halaman dokumen?**  
+Ya, dengan pengaturan `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Apa yang harus saya lakukan jika aplikasi saya berjalan lambat saat memproses PDF?**  
+Periksa manajemen sumber daya dan pertimbangkan pemrosesan asinkron untuk operasi batch besar.
+
+**Bagaimana saya bisa mendapatkan bantuan dengan masalah Aspose.PDF?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi**: Pelajari lebih dalam fitur-fitur di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/)

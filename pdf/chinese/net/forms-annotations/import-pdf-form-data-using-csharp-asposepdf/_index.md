@@ -129,16 +129,21 @@ form.Save(dataDir + "ImportDataFromPdf_out.pdf");
 - 探索 Aspose.PDF 的综合文档以了解更多功能。
 
 ## 常见问题解答部分
-1. **什么是.FDF文件？**
-   - FDF（表单数据格式）文件存储可导入 PDF 文档的表单字段数据。它通常用于在应用程序之间交换表单信息。
-2. **我可以直接从 Excel 或 CSV 文件导入数据吗？**
-   - 不是直接的，但您可以在将这些格式导入 PDF 之前，使用脚本或中间软件将它们转换为 FDF。
-3. **Aspose.PDF 是否与 .NET Core 和 .NET 5+ 兼容？**
-   - 是的，Aspose.PDF 支持 .NET Core，以及 .NET 5 及更高版本等最新版本。
-4. **使用 Aspose.PDF 的系统要求是什么？**
-   - 确保您的环境符合 .NET Framework 或 .NET Core/5+/6+ 规范。
-5. **如何解决 Aspose.PDF 导入错误？**
-   - 检查文件路径，确保许可证设置正确，并验证 PDF 表单字段和 FDF 内容之间的数据格式兼容性。
+
+**什么是.FDF文件？**  
+FDF（表单数据格式）文件存储可导入 PDF 文档的表单字段数据。它通常用于在应用程序之间交换表单信息。
+
+**我可以直接从 Excel 或 CSV 文件导入数据吗？**  
+不是直接的，但您可以在将这些格式导入 PDF 之前，使用脚本或中间软件将它们转换为 FDF。
+
+**Aspose.PDF 是否与 .NET Core 和 .NET 5+ 兼容？**  
+是的，Aspose.PDF 支持 .NET Core，以及 .NET 5 及更高版本等最新版本。
+
+**使用 Aspose.PDF 的系统要求是什么？**  
+确保您的环境符合 .NET Framework 或 .NET Core/5+/6+ 规范。
+
+**如何解决 Aspose.PDF 导入错误？**  
+检查文件路径，确保许可证设置正确，并验证 PDF 表单字段和 FDF 内容之间的数据格式兼容性。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

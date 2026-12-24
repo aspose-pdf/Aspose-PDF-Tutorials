@@ -176,11 +176,21 @@ Az útmutató követésével megtanultad, hogyan adhatsz hozzá FreeText jegyzet
 Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a projektedben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for .NET fájlt?** Ez egy hatékony könyvtár PDF fájlok programozott létrehozásához, szerkesztéséhez és kezeléséhez.
-2. **Egyszerre elláthatom a PDF dokumentum összes oldalát jegyzetekkel?** Igen, végigmehetsz rajta `pdfDocument.Pages` jegyzetek hozzáadásához több oldalhoz.
-3. **Hogyan távolíthatok el egy jegyzetet egy PDF-ből?** Hozzáférés az adott megjegyzéshez az indexén keresztül, és a `Annotations.Delete(index)` módszer.
-4. **Vannak-e korlátozások a szövegstílusokra vonatkozóan a FreeTextAnnotations használatával?** Testreszabhatod a betűtípust, a méretet és a színt, de be kell tartanod az Aspose.PDF által támogatott formátumokat.
-5. **Mi van, ha hibákat tapasztalok a dokumentum mentése során?** Győződjön meg arról, hogy minden elérési út helyes, és hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
+
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy hatékony könyvtár PDF fájlok programozott létrehozásához, szerkesztéséhez és kezeléséhez.
+
+**Egyszerre elláthatom a PDF dokumentum összes oldalát jegyzetekkel?**  
+Igen, végigmehetsz rajta `pdfDocument.Pages` jegyzetek hozzáadásához több oldalhoz.
+
+**Hogyan távolíthatok el egy jegyzetet egy PDF-ből?**  
+Hozzáférés az adott megjegyzéshez az indexén keresztül, és a `Annotations.Delete(index)` módszer.
+
+**Vannak-e korlátozások a szövegstílusokra vonatkozóan a FreeTextAnnotations használatával?**  
+Testreszabhatod a betűtípust, a méretet és a színt, de be kell tartanod az Aspose.PDF által támogatott formátumokat.
+
+**Mi van, ha hibákat tapasztalok a dokumentum mentése során?**  
+Győződjön meg arról, hogy minden elérési út helyes, és hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

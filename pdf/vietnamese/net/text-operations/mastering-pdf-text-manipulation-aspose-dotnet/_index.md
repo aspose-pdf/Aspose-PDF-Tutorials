@@ -133,16 +133,22 @@ Bạn đã học cách thêm và định dạng văn bản trong PDF bằng Aspo
 ### Các bước tiếp theo
 Hãy thử nghiệm với nhiều tùy chọn kiểu dáng khác nhau và tích hợp Aspose.PDF vào các dự án hiện tại của bạn để tận mắt chứng kiến những lợi ích.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
-2. **Làm thế nào để thêm văn bản vào một vị trí cụ thể trong PDF?**
-   - Sử dụng `Position` tài sản của một `TextFragment`.
-3. **Tôi có thể thay đổi kích thước phông chữ của văn bản không?**
-   - Vâng, thiết lập `FontSize` tài sản trong `TextState`.
-4. **Một số trường hợp sử dụng phổ biến của Aspose.PDF là gì?**
-   - Tạo báo cáo, hóa đơn, biểu mẫu và tài liệu tiếp thị.
-5. **Có thể thêm các yếu tố tương tác như siêu liên kết không?**
-   - Chắc chắn rồi! Sử dụng `LinkAnnotation` lớp để thêm các liên kết có thể nhấp vào.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, chỉnh sửa và chuyển đổi các tệp PDF trong các ứng dụng .NET.
+
+**Làm thế nào để thêm văn bản vào một vị trí cụ thể trong PDF?**  
+Sử dụng `Position` tài sản của một `TextFragment`.
+
+**Tôi có thể thay đổi kích thước phông chữ của văn bản không?**  
+Vâng, thiết lập `FontSize` tài sản trong `TextState`.
+
+**Một số trường hợp sử dụng phổ biến của Aspose.PDF là gì?**  
+Tạo báo cáo, hóa đơn, biểu mẫu và tài liệu tiếp thị.
+
+**Có thể thêm các yếu tố tương tác như siêu liên kết không?**  
+Chắc chắn rồi! Sử dụng `LinkAnnotation` lớp để thêm các liên kết có thể nhấp vào.
+
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Tải xuống Aspose.PDF cho .NET](https://releases.aspose.com/pdf/net/)

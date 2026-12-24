@@ -167,20 +167,20 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách thao tác ch
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để sửa đổi chú thích trong PDF bằng C#?**
-   - Sử dụng `PdfAnnotationEditor` và các phương pháp tải, chỉnh sửa và lưu tệp PDF của bạn với các chú thích được cập nhật.
+**Làm thế nào để sửa đổi chú thích trong PDF bằng C#?**  
+Sử dụng `PdfAnnotationEditor` và các phương pháp tải, chỉnh sửa và lưu tệp PDF của bạn với các chú thích được cập nhật.
 
-2. **Tôi có thể xóa một số loại chú thích cụ thể không?**
-   - Vâng, sử dụng `DeleteAnnotation` phương pháp chỉ định loại bạn muốn xóa.
+**Tôi có thể xóa một số loại chú thích cụ thể không?**  
+Vâng, sử dụng `DeleteAnnotation` phương pháp chỉ định loại bạn muốn xóa.
 
-3. **Một số ứng dụng thực tế của tính năng chú thích trong Aspose.PDF là gì?**
-   - Các ứng dụng bao gồm rà soát tài liệu, cải thiện tài liệu giáo dục, quản lý tài liệu pháp lý, theo dõi dự án và tiếp thị.
+**Một số ứng dụng thực tế của tính năng chú thích trong Aspose.PDF là gì?**  
+Các ứng dụng bao gồm rà soát tài liệu, cải thiện tài liệu giáo dục, quản lý tài liệu pháp lý, theo dõi dự án và tiếp thị.
 
-4. **Làm thế nào tôi có thể nhập chú thích từ một tệp PDF khác?**
-   - Sử dụng `ImportAnnotations` phương pháp đưa chú thích vào tài liệu hiện tại của bạn.
+**Làm thế nào tôi có thể nhập chú thích từ một tệp PDF khác?**  
+Sử dụng `ImportAnnotations` phương pháp đưa chú thích vào tài liệu hiện tại của bạn.
 
-5. **Có cân nhắc nào về hiệu suất khi làm việc với các tệp PDF lớn không?**
-   - Có, hãy đảm bảo sử dụng tài nguyên hiệu quả bằng cách xử lý các đối tượng đúng cách và cân nhắc xử lý hàng loạt để có hiệu suất tốt hơn.
+**Có cân nhắc nào về hiệu suất khi làm việc với các tệp PDF lớn không?**  
+Có, hãy đảm bảo sử dụng tài nguyên hiệu quả bằng cách xử lý các đối tượng đúng cách và cân nhắc xử lý hàng loạt để có hiệu suất tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

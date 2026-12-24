@@ -139,16 +139,21 @@ Para explorar ainda mais o que o Aspose.PDF tem a oferecer, considere experiment
 Incentivamos você a experimentar a solução discutida hoje em seus projetos e ver como ela pode aprimorar seus processos de criação de documentos. Boa programação!
 
 ## Seção de perguntas frequentes
-1. **Como posso garantir que meu PDF marcado seja acessível?**
-   - Use títulos significativos, configurações de idioma e tags estruturadas para melhorar a acessibilidade.
-2. **Posso estilizar vários elementos de texto em um único parágrafo?**
-   - Sim, você pode aplicar estilos diferentes a extensões de texto usando `SpanElement`.
-3. **Quais são os problemas comuns ao estilizar texto em PDFs?**
-   - Problemas comuns incluem códigos de cores ou unidades de tamanho de fonte incorretos; certifique-se de que esses parâmetros sigam o formato correto.
-4. **O Aspose.PDF é compatível com todas as versões do .NET?**
-   - Sim, ele suporta uma ampla variedade de frameworks .NET e .NET Core.
-5. **Onde posso obter suporte se tiver problemas?**
-   - Visita [Fórum de PDF da Aspose](https://forum.aspose.com/c/pdf/10) para obter suporte da comunidade ou consulte a documentação oficial.
+
+**Como posso garantir que meu PDF marcado seja acessível?**  
+Use títulos significativos, configurações de idioma e tags estruturadas para melhorar a acessibilidade.
+
+**Posso estilizar vários elementos de texto em um único parágrafo?**  
+Sim, você pode aplicar estilos diferentes a extensões de texto usando `SpanElement`.
+
+**Quais são os problemas comuns ao estilizar texto em PDFs?**  
+Problemas comuns incluem códigos de cores ou unidades de tamanho de fonte incorretos; certifique-se de que esses parâmetros sigam o formato correto.
+
+**O Aspose.PDF é compatível com todas as versões do .NET?**  
+Sim, ele suporta uma ampla variedade de frameworks .NET e .NET Core.
+
+**Onde posso obter suporte se tiver problemas?**  
+Visita [Fórum de PDF da Aspose](https://forum.aspose.com/c/pdf/10) para obter suporte da comunidade ou consulte a documentação oficial.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/net/)

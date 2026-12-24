@@ -186,19 +186,23 @@ Try implementing these techniques in your projects today and see the difference 
 
 ## FAQ Section
 
-1. **How do I add multiple images to a floating box?**
-2. **Can I customize font styles within text fragments?**
-   - Yes, customize the font by setting the `Font` and `FontSize` on the `TextState` of a `TextFragment`, for example:
-     ```csharp
-     t1.TextState.Font = FontRepository.FindFont("Arial");
-     t1.TextState.FontSize = 14;
-     ```
-3. **What are best practices for Aspose.PDF .NET performance?**
-   - Manage resources carefully and consider asynchronous processing where applicable.
-4. **Is it possible to generate PDFs in bulk with Aspose.PDF?**
-   - Yes, you can automate the creation process using loops or batch processes.
-5. **How do I troubleshoot common issues with Aspose.PDF?**
-   - Refer to the [Aspose support forum](https://forum.aspose.com/c/pdf/10) and documentation for guidance.
+**How do I add multiple images to a floating box?**
+
+**Can I customize font styles within text fragments?**  
+Yes, customize the font by setting the `Font` and `FontSize` on the `TextState` of a `TextFragment`, for example:
+ ```csharp
+ t1.TextState.Font = FontRepository.FindFont("Arial");
+ t1.TextState.FontSize = 14;
+ ```
+
+**What are best practices for Aspose.PDF .NET performance?**  
+Manage resources carefully and consider asynchronous processing where applicable.
+
+**Is it possible to generate PDFs in bulk with Aspose.PDF?**  
+Yes, you can automate the creation process using loops or batch processes.
+
+**How do I troubleshoot common issues with Aspose.PDF?**  
+Refer to the [Aspose support forum](https://forum.aspose.com/c/pdf/10) and documentation for guidance.
 
 ## Keyword Recommendations
 - "Create PDFs .NET"

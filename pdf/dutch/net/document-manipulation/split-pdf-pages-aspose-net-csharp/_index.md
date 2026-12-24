@@ -168,20 +168,20 @@ Probeer deze oplossing eens uit in uw projecten en zie het verschil!
 
 ## FAQ-sectie
 
-1. **Kan ik een PDF-bestand opsplitsen in bestanden met meerdere pagina's in plaats van enkele pagina's?**
-   - Ja, wijzig de `SplitToPages` methode die geschikt is voor meerdere pagina's.
+**Kan ik een PDF-bestand opsplitsen in bestanden met meerdere pagina's in plaats van enkele pagina's?**  
+Ja, wijzig de `SplitToPages` methode die geschikt is voor meerdere pagina's.
 
-2. **Wat als mijn PDF-bestand met een wachtwoord is beveiligd?**
-   - Gebruik de decoderingsmethoden van Aspose.PDF voordat u gaat splitsen.
+**Wat als mijn PDF-bestand met een wachtwoord is beveiligd?**  
+Gebruik de decoderingsmethoden van Aspose.PDF voordat u gaat splitsen.
 
-3. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Optimaliseer de prestaties met behulp van streams en best practices voor geheugenbeheer.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Optimaliseer de prestaties met behulp van streams en best practices voor geheugenbeheer.
 
-4. **Is deze methode compatibel met alle .NET-versies?**
-   - Zorg voor compatibiliteit door de nieuwste versie van Aspose.PDF voor uw specifieke .NET Framework te controleren.
+**Is deze methode compatibel met alle .NET-versies?**  
+Zorg voor compatibiliteit door de nieuwste versie van Aspose.PDF voor uw specifieke .NET Framework te controleren.
 
-5. **Welke andere functies biedt Aspose.PDF?**
-   - Ontdek meer mogelijkheden, zoals het samenvoegen en converteren van formaten en het bewerken van PDF-inhoud.
+**Welke andere functies biedt Aspose.PDF?**  
+Ontdek meer mogelijkheden, zoals het samenvoegen en converteren van formaten en het bewerken van PDF-inhoud.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

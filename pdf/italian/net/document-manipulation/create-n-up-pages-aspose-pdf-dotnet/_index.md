@@ -153,20 +153,20 @@ Pronti a mettere in pratica queste conoscenze? Approfondite l'argomento esploran
 
 ## Sezione FAQ
 
-1. **Cos'è il layout di pagina N-Up?**
-   - Metodo per disporre più pagine PDF in un formato griglia su un'unica pagina, spesso utilizzato per risparmiare spazio o creare documenti di riepilogo.
-   
-2. **Posso usare Aspose.PDF con altri linguaggi di programmazione?**
-   - Sì, Aspose.PDF supporta vari linguaggi, tra cui Java e Python.
+**Cos'è il layout di pagina N-Up?**  
+Metodo per disporre più pagine PDF in un formato griglia su un'unica pagina, spesso utilizzato per risparmiare spazio o creare documenti di riepilogo.
 
-3. **Come posso risolvere gli errori di streaming?**
-   - Assicurati che i flussi siano aperti correttamente e che i percorsi dei file siano corretti. Controlla i permessi dei file se i problemi persistono.
+**Posso usare Aspose.PDF con altri linguaggi di programmazione?**  
+Sì, Aspose.PDF supporta vari linguaggi, tra cui Java e Python.
 
-4. **Esiste un limite al numero di pagine nella trasformazione N-Up?**
-   - Il limite dipende dai vincoli di memoria; garantire una gestione efficiente dei documenti di grandi dimensioni.
+**Come posso risolvere gli errori di streaming?**  
+Assicurati che i flussi siano aperti correttamente e che i percorsi dei file siano corretti. Controlla i permessi dei file se i problemi persistono.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.PDF?**
-   - Visita il [Repository GitHub di Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) per esempi di codice e tutorial.
+**Esiste un limite al numero di pagine nella trasformazione N-Up?**  
+Il limite dipende dai vincoli di memoria; garantire una gestione efficiente dei documenti di grandi dimensioni.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.PDF?**  
+Visita il [Repository GitHub di Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) per esempi di codice e tutorial.
 
 ## Risorse
 

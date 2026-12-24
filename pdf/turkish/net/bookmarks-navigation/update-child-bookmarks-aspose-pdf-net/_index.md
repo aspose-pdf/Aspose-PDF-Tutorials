@@ -141,20 +141,20 @@ Becerilerinizi daha da geliştirmek için yeni yer imleri oluşturma veya birden
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Yukarıda açıklandığı gibi .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
 
-2. **Lisans olmadan yer imlerini güncelleyebilir miyim?**
-   - Evet, geçici lisans kullanmak test için tüm özelliklere erişim sağlar.
+**Lisans olmadan yer imlerini güncelleyebilir miyim?**  
+Evet, geçici lisans kullanmak test için tüm özelliklere erişim sağlar.
 
-3. **Yer imlerini güncellerken sık karşılaşılan hatalar nelerdir?**
-   - Kaydetme işlemleri sırasında doğru indekslemeyi sağlayın ve dosya izinlerini kontrol edin.
+**Yer imlerini güncellerken sık karşılaşılan hatalar nelerdir?**  
+Kaydetme işlemleri sırasında doğru indekslemeyi sağlayın ve dosya izinlerini kontrol edin.
 
-4. **Aspose.PDF .NET, .NET Core'un tüm sürümleriyle uyumlu mudur?**
-   - Genel olarak .NET Core/5+ dahil .NET 4.6.1 veya üzeri sürümlerle uyumludur.
+**Aspose.PDF .NET, .NET Core'un tüm sürümleriyle uyumlu mudur?**  
+Genel olarak .NET Core/5+ dahil .NET 4.6.1 veya üzeri sürümlerle uyumludur.
 
-5. **Büyük PDF'leri verimli bir şekilde nasıl işleyebilirim?**
-   - Bellek yönetimi uygulamalarını ve toplu işlem tekniklerini kullanın.
+**Büyük PDF'leri verimli bir şekilde nasıl işleyebilirim?**  
+Bellek yönetimi uygulamalarını ve toplu işlem tekniklerini kullanın.
 
 ## Kaynaklar
 

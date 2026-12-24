@@ -139,16 +139,21 @@ You’ve mastered how to add a page number stamp to your PDFs using Aspose.PDF f
 To further explore the capabilities of Aspose.PDF, consider its extensive documentation or additional features like watermarking or encryption.
 
 ## FAQ Section
-1. **What is a page number stamp?**
-   - A visual marker on each page indicating its sequence within the document.
-2. **Can I customize the position of the stamp?**
-   - Yes, adjust the horizontal and vertical alignment properties to place the stamp as desired.
-3. **Is Aspose.PDF compatible with all .NET versions?**
-   - It supports a wide range of .NET Frameworks; check compatibility on [Aspose documentation](https://reference.aspose.com/pdf/net/).
-4. **How do I handle large PDF files efficiently?**
-   - Optimize memory usage and consider processing documents in smaller batches.
-5. **Can I add other types of stamps or watermarks?**
-   - Yes, Aspose.PDF offers extensive options for customizing your document appearance beyond page numbers.
+
+**What is a page number stamp?**  
+A visual marker on each page indicating its sequence within the document.
+
+**Can I customize the position of the stamp?**  
+Yes, adjust the horizontal and vertical alignment properties to place the stamp as desired.
+
+**Is Aspose.PDF compatible with all .NET versions?**  
+It supports a wide range of .NET Frameworks; check compatibility on [Aspose documentation](https://reference.aspose.com/pdf/net/).
+
+**How do I handle large PDF files efficiently?**  
+Optimize memory usage and consider processing documents in smaller batches.
+
+**Can I add other types of stamps or watermarks?**  
+Yes, Aspose.PDF offers extensive options for customizing your document appearance beyond page numbers.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

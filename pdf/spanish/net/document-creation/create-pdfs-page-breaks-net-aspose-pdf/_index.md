@@ -166,20 +166,20 @@ Ya domina la creación de archivos PDF con saltos de página automáticos en .NE
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo la licencia para Aspose.PDF?**
-   - Empieza con una prueba gratuita u obtén una licencia temporal para tener acceso completo. Para proyectos a largo plazo, considera comprarla.
+**¿Cómo manejo la licencia para Aspose.PDF?**  
+Empieza con una prueba gratuita u obtén una licencia temporal para tener acceso completo. Para proyectos a largo plazo, considera comprarla.
 
-2. **¿Puedo personalizar aún más los estilos de tabla?**
-   - ¡Sí! Explora más opciones de estilo, como márgenes de celda y relleno, en la documentación.
+**¿Puedo personalizar aún más los estilos de tabla?**  
+¡Sí! Explora más opciones de estilo, como márgenes de celda y relleno, en la documentación.
 
-3. **¿Qué pasa si mi PDF necesita más de una tabla?**
-   - Simplemente crea varios `Table` objetos y agregarlos a diferentes páginas según sea necesario.
+**¿Qué pasa si mi PDF necesita más de una tabla?**  
+Simplemente crea varios `Table` objetos y agregarlos a diferentes páginas según sea necesario.
 
-4. **¿Cómo puedo solucionar errores comunes con Aspose.PDF?**
-   - Consultar el [foro de soporte](https://forum.aspose.com/c/pdf/10) para soluciones tanto de los desarrolladores como del soporte de Aspose.
+**¿Cómo puedo solucionar errores comunes con Aspose.PDF?**  
+Consultar el [foro de soporte](https://forum.aspose.com/c/pdf/10) para soluciones tanto de los desarrolladores como del soporte de Aspose.
 
-5. **¿Es posible integrar esta generación de PDF en una aplicación web?**
-   - ¡Por supuesto! Aspose.PDF es compatible con aplicaciones ASP.NET, lo que lo hace versátil para soluciones web.
+**¿Es posible integrar esta generación de PDF en una aplicación web?**  
+¡Por supuesto! Aspose.PDF es compatible con aplicaciones ASP.NET, lo que lo hace versátil para soluciones web.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

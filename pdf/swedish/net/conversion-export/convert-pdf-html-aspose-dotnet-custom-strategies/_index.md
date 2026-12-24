@@ -212,13 +212,18 @@ Du har nu lärt dig hur du konverterar en PDF till HTML med hjälp av Aspose.PDF
 Redo att ta det vidare? Försök att implementera den här lösningen i dina projekt!
 
 ## FAQ-sektion
-1. **Vad används Aspose.PDF för .NET till?**
-   - Det är ett bibliotek för PDF-manipulation, inklusive konvertering och redigering.
-2. **Kan jag konvertera stora PDF-filer effektivt?**
-   - Ja, genom att optimera minneshantering och bearbetningsstrategier.
-3. **Finns det några begränsningar när man använder anpassade sparstrategier?**
-   - Anpassade strategier erbjuder stor flexibilitet men kräver noggrant genomförande för att säkerställa önskade resultat.
-4. **Hur kan jag felsöka vanliga problem under konvertering?**
-   - Kontrollera Aspose.PDF-dokumentationen för felsökningstips och communityforum för support.
-5. **Finns det något sätt att förhandsgranska den konverterade HTML-koden innan man sparar den?**
-   - Även om direkt förhandsgranskning inte är tillgänglig kan du spara interimresultat och visa dem i en webbläsare för validering.
+
+**Vad används Aspose.PDF för .NET till?**  
+Det är ett bibliotek för PDF-manipulation, inklusive konvertering och redigering.
+
+**Kan jag konvertera stora PDF-filer effektivt?**  
+Ja, genom att optimera minneshantering och bearbetningsstrategier.
+
+**Finns det några begränsningar när man använder anpassade sparstrategier?**  
+Anpassade strategier erbjuder stor flexibilitet men kräver noggrant genomförande för att säkerställa önskade resultat.
+
+**Hur kan jag felsöka vanliga problem under konvertering?**  
+Kontrollera Aspose.PDF-dokumentationen för felsökningstips och communityforum för support.
+
+**Finns det något sätt att förhandsgranska den konverterade HTML-koden innan man sparar den?**  
+Även om direkt förhandsgranskning inte är tillgänglig kan du spara interimresultat och visa dem i en webbläsare för validering.

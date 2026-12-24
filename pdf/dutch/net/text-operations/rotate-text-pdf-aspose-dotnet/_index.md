@@ -177,16 +177,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u gedraaide tekst in een PDF
 - Overweeg het automatiseren van PDF-generatieprocessen in uw applicaties om efficiënter te werken.
 
 ## FAQ-sectie
-1. **Kan ik tekst in elke gewenste hoek draaien?**
-   - Ja, de `Rotation` Property ondersteunt een breed scala aan hoeken om aan uw behoeften te voldoen.
-2. **Hoe kan ik de lettergrootte dynamisch wijzigen?**
-   - Pas de `FontSize` kenmerk binnen de `TextState` object voor elk tekstfragment.
-3. **Wat als mijn gedraaide tekst overlapt met andere elementen?**
-   - Experimenteer met verschillende startposities of pas de pagina-indeling aan om overlapping te voorkomen.
-4. **Is er een manier om PDF's in batchmodus op te slaan?**
-   - Hoewel Aspose.PDF geen batch-opslag ondersteunt, kunt u door meerdere documenten heen lussen en hetzelfde proces programmatisch toepassen.
-5. **Hoe ga ik om met licenties voor commercieel gebruik?**
-   - Voor commerciële projecten kunt u een licentie aanschaffen of contact opnemen met Aspose voor meer informatie over bedrijfsoplossingen.
+
+**Kan ik tekst in elke gewenste hoek draaien?**  
+Ja, de `Rotation` Property ondersteunt een breed scala aan hoeken om aan uw behoeften te voldoen.
+
+**Hoe kan ik de lettergrootte dynamisch wijzigen?**  
+Pas de `FontSize` kenmerk binnen de `TextState` object voor elk tekstfragment.
+
+**Wat als mijn gedraaide tekst overlapt met andere elementen?**  
+Experimenteer met verschillende startposities of pas de pagina-indeling aan om overlapping te voorkomen.
+
+**Is er een manier om PDF's in batchmodus op te slaan?**  
+Hoewel Aspose.PDF geen batch-opslag ondersteunt, kunt u door meerdere documenten heen lussen en hetzelfde proces programmatisch toepassen.
+
+**Hoe ga ik om met licenties voor commercieel gebruik?**  
+Voor commerciële projecten kunt u een licentie aanschaffen of contact opnemen met Aspose voor meer informatie over bedrijfsoplossingen.
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

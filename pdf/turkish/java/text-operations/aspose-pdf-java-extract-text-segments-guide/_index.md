@@ -182,17 +182,17 @@ Bu çözümü projelerinizden birinde uygulamayı deneyin! Sorularınız varsa v
 
 ## SSS Bölümü
 
-1. **Java için Aspose.PDF nedir?**  
-   Aspose.PDF for Java, geliştiricilerin PDF belgelerindeki bilgileri programlı bir şekilde oluşturmalarına, değiştirmelerine ve çıkarmalarına olanak tanıyan bir kütüphanedir.
+**Java için Aspose.PDF nedir?**  
+Aspose.PDF for Java, geliştiricilerin PDF belgelerindeki bilgileri programlı bir şekilde oluşturmalarına, değiştirmelerine ve çıkarmalarına olanak tanıyan bir kütüphanedir.
 
-2. **Projemde Aspose.PDF'yi nasıl kurarım?**  
-   Bunu Maven veya Gradle bağımlılığı olarak ekleyin ve gerekirse uygun lisansa sahip olduğunuzdan emin olun.
+**Projemde Aspose.PDF'yi nasıl kurarım?**  
+Bunu Maven veya Gradle bağımlılığı olarak ekleyin ve gerekirse uygun lisansa sahip olduğunuzdan emin olun.
 
-3. **Aspose.PDF'yi ticari projelerde kullanabilir miyim?**  
-   Evet, ancak uygun bir lisans aldığınızdan emin olun. [Aspose](https://purchase.aspose.com/buy).
+**Aspose.PDF'yi ticari projelerde kullanabilir miyim?**  
+Evet, ancak uygun bir lisans aldığınızdan emin olun. [Aspose](https://purchase.aspose.com/buy).
 
-4. **PDF'lerden metin çıkarırken karşılaşılan yaygın sorunlar nelerdir?**  
-   Yaygın sorunlar arasında yanlış dosya yolları ve eksik bağımlılıklar yer alır.
+**PDF'lerden metin çıkarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve eksik bağımlılıklar yer alır.
 
-5. **PDF işleme uygulamamın performansını nasıl artırabilirim?**  
-   Bellek kullanımını optimize edin, işlemleri toplu olarak gerçekleştirin ve mümkünse eşzamansız işlemleri göz önünde bulundurun.
+**PDF işleme uygulamamın performansını nasıl artırabilirim?**  
+Bellek kullanımını optimize edin, işlemleri toplu olarak gerçekleştirin ve mümkünse eşzamansız işlemleri göz önünde bulundurun.

@@ -196,14 +196,14 @@ In deze handleiding wordt uitgelegd hoe u afbeeldingen kunt toevoegen aan bestaa
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF voor Java?**
-   - Een krachtige bibliotheek voor het maken, bewerken en converteren van PDF-bestanden in Java-toepassingen.
+**Wat is Aspose.PDF voor Java?**  
+Een krachtige bibliotheek voor het maken, bewerken en converteren van PDF-bestanden in Java-toepassingen.
 
-2. **Kan ik meerdere afbeeldingen aan één PDF-pagina toevoegen?**
-   - Ja, dit kunt u doen door het proces van het invoegen van de afbeelding te herhalen met andere coördinaten of op andere pagina's in uw document.
+**Kan ik meerdere afbeeldingen aan één PDF-pagina toevoegen?**  
+Ja, dit kunt u doen door het proces van het invoegen van de afbeelding te herhalen met andere coördinaten of op andere pagina's in uw document.
 
-3. **Welke bestandsformaten kunnen als afbeeldingen aan PDF's worden toegevoegd met Aspose.PDF?**
-   - Veelgebruikte formaten zoals JPEG, PNG en BMP worden ondersteund voor insluiting in PDF-documenten.
+**Welke bestandsformaten kunnen als afbeeldingen aan PDF's worden toegevoegd met Aspose.PDF?**  
+Veelgebruikte formaten zoals JPEG, PNG en BMP worden ondersteund voor insluiting in PDF-documenten.
 
-4. **Hoe ga ik om met uitzonderingen bij het werken met Aspose.PDF?**
-   - Gebruik try-catch-blokken om IOExceptions of andere uitzonderingen te beheren die kunnen optreden tijdens bestandsbewerkingen.
+**Hoe ga ik om met uitzonderingen bij het werken met Aspose.PDF?**  
+Gebruik try-catch-blokken om IOExceptions of andere uitzonderingen te beheren die kunnen optreden tijdens bestandsbewerkingen.

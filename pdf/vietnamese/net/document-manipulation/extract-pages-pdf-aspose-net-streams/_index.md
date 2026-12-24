@@ -126,20 +126,20 @@ Khám phá các tính năng khác của Aspose.PDF như hợp nhất PDF hoặc 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để xử lý các tập tin PDF lớn là gì?**
-   Sử dụng luồng để xử lý chúng mà không cần tải toàn bộ tệp vào bộ nhớ.
+**Cách tốt nhất để xử lý các tập tin PDF lớn là gì?**  
+Sử dụng luồng để xử lý chúng mà không cần tải toàn bộ tệp vào bộ nhớ.
 
-2. **Tôi có thể trích xuất các trang không theo trình tự không?**
-   Có, hãy chỉ định bất kỳ số trang nào trong mảng để trích xuất.
+**Tôi có thể trích xuất các trang không theo trình tự không?**  
+Có, hãy chỉ định bất kỳ số trang nào trong mảng để trích xuất.
 
-3. **Aspose.PDF có miễn phí sử dụng không?**
-   Có bản dùng thử miễn phí; bạn có thể mua giấy phép để có quyền truy cập đầy đủ.
+**Aspose.PDF có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí; bạn có thể mua giấy phép để có quyền truy cập đầy đủ.
 
-4. **Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**
-   Sử dụng khối try-catch để quản lý IOException hoặc các lỗi tiềm ẩn khác.
+**Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**  
+Sử dụng khối try-catch để quản lý IOException hoặc các lỗi tiềm ẩn khác.
 
-5. **Sự khác biệt giữa giấy phép tạm thời và giấy phép vĩnh viễn là gì?**
-   Giấy phép tạm thời cho phép bạn đánh giá các tính năng, trong khi giấy phép đã mua sẽ cho phép sử dụng lâu dài.
+**Sự khác biệt giữa giấy phép tạm thời và giấy phép vĩnh viễn là gì?**  
+Giấy phép tạm thời cho phép bạn đánh giá các tính năng, trong khi giấy phép đã mua sẽ cho phép sử dụng lâu dài.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

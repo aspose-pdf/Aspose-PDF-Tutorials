@@ -182,16 +182,21 @@ By following this guide, you've learned how to create and manipulate rotated tex
 - Consider automating PDF generation processes in your applications for efficiency gains.
 
 ## FAQ Section
-1. **Can I rotate text by any angle?**
-   - Yes, the `Rotation` property supports a wide range of angles to suit your needs.
-2. **How do I change the font size dynamically?**
-   - Adjust the `FontSize` attribute within the `TextState` object for each text fragment.
-3. **What if my rotated text overlaps with other elements?**
-   - Experiment with different starting positions or adjust page layout to prevent overlap.
-4. **Is there a way to save PDFs in batch mode?**
-   - While Aspose.PDF doesn’t natively support batch saving, you can loop through multiple documents and apply the same process programmatically.
-5. **How do I handle licensing for commercial use?**
-   - For commercial projects, purchase a license or contact Aspose for more details on enterprise solutions.
+
+**Can I rotate text by any angle?**  
+Yes, the `Rotation` property supports a wide range of angles to suit your needs.
+
+**How do I change the font size dynamically?**  
+Adjust the `FontSize` attribute within the `TextState` object for each text fragment.
+
+**What if my rotated text overlaps with other elements?**  
+Experiment with different starting positions or adjust page layout to prevent overlap.
+
+**Is there a way to save PDFs in batch mode?**  
+While Aspose.PDF doesn’t natively support batch saving, you can loop through multiple documents and apply the same process programmatically.
+
+**How do I handle licensing for commercial use?**  
+For commercial projects, purchase a license or contact Aspose for more details on enterprise solutions.
 
 ## Resources
 - **Documentation:** [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

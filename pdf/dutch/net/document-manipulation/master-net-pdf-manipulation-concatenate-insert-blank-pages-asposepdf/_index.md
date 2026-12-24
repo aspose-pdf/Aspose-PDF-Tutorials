@@ -145,20 +145,20 @@ We raden u aan deze oplossing in uw projecten te implementeren en te zien hoe he
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF .NET?**
-   - Een uitgebreide bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, wijzigen, converteren en afdrukken met C# of VB.NET.
+**Wat is Aspose.PDF .NET?**  
+Een uitgebreide bibliotheek waarmee ontwikkelaars PDF-documenten kunnen maken, wijzigen, converteren en afdrukken met C# of VB.NET.
 
-2. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Gebruik geheugenefficiënte technieken, zoals verwerking in delen en het benutten van asynchrone methoden.
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Gebruik geheugenefficiënte technieken, zoals verwerking in delen en het benutten van asynchrone methoden.
 
-3. **Kan ik Aspose.PDF zonder licentie gebruiken voor commerciële doeleinden?**
-   - Er is een gratis proefversie beschikbaar, maar voor commercieel gebruik moet u een tijdelijke licentie aanschaffen of aanvragen.
+**Kan ik Aspose.PDF zonder licentie gebruiken voor commerciële doeleinden?**  
+Er is een gratis proefversie beschikbaar, maar voor commercieel gebruik moet u een tijdelijke licentie aanschaffen of aanvragen.
 
-4. **Is het mogelijk om meerdere lege pagina's in te voegen bij het samenvoegen van PDF's?**
-   - Ja, geef het pad op naar een leeg document met meerdere pagina's of roep de `Concatenate` methode sequentieel met verschillende lege bestanden.
+**Is het mogelijk om meerdere lege pagina's in te voegen bij het samenvoegen van PDF's?**  
+Ja, geef het pad op naar een leeg document met meerdere pagina's of roep de `Concatenate` methode sequentieel met verschillende lege bestanden.
 
-5. **Wat zijn enkele alternatieven voor Aspose.PDF voor .NET?**
-   - Bibliotheken zoals iTextSharp en PdfSharp bieden vergelijkbare functionaliteiten, maar kunnen verschillen in functies en licentievoorwaarden.
+**Wat zijn enkele alternatieven voor Aspose.PDF voor .NET?**  
+Bibliotheken zoals iTextSharp en PdfSharp bieden vergelijkbare functionaliteiten, maar kunnen verschillen in functies en licentievoorwaarden.
 
 ## Bronnen
 

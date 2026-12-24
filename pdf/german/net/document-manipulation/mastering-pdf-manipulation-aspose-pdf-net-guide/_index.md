@@ -179,16 +179,21 @@ Sie beherrschen nun die Grundlagen von Aspose.PDF für .NET. Von der Einrichtung
 **Handlungsaufforderung:** Tauchen Sie ein in die Aspose.PDF-Dokumentation [Hier](https://reference.aspose.com/pdf/net/) und beginnen Sie noch heute mit der Implementierung dieser Techniken in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Verwenden Sie speichereffiziente Methoden wie `TextAbsorber` zur Textextraktion.
-2. **Kann Aspose.PDF Multithread-Operationen unterstützen?**
-   - Ja, aber stellen Sie bei der Manipulation gemeinsam genutzter Ressourcen die Thread-Sicherheit sicher.
-3. **Welche Lizenzierungsoptionen gibt es für Aspose.PDF?**
-   - Entdecken Sie kostenlose Testversionen, temporäre Lizenzen oder erwerben Sie eine Volllizenz entsprechend Ihren Anforderungen.
-4. **Wie konvertiere ich PDFs in andere Formate?**
-   - Verwenden `SaveFormat` um während der Konvertierung Ausgabetypen wie Word oder Excel anzugeben.
-5. **Gibt es Community-Support für Aspose.PDF-Probleme?**
-   - Ja, besuchen [Aspose Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verwenden Sie speichereffiziente Methoden wie `TextAbsorber` zur Textextraktion.
+
+**Kann Aspose.PDF Multithread-Operationen unterstützen?**  
+Ja, aber stellen Sie bei der Manipulation gemeinsam genutzter Ressourcen die Thread-Sicherheit sicher.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.PDF?**  
+Entdecken Sie kostenlose Testversionen, temporäre Lizenzen oder erwerben Sie eine Volllizenz entsprechend Ihren Anforderungen.
+
+**Wie konvertiere ich PDFs in andere Formate?**  
+Verwenden `SaveFormat` um während der Konvertierung Ausgabetypen wie Word oder Excel anzugeben.
+
+**Gibt es Community-Support für Aspose.PDF-Probleme?**  
+Ja, besuchen [Aspose Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
 
 ## Ressourcen
 - **Dokumentation:** Umfassende Anleitungen und API-Referenzen finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/).

@@ -132,16 +132,20 @@ Bereit, Ihre Anwendungen zu verbessern? Implementieren Sie diese Lösung und üb
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Fehlern beim XML-Import um?**
-   - Stellen Sie sicher, dass Ihre XML-Dateistruktur mit den PDF-Feldern übereinstimmt, und prüfen Sie, ob von der Bibliothek Ausnahmen ausgelöst werden.
-2. **Kann ich Aspose.PDF für andere Datenformate verwenden?**
-   - Ja, es unterstützt neben XML verschiedene Formate wie JSON, CSV usw.
-3. **Was ist, wenn meine XML-Datei zu groß ist?**
-   - Erwägen Sie, die Datei aufzuteilen oder ihre Struktur zu optimieren, um die Leistung zu verbessern.
-4. **Gibt es Unterstützung für verschiedene PDF-Versionen?**
-   - Aspose.PDF unterstützt eine breite Palette von PDF-Spezifikationen und -Versionen.
-5. **Kann ich mit dieser Methode vorhandene Formulare ändern?**
-   - Ja, Sie können mit derselben Methode sowohl vorhandene Formulare ausfüllen als auch ändern.
+**Wie gehe ich mit Fehlern beim XML-Import um?**  
+Stellen Sie sicher, dass Ihre XML-Dateistruktur mit den PDF-Feldern übereinstimmt, und prüfen Sie, ob von der Bibliothek Ausnahmen ausgelöst werden.
+
+**Kann ich Aspose.PDF für andere Datenformate verwenden?**  
+Ja, es unterstützt neben XML verschiedene Formate wie JSON, CSV usw.
+
+**Was ist, wenn meine XML-Datei zu groß ist?**  
+Erwägen Sie, die Datei aufzuteilen oder ihre Struktur zu optimieren, um die Leistung zu verbessern.
+
+**Gibt es Unterstützung für verschiedene PDF-Versionen?**  
+Aspose.PDF unterstützt eine breite Palette von PDF-Spezifikationen und -Versionen.
+
+**Kann ich mit dieser Methode vorhandene Formulare ändern?**  
+Ja, Sie können mit derselben Methode sowohl vorhandene Formulare ausfüllen als auch ändern.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

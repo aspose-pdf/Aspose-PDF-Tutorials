@@ -167,20 +167,20 @@ Pronti a provarlo? Applicate queste tecniche ai vostri progetti e migliorate le 
 
 ## Sezione FAQ
 
-1. **Come posso personalizzare ulteriormente l'aspetto del timbro immagine?**
-   - Esplora altre opzioni di configurazione, come stili di bordo, regolazioni del colore e impostazioni di allineamento.
+**Come posso personalizzare ulteriormente l'aspetto del timbro immagine?**  
+Esplora altre opzioni di configurazione, come stili di bordo, regolazioni del colore e impostazioni di allineamento.
 
-2. **Posso applicare più timbri contemporaneamente?**
-   - Sì, puoi scorrere le pagine e aggiungere vari timbri a ciascuna, a seconda delle necessità.
+**Posso applicare più timbri contemporaneamente?**  
+Sì, puoi scorrere le pagine e aggiungere vari timbri a ciascuna, a seconda delle necessità.
 
-3. **Cosa succede se i miei file PDF sono molto grandi?**
-   - Si può provare a elaborarli in blocchi o a utilizzare i metodi di Aspose che utilizzano molta memoria.
+**Cosa succede se i miei file PDF sono molto grandi?**  
+Si può provare a elaborarli in blocchi o a utilizzare i metodi di Aspose che utilizzano molta memoria.
 
-4. **Esiste un limite al numero di timbri immagine che posso utilizzare?**
-   - Nessun limite intrinseco, ma le prestazioni possono variare in base alle dimensioni e alla complessità del documento.
+**Esiste un limite al numero di timbri immagine che posso utilizzare?**  
+Nessun limite intrinseco, ma le prestazioni possono variare in base alle dimensioni e alla complessità del documento.
 
-5. **Come posso gestire le eccezioni durante la timbratura?**
-   - Implementare una corretta gestione delle eccezioni per rilevare e risolvere problemi quali errori di accesso ai file o percorsi non validi.
+**Come posso gestire le eccezioni durante la timbratura?**  
+Implementare una corretta gestione delle eccezioni per rilevare e risolvere problemi quali errori di accesso ai file o percorsi non validi.
 
 ## Risorse
 

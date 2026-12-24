@@ -129,20 +129,21 @@ Neste tutorial, exploramos como adicionar anexos a PDFs usando o Aspose.PDF para
 Os próximos passos incluem experimentar outras manipulações de documentos e explorar recursos avançados oferecidos pelo Aspose.PDF.
 
 ## Seção de perguntas frequentes
-1. **Como adiciono vários anexos a um único PDF?**
-   - Use o `AddDocumentAttachment` método iterativamente para cada arquivo que você deseja anexar.
 
-2. **Posso anexar arquivos de URLs diretamente?**
-   - Primeiro, baixe o conteúdo em um fluxo ou arquivo localmente antes de anexá-lo.
+**Como adiciono vários anexos a um único PDF?**  
+Use o `AddDocumentAttachment` método iterativamente para cada arquivo que você deseja anexar.
 
-3. **Que tipos de arquivos podem ser anexados a um PDF com o Aspose.PDF?**
-   - Qualquer tipo de arquivo pode ser anexado, desde que seja compatível com seu sistema operacional e ambiente .NET.
+**Posso anexar arquivos de URLs diretamente?**  
+Primeiro, baixe o conteúdo em um fluxo ou arquivo localmente antes de anexá-lo.
 
-4. **Existe um limite de tamanho para anexos no Aspose.PDF?**
-   - Embora não haja um limite específico, restrições práticas como espaço em disco e memória devem orientar os tamanhos de anexo que você usa.
+**Que tipos de arquivos podem ser anexados a um PDF com o Aspose.PDF?**  
+Qualquer tipo de arquivo pode ser anexado, desde que seja compatível com seu sistema operacional e ambiente .NET.
 
-5. **Como faço para remover um anexo de um PDF usando o Aspose.PDF?**
-   - Use o `PdfContentEditor` classe para abrir o documento e chamar `RemoveAttachments()` para limpar todos os anexos ou especificar um em particular pelo nome.
+**Existe um limite de tamanho para anexos no Aspose.PDF?**  
+Embora não haja um limite específico, restrições práticas como espaço em disco e memória devem orientar os tamanhos de anexo que você usa.
+
+**Como faço para remover um anexo de um PDF usando o Aspose.PDF?**  
+Use o `PdfContentEditor` classe para abrir o documento e chamar `RemoveAttachments()` para limpar todos os anexos ou especificar um em particular pelo nome.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

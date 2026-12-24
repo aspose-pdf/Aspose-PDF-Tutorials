@@ -186,20 +186,21 @@ Creating multilingual tagged PDFs with Aspose.PDF for .NET ensures your document
 To further enhance your skills, explore other features like digital signatures or encryption to improve security and functionality.
 
 ## FAQ Section
-1. **How can I obtain a free trial of Aspose.PDF for .NET?**
-   Visit [Aspose's free trial page](https://releases.aspose.com/pdf/net/) to download your temporary license.
 
-2. **Can I create tagged PDFs with languages other than those demonstrated?**
-   Yes, you can specify any language using the appropriate BCP 47 language tag.
+**How can I obtain a free trial of Aspose.PDF for .NET?**  
+Visit [Aspose's free trial page](https://releases.aspose.com/pdf/net/) to download your temporary license.
 
-3. **What are some common issues when working with multilingual PDFs?**
-   Ensure all text elements have a specified language attribute to avoid misinterpretation by screen readers.
+**Can I create tagged PDFs with languages other than those demonstrated?**  
+Yes, you can specify any language using the appropriate BCP 47 language tag.
 
-4. **Is there a way to automate tagging in large documents?**
-   Consider using Aspose.PDF's automation features or integrate custom scripts to batch process documents.
+**What are some common issues when working with multilingual PDFs?**  
+Ensure all text elements have a specified language attribute to avoid misinterpretation by screen readers.
 
-5. **Can I use this library for PDF conversion tasks as well?**
-   Absolutely! Aspose.PDF supports converting between various file formats, enhancing its utility across projects.
+**Is there a way to automate tagging in large documents?**  
+Consider using Aspose.PDF's automation features or integrate custom scripts to batch process documents.
+
+**Can I use this library for PDF conversion tasks as well?**  
+Absolutely! Aspose.PDF supports converting between various file formats, enhancing its utility across projects.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

@@ -144,16 +144,21 @@ Odkryj więcej, integrując dodatkowe funkcje Aspose.PDF ze swoimi projektami lu
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie i zobacz korzyści z usprawnionej konwersji dokumentów na własne oczy!
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób postępowania z dużymi plikami SVG podczas konwersji?**
-   - Należy zapewnić odpowiednie zarządzanie pamięcią, usuwając obiekty po użyciu i, jeżeli jest to możliwe, rozważyć przetwarzanie w blokach.
-2. **Czy mogę dodatkowo dostosować marginesy strony?**
-   - Tak, możesz ustawić konkretne wartości marginesów według potrzeb dla swojego pliku PDF.
-3. **Jak rozwiązywać problemy ze skalowaniem treści SVG?**
-   - Sprawdź jeszcze raz `AdjustPageSize` ustawienia i upewnij się, że w samym pliku SVG nie ma konfliktów stylów.
-4. **Czy Aspose.PDF nadaje się do przetwarzania wsadowego dokumentów?**
-   - Oczywiście, jest zoptymalizowany pod kątem wydajnej obsługi wielu plików.
-5. **Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z pliku Aspose.PDF na platformie .NET?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Jaki jest najlepszy sposób postępowania z dużymi plikami SVG podczas konwersji?**  
+Należy zapewnić odpowiednie zarządzanie pamięcią, usuwając obiekty po użyciu i, jeżeli jest to możliwe, rozważyć przetwarzanie w blokach.
+
+**Czy mogę dodatkowo dostosować marginesy strony?**  
+Tak, możesz ustawić konkretne wartości marginesów według potrzeb dla swojego pliku PDF.
+
+**Jak rozwiązywać problemy ze skalowaniem treści SVG?**  
+Sprawdź jeszcze raz `AdjustPageSize` ustawienia i upewnij się, że w samym pliku SVG nie ma konfliktów stylów.
+
+**Czy Aspose.PDF nadaje się do przetwarzania wsadowego dokumentów?**  
+Oczywiście, jest zoptymalizowany pod kątem wydajnej obsługi wielu plików.
+
+**Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z pliku Aspose.PDF na platformie .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/net/)

@@ -139,20 +139,21 @@ Udało Ci się nauczyć, jak zarządzać metadanymi PDF za pomocą Aspose.PDF dl
 - Poznaj możliwości integracji z usługami w chmurze, aby zautomatyzować przepływy pracy.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.PDF w moim projekcie?**
-   - Aby dodać Aspose.PDF do swojego rozwiązania, użyj menedżera pakietów NuGet, .NET CLI lub Menedżera pakietów.
 
-2. **Czy mogę aktualizować metadane bez otwierania pliku PDF?**
-   - Nie, musisz otworzyć dokument za pomocą Aspose.PDF `Document` klasę przed uzyskaniem dostępu do jej właściwości.
+**Jak zainstalować Aspose.PDF w moim projekcie?**  
+Aby dodać Aspose.PDF do swojego rozwiązania, użyj menedżera pakietów NuGet, .NET CLI lub Menedżera pakietów.
 
-3. **Jakie są najczęstsze problemy przy ustawianiu informacji w pliku PDF?**
-   - Sprawdź, czy wejściowy plik PDF nie jest uszkodzony i czy ścieżki do plików są poprawnie określone.
+**Czy mogę aktualizować metadane bez otwierania pliku PDF?**  
+Nie, musisz otworzyć dokument za pomocą Aspose.PDF `Document` klasę przed uzyskaniem dostępu do jej właściwości.
 
-4. **Czy istnieje limit na liczbę dokumentów, które mogę przetworzyć na raz?**
-   - Nie ma tu żadnego ograniczenia, ale wydajność może się pogorszyć w przypadku bardzo dużych partii lub rozmiarów plików.
+**Jakie są najczęstsze problemy przy ustawianiu informacji w pliku PDF?**  
+Sprawdź, czy wejściowy plik PDF nie jest uszkodzony i czy ścieżki do plików są poprawnie określone.
 
-5. **Jak uzyskać tymczasową licencję na Aspose.PDF?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na stronie internetowej Aspose, aby o to poprosić.
+**Czy istnieje limit na liczbę dokumentów, które mogę przetworzyć na raz?**  
+Nie ma tu żadnego ograniczenia, ale wydajność może się pogorszyć w przypadku bardzo dużych partii lub rozmiarów plików.
+
+**Jak uzyskać tymczasową licencję na Aspose.PDF?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na stronie internetowej Aspose, aby o to poprosić.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

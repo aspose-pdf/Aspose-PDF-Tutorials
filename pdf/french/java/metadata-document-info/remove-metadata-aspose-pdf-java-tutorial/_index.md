@@ -109,16 +109,21 @@ Dans ce tutoriel, vous avez appris à supprimer des métadonnées spécifiques d
 **Prochaines étapes :** Essayez d'implémenter cette solution dans un projet d'exemple pour approfondir votre compréhension. Expérimentez avec d'autres champs de métadonnées et observez leur impact sur la structure et la taille de votre document.
 
 ## Section FAQ
-1. **Puis-je supprimer toutes les métadonnées d’un PDF ?**
-   - Oui, vous pouvez parcourir toutes les entrées en utilisant `doc.getMetadata().itemNames()` et supprimez chacun d'eux en appelant `removeItemByKey`.
-2. **L'utilisation d'Aspose.PDF pour Java est-elle gratuite ?**
-   - Vous pouvez télécharger une version d'essai gratuite à des fins d'évaluation. Pour bénéficier de toutes les fonctionnalités en production, un achat est requis.
-3. **Comment vérifier la suppression des métadonnées ?**
-   - Utilisez des lecteurs PDF comme Adobe Acrobat ou des outils en ligne pour inspecter les propriétés du document et vous assurer que les entrées spécifiées ne sont plus présentes.
-4. **Que se passe-t-il si la version de la bibliothèque change ?**
-   - Toujours se référer à la [Documentation Aspose](https://reference.aspose.com/pdf/java/) pour les dernières mises à jour sur la compatibilité des versions et les nouvelles fonctionnalités.
-5. **Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour diverses plateformes, notamment .NET, C++, Android, etc. Consultez leur [site officiel](https://products.aspose.com/pdf) pour plus de détails.
+
+**Puis-je supprimer toutes les métadonnées d’un PDF ?**  
+Oui, vous pouvez parcourir toutes les entrées en utilisant `doc.getMetadata().itemNames()` et supprimez chacun d'eux en appelant `removeItemByKey`.
+
+**L'utilisation d'Aspose.PDF pour Java est-elle gratuite ?**  
+Vous pouvez télécharger une version d'essai gratuite à des fins d'évaluation. Pour bénéficier de toutes les fonctionnalités en production, un achat est requis.
+
+**Comment vérifier la suppression des métadonnées ?**  
+Utilisez des lecteurs PDF comme Adobe Acrobat ou des outils en ligne pour inspecter les propriétés du document et vous assurer que les entrées spécifiées ne sont plus présentes.
+
+**Que se passe-t-il si la version de la bibliothèque change ?**  
+Toujours se référer à la [Documentation Aspose](https://reference.aspose.com/pdf/java/) pour les dernières mises à jour sur la compatibilité des versions et les nouvelles fonctionnalités.
+
+**Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour diverses plateformes, notamment .NET, C++, Android, etc. Consultez leur [site officiel](https://products.aspose.com/pdf) pour plus de détails.
 
 ## Ressources
 - **Documentation:** Des références API détaillées peuvent être trouvées sur le [Page de documentation Java PDF d'Aspose](https://reference.aspose.com/pdf/java/).

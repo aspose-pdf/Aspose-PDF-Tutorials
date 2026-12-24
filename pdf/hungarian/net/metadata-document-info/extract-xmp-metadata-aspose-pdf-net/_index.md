@@ -175,20 +175,20 @@ Készen állsz arra, hogy újonnan megszerzett tudásodat a gyakorlatban is alka
 
 ## GYIK szekció
 
-1. **Mik az XMP metaadatok, és miért fontosak?**
-   - Az XMP (eXtensible Metadata Platform) szabványosított metaadatokat biztosít a digitális dokumentumokhoz. Kulcsfontosságú a dokumentumtulajdonságok, például a szerzőség és a létrehozási dátumok kezeléséhez.
+**Mik az XMP metaadatok, és miért fontosak?**  
+Az XMP (eXtensible Metadata Platform) szabványosított metaadatokat biztosít a digitális dokumentumokhoz. Kulcsfontosságú a dokumentumtulajdonságok, például a szerzőség és a létrehozási dátumok kezeléséhez.
 
-2. **Módosíthatom a meglévő XMP metaadatokat az Aspose.PDF segítségével?**
-   - Igen, az Aspose.PDF nemcsak a kinyerést, hanem az XMP metaadatok módosítását is lehetővé teszi a PDF fájlokban.
+**Módosíthatom a meglévő XMP metaadatokat az Aspose.PDF segítségével?**  
+Igen, az Aspose.PDF nemcsak a kinyerést, hanem az XMP metaadatok módosítását is lehetővé teszi a PDF fájlokban.
 
-3. **Van-e korlátozás a PDF fájlok méretére vagy típusára vonatkozóan, amelyeket az Aspose.PDF segítségével feldolgozhatok?**
-   - Bár az Aspose.PDF a PDF-ek széles skáláját támogatja, a teljesítmény a fájl összetettségétől és a rendszer erőforrásaitól függően változhat.
+**Van-e korlátozás a PDF fájlok méretére vagy típusára vonatkozóan, amelyeket az Aspose.PDF segítségével feldolgozhatok?**  
+Bár az Aspose.PDF a PDF-ek széles skáláját támogatja, a teljesítmény a fájl összetettségétől és a rendszer erőforrásaitól függően változhat.
 
-4. **Hogyan oldhatom meg a metaadatok kinyerésével kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a PDF tartalmaz XMP adatokat. Ellenőrizze, hogy a könyvtár megfelelően van-e telepítve, és hogy a fájlútvonalak pontosak-e.
+**Hogyan oldhatom meg a metaadatok kinyerésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a PDF tartalmaz XMP adatokat. Ellenőrizze, hogy a könyvtár megfelelően van-e telepítve, és hogy a fájlútvonalak pontosak-e.
 
-5. **Képes az Aspose.PDF titkosított PDF fájlokat kezelni metaadatok kinyeréséhez?**
-   - Igen, feltéve, hogy rendelkezik a szükséges visszafejtési kulcsokkal vagy jelszavakkal.
+**Képes az Aspose.PDF titkosított PDF fájlokat kezelni metaadatok kinyeréséhez?**  
+Igen, feltéve, hogy rendelkezik a szükséges visszafejtési kulcsokkal vagy jelszavakkal.
 
 ## Erőforrás
 

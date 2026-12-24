@@ -138,20 +138,20 @@ Bước tiếp theo, hãy khám phá các tính năng nâng cao hơn của Aspos
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý tên trường trùng lặp trong biểu mẫu PDF?**
-   - Sử dụng `PdfFileEditor` với `KeepFieldsUnique = true`.
+**Làm thế nào để xử lý tên trường trùng lặp trong biểu mẫu PDF?**  
+Sử dụng `PdfFileEditor` với `KeepFieldsUnique = true`.
 
-2. **Aspose.PDF cho .NET có thể nối nhiều hơn hai tệp PDF cùng một lúc không?**
-   - Có, bằng cách truyền một mảng các đường dẫn tệp tới `Concatenate` phương pháp.
+**Aspose.PDF cho .NET có thể nối nhiều hơn hai tệp PDF cùng một lúc không?**  
+Có, bằng cách truyền một mảng các đường dẫn tệp tới `Concatenate` phương pháp.
 
-3. **Tôi phải làm sao nếu gặp vấn đề về bộ nhớ khi xử lý các tệp PDF lớn?**
-   - Tối ưu hóa việc sử dụng tài nguyên và cân nhắc chia nhỏ các nhiệm vụ thành nhiều phần nhỏ hơn.
+**Tôi phải làm sao nếu gặp vấn đề về bộ nhớ khi xử lý các tệp PDF lớn?**  
+Tối ưu hóa việc sử dụng tài nguyên và cân nhắc chia nhỏ các nhiệm vụ thành nhiều phần nhỏ hơn.
 
-4. **Có hỗ trợ các ký tự không phải tiếng Latin trong tên trường khi sử dụng Aspose.PDF không?**
-   - Có, Aspose.PDF hỗ trợ các ký tự Unicode.
+**Có hỗ trợ các ký tự không phải tiếng Latin trong tên trường khi sử dụng Aspose.PDF không?**  
+Có, Aspose.PDF hỗ trợ các ký tự Unicode.
 
-5. **Làm thế nào tôi có thể tự động hóa việc nối biểu mẫu PDF trong quy trình CI/CD?**
-   - Tích hợp Aspose.PDF cho .NET với tập lệnh xây dựng của bạn để hợp lý hóa quy trình.
+**Làm thế nào tôi có thể tự động hóa việc nối biểu mẫu PDF trong quy trình CI/CD?**  
+Tích hợp Aspose.PDF cho .NET với tập lệnh xây dựng của bạn để hợp lý hóa quy trình.
 
 ## Tài nguyên
 

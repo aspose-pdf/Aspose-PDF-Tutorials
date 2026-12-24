@@ -144,16 +144,20 @@ Denemeye hazır mısınız? Bu çözümü bugün uygulayın ve PDF dosyalarını
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamaları içerisinde PDF işlemlerini yönetmek için çok yönlü bir kütüphane olup, PDF oluşturma, düzenleme ve dönüştürme gibi geniş bir yelpazede işlevsellik sunar.
-2. **Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
-   - Büyük dosyalarla uğraşırken performansı optimize etmek için toplu işlemeyi kullanın ve kaynakları verimli bir şekilde yönetin.
-3. **Sadece belirli sayfaları birleştirebilir miyim?**
-   - Evet, kaynak belgelerden belirli sayfaları belirtebilirsiniz `Document.Pages` koleksiyon.
-4. **Aynı anda birleştirebileceğim PDF sayısında bir sınırlama var mı?**
-   - Kesin bir sınır yoktur, ancak performans sistem kaynaklarına ve belge boyutlarına göre değişiklik gösterebilir.
-5. **Birleştirme sırasında hatalarla karşılaşırsam ne yapmalıyım?**
-   - Yaygın sorunları çözmek için dosya yollarını, izinleri kontrol edin ve uyumlu .NET sürümlerini kullandığınızdan emin olun.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamaları içerisinde PDF işlemlerini yönetmek için çok yönlü bir kütüphane olup, PDF oluşturma, düzenleme ve dönüştürme gibi geniş bir yelpazede işlevsellik sunar.
+
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
+Büyük dosyalarla uğraşırken performansı optimize etmek için toplu işlemeyi kullanın ve kaynakları verimli bir şekilde yönetin.
+
+**Sadece belirli sayfaları birleştirebilir miyim?**  
+Evet, kaynak belgelerden belirli sayfaları belirtebilirsiniz `Document.Pages` koleksiyon.
+
+**Aynı anda birleştirebileceğim PDF sayısında bir sınırlama var mı?**  
+Kesin bir sınır yoktur, ancak performans sistem kaynaklarına ve belge boyutlarına göre değişiklik gösterebilir.
+
+**Birleştirme sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
+Yaygın sorunları çözmek için dosya yollarını, izinleri kontrol edin ve uyumlu .NET sürümlerini kullandığınızdan emin olun.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

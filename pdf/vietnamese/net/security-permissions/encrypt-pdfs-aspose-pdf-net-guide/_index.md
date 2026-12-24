@@ -158,16 +158,21 @@ Trong hướng dẫn này, bạn đã học cách mã hóa tệp PDF bằng Aspo
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai các tính năng này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập mức quyền tùy chỉnh trên tệp PDF được mã hóa?**
-   - Sử dụng `DocumentPrivilege` để chỉ định các cấp độ truy cập khác nhau, chẳng hạn như in hoặc sửa đổi nội dung.
-2. **Tôi có thể mã hóa nhiều tệp PDF cùng lúc không?**
-   - Có, bạn có thể lặp qua các thư mục và áp dụng quy trình mã hóa cho từng tệp.
-3. **Nếu ứng dụng của tôi bị sập trong quá trình mã hóa thì sao?**
-   - Triển khai xử lý lỗi để quản lý các ngoại lệ một cách hợp lý và đảm bảo tính toàn vẹn của dữ liệu.
-4. **Aspose.PDF có hỗ trợ các thuật toán mã hóa khác không?**
-   - Hiện tại, nó hỗ trợ mã hóa AES 256-bit cho tệp PDF trong các ứng dụng .NET.
-5. **Làm thế nào tôi có thể kiểm tra tệp PDF được mã hóa mà không cần sử dụng mật khẩu?**
-   - Sử dụng mật khẩu người dùng hoặc chủ sở hữu tạm thời để xác minh rằng quyền và quyền truy cập nội dung hoạt động như mong đợi.
+
+**Làm thế nào để thiết lập mức quyền tùy chỉnh trên tệp PDF được mã hóa?**  
+Sử dụng `DocumentPrivilege` để chỉ định các cấp độ truy cập khác nhau, chẳng hạn như in hoặc sửa đổi nội dung.
+
+**Tôi có thể mã hóa nhiều tệp PDF cùng lúc không?**  
+Có, bạn có thể lặp qua các thư mục và áp dụng quy trình mã hóa cho từng tệp.
+
+**Nếu ứng dụng của tôi bị sập trong quá trình mã hóa thì sao?**  
+Triển khai xử lý lỗi để quản lý các ngoại lệ một cách hợp lý và đảm bảo tính toàn vẹn của dữ liệu.
+
+**Aspose.PDF có hỗ trợ các thuật toán mã hóa khác không?**  
+Hiện tại, nó hỗ trợ mã hóa AES 256-bit cho tệp PDF trong các ứng dụng .NET.
+
+**Làm thế nào tôi có thể kiểm tra tệp PDF được mã hóa mà không cần sử dụng mật khẩu?**  
+Sử dụng mật khẩu người dùng hoặc chủ sở hữu tạm thời để xác minh rằng quyền và quyền truy cập nội dung hoạt động như mong đợi.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

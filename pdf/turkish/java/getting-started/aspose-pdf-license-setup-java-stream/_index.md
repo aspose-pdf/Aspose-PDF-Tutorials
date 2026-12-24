@@ -155,20 +155,20 @@ Bu eğitimde, bir akış kullanarak Aspose.PDF lisansını nasıl ayarlayacağı
 
 ## SSS Bölümü
 
-1. **Akış kullanarak lisans ayarlamanın amacı nedir?**
-   - Lisansların doğrudan bellekten yüklenmesine izin verir, kısıtlı ortamlarda kullanışlıdır.
+**Akış kullanarak lisans ayarlamanın amacı nedir?**  
+Lisansların doğrudan bellekten yüklenmesine izin verir, kısıtlı ortamlarda kullanışlıdır.
 
-2. **Aspose.PDF'de dosya bulunamadı istisnalarını nasıl hallederim?**
-   - Kullanmak `FileNotFoundException` hatalı yollara ilişkin hataları yakalamak ve günlüğe kaydetmek.
+**Aspose.PDF'de dosya bulunamadı istisnalarını nasıl hallederim?**  
+Kullanmak `FileNotFoundException` hatalı yollara ilişkin hataları yakalamak ve günlüğe kaydetmek.
 
-3. **Lisans olmadan Aspose.PDF for Java'yı kullanabilir miyim?**
-   - Evet, ancak işlevsellik açısından kısıtlamalarla değerlendirme modunda çalışacaktır.
+**Lisans olmadan Aspose.PDF for Java'yı kullanabilir miyim?**  
+Evet, ancak işlevsellik açısından kısıtlamalarla değerlendirme modunda çalışacaktır.
 
-4. **Lisanslamada akış kullanmanın faydaları nelerdir?**
-   - Akışlar, doğrudan dosya erişiminin mümkün olmadığı ortamlarda esneklik sağlar.
+**Lisanslamada akış kullanmanın faydaları nelerdir?**  
+Akışlar, doğrudan dosya erişiminin mümkün olmadığı ortamlarda esneklik sağlar.
 
-5. **Büyük PDF'lerle çalışırken performansı nasıl optimize edebilirim?**
-   - Verimli bellek yönetim tekniklerini kullanın ve kaynakların uygun şekilde temizlenmesini sağlayın.
+**Büyük PDF'lerle çalışırken performansı nasıl optimize edebilirim?**  
+Verimli bellek yönetim tekniklerini kullanın ve kaynakların uygun şekilde temizlenmesini sağlayın.
 
 ## Kaynaklar
 

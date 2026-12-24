@@ -140,11 +140,11 @@ Ready to start enhancing your PDFs? Give it a try today!
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for .NET?**
-   Aspose.PDF for .NET is a library that allows developers to create, manipulate, and convert PDF documents programmatically in C#.
+**What is Aspose.PDF for .NET?**  
+Aspose.PDF for .NET is a library that allows developers to create, manipulate, and convert PDF documents programmatically in C#.
 
-3. **Where can I find more documentation on Aspose.PDF for .NET?**
-   Visit [Aspose Documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
+**Where can I find more documentation on Aspose.PDF for .NET?**  
+Visit [Aspose Documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
 
 ## Resources
 

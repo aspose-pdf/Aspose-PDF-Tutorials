@@ -131,16 +131,21 @@ Most már rendelkezik azokkal az eszközökkel és tudással, amelyekkel megjegy
 Készen állsz az indulásra? Alkalmazd ezeket a technikákat a projektjeidben, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Milyen típusú annotációkat importálhatok az Aspose.PDF for .NET használatával?**
-   - Különböző típusú megjegyzéseket importálhat, például szabad szöveget, vonalat, kiemelést stb., a könyvtáron belüli támogatástól függően.
-2. **Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásban?**
-   - Igen, de kereskedelmi célú felhasználáshoz licencet kell vásárolnia, vagy ideiglenes licencet kell beszereznie.
-3. **Hogyan kezelhetem a nagy PDF-fájlokat jegyzetek importálásakor?**
-   - Optimalizáld a kódodat az erőforrások gondos kezelésével, és ha szükséges, fontold meg a darabokban történő feldolgozást.
-4. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.PDF fájllal?**
-   - Igen, az Aspose egy átfogó fórumot kínál, ahol kérdéseket tehet fel és segítséget kaphat a közösségtől.
-5. **Integrálhatom az Aspose.PDF-et más .NET könyvtárakkal?**
-   - Abszolút! Az Aspose.PDF jól működik más .NET komponensekkel, lehetővé téve a zökkenőmentes integrációt nagyobb projektekbe.
+
+**Milyen típusú annotációkat importálhatok az Aspose.PDF for .NET használatával?**  
+Különböző típusú megjegyzéseket importálhat, például szabad szöveget, vonalat, kiemelést stb., a könyvtáron belüli támogatástól függően.
+
+**Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásban?**  
+Igen, de kereskedelmi célú felhasználáshoz licencet kell vásárolnia, vagy ideiglenes licencet kell beszereznie.
+
+**Hogyan kezelhetem a nagy PDF-fájlokat jegyzetek importálásakor?**  
+Optimalizáld a kódodat az erőforrások gondos kezelésével, és ha szükséges, fontold meg a darabokban történő feldolgozást.
+
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.PDF fájllal?**  
+Igen, az Aspose egy átfogó fórumot kínál, ahol kérdéseket tehet fel és segítséget kaphat a közösségtől.
+
+**Integrálhatom az Aspose.PDF-et más .NET könyvtárakkal?**  
+Abszolút! Az Aspose.PDF jól működik más .NET komponensekkel, lehetővé téve a zökkenőmentes integrációt nagyobb projektekbe.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

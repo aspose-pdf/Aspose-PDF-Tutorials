@@ -155,20 +155,20 @@ Dans ce tutoriel, vous avez appris à définir une licence Aspose.PDF à l'aide 
 
 ## Section FAQ
 
-1. **Quel est le but de définir une licence à l'aide d'un flux ?**
-   - Il permet de charger des licences directement depuis la mémoire, utile dans les environnements restreints.
+**Quel est le but de définir une licence à l'aide d'un flux ?**  
+Il permet de charger des licences directement depuis la mémoire, utile dans les environnements restreints.
 
-2. **Comment gérer les exceptions de fichier introuvable avec Aspose.PDF ?**
-   - Utiliser `FileNotFoundException` pour capturer et enregistrer les erreurs liées aux chemins incorrects.
+**Comment gérer les exceptions de fichier introuvable avec Aspose.PDF ?**  
+Utiliser `FileNotFoundException` pour capturer et enregistrer les erreurs liées aux chemins incorrects.
 
-3. **Puis-je utiliser Aspose.PDF pour Java sans licence ?**
-   - Oui, mais il fonctionnera en mode évaluation avec des limitations de fonctionnalités.
+**Puis-je utiliser Aspose.PDF pour Java sans licence ?**  
+Oui, mais il fonctionnera en mode évaluation avec des limitations de fonctionnalités.
 
-4. **Quels sont les avantages de l’utilisation des flux pour l’octroi de licences ?**
-   - Les flux offrent une flexibilité dans les environnements où l'accès direct aux fichiers n'est pas possible.
+**Quels sont les avantages de l’utilisation des flux pour l’octroi de licences ?**  
+Les flux offrent une flexibilité dans les environnements où l'accès direct aux fichiers n'est pas possible.
 
-5. **Comment optimiser les performances lorsque je travaille avec des PDF volumineux ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et assurez un nettoyage approprié des ressources.
+**Comment optimiser les performances lorsque je travaille avec des PDF volumineux ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et assurez un nettoyage approprié des ressources.
 
 ## Ressources
 

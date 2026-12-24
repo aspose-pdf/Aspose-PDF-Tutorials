@@ -182,20 +182,20 @@ Klaar om dieper te duiken? Implementeer deze technieken in uw volgende project o
 
 ## FAQ-sectie
 
-1. **Hoe verander ik de kleur van een rechthoek?**
-   - Wijzig de `FillColor` eigendom van de `Rectangle` object naar elke gewenste kleur met behulp van `Color.Red`, `Color.Blue`, enz.
+**Hoe verander ik de kleur van een rechthoek?**  
+Wijzig de `FillColor` eigendom van de `Rectangle` object naar elke gewenste kleur met behulp van `Color.Red`, `Color.Blue`, enz.
 
-2. **Wat bepaalt Z-Index in Aspose.PDF?**
-   - De z-index bepaalt de volgorde waarin vormen op een PDF-pagina worden weergegeven, waarbij hogere waarden boven lagere waarden worden weergegeven.
+**Wat bepaalt Z-Index in Aspose.PDF?**  
+De z-index bepaalt de volgorde waarin vormen op een PDF-pagina worden weergegeven, waarbij hogere waarden boven lagere waarden worden weergegeven.
 
-3. **Kan ik tekst samen met rechthoeken aan mijn PDF toevoegen?**
-   - Ja, gebruik `TextFragment` of `TextBuilder` klassen om tekst in uw document te plaatsen en aan te passen.
+**Kan ik tekst samen met rechthoeken aan mijn PDF toevoegen?**  
+Ja, gebruik `TextFragment` of `TextBuilder` klassen om tekst in uw document te plaatsen en aan te passen.
 
-4. **Is het mogelijk om een PDF-bestand in verschillende formaten op te slaan met Aspose.PDF?**
-   - Jazeker, Aspose.PDF ondersteunt conversie naar formaten zoals HTML, afbeeldingen (JPEG/PNG) en meer.
+**Is het mogelijk om een PDF-bestand in verschillende formaten op te slaan met Aspose.PDF?**  
+Jazeker, Aspose.PDF ondersteunt conversie naar formaten zoals HTML, afbeeldingen (JPEG/PNG) en meer.
 
-5. **Hoe kan ik grootschalige PDF-verwerking uitvoeren met Aspose.PDF?**
-   - Maak gebruik van batchverwerkingstechnieken en beheer bronnen zorgvuldig om geheugenoverloopproblemen te voorkomen.
+**Hoe kan ik grootschalige PDF-verwerking uitvoeren met Aspose.PDF?**  
+Maak gebruik van batchverwerkingstechnieken en beheer bronnen zorgvuldig om geheugenoverloopproblemen te voorkomen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://docs.aspose.com/pdf/net/)

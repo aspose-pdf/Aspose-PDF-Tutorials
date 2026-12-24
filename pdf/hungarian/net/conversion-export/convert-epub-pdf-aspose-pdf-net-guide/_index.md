@@ -142,16 +142,21 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket még ma a projektedb
 ## GYIK szekció
 
 ### Gyakori kérdések:
-1. **Mi az EPUB PDF-be konvertálásának fő célja?**
-   - Az e-könyvek hozzáférhetőbbé tétele különböző platformokon, ahol a PDF-fájlok széles körben támogatottak.
-2. **Konvertálhatok egyszerre több fájlt az Aspose.PDF segítségével?**
-   - Igen, több EPUB fájlon keresztül is végigmehetsz, és ugyanazt a konvertálási logikát alkalmazhatod a kötegelt feldolgozáshoz.
-3. **Mit tegyek, ha hiba történik a konvertálás során?**
-   - Ellenőrizd a kivételkezelési kódodat, hogy megértsd a konkrét problémát, és ennek megfelelően oldd meg.
-4. **Vannak-e korlátozások az Aspose.PDF ingyenes próbaverziójának?**
-   - Az ingyenes próbaverzió tartalmazhat bizonyos használati korlátozásokat, ezért érdemes lehet ideiglenes vagy teljes licencet vásárolni a kibővített funkciókhoz.
-5. **Hogyan optimalizálhatom a konverziós teljesítményt egy .NET alkalmazásban?**
-   - Használjon hatékony kódolási gyakorlatokat és kezelje jól az erőforrásokat a zökkenőmentes feldolgozás biztosítása érdekében.
+
+**Mi az EPUB PDF-be konvertálásának fő célja?**  
+Az e-könyvek hozzáférhetőbbé tétele különböző platformokon, ahol a PDF-fájlok széles körben támogatottak.
+
+**Konvertálhatok egyszerre több fájlt az Aspose.PDF segítségével?**  
+Igen, több EPUB fájlon keresztül is végigmehetsz, és ugyanazt a konvertálási logikát alkalmazhatod a kötegelt feldolgozáshoz.
+
+**Mit tegyek, ha hiba történik a konvertálás során?**  
+Ellenőrizd a kivételkezelési kódodat, hogy megértsd a konkrét problémát, és ennek megfelelően oldd meg.
+
+**Vannak-e korlátozások az Aspose.PDF ingyenes próbaverziójának?**  
+Az ingyenes próbaverzió tartalmazhat bizonyos használati korlátozásokat, ezért érdemes lehet ideiglenes vagy teljes licencet vásárolni a kibővített funkciókhoz.
+
+**Hogyan optimalizálhatom a konverziós teljesítményt egy .NET alkalmazásban?**  
+Használjon hatékony kódolási gyakorlatokat és kezelje jól az erőforrásokat a zökkenőmentes feldolgozás biztosítása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**További információkért látogasson el a következő oldalra: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/).

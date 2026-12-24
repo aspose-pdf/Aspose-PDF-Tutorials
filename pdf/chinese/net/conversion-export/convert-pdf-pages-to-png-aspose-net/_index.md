@@ -139,20 +139,20 @@ for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
 
 ## 常见问题解答部分
 
-1. **Aspose.PDF for .NET 用于什么？** 
-   它是一个用于在 .NET 应用程序中创建、处理和转换 PDF 文件的库。
+**Aspose.PDF for .NET 用于什么？**  
+它是一个用于在 .NET 应用程序中创建、处理和转换 PDF 文件的库。
 
-2. **如何安装 Aspose.PDF？**
-   使用 NuGet 包管理器或 .NET CLI 将其添加为依赖项。
+**如何安装 Aspose.PDF？**  
+使用 NuGet 包管理器或 .NET CLI 将其添加为依赖项。
 
-3. **我可以一次转换 PDF 的所有页面吗？**
-   是的，使用以下方法遍历每个页面 `pdfDocument。Pages.Count`.
+**我可以一次转换 PDF 的所有页面吗？**  
+是的，使用以下方法遍历每个页面 `pdfDocument。Pages.Count`.
 
-4. **将 PDF 转换为 PNG 有哪些好处？**
-   它增强了跨不同平台的可访问性和兼容性。
+**将 PDF 转换为 PNG 有哪些好处？**  
+它增强了跨不同平台的可访问性和兼容性。
 
-5. **Aspose.PDF 适合大型应用吗？**
-   当然，但要考虑批处理等性能优化。
+**Aspose.PDF 适合大型应用吗？**  
+当然，但要考虑批处理等性能优化。
 
 ## 资源
 

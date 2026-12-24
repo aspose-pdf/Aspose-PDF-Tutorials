@@ -90,16 +90,22 @@ Seguendo questa guida, hai imparato come integrare un elenco ordinato HTML in un
 ### invito all'azione
 Prova a implementare questa soluzione nel tuo prossimo progetto! Esplora diversi formati HTML e scopri nuove possibilità con Aspose.PDF.
 ## Sezione FAQ
-1. **Posso usare questo metodo con altri tipi di contenuti oltre agli elenchi?**
-   - SÌ, `HtmlFragment` può gestire vari elementi HTML.
-2. **Cosa succede se il mio elenco non viene visualizzato correttamente nel PDF?**
-   - Assicurati che il codice HTML sia ben formato e che gli stili CSS siano supportati da Aspose.PDF.
-3. **Come posso risolvere i problemi con Aspose.PDF?**
-   - Consultare il [Forum di Aspose](https://forum.aspose.com/c/pdf/10) per il supporto e la guida della comunità.
-4. **C'è un limite alla quantità di contenuti che posso aggiungere utilizzando HtmlFragment?**
-   - Sebbene non vi sia un limite preciso, le prestazioni potrebbero peggiorare con contenuti HTML di dimensioni estremamente grandi.
-5. **Posso integrare questa funzionalità in un'applicazione Java esistente?**
-   - Assolutamente sì! Aspose.PDF si integra perfettamente con i progetti Java esistenti.
+
+**Posso usare questo metodo con altri tipi di contenuti oltre agli elenchi?**  
+SÌ, `HtmlFragment` può gestire vari elementi HTML.
+
+**Cosa succede se il mio elenco non viene visualizzato correttamente nel PDF?**  
+Assicurati che il codice HTML sia ben formato e che gli stili CSS siano supportati da Aspose.PDF.
+
+**Come posso risolvere i problemi con Aspose.PDF?**  
+Consultare il [Forum di Aspose](https://forum.aspose.com/c/pdf/10) per il supporto e la guida della comunità.
+
+**C'è un limite alla quantità di contenuti che posso aggiungere utilizzando HtmlFragment?**  
+Sebbene non vi sia un limite preciso, le prestazioni potrebbero peggiorare con contenuti HTML di dimensioni estremamente grandi.
+
+**Posso integrare questa funzionalità in un'applicazione Java esistente?**  
+Assolutamente sì! Aspose.PDF si integra perfettamente con i progetti Java esistenti.
+
 ## Risorse
 - **Documentazione**: [Documentazione Java di Aspose PDF](https://reference.aspose.com/pdf/java/)
 - **Scaricamento**: [Versioni Java di Aspose PDF](https://releases.aspose.com/pdf/java/)

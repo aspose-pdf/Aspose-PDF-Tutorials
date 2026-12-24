@@ -136,16 +136,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u annotaties in PDF-bestande
 **Volgende stappen**: Experimenteer met verschillende typen annotaties of ontdek andere functies van Aspose.PDF, zoals het converteren van PDF's naar andere formaten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF?**
-   - Aspose.PDF voor Java is een bibliotheek waarmee ontwikkelaars PDF-bestanden kunnen maken, wijzigen en converteren in Java-toepassingen zonder dat ze Adobe Acrobat nodig hebben.
-2. **Kan ik aantekeningen uit alle soorten PDF's halen?**
-   - Ja, zolang de PDF annotaties bevat die door Aspose.PDF worden ondersteund, kunt u deze programmatisch ophalen.
-3. **Hoe ga ik om met verschillende soorten annotaties?**
-   - Gebruik specifieke klassen zoals `TextAnnotation` voor tekstgerelateerde annotaties of verken andere typen die de bibliotheek aanbiedt.
-4. **Zit er een limiet aan het aantal annotaties dat ik kan verwerken?**
-   - De grootste beperking is de geheugencapaciteit van uw systeem, vooral bij het verwerken van zeer grote PDF-bestanden.
-5. **Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**
-   - Ja, maar u loopt dan tegen beperkingen aan, zoals watermerken in uitvoerbestanden en beperkingen op het aantal verwerkte pagina's.
+
+**Wat is Aspose.PDF?**  
+Aspose.PDF voor Java is een bibliotheek waarmee ontwikkelaars PDF-bestanden kunnen maken, wijzigen en converteren in Java-toepassingen zonder dat ze Adobe Acrobat nodig hebben.
+
+**Kan ik aantekeningen uit alle soorten PDF's halen?**  
+Ja, zolang de PDF annotaties bevat die door Aspose.PDF worden ondersteund, kunt u deze programmatisch ophalen.
+
+**Hoe ga ik om met verschillende soorten annotaties?**  
+Gebruik specifieke klassen zoals `TextAnnotation` voor tekstgerelateerde annotaties of verken andere typen die de bibliotheek aanbiedt.
+
+**Zit er een limiet aan het aantal annotaties dat ik kan verwerken?**  
+De grootste beperking is de geheugencapaciteit van uw systeem, vooral bij het verwerken van zeer grote PDF-bestanden.
+
+**Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**  
+Ja, maar u loopt dan tegen beperkingen aan, zoals watermerken in uitvoerbestanden en beperkingen op het aantal verwerkte pagina's.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF Java-referentie](https://reference.aspose.com/pdf/java/)

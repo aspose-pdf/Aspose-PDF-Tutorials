@@ -136,16 +136,21 @@ You've learned how to load, iterate through PDF pages, and adjust their orientat
 Explore additional functionalities of Aspose.PDF such as merging, splitting, or encrypting PDFs to further enhance your applications.
 
 ## FAQ Section
-1. **Can I change the orientation of specific pages only?**
-   - Yes, by iterating over a subset of pages using page numbers.
-2. **What if my document has mixed orientations initially?**
-   - You can conditionally adjust based on each page's current dimensions.
-3. **How does Aspose.PDF handle large documents?**
-   - It efficiently manages memory but consider processing in chunks for very large files.
-4. **Is there a way to preview changes before saving the document?**
-   - While direct preview isn't supported, you can save interim versions and review them manually.
-5. **Can I automate this process for multiple PDFs?**
-   - Absolutely! Implement batch processing by looping over a directory of PDF files.
+
+**Can I change the orientation of specific pages only?**  
+Yes, by iterating over a subset of pages using page numbers.
+
+**What if my document has mixed orientations initially?**  
+You can conditionally adjust based on each page's current dimensions.
+
+**How does Aspose.PDF handle large documents?**  
+It efficiently manages memory but consider processing in chunks for very large files.
+
+**Is there a way to preview changes before saving the document?**  
+While direct preview isn't supported, you can save interim versions and review them manually.
+
+**Can I automate this process for multiple PDFs?**  
+Absolutely! Implement batch processing by looping over a directory of PDF files.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

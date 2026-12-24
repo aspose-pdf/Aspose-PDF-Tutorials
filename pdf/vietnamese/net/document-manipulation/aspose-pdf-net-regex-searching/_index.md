@@ -144,16 +144,20 @@ Bây giờ bạn đã thành thạo việc tải và tìm kiếm tài liệu PDF
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp PDF lớn mà không hết bộ nhớ?**
-   - Xử lý tài liệu thành nhiều phần nhỏ hơn và loại bỏ các đồ vật không cần thiết.
-2. **Tôi có thể tìm kiếm văn bản trên nhiều trang cùng một lúc không?**
-   - Có, áp dụng TextFragmentAbsorber cho toàn bộ tài liệu thay vì chỉ một trang.
-3. **Nếu mẫu biểu thức chính quy của tôi không khớp với bất kỳ văn bản nào thì sao?**
-   - Hãy đảm bảo mẫu của bạn là chính xác và thử đơn giản hóa nó để gỡ lỗi.
-4. **Tôi phải xử lý vấn đề cấp phép với Aspose.PDF như thế nào?**
-   - Sử dụng giấy phép tạm thời để thử nghiệm, sau đó mua giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
-5. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nhưng hãy luôn xác minh khả năng tương thích với thiết lập dự án cụ thể của bạn.
+**Làm thế nào để xử lý các tệp PDF lớn mà không hết bộ nhớ?**  
+Xử lý tài liệu thành nhiều phần nhỏ hơn và loại bỏ các đồ vật không cần thiết.
+
+**Tôi có thể tìm kiếm văn bản trên nhiều trang cùng một lúc không?**  
+Có, áp dụng TextFragmentAbsorber cho toàn bộ tài liệu thay vì chỉ một trang.
+
+**Nếu mẫu biểu thức chính quy của tôi không khớp với bất kỳ văn bản nào thì sao?**  
+Hãy đảm bảo mẫu của bạn là chính xác và thử đơn giản hóa nó để gỡ lỗi.
+
+**Tôi phải xử lý vấn đề cấp phép với Aspose.PDF như thế nào?**  
+Sử dụng giấy phép tạm thời để thử nghiệm, sau đó mua giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
+
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Có, nhưng hãy luôn xác minh khả năng tương thích với thiết lập dự án cụ thể của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

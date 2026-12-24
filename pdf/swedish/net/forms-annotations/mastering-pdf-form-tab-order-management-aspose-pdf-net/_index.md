@@ -178,14 +178,15 @@ den här handledningen har vi utforskat hur man effektivt hanterar tabbordningen
 Redo att ta dina PDF-hanteringsfärdigheter till nästa nivå? Testa att implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är en tabbordning i PDF-formulär?**
-   Tabbordning avser den ordning i vilken formulärfält nås när användare navigerar genom dem med hjälp av tabbtangenten.
 
-2. **Kan jag använda Aspose.PDF för .NET med andra programmeringsspråk?**
-   Aspose.PDF erbjuder liknande funktioner på olika plattformar, men den här handledningen behandlar specifikt C#- och .NET-miljöer.
+**Vad är en tabbordning i PDF-formulär?**  
+Tabbordning avser den ordning i vilken formulärfält nås när användare navigerar genom dem med hjälp av tabbtangenten.
 
-3. **Hur felsöker jag problem med att inställningar för tabbordning inte sparas?**
-   Se till att dokumentet sparas efter att du har angett tabbordningar. Kontrollera om det finns några fel under sparningen eller bekräfta att du har skrivbehörighet till utdatakatalogen.
+**Kan jag använda Aspose.PDF för .NET med andra programmeringsspråk?**  
+Aspose.PDF erbjuder liknande funktioner på olika plattformar, men den här handledningen behandlar specifikt C#- och .NET-miljöer.
 
-4. **Är Aspose.PDF gratis att använda?**
-   Även om en gratis testversion finns tillgänglig, kräver full funktionalitet att man köper en licens eller anskaffar en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/).
+**Hur felsöker jag problem med att inställningar för tabbordning inte sparas?**  
+Se till att dokumentet sparas efter att du har angett tabbordningar. Kontrollera om det finns några fel under sparningen eller bekräfta att du har skrivbehörighet till utdatakatalogen.
+
+**Är Aspose.PDF gratis att använda?**  
+Även om en gratis testversion finns tillgänglig, kräver full funktionalitet att man köper en licens eller anskaffar en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/).

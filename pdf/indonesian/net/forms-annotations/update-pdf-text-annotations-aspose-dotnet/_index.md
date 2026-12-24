@@ -154,16 +154,20 @@ Siap untuk mempraktikkan pengetahuan ini? Cobalah menerapkan solusi ini dalam pr
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memperbarui beberapa anotasi sekaligus?**
-   - Ulangi melalui `Annotations` koleksi dan terapkan perubahan sesuai kebutuhan.
-2. **Bisakah saya mengubah properti anotasi selain ukuran dan warna font?**
-   - Ya, Aspose.PDF mendukung berbagai properti seperti gaya batas, opasitas, dll.
-3. **Bagaimana jika tidak ada anotasi pada halaman?**
-   - Terapkan pemeriksaan untuk menangani kasus seperti itu dengan baik.
-4. **Bagaimana cara memastikan kompatibilitas dengan versi PDF yang berbeda?**
-   - Aspose.PDF dirancang untuk berbagai standar PDF; namun, pengujian direkomendasikan.
-5. **Apakah mungkin untuk mengotomatiskan proses ini untuk kumpulan dokumen besar?**
-   - Tentu saja! Gunakan teknik pemrosesan batch dan loop untuk menangani banyak berkas secara efisien.
+**Bagaimana cara memperbarui beberapa anotasi sekaligus?**  
+Ulangi melalui `Annotations` koleksi dan terapkan perubahan sesuai kebutuhan.
+
+**Bisakah saya mengubah properti anotasi selain ukuran dan warna font?**  
+Ya, Aspose.PDF mendukung berbagai properti seperti gaya batas, opasitas, dll.
+
+**Bagaimana jika tidak ada anotasi pada halaman?**  
+Terapkan pemeriksaan untuk menangani kasus seperti itu dengan baik.
+
+**Bagaimana cara memastikan kompatibilitas dengan versi PDF yang berbeda?**  
+Aspose.PDF dirancang untuk berbagai standar PDF; namun, pengujian direkomendasikan.
+
+**Apakah mungkin untuk mengotomatiskan proses ini untuk kumpulan dokumen besar?**  
+Tentu saja! Gunakan teknik pemrosesan batch dan loop untuk menangani banyak berkas secara efisien.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

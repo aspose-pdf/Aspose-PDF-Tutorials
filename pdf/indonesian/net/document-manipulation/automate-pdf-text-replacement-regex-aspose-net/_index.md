@@ -148,16 +148,21 @@ Selamat! Anda telah mempelajari cara mengotomatiskan penggantian teks dalam doku
 Siap untuk meningkatkan keterampilan manipulasi PDF Anda ke tingkat berikutnya? Cobalah terapkan apa yang telah Anda pelajari hari ini!
 
 ## Bagian FAQ
-1. **Apa itu ekspresi reguler, dan mengapa menggunakannya dalam penggantian teks PDF?**
-   - Ekspresi reguler (regex) adalah pola yang digunakan untuk mencocokkan kombinasi karakter dalam string. Pola ini memungkinkan pencarian teks yang fleksibel dan canggih dalam dokumen.
-2. **Bisakah saya mengganti teks di semua halaman dokumen?**
-   - Ya, dengan mengulanginya `pdfDocument.Pages` dan mengaplikasikan penyerap ke setiap halaman.
-3. **Bagaimana cara menangani PDF dengan berbagai font atau gaya?**
-   - Sesuaikan pengaturan teks untuk setiap fragmen sesuai kebutuhan menggunakan `TextState`.
-4. **Bagaimana jika pola regex saya tidak cocok dengan apa pun dalam dokumen?**
-   - Pastikan pola Anda didefinisikan dengan benar dan sesuai dengan teks yang dimaksud. Alat debugging dapat membantu memvisualisasikan di mana kecocokan terjadi.
-5. **Apakah ada batasan untuk mengganti teks dengan Aspose.PDF untuk .NET?**
-   - Meskipun ampuh, skenario tertentu (seperti tata letak yang rumit) mungkin memerlukan penanganan atau penyesuaian tambahan.
+
+**Apa itu ekspresi reguler, dan mengapa menggunakannya dalam penggantian teks PDF?**  
+Ekspresi reguler (regex) adalah pola yang digunakan untuk mencocokkan kombinasi karakter dalam string. Pola ini memungkinkan pencarian teks yang fleksibel dan canggih dalam dokumen.
+
+**Bisakah saya mengganti teks di semua halaman dokumen?**  
+Ya, dengan mengulanginya `pdfDocument.Pages` dan mengaplikasikan penyerap ke setiap halaman.
+
+**Bagaimana cara menangani PDF dengan berbagai font atau gaya?**  
+Sesuaikan pengaturan teks untuk setiap fragmen sesuai kebutuhan menggunakan `TextState`.
+
+**Bagaimana jika pola regex saya tidak cocok dengan apa pun dalam dokumen?**  
+Pastikan pola Anda didefinisikan dengan benar dan sesuai dengan teks yang dimaksud. Alat debugging dapat membantu memvisualisasikan di mana kecocokan terjadi.
+
+**Apakah ada batasan untuk mengganti teks dengan Aspose.PDF untuk .NET?**  
+Meskipun ampuh, skenario tertentu (seperti tata letak yang rumit) mungkin memerlukan penanganan atau penyesuaian tambahan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

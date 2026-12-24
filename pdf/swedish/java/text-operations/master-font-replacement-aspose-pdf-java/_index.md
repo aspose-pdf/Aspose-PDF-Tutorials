@@ -153,11 +153,21 @@ Nu vet du hur du använder Aspose.PDF för Java för att ladda och ersätta teck
 Försök att implementera den här lösningen i dina projekt och utforska ytterligare funktioner som Aspose.PDF erbjuder. Om du har några frågor eller behöver support, tveka inte att kontakta oss via [Aspose-forum](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.PDF för Java med äldre JDK-versioner?** Även om nyare funktioner kan kräva nyare JDK:er, stöder Aspose.PDF en rad versioner. Kontrollera alltid kompatibiliteten.
-2. **Hur hanterar jag licensproblem under utveckling?** Använd den kostnadsfria testlicensen för att tillfälligt testa alla funktioner utan begränsningar.
-3. **Vad händer om teckensnittsersättning inte fungerar för alla textfragment?** Se till att dina sökkriterier är i `TextFragmentAbsorber` är korrekta och att teckensnitt finns i ditt systems arkiv.
-4. **Är Aspose.PDF lämplig för storskalig dokumentbehandling?** Ja, med korrekt konfiguration och minneshantering kan den hantera omfattande dokumentoperationer effektivt.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.PDF för Java?** Besök [officiell dokumentation](https://reference.aspose.com/pdf/java/) och utforska kodexempel för ytterligare insikter.
+
+**Kan jag använda Aspose.PDF för Java med äldre JDK-versioner?**  
+Även om nyare funktioner kan kräva nyare JDK:er, stöder Aspose.PDF en rad versioner. Kontrollera alltid kompatibiliteten.
+
+**Hur hanterar jag licensproblem under utveckling?**  
+Använd den kostnadsfria testlicensen för att tillfälligt testa alla funktioner utan begränsningar.
+
+**Vad händer om teckensnittsersättning inte fungerar för alla textfragment?**  
+Se till att dina sökkriterier är i `TextFragmentAbsorber` är korrekta och att teckensnitt finns i ditt systems arkiv.
+
+**Är Aspose.PDF lämplig för storskalig dokumentbehandling?**  
+Ja, med korrekt konfiguration och minneshantering kan den hantera omfattande dokumentoperationer effektivt.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.PDF för Java?**  
+Besök [officiell dokumentation](https://reference.aspose.com/pdf/java/) och utforska kodexempel för ytterligare insikter.
 
 ## Resurser
 - **Dokumentation:** [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java/)

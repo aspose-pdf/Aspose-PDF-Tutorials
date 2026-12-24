@@ -105,16 +105,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengurangi ukuran doku
 Jelajahi lebih jauh fitur-fitur Aspose.PDF dengan mempelajari dokumentasinya yang komprehensif dan bereksperimen dengan berbagai pengaturan pengoptimalan.
 
 ## Bagian FAQ
-1. **Apa manfaat mengurangi ukuran file PDF?**
-   - Mengurangi ukuran file, meningkatkan efisiensi penyimpanan dan kemampuan berbagi.
-2. **Apakah saya masih dapat melihat gambar berkualitas tinggi setelah kompresi?**
-   - Ya, Aspose.PDF mengoptimalkan tanpa menurunkan kualitas gambar secara signifikan.
-3. **Apakah perlu memiliki lisensi untuk semua fitur?**
-   - Lisensi sementara atau penuh diperlukan untuk fungsionalitas penuh di luar masa uji coba.
-4. **Bagaimana ini memengaruhi anotasi PDF yang ada?**
-   - Anotasi dipertahankan kecuali dihapus secara eksplisit selama pengoptimalan.
-5. **Bisakah saya mengotomatiskan proses ini dalam mode batch?**
-   - Ya, skrip operasi ini untuk menangani banyak berkas secara efisien.
+
+**Apa manfaat mengurangi ukuran file PDF?**  
+Mengurangi ukuran file, meningkatkan efisiensi penyimpanan dan kemampuan berbagi.
+
+**Apakah saya masih dapat melihat gambar berkualitas tinggi setelah kompresi?**  
+Ya, Aspose.PDF mengoptimalkan tanpa menurunkan kualitas gambar secara signifikan.
+
+**Apakah perlu memiliki lisensi untuk semua fitur?**  
+Lisensi sementara atau penuh diperlukan untuk fungsionalitas penuh di luar masa uji coba.
+
+**Bagaimana ini memengaruhi anotasi PDF yang ada?**  
+Anotasi dipertahankan kecuali dihapus secara eksplisit selama pengoptimalan.
+
+**Bisakah saya mengotomatiskan proses ini dalam mode batch?**  
+Ya, skrip operasi ini untuk menangani banyak berkas secara efisien.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

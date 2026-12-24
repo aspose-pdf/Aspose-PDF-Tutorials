@@ -195,20 +195,20 @@ Crear PDF interactivos con botones de opción con Aspose.PDF para .NET es un pro
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo agregar más de tres opciones en un campo de botón de opción?**
-   - Puede agregar tantas opciones como necesite creando opciones adicionales. `RadioButtonOptionField` instancias y agregarlas al padre `RadioButtonField`.
+**¿Cómo puedo agregar más de tres opciones en un campo de botón de opción?**  
+Puede agregar tantas opciones como necesite creando opciones adicionales. `RadioButtonOptionField` instancias y agregarlas al padre `RadioButtonField`.
 
-2. **¿Puedo cambiar la apariencia de los botones de opción?**
-   - Sí, puedes personalizar los colores y anchos de los bordes usando propiedades como `Characteristics.Border`.
+**¿Puedo cambiar la apariencia de los botones de opción?**  
+Sí, puedes personalizar los colores y anchos de los bordes usando propiedades como `Characteristics.Border`.
 
-3. **¿Aspose.PDF es de uso gratuito?**
-   - Hay una versión de prueba disponible para fines de evaluación, pero se debe comprar una licencia para obtener funcionalidad completa.
+**¿Aspose.PDF es de uso gratuito?**  
+Hay una versión de prueba disponible para fines de evaluación, pero se debe comprar una licencia para obtener funcionalidad completa.
 
-4. **¿Puedo integrar Aspose.PDF con otras bibliotecas .NET?**
-   - ¡Por supuesto! Aspose.PDF funciona a la perfección con muchas bibliotecas .NET populares.
+**¿Puedo integrar Aspose.PDF con otras bibliotecas .NET?**  
+¡Por supuesto! Aspose.PDF funciona a la perfección con muchas bibliotecas .NET populares.
 
-5. **¿Qué pasa si los campos de mi formulario PDF no se muestran correctamente?**
-   - Verifique las coordenadas y dimensiones de los campos de su botón de opción para asegurarse de que se ajusten dentro de los límites de la página.
+**¿Qué pasa si los campos de mi formulario PDF no se muestran correctamente?**  
+Verifique las coordenadas y dimensiones de los campos de su botón de opción para asegurarse de que se ajusten dentro de los límites de la página.
 
 ## Recursos
 

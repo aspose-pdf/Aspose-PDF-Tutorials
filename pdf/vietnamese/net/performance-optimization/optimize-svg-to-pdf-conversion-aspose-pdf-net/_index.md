@@ -144,16 +144,21 @@ Khám phá thêm bằng cách tích hợp các tính năng bổ sung của Aspos
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp theo của bạn và tận mắt chứng kiến lợi ích của việc chuyển đổi tài liệu hợp lý!
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý các tệp SVG lớn trong quá trình chuyển đổi là gì?**
-   - Đảm bảo quản lý bộ nhớ hợp lý bằng cách loại bỏ các đối tượng sau khi sử dụng và cân nhắc xử lý theo từng phần nếu khả thi.
-2. **Tôi có thể tùy chỉnh thêm lề trang không?**
-   - Có, bạn có thể thiết lập các giá trị lề cụ thể tùy theo nhu cầu cho đầu ra PDF của mình.
-3. **Làm thế nào để khắc phục sự cố về tỷ lệ với nội dung SVG?**
-   - Kiểm tra lại `AdjustPageSize` cài đặt và đảm bảo không có kiểu xung đột nào trong chính SVG.
-4. **Aspose.PDF có phù hợp để xử lý hàng loạt tài liệu không?**
-   - Hoàn toàn đúng, nó được tối ưu hóa để xử lý nhiều tập tin một cách hiệu quả.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Cách tốt nhất để xử lý các tệp SVG lớn trong quá trình chuyển đổi là gì?**  
+Đảm bảo quản lý bộ nhớ hợp lý bằng cách loại bỏ các đối tượng sau khi sử dụng và cân nhắc xử lý theo từng phần nếu khả thi.
+
+**Tôi có thể tùy chỉnh thêm lề trang không?**  
+Có, bạn có thể thiết lập các giá trị lề cụ thể tùy theo nhu cầu cho đầu ra PDF của mình.
+
+**Làm thế nào để khắc phục sự cố về tỷ lệ với nội dung SVG?**  
+Kiểm tra lại `AdjustPageSize` cài đặt và đảm bảo không có kiểu xung đột nào trong chính SVG.
+
+**Aspose.PDF có phù hợp để xử lý hàng loạt tài liệu không?**  
+Hoàn toàn đúng, nó được tối ưu hóa để xử lý nhiều tập tin một cách hiệu quả.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/)

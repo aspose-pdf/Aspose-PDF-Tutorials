@@ -128,16 +128,21 @@ Utilizar o Aspose.PDF para .NET aprimora seu fluxo de trabalho de impressão de 
 Pronto para assumir o controle dos seus processos de impressão? Mergulhe fundo experimentando os exemplos de código fornecidos e explore recursos adicionais do Aspose.PDF!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.PDF para .NET?**
-   - Use o .NET CLI, o Gerenciador de Pacotes ou a interface de usuário do Gerenciador de Pacotes NuGet para adicionar a biblioteca.
-2. **Posso imprimir diretamente em um arquivo sem usar uma caixa de diálogo de impressora?**
-   - Sim, configurar `PrintToFile` em PrinterSettings e especifique um nome de arquivo de saída.
-3. **O que é renderização de fonte nativa?**
-   - Ele permite que as fontes sejam renderizadas usando as configurações padrões do sistema para melhor compatibilidade e aparência.
-4. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Otimize o uso de recursos gerenciando a memória cuidadosamente e descartando objetos quando não forem mais necessários.
-5. **Onde posso encontrar mais recursos no Aspose.PDF para .NET?**
-   - Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para guias e exemplos abrangentes.
+
+**Como instalo o Aspose.PDF para .NET?**  
+Use o .NET CLI, o Gerenciador de Pacotes ou a interface de usuário do Gerenciador de Pacotes NuGet para adicionar a biblioteca.
+
+**Posso imprimir diretamente em um arquivo sem usar uma caixa de diálogo de impressora?**  
+Sim, configurar `PrintToFile` em PrinterSettings e especifique um nome de arquivo de saída.
+
+**O que é renderização de fonte nativa?**  
+Ele permite que as fontes sejam renderizadas usando as configurações padrões do sistema para melhor compatibilidade e aparência.
+
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Otimize o uso de recursos gerenciando a memória cuidadosamente e descartando objetos quando não forem mais necessários.
+
+**Onde posso encontrar mais recursos no Aspose.PDF para .NET?**  
+Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - Documentação: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

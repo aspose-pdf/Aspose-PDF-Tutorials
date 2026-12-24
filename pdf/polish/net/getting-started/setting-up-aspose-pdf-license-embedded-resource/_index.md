@@ -158,16 +158,20 @@ Opanowałeś już konfigurację licencji zasobów osadzonych dla Aspose.PDF .NET
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli mój plik licencyjny nie zostanie rozpoznany?**
-   - Upewnij się, że jest on prawidłowo osadzony i ścieżki są dokładne.
-2. **Czy mogę wykorzystać licencję próbną w środowisku produkcyjnym?**
-   - Nie, należy zakupić licencję komercyjną do użytku produkcyjnego.
-3. **Jak rozwiązywać problemy z licencjonowaniem?**
-   - Sprawdź spójność przestrzeni nazw swojego projektu i upewnij się, że zasób jest ustawiony na „Zasób osadzony”.
-4. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Tak, odwiedź forum wsparcia Aspose lub skontaktuj się z ich obsługą klienta.
-5. **Czy mogę osadzić wiele licencji w jednej aplikacji?**
-   - Można zarządzać różnymi plikami licencji dla różnych komponentów, ale zazwyczaj wystarczy jeden plik licencji na komponent.
+**Co zrobić, jeśli mój plik licencyjny nie zostanie rozpoznany?**  
+Upewnij się, że jest on prawidłowo osadzony i ścieżki są dokładne.
+
+**Czy mogę wykorzystać licencję próbną w środowisku produkcyjnym?**  
+Nie, należy zakupić licencję komercyjną do użytku produkcyjnego.
+
+**Jak rozwiązywać problemy z licencjonowaniem?**  
+Sprawdź spójność przestrzeni nazw swojego projektu i upewnij się, że zasób jest ustawiony na „Zasób osadzony”.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, odwiedź forum wsparcia Aspose lub skontaktuj się z ich obsługą klienta.
+
+**Czy mogę osadzić wiele licencji w jednej aplikacji?**  
+Można zarządzać różnymi plikami licencji dla różnych komponentów, ale zazwyczaj wystarczy jeden plik licencji na komponent.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

@@ -167,20 +167,20 @@ W tym samouczku przyjrzeliśmy się, jak manipulować adnotacjami PDF za pomocą
 
 ## Sekcja FAQ
 
-1. **Jak modyfikować adnotacje w pliku PDF za pomocą języka C#?**
-   - Używać `PdfAnnotationEditor` oraz jego metody ładowania, modyfikowania i zapisywania pliku PDF z aktualnymi adnotacjami.
+**Jak modyfikować adnotacje w pliku PDF za pomocą języka C#?**  
+Używać `PdfAnnotationEditor` oraz jego metody ładowania, modyfikowania i zapisywania pliku PDF z aktualnymi adnotacjami.
 
-2. **Czy mogę usunąć określone typy adnotacji?**
-   - Tak, użyj `DeleteAnnotation` metoda określająca typ, który chcesz usunąć.
+**Czy mogę usunąć określone typy adnotacji?**  
+Tak, użyj `DeleteAnnotation` metoda określająca typ, który chcesz usunąć.
 
-3. **Jakie są praktyczne zastosowania funkcji adnotacji w pliku Aspose.PDF?**
-   - Zastosowania obejmują przegląd dokumentów, ulepszanie materiałów edukacyjnych, zarządzanie dokumentacją prawną, śledzenie projektów i marketing.
+**Jakie są praktyczne zastosowania funkcji adnotacji w pliku Aspose.PDF?**  
+Zastosowania obejmują przegląd dokumentów, ulepszanie materiałów edukacyjnych, zarządzanie dokumentacją prawną, śledzenie projektów i marketing.
 
-4. **Jak mogę zaimportować adnotacje z innego pliku PDF?**
-   - Wykorzystaj `ImportAnnotations` metoda wprowadzania adnotacji do bieżącego dokumentu.
+**Jak mogę zaimportować adnotacje z innego pliku PDF?**  
+Wykorzystaj `ImportAnnotations` metoda wprowadzania adnotacji do bieżącego dokumentu.
 
-5. **Czy praca z dużymi plikami PDF wiąże się z pewnymi problemami wydajnościowymi?**
-   - Tak, należy zadbać o efektywne wykorzystanie zasobów poprzez prawidłową utylizację obiektów i rozważyć zastosowanie przetwarzania wsadowego w celu uzyskania lepszej wydajności.
+**Czy praca z dużymi plikami PDF wiąże się z pewnymi problemami wydajnościowymi?**  
+Tak, należy zadbać o efektywne wykorzystanie zasobów poprzez prawidłową utylizację obiektów i rozważyć zastosowanie przetwarzania wsadowego w celu uzyskania lepszej wydajności.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

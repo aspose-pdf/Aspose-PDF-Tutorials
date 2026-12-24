@@ -131,20 +131,20 @@ Daha ileri gitmeye hazır mısınız? Diğer işlevleri deneyin ve bunları proj
 
 ## SSS Bölümü
 
-1. **PDF'de kullanım hakları nelerdir?**
-   - Kullanım hakları bir belgeye nasıl erişilebileceğini ve kullanılabileceğini kontrol eder. Yazdırma veya düzenleme gibi eylemleri kısıtlarlar.
+**PDF'de kullanım hakları nelerdir?**  
+Kullanım hakları bir belgeye nasıl erişilebileceğini ve kullanılabileceğini kontrol eder. Yazdırma veya düzenleme gibi eylemleri kısıtlarlar.
 
-2. **Aspose.PDF kullanarak bir PDF'den her türlü kısıtlamayı kaldırabilir miyim?**
-   - Evet, Aspose.PDF kullanım hakları da dahil olmak üzere çeşitli kısıtlamaları değiştirmenize olanak tanır.
+**Aspose.PDF kullanarak bir PDF'den her türlü kısıtlamayı kaldırabilir miyim?**  
+Evet, Aspose.PDF kullanım hakları da dahil olmak üzere çeşitli kısıtlamaları değiştirmenize olanak tanır.
 
-3. **Kullanım haklarının kaldırılmasından sonra tekrar başvuru yapılması mümkün müdür?**
-   - Burada odak noktası hakların kaldırılması olsa da, Aspose.PDF gerektiğinde yeni kısıtlamaların uygulanmasını da destekliyor.
+**Kullanım haklarının kaldırılmasından sonra tekrar başvuru yapılması mümkün müdür?**  
+Burada odak noktası hakların kaldırılması olsa da, Aspose.PDF gerektiğinde yeni kısıtlamaların uygulanmasını da destekliyor.
 
-4. **Aspose.PDF şifreli PDF'leri nasıl işler?**
-   - Gerekli izinlere veya parolalara sahip olduğunuz takdirde Aspose.PDF şifrelenmiş belgeleri şifresini çözebilir ve değiştirebilir.
+**Aspose.PDF şifreli PDF'leri nasıl işler?**  
+Gerekli izinlere veya parolalara sahip olduğunuz takdirde Aspose.PDF şifrelenmiş belgeleri şifresini çözebilir ve değiştirebilir.
 
-5. **Aspose.PDF'i bulut uygulamalarıyla kullanabilir miyim?**
-   - Evet, Aspose daha geniş uygulama desteği için .NET kütüphaneleriyle entegre olan bulut çözümleri sunuyor.
+**Aspose.PDF'i bulut uygulamalarıyla kullanabilir miyim?**  
+Evet, Aspose daha geniş uygulama desteği için .NET kütüphaneleriyle entegre olan bulut çözümleri sunuyor.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

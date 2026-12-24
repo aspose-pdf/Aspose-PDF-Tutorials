@@ -135,16 +135,21 @@ You’ve mastered the basics of extracting text from PDF documents using Aspose.
 We encourage you to implement this solution in your projects. If you have questions, feel free to reach out via the support forums.
 
 ## FAQ Section
-1. **How do I handle multi-page PDF text extraction?**
-   - Use `ExtractText()` method iteratively for each page if needed, or let Aspose.PDF manage it internally as shown in the example.
-2. **Can I extract text from password-protected PDFs?**
-   - Yes, set passwords using methods provided by Aspose.PDF to decrypt and extract text from protected files.
-3. **What are some alternatives to Aspose.PDF for text extraction?**
-   - Libraries like iTextSharp or PdfFocus offer PDF manipulation capabilities, but Aspose.PDF is renowned for its robustness and support.
-4. **How do I improve the performance of my application using Aspose.PDF?**
-   - Optimize by managing memory effectively and considering asynchronous processing where applicable.
-5. **Is there a free version of Aspose.PDF available?**
-   - A limited 30-day trial is available, along with a temporary license option for extended evaluation.
+
+**How do I handle multi-page PDF text extraction?**  
+Use `ExtractText()` method iteratively for each page if needed, or let Aspose.PDF manage it internally as shown in the example.
+
+**Can I extract text from password-protected PDFs?**  
+Yes, set passwords using methods provided by Aspose.PDF to decrypt and extract text from protected files.
+
+**What are some alternatives to Aspose.PDF for text extraction?**  
+Libraries like iTextSharp or PdfFocus offer PDF manipulation capabilities, but Aspose.PDF is renowned for its robustness and support.
+
+**How do I improve the performance of my application using Aspose.PDF?**  
+Optimize by managing memory effectively and considering asynchronous processing where applicable.
+
+**Is there a free version of Aspose.PDF available?**  
+A limited 30-day trial is available, along with a temporary license option for extended evaluation.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

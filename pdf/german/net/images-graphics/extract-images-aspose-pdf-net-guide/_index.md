@@ -146,16 +146,20 @@ Wir empfehlen Ihnen, diese Lösungen zu implementieren und das volle Potenzial v
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich effizient mit großen PDFs um?**
-   - Erwägen Sie die Verarbeitung jeweils einer Seite und verwalten Sie die Speichernutzung, indem Sie Objekte nach der Verwendung entsorgen.
-2. **Kann ich Bilder aus passwortgeschützten PDFs extrahieren?**
-   - Ja, Aspose.PDF unterstützt das Öffnen verschlüsselter Dokumente mit den entsprechenden Berechtigungen.
-3. **Welche Probleme treten häufig bei der Bildextraktion auf?**
-   - Falsche Dateipfade oder fehlende Abhängigkeiten können Fehler verursachen. Stellen Sie sicher, dass alle Voraussetzungen erfüllt sind.
-4. **Wie speichere ich extrahierte Bilder auf der Festplatte?**
-   - Verwenden Sie die `image.Save()` Methode nach dem Extrahieren, wobei ein gültiger Pfad und ein gültiges Format angegeben werden.
-5. **Ist die Nutzung von Aspose.PDF für kommerzielle Anwendungen kostenlos?**
-   - Eine Testversion ist verfügbar, für die langfristige oder kommerzielle Nutzung benötigen Sie jedoch eine Lizenz.
+**Wie gehe ich effizient mit großen PDFs um?**  
+Erwägen Sie die Verarbeitung jeweils einer Seite und verwalten Sie die Speichernutzung, indem Sie Objekte nach der Verwendung entsorgen.
+
+**Kann ich Bilder aus passwortgeschützten PDFs extrahieren?**  
+Ja, Aspose.PDF unterstützt das Öffnen verschlüsselter Dokumente mit den entsprechenden Berechtigungen.
+
+**Welche Probleme treten häufig bei der Bildextraktion auf?**  
+Falsche Dateipfade oder fehlende Abhängigkeiten können Fehler verursachen. Stellen Sie sicher, dass alle Voraussetzungen erfüllt sind.
+
+**Wie speichere ich extrahierte Bilder auf der Festplatte?**  
+Verwenden Sie die `image.Save()` Methode nach dem Extrahieren, wobei ein gültiger Pfad und ein gültiges Format angegeben werden.
+
+**Ist die Nutzung von Aspose.PDF für kommerzielle Anwendungen kostenlos?**  
+Eine Testversion ist verfügbar, für die langfristige oder kommerzielle Nutzung benötigen Sie jedoch eine Lizenz.
 
 ## Ressourcen
 - [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -144,16 +144,20 @@ Anda kini telah menguasai dasar-dasar memuat dan memanipulasi PDF menggunakan As
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Ikuti petunjuk pengaturan di bagian "Menyiapkan Aspose.PDF untuk .NET" menggunakan pengelola paket pilihan Anda.
-2. **Bisakah saya memanipulasi beberapa halaman sekaligus dengan Aspose.PDF?**
-   - Ya, ulangi lagi `doc.Pages` untuk menerapkan perubahan pada beberapa halaman dalam satu dokumen.
-3. **Apa itu XYZExplicitDestination?**
-   - Ini adalah jenis tujuan yang memungkinkan navigasi tepat dengan menentukan koordinat dan tingkat zoom pada halaman PDF.
-4. **Apakah ada batasan dengan versi uji coba gratis?**
-   - Uji coba gratis mungkin memiliki batasan penggunaan, seperti tanda air atau akses terbatas waktu ke fitur.
-5. **Bagaimana cara menangani kesalahan saat memanipulasi PDF?**
-   - Terapkan blok try-catch di sekitar kode Anda dan rujuk dokumentasi Aspose.PDF untuk menangani pengecualian tertentu.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Ikuti petunjuk pengaturan di bagian "Menyiapkan Aspose.PDF untuk .NET" menggunakan pengelola paket pilihan Anda.
+
+**Bisakah saya memanipulasi beberapa halaman sekaligus dengan Aspose.PDF?**  
+Ya, ulangi lagi `doc.Pages` untuk menerapkan perubahan pada beberapa halaman dalam satu dokumen.
+
+**Apa itu XYZExplicitDestination?**  
+Ini adalah jenis tujuan yang memungkinkan navigasi tepat dengan menentukan koordinat dan tingkat zoom pada halaman PDF.
+
+**Apakah ada batasan dengan versi uji coba gratis?**  
+Uji coba gratis mungkin memiliki batasan penggunaan, seperti tanda air atau akses terbatas waktu ke fitur.
+
+**Bagaimana cara menangani kesalahan saat memanipulasi PDF?**  
+Terapkan blok try-catch di sekitar kode Anda dan rujuk dokumentasi Aspose.PDF untuk menangani pengecualian tertentu.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

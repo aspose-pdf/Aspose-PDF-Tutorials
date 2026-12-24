@@ -162,16 +162,21 @@ Sie beherrschen nun die Extraktion von Metadaten und die Validierung der Verschl
 **Nächste Schritte:** Erwägen Sie, tiefer in die Fähigkeiten von Aspose.PDF einzutauchen, indem Sie die offizielle [Dokumentation](https://reference.aspose.com/pdf/java/).
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit verschlüsselten PDFs um?**
-   - Wenn `isEncrypted()` Gibt „true“ zurück. Verwenden Sie die von Aspose.PDF bereitgestellten Entschlüsselungsmethoden, um auf Inhalte zuzugreifen.
-2. **Kann ich Metadaten aus einem Stapel von PDF-Dateien extrahieren?**
-   - Ja, durchlaufen Sie mehrere Dateipfade und wenden Sie für jedes Dokument dieselbe Logik an.
-3. **Was passiert, wenn mein PDF nicht als gültig erkannt wird?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist und dass es sich um ein echtes PDF-Dateiformat handelt.
-4. **Wie kann ich Aspose.PDF in andere Systeme integrieren?**
-   - Verwenden Sie die Java-API von Aspose.PDF, um Daten zu extrahieren, und nutzen Sie diese Informationen dann in Ihren vorhandenen Frameworks oder Datenbanken.
-5. **Welche häufigen Fehler treten bei der Verwendung von Aspose.PDF auf?**
-   - Überprüfen Sie, ob die Bibliothek korrekt eingerichtet ist und welche Dateipfade gültig sind. Weitere Informationen finden Sie im [Support-Forum](https://forum.aspose.com/c/pdf/10) für Tipps zur Fehlerbehebung.
+
+**Wie gehe ich mit verschlüsselten PDFs um?**  
+Wenn `isEncrypted()` Gibt „true“ zurück. Verwenden Sie die von Aspose.PDF bereitgestellten Entschlüsselungsmethoden, um auf Inhalte zuzugreifen.
+
+**Kann ich Metadaten aus einem Stapel von PDF-Dateien extrahieren?**  
+Ja, durchlaufen Sie mehrere Dateipfade und wenden Sie für jedes Dokument dieselbe Logik an.
+
+**Was passiert, wenn mein PDF nicht als gültig erkannt wird?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und dass es sich um ein echtes PDF-Dateiformat handelt.
+
+**Wie kann ich Aspose.PDF in andere Systeme integrieren?**  
+Verwenden Sie die Java-API von Aspose.PDF, um Daten zu extrahieren, und nutzen Sie diese Informationen dann in Ihren vorhandenen Frameworks oder Datenbanken.
+
+**Welche häufigen Fehler treten bei der Verwendung von Aspose.PDF auf?**  
+Überprüfen Sie, ob die Bibliothek korrekt eingerichtet ist und welche Dateipfade gültig sind. Weitere Informationen finden Sie im [Support-Forum](https://forum.aspose.com/c/pdf/10) für Tipps zur Fehlerbehebung.
 
 ## Ressourcen
 - **Dokumentation:** Umfassende Anleitungen unter [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/java)

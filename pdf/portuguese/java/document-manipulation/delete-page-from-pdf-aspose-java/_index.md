@@ -124,16 +124,21 @@ Você aprendeu a excluir uma página específica de um PDF usando o Aspose.PDF p
 Explore recursos adicionais como mesclar, dividir ou criptografar arquivos PDF com o Aspose.PDF para Java para aprimorar ainda mais seus recursos de processamento de documentos.
 
 ## Seção de perguntas frequentes
-1. **Posso excluir várias páginas de uma vez?**
-   - Sim, use o `delete(int pageNumber)` método em um loop para várias páginas.
-2. **E se o índice da página estiver fora do intervalo?**
-   - Verifique o número de páginas usando `pdfDocument1.getPages().size()` antes da exclusão.
-3. **Há suporte para PDFs em outros idiomas?**
-   - Sim, o Aspose.PDF lida com vários idiomas e codificações perfeitamente.
-4. **Como posso obter suporte técnico?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para apoio comunitário e profissional.
-5. **Existem limitações nos testes gratuitos?**
-   - Os testes gratuitos podem aplicar marcas d'água ou ter restrições de recursos; considere uma licença temporária para acesso total.
+
+**Posso excluir várias páginas de uma vez?**  
+Sim, use o `delete(int pageNumber)` método em um loop para várias páginas.
+
+**E se o índice da página estiver fora do intervalo?**  
+Verifique o número de páginas usando `pdfDocument1.getPages().size()` antes da exclusão.
+
+**Há suporte para PDFs em outros idiomas?**  
+Sim, o Aspose.PDF lida com vários idiomas e codificações perfeitamente.
+
+**Como posso obter suporte técnico?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para apoio comunitário e profissional.
+
+**Existem limitações nos testes gratuitos?**  
+Os testes gratuitos podem aplicar marcas d'água ou ter restrições de recursos; considere uma licença temporária para acesso total.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

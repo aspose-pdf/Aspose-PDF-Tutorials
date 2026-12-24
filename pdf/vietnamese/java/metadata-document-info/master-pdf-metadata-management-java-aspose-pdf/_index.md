@@ -171,20 +171,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách quản lý 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để yêu cầu cấp giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để yêu cầu cấp giấy phép tạm thời.
 
-2. **Tôi có thể sửa đổi siêu dữ liệu của tệp PDF mà không cần truy cập vào nội dung tệp không?**
-   - Có, siêu dữ liệu có thể được sửa đổi độc lập với nội dung tài liệu.
+**Tôi có thể sửa đổi siêu dữ liệu của tệp PDF mà không cần truy cập vào nội dung tệp không?**  
+Có, siêu dữ liệu có thể được sửa đổi độc lập với nội dung tài liệu.
 
-3. **Phương pháp tốt nhất để thiết lập ngày tạo PDF theo chương trình là gì?**
-   - Sử dụng `new Date()` trong Java để đặt ngày và giờ hiện tại làm ngày tạo hoặc ngày sửa đổi.
+**Phương pháp tốt nhất để thiết lập ngày tạo PDF theo chương trình là gì?**  
+Sử dụng `new Date()` trong Java để đặt ngày và giờ hiện tại làm ngày tạo hoặc ngày sửa đổi.
 
-4. **Làm thế nào để khắc phục lỗi không tìm thấy tệp với Aspose.PDF?**
-   - Xác minh đường dẫn tệp đầu vào của bạn là chính xác và đảm bảo các tệp tồn tại ở những vị trí đó trước khi thử tải chúng.
+**Làm thế nào để khắc phục lỗi không tìm thấy tệp với Aspose.PDF?**  
+Xác minh đường dẫn tệp đầu vào của bạn là chính xác và đảm bảo các tệp tồn tại ở những vị trí đó trước khi thử tải chúng.
 
-5. **Có thể cập nhật nhiều trường siêu dữ liệu trong một thao tác duy nhất không?**
-   - Có, bạn có thể liên kết các bản cập nhật trên `DocumentInfo` đối tượng cho hiệu quả.
+**Có thể cập nhật nhiều trường siêu dữ liệu trong một thao tác duy nhất không?**  
+Có, bạn có thể liên kết các bản cập nhật trên `DocumentInfo` đối tượng cho hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -153,16 +153,21 @@ Saat bekerja dengan Aspose.PDF untuk .NET, pertimbangkan kiat kinerja berikut:
 Membuat dan mengonfigurasi dokumen PDF dengan tombol radio di .NET menggunakan Aspose.PDF merupakan proses yang mudah. Dengan mengikuti tutorial ini, Anda telah memperoleh keterampilan yang dibutuhkan untuk membuat PDF interaktif yang dapat meningkatkan keterlibatan pengguna dan menyederhanakan proses pengumpulan data. Terus jelajahi fitur-fitur tambahan Aspose.PDF untuk kemampuan manipulasi dokumen yang lebih canggih.
 
 ## Bagian FAQ
-1. **Apa sajakah alternatif Aspose.PDF untuk .NET?**
-   - Alternatifnya termasuk iTextSharp, PDFsharp, dan Docotic.Pdf. Masing-masing memiliki fitur dan model lisensi yang unik.
-2. **Bagaimana cara menambahkan lebih banyak opsi tombol radio?**
-   - Cukup buat tambahan `RadioButtonOptionField` contoh dan menambahkannya ke `RadioButtonField`.
-3. **Bisakah saya menyesuaikan tampilan tombol radio lebih lanjut?**
-   - Ya, jelajahi propertinya `RadioButtonOptionField` untuk penataan gaya tingkat lanjut.
-4. **Apakah Aspose.PDF cocok untuk pemrosesan dokumen berskala besar?**
-   - Tentu saja, ia dirancang untuk menangani operasi PDF yang ekstensif secara efisien.
-5. **Bagaimana cara memecahkan masalah saat menyimpan dokumen?**
-   - Periksa jalur berkas dan pastikan Anda memiliki izin yang diperlukan.
+
+**Apa sajakah alternatif Aspose.PDF untuk .NET?**  
+Alternatifnya termasuk iTextSharp, PDFsharp, dan Docotic.Pdf. Masing-masing memiliki fitur dan model lisensi yang unik.
+
+**Bagaimana cara menambahkan lebih banyak opsi tombol radio?**  
+Cukup buat tambahan `RadioButtonOptionField` contoh dan menambahkannya ke `RadioButtonField`.
+
+**Bisakah saya menyesuaikan tampilan tombol radio lebih lanjut?**  
+Ya, jelajahi propertinya `RadioButtonOptionField` untuk penataan gaya tingkat lanjut.
+
+**Apakah Aspose.PDF cocok untuk pemrosesan dokumen berskala besar?**  
+Tentu saja, ia dirancang untuk menangani operasi PDF yang ekstensif secara efisien.
+
+**Bagaimana cara memecahkan masalah saat menyimpan dokumen?**  
+Periksa jalur berkas dan pastikan Anda memiliki izin yang diperlukan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

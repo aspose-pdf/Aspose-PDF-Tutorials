@@ -152,16 +152,20 @@ Becerilerinizi daha da geliştirmek için:
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz. Genişletilmiş özellikler için geçici veya tam lisans edinmeyi düşünün.
-2. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   - PDF'in bir parola ile korunmadığından emin olun veya mümkünse şifre çözme kimlik bilgilerini sağlayın.
-3. **Metin çıkarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve resim gibi metin dışı öğelerden veri çıkarmaya çalışmak yer alır.
-4. **Aspose.PDF diğer Java kütüphaneleriyle çalışabilir mi?**
-   - Evet, gelişmiş işlevsellik için çeşitli Java çerçeveleri ve kütüphaneleriyle iyi bir şekilde entegre olur.
-5. **Aspose.PDF kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/java/) kapsamlı kılavuzlar ve API referansları için.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz. Genişletilmiş özellikler için geçici veya tam lisans edinmeyi düşünün.
+
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+PDF'in bir parola ile korunmadığından emin olun veya mümkünse şifre çözme kimlik bilgilerini sağlayın.
+
+**Metin çıkarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve resim gibi metin dışı öğelerden veri çıkarmaya çalışmak yer alır.
+
+**Aspose.PDF diğer Java kütüphaneleriyle çalışabilir mi?**  
+Evet, gelişmiş işlevsellik için çeşitli Java çerçeveleri ve kütüphaneleriyle iyi bir şekilde entegre olur.
+
+**Aspose.PDF kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose PDF Java Referansı](https://reference.aspose.com/pdf/java/)

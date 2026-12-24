@@ -144,20 +144,20 @@ Aspose.PDF ile çalışırken aşağıdakileri göz önünde bulundurun:
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında PDF belgeleri oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan kapsamlı bir kütüphane.
+**Aspose.PDF for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında PDF belgeleri oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan kapsamlı bir kütüphane.
 
-2. **Her sayfa için farklı kenar boşlukları ayarlayabilir miyim?**
-   - Evet, özelleştirebilirsiniz `Margin` Belgenizdeki her sayfa için ayrı ayrı özellikler.
+**Her sayfa için farklı kenar boşlukları ayarlayabilir miyim?**  
+Evet, özelleştirebilirsiniz `Margin` Belgenizdeki her sayfa için ayrı ayrı özellikler.
 
-3. **Çizgilerimin bir arka plana karşı görünür olduğundan nasıl emin olabilirim?**
-   - Çizgi rengini kontrast bir tona ayarlamak için `Color` mülkiyeti `Line` nesne.
+**Çizgilerimin bir arka plana karşı görünür olduğundan nasıl emin olabilirim?**  
+Çizgi rengini kontrast bir tona ayarlamak için `Color` mülkiyeti `Line` nesne.
 
-4. **Aspose.PDF'i kullanmak ücretsiz mi?**
-   - Geçici lisansla kullanabilir veya genişletilmiş özellikler ve destek için tam sürümünü satın alabilirsiniz.
+**Aspose.PDF'i kullanmak ücretsiz mi?**  
+Geçici lisansla kullanabilir veya genişletilmiş özellikler ve destek için tam sürümünü satın alabilirsiniz.
 
-5. **Çizgilerin dışında başka şekiller de çizebilir miyim?**
-   - Kesinlikle, Aspose.PDF dikdörtgenler, elipsler ve çokgenler gibi çeşitli şekilleri destekler.
+**Çizgilerin dışında başka şekiller de çizebilir miyim?**  
+Kesinlikle, Aspose.PDF dikdörtgenler, elipsler ve çokgenler gibi çeşitli şekilleri destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

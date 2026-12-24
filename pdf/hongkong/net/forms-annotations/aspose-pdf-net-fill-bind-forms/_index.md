@@ -159,20 +159,20 @@ pdfForm.Save(dataDir + "/BoundForm_out.pdf");
 
 ## 常見問題部分
 
-1. **如何在我的 Visual Studio 專案中安裝 Aspose.PDF for .NET？**
-   - 使用 NuGet 套件管理器或命令列工具，例如 `dotnet add package`。
+**如何在我的 Visual Studio 專案中安裝 Aspose.PDF for .NET？**  
+使用 NuGet 套件管理器或命令列工具，例如 `dotnet add package`。
 
-2. **使用 Aspose.PDF 綁定 PDF 表單的過程是什麼？**
-   - 建立 Form 的實例並使用 BindPdf 方法。
+**使用 Aspose.PDF 綁定 PDF 表單的過程是什麼？**  
+建立 Form 的實例並使用 BindPdf 方法。
 
-3. **我可以使用 Aspose.PDF 一次填入多個欄位嗎？**
-   - 是的，您可以對每個想要更新的欄位重複呼叫 FillField。
+**我可以使用 Aspose.PDF 一次填入多個欄位嗎？**  
+是的，您可以對每個想要更新的欄位重複呼叫 FillField。
 
-4. **使用 Aspose.PDF 時檔案大小有任何限制嗎？**
-   - 一般來說，它可以有效地處理大多數 PDF 尺寸；但是，效能可能會根據系統資源而有所不同。
+**使用 Aspose.PDF 時檔案大小有任何限制嗎？**  
+一般來說，它可以有效地處理大多數 PDF 尺寸；但是，效能可能會根據系統資源而有所不同。
 
-5. **綁定時字段名不符怎麼辦？**
-   - 仔細檢查 PDF 中欄位的確切名稱和大小寫敏感度。
+**綁定時字段名不符怎麼辦？**  
+仔細檢查 PDF 中欄位的確切名稱和大小寫敏感度。
 
 ## 資源
 - **文件**： [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)

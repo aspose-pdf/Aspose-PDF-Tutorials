@@ -153,16 +153,21 @@ Agora você já domina como adicionar novas imagens a PDFs e modificar as existe
 Pronto para dar o próximo passo? Implemente essas soluções em seus projetos hoje mesmo e veja como elas podem transformar seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **Como posso começar a usar o Aspose.PDF para Java se sou iniciante em processamento de PDF?**
-   - Comece configurando a biblioteca conforme descrito e explore trechos de código de exemplo para se familiarizar com as operações básicas.
-2. **Posso usar o Aspose.PDF para Java em ambientes Windows e Linux?**
-   - Sim, é multiplataforma e compatível com vários sistemas operacionais, desde que haja suporte ao Java.
-3. **Quais são alguns problemas comuns ao adicionar imagens a PDFs usando o Aspose.PDF?**
-   - Certifique-se de que os caminhos dos arquivos de imagem estejam corretos e que você trate as exceções para operações de E/S de arquivo corretamente.
-4. **Existe um limite no número de imagens ou páginas que posso manipular em um PDF com o Aspose.PDF?**
-   - Embora tecnicamente limitado pelos recursos do sistema, o Aspose.PDF foi projetado para lidar com documentos grandes de forma eficiente.
-5. **Como a alteração da resolução da imagem afeta a qualidade e o tamanho do documento?**
-   - Resoluções mais baixas reduzem o tamanho dos arquivos, mas podem degradar a qualidade visual; o equilíbrio é baseado nos requisitos do caso de uso.
+
+**Como posso começar a usar o Aspose.PDF para Java se sou iniciante em processamento de PDF?**  
+Comece configurando a biblioteca conforme descrito e explore trechos de código de exemplo para se familiarizar com as operações básicas.
+
+**Posso usar o Aspose.PDF para Java em ambientes Windows e Linux?**  
+Sim, é multiplataforma e compatível com vários sistemas operacionais, desde que haja suporte ao Java.
+
+**Quais são alguns problemas comuns ao adicionar imagens a PDFs usando o Aspose.PDF?**  
+Certifique-se de que os caminhos dos arquivos de imagem estejam corretos e que você trate as exceções para operações de E/S de arquivo corretamente.
+
+**Existe um limite no número de imagens ou páginas que posso manipular em um PDF com o Aspose.PDF?**  
+Embora tecnicamente limitado pelos recursos do sistema, o Aspose.PDF foi projetado para lidar com documentos grandes de forma eficiente.
+
+**Como a alteração da resolução da imagem afeta a qualidade e o tamanho do documento?**  
+Resoluções mais baixas reduzem o tamanho dos arquivos, mas podem degradar a qualidade visual; o equilíbrio é baseado nos requisitos do caso de uso.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/java/)

@@ -181,16 +181,21 @@ Dans ce tutoriel, nous avons expliqué comment ajouter des liens et des annotati
 Si vous êtes prêt à essayer de mettre en œuvre ces solutions vous-même, assurez-vous de consulter les ressources ci-dessous pour obtenir une assistance supplémentaire.
 
 ## Section FAQ
-1. **Comment installer Aspose.PDF pour Java ?**
-   - Ajoutez-le en tant que dépendance Maven ou Gradle dans votre fichier de configuration de projet.
-2. **Puis-je ajouter plusieurs annotations sur une page ?**
-   - Oui, utilisez `page.getAnnotations().add(annotation)` à plusieurs reprises pour chaque annotation.
-3. **Quels sont les problèmes courants avec Aspose.PDF pour Java ?**
-   - Erreurs de licence si une licence n'est pas correctement définie. Assurez-vous que le chemin d'accès au fichier de licence est correct.
-4. **Puis-je personnaliser davantage l’apparence des annotations ?**
-   - Absolument, explorez les propriétés telles que la taille de la police, la couleur et les bordures pour améliorer vos annotations.
-5. **Que dois-je faire si mon PDF ne se met pas à jour après l'enregistrement ?**
-   - Vérifiez que vous enregistrez les modifications dans le chemin de fichier correct et assurez-vous qu'il n'y a pas de problèmes d'autorisations d'écriture.
+
+**Comment installer Aspose.PDF pour Java ?**  
+Ajoutez-le en tant que dépendance Maven ou Gradle dans votre fichier de configuration de projet.
+
+**Puis-je ajouter plusieurs annotations sur une page ?**  
+Oui, utilisez `page.getAnnotations().add(annotation)` à plusieurs reprises pour chaque annotation.
+
+**Quels sont les problèmes courants avec Aspose.PDF pour Java ?**  
+Erreurs de licence si une licence n'est pas correctement définie. Assurez-vous que le chemin d'accès au fichier de licence est correct.
+
+**Puis-je personnaliser davantage l’apparence des annotations ?**  
+Absolument, explorez les propriétés telles que la taille de la police, la couleur et les bordures pour améliorer vos annotations.
+
+**Que dois-je faire si mon PDF ne se met pas à jour après l'enregistrement ?**  
+Vérifiez que vous enregistrez les modifications dans le chemin de fichier correct et assurez-vous qu'il n'y a pas de problèmes d'autorisations d'écriture.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.PDF pour Java](https://reference.aspose.com/pdf/java/)

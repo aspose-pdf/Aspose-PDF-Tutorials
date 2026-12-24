@@ -157,16 +157,21 @@ Sie sollten nun mit der Erstellung getaggter PDFs mit Aspose.PDF für .NET vertr
 Bereit, Ihre eigenen getaggten PDFs zu erstellen? Probieren Sie die Implementierung noch heute aus!
 
 ## FAQ-Bereich
-1. **Was ist ein getaggtes PDF?**
-   - Ein getaggtes PDF enthält eine semantische Struktur und verbessert so die Zugänglichkeit für Bildschirmleseprogramme.
-2. **Kann ich mit Aspose.PDF Bilder zu meinem getaggten PDF hinzufügen?**
-   - Ja, Sie können Bilder einfügen und sie ähnlich wie Textelemente taggen.
-3. **Wie gehe ich effizient mit großen Dokumenten um?**
-   - Teilen Sie das Dokument in Abschnitte auf und optimieren Sie die Ressourcennutzung wie oben beschrieben.
-4. **Welche Sprachen werden für die Tagging-Funktion unterstützt?**
-   - Jeder ISO 639-1-Sprachcode wird unterstützt. Einzelheiten finden Sie in der Aspose-Dokumentation.
-5. **Gibt es eine Begrenzung für die Anzahl der Überschriften oder Textblöcke in einer PDF-Datei?**
-   - Nein, aber die Leistung kann je nach Dokumentgröße und -komplexität variieren.
+
+**Was ist ein getaggtes PDF?**  
+Ein getaggtes PDF enthält eine semantische Struktur und verbessert so die Zugänglichkeit für Bildschirmleseprogramme.
+
+**Kann ich mit Aspose.PDF Bilder zu meinem getaggten PDF hinzufügen?**  
+Ja, Sie können Bilder einfügen und sie ähnlich wie Textelemente taggen.
+
+**Wie gehe ich effizient mit großen Dokumenten um?**  
+Teilen Sie das Dokument in Abschnitte auf und optimieren Sie die Ressourcennutzung wie oben beschrieben.
+
+**Welche Sprachen werden für die Tagging-Funktion unterstützt?**  
+Jeder ISO 639-1-Sprachcode wird unterstützt. Einzelheiten finden Sie in der Aspose-Dokumentation.
+
+**Gibt es eine Begrenzung für die Anzahl der Überschriften oder Textblöcke in einer PDF-Datei?**  
+Nein, aber die Leistung kann je nach Dokumentgröße und -komplexität variieren.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -143,16 +143,21 @@ Je hebt geleerd hoe je je omgeving instelt met Aspose.PDF voor Java en hoe je af
 - Experimenteer met verschillende PDF-bestanden om te zien hoe de beeldextractie zich aanpast aan verschillende formaten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF?**
-   - Het is een robuuste bibliotheek waarmee ontwikkelaars PDF-documenten programmatisch in Java kunnen beheren en manipuleren.
-2. **Kan ik eigenschappen uit afbeeldingen op alle pagina's halen?**
-   - Ja, u kunt door de bronnen van elke pagina bladeren om universeel toegang te krijgen tot afbeeldingen.
-3. **Is het gebruik van Aspose.PDF voor Java gratis?**
-   - Er is een gratis proefversie beschikbaar, maar voor volledige functionaliteit is een licentie nodig.
-4. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Gebruik stream management-technieken en verwerk alleen de noodzakelijke delen van het document.
-5. **Kan Aspose.PDF worden geïntegreerd met andere systemen?**
-   - Absoluut! Het ondersteunt verschillende formaten en past naadloos in bredere software-ecosystemen.
+
+**Wat is Aspose.PDF?**  
+Het is een robuuste bibliotheek waarmee ontwikkelaars PDF-documenten programmatisch in Java kunnen beheren en manipuleren.
+
+**Kan ik eigenschappen uit afbeeldingen op alle pagina's halen?**  
+Ja, u kunt door de bronnen van elke pagina bladeren om universeel toegang te krijgen tot afbeeldingen.
+
+**Is het gebruik van Aspose.PDF voor Java gratis?**  
+Er is een gratis proefversie beschikbaar, maar voor volledige functionaliteit is een licentie nodig.
+
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Gebruik stream management-technieken en verwerk alleen de noodzakelijke delen van het document.
+
+**Kan Aspose.PDF worden geïntegreerd met andere systemen?**  
+Absoluut! Het ondersteunt verschillende formaten en past naadloos in bredere software-ecosystemen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/java/)

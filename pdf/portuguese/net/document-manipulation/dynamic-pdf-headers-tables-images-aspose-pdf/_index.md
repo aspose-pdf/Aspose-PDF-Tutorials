@@ -134,16 +134,21 @@ Agora você aprendeu a aprimorar seus documentos PDF com cabeçalhos dinâmicos 
 Para uma exploração mais aprofundada, considere experimentar diferentes elementos de cabeçalho ou integrar essas técnicas em aplicativos maiores. Se tiver dúvidas ou precisar de ajuda, sinta-se à vontade para entrar em contato conosco através do [Fórum de suporte da Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Seção de perguntas frequentes
-1. **Como adiciono mais linhas à tabela no cabeçalho?**
-   - Basta usar `tab1.Rows.Add()` configure cada linha conforme necessário.
-2. **Posso alterar o tamanho da fonte do texto no cabeçalho?**
-   - Sim, modifique o `Font` propriedade sob `DefaultCellTextState`.
-3. **E se minha imagem não for exibida corretamente?**
-   - Certifique-se de que o caminho esteja correto e verifique se o formato do arquivo é suportado pelo Aspose.PDF.
-4. **Como lidar com várias colunas em uma tabela de cabeçalho?**
-   - Defina larguras de coluna apropriadas usando `tab1.ColumnWidths` e gerenciar extensões de células com `ColSpan`.
-5. **Esse método pode ser aplicado a documentos PDF existentes?**
-   - Sim, você pode carregar um documento existente usando `Aspose.Pdf.Document()` e modificar seus cabeçalhos.
+
+**Como adiciono mais linhas à tabela no cabeçalho?**  
+Basta usar `tab1.Rows.Add()` configure cada linha conforme necessário.
+
+**Posso alterar o tamanho da fonte do texto no cabeçalho?**  
+Sim, modifique o `Font` propriedade sob `DefaultCellTextState`.
+
+**E se minha imagem não for exibida corretamente?**  
+Certifique-se de que o caminho esteja correto e verifique se o formato do arquivo é suportado pelo Aspose.PDF.
+
+**Como lidar com várias colunas em uma tabela de cabeçalho?**  
+Defina larguras de coluna apropriadas usando `tab1.ColumnWidths` e gerenciar extensões de células com `ColSpan`.
+
+**Esse método pode ser aplicado a documentos PDF existentes?**  
+Sim, você pode carregar um documento existente usando `Aspose.Pdf.Document()` e modificar seus cabeçalhos.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

@@ -115,16 +115,22 @@ Speichern Sie das Dokument an einem neuen Speicherort oder mit allen vorgenommen
 In dieser Anleitung haben Sie gelernt, wie Sie PDFs mit Aspose.PDF für .NET optimieren und so sicherstellen, dass sie schlank sind und eine professionelle Ästhetik bewahren. Entdecken Sie weitere Funktionen der Bibliothek, um die Dokumentverarbeitung zu verbessern.
 **Nächste Schritte:** Experimentieren Sie mit verschiedenen Texttransformationen und erkunden Sie fortgeschrittenere PDF-Bearbeitungstechniken von Aspose.PDF.
 ## FAQ-Bereich
-1. **Was ist der Hauptvorteil des Entfernens nicht verwendeter Schriftarten aus einer PDF-Datei?**
-   - Reduziert die Dateigröße, was zu schnelleren Ladezeiten und weniger Speicherplatzverbrauch führt.
-2. **Kann ich mit Aspose.PDF jede Schriftart durch Arial Bold ersetzen?**
-   - Ja, solange die Schriftart in Ihrem System oder dem Repository, auf das Sie verweisen, vorhanden ist.
-3. **Wie handhabt Aspose.PDF die Lizenzierung für die kommerzielle Nutzung?**
-   - Für den gewerblichen Einsatz ist eine Kauflizenz erforderlich, zu Evaluierungszwecken kann eine temporäre bzw. Testlizenz erworben werden.
-4. **Was passiert, wenn Arial Bold auf meinem System nicht verfügbar ist?**
-   - Die Anwendung versucht, die Schriftart im von Aspose.PDF angegebenen Standardschriftarten-Repository zu finden.
-5. **Ist es notwendig, das Dokument nach der Durchführung von Änderungen zu speichern?**
-   - Ja, das Speichern ist wichtig, um alle während der Verarbeitung vorgenommenen Änderungen anzuwenden und beizubehalten.
+
+**Was ist der Hauptvorteil des Entfernens nicht verwendeter Schriftarten aus einer PDF-Datei?**  
+Reduziert die Dateigröße, was zu schnelleren Ladezeiten und weniger Speicherplatzverbrauch führt.
+
+**Kann ich mit Aspose.PDF jede Schriftart durch Arial Bold ersetzen?**  
+Ja, solange die Schriftart in Ihrem System oder dem Repository, auf das Sie verweisen, vorhanden ist.
+
+**Wie handhabt Aspose.PDF die Lizenzierung für die kommerzielle Nutzung?**  
+Für den gewerblichen Einsatz ist eine Kauflizenz erforderlich, zu Evaluierungszwecken kann eine temporäre bzw. Testlizenz erworben werden.
+
+**Was passiert, wenn Arial Bold auf meinem System nicht verfügbar ist?**  
+Die Anwendung versucht, die Schriftart im von Aspose.PDF angegebenen Standardschriftarten-Repository zu finden.
+
+**Ist es notwendig, das Dokument nach der Durchführung von Änderungen zu speichern?**  
+Ja, das Speichern ist wichtig, um alle während der Verarbeitung vorgenommenen Änderungen anzuwenden und beizubehalten.
+
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)
 - [Lade die neueste Version herunter](https://releases.aspose.com/pdf/net/)

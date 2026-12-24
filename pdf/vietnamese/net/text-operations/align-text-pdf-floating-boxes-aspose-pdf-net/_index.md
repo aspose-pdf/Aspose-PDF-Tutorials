@@ -168,20 +168,20 @@ Bây giờ bạn đã thành thạo việc căn chỉnh văn bản trong các h�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thay đổi màu của đường viền hộp nổi không?**
-   - Có, sửa đổi `Color` tài sản trong `BorderInfo`.
+**Tôi có thể thay đổi màu của đường viền hộp nổi không?**  
+Có, sửa đổi `Color` tài sản trong `BorderInfo`.
 
-2. **Làm thế nào để căn chỉnh văn bản sang trái và phải trong một hộp nổi?**
-   - Điều này đòi hỏi khả năng quản lý bố cục văn bản nâng cao hơn ngoài các thuộc tính căn chỉnh cơ bản.
+**Làm thế nào để căn chỉnh văn bản sang trái và phải trong một hộp nổi?**  
+Điều này đòi hỏi khả năng quản lý bố cục văn bản nâng cao hơn ngoài các thuộc tính căn chỉnh cơ bản.
 
-3. **Nếu tệp PDF của tôi có nhiều trang thì sao?**
-   - Bạn có thể áp dụng logic tương tự cho bất kỳ trang nào bằng cách tham chiếu đến chỉ mục của nó trong `doc.Pages`.
+**Nếu tệp PDF của tôi có nhiều trang thì sao?**  
+Bạn có thể áp dụng logic tương tự cho bất kỳ trang nào bằng cách tham chiếu đến chỉ mục của nó trong `doc.Pages`.
 
-4. **Có thể thêm hình ảnh vào hộp nổi không?**
-   - Chắc chắn rồi! Sử dụng `Image` lớp học trong `Paragraphs` bộ sưu tập của một `FloatingBox`.
+**Có thể thêm hình ảnh vào hộp nổi không?**  
+Chắc chắn rồi! Sử dụng `Image` lớp học trong `Paragraphs` bộ sưu tập của một `FloatingBox`.
 
-5. **Tôi phải xử lý việc cấp phép sử dụng cho mục đích sản xuất như thế nào?**
-   - Mua hoặc yêu cầu giấy phép tạm thời từ [Đặt ra](https://purchase.aspose.com/temporary-license/).
+**Tôi phải xử lý việc cấp phép sử dụng cho mục đích sản xuất như thế nào?**  
+Mua hoặc yêu cầu giấy phép tạm thời từ [Đặt ra](https://purchase.aspose.com/temporary-license/).
 
 ## Tài nguyên
 

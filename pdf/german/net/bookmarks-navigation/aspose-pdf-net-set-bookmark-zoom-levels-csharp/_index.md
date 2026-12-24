@@ -122,16 +122,21 @@ Herzlichen Glückwunsch! Sie beherrschen nun die Zoomstufen für Lesezeichen mit
 - Entdecken Sie weitere Anpassungsoptionen, die in der Aspose.PDF-Bibliothek verfügbar sind.
 
 ## FAQ-Bereich
-1. **Wie beginne ich mit Aspose.PDF für .NET?**
-   - Installieren Sie es über NuGet und importieren Sie die erforderlichen Namespaces in Ihr Projekt.
-2. **Kann ich für mehrere Lesezeichen unterschiedliche Zoomstufen einstellen?**
-   - Ja, separate erstellen `OutlineItemCollection` Objekte mit unterschiedlichen `XYZExplicitDestination` Einstellungen.
-3. **Was bedeutet der Parameter „0“ in XYZExplicitDestination?**
-   - Es stellt die Vollbildansicht der Seite dar (Zoomstufe 0).
-4. **Ist es möglich, diese Funktion auf neu erstellte PDFs anzuwenden?**
-   - Absolut! Sie können während des Erstellungsprozesses Lesezeichen hinzufügen und Zoomstufen festlegen.
-5. **Wo finde ich erweiterte Funktionen von Aspose.PDF?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für eine umfassende Anleitung.
+
+**Wie beginne ich mit Aspose.PDF für .NET?**  
+Installieren Sie es über NuGet und importieren Sie die erforderlichen Namespaces in Ihr Projekt.
+
+**Kann ich für mehrere Lesezeichen unterschiedliche Zoomstufen einstellen?**  
+Ja, separate erstellen `OutlineItemCollection` Objekte mit unterschiedlichen `XYZExplicitDestination` Einstellungen.
+
+**Was bedeutet der Parameter „0“ in XYZExplicitDestination?**  
+Es stellt die Vollbildansicht der Seite dar (Zoomstufe 0).
+
+**Ist es möglich, diese Funktion auf neu erstellte PDFs anzuwenden?**  
+Absolut! Sie können während des Erstellungsprozesses Lesezeichen hinzufügen und Zoomstufen festlegen.
+
+**Wo finde ich erweiterte Funktionen von Aspose.PDF?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für eine umfassende Anleitung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose PDF .NET-Dokumente](https://reference.aspose.com/pdf/net/)

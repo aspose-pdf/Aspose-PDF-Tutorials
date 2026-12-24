@@ -208,13 +208,17 @@ Poznaj bardziej zaawansowane funkcje Aspose.PDF, zagłębiając się w jego komp
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom programistyczne tworzenie, modyfikowanie i renderowanie dokumentów PDF w aplikacjach .NET.
-2. **Jak obsługiwać dokumenty o dużych rozmiarach za pomocą Aspose.PDF dla platformy .NET?**
-   - Stosuj efektywne techniki zarządzania pamięcią, takie jak: `using` instrukcji i aktualizacji wsadowych w celu optymalizacji wydajności.
-3. **Czy Aspose.PDF dla platformy .NET może generować interaktywne pliki PDF?**
-   - Tak, obsługuje takie funkcje jak pola formularzy, hiperłącza i elementy multimedialne służące do tworzenia interaktywnych dokumentów.
-4. **Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET Framework?**
-   - Jest zgodny z .NET Framework 2.0 i nowszymi wersjami, a także projektami .NET Core i .NET Standard.
-5. **Jakie są typowe przypadki użycia pliku Aspose.PDF w środowiskach korporacyjnych?**
-   - Automatyzacja generowania dokumentów, integracja przetwarzania plików PDF w aplikacjach biznesowych i udoskonalenie możliwości raportowania.
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka umożliwiająca programistom programistyczne tworzenie, modyfikowanie i renderowanie dokumentów PDF w aplikacjach .NET.
+
+**Jak obsługiwać dokumenty o dużych rozmiarach za pomocą Aspose.PDF dla platformy .NET?**  
+Stosuj efektywne techniki zarządzania pamięcią, takie jak: `using` instrukcji i aktualizacji wsadowych w celu optymalizacji wydajności.
+
+**Czy Aspose.PDF dla platformy .NET może generować interaktywne pliki PDF?**  
+Tak, obsługuje takie funkcje jak pola formularzy, hiperłącza i elementy multimedialne służące do tworzenia interaktywnych dokumentów.
+
+**Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET Framework?**  
+Jest zgodny z .NET Framework 2.0 i nowszymi wersjami, a także projektami .NET Core i .NET Standard.
+
+**Jakie są typowe przypadki użycia pliku Aspose.PDF w środowiskach korporacyjnych?**  
+Automatyzacja generowania dokumentów, integracja przetwarzania plików PDF w aplikacjach biznesowych i udoskonalenie możliwości raportowania.

@@ -166,20 +166,20 @@ String extractedText = absorber.getText();
 
 ## 常見問題部分
 
-1. **如何申請臨時駕照？**
-   - 從下載 [Aspose的網站](https://purchase.aspose.com/temporary-license/) 並將其包含在您的程式碼中 `License。setLicense("path-to-license");`.
+**如何申請臨時駕照？**  
+從下載 [Aspose的網站](https://purchase.aspose.com/temporary-license/) 並將其包含在您的程式碼中 `License。setLicense("path-to-license");`.
 
-2. **Aspose.PDF 可以處理加密的 PDF 嗎？**
-   - 是的，使用適當的解密金鑰或密碼。
+**Aspose.PDF 可以處理加密的 PDF 嗎？**  
+是的，使用適當的解密金鑰或密碼。
 
-3. **如果我遇到效能問題怎麼辦？**
-   - 優化矩形大小並逐頁處理文件以減少記憶體負載。
+**如果我遇到效能問題怎麼辦？**  
+優化矩形大小並逐頁處理文件以減少記憶體負載。
 
-4. **是否可以替換多個頁面上的文字？**
-   - 您可以使用以下方式循環遍歷每個頁面 `doc.getPages().size()` 並且應用相同的邏輯。
+**是否可以替換多個頁面上的文字？**  
+您可以使用以下方式循環遍歷每個頁面 `doc.getPages().size()` 並且應用相同的邏輯。
 
-5. **如何確保矩形座標精確？**
-   - 使用顯示座標網格的 PDF 檢視器或 Aspose.PDF 工具進行精確測量。
+**如何確保矩形座標精確？**  
+使用顯示座標網格的 PDF 檢視器或 Aspose.PDF 工具進行精確測量。
 
 ## 資源
 

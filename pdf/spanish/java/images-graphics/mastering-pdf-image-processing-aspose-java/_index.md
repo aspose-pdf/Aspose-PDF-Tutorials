@@ -167,16 +167,21 @@ Ya dominas cómo cargar un PDF, recorrer sus páginas, identificar la ubicación
 Para explorar más, considere experimentar con otras funciones que ofrece Aspose.PDF, como la extracción de texto o la conversión a PDF. ¡Intente implementar estas técnicas en su próximo proyecto para ver cómo pueden optimizar su flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la versión mínima de Java requerida para Aspose.PDF?**
-   - Se recomienda JDK 8 o superior.
-2. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**
-   - Procese páginas de forma incremental y administre los recursos de manera eficaz para optimizar el rendimiento.
-3. **¿Puedo utilizar Aspose.PDF en un proyecto comercial?**
-   - Sí, pero debes comprar una licencia para uso a largo plazo.
-4. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para guías completas y ejemplos de código.
-5. **¿Cómo puedo solucionar problemas con Aspose.PDF?**
-   - Consulte los problemas comunes en el [foro de soporte](https://forum.aspose.com/c/pdf/10) o consultar la documentación oficial.
+
+**¿Cuál es la versión mínima de Java requerida para Aspose.PDF?**  
+Se recomienda JDK 8 o superior.
+
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**  
+Procese páginas de forma incremental y administre los recursos de manera eficaz para optimizar el rendimiento.
+
+**¿Puedo utilizar Aspose.PDF en un proyecto comercial?**  
+Sí, pero debes comprar una licencia para uso a largo plazo.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para guías completas y ejemplos de código.
+
+**¿Cómo puedo solucionar problemas con Aspose.PDF?**  
+Consulte los problemas comunes en el [foro de soporte](https://forum.aspose.com/c/pdf/10) o consultar la documentación oficial.
 
 ## Recursos
 - **Documentación**: https://reference.aspose.com/pdf/java/

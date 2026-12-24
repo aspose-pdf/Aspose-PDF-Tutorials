@@ -146,16 +146,20 @@ Bu eğitimde PDF açıklamalarının nasıl dışa aktarılacağı anlatılmakta
 
 ## SSS Bölümü
 
-1. **Aspose.PDF açıklama dışa aktarımlarında hangi dosya formatlarını destekler?**
-   - Aralarında XFDF ve FDF formatlarının da bulunduğu formatları destekler.
-2. **PDF belgesinin tüm sayfalarındaki açıklamaları dışa aktarabilir miyim?**
-   - Evet, sayfa aralığını belirtebilir veya parametreleri ayarlayarak tüm belgeden dışa aktarabilirsiniz. `exportAnnotationsXfdf`.
-3. **Aspose.PDF kullanılarak hangi tür açıklamalar dışa aktarılabilir?**
-   - Metin, Vurgulama gibi çeşitli türler desteklenmektedir.
-4. **Çok sayıda ek açıklama içeren büyük PDF dosyalarını nasıl işlerim?**
-   - Performansı korumak için işlemleri daha küçük parçalara bölün ve kaynak kullanımını optimize edin.
-5. **Birden fazla belgenin toplu olarak işlenmesi için bu işlemi otomatikleştirmenin bir yolu var mı?**
-   - Evet, PDF dizinleri arasında yineleme yapmak için Java'nın dosya işleme yeteneklerini kullanarak işlemi komut dosyası haline getirebilirsiniz.
+**Aspose.PDF açıklama dışa aktarımlarında hangi dosya formatlarını destekler?**  
+Aralarında XFDF ve FDF formatlarının da bulunduğu formatları destekler.
+
+**PDF belgesinin tüm sayfalarındaki açıklamaları dışa aktarabilir miyim?**  
+Evet, sayfa aralığını belirtebilir veya parametreleri ayarlayarak tüm belgeden dışa aktarabilirsiniz. `exportAnnotationsXfdf`.
+
+**Aspose.PDF kullanılarak hangi tür açıklamalar dışa aktarılabilir?**  
+Metin, Vurgulama gibi çeşitli türler desteklenmektedir.
+
+**Çok sayıda ek açıklama içeren büyük PDF dosyalarını nasıl işlerim?**  
+Performansı korumak için işlemleri daha küçük parçalara bölün ve kaynak kullanımını optimize edin.
+
+**Birden fazla belgenin toplu olarak işlenmesi için bu işlemi otomatikleştirmenin bir yolu var mı?**  
+Evet, PDF dizinleri arasında yineleme yapmak için Java'nın dosya işleme yeteneklerini kullanarak işlemi komut dosyası haline getirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

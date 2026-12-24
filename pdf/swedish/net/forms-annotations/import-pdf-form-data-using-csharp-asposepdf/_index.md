@@ -129,16 +129,21 @@ För att utforska möjligheterna ytterligare, överväg att experimentera med ol
 - Utforska Aspose.PDFs omfattande dokumentation för ytterligare funktioner.
 
 ## FAQ-sektion
-1. **Vad är en FDF-fil?**
-   - En FDF-fil (Form Data Format) lagrar formulärfältsdata som kan importeras till ett PDF-dokument. Den används ofta för att utbyta formulärinformation mellan program.
-2. **Kan jag importera data direkt från Excel- eller CSV-filer?**
-   - Inte direkt, men du kan konvertera dessa format till FDF med hjälp av skript eller mellanliggande programvara innan du importerar dem till din PDF.
-3. **Är Aspose.PDF kompatibelt med .NET Core och .NET 5+?**
-   - Ja, Aspose.PDF stöder .NET Core, såväl som de senaste versionerna som .NET 5 och senare.
-4. **Vilka systemkrav finns för att använda Aspose.PDF?**
-   - Se till att din miljö uppfyller specifikationerna för .NET Framework eller .NET Core/5+/6+.
-5. **Hur kan jag felsöka importfel med Aspose.PDF?**
-   - Kontrollera filsökvägar, säkerställ korrekt licenskonfiguration och validera dataformatkompatibilitet mellan PDF-formulärfälten och FDF-innehållet.
+
+**Vad är en FDF-fil?**  
+En FDF-fil (Form Data Format) lagrar formulärfältsdata som kan importeras till ett PDF-dokument. Den används ofta för att utbyta formulärinformation mellan program.
+
+**Kan jag importera data direkt från Excel- eller CSV-filer?**  
+Inte direkt, men du kan konvertera dessa format till FDF med hjälp av skript eller mellanliggande programvara innan du importerar dem till din PDF.
+
+**Är Aspose.PDF kompatibelt med .NET Core och .NET 5+?**  
+Ja, Aspose.PDF stöder .NET Core, såväl som de senaste versionerna som .NET 5 och senare.
+
+**Vilka systemkrav finns för att använda Aspose.PDF?**  
+Se till att din miljö uppfyller specifikationerna för .NET Framework eller .NET Core/5+/6+.
+
+**Hur kan jag felsöka importfel med Aspose.PDF?**  
+Kontrollera filsökvägar, säkerställ korrekt licenskonfiguration och validera dataformatkompatibilitet mellan PDF-formulärfälten och FDF-innehållet.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

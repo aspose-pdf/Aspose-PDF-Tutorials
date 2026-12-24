@@ -162,20 +162,20 @@ We encourage you to try implementing these solutions in your projects. Explore m
 
 ## FAQ Section
 
-1. **What is the primary use of changing PDF passwords?**
-   - Enhancing document security and controlling access.
+**What is the primary use of changing PDF passwords?**  
+Enhancing document security and controlling access.
 
-2. **Can I change both user and owner passwords simultaneously?**
-   - Yes, you can update both using the `ChangePasswords` method.
+**Can I change both user and owner passwords simultaneously?**  
+Yes, you can update both using the `ChangePasswords` method.
 
-3. **How do I handle incorrect password errors?**
-   - Double-check the current owner password used to open the PDF file.
+**How do I handle incorrect password errors?**  
+Double-check the current owner password used to open the PDF file.
 
-4. **What if my application needs to process many PDFs at once?**
-   - Consider implementing batch processing and optimize resource management.
+**What if my application needs to process many PDFs at once?**  
+Consider implementing batch processing and optimize resource management.
 
-5. **Where can I find more resources on Aspose.PDF for .NET?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/pdf/net/) or their support forum for detailed guides and community support.
+**Where can I find more resources on Aspose.PDF for .NET?**  
+Visit [Aspose Documentation](https://reference.aspose.com/pdf/net/) or their support forum for detailed guides and community support.
 
 ## Resources
 

@@ -157,20 +157,21 @@ Ahora has aprendido a crear un PDF etiquetado usando **Aspose.PDF para Java**Est
 ¿Listo para profundizar? ¡Consulta nuestros recursos a continuación!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un PDF etiquetado?**
-   Un PDF etiquetado utiliza una estructura lógica de etiquetas para una mejor accesibilidad y navegación.
-   
-2. **¿Cómo puedo asegurarme de que mi documento sea accesible?**
-   Utilice etiquetas de forma eficaz, establezca atributos de idioma e incluya texto alternativo para las imágenes.
 
-3. **¿Puede Aspose.PDF manejar documentos grandes de manera eficiente?**
-   Sí, con técnicas adecuadas de gestión de memoria y optimización de recursos.
+**¿Qué es un PDF etiquetado?**  
+Un PDF etiquetado utiliza una estructura lógica de etiquetas para una mejor accesibilidad y navegación.
 
-4. **¿Qué versiones de Java son compatibles con Aspose.PDF?**
-   Se recomienda JDK 8 o superior.
+**¿Cómo puedo asegurarme de que mi documento sea accesible?**  
+Utilice etiquetas de forma eficaz, establezca atributos de idioma e incluya texto alternativo para las imágenes.
 
-5. **¿Dónde puedo encontrar más ejemplos y documentación?**
-   Visita el [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/java/).
+**¿Puede Aspose.PDF manejar documentos grandes de manera eficiente?**  
+Sí, con técnicas adecuadas de gestión de memoria y optimización de recursos.
+
+**¿Qué versiones de Java son compatibles con Aspose.PDF?**  
+Se recomienda JDK 8 o superior.
+
+**¿Dónde puedo encontrar más ejemplos y documentación?**  
+Visita el [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/java/).
 
 ## Recursos
 - **Documentación**: [Documentos de Aspose PDF para Java](https://reference.aspose.com/pdf/java/)

@@ -127,16 +127,21 @@ Dans ce tutoriel, nous avons expliqué comment convertir des fichiers PCL en PDF
 - Intégrez la fonctionnalité de conversion dans vos propres projets.
 
 ## Section FAQ (H2)
-1. **Quelle est la différence entre la conversion PCL en PDF directe et basée sur le flux ?**
-   - La conversion directe lit à partir d'un fichier, tandis que la conversion basée sur le flux utilise des flux en mémoire pour plus de flexibilité.
-2. **Puis-je utiliser Aspose.PDF avec d’autres frameworks .NET comme ASP.NET Core ?**
-   - Oui, Aspose.PDF est compatible avec diverses plates-formes .NET, notamment ASP.NET Core.
-3. **Comment gérer les fichiers PCL volumineux lors de la conversion ?**
-   - Envisagez d’utiliser la conversion basée sur le flux pour gérer la mémoire plus efficacement.
-4. **Quelles sont les limites de la conversion de PCL en PDF ?**
-   - Bien qu'Aspose.PDF prenne en charge de nombreuses fonctionnalités, certaines commandes PCL complexes peuvent ne pas être converties parfaitement.
-5. **Où puis-je trouver plus de ressources sur Aspose.PDF ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides et des exemples complets.
+
+**Quelle est la différence entre la conversion PCL en PDF directe et basée sur le flux ?**  
+La conversion directe lit à partir d'un fichier, tandis que la conversion basée sur le flux utilise des flux en mémoire pour plus de flexibilité.
+
+**Puis-je utiliser Aspose.PDF avec d’autres frameworks .NET comme ASP.NET Core ?**  
+Oui, Aspose.PDF est compatible avec diverses plates-formes .NET, notamment ASP.NET Core.
+
+**Comment gérer les fichiers PCL volumineux lors de la conversion ?**  
+Envisagez d’utiliser la conversion basée sur le flux pour gérer la mémoire plus efficacement.
+
+**Quelles sont les limites de la conversion de PCL en PDF ?**  
+Bien qu'Aspose.PDF prenne en charge de nombreuses fonctionnalités, certaines commandes PCL complexes peuvent ne pas être converties parfaitement.
+
+**Où puis-je trouver plus de ressources sur Aspose.PDF ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Référence Aspose PDF .NET](https://reference.aspose.com/pdf/net/).

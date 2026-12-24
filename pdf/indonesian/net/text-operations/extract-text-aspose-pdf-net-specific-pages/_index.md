@@ -161,20 +161,20 @@ Siap untuk mencobanya? Terapkan solusi ini hari ini dan sederhanakan alur kerja 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani ekstraksi multi-utas dengan Aspose.PDF?**
-   - Pastikan keamanan utas dengan menggunakan operasi berbasis instans untuk setiap berkas PDF.
+**Bagaimana cara menangani ekstraksi multi-utas dengan Aspose.PDF?**  
+Pastikan keamanan utas dengan menggunakan operasi berbasis instans untuk setiap berkas PDF.
 
-2. **Bisakah Aspose.PDF mengekstrak teks dari PDF yang dilindungi kata sandi?**
-   - Ya, Anda dapat mendekripsi dokumen terlebih dahulu atau memberikan kata sandi selama penjilidan.
+**Bisakah Aspose.PDF mengekstrak teks dari PDF yang dilindungi kata sandi?**  
+Ya, Anda dapat mendekripsi dokumen terlebih dahulu atau memberikan kata sandi selama penjilidan.
 
-3. **Apa cara terbaik untuk mengelola file PDF besar dengan Aspose.PDF?**
-   - Gunakan metode streaming dan hemat memori untuk pemrosesan.
+**Apa cara terbaik untuk mengelola file PDF besar dengan Aspose.PDF?**  
+Gunakan metode streaming dan hemat memori untuk pemrosesan.
 
-4. **Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain seperti basis data?**
-   - Memanfaatkan fitur ekstraksi data untuk mengisi bidang basis data langsung dari PDF.
+**Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain seperti basis data?**  
+Memanfaatkan fitur ekstraksi data untuk mengisi bidang basis data langsung dari PDF.
 
-5. **Apakah ada batasan jumlah halaman tempat saya dapat mengekstrak teks?**
-   - Meskipun tidak ada batasan khusus, pertimbangkan dampak kinerja untuk dokumen yang sangat besar.
+**Apakah ada batasan jumlah halaman tempat saya dapat mengekstrak teks?**  
+Meskipun tidak ada batasan khusus, pertimbangkan dampak kinerja untuk dokumen yang sangat besar.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

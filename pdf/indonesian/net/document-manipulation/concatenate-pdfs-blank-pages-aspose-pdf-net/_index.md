@@ -146,16 +146,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh fitur-fi
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   - Ya, uji coba gratis tersedia yang menyediakan akses penuh untuk sementara.
-2. **Apa saja persyaratan sistemnya?**
-   - .NET Framework 4.0 atau yang lebih baru dan IDE yang kompatibel seperti Visual Studio.
-3. **Bagaimana cara menangani pengecualian selama penggabungan?**
-   - Terapkan blok try-catch untuk mengelola potensi IOExceptions secara efektif.
-4. **Bisakah halaman kosong ditambahkan di antara file PDF apa pun?**
-   - Ya, Anda dapat menyisipkan halaman kosong sebanyak yang diperlukan di antara dokumen Anda.
-5. **Apakah ada batasan jumlah PDF yang dapat saya gabungkan?**
-   - Aspose.PDF tidak memaksakan batasan yang jelas; namun, kinerjanya bisa saja berbeda-beda tergantung pada ukuran dan jumlah file.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, uji coba gratis tersedia yang menyediakan akses penuh untuk sementara.
+
+**Apa saja persyaratan sistemnya?**  
+.NET Framework 4.0 atau yang lebih baru dan IDE yang kompatibel seperti Visual Studio.
+
+**Bagaimana cara menangani pengecualian selama penggabungan?**  
+Terapkan blok try-catch untuk mengelola potensi IOExceptions secara efektif.
+
+**Bisakah halaman kosong ditambahkan di antara file PDF apa pun?**  
+Ya, Anda dapat menyisipkan halaman kosong sebanyak yang diperlukan di antara dokumen Anda.
+
+**Apakah ada batasan jumlah PDF yang dapat saya gabungkan?**  
+Aspose.PDF tidak memaksakan batasan yang jelas; namun, kinerjanya bisa saja berbeda-beda tergantung pada ukuran dan jumlah file.
 
 ## Sumber daya
 

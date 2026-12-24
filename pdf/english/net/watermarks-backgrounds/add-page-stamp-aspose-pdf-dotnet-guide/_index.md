@@ -135,16 +135,21 @@ To ensure smooth performance when using Aspose.PDF:
 In this guide, we've explored how to add page stamps using Aspose.PDF for .NET. By following these steps, you can enhance your PDF documents with custom stamps or watermarks tailored to specific pages. Consider experimenting further by exploring other features of Aspose.PDF, such as adding headers and footers or manipulating document security settings.
 
 ## FAQ Section
-1. **What is the primary use of Aspose.PDF for .NET?**
-   - It's used for creating, editing, and converting PDF documents in a .NET environment.
-2. **How do I ensure my stamp appears correctly on the page?**
-   - Adjust the `SetOrigin` coordinates to position your stamp precisely.
-3. **Can I apply stamps to all pages of a document?**
-   - Yes. List every page number you want in `stamp.Pages`, for example `stamp.Pages = new int[] { 1, 2, 3 };`.
-4. **What should I do if my application runs slowly when processing PDFs?**
-   - Check resource management and consider asynchronous processing for large batch operations.
-5. **How can I get help with Aspose.PDF issues?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) for assistance.
+
+**What is the primary use of Aspose.PDF for .NET?**  
+It's used for creating, editing, and converting PDF documents in a .NET environment.
+
+**How do I ensure my stamp appears correctly on the page?**  
+Adjust the `SetOrigin` coordinates to position your stamp precisely.
+
+**Can I apply stamps to all pages of a document?**  
+Yes. List every page number you want in `stamp.Pages`, for example `stamp.Pages = new int[] { 1, 2, 3 };`.
+
+**What should I do if my application runs slowly when processing PDFs?**  
+Check resource management and consider asynchronous processing for large batch operations.
+
+**How can I get help with Aspose.PDF issues?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) for assistance.
 
 ## Resources
 - **Documentation**: Dive deeper into features at [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/)

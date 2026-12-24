@@ -168,16 +168,21 @@ Du har nu utforskat hur man skapar PDF-dokument med avancerade funktioner med As
 **Nästa steg**Experimentera genom att kombinera olika element i ett enda dokument eller integrera den här funktionen i dina befintliga applikationer. Tveka inte att utforska [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) för mer avancerade funktioner och möjligheter.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett omfattande bibliotek som låter utvecklare skapa, manipulera och konvertera PDF-filer i .NET-applikationer.
-2. **Hur installerar jag Aspose.PDF?**
-   - Du kan installera det via .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet genom att söka efter "Aspose.PDF".
-3. **Kan jag använda Aspose.PDF utan licens?**
-   - Ja, men med begränsningar. En gratis provperiod är tillgänglig för att utforska grundläggande funktioner.
-4. **Är det möjligt att lägga till andra former förutom rektanglar?**
-   - Absolut! Aspose.PDF stöder olika former som ellipser och linjer som kan läggas till på liknande sätt.
-5. **Hur hanterar jag dokumentstorleken när jag lägger till många element?**
-   - Överväg att optimera dina grafiska objekt och hantera minne effektivt genom att snabbt kassera oanvända resurser.
+
+**Vad är Aspose.PDF för .NET?**  
+Ett omfattande bibliotek som låter utvecklare skapa, manipulera och konvertera PDF-filer i .NET-applikationer.
+
+**Hur installerar jag Aspose.PDF?**  
+Du kan installera det via .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet genom att söka efter "Aspose.PDF".
+
+**Kan jag använda Aspose.PDF utan licens?**  
+Ja, men med begränsningar. En gratis provperiod är tillgänglig för att utforska grundläggande funktioner.
+
+**Är det möjligt att lägga till andra former förutom rektanglar?**  
+Absolut! Aspose.PDF stöder olika former som ellipser och linjer som kan läggas till på liknande sätt.
+
+**Hur hanterar jag dokumentstorleken när jag lägger till många element?**  
+Överväg att optimera dina grafiska objekt och hantera minne effektivt genom att snabbt kassera oanvända resurser.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

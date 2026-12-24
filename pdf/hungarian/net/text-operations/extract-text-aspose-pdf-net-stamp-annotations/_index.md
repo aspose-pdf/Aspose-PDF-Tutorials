@@ -126,16 +126,21 @@ Most már megtanultad, hogyan kinyerhetsz szöveget a PDF-ekben található bél
 Fedezze fel az Aspose.PDF további funkcióit, például a vízjelezést vagy az űrlapkitöltést, hogy javítsa PDF-manipulációs képességeit. Készen áll a gyakorlatba ültetésre? Próbálja ki a megoldást egy valós helyzetben még ma!
 
 ## GYIK szekció
-1. **Ki tudok nyerni szöveget bármilyen annotációtípusból az Aspose.PDF segítségével?**
-   - Igen, kinyerhet szöveget különféle annotációtípusokból az adott tulajdonságok és megjelenési formák elérésével.
-2. **Milyen gyakori problémák merülhetnek fel szöveg kinyerésekor?**
-   - Gyakori problémák közé tartozik a helytelen annotációindexelés vagy a nem megfelelő inicializálás. `TextAbsorber`.
-3. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használjon memóriahatékony technikákat, például az objektumok azonnali megsemmisítését és a dokumentumok darabokban történő feldolgozását.
-4. **Alkalmas-e az Aspose.PDF vállalati alkalmazásokhoz?**
-   - Abszolút! Úgy tervezték, hogy robusztus, skálázható dokumentumkezelési megoldásokat támogasson.
-5. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, van ingyenes próbaverzió, de érdemes lehet licencet vásárolni a korlátozások nélküli teljes funkcionalitásért.
+
+**Ki tudok nyerni szöveget bármilyen annotációtípusból az Aspose.PDF segítségével?**  
+Igen, kinyerhet szöveget különféle annotációtípusokból az adott tulajdonságok és megjelenési formák elérésével.
+
+**Milyen gyakori problémák merülhetnek fel szöveg kinyerésekor?**  
+Gyakori problémák közé tartozik a helytelen annotációindexelés vagy a nem megfelelő inicializálás. `TextAbsorber`.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon memóriahatékony technikákat, például az objektumok azonnali megsemmisítését és a dokumentumok darabokban történő feldolgozását.
+
+**Alkalmas-e az Aspose.PDF vállalati alkalmazásokhoz?**  
+Abszolút! Úgy tervezték, hogy robusztus, skálázható dokumentumkezelési megoldásokat támogasson.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, van ingyenes próbaverzió, de érdemes lehet licencet vásárolni a korlátozások nélküli teljes funkcionalitásért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

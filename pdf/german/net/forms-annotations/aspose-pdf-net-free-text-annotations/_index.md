@@ -152,20 +152,20 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, wie das Hinzufügen verschieden
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine leistungsstarke Bibliothek zum Erstellen und Bearbeiten von PDF-Dateien in .NET-Anwendungen.
-   
-2. **Wie handhabe ich die Lizenzierung mit Aspose.PDF?**
-   - Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an, um vor dem Kauf alle Funktionen zu testen.
+**Was ist Aspose.PDF für .NET?**  
+Eine leistungsstarke Bibliothek zum Erstellen und Bearbeiten von PDF-Dateien in .NET-Anwendungen.
 
-3. **Kann ich neben freiem Text auch andere Arten von Anmerkungen hinzufügen?**
-   - Ja, Aspose.PDF unterstützt verschiedene Anmerkungstypen wie Stempel, Hervorhebungen und Unterstreichungen.
+**Wie handhabe ich die Lizenzierung mit Aspose.PDF?**  
+Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an, um vor dem Kauf alle Funktionen zu testen.
 
-4. **Gibt es Unterstützung für mehrseitige PDFs?**
-   - Absolut! Sie können jede Seite in einem mehrseitigen Dokument mit denselben Methoden kommentieren.
+**Kann ich neben freiem Text auch andere Arten von Anmerkungen hinzufügen?**  
+Ja, Aspose.PDF unterstützt verschiedene Anmerkungstypen wie Stempel, Hervorhebungen und Unterstreichungen.
 
-5. **Welche Probleme treten häufig beim Hinzufügen von Anmerkungen auf?**
-   - Stellen Sie sicher, dass die Pfade richtig angegeben sind, und überprüfen Sie, dass Ihr Eingabe-PDF nicht schreibgeschützt oder beschädigt ist.
+**Gibt es Unterstützung für mehrseitige PDFs?**  
+Absolut! Sie können jede Seite in einem mehrseitigen Dokument mit denselben Methoden kommentieren.
+
+**Welche Probleme treten häufig beim Hinzufügen von Anmerkungen auf?**  
+Stellen Sie sicher, dass die Pfade richtig angegeben sind, und überprüfen Sie, dass Ihr Eingabe-PDF nicht schreibgeschützt oder beschädigt ist.
 
 ## Ressourcen
 

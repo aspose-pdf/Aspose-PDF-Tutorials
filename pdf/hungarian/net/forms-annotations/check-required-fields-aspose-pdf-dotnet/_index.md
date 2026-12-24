@@ -132,16 +132,20 @@ További információkért érdemes lehet megfontolni az Aspose.PDF for .NET egy
 
 ## GYIK szekció
 
-1. **Mi a célja a PDF-ekben a kötelező mezők ellenőrzésének?**
-   - Biztosítja, hogy minden szükséges információ meg legyen adva az űrlap beküldése előtt.
-2. **Használhatom az Aspose.PDF fájlt bármelyik .NET verzióval?**
-   - Igen, több verziót is támogat, beleértve a .NET Frameworköt és a .NET Core/5+-t.
-3. **Hogyan kezeljem a hibákat egy PDF dokumentum betöltésekor?**
-   - A try-catch blokkok segítségével szabályosan kezelheti a kivételeket a fájlműveletek során.
-4. **Van-e korlátozás az ellenőrizhető mezők számára?**
-   - Nem, annyi mezőt jelölhet be, amennyi a PDF űrlapon szerepel.
-5. **Hol találok további példákat az Aspose.PDF .NET-hez való használatára?**
-   - Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
+**Mi a célja a PDF-ekben a kötelező mezők ellenőrzésének?**  
+Biztosítja, hogy minden szükséges információ meg legyen adva az űrlap beküldése előtt.
+
+**Használhatom az Aspose.PDF fájlt bármelyik .NET verzióval?**  
+Igen, több verziót is támogat, beleértve a .NET Frameworköt és a .NET Core/5+-t.
+
+**Hogyan kezeljem a hibákat egy PDF dokumentum betöltésekor?**  
+A try-catch blokkok segítségével szabályosan kezelheti a kivételeket a fájlműveletek során.
+
+**Van-e korlátozás az ellenőrizhető mezők számára?**  
+Nem, annyi mezőt jelölhet be, amennyi a PDF űrlapon szerepel.
+
+**Hol találok további példákat az Aspose.PDF .NET-hez való használatára?**  
+Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/pdf/net/

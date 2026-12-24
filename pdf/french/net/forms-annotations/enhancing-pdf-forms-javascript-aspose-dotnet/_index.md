@@ -124,20 +124,21 @@ Découvrez les fonctionnalités supplémentaires offertes par Aspose.PDF pour un
 Essayez d’implémenter ces techniques dans vos projets pour voir comment elles peuvent améliorer vos flux de travail PDF !
 
 ## Section FAQ
-1. **Puis-je appliquer des actions JavaScript à tous les champs de formulaire ?**
-   - Oui, vous pouvez appliquer des actions JavaScript à n’importe quel champ de formulaire en le récupérant à l’aide de son nom et en définissant l’action appropriée.
 
-2. **Quels sont les cas d’utilisation courants de JavaScript dans les fichiers PDF ?**
-   - Les cas d’utilisation courants incluent la validation des entrées, les calculs dynamiques et la mise en forme conditionnelle.
+**Puis-je appliquer des actions JavaScript à tous les champs de formulaire ?**  
+Oui, vous pouvez appliquer des actions JavaScript à n’importe quel champ de formulaire en le récupérant à l’aide de son nom et en définissant l’action appropriée.
 
-3. **Comment gérer les erreurs lors de la configuration des actions JavaScript ?**
-   - Vérifiez les erreurs de syntaxe dans vos scripts et assurez-vous que les noms de champs correspondent exactement à ceux du document.
+**Quels sont les cas d’utilisation courants de JavaScript dans les fichiers PDF ?**  
+Les cas d’utilisation courants incluent la validation des entrées, les calculs dynamiques et la mise en forme conditionnelle.
 
-4. **Est-il possible d'intégrer Aspose.PDF avec d'autres systèmes ?**
-   - Oui, Aspose.PDF peut être intégré à divers systèmes tels que des bases de données ou des outils CRM pour rationaliser le traitement des données.
+**Comment gérer les erreurs lors de la configuration des actions JavaScript ?**  
+Vérifiez les erreurs de syntaxe dans vos scripts et assurez-vous que les noms de champs correspondent exactement à ceux du document.
 
-5. **Quelle est la meilleure façon de gérer les performances lorsque vous travaillez avec des fichiers PDF volumineux ?**
-   - Une gestion efficace de la mémoire et l’optimisation de l’exécution des scripts sont essentielles pour maintenir les performances avec des documents volumineux.
+**Est-il possible d'intégrer Aspose.PDF avec d'autres systèmes ?**  
+Oui, Aspose.PDF peut être intégré à divers systèmes tels que des bases de données ou des outils CRM pour rationaliser le traitement des données.
+
+**Quelle est la meilleure façon de gérer les performances lorsque vous travaillez avec des fichiers PDF volumineux ?**  
+Une gestion efficace de la mémoire et l’optimisation de l’exécution des scripts sont essentielles pour maintenir les performances avec des documents volumineux.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -151,20 +151,21 @@ Per garantire prestazioni ottimali dell'applicazione durante la generazione di P
 Hai imparato a usare Aspose.PDF per Java per creare documenti PDF con linee diagonali che si estendono per l'intera pagina. Questa funzionalità migliora l'aspetto e la funzionalità del tuo documento. Ora, esplora le funzionalità più avanzate di Aspose.PDF o integra questa funzionalità in un progetto più ampio per scoprirne appieno il potenziale.
 
 ## Sezione FAQ
-1. **Posso usare questo codice per altre forme?**
-   Sì, Aspose.PDF supporta vari oggetti di disegno come rettangoli, ellissi e poligoni.
 
-2. **Cosa succede se le mie righe non occupano l'intera pagina?**
-   Controlla nuovamente le impostazioni dei margini e assicurati che `Graph` le dimensioni corrispondono alle dimensioni della pagina intera.
+**Posso usare questo codice per altre forme?**  
+Sì, Aspose.PDF supporta vari oggetti di disegno come rettangoli, ellissi e poligoni.
 
-3. **Come gestisco le eccezioni in questo processo?**
-   Circonda il tuo codice con blocchi try-catch per gestire con eleganza i potenziali errori.
+**Cosa succede se le mie righe non occupano l'intera pagina?**  
+Controlla nuovamente le impostazioni dei margini e assicurati che `Graph` le dimensioni corrispondono alle dimensioni della pagina intera.
 
-4. **Aspose.PDF può disegnare curve o archi?**
-   Sì, offre corsi per disegnare forme complesse, oltre alle linee rette.
+**Come gestisco le eccezioni in questo processo?**  
+Circonda il tuo codice con blocchi try-catch per gestire con eleganza i potenziali errori.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.PDF?**
-   IL [Documentazione Java Aspose.PDF](https://reference.aspose.com/pdf/java/) offrono guide dettagliate ed esempi di codice.
+**Aspose.PDF può disegnare curve o archi?**  
+Sì, offre corsi per disegnare forme complesse, oltre alle linee rette.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.PDF?**  
+IL [Documentazione Java Aspose.PDF](https://reference.aspose.com/pdf/java/) offrono guide dettagliate ed esempi di codice.
 
 ## Risorse
 - **Documentazione**: Esplora guide complete su [Documentazione Java Aspose.PDF](https://reference.aspose.com/pdf/java/).

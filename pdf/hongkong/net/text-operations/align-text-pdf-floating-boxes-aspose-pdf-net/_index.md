@@ -168,20 +168,20 @@ doc.Save(dataDir + "FloatingBox_alignment_review_out.pdf");
 
 ## 常見問題部分
 
-1. **我可以改變浮動框邊框的顏色嗎？**
-   - 是的，修改 `Color` 財產 `BorderInfo`。
+**我可以改變浮動框邊框的顏色嗎？**  
+是的，修改 `Color` 財產 `BorderInfo`。
 
-2. **如何在單一浮動框內將文字左右對齊？**
-   - 這需要超越基本對齊屬性的更高級的文字佈局管理。
+**如何在單一浮動框內將文字左右對齊？**  
+這需要超越基本對齊屬性的更高級的文字佈局管理。
 
-3. **如果我的 PDF 有多頁怎麼辦？**
-   - 您可以透過引用其索引將類似的邏輯應用於任何頁面 `doc。Pages`.
+**如果我的 PDF 有多頁怎麼辦？**  
+您可以透過引用其索引將類似的邏輯應用於任何頁面 `doc。Pages`.
 
-4. **可以將影像新增至浮動框嗎？**
-   - 絕對地！使用 `Image` 類內 `Paragraphs` 收集 `FloatingBox`。
+**可以將影像新增至浮動框嗎？**  
+絕對地！使用 `Image` 類內 `Paragraphs` 收集 `FloatingBox`。
 
-5. **我如何處理生產用途的許可？**
-   - 購買或申請臨時許可證 [Aspose](https://purchase。aspose.com/temporary-license/).
+**我如何處理生產用途的許可？**  
+購買或申請臨時許可證 [Aspose](https://purchase。aspose.com/temporary-license/).
 
 ## 資源
 

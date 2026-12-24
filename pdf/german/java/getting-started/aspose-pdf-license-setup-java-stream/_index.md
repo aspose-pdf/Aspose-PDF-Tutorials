@@ -155,20 +155,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie eine Aspose.PDF-Lizenz mithilfe ei
 
 ## FAQ-Bereich
 
-1. **Was ist der Zweck der Lizenzierung mithilfe eines Streams?**
-   - Es ermöglicht das Laden von Lizenzen direkt aus dem Speicher, was in eingeschränkten Umgebungen nützlich ist.
+**Was ist der Zweck der Lizenzierung mithilfe eines Streams?**  
+Es ermöglicht das Laden von Lizenzen direkt aus dem Speicher, was in eingeschränkten Umgebungen nützlich ist.
 
-2. **Wie gehe ich mit Aspose.PDF mit Ausnahmen vom Typ „Datei nicht gefunden“ um?**
-   - Verwenden `FileNotFoundException` um Fehler im Zusammenhang mit falschen Pfaden zu erfassen und zu protokollieren.
+**Wie gehe ich mit Aspose.PDF mit Ausnahmen vom Typ „Datei nicht gefunden“ um?**  
+Verwenden `FileNotFoundException` um Fehler im Zusammenhang mit falschen Pfaden zu erfassen und zu protokollieren.
 
-3. **Kann ich Aspose.PDF für Java ohne Lizenz verwenden?**
-   - Ja, aber es wird im Evaluierungsmodus mit eingeschränkter Funktionalität ausgeführt.
+**Kann ich Aspose.PDF für Java ohne Lizenz verwenden?**  
+Ja, aber es wird im Evaluierungsmodus mit eingeschränkter Funktionalität ausgeführt.
 
-4. **Welche Vorteile bietet die Verwendung von Streams für die Lizenzierung?**
-   - Streams bieten Flexibilität in Umgebungen, in denen ein direkter Dateizugriff nicht möglich ist.
+**Welche Vorteile bietet die Verwendung von Streams für die Lizenzierung?**  
+Streams bieten Flexibilität in Umgebungen, in denen ein direkter Dateizugriff nicht möglich ist.
 
-5. **Wie optimiere ich die Leistung beim Arbeiten mit großen PDFs?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und sorgen Sie für eine ordnungsgemäße Ressourcenbereinigung.
+**Wie optimiere ich die Leistung beim Arbeiten mit großen PDFs?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken und sorgen Sie für eine ordnungsgemäße Ressourcenbereinigung.
 
 ## Ressourcen
 

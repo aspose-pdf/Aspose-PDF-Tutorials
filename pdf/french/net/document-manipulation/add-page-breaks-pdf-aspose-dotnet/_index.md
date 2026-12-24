@@ -173,16 +173,21 @@ Vous savez maintenant comment ajouter des sauts de page dans des PDF avec Aspose
 Pour une exploration plus approfondie, envisagez d'approfondir la gamme complète de fonctionnalités offertes par Aspose.PDF, telles que l'extraction de texte, le remplissage de formulaires et la conversion de documents.
 
 ## Section FAQ
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Vous pouvez l'installer via NuGet Package Manager ou à l'aide des commandes CLI fournies ci-dessus.
-2. **Puis-je ajouter plusieurs sauts de page en une seule fois ?**
-   - Oui, vous pouvez spécifier un tableau de `PdfFileEditor.PageBreak` objets pour insérer plusieurs sauts de page à la fois.
-3. **Que faire si la position spécifiée pour un saut de page n'est pas valide ?**
-   - Si la position dépasse la longueur du document, Aspose.PDF la gérera avec élégance sans générer d'erreurs ; cependant, il est recommandé de valider les positions par programmation.
-4. **Une licence est-elle requise pour utiliser Aspose.PDF .NET ?**
-   - Bien que vous puissiez l'utiliser avec un essai gratuit, certaines fonctionnalités peuvent nécessiter l'achat ou l'obtention d'une licence temporaire pour bénéficier de toutes les fonctionnalités.
-5. **Comment gérer les fichiers PDF volumineux lors de l’ajout de sauts de page ?**
-   - Pour les documents volumineux, assurez une gestion efficace de la mémoire en utilisant des flux et en traitant par morceaux si nécessaire.
+
+**Comment installer Aspose.PDF pour .NET ?**  
+Vous pouvez l'installer via NuGet Package Manager ou à l'aide des commandes CLI fournies ci-dessus.
+
+**Puis-je ajouter plusieurs sauts de page en une seule fois ?**  
+Oui, vous pouvez spécifier un tableau de `PdfFileEditor.PageBreak` objets pour insérer plusieurs sauts de page à la fois.
+
+**Que faire si la position spécifiée pour un saut de page n'est pas valide ?**  
+Si la position dépasse la longueur du document, Aspose.PDF la gérera avec élégance sans générer d'erreurs ; cependant, il est recommandé de valider les positions par programmation.
+
+**Une licence est-elle requise pour utiliser Aspose.PDF .NET ?**  
+Bien que vous puissiez l'utiliser avec un essai gratuit, certaines fonctionnalités peuvent nécessiter l'achat ou l'obtention d'une licence temporaire pour bénéficier de toutes les fonctionnalités.
+
+**Comment gérer les fichiers PDF volumineux lors de l’ajout de sauts de page ?**  
+Pour les documents volumineux, assurez une gestion efficace de la mémoire en utilisant des flux et en traitant par morceaux si nécessaire.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

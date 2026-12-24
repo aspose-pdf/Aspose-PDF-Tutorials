@@ -130,20 +130,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Leistungsfähigkeit von Aspose
 Versuchen Sie, die Lösung in Ihrem nächsten Projekt zu implementieren, um aus erster Hand zu sehen, wie leistungsstark Aspose.PDF sein kann!
 
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck des Abrufens von Anhangsinformationen aus einer PDF-Datei?**
-   - Es wird für die Dokumentenverwaltung, Datenprüfung und Inhaltsüberprüfung verwendet.
 
-2. **Kann ich mit Aspose.PDF mehrere Anhänge gleichzeitig abrufen?**
-   - Ja, Sie können iterieren durch `document.EmbeddedFiles` um auf alle eingebetteten Dateien zuzugreifen.
+**Was ist der Hauptzweck des Abrufens von Anhangsinformationen aus einer PDF-Datei?**  
+Es wird für die Dokumentenverwaltung, Datenprüfung und Inhaltsüberprüfung verwendet.
 
-3. **Benötige ich eine spezielle Lizenz, um Aspose.PDF für kommerzielle Zwecke zu verwenden?**
-   - Für den produktiven Einsatz ist eine kommerzielle Lizenz erforderlich; zum Testen stehen Testlizenzen zur Verfügung.
+**Kann ich mit Aspose.PDF mehrere Anhänge gleichzeitig abrufen?**  
+Ja, Sie können iterieren durch `document.EmbeddedFiles` um auf alle eingebetteten Dateien zuzugreifen.
 
-4. **Was soll ich tun, wenn die Anhangseigenschaften Null zurückgeben?**
-   - Stellen Sie sicher, dass das PDF tatsächlich Anhänge enthält, und überprüfen Sie Ihre Indexierungslogik.
+**Benötige ich eine spezielle Lizenz, um Aspose.PDF für kommerzielle Zwecke zu verwenden?**  
+Für den produktiven Einsatz ist eine kommerzielle Lizenz erforderlich; zum Testen stehen Testlizenzen zur Verfügung.
 
-5. **Wie kann ich mit Aspose.PDF große PDFs effizient verarbeiten?**
-   - Optimieren Sie die Leistung durch effiziente Datenverarbeitung, Caching-Strategien und sorgfältiges Ressourcenmanagement.
+**Was soll ich tun, wenn die Anhangseigenschaften Null zurückgeben?**  
+Stellen Sie sicher, dass das PDF tatsächlich Anhänge enthält, und überprüfen Sie Ihre Indexierungslogik.
+
+**Wie kann ich mit Aspose.PDF große PDFs effizient verarbeiten?**  
+Optimieren Sie die Leistung durch effiziente Datenverarbeitung, Caching-Strategien und sorgfältiges Ressourcenmanagement.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

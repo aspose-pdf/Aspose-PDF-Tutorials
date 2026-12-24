@@ -126,20 +126,20 @@ Aby jeszcze lepiej poznać funkcje Aspose.PDF, rozważ eksperymentowanie z możl
 
 ## Sekcja FAQ
 
-1. **Czym jest standard PDF/A-1b?**  
-   *PDF/A-1b to znormalizowana przez ISO wersja formatu PDF przeznaczona specjalnie do archiwizacji danych cyfrowych.*
+**Czym jest standard PDF/A-1b?**  
+*PDF/A-1b to znormalizowana przez ISO wersja formatu PDF przeznaczona specjalnie do archiwizacji danych cyfrowych.*
 
-2. **Czy mogę sprawdzić poprawność innych standardów PDF za pomocą Aspose.PDF?**  
-   *Tak, możesz dokonać walidacji w różnych formatach, takich jak PDF/A-1a i inne, dostosowując parametry w `validate` metoda.*
+**Czy mogę sprawdzić poprawność innych standardów PDF za pomocą Aspose.PDF?**  
+*Tak, możesz dokonać walidacji w różnych formatach, takich jak PDF/A-1a i inne, dostosowując parametry w `validate` metoda.*
 
-3. **Jak rozwiązywać problemy z walidacją?**  
-   *Przejrzyj plik wyjściowy XML, aby uzyskać szczegółowe komunikaty o błędach i rozwiąż każdy problem.*
+**Jak rozwiązywać problemy z walidacją?**  
+*Przejrzyj plik wyjściowy XML, aby uzyskać szczegółowe komunikaty o błędach i rozwiąż każdy problem.*
 
-4. **Czy Aspose.PDF jest darmowy w środowiskach produkcyjnych?**  
-   *Dostępna jest wersja próbna, jednak do użytkowania w środowisku produkcyjnym wymagana jest zakupiona licencja.*
+**Czy Aspose.PDF jest darmowy w środowiskach produkcyjnych?**  
+*Dostępna jest wersja próbna, jednak do użytkowania w środowisku produkcyjnym wymagana jest zakupiona licencja.*
 
-5. **Czy mogę zintegrować walidację PDF z innymi aplikacjami Java?**  
-   *Tak, możesz bezproblemowo zintegrować tę funkcjonalność z istniejącymi projektami Java korzystając z interfejsu API Aspose.PDF.*
+**Czy mogę zintegrować walidację PDF z innymi aplikacjami Java?**  
+*Tak, możesz bezproblemowo zintegrować tę funkcjonalność z istniejącymi projektami Java korzystając z interfejsu API Aspose.PDF.*
 
 ## Zasoby
 

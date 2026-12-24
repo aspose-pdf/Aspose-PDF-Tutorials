@@ -249,20 +249,20 @@ Nyní víte, jak **vytvořit PDF v Javě**, přidat značky přístupnosti a str
 
 ## Sekce FAQ
 
-1. **Jak zacházet s výjimkami při ukládání PDF souboru?**  
-   - Použijte bloky `try‑catch` kolem `document.save(...)` k zachycení `IOException` a `Exception` a ujistěte se, že uzavřete všechny streamy v bloku `finally`.  
+**Jak zacházet s výjimkami při ukládání PDF souboru?**  
+Použijte bloky `try‑catch` kolem `document.save(...)` k zachycení `IOException` a `Exception` a ujistěte se, že uzavřete všechny streamy v bloku `finally`.  
 
-2. **Lze Aspose.PDF pro Java použít ve webových aplikacích?**  
-   - Ano, knihovna funguje jak v samostatných, tak ve webových Java prostředích, včetně Spring Boot a Jakarta EE.  
+**Lze Aspose.PDF pro Java použít ve webových aplikacích?**  
+Ano, knihovna funguje jak v samostatných, tak ve webových Java prostředích, včetně Spring Boot a Jakarta EE.  
 
-3. **Jaký je rozdíl mezi značkovaným a neoznačeným PDF obsahem?**  
-   - Značkované PDF obsahují strom logické struktury a jazyková metadata, což umožňuje čtečkám obrazovky správně interpretovat obsah; neoznačené PDF tato data neobsahují.  
+**Jaký je rozdíl mezi značkovaným a neoznačeným PDF obsahem?**  
+Značkované PDF obsahují strom logické struktury a jazyková metadata, což umožňuje čtečkám obrazovky správně interpretovat obsah; neoznačené PDF tato data neobsahují.  
 
-4. **Má přidání textových strukturálních prvků dopad na výkon?**  
-   - Zátěž je minimální; přidání odstavce trvá méně než 1 ms na operaci na typickém hardware.  
+**Má přidání textových strukturálních prvků dopad na výkon?**  
+Zátěž je minimální; přidání odstavce trvá méně než 1 ms na operaci na typickém hardware.  
 
-5. **Jak zajistit, aby mé PDF byly přístupné všem uživatelům?**  
-   - Použijte API pro značkování, nastavte jazyk dokumentu a ověřte výstup pomocí nástrojů pro validaci PDF/UA.
+**Jak zajistit, aby mé PDF byly přístupné všem uživatelům?**  
+Použijte API pro značkování, nastavte jazyk dokumentu a ověřte výstup pomocí nástrojů pro validaci PDF/UA.
 
 ## Často kladené otázky
 

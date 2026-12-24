@@ -153,16 +153,21 @@ Başlıklar, listeler ve tablolar gibi diğer içerik türlerini deneyerek Aspos
 Denemeye hazır mısınız? Bugün öğrendiklerinizi uygulayın ve daha erişilebilir PDF'ler oluşturmaya başlayın!
 
 ## SSS Bölümü
-1. **Etiketli PDF nedir?**
-   - Etiketli PDF, ekran okuyucular için erişilebilirliği artıran içerik hakkında anlamsal bilgi sağlayan yapılandırılmış öğeler içerir.
-2. **Aspose.PDF'in ücretsiz deneme sürümünü nasıl edinebilirim?**
-   - Deneme sürümünü şuradan indirin: [Aspose'un yayın sayfası](https://releases.aspose.com/pdf/net/).
-3. **Aspose.PDF'yi .NET Core ile kullanabilir miyim?**
-   - Evet, Aspose.PDF .NET Core uygulamalarını destekler.
-4. **PDF'lerdeki alternatif metinler ne işe yarar?**
-   - Alternatif metinler, ekran okuyucularına güvenen görme engelli kullanıcılara yardımcı olmak amacıyla resim ve çizimlere ilişkin açıklamalar sağlar.
-5. **Aspose.PDF ile ilgili sorunlar yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/pdf/10) Topluluk desteği ve rehberliği için.
+
+**Etiketli PDF nedir?**  
+Etiketli PDF, ekran okuyucular için erişilebilirliği artıran içerik hakkında anlamsal bilgi sağlayan yapılandırılmış öğeler içerir.
+
+**Aspose.PDF'in ücretsiz deneme sürümünü nasıl edinebilirim?**  
+Deneme sürümünü şuradan indirin: [Aspose'un yayın sayfası](https://releases.aspose.com/pdf/net/).
+
+**Aspose.PDF'yi .NET Core ile kullanabilir miyim?**  
+Evet, Aspose.PDF .NET Core uygulamalarını destekler.
+
+**PDF'lerdeki alternatif metinler ne işe yarar?**  
+Alternatif metinler, ekran okuyucularına güvenen görme engelli kullanıcılara yardımcı olmak amacıyla resim ve çizimlere ilişkin açıklamalar sağlar.
+
+**Aspose.PDF ile ilgili sorunlar yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/pdf/10) Topluluk desteği ve rehberliği için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlara şu adresten erişin: [Aspose PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

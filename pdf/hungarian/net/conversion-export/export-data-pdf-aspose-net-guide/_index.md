@@ -127,16 +127,20 @@ Nyugodtan alkalmazd ezt a megoldást a projektjeidben, és figyeld, hogyan javul
 
 ## GYIK szekció
 
-1. **Exportálhatok adatokat egyszerre több PDF-ből?**
-   - Igen, végigmehetsz PDF fájlok gyűjteményén, és alkalmazhatod a `ExportFdf` módszert egyénileg.
-2. **Mi van, ha az űrlapmezőim nem exportálódnak megfelelően?**
-   - Ellenőrizd, hogy az összes mezőnév pontosan megegyezik-e a PDF dokumentumban; a kis- és nagybetűk megkülönböztetése fontos.
-3. **Kompatibilis az Aspose.PDF for .NET más programozási nyelvekkel?**
-   - Igen, elérhető többek között Java és C++ nyelvekre.
-4. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Használd a `Document` osztály a PDF feloldásához az űrlapmezők elérése előtt.
-5. **Mi van, ha az adatokat nem FDF formátumba kell exportálnom?**
-   - Az Aspose.PDF különféle kimeneti formátumokat támogat; alternatívákért, például az XFA-ért vagy az XML-ért tekintse meg a dokumentációt.
+**Exportálhatok adatokat egyszerre több PDF-ből?**  
+Igen, végigmehetsz PDF fájlok gyűjteményén, és alkalmazhatod a `ExportFdf` módszert egyénileg.
+
+**Mi van, ha az űrlapmezőim nem exportálódnak megfelelően?**  
+Ellenőrizd, hogy az összes mezőnév pontosan megegyezik-e a PDF dokumentumban; a kis- és nagybetűk megkülönböztetése fontos.
+
+**Kompatibilis az Aspose.PDF for .NET más programozási nyelvekkel?**  
+Igen, elérhető többek között Java és C++ nyelvekre.
+
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Használd a `Document` osztály a PDF feloldásához az űrlapmezők elérése előtt.
+
+**Mi van, ha az adatokat nem FDF formátumba kell exportálnom?**  
+Az Aspose.PDF különféle kimeneti formátumokat támogat; alternatívákért, például az XFA-ért vagy az XML-ért tekintse meg a dokumentációt.
 
 ## Erőforrás
 

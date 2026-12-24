@@ -142,16 +142,20 @@ Fai il grande passo nell'automazione dei flussi di lavoro PDF applicando queste 
 
 ## Sezione FAQ
 
-1. **Che cos'è un FormEditor in Aspose.PDF?**
-   - È un oggetto che consente la manipolazione dei campi modulo all'interno dei documenti PDF.
-2. **Posso copiare più campi di testo contemporaneamente con Aspose.PDF?**
-   - Sì, chiamando `CopyOuterField` più volte per nomi di campo e indici diversi.
-3. **Come gestisco gli errori durante la copia dei campi?**
-   - Implementare blocchi try-catch per gestire le eccezioni durante le operazioni sui file.
-4. **Esiste un limite alla dimensione dei PDF che possono essere elaborati?**
-   - In genere, Aspose.PDF riesce a gestire in modo efficiente file di grandi dimensioni; tuttavia, per i documenti di grandi dimensioni, la gestione della memoria è fondamentale.
-5. **Posso utilizzare Aspose.PDF in altri linguaggi di programmazione?**
-   - Sì, Aspose fornisce librerie per Java, C++ e altro. Controlla il loro [documentazione](https://reference.aspose.com/pdf/net/) per maggiori dettagli.
+**Che cos'è un FormEditor in Aspose.PDF?**  
+È un oggetto che consente la manipolazione dei campi modulo all'interno dei documenti PDF.
+
+**Posso copiare più campi di testo contemporaneamente con Aspose.PDF?**  
+Sì, chiamando `CopyOuterField` più volte per nomi di campo e indici diversi.
+
+**Come gestisco gli errori durante la copia dei campi?**  
+Implementare blocchi try-catch per gestire le eccezioni durante le operazioni sui file.
+
+**Esiste un limite alla dimensione dei PDF che possono essere elaborati?**  
+In genere, Aspose.PDF riesce a gestire in modo efficiente file di grandi dimensioni; tuttavia, per i documenti di grandi dimensioni, la gestione della memoria è fondamentale.
+
+**Posso utilizzare Aspose.PDF in altri linguaggi di programmazione?**  
+Sì, Aspose fornisce librerie per Java, C++ e altro. Controlla il loro [documentazione](https://reference.aspose.com/pdf/net/) per maggiori dettagli.
 
 ## Risorse
 - **Documentazione**: Guide complete e riferimenti API su [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/).

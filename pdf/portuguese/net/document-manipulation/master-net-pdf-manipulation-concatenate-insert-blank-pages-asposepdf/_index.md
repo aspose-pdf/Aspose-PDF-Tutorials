@@ -145,20 +145,20 @@ Incentivamos você a implementar esta solução em seus projetos e ver como ela 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.PDF .NET?**
-   - Uma biblioteca abrangente que permite aos desenvolvedores criar, modificar, converter e imprimir documentos PDF usando C# ou VB.NET.
+**O que é Aspose.PDF .NET?**  
+Uma biblioteca abrangente que permite aos desenvolvedores criar, modificar, converter e imprimir documentos PDF usando C# ou VB.NET.
 
-2. **Como lidar com arquivos PDF grandes com o Aspose.PDF?**
-   - Use técnicas de eficiência de memória, como processamento em blocos e aproveitamento de métodos assíncronos.
+**Como lidar com arquivos PDF grandes com o Aspose.PDF?**  
+Use técnicas de eficiência de memória, como processamento em blocos e aproveitamento de métodos assíncronos.
 
-3. **Posso usar o Aspose.PDF sem licença para fins comerciais?**
-   - Uma avaliação gratuita está disponível, mas para uso comercial, você precisará comprar ou obter uma licença temporária.
+**Posso usar o Aspose.PDF sem licença para fins comerciais?**  
+Uma avaliação gratuita está disponível, mas para uso comercial, você precisará comprar ou obter uma licença temporária.
 
-4. **É possível inserir várias páginas em branco ao concatenar PDFs?**
-   - Sim, especifique o caminho para um documento em branco de várias páginas ou ligue para `Concatenate` método sequencialmente com diferentes arquivos em branco.
+**É possível inserir várias páginas em branco ao concatenar PDFs?**  
+Sim, especifique o caminho para um documento em branco de várias páginas ou ligue para `Concatenate` método sequencialmente com diferentes arquivos em branco.
 
-5. **Quais são algumas alternativas ao Aspose.PDF para .NET?**
-   - Bibliotecas como iTextSharp e PdfSharp oferecem funcionalidades semelhantes, mas podem diferir em recursos e termos de licenciamento.
+**Quais são algumas alternativas ao Aspose.PDF para .NET?**  
+Bibliotecas como iTextSharp e PdfSharp oferecem funcionalidades semelhantes, mas podem diferir em recursos e termos de licenciamento.
 
 ## Recursos
 

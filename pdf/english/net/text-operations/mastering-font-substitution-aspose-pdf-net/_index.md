@@ -135,11 +135,11 @@ Experiment with more features offered by Aspose.PDF to enhance your PDF processi
 
 ## FAQ Section
 
-1. **How do I handle font substitutions in batch processing?**
-   - Use a loop to process multiple documents, applying the same event handler logic for each file.
+**How do I handle font substitutions in batch processing?**  
+Use a loop to process multiple documents, applying the same event handler logic for each file.
 
-2. **What should I do if the font substitution is not working as expected?**
-   - Ensure that Aspose.PDF is correctly installed and referenced in your project.
+**What should I do if the font substitution is not working as expected?**  
+Ensure that Aspose.PDF is correctly installed and referenced in your project.
 
 ## Resources
 - **Documentation:** [Aspose PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

@@ -163,20 +163,20 @@ using Aspose.Pdf;
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.PDF for .NET？**
-   - 您可以使用 .NET CLI、包管理器控制台或 NuGet 包管理器 UI 将 Aspose.PDF 添加到您的项目中。
+**如何安装 Aspose.PDF for .NET？**  
+您可以使用 .NET CLI、包管理器控制台或 NuGet 包管理器 UI 将 Aspose.PDF 添加到您的项目中。
 
-2. **我可以更改注释中的测量单位吗？**
-   - 是的，修改 `UnitLabel` 的财产 `Measure.NumberFormat` 对象来设置不同的单位，如英寸（`"in"`)、厘米（`"cm"`）， ETC。
+**我可以更改注释中的测量单位吗？**  
+是的，修改 `UnitLabel` 的财产 `Measure.NumberFormat` 对象来设置不同的单位，如英寸（`"in"`)、厘米（`"cm"`）， ETC。
 
-3. **如果我的文档无法正确加载怎么办？**
-   - 验证您的文件路径并确保 Aspose.PDF 已正确安装在您的项目中。
+**如果我的文档无法正确加载怎么办？**  
+验证您的文件路径并确保 Aspose.PDF 已正确安装在您的项目中。
 
-4. **如何自定义注释的线条样式？**
-   - 使用类似以下的属性 `StartingStyle` 和 `EndingStyle` 调整线条在其端点的显示方式。
+**如何自定义注释的线条样式？**  
+使用类似以下的属性 `StartingStyle` 和 `EndingStyle` 调整线条在其端点的显示方式。
 
-5. **有没有办法在保存 PDF 之前预览更改？**
-   - Aspose.PDF 没有内置预览功能，但您可以保存中间版本以用于测试目的。
+**有没有办法在保存 PDF 之前预览更改？**  
+Aspose.PDF 没有内置预览功能，但您可以保存中间版本以用于测试目的。
 
 ## 资源
 

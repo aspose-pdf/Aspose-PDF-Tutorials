@@ -106,16 +106,21 @@ Teraz wiesz, jak bez wysiłku konwertować pliki Markdown do PDF-ów za pomocą 
 **Następne kroki:** Poznaj inne funkcje Aspose.PDF i rozważ integrację go z innymi systemami w swoich projektach.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF?**
-   - Potężna biblioteka do edycji plików PDF, obsługująca różne formaty, w tym konwersję Markdown.
-2. **Czy mogę używać Aspose.PDF bez licencji?**
-   - Możesz wypróbować funkcje, korzystając z bezpłatnej wersji próbnej lub poprosić o tymczasową licencję.
-3. **Jak radzić sobie z dużymi plikami Markdown?**
-   - Upewnij się, że Twój system ma odpowiednie zasoby i zoptymalizuj kod, aby uzyskać lepszą wydajność.
-4. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.PDF?**
-   - Odwiedzać [Dokument PDF .NET firmy Aspose](https://reference.aspose.com/pdf/net/).
-5. **Co zrobić, jeśli podczas konwersji wystąpią błędy?**
-   - Sprawdź sekcję rozwiązywania problemów lub skonsultuj się z [Forum Aspose](https://forum.aspose.com/c/pdf/10) po pomoc.
+
+**Czym jest Aspose.PDF?**  
+Potężna biblioteka do edycji plików PDF, obsługująca różne formaty, w tym konwersję Markdown.
+
+**Czy mogę używać Aspose.PDF bez licencji?**  
+Możesz wypróbować funkcje, korzystając z bezpłatnej wersji próbnej lub poprosić o tymczasową licencję.
+
+**Jak radzić sobie z dużymi plikami Markdown?**  
+Upewnij się, że Twój system ma odpowiednie zasoby i zoptymalizuj kod, aby uzyskać lepszą wydajność.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.PDF?**  
+Odwiedzać [Dokument PDF .NET firmy Aspose](https://reference.aspose.com/pdf/net/).
+
+**Co zrobić, jeśli podczas konwersji wystąpią błędy?**  
+Sprawdź sekcję rozwiązywania problemów lub skonsultuj się z [Forum Aspose](https://forum.aspose.com/c/pdf/10) po pomoc.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose PDF .NET Referencja](https://reference.aspose.com/pdf/net/)

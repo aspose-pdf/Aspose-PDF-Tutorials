@@ -179,16 +179,20 @@ Essayez de mettre en œuvre ces techniques dans vos projets dès aujourd’hui e
 
 ## Section FAQ
 
-1. **Comment ajouter plusieurs images à une boîte flottante ?**
-   - Vous pouvez en ajouter plusieurs `Image` objets à la collection de paragraphes d'un `FloatingBox`.
-2. **Puis-je personnaliser les styles de police dans les fragments de texte ?**
-   - Oui, utilisez des méthodes comme `setFont()` et `setFontStyle()` sur le `TextState` objet.
-3. **Quelles sont les meilleures pratiques pour les performances d'Aspose.PDF .NET ?**
-   - Gérez soigneusement les ressources et envisagez un traitement asynchrone, le cas échéant.
-4. **Est-il possible de générer des PDF en masse avec Aspose.PDF ?**
-   - Oui, vous pouvez automatiser le processus de création à l’aide de boucles ou de processus par lots.
-5. **Comment résoudre les problèmes courants avec Aspose.PDF ?**
-   - Se référer à la [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) et une documentation à titre indicatif.
+**Comment ajouter plusieurs images à une boîte flottante ?**  
+Vous pouvez en ajouter plusieurs `Image` objets à la collection de paragraphes d'un `FloatingBox`.
+
+**Puis-je personnaliser les styles de police dans les fragments de texte ?**  
+Oui, utilisez des méthodes comme `setFont()` et `setFontStyle()` sur le `TextState` objet.
+
+**Quelles sont les meilleures pratiques pour les performances d'Aspose.PDF .NET ?**  
+Gérez soigneusement les ressources et envisagez un traitement asynchrone, le cas échéant.
+
+**Est-il possible de générer des PDF en masse avec Aspose.PDF ?**  
+Oui, vous pouvez automatiser le processus de création à l’aide de boucles ou de processus par lots.
+
+**Comment résoudre les problèmes courants avec Aspose.PDF ?**  
+Se référer à la [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) et une documentation à titre indicatif.
 
 ## Recommandations de mots clés
 - « Créer des PDF .NET »

@@ -118,16 +118,21 @@ Dans les prochaines étapes, explorez des fonctionnalités plus avancées d’As
 **Appel à l'action :** Mettez en œuvre ces stratégies dans vos projets et découvrez de première main la puissance d'Aspose.PDF .NET !
 
 ## Section FAQ
-1. **Comment gérer les fichiers PDF volumineux ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire et traitez les documents par morceaux si possible.
-2. **Aspose.PDF peut-il lire tous les types de champs de boutons ?**
-   - Oui, il prend en charge différents types de champs de boutons dans les formulaires PDF.
-3. **Existe-t-il un moyen de modifier les options des boutons dans un PDF ?**
-   - Absolument ! Consultez la documentation Aspose.PDF pour découvrir les méthodes de modification et de création de champs de formulaire.
-4. **Que faire si le nom de mon champ ne correspond pas exactement ?**
-   - Vérifiez bien les noms de vos champs dans le PDF ; même de petites différences peuvent entraîner des erreurs.
-5. **Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**
-   - Bien que ce guide se concentre sur .NET, Aspose.PDF est également disponible pour Java et d’autres plates-formes.
+
+**Comment gérer les fichiers PDF volumineux ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et traitez les documents par morceaux si possible.
+
+**Aspose.PDF peut-il lire tous les types de champs de boutons ?**  
+Oui, il prend en charge différents types de champs de boutons dans les formulaires PDF.
+
+**Existe-t-il un moyen de modifier les options des boutons dans un PDF ?**  
+Absolument ! Consultez la documentation Aspose.PDF pour découvrir les méthodes de modification et de création de champs de formulaire.
+
+**Que faire si le nom de mon champ ne correspond pas exactement ?**  
+Vérifiez bien les noms de vos champs dans le PDF ; même de petites différences peuvent entraîner des erreurs.
+
+**Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**  
+Bien que ce guide se concentre sur .NET, Aspose.PDF est également disponible pour Java et d’autres plates-formes.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

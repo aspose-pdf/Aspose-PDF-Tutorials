@@ -97,16 +97,22 @@ Houd bij het optimaliseren van PDF's rekening met het volgende om een soepele we
 In deze handleiding hebt u geleerd hoe u afbeeldingen in PDF's efficiënt kunt verkleinen met Aspose.PDF voor .NET. Door deze stappen te volgen, kunt u de bestandsgrootte aanzienlijk verkleinen zonder dat dit ten koste gaat van de kwaliteit, waardoor uw documenten sneller toegankelijk en te delen zijn.
 Ontdek vervolgens de geavanceerdere functies van de Aspose.PDF-bibliotheek om uw documentverwerkingsmogelijkheden verder te verbeteren.
 ## FAQ-sectie
-1. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, er is een tijdelijke licentie beschikbaar voor proefdoeleinden [hier](https://purchase.aspose.com/temporary-license/).
-2. **Heeft beeldcompressie invloed op de kwaliteit?**
-   - Het aanpassen van de `ImageQuality` Met de parameter kunt u een balans vinden tussen grootte en helderheid.
-3. **Is Aspose.PDF compatibel met .NET Core?**
-   - Ja, zowel .NET Framework als .NET Core versie 2.0 en hoger worden ondersteund.
-4. **Kan ik PDF's in batchmodus optimaliseren?**
-   - Absoluut! Gebruik lussen om meerdere bestanden binnen de logica van uw applicatie te verwerken.
-5. **Waar kan ik meer informatie vinden over Aspose.PDF?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en API-referenties.
+
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, er is een tijdelijke licentie beschikbaar voor proefdoeleinden [hier](https://purchase.aspose.com/temporary-license/).
+
+**Heeft beeldcompressie invloed op de kwaliteit?**  
+Het aanpassen van de `ImageQuality` Met de parameter kunt u een balans vinden tussen grootte en helderheid.
+
+**Is Aspose.PDF compatibel met .NET Core?**  
+Ja, zowel .NET Framework als .NET Core versie 2.0 en hoger worden ondersteund.
+
+**Kan ik PDF's in batchmodus optimaliseren?**  
+Absoluut! Gebruik lussen om meerdere bestanden binnen de logica van uw applicatie te verwerken.
+
+**Waar kan ik meer informatie vinden over Aspose.PDF?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen en API-referenties.
+
 ## Bronnen
 - **Documentatie**: Ontdek diepgaande details op [Aspose-documentatie](https://reference.aspose.com/pdf/net/).
 - **Download**: Download de nieuwste versie van [Uitgaven](https://releases.aspose.com/pdf/net/).

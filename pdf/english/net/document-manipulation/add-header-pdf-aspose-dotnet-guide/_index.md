@@ -154,20 +154,21 @@ You've learned how to create and add a header to a PDF document using Aspose.PDF
 Ready to try it out? Start by implementing the code snippets provided and see how they fit within your projects!
 
 ## FAQ Section
-1. **How do I install Aspose.PDF for .NET?**
-   - Use NuGet Package Manager, .NET CLI, or the Package Manager Console as shown in this guide.
 
-2. **Can I use Aspose.PDF without purchasing a license immediately?**
-   - Yes, start with a free trial or temporary license to evaluate its features.
+**How do I install Aspose.PDF for .NET?**  
+Use NuGet Package Manager, .NET CLI, or the Package Manager Console as shown in this guide.
 
-3. **What if my header elements overlap in the PDF?**
-   - Adjust dimensions and positioning using properties like `FixWidth` and `FixHeight`.
+**Can I use Aspose.PDF without purchasing a license immediately?**  
+Yes, start with a free trial or temporary license to evaluate its features.
 
-4. **How can I add dynamic data to headers?**
-   - Use variables within your code to insert dynamic content into text fragments or images.
+**What if my header elements overlap in the PDF?**  
+Adjust dimensions and positioning using properties like `FixWidth` and `FixHeight`.
 
-5. **Is it possible to remove a header after adding it?**
-   - Yes, set the page's Header property to null if you need to remove it later on.
+**How can I add dynamic data to headers?**  
+Use variables within your code to insert dynamic content into text fragments or images.
+
+**Is it possible to remove a header after adding it?**  
+Yes, set the page's Header property to null if you need to remove it later on.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

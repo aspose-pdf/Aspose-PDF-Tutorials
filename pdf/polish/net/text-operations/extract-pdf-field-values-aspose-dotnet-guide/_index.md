@@ -151,16 +151,20 @@ Gotowy do rozpoczęcia? Przejdź do [Dokumentacja Aspose](https://reference.aspo
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.PDF for .NET?**
-   - Aspose.PDF dla platformy .NET to zaawansowana biblioteka umożliwiająca tworzenie, modyfikowanie i wyodrębnianie danych z dokumentów PDF w aplikacjach C#.
-2. **Czy mogę wyodrębnić wartości z plików PDF chronionych hasłem?**
-   - Tak, ale najpierw musisz odblokować dokument, korzystając z funkcji odszyfrowywania Aspose.PDF.
-3. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Wykorzystaj przetwarzanie wsadowe i zapewnij właściwe zarządzanie pamięcią dzięki `Dispose()` połączenia.
-4. **Jakie typy pól formularza można wyodrębnić?**
-   - Wszystkie standardowe typy pól formularzy, w tym pola tekstowe, przyciski radiowe, pola wyboru i wiele innych.
-5. **Czy Aspose.PDF dla .NET nadaje się do użytku komercyjnego?**
-   - Oczywiście, ale upewnij się, że posiadasz odpowiednią licencję odpowiadającą Twoim potrzebom.
+**Do czego służy Aspose.PDF for .NET?**  
+Aspose.PDF dla platformy .NET to zaawansowana biblioteka umożliwiająca tworzenie, modyfikowanie i wyodrębnianie danych z dokumentów PDF w aplikacjach C#.
+
+**Czy mogę wyodrębnić wartości z plików PDF chronionych hasłem?**  
+Tak, ale najpierw musisz odblokować dokument, korzystając z funkcji odszyfrowywania Aspose.PDF.
+
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Wykorzystaj przetwarzanie wsadowe i zapewnij właściwe zarządzanie pamięcią dzięki `Dispose()` połączenia.
+
+**Jakie typy pól formularza można wyodrębnić?**  
+Wszystkie standardowe typy pól formularzy, w tym pola tekstowe, przyciski radiowe, pola wyboru i wiele innych.
+
+**Czy Aspose.PDF dla .NET nadaje się do użytku komercyjnego?**  
+Oczywiście, ale upewnij się, że posiadasz odpowiednią licencję odpowiadającą Twoim potrzebom.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/)

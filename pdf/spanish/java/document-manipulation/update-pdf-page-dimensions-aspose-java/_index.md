@@ -155,16 +155,25 @@ En este tutorial, aprendió a actualizar las dimensiones de página de un PDF co
 
 ## Sección de preguntas frecuentes
 
-1. **P:** ¿Cómo puedo asegurarme de que las actualizaciones de la página se guarden correctamente?
-   - **A:** Llama siempre `save()` Después de realizar cambios, especifique una ruta de salida válida.
-2. **P:** ¿Puedo cambiar el tamaño de todas las páginas a la vez?
-   - **A:** Sí, recorra las páginas del documento y aplique los cambios de tamaño a cada una.
-3. **P:** ¿Qué pasa si el cambio de tamaño de mi página no aparece en el archivo guardado?
-   - **A:** Verifique que su documento esté cargado correctamente y que las rutas guardadas sean accesibles.
-4. **P:** ¿Cómo puedo convertir de pulgadas a puntos con precisión?
-   - **A:** Utilice el factor de conversión: 1 pulgada = 72 puntos.
-5. **P:** ¿Existe un límite en la cantidad de páginas que se pueden redimensionar en una sola ejecución?
-   - **A:** No hay un límite específico, pero el rendimiento puede variar según los recursos del sistema y el tamaño del documento.
+****  
+¿Cómo puedo asegurarme de que las actualizaciones de la página se guarden correctamente?
+- **A:** Llama siempre `save()` Después de realizar cambios, especifique una ruta de salida válida.
+
+****  
+¿Puedo cambiar el tamaño de todas las páginas a la vez?
+- **A:** Sí, recorra las páginas del documento y aplique los cambios de tamaño a cada una.
+
+****  
+¿Qué pasa si el cambio de tamaño de mi página no aparece en el archivo guardado?
+- **A:** Verifique que su documento esté cargado correctamente y que las rutas guardadas sean accesibles.
+
+****  
+¿Cómo puedo convertir de pulgadas a puntos con precisión?
+- **A:** Utilice el factor de conversión: 1 pulgada = 72 puntos.
+
+****  
+¿Existe un límite en la cantidad de páginas que se pueden redimensionar en una sola ejecución?
+- **A:** No hay un límite específico, pero el rendimiento puede variar según los recursos del sistema y el tamaño del documento.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose PDF](https://reference.aspose.com/pdf/java/)

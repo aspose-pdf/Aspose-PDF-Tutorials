@@ -143,16 +143,20 @@ Siap untuk memulai? Terapkan solusi ini di aplikasi Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani berkas PDF besar selama konversi?**
-   - Memproses halaman secara individual dan mengoptimalkan penggunaan memori dengan membuang objek segera.
-2. **Bisakah saya mengonversi beberapa PDF sekaligus dengan Aspose.PDF?**
-   - Ya, ulangi melalui kumpulan file untuk melakukan konversi proses batch.
-3. **Bagaimana jika gambar PNG keluaran terlalu besar?**
-   - Kurangi pengaturan DPI atau kompres file gambar pasca-konversi untuk ukuran yang lebih kecil.
-4. **Apakah mungkin untuk memilih halaman secara dinamis daripada indeks tetap?**
-   - Tentu saja, lanjutkan `document.Pages` dan menerapkan kondisi untuk memilih halaman tertentu.
-5. **Bagaimana cara memecahkan masalah kesalahan akses berkas?**
-   - Periksa izin berkas dan pastikan jalur ditentukan dengan benar dalam kode Anda.
+**Bagaimana cara menangani berkas PDF besar selama konversi?**  
+Memproses halaman secara individual dan mengoptimalkan penggunaan memori dengan membuang objek segera.
+
+**Bisakah saya mengonversi beberapa PDF sekaligus dengan Aspose.PDF?**  
+Ya, ulangi melalui kumpulan file untuk melakukan konversi proses batch.
+
+**Bagaimana jika gambar PNG keluaran terlalu besar?**  
+Kurangi pengaturan DPI atau kompres file gambar pasca-konversi untuk ukuran yang lebih kecil.
+
+**Apakah mungkin untuk memilih halaman secara dinamis daripada indeks tetap?**  
+Tentu saja, lanjutkan `document.Pages` dan menerapkan kondisi untuk memilih halaman tertentu.
+
+**Bagaimana cara memecahkan masalah kesalahan akses berkas?**  
+Periksa izin berkas dan pastikan jalur ditentukan dengan benar dalam kode Anda.
 
 ## Sumber daya
 

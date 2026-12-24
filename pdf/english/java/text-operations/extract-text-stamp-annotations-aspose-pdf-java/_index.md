@@ -149,16 +149,21 @@ You now have the knowledge to extract text from stamp annotations in PDF documen
 Ready to get started? Dive into the [Aspose.PDF documentation](https://reference.aspose.com/pdf/java/) for more detailed insights!
 
 ## FAQ Section
-1. **What is a stamp annotation in a PDF?**
-   - A visual marker used to signify approval, review status, or document certification.
-2. **How do I handle multiple stamp annotations on a page?**
-   - Iterate over the `Annotations` collection and apply similar logic for each item you need to process.
-3. **Can I extract text from other annotation types using Aspose.PDF?**
-   - Yes, Aspose.PDF supports various annotation types; consult the documentation for specific methods.
-4. **What should I do if my license is expired or not yet applied?**
-   - Apply a temporary or purchased license to unlock full functionality and remove limitations.
-5. **Is it possible to integrate this functionality into an existing Java application?**
-   - Absolutely! Aspose.PDF's API is designed for seamless integration into existing workflows.
+
+**What is a stamp annotation in a PDF?**  
+A visual marker used to signify approval, review status, or document certification.
+
+**How do I handle multiple stamp annotations on a page?**  
+Iterate over the `Annotations` collection and apply similar logic for each item you need to process.
+
+**Can I extract text from other annotation types using Aspose.PDF?**  
+Yes, Aspose.PDF supports various annotation types; consult the documentation for specific methods.
+
+**What should I do if my license is expired or not yet applied?**  
+Apply a temporary or purchased license to unlock full functionality and remove limitations.
+
+**Is it possible to integrate this functionality into an existing Java application?**  
+Absolutely! Aspose.PDF's API is designed for seamless integration into existing workflows.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

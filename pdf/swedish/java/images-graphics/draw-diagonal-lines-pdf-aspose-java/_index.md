@@ -151,20 +151,21 @@ För att säkerställa smidig programprestanda när du genererar PDF-filer, öve
 Du har lärt dig hur du använder Aspose.PDF för Java för att skapa PDF-dokument med diagonala linjer som sträcker sig över hela sidan. Den här funktionen förbättrar dokumentets visuella attraktionskraft och funktionalitet. Utforska sedan mer avancerade funktioner i Aspose.PDF eller integrera den här funktionen i ett större projekt för att se dess fulla potential.
 
 ## FAQ-sektion
-1. **Kan jag använda den här koden för andra former?**
-   Ja, Aspose.PDF stöder olika ritobjekt som rektanglar, ellipser och polygoner.
 
-2. **Vad händer om mina rader inte sträcker sig över hela sidan?**
-   Dubbelkolla dina marginalinställningar och se till att dina `Graph` måtten matchar hela sidans storlek.
+**Kan jag använda den här koden för andra former?**  
+Ja, Aspose.PDF stöder olika ritobjekt som rektanglar, ellipser och polygoner.
 
-3. **Hur hanterar jag undantag i den här processen?**
-   Omge din kod med try-catch-block för att hantera potentiella fel på ett smidigt sätt.
+**Vad händer om mina rader inte sträcker sig över hela sidan?**  
+Dubbelkolla dina marginalinställningar och se till att dina `Graph` måtten matchar hela sidans storlek.
 
-4. **Kan Aspose.PDF rita kurvor eller bågar?**
-   Ja, det tillhandahåller klasser för att rita komplexa former bortom raka linjer.
+**Hur hanterar jag undantag i den här processen?**  
+Omge din kod med try-catch-block för att hantera potentiella fel på ett smidigt sätt.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.PDF?**
-   De [Aspose.PDF Java-dokument](https://reference.aspose.com/pdf/java/) erbjuder omfattande guider och kodexempel.
+**Kan Aspose.PDF rita kurvor eller bågar?**  
+Ja, det tillhandahåller klasser för att rita komplexa former bortom raka linjer.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.PDF?**  
+De [Aspose.PDF Java-dokument](https://reference.aspose.com/pdf/java/) erbjuder omfattande guider och kodexempel.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose.PDF Java-dokument](https://reference.aspose.com/pdf/java/).

@@ -124,20 +124,20 @@ Készen állsz a bonyolultabb PDF-manipulációkra? Érdemes lehet mélyebben be
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a kiolvasott oldalak jó minőségűek legyenek?**
-   - Az Aspose.PDF beépített beállításaival megőrizheti a kép- és szövegminőséget a kibontás során.
+**Hogyan biztosíthatom, hogy a kiolvasott oldalak jó minőségűek legyenek?**  
+Az Aspose.PDF beépített beállításaival megőrizheti a kép- és szövegminőséget a kibontás során.
 
-2. **Több oldalt is ki lehet emelni egyszerre?**
-   - Igen, a kódrészleten belüli cikluslogika módosításával.
+**Több oldalt is ki lehet emelni egyszerre?**  
+Igen, a kódrészleten belüli cikluslogika módosításával.
 
-3. **Van-e korlátozás a kicsomagolható PDF fájlok méretére?**
-   - Bár nincsenek szigorú korlátok, a teljesítmény nagyon nagy fájlok esetén változhat.
+**Van-e korlátozás a kicsomagolható PDF fájlok méretére?**  
+Bár nincsenek szigorú korlátok, a teljesítmény nagyon nagy fájlok esetén változhat.
 
-4. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Az Aspose.PDF visszafejtési módszereivel hozzáférhet a biztonságos oldalakhoz a kibontás előtt.
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Az Aspose.PDF visszafejtési módszereivel hozzáférhet a biztonságos oldalakhoz a kibontás előtt.
 
-5. **Mi van, ha az oldalszám meghaladja a dokumentum hosszát?**
-   - Hibakezelés implementálása az indexen kívüli kivételek szabályos elkapásához és kezeléséhez.
+**Mi van, ha az oldalszám meghaladja a dokumentum hosszát?**  
+Hibakezelés implementálása az indexen kívüli kivételek szabályos elkapásához és kezeléséhez.
 
 Ezen szempontok megértésével magabiztosan továbbfejlesztheti PDF-kezelési képességeit.
 

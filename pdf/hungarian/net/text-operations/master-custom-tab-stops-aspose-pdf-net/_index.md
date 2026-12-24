@@ -161,20 +161,20 @@ következő lépések magukban foglalhatják az Aspose.PDF egyéb funkcióinak f
 
 ## GYIK szekció
 
-1. **Mi az a tabulátor?**
-   - A tabulátorhely határozza meg a szöveg igazításának változását, lehetővé téve a dokumentumokon belüli rendezett elrendezést.
+**Mi az a tabulátor?**  
+A tabulátorhely határozza meg a szöveg igazításának változását, lehetővé téve a dokumentumokon belüli rendezett elrendezést.
 
-2. **Hogyan módosíthatom a tabulátorpozíció vezetőjének típusát?**
-   - Módosítsa a `LeaderType` a tulajdonod `TabStop` objektumot, hogy folytonos, szaggatott vagy pontozott mutatók között válasszon.
+**Hogyan módosíthatom a tabulátorpozíció vezetőjének típusát?**  
+Módosítsa a `LeaderType` a tulajdonod `TabStop` objektumot, hogy folytonos, szaggatott vagy pontozott mutatók között válasszon.
 
-3. **Használhatok egyéni tabulátorpozíciókat a meglévő PDF-ekben?**
-   - Igen, módosíthatja a meglévő PDF fájlokat az Aspose.PDF segítségével történő megnyitással és szükség szerint tabulátorpozíciók alkalmazásával.
+**Használhatok egyéni tabulátorpozíciókat a meglévő PDF-ekben?**  
+Igen, módosíthatja a meglévő PDF fájlokat az Aspose.PDF segítségével történő megnyitással és szükség szerint tabulátorpozíciók alkalmazásával.
 
-4. **Milyen előnyei vannak az Aspose.PDF .NET használatának?**
-   - Az Aspose.PDF robusztus funkciókat kínál PDF dokumentumok programozott létrehozásához, kezeléséhez és manipulálásához.
+**Milyen előnyei vannak az Aspose.PDF .NET használatának?**  
+Az Aspose.PDF robusztus funkciókat kínál PDF dokumentumok programozott létrehozásához, kezeléséhez és manipulálásához.
 
-5. **Hogyan oldhatom meg az egyéni tabulátorpozíciókkal kapcsolatos problémákat?**
-   - Ellenőrizd a kódodat a megfelelő igazítási típusok és mutatóbeállítások szempontjából; feltételes tabulátorok használata esetén ügyelj a szegmensek megfelelő hozzáadására.
+**Hogyan oldhatom meg az egyéni tabulátorpozíciókkal kapcsolatos problémákat?**  
+Ellenőrizd a kódodat a megfelelő igazítási típusok és mutatóbeállítások szempontjából; feltételes tabulátorok használata esetén ügyelj a szegmensek megfelelő hozzáadására.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)

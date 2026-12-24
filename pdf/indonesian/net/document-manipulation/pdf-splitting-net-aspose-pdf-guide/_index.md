@@ -121,16 +121,21 @@ Anda kini telah menguasai seni membagi PDF menggunakan Aspose.PDF di .NET! Denga
 Siap untuk meningkatkan keterampilan manajemen dokumen Anda ke tingkat berikutnya? Terapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Bisakah saya membagi PDF tanpa lisensi penuh?**
-   - Ya, menggunakan versi uji coba gratis, meskipun dengan beberapa batasan.
-2. **Bagaimana cara menangani kesalahan selama operasi aliran berkas?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dengan baik.
-3. **Bagaimana jika aplikasi saya mogok saat menangani file besar?**
-   - Optimalkan penggunaan memori dengan memproses dalam potongan atau meningkatkan ukuran buffer.
-4. **Apakah mungkin untuk membagi PDF menjadi halaman yang tidak berurutan?**
-   - Ya, menggunakan metode seperti `Extract` dengan nomor halaman tertentu.
-5. **Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain?**
-   - Memanfaatkan kompatibilitas API untuk terhubung dengan basis data dan layanan web.
+
+**Bisakah saya membagi PDF tanpa lisensi penuh?**  
+Ya, menggunakan versi uji coba gratis, meskipun dengan beberapa batasan.
+
+**Bagaimana cara menangani kesalahan selama operasi aliran berkas?**  
+Gunakan blok try-catch untuk mengelola pengecualian dengan baik.
+
+**Bagaimana jika aplikasi saya mogok saat menangani file besar?**  
+Optimalkan penggunaan memori dengan memproses dalam potongan atau meningkatkan ukuran buffer.
+
+**Apakah mungkin untuk membagi PDF menjadi halaman yang tidak berurutan?**  
+Ya, menggunakan metode seperti `Extract` dengan nomor halaman tertentu.
+
+**Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain?**  
+Memanfaatkan kompatibilitas API untuk terhubung dengan basis data dan layanan web.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

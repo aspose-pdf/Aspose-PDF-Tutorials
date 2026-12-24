@@ -122,16 +122,21 @@ I den här handledningen har vi utforskat hur man konverterar RGB PDF-filer till
 Redo att testa det? Implementera den här lösningen i ditt nästa projekt och se skillnaden!
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Det är ett bibliotek som underlättar avancerade PDF-manipulationer, inklusive konverteringar och redigering.
-2. **Hur kommer jag igång med Aspose.PDF?**
-   - Installera via NuGet Package Manager eller med .NET CLI som visas ovan.
-3. **Kan jag använda den här funktionen i batchbearbetning?**
-   - Ja, du kan loopa igenom flera filer och använda samma konverteringsstrategi.
-4. **Kostar det något att använda Aspose.PDF?**
-   - En gratis provperiod är tillgänglig; det är dock nödvändigt att köpa en licens för längre användning utöver provperioden.
-5. **Vilka är systemkraven?**
-   - Alla miljöer som stöder .NET Framework eller .NET Core kan använda Aspose.PDF.
+
+**Vad är Aspose.PDF för .NET?**  
+Det är ett bibliotek som underlättar avancerade PDF-manipulationer, inklusive konverteringar och redigering.
+
+**Hur kommer jag igång med Aspose.PDF?**  
+Installera via NuGet Package Manager eller med .NET CLI som visas ovan.
+
+**Kan jag använda den här funktionen i batchbearbetning?**  
+Ja, du kan loopa igenom flera filer och använda samma konverteringsstrategi.
+
+**Kostar det något att använda Aspose.PDF?**  
+En gratis provperiod är tillgänglig; det är dock nödvändigt att köpa en licens för längre användning utöver provperioden.
+
+**Vilka är systemkraven?**  
+Alla miljöer som stöder .NET Framework eller .NET Core kan använda Aspose.PDF.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

@@ -139,16 +139,21 @@ You've now learned how to enhance your PDF documents with dynamic headers using 
 For further exploration, consider experimenting with different header elements or integrating these techniques into larger applications. If you have questions or need assistance, feel free to reach out through [Aspose's support forum](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ Section
-1. **How do I add more rows to the table in the header?**
-   - Simply use `tab1.Rows.Add()` and configure each row as needed.
-2. **Can I change the font size of text in the header?**
-   - Yes, modify the `Font` property under `DefaultCellTextState`.
-3. **What if my image doesn't display correctly?**
-   - Ensure the path is correct and check that the file format is supported by Aspose.PDF.
-4. **How do I handle multiple columns in a header table?**
-   - Define appropriate column widths using `tab1.ColumnWidths` and manage cell spans with `ColSpan`.
-5. **Can this method be applied to existing PDF documents?**
-   - Yes, you can load an existing document using `Aspose.Pdf.Document()` and modify its headers.
+
+**How do I add more rows to the table in the header?**  
+Simply use `tab1.Rows.Add()` and configure each row as needed.
+
+**Can I change the font size of text in the header?**  
+Yes, modify the `Font` property under `DefaultCellTextState`.
+
+**What if my image doesn't display correctly?**  
+Ensure the path is correct and check that the file format is supported by Aspose.PDF.
+
+**How do I handle multiple columns in a header table?**  
+Define appropriate column widths using `tab1.ColumnWidths` and manage cell spans with `ColSpan`.
+
+**Can this method be applied to existing PDF documents?**  
+Yes, you can load an existing document using `Aspose.Pdf.Document()` and modify its headers.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

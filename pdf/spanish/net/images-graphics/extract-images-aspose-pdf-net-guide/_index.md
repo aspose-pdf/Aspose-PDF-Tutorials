@@ -146,16 +146,20 @@ Te animamos a que pruebes estas soluciones y explores todo el potencial de Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Considere procesar una página a la vez y administrar el uso de la memoria desechando objetos después de su uso.
-2. **¿Puedo extraer imágenes de archivos PDF protegidos con contraseña?**
-   - Sí, Aspose.PDF admite la apertura de documentos cifrados con los permisos adecuados.
-3. **¿Cuáles son algunos problemas comunes durante la extracción de imágenes?**
-   - Las rutas de archivos incorrectas o las dependencias faltantes pueden provocar errores; asegúrese de que se cumplan todos los requisitos previos.
-4. **¿Cómo guardo las imágenes extraídas en el disco?**
-   - Utilice el `image.Save()` método después de la extracción, especificando una ruta y formato válidos.
-5. **¿Aspose.PDF se puede utilizar de forma gratuita para aplicaciones comerciales?**
-   - Hay una versión de prueba disponible, pero necesitará una licencia para uso comercial o a largo plazo.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Considere procesar una página a la vez y administrar el uso de la memoria desechando objetos después de su uso.
+
+**¿Puedo extraer imágenes de archivos PDF protegidos con contraseña?**  
+Sí, Aspose.PDF admite la apertura de documentos cifrados con los permisos adecuados.
+
+**¿Cuáles son algunos problemas comunes durante la extracción de imágenes?**  
+Las rutas de archivos incorrectas o las dependencias faltantes pueden provocar errores; asegúrese de que se cumplan todos los requisitos previos.
+
+**¿Cómo guardo las imágenes extraídas en el disco?**  
+Utilice el `image.Save()` método después de la extracción, especificando una ruta y formato válidos.
+
+**¿Aspose.PDF se puede utilizar de forma gratuita para aplicaciones comerciales?**  
+Hay una versión de prueba disponible, pero necesitará una licencia para uso comercial o a largo plazo.
 
 ## Recursos
 - [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -150,20 +150,20 @@ Les prochaines étapes pourraient inclure l’exploration d’autres fonctionnal
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF ?**
-   - Une bibliothèque pour créer et manipuler des fichiers PDF dans des applications .NET.
-   
-2. **Comment obtenir une licence pour toutes les fonctionnalités ?**
-   - Visitez la page d'achat sur le site Web d'Aspose pour explorer les options de licence.
+**Qu'est-ce qu'Aspose.PDF ?**  
+Une bibliothèque pour créer et manipuler des fichiers PDF dans des applications .NET.
 
-3. **Puis-je redimensionner le contenu de toutes les pages à la fois ?**
-   - Oui, en ajustant le tableau de pages transmis à `ResizeContents`.
+**Comment obtenir une licence pour toutes les fonctionnalités ?**  
+Visitez la page d'achat sur le site Web d'Aspose pour explorer les options de licence.
 
-4. **Que se passe-t-il si le redimensionnement entraîne un chevauchement de contenu ?**
-   - Assurez-vous que vos marges ne dépassent pas 100 % lorsqu'elles sont combinées pour la largeur et la hauteur.
+**Puis-je redimensionner le contenu de toutes les pages à la fois ?**  
+Oui, en ajustant le tableau de pages transmis à `ResizeContents`.
 
-5. **Aspose.PDF est-il compatible avec .NET Core ?**
-   - Oui, il est entièrement compatible avec .NET Core et les versions ultérieures.
+**Que se passe-t-il si le redimensionnement entraîne un chevauchement de contenu ?**  
+Assurez-vous que vos marges ne dépassent pas 100 % lorsqu'elles sont combinées pour la largeur et la hauteur.
+
+**Aspose.PDF est-il compatible avec .NET Core ?**  
+Oui, il est entièrement compatible avec .NET Core et les versions ultérieures.
 
 ## Ressources
 

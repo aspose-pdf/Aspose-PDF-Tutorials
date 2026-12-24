@@ -143,20 +143,21 @@ Sikeresen megtanultad, hogyan vághatsz ki egy PDF-oldal egy részét, és hogya
 **Cselekvésre ösztönzés:** Próbálja ki ezeket a technikákat a projektjeiben a dokumentumkezelési folyamatok egyszerűsítése érdekében!
 
 ## GYIK szekció
-1. **Milyen előnyei vannak az Aspose.PDF .NET használatának?**
-   - Robusztus PDF-manipulációs képességeket biztosít, beleértve a konvertálást, szerkesztést és renderelést.
 
-2. **Hogyan kezelhetek nagyobb dokumentumokat hatékonyan az Aspose.PDF segítségével?**
-   - A memóriahasználat hatékony kezelése érdekében érdemes lehet darabokban vagy kötegekben feldolgozni.
+**Milyen előnyei vannak az Aspose.PDF .NET használatának?**  
+Robusztus PDF-manipulációs képességeket biztosít, beleértve a konvertálást, szerkesztést és renderelést.
 
-3. **Be tudom állítani a PDF-ből generált képek felbontását?**
-   - Igen, használd a `Resolution` osztály a kívánt képminőségi beállítások megadásához.
+**Hogyan kezelhetek nagyobb dokumentumokat hatékonyan az Aspose.PDF segítségével?**  
+A memóriahasználat hatékony kezelése érdekében érdemes lehet darabokban vagy kötegekben feldolgozni.
 
-4. **Mi a legjobb gyakorlat a licencek Aspose.PDF segítségével történő kezelésére?**
-   - Állítsa be és érvényesítse a licencét az alkalmazás végrehajtási útvonalának elején.
+**Be tudom állítani a PDF-ből generált képek felbontását?**  
+Igen, használd a `Resolution` osztály a kívánt képminőségi beállítások megadásához.
 
-5. **Hogyan oldhatom meg a PDF-ek képpé konvertálásával kapcsolatos problémákat?**
-   - Ellenőrizd a hibanaplókat, gondoskodj a fájlelérési utak helyességéről, és ellenőrizd, hogy minden erőforrás megfelelően van-e kezelve (pl. streamek lezárva).
+**Mi a legjobb gyakorlat a licencek Aspose.PDF segítségével történő kezelésére?**  
+Állítsa be és érvényesítse a licencét az alkalmazás végrehajtási útvonalának elején.
+
+**Hogyan oldhatom meg a PDF-ek képpé konvertálásával kapcsolatos problémákat?**  
+Ellenőrizd a hibanaplókat, gondoskodj a fájlelérési utak helyességéről, és ellenőrizd, hogy minden erőforrás megfelelően van-e kezelve (pl. streamek lezárva).
 
 ## Erőforrás
 További információkért és támogatásért:

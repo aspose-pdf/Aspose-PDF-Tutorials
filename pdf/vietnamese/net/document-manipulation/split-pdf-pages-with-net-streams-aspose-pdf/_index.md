@@ -125,20 +125,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tách các t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi như thế nào trong quá trình tách PDF?**
-   - Đảm bảo tất cả các luồng được quản lý đúng cách và sử dụng các khối try-catch xung quanh các hoạt động quan trọng.
+**Tôi phải xử lý lỗi như thế nào trong quá trình tách PDF?**  
+Đảm bảo tất cả các luồng được quản lý đúng cách và sử dụng các khối try-catch xung quanh các hoạt động quan trọng.
 
-2. **Tôi có thể chia một tệp PDF thành nhiều tệp bắt đầu từ các trang khác nhau không?**
-   - Có, bằng cách sử dụng PdfFileEditor `SplitToPages` phương pháp với phạm vi trang cụ thể.
+**Tôi có thể chia một tệp PDF thành nhiều tệp bắt đầu từ các trang khác nhau không?**  
+Có, bằng cách sử dụng PdfFileEditor `SplitToPages` phương pháp với phạm vi trang cụ thể.
 
-3. **Tôi có thể xử lý tối đa bao nhiêu trang trong một thao tác?**
-   - Aspose.PDF cho .NET quản lý hiệu quả các tài liệu lớn; tuy nhiên, theo dõi mức sử dụng bộ nhớ đối với các tệp cực lớn.
+**Tôi có thể xử lý tối đa bao nhiêu trang trong một thao tác?**  
+Aspose.PDF cho .NET quản lý hiệu quả các tài liệu lớn; tuy nhiên, theo dõi mức sử dụng bộ nhớ đối với các tệp cực lớn.
 
-4. **Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**
-   - Truy cập trang web Aspose và yêu cầu giấy phép tạm thời thông qua cổng mua hàng của họ.
+**Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**  
+Truy cập trang web Aspose và yêu cầu giấy phép tạm thời thông qua cổng mua hàng của họ.
 
-5. **Tôi có thể tìm thêm ví dụ và tài liệu về thao tác PDF ở đâu?**
-   - Tài liệu chính thức của Aspose.PDF cung cấp hướng dẫn toàn diện và mẫu mã: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)
+**Tôi có thể tìm thêm ví dụ và tài liệu về thao tác PDF ở đâu?**  
+Tài liệu chính thức của Aspose.PDF cung cấp hướng dẫn toàn diện và mẫu mã: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)
 
 ## Tài nguyên
 

@@ -195,20 +195,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET Text in P
 
 ## FAQ-Bereich
 
-1. **Wie kann ich den Schriftstil ändern?**
-   - Verwenden `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` um einen neuen Schriftstil festzulegen.
+**Wie kann ich den Schriftstil ändern?**  
+Verwenden `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` um einen neuen Schriftstil festzulegen.
 
-2. **Was ist, wenn mein Text nicht richtig wiedergegeben wird?**
-   - Stellen Sie sicher, dass alle erforderlichen Schriftarten installiert sind und Ihre Anwendung darauf zugreifen kann.
+**Was ist, wenn mein Text nicht richtig wiedergegeben wird?**  
+Stellen Sie sicher, dass alle erforderlichen Schriftarten installiert sind und Ihre Anwendung darauf zugreifen kann.
 
-3. **Kann ich Aspose.PDF für die Stapelverarbeitung verwenden?**
-   - Ja, gestalten Sie Ihre Lösung so, dass mehrere Dokumente mithilfe von Schleifen oder paralleler Verarbeitung effizient verarbeitet werden können.
+**Kann ich Aspose.PDF für die Stapelverarbeitung verwenden?**  
+Ja, gestalten Sie Ihre Lösung so, dass mehrere Dokumente mithilfe von Schleifen oder paralleler Verarbeitung effizient verarbeitet werden können.
 
-4. **Gibt es Unterstützung für verschiedene PDF-Versionen?**
-   - Aspose.PDF unterstützt verschiedene PDF-Standards. Stellen Sie die Kompatibilität sicher, indem Sie bei Bedarf während der Dokumenterstellung die gewünschte Version angeben.
+**Gibt es Unterstützung für verschiedene PDF-Versionen?**  
+Aspose.PDF unterstützt verschiedene PDF-Standards. Stellen Sie die Kompatibilität sicher, indem Sie bei Bedarf während der Dokumenterstellung die gewünschte Version angeben.
 
-5. **Wie erhalte ich eine vorläufige Lizenz?**
-   - Besuchen [Seite zur temporären Lizenz von Aspose](https://purchase.aspose.com/temporary-license/) um eine zu beantragen und die Testbeschränkungen aufzuheben.
+**Wie erhalte ich eine vorläufige Lizenz?**  
+Besuchen [Seite zur temporären Lizenz von Aspose](https://purchase.aspose.com/temporary-license/) um eine zu beantragen und die Testbeschränkungen aufzuheben.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie die umfassende API-Dokumentation unter [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/).

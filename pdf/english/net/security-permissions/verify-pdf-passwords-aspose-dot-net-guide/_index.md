@@ -140,20 +140,20 @@ Ready to put this into action? Try implementing the solution in your projects to
 
 ## FAQ Section
 
-1. **How do I install Aspose.PDF for .NET?**
-   - You can install it via NuGet using `dotnet add package Aspose.PDF` or through the Package Manager with `Install-Package Aspose.PDF`.
+**How do I install Aspose.PDF for .NET?**  
+You can install it via NuGet using `dotnet add package Aspose.PDF` or through the Package Manager with `Install-Package Aspose.PDF`.
 
-2. **What if my PDF is not password protected?**
-   - The code will simply indicate that no password protection exists, and you can proceed without needing to verify passwords.
+**What if my PDF is not password protected?**  
+The code will simply indicate that no password protection exists, and you can proceed without needing to verify passwords.
 
-3. **Can I use this for batch processing multiple files?**
-   - Yes, modify the script to iterate over a directory of files and apply the same verification logic.
+**Can I use this for batch processing multiple files?**  
+Yes, modify the script to iterate over a directory of files and apply the same verification logic.
 
-4. **What happens if an incorrect password is entered?**
-   - An `InvalidPasswordException` will be caught, allowing you to handle it gracefully in your application.
+**What happens if an incorrect password is entered?**  
+An `InvalidPasswordException` will be caught, allowing you to handle it gracefully in your application.
 
-5. **Where can I find more resources on Aspose.PDF for .NET?**
-   - Visit the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) and explore additional features.
+**Where can I find more resources on Aspose.PDF for .NET?**  
+Visit the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) and explore additional features.
 
 ## Resources
 - **Documentation**: [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

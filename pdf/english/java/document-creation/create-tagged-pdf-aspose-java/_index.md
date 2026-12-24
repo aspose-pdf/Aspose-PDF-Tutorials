@@ -174,16 +174,21 @@ Creating and configuring tagged PDFs using Aspose.PDF for Java enhances the acce
 Next steps include experimenting with more advanced features of Aspose.PDF or integrating it into larger projects. Explore additional resources and forums to deepen your understanding.
 
 ## FAQ Section
-1. **What is a tagged PDF?**
-   - A tagged PDF includes structured information that aids in accessibility for screen readers.
-2. **How do I obtain a temporary Aspose.PDF license?**
-   - Visit [Aspose’s purchase page](https://purchase.aspose.com/temporary-license/) to apply for a temporary license.
-3. **Can I use Aspose.PDF with other programming languages?**
-   - Yes, Aspose.PDF is available for .NET and C++. Check out their documentation for more details.
-4. **What are the benefits of using Aspose.PDF?**
-   - It provides robust PDF manipulation capabilities with a focus on accessibility and ease of use.
-5. **How do I troubleshoot issues with Aspose.PDF in Java?**
-   - Utilize the [Aspose Forum](https://forum.aspose.com/c/pdf/10) for support and troubleshooting tips.
+
+**What is a tagged PDF?**  
+A tagged PDF includes structured information that aids in accessibility for screen readers.
+
+**How do I obtain a temporary Aspose.PDF license?**  
+Visit [Aspose’s purchase page](https://purchase.aspose.com/temporary-license/) to apply for a temporary license.
+
+**Can I use Aspose.PDF with other programming languages?**  
+Yes, Aspose.PDF is available for .NET and C++. Check out their documentation for more details.
+
+**What are the benefits of using Aspose.PDF?**  
+It provides robust PDF manipulation capabilities with a focus on accessibility and ease of use.
+
+**How do I troubleshoot issues with Aspose.PDF in Java?**  
+Utilize the [Aspose Forum](https://forum.aspose.com/c/pdf/10) for support and troubleshooting tips.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose PDF Documentation](https://reference.aspose.com/pdf/java/)

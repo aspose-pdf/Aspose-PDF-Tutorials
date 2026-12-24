@@ -153,16 +153,21 @@ In diesem Tutorial haben wir untersucht, wie Aspose.PDF für .NET Ihr PDF-Portfo
 Bereit, dieses Wissen in die Praxis umzusetzen? Probieren Sie es noch heute aus!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.PDF für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
-2. **Wie entferne ich bestimmte Dateien aus einem PDF-Portfolio, anstatt alle?**
-   - Nutzen Sie die `Delete(String name)` Methode für das Sammlungsobjekt mit dem Dateinamen als Argument.
-3. **Kann Aspose.PDF für .NET große PDF-Portfolios effizient verarbeiten?**
-   - Ja, es ist optimiert, um auch umfangreiche Sammlungen effektiv zu verwalten.
-4. **Welche Alternativen zu Aspose.PDF gibt es für die Verwaltung von PDFs in .NET-Anwendungen?**
-   - Bibliotheken wie iTextSharp und PdfSharp bieten ähnliche Funktionen, jedoch mit unterschiedlichen Funktionsumfängen.
-5. **Wie behebe ich Probleme bei der Verwendung von Aspose.PDF in meiner Anwendung?**
-   - Überprüfen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) um Unterstützung zu erhalten oder die ausführliche Dokumentation auf der Site zu Rate zu ziehen.
+
+**Wofür wird Aspose.PDF für .NET verwendet?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
+
+**Wie entferne ich bestimmte Dateien aus einem PDF-Portfolio, anstatt alle?**  
+Nutzen Sie die `Delete(String name)` Methode für das Sammlungsobjekt mit dem Dateinamen als Argument.
+
+**Kann Aspose.PDF für .NET große PDF-Portfolios effizient verarbeiten?**  
+Ja, es ist optimiert, um auch umfangreiche Sammlungen effektiv zu verwalten.
+
+**Welche Alternativen zu Aspose.PDF gibt es für die Verwaltung von PDFs in .NET-Anwendungen?**  
+Bibliotheken wie iTextSharp und PdfSharp bieten ähnliche Funktionen, jedoch mit unterschiedlichen Funktionsumfängen.
+
+**Wie behebe ich Probleme bei der Verwendung von Aspose.PDF in meiner Anwendung?**  
+Überprüfen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) um Unterstützung zu erhalten oder die ausführliche Dokumentation auf der Site zu Rate zu ziehen.
 
 ## Ressourcen
 - **Dokumentation:** Umfassende Anleitungen und API-Referenzen finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/).

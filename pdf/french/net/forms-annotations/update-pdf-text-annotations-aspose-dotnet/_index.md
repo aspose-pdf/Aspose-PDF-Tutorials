@@ -154,16 +154,20 @@ Prêt à mettre ces connaissances en pratique ? Essayez d'appliquer ces solutio
 
 ## Section FAQ
 
-1. **Comment mettre à jour plusieurs annotations à la fois ?**
-   - Boucle à travers le `Annotations` collecte et appliquer les modifications selon les besoins.
-2. **Puis-je modifier les propriétés d’annotation autres que la taille et la couleur de la police ?**
-   - Oui, Aspose.PDF prend en charge diverses propriétés telles que le style de bordure, l'opacité, etc.
-3. **Que faire s’il n’y a pas d’annotations sur une page ?**
-   - Implémentez des contrôles pour gérer ces cas avec élégance.
-4. **Comment assurer la compatibilité avec différentes versions PDF ?**
-   - Aspose.PDF est conçu pour différentes normes PDF ; cependant, des tests sont recommandés.
-5. **Est-il possible d’automatiser ce processus pour des lots de documents volumineux ?**
-   - Absolument ! Utilisez des boucles et des techniques de traitement par lots pour gérer efficacement plusieurs fichiers.
+**Comment mettre à jour plusieurs annotations à la fois ?**  
+Boucle à travers le `Annotations` collecte et appliquer les modifications selon les besoins.
+
+**Puis-je modifier les propriétés d’annotation autres que la taille et la couleur de la police ?**  
+Oui, Aspose.PDF prend en charge diverses propriétés telles que le style de bordure, l'opacité, etc.
+
+**Que faire s’il n’y a pas d’annotations sur une page ?**  
+Implémentez des contrôles pour gérer ces cas avec élégance.
+
+**Comment assurer la compatibilité avec différentes versions PDF ?**  
+Aspose.PDF est conçu pour différentes normes PDF ; cependant, des tests sont recommandés.
+
+**Est-il possible d’automatiser ce processus pour des lots de documents volumineux ?**  
+Absolument ! Utilisez des boucles et des techniques de traitement par lots pour gérer efficacement plusieurs fichiers.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

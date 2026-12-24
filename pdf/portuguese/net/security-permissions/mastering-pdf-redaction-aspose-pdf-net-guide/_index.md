@@ -160,16 +160,21 @@ Neste guia, você aprendeu a redigir páginas de PDF com eficiência usando o As
 Os próximos passos podem incluir a automatização de processos de redação em sistemas maiores ou a integração de recursos de manipulação de PDF em aplicativos da web.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF .NET?**
-   - Uma biblioteca poderosa para manipular documentos PDF em aplicativos .NET, oferecendo recursos abrangentes, incluindo redação.
-2. **Como obtenho uma licença temporária para o Aspose.PDF?**
-   - Visita [Site da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária gratuita para fins de avaliação.
-3. **Posso usar o Aspose.PDF com outras linguagens de programação?**
-   - Sim, o Aspose oferece bibliotecas PDF para várias linguagens, incluindo Java, C++ e mais.
-4. **Quais são alguns problemas comuns ao redigir PDFs?**
-   - Problemas comuns incluem posicionamento incorreto de anotações ou incompatibilidade de cores. Sempre verifique as coordenadas e as configurações visuais.
-5. **Como otimizo o desempenho ao processar arquivos PDF grandes?**
-   - Implemente práticas eficientes de gerenciamento de memória e considere dividir documentos em seções menores para processamento paralelo.
+
+**O que é Aspose.PDF .NET?**  
+Uma biblioteca poderosa para manipular documentos PDF em aplicativos .NET, oferecendo recursos abrangentes, incluindo redação.
+
+**Como obtenho uma licença temporária para o Aspose.PDF?**  
+Visita [Site da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária gratuita para fins de avaliação.
+
+**Posso usar o Aspose.PDF com outras linguagens de programação?**  
+Sim, o Aspose oferece bibliotecas PDF para várias linguagens, incluindo Java, C++ e mais.
+
+**Quais são alguns problemas comuns ao redigir PDFs?**  
+Problemas comuns incluem posicionamento incorreto de anotações ou incompatibilidade de cores. Sempre verifique as coordenadas e as configurações visuais.
+
+**Como otimizo o desempenho ao processar arquivos PDF grandes?**  
+Implemente práticas eficientes de gerenciamento de memória e considere dividir documentos em seções menores para processamento paralelo.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

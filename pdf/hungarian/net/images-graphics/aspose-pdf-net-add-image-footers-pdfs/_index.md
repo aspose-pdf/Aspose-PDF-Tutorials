@@ -139,20 +139,20 @@ Készen állsz PDF-jeid fejlesztésére? Próbáld ki még ma!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, manipuláljanak és konvertáljanak PDF dokumentumokat C#-ban.
+**Mi az Aspose.PDF .NET-hez?**  
+Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, manipuláljanak és konvertáljanak PDF dokumentumokat C#-ban.
 
-2. **Használhatom ezt a megoldást más képformátumokkal?**
-   Igen, az Aspose.PDF számos képformátumot támogat, beleértve a JPEG, PNG, BMP és GIF formátumokat.
+**Használhatom ezt a megoldást más képformátumokkal?**  
+Igen, az Aspose.PDF számos képformátumot támogat, beleértve a JPEG, PNG, BMP és GIF formátumokat.
 
-3. **Hogyan kezeljem a nagy PDF fájlokat?**
-   Dolgozd fel a dokumentumot darabokban, vagy használj memóriahatékony módszereket a nagy fájlok kezelésére anélkül, hogy túlterhelnéd a rendszer erőforrásait.
+**Hogyan kezeljem a nagy PDF fájlokat?**  
+Dolgozd fel a dokumentumot darabokban, vagy használj memóriahatékony módszereket a nagy fájlok kezelésére anélkül, hogy túlterhelnéd a rendszer erőforrásait.
 
-4. **Lehetséges csak bizonyos oldalakhoz lábléceket hozzáadni?**
-   Igen, megadhat adott oldalszámokat a lábléc hozzáadásakor további paraméterek használatával.
+**Lehetséges csak bizonyos oldalakhoz lábléceket hozzáadni?**  
+Igen, megadhat adott oldalszámokat a lábléc hozzáadásakor további paraméterek használatával.
 
-5. **Hol találok további dokumentációt az Aspose.PDF for .NET fájlról?**
-   Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további dokumentációt az Aspose.PDF for .NET fájlról?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

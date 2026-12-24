@@ -176,11 +176,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm chú th
 Sẵn sàng thử chưa? Hãy triển khai các bước này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF for .NET được sử dụng để làm gì?** Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tệp PDF theo chương trình.
-2. **Tôi có thể chú thích tất cả các trang của tài liệu PDF cùng một lúc không?** Có, bạn có thể lặp lại `pdfDocument.Pages` để thêm chú thích vào nhiều trang.
-3. **Làm thế nào để xóa chú thích khỏi tệp PDF?** Truy cập chú thích cụ thể thông qua chỉ mục của nó và sử dụng `Annotations.Delete(index)` phương pháp.
-4. **Có bất kỳ hạn chế nào về kiểu văn bản với FreeTextAnnotations không?** Bạn có thể tùy chỉnh phông chữ, kích thước và màu sắc nhưng phải tuân thủ các định dạng được Aspose.PDF hỗ trợ.
-5. **Tôi phải làm sao nếu gặp lỗi khi lưu tài liệu?** Đảm bảo tất cả đường dẫn đều chính xác và bạn có quyền ghi vào thư mục đầu ra.
+
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để tạo, chỉnh sửa và thao tác các tệp PDF theo chương trình.
+
+**Tôi có thể chú thích tất cả các trang của tài liệu PDF cùng một lúc không?**  
+Có, bạn có thể lặp lại `pdfDocument.Pages` để thêm chú thích vào nhiều trang.
+
+**Làm thế nào để xóa chú thích khỏi tệp PDF?**  
+Truy cập chú thích cụ thể thông qua chỉ mục của nó và sử dụng `Annotations.Delete(index)` phương pháp.
+
+**Có bất kỳ hạn chế nào về kiểu văn bản với FreeTextAnnotations không?**  
+Bạn có thể tùy chỉnh phông chữ, kích thước và màu sắc nhưng phải tuân thủ các định dạng được Aspose.PDF hỗ trợ.
+
+**Tôi phải làm sao nếu gặp lỗi khi lưu tài liệu?**  
+Đảm bảo tất cả đường dẫn đều chính xác và bạn có quyền ghi vào thư mục đầu ra.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

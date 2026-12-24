@@ -175,9 +175,12 @@ Az útmutató követésével megtanulta, hogyan írhat digitálisan alá PDF-fá
 Készen állsz arra, hogy PDF-kezelési képességeidet a következő szintre emeld? Próbáld ki ezeket a megoldásokat még ma!
 
 ## GYIK szekció
-1. **Mi az a .pfx fájl, és miért van rá szükségem a digitális aláírásokhoz?**
-   - A .pfx fájl egy privát kulcsot tartalmaz, amely a dokumentumok aláírásához használt digitális tanúsítványok létrehozásához szükséges.
-2. **Használhatom az Aspose.PDF-et több PDF egyidejű aláírására?**
-   - Igen, több PDF-fájlon keresztül is végigmehet, az aláírási folyamatot iteratívan, kötegelt feldolgozási technikákkal alkalmazva.
-3. **Hogyan kezelhetem a különböző típusú hozzáférési engedélyeket az aláírás-ellenőrzés során?**
-   - Használat `DocMDPAccessPermissions` különböző jogosultsági szintek megadására és ellenőrzésére az aláírt dokumentumok ellenőrzésekor.
+
+**Mi az a .pfx fájl, és miért van rá szükségem a digitális aláírásokhoz?**  
+A .pfx fájl egy privát kulcsot tartalmaz, amely a dokumentumok aláírásához használt digitális tanúsítványok létrehozásához szükséges.
+
+**Használhatom az Aspose.PDF-et több PDF egyidejű aláírására?**  
+Igen, több PDF-fájlon keresztül is végigmehet, az aláírási folyamatot iteratívan, kötegelt feldolgozási technikákkal alkalmazva.
+
+**Hogyan kezelhetem a különböző típusú hozzáférési engedélyeket az aláírás-ellenőrzés során?**  
+Használat `DocMDPAccessPermissions` különböző jogosultsági szintek megadására és ellenőrzésére az aláírt dokumentumok ellenőrzésekor.

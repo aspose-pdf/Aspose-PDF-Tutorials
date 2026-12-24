@@ -118,16 +118,21 @@ W kolejnym kroku zapoznaj się z bardziej zaawansowanymi funkcjami Aspose.PDF lu
 **Wezwanie do działania:** Wdróż te strategie w swoich projektach i przekonaj się na własnej skórze o możliwościach Aspose.PDF .NET!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z dużymi plikami PDF?**
-   - Stosuj efektywne praktyki zarządzania pamięcią i jeśli to możliwe, przetwarzaj dokumenty w częściach.
-2. **Czy Aspose.PDF odczytuje wszystkie typy pól przycisków?**
-   - Tak, obsługuje różne typy pól przycisków w formularzach PDF.
-3. **Czy istnieje możliwość modyfikacji opcji przycisków w pliku PDF?**
-   - Oczywiście! Zapoznaj się z dokumentacją Aspose.PDF dotyczącą metod związanych z edycją i tworzeniem pól formularza.
-4. **Co zrobić, jeśli nazwa mojego pola nie jest dokładnie taka sama?**
-   - Sprawdź dokładnie nazwy pól w pliku PDF; nawet niewielkie rozbieżności mogą być przyczyną błędów.
-5. **Czy mogę używać Aspose.PDF z innymi językami programowania?**
-   - Chociaż niniejszy przewodnik skupia się na platformie .NET, Aspose.PDF jest dostępny również dla platformy Java i innych platform.
+
+**Jak radzić sobie z dużymi plikami PDF?**  
+Stosuj efektywne praktyki zarządzania pamięcią i jeśli to możliwe, przetwarzaj dokumenty w częściach.
+
+**Czy Aspose.PDF odczytuje wszystkie typy pól przycisków?**  
+Tak, obsługuje różne typy pól przycisków w formularzach PDF.
+
+**Czy istnieje możliwość modyfikacji opcji przycisków w pliku PDF?**  
+Oczywiście! Zapoznaj się z dokumentacją Aspose.PDF dotyczącą metod związanych z edycją i tworzeniem pól formularza.
+
+**Co zrobić, jeśli nazwa mojego pola nie jest dokładnie taka sama?**  
+Sprawdź dokładnie nazwy pól w pliku PDF; nawet niewielkie rozbieżności mogą być przyczyną błędów.
+
+**Czy mogę używać Aspose.PDF z innymi językami programowania?**  
+Chociaż niniejszy przewodnik skupia się na platformie .NET, Aspose.PDF jest dostępny również dla platformy Java i innych platform.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

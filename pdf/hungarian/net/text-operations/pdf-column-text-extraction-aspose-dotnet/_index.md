@@ -173,20 +173,20 @@ Mi a következő lépés? Fedezzen fel további funkciókat a [Aspose dokumentá
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon memóriahatékony technikákat, mint például `MemoryStream` és optimalizálja a skálázási tényezőket a teljesítmény érdekében.
-   
-2. **Ki tudok nyerni szöveget jelszóval védett PDF fájlokból?**
-   - Igen, használd a `Document` konstruktor, amely jelszó paramétert fogad el.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon memóriahatékony technikákat, mint például `MemoryStream` és optimalizálja a skálázási tényezőket a teljesítmény érdekében.
 
-3. **Mi a legjobb módja a hibák kezelésének a kitermelés során?**
-   - Implementálj try-catch blokkokat a kinyerési logikád köré, és naplózd a részletes hibaüzeneteket a hibaelhárítás érdekében.
+**Ki tudok nyerni szöveget jelszóval védett PDF fájlokból?**  
+Igen, használd a `Document` konstruktor, amely jelszó paramétert fogad el.
 
-4. **Hogyan javíthatom a szövegkiemelés pontosságát?**
-   - Finomhangolja a méretezési tényezőket és a betűméret-beállításokat a dokumentum jellemzői alapján.
+**Mi a legjobb módja a hibák kezelésének a kitermelés során?**  
+Implementálj try-catch blokkokat a kinyerési logikád köré, és naplózd a részletes hibaüzeneteket a hibaelhárítás érdekében.
 
-5. **Alkalmas az Aspose.PDF valós idejű alkalmazásokhoz?**
-   - Igen, a teljesítményoptimalizálással jól illeszkedik a nagy igénybevételű környezetekhez.
+**Hogyan javíthatom a szövegkiemelés pontosságát?**  
+Finomhangolja a méretezési tényezőket és a betűméret-beállításokat a dokumentum jellemzői alapján.
+
+**Alkalmas az Aspose.PDF valós idejű alkalmazásokhoz?**  
+Igen, a teljesítményoptimalizálással jól illeszkedik a nagy igénybevételű környezetekhez.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

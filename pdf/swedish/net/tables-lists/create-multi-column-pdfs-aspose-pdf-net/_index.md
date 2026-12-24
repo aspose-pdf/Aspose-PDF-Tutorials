@@ -158,20 +158,21 @@ Att skapa PDF-filer med flera kolumner med Aspose.PDF för .NET är enkelt när 
 För att utforska vad Aspose.PDF kan erbjuda ytterligare, överväg att utforska mer avancerade funktioner som PDF-kryptering eller digitala signaturer. Försök att implementera dessa koncept i ditt nästa projekt och se vilken skillnad de gör!
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, du kan börja med en tillfällig licens för utvärderingsändamål.
 
-2. **Hur lägger jag till bilder i min PDF med flera kolumner?**
-   - Använd `Image` klass inom din `FloatingBox` eller andra dokumentavsnitt.
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, du kan börja med en tillfällig licens för utvärderingsändamål.
 
-3. **Är det möjligt att slå samman flera PDF-filer till en?**
-   - Absolut! Aspose.PDF har stöd för att enkelt kombinera flera dokument.
+**Hur lägger jag till bilder i min PDF med flera kolumner?**  
+Använd `Image` klass inom din `FloatingBox` eller andra dokumentavsnitt.
 
-4. **Kan jag anpassa teckensnitt i textblocken?**
-   - Ja, använd `TextState` egenskaper för att justera teckensnitt, storlekar och stilar.
+**Är det möjligt att slå samman flera PDF-filer till en?**  
+Absolut! Aspose.PDF har stöd för att enkelt kombinera flera dokument.
 
-5. **Vad ska jag göra om mitt dokument är för stort?**
-   - Optimera din PDF genom att komprimera bilder och minimera inbäddade resurser.
+**Kan jag anpassa teckensnitt i textblocken?**  
+Ja, använd `TextState` egenskaper för att justera teckensnitt, storlekar och stilar.
+
+**Vad ska jag göra om mitt dokument är för stort?**  
+Optimera din PDF genom att komprimera bilder och minimera inbäddade resurser.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

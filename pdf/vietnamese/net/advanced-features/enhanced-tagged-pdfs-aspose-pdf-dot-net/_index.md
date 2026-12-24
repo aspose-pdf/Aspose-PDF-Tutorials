@@ -180,16 +180,21 @@ Bằng cách thiết lập tiêu đề, văn bản thay thế và thuộc tính 
 Hãy thử triển khai những cải tiến này trên nhiều loại tài liệu khác nhau và khám phá các khả năng bổ sung như điền biểu mẫu hoặc mã hóa bằng Aspose.PDF cho .NET.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF?**  
-   Cài đặt thông qua NuGet, CLI hoặc Package Manager như mô tả ở trên.
-2. **Văn bản thay thế trong PDF là gì?**  
-   Đây là văn bản mô tả hình ảnh để hỗ trợ trình đọc màn hình.
-3. **Tôi có thể sử dụng Aspose.PDF để xử lý hàng loạt tài liệu không?**  
-   Có, bạn có thể xử lý nhiều tệp bằng cách lặp qua các thư mục.
-4. **Hộp giới hạn ảnh hưởng đến bố cục tài liệu như thế nào?**  
-   Chúng xác định các thuộc tính không gian và vị trí của các thành phần trên một trang.
-5. **Nếu tệp PDF của tôi không hỗ trợ gắn thẻ thì sao?**  
-   Aspose.PDF cho phép thêm thẻ vào tài liệu hiện có để truy cập tốt hơn.
+
+**Làm thế nào để cài đặt Aspose.PDF?**  
+Cài đặt thông qua NuGet, CLI hoặc Package Manager như mô tả ở trên.
+
+**Văn bản thay thế trong PDF là gì?**  
+Đây là văn bản mô tả hình ảnh để hỗ trợ trình đọc màn hình.
+
+**Tôi có thể sử dụng Aspose.PDF để xử lý hàng loạt tài liệu không?**  
+Có, bạn có thể xử lý nhiều tệp bằng cách lặp qua các thư mục.
+
+**Hộp giới hạn ảnh hưởng đến bố cục tài liệu như thế nào?**  
+Chúng xác định các thuộc tính không gian và vị trí của các thành phần trên một trang.
+
+**Nếu tệp PDF của tôi không hỗ trợ gắn thẻ thì sao?**  
+Aspose.PDF cho phép thêm thẻ vào tài liệu hiện có để truy cập tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

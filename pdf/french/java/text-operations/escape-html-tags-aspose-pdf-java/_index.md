@@ -126,16 +126,20 @@ Pour améliorer vos compétences avec Aspose.PDF pour Java, explorez des fonctio
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale d’Aspose.PDF pour Java ?**
-   - Il est utilisé pour créer, manipuler et convertir des fichiers PDF dans des applications Java.
-2. **Puis-je personnaliser le CSS appliqué dans le PDF ?**
-   - Oui, vous pouvez définir des styles CSS personnalisés pour contrôler l'apparence de votre contenu HTML dans le PDF généré.
-3. **Comment gérer des documents volumineux avec Aspose.PDF ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et traitez uniquement les sections nécessaires pour gérer efficacement les documents volumineux.
-4. **Est-il possible d'ajouter des signatures numériques à un PDF à l'aide d'Aspose.PDF pour Java ?**
-   - Oui, Aspose.PDF prend en charge l’ajout de signatures numériques pour garantir l’intégrité et l’authenticité des documents.
-5. **Où puis-je trouver des ressources supplémentaires sur l’utilisation d’Aspose.PDF pour Java ?**
-   - Découvrez le [Documentation Aspose](https://reference.aspose.com/pdf/java/) et explorez les tutoriels et guides disponibles.
+**Quelle est l’utilisation principale d’Aspose.PDF pour Java ?**  
+Il est utilisé pour créer, manipuler et convertir des fichiers PDF dans des applications Java.
+
+**Puis-je personnaliser le CSS appliqué dans le PDF ?**  
+Oui, vous pouvez définir des styles CSS personnalisés pour contrôler l'apparence de votre contenu HTML dans le PDF généré.
+
+**Comment gérer des documents volumineux avec Aspose.PDF ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et traitez uniquement les sections nécessaires pour gérer efficacement les documents volumineux.
+
+**Est-il possible d'ajouter des signatures numériques à un PDF à l'aide d'Aspose.PDF pour Java ?**  
+Oui, Aspose.PDF prend en charge l’ajout de signatures numériques pour garantir l’intégrité et l’authenticité des documents.
+
+**Où puis-je trouver des ressources supplémentaires sur l’utilisation d’Aspose.PDF pour Java ?**  
+Découvrez le [Documentation Aspose](https://reference.aspose.com/pdf/java/) et explorez les tutoriels et guides disponibles.
 
 ## Ressources
 

@@ -108,16 +108,22 @@ Thực hiện các biện pháp tốt nhất để quản lý bộ nhớ Java s�
 Trong hướng dẫn này, chúng tôi đã khám phá cách thêm ngày hết hạn vào PDF bằng Aspose.PDF cho Java. Tính năng này rất cần thiết để quản lý tính hợp lệ của tài liệu trong nhiều bối cảnh chuyên nghiệp khác nhau. 
 Để nâng cao hơn nữa kỹ năng của bạn, hãy cân nhắc khám phá các chức năng bổ sung của Aspose.PDF, chẳng hạn như chữ ký số hoặc khả năng điền biểu mẫu. Chúng tôi khuyến khích bạn thử nghiệm các tính năng này và tích hợp chúng vào các dự án của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Mục đích của việc đặt ngày hết hạn trên PDF là gì?**
-   - Để kiểm soát tính hợp lệ của tài liệu và đảm bảo tài liệu chỉ được sử dụng trong một khung thời gian cụ thể.
-2. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
-3. **Tôi phải xử lý lỗi JavaScript trong PDF như thế nào?**
-   - Xác minh cú pháp tập lệnh của bạn và kiểm tra kỹ lưỡng trước khi nhúng vào PDF.
-4. **Có thể thiết lập ngày hết hạn khác nhau cho nhiều tài liệu không?**
-   - Hoàn toàn được. Tùy chỉnh logic JavaScript cho từng tài liệu khi cần.
-5. **Nếu tổ chức của tôi yêu cầu giấy phép dài hạn thì sao?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để khám phá các lựa chọn cấp phép phù hợp với nhu cầu kinh doanh.
+
+**Mục đích của việc đặt ngày hết hạn trên PDF là gì?**  
+Để kiểm soát tính hợp lệ của tài liệu và đảm bảo tài liệu chỉ được sử dụng trong một khung thời gian cụ thể.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Tôi phải xử lý lỗi JavaScript trong PDF như thế nào?**  
+Xác minh cú pháp tập lệnh của bạn và kiểm tra kỹ lưỡng trước khi nhúng vào PDF.
+
+**Có thể thiết lập ngày hết hạn khác nhau cho nhiều tài liệu không?**  
+Hoàn toàn được. Tùy chỉnh logic JavaScript cho từng tài liệu khi cần.
+
+**Nếu tổ chức của tôi yêu cầu giấy phép dài hạn thì sao?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để khám phá các lựa chọn cấp phép phù hợp với nhu cầu kinh doanh.
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá sâu hơn về khả năng của Aspose.PDF tại [Tài liệu Aspose](https://reference.aspose.com/pdf/java/).
 - **Tải về**: Tải phiên bản mới nhất của Aspose.PDF từ [đây](https://releases.aspose.com/pdf/java/).

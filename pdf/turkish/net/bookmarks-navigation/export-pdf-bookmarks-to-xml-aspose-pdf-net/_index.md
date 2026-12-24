@@ -143,20 +143,20 @@ Sonraki adımlar, belge yönetimi yeteneklerinizi geliştirmek için Aspose.PDF'
 
 ## SSS Bölümü
 
-1. **Yer imlerini dışa aktarırken büyük PDF dosyalarını nasıl işlerim?**
-   - Toplu işlemeyi kullanın ve nesneleri uygun şekilde bertaraf ederek verimli bellek yönetimini sağlayın.
+**Yer imlerini dışa aktarırken büyük PDF dosyalarını nasıl işlerim?**  
+Toplu işlemeyi kullanın ve nesneleri uygun şekilde bertaraf ederek verimli bellek yönetimini sağlayın.
 
-2. **Yer imlerini dışa aktarmadan önce düzenleyebilir miyim?**
-   - Evet, Aspose.PDF yöntemlerini çağırmadan önce yer imlerini düzenleyebilirsiniz. `ExportBookmarksToXML`.
+**Yer imlerini dışa aktarmadan önce düzenleyebilir miyim?**  
+Evet, Aspose.PDF yöntemlerini çağırmadan önce yer imlerini düzenleyebilirsiniz. `ExportBookmarksToXML`.
 
-3. **İzinler nedeniyle XML dışa aktarma işlemim başarısız olursa ne olur?**
-   - Dosya yolu izinlerini kontrol edin ve uygulamanın belirtilen dizine yazma erişimine sahip olduğundan emin olun.
+**İzinler nedeniyle XML dışa aktarma işlemim başarısız olursa ne olur?**  
+Dosya yolu izinlerini kontrol edin ve uygulamanın belirtilen dizine yazma erişimine sahip olduğundan emin olun.
 
-4. **Dışa aktarılan XML formatını özelleştirmek mümkün mü?**
-   - Yapı Aspose.PDF ile yönetilirken, çıktıyı dışarı aktarma sonrasında XSLT veya benzeri araçlar kullanarak dönüştürebilirsiniz.
+**Dışa aktarılan XML formatını özelleştirmek mümkün mü?**  
+Yapı Aspose.PDF ile yönetilirken, çıktıyı dışarı aktarma sonrasında XSLT veya benzeri araçlar kullanarak dönüştürebilirsiniz.
 
-5. **Bu yöntemi bir çapraz platform .NET Core uygulamasında kullanabilir miyim?**
-   - Evet, Aspose.PDF for .NET, .NET Core ve diğer çapraz platform çerçevelerini destekler.
+**Bu yöntemi bir çapraz platform .NET Core uygulamasında kullanabilir miyim?**  
+Evet, Aspose.PDF for .NET, .NET Core ve diğer çapraz platform çerçevelerini destekler.
 
 ## Kaynaklar
 

@@ -131,16 +131,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengambil dan mengatur properti 
 Jelajahi lebih jauh dengan mengintegrasikan teknik ini ke dalam proyek Anda yang sudah ada atau bereksperimen dengan fitur tambahan yang ditawarkan oleh Aspose.PDF.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.PDF untuk mengedit konten PDF?**
-   - Ya, ia menyediakan alat lengkap untuk mengedit teks dan elemen lain dalam dokumen PDF.
-2. **Apakah ada dukungan untuk pemrosesan batch PDF?**
-   - Tentu saja! Anda dapat mengotomatiskan pengelolaan properti khusus di beberapa dokumen secara efisien.
-3. **Bagaimana Aspose.PDF menangani berkas PDF terenkripsi?**
-   - Mendukung operasi pada berkas terenkripsi, asalkan Anda memiliki izin atau kata sandi yang diperlukan.
-4. **Apa saja masalah umum saat menetapkan informasi meta?**
-   - Pastikan kunci properti Anda tidak bertentangan dengan atribut yang ada untuk mencegah hilangnya data.
-5. **Dapatkah saya menggunakan Aspose.PDF di lingkungan cloud?**
-   - Ya, kompatibel dengan berbagai platform cloud, membuatnya serbaguna untuk kebutuhan pengembangan modern.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk mengedit konten PDF?**  
+Ya, ia menyediakan alat lengkap untuk mengedit teks dan elemen lain dalam dokumen PDF.
+
+**Apakah ada dukungan untuk pemrosesan batch PDF?**  
+Tentu saja! Anda dapat mengotomatiskan pengelolaan properti khusus di beberapa dokumen secara efisien.
+
+**Bagaimana Aspose.PDF menangani berkas PDF terenkripsi?**  
+Mendukung operasi pada berkas terenkripsi, asalkan Anda memiliki izin atau kata sandi yang diperlukan.
+
+**Apa saja masalah umum saat menetapkan informasi meta?**  
+Pastikan kunci properti Anda tidak bertentangan dengan atribut yang ada untuk mencegah hilangnya data.
+
+**Dapatkah saya menggunakan Aspose.PDF di lingkungan cloud?**  
+Ya, kompatibel dengan berbagai platform cloud, membuatnya serbaguna untuk kebutuhan pengembangan modern.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

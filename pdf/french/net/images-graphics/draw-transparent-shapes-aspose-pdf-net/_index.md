@@ -194,20 +194,20 @@ En suivant ce tutoriel, vous avez appris à dessiner des formes transparentes su
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante pour créer, manipuler et restituer des documents PDF par programmation dans des environnements .NET.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante pour créer, manipuler et restituer des documents PDF par programmation dans des environnements .NET.
 
-2. **Comment définir les niveaux de transparence dans les formes ?**
-   - Utilisez le `Color.FromArgb` méthode avec une valeur alpha comprise entre 0 (entièrement transparent) et 255 (opaque).
+**Comment définir les niveaux de transparence dans les formes ?**  
+Utilisez le `Color.FromArgb` méthode avec une valeur alpha comprise entre 0 (entièrement transparent) et 255 (opaque).
 
-3. **Aspose.PDF peut-il dessiner d'autres formes en plus des rectangles ?**
-   - Oui, il prend en charge diverses formes telles que des cercles, des ellipses, des lignes, etc.
+**Aspose.PDF peut-il dessiner d'autres formes en plus des rectangles ?**  
+Oui, il prend en charge diverses formes telles que des cercles, des ellipses, des lignes, etc.
 
-4. **Quels sont les problèmes de performances courants lors de l’utilisation d’Aspose.PDF ?**
-   - L'utilisation élevée de la mémoire avec des documents volumineux peut être atténuée en optimisant la gestion des objets et en tirant parti des fonctionnalités intégrées.
+**Quels sont les problèmes de performances courants lors de l’utilisation d’Aspose.PDF ?**  
+L'utilisation élevée de la mémoire avec des documents volumineux peut être atténuée en optimisant la gestion des objets et en tirant parti des fonctionnalités intégrées.
 
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez les forums Aspose pour obtenir de l'aide ou consultez la documentation complète disponible sur leur site Web.
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez les forums Aspose pour obtenir de l'aide ou consultez la documentation complète disponible sur leur site Web.
 
 ## Ressources
 

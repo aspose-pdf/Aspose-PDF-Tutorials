@@ -139,16 +139,21 @@ Door deze tutorial te volgen, heb je geleerd hoe je aangepaste lettertypen in PD
 Wilt u de mogelijkheden van Aspose.PDF verder verkennen? Duik dan eens in andere functies, zoals formulierverwerking of digitale handtekeningen. Begin vandaag nog met de implementatie van deze technieken om uw documentverwerkingsworkflows te verbeteren!
 
 ## FAQ-sectie
-1. **Kan ik meerdere aangepaste lettertypen in één PDF insluiten?**
-   - Ja, u kunt meerdere aangepaste lettertypen insluiten door meerdere lettertypen te configureren `TextState` objecten met verschillende lettertypen.
-2. **Wat moet ik doen als mijn ingesloten lettertype niet correct wordt weergegeven op een andere computer?**
-   - Zorg ervoor dat het lettertype over de juiste licentie beschikt voor insluiting en dat alle benodigde tekens aanwezig zijn.
-3. **Hoe ga ik om met licenties voor commercieel gebruik van Aspose.PDF?**
-   - Koop een licentie van [De website van Aspose](https://purchase.aspose.com/buy) om beperkingen in het proces op te heffen.
-4. **Is het mogelijk om dit proces batchgewijs te automatiseren?**
-   - Ja, u kunt scripts schrijven om programmatisch meerdere PDF's met ingesloten lettertypen te genereren.
-5. **Wat zijn enkele alternatieven voor Aspose.PDF voor het insluiten van aangepaste lettertypen?**
-   - Andere bibliotheken, zoals iText of Apache PDFBox, bieden ook mogelijkheden voor het insluiten van lettertypen.
+
+**Kan ik meerdere aangepaste lettertypen in één PDF insluiten?**  
+Ja, u kunt meerdere aangepaste lettertypen insluiten door meerdere lettertypen te configureren `TextState` objecten met verschillende lettertypen.
+
+**Wat moet ik doen als mijn ingesloten lettertype niet correct wordt weergegeven op een andere computer?**  
+Zorg ervoor dat het lettertype over de juiste licentie beschikt voor insluiting en dat alle benodigde tekens aanwezig zijn.
+
+**Hoe ga ik om met licenties voor commercieel gebruik van Aspose.PDF?**  
+Koop een licentie van [De website van Aspose](https://purchase.aspose.com/buy) om beperkingen in het proces op te heffen.
+
+**Is het mogelijk om dit proces batchgewijs te automatiseren?**  
+Ja, u kunt scripts schrijven om programmatisch meerdere PDF's met ingesloten lettertypen te genereren.
+
+**Wat zijn enkele alternatieven voor Aspose.PDF voor het insluiten van aangepaste lettertypen?**  
+Andere bibliotheken, zoals iText of Apache PDFBox, bieden ook mogelijkheden voor het insluiten van lettertypen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

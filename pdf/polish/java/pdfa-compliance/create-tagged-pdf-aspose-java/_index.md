@@ -157,20 +157,21 @@ Teraz wiesz, jak utworzyć plik PDF z tagami, używając **Aspose.PDF dla Java**
 Gotowy na głębsze zanurzenie? Sprawdź nasze zasoby poniżej!
 
 ## Sekcja FAQ
-1. **Czym jest plik PDF z tagami?**
-   Tagowany plik PDF wykorzystuje logiczną strukturę tagów, co ułatwia dostęp i nawigację.
-   
-2. **Jak mogę mieć pewność, że mój dokument będzie dostępny?**
-   Skutecznie stosuj tagi, ustawiaj atrybuty języka i dodawaj alternatywny tekst do obrazów.
 
-3. **Czy Aspose.PDF sprawnie obsługuje duże dokumenty?**
-   Tak, przy odpowiednim zarządzaniu pamięcią i stosowaniu technik optymalizacji zasobów.
+**Czym jest plik PDF z tagami?**  
+Tagowany plik PDF wykorzystuje logiczną strukturę tagów, co ułatwia dostęp i nawigację.
 
-4. **Które wersje Javy są kompatybilne z Aspose.PDF?**
-   Zalecany jest JDK 8 lub nowszy.
+**Jak mogę mieć pewność, że mój dokument będzie dostępny?**  
+Skutecznie stosuj tagi, ustawiaj atrybuty języka i dodawaj alternatywny tekst do obrazów.
 
-5. **Gdzie mogę znaleźć więcej przykładów i dokumentacji?**
-   Odwiedź [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/).
+**Czy Aspose.PDF sprawnie obsługuje duże dokumenty?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i stosowaniu technik optymalizacji zasobów.
+
+**Które wersje Javy są kompatybilne z Aspose.PDF?**  
+Zalecany jest JDK 8 lub nowszy.
+
+**Gdzie mogę znaleźć więcej przykładów i dokumentacji?**  
+Odwiedź [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/).
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja PDF Aspose dla Java](https://reference.aspose.com/pdf/java/)

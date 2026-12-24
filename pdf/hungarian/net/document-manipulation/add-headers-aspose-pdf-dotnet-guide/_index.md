@@ -154,16 +154,20 @@ Ezután érdemes lehet vízjeleket vagy más típusú bélyegzőket hozzáadni a
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Ez egy könyvtár PDF fájlok létrehozásához, módosításához és rendereléséhez .NET alkalmazásokon belül.
-2. **Hozzáadhatok fejléceket csak bizonyos oldalakhoz?**
-   - Igen, módosítsa a megvalósítási útmutatóban szereplő ciklust úgy, hogy az összes oldal helyett csak adott oldalszámokat célozzon meg.
-3. **Hogyan tudom dinamikusan módosítani a fejléc szövegét?**
-   - Módosítsa a `TextStamp` inicializálás egy változóval vagy függvénnyel, amely visszaadja a kívánt karakterláncot.
-4. **Mi van, ha a PDF dokumentumom jelszóval védett?**
-   - Fejlécek hozzáadása előtt használd az Aspose.PDF visszafejtési funkcióit, a dokumentációjukban leírtak szerint.
-5. **Hozzáadhatok képeket a fejlécekhez szöveg helyett?**
-   - Feltétlenül! Használd `ImageStamp` képek PDF-oldalain való átfedéséhez.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy könyvtár PDF fájlok létrehozásához, módosításához és rendereléséhez .NET alkalmazásokon belül.
+
+**Hozzáadhatok fejléceket csak bizonyos oldalakhoz?**  
+Igen, módosítsa a megvalósítási útmutatóban szereplő ciklust úgy, hogy az összes oldal helyett csak adott oldalszámokat célozzon meg.
+
+**Hogyan tudom dinamikusan módosítani a fejléc szövegét?**  
+Módosítsa a `TextStamp` inicializálás egy változóval vagy függvénnyel, amely visszaadja a kívánt karakterláncot.
+
+**Mi van, ha a PDF dokumentumom jelszóval védett?**  
+Fejlécek hozzáadása előtt használd az Aspose.PDF visszafejtési funkcióit, a dokumentációjukban leírtak szerint.
+
+**Hozzáadhatok képeket a fejlécekhez szöveg helyett?**  
+Feltétlenül! Használd `ImageStamp` képek PDF-oldalain való átfedéséhez.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

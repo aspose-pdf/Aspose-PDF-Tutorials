@@ -135,20 +135,20 @@ Pronto para colocar isso em prática? Experimente implementar a solução em seu
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF para .NET?**
-   - Você pode instalá-lo via NuGet usando `dotnet add package Aspose.PDF` ou através do Gerenciador de Pacotes com `Install-Package Aspose.PDF`.
+**Como instalo o Aspose.PDF para .NET?**  
+Você pode instalá-lo via NuGet usando `dotnet add package Aspose.PDF` ou através do Gerenciador de Pacotes com `Install-Package Aspose.PDF`.
 
-2. **E se meu PDF não estiver protegido por senha?**
-   - O código simplesmente indicará que não há proteção por senha e você poderá prosseguir sem precisar verificar senhas.
+**E se meu PDF não estiver protegido por senha?**  
+O código simplesmente indicará que não há proteção por senha e você poderá prosseguir sem precisar verificar senhas.
 
-3. **Posso usar isso para processar vários arquivos em lote?**
-   - Sim, modifique o script para iterar em um diretório de arquivos e aplicar a mesma lógica de verificação.
+**Posso usar isso para processar vários arquivos em lote?**  
+Sim, modifique o script para iterar em um diretório de arquivos e aplicar a mesma lógica de verificação.
 
-4. **O que acontece se uma senha incorreta for digitada?**
-   - Um `InvalidPasswordException` será capturado, permitindo que você o manipule com elegância em seu aplicativo.
+**O que acontece se uma senha incorreta for digitada?**  
+Um `InvalidPasswordException` será capturado, permitindo que você o manipule com elegância em seu aplicativo.
 
-5. **Onde posso encontrar mais recursos no Aspose.PDF para .NET?**
-   - Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) e explorar recursos adicionais.
+**Onde posso encontrar mais recursos no Aspose.PDF para .NET?**  
+Visite o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) e explorar recursos adicionais.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

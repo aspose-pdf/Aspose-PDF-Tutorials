@@ -156,20 +156,20 @@ Tebrikler! Aspose.PDF for .NET kullanarak "Hello World!" metniyle ilk PDF belgen
 
 ## SSS Bölümü
 
-1. **Aspose.PDF nedir?**
-   - .NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için güçlü bir kütüphane.
+**Aspose.PDF nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için güçlü bir kütüphane.
 
-2. **Aspose.PDF'yi projeme nasıl yüklerim?**
-   - Daha önce açıklandığı gibi NuGet Paket Yöneticisi'ni, .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanın.
+**Aspose.PDF'yi projeme nasıl yüklerim?**  
+Daha önce açıklandığı gibi NuGet Paket Yöneticisi'ni, .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanın.
 
-3. **Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**
-   - Özelliklerini test etmek için ücretsiz deneme sürümüyle başlayabilirsiniz ancak ticari kullanım için geçerli bir lisans gereklidir.
+**Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**  
+Özelliklerini test etmek için ücretsiz deneme sürümüyle başlayabilirsiniz ancak ticari kullanım için geçerli bir lisans gereklidir.
 
-4. **Aspose.PDF'in daha gelişmiş kullanım örneklerini nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/pdf/net/) veya paylaşılan kod parçacıkları ve çözümler için topluluk forumlarını keşfedin.
+**Aspose.PDF'in daha gelişmiş kullanım örneklerini nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/pdf/net/) veya paylaşılan kod parçacıkları ve çözümler için topluluk forumlarını keşfedin.
 
-5. **Aspose.PDF ile ne tür PDF işlemleri yapabilirim?**
-   - Basit metin belgeleri oluşturmanın ötesinde, mevcut PDF'leri düzenleyebilir, resim ve grafik ekleyebilir, sayfaları yönetebilir ve çok daha fazlasını yapabilirsiniz.
+**Aspose.PDF ile ne tür PDF işlemleri yapabilirim?**  
+Basit metin belgeleri oluşturmanın ötesinde, mevcut PDF'leri düzenleyebilir, resim ve grafik ekleyebilir, sayfaları yönetebilir ve çok daha fazlasını yapabilirsiniz.
 
 ## Kaynaklar
 

@@ -108,16 +108,22 @@ A Java memóriakezelés legjobb gyakorlatainak követése segít fenntartani az 
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatunk hozzá lejárati dátumot PDF-ekhez az Aspose.PDF for Java használatával. Ez a funkció elengedhetetlen a dokumentumok érvényességének kezeléséhez különféle szakmai környezetben. 
 Készségeid további fejlesztése érdekében érdemes lehet további Aspose.PDF funkciókat is kipróbálnod, például digitális aláírásokat vagy űrlapkitöltési lehetőségeket. Javasoljuk, hogy kísérletezz ezekkel a funkciókkal, és integráld őket a projektjeidbe.
 ## GYIK szekció
-1. **Mi a célja a lejárati dátum beállításának egy PDF-en?**
-   - A dokumentumok érvényességének ellenőrzése és annak biztosítása, hogy azokat csak egy meghatározott időn belül használják.
-2. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
-3. **Hogyan kezeljem a JavaScript hibákat a PDF-ben?**
-   - Ellenőrizze a szkript szintaxisát, és tesztelje alaposan, mielőtt beágyazná a PDF-be.
-4. **Lehetséges különböző lejárati dátumokat beállítani több dokumentumhoz?**
-   - Teljesen. Szükség szerint testreszabhatja az egyes dokumentumok JavaScript logikáját.
-5. **Mi van, ha a szervezetemnek hosszú távú licencre van szüksége?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy feltárja az üzleti igényeknek megfelelő licencelési lehetőségeket.
+
+**Mi a célja a lejárati dátum beállításának egy PDF-en?**  
+A dokumentumok érvényességének ellenőrzése és annak biztosítása, hogy azokat csak egy meghatározott időn belül használják.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
+
+**Hogyan kezeljem a JavaScript hibákat a PDF-ben?**  
+Ellenőrizze a szkript szintaxisát, és tesztelje alaposan, mielőtt beágyazná a PDF-be.
+
+**Lehetséges különböző lejárati dátumokat beállítani több dokumentumhoz?**  
+Teljesen. Szükség szerint testreszabhatja az egyes dokumentumok JavaScript logikáját.
+
+**Mi van, ha a szervezetemnek hosszú távú licencre van szüksége?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy feltárja az üzleti igényeknek megfelelő licencelési lehetőségeket.
+
 ## Erőforrás
 - **Dokumentáció**Merüljön el mélyebben az Aspose.PDF funkcióiban a következő címen: [Aspose dokumentáció](https://reference.aspose.com/pdf/java/).
 - **Letöltés**Szerezd meg az Aspose.PDF legújabb verzióját innen: [itt](https://releases.aspose.com/pdf/java/).

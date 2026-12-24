@@ -127,16 +127,21 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan konvertálhat PCL fájlokat PDF
 - Integrálja a konverziós funkciókat saját projektjeibe.
 
 ## GYIK szekció (H2)
-1. **Mi a különbség a közvetlen és a stream-alapú PCL-PDF konvertálás között?**
-   - A közvetlen konverzió fájlból olvas, míg a stream-alapú konverzió a rugalmasság érdekében memórián belüli streameket használ.
-2. **Használhatom az Aspose.PDF fájlt más .NET keretrendszerekkel, például az ASP.NET Core-ral?**
-   - Igen, az Aspose.PDF kompatibilis számos .NET platformmal, beleértve az ASP.NET Core-t is.
-3. **Hogyan kezeljem a nagy PCL fájlokat a konvertálás során?**
-   - A memória hatékonyabb kezelése érdekében érdemes lehet stream-alapú konverziót használni.
-4. **Milyen korlátai vannak a PCL PDF-be konvertálásának?**
-   - Bár az Aspose.PDF számos funkciót támogat, bizonyos összetett PCL parancsok nem feltétlenül konvertálnak tökéletesen.
-5. **Hol találok további forrásokat az Aspose.PDF-en?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
+
+**Mi a különbség a közvetlen és a stream-alapú PCL-PDF konvertálás között?**  
+A közvetlen konverzió fájlból olvas, míg a stream-alapú konverzió a rugalmasság érdekében memórián belüli streameket használ.
+
+**Használhatom az Aspose.PDF fájlt más .NET keretrendszerekkel, például az ASP.NET Core-ral?**  
+Igen, az Aspose.PDF kompatibilis számos .NET platformmal, beleértve az ASP.NET Core-t is.
+
+**Hogyan kezeljem a nagy PCL fájlokat a konvertálás során?**  
+A memória hatékonyabb kezelése érdekében érdemes lehet stream-alapú konverziót használni.
+
+**Milyen korlátai vannak a PCL PDF-be konvertálásának?**  
+Bár az Aspose.PDF számos funkciót támogat, bizonyos összetett PCL parancsok nem feltétlenül konvertálnak tökéletesen.
+
+**Hol találok további forrásokat az Aspose.PDF-en?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose PDF .NET referencia](https://reference.aspose.com/pdf/net/).

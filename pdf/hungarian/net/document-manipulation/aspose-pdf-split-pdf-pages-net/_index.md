@@ -113,20 +113,21 @@ Fedezze fel tovább ezt a funkciót nagyobb alkalmazásokba integrálva, vagy au
 **Cselekvésre ösztönzés**Próbálja ki ezt a megoldást a következő projektjében, és aknázza ki a PDF dokumentumok erőfeszítés nélküli kezelésében rejlő összes lehetőséget!
 
 ## GYIK szekció
-1. **Feloszthatok egy jelszóval védett PDF-et?**
-   - A dokumentum Aspose.PDF használatával történő megnyitásakor meg kell adnia a helyes jelszót. `Document` osztály.
 
-2. **Hogyan kezeli hatékonyan az Aspose.PDF a nagy fájlokat?**
-   - Hatékony memóriakezelési technikákat alkalmaz, és lehetővé teszi a kötegelt feldolgozást az optimális teljesítmény érdekében.
+**Feloszthatok egy jelszóval védett PDF-et?**  
+A dokumentum Aspose.PDF használatával történő megnyitásakor meg kell adnia a helyes jelszót. `Document` osztály.
 
-3. **A PDF fájlok felosztása .NET Core-ban is lehetséges?**
-   - Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core környezeteket.
+**Hogyan kezeli hatékonyan az Aspose.PDF a nagy fájlokat?**  
+Hatékony memóriakezelési technikákat alkalmaz, és lehetővé teszi a kötegelt feldolgozást az optimális teljesítmény érdekében.
 
-4. **Testreszabhatom a kimeneti fájlok nevét a felosztott oldalak mentésekor?**
-   - Feltétlenül! Módosítsa a `newDocument.Save` elérési utat a kívánt elnevezési konvenciók beillesztéséhez.
+**A PDF fájlok felosztása .NET Core-ban is lehetséges?**  
+Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core környezeteket.
 
-5. **Mi van, ha a feldolgozás során „fájl nem található” hibát tapasztalok?**
-   - Ellenőrizze a könyvtárak elérési útját, és győződjön meg arról, hogy minden szükséges engedély be van állítva a fájlok olvasásához és írásához.
+**Testreszabhatom a kimeneti fájlok nevét a felosztott oldalak mentésekor?**  
+Feltétlenül! Módosítsa a `newDocument.Save` elérési utat a kívánt elnevezési konvenciók beillesztéséhez.
+
+**Mi van, ha a feldolgozás során „fájl nem található” hibát tapasztalok?**  
+Ellenőrizze a könyvtárak elérési útját, és győződjön meg arról, hogy minden szükséges engedély be van állítva a fájlok olvasásához és írásához.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

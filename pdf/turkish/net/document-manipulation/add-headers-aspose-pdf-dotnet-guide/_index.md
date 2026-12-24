@@ -154,16 +154,20 @@ Daha sonra, PDF'lerinizi daha da özelleştirmek için filigran veya diğer damg
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamaları içerisinde PDF dosyaları oluşturmak, değiştirmek ve işlemek için kullanılan bir kütüphanedir.
-2. **Sadece belirli sayfalara başlık ekleyebilir miyim?**
-   - Evet, uygulama kılavuzundaki döngüyü tüm sayfalar yerine belirli sayfa numaralarını hedefleyecek şekilde ayarlayın.
-3. **Başlık metnini dinamik olarak nasıl değiştirebilirim?**
-   - Değiştir `TextStamp` İstediğiniz dizgeyi döndüren bir değişken veya fonksiyonla başlatma.
-4. **PDF belgem şifreyle korunuyorsa ne olur?**
-   - Başlık eklemeden önce Aspose.PDF'in şifre çözme özelliklerini kullanın (bu, belgelerinde gösterilmiştir).
-5. **Başlıklara metin yerine resim ekleyebilir miyim?**
-   - Kesinlikle! Kullan `ImageStamp` PDF sayfalarınıza resim yerleştirmek için.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamaları içerisinde PDF dosyaları oluşturmak, değiştirmek ve işlemek için kullanılan bir kütüphanedir.
+
+**Sadece belirli sayfalara başlık ekleyebilir miyim?**  
+Evet, uygulama kılavuzundaki döngüyü tüm sayfalar yerine belirli sayfa numaralarını hedefleyecek şekilde ayarlayın.
+
+**Başlık metnini dinamik olarak nasıl değiştirebilirim?**  
+Değiştir `TextStamp` İstediğiniz dizgeyi döndüren bir değişken veya fonksiyonla başlatma.
+
+**PDF belgem şifreyle korunuyorsa ne olur?**  
+Başlık eklemeden önce Aspose.PDF'in şifre çözme özelliklerini kullanın (bu, belgelerinde gösterilmiştir).
+
+**Başlıklara metin yerine resim ekleyebilir miyim?**  
+Kesinlikle! Kullan `ImageStamp` PDF sayfalarınıza resim yerleştirmek için.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

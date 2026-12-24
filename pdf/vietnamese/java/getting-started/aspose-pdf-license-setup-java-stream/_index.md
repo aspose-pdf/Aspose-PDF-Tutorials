@@ -155,20 +155,20 @@ Trong hướng dẫn này, bạn đã học cách thiết lập giấy phép Asp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc thiết lập giấy phép bằng luồng là gì?**
-   - Nó cho phép tải giấy phép trực tiếp từ bộ nhớ, hữu ích trong môi trường hạn chế.
+**Mục đích của việc thiết lập giấy phép bằng luồng là gì?**  
+Nó cho phép tải giấy phép trực tiếp từ bộ nhớ, hữu ích trong môi trường hạn chế.
 
-2. **Tôi phải xử lý lỗi không tìm thấy tệp với Aspose.PDF như thế nào?**
-   - Sử dụng `FileNotFoundException` để ghi lại và ghi lại các lỗi liên quan đến đường dẫn không chính xác.
+**Tôi phải xử lý lỗi không tìm thấy tệp với Aspose.PDF như thế nào?**  
+Sử dụng `FileNotFoundException` để ghi lại và ghi lại các lỗi liên quan đến đường dẫn không chính xác.
 
-3. **Tôi có thể sử dụng Aspose.PDF cho Java mà không cần giấy phép không?**
-   - Có, nhưng nó sẽ hoạt động ở chế độ đánh giá với những hạn chế về chức năng.
+**Tôi có thể sử dụng Aspose.PDF cho Java mà không cần giấy phép không?**  
+Có, nhưng nó sẽ hoạt động ở chế độ đánh giá với những hạn chế về chức năng.
 
-4. **Lợi ích của việc sử dụng luồng để cấp phép là gì?**
-   - Luồng cung cấp tính linh hoạt trong môi trường mà việc truy cập tệp trực tiếp không khả thi.
+**Lợi ích của việc sử dụng luồng để cấp phép là gì?**  
+Luồng cung cấp tính linh hoạt trong môi trường mà việc truy cập tệp trực tiếp không khả thi.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các tệp PDF lớn?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và đảm bảo dọn dẹp tài nguyên hợp lý.
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các tệp PDF lớn?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và đảm bảo dọn dẹp tài nguyên hợp lý.
 
 ## Tài nguyên
 

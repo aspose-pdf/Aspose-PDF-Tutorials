@@ -131,16 +131,20 @@ To enhance your skills with Aspose.PDF for Java, explore additional features suc
 
 ## FAQ Section
 
-1. **What is the primary use of Aspose.PDF for Java?**
-   - It's used to create, manipulate, and convert PDF files in Java applications.
-2. **Can I customize the CSS applied within the PDF?**
-   - Yes, you can define custom CSS styles to control the appearance of your HTML content in the generated PDF.
-3. **How do I handle large documents with Aspose.PDF?**
-   - Use efficient memory management techniques and process only required sections to handle large documents effectively.
-4. **Is it possible to add digital signatures to a PDF using Aspose.PDF for Java?**
-   - Yes, Aspose.PDF supports adding digital signatures to ensure document integrity and authenticity.
-5. **Where can I find additional resources on using Aspose.PDF for Java?**
-   - Check out the [Aspose Documentation](https://reference.aspose.com/pdf/java/) and explore available tutorials and guides.
+**What is the primary use of Aspose.PDF for Java?**  
+It's used to create, manipulate, and convert PDF files in Java applications.
+
+**Can I customize the CSS applied within the PDF?**  
+Yes, you can define custom CSS styles to control the appearance of your HTML content in the generated PDF.
+
+**How do I handle large documents with Aspose.PDF?**  
+Use efficient memory management techniques and process only required sections to handle large documents effectively.
+
+**Is it possible to add digital signatures to a PDF using Aspose.PDF for Java?**  
+Yes, Aspose.PDF supports adding digital signatures to ensure document integrity and authenticity.
+
+**Where can I find additional resources on using Aspose.PDF for Java?**  
+Check out the [Aspose Documentation](https://reference.aspose.com/pdf/java/) and explore available tutorials and guides.
 
 ## Resources
 

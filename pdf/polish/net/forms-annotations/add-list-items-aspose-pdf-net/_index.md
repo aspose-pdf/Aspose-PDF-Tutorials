@@ -113,16 +113,22 @@ Dowiedziałeś się, jak udoskonalić formularze PDF poprzez dodawanie elementó
 - Rozważ zintegrowanie zadań związanych z przetwarzaniem plików PDF z większymi projektami lub systemami.
 Gotowy, aby spróbować? Wdróż te rozwiązania w swoim kolejnym projekcie i zobacz, jak mogą usprawnić Twoje procesy!
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie, edycję i modyfikowanie dokumentów PDF przy użyciu technologii .NET.
-2. **Czy mogę dodać elementy listy do istniejącego pola formularza?**
-   - Tak, możesz aktualizować dowolne pola formularza w pliku PDF, korzystając z metod udostępnionych przez `FormEditor`.
-3. **Czy liczba elementów, które mogę dodać do pola listy, jest ograniczona?**
-   - Aspose.PDF nie nakłada żadnych ograniczeń na platformę .NET, ale praktyczne ograniczenia mogą zależeć od wydajności i użyteczności.
-4. **Jak radzić sobie z błędami podczas pracy z formularzami PDF?**
-   - Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami i rejestrować wszelkie problemy w celu debugowania.
-5. **Czy mogę dodać inne typy pól używając Aspose.PDF?**
-   - Oczywiście! Aspose.PDF obsługuje różne typy pól, w tym pola tekstowe, pola wyboru, przyciski radiowe i inne.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Potężna biblioteka umożliwiająca programowe tworzenie, edycję i modyfikowanie dokumentów PDF przy użyciu technologii .NET.
+
+**Czy mogę dodać elementy listy do istniejącego pola formularza?**  
+Tak, możesz aktualizować dowolne pola formularza w pliku PDF, korzystając z metod udostępnionych przez `FormEditor`.
+
+**Czy liczba elementów, które mogę dodać do pola listy, jest ograniczona?**  
+Aspose.PDF nie nakłada żadnych ograniczeń na platformę .NET, ale praktyczne ograniczenia mogą zależeć od wydajności i użyteczności.
+
+**Jak radzić sobie z błędami podczas pracy z formularzami PDF?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami i rejestrować wszelkie problemy w celu debugowania.
+
+**Czy mogę dodać inne typy pól używając Aspose.PDF?**  
+Oczywiście! Aspose.PDF obsługuje różne typy pól, w tym pola tekstowe, pola wyboru, przyciski radiowe i inne.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)
 - [Pobierać](https://releases.aspose.com/pdf/net/)

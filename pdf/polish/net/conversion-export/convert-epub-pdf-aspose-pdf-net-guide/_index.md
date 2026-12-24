@@ -142,16 +142,21 @@ Gotowy, aby spróbować? Wdróż te kroki w swoim projekcie już dziś!
 ## Sekcja FAQ
 
 ### Często zadawane pytania:
-1. **Jaki jest główny cel konwersji plików EPUB do PDF?**
-   - Aby uczynić e-booki bardziej dostępnymi na różnych platformach, na których powszechnie obsługiwane są pliki PDF.
-2. **Czy mogę konwertować wiele plików jednocześnie korzystając z Aspose.PDF?**
-   - Tak, można przeglądać wiele plików EPUB i stosować tę samą logikę konwersji do przetwarzania wsadowego.
-3. **Co powinienem zrobić, jeśli podczas konwersji wystąpi błąd?**
-   - Sprawdź kod obsługi wyjątków, aby zrozumieć konkretny problem i rozwiązać go.
-4. **Czy bezpłatna wersja próbna Aspose.PDF ma jakieś ograniczenia?**
-   - Bezpłatna wersja próbna może wiązać się z pewnymi ograniczeniami użytkowania, dlatego należy rozważyć wykupienie licencji tymczasowej lub pełnej, aby uzyskać dostęp do rozszerzonych funkcji.
-5. **Jak mogę zoptymalizować wydajność konwersji w aplikacji .NET?**
-   - Stosuj efektywne metody kodowania i dobrze zarządzaj zasobami, aby zapewnić płynne przetwarzanie.
+
+**Jaki jest główny cel konwersji plików EPUB do PDF?**  
+Aby uczynić e-booki bardziej dostępnymi na różnych platformach, na których powszechnie obsługiwane są pliki PDF.
+
+**Czy mogę konwertować wiele plików jednocześnie korzystając z Aspose.PDF?**  
+Tak, można przeglądać wiele plików EPUB i stosować tę samą logikę konwersji do przetwarzania wsadowego.
+
+**Co powinienem zrobić, jeśli podczas konwersji wystąpi błąd?**  
+Sprawdź kod obsługi wyjątków, aby zrozumieć konkretny problem i rozwiązać go.
+
+**Czy bezpłatna wersja próbna Aspose.PDF ma jakieś ograniczenia?**  
+Bezpłatna wersja próbna może wiązać się z pewnymi ograniczeniami użytkowania, dlatego należy rozważyć wykupienie licencji tymczasowej lub pełnej, aby uzyskać dostęp do rozszerzonych funkcji.
+
+**Jak mogę zoptymalizować wydajność konwersji w aplikacji .NET?**  
+Stosuj efektywne metody kodowania i dobrze zarządzaj zasobami, aby zapewnić płynne przetwarzanie.
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/).

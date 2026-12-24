@@ -143,16 +143,21 @@ Excluir páginas específicas de um PDF é simples com o Aspose.PDF para .NET. S
 Sinta-se à vontade para tentar implementar esta solução em seu próximo aplicativo .NET!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Use práticas que economizem memória, como processar documentos página por página, sempre que possível.
-2. **Posso excluir páginas de vários PDFs de uma só vez?**
-   - Sim, itere sobre uma coleção de PDFs e aplique o processo de exclusão a cada um deles.
-3. **E se minha licença estiver prestes a expirar durante o desenvolvimento?**
-   - Prolongue seu teste ou adquira uma licença temporária para acesso ininterrupto.
-4. **Como soluciono erros de caminho de arquivo?**
-   - Verifique se os caminhos estão corretos, acessíveis e use caminhos absolutos para evitar ambiguidade.
-5. **Posso integrar o Aspose.PDF com serviços de nuvem?**
-   - Sim, a Aspose oferece APIs de nuvem que permitem integração com diversas plataformas de nuvem.
+
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Use práticas que economizem memória, como processar documentos página por página, sempre que possível.
+
+**Posso excluir páginas de vários PDFs de uma só vez?**  
+Sim, itere sobre uma coleção de PDFs e aplique o processo de exclusão a cada um deles.
+
+**E se minha licença estiver prestes a expirar durante o desenvolvimento?**  
+Prolongue seu teste ou adquira uma licença temporária para acesso ininterrupto.
+
+**Como soluciono erros de caminho de arquivo?**  
+Verifique se os caminhos estão corretos, acessíveis e use caminhos absolutos para evitar ambiguidade.
+
+**Posso integrar o Aspose.PDF com serviços de nuvem?**  
+Sim, a Aspose oferece APIs de nuvem que permitem integração com diversas plataformas de nuvem.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

@@ -129,20 +129,20 @@ Explore a extensa documentação ou experimente outros recursos, como extração
 
 ## Seção de perguntas frequentes
 
-1. **O que são metadados XMP?**
-   - XMP (Extensible Metadata Platform) é um padrão para gerenciar metainformações sobre documentos e mídias digitais.
+**O que são metadados XMP?**  
+XMP (Extensible Metadata Platform) é um padrão para gerenciar metainformações sobre documentos e mídias digitais.
 
-2. **Como lidar com arquivos PDF grandes com o Aspose.PDF?**
-   - Use práticas eficientes de manuseio de arquivos, carregue apenas as partes necessárias do documento quando possível e garanta o descarte adequado dos objetos.
+**Como lidar com arquivos PDF grandes com o Aspose.PDF?**  
+Use práticas eficientes de manuseio de arquivos, carregue apenas as partes necessárias do documento quando possível e garanta o descarte adequado dos objetos.
 
-3. **Posso modificar metadados existentes em um PDF usando o Aspose.PDF?**
-   - Sim, você pode ler e substituir campos de metadados existentes em um documento PDF.
+**Posso modificar metadados existentes em um PDF usando o Aspose.PDF?**  
+Sim, você pode ler e substituir campos de metadados existentes em um documento PDF.
 
-4. **Quais são alguns erros comuns ao definir metadados XMP?**
-   - Problemas comuns incluem registro incorreto de namespace ou tentativa de acessar propriedades de metadados inexistentes.
+**Quais são alguns erros comuns ao definir metadados XMP?**  
+Problemas comuns incluem registro incorreto de namespace ou tentativa de acessar propriedades de metadados inexistentes.
 
-5. **Há suporte para processamento em lote de vários PDFs?**
-   - O Aspose.PDF suporta iteração em diretórios de arquivos PDF e aplicação de operações em um loop, permitindo processamento em lote.
+**Há suporte para processamento em lote de vários PDFs?**  
+O Aspose.PDF suporta iteração em diretórios de arquivos PDF e aplicação de operações em um loop, permitindo processamento em lote.
 
 ## Recursos
 

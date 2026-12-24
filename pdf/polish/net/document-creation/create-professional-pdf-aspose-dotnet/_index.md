@@ -179,20 +179,21 @@ W tym samouczku sprawdziliśmy, jak używać Aspose.PDF dla .NET, aby skonfiguro
 - Rozważ integrację Aspose.PDF z większymi przepływami pracy lub aplikacjami służącymi do automatycznego przetwarzania dokumentów.
 
 ## Sekcja FAQ
-1. **Jak skonfigurować licencję próbną dla Aspose.PDF?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję umożliwiającą pełny dostęp do wszystkich funkcji w okresie testowym.
 
-2. **Czy mogę dynamicznie zmieniać rozmiar strony w mojej aplikacji?**
-   - Tak, możesz ustawić różne wymiary dla każdej strony za pomocą `PageInfo.Width` I `PageInfo.Height`.
+**Jak skonfigurować licencję próbną dla Aspose.PDF?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję umożliwiającą pełny dostęp do wszystkich funkcji w okresie testowym.
 
-3. **Jakie są najczęstsze problemy przy ustawianiu marż?**
-   - Upewnij się, że wartości marginesów nie przekraczają połowy szerokości lub wysokości strony, aby uniknąć przycinania treści.
+**Czy mogę dynamicznie zmieniać rozmiar strony w mojej aplikacji?**  
+Tak, możesz ustawić różne wymiary dla każdej strony za pomocą `PageInfo.Width` I `PageInfo.Height`.
 
-4. **Jak wydajnie obsługiwać duże pliki PDF?**
-   - Do odczytu i zapisu należy używać strumieni, a po użyciu usuwać obiekty natychmiast, aby zwolnić pamięć.
+**Jakie są najczęstsze problemy przy ustawianiu marż?**  
+Upewnij się, że wartości marginesów nie przekraczają połowy szerokości lub wysokości strony, aby uniknąć przycinania treści.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**
-   - Ten [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) zawiera obszerne przykłady kodu i przewodniki.
+**Jak wydajnie obsługiwać duże pliki PDF?**  
+Do odczytu i zapisu należy używać strumieni, a po użyciu usuwać obiekty natychmiast, aby zwolnić pamięć.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?**  
+Ten [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) zawiera obszerne przykłady kodu i przewodniki.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

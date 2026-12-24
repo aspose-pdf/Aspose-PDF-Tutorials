@@ -148,16 +148,21 @@ Készen állsz a PDF-kezelés átalakítására? Próbáld ki ezeket a megoldás
 
 ## GYIK szekció
 ### Gyakori kérdések
-1. **Hogyan állíthatok be egy szövegmezőt opcionálisként a kötelező helyett?**
-   - Használat `PropertyFlag.Optional` a mező attribútumának beállításakor.
-2. **Alkalmazhatom ezeket a technikákat ASP.NET alkalmazásokban?**
-   - Abszolút! Az Aspose.PDF kompatibilis a webes alkalmazásokkal.
-3. **Mi van, ha a PDF-ben vannak olyan meglévő mezők, amelyeket módosítani kell?**
-   - Töltse be a dokumentumot és használja `FormEditor` a meglévő mezők módosításához a fent bemutatott módon.
-4. **Hogyan kezelhetem a mezőattribútumok beállításakor előforduló hibákat?**
-   - Implementálj try-catch blokkokat a kódod köré a robusztus hibakezelés érdekében.
-5. **Van-e korlátozás a PDF-hez hozzáadható mezők számára?**
-   - Bár nincs explicit korlátozás, a teljesítmény romolhat a túlzott mezőmanipulációval.
+
+**Hogyan állíthatok be egy szövegmezőt opcionálisként a kötelező helyett?**  
+Használat `PropertyFlag.Optional` a mező attribútumának beállításakor.
+
+**Alkalmazhatom ezeket a technikákat ASP.NET alkalmazásokban?**  
+Abszolút! Az Aspose.PDF kompatibilis a webes alkalmazásokkal.
+
+**Mi van, ha a PDF-ben vannak olyan meglévő mezők, amelyeket módosítani kell?**  
+Töltse be a dokumentumot és használja `FormEditor` a meglévő mezők módosításához a fent bemutatott módon.
+
+**Hogyan kezelhetem a mezőattribútumok beállításakor előforduló hibákat?**  
+Implementálj try-catch blokkokat a kódod köré a robusztus hibakezelés érdekében.
+
+**Van-e korlátozás a PDF-hez hozzáadható mezők számára?**  
+Bár nincs explicit korlátozás, a teljesítmény romolhat a túlzott mezőmanipulációval.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)

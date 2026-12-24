@@ -160,20 +160,20 @@ Artık Aspose.PDF for .NET kullanarak PDF sayfalarını resimlere nasıl dönü�
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.PDF kullanarak PDF sayfalarını diğer resim formatlarına dönüştürebilir miyim?**
-   - Evet, PDF sayfalarını PNG veya TIFF'e de dönüştürebilirsiniz. `JpegDevice` sınıfı ilgili cihaz sınıfına.
+**Aspose.PDF kullanarak PDF sayfalarını diğer resim formatlarına dönüştürebilir miyim?**  
+Evet, PDF sayfalarını PNG veya TIFF'e de dönüştürebilirsiniz. `JpegDevice` sınıfı ilgili cihaz sınıfına.
 
-2. **Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - İstisnaları etkili bir şekilde yakalamak ve işlemek için kodunuzun etrafına try-catch blokları uygulayın.
+**Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları etkili bir şekilde yakalamak ve işlemek için kodunuzun etrafına try-catch blokları uygulayın.
 
-3. **Aspose.PDF ticari kullanım için ücretsiz mi?**
-   - Deneme sürümü mevcut ancak ticari kullanım için lisans satın almanız gerekiyor.
+**Aspose.PDF ticari kullanım için ücretsiz mi?**  
+Deneme sürümü mevcut ancak ticari kullanım için lisans satın almanız gerekiyor.
 
-4. **Görüntü kalitesini ve çözünürlüğü dinamik olarak ayarlayabilir miyim?**
-   - Evet, parametreler kalite ve çözünürlük açısından özel ihtiyaçlarınıza göre ayarlanabilir.
+**Görüntü kalitesini ve çözünürlüğü dinamik olarak ayarlayabilir miyim?**  
+Evet, parametreler kalite ve çözünürlük açısından özel ihtiyaçlarınıza göre ayarlanabilir.
 
-5. **Büyük PDF'lerde bellek yönetimi için en iyi uygulamalar nelerdir?**
-   - Akışları verimli kullanın ve bellek kullanımını yönetmek için, belgeler çok büyükse onları parçalara ayırarak işlemeyi düşünün.
+**Büyük PDF'lerde bellek yönetimi için en iyi uygulamalar nelerdir?**  
+Akışları verimli kullanın ve bellek kullanımını yönetmek için, belgeler çok büyükse onları parçalara ayırarak işlemeyi düşünün.
 
 ## Kaynaklar
 

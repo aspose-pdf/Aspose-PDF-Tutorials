@@ -141,20 +141,21 @@ Mit Aspose.PDF für .NET können Sie nun problemlos mehrschichtige PDFs erstelle
 Bereit, tiefer einzutauchen? Beginnen Sie noch heute mit dem Experimentieren!
 
 ## FAQ-Bereich (H2)
-1. **Wie kann ich den Schriftstil in meiner PDF-Datei ändern?**
-   - Verwenden `TextState.FontStyle` innerhalb eines `TextFragment`.
 
-2. **Was ist, wenn meine Bilder nicht richtig angezeigt werden?**
-   - Stellen Sie sicher, dass die Bildpfade korrekt und zugänglich sind.
+**Wie kann ich den Schriftstil in meiner PDF-Datei ändern?**  
+Verwenden `TextState.FontStyle` innerhalb eines `TextFragment`.
 
-3. **Kann Aspose.PDF zur Stapelverarbeitung von Dokumenten verwendet werden?**
-   - Ja, es unterstützt die effiziente Handhabung mehrerer Dateien.
+**Was ist, wenn meine Bilder nicht richtig angezeigt werden?**  
+Stellen Sie sicher, dass die Bildpfade korrekt und zugänglich sind.
 
-4. **Wie gehe ich mit Lizenzproblemen mit Aspose.PDF um?**
-   - Weitere Informationen finden Sie im [Aspose Kauf](https://purchase.aspose.com/buy) Seite für Lizenzdetails.
+**Kann Aspose.PDF zur Stapelverarbeitung von Dokumenten verwendet werden?**  
+Ja, es unterstützt die effiziente Handhabung mehrerer Dateien.
 
-5. **Welche allgemeinen Schritte zur Fehlerbehebung gibt es, wenn meine PDF-Datei nicht gespeichert wird?**
-   - Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie die ordnungsgemäße Initialisierung des Dokumentobjekts sicher.
+**Wie gehe ich mit Lizenzproblemen mit Aspose.PDF um?**  
+Weitere Informationen finden Sie im [Aspose Kauf](https://purchase.aspose.com/buy) Seite für Lizenzdetails.
+
+**Welche allgemeinen Schritte zur Fehlerbehebung gibt es, wenn meine PDF-Datei nicht gespeichert wird?**  
+Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie die ordnungsgemäße Initialisierung des Dokumentobjekts sicher.
 
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/)

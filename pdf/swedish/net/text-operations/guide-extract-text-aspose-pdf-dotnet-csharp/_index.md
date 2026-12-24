@@ -130,16 +130,21 @@ Du har bemästrat grunderna i att extrahera text från PDF-dokument med Aspose.P
 Vi uppmuntrar dig att implementera den här lösningen i dina projekt. Om du har frågor är du välkommen att kontakta oss via supportforumen.
 
 ## FAQ-sektion
-1. **Hur hanterar jag textutvinning från flersidiga PDF-filer?**
-   - Använda `ExtractText()` metoden iterativt för varje sida om det behövs, eller låt Aspose.PDF hantera den internt som visas i exemplet.
-2. **Kan jag extrahera text från lösenordsskyddade PDF-filer?**
-   - Ja, ange lösenord med metoder som tillhandahålls av Aspose.PDF för att dekryptera och extrahera text från skyddade filer.
-3. **Vilka alternativ finns det till Aspose.PDF för textutvinning?**
-   - Bibliotek som iTextSharp eller PdfFocus erbjuder PDF-manipulationsfunktioner, men Aspose.PDF är känt för sin robusthet och sitt stöd.
-4. **Hur förbättrar jag prestandan för mitt program med Aspose.PDF?**
-   - Optimera genom att hantera minne effektivt och överväga asynkron bearbetning där det är tillämpligt.
-5. **Finns det en gratisversion av Aspose.PDF tillgänglig?**
-   - En begränsad 30-dagars provperiod är tillgänglig, tillsammans med ett tillfälligt licensalternativ för förlängd utvärdering.
+
+**Hur hanterar jag textutvinning från flersidiga PDF-filer?**  
+Använda `ExtractText()` metoden iterativt för varje sida om det behövs, eller låt Aspose.PDF hantera den internt som visas i exemplet.
+
+**Kan jag extrahera text från lösenordsskyddade PDF-filer?**  
+Ja, ange lösenord med metoder som tillhandahålls av Aspose.PDF för att dekryptera och extrahera text från skyddade filer.
+
+**Vilka alternativ finns det till Aspose.PDF för textutvinning?**  
+Bibliotek som iTextSharp eller PdfFocus erbjuder PDF-manipulationsfunktioner, men Aspose.PDF är känt för sin robusthet och sitt stöd.
+
+**Hur förbättrar jag prestandan för mitt program med Aspose.PDF?**  
+Optimera genom att hantera minne effektivt och överväga asynkron bearbetning där det är tillämpligt.
+
+**Finns det en gratisversion av Aspose.PDF tillgänglig?**  
+En begränsad 30-dagars provperiod är tillgänglig, tillsammans med ett tillfälligt licensalternativ för förlängd utvärdering.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

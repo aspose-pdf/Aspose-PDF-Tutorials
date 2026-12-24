@@ -146,16 +146,20 @@ By following this guide, you've learned how to digitally sign PDFs using Aspose.
 
 ## FAQ Section
 
-1. **What is PKCS#1?**
-   - A cryptographic standard for secure signature creation.
-2. **How do I obtain a free trial of Aspose.PDF?**
-   - Visit the [Free Trial](https://releases.aspose.com/pdf/net/) page on their website.
-3. **Can I sign multiple pages in one go?**
-   - Yes, you can specify different signature details for each page.
-4. **What if my digital signature isn't appearing correctly?**
-   - Check your rectangle settings and image paths.
-5. **How secure is Aspose.PDF's signing process?**
-   - It uses industry-standard encryption methods ensuring robust security.
+**What is PKCS#1?**  
+A cryptographic standard for secure signature creation.
+
+**How do I obtain a free trial of Aspose.PDF?**  
+Visit the [Free Trial](https://releases.aspose.com/pdf/net/) page on their website.
+
+**Can I sign multiple pages in one go?**  
+Yes, you can specify different signature details for each page.
+
+**What if my digital signature isn't appearing correctly?**  
+Check your rectangle settings and image paths.
+
+**How secure is Aspose.PDF's signing process?**  
+It uses industry-standard encryption methods ensuring robust security.
 
 ## Resources
 

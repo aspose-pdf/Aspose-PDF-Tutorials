@@ -134,16 +134,21 @@ Ora hai imparato come estrarre i segnalibri dai file PDF utilizzando Aspose.PDF 
 Esplora altre funzionalità di Aspose.PDF, come la modifica o l'aggiunta di segnalibri, e valuta l'integrazione della tua soluzione in sistemi più ampi per una migliore automazione del flusso di lavoro.
 
 ## Sezione FAQ
-1. **Cos'è un segnalibro in un PDF?**
-   - Un segnalibro funziona come un collegamento interattivo a sezioni specifiche all'interno di un documento PDF.
-2. **Posso estrarre i segnalibri dai PDF crittografati?**
-   - Sì, ma avrai bisogno delle autorizzazioni appropriate o della chiave di decrittazione.
-3. **Come gestisco gli errori durante l'estrazione?**
-   - Implementare blocchi try-catch e consultare la documentazione di Aspose.PDF per codici di errore e tecniche di gestione.
-4. **È possibile modificare i segnalibri esistenti?**
-   - Assolutamente! Usa `EditBookmark` metodi disponibili nella classe PdfBookmarkEditor.
-5. **Aspose.PDF può gestire l'elaborazione batch di più PDF?**
-   - Sì, è possibile scorrere una directory di file e applicare la logica di estrazione a ciascun documento.
+
+**Cos'è un segnalibro in un PDF?**  
+Un segnalibro funziona come un collegamento interattivo a sezioni specifiche all'interno di un documento PDF.
+
+**Posso estrarre i segnalibri dai PDF crittografati?**  
+Sì, ma avrai bisogno delle autorizzazioni appropriate o della chiave di decrittazione.
+
+**Come gestisco gli errori durante l'estrazione?**  
+Implementare blocchi try-catch e consultare la documentazione di Aspose.PDF per codici di errore e tecniche di gestione.
+
+**È possibile modificare i segnalibri esistenti?**  
+Assolutamente! Usa `EditBookmark` metodi disponibili nella classe PdfBookmarkEditor.
+
+**Aspose.PDF può gestire l'elaborazione batch di più PDF?**  
+Sì, è possibile scorrere una directory di file e applicare la logica di estrazione a ciascun documento.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

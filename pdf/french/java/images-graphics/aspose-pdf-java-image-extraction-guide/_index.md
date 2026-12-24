@@ -134,16 +134,21 @@ Vous avez appris à extraire et enregistrer des images de fichiers PDF avec Aspo
 Prêt à essayer ? Mettez ces techniques en pratique dans votre prochain projet et constatez la différence !
 
 ## Section FAQ
-1. **Comment installer Aspose.PDF pour Java à l'aide de Maven ?**  
-   Ajoutez l'extrait de dépendance fourni ci-dessus à votre `pom.xml`.
-2. **Puis-je extraire des images de toutes les pages d’un PDF ?**  
-   Oui, parcourez la collection d'images de chaque page avec une boucle.
-3. **Que faire si mon PDF est protégé par un mot de passe ?**  
-   Aspose.PDF prend en charge l'ouverture de documents cryptés à l'aide de la méthode de décryptage appropriée.
-4. **Comment optimiser l’utilisation de la mémoire lors du traitement de fichiers PDF volumineux ?**  
-   Utilisez le traitement par lots et gérez efficacement les flux de ressources.
-5. **Aspose.PDF Java est-il adapté aux applications d'entreprise ?**  
-   Absolument, ses fonctionnalités robustes le rendent idéal pour les environnements à forte demande.
+
+**Comment installer Aspose.PDF pour Java à l'aide de Maven ?**  
+Ajoutez l'extrait de dépendance fourni ci-dessus à votre `pom.xml`.
+
+**Puis-je extraire des images de toutes les pages d’un PDF ?**  
+Oui, parcourez la collection d'images de chaque page avec une boucle.
+
+**Que faire si mon PDF est protégé par un mot de passe ?**  
+Aspose.PDF prend en charge l'ouverture de documents cryptés à l'aide de la méthode de décryptage appropriée.
+
+**Comment optimiser l’utilisation de la mémoire lors du traitement de fichiers PDF volumineux ?**  
+Utilisez le traitement par lots et gérez efficacement les flux de ressources.
+
+**Aspose.PDF Java est-il adapté aux applications d'entreprise ?**  
+Absolument, ses fonctionnalités robustes le rendent idéal pour les environnements à forte demande.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -136,16 +136,21 @@ Sie sollten nun sicher sein, PDFs mit Aspose.PDF für .NET zu laden, zu speicher
 Bereit für den nächsten Schritt? Tauchen Sie tiefer in die umfangreiche Dokumentation von Aspose.PDF ein und experimentieren Sie mit allen Funktionen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF für .NET?**
-   - Es handelt sich um eine Bibliothek zum Erstellen, Bearbeiten und Verarbeiten von PDF-Dateien in .NET-Anwendungen.
-2. **Wie installiere ich Aspose.PDF in meinem Projekt?**
-   - Verwenden Sie den NuGet-Paketmanager oder die .NET-CLI wie oben gezeigt, um es nahtlos hinzuzufügen.
-3. **Kann ich die Zoomeinstellungen dynamisch an den Inhalt anpassen?**
-   - Ja, mit `PdfPageEditor`können Sie die Zoomstufen entsprechend der Seitenabmessungen konfigurieren.
-4. **Welche Lizenzen sind für Aspose.PDF verfügbar?**
-   - Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz zur Evaluierung oder der vollständige Kauf für die kommerzielle Nutzung.
-5. **Wie optimiere ich die PDF-Verarbeitungsleistung in .NET?**
-   - Entsorgen Sie Objekte umgehend und nutzen Sie effiziente Algorithmen für die Handhabung großer Dateien.
+
+**Was ist Aspose.PDF für .NET?**  
+Es handelt sich um eine Bibliothek zum Erstellen, Bearbeiten und Verarbeiten von PDF-Dateien in .NET-Anwendungen.
+
+**Wie installiere ich Aspose.PDF in meinem Projekt?**  
+Verwenden Sie den NuGet-Paketmanager oder die .NET-CLI wie oben gezeigt, um es nahtlos hinzuzufügen.
+
+**Kann ich die Zoomeinstellungen dynamisch an den Inhalt anpassen?**  
+Ja, mit `PdfPageEditor`können Sie die Zoomstufen entsprechend der Seitenabmessungen konfigurieren.
+
+**Welche Lizenzen sind für Aspose.PDF verfügbar?**  
+Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz zur Evaluierung oder der vollständige Kauf für die kommerzielle Nutzung.
+
+**Wie optimiere ich die PDF-Verarbeitungsleistung in .NET?**  
+Entsorgen Sie Objekte umgehend und nutzen Sie effiziente Algorithmen für die Handhabung großer Dateien.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

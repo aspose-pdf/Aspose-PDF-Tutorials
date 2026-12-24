@@ -109,16 +109,21 @@ doc.save(outputDir + "/output.pdf");
 **后续步骤：** 尝试在示例项目中实现此解决方案，以加深您的理解。尝试使用其他元数据字段，并观察它们如何影响文档的结构和大小。
 
 ## 常见问题解答部分
-1. **我可以从 PDF 中删除所有元数据吗？**
-   - 是的，你可以使用以下方法循环遍历所有条目 `doc.getMetadata().itemNames()` 并通过调用删除每一个 `removeItemByKey`。
-2. **Aspose.PDF for Java 可以免费使用吗？**
-   - 您可以下载免费试用版进行评估。如需在生产环境中使用完整功能，则需要购买。
-3. **如何验证元数据删除？**
-   - 使用 PDF 阅读器（如 Adobe Acrobat）或在线工具检查文档的属性并确保指定的条目不再存在。
-4. **如果库版本发生变化怎么办？**
-   - 始终参考 [Aspose 文档](https://reference.aspose.com/pdf/java/) 了解版本兼容性和新功能的最新更新。
-5. **我可以将 Aspose.PDF 与其他编程语言一起使用吗？**
-   - 是的，Aspose 提供适用于各种平台的库，包括 .NET、C++、Android 等。请查看他们的 [官方网站](https://products.aspose.com/pdf) 了解详情。
+
+**我可以从 PDF 中删除所有元数据吗？**  
+是的，你可以使用以下方法循环遍历所有条目 `doc.getMetadata().itemNames()` 并通过调用删除每一个 `removeItemByKey`。
+
+**Aspose.PDF for Java 可以免费使用吗？**  
+您可以下载免费试用版进行评估。如需在生产环境中使用完整功能，则需要购买。
+
+**如何验证元数据删除？**  
+使用 PDF 阅读器（如 Adobe Acrobat）或在线工具检查文档的属性并确保指定的条目不再存在。
+
+**如果库版本发生变化怎么办？**  
+始终参考 [Aspose 文档](https://reference.aspose.com/pdf/java/) 了解版本兼容性和新功能的最新更新。
+
+**我可以将 Aspose.PDF 与其他编程语言一起使用吗？**  
+是的，Aspose 提供适用于各种平台的库，包括 .NET、C++、Android 等。请查看他们的 [官方网站](https://products.aspose.com/pdf) 了解详情。
 
 ## 资源
 - **文档：** 详细的 API 参考可以在 [Aspose PDF Java 文档页面](https://reference。aspose.com/pdf/java/).

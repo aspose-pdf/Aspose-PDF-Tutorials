@@ -177,16 +177,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak tworzyć i manip
 - Aby zwiększyć wydajność, rozważ zautomatyzowanie procesów generowania plików PDF w swoich aplikacjach.
 
 ## Sekcja FAQ
-1. **Czy mogę obrócić tekst o dowolny kąt?**
-   - Tak, `Rotation` Nieruchomość obsługuje szeroki zakres kątów, aby spełnić Twoje potrzeby.
-2. **Jak dynamicznie zmienić rozmiar czcionki?**
-   - Dostosuj `FontSize` atrybut w ramach `TextState` obiekt dla każdego fragmentu tekstu.
-3. **Co się stanie, jeśli obrócony tekst będzie nachodził na inne elementy?**
-   - Eksperymentuj z różnymi pozycjami początkowymi lub dostosuj układ strony, aby zapobiec nakładaniu się elementów.
-4. **Czy istnieje możliwość zapisywania plików PDF w trybie wsadowym?**
-   - Mimo że Aspose.PDF nie obsługuje natywnego zapisywania wsadowego, można przeglądać wiele dokumentów i programowo stosować ten sam proces.
-5. **Jak postępować w przypadku licencjonowania do użytku komercyjnego?**
-   - W przypadku projektów komercyjnych należy zakupić licencję lub skontaktować się z Aspose, aby uzyskać więcej szczegółów na temat rozwiązań dla przedsiębiorstw.
+
+**Czy mogę obrócić tekst o dowolny kąt?**  
+Tak, `Rotation` Nieruchomość obsługuje szeroki zakres kątów, aby spełnić Twoje potrzeby.
+
+**Jak dynamicznie zmienić rozmiar czcionki?**  
+Dostosuj `FontSize` atrybut w ramach `TextState` obiekt dla każdego fragmentu tekstu.
+
+**Co się stanie, jeśli obrócony tekst będzie nachodził na inne elementy?**  
+Eksperymentuj z różnymi pozycjami początkowymi lub dostosuj układ strony, aby zapobiec nakładaniu się elementów.
+
+**Czy istnieje możliwość zapisywania plików PDF w trybie wsadowym?**  
+Mimo że Aspose.PDF nie obsługuje natywnego zapisywania wsadowego, można przeglądać wiele dokumentów i programowo stosować ten sam proces.
+
+**Jak postępować w przypadku licencjonowania do użytku komercyjnego?**  
+W przypadku projektów komercyjnych należy zakupić licencję lub skontaktować się z Aspose, aby uzyskać więcej szczegółów na temat rozwiązań dla przedsiębiorstw.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

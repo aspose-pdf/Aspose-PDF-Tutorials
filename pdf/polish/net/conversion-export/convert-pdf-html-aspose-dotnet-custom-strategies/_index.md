@@ -212,13 +212,18 @@ Teraz wiesz, jak przekonwertować PDF do HTML za pomocą Aspose.PDF dla .NET ze 
 Gotowy, aby pójść dalej? Spróbuj wdrożyć to rozwiązanie w swoich projektach!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF for .NET?**
-   - Jest to biblioteka umożliwiająca przetwarzanie plików PDF, w tym ich konwersję i edycję.
-2. **Czy mogę wydajnie konwertować duże pliki PDF?**
-   - Tak, poprzez optymalizację zarządzania pamięcią i strategii przetwarzania.
-3. **Czy istnieją jakieś ograniczenia przy korzystaniu z niestandardowych strategii oszczędzania?**
-   - Indywidualnie dostosowane strategie oferują dużą elastyczność, ale wymagają starannej realizacji, aby zapewnić pożądane rezultaty.
-4. **Jak mogę rozwiązać typowe problemy występujące podczas konwersji?**
-   - Porady dotyczące rozwiązywania problemów znajdziesz w dokumentacji Aspose.PDF, a pomoc znajdziesz na forach społeczności.
-5. **Czy istnieje możliwość podglądu przekonwertowanego pliku HTML przed jego zapisaniem?**
-   - Choć bezpośredni podgląd nie jest dostępny, możesz zapisać wyniki tymczasowe i wyświetlić je w przeglądarce internetowej w celu ich weryfikacji.
+
+**Do czego służy Aspose.PDF for .NET?**  
+Jest to biblioteka umożliwiająca przetwarzanie plików PDF, w tym ich konwersję i edycję.
+
+**Czy mogę wydajnie konwertować duże pliki PDF?**  
+Tak, poprzez optymalizację zarządzania pamięcią i strategii przetwarzania.
+
+**Czy istnieją jakieś ograniczenia przy korzystaniu z niestandardowych strategii oszczędzania?**  
+Indywidualnie dostosowane strategie oferują dużą elastyczność, ale wymagają starannej realizacji, aby zapewnić pożądane rezultaty.
+
+**Jak mogę rozwiązać typowe problemy występujące podczas konwersji?**  
+Porady dotyczące rozwiązywania problemów znajdziesz w dokumentacji Aspose.PDF, a pomoc znajdziesz na forach społeczności.
+
+**Czy istnieje możliwość podglądu przekonwertowanego pliku HTML przed jego zapisaniem?**  
+Choć bezpośredni podgląd nie jest dostępny, możesz zapisać wyniki tymczasowe i wyświetlić je w przeglądarce internetowej w celu ich weryfikacji.

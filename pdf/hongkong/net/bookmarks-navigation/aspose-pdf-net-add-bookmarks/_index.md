@@ -155,20 +155,20 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY\\AddBookmark_out.pdf");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF .NET？**
-   - 它是一個庫，允許開發人員使用 C# 等 .NET 語言以程式設計方式建立、修改和操作 PDF 文件。
-   
-2. **如何開始使用 Aspose.PDF for .NET？**
-   - 按照設定部分所述，透過 NuGet 或套件管理器安裝套件。
+**什麼是 Aspose.PDF .NET？**  
+它是一個庫，允許開發人員使用 C# 等 .NET 語言以程式設計方式建立、修改和操作 PDF 文件。
 
-3. **我可以為單一 PDF 文件新增多個書籤嗎？**
-   - 是的，您可以建立並新增多個 `OutlineItemCollection` 物件到同一文件的大綱集合。
+**如何開始使用 Aspose.PDF for .NET？**  
+按照設定部分所述，透過 NuGet 或套件管理器安裝套件。
 
-4. **新增書籤時有哪些常見問題？**
-   - 常見問題包括檔案路徑不正確以及與 Aspose.PDF 庫的版本相容性問題。
+**我可以為單一 PDF 文件新增多個書籤嗎？**  
+是的，您可以建立並新增多個 `OutlineItemCollection` 物件到同一文件的大綱集合。
 
-5. **在哪裡可以找到更多關於 Aspose.PDF for .NET 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 或探索他們的 [支援論壇](https://forum.aspose.com/c/pdf/10) 以獲得額外的幫助和指導。
+**新增書籤時有哪些常見問題？**  
+常見問題包括檔案路徑不正確以及與 Aspose.PDF 庫的版本相容性問題。
+
+**在哪裡可以找到更多關於 Aspose.PDF for .NET 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 或探索他們的 [支援論壇](https://forum.aspose.com/c/pdf/10) 以獲得額外的幫助和指導。
 
 ## 資源
 

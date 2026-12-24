@@ -146,16 +146,20 @@ Voor meer informatie kunt u ook dieper ingaan op de andere functies van Aspose.P
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar waarmee u tijdelijk volledige toegang hebt.
-2. **Wat zijn de systeemvereisten?**
-   - .NET Framework 4.0 of later en compatibele IDE's zoals Visual Studio.
-3. **Hoe ga ik om met uitzonderingen tijdens samenvoeging?**
-   - Implementeer try-catch-blokken om potentiële IOExceptions effectief te beheren.
-4. **Kunnen er lege pagina's worden toegevoegd tussen PDF-bestanden?**
-   - Ja, u kunt tussen uw documenten zoveel lege pagina's invoegen als nodig is.
-5. **Zit er een limiet aan het aantal PDF-bestanden dat ik kan samenvoegen?**
-   - Aspose.PDF stelt geen expliciete limiet; de prestaties kunnen echter variëren, afhankelijk van de bestandsgrootte en het aantal bestanden.
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar waarmee u tijdelijk volledige toegang hebt.
+
+**Wat zijn de systeemvereisten?**  
+.NET Framework 4.0 of later en compatibele IDE's zoals Visual Studio.
+
+**Hoe ga ik om met uitzonderingen tijdens samenvoeging?**  
+Implementeer try-catch-blokken om potentiële IOExceptions effectief te beheren.
+
+**Kunnen er lege pagina's worden toegevoegd tussen PDF-bestanden?**  
+Ja, u kunt tussen uw documenten zoveel lege pagina's invoegen als nodig is.
+
+**Zit er een limiet aan het aantal PDF-bestanden dat ik kan samenvoegen?**  
+Aspose.PDF stelt geen expliciete limiet; de prestaties kunnen echter variëren, afhankelijk van de bestandsgrootte en het aantal bestanden.
 
 ## Bronnen
 

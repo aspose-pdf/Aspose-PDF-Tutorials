@@ -151,20 +151,20 @@ Artık, Java için Aspose.PDF kullanarak PDF açıklamalarını nasıl açıp d�
 
 ## SSS Bölümü
 
-1. **Aspose.PDF nedir?**
-   - Aspose.PDF for Java, geliştiricilerin Java uygulamaları içerisinde PDF dosyaları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan bir kütüphanedir.
+**Aspose.PDF nedir?**  
+Aspose.PDF for Java, geliştiricilerin Java uygulamaları içerisinde PDF dosyaları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan bir kütüphanedir.
 
-2. **Aspose.PDF'de lisansları nasıl işlerim?**
-   - Geçici bir lisans için başvuruda bulunabilir veya şu adresten satın alabilirsiniz: [satın alma portalı](https://purchase.aspose.com/buy).
+**Aspose.PDF'de lisansları nasıl işlerim?**  
+Geçici bir lisans için başvuruda bulunabilir veya şu adresten satın alabilirsiniz: [satın alma portalı](https://purchase.aspose.com/buy).
 
-3. **Birden fazla sayfayı aynı anda işleyebilir miyim?**
-   - Evet, her sayfada yineleme yapabilir ve ilk sayfayı işlediğimiz şekilde açıklamalara erişebilirsiniz.
+**Birden fazla sayfayı aynı anda işleyebilir miyim?**  
+Evet, her sayfada yineleme yapabilir ve ilk sayfayı işlediğimiz şekilde açıklamalara erişebilirsiniz.
 
-4. **Aspose.PDF Java açık kaynaklı mıdır?**
-   - Hayır, bu değerlendirme amaçlı ücretsiz deneme sürümlerinin sunulduğu ticari bir kütüphanedir.
+**Aspose.PDF Java açık kaynaklı mıdır?**  
+Hayır, bu değerlendirme amaçlı ücretsiz deneme sürümlerinin sunulduğu ticari bir kütüphanedir.
 
-5. **Aspose.PDF'e nasıl katkıda bulunabilirim veya sorunları nasıl bildirebilirim?**
-   - Destek ve geri bildirim için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/pdf/10).
+**Aspose.PDF'e nasıl katkıda bulunabilirim veya sorunları nasıl bildirebilirim?**  
+Destek ve geri bildirim için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 ## Kaynaklar
 

@@ -128,16 +128,21 @@ Az Aspose.PDF használatakor a zökkenőmentes teljesítmény biztosítása érd
 Ebben az útmutatóban azt vizsgáltuk meg, hogyan adhatunk hozzá oldalbélyegzőket az Aspose.PDF for .NET használatával. A következő lépéseket követve egyéni bélyegzőkkel vagy vízjelekkel gazdagíthatjuk PDF-dokumentumainkat, amelyeket az adott oldalakhoz igazíthatunk. Fontolja meg a további kísérletezést az Aspose.PDF egyéb funkcióinak felfedezésével, például fejlécek és láblécek hozzáadásával vagy a dokumentum biztonsági beállításainak módosításával.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF elsődleges felhasználási módja .NET-en?**
-   - PDF dokumentumok létrehozására, szerkesztésére és konvertálására szolgál .NET környezetben.
-2. **Hogyan biztosíthatom, hogy a bélyegzőm helyesen jelenjen meg az oldalon?**
-   - Állítsa be a `SetOrigin` koordinátákat a bélyeg pontos elhelyezéséhez.
-3. **Elhelyezhetek bélyegzőket egy dokumentum összes oldalára?**
-   - Igen, beállítással `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Mit tegyek, ha az alkalmazásom lassan fut PDF-ek feldolgozása közben?**
-   - Ellenőrizze az erőforrás-kezelést, és vegye fontolóra az aszinkron feldolgozást nagyméretű kötegelt műveletek esetén.
-5. **Hogyan kaphatok segítséget az Aspose.PDF problémáival kapcsolatban?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) segítségért.
+
+**Mi az Aspose.PDF elsődleges felhasználási módja .NET-en?**  
+PDF dokumentumok létrehozására, szerkesztésére és konvertálására szolgál .NET környezetben.
+
+**Hogyan biztosíthatom, hogy a bélyegzőm helyesen jelenjen meg az oldalon?**  
+Állítsa be a `SetOrigin` koordinátákat a bélyeg pontos elhelyezéséhez.
+
+**Elhelyezhetek bélyegzőket egy dokumentum összes oldalára?**  
+Igen, beállítással `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Mit tegyek, ha az alkalmazásom lassan fut PDF-ek feldolgozása közben?**  
+Ellenőrizze az erőforrás-kezelést, és vegye fontolóra az aszinkron feldolgozást nagyméretű kötegelt műveletek esetén.
+
+**Hogyan kaphatok segítséget az Aspose.PDF problémáival kapcsolatban?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**Merüljön el mélyebben a funkciókban itt: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -132,16 +132,20 @@ Készen áll a további kihívásokra? Vezesse be ezt a megoldást, és nézze m
 
 ## GYIK szekció
 
-1. **Át tudok konvertálni nagy PDF fájlokat teljesítményproblémák nélkül?**
-   - Igen, a memóriahasználat optimalizálásával és a .NET-ben nagyméretű dokumentumok kezelésére vonatkozó ajánlott gyakorlatok követésével.
-2. **Mi van, ha a kimeneti könyvtár elérési útja helytelen?**
-   - Győződjön meg arról, hogy az elérési út létezik, és rendelkezik írási jogosultságokkal a konverziós hibák elkerülése érdekében.
-3. **Szükséges licenc a PDF-ek Aspose.PDF-fel való konvertálásához?**
-   - Bár az alapfunkciók opcionálisak, a licenc megszerzése korlátozások nélkül feloldja a teljes funkcionalitást.
-4. **Hogyan javíthatom ki, ha a TeX fájlom nincs megfelelően formázva?**
-   - Ellenőrizd a `TeXSaveOptions` konfigurációt, és győződjön meg arról, hogy minden elérési út helyes.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) közösségi segítségért, vagy forduljon közvetlenül az Aspose ügyfélszolgálatához.
+**Át tudok konvertálni nagy PDF fájlokat teljesítményproblémák nélkül?**  
+Igen, a memóriahasználat optimalizálásával és a .NET-ben nagyméretű dokumentumok kezelésére vonatkozó ajánlott gyakorlatok követésével.
+
+**Mi van, ha a kimeneti könyvtár elérési útja helytelen?**  
+Győződjön meg arról, hogy az elérési út létezik, és rendelkezik írási jogosultságokkal a konverziós hibák elkerülése érdekében.
+
+**Szükséges licenc a PDF-ek Aspose.PDF-fel való konvertálásához?**  
+Bár az alapfunkciók opcionálisak, a licenc megszerzése korlátozások nélkül feloldja a teljes funkcionalitást.
+
+**Hogyan javíthatom ki, ha a TeX fájlom nincs megfelelően formázva?**  
+Ellenőrizd a `TeXSaveOptions` konfigurációt, és győződjön meg arról, hogy minden elérési út helyes.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) közösségi segítségért, vagy forduljon közvetlenül az Aspose ügyfélszolgálatához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

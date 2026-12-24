@@ -182,9 +182,12 @@ In this tutorial, we've explored how to create and style PDF tables using Aspose
 Next steps could include experimenting with additional document elements or integrating this solution into larger systems. Start implementing and see how it transforms your document generation process!
 
 ## FAQ Section
-1. **Can I use Aspose.PDF for Java in a commercial project?**
-   - Yes, but you’ll need to purchase a license for commercial use.
-2. **How do I handle large tables efficiently?**
-   - Consider optimizing your data structures and minimizing operations within loops.
-3. **Is there support for multi-language PDFs?**
-   - Yes, Aspose.PDF supports multiple languages; ensure the text encoding is correctly set.
+
+**Can I use Aspose.PDF for Java in a commercial project?**  
+Yes, but you’ll need to purchase a license for commercial use.
+
+**How do I handle large tables efficiently?**  
+Consider optimizing your data structures and minimizing operations within loops.
+
+**Is there support for multi-language PDFs?**  
+Yes, Aspose.PDF supports multiple languages; ensure the text encoding is correctly set.

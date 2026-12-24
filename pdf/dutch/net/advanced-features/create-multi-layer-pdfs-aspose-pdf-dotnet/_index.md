@@ -141,20 +141,21 @@ zou nu eenvoudig PDF's met meerdere lagen moeten kunnen maken met Aspose.PDF voo
 Klaar om dieper te duiken? Begin vandaag nog met experimenteren!
 
 ## FAQ-sectie (H2)
-1. **Hoe kan ik het lettertype in mijn PDF wijzigen?**
-   - Gebruik `TextState.FontStyle` binnen een `TextFragment`.
 
-2. **Wat moet ik doen als mijn afbeeldingen niet correct worden weergegeven?**
-   - Zorg ervoor dat de afbeeldingspaden correct en toegankelijk zijn.
+**Hoe kan ik het lettertype in mijn PDF wijzigen?**  
+Gebruik `TextState.FontStyle` binnen een `TextFragment`.
 
-3. **Kan Aspose.PDF gebruikt worden voor batchverwerking van documenten?**
-   - Ja, het ondersteunt het efficiënt verwerken van meerdere bestanden.
+**Wat moet ik doen als mijn afbeeldingen niet correct worden weergegeven?**  
+Zorg ervoor dat de afbeeldingspaden correct en toegankelijk zijn.
 
-4. **Hoe ga ik om met licentieproblemen met Aspose.PDF?**
-   - Raadpleeg de [Aspose Aankoop](https://purchase.aspose.com/buy) pagina voor licentiedetails.
+**Kan Aspose.PDF gebruikt worden voor batchverwerking van documenten?**  
+Ja, het ondersteunt het efficiënt verwerken van meerdere bestanden.
 
-5. **Wat zijn de meest voorkomende stappen voor probleemoplossing als mijn PDF niet wordt opgeslagen?**
-   - Controleer bestandspaden, machtigingen en zorg voor een juiste initialisatie van het Document-object.
+**Hoe ga ik om met licentieproblemen met Aspose.PDF?**  
+Raadpleeg de [Aspose Aankoop](https://purchase.aspose.com/buy) pagina voor licentiedetails.
+
+**Wat zijn de meest voorkomende stappen voor probleemoplossing als mijn PDF niet wordt opgeslagen?**  
+Controleer bestandspaden, machtigingen en zorg voor een juiste initialisatie van het Document-object.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/pdf/net/)

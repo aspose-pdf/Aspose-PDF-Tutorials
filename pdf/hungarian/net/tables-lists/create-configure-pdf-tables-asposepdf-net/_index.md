@@ -123,16 +123,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és konfigurál
 Készen állsz arra, hogy PDF-kezelési készségeidet a következő szintre emeld? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat egy PDF táblázatban?**
-   - A teljesítmény fenntartása érdekében érdemes lehet az adatokat darabokra bontani és iteratívan feldolgozni.
-2. **Az Aspose.PDF dinamikusan tudja-e módosítani a szöveg méretét a cellákon belül?**
-   - Igen, beállítással `AutoFitRows = true` a te `Table` objektum.
-3. **Lehetséges cellákat egyesíteni egy PDF táblázatban?**
-   - Feltétlenül! Használd a `Row.Cells.Merge()` módszer a szomszédos cellák szükség szerinti kombinálására.
-4. **Mit tegyek, ha a táblázatom nem fér el egy oldalon?**
-   - Módosítsa az oszlopszélességet, vagy ossza fel a táblázatot több oldalra új táblázatok hozzáadásával a következő oldalakon.
-5. **Hol találok további Aspose.PDF dokumentációt és támogatást?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért, és használja azok [Támogatási fórum](https://forum.aspose.com/c/pdf/10) segítségért.
+
+**Hogyan kezelhetek nagy adathalmazokat egy PDF táblázatban?**  
+A teljesítmény fenntartása érdekében érdemes lehet az adatokat darabokra bontani és iteratívan feldolgozni.
+
+**Az Aspose.PDF dinamikusan tudja-e módosítani a szöveg méretét a cellákon belül?**  
+Igen, beállítással `AutoFitRows = true` a te `Table` objektum.
+
+**Lehetséges cellákat egyesíteni egy PDF táblázatban?**  
+Feltétlenül! Használd a `Row.Cells.Merge()` módszer a szomszédos cellák szükség szerinti kombinálására.
+
+**Mit tegyek, ha a táblázatom nem fér el egy oldalon?**  
+Módosítsa az oszlopszélességet, vagy ossza fel a táblázatot több oldalra új táblázatok hozzáadásával a következő oldalakon.
+
+**Hol találok további Aspose.PDF dokumentációt és támogatást?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókért, és használja azok [Támogatási fórum](https://forum.aspose.com/c/pdf/10) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/pdf/net/

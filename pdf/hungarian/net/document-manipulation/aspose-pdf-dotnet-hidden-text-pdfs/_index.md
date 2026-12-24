@@ -156,20 +156,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő .NET 
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a szöveg rejtett állapotban is kereshető maradjon?**
-   - Állítsa be a `Invisible` egy tulajdona `TextFragment`, de tartsa egy bizonyos határon belül `Paragraph`.
+**Hogyan biztosíthatom, hogy a szöveg rejtett állapotban is kereshető maradjon?**  
+Állítsa be a `Invisible` egy tulajdona `TextFragment`, de tartsa egy bizonyos határon belül `Paragraph`.
 
-2. **Elrejthetek teljes oldalakat adott szövegrészek helyett?**
-   - Használj láthatósági beállításokat az oldal objektumainál, de légy óvatos, mivel ez az összes tartalmat érinti.
+**Elrejthetek teljes oldalakat adott szövegrészek helyett?**  
+Használj láthatósági beállításokat az oldal objektumainál, de légy óvatos, mivel ez az összes tartalmat érinti.
 
-3. **Milyen gyakori hibák fordulhatnak elő a TextFragmentAbsorber használatakor?**
-   - Győződjön meg arról, hogy a dokumentum megfelelően be van töltve, és az elérési utak helyesen vannak megadva.
+**Milyen gyakori hibák fordulhatnak elő a TextFragmentAbsorber használatakor?**  
+Győződjön meg arról, hogy a dokumentum megfelelően be van töltve, és az elérési utak helyesen vannak megadva.
 
-4. **Lehetséges dinamikusan ki-be kapcsolni a láthatatlanságot?**
-   - Igen, megváltoztathatja a `Invisible` tulajdonság futásidejű, az alkalmazás logikája alapján.
+**Lehetséges dinamikusan ki-be kapcsolni a láthatatlanságot?**  
+Igen, megváltoztathatja a `Invisible` tulajdonság futásidejű, az alkalmazás logikája alapján.
 
-5. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon streameket fájlműveletekhez, és optimalizálja a memóriát az objektumok azonnali eltávolításával.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon streameket fájlműveletekhez, és optimalizálja a memóriát az objektumok azonnali eltávolításával.
 
 ## Erőforrás
 További információért és támogatásért:

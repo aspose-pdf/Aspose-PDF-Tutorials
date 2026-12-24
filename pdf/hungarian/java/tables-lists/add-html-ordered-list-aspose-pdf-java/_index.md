@@ -90,16 +90,22 @@ Az útmutató követésével megtanultad, hogyan integrálhatsz egy HTML rendeze
 ### Cselekvésre ösztönzés
 Próbáld ki ezt a megoldást a következő projektedben! Fedezz fel különböző HTML formátumokat, és tárj fel új lehetőségeket az Aspose.PDF segítségével.
 ## GYIK szekció
-1. **Használhatom ezt a módszert más típusú tartalmakkal is, nem csak listákkal?**
-   - Igen, `HtmlFragment` képes különféle HTML elemeket kezelni.
-2. **Mi van, ha a listám nem jelenik meg helyesen a PDF-ben?**
-   - Győződj meg róla, hogy a HTML kódod helyesen van formázva, és az Aspose.PDF támogatja a CSS stílusokat.
-3. **Hogyan tudom elhárítani az Aspose.PDF fájllal kapcsolatos problémákat?**
-   - Forduljon a [Aspose Fórumok](https://forum.aspose.com/c/pdf/10) közösségi támogatásért és útmutatásért.
-4. **Van-e korlátozás arra vonatkozóan, hogy mennyi tartalmat adhatok hozzá a HtmlFragment használatával?**
-   - Bár nincsenek szigorú korlátok, a teljesítmény romolhat rendkívül nagy HTML-tartalom esetén.
-5. **Integrálhatom ezt a funkciót egy meglévő Java alkalmazásba?**
-   - Abszolút! Az Aspose.PDF zökkenőmentesen integrálható a meglévő Java projektekkel.
+
+**Használhatom ezt a módszert más típusú tartalmakkal is, nem csak listákkal?**  
+Igen, `HtmlFragment` képes különféle HTML elemeket kezelni.
+
+**Mi van, ha a listám nem jelenik meg helyesen a PDF-ben?**  
+Győződj meg róla, hogy a HTML kódod helyesen van formázva, és az Aspose.PDF támogatja a CSS stílusokat.
+
+**Hogyan tudom elhárítani az Aspose.PDF fájllal kapcsolatos problémákat?**  
+Forduljon a [Aspose Fórumok](https://forum.aspose.com/c/pdf/10) közösségi támogatásért és útmutatásért.
+
+**Van-e korlátozás arra vonatkozóan, hogy mennyi tartalmat adhatok hozzá a HtmlFragment használatával?**  
+Bár nincsenek szigorú korlátok, a teljesítmény romolhat rendkívül nagy HTML-tartalom esetén.
+
+**Integrálhatom ezt a funkciót egy meglévő Java alkalmazásba?**  
+Abszolút! Az Aspose.PDF zökkenőmentesen integrálható a meglévő Java projektekkel.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF Java dokumentáció](https://reference.aspose.com/pdf/java/)
 - **Letöltés**: [Aspose PDF Java kiadások](https://releases.aspose.com/pdf/java/)

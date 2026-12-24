@@ -175,20 +175,20 @@ Klaar om het uit te proberen? Duik in de code en begin vandaag nog met het conve
 
 ## FAQ-sectie
 
-1. **Wat is een MHT-bestand?**
-   - Een MHT-bestand is een webarchiefformaat dat HTML-inhoud samen met alle bijbehorende bronnen (zoals afbeeldingen en scripts) in één bestand opslaat.
+**Wat is een MHT-bestand?**  
+Een MHT-bestand is een webarchiefformaat dat HTML-inhoud samen met alle bijbehorende bronnen (zoals afbeeldingen en scripts) in één bestand opslaat.
 
-2. **Hoe los ik conversiefouten op?**
-   - Controleer de juiste paden en zorg ervoor dat de Aspose.PDF-bibliotheek correct is geïnstalleerd. Bekijk eventuele foutmeldingen voor aanwijzingen over wat er mis kan zijn.
+**Hoe los ik conversiefouten op?**  
+Controleer de juiste paden en zorg ervoor dat de Aspose.PDF-bibliotheek correct is geïnstalleerd. Bekijk eventuele foutmeldingen voor aanwijzingen over wat er mis kan zijn.
 
-3. **Kan ik meerdere MHT-bestanden tegelijk converteren?**
-   - Ja, u kunt door een directory met MHT-bestanden heen loopen en het conversieproces op elk bestand toepassen.
+**Kan ik meerdere MHT-bestanden tegelijk converteren?**  
+Ja, u kunt door een directory met MHT-bestanden heen loopen en het conversieproces op elk bestand toepassen.
 
-4. **Is er een limiet aan de bestandsgrootte of het aantal pagina's?**
-   - Aspose.PDF is robuust, maar test het altijd met uw specifieke use case om er zeker van te zijn dat de prestaties optimaal blijven.
+**Is er een limiet aan de bestandsgrootte of het aantal pagina's?**  
+Aspose.PDF is robuust, maar test het altijd met uw specifieke use case om er zeker van te zijn dat de prestaties optimaal blijven.
 
-5. **Hoe kan ik een gratis proeflicentie voor Aspose.PDF verkrijgen?**
-   - Bezoek de [Aspose downloadpagina](https://releases.aspose.com/pdf/net/) en volg de instructies om een proefversie of tijdelijke licentie te verkrijgen.
+**Hoe kan ik een gratis proeflicentie voor Aspose.PDF verkrijgen?**  
+Bezoek de [Aspose downloadpagina](https://releases.aspose.com/pdf/net/) en volg de instructies om een proefversie of tijdelijke licentie te verkrijgen.
 
 ## Bronnen
 

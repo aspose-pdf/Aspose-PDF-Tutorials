@@ -199,20 +199,20 @@ Most már megtanulta, hogyan hozhat létre stílusos táblázatokat címkézett 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Ez egy átfogó könyvtár, amelyet a PDF dokumentumok különféle módokon történő kezelésére terveztek, beleértve a létrehozásukat, szerkesztésüket és konvertálásukat.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy átfogó könyvtár, amelyet a PDF dokumentumok különféle módokon történő kezelésére terveztek, beleértve a létrehozásukat, szerkesztésüket és konvertálásukat.
 
-2. **Hogyan biztosíthatom, hogy az asztalaim akadálymentesek legyenek?**
-   - Használjon helyettesítő szöveget a táblázatok fejléceihez és celláihoz, és őrizze meg a dokumentum logikus szerkezetét.
+**Hogyan biztosíthatom, hogy az asztalaim akadálymentesek legyenek?**  
+Használjon helyettesítő szöveget a táblázatok fejléceihez és celláihoz, és őrizze meg a dokumentum logikus szerkezetét.
 
-3. **Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**
-   - Igen, megfelelő memóriakezelési technikákkal a .NET-ben hatékonyan lehet kezelni a nagy dokumentumokat.
+**Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**  
+Igen, megfelelő memóriakezelési technikákkal a .NET-ben hatékonyan lehet kezelni a nagy dokumentumokat.
 
-4. **Mit jelent a PDF/UA megfelelőség?**
-   - Ez a PDF univerzális akadálymentesítési szabványainak betartására utal, biztosítva, hogy a dokumentumok minden felhasználó számára hozzáférhetőek legyenek.
+**Mit jelent a PDF/UA megfelelőség?**  
+Ez a PDF univerzális akadálymentesítési szabványainak betartására utal, biztosítva, hogy a dokumentumok minden felhasználó számára hozzáférhetőek legyenek.
 
-5. **Vannak-e korlátozások az Aspose.PDF ingyenes használatának?**
-   - Az ingyenes próbaverzió a licencelt verzióhoz képest bizonyos korlátozásokkal rendelkezhet a dokumentum méretét és funkcióit illetően.
+**Vannak-e korlátozások az Aspose.PDF ingyenes használatának?**  
+Az ingyenes próbaverzió a licencelt verzióhoz képest bizonyos korlátozásokkal rendelkezhet a dokumentum méretét és funkcióit illetően.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://docs.aspose.com/pdf/net/)

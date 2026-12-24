@@ -142,20 +142,20 @@ Sonraki adımlar arasında Aspose.PDF'nin dijital imzalar veya toplu işlem yete
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında PDF belgeleri oluşturmalarına ve düzenlemelerine olanak tanıyan bir kütüphanedir.
+**Aspose.PDF for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında PDF belgeleri oluşturmalarına ve düzenlemelerine olanak tanıyan bir kütüphanedir.
 
-2. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi NuGet paket yöneticisini veya CLI komutlarını kullanın.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi NuGet paket yöneticisini veya CLI komutlarını kullanın.
 
-3. **Mevcut PDF'leri yapılarını değiştirmeden düzenleyebilir miyim?**
-   - Evet, Aspose.PDF orijinal düzeni koruyarak alan eklemenize ve düzenlemenize olanak tanır.
+**Mevcut PDF'leri yapılarını değiştirmeden düzenleyebilir miyim?**  
+Evet, Aspose.PDF orijinal düzeni koruyarak alan eklemenize ve düzenlemenize olanak tanır.
 
-4. **PDF formuna hangi tür alanları ekleyebilirim?**
-   - Metin kutuları, onay kutuları ve radyo düğmeleri dahil olmak üzere çeşitli alan türleri ekleyebilirsiniz.
+**PDF formuna hangi tür alanları ekleyebilirim?**  
+Metin kutuları, onay kutuları ve radyo düğmeleri dahil olmak üzere çeşitli alan türleri ekleyebilirsiniz.
 
-5. **Aspose.PDF için ücretsiz deneme sürümü mevcut mu?**
-   - Evet, özelliklerini keşfetmek için ücretsiz deneme sürümünü indirebilirsiniz.
+**Aspose.PDF için ücretsiz deneme sürümü mevcut mu?**  
+Evet, özelliklerini keşfetmek için ücretsiz deneme sürümünü indirebilirsiniz.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

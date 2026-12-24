@@ -166,20 +166,20 @@ Következő lépések? Próbálja ki ezeket a technikákat a projektjeiben, vagy
 
 ## GYIK szekció
 
-1. **Hogyan igényelhetek ideiglenes jogosítványt?**
-   - Töltsd le innen [Aspose weboldala](https://purchase.aspose.com/temporary-license/) és illeszd be a kódodba a következővel: `License.setLicense("path-to-license");`.
+**Hogyan igényelhetek ideiglenes jogosítványt?**  
+Töltsd le innen [Aspose weboldala](https://purchase.aspose.com/temporary-license/) és illeszd be a kódodba a következővel: `License.setLicense("path-to-license");`.
 
-2. **Az Aspose.PDF képes kezelni a titkosított PDF-eket?**
-   - Igen, a megfelelő visszafejtési kulccsal vagy jelszóval.
+**Az Aspose.PDF képes kezelni a titkosított PDF-eket?**  
+Igen, a megfelelő visszafejtési kulccsal vagy jelszóval.
 
-3. **Mi van, ha teljesítményproblémákat tapasztalok?**
-   - Optimalizálja a téglalapméreteket, és dolgozza fel a dokumentumokat oldalanként a memóriaterhelés csökkentése érdekében.
+**Mi van, ha teljesítményproblémákat tapasztalok?**  
+Optimalizálja a téglalapméreteket, és dolgozza fel a dokumentumokat oldalanként a memóriaterhelés csökkentése érdekében.
 
-4. **Lehetséges több oldalon átívelő szöveget cserélni?**
-   - Az egyes oldalakon végigmehet a következővel: `doc.getPages().size()` és ugyanazt a logikát alkalmazza.
+**Lehetséges több oldalon átívelő szöveget cserélni?**  
+Az egyes oldalakon végigmehet a következővel: `doc.getPages().size()` és ugyanazt a logikát alkalmazza.
 
-5. **Hogyan biztosíthatom a téglalap pontos koordinátáit?**
-   - Használjon koordinátarácsokat megjelenítő PDF-megjelenítőket vagy Aspose.PDF eszközöket a pontos mérésekhez.
+**Hogyan biztosíthatom a téglalap pontos koordinátáit?**  
+Használjon koordinátarácsokat megjelenítő PDF-megjelenítőket vagy Aspose.PDF eszközöket a pontos mérésekhez.
 
 ## Erőforrás
 

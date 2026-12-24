@@ -114,16 +114,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak przekształcać dane XML za pom
 Wypróbuj to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest XSLT i dlaczego warto z niego korzystać?**
-   - XSLT (Extensible Stylesheet Language Transformations) przekształca dane XML do innych formatów, takich jak HTML lub PDF, umożliwiając elastyczną prezentację treści.
-2. **Czy mogę konwertować duże pliki XML?**
-   - Tak, ale wydajność może się różnić w zależności od rozmiaru pliku i złożoności. Zoptymalizuj swoją strukturę XML, aby uzyskać lepszą wydajność.
-3. **Jak radzić sobie z błędami podczas konwersji?**
-   - Sprawdź szczegóły wyjątku w kodzie, aby zdiagnozować problemy ze składnią XML/XSLT lub ścieżkami plików.
-4. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
-   - Dostępna jest wersja próbna, ale do użytku komercyjnego bez ograniczeń wymagana jest licencja.
-5. **Czy tę metodę można stosować do przetwarzania wsadowego?**
-   - Oczywiście! Zautomatyzuj konwersję wielu plików XML/XSLT do PDF-ów za pomocą pętli w logice swojej aplikacji.
+
+**Czym jest XSLT i dlaczego warto z niego korzystać?**  
+XSLT (Extensible Stylesheet Language Transformations) przekształca dane XML do innych formatów, takich jak HTML lub PDF, umożliwiając elastyczną prezentację treści.
+
+**Czy mogę konwertować duże pliki XML?**  
+Tak, ale wydajność może się różnić w zależności od rozmiaru pliku i złożoności. Zoptymalizuj swoją strukturę XML, aby uzyskać lepszą wydajność.
+
+**Jak radzić sobie z błędami podczas konwersji?**  
+Sprawdź szczegóły wyjątku w kodzie, aby zdiagnozować problemy ze składnią XML/XSLT lub ścieżkami plików.
+
+**Czy korzystanie z Aspose.PDF jest bezpłatne?**  
+Dostępna jest wersja próbna, ale do użytku komercyjnego bez ograniczeń wymagana jest licencja.
+
+**Czy tę metodę można stosować do przetwarzania wsadowego?**  
+Oczywiście! Zautomatyzuj konwersję wielu plików XML/XSLT do PDF-ów za pomocą pętli w logice swojej aplikacji.
 
 ## Zasoby
 Więcej informacji i zasobów:

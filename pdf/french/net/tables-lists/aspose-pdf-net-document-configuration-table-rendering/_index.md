@@ -208,13 +208,17 @@ Explorez des fonctionnalités plus avancées d'Aspose.PDF en vous plongeant dans
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de créer, modifier et restituer des documents PDF par programmation dans des applications .NET.
-2. **Comment gérer des documents de grande taille avec Aspose.PDF pour .NET ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire telles que `using` déclarations et mises à jour par lots pour optimiser les performances.
-3. **Aspose.PDF pour .NET peut-il générer des PDF interactifs ?**
-   - Oui, il prend en charge des fonctionnalités telles que les champs de formulaire, les hyperliens et les éléments multimédias pour créer des documents interactifs.
-4. **Aspose.PDF est-il compatible avec toutes les versions de .NET Framework ?**
-   - Il est compatible avec .NET Framework 2.0 et versions ultérieures, ainsi qu'avec les projets .NET Core et .NET Standard.
-5. **Quels sont les cas d’utilisation courants d’Aspose.PDF dans les environnements d’entreprise ?**
-   - Automatisation de la génération de documents, intégration du traitement PDF dans les applications métier et amélioration des capacités de reporting.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de créer, modifier et restituer des documents PDF par programmation dans des applications .NET.
+
+**Comment gérer des documents de grande taille avec Aspose.PDF pour .NET ?**  
+Utilisez des techniques efficaces de gestion de la mémoire telles que `using` déclarations et mises à jour par lots pour optimiser les performances.
+
+**Aspose.PDF pour .NET peut-il générer des PDF interactifs ?**  
+Oui, il prend en charge des fonctionnalités telles que les champs de formulaire, les hyperliens et les éléments multimédias pour créer des documents interactifs.
+
+**Aspose.PDF est-il compatible avec toutes les versions de .NET Framework ?**  
+Il est compatible avec .NET Framework 2.0 et versions ultérieures, ainsi qu'avec les projets .NET Core et .NET Standard.
+
+**Quels sont les cas d’utilisation courants d’Aspose.PDF dans les environnements d’entreprise ?**  
+Automatisation de la génération de documents, intégration du traitement PDF dans les applications métier et amélioration des capacités de reporting.

@@ -147,16 +147,20 @@ Seguendo questo tutorial, ora sai come aggiungere immagini e numeri di pagina al
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea per Aspose.PDF?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) e segui le istruzioni.
-2. **Posso aggiungere più immagini all'intestazione di un PDF?**
-   - Sì, crea semplicemente altri `Image` oggetti e aggiungerli al `header.Paragraphs`.
-3. **Cosa succede se il percorso del mio file immagine non è corretto?**
-   - Assicurati che il percorso specificato sia corretto e accessibile dall'ambiente di runtime dell'applicazione.
-4. **Come posso assicurarmi che i numeri di pagina vengano aggiornati dinamicamente su tutte le pagine?**
-   - IL `$p of $P` sintassi nella `TextFragment` garantisce l'aggiornamento dinamico di ogni pagina.
-5. **È possibile modificare il carattere e la dimensione del testo dei numeri di pagina?**
-   - Sì, personalizza il tuo `TextFragment` con diversi tipi di carattere e dimensioni utilizzando proprietà come `txt.TextState.FontSize`.
+**Come posso ottenere una licenza temporanea per Aspose.PDF?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) e segui le istruzioni.
+
+**Posso aggiungere più immagini all'intestazione di un PDF?**  
+Sì, crea semplicemente altri `Image` oggetti e aggiungerli al `header.Paragraphs`.
+
+**Cosa succede se il percorso del mio file immagine non è corretto?**  
+Assicurati che il percorso specificato sia corretto e accessibile dall'ambiente di runtime dell'applicazione.
+
+**Come posso assicurarmi che i numeri di pagina vengano aggiornati dinamicamente su tutte le pagine?**  
+IL `$p of $P` sintassi nella `TextFragment` garantisce l'aggiornamento dinamico di ogni pagina.
+
+**È possibile modificare il carattere e la dimensione del testo dei numeri di pagina?**  
+Sì, personalizza il tuo `TextFragment` con diversi tipi di carattere e dimensioni utilizzando proprietà come `txt.TextState.FontSize`.
 
 ## Risorse
 

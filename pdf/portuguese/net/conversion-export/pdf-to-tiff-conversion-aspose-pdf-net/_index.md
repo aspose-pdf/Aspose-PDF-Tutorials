@@ -181,20 +181,20 @@ Explore mais funcionalidades no Aspose.PDF revisando o [documentação oficial](
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF para .NET?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme descrito na seção de pré-requisitos.
-   
-2. **Posso converter PDFs coloridos em TIFFs em tons de cinza?**
-   - Sim, ajustando `TiffSettings` e usando conversores apropriados.
+**Como instalo o Aspose.PDF para .NET?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme descrito na seção de pré-requisitos.
 
-3. **Quais são os problemas comuns com a conversão de PDF para TIFF?**
-   - Garanta o licenciamento adequado e o descarte de recursos para evitar erros de tempo de execução.
+**Posso converter PDFs coloridos em TIFFs em tons de cinza?**  
+Sim, ajustando `TiffSettings` e usando conversores apropriados.
 
-4. **Como lidar com arquivos grandes durante a conversão?**
-   - Considere dividir o arquivo em partes ou otimizar o uso da memória por meio das configurações do Aspose.PDF.
+**Quais são os problemas comuns com a conversão de PDF para TIFF?**  
+Garanta o licenciamento adequado e o descarte de recursos para evitar erros de tempo de execução.
 
-5. **Onde posso encontrar mais recursos sobre como usar o Aspose.PDF para .NET?**
-   - Visita [Documentação oficial da Aspose](https://reference.aspose.com/pdf/net/) e fóruns de suporte para obter ajuda adicional.
+**Como lidar com arquivos grandes durante a conversão?**  
+Considere dividir o arquivo em partes ou otimizar o uso da memória por meio das configurações do Aspose.PDF.
+
+**Onde posso encontrar mais recursos sobre como usar o Aspose.PDF para .NET?**  
+Visita [Documentação oficial da Aspose](https://reference.aspose.com/pdf/net/) e fóruns de suporte para obter ajuda adicional.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/net/).

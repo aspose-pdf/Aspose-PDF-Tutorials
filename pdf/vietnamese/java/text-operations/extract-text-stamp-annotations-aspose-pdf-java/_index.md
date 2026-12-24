@@ -144,16 +144,21 @@ Bây giờ bạn đã có kiến thức để trích xuất văn bản từ chú
 Sẵn sàng để bắt đầu? Hãy tham gia [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/) để biết thêm thông tin chi tiết!
 
 ## Phần Câu hỏi thường gặp
-1. **Chú thích tem trong PDF là gì?**
-   - Một dấu hiệu trực quan được sử dụng để biểu thị sự chấp thuận, trạng thái xem xét hoặc chứng nhận tài liệu.
-2. **Làm thế nào để xử lý nhiều chú thích tem trên một trang?**
-   - Lặp lại qua `Annotations` thu thập và áp dụng logic tương tự cho từng mục bạn cần xử lý.
-3. **Tôi có thể trích xuất văn bản từ các loại chú thích khác bằng Aspose.PDF không?**
-   - Có, Aspose.PDF hỗ trợ nhiều loại chú thích khác nhau; hãy tham khảo tài liệu để biết các phương pháp cụ thể.
-4. **Tôi phải làm gì nếu giấy phép của tôi đã hết hạn hoặc chưa được cấp?**
-   - Áp dụng giấy phép tạm thời hoặc đã mua để mở khóa toàn bộ chức năng và xóa bỏ các hạn chế.
-5. **Có thể tích hợp chức năng này vào ứng dụng Java hiện có không?**
-   - Chắc chắn rồi! API của Aspose.PDF được thiết kế để tích hợp liền mạch vào quy trình làm việc hiện có.
+
+**Chú thích tem trong PDF là gì?**  
+Một dấu hiệu trực quan được sử dụng để biểu thị sự chấp thuận, trạng thái xem xét hoặc chứng nhận tài liệu.
+
+**Làm thế nào để xử lý nhiều chú thích tem trên một trang?**  
+Lặp lại qua `Annotations` thu thập và áp dụng logic tương tự cho từng mục bạn cần xử lý.
+
+**Tôi có thể trích xuất văn bản từ các loại chú thích khác bằng Aspose.PDF không?**  
+Có, Aspose.PDF hỗ trợ nhiều loại chú thích khác nhau; hãy tham khảo tài liệu để biết các phương pháp cụ thể.
+
+**Tôi phải làm gì nếu giấy phép của tôi đã hết hạn hoặc chưa được cấp?**  
+Áp dụng giấy phép tạm thời hoặc đã mua để mở khóa toàn bộ chức năng và xóa bỏ các hạn chế.
+
+**Có thể tích hợp chức năng này vào ứng dụng Java hiện có không?**  
+Chắc chắn rồi! API của Aspose.PDF được thiết kế để tích hợp liền mạch vào quy trình làm việc hiện có.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

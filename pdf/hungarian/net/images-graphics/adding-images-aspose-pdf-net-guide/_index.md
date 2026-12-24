@@ -151,20 +151,20 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?** 
-   Egy könyvtár PDF fájlok programozott létrehozásához és kezeléséhez C# használatával.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy könyvtár PDF fájlok programozott létrehozásához és kezeléséhez C# használatával.
 
-2. **Hogyan adhatok hozzá több képet egy PDF-hez?**
-   Végigjárhatod a képfájlokat, mindegyiket hozzáadva az XImage gyűjteményhez, ahogy az ebben az útmutatóban látható.
+**Hogyan adhatok hozzá több képet egy PDF-hez?**  
+Végigjárhatod a képfájlokat, mindegyiket hozzáadva az XImage gyűjteményhez, ahogy az ebben az útmutatóban látható.
 
-3. **Használhatom az Aspose.PDF-et ASP.NET alkalmazásokkal?**
-   Igen, integrálható webes projektekbe szerveroldali PDF-generáláshoz.
+**Használhatom az Aspose.PDF-et ASP.NET alkalmazásokkal?**  
+Igen, integrálható webes projektekbe szerveroldali PDF-generáláshoz.
 
-4. **Mire használják a mátrixtranszformációkat?**
-   Módosítják a képek elhelyezkedését egy PDF oldalon, lehetővé téve a pozicionálás és a méretezés pontos vezérlését.
+**Mire használják a mátrixtranszformációkat?**  
+Módosítják a képek elhelyezkedését egy PDF oldalon, lehetővé téve a pozicionálás és a méretezés pontos vezérlését.
 
-5. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   Optimalizálja a képeket a beillesztés előtt, használjon memóriakezelési technikákat, például a streamek használat utáni eltávolítását, és használja ki az Aspose.PDF teljesítményfunkcióit.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Optimalizálja a képeket a beillesztés előtt, használjon memóriakezelési technikákat, például a streamek használat utáni eltávolítását, és használja ki az Aspose.PDF teljesítményfunkcióit.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

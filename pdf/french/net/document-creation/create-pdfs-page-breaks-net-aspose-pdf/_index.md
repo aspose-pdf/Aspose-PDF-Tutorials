@@ -166,20 +166,20 @@ Prêt à mettre en œuvre cette solution ? Approfondissez vos connaissances gr�
 
 ## Section FAQ
 
-1. **Comment gérer les licences pour Aspose.PDF ?**
-   - Commencez par un essai gratuit ou obtenez une licence temporaire pour un accès complet. Pour les projets à long terme, pensez à l'acheter.
+**Comment gérer les licences pour Aspose.PDF ?**  
+Commencez par un essai gratuit ou obtenez une licence temporaire pour un accès complet. Pour les projets à long terme, pensez à l'acheter.
 
-2. **Puis-je personnaliser davantage les styles de tableau ?**
-   - Oui ! Découvrez d'autres options de style, comme les marges et le remplissage des cellules, dans la documentation.
+**Puis-je personnaliser davantage les styles de tableau ?**  
+Oui ! Découvrez d'autres options de style, comme les marges et le remplissage des cellules, dans la documentation.
 
-3. **Que faire si mon PDF nécessite plus d’un tableau ?**
-   - Créez simplement plusieurs `Table` objets et les ajouter à différentes pages selon les besoins.
+**Que faire si mon PDF nécessite plus d’un tableau ?**  
+Créez simplement plusieurs `Table` objets et les ajouter à différentes pages selon les besoins.
 
-4. **Comment résoudre les erreurs courantes avec Aspose.PDF ?**
-   - Consultez le [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour les solutions des développeurs et du support Aspose.
+**Comment résoudre les erreurs courantes avec Aspose.PDF ?**  
+Consultez le [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour les solutions des développeurs et du support Aspose.
 
-5. **Est-il possible d'intégrer cette génération PDF dans une application web ?**
-   - Absolument ! Aspose.PDF est compatible avec les applications ASP.NET, ce qui le rend polyvalent pour les solutions Web.
+**Est-il possible d'intégrer cette génération PDF dans une application web ?**  
+Absolument ! Aspose.PDF est compatible avec les applications ASP.NET, ce qui le rend polyvalent pour les solutions Web.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

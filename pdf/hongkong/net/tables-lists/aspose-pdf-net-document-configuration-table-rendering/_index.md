@@ -208,13 +208,17 @@ Aspose.PDF 無縫整合到 CRM 和 ERP 等各種系統中，增強組織內的�
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.PDF for .NET？**
-   - 一個強大的程式庫，允許開發人員在 .NET 應用程式中以程式設計方式建立、修改和呈現 PDF 文件。
-2. **如何使用 Aspose.PDF for .NET 處理大文件？**
-   - 使用高效的記憶體管理技術，例如 `using` 語句和批次更新來優化效能。
-3. **Aspose.PDF for .NET 可以產生互動式 PDF 嗎？**
-   - 是的，它支援表單欄位、超連結和多媒體元素等用於建立互動式文件的功能。
-4. **Aspose.PDF 是否與所有版本的 .NET Framework 相容？**
-   - 它與 .NET Framework 2.0 及更高版本以及 .NET Core 和 .NET Standard 專案相容。
-5. **Aspose.PDF 在企業環境中有哪些常見使用案例？**
-   - 自動產生文件、在業務應用程式中整合 PDF 處理以及增強報告功能。
+**什麼是 Aspose.PDF for .NET？**  
+一個強大的程式庫，允許開發人員在 .NET 應用程式中以程式設計方式建立、修改和呈現 PDF 文件。
+
+**如何使用 Aspose.PDF for .NET 處理大文件？**  
+使用高效的記憶體管理技術，例如 `using` 語句和批次更新來優化效能。
+
+**Aspose.PDF for .NET 可以產生互動式 PDF 嗎？**  
+是的，它支援表單欄位、超連結和多媒體元素等用於建立互動式文件的功能。
+
+**Aspose.PDF 是否與所有版本的 .NET Framework 相容？**  
+它與 .NET Framework 2.0 及更高版本以及 .NET Core 和 .NET Standard 專案相容。
+
+**Aspose.PDF 在企業環境中有哪些常見使用案例？**  
+自動產生文件、在業務應用程式中整合 PDF 處理以及增強報告功能。

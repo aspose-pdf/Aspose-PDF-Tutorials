@@ -141,20 +141,20 @@ Experimenteer met geavanceerdere functies, zoals het maken van nieuwe bladwijzer
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik de .NET CLI, Package Manager of NuGet UI zoals hierboven beschreven.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik de .NET CLI, Package Manager of NuGet UI zoals hierboven beschreven.
 
-2. **Kan ik bladwijzers bijwerken zonder licentie?**
-   - Ja, met een tijdelijke licentie hebt u volledige toegang tot de functies voor testen.
+**Kan ik bladwijzers bijwerken zonder licentie?**  
+Ja, met een tijdelijke licentie hebt u volledige toegang tot de functies voor testen.
 
-3. **Wat zijn enkele veelvoorkomende fouten bij het bijwerken van bladwijzers?**
-   - Zorg voor een correcte indexering en controleer de bestandsrechten tijdens opslagbewerkingen.
+**Wat zijn enkele veelvoorkomende fouten bij het bijwerken van bladwijzers?**  
+Zorg voor een correcte indexering en controleer de bestandsrechten tijdens opslagbewerkingen.
 
-4. **Is Aspose.PDF .NET compatibel met alle versies van .NET Core?**
-   - Het is over het algemeen compatibel met .NET 4.6.1 of later, inclusief .NET Core/5+.
+**Is Aspose.PDF .NET compatibel met alle versies van .NET Core?**  
+Het is over het algemeen compatibel met .NET 4.6.1 of later, inclusief .NET Core/5+.
 
-5. **Hoe kan ik grote PDF-bestanden efficiënt verwerken?**
-   - Maak gebruik van geheugenbeheermethoden en batchverwerkingstechnieken.
+**Hoe kan ik grote PDF-bestanden efficiënt verwerken?**  
+Maak gebruik van geheugenbeheermethoden en batchverwerkingstechnieken.
 
 ## Bronnen
 

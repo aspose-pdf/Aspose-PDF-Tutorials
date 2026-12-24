@@ -168,20 +168,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử áp dụng các kỹ t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho Java là gì?**
-   - Đây là thư viện cho phép các nhà phát triển tạo và thao tác các tệp PDF trong các ứng dụng Java.
+**Aspose.PDF dành cho Java là gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo và thao tác các tệp PDF trong các ứng dụng Java.
 
-2. **Làm thế nào để khắc phục sự cố hiển thị trong tập lệnh LaTeX của tôi?**
-   - Kiểm tra cú pháp mã LaTeX của bạn và đảm bảo tất cả các gói cần thiết đều được bao gồm.
+**Làm thế nào để khắc phục sự cố hiển thị trong tập lệnh LaTeX của tôi?**  
+Kiểm tra cú pháp mã LaTeX của bạn và đảm bảo tất cả các gói cần thiết đều được bao gồm.
 
-3. **Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**
-   - Có, bạn có thể mua giấy phép để sử dụng thương mại lâu dài.
+**Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**  
+Có, bạn có thể mua giấy phép để sử dụng thương mại lâu dài.
 
-4. **Tôi phải làm gì nếu tài liệu của tôi quá lớn?**
-   - Tối ưu hóa bằng cách giảm kích thước hình ảnh và loại bỏ phông chữ không sử dụng để giảm kích thước PDF.
+**Tôi phải làm gì nếu tài liệu của tôi quá lớn?**  
+Tối ưu hóa bằng cách giảm kích thước hình ảnh và loại bỏ phông chữ không sử dụng để giảm kích thước PDF.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF với Java ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF với Java ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 

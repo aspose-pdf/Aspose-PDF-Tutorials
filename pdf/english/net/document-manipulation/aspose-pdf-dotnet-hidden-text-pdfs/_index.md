@@ -161,20 +161,20 @@ Ready to try it yourself? Implement these techniques in your next .NET PDF proje
 
 ## FAQ Section
 
-1. **How do I ensure text remains searchable when hidden?**
-   - Set the `Invisible` property of a `TextFragment`, but keep it within a `Paragraph`.
+**How do I ensure text remains searchable when hidden?**  
+Set the `Invisible` property of a `TextFragment`, but keep it within a `Paragraph`.
 
-2. **Can I hide entire pages instead of specific text fragments?**
-   - Use visibility settings on page objects, but be cautious as this affects all content.
+**Can I hide entire pages instead of specific text fragments?**  
+Use visibility settings on page objects, but be cautious as this affects all content.
 
-3. **What are some common errors when using TextFragmentAbsorber?**
-   - Ensure the document is properly loaded and paths are correctly specified.
+**What are some common errors when using TextFragmentAbsorber?**  
+Ensure the document is properly loaded and paths are correctly specified.
 
-4. **Is it possible to toggle invisibility dynamically?**
-   - Yes, you can change the `Invisible` property at runtime based on your application logic.
+**Is it possible to toggle invisibility dynamically?**  
+Yes, you can change the `Invisible` property at runtime based on your application logic.
 
-5. **How do I handle large PDF files efficiently with Aspose.PDF?**
-   - Use streams for file operations and optimize memory by disposing of objects promptly.
+**How do I handle large PDF files efficiently with Aspose.PDF?**  
+Use streams for file operations and optimize memory by disposing of objects promptly.
 
 ## Resources
 For further information and support:

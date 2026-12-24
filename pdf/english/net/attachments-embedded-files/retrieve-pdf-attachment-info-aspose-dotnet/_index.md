@@ -135,20 +135,21 @@ By following this tutorial, you've learned how to leverage the power of Aspose.P
 Try implementing the solution in your next project to see firsthand how powerful Aspose.PDF can be!
 
 ## FAQ Section
-1. **What is the primary use of retrieving attachment info from a PDF?**
-   - It's used for document management, data auditing, and content verification.
 
-2. **Can I retrieve multiple attachments at once using Aspose.PDF?**
-   - Yes, you can iterate through `document.EmbeddedFiles` to access all embedded files.
+**What is the primary use of retrieving attachment info from a PDF?**  
+It's used for document management, data auditing, and content verification.
 
-3. **Do I need a special license to use Aspose.PDF for commercial purposes?**
-   - A commercial license is required for production usage; trial licenses are available for testing.
+**Can I retrieve multiple attachments at once using Aspose.PDF?**  
+Yes, you can iterate through `document.EmbeddedFiles` to access all embedded files.
 
-4. **What should I do if the attachment properties return null?**
-   - Ensure that the PDF indeed contains attachments and check your indexing logic.
+**Do I need a special license to use Aspose.PDF for commercial purposes?**  
+A commercial license is required for production usage; trial licenses are available for testing.
 
-5. **How can I handle large PDFs efficiently with Aspose.PDF?**
-   - Optimize performance through efficient data handling, caching strategies, and careful resource management.
+**What should I do if the attachment properties return null?**  
+Ensure that the PDF indeed contains attachments and check your indexing logic.
+
+**How can I handle large PDFs efficiently with Aspose.PDF?**  
+Optimize performance through efficient data handling, caching strategies, and careful resource management.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

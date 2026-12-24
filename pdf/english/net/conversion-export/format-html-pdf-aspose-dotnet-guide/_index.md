@@ -102,16 +102,22 @@ You've learned how to format HTML strings in your PDF documents using Aspose.PDF
 - Integrate this feature into your existing applications and test its potential.
 **Call to Action:** Implement these steps today to see how Aspose.PDF can enhance your PDF handling capabilities!
 ## FAQ Section
-1. **What is Aspose.PDF for .NET?**
-   - A robust library enabling developers to create, modify, and convert PDF files within .NET applications.
-2. **How do I install Aspose.PDF in my project?**
-   - Use NuGet Package Manager or the .NET CLI commands provided above to add it to your solution.
-3. **Can I use custom fonts with HtmlFragment?**
-   - Yes, as long as they are accessible on your system and correctly referenced using `FontRepository.FindFont()`.
-4. **What are common errors when formatting HTML in PDFs?**
-   - Unsupported HTML tags or CSS properties might not render correctly. Check Aspose.PDF's documentation for supported features.
-5. **Is there a cost to use Aspose.PDF?**
-   - A free trial is available, but a license is required for production usage. Consider acquiring a temporary or full license from the [Aspose Purchase Page](https://purchase.aspose.com/buy).
+
+**What is Aspose.PDF for .NET?**  
+A robust library enabling developers to create, modify, and convert PDF files within .NET applications.
+
+**How do I install Aspose.PDF in my project?**  
+Use NuGet Package Manager or the .NET CLI commands provided above to add it to your solution.
+
+**Can I use custom fonts with HtmlFragment?**  
+Yes, as long as they are accessible on your system and correctly referenced using `FontRepository.FindFont()`.
+
+**What are common errors when formatting HTML in PDFs?**  
+Unsupported HTML tags or CSS properties might not render correctly. Check Aspose.PDF's documentation for supported features.
+
+**Is there a cost to use Aspose.PDF?**  
+A free trial is available, but a license is required for production usage. Consider acquiring a temporary or full license from the [Aspose Purchase Page](https://purchase.aspose.com/buy).
+
 ## Resources
 - **Documentation:** [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)
 - **Download:** [Latest Releases](https://releases.aspose.com/pdf/net/)

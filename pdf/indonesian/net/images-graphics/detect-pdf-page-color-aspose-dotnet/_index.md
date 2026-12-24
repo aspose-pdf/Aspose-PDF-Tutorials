@@ -145,20 +145,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menentukan warna halaman PDF men
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan kode ini untuk menentukan jenis warna gambar yang dipindai?**
-   - Ya, Aspose.PDF dapat menganalisis gambar pindaian yang tertanam dalam PDF.
+**Dapatkah saya menggunakan kode ini untuk menentukan jenis warna gambar yang dipindai?**  
+Ya, Aspose.PDF dapat menganalisis gambar pindaian yang tertanam dalam PDF.
 
-2. **Apa saja batasan versi uji coba gratis Aspose.PDF?**
-   - Uji coba gratis memungkinkan akses penuh ke fitur untuk waktu terbatas atau dengan tanda air.
+**Apa saja batasan versi uji coba gratis Aspose.PDF?**  
+Uji coba gratis memungkinkan akses penuh ke fitur untuk waktu terbatas atau dengan tanda air.
 
-3. **Bagaimana Aspose.PDF menangani berkas PDF terenkripsi?**
-   - Anda perlu memberikan informasi dekripsi jika Anda memilikinya; jika tidak, akses akan dibatasi.
+**Bagaimana Aspose.PDF menangani berkas PDF terenkripsi?**  
+Anda perlu memberikan informasi dekripsi jika Anda memilikinya; jika tidak, akses akan dibatasi.
 
-4. **Apakah Aspose.PDF kompatibel dengan semua versi .NET?**
-   - Ya, Aspose.PDF mendukung .NET Framework dan .NET Core.
+**Apakah Aspose.PDF kompatibel dengan semua versi .NET?**  
+Ya, Aspose.PDF mendukung .NET Framework dan .NET Core.
 
-5. **Bisakah saya mengotomatiskan proses ini untuk beberapa berkas PDF?**
-   - Tentu saja! Anda dapat memperluas kode untuk mengulangi direktori atau mengintegrasikannya ke dalam alur kerja yang lebih besar.
+**Bisakah saya mengotomatiskan proses ini untuk beberapa berkas PDF?**  
+Tentu saja! Anda dapat memperluas kode untuk mengulangi direktori atau mengintegrasikannya ke dalam alur kerja yang lebih besar.
 
 ## Sumber daya
 

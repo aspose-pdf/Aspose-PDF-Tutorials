@@ -90,16 +90,22 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für Java eine HTM
 ### Handlungsaufforderung
 Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren! Entdecken Sie verschiedene HTML-Formate und erschließen Sie mit Aspose.PDF neue Möglichkeiten.
 ## FAQ-Bereich
-1. **Kann ich diese Methode neben Listen auch mit anderen Inhaltstypen verwenden?**
-   - Ja, `HtmlFragment` kann verschiedene HTML-Elemente verarbeiten.
-2. **Was ist, wenn meine Liste im PDF nicht korrekt angezeigt wird?**
-   - Stellen Sie sicher, dass Ihr HTML wohlgeformt ist und die CSS-Stile von Aspose.PDF unterstützt werden.
-3. **Wie behebe ich Probleme mit Aspose.PDF?**
-   - Konsultieren Sie die [Aspose-Foren](https://forum.aspose.com/c/pdf/10) für die Unterstützung und Anleitung durch die Community.
-4. **Gibt es eine Begrenzung für die Menge an Inhalten, die ich mit HtmlFragment hinzufügen kann?**
-   - Obwohl es keine strikte Begrenzung gibt, kann es bei extrem großen HTML-Inhalten zu Leistungseinbußen kommen.
-5. **Kann ich diese Funktionalität in eine vorhandene Java-Anwendung integrieren?**
-   - Absolut! Aspose.PDF lässt sich nahtlos in bestehende Java-Projekte integrieren.
+
+**Kann ich diese Methode neben Listen auch mit anderen Inhaltstypen verwenden?**  
+Ja, `HtmlFragment` kann verschiedene HTML-Elemente verarbeiten.
+
+**Was ist, wenn meine Liste im PDF nicht korrekt angezeigt wird?**  
+Stellen Sie sicher, dass Ihr HTML wohlgeformt ist und die CSS-Stile von Aspose.PDF unterstützt werden.
+
+**Wie behebe ich Probleme mit Aspose.PDF?**  
+Konsultieren Sie die [Aspose-Foren](https://forum.aspose.com/c/pdf/10) für die Unterstützung und Anleitung durch die Community.
+
+**Gibt es eine Begrenzung für die Menge an Inhalten, die ich mit HtmlFragment hinzufügen kann?**  
+Obwohl es keine strikte Begrenzung gibt, kann es bei extrem großen HTML-Inhalten zu Leistungseinbußen kommen.
+
+**Kann ich diese Funktionalität in eine vorhandene Java-Anwendung integrieren?**  
+Absolut! Aspose.PDF lässt sich nahtlos in bestehende Java-Projekte integrieren.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose PDF Java-Dokumentation](https://reference.aspose.com/pdf/java/)
 - **Herunterladen**: [Aspose PDF Java-Versionen](https://releases.aspose.com/pdf/java/)

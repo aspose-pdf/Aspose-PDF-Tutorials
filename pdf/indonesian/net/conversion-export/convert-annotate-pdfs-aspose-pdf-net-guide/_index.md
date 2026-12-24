@@ -178,5 +178,6 @@ Anda telah mempelajari cara mengonversi PDF menjadi gambar dan menyorot teks men
 Langkah selanjutnya dapat melibatkan penjelajahan fungsionalitas tambahan yang disediakan oleh Aspose.PDF, seperti mengedit konten PDF atau menggabungkan beberapa dokumen.
 
 ## Bagian FAQ
-1. **Bisakah saya mengubah semua halaman PDF menjadi gambar?**
-   Ya, ulangi setiap halaman dan terapkan proses konversi untuk mengekstrak gambar dari setiap halaman.
+
+**Bisakah saya mengubah semua halaman PDF menjadi gambar?**  
+Ya, ulangi setiap halaman dan terapkan proses konversi untuk mengekstrak gambar dari setiap halaman.

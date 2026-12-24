@@ -134,16 +134,21 @@ Aspose.PDF for .NET kullanarak PDF'lerinize sayfa numarası damgası eklemeyi ö
 Aspose.PDF'nin yeteneklerini daha fazla keşfetmek için kapsamlı dokümantasyonunu veya filigranlama veya şifreleme gibi ek özelliklerini göz önünde bulundurun.
 
 ## SSS Bölümü
-1. **Sayfa numarası damgası nedir?**
-   - Belgedeki sırasını gösteren her sayfada görsel bir işaretleyici.
-2. **Pulun konumunu özelleştirebilir miyim?**
-   - Evet, pulu istediğiniz gibi yerleştirmek için yatay ve dikey hizalama özelliklerini ayarlayın.
-3. **Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**
-   - Geniş bir .NET Framework yelpazesini destekler; uyumluluğu kontrol edin [Aspose belgeleri](https://reference.aspose.com/pdf/net/).
-4. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Bellek kullanımını optimize edin ve belgeleri daha küçük gruplar halinde işlemeyi düşünün.
-5. **Başka türde pullar veya filigranlar ekleyebilir miyim?**
-   - Evet, Aspose.PDF sayfa numaralarının ötesinde belgenizin görünümünü özelleştirmek için kapsamlı seçenekler sunar.
+
+**Sayfa numarası damgası nedir?**  
+Belgedeki sırasını gösteren her sayfada görsel bir işaretleyici.
+
+**Pulun konumunu özelleştirebilir miyim?**  
+Evet, pulu istediğiniz gibi yerleştirmek için yatay ve dikey hizalama özelliklerini ayarlayın.
+
+**Aspose.PDF tüm .NET sürümleriyle uyumlu mudur?**  
+Geniş bir .NET Framework yelpazesini destekler; uyumluluğu kontrol edin [Aspose belgeleri](https://reference.aspose.com/pdf/net/).
+
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Bellek kullanımını optimize edin ve belgeleri daha küçük gruplar halinde işlemeyi düşünün.
+
+**Başka türde pullar veya filigranlar ekleyebilir miyim?**  
+Evet, Aspose.PDF sayfa numaralarının ötesinde belgenizin görünümünü özelleştirmek için kapsamlı seçenekler sunar.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -154,20 +154,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.PDF
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy .NET használatával PDF-fájlokat hozzanak létre, módosítsanak és kinyerjenek belőlük adatokat.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy .NET használatával PDF-fájlokat hozzanak létre, módosítsanak és kinyerjenek belőlük adatokat.
 
-2. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - A memóriahasználat kezelése érdekében érdemes lehet a szöveget kisebb darabokban vagy oldalakon kinyerni.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+A memóriahasználat kezelése érdekében érdemes lehet a szöveget kisebb darabokban vagy oldalakon kinyerni.
 
-3. **Működhet az Aspose.PDF titkosított PDF fájlokkal?**
-   - Igen, de szükséged lesz a visszafejtési jelszóra a megnyitásukhoz és feldolgozásukhoz.
+**Működhet az Aspose.PDF titkosított PDF fájlokkal?**  
+Igen, de szükséged lesz a visszafejtési jelszóra a megnyitásukhoz és feldolgozásukhoz.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.PDF for .NET használatakor?**
-   - Győződjön meg arról, hogy a megfelelő licenccel rendelkezik, ha korlátozásokba ütközik a próbaverzióban.
+**Milyen gyakori problémák merülnek fel az Aspose.PDF for .NET használatakor?**  
+Győződjön meg arról, hogy a megfelelő licenccel rendelkezik, ha korlátozásokba ütközik a próbaverzióban.
 
-5. **Hogyan javíthatom a kitermelés pontosságát?**
-   - Használat `TextExtractionOptions.TextFormattingMode.Pure` az eredeti formázás megőrzése érdekében, ami gyakran javítja a pontosságot.
+**Hogyan javíthatom a kitermelés pontosságát?**  
+Használat `TextExtractionOptions.TextFormattingMode.Pure` az eredeti formázás megőrzése érdekében, ami gyakran javítja a pontosságot.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

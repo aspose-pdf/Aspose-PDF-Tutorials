@@ -125,16 +125,21 @@ Das Erstellen von PDF-Broschüren mit Aspose.PDF .NET ist eine leistungsstarke M
 Versuchen Sie gerne, das Gelernte in einem Projekt umzusetzen oder teilen Sie Ihre Erfahrungen mit uns!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF .NET?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien in .NET-Anwendungen zu erstellen und zu bearbeiten.
-2. **Kann ich Aspose.PDF für kommerzielle Projekte verwenden?**
-   - Ja, aber für die langfristige Nutzung über den Testzeitraum hinaus müssen Sie eine Lizenz erwerben.
-3. **Welche Formate können in Broschüren umgewandelt werden?**
-   - Jedes Standard-PDF-Dateiformat kann mit Aspose.PDF in eine Broschüre konvertiert werden.
-4. **Wie gehe ich mit großen PDF-Dateien um?**
-   - Optimieren Sie Ihren Code durch effizientes Speichermanagement und erwägen Sie die Verarbeitung von Dateien in Stapeln.
-5. **Kann ich diese Funktion in eine Webanwendung integrieren?**
-   - Ja, Sie können Aspose.PDF in serverseitigen .NET-Anwendungen verwenden, um Broschüren dynamisch zu generieren.
+
+**Was ist Aspose.PDF .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien in .NET-Anwendungen zu erstellen und zu bearbeiten.
+
+**Kann ich Aspose.PDF für kommerzielle Projekte verwenden?**  
+Ja, aber für die langfristige Nutzung über den Testzeitraum hinaus müssen Sie eine Lizenz erwerben.
+
+**Welche Formate können in Broschüren umgewandelt werden?**  
+Jedes Standard-PDF-Dateiformat kann mit Aspose.PDF in eine Broschüre konvertiert werden.
+
+**Wie gehe ich mit großen PDF-Dateien um?**  
+Optimieren Sie Ihren Code durch effizientes Speichermanagement und erwägen Sie die Verarbeitung von Dateien in Stapeln.
+
+**Kann ich diese Funktion in eine Webanwendung integrieren?**  
+Ja, Sie können Aspose.PDF in serverseitigen .NET-Anwendungen verwenden, um Broschüren dynamisch zu generieren.
 
 ## Ressourcen
 - **Dokumentation**: Ausführlichere Informationen zu den Funktionen von Aspose.PDF finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/).

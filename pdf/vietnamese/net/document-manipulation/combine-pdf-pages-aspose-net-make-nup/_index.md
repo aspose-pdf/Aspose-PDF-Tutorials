@@ -155,20 +155,20 @@ Sẵn sàng dùng thử chưa? Hãy bắt đầu bằng cách tải xuống bả
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng lệnh NuGet Package Manager hoặc .NET CLI như được nêu trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng lệnh NuGet Package Manager hoặc .NET CLI như được nêu trong phần thiết lập.
 
-2. **Phương pháp MakeNUp được sử dụng để làm gì?**
-   - Công cụ này sắp xếp lại các trang PDF thành một bố cục mới dựa trên các cột và hàng được chỉ định.
+**Phương pháp MakeNUp được sử dụng để làm gì?**  
+Công cụ này sắp xếp lại các trang PDF thành một bố cục mới dựa trên các cột và hàng được chỉ định.
 
-3. **Tôi có thể thay đổi kích thước trang một cách linh hoạt bằng Aspose.PDF không?**
-   - Có, bằng cách thiết lập `PageSize` các tham số phù hợp trong mã của bạn.
+**Tôi có thể thay đổi kích thước trang một cách linh hoạt bằng Aspose.PDF không?**  
+Có, bằng cách thiết lập `PageSize` các tham số phù hợp trong mã của bạn.
 
-4. **Có giới hạn số trang tôi có thể xử lý cùng một lúc không?**
-   - Mặc dù không có giới hạn nghiêm ngặt, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước tài liệu.
+**Có giới hạn số trang tôi có thể xử lý cùng một lúc không?**  
+Mặc dù không có giới hạn nghiêm ngặt, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước tài liệu.
 
-5. **Tôi phải xử lý lỗi trong quá trình chỉnh sửa PDF như thế nào?**
-   - Triển khai các khối try-catch xung quanh các thao tác tệp để xử lý lỗi hiệu quả.
+**Tôi phải xử lý lỗi trong quá trình chỉnh sửa PDF như thế nào?**  
+Triển khai các khối try-catch xung quanh các thao tác tệp để xử lý lỗi hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

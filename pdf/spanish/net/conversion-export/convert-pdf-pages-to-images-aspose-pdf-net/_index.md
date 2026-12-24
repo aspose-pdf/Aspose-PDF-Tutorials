@@ -133,16 +133,21 @@ Explore otras funciones de Aspose.PDF, como la extracción de texto o el llenado
 ¡Pruebe implementar esta solución en su proyecto y vea cómo agiliza sus tareas de procesamiento de documentos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo convertir páginas PDF a PNG en lugar de JPEG?**
-   - Usar `ImageFormat.Png` al llamar `GetNextImage()` para salida PNG.
-2. **¿Aspose.PDF es de uso gratuito?**
-   - Hay una prueba gratuita disponible, pero las funciones adicionales requieren una licencia.
-3. **¿Puedo convertir archivos PDF protegidos con contraseña?**
-   - Sí, proporcione la contraseña utilizando `BindPdf` con una sobrecarga que lo acepta.
-4. **¿Qué debo hacer si mis imágenes están borrosas?**
-   - Ajuste la configuración de resolución de la imagen antes de la conversión para obtener una mejor calidad.
-5. **¿Cómo puedo integrar Aspose.PDF con otros sistemas?**
-   - Explore las API REST o utilice los servicios de Aspose Cloud para conocer las posibilidades de integración.
+
+**¿Cómo puedo convertir páginas PDF a PNG en lugar de JPEG?**  
+Usar `ImageFormat.Png` al llamar `GetNextImage()` para salida PNG.
+
+**¿Aspose.PDF es de uso gratuito?**  
+Hay una prueba gratuita disponible, pero las funciones adicionales requieren una licencia.
+
+**¿Puedo convertir archivos PDF protegidos con contraseña?**  
+Sí, proporcione la contraseña utilizando `BindPdf` con una sobrecarga que lo acepta.
+
+**¿Qué debo hacer si mis imágenes están borrosas?**  
+Ajuste la configuración de resolución de la imagen antes de la conversión para obtener una mejor calidad.
+
+**¿Cómo puedo integrar Aspose.PDF con otros sistemas?**  
+Explore las API REST o utilice los servicios de Aspose Cloud para conocer las posibilidades de integración.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

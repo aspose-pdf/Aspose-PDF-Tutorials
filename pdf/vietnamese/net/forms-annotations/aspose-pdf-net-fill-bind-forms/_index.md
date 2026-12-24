@@ -159,20 +159,20 @@ Với Aspose.PDF cho .NET, việc điền và đóng các biểu mẫu PDF trở
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET vào dự án Visual Studio của tôi?**
-   - Sử dụng NuGet Package Manager hoặc các công cụ dòng lệnh như `dotnet add package`.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET vào dự án Visual Studio của tôi?**  
+Sử dụng NuGet Package Manager hoặc các công cụ dòng lệnh như `dotnet add package`.
 
-2. **Quy trình liên kết biểu mẫu PDF bằng Aspose.PDF là gì?**
-   - Tạo một phiên bản của Form và sử dụng phương thức BindPdf.
+**Quy trình liên kết biểu mẫu PDF bằng Aspose.PDF là gì?**  
+Tạo một phiên bản của Form và sử dụng phương thức BindPdf.
 
-3. **Tôi có thể điền nhiều trường cùng lúc bằng Aspose.PDF không?**
-   - Có, bạn có thể gọi FillField nhiều lần cho mỗi trường bạn muốn cập nhật.
+**Tôi có thể điền nhiều trường cùng lúc bằng Aspose.PDF không?**  
+Có, bạn có thể gọi FillField nhiều lần cho mỗi trường bạn muốn cập nhật.
 
-4. **Có giới hạn nào về kích thước tệp khi sử dụng Aspose.PDF không?**
-   - Nhìn chung, nó xử lý hiệu quả hầu hết các kích thước PDF; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Có giới hạn nào về kích thước tệp khi sử dụng Aspose.PDF không?**  
+Nhìn chung, nó xử lý hiệu quả hầu hết các kích thước PDF; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-5. **Tôi phải làm gì nếu tên trường không khớp trong quá trình liên kết?**
-   - Kiểm tra lại tên chính xác và phân biệt chữ hoa chữ thường của trường trong tệp PDF của bạn.
+**Tôi phải làm gì nếu tên trường không khớp trong quá trình liên kết?**  
+Kiểm tra lại tên chính xác và phân biệt chữ hoa chữ thường của trường trong tệp PDF của bạn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

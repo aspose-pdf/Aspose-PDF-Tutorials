@@ -175,16 +175,20 @@ Bước tiếp theo, hãy khám phá các tính năng bổ sung do Aspose.PDF cu
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.PDF miễn phí không?** 
-   Có, bạn có thể dùng thử miễn phí để kiểm tra các tính năng trước khi mua giấy phép.
-2. **Làm thế nào để trích xuất văn bản ở nhiều định dạng khác nhau?**
-   Thư viện hỗ trợ nhiều chế độ trích xuất văn bản khác nhau; tham khảo tài liệu để biết thông tin chi tiết.
-3. **Yêu cầu hệ thống cho Aspose.PDF Java là gì?**
-   Yêu cầu JDK 1.8 trở lên. Đảm bảo môi trường của bạn được cấu hình phù hợp.
-4. **Tôi có thể xử lý các tệp PDF được mã hóa không?**
-   Có, nhưng bạn sẽ cần cung cấp mật khẩu trong quá trình khởi tạo nếu tài liệu yêu cầu.
-5. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ và xử lý theo từng phần nhỏ hơn hoặc các luồng song song.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí để kiểm tra các tính năng trước khi mua giấy phép.
+
+**Làm thế nào để trích xuất văn bản ở nhiều định dạng khác nhau?**  
+Thư viện hỗ trợ nhiều chế độ trích xuất văn bản khác nhau; tham khảo tài liệu để biết thông tin chi tiết.
+
+**Yêu cầu hệ thống cho Aspose.PDF Java là gì?**  
+Yêu cầu JDK 1.8 trở lên. Đảm bảo môi trường của bạn được cấu hình phù hợp.
+
+**Tôi có thể xử lý các tệp PDF được mã hóa không?**  
+Có, nhưng bạn sẽ cần cung cấp mật khẩu trong quá trình khởi tạo nếu tài liệu yêu cầu.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa việc sử dụng bộ nhớ và xử lý theo từng phần nhỏ hơn hoặc các luồng song song.
 
 ## Tài nguyên
 

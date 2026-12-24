@@ -136,16 +136,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET Bilder au
 Bei Problemen oder Fragen können Sie sich gerne an die Community-Foren wenden. Viel Spaß beim Programmieren!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen PDF-Dateien um?**
-   - Verwenden Sie Speicherverwaltungstechniken und erwägen Sie die Aufteilung von Aufgaben auf mehrere Threads.
-2. **Kann ich Bilder von allen Seiten gleichzeitig extrahieren?**
-   - Ja, durch Anpassung der `StartPage` Und `EndPage` Eigenschaften, um Ihren gewünschten Bereich abzudecken.
-3. **In welchen Formaten können extrahierte Bilder gespeichert werden?**
-   - Während das Beispiel als JPEG gespeichert wird, unterstützt Aspose.PDF verschiedene Bildformate wie PNG und BMP.
-4. **Gibt es eine kostenlose Version von Aspose.PDF für .NET?**
-   - Ja, mit Einschränkungen. Für die volle Funktionalität müssen Sie möglicherweise eine Lizenz erwerben.
-5. **Wie behebe ich Extraktionsprobleme?**
-   - Überprüfen Sie die Fehlermeldungen in Ihrer Konsole oder in den Protokollen. Stellen Sie sicher, dass die PDF-Datei nicht beschädigt ist und dass die Pfade richtig eingestellt sind.
+
+**Wie gehe ich mit großen PDF-Dateien um?**  
+Verwenden Sie Speicherverwaltungstechniken und erwägen Sie die Aufteilung von Aufgaben auf mehrere Threads.
+
+**Kann ich Bilder von allen Seiten gleichzeitig extrahieren?**  
+Ja, durch Anpassung der `StartPage` Und `EndPage` Eigenschaften, um Ihren gewünschten Bereich abzudecken.
+
+**In welchen Formaten können extrahierte Bilder gespeichert werden?**  
+Während das Beispiel als JPEG gespeichert wird, unterstützt Aspose.PDF verschiedene Bildformate wie PNG und BMP.
+
+**Gibt es eine kostenlose Version von Aspose.PDF für .NET?**  
+Ja, mit Einschränkungen. Für die volle Funktionalität müssen Sie möglicherweise eine Lizenz erwerben.
+
+**Wie behebe ich Extraktionsprobleme?**  
+Überprüfen Sie die Fehlermeldungen in Ihrer Konsole oder in den Protokollen. Stellen Sie sicher, dass die PDF-Datei nicht beschädigt ist und dass die Pfade richtig eingestellt sind.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

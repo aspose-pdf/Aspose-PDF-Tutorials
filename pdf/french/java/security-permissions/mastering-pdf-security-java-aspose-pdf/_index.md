@@ -183,20 +183,20 @@ Essayez d'implémenter les privilèges de document dans votre prochain projet av
 
 ### Questions fréquemment posées
 
-1. **Qu'est-ce que DocumentPrivilege ?**
-   - C'est une classe dans Aspose.PDF qui vous permet de définir quelles actions sont autorisées sur un document PDF.
+**Qu'est-ce que DocumentPrivilege ?**  
+C'est une classe dans Aspose.PDF qui vous permet de définir quelles actions sont autorisées sur un document PDF.
 
-2. **Puis-je autoriser des utilisateurs spécifiques à accéder à certaines parties d’un PDF ?**
-   - Oui, en définissant des privilèges appropriés et en utilisant des fonctionnalités de protection par mot de passe.
+**Puis-je autoriser des utilisateurs spécifiques à accéder à certaines parties d’un PDF ?**  
+Oui, en définissant des privilèges appropriés et en utilisant des fonctionnalités de protection par mot de passe.
 
-3. **Comment gérer les erreurs lors de l’application des privilèges ?**
-   - Vérifiez les exceptions pendant la `bindPdf` ou `setPrivilege` opérations et assurez-vous que vos chemins de fichiers sont corrects.
+**Comment gérer les erreurs lors de l’application des privilèges ?**  
+Vérifiez les exceptions pendant la `bindPdf` ou `setPrivilege` opérations et assurez-vous que vos chemins de fichiers sont corrects.
 
-4. **Est-il possible de modifier les autorisations après le partage d’un document ?**
-   - Oui, mais vous aurez besoin des autorisations appropriées définies initialement ou de les modifier à l'aide des fonctionnalités d'Aspose.PDF.
+**Est-il possible de modifier les autorisations après le partage d’un document ?**  
+Oui, mais vous aurez besoin des autorisations appropriées définies initialement ou de les modifier à l'aide des fonctionnalités d'Aspose.PDF.
 
-5. **Comment la définition des privilèges affecte-t-elle la taille du PDF ?**
-   - Les paramètres de privilèges n’affectent pas de manière significative la taille du fichier ; ils modifient principalement les métadonnées.
+**Comment la définition des privilèges affecte-t-elle la taille du PDF ?**  
+Les paramètres de privilèges n’affectent pas de manière significative la taille du fichier ; ils modifient principalement les métadonnées.
 
 ## Ressources
 

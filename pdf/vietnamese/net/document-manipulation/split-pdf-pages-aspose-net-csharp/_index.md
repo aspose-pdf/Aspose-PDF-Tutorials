@@ -168,20 +168,20 @@ Hãy thử áp dụng giải pháp này vào dự án của bạn và xem sự k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chia tệp PDF thành nhiều trang thay vì một trang không?**
-   - Có, sửa đổi `SplitToPages` phương pháp phù hợp với nhu cầu nhiều trang.
+**Tôi có thể chia tệp PDF thành nhiều trang thay vì một trang không?**  
+Có, sửa đổi `SplitToPages` phương pháp phù hợp với nhu cầu nhiều trang.
 
-2. **Nếu tệp PDF của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - Sử dụng phương pháp giải mã của Aspose.PDF trước khi chia nhỏ.
+**Nếu tệp PDF của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Sử dụng phương pháp giải mã của Aspose.PDF trước khi chia nhỏ.
 
-3. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả?**
-   - Sử dụng các biện pháp quản lý luồng và bộ nhớ tốt nhất để tối ưu hóa hiệu suất.
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý luồng và bộ nhớ tốt nhất để tối ưu hóa hiệu suất.
 
-4. **Phương pháp này có tương thích với tất cả các phiên bản .NET không?**
-   - Đảm bảo khả năng tương thích bằng cách kiểm tra phiên bản mới nhất của Aspose.PDF cho nền tảng .NET cụ thể của bạn.
+**Phương pháp này có tương thích với tất cả các phiên bản .NET không?**  
+Đảm bảo khả năng tương thích bằng cách kiểm tra phiên bản mới nhất của Aspose.PDF cho nền tảng .NET cụ thể của bạn.
 
-5. **Aspose.PDF còn cung cấp những tính năng nào khác?**
-   - Khám phá thêm nhiều chức năng như hợp nhất, chuyển đổi định dạng và chỉnh sửa nội dung PDF.
+**Aspose.PDF còn cung cấp những tính năng nào khác?**  
+Khám phá thêm nhiều chức năng như hợp nhất, chuyển đổi định dạng và chỉnh sửa nội dung PDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

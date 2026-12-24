@@ -132,16 +132,21 @@ W tym samouczku nauczyłeś się, jak wstawiać strony do pliku PDF za pomocą A
 Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę wstawiać strony z wielu plików PDF do jednego dokumentu?**  
-   Tak, poprzez sekwencyjne przetwarzanie każdego pliku źródłowego i odpowiednie dostosowywanie indeksów.
-2. **Co zrobić, jeśli wystąpi błąd w numeracji stron?**  
-   Sprawdź dokładnie zakresy indeksów i upewnij się, że mieszczą się w granicach całkowitej liczby stron dokumentu.
-3. **Jak mogę wydajnie obsługiwać duże pliki PDF?**  
-   Aby zminimalizować wykorzystanie pamięci, należy używać strumieni. W razie konieczności należy rozważyć przetwarzanie w blokach.
-4. **Czy istnieje możliwość podglądu zmian przed ich zapisaniem?**  
-   Obecnie Aspose.PDF nie obsługuje podglądu na żywo, można jednak generować pośrednie dane wyjściowe do przeglądu.
-5. **Jakie są koszty licencji w przypadku użytku komercyjnego?**  
-   Odwiedzać [Strona zakupów Aspose](https://purchase.aspose.com/buy) aby zobaczyć szczegółowe plany cenowe i opcje.
+
+**Czy mogę wstawiać strony z wielu plików PDF do jednego dokumentu?**  
+Tak, poprzez sekwencyjne przetwarzanie każdego pliku źródłowego i odpowiednie dostosowywanie indeksów.
+
+**Co zrobić, jeśli wystąpi błąd w numeracji stron?**  
+Sprawdź dokładnie zakresy indeksów i upewnij się, że mieszczą się w granicach całkowitej liczby stron dokumentu.
+
+**Jak mogę wydajnie obsługiwać duże pliki PDF?**  
+Aby zminimalizować wykorzystanie pamięci, należy używać strumieni. W razie konieczności należy rozważyć przetwarzanie w blokach.
+
+**Czy istnieje możliwość podglądu zmian przed ich zapisaniem?**  
+Obecnie Aspose.PDF nie obsługuje podglądu na żywo, można jednak generować pośrednie dane wyjściowe do przeglądu.
+
+**Jakie są koszty licencji w przypadku użytku komercyjnego?**  
+Odwiedzać [Strona zakupów Aspose](https://purchase.aspose.com/buy) aby zobaczyć szczegółowe plany cenowe i opcje.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

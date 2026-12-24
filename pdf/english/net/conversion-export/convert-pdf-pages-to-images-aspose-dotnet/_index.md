@@ -152,20 +152,20 @@ For further exploration, consider diving deeper into Aspose.PDF’s extensive fe
 
 ## FAQ Section (H2)
 
-1. **Can I convert multiple pages at once?**
-   - Yes, loop through the `pdfDocument.Pages` collection to process multiple pages.
-   
-2. **How do I change the output format?**
-   - Use different device classes like `JpegDevice`, `TiffDevice`, etc., for other formats.
+**Can I convert multiple pages at once?**  
+Yes, loop through the `pdfDocument.Pages` collection to process multiple pages.
 
-3. **What if the default font isn't available on my system?**
-   - Ensure that the specified font is installed or embedded within your application.
+**How do I change the output format?**  
+Use different device classes like `JpegDevice`, `TiffDevice`, etc., for other formats.
 
-4. **How can I improve conversion speed?**
-   - Increase resolution settings judiciously and batch process documents when possible.
+**What if the default font isn't available on my system?**  
+Ensure that the specified font is installed or embedded within your application.
 
-5. **Is Aspose.PDF .NET free to use?**
-   - A free trial version is available, but a license is required for full functionality without limitations.
+**How can I improve conversion speed?**  
+Increase resolution settings judiciously and batch process documents when possible.
+
+**Is Aspose.PDF .NET free to use?**  
+A free trial version is available, but a license is required for full functionality without limitations.
 
 ## Resources
 

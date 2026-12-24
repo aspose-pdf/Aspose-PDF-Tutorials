@@ -160,20 +160,20 @@ Diğer sistemlerle daha fazla entegrasyon fırsatını araştırmayı veya kulla
 
 ## SSS Bölümü
 
-1. **.NET'te büyük PDF dosyalarını yönetmenin en iyi yolu nedir?**
-   - Büyük PDF'lerle uğraşırken akış ve kısmi yükleme gibi belleği verimli kullanan teknikleri kullanın.
+**.NET'te büyük PDF dosyalarını yönetmenin en iyi yolu nedir?**  
+Büyük PDF'lerle uğraşırken akış ve kısmi yükleme gibi belleği verimli kullanan teknikleri kullanın.
 
-2. **Aspose.PDF kullanarak tek bir sayfaya birden fazla sayfa yazdırabilir miyim?**
-   - Evet, yapılandırın `PrintDocument` Çok sayfalı düzenleri desteklemek için ayarlar.
+**Aspose.PDF kullanarak tek bir sayfaya birden fazla sayfa yazdırabilir miyim?**  
+Evet, yapılandırın `PrintDocument` Çok sayfalı düzenleri desteklemek için ayarlar.
 
-3. **Baskı uygulamalarında farklı kağıt boyutlarını nasıl işlerim?**
-   - Gerektiğinde özel boyutları belirtmek için PageSettings sınıfını kullanın.
+**Baskı uygulamalarında farklı kağıt boyutlarını nasıl işlerim?**  
+Gerektiğinde özel boyutları belirtmek için PageSettings sınıfını kullanın.
 
-4. **PDF yazdırmada karşılaşılan yaygın sorunlar nelerdir ve bunlar nasıl çözülebilir?**
-   - Yaygın sorunlar arasında, yazdırmadan önce ayarların doğrulanmasıyla çözülebilen yanlış yazıcı yapılandırmaları yer alır.
+**PDF yazdırmada karşılaşılan yaygın sorunlar nelerdir ve bunlar nasıl çözülebilir?**  
+Yaygın sorunlar arasında, yazdırmadan önce ayarların doğrulanmasıyla çözülebilen yanlış yazıcı yapılandırmaları yer alır.
 
-5. **.NET uygulamalarında yazdırmadan önce PDF'leri önizlemenin bir yolu var mı?**
-   - Evet, eksiksiz bir çözüm için Aspose.PDF Viewer bileşenlerini kullanarak görüntüleme işlevlerini uygulayın.
+**.NET uygulamalarında yazdırmadan önce PDF'leri önizlemenin bir yolu var mı?**  
+Evet, eksiksiz bir çözüm için Aspose.PDF Viewer bileşenlerini kullanarak görüntüleme işlevlerini uygulayın.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -155,20 +155,20 @@ Klaar om het uit te proberen? Download een gratis proefversie van Aspose.PDF en 
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik de NuGet Package Manager of .NET CLI-opdrachten zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik de NuGet Package Manager of .NET CLI-opdrachten zoals beschreven in het installatiegedeelte.
 
-2. **Waarvoor wordt de MakeNUp-methode gebruikt?**
-   - Hiermee worden PDF-pagina's opnieuw ingedeeld in een nieuwe lay-out op basis van opgegeven kolommen en rijen.
+**Waarvoor wordt de MakeNUp-methode gebruikt?**  
+Hiermee worden PDF-pagina's opnieuw ingedeeld in een nieuwe lay-out op basis van opgegeven kolommen en rijen.
 
-3. **Kan ik paginaformaten dynamisch wijzigen met Aspose.PDF?**
-   - Ja, door in te stellen `PageSize` parameters dienovereenkomstig in uw code.
+**Kan ik paginaformaten dynamisch wijzigen met Aspose.PDF?**  
+Ja, door in te stellen `PageSize` parameters dienovereenkomstig in uw code.
 
-4. **Zit er een limiet aan het aantal pagina's dat ik tegelijkertijd kan verwerken?**
-   - Hoewel er geen strikte limiet is, kunnen de prestaties variëren afhankelijk van systeembronnen en documentgrootte.
+**Zit er een limiet aan het aantal pagina's dat ik tegelijkertijd kan verwerken?**  
+Hoewel er geen strikte limiet is, kunnen de prestaties variëren afhankelijk van systeembronnen en documentgrootte.
 
-5. **Hoe ga ik om met fouten tijdens het bewerken van PDF's?**
-   - Implementeer try-catch-blokken rondom bestandsbewerkingen voor robuuste foutverwerking.
+**Hoe ga ik om met fouten tijdens het bewerken van PDF's?**  
+Implementeer try-catch-blokken rondom bestandsbewerkingen voor robuuste foutverwerking.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

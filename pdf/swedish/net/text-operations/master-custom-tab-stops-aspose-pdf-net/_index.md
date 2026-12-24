@@ -161,20 +161,20 @@ Nästa steg kan innefatta att utforska andra funktioner i Aspose.PDF eller integ
 
 ## FAQ-sektion
 
-1. **Vad är en tabbstopp?**
-   - En tabbstopp definierar var textjusteringen ändras, vilket möjliggör organiserade layouter i dokument.
+**Vad är en tabbstopp?**  
+En tabbstopp definierar var textjusteringen ändras, vilket möjliggör organiserade layouter i dokument.
 
-2. **Hur ändrar jag inledartypen för ett tabbstopp?**
-   - Ändra `LeaderType` din egendom `TabStop` objekt för att välja mellan heldragna, streckade eller punkterade linjer.
+**Hur ändrar jag inledartypen för ett tabbstopp?**  
+Ändra `LeaderType` din egendom `TabStop` objekt för att välja mellan heldragna, streckade eller punkterade linjer.
 
-3. **Kan jag använda anpassade tabbstopp i befintliga PDF-filer?**
-   - Ja, du kan ändra befintliga PDF-filer genom att öppna dem med Aspose.PDF och använda tabbstopp efter behov.
+**Kan jag använda anpassade tabbstopp i befintliga PDF-filer?**  
+Ja, du kan ändra befintliga PDF-filer genom att öppna dem med Aspose.PDF och använda tabbstopp efter behov.
 
-4. **Vilka är fördelarna med att använda Aspose.PDF för .NET?**
-   - Aspose.PDF erbjuder robust funktionalitet för att skapa, manipulera och hantera PDF-dokument programmatiskt.
+**Vilka är fördelarna med att använda Aspose.PDF för .NET?**  
+Aspose.PDF erbjuder robust funktionalitet för att skapa, manipulera och hantera PDF-dokument programmatiskt.
 
-5. **Hur felsöker jag problem med anpassade tabbstopp?**
-   - Kontrollera din kod för korrekta justeringstyper och inställningar för hänvisningar; se till att du lägger till segment på rätt sätt om du använder villkorliga tabbar.
+**Hur felsöker jag problem med anpassade tabbstopp?**  
+Kontrollera din kod för korrekta justeringstyper och inställningar för hänvisningar; se till att du lägger till segment på rätt sätt om du använder villkorliga tabbar.
 
 ## Resurser
 - **Dokumentation:** [Aspose.PDF .NET-referens](https://reference.aspose.com/pdf/net/)

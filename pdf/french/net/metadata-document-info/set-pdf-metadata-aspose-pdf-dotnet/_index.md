@@ -117,20 +117,21 @@ Vous avez appris à définir les informations d'un document PDF avec Aspose.PDF 
 **Appel à l'action**:Implémentez cette solution dans votre prochain projet pour une gestion améliorée des documents PDF !
 
 ## Section FAQ
-1. **Puis-je définir des métadonnées sans installer Aspose.PDF sur mon serveur ?**
-   - Oui, utilisez la version cloud d'Aspose.PDF si l'installation locale pose un problème.
 
-2. **Est-il possible de modifier plusieurs PDF à la fois en utilisant cette méthode ?**
-   - Alors que `PdfFileInfo` traite un fichier à la fois, vous pouvez parcourir plusieurs fichiers dans votre code d'application.
+**Puis-je définir des métadonnées sans installer Aspose.PDF sur mon serveur ?**  
+Oui, utilisez la version cloud d'Aspose.PDF si l'installation locale pose un problème.
 
-3. **Quels autres champs de métadonnées puis-je définir avec Aspose.PDF ?**
-   - Outre l'auteur et le titre, vous pouvez définir des sujets, des créateurs, des producteurs, etc., en utilisant des méthodes similaires.
+**Est-il possible de modifier plusieurs PDF à la fois en utilisant cette méthode ?**  
+Alors que `PdfFileInfo` traite un fichier à la fois, vous pouvez parcourir plusieurs fichiers dans votre code d'application.
 
-4. **Comment gérer les PDF cryptés ?**
-   - Décryptez d’abord le document si nécessaire, puis procédez à la définition des métadonnées.
+**Quels autres champs de métadonnées puis-je définir avec Aspose.PDF ?**  
+Outre l'auteur et le titre, vous pouvez définir des sujets, des créateurs, des producteurs, etc., en utilisant des méthodes similaires.
 
-5. **La définition des métadonnées affecte-t-elle le contenu original du PDF ?**
-   - Non, il met uniquement à jour les propriétés d'information du fichier sans modifier son contenu.
+**Comment gérer les PDF cryptés ?**  
+Décryptez d’abord le document si nécessaire, puis procédez à la définition des métadonnées.
+
+**La définition des métadonnées affecte-t-elle le contenu original du PDF ?**  
+Non, il met uniquement à jour les propriétés d'information du fichier sans modifier son contenu.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

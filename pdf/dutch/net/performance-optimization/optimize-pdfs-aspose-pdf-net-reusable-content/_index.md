@@ -162,20 +162,20 @@ Klaar voor de volgende uitdaging? Probeer vandaag nog een PDF te optimaliseren e
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik NuGet Package Manager, .NET CLI of download rechtstreeks van de [Aspose-website](https://releases.aspose.com/pdf/net/).
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik NuGet Package Manager, .NET CLI of download rechtstreeks van de [Aspose-website](https://releases.aspose.com/pdf/net/).
 
-2. **Wat is een functie voor herbruikbare pagina-inhoud?**
-   - Hiermee kunnen herhaalde elementen op meerdere pagina's op één locatie in PDF-bestanden worden opgeslagen, waardoor de bestandsgrootte wordt verkleind.
+**Wat is een functie voor herbruikbare pagina-inhoud?**  
+Hiermee kunnen herhaalde elementen op meerdere pagina's op één locatie in PDF-bestanden worden opgeslagen, waardoor de bestandsgrootte wordt verkleind.
 
-3. **Kan ik Aspose.PDF voor .NET gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt starten met een gratis proefversie of een tijdelijke licentie om tijdelijk toegang te krijgen tot de volledige functionaliteit.
+**Kan ik Aspose.PDF voor .NET gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt starten met een gratis proefversie of een tijdelijke licentie om tijdelijk toegang te krijgen tot de volledige functionaliteit.
 
-4. **Wat zijn de voordelen van het optimaliseren van PDF-bestanden?**
-   - Minder opslagvereisten, snellere laadtijden en verbeterde deelmogelijkheden.
+**Wat zijn de voordelen van het optimaliseren van PDF-bestanden?**  
+Minder opslagvereisten, snellere laadtijden en verbeterde deelmogelijkheden.
 
-5. **Hoe pas ik een licentie toe in Aspose.PDF?**
-   - Gebruik `SetLicense` methode met het pad naar uw licentiebestand om alle functies te ontgrendelen.
+**Hoe pas ik een licentie toe in Aspose.PDF?**  
+Gebruik `SetLicense` methode met het pad naar uw licentiebestand om alle functies te ontgrendelen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF voor .NET-documentatie](https://reference.aspose.com/pdf/net/)

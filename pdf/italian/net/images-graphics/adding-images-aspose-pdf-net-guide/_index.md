@@ -151,20 +151,20 @@ Pronti a provarla? Implementate questa soluzione nel vostro prossimo progetto e 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF per .NET?** 
-   Una libreria per creare e manipolare file PDF a livello di programmazione utilizzando C#.
+**Che cos'è Aspose.PDF per .NET?**  
+Una libreria per creare e manipolare file PDF a livello di programmazione utilizzando C#.
 
-2. **Come faccio ad aggiungere più immagini a un PDF?**
-   Eseguire un ciclo tra i file immagine, aggiungendo ciascuno di essi alla raccolta XImage come illustrato in questa guida.
+**Come faccio ad aggiungere più immagini a un PDF?**  
+Eseguire un ciclo tra i file immagine, aggiungendo ciascuno di essi alla raccolta XImage come illustrato in questa guida.
 
-3. **Posso utilizzare Aspose.PDF con le applicazioni ASP.NET?**
-   Sì, può essere integrato in progetti basati sul Web per la generazione di PDF lato server.
+**Posso utilizzare Aspose.PDF con le applicazioni ASP.NET?**  
+Sì, può essere integrato in progetti basati sul Web per la generazione di PDF lato server.
 
-4. **A cosa servono le trasformazioni di matrice?**
-   Regolano il posizionamento delle immagini su una pagina PDF, consentendo un controllo preciso sul posizionamento e sul ridimensionamento.
+**A cosa servono le trasformazioni di matrice?**  
+Regolano il posizionamento delle immagini su una pagina PDF, consentendo un controllo preciso sul posizionamento e sul ridimensionamento.
 
-5. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   Ottimizza le immagini prima dell'inclusione, utilizza tecniche di gestione della memoria come l'eliminazione dei flussi dopo l'uso e sfrutta le funzionalità di prestazioni di Aspose.PDF.
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Ottimizza le immagini prima dell'inclusione, utilizza tecniche di gestione della memoria come l'eliminazione dei flussi dopo l'uso e sfrutta le funzionalità di prestazioni di Aspose.PDF.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

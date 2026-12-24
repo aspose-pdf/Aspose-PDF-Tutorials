@@ -162,16 +162,21 @@ Al usar Aspose.PDF para Java, podrá crear y modificar fácilmente documentos PD
 ¿Listo para profundizar más? Visita el [Documentación de Aspose](https://reference.aspose.com/pdf/java/) ¡Para obtener funcionalidades más avanzadas y comenzar a transformar sus capacidades de manejo de PDF hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar documentos grandes de manera eficiente?** 
-   Divida las tareas en operaciones más pequeñas y manejables y procese en partes.
-2. **¿Puedo personalizar los diseños de página?**
-   Sí, Aspose.PDF ofrece amplias opciones de personalización del diseño.
-3. **¿Qué pasa si mi PDF contiene información confidencial?**
-   Considere utilizar las funciones de cifrado proporcionadas por Aspose.PDF para proteger sus documentos.
-4. **¿Hay alguna manera de automatizar tareas repetitivas con Aspose.PDF?**
-   Automatice flujos de trabajo utilizando capacidades de procesamiento por lotes y creación de scripts.
-5. **¿Cómo puedo solucionar problemas de licencia?**
-   Asegúrese de haber configurado la licencia correctamente; consulte [Guía de licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/).
+
+**¿Cómo puedo manejar documentos grandes de manera eficiente?**  
+Divida las tareas en operaciones más pequeñas y manejables y procese en partes.
+
+**¿Puedo personalizar los diseños de página?**  
+Sí, Aspose.PDF ofrece amplias opciones de personalización del diseño.
+
+**¿Qué pasa si mi PDF contiene información confidencial?**  
+Considere utilizar las funciones de cifrado proporcionadas por Aspose.PDF para proteger sus documentos.
+
+**¿Hay alguna manera de automatizar tareas repetitivas con Aspose.PDF?**  
+Automatice flujos de trabajo utilizando capacidades de procesamiento por lotes y creación de scripts.
+
+**¿Cómo puedo solucionar problemas de licencia?**  
+Asegúrese de haber configurado la licencia correctamente; consulte [Guía de licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/).
 
 ## Recursos
 - **Documentación**:Explora más en [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

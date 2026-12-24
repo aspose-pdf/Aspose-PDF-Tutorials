@@ -157,20 +157,21 @@ void createAndConfigureIllustration(ITaggedContent taggedContent) {
 准备好深入了解了吗？查看以下资源！
 
 ## 常见问题解答部分
-1. **什么是带标签的 PDF？**
-   带标签的 PDF 使用标签的逻辑结构，以实现更好的可访问性和导航。
-   
-2. **我如何确保我的文档可以访问？**
-   有效使用标签，设置语言属性，并为图像添加替代文本。
 
-3. **Aspose.PDF 能有效处理大型文档吗？**
-   是的，采用适当的内存管理和资源优化技术。
+**什么是带标签的 PDF？**  
+带标签的 PDF 使用标签的逻辑结构，以实现更好的可访问性和导航。
 
-4. **哪些版本的 Java 与 Aspose.PDF 兼容？**
-   建议使用 JDK 8 或更高版本。
+**我如何确保我的文档可以访问？**  
+有效使用标签，设置语言属性，并为图像添加替代文本。
 
-5. **在哪里可以找到更多示例和文档？**
-   访问 [Aspose PDF文档](https://reference。aspose.com/pdf/java/).
+**Aspose.PDF 能有效处理大型文档吗？**  
+是的，采用适当的内存管理和资源优化技术。
+
+**哪些版本的 Java 与 Aspose.PDF 兼容？**  
+建议使用 JDK 8 或更高版本。
+
+**在哪里可以找到更多示例和文档？**  
+访问 [Aspose PDF文档](https://reference。aspose.com/pdf/java/).
 
 ## 资源
 - **文档**： [Aspose PDF for Java Docs](https://reference.aspose.com/pdf/java/)

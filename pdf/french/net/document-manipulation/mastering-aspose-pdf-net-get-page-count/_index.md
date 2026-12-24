@@ -152,16 +152,21 @@ Dans ce tutoriel, vous avez appris à compter les pages d'un document PDF avec A
 - Expérimentez en modifiant le code pour gérer différents types de contenu dans vos documents.
 
 ## Section FAQ
-1. **À quoi sert Aspose.PDF pour .NET ?**
-   - Il s'agit d'une bibliothèque complète qui permet aux développeurs de créer, de modifier et de manipuler des fichiers PDF par programmation.
-2. **Comment installer Aspose.PDF sur ma machine ?**
-   - Vous pouvez l'installer via NuGet Package Manager en utilisant la commande `Install-Package Aspose.PDF`.
-3. **Ai-je besoin d'une licence pour Aspose.PDF ?**
-   - Un essai gratuit est disponible, mais pour une utilisation en production sans limitations, vous devrez acheter ou demander une licence temporaire.
-4. **Puis-je compter les pages d’un document PDF existant ?**
-   - Oui, chargez simplement le document en utilisant `Document doc = new Document("yourfile.pdf");` et ensuite obtenir le nombre de pages avec `doc.Pages.Count`.
-5. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF pour .NET ?**
-   - Les problèmes courants incluent une configuration de licence incorrecte, des incompatibilités de version ou des erreurs de chemin de fichier.
+
+**À quoi sert Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque complète qui permet aux développeurs de créer, de modifier et de manipuler des fichiers PDF par programmation.
+
+**Comment installer Aspose.PDF sur ma machine ?**  
+Vous pouvez l'installer via NuGet Package Manager en utilisant la commande `Install-Package Aspose.PDF`.
+
+**Ai-je besoin d'une licence pour Aspose.PDF ?**  
+Un essai gratuit est disponible, mais pour une utilisation en production sans limitations, vous devrez acheter ou demander une licence temporaire.
+
+**Puis-je compter les pages d’un document PDF existant ?**  
+Oui, chargez simplement le document en utilisant `Document doc = new Document("yourfile.pdf");` et ensuite obtenir le nombre de pages avec `doc.Pages.Count`.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.PDF pour .NET ?**  
+Les problèmes courants incluent une configuration de licence incorrecte, des incompatibilités de version ou des erreurs de chemin de fichier.
 
 ## Ressources
 - **Documentation**: [Documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/)

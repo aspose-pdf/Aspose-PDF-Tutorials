@@ -144,16 +144,20 @@ Du har nu bemästrat hur du laddar och söker i PDF-dokument med Aspose.PDF för
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora PDF-filer utan att minnet tar slut?**
-   - Bearbeta dokument i mindre delar och kassera föremål när de inte behövs.
-2. **Kan jag söka text på flera sidor samtidigt?**
-   - Ja, använd TextFragmentAbsorber på hela dokumentet istället för en enda sida.
-3. **Vad händer om mitt regex-mönster inte matchar någon text?**
-   - Se till att ditt mönster är korrekt och försök att förenkla det för felsökningsändamål.
-4. **Hur hanterar jag licensproblem med Aspose.PDF?**
-   - Använd en tillfällig licens för testning och köp sedan en fullständig licens för produktionsanvändning.
-5. **Är Aspose.PDF kompatibel med alla .NET-versioner?**
-   - Ja, men kontrollera alltid kompatibiliteten med din specifika projektuppsättning.
+**Hur hanterar jag stora PDF-filer utan att minnet tar slut?**  
+Bearbeta dokument i mindre delar och kassera föremål när de inte behövs.
+
+**Kan jag söka text på flera sidor samtidigt?**  
+Ja, använd TextFragmentAbsorber på hela dokumentet istället för en enda sida.
+
+**Vad händer om mitt regex-mönster inte matchar någon text?**  
+Se till att ditt mönster är korrekt och försök att förenkla det för felsökningsändamål.
+
+**Hur hanterar jag licensproblem med Aspose.PDF?**  
+Använd en tillfällig licens för testning och köp sedan en fullständig licens för produktionsanvändning.
+
+**Är Aspose.PDF kompatibel med alla .NET-versioner?**  
+Ja, men kontrollera alltid kompatibiliteten med din specifika projektuppsättning.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -195,20 +195,20 @@ using Aspose.Pdf;
 
 ## FAQ 섹션
 
-1. **글꼴 스타일을 어떻게 변경할 수 있나요?**
-   - 사용 `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` 새로운 글꼴 스타일을 설정합니다.
+**글꼴 스타일을 어떻게 변경할 수 있나요?**  
+사용 `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` 새로운 글꼴 스타일을 설정합니다.
 
-2. **텍스트가 제대로 렌더링되지 않으면 어떻게 해야 하나요?**
-   - 모든 필수 글꼴이 설치되어 애플리케이션에서 접근 가능한지 확인하세요.
+**텍스트가 제대로 렌더링되지 않으면 어떻게 해야 하나요?**  
+모든 필수 글꼴이 설치되어 애플리케이션에서 접근 가능한지 확인하세요.
 
-3. **Aspose.PDF를 일괄 처리에 사용할 수 있나요?**
-   - 네, 루프나 병렬 처리를 사용하여 여러 문서를 효율적으로 처리할 수 있는 솔루션을 설계하세요.
+**Aspose.PDF를 일괄 처리에 사용할 수 있나요?**  
+네, 루프나 병렬 처리를 사용하여 여러 문서를 효율적으로 처리할 수 있는 솔루션을 설계하세요.
 
-4. **다양한 PDF 버전을 지원하나요?**
-   - Aspose.PDF는 다양한 PDF 표준을 지원합니다. 필요한 경우 문서 생성 중에 원하는 버전을 지정하여 호환성을 확보하세요.
+**다양한 PDF 버전을 지원하나요?**  
+Aspose.PDF는 다양한 PDF 표준을 지원합니다. 필요한 경우 문서 생성 중에 원하는 버전을 지정하여 호환성을 확보하세요.
 
-5. **임시면허는 어떻게 받을 수 있나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 하나를 신청해서 시험 제한을 없애세요.
+**임시면허는 어떻게 받을 수 있나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 하나를 신청해서 시험 제한을 없애세요.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 API 문서를 탐색하세요. [Aspose.PDF .NET 문서](https://reference.aspose.com/pdf/net/).

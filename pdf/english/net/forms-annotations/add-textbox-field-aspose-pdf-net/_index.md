@@ -144,20 +144,21 @@ You've learned how to add a TextBox field in a PDF using Aspose.PDF for .NET. Th
 Ready to try it out? Dive into the Aspose.PDF documentation for advanced features!
 
 ## FAQ Section
-1. **What is a TextBox field in PDFs?**
-   A TextBox field allows users to enter text directly, enhancing interactivity and functionality.
 
-2. **Can I customize TextBox fields?**
-   Yes, you can set border styles, colors, and default values for customization.
+**What is a TextBox field in PDFs?**  
+A TextBox field allows users to enter text directly, enhancing interactivity and functionality.
 
-3. **How do I add multiple TextBox fields in one document?**
-   Repeat the process of creating and adding each field as needed.
+**Can I customize TextBox fields?**  
+Yes, you can set border styles, colors, and default values for customization.
 
-4. **What are limitations using Aspose.PDF for .NET?**
-   Licensing restrictions apply; check with Aspose for commercial use guidelines.
+**How do I add multiple TextBox fields in one document?**  
+Repeat the process of creating and adding each field as needed.
 
-5. **Where can I find support if issues arise?**
-   Visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10) for community and professional support.
+**What are limitations using Aspose.PDF for .NET?**  
+Licensing restrictions apply; check with Aspose for commercial use guidelines.
+
+**Where can I find support if issues arise?**  
+Visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10) for community and professional support.
 
 ## Resources
 - **Documentation:** Detailed guides at [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/)

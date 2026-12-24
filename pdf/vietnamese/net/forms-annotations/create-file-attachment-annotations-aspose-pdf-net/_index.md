@@ -133,16 +133,21 @@ Bây giờ bạn đã có kiến thức để thêm chú thích tệp đính kè
 Để tiếp tục khám phá, hãy cân nhắc tích hợp giải pháp này với các hệ thống khác hoặc thử nghiệm các loại chú thích bổ sung do Aspose.PDF cung cấp. Truy cập [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có thêm thông tin chi tiết.
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích của chú thích tệp đính kèm trong tệp PDF là gì?**
-   - Chúng cho phép nhúng các tệp bổ sung trực tiếp vào tài liệu, tăng cường khả năng sử dụng và ngữ cảnh.
-2. **Làm thế nào để tùy chỉnh biểu tượng được sử dụng cho tệp đính kèm?**
-   - Chỉ định loại biểu tượng khi gọi `CreateFileAttachment`. Các tùy chọn bao gồm "Kẹp giấy" và nhiều tùy chọn khác.
-3. **Tôi có thể đính kèm nhiều tệp vào một trang PDF không?**
-   - Có, bằng cách lặp lại quá trình tạo chú thích với các tham số khác nhau.
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.PDF cho .NET là gì?**
-   - Đường dẫn tệp không chính xác và phiên bản thư viện không tương thích có thể gây ra lỗi.
-5. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Hãy cân nhắc các biện pháp quản lý bộ nhớ và tối ưu hóa mã của bạn để xử lý các tệp lớn một cách trơn tru.
+
+**Mục đích của chú thích tệp đính kèm trong tệp PDF là gì?**  
+Chúng cho phép nhúng các tệp bổ sung trực tiếp vào tài liệu, tăng cường khả năng sử dụng và ngữ cảnh.
+
+**Làm thế nào để tùy chỉnh biểu tượng được sử dụng cho tệp đính kèm?**  
+Chỉ định loại biểu tượng khi gọi `CreateFileAttachment`. Các tùy chọn bao gồm "Kẹp giấy" và nhiều tùy chọn khác.
+
+**Tôi có thể đính kèm nhiều tệp vào một trang PDF không?**  
+Có, bằng cách lặp lại quá trình tạo chú thích với các tham số khác nhau.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.PDF cho .NET là gì?**  
+Đường dẫn tệp không chính xác và phiên bản thư viện không tương thích có thể gây ra lỗi.
+
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Hãy cân nhắc các biện pháp quản lý bộ nhớ và tối ưu hóa mã của bạn để xử lý các tệp lớn một cách trơn tru.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/pdf/net/)

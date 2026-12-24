@@ -125,20 +125,20 @@ Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitu
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.PDF untuk .NET dalam aplikasi komersial?**
-   - Ya, setelah membeli lisensi dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
+**Dapatkah saya menggunakan Aspose.PDF untuk .NET dalam aplikasi komersial?**  
+Ya, setelah membeli lisensi dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
 
-2. **Apa persyaratan sistem untuk menggunakan Aspose.PDF untuk .NET?**
-   - .NET Framework 4.0 atau yang lebih baru; Visual Studio 2015 atau yang lebih baru.
+**Apa persyaratan sistem untuk menggunakan Aspose.PDF untuk .NET?**  
+.NET Framework 4.0 atau yang lebih baru; Visual Studio 2015 atau yang lebih baru.
 
-3. **Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**
-   - Gunakan streaming untuk memproses bagian-bagian berkas, sehingga mengurangi penggunaan memori.
+**Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**  
+Gunakan streaming untuk memproses bagian-bagian berkas, sehingga mengurangi penggunaan memori.
 
-4. **Apakah ada dukungan untuk bahasa lain selain C#?**
-   - Ya, Aspose.PDF mendukung banyak bahasa termasuk Java dan Python melalui API masing-masing.
+**Apakah ada dukungan untuk bahasa lain selain C#?**  
+Ya, Aspose.PDF mendukung banyak bahasa termasuk Java dan Python melalui API masing-masing.
 
-5. **Bagaimana jika saya menemui kesalahan selama dekripsi?**
-   - Periksa validitas kata sandi Anda dan pastikan izin berkas tepat.
+**Bagaimana jika saya menemui kesalahan selama dekripsi?**  
+Periksa validitas kata sandi Anda dan pastikan izin berkas tepat.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

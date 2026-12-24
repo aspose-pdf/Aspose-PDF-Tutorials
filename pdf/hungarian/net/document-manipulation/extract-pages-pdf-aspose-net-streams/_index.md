@@ -126,20 +126,20 @@ Fedezze fel az Aspose.PDF egyéb funkcióit, például a PDF-ek egyesítését v
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a nagy PDF fájlok kezelésének?**
-   Használj streameket a feldolgozásukhoz anélkül, hogy a teljes fájlt a memóriába kellene tölteni.
+**Mi a legjobb módja a nagy PDF fájlok kezelésének?**  
+Használj streameket a feldolgozásukhoz anélkül, hogy a teljes fájlt a memóriába kellene tölteni.
 
-2. **Kivonhatok nem egymást követő oldalakat?**
-   Igen, adja meg a kinyeréshez szükséges oldalszámokat a tömbben.
+**Kivonhatok nem egymást követő oldalakat?**  
+Igen, adja meg a kinyeréshez szükséges oldalszámokat a tömbben.
 
-3. **Ingyenesen használható az Aspose.PDF?**
-   Ingyenes próbaverzió érhető el; a teljes hozzáféréshez licencet vásárolhat.
+**Ingyenesen használható az Aspose.PDF?**  
+Ingyenes próbaverzió érhető el; a teljes hozzáféréshez licencet vásárolhat.
 
-4. **Hogyan kezeljem a kivételeket fájlműveletek során?**
-   A try-catch blokkok segítségével kezelheti az IOException-öket vagy más lehetséges hibákat.
+**Hogyan kezeljem a kivételeket fájlműveletek során?**  
+A try-catch blokkok segítségével kezelheti az IOException-öket vagy más lehetséges hibákat.
 
-5. **Mi a különbség az ideiglenes és az állandó engedélyek között?**
-   Egy ideiglenes licenc lehetővé teszi a funkciók kipróbálását, míg egy megvásárolt licenc hosszú távú használatot biztosít.
+**Mi a különbség az ideiglenes és az állandó engedélyek között?**  
+Egy ideiglenes licenc lehetővé teszi a funkciók kipróbálását, míg egy megvásárolt licenc hosszú távú használatot biztosít.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

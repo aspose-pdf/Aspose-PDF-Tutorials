@@ -182,20 +182,20 @@ Siguiendo esta guía, ha aprendido a configurar un documento PDF con Aspose.PDF 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo cambio el color de un rectángulo?**
-   - Modificar el `FillColor` propiedad de la `Rectangle` objeto a cualquier color deseado usando `Color.Red`, `Color.Blue`, etc.
+**¿Cómo cambio el color de un rectángulo?**  
+Modificar el `FillColor` propiedad de la `Rectangle` objeto a cualquier color deseado usando `Color.Red`, `Color.Blue`, etc.
 
-2. **¿Qué controla Z-Index en Aspose.PDF?**
-   - El índice z determina el orden de capas de las formas en una página PDF, donde los valores más altos aparecen encima de los más bajos.
+**¿Qué controla Z-Index en Aspose.PDF?**  
+El índice z determina el orden de capas de las formas en una página PDF, donde los valores más altos aparecen encima de los más bajos.
 
-3. **¿Puedo agregar texto junto con rectángulos a mi PDF?**
-   - Sí, usar `TextFragment` o `TextBuilder` Clases para colocar y personalizar texto en su documento.
+**¿Puedo agregar texto junto con rectángulos a mi PDF?**  
+Sí, usar `TextFragment` o `TextBuilder` Clases para colocar y personalizar texto en su documento.
 
-4. **¿Es posible guardar el PDF en diferentes formatos usando Aspose.PDF?**
-   - Por supuesto, Aspose.PDF admite la conversión a formatos como HTML, imágenes (JPEG/PNG) y más.
+**¿Es posible guardar el PDF en diferentes formatos usando Aspose.PDF?**  
+Por supuesto, Aspose.PDF admite la conversión a formatos como HTML, imágenes (JPEG/PNG) y más.
 
-5. **¿Cómo manejo el procesamiento de PDF a gran escala con Aspose.PDF?**
-   - Utilice técnicas de procesamiento por lotes y administre los recursos con cuidado para evitar problemas de desbordamiento de memoria.
+**¿Cómo manejo el procesamiento de PDF a gran escala con Aspose.PDF?**  
+Utilice técnicas de procesamiento por lotes y administre los recursos con cuidado para evitar problemas de desbordamiento de memoria.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://docs.aspose.com/pdf/net/)

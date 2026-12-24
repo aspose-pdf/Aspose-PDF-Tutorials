@@ -132,16 +132,20 @@ Per ulteriori approfondimenti, si consiglia di approfondire altre funzionalità 
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo del controllo dei campi obbligatori nei PDF?**
-   - Assicura che tutte le informazioni necessarie siano fornite prima dell'invio del modulo.
-2. **Posso usare Aspose.PDF con qualsiasi versione di .NET?**
-   - Sì, supporta più versioni, tra cui .NET Framework e .NET Core/5+.
-3. **Come gestisco gli errori durante il caricamento di un documento PDF?**
-   - Utilizzare blocchi try-catch per gestire in modo efficiente le eccezioni durante le operazioni sui file.
-4. **Esiste un limite al numero di campi che possono essere controllati?**
-   - No, puoi selezionare tutti i campi presenti nel tuo modulo PDF.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.PDF per .NET?**
-   - Esplora il [documentazione ufficiale](https://reference.aspose.com/pdf/net/) per guide ed esempi completi.
+**Qual è lo scopo del controllo dei campi obbligatori nei PDF?**  
+Assicura che tutte le informazioni necessarie siano fornite prima dell'invio del modulo.
+
+**Posso usare Aspose.PDF con qualsiasi versione di .NET?**  
+Sì, supporta più versioni, tra cui .NET Framework e .NET Core/5+.
+
+**Come gestisco gli errori durante il caricamento di un documento PDF?**  
+Utilizzare blocchi try-catch per gestire in modo efficiente le eccezioni durante le operazioni sui file.
+
+**Esiste un limite al numero di campi che possono essere controllati?**  
+No, puoi selezionare tutti i campi presenti nel tuo modulo PDF.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.PDF per .NET?**  
+Esplora il [documentazione ufficiale](https://reference.aspose.com/pdf/net/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione**: https://reference.aspose.com/pdf/net/

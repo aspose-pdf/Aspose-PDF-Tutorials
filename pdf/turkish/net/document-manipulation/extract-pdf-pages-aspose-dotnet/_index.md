@@ -152,20 +152,20 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak bir PDF'den belirli sayfaları na
 
 ## SSS Bölümü
 
-1. **Aspose.PDF kullanarak ardışık olmayan sayfaları çıkarabilir miyim?**
-   - Evet, tek bir çağrıyı kullanarak birden fazla sayfa aralığı belirtebilirsiniz. `Extract` yöntem parametrelerini buna göre ayarlayın.
-   
-2. **Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
-   - Bellek kullanımını izleyin ve performansı optimize etmek için işlemleri daha küçük görevlere bölmeyi düşünün.
+**Aspose.PDF kullanarak ardışık olmayan sayfaları çıkarabilir miyim?**  
+Evet, tek bir çağrıyı kullanarak birden fazla sayfa aralığı belirtebilirsiniz. `Extract` yöntem parametrelerini buna göre ayarlayın.
 
-3. **Aspose.PDF kullanıcıları için ücretsiz destek mevcut mu?**
-   - Evet, topluluk forumlarına ve [resmi destek sayfası](https://forum.aspose.com/c/pdf/10) yardım için.
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
+Bellek kullanımını izleyin ve performansı optimize etmek için işlemleri daha küçük görevlere bölmeyi düşünün.
 
-4. **.NET için Aspose.PDF'e alternatifler nelerdir?**
-   - Ücretsiz veya açık kaynaklı seçenekler arıyorsanız iTextSharp veya PDFsharp gibi kütüphaneleri değerlendirin; ancak bunlar Aspose.PDF'in tüm özelliklerini sunmayabilir.
+**Aspose.PDF kullanıcıları için ücretsiz destek mevcut mu?**  
+Evet, topluluk forumlarına ve [resmi destek sayfası](https://forum.aspose.com/c/pdf/10) yardım için.
 
-5. **Şifreyle korunan PDF'lerden sayfa çıkarabilir miyim?**
-   - Evet, Aspose.PDF şifrelenmiş belgelerden sayfa çıkarmayı destekler; sadece doğru şifre çözme anahtarına veya parolaya sahip olduğunuzdan emin olun.
+**.NET için Aspose.PDF'e alternatifler nelerdir?**  
+Ücretsiz veya açık kaynaklı seçenekler arıyorsanız iTextSharp veya PDFsharp gibi kütüphaneleri değerlendirin; ancak bunlar Aspose.PDF'in tüm özelliklerini sunmayabilir.
+
+**Şifreyle korunan PDF'lerden sayfa çıkarabilir miyim?**  
+Evet, Aspose.PDF şifrelenmiş belgelerden sayfa çıkarmayı destekler; sadece doğru şifre çözme anahtarına veya parolaya sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 

@@ -151,20 +151,20 @@ Készen áll digitális dokumentumai fejlesztésére? Próbálja ki ezeket a meg
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Ez egy könyvtár, amely lehetővé teszi PDF fájlok létrehozását, kezelését és konvertálását .NET alkalmazásokban.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy könyvtár, amely lehetővé teszi PDF fájlok létrehozását, kezelését és konvertálását .NET alkalmazásokban.
 
-2. **Hogyan telepíthetem az Aspose.PDF fájlt?**
-   - Használja a megadott telepítési parancsokat a .NET CLI-n vagy a Package Manageren keresztül.
+**Hogyan telepíthetem az Aspose.PDF fájlt?**  
+Használja a megadott telepítési parancsokat a .NET CLI-n vagy a Package Manageren keresztül.
 
-3. **Csak C#-kal lehet ezt használni?**
-   - Igen, C#-ra tervezték, de bármilyen .NET-kompatibilis nyelven használható.
+**Csak C#-kal lehet ezt használni?**  
+Igen, C#-ra tervezték, de bármilyen .NET-kompatibilis nyelven használható.
 
-4. **Milyen gyakori problémák merülhetnek fel könyvjelzők importálásakor?**
-   - Győződjön meg arról, hogy az XML struktúra megfelel a várt formátumoknak; a helytelen elérési utak is hibákat okozhatnak.
+**Milyen gyakori problémák merülhetnek fel könyvjelzők importálásakor?**  
+Győződjön meg arról, hogy az XML struktúra megfelel a várt formátumoknak; a helytelen elérési utak is hibákat okozhatnak.
 
-5. **Van teljesítménykülönbség a nagy és a kis PDF fájlok között?**
-   - Igen, a nagyobb fájlok esetén több memóriakezelési szempont szükséges.
+**Van teljesítménykülönbség a nagy és a kis PDF fájlok között?**  
+Igen, a nagyobb fájlok esetén több memóriakezelési szempont szükséges.
 
 ## Erőforrás
 

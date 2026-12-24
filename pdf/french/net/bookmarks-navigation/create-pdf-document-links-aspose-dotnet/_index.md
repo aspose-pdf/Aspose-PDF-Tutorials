@@ -130,16 +130,20 @@ Dans une prochaine étape, envisagez d’approfondir d’autres fonctionnalités
 
 ## Section FAQ
 
-1. **Quel est l’objectif principal de la création de liens vers des documents PDF ?**
-   - Pour améliorer la navigation des utilisateurs dans les documents volumineux.
-2. **Puis-je créer un lien vers des URL externes à l'aide d'Aspose.PDF ?**
-   - Oui, vous pouvez créer des hyperliens vers des pages Web ainsi que vers d’autres fichiers PDF.
-3. **Comment gérer les exceptions lorsque je travaille avec des fichiers PDF dans Aspose.PDF ?**
-   - Utilisez les blocs try-catch pour gérer les erreurs liées à l’accès aux fichiers ou aux paramètres non valides.
-4. **Est-il possible de personnaliser l'apparence des liens dans un PDF ?**
-   - Oui, vous pouvez modifier les couleurs et les styles des liens à l’aide d’options de configuration supplémentaires.
-5. **Quels sont les problèmes courants lors de la création de liens de documents dans Aspose.PDF ?**
-   - Les défis courants incluent des dimensions de rectangle incorrectes et des erreurs de chemin.
+**Quel est l’objectif principal de la création de liens vers des documents PDF ?**  
+Pour améliorer la navigation des utilisateurs dans les documents volumineux.
+
+**Puis-je créer un lien vers des URL externes à l'aide d'Aspose.PDF ?**  
+Oui, vous pouvez créer des hyperliens vers des pages Web ainsi que vers d’autres fichiers PDF.
+
+**Comment gérer les exceptions lorsque je travaille avec des fichiers PDF dans Aspose.PDF ?**  
+Utilisez les blocs try-catch pour gérer les erreurs liées à l’accès aux fichiers ou aux paramètres non valides.
+
+**Est-il possible de personnaliser l'apparence des liens dans un PDF ?**  
+Oui, vous pouvez modifier les couleurs et les styles des liens à l’aide d’options de configuration supplémentaires.
+
+**Quels sont les problèmes courants lors de la création de liens de documents dans Aspose.PDF ?**  
+Les défis courants incluent des dimensions de rectangle incorrectes et des erreurs de chemin.
 
 ## Ressources
 Pour une exploration plus approfondie et une documentation détaillée :

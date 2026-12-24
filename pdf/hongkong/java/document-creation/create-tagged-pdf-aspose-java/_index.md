@@ -169,16 +169,21 @@ document.save("YOUR_OUTPUT_DIRECTORY/StructureElementsPdfDocument.pdf");
 下一步包括試驗 Aspose.PDF 的更多高級功能或將其整合到更大的項目中。探索更多資源和論壇以加深您的理解。
 
 ## 常見問題部分
-1. **什麼是標籤的 PDF？**
-   - 標籤的 PDF 包含有助於螢幕閱讀器存取的結構化資訊。
-2. **如何獲得臨時 Aspose.PDF 許可證？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
-3. **我可以將 Aspose.PDF 與其他程式語言一起使用嗎？**
-   - 是的，Aspose.PDF 適用於 .NET 和 C++。查看他們的文檔以了解更多詳細資訊。
-4. **使用 Aspose.PDF 有什麼好處？**
-   - 它提供了強大的 PDF 操作功能，注重可訪問性和易用性。
-5. **如何解決 Java 中 Aspose.PDF 的問題？**
-   - 利用 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 以獲得支援和故障排除提示。
+
+**什麼是標籤的 PDF？**  
+標籤的 PDF 包含有助於螢幕閱讀器存取的結構化資訊。
+
+**如何獲得臨時 Aspose.PDF 許可證？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
+
+**我可以將 Aspose.PDF 與其他程式語言一起使用嗎？**  
+是的，Aspose.PDF 適用於 .NET 和 C++。查看他們的文檔以了解更多詳細資訊。
+
+**使用 Aspose.PDF 有什麼好處？**  
+它提供了強大的 PDF 操作功能，注重可訪問性和易用性。
+
+**如何解決 Java 中 Aspose.PDF 的問題？**  
+利用 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 以獲得支援和故障排除提示。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose PDF文檔](https://reference.aspose.com/pdf/java/)

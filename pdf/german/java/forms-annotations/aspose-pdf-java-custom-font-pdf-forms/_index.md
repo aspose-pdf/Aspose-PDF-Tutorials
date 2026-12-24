@@ -138,16 +138,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für Java eine ben
 Bereit für den nächsten Schritt? Entdecken Sie die unten stehenden Ressourcen oder nehmen Sie an unseren Community-Diskussionen teil!
 
 ## FAQ-Bereich
-1. **Was ist, wenn meine Schriftart nicht im Repository aufgeführt ist?**
-   - Stellen Sie sicher, dass die Schriftart auf Ihrem System installiert ist, oder verwenden Sie eine andere verfügbare Schriftart.
-2. **Kann ich die Schriftarten für mehrere Felder gleichzeitig ändern?**
-   - Ja, iterieren Sie über die Formularfelder und wenden Sie auf jedes einzelne ähnliche Einstellungen an.
-3. **Ist die Verwendung von Aspose.PDF Java kostenlos?**
-   - Eine Testversion ist verfügbar. Für die volle Funktionalität ohne Wasserzeichen ist jedoch eine Lizenz erforderlich.
-4. **Wie gehe ich mit Fehlern bei der PDF-Bearbeitung um?**
-   - Implementieren Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten und Fehler zu protokollieren.
-5. **Kann diese Methode mit anderen von Aspose.PDF unterstützten Programmiersprachen funktionieren?**
-   - Ja, ähnliche Funktionen sind in .NET, C++ und anderen Sprachversionen von Aspose.PDF verfügbar.
+
+**Was ist, wenn meine Schriftart nicht im Repository aufgeführt ist?**  
+Stellen Sie sicher, dass die Schriftart auf Ihrem System installiert ist, oder verwenden Sie eine andere verfügbare Schriftart.
+
+**Kann ich die Schriftarten für mehrere Felder gleichzeitig ändern?**  
+Ja, iterieren Sie über die Formularfelder und wenden Sie auf jedes einzelne ähnliche Einstellungen an.
+
+**Ist die Verwendung von Aspose.PDF Java kostenlos?**  
+Eine Testversion ist verfügbar. Für die volle Funktionalität ohne Wasserzeichen ist jedoch eine Lizenz erforderlich.
+
+**Wie gehe ich mit Fehlern bei der PDF-Bearbeitung um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten und Fehler zu protokollieren.
+
+**Kann diese Methode mit anderen von Aspose.PDF unterstützten Programmiersprachen funktionieren?**  
+Ja, ähnliche Funktionen sind in .NET, C++ und anderen Sprachversionen von Aspose.PDF verfügbar.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

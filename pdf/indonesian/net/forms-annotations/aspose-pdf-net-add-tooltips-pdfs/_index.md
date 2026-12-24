@@ -159,16 +159,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dokumen PDF da
 Cobalah menerapkan teknik ini dalam proyek Anda dan lihat bagaimana mereka mengubah keterlibatan pengguna!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka lengkap yang memungkinkan pengembang untuk membuat, mengedit, mengonversi, dan merender dokumen PDF secara terprogram menggunakan .NET.
-2. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan .NET CLI atau Konsol Manajer Paket seperti yang dijelaskan di bagian pengaturan.
-3. **Apakah tooltip dapat disesuaikan lebih lanjut?**
-   - Ya, Anda dapat menyesuaikan tampilan dan perilaku tooltip dengan menyesuaikan properti ButtonField.
-4. **Apakah ada batasan jumlah tooltip yang dapat saya tambahkan?**
-   - Meskipun tidak ada batasan yang jelas, kinerja dapat menurun jika digunakan secara berlebihan; optimalkan seperlunya.
-5. **Di mana saya dapat menemukan fitur yang lebih canggih di Aspose.PDF?**
-   - Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan referensi API.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka lengkap yang memungkinkan pengembang untuk membuat, mengedit, mengonversi, dan merender dokumen PDF secara terprogram menggunakan .NET.
+
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan .NET CLI atau Konsol Manajer Paket seperti yang dijelaskan di bagian pengaturan.
+
+**Apakah tooltip dapat disesuaikan lebih lanjut?**  
+Ya, Anda dapat menyesuaikan tampilan dan perilaku tooltip dengan menyesuaikan properti ButtonField.
+
+**Apakah ada batasan jumlah tooltip yang dapat saya tambahkan?**  
+Meskipun tidak ada batasan yang jelas, kinerja dapat menurun jika digunakan secara berlebihan; optimalkan seperlunya.
+
+**Di mana saya dapat menemukan fitur yang lebih canggih di Aspose.PDF?**  
+Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk panduan terperinci dan referensi API.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

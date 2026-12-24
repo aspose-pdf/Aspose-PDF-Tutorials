@@ -200,20 +200,20 @@ In this tutorial, you've learned how to create and manipulate text within PDFs u
 
 ## FAQ Section
 
-1. **How can I change the font style?**
-   - Use `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` to set a new font style.
+**How can I change the font style?**  
+Use `textFragment.TextState.Font = FontRepository.FindFont("DesiredFontName");` to set a new font style.
 
-2. **What if my text isn't rendering correctly?**
-   - Ensure that all required fonts are installed and accessible by your application.
+**What if my text isn't rendering correctly?**  
+Ensure that all required fonts are installed and accessible by your application.
 
-3. **Can I use Aspose.PDF for batch processing?**
-   - Yes, design your solution to handle multiple documents efficiently using loops or parallel processing.
+**Can I use Aspose.PDF for batch processing?**  
+Yes, design your solution to handle multiple documents efficiently using loops or parallel processing.
 
-4. **Is there support for different PDF versions?**
-   - Aspose.PDF supports various PDF standards; ensure compatibility by specifying the desired version during document creation if needed.
+**Is there support for different PDF versions?**  
+Aspose.PDF supports various PDF standards; ensure compatibility by specifying the desired version during document creation if needed.
 
-5. **How do I obtain a temporary license?**
-   - Visit [Aspose's Temporary License page](https://purchase.aspose.com/temporary-license/) to apply for one and remove trial limitations.
+**How do I obtain a temporary license?**  
+Visit [Aspose's Temporary License page](https://purchase.aspose.com/temporary-license/) to apply for one and remove trial limitations.
 
 ## Resources
 - **Documentation**: Explore comprehensive API documentation at [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/).

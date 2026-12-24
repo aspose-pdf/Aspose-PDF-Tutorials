@@ -105,16 +105,21 @@ Aspose.PDF for .NET kullanarak CGM görüntülerini PDF'ye dönüştürme konusu
 Dönüştürmeye başlamaya hazır mısınız? Bu adımları bugün projenize uygulayın!
 
 ## SSS Bölümü
-1. **CGM dosyası nedir?**
-   - Vektör grafik verilerini depolamak için kullanılan bir Bilgisayar Grafikleri Meta Dosyası.
-2. **Aspose.PDF kullanarak diğer resim formatlarını dönüştürebilir miyim?**
-   - Evet, Aspose.PDF TIFF, PNG ve daha fazlası gibi çok sayıda formatı destekler.
-3. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - Mümkün olduğunda hafızayı verimli kullanan uygulamaları ve toplu işlemleri kullanın.
-4. **Kullanım sırasında lisansım sona ererse ne olur?**
-   - Hizmet kesintilerini önlemek için lisansınızı yenilediğinizden veya uzattığınızdan emin olun.
-5. **Aspose.PDF ticari kullanım için ücretsiz mi?**
-   - Deneme sürümü mevcut ancak tam ticari kullanım için ücretli lisans gerekiyor.
+
+**CGM dosyası nedir?**  
+Vektör grafik verilerini depolamak için kullanılan bir Bilgisayar Grafikleri Meta Dosyası.
+
+**Aspose.PDF kullanarak diğer resim formatlarını dönüştürebilir miyim?**  
+Evet, Aspose.PDF TIFF, PNG ve daha fazlası gibi çok sayıda formatı destekler.
+
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+Mümkün olduğunda hafızayı verimli kullanan uygulamaları ve toplu işlemleri kullanın.
+
+**Kullanım sırasında lisansım sona ererse ne olur?**  
+Hizmet kesintilerini önlemek için lisansınızı yenilediğinizden veya uzattığınızdan emin olun.
+
+**Aspose.PDF ticari kullanım için ücretsiz mi?**  
+Deneme sürümü mevcut ancak tam ticari kullanım için ücretli lisans gerekiyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

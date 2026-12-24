@@ -146,16 +146,20 @@ További információkért érdemes lehet mélyebben is megismerkedni az Aspose.
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, elérhető egy ingyenes próbaverzió, amely ideiglenes hozzáférést biztosít.
-2. **Mik a rendszerkövetelmények?**
-   - .NET Framework 4.0 vagy újabb verzió és kompatibilis IDE-k, mint például a Visual Studio.
-3. **Hogyan kezeljem a kivételeket összefűzés közben?**
-   - Implementáljon try-catch blokkokat a potenciális IOException-ök hatékony kezeléséhez.
-4. **Lehet üres oldalakat beszúrni a PDF fájlok közé?**
-   - Igen, annyi üres oldalt szúrhat be a dokumentumok közé, amennyire szüksége van.
-5. **Van-e korlátozás az összefűzhető PDF-ek számára?**
-   - Az Aspose.PDF nem ír elő explicit korlátot; a teljesítmény azonban a fájlmérettől és a fájlok számától függően változhat.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, elérhető egy ingyenes próbaverzió, amely ideiglenes hozzáférést biztosít.
+
+**Mik a rendszerkövetelmények?**  
+.NET Framework 4.0 vagy újabb verzió és kompatibilis IDE-k, mint például a Visual Studio.
+
+**Hogyan kezeljem a kivételeket összefűzés közben?**  
+Implementáljon try-catch blokkokat a potenciális IOException-ök hatékony kezeléséhez.
+
+**Lehet üres oldalakat beszúrni a PDF fájlok közé?**  
+Igen, annyi üres oldalt szúrhat be a dokumentumok közé, amennyire szüksége van.
+
+**Van-e korlátozás az összefűzhető PDF-ek számára?**  
+Az Aspose.PDF nem ír elő explicit korlátot; a teljesítmény azonban a fájlmérettől és a fájlok számától függően változhat.
 
 ## Erőforrás
 

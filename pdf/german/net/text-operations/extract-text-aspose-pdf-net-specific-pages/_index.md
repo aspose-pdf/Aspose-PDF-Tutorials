@@ -161,20 +161,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute und optimie
 
 ## FAQ-Bereich
 
-1. **Wie handhabe ich die Multithread-Extraktion mit Aspose.PDF?**
-   - Sorgen Sie für Thread-Sicherheit, indem Sie für jede PDF-Datei instanzbasierte Vorgänge verwenden.
+**Wie handhabe ich die Multithread-Extraktion mit Aspose.PDF?**  
+Sorgen Sie für Thread-Sicherheit, indem Sie für jede PDF-Datei instanzbasierte Vorgänge verwenden.
 
-2. **Kann Aspose.PDF Text aus passwortgeschützten PDFs extrahieren?**
-   - Ja, Sie können das Dokument zuerst entschlüsseln oder beim Binden ein Kennwort eingeben.
+**Kann Aspose.PDF Text aus passwortgeschützten PDFs extrahieren?**  
+Ja, Sie können das Dokument zuerst entschlüsseln oder beim Binden ein Kennwort eingeben.
 
-3. **Wie kann ich große PDF-Dateien mit Aspose.PDF am besten verwalten?**
-   - Verwenden Sie Streaming- und speichereffiziente Methoden zur Verarbeitung.
+**Wie kann ich große PDF-Dateien mit Aspose.PDF am besten verwalten?**  
+Verwenden Sie Streaming- und speichereffiziente Methoden zur Verarbeitung.
 
-4. **Wie integriere ich Aspose.PDF in andere Systeme wie Datenbanken?**
-   - Nutzen Sie Datenextraktionsfunktionen, um Datenbankfelder direkt aus PDFs zu füllen.
+**Wie integriere ich Aspose.PDF in andere Systeme wie Datenbanken?**  
+Nutzen Sie Datenextraktionsfunktionen, um Datenbankfelder direkt aus PDFs zu füllen.
 
-5. **Gibt es eine Begrenzung für die Anzahl der Seiten, aus denen ich Text extrahieren kann?**
-   - Obwohl es keine spezifische Begrenzung gibt, sollten Sie bei sehr großen Dokumenten mit Leistungseinbußen rechnen.
+**Gibt es eine Begrenzung für die Anzahl der Seiten, aus denen ich Text extrahieren kann?**  
+Obwohl es keine spezifische Begrenzung gibt, sollten Sie bei sehr großen Dokumenten mit Leistungseinbußen rechnen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET-Referenz](https://reference.aspose.com/pdf/net/)

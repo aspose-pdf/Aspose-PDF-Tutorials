@@ -126,20 +126,20 @@ Bu eğitimde, PDF formları içinde veri çıkarma ve bağlantı bütünleştirm
 
 ## SSS Bölümü
 
-1. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   - Kullanarak şifresini çöz `Document.Decrypt("password")` alanları işlemeden önce.
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+Kullanarak şifresini çöz `Document.Decrypt("password")` alanları işlemeden önce.
 
-2. **PDF formundan resim çıkarabilir miyim?**
-   - Evet, kullan `XImageCollection` Belge nesne modeli içerisinde resimlere erişmek için.
+**PDF formundan resim çıkarabilir miyim?**  
+Evet, kullan `XImageCollection` Belge nesne modeli içerisinde resimlere erişmek için.
 
-3. **Alan adı yanlışsa ne olur?**
-   - PDF'inizde tanımlandığı gibi doğru harf ve yazımı kullandığınızdan emin olun.
+**Alan adı yanlışsa ne olur?**  
+PDF'inizde tanımlandığı gibi doğru harf ve yazımı kullandığınızdan emin olun.
 
-4. **Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Mümkün olduğunda sayfaları tek tek işleyin veya yalnızca ihtiyaç duyduğunuz bölümleri çıkarın.
+**Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Mümkün olduğunda sayfaları tek tek işleyin veya yalnızca ihtiyaç duyduğunuz bölümleri çıkarın.
 
-5. **Aspose.PDF'yi diğer programlama dillerinde kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve daha fazlası için kütüphaneler sunuyor!
+**Aspose.PDF'yi diğer programlama dillerinde kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası için kütüphaneler sunuyor!
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

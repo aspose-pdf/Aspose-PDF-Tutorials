@@ -144,20 +144,20 @@ Prêt à implémenter cette solution dans vos projets ? Commencez à l'expérim
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque conçue pour créer, manipuler et extraire des données à partir de fichiers PDF.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque conçue pour créer, manipuler et extraire des données à partir de fichiers PDF.
 
-2. **Puis-je extraire des images de tous les types de signatures PDF ?**
-   - Cette méthode fonctionne avec des signatures numériques qui incluent des images intégrées.
+**Puis-je extraire des images de tous les types de signatures PDF ?**  
+Cette méthode fonctionne avec des signatures numériques qui incluent des images intégrées.
 
-3. **Une licence est-elle requise pour utiliser Aspose.PDF pour .NET ?**
-   - Oui, mais vous pouvez commencer avec un essai gratuit ou une licence temporaire.
+**Une licence est-elle requise pour utiliser Aspose.PDF pour .NET ?**  
+Oui, mais vous pouvez commencer avec un essai gratuit ou une licence temporaire.
 
-4. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Mettre en œuvre une gestion appropriée des ressources et traiter uniquement les parties nécessaires du document.
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Mettre en œuvre une gestion appropriée des ressources et traiter uniquement les parties nécessaires du document.
 
-5. **Cette méthode peut-elle être intégrée dans des systèmes existants ?**
-   - Absolument ! Il est conçu pour s'intégrer parfaitement à la plupart des applications .NET.
+**Cette méthode peut-elle être intégrée dans des systèmes existants ?**  
+Absolument ! Il est conçu pour s'intégrer parfaitement à la plupart des applications .NET.
 
 ## Ressources
 

@@ -131,16 +131,21 @@ Vous avez appris à charger, parcourir et ajuster l'orientation des pages PDF av
 Explorez les fonctionnalités supplémentaires d'Aspose.PDF telles que la fusion, le fractionnement ou le cryptage de PDF pour améliorer davantage vos applications.
 
 ## Section FAQ
-1. **Puis-je modifier l'orientation de pages spécifiques uniquement ?**
-   - Oui, en itérant sur un sous-ensemble de pages à l’aide de numéros de page.
-2. **Que faire si mon document présente initialement des orientations mixtes ?**
-   - Vous pouvez ajuster conditionnellement en fonction des dimensions actuelles de chaque page.
-3. **Comment Aspose.PDF gère-t-il les documents volumineux ?**
-   - Il gère efficacement la mémoire, mais envisagez le traitement par morceaux pour les fichiers très volumineux.
-4. **Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer le document ?**
-   - Bien que l'aperçu direct ne soit pas pris en charge, vous pouvez enregistrer des versions intermédiaires et les réviser manuellement.
-5. **Puis-je automatiser ce processus pour plusieurs PDF ?**
-   - Absolument ! Implémentez le traitement par lots en parcourant un répertoire de fichiers PDF.
+
+**Puis-je modifier l'orientation de pages spécifiques uniquement ?**  
+Oui, en itérant sur un sous-ensemble de pages à l’aide de numéros de page.
+
+**Que faire si mon document présente initialement des orientations mixtes ?**  
+Vous pouvez ajuster conditionnellement en fonction des dimensions actuelles de chaque page.
+
+**Comment Aspose.PDF gère-t-il les documents volumineux ?**  
+Il gère efficacement la mémoire, mais envisagez le traitement par morceaux pour les fichiers très volumineux.
+
+**Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer le document ?**  
+Bien que l'aperçu direct ne soit pas pris en charge, vous pouvez enregistrer des versions intermédiaires et les réviser manuellement.
+
+**Puis-je automatiser ce processus pour plusieurs PDF ?**  
+Absolument ! Implémentez le traitement par lots en parcourant un répertoire de fichiers PDF.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

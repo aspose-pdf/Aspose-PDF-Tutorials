@@ -159,16 +159,20 @@ Incentivamos você a tentar implementar essas soluções e explorar mais recurso
 
 ## Seção de perguntas frequentes
 
-1. **Como posso lidar com vários arquivos PDF de uma só vez?**
-   - Processe cada arquivo em um loop, aplicando o `DeleteAnnotations` método individualmente.
-2. **Posso excluir anotações seletivamente com base no tipo ou nas propriedades?**
-   - Sim, use lógica condicional para filtrar anotações antes de excluí-las.
-3. **E se minha licença do Aspose.PDF expirar durante o processamento?**
-   - Garanta que sua licença seja renovada em tempo hábil e considere implementar o tratamento de erros para tais cenários.
-4. **Há alguma limitação ao executar este código em sistemas que não sejam Windows?**
-   - O Aspose.PDF suporta desenvolvimento multiplataforma, mas teste a implementação no seu ambiente de destino.
-5. **Como posso obter suporte se tiver problemas?**
-   - Utilize os recursos fornecidos pelo fórum de suporte oficial ou pela documentação do Aspose para obter assistência na solução de problemas.
+**Como posso lidar com vários arquivos PDF de uma só vez?**  
+Processe cada arquivo em um loop, aplicando o `DeleteAnnotations` método individualmente.
+
+**Posso excluir anotações seletivamente com base no tipo ou nas propriedades?**  
+Sim, use lógica condicional para filtrar anotações antes de excluí-las.
+
+**E se minha licença do Aspose.PDF expirar durante o processamento?**  
+Garanta que sua licença seja renovada em tempo hábil e considere implementar o tratamento de erros para tais cenários.
+
+**Há alguma limitação ao executar este código em sistemas que não sejam Windows?**  
+O Aspose.PDF suporta desenvolvimento multiplataforma, mas teste a implementação no seu ambiente de destino.
+
+**Como posso obter suporte se tiver problemas?**  
+Utilize os recursos fornecidos pelo fórum de suporte oficial ou pela documentação do Aspose para obter assistência na solução de problemas.
 
 ## Recursos
 

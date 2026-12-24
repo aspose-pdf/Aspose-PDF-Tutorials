@@ -127,16 +127,21 @@ In diesem Tutorial haben wir die Einrichtung und Nutzung von Aspose.PDF's beschr
 Nutzen Sie dieses Wissen und beginnen Sie noch heute mit der Umgestaltung Ihrer PDF-Workflows!
 
 ## FAQ-Bereich
-1. **Was ist N-up-Seitenlayout?**
-   - Beim N-up-Seitenlayout werden mehrere Seiten eines Dokuments durch die Angabe von Zeilen und Spalten zu einer einzigen Seite zusammengefasst, wodurch die Platznutzung optimiert wird.
-2. **Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**
-   - Verwenden Sie speichereffiziente Methoden wie die Verarbeitung in Stapeln und stellen Sie die ordnungsgemäße Entsorgung von Objekten sicher.
-3. **Kann MakeNUp die Seitengröße automatisch anpassen?**
-   - Ja, es ermöglicht zusätzliche Parameter, um die Ausgabeseitengröße über die Standardeinstellungen hinaus anzupassen.
-4. **Was ist eine kostenlose Testversion von Aspose.PDF?**
-   - Eine temporäre Lizenz für Evaluierungszwecke erhalten Sie bei [Asposes Downloadbereich](https://releases.aspose.com/pdf/net/).
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Das Aspose-Community-Forum bietet umfangreiche Ressourcen und Supportoptionen auf seiner [Support-Seite](https://forum.aspose.com/c/pdf/10).
+
+**Was ist N-up-Seitenlayout?**  
+Beim N-up-Seitenlayout werden mehrere Seiten eines Dokuments durch die Angabe von Zeilen und Spalten zu einer einzigen Seite zusammengefasst, wodurch die Platznutzung optimiert wird.
+
+**Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**  
+Verwenden Sie speichereffiziente Methoden wie die Verarbeitung in Stapeln und stellen Sie die ordnungsgemäße Entsorgung von Objekten sicher.
+
+**Kann MakeNUp die Seitengröße automatisch anpassen?**  
+Ja, es ermöglicht zusätzliche Parameter, um die Ausgabeseitengröße über die Standardeinstellungen hinaus anzupassen.
+
+**Was ist eine kostenlose Testversion von Aspose.PDF?**  
+Eine temporäre Lizenz für Evaluierungszwecke erhalten Sie bei [Asposes Downloadbereich](https://releases.aspose.com/pdf/net/).
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Das Aspose-Community-Forum bietet umfangreiche Ressourcen und Supportoptionen auf seiner [Support-Seite](https://forum.aspose.com/c/pdf/10).
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen und API-Referenzen auf der [Aspose.PDF-Dokumentationsseite](https://reference.aspose.com/pdf/net/).

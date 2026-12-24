@@ -175,11 +175,11 @@ Bu eğitimde, giriş akışlarını kullanarak PDF dosyalarını birleştirmeyi 
 
 ## SSS Bölümü
 
-1. **PDF'lerde mantıksal yapıyı koruma amacının temel amacı nedir?**
-   - Ekran okuyucular tarafından kullanılan etiketli belgeler için önemli olan erişilebilirliği sağlar ve meta verileri korur.
+**PDF'lerde mantıksal yapıyı koruma amacının temel amacı nedir?**  
+Ekran okuyucular tarafından kullanılan etiketli belgeler için önemli olan erişilebilirliği sağlar ve meta verileri korur.
 
-2. **Aspose.PDF ile aynı anda ikiden fazla PDF dosyasını birleştirebilir miyim?**
-   - Evet, bir dizi akışı aktarabilirsiniz `Concatenate` Birden fazla PDF'yi tek seferde birleştirme yöntemi.
+**Aspose.PDF ile aynı anda ikiden fazla PDF dosyasını birleştirebilir miyim?**  
+Evet, bir dizi akışı aktarabilirsiniz `Concatenate` Birden fazla PDF'yi tek seferde birleştirme yöntemi.
 
-3. **Birleştirme sırasında hatalarla karşılaşırsam ne yapmalıyım?**
-   - Giriş dosyalarınızın bozulmadığından ve tüm dosya yollarının doğru şekilde belirtildiğinden emin olun.
+**Birleştirme sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
+Giriş dosyalarınızın bozulmadığından ve tüm dosya yollarının doğru şekilde belirtildiğinden emin olun.

@@ -143,16 +143,21 @@ Sie haben gelernt, wie Sie Ihre Umgebung mit Aspose.PDF für Java einrichten und
 - Experimentieren Sie mit verschiedenen PDF-Dateien, um zu sehen, wie sich die Bildextraktion an verschiedene Formate anpasst.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF?**
-   - Es handelt sich um eine robuste Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente programmgesteuert in Java zu verwalten und zu bearbeiten.
-2. **Kann ich Eigenschaften aus Bildern auf allen Seiten extrahieren?**
-   - Ja, durchlaufen Sie die Ressourcen jeder Seite, um universell auf Bilder zuzugreifen.
-3. **Ist die Nutzung von Aspose.PDF für Java kostenlos?**
-   - Eine kostenlose Testversion ist verfügbar, für die volle Funktionalität ist jedoch eine Lizenz erforderlich.
-4. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Verwenden Sie Stream-Management-Techniken und verarbeiten Sie nur die erforderlichen Abschnitte des Dokuments.
-5. **Kann Aspose.PDF in andere Systeme integriert werden?**
-   - Absolut! Es unterstützt verschiedene Formate und lässt sich nahtlos in breitere Software-Ökosysteme integrieren.
+
+**Was ist Aspose.PDF?**  
+Es handelt sich um eine robuste Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente programmgesteuert in Java zu verwalten und zu bearbeiten.
+
+**Kann ich Eigenschaften aus Bildern auf allen Seiten extrahieren?**  
+Ja, durchlaufen Sie die Ressourcen jeder Seite, um universell auf Bilder zuzugreifen.
+
+**Ist die Nutzung von Aspose.PDF für Java kostenlos?**  
+Eine kostenlose Testversion ist verfügbar, für die volle Funktionalität ist jedoch eine Lizenz erforderlich.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verwenden Sie Stream-Management-Techniken und verarbeiten Sie nur die erforderlichen Abschnitte des Dokuments.
+
+**Kann Aspose.PDF in andere Systeme integriert werden?**  
+Absolut! Es unterstützt verschiedene Formate und lässt sich nahtlos in breitere Software-Ökosysteme integrieren.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

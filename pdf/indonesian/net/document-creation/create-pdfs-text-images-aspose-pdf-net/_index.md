@@ -179,16 +179,20 @@ Cobalah menerapkan teknik ini dalam proyek Anda hari ini dan lihat perbedaannya!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menambahkan beberapa gambar ke kotak mengambang?**
-   - Anda dapat menambahkan beberapa `Image` objek terhadap koleksi paragraf suatu `FloatingBox`.
-2. **Bisakah saya menyesuaikan gaya font dalam fragmen teks?**
-   - Ya, gunakan metode seperti `setFont()` Dan `setFontStyle()` pada `TextState` obyek.
-3. **Apa praktik terbaik untuk kinerja Aspose.PDF .NET?**
-   - Kelola sumber daya dengan hati-hati dan pertimbangkan pemrosesan asinkron jika berlaku.
-4. **Apakah mungkin membuat PDF secara massal dengan Aspose.PDF?**
-   - Ya, Anda dapat mengotomatiskan proses pembuatan menggunakan loop atau proses batch.
-5. **Bagaimana cara memecahkan masalah umum dengan Aspose.PDF?**
-   - Mengacu kepada [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10) dan dokumentasi untuk panduan.
+**Bagaimana cara menambahkan beberapa gambar ke kotak mengambang?**  
+Anda dapat menambahkan beberapa `Image` objek terhadap koleksi paragraf suatu `FloatingBox`.
+
+**Bisakah saya menyesuaikan gaya font dalam fragmen teks?**  
+Ya, gunakan metode seperti `setFont()` Dan `setFontStyle()` pada `TextState` obyek.
+
+**Apa praktik terbaik untuk kinerja Aspose.PDF .NET?**  
+Kelola sumber daya dengan hati-hati dan pertimbangkan pemrosesan asinkron jika berlaku.
+
+**Apakah mungkin membuat PDF secara massal dengan Aspose.PDF?**  
+Ya, Anda dapat mengotomatiskan proses pembuatan menggunakan loop atau proses batch.
+
+**Bagaimana cara memecahkan masalah umum dengan Aspose.PDF?**  
+Mengacu kepada [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10) dan dokumentasi untuk panduan.
 
 ## Rekomendasi Kata Kunci
 - "Buat PDF .NET"

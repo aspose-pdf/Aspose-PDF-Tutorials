@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 PDF-ek optimalizálása az Aspose.PDF for .NET segítségével egy egyszerű folyamat, amely jelentősen javítja a webes teljesítményt. Az útmutató követésével biztosíthatja, hogy PDF-fájljai egyszerűek legyenek és gyorsan betöltődjenek minden platformon. Az Aspose.PDF képességeinek további felfedezéséhez érdemes áttanulmányoznia a kiterjedt dokumentációját, vagy kipróbálnia más funkciókat.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF?**
-   Az Aspose.PDF egy hatékony könyvtár PDF fájlok létrehozásához, szerkesztéséhez és kezeléséhez .NET alkalmazásokban.
-2. **Használhatom az Aspose.PDF-et Windows és Linux környezetben is?**
-   Igen, az Aspose.PDF támogatja a platformfüggetlen fejlesztést a .NET Core segítségével.
-3. **Mennyibe kerül a jogosítvány?**
-   Az árak a felhasználási igényektől függően változnak; ellenőrizze [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletekért.
-4. **Van mód az Aspose.PDF tesztelésére vásárlás előtt?**
-   30 napos ingyenes próbaidőszak áll rendelkezésre, amely lehetővé teszi a teljes funkcióhozzáférést a próbaidőszak alatt.
-5. **Integrálhatom az Aspose.PDF-et felhőszolgáltatásokkal?**
-   Igen, az Aspose olyan API-kat kínál, amelyek zökkenőmentesen működnek különböző felhőplatformokkal a továbbfejlesztett dokumentumkezelés érdekében.
+
+**Mi az Aspose.PDF?**  
+Az Aspose.PDF egy hatékony könyvtár PDF fájlok létrehozásához, szerkesztéséhez és kezeléséhez .NET alkalmazásokban.
+
+**Használhatom az Aspose.PDF-et Windows és Linux környezetben is?**  
+Igen, az Aspose.PDF támogatja a platformfüggetlen fejlesztést a .NET Core segítségével.
+
+**Mennyibe kerül a jogosítvány?**  
+Az árak a felhasználási igényektől függően változnak; ellenőrizze [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletekért.
+
+**Van mód az Aspose.PDF tesztelésére vásárlás előtt?**  
+30 napos ingyenes próbaidőszak áll rendelkezésre, amely lehetővé teszi a teljes funkcióhozzáférést a próbaidőszak alatt.
+
+**Integrálhatom az Aspose.PDF-et felhőszolgáltatásokkal?**  
+Igen, az Aspose olyan API-kat kínál, amelyek zökkenőmentesen működnek különböző felhőplatformokkal a továbbfejlesztett dokumentumkezelés érdekében.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

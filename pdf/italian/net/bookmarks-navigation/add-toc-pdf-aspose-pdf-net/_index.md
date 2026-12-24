@@ -142,16 +142,21 @@ Hai imparato ad aggiungere un indice ai PDF utilizzando Aspose.PDF per .NET. Que
 Pronti a provarlo? Consultate le risorse qui sotto per maggiori informazioni.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF .NET?**
-   - Una libreria completa per la manipolazione di PDF nelle applicazioni .NET.
-2. **Posso aggiungere un indice a un documento composto da più pagine?**
-   - Sì, seguendo questa guida puoi inserire una pagina di indice all'inizio di qualsiasi PDF composto da più pagine.
-3. **Come gestisco le autorizzazioni quando salvo i file?**
-   - Assicurati che la tua applicazione abbia accesso in scrittura alla directory di output specificata nel codice.
-4. **C'è un limite al numero di titoli che posso aggiungere al sommario?**
-   - No, puoi aggiungere tutti i titoli che desideri, anche se le prestazioni potrebbero variare con documenti molto grandi.
-5. **Cosa succede se il mio PDF è protetto da password?**
-   - Prima di apportare modifiche, sbloccalo utilizzando le funzionalità di decrittazione di Aspose.PDF.
+
+**Che cos'è Aspose.PDF .NET?**  
+Una libreria completa per la manipolazione di PDF nelle applicazioni .NET.
+
+**Posso aggiungere un indice a un documento composto da più pagine?**  
+Sì, seguendo questa guida puoi inserire una pagina di indice all'inizio di qualsiasi PDF composto da più pagine.
+
+**Come gestisco le autorizzazioni quando salvo i file?**  
+Assicurati che la tua applicazione abbia accesso in scrittura alla directory di output specificata nel codice.
+
+**C'è un limite al numero di titoli che posso aggiungere al sommario?**  
+No, puoi aggiungere tutti i titoli che desideri, anche se le prestazioni potrebbero variare con documenti molto grandi.
+
+**Cosa succede se il mio PDF è protetto da password?**  
+Prima di apportare modifiche, sbloccalo utilizzando le funzionalità di decrittazione di Aspose.PDF.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

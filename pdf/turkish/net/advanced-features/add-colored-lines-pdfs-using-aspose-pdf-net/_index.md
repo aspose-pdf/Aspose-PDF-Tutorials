@@ -173,16 +173,21 @@ Artık Aspose.PDF for .NET kullanarak bir PDF'e kırmızı, yeşil ve mavi çizg
 **Sonraki Adımlar**Belirli ihtiyaçlarınıza uyacak şekilde farklı renkler ve katman yapılandırmaları deneyin. Yaratımlarınızı paylaşın veya geri bildirim için forumlarda bize ulaşın!
 
 ## SSS Bölümü
-1. **Birden fazla katmanı aynı anda nasıl eklerim?**
-   - Her katmanı aynı katmana ayrı ayrı ekleyin `page.Layers` Yukarıda gösterildiği gibi liste.
-2. **Çizgilerin kalınlığını değiştirebilir miyim?**
-   - Evet, kullan `SetLineCap`, `SetLineJoin`, Ve `SetLineWidth` çizgi görünümü üzerinde daha fazla kontrol için.
-3. **Belgem doğru şekilde kaydedilmezse ne olur?**
-   - Dosya yolunuzun doğru olduğundan ve yazma izinlerinizin olduğundan emin olun. Sorun giderme ipuçları için Aspose.PDF belgelerini kontrol edin.
-4. **PDF'lerde renkli çizgi kullanmanın herhangi bir sınırlaması var mı?**
-   - Cihazlar arasında PDF görüntüleyici uyumluluğunu ve renk üretim tutarlılığını göz önünde bulundurun.
-5. **Kırmızı, yeşil ve mavi dışında başka renkler kullanabilir miyim?**
-   - Evet, RGB değerlerini özelleştirin `SetRGBColorStroke` istenilen her renk için.
+
+**Birden fazla katmanı aynı anda nasıl eklerim?**  
+Her katmanı aynı katmana ayrı ayrı ekleyin `page.Layers` Yukarıda gösterildiği gibi liste.
+
+**Çizgilerin kalınlığını değiştirebilir miyim?**  
+Evet, kullan `SetLineCap`, `SetLineJoin`, Ve `SetLineWidth` çizgi görünümü üzerinde daha fazla kontrol için.
+
+**Belgem doğru şekilde kaydedilmezse ne olur?**  
+Dosya yolunuzun doğru olduğundan ve yazma izinlerinizin olduğundan emin olun. Sorun giderme ipuçları için Aspose.PDF belgelerini kontrol edin.
+
+**PDF'lerde renkli çizgi kullanmanın herhangi bir sınırlaması var mı?**  
+Cihazlar arasında PDF görüntüleyici uyumluluğunu ve renk üretim tutarlılığını göz önünde bulundurun.
+
+**Kırmızı, yeşil ve mavi dışında başka renkler kullanabilir miyim?**  
+Evet, RGB değerlerini özelleştirin `SetRGBColorStroke` istenilen her renk için.
 
 ## Anahtar Kelime Önerileri
 - ".NET için Aspose.PDF"

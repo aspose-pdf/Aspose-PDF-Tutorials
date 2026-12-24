@@ -144,16 +144,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengintegrasikan penom
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menambahkan nomor halaman ke semua halaman?**
-   - Ulangi setiap halaman dan terapkan FloatingBox dengan logika penomoran halaman.
-2. **Bisakah saya menyesuaikan font teks nomor halaman?**
-   - Ya, gunakan `TextFragment` properti untuk mengatur font dan gaya.
-3. **Bagaimana jika dokumen saya memiliki beberapa bagian dengan tajuk yang berbeda?**
-   - Gunakan logika kondisional dalam kode Anda untuk menerapkan pemformatan berbeda untuk setiap bagian.
-4. **Apakah ada batasan berapa banyak halaman yang dapat saya tambahkan nomor halaman?**
-   - Tidak, Aspose.PDF menangani dokumen besar secara efisien. Pastikan Anda memiliki sumber daya sistem yang cukup.
-5. **Bagaimana cara menangani konten dokumen dinamis yang jumlah halamannya dapat berubah?**
-   - Hitung ulang total halaman menggunakan `$P` placeholder setelah semua konten ditambahkan.
+**Bagaimana cara menambahkan nomor halaman ke semua halaman?**  
+Ulangi setiap halaman dan terapkan FloatingBox dengan logika penomoran halaman.
+
+**Bisakah saya menyesuaikan font teks nomor halaman?**  
+Ya, gunakan `TextFragment` properti untuk mengatur font dan gaya.
+
+**Bagaimana jika dokumen saya memiliki beberapa bagian dengan tajuk yang berbeda?**  
+Gunakan logika kondisional dalam kode Anda untuk menerapkan pemformatan berbeda untuk setiap bagian.
+
+**Apakah ada batasan berapa banyak halaman yang dapat saya tambahkan nomor halaman?**  
+Tidak, Aspose.PDF menangani dokumen besar secara efisien. Pastikan Anda memiliki sumber daya sistem yang cukup.
+
+**Bagaimana cara menangani konten dokumen dinamis yang jumlah halamannya dapat berubah?**  
+Hitung ulang total halaman menggunakan `$P` placeholder setelah semua konten ditambahkan.
 
 ## Sumber daya
 

@@ -105,16 +105,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für Java effizien
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Seiten und erkunden Sie die zusätzlichen Funktionen von Aspose.PDF.
 
 ## FAQ-Bereich
-1. **Kann ich Anmerkungen von allen Seiten entfernen?**
-   - Ja, iterieren Sie über jede Seite mit einer Schleife, um die `delete()` Methode im gesamten Dokument.
-2. **Welche Arten von Anmerkungen können entfernt werden?**
-   - Alle von PDF unterstützten Anmerkungstypen (z. B. Text, Links) sind entfernbar.
-3. **Wie gehe ich effizient mit großen Dokumenten um?**
-   - Teilen Sie die Verarbeitung in kleinere Aufgaben auf und verwalten Sie die Speichernutzung sorgfältig.
-4. **Ist Aspose.PDF für die Stapelverarbeitung geeignet?**
-   - Absolut! Die robuste API unterstützt die Verarbeitung mehrerer Dateien nacheinander oder parallel.
-5. **Können Anmerkungen bedingt entfernt werden?**
-   - Ja, Sie können Anmerkungen vor dem Löschen anhand bestimmter Kriterien filtern.
+
+**Kann ich Anmerkungen von allen Seiten entfernen?**  
+Ja, iterieren Sie über jede Seite mit einer Schleife, um die `delete()` Methode im gesamten Dokument.
+
+**Welche Arten von Anmerkungen können entfernt werden?**  
+Alle von PDF unterstützten Anmerkungstypen (z. B. Text, Links) sind entfernbar.
+
+**Wie gehe ich effizient mit großen Dokumenten um?**  
+Teilen Sie die Verarbeitung in kleinere Aufgaben auf und verwalten Sie die Speichernutzung sorgfältig.
+
+**Ist Aspose.PDF für die Stapelverarbeitung geeignet?**  
+Absolut! Die robuste API unterstützt die Verarbeitung mehrerer Dateien nacheinander oder parallel.
+
+**Können Anmerkungen bedingt entfernt werden?**  
+Ja, Sie können Anmerkungen vor dem Löschen anhand bestimmter Kriterien filtern.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

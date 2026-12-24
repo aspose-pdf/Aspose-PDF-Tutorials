@@ -153,20 +153,20 @@ Aby jeszcze lepiej wykorzystać możliwości Aspose.PDF, rozważ skorzystanie z 
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować jego funkcje.
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować jego funkcje.
 
-2. **Czy można zmienić kolejność stron hurtowo?**
-   - Absolutnie! `MakeBooklet` Metoda ta pozwala na wydajną obsługę wielu zestawów stron.
+**Czy można zmienić kolejność stron hurtowo?**  
+Absolutnie! `MakeBooklet` Metoda ta pozwala na wydajną obsługę wielu zestawów stron.
 
-3. **Jakie formaty plików obsługuje Aspose.PDF?**
-   - Oprócz formatu PDF obsługuje również formaty DOCX i XLSX w celu konwersji.
+**Jakie formaty plików obsługuje Aspose.PDF?**  
+Oprócz formatu PDF obsługuje również formaty DOCX i XLSX w celu konwersji.
 
-4. **Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w mniejszych blokach, jeśli to konieczne.
+**Jak obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w mniejszych blokach, jeśli to konieczne.
 
-5. **Czy mogę dostosować wygląd stron?**
-   - Tak, możesz stosować różne opcje formatowania korzystając z rozbudowanego interfejsu API programu Aspose.PDF.
+**Czy mogę dostosować wygląd stron?**  
+Tak, możesz stosować różne opcje formatowania korzystając z rozbudowanego interfejsu API programu Aspose.PDF.
 
 ## Zasoby
 

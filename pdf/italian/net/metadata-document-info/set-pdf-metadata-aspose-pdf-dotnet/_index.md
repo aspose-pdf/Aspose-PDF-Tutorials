@@ -117,20 +117,21 @@ Hai imparato come impostare le informazioni dei documenti PDF utilizzando Aspose
 **Invito all'azione**: Implementa questa soluzione nel tuo prossimo progetto per una migliore gestione dei documenti PDF!
 
 ## Sezione FAQ
-1. **Posso impostare i metadati senza installare Aspose.PDF sul mio server?**
-   - Sì, usa la versione cloud di Aspose.PDF se l'installazione locale rappresenta un problema.
 
-2. **È possibile modificare più PDF contemporaneamente utilizzando questo metodo?**
-   - Mentre `PdfFileInfo` elabora un file alla volta, è possibile eseguire un ciclo su più file nel codice dell'applicazione.
+**Posso impostare i metadati senza installare Aspose.PDF sul mio server?**  
+Sì, usa la versione cloud di Aspose.PDF se l'installazione locale rappresenta un problema.
 
-3. **Quali altri campi di metadati posso impostare con Aspose.PDF?**
-   - Oltre ad autore e titolo, è possibile impostare soggetti, creatori, produttori, ecc. utilizzando metodi simili.
+**È possibile modificare più PDF contemporaneamente utilizzando questo metodo?**  
+Mentre `PdfFileInfo` elabora un file alla volta, è possibile eseguire un ciclo su più file nel codice dell'applicazione.
 
-4. **Come gestire i PDF crittografati?**
-   - Se necessario, decifrare prima il documento, quindi procedere con l'impostazione dei metadati.
+**Quali altri campi di metadati posso impostare con Aspose.PDF?**  
+Oltre ad autore e titolo, è possibile impostare soggetti, creatori, produttori, ecc. utilizzando metodi simili.
 
-5. **L'impostazione dei metadati influisce sul contenuto originale del PDF?**
-   - No, aggiorna solo le proprietà informative del file senza alterarne il contenuto.
+**Come gestire i PDF crittografati?**  
+Se necessario, decifrare prima il documento, quindi procedere con l'impostazione dei metadati.
+
+**L'impostazione dei metadati influisce sul contenuto originale del PDF?**  
+No, aggiorna solo le proprietà informative del file senza alterarne il contenuto.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

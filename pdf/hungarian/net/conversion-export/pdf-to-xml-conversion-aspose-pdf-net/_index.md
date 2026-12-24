@@ -131,16 +131,21 @@ A PDF-ek XML-be konvertálása az Aspose.PDF for .NET segítségével hatékony 
 **Cselekvésre ösztönzés**: Vezesse be ezt a megoldást még ma, és emelje dokumentumfeldolgozási képességeit!
 
 ## GYIK szekció
-1. **Konvertálhatok PDF fájlokat licenc vásárlása nélkül?**
-   - Igen, tesztelési célokra használhatja az ingyenes próbaverziót.
-2. **Milyen korlátai vannak az ingyenes próbaverziónak?**
-   - Az ingyenes próbaverzió kimeneti fájljain vízjelek és 30 nap után használati korlátozások szerepelhetnek.
-3. **Lehetséges egyszerre több PDF fájlt kötegelt konvertálással konvertálni?**
-   - Bár ez az útmutató az egyfájlos konvertálásra összpontosít, kötegelt feldolgozáshoz végigmehet egy PDF-könyvtáron.
-4. **Testreszabhatom az XML struktúrát a konvertálás során?**
-   - A `MobiXml` A formátum előre meghatározott; azonban a konvertálás utáni XML-t igényei szerint módosíthatja.
-5. **Mit tegyek, ha a konvertált XML fájlom sérültnek tűnik?**
-   - Győződjön meg arról, hogy a bemeneti PDF-fájlok nincsenek titkosítva vagy sérültek, és ellenőrizze, hogy nem történt-e kivétel a konvertálás során.
+
+**Konvertálhatok PDF fájlokat licenc vásárlása nélkül?**  
+Igen, tesztelési célokra használhatja az ingyenes próbaverziót.
+
+**Milyen korlátai vannak az ingyenes próbaverziónak?**  
+Az ingyenes próbaverzió kimeneti fájljain vízjelek és 30 nap után használati korlátozások szerepelhetnek.
+
+**Lehetséges egyszerre több PDF fájlt kötegelt konvertálással konvertálni?**  
+Bár ez az útmutató az egyfájlos konvertálásra összpontosít, kötegelt feldolgozáshoz végigmehet egy PDF-könyvtáron.
+
+**Testreszabhatom az XML struktúrát a konvertálás során?**  
+A `MobiXml` A formátum előre meghatározott; azonban a konvertálás utáni XML-t igényei szerint módosíthatja.
+
+**Mit tegyek, ha a konvertált XML fájlom sérültnek tűnik?**  
+Győződjön meg arról, hogy a bemeneti PDF-fájlok nincsenek titkosítva vagy sérültek, és ellenőrizze, hogy nem történt-e kivétel a konvertálás során.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

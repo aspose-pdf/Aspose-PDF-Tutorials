@@ -139,20 +139,20 @@ Siap untuk mulai membuat buklet PDF Anda sendiri? Pelajari sumber daya di bawah 
 
 ## Bagian FAQ
 
-1. **Apa itu buklet PDF?**
-   Buklet mengatur ulang halaman-halaman dokumen sehingga dapat dicetak dua sisi, dilipat, dan dijilid dengan mudah.
+**Apa itu buklet PDF?**  
+Buklet mengatur ulang halaman-halaman dokumen sehingga dapat dicetak dua sisi, dilipat, dan dijilid dengan mudah.
 
-2. **Dapatkah saya menggunakan Aspose.PDF secara gratis?**
-   Ya, Anda dapat mencobanya dengan lisensi uji coba gratis.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, Anda dapat mencobanya dengan lisensi uji coba gratis.
 
-3. **Bagaimana cara menangani file besar secara efisien di .NET menggunakan Aspose.PDF?**
-   Memanfaatkan aliran untuk membaca dan menulis PDF tanpa memuat seluruh file ke dalam memori.
+**Bagaimana cara menangani file besar secara efisien di .NET menggunakan Aspose.PDF?**  
+Memanfaatkan aliran untuk membaca dan menulis PDF tanpa memuat seluruh file ke dalam memori.
 
-4. **Apa saja batasan uji coba gratis Aspose.PDF?**
-   Uji coba gratis mungkin memiliki batasan pada fitur atau ukuran dokumen.
+**Apa saja batasan uji coba gratis Aspose.PDF?**  
+Uji coba gratis mungkin memiliki batasan pada fitur atau ukuran dokumen.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat membuat buklet PDF?**
-   Minimalkan operasi yang tidak perlu, gunakan struktur data yang efisien, dan kelola sumber daya dengan hati-hati.
+**Bagaimana saya dapat mengoptimalkan kinerja saat membuat buklet PDF?**  
+Minimalkan operasi yang tidak perlu, gunakan struktur data yang efisien, dan kelola sumber daya dengan hati-hati.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

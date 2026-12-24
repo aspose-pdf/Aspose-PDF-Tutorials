@@ -163,16 +163,21 @@ Tutorial ini menyediakan panduan langkah demi langkah untuk mengonversi file PDF
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh kemampuan Aspose.PDF dan mengintegrasikan fitur-fitur ini dengan aplikasi atau layanan lain yang mungkin Anda gunakan.
 
 ## Bagian FAQ
-1. **Apa manfaat utama menggunakan Aspose.PDF untuk .NET?**
-   - Ia menawarkan berbagai pilihan manipulasi PDF, termasuk konversi ke berbagai format.
-2. **Bisakah saya mengonversi PDF yang dilindungi kata sandi menggunakan Aspose.PDF?**
-   - Ya, asalkan Anda memiliki izin dan kata sandi yang diperlukan.
-3. **Bagaimana cara menangani file besar selama konversi?**
-   - Gunakan teknik batching atau manajemen memori untuk mengoptimalkan kinerja.
-4. **Apakah ada dukungan untuk mengonversi gambar dalam PDF ke DOCX?**
-   - Ya, Aspose.PDF menjaga integritas gambar dalam konversi.
-5. **Bagaimana jika berkas DOC/DOCX saya yang dikonversi tidak mempertahankan formatnya?**
-   - Sesuaikan `DocSaveOptions` parameter agar lebih sesuai dengan tata letak dokumen sumber Anda.
+
+**Apa manfaat utama menggunakan Aspose.PDF untuk .NET?**  
+Ia menawarkan berbagai pilihan manipulasi PDF, termasuk konversi ke berbagai format.
+
+**Bisakah saya mengonversi PDF yang dilindungi kata sandi menggunakan Aspose.PDF?**  
+Ya, asalkan Anda memiliki izin dan kata sandi yang diperlukan.
+
+**Bagaimana cara menangani file besar selama konversi?**  
+Gunakan teknik batching atau manajemen memori untuk mengoptimalkan kinerja.
+
+**Apakah ada dukungan untuk mengonversi gambar dalam PDF ke DOCX?**  
+Ya, Aspose.PDF menjaga integritas gambar dalam konversi.
+
+**Bagaimana jika berkas DOC/DOCX saya yang dikonversi tidak mempertahankan formatnya?**  
+Sesuaikan `DocSaveOptions` parameter agar lebih sesuai dengan tata letak dokumen sumber Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

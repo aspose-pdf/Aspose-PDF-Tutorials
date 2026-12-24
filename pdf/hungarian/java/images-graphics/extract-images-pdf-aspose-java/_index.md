@@ -128,16 +128,21 @@ Most már rendelkezik azzal a tudással, hogy képeket kinyerjen PDF dokumentumo
 Javasoljuk, hogy kísérletezzen a kóddal, és igazítsa azt az Ön igényeihez. Fedezze fel az Aspose.PDF által kínált egyéb funkciókat is az átfogó PDF-kezelési megoldások érdekében.
 
 ## GYIK szekció
-1. **Ki tudok nyerni képeket jelszóval védett PDF fájlokból?**
-   - Igen, de meg kell adnia a jelszót a dokumentum kötésekor a következővel: `PdfExtractor`.
-2. **Milyen képformátumok kinyerhetők?**
-   - Az Aspose.PDF különféle formátumokban, például JPEG, PNG és BMP formátumban támogatja a kibontást.
-3. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   - Használjon kötegelt feldolgozást, és figyelje szorosan a memóriahasználatot a zökkenőmentes teljesítmény biztosítása érdekében.
-4. **Lehetséges csak bizonyos oldalakról képeket kinyerni?**
-   - Igen, használd a `setStartPage` és `setEndPage` metódusok hívás előtt `extractImage()`.
-5. **Használható ez a módszer felhőalapú környezetben?**
-   - Abszolút! Az Aspose.PDF for Java kompatibilis a felhőalapú alkalmazásokkal.
+
+**Ki tudok nyerni képeket jelszóval védett PDF fájlokból?**  
+Igen, de meg kell adnia a jelszót a dokumentum kötésekor a következővel: `PdfExtractor`.
+
+**Milyen képformátumok kinyerhetők?**  
+Az Aspose.PDF különféle formátumokban, például JPEG, PNG és BMP formátumban támogatja a kibontást.
+
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Használjon kötegelt feldolgozást, és figyelje szorosan a memóriahasználatot a zökkenőmentes teljesítmény biztosítása érdekében.
+
+**Lehetséges csak bizonyos oldalakról képeket kinyerni?**  
+Igen, használd a `setStartPage` és `setEndPage` metódusok hívás előtt `extractImage()`.
+
+**Használható ez a módszer felhőalapú környezetben?**  
+Abszolút! Az Aspose.PDF for Java kompatibilis a felhőalapú alkalmazásokkal.
 
 ## Erőforrás
 - [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/)

@@ -163,16 +163,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengekspor data lembar
 - Bereksperimenlah dengan mengintegrasikan fungsi ini ke dalam aplikasi atau alur kerja yang lebih besar.
 
 ## Bagian FAQ
-1. **Bisakah saya menyesuaikan batas dan warna sel?**
-   - Ya, Anda bisa menggunakannya `BorderInfo` untuk mengatur properti batas dan menggunakan pengaturan warna untuk setiap sel.
-2. **Bagaimana jika file Excel saya memiliki beberapa lembar kerja?**
-   - Anda perlu menentukan lembar kerja mana yang akan diekspor dengan mengubah indeks di `workbook.Worksheets`.
-3. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Pertimbangkan untuk memproses data secara batch dan menggunakan metode asinkron untuk menangani berkas besar.
-4. **Bisakah metode ini diintegrasikan dengan aplikasi web?**
-   - Ya, Aspose.PDF dapat digunakan di aplikasi desktop dan web, termasuk proyek ASP.NET.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
+
+**Bisakah saya menyesuaikan batas dan warna sel?**  
+Ya, Anda bisa menggunakannya `BorderInfo` untuk mengatur properti batas dan menggunakan pengaturan warna untuk setiap sel.
+
+**Bagaimana jika file Excel saya memiliki beberapa lembar kerja?**  
+Anda perlu menentukan lembar kerja mana yang akan diekspor dengan mengubah indeks di `workbook.Worksheets`.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Pertimbangkan untuk memproses data secara batch dan menggunakan metode asinkron untuk menangani berkas besar.
+
+**Bisakah metode ini diintegrasikan dengan aplikasi web?**  
+Ya, Aspose.PDF dapat digunakan di aplikasi desktop dan web, termasuk proyek ASP.NET.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

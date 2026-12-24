@@ -175,16 +175,20 @@ Sebagai langkah selanjutnya, jelajahi fitur tambahan yang ditawarkan oleh Aspose
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.PDF secara gratis?** 
-   Ya, uji coba gratis tersedia, memungkinkan Anda menguji fitur-fiturnya sebelum membeli lisensi.
-2. **Bagaimana cara mengekstrak teks dalam format yang berbeda?**
-   Pustaka mendukung berbagai mode ekstraksi teks; rujuk dokumentasi untuk informasi spesifik.
-3. **Apa persyaratan sistem untuk Aspose.PDF Java?**
-   Memerlukan JDK 1.8 atau yang lebih tinggi. Pastikan lingkungan Anda dikonfigurasikan sebagaimana mestinya.
-4. **Bisakah saya memproses PDF yang dienkripsi?**
-   Ya, tetapi Anda harus memberikan kata sandi selama inisialisasi jika diminta oleh dokumen.
-5. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   Pertimbangkan untuk mengoptimalkan penggunaan memori dan pemrosesan dalam potongan yang lebih kecil atau untaian paralel.
+**Dapatkah saya menggunakan Aspose.PDF secara gratis?**  
+Ya, uji coba gratis tersedia, memungkinkan Anda menguji fitur-fiturnya sebelum membeli lisensi.
+
+**Bagaimana cara mengekstrak teks dalam format yang berbeda?**  
+Pustaka mendukung berbagai mode ekstraksi teks; rujuk dokumentasi untuk informasi spesifik.
+
+**Apa persyaratan sistem untuk Aspose.PDF Java?**  
+Memerlukan JDK 1.8 atau yang lebih tinggi. Pastikan lingkungan Anda dikonfigurasikan sebagaimana mestinya.
+
+**Bisakah saya memproses PDF yang dienkripsi?**  
+Ya, tetapi Anda harus memberikan kata sandi selama inisialisasi jika diminta oleh dokumen.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Pertimbangkan untuk mengoptimalkan penggunaan memori dan pemrosesan dalam potongan yang lebih kecil atau untaian paralel.
 
 ## Sumber daya
 

@@ -198,20 +198,20 @@ Volgende stappen:
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.PDF voor .NET?**
-   - Gebruik NuGet Package Manager, .NET CLI of de Package Manager Console zoals hierboven beschreven.
+**Hoe installeer ik Aspose.PDF voor .NET?**  
+Gebruik NuGet Package Manager, .NET CLI of de Package Manager Console zoals hierboven beschreven.
 
-2. **Wat moet ik doen als mijn certificaatwachtwoord onjuist is?**
-   - Controleer uw wachtwoord en zorg ervoor dat het overeenkomt met het wachtwoord dat u gebruikt om uw PKCS#12-bestand te beveiligen.
+**Wat moet ik doen als mijn certificaatwachtwoord onjuist is?**  
+Controleer uw wachtwoord en zorg ervoor dat het overeenkomt met het wachtwoord dat u gebruikt om uw PKCS#12-bestand te beveiligen.
 
-3. **Kan ik meerdere pagina's in een PDF ondertekenen?**
-   - Ja, u kunt over pagina's heen itereren en indien nodig handtekeningen toepassen.
+**Kan ik meerdere pagina's in een PDF ondertekenen?**  
+Ja, u kunt over pagina's heen itereren en indien nodig handtekeningen toepassen.
 
-4. **Hoe kan ik alle handtekeningen in een document in één keer verifiëren?**
-   - Gebruik lussen of batchverificatiemethoden die Aspose.PDF biedt.
+**Hoe kan ik alle handtekeningen in een document in één keer verifiëren?**  
+Gebruik lussen of batchverificatiemethoden die Aspose.PDF biedt.
 
-5. **Is er ondersteuning voor aangepaste handtekeningweergaven?**
-   - Absoluut! Personaliseer je uiterlijk met afbeeldingen of tekst.
+**Is er ondersteuning voor aangepaste handtekeningweergaven?**  
+Absoluut! Personaliseer je uiterlijk met afbeeldingen of tekst.
 
 ## Bronnen
 

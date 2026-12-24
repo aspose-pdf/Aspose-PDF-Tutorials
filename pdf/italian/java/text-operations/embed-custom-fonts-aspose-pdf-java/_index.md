@@ -139,16 +139,21 @@ Seguendo questo tutorial, hai imparato come incorporare font personalizzati nei 
 Per continuare a esplorare le potenzialità di Aspose.PDF, valuta l'opportunità di approfondire altre funzionalità, come la gestione dei moduli o le firme digitali. Inizia a implementare queste tecniche oggi stesso per migliorare i tuoi flussi di lavoro di elaborazione dei documenti!
 
 ## Sezione FAQ
-1. **Posso incorporare più font personalizzati in un PDF?**
-   - Sì, puoi incorporare più font personalizzati configurandone più `TextState` oggetti con font diversi.
-2. **Cosa succede se il mio font incorporato non viene visualizzato correttamente su un altro computer?**
-   - Assicurarsi che il font sia correttamente concesso in licenza per l'incorporamento e che siano inclusi tutti i caratteri necessari.
-3. **Come posso gestire le licenze per l'uso commerciale di Aspose.PDF?**
-   - Acquista una licenza da [Il sito web di Aspose](https://purchase.aspose.com/buy) per rimuovere le limitazioni della sperimentazione.
-4. **È possibile automatizzare questo processo in un'operazione batch?**
-   - Sì, è possibile scrivere script per generare più PDF con font incorporati a livello di programmazione.
-5. **Quali sono alcune alternative ad Aspose.PDF per incorporare font personalizzati?**
-   - Anche altre librerie come iText o Apache PDFBox offrono funzionalità di incorporamento dei font.
+
+**Posso incorporare più font personalizzati in un PDF?**  
+Sì, puoi incorporare più font personalizzati configurandone più `TextState` oggetti con font diversi.
+
+**Cosa succede se il mio font incorporato non viene visualizzato correttamente su un altro computer?**  
+Assicurarsi che il font sia correttamente concesso in licenza per l'incorporamento e che siano inclusi tutti i caratteri necessari.
+
+**Come posso gestire le licenze per l'uso commerciale di Aspose.PDF?**  
+Acquista una licenza da [Il sito web di Aspose](https://purchase.aspose.com/buy) per rimuovere le limitazioni della sperimentazione.
+
+**È possibile automatizzare questo processo in un'operazione batch?**  
+Sì, è possibile scrivere script per generare più PDF con font incorporati a livello di programmazione.
+
+**Quali sono alcune alternative ad Aspose.PDF per incorporare font personalizzati?**  
+Anche altre librerie come iText o Apache PDFBox offrono funzionalità di incorporamento dei font.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

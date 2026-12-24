@@ -167,16 +167,21 @@ Agora você já domina como carregar um PDF, percorrer suas páginas, identifica
 Para explorar mais a fundo, considere experimentar outros recursos oferecidos pelo Aspose.PDF, como extração de texto ou conversão de PDF. Experimente implementar essas técnicas em seu próximo projeto para ver como elas podem otimizar seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **Qual é a versão mínima do Java necessária para o Aspose.PDF?**
-   - Recomenda-se o JDK 8 ou superior.
-2. **Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**
-   - Processe páginas incrementalmente e gerencie recursos de forma eficaz para otimizar o desempenho.
-3. **Posso usar o Aspose.PDF em um projeto comercial?**
-   - Sim, mas você deve comprar uma licença para uso de longo prazo.
-4. **Onde posso encontrar mais exemplos de uso do Aspose.PDF Java?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para guias abrangentes e exemplos de código.
-5. **Como posso solucionar problemas com o Aspose.PDF?**
-   - Verifique os problemas comuns no [fórum de suporte](https://forum.aspose.com/c/pdf/10) ou consulte a documentação oficial.
+
+**Qual é a versão mínima do Java necessária para o Aspose.PDF?**  
+Recomenda-se o JDK 8 ou superior.
+
+**Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**  
+Processe páginas incrementalmente e gerencie recursos de forma eficaz para otimizar o desempenho.
+
+**Posso usar o Aspose.PDF em um projeto comercial?**  
+Sim, mas você deve comprar uma licença para uso de longo prazo.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.PDF Java?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para guias abrangentes e exemplos de código.
+
+**Como posso solucionar problemas com o Aspose.PDF?**  
+Verifique os problemas comuns no [fórum de suporte](https://forum.aspose.com/c/pdf/10) ou consulte a documentação oficial.
 
 ## Recursos
 - **Documentação**: https://reference.aspose.com/pdf/java/

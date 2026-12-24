@@ -183,20 +183,20 @@ A következő lépések közé tartozik az Aspose.PDF által biztosított fejlet
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy könyvtár, amelyet PDF fájlok programozott létrehozására, szerkesztésére és manipulálására terveztek C# használatával.
-   
-2. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, elérhető egy próbaverzió, amellyel a vásárlás előtt tesztelhető a program képességei.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy könyvtár, amelyet PDF fájlok programozott létrehozására, szerkesztésére és manipulálására terveztek C# használatával.
 
-3. **Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon aszinkron metódusokat, és kezelje a memóriát az objektumok használat utáni megsemmisítésével.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, elérhető egy próbaverzió, amellyel a vásárlás előtt tesztelhető a program képességei.
 
-4. **Az Aspose.PDF .NET kompatibilis a .NET-keretrendszer összes verziójával?**
-   - Igen, a .NET Framework és a .NET Core számos verzióját támogatja.
+**Hogyan kezelhetek hatékonyan nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon aszinkron metódusokat, és kezelje a memóriát az objektumok használat utáni megsemmisítésével.
 
-5. **Hol találok további forrásokat az Aspose.PDF .NET-hez való használatáról?**
-   - Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) és [támogatási fórumok](https://forum.aspose.com/c/pdf/10).
+**Az Aspose.PDF .NET kompatibilis a .NET-keretrendszer összes verziójával?**  
+Igen, a .NET Framework és a .NET Core számos verzióját támogatja.
+
+**Hol találok további forrásokat az Aspose.PDF .NET-hez való használatáról?**  
+Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) és [támogatási fórumok](https://forum.aspose.com/c/pdf/10).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

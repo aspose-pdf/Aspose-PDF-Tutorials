@@ -161,20 +161,20 @@ Volgende stappen kunnen zijn dat u andere functies van Aspose.PDF gaat verkennen
 
 ## FAQ-sectie
 
-1. **Wat is een tabstop?**
-   - Met een tabstop bepaalt u waar de uitlijning van tekst verandert, waardoor u documenten overzichtelijk kunt opmaken.
+**Wat is een tabstop?**  
+Met een tabstop bepaalt u waar de uitlijning van tekst verandert, waardoor u documenten overzichtelijk kunt opmaken.
 
-2. **Hoe verander ik het opvultype van een tabstop?**
-   - Wijzig de `LeaderType` eigendom van uw `TabStop` object om te kiezen tussen vaste, streepjes- of puntvormige markeringen.
+**Hoe verander ik het opvultype van een tabstop?**  
+Wijzig de `LeaderType` eigendom van uw `TabStop` object om te kiezen tussen vaste, streepjes- of puntvormige markeringen.
 
-3. **Kan ik aangepaste tabstops gebruiken in bestaande PDF's?**
-   - Ja, u kunt bestaande PDF's wijzigen door ze te openen met Aspose.PDF en indien nodig tabstops toe te passen.
+**Kan ik aangepaste tabstops gebruiken in bestaande PDF's?**  
+Ja, u kunt bestaande PDF's wijzigen door ze te openen met Aspose.PDF en indien nodig tabstops toe te passen.
 
-4. **Wat zijn de voordelen van het gebruik van Aspose.PDF voor .NET?**
-   - Aspose.PDF biedt robuuste functionaliteit om programmatisch PDF-documenten te maken, te bewerken en te beheren.
+**Wat zijn de voordelen van het gebruik van Aspose.PDF voor .NET?**  
+Aspose.PDF biedt robuuste functionaliteit om programmatisch PDF-documenten te maken, te bewerken en te beheren.
 
-5. **Hoe los ik problemen met aangepaste tabstops op?**
-   - Controleer uw code op de juiste uitlijningstypen en leader-instellingen. Zorg ervoor dat u segmenten op de juiste manier toevoegt als u voorwaardelijke tabs gebruikt.
+**Hoe los ik problemen met aangepaste tabstops op?**  
+Controleer uw code op de juiste uitlijningstypen en leader-instellingen. Zorg ervoor dat u segmenten op de juiste manier toevoegt als u voorwaardelijke tabs gebruikt.
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF .NET-referentie](https://reference.aspose.com/pdf/net/)

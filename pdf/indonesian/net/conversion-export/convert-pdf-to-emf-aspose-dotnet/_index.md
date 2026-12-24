@@ -140,20 +140,20 @@ Dalam tutorial ini, kami telah membahas cara mengonversi halaman PDF menjadi gam
 
 ## Bagian FAQ
 
-1. **Berapa pengaturan DPI terbaik untuk mengonversi halaman PDF?**
-   - DPI 300 biasanya merupakan keseimbangan yang baik antara kualitas dan ukuran file.
-   
-2. **Bisakah saya mengonversi beberapa halaman sekaligus?**
-   - Ya, ulangi lagi `pdfDocument.Pages` untuk memproses halaman tambahan.
+**Berapa pengaturan DPI terbaik untuk mengonversi halaman PDF?**  
+DPI 300 biasanya merupakan keseimbangan yang baik antara kualitas dan ukuran file.
 
-3. **Bagaimana cara menangani dokumen besar secara efisien?**
-   - Pertimbangkan untuk memproses halaman secara batch dan mengelola penggunaan memori dengan hati-hati.
+**Bisakah saya mengonversi beberapa halaman sekaligus?**  
+Ya, ulangi lagi `pdfDocument.Pages` untuk memproses halaman tambahan.
 
-4. **Apakah Aspose.PDF untuk .NET gratis?**
-   - Uji coba gratis tersedia, tetapi lisensi diperlukan untuk penggunaan jangka panjang.
+**Bagaimana cara menangani dokumen besar secara efisien?**  
+Pertimbangkan untuk memproses halaman secara batch dan mengelola penggunaan memori dengan hati-hati.
 
-5. **Format file apa yang dapat dikonversi ke EMF menggunakan Aspose.PDF?**
-   - Terutama dokumen PDF, tetapi Aspose.PDF mendukung berbagai format masukan dan keluaran.
+**Apakah Aspose.PDF untuk .NET gratis?**  
+Uji coba gratis tersedia, tetapi lisensi diperlukan untuk penggunaan jangka panjang.
+
+**Format file apa yang dapat dikonversi ke EMF menggunakan Aspose.PDF?**  
+Terutama dokumen PDF, tetapi Aspose.PDF mendukung berbagai format masukan dan keluaran.
 
 ## Sumber daya
 

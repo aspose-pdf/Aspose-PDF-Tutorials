@@ -150,20 +150,20 @@ En este tutorial, aprendió a agregar JavaScript a campos de botones de un docum
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo integro Aspose.PDF en mis proyectos .NET existentes?**
-   - Instalar a través de NuGet e inicializar usando `FormEditor`.
+**¿Cómo integro Aspose.PDF en mis proyectos .NET existentes?**  
+Instalar a través de NuGet e inicializar usando `FormEditor`.
 
-2. **¿Se puede agregar JavaScript a otros campos de formulario además de a los botones?**
-   - Sí, puedes aplicar scripts a varios elementos interactivos dentro de un PDF.
+**¿Se puede agregar JavaScript a otros campos de formulario además de a los botones?**  
+Sí, puedes aplicar scripts a varios elementos interactivos dentro de un PDF.
 
-3. **¿Cuáles son las limitaciones de JavaScript en archivos PDF con Aspose.PDF?**
-   - Limitado por las capacidades del visor de PDF y la configuración de seguridad.
+**¿Cuáles son las limitaciones de JavaScript en archivos PDF con Aspose.PDF?**  
+Limitado por las capacidades del visor de PDF y la configuración de seguridad.
 
-4. **¿Cómo puedo solucionar problemas con JavaScript que no se ejecuta en PDF?**
-   - Asegúrese de que su script esté asignado correctamente y verifique la compatibilidad con su lector de PDF.
+**¿Cómo puedo solucionar problemas con JavaScript que no se ejecuta en PDF?**  
+Asegúrese de que su script esté asignado correctamente y verifique la compatibilidad con su lector de PDF.
 
-5. **¿Es posible probar mis scripts sin comprar una licencia?**
-   - Sí, utilice la prueba gratuita o la licencia temporal para fines de prueba.
+**¿Es posible probar mis scripts sin comprar una licencia?**  
+Sí, utilice la prueba gratuita o la licencia temporal para fines de prueba.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

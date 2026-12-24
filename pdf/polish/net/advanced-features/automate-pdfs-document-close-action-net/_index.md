@@ -113,16 +113,21 @@ Opanowałeś dodawanie akcji zamknięcia dokumentu przy użyciu Aspose.PDF dla .
 Kolejne kroki obejmują zapoznanie się z innymi interaktywnymi funkcjami oferowanymi przez Aspose.PDF lub integrację tej funkcjonalności z większymi systemami w celu zwiększenia możliwości aplikacji.
 
 ## Sekcja FAQ
-1. **Jak mogę mieć pewność, że zmiany w pliku PDF zostaną zapisane?**
-   - Zawsze dzwoń `Save` metodę po wprowadzeniu zmian, aby zastosować je na stałe.
-2. **Co się stanie, jeśli JavaScript nie zostanie wykonany po zamknięciu dokumentu?**
-   - Sprawdź, czy w przeglądarce włączono obsługę JavaScript i sprawdź składnię pod kątem błędów.
-3. **Czy tę funkcję można stosować z innymi bibliotekami Aspose?**
-   - Tak, dobrze integruje się z zestawem narzędzi Aspose do edycji plików PDF.
-4. **Czy można dodać inne akcje oprócz zamknięcia dokumentu?**
-   - Oczywiście! Odkryj `PdfAction` typu otwieranie linków lub uruchamianie nawigacji po stronach.
-5. **Jakie są najlepsze praktyki zarządzania plikami PDF w aplikacjach .NET?**
-   - Korzystaj z funkcji buforowania i zarządzania pamięcią dostępnych w Aspose.PDF oraz aktualizuj swoje biblioteki.
+
+**Jak mogę mieć pewność, że zmiany w pliku PDF zostaną zapisane?**  
+Zawsze dzwoń `Save` metodę po wprowadzeniu zmian, aby zastosować je na stałe.
+
+**Co się stanie, jeśli JavaScript nie zostanie wykonany po zamknięciu dokumentu?**  
+Sprawdź, czy w przeglądarce włączono obsługę JavaScript i sprawdź składnię pod kątem błędów.
+
+**Czy tę funkcję można stosować z innymi bibliotekami Aspose?**  
+Tak, dobrze integruje się z zestawem narzędzi Aspose do edycji plików PDF.
+
+**Czy można dodać inne akcje oprócz zamknięcia dokumentu?**  
+Oczywiście! Odkryj `PdfAction` typu otwieranie linków lub uruchamianie nawigacji po stronach.
+
+**Jakie są najlepsze praktyki zarządzania plikami PDF w aplikacjach .NET?**  
+Korzystaj z funkcji buforowania i zarządzania pamięcią dostępnych w Aspose.PDF oraz aktualizuj swoje biblioteki.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

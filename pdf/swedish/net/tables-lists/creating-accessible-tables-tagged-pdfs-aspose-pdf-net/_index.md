@@ -199,20 +199,20 @@ Du har nu lärt dig hur du skapar formaterade tabeller i taggade PDF-filer med A
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Det är ett omfattande bibliotek utformat för att manipulera PDF-dokument på olika sätt, inklusive att skapa, redigera och konvertera dem.
+**Vad är Aspose.PDF för .NET?**  
+Det är ett omfattande bibliotek utformat för att manipulera PDF-dokument på olika sätt, inklusive att skapa, redigera och konvertera dem.
 
-2. **Hur säkerställer jag att mina bord är tillgängliga?**
-   - Använd alternativ text för tabellrubriker och celler och bibehåll en logisk struktur i dokumentet.
+**Hur säkerställer jag att mina bord är tillgängliga?**  
+Använd alternativ text för tabellrubriker och celler och bibehåll en logisk struktur i dokumentet.
 
-3. **Kan Aspose.PDF hantera stora dokument effektivt?**
-   - Ja, med rätt minneshanteringstekniker i .NET kan du hantera stora dokument effektivt.
+**Kan Aspose.PDF hantera stora dokument effektivt?**  
+Ja, med rätt minneshanteringstekniker i .NET kan du hantera stora dokument effektivt.
 
-4. **Vad är PDF/UA-efterlevnad?**
-   - Det hänvisar till efterlevnad av PDF Universal Accessibility-standarderna, vilket säkerställer att dokument är tillgängliga för alla användare.
+**Vad är PDF/UA-efterlevnad?**  
+Det hänvisar till efterlevnad av PDF Universal Accessibility-standarderna, vilket säkerställer att dokument är tillgängliga för alla användare.
 
-5. **Finns det några begränsningar när man använder Aspose.PDF gratis?**
-   - Den kostnadsfria testversionen kan ha vissa begränsningar vad gäller dokumentstorlek och funktioner jämfört med den licensierade versionen.
+**Finns det några begränsningar när man använder Aspose.PDF gratis?**  
+Den kostnadsfria testversionen kan ha vissa begränsningar vad gäller dokumentstorlek och funktioner jämfört med den licensierade versionen.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://docs.aspose.com/pdf/net/)

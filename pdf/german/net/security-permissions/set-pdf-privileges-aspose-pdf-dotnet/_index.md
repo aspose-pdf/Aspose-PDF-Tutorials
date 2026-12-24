@@ -170,20 +170,20 @@ Sind Sie bereit, Ihre neuen Fähigkeiten in die Tat umzusetzen? Implementieren S
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck der Festlegung von PDF-Berechtigungen?**
-   Durch das Festlegen von PDF-Berechtigungen können Sie Benutzeraktionen steuern und die Integrität und Vertraulichkeit von Dokumenten schützen.
+**Was ist der Hauptzweck der Festlegung von PDF-Berechtigungen?**  
+Durch das Festlegen von PDF-Berechtigungen können Sie Benutzeraktionen steuern und die Integrität und Vertraulichkeit von Dokumenten schützen.
 
-2. **Kann ich mehrere Berechtigungen gleichzeitig festlegen?**
-   Ja, Sie können verschiedene Berechtigungen wie Drucken, Kopieren und Ändern gleichzeitig konfigurieren mit `DocumentPrivilege`.
+**Kann ich mehrere Berechtigungen gleichzeitig festlegen?**  
+Ja, Sie können verschiedene Berechtigungen wie Drucken, Kopieren und Ändern gleichzeitig konfigurieren mit `DocumentPrivilege`.
 
-3. **Wie gehe ich mit Fehlern in den Berechtigungseinstellungen um?**
-   Stellen Sie sicher, dass die richtige Reihenfolge der Methoden eingehalten wird: Binden Sie zuerst das PDF und legen Sie dann die Berechtigungen fest.
+**Wie gehe ich mit Fehlern in den Berechtigungseinstellungen um?**  
+Stellen Sie sicher, dass die richtige Reihenfolge der Methoden eingehalten wird: Binden Sie zuerst das PDF und legen Sie dann die Berechtigungen fest.
 
-4. **Ist Aspose.PDF für .NET für die Verarbeitung umfangreicher Dokumente geeignet?**
-   Ja, mit geeigneten Techniken zur Leistungsoptimierung wie Stapelverarbeitung und effizienter Speicherverwaltung.
+**Ist Aspose.PDF für .NET für die Verarbeitung umfangreicher Dokumente geeignet?**  
+Ja, mit geeigneten Techniken zur Leistungsoptimierung wie Stapelverarbeitung und effizienter Speicherverwaltung.
 
-5. **Wo finde ich erweiterte Funktionen in Aspose.PDF?**
-   Schauen Sie sich die [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/) für detaillierte Anleitungen zur Verschlüsselung, Formularverarbeitung und anderen erweiterten Funktionen.
+**Wo finde ich erweiterte Funktionen in Aspose.PDF?**  
+Schauen Sie sich die [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/) für detaillierte Anleitungen zur Verschlüsselung, Formularverarbeitung und anderen erweiterten Funktionen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

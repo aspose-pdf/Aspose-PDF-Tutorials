@@ -153,20 +153,20 @@ Aspose.PDF'nin yeteneklerini daha fazla keşfetmek için daha gelişmiş özelli
 
 ## SSS Bölümü
 
-1. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, özelliklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, özelliklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
 
-2. **Sayfaları toplu olarak yeniden düzenlemek mümkün müdür?**
-   - Kesinlikle! `MakeBooklet` yöntem birden fazla sayfa kümesini verimli bir şekilde işler.
+**Sayfaları toplu olarak yeniden düzenlemek mümkün müdür?**  
+Kesinlikle! `MakeBooklet` yöntem birden fazla sayfa kümesini verimli bir şekilde işler.
 
-3. **Aspose.PDF hangi dosya formatlarını destekler?**
-   - PDF dışında dönüştürme amaçlı DOCX ve XLSX gibi formatları da destekliyor.
+**Aspose.PDF hangi dosya formatlarını destekler?**  
+PDF dışında dönüştürme amaçlı DOCX ve XLSX gibi formatları da destekliyor.
 
-4. **Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
-   - Gerekirse daha küçük parçalar halinde işleyerek bellek kullanımını optimize edin.
+**Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
+Gerekirse daha küçük parçalar halinde işleyerek bellek kullanımını optimize edin.
 
-5. **Sayfaların görünümünü özelleştirebilir miyim?**
-   - Evet, Aspose.PDF'in kapsamlı API'sini kullanarak çeşitli biçimlendirme seçeneklerini uygulayabilirsiniz.
+**Sayfaların görünümünü özelleştirebilir miyim?**  
+Evet, Aspose.PDF'in kapsamlı API'sini kullanarak çeşitli biçimlendirme seçeneklerini uygulayabilirsiniz.
 
 ## Kaynaklar
 

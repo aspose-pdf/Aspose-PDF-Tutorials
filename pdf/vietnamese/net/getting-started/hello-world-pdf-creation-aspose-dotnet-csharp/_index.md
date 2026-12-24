@@ -156,20 +156,20 @@ Xin chúc mừng! Bạn vừa tạo tài liệu PDF đầu tiên với văn bả
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF là gì?**
-   - Một thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
+**Aspose.PDF là gì?**  
+Một thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.PDF vào dự án của tôi?**
-   - Sử dụng NuGet Package Manager, .NET CLI hoặc Package Manager Console như đã mô tả trước đó.
+**Làm thế nào để cài đặt Aspose.PDF vào dự án của tôi?**  
+Sử dụng NuGet Package Manager, .NET CLI hoặc Package Manager Console như đã mô tả trước đó.
 
-3. **Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng, nhưng cần có giấy phép hợp lệ để sử dụng cho mục đích thương mại.
+**Tôi có thể sử dụng Aspose.PDF mà không cần giấy phép không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng, nhưng cần có giấy phép hợp lệ để sử dụng cho mục đích thương mại.
 
-4. **Tôi có thể tìm thêm ví dụ nâng cao về cách sử dụng Aspose.PDF ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/pdf/net/) hoặc khám phá các diễn đàn cộng đồng để chia sẻ các đoạn mã và giải pháp.
+**Tôi có thể tìm thêm ví dụ nâng cao về cách sử dụng Aspose.PDF ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/pdf/net/) hoặc khám phá các diễn đàn cộng đồng để chia sẻ các đoạn mã và giải pháp.
 
-5. **Tôi có thể thực hiện những thao tác PDF nào với Aspose.PDF?**
-   - Ngoài việc tạo các tài liệu văn bản đơn giản, bạn có thể thao tác với các tệp PDF hiện có, thêm hình ảnh và đồ họa, quản lý trang và nhiều chức năng khác.
+**Tôi có thể thực hiện những thao tác PDF nào với Aspose.PDF?**  
+Ngoài việc tạo các tài liệu văn bản đơn giản, bạn có thể thao tác với các tệp PDF hiện có, thêm hình ảnh và đồ họa, quản lý trang và nhiều chức năng khác.
 
 ## Tài nguyên
 

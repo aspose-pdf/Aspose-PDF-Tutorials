@@ -135,20 +135,21 @@ Gratulacje z okazji wdrożenia konkatenacji PDF przy użyciu Aspose.PDF dla .NET
 Gotowy, aby wykorzystać te umiejętności w praktyce? Zacznij eksperymentować już dziś!
 
 ## Sekcja FAQ (H2)
-1. **Jak poradzić sobie z dużą liczbą plików PDF w celu ich scalania?**
-   - Przetwarzaj je w partiach lub optymalizuj uprawnienia dostępu do plików.
 
-2. **Czy Aspose.PDF może łączyć pliki inne niż PDF?**
-   - Nie, obsługuje konkretnie pliki PDF. Konwertuj inne formaty do PDF przed przetworzeniem.
+**Jak poradzić sobie z dużą liczbą plików PDF w celu ich scalania?**  
+Przetwarzaj je w partiach lub optymalizuj uprawnienia dostępu do plików.
 
-3. **Co zrobić, jeśli połączony plik jest za duży?**
-   - Rozważ skompresowanie danych wyjściowych lub podzielenie ich na mniejsze dokumenty.
+**Czy Aspose.PDF może łączyć pliki inne niż PDF?**  
+Nie, obsługuje konkretnie pliki PDF. Konwertuj inne formaty do PDF przed przetworzeniem.
 
-4. **Jak rozwiązywać problemy ze ścieżką pliku w środowisku .NET?**
-   - Sprawdź dokładnie ścieżki do katalogów i upewnij się, że są dostępne z odpowiednimi uprawnieniami.
+**Co zrobić, jeśli połączony plik jest za duży?**  
+Rozważ skompresowanie danych wyjściowych lub podzielenie ich na mniejsze dokumenty.
 
-5. **Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje różne wersje .NET Framework i Core.
+**Jak rozwiązywać problemy ze ścieżką pliku w środowisku .NET?**  
+Sprawdź dokładnie ścieżki do katalogów i upewnij się, że są dostępne z odpowiednimi uprawnieniami.
+
+**Czy Aspose.PDF jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje różne wersje .NET Framework i Core.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

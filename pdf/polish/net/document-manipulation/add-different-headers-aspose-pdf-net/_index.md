@@ -141,16 +141,21 @@ Teraz wiesz, jak dodawać różne nagłówki w plikach PDF za pomocą Aspose.PDF
 - Poznaj możliwości integracji z innymi systemami w celu automatycznego przetwarzania plików PDF.
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.PDF?**
-   - Aspose.PDF umożliwia programistom programistyczne tworzenie, modyfikowanie i manipulowanie dokumentami PDF.
-2. **Jak zainstalować Aspose.PDF?**
-   - Użyj Menedżera pakietów NuGet lub narzędzi wiersza poleceń, np. .NET CLI, jak opisano powyżej.
-3. **Czy mogę używać Aspose.PDF bezpłatnie?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
-4. **Jakie są główne korzyści ze stosowania stempli tekstowych w plikach PDF?**
-   - Umożliwiają one personalizację i spójny branding na różnych stronach lub w różnych sekcjach dokumentów.
-5. **Jak radzić sobie z błędami podczas przetwarzania plików PDF za pomocą Aspose.PDF?**
-   - Zastosuj techniki obsługi wyjątków, aby wychwycić i rozwiązać wszelkie problemy pojawiające się w trakcie wykonywania programu.
+
+**Do czego służy Aspose.PDF?**  
+Aspose.PDF umożliwia programistom programistyczne tworzenie, modyfikowanie i manipulowanie dokumentami PDF.
+
+**Jak zainstalować Aspose.PDF?**  
+Użyj Menedżera pakietów NuGet lub narzędzi wiersza poleceń, np. .NET CLI, jak opisano powyżej.
+
+**Czy mogę używać Aspose.PDF bezpłatnie?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
+
+**Jakie są główne korzyści ze stosowania stempli tekstowych w plikach PDF?**  
+Umożliwiają one personalizację i spójny branding na różnych stronach lub w różnych sekcjach dokumentów.
+
+**Jak radzić sobie z błędami podczas przetwarzania plików PDF za pomocą Aspose.PDF?**  
+Zastosuj techniki obsługi wyjątków, aby wychwycić i rozwiązać wszelkie problemy pojawiające się w trakcie wykonywania programu.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

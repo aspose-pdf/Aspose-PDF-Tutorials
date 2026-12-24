@@ -138,20 +138,20 @@ Sonraki adımlar arasında farklı konfigürasyonları denemek veya bu çözüm�
 
 ## SSS Bölümü
 
-1. **Birden fazla PDF'yi aynı anda dönüştürebilir miyim?**
-   - Evet, bir dosya listesi üzerinde yineleme yaparak ve her birine aynı dönüştürme mantığını uygulayarak.
-   
-2. **Görsellerim HTML'de düzgün yüklenmiyorsa ne yapmalıyım?**
-   - Dosya yollarını doğrulayın ve harici PNG dosyalarının HTML çıktı dizininizden erişilebilir olduğundan emin olun.
+**Birden fazla PDF'yi aynı anda dönüştürebilir miyim?**  
+Evet, bir dosya listesi üzerinde yineleme yaparak ve her birine aynı dönüştürme mantığını uygulayarak.
 
-3. **Dönüştürme sırasında metin biçimlendirmesini nasıl koruyabilirim?**
-   - Kullanmak `FixedLayout` metin biçimlendirmesinin orijinal PDF ile tutarlı olmasını sağlamak.
+**Görsellerim HTML'de düzgün yüklenmiyorsa ne yapmalıyım?**  
+Dosya yollarını doğrulayın ve harici PNG dosyalarının HTML çıktı dizininizden erişilebilir olduğundan emin olun.
 
-4. **Bu yöntem her türlü PDF için uygun mudur?**
-   - Çoğu belge için iyi çalışsa da, oldukça karmaşık düzenler ek ayarlamalar gerektirebilir.
+**Dönüştürme sırasında metin biçimlendirmesini nasıl koruyabilirim?**  
+Kullanmak `FixedLayout` metin biçimlendirmesinin orijinal PDF ile tutarlı olmasını sağlamak.
 
-5. **Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**
-   - Evet, ancak filigran ve deneme kısıtlamaları gibi sınırlamalarla karşılaşacaksınız.
+**Bu yöntem her türlü PDF için uygun mudur?**  
+Çoğu belge için iyi çalışsa da, oldukça karmaşık düzenler ek ayarlamalar gerektirebilir.
+
+**Lisans olmadan Aspose.PDF'yi kullanabilir miyim?**  
+Evet, ancak filigran ve deneme kısıtlamaları gibi sınırlamalarla karşılaşacaksınız.
 
 ## Kaynaklar
 

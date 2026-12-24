@@ -189,20 +189,20 @@ Sẵn sàng để thử nó? Tải xuống thư viện từ [Trang web của Asp
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho Java?**
-   - Sử dụng Maven hoặc Gradle như được hiển thị trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.PDF cho Java?**  
+Sử dụng Maven hoặc Gradle như được hiển thị trong phần thiết lập.
 
-2. **Tôi có thể sử dụng tính năng trong suốt với các hình dạng khác không?**
-   - Có, các phương pháp tương tự cũng áp dụng cho hình tròn, đường thẳng và nhiều thứ khác.
+**Tôi có thể sử dụng tính năng trong suốt với các hình dạng khác không?**  
+Có, các phương pháp tương tự cũng áp dụng cho hình tròn, đường thẳng và nhiều thứ khác.
 
-3. **Nếu tệp PDF của tôi không hiển thị đúng thì sao?**
-   - Kiểm tra giá trị màu và đảm bảo tất cả các đối tượng được thêm đúng cách.
+**Nếu tệp PDF của tôi không hiển thị đúng thì sao?**  
+Kiểm tra giá trị màu và đảm bảo tất cả các đối tượng được thêm đúng cách.
 
-4. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   - Hãy cân nhắc sử dụng luồng và tối ưu hóa việc quản lý tài nguyên.
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Hãy cân nhắc sử dụng luồng và tối ưu hóa việc quản lý tài nguyên.
 
-5. **Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) hoặc tham gia cùng họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
+**Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) hoặc tham gia cùng họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
 
 ## Tài nguyên
 

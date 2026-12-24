@@ -186,16 +186,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és szabhat t
 Miért ne próbálnád ki? Bővítsd PDF-fájljaidat még ma testreszabott táblázatokkal az Aspose.PDF for Java segítségével!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.PDF for Java fájlt?**
-   - Ez egy könyvtár, amelyet PDF fájlok létrehozására, módosítására és kezelésére használnak Java alkalmazásokban.
-2. **Hogyan adhatok hozzá több oszlopot a táblázatomhoz PDF-ben?**
-   - Definiálja a kívánt szélességeket karakterlánc-tömbként, és használja `setColumnWidths()` metódus a Table objektumodon.
-3. **Be tudom állítani egy táblázat szegélyének vastagságát az Aspose.PDF for Java fájlban?**
-   - Igen, a szegély vastagságát testreszabhatja a `BorderInfo` osztály a határok kijelölésekor.
-4. **Mi van, ha a dokumentumom sok táblázatot tartalmaz; a teljesítmény problémát jelenthet?**
-   - A teljesítmény optimalizálható olyan ajánlott gyakorlatok betartásával, mint a hatékony memóriakezelés és az adatfolyam-használat.
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.PDF for Java fájllal?**
-   - Használd a közösségi fórumot, vagy vedd fel a kapcsolatot az Aspose ügyfélszolgálatával a hivatalos csatornáikon keresztül.
+
+**Mire használják az Aspose.PDF for Java fájlt?**  
+Ez egy könyvtár, amelyet PDF fájlok létrehozására, módosítására és kezelésére használnak Java alkalmazásokban.
+
+**Hogyan adhatok hozzá több oszlopot a táblázatomhoz PDF-ben?**  
+Definiálja a kívánt szélességeket karakterlánc-tömbként, és használja `setColumnWidths()` metódus a Table objektumodon.
+
+**Be tudom állítani egy táblázat szegélyének vastagságát az Aspose.PDF for Java fájlban?**  
+Igen, a szegély vastagságát testreszabhatja a `BorderInfo` osztály a határok kijelölésekor.
+
+**Mi van, ha a dokumentumom sok táblázatot tartalmaz; a teljesítmény problémát jelenthet?**  
+A teljesítmény optimalizálható olyan ajánlott gyakorlatok betartásával, mint a hatékony memóriakezelés és az adatfolyam-használat.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.PDF for Java fájllal?**  
+Használd a közösségi fórumot, vagy vedd fel a kapcsolatot az Aspose ügyfélszolgálatával a hivatalos csatornáikon keresztül.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)

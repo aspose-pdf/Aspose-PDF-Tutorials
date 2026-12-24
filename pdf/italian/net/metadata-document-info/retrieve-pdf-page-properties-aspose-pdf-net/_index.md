@@ -179,16 +179,20 @@ Pronto a mettere in pratica ciò che hai imparato? Approfondisci esplorando [Doc
 
 ## Sezione FAQ
 
-1. **Aspose.PDF può gestire PDF crittografati?**
-   - Sì, ma per decifrarli prima sono necessari ulteriori passaggi.
-2. **Qual è la differenza tra le dimensioni dell'art box e del crop box?**
-   - Il riquadro artistico definisce i limiti di tutto il contenuto della pagina, compresi i margini, mentre il riquadro di ritaglio specifica l'area da visualizzare o stampare.
-3. **Come posso gestire file PDF di grandi dimensioni senza problemi di prestazioni?**
-   - Se necessario, utilizzare operazioni che utilizzano molta memoria ed elaborare le pagine in batch.
-4. **Aspose.PDF è compatibile con .NET Core?**
-   - Sì, è pienamente supportato negli ambienti .NET Core.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.PDF per .NET?**
-   - Visita il [Repository GitHub di Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) per progetti di esempio e frammenti di codice.
+**Aspose.PDF può gestire PDF crittografati?**  
+Sì, ma per decifrarli prima sono necessari ulteriori passaggi.
+
+**Qual è la differenza tra le dimensioni dell'art box e del crop box?**  
+Il riquadro artistico definisce i limiti di tutto il contenuto della pagina, compresi i margini, mentre il riquadro di ritaglio specifica l'area da visualizzare o stampare.
+
+**Come posso gestire file PDF di grandi dimensioni senza problemi di prestazioni?**  
+Se necessario, utilizzare operazioni che utilizzano molta memoria ed elaborare le pagine in batch.
+
+**Aspose.PDF è compatibile con .NET Core?**  
+Sì, è pienamente supportato negli ambienti .NET Core.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.PDF per .NET?**  
+Visita il [Repository GitHub di Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) per progetti di esempio e frammenti di codice.
 
 ## Risorse
 

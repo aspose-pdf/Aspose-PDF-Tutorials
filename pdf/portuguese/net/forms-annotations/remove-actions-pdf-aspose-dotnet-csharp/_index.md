@@ -153,16 +153,20 @@ Neste tutorial, exploramos como remover efetivamente ações de abertura de docu
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma ação de abrir documento em um PDF?**
-   - Uma ação de abrir documento é acionada automaticamente quando um arquivo PDF é aberto, como abrir outro documento ou navegar até um URL.
-2. **Posso remover outras ações além da ação de abrir documento com o Aspose.PDF?**
-   - Sim, o Aspose.PDF permite que você manipule vários tipos de ações em arquivos PDF.
-3. **Existe algum custo associado ao uso do Aspose.PDF para .NET?**
-   - Há um teste gratuito disponível. Para recursos estendidos, é necessário comprar ou obter uma licença temporária.
-4. **Como posso garantir a segurança dos meus arquivos PDF ao remover ações?**
-   - Atualize seu software regularmente e siga as melhores práticas no manuseio de documentos confidenciais para manter a integridade da segurança.
-5. **O que devo fazer se encontrar erros ao usar o Aspose.PDF para .NET?**
-   - Verifique o oficial [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10) ou consulte a documentação detalhada para obter dicas de solução de problemas.
+**O que é uma ação de abrir documento em um PDF?**  
+Uma ação de abrir documento é acionada automaticamente quando um arquivo PDF é aberto, como abrir outro documento ou navegar até um URL.
+
+**Posso remover outras ações além da ação de abrir documento com o Aspose.PDF?**  
+Sim, o Aspose.PDF permite que você manipule vários tipos de ações em arquivos PDF.
+
+**Existe algum custo associado ao uso do Aspose.PDF para .NET?**  
+Há um teste gratuito disponível. Para recursos estendidos, é necessário comprar ou obter uma licença temporária.
+
+**Como posso garantir a segurança dos meus arquivos PDF ao remover ações?**  
+Atualize seu software regularmente e siga as melhores práticas no manuseio de documentos confidenciais para manter a integridade da segurança.
+
+**O que devo fazer se encontrar erros ao usar o Aspose.PDF para .NET?**  
+Verifique o oficial [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10) ou consulte a documentação detalhada para obter dicas de solução de problemas.
 
 ## Recursos
 - **Documentação**: Para obter informações mais detalhadas, visite o [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/net/).

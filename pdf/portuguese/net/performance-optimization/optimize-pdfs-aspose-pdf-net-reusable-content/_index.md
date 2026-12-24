@@ -162,20 +162,20 @@ Pronto para o próximo desafio? Experimente otimizar um PDF hoje mesmo e veja a 
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF para .NET?**
-   - Use o Gerenciador de Pacotes NuGet, .NET CLI ou baixe diretamente do [Site Aspose](https://releases.aspose.com/pdf/net/).
+**Como instalo o Aspose.PDF para .NET?**  
+Use o Gerenciador de Pacotes NuGet, .NET CLI ou baixe diretamente do [Site Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **O que é um recurso de conteúdo de página reutilizável?**
-   - Ele permite que os PDFs armazenem elementos repetidos em páginas em um único local, reduzindo o tamanho do arquivo.
+**O que é um recurso de conteúdo de página reutilizável?**  
+Ele permite que os PDFs armazenem elementos repetidos em páginas em um único local, reduzindo o tamanho do arquivo.
 
-3. **Posso usar o Aspose.PDF para .NET sem comprar uma licença?**
-   - Sim, você pode começar com uma avaliação gratuita ou uma licença temporária para ter acesso temporário a todos os recursos.
+**Posso usar o Aspose.PDF para .NET sem comprar uma licença?**  
+Sim, você pode começar com uma avaliação gratuita ou uma licença temporária para ter acesso temporário a todos os recursos.
 
-4. **Quais são os benefícios de otimizar arquivos PDF?**
-   - Requisitos de armazenamento reduzidos, tempos de carregamento mais rápidos e recursos de compartilhamento aprimorados.
+**Quais são os benefícios de otimizar arquivos PDF?**  
+Requisitos de armazenamento reduzidos, tempos de carregamento mais rápidos e recursos de compartilhamento aprimorados.
 
-5. **Como aplico uma licença no Aspose.PDF?**
-   - Usar `SetLicense` método com o caminho do arquivo de licença para desbloquear todos os recursos.
+**Como aplico uma licença no Aspose.PDF?**  
+Usar `SetLicense` método com o caminho do arquivo de licença para desbloquear todos os recursos.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)

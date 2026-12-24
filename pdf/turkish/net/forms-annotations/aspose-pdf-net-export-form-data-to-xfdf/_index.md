@@ -142,16 +142,21 @@ Aspose.PDF for .NET kullanarak PDF form verilerini XFDF'ye aktarma konusunda ust
 - Aspose.PDF'in sunduğu belge düzenleme veya dönüştürme gibi ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayın ve gerekirse geçici lisans talebinde bulunun.
-2. **Doldurulamayan PDF'leri nasıl işlerim?**
-   - Doldurulamayan PDF'ler form alanları olmadığı için XFDF'ye aktarılamaz. Aktarma işlemini denemeden önce PDF'nizin doldurulabilir olduğundan emin olun.
-3. **Aspose.PDF hangi dosya formatlarına dönüştürülebilir?**
-   - PDF'nin ötesinde Aspose.PDF, Word ve Excel dahil olmak üzere çeşitli belge formatlarını destekler.
-4. **Verilerin dışa aktarılması orijinal PDF'yi etkiler mi?**
-   - Hayır, dışa aktarma orijinal PDF'i değiştirmez; kaynak dosyayı değiştirmeden bilgileri çıkarır.
-5. **Çıktı XFDF'im boşsa ne olur?**
-   - Girdiğiniz PDF'in girilen verilerle form alanları içerdiğinden emin olun. Boş veya doldurulamayan formlar boş bir XFDF ile sonuçlanır.
+
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayın ve gerekirse geçici lisans talebinde bulunun.
+
+**Doldurulamayan PDF'leri nasıl işlerim?**  
+Doldurulamayan PDF'ler form alanları olmadığı için XFDF'ye aktarılamaz. Aktarma işlemini denemeden önce PDF'nizin doldurulabilir olduğundan emin olun.
+
+**Aspose.PDF hangi dosya formatlarına dönüştürülebilir?**  
+PDF'nin ötesinde Aspose.PDF, Word ve Excel dahil olmak üzere çeşitli belge formatlarını destekler.
+
+**Verilerin dışa aktarılması orijinal PDF'yi etkiler mi?**  
+Hayır, dışa aktarma orijinal PDF'i değiştirmez; kaynak dosyayı değiştirmeden bilgileri çıkarır.
+
+**Çıktı XFDF'im boşsa ne olur?**  
+Girdiğiniz PDF'in girilen verilerle form alanları içerdiğinden emin olun. Boş veya doldurulamayan formlar boş bir XFDF ile sonuçlanır.
 
 ## Kaynaklar
 Daha fazla okuma ve kaynak için şunları keşfedin:

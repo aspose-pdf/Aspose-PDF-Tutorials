@@ -148,16 +148,21 @@ Wir haben untersucht, wie sich mehrere PDF-Dokumente mithilfe der N-Up-Funktiona
 Bereit zum Ausprobieren? Entdecken Sie unsere Ressourcen und beginnen Sie noch heute mit der Implementierung dieser Lösungen!
 
 ## FAQ-Bereich
-1. **Was ist die N-Up-Funktionalität in Aspose.PDF?**
-   Mit N-Up können Sie mehrere Seiten aus verschiedenen PDF-Dateien in einem einzigen Dokument zusammenfassen und sie zur effizienten Platznutzung in Rasterformaten anordnen.
-2. **Kann ich Aspose.PDF verwenden, ohne sofort eine Lizenz zu erwerben?**
-   Ja, beginnen Sie mit der kostenlosen Testversion, um die Funktionen zu erkunden und vor dem Kauf über Ihre Anforderungen zu entscheiden.
-3. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   Verwenden Sie FileStreams, um Daten in Blöcken zu verwalten und so die Speichernutzung während der Verarbeitung zu minimieren.
-4. **Welche allgemeinen Probleme können beim Zusammenführen von PDFs auftreten?**
-   Stellen Sie sicher, dass die Dateipfade korrekt sind, Streams nach der Verwendung ordnungsgemäß geschlossen werden und überprüfen Sie die Kompatibilität mit den PDF-Formaten, mit denen Sie arbeiten.
-5. **Ist Aspose.PDF mit allen .NET-Plattformen kompatibel?**
-   Ja, es unterstützt verschiedene Versionen von .NET Framework und .NET Core und ist daher in verschiedenen Entwicklungsumgebungen vielseitig einsetzbar.
+
+**Was ist die N-Up-Funktionalität in Aspose.PDF?**  
+Mit N-Up können Sie mehrere Seiten aus verschiedenen PDF-Dateien in einem einzigen Dokument zusammenfassen und sie zur effizienten Platznutzung in Rasterformaten anordnen.
+
+**Kann ich Aspose.PDF verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, beginnen Sie mit der kostenlosen Testversion, um die Funktionen zu erkunden und vor dem Kauf über Ihre Anforderungen zu entscheiden.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verwenden Sie FileStreams, um Daten in Blöcken zu verwalten und so die Speichernutzung während der Verarbeitung zu minimieren.
+
+**Welche allgemeinen Probleme können beim Zusammenführen von PDFs auftreten?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, Streams nach der Verwendung ordnungsgemäß geschlossen werden und überprüfen Sie die Kompatibilität mit den PDF-Formaten, mit denen Sie arbeiten.
+
+**Ist Aspose.PDF mit allen .NET-Plattformen kompatibel?**  
+Ja, es unterstützt verschiedene Versionen von .NET Framework und .NET Core und ist daher in verschiedenen Entwicklungsumgebungen vielseitig einsetzbar.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

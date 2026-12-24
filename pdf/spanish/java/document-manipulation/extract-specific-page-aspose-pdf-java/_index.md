@@ -149,16 +149,20 @@ Para explorar más a fondo, considere profundizar en las funciones más avanzada
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los archivos PDF cifrados?**
-   - Usar `Document`'s `setPassword(String password)` método antes de cargar el documento.
-2. **¿Puedo extraer páginas no contiguas?**
-   - Sí, crea un nuevo documento y agrega las páginas seleccionadas una por una.
-3. **¿Es posible guardar páginas extraídas en diferentes formatos?**
-   - Aspose.PDF permite guardar documentos en varios formatos como XPS o imágenes.
-4. **¿Qué debo hacer si encuentro problemas de rendimiento?**
-   - Optimice su código para manejar solo las páginas necesarias y administrar la memoria de manera efectiva.
-5. **¿Se puede integrar esta función en una aplicación web?**
-   - ¡Por supuesto! Puedes implementar Aspose.PDF como parte de los servicios backend en aplicaciones web basadas en Java.
+**¿Cómo manejo los archivos PDF cifrados?**  
+Usar `Document`'s `setPassword(String password)` método antes de cargar el documento.
+
+**¿Puedo extraer páginas no contiguas?**  
+Sí, crea un nuevo documento y agrega las páginas seleccionadas una por una.
+
+**¿Es posible guardar páginas extraídas en diferentes formatos?**  
+Aspose.PDF permite guardar documentos en varios formatos como XPS o imágenes.
+
+**¿Qué debo hacer si encuentro problemas de rendimiento?**  
+Optimice su código para manejar solo las páginas necesarias y administrar la memoria de manera efectiva.
+
+**¿Se puede integrar esta función en una aplicación web?**  
+¡Por supuesto! Puedes implementar Aspose.PDF como parte de los servicios backend en aplicaciones web basadas en Java.
 
 ## Recursos
 

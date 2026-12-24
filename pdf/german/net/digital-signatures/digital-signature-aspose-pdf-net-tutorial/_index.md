@@ -141,16 +141,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie PDFs mit Aspose.PDF für .NET dig
 
 ## FAQ-Bereich
 
-1. **Was ist PKCS#1?**
-   - Ein kryptografischer Standard zur sicheren Signaturerstellung.
-2. **Wie erhalte ich eine kostenlose Testversion von Aspose.PDF?**
-   - Besuchen Sie die [Kostenlose Testversion](https://releases.aspose.com/pdf/net/) Seite auf ihrer Website.
-3. **Kann ich mehrere Seiten auf einmal unterschreiben?**
-   - Ja, Sie können für jede Seite unterschiedliche Signaturdetails angeben.
-4. **Was ist, wenn meine digitale Signatur nicht richtig angezeigt wird?**
-   - Überprüfen Sie Ihre Rechteckeinstellungen und Bildpfade.
-5. **Wie sicher ist der Signaturprozess von Aspose.PDF?**
-   - Es verwendet branchenübliche Verschlüsselungsmethoden, die eine robuste Sicherheit gewährleisten.
+**Was ist PKCS#1?**  
+Ein kryptografischer Standard zur sicheren Signaturerstellung.
+
+**Wie erhalte ich eine kostenlose Testversion von Aspose.PDF?**  
+Besuchen Sie die [Kostenlose Testversion](https://releases.aspose.com/pdf/net/) Seite auf ihrer Website.
+
+**Kann ich mehrere Seiten auf einmal unterschreiben?**  
+Ja, Sie können für jede Seite unterschiedliche Signaturdetails angeben.
+
+**Was ist, wenn meine digitale Signatur nicht richtig angezeigt wird?**  
+Überprüfen Sie Ihre Rechteckeinstellungen und Bildpfade.
+
+**Wie sicher ist der Signaturprozess von Aspose.PDF?**  
+Es verwendet branchenübliche Verschlüsselungsmethoden, die eine robuste Sicherheit gewährleisten.
 
 ## Ressourcen
 

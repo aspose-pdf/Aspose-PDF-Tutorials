@@ -175,20 +175,20 @@ Pronto para colocar seu novo conhecimento em prática? Explore a documentação 
 
 ## Seção de perguntas frequentes
 
-1. **O que são metadados XMP e por que eles são importantes?**
-   - A XMP (eXtensible Metadata Platform) fornece metadados padronizados para documentos digitais. É crucial para gerenciar propriedades de documentos, como autoria e datas de criação.
+**O que são metadados XMP e por que eles são importantes?**  
+A XMP (eXtensible Metadata Platform) fornece metadados padronizados para documentos digitais. É crucial para gerenciar propriedades de documentos, como autoria e datas de criação.
 
-2. **Posso modificar metadados XMP existentes usando Aspose.PDF?**
-   - Sim, o Aspose.PDF permite não apenas a extração, mas também a modificação de metadados XMP em arquivos PDF.
+**Posso modificar metadados XMP existentes usando Aspose.PDF?**  
+Sim, o Aspose.PDF permite não apenas a extração, mas também a modificação de metadados XMP em arquivos PDF.
 
-3. **Existe algum limite para o tamanho ou tipo de arquivos PDF que posso processar com o Aspose.PDF?**
-   - Embora o Aspose.PDF suporte uma ampla variedade de PDFs, o desempenho pode variar dependendo da complexidade do arquivo e dos recursos do sistema.
+**Existe algum limite para o tamanho ou tipo de arquivos PDF que posso processar com o Aspose.PDF?**  
+Embora o Aspose.PDF suporte uma ampla variedade de PDFs, o desempenho pode variar dependendo da complexidade do arquivo e dos recursos do sistema.
 
-4. **Como posso solucionar problemas quando a extração de metadados falha?**
-   - Certifique-se de que seu PDF contém dados XMP. Verifique se a biblioteca está instalada corretamente e se os caminhos dos arquivos estão corretos.
+**Como posso solucionar problemas quando a extração de metadados falha?**  
+Certifique-se de que seu PDF contém dados XMP. Verifique se a biblioteca está instalada corretamente e se os caminhos dos arquivos estão corretos.
 
-5. **O Aspose.PDF pode manipular arquivos PDF criptografados para extração de metadados?**
-   - Sim, desde que você tenha as chaves de descriptografia ou senhas necessárias.
+**O Aspose.PDF pode manipular arquivos PDF criptografados para extração de metadados?**  
+Sim, desde que você tenha as chaves de descriptografia ou senhas necessárias.
 
 ## Recursos
 

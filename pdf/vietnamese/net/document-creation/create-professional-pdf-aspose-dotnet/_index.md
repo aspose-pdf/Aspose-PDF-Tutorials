@@ -179,20 +179,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 - Hãy cân nhắc tích hợp Aspose.PDF vào các quy trình làm việc hoặc ứng dụng lớn hơn để xử lý tài liệu tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập giấy phép dùng thử cho Aspose.PDF?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời, cho phép truy cập đầy đủ vào tất cả các tính năng trong thời gian dùng thử của bạn.
 
-2. **Tôi có thể thay đổi kích thước trang một cách linh hoạt trong ứng dụng của mình không?**
-   - Có, bạn có thể thiết lập các kích thước khác nhau cho mỗi trang bằng cách sử dụng `PageInfo.Width` Và `PageInfo.Height`.
+**Làm thế nào để thiết lập giấy phép dùng thử cho Aspose.PDF?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời, cho phép truy cập đầy đủ vào tất cả các tính năng trong thời gian dùng thử của bạn.
 
-3. **Một số vấn đề thường gặp khi thiết lập biên độ là gì?**
-   - Đảm bảo giá trị lề không vượt quá một nửa chiều rộng hoặc chiều cao của trang để tránh tình trạng cắt nội dung.
+**Tôi có thể thay đổi kích thước trang một cách linh hoạt trong ứng dụng của mình không?**  
+Có, bạn có thể thiết lập các kích thước khác nhau cho mỗi trang bằng cách sử dụng `PageInfo.Width` Và `PageInfo.Height`.
 
-4. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng luồng để đọc và ghi, đồng thời xóa các đối tượng ngay sau khi sử dụng để giải phóng bộ nhớ.
+**Một số vấn đề thường gặp khi thiết lập biên độ là gì?**  
+Đảm bảo giá trị lề không vượt quá một nửa chiều rộng hoặc chiều cao của trang để tránh tình trạng cắt nội dung.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**
-   - Các [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) cung cấp nhiều mẫu mã và hướng dẫn.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng luồng để đọc và ghi, đồng thời xóa các đối tượng ngay sau khi sử dụng để giải phóng bộ nhớ.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**  
+Các [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) cung cấp nhiều mẫu mã và hướng dẫn.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

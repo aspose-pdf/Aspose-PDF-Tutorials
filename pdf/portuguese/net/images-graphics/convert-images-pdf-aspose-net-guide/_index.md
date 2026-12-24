@@ -144,20 +144,21 @@ Neste tutorial, explicamos os passos necessários para converter imagens em um d
 - Explore funcionalidades adicionais do Aspose.PDF, como extração de texto e mesclagem de documentos.
 
 ## Seção de perguntas frequentes
-1. **Como faço para converter várias imagens em um PDF?**
-   - Repita cada arquivo de imagem, adicione-os como páginas separadas ao objeto de documento e salve-os quando todos forem adicionados.
 
-2. **Posso usar esta biblioteca para imagens de alta resolução?**
-   - Sim, o Aspose.PDF manipula eficientemente imagens grandes e de alta resolução sem perda de qualidade.
+**Como faço para converter várias imagens em um PDF?**  
+Repita cada arquivo de imagem, adicione-os como páginas separadas ao objeto de documento e salve-os quando todos forem adicionados.
 
-3. **Existe um limite para o número de imagens por PDF?**
-   - Não há um limite rígido, mas tenha cuidado com o uso de memória ao lidar com um número muito grande de imagens.
+**Posso usar esta biblioteca para imagens de alta resolução?**  
+Sim, o Aspose.PDF manipula eficientemente imagens grandes e de alta resolução sem perda de qualidade.
 
-4. **Como lidar com diferentes formatos de imagem?**
-   - O Aspose.PDF suporta vários formatos de imagem como JPEG, PNG e BMP diretamente, sem necessidade de conversão.
+**Existe um limite para o número de imagens por PDF?**  
+Não há um limite rígido, mas tenha cuidado com o uso de memória ao lidar com um número muito grande de imagens.
 
-5. **O que devo fazer se o PDF convertido for muito grande?**
-   - Considere otimizar o tamanho das imagens antes da conversão ou compactar o PDF depois de salvá-lo.
+**Como lidar com diferentes formatos de imagem?**  
+O Aspose.PDF suporta vários formatos de imagem como JPEG, PNG e BMP diretamente, sem necessidade de conversão.
+
+**O que devo fazer se o PDF convertido for muito grande?**  
+Considere otimizar o tamanho das imagens antes da conversão ou compactar o PDF depois de salvá-lo.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

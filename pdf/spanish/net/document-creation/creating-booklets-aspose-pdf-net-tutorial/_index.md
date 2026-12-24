@@ -140,20 +140,20 @@ En este tutorial, aprendió a transformar archivos PDF en folletos con Aspose.PD
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de Aspose.PDF para .NET?**
-   - Se utiliza para crear, editar y convertir archivos PDF en aplicaciones .NET.
+**¿Cuál es el uso principal de Aspose.PDF para .NET?**  
+Se utiliza para crear, editar y convertir archivos PDF en aplicaciones .NET.
 
-2. **¿Puedo crear folletos con tamaños de página personalizados?**
-   - Sí, puedes especificar cualquiera `PageSize` valor de enumeración al llamar `MakeBooklet`.
+**¿Puedo crear folletos con tamaños de página personalizados?**  
+Sí, puedes especificar cualquiera `PageSize` valor de enumeración al llamar `MakeBooklet`.
 
-3. **¿Cómo manejo los problemas de licencia con Aspose.PDF?**
-   - Comience con una prueba gratuita o solicite una licencia temporal para fines de evaluación.
+**¿Cómo manejo los problemas de licencia con Aspose.PDF?**  
+Comience con una prueba gratuita o solicite una licencia temporal para fines de evaluación.
 
-4. **¿Cuáles son algunos errores comunes en la creación de folletos?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y permisos insuficientes, que pueden resolverse verificando su configuración.
+**¿Cuáles son algunos errores comunes en la creación de folletos?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y permisos insuficientes, que pueden resolverse verificando su configuración.
 
-5. **¿Puedo integrar Aspose.PDF en aplicaciones .NET existentes?**
-   - ¡Por supuesto! Está diseñado para integrarse fácilmente con varios proyectos .NET.
+**¿Puedo integrar Aspose.PDF en aplicaciones .NET existentes?**  
+¡Por supuesto! Está diseñado para integrarse fácilmente con varios proyectos .NET.
 
 ## Recursos
 

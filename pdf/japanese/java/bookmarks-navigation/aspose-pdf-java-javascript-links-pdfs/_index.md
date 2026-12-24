@@ -192,20 +192,20 @@ JavaScript リンクは静的な PDF をインタラクティブなドキュメ�
 
 ## FAQ セクション
 
-1. **What is Aspose.PDF for Java?**  
-   - Aspose.PDF for Java は、Java コードを使用して PDF ドキュメントの作成、変更、インタラクションを可能にする包括的なライブラリです。
+**What is Aspose.PDF for Java?**  
+Aspose.PDF for Java は、Java コードを使用して PDF ドキュメントの作成、変更、インタラクションを可能にする包括的なライブラリです。
 
-2. **Can I use Aspose.PDF without purchasing a license?**  
-   - はい、無料トライアルは評価モードで動作しますが、透かしが追加され、一部機能に制限があります。
+**Can I use Aspose.PDF without purchasing a license?**  
+はい、無料トライアルは評価モードで動作しますが、透かしが追加され、一部機能に制限があります。
 
-3. **How do I add multiple JavaScript actions to a single PDF page?**  
-   - 各領域ごとに別々の `Rectangle` オブジェクトを作成し、各矩形に対して `createJavaScriptLink` を呼び出します。
+**How do I add multiple JavaScript actions to a single PDF page?**  
+各領域ごとに別々の `Rectangle` オブジェクトを作成し、各矩形に対して `createJavaScriptLink` を呼び出します。
 
-4. **What are common issues when using Aspose.PDF?**  
-   - 大きな PDF はメモリを消費しやすいです。`optimizeResources()` を使用し、JavaScript を短く保つことでファイルサイズの肥大化を防ぎます。
+**What are common issues when using Aspose.PDF?**  
+大きな PDF はメモリを消費しやすいです。`optimizeResources()` を使用し、JavaScript を短く保つことでファイルサイズの肥大化を防ぎます。
 
-5. **Where can I find more advanced Aspose.PDF examples?**  
-   - 公式ドキュメントとコードサンプルには、フォーム処理、デジタル署名、PDF/A 変換に関する詳細な情報が掲載されています。
+**Where can I find more advanced Aspose.PDF examples?**  
+公式ドキュメントとコードサンプルには、フォーム処理、デジタル署名、PDF/A 変換に関する詳細な情報が掲載されています。
 
 ## リソース
 

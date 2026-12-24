@@ -150,16 +150,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man manipulerar X
 **Nästa steg**Försök att implementera dessa tekniker i dina projekt och utforska mer avancerade funktioner genom Asposes dokumentation.
 
 ## FAQ-sektion
-1. **Vad är XMP-metadata?**
-   - eXtensible Metadata Platform (XMP) möjliggör inbäddning av standardiserad information i filer som PDF-filer för bättre hantering.
-2. **Kan jag använda Aspose.PDF med .NET Core?**
-   - Ja, Aspose.PDF stöder både .NET Framework- och .NET Core-applikationer.
-3. **Hur hanterar jag fel när jag ändrar metadata?**
-   - Implementera try-catch-block för att hantera undantag under filoperationer.
-4. **Finns det en gräns för anpassade namnrymder i XMP?**
-   - Även om det inte finns några strikta begränsningar, se till att namnrymds-URI:er är unika och meningsfulla för dina applikationsbehov.
-5. **Vilka fördelar erbjuder hantering av PDF-metadata?**
-   - Förbättrad dokumenthantering, utökade integrationsmöjligheter och effektiviserade arbetsflöden inom företagsmiljöer.
+
+**Vad är XMP-metadata?**  
+eXtensible Metadata Platform (XMP) möjliggör inbäddning av standardiserad information i filer som PDF-filer för bättre hantering.
+
+**Kan jag använda Aspose.PDF med .NET Core?**  
+Ja, Aspose.PDF stöder både .NET Framework- och .NET Core-applikationer.
+
+**Hur hanterar jag fel när jag ändrar metadata?**  
+Implementera try-catch-block för att hantera undantag under filoperationer.
+
+**Finns det en gräns för anpassade namnrymder i XMP?**  
+Även om det inte finns några strikta begränsningar, se till att namnrymds-URI:er är unika och meningsfulla för dina applikationsbehov.
+
+**Vilka fördelar erbjuder hantering av PDF-metadata?**  
+Förbättrad dokumenthantering, utökade integrationsmöjligheter och effektiviserade arbetsflöden inom företagsmiljöer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

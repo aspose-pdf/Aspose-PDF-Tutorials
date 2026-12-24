@@ -161,20 +161,20 @@ Készen áll a kipróbálásra? Vezesse be ezt a megoldást még ma, és egyszer
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a többszálú kinyerést az Aspose.PDF segítségével?**
-   - Biztosítsa a szálak biztonságát példányalapú műveletek használatával minden PDF-fájlhoz.
+**Hogyan kezelhetem a többszálú kinyerést az Aspose.PDF segítségével?**  
+Biztosítsa a szálak biztonságát példányalapú műveletek használatával minden PDF-fájlhoz.
 
-2. **Az Aspose.PDF tud szöveget kinyerni jelszóval védett PDF fájlokból?**
-   - Igen, először visszafejtheti a dokumentumot, vagy megadhat jelszót a kötés során.
+**Az Aspose.PDF tud szöveget kinyerni jelszóval védett PDF fájlokból?**  
+Igen, először visszafejtheti a dokumentumot, vagy megadhat jelszót a kötés során.
 
-3. **Mi a legjobb módja a nagy PDF fájlok kezelésének az Aspose.PDF segítségével?**
-   - Használjon streamelési és memóriahatékony módszereket a feldolgozáshoz.
+**Mi a legjobb módja a nagy PDF fájlok kezelésének az Aspose.PDF segítségével?**  
+Használjon streamelési és memóriahatékony módszereket a feldolgozáshoz.
 
-4. **Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel, például adatbázisokkal?**
-   - Használja az adatkinyerési funkciókat az adatbázismezők közvetlen PDF-fájlokból történő kitöltéséhez.
+**Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel, például adatbázisokkal?**  
+Használja az adatkinyerési funkciókat az adatbázismezők közvetlen PDF-fájlokból történő kitöltéséhez.
 
-5. **Van-e korlátozás arra vonatkozóan, hogy hány oldalról tudok szöveget kinyerni?**
-   - Bár nincs konkrét korlát, vegye figyelembe a teljesítményre gyakorolt hatásokat nagyon nagy dokumentumok esetén.
+**Van-e korlátozás arra vonatkozóan, hogy hány oldalról tudok szöveget kinyerni?**  
+Bár nincs konkrét korlát, vegye figyelembe a teljesítményre gyakorolt hatásokat nagyon nagy dokumentumok esetén.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)

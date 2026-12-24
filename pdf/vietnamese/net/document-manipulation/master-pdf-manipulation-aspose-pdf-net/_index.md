@@ -151,13 +151,18 @@ Khám phá các tính năng nâng cao như hợp nhất PDF hoặc thêm chú th
 Áp dụng các kỹ thuật này vào một dự án thực tế bằng cách tải xuống Aspose.PDF cho .NET ngay hôm nay và trải nghiệm hiệu quả nâng cao trong việc xử lý tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện để tạo, xử lý và chuyển đổi các tệp PDF trong các ứng dụng .NET.
-2. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-   - Sử dụng các phương pháp hiệu quả về bộ nhớ như `Dispose()` để giải phóng tài nguyên sau khi xử lý.
-3. **Có thể sử dụng regex cho các mẫu văn bản phức tạp trong tệp PDF không?**
-   - Có, Aspose.PDF hỗ trợ thay thế văn bản dựa trên regex cho các cấu trúc văn bản phức tạp.
-4. **Có những tùy chọn cấp phép nào cho Aspose.PDF?**
-   - Bắt đầu bằng bản dùng thử miễn phí và sau đó lựa chọn giấy phép tạm thời hoặc vĩnh viễn dựa trên nhu cầu của bạn.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.PDF](https://docs.aspose.com/pdf/net/) để có hướng dẫn và bài hướng dẫn toàn diện.
+
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện để tạo, xử lý và chuyển đổi các tệp PDF trong các ứng dụng .NET.
+
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Sử dụng các phương pháp hiệu quả về bộ nhớ như `Dispose()` để giải phóng tài nguyên sau khi xử lý.
+
+**Có thể sử dụng regex cho các mẫu văn bản phức tạp trong tệp PDF không?**  
+Có, Aspose.PDF hỗ trợ thay thế văn bản dựa trên regex cho các cấu trúc văn bản phức tạp.
+
+**Có những tùy chọn cấp phép nào cho Aspose.PDF?**  
+Bắt đầu bằng bản dùng thử miễn phí và sau đó lựa chọn giấy phép tạm thời hoặc vĩnh viễn dựa trên nhu cầu của bạn.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.PDF ở đâu?**  
+Ghé thăm [Tài liệu Aspose.PDF](https://docs.aspose.com/pdf/net/) để có hướng dẫn và bài hướng dẫn toàn diện.

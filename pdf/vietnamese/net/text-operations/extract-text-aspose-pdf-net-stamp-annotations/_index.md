@@ -126,16 +126,21 @@ Bây giờ bạn đã học cách trích xuất văn bản từ chú thích tem 
 Khám phá thêm nhiều tính năng của Aspose.PDF, chẳng hạn như thêm hình mờ hoặc điền biểu mẫu, để nâng cao khả năng thao tác PDF của bạn. Sẵn sàng đưa điều này vào thực tế? Hãy thử triển khai giải pháp trong một tình huống thực tế ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể trích xuất văn bản từ bất kỳ loại chú thích nào bằng Aspose.PDF không?**
-   - Có, bạn có thể trích xuất văn bản từ nhiều loại chú thích khác nhau bằng cách truy cập vào các thuộc tính và giao diện cụ thể của chúng.
-2. **Một số vấn đề thường gặp khi trích xuất văn bản là gì?**
-   - Các vấn đề phổ biến bao gồm lập chỉ mục chú thích không chính xác hoặc khởi tạo không đúng cách `TextAbsorber`.
-3. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ, chẳng hạn như loại bỏ các đối tượng ngay lập tức và xử lý tài liệu theo từng phần.
-4. **Aspose.PDF có phù hợp với các ứng dụng doanh nghiệp không?**
-   - Chắc chắn rồi! Nó được thiết kế để hỗ trợ các giải pháp quản lý tài liệu mạnh mẽ và có khả năng mở rộng.
-5. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể dùng thử miễn phí, nhưng hãy cân nhắc mua bản quyền để sử dụng đầy đủ chức năng mà không bị giới hạn.
+
+**Tôi có thể trích xuất văn bản từ bất kỳ loại chú thích nào bằng Aspose.PDF không?**  
+Có, bạn có thể trích xuất văn bản từ nhiều loại chú thích khác nhau bằng cách truy cập vào các thuộc tính và giao diện cụ thể của chúng.
+
+**Một số vấn đề thường gặp khi trích xuất văn bản là gì?**  
+Các vấn đề phổ biến bao gồm lập chỉ mục chú thích không chính xác hoặc khởi tạo không đúng cách `TextAbsorber`.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ, chẳng hạn như loại bỏ các đối tượng ngay lập tức và xử lý tài liệu theo từng phần.
+
+**Aspose.PDF có phù hợp với các ứng dụng doanh nghiệp không?**  
+Chắc chắn rồi! Nó được thiết kế để hỗ trợ các giải pháp quản lý tài liệu mạnh mẽ và có khả năng mở rộng.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí, nhưng hãy cân nhắc mua bản quyền để sử dụng đầy đủ chức năng mà không bị giới hạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

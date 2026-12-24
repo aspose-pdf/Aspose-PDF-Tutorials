@@ -132,16 +132,20 @@ Siap menghadapi tantangan yang lebih besar? Terapkan solusi ini dan lihat bagaim
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengonversi berkas PDF besar tanpa masalah kinerja?**
-   - Ya, dengan mengoptimalkan penggunaan memori dan mengikuti praktik terbaik untuk menangani dokumen besar di .NET.
-2. **Bagaimana jika jalur direktori keluaran saya salah?**
-   - Pastikan jalur tersebut ada dan memiliki izin menulis untuk menghindari kesalahan konversi.
-3. **Apakah diperlukan lisensi untuk mengonversi PDF dengan Aspose.PDF?**
-   - Meskipun opsional untuk fitur-fitur dasar, memperoleh lisensi akan membuka fungsionalitas penuh tanpa batasan.
-4. **Bagaimana saya dapat memecahkan masalah jika berkas TeX saya tidak diformat dengan benar?**
-   - Periksa Anda `TeXSaveOptions` konfigurasi dan memastikan semua jalur sudah benar.
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan komunitas atau hubungi Dukungan Aspose secara langsung.
+**Bisakah saya mengonversi berkas PDF besar tanpa masalah kinerja?**  
+Ya, dengan mengoptimalkan penggunaan memori dan mengikuti praktik terbaik untuk menangani dokumen besar di .NET.
+
+**Bagaimana jika jalur direktori keluaran saya salah?**  
+Pastikan jalur tersebut ada dan memiliki izin menulis untuk menghindari kesalahan konversi.
+
+**Apakah diperlukan lisensi untuk mengonversi PDF dengan Aspose.PDF?**  
+Meskipun opsional untuk fitur-fitur dasar, memperoleh lisensi akan membuka fungsionalitas penuh tanpa batasan.
+
+**Bagaimana saya dapat memecahkan masalah jika berkas TeX saya tidak diformat dengan benar?**  
+Periksa Anda `TeXSaveOptions` konfigurasi dan memastikan semua jalur sudah benar.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan komunitas atau hubungi Dukungan Aspose secara langsung.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

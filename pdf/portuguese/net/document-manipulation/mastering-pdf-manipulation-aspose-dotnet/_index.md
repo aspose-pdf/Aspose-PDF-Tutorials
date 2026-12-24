@@ -144,16 +144,20 @@ Agora você domina os conceitos básicos de carregamento e manipulação de PDFs
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF para .NET?**
-   - Siga as instruções de configuração na seção "Configurando o Aspose.PDF para .NET" usando seu gerenciador de pacotes preferido.
-2. **Posso manipular várias páginas simultaneamente com o Aspose.PDF?**
-   - Sim, itere sobre `doc.Pages` para aplicar alterações em várias páginas de um único documento.
-3. **O que é um XYZExplicitDestination?**
-   - É um tipo de destino que permite navegação precisa especificando coordenadas e níveis de zoom em uma página PDF.
-4. **Há alguma limitação na versão de teste gratuita?**
-   - O teste gratuito pode ter restrições de uso, como marcas d'água ou acesso limitado aos recursos.
-5. **Como lidar com erros ao manipular PDFs?**
-   - Implemente blocos try-catch em seu código e consulte a documentação do Aspose.PDF para lidar com exceções específicas.
+**Como instalo o Aspose.PDF para .NET?**  
+Siga as instruções de configuração na seção "Configurando o Aspose.PDF para .NET" usando seu gerenciador de pacotes preferido.
+
+**Posso manipular várias páginas simultaneamente com o Aspose.PDF?**  
+Sim, itere sobre `doc.Pages` para aplicar alterações em várias páginas de um único documento.
+
+**O que é um XYZExplicitDestination?**  
+É um tipo de destino que permite navegação precisa especificando coordenadas e níveis de zoom em uma página PDF.
+
+**Há alguma limitação na versão de teste gratuita?**  
+O teste gratuito pode ter restrições de uso, como marcas d'água ou acesso limitado aos recursos.
+
+**Como lidar com erros ao manipular PDFs?**  
+Implemente blocos try-catch em seu código e consulte a documentação do Aspose.PDF para lidar com exceções específicas.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

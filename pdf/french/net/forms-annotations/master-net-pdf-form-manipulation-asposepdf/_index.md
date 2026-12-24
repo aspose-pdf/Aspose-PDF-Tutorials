@@ -168,16 +168,21 @@ dest.Close();
 Vous avez maintenant découvert comment manipuler des formulaires PDF avec Aspose.PDF pour .NET, de l'ouverture de fichiers à l'enregistrement de documents modifiés. Grâce à ces compétences, vous êtes parfaitement équipé pour gérer toutes les tâches liées aux PDF dans vos applications. Les prochaines étapes pourraient consister à explorer des fonctionnalités plus avancées d'Aspose.PDF ou à intégrer ces techniques à un projet plus vaste.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque conçue pour créer et manipuler des documents PDF dans des applications .NET.
-2. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Utilisez MemoryStreams pour traiter les données en mémoire, réduisant ainsi les opérations de lecture/écriture sur disque.
-3. **Puis-je manipuler des formulaires PDF cryptés avec Aspose.PDF ?**
-   - Oui, mais vous devrez d’abord décrypter le fichier à l’aide des méthodes de bibliothèque appropriées.
-4. **Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer un PDF modifié ?**
-   - Utilisez MemoryStreams pour stocker et examiner les modifications en mémoire avant de les valider sur le disque.
-5. **Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.PDF ?**
-   - Les défis courants incluent la gestion des autorisations de fichiers, la gestion de l’utilisation de la mémoire et la garantie de la compatibilité entre les différentes versions PDF.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque conçue pour créer et manipuler des documents PDF dans des applications .NET.
+
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Utilisez MemoryStreams pour traiter les données en mémoire, réduisant ainsi les opérations de lecture/écriture sur disque.
+
+**Puis-je manipuler des formulaires PDF cryptés avec Aspose.PDF ?**  
+Oui, mais vous devrez d’abord décrypter le fichier à l’aide des méthodes de bibliothèque appropriées.
+
+**Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer un PDF modifié ?**  
+Utilisez MemoryStreams pour stocker et examiner les modifications en mémoire avant de les valider sur le disque.
+
+**Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.PDF ?**  
+Les défis courants incluent la gestion des autorisations de fichiers, la gestion de l’utilisation de la mémoire et la garantie de la compatibilité entre les différentes versions PDF.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

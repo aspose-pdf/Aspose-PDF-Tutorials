@@ -189,20 +189,20 @@ Készen állsz kipróbálni? Töltsd le a könyvtárat innen: [Aspose weboldala]
 
 ## GYIK szekció (H2)
 
-1. **Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?**
-   - Használj Mavent vagy Gradle-t a beállítási részben leírtak szerint.
+**Hogyan telepíthetem az Aspose.PDF fájlt Java-hoz?**  
+Használj Mavent vagy Gradle-t a beállítási részben leírtak szerint.
 
-2. **Használhatom az átlátszóságot más alakzatokkal?**
-   - Igen, hasonló módszerek vonatkoznak körökre, vonalakra és egyebekre.
+**Használhatom az átlátszóságot más alakzatokkal?**  
+Igen, hasonló módszerek vonatkoznak körökre, vonalakra és egyebekre.
 
-3. **Mi van, ha a PDF-em nem jelenik meg megfelelően?**
-   - Ellenőrizd a színértékeket, és győződj meg róla, hogy minden objektum megfelelően van hozzáadva.
+**Mi van, ha a PDF-em nem jelenik meg megfelelően?**  
+Ellenőrizd a színértékeket, és győződj meg róla, hogy minden objektum megfelelően van hozzáadva.
 
-4. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   - Fontolja meg a streamek használatát és az erőforrás-gazdálkodás optimalizálását.
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Fontolja meg a streamek használatát és az erőforrás-gazdálkodás optimalizálását.
 
-5. **Hol találok további forrásokat vagy támogatást?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) vagy csatlakozz hozzájuk [támogatási fórum](https://forum.aspose.com/c/pdf/10).
+**Hol találok további forrásokat vagy támogatást?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) vagy csatlakozz hozzájuk [támogatási fórum](https://forum.aspose.com/c/pdf/10).
 
 ## Erőforrás
 

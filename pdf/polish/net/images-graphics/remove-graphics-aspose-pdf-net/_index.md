@@ -129,16 +129,21 @@ W tym przewodniku sprawdziliśmy, jak usuwać grafikę z plików PDF za pomocą 
 **Wezwanie do działania:** Wypróbuj to rozwiązanie w swoich projektach już dziś i zobacz, jak usprawnia ono obsługę dokumentów!
 
 ## Sekcja FAQ
-1. **Czy mogę usunąć grafikę z dowolnego pliku PDF?**
-   - Tak, pod warunkiem, że dokument jest dostępny i nie jest zaszyfrowany.
-2. **Co zrobić, jeśli po usunięciu grafiki rozmiar dokumentu nie zmniejszy się?**
-   - Sprawdź, czy istnieją inne elementy, które mogą mieć wpływ na rozmiar pliku.
-3. **Jak efektywnie obsługiwać dokumenty wielostronicowe?**
-   - Rozważ przetwarzanie wsadowe lub skorzystanie z przetwarzania wielowątkowego, jeśli jest to możliwe.
-4. **Czy można zautomatyzować ten proces dla wielu plików?**
-   - Tak, utwórz skrypt, który przejdzie przez katalogi plików PDF i zastosuje logikę usuwania.
-5. **Gdzie mogę znaleźć bardziej złożone przykłady?**
-   - Odwiedzać [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) dla zaawansowanych scenariuszy i przykładów kodu.
+
+**Czy mogę usunąć grafikę z dowolnego pliku PDF?**  
+Tak, pod warunkiem, że dokument jest dostępny i nie jest zaszyfrowany.
+
+**Co zrobić, jeśli po usunięciu grafiki rozmiar dokumentu nie zmniejszy się?**  
+Sprawdź, czy istnieją inne elementy, które mogą mieć wpływ na rozmiar pliku.
+
+**Jak efektywnie obsługiwać dokumenty wielostronicowe?**  
+Rozważ przetwarzanie wsadowe lub skorzystanie z przetwarzania wielowątkowego, jeśli jest to możliwe.
+
+**Czy można zautomatyzować ten proces dla wielu plików?**  
+Tak, utwórz skrypt, który przejdzie przez katalogi plików PDF i zastosuje logikę usuwania.
+
+**Gdzie mogę znaleźć bardziej złożone przykłady?**  
+Odwiedzać [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) dla zaawansowanych scenariuszy i przykładów kodu.
 
 ## Zasoby
 - **Dokumentacja:** [Dowiedz się więcej o Aspose.PDF](https://reference.aspose.com/pdf/net/)

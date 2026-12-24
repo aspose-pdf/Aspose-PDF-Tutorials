@@ -206,20 +206,20 @@ U beheerst nu het extraheren van tekst en afbeeldingen uit PDF's met Aspose.PDF 
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met wachtwoordbeveiligde PDF's?**
-   - Stel de `Password` eigendom van de `PdfExtractor` object vóór extractie.
+**Hoe ga ik om met wachtwoordbeveiligde PDF's?**  
+Stel de `Password` eigendom van de `PdfExtractor` object vóór extractie.
 
-2. **Kan ik tekst uit versleutelde PDF's halen?**
-   - Ja, geef het juiste wachtwoord op om toegang te krijgen tot de inhoud.
+**Kan ik tekst uit versleutelde PDF's halen?**  
+Ja, geef het juiste wachtwoord op om toegang te krijgen tot de inhoud.
 
-3. **In welke formaten kunnen afbeeldingen worden opgeslagen?**
-   - Gebruik verschillende afbeeldingformaten zoals PNG of BMP door de parameter in te stellen `GetNextImage`.
+**In welke formaten kunnen afbeeldingen worden opgeslagen?**  
+Gebruik verschillende afbeeldingformaten zoals PNG of BMP door de parameter in te stellen `GetNextImage`.
 
-4. **Hoe beheer ik grote bestanden efficiënt?**
-   - Maak gebruik van streams en optimaliseer PDF's vóór de verwerking.
+**Hoe beheer ik grote bestanden efficiënt?**  
+Maak gebruik van streams en optimaliseer PDF's vóór de verwerking.
 
-5. **Is Aspose.PDF compatibel met alle .NET-versies?**
-   - Ja, het ondersteunt een breed scala aan .NET-frameworks.
+**Is Aspose.PDF compatibel met alle .NET-versies?**  
+Ja, het ondersteunt een breed scala aan .NET-frameworks.
 
 ## Bronnen
 

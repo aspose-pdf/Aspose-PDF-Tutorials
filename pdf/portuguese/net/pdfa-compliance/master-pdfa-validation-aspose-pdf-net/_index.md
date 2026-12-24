@@ -134,20 +134,20 @@ Pronto para levar suas habilidades mais longe? Mergulhe no [Documentação Aspos
 
 ## Seção de perguntas frequentes
 
-1. **O que é PDF/A?**
-   - O Portable Document Format for Archiving garante a preservação de longo prazo de documentos eletrônicos.
+**O que é PDF/A?**  
+O Portable Document Format for Archiving garante a preservação de longo prazo de documentos eletrônicos.
 
-2. **Posso validar arquivos não PDF/A com Aspose.PDF?**
-   - O Aspose.PDF se concentra na validação de acordo com os padrões PDF/A; outros formatos de arquivo exigem ferramentas ou bibliotecas diferentes.
+**Posso validar arquivos não PDF/A com Aspose.PDF?**  
+O Aspose.PDF se concentra na validação de acordo com os padrões PDF/A; outros formatos de arquivo exigem ferramentas ou bibliotecas diferentes.
 
-3. **Como lidar com erros de validação?**
-   - Examine o relatório XML gerado para detectar problemas específicos e ajuste seu documento adequadamente para resolvê-los.
+**Como lidar com erros de validação?**  
+Examine o relatório XML gerado para detectar problemas específicos e ajuste seu documento adequadamente para resolvê-los.
 
-4. **Existe uma maneira de automatizar a validação de PDF/A em modo de lote?**
-   - Sim, crie scripts que iteram em vários documentos, automatizando o processo de validação de forma eficiente.
+**Existe uma maneira de automatizar a validação de PDF/A em modo de lote?**  
+Sim, crie scripts que iteram em vários documentos, automatizando o processo de validação de forma eficiente.
 
-5. **Quais são as diferenças entre PDF/A-1a e PDF/A-1b?**
-   - O PDF/A-1a exige que todas as fontes utilizadas sejam incorporadas, enquanto o PDF/A-1b não tem esse requisito, mas suporta recursos de gerenciamento de cores.
+**Quais são as diferenças entre PDF/A-1a e PDF/A-1b?**  
+O PDF/A-1a exige que todas as fontes utilizadas sejam incorporadas, enquanto o PDF/A-1b não tem esse requisito, mas suporta recursos de gerenciamento de cores.
 
 ## Recursos
 

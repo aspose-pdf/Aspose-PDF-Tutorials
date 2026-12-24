@@ -143,16 +143,21 @@ Megtanultad, hogyan állíthatod be a környezetedet az Aspose.PDF for Java seg�
 - Kísérletezz különböző PDF fájlokkal, hogy lásd, hogyan alkalmazkodik a képkivonás a különféle formátumokhoz.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF?**
-   - Ez egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék és manipulálják a PDF dokumentumokat Java nyelven.
-2. **Ki tudom nyerni a képek tulajdonságait az összes oldalon?**
-   - Igen, minden oldal erőforrásain végig kell haladni a képek univerzális eléréséhez.
-3. **Ingyenes az Aspose.PDF használata Java-ban?**
-   - Ingyenes próbaverzió érhető el, de a teljes funkcionalitás eléréséhez licenc szükséges.
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használjon adatfolyam-kezelési technikákat, és csak a dokumentum szükséges részeit dolgozza fel.
-5. **Integrálható-e az Aspose.PDF más rendszerekkel?**
-   - Abszolút! Különböző formátumokat támogat, és zökkenőmentesen illeszkedik a szélesebb szoftver ökoszisztémákba.
+
+**Mi az Aspose.PDF?**  
+Ez egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék és manipulálják a PDF dokumentumokat Java nyelven.
+
+**Ki tudom nyerni a képek tulajdonságait az összes oldalon?**  
+Igen, minden oldal erőforrásain végig kell haladni a képek univerzális eléréséhez.
+
+**Ingyenes az Aspose.PDF használata Java-ban?**  
+Ingyenes próbaverzió érhető el, de a teljes funkcionalitás eléréséhez licenc szükséges.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon adatfolyam-kezelési technikákat, és csak a dokumentum szükséges részeit dolgozza fel.
+
+**Integrálható-e az Aspose.PDF más rendszerekkel?**  
+Abszolút! Különböző formátumokat támogat, és zökkenőmentesen illeszkedik a szélesebb szoftver ökoszisztémákba.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)

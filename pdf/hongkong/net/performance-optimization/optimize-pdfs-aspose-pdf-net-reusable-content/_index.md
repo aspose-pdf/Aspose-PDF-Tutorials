@@ -162,20 +162,20 @@ class Program
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.PDF for .NET？**
-   - 使用 NuGet 套件管理器、.NET CLI 或直接從 [Aspose 網站](https://releases。aspose.com/pdf/net/).
+**如何安裝 Aspose.PDF for .NET？**  
+使用 NuGet 套件管理器、.NET CLI 或直接從 [Aspose 網站](https://releases。aspose.com/pdf/net/).
 
-2. **什麼是可重複使用的頁面內容功能？**
-   - 它允許 PDF 將跨頁面的重複元素儲存在一個位置，從而減少檔案大小。
+**什麼是可重複使用的頁面內容功能？**  
+它允許 PDF 將跨頁面的重複元素儲存在一個位置，從而減少檔案大小。
 
-3. **我可以在不購買許可證的情況下使用 Aspose.PDF for .NET 嗎？**
-   - 是的，您可以先免費試用或臨時許可，以暫時存取全部功能。
+**我可以在不購買許可證的情況下使用 Aspose.PDF for .NET 嗎？**  
+是的，您可以先免費試用或臨時許可，以暫時存取全部功能。
 
-4. **優化 PDF 檔案有哪些好處？**
-   - 減少儲存要求、加快載入時間並提高共享能力。
+**優化 PDF 檔案有哪些好處？**  
+減少儲存要求、加快載入時間並提高共享能力。
 
-5. **如何在 Aspose.PDF 中套用許可證？**
-   - 使用 `SetLicense` 使用您的許可證文件路徑的方法來解鎖所有功能。
+**如何在 Aspose.PDF 中套用許可證？**  
+使用 `SetLicense` 使用您的許可證文件路徑的方法來解鎖所有功能。
 
 ## 資源
 - **文件**： [Aspose.PDF for .NET 文檔](https://reference.aspose.com/pdf/net/)

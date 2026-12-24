@@ -128,16 +128,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF dosyalarından değerli bilgi
 Bu bilgiyi eyleme geçirmeye hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF dosyalarını düzenlemeye, oluşturmaya, değiştirmeye ve PDF'lerden bilgi çıkarmaya olanak tanıyan kapsamlı bir kütüphane.
-2. **Aspose.PDF ile şifrelenmiş PDF'leri nasıl işlerim?**
-   - Şifreyi kullanarak sağlayın `PdfFileInfo` oluşturucu veya belgeleri aç `Document` şifre parametrelerini destekleyen sınıf metotları.
-3. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Özelliklere tam erişim sağlayan ücretsiz deneme sürümüyle başlayın, ancak çıktı dosyalarında değerlendirme filigranları görünür.
-4. **Hangi tür PDF meta verileri çıkarılabilir?**
-   - Konu, başlık, anahtar kelimeler, oluşturan, oluşturulma tarihi ve değiştirilme tarihi gibi meta verileri kolayca alın.
-5. **Büyük PDF'leri işlerken optimum performansı nasıl sağlayabilirim?**
-   - Nesneleri derhal elden çıkarmak gibi etkili bellek yönetimi tekniklerini kullanın ve mümkün olduğunda paralel belge işlemeyi göz önünde bulundurun.
+
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF dosyalarını düzenlemeye, oluşturmaya, değiştirmeye ve PDF'lerden bilgi çıkarmaya olanak tanıyan kapsamlı bir kütüphane.
+
+**Aspose.PDF ile şifrelenmiş PDF'leri nasıl işlerim?**  
+Şifreyi kullanarak sağlayın `PdfFileInfo` oluşturucu veya belgeleri aç `Document` şifre parametrelerini destekleyen sınıf metotları.
+
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Özelliklere tam erişim sağlayan ücretsiz deneme sürümüyle başlayın, ancak çıktı dosyalarında değerlendirme filigranları görünür.
+
+**Hangi tür PDF meta verileri çıkarılabilir?**  
+Konu, başlık, anahtar kelimeler, oluşturan, oluşturulma tarihi ve değiştirilme tarihi gibi meta verileri kolayca alın.
+
+**Büyük PDF'leri işlerken optimum performansı nasıl sağlayabilirim?**  
+Nesneleri derhal elden çıkarmak gibi etkili bellek yönetimi tekniklerini kullanın ve mümkün olduğunda paralel belge işlemeyi göz önünde bulundurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

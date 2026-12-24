@@ -134,16 +134,21 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie PDF-Dateien mit Aspose.PDF f
 Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung in Ihre Projekte und optimieren Sie noch heute Ihre PDF-Verarbeitungsprozesse!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.PDF für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Manipulieren von PDF-Dateien mit Java.
-2. **Wie kann ich mit Aspose.PDF für Java beginnen?**
-   - Beginnen Sie mit der Integration der Bibliothek in Ihr Projekt mit Maven oder Gradle, wie oben gezeigt.
-3. **Fallen für die Verwendung von Aspose.PDF Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung muss jedoch eine Lizenz erworben werden.
-4. **Kann ich mehr als zwei PDF-Dateien gleichzeitig zusammenführen?**
-   - Ja, Sie können einem Zieldokument iterativ mehrere Dokumente nacheinander hinzufügen.
-5. **Was sind die Systemanforderungen für die Verwendung von Aspose.PDF Java?**
-   - Ein JDK und eine für die Java-Entwicklung eingerichtete Umgebung sind erforderlich.
+
+**Wofür wird Aspose.PDF für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Manipulieren von PDF-Dateien mit Java.
+
+**Wie kann ich mit Aspose.PDF für Java beginnen?**  
+Beginnen Sie mit der Integration der Bibliothek in Ihr Projekt mit Maven oder Gradle, wie oben gezeigt.
+
+**Fallen für die Verwendung von Aspose.PDF Kosten an?**  
+Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung muss jedoch eine Lizenz erworben werden.
+
+**Kann ich mehr als zwei PDF-Dateien gleichzeitig zusammenführen?**  
+Ja, Sie können einem Zieldokument iterativ mehrere Dokumente nacheinander hinzufügen.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.PDF Java?**  
+Ein JDK und eine für die Java-Entwicklung eingerichtete Umgebung sind erforderlich.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

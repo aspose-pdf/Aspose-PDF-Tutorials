@@ -140,20 +140,21 @@ Artık, Aspose.PDF for .NET kullanarak PDF belgelerini nasıl açacağınız, ar
 Becerilerinizi daha da ileriye taşımak için, şu adreste bulunan kapsamlı belgeleri inceleyin: [Aspose'un web sitesi](https://reference.aspose.com/pdf/net/) veya özel ihtiyaçlarınıza uyacak şekilde farklı metin düzenleme tekniklerini denemeyi deneyin.
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET'i nasıl yüklerim?**
-   - "Aspose.PDF" ifadesini arayarak .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi kullanıcı arayüzü aracılığıyla kurulum yapabilirsiniz.
 
-2. **Birden fazla sayfayı aynı anda düzenleyebilir miyim?**
-   - Evet, üzerinde yineleme yapın `pdfDocument.Pages` gerektiğinde her sayfada değişiklikleri toplayın ve uygulayın.
+**Aspose.PDF for .NET'i nasıl yüklerim?**  
+"Aspose.PDF" ifadesini arayarak .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi kullanıcı arayüzü aracılığıyla kurulum yapabilirsiniz.
 
-3. **Ya metin düzenlemem çalışmıyorsa?**
-   - Arama ifadesinin tam olarak eşleştiğinden, büyük/küçük harf duyarlılığı da dahil olmak üzere emin olun ve kodunuzda herhangi bir yazım hatası olup olmadığını kontrol edin.
+**Birden fazla sayfayı aynı anda düzenleyebilir miyim?**  
+Evet, üzerinde yineleme yapın `pdfDocument.Pages` gerektiğinde her sayfada değişiklikleri toplayın ve uygulayın.
 
-4. **Aspose.PDF kullanarak metin rengini nasıl değiştirebilirim?**
-   - Kullanmak `TextState.ForegroundColor` İstenilen rengi ayarlamak için `Aspose.Pdf.Color.FromRgb()`.
+**Ya metin düzenlemem çalışmıyorsa?**  
+Arama ifadesinin tam olarak eşleştiğinden, büyük/küçük harf duyarlılığı da dahil olmak üzere emin olun ve kodunuzda herhangi bir yazım hatası olup olmadığını kontrol edin.
 
-5. **Aspose.PDF ile işleyebileceğim PDF sayısında bir sınır var mı?**
-   - Doğal bir sınır yoktur, ancak çok sayıda dosyanın işlenmesi verimli kaynak yönetimi ve muhtemelen toplu işlem teknikleri gerektirebilir.
+**Aspose.PDF kullanarak metin rengini nasıl değiştirebilirim?**  
+Kullanmak `TextState.ForegroundColor` İstenilen rengi ayarlamak için `Aspose.Pdf.Color.FromRgb()`.
+
+**Aspose.PDF ile işleyebileceğim PDF sayısında bir sınır var mı?**  
+Doğal bir sınır yoktur, ancak çok sayıda dosyanın işlenmesi verimli kaynak yönetimi ve muhtemelen toplu işlem teknikleri gerektirebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

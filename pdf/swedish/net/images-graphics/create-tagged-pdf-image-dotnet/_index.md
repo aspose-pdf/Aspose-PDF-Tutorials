@@ -127,16 +127,21 @@ Du har nu lärt dig hur man skapar en taggad PDF med inbäddade bilder med Aspos
 Utforska ytterligare funktioner i Aspose.PDF, som att manipulera befintliga dokument eller konvertera mellan format.
 
 ## FAQ-sektion
-1. **Vad är en taggad PDF?**
-   - En taggad PDF-fil tillhandahåller strukturell information som hjälper skärmläsare att tolka dokumentinnehållet korrekt.
-2. **Varför använda högupplösta bilder i PDF-filer?**
-   - Högupplösta bilder säkerställer skärpa och detaljer, vilket är avgörande för tillgänglighet och kvalitet.
-3. **Kan jag anpassa taggar i min PDF?**
-   - Ja, du kan tilldela anpassade taggar till olika element i din PDF för att ge mer sammanhang.
-4. **Vilka är fördelarna med att använda Aspose.PDF?**
-   - Aspose.PDF förenklar skapande, manipulering och konvertering av PDF-filer med fokus på tillgänglighet och prestanda.
-5. **Hur hanterar jag licensiering för Aspose.PDF?**
-   - Du kan börja med en gratis provperiod eller ansöka om en tillfällig licens för att utforska alla funktioner i Aspose.PDF.
+
+**Vad är en taggad PDF?**  
+En taggad PDF-fil tillhandahåller strukturell information som hjälper skärmläsare att tolka dokumentinnehållet korrekt.
+
+**Varför använda högupplösta bilder i PDF-filer?**  
+Högupplösta bilder säkerställer skärpa och detaljer, vilket är avgörande för tillgänglighet och kvalitet.
+
+**Kan jag anpassa taggar i min PDF?**  
+Ja, du kan tilldela anpassade taggar till olika element i din PDF för att ge mer sammanhang.
+
+**Vilka är fördelarna med att använda Aspose.PDF?**  
+Aspose.PDF förenklar skapande, manipulering och konvertering av PDF-filer med fokus på tillgänglighet och prestanda.
+
+**Hur hanterar jag licensiering för Aspose.PDF?**  
+Du kan börja med en gratis provperiod eller ansöka om en tillfällig licens för att utforska alla funktioner i Aspose.PDF.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

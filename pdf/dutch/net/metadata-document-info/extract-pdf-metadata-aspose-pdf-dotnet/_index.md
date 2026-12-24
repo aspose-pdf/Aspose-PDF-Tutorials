@@ -128,16 +128,21 @@ In deze tutorial heb je geleerd hoe je waardevolle informatie uit PDF-bestanden 
 Klaar om deze kennis in de praktijk te brengen? Probeer deze technieken vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een uitgebreide bibliotheek voor het bewerken van PDF-bestanden in .NET-toepassingen, waarmee u PDF's kunt maken, wijzigen en er informatie uit kunt halen.
-2. **Hoe verwerk ik versleutelde PDF's met Aspose.PDF?**
-   - Geef het wachtwoord op met behulp van `PdfFileInfo` constructor of open documenten met `Document` klassemethoden die wachtwoordparameters ondersteunen.
-3. **Kan ik Aspose.PDF gratis gebruiken?**
-   - Begin met een gratis proefperiode die volledige toegang tot de functies biedt, maar er verschijnen evaluatiewatermerken op de uitvoerbestanden.
-4. **Welk soort PDF-metadata kan worden geëxtraheerd?**
-   - Haal eenvoudig metagegevens op, zoals onderwerp, titel, trefwoorden, maker, aanmaakdatum en wijzigingsdatum.
-5. **Hoe zorg ik voor optimale prestaties bij het verwerken van grote PDF-bestanden?**
-   - Maak gebruik van efficiënte technieken voor geheugenbeheer, zoals het snel weggooien van objecten en overweeg waar mogelijk parallelle documentverwerking.
+
+**Wat is Aspose.PDF voor .NET?**  
+Een uitgebreide bibliotheek voor het bewerken van PDF-bestanden in .NET-toepassingen, waarmee u PDF's kunt maken, wijzigen en er informatie uit kunt halen.
+
+**Hoe verwerk ik versleutelde PDF's met Aspose.PDF?**  
+Geef het wachtwoord op met behulp van `PdfFileInfo` constructor of open documenten met `Document` klassemethoden die wachtwoordparameters ondersteunen.
+
+**Kan ik Aspose.PDF gratis gebruiken?**  
+Begin met een gratis proefperiode die volledige toegang tot de functies biedt, maar er verschijnen evaluatiewatermerken op de uitvoerbestanden.
+
+**Welk soort PDF-metadata kan worden geëxtraheerd?**  
+Haal eenvoudig metagegevens op, zoals onderwerp, titel, trefwoorden, maker, aanmaakdatum en wijzigingsdatum.
+
+**Hoe zorg ik voor optimale prestaties bij het verwerken van grote PDF-bestanden?**  
+Maak gebruik van efficiënte technieken voor geheugenbeheer, zoals het snel weggooien van objecten en overweeg waar mogelijk parallelle documentverwerking.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

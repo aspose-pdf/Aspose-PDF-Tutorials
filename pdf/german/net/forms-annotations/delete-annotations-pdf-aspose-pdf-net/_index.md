@@ -121,20 +121,20 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Techniken noch heute in Ih
 
 ## FAQ-Bereich
 
-1. **Wie lösche ich alle Anmerkungen von einer Seite?**
-   - Verwenden `Annotations.Delete()` ohne Index, um alle Anmerkungen auf dieser Seite zu entfernen.
+**Wie lösche ich alle Anmerkungen von einer Seite?**  
+Verwenden `Annotations.Delete()` ohne Index, um alle Anmerkungen auf dieser Seite zu entfernen.
 
-2. **Kann ich Aspose.PDF für .NET mit anderen Programmiersprachen verwenden?**
-   - Aspose.PDF ist in erster Linie für .NET konzipiert, es gibt jedoch ähnliche Bibliotheken für Java und C++.
+**Kann ich Aspose.PDF für .NET mit anderen Programmiersprachen verwenden?**  
+Aspose.PDF ist in erster Linie für .NET konzipiert, es gibt jedoch ähnliche Bibliotheken für Java und C++.
 
-3. **Ist es möglich, bestimmte Arten von Anmerkungen zu löschen?**
-   - Ja, Sie können Anmerkungen nach Typ filtern, indem Sie Eigenschaften wie `AnnotationType`.
+**Ist es möglich, bestimmte Arten von Anmerkungen zu löschen?**  
+Ja, Sie können Anmerkungen nach Typ filtern, indem Sie Eigenschaften wie `AnnotationType`.
 
-4. **Was ist, wenn bei Aspose.PDF ein Lizenzproblem auftritt?**
-   - Stellen Sie sicher, dass Ihre Lizenz in Ihrem Projekt richtig konfiguriert ist. [Aspose-Unterstützung](https://forum.aspose.com/c/pdf/10) um Hilfe.
+**Was ist, wenn bei Aspose.PDF ein Lizenzproblem auftritt?**  
+Stellen Sie sicher, dass Ihre Lizenz in Ihrem Projekt richtig konfiguriert ist. [Aspose-Unterstützung](https://forum.aspose.com/c/pdf/10) um Hilfe.
 
-5. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Erwägen Sie die Optimierung der Dateiverwaltung und Speichernutzung, wie zuvor besprochen.
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Erwägen Sie die Optimierung der Dateiverwaltung und Speichernutzung, wie zuvor besprochen.
 
 ## Ressourcen
 - **Dokumentation**: Mehr erfahren unter [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

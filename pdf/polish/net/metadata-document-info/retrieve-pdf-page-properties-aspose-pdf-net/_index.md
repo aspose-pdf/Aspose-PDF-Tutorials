@@ -179,16 +179,20 @@ Gotowy wdrożyć to, czego się nauczyłeś? Zanurz się głębiej, eksplorując
 
 ## Sekcja FAQ
 
-1. **Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**
-   - Tak, ale najpierw konieczne jest wykonanie dodatkowych czynności w celu ich odszyfrowania.
-2. **Jaka jest różnica pomiędzy rozmiarami pola artystycznego i pola przycinania?**
-   - Pole graficzne definiuje granice całej zawartości strony, łącznie z marginesami, natomiast pole przycinania określa obszar, który ma zostać wyświetlony lub wydrukowany.
-3. **Jak obsługiwać duże pliki PDF bez problemów z wydajnością?**
-   - W razie potrzeby stosuj operacje oszczędzające pamięć i przetwarzaj strony w partiach.
-4. **Czy Aspose.PDF jest zgodny z platformą .NET Core?**
-   - Tak, jest w pełni obsługiwany w środowiskach .NET Core.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF dla .NET?**
-   - Odwiedź [Repozytorium GitHub Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) przykładowe projekty i fragmenty kodu.
+**Czy Aspose.PDF obsługuje zaszyfrowane pliki PDF?**  
+Tak, ale najpierw konieczne jest wykonanie dodatkowych czynności w celu ich odszyfrowania.
+
+**Jaka jest różnica pomiędzy rozmiarami pola artystycznego i pola przycinania?**  
+Pole graficzne definiuje granice całej zawartości strony, łącznie z marginesami, natomiast pole przycinania określa obszar, który ma zostać wyświetlony lub wydrukowany.
+
+**Jak obsługiwać duże pliki PDF bez problemów z wydajnością?**  
+W razie potrzeby stosuj operacje oszczędzające pamięć i przetwarzaj strony w partiach.
+
+**Czy Aspose.PDF jest zgodny z platformą .NET Core?**  
+Tak, jest w pełni obsługiwany w środowiskach .NET Core.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF dla .NET?**  
+Odwiedź [Repozytorium GitHub Aspose](https://github.com/aspose-pdf/Aspose.Pdf-for-.NET) przykładowe projekty i fragmenty kodu.
 
 ## Zasoby
 

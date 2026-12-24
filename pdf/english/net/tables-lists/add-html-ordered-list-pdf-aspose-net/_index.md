@@ -194,20 +194,20 @@ Ready to try it out? Implement the solution and see how it enhances your project
 
 ## FAQ Section
 
-1. **How do I troubleshoot if my HTML content isn't rendering correctly?**  
-   Ensure that your HTML syntax is correct and supported by Aspose.PDF. Check for unsupported tags or attributes.
+**How do I troubleshoot if my HTML content isn't rendering correctly?**  
+Ensure that your HTML syntax is correct and supported by Aspose.PDF. Check for unsupported tags or attributes.
 
-2. **Can I add multiple HTML fragments to a single PDF page?**  
-   Yes, you can append multiple `HtmlFragment` objects to the same page's paragraph collection.
+**Can I add multiple HTML fragments to a single PDF page?**  
+Yes, you can append multiple `HtmlFragment` objects to the same page's paragraph collection.
 
-3. **Is it possible to style my lists with CSS when using HtmlFragment?**  
-   While direct CSS support is limited, inline styles within your HTML content will be applied in the PDF.
+**Is it possible to style my lists with CSS when using HtmlFragment?**  
+While direct CSS support is limited, inline styles within your HTML content will be applied in the PDF.
 
-4. **How do I handle licensing for large-scale applications?**  
-   Consider purchasing a commercial license if you require extensive usage beyond trial limits.
+**How do I handle licensing for large-scale applications?**  
+Consider purchasing a commercial license if you require extensive usage beyond trial limits.
 
-5. **What are some common issues when converting HTML to PDF?**  
-   Common issues include unsupported tags, incorrect styling, and performance bottlenecks with complex layouts.
+**What are some common issues when converting HTML to PDF?**  
+Common issues include unsupported tags, incorrect styling, and performance bottlenecks with complex layouts.
 
 ## Resources
 

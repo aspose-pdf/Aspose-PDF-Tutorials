@@ -147,16 +147,21 @@ Bu öğreticiyi takip ederek, Aspose.PDF for .NET kullanarak çift taraflı yazd
 Daha ayrıntılı örnekler ve gelişmiş işlevler için şu adresi ziyaret edin: [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/).
 
 ## SSS Bölümü (H2)
-1. **Aspose.PDF ile büyük belgeleri nasıl işlerim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için işlemleri daha küçük görevlere bölün.
-2. **Yeni bir belge oluşturmadan dupleks özelliklerini ayarlayabilir miyim?**
-   - Evet, kullan `PdfContentEditor` Mevcut PDF'lerin yazdırma ayarlarını değiştirmek için.
-3. **Aspose.PDF for .NET'i kullanmanın sınırlamaları nelerdir?**
-   - Güçlü olmasına rağmen, deneme kullanımının ötesinde tüm özellikleri kullanmak için lisansa ihtiyaç duyar.
-4. **Dubleks ayarlarındaki sorunları nasıl giderebilirim?**
-   - Belgenizin özelliklerinin doğru şekilde hizalandığından emin olun ve çakışan görüntüleyici tercihleri olup olmadığını kontrol edin.
-5. **Aspose.PDF uygulamalarına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Keşfedin [resmi örnekler](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) GitHub'da veya şuraya danışın: [belgeleme](https://reference.aspose.com/pdf/net/).
+
+**Aspose.PDF ile büyük belgeleri nasıl işlerim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için işlemleri daha küçük görevlere bölün.
+
+**Yeni bir belge oluşturmadan dupleks özelliklerini ayarlayabilir miyim?**  
+Evet, kullan `PdfContentEditor` Mevcut PDF'lerin yazdırma ayarlarını değiştirmek için.
+
+**Aspose.PDF for .NET'i kullanmanın sınırlamaları nelerdir?**  
+Güçlü olmasına rağmen, deneme kullanımının ötesinde tüm özellikleri kullanmak için lisansa ihtiyaç duyar.
+
+**Dubleks ayarlarındaki sorunları nasıl giderebilirim?**  
+Belgenizin özelliklerinin doğru şekilde hizalandığından emin olun ve çakışan görüntüleyici tercihleri olup olmadığını kontrol edin.
+
+**Aspose.PDF uygulamalarına ilişkin daha fazla örneği nerede bulabilirim?**  
+Keşfedin [resmi örnekler](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) GitHub'da veya şuraya danışın: [belgeleme](https://reference.aspose.com/pdf/net/).
 
 ## Kaynaklar
 - **Belgeler:** [.NET için Aspose.PDF Referansı](https://reference.aspose.com/pdf/net/)

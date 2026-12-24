@@ -182,20 +182,20 @@ Aspose.PDF for .NET을 사용하여 PDF로 작업할 때 다음과 같은 성능
 
 ## FAQ 섹션
 
-1. **사각형의 색상을 바꾸려면 어떻게 해야 하나요?**
-   - 수정하다 `FillColor` 의 재산 `Rectangle` 원하는 색상을 사용하여 객체를 만듭니다. `Color.Red`, `Color.Blue`, 등.
+**사각형의 색상을 바꾸려면 어떻게 해야 하나요?**  
+수정하다 `FillColor` 의 재산 `Rectangle` 원하는 색상을 사용하여 객체를 만듭니다. `Color.Red`, `Color.Blue`, 등.
 
-2. **Aspose.PDF에서 Z-Index는 무엇을 제어합니까?**
-   - z-인덱스는 PDF 페이지에서 모양의 겹침 순서를 결정하며, 값이 큰 모양이 낮은 모양 위에 나타납니다.
+**Aspose.PDF에서 Z-Index는 무엇을 제어합니까?**  
+z-인덱스는 PDF 페이지에서 모양의 겹침 순서를 결정하며, 값이 큰 모양이 낮은 모양 위에 나타납니다.
 
-3. **PDF에 사각형과 함께 텍스트를 추가할 수 있나요?**
-   - 네, 사용하세요 `TextFragment` 또는 `TextBuilder` 문서에 텍스트를 배치하고 사용자 정의하는 클래스입니다.
+**PDF에 사각형과 함께 텍스트를 추가할 수 있나요?**  
+네, 사용하세요 `TextFragment` 또는 `TextBuilder` 문서에 텍스트를 배치하고 사용자 정의하는 클래스입니다.
 
-4. **Aspose.PDF를 사용하여 PDF를 다른 형식으로 저장할 수 있나요?**
-   - 물론입니다. Aspose.PDF는 HTML, 이미지(JPEG/PNG) 등의 형식으로의 변환을 지원합니다.
+**Aspose.PDF를 사용하여 PDF를 다른 형식으로 저장할 수 있나요?**  
+물론입니다. Aspose.PDF는 HTML, 이미지(JPEG/PNG) 등의 형식으로의 변환을 지원합니다.
 
-5. **Aspose.PDF를 사용하여 대규모 PDF 처리를 어떻게 하나요?**
-   - 일괄 처리 기술을 활용하고 리소스를 신중하게 관리하여 메모리 오버플로 문제를 방지하세요.
+**Aspose.PDF를 사용하여 대규모 PDF 처리를 어떻게 하나요?**  
+일괄 처리 기술을 활용하고 리소스를 신중하게 관리하여 메모리 오버플로 문제를 방지하세요.
 
 ## 자원
 - [Aspose.PDF 문서](https://docs.aspose.com/pdf/net/)

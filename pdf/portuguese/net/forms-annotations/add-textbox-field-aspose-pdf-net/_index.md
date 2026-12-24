@@ -139,20 +139,21 @@ Você aprendeu a adicionar um campo TextBox em um PDF usando o Aspose.PDF para .
 Pronto para experimentar? Explore a documentação do Aspose.PDF para recursos avançados!
 
 ## Seção de perguntas frequentes
-1. **O que é um campo TextBox em PDFs?**
-   Um campo TextBox permite que os usuários insiram texto diretamente, melhorando a interatividade e a funcionalidade.
 
-2. **Posso personalizar os campos do TextBox?**
-   Sim, você pode definir estilos de borda, cores e valores padrão para personalização.
+**O que é um campo TextBox em PDFs?**  
+Um campo TextBox permite que os usuários insiram texto diretamente, melhorando a interatividade e a funcionalidade.
 
-3. **Como adiciono vários campos TextBox em um documento?**
-   Repita o processo de criação e adição de cada campo conforme necessário.
+**Posso personalizar os campos do TextBox?**  
+Sim, você pode definir estilos de borda, cores e valores padrão para personalização.
 
-4. **Quais são as limitações do uso do Aspose.PDF para .NET?**
-   Restrições de licenciamento se aplicam; consulte a Aspose para obter diretrizes de uso comercial.
+**Como adiciono vários campos TextBox em um documento?**  
+Repita o processo de criação e adição de cada campo conforme necessário.
 
-5. **Onde posso encontrar suporte se surgirem problemas?**
-   Visite o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para apoio comunitário e profissional.
+**Quais são as limitações do uso do Aspose.PDF para .NET?**  
+Restrições de licenciamento se aplicam; consulte a Aspose para obter diretrizes de uso comercial.
+
+**Onde posso encontrar suporte se surgirem problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para apoio comunitário e profissional.
 
 ## Recursos
 - **Documentação:** Guias detalhados em [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/net/)

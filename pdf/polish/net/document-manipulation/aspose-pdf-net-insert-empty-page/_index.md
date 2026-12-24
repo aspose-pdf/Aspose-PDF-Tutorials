@@ -143,16 +143,20 @@ Gotowy, żeby to wypróbować? Przejdź do [Dokumentacja Aspose](https://referen
 
 ## Sekcja FAQ
 
-1. **Czy mogę wstawić kilka pustych stron jednocześnie?**
-   - Tak, użyj pętli do wywołania `Insert()` dla każdej strony, którą chcesz dodać.
-2. **Co się stanie, jeśli podczas wstawiania strony indeks będzie poza zakresem?**
-   - Upewnij się, że indeks nie przekracza bieżącej liczby stron plus jedna.
-3. **Jak radzić sobie z wyjątkami podczas edycji pliku PDF?**
-   - Zaimplementuj bloki try-catch wokół operacji Aspose, aby sprawnie zarządzać błędami czasu wykonania.
-4. **Czy istnieje ograniczenie liczby stron, jakie mogę wstawić do pliku PDF?**
-   - Nie ma ustalonego limitu, ale wydajność może się pogorszyć w przypadku bardzo dużych dokumentów.
-5. **Czy mogę usuwać strony za pomocą Aspose.PDF?**
-   - Tak, użyj `pdfDocument1.Pages.Delete(int pageNumber)` aby usunąć niechciane strony.
+**Czy mogę wstawić kilka pustych stron jednocześnie?**  
+Tak, użyj pętli do wywołania `Insert()` dla każdej strony, którą chcesz dodać.
+
+**Co się stanie, jeśli podczas wstawiania strony indeks będzie poza zakresem?**  
+Upewnij się, że indeks nie przekracza bieżącej liczby stron plus jedna.
+
+**Jak radzić sobie z wyjątkami podczas edycji pliku PDF?**  
+Zaimplementuj bloki try-catch wokół operacji Aspose, aby sprawnie zarządzać błędami czasu wykonania.
+
+**Czy istnieje ograniczenie liczby stron, jakie mogę wstawić do pliku PDF?**  
+Nie ma ustalonego limitu, ale wydajność może się pogorszyć w przypadku bardzo dużych dokumentów.
+
+**Czy mogę usuwać strony za pomocą Aspose.PDF?**  
+Tak, użyj `pdfDocument1.Pages.Delete(int pageNumber)` aby usunąć niechciane strony.
 
 ## Zasoby
 

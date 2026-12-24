@@ -158,20 +158,21 @@ En esta guía, aprendiste a convertir documentos PDF a XML con Aspose.PDF para .
 
 ## Sección de preguntas frecuentes (H2)
 ### Preguntas frecuentes
-1. **¿Cuál es el principal beneficio de convertir archivos PDF a XML?**
-   - La conversión a XML permite una extracción de datos más sencilla y una integración más sencilla en otras aplicaciones.
 
-2. **¿Puedo convertir archivos PDF grandes usando Aspose.PDF?**
-   - Sí, pero asegúrese de tener recursos de sistema adecuados, ya que las conversiones de archivos grandes pueden consumir muchos recursos.
+**¿Cuál es el principal beneficio de convertir archivos PDF a XML?**  
+La conversión a XML permite una extracción de datos más sencilla y una integración más sencilla en otras aplicaciones.
 
-3. **¿Qué pasa si mi conversión falla debido a un archivo PDF dañado?**
-   - Asegúrese de que el PDF de entrada sea válido. Si el problema persiste, consulte [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
+**¿Puedo convertir archivos PDF grandes usando Aspose.PDF?**  
+Sí, pero asegúrese de tener recursos de sistema adecuados, ya que las conversiones de archivos grandes pueden consumir muchos recursos.
 
-4. **¿Cómo manejo la licencia para Aspose.PDF?**
-   - Comience con una prueba gratuita u obtenga una licencia temporal para explorar las funciones antes de comprar.
+**¿Qué pasa si mi conversión falla debido a un archivo PDF dañado?**  
+Asegúrese de que el PDF de entrada sea válido. Si el problema persiste, consulte [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
 
-5. **¿Existe alguna limitación en el número de conversiones por día?**
-   - Pueden aplicarse términos de licencia, pero normalmente puedes realizar múltiples conversiones diariamente con una licencia estándar.
+**¿Cómo manejo la licencia para Aspose.PDF?**  
+Comience con una prueba gratuita u obtenga una licencia temporal para explorar las funciones antes de comprar.
+
+**¿Existe alguna limitación en el número de conversiones por día?**  
+Pueden aplicarse términos de licencia, pero normalmente puedes realizar múltiples conversiones diariamente con una licencia estándar.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

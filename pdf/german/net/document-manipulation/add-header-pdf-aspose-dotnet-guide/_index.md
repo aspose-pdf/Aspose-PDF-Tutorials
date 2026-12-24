@@ -149,20 +149,21 @@ Sie haben gelernt, wie Sie mit Aspose.PDF für .NET eine Kopfzeile zu einem PDF-
 Bereit zum Ausprobieren? Beginnen Sie mit der Implementierung der bereitgestellten Code-Snippets und prüfen Sie, ob sie in Ihre Projekte passen!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.PDF für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager, die .NET-CLI oder die Paket-Manager-Konsole, wie in diesem Handbuch gezeigt.
 
-2. **Kann ich Aspose.PDF verwenden, ohne sofort eine Lizenz zu erwerben?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion oder einer vorübergehenden Lizenz, um die Funktionen zu testen.
+**Wie installiere ich Aspose.PDF für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager, die .NET-CLI oder die Paket-Manager-Konsole, wie in diesem Handbuch gezeigt.
 
-3. **Was passiert, wenn sich meine Kopfzeilenelemente im PDF überlappen?**
-   - Passen Sie Abmessungen und Positionierung mithilfe von Eigenschaften wie `FixWidth` Und `FixHeight`.
+**Kann ich Aspose.PDF verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion oder einer vorübergehenden Lizenz, um die Funktionen zu testen.
 
-4. **Wie kann ich Kopfzeilen dynamische Daten hinzufügen?**
-   - Verwenden Sie Variablen in Ihrem Code, um dynamische Inhalte in Textfragmente oder Bilder einzufügen.
+**Was passiert, wenn sich meine Kopfzeilenelemente im PDF überlappen?**  
+Passen Sie Abmessungen und Positionierung mithilfe von Eigenschaften wie `FixWidth` Und `FixHeight`.
 
-5. **Ist es möglich, eine Kopfzeile nach dem Hinzufügen zu entfernen?**
-   - Ja, setzen Sie die Header-Eigenschaft der Seite auf Null, wenn Sie sie später entfernen müssen.
+**Wie kann ich Kopfzeilen dynamische Daten hinzufügen?**  
+Verwenden Sie Variablen in Ihrem Code, um dynamische Inhalte in Textfragmente oder Bilder einzufügen.
+
+**Ist es möglich, eine Kopfzeile nach dem Hinzufügen zu entfernen?**  
+Ja, setzen Sie die Header-Eigenschaft der Seite auf Null, wenn Sie sie später entfernen müssen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

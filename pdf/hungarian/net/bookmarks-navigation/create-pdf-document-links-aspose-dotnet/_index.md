@@ -130,16 +130,20 @@ Következő lépésként érdemes lehet mélyebben is megismerkedni az Aspose.PD
 
 ## GYIK szekció
 
-1. **Mi a PDF dokumentumhivatkozások létrehozásának fő célja?**
-   - A nagyméretű dokumentumokon belüli felhasználói navigáció javítása.
-2. **Hivatkozhatok külső URL-ekre az Aspose.PDF használatával?**
-   - Igen, létrehozhat hiperhivatkozásokat weboldalakra és más PDF-fájlokra is.
-3. **Hogyan kezeljem a kivételeket, amikor PDF fájlokkal dolgozom az Aspose.PDF-ben?**
-   - A try-catch blokkok segítségével kezelheti a fájlhozzáféréssel vagy érvénytelen paraméterekkel kapcsolatos hibákat.
-4. **Lehetséges a PDF-ben található hivatkozások megjelenésének testreszabása?**
-   - Igen, a linkek színeit és stílusait további konfigurációs beállításokkal módosíthatja.
-5. **Milyen gyakori problémák merülnek fel dokumentumhivatkozások létrehozásakor az Aspose.PDF-ben?**
-   - Gyakori problémák közé tartoznak a helytelen téglalapméretek és az útvonalhibák.
+**Mi a PDF dokumentumhivatkozások létrehozásának fő célja?**  
+A nagyméretű dokumentumokon belüli felhasználói navigáció javítása.
+
+**Hivatkozhatok külső URL-ekre az Aspose.PDF használatával?**  
+Igen, létrehozhat hiperhivatkozásokat weboldalakra és más PDF-fájlokra is.
+
+**Hogyan kezeljem a kivételeket, amikor PDF fájlokkal dolgozom az Aspose.PDF-ben?**  
+A try-catch blokkok segítségével kezelheti a fájlhozzáféréssel vagy érvénytelen paraméterekkel kapcsolatos hibákat.
+
+**Lehetséges a PDF-ben található hivatkozások megjelenésének testreszabása?**  
+Igen, a linkek színeit és stílusait további konfigurációs beállításokkal módosíthatja.
+
+**Milyen gyakori problémák merülnek fel dokumentumhivatkozások létrehozásakor az Aspose.PDF-ben?**  
+Gyakori problémák közé tartoznak a helytelen téglalapméretek és az útvonalhibák.
 
 ## Erőforrás
 További információkért és részletes dokumentációért:

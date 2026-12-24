@@ -156,20 +156,20 @@ Pronti a provarlo voi stessi? Implementate queste tecniche nel vostro prossimo p
 
 ## Sezione FAQ
 
-1. **Come posso assicurarmi che il testo resti ricercabile anche quando è nascosto?**
-   - Imposta il `Invisible` proprietà di un `TextFragment`, ma mantienilo entro un `Paragraph`.
+**Come posso assicurarmi che il testo resti ricercabile anche quando è nascosto?**  
+Imposta il `Invisible` proprietà di un `TextFragment`, ma mantienilo entro un `Paragraph`.
 
-2. **Posso nascondere intere pagine invece di specifici frammenti di testo?**
-   - Utilizza le impostazioni di visibilità sugli oggetti della pagina, ma fai attenzione perché ciò influisce su tutto il contenuto.
+**Posso nascondere intere pagine invece di specifici frammenti di testo?**  
+Utilizza le impostazioni di visibilità sugli oggetti della pagina, ma fai attenzione perché ciò influisce su tutto il contenuto.
 
-3. **Quali sono alcuni errori comuni quando si utilizza TextFragmentAbsorber?**
-   - Assicurarsi che il documento sia caricato correttamente e che i percorsi siano specificati correttamente.
+**Quali sono alcuni errori comuni quando si utilizza TextFragmentAbsorber?**  
+Assicurarsi che il documento sia caricato correttamente e che i percorsi siano specificati correttamente.
 
-4. **È possibile attivare o disattivare dinamicamente l'invisibilità?**
-   - Sì, puoi cambiare il `Invisible` proprietà in fase di esecuzione in base alla logica dell'applicazione.
+**È possibile attivare o disattivare dinamicamente l'invisibilità?**  
+Sì, puoi cambiare il `Invisible` proprietà in fase di esecuzione in base alla logica dell'applicazione.
 
-5. **Come posso gestire in modo efficiente file PDF di grandi dimensioni con Aspose.PDF?**
-   - Utilizzare flussi per le operazioni sui file e ottimizzare la memoria eliminando rapidamente gli oggetti.
+**Come posso gestire in modo efficiente file PDF di grandi dimensioni con Aspose.PDF?**  
+Utilizzare flussi per le operazioni sui file e ottimizzare la memoria eliminando rapidamente gli oggetti.
 
 ## Risorse
 Per ulteriori informazioni e supporto:

@@ -196,14 +196,14 @@ Hướng dẫn này khám phá cách thêm hình ảnh vào tài liệu PDF hi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để tạo, xử lý và chuyển đổi các tệp PDF trong các ứng dụng Java.
+**Aspose.PDF dành cho Java là gì?**  
+Một thư viện mạnh mẽ để tạo, xử lý và chuyển đổi các tệp PDF trong các ứng dụng Java.
 
-2. **Tôi có thể thêm nhiều hình ảnh vào một trang PDF không?**
-   - Có, bằng cách lặp lại quá trình chèn hình ảnh với các tọa độ khác nhau hoặc trên các trang khác nhau trong tài liệu của bạn.
+**Tôi có thể thêm nhiều hình ảnh vào một trang PDF không?**  
+Có, bằng cách lặp lại quá trình chèn hình ảnh với các tọa độ khác nhau hoặc trên các trang khác nhau trong tài liệu của bạn.
 
-3. **Có thể thêm định dạng tệp nào dưới dạng hình ảnh vào PDF bằng Aspose.PDF?**
-   - Các định dạng phổ biến như JPEG, PNG và BMP được hỗ trợ để nhúng vào tài liệu PDF.
+**Có thể thêm định dạng tệp nào dưới dạng hình ảnh vào PDF bằng Aspose.PDF?**  
+Các định dạng phổ biến như JPEG, PNG và BMP được hỗ trợ để nhúng vào tài liệu PDF.
 
-4. **Làm thế nào để xử lý các trường hợp ngoại lệ khi làm việc với Aspose.PDF?**
-   - Sử dụng khối try-catch để quản lý IOException hoặc các ngoại lệ khác có thể phát sinh trong quá trình xử lý tệp.
+**Làm thế nào để xử lý các trường hợp ngoại lệ khi làm việc với Aspose.PDF?**  
+Sử dụng khối try-catch để quản lý IOException hoặc các ngoại lệ khác có thể phát sinh trong quá trình xử lý tệp.

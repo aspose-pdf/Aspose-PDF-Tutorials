@@ -145,20 +145,20 @@ Utforska vidare genom att experimentera med olika bildkvaliteter eller integrera
 
 ## FAQ-sektion
 
-1. **Hur ändrar jag bildkvaliteten i Aspose.PDF?**
-   - Använda `setQuality(int)` på din `ImageStamp` eller `Stamp` objekt med ett värde från 0 (lägst) till 100 (högst).
+**Hur ändrar jag bildkvaliteten i Aspose.PDF?**  
+Använda `setQuality(int)` på din `ImageStamp` eller `Stamp` objekt med ett värde från 0 (lägst) till 100 (högst).
 
-2. **Kan jag använda flera stämplar på en enda PDF-sida?**
-   - Ja, du kan lägga till flera stämplar med samma metoder som visas.
+**Kan jag använda flera stämplar på en enda PDF-sida?**  
+Ja, du kan lägga till flera stämplar med samma metoder som visas.
 
-3. **Vad händer om bildkvaliteten inte ändras efter att stämpeln har applicerats?**
-   - Säkerställ att `setQuality()` Metoden anropas innan stämpeln läggs till i dokumentet.
+**Vad händer om bildkvaliteten inte ändras efter att stämpeln har applicerats?**  
+Säkerställ att `setQuality()` Metoden anropas innan stämpeln läggs till i dokumentet.
 
-4. **Finns det någon skillnad mellan DOM- och Facades-metoder vad gäller prestanda?**
-   - Båda är effektiva, men valet beror på specifika projektkrav och kännedom om Aspose.PDF:s API.
+**Finns det någon skillnad mellan DOM- och Facades-metoder vad gäller prestanda?**  
+Båda är effektiva, men valet beror på specifika projektkrav och kännedom om Aspose.PDF:s API.
 
-5. **Var kan jag hitta fler resurser om Aspose.PDF Java?**
-   - Besök [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/) för omfattande guider och exempel.
+**Var kan jag hitta fler resurser om Aspose.PDF Java?**  
+Besök [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF för Java-dokument](https://reference.aspose.com/pdf/java/)

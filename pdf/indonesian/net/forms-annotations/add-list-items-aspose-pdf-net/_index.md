@@ -113,16 +113,22 @@ Anda telah mempelajari cara menyempurnakan formulir PDF dengan menambahkan item 
 - Pertimbangkan untuk mengintegrasikan tugas manipulasi PDF Anda ke dalam proyek atau sistem yang lebih besar.
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat bagaimana solusi ini dapat memperlancar proses Anda!
 ## Bagian FAQ
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang canggih untuk membuat, mengedit, dan memanipulasi dokumen PDF secara terprogram menggunakan teknologi .NET.
-2. **Bisakah saya menambahkan item daftar ke kolom formulir yang ada?**
-   - Ya, Anda dapat memperbarui bidang formulir apa pun dalam PDF menggunakan metode yang disediakan oleh `FormEditor`.
-3. **Apakah ada batasan jumlah item yang dapat saya tambahkan ke kotak daftar?**
-   - Tidak ada batasan inheren yang ditetapkan oleh Aspose.PDF untuk .NET, tetapi batasan praktis mungkin bergantung pada kinerja dan kegunaan.
-4. **Bagaimana cara menangani kesalahan saat bekerja dengan formulir PDF?**
-   - Terapkan blok try-catch pada kode Anda untuk mengelola pengecualian dengan baik dan mencatat masalah apa pun untuk debugging.
-5. **Bisakah saya menambahkan jenis bidang lain menggunakan Aspose.PDF?**
-   - Tentu saja! Aspose.PDF mendukung berbagai jenis bidang, termasuk kotak teks, kotak centang, tombol radio, dan banyak lagi.
+
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang canggih untuk membuat, mengedit, dan memanipulasi dokumen PDF secara terprogram menggunakan teknologi .NET.
+
+**Bisakah saya menambahkan item daftar ke kolom formulir yang ada?**  
+Ya, Anda dapat memperbarui bidang formulir apa pun dalam PDF menggunakan metode yang disediakan oleh `FormEditor`.
+
+**Apakah ada batasan jumlah item yang dapat saya tambahkan ke kotak daftar?**  
+Tidak ada batasan inheren yang ditetapkan oleh Aspose.PDF untuk .NET, tetapi batasan praktis mungkin bergantung pada kinerja dan kegunaan.
+
+**Bagaimana cara menangani kesalahan saat bekerja dengan formulir PDF?**  
+Terapkan blok try-catch pada kode Anda untuk mengelola pengecualian dengan baik dan mencatat masalah apa pun untuk debugging.
+
+**Bisakah saya menambahkan jenis bidang lain menggunakan Aspose.PDF?**  
+Tentu saja! Aspose.PDF mendukung berbagai jenis bidang, termasuk kotak teks, kotak centang, tombol radio, dan banyak lagi.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)
 - [Unduh](https://releases.aspose.com/pdf/net/)

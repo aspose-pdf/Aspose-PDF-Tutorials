@@ -147,16 +147,21 @@ You've mastered exporting PDF form data to XFDF using Aspose.PDF for .NET. With 
 - Explore additional features offered by Aspose.PDF like document manipulation or conversion.
 
 ## FAQ Section
-1. **Can I use Aspose.PDF for free?**
-   - Yes, start with a free trial and request a temporary license if needed.
-2. **How do I handle non-fillable PDFs?**
-   - Non-fillable PDFs cannot be exported to XFDF as they lack form fields. Ensure your PDF is fillable before attempting export.
-3. **What file formats can Aspose.PDF convert from or to?**
-   - Beyond PDF, Aspose.PDF supports various document formats including Word and Excel.
-4. **Does exporting data affect the original PDF?**
-   - No, exporting doesn't modify the original PDF; it extracts information without altering the source file.
-5. **What if my output XFDF is empty?**
-   - Ensure your input PDF contains form fields with entered data. Empty or non-fillable forms result in an empty XFDF.
+
+**Can I use Aspose.PDF for free?**  
+Yes, start with a free trial and request a temporary license if needed.
+
+**How do I handle non-fillable PDFs?**  
+Non-fillable PDFs cannot be exported to XFDF as they lack form fields. Ensure your PDF is fillable before attempting export.
+
+**What file formats can Aspose.PDF convert from or to?**  
+Beyond PDF, Aspose.PDF supports various document formats including Word and Excel.
+
+**Does exporting data affect the original PDF?**  
+No, exporting doesn't modify the original PDF; it extracts information without altering the source file.
+
+**What if my output XFDF is empty?**  
+Ensure your input PDF contains form fields with entered data. Empty or non-fillable forms result in an empty XFDF.
 
 ## Resources
 For further reading and resources, explore:

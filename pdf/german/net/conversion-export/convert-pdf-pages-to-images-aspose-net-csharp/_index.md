@@ -160,20 +160,20 @@ Sie haben nun gelernt, wie Sie PDF-Seiten mit Aspose.PDF für .NET in Bilder kon
 
 ## FAQ-Bereich (H2)
 
-1. **Kann ich mit Aspose.PDF PDF-Seiten in andere Bildformate konvertieren?**
-   - Ja, Sie können PDF-Seiten auch in PNG oder TIFF konvertieren, indem Sie die `JpegDevice` Klasse zur jeweiligen Geräteklasse.
+**Kann ich mit Aspose.PDF PDF-Seiten in andere Bildformate konvertieren?**  
+Ja, Sie können PDF-Seiten auch in PNG oder TIFF konvertieren, indem Sie die `JpegDevice` Klasse zur jeweiligen Geräteklasse.
 
-2. **Wie gehe ich mit Fehlern während der Konvertierung um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen effektiv abzufangen und zu behandeln.
+**Wie gehe ich mit Fehlern während der Konvertierung um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen effektiv abzufangen und zu behandeln.
 
-3. **Ist Aspose.PDF für die kommerzielle Nutzung kostenlos?**
-   - Eine Testversion ist verfügbar, für die kommerzielle Nutzung müssen Sie jedoch eine Lizenz erwerben.
+**Ist Aspose.PDF für die kommerzielle Nutzung kostenlos?**  
+Eine Testversion ist verfügbar, für die kommerzielle Nutzung müssen Sie jedoch eine Lizenz erwerben.
 
-4. **Kann ich die Bildqualität und Auflösung dynamisch anpassen?**
-   - Ja, die Parameter sind an Ihre spezifischen Anforderungen hinsichtlich Qualität und Auflösung anpassbar.
+**Kann ich die Bildqualität und Auflösung dynamisch anpassen?**  
+Ja, die Parameter sind an Ihre spezifischen Anforderungen hinsichtlich Qualität und Auflösung anpassbar.
 
-5. **Was sind einige Best Practices für die Speicherverwaltung bei großen PDFs?**
-   - Verwenden Sie Streams effizient und ziehen Sie in Erwägung, Dokumente in Teilen zu verarbeiten, wenn sie außergewöhnlich groß sind, um die Speichernutzung zu verwalten.
+**Was sind einige Best Practices für die Speicherverwaltung bei großen PDFs?**  
+Verwenden Sie Streams effizient und ziehen Sie in Erwägung, Dokumente in Teilen zu verarbeiten, wenn sie außergewöhnlich groß sind, um die Speichernutzung zu verwalten.
 
 ## Ressourcen
 

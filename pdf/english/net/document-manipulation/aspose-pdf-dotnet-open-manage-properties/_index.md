@@ -146,16 +146,21 @@ Mastering Aspose.PDF for .NET to open PDFs and manage their window properties en
 For further exploration, consider integrating these features with other systems or experimenting with additional Aspose.PDF functionalities.
 
 ## FAQ Section
-1. **What is the main purpose of using Aspose.PDF for .NET?**
-   - It simplifies PDF creation, manipulation, and management in .NET applications.
-2. **How do I install Aspose.PDF for my project?**
-   - Use NuGet Package Manager or .NET CLI as shown in the setup section.
-3. **Can I use Aspose.PDF with ASP.NET applications?**
-   - Yes, it works seamlessly with both .NET Framework and .NET Core/5+ projects.
-4. **What if I encounter limitations while using a trial version?**
-   - Request a temporary license for full functionality during your evaluation period.
-5. **Where can I find more resources on Aspose.PDF?**
-   - Visit the [official documentation](https://reference.aspose.com/pdf/net/) and explore further learning resources.
+
+**What is the main purpose of using Aspose.PDF for .NET?**  
+It simplifies PDF creation, manipulation, and management in .NET applications.
+
+**How do I install Aspose.PDF for my project?**  
+Use NuGet Package Manager or .NET CLI as shown in the setup section.
+
+**Can I use Aspose.PDF with ASP.NET applications?**  
+Yes, it works seamlessly with both .NET Framework and .NET Core/5+ projects.
+
+**What if I encounter limitations while using a trial version?**  
+Request a temporary license for full functionality during your evaluation period.
+
+**Where can I find more resources on Aspose.PDF?**  
+Visit the [official documentation](https://reference.aspose.com/pdf/net/) and explore further learning resources.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/pdf/net/).

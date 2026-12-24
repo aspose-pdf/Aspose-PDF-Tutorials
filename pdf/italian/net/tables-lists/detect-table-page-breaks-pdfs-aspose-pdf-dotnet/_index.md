@@ -196,20 +196,20 @@ Seguendo questo tutorial, hai imparato a rilevare le interruzioni di pagina nell
 
 ## Sezione FAQ (H2)
 
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Si tratta di una libreria completa che consente agli sviluppatori di creare, modificare e convertire documenti PDF utilizzando C#.
-   
-2. **Come posso gestire set di dati di grandi dimensioni senza rompere le tabelle?**
-   - Si consiglia di suddividere i dati su più pagine o di modificare il layout della tabella.
+**Che cos'è Aspose.PDF per .NET?**  
+Si tratta di una libreria completa che consente agli sviluppatori di creare, modificare e convertire documenti PDF utilizzando C#.
 
-3. **Aspose.PDF può gestire diverse versioni PDF?**
-   - Sì, supporta un'ampia gamma di specifiche PDF.
+**Come posso gestire set di dati di grandi dimensioni senza rompere le tabelle?**  
+Si consiglia di suddividere i dati su più pagine o di modificare il layout della tabella.
 
-4. **Cosa succede se i miei tavoli continuano a rompersi nonostante le regolazioni?**
-   - Verificare la presenza di problemi di formattazione nascosti e rivedere le impostazioni della struttura del documento.
+**Aspose.PDF può gestire diverse versioni PDF?**  
+Sì, supporta un'ampia gamma di specifiche PDF.
 
-5. **Aspose.PDF è compatibile con .NET Core?**
-   - Assolutamente sì, è progettato per supportare le moderne applicazioni .NET, tra cui .NET Core.
+**Cosa succede se i miei tavoli continuano a rompersi nonostante le regolazioni?**  
+Verificare la presenza di problemi di formattazione nascosti e rivedere le impostazioni della struttura del documento.
+
+**Aspose.PDF è compatibile con .NET Core?**  
+Assolutamente sì, è progettato per supportare le moderne applicazioni .NET, tra cui .NET Core.
 
 ## Risorse
 

@@ -175,9 +175,12 @@ Siguiendo esta guía, ha aprendido a firmar digitalmente archivos PDF con Aspose
 ¿Listo para llevar tus capacidades de gestión de PDF al siguiente nivel? ¡Prueba estas soluciones hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un archivo .pfx y por qué lo necesito para las firmas digitales?**
-   - Un archivo .pfx contiene una clave privada necesaria para crear certificados digitales utilizados para firmar documentos.
-2. **¿Puedo usar Aspose.PDF para firmar varios PDF a la vez?**
-   - Sí, puede recorrer varios archivos PDF y aplicar el proceso de firma de forma iterativa mediante técnicas de procesamiento por lotes.
-3. **¿Cómo manejo los diferentes tipos de permisos de acceso durante la verificación de firma?**
-   - Usar `DocMDPAccessPermissions` Especificar y verificar varios niveles de permiso al verificar documentos firmados.
+
+**¿Qué es un archivo .pfx y por qué lo necesito para las firmas digitales?**  
+Un archivo .pfx contiene una clave privada necesaria para crear certificados digitales utilizados para firmar documentos.
+
+**¿Puedo usar Aspose.PDF para firmar varios PDF a la vez?**  
+Sí, puede recorrer varios archivos PDF y aplicar el proceso de firma de forma iterativa mediante técnicas de procesamiento por lotes.
+
+**¿Cómo manejo los diferentes tipos de permisos de acceso durante la verificación de firma?**  
+Usar `DocMDPAccessPermissions` Especificar y verificar varios niveles de permiso al verificar documentos firmados.

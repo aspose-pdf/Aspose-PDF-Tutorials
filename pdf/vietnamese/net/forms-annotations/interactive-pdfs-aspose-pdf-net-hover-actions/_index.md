@@ -184,11 +184,11 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy triển khai những ý tưởng n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng tính năng này trong bất kỳ ứng dụng .NET nào không?**
-   - Có, miễn là ứng dụng của bạn có thể chạy mã C# và thiết lập được môi trường cần thiết thì bạn có thể triển khai các tính năng này.
+**Tôi có thể sử dụng tính năng này trong bất kỳ ứng dụng .NET nào không?**  
+Có, miễn là ứng dụng của bạn có thể chạy mã C# và thiết lập được môi trường cần thiết thì bạn có thể triển khai các tính năng này.
 
-3. **Một số vấn đề thường gặp khi thêm tính tương tác vào PDF là gì?**
-   - Các vấn đề thường gặp bao gồm định vị không đúng các thành phần hoặc hành động không kích hoạt do thuộc tính được cấu hình sai. Đảm bảo tất cả tọa độ và cài đặt được xác minh theo bố cục tài liệu của bạn.
+**Một số vấn đề thường gặp khi thêm tính tương tác vào PDF là gì?**  
+Các vấn đề thường gặp bao gồm định vị không đúng các thành phần hoặc hành động không kích hoạt do thuộc tính được cấu hình sai. Đảm bảo tất cả tọa độ và cài đặt được xác minh theo bố cục tài liệu của bạn.

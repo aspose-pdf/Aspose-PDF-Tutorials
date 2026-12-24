@@ -160,20 +160,20 @@ Dans ce guide, vous avez appris à enrichir vos documents PDF avec des liens cli
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet, l'interface de ligne de commande ou téléchargez directement depuis [Page de téléchargement d'Aspose](https://releases.aspose.com/pdf/net/).
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet, l'interface de ligne de commande ou téléchargez directement depuis [Page de téléchargement d'Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **Puis-je ajouter des liens vers des URL externes à l'aide d'Aspose.PDF ?**
-   - Oui, configurez le `LaunchAction` avec une URL au lieu d'un chemin de document.
+**Puis-je ajouter des liens vers des URL externes à l'aide d'Aspose.PDF ?**  
+Oui, configurez le `LaunchAction` avec une URL au lieu d'un chemin de document.
 
-3. **Que faire si mon lien n'est pas cliquable dans la visionneuse PDF ?**
-   - Assurez-vous que votre visionneuse prend en charge les fonctionnalités interactives et que l'annotation est correctement configurée.
+**Que faire si mon lien n'est pas cliquable dans la visionneuse PDF ?**  
+Assurez-vous que votre visionneuse prend en charge les fonctionnalités interactives et que l'annotation est correctement configurée.
 
-4. **Existe-t-il une limite au nombre de liens que je peux ajouter à un PDF ?**
-   - Les performances peuvent varier en fonction des ressources système ; testez avec un grand nombre de liens si nécessaire.
+**Existe-t-il une limite au nombre de liens que je peux ajouter à un PDF ?**  
+Les performances peuvent varier en fonction des ressources système ; testez avec un grand nombre de liens si nécessaire.
 
-5. **Comment gérer les licences pour Aspose.PDF ?**
-   - Suivez les étapes de la section « Acquisition de licence » pour les licences temporaires ou complètes.
+**Comment gérer les licences pour Aspose.PDF ?**  
+Suivez les étapes de la section « Acquisition de licence » pour les licences temporaires ou complètes.
 
 ## Ressources
 

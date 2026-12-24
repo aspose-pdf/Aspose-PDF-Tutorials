@@ -139,16 +139,21 @@ W tym samouczku omówiliśmy, jak pobierać różne właściwości ze stron PDF 
 Gotowy do eksperymentowania? Spróbuj wdrożyć to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jaka jest różnica między ArtBox i MediaBox?**
-   - *ArtBox* definiuje obszar przeznaczony do wyświetlania treści, podczas gdy *Skrzynka mediowa* reprezentuje pełny fizyczny rozmiar strony, łącznie z obszarami niemożliwymi do druku.
-2. **Czy mogę wyodrębnić właściwości ze wszystkich stron dokumentu PDF?**
-   - Tak, powtórz `pdfDocument.Pages` aby uzyskać dostęp i pobrać właściwości z każdej strony osobno.
-3. **Jak obsługiwać zaszyfrowane pliki PDF za pomocą Aspose.PDF dla platformy .NET?**
-   - Użyj `Decrypt()` Jeśli masz uprawnienia dostępu do treści lub korzystasz z danych uwierzytelniających udostępnionych przez właściciela dokumentu, skorzystaj z tej metody.
-4. **Jakie są najczęstsze problemy przy pobieraniu właściwości pliku PDF?**
-   - Nieprawidłowe ścieżki plików, nieobsługiwane formaty PDF i brakujące zależności mogą prowadzić do błędów. Upewnij się, że wszystkie wymagania wstępne są spełnione przed uruchomieniem kodu.
-5. **Czy istnieje ograniczenie liczby stron, które mogę przetworzyć za pomocą Aspose.PDF dla platformy .NET?**
-   - Nie ma ograniczenia liczby stron, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności dokumentu.
+
+**Jaka jest różnica między ArtBox i MediaBox?**  
+*ArtBox* definiuje obszar przeznaczony do wyświetlania treści, podczas gdy *Skrzynka mediowa* reprezentuje pełny fizyczny rozmiar strony, łącznie z obszarami niemożliwymi do druku.
+
+**Czy mogę wyodrębnić właściwości ze wszystkich stron dokumentu PDF?**  
+Tak, powtórz `pdfDocument.Pages` aby uzyskać dostęp i pobrać właściwości z każdej strony osobno.
+
+**Jak obsługiwać zaszyfrowane pliki PDF za pomocą Aspose.PDF dla platformy .NET?**  
+Użyj `Decrypt()` Jeśli masz uprawnienia dostępu do treści lub korzystasz z danych uwierzytelniających udostępnionych przez właściciela dokumentu, skorzystaj z tej metody.
+
+**Jakie są najczęstsze problemy przy pobieraniu właściwości pliku PDF?**  
+Nieprawidłowe ścieżki plików, nieobsługiwane formaty PDF i brakujące zależności mogą prowadzić do błędów. Upewnij się, że wszystkie wymagania wstępne są spełnione przed uruchomieniem kodu.
+
+**Czy istnieje ograniczenie liczby stron, które mogę przetworzyć za pomocą Aspose.PDF dla platformy .NET?**  
+Nie ma ograniczenia liczby stron, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności dokumentu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

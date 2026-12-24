@@ -181,20 +181,21 @@ Tạo PDF gắn thẻ đa ngôn ngữ với Aspose.PDF cho .NET đảm bảo tà
 Để nâng cao hơn nữa kỹ năng của bạn, hãy khám phá các tính năng khác như chữ ký số hoặc mã hóa để cải thiện tính bảo mật và chức năng.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào tôi có thể nhận được bản dùng thử miễn phí Aspose.PDF cho .NET?**
-   Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/net/) để tải xuống giấy phép tạm thời của bạn.
 
-2. **Tôi có thể tạo tệp PDF được gắn thẻ bằng ngôn ngữ khác ngoài những ngôn ngữ được trình bày không?**
-   Có, bạn có thể chỉ định bất kỳ ngôn ngữ nào bằng cách sử dụng thẻ ngôn ngữ BCP 47 phù hợp.
+**Làm thế nào tôi có thể nhận được bản dùng thử miễn phí Aspose.PDF cho .NET?**  
+Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/net/) để tải xuống giấy phép tạm thời của bạn.
 
-3. **Một số vấn đề thường gặp khi làm việc với tệp PDF đa ngôn ngữ là gì?**
-   Đảm bảo tất cả các thành phần văn bản đều có thuộc tính ngôn ngữ được chỉ định để tránh trình đọc màn hình hiểu sai.
+**Tôi có thể tạo tệp PDF được gắn thẻ bằng ngôn ngữ khác ngoài những ngôn ngữ được trình bày không?**  
+Có, bạn có thể chỉ định bất kỳ ngôn ngữ nào bằng cách sử dụng thẻ ngôn ngữ BCP 47 phù hợp.
 
-4. **Có cách nào để tự động gắn thẻ trong các tài liệu lớn không?**
-   Hãy cân nhắc sử dụng các tính năng tự động hóa của Aspose.PDF hoặc tích hợp các tập lệnh tùy chỉnh để xử lý hàng loạt tài liệu.
+**Một số vấn đề thường gặp khi làm việc với tệp PDF đa ngôn ngữ là gì?**  
+Đảm bảo tất cả các thành phần văn bản đều có thuộc tính ngôn ngữ được chỉ định để tránh trình đọc màn hình hiểu sai.
 
-5. **Tôi có thể sử dụng thư viện này cho tác vụ chuyển đổi PDF không?**
-   Hoàn toàn đúng! Aspose.PDF hỗ trợ chuyển đổi giữa nhiều định dạng tệp khác nhau, nâng cao tiện ích của nó trên nhiều dự án.
+**Có cách nào để tự động gắn thẻ trong các tài liệu lớn không?**  
+Hãy cân nhắc sử dụng các tính năng tự động hóa của Aspose.PDF hoặc tích hợp các tập lệnh tùy chỉnh để xử lý hàng loạt tài liệu.
+
+**Tôi có thể sử dụng thư viện này cho tác vụ chuyển đổi PDF không?**  
+Hoàn toàn đúng! Aspose.PDF hỗ trợ chuyển đổi giữa nhiều định dạng tệp khác nhau, nâng cao tiện ích của nó trên nhiều dự án.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

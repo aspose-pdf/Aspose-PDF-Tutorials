@@ -196,20 +196,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan észlelheted a táblázatos oldalt�
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását és konvertálását C# használatával.
-   
-2. **Hogyan kezelhetek nagy adathalmazokat táblák felbontása nélkül?**
-   - Fontolja meg az adatok több oldalra való felosztását, vagy a táblázat elrendezésének módosítását.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását és konvertálását C# használatával.
 
-3. **Az Aspose.PDF képes kezelni a különböző PDF-verziókat?**
-   - Igen, a PDF-specifikációk széles skáláját támogatja.
+**Hogyan kezelhetek nagy adathalmazokat táblák felbontása nélkül?**  
+Fontolja meg az adatok több oldalra való felosztását, vagy a táblázat elrendezésének módosítását.
 
-4. **Mi van, ha az asztalaim a beállítás ellenére is eltörnek?**
-   - Keressen rejtett formázási problémákat, és tekintse át a dokumentum szerkezeti beállításait.
+**Az Aspose.PDF képes kezelni a különböző PDF-verziókat?**  
+Igen, a PDF-specifikációk széles skáláját támogatja.
 
-5. **Az Aspose.PDF kompatibilis a .NET Core-ral?**
-   - Abszolút, úgy tervezték, hogy támogassa a modern .NET alkalmazásokat, beleértve a .NET Core-t is.
+**Mi van, ha az asztalaim a beállítás ellenére is eltörnek?**  
+Keressen rejtett formázási problémákat, és tekintse át a dokumentum szerkezeti beállításait.
+
+**Az Aspose.PDF kompatibilis a .NET Core-ral?**  
+Abszolút, úgy tervezték, hogy támogassa a modern .NET alkalmazásokat, beleértve a .NET Core-t is.
 
 ## Erőforrás
 

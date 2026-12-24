@@ -129,16 +129,21 @@ Sie haben gelernt, wie Sie mit Aspose.PDF für Java Seitenzahlen in PDF-Dokument
 **Nächste Schritte**: Entdecken Sie weitere Funktionen von Aspose.PDF, wie Textextraktion oder PDF-Konvertierung, um Ihre Möglichkeiten zur Dokumentverarbeitung zu erweitern.
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen Vordergrund- und Hintergrundstempeln?**
-   - Vordergrundstempel werden über dem Inhalt angezeigt, während Hintergrundstempel dahinter liegen.
-2. **Kann ich die Schriftart der Seitenzahlen ändern?**
-   - Ja, verwenden `FontRepository` um verschiedene Schriftarten und Stile auszuwählen.
-3. **Wie kann ich große PDF-Dateien effizient verarbeiten?**
-   - Nutzen Sie die Speicherverwaltungsfunktionen von Aspose.PDF und optimieren Sie Ihren Code für eine bessere Leistung.
-4. **Was ist, wenn mein Dokumentverzeichnispfad falsch ist?**
-   - Überprüfen Sie die Pfade in `dataDir` Und `outputDir`.
-5. **Kann ich das Seitenzahlenformat weiter anpassen?**
-   - Ja, ändern Sie das Zeichenfolgenformat innerhalb `setFormat()` ganz nach Ihren Wünschen.
+
+**Was ist der Unterschied zwischen Vordergrund- und Hintergrundstempeln?**  
+Vordergrundstempel werden über dem Inhalt angezeigt, während Hintergrundstempel dahinter liegen.
+
+**Kann ich die Schriftart der Seitenzahlen ändern?**  
+Ja, verwenden `FontRepository` um verschiedene Schriftarten und Stile auszuwählen.
+
+**Wie kann ich große PDF-Dateien effizient verarbeiten?**  
+Nutzen Sie die Speicherverwaltungsfunktionen von Aspose.PDF und optimieren Sie Ihren Code für eine bessere Leistung.
+
+**Was ist, wenn mein Dokumentverzeichnispfad falsch ist?**  
+Überprüfen Sie die Pfade in `dataDir` Und `outputDir`.
+
+**Kann ich das Seitenzahlenformat weiter anpassen?**  
+Ja, ändern Sie das Zeichenfolgenformat innerhalb `setFormat()` ganz nach Ihren Wünschen.
 
 ## Ressourcen
 - [Aspose.PDF Java-Dokumentation](https://reference.aspose.com/pdf/java/)

@@ -139,16 +139,21 @@ Genom att följa den här handledningen har du lärt dig hur du bäddar in anpas
 För att fortsätta utforska Aspose.PDF:s möjligheter, överväg att utforska andra funktioner som formulärhantering eller digitala signaturer. Börja implementera dessa tekniker idag för att förbättra dina dokumenthanteringsarbetsflöden!
 
 ## FAQ-sektion
-1. **Kan jag bädda in flera anpassade teckensnitt i en PDF?**
-   - Ja, du kan bädda in flera anpassade teckensnitt genom att konfigurera flera `TextState` objekt med olika typsnitt.
-2. **Vad händer om mitt inbäddade teckensnitt inte visas korrekt på en annan dator?**
-   - Se till att typsnittet är korrekt licensierat för inbäddning och att alla nödvändiga tecken finns med.
-3. **Hur hanterar jag licensiering för kommersiell användning av Aspose.PDF?**
-   - Köp en licens från [Asposes webbplats](https://purchase.aspose.com/buy) för att ta bort begränsningar i testperioden.
-4. **Är det möjligt att automatisera den här processen i en batchoperation?**
-   - Ja, du kan skriva skript för att generera flera PDF-filer med inbäddade teckensnitt programmatiskt.
-5. **Vilka alternativ finns det till Aspose.PDF för att bädda in anpassade teckensnitt?**
-   - Andra bibliotek som iText eller Apache PDFBox erbjuder också funktioner för inbäddning av teckensnitt.
+
+**Kan jag bädda in flera anpassade teckensnitt i en PDF?**  
+Ja, du kan bädda in flera anpassade teckensnitt genom att konfigurera flera `TextState` objekt med olika typsnitt.
+
+**Vad händer om mitt inbäddade teckensnitt inte visas korrekt på en annan dator?**  
+Se till att typsnittet är korrekt licensierat för inbäddning och att alla nödvändiga tecken finns med.
+
+**Hur hanterar jag licensiering för kommersiell användning av Aspose.PDF?**  
+Köp en licens från [Asposes webbplats](https://purchase.aspose.com/buy) för att ta bort begränsningar i testperioden.
+
+**Är det möjligt att automatisera den här processen i en batchoperation?**  
+Ja, du kan skriva skript för att generera flera PDF-filer med inbäddade teckensnitt programmatiskt.
+
+**Vilka alternativ finns det till Aspose.PDF för att bädda in anpassade teckensnitt?**  
+Andra bibliotek som iText eller Apache PDFBox erbjuder också funktioner för inbäddning av teckensnitt.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

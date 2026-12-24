@@ -195,20 +195,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld k
 
 ## GYIK szekció
 
-1. **Hogyan adhatok hozzá háromnál több lehetőséget egy választógomb mezőben?**
-   - Annyi opciót adhatsz hozzá, amennyire szükséged van továbbiak létrehozásával `RadioButtonOptionField` példányok és azok hozzáadása a szülőhöz `RadioButtonField`.
+**Hogyan adhatok hozzá háromnál több lehetőséget egy választógomb mezőben?**  
+Annyi opciót adhatsz hozzá, amennyire szükséged van továbbiak létrehozásával `RadioButtonOptionField` példányok és azok hozzáadása a szülőhöz `RadioButtonField`.
 
-2. **Meg tudom változtatni a rádiógombok megjelenését?**
-   - Igen, testreszabhatja a szegély színeit és szélességét olyan tulajdonságok használatával, mint például `Characteristics.Border`.
+**Meg tudom változtatni a rádiógombok megjelenését?**  
+Igen, testreszabhatja a szegély színeit és szélességét olyan tulajdonságok használatával, mint például `Characteristics.Border`.
 
-3. **Ingyenesen használható az Aspose.PDF?**
-   - Próbaverzió érhető el kiértékelési célokra, de a teljes funkcionalitás eléréséhez licencet kell vásárolni.
+**Ingyenesen használható az Aspose.PDF?**  
+Próbaverzió érhető el kiértékelési célokra, de a teljes funkcionalitás eléréséhez licencet kell vásárolni.
 
-4. **Integrálhatom az Aspose.PDF-et más .NET könyvtárakkal?**
-   - Abszolút! Az Aspose.PDF zökkenőmentesen működik számos népszerű .NET könyvtárral együtt.
+**Integrálhatom az Aspose.PDF-et más .NET könyvtárakkal?**  
+Abszolút! Az Aspose.PDF zökkenőmentesen működik számos népszerű .NET könyvtárral együtt.
 
-5. **Mi van, ha a PDF űrlapmezőim nem jelennek meg megfelelően?**
-   - Ellenőrizd a választógomb mezők koordinátáit és méreteit, hogy biztosan illeszkedjenek az oldal határain belülre.
+**Mi van, ha a PDF űrlapmezőim nem jelennek meg megfelelően?**  
+Ellenőrizd a választógomb mezők koordinátáit és méreteit, hogy biztosan illeszkedjenek az oldal határain belülre.
 
 ## Erőforrás
 

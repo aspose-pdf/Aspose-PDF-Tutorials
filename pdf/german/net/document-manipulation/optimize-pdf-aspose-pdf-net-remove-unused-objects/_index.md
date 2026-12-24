@@ -115,16 +115,21 @@ In dieser Anleitung erfahren Sie, wie Sie Ihre PDF-Dateien optimieren, indem Sie
 Bereit für den nächsten Schritt? Experimentieren Sie mit weiteren Funktionen von Aspose.PDF oder erkunden Sie Integrationsmöglichkeiten, um Ihre Dokumentenmanagementlösungen zu verbessern!
 
 ## FAQ-Bereich
-1. **Kann ich bestimmte Objekte entfernen, anstatt alle nicht verwendeten?**
-   - Während `RemoveUnusedObjects` entfernt alle nicht verwendeten Elemente. Sie können die Objektentfernung anpassen, indem Sie die PDF-Strukturen manuell bearbeiten, um mehr Kontrolle zu haben.
-2. **Wie behandelt Aspose.PDF verschlüsselte Dokumente während der Optimierung?**
-   - Verschlüsselte Dokumente können optimiert werden, solange der Entschlüsselungsschlüssel verfügbar ist.
-3. **Ist dieses Verfahren für die Stapelverarbeitung mehrerer PDFs geeignet?**
-   - Ja, Sie können eine Schleife implementieren, um mehrere Dateien nacheinander zu verarbeiten.
-4. **Was soll ich tun, wenn die Integrität meines Dokuments nach der Optimierung beeinträchtigt ist?**
-   - Stellen Sie sicher, dass alle wichtigen Inhalte erhalten bleiben, indem Sie die Ausgabe überprüfen und die Einstellungen nach Bedarf anpassen.
-5. **Kann Aspose.PDF in vorhandene .NET-Anwendungen integriert werden?**
-   - Auf jeden Fall, es ist für die nahtlose Integration mit .NET-Projekten konzipiert, um die Funktionalität zu verbessern.
+
+**Kann ich bestimmte Objekte entfernen, anstatt alle nicht verwendeten?**  
+Während `RemoveUnusedObjects` entfernt alle nicht verwendeten Elemente. Sie können die Objektentfernung anpassen, indem Sie die PDF-Strukturen manuell bearbeiten, um mehr Kontrolle zu haben.
+
+**Wie behandelt Aspose.PDF verschlüsselte Dokumente während der Optimierung?**  
+Verschlüsselte Dokumente können optimiert werden, solange der Entschlüsselungsschlüssel verfügbar ist.
+
+**Ist dieses Verfahren für die Stapelverarbeitung mehrerer PDFs geeignet?**  
+Ja, Sie können eine Schleife implementieren, um mehrere Dateien nacheinander zu verarbeiten.
+
+**Was soll ich tun, wenn die Integrität meines Dokuments nach der Optimierung beeinträchtigt ist?**  
+Stellen Sie sicher, dass alle wichtigen Inhalte erhalten bleiben, indem Sie die Ausgabe überprüfen und die Einstellungen nach Bedarf anpassen.
+
+**Kann Aspose.PDF in vorhandene .NET-Anwendungen integriert werden?**  
+Auf jeden Fall, es ist für die nahtlose Integration mit .NET-Projekten konzipiert, um die Funktionalität zu verbessern.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose PDF-Referenz](https://reference.aspose.com/pdf/net/)

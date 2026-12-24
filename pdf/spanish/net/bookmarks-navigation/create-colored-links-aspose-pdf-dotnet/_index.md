@@ -153,16 +153,20 @@ Explore más funciones de Aspose.PDF o experimente con diferentes configuracione
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF?**
-   - Una potente biblioteca para crear y manipular archivos PDF en aplicaciones .NET.
-2. **¿Cómo cambio el color de un enlace en un PDF?**
-   - Utilice el `Color` parámetro en el `CreateApplicationLink` Método para especificar el color deseado.
-3. **¿Puedo agregar enlaces a documentos existentes?**
-   - Sí, usar `PdfContentEditor` para abrir y modificar un archivo PDF existente.
-4. **¿Cuáles son algunos problemas comunes al utilizar Aspose.PDF?**
-   - Asegúrese de que todas las dependencias estén instaladas correctamente y verifique si hay errores de sintaxis en su código.
-5. **¿Cómo puedo optimizar el rendimiento de mi aplicación de procesamiento de PDF?**
-   - Administre los recursos de manera eficiente, utilice operaciones por lotes cuando sea posible y escriba código limpio y eficiente.
+**¿Qué es Aspose.PDF?**  
+Una potente biblioteca para crear y manipular archivos PDF en aplicaciones .NET.
+
+**¿Cómo cambio el color de un enlace en un PDF?**  
+Utilice el `Color` parámetro en el `CreateApplicationLink` Método para especificar el color deseado.
+
+**¿Puedo agregar enlaces a documentos existentes?**  
+Sí, usar `PdfContentEditor` para abrir y modificar un archivo PDF existente.
+
+**¿Cuáles son algunos problemas comunes al utilizar Aspose.PDF?**  
+Asegúrese de que todas las dependencias estén instaladas correctamente y verifique si hay errores de sintaxis en su código.
+
+**¿Cómo puedo optimizar el rendimiento de mi aplicación de procesamiento de PDF?**  
+Administre los recursos de manera eficiente, utilice operaciones por lotes cuando sea posible y escriba código limpio y eficiente.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

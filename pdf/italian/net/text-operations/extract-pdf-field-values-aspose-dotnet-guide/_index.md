@@ -151,16 +151,20 @@ Pronti per iniziare? Andate su [Documentazione di Aspose](https://reference.aspo
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.PDF per .NET?**
-   - Aspose.PDF per .NET è una potente libreria per creare, modificare ed estrarre dati da documenti PDF nelle applicazioni C#.
-2. **Posso estrarre valori da PDF protetti da password?**
-   - Sì, ma prima dovrai sbloccare il documento utilizzando le funzionalità di decrittazione di Aspose.PDF.
-3. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Utilizzare l'elaborazione batch e garantire una corretta gestione della memoria con `Dispose()` chiamate.
-4. **Quali tipi di campi modulo possono essere estratti?**
-   - Tutti i tipi di campi modulo standard, tra cui caselle di testo, pulsanti di scelta, caselle di controllo e altro ancora.
-5. **Aspose.PDF per .NET è adatto all'uso commerciale?**
-   - Assolutamente sì, ma assicurati di avere una licenza adatta alle tue esigenze di utilizzo.
+**A cosa serve Aspose.PDF per .NET?**  
+Aspose.PDF per .NET è una potente libreria per creare, modificare ed estrarre dati da documenti PDF nelle applicazioni C#.
+
+**Posso estrarre valori da PDF protetti da password?**  
+Sì, ma prima dovrai sbloccare il documento utilizzando le funzionalità di decrittazione di Aspose.PDF.
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Utilizzare l'elaborazione batch e garantire una corretta gestione della memoria con `Dispose()` chiamate.
+
+**Quali tipi di campi modulo possono essere estratti?**  
+Tutti i tipi di campi modulo standard, tra cui caselle di testo, pulsanti di scelta, caselle di controllo e altro ancora.
+
+**Aspose.PDF per .NET è adatto all'uso commerciale?**  
+Assolutamente sì, ma assicurati di avere una licenza adatta alle tue esigenze di utilizzo.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/pdf/net/)

@@ -139,16 +139,21 @@ För att utforska vad Aspose.PDF har att erbjuda ytterligare, överväg att expe
 Vi uppmuntrar er att prova lösningen som diskuterats idag i era projekt och se hur den kan förbättra era dokumentskapandeprocesser. Lycka till med kodningen!
 
 ## FAQ-sektion
-1. **Hur säkerställer jag att min taggade PDF är tillgänglig?**
-   - Använd meningsfulla titlar, språkinställningar och strukturerade taggar för att förbättra tillgängligheten.
-2. **Kan jag formatera flera textelement inom ett enda stycke?**
-   - Ja, du kan använda olika stilar på textspann med hjälp av `SpanElement`.
-3. **Vilka är vanliga problem när man formaterar text i PDF-filer?**
-   - Vanliga problem inkluderar felaktiga färgkoder eller teckenstorlekar; se till att dessa parametrar följer rätt format.
-4. **Är Aspose.PDF kompatibel med alla .NET-versioner?**
-   - Ja, den stöder ett brett utbud av .NET-ramverk och .NET Core.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Asposes PDF-forum](https://forum.aspose.com/c/pdf/10) för stöd från gemenskapen eller konsultera den officiella dokumentationen.
+
+**Hur säkerställer jag att min taggade PDF är tillgänglig?**  
+Använd meningsfulla titlar, språkinställningar och strukturerade taggar för att förbättra tillgängligheten.
+
+**Kan jag formatera flera textelement inom ett enda stycke?**  
+Ja, du kan använda olika stilar på textspann med hjälp av `SpanElement`.
+
+**Vilka är vanliga problem när man formaterar text i PDF-filer?**  
+Vanliga problem inkluderar felaktiga färgkoder eller teckenstorlekar; se till att dessa parametrar följer rätt format.
+
+**Är Aspose.PDF kompatibel med alla .NET-versioner?**  
+Ja, den stöder ett brett utbud av .NET-ramverk och .NET Core.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Asposes PDF-forum](https://forum.aspose.com/c/pdf/10) för stöd från gemenskapen eller konsultera den officiella dokumentationen.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Asposes PDF-dokumentation](https://reference.aspose.com/pdf/net/)

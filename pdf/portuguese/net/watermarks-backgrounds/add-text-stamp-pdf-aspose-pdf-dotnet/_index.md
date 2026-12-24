@@ -142,16 +142,20 @@ Neste tutorial, você aprendeu a adicionar um carimbo de texto a arquivos PDF us
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os requisitos de sistema para usar o Aspose.PDF?**
-   - É necessário .NET Framework 4.0+ ou .NET Core/.NET 5+.
-2. **Posso adicionar imagens em vez de texto como carimbo?**
-   - Sim, você pode usar `stamp.BindImage` para definir um carimbo de imagem.
-3. **Como faço para remover um carimbo de um PDF?**
-   - O Aspose.PDF não oferece suporte direto à remoção de carimbos; considere reprocessar o documento sem adicionar o carimbo indesejado.
-4. **Existe alguma limitação no tamanho do arquivo ao usar o Aspose.PDF para .NET?**
-   - Embora geralmente robusto, o desempenho pode variar com arquivos muito grandes.
-5. **Onde posso encontrar documentação mais detalhada?**
-   - Visita [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/net/).
+**Quais são os requisitos de sistema para usar o Aspose.PDF?**  
+É necessário .NET Framework 4.0+ ou .NET Core/.NET 5+.
+
+**Posso adicionar imagens em vez de texto como carimbo?**  
+Sim, você pode usar `stamp.BindImage` para definir um carimbo de imagem.
+
+**Como faço para remover um carimbo de um PDF?**  
+O Aspose.PDF não oferece suporte direto à remoção de carimbos; considere reprocessar o documento sem adicionar o carimbo indesejado.
+
+**Existe alguma limitação no tamanho do arquivo ao usar o Aspose.PDF para .NET?**  
+Embora geralmente robusto, o desempenho pode variar com arquivos muito grandes.
+
+**Onde posso encontrar documentação mais detalhada?**  
+Visita [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/net/).
 
 ## Recursos
 - **Documentação**: [Aspose PDF para documentos .NET](https://reference.aspose.com/pdf/net/)

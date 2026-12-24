@@ -163,20 +163,20 @@ Gotowy, żeby to wypróbować? Zanurz się w [Dokumentacja Aspose.PDF](https://r
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF na macOS?**
-   - Użyj środowiska .NET Core i wykonaj opisane powyżej kroki instalacji, korzystając ze zgodnego menedżera pakietów.
+**Jak zainstalować Aspose.PDF na macOS?**  
+Użyj środowiska .NET Core i wykonaj opisane powyżej kroki instalacji, korzystając ze zgodnego menedżera pakietów.
 
-2. **Czy mogę konwertować pliki PDF chronione hasłem?**
-   - Tak, możesz ładować zabezpieczone pliki PDF, podając wymagane hasła podczas ładowania dokumentu.
+**Czy mogę konwertować pliki PDF chronione hasłem?**  
+Tak, możesz ładować zabezpieczone pliki PDF, podając wymagane hasła podczas ładowania dokumentu.
 
-3. **Czy można dostosować jakość obrazu w trybie slajdów jako obrazów?**
-   - Chociaż Aspose.PDF umożliwia wyświetlanie slajdów w formie obrazów, dalsza regulacja jakości obrazu może wymagać późniejszej obróbki przy użyciu innej biblioteki lub narzędzia.
+**Czy można dostosować jakość obrazu w trybie slajdów jako obrazów?**  
+Chociaż Aspose.PDF umożliwia wyświetlanie slajdów w formie obrazów, dalsza regulacja jakości obrazu może wymagać późniejszej obróbki przy użyciu innej biblioteki lub narzędzia.
 
-4. **Jakie są wymagania systemowe dla uruchomienia Aspose.PDF?**
-   - Upewnij się, że posiadasz zgodne środowisko .NET i wystarczającą ilość pamięci do obsługi zadań przetwarzania dokumentów.
+**Jakie są wymagania systemowe dla uruchomienia Aspose.PDF?**  
+Upewnij się, że posiadasz zgodne środowisko .NET i wystarczającą ilość pamięci do obsługi zadań przetwarzania dokumentów.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) aby uzyskać pomoc w rozwiązaniu problemów, z którymi się borykasz.
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) aby uzyskać pomoc w rozwiązaniu problemów, z którymi się borykasz.
 
 ## Zasoby
 - **Dokumentacja**:Więcej szczegółów znajdziesz na [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

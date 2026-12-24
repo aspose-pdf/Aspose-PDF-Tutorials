@@ -151,16 +151,20 @@ Bu kılavuzda, Java için Aspose.PDF kullanarak PDF görüntüleyici tercihlerin
 
 ## SSS Bölümü
 
-1. **Java için Aspose.PDF nedir?**
-   - Geliştiricilerin Java uygulamalarında PDF belgeleri oluşturmasına, değiştirmesine ve düzenlemesine olanak tanıyan bir kütüphane.
-2. **Görüntüleyici tercihlerini değiştirmeye nasıl başlayabilirim?**
-   - Projenize Aspose.PDF'yi eklemek için kurulum adımlarını izleyin, ardından şunu kullanın: `PdfContentEditor` Yukarıda gösterildiği gibi.
-3. **Birden fazla görüntüleyici tercihini aynı anda değiştirebilir miyim?**
-   - Evet, birden fazla kişiyi arayabilirsiniz `changeViewerPreference` Yöntemleri tek bir PDF belgesi üzerinde sırayla uygulayın.
-4. **Aspose.PDF ile PDF'leri düzenlerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın zorluklar arasında hatalı dosya yolları ve dosya işlemleri sırasında istisnaların işlenmesi yer alır.
-5. **Büyük PDF dosyaları için destek var mı?**
-   - Evet, Aspose.PDF büyük dosyaları verimli bir şekilde işlemek için tasarlanmıştır, ancak sistem kaynaklarınızın yeterli olduğundan emin olun.
+**Java için Aspose.PDF nedir?**  
+Geliştiricilerin Java uygulamalarında PDF belgeleri oluşturmasına, değiştirmesine ve düzenlemesine olanak tanıyan bir kütüphane.
+
+**Görüntüleyici tercihlerini değiştirmeye nasıl başlayabilirim?**  
+Projenize Aspose.PDF'yi eklemek için kurulum adımlarını izleyin, ardından şunu kullanın: `PdfContentEditor` Yukarıda gösterildiği gibi.
+
+**Birden fazla görüntüleyici tercihini aynı anda değiştirebilir miyim?**  
+Evet, birden fazla kişiyi arayabilirsiniz `changeViewerPreference` Yöntemleri tek bir PDF belgesi üzerinde sırayla uygulayın.
+
+**Aspose.PDF ile PDF'leri düzenlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında hatalı dosya yolları ve dosya işlemleri sırasında istisnaların işlenmesi yer alır.
+
+**Büyük PDF dosyaları için destek var mı?**  
+Evet, Aspose.PDF büyük dosyaları verimli bir şekilde işlemek için tasarlanmıştır, ancak sistem kaynaklarınızın yeterli olduğundan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/java/)

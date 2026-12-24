@@ -144,20 +144,20 @@ Az Aspose.PDF for .NET hatékony funkciói közé tartozik az egyéni oldalmarg�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását és konvertálását .NET alkalmazásokban.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, módosítását és konvertálását .NET alkalmazásokban.
 
-2. **Beállíthatok különböző margókat minden oldalhoz?**
-   - Igen, testreszabhatja a `Margin` tulajdonságokat külön-külön a dokumentum minden oldalához.
+**Beállíthatok különböző margókat minden oldalhoz?**  
+Igen, testreszabhatja a `Margin` tulajdonságokat külön-külön a dokumentum minden oldalához.
 
-3. **Hogyan biztosíthatom, hogy a vonalaim láthatóak legyenek a háttér előtt?**
-   - Állítsd be a vonal színét kontrasztos árnyalatra a `Color` a tulajdona `Line` objektum.
+**Hogyan biztosíthatom, hogy a vonalaim láthatóak legyenek a háttér előtt?**  
+Állítsd be a vonal színét kontrasztos árnyalatra a `Color` a tulajdona `Line` objektum.
 
-4. **Ingyenesen használható az Aspose.PDF?**
-   - Használhatod ideiglenes licenccel, vagy megvásárolhatod a teljes verziót a kibővített funkciókért és támogatásért.
+**Ingyenesen használható az Aspose.PDF?**  
+Használhatod ideiglenes licenccel, vagy megvásárolhatod a teljes verziót a kibővített funkciókért és támogatásért.
 
-5. **Rajzolhatok más alakzatokat is a vonalakon kívül?**
-   - Az Aspose.PDF természetesen különféle alakzatokat támogat, például téglalapokat, ellipsziseket és sokszögeket.
+**Rajzolhatok más alakzatokat is a vonalakon kívül?**  
+Az Aspose.PDF természetesen különféle alakzatokat támogat, például téglalapokat, ellipsziseket és sokszögeket.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)

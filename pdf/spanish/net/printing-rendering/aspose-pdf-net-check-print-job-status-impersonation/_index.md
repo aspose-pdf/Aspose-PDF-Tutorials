@@ -151,16 +151,21 @@ Ya ha explorado cómo implementar Aspose.PDF .NET para comprobar el estado de un
 Lleve estos pasos más allá explorando funciones adicionales en la biblioteca Aspose.PDF, como capacidades de conversión y edición de PDF, para aprovechar al máximo su potencial.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.PDF .NET?**
-   - Es una biblioteca integral para administrar y manipular archivos PDF dentro de aplicaciones .NET.
-2. **¿Cómo manejo las excepciones en trabajos de impresión?**
-   - Utilice el `PrintStatus` propiedad de `PdfViewer` para comprobar y gestionar cualquier error durante la impresión.
-3. **¿Puedo utilizar Aspose.PDF con diferentes lenguajes de programación?**
-   - Sí, es compatible con múltiples plataformas, incluidas Java, C++ y Python.
-4. **¿Cuáles son los beneficios de utilizar la suplantación de identidad en la impresión?**
-   - La suplantación permite que las tareas se ejecuten con permisos de usuario específicos, lo que mejora la seguridad.
-5. **¿Cómo puedo optimizar el rendimiento al trabajar con Aspose.PDF?**
-   - Administre el uso de la memoria de manera efectiva eliminando objetos después de su uso y considere operaciones asincrónicas para archivos grandes.
+
+**¿Qué es Aspose.PDF .NET?**  
+Es una biblioteca integral para administrar y manipular archivos PDF dentro de aplicaciones .NET.
+
+**¿Cómo manejo las excepciones en trabajos de impresión?**  
+Utilice el `PrintStatus` propiedad de `PdfViewer` para comprobar y gestionar cualquier error durante la impresión.
+
+**¿Puedo utilizar Aspose.PDF con diferentes lenguajes de programación?**  
+Sí, es compatible con múltiples plataformas, incluidas Java, C++ y Python.
+
+**¿Cuáles son los beneficios de utilizar la suplantación de identidad en la impresión?**  
+La suplantación permite que las tareas se ejecuten con permisos de usuario específicos, lo que mejora la seguridad.
+
+**¿Cómo puedo optimizar el rendimiento al trabajar con Aspose.PDF?**  
+Administre el uso de la memoria de manera efectiva eliminando objetos después de su uso y considere operaciones asincrónicas para archivos grandes.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

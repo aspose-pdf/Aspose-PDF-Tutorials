@@ -174,20 +174,20 @@ Dlaczego nie spróbować i przekonać się, jak można usprawnić edycję dokume
 
 ## Sekcja FAQ
 
-1. **Czy mogę zastąpić wiele wystąpień tego samego słowa na jednej stronie?**
-   Tak, `TextFragmentAbsorber` zastępuje wszystkie wystąpienia w określonych parametrach.
+**Czy mogę zastąpić wiele wystąpień tego samego słowa na jednej stronie?**  
+Tak, `TextFragmentAbsorber` zastępuje wszystkie wystąpienia w określonych parametrach.
 
-2. **Co zrobić, jeśli mój plik PDF jest chroniony hasłem?**
-   Aby dokonać edycji za pomocą metod odszyfrowywania Aspose.PDF, konieczne będzie odblokowanie pliku PDF.
+**Co zrobić, jeśli mój plik PDF jest chroniony hasłem?**  
+Aby dokonać edycji za pomocą metod odszyfrowywania Aspose.PDF, konieczne będzie odblokowanie pliku PDF.
 
-3. **Jak mogę obsługiwać zamianę tekstu w wielu dokumentach jednocześnie?**
-   Zaimplementuj pętlę, aby iterować pliki i stosować `TextFragmentAbsorber` do przetwarzania wsadowego.
+**Jak mogę obsługiwać zamianę tekstu w wielu dokumentach jednocześnie?**  
+Zaimplementuj pętlę, aby iterować pliki i stosować `TextFragmentAbsorber` do przetwarzania wsadowego.
 
-4. **Czy ta metoda zachowuje formatowanie?**
-   Tak, zachowuje istniejące formatowanie wokół zastąpionego tekstu, chyba że zostanie ono specjalnie zmienione.
+**Czy ta metoda zachowuje formatowanie?**  
+Tak, zachowuje istniejące formatowanie wokół zastąpionego tekstu, chyba że zostanie ono specjalnie zmienione.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF w Javie?**
-   Odwiedź [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF w Javie?**  
+Odwiedź [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 

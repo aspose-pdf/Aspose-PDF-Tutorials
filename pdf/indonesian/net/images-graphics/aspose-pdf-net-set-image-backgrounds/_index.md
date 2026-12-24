@@ -147,20 +147,20 @@ Jelajahi fitur-fitur Aspose.PDF lainnya seperti manipulasi teks atau penambahan 
 
 ## Bagian FAQ (H2)
 
-1. **Dapatkah saya menggunakan fitur ini dalam aplikasi web?**
-   Ya, Aspose.PDF dapat diintegrasikan ke dalam aplikasi ASP.NET dengan mulus.
+**Dapatkah saya menggunakan fitur ini dalam aplikasi web?**  
+Ya, Aspose.PDF dapat diintegrasikan ke dalam aplikasi ASP.NET dengan mulus.
 
-2. **Apakah mungkin untuk mengatur latar belakang yang berbeda untuk setiap halaman?**
-   Tentu saja! Konfigurasikan `BackgroundArtifact` secara individual untuk setiap halaman.
+**Apakah mungkin untuk mengatur latar belakang yang berbeda untuk setiap halaman?**  
+Tentu saja! Konfigurasikan `BackgroundArtifact` secara individual untuk setiap halaman.
 
-3. **Format gambar apa yang didukung sebagai latar belakang?**
-   Format seperti JPEG, PNG, dan BMP didukung. Pastikan gambar Anda kompatibel dengan Aspose.PDF.
+**Format gambar apa yang didukung sebagai latar belakang?**  
+Format seperti JPEG, PNG, dan BMP didukung. Pastikan gambar Anda kompatibel dengan Aspose.PDF.
 
-4. **Bagaimana cara saya menangani perizinan jika proyek saya mulai diproduksi?**
-   Beli lisensi untuk akses penuh ke semua fitur tanpa batasan atau tanda air.
+**Bagaimana cara saya menangani perizinan jika proyek saya mulai diproduksi?**  
+Beli lisensi untuk akses penuh ke semua fitur tanpa batasan atau tanda air.
 
-5. **Bisakah ini diotomatisasi dalam pemrosesan batch?**
-   Ya, otomatisasi proses dengan membuat skrip dan menggunakan API Aspose.PDF yang komprehensif.
+**Bisakah ini diotomatisasi dalam pemrosesan batch?**  
+Ya, otomatisasi proses dengan membuat skrip dan menggunakan API Aspose.PDF yang komprehensif.
 
 ## Sumber daya
 

@@ -97,16 +97,22 @@ document.Dispose();
 - 将此功能集成到您现有的应用程序中并测试其潜力。
 **行动呼吁：** 立即执行这些步骤，了解 Aspose.PDF 如何增强您的 PDF 处理能力！
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for .NET？**
-   - 一个强大的库，使开发人员能够在 .NET 应用程序内创建、修改和转换 PDF 文件。
-2. **如何在我的项目中安装 Aspose.PDF？**
-   - 使用 NuGet 包管理器或上面提供的 .NET CLI 命令将其添加到您的解决方案中。
-3. **我可以将自定义字体与 HtmlFragment 一起使用吗？**
-   - 是的，只要它们可以在您的系统上访问，并且使用正确引用 `FontRepository。FindFont()`.
-4. **在 PDF 中格式化 HTML 时常见的错误有哪些？**
-   - 不支持的 HTML 标签或 CSS 属性可能无法正确呈现。请查看 Aspose.PDF 文档了解支持的功能。
-5. **使用 Aspose.PDF 需要付费吗？**
-   - 可以免费试用，但生产使用需要许可证。请考虑从 [Aspose 购买页面](https://purchase。aspose.com/buy).
+
+**什么是 Aspose.PDF for .NET？**  
+一个强大的库，使开发人员能够在 .NET 应用程序内创建、修改和转换 PDF 文件。
+
+**如何在我的项目中安装 Aspose.PDF？**  
+使用 NuGet 包管理器或上面提供的 .NET CLI 命令将其添加到您的解决方案中。
+
+**我可以将自定义字体与 HtmlFragment 一起使用吗？**  
+是的，只要它们可以在您的系统上访问，并且使用正确引用 `FontRepository。FindFont()`.
+
+**在 PDF 中格式化 HTML 时常见的错误有哪些？**  
+不支持的 HTML 标签或 CSS 属性可能无法正确呈现。请查看 Aspose.PDF 文档了解支持的功能。
+
+**使用 Aspose.PDF 需要付费吗？**  
+可以免费试用，但生产使用需要许可证。请考虑从 [Aspose 购买页面](https://purchase。aspose.com/buy).
+
 ## 资源
 - **文档：** [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)
 - **下载：** [最新发布](https://releases.aspose.com/pdf/net/)

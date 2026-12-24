@@ -158,16 +158,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF dosyalarını nasıl şifrele
 Bir sonraki adımı atmaya hazır mısınız? Bu özellikleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Şifrelenmiş bir PDF'de özel izin düzeyini nasıl ayarlarım?**
-   - Kullanmak `DocumentPrivilege` İçeriği yazdırma veya değiştirme gibi farklı erişim düzeylerini belirtmek için.
-2. **Birden fazla PDF'yi aynı anda şifreleyebilir miyim?**
-   - Evet, dizinler arasında dolaşabilir ve şifreleme işlemini her bir dosyaya uygulayabilirsiniz.
-3. **Şifreleme sırasında uygulamam çökerse ne olur?**
-   - İstisnaları zarif bir şekilde yönetmek ve veri bütünlüğünü sağlamak için hata işlemeyi uygulayın.
-4. **Aspose.PDF diğer şifreleme algoritmalarını destekliyor mu?**
-   - Şu anda .NET uygulamalarında PDF'ler için AES 256-bit şifrelemeyi destekliyor.
-5. **Şifre kullanmadan şifrelenmiş PDF'i nasıl test edebilirim?**
-   - İzinlerin ve içerik erişiminin beklendiği gibi çalıştığını doğrulamak için geçici bir kullanıcı veya sahip parolası kullanın.
+
+**Şifrelenmiş bir PDF'de özel izin düzeyini nasıl ayarlarım?**  
+Kullanmak `DocumentPrivilege` İçeriği yazdırma veya değiştirme gibi farklı erişim düzeylerini belirtmek için.
+
+**Birden fazla PDF'yi aynı anda şifreleyebilir miyim?**  
+Evet, dizinler arasında dolaşabilir ve şifreleme işlemini her bir dosyaya uygulayabilirsiniz.
+
+**Şifreleme sırasında uygulamam çökerse ne olur?**  
+İstisnaları zarif bir şekilde yönetmek ve veri bütünlüğünü sağlamak için hata işlemeyi uygulayın.
+
+**Aspose.PDF diğer şifreleme algoritmalarını destekliyor mu?**  
+Şu anda .NET uygulamalarında PDF'ler için AES 256-bit şifrelemeyi destekliyor.
+
+**Şifre kullanmadan şifrelenmiş PDF'i nasıl test edebilirim?**  
+İzinlerin ve içerik erişiminin beklendiği gibi çalıştığını doğrulamak için geçici bir kullanıcı veya sahip parolası kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: Keşfetmek [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

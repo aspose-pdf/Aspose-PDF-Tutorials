@@ -129,16 +129,21 @@ Om de mogelijkheden verder te verkennen, kunt u experimenteren met verschillende
 - Ontdek de uitgebreide documentatie van Aspose.PDF voor extra functionaliteiten.
 
 ## FAQ-sectie
-1. **Wat is een FDF-bestand?**
-   - Een FDF-bestand (Form Data Format) slaat formulierveldgegevens op die in een PDF-document kunnen worden geïmporteerd. Het wordt vaak gebruikt om formulierinformatie tussen applicaties uit te wisselen.
-2. **Kan ik gegevens rechtstreeks uit Excel- of CSV-bestanden importeren?**
-   - Niet rechtstreeks, maar u kunt deze formaten met behulp van scripts of software naar FDF converteren voordat u ze in uw PDF importeert.
-3. **Is Aspose.PDF compatibel met .NET Core en .NET 5+?**
-   - Ja, Aspose.PDF ondersteunt .NET Core en de nieuwste versies zoals .NET 5 en hoger.
-4. **Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF?**
-   - Zorg ervoor dat uw omgeving voldoet aan de .NET Framework- of .NET Core/5+/6+-specificaties.
-5. **Hoe kan ik importfouten met Aspose.PDF oplossen?**
-   - Controleer bestandspaden, zorg dat de licentie correct is ingesteld en valideer de compatibiliteit van het gegevensformaat tussen de PDF-formuliervelden en FDF-inhoud.
+
+**Wat is een FDF-bestand?**  
+Een FDF-bestand (Form Data Format) slaat formulierveldgegevens op die in een PDF-document kunnen worden geïmporteerd. Het wordt vaak gebruikt om formulierinformatie tussen applicaties uit te wisselen.
+
+**Kan ik gegevens rechtstreeks uit Excel- of CSV-bestanden importeren?**  
+Niet rechtstreeks, maar u kunt deze formaten met behulp van scripts of software naar FDF converteren voordat u ze in uw PDF importeert.
+
+**Is Aspose.PDF compatibel met .NET Core en .NET 5+?**  
+Ja, Aspose.PDF ondersteunt .NET Core en de nieuwste versies zoals .NET 5 en hoger.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF?**  
+Zorg ervoor dat uw omgeving voldoet aan de .NET Framework- of .NET Core/5+/6+-specificaties.
+
+**Hoe kan ik importfouten met Aspose.PDF oplossen?**  
+Controleer bestandspaden, zorg dat de licentie correct is ingesteld en valideer de compatibiliteit van het gegevensformaat tussen de PDF-formuliervelden en FDF-inhoud.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

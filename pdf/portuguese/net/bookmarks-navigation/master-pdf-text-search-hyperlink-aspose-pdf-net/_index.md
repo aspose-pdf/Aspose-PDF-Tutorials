@@ -154,16 +154,21 @@ editor.Close();
 Você domina os fundamentos da pesquisa de texto e da adição de hiperlinks em PDFs usando o Aspose.PDF para .NET. Essas técnicas aprimoram seu fluxo de trabalho, tornando os documentos mais interativos e as informações mais acessíveis. Para explorar melhor os recursos do Aspose.PDF, aprofunde-se em suas [documentação](https://reference.aspose.com/pdf/net/) ou experimente recursos adicionais.
 
 ## Seção de perguntas frequentes
-1. **Quais são os requisitos de sistema para usar o Aspose.PDF?**
-   - Requer .NET Core 3.1+ e pode ser usado em ambientes Windows, Linux ou macOS.
-2. **Posso pesquisar vários padrões de uma só vez?**
-   - Sim, modifique a expressão regular para incluir vários padrões separados por operadores lógicos OR (`|`).
-3. **Como posso lidar com PDFs grandes de forma eficiente com o Aspose.PDF?**
-   - Considere processar documentos em pedaços menores e utilize práticas eficientes de gerenciamento de memória.
-4. **É possível adicionar diferentes tipos de anotações além de hiperlinks?**
-   - Com certeza, o Aspose.PDF suporta vários tipos de anotações, como notas de texto, destaques e muito mais.
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Visite o [Fóruns Aspose](https://forum.aspose.com/c/pdf/10) para obter apoio da comunidade ou consultar seus [documentação](https://reference.aspose.com/pdf/net/) para obter orientações detalhadas.
+
+**Quais são os requisitos de sistema para usar o Aspose.PDF?**  
+Requer .NET Core 3.1+ e pode ser usado em ambientes Windows, Linux ou macOS.
+
+**Posso pesquisar vários padrões de uma só vez?**  
+Sim, modifique a expressão regular para incluir vários padrões separados por operadores lógicos OR (`|`).
+
+**Como posso lidar com PDFs grandes de forma eficiente com o Aspose.PDF?**  
+Considere processar documentos em pedaços menores e utilize práticas eficientes de gerenciamento de memória.
+
+**É possível adicionar diferentes tipos de anotações além de hiperlinks?**  
+Com certeza, o Aspose.PDF suporta vários tipos de anotações, como notas de texto, destaques e muito mais.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Visite o [Fóruns Aspose](https://forum.aspose.com/c/pdf/10) para obter apoio da comunidade ou consultar seus [documentação](https://reference.aspose.com/pdf/net/) para obter orientações detalhadas.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

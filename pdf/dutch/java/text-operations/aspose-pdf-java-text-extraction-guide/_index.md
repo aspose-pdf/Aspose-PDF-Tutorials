@@ -188,20 +188,20 @@ Om uw vaardigheden verder te verbeteren, kunt u de extra functies van Aspose.PDF
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote PDF-bestanden efficiënt?**
-   - Gebruik batchverwerking en geoptimaliseerde geheugenbeheertechnieken om soepele prestaties te garanderen.
+**Hoe verwerk ik grote PDF-bestanden efficiënt?**  
+Gebruik batchverwerking en geoptimaliseerde geheugenbeheertechnieken om soepele prestaties te garanderen.
 
-2. **Kan ik met Aspose.PDF voor Java zowel afbeeldingen als tekst uit een PDF halen?**
-   - Ja, Aspose.PDF ondersteunt het extraheren van afbeeldingen. Raadpleeg de officiële documentatie voor instructies.
+**Kan ik met Aspose.PDF voor Java zowel afbeeldingen als tekst uit een PDF halen?**  
+Ja, Aspose.PDF ondersteunt het extraheren van afbeeldingen. Raadpleeg de officiële documentatie voor instructies.
 
-3. **Wat moet ik doen als mijn geëxtraheerde tekst niet correct is opgemaakt?**
-   - Controleer uw code op ontbrekende parameters die de opmaak kunnen beïnvloeden en zorg ervoor dat u de parameters correct gebruikt. `TextAbsorber` klas.
+**Wat moet ik doen als mijn geëxtraheerde tekst niet correct is opgemaakt?**  
+Controleer uw code op ontbrekende parameters die de opmaak kunnen beïnvloeden en zorg ervoor dat u de parameters correct gebruikt. `TextAbsorber` klas.
 
-4. **Hoe lang is een tijdelijk rijbewijs geldig en kan het verlengd worden?**
-   - Een tijdelijke licentie is doorgaans 30 dagen geldig, maar kan op verzoek worden verlengd via de Aspose-website.
+**Hoe lang is een tijdelijk rijbewijs geldig en kan het verlengd worden?**  
+Een tijdelijke licentie is doorgaans 30 dagen geldig, maar kan op verzoek worden verlengd via de Aspose-website.
 
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.PDF voor Java?**
-   - Ja, u kunt toegang krijgen tot communityforums of contact opnemen met de professionele ondersteuning van Aspose voor hulp.
+**Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.PDF voor Java?**  
+Ja, u kunt toegang krijgen tot communityforums of contact opnemen met de professionele ondersteuning van Aspose voor hulp.
 
 ## Bronnen
 

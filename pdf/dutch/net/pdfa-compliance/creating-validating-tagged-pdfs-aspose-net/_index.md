@@ -153,16 +153,21 @@ Je hebt geleerd hoe je getagde PDF-documenten kunt maken en valideren met Aspose
 Ontdek de geavanceerde functies van Aspose.PDF of integreer deze functionaliteiten in grotere toepassingen.
 
 ## FAQ-sectie
-1. **Wat is een getagde PDF?**
-   - Een getagde PDF bevat metagegevens die de structuur en elementen beschrijven, ter ondersteuning van hulpmiddelen zoals schermlezers.
-2. **Hoe zorg ik ervoor dat mijn PDF's toegankelijk zijn?**
-   - Met Aspose.PDF kunt u gestructureerde documenten met tags maken en deze valideren op naleving van PDF/UA-standaarden.
-3. **Kan Aspose.PDF grote documenten efficiënt verwerken?**
-   - Ja, maar houd altijd rekening met geheugenbeheer bij het verwerken van grote bestanden.
-4. **Wat als mijn document na validatie niet voldoet aan de vereisten?**
-   - Controleer het logbestand dat tijdens de validatie is gegenereerd om niet-conforme elementen te identificeren en pas uw document dienovereenkomstig aan.
-5. **Wordt Aspose.PDF ondersteund voor andere talen dan Engels?**
-   - Ja, stel verschillende taalattributen in met `SetLanguage` methode ter ondersteuning van internationale toegankelijkheidsnormen.
+
+**Wat is een getagde PDF?**  
+Een getagde PDF bevat metagegevens die de structuur en elementen beschrijven, ter ondersteuning van hulpmiddelen zoals schermlezers.
+
+**Hoe zorg ik ervoor dat mijn PDF's toegankelijk zijn?**  
+Met Aspose.PDF kunt u gestructureerde documenten met tags maken en deze valideren op naleving van PDF/UA-standaarden.
+
+**Kan Aspose.PDF grote documenten efficiënt verwerken?**  
+Ja, maar houd altijd rekening met geheugenbeheer bij het verwerken van grote bestanden.
+
+**Wat als mijn document na validatie niet voldoet aan de vereisten?**  
+Controleer het logbestand dat tijdens de validatie is gegenereerd om niet-conforme elementen te identificeren en pas uw document dienovereenkomstig aan.
+
+**Wordt Aspose.PDF ondersteund voor andere talen dan Engels?**  
+Ja, stel verschillende taalattributen in met `SetLanguage` methode ter ondersteuning van internationale toegankelijkheidsnormen.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

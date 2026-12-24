@@ -133,16 +133,22 @@ Aspose.PDF for .NET kullanarak PDF'lere metin eklemeyi ve biçimlendirmeyi öğr
 ### Sonraki Adımlar
 Farklı stil seçeneklerini deneyin ve Aspose.PDF'yi mevcut projelerinize entegre ederek faydalarını ilk elden görün.
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphane.
-2. **PDF'de belirli bir konuma nasıl metin eklerim?**
-   - Kullanın `Position` birinin mülkü `TextFragment`.
-3. **Metnimin yazı tipi boyutunu değiştirebilir miyim?**
-   - Evet, ayarlayın `FontSize` mülk içinde `TextState`.
-4. **Aspose.PDF'in yaygın kullanım örnekleri nelerdir?**
-   - Raporlar, faturalar, formlar ve pazarlama materyallerinin oluşturulması.
-5. **Hiperlink gibi etkileşimli öğeler eklemek mümkün mü?**
-   - Kesinlikle! Şunu kullanın: `LinkAnnotation` tıklanabilir bağlantılar ekleme sınıfı.
+
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve dönüştürmek için güçlü bir kütüphane.
+
+**PDF'de belirli bir konuma nasıl metin eklerim?**  
+Kullanın `Position` birinin mülkü `TextFragment`.
+
+**Metnimin yazı tipi boyutunu değiştirebilir miyim?**  
+Evet, ayarlayın `FontSize` mülk içinde `TextState`.
+
+**Aspose.PDF'in yaygın kullanım örnekleri nelerdir?**  
+Raporlar, faturalar, formlar ve pazarlama materyallerinin oluşturulması.
+
+**Hiperlink gibi etkileşimli öğeler eklemek mümkün mü?**  
+Kesinlikle! Şunu kullanın: `LinkAnnotation` tıklanabilir bağlantılar ekleme sınıfı.
+
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)
 - [.NET için Aspose.PDF'yi indirin](https://releases.aspose.com/pdf/net/)

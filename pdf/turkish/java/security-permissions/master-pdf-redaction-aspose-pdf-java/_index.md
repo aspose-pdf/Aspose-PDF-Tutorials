@@ -160,16 +160,21 @@ Artık Java için Aspose.PDF kullanarak PDF bölgelerini nasıl sansürleyeceği
 Başlamaya hazır mısınız? Daha fazla kaynağa göz atın ve öğrendiklerinizi uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Redaction Annotation ile PdfAnnotationEditor arasındaki fark nedir?**
-   - Redaction Annotation detaylı özelleştirme olanağı sunarken, PdfAnnotationEditor basit bir redaktasyon yaklaşımı sağlar.
-2. **Aspose.PDF'yi ücretsiz kullanabilir miyim?**
-   - Evet, değerlendirme amaçlı ücretsiz deneme lisansı mevcuttur.
-3. **Aspose.PDF ile büyük PDF'leri nasıl işlerim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için akışları ve toplu işlemleri kullanın.
-4. **PDF'de yapılan düzenleme kalıcı mıdır?**
-   - Evet, uygulandıktan sonra bilgiler belge içeriğinden kalıcı olarak kaldırılır.
-5. **Tek bir sayfaya birden fazla redaksiyon uygulayabilir miyim?**
-   - Kesinlikle! İhtiyacınız olduğu kadar çok redaksiyon açıklaması tanımlayabilir ve ekleyebilirsiniz.
+
+**Redaction Annotation ile PdfAnnotationEditor arasındaki fark nedir?**  
+Redaction Annotation detaylı özelleştirme olanağı sunarken, PdfAnnotationEditor basit bir redaktasyon yaklaşımı sağlar.
+
+**Aspose.PDF'yi ücretsiz kullanabilir miyim?**  
+Evet, değerlendirme amaçlı ücretsiz deneme lisansı mevcuttur.
+
+**Aspose.PDF ile büyük PDF'leri nasıl işlerim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için akışları ve toplu işlemleri kullanın.
+
+**PDF'de yapılan düzenleme kalıcı mıdır?**  
+Evet, uygulandıktan sonra bilgiler belge içeriğinden kalıcı olarak kaldırılır.
+
+**Tek bir sayfaya birden fazla redaksiyon uygulayabilir miyim?**  
+Kesinlikle! İhtiyacınız olduğu kadar çok redaksiyon açıklaması tanımlayabilir ve ekleyebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.PDF Java Belgeleri](https://reference.aspose.com/pdf/java/)

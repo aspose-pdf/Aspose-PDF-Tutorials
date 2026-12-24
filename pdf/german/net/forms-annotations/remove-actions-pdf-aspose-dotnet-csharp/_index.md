@@ -153,16 +153,20 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.PDF für .NET in C# 
 
 ## FAQ-Bereich
 
-1. **Was ist eine Dokumentöffnen-Aktion in einer PDF-Datei?**
-   - Eine Dokumentöffnen-Aktion wird automatisch ausgelöst, wenn eine PDF-Datei geöffnet wird, beispielsweise das Öffnen eines anderen Dokuments oder das Navigieren zu einer URL.
-2. **Kann ich mit Aspose.PDF neben der Aktion „Dokument öffnen“ auch andere Aktionen entfernen?**
-   - Ja, mit Aspose.PDF können Sie verschiedene Arten von Aktionen innerhalb von PDF-Dateien durchführen.
-3. **Fallen für die Verwendung von Aspose.PDF für .NET Kosten an?**
-   - Es steht eine kostenlose Testversion zur Verfügung. Für erweiterte Funktionen ist der Kauf oder Erwerb einer temporären Lizenz erforderlich.
-4. **Wie kann ich die Sicherheit meiner PDF-Dateien beim Entfernen von Aktionen gewährleisten?**
-   - Aktualisieren Sie Ihre Software regelmäßig und befolgen Sie Best Practices im Umgang mit vertraulichen Dokumenten, um die Sicherheitsintegrität aufrechtzuerhalten.
-5. **Was soll ich tun, wenn bei der Verwendung von Aspose.PDF für .NET Fehler auftreten?**
-   - Überprüfen Sie die offizielle [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10) oder lesen Sie die ausführliche Dokumentation mit Tipps zur Fehlerbehebung.
+**Was ist eine Dokumentöffnen-Aktion in einer PDF-Datei?**  
+Eine Dokumentöffnen-Aktion wird automatisch ausgelöst, wenn eine PDF-Datei geöffnet wird, beispielsweise das Öffnen eines anderen Dokuments oder das Navigieren zu einer URL.
+
+**Kann ich mit Aspose.PDF neben der Aktion „Dokument öffnen“ auch andere Aktionen entfernen?**  
+Ja, mit Aspose.PDF können Sie verschiedene Arten von Aktionen innerhalb von PDF-Dateien durchführen.
+
+**Fallen für die Verwendung von Aspose.PDF für .NET Kosten an?**  
+Es steht eine kostenlose Testversion zur Verfügung. Für erweiterte Funktionen ist der Kauf oder Erwerb einer temporären Lizenz erforderlich.
+
+**Wie kann ich die Sicherheit meiner PDF-Dateien beim Entfernen von Aktionen gewährleisten?**  
+Aktualisieren Sie Ihre Software regelmäßig und befolgen Sie Best Practices im Umgang mit vertraulichen Dokumenten, um die Sicherheitsintegrität aufrechtzuerhalten.
+
+**Was soll ich tun, wenn bei der Verwendung von Aspose.PDF für .NET Fehler auftreten?**  
+Überprüfen Sie die offizielle [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10) oder lesen Sie die ausführliche Dokumentation mit Tipps zur Fehlerbehebung.
 
 ## Ressourcen
 - **Dokumentation**: Für ausführlichere Informationen besuchen Sie die [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/net/).

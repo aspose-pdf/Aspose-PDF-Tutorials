@@ -180,9 +180,12 @@ By following this guide, you’ve learned how to digitally sign PDFs using Aspos
 Ready to take your PDF handling capabilities to the next level? Try implementing these solutions today!
 
 ## FAQ Section
-1. **What is a .pfx file, and why do I need it for digital signatures?**
-   - A .pfx file contains a private key necessary for creating digital certificates used in signing documents.
-2. **Can I use Aspose.PDF to sign multiple PDFs at once?**
-   - Yes, you can loop through multiple PDF files, applying the signing process iteratively using batch processing techniques.
-3. **How do I handle different types of access permissions during signature verification?**
-   - Use `DocMDPAccessPermissions` to specify and check for various permission levels when verifying signed documents.
+
+**What is a .pfx file, and why do I need it for digital signatures?**  
+A .pfx file contains a private key necessary for creating digital certificates used in signing documents.
+
+**Can I use Aspose.PDF to sign multiple PDFs at once?**  
+Yes, you can loop through multiple PDF files, applying the signing process iteratively using batch processing techniques.
+
+**How do I handle different types of access permissions during signature verification?**  
+Use `DocMDPAccessPermissions` to specify and check for various permission levels when verifying signed documents.

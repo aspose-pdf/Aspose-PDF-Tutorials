@@ -145,20 +145,20 @@ Explore más a fondo experimentando con diferentes calidades de imagen o integra
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo cambio la calidad de la imagen en Aspose.PDF?**
-   - Usar `setQuality(int)` En tu `ImageStamp` o `Stamp` objeto con un valor de 0 (más bajo) a 100 (más alto).
+**¿Cómo cambio la calidad de la imagen en Aspose.PDF?**  
+Usar `setQuality(int)` En tu `ImageStamp` o `Stamp` objeto con un valor de 0 (más bajo) a 100 (más alto).
 
-2. **¿Puedo aplicar varios sellos a una sola página PDF?**
-   - Sí, puedes agregar varios sellos utilizando los mismos métodos demostrados.
+**¿Puedo aplicar varios sellos a una sola página PDF?**  
+Sí, puedes agregar varios sellos utilizando los mismos métodos demostrados.
 
-3. **¿Qué pasa si la calidad de la imagen no cambia después de aplicar el sello?**
-   - Asegúrese de que `setQuality()` El método se llama antes de agregar el sello a su documento.
+**¿Qué pasa si la calidad de la imagen no cambia después de aplicar el sello?**  
+Asegúrese de que `setQuality()` El método se llama antes de agregar el sello a su documento.
 
-4. **¿Existe una diferencia entre los enfoques DOM y Facades en términos de rendimiento?**
-   - Ambos son eficientes, pero la elección depende de los requisitos específicos del proyecto y de la familiaridad con la API de Aspose.PDF.
+**¿Existe una diferencia entre los enfoques DOM y Facades en términos de rendimiento?**  
+Ambos son eficientes, pero la elección depende de los requisitos específicos del proyecto y de la familiaridad con la API de Aspose.PDF.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.PDF Java?**
-   - Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/) para guías completas y ejemplos.
+**¿Dónde puedo encontrar más recursos sobre Aspose.PDF Java?**  
+Visita el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**: [Aspose.PDF para documentos de Java](https://reference.aspose.com/pdf/java/)

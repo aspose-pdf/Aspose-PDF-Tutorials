@@ -171,20 +171,21 @@ Sẵn sàng bắt đầu trích xuất văn bản từ PDF của bạn? Triển 
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF vào dự án .NET Core?**
-   - Sử dụng `.NET CLI` yêu cầu: `dotnet add package Aspose.PDF`.
 
-2. **Tôi có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Có, hãy chỉ định mật khẩu khi tải tài liệu bằng `Document doc = new Document(dataDir, "password");`.
+**Làm thế nào để cài đặt Aspose.PDF vào dự án .NET Core?**  
+Sử dụng `.NET CLI` yêu cầu: `dotnet add package Aspose.PDF`.
 
-3. **Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**
-   - Xử lý tài liệu theo từng phần và quản lý việc sử dụng bộ nhớ bằng các biện pháp tốt nhất được nêu ở trên.
+**Tôi có thể trích xuất văn bản từ các tệp PDF được bảo vệ bằng mật khẩu không?**  
+Có, hãy chỉ định mật khẩu khi tải tài liệu bằng `Document doc = new Document(dataDir, "password");`.
 
-4. **Aspose.PDF có tương thích với cả .NET Framework và .NET Core không?**
-   - Có, nó hỗ trợ nhiều phiên bản của .NET framework bao gồm .NET Core.
+**Làm thế nào để xử lý các tài liệu lớn một cách hiệu quả?**  
+Xử lý tài liệu theo từng phần và quản lý việc sử dụng bộ nhớ bằng các biện pháp tốt nhất được nêu ở trên.
 
-5. **Một số vấn đề thường gặp khi trích xuất văn bản từ tệp PDF là gì?**
-   - Các vấn đề bao gồm nhận dạng bố cục không chính xác và sử dụng quá mức bộ nhớ; những vấn đề này có thể được giảm thiểu bằng cách bật xử lý nhiều cột và tối ưu hóa cài đặt hiệu suất.
+**Aspose.PDF có tương thích với cả .NET Framework và .NET Core không?**  
+Có, nó hỗ trợ nhiều phiên bản của .NET framework bao gồm .NET Core.
+
+**Một số vấn đề thường gặp khi trích xuất văn bản từ tệp PDF là gì?**  
+Các vấn đề bao gồm nhận dạng bố cục không chính xác và sử dụng quá mức bộ nhớ; những vấn đề này có thể được giảm thiểu bằng cách bật xử lý nhiều cột và tối ưu hóa cài đặt hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

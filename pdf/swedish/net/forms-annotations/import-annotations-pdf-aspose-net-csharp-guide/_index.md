@@ -131,16 +131,21 @@ Nu har du verktygen och kunskapen för att importera anteckningar till PDF-filer
 Redo att komma igång? Implementera dessa tekniker i dina projekt och se skillnaden!
 
 ## FAQ-sektion
-1. **Vilka typer av anteckningar kan jag importera med Aspose.PDF för .NET?**
-   - Du kan importera olika anteckningstyper som fritext, rad, markering etc., beroende på stöd i biblioteket.
-2. **Kan jag använda Aspose.PDF för .NET i en kommersiell applikation?**
-   - Ja, men du måste köpa en licens eller skaffa en tillfällig för kommersiellt bruk.
-3. **Hur hanterar jag stora PDF-filer när jag importerar anteckningar?**
-   - Optimera din kod genom att hantera resurser noggrant och överväg att bearbeta i bitar om det behövs.
-4. **Finns det support tillgänglig om jag stöter på problem med Aspose.PDF?**
-   - Ja, Aspose erbjuder ett omfattande forum där du kan ställa frågor och få hjälp från communityn.
-5. **Kan jag integrera Aspose.PDF med andra .NET-bibliotek?**
-   - Absolut! Aspose.PDF fungerar bra med andra .NET-komponenter, vilket möjliggör sömlös integration i större projekt.
+
+**Vilka typer av anteckningar kan jag importera med Aspose.PDF för .NET?**  
+Du kan importera olika anteckningstyper som fritext, rad, markering etc., beroende på stöd i biblioteket.
+
+**Kan jag använda Aspose.PDF för .NET i en kommersiell applikation?**  
+Ja, men du måste köpa en licens eller skaffa en tillfällig för kommersiellt bruk.
+
+**Hur hanterar jag stora PDF-filer när jag importerar anteckningar?**  
+Optimera din kod genom att hantera resurser noggrant och överväg att bearbeta i bitar om det behövs.
+
+**Finns det support tillgänglig om jag stöter på problem med Aspose.PDF?**  
+Ja, Aspose erbjuder ett omfattande forum där du kan ställa frågor och få hjälp från communityn.
+
+**Kan jag integrera Aspose.PDF med andra .NET-bibliotek?**  
+Absolut! Aspose.PDF fungerar bra med andra .NET-komponenter, vilket möjliggör sömlös integration i större projekt.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

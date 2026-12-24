@@ -120,16 +120,21 @@ Anda kini telah mempelajari cara mengganti gambar dalam PDF menggunakan Aspose.P
 Siap untuk membawanya ke tingkat berikutnya? Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF for .NET digunakan?**
-   - Ini adalah pustaka komprehensif untuk membuat dan memanipulasi berkas PDF secara terprogram.
-2. **Bisakah saya mengganti gambar di halaman mana pun di PDF saya?**
-   - Ya, Anda dapat mengganti gambar pada halaman tertentu menggunakan indeks yang benar.
-3. **Bagaimana cara menangani beberapa penggantian gambar dalam satu dokumen?**
-   - Ulangi sumber daya setiap halaman dan terapkan penggantian seperlunya.
-4. **Apa yang terjadi jika gambar pengganti lebih besar dari aslinya?**
-   - Pustaka menangani penskalaan, tetapi Anda mungkin perlu menyesuaikan pengaturan tata letak untuk hasil yang optimal.
-5. **Apakah ada batasan format gambar yang dapat saya gunakan dengan Aspose.PDF?**
-   - Format yang didukung antara lain JPEG, PNG, BMP, dan GIF.
+
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah pustaka komprehensif untuk membuat dan memanipulasi berkas PDF secara terprogram.
+
+**Bisakah saya mengganti gambar di halaman mana pun di PDF saya?**  
+Ya, Anda dapat mengganti gambar pada halaman tertentu menggunakan indeks yang benar.
+
+**Bagaimana cara menangani beberapa penggantian gambar dalam satu dokumen?**  
+Ulangi sumber daya setiap halaman dan terapkan penggantian seperlunya.
+
+**Apa yang terjadi jika gambar pengganti lebih besar dari aslinya?**  
+Pustaka menangani penskalaan, tetapi Anda mungkin perlu menyesuaikan pengaturan tata letak untuk hasil yang optimal.
+
+**Apakah ada batasan format gambar yang dapat saya gunakan dengan Aspose.PDF?**  
+Format yang didukung antara lain JPEG, PNG, BMP, dan GIF.
 
 ## Sumber daya
 - **Dokumentasi:** [Aspose.PDF .NET Dokumen](https://reference.aspose.com/pdf/net/)

@@ -148,16 +148,21 @@ Xin chúc mừng! Bạn đã học cách tự động thay thế văn bản tron
 Bạn đã sẵn sàng nâng cao kỹ năng xử lý PDF của mình chưa? Hãy thử áp dụng những gì bạn đã học được hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Biểu thức chính quy là gì và tại sao lại sử dụng nó để thay thế văn bản PDF?**
-   - Biểu thức chính quy (regex) là các mẫu được sử dụng để khớp các tổ hợp ký tự trong chuỗi. Chúng cho phép tìm kiếm văn bản linh hoạt và mạnh mẽ trong tài liệu.
-2. **Tôi có thể thay thế văn bản trên tất cả các trang của tài liệu không?**
-   - Có, bằng cách lặp lại `pdfDocument.Pages` và áp dụng chất hấp thụ vào từng trang.
-3. **Làm thế nào để xử lý các tệp PDF có nhiều phông chữ hoặc kiểu dáng?**
-   - Tùy chỉnh cài đặt văn bản cho từng đoạn khi cần bằng cách sử dụng `TextState`.
-4. **Nếu mẫu biểu thức chính quy của tôi không khớp với bất kỳ nội dung nào trong tài liệu thì sao?**
-   - Đảm bảo mẫu của bạn được định nghĩa chính xác và khớp với văn bản dự định. Các công cụ gỡ lỗi có thể giúp hình dung vị trí xảy ra sự trùng khớp.
-5. **Có giới hạn nào khi thay thế văn bản bằng Aspose.PDF cho .NET không?**
-   - Mặc dù mạnh mẽ, nhưng một số trường hợp nhất định (như bố cục phức tạp) có thể yêu cầu xử lý hoặc điều chỉnh bổ sung.
+
+**Biểu thức chính quy là gì và tại sao lại sử dụng nó để thay thế văn bản PDF?**  
+Biểu thức chính quy (regex) là các mẫu được sử dụng để khớp các tổ hợp ký tự trong chuỗi. Chúng cho phép tìm kiếm văn bản linh hoạt và mạnh mẽ trong tài liệu.
+
+**Tôi có thể thay thế văn bản trên tất cả các trang của tài liệu không?**  
+Có, bằng cách lặp lại `pdfDocument.Pages` và áp dụng chất hấp thụ vào từng trang.
+
+**Làm thế nào để xử lý các tệp PDF có nhiều phông chữ hoặc kiểu dáng?**  
+Tùy chỉnh cài đặt văn bản cho từng đoạn khi cần bằng cách sử dụng `TextState`.
+
+**Nếu mẫu biểu thức chính quy của tôi không khớp với bất kỳ nội dung nào trong tài liệu thì sao?**  
+Đảm bảo mẫu của bạn được định nghĩa chính xác và khớp với văn bản dự định. Các công cụ gỡ lỗi có thể giúp hình dung vị trí xảy ra sự trùng khớp.
+
+**Có giới hạn nào khi thay thế văn bản bằng Aspose.PDF cho .NET không?**  
+Mặc dù mạnh mẽ, nhưng một số trường hợp nhất định (như bố cục phức tạp) có thể yêu cầu xử lý hoặc điều chỉnh bổ sung.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -175,11 +175,11 @@ En este tutorial, aprendió a fusionar archivos PDF mediante flujos de entrada y
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito principal de preservar la estructura lógica en los archivos PDF?**
-   - Garantiza la accesibilidad y mantiene los metadatos, cruciales para los documentos etiquetados utilizados por los lectores de pantalla.
+**¿Cuál es el propósito principal de preservar la estructura lógica en los archivos PDF?**  
+Garantiza la accesibilidad y mantiene los metadatos, cruciales para los documentos etiquetados utilizados por los lectores de pantalla.
 
-2. **¿Puedo concatenar más de dos archivos PDF a la vez con Aspose.PDF?**
-   - Sí, puedes pasar una serie de secuencias a la `Concatenate` Método para fusionar varios PDF de una sola vez.
+**¿Puedo concatenar más de dos archivos PDF a la vez con Aspose.PDF?**  
+Sí, puedes pasar una serie de secuencias a la `Concatenate` Método para fusionar varios PDF de una sola vez.
 
-3. **¿Qué debo hacer si encuentro errores durante la concatenación?**
-   - Asegúrese de que sus archivos de entrada no estén dañados y que todas las rutas de archivos estén especificadas correctamente.
+**¿Qué debo hacer si encuentro errores durante la concatenación?**  
+Asegúrese de que sus archivos de entrada no estén dañados y que todas las rutas de archivos estén especificadas correctamente.

@@ -145,20 +145,20 @@ Dans ce tutoriel, vous avez appris à déterminer la couleur de page des PDF ave
 
 ## Section FAQ
 
-1. **Puis-je utiliser ce code pour déterminer le type de couleur des images numérisées ?**
-   - Oui, Aspose.PDF peut analyser les images numérisées intégrées dans les PDF.
+**Puis-je utiliser ce code pour déterminer le type de couleur des images numérisées ?**  
+Oui, Aspose.PDF peut analyser les images numérisées intégrées dans les PDF.
 
-2. **Quelles sont les limites des versions d’essai gratuites d’Aspose.PDF ?**
-   - Les essais gratuits permettent un accès complet aux fonctionnalités pendant une durée limitée ou avec des filigranes.
+**Quelles sont les limites des versions d’essai gratuites d’Aspose.PDF ?**  
+Les essais gratuits permettent un accès complet aux fonctionnalités pendant une durée limitée ou avec des filigranes.
 
-3. **Comment Aspose.PDF gère-t-il les fichiers PDF cryptés ?**
-   - Vous devez fournir des informations de décryptage si vous en avez ; sinon, l'accès est restreint.
+**Comment Aspose.PDF gère-t-il les fichiers PDF cryptés ?**  
+Vous devez fournir des informations de décryptage si vous en avez ; sinon, l'accès est restreint.
 
-4. **Aspose.PDF est-il compatible avec toutes les versions de .NET ?**
-   - Oui, Aspose.PDF prend en charge .NET Framework et .NET Core.
+**Aspose.PDF est-il compatible avec toutes les versions de .NET ?**  
+Oui, Aspose.PDF prend en charge .NET Framework et .NET Core.
 
-5. **Puis-je automatiser ce processus pour plusieurs fichiers PDF ?**
-   - Absolument ! Vous pouvez étendre le code pour parcourir des répertoires ou l'intégrer à des workflows plus vastes.
+**Puis-je automatiser ce processus pour plusieurs fichiers PDF ?**  
+Absolument ! Vous pouvez étendre le code pour parcourir des répertoires ou l'intégrer à des workflows plus vastes.
 
 ## Ressources
 

@@ -141,16 +141,21 @@ Dominar Aspose.PDF para .NET para abrir archivos PDF y administrar sus propiedad
 Para una mayor exploración, considere integrar estas características con otros sistemas o experimentar con funcionalidades adicionales de Aspose.PDF.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito principal de utilizar Aspose.PDF para .NET?**
-   - Simplifica la creación, manipulación y gestión de PDF en aplicaciones .NET.
-2. **¿Cómo instalo Aspose.PDF para mi proyecto?**
-   - Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra en la sección de configuración.
-3. **¿Puedo utilizar Aspose.PDF con aplicaciones ASP.NET?**
-   - Sí, funciona perfectamente con proyectos .NET Framework y .NET Core/5+.
-4. **¿Qué pasa si encuentro limitaciones al utilizar una versión de prueba?**
-   - Solicite una licencia temporal para obtener funcionalidad completa durante su período de evaluación.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.PDF?**
-   - Visita el [documentación oficial](https://reference.aspose.com/pdf/net/) y explorar más recursos de aprendizaje.
+
+**¿Cuál es el propósito principal de utilizar Aspose.PDF para .NET?**  
+Simplifica la creación, manipulación y gestión de PDF en aplicaciones .NET.
+
+**¿Cómo instalo Aspose.PDF para mi proyecto?**  
+Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra en la sección de configuración.
+
+**¿Puedo utilizar Aspose.PDF con aplicaciones ASP.NET?**  
+Sí, funciona perfectamente con proyectos .NET Framework y .NET Core/5+.
+
+**¿Qué pasa si encuentro limitaciones al utilizar una versión de prueba?**  
+Solicite una licencia temporal para obtener funcionalidad completa durante su período de evaluación.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.PDF?**  
+Visita el [documentación oficial](https://reference.aspose.com/pdf/net/) y explorar más recursos de aprendizaje.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/pdf/net/).

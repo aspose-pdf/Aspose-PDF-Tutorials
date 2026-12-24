@@ -90,16 +90,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tích hợp d
 ### Kêu gọi hành động
 Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn! Khám phá nhiều định dạng HTML khác nhau và mở khóa những khả năng mới với Aspose.PDF.
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng phương pháp này với các loại nội dung khác ngoài danh sách không?**
-   - Đúng, `HtmlFragment` có thể xử lý nhiều phần tử HTML khác nhau.
-2. **Tôi phải làm sao nếu danh sách của tôi không hiển thị đúng trong tệp PDF?**
-   - Đảm bảo HTML của bạn được định dạng tốt và các kiểu CSS được Aspose.PDF hỗ trợ.
-3. **Làm thế nào để khắc phục sự cố với Aspose.PDF?**
-   - Tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng hỗ trợ và hướng dẫn.
-4. **Có giới hạn về số lượng nội dung tôi có thể thêm bằng HtmlFragment không?**
-   - Mặc dù không có giới hạn nghiêm ngặt, hiệu suất có thể giảm khi nội dung HTML có dung lượng cực lớn.
-5. **Tôi có thể tích hợp chức năng này vào ứng dụng Java hiện có không?**
-   - Hoàn toàn có thể! Aspose.PDF tích hợp trơn tru với các dự án Java hiện có.
+
+**Tôi có thể sử dụng phương pháp này với các loại nội dung khác ngoài danh sách không?**  
+Đúng, `HtmlFragment` có thể xử lý nhiều phần tử HTML khác nhau.
+
+**Tôi phải làm sao nếu danh sách của tôi không hiển thị đúng trong tệp PDF?**  
+Đảm bảo HTML của bạn được định dạng tốt và các kiểu CSS được Aspose.PDF hỗ trợ.
+
+**Làm thế nào để khắc phục sự cố với Aspose.PDF?**  
+Tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng hỗ trợ và hướng dẫn.
+
+**Có giới hạn về số lượng nội dung tôi có thể thêm bằng HtmlFragment không?**  
+Mặc dù không có giới hạn nghiêm ngặt, hiệu suất có thể giảm khi nội dung HTML có dung lượng cực lớn.
+
+**Tôi có thể tích hợp chức năng này vào ứng dụng Java hiện có không?**  
+Hoàn toàn có thể! Aspose.PDF tích hợp trơn tru với các dự án Java hiện có.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java PDF Aspose](https://reference.aspose.com/pdf/java/)
 - **Tải về**: [Bản phát hành Aspose PDF Java](https://releases.aspose.com/pdf/java/)

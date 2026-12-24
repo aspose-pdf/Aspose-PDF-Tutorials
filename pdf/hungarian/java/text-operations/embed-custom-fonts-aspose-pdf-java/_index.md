@@ -139,16 +139,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan ágyazhatsz be egyéni betűtípuso
 Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet más funkciókat is megismerni, például az űrlapkezelést vagy a digitális aláírásokat. Kezdje el alkalmazni ezeket a technikákat még ma, hogy javítsa dokumentumfeldolgozási munkafolyamatait!
 
 ## GYIK szekció
-1. **Beágyazhatok több egyéni betűtípust egyetlen PDF-be?**
-   - Igen, több egyéni betűtípust is beágyazhat több konfigurálásával `TextState` különböző betűtípusú objektumok.
-2. **Mi van, ha a beágyazott betűtípusom nem jelenik meg megfelelően egy másik gépen?**
-   - Győződjön meg arról, hogy a betűtípus megfelelően licencelt a beágyazáshoz, és hogy minden szükséges karakter szerepel.
-3. **Hogyan kezelhetem az Aspose.PDF kereskedelmi célú felhasználásának licencelését?**
-   - Vásároljon licencet innen: [Aspose weboldala](https://purchase.aspose.com/buy) a próbaidőszak korlátozásainak feloldása érdekében.
-4. **Lehetséges ezt a folyamatot kötegelt művelettel automatizálni?**
-   - Igen, programozottan is írhat szkripteket több PDF-fájl beágyazott betűtípusokkal történő létrehozásához.
-5. **Milyen alternatívái vannak az Aspose.PDF fájlnak egyéni betűtípusok beágyazásához?**
-   - Más könyvtárak, mint például az iText vagy az Apache PDFBox, szintén kínálnak betűtípus-beágyazási lehetőségeket.
+
+**Beágyazhatok több egyéni betűtípust egyetlen PDF-be?**  
+Igen, több egyéni betűtípust is beágyazhat több konfigurálásával `TextState` különböző betűtípusú objektumok.
+
+**Mi van, ha a beágyazott betűtípusom nem jelenik meg megfelelően egy másik gépen?**  
+Győződjön meg arról, hogy a betűtípus megfelelően licencelt a beágyazáshoz, és hogy minden szükséges karakter szerepel.
+
+**Hogyan kezelhetem az Aspose.PDF kereskedelmi célú felhasználásának licencelését?**  
+Vásároljon licencet innen: [Aspose weboldala](https://purchase.aspose.com/buy) a próbaidőszak korlátozásainak feloldása érdekében.
+
+**Lehetséges ezt a folyamatot kötegelt művelettel automatizálni?**  
+Igen, programozottan is írhat szkripteket több PDF-fájl beágyazott betűtípusokkal történő létrehozásához.
+
+**Milyen alternatívái vannak az Aspose.PDF fájlnak egyéni betűtípusok beágyazásához?**  
+Más könyvtárak, mint például az iText vagy az Apache PDFBox, szintén kínálnak betűtípus-beágyazási lehetőségeket.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

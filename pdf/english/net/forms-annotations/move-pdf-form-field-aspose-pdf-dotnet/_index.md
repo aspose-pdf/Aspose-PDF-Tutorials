@@ -137,16 +137,20 @@ To further expand your skills, explore the full range of features offered by Asp
   
 ## FAQ Section
 
-1. **Can I move multiple fields at once?**
-   - Yes, you can iterate over a collection of fields to adjust their positions in one go.
-2. **What if the new position is outside the page boundaries?**
-   - Ensure your coordinates are within the dimensions of the PDF page to avoid layout issues.
-3. **How do I handle encrypted PDFs?**
-   - Use `Document.Decrypt()` before making changes, provided you have access rights.
-4. **Can this be done with PDFs created in other software?**
-   - Yes, Aspose.PDF supports a wide range of PDF formats from various applications.
-5. **Is it possible to revert the field positions back?**
-   - Keep track of original coordinates or save versions to revert changes if necessary.
+**Can I move multiple fields at once?**  
+Yes, you can iterate over a collection of fields to adjust their positions in one go.
+
+**What if the new position is outside the page boundaries?**  
+Ensure your coordinates are within the dimensions of the PDF page to avoid layout issues.
+
+**How do I handle encrypted PDFs?**  
+Use `Document.Decrypt()` before making changes, provided you have access rights.
+
+**Can this be done with PDFs created in other software?**  
+Yes, Aspose.PDF supports a wide range of PDF formats from various applications.
+
+**Is it possible to revert the field positions back?**  
+Keep track of original coordinates or save versions to revert changes if necessary.
 
 ## Resources
 - **Documentation**: [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)

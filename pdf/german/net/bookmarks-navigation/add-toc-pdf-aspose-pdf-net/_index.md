@@ -142,16 +142,21 @@ Sie haben das Hinzufügen eines Inhaltsverzeichnisses zu PDFs mit Aspose.PDF fü
 Bereit, es auszuprobieren? Weitere Informationen finden Sie in den folgenden Ressourcen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.PDF .NET?**
-   - Eine umfassende Bibliothek zur PDF-Bearbeitung in .NET-Anwendungen.
-2. **Kann ich einem mehrseitigen Dokument ein Inhaltsverzeichnis hinzufügen?**
-   - Ja, indem Sie dieser Anleitung folgen, können Sie am Anfang jeder mehrseitigen PDF-Datei eine Inhaltsverzeichnisseite einfügen.
-3. **Wie gehe ich mit Berechtigungen beim Speichern von Dateien um?**
-   - Stellen Sie sicher, dass Ihre Anwendung Schreibzugriff auf das im Code angegebene Ausgabeverzeichnis hat.
-4. **Gibt es eine Begrenzung für die Anzahl der Überschriften, die ich zum Inhaltsverzeichnis hinzufügen kann?**
-   - Nein, Sie können so viele Überschriften hinzufügen wie nötig, allerdings kann die Leistung bei sehr großen Dokumenten variieren.
-5. **Was ist, wenn mein PDF passwortgeschützt ist?**
-   - Entsperren Sie es zuerst mit den Entschlüsselungsfunktionen von Aspose.PDF, bevor Sie Änderungen vornehmen.
+
+**Was ist Aspose.PDF .NET?**  
+Eine umfassende Bibliothek zur PDF-Bearbeitung in .NET-Anwendungen.
+
+**Kann ich einem mehrseitigen Dokument ein Inhaltsverzeichnis hinzufügen?**  
+Ja, indem Sie dieser Anleitung folgen, können Sie am Anfang jeder mehrseitigen PDF-Datei eine Inhaltsverzeichnisseite einfügen.
+
+**Wie gehe ich mit Berechtigungen beim Speichern von Dateien um?**  
+Stellen Sie sicher, dass Ihre Anwendung Schreibzugriff auf das im Code angegebene Ausgabeverzeichnis hat.
+
+**Gibt es eine Begrenzung für die Anzahl der Überschriften, die ich zum Inhaltsverzeichnis hinzufügen kann?**  
+Nein, Sie können so viele Überschriften hinzufügen wie nötig, allerdings kann die Leistung bei sehr großen Dokumenten variieren.
+
+**Was ist, wenn mein PDF passwortgeschützt ist?**  
+Entsperren Sie es zuerst mit den Entschlüsselungsfunktionen von Aspose.PDF, bevor Sie Änderungen vornehmen.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

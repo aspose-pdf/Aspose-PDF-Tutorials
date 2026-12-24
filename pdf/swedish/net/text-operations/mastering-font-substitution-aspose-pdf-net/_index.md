@@ -132,20 +132,20 @@ Experimentera med fler funktioner som erbjuds av Aspose.PDF för att förbättra
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag teckensnittsersättningar i batchbearbetning?**
-   - Använd en loop för att bearbeta flera dokument och tillämpa samma händelsehanterarlogik för varje fil.
+**Hur hanterar jag teckensnittsersättningar i batchbearbetning?**  
+Använd en loop för att bearbeta flera dokument och tillämpa samma händelsehanterarlogik för varje fil.
 
-2. **Kan jag anpassa vilka teckensnitt som ska ersättas?**
-   - Ja, implementera ytterligare kontroller i din händelsehanterare för att ange ersättningskriterier.
+**Kan jag anpassa vilka teckensnitt som ska ersättas?**  
+Ja, implementera ytterligare kontroller i din händelsehanterare för att ange ersättningskriterier.
 
-3. **Vad ska jag göra om teckensnittsersättningen inte fungerar som förväntat?**
-   - Se till att Aspose.PDF är korrekt installerat och refererat i ditt projekt.
+**Vad ska jag göra om teckensnittsersättningen inte fungerar som förväntat?**  
+Se till att Aspose.PDF är korrekt installerat och refererat i ditt projekt.
 
-4. **Hur påverkar teckensnittsersättning dokumentets utseende?**
-   - Ersatta typsnitt kan ändra den visuella layouten något, så välj ersättningstypsnitt noggrant.
+**Hur påverkar teckensnittsersättning dokumentets utseende?**  
+Ersatta typsnitt kan ändra den visuella layouten något, så välj ersättningstypsnitt noggrant.
 
-5. **Finns det något sätt att återställa substitutioner som väl har tillämpats?**
-   - Typsnittsbyten är oåterkalleliga i Aspose.PDF; planera därefter och logga ändringarna för referens.
+**Finns det något sätt att återställa substitutioner som väl har tillämpats?**  
+Typsnittsbyten är oåterkalleliga i Aspose.PDF; planera därefter och logga ändringarna för referens.
 
 ## Resurser
 - **Dokumentation:** [Aspose PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

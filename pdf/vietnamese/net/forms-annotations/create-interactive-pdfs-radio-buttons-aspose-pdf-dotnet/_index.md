@@ -153,16 +153,21 @@ Khi làm việc với Aspose.PDF cho .NET, hãy cân nhắc các mẹo về hi�
 Tạo và cấu hình tài liệu PDF bằng các nút radio trong .NET bằng Aspose.PDF là một quá trình đơn giản. Bằng cách làm theo hướng dẫn này, bạn đã có được các kỹ năng cần thiết để tạo PDF tương tác có thể tăng cường sự tham gia của người dùng và hợp lý hóa quy trình thu thập dữ liệu. Tiếp tục khám phá các tính năng bổ sung của Aspose.PDF để có khả năng thao tác tài liệu nâng cao hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Có một số giải pháp thay thế nào cho Aspose.PDF dành cho .NET không?**
-   - Các lựa chọn thay thế bao gồm iTextSharp, PDFsharp và Docotic.Pdf. Mỗi lựa chọn có các tính năng và mô hình cấp phép riêng.
-2. **Làm thế nào để thêm nhiều tùy chọn nút radio hơn?**
-   - Chỉ cần tạo thêm `RadioButtonOptionField` các trường hợp và thêm chúng vào `RadioButtonField`.
-3. **Tôi có thể tùy chỉnh thêm giao diện của các nút radio không?**
-   - Vâng, hãy khám phá các đặc tính của `RadioButtonOptionField` để tạo kiểu tóc tiên tiến.
-4. **Aspose.PDF có phù hợp để xử lý tài liệu quy mô lớn không?**
-   - Chắc chắn rồi, nó được thiết kế để xử lý hiệu quả các hoạt động PDF mở rộng.
-5. **Làm thế nào để khắc phục sự cố khi lưu tài liệu?**
-   - Kiểm tra đường dẫn tệp và đảm bảo bạn có đủ quyền cần thiết.
+
+**Có một số giải pháp thay thế nào cho Aspose.PDF dành cho .NET không?**  
+Các lựa chọn thay thế bao gồm iTextSharp, PDFsharp và Docotic.Pdf. Mỗi lựa chọn có các tính năng và mô hình cấp phép riêng.
+
+**Làm thế nào để thêm nhiều tùy chọn nút radio hơn?**  
+Chỉ cần tạo thêm `RadioButtonOptionField` các trường hợp và thêm chúng vào `RadioButtonField`.
+
+**Tôi có thể tùy chỉnh thêm giao diện của các nút radio không?**  
+Vâng, hãy khám phá các đặc tính của `RadioButtonOptionField` để tạo kiểu tóc tiên tiến.
+
+**Aspose.PDF có phù hợp để xử lý tài liệu quy mô lớn không?**  
+Chắc chắn rồi, nó được thiết kế để xử lý hiệu quả các hoạt động PDF mở rộng.
+
+**Làm thế nào để khắc phục sự cố khi lưu tài liệu?**  
+Kiểm tra đường dẫn tệp và đảm bảo bạn có đủ quyền cần thiết.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

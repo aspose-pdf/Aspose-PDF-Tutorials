@@ -149,20 +149,20 @@ In deze tutorial hebben we uitgelegd hoe je lettertypen in PDF-bestanden kunt in
 
 ## FAQ-sectie
 
-1. **Wat is een probleem met het insluiten van lettertypen?**
-   - Problemen met het insluiten van lettertypen doen zich voor wanneer lettertypen niet in het PDF-bestand zelf zijn opgenomen. Dit leidt tot een inconsistente weergave in verschillende weergaven.
+**Wat is een probleem met het insluiten van lettertypen?**  
+Problemen met het insluiten van lettertypen doen zich voor wanneer lettertypen niet in het PDF-bestand zelf zijn opgenomen. Dit leidt tot een inconsistente weergave in verschillende weergaven.
 
-2. **Hoe gaat Aspose.PDF om met het insluiten van lettertypen?**
-   - Aspose.PDF sluit automatisch lettertypen in die nog niet zijn ingesloten tijdens de documentverwerking.
+**Hoe gaat Aspose.PDF om met het insluiten van lettertypen?**  
+Aspose.PDF sluit automatisch lettertypen in die nog niet zijn ingesloten tijdens de documentverwerking.
 
-3. **Kan ik deze functie gebruiken met gratis proeflicenties?**
-   - Ja, u kunt de volledige mogelijkheden van Aspose.PDF testen met een tijdelijke licentie voor evaluatiedoeleinden.
+**Kan ik deze functie gebruiken met gratis proeflicenties?**  
+Ja, u kunt de volledige mogelijkheden van Aspose.PDF testen met een tijdelijke licentie voor evaluatiedoeleinden.
 
-4. **Wat als mijn PDF erg groot is?**
-   - Overweeg om uw Java-omgeving te optimaliseren en bronnen effectief te beheren, zodat u grotere bestanden soepel kunt verwerken.
+**Wat als mijn PDF erg groot is?**  
+Overweeg om uw Java-omgeving te optimaliseren en bronnen effectief te beheren, zodat u grotere bestanden soepel kunt verwerken.
 
-5. **Zijn er beperkingen aan de lettertypen die kunnen worden ingesloten?**
-   - Aspose.PDF ondersteunt het insluiten van de meestgebruikte lettertypen, maar controleer altijd de compatibiliteit met specifieke lettertypelicenties of formaten.
+**Zijn er beperkingen aan de lettertypen die kunnen worden ingesloten?**  
+Aspose.PDF ondersteunt het insluiten van de meestgebruikte lettertypen, maar controleer altijd de compatibiliteit met specifieke lettertypelicenties of formaten.
 
 ## Bronnen
 - **Documentatie**: [Aspose PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/)

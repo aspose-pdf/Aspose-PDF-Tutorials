@@ -140,20 +140,20 @@ W tym samouczku dowiedziałeś się, jak przekształcać pliki PDF w broszury za
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie pliku Aspose.PDF na platformie .NET?**
-   - Służy do tworzenia, edytowania i konwertowania plików PDF w aplikacjach .NET.
+**Jakie jest główne zastosowanie pliku Aspose.PDF na platformie .NET?**  
+Służy do tworzenia, edytowania i konwertowania plików PDF w aplikacjach .NET.
 
-2. **Czy mogę tworzyć broszury o niestandardowych rozmiarach stron?**
-   - Tak, możesz określić dowolny `PageSize` wartość wyliczeniowa podczas wywołania `MakeBooklet`.
+**Czy mogę tworzyć broszury o niestandardowych rozmiarach stron?**  
+Tak, możesz określić dowolny `PageSize` wartość wyliczeniowa podczas wywołania `MakeBooklet`.
 
-3. **Jak rozwiązać problemy z licencją Aspose.PDF?**
-   - Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję w celach ewaluacyjnych.
+**Jak rozwiązać problemy z licencją Aspose.PDF?**  
+Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję w celach ewaluacyjnych.
 
-4. **Jakie są najczęstsze błędy przy tworzeniu broszur?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające uprawnienia. Można je rozwiązać, weryfikując konfigurację.
+**Jakie są najczęstsze błędy przy tworzeniu broszur?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające uprawnienia. Można je rozwiązać, weryfikując konfigurację.
 
-5. **Czy mogę zintegrować Aspose.PDF z istniejącymi aplikacjami .NET?**
-   - Oczywiście! Jest zaprojektowany tak, aby łatwo integrować się z różnymi projektami .NET.
+**Czy mogę zintegrować Aspose.PDF z istniejącymi aplikacjami .NET?**  
+Oczywiście! Jest zaprojektowany tak, aby łatwo integrować się z różnymi projektami .NET.
 
 ## Zasoby
 

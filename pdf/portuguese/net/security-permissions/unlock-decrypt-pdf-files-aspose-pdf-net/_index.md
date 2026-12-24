@@ -128,20 +128,20 @@ Pronto para liberar todo o potencial do seu gerenciamento de PDF? Implemente est
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.PDF para .NET?**
-   - É uma biblioteca abrangente para criar, modificar e gerenciar arquivos PDF em aplicativos .NET.
+**Para que é usado o Aspose.PDF para .NET?**  
+É uma biblioteca abrangente para criar, modificar e gerenciar arquivos PDF em aplicativos .NET.
 
-2. **Posso descriptografar qualquer arquivo PDF usando o Aspose.PDF?**
-   - Sim, desde que você tenha a senha correta do proprietário ou do usuário.
+**Posso descriptografar qualquer arquivo PDF usando o Aspose.PDF?**  
+Sim, desde que você tenha a senha correta do proprietário ou do usuário.
 
-3. **Quais são alguns usos alternativos do Aspose.PDF além da descriptografia?**
-   - Você pode usá-lo para adicionar marcas d'água, converter para outros formatos e muito mais.
+**Quais são alguns usos alternativos do Aspose.PDF além da descriptografia?**  
+Você pode usá-lo para adicionar marcas d'água, converter para outros formatos e muito mais.
 
-4. **Como lidar com erros durante a descriptografia?**
-   - Certifique-se de que suas senhas estejam corretas e verifique se há problemas de integridade de arquivos.
+**Como lidar com erros durante a descriptografia?**  
+Certifique-se de que suas senhas estejam corretas e verifique se há problemas de integridade de arquivos.
 
-5. **Existe um limite para o tamanho dos PDFs que posso descriptografar?**
-   - O Aspose.PDF suporta arquivos grandes, mas o desempenho pode variar dependendo dos recursos do sistema disponíveis.
+**Existe um limite para o tamanho dos PDFs que posso descriptografar?**  
+O Aspose.PDF suporta arquivos grandes, mas o desempenho pode variar dependendo dos recursos do sistema disponíveis.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

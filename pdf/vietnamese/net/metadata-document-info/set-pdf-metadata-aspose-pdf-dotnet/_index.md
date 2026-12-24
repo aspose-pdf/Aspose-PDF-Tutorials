@@ -117,20 +117,21 @@ Bạn đã học cách thiết lập thông tin tài liệu PDF bằng Aspose.PD
 **Kêu gọi hành động**: Triển khai giải pháp này vào dự án tiếp theo của bạn để xử lý tài liệu PDF tốt hơn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thiết lập siêu dữ liệu mà không cần cài đặt Aspose.PDF trên máy chủ của mình không?**
-   - Có, hãy sử dụng phiên bản đám mây của Aspose.PDF nếu cài đặt cục bộ là vấn đề.
 
-2. **Có thể chỉnh sửa nhiều tệp PDF cùng lúc bằng phương pháp này không?**
-   - Trong khi `PdfFileInfo` xử lý từng tệp một, bạn có thể lặp qua nhiều tệp trong mã ứng dụng của mình.
+**Tôi có thể thiết lập siêu dữ liệu mà không cần cài đặt Aspose.PDF trên máy chủ của mình không?**  
+Có, hãy sử dụng phiên bản đám mây của Aspose.PDF nếu cài đặt cục bộ là vấn đề.
 
-3. **Tôi có thể thiết lập những trường siêu dữ liệu nào khác với Aspose.PDF?**
-   - Ngoài tác giả và tiêu đề, bạn có thể thiết lập chủ đề, người sáng tạo, nhà sản xuất, v.v. bằng các phương pháp tương tự.
+**Có thể chỉnh sửa nhiều tệp PDF cùng lúc bằng phương pháp này không?**  
+Trong khi `PdfFileInfo` xử lý từng tệp một, bạn có thể lặp qua nhiều tệp trong mã ứng dụng của mình.
 
-4. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   - Trước tiên hãy giải mã tài liệu nếu cần, sau đó tiến hành thiết lập siêu dữ liệu.
+**Tôi có thể thiết lập những trường siêu dữ liệu nào khác với Aspose.PDF?**  
+Ngoài tác giả và tiêu đề, bạn có thể thiết lập chủ đề, người sáng tạo, nhà sản xuất, v.v. bằng các phương pháp tương tự.
 
-5. **Việc thiết lập siêu dữ liệu có ảnh hưởng đến nội dung gốc của PDF không?**
-   - Không, nó chỉ cập nhật thuộc tính thông tin của tệp mà không thay đổi nội dung của tệp.
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Trước tiên hãy giải mã tài liệu nếu cần, sau đó tiến hành thiết lập siêu dữ liệu.
+
+**Việc thiết lập siêu dữ liệu có ảnh hưởng đến nội dung gốc của PDF không?**  
+Không, nó chỉ cập nhật thuộc tính thông tin của tệp mà không thay đổi nội dung của tệp.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

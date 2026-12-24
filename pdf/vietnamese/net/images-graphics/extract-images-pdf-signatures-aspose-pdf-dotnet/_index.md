@@ -144,20 +144,20 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện được thiết kế để tạo, xử lý và trích xuất dữ liệu từ các tệp PDF.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện được thiết kế để tạo, xử lý và trích xuất dữ liệu từ các tệp PDF.
 
-2. **Tôi có thể trích xuất hình ảnh từ mọi loại chữ ký PDF không?**
-   - Phương pháp này áp dụng với chữ ký số có nhúng hình ảnh.
+**Tôi có thể trích xuất hình ảnh từ mọi loại chữ ký PDF không?**  
+Phương pháp này áp dụng với chữ ký số có nhúng hình ảnh.
 
-3. **Có cần giấy phép để sử dụng Aspose.PDF cho .NET không?**
-   - Có, nhưng bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
+**Có cần giấy phép để sử dụng Aspose.PDF cho .NET không?**  
+Có, nhưng bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
 
-4. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Thực hiện quản lý tài nguyên phù hợp và chỉ xử lý những phần cần thiết của tài liệu.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Thực hiện quản lý tài nguyên phù hợp và chỉ xử lý những phần cần thiết của tài liệu.
 
-5. **Phương pháp này có thể tích hợp vào các hệ thống hiện có không?**
-   - Hoàn toàn có thể! Nó được thiết kế để phù hợp hoàn toàn với hầu hết các ứng dụng .NET.
+**Phương pháp này có thể tích hợp vào các hệ thống hiện có không?**  
+Hoàn toàn có thể! Nó được thiết kế để phù hợp hoàn toàn với hầu hết các ứng dụng .NET.
 
 ## Tài nguyên
 

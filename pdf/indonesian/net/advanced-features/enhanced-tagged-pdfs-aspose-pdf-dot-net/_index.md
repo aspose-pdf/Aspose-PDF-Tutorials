@@ -180,16 +180,21 @@ Dengan menetapkan judul, teks alternatif, dan atribut tata letak, Anda telah men
 Cobalah menerapkan penyempurnaan ini pada berbagai jenis dokumen dan jelajahi kemampuan tambahan seperti pengisian formulir atau enkripsi dengan Aspose.PDF untuk .NET.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.PDF?**  
-   Instal melalui NuGet, CLI, atau Package Manager seperti dijelaskan di atas.
-2. **Apa itu teks alternatif dalam PDF?**  
-   Ini adalah teks deskriptif untuk gambar untuk membantu pembaca layar.
-3. **Dapatkah saya menggunakan Aspose.PDF untuk pemrosesan dokumen secara batch?**  
-   Ya, Anda dapat memproses beberapa berkas dengan mengulangi direktori.
-4. **Bagaimana kotak pembatas memengaruhi tata letak dokumen?**  
-   Mereka menentukan properti spasial dan posisi elemen pada halaman.
-5. **Bagaimana jika PDF saya tidak mendukung penandaan?**  
-   Aspose.PDF memungkinkan penambahan tag ke dokumen yang ada untuk aksesibilitas yang lebih baik.
+
+**Bagaimana cara menginstal Aspose.PDF?**  
+Instal melalui NuGet, CLI, atau Package Manager seperti dijelaskan di atas.
+
+**Apa itu teks alternatif dalam PDF?**  
+Ini adalah teks deskriptif untuk gambar untuk membantu pembaca layar.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk pemrosesan dokumen secara batch?**  
+Ya, Anda dapat memproses beberapa berkas dengan mengulangi direktori.
+
+**Bagaimana kotak pembatas memengaruhi tata letak dokumen?**  
+Mereka menentukan properti spasial dan posisi elemen pada halaman.
+
+**Bagaimana jika PDF saya tidak mendukung penandaan?**  
+Aspose.PDF memungkinkan penambahan tag ke dokumen yang ada untuk aksesibilitas yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

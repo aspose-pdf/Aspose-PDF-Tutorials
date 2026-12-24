@@ -127,16 +127,21 @@ Teraz wiesz, jak utworzyć oznaczony plik PDF z osadzonymi obrazami za pomocą A
 Poznaj dodatkowe funkcje programu Aspose.PDF, takie jak edytowanie istniejących dokumentów i konwersja między formatami.
 
 ## Sekcja FAQ
-1. **Czym jest plik PDF z tagami?**
-   - Oznaczony plik PDF zawiera informacje strukturalne, które pomagają czytnikom ekranu prawidłowo interpretować zawartość dokumentu.
-2. **Dlaczego warto używać obrazów o wysokiej rozdzielczości w plikach PDF?**
-   - Obrazy o wysokiej rozdzielczości zapewniają przejrzystość i szczegółowość, co jest kluczowe dla dostępności i jakości.
-3. **Czy mogę dostosować tagi w pliku PDF?**
-   - Tak, możesz przypisywać niestandardowe tagi różnym elementom w pliku PDF, aby zapewnić szerszy kontekst.
-4. **Jakie są korzyści ze stosowania Aspose.PDF?**
-   - Aspose.PDF upraszcza tworzenie, przetwarzanie i konwersję plików PDF, kładąc nacisk na dostępność i wydajność.
-5. **Jak uzyskać licencję na Aspose.PDF?**
-   - Możesz zacząć od bezpłatnego okresu próbnego lub ubiegać się o tymczasową licencję, aby poznać pełne możliwości programu Aspose.PDF.
+
+**Czym jest plik PDF z tagami?**  
+Oznaczony plik PDF zawiera informacje strukturalne, które pomagają czytnikom ekranu prawidłowo interpretować zawartość dokumentu.
+
+**Dlaczego warto używać obrazów o wysokiej rozdzielczości w plikach PDF?**  
+Obrazy o wysokiej rozdzielczości zapewniają przejrzystość i szczegółowość, co jest kluczowe dla dostępności i jakości.
+
+**Czy mogę dostosować tagi w pliku PDF?**  
+Tak, możesz przypisywać niestandardowe tagi różnym elementom w pliku PDF, aby zapewnić szerszy kontekst.
+
+**Jakie są korzyści ze stosowania Aspose.PDF?**  
+Aspose.PDF upraszcza tworzenie, przetwarzanie i konwersję plików PDF, kładąc nacisk na dostępność i wydajność.
+
+**Jak uzyskać licencję na Aspose.PDF?**  
+Możesz zacząć od bezpłatnego okresu próbnego lub ubiegać się o tymczasową licencję, aby poznać pełne możliwości programu Aspose.PDF.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

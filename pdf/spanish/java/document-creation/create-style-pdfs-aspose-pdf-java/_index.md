@@ -138,16 +138,21 @@ Crear y aplicar estilos a PDF con Aspose.PDF para Java es una forma eficaz de au
 ¡Siéntete libre de implementar estas técnicas en tus proyectos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la diferencia entre una licencia temporal y una licencia comprada?**
-   - Una licencia temporal proporciona funcionalidad completa sin restricciones para la evaluación, mientras que una licencia comprada permite el uso en producción.
-2. **¿Puedo agregar imágenes a mi PDF usando Aspose.PDF para Java?**
-   - Sí, Aspose.PDF admite agregar imágenes a través de su `Image` clase.
-3. **¿Cómo puedo manejar documentos grandes de manera eficiente con Aspose.PDF?**
-   - Optimice el uso de la memoria cargando solo las partes necesarias y aprovechando prácticas eficientes de manejo de datos.
-4. **¿Es posible fusionar varios archivos PDF en uno usando Aspose.PDF?**
-   - Por supuesto, puedes utilizar el `PdfFileEditor` clase para fusionar documentos.
-5. **¿Puedo personalizar los estilos de texto dentro de mi documento PDF?**
-   - Sí, aplique varias opciones de estilo de texto a través de `TextFragment` y `TextState` clases.
+
+**¿Cuál es la diferencia entre una licencia temporal y una licencia comprada?**  
+Una licencia temporal proporciona funcionalidad completa sin restricciones para la evaluación, mientras que una licencia comprada permite el uso en producción.
+
+**¿Puedo agregar imágenes a mi PDF usando Aspose.PDF para Java?**  
+Sí, Aspose.PDF admite agregar imágenes a través de su `Image` clase.
+
+**¿Cómo puedo manejar documentos grandes de manera eficiente con Aspose.PDF?**  
+Optimice el uso de la memoria cargando solo las partes necesarias y aprovechando prácticas eficientes de manejo de datos.
+
+**¿Es posible fusionar varios archivos PDF en uno usando Aspose.PDF?**  
+Por supuesto, puedes utilizar el `PdfFileEditor` clase para fusionar documentos.
+
+**¿Puedo personalizar los estilos de texto dentro de mi documento PDF?**  
+Sí, aplique varias opciones de estilo de texto a través de `TextFragment` y `TextState` clases.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

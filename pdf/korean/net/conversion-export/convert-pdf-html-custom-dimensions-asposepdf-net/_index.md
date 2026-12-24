@@ -175,20 +175,20 @@ exportDoc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedWithBorders_out.html", htmlOption
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.PDF란 무엇인가요?**
-   - .NET용 Aspose.PDF는 개발자가 .NET 애플리케이션에서 PDF 파일을 만들고, 수정하고, 변환할 수 있는 라이브러리입니다.
-   
-2. **PDF를 HTML로 변환할 때 페이지 테두리 스타일을 사용자 정의할 수 있나요?**
-   - 예, 다음을 사용하여 다양한 테두리 스타일을 구성할 수 있습니다. `HtmlSaveOptions`.
+**.NET용 Aspose.PDF란 무엇인가요?**  
+.NET용 Aspose.PDF는 개발자가 .NET 애플리케이션에서 PDF 파일을 만들고, 수정하고, 변환할 수 있는 라이브러리입니다.
 
-3. **변환하는 동안 큰 PDF 문서를 어떻게 처리합니까?**
-   - 다음과 같은 메모리 효율적인 기술을 사용하세요. `MemoryStream` 그리고 일괄 처리.
+**PDF를 HTML로 변환할 때 페이지 테두리 스타일을 사용자 정의할 수 있나요?**  
+예, 다음을 사용하여 다양한 테두리 스타일을 구성할 수 있습니다. `HtmlSaveOptions`.
 
-4. **Aspose.PDF for .NET은 모든 .NET 버전과 호환됩니까?**
-   - .NET Framework와 .NET Core를 모두 지원하지만, 항상 해당 설명서 사이트에서 최신 호환성 세부 정보를 확인하세요.
+**변환하는 동안 큰 PDF 문서를 어떻게 처리합니까?**  
+다음과 같은 메모리 효율적인 기술을 사용하세요. `MemoryStream` 그리고 일괄 처리.
 
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10) 커뮤니티 전문가와 Aspose 직원에게 도움을 요청하세요.
+**Aspose.PDF for .NET은 모든 .NET 버전과 호환됩니까?**  
+.NET Framework와 .NET Core를 모두 지원하지만, 항상 해당 설명서 사이트에서 최신 호환성 세부 정보를 확인하세요.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10) 커뮤니티 전문가와 Aspose 직원에게 도움을 요청하세요.
 
 ## 자원
 

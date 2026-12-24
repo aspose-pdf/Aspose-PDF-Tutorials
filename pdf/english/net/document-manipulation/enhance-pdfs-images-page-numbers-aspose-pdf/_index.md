@@ -152,16 +152,20 @@ By following this tutorial, you now know how to add images and page numbers to P
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license for Aspose.PDF?**
-   - Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) and follow the instructions.
-2. **Can I add multiple images to a PDF header?**
-   - Yes, simply create additional `Image` objects and add them to the `header.Paragraphs`.
-3. **What if my image file path is incorrect?**
-   - Ensure that your specified path is correct and accessible from your application's runtime environment.
-4. **How do I ensure page numbers update dynamically across all pages?**
-   - The `$p of $P` syntax in the `TextFragment` ensures dynamic updating for each page.
-5. **Is it possible to change the font and size of the page number text?**
-   - Yes, customize your `TextFragment` with different fonts and sizes using properties like `txt.TextState.FontSize`.
+**How do I obtain a temporary license for Aspose.PDF?**  
+Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) and follow the instructions.
+
+**Can I add multiple images to a PDF header?**  
+Yes, simply create additional `Image` objects and add them to the `header.Paragraphs`.
+
+**What if my image file path is incorrect?**  
+Ensure that your specified path is correct and accessible from your application's runtime environment.
+
+**How do I ensure page numbers update dynamically across all pages?**  
+The `$p of $P` syntax in the `TextFragment` ensures dynamic updating for each page.
+
+**Is it possible to change the font and size of the page number text?**  
+Yes, customize your `TextFragment` with different fonts and sizes using properties like `txt.TextState.FontSize`.
 
 ## Resources
 

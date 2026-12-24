@@ -181,16 +181,21 @@ Bu eğitimde, Java için Aspose.PDF kullanarak bir PDF'e bağlantı ve serbest m
 Bu çözümleri kendiniz uygulamaya hazırsanız, daha fazla yardım için aşağıdaki kaynaklara göz atmayı unutmayın.
 
 ## SSS Bölümü
-1. **Java için Aspose.PDF'yi nasıl yüklerim?**
-   - Bunu projenizin yapılandırma dosyasına Maven veya Gradle bağımlılığı olarak ekleyin.
-2. **Bir sayfaya birden fazla açıklama ekleyebilir miyim?**
-   - Evet, kullan `page.getAnnotations().add(annotation)` her açıklama için tekrar tekrar.
-3. **Java için Aspose.PDF'de karşılaşılan yaygın sorunlar nelerdir?**
-   - Lisans düzgün ayarlanmamışsa lisanslama hataları. Lisans dosya yolunun doğru olduğundan emin olun.
-4. **Açıklamaların görünümünü daha fazla özelleştirebilir miyim?**
-   - Elbette, açıklamalarınızı geliştirmek için yazı tipi boyutu, renk ve kenarlıklar gibi özellikleri keşfedin.
-5. **Kaydettikten sonra PDF'im güncellenmezse ne yapmalıyım?**
-   - Değişiklikleri doğru dosya yoluna kaydettiğinizi ve yazma izinleriyle ilgili herhangi bir sorun olmadığından emin olun.
+
+**Java için Aspose.PDF'yi nasıl yüklerim?**  
+Bunu projenizin yapılandırma dosyasına Maven veya Gradle bağımlılığı olarak ekleyin.
+
+**Bir sayfaya birden fazla açıklama ekleyebilir miyim?**  
+Evet, kullan `page.getAnnotations().add(annotation)` her açıklama için tekrar tekrar.
+
+**Java için Aspose.PDF'de karşılaşılan yaygın sorunlar nelerdir?**  
+Lisans düzgün ayarlanmamışsa lisanslama hataları. Lisans dosya yolunun doğru olduğundan emin olun.
+
+**Açıklamaların görünümünü daha fazla özelleştirebilir miyim?**  
+Elbette, açıklamalarınızı geliştirmek için yazı tipi boyutu, renk ve kenarlıklar gibi özellikleri keşfedin.
+
+**Kaydettikten sonra PDF'im güncellenmezse ne yapmalıyım?**  
+Değişiklikleri doğru dosya yoluna kaydettiğinizi ve yazma izinleriyle ilgili herhangi bir sorun olmadığından emin olun.
 
 ## Kaynaklar
 - **Belgeler:** [Java Referansı için Aspose.PDF](https://reference.aspose.com/pdf/java/)

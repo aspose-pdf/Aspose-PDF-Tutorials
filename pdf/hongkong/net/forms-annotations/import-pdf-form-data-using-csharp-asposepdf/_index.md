@@ -129,16 +129,21 @@ form.Save(dataDir + "ImportDataFromPdf_out.pdf");
 - 探索 Aspose.PDF 的綜合文件以了解更多功能。
 
 ## 常見問題部分
-1. **什麼是.FDF檔？**
-   - FDF（表單資料格式）檔案儲存可匯入 PDF 文件的表單欄位資料。它通常用於在應用程式之間交換表單資訊。
-2. **我可以直接從 Excel 或 CSV 檔案匯入資料嗎？**
-   - 不是直接的，但您可以在將這些格式匯入 PDF 之前，使用腳本或中間軟體將它們轉換為 FDF。
-3. **Aspose.PDF 是否與 .NET Core 和 .NET 5+ 相容？**
-   - 是的，Aspose.PDF 支援 .NET Core，以及 .NET 5 及更高版本等最新版本。
-4. **使用 Aspose.PDF 的系統需求是什麼？**
-   - 確保您的環境符合 .NET Framework 或 .NET Core/5+/6+ 規格。
-5. **如何解決 Aspose.PDF 導入錯誤？**
-   - 檢查文件路徑，確保許可證設定正確，並驗證 PDF 表單欄位和 FDF 內容之間的資料格式相容性。
+
+**什麼是.FDF檔？**  
+FDF（表單資料格式）檔案儲存可匯入 PDF 文件的表單欄位資料。它通常用於在應用程式之間交換表單資訊。
+
+**我可以直接從 Excel 或 CSV 檔案匯入資料嗎？**  
+不是直接的，但您可以在將這些格式匯入 PDF 之前，使用腳本或中間軟體將它們轉換為 FDF。
+
+**Aspose.PDF 是否與 .NET Core 和 .NET 5+ 相容？**  
+是的，Aspose.PDF 支援 .NET Core，以及 .NET 5 及更高版本等最新版本。
+
+**使用 Aspose.PDF 的系統需求是什麼？**  
+確保您的環境符合 .NET Framework 或 .NET Core/5+/6+ 規格。
+
+**如何解決 Aspose.PDF 導入錯誤？**  
+檢查文件路徑，確保許可證設定正確，並驗證 PDF 表單欄位和 FDF 內容之間的資料格式相容性。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

@@ -132,20 +132,20 @@ Expérimentez davantage de fonctionnalités offertes par Aspose.PDF pour amélio
 
 ## Section FAQ
 
-1. **Comment gérer les substitutions de polices dans le traitement par lots ?**
-   - Utilisez une boucle pour traiter plusieurs documents, en appliquant la même logique de gestionnaire d’événements pour chaque fichier.
+**Comment gérer les substitutions de polices dans le traitement par lots ?**  
+Utilisez une boucle pour traiter plusieurs documents, en appliquant la même logique de gestionnaire d’événements pour chaque fichier.
 
-2. **Puis-je personnaliser les polices à remplacer ?**
-   - Oui, implémentez des vérifications supplémentaires dans votre gestionnaire d’événements pour spécifier des critères de substitution.
+**Puis-je personnaliser les polices à remplacer ?**  
+Oui, implémentez des vérifications supplémentaires dans votre gestionnaire d’événements pour spécifier des critères de substitution.
 
-3. **Que dois-je faire si la substitution de police ne fonctionne pas comme prévu ?**
-   - Assurez-vous qu'Aspose.PDF est correctement installé et référencé dans votre projet.
+**Que dois-je faire si la substitution de police ne fonctionne pas comme prévu ?**  
+Assurez-vous qu'Aspose.PDF est correctement installé et référencé dans votre projet.
 
-4. **Comment la substitution de police affecte-t-elle l’apparence du document ?**
-   - Les polices de substitution peuvent légèrement modifier la présentation visuelle, alors choisissez les substituts avec soin.
+**Comment la substitution de police affecte-t-elle l’apparence du document ?**  
+Les polices de substitution peuvent légèrement modifier la présentation visuelle, alors choisissez les substituts avec soin.
 
-5. **Existe-t-il un moyen d’annuler les substitutions une fois appliquées ?**
-   - Les substitutions de polices sont irréversibles dans Aspose.PDF ; planifiez en conséquence et enregistrez les modifications pour référence.
+**Existe-t-il un moyen d’annuler les substitutions une fois appliquées ?**  
+Les substitutions de polices sont irréversibles dans Aspose.PDF ; planifiez en conséquence et enregistrez les modifications pour référence.
 
 ## Ressources
 - **Documentation:** [Documentation PDF .NET d'Aspose](https://reference.aspose.com/pdf/net/)

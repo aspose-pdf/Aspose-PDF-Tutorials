@@ -125,17 +125,17 @@ Explore the extensive documentation or experiment with other features like text 
 
 ## FAQ Section
 
-1. **What is XMP metadata?**
-   - XMP (Extensible Metadata Platform) is a standard for managing meta-information about digital documents and media.
+**What is XMP metadata?**  
+XMP (Extensible Metadata Platform) is a standard for managing meta-information about digital documents and media.
 
-2. **How do I handle large PDF files with Aspose.PDF?**
-   - Use efficient file handling practices, load only necessary parts of the document when possible, and ensure proper disposal of objects.
+**How do I handle large PDF files with Aspose.PDF?**  
+Use efficient file handling practices, load only necessary parts of the document when possible, and ensure proper disposal of objects.
 
-3. **Can I modify existing metadata in a PDF using Aspose.PDF?**
-   - Yes, you can read and overwrite existing metadata fields within a PDF document.
+**Can I modify existing metadata in a PDF using Aspose.PDF?**  
+Yes, you can read and overwrite existing metadata fields within a PDF document.
 
-4. **What are some common errors when setting XMP metadata?**
-   - Common issues include incorrect namespace registration or attempting to access non-existent metadata properties.
+**What are some common errors when setting XMP metadata?**  
+Common issues include incorrect namespace registration or attempting to access non-existent metadata properties.
 
 ## Resources
 

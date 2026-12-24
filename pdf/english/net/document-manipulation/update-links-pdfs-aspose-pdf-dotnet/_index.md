@@ -107,11 +107,12 @@ Updating PDF links with Aspose.PDF for .NET simplifies document management and e
 For further exploration, consider experimenting with other features offered by Aspose.PDF, such as adding annotations or manipulating PDF content programmatically.
 
 ## FAQ Section
-1. **What is the best way to handle multiple links in a single document?**
-   - Iterate through all annotations on each page using loops to access and modify multiple links efficiently.
 
-3. **How do I troubleshoot link updates that don't work?**
-   - Ensure the document structure is correctly accessed and the page numbers are accurate in your code logic.
+**What is the best way to handle multiple links in a single document?**  
+Iterate through all annotations on each page using loops to access and modify multiple links efficiently.
+
+**How do I troubleshoot link updates that don't work?**  
+Ensure the document structure is correctly accessed and the page numbers are accurate in your code logic.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

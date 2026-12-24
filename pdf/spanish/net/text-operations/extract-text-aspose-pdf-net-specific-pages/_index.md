@@ -161,20 +161,20 @@ Hemos explicado cómo extraer texto de rangos de páginas específicos con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo la extracción multiproceso con Aspose.PDF?**
-   - Garantice la seguridad del subproceso mediante el uso de operaciones basadas en instancias para cada archivo PDF.
+**¿Cómo manejo la extracción multiproceso con Aspose.PDF?**  
+Garantice la seguridad del subproceso mediante el uso de operaciones basadas en instancias para cada archivo PDF.
 
-2. **¿Puede Aspose.PDF extraer texto de archivos PDF protegidos con contraseña?**
-   - Sí, puedes descifrar el documento primero o proporcionar una contraseña durante la vinculación.
+**¿Puede Aspose.PDF extraer texto de archivos PDF protegidos con contraseña?**  
+Sí, puedes descifrar el documento primero o proporcionar una contraseña durante la vinculación.
 
-3. **¿Cuál es la mejor manera de administrar archivos PDF grandes con Aspose.PDF?**
-   - Utilice métodos de transmisión y de uso eficiente de la memoria para el procesamiento.
+**¿Cuál es la mejor manera de administrar archivos PDF grandes con Aspose.PDF?**  
+Utilice métodos de transmisión y de uso eficiente de la memoria para el procesamiento.
 
-4. **¿Cómo integro Aspose.PDF con otros sistemas como bases de datos?**
-   - Utilice funciones de extracción de datos para completar los campos de la base de datos directamente desde archivos PDF.
+**¿Cómo integro Aspose.PDF con otros sistemas como bases de datos?**  
+Utilice funciones de extracción de datos para completar los campos de la base de datos directamente desde archivos PDF.
 
-5. **¿Existe un límite en la cantidad de páginas de las que puedo extraer texto?**
-   - Si bien no existe un límite específico, considere los impactos en el rendimiento para documentos muy grandes.
+**¿Existe un límite en la cantidad de páginas de las que puedo extraer texto?**  
+Si bien no existe un límite específico, considere los impactos en el rendimiento para documentos muy grandes.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -153,11 +153,21 @@ Kini Anda tahu cara menggunakan Aspose.PDF untuk Java guna memuat dan mengganti 
 Cobalah menerapkan solusi ini dalam proyek Anda dan jelajahi fungsi tambahan yang disediakan oleh Aspose.PDF. Jika Anda memiliki pertanyaan atau memerlukan dukungan, jangan ragu untuk menghubungi kami melalui [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.PDF untuk Java dengan versi JDK yang lebih lama?** Meskipun fitur yang lebih baru mungkin memerlukan JDK terbaru, Aspose.PDF mendukung berbagai versi. Selalu periksa kompatibilitas.
-2. **Bagaimana cara menangani masalah perizinan selama pengembangan?** Manfaatkan lisensi uji coba gratis untuk menguji semua fungsi tanpa batasan sementara.
-3. **Bagaimana jika penggantian font tidak berfungsi untuk semua fragmen teks?** Pastikan kriteria pencarian Anda di `TextFragmentAbsorber` benar dan font tersebut ada dalam repositori sistem Anda.
-4. **Apakah Aspose.PDF cocok untuk pemrosesan dokumen berskala besar?** Ya, dengan konfigurasi dan manajemen memori yang tepat, ia dapat menangani operasi dokumen yang ekstensif secara efektif.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF untuk Java?** Kunjungi [dokumentasi resmi](https://reference.aspose.com/pdf/java/) dan jelajahi contoh kode untuk wawasan tambahan.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk Java dengan versi JDK yang lebih lama?**  
+Meskipun fitur yang lebih baru mungkin memerlukan JDK terbaru, Aspose.PDF mendukung berbagai versi. Selalu periksa kompatibilitas.
+
+**Bagaimana cara menangani masalah perizinan selama pengembangan?**  
+Manfaatkan lisensi uji coba gratis untuk menguji semua fungsi tanpa batasan sementara.
+
+**Bagaimana jika penggantian font tidak berfungsi untuk semua fragmen teks?**  
+Pastikan kriteria pencarian Anda di `TextFragmentAbsorber` benar dan font tersebut ada dalam repositori sistem Anda.
+
+**Apakah Aspose.PDF cocok untuk pemrosesan dokumen berskala besar?**  
+Ya, dengan konfigurasi dan manajemen memori yang tepat, ia dapat menangani operasi dokumen yang ekstensif secara efektif.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF untuk Java?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/pdf/java/) dan jelajahi contoh kode untuk wawasan tambahan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java/)

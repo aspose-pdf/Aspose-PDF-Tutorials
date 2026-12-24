@@ -153,20 +153,20 @@ Siap untuk mempraktikkan pengetahuan ini? Pelajari lebih dalam dengan menjelajah
 
 ## Bagian FAQ
 
-1. **Apa tata letak halaman N-Up?**
-   - Suatu metode penyusunan beberapa halaman PDF dalam format kotak pada satu halaman, sering digunakan untuk menghemat ruang atau membuat dokumen ringkasan.
-   
-2. **Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**
-   - Ya, Aspose.PDF mendukung berbagai bahasa termasuk Java dan Python.
+**Apa tata letak halaman N-Up?**  
+Suatu metode penyusunan beberapa halaman PDF dalam format kotak pada satu halaman, sering digunakan untuk menghemat ruang atau membuat dokumen ringkasan.
 
-3. **Bagaimana cara memecahkan masalah kesalahan streaming?**
-   - Pastikan aliran dibuka dengan benar dan jalur file akurat. Periksa izin file jika masalah masih ada.
+**Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**  
+Ya, Aspose.PDF mendukung berbagai bahasa termasuk Java dan Python.
 
-4. **Apakah ada batasan jumlah halaman dalam transformasi N-Up?**
-   - Batasannya bergantung pada keterbatasan memori; memastikan penanganan yang efisien untuk dokumen besar.
+**Bagaimana cara memecahkan masalah kesalahan streaming?**  
+Pastikan aliran dibuka dengan benar dan jalur file akurat. Periksa izin file jika masalah masih ada.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**
-   - Kunjungi [Repositori GitHub Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) untuk contoh kode dan tutorial.
+**Apakah ada batasan jumlah halaman dalam transformasi N-Up?**  
+Batasannya bergantung pada keterbatasan memori; memastikan penanganan yang efisien untuk dokumen besar.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**  
+Kunjungi [Repositori GitHub Aspose](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) untuk contoh kode dan tutorial.
 
 ## Sumber daya
 

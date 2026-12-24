@@ -141,16 +141,20 @@ Seguendo questa guida, hai imparato come firmare digitalmente i PDF utilizzando 
 
 ## Sezione FAQ
 
-1. **Che cosa è PKCS#1?**
-   - Uno standard crittografico per la creazione di firme sicure.
-2. **Come posso ottenere una prova gratuita di Aspose.PDF?**
-   - Visita il [Prova gratuita](https://releases.aspose.com/pdf/net/) pagina sul loro sito web.
-3. **Posso firmare più pagine contemporaneamente?**
-   - Sì, puoi specificare dettagli di firma diversi per ogni pagina.
-4. **Cosa succede se la mia firma digitale non viene visualizzata correttamente?**
-   - Controlla le impostazioni del rettangolo e i percorsi delle immagini.
-5. **Quanto è sicuro il processo di firma di Aspose.PDF?**
-   - Utilizza metodi di crittografia standard del settore che garantiscono una sicurezza elevata.
+**Che cosa è PKCS#1?**  
+Uno standard crittografico per la creazione di firme sicure.
+
+**Come posso ottenere una prova gratuita di Aspose.PDF?**  
+Visita il [Prova gratuita](https://releases.aspose.com/pdf/net/) pagina sul loro sito web.
+
+**Posso firmare più pagine contemporaneamente?**  
+Sì, puoi specificare dettagli di firma diversi per ogni pagina.
+
+**Cosa succede se la mia firma digitale non viene visualizzata correttamente?**  
+Controlla le impostazioni del rettangolo e i percorsi delle immagini.
+
+**Quanto è sicuro il processo di firma di Aspose.PDF?**  
+Utilizza metodi di crittografia standard del settore che garantiscono una sicurezza elevata.
 
 ## Risorse
 

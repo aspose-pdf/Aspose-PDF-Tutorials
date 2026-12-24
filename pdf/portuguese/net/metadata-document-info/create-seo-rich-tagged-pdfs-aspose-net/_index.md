@@ -167,20 +167,20 @@ Pronto para experimentar? Coloque em prática o que aprendeu e veja como seus do
 
 ## Seção de perguntas frequentes
 
-1. **O que é um PDF marcado?**
-   Um PDF marcado contém elementos de estrutura lógica, como títulos, parágrafos, etc., tornando o documento acessível para leitores de tela.
+**O que é um PDF marcado?**  
+Um PDF marcado contém elementos de estrutura lógica, como títulos, parágrafos, etc., tornando o documento acessível para leitores de tela.
 
-2. **Como o Aspose.PDF melhora o SEO dos meus documentos?**
-   Ao estruturar o conteúdo logicamente com tags, os mecanismos de busca podem entender e indexar melhor seus PDFs.
+**Como o Aspose.PDF melhora o SEO dos meus documentos?**  
+Ao estruturar o conteúdo logicamente com tags, os mecanismos de busca podem entender e indexar melhor seus PDFs.
 
-3. **Posso usar o Aspose.PDF gratuitamente?**
-   Você pode começar com um teste gratuito ou solicitar uma licença temporária para explorar todos os recursos.
+**Posso usar o Aspose.PDF gratuitamente?**  
+Você pode começar com um teste gratuito ou solicitar uma licença temporária para explorar todos os recursos.
 
-4. **É necessário definir o idioma em PDFs marcados?**
-   Sim, definir o idioma do documento ajuda as tecnologias assistivas a fornecer melhor suporte.
+**É necessário definir o idioma em PDFs marcados?**  
+Sim, definir o idioma do documento ajuda as tecnologias assistivas a fornecer melhor suporte.
 
-5. **Como lidar com documentos grandes de forma eficiente?**
-   Otimize o uso de recursos e garanta o gerenciamento adequado de memória em seu aplicativo.
+**Como lidar com documentos grandes de forma eficiente?**  
+Otimize o uso de recursos e garanta o gerenciamento adequado de memória em seu aplicativo.
 
 ## Recursos
 

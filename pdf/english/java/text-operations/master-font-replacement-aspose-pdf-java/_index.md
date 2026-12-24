@@ -158,11 +158,21 @@ You now know how to use Aspose.PDF for Java to load and replace fonts in existin
 Try implementing this solution in your projects and explore additional functionalities provided by Aspose.PDF. If you have any questions or need support, don't hesitate to reach out through the [Aspose forums](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ Section
-1. **Can I use Aspose.PDF for Java with older JDK versions?** While newer features may require recent JDKs, Aspose.PDF supports a range of versions. Always check compatibility.
-2. **How do I handle licensing issues during development?** Utilize the free trial license to test all functionalities without limitations temporarily.
-3. **What if font replacement doesn't work for all text fragments?** Ensure your search criteria in `TextFragmentAbsorber` are correct and that fonts exist within your system's repository.
-4. **Is Aspose.PDF suitable for large-scale document processing?** Yes, with proper configuration and memory management, it can handle extensive document operations effectively.
-5. **Where can I find more examples of using Aspose.PDF for Java?** Visit the [official documentation](https://reference.aspose.com/pdf/java/) and explore code samples for additional insights.
+
+**Can I use Aspose.PDF for Java with older JDK versions?**  
+While newer features may require recent JDKs, Aspose.PDF supports a range of versions. Always check compatibility.
+
+**How do I handle licensing issues during development?**  
+Utilize the free trial license to test all functionalities without limitations temporarily.
+
+**What if font replacement doesn't work for all text fragments?**  
+Ensure your search criteria in `TextFragmentAbsorber` are correct and that fonts exist within your system's repository.
+
+**Is Aspose.PDF suitable for large-scale document processing?**  
+Yes, with proper configuration and memory management, it can handle extensive document operations effectively.
+
+**Where can I find more examples of using Aspose.PDF for Java?**  
+Visit the [official documentation](https://reference.aspose.com/pdf/java/) and explore code samples for additional insights.
 
 ## Resources
 - **Documentation:** [Aspose PDF Documentation](https://reference.aspose.com/pdf/java/)

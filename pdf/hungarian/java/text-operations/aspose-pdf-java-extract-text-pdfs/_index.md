@@ -175,16 +175,20 @@ Következő lépésként ismerkedjen meg az Aspose.PDF által kínált további 
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.PDF fájlt?** 
-   Igen, elérhető egy ingyenes próbaverzió, amely lehetővé teszi a funkciók kipróbálását a licenc megvásárlása előtt.
-2. **Hogyan tudok szöveget különböző formátumokban kinyerni?**
-   A függvénykönyvtár különféle szövegkinyerési módokat támogat; a részletekért lásd a dokumentációt.
-3. **Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF Java fájlra?**
-   JDK 1.8-as vagy újabb verziót igényel. Győződjön meg róla, hogy a környezete ennek megfelelően van konfigurálva.
-4. **Feldolgozhatok titkosított PDF fájlokat?**
-   Igen, de ha a dokumentum megköveteli, meg kell adnia a jelszót az inicializálás során.
-5. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   Fontolja meg a memóriahasználat és a feldolgozás optimalizálását kisebb darabokban vagy párhuzamos szálakban.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, elérhető egy ingyenes próbaverzió, amely lehetővé teszi a funkciók kipróbálását a licenc megvásárlása előtt.
+
+**Hogyan tudok szöveget különböző formátumokban kinyerni?**  
+A függvénykönyvtár különféle szövegkinyerési módokat támogat; a részletekért lásd a dokumentációt.
+
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF Java fájlra?**  
+JDK 1.8-as vagy újabb verziót igényel. Győződjön meg róla, hogy a környezete ennek megfelelően van konfigurálva.
+
+**Feldolgozhatok titkosított PDF fájlokat?**  
+Igen, de ha a dokumentum megköveteli, meg kell adnia a jelszót az inicializálás során.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Fontolja meg a memóriahasználat és a feldolgozás optimalizálását kisebb darabokban vagy párhuzamos szálakban.
 
 ## Erőforrás
 

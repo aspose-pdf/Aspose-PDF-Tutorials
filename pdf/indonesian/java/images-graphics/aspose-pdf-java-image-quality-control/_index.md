@@ -145,20 +145,20 @@ Jelajahi lebih jauh dengan bereksperimen dengan kualitas gambar yang berbeda ata
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengubah kualitas gambar di Aspose.PDF?**
-   - Menggunakan `setQuality(int)` pada Anda `ImageStamp` atau `Stamp` objek dengan nilai dari 0 (terendah) hingga 100 (tertinggi).
+**Bagaimana cara mengubah kualitas gambar di Aspose.PDF?**  
+Menggunakan `setQuality(int)` pada Anda `ImageStamp` atau `Stamp` objek dengan nilai dari 0 (terendah) hingga 100 (tertinggi).
 
-2. **Bisakah saya menerapkan beberapa prangko pada satu halaman PDF?**
-   - Ya, Anda dapat menambahkan beberapa prangko menggunakan metode yang sama seperti yang ditunjukkan.
+**Bisakah saya menerapkan beberapa prangko pada satu halaman PDF?**  
+Ya, Anda dapat menambahkan beberapa prangko menggunakan metode yang sama seperti yang ditunjukkan.
 
-3. **Bagaimana jika kualitas gambar tidak berubah setelah prangko diterapkan?**
-   - Pastikan `setQuality()` metode dipanggil sebelum menambahkan prangko ke dokumen Anda.
+**Bagaimana jika kualitas gambar tidak berubah setelah prangko diterapkan?**  
+Pastikan `setQuality()` metode dipanggil sebelum menambahkan prangko ke dokumen Anda.
 
-4. **Apakah ada perbedaan antara pendekatan DOM dan Facades dalam hal kinerja?**
-   - Keduanya efisien, tetapi pilihannya tergantung pada persyaratan proyek spesifik dan keakraban dengan API Aspose.PDF.
+**Apakah ada perbedaan antara pendekatan DOM dan Facades dalam hal kinerja?**  
+Keduanya efisien, tetapi pilihannya tergantung pada persyaratan proyek spesifik dan keakraban dengan API Aspose.PDF.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF Java?**
-   - Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/) untuk panduan dan contoh yang lengkap.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF Java?**  
+Kunjungi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.PDF untuk Dokumen Java](https://reference.aspose.com/pdf/java/)

@@ -128,16 +128,21 @@ För att säkerställa problemfri prestanda när du använder Aspose.PDF:
 den här guiden har vi utforskat hur man lägger till sidstämplar med Aspose.PDF för .NET. Genom att följa dessa steg kan du förbättra dina PDF-dokument med anpassade stämplar eller vattenstämplar som är anpassade till specifika sidor. Överväg att experimentera ytterligare genom att utforska andra funktioner i Aspose.PDF, till exempel att lägga till sidhuvuden och sidfot eller manipulera dokumentsäkerhetsinställningar.
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av Aspose.PDF för .NET?**
-   - Den används för att skapa, redigera och konvertera PDF-dokument i en .NET-miljö.
-2. **Hur säkerställer jag att min stämpel visas korrekt på sidan?**
-   - Justera `SetOrigin` koordinater för att placera din stämpel exakt.
-3. **Kan jag använda stämplar på alla sidor i ett dokument?**
-   - Ja, genom att ställa in `stamp.Pages = new int[] { 1, 2, 3, ... };`.
-4. **Vad ska jag göra om mitt program körs långsamt när det bearbetar PDF-filer?**
-   - Kontrollera resurshanteringen och överväg asynkron bearbetning för stora batchoperationer.
-5. **Hur kan jag få hjälp med Aspose.PDF-problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för hjälp.
+
+**Vad är den primära användningen av Aspose.PDF för .NET?**  
+Den används för att skapa, redigera och konvertera PDF-dokument i en .NET-miljö.
+
+**Hur säkerställer jag att min stämpel visas korrekt på sidan?**  
+Justera `SetOrigin` koordinater för att placera din stämpel exakt.
+
+**Kan jag använda stämplar på alla sidor i ett dokument?**  
+Ja, genom att ställa in `stamp.Pages = new int[] { 1, 2, 3, ... };`.
+
+**Vad ska jag göra om mitt program körs långsamt när det bearbetar PDF-filer?**  
+Kontrollera resurshanteringen och överväg asynkron bearbetning för stora batchoperationer.
+
+**Hur kan jag få hjälp med Aspose.PDF-problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för hjälp.
 
 ## Resurser
 - **Dokumentation**: Fördjupa dig i funktioner på [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -121,20 +121,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy áp dụng những kỹ thuật n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xóa tất cả chú thích khỏi một trang?**
-   - Sử dụng `Annotations.Delete()` không có mục lục để xóa tất cả chú thích trên trang đó.
+**Làm thế nào để xóa tất cả chú thích khỏi một trang?**  
+Sử dụng `Annotations.Delete()` không có mục lục để xóa tất cả chú thích trên trang đó.
 
-2. **Tôi có thể sử dụng Aspose.PDF cho .NET với các ngôn ngữ lập trình khác không?**
-   - Aspose.PDF chủ yếu được thiết kế cho .NET, nhưng cũng có các thư viện tương tự cho Java và C++.
+**Tôi có thể sử dụng Aspose.PDF cho .NET với các ngôn ngữ lập trình khác không?**  
+Aspose.PDF chủ yếu được thiết kế cho .NET, nhưng cũng có các thư viện tương tự cho Java và C++.
 
-3. **Có thể xóa một số loại chú thích cụ thể không?**
-   - Có, bạn có thể lọc chú thích theo loại bằng cách sử dụng các thuộc tính như `AnnotationType`.
+**Có thể xóa một số loại chú thích cụ thể không?**  
+Có, bạn có thể lọc chú thích theo loại bằng cách sử dụng các thuộc tính như `AnnotationType`.
 
-4. **Tôi phải làm sao nếu gặp phải vấn đề cấp phép với Aspose.PDF?**
-   - Đảm bảo giấy phép của bạn được cấu hình đúng trong dự án của bạn; tham khảo [Hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
+**Tôi phải làm sao nếu gặp phải vấn đề cấp phép với Aspose.PDF?**  
+Đảm bảo giấy phép của bạn được cấu hình đúng trong dự án của bạn; tham khảo [Hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
 
-5. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc tối ưu hóa việc xử lý tệp và sử dụng bộ nhớ như đã thảo luận trước đó.
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa việc xử lý tệp và sử dụng bộ nhớ như đã thảo luận trước đó.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá thêm tại [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

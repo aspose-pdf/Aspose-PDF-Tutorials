@@ -105,16 +105,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menghapus semua anotas
 **Langkah Berikutnya**: Bereksperimenlah dengan halaman berbeda dan jelajahi fungsionalitas tambahan yang ditawarkan oleh Aspose.PDF.
 
 ## Bagian FAQ
-1. **Bisakah saya menghapus anotasi dari semua halaman?**
-   - Ya, ulangi setiap halaman menggunakan loop untuk menerapkan `delete()` metode di seluruh dokumen.
-2. **Jenis anotasi apa yang dapat dihapus?**
-   - Semua jenis anotasi yang didukung oleh PDF (misalnya, teks, tautan) dapat dihapus.
-3. **Bagaimana cara menangani dokumen besar secara efisien?**
-   - Memecah pemrosesan menjadi tugas-tugas yang lebih kecil dan mengelola penggunaan memori dengan hati-hati.
-4. **Apakah Aspose.PDF cocok untuk pemrosesan batch?**
-   - Tentu saja! API-nya yang tangguh mendukung pemrosesan beberapa file secara berurutan atau paralel.
-5. **Bisakah anotasi dihapus secara bersyarat?**
-   - Ya, Anda dapat memfilter anotasi berdasarkan kriteria tertentu sebelum menghapusnya.
+
+**Bisakah saya menghapus anotasi dari semua halaman?**  
+Ya, ulangi setiap halaman menggunakan loop untuk menerapkan `delete()` metode di seluruh dokumen.
+
+**Jenis anotasi apa yang dapat dihapus?**  
+Semua jenis anotasi yang didukung oleh PDF (misalnya, teks, tautan) dapat dihapus.
+
+**Bagaimana cara menangani dokumen besar secara efisien?**  
+Memecah pemrosesan menjadi tugas-tugas yang lebih kecil dan mengelola penggunaan memori dengan hati-hati.
+
+**Apakah Aspose.PDF cocok untuk pemrosesan batch?**  
+Tentu saja! API-nya yang tangguh mendukung pemrosesan beberapa file secara berurutan atau paralel.
+
+**Bisakah anotasi dihapus secara bersyarat?**  
+Ya, Anda dapat memfilter anotasi berdasarkan kriteria tertentu sebelum menghapusnya.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)

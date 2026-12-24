@@ -161,20 +161,20 @@ Agora você domina como criar um documento PDF com uma tabela ajustada automatic
 
 ## Seção de perguntas frequentes
 
-1. **E se minhas colunas não se ajustarem automaticamente conforme o esperado?**
-   - Certifique-se de ter definido `ColumnAdjustment` para `AutoFitToWindow`.
+**E se minhas colunas não se ajustarem automaticamente conforme o esperado?**  
+Certifique-se de ter definido `ColumnAdjustment` para `AutoFitToWindow`.
 
-2. **Posso personalizar o estilo da fonte dentro das células?**
-   - Sim, use `TextFragment` ou `TextState` objetos para mais opções de estilo.
+**Posso personalizar o estilo da fonte dentro das células?**  
+Sim, use `TextFragment` ou `TextState` objetos para mais opções de estilo.
 
-3. **Existe um limite para o tamanho da tabela com Aspose.PDF?**
-   - A biblioteca suporta tabelas grandes, mas o desempenho pode variar dependendo dos recursos do sistema.
+**Existe um limite para o tamanho da tabela com Aspose.PDF?**  
+A biblioteca suporta tabelas grandes, mas o desempenho pode variar dependendo dos recursos do sistema.
 
-4. **Como lidar com recursos de segurança de PDF, como criptografia?**
-   - Consulte [Documentação da Aspose](https://reference.aspose.com/pdf/net/) para obter orientação sobre como implementar recursos de segurança.
+**Como lidar com recursos de segurança de PDF, como criptografia?**  
+Consulte [Documentação da Aspose](https://reference.aspose.com/pdf/net/) para obter orientação sobre como implementar recursos de segurança.
 
-5. **Onde posso obter suporte se tiver problemas?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para assistência comunitária e oficial.
+**Onde posso obter suporte se tiver problemas?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para assistência comunitária e oficial.
 
 ## Recursos
 

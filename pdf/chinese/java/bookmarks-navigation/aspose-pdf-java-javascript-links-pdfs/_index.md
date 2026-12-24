@@ -195,20 +195,20 @@ JavaScript 链接将静态 PDF 转变为交互式文档，允许在不离开文�
 
 ## 常见问题
 
-1. **什么是 Aspose.PDF for Java？**  
-   - Aspose.PDF for Java 是一个功能全面的库，能够使用 Java 代码创建、修改和交互 PDF 文档。
+**什么是 Aspose.PDF for Java？**  
+Aspose.PDF for Java 是一个功能全面的库，能够使用 Java 代码创建、修改和交互 PDF 文档。
 
-2. **我可以在不购买许可证的情况下使用 Aspose.PDF 吗？**  
-   - 可以，免费试用在评估模式下工作，但会添加水印并限制部分功能。
+**我可以在不购买许可证的情况下使用 Aspose.PDF 吗？**  
+可以，免费试用在评估模式下工作，但会添加水印并限制部分功能。
 
-3. **如何在单个 PDF 页面上添加多个 JavaScript 动作？**  
-   - 为每个区域创建单独的 `Rectangle` 对象，并对每个矩形调用 `createJavaScriptLink`。
+**如何在单个 PDF 页面上添加多个 JavaScript 动作？**  
+为每个区域创建单独的 `Rectangle` 对象，并对每个矩形调用 `createJavaScriptLink`。
 
-4. **使用 Aspose.PDF 时常见的问题有哪些？**  
-   - 大型 PDF 可能消耗大量内存；使用 `optimizeResources()` 并保持 JavaScript 简短，以避免文件大小膨胀。
+**使用 Aspose.PDF 时常见的问题有哪些？**  
+大型 PDF 可能消耗大量内存；使用 `optimizeResources()` 并保持 JavaScript 简短，以避免文件大小膨胀。
 
-5. **在哪里可以找到更高级的 Aspose.PDF 示例？**  
-   - 官方文档和代码示例提供了表单处理、数字签名以及 PDF/A 转换等更深入的内容。
+**在哪里可以找到更高级的 Aspose.PDF 示例？**  
+官方文档和代码示例提供了表单处理、数字签名以及 PDF/A 转换等更深入的内容。
 
 ## 资源
 

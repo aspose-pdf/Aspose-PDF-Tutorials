@@ -152,16 +152,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menghitung halaman dalam dokumen
 - Bereksperimenlah dengan memodifikasi kode untuk menangani berbagai jenis konten dalam dokumen Anda.
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.PDF for .NET digunakan?**
-   - Ini adalah pustaka komprehensif yang memungkinkan pengembang untuk membuat, mengedit, dan memanipulasi file PDF secara terprogram.
-2. **Bagaimana cara menginstal Aspose.PDF di komputer saya?**
-   - Anda dapat menginstalnya melalui NuGet Package Manager menggunakan perintah `Install-Package Aspose.PDF`.
-3. **Apakah saya memerlukan lisensi untuk Aspose.PDF?**
-   - Uji coba gratis tersedia, tetapi untuk penggunaan produksi tanpa batasan, Anda harus membeli atau mengajukan lisensi sementara.
-4. **Bisakah saya menghitung halaman dalam dokumen PDF yang ada?**
-   - Ya, cukup muat dokumen menggunakan `Document doc = new Document("yourfile.pdf");` dan kemudian dapatkan jumlah halaman dengan `doc.Pages.Count`.
-5. **Apa saja masalah umum saat menggunakan Aspose.PDF untuk .NET?**
-   - Masalah umum meliputi pengaturan lisensi yang salah, ketidakcocokan versi, atau kesalahan jalur file.
+
+**Untuk apa Aspose.PDF for .NET digunakan?**  
+Ini adalah pustaka komprehensif yang memungkinkan pengembang untuk membuat, mengedit, dan memanipulasi file PDF secara terprogram.
+
+**Bagaimana cara menginstal Aspose.PDF di komputer saya?**  
+Anda dapat menginstalnya melalui NuGet Package Manager menggunakan perintah `Install-Package Aspose.PDF`.
+
+**Apakah saya memerlukan lisensi untuk Aspose.PDF?**  
+Uji coba gratis tersedia, tetapi untuk penggunaan produksi tanpa batasan, Anda harus membeli atau mengajukan lisensi sementara.
+
+**Bisakah saya menghitung halaman dalam dokumen PDF yang ada?**  
+Ya, cukup muat dokumen menggunakan `Document doc = new Document("yourfile.pdf");` dan kemudian dapatkan jumlah halaman dengan `doc.Pages.Count`.
+
+**Apa saja masalah umum saat menggunakan Aspose.PDF untuk .NET?**  
+Masalah umum meliputi pengaturan lisensi yang salah, ketidakcocokan versi, atau kesalahan jalur file.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/)

@@ -150,20 +150,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur lain Aspose.PDF atau mengi
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF?**
-   - Pustaka untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
-   
-2. **Bagaimana cara memperoleh lisensi untuk fungsionalitas penuh?**
-   - Kunjungi halaman pembelian di situs web Aspose untuk menjelajahi pilihan lisensi.
+**Apa itu Aspose.PDF?**  
+Pustaka untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
 
-3. **Bisakah saya mengubah ukuran konten semua halaman sekaligus?**
-   - Ya, dengan menyesuaikan susunan halaman yang dilewatkan ke `ResizeContents`.
+**Bagaimana cara memperoleh lisensi untuk fungsionalitas penuh?**  
+Kunjungi halaman pembelian di situs web Aspose untuk menjelajahi pilihan lisensi.
 
-4. **Bagaimana jika pengubahan ukuran menyebabkan konten tumpang tindih?**
-   - Pastikan margin Anda tidak melebihi 100% saat digabungkan untuk lebar dan tinggi.
+**Bisakah saya mengubah ukuran konten semua halaman sekaligus?**  
+Ya, dengan menyesuaikan susunan halaman yang dilewatkan ke `ResizeContents`.
 
-5. **Apakah Aspose.PDF kompatibel dengan .NET Core?**
-   - Ya, sepenuhnya kompatibel dengan .NET Core dan versi yang lebih baru.
+**Bagaimana jika pengubahan ukuran menyebabkan konten tumpang tindih?**  
+Pastikan margin Anda tidak melebihi 100% saat digabungkan untuk lebar dan tinggi.
+
+**Apakah Aspose.PDF kompatibel dengan .NET Core?**  
+Ya, sepenuhnya kompatibel dengan .NET Core dan versi yang lebih baru.
 
 ## Sumber daya
 

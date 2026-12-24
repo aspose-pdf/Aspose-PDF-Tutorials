@@ -131,16 +131,21 @@ Has aprendido a cargar, iterar páginas PDF y ajustar su orientación con Aspose
 Explore funcionalidades adicionales de Aspose.PDF, como fusionar, dividir o cifrar archivos PDF, para mejorar aún más sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo cambiar la orientación de páginas específicas únicamente?**
-   - Sí, iterando sobre un subconjunto de páginas utilizando números de página.
-2. **¿Qué pasa si mi documento tiene orientaciones mixtas inicialmente?**
-   - Puede realizar ajustes condicionales según las dimensiones actuales de cada página.
-3. **¿Cómo maneja Aspose.PDF documentos grandes?**
-   - Administra eficientemente la memoria, pero considere el procesamiento en fragmentos para archivos muy grandes.
-4. **¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar el documento?**
-   - Si bien no se admite la vista previa directa, puedes guardar versiones provisionales y revisarlas manualmente.
-5. **¿Puedo automatizar este proceso para varios PDF?**
-   - ¡Por supuesto! Implementa el procesamiento por lotes recorriendo un directorio de archivos PDF.
+
+**¿Puedo cambiar la orientación de páginas específicas únicamente?**  
+Sí, iterando sobre un subconjunto de páginas utilizando números de página.
+
+**¿Qué pasa si mi documento tiene orientaciones mixtas inicialmente?**  
+Puede realizar ajustes condicionales según las dimensiones actuales de cada página.
+
+**¿Cómo maneja Aspose.PDF documentos grandes?**  
+Administra eficientemente la memoria, pero considere el procesamiento en fragmentos para archivos muy grandes.
+
+**¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar el documento?**  
+Si bien no se admite la vista previa directa, puedes guardar versiones provisionales y revisarlas manualmente.
+
+**¿Puedo automatizar este proceso para varios PDF?**  
+¡Por supuesto! Implementa el procesamiento por lotes recorriendo un directorio de archivos PDF.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

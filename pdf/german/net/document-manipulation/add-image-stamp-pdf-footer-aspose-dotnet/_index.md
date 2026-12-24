@@ -144,16 +144,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET der Fußz
 Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren und mehr über die Möglichkeiten von Aspose.PDF zu erfahren!
 
 ## FAQ-Bereich
-1. **Wie beginne ich mit Aspose.PDF für .NET?**
-   Beginnen Sie mit der Installation der Bibliothek über NuGet und richten Sie dann bei Bedarf eine Testlizenz ein.
-2. **Kann ich jede beliebige Bilddatei als Stempel verwenden?**
-   Ja, aber stellen Sie sicher, dass es über den in Ihrem Code angegebenen Pfad zugänglich ist.
-3. **Welche Probleme treten häufig beim Hinzufügen eines Bildstempels auf?**
-   Falsche Dateipfade oder nicht unterstützte Bildformate können Fehler verursachen.
-4. **Ist diese Funktion für andere Programmiersprachen verfügbar?**
-   Aspose.PDF bietet ähnliche Funktionen auf mehreren Plattformen, einschließlich Java und C++.
-5. **Wie aktualisiere ich meine Lizenz?**
-   Besuchen [Aspose Kauf](https://purchase.aspose.com/buy) um Ihr Abonnement zu verwalten oder zu aktualisieren.
+
+**Wie beginne ich mit Aspose.PDF für .NET?**  
+Beginnen Sie mit der Installation der Bibliothek über NuGet und richten Sie dann bei Bedarf eine Testlizenz ein.
+
+**Kann ich jede beliebige Bilddatei als Stempel verwenden?**  
+Ja, aber stellen Sie sicher, dass es über den in Ihrem Code angegebenen Pfad zugänglich ist.
+
+**Welche Probleme treten häufig beim Hinzufügen eines Bildstempels auf?**  
+Falsche Dateipfade oder nicht unterstützte Bildformate können Fehler verursachen.
+
+**Ist diese Funktion für andere Programmiersprachen verfügbar?**  
+Aspose.PDF bietet ähnliche Funktionen auf mehreren Plattformen, einschließlich Java und C++.
+
+**Wie aktualisiere ich meine Lizenz?**  
+Besuchen [Aspose Kauf](https://purchase.aspose.com/buy) um Ihr Abonnement zu verwalten oder zu aktualisieren.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose PDF .NET Referenz](https://reference.aspose.com/pdf/net/)

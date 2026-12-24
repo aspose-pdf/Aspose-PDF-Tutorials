@@ -161,20 +161,20 @@ Du har nu bemästrat hur man skapar ett PDF-dokument med en automatiskt anpassad
 
 ## FAQ-sektion
 
-1. **Vad händer om mina kolumner inte anpassas automatiskt som förväntat?**
-   - Se till att du har ställt in `ColumnAdjustment` till `AutoFitToWindow`.
+**Vad händer om mina kolumner inte anpassas automatiskt som förväntat?**  
+Se till att du har ställt in `ColumnAdjustment` till `AutoFitToWindow`.
 
-2. **Kan jag anpassa teckensnittet i celler?**
-   - Ja, använd `TextFragment` eller `TextState` objekt för fler stylingalternativ.
+**Kan jag anpassa teckensnittet i celler?**  
+Ja, använd `TextFragment` eller `TextState` objekt för fler stylingalternativ.
 
-3. **Finns det en gräns för tabellstorlek med Aspose.PDF?**
-   - Biblioteket stöder stora tabeller men prestandan kan variera beroende på systemresurser.
+**Finns det en gräns för tabellstorlek med Aspose.PDF?**  
+Biblioteket stöder stora tabeller men prestandan kan variera beroende på systemresurser.
 
-4. **Hur hanterar jag PDF-säkerhetsfunktioner som kryptering?**
-   - Referera till [Asposes dokumentation](https://reference.aspose.com/pdf/net/) för vägledning om implementering av säkerhetsfunktioner.
+**Hur hanterar jag PDF-säkerhetsfunktioner som kryptering?**  
+Referera till [Asposes dokumentation](https://reference.aspose.com/pdf/net/) för vägledning om implementering av säkerhetsfunktioner.
 
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för samhälls- och myndighetsstöd.
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för samhälls- och myndighetsstöd.
 
 ## Resurser
 

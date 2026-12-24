@@ -139,16 +139,21 @@ In diesem Tutorial haben wir erläutert, wie Sie mit Aspose.PDF für .NET versch
 Bereit zum Experimentieren? Versuchen Sie, diese Lösung noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen ArtBox und MediaBox?**
-   - *ArtBox* definiert den Bereich, der für die Anzeige von Inhalten vorgesehen ist, während *MediaBox* stellt die volle physische Größe der Seite einschließlich nicht druckbarer Bereiche dar.
-2. **Kann ich Eigenschaften aus allen Seiten eines PDF-Dokuments extrahieren?**
-   - Ja, iterieren über `pdfDocument.Pages` um auf die Eigenschaften jeder Seite einzeln zuzugreifen und sie abzurufen.
-3. **Wie verarbeite ich verschlüsselte PDFs mit Aspose.PDF für .NET?**
-   - Verwenden Sie die `Decrypt()` Methode, wenn Sie über die Berechtigung zum Zugriff auf den Inhalt verfügen oder die vom Eigentümer des Dokuments bereitgestellten Anmeldeinformationen verwenden.
-4. **Welche Probleme treten häufig beim Abrufen von PDF-Eigenschaften auf?**
-   - Falsche Dateipfade, nicht unterstützte PDF-Formate und fehlende Abhängigkeiten können zu Fehlern führen. Stellen Sie sicher, dass alle Voraussetzungen erfüllt sind, bevor Sie Ihren Code ausführen.
-5. **Gibt es eine Begrenzung für die Anzahl der Seiten, die ich mit Aspose.PDF für .NET verarbeiten kann?**
-   - Es gibt keine inhärente Seitenbeschränkung, aber die Leistung kann je nach Systemressourcen und Dokumentkomplexität variieren.
+
+**Was ist der Unterschied zwischen ArtBox und MediaBox?**  
+*ArtBox* definiert den Bereich, der für die Anzeige von Inhalten vorgesehen ist, während *MediaBox* stellt die volle physische Größe der Seite einschließlich nicht druckbarer Bereiche dar.
+
+**Kann ich Eigenschaften aus allen Seiten eines PDF-Dokuments extrahieren?**  
+Ja, iterieren über `pdfDocument.Pages` um auf die Eigenschaften jeder Seite einzeln zuzugreifen und sie abzurufen.
+
+**Wie verarbeite ich verschlüsselte PDFs mit Aspose.PDF für .NET?**  
+Verwenden Sie die `Decrypt()` Methode, wenn Sie über die Berechtigung zum Zugriff auf den Inhalt verfügen oder die vom Eigentümer des Dokuments bereitgestellten Anmeldeinformationen verwenden.
+
+**Welche Probleme treten häufig beim Abrufen von PDF-Eigenschaften auf?**  
+Falsche Dateipfade, nicht unterstützte PDF-Formate und fehlende Abhängigkeiten können zu Fehlern führen. Stellen Sie sicher, dass alle Voraussetzungen erfüllt sind, bevor Sie Ihren Code ausführen.
+
+**Gibt es eine Begrenzung für die Anzahl der Seiten, die ich mit Aspose.PDF für .NET verarbeiten kann?**  
+Es gibt keine inhärente Seitenbeschränkung, aber die Leistung kann je nach Systemressourcen und Dokumentkomplexität variieren.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

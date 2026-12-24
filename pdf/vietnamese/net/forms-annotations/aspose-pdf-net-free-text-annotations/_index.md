@@ -152,20 +152,20 @@ Khám phá thêm các tính năng do Aspose.PDF cung cấp, chẳng hạn như t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
-   
-2. **Tôi phải xử lý việc cấp phép với Aspose.PDF như thế nào?**
-   - Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để kiểm tra đầy đủ tính năng trước khi mua.
+**Aspose.PDF dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
 
-3. **Tôi có thể thêm các loại chú thích khác ngoài văn bản tự do không?**
-   - Có, Aspose.PDF hỗ trợ nhiều kiểu chú thích khác nhau như đóng dấu, tô sáng và gạch chân.
+**Tôi phải xử lý việc cấp phép với Aspose.PDF như thế nào?**  
+Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để kiểm tra đầy đủ tính năng trước khi mua.
 
-4. **Có hỗ trợ cho tệp PDF nhiều trang không?**
-   - Hoàn toàn được! Bạn có thể chú thích bất kỳ trang nào trong tài liệu nhiều trang bằng các phương pháp tương tự.
+**Tôi có thể thêm các loại chú thích khác ngoài văn bản tự do không?**  
+Có, Aspose.PDF hỗ trợ nhiều kiểu chú thích khác nhau như đóng dấu, tô sáng và gạch chân.
 
-5. **Một số vấn đề thường gặp khi thêm chú thích là gì?**
-   - Đảm bảo đường dẫn được chỉ định chính xác và xác minh rằng tệp PDF đầu vào của bạn không phải là tệp chỉ đọc hoặc bị hỏng.
+**Có hỗ trợ cho tệp PDF nhiều trang không?**  
+Hoàn toàn được! Bạn có thể chú thích bất kỳ trang nào trong tài liệu nhiều trang bằng các phương pháp tương tự.
+
+**Một số vấn đề thường gặp khi thêm chú thích là gì?**  
+Đảm bảo đường dẫn được chỉ định chính xác và xác minh rằng tệp PDF đầu vào của bạn không phải là tệp chỉ đọc hoặc bị hỏng.
 
 ## Tài nguyên
 

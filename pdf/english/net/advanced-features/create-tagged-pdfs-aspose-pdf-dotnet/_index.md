@@ -158,16 +158,21 @@ Explore further features of Aspose.PDF by experimenting with other content types
 Ready to try it out? Implement what you've learned today and start creating more accessible PDFs!
 
 ## FAQ Section
-1. **What is a tagged PDF?**
-   - A tagged PDF includes structured elements that provide semantic information about the content, enhancing accessibility for screen readers.
-2. **How can I get a free trial of Aspose.PDF?**
-   - Download the trial version from [Aspose's release page](https://releases.aspose.com/pdf/net/).
-3. **Can I use Aspose.PDF with .NET Core?**
-   - Yes, Aspose.PDF supports .NET Core applications.
-4. **What are alternative texts in PDFs for?**
-   - Alternative texts provide descriptions for images and illustrations, aiding visually impaired users who rely on screen readers.
-5. **Where can I get support if I face issues with Aspose.PDF?**
-   - Visit the [Aspose Forums](https://forum.aspose.com/c/pdf/10) for community support and guidance.
+
+**What is a tagged PDF?**  
+A tagged PDF includes structured elements that provide semantic information about the content, enhancing accessibility for screen readers.
+
+**How can I get a free trial of Aspose.PDF?**  
+Download the trial version from [Aspose's release page](https://releases.aspose.com/pdf/net/).
+
+**Can I use Aspose.PDF with .NET Core?**  
+Yes, Aspose.PDF supports .NET Core applications.
+
+**What are alternative texts in PDFs for?**  
+Alternative texts provide descriptions for images and illustrations, aiding visually impaired users who rely on screen readers.
+
+**Where can I get support if I face issues with Aspose.PDF?**  
+Visit the [Aspose Forums](https://forum.aspose.com/c/pdf/10) for community support and guidance.
 
 ## Resources
 - **Documentation**: Access comprehensive guides at [Aspose PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

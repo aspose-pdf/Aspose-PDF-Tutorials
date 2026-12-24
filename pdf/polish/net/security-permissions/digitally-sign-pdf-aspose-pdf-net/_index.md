@@ -175,9 +175,12 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak cyfrowo podpisyw
 Gotowy, aby przenieść swoje możliwości obsługi plików PDF na wyższy poziom? Spróbuj wdrożyć te rozwiązania już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest plik .pfx i dlaczego potrzebuję go do podpisów cyfrowych?**
-   - Plik .pfx zawiera klucz prywatny niezbędny do tworzenia certyfikatów cyfrowych używanych przy podpisywaniu dokumentów.
-2. **Czy mogę używać Aspose.PDF do podpisywania wielu plików PDF jednocześnie?**
-   - Tak, można przeglądać wiele plików PDF, stosując proces podpisywania iteracyjnie, korzystając z technik przetwarzania wsadowego.
-3. **Jak obsługiwać różne typy uprawnień dostępu podczas weryfikacji podpisu?**
-   - Używać `DocMDPAccessPermissions` aby określić i sprawdzić różne poziomy uprawnień podczas weryfikacji podpisanych dokumentów.
+
+**Czym jest plik .pfx i dlaczego potrzebuję go do podpisów cyfrowych?**  
+Plik .pfx zawiera klucz prywatny niezbędny do tworzenia certyfikatów cyfrowych używanych przy podpisywaniu dokumentów.
+
+**Czy mogę używać Aspose.PDF do podpisywania wielu plików PDF jednocześnie?**  
+Tak, można przeglądać wiele plików PDF, stosując proces podpisywania iteracyjnie, korzystając z technik przetwarzania wsadowego.
+
+**Jak obsługiwać różne typy uprawnień dostępu podczas weryfikacji podpisu?**  
+Używać `DocMDPAccessPermissions` aby określić i sprawdzić różne poziomy uprawnień podczas weryfikacji podpisanych dokumentów.

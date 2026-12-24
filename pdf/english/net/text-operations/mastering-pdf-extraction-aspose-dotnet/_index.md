@@ -209,17 +209,17 @@ You've now mastered extracting text and images from PDFs using Aspose.PDF for .N
 
 ## FAQ Section
 
-1. **How do I handle password-protected PDFs?**
-   - Set the `Password` property of the `PdfExtractor` object before extraction.
+**How do I handle password-protected PDFs?**  
+Set the `Password` property of the `PdfExtractor` object before extraction.
 
-2. **Can I extract text from encrypted PDFs?**
-   - Yes, provide the correct password to access the content.
+**Can I extract text from encrypted PDFs?**  
+Yes, provide the correct password to access the content.
 
-3. **What formats can images be saved in?**
-   - Use different image formats like PNG or BMP by changing the parameter in `GetNextImage`.
+**What formats can images be saved in?**  
+Use different image formats like PNG or BMP by changing the parameter in `GetNextImage`.
 
-4. **Can I read from a stream instead of a file?**
-   - Yes, `BindPdf` has an overload that takes a `Stream`.
+**Can I read from a stream instead of a file?**  
+Yes, `BindPdf` has an overload that takes a `Stream`.
 
 ## Resources
 

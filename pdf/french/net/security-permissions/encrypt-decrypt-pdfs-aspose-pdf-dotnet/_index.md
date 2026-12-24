@@ -140,20 +140,20 @@ En suivant ce guide, vous avez appris à chiffrer et déchiffrer des documents P
 
 ## Section FAQ
 
-1. **Quelle est la différence entre les mots de passe utilisateur et propriétaire ?**
-   - Le mot de passe utilisateur restreint l'accès au document, tandis que le mot de passe propriétaire contrôle les autorisations telles que l'édition ou l'impression.
+**Quelle est la différence entre les mots de passe utilisateur et propriétaire ?**  
+Le mot de passe utilisateur restreint l'accès au document, tandis que le mot de passe propriétaire contrôle les autorisations telles que l'édition ou l'impression.
 
-2. **Puis-je crypter des PDF avec d’autres algorithmes que RC4x128 ?**
-   - Oui, Aspose.PDF prend en charge plusieurs algorithmes de cryptage, notamment AESx256.
+**Puis-je crypter des PDF avec d’autres algorithmes que RC4x128 ?**  
+Oui, Aspose.PDF prend en charge plusieurs algorithmes de cryptage, notamment AESx256.
 
-3. **Comment gérer les licences pour Aspose.PDF dans une grande organisation ?**
-   - Achetez des licences en gros et distribuez-les à vos équipes de développement selon vos besoins.
+**Comment gérer les licences pour Aspose.PDF dans une grande organisation ?**  
+Achetez des licences en gros et distribuez-les à vos équipes de développement selon vos besoins.
 
-4. **Est-il possible de crypter uniquement des pages spécifiques d'un PDF ?**
-   - Aspose.PDF prend actuellement en charge le chiffrement de documents entiers ; cependant, vous pouvez diviser les documents en fichiers distincts avant d'appliquer le chiffrement si nécessaire.
+**Est-il possible de crypter uniquement des pages spécifiques d'un PDF ?**  
+Aspose.PDF prend actuellement en charge le chiffrement de documents entiers ; cependant, vous pouvez diviser les documents en fichiers distincts avant d'appliquer le chiffrement si nécessaire.
 
-5. **Que dois-je faire si le document ne parvient pas à être décrypté avec le mot de passe du propriétaire correct ?**
-   - Assurez-vous qu'il n'y a pas d'erreurs de frappe dans votre mot de passe et vérifiez s'il y a des problèmes de corruption potentiels dans le fichier PDF.
+**Que dois-je faire si le document ne parvient pas à être décrypté avec le mot de passe du propriétaire correct ?**  
+Assurez-vous qu'il n'y a pas d'erreurs de frappe dans votre mot de passe et vérifiez s'il y a des problèmes de corruption potentiels dans le fichier PDF.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

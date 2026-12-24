@@ -160,20 +160,20 @@ Vous savez maintenant comment convertir des pages PDF en images avec Aspose.PDF 
 
 ## Section FAQ (H2)
 
-1. **Puis-je convertir des pages PDF en d’autres formats d’image à l’aide d’Aspose.PDF ?**
-   - Oui, vous pouvez également convertir des pages PDF en PNG ou TIFF en modifiant le `JpegDevice` classe à la classe de périphérique respective.
+**Puis-je convertir des pages PDF en d’autres formats d’image à l’aide d’Aspose.PDF ?**  
+Oui, vous pouvez également convertir des pages PDF en PNG ou TIFF en modifiant le `JpegDevice` classe à la classe de périphérique respective.
 
-2. **Comment gérer les erreurs lors de la conversion ?**
-   - Implémentez des blocs try-catch autour de votre code pour intercepter et gérer efficacement les exceptions.
+**Comment gérer les erreurs lors de la conversion ?**  
+Implémentez des blocs try-catch autour de votre code pour intercepter et gérer efficacement les exceptions.
 
-3. **Aspose.PDF est-il gratuit pour une utilisation commerciale ?**
-   - Une version d'essai est disponible, mais pour une utilisation commerciale, vous devez acheter une licence.
+**Aspose.PDF est-il gratuit pour une utilisation commerciale ?**  
+Une version d'essai est disponible, mais pour une utilisation commerciale, vous devez acheter une licence.
 
-4. **Puis-je ajuster la qualité et la résolution de l’image de manière dynamique ?**
-   - Oui, les paramètres sont réglables en fonction de vos besoins spécifiques en termes de qualité et de résolution.
+**Puis-je ajuster la qualité et la résolution de l’image de manière dynamique ?**  
+Oui, les paramètres sont réglables en fonction de vos besoins spécifiques en termes de qualité et de résolution.
 
-5. **Quelles sont les meilleures pratiques pour la gestion de la mémoire avec des fichiers PDF volumineux ?**
-   - Utilisez les flux efficacement et envisagez de traiter les documents en plusieurs parties s'ils sont exceptionnellement volumineux pour gérer l'utilisation de la mémoire.
+**Quelles sont les meilleures pratiques pour la gestion de la mémoire avec des fichiers PDF volumineux ?**  
+Utilisez les flux efficacement et envisagez de traiter les documents en plusieurs parties s'ils sont exceptionnellement volumineux pour gérer l'utilisation de la mémoire.
 
 ## Ressources
 

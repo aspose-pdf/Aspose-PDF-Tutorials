@@ -134,16 +134,21 @@ Gefeliciteerd! Je hebt geleerd hoe je PDF-bestanden kunt samenvoegen met Aspose.
 Klaar om dieper te duiken? Implementeer deze oplossing vandaag nog in uw projecten en stroomlijn uw PDF-verwerkingsprocessen!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.PDF voor Java gebruikt?**
-   - Het is een krachtige bibliotheek voor het programmatisch maken, bewerken en manipuleren van PDF-bestanden met behulp van Java.
-2. **Hoe kan ik aan de slag met Aspose.PDF voor Java?**
-   - Begin met het integreren van de bibliotheek in uw project met behulp van Maven of Gradle, zoals hierboven weergegeven.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.PDF?**
-   - Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik moet u een licentie aanschaffen.
-4. **Kan ik meer dan twee PDF-bestanden tegelijk samenvoegen?**
-   - Ja, u kunt meerdere documenten achtereenvolgens iteratief aan een doeldocument toevoegen.
-5. **Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF Java?**
-   - Er zijn een JDK en een omgeving nodig die is ingericht voor Java-ontwikkeling.
+
+**Waarvoor wordt Aspose.PDF voor Java gebruikt?**  
+Het is een krachtige bibliotheek voor het programmatisch maken, bewerken en manipuleren van PDF-bestanden met behulp van Java.
+
+**Hoe kan ik aan de slag met Aspose.PDF voor Java?**  
+Begin met het integreren van de bibliotheek in uw project met behulp van Maven of Gradle, zoals hierboven weergegeven.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.PDF?**  
+Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik moet u een licentie aanschaffen.
+
+**Kan ik meer dan twee PDF-bestanden tegelijk samenvoegen?**  
+Ja, u kunt meerdere documenten achtereenvolgens iteratief aan een doeldocument toevoegen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.PDF Java?**  
+Er zijn een JDK en een omgeving nodig die is ingericht voor Java-ontwikkeling.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

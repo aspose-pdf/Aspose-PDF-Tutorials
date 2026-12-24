@@ -164,20 +164,20 @@ Klaar om het uit te proberen? Implementeer de oplossing in uw projecten en ontde
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met fouten tijdens het manipuleren van PDF-metadata?**
-   - Verpak uw bewerkingen altijd in try-catch-blokken om uitzonderingen op een elegante manier te beheren.
+**Hoe ga ik om met fouten tijdens het manipuleren van PDF-metadata?**  
+Verpak uw bewerkingen altijd in try-catch-blokken om uitzonderingen op een elegante manier te beheren.
 
-2. **Kan ik metagegevens voor meerdere PDF's tegelijk wijzigen?**
-   - Ja, u kunt over een verzameling bestanden itereren en op elk bestand dezelfde metadatalogica toepassen.
+**Kan ik metagegevens voor meerdere PDF's tegelijk wijzigen?**  
+Ja, u kunt over een verzameling bestanden itereren en op elk bestand dezelfde metadatalogica toepassen.
 
-3. **Is het mogelijk om op afbeeldingen gebaseerde metadata (bijvoorbeeld EXIF) toe te voegen?**
-   - Aspose.PDF is gericht op tekstgebaseerde metadata. Overweeg Aspose.Imaging te gebruiken voor EXIF-gegevens.
+**Is het mogelijk om op afbeeldingen gebaseerde metadata (bijvoorbeeld EXIF) toe te voegen?**  
+Aspose.PDF is gericht op tekstgebaseerde metadata. Overweeg Aspose.Imaging te gebruiken voor EXIF-gegevens.
 
-4. **Welke naamruimten zijn standaard beschikbaar?**
-   - Veelvoorkomende naamruimten zijn Dublin Core, XMP Basic en andere die in PDF-standaarden zijn gedefinieerd.
+**Welke naamruimten zijn standaard beschikbaar?**  
+Veelvoorkomende naamruimten zijn Dublin Core, XMP Basic en andere die in PDF-standaarden zijn gedefinieerd.
 
-5. **Hoe kan ik ervoor zorgen dat mijn metadatawijzigingen voldoen aan de industrienormen?**
-   - Raadpleeg de officiële documentatie over ondersteunde naamruimten en eigenschappen.
+**Hoe kan ik ervoor zorgen dat mijn metadatawijzigingen voldoen aan de industrienormen?**  
+Raadpleeg de officiële documentatie over ondersteunde naamruimten en eigenschappen.
 
 ## Bronnen
 

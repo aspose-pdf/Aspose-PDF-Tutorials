@@ -139,20 +139,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF'lerde kesik çizgilerin nası
 - Daha geniş kullanım alanları için PDF oluşturmayı web veya masaüstü uygulamalarına entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Kesikli çizginin rengini nasıl değiştiririm?**
-   - Ayarla `GraphInfo.Color` herhangi bir geçerli mülk `Aspose.Pdf.Color`.
 
-2. **Daha karmaşık desenlere sahip kesik çizgiler oluşturabilir miyim?**
-   - Evet, ayarlayın `DashArray` özel desenleri tanımlamak için dizi.
+**Kesikli çizginin rengini nasıl değiştiririm?**  
+Ayarla `GraphInfo.Color` herhangi bir geçerli mülk `Aspose.Pdf.Color`.
 
-3. **Belgem doğru şekilde kaydedilmezse ne olur?**
-   - Dosya yolunuzun doğru ve yazılabilir olduğundan emin olun ve kaydetme sırasında herhangi bir istisna olup olmadığını kontrol edin.
+**Daha karmaşık desenlere sahip kesik çizgiler oluşturabilir miyim?**  
+Evet, ayarlayın `DashArray` özel desenleri tanımlamak için dizi.
 
-4. **Aspose.PDF yüksek hacimli PDF üretimi için uygun mudur?**
-   - Kesinlikle! Kurumsal uygulamalarda performans ve ölçeklenebilirlik için tasarlanmıştır.
+**Belgem doğru şekilde kaydedilmezse ne olur?**  
+Dosya yolunuzun doğru ve yazılabilir olduğundan emin olun ve kaydetme sırasında herhangi bir istisna olup olmadığını kontrol edin.
 
-5. **Geliştirme sırasında lisanslama sorunlarını nasıl çözerim?**
-   - Sınırlama olmaksızın özellikleri tam olarak test etmek için geçici bir lisans kullanın.
+**Aspose.PDF yüksek hacimli PDF üretimi için uygun mudur?**  
+Kesinlikle! Kurumsal uygulamalarda performans ve ölçeklenebilirlik için tasarlanmıştır.
+
+**Geliştirme sırasında lisanslama sorunlarını nasıl çözerim?**  
+Sınırlama olmaksızın özellikleri tam olarak test etmek için geçici bir lisans kullanın.
 
 ## Kaynaklar
 - **Belgeler:** [.NET için Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

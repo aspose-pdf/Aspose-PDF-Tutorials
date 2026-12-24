@@ -127,16 +127,21 @@ Ya aprendiste a crear un PDF etiquetado con imágenes incrustadas usando Aspose.
 Explore funciones adicionales de Aspose.PDF, como la manipulación de documentos existentes o la conversión entre formatos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un PDF etiquetado?**
-   - Un PDF etiquetado proporciona información estructural que ayuda a los lectores de pantalla a interpretar con precisión el contenido del documento.
-2. **¿Por qué utilizar imágenes de alta resolución en archivos PDF?**
-   - Las imágenes de alta resolución garantizan claridad y detalle, lo cual es crucial para la accesibilidad y la calidad.
-3. **¿Puedo personalizar las etiquetas en mi PDF?**
-   - Sí, puedes asignar etiquetas personalizadas a varios elementos dentro de tu PDF para proporcionar más contexto.
-4. **¿Cuáles son los beneficios de utilizar Aspose.PDF?**
-   - Aspose.PDF simplifica la creación, manipulación y conversión de PDF con un enfoque en la accesibilidad y el rendimiento.
-5. **¿Cómo manejo la licencia para Aspose.PDF?**
-   - Puede comenzar con una prueba gratuita o solicitar una licencia temporal para explorar todas las capacidades de Aspose.PDF.
+
+**¿Qué es un PDF etiquetado?**  
+Un PDF etiquetado proporciona información estructural que ayuda a los lectores de pantalla a interpretar con precisión el contenido del documento.
+
+**¿Por qué utilizar imágenes de alta resolución en archivos PDF?**  
+Las imágenes de alta resolución garantizan claridad y detalle, lo cual es crucial para la accesibilidad y la calidad.
+
+**¿Puedo personalizar las etiquetas en mi PDF?**  
+Sí, puedes asignar etiquetas personalizadas a varios elementos dentro de tu PDF para proporcionar más contexto.
+
+**¿Cuáles son los beneficios de utilizar Aspose.PDF?**  
+Aspose.PDF simplifica la creación, manipulación y conversión de PDF con un enfoque en la accesibilidad y el rendimiento.
+
+**¿Cómo manejo la licencia para Aspose.PDF?**  
+Puede comenzar con una prueba gratuita o solicitar una licencia temporal para explorar todas las capacidades de Aspose.PDF.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -154,16 +154,21 @@ editor.Close();
 您已经掌握了使用 Aspose.PDF for .NET 在 PDF 中搜索文本和添加超链接的基本知识。这些技巧可以使文档更具交互性，信息更易于访问，从而增强您的工作流程。为了进一步探索 Aspose.PDF 的功能，请深入研究其 [文档](https://reference.aspose.com/pdf/net/) 或尝试其他功能。
 
 ## 常见问题解答部分
-1. **使用 Aspose.PDF 的系统要求是什么？**
-   - 需要 .NET Core 3.1+，可以在 Windows、Linux 或 macOS 环境中使用。
-2. **我可以一次搜索多个模式吗？**
-   - 是的，修改正则表达式以包含由逻辑或运算符分隔的多个模式（`|`）。
-3. **如何使用 Aspose.PDF 高效处理大型 PDF？**
-   - 考虑以较小的块处理文档并利用高效的内存管理方法。
-4. **除了超链接之外，是否可以添加不同类型的注释？**
-   - 当然，Aspose.PDF 支持各种注释类型，如文本注释、突出显示等。
-5. **如果遇到问题，我可以在哪里找到支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区支持或咨询他们的 [文档](https://reference.aspose.com/pdf/net/) 以获得详细指导。
+
+**使用 Aspose.PDF 的系统要求是什么？**  
+需要 .NET Core 3.1+，可以在 Windows、Linux 或 macOS 环境中使用。
+
+**我可以一次搜索多个模式吗？**  
+是的，修改正则表达式以包含由逻辑或运算符分隔的多个模式（`|`）。
+
+**如何使用 Aspose.PDF 高效处理大型 PDF？**  
+考虑以较小的块处理文档并利用高效的内存管理方法。
+
+**除了超链接之外，是否可以添加不同类型的注释？**  
+当然，Aspose.PDF 支持各种注释类型，如文本注释、突出显示等。
+
+**如果遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求社区支持或咨询他们的 [文档](https://reference.aspose.com/pdf/net/) 以获得详细指导。
 
 ## 资源
 - **文档**： [Aspose.PDF .NET文档](https://reference.aspose.com/pdf/net/)

@@ -145,20 +145,20 @@ Explorez davantage en expérimentant différentes qualités d'image ou en intég
 
 ## Section FAQ
 
-1. **Comment modifier la qualité de l'image dans Aspose.PDF ?**
-   - Utiliser `setQuality(int)` sur votre `ImageStamp` ou `Stamp` objet avec une valeur de 0 (la plus basse) à 100 (la plus élevée).
+**Comment modifier la qualité de l'image dans Aspose.PDF ?**  
+Utiliser `setQuality(int)` sur votre `ImageStamp` ou `Stamp` objet avec une valeur de 0 (la plus basse) à 100 (la plus élevée).
 
-2. **Puis-je appliquer plusieurs tampons sur une seule page PDF ?**
-   - Oui, vous pouvez ajouter plusieurs tampons en utilisant les mêmes méthodes présentées.
+**Puis-je appliquer plusieurs tampons sur une seule page PDF ?**  
+Oui, vous pouvez ajouter plusieurs tampons en utilisant les mêmes méthodes présentées.
 
-3. **Que faire si la qualité de l'image ne change pas après l'application du tampon ?**
-   - Assurer la `setQuality()` la méthode est appelée avant d'ajouter le tampon à votre document.
+**Que faire si la qualité de l'image ne change pas après l'application du tampon ?**  
+Assurer la `setQuality()` la méthode est appelée avant d'ajouter le tampon à votre document.
 
-4. **Existe-t-il une différence entre les approches DOM et Façades en termes de performances ?**
-   - Les deux sont efficaces, mais le choix dépend des exigences spécifiques du projet et de la familiarité avec l'API d'Aspose.PDF.
+**Existe-t-il une différence entre les approches DOM et Façades en termes de performances ?**  
+Les deux sont efficaces, mais le choix dépend des exigences spécifiques du projet et de la familiarité avec l'API d'Aspose.PDF.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.PDF Java ?**
-   - Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/) pour des guides et des exemples complets.
+**Où puis-je trouver plus de ressources sur Aspose.PDF Java ?**  
+Visitez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF pour Java](https://reference.aspose.com/pdf/java/)

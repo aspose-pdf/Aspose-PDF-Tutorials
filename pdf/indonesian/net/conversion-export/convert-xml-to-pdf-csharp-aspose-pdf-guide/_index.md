@@ -149,20 +149,20 @@ Siap untuk menerapkannya? Cobalah di proyek Anda berikutnya dan sederhanakan pro
 
 ## Bagian FAQ
 
-1. **Format file apa yang didukung Aspose.PDF untuk konversi selain XML?**
-   - Aspose.PDF mendukung berbagai format, termasuk HTML, XPS, dan jenis gambar.
+**Format file apa yang didukung Aspose.PDF untuk konversi selain XML?**  
+Aspose.PDF mendukung berbagai format, termasuk HTML, XPS, dan jenis gambar.
 
-2. **Dapatkah saya menyesuaikan tata letak PDF saat mengonversi dari XML?**
-   - Ya, tentukan gaya dan struktur dalam XML Anda untuk memengaruhi tampilan PDF akhir.
+**Dapatkah saya menyesuaikan tata letak PDF saat mengonversi dari XML?**  
+Ya, tentukan gaya dan struktur dalam XML Anda untuk memengaruhi tampilan PDF akhir.
 
-3. **Apakah mungkin untuk menambahkan tanda tangan digital ke PDF yang dihasilkan?**
-   - Tentu saja! Aspose.PDF menyediakan opsi untuk menambahkan tanda tangan digital guna memastikan integritas dokumen.
+**Apakah mungkin untuk menambahkan tanda tangan digital ke PDF yang dihasilkan?**  
+Tentu saja! Aspose.PDF menyediakan opsi untuk menambahkan tanda tangan digital guna memastikan integritas dokumen.
 
-4. **Bagaimana cara menangani file XML besar secara efisien dengan Aspose.PDF?**
-   - Memproses berkas besar dalam potongan-potongan atau menggunakan teknik pemrosesan paralel.
+**Bagaimana cara menangani file XML besar secara efisien dengan Aspose.PDF?**  
+Memproses berkas besar dalam potongan-potongan atau menggunakan teknik pemrosesan paralel.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan jika diperlukan?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan terperinci, atau bergabung dengan mereka [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan masyarakat.
+**Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan jika diperlukan?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan terperinci, atau bergabung dengan mereka [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan masyarakat.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan di [Referensi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

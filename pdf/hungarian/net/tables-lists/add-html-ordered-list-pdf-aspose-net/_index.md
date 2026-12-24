@@ -187,20 +187,20 @@ Készen állsz kipróbálni? Vezesd be a megoldást, és nézd meg, hogyan segí
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg a hibát, ha a HTML-tartalmam nem jelenik meg megfelelően?**  
-   Győződjön meg arról, hogy a HTML szintaxisa helyes, és az Aspose.PDF támogatja. Ellenőrizze a nem támogatott címkéket vagy attribútumokat.
+**Hogyan oldhatom meg a hibát, ha a HTML-tartalmam nem jelenik meg megfelelően?**  
+Győződjön meg arról, hogy a HTML szintaxisa helyes, és az Aspose.PDF támogatja. Ellenőrizze a nem támogatott címkéket vagy attribútumokat.
 
-2. **Hozzáadhatok több HTML-töredéket egyetlen PDF-oldalhoz?**  
-   Igen, több elemet is hozzáfűzhetsz `HtmlFragment` objektumok ugyanazon oldal bekezdésgyűjteményéhez.
+**Hozzáadhatok több HTML-töredéket egyetlen PDF-oldalhoz?**  
+Igen, több elemet is hozzáfűzhetsz `HtmlFragment` objektumok ugyanazon oldal bekezdésgyűjteményéhez.
 
-3. **Lehetséges CSS-sel formázni a listáimat HtmlFragment használatakor?**  
-   Bár a közvetlen CSS-támogatás korlátozott, a HTML-tartalomban található beágyazott stílusok a PDF-ben érvényesek lesznek.
+**Lehetséges CSS-sel formázni a listáimat HtmlFragment használatakor?**  
+Bár a közvetlen CSS-támogatás korlátozott, a HTML-tartalomban található beágyazott stílusok a PDF-ben érvényesek lesznek.
 
-4. **Hogyan kezeljem a licencelést nagyméretű alkalmazások esetén?**  
-   Fontolja meg kereskedelmi licenc vásárlását, ha a próbaverzió korlátain túlmutató használatra van szüksége.
+**Hogyan kezeljem a licencelést nagyméretű alkalmazások esetén?**  
+Fontolja meg kereskedelmi licenc vásárlását, ha a próbaverzió korlátain túlmutató használatra van szüksége.
 
-5. **Milyen gyakori problémák merülnek fel HTML PDF-be konvertálása során?**  
-   Gyakori problémák a nem támogatott címkék, a helytelen stílus és a komplex elrendezések miatti teljesítménybeli szűk keresztmetszetek.
+**Milyen gyakori problémák merülnek fel HTML PDF-be konvertálása során?**  
+Gyakori problémák a nem támogatott címkék, a helytelen stílus és a komplex elrendezések miatti teljesítménybeli szűk keresztmetszetek.
 
 ## Erőforrás
 

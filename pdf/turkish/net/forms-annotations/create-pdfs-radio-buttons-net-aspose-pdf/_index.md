@@ -195,20 +195,20 @@ Bu bilgiyi eyleme geçirmeye hazır mısınız? Bugün kendi etkileşimli PDF'le
 
 ## SSS Bölümü
 
-1. **Bir radyo düğmesi alanına üçten fazla seçeneği nasıl eklerim?**
-   - Ek seçenekler oluşturarak ihtiyaç duyduğunuz kadar çok seçenek ekleyebilirsiniz. `RadioButtonOptionField` örnekler ve bunları ana öğeye ekleme `RadioButtonField`.
+**Bir radyo düğmesi alanına üçten fazla seçeneği nasıl eklerim?**  
+Ek seçenekler oluşturarak ihtiyaç duyduğunuz kadar çok seçenek ekleyebilirsiniz. `RadioButtonOptionField` örnekler ve bunları ana öğeye ekleme `RadioButtonField`.
 
-2. **Radyo düğmelerinin görünümünü değiştirebilir miyim?**
-   - Evet, şu özellikleri kullanarak kenarlık renklerini ve genişliklerini özelleştirebilirsiniz: `Characteristics.Border`.
+**Radyo düğmelerinin görünümünü değiştirebilir miyim?**  
+Evet, şu özellikleri kullanarak kenarlık renklerini ve genişliklerini özelleştirebilirsiniz: `Characteristics.Border`.
 
-3. **Aspose.PDF'i kullanmak ücretsiz mi?**
-   - Değerlendirme amaçlı deneme sürümü mevcuttur, ancak tüm işlevlerden yararlanmak için lisans satın alınması gerekir.
+**Aspose.PDF'i kullanmak ücretsiz mi?**  
+Değerlendirme amaçlı deneme sürümü mevcuttur, ancak tüm işlevlerden yararlanmak için lisans satın alınması gerekir.
 
-4. **Aspose.PDF'yi diğer .NET kütüphaneleriyle entegre edebilir miyim?**
-   - Kesinlikle! Aspose.PDF birçok popüler .NET kütüphanesiyle sorunsuz bir şekilde çalışır.
+**Aspose.PDF'yi diğer .NET kütüphaneleriyle entegre edebilir miyim?**  
+Kesinlikle! Aspose.PDF birçok popüler .NET kütüphanesiyle sorunsuz bir şekilde çalışır.
 
-5. **PDF form alanlarım düzgün görüntülenmezse ne olur?**
-   - Radyo düğmesi alanlarınızın koordinatlarını ve boyutlarını kontrol ederek sayfa sınırlarına uyduklarından emin olun.
+**PDF form alanlarım düzgün görüntülenmezse ne olur?**  
+Radyo düğmesi alanlarınızın koordinatlarını ve boyutlarını kontrol ederek sayfa sınırlarına uyduklarından emin olun.
 
 ## Kaynaklar
 

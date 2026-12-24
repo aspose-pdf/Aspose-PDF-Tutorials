@@ -134,16 +134,21 @@ Ya aprendió a extraer marcadores de archivos PDF con Aspose.PDF para .NET. Esta
 Explore otras funciones de Aspose.PDF, como editar o agregar marcadores, y considere integrar su solución en sistemas más grandes para mejorar la automatización del flujo de trabajo.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un marcador en un PDF?**
-   - Un marcador actúa como un enlace interactivo a secciones específicas dentro de un documento PDF.
-2. **¿Puedo extraer marcadores de archivos PDF cifrados?**
-   - Sí, pero necesitarás los permisos adecuados o la clave de descifrado.
-3. **¿Cómo manejo los errores durante la extracción?**
-   - Implemente bloques try-catch y consulte la documentación de Aspose.PDF para conocer los códigos de error y las técnicas de manejo.
-4. **¿Es posible modificar los marcadores existentes?**
-   - ¡Por supuesto! Usar `EditBookmark` métodos disponibles en la clase PdfBookmarkEditor.
-5. **¿Puede Aspose.PDF gestionar el procesamiento por lotes de varios archivos PDF?**
-   - Sí, puede recorrer un directorio de archivos y aplicar la lógica de extracción a cada documento.
+
+**¿Qué es un marcador en un PDF?**  
+Un marcador actúa como un enlace interactivo a secciones específicas dentro de un documento PDF.
+
+**¿Puedo extraer marcadores de archivos PDF cifrados?**  
+Sí, pero necesitarás los permisos adecuados o la clave de descifrado.
+
+**¿Cómo manejo los errores durante la extracción?**  
+Implemente bloques try-catch y consulte la documentación de Aspose.PDF para conocer los códigos de error y las técnicas de manejo.
+
+**¿Es posible modificar los marcadores existentes?**  
+¡Por supuesto! Usar `EditBookmark` métodos disponibles en la clase PdfBookmarkEditor.
+
+**¿Puede Aspose.PDF gestionar el procesamiento por lotes de varios archivos PDF?**  
+Sí, puede recorrer un directorio de archivos y aplicar la lógica de extracción a cada documento.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

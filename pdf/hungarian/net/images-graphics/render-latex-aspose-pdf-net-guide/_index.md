@@ -156,20 +156,21 @@ Most már elsajátítottad a LaTeX szkriptek PDF-be renderelésének alapjait az
 **Cselekvésre ösztönzés:** Próbáld ki ezt a megoldást a következő projektedben! Merülj el mélyebben az Aspose.PDF dokumentációban a haladóbb technikákért: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/).
 
 ## GYIK szekció (H2)
-1. **Hogyan szabhatom testre a LaTeX renderelést PDF fájlokban?**
-   - Használja a következő által biztosított különböző konfigurációs beállításokat: `TeXFragment` a megjelenített szkriptek megjelenésének és viselkedésének módosításához.
 
-2. **Van-e korlátozás a megjeleníthető LaTeX szkript méretére vonatkozóan?**
-   - Bár az Aspose.PDF a hatékonyságot szem előtt tartva lett tervezve, a túlzottan nagy dokumentumok memória-optimalizálást igényelhetnek.
+**Hogyan szabhatom testre a LaTeX renderelést PDF fájlokban?**  
+Használja a következő által biztosított különböző konfigurációs beállításokat: `TeXFragment` a megjelenített szkriptek megjelenésének és viselkedésének módosításához.
 
-3. **Több LaTeX szkriptet is megjeleníthetek egyetlen PDF dokumentumon belül?**
-   - Igen, adj hozzá többet `TeXFragment` példányok különböző vagy ugyanazon oldalakra, szükség szerint.
+**Van-e korlátozás a megjeleníthető LaTeX szkript méretére vonatkozóan?**  
+Bár az Aspose.PDF a hatékonyságot szem előtt tartva lett tervezve, a túlzottan nagy dokumentumok memória-optimalizálást igényelhetnek.
 
-4. **Mit tegyek, ha a LaTeX szkriptem nem jelenik meg megfelelően?**
-   - Keressen nem támogatott LaTeX parancsokat vagy csomagokat, és a kompatibilitási megjegyzéseket az Aspose.PDF dokumentációban találja.
+**Több LaTeX szkriptet is megjeleníthetek egyetlen PDF dokumentumon belül?**  
+Igen, adj hozzá többet `TeXFragment` példányok különböző vagy ugyanazon oldalakra, szükség szerint.
 
-5. **Integrálhatom ezt a megoldást más programozási nyelvekkel vagy keretrendszerekkel?**
-   - Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose.PDF hasonló funkciókat kínál Java, C++ és más környezetekben is.
+**Mit tegyek, ha a LaTeX szkriptem nem jelenik meg megfelelően?**  
+Keressen nem támogatott LaTeX parancsokat vagy csomagokat, és a kompatibilitási megjegyzéseket az Aspose.PDF dokumentációban találja.
+
+**Integrálhatom ezt a megoldást más programozási nyelvekkel vagy keretrendszerekkel?**  
+Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose.PDF hasonló funkciókat kínál Java, C++ és más környezetekben is.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

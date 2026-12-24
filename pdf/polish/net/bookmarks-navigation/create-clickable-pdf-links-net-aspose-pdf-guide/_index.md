@@ -160,20 +160,20 @@ W tym przewodniku dowiesz się, jak wzbogacić dokumenty PDF o klikalne linki za
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.PDF dla platformy .NET?**
-   - Użyj NuGet Package Manager, CLI lub pobierz bezpośrednio z [Strona pobierania Aspose](https://releases.aspose.com/pdf/net/).
+**Jak zainstalować Aspose.PDF dla platformy .NET?**  
+Użyj NuGet Package Manager, CLI lub pobierz bezpośrednio z [Strona pobierania Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **Czy mogę dodać linki do zewnętrznych adresów URL za pomocą Aspose.PDF?**
-   - Tak, skonfiguruj `LaunchAction` z adresem URL zamiast ścieżki dokumentu.
+**Czy mogę dodać linki do zewnętrznych adresów URL za pomocą Aspose.PDF?**  
+Tak, skonfiguruj `LaunchAction` z adresem URL zamiast ścieżki dokumentu.
 
-3. **Co zrobić, jeśli mojego linku nie da się kliknąć w przeglądarce PDF?**
-   - Upewnij się, że Twoja przeglądarka obsługuje funkcje interaktywne i że adnotacje są prawidłowo skonfigurowane.
+**Co zrobić, jeśli mojego linku nie da się kliknąć w przeglądarce PDF?**  
+Upewnij się, że Twoja przeglądarka obsługuje funkcje interaktywne i że adnotacje są prawidłowo skonfigurowane.
 
-4. **Czy istnieje limit liczby linków, które mogę dodać do pliku PDF?**
-   - Wydajność może się różnić w zależności od zasobów systemowych. W razie potrzeby należy przeprowadzić test przy użyciu dużej liczby łączy.
+**Czy istnieje limit liczby linków, które mogę dodać do pliku PDF?**  
+Wydajność może się różnić w zależności od zasobów systemowych. W razie potrzeby należy przeprowadzić test przy użyciu dużej liczby łączy.
 
-5. **Jak uzyskać licencję na Aspose.PDF?**
-   - Aby uzyskać licencję tymczasową lub pełną, wykonaj czynności opisane w sekcji „Nabycie licencji”.
+**Jak uzyskać licencję na Aspose.PDF?**  
+Aby uzyskać licencję tymczasową lub pełną, wykonaj czynności opisane w sekcji „Nabycie licencji”.
 
 ## Zasoby
 

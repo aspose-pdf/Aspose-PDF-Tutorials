@@ -145,16 +145,21 @@ Je beheerst het extraheren van tekst uit PDF's per pagina met Aspose.PDF voor .N
 Klaar om verder te gaan? Implementeer deze technieken in je volgende project en zie het verschil!
 
 ## FAQ-sectie
-1. **Kan ik tekst uit wachtwoordbeveiligde PDF's halen met Aspose.PDF?**
-   - Ja, Aspose.PDF ondersteunt het openen van beveiligde bestanden door het wachtwoord op te geven tijdens de initialisatie.
-2. **Wat moet ik doen als een pagina geen tekst retourneert na extractie?**
-   - Controleer of de pagina daadwerkelijk tekst bevat en niet alleen afbeeldingen of gescande inhoud.
-3. **Hoe kan ik de prestaties optimaliseren bij het verwerken van grote PDF's?**
-   - Overweeg het document op te delen in kleinere delen, het geheugengebruik te optimaliseren en waar mogelijk asynchrone methoden te gebruiken.
-4. **Is Aspose.PDF .NET geschikt voor data-extractietaken met een groot volume?**
-   - Absoluut! Het is ontworpen om omvangrijke bewerkingen efficiënt en schaalbaar uit te voeren.
-5. **Waar kan ik indien nodig aanvullende informatie of ondersteuning vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) en de [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor begeleiding en hulp aan de gemeenschap.
+
+**Kan ik tekst uit wachtwoordbeveiligde PDF's halen met Aspose.PDF?**  
+Ja, Aspose.PDF ondersteunt het openen van beveiligde bestanden door het wachtwoord op te geven tijdens de initialisatie.
+
+**Wat moet ik doen als een pagina geen tekst retourneert na extractie?**  
+Controleer of de pagina daadwerkelijk tekst bevat en niet alleen afbeeldingen of gescande inhoud.
+
+**Hoe kan ik de prestaties optimaliseren bij het verwerken van grote PDF's?**  
+Overweeg het document op te delen in kleinere delen, het geheugengebruik te optimaliseren en waar mogelijk asynchrone methoden te gebruiken.
+
+**Is Aspose.PDF .NET geschikt voor data-extractietaken met een groot volume?**  
+Absoluut! Het is ontworpen om omvangrijke bewerkingen efficiënt en schaalbaar uit te voeren.
+
+**Waar kan ik indien nodig aanvullende informatie of ondersteuning vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) en de [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor begeleiding en hulp aan de gemeenschap.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/net/)

@@ -144,20 +144,21 @@ Dalam tutorial ini, kami membahas langkah-langkah yang diperlukan untuk mengonve
 - Jelajahi fungsionalitas Aspose.PDF tambahan seperti ekstraksi teks dan penggabungan dokumen.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengonversi beberapa gambar menjadi satu PDF?**
-   - Ulangi setiap file gambar, tambahkan sebagai halaman terpisah ke objek dokumen, lalu simpan setelah semuanya ditambahkan.
 
-2. **Dapatkah saya menggunakan perpustakaan ini untuk gambar beresolusi tinggi?**
-   - Ya, Aspose.PDF secara efisien menangani gambar besar dan beresolusi tinggi tanpa kehilangan kualitas.
+**Bagaimana cara mengonversi beberapa gambar menjadi satu PDF?**  
+Ulangi setiap file gambar, tambahkan sebagai halaman terpisah ke objek dokumen, lalu simpan setelah semuanya ditambahkan.
 
-3. **Apakah ada batasan jumlah gambar per PDF?**
-   - Tidak ada batasan yang pasti, namun perlu diperhatikan penggunaan memori saat menangani gambar dalam jumlah sangat besar.
+**Dapatkah saya menggunakan perpustakaan ini untuk gambar beresolusi tinggi?**  
+Ya, Aspose.PDF secara efisien menangani gambar besar dan beresolusi tinggi tanpa kehilangan kualitas.
 
-4. **Bagaimana cara menangani format gambar yang berbeda?**
-   - Aspose.PDF mendukung berbagai format gambar seperti JPEG, PNG, dan BMP secara langsung tanpa perlu konversi.
+**Apakah ada batasan jumlah gambar per PDF?**  
+Tidak ada batasan yang pasti, namun perlu diperhatikan penggunaan memori saat menangani gambar dalam jumlah sangat besar.
 
-5. **Apa yang harus saya lakukan jika PDF yang dikonversi terlalu besar?**
-   - Pertimbangkan untuk mengoptimalkan ukuran gambar sebelum konversi atau mengompres PDF setelah disimpan.
+**Bagaimana cara menangani format gambar yang berbeda?**  
+Aspose.PDF mendukung berbagai format gambar seperti JPEG, PNG, dan BMP secara langsung tanpa perlu konversi.
+
+**Apa yang harus saya lakukan jika PDF yang dikonversi terlalu besar?**  
+Pertimbangkan untuk mengoptimalkan ukuran gambar sebelum konversi atau mengompres PDF setelah disimpan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

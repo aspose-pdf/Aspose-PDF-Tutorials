@@ -162,16 +162,21 @@ Artık Aspose.PDF for Java kullanarak meta verileri çıkarma ve şifrelemeyi do
 **Sonraki Adımlar:** Resmi Aspose.PDF'yi inceleyerek Aspose.PDF'nin yeteneklerini daha derinlemesine incelemeyi düşünün [belgeleme](https://reference.aspose.com/pdf/java/).
 
 ## SSS Bölümü
-1. **Şifrelenmiş PDF'leri nasıl işlerim?**
-   - Eğer `isEncrypted()` true değerini döndürür, içeriğe erişmek için Aspose.PDF tarafından sağlanan şifre çözme yöntemlerini kullanır.
-2. **Bir grup PDF dosyasından meta verileri çıkarabilir miyim?**
-   - Evet, birden fazla dosya yolunda dolaşın ve her belge için aynı mantığı uygulayın.
-3. **PDF'im geçerli olarak tanınmazsa ne olur?**
-   - Dosya yolunun doğru olduğundan ve orijinal bir PDF dosya biçimi olduğundan emin olun.
-4. **Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**
-   - Verileri çıkarmak için Aspose.PDF'in Java API'sini kullanın, ardından bu bilgileri mevcut çerçevelerinizde veya veritabanlarınızda kullanın.
-5. **Aspose.PDF kullanırken hangi yaygın hatalar yapılır?**
-   - Uygun kitaplık kurulumunu ve geçerli dosya yollarını kontrol edin. [destek forumu](https://forum.aspose.com/c/pdf/10) Sorun giderme ipuçları için.
+
+**Şifrelenmiş PDF'leri nasıl işlerim?**  
+Eğer `isEncrypted()` true değerini döndürür, içeriğe erişmek için Aspose.PDF tarafından sağlanan şifre çözme yöntemlerini kullanır.
+
+**Bir grup PDF dosyasından meta verileri çıkarabilir miyim?**  
+Evet, birden fazla dosya yolunda dolaşın ve her belge için aynı mantığı uygulayın.
+
+**PDF'im geçerli olarak tanınmazsa ne olur?**  
+Dosya yolunun doğru olduğundan ve orijinal bir PDF dosya biçimi olduğundan emin olun.
+
+**Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**  
+Verileri çıkarmak için Aspose.PDF'in Java API'sini kullanın, ardından bu bilgileri mevcut çerçevelerinizde veya veritabanlarınızda kullanın.
+
+**Aspose.PDF kullanırken hangi yaygın hatalar yapılır?**  
+Uygun kitaplık kurulumunu ve geçerli dosya yollarını kontrol edin. [destek forumu](https://forum.aspose.com/c/pdf/10) Sorun giderme ipuçları için.
 
 ## Kaynaklar
 - **Belgeler:** Kapsamlı rehberler [Aspose PDF Belgeleri](https://reference.aspose.com/pdf/java)

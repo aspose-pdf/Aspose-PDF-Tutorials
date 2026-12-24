@@ -152,20 +152,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mengekstrak halaman tertentu dar
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengekstrak halaman yang tidak berurutan menggunakan Aspose.PDF?**
-   - Ya, Anda dapat menentukan beberapa rentang halaman menggunakan satu panggilan dengan memodifikasi `Extract` parameter metode yang sesuai.
-   
-2. **Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**
-   - Pantau penggunaan memori dan pertimbangkan untuk membagi pemrosesan menjadi tugas-tugas yang lebih kecil untuk mengoptimalkan kinerja.
+**Bisakah saya mengekstrak halaman yang tidak berurutan menggunakan Aspose.PDF?**  
+Ya, Anda dapat menentukan beberapa rentang halaman menggunakan satu panggilan dengan memodifikasi `Extract` parameter metode yang sesuai.
 
-3. **Apakah ada dukungan gratis yang tersedia untuk pengguna Aspose.PDF?**
-   - Ya, Anda dapat mengakses forum komunitas dan [halaman dukungan resmi](https://forum.aspose.com/c/pdf/10) untuk bantuan.
+**Bagaimana cara menangani berkas PDF besar dengan Aspose.PDF?**  
+Pantau penggunaan memori dan pertimbangkan untuk membagi pemrosesan menjadi tugas-tugas yang lebih kecil untuk mengoptimalkan kinerja.
 
-4. **Apa sajakah alternatif Aspose.PDF untuk .NET?**
-   - Pertimbangkan pustaka seperti iTextSharp atau PDFsharp jika Anda mencari opsi gratis atau sumber terbuka, meskipun mereka mungkin tidak menawarkan semua fitur Aspose.PDF.
+**Apakah ada dukungan gratis yang tersedia untuk pengguna Aspose.PDF?**  
+Ya, Anda dapat mengakses forum komunitas dan [halaman dukungan resmi](https://forum.aspose.com/c/pdf/10) untuk bantuan.
 
-5. **Bisakah saya mengekstrak halaman dari PDF yang dilindungi kata sandi?**
-   - Ya, Aspose.PDF mendukung ekstraksi halaman dari dokumen terenkripsi; pastikan Anda memiliki kunci dekripsi atau kata sandi yang benar.
+**Apa sajakah alternatif Aspose.PDF untuk .NET?**  
+Pertimbangkan pustaka seperti iTextSharp atau PDFsharp jika Anda mencari opsi gratis atau sumber terbuka, meskipun mereka mungkin tidak menawarkan semua fitur Aspose.PDF.
+
+**Bisakah saya mengekstrak halaman dari PDF yang dilindungi kata sandi?**  
+Ya, Aspose.PDF mendukung ekstraksi halaman dari dokumen terenkripsi; pastikan Anda memiliki kunci dekripsi atau kata sandi yang benar.
 
 ## Sumber daya
 

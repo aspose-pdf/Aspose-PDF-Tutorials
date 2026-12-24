@@ -127,16 +127,21 @@ Most már megtanultad, hogyan hozhatsz létre címkézett PDF-et beágyazott ké
 Fedezze fel az Aspose.PDF további funkcióit, például a meglévő dokumentumok kezelését vagy a formátumok közötti konvertálást.
 
 ## GYIK szekció
-1. **Mi az a címkézett PDF?**
-   - A címkézett PDF olyan szerkezeti információkat nyújt, amelyek segítik a képernyőolvasókat a dokumentum tartalmának pontos értelmezésében.
-2. **Miért használjunk nagy felbontású képeket a PDF fájlokban?**
-   - A nagy felbontású képek tisztaságot és részletességet biztosítanak, ami kulcsfontosságú a hozzáférhetőség és a minőség szempontjából.
-3. **Testreszabhatom a címkéket a PDF-ben?**
-   - Igen, egyéni címkéket rendelhet a PDF különböző elemeihez, hogy több kontextust biztosítson.
-4. **Milyen előnyei vannak az Aspose.PDF használatának?**
-   - Az Aspose.PDF leegyszerűsíti a PDF-ek létrehozását, kezelését és konvertálását, a hangsúlyt az akadálymentesítésre és a teljesítményre helyezve.
-5. **Hogyan kezelhetem az Aspose.PDF licencelését?**
-   - Ingyenes próbaverzióval kezdheted, vagy ideiglenes licencet kérhetsz az Aspose.PDF teljes funkcionalitásának felfedezéséhez.
+
+**Mi az a címkézett PDF?**  
+A címkézett PDF olyan szerkezeti információkat nyújt, amelyek segítik a képernyőolvasókat a dokumentum tartalmának pontos értelmezésében.
+
+**Miért használjunk nagy felbontású képeket a PDF fájlokban?**  
+A nagy felbontású képek tisztaságot és részletességet biztosítanak, ami kulcsfontosságú a hozzáférhetőség és a minőség szempontjából.
+
+**Testreszabhatom a címkéket a PDF-ben?**  
+Igen, egyéni címkéket rendelhet a PDF különböző elemeihez, hogy több kontextust biztosítson.
+
+**Milyen előnyei vannak az Aspose.PDF használatának?**  
+Az Aspose.PDF leegyszerűsíti a PDF-ek létrehozását, kezelését és konvertálását, a hangsúlyt az akadálymentesítésre és a teljesítményre helyezve.
+
+**Hogyan kezelhetem az Aspose.PDF licencelését?**  
+Ingyenes próbaverzióval kezdheted, vagy ideiglenes licencet kérhetsz az Aspose.PDF teljes funkcionalitásának felfedezéséhez.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

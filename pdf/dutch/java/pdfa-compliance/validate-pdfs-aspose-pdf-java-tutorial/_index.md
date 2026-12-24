@@ -126,20 +126,20 @@ Als u de functies van Aspose.PDF verder wilt verkennen, kunt u vervolgens experi
 
 ## FAQ-sectie
 
-1. **Wat is de PDF/A-1b-standaard?**  
-   *PDF/A-1b is een ISO-gestandaardiseerde versie van PDF, speciaal bedoeld voor digitale bewaring.*
+**Wat is de PDF/A-1b-standaard?**  
+*PDF/A-1b is een ISO-gestandaardiseerde versie van PDF, speciaal bedoeld voor digitale bewaring.*
 
-2. **Kan ik andere PDF-standaarden valideren met Aspose.PDF?**  
-   *Ja, u kunt valideren tegen verschillende formaten, zoals PDF/A-1a en andere, door de parameters in de `validate` methode.*
+**Kan ik andere PDF-standaarden valideren met Aspose.PDF?**  
+*Ja, u kunt valideren tegen verschillende formaten, zoals PDF/A-1a en andere, door de parameters in de `validate` methode.*
 
-3. **Hoe los ik validatiefouten op?**  
-   *Controleer het XML-uitvoerbestand voor gedetailleerde foutmeldingen en los elk probleem op de juiste manier op.*
+**Hoe los ik validatiefouten op?**  
+*Controleer het XML-uitvoerbestand voor gedetailleerde foutmeldingen en los elk probleem op de juiste manier op.*
 
-4. **Is Aspose.PDF gratis te gebruiken voor productieomgevingen?**  
-   *Er is een proefversie beschikbaar, maar voor gebruik in productieomgevingen is een aangeschafte licentie vereist.*
+**Is Aspose.PDF gratis te gebruiken voor productieomgevingen?**  
+*Er is een proefversie beschikbaar, maar voor gebruik in productieomgevingen is een aangeschafte licentie vereist.*
 
-5. **Kan ik PDF-validatie integreren met andere Java-applicaties?**  
-   *Ja, u kunt deze functionaliteit naadloos integreren in bestaande Java-projecten met behulp van de API van Aspose.PDF.*
+**Kan ik PDF-validatie integreren met andere Java-applicaties?**  
+*Ja, u kunt deze functionaliteit naadloos integreren in bestaande Java-projecten met behulp van de API van Aspose.PDF.*
 
 ## Bronnen
 

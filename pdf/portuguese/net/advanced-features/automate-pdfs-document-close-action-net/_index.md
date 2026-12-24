@@ -113,16 +113,21 @@ Você dominou a adição de uma ação de fechamento de documento usando o Aspos
 Os próximos passos incluem explorar outros recursos interativos oferecidos pelo Aspose.PDF ou integrar essa funcionalidade em sistemas maiores para aprimorar os recursos do seu aplicativo.
 
 ## Seção de perguntas frequentes
-1. **Como posso garantir que minhas modificações no PDF sejam salvas?**
-   - Ligue sempre para o `Save` método após fazer alterações para aplicá-las permanentemente.
-2. **E se o JavaScript não for executado no fechamento do documento?**
-   - Verifique se o JavaScript está habilitado no visualizador e verifique se há erros de sintaxe.
-3. **Esse recurso pode ser usado com outras bibliotecas Aspose?**
-   - Sim, ele se integra bem com o conjunto de ferramentas de manipulação de PDF do Aspose.
-4. **É possível adicionar ações diferentes além de fechar um documento?**
-   - Com certeza! Explore `PdfAction` tipos como abrir links ou acionar navegações de páginas.
-5. **Quais são as melhores práticas para gerenciar PDFs em aplicativos .NET?**
-   - Use os recursos de cache e gerenciamento de memória do Aspose.PDF e mantenha suas bibliotecas atualizadas.
+
+**Como posso garantir que minhas modificações no PDF sejam salvas?**  
+Ligue sempre para o `Save` método após fazer alterações para aplicá-las permanentemente.
+
+**E se o JavaScript não for executado no fechamento do documento?**  
+Verifique se o JavaScript está habilitado no visualizador e verifique se há erros de sintaxe.
+
+**Esse recurso pode ser usado com outras bibliotecas Aspose?**  
+Sim, ele se integra bem com o conjunto de ferramentas de manipulação de PDF do Aspose.
+
+**É possível adicionar ações diferentes além de fechar um documento?**  
+Com certeza! Explore `PdfAction` tipos como abrir links ou acionar navegações de páginas.
+
+**Quais são as melhores práticas para gerenciar PDFs em aplicativos .NET?**  
+Use os recursos de cache e gerenciamento de memória do Aspose.PDF e mantenha suas bibliotecas atualizadas.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/)

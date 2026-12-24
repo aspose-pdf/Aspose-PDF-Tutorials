@@ -173,16 +173,21 @@ Du har nu lärt dig hur du lägger till sidbrytningar i PDF-filer med hjälp av 
 För ytterligare utforskning, överväg att dyka djupare in i hela utbudet av funktioner som erbjuds av Aspose.PDF, såsom textutvinning, formulärifyllning och dokumentkonvertering.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.PDF för .NET?**
-   - Du kan installera det via NuGet Package Manager eller med hjälp av CLI-kommandona som anges ovan.
-2. **Kan jag lägga till flera sidbrytningar samtidigt?**
-   - Ja, du kan ange en array av `PdfFileEditor.PageBreak` objekt för att infoga flera sidbrytningar samtidigt.
-3. **Vad händer om den angivna positionen för en sidbrytning är ogiltig?**
-   - Om positionen överskrider dokumentets längd kommer Aspose.PDF att hantera det smidigt utan att generera fel; det är dock bäst att validera positioner programmatiskt.
-4. **Krävs det någon licens för att använda Aspose.PDF .NET?**
-   - Även om du kan använda den med en gratis provperiod kan vissa funktioner kräva att du köper eller skaffar en tillfällig licens för full funktionalitet.
-5. **Hur hanterar jag stora PDF-filer när jag lägger till sidbrytningar?**
-   - För stora dokument, säkerställ effektiv minneshantering genom att använda strömmar och bearbeta i bitar vid behov.
+
+**Hur installerar jag Aspose.PDF för .NET?**  
+Du kan installera det via NuGet Package Manager eller med hjälp av CLI-kommandona som anges ovan.
+
+**Kan jag lägga till flera sidbrytningar samtidigt?**  
+Ja, du kan ange en array av `PdfFileEditor.PageBreak` objekt för att infoga flera sidbrytningar samtidigt.
+
+**Vad händer om den angivna positionen för en sidbrytning är ogiltig?**  
+Om positionen överskrider dokumentets längd kommer Aspose.PDF att hantera det smidigt utan att generera fel; det är dock bäst att validera positioner programmatiskt.
+
+**Krävs det någon licens för att använda Aspose.PDF .NET?**  
+Även om du kan använda den med en gratis provperiod kan vissa funktioner kräva att du köper eller skaffar en tillfällig licens för full funktionalitet.
+
+**Hur hanterar jag stora PDF-filer när jag lägger till sidbrytningar?**  
+För stora dokument, säkerställ effektiv minneshantering genom att använda strömmar och bearbeta i bitar vid behov.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

@@ -118,20 +118,21 @@ Nauczyłeś się, jak skutecznie usuwać załączniki z pliku PDF za pomocą Asp
 Wypróbuj to rozwiązanie już dziś i przekonaj się o jego korzyściach na własnej skórze!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF .NET?**
-   Aspose.PDF dla platformy .NET to biblioteka umożliwiająca programistom programowe tworzenie, edytowanie i konwertowanie plików PDF.
 
-2. **Jak obsługiwać duże pliki PDF z załącznikami za pomocą Aspose.PDF?**
-   W przypadku obszernych dokumentów należy rozważyć przetwarzanie ich w częściach lub optymalizację wykorzystania pamięci poprzez odpowiednią utylizację obiektów.
+**Czym jest Aspose.PDF .NET?**  
+Aspose.PDF dla platformy .NET to biblioteka umożliwiająca programistom programowe tworzenie, edytowanie i konwertowanie plików PDF.
 
-3. **Czy mogę usunąć konkretne załączniki z pliku PDF?**
-   Tak, użyj `DeleteAttachment` poprzez określenie nazwy załącznika, aby kierować poszczególne pliki.
+**Jak obsługiwać duże pliki PDF z załącznikami za pomocą Aspose.PDF?**  
+W przypadku obszernych dokumentów należy rozważyć przetwarzanie ich w częściach lub optymalizację wykorzystania pamięci poprzez odpowiednią utylizację obiektów.
 
-4. **Jakie typowe problemy występują podczas korzystania z Aspose.PDF dla .NET?**
-   Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i problemy ze zgodnością wersji.
+**Czy mogę usunąć konkretne załączniki z pliku PDF?**  
+Tak, użyj `DeleteAttachment` poprzez określenie nazwy załącznika, aby kierować poszczególne pliki.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**
-   Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Jakie typowe problemy występują podczas korzystania z Aspose.PDF dla .NET?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i problemy ze zgodnością wersji.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółową dokumentację na [Aspose PDF .NET Referencja](https://reference.aspose.com/pdf/net/).

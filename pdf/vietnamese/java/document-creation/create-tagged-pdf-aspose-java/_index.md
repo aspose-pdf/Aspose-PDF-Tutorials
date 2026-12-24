@@ -169,16 +169,21 @@ Tạo và cấu hình PDF được gắn thẻ bằng Aspose.PDF for Java giúp 
 Các bước tiếp theo bao gồm thử nghiệm các tính năng nâng cao hơn của Aspose.PDF hoặc tích hợp nó vào các dự án lớn hơn. Khám phá các tài nguyên và diễn đàn bổ sung để hiểu sâu hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **PDF có gắn thẻ là gì?**
-   - Tệp PDF được gắn thẻ bao gồm thông tin có cấu trúc giúp tăng khả năng truy cập cho trình đọc màn hình.
-2. **Làm thế nào để tôi có được giấy phép Aspose.PDF tạm thời?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời.
-3. **Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose.PDF có sẵn cho .NET và C++. Hãy xem tài liệu của họ để biết thêm chi tiết.
-4. **Lợi ích của việc sử dụng Aspose.PDF là gì?**
-   - Nó cung cấp khả năng xử lý PDF mạnh mẽ, tập trung vào khả năng truy cập và dễ sử dụng.
-5. **Làm thế nào để khắc phục sự cố với Aspose.PDF trong Java?**
-   - Sử dụng [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ và hướng dẫn khắc phục sự cố.
+
+**PDF có gắn thẻ là gì?**  
+Tệp PDF được gắn thẻ bao gồm thông tin có cấu trúc giúp tăng khả năng truy cập cho trình đọc màn hình.
+
+**Làm thế nào để tôi có được giấy phép Aspose.PDF tạm thời?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời.
+
+**Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**  
+Có, Aspose.PDF có sẵn cho .NET và C++. Hãy xem tài liệu của họ để biết thêm chi tiết.
+
+**Lợi ích của việc sử dụng Aspose.PDF là gì?**  
+Nó cung cấp khả năng xử lý PDF mạnh mẽ, tập trung vào khả năng truy cập và dễ sử dụng.
+
+**Làm thế nào để khắc phục sự cố với Aspose.PDF trong Java?**  
+Sử dụng [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ và hướng dẫn khắc phục sự cố.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/)

@@ -103,16 +103,22 @@ Bu kılavuzu takip ederek, PDF form alanlarını sorunsuz bir şekilde değişti
 - Açıklama veya dijital imza ekleme gibi ek özellikleri keşfedin.
 **Harekete geçirici mesaj**: Bu çözümü bir sonraki Java projenizde uygulamayı deneyin ve Java için Aspose.PDF ile otomasyonun gücünü deneyimleyin!
 ## SSS Bölümü
-1. **Java için Aspose.PDF nedir?**
-   - Geliştiricilerin Java uygulamalarında PDF belgeleri oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan sağlam bir kütüphane.
-2. **Tam işlevsellik için lisansı nasıl alabilirim?**
-   - Aspose web sitesi üzerinden geçici lisans satın alın veya talep edin.
-3. **Metin kutularının yanı sıra diğer form alanı türlerini de değiştirebilir miyim?**
-   - Evet, benzer yöntemleri kullanarak onay kutularını, radyo düğmelerini ve açılır listeleri de ayarlayabilirsiniz.
-4. **Aspose.PDF ile PDF'leri düzenlerken karşılaşılan yaygın sorunlar nelerdir?**
-   - PDF'inizin şifrelenmemiş veya değişikliklere karşı güvenli olduğundan emin olun; sürüm uyumluluğunu kontrol edin.
-5. **Java'da Aspose.PDF ile çalışma hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Kapsamlı kılavuzlar ve topluluk tartışmaları için resmi belgeleri ve destek forumunu ziyaret edin.
+
+**Java için Aspose.PDF nedir?**  
+Geliştiricilerin Java uygulamalarında PDF belgeleri oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan sağlam bir kütüphane.
+
+**Tam işlevsellik için lisansı nasıl alabilirim?**  
+Aspose web sitesi üzerinden geçici lisans satın alın veya talep edin.
+
+**Metin kutularının yanı sıra diğer form alanı türlerini de değiştirebilir miyim?**  
+Evet, benzer yöntemleri kullanarak onay kutularını, radyo düğmelerini ve açılır listeleri de ayarlayabilirsiniz.
+
+**Aspose.PDF ile PDF'leri düzenlerken karşılaşılan yaygın sorunlar nelerdir?**  
+PDF'inizin şifrelenmemiş veya değişikliklere karşı güvenli olduğundan emin olun; sürüm uyumluluğunu kontrol edin.
+
+**Java'da Aspose.PDF ile çalışma hakkında daha fazla kaynağı nerede bulabilirim?**  
+Kapsamlı kılavuzlar ve topluluk tartışmaları için resmi belgeleri ve destek forumunu ziyaret edin.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/java/)
 - [İndirmek](https://releases.aspose.com/pdf/java/)

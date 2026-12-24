@@ -134,20 +134,20 @@ Készen állsz, hogy továbbfejleszd a képességeidet? Merülj el a [Aspose.PDF
 
 ## GYIK szekció
 
-1. **Mi az a PDF/A?**
-   - A Portable Document Format for Archiving biztosítja az elektronikus dokumentumok hosszú távú megőrzését.
+**Mi az a PDF/A?**  
+A Portable Document Format for Archiving biztosítja az elektronikus dokumentumok hosszú távú megőrzését.
 
-2. **Validálhatom a nem PDF/A fájlokat az Aspose.PDF segítségével?**
-   - Az Aspose.PDF a PDF/A szabványoknak való megfelelésre összpontosít; más fájlformátumok más eszközöket vagy könyvtárakat igényelnek.
+**Validálhatom a nem PDF/A fájlokat az Aspose.PDF segítségével?**  
+Az Aspose.PDF a PDF/A szabványoknak való megfelelésre összpontosít; más fájlformátumok más eszközöket vagy könyvtárakat igényelnek.
 
-3. **Hogyan kezeljem az érvényesítési hibákat?**
-   - Vizsgálja meg a létrehozott XML-jelentést a konkrét problémák szempontjából, és ennek megfelelően módosítsa a dokumentumot a megoldás érdekében.
+**Hogyan kezeljem az érvényesítési hibákat?**  
+Vizsgálja meg a létrehozott XML-jelentést a konkrét problémák szempontjából, és ennek megfelelően módosítsa a dokumentumot a megoldás érdekében.
 
-4. **Van mód a PDF/A fájlok kötegelt módban történő automatizálására?**
-   - Igen, hozzon létre olyan szkripteket, amelyek több dokumentumon is végigmennek, hatékonyan automatizálva az érvényesítési folyamatot.
+**Van mód a PDF/A fájlok kötegelt módban történő automatizálására?**  
+Igen, hozzon létre olyan szkripteket, amelyek több dokumentumon is végigmennek, hatékonyan automatizálva az érvényesítési folyamatot.
 
-5. **Mi a különbség a PDF/A-1a és a PDF/A-1b között?**
-   - A PDF/A-1a megköveteli az összes használt betűtípus beágyazását, míg a PDF/A-1b nem rendelkezik ezzel a követelménygel, de támogatja a színkezelési funkciókat.
+**Mi a különbség a PDF/A-1a és a PDF/A-1b között?**  
+A PDF/A-1a megköveteli az összes használt betűtípus beágyazását, míg a PDF/A-1b nem rendelkezik ezzel a követelménygel, de támogatja a színkezelési funkciókat.
 
 ## Erőforrás
 

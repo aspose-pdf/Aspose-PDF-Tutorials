@@ -140,20 +140,20 @@ Siap untuk mulai menerapkan fitur-fitur hebat ini? Terjunlah dan ubah cara Anda 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Instal melalui NuGet Package Manager atau .NET CLI seperti dijelaskan di atas.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Instal melalui NuGet Package Manager atau .NET CLI seperti dijelaskan di atas.
 
-2. **Bisakah saya mengubah ukuran font fragmen teks secara dinamis?**
-   - Ya, gunakan `TextFragment.TextState.FontSize` untuk mengatur ukuran yang berbeda secara terprogram.
+**Bisakah saya mengubah ukuran font fragmen teks secara dinamis?**  
+Ya, gunakan `TextFragment.TextState.FontSize` untuk mengatur ukuran yang berbeda secara terprogram.
 
-3. **Apakah mungkin untuk mengekstrak konten dari beberapa halaman sekaligus?**
-   - Ulangi lagi `doc.Pages` dan terapkan `GetNotifications()` untuk setiap halaman secara individual.
+**Apakah mungkin untuk mengekstrak konten dari beberapa halaman sekaligus?**  
+Ulangi lagi `doc.Pages` dan terapkan `GetNotifications()` untuk setiap halaman secara individual.
 
-4. **Apa yang harus saya lakukan jika dokumen saya gagal disimpan dengan benar?**
-   - Periksa jalur berkas, izin, dan pastikan pustaka Aspose.PDF diperbarui.
+**Apa yang harus saya lakukan jika dokumen saya gagal disimpan dengan benar?**  
+Periksa jalur berkas, izin, dan pastikan pustaka Aspose.PDF diperbarui.
 
-5. **Bisakah Aspose.PDF menangani PDF yang terenkripsi?**
-   - Ya, tetapi Anda mungkin perlu memberikan kunci dekripsi atau kata sandi tergantung pada tingkat enkripsi.
+**Bisakah Aspose.PDF menangani PDF yang terenkripsi?**  
+Ya, tetapi Anda mungkin perlu memberikan kunci dekripsi atau kata sandi tergantung pada tingkat enkripsi.
 
 ## Sumber daya
 

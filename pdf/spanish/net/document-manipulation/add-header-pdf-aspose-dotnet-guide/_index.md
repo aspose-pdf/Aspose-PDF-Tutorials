@@ -149,20 +149,21 @@ Aprendió a crear y agregar un encabezado a un documento PDF con Aspose.PDF para
 ¿Listo para probarlo? ¡Empieza implementando los fragmentos de código proporcionados y descubre cómo se integran en tus proyectos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice el Administrador de paquetes NuGet, la CLI de .NET o la Consola del administrador de paquetes como se muestra en esta guía.
 
-2. **¿Puedo utilizar Aspose.PDF sin comprar una licencia inmediatamente?**
-   - Sí, comienza con una prueba gratuita o una licencia temporal para evaluar sus funciones.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice el Administrador de paquetes NuGet, la CLI de .NET o la Consola del administrador de paquetes como se muestra en esta guía.
 
-3. **¿Qué pasa si los elementos de mi encabezado se superponen en el PDF?**
-   - Ajuste las dimensiones y el posicionamiento utilizando propiedades como `FixWidth` y `FixHeight`.
+**¿Puedo utilizar Aspose.PDF sin comprar una licencia inmediatamente?**  
+Sí, comienza con una prueba gratuita o una licencia temporal para evaluar sus funciones.
 
-4. **¿Cómo puedo agregar datos dinámicos a los encabezados?**
-   - Utilice variables dentro de su código para insertar contenido dinámico en fragmentos de texto o imágenes.
+**¿Qué pasa si los elementos de mi encabezado se superponen en el PDF?**  
+Ajuste las dimensiones y el posicionamiento utilizando propiedades como `FixWidth` y `FixHeight`.
 
-5. **¿Es posible eliminar un encabezado después de agregarlo?**
-   - Sí, establezca la propiedad Encabezado de la página en nula si necesita eliminarla más adelante.
+**¿Cómo puedo agregar datos dinámicos a los encabezados?**  
+Utilice variables dentro de su código para insertar contenido dinámico en fragmentos de texto o imágenes.
+
+**¿Es posible eliminar un encabezado después de agregarlo?**  
+Sí, establezca la propiedad Encabezado de la página en nula si necesita eliminarla más adelante.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

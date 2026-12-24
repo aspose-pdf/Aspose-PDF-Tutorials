@@ -105,16 +105,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie usuwać wszystkie ad
 **Następne kroki**:Eksperymentuj z różnymi stronami i odkryj dodatkowe funkcjonalności oferowane przez Aspose.PDF.
 
 ## Sekcja FAQ
-1. **Czy mogę usunąć adnotacje ze wszystkich stron?**
-   - Tak, powtórz każdą stronę za pomocą pętli, aby zastosować `delete()` metodę w całym dokumencie.
-2. **Jakie typy adnotacji można usunąć?**
-   - Wszystkie typy adnotacji obsługiwane przez PDF (np. tekst, linki) są usuwalne.
-3. **Jak wydajnie obsługiwać duże dokumenty?**
-   - Podziel przetwarzanie na mniejsze zadania i ostrożnie zarządzaj wykorzystaniem pamięci.
-4. **Czy Aspose.PDF nadaje się do przetwarzania wsadowego?**
-   - Oczywiście! Jego solidne API obsługuje przetwarzanie wielu plików w sekwencji lub równolegle.
-5. **Czy adnotacje można warunkowo usunąć?**
-   - Tak, możesz filtrować adnotacje na podstawie określonych kryteriów przed ich usunięciem.
+
+**Czy mogę usunąć adnotacje ze wszystkich stron?**  
+Tak, powtórz każdą stronę za pomocą pętli, aby zastosować `delete()` metodę w całym dokumencie.
+
+**Jakie typy adnotacji można usunąć?**  
+Wszystkie typy adnotacji obsługiwane przez PDF (np. tekst, linki) są usuwalne.
+
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Podziel przetwarzanie na mniejsze zadania i ostrożnie zarządzaj wykorzystaniem pamięci.
+
+**Czy Aspose.PDF nadaje się do przetwarzania wsadowego?**  
+Oczywiście! Jego solidne API obsługuje przetwarzanie wielu plików w sekwencji lub równolegle.
+
+**Czy adnotacje można warunkowo usunąć?**  
+Tak, możesz filtrować adnotacje na podstawie określonych kryteriów przed ich usunięciem.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)

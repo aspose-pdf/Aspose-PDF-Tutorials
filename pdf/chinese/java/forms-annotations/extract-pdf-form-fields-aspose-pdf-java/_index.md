@@ -124,16 +124,20 @@ Document pdf = new Document("YOUR_DOCUMENT_DIRECTORY/Form.pdf");
 
 ## 常见问题解答部分
 
-1. **如何使用 Aspose.PDF 处理加密的 PDF？**
-   - 您可以使用 `Document` 类的内置方法来解密和访问安全的 PDF。
-2. **我可以从多页 PDF 中提取表单字段吗？**
-   - 是的，Aspose.PDF 统一处理所有页面，允许您遍历每个字段，而不管其页面位置如何。
-3. **如果某个字段没有值怎么办？**
-   - 这 `getValue()` 方法将返回一个空字符串或 null，因此请在代码逻辑中处理这些情况。
-4. **如何在 Linux 系统上安装 Aspose.PDF？**
-   - 确保已安装 Java，并遵循与使用 Maven 或 Gradle 的其他平台相同的依赖项设置。
-5. **除了 Aspose.PDF 提取 PDF 数据外，还有什么其他选择？**
-   - 尽管 Aspose.PDF 提供了一组强大的功能，但 Apache PDFBox 和 iText 等其他库也可以执行类似的任务。
+**如何使用 Aspose.PDF 处理加密的 PDF？**  
+您可以使用 `Document` 类的内置方法来解密和访问安全的 PDF。
+
+**我可以从多页 PDF 中提取表单字段吗？**  
+是的，Aspose.PDF 统一处理所有页面，允许您遍历每个字段，而不管其页面位置如何。
+
+**如果某个字段没有值怎么办？**  
+这 `getValue()` 方法将返回一个空字符串或 null，因此请在代码逻辑中处理这些情况。
+
+**如何在 Linux 系统上安装 Aspose.PDF？**  
+确保已安装 Java，并遵循与使用 Maven 或 Gradle 的其他平台相同的依赖项设置。
+
+**除了 Aspose.PDF 提取 PDF 数据外，还有什么其他选择？**  
+尽管 Aspose.PDF 提供了一组强大的功能，但 Apache PDFBox 和 iText 等其他库也可以执行类似的任务。
 
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/java/)

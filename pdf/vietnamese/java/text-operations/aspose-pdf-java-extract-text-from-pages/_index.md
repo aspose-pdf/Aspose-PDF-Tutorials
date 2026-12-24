@@ -152,16 +152,20 @@ Bây giờ bạn đã biết cách trích xuất văn bản từ các trang riê
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Đối với các tính năng mở rộng, hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ.
-2. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   - Đảm bảo tệp PDF không được bảo vệ bằng mật khẩu hoặc cung cấp thông tin giải mã nếu có.
-3. **Một số vấn đề thường gặp khi trích xuất văn bản là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và cố gắng trích xuất từ các phần tử không phải văn bản như hình ảnh.
-4. **Aspose.PDF có thể hoạt động với các thư viện Java khác không?**
-   - Có, nó tích hợp tốt với nhiều thư viện và khung Java khác nhau để nâng cao chức năng.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF ở đâu?**
-   - Ghé thăm [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Đối với các tính năng mở rộng, hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ.
+
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Đảm bảo tệp PDF không được bảo vệ bằng mật khẩu hoặc cung cấp thông tin giải mã nếu có.
+
+**Một số vấn đề thường gặp khi trích xuất văn bản là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và cố gắng trích xuất từ các phần tử không phải văn bản như hình ảnh.
+
+**Aspose.PDF có thể hoạt động với các thư viện Java khác không?**  
+Có, nó tích hợp tốt với nhiều thư viện và khung Java khác nhau để nâng cao chức năng.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.PDF ở đâu?**  
+Ghé thăm [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java PDF Aspose](https://reference.aspose.com/pdf/java/)

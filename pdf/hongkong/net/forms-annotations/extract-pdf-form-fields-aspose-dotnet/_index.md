@@ -149,20 +149,20 @@ Console.WriteLine("Text Encoding : {0} ", fieldFacade.TextEncoding);
 
 ## 常見問題部分
 
-1. **如何在 Linux 上安裝 Aspose.PDF？**
-   您可以使用跨平台的 .NET Core 來執行包含 Aspose.PDF 的應用程式。
+**如何在 Linux 上安裝 Aspose.PDF？**  
+您可以使用跨平台的 .NET Core 來執行包含 Aspose.PDF 的應用程式。
 
-2. **我可以一次檢索所有表單欄位的值嗎？**
-   是的，使用以下方法迭代字段 `pdfForm.FieldNames` 並對每個領域應用類似的技術。
+**我可以一次檢索所有表單欄位的值嗎？**  
+是的，使用以下方法迭代字段 `pdfForm.FieldNames` 並對每個領域應用類似的技術。
 
-3. **如果我的 PDF 表單具有巢狀或複雜的結構怎麼辦？**
-   使用 Aspose.PDF 提供的進階查詢方法來處理這些複雜問題。
+**如果我的 PDF 表單具有巢狀或複雜的結構怎麼辦？**  
+使用 Aspose.PDF 提供的進階查詢方法來處理這些複雜問題。
 
-4. **如何處理加密的 PDF？**
-   您需要先使用以下方法解密文檔 `pdfForm。Decrypt("password")`.
+**如何處理加密的 PDF？**  
+您需要先使用以下方法解密文檔 `pdfForm。Decrypt("password")`.
 
-5. **有沒有辦法用 Aspose.PDF 更新表單欄位值？**
-   當然，使用類似以下方法 `pdfForm.SetField("field_name", "new_value")` 修改現有欄位。
+**有沒有辦法用 Aspose.PDF 更新表單欄位值？**  
+當然，使用類似以下方法 `pdfForm.SetField("field_name", "new_value")` 修改現有欄位。
 
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

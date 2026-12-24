@@ -116,16 +116,21 @@ Tworzenie zakładek w plikach PDF za pomocą Aspose.PDF .NET jest proste i wydaj
 Gotowy, żeby to wypróbować? Przejdź do [Dokumentacja Aspose'a](https://reference.aspose.com/pdf/net/) aby uzyskać więcej zasobów i opcji wsparcia.
 
 ## Sekcja FAQ
-1. **Jaki jest główny cel korzystania z Aspose.PDF .NET do tworzenia zakładek?**
-   - Programowe dodawanie, edytowanie lub zarządzanie zakładkami PDF w sposób efektywny w środowisku .NET.
-2. **Czy mogę dostosować kolory i styl zakładek?**
-   - Tak, podczas tworzenia zakładek można określić kolory i inne właściwości.
-3. **Czy można tworzyć zagnieżdżone zakładki w Aspose.PDF?**
-   - Oczywiście! Możesz hierarchicznie ustrukturyzować zakładki, aby uzyskać lepszą nawigację.
-4. **Jak radzić sobie z błędami podczas przetwarzania plików PDF?**
-   - Wdrażaj bloki try-catch wokół operacji, aby sprawnie zarządzać wyjątkami.
-5. **Czy Aspose.PDF można używać w środowisku chmurowym?**
-   - Tak, Aspose oferuje interfejsy API w chmurze, które umożliwiają manipulowanie plikami PDF w aplikacjach w chmurze.
+
+**Jaki jest główny cel korzystania z Aspose.PDF .NET do tworzenia zakładek?**  
+Programowe dodawanie, edytowanie lub zarządzanie zakładkami PDF w sposób efektywny w środowisku .NET.
+
+**Czy mogę dostosować kolory i styl zakładek?**  
+Tak, podczas tworzenia zakładek można określić kolory i inne właściwości.
+
+**Czy można tworzyć zagnieżdżone zakładki w Aspose.PDF?**  
+Oczywiście! Możesz hierarchicznie ustrukturyzować zakładki, aby uzyskać lepszą nawigację.
+
+**Jak radzić sobie z błędami podczas przetwarzania plików PDF?**  
+Wdrażaj bloki try-catch wokół operacji, aby sprawnie zarządzać wyjątkami.
+
+**Czy Aspose.PDF można używać w środowisku chmurowym?**  
+Tak, Aspose oferuje interfejsy API w chmurze, które umożliwiają manipulowanie plikami PDF w aplikacjach w chmurze.
 
 ## Zasoby
 - [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

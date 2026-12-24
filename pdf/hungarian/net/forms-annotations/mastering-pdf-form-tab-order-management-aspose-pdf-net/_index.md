@@ -178,14 +178,15 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan kezelheti hatékonyan az ű
 Készen állsz arra, hogy PDF-kezelési készségeidet a következő szintre emeld? Próbáld ki ezt a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi a tabulációs sorrend a PDF űrlapokban?**
-   A tabulációs sorrend azt a sorrendet jelöli, amelyben a felhasználók a Tab billentyűvel navigálva elérik az űrlapmezőket.
 
-2. **Használhatom az Aspose.PDF for .NET fájlt más programozási nyelvekkel?**
-   Az Aspose.PDF hasonló funkciókat kínál a különböző platformokon, de ez az oktatóanyag kifejezetten a C# és .NET környezetekkel foglalkozik.
+**Mi a tabulációs sorrend a PDF űrlapokban?**  
+A tabulációs sorrend azt a sorrendet jelöli, amelyben a felhasználók a Tab billentyűvel navigálva elérik az űrlapmezőket.
 
-3. **Hogyan oldhatom meg a tabulátorsorrend-beállítások mentésének sikertelenségével kapcsolatos problémákat?**
-   tabulációs sorrend beállítása után győződjön meg arról, hogy a dokumentum mentésre került. Ellenőrizze, hogy történt-e hiba a mentési művelet során, vagy erősítse meg, hogy rendelkezik írási jogosultsággal a kimeneti könyvtárhoz.
+**Használhatom az Aspose.PDF for .NET fájlt más programozási nyelvekkel?**  
+Az Aspose.PDF hasonló funkciókat kínál a különböző platformokon, de ez az oktatóanyag kifejezetten a C# és .NET környezetekkel foglalkozik.
 
-4. **Ingyenesen használható az Aspose.PDF?**
-   Bár elérhető egy ingyenes próbaverzió, a teljes funkcionalitás eléréséhez licencet kell vásárolni, vagy ideiglenes licencet kell beszerezni a következő helyről: [Aspose weboldala](https://purchase.aspose.com/).
+**Hogyan oldhatom meg a tabulátorsorrend-beállítások mentésének sikertelenségével kapcsolatos problémákat?**  
+tabulációs sorrend beállítása után győződjön meg arról, hogy a dokumentum mentésre került. Ellenőrizze, hogy történt-e hiba a mentési művelet során, vagy erősítse meg, hogy rendelkezik írási jogosultsággal a kimeneti könyvtárhoz.
+
+**Ingyenesen használható az Aspose.PDF?**  
+Bár elérhető egy ingyenes próbaverzió, a teljes funkcionalitás eléréséhez licencet kell vásárolni, vagy ideiglenes licencet kell beszerezni a következő helyről: [Aspose weboldala](https://purchase.aspose.com/).

@@ -127,16 +127,20 @@ Implementeer deze oplossing gerust in uw projecten en zie hoe uw productiviteit 
 
 ## FAQ-sectie
 
-1. **Kan ik gegevens uit meerdere PDF's tegelijk exporteren?**
-   - Ja, u kunt door een verzameling PDF-bestanden bladeren en de `ExportFdf` methode individueel.
-2. **Wat moet ik doen als mijn formuliervelden niet correct worden geëxporteerd?**
-   - Controleer of alle veldnamen exact overeenkomen in uw PDF-document. Hoofdlettergevoeligheid is hierbij belangrijk.
-3. **Is Aspose.PDF voor .NET compatibel met andere programmeertalen?**
-   - Ja, het is onder andere beschikbaar voor Java en C++.
-4. **Hoe kan ik omgaan met versleutelde PDF's?**
-   - Gebruik de `Document` klasse om de PDF te ontgrendelen voordat u toegang krijgt tot formuliervelden.
-5. **Wat als ik gegevens naar andere formaten dan FDF moet exporteren?**
-   - Aspose.PDF ondersteunt verschillende uitvoerformaten; raadpleeg de documentatie voor alternatieven zoals XFA of XML.
+**Kan ik gegevens uit meerdere PDF's tegelijk exporteren?**  
+Ja, u kunt door een verzameling PDF-bestanden bladeren en de `ExportFdf` methode individueel.
+
+**Wat moet ik doen als mijn formuliervelden niet correct worden geëxporteerd?**  
+Controleer of alle veldnamen exact overeenkomen in uw PDF-document. Hoofdlettergevoeligheid is hierbij belangrijk.
+
+**Is Aspose.PDF voor .NET compatibel met andere programmeertalen?**  
+Ja, het is onder andere beschikbaar voor Java en C++.
+
+**Hoe kan ik omgaan met versleutelde PDF's?**  
+Gebruik de `Document` klasse om de PDF te ontgrendelen voordat u toegang krijgt tot formuliervelden.
+
+**Wat als ik gegevens naar andere formaten dan FDF moet exporteren?**  
+Aspose.PDF ondersteunt verschillende uitvoerformaten; raadpleeg de documentatie voor alternatieven zoals XFA of XML.
 
 ## Bronnen
 

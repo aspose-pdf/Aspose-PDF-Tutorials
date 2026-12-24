@@ -153,16 +153,20 @@ contentEditor.Save(dataDir + "RemoveOpenAction_out.pdf");
 
 ## 常見問題部分
 
-1. **PDF 中的開啟文件操作是什麼？**
-   - 開啟 PDF 文件時會自動觸發開啟文件操作，例如開啟另一個文件或導覽至 URL。
-2. **除了使用 Aspose.PDF 開啟文件操作之外，我還可以刪除其他操作嗎？**
-   - 是的，Aspose.PDF 可讓您操作 PDF 檔案中的各種類型的操作。
-3. **使用 Aspose.PDF for .NET 是否需要付費？**
-   - 可以免費試用。對於擴充功能，需要購買或取得臨時許可證。
-4. **刪除操作時如何確保我的 PDF 檔案的安全？**
-   - 定期更新您的軟體並遵循處理敏感文件的最佳實踐，以維護安全完整性。
-5. **如果使用 Aspose.PDF for .NET 時遇到錯誤，該怎麼辦？**
-   - 看官方 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 或參閱詳細文件以取得故障排除提示。
+**PDF 中的開啟文件操作是什麼？**  
+開啟 PDF 文件時會自動觸發開啟文件操作，例如開啟另一個文件或導覽至 URL。
+
+**除了使用 Aspose.PDF 開啟文件操作之外，我還可以刪除其他操作嗎？**  
+是的，Aspose.PDF 可讓您操作 PDF 檔案中的各種類型的操作。
+
+**使用 Aspose.PDF for .NET 是否需要付費？**  
+可以免費試用。對於擴充功能，需要購買或取得臨時許可證。
+
+**刪除操作時如何確保我的 PDF 檔案的安全？**  
+定期更新您的軟體並遵循處理敏感文件的最佳實踐，以維護安全完整性。
+
+**如果使用 Aspose.PDF for .NET 時遇到錯誤，該怎麼辦？**  
+看官方 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 或參閱詳細文件以取得故障排除提示。
 
 ## 資源
 - **文件**：如需了解更多詳細信息，請訪問 [Aspose PDF文檔](https://reference。aspose.com/pdf/net/).

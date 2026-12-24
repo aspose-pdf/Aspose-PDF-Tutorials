@@ -140,16 +140,21 @@ Megtanultad, hogyan hozhatsz létre és konfigurálhatsz tintahasználattal kés
 Integrálja ezt a funkciót projektjeibe, vagy kísérletezzen különböző annotációs stílusokkal, hogy megtalálja az igényeinek leginkább megfelelőt.
 
 ## GYIK szekció
-1. **Mi az a tintajelölés?**
-   - Egy interaktív funkció, amely lehetővé teszi a felhasználók számára, hogy szabadkézzel rajzoljanak egy PDF oldalon.
-2. **Testreszabhatom a szabadkézi jegyzetek megjelenését?**
-   - Igen, az olyan tulajdonságok, mint a szín, az átlátszóság és a szegély szélessége módosíthatók.
-3. **Hogyan kezelhetek több tintautat egyetlen jegyzetben?**
-   - Használjon listát a különböző útvonalakat reprezentáló ponttömbök kezeléséhez.
-4. **Milyen gyakori problémák merülnek fel szabadkézi jegyzetek hozzáadásakor?**
-   - Győződjön meg arról, hogy az oldal méretei helyesen vannak beállítva; ellenkező esetben előfordulhat, hogy a megjegyzések nem a várt módon jelennek meg.
-5. **Alkalmas-e az Aspose.PDF for .NET kereskedelmi alkalmazásokhoz?**
-   - Teljes mértékben megfelel a vállalati szintű követelményeknek, támogatási és licencelési lehetőségekkel.
+
+**Mi az a tintajelölés?**  
+Egy interaktív funkció, amely lehetővé teszi a felhasználók számára, hogy szabadkézzel rajzoljanak egy PDF oldalon.
+
+**Testreszabhatom a szabadkézi jegyzetek megjelenését?**  
+Igen, az olyan tulajdonságok, mint a szín, az átlátszóság és a szegély szélessége módosíthatók.
+
+**Hogyan kezelhetek több tintautat egyetlen jegyzetben?**  
+Használjon listát a különböző útvonalakat reprezentáló ponttömbök kezeléséhez.
+
+**Milyen gyakori problémák merülnek fel szabadkézi jegyzetek hozzáadásakor?**  
+Győződjön meg arról, hogy az oldal méretei helyesen vannak beállítva; ellenkező esetben előfordulhat, hogy a megjegyzések nem a várt módon jelennek meg.
+
+**Alkalmas-e az Aspose.PDF for .NET kereskedelmi alkalmazásokhoz?**  
+Teljes mértékben megfelel a vállalati szintű követelményeknek, támogatási és licencelési lehetőségekkel.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

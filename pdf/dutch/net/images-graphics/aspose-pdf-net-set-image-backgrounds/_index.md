@@ -147,20 +147,20 @@ Ontdek andere functies van Aspose.PDF, zoals tekstmanipulatie of het toevoegen v
 
 ## FAQ-sectie (H2)
 
-1. **Kan ik deze functie in een webapplicatie gebruiken?**
-   Ja, Aspose.PDF kan naadloos worden geïntegreerd in ASP.NET-toepassingen.
+**Kan ik deze functie in een webapplicatie gebruiken?**  
+Ja, Aspose.PDF kan naadloos worden geïntegreerd in ASP.NET-toepassingen.
 
-2. **Is het mogelijk om voor elke pagina een andere achtergrond in te stellen?**
-   Absoluut! Configureer de `BackgroundArtifact` individueel voor elke pagina.
+**Is het mogelijk om voor elke pagina een andere achtergrond in te stellen?**  
+Absoluut! Configureer de `BackgroundArtifact` individueel voor elke pagina.
 
-3. **Welke afbeeldingsformaten worden ondersteund als achtergrond?**
-   Formaten zoals JPEG, PNG en BMP worden ondersteund. Zorg ervoor dat uw afbeeldingen compatibel zijn met Aspose.PDF.
+**Welke afbeeldingsformaten worden ondersteund als achtergrond?**  
+Formaten zoals JPEG, PNG en BMP worden ondersteund. Zorg ervoor dat uw afbeeldingen compatibel zijn met Aspose.PDF.
 
-4. **Hoe ga ik om met licenties als mijn project in productie gaat?**
-   Koop een licentie voor volledige toegang tot alle functies zonder beperkingen of watermerken.
+**Hoe ga ik om met licenties als mijn project in productie gaat?**  
+Koop een licentie voor volledige toegang tot alle functies zonder beperkingen of watermerken.
 
-5. **Kan dit geautomatiseerd worden in batchverwerking?**
-   Ja, u kunt het proces automatiseren met behulp van scripts en de uitgebreide API van Aspose.PDF.
+**Kan dit geautomatiseerd worden in batchverwerking?**  
+Ja, u kunt het proces automatiseren met behulp van scripts en de uitgebreide API van Aspose.PDF.
 
 ## Bronnen
 

@@ -113,16 +113,21 @@ In dieser Anleitung erfahren Sie, wie Sie digitale Signaturen in PDF-Dateien mit
 Nachdem Sie nun über das Wissen zur Überprüfung von PDF-Signaturen verfügen, können Sie diese Lösungen in Ihrem nächsten Projekt implementieren. Weitere Informationen und eine detaillierte Dokumentation finden Sie unter [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/).
 
 ## FAQ-Bereich
-1. **Was ist eine digitale Signatur?**
-   - Eine digitale Signatur stellt die Authentizität elektronischer Dokumente sicher.
-2. **Kann ich mehrere Unterschriften in einem Dokument überprüfen?**
-   - Ja, verwenden `ContainsSignature` um vor der Überprüfung bestimmter Signaturen nach allen Signaturen zu suchen.
-3. **Wie gehe ich mit Ausnahmen während der Überprüfung um?**
-   - Verwenden Sie Try-Catch-Blöcke, um potenzielle Fehler ordnungsgemäß zu verwalten und zu protokollieren.
-4. **Was sind die Vorteile der Verwendung von Aspose.PDF?**
-   - Es bietet umfassende PDF-Bearbeitungsfunktionen, einschließlich Signaturüberprüfung.
-5. **Gibt es eine Begrenzung für die Anzahl der Dokumente, die ich verarbeiten kann?**
-   - Obwohl es keine inhärente Begrenzung gibt, kann die Leistung je nach Systemressourcen und Dokumentgröße variieren.
+
+**Was ist eine digitale Signatur?**  
+Eine digitale Signatur stellt die Authentizität elektronischer Dokumente sicher.
+
+**Kann ich mehrere Unterschriften in einem Dokument überprüfen?**  
+Ja, verwenden `ContainsSignature` um vor der Überprüfung bestimmter Signaturen nach allen Signaturen zu suchen.
+
+**Wie gehe ich mit Ausnahmen während der Überprüfung um?**  
+Verwenden Sie Try-Catch-Blöcke, um potenzielle Fehler ordnungsgemäß zu verwalten und zu protokollieren.
+
+**Was sind die Vorteile der Verwendung von Aspose.PDF?**  
+Es bietet umfassende PDF-Bearbeitungsfunktionen, einschließlich Signaturüberprüfung.
+
+**Gibt es eine Begrenzung für die Anzahl der Dokumente, die ich verarbeiten kann?**  
+Obwohl es keine inhärente Begrenzung gibt, kann die Leistung je nach Systemressourcen und Dokumentgröße variieren.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

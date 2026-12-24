@@ -129,16 +129,21 @@ Aspose.PDF özelliklerini keşfetmeye devam etmek veya daha fazla yardım almak 
 **Sonraki Adımlar:** Bu çözümü projelerinize entegre etmeyi deneyin ve diğer PDF düzenleme tekniklerini deneyin!
 
 ## SSS Bölümü
-1. **Aspose.PDF for .NET nedir?**
-   - .NET ortamında PDF belgeleri oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
-2. **Sayfaları silerken oluşan hataları nasıl düzeltebilirim?**
-   - İşlemlerden önce dosya akışlarının açık olduğundan emin olun ve sayfa numaralarını doğrulayın.
-3. **Birden fazla sayfa aralığını aynı anda silebilir miyim?**
-   - Şimdilik, silinecek her sayfa numarasını dizide belirtin.
-4. **Aspose.PDF'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut; tüm işlevleri kullanabilmek için lisans gerekiyor.
-5. **Değiştirilen PDF'in boyutu beklenmedik şekilde artarsa ne yapmalıyım?**
-   - İşleme sırasında dahil edilebilecek herhangi bir ek gömülü öğe veya meta veri olup olmadığını kontrol edin.
+
+**Aspose.PDF for .NET nedir?**  
+.NET ortamında PDF belgeleri oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
+
+**Sayfaları silerken oluşan hataları nasıl düzeltebilirim?**  
+İşlemlerden önce dosya akışlarının açık olduğundan emin olun ve sayfa numaralarını doğrulayın.
+
+**Birden fazla sayfa aralığını aynı anda silebilir miyim?**  
+Şimdilik, silinecek her sayfa numarasını dizide belirtin.
+
+**Aspose.PDF'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut; tüm işlevleri kullanabilmek için lisans gerekiyor.
+
+**Değiştirilen PDF'in boyutu beklenmedik şekilde artarsa ne yapmalıyım?**  
+İşleme sırasında dahil edilebilecek herhangi bir ek gömülü öğe veya meta veri olup olmadığını kontrol edin.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

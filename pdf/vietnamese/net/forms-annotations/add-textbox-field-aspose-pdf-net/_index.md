@@ -139,20 +139,21 @@ Bạn đã học cách thêm trường TextBox vào PDF bằng Aspose.PDF cho .N
 Bạn đã sẵn sàng dùng thử chưa? Hãy tìm hiểu tài liệu Aspose.PDF để biết các tính năng nâng cao!
 
 ## Phần Câu hỏi thường gặp
-1. **Trường TextBox trong tệp PDF là gì?**
-   Trường TextBox cho phép người dùng nhập văn bản trực tiếp, tăng cường tính tương tác và chức năng.
 
-2. **Tôi có thể tùy chỉnh các trường TextBox không?**
-   Có, bạn có thể thiết lập kiểu đường viền, màu sắc và giá trị mặc định để tùy chỉnh.
+**Trường TextBox trong tệp PDF là gì?**  
+Trường TextBox cho phép người dùng nhập văn bản trực tiếp, tăng cường tính tương tác và chức năng.
 
-3. **Làm thế nào để thêm nhiều trường TextBox vào một tài liệu?**
-   Lặp lại quá trình tạo và thêm từng trường nếu cần.
+**Tôi có thể tùy chỉnh các trường TextBox không?**  
+Có, bạn có thể thiết lập kiểu đường viền, màu sắc và giá trị mặc định để tùy chỉnh.
 
-4. **Những hạn chế khi sử dụng Aspose.PDF cho .NET là gì?**
-   Có áp dụng hạn chế cấp phép; hãy liên hệ với Aspose để biết hướng dẫn sử dụng cho mục đích thương mại.
+**Làm thế nào để thêm nhiều trường TextBox vào một tài liệu?**  
+Lặp lại quá trình tạo và thêm từng trường nếu cần.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu có vấn đề phát sinh?**
-   Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để hỗ trợ cộng đồng và chuyên môn.
+**Những hạn chế khi sử dụng Aspose.PDF cho .NET là gì?**  
+Có áp dụng hạn chế cấp phép; hãy liên hệ với Aspose để biết hướng dẫn sử dụng cho mục đích thương mại.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu có vấn đề phát sinh?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để hỗ trợ cộng đồng và chuyên môn.
 
 ## Tài nguyên
 - **Tài liệu:** Hướng dẫn chi tiết tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/)

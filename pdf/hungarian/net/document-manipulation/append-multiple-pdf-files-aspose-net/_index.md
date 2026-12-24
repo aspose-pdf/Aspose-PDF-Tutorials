@@ -149,16 +149,21 @@ Sikeresen megtanultad, hogyan fűzhetsz hozzá több PDF-fájlt az Aspose.PDF .N
 **Következő lépések**Fedezze fel az Aspose.PDF for .NET további funkcióit, és fontolja meg ennek a funkciónak az integrálását nagyobb projektekbe vagy rendszerekbe.
 
 ## GYIK szekció
-1. **Milyen .NET verzióra van szükségem az Aspose.PDF használatához?**
-   - .NET-keretrendszer 4.5-ös vagy újabb verziójára van szüksége.
-2. **Hozzáfűzhetek egyszerre háromnál több PDF fájlt?**
-   - Igen, állítsa be a méretét `portStreams` tömbölje ennek megfelelően.
-3. **Van mód arra, hogy a kombinált PDF-et megtekintsem a végleges mentés előtt?**
-   - Bár az Aspose.PDF nem biztosít közvetlen előnézeti metódust, ideiglenes fájlba mentheti a fájlt, és megnyithatja azt ellenőrzésre.
-4. **Hogyan kezelhetem a jelszóval védett PDF fájlokat?**
-   - Használat `PdfFileSecurity` osztály együtt `PdfFileEditor` a fájlok feloldásához hozzáfűzés előtt.
-5. **Milyen alternatívái vannak az Aspose.PDF-nek PDF-ek egyesítéséhez?**
-   - Alternatívák az iTextSharp és a PdfSharp, bár ezekből hiányozhatnak az Aspose.PDF által kínált átfogó funkciók.
+
+**Milyen .NET verzióra van szükségem az Aspose.PDF használatához?**  
+.NET-keretrendszer 4.5-ös vagy újabb verziójára van szüksége.
+
+**Hozzáfűzhetek egyszerre háromnál több PDF fájlt?**  
+Igen, állítsa be a méretét `portStreams` tömbölje ennek megfelelően.
+
+**Van mód arra, hogy a kombinált PDF-et megtekintsem a végleges mentés előtt?**  
+Bár az Aspose.PDF nem biztosít közvetlen előnézeti metódust, ideiglenes fájlba mentheti a fájlt, és megnyithatja azt ellenőrzésre.
+
+**Hogyan kezelhetem a jelszóval védett PDF fájlokat?**  
+Használat `PdfFileSecurity` osztály együtt `PdfFileEditor` a fájlok feloldásához hozzáfűzés előtt.
+
+**Milyen alternatívái vannak az Aspose.PDF-nek PDF-ek egyesítéséhez?**  
+Alternatívák az iTextSharp és a PdfSharp, bár ezekből hiányozhatnak az Aspose.PDF által kínált átfogó funkciók.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

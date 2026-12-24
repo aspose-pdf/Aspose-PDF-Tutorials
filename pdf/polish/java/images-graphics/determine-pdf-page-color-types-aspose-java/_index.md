@@ -135,16 +135,21 @@ W tym samouczku opisano, jak używać Aspose.PDF dla Java do określania typów 
 Gotowy do wdrożenia rozwiązania? Zacznij już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla Java?**
-   - Potężna biblioteka umożliwiająca programistom Java programowe tworzenie, edytowanie i konwertowanie dokumentów PDF.
-2. **Jak mogę otrzymać bezpłatną wersję próbną Aspose.PDF?**
-   - Odwiedzać [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/pdf/java/) aby pobrać wersję próbną.
-3. **Czy mogę używać Aspose.PDF do przetwarzania dużych dokumentów?**
-   - Tak, ale rozważ optymalizację kodu i efektywne zarządzanie zasobami.
-4. **Jakie są najczęstsze problemy podczas korzystania z Aspose.PDF?**
-   - Nieprawidłowe ścieżki lub wersje plików mogą prowadzić do błędów. Zawsze sprawdzaj je w pierwszej kolejności.
-5. **Jak radzić sobie z niezdefiniowanymi typami kolorów na stronach PDF?**
-   - Użyj przypadku `3` w instrukcji switch, aby odpowiednio identyfikować i zarządzać takimi stronami.
+
+**Czym jest Aspose.PDF dla Java?**  
+Potężna biblioteka umożliwiająca programistom Java programowe tworzenie, edytowanie i konwertowanie dokumentów PDF.
+
+**Jak mogę otrzymać bezpłatną wersję próbną Aspose.PDF?**  
+Odwiedzać [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/pdf/java/) aby pobrać wersję próbną.
+
+**Czy mogę używać Aspose.PDF do przetwarzania dużych dokumentów?**  
+Tak, ale rozważ optymalizację kodu i efektywne zarządzanie zasobami.
+
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.PDF?**  
+Nieprawidłowe ścieżki lub wersje plików mogą prowadzić do błędów. Zawsze sprawdzaj je w pierwszej kolejności.
+
+**Jak radzić sobie z niezdefiniowanymi typami kolorów na stronach PDF?**  
+Użyj przypadku `3` w instrukcji switch, aby odpowiednio identyfikować i zarządzać takimi stronami.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

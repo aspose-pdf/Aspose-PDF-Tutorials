@@ -144,20 +144,21 @@ Découvrez d'autres options de personnalisation disponibles dans Aspose.PDF, tel
 Prêt à mettre vos compétences en pratique ? Adoptez cette solution dès maintenant et découvrez comment elle peut simplifier votre processus de création de documents !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**  
-   Il s'agit d'une bibliothèque qui permet aux développeurs de créer et de manipuler efficacement des fichiers PDF dans des applications .NET.
 
-2. **Puis-je utiliser des scripts LaTeX avec d’autres bibliothèques ?**  
-   Bien que possible, l'utilisation d'Aspose.PDF garantit une intégration transparente et des fonctionnalités robustes adaptées à la création de documents complexes.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Il s'agit d'une bibliothèque qui permet aux développeurs de créer et de manipuler efficacement des fichiers PDF dans des applications .NET.
 
-3. **Comment gérer de grandes expressions mathématiques ?**  
-   Décomposez l'expression en parties plus petites ou optimisez les paramètres de rendu dans Aspose.PDF.
+**Puis-je utiliser des scripts LaTeX avec d’autres bibliothèques ?**  
+Bien que possible, l'utilisation d'Aspose.PDF garantit une intégration transparente et des fonctionnalités robustes adaptées à la création de documents complexes.
 
-4. **Y a-t-il une limite au nombre de pages dans mon PDF ?**  
-   Il n'y a pas de limites strictes dans les contraintes de mémoire pratiques, mais il faut toujours tenir compte des techniques d'optimisation des performances.
+**Comment gérer de grandes expressions mathématiques ?**  
+Décomposez l'expression en parties plus petites ou optimisez les paramètres de rendu dans Aspose.PDF.
 
-5. **Quelles plates-formes Aspose.PDF pour .NET prend-il en charge ?**  
-   Il prend en charge divers environnements .NET, notamment Windows, Linux et macOS, où .NET est pris en charge.
+**Y a-t-il une limite au nombre de pages dans mon PDF ?**  
+Il n'y a pas de limites strictes dans les contraintes de mémoire pratiques, mais il faut toujours tenir compte des techniques d'optimisation des performances.
+
+**Quelles plates-formes Aspose.PDF pour .NET prend-il en charge ?**  
+Il prend en charge divers environnements .NET, notamment Windows, Linux et macOS, où .NET est pris en charge.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

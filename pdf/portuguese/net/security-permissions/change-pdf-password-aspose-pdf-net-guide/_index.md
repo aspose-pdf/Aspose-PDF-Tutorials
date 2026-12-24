@@ -155,20 +155,20 @@ Incentivamos você a tentar implementar essas soluções em seus projetos. Explo
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal da alteração de senhas de PDF?**
-   - Aumentando a segurança dos documentos e controlando o acesso.
+**Qual é o uso principal da alteração de senhas de PDF?**  
+Aumentando a segurança dos documentos e controlando o acesso.
 
-2. **Posso alterar as senhas do usuário e do proprietário simultaneamente?**
-   - Sim, você pode atualizar ambos usando o `ChangePasswords` método.
+**Posso alterar as senhas do usuário e do proprietário simultaneamente?**  
+Sim, você pode atualizar ambos usando o `ChangePasswords` método.
 
-3. **Como lidar com erros de senha incorreta?**
-   - Verifique novamente a senha do proprietário atual usada para abrir o arquivo PDF.
+**Como lidar com erros de senha incorreta?**  
+Verifique novamente a senha do proprietário atual usada para abrir o arquivo PDF.
 
-4. **se meu aplicativo precisar processar muitos PDFs de uma vez?**
-   - Considere implementar o processamento em lote e otimizar o gerenciamento de recursos.
+**se meu aplicativo precisar processar muitos PDFs de uma vez?**  
+Considere implementar o processamento em lote e otimizar o gerenciamento de recursos.
 
-5. **Onde posso encontrar mais recursos no Aspose.PDF para .NET?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/pdf/net/) ou seu fórum de suporte para guias detalhados e suporte da comunidade.
+**Onde posso encontrar mais recursos no Aspose.PDF para .NET?**  
+Visita [Documentação Aspose](https://reference.aspose.com/pdf/net/) ou seu fórum de suporte para guias detalhados e suporte da comunidade.
 
 ## Recursos
 

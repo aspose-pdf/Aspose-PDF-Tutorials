@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 .NET için Aspose.PDF kullanarak PDF'leri optimize etmek, web performansını önemli ölçüde artıran basit bir işlemdir. Bu kılavuzu izleyerek, PDF dosyalarınızın yalın olmasını ve tüm platformlarda hızlı yüklenmesini sağlayabilirsiniz. Aspose.PDF'nin yeteneklerini daha fazla keşfetmek için kapsamlı belgelerine dalmayı veya diğer özellikleri denemeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.PDF nedir?**
-   Aspose.PDF, .NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve düzenlemek için güçlü bir kütüphanedir.
-2. **Aspose.PDF'yi hem Windows hem de Linux ortamlarında kullanabilir miyim?**
-   Evet, Aspose.PDF .NET Core ile platformlar arası geliştirmeyi destekler.
-3. **Lisans ücreti ne kadar?**
-   Fiyatlandırma kullanım ihtiyaçlarına göre değişir; kontrol edin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
-4. **Aspose.PDF'yi satın almadan önce test etmenin bir yolu var mı?**
-   Değerlendirme süresi boyunca tüm özelliklere erişim sağlayan 30 günlük ücretsiz deneme sürümü mevcuttur.
-5. **Aspose.PDF'yi bulut hizmetleriyle entegre edebilir miyim?**
-   Evet, Aspose gelişmiş belge yönetimi için çeşitli bulut platformlarıyla sorunsuz çalışan API'ler sunuyor.
+
+**Aspose.PDF nedir?**  
+Aspose.PDF, .NET uygulamalarında PDF dosyaları oluşturmak, düzenlemek ve düzenlemek için güçlü bir kütüphanedir.
+
+**Aspose.PDF'yi hem Windows hem de Linux ortamlarında kullanabilir miyim?**  
+Evet, Aspose.PDF .NET Core ile platformlar arası geliştirmeyi destekler.
+
+**Lisans ücreti ne kadar?**  
+Fiyatlandırma kullanım ihtiyaçlarına göre değişir; kontrol edin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
+
+**Aspose.PDF'yi satın almadan önce test etmenin bir yolu var mı?**  
+Değerlendirme süresi boyunca tüm özelliklere erişim sağlayan 30 günlük ücretsiz deneme sürümü mevcuttur.
+
+**Aspose.PDF'yi bulut hizmetleriyle entegre edebilir miyim?**  
+Evet, Aspose gelişmiş belge yönetimi için çeşitli bulut platformlarıyla sorunsuz çalışan API'ler sunuyor.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

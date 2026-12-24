@@ -178,14 +178,15 @@ Dalam tutorial ini, kami telah mempelajari cara mengelola urutan tab kolom formu
 Siap untuk meningkatkan keterampilan pengelolaan PDF Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu urutan tab pada formulir PDF?**
-   Urutan tab merujuk pada urutan di mana bidang formulir diakses saat pengguna menavigasinya menggunakan tombol Tab.
 
-2. **Dapatkah saya menggunakan Aspose.PDF untuk .NET dengan bahasa pemrograman lain?**
-   Aspose.PDF menyediakan fungsionalitas serupa di berbagai platform, tetapi tutorial ini secara khusus membahas lingkungan C# dan .NET.
+**Apa itu urutan tab pada formulir PDF?**  
+Urutan tab merujuk pada urutan di mana bidang formulir diakses saat pengguna menavigasinya menggunakan tombol Tab.
 
-3. **Bagaimana cara memecahkan masalah dengan pengaturan urutan tab yang tidak tersimpan?**
-   Pastikan dokumen disimpan setelah mengatur urutan tab. Periksa apakah ada kesalahan selama operasi penyimpanan atau konfirmasikan bahwa Anda memiliki izin menulis ke direktori keluaran.
+**Dapatkah saya menggunakan Aspose.PDF untuk .NET dengan bahasa pemrograman lain?**  
+Aspose.PDF menyediakan fungsionalitas serupa di berbagai platform, tetapi tutorial ini secara khusus membahas lingkungan C# dan .NET.
 
-4. **Apakah Aspose.PDF gratis untuk digunakan?**
-   Meskipun versi uji coba gratis tersedia, fungsionalitas penuh memerlukan pembelian lisensi atau mendapatkan lisensi sementara dari [Situs Aspose](https://purchase.aspose.com/).
+**Bagaimana cara memecahkan masalah dengan pengaturan urutan tab yang tidak tersimpan?**  
+Pastikan dokumen disimpan setelah mengatur urutan tab. Periksa apakah ada kesalahan selama operasi penyimpanan atau konfirmasikan bahwa Anda memiliki izin menulis ke direktori keluaran.
+
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Meskipun versi uji coba gratis tersedia, fungsionalitas penuh memerlukan pembelian lisensi atau mendapatkan lisensi sementara dari [Situs Aspose](https://purchase.aspose.com/).

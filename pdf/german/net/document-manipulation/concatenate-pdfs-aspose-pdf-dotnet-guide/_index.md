@@ -144,16 +144,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute und erleben
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für .NET?**
-   - Eine vielseitige Bibliothek zur Handhabung von PDF-Operationen innerhalb von .NET-Anwendungen, die eine breite Palette an Funktionen bietet, darunter PDF-Erstellung, -Bearbeitung und -Konvertierung.
-2. **Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**
-   - Nutzen Sie die Stapelverarbeitung und verwalten Sie Ressourcen effizient, um die Leistung beim Umgang mit großen Dateien zu optimieren.
-3. **Kann ich nur bestimmte Seiten verketten?**
-   - Ja, Sie können bestimmte Seiten aus Quelldokumenten angeben, indem Sie `Document.Pages` Sammlung.
-4. **Gibt es eine Begrenzung für die Anzahl der PDFs, die ich gleichzeitig zusammenführen kann?**
-   - Es gibt keine feste Grenze, aber die Leistung kann je nach Systemressourcen und Dokumentgröße variieren.
-5. **Was soll ich tun, wenn bei der Verkettung Fehler auftreten?**
-   - Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass Sie kompatible .NET-Versionen verwenden, um häufige Probleme zu beheben.
+**Was ist Aspose.PDF für .NET?**  
+Eine vielseitige Bibliothek zur Handhabung von PDF-Operationen innerhalb von .NET-Anwendungen, die eine breite Palette an Funktionen bietet, darunter PDF-Erstellung, -Bearbeitung und -Konvertierung.
+
+**Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**  
+Nutzen Sie die Stapelverarbeitung und verwalten Sie Ressourcen effizient, um die Leistung beim Umgang mit großen Dateien zu optimieren.
+
+**Kann ich nur bestimmte Seiten verketten?**  
+Ja, Sie können bestimmte Seiten aus Quelldokumenten angeben, indem Sie `Document.Pages` Sammlung.
+
+**Gibt es eine Begrenzung für die Anzahl der PDFs, die ich gleichzeitig zusammenführen kann?**  
+Es gibt keine feste Grenze, aber die Leistung kann je nach Systemressourcen und Dokumentgröße variieren.
+
+**Was soll ich tun, wenn bei der Verkettung Fehler auftreten?**  
+Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass Sie kompatible .NET-Versionen verwenden, um häufige Probleme zu beheben.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

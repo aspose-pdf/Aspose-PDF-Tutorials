@@ -143,16 +143,20 @@ Készen állsz kipróbálni? Látogass el a [Aspose dokumentáció](https://refe
 
 ## GYIK szekció
 
-1. **Beszúrhatok egyszerre több üres oldalt?**
-   - Igen, hurok használata híváshoz `Insert()` minden hozzáadni kívánt oldalhoz.
-2. **Mi van, ha az index tartományon kívül esik egy oldal beszúrásakor?**
-   - Győződjön meg arról, hogy az indexe nem haladja meg a jelenlegi oldalak számát plusz egyet.
-3. **Hogyan kezeljem a kivételeket PDF-szerkesztés közben?**
-   - Implementálj try-catch blokkokat az Aspose műveletek köré a futásidejű hibák szabályos kezelése érdekében.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány oldalt illeszthetek be egy PDF-be?**
-   - Nincs előre meghatározott korlát, de a teljesítmény nagyon nagy dokumentumok esetén romolhat.
-5. **Eltávolíthatok oldalakat az Aspose.PDF segítségével?**
-   - Igen, használom `pdfDocument1.Pages.Delete(int pageNumber)` a nem kívánt oldalak eltávolításához.
+**Beszúrhatok egyszerre több üres oldalt?**  
+Igen, hurok használata híváshoz `Insert()` minden hozzáadni kívánt oldalhoz.
+
+**Mi van, ha az index tartományon kívül esik egy oldal beszúrásakor?**  
+Győződjön meg arról, hogy az indexe nem haladja meg a jelenlegi oldalak számát plusz egyet.
+
+**Hogyan kezeljem a kivételeket PDF-szerkesztés közben?**  
+Implementálj try-catch blokkokat az Aspose műveletek köré a futásidejű hibák szabályos kezelése érdekében.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány oldalt illeszthetek be egy PDF-be?**  
+Nincs előre meghatározott korlát, de a teljesítmény nagyon nagy dokumentumok esetén romolhat.
+
+**Eltávolíthatok oldalakat az Aspose.PDF segítségével?**  
+Igen, használom `pdfDocument1.Pages.Delete(int pageNumber)` a nem kívánt oldalak eltávolításához.
 
 ## Erőforrás
 

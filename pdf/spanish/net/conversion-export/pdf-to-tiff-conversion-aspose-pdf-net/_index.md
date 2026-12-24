@@ -181,20 +181,20 @@ Explore más funcionalidades en Aspose.PDF revisando la [documentación oficial]
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.PDF para .NET?**
-   - Utilice el Administrador de paquetes NuGet o la CLI de .NET como se describe en la sección de requisitos previos.
-   
-2. **¿Puedo convertir archivos PDF en color a TIFF en escala de grises?**
-   - Sí, mediante ajustes `TiffSettings` y utilizando convertidores apropiados.
+**¿Cómo instalo Aspose.PDF para .NET?**  
+Utilice el Administrador de paquetes NuGet o la CLI de .NET como se describe en la sección de requisitos previos.
 
-3. **¿Cuáles son los problemas comunes con la conversión de PDF a TIFF?**
-   - Asegúrese de que las licencias y la disposición de recursos sean adecuadas para evitar errores de tiempo de ejecución.
+**¿Puedo convertir archivos PDF en color a TIFF en escala de grises?**  
+Sí, mediante ajustes `TiffSettings` y utilizando convertidores apropiados.
 
-4. **¿Cómo manejo archivos grandes durante la conversión?**
-   - Considere dividir el archivo u optimizar el uso de la memoria a través de la configuración de Aspose.PDF.
+**¿Cuáles son los problemas comunes con la conversión de PDF a TIFF?**  
+Asegúrese de que las licencias y la disposición de recursos sean adecuadas para evitar errores de tiempo de ejecución.
 
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.PDF para .NET?**
-   - Visita [Documentación oficial de Aspose](https://reference.aspose.com/pdf/net/) y foros de soporte para obtener ayuda adicional.
+**¿Cómo manejo archivos grandes durante la conversión?**  
+Considere dividir el archivo u optimizar el uso de la memoria a través de la configuración de Aspose.PDF.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.PDF para .NET?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/pdf/net/) y foros de soporte para obtener ayuda adicional.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/net/).

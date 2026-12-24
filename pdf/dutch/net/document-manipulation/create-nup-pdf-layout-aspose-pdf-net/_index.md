@@ -130,20 +130,20 @@ Om uw inzicht in de mogelijkheden van Aspose.PDF te vergroten, kunt u aanvullend
 
 ## FAQ-sectie
 
-1. **Wat is een N-up layout?**
-   - Met een N-up-indeling worden meerdere pagina's op één pagina geplaatst met meerdere kolommen en rijen. Hierdoor worden de documentlengte en de afdrukkosten gereduceerd.
-   
-2. **Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
+**Wat is een N-up layout?**  
+Met een N-up-indeling worden meerdere pagina's op één pagina geplaatst met meerdere kolommen en rijen. Hierdoor worden de documentlengte en de afdrukkosten gereduceerd.
 
-3. **Kan ik het aantal kolommen en rijen voor mijn N-up-indeling aanpassen?**
-   - Absoluut! Pas deze parameters naar behoefte aan met `nUpRows` En `nUpColumns`.
+**Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
 
-4. **Hoe ga ik om met grote PDF-bestanden bij het maken van een N-up-indeling?**
-   - Maak gebruik van geheugenbeheertechnieken zoals het weggooien van objecten met `using` statements om de prestaties te optimaliseren.
+**Kan ik het aantal kolommen en rijen voor mijn N-up-indeling aanpassen?**  
+Absoluut! Pas deze parameters naar behoefte aan met `nUpRows` En `nUpColumns`.
 
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.PDF?**
-   - Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide details en voorbeelden.
+**Hoe ga ik om met grote PDF-bestanden bij het maken van een N-up-indeling?**  
+Maak gebruik van geheugenbeheertechnieken zoals het weggooien van objecten met `using` statements om de prestaties te optimaliseren.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.PDF?**  
+Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide details en voorbeelden.
 
 ## Bronnen
 

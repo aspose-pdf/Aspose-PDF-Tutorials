@@ -167,20 +167,20 @@ Tout au long de ce tutoriel, nous avons exploré la manipulation des annotations
 
 ## Section FAQ
 
-1. **Comment modifier les annotations dans un PDF en utilisant C# ?**
-   - Utiliser `PdfAnnotationEditor` et ses méthodes pour charger, modifier et enregistrer votre fichier PDF avec des annotations mises à jour.
+**Comment modifier les annotations dans un PDF en utilisant C# ?**  
+Utiliser `PdfAnnotationEditor` et ses méthodes pour charger, modifier et enregistrer votre fichier PDF avec des annotations mises à jour.
 
-2. **Puis-je supprimer des types spécifiques d’annotations ?**
-   - Oui, utilisez le `DeleteAnnotation` méthode spécifiant le type que vous souhaitez supprimer.
+**Puis-je supprimer des types spécifiques d’annotations ?**  
+Oui, utilisez le `DeleteAnnotation` méthode spécifiant le type que vous souhaitez supprimer.
 
-3. **Quelles sont les utilisations pratiques des fonctionnalités d’annotation d’Aspose.PDF ?**
-   - Les applications comprennent l’examen de documents, l’amélioration du matériel pédagogique, la gestion de documents juridiques, le suivi de projets et le marketing.
+**Quelles sont les utilisations pratiques des fonctionnalités d’annotation d’Aspose.PDF ?**  
+Les applications comprennent l’examen de documents, l’amélioration du matériel pédagogique, la gestion de documents juridiques, le suivi de projets et le marketing.
 
-4. **Comment puis-je importer des annotations à partir d’un autre PDF ?**
-   - Utilisez le `ImportAnnotations` méthode pour apporter des annotations dans votre document actuel.
+**Comment puis-je importer des annotations à partir d’un autre PDF ?**  
+Utilisez le `ImportAnnotations` méthode pour apporter des annotations dans votre document actuel.
 
-5. **Existe-t-il des considérations de performances lorsque l’on travaille avec des PDF volumineux ?**
-   - Oui, assurez une utilisation efficace des ressources en éliminant correctement les objets et envisagez le traitement par lots pour de meilleures performances.
+**Existe-t-il des considérations de performances lorsque l’on travaille avec des PDF volumineux ?**  
+Oui, assurez une utilisation efficace des ressources en éliminant correctement les objets et envisagez le traitement par lots pour de meilleures performances.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

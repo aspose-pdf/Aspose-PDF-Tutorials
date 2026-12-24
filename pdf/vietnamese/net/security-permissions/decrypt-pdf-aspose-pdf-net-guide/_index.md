@@ -125,20 +125,20 @@ Bây giờ bạn đã học thành công cách giải mã tài liệu PDF bằng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.PDF cho .NET trong các ứng dụng thương mại không?**
-   - Có, sau khi mua giấy phép từ [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
+**Tôi có thể sử dụng Aspose.PDF cho .NET trong các ứng dụng thương mại không?**  
+Có, sau khi mua giấy phép từ [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
 
-2. **Yêu cầu hệ thống để sử dụng Aspose.PDF cho .NET là gì?**
-   - .NET Framework 4.0 trở lên; Visual Studio 2015 trở lên.
+**Yêu cầu hệ thống để sử dụng Aspose.PDF cho .NET là gì?**  
+.NET Framework 4.0 trở lên; Visual Studio 2015 trở lên.
 
-3. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng luồng để xử lý các phần của tệp, giảm mức sử dụng bộ nhớ.
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng luồng để xử lý các phần của tệp, giảm mức sử dụng bộ nhớ.
 
-4. **Có hỗ trợ cho ngôn ngữ nào khác ngoài C# không?**
-   - Có, Aspose.PDF hỗ trợ nhiều ngôn ngữ bao gồm Java và Python thông qua các API tương ứng.
+**Có hỗ trợ cho ngôn ngữ nào khác ngoài C# không?**  
+Có, Aspose.PDF hỗ trợ nhiều ngôn ngữ bao gồm Java và Python thông qua các API tương ứng.
 
-5. **Tôi phải làm sao nếu gặp lỗi trong quá trình giải mã?**
-   - Kiểm tra tính hợp lệ của mật khẩu và đảm bảo quyền truy cập tệp phù hợp.
+**Tôi phải làm sao nếu gặp lỗi trong quá trình giải mã?**  
+Kiểm tra tính hợp lệ của mật khẩu và đảm bảo quyền truy cập tệp phù hợp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

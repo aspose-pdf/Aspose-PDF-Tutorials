@@ -143,20 +143,20 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai metode yang tersedia 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani berkas PDF berukuran besar saat mengekspor penanda buku?**
-   - Gunakan pemrosesan batch dan pastikan manajemen memori yang efisien dengan membuang objek secara tepat.
+**Bagaimana cara menangani berkas PDF berukuran besar saat mengekspor penanda buku?**  
+Gunakan pemrosesan batch dan pastikan manajemen memori yang efisien dengan membuang objek secara tepat.
 
-2. **Bisakah saya mengubah penanda buku sebelum mengekspornya?**
-   - Ya, Anda dapat memanipulasi bookmark menggunakan metode Aspose.PDF sebelum memanggil `ExportBookmarksToXML`.
+**Bisakah saya mengubah penanda buku sebelum mengekspornya?**  
+Ya, Anda dapat memanipulasi bookmark menggunakan metode Aspose.PDF sebelum memanggil `ExportBookmarksToXML`.
 
-3. **Bagaimana jika ekspor XML saya gagal karena izin?**
-   - Periksa izin jalur file dan pastikan aplikasi memiliki akses tulis ke direktori yang ditentukan.
+**Bagaimana jika ekspor XML saya gagal karena izin?**  
+Periksa izin jalur file dan pastikan aplikasi memiliki akses tulis ke direktori yang ditentukan.
 
-4. **Apakah mungkin untuk menyesuaikan format XML yang diekspor?**
-   - Sementara strukturnya dikelola oleh Aspose.PDF, Anda dapat mengubah output menggunakan XSLT atau alat serupa pasca-ekspor.
+**Apakah mungkin untuk menyesuaikan format XML yang diekspor?**  
+Sementara strukturnya dikelola oleh Aspose.PDF, Anda dapat mengubah output menggunakan XSLT atau alat serupa pasca-ekspor.
 
-5. **Bisakah saya menggunakan metode ini dalam aplikasi .NET Core lintas-platform?**
-   - Ya, Aspose.PDF untuk .NET mendukung .NET Core dan kerangka kerja lintas-platform lainnya.
+**Bisakah saya menggunakan metode ini dalam aplikasi .NET Core lintas-platform?**  
+Ya, Aspose.PDF untuk .NET mendukung .NET Core dan kerangka kerja lintas-platform lainnya.
 
 ## Sumber daya
 

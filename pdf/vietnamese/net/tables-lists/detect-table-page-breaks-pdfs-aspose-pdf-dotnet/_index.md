@@ -196,20 +196,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách phát hiện 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.PDF dành cho .NET là gì?**
-   - Đây là thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF bằng C#.
-   
-2. **Làm thế nào để xử lý các tập dữ liệu lớn mà không làm hỏng bảng?**
-   - Hãy cân nhắc việc chia dữ liệu thành nhiều trang hoặc điều chỉnh bố cục bảng.
+**Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện toàn diện cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tài liệu PDF bằng C#.
 
-3. **Aspose.PDF có thể quản lý nhiều phiên bản PDF khác nhau không?**
-   - Có, nó hỗ trợ nhiều định dạng PDF khác nhau.
+**Làm thế nào để xử lý các tập dữ liệu lớn mà không làm hỏng bảng?**  
+Hãy cân nhắc việc chia dữ liệu thành nhiều trang hoặc điều chỉnh bố cục bảng.
 
-4. **Nếu bàn của tôi vẫn hỏng mặc dù đã điều chỉnh thì sao?**
-   - Kiểm tra các vấn đề định dạng ẩn và xem lại cài đặt cấu trúc tài liệu.
+**Aspose.PDF có thể quản lý nhiều phiên bản PDF khác nhau không?**  
+Có, nó hỗ trợ nhiều định dạng PDF khác nhau.
 
-5. **Aspose.PDF có tương thích với .NET Core không?**
-   - Hoàn toàn đúng, nó được xây dựng để hỗ trợ các ứng dụng .NET hiện đại bao gồm .NET Core.
+**Nếu bàn của tôi vẫn hỏng mặc dù đã điều chỉnh thì sao?**  
+Kiểm tra các vấn đề định dạng ẩn và xem lại cài đặt cấu trúc tài liệu.
+
+**Aspose.PDF có tương thích với .NET Core không?**  
+Hoàn toàn đúng, nó được xây dựng để hỗ trợ các ứng dụng .NET hiện đại bao gồm .NET Core.
 
 ## Tài nguyên
 

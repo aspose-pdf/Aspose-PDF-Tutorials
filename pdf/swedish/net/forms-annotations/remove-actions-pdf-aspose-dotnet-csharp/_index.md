@@ -153,16 +153,20 @@ I den här handledningen utforskade vi hur man effektivt tar bort dokumentöppni
 
 ## FAQ-sektion
 
-1. **Vad är en åtgärd för att öppna ett dokument i en PDF?**
-   - En åtgärd för att öppna ett dokument utlöses automatiskt när en PDF-fil öppnas, till exempel när du öppnar ett annat dokument eller navigerar till en URL.
-2. **Kan jag ta bort andra åtgärder förutom åtgärden att öppna dokument med Aspose.PDF?**
-   - Ja, Aspose.PDF låter dig manipulera olika typer av åtgärder i PDF-filer.
-3. **Kostar det något att använda Aspose.PDF för .NET?**
-   - Det finns en gratis provperiod tillgänglig. För utökade funktioner krävs det att man köper eller anskaffar en tillfällig licens.
-4. **Hur kan jag garantera säkerheten för mina PDF-filer när jag tar bort åtgärder?**
-   - Uppdatera regelbundet din programvara och följ bästa praxis för hantering av känsliga dokument för att upprätthålla säkerhetsintegriteten.
-5. **Vad ska jag göra om jag stöter på fel när jag använder Aspose.PDF för .NET?**
-   - Kontrollera den officiella [Aspose supportforum](https://forum.aspose.com/c/pdf/10) eller se detaljerad dokumentation för felsökningstips.
+**Vad är en åtgärd för att öppna ett dokument i en PDF?**  
+En åtgärd för att öppna ett dokument utlöses automatiskt när en PDF-fil öppnas, till exempel när du öppnar ett annat dokument eller navigerar till en URL.
+
+**Kan jag ta bort andra åtgärder förutom åtgärden att öppna dokument med Aspose.PDF?**  
+Ja, Aspose.PDF låter dig manipulera olika typer av åtgärder i PDF-filer.
+
+**Kostar det något att använda Aspose.PDF för .NET?**  
+Det finns en gratis provperiod tillgänglig. För utökade funktioner krävs det att man köper eller anskaffar en tillfällig licens.
+
+**Hur kan jag garantera säkerheten för mina PDF-filer när jag tar bort åtgärder?**  
+Uppdatera regelbundet din programvara och följ bästa praxis för hantering av känsliga dokument för att upprätthålla säkerhetsintegriteten.
+
+**Vad ska jag göra om jag stöter på fel när jag använder Aspose.PDF för .NET?**  
+Kontrollera den officiella [Aspose supportforum](https://forum.aspose.com/c/pdf/10) eller se detaljerad dokumentation för felsökningstips.
 
 ## Resurser
 - **Dokumentation**För mer detaljerad information, besök [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/net/).

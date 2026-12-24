@@ -168,16 +168,21 @@ Je hebt nu ontdekt hoe je PDF-documenten met geavanceerde functies kunt maken me
 **Volgende stappen**Experimenteer door verschillende elementen in één document te combineren of deze functionaliteit te integreren in uw bestaande applicaties. Aarzel niet om de mogelijkheden te verkennen. [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor meer geavanceerde functies en mogelijkheden.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF voor .NET?**
-   - Een uitgebreide bibliotheek waarmee ontwikkelaars PDF-bestanden in .NET-toepassingen kunnen maken, bewerken en converteren.
-2. **Hoe installeer ik Aspose.PDF?**
-   - U kunt het installeren via de .NET CLI, Package Manager Console of NuGet Package Manager UI door te zoeken naar "Aspose.PDF".
-3. **Kan ik Aspose.PDF zonder licentie gebruiken?**
-   - Ja, maar met beperkingen. Er is een gratis proefversie beschikbaar om de basisfuncties te verkennen.
-4. **Is het mogelijk om naast rechthoeken ook andere vormen toe te voegen?**
-   - Absoluut! Aspose.PDF ondersteunt verschillende vormen, zoals ellipsen en lijnen, die op vergelijkbare wijze kunnen worden toegevoegd.
-5. **Hoe beheer ik de documentgrootte wanneer ik veel elementen toevoeg?**
-   - Overweeg om uw grafische objecten te optimaliseren en het geheugen efficiënt te beheren door ongebruikte bronnen zo snel mogelijk af te voeren.
+
+**Wat is Aspose.PDF voor .NET?**  
+Een uitgebreide bibliotheek waarmee ontwikkelaars PDF-bestanden in .NET-toepassingen kunnen maken, bewerken en converteren.
+
+**Hoe installeer ik Aspose.PDF?**  
+U kunt het installeren via de .NET CLI, Package Manager Console of NuGet Package Manager UI door te zoeken naar "Aspose.PDF".
+
+**Kan ik Aspose.PDF zonder licentie gebruiken?**  
+Ja, maar met beperkingen. Er is een gratis proefversie beschikbaar om de basisfuncties te verkennen.
+
+**Is het mogelijk om naast rechthoeken ook andere vormen toe te voegen?**  
+Absoluut! Aspose.PDF ondersteunt verschillende vormen, zoals ellipsen en lijnen, die op vergelijkbare wijze kunnen worden toegevoegd.
+
+**Hoe beheer ik de documentgrootte wanneer ik veel elementen toevoeg?**  
+Overweeg om uw grafische objecten te optimaliseren en het geheugen efficiënt te beheren door ongebruikte bronnen zo snel mogelijk af te voeren.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

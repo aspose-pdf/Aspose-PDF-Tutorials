@@ -160,16 +160,21 @@ W tym przewodniku nauczysz się, jak skutecznie redagować strony PDF za pomocą
 Kolejne kroki mogą obejmować automatyzację procesów redagowania w większych systemach lub integrację obsługi plików PDF z aplikacjami internetowymi.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF .NET?**
-   - Potężna biblioteka do manipulowania dokumentami PDF w aplikacjach .NET, oferująca rozbudowane funkcje, w tym redagowanie.
-2. **Jak uzyskać tymczasową licencję na Aspose.PDF?**
-   - Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o bezpłatną licencję tymczasową w celach ewaluacyjnych.
-3. **Czy mogę używać Aspose.PDF z innymi językami programowania?**
-   - Tak, Aspose oferuje biblioteki PDF dla różnych języków, w tym Java, C++ i innych.
-4. **Jakie są najczęstsze problemy podczas redagowania plików PDF?**
-   - Do typowych problemów zaliczają się nieprawidłowe rozmieszczenie adnotacji i niedopasowanie kolorów — zawsze należy sprawdzić współrzędne i ustawienia wizualne.
-5. **Jak zoptymalizować wydajność przetwarzania dużych plików PDF?**
-   - Wprowadź efektywne praktyki zarządzania pamięcią i rozważ podzielenie dokumentów na mniejsze sekcje w celu przetwarzania równoległego.
+
+**Czym jest Aspose.PDF .NET?**  
+Potężna biblioteka do manipulowania dokumentami PDF w aplikacjach .NET, oferująca rozbudowane funkcje, w tym redagowanie.
+
+**Jak uzyskać tymczasową licencję na Aspose.PDF?**  
+Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o bezpłatną licencję tymczasową w celach ewaluacyjnych.
+
+**Czy mogę używać Aspose.PDF z innymi językami programowania?**  
+Tak, Aspose oferuje biblioteki PDF dla różnych języków, w tym Java, C++ i innych.
+
+**Jakie są najczęstsze problemy podczas redagowania plików PDF?**  
+Do typowych problemów zaliczają się nieprawidłowe rozmieszczenie adnotacji i niedopasowanie kolorów — zawsze należy sprawdzić współrzędne i ustawienia wizualne.
+
+**Jak zoptymalizować wydajność przetwarzania dużych plików PDF?**  
+Wprowadź efektywne praktyki zarządzania pamięcią i rozważ podzielenie dokumentów na mniejsze sekcje w celu przetwarzania równoległego.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

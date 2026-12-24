@@ -180,16 +180,21 @@ Door titels, alternatieve tekst en lay-outkenmerken in te stellen, hebt u de toe
 Probeer deze verbeteringen uit op verschillende documenttypen en verken extra mogelijkheden, zoals het invullen van formulieren of encryptie met Aspose.PDF voor .NET.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.PDF?**  
-   Installeer via NuGet, CLI of Package Manager zoals hierboven beschreven.
-2. **Wat is alternatieve tekst in PDF's?**  
-   Het is een beschrijvende tekst voor afbeeldingen, ter ondersteuning van schermlezers.
-3. **Kan ik Aspose.PDF gebruiken voor batchverwerking van documenten?**  
-   Ja, u kunt meerdere bestanden verwerken door door de mappen te itereren.
-4. **Welke invloed hebben selectiekaders op de documentindeling?**  
-   Ze definiëren de ruimtelijke eigenschappen en de positie van elementen op een pagina.
-5. **Wat als mijn PDF geen tagging ondersteunt?**  
-   Met Aspose.PDF kunt u tags toevoegen aan bestaande documenten voor betere toegankelijkheid.
+
+**Hoe installeer ik Aspose.PDF?**  
+Installeer via NuGet, CLI of Package Manager zoals hierboven beschreven.
+
+**Wat is alternatieve tekst in PDF's?**  
+Het is een beschrijvende tekst voor afbeeldingen, ter ondersteuning van schermlezers.
+
+**Kan ik Aspose.PDF gebruiken voor batchverwerking van documenten?**  
+Ja, u kunt meerdere bestanden verwerken door door de mappen te itereren.
+
+**Welke invloed hebben selectiekaders op de documentindeling?**  
+Ze definiëren de ruimtelijke eigenschappen en de positie van elementen op een pagina.
+
+**Wat als mijn PDF geen tagging ondersteunt?**  
+Met Aspose.PDF kunt u tags toevoegen aan bestaande documenten voor betere toegankelijkheid.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

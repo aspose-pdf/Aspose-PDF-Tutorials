@@ -166,20 +166,20 @@ Sonraki adımlar? Bu teknikleri projelerinize uygulamayı deneyin veya belge iş
 
 ## SSS Bölümü
 
-1. **Geçici ehliyet başvurusu nasıl yapılır?**
-   - Buradan indirin [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) ve bunu kullanarak kodunuza ekleyin `License.setLicense("path-to-license");`.
+**Geçici ehliyet başvurusu nasıl yapılır?**  
+Buradan indirin [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) ve bunu kullanarak kodunuza ekleyin `License.setLicense("path-to-license");`.
 
-2. **Aspose.PDF şifreli PDF'leri işleyebilir mi?**
-   - Evet, uygun şifre çözme anahtarı veya şifre ile.
+**Aspose.PDF şifreli PDF'leri işleyebilir mi?**  
+Evet, uygun şifre çözme anahtarı veya şifre ile.
 
-3. **Performans sorunlarıyla karşılaşırsam ne olur?**
-   - Bellek yükünü azaltmak için dikdörtgen boyutlarını optimize edin ve belgeleri sayfa sayfa işleyin.
+**Performans sorunlarıyla karşılaşırsam ne olur?**  
+Bellek yükünü azaltmak için dikdörtgen boyutlarını optimize edin ve belgeleri sayfa sayfa işleyin.
 
-4. **Birden fazla sayfadaki metni değiştirmek mümkün müdür?**
-   - Her sayfada gezinmek için şunu kullanabilirsiniz: `doc.getPages().size()` ve aynı mantığı uygulayalım.
+**Birden fazla sayfadaki metni değiştirmek mümkün müdür?**  
+Her sayfada gezinmek için şunu kullanabilirsiniz: `doc.getPages().size()` ve aynı mantığı uygulayalım.
 
-5. **Dikdörtgen koordinatlarının kesinliğini nasıl sağlayabilirim?**
-   - Doğru ölçümler için koordinat ızgaralarını gösteren PDF görüntüleyicilerini veya Aspose.PDF araçlarını kullanın.
+**Dikdörtgen koordinatlarının kesinliğini nasıl sağlayabilirim?**  
+Doğru ölçümler için koordinat ızgaralarını gösteren PDF görüntüleyicilerini veya Aspose.PDF araçlarını kullanın.
 
 ## Kaynaklar
 

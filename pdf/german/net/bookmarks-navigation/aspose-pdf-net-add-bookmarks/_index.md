@@ -155,20 +155,20 @@ Möchten Sie Ihren PDF-Dateien Lesezeichen hinzufügen? Probieren Sie es aus und
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF .NET?**
-   - Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien programmgesteuert mithilfe von .NET-Sprachen wie C# zu erstellen, zu ändern und zu bearbeiten.
-   
-2. **Wie beginne ich mit Aspose.PDF für .NET?**
-   - Installieren Sie das Paket über NuGet oder Package Manager, wie im Abschnitt „Setup“ beschrieben.
+**Was ist Aspose.PDF .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dateien programmgesteuert mithilfe von .NET-Sprachen wie C# zu erstellen, zu ändern und zu bearbeiten.
 
-3. **Kann ich einem einzelnen PDF-Dokument mehrere Lesezeichen hinzufügen?**
-   - Ja, Sie können mehrere erstellen und hinzufügen `OutlineItemCollection` Objekte zur Gliederungssammlung desselben Dokuments.
+**Wie beginne ich mit Aspose.PDF für .NET?**  
+Installieren Sie das Paket über NuGet oder Package Manager, wie im Abschnitt „Setup“ beschrieben.
 
-4. **Welche Probleme treten häufig beim Hinzufügen von Lesezeichen auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade und Versionskompatibilitätsprobleme mit der Aspose.PDF-Bibliothek.
+**Kann ich einem einzelnen PDF-Dokument mehrere Lesezeichen hinzufügen?**  
+Ja, Sie können mehrere erstellen und hinzufügen `OutlineItemCollection` Objekte zur Gliederungssammlung desselben Dokuments.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.PDF für .NET?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) oder erkunden Sie ihre [Support-Forum](https://forum.aspose.com/c/pdf/10) für zusätzliche Hilfe und Anleitung.
+**Welche Probleme treten häufig beim Hinzufügen von Lesezeichen auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade und Versionskompatibilitätsprobleme mit der Aspose.PDF-Bibliothek.
+
+**Wo finde ich weitere Ressourcen zu Aspose.PDF für .NET?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) oder erkunden Sie ihre [Support-Forum](https://forum.aspose.com/c/pdf/10) für zusätzliche Hilfe und Anleitung.
 
 ## Ressourcen
 

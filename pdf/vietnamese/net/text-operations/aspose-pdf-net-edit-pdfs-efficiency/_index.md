@@ -140,20 +140,21 @@ Bây giờ, bạn đã hiểu rõ cách mở, tìm kiếm, chỉnh sửa và lư
 Để nâng cao kỹ năng của bạn hơn nữa, hãy khám phá tài liệu mở rộng có sẵn trên [Trang web của Aspose](https://reference.aspose.com/pdf/net/) hoặc thử nghiệm các kỹ thuật chỉnh sửa văn bản khác nhau để phù hợp với nhu cầu cụ thể của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Bạn có thể cài đặt nó thông qua .NET CLI, Package Manager Console hoặc NuGet Package Manager UI bằng cách tìm kiếm "Aspose.PDF".
 
-2. **Tôi có thể sửa đổi nhiều trang cùng lúc không?**
-   - Vâng, lặp lại `pdfDocument.Pages` thu thập và áp dụng các thay đổi cho từng trang khi cần thiết.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Bạn có thể cài đặt nó thông qua .NET CLI, Package Manager Console hoặc NuGet Package Manager UI bằng cách tìm kiếm "Aspose.PDF".
 
-3. **Nếu việc sửa đổi văn bản của tôi không hiệu quả thì sao?**
-   - Đảm bảo cụm từ tìm kiếm khớp chính xác, bao gồm cả phân biệt chữ hoa chữ thường và kiểm tra xem có lỗi đánh máy nào trong mã của bạn không.
+**Tôi có thể sửa đổi nhiều trang cùng lúc không?**  
+Vâng, lặp lại `pdfDocument.Pages` thu thập và áp dụng các thay đổi cho từng trang khi cần thiết.
 
-4. **Làm thế nào để thay đổi màu chữ bằng Aspose.PDF?**
-   - Sử dụng `TextState.ForegroundColor` để thiết lập màu mong muốn bằng cách sử dụng `Aspose.Pdf.Color.FromRgb()`.
+**Nếu việc sửa đổi văn bản của tôi không hiệu quả thì sao?**  
+Đảm bảo cụm từ tìm kiếm khớp chính xác, bao gồm cả phân biệt chữ hoa chữ thường và kiểm tra xem có lỗi đánh máy nào trong mã của bạn không.
 
-5. **Có giới hạn số lượng tệp PDF tôi có thể xử lý bằng Aspose.PDF không?**
-   - Không có giới hạn cố hữu, nhưng việc xử lý số lượng lớn tệp có thể đòi hỏi quản lý tài nguyên hiệu quả và có thể cần đến các kỹ thuật xử lý hàng loạt.
+**Làm thế nào để thay đổi màu chữ bằng Aspose.PDF?**  
+Sử dụng `TextState.ForegroundColor` để thiết lập màu mong muốn bằng cách sử dụng `Aspose.Pdf.Color.FromRgb()`.
+
+**Có giới hạn số lượng tệp PDF tôi có thể xử lý bằng Aspose.PDF không?**  
+Không có giới hạn cố hữu, nhưng việc xử lý số lượng lớn tệp có thể đòi hỏi quản lý tài nguyên hiệu quả và có thể cần đến các kỹ thuật xử lý hàng loạt.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

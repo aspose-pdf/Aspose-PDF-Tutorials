@@ -129,20 +129,20 @@ Verken de uitgebreide documentatie of experimenteer met andere functies, zoals t
 
 ## FAQ-sectie
 
-1. **Wat zijn XMP-metadata?**
-   - XMP (Extensible Metadata Platform) is een standaard voor het beheren van metagegevens over digitale documenten en media.
+**Wat zijn XMP-metadata?**  
+XMP (Extensible Metadata Platform) is een standaard voor het beheren van metagegevens over digitale documenten en media.
 
-2. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Ga efficiënt om met bestanden, laad indien mogelijk alleen de noodzakelijke delen van het document en zorg ervoor dat objecten op de juiste manier worden verwijderd.
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Ga efficiënt om met bestanden, laad indien mogelijk alleen de noodzakelijke delen van het document en zorg ervoor dat objecten op de juiste manier worden verwijderd.
 
-3. **Kan ik bestaande metagegevens in een PDF wijzigen met Aspose.PDF?**
-   - Ja, u kunt bestaande metagegevensvelden in een PDF-document lezen en overschrijven.
+**Kan ik bestaande metagegevens in een PDF wijzigen met Aspose.PDF?**  
+Ja, u kunt bestaande metagegevensvelden in een PDF-document lezen en overschrijven.
 
-4. **Wat zijn enkele veelvoorkomende fouten bij het instellen van XMP-metagegevens?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste naamruimteregistratie en pogingen om toegang te krijgen tot niet-bestaande metagegevenseigenschappen.
+**Wat zijn enkele veelvoorkomende fouten bij het instellen van XMP-metagegevens?**  
+Veelvoorkomende problemen zijn onder meer onjuiste naamruimteregistratie en pogingen om toegang te krijgen tot niet-bestaande metagegevenseigenschappen.
 
-5. **Is er ondersteuning voor batchverwerking van meerdere PDF's?**
-   - Aspose.PDF ondersteunt het itereren over mappen met PDF-bestanden en het uitvoeren van bewerkingen in een lus, waardoor batchverwerking mogelijk is.
+**Is er ondersteuning voor batchverwerking van meerdere PDF's?**  
+Aspose.PDF ondersteunt het itereren over mappen met PDF-bestanden en het uitvoeren van bewerkingen in een lus, waardoor batchverwerking mogelijk is.
 
 ## Bronnen
 

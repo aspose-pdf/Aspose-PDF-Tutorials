@@ -134,16 +134,21 @@ Anda kini telah mempelajari cara menyempurnakan dokumen PDF Anda dengan tajuk di
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan elemen header yang berbeda atau mengintegrasikan teknik ini ke dalam aplikasi yang lebih besar. Jika Anda memiliki pertanyaan atau memerlukan bantuan, jangan ragu untuk menghubungi kami melalui [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Bagian FAQ
-1. **Bagaimana cara menambahkan lebih banyak baris ke tabel di header?**
-   - Cukup gunakan `tab1.Rows.Add()` dan konfigurasikan setiap baris sesuai kebutuhan.
-2. **Bisakah saya mengubah ukuran font teks di header?**
-   - Ya, ubah `Font` properti di bawah `DefaultCellTextState`.
-3. **Bagaimana jika gambar saya tidak ditampilkan dengan benar?**
-   - Pastikan jalurnya benar dan periksa apakah format file didukung oleh Aspose.PDF.
-4. **Bagaimana cara menangani beberapa kolom dalam tabel header?**
-   - Tentukan lebar kolom yang sesuai menggunakan `tab1.ColumnWidths` dan mengelola rentang sel dengan `ColSpan`.
-5. **Bisakah metode ini diterapkan pada dokumen PDF yang ada?**
-   - Ya, Anda dapat memuat dokumen yang ada menggunakan `Aspose.Pdf.Document()` dan memodifikasi headernya.
+
+**Bagaimana cara menambahkan lebih banyak baris ke tabel di header?**  
+Cukup gunakan `tab1.Rows.Add()` dan konfigurasikan setiap baris sesuai kebutuhan.
+
+**Bisakah saya mengubah ukuran font teks di header?**  
+Ya, ubah `Font` properti di bawah `DefaultCellTextState`.
+
+**Bagaimana jika gambar saya tidak ditampilkan dengan benar?**  
+Pastikan jalurnya benar dan periksa apakah format file didukung oleh Aspose.PDF.
+
+**Bagaimana cara menangani beberapa kolom dalam tabel header?**  
+Tentukan lebar kolom yang sesuai menggunakan `tab1.ColumnWidths` dan mengelola rentang sel dengan `ColSpan`.
+
+**Bisakah metode ini diterapkan pada dokumen PDF yang ada?**  
+Ya, Anda dapat memuat dokumen yang ada menggunakan `Aspose.Pdf.Document()` dan memodifikasi headernya.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

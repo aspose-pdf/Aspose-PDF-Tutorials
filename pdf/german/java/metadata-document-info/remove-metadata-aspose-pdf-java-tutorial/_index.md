@@ -109,16 +109,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für Java bestimmte
 **Nächste Schritte:** Um Ihr Verständnis zu vertiefen, implementieren Sie diese Lösung in einem Beispielprojekt. Experimentieren Sie mit anderen Metadatenfeldern und beobachten Sie, wie sich diese auf die Struktur und Größe Ihres Dokuments auswirken.
 
 ## FAQ-Bereich
-1. **Kann ich alle Metadaten aus einer PDF-Datei entfernen?**
-   - Ja, Sie können alle Einträge durchlaufen mit `doc.getMetadata().itemNames()` und entfernen Sie jeden durch Aufrufen `removeItemByKey`.
-2. **Ist die Verwendung von Aspose.PDF für Java kostenlos?**
-   - Sie können eine kostenlose Testversion zu Evaluierungszwecken herunterladen. Für die volle Funktionalität in Produktionsumgebungen ist ein Kauf erforderlich.
-3. **Wie überprüfe ich die Entfernung von Metadaten?**
-   - Verwenden Sie PDF-Reader wie Adobe Acrobat oder Online-Tools, um die Eigenschaften des Dokuments zu überprüfen und sicherzustellen, dass bestimmte Einträge nicht mehr vorhanden sind.
-4. **Was passiert, wenn sich die Bibliotheksversion ändert?**
-   - Beziehen Sie sich immer auf die [Aspose-Dokumentation](https://reference.aspose.com/pdf/java/) für die neuesten Updates zur Versionskompatibilität und zu neuen Funktionen.
-5. **Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet Bibliotheken für verschiedene Plattformen, darunter .NET, C++, Android und mehr. Überprüfen Sie ihre [offiziellen Website](https://products.aspose.com/pdf) für Details.
+
+**Kann ich alle Metadaten aus einer PDF-Datei entfernen?**  
+Ja, Sie können alle Einträge durchlaufen mit `doc.getMetadata().itemNames()` und entfernen Sie jeden durch Aufrufen `removeItemByKey`.
+
+**Ist die Verwendung von Aspose.PDF für Java kostenlos?**  
+Sie können eine kostenlose Testversion zu Evaluierungszwecken herunterladen. Für die volle Funktionalität in Produktionsumgebungen ist ein Kauf erforderlich.
+
+**Wie überprüfe ich die Entfernung von Metadaten?**  
+Verwenden Sie PDF-Reader wie Adobe Acrobat oder Online-Tools, um die Eigenschaften des Dokuments zu überprüfen und sicherzustellen, dass bestimmte Einträge nicht mehr vorhanden sind.
+
+**Was passiert, wenn sich die Bibliotheksversion ändert?**  
+Beziehen Sie sich immer auf die [Aspose-Dokumentation](https://reference.aspose.com/pdf/java/) für die neuesten Updates zur Versionskompatibilität und zu neuen Funktionen.
+
+**Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet Bibliotheken für verschiedene Plattformen, darunter .NET, C++, Android und mehr. Überprüfen Sie ihre [offiziellen Website](https://products.aspose.com/pdf) für Details.
 
 ## Ressourcen
 - **Dokumentation:** Detaillierte API-Referenzen finden Sie auf der [Aspose PDF Java-Dokumentationsseite](https://reference.aspose.com/pdf/java/).

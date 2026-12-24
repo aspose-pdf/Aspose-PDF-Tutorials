@@ -151,20 +151,20 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo abrir y re
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF?**
-   - Aspose.PDF para Java es una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos PDF dentro de aplicaciones Java.
+**¿Qué es Aspose.PDF?**  
+Aspose.PDF para Java es una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos PDF dentro de aplicaciones Java.
 
-2. **¿Cómo manejo las licencias en Aspose.PDF?**
-   - Puede solicitar una licencia temporal o comprar una a través de [portal de compras](https://purchase.aspose.com/buy).
+**¿Cómo manejo las licencias en Aspose.PDF?**  
+Puede solicitar una licencia temporal o comprar una a través de [portal de compras](https://purchase.aspose.com/buy).
 
-3. **¿Puedo procesar varias páginas a la vez?**
-   - Sí, puedes iterar a través de cada página y acceder a las anotaciones de manera similar a como procesamos la primera página.
+**¿Puedo procesar varias páginas a la vez?**  
+Sí, puedes iterar a través de cada página y acceder a las anotaciones de manera similar a como procesamos la primera página.
 
-4. **¿Aspose.PDF es Java de código abierto?**
-   - No, es una biblioteca comercial con pruebas gratuitas disponibles para fines de evaluación.
+**¿Aspose.PDF es Java de código abierto?**  
+No, es una biblioteca comercial con pruebas gratuitas disponibles para fines de evaluación.
 
-5. **¿Cómo puedo contribuir o informar sobre problemas en Aspose.PDF?**
-   - Para obtener ayuda y comentarios, visite el sitio [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
+**¿Cómo puedo contribuir o informar sobre problemas en Aspose.PDF?**  
+Para obtener ayuda y comentarios, visite el sitio [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Recursos
 

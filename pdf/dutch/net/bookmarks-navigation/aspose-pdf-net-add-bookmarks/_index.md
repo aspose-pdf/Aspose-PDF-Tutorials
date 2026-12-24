@@ -155,20 +155,20 @@ Klaar om bladwijzers toe te voegen aan je eigen pdf's? Duik erin en bekijk de re
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF .NET?**
-   - Het is een bibliotheek waarmee ontwikkelaars programmatisch PDF-bestanden kunnen maken, wijzigen en manipuleren met behulp van .NET-talen zoals C#.
-   
-2. **Hoe ga ik aan de slag met Aspose.PDF voor .NET?**
-   - Installeer het pakket via NuGet of Package Manager zoals beschreven in het installatiegedeelte.
+**Wat is Aspose.PDF .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars programmatisch PDF-bestanden kunnen maken, wijzigen en manipuleren met behulp van .NET-talen zoals C#.
 
-3. **Kan ik meerdere bladwijzers aan één PDF-document toevoegen?**
-   - Ja, u kunt meerdere accounts maken en toevoegen `OutlineItemCollection` objecten aan de overzichtscollectie van hetzelfde document.
+**Hoe ga ik aan de slag met Aspose.PDF voor .NET?**  
+Installeer het pakket via NuGet of Package Manager zoals beschreven in het installatiegedeelte.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het toevoegen van bladwijzers?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en problemen met de versiecompatibiliteit met de Aspose.PDF-bibliotheek.
+**Kan ik meerdere bladwijzers aan één PDF-document toevoegen?**  
+Ja, u kunt meerdere accounts maken en toevoegen `OutlineItemCollection` objecten aan de overzichtscollectie van hetzelfde document.
 
-5. **Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) of verken hun [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor extra hulp en begeleiding.
+**Wat zijn enkele veelvoorkomende problemen bij het toevoegen van bladwijzers?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en problemen met de versiecompatibiliteit met de Aspose.PDF-bibliotheek.
+
+**Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) of verken hun [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor extra hulp en begeleiding.
 
 ## Bronnen
 

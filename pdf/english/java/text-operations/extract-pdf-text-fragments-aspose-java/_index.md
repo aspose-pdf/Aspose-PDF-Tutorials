@@ -209,13 +209,17 @@ By following this guide, you now have the skills to extract and print text fragm
 
 ## FAQ Section
 
-1. **What is Aspose.PDF for Java?**
-   - Aspose.PDF for Java is a comprehensive library for creating, manipulating, and converting PDF documents within Java applications.
-2. **Can I extract text from scanned PDFs?**
-   - Yes, using OCR functionality provided by Aspose.PDF, you can process scanned documents to extract textual content.
-3. **How do I handle rotated text in my PDFs?**
-   - The `TextFragmentState` class provides information on the rotation of text fragments, allowing you to manage and adjust accordingly.
-4. **Is there a cost associated with using Aspose.PDF for Java?**
-   - A free trial is available, but for full functionality, consider purchasing a license or obtaining a temporary one.
-5. **Where can I find additional resources and support for Aspose.PDF?**
-   - Visit the official [Aspose documentation](https://docs.aspose.com/pdf/java/) and community forums for more information and assistance.
+**What is Aspose.PDF for Java?**  
+Aspose.PDF for Java is a comprehensive library for creating, manipulating, and converting PDF documents within Java applications.
+
+**Can I extract text from scanned PDFs?**  
+Yes, using OCR functionality provided by Aspose.PDF, you can process scanned documents to extract textual content.
+
+**How do I handle rotated text in my PDFs?**  
+The `TextFragmentState` class provides information on the rotation of text fragments, allowing you to manage and adjust accordingly.
+
+**Is there a cost associated with using Aspose.PDF for Java?**  
+A free trial is available, but for full functionality, consider purchasing a license or obtaining a temporary one.
+
+**Where can I find additional resources and support for Aspose.PDF?**  
+Visit the official [Aspose documentation](https://docs.aspose.com/pdf/java/) and community forums for more information and assistance.

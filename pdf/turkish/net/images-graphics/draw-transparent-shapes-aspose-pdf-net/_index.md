@@ -194,20 +194,20 @@ Bu öğreticiyi takip ederek, .NET için Aspose.PDF kullanarak PDF sayfalarına 
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET ortamlarında PDF belgelerini programlı olarak oluşturmak, düzenlemek ve işlemek için güçlü bir kütüphane.
+**Aspose.PDF for .NET nedir?**  
+.NET ortamlarında PDF belgelerini programlı olarak oluşturmak, düzenlemek ve işlemek için güçlü bir kütüphane.
 
-2. **Şekillerde şeffaflık seviyelerini nasıl ayarlarım?**
-   - Kullanın `Color.FromArgb` 0 (tamamen şeffaf) ile 255 (opak) arasında bir alfa değerine sahip yöntem.
+**Şekillerde şeffaflık seviyelerini nasıl ayarlarım?**  
+Kullanın `Color.FromArgb` 0 (tamamen şeffaf) ile 255 (opak) arasında bir alfa değerine sahip yöntem.
 
-3. **Aspose.PDF dikdörtgen dışında başka şekiller de çizebilir mi?**
-   - Evet, daire, elips, çizgi gibi çeşitli şekilleri destekler.
+**Aspose.PDF dikdörtgen dışında başka şekiller de çizebilir mi?**  
+Evet, daire, elips, çizgi gibi çeşitli şekilleri destekler.
 
-4. **Aspose.PDF kullanırken karşılaşılan yaygın performans sorunları nelerdir?**
-   - Büyük belgelerdeki yüksek bellek kullanımı, nesne işlemeyi optimize ederek ve yerleşik özelliklerden yararlanarak azaltılabilir.
+**Aspose.PDF kullanırken karşılaşılan yaygın performans sorunları nelerdir?**  
+Büyük belgelerdeki yüksek bellek kullanımı, nesne işlemeyi optimize ederek ve yerleşik özelliklerden yararlanarak azaltılabilir.
 
-5. **Sorunla karşılaşırsam nereden yardım alabilirim?**
-   - Destek için Aspose forumlarını ziyaret edin veya web sitelerinde bulunan kapsamlı belgelere başvurun.
+**Sorunla karşılaşırsam nereden yardım alabilirim?**  
+Destek için Aspose forumlarını ziyaret edin veya web sitelerinde bulunan kapsamlı belgelere başvurun.
 
 ## Kaynaklar
 

@@ -128,16 +128,21 @@ Bây giờ bạn đã thành thạo việc thêm dấu trang con vào PDF của 
 Sẵn sàng cải thiện PDF của bạn? Hãy thử áp dụng những thay đổi này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để đảm bảo dấu trang hiển thị trên mọi thiết bị?**
-   - Đảm bảo khả năng tương thích bằng cách thử nghiệm trên nhiều trình đọc PDF khác nhau vì một số trình đọc có thể xử lý dấu trang theo cách khác nhau.
-2. **Tôi có thể lập trình để tạo dấu trang từ tiêu đề tài liệu không?**
-   - Có, hãy sử dụng tính năng trích xuất văn bản của Aspose.PDF để xác định và tạo dấu trang dựa trên tiêu đề.
-3. **Lợi ích của việc sử dụng bookmark dành cho trẻ em là gì?**
-   - Chúng cung cấp một hệ thống điều hướng có cấu trúc giúp nâng cao trải nghiệm của người dùng bằng cách nhóm các nội dung liên quan.
-4. **Có thể thêm hình ảnh hoặc biểu tượng vào dấu trang trong Aspose.PDF cho .NET không?**
-   - Mặc dù việc chèn hình ảnh trực tiếp vào văn bản đánh dấu không được hỗ trợ, nhưng các tín hiệu trực quan có thể được triển khai thông qua kiểu dáng và thiết kế tài liệu.
-5. **Làm thế nào để xử lý các bản cập nhật trong các tệp PDF lớn mà không làm mất các dấu trang hiện có?**
-   - Tải tài liệu, áp dụng các thay đổi, sau đó lưu lại để giữ nguyên dấu trang trừ khi có thay đổi rõ ràng.
+
+**Làm thế nào để đảm bảo dấu trang hiển thị trên mọi thiết bị?**  
+Đảm bảo khả năng tương thích bằng cách thử nghiệm trên nhiều trình đọc PDF khác nhau vì một số trình đọc có thể xử lý dấu trang theo cách khác nhau.
+
+**Tôi có thể lập trình để tạo dấu trang từ tiêu đề tài liệu không?**  
+Có, hãy sử dụng tính năng trích xuất văn bản của Aspose.PDF để xác định và tạo dấu trang dựa trên tiêu đề.
+
+**Lợi ích của việc sử dụng bookmark dành cho trẻ em là gì?**  
+Chúng cung cấp một hệ thống điều hướng có cấu trúc giúp nâng cao trải nghiệm của người dùng bằng cách nhóm các nội dung liên quan.
+
+**Có thể thêm hình ảnh hoặc biểu tượng vào dấu trang trong Aspose.PDF cho .NET không?**  
+Mặc dù việc chèn hình ảnh trực tiếp vào văn bản đánh dấu không được hỗ trợ, nhưng các tín hiệu trực quan có thể được triển khai thông qua kiểu dáng và thiết kế tài liệu.
+
+**Làm thế nào để xử lý các bản cập nhật trong các tệp PDF lớn mà không làm mất các dấu trang hiện có?**  
+Tải tài liệu, áp dụng các thay đổi, sau đó lưu lại để giữ nguyên dấu trang trừ khi có thay đổi rõ ràng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

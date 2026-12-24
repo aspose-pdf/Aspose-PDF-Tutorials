@@ -97,16 +97,22 @@ Vous avez appris à formater des chaînes HTML dans vos documents PDF avec Aspos
 - Intégrez cette fonctionnalité dans vos applications existantes et testez son potentiel.
 **Appel à l'action :** Mettez en œuvre ces étapes dès aujourd’hui pour voir comment Aspose.PDF peut améliorer vos capacités de gestion PDF !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque robuste permettant aux développeurs de créer, modifier et convertir des fichiers PDF dans des applications .NET.
-2. **Comment installer Aspose.PDF dans mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet ou les commandes CLI .NET fournies ci-dessus pour l’ajouter à votre solution.
-3. **Puis-je utiliser des polices personnalisées avec HtmlFragment ?**
-   - Oui, à condition qu'ils soient accessibles sur votre système et correctement référencés à l'aide de `FontRepository.FindFont()`.
-4. **Quelles sont les erreurs courantes lors du formatage HTML dans les PDF ?**
-   - Les balises HTML ou propriétés CSS non prises en charge peuvent ne pas s'afficher correctement. Consultez la documentation d'Aspose.PDF pour connaître les fonctionnalités prises en charge.
-5. **L'utilisation d'Aspose.PDF est-elle payante ?**
-   - Un essai gratuit est disponible, mais une licence est requise pour une utilisation en production. Envisagez d'acquérir une licence temporaire ou complète auprès de [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque robuste permettant aux développeurs de créer, modifier et convertir des fichiers PDF dans des applications .NET.
+
+**Comment installer Aspose.PDF dans mon projet ?**  
+Utilisez le gestionnaire de packages NuGet ou les commandes CLI .NET fournies ci-dessus pour l’ajouter à votre solution.
+
+**Puis-je utiliser des polices personnalisées avec HtmlFragment ?**  
+Oui, à condition qu'ils soient accessibles sur votre système et correctement référencés à l'aide de `FontRepository.FindFont()`.
+
+**Quelles sont les erreurs courantes lors du formatage HTML dans les PDF ?**  
+Les balises HTML ou propriétés CSS non prises en charge peuvent ne pas s'afficher correctement. Consultez la documentation d'Aspose.PDF pour connaître les fonctionnalités prises en charge.
+
+**L'utilisation d'Aspose.PDF est-elle payante ?**  
+Un essai gratuit est disponible, mais une licence est requise pour une utilisation en production. Envisagez d'acquérir une licence temporaire ou complète auprès de [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
+
 ## Ressources
 - **Documentation:** [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Télécharger:** [Dernières sorties](https://releases.aspose.com/pdf/net/)

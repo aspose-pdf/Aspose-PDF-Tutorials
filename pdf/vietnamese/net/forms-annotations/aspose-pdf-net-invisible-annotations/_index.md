@@ -146,20 +146,20 @@ Hãy thử áp dụng những khái niệm này vào dự án của bạn để 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chú thích vô hình là gì?**
-   - Chú thích vô hình cho phép bạn nhúng thông tin vào PDF mà không hiển thị khi xem tài liệu nhưng có thể được sử dụng theo chương trình hoặc trong các thao tác cụ thể như in.
+**Chú thích vô hình là gì?**  
+Chú thích vô hình cho phép bạn nhúng thông tin vào PDF mà không hiển thị khi xem tài liệu nhưng có thể được sử dụng theo chương trình hoặc trong các thao tác cụ thể như in.
 
-2. **Tôi có thể thay đổi kích thước phông chữ của chú thích vô hình không?**
-   - Vâng, điều chỉnh nó thông qua `DefaultAppearance` tham số khi tạo đối tượng chú thích.
+**Tôi có thể thay đổi kích thước phông chữ của chú thích vô hình không?**  
+Vâng, điều chỉnh nó thông qua `DefaultAppearance` tham số khi tạo đối tượng chú thích.
 
-3. **Làm thế nào để đảm bảo chú thích của tôi chỉ được in chứ không được xem trên màn hình?**
-   - Sử dụng `AnnotationFlags.NoView | AnnotationFlags.Print` kết hợp trong cài đặt cờ chú thích của bạn.
+**Làm thế nào để đảm bảo chú thích của tôi chỉ được in chứ không được xem trên màn hình?**  
+Sử dụng `AnnotationFlags.NoView | AnnotationFlags.Print` kết hợp trong cài đặt cờ chú thích của bạn.
 
-4. **Aspose.PDF có miễn phí sử dụng cho các dự án thương mại không?**
-   - Có bản dùng thử miễn phí, nhưng cần phải mua giấy phép để sử dụng thương mại đầy đủ mà không có giới hạn.
+**Aspose.PDF có miễn phí sử dụng cho các dự án thương mại không?**  
+Có bản dùng thử miễn phí, nhưng cần phải mua giấy phép để sử dụng thương mại đầy đủ mà không có giới hạn.
 
-5. **Tôi phải làm gì nếu chú thích của tôi không được lưu đúng cách?**
-   - Đảm bảo bạn đang sử dụng phiên bản Aspose.PDF mới nhất và kiểm tra xem đường dẫn tài liệu đã được thiết lập chính xác chưa trước khi lưu.
+**Tôi phải làm gì nếu chú thích của tôi không được lưu đúng cách?**  
+Đảm bảo bạn đang sử dụng phiên bản Aspose.PDF mới nhất và kiểm tra xem đường dẫn tài liệu đã được thiết lập chính xác chưa trước khi lưu.
 
 ## Tài nguyên
 

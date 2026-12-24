@@ -130,16 +130,20 @@ Jelajahi lebih jauh kemampuan Aspose.PDF dengan bereksperimen dengan fitur-fitur
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**
-   - Instal paket melalui NuGet dan inisialisasi dalam proyek Anda seperti yang ditunjukkan di atas.
-2. **Bisakah Aspose.PDF menangani berkas PDF besar secara efisien?**
-   - Ya, dengan manajemen memori dan teknik pemrosesan batch yang tepat, ia dapat mengelola dokumen besar secara efektif.
-3. **Apakah ada dukungan untuk mengekstrak tanda air gambar secara khusus?**
-   - Ya, Anda dapat mengidentifikasi artefak gambar berdasarkan subtipenya selama proses ekstraksi.
-4. **Apa saja masalah umum saat menyiapkan Aspose.PDF?**
-   - Masalah umum meliputi jalur file yang salah dan pengaturan lisensi yang hilang; pastikan lingkungan Anda dikonfigurasi dengan benar.
-5. **Bisakah saya mengekstrak tanda air dari beberapa PDF sekaligus?**
-   - Tentu saja, gunakan metode pemrosesan batch yang disediakan oleh Aspose.PDF untuk menangani beberapa file secara bersamaan.
+**Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**  
+Instal paket melalui NuGet dan inisialisasi dalam proyek Anda seperti yang ditunjukkan di atas.
+
+**Bisakah Aspose.PDF menangani berkas PDF besar secara efisien?**  
+Ya, dengan manajemen memori dan teknik pemrosesan batch yang tepat, ia dapat mengelola dokumen besar secara efektif.
+
+**Apakah ada dukungan untuk mengekstrak tanda air gambar secara khusus?**  
+Ya, Anda dapat mengidentifikasi artefak gambar berdasarkan subtipenya selama proses ekstraksi.
+
+**Apa saja masalah umum saat menyiapkan Aspose.PDF?**  
+Masalah umum meliputi jalur file yang salah dan pengaturan lisensi yang hilang; pastikan lingkungan Anda dikonfigurasi dengan benar.
+
+**Bisakah saya mengekstrak tanda air dari beberapa PDF sekaligus?**  
+Tentu saja, gunakan metode pemrosesan batch yang disediakan oleh Aspose.PDF untuk menangani beberapa file secara bersamaan.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

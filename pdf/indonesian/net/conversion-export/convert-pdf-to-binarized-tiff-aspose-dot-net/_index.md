@@ -175,20 +175,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengonversi PDF menja
 
 ## Bagian FAQ
 
-1. **Apa itu algoritma Bradley?**
-   - Algoritma Bradley adalah metode ambang batas yang digunakan dalam pemrosesan gambar untuk mengubah gambar skala abu-abu menjadi bentuk biner, meningkatkan kontras dengan mengubah piksel menjadi hitam atau putih berdasarkan ambang batas yang dihitung.
+**Apa itu algoritma Bradley?**  
+Algoritma Bradley adalah metode ambang batas yang digunakan dalam pemrosesan gambar untuk mengubah gambar skala abu-abu menjadi bentuk biner, meningkatkan kontras dengan mengubah piksel menjadi hitam atau putih berdasarkan ambang batas yang dihitung.
 
-2. **Bisakah saya memproses beberapa halaman PDF sekaligus?**
-   - Ya, Anda dapat menyesuaikan `TiffDevice.Process` metode untuk menangani beberapa halaman dengan menentukan rentang halaman atau mengulangi semua halaman dokumen.
+**Bisakah saya memproses beberapa halaman PDF sekaligus?**  
+Ya, Anda dapat menyesuaikan `TiffDevice.Process` metode untuk menangani beberapa halaman dengan menentukan rentang halaman atau mengulangi semua halaman dokumen.
 
-3. **Apa sajakah jenis kompresi alternatif untuk gambar TIFF?**
-   - Selain LZW, pilihan populer lainnya termasuk JPEG dan ZIP, masing-masing menawarkan keseimbangan berbeda antara ukuran file dan kualitas gambar.
+**Apa sajakah jenis kompresi alternatif untuk gambar TIFF?**  
+Selain LZW, pilihan populer lainnya termasuk JPEG dan ZIP, masing-masing menawarkan keseimbangan berbeda antara ukuran file dan kualitas gambar.
 
-4. **Bagaimana saya dapat memecahkan masalah dengan instalasi Aspose.PDF?**
-   - Pastikan lingkungan .NET Anda telah diatur dengan benar dan Anda telah menginstal Aspose.PDF versi terbaru. Periksa apakah ada masalah kompatibilitas atau dependensi yang hilang.
+**Bagaimana saya dapat memecahkan masalah dengan instalasi Aspose.PDF?**  
+Pastikan lingkungan .NET Anda telah diatur dengan benar dan Anda telah menginstal Aspose.PDF versi terbaru. Periksa apakah ada masalah kompatibilitas atau dependensi yang hilang.
 
-5. **Apa sajakah kasus penggunaan umum untuk gambar biner?**
-   - Gambar biner digunakan dalam OCR, analisis gambar, praproses pembelajaran mesin, dan pengarsipan digital karena kesederhanaannya dan ukuran data yang berkurang.
+**Apa sajakah kasus penggunaan umum untuk gambar biner?**  
+Gambar biner digunakan dalam OCR, analisis gambar, praproses pembelajaran mesin, dan pengarsipan digital karena kesederhanaannya dan ukuran data yang berkurang.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

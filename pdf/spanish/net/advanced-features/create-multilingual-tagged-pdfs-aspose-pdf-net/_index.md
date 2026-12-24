@@ -181,20 +181,21 @@ Crear archivos PDF etiquetados multilingües con Aspose.PDF para .NET garantiza 
 Para mejorar aún más sus habilidades, explore otras funciones como firmas digitales o cifrado para mejorar la seguridad y la funcionalidad.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo obtener una prueba gratuita de Aspose.PDF para .NET?**
-   Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/pdf/net/) para descargar su licencia temporal.
 
-2. **¿Puedo crear archivos PDF etiquetados con idiomas distintos a los mostrados?**
-   Sí, puede especificar cualquier idioma utilizando la etiqueta de idioma BCP 47 adecuada.
+**¿Cómo puedo obtener una prueba gratuita de Aspose.PDF para .NET?**  
+Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/pdf/net/) para descargar su licencia temporal.
 
-3. **¿Cuáles son algunos problemas comunes al trabajar con archivos PDF multilingües?**
-   Asegúrese de que todos los elementos de texto tengan un atributo de idioma específico para evitar malas interpretaciones por parte de los lectores de pantalla.
+**¿Puedo crear archivos PDF etiquetados con idiomas distintos a los mostrados?**  
+Sí, puede especificar cualquier idioma utilizando la etiqueta de idioma BCP 47 adecuada.
 
-4. **¿Hay alguna forma de automatizar el etiquetado en documentos grandes?**
-   Considere utilizar las funciones de automatización de Aspose.PDF o integrar scripts personalizados para procesar documentos por lotes.
+**¿Cuáles son algunos problemas comunes al trabajar con archivos PDF multilingües?**  
+Asegúrese de que todos los elementos de texto tengan un atributo de idioma específico para evitar malas interpretaciones por parte de los lectores de pantalla.
 
-5. **¿Puedo utilizar esta biblioteca también para tareas de conversión de PDF?**
-   ¡Por supuesto! Aspose.PDF admite la conversión entre varios formatos de archivo, lo que mejora su utilidad en diferentes proyectos.
+**¿Hay alguna forma de automatizar el etiquetado en documentos grandes?**  
+Considere utilizar las funciones de automatización de Aspose.PDF o integrar scripts personalizados para procesar documentos por lotes.
+
+**¿Puedo utilizar esta biblioteca también para tareas de conversión de PDF?**  
+¡Por supuesto! Aspose.PDF admite la conversión entre varios formatos de archivo, lo que mejora su utilidad en diferentes proyectos.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

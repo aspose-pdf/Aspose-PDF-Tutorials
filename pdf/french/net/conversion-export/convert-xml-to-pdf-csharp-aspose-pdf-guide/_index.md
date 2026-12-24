@@ -149,20 +149,20 @@ Prêt à l'utiliser ? Essayez-le dans votre prochain projet et simplifiez votre
 
 ## Section FAQ
 
-1. **Quels formats de fichiers Aspose.PDF prend-il en charge pour la conversion en plus du XML ?**
-   - Aspose.PDF prend en charge divers formats, notamment HTML, XPS et les types d'images.
+**Quels formats de fichiers Aspose.PDF prend-il en charge pour la conversion en plus du XML ?**  
+Aspose.PDF prend en charge divers formats, notamment HTML, XPS et les types d'images.
 
-2. **Puis-je personnaliser la mise en page PDF lors de la conversion à partir de XML ?**
-   - Oui, définissez des styles et des structures dans votre XML pour influencer l'apparence finale du PDF.
+**Puis-je personnaliser la mise en page PDF lors de la conversion à partir de XML ?**  
+Oui, définissez des styles et des structures dans votre XML pour influencer l'apparence finale du PDF.
 
-3. **Est-il possible d'ajouter des signatures numériques aux PDF générés ?**
-   - Absolument ! Aspose.PDF propose des options permettant d'ajouter des signatures numériques pour garantir l'intégrité des documents.
+**Est-il possible d'ajouter des signatures numériques aux PDF générés ?**  
+Absolument ! Aspose.PDF propose des options permettant d'ajouter des signatures numériques pour garantir l'intégrité des documents.
 
-4. **Comment gérer efficacement les fichiers XML volumineux avec Aspose.PDF ?**
-   - Traitez les fichiers volumineux par morceaux ou utilisez des techniques de traitement parallèle.
+**Comment gérer efficacement les fichiers XML volumineux avec Aspose.PDF ?**  
+Traitez les fichiers volumineux par morceaux ou utilisez des techniques de traitement parallèle.
 
-5. **Où puis-je trouver plus de ressources et de soutien si nécessaire ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides détaillés, ou rejoignez leur [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour l'aide communautaire.
+**Où puis-je trouver plus de ressources et de soutien si nécessaire ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides détaillés, ou rejoignez leur [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour l'aide communautaire.
 
 ## Ressources
 - **Documentation**: Explorez les guides sur [Référence Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

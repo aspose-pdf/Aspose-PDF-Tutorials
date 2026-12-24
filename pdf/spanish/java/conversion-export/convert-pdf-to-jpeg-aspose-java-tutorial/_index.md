@@ -159,20 +159,21 @@ Siguiendo esta guía ahora dispones de un método sólido y listo para producci�
 **Próximos pasos:** Explora funcionalidades adicionales de Aspose.PDF como combinar PDFs, agregar marcas de agua o extraer texto.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué hago si encuentro un error 'archivo no encontrado'?**  
-   Asegúrate de que las variables `dataDir` y `outputDir` apunten a las ubicaciones correctas relativas a la raíz de tu proyecto.
 
-2. **¿Puedo convertir solo páginas específicas?**  
-   Sí, modifica el bucle de conversión para comprobar el índice de página y omitir las que no necesites.
+**¿Qué hago si encuentro un error 'archivo no encontrado'?**  
+Asegúrate de que las variables `dataDir` y `outputDir` apunten a las ubicaciones correctas relativas a la raíz de tu proyecto.
 
-3. **¿Aspose.PDF Java es gratuito?**  
-   Ofrece una **prueba gratuita** con conversión limitada de páginas; una licencia completa elimina todas las restricciones.
+**¿Puedo convertir solo páginas específicas?**  
+Sí, modifica el bucle de conversión para comprobar el índice de página y omitir las que no necesites.
 
-4. **¿Cómo optimizo el rendimiento para archivos grandes?**  
-   Procesa los documentos en lotes, aumenta el tamaño del heap y considera la conversión asíncrona como se describió anteriormente.
+**¿Aspose.PDF Java es gratuito?**  
+Ofrece una **prueba gratuita** con conversión limitada de páginas; una licencia completa elimina todas las restricciones.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.PDF?**  
-   Visita la documentación oficial y los foros de la comunidad enlazados en la sección de Recursos.
+**¿Cómo optimizo el rendimiento para archivos grandes?**  
+Procesa los documentos en lotes, aumenta el tamaño del heap y considera la conversión asíncrona como se describió anteriormente.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.PDF?**  
+Visita la documentación oficial y los foros de la comunidad enlazados en la sección de Recursos.
 
 ## Recursos
 - **Documentación:** [Aspose.PDF Java Reference](https://reference.aspose.com/pdf/java/)

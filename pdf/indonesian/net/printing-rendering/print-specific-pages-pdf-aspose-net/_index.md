@@ -152,16 +152,21 @@ Anda kini telah mempelajari cara menggunakan Aspose.PDF untuk .NET guna mencetak
 Jelajahi fitur Aspose.PDF lainnya, seperti mengedit atau menggabungkan dokumen, untuk lebih menyempurnakan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya mencetak beberapa halaman sekaligus?**
-   Ya, konfigurasikan beberapa set `PageSettings` Dan `PrinterSettings`.
-2. **Bagaimana jika printer saya tidak tercantum?**
-   Periksa daftar printer yang tersedia di sistem Anda dan perbarui `PrinterName` demikian.
-3. **Bagaimana cara menangani berkas PDF besar secara efisien?**
-   Pertimbangkan untuk membaginya menjadi dokumen yang lebih kecil atau menggunakan metode hemat memori Aspose.PDF.
-4. **Apakah ada biaya untuk menggunakan Aspose.PDF?**
-   Meskipun uji coba gratis tersedia, pembelian lisensi diperlukan untuk penggunaan jangka panjang.
-5. **Bisakah saya menyesuaikan tata letak cetak lebih lanjut?**
-   Ya, jelajahi pengaturan tambahan di `PageSettings` untuk margin, orientasi, dan banyak lagi.
+
+**Bisakah saya mencetak beberapa halaman sekaligus?**  
+Ya, konfigurasikan beberapa set `PageSettings` Dan `PrinterSettings`.
+
+**Bagaimana jika printer saya tidak tercantum?**  
+Periksa daftar printer yang tersedia di sistem Anda dan perbarui `PrinterName` demikian.
+
+**Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Pertimbangkan untuk membaginya menjadi dokumen yang lebih kecil atau menggunakan metode hemat memori Aspose.PDF.
+
+**Apakah ada biaya untuk menggunakan Aspose.PDF?**  
+Meskipun uji coba gratis tersedia, pembelian lisensi diperlukan untuk penggunaan jangka panjang.
+
+**Bisakah saya menyesuaikan tata letak cetak lebih lanjut?**  
+Ya, jelajahi pengaturan tambahan di `PageSettings` untuk margin, orientasi, dan banyak lagi.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose Dokumen PDF .NET](https://reference.aspose.com/pdf/net/)

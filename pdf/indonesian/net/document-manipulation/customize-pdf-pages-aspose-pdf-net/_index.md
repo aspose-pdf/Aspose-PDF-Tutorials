@@ -165,20 +165,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda gun
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-   - Gunakan metode instalasi yang disediakan di atas melalui .NET CLI, Package Manager, atau NuGet UI.
+**Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Gunakan metode instalasi yang disediakan di atas melalui .NET CLI, Package Manager, atau NuGet UI.
 
-2. **Bisakah saya mengedit beberapa halaman sekaligus?**
-   - Ya, tentukan serangkaian nomor halaman di `pEditor.ProcessPages`.
+**Bisakah saya mengedit beberapa halaman sekaligus?**  
+Ya, tentukan serangkaian nomor halaman di `pEditor.ProcessPages`.
 
-3. **Berapa tingkat zoom default saat mengedit PDF?**
-   - Faktor zoom default adalah 100%, tetapi Anda dapat menyesuaikannya menggunakan `pEditor.Zoom`.
+**Berapa tingkat zoom default saat mengedit PDF?**  
+Faktor zoom default adalah 100%, tetapi Anda dapat menyesuaikannya menggunakan `pEditor.Zoom`.
 
-4. **Bagaimana cara memutar halaman ke sudut yang berbeda?**
-   - Menggunakan `pEditor.Rotation` dan mengatur derajat (misalnya, 90, 180).
+**Bagaimana cara memutar halaman ke sudut yang berbeda?**  
+Menggunakan `pEditor.Rotation` dan mengatur derajat (misalnya, 90, 180).
 
-5. **Jenis transisi apa yang tersedia di Aspose.PDF?**
-   - Berbagai efek transisi dapat diterapkan; lihat dokumentasi untuk detailnya.
+**Jenis transisi apa yang tersedia di Aspose.PDF?**  
+Berbagai efek transisi dapat diterapkan; lihat dokumentasi untuk detailnya.
 
 ## Sumber daya
 

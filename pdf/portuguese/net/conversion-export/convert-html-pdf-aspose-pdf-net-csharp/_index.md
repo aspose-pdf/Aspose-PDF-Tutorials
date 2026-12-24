@@ -141,13 +141,18 @@ Parabéns! Agora você domina a criação de solicitações HTTP autenticadas e 
 - Integre esta solução a projetos ou fluxos de trabalho maiores.
 **Chamada para ação:** Experimente implementar esta solução no seu próximo projeto. Compartilhe suas experiências e quaisquer personalizações que você fizer!
 ## Seção de perguntas frequentes
-1. **O que é Aspose.PDF para .NET?**
-   - Aspose.PDF para .NET é uma biblioteca poderosa para criar, manipular e converter documentos PDF programaticamente.
-2. **Posso converter páginas HTML com JavaScript em PDFs usando este método?**
-   - Sim, mas certifique-se de que todos os scripts sejam executados antes da conversão para capturar o estado final renderizado do seu conteúdo HTML.
-3. **Como lidar com grandes respostas HTTP de forma eficiente?**
-   - Transmita dados incrementalmente e processe-os em pedaços em vez de carregar tudo na memória de uma só vez.
-4. **E se meus arquivos PDF precisarem de formatação ou estilo específico?**
-   - Personalize usando a extensa API do Aspose.PDF para ajustar estilos, fontes, layouts, etc.
-5. **Posso usar esse método com outras linguagens de programação?**
-   - Sim, o Aspose.PDF está disponível para Java, C++ e outras plataformas. Os conceitos são semelhantes em todas as plataformas.
+
+**O que é Aspose.PDF para .NET?**  
+Aspose.PDF para .NET é uma biblioteca poderosa para criar, manipular e converter documentos PDF programaticamente.
+
+**Posso converter páginas HTML com JavaScript em PDFs usando este método?**  
+Sim, mas certifique-se de que todos os scripts sejam executados antes da conversão para capturar o estado final renderizado do seu conteúdo HTML.
+
+**Como lidar com grandes respostas HTTP de forma eficiente?**  
+Transmita dados incrementalmente e processe-os em pedaços em vez de carregar tudo na memória de uma só vez.
+
+**E se meus arquivos PDF precisarem de formatação ou estilo específico?**  
+Personalize usando a extensa API do Aspose.PDF para ajustar estilos, fontes, layouts, etc.
+
+**Posso usar esse método com outras linguagens de programação?**  
+Sim, o Aspose.PDF está disponível para Java, C++ e outras plataformas. Os conceitos são semelhantes em todas as plataformas.

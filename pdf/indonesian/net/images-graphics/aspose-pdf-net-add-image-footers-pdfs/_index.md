@@ -139,20 +139,20 @@ Siap untuk mulai menyempurnakan PDF Anda? Cobalah hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   Aspose.PDF untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF secara terprogram dalam C#.
+**Apa itu Aspose.PDF untuk .NET?**  
+Aspose.PDF untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi dokumen PDF secara terprogram dalam C#.
 
-2. **Bisakah saya menggunakan solusi ini dengan format gambar lain?**
-   Ya, Aspose.PDF mendukung berbagai format gambar termasuk JPEG, PNG, BMP, dan GIF.
+**Bisakah saya menggunakan solusi ini dengan format gambar lain?**  
+Ya, Aspose.PDF mendukung berbagai format gambar termasuk JPEG, PNG, BMP, dan GIF.
 
-3. **Bagaimana cara menangani berkas PDF berukuran besar?**
-   Memproses dokumen dalam potongan-potongan atau memanfaatkan metode yang hemat memori untuk mengelola berkas besar tanpa membebani sumber daya sistem.
+**Bagaimana cara menangani berkas PDF berukuran besar?**  
+Memproses dokumen dalam potongan-potongan atau memanfaatkan metode yang hemat memori untuk mengelola berkas besar tanpa membebani sumber daya sistem.
 
-4. **Apakah mungkin untuk menambahkan footer hanya pada halaman tertentu?**
-   Ya, Anda dapat menentukan nomor halaman tertentu saat menambahkan footer menggunakan parameter tambahan.
+**Apakah mungkin untuk menambahkan footer hanya pada halaman tertentu?**  
+Ya, Anda dapat menentukan nomor halaman tertentu saat menambahkan footer menggunakan parameter tambahan.
 
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF untuk .NET?**
-   Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF untuk .NET?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 

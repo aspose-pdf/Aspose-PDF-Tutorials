@@ -147,16 +147,21 @@ Door deze tutorial te volgen, hebt u geleerd hoe u effectief duplex-afdrukeigens
 Voor meer gedetailleerde voorbeelden en geavanceerde functionaliteiten, bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/).
 
 ## FAQ-sectie (H2)
-1. **Hoe verwerk ik grote documenten met Aspose.PDF?**
-   - Verdeel de verwerking in kleinere taken om het geheugengebruik effectief te beheren.
-2. **Kan ik duplex-eigenschappen instellen zonder een nieuw document te maken?**
-   - Ja, gebruik `PdfContentEditor` om de afdrukinstellingen van bestaande PDF's te wijzigen.
-3. **Wat zijn de beperkingen bij het gebruik van Aspose.PDF voor .NET?**
-   - Hoewel het een krachtig programma is, heb je voor alle functies die buiten de proefperiode vallen een licentie nodig.
-4. **Hoe los ik problemen met duplexinstellingen op?**
-   - Zorg ervoor dat de eigenschappen van uw document correct zijn uitgelijnd en controleer of er geen conflicterende voorkeuren van de kijker zijn.
-5. **Waar kan ik meer voorbeelden van Aspose.PDF-implementaties vinden?**
-   - Ontdek de [officiële voorbeelden](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) op GitHub of raadpleeg de [documentatie](https://reference.aspose.com/pdf/net/).
+
+**Hoe verwerk ik grote documenten met Aspose.PDF?**  
+Verdeel de verwerking in kleinere taken om het geheugengebruik effectief te beheren.
+
+**Kan ik duplex-eigenschappen instellen zonder een nieuw document te maken?**  
+Ja, gebruik `PdfContentEditor` om de afdrukinstellingen van bestaande PDF's te wijzigen.
+
+**Wat zijn de beperkingen bij het gebruik van Aspose.PDF voor .NET?**  
+Hoewel het een krachtig programma is, heb je voor alle functies die buiten de proefperiode vallen een licentie nodig.
+
+**Hoe los ik problemen met duplexinstellingen op?**  
+Zorg ervoor dat de eigenschappen van uw document correct zijn uitgelijnd en controleer of er geen conflicterende voorkeuren van de kijker zijn.
+
+**Waar kan ik meer voorbeelden van Aspose.PDF-implementaties vinden?**  
+Ontdek de [officiële voorbeelden](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) op GitHub of raadpleeg de [documentatie](https://reference.aspose.com/pdf/net/).
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF voor .NET-referentie](https://reference.aspose.com/pdf/net/)

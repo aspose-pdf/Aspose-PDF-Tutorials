@@ -178,20 +178,20 @@ Megtanultad, hogyan hozhatsz létre átlátszó elemekkel rendelkező PDF-eket a
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.PDF fájlt Java-ban licenc vásárlása nélkül?**
-   - Igen, kipróbálhatja az ingyenes próbaverziót korlátozott funkciókkal.
+**Használhatom az Aspose.PDF fájlt Java-ban licenc vásárlása nélkül?**  
+Igen, kipróbálhatja az ingyenes próbaverziót korlátozott funkciókkal.
 
-2. **Hogyan kezelhetek nagy PDF fájlokat Java-ban az Aspose.PDF segítségével?**
-   - Optimalizálja az erőforrás-felhasználást és hatékonyan kezelje a memóriát a nagyobb dokumentumok kezeléséhez.
+**Hogyan kezelhetek nagy PDF fájlokat Java-ban az Aspose.PDF segítségével?**  
+Optimalizálja az erőforrás-felhasználást és hatékonyan kezelje a memóriát a nagyobb dokumentumok kezeléséhez.
 
-3. **Milyen gyakori problémák merülhetnek fel az Aspose.PDF beállításakor?**
-   - Győződjön meg arról, hogy minden függőség megfelelően hozzáadva van, és a környezet megfelelően van konfigurálva.
+**Milyen gyakori problémák merülhetnek fel az Aspose.PDF beállításakor?**  
+Győződjön meg arról, hogy minden függőség megfelelően hozzáadva van, és a környezet megfelelően van konfigurálva.
 
-4. **Hozzáadhatok átlátszóságot a képekhez is?**
-   - Bár ez az oktatóanyag az alakzatokra és a szövegre összpontosít, hasonló koncepciókat alkalmazhatsz képekre is a következő segítségével: `ImageStamp`.
+**Hozzáadhatok átlátszóságot a képekhez is?**  
+Bár ez az oktatóanyag az alakzatokra és a szövegre összpontosít, hasonló koncepciókat alkalmazhatsz képekre is a következő segítségével: `ImageStamp`.
 
-5. **Hol találok további példákat az Aspose.PDF Java-ban való használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és példákért.
+**Hol találok további példákat az Aspose.PDF Java-ban való használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/java/).

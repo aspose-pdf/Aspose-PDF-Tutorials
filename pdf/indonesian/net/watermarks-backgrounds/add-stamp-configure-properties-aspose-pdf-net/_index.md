@@ -157,16 +157,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan prangko dan mengonfi
 Langkah selanjutnya dapat mencakup penjelajahan kemampuan manipulasi dokumen lainnya seperti menggabungkan, membagi, atau mengamankan PDF.
 
 ## Bagian FAQ
-1. **Apa cara terbaik untuk menangani file PDF besar dengan Aspose.PDF?**
-   - Manfaatkan praktik manajemen memori yang efisien dan proses dokumen secara berkelompok jika memungkinkan.
-2. **Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**
-   - Ya, setelah memperoleh lisensi yang tepat dari Aspose.
-3. **Bagaimana cara memutar prangko ke sudut yang berbeda?**
-   - Gunakan `Rotation` enum dengan opsi seperti `on90`Bahasa Indonesia: `on180`, atau `on270`.
-4. **Apakah mungkin untuk menambahkan prangko di beberapa halaman?**
-   - Tentu saja, buat dan konfigurasikan tambahan `PdfPageStamp` objek untuk setiap halaman.
-5. **Bagaimana jika saya menemukan kesalahan selama instalasi?**
-   - Pastikan lingkungan pengembangan Anda kompatibel dengan Aspose.PDF dan periksa manajer paket NuGet untuk persyaratan versi tertentu.
+
+**Apa cara terbaik untuk menangani file PDF besar dengan Aspose.PDF?**  
+Manfaatkan praktik manajemen memori yang efisien dan proses dokumen secara berkelompok jika memungkinkan.
+
+**Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**  
+Ya, setelah memperoleh lisensi yang tepat dari Aspose.
+
+**Bagaimana cara memutar prangko ke sudut yang berbeda?**  
+Gunakan `Rotation` enum dengan opsi seperti `on90`Bahasa Indonesia: `on180`, atau `on270`.
+
+**Apakah mungkin untuk menambahkan prangko di beberapa halaman?**  
+Tentu saja, buat dan konfigurasikan tambahan `PdfPageStamp` objek untuk setiap halaman.
+
+**Bagaimana jika saya menemukan kesalahan selama instalasi?**  
+Pastikan lingkungan pengembangan Anda kompatibel dengan Aspose.PDF dan periksa manajer paket NuGet untuk persyaratan versi tertentu.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/).

@@ -128,16 +128,21 @@ Khám phá các tính năng bổ sung của Aspose.PDF bằng cách tìm hiểu 
 **Kêu gọi hành động**:Hãy thử triển khai các giải pháp này vào dự án của bạn và xem chúng hợp lý hóa quy trình xử lý PDF của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để kiểm tra khả năng của nó.
-2. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng các biện pháp quản lý bộ nhớ và tối ưu hóa logic mã.
-3. **Có hỗ trợ sửa đổi nội dung thực tế của tệp PDF không?**
-   - Mặc dù hướng dẫn này tập trung vào số trang, Aspose.PDF vẫn hỗ trợ các tính năng thao tác nội dung mở rộng.
-4. **Nếu đường dẫn tài liệu của tôi không chính xác thì sao?**
-   - Xác minh cấu trúc thư mục và đảm bảo đường dẫn được thiết lập chính xác trong mã của bạn.
-5. **Làm thế nào để tôi có thể mua được giấy phép sử dụng Aspose.PDF?**
-   - Truy cập trang web mua hàng chính thức để lấy giấy phép đầy đủ hoặc yêu cầu giấy phép tạm thời.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để kiểm tra khả năng của nó.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý bộ nhớ và tối ưu hóa logic mã.
+
+**Có hỗ trợ sửa đổi nội dung thực tế của tệp PDF không?**  
+Mặc dù hướng dẫn này tập trung vào số trang, Aspose.PDF vẫn hỗ trợ các tính năng thao tác nội dung mở rộng.
+
+**Nếu đường dẫn tài liệu của tôi không chính xác thì sao?**  
+Xác minh cấu trúc thư mục và đảm bảo đường dẫn được thiết lập chính xác trong mã của bạn.
+
+**Làm thế nào để tôi có thể mua được giấy phép sử dụng Aspose.PDF?**  
+Truy cập trang web mua hàng chính thức để lấy giấy phép đầy đủ hoặc yêu cầu giấy phép tạm thời.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

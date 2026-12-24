@@ -152,20 +152,20 @@ Explore las funciones adicionales que ofrece Aspose.PDF, como añadir diferentes
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una potente biblioteca para crear y manipular archivos PDF en aplicaciones .NET.
-   
-2. **¿Cómo manejo las licencias con Aspose.PDF?**
-   - Comience con una prueba gratuita o solicite una licencia temporal para probar las funciones completas antes de comprar.
+**¿Qué es Aspose.PDF para .NET?**  
+Una potente biblioteca para crear y manipular archivos PDF en aplicaciones .NET.
 
-3. **¿Puedo agregar otros tipos de anotaciones además de texto libre?**
-   - Sí, Aspose.PDF admite varios tipos de anotaciones, como sellos, resaltados y subrayados.
+**¿Cómo manejo las licencias con Aspose.PDF?**  
+Comience con una prueba gratuita o solicite una licencia temporal para probar las funciones completas antes de comprar.
 
-4. **¿Existe soporte para archivos PDF de varias páginas?**
-   - ¡Por supuesto! Puedes anotar cualquier página de un documento de varias páginas con los mismos métodos.
+**¿Puedo agregar otros tipos de anotaciones además de texto libre?**  
+Sí, Aspose.PDF admite varios tipos de anotaciones, como sellos, resaltados y subrayados.
 
-5. **¿Cuáles son algunos problemas comunes al agregar anotaciones?**
-   - Asegúrese de que las rutas estén especificadas correctamente y verifique que el PDF de entrada no sea de solo lectura o esté dañado.
+**¿Existe soporte para archivos PDF de varias páginas?**  
+¡Por supuesto! Puedes anotar cualquier página de un documento de varias páginas con los mismos métodos.
+
+**¿Cuáles son algunos problemas comunes al agregar anotaciones?**  
+Asegúrese de que las rutas estén especificadas correctamente y verifique que el PDF de entrada no sea de solo lectura o esté dañado.
 
 ## Recursos
 

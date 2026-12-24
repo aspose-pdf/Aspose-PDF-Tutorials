@@ -129,20 +129,21 @@ Dalam tutorial ini, kami mengeksplorasi cara menambahkan lampiran ke PDF menggun
 Langkah selanjutnya termasuk bereksperimen dengan manipulasi dokumen lain dan mengeksplorasi kemampuan lanjutan yang ditawarkan oleh Aspose.PDF.
 
 ## Bagian FAQ
-1. **Bagaimana cara menambahkan beberapa lampiran ke satu PDF?**
-   - Gunakan `AddDocumentAttachment` metode ini dilakukan secara berulang untuk setiap berkas yang ingin Anda lampirkan.
 
-2. **Bisakah saya melampirkan file dari URL secara langsung?**
-   - Pertama, unduh konten ke aliran atau file secara lokal sebelum melampirkannya.
+**Bagaimana cara menambahkan beberapa lampiran ke satu PDF?**  
+Gunakan `AddDocumentAttachment` metode ini dilakukan secara berulang untuk setiap berkas yang ingin Anda lampirkan.
 
-3. **Jenis file apa yang dapat dilampirkan ke PDF dengan Aspose.PDF?**
-   - Jenis file apa pun dapat dilampirkan asalkan didukung oleh sistem operasi dan lingkungan .NET Anda.
+**Bisakah saya melampirkan file dari URL secara langsung?**  
+Pertama, unduh konten ke aliran atau file secara lokal sebelum melampirkannya.
 
-4. **Apakah ada batasan ukuran untuk lampiran di Aspose.PDF?**
-   - Meskipun tidak ada batasan khusus, batasan praktis seperti ruang disk dan memori harus menjadi panduan dalam memilih ukuran lampiran yang Anda gunakan.
+**Jenis file apa yang dapat dilampirkan ke PDF dengan Aspose.PDF?**  
+Jenis file apa pun dapat dilampirkan asalkan didukung oleh sistem operasi dan lingkungan .NET Anda.
 
-5. **Bagaimana cara menghapus lampiran dari PDF menggunakan Aspose.PDF?**
-   - Gunakan `PdfContentEditor` kelas untuk membuka dokumen dan memanggil `RemoveAttachments()` untuk menghapus semua lampiran atau menentukan satu lampiran tertentu berdasarkan nama.
+**Apakah ada batasan ukuran untuk lampiran di Aspose.PDF?**  
+Meskipun tidak ada batasan khusus, batasan praktis seperti ruang disk dan memori harus menjadi panduan dalam memilih ukuran lampiran yang Anda gunakan.
+
+**Bagaimana cara menghapus lampiran dari PDF menggunakan Aspose.PDF?**  
+Gunakan `PdfContentEditor` kelas untuk membuka dokumen dan memanggil `RemoveAttachments()` untuk menghapus semua lampiran atau menentukan satu lampiran tertentu berdasarkan nama.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

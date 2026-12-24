@@ -159,20 +159,20 @@ Com o Aspose.PDF para .NET, preencher e encadernar formulários PDF é muito fá
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF para .NET no meu projeto do Visual Studio?**
-   - Use o Gerenciador de Pacotes NuGet ou ferramentas de linha de comando como `dotnet add package`.
+**Como instalo o Aspose.PDF para .NET no meu projeto do Visual Studio?**  
+Use o Gerenciador de Pacotes NuGet ou ferramentas de linha de comando como `dotnet add package`.
 
-2. **Qual é o processo para encadernar um formulário PDF usando Aspose.PDF?**
-   - Crie uma instância de Form e use o método BindPdf.
+**Qual é o processo para encadernar um formulário PDF usando Aspose.PDF?**  
+Crie uma instância de Form e use o método BindPdf.
 
-3. **Posso preencher vários campos de uma vez com o Aspose.PDF?**
-   - Sim, você pode chamar FillField repetidamente para cada campo que deseja atualizar.
+**Posso preencher vários campos de uma vez com o Aspose.PDF?**  
+Sim, você pode chamar FillField repetidamente para cada campo que deseja atualizar.
 
-4. **Há alguma limitação no tamanho do arquivo ao usar o Aspose.PDF?**
-   - Geralmente, ele lida com a maioria dos tamanhos de PDF de forma eficaz; no entanto, o desempenho pode variar dependendo dos recursos do sistema.
+**Há alguma limitação no tamanho do arquivo ao usar o Aspose.PDF?**  
+Geralmente, ele lida com a maioria dos tamanhos de PDF de forma eficaz; no entanto, o desempenho pode variar dependendo dos recursos do sistema.
 
-5. **O que devo fazer se um nome de campo não corresponder durante a vinculação?**
-   - Verifique novamente o nome exato e a diferenciação entre maiúsculas e minúsculas do campo no seu PDF.
+**O que devo fazer se um nome de campo não corresponder durante a vinculação?**  
+Verifique novamente o nome exato e a diferenciação entre maiúsculas e minúsculas do campo no seu PDF.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

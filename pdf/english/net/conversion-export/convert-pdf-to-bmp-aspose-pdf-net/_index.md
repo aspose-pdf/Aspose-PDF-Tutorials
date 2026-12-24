@@ -162,16 +162,20 @@ This tutorial walked you through converting PDF pages into BMP images using Aspo
 
 ## FAQ Section
 
-1. **Can I convert color PDFs to grayscale BMP images?**
-   - Yes, adjust the image settings within `BmpDevice` to set grayscale output.
-2. **Is there a limit on the number of pages I can convert at once?**
-   - No inherent limit exists; consider performance implications with large documents.
-3. **Can Aspose.PDF handle encrypted PDFs?**
-   - Yes, but unlock the document first using the appropriate password.
-4. **How do I handle multi-page PDFs in batch processing?**
-   - Use loops or iterate over a collection of files for batch conversions.
-5. **What are some common issues with BMP conversion and how can they be resolved?**
-   - Common issues include incorrect file paths, insufficient permissions, and incorrect resolution settings. Double-check configurations to resolve these errors.
+**Can I convert color PDFs to grayscale BMP images?**  
+Yes, adjust the image settings within `BmpDevice` to set grayscale output.
+
+**Is there a limit on the number of pages I can convert at once?**  
+No inherent limit exists; consider performance implications with large documents.
+
+**Can Aspose.PDF handle encrypted PDFs?**  
+Yes, but unlock the document first using the appropriate password.
+
+**How do I handle multi-page PDFs in batch processing?**  
+Use loops or iterate over a collection of files for batch conversions.
+
+**What are some common issues with BMP conversion and how can they be resolved?**  
+Common issues include incorrect file paths, insufficient permissions, and incorrect resolution settings. Double-check configurations to resolve these errors.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)

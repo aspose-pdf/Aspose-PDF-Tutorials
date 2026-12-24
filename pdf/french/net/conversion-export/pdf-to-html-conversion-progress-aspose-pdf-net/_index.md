@@ -165,20 +165,20 @@ En suivant ce guide, vous avez appris à convertir des documents PDF au format H
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Une bibliothèque puissante pour créer, modifier et convertir des documents PDF dans des applications .NET.
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Une bibliothèque puissante pour créer, modifier et convertir des documents PDF dans des applications .NET.
 
-2. **Puis-je convertir plusieurs PDF simultanément ?**
-   - Oui, en gérant des tâches asynchrones ou en traitant des fichiers par lots.
+**Puis-je convertir plusieurs PDF simultanément ?**  
+Oui, en gérant des tâches asynchrones ou en traitant des fichiers par lots.
 
-3. **Comment gérer les erreurs lors de la conversion ?**
-   - Implémentez des blocs try-catch autour de votre code pour gérer efficacement les exceptions.
+**Comment gérer les erreurs lors de la conversion ?**  
+Implémentez des blocs try-catch autour de votre code pour gérer efficacement les exceptions.
 
-4. **Une licence est-elle requise pour Aspose.PDF ?**
-   - Une licence temporaire ou complète est nécessaire pour les fonctionnalités étendues au-delà de la version d'essai.
+**Une licence est-elle requise pour Aspose.PDF ?**  
+Une licence temporaire ou complète est nécessaire pour les fonctionnalités étendues au-delà de la version d'essai.
 
-5. **Quels formats de fichiers peuvent être convertis en HTML à l'aide d'Aspose.PDF ?**
-   - Principalement PDF, mais il prend également en charge d'autres types de documents avec une configuration supplémentaire.
+**Quels formats de fichiers peuvent être convertis en HTML à l'aide d'Aspose.PDF ?**  
+Principalement PDF, mais il prend également en charge d'autres types de documents avec une configuration supplémentaire.
 
 ## Ressources
 

@@ -128,16 +128,20 @@ Tiếp theo, hãy khám phá thêm các tính năng của Aspose.PDF hoặc th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **SVG là gì?**
-   - Đồ họa vectơ có thể mở rộng (SVG) là hình ảnh vectơ dựa trên XML hỗ trợ tính tương tác và hoạt hình.
-2. **Tôi có thể chuyển đổi tệp PDF có nhiều trang thành một tệp SVG duy nhất không?**
-   - Aspose.PDF lưu từng trang dưới dạng SVG riêng lẻ, nhưng bạn có thể hợp nhất chúng bằng các công cụ hoặc tập lệnh bổ sung.
-3. **Có thể tùy chỉnh chất lượng đầu ra SVG không?**
-   - Có, điều chỉnh cài đặt trong `SvgSaveOptions` để có độ phân giải và các thông số khác ảnh hưởng đến chất lượng.
-4. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   - Sử dụng tính năng giải mã của Aspose.PDF trước khi chuyển đổi bằng cách cung cấp mật khẩu nếu cần.
-5. **Có thể sử dụng sản phẩm này trong các ứng dụng thương mại không?**
-   - Chắc chắn rồi. Đảm bảo bạn có giấy phép phù hợp từ Aspose khi triển khai trong môi trường sản xuất.
+**SVG là gì?**  
+Đồ họa vectơ có thể mở rộng (SVG) là hình ảnh vectơ dựa trên XML hỗ trợ tính tương tác và hoạt hình.
+
+**Tôi có thể chuyển đổi tệp PDF có nhiều trang thành một tệp SVG duy nhất không?**  
+Aspose.PDF lưu từng trang dưới dạng SVG riêng lẻ, nhưng bạn có thể hợp nhất chúng bằng các công cụ hoặc tập lệnh bổ sung.
+
+**Có thể tùy chỉnh chất lượng đầu ra SVG không?**  
+Có, điều chỉnh cài đặt trong `SvgSaveOptions` để có độ phân giải và các thông số khác ảnh hưởng đến chất lượng.
+
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Sử dụng tính năng giải mã của Aspose.PDF trước khi chuyển đổi bằng cách cung cấp mật khẩu nếu cần.
+
+**Có thể sử dụng sản phẩm này trong các ứng dụng thương mại không?**  
+Chắc chắn rồi. Đảm bảo bạn có giấy phép phù hợp từ Aspose khi triển khai trong môi trường sản xuất.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

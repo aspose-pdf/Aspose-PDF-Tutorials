@@ -157,16 +157,20 @@ Vous maîtrisez désormais les bases de l'utilisation d'Aspose.PDF pour Java, du
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers PDF volumineux ?**
-   - Utilisez des flux et des techniques de gestion de la mémoire pour éviter une utilisation excessive des ressources.
-2. **Aspose.PDF peut-il être utilisé dans une application Web ?**
-   - Oui, il peut être intégré de manière transparente dans les applications Web basées sur Java pour le traitement côté serveur.
-3. **Que dois-je faire si un champ ne se supprime pas comme prévu ?**
-   - Assurez-vous que le nom du champ est correct et vérifiez s'il y a des erreurs lors du chargement ou de l'enregistrement du document.
-4. **Aspose.PDF est-il thread-safe Java ?**
-   - Oui, il prend en charge les opérations simultanées sur plusieurs threads.
-5. **Comment puis-je convertir des PDF vers d’autres formats ?**
-   - Utiliser des méthodes comme `save` avec les paramètres de format appropriés trouvés dans la documentation.
+**Comment gérer efficacement les fichiers PDF volumineux ?**  
+Utilisez des flux et des techniques de gestion de la mémoire pour éviter une utilisation excessive des ressources.
+
+**Aspose.PDF peut-il être utilisé dans une application Web ?**  
+Oui, il peut être intégré de manière transparente dans les applications Web basées sur Java pour le traitement côté serveur.
+
+**Que dois-je faire si un champ ne se supprime pas comme prévu ?**  
+Assurez-vous que le nom du champ est correct et vérifiez s'il y a des erreurs lors du chargement ou de l'enregistrement du document.
+
+**Aspose.PDF est-il thread-safe Java ?**  
+Oui, il prend en charge les opérations simultanées sur plusieurs threads.
+
+**Comment puis-je convertir des PDF vers d’autres formats ?**  
+Utiliser des méthodes comme `save` avec les paramètres de format appropriés trouvés dans la documentation.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/java/)

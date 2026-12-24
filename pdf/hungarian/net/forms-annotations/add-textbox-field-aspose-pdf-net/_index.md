@@ -139,20 +139,21 @@ Megtanultad, hogyan adhatsz hozzá egy TextBox mezőt egy PDF-hez az Aspose.PDF 
 Készen állsz kipróbálni? Merülj el az Aspose.PDF dokumentációban a haladó funkciókért!
 
 ## GYIK szekció
-1. **Mi az a TextBox mező a PDF fájlokban?**
-   A TextBox mező lehetővé teszi a felhasználók számára, hogy közvetlenül szöveget adjanak meg, ami fokozza az interaktivitást és a funkcionalitást.
 
-2. **Testreszabhatom a TextBox mezőket?**
-   Igen, beállíthat szegélystílusokat, színeket és alapértelmezett értékeket a testreszabáshoz.
+**Mi az a TextBox mező a PDF fájlokban?**  
+A TextBox mező lehetővé teszi a felhasználók számára, hogy közvetlenül szöveget adjanak meg, ami fokozza az interaktivitást és a funkcionalitást.
 
-3. **Hogyan adhatok hozzá több TextBox mezőt egy dokumentumhoz?**
-   Ismételje meg az egyes mezők létrehozásának és hozzáadásának folyamatát szükség szerint.
+**Testreszabhatom a TextBox mezőket?**  
+Igen, beállíthat szegélystílusokat, színeket és alapértelmezett értékeket a testreszabáshoz.
 
-4. **Milyen korlátozások vannak az Aspose.PDF for .NET használatában?**
-   Licenckorlátozások érvényesek; a kereskedelmi felhasználásra vonatkozó irányelvekért forduljon az Aspose-hoz.
+**Hogyan adhatok hozzá több TextBox mezőt egy dokumentumhoz?**  
+Ismételje meg az egyes mezők létrehozásának és hozzáadásának folyamatát szükség szerint.
 
-5. **Hol találok támogatást, ha problémák merülnek fel?**
-   Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) közösségi és szakmai támogatásért.
+**Milyen korlátozások vannak az Aspose.PDF for .NET használatában?**  
+Licenckorlátozások érvényesek; a kereskedelmi felhasználásra vonatkozó irányelvekért forduljon az Aspose-hoz.
+
+**Hol találok támogatást, ha problémák merülnek fel?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) közösségi és szakmai támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók a következő címen: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/)

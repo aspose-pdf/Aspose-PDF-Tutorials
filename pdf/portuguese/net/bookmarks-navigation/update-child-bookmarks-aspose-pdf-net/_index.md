@@ -141,20 +141,20 @@ Experimente recursos mais avançados, como criar novos favoritos ou mesclar vár
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.PDF para .NET?**
-   - Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme descrito acima.
+**Como instalo o Aspose.PDF para .NET?**  
+Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme descrito acima.
 
-2. **Posso atualizar favoritos sem uma licença?**
-   - Sim, usar uma licença temporária fornece acesso total aos recursos para testes.
+**Posso atualizar favoritos sem uma licença?**  
+Sim, usar uma licença temporária fornece acesso total aos recursos para testes.
 
-3. **Quais são alguns erros comuns ao atualizar favoritos?**
-   - Garanta a indexação correta e verifique as permissões de arquivo durante as operações de salvamento.
+**Quais são alguns erros comuns ao atualizar favoritos?**  
+Garanta a indexação correta e verifique as permissões de arquivo durante as operações de salvamento.
 
-4. **O Aspose.PDF .NET é compatível com todas as versões do .NET Core?**
-   - Geralmente é compatível com .NET 4.6.1 ou posterior, incluindo .NET Core/5+.
+**O Aspose.PDF .NET é compatível com todas as versões do .NET Core?**  
+Geralmente é compatível com .NET 4.6.1 ou posterior, incluindo .NET Core/5+.
 
-5. **Como posso lidar com PDFs grandes de forma eficiente?**
-   - Empregue práticas de gerenciamento de memória e técnicas de processamento em lote.
+**Como posso lidar com PDFs grandes de forma eficiente?**  
+Empregue práticas de gerenciamento de memória e técnicas de processamento em lote.
 
 ## Recursos
 

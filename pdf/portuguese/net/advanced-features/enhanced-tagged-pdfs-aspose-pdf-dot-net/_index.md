@@ -180,16 +180,21 @@ Ao definir títulos, texto alternativo e atributos de layout, você aprimorou si
 Tente implementar essas melhorias em vários tipos de documentos e explore recursos adicionais, como preenchimento de formulários ou criptografia com o Aspose.PDF para .NET.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.PDF?**  
-   Instale via NuGet, CLI ou Gerenciador de Pacotes, conforme descrito acima.
-2. **O que é texto alternativo em PDFs?**  
-   É um texto descritivo para imagens para auxiliar leitores de tela.
-3. **Posso usar o Aspose.PDF para processamento em lote de documentos?**  
-   Sim, você pode processar vários arquivos iterando pelos diretórios.
-4. **Como as caixas delimitadoras afetam o layout do documento?**  
-   Elas definem as propriedades espaciais e a posição dos elementos em uma página.
-5. **E se meu PDF não for compatível com marcação?**  
-   O Aspose.PDF permite adicionar tags a documentos existentes para melhor acessibilidade.
+
+**Como instalo o Aspose.PDF?**  
+Instale via NuGet, CLI ou Gerenciador de Pacotes, conforme descrito acima.
+
+**O que é texto alternativo em PDFs?**  
+É um texto descritivo para imagens para auxiliar leitores de tela.
+
+**Posso usar o Aspose.PDF para processamento em lote de documentos?**  
+Sim, você pode processar vários arquivos iterando pelos diretórios.
+
+**Como as caixas delimitadoras afetam o layout do documento?**  
+Elas definem as propriedades espaciais e a posição dos elementos em uma página.
+
+**E se meu PDF não for compatível com marcação?**  
+O Aspose.PDF permite adicionar tags a documentos existentes para melhor acessibilidade.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

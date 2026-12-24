@@ -140,20 +140,20 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan konvertálhatsz egy PDF oldalt 
 
 ## GYIK szekció
 
-1. **Mi a legjobb DPI beállítás PDF oldalak konvertálásához?**
-   - A 300 DPI általában jó egyensúlyt jelent a minőség és a fájlméret között.
-   
-2. **Több oldalt is konvertálhatok egyszerre?**
-   - Igen, ismételje meg újra `pdfDocument.Pages` további oldalak feldolgozásához.
+**Mi a legjobb DPI beállítás PDF oldalak konvertálásához?**  
+A 300 DPI általában jó egyensúlyt jelent a minőség és a fájlméret között.
 
-3. **Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**
-   - Fontolja meg az oldalak kötegelt feldolgozását és a memóriahasználat gondos kezelését.
+**Több oldalt is konvertálhatok egyszerre?**  
+Igen, ismételje meg újra `pdfDocument.Pages` további oldalak feldolgozásához.
 
-4. **Ingyenes az Aspose.PDF .NET-hez?**
-   - Ingyenes próbaverzió érhető el, de hosszú távú használathoz licenc szükséges.
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+Fontolja meg az oldalak kötegelt feldolgozását és a memóriahasználat gondos kezelését.
 
-5. **Milyen fájlformátumok konvertálhatók EMF formátumba az Aspose.PDF segítségével?**
-   - Elsősorban PDF dokumentumokat, de az Aspose.PDF több bemeneti és kimeneti formátumot is támogat.
+**Ingyenes az Aspose.PDF .NET-hez?**  
+Ingyenes próbaverzió érhető el, de hosszú távú használathoz licenc szükséges.
+
+**Milyen fájlformátumok konvertálhatók EMF formátumba az Aspose.PDF segítségével?**  
+Elsősorban PDF dokumentumokat, de az Aspose.PDF több bemeneti és kimeneti formátumot is támogat.
 
 ## Erőforrás
 

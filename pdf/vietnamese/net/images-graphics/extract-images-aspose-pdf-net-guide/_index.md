@@ -146,16 +146,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này và 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý từng trang một và quản lý việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng sau khi sử dụng.
-2. **Tôi có thể trích xuất hình ảnh từ các tệp PDF được bảo vệ bằng mật khẩu không?**
-   - Có, Aspose.PDF hỗ trợ mở các tài liệu được mã hóa với các quyền phù hợp.
-3. **Một số vấn đề thường gặp trong quá trình trích xuất hình ảnh là gì?**
-   - Đường dẫn tệp không chính xác hoặc thiếu phụ thuộc có thể gây ra lỗi; hãy đảm bảo đáp ứng mọi điều kiện tiên quyết.
-4. **Làm thế nào để lưu hình ảnh đã trích xuất vào đĩa?**
-   - Sử dụng `image.Save()` phương pháp sau khi giải nén, chỉ định đường dẫn và định dạng hợp lệ.
-5. **Aspose.PDF có miễn phí sử dụng cho các ứng dụng thương mại không?**
-   - Có phiên bản dùng thử, nhưng bạn sẽ cần giấy phép để sử dụng lâu dài hoặc cho mục đích thương mại.
+**Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý từng trang một và quản lý việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng sau khi sử dụng.
+
+**Tôi có thể trích xuất hình ảnh từ các tệp PDF được bảo vệ bằng mật khẩu không?**  
+Có, Aspose.PDF hỗ trợ mở các tài liệu được mã hóa với các quyền phù hợp.
+
+**Một số vấn đề thường gặp trong quá trình trích xuất hình ảnh là gì?**  
+Đường dẫn tệp không chính xác hoặc thiếu phụ thuộc có thể gây ra lỗi; hãy đảm bảo đáp ứng mọi điều kiện tiên quyết.
+
+**Làm thế nào để lưu hình ảnh đã trích xuất vào đĩa?**  
+Sử dụng `image.Save()` phương pháp sau khi giải nén, chỉ định đường dẫn và định dạng hợp lệ.
+
+**Aspose.PDF có miễn phí sử dụng cho các ứng dụng thương mại không?**  
+Có phiên bản dùng thử, nhưng bạn sẽ cần giấy phép để sử dụng lâu dài hoặc cho mục đích thương mại.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

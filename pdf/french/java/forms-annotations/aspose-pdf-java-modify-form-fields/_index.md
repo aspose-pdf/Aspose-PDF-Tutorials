@@ -103,16 +103,22 @@ En suivant ce guide, vous avez appris à exploiter Aspose.PDF pour Java pour mod
 - Découvrez des fonctionnalités supplémentaires telles que l’ajout d’annotations ou de signatures numériques.
 **Appel à l'action**:Essayez d'implémenter cette solution dans votre prochain projet Java et découvrez la puissance de l'automatisation avec Aspose.PDF pour Java !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour Java ?**
-   - Une bibliothèque robuste qui permet aux développeurs de créer, manipuler et convertir des documents PDF dans des applications Java.
-2. **Comment obtenir une licence pour toutes les fonctionnalités ?**
-   - Achetez ou demandez une licence temporaire via le site Web Aspose.
-3. **Puis-je modifier d’autres types de champs de formulaire en plus des zones de texte ?**
-   - Oui, vous pouvez également ajuster les cases à cocher, les boutons radio et les listes déroulantes à l’aide de méthodes similaires.
-4. **Quels sont les problèmes courants lors de la modification de fichiers PDF avec Aspose.PDF ?**
-   - Assurez-vous que votre PDF n'est pas crypté ou sécurisé contre les modifications ; vérifiez la compatibilité des versions.
-5. **Où puis-je trouver plus de ressources sur l'utilisation d'Aspose.PDF en Java ?**
-   - Visitez la documentation officielle et le forum d'assistance pour des guides complets et des discussions communautaires.
+
+**Qu'est-ce qu'Aspose.PDF pour Java ?**  
+Une bibliothèque robuste qui permet aux développeurs de créer, manipuler et convertir des documents PDF dans des applications Java.
+
+**Comment obtenir une licence pour toutes les fonctionnalités ?**  
+Achetez ou demandez une licence temporaire via le site Web Aspose.
+
+**Puis-je modifier d’autres types de champs de formulaire en plus des zones de texte ?**  
+Oui, vous pouvez également ajuster les cases à cocher, les boutons radio et les listes déroulantes à l’aide de méthodes similaires.
+
+**Quels sont les problèmes courants lors de la modification de fichiers PDF avec Aspose.PDF ?**  
+Assurez-vous que votre PDF n'est pas crypté ou sécurisé contre les modifications ; vérifiez la compatibilité des versions.
+
+**Où puis-je trouver plus de ressources sur l'utilisation d'Aspose.PDF en Java ?**  
+Visitez la documentation officielle et le forum d'assistance pour des guides complets et des discussions communautaires.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Télécharger](https://releases.aspose.com/pdf/java/)

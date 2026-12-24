@@ -153,11 +153,21 @@ Ora sai come utilizzare Aspose.PDF per Java per caricare e sostituire i font nei
 Prova a implementare questa soluzione nei tuoi progetti ed esplora le funzionalità aggiuntive offerte da Aspose.PDF. Per qualsiasi domanda o supporto, non esitare a contattarci tramite [Forum di Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Sezione FAQ
-1. **Posso usare Aspose.PDF per Java con versioni JDK precedenti?** Sebbene le funzionalità più recenti potrebbero richiedere JDK recenti, Aspose.PDF supporta diverse versioni. Verificate sempre la compatibilità.
-2. **Come posso gestire i problemi di licenza durante lo sviluppo?** Utilizza la licenza di prova gratuita per testare temporaneamente tutte le funzionalità senza limitazioni.
-3. **Cosa succede se la sostituzione dei font non funziona per tutti i frammenti di testo?** Assicurati che i tuoi criteri di ricerca siano in `TextFragmentAbsorber` siano corretti e che i font siano presenti nel repository del tuo sistema.
-4. **Aspose.PDF è adatto all'elaborazione di documenti su larga scala?** Sì, con una configurazione e una gestione della memoria appropriate, è possibile gestire efficacemente operazioni documentali estese.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.PDF per Java?** Visita il [documentazione ufficiale](https://reference.aspose.com/pdf/java/) ed esplora gli esempi di codice per ulteriori approfondimenti.
+
+**Posso usare Aspose.PDF per Java con versioni JDK precedenti?**  
+Sebbene le funzionalità più recenti potrebbero richiedere JDK recenti, Aspose.PDF supporta diverse versioni. Verificate sempre la compatibilità.
+
+**Come posso gestire i problemi di licenza durante lo sviluppo?**  
+Utilizza la licenza di prova gratuita per testare temporaneamente tutte le funzionalità senza limitazioni.
+
+**Cosa succede se la sostituzione dei font non funziona per tutti i frammenti di testo?**  
+Assicurati che i tuoi criteri di ricerca siano in `TextFragmentAbsorber` siano corretti e che i font siano presenti nel repository del tuo sistema.
+
+**Aspose.PDF è adatto all'elaborazione di documenti su larga scala?**  
+Sì, con una configurazione e una gestione della memoria appropriate, è possibile gestire efficacemente operazioni documentali estese.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.PDF per Java?**  
+Visita il [documentazione ufficiale](https://reference.aspose.com/pdf/java/) ed esplora gli esempi di codice per ulteriori approfondimenti.
 
 ## Risorse
 - **Documentazione:** [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/java/)

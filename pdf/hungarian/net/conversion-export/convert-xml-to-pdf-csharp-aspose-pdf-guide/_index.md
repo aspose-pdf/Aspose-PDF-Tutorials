@@ -149,20 +149,20 @@ Készen áll a megvalósításra? Próbálja ki a következő projektjében, és
 
 ## GYIK szekció
 
-1. **Az XML-en kívül milyen fájlformátumokat támogat az Aspose.PDF konverzióhoz?**
-   - Az Aspose.PDF különféle formátumokat támogat, beleértve a HTML-t, az XPS-t és a képtípusokat.
+**Az XML-en kívül milyen fájlformátumokat támogat az Aspose.PDF konverzióhoz?**  
+Az Aspose.PDF különféle formátumokat támogat, beleértve a HTML-t, az XPS-t és a képtípusokat.
 
-2. **Testreszabhatom a PDF elrendezését XML-ből való konvertáláskor?**
-   - Igen, definiálj stílusokat és struktúrákat az XML-ben a PDF végső megjelenésének befolyásolása érdekében.
+**Testreszabhatom a PDF elrendezését XML-ből való konvertáláskor?**  
+Igen, definiálj stílusokat és struktúrákat az XML-ben a PDF végső megjelenésének befolyásolása érdekében.
 
-3. **Lehetséges digitális aláírást hozzáadni a létrehozott PDF fájlokhoz?**
-   - Teljesen biztos! Az Aspose.PDF digitális aláírások hozzáadására szolgáló lehetőségeket kínál a dokumentumok integritásának biztosítása érdekében.
+**Lehetséges digitális aláírást hozzáadni a létrehozott PDF fájlokhoz?**  
+Teljesen biztos! Az Aspose.PDF digitális aláírások hozzáadására szolgáló lehetőségeket kínál a dokumentumok integritásának biztosítása érdekében.
 
-4. **Hogyan kezelhetem hatékonyan a nagy XML fájlokat az Aspose.PDF segítségével?**
-   - Nagy fájlokat darabokban dolgozzon fel, vagy használjon párhuzamos feldolgozási technikákat.
+**Hogyan kezelhetem hatékonyan a nagy XML fájlokat az Aspose.PDF segítségével?**  
+Nagy fájlokat darabokban dolgozzon fel, vagy használjon párhuzamos feldolgozási technikákat.
 
-5. **Hol találok további forrásokat és támogatást, ha szükségem van rá?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért, vagy csatlakozzon hozzájuk [támogatási fórum](https://forum.aspose.com/c/pdf/10) közösségi segítségért.
+**Hol találok további forrásokat és támogatást, ha szükségem van rá?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért, vagy csatlakozzon hozzájuk [támogatási fórum](https://forum.aspose.com/c/pdf/10) közösségi segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: Fedezze fel az útmutatókat itt: [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)

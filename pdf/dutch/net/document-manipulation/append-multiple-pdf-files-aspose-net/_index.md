@@ -149,16 +149,21 @@ U hebt succesvol geleerd hoe u meerdere PDF-bestanden kunt toevoegen met behulp 
 **Volgende stappen**Ontdek meer functies van Aspose.PDF voor .NET en overweeg om deze functionaliteit te integreren in grotere projecten of systemen.
 
 ## FAQ-sectie
-1. **Welke versie van .NET heb ik nodig om Aspose.PDF te gebruiken?**
-   - U hebt .NET Framework 4.5 of hoger nodig.
-2. **Kan ik meer dan drie PDF-bestanden tegelijk toevoegen?**
-   - Ja, pas de grootte van aan `portStreams` dienovereenkomstig aanpassen.
-3. **Is er een manier om een voorbeeld van de gecombineerde PDF te bekijken voordat ik deze permanent opsla?**
-   - Hoewel Aspose.PDF geen directe voorvertoning biedt, kunt u de uitvoer naar een tijdelijk bestand sturen en dit openen om te bekijken.
-4. **Hoe ga ik om met wachtwoordbeveiligde PDF's?**
-   - Gebruik `PdfFileSecurity` klasse in combinatie met `PdfFileEditor` om bestanden te ontgrendelen voordat u ze toevoegt.
-5. **Wat zijn enkele alternatieven voor Aspose.PDF voor het samenvoegen van PDF's?**
-   - Alternatieven zijn onder meer iTextSharp en PdfSharp, maar deze missen mogelijk de uitgebreide functies van Aspose.PDF.
+
+**Welke versie van .NET heb ik nodig om Aspose.PDF te gebruiken?**  
+U hebt .NET Framework 4.5 of hoger nodig.
+
+**Kan ik meer dan drie PDF-bestanden tegelijk toevoegen?**  
+Ja, pas de grootte van aan `portStreams` dienovereenkomstig aanpassen.
+
+**Is er een manier om een voorbeeld van de gecombineerde PDF te bekijken voordat ik deze permanent opsla?**  
+Hoewel Aspose.PDF geen directe voorvertoning biedt, kunt u de uitvoer naar een tijdelijk bestand sturen en dit openen om te bekijken.
+
+**Hoe ga ik om met wachtwoordbeveiligde PDF's?**  
+Gebruik `PdfFileSecurity` klasse in combinatie met `PdfFileEditor` om bestanden te ontgrendelen voordat u ze toevoegt.
+
+**Wat zijn enkele alternatieven voor Aspose.PDF voor het samenvoegen van PDF's?**  
+Alternatieven zijn onder meer iTextSharp en PdfSharp, maar deze missen mogelijk de uitgebreide functies van Aspose.PDF.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

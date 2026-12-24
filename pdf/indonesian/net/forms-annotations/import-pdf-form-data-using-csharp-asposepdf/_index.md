@@ -129,16 +129,21 @@ Untuk mengeksplorasi lebih jauh kemungkinan-kemungkinan tersebut, pertimbangkan 
 - Jelajahi dokumentasi Aspose.PDF yang komprehensif untuk fungsionalitas tambahan.
 
 ## Bagian FAQ
-1. **Apa itu berkas FDF?**
-   - File FDF (Form Data Format) menyimpan data bidang formulir yang dapat diimpor ke dalam dokumen PDF. File ini sering digunakan untuk bertukar informasi formulir antar aplikasi.
-2. **Bisakah saya mengimpor data langsung dari file Excel atau CSV?**
-   - Tidak secara langsung, tetapi Anda dapat mengonversi format ini menjadi FDF menggunakan skrip atau perangkat lunak perantara sebelum mengimpornya ke PDF Anda.
-3. **Apakah Aspose.PDF kompatibel dengan .NET Core dan .NET 5+?**
-   - Ya, Aspose.PDF mendukung .NET Core, serta versi terbaru seperti .NET 5 dan seterusnya.
-4. **Apa persyaratan sistem untuk menggunakan Aspose.PDF?**
-   - Pastikan lingkungan Anda memenuhi spesifikasi .NET Framework atau .NET Core/5+/6+.
-5. **Bagaimana saya dapat memecahkan masalah kesalahan impor dengan Aspose.PDF?**
-   - Periksa jalur berkas, pastikan pengaturan lisensi yang tepat, dan validasi kompatibilitas format data antara bidang formulir PDF dan konten FDF.
+
+**Apa itu berkas FDF?**  
+File FDF (Form Data Format) menyimpan data bidang formulir yang dapat diimpor ke dalam dokumen PDF. File ini sering digunakan untuk bertukar informasi formulir antar aplikasi.
+
+**Bisakah saya mengimpor data langsung dari file Excel atau CSV?**  
+Tidak secara langsung, tetapi Anda dapat mengonversi format ini menjadi FDF menggunakan skrip atau perangkat lunak perantara sebelum mengimpornya ke PDF Anda.
+
+**Apakah Aspose.PDF kompatibel dengan .NET Core dan .NET 5+?**  
+Ya, Aspose.PDF mendukung .NET Core, serta versi terbaru seperti .NET 5 dan seterusnya.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.PDF?**  
+Pastikan lingkungan Anda memenuhi spesifikasi .NET Framework atau .NET Core/5+/6+.
+
+**Bagaimana saya dapat memecahkan masalah kesalahan impor dengan Aspose.PDF?**  
+Periksa jalur berkas, pastikan pengaturan lisensi yang tepat, dan validasi kompatibilitas format data antara bidang formulir PDF dan konten FDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

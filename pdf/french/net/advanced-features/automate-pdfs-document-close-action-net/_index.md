@@ -113,16 +113,21 @@ Vous maîtrisez l'ajout d'une action de fermeture de document avec Aspose.PDF po
 Les prochaines étapes incluent l’exploration d’autres fonctionnalités interactives offertes par Aspose.PDF ou l’intégration de cette fonctionnalité dans des systèmes plus grands pour améliorer les capacités de votre application.
 
 ## Section FAQ
-1. **Comment puis-je m'assurer que mes modifications PDF sont enregistrées ?**
-   - Appelez toujours le `Save` méthode après avoir apporté des modifications pour les appliquer de manière permanente.
-2. **Que se passe-t-il si JavaScript ne s'exécute pas à la fermeture du document ?**
-   - Vérifiez que JavaScript est activé dans la visionneuse et vérifiez la syntaxe pour les erreurs.
-3. **Cette fonctionnalité peut-elle être utilisée avec d’autres bibliothèques Aspose ?**
-   - Oui, il s'intègre bien avec la suite d'outils de manipulation PDF d'Aspose.
-4. **Est-il possible d'ajouter différentes actions en plus de la fermeture d'un document ?**
-   - Absolument ! Explorer `PdfAction` des types tels que l'ouverture de liens ou le déclenchement de navigations de pages.
-5. **Quelles sont les meilleures pratiques pour gérer les PDF dans les applications .NET ?**
-   - Utilisez les fonctionnalités de mise en cache et de gestion de la mémoire d'Aspose.PDF et maintenez vos bibliothèques à jour.
+
+**Comment puis-je m'assurer que mes modifications PDF sont enregistrées ?**  
+Appelez toujours le `Save` méthode après avoir apporté des modifications pour les appliquer de manière permanente.
+
+**Que se passe-t-il si JavaScript ne s'exécute pas à la fermeture du document ?**  
+Vérifiez que JavaScript est activé dans la visionneuse et vérifiez la syntaxe pour les erreurs.
+
+**Cette fonctionnalité peut-elle être utilisée avec d’autres bibliothèques Aspose ?**  
+Oui, il s'intègre bien avec la suite d'outils de manipulation PDF d'Aspose.
+
+**Est-il possible d'ajouter différentes actions en plus de la fermeture d'un document ?**  
+Absolument ! Explorer `PdfAction` des types tels que l'ouverture de liens ou le déclenchement de navigations de pages.
+
+**Quelles sont les meilleures pratiques pour gérer les PDF dans les applications .NET ?**  
+Utilisez les fonctionnalités de mise en cache et de gestion de la mémoire d'Aspose.PDF et maintenez vos bibliothèques à jour.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

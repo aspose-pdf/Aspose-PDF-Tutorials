@@ -124,20 +124,21 @@ Ontdek de extra functies die Aspose.PDF biedt voor verdere aanpassing en automat
 Probeer deze technieken in uw projecten te implementeren en zie hoe ze uw PDF-workflows kunnen verbeteren!
 
 ## FAQ-sectie
-1. **Kan ik JavaScript-acties toepassen op alle formuliervelden?**
-   - Ja, u kunt JavaScript-acties op elk formulierveld toepassen door het op te halen met behulp van de naam en de juiste actie in te stellen.
 
-2. **Wat zijn enkele veelvoorkomende gebruiksgevallen voor JavaScript in PDF's?**
-   - Veelvoorkomende toepassingsgevallen zijn invoervalidatie, dynamische berekeningen en voorwaardelijke opmaak.
+**Kan ik JavaScript-acties toepassen op alle formuliervelden?**  
+Ja, u kunt JavaScript-acties op elk formulierveld toepassen door het op te halen met behulp van de naam en de juiste actie in te stellen.
 
-3. **Hoe ga ik om met fouten bij het instellen van JavaScript-acties?**
-   - Controleer uw scripts op syntaxisfouten en zorg dat de veldnamen exact overeenkomen met de namen in het document.
+**Wat zijn enkele veelvoorkomende gebruiksgevallen voor JavaScript in PDF's?**  
+Veelvoorkomende toepassingsgevallen zijn invoervalidatie, dynamische berekeningen en voorwaardelijke opmaak.
 
-4. **Is het mogelijk om Aspose.PDF te integreren met andere systemen?**
-   - Ja, Aspose.PDF kan worden geïntegreerd met verschillende systemen, zoals databases of CRM-tools, om de gegevensverwerking te stroomlijnen.
+**Hoe ga ik om met fouten bij het instellen van JavaScript-acties?**  
+Controleer uw scripts op syntaxisfouten en zorg dat de veldnamen exact overeenkomen met de namen in het document.
 
-5. **Wat is de beste manier om de prestaties te beheren bij het werken met grote PDF-bestanden?**
-   - Efficiënt geheugenbeheer en optimale uitvoering van scripts zijn essentieel voor het behouden van de prestaties bij grote documenten.
+**Is het mogelijk om Aspose.PDF te integreren met andere systemen?**  
+Ja, Aspose.PDF kan worden geïntegreerd met verschillende systemen, zoals databases of CRM-tools, om de gegevensverwerking te stroomlijnen.
+
+**Wat is de beste manier om de prestaties te beheren bij het werken met grote PDF-bestanden?**  
+Efficiënt geheugenbeheer en optimale uitvoering van scripts zijn essentieel voor het behouden van de prestaties bij grote documenten.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

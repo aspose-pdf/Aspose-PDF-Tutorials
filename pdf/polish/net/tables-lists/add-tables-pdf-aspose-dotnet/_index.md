@@ -179,9 +179,12 @@ tym samouczku omówiliśmy, jak używać Aspose.PDF dla .NET do dodawania tabel 
 Aby lepiej poznać możliwości programu Aspose.PDF, zapoznaj się z dokumentacją lub poeksperymentuj z dodatkowymi funkcjami, takimi jak scalanie plików PDF lub manipulowanie treścią tekstową.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.PDF dla .NET?**
-   - Aspose.PDF for .NET to biblioteka umożliwiająca programistom programistyczne tworzenie i modyfikowanie dokumentów PDF w środowiskach .NET.
-2. **Czy mogę dodatkowo dostosować obramowania tabeli?**
-   - Tak, możesz dostosować style, szerokości i kolory obramowania za pomocą `BorderInfo` klasa dla większej personalizacji.
-3. **Czy można dodawać tabele do wielu stron?**
-   - Oczywiście! Możesz iterować po wielu stronach i dodawać tabele w razie potrzeby.
+
+**Czym jest Aspose.PDF dla .NET?**  
+Aspose.PDF for .NET to biblioteka umożliwiająca programistom programistyczne tworzenie i modyfikowanie dokumentów PDF w środowiskach .NET.
+
+**Czy mogę dodatkowo dostosować obramowania tabeli?**  
+Tak, możesz dostosować style, szerokości i kolory obramowania za pomocą `BorderInfo` klasa dla większej personalizacji.
+
+**Czy można dodawać tabele do wielu stron?**  
+Oczywiście! Możesz iterować po wielu stronach i dodawać tabele w razie potrzeby.

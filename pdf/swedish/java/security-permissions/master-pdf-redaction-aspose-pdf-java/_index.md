@@ -160,16 +160,21 @@ Du har nu lärt dig hur man redigerar PDF-regioner med Aspose.PDF för Java. Oav
 Redo att komma igång? Utforska fler resurser och försök att tillämpa det du har lärt dig!
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan redaktionsannotering och PdfAnnotationEditor?**
-   - Redaction Annotation erbjuder detaljerad anpassning, medan PdfAnnotationEditor tillhandahåller en enkel bortredigeringsmetod.
-2. **Kan jag använda Aspose.PDF gratis?**
-   - Ja, det finns en gratis testlicens tillgänglig för utvärderingsändamål.
-3. **Hur hanterar jag stora PDF-filer med Aspose.PDF?**
-   - Använd strömmar och batchbehandling för att hantera minnesanvändningen effektivt.
-4. **Är borttagning permanent i PDF-filen?**
-   - Ja, när informationen väl har tillämpats tas den bort permanent från dokumentinnehållet.
-5. **Kan jag använda flera borttagningar på en och samma sida?**
-   - Absolut! Du kan definiera och lägga till så många borttagningsanteckningar som behövs.
+
+**Vad är skillnaden mellan redaktionsannotering och PdfAnnotationEditor?**  
+Redaction Annotation erbjuder detaljerad anpassning, medan PdfAnnotationEditor tillhandahåller en enkel bortredigeringsmetod.
+
+**Kan jag använda Aspose.PDF gratis?**  
+Ja, det finns en gratis testlicens tillgänglig för utvärderingsändamål.
+
+**Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
+Använd strömmar och batchbehandling för att hantera minnesanvändningen effektivt.
+
+**Är borttagning permanent i PDF-filen?**  
+Ja, när informationen väl har tillämpats tas den bort permanent från dokumentinnehållet.
+
+**Kan jag använda flera borttagningar på en och samma sida?**  
+Absolut! Du kan definiera och lägga till så många borttagningsanteckningar som behövs.
 
 ## Resurser
 - [Aspose.PDF Java-dokumentation](https://reference.aspose.com/pdf/java/)

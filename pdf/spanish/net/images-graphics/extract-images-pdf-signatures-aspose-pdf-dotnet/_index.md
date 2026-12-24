@@ -144,20 +144,20 @@ En esta guía, exploramos cómo extraer imágenes de firmas digitales en documen
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.PDF para .NET?**
-   - Una biblioteca diseñada para crear, manipular y extraer datos de archivos PDF.
+**¿Qué es Aspose.PDF para .NET?**  
+Una biblioteca diseñada para crear, manipular y extraer datos de archivos PDF.
 
-2. **¿Puedo extraer imágenes de todo tipo de firmas PDF?**
-   - Este método funciona con firmas digitales que incluyen imágenes incrustadas.
+**¿Puedo extraer imágenes de todo tipo de firmas PDF?**  
+Este método funciona con firmas digitales que incluyen imágenes incrustadas.
 
-3. **¿Se requiere una licencia para utilizar Aspose.PDF para .NET?**
-   - Sí, pero puedes empezar con una prueba gratuita o una licencia temporal.
+**¿Se requiere una licencia para utilizar Aspose.PDF para .NET?**  
+Sí, pero puedes empezar con una prueba gratuita o una licencia temporal.
 
-4. **¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-   - Implementar una gestión adecuada de los recursos y procesar únicamente las partes necesarias del documento.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Implementar una gestión adecuada de los recursos y procesar únicamente las partes necesarias del documento.
 
-5. **¿Puede este método integrarse en los sistemas existentes?**
-   - ¡Por supuesto! Está diseñado para integrarse perfectamente en la mayoría de las aplicaciones .NET.
+**¿Puede este método integrarse en los sistemas existentes?**  
+¡Por supuesto! Está diseñado para integrarse perfectamente en la mayoría de las aplicaciones .NET.
 
 ## Recursos
 

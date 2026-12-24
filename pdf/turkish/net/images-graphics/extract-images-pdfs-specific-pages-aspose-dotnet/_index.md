@@ -136,16 +136,21 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak bir PDF belgesindeki belirli sayf
 Herhangi bir zorlukla karşılaşırsanız veya sorularınız varsa topluluk forumlarına ulaşmaktan çekinmeyin. İyi kodlamalar!
 
 ## SSS Bölümü
-1. **Büyük PDF dosyalarını nasıl işlerim?**
-   - Bellek yönetim tekniklerini kullanın ve görevleri birden fazla iş parçacığına bölmeyi düşünün.
-2. **Tüm sayfalardaki görselleri aynı anda çıkarabilir miyim?**
-   - Evet, ayarlayarak `StartPage` Ve `EndPage` İstediğiniz aralığı kapsayacak özellikler.
-3. **Çıkarılan görseller hangi formatlarda kaydedilebilir?**
-   - Örnek JPEG olarak kaydedilirken, Aspose.PDF PNG ve BMP gibi çeşitli resim formatlarını destekler.
-4. **Aspose.PDF'in .NET için ücretsiz bir sürümü var mı?**
-   - Evet, sınırlamalarla. Tam işlevsellik için bir lisans satın almanız gerekebilir.
-5. **Çıkarım sorunlarını nasıl giderebilirim?**
-   - Konsolunuzdaki veya günlüklerdeki hata mesajlarını kontrol edin; PDF'nin bozulmadığından ve yolların doğru şekilde ayarlandığından emin olun.
+
+**Büyük PDF dosyalarını nasıl işlerim?**  
+Bellek yönetim tekniklerini kullanın ve görevleri birden fazla iş parçacığına bölmeyi düşünün.
+
+**Tüm sayfalardaki görselleri aynı anda çıkarabilir miyim?**  
+Evet, ayarlayarak `StartPage` Ve `EndPage` İstediğiniz aralığı kapsayacak özellikler.
+
+**Çıkarılan görseller hangi formatlarda kaydedilebilir?**  
+Örnek JPEG olarak kaydedilirken, Aspose.PDF PNG ve BMP gibi çeşitli resim formatlarını destekler.
+
+**Aspose.PDF'in .NET için ücretsiz bir sürümü var mı?**  
+Evet, sınırlamalarla. Tam işlevsellik için bir lisans satın almanız gerekebilir.
+
+**Çıkarım sorunlarını nasıl giderebilirim?**  
+Konsolunuzdaki veya günlüklerdeki hata mesajlarını kontrol edin; PDF'nin bozulmadığından ve yolların doğru şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

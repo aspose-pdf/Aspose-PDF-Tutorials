@@ -163,20 +163,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho Java?**
-   - Thêm phần phụ thuộc Maven hoặc Gradle như hiển thị ở trên, sau đó tải xuống giấy phép dùng thử từ trang web của họ.
+**Làm thế nào để cài đặt Aspose.PDF cho Java?**  
+Thêm phần phụ thuộc Maven hoặc Gradle như hiển thị ở trên, sau đó tải xuống giấy phép dùng thử từ trang web của họ.
 
-2. **Tôi có thể tạo tệp PDF mà không cần mua giấy phép không?**
-   - Có, bạn có thể sử dụng phiên bản dùng thử miễn phí để đánh giá các tính năng và hạn chế.
+**Tôi có thể tạo tệp PDF mà không cần mua giấy phép không?**  
+Có, bạn có thể sử dụng phiên bản dùng thử miễn phí để đánh giá các tính năng và hạn chế.
 
-3. **Một số lỗi thường gặp khi sử dụng Aspose.PDF là gì?**
-   - Đảm bảo phiên bản thư viện của bạn khớp với phiên bản được chỉ định trong phần phụ thuộc. Ngoài ra, hãy kiểm tra bất kỳ ngoại lệ nào liên quan đến đường dẫn tệp hoặc vấn đề cấp phép.
+**Một số lỗi thường gặp khi sử dụng Aspose.PDF là gì?**  
+Đảm bảo phiên bản thư viện của bạn khớp với phiên bản được chỉ định trong phần phụ thuộc. Ngoài ra, hãy kiểm tra bất kỳ ngoại lệ nào liên quan đến đường dẫn tệp hoặc vấn đề cấp phép.
 
-4. **Làm thế nào để xử lý các tập dữ liệu lớn trong bảng?**
-   - Hãy cân nhắc việc chia nhỏ dữ liệu thành nhiều trang hoặc tối ưu hóa cấu trúc bảng để có hiệu suất tốt hơn.
+**Làm thế nào để xử lý các tập dữ liệu lớn trong bảng?**  
+Hãy cân nhắc việc chia nhỏ dữ liệu thành nhiều trang hoặc tối ưu hóa cấu trúc bảng để có hiệu suất tốt hơn.
 
-5. **Có thể ghép nhiều tệp PDF được tạo bằng Aspose.PDF không?**
-   - Có, Aspose.PDF cung cấp phương pháp để kết hợp nhiều tài liệu thành một.
+**Có thể ghép nhiều tệp PDF được tạo bằng Aspose.PDF không?**  
+Có, Aspose.PDF cung cấp phương pháp để kết hợp nhiều tài liệu thành một.
 
 ## Tài nguyên
 

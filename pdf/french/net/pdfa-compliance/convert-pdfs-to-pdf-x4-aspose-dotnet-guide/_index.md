@@ -150,20 +150,20 @@ Les prochaines étapes pourraient inclure l'exploration d'autres fonctionnalité
 
 ## Section FAQ
 
-1. **Qu'est-ce que PDF/X-4 ?**
-   - Il s'agit d'un format standardisé pour une impression de haute qualité qui prend en charge la transparence et la gestion des couleurs.
+**Qu'est-ce que PDF/X-4 ?**  
+Il s'agit d'un format standardisé pour une impression de haute qualité qui prend en charge la transparence et la gestion des couleurs.
 
-2. **Puis-je utiliser Aspose.PDF sans l'acheter immédiatement ?**
-   - Oui, commencez par un essai gratuit ou une licence temporaire pour explorer ses fonctionnalités.
+**Puis-je utiliser Aspose.PDF sans l'acheter immédiatement ?**  
+Oui, commencez par un essai gratuit ou une licence temporaire pour explorer ses fonctionnalités.
 
-3. **La conversion au format PDF/X-4 affecte-t-elle le contenu du document d’origine ?**
-   - Le processus de conversion garantit la conformité mais peut modifier les éléments non pris en charge pour des raisons de compatibilité.
+**La conversion au format PDF/X-4 affecte-t-elle le contenu du document d’origine ?**  
+Le processus de conversion garantit la conformité mais peut modifier les éléments non pris en charge pour des raisons de compatibilité.
 
-4. **Que faire si je rencontre des erreurs lors de la conversion ?**
-   - Vérifiez vos profils ICC et assurez-vous que toutes les dépendances sont correctement configurées.
+**Que faire si je rencontre des erreurs lors de la conversion ?**  
+Vérifiez vos profils ICC et assurez-vous que toutes les dépendances sont correctement configurées.
 
-5. **Comment puis-je optimiser les performances lors de la conversion de documents volumineux ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et envisagez de diviser les tâches en morceaux plus petits et plus faciles à gérer.
+**Comment puis-je optimiser les performances lors de la conversion de documents volumineux ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et envisagez de diviser les tâches en morceaux plus petits et plus faciles à gérer.
 
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -175,20 +175,20 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak przekonwertować p
 
 ## Sekcja FAQ
 
-1. **Czym jest algorytm Bradleya?**
-   - Algorytm Bradleya to metoda progowania stosowana w przetwarzaniu obrazu w celu konwersji obrazów w skali szarości na postać binarną. Poprawia kontrast, zmieniając piksele na czarne lub białe na podstawie obliczonego progu.
+**Czym jest algorytm Bradleya?**  
+Algorytm Bradleya to metoda progowania stosowana w przetwarzaniu obrazu w celu konwersji obrazów w skali szarości na postać binarną. Poprawia kontrast, zmieniając piksele na czarne lub białe na podstawie obliczonego progu.
 
-2. **Czy mogę przetwarzać wiele stron pliku PDF jednocześnie?**
-   - Tak, możesz dostosować `TiffDevice.Process` metoda obsługi wielu stron poprzez określenie zakresów stron lub iterowanie po wszystkich stronach dokumentu.
+**Czy mogę przetwarzać wiele stron pliku PDF jednocześnie?**  
+Tak, możesz dostosować `TiffDevice.Process` metoda obsługi wielu stron poprzez określenie zakresów stron lub iterowanie po wszystkich stronach dokumentu.
 
-3. **Jakie są alternatywne typy kompresji obrazów TIFF?**
-   - Oprócz LZW, innymi popularnymi opcjami są JPEG i ZIP, z których każda oferuje inny balans między rozmiarem pliku i jakością obrazu.
+**Jakie są alternatywne typy kompresji obrazów TIFF?**  
+Oprócz LZW, innymi popularnymi opcjami są JPEG i ZIP, z których każda oferuje inny balans między rozmiarem pliku i jakością obrazu.
 
-4. **Jak mogę rozwiązać problemy z instalacją Aspose.PDF?**
-   - Upewnij się, że środowisko .NET jest poprawnie skonfigurowane i że masz zainstalowaną najnowszą wersję Aspose.PDF. Sprawdź, czy nie ma problemów ze zgodnością lub brakujących zależności.
+**Jak mogę rozwiązać problemy z instalacją Aspose.PDF?**  
+Upewnij się, że środowisko .NET jest poprawnie skonfigurowane i że masz zainstalowaną najnowszą wersję Aspose.PDF. Sprawdź, czy nie ma problemów ze zgodnością lub brakujących zależności.
 
-5. **Jakie są typowe przypadki użycia obrazów binarnych?**
-   - Obrazy binarne wykorzystuje się w OCR, analizie obrazów, wstępnym przetwarzaniu za pomocą uczenia maszynowego i archiwizacji cyfrowej ze względu na ich prostotę i niewielki rozmiar danych.
+**Jakie są typowe przypadki użycia obrazów binarnych?**  
+Obrazy binarne wykorzystuje się w OCR, analizie obrazów, wstępnym przetwarzaniu za pomocą uczenia maszynowego i archiwizacji cyfrowej ze względu na ich prostotę i niewielki rozmiar danych.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -145,16 +145,21 @@ Deze gids heeft je door de krachtige mogelijkheden van Aspose.PDF voor .NET gele
 **Volgende stappen**Experimenteer met verschillende JavaScript-acties of ontdek de extra functies die Aspose.PDF biedt om uw PDF's verder te personaliseren.
 
 ## FAQ-sectie
-1. **Hoe ga ik aan de slag met Aspose.PDF voor .NET?**
-   - Download de nieuwste versie van NuGet, stel een licentie in en initialiseer deze in uw project.
-2. **Kan JavaScript aan alle pagina's worden toegevoegd?**
-   - Ja, u kunt acties individueel toewijzen of door pagina's heen loopen om scripts wereldwijd toe te passen.
-3. **Wat zijn veelvoorkomende problemen bij het opslaan van PDF's?**
-   - Zorg ervoor dat de paden correct zijn opgegeven en dat het document niet is vergrendeld door een ander proces.
-4. **Is Aspose.PDF gratis voor commercieel gebruik?**
-   - Er is een proefversie beschikbaar, maar voor commercieel gebruik op lange termijn is een licentie vereist.
-5. **Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
-   - Maak gebruik van geheugenefficiënte technieken en overweeg indien nodig om de verwerking in delen uit te voeren.
+
+**Hoe ga ik aan de slag met Aspose.PDF voor .NET?**  
+Download de nieuwste versie van NuGet, stel een licentie in en initialiseer deze in uw project.
+
+**Kan JavaScript aan alle pagina's worden toegevoegd?**  
+Ja, u kunt acties individueel toewijzen of door pagina's heen loopen om scripts wereldwijd toe te passen.
+
+**Wat zijn veelvoorkomende problemen bij het opslaan van PDF's?**  
+Zorg ervoor dat de paden correct zijn opgegeven en dat het document niet is vergrendeld door een ander proces.
+
+**Is Aspose.PDF gratis voor commercieel gebruik?**  
+Er is een proefversie beschikbaar, maar voor commercieel gebruik op lange termijn is een licentie vereist.
+
+**Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
+Maak gebruik van geheugenefficiënte technieken en overweeg indien nodig om de verwerking in delen uit te voeren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

@@ -127,16 +127,21 @@ Beachten Sie beim Arbeiten mit PDF-Dateien, insbesondere großen, die folgenden 
 Sie verfügen nun über eine solide Grundlage für die Bearbeitung von PDF-Feldern mit Aspose.PDF für Java. Diese leistungsstarke Bibliothek vereinfacht komplexe Aufgaben und eignet sich hervorragend für die programmgesteuerte Verwaltung von PDF-Dokumenten. Entdecken Sie weitere Funktionen wie die Dokumentenkonvertierung oder die Integration digitaler Signaturen, während Sie mit Aspose.PDF für Java fortfahren.
 
 ## FAQ-Bereich
-1. **Wie bearbeite ich mehrere Textfelder gleichzeitig?**
-   - Schleife durch die `getFields()` Liste, wobei jedes in `TextBoxField` nach Bedarf.
-2. **Was ist, wenn in meiner PDF-Datei ein Feld mit dem angegebenen Namen nicht vorhanden ist?**
-   - Stellen Sie sicher, dass der Feldname genau übereinstimmt. Andernfalls erhalten Sie eine `null`. Implementieren Sie eine Fehlerbehandlung, um solche Fälle ordnungsgemäß zu bewältigen.
-3. **Kann ich Aspose.PDF für Java in kommerziellen Anwendungen verwenden?**
-   - Ja, nach dem Kauf einer Lizenz von Aspose. Während der Entwicklung kann eine temporäre Testversion verwendet werden.
-4. **Wie gehe ich effizient mit großen PDF-Dateien um?**
-   - Erwägen Sie die Verwendung der von Aspose bereitgestellten Streaming-APIs, um Dokumente zu verarbeiten, ohne sie vollständig in den Speicher zu laden.
-5. **Gibt es Unterstützung für andere Arten von Formularfeldern wie Kontrollkästchen oder Optionsfelder?**
-   - Ja, es gibt ähnliche Klassen für verschiedene Feldtypen (`CheckBoxField`, `RadioButtonField`), sodass Sie diese auch bearbeiten können.
+
+**Wie bearbeite ich mehrere Textfelder gleichzeitig?**  
+Schleife durch die `getFields()` Liste, wobei jedes in `TextBoxField` nach Bedarf.
+
+**Was ist, wenn in meiner PDF-Datei ein Feld mit dem angegebenen Namen nicht vorhanden ist?**  
+Stellen Sie sicher, dass der Feldname genau übereinstimmt. Andernfalls erhalten Sie eine `null`. Implementieren Sie eine Fehlerbehandlung, um solche Fälle ordnungsgemäß zu bewältigen.
+
+**Kann ich Aspose.PDF für Java in kommerziellen Anwendungen verwenden?**  
+Ja, nach dem Kauf einer Lizenz von Aspose. Während der Entwicklung kann eine temporäre Testversion verwendet werden.
+
+**Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Erwägen Sie die Verwendung der von Aspose bereitgestellten Streaming-APIs, um Dokumente zu verarbeiten, ohne sie vollständig in den Speicher zu laden.
+
+**Gibt es Unterstützung für andere Arten von Formularfeldern wie Kontrollkästchen oder Optionsfelder?**  
+Ja, es gibt ähnliche Klassen für verschiedene Feldtypen (`CheckBoxField`, `RadioButtonField`), sodass Sie diese auch bearbeiten können.
 
 ## Ressourcen
 Für ausführlichere Informationen und weitere Unterstützung:

@@ -145,16 +145,21 @@ Hướng dẫn này đã hướng dẫn bạn qua các khả năng mạnh mẽ c
 **Các bước tiếp theo**Thử nghiệm các hành động JavaScript khác nhau hoặc khám phá các tính năng bổ sung do Aspose.PDF cung cấp để tùy chỉnh thêm tệp PDF của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**
-   - Tải xuống phiên bản mới nhất từ NuGet, thiết lập giấy phép và khởi tạo nó trong dự án của bạn.
-2. **Có thể thêm JavaScript vào tất cả các trang không?**
-   - Có, bạn có thể chỉ định hành động riêng lẻ hoặc lặp qua các trang để áp dụng tập lệnh trên toàn cục.
-3. **Những vấn đề thường gặp khi lưu tệp PDF là gì?**
-   - Đảm bảo đường dẫn được chỉ định chính xác và tài liệu không bị khóa bởi quy trình khác.
-4. **Aspose.PDF có miễn phí cho mục đích thương mại không?**
-   - Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng thương mại lâu dài.
-5. **Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ và cân nhắc xử lý theo từng phần nếu cần thiết.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**  
+Tải xuống phiên bản mới nhất từ NuGet, thiết lập giấy phép và khởi tạo nó trong dự án của bạn.
+
+**Có thể thêm JavaScript vào tất cả các trang không?**  
+Có, bạn có thể chỉ định hành động riêng lẻ hoặc lặp qua các trang để áp dụng tập lệnh trên toàn cục.
+
+**Những vấn đề thường gặp khi lưu tệp PDF là gì?**  
+Đảm bảo đường dẫn được chỉ định chính xác và tài liệu không bị khóa bởi quy trình khác.
+
+**Aspose.PDF có miễn phí cho mục đích thương mại không?**  
+Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng thương mại lâu dài.
+
+**Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ và cân nhắc xử lý theo từng phần nếu cần thiết.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

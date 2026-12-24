@@ -98,16 +98,21 @@ pdfDocument.Save(outputPath);
 PDF's optimaliseren met Aspose.PDF voor .NET is een eenvoudig proces dat de webprestaties aanzienlijk verbetert. Door deze handleiding te volgen, kunt u ervoor zorgen dat uw PDF-bestanden compact zijn en snel laden op alle platforms. Wilt u de mogelijkheden van Aspose.PDF verder verkennen? Duik dan in de uitgebreide documentatie of experimenteer met andere functies.
 
 ## FAQ-sectie
-1. **Wat is Aspose.PDF?**
-   Aspose.PDF is een krachtige bibliotheek voor het maken, bewerken en manipuleren van PDF-bestanden in .NET-toepassingen.
-2. **Kan ik Aspose.PDF in zowel Windows- als Linux-omgevingen gebruiken?**
-   Ja, Aspose.PDF ondersteunt platformonafhankelijke ontwikkeling met .NET Core.
-3. **Hoeveel kost de licentie?**
-   De prijzen variëren afhankelijk van de gebruiksbehoeften; controleer [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor details.
-4. **Is er een manier om Aspose.PDF te testen voordat ik het koop?**
-   Er is een gratis proefperiode van 30 dagen beschikbaar, waarmee u tijdens de evaluatieperiode toegang hebt tot alle functies.
-5. **Kan ik Aspose.PDF integreren met cloudservices?**
-   Ja, Aspose biedt API's die naadloos samenwerken met diverse cloudplatforms voor verbeterd documentbeheer.
+
+**Wat is Aspose.PDF?**  
+Aspose.PDF is een krachtige bibliotheek voor het maken, bewerken en manipuleren van PDF-bestanden in .NET-toepassingen.
+
+**Kan ik Aspose.PDF in zowel Windows- als Linux-omgevingen gebruiken?**  
+Ja, Aspose.PDF ondersteunt platformonafhankelijke ontwikkeling met .NET Core.
+
+**Hoeveel kost de licentie?**  
+De prijzen variëren afhankelijk van de gebruiksbehoeften; controleer [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor details.
+
+**Is er een manier om Aspose.PDF te testen voordat ik het koop?**  
+Er is een gratis proefperiode van 30 dagen beschikbaar, waarmee u tijdens de evaluatieperiode toegang hebt tot alle functies.
+
+**Kan ik Aspose.PDF integreren met cloudservices?**  
+Ja, Aspose biedt API's die naadloos samenwerken met diverse cloudplatforms voor verbeterd documentbeheer.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)

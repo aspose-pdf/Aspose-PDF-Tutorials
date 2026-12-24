@@ -182,17 +182,17 @@ Hãy thử triển khai giải pháp này trong một trong các dự án của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF dành cho Java là gì?**  
-   Aspose.PDF for Java là một thư viện cho phép các nhà phát triển tạo, sửa đổi và trích xuất thông tin từ các tài liệu PDF theo cách lập trình.
+**Aspose.PDF dành cho Java là gì?**  
+Aspose.PDF for Java là một thư viện cho phép các nhà phát triển tạo, sửa đổi và trích xuất thông tin từ các tài liệu PDF theo cách lập trình.
 
-2. **Làm thế nào để thiết lập Aspose.PDF trong dự án của tôi?**  
-   Bao gồm nó như một phần phụ thuộc của Maven hoặc Gradle và đảm bảo bạn có giấy phép phù hợp nếu cần.
+**Làm thế nào để thiết lập Aspose.PDF trong dự án của tôi?**  
+Bao gồm nó như một phần phụ thuộc của Maven hoặc Gradle và đảm bảo bạn có giấy phép phù hợp nếu cần.
 
-3. **Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**  
-   Có, nhưng hãy đảm bảo có được giấy phép phù hợp từ [Đặt ra](https://purchase.aspose.com/buy).
+**Tôi có thể sử dụng Aspose.PDF cho các dự án thương mại không?**  
+Có, nhưng hãy đảm bảo có được giấy phép phù hợp từ [Đặt ra](https://purchase.aspose.com/buy).
 
-4. **Một số vấn đề thường gặp khi trích xuất văn bản từ tệp PDF là gì?**  
-   Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và thiếu phụ thuộc.
+**Một số vấn đề thường gặp khi trích xuất văn bản từ tệp PDF là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và thiếu phụ thuộc.
 
-5. **Làm thế nào để cải thiện hiệu suất của ứng dụng xử lý PDF?**  
-   Tối ưu hóa việc sử dụng bộ nhớ, xử lý theo từng đợt và cân nhắc các hoạt động không đồng bộ nếu có thể.
+**Làm thế nào để cải thiện hiệu suất của ứng dụng xử lý PDF?**  
+Tối ưu hóa việc sử dụng bộ nhớ, xử lý theo từng đợt và cân nhắc các hoạt động không đồng bộ nếu có thể.

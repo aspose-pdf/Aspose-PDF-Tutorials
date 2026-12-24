@@ -145,20 +145,20 @@ Pour une exploration plus approfondie, envisagez d'approfondir les fonctionnalit
 
 ## Section FAQ (H2)
 
-1. **Puis-je convertir plusieurs pages à la fois ?**
-   - Oui, parcourez la boucle `pdfDocument.Pages` collection pour traiter plusieurs pages.
-   
-2. **Comment puis-je modifier le format de sortie ?**
-   - Utilisez différentes classes d'appareils comme `JpegDevice`, `TiffDevice`, etc., pour d'autres formats.
+**Puis-je convertir plusieurs pages à la fois ?**  
+Oui, parcourez la boucle `pdfDocument.Pages` collection pour traiter plusieurs pages.
 
-3. **Que faire si la police par défaut n’est pas disponible sur mon système ?**
-   - Assurez-vous que la police spécifiée est installée ou intégrée dans votre application.
+**Comment puis-je modifier le format de sortie ?**  
+Utilisez différentes classes d'appareils comme `JpegDevice`, `TiffDevice`, etc., pour d'autres formats.
 
-4. **Comment puis-je améliorer la vitesse de conversion ?**
-   - Augmentez judicieusement les paramètres de résolution et traitez les documents par lots lorsque cela est possible.
+**Que faire si la police par défaut n’est pas disponible sur mon système ?**  
+Assurez-vous que la police spécifiée est installée ou intégrée dans votre application.
 
-5. **L'utilisation d'Aspose.PDF .NET est-elle gratuite ?**
-   - Une version d'essai gratuite est disponible, mais une licence est requise pour bénéficier de toutes les fonctionnalités sans limitations.
+**Comment puis-je améliorer la vitesse de conversion ?**  
+Augmentez judicieusement les paramètres de résolution et traitez les documents par lots lorsque cela est possible.
+
+**L'utilisation d'Aspose.PDF .NET est-elle gratuite ?**  
+Une version d'essai gratuite est disponible, mais une licence est requise pour bénéficier de toutes les fonctionnalités sans limitations.
 
 ## Ressources
 

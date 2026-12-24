@@ -188,16 +188,20 @@ Uygulamalarınızı daha da geliştirmek için form doldurma, metin çıkarma ve
 
 ## SSS Bölümü
 
-1. **Aspose.PDF for .NET nedir?**
-   - .NET uygulamalarında PDF dosyaları oluşturmak, değiştirmek ve optimize etmek için kapsamlı bir kütüphane.
-2. **Aspose.PDF'yi nasıl yüklerim?**
-   - Daha önce sunulan paket yöneticisi seçeneklerinden herhangi birini kullanarak projenize entegre edebilirsiniz.
-3. **Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve daha fazlası için benzer kütüphaneler sunuyor.
-4. **GSave/GRestore operatörleri ne için kullanılır?**
-   - PDF belgelerinin grafik durumunu yöneterek dönüşümlerin mevcut içerikle çakışmamasını sağlarlar.
-5. **PDF performansını nasıl daha da iyileştirebilirim?**
-   - Görüntü çözünürlüklerini azaltmayı, içeriği sıkıştırmayı veya Aspose.PDF'in yerleşik optimizasyon özelliklerini kullanmayı düşünün.
+**Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak, değiştirmek ve optimize etmek için kapsamlı bir kütüphane.
+
+**Aspose.PDF'yi nasıl yüklerim?**  
+Daha önce sunulan paket yöneticisi seçeneklerinden herhangi birini kullanarak projenize entegre edebilirsiniz.
+
+**Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası için benzer kütüphaneler sunuyor.
+
+**GSave/GRestore operatörleri ne için kullanılır?**  
+PDF belgelerinin grafik durumunu yöneterek dönüşümlerin mevcut içerikle çakışmamasını sağlarlar.
+
+**PDF performansını nasıl daha da iyileştirebilirim?**  
+Görüntü çözünürlüklerini azaltmayı, içeriği sıkıştırmayı veya Aspose.PDF'in yerleşik optimizasyon özelliklerini kullanmayı düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

@@ -139,20 +139,21 @@ Je hebt met succes geleerd hoe je PDF-metadata beheert met Aspose.PDF voor .NET.
 - Ontdek integratiemogelijkheden met cloudservices voor geautomatiseerde workflows.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.PDF in mijn project?**
-   - Gebruik de NuGet-pakketbeheerder, .NET CLI of Package Manager om Aspose.PDF aan uw oplossing toe te voegen.
 
-2. **Kan ik metagegevens bijwerken zonder een PDF-bestand te openen?**
-   - Nee, u moet het document openen met Aspose.PDF's `Document` klasse voordat u toegang krijgt tot de eigenschappen ervan.
+**Hoe installeer ik Aspose.PDF in mijn project?**  
+Gebruik de NuGet-pakketbeheerder, .NET CLI of Package Manager om Aspose.PDF aan uw oplossing toe te voegen.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het instellen van PDF-informatie?**
-   - Controleer of het PDF-bestand niet beschadigd is en of de paden naar de bestanden correct zijn opgegeven.
+**Kan ik metagegevens bijwerken zonder een PDF-bestand te openen?**  
+Nee, u moet het document openen met Aspose.PDF's `Document` klasse voordat u toegang krijgt tot de eigenschappen ervan.
 
-4. **Zit er een limiet aan het aantal documenten dat ik tegelijk kan verwerken?**
-   - Er is geen inherente limiet, maar de prestaties kunnen afnemen bij zeer grote batches of bestandsgroottes.
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van PDF-informatie?**  
+Controleer of het PDF-bestand niet beschadigd is en of de paden naar de bestanden correct zijn opgegeven.
 
-5. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.PDF?**
-   - Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) U kunt er een aanvragen op de Aspose-website.
+**Zit er een limiet aan het aantal documenten dat ik tegelijk kan verwerken?**  
+Er is geen inherente limiet, maar de prestaties kunnen afnemen bij zeer grote batches of bestandsgroottes.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.PDF?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) U kunt er een aanvragen op de Aspose-website.
 
 ## Bronnen
 - **Documentatie**Ontdek gedetailleerde handleidingen en API-referenties op [Aspose PDF .NET-documentatie](https://reference.aspose.com/pdf/net/).

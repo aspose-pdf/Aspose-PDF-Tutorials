@@ -183,20 +183,20 @@ Aspose.PDF for .NET 可以集成到众多应用程序中：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.PDF for .NET？**
-   - 一个使用 C# 以编程方式创建、编辑和操作 PDF 文件的库。
-   
-2. **我可以免费使用 Aspose.PDF 吗？**
-   - 是的，购买前可以使用试用版来测试其功能。
+**什么是 Aspose.PDF for .NET？**  
+一个使用 C# 以编程方式创建、编辑和操作 PDF 文件的库。
 
-3. **如何使用 Aspose.PDF 高效处理大型 PDF？**
-   - 使用异步方法并通过在使用后处置对象来管理内存。
+**我可以免费使用 Aspose.PDF 吗？**  
+是的，购买前可以使用试用版来测试其功能。
 
-4. **Aspose.PDF .NET 是否与所有版本的 .NET Framework 兼容？**
-   - 是的，它支持广泛的 .NET Framework 和 .NET Core 版本。
+**如何使用 Aspose.PDF 高效处理大型 PDF？**  
+使用异步方法并通过在使用后处置对象来管理内存。
 
-5. **在哪里可以找到有关使用 Aspose.PDF for .NET 的更多资源？**
-   - 检查 [官方文档](https://reference.aspose.com/pdf/net/) 和 [支持论坛](https://forum。aspose.com/c/pdf/10).
+**Aspose.PDF .NET 是否与所有版本的 .NET Framework 兼容？**  
+是的，它支持广泛的 .NET Framework 和 .NET Core 版本。
+
+**在哪里可以找到有关使用 Aspose.PDF for .NET 的更多资源？**  
+检查 [官方文档](https://reference.aspose.com/pdf/net/) 和 [支持论坛](https://forum。aspose.com/c/pdf/10).
 
 ## 资源
 - **文档：** [Aspose.PDF .NET文档](https://reference.aspose.com/pdf/net/)

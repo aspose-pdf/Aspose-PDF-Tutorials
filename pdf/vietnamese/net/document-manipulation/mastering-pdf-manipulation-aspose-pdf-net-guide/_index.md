@@ -179,16 +179,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản của Aspose.PDF ch
 **Kêu gọi hành động:** Khám phá tài liệu Aspose.PDF [đây](https://reference.aspose.com/pdf/net/) và bắt đầu áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-   - Sử dụng các phương pháp hiệu quả về bộ nhớ như `TextAbsorber` để trích xuất văn bản.
-2. **Aspose.PDF có thể hỗ trợ các hoạt động đa luồng không?**
-   - Có, nhưng phải đảm bảo tính an toàn của luồng khi thao tác các tài nguyên được chia sẻ.
-3. **Có những tùy chọn cấp phép nào cho Aspose.PDF?**
-   - Khám phá các bản dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ dựa trên nhu cầu của bạn.
-4. **Làm thế nào để chuyển đổi PDF sang các định dạng khác?**
-   - Sử dụng `SaveFormat` để chỉ định loại đầu ra như Word hoặc Excel trong quá trình chuyển đổi.
-5. **Có cộng đồng nào hỗ trợ cho các vấn đề liên quan đến Aspose.PDF không?**
-   - Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
+
+**Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng các phương pháp hiệu quả về bộ nhớ như `TextAbsorber` để trích xuất văn bản.
+
+**Aspose.PDF có thể hỗ trợ các hoạt động đa luồng không?**  
+Có, nhưng phải đảm bảo tính an toàn của luồng khi thao tác các tài nguyên được chia sẻ.
+
+**Có những tùy chọn cấp phép nào cho Aspose.PDF?**  
+Khám phá các bản dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ dựa trên nhu cầu của bạn.
+
+**Làm thế nào để chuyển đổi PDF sang các định dạng khác?**  
+Sử dụng `SaveFormat` để chỉ định loại đầu ra như Word hoặc Excel trong quá trình chuyển đổi.
+
+**Có cộng đồng nào hỗ trợ cho các vấn đề liên quan đến Aspose.PDF không?**  
+Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** Hướng dẫn toàn diện và tài liệu tham khảo API có sẵn tại [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).

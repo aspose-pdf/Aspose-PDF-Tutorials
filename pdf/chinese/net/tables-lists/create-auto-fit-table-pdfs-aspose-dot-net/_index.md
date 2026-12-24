@@ -161,20 +161,20 @@ doc.Save(dataDir);
 
 ## 常见问题解答部分
 
-1. **如果我的列没有按预期自动适应怎么办？**
-   - 确保你已设置 `ColumnAdjustment` 到 `AutoFitToWindow`。
+**如果我的列没有按预期自动适应怎么办？**  
+确保你已设置 `ColumnAdjustment` 到 `AutoFitToWindow`。
 
-2. **我可以自定义单元格内的字体样式吗？**
-   - 是的，使用 `TextFragment` 或者 `TextState` 对象以获得更多样式选项。
+**我可以自定义单元格内的字体样式吗？**  
+是的，使用 `TextFragment` 或者 `TextState` 对象以获得更多样式选项。
 
-3. **Aspose.PDF 的表格大小有限制吗？**
-   - 该库支持大型表，但性能可能因系统资源而异。
+**Aspose.PDF 的表格大小有限制吗？**  
+该库支持大型表，但性能可能因系统资源而异。
 
-4. **如何处理 PDF 安全功能（如加密）？**
-   - 参考 [Aspose 的文档](https://reference.aspose.com/pdf/net/) 以获得有关实施安全功能的指导。
+**如何处理 PDF 安全功能（如加密）？**  
+参考 [Aspose 的文档](https://reference.aspose.com/pdf/net/) 以获得有关实施安全功能的指导。
 
-5. **如果遇到问题，我可以在哪里获得支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 寻求社区和官方援助。
+**如果遇到问题，我可以在哪里获得支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 寻求社区和官方援助。
 
 ## 资源
 

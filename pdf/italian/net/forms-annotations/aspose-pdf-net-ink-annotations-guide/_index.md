@@ -140,16 +140,21 @@ Hai imparato a creare e configurare annotazioni a penna utilizzando Aspose.PDF p
 Integra questa funzionalità nei tuoi progetti o sperimenta diversi stili di annotazione per trovare quello più adatto alle tue esigenze.
 
 ## Sezione FAQ
-1. **Che cosa è un'annotazione a inchiostro?**
-   - Una funzionalità interattiva che consente agli utenti di disegnare a mano libera su una pagina PDF.
-2. **Posso personalizzare l'aspetto delle annotazioni in inchiostro?**
-   - Sì, è possibile regolare proprietà come colore, opacità e larghezza del bordo.
-3. **Come posso gestire più percorsi di inchiostro in un'unica annotazione?**
-   - Utilizzare un elenco per gestire diversi array di punti che rappresentano vari percorsi.
-4. **Quali sono alcuni problemi comuni quando si aggiungono annotazioni a penna?**
-   - Assicurarsi che le dimensioni della pagina siano impostate correttamente; in caso contrario, le annotazioni potrebbero non essere visualizzate come previsto.
-5. **Aspose.PDF per .NET è adatto ad applicazioni commerciali?**
-   - Certamente, soddisfa i requisiti aziendali con opzioni di supporto e licenza disponibili.
+
+**Che cosa è un'annotazione a inchiostro?**  
+Una funzionalità interattiva che consente agli utenti di disegnare a mano libera su una pagina PDF.
+
+**Posso personalizzare l'aspetto delle annotazioni in inchiostro?**  
+Sì, è possibile regolare proprietà come colore, opacità e larghezza del bordo.
+
+**Come posso gestire più percorsi di inchiostro in un'unica annotazione?**  
+Utilizzare un elenco per gestire diversi array di punti che rappresentano vari percorsi.
+
+**Quali sono alcuni problemi comuni quando si aggiungono annotazioni a penna?**  
+Assicurarsi che le dimensioni della pagina siano impostate correttamente; in caso contrario, le annotazioni potrebbero non essere visualizzate come previsto.
+
+**Aspose.PDF per .NET è adatto ad applicazioni commerciali?**  
+Certamente, soddisfa i requisiti aziendali con opzioni di supporto e licenza disponibili.
 
 ## Risorse
 - **Documentazione**: [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

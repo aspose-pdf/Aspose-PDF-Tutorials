@@ -125,20 +125,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membagi file PDF dari 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan selama pemisahan PDF?**
-   - Pastikan semua aliran dikelola dengan baik dan gunakan blok try-catch di sekitar operasi penting.
+**Bagaimana cara menangani kesalahan selama pemisahan PDF?**  
+Pastikan semua aliran dikelola dengan baik dan gunakan blok try-catch di sekitar operasi penting.
 
-2. **Bisakah saya membagi PDF menjadi beberapa file dengan memulai dari halaman yang berbeda?**
-   - Ya, dengan menggunakan PdfFileEditor `SplitToPages` metode dengan rentang halaman tertentu.
+**Bisakah saya membagi PDF menjadi beberapa file dengan memulai dari halaman yang berbeda?**  
+Ya, dengan menggunakan PdfFileEditor `SplitToPages` metode dengan rentang halaman tertentu.
 
-3. **Berapa jumlah halaman maksimum yang dapat saya tangani dalam satu operasi?**
-   - Aspose.PDF untuk .NET secara efisien mengelola dokumen besar; namun, pantau penggunaan memori untuk file yang sangat besar.
+**Berapa jumlah halaman maksimum yang dapat saya tangani dalam satu operasi?**  
+Aspose.PDF untuk .NET secara efisien mengelola dokumen besar; namun, pantau penggunaan memori untuk file yang sangat besar.
 
-4. **Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**
-   - Kunjungi situs web Aspose dan minta lisensi sementara melalui portal pembelian mereka.
+**Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**  
+Kunjungi situs web Aspose dan minta lisensi sementara melalui portal pembelian mereka.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi tentang manipulasi PDF?**
-   - Dokumentasi resmi Aspose.PDF menyediakan panduan lengkap dan contoh kode: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)
+**Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi tentang manipulasi PDF?**  
+Dokumentasi resmi Aspose.PDF menyediakan panduan lengkap dan contoh kode: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)
 
 ## Sumber daya
 

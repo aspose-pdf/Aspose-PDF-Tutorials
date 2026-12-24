@@ -177,16 +177,21 @@ Seguendo questa guida, hai imparato a creare e manipolare il testo ruotato in un
 - Per aumentare l'efficienza, valuta l'automazione dei processi di generazione dei PDF nelle tue applicazioni.
 
 ## Sezione FAQ
-1. **Posso ruotare il testo di qualsiasi angolazione?**
-   - Sì, il `Rotation` la proprietà supporta un'ampia gamma di angolazioni per soddisfare le tue esigenze.
-2. **Come posso modificare dinamicamente la dimensione del carattere?**
-   - Regolare il `FontSize` attributo all'interno del `TextState` oggetto per ogni frammento di testo.
-3. **Cosa succede se il testo ruotato si sovrappone ad altri elementi?**
-   - Sperimenta diverse posizioni di partenza o modifica il layout della pagina per evitare sovrapposizioni.
-4. **Esiste un modo per salvare i PDF in modalità batch?**
-   - Sebbene Aspose.PDF non supporti nativamente il salvataggio in batch, è possibile scorrere più documenti e applicare lo stesso processo a livello di programmazione.
-5. **Come posso gestire le licenze per uso commerciale?**
-   - Per progetti commerciali, acquista una licenza o contatta Aspose per maggiori dettagli sulle soluzioni aziendali.
+
+**Posso ruotare il testo di qualsiasi angolazione?**  
+Sì, il `Rotation` la proprietà supporta un'ampia gamma di angolazioni per soddisfare le tue esigenze.
+
+**Come posso modificare dinamicamente la dimensione del carattere?**  
+Regolare il `FontSize` attributo all'interno del `TextState` oggetto per ogni frammento di testo.
+
+**Cosa succede se il testo ruotato si sovrappone ad altri elementi?**  
+Sperimenta diverse posizioni di partenza o modifica il layout della pagina per evitare sovrapposizioni.
+
+**Esiste un modo per salvare i PDF in modalità batch?**  
+Sebbene Aspose.PDF non supporti nativamente il salvataggio in batch, è possibile scorrere più documenti e applicare lo stesso processo a livello di programmazione.
+
+**Come posso gestire le licenze per uso commerciale?**  
+Per progetti commerciali, acquista una licenza o contatta Aspose per maggiori dettagli sulle soluzioni aziendali.
 
 ## Risorse
 - **Documentazione:** [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

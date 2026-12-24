@@ -147,14 +147,18 @@ Explore further by integrating additional Aspose.PDF features into your projects
 Ready to try it out? Implement this solution in your next project and see the benefits of streamlined document conversion firsthand!
 
 ## FAQ Section
-1. **What is the best way to handle large SVG files during conversion?**
-   - Ensure proper memory management by disposing objects after use, and consider processing in chunks if feasible.
-2. **Can I customize page margins further?**
-   - Yes, you can set specific margin values as needed for your PDF output.
-3. **How do I troubleshoot scaling issues with SVG content?**
-   - Double-check `AdjustPageSize` settings and ensure no conflicting styles within the SVG itself.
-5. **Where can I find more resources on using Aspose.PDF for .NET?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
+
+**What is the best way to handle large SVG files during conversion?**  
+Ensure proper memory management by disposing objects after use, and consider processing in chunks if feasible.
+
+**Can I customize page margins further?**  
+Yes, you can set specific margin values as needed for your PDF output.
+
+**How do I troubleshoot scaling issues with SVG content?**  
+Double-check `AdjustPageSize` settings and ensure no conflicting styles within the SVG itself.
+
+**Where can I find more resources on using Aspose.PDF for .NET?**  
+Visit the [Aspose documentation](https://reference.aspose.com/pdf/net/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: [Aspose PDF Documentation](https://reference.aspose.com/pdf/net/)

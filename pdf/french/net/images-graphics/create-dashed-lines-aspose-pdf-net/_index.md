@@ -139,20 +139,21 @@ Dans ce tutoriel, vous avez appris à créer des lignes pointillées dans vos PD
 - Envisagez d’intégrer la génération de PDF dans des applications Web ou de bureau pour des cas d’utilisation plus larges.
 
 ## Section FAQ
-1. **Comment changer la couleur d'une ligne pointillée ?**
-   - Réglez le `GraphInfo.Color` propriété à tout valide `Aspose.Pdf.Color`.
 
-2. **Puis-je créer des lignes pointillées avec des motifs plus complexes ?**
-   - Oui, ajustez le `DashArray` tableau pour définir des modèles personnalisés.
+**Comment changer la couleur d'une ligne pointillée ?**  
+Réglez le `GraphInfo.Color` propriété à tout valide `Aspose.Pdf.Color`.
 
-3. **Que faire si mon document ne s'enregistre pas correctement ?**
-   - Assurez-vous que le chemin de votre fichier est correct et accessible en écriture, et vérifiez les éventuelles exceptions lors de l'enregistrement.
+**Puis-je créer des lignes pointillées avec des motifs plus complexes ?**  
+Oui, ajustez le `DashArray` tableau pour définir des modèles personnalisés.
 
-4. **Aspose.PDF est-il adapté à la génération de PDF à haut volume ?**
-   - Absolument ! Il est conçu pour la performance et l'évolutivité des applications d'entreprise.
+**Que faire si mon document ne s'enregistre pas correctement ?**  
+Assurez-vous que le chemin de votre fichier est correct et accessible en écriture, et vérifiez les éventuelles exceptions lors de l'enregistrement.
 
-5. **Comment gérer les problèmes de licence pendant le développement ?**
-   - Utilisez une licence temporaire pour tester entièrement les fonctionnalités sans limitations.
+**Aspose.PDF est-il adapté à la génération de PDF à haut volume ?**  
+Absolument ! Il est conçu pour la performance et l'évolutivité des applications d'entreprise.
+
+**Comment gérer les problèmes de licence pendant le développement ?**  
+Utilisez une licence temporaire pour tester entièrement les fonctionnalités sans limitations.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/)

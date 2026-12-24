@@ -105,16 +105,21 @@ Opanowałeś sposób konwersji obrazów CGM do PDF za pomocą Aspose.PDF dla .NE
 Gotowy, aby zacząć konwertować? Wdróż te kroki w swoim projekcie już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest plik CGM?**
-   - Metaplik grafiki komputerowej służący do przechowywania danych grafiki wektorowej.
-2. **Czy mogę konwertować inne formaty obrazów za pomocą Aspose.PDF?**
-   - Tak, Aspose.PDF obsługuje wiele formatów, takich jak TIFF, PNG i inne.
-3. **Jak efektywnie obsługiwać duże pliki?**
-   - W miarę możliwości stosuj metody oszczędzania pamięci oraz przetwarzanie wsadowe.
-4. **Co się stanie, jeśli moja licencja straci ważność w trakcie użytkowania?**
-   - Pamiętaj o odnowieniu lub przedłużeniu licencji, aby uniknąć przerw w świadczeniu usług.
-5. **Czy Aspose.PDF jest darmowy do użytku komercyjnego?**
-   - Dostępna jest wersja próbna, jednak do pełnego wykorzystania komercyjnego wymagana jest płatna licencja.
+
+**Czym jest plik CGM?**  
+Metaplik grafiki komputerowej służący do przechowywania danych grafiki wektorowej.
+
+**Czy mogę konwertować inne formaty obrazów za pomocą Aspose.PDF?**  
+Tak, Aspose.PDF obsługuje wiele formatów, takich jak TIFF, PNG i inne.
+
+**Jak efektywnie obsługiwać duże pliki?**  
+W miarę możliwości stosuj metody oszczędzania pamięci oraz przetwarzanie wsadowe.
+
+**Co się stanie, jeśli moja licencja straci ważność w trakcie użytkowania?**  
+Pamiętaj o odnowieniu lub przedłużeniu licencji, aby uniknąć przerw w świadczeniu usług.
+
+**Czy Aspose.PDF jest darmowy do użytku komercyjnego?**  
+Dostępna jest wersja próbna, jednak do pełnego wykorzystania komercyjnego wymagana jest płatna licencja.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

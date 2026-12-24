@@ -151,16 +151,21 @@ Most már megismerkedtél az Aspose.PDF .NET megvalósításával a nyomtatási 
 Vigye tovább ezeket a lépéseket az Aspose.PDF könyvtár további funkcióinak felfedezésével, például a PDF konvertálásával és szerkesztésével, hogy teljes mértékben kihasználhassa a benne rejlő lehetőségeket.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF .NET?**
-   - Ez egy átfogó könyvtár PDF fájlok kezeléséhez és manipulálásához .NET alkalmazásokon belül.
-2. **Hogyan kezeljem a nyomtatási feladatok kivételeit?**
-   - Használd a `PrintStatus` tulajdona `PdfViewer` a nyomtatás során felmerülő hibák ellenőrzésére és kezelésére.
-3. **Használhatom az Aspose.PDF-et különböző programozási nyelvekkel?**
-   - Igen, több platformot is támogat, beleértve a Java, C++ és Python nyelveket.
-4. **Milyen előnyei vannak a megszemélyesítés használatának a nyomtatásban?**
-   - A megszemélyesítés lehetővé teszi a feladatok meghatározott felhasználói engedélyekkel történő futtatását, ami fokozza a biztonságot.
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.PDF használatakor?**
-   - A memóriahasználat hatékony kezelése az objektumok használat utáni eltávolításával, valamint aszinkron műveletek megfontolása nagy fájlok esetén.
+
+**Mi az Aspose.PDF .NET?**  
+Ez egy átfogó könyvtár PDF fájlok kezeléséhez és manipulálásához .NET alkalmazásokon belül.
+
+**Hogyan kezeljem a nyomtatási feladatok kivételeit?**  
+Használd a `PrintStatus` tulajdona `PdfViewer` a nyomtatás során felmerülő hibák ellenőrzésére és kezelésére.
+
+**Használhatom az Aspose.PDF-et különböző programozási nyelvekkel?**  
+Igen, több platformot is támogat, beleértve a Java, C++ és Python nyelveket.
+
+**Milyen előnyei vannak a megszemélyesítés használatának a nyomtatásban?**  
+A megszemélyesítés lehetővé teszi a feladatok meghatározott felhasználói engedélyekkel történő futtatását, ami fokozza a biztonságot.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.PDF használatakor?**  
+A memóriahasználat hatékony kezelése az objektumok használat utáni eltávolításával, valamint aszinkron műveletek megfontolása nagy fájlok esetén.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

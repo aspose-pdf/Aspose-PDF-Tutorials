@@ -133,16 +133,21 @@ objConverter.Close();
 嘗試在您的專案中實施此解決方案，看看它如何簡化您的文件處理任務！
 
 ## 常見問題部分
-1. **如何將 PDF 頁面轉換為 PNG 而不是 JPEG？**
-   - 使用 `ImageFormat.Png` 呼叫時 `GetNextImage()` 用於 PNG 輸出。
-2. **Aspose.PDF 可以免費使用嗎？**
-   - 可以免費試用，但附加功能需要許可證。
-3. **我可以轉換受密碼保護的 PDF 嗎？**
-   - 是的，使用以下方式提供密碼 `BindPdf` 透過一個接受它的重載。
-4. **如果我的影像模糊，我該怎麼辦？**
-   - 轉換前調整影像解析度設定以獲得更好的品質。
-5. **如何將 Aspose.PDF 與其他系統整合？**
-   - 探索 REST API 或使用 Aspose Cloud 服務實現整合可能性。
+
+**如何將 PDF 頁面轉換為 PNG 而不是 JPEG？**  
+使用 `ImageFormat.Png` 呼叫時 `GetNextImage()` 用於 PNG 輸出。
+
+**Aspose.PDF 可以免費使用嗎？**  
+可以免費試用，但附加功能需要許可證。
+
+**我可以轉換受密碼保護的 PDF 嗎？**  
+是的，使用以下方式提供密碼 `BindPdf` 透過一個接受它的重載。
+
+**如果我的影像模糊，我該怎麼辦？**  
+轉換前調整影像解析度設定以獲得更好的品質。
+
+**如何將 Aspose.PDF 與其他系統整合？**  
+探索 REST API 或使用 Aspose Cloud 服務實現整合可能性。
 
 ## 資源
 - [文件](https://reference.aspose.com/pdf/net/)

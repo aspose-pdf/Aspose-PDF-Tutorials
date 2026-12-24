@@ -132,16 +132,20 @@ Trong hướng dẫn này, bạn đã học cách di chuyển các trường bi�
   
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể di chuyển nhiều trường cùng lúc không?**
-   - Có, bạn có thể lặp lại một tập hợp các trường để điều chỉnh vị trí của chúng cùng một lúc.
-2. **Nếu vị trí mới nằm ngoài ranh giới trang thì sao?**
-   - Đảm bảo tọa độ của bạn nằm trong kích thước của trang PDF để tránh các vấn đề về bố cục.
-3. **Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**
-   - Sử dụng `Document.Decrypt()` trước khi thực hiện thay đổi, với điều kiện bạn có quyền truy cập.
-4. **Có thể thực hiện việc này với các tệp PDF được tạo bằng phần mềm khác không?**
-   - Có, Aspose.PDF hỗ trợ nhiều định dạng PDF từ nhiều ứng dụng khác nhau.
-5. **Có thể khôi phục lại vị trí của các trường không?**
-   - Theo dõi tọa độ gốc hoặc lưu phiên bản để hoàn nguyên những thay đổi nếu cần thiết.
+**Tôi có thể di chuyển nhiều trường cùng lúc không?**  
+Có, bạn có thể lặp lại một tập hợp các trường để điều chỉnh vị trí của chúng cùng một lúc.
+
+**Nếu vị trí mới nằm ngoài ranh giới trang thì sao?**  
+Đảm bảo tọa độ của bạn nằm trong kích thước của trang PDF để tránh các vấn đề về bố cục.
+
+**Tôi phải xử lý các tệp PDF được mã hóa như thế nào?**  
+Sử dụng `Document.Decrypt()` trước khi thực hiện thay đổi, với điều kiện bạn có quyền truy cập.
+
+**Có thể thực hiện việc này với các tệp PDF được tạo bằng phần mềm khác không?**  
+Có, Aspose.PDF hỗ trợ nhiều định dạng PDF từ nhiều ứng dụng khác nhau.
+
+**Có thể khôi phục lại vị trí của các trường không?**  
+Theo dõi tọa độ gốc hoặc lưu phiên bản để hoàn nguyên những thay đổi nếu cần thiết.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)

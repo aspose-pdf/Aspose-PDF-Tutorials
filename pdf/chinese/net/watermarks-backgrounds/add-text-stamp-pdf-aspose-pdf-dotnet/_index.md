@@ -142,16 +142,20 @@ Install-Package Aspose.PDF
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.PDF 的系统要求是什么？**
-   - 需要 .NET Framework 4.0+ 或 .NET Core/.NET 5+。
-2. **我可以添加图像而不是文本作为印章吗？**
-   - 是的，你可以使用 `stamp.BindImage` 设置图像印章。
-3. **如何从 PDF 中删除图章？**
-   - Aspose.PDF 不直接支持删除印章；请考虑重新处理文档而不添加不需要的印章。
-4. **使用 Aspose.PDF for .NET 时文件大小有限制吗？**
-   - 虽然通常很强大，但对于非常大的文件，性能可能会有所不同。
-5. **在哪里可以找到更详细的文档？**
-   - 访问 [Aspose PDF文档](https://reference。aspose.com/pdf/net/).
+**使用 Aspose.PDF 的系统要求是什么？**  
+需要 .NET Framework 4.0+ 或 .NET Core/.NET 5+。
+
+**我可以添加图像而不是文本作为印章吗？**  
+是的，你可以使用 `stamp.BindImage` 设置图像印章。
+
+**如何从 PDF 中删除图章？**  
+Aspose.PDF 不直接支持删除印章；请考虑重新处理文档而不添加不需要的印章。
+
+**使用 Aspose.PDF for .NET 时文件大小有限制吗？**  
+虽然通常很强大，但对于非常大的文件，性能可能会有所不同。
+
+**在哪里可以找到更详细的文档？**  
+访问 [Aspose PDF文档](https://reference。aspose.com/pdf/net/).
 
 ## 资源
 - **文档**： [Aspose PDF for .NET 文档](https://reference.aspose.com/pdf/net/)

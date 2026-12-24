@@ -188,20 +188,20 @@ Para aprimorar ainda mais suas habilidades, explore recursos adicionais do Aspos
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos PDF grandes de forma eficiente?**
-   - Use processamento em lote e otimize técnicas de gerenciamento de memória para garantir um desempenho suave.
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Use processamento em lote e otimize técnicas de gerenciamento de memória para garantir um desempenho suave.
 
-2. **Posso extrair imagens e texto de um PDF usando o Aspose.PDF para Java?**
-   - Sim, o Aspose.PDF suporta extração de imagens; consulte a documentação oficial para obter orientações.
+**Posso extrair imagens e texto de um PDF usando o Aspose.PDF para Java?**  
+Sim, o Aspose.PDF suporta extração de imagens; consulte a documentação oficial para obter orientações.
 
-3. **O que devo fazer se o texto extraído não estiver formatado corretamente?**
-   - Revise seu código para verificar se há algum parâmetro ausente que possa afetar a formatação e garantir o uso correto do `TextAbsorber` aula.
+**O que devo fazer se o texto extraído não estiver formatado corretamente?**  
+Revise seu código para verificar se há algum parâmetro ausente que possa afetar a formatação e garantir o uso correto do `TextAbsorber` aula.
 
-4. **Quanto tempo dura uma licença temporária e ela pode ser renovada?**
-   - Uma licença temporária normalmente dura 30 dias, mas pode ser renovada mediante solicitação pelo site da Aspose.
+**Quanto tempo dura uma licença temporária e ela pode ser renovada?**  
+Uma licença temporária normalmente dura 30 dias, mas pode ser renovada mediante solicitação pelo site da Aspose.
 
-5. **Há suporte disponível caso eu encontre problemas com o Aspose.PDF para Java?**
-   - Sim, você pode acessar os fóruns da comunidade ou entrar em contato com o suporte profissional da Aspose para obter assistência.
+**Há suporte disponível caso eu encontre problemas com o Aspose.PDF para Java?**  
+Sim, você pode acessar os fóruns da comunidade ou entrar em contato com o suporte profissional da Aspose para obter assistência.
 
 ## Recursos
 

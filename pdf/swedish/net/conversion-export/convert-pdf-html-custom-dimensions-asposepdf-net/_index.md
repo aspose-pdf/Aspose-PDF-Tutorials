@@ -175,20 +175,20 @@ Som nästa steg, utforska ytterligare funktioner som erbjuds av Aspose.PDF eller
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF för .NET?**
-   - Aspose.PDF för .NET är ett bibliotek som låter utvecklare skapa, modifiera och konvertera PDF-filer i .NET-applikationer.
-   
-2. **Kan jag anpassa sidkantlinjens stil när jag konverterar PDF-filer till HTML?**
-   - Ja, du kan konfigurera olika kantstilar med hjälp av `HtmlSaveOptions`.
+**Vad är Aspose.PDF för .NET?**  
+Aspose.PDF för .NET är ett bibliotek som låter utvecklare skapa, modifiera och konvertera PDF-filer i .NET-applikationer.
 
-3. **Hur hanterar jag stora PDF-dokument under konvertering?**
-   - Använd minneseffektiva tekniker som `MemoryStream` och batchbearbetning.
+**Kan jag anpassa sidkantlinjens stil när jag konverterar PDF-filer till HTML?**  
+Ja, du kan konfigurera olika kantstilar med hjälp av `HtmlSaveOptions`.
 
-4. **Är Aspose.PDF för .NET kompatibelt med alla .NET-versioner?**
-   - Den stöder både .NET Framework och .NET Core, men kontrollera alltid den senaste kompatibilitetsinformationen på deras dokumentationssida.
+**Hur hanterar jag stora PDF-dokument under konvertering?**  
+Använd minneseffektiva tekniker som `MemoryStream` och batchbearbetning.
 
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för hjälp från experter i samhället och Aspose-personal.
+**Är Aspose.PDF för .NET kompatibelt med alla .NET-versioner?**  
+Den stöder både .NET Framework och .NET Core, men kontrollera alltid den senaste kompatibilitetsinformationen på deras dokumentationssida.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för hjälp från experter i samhället och Aspose-personal.
 
 ## Resurser
 

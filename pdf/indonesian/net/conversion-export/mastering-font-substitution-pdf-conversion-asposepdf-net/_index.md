@@ -169,20 +169,20 @@ Siap untuk membawa keterampilan manajemen PDF Anda ke tingkat berikutnya? Terapk
 
 ## Bagian FAQ
 
-1. **Apa itu substitusi font?**
-   - Substitusi font mengganti font yang tidak tersedia dengan alternatif yang ditentukan, mempertahankan tampilan dokumen.
+**Apa itu substitusi font?**  
+Substitusi font mengganti font yang tidak tersedia dengan alternatif yang ditentukan, mempertahankan tampilan dokumen.
 
-2. **Bagaimana cara mengonversi PDF menggunakan Aspose.PDF .NET?**
-   - Gunakan `Convert` metode untuk mengubah dokumen Anda ke format seperti PDF/A-1b.
+**Bagaimana cara mengonversi PDF menggunakan Aspose.PDF .NET?**  
+Gunakan `Convert` metode untuk mengubah dokumen Anda ke format seperti PDF/A-1b.
 
-3. **Bisakah Aspose.PDF menangani dokumen besar secara efisien?**
-   - Ya, dengan manajemen sumber daya dan strategi penanganan kesalahan yang tepat.
+**Bisakah Aspose.PDF menangani dokumen besar secara efisien?**  
+Ya, dengan manajemen sumber daya dan strategi penanganan kesalahan yang tepat.
 
-4. **Apa lisensi sementara untuk Aspose.PDF .NET?**
-   - Lisensi sementara menyediakan akses tambahan di luar masa uji coba gratis, berguna selama fase pengembangan.
+**Apa lisensi sementara untuk Aspose.PDF .NET?**  
+Lisensi sementara menyediakan akses tambahan di luar masa uji coba gratis, berguna selama fase pengembangan.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF?**
-   - Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) dan menjelajahi forum mereka untuk mendapatkan dukungan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.PDF?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) dan menjelajahi forum mereka untuk mendapatkan dukungan.
 
 ## Sumber daya
 

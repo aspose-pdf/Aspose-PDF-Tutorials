@@ -129,20 +129,20 @@ Tekintse meg a kiterjedt dokumentációt, vagy kísérletezzen más funkciókkal
 
 ## GYIK szekció
 
-1. **Mik azok az XMP metaadatok?**
-   - Az XMP (Extensible Metadata Platform) egy szabvány a digitális dokumentumok és média metainformációinak kezelésére.
+**Mik azok az XMP metaadatok?**  
+Az XMP (Extensible Metadata Platform) egy szabvány a digitális dokumentumok és média metainformációinak kezelésére.
 
-2. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Használjon hatékony fájlkezelési gyakorlatokat, csak a dokumentum legszükségesebb részeit töltse be, amikor csak lehetséges, és gondoskodjon az objektumok megfelelő megsemmisítéséről.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon hatékony fájlkezelési gyakorlatokat, csak a dokumentum legszükségesebb részeit töltse be, amikor csak lehetséges, és gondoskodjon az objektumok megfelelő megsemmisítéséről.
 
-3. **Módosíthatom a PDF-ben található meglévő metaadatokat az Aspose.PDF segítségével?**
-   - Igen, olvashatja és felülírhatja a PDF dokumentumon belüli meglévő metaadatmezőket.
+**Módosíthatom a PDF-ben található meglévő metaadatokat az Aspose.PDF segítségével?**  
+Igen, olvashatja és felülírhatja a PDF dokumentumon belüli meglévő metaadatmezőket.
 
-4. **Milyen gyakori hibák fordulnak elő az XMP metaadatok beállításakor?**
-   - Gyakori problémák közé tartozik a helytelen névtér-regisztráció vagy a nem létező metaadat-tulajdonságok elérésére tett kísérlet.
+**Milyen gyakori hibák fordulnak elő az XMP metaadatok beállításakor?**  
+Gyakori problémák közé tartozik a helytelen névtér-regisztráció vagy a nem létező metaadat-tulajdonságok elérésére tett kísérlet.
 
-5. **Van támogatás több PDF kötegelt feldolgozásához?**
-   - Az Aspose.PDF támogatja a PDF fájlok könyvtárain való iterációt és a műveletek cikluson belüli alkalmazását, lehetővé téve a kötegelt feldolgozást.
+**Van támogatás több PDF kötegelt feldolgozásához?**  
+Az Aspose.PDF támogatja a PDF fájlok könyvtárain való iterációt és a műveletek cikluson belüli alkalmazását, lehetővé téve a kötegelt feldolgozást.
 
 ## Erőforrás
 

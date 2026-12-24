@@ -148,19 +148,19 @@ Készen áll a megoldás megvalósítására? Kezdje a környezet beállításá
 
 ## GYIK szekció
 
-1. **Mi az a PDF/UA?**
+**Mi az a PDF/UA?**  
 A PDF/UA szabvány meghatározza a PDF dokumentumok univerzálisan hozzáférhetővé tételének követelményeit, különösen a fogyatékkal élők számára.
 
-2. **Érvényesíthetem a PDF/UA szabvány más verzióit?**
+**Érvényesíthetem a PDF/UA szabvány más verzióit?**  
 Igen, az Aspose.PDF számos verziót támogat; további részletekért tekintse meg a dokumentációt.
 
-3. **Hogyan kezeljem a nagy PDF fájlokat az ellenőrzés során?**
+**Hogyan kezeljem a nagy PDF fájlokat az ellenőrzés során?**  
 Győződjön meg arról, hogy elegendő rendszererőforrással rendelkezik, és szükség esetén fontolja meg a feladatok lebontását.
 
-4. **Van támogatás az Aspose.PDF használatához?**
+**Van támogatás az Aspose.PDF használatához?**  
 Igen, látogassa meg [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) segítségért.
 
-5. **Integrálhatom ezt az érvényesítési folyamatot a meglévő szoftverembe?**
+**Integrálhatom ezt az érvényesítési folyamatot a meglévő szoftverembe?**  
 A könyvtár természetesen zökkenőmentesen integrálható .NET alkalmazásokkal és szolgáltatásokkal.
 
 ## Erőforrás

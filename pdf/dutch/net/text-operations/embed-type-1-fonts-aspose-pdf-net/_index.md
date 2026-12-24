@@ -143,20 +143,20 @@ Klaar om je PDF-verwerkingsvaardigheden naar een hoger niveau te tillen? Experim
 
 ## FAQ-sectie
 
-1. **Wat is een Type 1-lettertype?**
-   - Een Type 1-lettertype is een door Adobe ontwikkeld schaalbaar lettertypeformaat dat veel wordt gebruikt voor professioneel zetwerk en documentvoorbereiding.
+**Wat is een Type 1-lettertype?**  
+Een Type 1-lettertype is een door Adobe ontwikkeld schaalbaar lettertypeformaat dat veel wordt gebruikt voor professioneel zetwerk en documentvoorbereiding.
 
-2. **Waarom moet ik lettertypen in mijn PDF's insluiten?**
-   - Door lettertypen in te sluiten, worden uw documenten op alle apparaten consistent weergegeven en blijft de gewenste weergave behouden.
+**Waarom moet ik lettertypen in mijn PDF's insluiten?**  
+Door lettertypen in te sluiten, worden uw documenten op alle apparaten consistent weergegeven en blijft de gewenste weergave behouden.
 
-3. **Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen voordat u besluit tot aankoop of een tijdelijke licentie.
+**Kan ik Aspose.PDF gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen voordat u besluit tot aankoop of een tijdelijke licentie.
 
-4. **Wat moet ik doen als mijn lettertypen niet correct worden ingesloten?**
-   - Controleer of er lettertypebestanden ontbreken en zorg dat de paden naar uw documenten correct zijn.
+**Wat moet ik doen als mijn lettertypen niet correct worden ingesloten?**  
+Controleer of er lettertypebestanden ontbreken en zorg dat de paden naar uw documenten correct zijn.
 
-5. **Welke invloed heeft het insluiten van lettertypen op de PDF-grootte?**
-   - Het insluiten van lettertypen kan de bestandsgrootte weliswaar vergroten, maar het zorgt ervoor dat het document op consistente en betrouwbare wijze wordt weergegeven.
+**Welke invloed heeft het insluiten van lettertypen op de PDF-grootte?**  
+Het insluiten van lettertypen kan de bestandsgrootte weliswaar vergroten, maar het zorgt ervoor dat het document op consistente en betrouwbare wijze wordt weergegeven.
 
 ## Bronnen
 

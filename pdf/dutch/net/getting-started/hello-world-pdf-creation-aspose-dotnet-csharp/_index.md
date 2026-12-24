@@ -156,20 +156,20 @@ Gefeliciteerd! Je hebt zojuist je eerste PDF-document met de tekst "Hallo wereld
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.PDF?**
-   - Een krachtige bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
+**Wat is Aspose.PDF?**  
+Een krachtige bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
 
-2. **Hoe installeer ik Aspose.PDF in mijn project?**
-   - Gebruik NuGet Package Manager, .NET CLI of de Package Manager Console zoals eerder beschreven.
+**Hoe installeer ik Aspose.PDF in mijn project?**  
+Gebruik NuGet Package Manager, .NET CLI of de Package Manager Console zoals eerder beschreven.
 
-3. **Kan ik Aspose.PDF zonder licentie gebruiken?**
-   - U kunt beginnen met een gratis proefperiode om de functies te testen, maar voor commercieel gebruik is een geldige licentie vereist.
+**Kan ik Aspose.PDF zonder licentie gebruiken?**  
+U kunt beginnen met een gratis proefperiode om de functies te testen, maar voor commercieel gebruik is een geldige licentie vereist.
 
-4. **Waar kan ik meer geavanceerde voorbeelden vinden van het gebruik van Aspose.PDF?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/pdf/net/) of verken communityforums voor gedeelde codefragmenten en oplossingen.
+**Waar kan ik meer geavanceerde voorbeelden vinden van het gebruik van Aspose.PDF?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/pdf/net/) of verken communityforums voor gedeelde codefragmenten en oplossingen.
 
-5. **Welke PDF-bewerkingen kan ik uitvoeren met Aspose.PDF?**
-   - Naast het maken van eenvoudige tekstdocumenten kunt u ook bestaande PDF's bewerken, afbeeldingen en grafieken toevoegen, pagina's beheren en nog veel meer.
+**Welke PDF-bewerkingen kan ik uitvoeren met Aspose.PDF?**  
+Naast het maken van eenvoudige tekstdocumenten kunt u ook bestaande PDF's bewerken, afbeeldingen en grafieken toevoegen, pagina's beheren en nog veel meer.
 
 ## Bronnen
 

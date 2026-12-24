@@ -150,16 +150,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.PDF
 **Langkah Berikutnya**Bereksperimenlah dengan fitur-fitur tambahan yang ditawarkan oleh Aspose.PDF, seperti pembuatan formulir atau tanda tangan digital, untuk lebih memperluas kemampuan pemrosesan dokumen Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengatur bahasa untuk PDF saya menggunakan Aspose.PDF?**
-   - Menggunakan `SetLanguage("en-US")` pada `ITaggedContent` obyek.
-2. **Bisakah saya menambahkan beberapa bagian dalam satu dokumen PDF?**
-   - Ya, buat dan tambahkan beberapa `SectElement` objek ke elemen akar.
-3. **Apa saja tag khusus yang dipakai di Aspose.PDF?**
-   - Mereka mendefinisikan peran semantik dalam konten Anda, membantu alat aksesibilitas.
-4. **Apakah mungkin untuk menyimpan PDF dengan metadata tertentu menggunakan Aspose.PDF?**
-   - Ya, Anda dapat mengatur berbagai properti metadata sebelum menyimpan dokumen.
-5. **Dapatkah saya menggunakan Aspose.PDF dalam proyek komersial?**
-   - Tentu saja, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan komersial.
+
+**Bagaimana cara mengatur bahasa untuk PDF saya menggunakan Aspose.PDF?**  
+Menggunakan `SetLanguage("en-US")` pada `ITaggedContent` obyek.
+
+**Bisakah saya menambahkan beberapa bagian dalam satu dokumen PDF?**  
+Ya, buat dan tambahkan beberapa `SectElement` objek ke elemen akar.
+
+**Apa saja tag khusus yang dipakai di Aspose.PDF?**  
+Mereka mendefinisikan peran semantik dalam konten Anda, membantu alat aksesibilitas.
+
+**Apakah mungkin untuk menyimpan PDF dengan metadata tertentu menggunakan Aspose.PDF?**  
+Ya, Anda dapat mengatur berbagai properti metadata sebelum menyimpan dokumen.
+
+**Dapatkah saya menggunakan Aspose.PDF dalam proyek komersial?**  
+Tentu saja, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan komersial.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

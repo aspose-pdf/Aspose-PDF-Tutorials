@@ -142,16 +142,20 @@ using (var formEditor = new FormEditor())
 
 ## FAQ 섹션
 
-1. **Aspose.PDF의 FormEditor란 무엇인가요?**
-   - PDF 문서 내의 양식 필드를 조작할 수 있는 객체입니다.
-2. **Aspose.PDF를 사용하여 여러 텍스트 필드를 한 번에 복사할 수 있나요?**
-   - 네, 전화로요 `CopyOuterField` 다른 필드 이름과 인덱스에 대해 여러 번.
-3. **필드를 복사할 때 오류를 어떻게 처리합니까?**
-   - 파일 작업 중 예외를 관리하기 위해 try-catch 블록을 구현합니다.
-4. **처리할 수 있는 PDF 크기에 제한이 있나요?**
-   - 일반적으로 Aspose.PDF는 대용량 파일을 효율적으로 처리할 수 있습니다. 하지만 매우 큰 문서의 경우 메모리 관리가 중요합니다.
-5. **Aspose.PDF를 다른 프로그래밍 언어로 사용할 수 있나요?**
-   - 네, Aspose는 Java, C++ 등을 위한 라이브러리를 제공합니다. 확인해 보세요. [선적 서류 비치](https://reference.aspose.com/pdf/net/) 자세한 내용은.
+**Aspose.PDF의 FormEditor란 무엇인가요?**  
+PDF 문서 내의 양식 필드를 조작할 수 있는 객체입니다.
+
+**Aspose.PDF를 사용하여 여러 텍스트 필드를 한 번에 복사할 수 있나요?**  
+네, 전화로요 `CopyOuterField` 다른 필드 이름과 인덱스에 대해 여러 번.
+
+**필드를 복사할 때 오류를 어떻게 처리합니까?**  
+파일 작업 중 예외를 관리하기 위해 try-catch 블록을 구현합니다.
+
+**처리할 수 있는 PDF 크기에 제한이 있나요?**  
+일반적으로 Aspose.PDF는 대용량 파일을 효율적으로 처리할 수 있습니다. 하지만 매우 큰 문서의 경우 메모리 관리가 중요합니다.
+
+**Aspose.PDF를 다른 프로그래밍 언어로 사용할 수 있나요?**  
+네, Aspose는 Java, C++ 등을 위한 라이브러리를 제공합니다. 확인해 보세요. [선적 서류 비치](https://reference.aspose.com/pdf/net/) 자세한 내용은.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드 및 API 참조 [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/).

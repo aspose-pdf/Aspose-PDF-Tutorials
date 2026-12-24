@@ -152,16 +152,20 @@ Készen állsz arra, hogy ezt a megoldást egy projektben megvalósítsd? Prób�
 
 ## GYIK szekció
 
-1. **Ki tudok nyerni képeket jelszóval védett PDF fájlokból az Aspose.PDF for .NET segítségével?** 
-   Igen, a dokumentum kötésekor a helyes jelszó megadásával.
-2. **Milyen képformátumokban menthetem el a kivágott képeket?** 
-   Az igényeidnek megfelelően megadhatsz olyan formátumokat, mint a JPEG, PNG stb.
-3. **Hogyan kezeljem a hibákat a kivonás során?** 
-   Implementáljon try-catch blokkokat a kinyerési logika köré a kivételek szabályos kezelése érdekében.
-4. **Lehetséges csak bizonyos oldalakat kinyerni?**
-   Igen, állítsa be az oldaltartományt a következővel: `pdfExtractor.StartPage` és `pdfExtractor.EndPage`.
-5. **Mi van, ha más médiatípusokat kell kinyernem egy PDF-ből?** 
-   Az Aspose.PDF támogatja a szöveg, mellékletek és egyebek kinyerését; a részletekért lásd a dokumentációjukat.
+**Ki tudok nyerni képeket jelszóval védett PDF fájlokból az Aspose.PDF for .NET segítségével?**  
+Igen, a dokumentum kötésekor a helyes jelszó megadásával.
+
+**Milyen képformátumokban menthetem el a kivágott képeket?**  
+Az igényeidnek megfelelően megadhatsz olyan formátumokat, mint a JPEG, PNG stb.
+
+**Hogyan kezeljem a hibákat a kivonás során?**  
+Implementáljon try-catch blokkokat a kinyerési logika köré a kivételek szabályos kezelése érdekében.
+
+**Lehetséges csak bizonyos oldalakat kinyerni?**  
+Igen, állítsa be az oldaltartományt a következővel: `pdfExtractor.StartPage` és `pdfExtractor.EndPage`.
+
+**Mi van, ha más médiatípusokat kell kinyernem egy PDF-ből?**  
+Az Aspose.PDF támogatja a szöveg, mellékletek és egyebek kinyerését; a részletekért lásd a dokumentációjukat.
 
 ## Erőforrás
 - [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

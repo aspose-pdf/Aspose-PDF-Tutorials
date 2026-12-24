@@ -167,20 +167,20 @@ Sẵn sàng thử chưa? Áp dụng các kỹ thuật này vào dự án của b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể tùy chỉnh thêm giao diện của con dấu hình ảnh như thế nào?**
-   - Khám phá thêm các tùy chọn cấu hình như kiểu đường viền, điều chỉnh màu sắc và cài đặt căn chỉnh.
+**Tôi có thể tùy chỉnh thêm giao diện của con dấu hình ảnh như thế nào?**  
+Khám phá thêm các tùy chọn cấu hình như kiểu đường viền, điều chỉnh màu sắc và cài đặt căn chỉnh.
 
-2. **Tôi có thể dán nhiều tem cùng một lúc không?**
-   - Có, hãy lặp lại qua các trang và thêm nhiều tem khác nhau vào từng trang nếu cần.
+**Tôi có thể dán nhiều tem cùng một lúc không?**  
+Có, hãy lặp lại qua các trang và thêm nhiều tem khác nhau vào từng trang nếu cần.
 
-3. **Nếu tệp PDF của tôi có dung lượng rất lớn thì sao?**
-   - Hãy cân nhắc xử lý chúng theo từng phần hoặc sử dụng các phương pháp tiết kiệm bộ nhớ của Aspose.
+**Nếu tệp PDF của tôi có dung lượng rất lớn thì sao?**  
+Hãy cân nhắc xử lý chúng theo từng phần hoặc sử dụng các phương pháp tiết kiệm bộ nhớ của Aspose.
 
-4. **Có giới hạn số lượng tem hình ảnh tôi có thể sử dụng không?**
-   - Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo kích thước và độ phức tạp của tài liệu.
+**Có giới hạn số lượng tem hình ảnh tôi có thể sử dụng không?**  
+Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo kích thước và độ phức tạp của tài liệu.
 
-5. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình đóng dấu như thế nào?**
-   - Triển khai xử lý ngoại lệ phù hợp để nắm bắt và giải quyết các vấn đề như lỗi truy cập tệp hoặc đường dẫn không hợp lệ.
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình đóng dấu như thế nào?**  
+Triển khai xử lý ngoại lệ phù hợp để nắm bắt và giải quyết các vấn đề như lỗi truy cập tệp hoặc đường dẫn không hợp lệ.
 
 ## Tài nguyên
 

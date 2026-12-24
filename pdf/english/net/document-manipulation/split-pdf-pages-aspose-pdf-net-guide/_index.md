@@ -100,16 +100,21 @@ To optimize performance when working with PDFs:
 This guide equips you with the tools to efficiently split PDF pages using Aspose.PDF for .NET. This functionality enhances document management and offers flexibility in content delivery. Consider exploring more advanced features of Aspose.PDF or integrating it with other systems like databases or web applications as your next step.
 
 ## FAQ Section
-1. **What is the minimum requirement to use Aspose.PDF for .NET?**
-   - A compatible .NET environment and the Aspose.PDF library installed in your project are needed.
-2. **How do I obtain a license for production use?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to buy a license.
-3. **Can Aspose.PDF split PDFs from any starting point?**
-   - Yes, the `SplitToEnd` method allows you to specify any start page.
-4. **What should I do if my output file is empty after splitting?**
-   - Ensure input paths are correct and sufficient disk space is available.
-5. **Are there limitations on PDF size with Aspose.PDF for .NET?**
-   - Larger documents may require more memory and processing power, though no explicit size limits exist.
+
+**What is the minimum requirement to use Aspose.PDF for .NET?**  
+A compatible .NET environment and the Aspose.PDF library installed in your project are needed.
+
+**How do I obtain a license for production use?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to buy a license.
+
+**Can Aspose.PDF split PDFs from any starting point?**  
+Yes, the `SplitToEnd` method allows you to specify any start page.
+
+**What should I do if my output file is empty after splitting?**  
+Ensure input paths are correct and sufficient disk space is available.
+
+**Are there limitations on PDF size with Aspose.PDF for .NET?**  
+Larger documents may require more memory and processing power, though no explicit size limits exist.
 
 ## Resources
 - **Documentation**: [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)

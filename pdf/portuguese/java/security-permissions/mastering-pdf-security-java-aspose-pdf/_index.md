@@ -183,20 +183,20 @@ Experimente implementar privilégios de documento no seu próximo projeto usando
 
 ### Perguntas frequentes
 
-1. **O que é DocumentPrivilege?**
-   - É uma classe em Aspose.PDF que permite definir quais ações são permitidas em um documento PDF.
+**O que é DocumentPrivilege?**  
+É uma classe em Aspose.PDF que permite definir quais ações são permitidas em um documento PDF.
 
-2. **Posso permitir que usuários específicos acessem determinadas partes de um PDF?**
-   - Sim, definindo privilégios apropriados e usando recursos de proteção por senha.
+**Posso permitir que usuários específicos acessem determinadas partes de um PDF?**  
+Sim, definindo privilégios apropriados e usando recursos de proteção por senha.
 
-3. **Como lidar com erros ao aplicar privilégios?**
-   - Verifique se há exceções durante o `bindPdf` ou `setPrivilege` operações e certifique-se de que os caminhos dos arquivos estejam corretos.
+**Como lidar com erros ao aplicar privilégios?**  
+Verifique se há exceções durante o `bindPdf` ou `setPrivilege` operações e certifique-se de que os caminhos dos arquivos estejam corretos.
 
-4. **É possível alterar as permissões depois que um documento é compartilhado?**
-   - Sim, mas você precisará definir as permissões apropriadas inicialmente ou modificá-las usando os recursos do Aspose.PDF.
+**É possível alterar as permissões depois que um documento é compartilhado?**  
+Sim, mas você precisará definir as permissões apropriadas inicialmente ou modificá-las usando os recursos do Aspose.PDF.
 
-5. **Como a definição de privilégios afeta o tamanho do PDF?**
-   - As configurações de privilégios não afetam significativamente o tamanho do arquivo; elas alteram principalmente os metadados.
+**Como a definição de privilégios afeta o tamanho do PDF?**  
+As configurações de privilégios não afetam significativamente o tamanho do arquivo; elas alteram principalmente os metadados.
 
 ## Recursos
 

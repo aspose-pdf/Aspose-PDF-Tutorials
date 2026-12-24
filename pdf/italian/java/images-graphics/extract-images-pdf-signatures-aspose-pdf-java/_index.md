@@ -146,16 +146,20 @@ passaggi successivi potrebbero includere l'integrazione di queste funzionalità 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.PDF?**
-   - Aspose.PDF è una libreria completa per l'elaborazione di file PDF in Java, che offre funzionalità avanzate per la creazione e la manipolazione di documenti.
-2. **Come faccio a installare Aspose.PDF per il mio progetto?**
-   - Aggiungi la dipendenza al tuo file di build Maven o Gradle come mostrato in questa guida.
-3. **Posso estrarre immagini da campi non firmati?**
-   - Questo tutorial si concentra sui campi firma, ma è possibile adattare metodi simili ad altri tipi di campo con logica aggiuntiva.
-4. **Ci sono limitazioni quando si utilizza la versione di prova gratuita di Aspose.PDF?**
-   - La prova gratuita fornisce l'accesso completo alle funzionalità della biblioteca, limitato solo dai messaggi di valutazione presenti nei documenti.
-5. **Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**
-   - Si consiglia di elaborarli in blocchi e di assicurarsi che vengano seguite le corrette pratiche di gestione delle risorse.
+**Che cos'è Aspose.PDF?**  
+Aspose.PDF è una libreria completa per l'elaborazione di file PDF in Java, che offre funzionalità avanzate per la creazione e la manipolazione di documenti.
+
+**Come faccio a installare Aspose.PDF per il mio progetto?**  
+Aggiungi la dipendenza al tuo file di build Maven o Gradle come mostrato in questa guida.
+
+**Posso estrarre immagini da campi non firmati?**  
+Questo tutorial si concentra sui campi firma, ma è possibile adattare metodi simili ad altri tipi di campo con logica aggiuntiva.
+
+**Ci sono limitazioni quando si utilizza la versione di prova gratuita di Aspose.PDF?**  
+La prova gratuita fornisce l'accesso completo alle funzionalità della biblioteca, limitato solo dai messaggi di valutazione presenti nei documenti.
+
+**Come posso gestire in modo efficiente i file PDF di grandi dimensioni?**  
+Si consiglia di elaborarli in blocchi e di assicurarsi che vengano seguite le corrette pratiche di gestione delle risorse.
 
 ## Risorse
 - [Documentazione Java di Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -123,16 +123,21 @@ Bu kılavuzu takip ederek, .NET için Aspose.PDF ile PDF tablolarının nasıl o
 PDF işleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **PDF tablosundaki büyük veri kümelerini nasıl işlerim?**
-   - Performansı korumak için verileri parçalara ayırmayı ve bunları yinelemeli olarak işlemeyi düşünün.
-2. **Aspose.PDF hücrelerdeki metin boyutunu dinamik olarak ayarlayabilir mi?**
-   - Evet, ayarlayarak `AutoFitRows = true` senin üzerinde `Table` nesne.
-3. **PDF tablosundaki hücreleri birleştirmek mümkün müdür?**
-   - Kesinlikle! Şunu kullanın: `Row.Cells.Merge()` gerektiğinde bitişik hücreleri birleştirme yöntemi.
-4. **Tablom bir sayfaya sığmazsa ne yapmalıyım?**
-   - Sonraki sayfalara yeni tablolar ekleyerek sütun genişliklerini ayarlayın veya tabloyu birden fazla sayfaya bölün.
-5. **Ek Aspose.PDF dokümantasyonunu ve desteğini nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar için ve bunların [Destek Forumu](https://forum.aspose.com/c/pdf/10) yardım için.
+
+**PDF tablosundaki büyük veri kümelerini nasıl işlerim?**  
+Performansı korumak için verileri parçalara ayırmayı ve bunları yinelemeli olarak işlemeyi düşünün.
+
+**Aspose.PDF hücrelerdeki metin boyutunu dinamik olarak ayarlayabilir mi?**  
+Evet, ayarlayarak `AutoFitRows = true` senin üzerinde `Table` nesne.
+
+**PDF tablosundaki hücreleri birleştirmek mümkün müdür?**  
+Kesinlikle! Şunu kullanın: `Row.Cells.Merge()` gerektiğinde bitişik hücreleri birleştirme yöntemi.
+
+**Tablom bir sayfaya sığmazsa ne yapmalıyım?**  
+Sonraki sayfalara yeni tablolar ekleyerek sütun genişliklerini ayarlayın veya tabloyu birden fazla sayfaya bölün.
+
+**Ek Aspose.PDF dokümantasyonunu ve desteğini nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) kapsamlı kılavuzlar için ve bunların [Destek Forumu](https://forum.aspose.com/c/pdf/10) yardım için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/pdf/net/

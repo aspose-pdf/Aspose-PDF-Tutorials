@@ -142,16 +142,21 @@ Khám phá thêm bằng cách thử nghiệm các tính năng nâng cao hơn c�
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này ngay hôm nay và mở ra những khả năng mới cho dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.PDF miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
-2. **Những định dạng hình ảnh nào được hỗ trợ?**
-   - Các định dạng phổ biến như JPEG, PNG, BMP đều được hỗ trợ ngay lập tức.
-3. **Tôi phải xử lý hình ảnh lớn như thế nào?**
-   - Hãy cân nhắc việc thay đổi kích thước hoặc sử dụng các kỹ thuật tiết kiệm bộ nhớ để có hiệu suất tốt hơn.
-4. **Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều phiên bản .NET Framework và Core; hãy kiểm tra tài liệu mới nhất để biết thông tin chi tiết.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu cần?**
-   - Ghé thăm chính thức [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để hỗ trợ cộng đồng và chuyên môn.
+
+**Tôi có thể sử dụng Aspose.PDF miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Những định dạng hình ảnh nào được hỗ trợ?**  
+Các định dạng phổ biến như JPEG, PNG, BMP đều được hỗ trợ ngay lập tức.
+
+**Tôi phải xử lý hình ảnh lớn như thế nào?**  
+Hãy cân nhắc việc thay đổi kích thước hoặc sử dụng các kỹ thuật tiết kiệm bộ nhớ để có hiệu suất tốt hơn.
+
+**Aspose.PDF có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều phiên bản .NET Framework và Core; hãy kiểm tra tài liệu mới nhất để biết thông tin chi tiết.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu cần?**  
+Ghé thăm chính thức [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để hỗ trợ cộng đồng và chuyên môn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

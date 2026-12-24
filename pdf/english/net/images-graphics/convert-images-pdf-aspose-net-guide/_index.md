@@ -149,20 +149,21 @@ In this tutorial, we walked through the steps necessary to convert images into a
 - Explore additional Aspose.PDF functionalities like text extraction and merging documents.
 
 ## FAQ Section
-1. **How do I convert multiple images into one PDF?**
-   - Iterate over each image file, add them as separate pages to the document object, then save it once all are added.
 
-2. **Can I use this library for high-resolution images?**
-   - Yes, Aspose.PDF efficiently handles large and high-resolution images without quality loss.
+**How do I convert multiple images into one PDF?**  
+Iterate over each image file, add them as separate pages to the document object, then save it once all are added.
 
-3. **Is there a limit on the number of images per PDF?**
-   - There is no hard limit, but be mindful of memory usage when dealing with very large numbers of images.
+**Can I use this library for high-resolution images?**  
+Yes, Aspose.PDF efficiently handles large and high-resolution images without quality loss.
 
-4. **How do I handle different image formats?**
-   - Aspose.PDF supports multiple image formats like JPEG, PNG, and BMP directly without needing conversion.
+**Is there a limit on the number of images per PDF?**  
+There is no hard limit, but be mindful of memory usage when dealing with very large numbers of images.
 
-5. **What should I do if the converted PDF is too large?**
-   - Consider optimizing image sizes before conversion or compressing the PDF after saving.
+**How do I handle different image formats?**  
+Aspose.PDF supports multiple image formats like JPEG, PNG, and BMP directly without needing conversion.
+
+**What should I do if the converted PDF is too large?**  
+Consider optimizing image sizes before conversion or compressing the PDF after saving.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

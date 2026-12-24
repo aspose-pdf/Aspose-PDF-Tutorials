@@ -126,20 +126,20 @@ Jelajahi fitur-fitur Aspose.PDF lainnya seperti menggabungkan PDF atau menambahk
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk menangani berkas PDF berukuran besar?**
-   Gunakan aliran untuk memprosesnya tanpa memuat seluruh berkas ke dalam memori.
+**Apa cara terbaik untuk menangani berkas PDF berukuran besar?**  
+Gunakan aliran untuk memprosesnya tanpa memuat seluruh berkas ke dalam memori.
 
-2. **Bisakah saya mengekstrak halaman yang tidak berurutan?**
-   Ya, tentukan nomor halaman mana pun dalam array untuk ekstraksi.
+**Bisakah saya mengekstrak halaman yang tidak berurutan?**  
+Ya, tentukan nomor halaman mana pun dalam array untuk ekstraksi.
 
-3. **Apakah Aspose.PDF gratis untuk digunakan?**
-   Tersedia uji coba gratis; Anda dapat membeli lisensi untuk akses penuh.
+**Apakah Aspose.PDF gratis untuk digunakan?**  
+Tersedia uji coba gratis; Anda dapat membeli lisensi untuk akses penuh.
 
-4. **Bagaimana cara menangani pengecualian selama operasi file?**
-   Gunakan blok try-catch untuk mengelola IOExceptions atau kesalahan potensial lainnya.
+**Bagaimana cara menangani pengecualian selama operasi file?**  
+Gunakan blok try-catch untuk mengelola IOExceptions atau kesalahan potensial lainnya.
 
-5. **Apa perbedaan antara lisensi sementara dan permanen?**
-   Lisensi sementara memungkinkan Anda mengevaluasi fitur, sementara lisensi yang dibeli menyediakan penggunaan jangka panjang.
+**Apa perbedaan antara lisensi sementara dan permanen?**  
+Lisensi sementara memungkinkan Anda mengevaluasi fitur, sementara lisensi yang dibeli menyediakan penggunaan jangka panjang.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)

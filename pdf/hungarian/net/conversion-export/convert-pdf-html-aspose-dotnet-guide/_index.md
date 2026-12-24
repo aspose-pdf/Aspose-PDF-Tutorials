@@ -146,16 +146,21 @@ Megtanultad, hogyan konvertálhatsz PDF dokumentumokat HTML-be az Aspose.PDF kö
 - Fedezze fel az Aspose.PDF további funkcióit, amelyekkel bővítheti alkalmazása képességeit.
 
 ## GYIK szekció
-1. **Mi az Aspose.PDF?**
-   - Egy .NET könyvtár PDF fájlok létrehozásához, feldolgozásához és konvertálásához.
-2. **Hatékonyan konvertálhatok nagy PDF fájlokat?**
-   - Igen, a stream kimenet használata segít hatékonyan kezelni a memóriahasználatot.
-3. **Hogyan kezeljem a betűtípusokat konvertálás közben?**
-   - Használat `HtmlSaveOptions.FontSavingModes` a betűtípus-beágyazás szabályozásához.
-4. **Mi van, ha a HTML kimenetem nem jelenik meg helyesen?**
-   - Ellenőrizd a `HtmlSaveOptions` beállításokat, és győződjön meg arról, hogy az elérési utak helyesek.
-5. **Ingyenesen felhasználható az Aspose.PDF kereskedelmi célokra?**
-   - Próbaverzió érhető el; a teljes funkcionalitás eléréséhez licenc szükséges.
+
+**Mi az Aspose.PDF?**  
+Egy .NET könyvtár PDF fájlok létrehozásához, feldolgozásához és konvertálásához.
+
+**Hatékonyan konvertálhatok nagy PDF fájlokat?**  
+Igen, a stream kimenet használata segít hatékonyan kezelni a memóriahasználatot.
+
+**Hogyan kezeljem a betűtípusokat konvertálás közben?**  
+Használat `HtmlSaveOptions.FontSavingModes` a betűtípus-beágyazás szabályozásához.
+
+**Mi van, ha a HTML kimenetem nem jelenik meg helyesen?**  
+Ellenőrizd a `HtmlSaveOptions` beállításokat, és győződjön meg arról, hogy az elérési utak helyesek.
+
+**Ingyenesen felhasználható az Aspose.PDF kereskedelmi célokra?**  
+Próbaverzió érhető el; a teljes funkcionalitás eléréséhez licenc szükséges.
 
 ## Erőforrás
 - [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

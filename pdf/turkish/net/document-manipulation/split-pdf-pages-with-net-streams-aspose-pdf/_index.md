@@ -125,20 +125,20 @@ Bu kılavuzu takip ederek, .NET için Aspose.PDF ile akışları kullanarak PDF 
 
 ## SSS Bölümü
 
-1. **PDF bölme işlemi sırasında oluşan hataları nasıl çözebilirim?**
-   - Tüm akışların düzgün bir şekilde yönetildiğinden emin olun ve kritik işlemlerde try-catch bloklarını kullanın.
+**PDF bölme işlemi sırasında oluşan hataları nasıl çözebilirim?**  
+Tüm akışların düzgün bir şekilde yönetildiğinden emin olun ve kritik işlemlerde try-catch bloklarını kullanın.
 
-2. **Bir PDF'yi farklı sayfalardan başlayarak birden fazla dosyaya bölebilir miyim?**
-   - Evet, PdfFileEditor'ı kullanarak `SplitToPages` Belirli sayfa aralıklarına sahip yöntem.
+**Bir PDF'yi farklı sayfalardan başlayarak birden fazla dosyaya bölebilir miyim?**  
+Evet, PdfFileEditor'ı kullanarak `SplitToPages` Belirli sayfa aralıklarına sahip yöntem.
 
-3. **Tek seferde en fazla kaç sayfa işleyebilirim?**
-   - Aspose.PDF for .NET büyük belgeleri etkin bir şekilde yönetir; ancak aşırı büyük dosyalar için bellek kullanımını izler.
+**Tek seferde en fazla kaç sayfa işleyebilirim?**  
+Aspose.PDF for .NET büyük belgeleri etkin bir şekilde yönetir; ancak aşırı büyük dosyalar için bellek kullanımını izler.
 
-4. **Genişletilmiş test için geçici lisansı nasıl alabilirim?**
-   - Aspose web sitesini ziyaret edin ve satın alma portalı aracılığıyla geçici bir lisans talep edin.
+**Genişletilmiş test için geçici lisansı nasıl alabilirim?**  
+Aspose web sitesini ziyaret edin ve satın alma portalı aracılığıyla geçici bir lisans talep edin.
 
-5. **PDF düzenleme konusunda daha fazla örnek ve dokümanı nerede bulabilirim?**
-   - Resmi Aspose.PDF belgeleri kapsamlı kılavuzlar ve kod örnekleri sağlar: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)
+**PDF düzenleme konusunda daha fazla örnek ve dokümanı nerede bulabilirim?**  
+Resmi Aspose.PDF belgeleri kapsamlı kılavuzlar ve kod örnekleri sağlar: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)
 
 ## Kaynaklar
 

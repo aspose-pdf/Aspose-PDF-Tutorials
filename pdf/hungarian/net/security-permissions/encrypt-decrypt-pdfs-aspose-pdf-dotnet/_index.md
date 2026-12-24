@@ -140,20 +140,20 @@ Az útmutató követésével megtanulta, hogyan titkosíthatja és dekódolhatja
 
 ## GYIK szekció
 
-1. **Mi a különbség a felhasználói és a tulajdonos jelszavak között?**
-   - felhasználói jelszó korlátozza a dokumentumhoz való hozzáférést, míg a tulajdonos jelszava olyan jogosultságokat szabályoz, mint a szerkesztés vagy a nyomtatás.
+**Mi a különbség a felhasználói és a tulajdonos jelszavak között?**  
+felhasználói jelszó korlátozza a dokumentumhoz való hozzáférést, míg a tulajdonos jelszava olyan jogosultságokat szabályoz, mint a szerkesztés vagy a nyomtatás.
 
-2. **Titkosíthatok PDF fájlokat más algoritmusokkal is az RC4x128-on kívül?**
-   - Igen, az Aspose.PDF számos titkosítási algoritmust támogat, beleértve az AESx256-ot is.
+**Titkosíthatok PDF fájlokat más algoritmusokkal is az RC4x128-on kívül?**  
+Igen, az Aspose.PDF számos titkosítási algoritmust támogat, beleértve az AESx256-ot is.
 
-3. **Hogyan kezelhetem az Aspose.PDF licencelését egy nagyvállalatnál?**
-   - Vásároljon tömeges licenceket, és szükség szerint ossza szét azokat fejlesztőcsapatai között.
+**Hogyan kezelhetem az Aspose.PDF licencelését egy nagyvállalatnál?**  
+Vásároljon tömeges licenceket, és szükség szerint ossza szét azokat fejlesztőcsapatai között.
 
-4. **Lehetséges-e csak egy PDF bizonyos oldalait titkosítani?**
-   - Az Aspose.PDF jelenleg támogatja a teljes dokumentum titkosítását; azonban szükség esetén a dokumentumokat külön fájlokra oszthatja a titkosítás alkalmazása előtt.
+**Lehetséges-e csak egy PDF bizonyos oldalait titkosítani?**  
+Az Aspose.PDF jelenleg támogatja a teljes dokumentum titkosítását; azonban szükség esetén a dokumentumokat külön fájlokra oszthatja a titkosítás alkalmazása előtt.
 
-5. **Mit tegyek, ha a dokumentumot nem lehet visszafejteni a helyes tulajdonosi jelszóval?**
-   - Győződjön meg arról, hogy a jelszavában nincsenek elgépelések, és ellenőrizze a PDF-fájlban található esetleges sérüléseket.
+**Mit tegyek, ha a dokumentumot nem lehet visszafejteni a helyes tulajdonosi jelszóval?**  
+Győződjön meg arról, hogy a jelszavában nincsenek elgépelések, és ellenőrizze a PDF-fájlban található esetleges sérüléseket.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

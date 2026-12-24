@@ -134,16 +134,21 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.PDF für .NET Bil
 Bereit, Ihre Fähigkeiten zu erweitern? Tauchen Sie ein in die Aspose.PDF-Dokumentation für erweiterte Funktionen!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.PDF für .NET verwendet?**
-   - Es handelt sich um eine robuste Bibliothek zum programmgesteuerten Erstellen, Ändern und Extrahieren von Inhalten aus PDF-Dokumenten.
-2. **Kann ich Bilder von allen Seiten gleichzeitig extrahieren?**
-   - Ja, durchlaufen Sie jede Seite und ihre Ressourcen, um alle Bilder abzurufen.
-3. **Gibt es eine Begrenzung für die Anzahl der gleichzeitig extrahierten Bilder?**
-   - Es gibt keine spezifische Begrenzung, bedenken Sie jedoch die Auswirkungen auf die Leistung bei großen Dateien oder vielen Extraktionen.
-4. **Wie gehe ich mit verschlüsselten PDFs um?**
-   - Verwenden Sie die Entschlüsselungsfunktionen von Aspose.PDF, bevor Sie versuchen, Inhalte aus geschützten Dokumenten zu extrahieren.
-5. **Kann dies in bestehende Anwendungen integriert werden?**
-   - Absolut! Aspose.PDF ist für die nahtlose Integration in verschiedene .NET-Umgebungen konzipiert.
+
+**Wofür wird Aspose.PDF für .NET verwendet?**  
+Es handelt sich um eine robuste Bibliothek zum programmgesteuerten Erstellen, Ändern und Extrahieren von Inhalten aus PDF-Dokumenten.
+
+**Kann ich Bilder von allen Seiten gleichzeitig extrahieren?**  
+Ja, durchlaufen Sie jede Seite und ihre Ressourcen, um alle Bilder abzurufen.
+
+**Gibt es eine Begrenzung für die Anzahl der gleichzeitig extrahierten Bilder?**  
+Es gibt keine spezifische Begrenzung, bedenken Sie jedoch die Auswirkungen auf die Leistung bei großen Dateien oder vielen Extraktionen.
+
+**Wie gehe ich mit verschlüsselten PDFs um?**  
+Verwenden Sie die Entschlüsselungsfunktionen von Aspose.PDF, bevor Sie versuchen, Inhalte aus geschützten Dokumenten zu extrahieren.
+
+**Kann dies in bestehende Anwendungen integriert werden?**  
+Absolut! Aspose.PDF ist für die nahtlose Integration in verschiedene .NET-Umgebungen konzipiert.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)

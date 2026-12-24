@@ -166,20 +166,20 @@ Ya dominas la sustitución y extracción de texto por ubicación en archivos PDF
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo solicito una licencia temporal?**
-   - Descárgalo desde [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) e incluirlo en tu código usando `License.setLicense("path-to-license");`.
+**¿Cómo solicito una licencia temporal?**  
+Descárgalo desde [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) e incluirlo en tu código usando `License.setLicense("path-to-license");`.
 
-2. **¿Puede Aspose.PDF manejar archivos PDF encriptados?**
-   - Sí, con la clave de descifrado o contraseña adecuada.
+**¿Puede Aspose.PDF manejar archivos PDF encriptados?**  
+Sí, con la clave de descifrado o contraseña adecuada.
 
-3. **¿Qué pasa si encuentro problemas de rendimiento?**
-   - Optimice el tamaño de los rectángulos y procese los documentos página por página para reducir la carga de memoria.
+**¿Qué pasa si encuentro problemas de rendimiento?**  
+Optimice el tamaño de los rectángulos y procese los documentos página por página para reducir la carga de memoria.
 
-4. **¿Es posible reemplazar texto en varias páginas?**
-   - Puedes recorrer cada página usando `doc.getPages().size()` y aplicar la misma lógica.
+**¿Es posible reemplazar texto en varias páginas?**  
+Puedes recorrer cada página usando `doc.getPages().size()` y aplicar la misma lógica.
 
-5. **¿Cómo puedo asegurar que las coordenadas del rectángulo sean precisas?**
-   - Utilice visores de PDF que muestren cuadrículas de coordenadas o herramientas Aspose.PDF para obtener mediciones precisas.
+**¿Cómo puedo asegurar que las coordenadas del rectángulo sean precisas?**  
+Utilice visores de PDF que muestren cuadrículas de coordenadas o herramientas Aspose.PDF para obtener mediciones precisas.
 
 ## Recursos
 

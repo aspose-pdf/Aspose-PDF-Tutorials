@@ -169,16 +169,21 @@ Criar e configurar PDFs marcados usando o Aspose.PDF para Java melhora a acessib
 Os próximos passos incluem experimentar recursos mais avançados do Aspose.PDF ou integrá-lo a projetos maiores. Explore recursos e fóruns adicionais para aprofundar seu conhecimento.
 
 ## Seção de perguntas frequentes
-1. **O que é um PDF marcado?**
-   - Um PDF marcado inclui informações estruturadas que auxiliam na acessibilidade para leitores de tela.
-2. **Como obtenho uma licença temporária do Aspose.PDF?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
-3. **Posso usar o Aspose.PDF com outras linguagens de programação?**
-   - Sim, o Aspose.PDF está disponível para .NET e C++. Confira a documentação para mais detalhes.
-4. **Quais são os benefícios de usar o Aspose.PDF?**
-   - Ele fornece recursos robustos de manipulação de PDF com foco em acessibilidade e facilidade de uso.
-5. **Como posso solucionar problemas com Aspose.PDF em Java?**
-   - Utilize o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para obter suporte e dicas de solução de problemas.
+
+**O que é um PDF marcado?**  
+Um PDF marcado inclui informações estruturadas que auxiliam na acessibilidade para leitores de tela.
+
+**Como obtenho uma licença temporária do Aspose.PDF?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+
+**Posso usar o Aspose.PDF com outras linguagens de programação?**  
+Sim, o Aspose.PDF está disponível para .NET e C++. Confira a documentação para mais detalhes.
+
+**Quais são os benefícios de usar o Aspose.PDF?**  
+Ele fornece recursos robustos de manipulação de PDF com foco em acessibilidade e facilidade de uso.
+
+**Como posso solucionar problemas com Aspose.PDF em Java?**  
+Utilize o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para obter suporte e dicas de solução de problemas.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/java/)

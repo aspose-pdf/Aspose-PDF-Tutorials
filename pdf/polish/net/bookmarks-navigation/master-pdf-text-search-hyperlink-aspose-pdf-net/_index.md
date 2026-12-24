@@ -154,16 +154,21 @@ editor.Close();
 Opanowałeś podstawy wyszukiwania tekstu i dodawania hiperłączy w plikach PDF za pomocą Aspose.PDF dla .NET. Te techniki usprawniają Twój przepływ pracy, czyniąc dokumenty bardziej interaktywnymi, a informacje bardziej dostępnymi. Aby lepiej poznać możliwości Aspose.PDF, zagłęb się w jego [dokumentacja](https://reference.aspose.com/pdf/net/) lub eksperymentuj z dodatkowymi funkcjami.
 
 ## Sekcja FAQ
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**
-   - Wymaga środowiska .NET Core 3.1 lub nowszego i można go używać w środowiskach Windows, Linux i macOS.
-2. **Czy mogę wyszukiwać wiele wzorców jednocześnie?**
-   - Tak, zmodyfikuj wyrażenie regularne, aby zawierało wiele wzorców oddzielonych operatorami logicznymi LUB (`|`).
-3. **Jak wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-   - Rozważ przetwarzanie dokumentów w mniejszych fragmentach i wykorzystaj efektywne metody zarządzania pamięcią.
-4. **Czy oprócz hiperłączy można dodawać inne typy adnotacji?**
-   - Oczywiście, Aspose.PDF obsługuje różne typy adnotacji, takie jak notatki tekstowe, wyróżnienia i inne.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Fora Aspose](https://forum.aspose.com/c/pdf/10) w celu uzyskania wsparcia społeczności lub zasięgnięcia porady u nich [dokumentacja](https://reference.aspose.com/pdf/net/) Aby uzyskać szczegółowe wskazówki.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**  
+Wymaga środowiska .NET Core 3.1 lub nowszego i można go używać w środowiskach Windows, Linux i macOS.
+
+**Czy mogę wyszukiwać wiele wzorców jednocześnie?**  
+Tak, zmodyfikuj wyrażenie regularne, aby zawierało wiele wzorców oddzielonych operatorami logicznymi LUB (`|`).
+
+**Jak wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Rozważ przetwarzanie dokumentów w mniejszych fragmentach i wykorzystaj efektywne metody zarządzania pamięcią.
+
+**Czy oprócz hiperłączy można dodawać inne typy adnotacji?**  
+Oczywiście, Aspose.PDF obsługuje różne typy adnotacji, takie jak notatki tekstowe, wyróżnienia i inne.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Fora Aspose](https://forum.aspose.com/c/pdf/10) w celu uzyskania wsparcia społeczności lub zasięgnięcia porady u nich [dokumentacja](https://reference.aspose.com/pdf/net/) Aby uzyskać szczegółowe wskazówki.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

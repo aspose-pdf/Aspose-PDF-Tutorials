@@ -163,20 +163,20 @@ Découvrez d’autres fonctionnalités offertes par Aspose.PDF .NET, telles que 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Vous pouvez utiliser l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet pour ajouter Aspose.PDF à votre projet.
+**Comment installer Aspose.PDF pour .NET ?**  
+Vous pouvez utiliser l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur du gestionnaire de packages NuGet pour ajouter Aspose.PDF à votre projet.
 
-2. **Puis-je modifier l'unité de mesure dans l'annotation ?**
-   - Oui, modifiez le `UnitLabel` propriété de la `Measure.NumberFormat` objet pour définir différentes unités comme les pouces (`"in"`), centimètres (`"cm"`), etc.
+**Puis-je modifier l'unité de mesure dans l'annotation ?**  
+Oui, modifiez le `UnitLabel` propriété de la `Measure.NumberFormat` objet pour définir différentes unités comme les pouces (`"in"`), centimètres (`"cm"`), etc.
 
-3. **Que faire si mon document ne se charge pas correctement ?**
-   - Vérifiez le chemin de votre fichier et assurez-vous qu’Aspose.PDF est correctement installé dans votre projet.
+**Que faire si mon document ne se charge pas correctement ?**  
+Vérifiez le chemin de votre fichier et assurez-vous qu’Aspose.PDF est correctement installé dans votre projet.
 
-4. **Comment personnaliser le style de ligne des annotations ?**
-   - Utilisez des propriétés telles que `StartingStyle` et `EndingStyle` pour ajuster la façon dont les lignes apparaissent à leurs extrémités.
+**Comment personnaliser le style de ligne des annotations ?**  
+Utilisez des propriétés telles que `StartingStyle` et `EndingStyle` pour ajuster la façon dont les lignes apparaissent à leurs extrémités.
 
-5. **Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer le PDF ?**
-   - Aspose.PDF ne dispose pas de fonction d'aperçu intégrée, mais vous pouvez enregistrer des versions intermédiaires à des fins de test.
+**Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer le PDF ?**  
+Aspose.PDF ne dispose pas de fonction d'aperçu intégrée, mais vous pouvez enregistrer des versions intermédiaires à des fins de test.
 
 ## Ressources
 

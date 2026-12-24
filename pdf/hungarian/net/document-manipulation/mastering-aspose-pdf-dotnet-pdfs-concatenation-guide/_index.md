@@ -135,20 +135,21 @@ Gratulálunk a PDF-összefűzés Aspose.PDF for .NET használatával történő 
 Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Kezdj el kísérletezni még ma!
 
 ## GYIK szekció (H2)
-1. **Hogyan kezelhetek nagyszámú PDF fájlt összefűzéshez?**
-   - Dolgozza fel őket kötegekben, vagy optimalizálja a fájlhozzáférési engedélyeket.
 
-2. **Az Aspose.PDF összefűzhet nem PDF fájlokat?**
-   - Nem, kifejezetten PDF fájlokat kezel. Más formátumokat konvertáljon PDF-be feldolgozás előtt.
+**Hogyan kezelhetek nagyszámú PDF fájlt összefűzéshez?**  
+Dolgozza fel őket kötegekben, vagy optimalizálja a fájlhozzáférési engedélyeket.
 
-3. **Mi van, ha az összefűzött fájlom túl nagy?**
-   - Fontolja meg a kimenet tömörítését vagy kisebb dokumentumokra bontását.
+**Az Aspose.PDF összefűzhet nem PDF fájlokat?**  
+Nem, kifejezetten PDF fájlokat kezel. Más formátumokat konvertáljon PDF-be feldolgozás előtt.
 
-4. **Hogyan háríthatom el a fájlelérési útvonal hibáit a .NET-ben?**
-   - Ellenőrizze a könyvtárak elérési útját, és győződjön meg arról, hogy megfelelő engedélyekkel elérhetők.
+**Mi van, ha az összefűzött fájlom túl nagy?**  
+Fontolja meg a kimenet tömörítését vagy kisebb dokumentumokra bontását.
 
-5. **Az Aspose.PDF kompatibilis a .NET összes verziójával?**
-   - Igen, támogatja a különféle .NET keretrendszereket és Core verziókat.
+**Hogyan háríthatom el a fájlelérési útvonal hibáit a .NET-ben?**  
+Ellenőrizze a könyvtárak elérési útját, és győződjön meg arról, hogy megfelelő engedélyekkel elérhetők.
+
+**Az Aspose.PDF kompatibilis a .NET összes verziójával?**  
+Igen, támogatja a különféle .NET keretrendszereket és Core verziókat.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

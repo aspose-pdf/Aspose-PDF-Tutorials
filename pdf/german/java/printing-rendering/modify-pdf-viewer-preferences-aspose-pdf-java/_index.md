@@ -151,16 +151,20 @@ In dieser Anleitung haben wir untersucht, wie Sie die Einstellungen des PDF-View
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.PDF für Java?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente in Java-Anwendungen zu erstellen, zu ändern und zu bearbeiten.
-2. **Wie beginne ich mit der Änderung der Viewer-Einstellungen?**
-   - Folgen Sie den Einrichtungsschritten, um Aspose.PDF in Ihr Projekt einzubinden, und verwenden Sie dann `PdfContentEditor` wie oben gezeigt.
-3. **Kann ich mehrere Viewer-Einstellungen gleichzeitig ändern?**
-   - Ja, Sie können mehrere anrufen `changeViewerPreference` Methoden sequenziell auf einem einzelnen PDF-Dokument.
-4. **Welche häufigen Probleme treten beim Ändern von PDFs mit Aspose.PDF auf?**
-   - Zu den häufigsten Herausforderungen zählen falsche Dateipfade und die Behandlung von Ausnahmen während Dateivorgängen.
-5. **Gibt es Unterstützung für große PDF-Dateien?**
-   - Ja, Aspose.PDF ist für die effiziente Verarbeitung großer Dateien konzipiert. Stellen Sie jedoch sicher, dass Ihre Systemressourcen ausreichend sind.
+**Was ist Aspose.PDF für Java?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, PDF-Dokumente in Java-Anwendungen zu erstellen, zu ändern und zu bearbeiten.
+
+**Wie beginne ich mit der Änderung der Viewer-Einstellungen?**  
+Folgen Sie den Einrichtungsschritten, um Aspose.PDF in Ihr Projekt einzubinden, und verwenden Sie dann `PdfContentEditor` wie oben gezeigt.
+
+**Kann ich mehrere Viewer-Einstellungen gleichzeitig ändern?**  
+Ja, Sie können mehrere anrufen `changeViewerPreference` Methoden sequenziell auf einem einzelnen PDF-Dokument.
+
+**Welche häufigen Probleme treten beim Ändern von PDFs mit Aspose.PDF auf?**  
+Zu den häufigsten Herausforderungen zählen falsche Dateipfade und die Behandlung von Ausnahmen während Dateivorgängen.
+
+**Gibt es Unterstützung für große PDF-Dateien?**  
+Ja, Aspose.PDF ist für die effiziente Verarbeitung großer Dateien konzipiert. Stellen Sie jedoch sicher, dass Ihre Systemressourcen ausreichend sind.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

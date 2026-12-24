@@ -143,16 +143,20 @@ Aspose.PDF'nin yeteneklerini keşfetmeye devam etmek için farklı JavaScript ey
 
 ## SSS Bölümü
 
-1. **Tüm PDF görüntüleyicilerinde JavaScript kullanabilir miyim?**
-   - Çoğu modern PDF görüntüleyicisi temel JavaScript'i destekler, ancak işlevsellik farklılık gösterebilir.
-2. **Kullanılabilecek JavaScript'in karmaşıklığı konusunda bir sınır var mıdır?**
-   - Daha basit betiklerin farklı platformlarda çalışması daha olasıdır; karmaşık betikler uyumluluk sorunlarıyla karşılaşabilir.
-3. **PDF'deki JavaScript'i nasıl hata ayıklayabilirim?**
-   - PDF görüntüleyicinizde bulunan geliştirici araçlarını kullanın veya önce komut dosyalarını izole bir ortamda test edin.
-4. **PDF'lerde JavaScript tarafından tetiklenebilecek başka eylemler nelerdir?**
-   - Uyarıların yanı sıra URL'leri açabilir, farklı belge bölümlerine gidebilir ve daha fazlasını yapabilirsiniz.
-5. **Aspose.PDF for .NET'i bulut depolama çözümleriyle birlikte kullanabilir miyim?**
-   - Evet, gelişmiş belge yönetimi için Aspose.PDF'yi bulut depolama API'leriyle entegre etmek mümkündür.
+**Tüm PDF görüntüleyicilerinde JavaScript kullanabilir miyim?**  
+Çoğu modern PDF görüntüleyicisi temel JavaScript'i destekler, ancak işlevsellik farklılık gösterebilir.
+
+**Kullanılabilecek JavaScript'in karmaşıklığı konusunda bir sınır var mıdır?**  
+Daha basit betiklerin farklı platformlarda çalışması daha olasıdır; karmaşık betikler uyumluluk sorunlarıyla karşılaşabilir.
+
+**PDF'deki JavaScript'i nasıl hata ayıklayabilirim?**  
+PDF görüntüleyicinizde bulunan geliştirici araçlarını kullanın veya önce komut dosyalarını izole bir ortamda test edin.
+
+**PDF'lerde JavaScript tarafından tetiklenebilecek başka eylemler nelerdir?**  
+Uyarıların yanı sıra URL'leri açabilir, farklı belge bölümlerine gidebilir ve daha fazlasını yapabilirsiniz.
+
+**Aspose.PDF for .NET'i bulut depolama çözümleriyle birlikte kullanabilir miyim?**  
+Evet, gelişmiş belge yönetimi için Aspose.PDF'yi bulut depolama API'leriyle entegre etmek mümkündür.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -177,9 +177,12 @@ Dans ce tutoriel, nous avons découvert comment créer et styliser des tableaux 
 Les prochaines étapes pourraient consister à tester des éléments de document supplémentaires ou à intégrer cette solution à des systèmes plus vastes. Commencez à l'implémenter et constatez comment elle transforme votre processus de génération de documents !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.PDF pour Java dans un projet commercial ?**
-   - Oui, mais vous devrez acheter une licence pour une utilisation commerciale.
-2. **Comment gérer efficacement les grandes tables ?**
-   - Pensez à optimiser vos structures de données et à minimiser les opérations dans les boucles.
-3. **Existe-t-il un support pour les PDF multilingues ?**
-   - Oui, Aspose.PDF prend en charge plusieurs langues ; assurez-vous que l'encodage du texte est correctement défini.
+
+**Puis-je utiliser Aspose.PDF pour Java dans un projet commercial ?**  
+Oui, mais vous devrez acheter une licence pour une utilisation commerciale.
+
+**Comment gérer efficacement les grandes tables ?**  
+Pensez à optimiser vos structures de données et à minimiser les opérations dans les boucles.
+
+**Existe-t-il un support pour les PDF multilingues ?**  
+Oui, Aspose.PDF prend en charge plusieurs langues ; assurez-vous que l'encodage du texte est correctement défini.

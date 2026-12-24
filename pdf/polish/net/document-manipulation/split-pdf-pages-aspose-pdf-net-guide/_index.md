@@ -95,16 +95,21 @@ Aby zoptymalizować wydajność pracy z plikami PDF:
 Ten przewodnik wyposaży Cię w narzędzia do efektywnego dzielenia stron PDF za pomocą Aspose.PDF dla .NET. Ta funkcjonalność usprawnia zarządzanie dokumentami i oferuje elastyczność w dostarczaniu treści. Rozważ zbadanie bardziej zaawansowanych funkcji Aspose.PDF lub zintegrowanie go z innymi systemami, takimi jak bazy danych lub aplikacje internetowe, jako następny krok.
 
 ## Sekcja FAQ
-1. **Jakie są minimalne wymagania do użycia Aspose.PDF dla .NET?**
-   - Wymagane jest zgodne środowisko .NET i zainstalowana w projekcie biblioteka Aspose.PDF.
-2. **Jak uzyskać licencję na użytkowanie produkcyjne?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) kupić licencję.
-3. **Czy Aspose.PDF umożliwia dzielenie plików PDF od dowolnego punktu wyjścia?**
-   - Tak, `SplitToEnd` Metoda ta umożliwia określenie dowolnej strony startowej.
-4. **Co zrobić, jeśli po podzieleniu plik wyjściowy jest pusty?**
-   - Sprawdź, czy ścieżki wejściowe są poprawne i czy na dysku jest wystarczająca ilość miejsca.
-5. **Czy istnieją ograniczenia rozmiaru pliku PDF w przypadku Aspose.PDF dla platformy .NET?**
-   - Większe dokumenty mogą wymagać więcej pamięci i mocy obliczeniowej, choć nie ma wyraźnych ograniczeń co do ich rozmiaru.
+
+**Jakie są minimalne wymagania do użycia Aspose.PDF dla .NET?**  
+Wymagane jest zgodne środowisko .NET i zainstalowana w projekcie biblioteka Aspose.PDF.
+
+**Jak uzyskać licencję na użytkowanie produkcyjne?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) kupić licencję.
+
+**Czy Aspose.PDF umożliwia dzielenie plików PDF od dowolnego punktu wyjścia?**  
+Tak, `SplitToEnd` Metoda ta umożliwia określenie dowolnej strony startowej.
+
+**Co zrobić, jeśli po podzieleniu plik wyjściowy jest pusty?**  
+Sprawdź, czy ścieżki wejściowe są poprawne i czy na dysku jest wystarczająca ilość miejsca.
+
+**Czy istnieją ograniczenia rozmiaru pliku PDF w przypadku Aspose.PDF dla platformy .NET?**  
+Większe dokumenty mogą wymagać więcej pamięci i mocy obliczeniowej, choć nie ma wyraźnych ograniczeń co do ich rozmiaru.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://reference.aspose.com/pdf/net/)

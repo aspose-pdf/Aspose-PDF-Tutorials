@@ -147,16 +147,21 @@ Explore further by experimenting with more advanced features of Aspose.PDF like 
 **Call-to-Action**: Try implementing this solution today and unlock new possibilities for your projects!
 
 ## FAQ Section
-1. **Can I use Aspose.PDF for free?**
-   - Yes, you can start with a free trial to explore its features.
-2. **What image formats are supported?**
-   - Common formats like JPEG, PNG, BMP are supported out-of-the-box.
-3. **How do I handle large images?**
-   - Consider resizing or using memory-efficient techniques for better performance.
-4. **Is Aspose.PDF compatible with all .NET versions?**
-   - It supports a wide range of .NET Framework and Core versions; check the latest documentation for specifics.
-5. **Where can I find support if needed?**
-   - Visit the official [Aspose Forum](https://forum.aspose.com/c/pdf/10) for community and professional support.
+
+**Can I use Aspose.PDF for free?**  
+Yes, you can start with a free trial to explore its features.
+
+**What image formats are supported?**  
+Common formats like JPEG, PNG, BMP are supported out-of-the-box.
+
+**How do I handle large images?**  
+Consider resizing or using memory-efficient techniques for better performance.
+
+**Is Aspose.PDF compatible with all .NET versions?**  
+It supports a wide range of .NET Framework and Core versions; check the latest documentation for specifics.
+
+**Where can I find support if needed?**  
+Visit the official [Aspose Forum](https://forum.aspose.com/c/pdf/10) for community and professional support.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

@@ -105,16 +105,21 @@ Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak PDF belge boyutların�
 Aspose.PDF'nin diğer özelliklerini keşfetmek için kapsamlı dokümantasyonunu inceleyin ve farklı optimizasyon ayarlarını deneyin.
 
 ## SSS Bölümü
-1. **PDF dosya boyutlarını küçültmenin faydası nedir?**
-   - Dosya boyutunu küçültür, depolama verimliliğini ve paylaşılabilirliği artırır.
-2. **Sıkıştırma işleminden sonra hala yüksek kaliteli görüntüleri görüntüleyebilir miyim?**
-   - Evet, Aspose.PDF görüntü kalitesini önemli ölçüde düşürmeden optimizasyon sağlar.
-3. **Tüm özellikler için lisansa sahip olmak gerekli mi?**
-   - Deneme süresinin ötesinde tam işlevsellik için geçici veya tam lisansa ihtiyaç vardır.
-4. **Bu durum mevcut PDF açıklamalarını nasıl etkiler?**
-   - Optimizasyon sırasında açıkça kaldırılmadığı sürece açıklamalar korunur.
-5. **Bu işlemi toplu modda otomatikleştirebilir miyim?**
-   - Evet, birden fazla dosyayı verimli bir şekilde yönetebilmek için bu işlemleri komut dosyasına yazın.
+
+**PDF dosya boyutlarını küçültmenin faydası nedir?**  
+Dosya boyutunu küçültür, depolama verimliliğini ve paylaşılabilirliği artırır.
+
+**Sıkıştırma işleminden sonra hala yüksek kaliteli görüntüleri görüntüleyebilir miyim?**  
+Evet, Aspose.PDF görüntü kalitesini önemli ölçüde düşürmeden optimizasyon sağlar.
+
+**Tüm özellikler için lisansa sahip olmak gerekli mi?**  
+Deneme süresinin ötesinde tam işlevsellik için geçici veya tam lisansa ihtiyaç vardır.
+
+**Bu durum mevcut PDF açıklamalarını nasıl etkiler?**  
+Optimizasyon sırasında açıkça kaldırılmadığı sürece açıklamalar korunur.
+
+**Bu işlemi toplu modda otomatikleştirebilir miyim?**  
+Evet, birden fazla dosyayı verimli bir şekilde yönetebilmek için bu işlemleri komut dosyasına yazın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

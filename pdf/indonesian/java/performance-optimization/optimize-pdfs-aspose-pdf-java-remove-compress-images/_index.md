@@ -155,20 +155,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.PDF untuk Jav
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain?**
-   - Gunakan API Aspose.PDF yang ekstensif untuk berinteraksi dengan PDF secara terprogram dalam arsitektur sistem Anda yang sudah ada.
+**Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain?**  
+Gunakan API Aspose.PDF yang ekstensif untuk berinteraksi dengan PDF secara terprogram dalam arsitektur sistem Anda yang sudah ada.
 
-2. **Bisakah saya mengotomatiskan tugas pengoptimalan PDF?**
-   - Ya, Anda dapat membuat skrip dan menjadwalkan tugas-tugas ini menggunakan utilitas konkurensi Java atau alat penjadwalan eksternal.
+**Bisakah saya mengotomatiskan tugas pengoptimalan PDF?**  
+Ya, Anda dapat membuat skrip dan menjadwalkan tugas-tugas ini menggunakan utilitas konkurensi Java atau alat penjadwalan eksternal.
 
-3. **Apa batasan lisensi uji coba gratis?**
-   - Uji coba gratis mungkin memiliki batasan pada ukuran file atau jumlah dokumen yang diproses; lihat dokumentasi lisensi Aspose untuk detailnya.
+**Apa batasan lisensi uji coba gratis?**  
+Uji coba gratis mungkin memiliki batasan pada ukuran file atau jumlah dokumen yang diproses; lihat dokumentasi lisensi Aspose untuk detailnya.
 
-4. **Bagaimana cara menangani file PDF yang sangat besar dengan Aspose.PDF?**
-   - Pertimbangkan untuk memprosesnya dalam potongan-potongan, terutama saat menangani tugas-tugas yang membutuhkan banyak memori seperti kompresi gambar.
+**Bagaimana cara menangani file PDF yang sangat besar dengan Aspose.PDF?**  
+Pertimbangkan untuk memprosesnya dalam potongan-potongan, terutama saat menangani tugas-tugas yang membutuhkan banyak memori seperti kompresi gambar.
 
-5. **Di mana saya dapat menemukan fitur Aspose.PDF yang lebih canggih?**
-   - Jelajahi [dokumentasi resmi](https://reference.aspose.com/pdf/java/) untuk daftar lengkap kemampuan dan contoh.
+**Di mana saya dapat menemukan fitur Aspose.PDF yang lebih canggih?**  
+Jelajahi [dokumentasi resmi](https://reference.aspose.com/pdf/java/) untuk daftar lengkap kemampuan dan contoh.
 
 ## Sumber daya
 

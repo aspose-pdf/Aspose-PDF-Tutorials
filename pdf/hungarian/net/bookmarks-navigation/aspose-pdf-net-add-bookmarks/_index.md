@@ -155,20 +155,20 @@ Készen állsz arra, hogy könyvjelzőket adj hozzá saját PDF-jeidhez? Merülj
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak PDF fájlokat .NET nyelvek, például C# használatával.
-   
-2. **Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**
-   - Telepítse a csomagot a NuGet vagy a Package Manager segítségével a beállítási szakaszban leírtak szerint.
+**Mi az Aspose.PDF .NET?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak PDF fájlokat .NET nyelvek, például C# használatával.
 
-3. **Hozzáadhatok több könyvjelzőt egyetlen PDF dokumentumhoz?**
-   - Igen, létrehozhat és hozzáadhat többet is `OutlineItemCollection` objektumok ugyanazon dokumentum vázlatgyűjteményéhez.
+**Hogyan kezdhetem el az Aspose.PDF for .NET használatát?**  
+Telepítse a csomagot a NuGet vagy a Package Manager segítségével a beállítási szakaszban leírtak szerint.
 
-4. **Milyen gyakori problémák merülhetnek fel könyvjelzők hozzáadásakor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az Aspose.PDF könyvtár verziókompatibilitási problémái.
+**Hozzáadhatok több könyvjelzőt egyetlen PDF dokumentumhoz?**  
+Igen, létrehozhat és hozzáadhat többet is `OutlineItemCollection` objektumok ugyanazon dokumentum vázlatgyűjteményéhez.
 
-5. **Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) vagy fedezd fel a [támogatási fórum](https://forum.aspose.com/c/pdf/10) további segítségért és útmutatásért.
+**Milyen gyakori problémák merülhetnek fel könyvjelzők hozzáadásakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és az Aspose.PDF könyvtár verziókompatibilitási problémái.
+
+**Hol találok további forrásokat az Aspose.PDF for .NET fájllal kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) vagy fedezd fel a [támogatási fórum](https://forum.aspose.com/c/pdf/10) további segítségért és útmutatásért.
 
 ## Erőforrás
 

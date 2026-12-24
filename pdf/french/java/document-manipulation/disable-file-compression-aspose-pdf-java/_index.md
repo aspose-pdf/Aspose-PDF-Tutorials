@@ -113,16 +113,21 @@ En suivant ce guide, vous avez appris à désactiver la compression des fichiers
 Explorez davantage de fonctionnalités d'Aspose.PDF en expérimentant différentes configurations ou en l'intégrant dans des projets plus vastes.
 
 ## Section FAQ
-1. **Puis-je utiliser cette méthode pour compresser à nouveau les ressources ?**
-   - Oui, activez la compression en réinitialisant la propriété d'encodage à sa valeur par défaut.
-2. **Existe-t-il une limite à la taille des fichiers intégrés ?**
-   - Gérez soigneusement la taille des fichiers PDF ; les grandes tailles peuvent avoir un impact sur les performances.
-3. **Que faire si je rencontre une IOException ?**
-   - Assurez-vous que tous les chemins sont corrects et gérez les exceptions avec élégance dans votre code.
-4. **Ai-je besoin d’une licence pour chaque fonctionnalité ?**
-   - Certaines fonctionnalités peuvent nécessiter une licence ; reportez-vous à la documentation Aspose pour plus de détails.
-5. **Puis-je utiliser cette méthode avec des fichiers non texte ?**
-   - Oui, n’importe quel type de fichier peut être intégré sans compression en utilisant la même approche.
+
+**Puis-je utiliser cette méthode pour compresser à nouveau les ressources ?**  
+Oui, activez la compression en réinitialisant la propriété d'encodage à sa valeur par défaut.
+
+**Existe-t-il une limite à la taille des fichiers intégrés ?**  
+Gérez soigneusement la taille des fichiers PDF ; les grandes tailles peuvent avoir un impact sur les performances.
+
+**Que faire si je rencontre une IOException ?**  
+Assurez-vous que tous les chemins sont corrects et gérez les exceptions avec élégance dans votre code.
+
+**Ai-je besoin d’une licence pour chaque fonctionnalité ?**  
+Certaines fonctionnalités peuvent nécessiter une licence ; reportez-vous à la documentation Aspose pour plus de détails.
+
+**Puis-je utiliser cette méthode avec des fichiers non texte ?**  
+Oui, n’importe quel type de fichier peut être intégré sans compression en utilisant la même approche.
 
 ## Ressources
 - **Documentation:** [Référence de l'API Java Aspose.PDF](https://reference.aspose.com/pdf/java/)

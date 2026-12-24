@@ -156,20 +156,20 @@ Következő lépésként implementálja ezt a megoldást egy valós projektben, 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását .NET alkalmazásokon belül.
+**Mi az Aspose.PDF .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok létrehozását, kezelését és konvertálását .NET alkalmazásokon belül.
 
-2. **Hogyan tudok egyszerre több mezőt áthelyezni?**
-   - Használd a `MoveField` metódust iteratívan alkalmazza minden egyes áthelyezni kívánt mezőre.
+**Hogyan tudok egyszerre több mezőt áthelyezni?**  
+Használd a `MoveField` metódust iteratívan alkalmazza minden egyes áthelyezni kívánt mezőre.
 
-3. **Az Aspose.PDF képes kezelni a titkosított PDF-eket?**
-   - Igen, de jelszót kell megadnia az ilyen dokumentumok eléréséhez és módosításához.
+**Az Aspose.PDF képes kezelni a titkosított PDF-eket?**  
+Igen, de jelszót kell megadnia az ilyen dokumentumok eléréséhez és módosításához.
 
-4. **Vannak-e költségek az Aspose.PDF használatának?**
-   - Ingyenes próbaverzió érhető el; ezt követően választhat ideiglenes vagy megvásárolható licencet az igényeidtől függően.
+**Vannak-e költségek az Aspose.PDF használatának?**  
+Ingyenes próbaverzió érhető el; ezt követően választhat ideiglenes vagy megvásárolható licencet az igényeidtől függően.
 
-5. **Milyen platformokat támogat az Aspose.PDF?**
-   - Különböző .NET környezeteket támogat, beleértve a .NET Framework és a .NET Core/5+ rendszereket.
+**Milyen platformokat támogat az Aspose.PDF?**  
+Különböző .NET környezeteket támogat, beleértve a .NET Framework és a .NET Core/5+ rendszereket.
 
 ## Erőforrás
 

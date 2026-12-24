@@ -151,16 +151,21 @@ Bu kılavuzu takip ederek, PDF'lerinize çok yönlü resim damgaları eklemek i�
 - Bu teknikleri kendi projelerinizde uygulayarak belge yönetimi süreçlerini nasıl iyileştirebileceğinizi görün.
 
 ## SSS Bölümü
-1. **Resim damgası nedir?**
-   - Resim damgası, PDF'lere eklenen, çoğunlukla logo veya filigran olarak kullanılan grafiksel bir öğedir.
-2. **Aynı sayfaya birden fazla pul ekleyebilir miyim?**
-   - Evet, ekleme işlemini tekrarlayabilirsiniz `ImageStamp` nesneleri herhangi bir sayfa sayısına bölebilirsiniz.
-3. **Bir resim damgasını nasıl döndürebilirim?**
-   - Kullanın `Rotate` 90, 180 veya 270 derece gibi farklı açıları ayarlama özelliği.
-4. **Pul opaklığını ayarlamak mümkün mü?**
-   - Kesinlikle. `Opacity` özellik 0 (tamamen şeffaf) ile 1 (tamamen opak) arasında değişir.
-5. **Aspose.PDF kütüphanesini nereden edinebilirim?**
-   - Daha önce açıklandığı gibi NuGet aracılığıyla indirin veya şu adresi ziyaret edin: [Aspose'un indirme sayfası](https://releases.aspose.com/pdf/net/).
+
+**Resim damgası nedir?**  
+Resim damgası, PDF'lere eklenen, çoğunlukla logo veya filigran olarak kullanılan grafiksel bir öğedir.
+
+**Aynı sayfaya birden fazla pul ekleyebilir miyim?**  
+Evet, ekleme işlemini tekrarlayabilirsiniz `ImageStamp` nesneleri herhangi bir sayfa sayısına bölebilirsiniz.
+
+**Bir resim damgasını nasıl döndürebilirim?**  
+Kullanın `Rotate` 90, 180 veya 270 derece gibi farklı açıları ayarlama özelliği.
+
+**Pul opaklığını ayarlamak mümkün mü?**  
+Kesinlikle. `Opacity` özellik 0 (tamamen şeffaf) ile 1 (tamamen opak) arasında değişir.
+
+**Aspose.PDF kütüphanesini nereden edinebilirim?**  
+Daha önce açıklandığı gibi NuGet aracılığıyla indirin veya şu adresi ziyaret edin: [Aspose'un indirme sayfası](https://releases.aspose.com/pdf/net/).
 
 ## Kaynaklar
 - **Belgeler:** [Aspose PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

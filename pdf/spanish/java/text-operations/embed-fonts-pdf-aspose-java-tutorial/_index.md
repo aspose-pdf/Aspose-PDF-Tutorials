@@ -149,20 +149,20 @@ En este tutorial, explicamos cómo incrustar fuentes en archivos PDF con Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un problema de incrustación de fuentes?**
-   - Los problemas de incrustación de fuentes ocurren cuando las fuentes no están incluidas dentro del archivo PDF, lo que genera una visualización inconsistente en diferentes visualizadores.
+**¿Qué es un problema de incrustación de fuentes?**  
+Los problemas de incrustación de fuentes ocurren cuando las fuentes no están incluidas dentro del archivo PDF, lo que genera una visualización inconsistente en diferentes visualizadores.
 
-2. **¿Cómo gestiona Aspose.PDF la incrustación de fuentes?**
-   - Aspose.PDF incorpora automáticamente fuentes que no están incorporadas durante el procesamiento del documento.
+**¿Cómo gestiona Aspose.PDF la incrustación de fuentes?**  
+Aspose.PDF incorpora automáticamente fuentes que no están incorporadas durante el procesamiento del documento.
 
-3. **¿Puedo utilizar esta función con licencias de prueba gratuitas?**
-   - Sí, puede probar todas las capacidades de Aspose.PDF utilizando una licencia temporal para fines de evaluación.
+**¿Puedo utilizar esta función con licencias de prueba gratuitas?**  
+Sí, puede probar todas las capacidades de Aspose.PDF utilizando una licencia temporal para fines de evaluación.
 
-4. **¿Qué pasa si mi PDF es muy grande?**
-   - Considere optimizar su entorno Java y administrar los recursos de manera efectiva para manejar archivos más grandes sin problemas.
+**¿Qué pasa si mi PDF es muy grande?**  
+Considere optimizar su entorno Java y administrar los recursos de manera efectiva para manejar archivos más grandes sin problemas.
 
-5. **¿Existen limitaciones en los tipos de fuentes que se pueden incrustar?**
-   - Aspose.PDF admite la incorporación de las fuentes más utilizadas, pero siempre verifique la compatibilidad con formatos o licencias de fuentes específicas.
+**¿Existen limitaciones en los tipos de fuentes que se pueden incrustar?**  
+Aspose.PDF admite la incorporación de las fuentes más utilizadas, pero siempre verifique la compatibilidad con formatos o licencias de fuentes específicas.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose PDF para Java](https://reference.aspose.com/pdf/java/)

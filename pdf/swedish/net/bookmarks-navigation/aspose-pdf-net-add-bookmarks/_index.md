@@ -155,20 +155,20 @@ Redo att prova att lägga till bokmärken i dina egna PDF-filer? Kör hårt och 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.PDF .NET?**
-   - Det är ett bibliotek som låter utvecklare skapa, modifiera och manipulera PDF-filer programmatiskt med hjälp av .NET-språk som C#.
-   
-2. **Hur kommer jag igång med Aspose.PDF för .NET?**
-   - Installera paketet via NuGet eller pakethanteraren enligt beskrivningen i installationsavsnittet.
+**Vad är Aspose.PDF .NET?**  
+Det är ett bibliotek som låter utvecklare skapa, modifiera och manipulera PDF-filer programmatiskt med hjälp av .NET-språk som C#.
 
-3. **Kan jag lägga till flera bokmärken i ett enda PDF-dokument?**
-   - Ja, du kan skapa och lägga till flera `OutlineItemCollection` objekt till samma dokuments dispositionssamling.
+**Hur kommer jag igång med Aspose.PDF för .NET?**  
+Installera paketet via NuGet eller pakethanteraren enligt beskrivningen i installationsavsnittet.
 
-4. **Vilka är några vanliga problem när man lägger till bokmärken?**
-   - Vanliga problem inkluderar felaktiga sökvägar och versionskompatibilitetsproblem med Aspose.PDF-biblioteket.
+**Kan jag lägga till flera bokmärken i ett enda PDF-dokument?**  
+Ja, du kan skapa och lägga till flera `OutlineItemCollection` objekt till samma dokuments dispositionssamling.
 
-5. **Var kan jag hitta fler resurser om Aspose.PDF för .NET?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) eller utforska deras [supportforum](https://forum.aspose.com/c/pdf/10) för ytterligare hjälp och vägledning.
+**Vilka är några vanliga problem när man lägger till bokmärken?**  
+Vanliga problem inkluderar felaktiga sökvägar och versionskompatibilitetsproblem med Aspose.PDF-biblioteket.
+
+**Var kan jag hitta fler resurser om Aspose.PDF för .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) eller utforska deras [supportforum](https://forum.aspose.com/c/pdf/10) för ytterligare hjälp och vägledning.
 
 ## Resurser
 

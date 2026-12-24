@@ -156,20 +156,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc kết x
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn! Tìm hiểu sâu hơn về tài liệu Aspose.PDF để biết thêm các kỹ thuật nâng cao: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào tôi có thể tùy chỉnh cách hiển thị LaTeX trong tệp PDF?**
-   - Sử dụng các tùy chọn cấu hình khác nhau được cung cấp bởi `TeXFragment` để điều chỉnh giao diện và hành vi của các tập lệnh được kết xuất của bạn.
 
-2. **Có giới hạn về kích thước của tập lệnh LaTeX có thể được hiển thị không?**
-   - Mặc dù Aspose.PDF được thiết kế để mang lại hiệu quả, nhưng các tài liệu quá lớn có thể cần tối ưu hóa về mặt sử dụng bộ nhớ.
+**Làm thế nào tôi có thể tùy chỉnh cách hiển thị LaTeX trong tệp PDF?**  
+Sử dụng các tùy chọn cấu hình khác nhau được cung cấp bởi `TeXFragment` để điều chỉnh giao diện và hành vi của các tập lệnh được kết xuất của bạn.
 
-3. **Tôi có thể hiển thị nhiều tập lệnh LaTeX trong một tài liệu PDF không?**
-   - Có, thêm nhiều `TeXFragment` chuyển các trường hợp sang các trang khác nhau hoặc cùng trang khi cần thiết.
+**Có giới hạn về kích thước của tập lệnh LaTeX có thể được hiển thị không?**  
+Mặc dù Aspose.PDF được thiết kế để mang lại hiệu quả, nhưng các tài liệu quá lớn có thể cần tối ưu hóa về mặt sử dụng bộ nhớ.
 
-4. **Tôi phải làm gì nếu tập lệnh LaTeX của tôi không hiển thị chính xác?**
-   - Kiểm tra các lệnh hoặc gói LaTeX không được hỗ trợ và tham khảo tài liệu Aspose.PDF để biết ghi chú về khả năng tương thích.
+**Tôi có thể hiển thị nhiều tập lệnh LaTeX trong một tài liệu PDF không?**  
+Có, thêm nhiều `TeXFragment` chuyển các trường hợp sang các trang khác nhau hoặc cùng trang khi cần thiết.
 
-5. **Tôi có thể tích hợp giải pháp này với các ngôn ngữ lập trình hoặc khuôn khổ khác không?**
-   - Trong khi hướng dẫn này tập trung vào .NET, Aspose.PDF cung cấp chức năng tương tự trong Java, C++ và các môi trường khác.
+**Tôi phải làm gì nếu tập lệnh LaTeX của tôi không hiển thị chính xác?**  
+Kiểm tra các lệnh hoặc gói LaTeX không được hỗ trợ và tham khảo tài liệu Aspose.PDF để biết ghi chú về khả năng tương thích.
+
+**Tôi có thể tích hợp giải pháp này với các ngôn ngữ lập trình hoặc khuôn khổ khác không?**  
+Trong khi hướng dẫn này tập trung vào .NET, Aspose.PDF cung cấp chức năng tương tự trong Java, C++ và các môi trường khác.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

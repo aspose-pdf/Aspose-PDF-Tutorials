@@ -127,16 +127,21 @@ Bây giờ bạn đã học cách tạo PDF có gắn thẻ với hình ảnh nh
 Khám phá các tính năng bổ sung của Aspose.PDF, chẳng hạn như xử lý các tài liệu hiện có hoặc chuyển đổi giữa các định dạng.
 
 ## Phần Câu hỏi thường gặp
-1. **PDF có gắn thẻ là gì?**
-   - Tệp PDF được gắn thẻ cung cấp thông tin có cấu trúc giúp trình đọc màn hình diễn giải nội dung tài liệu một cách chính xác.
-2. **Tại sao nên sử dụng hình ảnh có độ phân giải cao trong tệp PDF?**
-   - Hình ảnh có độ phân giải cao đảm bảo độ rõ nét và chi tiết, yếu tố quan trọng để đảm bảo khả năng truy cập và chất lượng.
-3. **Tôi có thể tùy chỉnh thẻ trong tệp PDF của mình không?**
-   - Có, bạn có thể gán thẻ tùy chỉnh cho nhiều thành phần khác nhau trong tệp PDF để cung cấp thêm ngữ cảnh.
-4. **Lợi ích của việc sử dụng Aspose.PDF là gì?**
-   - Aspose.PDF đơn giản hóa việc tạo, chỉnh sửa và chuyển đổi PDF bằng cách tập trung vào khả năng truy cập và hiệu suất.
-5. **Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời để khám phá toàn bộ khả năng của Aspose.PDF.
+
+**PDF có gắn thẻ là gì?**  
+Tệp PDF được gắn thẻ cung cấp thông tin có cấu trúc giúp trình đọc màn hình diễn giải nội dung tài liệu một cách chính xác.
+
+**Tại sao nên sử dụng hình ảnh có độ phân giải cao trong tệp PDF?**  
+Hình ảnh có độ phân giải cao đảm bảo độ rõ nét và chi tiết, yếu tố quan trọng để đảm bảo khả năng truy cập và chất lượng.
+
+**Tôi có thể tùy chỉnh thẻ trong tệp PDF của mình không?**  
+Có, bạn có thể gán thẻ tùy chỉnh cho nhiều thành phần khác nhau trong tệp PDF để cung cấp thêm ngữ cảnh.
+
+**Lợi ích của việc sử dụng Aspose.PDF là gì?**  
+Aspose.PDF đơn giản hóa việc tạo, chỉnh sửa và chuyển đổi PDF bằng cách tập trung vào khả năng truy cập và hiệu suất.
+
+**Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời để khám phá toàn bộ khả năng của Aspose.PDF.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

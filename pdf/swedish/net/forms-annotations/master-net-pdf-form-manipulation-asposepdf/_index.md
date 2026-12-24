@@ -168,16 +168,21 @@ dest.Close();
 Du har nu utforskat hur man manipulerar PDF-formulär med Aspose.PDF för .NET, vilket täcker allt från att öppna filer till att spara modifierade dokument. Med dessa färdigheter är du väl rustad att hantera alla PDF-relaterade uppgifter i dina applikationer. Nästa steg kan inkludera att utforska mer avancerade funktioner i Aspose.PDF eller integrera dessa tekniker i ett större projekt.
 
 ## FAQ-sektion
-1. **Vad är Aspose.PDF för .NET?**
-   - Ett bibliotek utformat för att skapa och manipulera PDF-dokument i .NET-applikationer.
-2. **Hur hanterar jag stora PDF-filer effektivt?**
-   - Använd MemoryStreams för att bearbeta data i minnet, vilket minskar antalet läs-/skrivoperationer på disk.
-3. **Kan jag manipulera krypterade PDF-formulär med Aspose.PDF?**
-   - Ja, men du måste först dekryptera filen med lämpliga biblioteksmetoder.
-4. **Finns det ett sätt att förhandsgranska ändringar innan man sparar en modifierad PDF?**
-   - Använd MemoryStreams för att lagra och granska ändringar i minnet innan de sparas på disk.
-5. **Vilka är några vanliga problem när man arbetar med Aspose.PDF?**
-   - Vanliga utmaningar inkluderar hantering av filbehörigheter, minnesanvändning och att säkerställa kompatibilitet mellan olika PDF-versioner.
+
+**Vad är Aspose.PDF för .NET?**  
+Ett bibliotek utformat för att skapa och manipulera PDF-dokument i .NET-applikationer.
+
+**Hur hanterar jag stora PDF-filer effektivt?**  
+Använd MemoryStreams för att bearbeta data i minnet, vilket minskar antalet läs-/skrivoperationer på disk.
+
+**Kan jag manipulera krypterade PDF-formulär med Aspose.PDF?**  
+Ja, men du måste först dekryptera filen med lämpliga biblioteksmetoder.
+
+**Finns det ett sätt att förhandsgranska ändringar innan man sparar en modifierad PDF?**  
+Använd MemoryStreams för att lagra och granska ändringar i minnet innan de sparas på disk.
+
+**Vilka är några vanliga problem när man arbetar med Aspose.PDF?**  
+Vanliga utmaningar inkluderar hantering av filbehörigheter, minnesanvändning och att säkerställa kompatibilitet mellan olika PDF-versioner.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)

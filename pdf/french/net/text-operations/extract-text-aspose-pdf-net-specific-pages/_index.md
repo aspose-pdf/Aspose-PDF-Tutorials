@@ -161,20 +161,20 @@ Prêt à l'essayer ? Adoptez cette solution dès aujourd'hui et optimisez votre
 
 ## Section FAQ
 
-1. **Comment gérer l'extraction multithread avec Aspose.PDF ?**
-   - Assurez la sécurité des threads en utilisant des opérations basées sur des instances pour chaque fichier PDF.
+**Comment gérer l'extraction multithread avec Aspose.PDF ?**  
+Assurez la sécurité des threads en utilisant des opérations basées sur des instances pour chaque fichier PDF.
 
-2. **Aspose.PDF peut-il extraire du texte à partir de fichiers PDF protégés par mot de passe ?**
-   - Oui, vous pouvez d’abord décrypter le document ou fournir un mot de passe lors de la liaison.
+**Aspose.PDF peut-il extraire du texte à partir de fichiers PDF protégés par mot de passe ?**  
+Oui, vous pouvez d’abord décrypter le document ou fournir un mot de passe lors de la liaison.
 
-3. **Quelle est la meilleure façon de gérer des fichiers PDF volumineux avec Aspose.PDF ?**
-   - Utilisez des méthodes de traitement en continu et économes en mémoire.
+**Quelle est la meilleure façon de gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
+Utilisez des méthodes de traitement en continu et économes en mémoire.
 
-4. **Comment intégrer Aspose.PDF avec d'autres systèmes comme des bases de données ?**
-   - Utilisez les fonctionnalités d’extraction de données pour remplir les champs de base de données directement à partir de fichiers PDF.
+**Comment intégrer Aspose.PDF avec d'autres systèmes comme des bases de données ?**  
+Utilisez les fonctionnalités d’extraction de données pour remplir les champs de base de données directement à partir de fichiers PDF.
 
-5. **Existe-t-il une limite au nombre de pages à partir desquelles je peux extraire du texte ?**
-   - Bien qu’il n’existe aucune limite spécifique, tenez compte des impacts sur les performances pour les documents très volumineux.
+**Existe-t-il une limite au nombre de pages à partir desquelles je peux extraire du texte ?**  
+Bien qu’il n’existe aucune limite spécifique, tenez compte des impacts sur les performances pour les documents très volumineux.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

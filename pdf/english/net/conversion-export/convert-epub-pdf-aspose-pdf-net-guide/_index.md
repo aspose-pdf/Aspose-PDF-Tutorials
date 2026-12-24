@@ -147,16 +147,21 @@ Ready to give it a try? Implement these steps in your project today!
 ## FAQ Section
 
 ### Common Questions:
-1. **What is the primary use of converting EPUB to PDF?**
-   - To make e-books more accessible across different platforms where PDFs are widely supported.
-2. **Can I convert multiple files at once using Aspose.PDF?**
-   - Yes, you can loop through multiple EPUB files and apply the same conversion logic for batch processing.
-3. **What should I do if an error occurs during conversion?**
-   - Check your exception handling code to understand the specific issue and resolve it accordingly.
-4. **Are there any limitations with Aspose.PDF's free trial version?**
-   - The free trial might include some usage restrictions, so consider a temporary or full license for extended features.
-5. **How can I optimize conversion performance in a .NET application?**
-   - Use efficient coding practices and manage resources well to ensure smooth processing.
+
+**What is the primary use of converting EPUB to PDF?**  
+To make e-books more accessible across different platforms where PDFs are widely supported.
+
+**Can I convert multiple files at once using Aspose.PDF?**  
+Yes, you can loop through multiple EPUB files and apply the same conversion logic for batch processing.
+
+**What should I do if an error occurs during conversion?**  
+Check your exception handling code to understand the specific issue and resolve it accordingly.
+
+**Are there any limitations with Aspose.PDF's free trial version?**  
+The free trial might include some usage restrictions, so consider a temporary or full license for extended features.
+
+**How can I optimize conversion performance in a .NET application?**  
+Use efficient coding practices and manage resources well to ensure smooth processing.
 
 ## Resources
 - **Documentation**: Explore more at [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/).

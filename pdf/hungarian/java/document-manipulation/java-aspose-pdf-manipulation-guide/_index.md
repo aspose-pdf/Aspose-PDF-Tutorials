@@ -157,16 +157,20 @@ Most már elsajátítottad az Aspose.PDF Java-ban való használatának alapjait
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használjon streameket és memóriakezelési technikákat a túlzott erőforrás-felhasználás megakadályozására.
-2. **Használható az Aspose.PDF webes alkalmazásban?**
-   - Igen, zökkenőmentesen integrálható Java alapú webes alkalmazásokba szerveroldali feldolgozáshoz.
-3. **Mit tegyek, ha egy mező nem törlődik a várt módon?**
-   - Győződjön meg a mezőnév helyességéről, és ellenőrizze, hogy nincsenek-e hibák a dokumentum betöltése vagy mentése során.
-4. **Az Aspose.PDF Java szálbiztos?**
-   - Igen, támogatja a több szálon átívelő egyidejű műveleteket.
-5. **Hogyan konvertálhatok PDF fájlokat más formátumokba?**
-   - Használjon olyan módszereket, mint `save` a dokumentációban található megfelelő formátumparaméterekkel.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon streameket és memóriakezelési technikákat a túlzott erőforrás-felhasználás megakadályozására.
+
+**Használható az Aspose.PDF webes alkalmazásban?**  
+Igen, zökkenőmentesen integrálható Java alapú webes alkalmazásokba szerveroldali feldolgozáshoz.
+
+**Mit tegyek, ha egy mező nem törlődik a várt módon?**  
+Győződjön meg a mezőnév helyességéről, és ellenőrizze, hogy nincsenek-e hibák a dokumentum betöltése vagy mentése során.
+
+**Az Aspose.PDF Java szálbiztos?**  
+Igen, támogatja a több szálon átívelő egyidejű műveleteket.
+
+**Hogyan konvertálhatok PDF fájlokat más formátumokba?**  
+Használjon olyan módszereket, mint `save` a dokumentációban található megfelelő formátumparaméterekkel.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)

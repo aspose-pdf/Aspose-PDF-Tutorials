@@ -162,20 +162,20 @@ Prêt à relever le prochain défi ? Essayez d'optimiser un PDF dès aujourd'hu
 
 ## Section FAQ
 
-1. **Comment installer Aspose.PDF pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet, .NET CLI ou téléchargez directement depuis le [Site Web d'Aspose](https://releases.aspose.com/pdf/net/).
+**Comment installer Aspose.PDF pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet, .NET CLI ou téléchargez directement depuis le [Site Web d'Aspose](https://releases.aspose.com/pdf/net/).
 
-2. **Qu'est-ce qu'une fonctionnalité de contenu de page réutilisable ?**
-   - Il permet aux PDF de stocker des éléments répétés sur plusieurs pages dans un seul emplacement, réduisant ainsi la taille du fichier.
+**Qu'est-ce qu'une fonctionnalité de contenu de page réutilisable ?**  
+Il permet aux PDF de stocker des éléments répétés sur plusieurs pages dans un seul emplacement, réduisant ainsi la taille du fichier.
 
-3. **Puis-je utiliser Aspose.PDF pour .NET sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour un accès temporaire à toutes les fonctionnalités.
+**Puis-je utiliser Aspose.PDF pour .NET sans acheter de licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour un accès temporaire à toutes les fonctionnalités.
 
-4. **Quels sont les avantages de l’optimisation des fichiers PDF ?**
-   - Besoins de stockage réduits, temps de chargement plus rapides et capacités de partage améliorées.
+**Quels sont les avantages de l’optimisation des fichiers PDF ?**  
+Besoins de stockage réduits, temps de chargement plus rapides et capacités de partage améliorées.
 
-5. **Comment appliquer une licence dans Aspose.PDF ?**
-   - Utiliser `SetLicense` méthode avec le chemin de votre fichier de licence pour déverrouiller toutes les fonctionnalités.
+**Comment appliquer une licence dans Aspose.PDF ?**  
+Utiliser `SetLicense` méthode avec le chemin de votre fichier de licence pour déverrouiller toutes les fonctionnalités.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/)

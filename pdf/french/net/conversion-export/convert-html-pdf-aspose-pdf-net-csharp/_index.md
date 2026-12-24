@@ -141,13 +141,18 @@ Félicitations ! Vous maîtrisez désormais les requêtes HTTP authentifiées e
 - Intégrez cette solution dans des projets ou des flux de travail plus vastes.
 **Appel à l'action :** Essayez d'implémenter cette solution dans votre prochain projet. Partagez vos expériences et vos personnalisations !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF pour .NET ?**
-   - Aspose.PDF pour .NET est une bibliothèque puissante permettant de créer, de manipuler et de convertir des documents PDF par programmation.
-2. **Puis-je convertir des pages HTML avec JavaScript en PDF en utilisant cette méthode ?**
-   - Oui, mais assurez-vous que tous les scripts s'exécutent avant la conversion pour capturer l'état rendu final de votre contenu HTML.
-3. **Comment gérer efficacement les réponses HTTP volumineuses ?**
-   - Diffusez les données de manière incrémentielle et traitez-les par morceaux plutôt que de tout charger en mémoire en une seule fois.
-4. **Que faire si mes fichiers PDF nécessitent un formatage ou un style spécifique ?**
-   - Personnalisez à l'aide de l'API étendue d'Aspose.PDF pour ajuster les styles, les polices, les mises en page, etc.
-5. **Puis-je utiliser cette méthode avec d’autres langages de programmation ?**
-   - Oui, Aspose.PDF est disponible pour Java, C++ et d'autres plateformes. Les concepts sont similaires sur toutes les plateformes.
+
+**Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+Aspose.PDF pour .NET est une bibliothèque puissante permettant de créer, de manipuler et de convertir des documents PDF par programmation.
+
+**Puis-je convertir des pages HTML avec JavaScript en PDF en utilisant cette méthode ?**  
+Oui, mais assurez-vous que tous les scripts s'exécutent avant la conversion pour capturer l'état rendu final de votre contenu HTML.
+
+**Comment gérer efficacement les réponses HTTP volumineuses ?**  
+Diffusez les données de manière incrémentielle et traitez-les par morceaux plutôt que de tout charger en mémoire en une seule fois.
+
+**Que faire si mes fichiers PDF nécessitent un formatage ou un style spécifique ?**  
+Personnalisez à l'aide de l'API étendue d'Aspose.PDF pour ajuster les styles, les polices, les mises en page, etc.
+
+**Puis-je utiliser cette méthode avec d’autres langages de programmation ?**  
+Oui, Aspose.PDF est disponible pour Java, C++ et d'autres plateformes. Les concepts sont similaires sur toutes les plateformes.

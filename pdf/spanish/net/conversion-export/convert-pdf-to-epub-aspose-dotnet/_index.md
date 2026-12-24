@@ -124,16 +124,21 @@ En este tutorial, explicamos cómo convertir un documento PDF a formato EPUB con
 ¿Listo para probarlo? ¡Implementa la solución hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la función principal de Aspose.PDF para .NET?**
-   - Permite a los desarrolladores crear, manipular y convertir documentos PDF en aplicaciones .NET.
-2. **¿Puedo utilizar Aspose.PDF sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para fines de prueba.
-3. **¿Cuáles son los errores comunes al convertir archivos PDF a EPUB?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y archivos de licencia faltantes, si es necesario.
-4. **¿Es posible personalizar el proceso de conversión?**
-   - Sí, usando `EpubSaveOptions`Puede personalizar cómo se convierten sus documentos.
-5. **¿Cómo maneja Aspose.PDF archivos PDF grandes de manera eficiente?**
-   - Al seguir las mejores prácticas de administración de memoria y optimizar el uso de recursos, Aspose.PDF garantiza un manejo eficiente de archivos grandes.
+
+**¿Cuál es la función principal de Aspose.PDF para .NET?**  
+Permite a los desarrolladores crear, manipular y convertir documentos PDF en aplicaciones .NET.
+
+**¿Puedo utilizar Aspose.PDF sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal para fines de prueba.
+
+**¿Cuáles son los errores comunes al convertir archivos PDF a EPUB?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y archivos de licencia faltantes, si es necesario.
+
+**¿Es posible personalizar el proceso de conversión?**  
+Sí, usando `EpubSaveOptions`Puede personalizar cómo se convierten sus documentos.
+
+**¿Cómo maneja Aspose.PDF archivos PDF grandes de manera eficiente?**  
+Al seguir las mejores prácticas de administración de memoria y optimizar el uso de recursos, Aspose.PDF garantiza un manejo eficiente de archivos grandes.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)

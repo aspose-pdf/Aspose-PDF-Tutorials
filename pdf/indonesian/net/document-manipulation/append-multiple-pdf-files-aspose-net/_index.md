@@ -149,16 +149,21 @@ Anda telah berhasil mempelajari cara menambahkan beberapa file PDF menggunakan p
 **Langkah Berikutnya**Jelajahi lebih banyak fitur Aspose.PDF untuk .NET dan pertimbangkan untuk mengintegrasikan fungsi ini ke dalam proyek atau sistem yang lebih besar.
 
 ## Bagian FAQ
-1. **Versi .NET apa yang saya perlukan untuk menggunakan Aspose.PDF?**
-   - Anda memerlukan .NET Framework 4.5 atau yang lebih baru.
-2. **Bisakah saya menambahkan lebih dari tiga berkas PDF sekaligus?**
-   - Ya, sesuaikan ukuran `portStreams` susunannya sesuai dengan kebutuhan.
-3. **Apakah ada cara untuk melihat pratinjau PDF gabungan sebelum menyimpannya secara permanen?**
-   - Meskipun Aspose.PDF tidak menyediakan metode pratinjau langsung, Anda dapat mengubahnya menjadi berkas sementara dan membukanya untuk ditinjau.
-4. **Bagaimana cara menangani PDF yang dilindungi kata sandi?**
-   - Menggunakan `PdfFileSecurity` kelas dalam hubungannya dengan `PdfFileEditor` untuk membuka kunci file sebelum menambahkan.
-5. **Apa sajakah alternatif Aspose.PDF untuk menggabungkan PDF?**
-   - Alternatifnya termasuk iTextSharp dan PdfSharp, meskipun keduanya mungkin tidak memiliki fitur lengkap yang ditawarkan oleh Aspose.PDF.
+
+**Versi .NET apa yang saya perlukan untuk menggunakan Aspose.PDF?**  
+Anda memerlukan .NET Framework 4.5 atau yang lebih baru.
+
+**Bisakah saya menambahkan lebih dari tiga berkas PDF sekaligus?**  
+Ya, sesuaikan ukuran `portStreams` susunannya sesuai dengan kebutuhan.
+
+**Apakah ada cara untuk melihat pratinjau PDF gabungan sebelum menyimpannya secara permanen?**  
+Meskipun Aspose.PDF tidak menyediakan metode pratinjau langsung, Anda dapat mengubahnya menjadi berkas sementara dan membukanya untuk ditinjau.
+
+**Bagaimana cara menangani PDF yang dilindungi kata sandi?**  
+Menggunakan `PdfFileSecurity` kelas dalam hubungannya dengan `PdfFileEditor` untuk membuka kunci file sebelum menambahkan.
+
+**Apa sajakah alternatif Aspose.PDF untuk menggabungkan PDF?**  
+Alternatifnya termasuk iTextSharp dan PdfSharp, meskipun keduanya mungkin tidak memiliki fitur lengkap yang ditawarkan oleh Aspose.PDF.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

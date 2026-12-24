@@ -133,16 +133,22 @@ Hai imparato come aggiungere e formattare il testo nei PDF utilizzando Aspose.PD
 ### Prossimi passi
 Sperimenta diverse opzioni di stile e prova a integrare Aspose.PDF nei tuoi progetti esistenti per vederne i vantaggi in prima persona.
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per .NET?**
-   - Una potente libreria per creare, modificare e convertire file PDF nelle applicazioni .NET.
-2. **Come faccio ad aggiungere del testo in una posizione specifica in un PDF?**
-   - Utilizzare il `Position` proprietà di un `TextFragment`.
-3. **Posso cambiare la dimensione del carattere del mio testo?**
-   - Sì, imposta il `FontSize` proprietà all'interno `TextState`.
-4. **Quali sono alcuni casi d'uso comuni per Aspose.PDF?**
-   - Generazione di report, fatture, moduli e materiali di marketing.
-5. **È possibile aggiungere elementi interattivi come collegamenti ipertestuali?**
-   - Assolutamente! Usa il `LinkAnnotation` classe per aggiungere link cliccabili.
+
+**Che cos'è Aspose.PDF per .NET?**  
+Una potente libreria per creare, modificare e convertire file PDF nelle applicazioni .NET.
+
+**Come faccio ad aggiungere del testo in una posizione specifica in un PDF?**  
+Utilizzare il `Position` proprietà di un `TextFragment`.
+
+**Posso cambiare la dimensione del carattere del mio testo?**  
+Sì, imposta il `FontSize` proprietà all'interno `TextState`.
+
+**Quali sono alcuni casi d'uso comuni per Aspose.PDF?**  
+Generazione di report, fatture, moduli e materiali di marketing.
+
+**È possibile aggiungere elementi interattivi come collegamenti ipertestuali?**  
+Assolutamente! Usa il `LinkAnnotation` classe per aggiungere link cliccabili.
+
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Scarica Aspose.PDF per .NET](https://releases.aspose.com/pdf/net/)

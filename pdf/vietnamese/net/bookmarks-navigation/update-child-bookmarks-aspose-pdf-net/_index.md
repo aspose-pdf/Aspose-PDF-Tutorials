@@ -141,20 +141,20 @@ Thử nghiệm các tính năng nâng cao hơn như tạo dấu trang mới ho�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet UI như mô tả ở trên.
+**Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet UI như mô tả ở trên.
 
-2. **Tôi có thể cập nhật dấu trang mà không cần giấy phép không?**
-   - Có, sử dụng giấy phép tạm thời sẽ được cung cấp quyền truy cập đầy đủ tính năng để thử nghiệm.
+**Tôi có thể cập nhật dấu trang mà không cần giấy phép không?**  
+Có, sử dụng giấy phép tạm thời sẽ được cung cấp quyền truy cập đầy đủ tính năng để thử nghiệm.
 
-3. **Một số lỗi thường gặp khi cập nhật dấu trang là gì?**
-   - Đảm bảo lập chỉ mục chính xác và kiểm tra quyền của tệp trong quá trình lưu.
+**Một số lỗi thường gặp khi cập nhật dấu trang là gì?**  
+Đảm bảo lập chỉ mục chính xác và kiểm tra quyền của tệp trong quá trình lưu.
 
-4. **Aspose.PDF .NET có tương thích với tất cả các phiên bản .NET Core không?**
-   - Nó thường tương thích với .NET 4.6.1 trở lên, bao gồm .NET Core/5+.
+**Aspose.PDF .NET có tương thích với tất cả các phiên bản .NET Core không?**  
+Nó thường tương thích với .NET 4.6.1 trở lên, bao gồm .NET Core/5+.
 
-5. **Làm thế nào tôi có thể xử lý các tệp PDF lớn một cách hiệu quả?**
-   - Áp dụng các biện pháp quản lý bộ nhớ và kỹ thuật xử lý hàng loạt.
+**Làm thế nào tôi có thể xử lý các tệp PDF lớn một cách hiệu quả?**  
+Áp dụng các biện pháp quản lý bộ nhớ và kỹ thuật xử lý hàng loạt.
 
 ## Tài nguyên
 

@@ -141,20 +141,20 @@ Készen állsz arra, hogy átvedd az irányítást a PDF-egyesítési feladataid
 
 ## GYIK szekció
 
-1. **Mi az Aspose.PDF .NET-hez?**
-   - Hatékony könyvtár PDF fájlok létrehozásához, szerkesztéséhez és kezeléséhez .NET alkalmazásokon belül.
+**Mi az Aspose.PDF .NET-hez?**  
+Hatékony könyvtár PDF fájlok létrehozásához, szerkesztéséhez és kezeléséhez .NET alkalmazásokon belül.
 
-2. **Hogyan egyesíthetek adott oldaltartományú PDF fájlokat az Aspose.PDF használatával?**
-   - Használd a `Append` metódust, és adja meg a belefoglalni kívánt kezdő és záró oldalakat.
+**Hogyan egyesíthetek adott oldaltartományú PDF fájlokat az Aspose.PDF használatával?**  
+Használd a `Append` metódust, és adja meg a belefoglalni kívánt kezdő és záró oldalakat.
 
-3. **Egyesíthetek egyszerre kettőnél több PDF fájlt?**
-   - Igen, további útvonalakat kell megadni a `sourceFiles` tömb szükség szerint.
+**Egyesíthetek egyszerre kettőnél több PDF fájlt?**  
+Igen, további útvonalakat kell megadni a `sourceFiles` tömb szükség szerint.
 
-4. **Mit tegyek, ha az egyesítési folyamat sikertelen?**
-   - Ellenőrizze a fájlok elérési útját, az engedélyeket, és győződjön meg arról, hogy az Aspose.PDF megfelelően van telepítve és licencelve.
+**Mit tegyek, ha az egyesítési folyamat sikertelen?**  
+Ellenőrizze a fájlok elérési útját, az engedélyeket, és győződjön meg arról, hogy az Aspose.PDF megfelelően van telepítve és licencelve.
 
-5. **Vannak-e korlátozások az egyesíthető PDF-ek számára vonatkozóan?**
-   - Az elsődleges korlátozás a rendszermemória; egyébként annyi fájlt egyesíthet, amennyire a gyakorlati korlátokon belül szükség van.
+**Vannak-e korlátozások az egyesíthető PDF-ek számára vonatkozóan?**  
+Az elsődleges korlátozás a rendszermemória; egyébként annyi fájlt egyesíthet, amennyire a gyakorlati korlátokon belül szükség van.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

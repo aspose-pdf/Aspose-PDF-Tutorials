@@ -138,16 +138,21 @@ En suivant ce guide, vous avez appris à charger et à définir une police perso
 Prêt à aller plus loin ? Explorez les ressources ci-dessous ou rejoignez nos discussions communautaires !
 
 ## Section FAQ
-1. **Que faire si ma police n'est pas répertoriée dans le référentiel ?**
-   - Assurez-vous que la police est installée sur votre système ou utilisez une autre police disponible.
-2. **Puis-je modifier les polices de plusieurs champs à la fois ?**
-   - Oui, parcourez les champs du formulaire et appliquez des paramètres similaires à chacun d'eux.
-3. **Aspose.PDF Java est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible ; cependant, une licence est requise pour bénéficier de toutes les fonctionnalités sans filigrane.
-4. **Comment gérer les erreurs lors de la manipulation de PDF ?**
-   - Implémentez des blocs try-catch pour gérer avec élégance les exceptions et consigner les erreurs.
-5. **Cette méthode peut-elle fonctionner avec d’autres langages de programmation pris en charge par Aspose.PDF ?**
-   - Oui, des fonctionnalités similaires sont disponibles dans .NET, C++ et d’autres versions linguistiques d’Aspose.PDF.
+
+**Que faire si ma police n'est pas répertoriée dans le référentiel ?**  
+Assurez-vous que la police est installée sur votre système ou utilisez une autre police disponible.
+
+**Puis-je modifier les polices de plusieurs champs à la fois ?**  
+Oui, parcourez les champs du formulaire et appliquez des paramètres similaires à chacun d'eux.
+
+**Aspose.PDF Java est-il gratuit à utiliser ?**  
+Une version d'essai est disponible ; cependant, une licence est requise pour bénéficier de toutes les fonctionnalités sans filigrane.
+
+**Comment gérer les erreurs lors de la manipulation de PDF ?**  
+Implémentez des blocs try-catch pour gérer avec élégance les exceptions et consigner les erreurs.
+
+**Cette méthode peut-elle fonctionner avec d’autres langages de programmation pris en charge par Aspose.PDF ?**  
+Oui, des fonctionnalités similaires sont disponibles dans .NET, C++ et d’autres versions linguistiques d’Aspose.PDF.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

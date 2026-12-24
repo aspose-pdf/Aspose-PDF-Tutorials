@@ -125,20 +125,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie PDF-Dateien ab einer bestimmten S
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Fehlern beim PDF-Splitting um?**
-   - Stellen Sie sicher, dass alle Streams ordnungsgemäß verwaltet werden, und verwenden Sie Try-Catch-Blöcke für kritische Vorgänge.
+**Wie gehe ich mit Fehlern beim PDF-Splitting um?**  
+Stellen Sie sicher, dass alle Streams ordnungsgemäß verwaltet werden, und verwenden Sie Try-Catch-Blöcke für kritische Vorgänge.
 
-2. **Kann ich eine PDF-Datei ausgehend von unterschiedlichen Seiten in mehrere Dateien aufteilen?**
-   - Ja, mit PdfFileEditor's `SplitToPages` Methode mit bestimmten Seitenbereichen.
+**Kann ich eine PDF-Datei ausgehend von unterschiedlichen Seiten in mehrere Dateien aufteilen?**  
+Ja, mit PdfFileEditor's `SplitToPages` Methode mit bestimmten Seitenbereichen.
 
-3. **Wie viele Seiten kann ich maximal in einem Vorgang verarbeiten?**
-   - Aspose.PDF für .NET verwaltet große Dokumente effizient. Überwachen Sie jedoch die Speichernutzung bei extrem großen Dateien.
+**Wie viele Seiten kann ich maximal in einem Vorgang verarbeiten?**  
+Aspose.PDF für .NET verwaltet große Dokumente effizient. Überwachen Sie jedoch die Speichernutzung bei extrem großen Dateien.
 
-4. **Wie erhalte ich eine temporäre Lizenz für erweiterte Tests?**
-   - Besuchen Sie die Aspose-Website und fordern Sie über das Kaufportal eine temporäre Lizenz an.
+**Wie erhalte ich eine temporäre Lizenz für erweiterte Tests?**  
+Besuchen Sie die Aspose-Website und fordern Sie über das Kaufportal eine temporäre Lizenz an.
 
-5. **Wo finde ich weitere Beispiele und Dokumentationen zur PDF-Bearbeitung?**
-   - Die offizielle Aspose.PDF-Dokumentation bietet umfassende Anleitungen und Codebeispiele: [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)
+**Wo finde ich weitere Beispiele und Dokumentationen zur PDF-Bearbeitung?**  
+Die offizielle Aspose.PDF-Dokumentation bietet umfassende Anleitungen und Codebeispiele: [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)
 
 ## Ressourcen
 

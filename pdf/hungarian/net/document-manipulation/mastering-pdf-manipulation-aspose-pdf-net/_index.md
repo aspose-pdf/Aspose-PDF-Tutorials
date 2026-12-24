@@ -128,16 +128,21 @@ Fedezze fel az Aspose.PDF további funkcióit a dokumentáció elolvasásával v
 **Cselekvésre ösztönzés**Próbálja ki ezeket a megoldásokat a projektjeiben, és figyelje meg, hogyan egyszerűsítik a PDF-kezelési folyamatait!
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.PDF fájlt?**
-   - Igen, kezdj egy ingyenes próbaverzióval, hogy teszteld a képességeit.
-2. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Használjon memóriakezelési gyakorlatokat és optimalizálja a kódlogikát.
-3. **Van támogatás a PDF tényleges tartalmának módosításához?**
-   - Bár ez az útmutató az oldalszámokra összpontosít, az Aspose.PDF kiterjedt tartalomkezelési funkciókat támogat.
-4. **Mi van, ha a dokumentumaim elérési útjai helytelenek?**
-   - Ellenőrizd a könyvtárszerkezetet, és győződj meg arról, hogy az elérési utak helyesen vannak beállítva a kódban.
-5. **Hogyan szerezhetek licencet az Aspose.PDF fájlhoz?**
-   - Látogasson el a hivatalos vásárlási oldalra a teljes licenc beszerzéséhez vagy ideiglenes igényléséhez.
+
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, kezdj egy ingyenes próbaverzióval, hogy teszteld a képességeit.
+
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon memóriakezelési gyakorlatokat és optimalizálja a kódlogikát.
+
+**Van támogatás a PDF tényleges tartalmának módosításához?**  
+Bár ez az útmutató az oldalszámokra összpontosít, az Aspose.PDF kiterjedt tartalomkezelési funkciókat támogat.
+
+**Mi van, ha a dokumentumaim elérési útjai helytelenek?**  
+Ellenőrizd a könyvtárszerkezetet, és győződj meg arról, hogy az elérési utak helyesen vannak beállítva a kódban.
+
+**Hogyan szerezhetek licencet az Aspose.PDF fájlhoz?**  
+Látogasson el a hivatalos vásárlási oldalra a teljes licenc beszerzéséhez vagy ideiglenes igényléséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

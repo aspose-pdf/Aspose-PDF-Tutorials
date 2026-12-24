@@ -167,20 +167,20 @@ In questo tutorial, abbiamo esplorato come manipolare le annotazioni PDF utilizz
 
 ## Sezione FAQ
 
-1. **Come posso modificare le annotazioni in un PDF utilizzando C#?**
-   - Utilizzo `PdfAnnotationEditor` e i suoi metodi per caricare, modificare e salvare il file PDF con annotazioni aggiornate.
+**Come posso modificare le annotazioni in un PDF utilizzando C#?**  
+Utilizzo `PdfAnnotationEditor` e i suoi metodi per caricare, modificare e salvare il file PDF con annotazioni aggiornate.
 
-2. **Posso eliminare tipi specifici di annotazioni?**
-   - Sì, usa il `DeleteAnnotation` metodo che specifica il tipo che si desidera rimuovere.
+**Posso eliminare tipi specifici di annotazioni?**  
+Sì, usa il `DeleteAnnotation` metodo che specifica il tipo che si desidera rimuovere.
 
-3. **Quali sono alcuni utilizzi pratici delle funzionalità di annotazione di Aspose.PDF?**
-   - Le applicazioni includono la revisione di documenti, l'arricchimento di materiale didattico, la gestione di documenti legali, il monitoraggio di progetti e il marketing.
+**Quali sono alcuni utilizzi pratici delle funzionalità di annotazione di Aspose.PDF?**  
+Le applicazioni includono la revisione di documenti, l'arricchimento di materiale didattico, la gestione di documenti legali, il monitoraggio di progetti e il marketing.
 
-4. **Come posso importare annotazioni da un altro PDF?**
-   - Utilizzare il `ImportAnnotations` Metodo per inserire annotazioni nel documento corrente.
+**Come posso importare annotazioni da un altro PDF?**  
+Utilizzare il `ImportAnnotations` Metodo per inserire annotazioni nel documento corrente.
 
-5. **Ci sono considerazioni da fare in termini di prestazioni quando si lavora con PDF di grandi dimensioni?**
-   - Sì, assicurati un utilizzo efficiente delle risorse eliminando correttamente gli oggetti e prendi in considerazione l'elaborazione in batch per ottenere prestazioni migliori.
+**Ci sono considerazioni da fare in termini di prestazioni quando si lavora con PDF di grandi dimensioni?**  
+Sì, assicurati un utilizzo efficiente delle risorse eliminando correttamente gli oggetti e prendi in considerazione l'elaborazione in batch per ottenere prestazioni migliori.
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)

@@ -142,16 +142,20 @@ Ta steget in i att automatisera dina PDF-arbetsflöden genom att tillämpa dessa
 
 ## FAQ-sektion
 
-1. **Vad är en FormEditor i Aspose.PDF?**
-   - Det är ett objekt som möjliggör manipulering av formulärfält i PDF-dokument.
-2. **Kan jag kopiera flera textfält samtidigt med Aspose.PDF?**
-   - Ja, genom att ringa `CopyOuterField` flera gånger för olika fältnamn och index.
-3. **Hur hanterar jag fel när jag kopierar fält?**
-   - Implementera try-catch-block för att hantera undantag under filoperationer.
-4. **Finns det en gräns för storleken på PDF-filer som kan bearbetas?**
-   - Generellt sett kan Aspose.PDF hantera stora filer effektivt; minneshantering är dock nyckeln för extremt stora dokument.
-5. **Kan jag använda Aspose.PDF i andra programmeringsspråk?**
-   - Ja, Aspose tillhandahåller bibliotek för Java, C++ och mer. Kolla deras [dokumentation](https://reference.aspose.com/pdf/net/) för detaljer.
+**Vad är en FormEditor i Aspose.PDF?**  
+Det är ett objekt som möjliggör manipulering av formulärfält i PDF-dokument.
+
+**Kan jag kopiera flera textfält samtidigt med Aspose.PDF?**  
+Ja, genom att ringa `CopyOuterField` flera gånger för olika fältnamn och index.
+
+**Hur hanterar jag fel när jag kopierar fält?**  
+Implementera try-catch-block för att hantera undantag under filoperationer.
+
+**Finns det en gräns för storleken på PDF-filer som kan bearbetas?**  
+Generellt sett kan Aspose.PDF hantera stora filer effektivt; minneshantering är dock nyckeln för extremt stora dokument.
+
+**Kan jag använda Aspose.PDF i andra programmeringsspråk?**  
+Ja, Aspose tillhandahåller bibliotek för Java, C++ och mer. Kolla deras [dokumentation](https://reference.aspose.com/pdf/net/) för detaljer.
 
 ## Resurser
 - **Dokumentation**Omfattande guider och API-referenser på [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/).

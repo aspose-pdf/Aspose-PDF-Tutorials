@@ -143,20 +143,20 @@ Os próximos passos incluem experimentar diferentes métodos disponíveis no Asp
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos PDF grandes ao exportar favoritos?**
-   - Use o processamento em lote e garanta um gerenciamento de memória eficiente descartando objetos adequadamente.
+**Como lidar com arquivos PDF grandes ao exportar favoritos?**  
+Use o processamento em lote e garanta um gerenciamento de memória eficiente descartando objetos adequadamente.
 
-2. **Posso modificar os favoritos antes de exportá-los?**
-   - Sim, você pode manipular favoritos usando métodos Aspose.PDF antes de chamar `ExportBookmarksToXML`.
+**Posso modificar os favoritos antes de exportá-los?**  
+Sim, você pode manipular favoritos usando métodos Aspose.PDF antes de chamar `ExportBookmarksToXML`.
 
-3. **E se minha exportação XML falhar devido a permissões?**
-   - Verifique as permissões do caminho do arquivo e certifique-se de que o aplicativo tenha acesso de gravação ao diretório especificado.
+**E se minha exportação XML falhar devido a permissões?**  
+Verifique as permissões do caminho do arquivo e certifique-se de que o aplicativo tenha acesso de gravação ao diretório especificado.
 
-4. **É possível personalizar o formato XML exportado?**
-   - Embora a estrutura seja gerenciada pelo Aspose.PDF, você pode transformar a saída usando XSLT ou ferramentas semelhantes após a exportação.
+**É possível personalizar o formato XML exportado?**  
+Embora a estrutura seja gerenciada pelo Aspose.PDF, você pode transformar a saída usando XSLT ou ferramentas semelhantes após a exportação.
 
-5. **Posso usar esse método em um aplicativo .NET Core multiplataforma?**
-   - Sim, o Aspose.PDF para .NET oferece suporte ao .NET Core e outras estruturas multiplataforma.
+**Posso usar esse método em um aplicativo .NET Core multiplataforma?**  
+Sim, o Aspose.PDF para .NET oferece suporte ao .NET Core e outras estruturas multiplataforma.
 
 ## Recursos
 

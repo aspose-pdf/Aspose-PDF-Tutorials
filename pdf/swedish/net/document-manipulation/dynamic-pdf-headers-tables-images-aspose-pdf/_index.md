@@ -134,16 +134,21 @@ Du har nu lärt dig hur du förbättrar dina PDF-dokument med dynamiska rubriker
 För vidare utforskning kan du experimentera med olika headerelement eller integrera dessa tekniker i större applikationer. Om du har frågor eller behöver hjälp är du välkommen att kontakta oss via [Asposes supportforum](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ-sektion
-1. **Hur lägger jag till fler rader i tabellen i rubriken?**
-   - Använd helt enkelt `tab1.Rows.Add()` och konfigurera varje rad efter behov.
-2. **Kan jag ändra teckenstorleken på texten i rubriken?**
-   - Ja, ändra `Font` egendom under `DefaultCellTextState`.
-3. **Vad händer om min bild inte visas korrekt?**
-   - Se till att sökvägen är korrekt och kontrollera att filformatet stöds av Aspose.PDF.
-4. **Hur hanterar jag flera kolumner i en rubriktabell?**
-   - Definiera lämpliga kolumnbredder med hjälp av `tab1.ColumnWidths` och hantera cellspann med `ColSpan`.
-5. **Kan den här metoden tillämpas på befintliga PDF-dokument?**
-   - Ja, du kan ladda ett befintligt dokument med hjälp av `Aspose.Pdf.Document()` och ändra dess rubriker.
+
+**Hur lägger jag till fler rader i tabellen i rubriken?**  
+Använd helt enkelt `tab1.Rows.Add()` och konfigurera varje rad efter behov.
+
+**Kan jag ändra teckenstorleken på texten i rubriken?**  
+Ja, ändra `Font` egendom under `DefaultCellTextState`.
+
+**Vad händer om min bild inte visas korrekt?**  
+Se till att sökvägen är korrekt och kontrollera att filformatet stöds av Aspose.PDF.
+
+**Hur hanterar jag flera kolumner i en rubriktabell?**  
+Definiera lämpliga kolumnbredder med hjälp av `tab1.ColumnWidths` och hantera cellspann med `ColSpan`.
+
+**Kan den här metoden tillämpas på befintliga PDF-dokument?**  
+Ja, du kan ladda ett befintligt dokument med hjälp av `Aspose.Pdf.Document()` och ändra dess rubriker.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

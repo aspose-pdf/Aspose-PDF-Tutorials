@@ -157,16 +157,21 @@ Je zou nu een goed begrip moeten hebben van het maken van getagde PDF's met Aspo
 Klaar om je eigen getagde PDF's te maken? Probeer de oplossing vandaag nog!
 
 ## FAQ-sectie
-1. **Wat is een getagde PDF?**
-   - Een getagde PDF bevat een semantische structuur, waardoor de toegankelijkheid voor schermlezers wordt verbeterd.
-2. **Kan ik afbeeldingen toevoegen aan mijn getagde PDF met Aspose.PDF?**
-   - Ja, u kunt afbeeldingen toevoegen en deze op dezelfde manier taggen als tekstelementen.
-3. **Hoe verwerk ik grote documenten efficiënt?**
-   - Verdeel het document in secties en optimaliseer het gebruik van bronnen zoals hierboven besproken.
-4. **Welke talen worden ondersteund voor tagging?**
-   - Elke ISO 639-1-taalcode wordt ondersteund; raadpleeg de Aspose-documentatie voor meer informatie.
-5. **Is er een limiet aan het aantal kopteksten of tekstblokken in een PDF?**
-   - Nee, maar de prestaties kunnen variëren afhankelijk van de grootte en complexiteit van het document.
+
+**Wat is een getagde PDF?**  
+Een getagde PDF bevat een semantische structuur, waardoor de toegankelijkheid voor schermlezers wordt verbeterd.
+
+**Kan ik afbeeldingen toevoegen aan mijn getagde PDF met Aspose.PDF?**  
+Ja, u kunt afbeeldingen toevoegen en deze op dezelfde manier taggen als tekstelementen.
+
+**Hoe verwerk ik grote documenten efficiënt?**  
+Verdeel het document in secties en optimaliseer het gebruik van bronnen zoals hierboven besproken.
+
+**Welke talen worden ondersteund voor tagging?**  
+Elke ISO 639-1-taalcode wordt ondersteund; raadpleeg de Aspose-documentatie voor meer informatie.
+
+**Is er een limiet aan het aantal kopteksten of tekstblokken in een PDF?**  
+Nee, maar de prestaties kunnen variëren afhankelijk van de grootte en complexiteit van het document.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

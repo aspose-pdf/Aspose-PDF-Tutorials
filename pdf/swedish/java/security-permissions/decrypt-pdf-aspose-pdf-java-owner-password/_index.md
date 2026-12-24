@@ -157,16 +157,20 @@ Utforska ytterligare funktioner i Aspose.PDF-biblioteket eller överväg att int
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag felaktiga lösenord i min kod?**
-   - Implementera undantagshantering runt `Document` konstruktör att hantera `IncorrectPasswordException`.
-2. **Kan jag dekryptera PDF-filer utan lösenord med Aspose.PDF?**
-   - Ja, om PDF-filen inte är krypterad eller redan tillgänglig.
-3. **Vad ska jag göra om dekrypteringen misslyckas på grund av en skadad fil?**
-   - Verifiera dina PDF-filers integritet och se till att de inte är skadade innan du försöker dekryptera igen.
-4. **Finns det stöd för att dekryptera flera PDF-filer i en batchprocess?**
-   - Ja, du kan loopa igenom en samling PDF-filer och tillämpa samma dekrypteringslogik sekventiellt.
-5. **Hur hanterar jag storskalig dokumenthantering effektivt?**
-   - Överväg parallella bearbetningstekniker och optimera dina Java-miljöinställningar för att förbättra prestandan.
+**Hur hanterar jag felaktiga lösenord i min kod?**  
+Implementera undantagshantering runt `Document` konstruktör att hantera `IncorrectPasswordException`.
+
+**Kan jag dekryptera PDF-filer utan lösenord med Aspose.PDF?**  
+Ja, om PDF-filen inte är krypterad eller redan tillgänglig.
+
+**Vad ska jag göra om dekrypteringen misslyckas på grund av en skadad fil?**  
+Verifiera dina PDF-filers integritet och se till att de inte är skadade innan du försöker dekryptera igen.
+
+**Finns det stöd för att dekryptera flera PDF-filer i en batchprocess?**  
+Ja, du kan loopa igenom en samling PDF-filer och tillämpa samma dekrypteringslogik sekventiellt.
+
+**Hur hanterar jag storskalig dokumenthantering effektivt?**  
+Överväg parallella bearbetningstekniker och optimera dina Java-miljöinställningar för att förbättra prestandan.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/java/)

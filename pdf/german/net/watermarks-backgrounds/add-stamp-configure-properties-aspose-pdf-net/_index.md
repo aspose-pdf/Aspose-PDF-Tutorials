@@ -157,16 +157,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET Stempel h
 Zu den nächsten Schritten könnte die Erkundung anderer Möglichkeiten zur Dokumentbearbeitung gehören, etwa das Zusammenführen, Aufteilen oder Sichern von PDFs.
 
 ## FAQ-Bereich
-1. **Wie lassen sich große PDF-Dateien mit Aspose.PDF am besten verarbeiten?**
-   - Nutzen Sie effiziente Speicherverwaltungsverfahren und verarbeiten Sie Dokumente nach Möglichkeit stapelweise.
-2. **Kann ich Aspose.PDF für kommerzielle Projekte verwenden?**
-   - Ja, nachdem Sie eine entsprechende Lizenz von Aspose erhalten haben.
-3. **Wie drehe ich einen Stempel in verschiedene Winkel?**
-   - Verwenden Sie die `Rotation` Enumeration mit Optionen wie `on90`, `on180`, oder `on270`.
-4. **Ist es möglich, Stempel auf mehreren Seiten hinzuzufügen?**
-   - Erstellen und konfigurieren Sie unbedingt zusätzliche `PdfPageStamp` Objekte für jede Seite.
-5. **Was passiert, wenn während der Installation Fehler auftreten?**
-   - Stellen Sie sicher, dass Ihre Entwicklungsumgebung mit Aspose.PDF kompatibel ist, und überprüfen Sie den NuGet-Paketmanager auf spezifische Versionsanforderungen.
+
+**Wie lassen sich große PDF-Dateien mit Aspose.PDF am besten verarbeiten?**  
+Nutzen Sie effiziente Speicherverwaltungsverfahren und verarbeiten Sie Dokumente nach Möglichkeit stapelweise.
+
+**Kann ich Aspose.PDF für kommerzielle Projekte verwenden?**  
+Ja, nachdem Sie eine entsprechende Lizenz von Aspose erhalten haben.
+
+**Wie drehe ich einen Stempel in verschiedene Winkel?**  
+Verwenden Sie die `Rotation` Enumeration mit Optionen wie `on90`, `on180`, oder `on270`.
+
+**Ist es möglich, Stempel auf mehreren Seiten hinzuzufügen?**  
+Erstellen und konfigurieren Sie unbedingt zusätzliche `PdfPageStamp` Objekte für jede Seite.
+
+**Was passiert, wenn während der Installation Fehler auftreten?**  
+Stellen Sie sicher, dass Ihre Entwicklungsumgebung mit Aspose.PDF kompatibel ist, und überprüfen Sie den NuGet-Paketmanager auf spezifische Versionsanforderungen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/net/).

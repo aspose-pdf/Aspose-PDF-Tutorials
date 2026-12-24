@@ -143,20 +143,21 @@ Du har framgångsrikt lärt dig hur man beskär ett område av en PDF-sida och k
 **Uppmaning till handling:** Försök att implementera dessa tekniker i dina projekt för att effektivisera dina dokumenthanteringsprocesser!
 
 ## FAQ-sektion
-1. **Vilka är fördelarna med att använda Aspose.PDF för .NET?**
-   - Den erbjuder robusta PDF-manipuleringsfunktioner, inklusive konvertering, redigering och rendering.
 
-2. **Hur kan jag hantera större dokument effektivt med Aspose.PDF?**
-   - Överväg bearbetning i bitar eller batchar för att hantera minnesanvändningen effektivt.
+**Vilka är fördelarna med att använda Aspose.PDF för .NET?**  
+Den erbjuder robusta PDF-manipuleringsfunktioner, inklusive konvertering, redigering och rendering.
 
-3. **Kan jag justera upplösningen på bilder som genereras från en PDF?**
-   - Ja, använd `Resolution` -klassen för att ange önskade inställningar för bildkvalitet.
+**Hur kan jag hantera större dokument effektivt med Aspose.PDF?**  
+Överväg bearbetning i bitar eller batchar för att hantera minnesanvändningen effektivt.
 
-4. **Vilken är bästa praxis för att hantera licenser med Aspose.PDF?**
-   - Konfigurera och validera din licens i början av programmets körningsväg.
+**Kan jag justera upplösningen på bilder som genereras från en PDF?**  
+Ja, använd `Resolution` -klassen för att ange önskade inställningar för bildkvalitet.
 
-5. **Hur felsöker jag problem när jag konverterar PDF-filer till bilder?**
-   - Kontrollera felloggar, säkerställ korrekta sökvägar och verifiera att alla resurser hanteras korrekt (t.ex. stängda strömmar).
+**Vilken är bästa praxis för att hantera licenser med Aspose.PDF?**  
+Konfigurera och validera din licens i början av programmets körningsväg.
+
+**Hur felsöker jag problem när jag konverterar PDF-filer till bilder?**  
+Kontrollera felloggar, säkerställ korrekta sökvägar och verifiera att alla resurser hanteras korrekt (t.ex. stängda strömmar).
 
 ## Resurser
 För vidare utforskning och stöd:

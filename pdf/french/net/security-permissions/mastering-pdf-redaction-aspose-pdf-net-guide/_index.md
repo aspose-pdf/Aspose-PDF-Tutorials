@@ -160,16 +160,21 @@ Dans ce guide, vous avez appris à rédiger efficacement des pages PDF avec Aspo
 Les prochaines étapes pourraient inclure l’automatisation des processus de rédaction dans des systèmes plus vastes ou l’intégration de capacités de gestion PDF dans des applications Web.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.PDF .NET ?**
-   - Une bibliothèque puissante pour manipuler des documents PDF dans des applications .NET, offrant des fonctionnalités étendues, notamment la rédaction.
-2. **Comment obtenir une licence temporaire pour Aspose.PDF ?**
-   - Visite [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence temporaire gratuite à des fins d'évaluation.
-3. **Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques PDF pour différents langages, notamment Java, C++, etc.
-4. **Quels sont les problèmes courants lors de la rédaction de PDF ?**
-   - Les problèmes courants incluent un placement incorrect des annotations ou des incohérences de couleurs. Vérifiez toujours les coordonnées et les paramètres visuels.
-5. **Comment optimiser les performances lors du traitement de fichiers PDF volumineux ?**
-   - Mettez en œuvre des pratiques efficaces de gestion de la mémoire et envisagez de diviser les documents en sections plus petites pour un traitement parallèle.
+
+**Qu'est-ce qu'Aspose.PDF .NET ?**  
+Une bibliothèque puissante pour manipuler des documents PDF dans des applications .NET, offrant des fonctionnalités étendues, notamment la rédaction.
+
+**Comment obtenir une licence temporaire pour Aspose.PDF ?**  
+Visite [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence temporaire gratuite à des fins d'évaluation.
+
+**Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques PDF pour différents langages, notamment Java, C++, etc.
+
+**Quels sont les problèmes courants lors de la rédaction de PDF ?**  
+Les problèmes courants incluent un placement incorrect des annotations ou des incohérences de couleurs. Vérifiez toujours les coordonnées et les paramètres visuels.
+
+**Comment optimiser les performances lors du traitement de fichiers PDF volumineux ?**  
+Mettez en œuvre des pratiques efficaces de gestion de la mémoire et envisagez de diviser les documents en sections plus petites pour un traitement parallèle.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

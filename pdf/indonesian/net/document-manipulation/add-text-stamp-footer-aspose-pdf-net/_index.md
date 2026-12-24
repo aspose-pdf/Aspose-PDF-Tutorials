@@ -154,16 +154,20 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.PDF yang lebih cangg
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.PDF untuk .NET?**
-   - Pustaka yang canggih untuk membuat, memodifikasi, dan mengelola berkas PDF secara terprogram dalam aplikasi .NET.
-2. **Bagaimana cara menangani PDF besar dengan Aspose.PDF?**
-   - Memproses dokumen dalam kelompok yang lebih kecil dan memantau penggunaan memori untuk mengoptimalkan kinerja.
-3. **Bisakah saya menyesuaikan tampilan stempel teks saya?**
-   - Ya, Anda dapat mengatur ukuran font, gaya, warna, dan transparansi untuk stempel teks Anda.
-4. **Apakah ada dukungan untuk bahasa yang berbeda di footer?**
-   - Aspose.PDF mendukung berbagai set karakter, memungkinkan Anda menggunakan berbagai bahasa.
-5. **Bagaimana jika footer saya tidak selaras dengan benar di semua halaman?**
-   - Periksa ulang pengaturan perataan dan margin halaman; pastikan tata letak dokumen Anda konsisten.
+**Apa itu Aspose.PDF untuk .NET?**  
+Pustaka yang canggih untuk membuat, memodifikasi, dan mengelola berkas PDF secara terprogram dalam aplikasi .NET.
+
+**Bagaimana cara menangani PDF besar dengan Aspose.PDF?**  
+Memproses dokumen dalam kelompok yang lebih kecil dan memantau penggunaan memori untuk mengoptimalkan kinerja.
+
+**Bisakah saya menyesuaikan tampilan stempel teks saya?**  
+Ya, Anda dapat mengatur ukuran font, gaya, warna, dan transparansi untuk stempel teks Anda.
+
+**Apakah ada dukungan untuk bahasa yang berbeda di footer?**  
+Aspose.PDF mendukung berbagai set karakter, memungkinkan Anda menggunakan berbagai bahasa.
+
+**Bagaimana jika footer saya tidak selaras dengan benar di semua halaman?**  
+Periksa ulang pengaturan perataan dan margin halaman; pastikan tata letak dokumen Anda konsisten.
 
 ## Sumber daya
 

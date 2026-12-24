@@ -164,20 +164,20 @@ Ya domina la gestión de metadatos de PDF con Aspose.PDF para Java. Siguiendo es
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores durante la manipulación de metadatos PDF?**
-   - Envuelva siempre sus operaciones en bloques try-catch para gestionar las excepciones con elegancia.
+**¿Cómo manejo los errores durante la manipulación de metadatos PDF?**  
+Envuelva siempre sus operaciones en bloques try-catch para gestionar las excepciones con elegancia.
 
-2. **¿Puedo modificar los metadatos de varios archivos PDF a la vez?**
-   - Sí, itere sobre una colección de archivos y aplique la misma lógica de metadatos a cada uno.
+**¿Puedo modificar los metadatos de varios archivos PDF a la vez?**  
+Sí, itere sobre una colección de archivos y aplique la misma lógica de metadatos a cada uno.
 
-3. **¿Es posible agregar metadatos basados en imágenes (por ejemplo, EXIF)?**
-   - Aspose.PDF se centra en metadatos basados en texto; considere usar Aspose.Imaging para datos EXIF.
+**¿Es posible agregar metadatos basados en imágenes (por ejemplo, EXIF)?**  
+Aspose.PDF se centra en metadatos basados en texto; considere usar Aspose.Imaging para datos EXIF.
 
-4. **¿Qué espacios de nombres están disponibles de forma predeterminada?**
-   - Los espacios de nombres comunes incluyen Dublin Core, XMP Basic y otros definidos en los estándares PDF.
+**¿Qué espacios de nombres están disponibles de forma predeterminada?**  
+Los espacios de nombres comunes incluyen Dublin Core, XMP Basic y otros definidos en los estándares PDF.
 
-5. **¿Cómo puedo garantizar que mis cambios de metadatos cumplan con los estándares de la industria?**
-   - Consulte la documentación oficial sobre los espacios de nombres y propiedades admitidos.
+**¿Cómo puedo garantizar que mis cambios de metadatos cumplan con los estándares de la industria?**  
+Consulte la documentación oficial sobre los espacios de nombres y propiedades admitidos.
 
 ## Recursos
 

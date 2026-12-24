@@ -139,20 +139,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này ngay hô
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.PDF for .NET được sử dụng để làm gì?** 
-   Đây là thư viện dùng để tạo, xử lý và chuyển đổi các tệp PDF trong các ứng dụng .NET.
+**Aspose.PDF for .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để tạo, xử lý và chuyển đổi các tệp PDF trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.PDF?**
-   Sử dụng NuGet Package Manager hoặc .NET CLI để thêm nó dưới dạng phần phụ thuộc.
+**Làm thế nào để cài đặt Aspose.PDF?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI để thêm nó dưới dạng phần phụ thuộc.
 
-3. **Tôi có thể chuyển đổi tất cả các trang của tệp PDF cùng một lúc không?**
-   Có, lặp lại qua từng trang bằng cách sử dụng `pdfDocument.Pages.Count`.
+**Tôi có thể chuyển đổi tất cả các trang của tệp PDF cùng một lúc không?**  
+Có, lặp lại qua từng trang bằng cách sử dụng `pdfDocument.Pages.Count`.
 
-4. **Lợi ích của việc chuyển đổi PDF sang PNG là gì?**
-   Nó tăng cường khả năng truy cập và khả năng tương thích trên nhiều nền tảng khác nhau.
+**Lợi ích của việc chuyển đổi PDF sang PNG là gì?**  
+Nó tăng cường khả năng truy cập và khả năng tương thích trên nhiều nền tảng khác nhau.
 
-5. **Aspose.PDF có phù hợp cho các ứng dụng quy mô lớn không?**
-   Hoàn toàn có thể, nhưng hãy cân nhắc đến việc tối ưu hóa hiệu suất như xử lý hàng loạt.
+**Aspose.PDF có phù hợp cho các ứng dụng quy mô lớn không?**  
+Hoàn toàn có thể, nhưng hãy cân nhắc đến việc tối ưu hóa hiệu suất như xử lý hàng loạt.
 
 ## Tài nguyên
 

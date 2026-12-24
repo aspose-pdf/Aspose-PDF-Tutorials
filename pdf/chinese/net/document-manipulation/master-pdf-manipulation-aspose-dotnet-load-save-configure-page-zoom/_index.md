@@ -136,16 +136,21 @@ ppe.PageSize = new PageSize((float)rect.Height, (float)rect.Width);
 准备好迈出下一步了吗？深入了解 Aspose.PDF 的丰富文档，并开始体验其全部功能。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.PDF for .NET？**
-   - 它是一个用于在 .NET 应用程序中创建、编辑和处理 PDF 文件的库。
-2. **如何在我的项目中安装 Aspose.PDF？**
-   - 使用 NuGet 包管理器或 .NET CLI 按照上面演示的方式无缝添加它。
-3. **我可以根据内容动态调整缩放设置吗？**
-   - 是的，使用 `PdfPageEditor`，您可以根据页面尺寸配置缩放级别。
-4. **Aspose.PDF 有哪些许可证？**
-   - 选项包括免费试用、临时评估许可或商业用途的完整购买。
-5. **如何在 .NET 中优化 PDF 处理性能？**
-   - 及时处理对象并利用有效的算法处理大文件。
+
+**什么是 Aspose.PDF for .NET？**  
+它是一个用于在 .NET 应用程序中创建、编辑和处理 PDF 文件的库。
+
+**如何在我的项目中安装 Aspose.PDF？**  
+使用 NuGet 包管理器或 .NET CLI 按照上面演示的方式无缝添加它。
+
+**我可以根据内容动态调整缩放设置吗？**  
+是的，使用 `PdfPageEditor`，您可以根据页面尺寸配置缩放级别。
+
+**Aspose.PDF 有哪些许可证？**  
+选项包括免费试用、临时评估许可或商业用途的完整购买。
+
+**如何在 .NET 中优化 PDF 处理性能？**  
+及时处理对象并利用有效的算法处理大文件。
 
 ## 资源
 - **文档**： [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)

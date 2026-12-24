@@ -152,20 +152,20 @@ Ebben az oktatóanyagban megtanultad, hogyan kinyerhetsz bizonyos oldalakat egy 
 
 ## GYIK szekció
 
-1. **Kivonhatok nem egymást követő oldalakat az Aspose.PDF segítségével?**
-   - Igen, egyetlen hívással több oldaltartományt is megadhat a következő módosításával: `Extract` a módszer paramétereit ennek megfelelően.
-   
-2. **Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-   - Figyelje a memóriahasználatot, és fontolja meg a feldolgozás kisebb feladatokra bontását a teljesítmény optimalizálása érdekében.
+**Kivonhatok nem egymást követő oldalakat az Aspose.PDF segítségével?**  
+Igen, egyetlen hívással több oldaltartományt is megadhat a következő módosításával: `Extract` a módszer paramétereit ennek megfelelően.
 
-3. **Van ingyenes támogatás az Aspose.PDF felhasználók számára?**
-   - Igen, hozzáférhetsz a közösségi fórumokhoz és a [hivatalos támogatási oldal](https://forum.aspose.com/c/pdf/10) segítségért.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Figyelje a memóriahasználatot, és fontolja meg a feldolgozás kisebb feladatokra bontását a teljesítmény optimalizálása érdekében.
 
-4. **Milyen alternatívái vannak az Aspose.PDF for .NET fájlnak?**
-   - Ha ingyenes vagy nyílt forráskódú lehetőségeket keresel, érdemes lehet olyan könyvtárakat választani, mint az iTextSharp vagy a PDFsharp, bár ezek nem feltétlenül kínálják az Aspose.PDF összes funkcióját.
+**Van ingyenes támogatás az Aspose.PDF felhasználók számára?**  
+Igen, hozzáférhetsz a közösségi fórumokhoz és a [hivatalos támogatási oldal](https://forum.aspose.com/c/pdf/10) segítségért.
 
-5. **Ki tudok nyerni oldalakat jelszóval védett PDF-ekből?**
-   - Igen, az Aspose.PDF támogatja az oldalak kinyerését titkosított dokumentumokból; csak győződjön meg arról, hogy rendelkezik a megfelelő visszafejtési kulccsal vagy jelszóval.
+**Milyen alternatívái vannak az Aspose.PDF for .NET fájlnak?**  
+Ha ingyenes vagy nyílt forráskódú lehetőségeket keresel, érdemes lehet olyan könyvtárakat választani, mint az iTextSharp vagy a PDFsharp, bár ezek nem feltétlenül kínálják az Aspose.PDF összes funkcióját.
+
+**Ki tudok nyerni oldalakat jelszóval védett PDF-ekből?**  
+Igen, az Aspose.PDF támogatja az oldalak kinyerését titkosított dokumentumokból; csak győződjön meg arról, hogy rendelkezik a megfelelő visszafejtési kulccsal vagy jelszóval.
 
 ## Erőforrás
 

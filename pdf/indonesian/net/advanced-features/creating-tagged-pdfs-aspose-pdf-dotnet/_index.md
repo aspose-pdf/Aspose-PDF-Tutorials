@@ -144,20 +144,20 @@ Siap menerapkan teknik ini? Mulailah bereksperimen dengan proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Apa itu PDF yang diberi tag, dan mengapa itu penting?**
-   - PDF yang diberi tag memberikan informasi struktural yang meningkatkan aksesibilitas, membuat konten lebih mudah dijelajahi oleh pembaca layar.
+**Apa itu PDF yang diberi tag, dan mengapa itu penting?**  
+PDF yang diberi tag memberikan informasi struktural yang meningkatkan aksesibilitas, membuat konten lebih mudah dijelajahi oleh pembaca layar.
 
-2. **Bagaimana cara memastikan PDF saya yang diberi tag dapat diakses?**
-   - Ikuti pedoman WCAG dan gunakan fitur penandaan Aspose.PDF untuk menyusun dokumen Anda secara logis.
+**Bagaimana cara memastikan PDF saya yang diberi tag dapat diakses?**  
+Ikuti pedoman WCAG dan gunakan fitur penandaan Aspose.PDF untuk menyusun dokumen Anda secara logis.
 
-3. **Bisakah saya menyesuaikan atribut bahasa dalam PDF?**
-   - Ya, atur `Language` properti menggunakan kode bahasa BCP 47 untuk akurasi.
+**Bisakah saya menyesuaikan atribut bahasa dalam PDF?**  
+Ya, atur `Language` properti menggunakan kode bahasa BCP 47 untuk akurasi.
 
-4. **Apa yang harus saya lakukan jika konten yang diberi tag tidak ditampilkan dengan benar?**
-   - Verifikasi bahwa semua elemen tersusun dan terstruktur dengan benar dalam hierarki dokumen.
+**Apa yang harus saya lakukan jika konten yang diberi tag tidak ditampilkan dengan benar?**  
+Verifikasi bahwa semua elemen tersusun dan terstruktur dengan benar dalam hierarki dokumen.
 
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Ya, Aspose menyediakan dokumentasi yang lengkap dan komunitas forum yang mendukung untuk membantu menjawab pertanyaan apa pun.
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Ya, Aspose menyediakan dokumentasi yang lengkap dan komunitas forum yang mendukung untuk membantu menjawab pertanyaan apa pun.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

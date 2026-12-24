@@ -92,16 +92,22 @@ Quando lavori con Aspose.PDF, tieni presente le prestazioni:
 ## Conclusione
 Ritagliare lo spazio vuoto attorno alle pagine nei documenti PDF utilizzando Aspose.PDF per Java migliora la presentazione dei documenti. Questa guida vi aiuterà a configurare e implementare questa funzionalità in modo impeccabile. Per ulteriori approfondimenti, valutate la possibilità di sperimentare altre funzionalità della libreria Aspose.PDF o di integrarla in flussi di lavoro più ampi che prevedono l'elaborazione di documenti.
 ## Sezione FAQ
-1. **Che cos'è Aspose.PDF per Java?**
-   - Una libreria completa per la gestione dei file PDF nelle applicazioni Java, che offre funzionalità come creazione, manipolazione e conversione.
-2. **Come posso gestire PDF di grandi dimensioni con Aspose.PDF?**
-   - Utilizzare tecniche che consentano di utilizzare molta memoria e, se necessario, valutare l'elaborazione dei documenti in blocchi.
-3. **Posso tagliare gli spazi vuoti da tutte le pagine contemporaneamente?**
-   - Sì, scorrere attraverso il `document.getPages()` raccolta per applicare la logica di rifinitura su più pagine.
-4. **Ci sono limitazioni per le prove gratuite di Aspose.PDF?**
-   - Le prove gratuite sono in genere limitate nel tempo e potrebbero includere una filigrana sui documenti.
-5. **Come posso acquistare una licenza per un utilizzo a lungo termine?**
-   - Visita il [Acquisto Aspose](https://purchase.aspose.com/buy) pagina per esplorare le opzioni di licenza adatte alle tue esigenze.
+
+**Che cos'è Aspose.PDF per Java?**  
+Una libreria completa per la gestione dei file PDF nelle applicazioni Java, che offre funzionalità come creazione, manipolazione e conversione.
+
+**Come posso gestire PDF di grandi dimensioni con Aspose.PDF?**  
+Utilizzare tecniche che consentano di utilizzare molta memoria e, se necessario, valutare l'elaborazione dei documenti in blocchi.
+
+**Posso tagliare gli spazi vuoti da tutte le pagine contemporaneamente?**  
+Sì, scorrere attraverso il `document.getPages()` raccolta per applicare la logica di rifinitura su più pagine.
+
+**Ci sono limitazioni per le prove gratuite di Aspose.PDF?**  
+Le prove gratuite sono in genere limitate nel tempo e potrebbero includere una filigrana sui documenti.
+
+**Come posso acquistare una licenza per un utilizzo a lungo termine?**  
+Visita il [Acquisto Aspose](https://purchase.aspose.com/buy) pagina per esplorare le opzioni di licenza adatte alle tue esigenze.
+
 ## Risorse
 - **Documentazione**: Guide complete disponibili su [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **Scaricamento**: Accedi alle ultime uscite tramite [Download di Aspose](https://releases.aspose.com/pdf/java/)

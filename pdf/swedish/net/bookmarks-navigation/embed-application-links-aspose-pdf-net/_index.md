@@ -135,16 +135,20 @@ För mer detaljerad vägledning eller hjälp, besök [Asposes supportforum](http
 
 ## FAQ-sektion
 
-1. **Kan jag bädda in programlänkar i PDF-filer utan att använda C#?**
-   - Ja, Aspose.PDF är även tillgängligt för Java och Python.
-2. **Vilka är begränsningarna med att bädda in applikationslänkar med Aspose.PDF?**
-   - Se till att målfiler eller -program är tillgängliga där PDF-filen ska användas.
-3. **Hur felsöker jag länkar som inte fungerar?**
-   - Kontrollera filsökvägar, tillgänglighet och se till att rektangelkoordinaterna matchar synliga sidområden.
-4. **Är det möjligt att skapa länkar som öppnar URL:er istället för lokala filer?**
-   - Ja, använd metoder som `CreateWebLink` för webbsidor.
-5. **Kan jag anpassa utseendet på applikationslänkar i PDF-filer?**
-   - Anpassa genom att ändra rektangelegenskaper eller använda anteckningar.
+**Kan jag bädda in programlänkar i PDF-filer utan att använda C#?**  
+Ja, Aspose.PDF är även tillgängligt för Java och Python.
+
+**Vilka är begränsningarna med att bädda in applikationslänkar med Aspose.PDF?**  
+Se till att målfiler eller -program är tillgängliga där PDF-filen ska användas.
+
+**Hur felsöker jag länkar som inte fungerar?**  
+Kontrollera filsökvägar, tillgänglighet och se till att rektangelkoordinaterna matchar synliga sidområden.
+
+**Är det möjligt att skapa länkar som öppnar URL:er istället för lokala filer?**  
+Ja, använd metoder som `CreateWebLink` för webbsidor.
+
+**Kan jag anpassa utseendet på applikationslänkar i PDF-filer?**  
+Anpassa genom att ändra rektangelegenskaper eller använda anteckningar.
 
 ## Resurser
 - **Dokumentation**Utforska guider och API-referenser på [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/).

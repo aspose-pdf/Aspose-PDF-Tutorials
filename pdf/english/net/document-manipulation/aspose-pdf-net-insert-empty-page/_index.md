@@ -148,16 +148,20 @@ Ready to try it out? Head over to the [Aspose Documentation](https://reference.a
 
 ## FAQ Section
 
-1. **Can I insert multiple empty pages at once?**
-   - Yes, use a loop to call `Insert()` for each page you wish to add.
-2. **What if the index is out of range when inserting a page?**
-   - Ensure your index does not exceed the current number of pages plus one.
-3. **How do I handle exceptions during PDF manipulation?**
-   - Implement try-catch blocks around Aspose operations to manage any runtime errors gracefully.
-4. **Is there a limit to the number of pages I can insert in a PDF?**
-   - There is no predefined limit, but performance may degrade with very large documents.
-5. **Can I remove pages using Aspose.PDF?**
-   - Yes, use `pdfDocument1.Pages.Delete(int pageNumber)` to remove unwanted pages.
+**Can I insert multiple empty pages at once?**  
+Yes, use a loop to call `Insert()` for each page you wish to add.
+
+**What if the index is out of range when inserting a page?**  
+Ensure your index does not exceed the current number of pages plus one.
+
+**How do I handle exceptions during PDF manipulation?**  
+Implement try-catch blocks around Aspose operations to manage any runtime errors gracefully.
+
+**Is there a limit to the number of pages I can insert in a PDF?**  
+There is no predefined limit, but performance may degrade with very large documents.
+
+**Can I remove pages using Aspose.PDF?**  
+Yes, use `pdfDocument1.Pages.Delete(int pageNumber)` to remove unwanted pages.
 
 ## Resources
 

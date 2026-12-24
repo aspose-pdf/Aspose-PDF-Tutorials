@@ -140,20 +140,20 @@ W tym samouczku omówiliśmy, jak przekonwertować stronę PDF na obraz EMF przy
 
 ## Sekcja FAQ
 
-1. **Jakie jest najlepsze ustawienie DPI do konwersji stron PDF?**
-   - Rozdzielczość DPI wynosząca 300 zazwyczaj zapewnia dobry kompromis pomiędzy jakością i rozmiarem pliku.
-   
-2. **Czy mogę konwertować wiele stron jednocześnie?**
-   - Tak, powtórz `pdfDocument.Pages` aby przetworzyć dodatkowe strony.
+**Jakie jest najlepsze ustawienie DPI do konwersji stron PDF?**  
+Rozdzielczość DPI wynosząca 300 zazwyczaj zapewnia dobry kompromis pomiędzy jakością i rozmiarem pliku.
 
-3. **Jak wydajnie obsługiwać duże dokumenty?**
-   - Rozważ przetwarzanie stron w partiach i rozważnie zarządzaj wykorzystaniem pamięci.
+**Czy mogę konwertować wiele stron jednocześnie?**  
+Tak, powtórz `pdfDocument.Pages` aby przetworzyć dodatkowe strony.
 
-4. **Czy Aspose.PDF dla .NET jest darmowy?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do długotrwałego użytkowania wymagana jest licencja.
+**Jak wydajnie obsługiwać duże dokumenty?**  
+Rozważ przetwarzanie stron w partiach i rozważnie zarządzaj wykorzystaniem pamięci.
 
-5. **Jakie formaty plików można przekonwertować do formatu EMF za pomocą Aspose.PDF?**
-   - Głównie dokumenty PDF, ale Aspose.PDF obsługuje wiele formatów wejściowych i wyjściowych.
+**Czy Aspose.PDF dla .NET jest darmowy?**  
+Dostępna jest bezpłatna wersja próbna, jednak do długotrwałego użytkowania wymagana jest licencja.
+
+**Jakie formaty plików można przekonwertować do formatu EMF za pomocą Aspose.PDF?**  
+Głównie dokumenty PDF, ale Aspose.PDF obsługuje wiele formatów wejściowych i wyjściowych.
 
 ## Zasoby
 
