@@ -101,7 +101,7 @@ Mit dieser Funktion können Sie Schriftarten aus einem PDF-Dokument im TrueType-
 4. **Speichern Sie das Dokument:**
    Speichern Sie abschließend Ihr Dokument mit den angegebenen Optionen.
 
-   ```csharp
+```csharp
 doc.Save(outFile, saveOptions);
 ```
 
@@ -147,7 +147,7 @@ Um maximale Kompatibilität und Flexibilität zu gewährleisten, möchten Sie m�
 3. **Speichern Sie das Dokument:**
    Speichern Sie Ihr Dokument mit diesen Einstellungen.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

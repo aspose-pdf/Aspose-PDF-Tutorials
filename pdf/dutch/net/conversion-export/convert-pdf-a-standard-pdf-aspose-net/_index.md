@@ -119,7 +119,7 @@ Deze use cases benadrukken de veelzijdigheid van het converteren van PDF/A naar 
 
 - **Geheugenbeheer**:Aspose.PDF beheert het geheugen efficiënt, maar u moet toch bronnen vrijmaken door `Document` voorwerpen wanneer ze niet meer nodig zijn. 
   
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 

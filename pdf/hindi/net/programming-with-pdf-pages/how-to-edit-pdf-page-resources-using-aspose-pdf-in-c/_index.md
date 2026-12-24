@@ -255,7 +255,6 @@ namespace PdfResourceEditor
 
 प्रोग्राम चलाएँ:
 
-```bash
 
 
 ## अब आपको क्या सीखना चाहिए?

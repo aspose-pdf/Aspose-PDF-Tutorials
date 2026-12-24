@@ -85,21 +85,21 @@ Egy kép adott helyre való hozzáadása a PDF-ben fokozhatja annak vizuális vo
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **Töltse be a dokumentumot**PDF dokumentum inicializálása a következővel: `Document`.
-   ```csharp
+```csharp
 doc = new Dokumentum("bemenet.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Add hozzá a képet**: Adja meg az oldalszámot és a kép elhelyezésének koordinátáit.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Hibaelhárítási tippek
@@ -113,19 +113,19 @@ Formázott szöveg PDF-be szúrásával kiemelhetők az információk, vagy jegy
 #### Lépésről lépésre történő megvalósítás
 1. **Fájlútvonalak előkészítése**: Adja meg a bemeneti és kimeneti fájlok elérési útját.
 2. **Nyílt kimeneti adatfolyam**: Kimeneti adatfolyam létrehozása a PDF-hez.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **PdfFileMend példány létrehozása**: A dokumentum módosításához.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **Szöveg hozzáadása**: Állítsa be az oldalszámot és a koordinátákat.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Hibaelhárítási tippek

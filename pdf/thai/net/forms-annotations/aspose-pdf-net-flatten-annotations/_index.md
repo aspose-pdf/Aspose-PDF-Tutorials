@@ -83,7 +83,7 @@ pdfDocument.Save(outputDir + "/OptimizeDocument_out.pdf");
 ## การพิจารณาประสิทธิภาพ
 เพื่อเพิ่มประสิทธิภาพการทำงานขณะใช้ Aspose.PDF สำหรับ .NET:
 - **การจัดการหน่วยความจำที่มีประสิทธิภาพ:** กำจัดทิ้ง `Document` วัตถุทันทีหลังใช้งานเพื่อปลดปล่อยทรัพยากร
-  ```csharp
+```csharp
 เอกสาร.กำจัด();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

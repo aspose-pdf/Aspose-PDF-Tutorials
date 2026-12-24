@@ -157,15 +157,15 @@ Carga tu instancia `Document` existente y llama a su método `save` con la ruta 
 
 ### Implementación paso a paso
 1. **Prepare Your Document** – Asegúrate de que el objeto `Document` contenga todos los cambios deseados (páginas, anotaciones, etc.).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **Specify the Output Directory** – Define una carpeta con permisos de escritura donde se escribirá el PDF.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **Save the Document** – Invoca `save` con el nombre completo del archivo, por ejemplo, `"HelloWorld_out.pdf"`.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

@@ -119,7 +119,7 @@ Bu kullanım örnekleri, özellikle esnek dosya biçimleri gerektiren ortamlarda
 
 - **Bellek Yönetimi**: Aspose.PDF belleği verimli bir şekilde yönetir, ancak yine de kaynakları boşaltarak serbest bırakmalısınız `Document` artık ihtiyaç duyulmayan nesneler. 
   
-  ```csharp
+```csharp
 belge.At();
 ```
 

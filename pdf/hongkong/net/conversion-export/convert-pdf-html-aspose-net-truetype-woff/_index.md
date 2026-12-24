@@ -101,7 +101,7 @@ license.SetLicense("Path to your License File");
 4. **儲存文件：**
    最後，使用指定的選項儲存您的文件。
 
-   ```csharp
+```csharp
 doc.保存（outFile，saveOptions）；
 ```
 
@@ -147,7 +147,7 @@ Configuring Aspose.PDF to save fonts in Web Open Font Format (WOFF) is beneficia
 3. **儲存文件：**
    使用這些設定儲存您的文件。
 
-   ```csharp
+```csharp
 doc.保存（dataDir +“/ThreeSetFonts_out.html”，htmlOptions）；
 ```
 

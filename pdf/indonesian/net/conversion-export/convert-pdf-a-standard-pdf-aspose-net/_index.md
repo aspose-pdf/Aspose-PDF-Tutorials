@@ -119,7 +119,7 @@ Kasus penggunaan ini menyoroti fleksibilitas dalam mengonversi PDF/A ke PDF stan
 
 - **Manajemen Memori**: Aspose.PDF mengelola memori secara efisien, tetapi Anda tetap harus melepaskan sumber daya dengan membuang `Document` objek saat tidak lagi diperlukan. 
   
-  ```csharp
+```csharp
 doc.Buang();
 ```
 

@@ -131,7 +131,7 @@ Hiểu được cách truy xuất và thao tác các thuộc tính PDF sẽ mở
 ## Cân nhắc về hiệu suất (H2)
 Khi làm việc với Aspose.PDF, hãy cân nhắc những mẹo sau:
 - **Tối ưu hóa việc sử dụng bộ nhớ:** Hủy bỏ các đối tượng Tài liệu khi không còn cần thiết để giải phóng tài nguyên.
-  ```csharp
+```csharp
 doc. Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

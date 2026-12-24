@@ -69,7 +69,7 @@ Sekarang mari kita uraikan cara menambahkan stempel teks ke dokumen PDF Anda men
 
 **Langkah-langkah Implementasi:**
 1. **Muat PDF yang Ada:**
-   ```csharp
+```csharp
 dokumen = new Dokumen("DIREKTORI_DOKUMEN_ANDA/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 Itu `FormattedText` kelas memungkinkan pembuatan konten teks kaya dengan beberapa baris dan gaya.
@@ -91,11 +91,11 @@ Itu `FormattedText` kelas memungkinkan pembuatan konten teks kaya dengan beberap
 
 **Langkah-langkah Implementasi:**
 3. **Buat Objek TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Tetapkan Properti Penyelarasan:**
-   ```csharp
+```csharp
 // Mengatur perataan horizontal dan vertikal ke tengah
 cap.HorizontalAlignment = HorizontalAlignment.Center;
 stempel.VerticalAlignment = VerticalAlignment.Center;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Tambahkan TextStamp ke Halaman Pertama:**
-   ```csharp
+```csharp
 dokumen.Halaman[1].TambahStempel(stempel);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Langkah ini menyelesaikan dan menyimpan perubahan Anda ke direktori keluaran yang ditentukan.

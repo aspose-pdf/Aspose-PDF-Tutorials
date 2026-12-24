@@ -85,21 +85,21 @@ PdfFileMend mendor = new PdfFileMend(doc);
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **تحميل المستند**:قم بتهيئة مستند PDF الخاص بك باستخدام `Document`.
-   ```csharp
+```csharp
 doc = مستند جديد("input.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **أضف الصورة**:حدد رقم الصفحة وإحداثيات وضع الصورة.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### نصائح استكشاف الأخطاء وإصلاحها
@@ -113,19 +113,19 @@ doc = مستند جديد("input.pdf");
 #### التنفيذ خطوة بخطوة
 1. **إعداد مسارات الملفات**:قم بتحديد المسارات لملفات الإدخال والإخراج الخاصة بك.
 2. **تدفق الإخراج المفتوح**:إنشاء مجرى إخراج لملف PDF.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **إنشاء مثيل PdfFileMend**:لتعديل المستند.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **إضافة نص**:تعيين رقم الصفحة والإحداثيات.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### نصائح استكشاف الأخطاء وإصلاحها

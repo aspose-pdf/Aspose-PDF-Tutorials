@@ -131,7 +131,7 @@ Console.WriteLine("Document loaded successfully.");
 ## Соображения производительности (H2)
 При работе с Aspose.PDF примите во внимание следующие советы:
 - **Оптимизация использования памяти:** Удаляйте объекты документа, когда они больше не нужны, чтобы освободить ресурсы.
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

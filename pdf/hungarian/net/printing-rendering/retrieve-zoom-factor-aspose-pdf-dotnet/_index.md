@@ -131,7 +131,7 @@ A PDF-tulajdonságok lekérésének és kezelésének megértése számos lehet�
 ## Teljesítményszempontok (H2)
 Az Aspose.PDF használatakor vegye figyelembe a következő tippeket:
 - **Memóriahasználat optimalizálása:** Az erőforrások felszabadítása érdekében a dokumentumobjektumokat ártalmatlanítsa, amikor már nincs rájuk szükség.
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

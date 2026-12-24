@@ -83,7 +83,7 @@ pdfDocument.Save(outputDir + "/OptimizeDocument_out.pdf");
 ## Παράγοντες Απόδοσης
 Για να βελτιστοποιήσετε την απόδοση κατά τη χρήση του Aspose.PDF για .NET:
 - **Αποτελεσματική διαχείριση μνήμης:** Ξεκάνω `Document` αντικείμενα αμέσως μετά τη χρήση για να ελευθερώσετε πόρους.
-  ```csharp
+```csharp
 έγγραφο.Απόρριψη();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

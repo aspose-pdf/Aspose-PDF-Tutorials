@@ -69,7 +69,7 @@ document = new Document("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 
 **Βήματα Υλοποίησης:**
 1. **Φόρτωση υπάρχοντος PDF:**
-   ```csharp
+```csharp
 έγγραφο = νέο έγγραφο("ΚΑΤΑΛΟΓΟΣ_ΕΓΓΡΑΦΩΝ_ΟΥ/Ορισμός_Στοίχισης.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 Ο `FormattedText` Η κλάση επιτρέπει τη δημιουργία εμπλουτισμένου κειμένου με πολλαπλές γραμμές και στυλ.
@@ -91,11 +91,11 @@ FormattedText formattedText = new FormattedText("This is sample Center Aligned T
 
 **Βήματα Υλοποίησης:**
 3. **Δημιουργία αντικειμένου TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Ορισμός ιδιοτήτων ευθυγράμμισης:**
-   ```csharp
+```csharp
 // Ορίστε την οριζόντια και κάθετη στοίχιση στο κέντρο
 stamp.HorizontalAlignment = HorizontalAlignment.Center;
 stamp.VerticalAlignment = VerticalAlignment.Center;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Προσθήκη TextStamp στην πρώτη σελίδα:**
-   ```csharp
+```csharp
 έγγραφο.Σελίδες[1].ΠροσθήκηΣφραγίδας(σφραγίδα);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Αυτό το βήμα ολοκληρώνει και αποθηκεύει τις αλλαγές σας σε έναν καθορισμένο κατάλογο εξόδου.

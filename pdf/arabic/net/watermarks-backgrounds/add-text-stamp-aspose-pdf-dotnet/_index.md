@@ -69,7 +69,7 @@ document = new Document("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 
 **خطوات التنفيذ:**
 1. **تحميل ملف PDF الموجود:**
-   ```csharp
+```csharp
 المستند = مستند جديد("دليل مستنداتك/تعريف المحاذاة.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 ال `FormattedText` تتيح الفئة إنشاء محتوى نص غني بخطوط وأنماط متعددة.
@@ -91,11 +91,11 @@ FormattedText formattedText = new FormattedText("This is sample Center Aligned T
 
 **خطوات التنفيذ:**
 3. **إنشاء كائن TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **تعيين خصائص المحاذاة:**
-   ```csharp
+```csharp
 // تعيين المحاذاة الأفقية والرأسية إلى المركز
 ختم.المحاذاة الأفقية = المحاذاة الأفقية.المركز؛
 ختم.المحاذاة العمودية = المحاذاة العمودية.المركز؛
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **إضافة TextStamp إلى الصفحة الأولى:**
-   ```csharp
+```csharp
 المستند. الصفحات[1]. إضافة ختم (ختم)؛
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 تؤدي هذه الخطوة إلى إنهاء التغييرات وحفظها في دليل الإخراج المحدد.

@@ -85,21 +85,21 @@ Att lägga till en bild på en specifik plats i din PDF kan förbättra dess vis
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **Ladda dokumentet**Initiera ditt PDF-dokument med `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Lägg till bilden**Ange sidnummer och koordinater för bildplacering.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Felsökningstips
@@ -113,19 +113,19 @@ Att infoga formaterad text i en PDF kan markera information eller lägga till an
 #### Steg-för-steg-implementering
 1. **Förbered filsökvägar**Definiera sökvägar för dina in- och utdatafiler.
 2. **Öppna utdataströmmen**Skapa en utdataström för PDF-filen.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **Skapa PdfFileMend-instans**För att ändra dokumentet.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **Lägg till text**Ange sidnummer och koordinater.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Felsökningstips

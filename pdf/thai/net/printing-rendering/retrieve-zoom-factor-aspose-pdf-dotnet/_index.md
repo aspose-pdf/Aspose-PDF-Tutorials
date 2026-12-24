@@ -131,7 +131,7 @@ Console.WriteLine("Document loaded successfully.");
 ## การพิจารณาประสิทธิภาพ (H2)
 เมื่อทำงานกับ Aspose.PDF โปรดพิจารณาเคล็ดลับเหล่านี้:
 - **เพิ่มประสิทธิภาพการใช้หน่วยความจำ:** กำจัดวัตถุเอกสารเมื่อไม่จำเป็นอีกต่อไปเพื่อเพิ่มทรัพยากร
-  ```csharp
+```csharp
 doc.Dispose() การกำจัด();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

@@ -131,7 +131,7 @@ Console.WriteLine("Document loaded successfully.");
 ## 性能考虑（H2）
 使用 Aspose.PDF 时，请考虑以下提示：
 - **优化内存使用：** 当不再需要时，请处置 Document 对象以释放资源。
-  ```csharp
+```csharp
 文档.Dispose()；
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

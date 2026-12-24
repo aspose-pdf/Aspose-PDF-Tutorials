@@ -83,7 +83,7 @@ PDF 주석을 평면화하는 것이 유익한 실제 시나리오는 다음과 
 ## 성능 고려 사항
 .NET용 Aspose.PDF를 사용하는 동안 성능을 최적화하려면:
 - **효율적인 메모리 관리:** 폐기하다 `Document` 자원을 확보하기 위해 사용 후 즉시 객체를 제거합니다.
-  ```csharp
+```csharp
 문서.Dispose();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

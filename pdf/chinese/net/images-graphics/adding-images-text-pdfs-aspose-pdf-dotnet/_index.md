@@ -85,21 +85,21 @@ PdfFileMend mendor = new PdfFileMend(doc);
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **加载文档**：使用以下方式初始化您的 PDF 文档 `Document`。
-   ```csharp
+```csharp
 doc = 新文档（“输入.pdf”）；
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **添加图像**：指定图像放置的页码和坐标。
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### 故障排除提示
@@ -113,19 +113,19 @@ doc = 新文档（“输入.pdf”）；
 #### 逐步实施
 1. **准备文件路径**：定义输入和输出文件的路径。
 2. **打开输出流**：为 PDF 创建输出流。
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **创建 PdfFileMend 实例**：修改文件。
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **添加文本**：设置页码和坐标。
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### 故障排除提示

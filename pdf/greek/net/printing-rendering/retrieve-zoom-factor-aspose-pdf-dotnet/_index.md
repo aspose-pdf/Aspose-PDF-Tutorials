@@ -131,7 +131,7 @@ Console.WriteLine("Document loaded successfully.");
 ## Παράγοντες Απόδοσης (H2)
 Όταν εργάζεστε με το Aspose.PDF, λάβετε υπόψη τις ακόλουθες συμβουλές:
 - **Βελτιστοποίηση χρήσης μνήμης:** Απορρίψτε τα αντικείμενα Εγγράφου όταν δεν χρειάζονται πλέον για να ελευθερώσετε πόρους.
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

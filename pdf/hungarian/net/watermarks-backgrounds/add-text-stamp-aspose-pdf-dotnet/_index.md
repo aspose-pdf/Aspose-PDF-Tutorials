@@ -69,7 +69,7 @@ Most nézzük meg, hogyan adhatsz hozzá szövegbélyegzőt a PDF dokumentumodho
 
 **Megvalósítási lépések:**
 1. **Meglévő PDF betöltése:**
-   ```csharp
+```csharp
 dokumentum = new Dokumentum("A_DOKUMENTUM_KÖNYVTÁR/IgazításDefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 A `FormattedText` Az osztály lehetővé teszi több soros és stílusú gazdag szöveges tartalom létrehozását.
@@ -91,11 +91,11 @@ A `FormattedText` Az osztály lehetővé teszi több soros és stílusú gazdag 
 
 **Megvalósítási lépések:**
 3. **TextStamp objektum létrehozása:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Igazítási tulajdonságok beállítása:**
-   ```csharp
+```csharp
 // Állítsa a vízszintes és függőleges igazítást középre
 stamp.HizontalAlignment = VízszintesIgazítás.Középre;
 stamp.VerticalAlignment = VerticalAlignment.Center;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **TextStamp hozzáadása az első oldalhoz:**
-   ```csharp
+```csharp
 document.Pages[1].AddStamp(bélyegző);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Ez a lépés véglegesíti és menti a módosításokat egy megadott kimeneti könyvtárba.

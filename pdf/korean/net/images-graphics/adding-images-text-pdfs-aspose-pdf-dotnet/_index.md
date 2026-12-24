@@ -85,21 +85,21 @@ PDF 파일의 특정 위치에 이미지를 추가하면 시각적인 매력을 
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **문서 로드**PDF 문서를 초기화하세요 `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **이미지 추가**: 이미지를 배치할 페이지 번호와 좌표를 지정합니다.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### 문제 해결 팁
@@ -113,19 +113,19 @@ PDF에 서식이 지정된 텍스트를 삽입하면 정보를 강조 표시하�
 #### 단계별 구현
 1. **파일 경로 준비**: 입력 및 출력 파일에 대한 경로를 정의합니다.
 2. **출력 스트림 열기**: PDF에 대한 출력 스트림을 생성합니다.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **PdfFileMend 인스턴스 생성**: 문서를 수정합니다.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **텍스트 추가**: 페이지 번호와 좌표를 설정합니다.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### 문제 해결 팁

@@ -37,11 +37,11 @@
 لاستخدام Aspose.PDF لنقل الحقول، قم بتثبيت المكتبة باستخدام إحدى الطرق التالية:
 
 - **استخدام .NET CLI:**
-  ```bash
+```bash
 إضافة حزمة Dotnet Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **واجهة مستخدم مدير حزمة NuGet:** ابحث عن "Aspose.PDF" وقم بتثبيت الإصدار الأحدث.

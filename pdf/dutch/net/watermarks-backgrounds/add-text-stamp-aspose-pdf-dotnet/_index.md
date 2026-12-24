@@ -69,7 +69,7 @@ Laten we nu eens kijken hoe u een tekststempel aan uw PDF-document toevoegt met 
 
 **Implementatiestappen:**
 1. **Bestaande PDF laden:**
-   ```csharp
+```csharp
 document = nieuw Document("UW_DOCUMENTENMAP/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 De `FormattedText` klasse maakt het mogelijk om opgemaakte tekstinhoud te creëren met meerdere regels en stijlen.
@@ -91,11 +91,11 @@ De `FormattedText` klasse maakt het mogelijk om opgemaakte tekstinhoud te creër
 
 **Implementatiestappen:**
 3. **TextStamp-object maken:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Uitlijningseigenschappen instellen:**
-   ```csharp
+```csharp
 // Stel de horizontale en verticale uitlijning in op gecentreerd
 stempel.HorizontalAlignment = HorizontalAlignment.Center;
 stempel.VerticalAlignment = VerticalAlignment.Center;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Tekststempel toevoegen aan de eerste pagina:**
-   ```csharp
+```csharp
 document.Pages[1].AddStamp(stempel);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Met deze stap worden uw wijzigingen afgerond en opgeslagen in de opgegeven uitvoermap.

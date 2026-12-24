@@ -83,7 +83,7 @@ pdfDocument.Save(outputDir + "/OptimizeDocument_out.pdf");
 ## 性能考慮
 為了在使用 Aspose.PDF for .NET 時最佳化效能：
 - **高效率的記憶體管理：** 處置 `Document` 對象使用後應及時釋放資源。
-  ```csharp
+```csharp
 文件.Dispose()；
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

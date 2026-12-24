@@ -59,11 +59,11 @@ Before diving into implementation, ensure you have:
 ### Installation Information
 Follow these steps to use Aspose.PDF in your projects:
 - **Using .NET CLI**:
-  ```bash
+```bash
 dotnet add package Aspose.PDF
 ```
 - **Package Manager Console**:
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet Package Manager UI**: Search and install "Aspose.PDF".

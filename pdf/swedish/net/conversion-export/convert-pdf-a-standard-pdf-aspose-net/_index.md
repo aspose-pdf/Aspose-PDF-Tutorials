@@ -119,7 +119,7 @@ Dessa användningsfall belyser mångsidigheten med att konvertera PDF/A till sta
 
 - **Minneshantering**Aspose.PDF hanterar minne effektivt, men du bör fortfarande frigöra resurser genom att göra dig av med `Document` föremål när de inte längre behövs. 
   
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 

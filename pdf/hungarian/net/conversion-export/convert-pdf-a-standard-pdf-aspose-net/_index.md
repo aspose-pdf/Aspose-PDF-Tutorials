@@ -119,7 +119,7 @@ Ezek a használati esetek rávilágítanak a PDF/A szabványos PDF-be konvertál
 
 - **Memóriakezelés**Az Aspose.PDF hatékonyan kezeli a memóriát, de továbbra is fel kell szabadítani az erőforrásokat a következők megsemmisítésével: `Document` tárgyakat, amikor már nincs rájuk szükség. 
   
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 

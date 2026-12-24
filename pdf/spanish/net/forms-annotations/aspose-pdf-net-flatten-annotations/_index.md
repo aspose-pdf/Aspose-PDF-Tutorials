@@ -83,7 +83,7 @@ El aplanamiento también se puede integrar en sistemas de gestión de documentos
 ## Consideraciones de rendimiento
 Para optimizar el rendimiento al utilizar Aspose.PDF para .NET:
 - **Gestión eficiente de la memoria:** Disponer de `Document` objetos rápidamente después de su uso para liberar recursos.
-  ```csharp
+```csharp
 documento.Dispose();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

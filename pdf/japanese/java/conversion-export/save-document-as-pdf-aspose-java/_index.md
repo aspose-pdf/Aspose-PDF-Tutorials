@@ -155,15 +155,15 @@ Document document = new Document();
 
 ### 手順別実装
 1. **Document の準備** – `Document` オブジェクトに必要な変更（ページ、注釈など）がすべて含まれていることを確認します。  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **出力ディレクトリの指定** – PDF を書き込む書き込み可能なフォルダーを定義します。  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **Document の保存** – `"HelloWorld_out.pdf"` のように完全なファイル名を指定して `save` を呼び出します。  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

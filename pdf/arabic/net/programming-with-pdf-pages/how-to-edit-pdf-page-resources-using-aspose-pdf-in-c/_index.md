@@ -255,7 +255,6 @@ namespace PdfResourceEditor
 
 شغّل البرنامج:
 
-```bash
 
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟

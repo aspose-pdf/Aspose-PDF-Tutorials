@@ -42,11 +42,11 @@ Understanding PDF structure and form editing is helpful but not mandatory.
 To use Aspose.PDF for moving fields, install the library using one of these methods:
 
 - **Using .NET CLI:**
-  ```bash
+```bash
 dotnet add package Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet Package Manager UI:** Search for "Aspose.PDF" and install the latest version.

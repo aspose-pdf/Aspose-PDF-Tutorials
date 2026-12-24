@@ -83,7 +83,7 @@ Zploštění lze také integrovat do systémů správy dokumentů, kde je klíč
 ## Úvahy o výkonu
 Optimalizace výkonu při používání Aspose.PDF pro .NET:
 - **Efektivní správa paměti:** Disponovat `Document` objekty ihned po použití, aby se uvolnily zdroje.
-  ```csharp
+```csharp
 dokument.Zlikvidovat();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

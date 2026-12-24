@@ -155,15 +155,15 @@ Document document = new Document();
 
 ### การดำเนินการแบบขั้นตอนต่อขั้นตอน
 1. **เตรียมเอกสารของคุณ** – ตรวจสอบให้แน่ใจว่าอ็อบเจ็กต์ `Document` มีการเปลี่ยนแปลงทั้งหมดที่ต้องการ (หน้า, คำอธิบายประกอบ, ฯลฯ).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **ระบุไดเรกทอรีเอาต์พุต** – กำหนดโฟลเดอร์ที่สามารถเขียนได้ซึ่ง PDF จะถูกบันทึกลงไป.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **บันทึกเอกสาร** – เรียก `save` พร้อมชื่อไฟล์เต็ม เช่น `"HelloWorld_out.pdf"`.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

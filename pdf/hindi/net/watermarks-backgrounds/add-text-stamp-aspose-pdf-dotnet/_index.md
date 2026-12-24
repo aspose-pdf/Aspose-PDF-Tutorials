@@ -69,7 +69,7 @@ document = new Document("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 
 **कार्यान्वयन चरण:**
 1. **मौजूदा पीडीएफ लोड करें:**
-   ```csharp
+```csharp
 दस्तावेज़ = नया दस्तावेज़ ("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 The `FormattedText` क्लास कई पंक्तियों और शैलियों के साथ समृद्ध पाठ सामग्री के निर्माण की अनुमति देता है।
@@ -91,11 +91,11 @@ The `FormattedText` क्लास कई पंक्तियों और �
 
 **कार्यान्वयन चरण:**
 3. **टेक्स्टस्टैम्प ऑब्जेक्ट बनाएं:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **संरेखण गुण सेट करें:**
-   ```csharp
+```csharp
 // क्षैतिज और ऊर्ध्वाधर संरेखण को केंद्र में सेट करें
 स्टाम्प. क्षैतिज संरेखण = क्षैतिज संरेखण. केंद्र;
 स्टाम्प.वर्टिकलअलाइनमेंट = वर्टिकलअलाइनमेंट.सेंटर;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **पहले पृष्ठ पर टेक्स्टस्टैम्प जोड़ें:**
-   ```csharp
+```csharp
 दस्तावेज़.पेज[1].AddStamp(स्टैम्प);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 यह चरण आपके परिवर्तनों को अंतिम रूप देता है और निर्दिष्ट आउटपुट निर्देशिका में सहेजता है।

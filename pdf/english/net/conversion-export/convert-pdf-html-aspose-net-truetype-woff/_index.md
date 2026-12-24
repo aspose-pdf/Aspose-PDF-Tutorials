@@ -106,7 +106,7 @@ This feature allows you to save fonts from a PDF document in TrueType Format (TT
 4. **Save the Document:**
    Finally, save your document with the specified options.
 
-   ```csharp
+```csharp
 doc.Save(outFile, saveOptions);
 ```
 
@@ -152,7 +152,7 @@ To ensure maximum compatibility and flexibility, you may want to save fonts in a
 3. **Save the Document:**
    Save your document with these settings.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

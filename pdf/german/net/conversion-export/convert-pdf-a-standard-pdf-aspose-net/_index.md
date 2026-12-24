@@ -119,7 +119,7 @@ Diese Anwendungsfälle unterstreichen die Vielseitigkeit der Konvertierung von P
 
 - **Speicherverwaltung**: Aspose.PDF verwaltet den Speicher effizient, aber Sie sollten dennoch Ressourcen freigeben, indem Sie `Document` Objekte, wenn sie nicht mehr benötigt werden. 
   
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 

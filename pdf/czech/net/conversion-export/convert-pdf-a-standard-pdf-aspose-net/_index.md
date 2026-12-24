@@ -119,7 +119,7 @@ Tyto případy použití zdůrazňují všestrannost převodu PDF/A do standardn
 
 - **Správa paměti**Aspose.PDF efektivně spravuje paměť, ale i tak byste měli uvolnit zdroje odstraněním `Document` předměty, když již nejsou potřeba. 
   
-  ```csharp
+```csharp
 doc.Zlikvidovat();
 ```
 

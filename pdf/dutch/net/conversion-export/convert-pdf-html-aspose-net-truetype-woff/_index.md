@@ -101,7 +101,7 @@ Met deze functie kunt u lettertypen uit een PDF-document opslaan in TrueType-for
 4. **Document opslaan:**
    Sla ten slotte uw document op met de opgegeven opties.
 
-   ```csharp
+```csharp
 doc.Save(outFile, opslagopties);
 ```
 
@@ -147,7 +147,7 @@ Om maximale compatibiliteit en flexibiliteit te garanderen, kunt u ervoor kiezen
 3. **Document opslaan:**
    Sla uw document op met deze instellingen.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

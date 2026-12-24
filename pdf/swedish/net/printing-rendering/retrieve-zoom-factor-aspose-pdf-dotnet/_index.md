@@ -131,7 +131,7 @@ Att förstå hur man hämtar och manipulerar PDF-egenskaper öppnar upp för oli
 ## Prestandaöverväganden (H2)
 När du arbetar med Aspose.PDF, tänk på dessa tips:
 - **Optimera minnesanvändningen:** Kassera dokumentobjekt när de inte längre behövs för att frigöra resurser.
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

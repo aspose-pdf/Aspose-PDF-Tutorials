@@ -101,7 +101,7 @@ Bu özellik, PDF belgesini HTML'ye dönüştürürken yazı tiplerini TrueType F
 4. **Belgeyi Kaydedin:**
    Son olarak belgenizi belirtilen seçeneklerle kaydedin.
 
-   ```csharp
+```csharp
 doc.Save(çıkanDosya, kaydetmeSeçenekleri);
 ```
 
@@ -147,7 +147,7 @@ Maksimum uyumluluk ve esnekliği sağlamak için, dönüştürme sırasında yaz
 3. **Belgeyi Kaydedin:**
    Belgenizi bu ayarlarla kaydedin.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlSeçenekleri);
 ```
 

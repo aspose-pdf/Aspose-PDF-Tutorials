@@ -83,7 +83,7 @@ L'aplatissement peut également être intégré dans les systèmes de gestion de
 ## Considérations relatives aux performances
 Pour optimiser les performances lors de l'utilisation d'Aspose.PDF pour .NET :
 - **Gestion efficace de la mémoire :** Jeter `Document` objets rapidement après utilisation pour libérer des ressources.
-  ```csharp
+```csharp
 document.Dispose();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

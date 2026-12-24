@@ -69,7 +69,7 @@ Agora vamos detalhar como adicionar um carimbo de texto ao seu documento PDF usa
 
 **Etapas de implementação:**
 1. **Carregar PDF existente:**
-   ```csharp
+```csharp
 document = new Document("SEU_DIRETÓRIO_DE_DOCUMENTOS/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 O `FormattedText` A classe permite a criação de conteúdo de texto avançado com várias linhas e estilos.
@@ -91,11 +91,11 @@ O `FormattedText` A classe permite a criação de conteúdo de texto avançado c
 
 **Etapas de implementação:**
 3. **Criar objeto TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Definir propriedades de alinhamento:**
-   ```csharp
+```csharp
 // Defina os alinhamentos horizontais e verticais para centralizar
 carimbo.HorizontalAlignment = HorizontalAlignment.Center;
 carimbo.VerticalAlignment = VerticalAlignment.Center;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Adicionar TextStamp à primeira página:**
-   ```csharp
+```csharp
 document.Pages[1].AddStamp(carimbo);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Esta etapa finaliza e salva suas alterações em um diretório de saída especificado.

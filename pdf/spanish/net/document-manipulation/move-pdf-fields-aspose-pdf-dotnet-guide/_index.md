@@ -37,11 +37,11 @@ Comprender la estructura de PDF y la edición de formularios es útil, pero no o
 Para utilizar Aspose.PDF para mover campos, instale la biblioteca utilizando uno de estos métodos:
 
 - **Usando la CLI .NET:**
-  ```bash
+```bash
 dotnet agregar paquete Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **Interfaz de usuario del administrador de paquetes NuGet:** Busque "Aspose.PDF" e instale la última versión.

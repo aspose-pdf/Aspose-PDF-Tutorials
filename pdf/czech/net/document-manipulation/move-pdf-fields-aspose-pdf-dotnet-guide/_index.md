@@ -37,11 +37,11 @@ Pochopení struktury PDF a úpravy formulářů je užitečné, ale není povinn
 Chcete-li použít Aspose.PDF pro přesun polí, nainstalujte knihovnu jednou z těchto metod:
 
 - **Použití .NET CLI:**
-  ```bash
+```bash
 dotnet přidat balíček Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **Uživatelské rozhraní Správce balíčků NuGet:** Vyhledejte soubor „Aspose.PDF“ a nainstalujte nejnovější verzi.

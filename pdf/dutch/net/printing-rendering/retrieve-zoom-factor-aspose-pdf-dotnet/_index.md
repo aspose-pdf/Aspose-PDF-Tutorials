@@ -131,7 +131,7 @@ Als u begrijpt hoe u PDF-eigenschappen kunt ophalen en bewerken, biedt dat versc
 ## Prestatieoverwegingen (H2)
 Houd bij het werken met Aspose.PDF rekening met de volgende tips:
 - **Geheugengebruik optimaliseren:** Verwijder Document-objecten wanneer u ze niet meer nodig hebt om bronnen vrij te maken.
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

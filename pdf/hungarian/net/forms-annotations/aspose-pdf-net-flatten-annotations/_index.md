@@ -83,7 +83,7 @@ A lapítás olyan dokumentumkezelő rendszerekbe is integrálható, ahol a tiszt
 ## Teljesítménybeli szempontok
 A teljesítmény optimalizálása az Aspose.PDF for .NET használatakor:
 - **Hatékony memóriakezelés:** Ártalmatlanítsa `Document` használat után azonnal tárolja a tárgyakat, hogy felszabadítsa az erőforrásokat.
-  ```csharp
+```csharp
 dokumentum.Dispose();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

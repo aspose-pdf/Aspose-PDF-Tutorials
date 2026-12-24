@@ -157,15 +157,15 @@ Document document = new Document();
 
 ### 步驟實作
 1. **準備文件** – 確認 `Document` 物件已包含所有所需的變更（頁面、註解等）。  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **指定輸出目錄** – 定義一個可寫入的資料夾，作為 PDF 的寫入位置。  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **儲存文件** – 呼叫 `save` 並提供完整檔名，例如 `"HelloWorld_out.pdf"`。  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

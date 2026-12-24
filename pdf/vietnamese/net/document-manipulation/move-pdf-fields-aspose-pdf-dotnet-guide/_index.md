@@ -37,11 +37,11 @@ Hiểu được cấu trúc PDF và cách chỉnh sửa biểu mẫu rất hữu
 Để sử dụng Aspose.PDF để di chuyển các trường, hãy cài đặt thư viện bằng một trong các phương pháp sau:
 
 - **Sử dụng .NET CLI:**
-  ```bash
+```bash
 dotnet thêm gói Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **Giao diện người dùng của Trình quản lý gói NuGet:** Tìm kiếm "Aspose.PDF" và cài đặt phiên bản mới nhất.

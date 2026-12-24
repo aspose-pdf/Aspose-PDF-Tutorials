@@ -85,21 +85,21 @@ PdfFileMend mendor = new PdfFileMend(doc);
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **दस्तावेज़ लोड करें**अपने PDF दस्तावेज़ को आरंभ करें `Document`.
-   ```csharp
+```csharp
 doc = नया दस्तावेज़("input.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **छवि जोड़ें**: छवि प्लेसमेंट के लिए पृष्ठ संख्या और निर्देशांक निर्दिष्ट करें।
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### समस्या निवारण युक्तियों
@@ -113,19 +113,19 @@ PDF में फ़ॉर्मेट किया गया टेक्स्
 #### चरण-दर-चरण कार्यान्वयन
 1. **फ़ाइल पथ तैयार करें**: अपनी इनपुट और आउटपुट फ़ाइलों के लिए पथ परिभाषित करें.
 2. **आउटपुट स्ट्रीम खोलें**: पीडीएफ के लिए एक आउटपुट स्ट्रीम बनाएं।
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **PdfFileMend इंस्टेंस बनाएं**: दस्तावेज़ को संशोधित करने के लिए.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **लेख जोड़ें**: पृष्ठ संख्या और निर्देशांक सेट करें.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### समस्या निवारण युक्तियों

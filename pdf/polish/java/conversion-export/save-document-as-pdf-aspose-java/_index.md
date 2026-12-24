@@ -157,15 +157,15 @@ Wczytaj istniejącą instancję `Document` i wywołaj jej metodę `save` z docel
 
 ### Implementacja krok po kroku
 1. **Przygotuj dokument** – Upewnij się, że obiekt `Document` zawiera wszystkie pożądane zmiany (strony, adnotacje itp.).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **Określ katalog wyjściowy** – Zdefiniuj folder z prawami zapisu, w którym zostanie zapisany PDF.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **Zapisz dokument** – Wywołaj `save` z pełną nazwą pliku, np. "HelloWorld_out.pdf".  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

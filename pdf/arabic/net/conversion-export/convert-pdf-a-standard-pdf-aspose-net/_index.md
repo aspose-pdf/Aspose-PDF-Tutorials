@@ -119,7 +119,7 @@ doc.Save(outputDir + "/PDFAToPDF_out.pdf");
 
 - **إدارة الذاكرة**:يدير Aspose.PDF الذاكرة بكفاءة، ولكن لا يزال يتعين عليك تحرير الموارد عن طريق التخلص منها `Document` الأشياء عندما لم تعد هناك حاجة إليها. 
   
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 

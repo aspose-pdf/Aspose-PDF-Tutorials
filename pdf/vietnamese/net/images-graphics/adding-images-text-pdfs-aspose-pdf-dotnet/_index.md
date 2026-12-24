@@ -85,21 +85,21 @@ Thêm hình ảnh vào một vị trí cụ thể trong PDF của bạn có th�
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **Tải Tài liệu**Khởi tạo tài liệu PDF của bạn bằng `Document`.
-   ```csharp
+```csharp
 doc = Tài liệu mới ("input.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Thêm hình ảnh**: Chỉ định số trang và tọa độ để đặt hình ảnh.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Mẹo khắc phục sự cố
@@ -113,19 +113,19 @@ Chèn văn bản có định dạng vào PDF có thể làm nổi bật thông t
 #### Thực hiện từng bước
 1. **Chuẩn bị đường dẫn tập tin**: Xác định đường dẫn cho các tập tin đầu vào và đầu ra của bạn.
 2. **Mở luồng đầu ra**: Tạo luồng đầu ra cho PDF.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **Tạo phiên bản PdfFileMend**: Để sửa đổi tài liệu.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **Thêm văn bản**: Đặt số trang và tọa độ.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Mẹo khắc phục sự cố

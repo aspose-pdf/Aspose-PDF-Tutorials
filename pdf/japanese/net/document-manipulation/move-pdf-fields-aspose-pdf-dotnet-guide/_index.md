@@ -37,11 +37,11 @@ PDF の構造とフォームの編集を理解することは役に立ちます�
 フィールドの移動に Aspose.PDF を使用するには、次のいずれかの方法でライブラリをインストールします。
 
 - **.NET CLI の使用:**
-  ```bash
+```bash
 dotnet パッケージ Aspose.PDF を追加します
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet パッケージ マネージャー UI:** 「Aspose.PDF」を検索し、最新バージョンをインストールしてください。

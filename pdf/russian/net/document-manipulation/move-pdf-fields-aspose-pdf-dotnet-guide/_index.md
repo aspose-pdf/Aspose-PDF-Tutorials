@@ -37,11 +37,11 @@
 Чтобы использовать Aspose.PDF для перемещения полей, установите библиотеку одним из следующих способов:
 
 - **Использование .NET CLI:**
-  ```bash
+```bash
 dotnet добавить пакет Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **Пользовательский интерфейс менеджера пакетов NuGet:** Найдите «Aspose.PDF» и установите последнюю версию.

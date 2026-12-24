@@ -37,11 +37,11 @@ PDF 구조와 양식 편집을 이해하는 것은 도움이 되지만 필수는
 Aspose.PDF를 사용하여 필드를 이동하려면 다음 방법 중 하나를 사용하여 라이브러리를 설치하세요.
 
 - **.NET CLI 사용:**
-  ```bash
+```bash
 dotnet 패키지 Aspose.PDF 추가
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet 패키지 관리자 UI:** "Aspose.PDF"를 검색하여 최신 버전을 설치하세요.

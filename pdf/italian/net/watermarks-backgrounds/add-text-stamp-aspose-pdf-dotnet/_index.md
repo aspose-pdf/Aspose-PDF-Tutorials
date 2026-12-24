@@ -69,7 +69,7 @@ Ora vediamo come aggiungere un timbro di testo al documento PDF utilizzando Aspo
 
 **Fasi di implementazione:**
 1. **Carica PDF esistente:**
-   ```csharp
+```csharp
 documento = nuovo Documento("DIRECTORY_DEL_TUO_DOCUMENTO/DefinisciAllineamento.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 IL `FormattedText` La classe consente la creazione di contenuti di testo avanzati con più righe e stili.
@@ -91,11 +91,11 @@ IL `FormattedText` La classe consente la creazione di contenuti di testo avanzat
 
 **Fasi di implementazione:**
 3. **Crea oggetto TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Imposta proprietà di allineamento:**
-   ```csharp
+```csharp
 // Imposta gli allineamenti orizzontali e verticali al centro
 timbro.AllineamentoOrizzontale = AllineamentoOrizzontale.Centro;
 timbro.AllineamentoVerticale = AllineamentoVerticale.Centro;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Aggiungi TextStamp alla prima pagina:**
-   ```csharp
+```csharp
 documento.Pagine[1].AddStamp(timbro);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Questo passaggio finalizza e salva le modifiche in una directory di output specificata.

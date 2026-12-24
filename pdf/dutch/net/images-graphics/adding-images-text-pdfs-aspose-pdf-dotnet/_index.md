@@ -85,21 +85,21 @@ Het toevoegen van een afbeelding op een specifieke locatie in uw PDF kan de visu
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **Laad het document**Initialiseer uw PDF-document met `Document`.
-   ```csharp
+```csharp
 doc = nieuw Document("input.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Voeg de afbeelding toe**: Geef het paginanummer en de coördinaten voor de plaatsing van de afbeeldingen op.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Tips voor probleemoplossing
@@ -113,19 +113,19 @@ Door opgemaakte tekst in een PDF in te voegen, kunt u informatie markeren of ann
 #### Stapsgewijze implementatie
 1. **Bestandspaden voorbereiden**: Definieer paden voor uw invoer- en uitvoerbestanden.
 2. **Open uitvoerstroom**: Maak een uitvoerstroom voor de PDF.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **Maak een PdfFileMend-instantie**:Om het document te wijzigen.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **Tekst toevoegen**: Stel het paginanummer en de coördinaten in.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Tips voor probleemoplossing

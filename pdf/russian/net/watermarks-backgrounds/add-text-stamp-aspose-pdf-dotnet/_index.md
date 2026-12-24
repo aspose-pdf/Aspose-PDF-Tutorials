@@ -69,7 +69,7 @@ document = new Document("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 
 **Этапы реализации:**
 1. **Загрузить существующий PDF:**
-   ```csharp
+```csharp
 document = new Document("ВАШ_КАТАЛОГ_ДОКУМЕНТОВ/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 The `FormattedText` класс позволяет создавать расширенный текстовый контент с несколькими строками и стилями.
@@ -91,11 +91,11 @@ The `FormattedText` класс позволяет создавать расши�
 
 **Этапы реализации:**
 3. **Создать объект TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Установить свойства выравнивания:**
-   ```csharp
+```csharp
 // Устанавливаем горизонтальное и вертикальное выравнивание по центру
 штамп.ГоризонтальноеВыравнивание = ГоризонтальноеВыравнивание.Центр;
 штамп.ВертикальноеВыравнивание = ВертикальноеВыравнивание.Центр;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Добавить текстовый штамп на первую страницу:**
-   ```csharp
+```csharp
 документ.Страницы[1].ДобавитьШтамп(штамп);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 На этом этапе ваши изменения завершаются и сохраняются в указанном выходном каталоге.

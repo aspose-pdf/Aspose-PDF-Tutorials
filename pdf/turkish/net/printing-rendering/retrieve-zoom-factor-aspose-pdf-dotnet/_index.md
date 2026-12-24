@@ -131,7 +131,7 @@ PDF özelliklerinin nasıl alınacağını ve değiştirileceğini anlamak çeş
 ## Performans Hususları (H2)
 Aspose.PDF ile çalışırken şu ipuçlarını göz önünde bulundurun:
 - **Bellek Kullanımını Optimize Edin:** Kaynakları serbest bırakmak için artık ihtiyaç duyulmadığında Belge nesnelerini atın.
-  ```csharp
+```csharp
 belge.At();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

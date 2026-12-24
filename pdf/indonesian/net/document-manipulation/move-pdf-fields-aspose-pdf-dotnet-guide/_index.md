@@ -37,11 +37,11 @@ Memahami struktur PDF dan pengeditan formulir memang membantu namun bukan hal ya
 Untuk menggunakan Aspose.PDF untuk memindahkan bidang, instal pustaka menggunakan salah satu metode berikut:
 
 - **Menggunakan .NET CLI:**
-  ```bash
+```bash
 dotnet menambahkan paket Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **Antarmuka Pengguna Pengelola Paket NuGet:** Cari "Aspose.PDF" dan instal versi terbaru.

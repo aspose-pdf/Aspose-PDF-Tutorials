@@ -83,7 +83,7 @@ O achatamento também pode ser integrado a sistemas de gerenciamento de document
 ## Considerações de desempenho
 Para otimizar o desempenho ao usar o Aspose.PDF para .NET:
 - **Gerenciamento de memória eficiente:** Descarte de `Document` objetos imediatamente após o uso para liberar recursos.
-  ```csharp
+```csharp
 documento.Dispose();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

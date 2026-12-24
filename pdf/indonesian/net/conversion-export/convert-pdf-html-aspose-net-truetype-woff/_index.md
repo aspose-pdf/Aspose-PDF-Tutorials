@@ -101,7 +101,7 @@ Fitur ini memungkinkan Anda menyimpan font dari dokumen PDF dalam TrueType Forma
 4. **Simpan Dokumen:**
    Terakhir, simpan dokumen Anda dengan opsi yang ditentukan.
 
-   ```csharp
+```csharp
 doc.Simpan(filekeluar, opsisimpan);
 ```
 
@@ -147,7 +147,7 @@ Untuk memastikan kompatibilitas dan fleksibilitas maksimum, Anda mungkin ingin m
 3. **Simpan Dokumen:**
    Simpan dokumen Anda dengan pengaturan ini.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

@@ -119,7 +119,7 @@ Przypadki użycia te podkreślają wszechstronność konwersji formatu PDF/A do 
 
 - **Zarządzanie pamięcią**:Aspose.PDF skutecznie zarządza pamięcią, ale nadal należy zwalniać zasoby, usuwając `Document` obiekty, gdy nie są już potrzebne. 
   
-  ```csharp
+```csharp
 doc.Usuń();
 ```
 

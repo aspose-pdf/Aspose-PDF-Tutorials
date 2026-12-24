@@ -156,15 +156,15 @@ Load your existing `Document` instance and call its `save` method with the targe
 
 ### Lépésről‑lépésre megvalósítás
 1. **Prepare Your Document** – Győződj meg róla, hogy a `Document` objektum tartalmazza az összes kívánt módosítást (oldalak, megjegyzések stb.).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **Specify the Output Directory** – Definiálj egy írható mappát, ahová a PDF‑t írni fogja.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **Save the Document** – Hívd meg a `save`‑t a teljes fájlnévvel, például `"HelloWorld_out.pdf"`.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

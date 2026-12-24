@@ -131,7 +131,7 @@ Pochopení toho, jak načítat a manipulovat s vlastnostmi PDF, otevírá řadu 
 ## Úvahy o výkonu (H2)
 Při práci s Aspose.PDF zvažte tyto tipy:
 - **Optimalizace využití paměti:** Zlikvidujte objekty Document, když již nejsou potřeba, aby se uvolnily prostředky.
-  ```csharp
+```csharp
 doc.Zlikvidovat();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

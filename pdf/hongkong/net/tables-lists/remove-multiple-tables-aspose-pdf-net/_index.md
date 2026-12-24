@@ -54,11 +54,11 @@
 ### 安裝訊息
 請依照以下步驟在您的專案中使用 Aspose.PDF：
 - **使用 .NET CLI**：
-  ```bash
+```bash
 dotnet 新增套件 Aspose.PDF
 ```
 - **Package Manager Console**:
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet 套件管理器 UI**：搜尋並安裝「Aspose.PDF」。

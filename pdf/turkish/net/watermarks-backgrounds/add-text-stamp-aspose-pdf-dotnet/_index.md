@@ -69,7 +69,7 @@ document = new Document("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 
 **Uygulama Adımları:**
 1. **Mevcut PDF'yi Yükle:**
-   ```csharp
+```csharp
 belge = yeni Belge("BELGE_DİZİNİNİZ/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 The `FormattedText` sınıf, birden fazla satır ve stil ile zengin metin içeriği oluşturulmasına olanak tanır.
@@ -91,11 +91,11 @@ The `FormattedText` sınıf, birden fazla satır ve stil ile zengin metin içeri
 
 **Uygulama Adımları:**
 3. **TextStamp Nesnesi Oluştur:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Hizalama Özelliklerini Ayarla:**
-   ```csharp
+```csharp
 // Yatay ve dikey hizalamaları merkeze ayarlayın
 damga.YatayHizalama = YatayHizalama.Merkez;
 damga.DikeyHizalama = DikeyHizalama.Merkez;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **İlk Sayfaya TextStamp Ekle:**
-   ```csharp
+```csharp
 belge.Sayfalar[1].AddStamp(damga);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Bu adım değişikliklerinizi sonlandırır ve belirtilen çıktı dizinine kaydeder.

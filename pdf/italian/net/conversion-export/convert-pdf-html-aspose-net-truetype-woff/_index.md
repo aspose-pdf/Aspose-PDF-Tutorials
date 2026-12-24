@@ -101,7 +101,7 @@ Questa funzione consente di salvare i font di un documento PDF in formato TrueTy
 4. **Salva il documento:**
    Infine, salva il documento con le opzioni specificate.
 
-   ```csharp
+```csharp
 doc.Save(outFile, saveOptions);
 ```
 
@@ -147,7 +147,7 @@ Per garantire la massima compatibilità e flessibilità, potrebbe essere opportu
 3. **Salva il documento:**
    Salva il documento con queste impostazioni.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

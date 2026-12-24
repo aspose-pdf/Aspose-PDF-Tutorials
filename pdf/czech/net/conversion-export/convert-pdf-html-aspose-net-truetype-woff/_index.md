@@ -101,7 +101,7 @@ Tato funkce umožňuje ukládat písma z dokumentu PDF ve formátu TrueType (TTF
 4. **Uložit dokument:**
    Nakonec uložte dokument s požadovanými možnostmi.
 
-   ```csharp
+```csharp
 doc.Uložit(outSoubor, MožnostiUložení);
 ```
 
@@ -147,7 +147,7 @@ Pro zajištění maximální kompatibility a flexibility můžete během převod
 3. **Uložit dokument:**
    Uložte dokument s tímto nastavením.
 
-   ```csharp
+```csharp
 doc.Uložit(datovýAdresář + "/ThreeSetFonts_out.html", htmlMožnosti);
 ```
 

@@ -69,7 +69,7 @@ document = new Document("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 
 **實施步驟：**
 1. **載入現有 PDF：**
-   ```csharp
+```csharp
 文檔=新文檔（“您的文檔目錄/DefineAlignment.pdf”）；
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 這 `FormattedText` 類別允許創建具有多行和多樣式的富文本內容。
@@ -91,11 +91,11 @@ FormattedText formattedText = new FormattedText("This is sample Center Aligned T
 
 **實施步驟：**
 3. **建立 TextStamp 物件：**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **設定對齊屬性：**
-   ```csharp
+```csharp
 // 將水平和垂直對齊設定為居中
 郵票.水平對齊 = 水平對齊.中心;
 郵票.垂直對齊 = 垂直對齊.中心;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **將文字標記新增至第一頁：**
-   ```csharp
+```csharp
 文件.Pages[1].加郵票(郵票);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 此步驟完成並將您的變更儲存到指定的輸出目錄。

@@ -157,15 +157,15 @@ Mevcut `Document` örneğinizi yükleyin ve hedef dosya yolunu belirterek `save`
 
 ### Adım‑Adım Uygulama
 1. **Prepare Your Document** – Ensure the `Document` object contains all desired changes (pages, annotations, etc.).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **Specify the Output Directory** – Define a writable folder where the PDF will be written.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **Save the Document** – Invoke `save` with the full file name, e.g., `"HelloWorld_out.pdf"`.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

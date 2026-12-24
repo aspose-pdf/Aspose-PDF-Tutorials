@@ -101,7 +101,7 @@ Esta función permite guardar las fuentes de un documento PDF en formato TrueTyp
 4. **Guardar el documento:**
    Por último, guarde su documento con las opciones especificadas.
 
-   ```csharp
+```csharp
 doc.Save(archivoSalida, opcionesGuardar);
 ```
 
@@ -147,7 +147,7 @@ Para garantizar la máxima compatibilidad y flexibilidad, es posible que desee g
 3. **Guardar el documento:**
    Guarde su documento con esta configuración.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

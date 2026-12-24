@@ -131,7 +131,7 @@ Memahami cara mengambil dan memanipulasi properti PDF membuka berbagai kemungkin
 ## Pertimbangan Kinerja (H2)
 Saat bekerja dengan Aspose.PDF, pertimbangkan tips berikut:
 - **Optimalkan Penggunaan Memori:** Buang objek Dokumen ketika tidak lagi diperlukan untuk mengosongkan sumber daya.
-  ```csharp
+```csharp
 doc.Buang();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

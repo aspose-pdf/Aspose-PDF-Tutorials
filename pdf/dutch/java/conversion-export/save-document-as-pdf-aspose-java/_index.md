@@ -156,15 +156,15 @@ Laad je bestaande `Document`‑instantie en roep de `save`‑methode aan met het
 
 ### Stapsgewijze implementatie
 1. **Bereid je document voor** – Zorg dat het `Document`‑object alle gewenste wijzigingen bevat (pagina’s, annotaties, enz.).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **Geef de uitvoermap op** – Definieer een schrijfbare map waarin de PDF wordt weggeschreven.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **Sla het document op** – Roep `save` aan met de volledige bestandsnaam, bijvoorbeeld `"HelloWorld_out.pdf"`.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

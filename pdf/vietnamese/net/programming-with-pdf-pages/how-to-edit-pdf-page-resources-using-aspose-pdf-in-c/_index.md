@@ -256,7 +256,6 @@ namespace PdfResourceEditor
 
 Chạy chương trình:
 
-```bash
 
 
 ## Bạn Nên Học Gì Tiếp Theo?

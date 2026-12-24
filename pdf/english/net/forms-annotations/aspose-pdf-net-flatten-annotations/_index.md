@@ -88,7 +88,7 @@ Flattening can also be integrated into document management systems where maintai
 ## Performance Considerations
 To optimize performance while using Aspose.PDF for .NET:
 - **Efficient Memory Management:** Dispose of `Document` objects promptly after use to free up resources.
-  ```csharp
+```csharp
 document.Dispose();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

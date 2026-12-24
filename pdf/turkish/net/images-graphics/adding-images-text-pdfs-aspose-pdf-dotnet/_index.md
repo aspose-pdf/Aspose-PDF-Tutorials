@@ -85,21 +85,21 @@ PDF'nizin belirli bir konumuna bir resim eklemek görsel çekiciliğini artırab
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **Belgeyi Yükle**PDF belgenizi şu şekilde başlatın: `Document`.
-   ```csharp
+```csharp
 doc = yeni Belge("input.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Resmi Ekle**: Görüntü yerleşimi için sayfa numarasını ve koordinatları belirtin.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Sorun Giderme İpuçları
@@ -113,19 +113,19 @@ PDF'e biçimlendirilmiş metin eklemek, bilgileri vurgulayabilir veya açıklama
 #### Adım Adım Uygulama
 1. **Dosya Yollarını Hazırla**: Giriş ve çıkış dosyalarınız için yolları tanımlayın.
 2. **Açık Çıkış Akışı**: PDF için bir çıktı akışı oluşturun.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **PdfFileMend Örneği Oluştur**: Belgeyi değiştirmek için.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **Metin Ekle**: Sayfa numarasını ve koordinatlarını ayarlayın.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Sorun Giderme İpuçları

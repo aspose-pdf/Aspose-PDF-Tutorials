@@ -54,11 +54,11 @@ Mielőtt belevágna a megvalósításba, győződjön meg arról, hogy rendelkez
 ### Telepítési információk
 Az Aspose.PDF projektekben való használatához kövesse az alábbi lépéseket:
 - **.NET parancssori felület használata**:
-  ```bash
+```bash
 dotnet csomag hozzáadása Aspose.PDF
 ```
 - **Package Manager Console**:
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet csomagkezelő felhasználói felület**: Keresd meg és telepítsd az „Aspose.PDF” fájlt.

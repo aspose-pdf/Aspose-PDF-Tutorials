@@ -69,7 +69,7 @@ Teraz pokażemy Ci, jak dodać znacznik tekstowy do dokumentu PDF za pomocą Asp
 
 **Etapy wdrażania:**
 1. **Załaduj istniejący plik PDF:**
-   ```csharp
+```csharp
 dokument = nowy Dokument("TWÓJ_KATALOG_DOKUMENTÓW/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 Ten `FormattedText` Klasa ta pozwala na tworzenie bogatej zawartości tekstowej z wieloma wierszami i stylami.
@@ -91,11 +91,11 @@ Ten `FormattedText` Klasa ta pozwala na tworzenie bogatej zawartości tekstowej 
 
 **Etapy wdrażania:**
 3. **Utwórz obiekt TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Ustaw właściwości wyrównania:**
-   ```csharp
+```csharp
 // Ustaw wyrównanie poziome i pionowe na środku
 znaczek.HorizontalAlignment = HorizontalAlignment.Center;
 znaczek.WyrównaniePionowe = WyrównaniePionowe.Środek;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Dodaj TextStamp do pierwszej strony:**
-   ```csharp
+```csharp
 dokument.Strony[1].AddStamp(znaczek);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Ten krok kończy zmiany i zapisuje je w określonym katalogu wyjściowym.

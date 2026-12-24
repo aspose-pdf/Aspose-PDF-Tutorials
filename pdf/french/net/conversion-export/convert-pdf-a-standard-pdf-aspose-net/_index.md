@@ -119,7 +119,7 @@ Ces cas d’utilisation mettent en évidence la polyvalence de la conversion de 
 
 - **Gestion de la mémoire**:Aspose.PDF gère efficacement la mémoire, mais vous devez quand même libérer des ressources en éliminant `Document` objets lorsqu'ils ne sont plus nécessaires. 
   
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 

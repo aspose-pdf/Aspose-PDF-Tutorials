@@ -119,7 +119,7 @@ Questi casi d'uso evidenziano la versatilità della conversione da PDF/A a PDF s
 
 - **Gestione della memoria**: Aspose.PDF gestisce in modo efficiente la memoria, ma dovresti comunque liberare risorse eliminando `Document` oggetti quando non servono più. 
   
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 

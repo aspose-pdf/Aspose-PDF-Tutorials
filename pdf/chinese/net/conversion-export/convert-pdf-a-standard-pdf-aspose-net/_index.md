@@ -119,7 +119,7 @@ doc.Save(outputDir + "/PDFAToPDF_out.pdf");
 
 - **内存管理**：Aspose.PDF 有效地管理内存，但你仍然应该通过处理 `Document` 不再需要的对象。 
   
-  ```csharp
+```csharp
 文档.Dispose()；
 ```
 

@@ -83,7 +83,7 @@ pdfDocument.Save(outputDir + "/OptimizeDocument_out.pdf");
 ## اعتبارات الأداء
 لتحسين الأداء أثناء استخدام Aspose.PDF لـ .NET:
 - **إدارة الذاكرة الفعالة:** تخلص من `Document` قم بإزالة الكائنات فورًا بعد استخدامها لتحرير الموارد.
-  ```csharp
+```csharp
 المستند.التخلص();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

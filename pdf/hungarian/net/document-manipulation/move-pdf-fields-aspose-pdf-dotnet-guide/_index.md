@@ -37,11 +37,11 @@ A PDF-fájlok szerkezetének és űrlapszerkesztésének ismerete hasznos, de ne
 Az Aspose.PDF mezők mozgatásához való használatához telepítse a könyvtárat az alábbi módszerek egyikével:
 
 - **.NET parancssori felület használata:**
-  ```bash
+```bash
 dotnet csomag hozzáadása Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet csomagkezelő felhasználói felület:** Keresd meg az „Aspose.PDF” fájlt, és telepítsd a legújabb verziót.

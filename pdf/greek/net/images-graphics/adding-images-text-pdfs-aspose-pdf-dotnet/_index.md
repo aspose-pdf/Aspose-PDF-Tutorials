@@ -85,21 +85,21 @@ PdfFileMend mendor = new PdfFileMend(doc);
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **Φόρτωση του εγγράφου**Αρχικοποιήστε το έγγραφο PDF σας με `Document`.
-   ```csharp
+```csharp
 έγγραφο = νέο έγγραφο("είσοδος.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Προσθήκη της εικόνας**: Καθορίστε τον αριθμό σελίδας και τις συντεταγμένες για την τοποθέτηση της εικόνας.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Συμβουλές αντιμετώπισης προβλημάτων
@@ -113,19 +113,19 @@ PdfFileMend mendor = new PdfFileMend(doc);
 #### Βήμα προς βήμα εφαρμογή
 1. **Προετοιμασία διαδρομών αρχείων**: Ορίστε διαδρομές για τα αρχεία εισόδου και εξόδου.
 2. **Άνοιγμα ροής εξόδου**Δημιουργήστε μια ροή εξόδου για το PDF.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **Δημιουργία στιγμιότυπου PdfFileMend**: Για να τροποποιήσετε το έγγραφο.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **Προσθήκη κειμένου**: Ορίστε τον αριθμό σελίδας και τις συντεταγμένες.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Συμβουλές αντιμετώπισης προβλημάτων

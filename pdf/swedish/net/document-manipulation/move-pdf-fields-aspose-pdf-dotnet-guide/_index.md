@@ -37,11 +37,11 @@ Att förstå PDF-struktur och formulärredigering är bra men inte obligatoriskt
 För att använda Aspose.PDF för att flytta fält, installera biblioteket med någon av dessa metoder:
 
 - **Använda .NET CLI:**
-  ```bash
+```bash
 dotnet add-paket Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet-pakethanterarens användargränssnitt:** Sök efter "Aspose.PDF" och installera den senaste versionen.

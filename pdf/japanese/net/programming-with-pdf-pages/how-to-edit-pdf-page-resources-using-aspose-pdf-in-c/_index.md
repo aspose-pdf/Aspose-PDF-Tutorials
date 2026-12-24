@@ -252,7 +252,6 @@ namespace PdfResourceEditor
 
 プログラムを実行します：
 
-```bash
 
 
 ## 次に学ぶべきことは？

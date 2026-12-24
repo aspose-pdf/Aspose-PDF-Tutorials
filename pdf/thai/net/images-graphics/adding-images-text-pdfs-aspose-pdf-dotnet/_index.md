@@ -85,21 +85,21 @@ PdfFileMend mendor = new PdfFileMend(doc);
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **โหลดเอกสาร**เริ่มต้นเอกสาร PDF ของคุณด้วย `Document`-
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **เพิ่มรูปภาพ**: ระบุหมายเลขหน้าและพิกัดสำหรับการวางรูปภาพ
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### เคล็ดลับการแก้ไขปัญหา
@@ -113,19 +113,19 @@ doc = new Document("input.pdf");
 #### การดำเนินการแบบทีละขั้นตอน
 1. **เตรียมเส้นทางไฟล์**: กำหนดเส้นทางสำหรับไฟล์อินพุตและเอาต์พุตของคุณ
 2. **เปิดสตรีมเอาท์พุต**: สร้างสตรีมเอาท์พุตสำหรับ PDF
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **สร้างอินสแตนซ์ PdfFileMend**: เพื่อปรับเปลี่ยนเอกสาร
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **เพิ่มข้อความ**: กำหนดหมายเลขหน้าและพิกัด
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### เคล็ดลับการแก้ไขปัญหา

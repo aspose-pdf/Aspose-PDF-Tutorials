@@ -69,7 +69,7 @@ Nyní si rozebereme, jak přidat textové razítko do PDF dokumentu pomocí Aspo
 
 **Kroky implementace:**
 1. **Načíst existující PDF:**
-   ```csharp
+```csharp
 dokument = nový Dokument("ADRESÁŘ_VAŠEHO_DOKUMENTU/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 Ten/Ta/To `FormattedText` třída umožňuje vytváření obsahu s formátovaným textem s více řádky a styly.
@@ -91,11 +91,11 @@ Ten/Ta/To `FormattedText` třída umožňuje vytváření obsahu s formátovaný
 
 **Kroky implementace:**
 3. **Vytvořit objekt TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Nastavení vlastností zarovnání:**
-   ```csharp
+```csharp
 // Nastaví horizontální a vertikální zarovnání na střed
 razítko.HorizontálníZarovnání = HorizontálníZarovnání.Střed;
 razítko.SvisléZarovnání = SvisléZarovnání.Střed;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Přidat textové razítko na první stránku:**
-   ```csharp
+```csharp
 dokument.Stránky[1].PřidatRazítko(razítko);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Tento krok dokončí a uloží změny do zadaného výstupního adresáře.

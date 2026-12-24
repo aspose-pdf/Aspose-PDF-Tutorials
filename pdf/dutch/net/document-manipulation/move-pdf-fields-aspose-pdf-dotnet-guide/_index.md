@@ -37,11 +37,11 @@ Kennis van de PDF-structuur en formulierbewerking is nuttig, maar niet verplicht
 Om Aspose.PDF te gebruiken voor het verplaatsen van velden, installeert u de bibliotheek met behulp van een van de volgende methoden:
 
 - **Met behulp van .NET CLI:**
-  ```bash
+```bash
 dotnet add-pakket Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **Gebruikersinterface van NuGet Package Manager:** Zoek naar "Aspose.PDF" en installeer de nieuwste versie.

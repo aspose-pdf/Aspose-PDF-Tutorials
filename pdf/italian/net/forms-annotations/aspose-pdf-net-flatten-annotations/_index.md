@@ -83,7 +83,7 @@ L'appiattimento può essere integrato anche nei sistemi di gestione dei document
 ## Considerazioni sulle prestazioni
 Per ottimizzare le prestazioni durante l'utilizzo di Aspose.PDF per .NET:
 - **Gestione efficiente della memoria:** Smaltire `Document` oggetti subito dopo l'uso per liberare risorse.
-  ```csharp
+```csharp
 documento.Dispose();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

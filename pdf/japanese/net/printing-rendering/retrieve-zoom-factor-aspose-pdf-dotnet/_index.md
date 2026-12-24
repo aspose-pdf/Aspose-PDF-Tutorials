@@ -131,7 +131,7 @@ PDF プロパティを取得および操作する方法を理解すると、さ�
 ## パフォーマンスに関する考慮事項（H2）
 Aspose.PDF を使用する場合は、次のヒントを考慮してください。
 - **メモリ使用量を最適化:** 必要がなくなった場合は Document オブジェクトを破棄してリソースを解放します。
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

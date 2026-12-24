@@ -75,7 +75,7 @@ Now let's break down how to add a text stamp to your PDF document using Aspose.P
 
 **Implementation Steps:**
 1. **Load Existing PDF:**
-   ```csharp
+```csharp
 document = new Document("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -86,7 +86,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 The `FormattedText` class allows creation of rich text content with multiple lines and styles.
@@ -97,11 +97,11 @@ The `FormattedText` class allows creation of rich text content with multiple lin
 
 **Implementation Steps:**
 3. **Create TextStamp Object:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Set Alignment Properties:**
-   ```csharp
+```csharp
 // Set the horizontal and vertical alignments to center
 stamp.HorizontalAlignment = HorizontalAlignment.Center;
 stamp.VerticalAlignment = VerticalAlignment.Center;
@@ -117,11 +117,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Add TextStamp to First Page:**
-   ```csharp
+```csharp
 document.Pages[1].AddStamp(stamp);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -132,7 +132,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 This step finalizes and saves your changes to a specified output directory.

@@ -136,7 +136,7 @@ Understanding how to retrieve and manipulate PDF properties opens up various pos
 ## Performance Considerations (H2)
 When working with Aspose.PDF, consider these tips:
 - **Optimize Memory Usage:** Dispose of Document objects when no longer needed to free up resources.
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

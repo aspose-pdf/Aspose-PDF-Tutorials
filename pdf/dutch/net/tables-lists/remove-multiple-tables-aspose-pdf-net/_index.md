@@ -54,11 +54,11 @@ Voordat u met de implementatie begint, moet u ervoor zorgen dat u het volgende h
 ### Installatie-informatie
 Volg deze stappen om Aspose.PDF in uw projecten te gebruiken:
 - **.NET CLI gebruiken**:
-  ```bash
+```bash
 dotnet add-pakket Aspose.PDF
 ```
 - **Package Manager Console**:
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet Package Manager-gebruikersinterface**: Zoek en installeer "Aspose.PDF".

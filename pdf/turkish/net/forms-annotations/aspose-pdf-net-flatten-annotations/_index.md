@@ -83,7 +83,7 @@ Düzleştirme, temiz bir sürüm geçmişinin hayati önem taşıdığı belge y
 ## Performans Hususları
 Aspose.PDF for .NET kullanırken performansı optimize etmek için:
 - **Verimli Bellek Yönetimi:** Elden çıkarmak `Document` Kaynakları serbest bırakmak için nesneleri kullanıldıktan hemen sonra silin.
-  ```csharp
+```csharp
 belge.At();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

@@ -101,7 +101,7 @@ Ta funkcja umożliwia zapisywanie czcionek z dokumentu PDF w formacie TrueType (
 4. **Zapisz dokument:**
    Na koniec zapisz dokument z wybranymi opcjami.
 
-   ```csharp
+```csharp
 doc.Save(outFile, saveOptions);
 ```
 
@@ -147,7 +147,7 @@ Aby zapewnić maksymalną kompatybilność i elastyczność, podczas konwersji w
 3. **Zapisz dokument:**
    Zapisz dokument z tymi ustawieniami.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

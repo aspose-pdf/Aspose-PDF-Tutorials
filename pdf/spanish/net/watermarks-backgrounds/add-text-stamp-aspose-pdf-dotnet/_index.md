@@ -69,7 +69,7 @@ Ahora vamos a analizar cómo agregar un sello de texto a su documento PDF usando
 
 **Pasos de implementación:**
 1. **Cargar PDF existente:**
-   ```csharp
+```csharp
 documento = nuevo Documento("SU_DIRECTORIO_DE_DOCUMENTOS/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 El `FormattedText` La clase permite la creación de contenido de texto enriquecido con múltiples líneas y estilos.
@@ -91,11 +91,11 @@ El `FormattedText` La clase permite la creación de contenido de texto enriqueci
 
 **Pasos de implementación:**
 3. **Crear objeto TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Establecer propiedades de alineación:**
-   ```csharp
+```csharp
 // Establezca las alineaciones horizontales y verticales al centro
 sello.HorizontalAlignment = AlineaciónHorizontal.Centro;
 sello.VerticalAlignment = AlineaciónVertical.Centrar;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Agregar TextStamp a la primera página:**
-   ```csharp
+```csharp
 documento.Pages[1].AddStamp(sello);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Este paso finaliza y guarda los cambios en un directorio de salida específico.

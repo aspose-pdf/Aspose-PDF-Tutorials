@@ -37,11 +37,11 @@ Kenntnisse in der PDF-Struktur und Formularbearbeitung sind hilfreich, aber nich
 Um Aspose.PDF zum Verschieben von Feldern zu verwenden, installieren Sie die Bibliothek mit einer der folgenden Methoden:
 
 - **Verwenden der .NET-CLI:**
-  ```bash
+```bash
 dotnet add package Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet-Paket-Manager-Benutzeroberfläche:** Suchen Sie nach „Aspose.PDF“ und installieren Sie die neueste Version.

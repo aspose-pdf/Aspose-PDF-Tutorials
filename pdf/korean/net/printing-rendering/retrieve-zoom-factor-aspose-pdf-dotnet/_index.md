@@ -131,7 +131,7 @@ PDF 속성을 검색하고 조작하는 방법을 이해하면 다양한 가능�
 ## 성능 고려 사항(H2)
 Aspose.PDF로 작업할 때 다음 팁을 고려하세요.
 - **메모리 사용 최적화:** 더 이상 필요하지 않은 문서 객체를 삭제하여 리소스를 확보합니다.
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

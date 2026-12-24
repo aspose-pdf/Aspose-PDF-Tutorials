@@ -131,7 +131,7 @@ Console.WriteLine("Document loaded successfully.");
 ## प्रदर्शन संबंधी विचार (H2)
 Aspose.PDF के साथ काम करते समय, इन सुझावों पर विचार करें:
 - **मेमोरी उपयोग अनुकूलित करें:** जब संसाधनों को मुक्त करने के लिए दस्तावेज़ ऑब्जेक्ट की आवश्यकता न हो तो उन्हें हटा दें।
-  ```csharp
+```csharp
 दस्तावेज़.डिस्पोज();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

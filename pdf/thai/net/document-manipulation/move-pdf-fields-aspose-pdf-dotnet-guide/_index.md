@@ -37,11 +37,11 @@
 หากต้องการใช้ Aspose.PDF เพื่อย้ายฟิลด์ ให้ติดตั้งไลบรารีโดยใช้หนึ่งในวิธีต่อไปนี้:
 
 - **การใช้ .NET CLI:**
-  ```bash
+```bash
 dotnet เพิ่มแพ็กเกจ Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **UI ตัวจัดการแพ็กเกจ NuGet:** ค้นหา "Aspose.PDF" และติดตั้งเวอร์ชันล่าสุด

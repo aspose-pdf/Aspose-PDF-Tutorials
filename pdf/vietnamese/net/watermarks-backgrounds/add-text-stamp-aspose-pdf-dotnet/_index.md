@@ -69,7 +69,7 @@ Bây giờ chúng ta hãy cùng tìm hiểu cách thêm dấu văn bản vào t�
 
 **Các bước thực hiện:**
 1. **Tải PDF hiện có:**
-   ```csharp
+```csharp
 document = new Document("THƯ MỤC_TÀI_LÝ_CỦA_BẠN/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 Các `FormattedText` Lớp này cho phép tạo nội dung văn bản phong phú với nhiều dòng và nhiều kiểu.
@@ -91,11 +91,11 @@ Các `FormattedText` Lớp này cho phép tạo nội dung văn bản phong phú
 
 **Các bước thực hiện:**
 3. **Tạo đối tượng TextStamp:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Thiết lập Thuộc tính Căn chỉnh:**
-   ```csharp
+```csharp
 // Đặt căn chỉnh theo chiều ngang và chiều dọc thành chính giữa
 stamp.HorizontalAlignment = Căn chỉnh ngang.Trung tâm;
 stamp.VerticalAlignment = VerticalAlignment.Center;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Thêm TextStamp vào Trang đầu tiên:**
-   ```csharp
+```csharp
 document.Pages[1].AddStamp(tem);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Bước này hoàn tất và lưu các thay đổi của bạn vào thư mục đầu ra đã chỉ định.

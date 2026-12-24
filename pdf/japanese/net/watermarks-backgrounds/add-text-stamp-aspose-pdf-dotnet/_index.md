@@ -69,7 +69,7 @@ document = new Document("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 
 **実装手順:**
 1. **既存のPDFを読み込む:**
-   ```csharp
+```csharp
 ドキュメント = 新しいドキュメント ("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 その `FormattedText` このクラスを使用すると、複数の行とスタイルを持つリッチ テキスト コンテンツを作成できます。
@@ -91,11 +91,11 @@ FormattedText formattedText = new FormattedText("This is sample Center Aligned T
 
 **実装手順:**
 3. **TextStamp オブジェクトを作成します。**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **配置プロパティを設定します。**
-   ```csharp
+```csharp
 // 水平方向と垂直方向の配置を中央に設定する
 スタンプ.HorizontalAlignment = HorizontalAlignment.Center;
 スタンプ.VerticalAlignment = VerticalAlignment.Center;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **最初のページにテキストスタンプを追加します:**
-   ```csharp
+```csharp
 document.Pages[1].AddStamp(スタンプ);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 この手順では、変更を確定し、指定された出力ディレクトリに保存します。

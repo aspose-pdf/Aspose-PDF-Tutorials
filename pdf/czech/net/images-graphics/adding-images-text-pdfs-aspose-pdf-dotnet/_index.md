@@ -85,21 +85,21 @@ Přidání obrázku na konkrétní místo v PDF souboru může vylepšit jeho vi
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **Načíst dokument**Inicializujte svůj PDF dokument pomocí `Document`.
-   ```csharp
+```csharp
 doc = nový dokument("vstup.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Přidat obrázek**Zadejte číslo stránky a souřadnice pro umístění obrázku.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Tipy pro řešení problémů
@@ -113,19 +113,19 @@ Vložení formátovaného textu do PDF souboru může zvýraznit informace nebo 
 #### Postupná implementace
 1. **Příprava cest k souborům**Definujte cesty pro vstupní a výstupní soubory.
 2. **Otevřít výstupní stream**Vytvořte výstupní stream pro PDF.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **Vytvořit instanci PdfFileMend**: Úprava dokumentu.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **Přidat text**: Nastavte číslo stránky a souřadnice.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Tipy pro řešení problémů

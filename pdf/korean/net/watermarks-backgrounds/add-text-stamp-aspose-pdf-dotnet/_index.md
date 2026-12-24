@@ -69,7 +69,7 @@ document = new Document("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 
 **구현 단계:**
 1. **기존 PDF 로드:**
-   ```csharp
+```csharp
 문서 = 새 문서("YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 그만큼 `FormattedText` 클래스를 사용하면 여러 줄과 스타일을 갖춘 풍부한 텍스트 콘텐츠를 만들 수 있습니다.
@@ -91,11 +91,11 @@ FormattedText formattedText = new FormattedText("This is sample Center Aligned T
 
 **구현 단계:**
 3. **TextStamp 객체 생성:**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **정렬 속성 설정:**
-   ```csharp
+```csharp
 // 수평 및 수직 정렬을 중앙으로 설정합니다.
 스탬프.수평 정렬 = 수평 정렬.중앙;
 스탬프.수직 정렬 = 수직 정렬.중앙;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **첫 번째 페이지에 TextStamp 추가:**
-   ```csharp
+```csharp
 문서.페이지[1].AddStamp(스탬프);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 이 단계에서는 변경 사항을 마무리하고 지정된 출력 디렉토리에 저장합니다.

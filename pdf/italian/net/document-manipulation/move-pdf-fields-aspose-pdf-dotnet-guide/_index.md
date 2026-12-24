@@ -37,11 +37,11 @@ Comprendere la struttura del PDF e la modifica dei moduli è utile ma non obblig
 Per utilizzare Aspose.PDF per spostare i campi, installare la libreria utilizzando uno di questi metodi:
 
 - **Utilizzo della CLI .NET:**
-  ```bash
+```bash
 dotnet aggiunge il pacchetto Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **Interfaccia utente del gestore pacchetti NuGet:** Cerca "Aspose.PDF" e installa la versione più recente.

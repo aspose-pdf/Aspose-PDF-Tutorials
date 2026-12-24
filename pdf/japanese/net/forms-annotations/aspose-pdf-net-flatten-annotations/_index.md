@@ -83,7 +83,7 @@ PDF 注釈をフラット化することが有益な実際のシナリオをい�
 ## パフォーマンスに関する考慮事項
 Aspose.PDF for .NET の使用中にパフォーマンスを最適化するには:
 - **効率的なメモリ管理:** 処分する `Document` 使用後はすぐにオブジェクトを破棄してリソースを解放します。
-  ```csharp
+```csharp
 ドキュメントを破棄します。
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

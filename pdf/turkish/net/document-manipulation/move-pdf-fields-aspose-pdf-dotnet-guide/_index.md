@@ -37,11 +37,11 @@ PDF yapısını ve form düzenlemeyi anlamak faydalıdır ancak zorunlu değildi
 Aspose.PDF'yi alanları taşımak için kullanmak üzere, kitaplığı şu yöntemlerden birini kullanarak yükleyin:
 
 - **.NET CLI kullanımı:**
-  ```bash
+```bash
 dotnet Aspose.PDF paketini ekle
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet Paket Yöneticisi Kullanıcı Arayüzü:** "Aspose.PDF" dosyasını arayın ve en son sürümü yükleyin.

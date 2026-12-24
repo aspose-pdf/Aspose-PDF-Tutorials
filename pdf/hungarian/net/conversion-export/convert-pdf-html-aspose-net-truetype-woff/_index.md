@@ -101,7 +101,7 @@ Ez a funkció lehetővé teszi a PDF dokumentum betűtípusainak TrueType formá
 4. **Dokumentum mentése:**
    Végül mentse el a dokumentumot a megadott beállításokkal.
 
-   ```csharp
+```csharp
 doc.Mentés(kimenőFájl, mentésiBeállítások);
 ```
 
@@ -147,7 +147,7 @@ A maximális kompatibilitás és rugalmasság biztosítása érdekében érdemes
 3. **Dokumentum mentése:**
    Mentse el a dokumentumot ezekkel a beállításokkal.
 
-   ```csharp
+```csharp
 doc.Save(adatkönyvtár + "/ThreeSetFonts_out.html", htmlOpciók);
 ```
 

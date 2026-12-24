@@ -37,11 +37,11 @@
 फ़ील्ड्स को स्थानांतरित करने के लिए Aspose.PDF का उपयोग करने के लिए, निम्न में से किसी एक विधि का उपयोग करके लाइब्रेरी स्थापित करें:
 
 - **.NET CLI का उपयोग करना:**
-  ```bash
+```bash
 dotnet पैकेज Aspose.PDF जोड़ें
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet पैकेज मैनेजर UI:** "Aspose.PDF" खोजें और नवीनतम संस्करण स्थापित करें।

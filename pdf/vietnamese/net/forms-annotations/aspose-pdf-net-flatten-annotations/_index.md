@@ -83,7 +83,7 @@ Tính năng làm phẳng cũng có thể được tích hợp vào hệ thống 
 ## Cân nhắc về hiệu suất
 Để tối ưu hóa hiệu suất khi sử dụng Aspose.PDF cho .NET:
 - **Quản lý bộ nhớ hiệu quả:** Xử lý `Document` các đối tượng ngay sau khi sử dụng để giải phóng tài nguyên.
-  ```csharp
+```csharp
 document.Vứt bỏ();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

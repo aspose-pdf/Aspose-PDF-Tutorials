@@ -101,7 +101,7 @@ Este recurso permite salvar fontes de um documento PDF no formato TrueType (TTF)
 4. **Salvar o documento:**
    Por fim, salve seu documento com as opções especificadas.
 
-   ```csharp
+```csharp
 doc.Salvar(outFile, saveOptions);
 ```
 
@@ -147,7 +147,7 @@ Para garantir máxima compatibilidade e flexibilidade, você pode salvar as font
 3. **Salvar o documento:**
    Salve seu documento com essas configurações.
 
-   ```csharp
+```csharp
 doc.Salvar(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

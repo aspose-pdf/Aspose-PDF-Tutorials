@@ -83,7 +83,7 @@ Das Flattening kann auch in Dokumentenverwaltungssysteme integriert werden, bei 
 ## Überlegungen zur Leistung
 So optimieren Sie die Leistung bei der Verwendung von Aspose.PDF für .NET:
 - **Effizientes Speichermanagement:** Entsorgen `Document` Objekte umgehend nach der Verwendung, um Ressourcen freizugeben.
-  ```csharp
+```csharp
 Dokument.Entsorgen();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

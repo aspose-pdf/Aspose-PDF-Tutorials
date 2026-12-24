@@ -101,7 +101,7 @@ Cette fonctionnalité vous permet d'enregistrer les polices d'un document PDF au
 4. **Enregistrer le document :**
    Enfin, enregistrez votre document avec les options spécifiées.
 
-   ```csharp
+```csharp
 doc.Save(outFile, saveOptions);
 ```
 
@@ -147,7 +147,7 @@ Pour garantir une compatibilité et une flexibilité maximales, vous souhaiterez
 3. **Enregistrer le document :**
    Enregistrez votre document avec ces paramètres.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

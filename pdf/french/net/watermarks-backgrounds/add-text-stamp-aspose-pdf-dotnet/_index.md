@@ -69,7 +69,7 @@ Voyons maintenant comment ajouter un tampon de texte à votre document PDF à l�
 
 **Étapes de mise en œuvre :**
 1. **Charger le PDF existant :**
-   ```csharp
+```csharp
 document = nouveau Document("VOTRE_REPERTOIRE_DE_DOCUMENTS/DefineAlignment.pdf");
 ```
 Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
@@ -80,7 +80,7 @@ Replace `"YOUR_DOCUMENT_DIRECTORY/DefineAlignment.pdf"` with your file path.
 
 **Implementation Steps:**
 2. **Create FormattedText Object:**
-   ```csharp
+```csharp
 FormattedText formattedText = new FormattedText("This is sample Center Aligned TextStamp Object");
 ```
 Le `FormattedText` la classe permet la création de contenu texte riche avec plusieurs lignes et styles.
@@ -91,11 +91,11 @@ Le `FormattedText` la classe permet la création de contenu texte riche avec plu
 
 **Étapes de mise en œuvre :**
 3. **Créer un objet TextStamp :**
-   ```csharp
+```csharp
 TextStamp stamp = new TextStamp(formattedText);
 ```
 4. **Définir les propriétés d'alignement :**
-   ```csharp
+```csharp
 // Définir les alignements horizontaux et verticaux au centre
 timbre.HorizontalAlignment = HorizontalAlignment.Center;
 timbre.VerticalAlignment = VerticalAlignment.Center;
@@ -111,11 +111,11 @@ These properties ensure your stamp is perfectly centered on the page and within 
 
 **Implementation Steps:**
 5. **Set Top Margin for Placement:**
-   ```csharp
+```csharp
 stamp.TopMargin = 20;
 ```
 6. **Ajouter un tampon de texte à la première page :**
-   ```csharp
+```csharp
 document.Pages[1].AddStamp(tampon);
 ```
 Here, we're adding the stamp to the first page of the document. Adjust the index as needed for your use case.
@@ -126,7 +126,7 @@ Here, we're adding the stamp to the first page of the document. Adjust the index
 
 **Implementation Steps:**
 7. **Save the Document:**
-   ```csharp
+```csharp
 document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 ```
 Cette étape finalise et enregistre vos modifications dans un répertoire de sortie spécifié.

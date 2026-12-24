@@ -157,15 +157,15 @@ Chargez votre instance `Document` existante et appelez sa méthode `save` avec l
 
 ### Implémentation étape par étape
 1. **Préparez votre document** – Assurez‑vous que l’objet `Document` contient toutes les modifications souhaitées (pages, annotations, etc.).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **Spécifiez le répertoire de sortie** – Définissez un dossier accessible en écriture où le PDF sera écrit.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **Enregistrez le document** – Appelez `save` avec le nom complet du fichier, par ex. : `"HelloWorld_out.pdf"`.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

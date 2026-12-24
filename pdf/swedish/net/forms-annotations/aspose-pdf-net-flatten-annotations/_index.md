@@ -83,7 +83,7 @@ Sammanläggning kan också integreras i dokumenthanteringssystem där det är av
 ## Prestandaöverväganden
 Så här optimerar du prestandan när du använder Aspose.PDF för .NET:
 - **Effektiv minneshantering:** Förfoga över `Document` föremålen omedelbart efter användning för att frigöra resurser.
-  ```csharp
+```csharp
 dokument.Kassera();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

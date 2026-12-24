@@ -37,11 +37,11 @@
 若要使用 Aspose.PDF 移動字段，請使用以下方法之一安裝該庫：
 
 - **使用 .NET CLI：**
-  ```bash
+```bash
 dotnet 新增套件 Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **NuGet 套件管理器 UI：** 搜尋“Aspose.PDF”並安裝最新版本。

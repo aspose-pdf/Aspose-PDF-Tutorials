@@ -101,7 +101,7 @@ Tính năng này cho phép bạn lưu phông chữ từ tài liệu PDF ở Đ�
 4. **Lưu tài liệu:**
    Cuối cùng, lưu tài liệu của bạn với các tùy chọn đã chỉ định.
 
-   ```csharp
+```csharp
 doc.Save(outFile, saveOptions);
 ```
 
@@ -147,7 +147,7 @@ Configuring Aspose.PDF to save fonts in Web Open Font Format (WOFF) is beneficia
 3. **Lưu tài liệu:**
    Lưu tài liệu của bạn theo những thiết lập này.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

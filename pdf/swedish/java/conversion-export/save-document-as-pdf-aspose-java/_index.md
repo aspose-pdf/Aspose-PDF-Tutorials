@@ -156,15 +156,15 @@ Läs in ditt befintliga `Document`‑instans och anropa dess `save`‑metod med 
 
 ### Steg‑för‑steg‑implementering
 1. **Förbered ditt dokument** – Se till att `Document`‑objektet innehåller alla önskade ändringar (sidor, kommentarer osv.).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **Ange utdatamappen** – Definiera en skrivbar mapp där PDF‑filen ska skrivas.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **Spara dokumentet** – Anropa `save` med hela filnamnet, t.ex. `"HelloWorld_out.pdf"`.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

@@ -131,7 +131,7 @@ Zrozumienie, jak pobierać i modyfikować właściwości pliku PDF, otwiera ró�
 ## Rozważania dotyczące wydajności (H2)
 Podczas pracy z plikiem Aspose.PDF należy wziąć pod uwagę następujące wskazówki:
 - **Optymalizacja wykorzystania pamięci:** Usuń obiekty Document, gdy nie są już potrzebne, aby zwolnić zasoby.
-  ```csharp
+```csharp
 doc.Usuń();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

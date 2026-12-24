@@ -37,11 +37,11 @@ Znajomość struktury pliku PDF i edycji formularzy jest pomocna, ale nie obowi�
 Aby użyć Aspose.PDF do przenoszenia pól, zainstaluj bibliotekę, korzystając z jednej z następujących metod:
 
 - **Korzystanie z interfejsu wiersza poleceń .NET:**
-  ```bash
+```bash
 dotnet dodaj pakiet Aspose.PDF
 ```
 - **Package Manager Console:**
-  ```powershell
+```powershell
 Install-Package Aspose.PDF
 ```
 - **Interfejs użytkownika Menedżera pakietów NuGet:** Wyszukaj „Aspose.PDF” i zainstaluj najnowszą wersję.

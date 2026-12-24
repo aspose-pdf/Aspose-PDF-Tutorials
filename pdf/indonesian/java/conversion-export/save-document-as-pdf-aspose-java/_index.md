@@ -157,15 +157,15 @@ Muat instance `Document` yang sudah ada dan panggil metode `save` dengan jalur f
 
 ### Implementasi Langkah‑per‑Langkah
 1. **Siapkan Dokumen Anda** – Pastikan objek `Document` berisi semua perubahan yang diinginkan (halaman, anotasi, dll.).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **Tentukan Direktori Output** – Definisikan folder yang dapat ditulisi tempat PDF akan ditulis.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **Simpan Dokumen** – Panggil `save` dengan nama file lengkap, misalnya `"HelloWorld_out.pdf"`.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

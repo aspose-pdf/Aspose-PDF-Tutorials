@@ -131,7 +131,7 @@ Wenn Sie wissen, wie Sie PDF-Eigenschaften abrufen und bearbeiten, eröffnen sic
 ## Leistungsüberlegungen (H2)
 Beachten Sie beim Arbeiten mit Aspose.PDF die folgenden Tipps:
 - **Speichernutzung optimieren:** Entsorgen Sie Dokumentobjekte, wenn sie nicht mehr benötigt werden, um Ressourcen freizugeben.
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

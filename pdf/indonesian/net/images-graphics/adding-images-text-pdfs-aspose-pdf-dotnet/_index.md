@@ -85,21 +85,21 @@ Menambahkan gambar ke lokasi tertentu dalam PDF Anda dapat meningkatkan daya tar
    using (FileStream inImgStream = new FileStream("image.jpg", FileMode.Open))
    {
        using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
-       ```
+   ```
 3. **Muat Dokumen**Inisialisasi dokumen PDF Anda dengan `Document`.
-   ```csharp
+```csharp
 doc = new Dokumen("input.pdf");
 ```
 4. **Create PdfFileMend Instance**: Use this to modify the document.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Tambahkan Gambar**Tentukan nomor halaman dan koordinat untuk penempatan gambar.
-   ```csharp
+```csharp
    mendor.AddImage(inImgStream, 1, 50, 50, 100, 100);
 ```
 6. **Save Changes**: Close the `PdfFileMend` instance to save your modifications.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Tips Pemecahan Masalah
@@ -113,19 +113,19 @@ Memasukkan teks berformat ke dalam PDF dapat menyorot informasi atau menambahkan
 #### Implementasi Langkah demi Langkah
 1. **Siapkan Jalur File**: Tentukan jalur untuk file masukan dan keluaran Anda.
 2. **Aliran Keluaran Terbuka**: Buat aliran keluaran untuk PDF.
-   ```csharp
+```csharp
    using (FileStream outputStream = new FileStream("output.pdf", FileMode.Create))
 ```
 3. **Load Document**: Initialize with `Document`.
-   ```csharp
+```csharp
 doc = new Document("input.pdf");
 ```
 4. **Buat Instansi PdfFileMend**: Untuk mengubah dokumen.
-   ```csharp
+```csharp
    PdfFileMend mendor = new PdfFileMend(doc);
 ```
 5. **Define Formatted Text**: Specify text attributes like color, font style, and size.
-   ```csharp
+```csharp
    FormattedText ft = new FormattedText(
        "Sample text",
        Color.FromArgb(0, 200, 0),
@@ -135,11 +135,11 @@ doc = new Document("input.pdf");
        12);
 ```
 6. **Tambahkan Teks**: Tetapkan nomor halaman dan koordinat.
-   ```csharp
+```csharp
    mendor.AddText(ft, 1, 50, 100, 100, 200);
 ```
 7. **Save Changes**: Close `PdfFileMend` to apply changes.
-   ```csharp
+```csharp
    mendor.Close();
 ```
 #### Tips Pemecahan Masalah

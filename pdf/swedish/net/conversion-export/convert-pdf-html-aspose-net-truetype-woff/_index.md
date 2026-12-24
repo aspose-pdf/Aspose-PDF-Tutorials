@@ -101,7 +101,7 @@ Den här funktionen låter dig spara teckensnitt från ett PDF-dokument i TrueTy
 4. **Spara dokumentet:**
    Slutligen, spara ditt dokument med de angivna alternativen.
 
-   ```csharp
+```csharp
 doc.Spara(utFil, sparaAlternativ);
 ```
 
@@ -147,7 +147,7 @@ För att säkerställa maximal kompatibilitet och flexibilitet kan det vara bra 
 3. **Spara dokumentet:**
    Spara ditt dokument med dessa inställningar.
 
-   ```csharp
+```csharp
 doc.Save(dataDir + "/ThreeSetFonts_out.html", htmlOptions);
 ```
 

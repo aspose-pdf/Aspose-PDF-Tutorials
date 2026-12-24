@@ -154,15 +154,15 @@ Document document = new Document();
 
 ### 단계별 구현
 1. **문서 준비** – `Document` 객체에 원하는 모든 변경 사항(페이지, 주석 등)이 포함되어 있는지 확인합니다.  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **출력 디렉터리 지정** – PDF가 기록될 쓰기 가능한 폴더를 정의합니다.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **문서 저장** – 전체 파일 이름(예: `"HelloWorld_out.pdf"`)을 사용하여 `save`를 호출합니다.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

@@ -119,7 +119,7 @@ Các trường hợp sử dụng này làm nổi bật tính linh hoạt của v
 
 - **Quản lý bộ nhớ**: Aspose.PDF quản lý bộ nhớ hiệu quả, nhưng bạn vẫn nên giải phóng tài nguyên bằng cách loại bỏ `Document` các đồ vật khi không còn cần thiết nữa. 
   
-  ```csharp
+```csharp
 doc. Dispose();
 ```
 

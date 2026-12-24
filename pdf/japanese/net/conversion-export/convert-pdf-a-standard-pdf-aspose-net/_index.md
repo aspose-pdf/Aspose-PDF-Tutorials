@@ -119,7 +119,7 @@ doc.Save(outputDir + "/PDFAToPDF_out.pdf");
 
 - **メモリ管理**Aspose.PDFはメモリを効率的に管理しますが、それでもメモリを解放する必要があります。 `Document` 不要になったオブジェクト。 
   
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 

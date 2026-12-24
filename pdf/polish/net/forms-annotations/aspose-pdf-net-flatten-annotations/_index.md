@@ -83,7 +83,7 @@ Spłaszczanie można również zintegrować z systemami zarządzania dokumentami
 ## Rozważania dotyczące wydajności
 Aby zoptymalizować wydajność podczas korzystania z Aspose.PDF dla .NET:
 - **Efektywne zarządzanie pamięcią:** Pozbyć się `Document` obiekty natychmiast po użyciu, aby zwolnić zasoby.
-  ```csharp
+```csharp
 dokument.Usuń();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

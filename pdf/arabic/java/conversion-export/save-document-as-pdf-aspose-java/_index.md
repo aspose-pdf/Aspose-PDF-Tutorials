@@ -155,15 +155,15 @@ Document document = new Document();
 
 ### تنفيذ خطوة بخطوة
 1. **تحضير المستند** – تأكد من أن كائن `Document` يحتوي على جميع التغييرات المطلوبة (صفحات، تعليقات، إلخ).  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **تحديد دليل الإخراج** – عرّف مجلدًا قابلًا للكتابة حيث سيتم كتابة ملف PDF.  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **حفظ المستند** – استدعِ `save` مع اسم الملف الكامل، مثل `"HelloWorld_out.pdf"`.  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

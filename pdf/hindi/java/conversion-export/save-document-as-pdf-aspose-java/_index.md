@@ -157,15 +157,15 @@ Document document = new Document();
 
 ### चरण‑दर‑चरण कार्यान्वयन
 1. **अपने दस्तावेज़ को तैयार करें** – सुनिश्चित करें कि `Document` ऑब्जेक्ट में सभी इच्छित परिवर्तन (पेज, एनोटेशन आदि) मौजूद हैं।  
-   ```java
+```java
 // Assume 'document' is an already modified Document object with pages and content
 ```  
 2. **आउटपुट डायरेक्टरी निर्दिष्ट करें** – वह लिखने योग्य फ़ोल्डर परिभाषित करें जहाँ PDF लिखा जाएगा।  
-   ```java
+```java
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your desired path
 ```  
 3. **दस्तावेज़ सहेजें** – पूर्ण फ़ाइल नाम के साथ `save` को कॉल करें, उदाहरण के लिए `"HelloWorld_out.pdf"`।  
-   ```java
+```java
 // Save the document as a PDF file
 document.save(outputDir + "/HelloWorld_out.pdf");
 ```  

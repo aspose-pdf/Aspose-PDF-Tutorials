@@ -83,7 +83,7 @@ Perataan juga dapat diintegrasikan ke dalam sistem manajemen dokumen di mana men
 ## Pertimbangan Kinerja
 Untuk mengoptimalkan kinerja saat menggunakan Aspose.PDF untuk .NET:
 - **Manajemen Memori yang Efisien:** Buang `Document` objek segera setelah digunakan untuk mengosongkan sumber daya.
-  ```csharp
+```csharp
 dokumen.Buang();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

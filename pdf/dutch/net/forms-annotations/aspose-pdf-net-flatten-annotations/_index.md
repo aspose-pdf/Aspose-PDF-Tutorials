@@ -83,7 +83,7 @@ Afvlakking kan ook worden geïntegreerd in documentbeheersystemen waarbij het bi
 ## Prestatieoverwegingen
 Om de prestaties te optimaliseren bij het gebruik van Aspose.PDF voor .NET:
 - **Efficiënt geheugenbeheer:** Afvoeren `Document` objecten direct na gebruik verwijderen om bronnen vrij te maken.
-  ```csharp
+```csharp
 document.Dispose();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.

@@ -131,7 +131,7 @@ Console.WriteLine("Document loaded successfully.");
 ## اعتبارات الأداء (H2)
 عند العمل مع Aspose.PDF، ضع هذه النصائح في الاعتبار:
 - **تحسين استخدام الذاكرة:** تخلص من كائنات المستند عندما لم تعد هناك حاجة إليها لتحرير الموارد.
-  ```csharp
+```csharp
 doc.Dispose();
 ```
 - **Efficient Resource Management:** Load only necessary documents and pages if dealing with large files.

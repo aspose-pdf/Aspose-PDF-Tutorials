@@ -83,7 +83,7 @@ pdfDocument.Save(outputDir + "/OptimizeDocument_out.pdf");
 ## प्रदर्शन संबंधी विचार
 .NET के लिए Aspose.PDF का उपयोग करते समय प्रदर्शन को अनुकूलित करने के लिए:
 - **कुशल स्मृति प्रबंधन:** बचना `Document` संसाधनों को मुक्त करने के लिए उपयोग के तुरंत बाद वस्तुओं को हटा दें।
-  ```csharp
+```csharp
 दस्तावेज़.डिस्पोज();
 ```
 - **Batch Processing:** If dealing with numerous files, process them in batches and periodically save progress.
