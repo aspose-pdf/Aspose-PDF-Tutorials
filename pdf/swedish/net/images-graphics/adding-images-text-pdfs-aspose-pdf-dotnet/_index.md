@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till bilder och text i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -180,11 +173,3 @@ A4: Kontrollera filsökvägen, se till att koordinaterna är korrekta och verifi
 
 **F5: Hur kan jag optimera prestandan när jag arbetar med stora PDF-filer?**
 A5: Överväg bearbetning i batcher, optimera bildstorlekar och säkerställa effektiv minneshantering genom att kassera strömmar snabbt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

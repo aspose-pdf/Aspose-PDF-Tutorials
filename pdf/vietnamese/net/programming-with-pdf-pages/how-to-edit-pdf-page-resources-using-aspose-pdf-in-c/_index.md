@@ -35,10 +35,6 @@ title: Cách chỉnh sửa tài nguyên trang PDF bằng Aspose.PDF trong C#
 url: /vi/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa tài nguyên trang PDF bằng Aspose.PDF trong C#
 
 Nếu bạn cần **chỉnh sửa tài nguyên trang PDF** trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Aspose.PDF. Bạn sẽ học cách thay đổi từ điển tài nguyên của trang đầu tiên, thêm một trạng thái đồ họa tùy chỉnh và lưu tệp đã cập nhật.
@@ -256,15 +252,6 @@ namespace PdfResourceEditor
 
 Chạy chương trình:
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

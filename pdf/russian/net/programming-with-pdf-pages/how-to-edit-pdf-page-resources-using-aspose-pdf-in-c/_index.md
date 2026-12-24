@@ -35,10 +35,6 @@ title: Как редактировать ресурсы страниц PDF с п
 url: /ru/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать ресурсы страниц PDF с помощью Aspose.PDF в C#
 
 Если вам нужно **редактировать ресурсы страниц PDF** в C#, этот учебник покажет, как это сделать с Aspose.PDF. Вы узнаете надёжный способ изменить словарь ресурсов первой страницы, добавить пользовательское графическое состояние и сохранить обновлённый файл.
@@ -256,15 +252,6 @@ namespace PdfResourceEditor
 
 Запустите программу:
 
-
-
 ## Что изучить дальше?
 
-
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

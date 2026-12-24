@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF'lere Resim ve Metin Nasıl Eklenir: Adım Adım Kılavuz
 
 ## giriiş
@@ -180,11 +173,3 @@ C4: Dosya yolunu kontrol edin, koordinatların doğru olduğundan emin olun ve g
 
 **S5: Büyük PDF dosyalarıyla çalışırken performansı nasıl optimize edebilirim?**
 C5: Toplu işleme yapmayı, görüntü boyutlarını optimize etmeyi ve akışları derhal bertaraf ederek verimli bellek yönetimini sağlamayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

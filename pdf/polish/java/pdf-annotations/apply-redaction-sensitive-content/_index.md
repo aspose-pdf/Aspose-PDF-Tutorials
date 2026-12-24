@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj redagowanie do treści wrażliwych
-
 
 ## Wprowadzenie do redakcji
 
@@ -26,7 +19,6 @@ Zanim przejdziemy do procesu redagowania, upewnij się, że spełnione są nast�
 
 - Środowisko programistyczne Java: Upewnij się, że w systemie jest zainstalowana Java.
 - Biblioteka Aspose.PDF dla Java: Pobierz i zainstaluj bibliotekę Aspose.PDF dla Java ze strony [Tutaj](https://releases.aspose.com/pdf/java/).
-
 
 ## Konfigurowanie środowiska Java
 
@@ -114,11 +106,3 @@ Tak, można przetwarzać wsadowo wiele dokumentów PDF, aby jednocześnie zastos
 ### Czy istnieją jakieś ograniczenia redagowania w Aspose.PDF dla Java?
 
 Aspose.PDF for Java oferuje zaawansowane funkcje redagowania, jednak istotne jest dokładne przetestowanie zredagowanych dokumentów, aby mieć pewność, że nie dojdzie do niezamierzonego wycieku informacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

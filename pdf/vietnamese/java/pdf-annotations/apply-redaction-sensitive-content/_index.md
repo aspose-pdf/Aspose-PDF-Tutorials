@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Biên tập cho Nội dung Nhạy cảm
-
 
 ## Giới thiệu về Biên tập
 
@@ -26,7 +19,6 @@ Trước khi bắt đầu quá trình biên tập, hãy đảm bảo bạn đã 
 
 - Môi trường phát triển Java: Đảm bảo bạn đã cài đặt Java trên hệ thống của mình.
 - Thư viện Aspose.PDF cho Java: Tải xuống và cài đặt thư viện Aspose.PDF cho Java từ [đây](https://releases.aspose.com/pdf/java/).
-
 
 ## Thiết lập môi trường Java của bạn
 
@@ -114,11 +106,3 @@ Có, bạn có thể xử lý hàng loạt nhiều tài liệu PDF để áp d�
 ### Có bất kỳ hạn chế nào đối với việc biên tập trong Aspose.PDF cho Java không?
 
 Aspose.PDF for Java cung cấp khả năng biên tập mạnh mẽ, nhưng điều cần thiết là phải kiểm tra kỹ lưỡng các tài liệu đã biên tập để đảm bảo không xảy ra rò rỉ thông tin ngoài ý muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

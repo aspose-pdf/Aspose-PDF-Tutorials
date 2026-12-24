@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή επεξεργασίας σε ευαίσθητο περιεχόμενο
-
 
 ## Εισαγωγή στην Επιμέλεια
 
@@ -26,7 +19,6 @@
 
 - Περιβάλλον ανάπτυξης Java: Βεβαιωθείτε ότι έχετε εγκαταστήσει την Java στο σύστημά σας.
 - Aspose.PDF για Βιβλιοθήκη Java: Κατεβάστε και εγκαταστήστε τη βιβλιοθήκη Aspose.PDF για Java από [εδώ](https://releases.aspose.com/pdf/java/).
-
 
 ## Ρύθμιση του περιβάλλοντος Java σας
 
@@ -114,11 +106,3 @@ pdfDocument.save("redacted.pdf");
 ### Υπάρχουν περιορισμοί στην επεξεργασία στο Aspose.PDF για Java;
 
 Το Aspose.PDF για Java παρέχει ισχυρές δυνατότητες επεξεργασίας, αλλά είναι απαραίτητο να ελέγξετε διεξοδικά τα επεξεργασμένα έγγραφα για να διασφαλίσετε ότι δεν θα υπάρξει ακούσια διαρροή πληροφοριών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

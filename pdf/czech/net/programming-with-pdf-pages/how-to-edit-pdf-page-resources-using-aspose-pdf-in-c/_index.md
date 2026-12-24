@@ -34,10 +34,6 @@ title: Jak upravit zdroje stránky PDF pomocí Aspose.PDF v C#
 url: /cs/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit zdroje stránek PDF pomocí Aspose.PDF v C#
 
 Pokud potřebujete **upravit zdroje stránek PDF** v C#, tento tutoriál vám ukáže, jak to provést pomocí Aspose.PDF. Naučíte se spolehlivý způsob, jak upravit slovník zdrojů první stránky, přidat vlastní grafický stav a uložit aktualizovaný soubor.
@@ -255,14 +251,6 @@ namespace PdfResourceEditor
 
 Spusťte program:
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

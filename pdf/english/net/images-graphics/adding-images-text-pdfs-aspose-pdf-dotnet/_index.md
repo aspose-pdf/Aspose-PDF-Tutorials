@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Images and Text to PDFs with Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -185,11 +178,3 @@ A4: Check the file path, ensure correct coordinates, and verify that the image s
 
 **Q5: How can I optimize performance when working with large PDF files?**
 A5: Consider processing in batches, optimizing image sizes, and ensuring efficient memory management by disposing of streams promptly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

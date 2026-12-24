@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer la rédaction au contenu sensible
-
 
 ## Introduction à la rédaction
 
@@ -26,7 +19,6 @@ Avant de nous plonger dans le processus de rédaction, assurez-vous de disposer 
 
 - Environnement de développement Java : assurez-vous que Java est installé sur votre système.
 - Bibliothèque Aspose.PDF pour Java : téléchargez et installez la bibliothèque Aspose.PDF pour Java à partir de [ici](https://releases.aspose.com/pdf/java/).
-
 
 ## Configuration de votre environnement Java
 
@@ -114,11 +106,3 @@ Oui, vous pouvez traiter par lots plusieurs documents PDF pour leur appliquer un
 ### Existe-t-il des limitations à la rédaction dans Aspose.PDF pour Java ?
 
 Aspose.PDF pour Java offre de puissantes capacités de rédaction, mais il est essentiel de tester minutieusement les documents rédigés pour garantir qu'aucune fuite d'informations involontaire ne se produise.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

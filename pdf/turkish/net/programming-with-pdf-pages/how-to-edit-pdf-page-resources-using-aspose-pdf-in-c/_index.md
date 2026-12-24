@@ -35,10 +35,6 @@ title: C#'ta Aspose.PDF kullanarak PDF sayfa kaynaklarını nasıl düzenlersini
 url: /tr/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF kullanarak C#’ta PDF sayfa kaynaklarını nasıl düzenlersiniz
 
 Eğer C#’ta **PDF sayfa kaynaklarını** düzenlemeniz gerekiyorsa, bu öğretici Aspose.PDF ile bunu nasıl yapacağınızı gösterir. İlk sayfanın kaynak sözlüğünü nasıl değiştireceğinizi, özel bir grafik durumu eklemeyi ve güncellenmiş dosyayı kaydetmeyi güvenilir bir şekilde öğreneceksiniz.
@@ -256,14 +252,6 @@ namespace PdfResourceEditor
 
 Programı çalıştırın:
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

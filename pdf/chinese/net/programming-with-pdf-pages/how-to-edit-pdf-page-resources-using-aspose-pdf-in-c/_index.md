@@ -32,10 +32,6 @@ title: 如何使用 Aspose.PDF 在 C# 中编辑 PDF 页面资源
 url: /zh/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PDF 在 C# 中编辑 PDF 页面资源
 
 如果您需要在 C# 中 **编辑 PDF 页面资源**，本教程将向您展示如何使用 Aspose.PDF 实现。您将学习一种可靠的方法来修改第一页的资源字典，添加自定义图形状态，并保存更新后的文件。
@@ -251,14 +247,6 @@ namespace PdfResourceEditor
 
 Run the program:
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

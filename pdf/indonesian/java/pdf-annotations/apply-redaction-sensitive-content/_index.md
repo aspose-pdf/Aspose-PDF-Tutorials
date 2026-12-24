@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Redaksi pada Konten Sensitif
-
 
 ## Pengantar Redaksi
 
@@ -26,7 +19,6 @@ Sebelum kita menyelami proses penyuntingan, pastikan Anda memiliki prasyarat ber
 
 - Lingkungan Pengembangan Java: Pastikan Anda telah menginstal Java pada sistem Anda.
 - Pustaka Aspose.PDF untuk Java: Unduh dan instal pustaka Aspose.PDF untuk Java dari [Di Sini](https://releases.aspose.com/pdf/java/).
-
 
 ## Menyiapkan Lingkungan Java Anda
 
@@ -114,11 +106,3 @@ Ya, Anda dapat memproses beberapa dokumen PDF secara batch untuk menerapkan peny
 ### Apakah ada batasan penyuntingan di Aspose.PDF untuk Java?
 
 Aspose.PDF untuk Java menyediakan kemampuan penyuntingan yang hebat, tetapi penting untuk menguji dokumen yang disunting secara menyeluruh guna memastikan tidak terjadi kebocoran informasi yang tidak diinginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

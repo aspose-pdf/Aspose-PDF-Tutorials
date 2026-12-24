@@ -7,14 +7,7 @@ weight: 15
 url: /java/pdf-annotations/apply-redaction-sensitive-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Redaction to Sensitive Content
-
 
 ## Introduction to Redaction
 
@@ -26,7 +19,6 @@ Before we dive into the redaction process, make sure you have the following prer
 
 - Java Development Environment: Ensure you have Java installed on your system.
 - Aspose.PDF for Java Library: Download and install the Aspose.PDF for Java library from [here](https://releases.aspose.com/pdf/java/).
-
 
 ## Setting Up Your Java Environment
 
@@ -114,11 +106,3 @@ Yes, you can batch process multiple PDF documents to apply redaction to them sim
 ### Are there any limitations to redaction in Aspose.PDF for Java?
 
 Aspose.PDF for Java provides powerful redaction capabilities, but it's essential to thoroughly test the redacted documents to ensure no unintended information leakage occurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

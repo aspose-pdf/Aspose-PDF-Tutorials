@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 이미지와 텍스트를 추가하는 방법: 단계별 가이드
 
 ## 소개
@@ -180,11 +173,3 @@ A4: 파일 경로를 확인하고, 좌표가 올바른지, 이미지 스트림�
 
 **질문 5: 대용량 PDF 파일로 작업할 때 성능을 최적화하려면 어떻게 해야 하나요?**
 A5: 일괄 처리, 이미지 크기 최적화, 스트림을 신속하게 삭제하여 효율적인 메모리 관리를 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

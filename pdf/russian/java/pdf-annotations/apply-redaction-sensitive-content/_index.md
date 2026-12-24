@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить редактирование к деликатному контенту
-
 
 ## Введение в редактирование
 
@@ -26,7 +19,6 @@
 
 - Среда разработки Java: убедитесь, что в вашей системе установлена Java.
 - Библиотека Aspose.PDF для Java: Загрузите и установите библиотеку Aspose.PDF для Java с сайта [здесь](https://releases.aspose.com/pdf/java/).
-
 
 ## Настройка среды Java
 
@@ -114,11 +106,3 @@ pdfDocument.save("redacted.pdf");
 ### Существуют ли какие-либо ограничения по редактированию в Aspose.PDF для Java?
 
 Aspose.PDF для Java предоставляет мощные возможности редактирования, но крайне важно тщательно тестировать отредактированные документы, чтобы убедиться в отсутствии непреднамеренной утечки информации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

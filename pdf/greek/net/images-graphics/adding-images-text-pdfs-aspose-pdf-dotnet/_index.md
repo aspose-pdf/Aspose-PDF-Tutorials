@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε εικόνες και κείμενο σε PDF με το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ A4: Ελέγξτε τη διαδρομή του αρχείου, βεβαιωθε
 
 **Ε5: Πώς μπορώ να βελτιστοποιήσω την απόδοση όταν εργάζομαι με μεγάλα αρχεία PDF;**
 A5: Εξετάστε το ενδεχόμενο επεξεργασίας σε παρτίδες, βελτιστοποίησης των μεγεθών εικόνων και διασφάλισης αποτελεσματικής διαχείρισης μνήμης με την άμεση απόρριψη των ροών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schwärzen Sie sensible Inhalte
-
 
 ## Einführung in die Redaktion
 
@@ -26,7 +19,6 @@ Bevor wir in den Redaktionsprozess eintauchen, stellen Sie sicher, dass die folg
 
 - Java-Entwicklungsumgebung: Stellen Sie sicher, dass Java auf Ihrem System installiert ist.
 - Aspose.PDF für Java-Bibliothek: Laden Sie die Aspose.PDF für Java-Bibliothek herunter und installieren Sie sie von [Hier](https://releases.aspose.com/pdf/java/).
-
 
 ## Einrichten Ihrer Java-Umgebung
 
@@ -114,11 +106,3 @@ Ja, Sie können mehrere PDF-Dokumente stapelweise verarbeiten, um sie gleichzeit
 ### Gibt es Einschränkungen bei der Redaktion in Aspose.PDF für Java?
 
 Aspose.PDF für Java bietet leistungsstarke Redaktionsfunktionen, es ist jedoch wichtig, die redigierten Dokumente gründlich zu testen, um sicherzustellen, dass kein unbeabsichtigter Informationsverlust auftritt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

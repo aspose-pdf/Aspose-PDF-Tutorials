@@ -35,10 +35,6 @@ title: Cara mengedit sumber daya halaman PDF menggunakan Aspose.PDF di C#
 url: /id/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengedit sumber daya halaman PDF menggunakan Aspose.PDF di C#
 
 Jika Anda perlu **mengedit sumber daya halaman PDF** di C#, tutorial ini menunjukkan cara melakukannya dengan Aspose.PDF. Anda akan mempelajari cara yang dapat diandalkan untuk memodifikasi kamus sumber daya halaman pertama, menambahkan keadaan grafik khusus, dan menyimpan file yang diperbarui.
@@ -254,14 +250,6 @@ namespace PdfResourceEditor
 
 Jalankan program:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

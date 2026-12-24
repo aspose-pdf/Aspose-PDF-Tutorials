@@ -35,10 +35,6 @@ title: Como editar recursos de página PDF usando Aspose.PDF em C#
 url: /pt/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como editar recursos de página PDF usando Aspose.PDF em C#
 
 Se você precisa **editar recursos de página PDF** em C#, este tutorial mostra como fazer isso com Aspose.PDF. Você aprenderá uma maneira confiável de modificar o dicionário de recursos da primeira página, adicionar um estado gráfico personalizado e salvar o arquivo atualizado.
@@ -256,14 +252,6 @@ namespace PdfResourceEditor
 
 Execute o programa:
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

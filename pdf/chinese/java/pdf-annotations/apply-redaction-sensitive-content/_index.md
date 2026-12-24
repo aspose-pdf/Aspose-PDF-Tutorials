@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 对敏感内容应用编辑
-
 
 ## 编辑简介
 
@@ -26,7 +19,6 @@
 
 - Java 开发环境：确保您的系统上安装了 Java。
 - Aspose.PDF for Java 库：从以下位置下载并安装 Aspose.PDF for Java 库 [这里](https://releases。aspose.com/pdf/java/).
-
 
 ## 设置Java环境
 
@@ -114,11 +106,3 @@ pdfDocument.save("redacted.pdf");
 ### Aspose.PDF for Java 中的编辑功能有什么限制吗？
 
 Aspose.PDF for Java 提供了强大的编辑功能，但必须彻底测试编辑后的文档，以确保不会发生意外的信息泄露。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

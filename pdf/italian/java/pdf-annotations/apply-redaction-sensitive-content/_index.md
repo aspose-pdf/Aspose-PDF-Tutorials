@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare la redazione ai contenuti sensibili
-
 
 ## Introduzione alla redazione
 
@@ -26,7 +19,6 @@ Prima di addentrarci nel processo di redazione, assicurati di avere i seguenti p
 
 - Ambiente di sviluppo Java: assicurati di avere Java installato sul tuo sistema.
 - Libreria Aspose.PDF per Java: scarica e installa la libreria Aspose.PDF per Java da [Qui](https://releases.aspose.com/pdf/java/).
-
 
 ## Configurazione dell'ambiente Java
 
@@ -114,11 +106,3 @@ Sì, è possibile elaborare in batch più documenti PDF per applicare simultanea
 ### Ci sono limitazioni alla redazione in Aspose.PDF per Java?
 
 Aspose.PDF per Java offre potenti funzionalità di redazione, ma è essenziale testare attentamente i documenti redatti per garantire che non si verifichino perdite indesiderate di informazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

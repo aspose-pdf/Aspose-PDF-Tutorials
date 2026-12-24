@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen en tekst toevoegen aan PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -180,11 +173,3 @@ A4: Controleer het bestandspad, zorg dat de coördinaten correct zijn en control
 
 **V5: Hoe kan ik de prestaties optimaliseren bij het werken met grote PDF-bestanden?**
 A5: Denk na over het verwerken in batches, het optimaliseren van de afbeeldingsgroottes en het efficiënt beheren van het geheugen door streams snel te verwijderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

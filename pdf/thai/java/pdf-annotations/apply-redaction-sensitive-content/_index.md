@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้การแก้ไขกับเนื้อหาที่ละเอียดอ่อน
-
 
 ## บทนำสู่การเขียน
 
@@ -26,7 +19,6 @@
 
 - สภาพแวดล้อมการพัฒนา Java: ตรวจสอบให้แน่ใจว่าคุณได้ติดตั้ง Java ไว้ในระบบของคุณแล้ว
 - Aspose.PDF สำหรับไลบรารี Java: ดาวน์โหลดและติดตั้งไลบรารี Aspose.PDF สำหรับ Java จาก [ที่นี่](https://releases-aspose.com/pdf/java/).
-
 
 ## การตั้งค่าสภาพแวดล้อม Java ของคุณ
 
@@ -114,11 +106,3 @@ pdfDocument.save("redacted.pdf");
 ### มีข้อจำกัดใด ๆ ในการแก้ไขใน Aspose.PDF สำหรับ Java หรือไม่
 
 Aspose.PDF สำหรับ Java มีความสามารถในการแก้ไขที่ทรงพลัง แต่สิ่งสำคัญคือต้องทดสอบเอกสารที่แก้ไขอย่างละเอียดถี่ถ้วนเพื่อให้มั่นใจว่าไม่มีการรั่วไหลของข้อมูลที่ไม่ได้ตั้งใจเกิดขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

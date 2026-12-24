@@ -35,10 +35,6 @@ title: Hogyan szerkesszük a PDF oldal erőforrásait az Aspose.PDF segítségé
 url: /hu/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszük a PDF oldal erőforrásait az Aspose.PDF segítségével C#-ban
 
 Ha C#-ban **PDF oldal erőforrásokat** kell szerkesztened, ez a bemutató megmutatja, hogyan teheted ezt az Aspose.PDF segítségével. Megtanulod, hogyan módosítsd az első oldal erőforrás-szótárát, adj hozzá egy egyedi grafikus állapotot, és mentsd el a frissített fájlt.
@@ -254,14 +250,6 @@ namespace PdfResourceEditor
 
 Run the program:
 
-
-
 ## Mit érdemes következőként megtanulni?
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

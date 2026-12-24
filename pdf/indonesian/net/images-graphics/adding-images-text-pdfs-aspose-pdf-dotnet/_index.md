@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Gambar dan Teks ke PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -180,11 +173,3 @@ A4: Periksa jalur berkas, pastikan koordinat yang benar, dan verifikasi bahwa al
 
 **Q5: Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan berkas PDF berukuran besar?**
 A5: Pertimbangkan pemrosesan secara batch, optimalkan ukuran gambar, dan pastikan manajemen memori yang efisien dengan membuang aliran segera.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

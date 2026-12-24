@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd borttagning av känsligt innehåll
-
 
 ## Introduktion till redaktion
 
@@ -26,7 +19,6 @@ Innan vi går in i borttagningsprocessen, se till att du har följande förutsä
 
 - Java-utvecklingsmiljö: Se till att du har Java installerat på ditt system.
 - Aspose.PDF för Java-bibliotek: Ladda ner och installera Aspose.PDF för Java-biblioteket från [här](https://releases.aspose.com/pdf/java/).
-
 
 ## Konfigurera din Java-miljö
 
@@ -114,11 +106,3 @@ Ja, du kan batchbearbeta flera PDF-dokument för att redigera dem samtidigt.
 ### Finns det några begränsningar för bortredigering i Aspose.PDF för Java?
 
 Aspose.PDF för Java erbjuder kraftfulla bortredigeringsfunktioner, men det är viktigt att noggrant testa de bortredigerade dokumenten för att säkerställa att inga oavsiktliga informationsläckor inträffar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

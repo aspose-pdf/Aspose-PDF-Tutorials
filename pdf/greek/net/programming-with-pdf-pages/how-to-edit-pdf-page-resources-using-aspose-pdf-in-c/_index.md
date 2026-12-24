@@ -36,10 +36,6 @@ title: Πώς να επεξεργαστείτε τους πόρους σελίδ
 url: /el/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεξεργαστείτε τους πόρους σελίδας PDF χρησιμοποιώντας το Aspose.PDF σε C#
 
 Αν χρειάζεστε να **επεξεργαστείτε πόρους σελίδας PDF** σε C#, αυτό το tutorial σας δείχνει πώς να το κάνετε με το Aspose.PDF. Θα μάθετε έναν αξιόπιστο τρόπο να τροποποιήσετε το λεξικό πόρων της πρώτης σελίδας, να προσθέσετε μια προσαρμοσμένη κατάσταση γραφικών και να αποθηκεύσετε το ενημερωμένο αρχείο.
@@ -257,15 +253,6 @@ namespace PdfResourceEditor
 
 Τρέξτε το πρόγραμμα:
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
-
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

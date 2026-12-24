@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas redactie toe op gevoelige inhoud
-
 
 ## Inleiding tot redactie
 
@@ -26,7 +19,6 @@ Voordat we beginnen met het redactieproces, moet u ervoor zorgen dat u aan de vo
 
 - Java-ontwikkelomgeving: zorg ervoor dat Java op uw systeem is geïnstalleerd.
 - Aspose.PDF voor Java-bibliotheek: Download en installeer de Aspose.PDF voor Java-bibliotheek van [hier](https://releases.aspose.com/pdf/java/).
-
 
 ## Uw Java-omgeving instellen
 
@@ -114,11 +106,3 @@ Ja, u kunt meerdere PDF-documenten tegelijk verwerken en redigeren.
 ### Zijn er beperkingen voor het redigeren in Aspose.PDF voor Java?
 
 Aspose.PDF voor Java biedt krachtige redactiemogelijkheden, maar het is essentieel om de geredigeerde documenten grondig te testen om er zeker van te zijn dat er geen onbedoelde informatielekken optreden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

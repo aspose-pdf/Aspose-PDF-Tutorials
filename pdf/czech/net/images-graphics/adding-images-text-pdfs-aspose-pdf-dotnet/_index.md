@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidávat obrázky a text do PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -180,11 +173,3 @@ A4: Zkontrolujte cestu k souboru, ujistěte se o správných souřadnicích a ov
 
 **Q5: Jak mohu optimalizovat výkon při práci s velkými soubory PDF?**
 A5: Zvažte dávkové zpracování, optimalizaci velikosti obrázků a zajištění efektivní správy paměti rychlým odstraněním streamů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

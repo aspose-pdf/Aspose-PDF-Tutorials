@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF में छवियाँ और पाठ कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -180,11 +173,3 @@ A4: फ़ाइल पथ की जाँच करें, सही निर
 
 **प्रश्न 5: बड़ी पीडीएफ फाइलों के साथ काम करते समय मैं प्रदर्शन को कैसे अनुकूलित कर सकता हूं?**
 A5: बैचों में प्रसंस्करण, छवि आकार को अनुकूलित करने, तथा स्ट्रीम्स का शीघ्र निपटान करके कुशल मेमोरी प्रबंधन सुनिश्चित करने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संवेदनशील सामग्री पर संपादन लागू करें
-
 
 ## संपादन का परिचय
 
@@ -26,7 +19,6 @@
 
 - जावा डेवलपमेंट एनवायरनमेंट: सुनिश्चित करें कि आपके सिस्टम पर जावा स्थापित है।
 - Aspose.PDF for Java लाइब्रेरी: Aspose.PDF for Java लाइब्रेरी को यहां से डाउनलोड और इंस्टॉल करें [यहाँ](https://releases.aspose.com/pdf/java/).
-
 
 ## अपना जावा वातावरण सेट अप करना
 
@@ -114,11 +106,3 @@ pdfDocument.save("redacted.pdf");
 ### क्या Java के लिए Aspose.PDF में संपादन की कोई सीमाएँ हैं?
 
 Java के लिए Aspose.PDF शक्तिशाली संपादन क्षमताएं प्रदान करता है, लेकिन यह सुनिश्चित करने के लिए कि कोई अनपेक्षित सूचना लीक न हो जाए, संपादित दस्तावेजों का पूरी तरह से परीक्षण करना आवश्यक है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

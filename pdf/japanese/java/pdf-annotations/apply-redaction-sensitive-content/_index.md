@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 機密コンテンツに墨消しを適用する
-
 
 ## 編集入門
 
@@ -26,7 +19,6 @@
 
 - Java 開発環境: システムに Java がインストールされていることを確認します。
 - Aspose.PDF for Javaライブラリ: Aspose.PDF for Javaライブラリを以下のサイトからダウンロードしてインストールします。 [ここ](https://releases。aspose.com/pdf/java/).
-
 
 ## Java環境の設定
 
@@ -114,11 +106,3 @@ pdfDocument.save("redacted.pdf");
 ### Aspose.PDF for Java での編集に制限はありますか?
 
 Aspose.PDF for Java は強力な編集機能を提供しますが、意図しない情報漏洩が発生しないように、編集されたドキュメントを徹底的にテストすることが重要です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

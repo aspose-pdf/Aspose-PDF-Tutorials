@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití redakce na citlivý obsah
-
 
 ## Úvod do redakce
 
@@ -26,7 +19,6 @@ Než se pustíme do procesu redakce, ujistěte se, že máte splněny následuj�
 
 - Vývojové prostředí Java: Ujistěte se, že máte v systému nainstalovanou Javu.
 - Knihovna Aspose.PDF pro Javu: Stáhněte a nainstalujte knihovnu Aspose.PDF pro Javu z [zde](https://releases.aspose.com/pdf/java/).
-
 
 ## Nastavení prostředí Java
 
@@ -114,11 +106,3 @@ Ano, můžete dávkově zpracovat více dokumentů PDF a současně na ně aplik
 ### Existují nějaká omezení pro redakci v Aspose.PDF pro Javu?
 
 Aspose.PDF pro Javu nabízí výkonné funkce pro redigování, ale je nezbytné redigované dokumenty důkladně otestovat, aby se zajistilo, že nedojde k nechtěnému úniku informací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

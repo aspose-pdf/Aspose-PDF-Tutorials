@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 對敏感內容應用程式編輯
-
 
 ## 編輯簡介
 
@@ -26,7 +19,6 @@
 
 - Java 開發環境：確保您的系統上安裝了 Java。
 - Aspose.PDF for Java 函式庫：從下列位置下載並安裝 Aspose.PDF for Java 函式庫 [這裡](https://releases。aspose.com/pdf/java/).
-
 
 ## 設定Java環境
 
@@ -114,11 +106,3 @@ pdfDocument.save("redacted.pdf");
 ### Aspose.PDF for Java 中的編輯功能有什麼限制嗎？
 
 Aspose.PDF for Java 提供了強大的編輯功能，但必須徹底測試編輯後的文檔，以確保不會發生意外的資訊外洩。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

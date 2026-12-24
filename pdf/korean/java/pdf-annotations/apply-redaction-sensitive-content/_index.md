@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 민감한 콘텐츠에 삭제 적용
-
 
 ## 편집 소개
 
@@ -26,7 +19,6 @@
 
 - Java 개발 환경: 시스템에 Java가 설치되어 있는지 확인하세요.
 - Java용 Aspose.PDF 라이브러리: Java용 Aspose.PDF 라이브러리를 다운로드하여 설치하세요. [여기](https://releases.aspose.com/pdf/java/).
-
 
 ## Java 환경 설정
 
@@ -114,11 +106,3 @@ pdfDocument.save("redacted.pdf");
 ### Java용 Aspose.PDF에서 편집에 제한이 있나요?
 
 Java용 Aspose.PDF는 강력한 편집 기능을 제공하지만, 의도치 않은 정보 유출이 발생하지 않는지 확인하기 위해 편집된 문서를 철저히 테스트하는 것이 중요합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

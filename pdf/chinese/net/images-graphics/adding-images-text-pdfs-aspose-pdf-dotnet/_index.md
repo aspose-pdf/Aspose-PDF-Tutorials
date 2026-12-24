@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 将图像和文本添加到 PDF：分步指南
 
 ## 介绍
@@ -180,11 +173,3 @@ A4：检查文件路径，确保坐标正确，并验证图像流是否正确打
 
 **问题5：处理大型 PDF 文件时如何优化性能？**
 A5：考虑批量处理，优化图像大小，并通过及时处理流来确保高效的内存管理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

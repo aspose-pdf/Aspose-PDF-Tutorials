@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm hình ảnh và văn bản vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ A4: Kiểm tra đường dẫn tệp, đảm bảo tọa độ chính xác và x
 
 **Câu hỏi 5: Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các tệp PDF lớn?**
 A5: Cân nhắc xử lý theo từng đợt, tối ưu hóa kích thước hình ảnh và đảm bảo quản lý bộ nhớ hiệu quả bằng cách loại bỏ các luồng kịp thời.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

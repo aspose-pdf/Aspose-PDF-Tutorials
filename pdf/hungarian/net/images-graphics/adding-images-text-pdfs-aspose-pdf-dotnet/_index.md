@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek és szöveg hozzáadása PDF-ekhez az Aspose.PDF for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -180,11 +173,3 @@ A4: Ellenőrizze a fájl elérési útját, győződjön meg a koordináták hel
 
 **5. kérdés: Hogyan optimalizálhatom a teljesítményt nagyméretű PDF-fájlok kezelésekor?**
 5. válasz: Fontolja meg a kötegelt feldolgozást, a képméretek optimalizálását és a hatékony memóriakezelés biztosítását a streamek azonnali eltávolításával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Takarítás alkalmazása érzékeny tartalomra
-
 
 ## Bevezetés a szerkesztésbe
 
@@ -26,7 +19,6 @@ Mielőtt belevágnánk a szerkesztési folyamatba, győződjünk meg arról, hog
 
 - Java fejlesztői környezet: Győződjön meg róla, hogy a Java telepítve van a rendszerén.
 - Aspose.PDF Java könyvtárhoz: Töltse le és telepítse az Aspose.PDF Java könyvtárat innen: [itt](https://releases.aspose.com/pdf/java/).
-
 
 ## Java környezet beállítása
 
@@ -114,11 +106,3 @@ Igen, kötegelt feldolgozással több PDF dokumentumot is feldolgozhat, hogy egy
 ### Vannak-e korlátozások a kihagyásra az Aspose.PDF for Java fájlban?
 
 Az Aspose.PDF for Java hatékony szerkesztési képességeket kínál, de elengedhetetlen a szerkesztett dokumentumok alapos tesztelése, hogy elkerüljük a nem kívánt információszivárgást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

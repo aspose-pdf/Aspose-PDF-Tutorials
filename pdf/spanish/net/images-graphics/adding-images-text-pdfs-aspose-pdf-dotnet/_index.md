@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar imágenes y texto a archivos PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -180,11 +173,3 @@ A4: Verifique la ruta del archivo, asegúrese de que las coordenadas sean correc
 
 **Q5: ¿Cómo puedo optimizar el rendimiento cuando trabajo con archivos PDF grandes?**
 A5: Considere procesar en lotes, optimizar el tamaño de las imágenes y garantizar una administración eficiente de la memoria eliminando las transmisiones rápidamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

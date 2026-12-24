@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق التحرير على المحتوى الحساس
-
 
 ## مقدمة في التحرير
 
@@ -26,7 +19,6 @@
 
 - بيئة تطوير Java: تأكد من تثبيت Java على نظامك.
 - Aspose.PDF لمكتبة Java: قم بتنزيل وتثبيت مكتبة Aspose.PDF لمكتبة Java من [هنا](https://releases.aspose.com/pdf/java/).
-
 
 ## إعداد بيئة جافا الخاصة بك
 
@@ -114,11 +106,3 @@ pdfDocument.save("redacted.pdf");
 ### هل هناك أي قيود على التحرير في Aspose.PDF لـ Java؟
 
 يوفر Aspose.PDF لـ Java إمكانيات تحرير قوية، ولكن من الضروري اختبار المستندات المحررة بشكل شامل للتأكد من عدم حدوث تسرب غير مقصود للمعلومات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

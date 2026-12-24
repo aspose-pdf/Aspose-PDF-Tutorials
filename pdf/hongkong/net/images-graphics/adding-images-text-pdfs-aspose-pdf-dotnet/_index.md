@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將圖像和文字新增至 PDF：逐步指南
 
 ## 介紹
@@ -180,11 +173,3 @@ A4：檢查檔案路徑，確保座標正確，並驗證影像流是否正確開
 
 **問題5：處理大型 PDF 檔案時如何優化效能？**
 A5：考慮批次處理，最佳化影像大小，並透過及時處理流來確保高效的記憶體管理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

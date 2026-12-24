@@ -32,10 +32,6 @@ title: วิธีแก้ไขทรัพยากรหน้าของ 
 url: /th/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขทรัพยากรหน้า PDF ด้วย Aspose.PDF ใน C#
 
 หากคุณต้องการ **แก้ไขทรัพยากรหน้า PDF** ใน C# บทแนะนำนี้จะแสดงวิธีทำด้วย Aspose.PDF คุณจะได้เรียนรู้วิธีที่เชื่อถือได้ในการแก้ไขพจนานุกรมทรัพยากรของหน้าที่หนึ่ง เพิ่มกราฟิกสเตตแบบกำหนดเอง และบันทึกไฟล์ที่อัปเดต
@@ -253,15 +249,6 @@ namespace PdfResourceEditor
 
 Run the program:
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

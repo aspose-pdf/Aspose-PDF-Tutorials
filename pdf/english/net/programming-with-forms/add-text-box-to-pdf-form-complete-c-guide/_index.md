@@ -60,10 +60,6 @@ title: Add Text Box to PDF Form – Complete C# Guide
 url: /net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Text Box to PDF Form – Complete C# Guide
 
 Ever needed to **add text box to PDF form** but weren’t sure which API calls to use? You’re not the only one. Whether you’re building a feedback collector, a contract‑signing portal, or a simple comment field, a fillable text box is the go‑to solution. In this guide we’ll walk through the exact steps to **create fillable PDF textbox** and also answer the common query **how to add comment field PDF** using Aspose.PDF for .NET.
@@ -243,17 +239,10 @@ All of these build on the same core concepts we covered, so you’re well‑posi
 
 *Happy coding! If you ran into any hiccups, drop a comment below and we’ll troubleshoot together.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

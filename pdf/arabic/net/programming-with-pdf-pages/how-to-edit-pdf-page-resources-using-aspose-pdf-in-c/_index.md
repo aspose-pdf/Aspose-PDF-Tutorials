@@ -34,10 +34,6 @@ title: كيفية تحرير موارد صفحات PDF باستخدام Aspose.P
 url: /ar/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل موارد صفحة PDF باستخدام Aspose.PDF في C#
 
 إذا كنت بحاجة إلى **تعديل موارد صفحة PDF** في C#، فإن هذا الدرس يوضح لك كيفية القيام بذلك باستخدام Aspose.PDF. ستتعلم طريقة موثوقة لتعديل قاموس الموارد للصفحة الأولى، إضافة حالة رسومية مخصصة، وحفظ الملف المحدث.
@@ -255,14 +251,6 @@ namespace PdfResourceEditor
 
 شغّل البرنامج:
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

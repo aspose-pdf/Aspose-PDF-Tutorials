@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มรูปภาพและข้อความลงใน PDF ด้วย Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ A4: ตรวจสอบเส้นทางไฟล์ ให้แน่ใ
 
 **คำถามที่ 5: ฉันจะเพิ่มประสิทธิภาพการทำงานเมื่อทำงานกับไฟล์ PDF ขนาดใหญ่ได้อย่างไร**
 A5: พิจารณาการประมวลผลแบบเป็นชุด การปรับขนาดภาพให้เหมาะสม และการรับรองการจัดการหน่วยความจำที่มีประสิทธิภาพด้วยการกำจัดสตรีมอย่างทันท่วงที
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

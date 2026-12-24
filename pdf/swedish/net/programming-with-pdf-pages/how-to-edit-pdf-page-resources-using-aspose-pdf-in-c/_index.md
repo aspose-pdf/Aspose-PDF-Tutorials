@@ -34,10 +34,6 @@ title: Hur man redigerar PDF‑sidresurser med Aspose.PDF i C#
 url: /sv/net/programming-with-pdf-pages/how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar PDF‑sidresurser med Aspose.PDF i C#
 
 Om du behöver **redigera PDF‑sidresurser** i C#, visar den här handledningen hur du gör det med Aspose.PDF. Du kommer att lära dig ett pålitligt sätt att modifiera resursordlistan för den första sidan, lägga till ett anpassat grafik‑tillstånd och spara den uppdaterade filen.
@@ -253,14 +249,6 @@ namespace PdfResourceEditor
 
 Run the program:
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

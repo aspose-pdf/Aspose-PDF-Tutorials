@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять изображения и текст в PDF-файлы с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -180,11 +173,3 @@ A4: Проверьте путь к файлу, убедитесь в прави�
 
 **В5: Как оптимизировать производительность при работе с большими PDF-файлами?**
 A5: Рассмотрите возможность пакетной обработки, оптимизации размеров изображений и обеспечения эффективного управления памятью за счет оперативной утилизации потоков.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

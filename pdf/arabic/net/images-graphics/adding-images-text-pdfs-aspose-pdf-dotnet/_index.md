@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة الصور والنصوص إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -180,11 +173,3 @@ A3: في حين أن Aspose.PDF يتعامل مع هذه العمليات بشك
 
 **س5: كيف يمكنني تحسين الأداء عند العمل مع ملفات PDF كبيرة الحجم؟**
 أ5: فكر في المعالجة على دفعات، وتحسين أحجام الصور، وضمان إدارة الذاكرة بكفاءة من خلال التخلص من التدفقات على الفور.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
