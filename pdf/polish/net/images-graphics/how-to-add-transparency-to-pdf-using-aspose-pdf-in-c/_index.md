@@ -204,6 +204,7 @@ class AddTransparencyExample
     {
         string pdfPath = @"YOUR_DIRECTORY\input.pdf";
         string outputPath
+```
 
 
 ## Co powinieneś się nauczyć dalej?

@@ -88,6 +88,7 @@ Itt, `"Arial"` van megadva új alapértelmezett betűtípusként. Bármelyik el�
 Végül mentse el a dokumentumot a frissített beállításokkal:
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/output_out.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

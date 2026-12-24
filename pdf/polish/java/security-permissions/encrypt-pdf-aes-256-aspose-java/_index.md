@@ -99,6 +99,7 @@ Zastosuj szyfrowanie AES-256 do swojego pliku PDF, podając hasła użytkownika 
 import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -93,6 +93,7 @@ Here, `"Arial"` is specified as the new default font. You can choose any availab
 Finally, save your document with the updated settings:
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/output_out.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

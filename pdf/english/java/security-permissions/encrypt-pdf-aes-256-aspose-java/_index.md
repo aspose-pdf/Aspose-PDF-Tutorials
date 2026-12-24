@@ -104,6 +104,7 @@ Apply AES-256 encryption to your PDF with user and owner passwords:
 import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

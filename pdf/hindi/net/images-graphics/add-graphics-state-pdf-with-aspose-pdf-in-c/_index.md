@@ -234,6 +234,7 @@ class Program
             newGraphicsState.Add("CA", new CosPdfNumber(1));   // Fill opacity
             newGraphicsState.Add("ca", new CosPdfNumber(0.5)); // Stroke opacity
             newGraphicsState.Add("BM", new CosPdf
+```
 
 
 ## What Should You Learn Next?

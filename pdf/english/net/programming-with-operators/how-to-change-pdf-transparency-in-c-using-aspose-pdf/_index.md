@@ -216,6 +216,7 @@ namespace PdfTransparencyDemo
                     // Example: make all text use the new transparency
                     // var textFragment = new TextFragment("Sample text") { GraphicsState = "GS0" };
                     // page.Paragraphs.Add(text
+```
 
 
 ## What Should You Learn Next?

@@ -99,6 +99,7 @@ Använd AES-256-kryptering på din PDF med användar- och ägarlösenord:
 import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

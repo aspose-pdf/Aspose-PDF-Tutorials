@@ -238,6 +238,7 @@ class Program
             // Step 5: Register the graphics state under the name GS0
             const string graphicsStateName = "GS0";
             extGStateDict.Add(graphicsStateName, newGraphics
+```
 
 
 ## O que você deve aprender a seguir?

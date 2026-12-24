@@ -167,6 +167,7 @@ foreach (MemoryStream aStream in outBuffer2)
         aStream.WriteTo(outStream);
     }
 }
+```
 ## Practical Applications
 Understanding how to manipulate PDFs with Aspose.PDF for .NET can be incredibly useful in real-world scenarios:
 - **Business Operations:** Streamline document management by merging reports or invoices.

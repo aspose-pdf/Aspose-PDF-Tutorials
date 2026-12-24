@@ -88,6 +88,7 @@ ops.setDefaultFontName(newName);
 Cuối cùng, hãy lưu tài liệu của bạn với các thiết lập đã cập nhật:
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/output_out.pdf\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

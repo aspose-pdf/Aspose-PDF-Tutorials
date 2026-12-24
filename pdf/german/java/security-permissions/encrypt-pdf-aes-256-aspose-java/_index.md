@@ -99,6 +99,7 @@ Wenden Sie die AES-256-Verschlüsselung mit Benutzer- und Besitzerkennwörtern a
 import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

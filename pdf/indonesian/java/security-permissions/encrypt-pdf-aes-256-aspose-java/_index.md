@@ -99,6 +99,7 @@ Terapkan enkripsi AES-256 ke PDF Anda dengan kata sandi pengguna dan pemilik:
 import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

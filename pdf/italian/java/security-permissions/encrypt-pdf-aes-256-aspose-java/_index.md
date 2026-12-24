@@ -99,6 +99,7 @@ Applica la crittografia AES-256 al tuo PDF con password utente e proprietario:
 import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -244,6 +244,7 @@ namespace PdfDemo
             secondPage.Annotations.Add(secondWidget);
 
             // Étape 6 : Enregistrer le document PDF
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -99,6 +99,7 @@ Pas AES-256-codering toe op uw PDF met gebruikers- en eigenaarswachtwoorden:
 import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

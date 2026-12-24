@@ -99,6 +99,7 @@ PDF'nize kullanıcı ve sahip parolalarıyla AES-256 şifrelemesi uygulayın:
 import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

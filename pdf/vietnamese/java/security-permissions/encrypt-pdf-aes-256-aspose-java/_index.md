@@ -99,6 +99,7 @@ Document document = new Document(dataDir + "/input.pdf");
 import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
